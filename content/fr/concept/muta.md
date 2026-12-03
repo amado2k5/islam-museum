@@ -2,15 +2,19 @@
 id: concept/muta
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/concept/muta.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/muta.md}
 ---
-## Vue d'ensemble
-*Nikah al-mut'a* est un mariage pour une durée déterminée en échange d'un paiement. Ahmad Amin rassemble une sélection des hadiths qui le concernent. {cite:duha-islam p.883-886}
+## Résumé
+Le mariage temporaire est un mariage permanent avec des frais. Ahmed Amin compila certains des hadiths qu'il contient. {cite:duha-islam p.883-886}
 
-## Points de vue
-**Le peuple de la Sunne : ** cela fut autorisé à certains moments par nécessité, comme lors des hadiths d'Awtas, de Khaybar et de la conquête de La Mecque, puis cela fut interdit. Umar confirma son interdiction, et le désaccord prit fin avec le consensus des quatre imams et des juristes des villes. {cite:duha-islam p.884-885}
+## Perspectives
+**Ahl al-Sunnah :** Elle fut autorisée à certains moments par nécessité, comme dans les hadiths d'Awta, Khaybar et la conquête de La Mecque, mais fut ensuite interdite. Umar confirma l'interdiction, et le différend fut résolu par consensus des quatre imams et experts juridiques de la région. {cite:duha-islam p.884-885}
 
-**La vision académique :** Ahmad Amin soutient que le sens évident des hadiths pris ensemble est qu'ils étaient autorisés en cas de nécessité puis interdits, et que les rapports d'Ibn Abbas, d'Ibn Mas'ud et d'Ali varient. {cite:duha-islam p.885}
+**Opinion académique :** Ahmad Amin estime que la signification apparente de la collecte des hadiths est que les hadiths sont autorisés lorsque nécessaire puis interdits, et que les récits d'Ibn Abbas, Ibn Mas'ud et Ali varient. {cite:duha-islam p.885}
 
-**L'Imami Shi'a :** il est raconté par Ali, al-Baqir et al-Sadiq qu'il est légal, et dans le *al-Kafi* d'al-Kulayni, il est raconté par al-Baqir qu'il est légal jusqu'au jour de la Résurrection. {cite:duha-islam p.885-886}
+**Imami chiite :** Il est raconté par Ali, Al-Baqir et Al-Sadiq que cela est permis, et dans Al-Kafi depuis Al-Baqir, c'est permis jusqu'au Jour du Jugement. {cite:duha-islam p.885-886}
+
+
+## Extrait du livre Al-Sallabi : Partie Une (pp. 251–300 à partir du fichier PDF)
+Ce livre cite Ali disant que le Prophète a interdit le mariage temporaire à l'époque de Khaybar {cite:sallabi-ali-vol1 p. 298}. (Les nouvelles lignes dans le scan sont floues ; l'image est vérifiée avant de se fier aux mots.)

@@ -2,12 +2,12 @@
 id: concept/mashru-al-mutadid-lil-maahad
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/concept/mashru-al-mutadid-lil-maahad.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/mashru-al-mutadid-lil-maahad.md}
 ---
-## Vue d'ensemble
-Al-Maqrizi rapporte que le calife [[person/al-mutadid|al-Mu'tadid billah]] (279–289 H) souhaitait construire son palais à al-Shammasiyya à Bagdad, et en agrandit la superficie après avoir estimé ce qu'il souhaitait. {cite:duha-islam}
+## Résumé
+Al-Maqrizi mentionna que le calife [[person/al-mutadid|Al-Mu'tadid Billah]] (279-289 H) Il avait l'intention de construire son palais à Al-Shamasiyah, Bagdad, mais agrandit son territoire après avoir anticipé ses souhaits. {cite:duha-islam}
 
-Lorsqu'on lui demanda, il répondit qu'il souhaitait y construire des maisons et des habitations, et placer à chaque endroit le chef de chaque métier ainsi que de chaque science théorique et pratique, et leur verser des allocations, afin que chaque chercheur puisse aller à la tête de ce qu'il choisissait et apprendre de lui. {cite:duha-islam}
+Lorsqu'on lui a demandé, il a dit qu'il voulait y construire des maisons et des résidences, organiser chaque lieu un leader pour chaque secteur ainsi que pour toutes les connaissances théoriques et pratiques, et répondre à leurs besoins de subsistance afin que chaque futur leader choisisse ce qu'il choisit et en retire. {cite:duha-islam}
 
-C'était une conception précoce d'une maison d'ensemble pour les sciences et les métiers, et elle ne fut jamais réalisée. {cite:duha-islam}
+C'était une vision initiale pour un bâtiment universitaire dédié aux sciences et aux métiers manuels, mais elle ne s'est jamais concrétisée. {cite:duha-islam}

@@ -2,56 +2,59 @@
 id: concept/mayyit
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/concept/mayyit.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/mayyit.md}
 ---
 ## Définition
-Dans le lexique, mayyit est celui qui a quitté la vie ; mayyit avec un y doublé est celui qui est dans l'état des morts mais pas mort. En droit, le mort est celui qui a quitté la vie, et le vivant est l'opposé. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15380} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15381}
+En linguistique, « décédé » signifie « le défunt », et « décédé » et « décédé » ont la même signification. « Al-mitt » avec shadda désigne quelqu'un considéré comme « mort » et non « décédé ». En terminologie, « décédé » désigne une personne décédée, et le vivant marqué par la vie est l'inverse. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15380} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15381}
 
-## Embrasser le visage et fermer les yeux
-Les Hanafis, Shafi'is et Hanbalis autorisent l'embrasse sur le visage des morts, citant le baiser du Prophète sur Uthman ibn Maz'un après sa mort et le baiser d'Abu Bakr. Al-Subki le recommande aux parents, et les Shafi'is le limitent aux morts justes. Tous s'accordent à dire qu'il est recommandé de fermer les yeux une fois la mort assurée. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15381} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15382}
+## Embrassant le visage des morts et fermant leurs yeux
+Les hanafites, les Shafi'i et les hanbalis autorisent l'embrasse sur le visage du défunt, au motif que le Prophète a embrassé Uthman ibn Maz'oon après sa mort, et qu'Abu Bakr a embrassé son visage. Al-Subki a recommandé cela pour la famille du défunt, tandis que les Shafi'i n'ont permis que la mort légitime du défunt. Les spécialistes du droit s'accordent à dire que la recommandation de fermer les yeux après la confirmation de la mort. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15381} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15382}
 
-## Éliminer l'impur et susciter le témoignage
-Les Hanafis recommandent de retirer une femme après l'accouchement et une personne en grande impureté de la présence des morts ; les Malikis recommandent de tenir les personnes menstruées et impures à l'écart lorsque la mort approche ; les Hanbali n'aiment pas qu'une personne menstruelle ou impure s'approche du corps. Les juristes divergent sur le fait d'exhorter les morts en disant qu'il n'y a pas de dieu d'autre que Dieu après la mort. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15382} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15383}
+## Éliminer la janabah et les menstruations ainsi que les saignements post-partum et endoctriner la personne décédée
+Le hanafite conseille explicitement que le défunt et le junub ne doivent pas être en présence du défunt, tandis que Malili conseille d'éviter les femmes menstruées, les menstruations post-partum et le junub lorsque des signes de décès apparaissent. Hanbal déteste approcher les femmes menstruées et les janabah qui sont décédés. Les juristes divergent sur l'enseignement du défunt après la mort selon lequel « Il n'y a pas d'autre dieu qu'Allah. » Certains le permettent, d'autres l'interdisent. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15382} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15383}
 
-## Lavage par une personne dans une impureté majeure ou menstruelle
-Les hanafites, les shhafi'is et les hanbalis permettent à une personne en impureté majeure ou menstruelle de laver les morts sans désapprouver, puisque l'objectif est la purification, ce que ces personnes peuvent atteindre. Les Malikis n'aiment pas se laver avec de la graisse si l'adoucissage l'échoue, et une opinion rapportée par Abu Yusuf n'aime pas une femme menstruelle qui lave les morts. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15383}
+## Laver les flancs et les menstruations des femmes pour les défuntes
+Hanafi, Shafi'i et Hanbal estiment qu'il est permis de laver la janabah ou les femmes menstruées sans antipathie, car l'objectif est la purification, atteinte par les deux. La communauté Malik déteste laver la janabah avec une certaine quantité d'huile si l'adoucissement cesse, et Abu Yusuf raconte qu'il est détesté que les femmes menstruées lavent les défunts. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15383}
 
-## Attacher la mâchoire et ramollir les articulations
-Tous s'accordent à dire que la mâchoire doit être attachée avec une large bande au-dessus de la tête afin que la bouche ne reste pas ouverte, et que les articulations doivent être ramollies avant lavage et enrouage. Les Hanbalis abandonnent l'adoucissement s'il peut casser les membres et provoquer des mutilations. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15383} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15384}
+## Serre la barbe et ramollit les articulations
+Les experts juridiques concordent avec la recommandation de lier la mâchoire du défunt avec une large bande au-dessus de la tête afin que la bouche ne reste pas ouverte, et il est conseillé d'adoucir les articulations avant de laver et de couvrir. Hanbalis conseille de laisser l'adoucissement si possible afin que les membres ne se cassent pas, ce qui cause des mutilations. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15383} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15384}
 
-## Retourner le corps vers la qibla
-Tous s'accordent à dire qu'il est recommandé de tourner le corps vers la qibla, mais ils diffèrent sur la manière dont il s'agit de la chose. Les Hanafis le posent sur son côté droit comme dans la tombe, ou sur le dos avec la tête légèrement relevée. Les Maliki utilisent le côté droit, puis le côté gauche, puis le dos. Les Shafi'is utilisent le côté droit comme dans la niche, puis le côté gauche, puis le dos. Les Hanbali utilisent le côté droit dans la vue de l'école plus solide, ou le dos. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15383} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15384} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15385}
+## Diriger le défunt vers Qibla
+Les juristes s'accordent sur la recommandation de diriger le défunt vers la qibla, mais divergent sur la manière dont : les Hanafis dirigent le défunt vers la droite comme dans la tombe ; si cela n'est pas possible, il doit s'allonger sur le dos et lever légèrement la tête. Les Maliks sont à sa droite, puis à gauche, puis à son dos. Les Shafi'is sont du côté droit, comme dans la tombe, puis à gauche, puis en position couchée. Les Hanbal sont du côté droit selon la vue correcte de l'école, ou allongés. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15383} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15384} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15385}
 
-## Couvrir le corps pendant le lavage
-Les juristes recommandent de couvrir le corps pendant le lavage, et diffèrent sur la partie à couvrir : les Hanafis couvrent l'awra lourd, les Malikis couvrent du nombril jusqu'au genou, les Shafis couvrent tout le corps avec un tissu léger sauf un en état de pèlerinage, et les Hanbalis couvrent du nombril au genou. Al-Qadi dit que le corps doit être lavé dans une chemise fine. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15384} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15385} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15386}
+## Protéger le défunt pendant le lavage
+Les experts juridiques recommandent de couvrir le défunt pendant le lavage, mais divergent quant à la taille à dissimuler : les hanafites couvre de larges parties intimes, les Maliki couvre la zone entre le nombril et les genoux, les Shafi'i couvre tout le corps avec des vêtements légers sauf interdiction, et les hanbalis couvre la zone entre le nombril et les genoux. Le juge a indiqué que les vêtements devaient être lavés avec des chemises fines. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15384} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15385} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15386}
 
-## Lire le Coran aux côtés des morts
-Les Hanafis et Malikis n'aiment pas lire le Coran à côté des morts avant de se laver ; les Hanbali recommandent de lire le chapitre de Ya Sin et le chapitre d'ouverture à côté des morts. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15386}
+## Lire le Coran à la mort
+Hanafi et Malik déclarent explicitement qu'ils n'aiment pas réciter le Coran sur les défunts après la mort et avant de les laver, tandis que Hanbal soutient qu'il est recommandé de réciter la sourate Yaseen et Al-Fatiha selon eux. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15386}
 
-## Lavage, voile, transport et enterrement comme tâches collectives
-La majorité considère que laver un musulman est une obligation collective, et il en va de même pour le voile, le transport et l'enterrement ; la manière de porter et le nombre de porteurs diffèrent. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15386}
+## Obligations communautaires : lavage, couverture, grossesse et inhumation
+Les experts juridiques s'accordent à dire que laver un musulman est une obligation collective selon la majorité, tout comme le couvrir, le porter et l'enterrer. Ils divergent d'opinion sur la méthode de transport et le nombre de porteurs, et les décisions concernant l'inhumation sont prises en fonction de leur lieu précis. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15386}
 
-## Exhumation et déplacement des morts
-Les juristes interdisent de creuser une tombe sauf pour une raison valable, comme un terrain ou un linceul pris illégalement ou des biens tombés dans la tombe. Les hanafis, les shhafi'is et les hanbalis interdisent dans tous les cas de déplacer un corps après l'inhumation ; les Malikis le permettent sous conditions. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15386} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15387}
+## Fouille de tombes et relocalisation des victimes
+Les experts juridiques ont convenu d'interdire l'excavation des tombes sauf pour des raisons et des fins légitimes, comme si le terrain ou le linceul est pris en charge ou si une propriété y retombe. Les Hanafi, Shafi'i et Hanbal interdisent absolument le transfert des corps après l'inhumation, et les Malili l'accordent sous certaines conditions. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15386} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15387}
 
-## Calomnie des morts
-La plupart des juristes estiment que quiconque calomnie les morts est passible de la peine de hadd. Les Hanafis attribuent la revendication aux parents linéaires dont la descendance est touchée ; les Malikis la donnent aux enfants, aussi profondément qu'ils soient, et au père, aussi haut qu'il soit, ensuite aux agnats ; les Shafi'is la donnent aux héritiers, avec des divergences sur qui ; les Hanbali accordent cette revendication au fils lorsque sa mère est calomniée après sa mort. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15387} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15388}
+## Jeter les morts
+La majorité des juristes soutiennent que quiconque jette les morts sera puni, et ils divergent sur la question de savoir qui a le droit de demander la punition : selon le hanafi, le principe et la branche sont ceux dont la lignée peut être calomniée ; selon Maliki, un enfant même s'il est jeune ; le père s'il est grand ; alors les héritiers ; selon les Shafi'i, il existe une divergence d'opinion dans la détermination des héritiers ; et selon Hanbali, un fils est le cas si sa mère est expulsée après sa mort. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15387} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15388}
 
-## Rasage et ongles
-Les juristes divergent sur le raser ou le peignage des morts, le tresser les cheveux d'une femme et la taille des ongles ; ces éléments sont traités selon leurs propres entrées. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15388}
+## Raser les cheveux des morts et leur tailler les ongles
+Les experts juridiques ont des règles détaillées concernant le rasage des cheveux du défunt, leur peignage ou la tresse des cheveux d'une femme, et ils diffèrent quant aux règles concernant la coupe des ongles ainsi que sur les détails spécifiés au lieu. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15388}
 
-## Fausse couche et prière à la mosquée
-Tous s'accordent à dire qu'une fausse couche qui crie est lavée et priée pour elle ; au-delà de cela, il y a une différence. Les Hanafi et les Malikis n'aiment pas amener les morts dans une mosquée pour y prier ; les Shafi'is et les Hanbalis le permettent. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15388} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15389}
+## Fausse couche et prières pour les morts dans la mosquée
+Les juristes s'accordent à dire qu'une fausse couche survient si le ghusl commence par une prière à ce sujet, mais il existe des divergences d'opinion sur d'autres sujets. Les hanafites et Malik n'aiment pas emmener les défunts à la mosquée pour prier pour eux, et les Shafi'i et les Hanbalis le permettent. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15388} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15389}
 
-## Pureté du corps
-La plupart des Hanafis considèrent que les morts deviennent impurs par la mort, à travers le sang qui coule ; certains disent que l'impureté est liée à l'état rituel, et Muhammad ibn Shuja' al-Thalji considère que le cadavre humain n'est pas rendu impur. Les Malikis (selon la vision adoptée), les Shafi'is (dans la vision plus saine) et les Hanbalis (dans la vision saine) tiennent le corps d'un humain pur, citant le verset sur l'honneur des enfants d'Adam. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15389} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15390}
+## La pureté du corps des morts
+La majorité des hanafites croient qu'une personne morte devient impure par le sang versé, et on dit que sa pureté est nouvelle. Les hanafites narrent un hadith selon lequel un croyant n'est ni innocent ni vivant ni mort, et Muhammad ibn Shuja' al-Thalji soutient qu'il n'est pas impur. Les Maliks d'Al-Mu'tamid, Shafi'i d'Al-Azhar et Hanbalis dans Sahih soutiennent qu'une personne décédée est purifiée, citant des versets honorant les enfants d'Adam. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15389} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15390}
 
-## Parties découpées du corps
-La plupart des juristes considèrent qu'une partie coupée à un humain domine l'ensemble. Les Hanafis gardent les cheveux non arrachés purs, tandis que l'os, les tendons, les dents et les ongles sont purs ; les Malikis gardent ces parties pures ; les Shafi'is et les Hanbali suivent la règle du tout. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15391}
+## Jugement sur ce qui est clair venant des humains
+La majorité des juristes soutiennent que ce qui est clair chez les humains est considéré comme la pureté ou l'impureté. Les hanafites considèrent que les cheveux qui ne sont pas arrachés purs sont des os, des nerfs, des dents et des ongles purs ; Maliki les considère comme purs selon la vision des religions ; Shafi'i les considère comme morts dans la pureté ; et Hanbal l'inclut entièrement. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15391}
 
-## Se laver et prier sur une partie d'un corps
-Les Shafi'is et les Hanbalis lavent et prient pour une partie trouvée des morts, citant des témoignages sur des os et des têtes à l'époque des Compagnons. Les Hanafis lavent et prient seulement lorsque plus de la moitié du corps est présente, et les Malikis ont besoin de deux tiers. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15391} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15392}
+## Laver ce qu'on trouve chez le défunt et prier pour lui
+Shafi'i et Hanbalis affirment que si une personne décédée est retrouvée, elle doit accomplir le rituel de lavage et de prière sur elle. Ils utilisent la prière d'Umar sur les os au Levant. Les hanafites précisent également que si une tête ou une fente est trouvée, on ne doit ni se laver ni prier dessus à moins que plus de la moitié ne soit présente. La communauté Malik affirme que moins des deux tiers du corps ne doivent pas être lavés. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15391} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15392}
 
-## Revendications concurrentes sur l'eau
-Lorsqu'une personne décédée, une personne en impureté majeure, une femme menstruée et une personne en impureté mineure partagent une eau qui n'est pas suffisante pour tous, le propriétaire a la première prétention. Là où l'eau est gratuite, les Hanafis donnent d'abord la priorité aux impures majeures, les Malikis donnent la priorité aux morts sur une personne vivante, et les Shafi'is donnent la priorité aux morts, comme acte final de pureté ; une vision d'Ahmad donne la priorité aux vivants. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15392} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15393}
+## La lutte entre les morts et les vivants
+Les juristes s'accordent à dire que si l'eau appartient à l'un d'eux, il a alors plus de droit de la recevoir. Si cela est permis, les hanafites déterminent entre la janabah (janab), les personnes nouvellement innovées et les personnes décédées. Dans Miliki, le défunt est préféré aux érudits de hadith vivants, et selon les Shafi'i, le défunt est préféré si l'eau est permise, car c'est la fin de la purification. Dans une narration d'Ahmad, les vivants sont priorisés. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15392} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15393}
+
+## Dans l'Encyclopédie du contenu islamique
+La carte indique que parmi les droits les plus importants à accomplir figurent ceux du défunt, et parmi les droits du défunt envers les musulmans figurent la lecture, le lavage, l'abattage, la prière pour lui, l'enterrement, ses condoléances, l'accomplissement de ses souhaits et la prise d'initiative pour rembourser ses dettes. {cite:islamenc 114/22444}

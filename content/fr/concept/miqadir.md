@@ -2,119 +2,122 @@
 id: concept/miqadir
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-status: draft
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/concept/miqadir.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/miqadir.md}
 ---
 ## Résumé
-Les miqadir sont des mesures : les moyens par lesquels une chose est appelée comptée, mesurées par le volume, le poids ou la longueur. Leurs quatre types sont volume (kayl), poids (wazn), longueur (dhar') et nombre ('adad). {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14857}
+Quantité est le pluriel de « maqdar », connu sous les noms de calculer, mesurer, mesurer ou mesurer. Le genre se compose de quatre types : mesure, poids, dura' et quantité. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14857}
 
-## Le sa' et le boue
-On considère que le sa' est constitué de quatre mudds, bien que les Hanafis diffèrent quant à la taille du mudd. La plupart des juristes considèrent que le sa' légal est le sa' plus petit de Médine ; Abu Hanifa considère qu'il s'agit du sa' de l'Irak. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14858} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14859}
+## Sa' dan Tide
+« sa » correspond aux quatre fournitures par consensus, et les hanafites diffèrent dans leurs estimations de longueur. La majorité des juristes s'accordent à dire que la loi sa' est la « sa » du peuple de Médine, qui est la plus petite, tandis qu'Abu Hanifa soutient que sa' légale est la « sa » de l'Irak. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14858} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14859}
 
-## Décisions qui utilisent la SA'
-Le sa' fixe le zakat al-fitr, l'expiation pour avoir délibérément rompu le jeûne du Ramadan, l'expiation pour le zihar, la rançon pour l'ihram, l'expiation pour rompre le jeûne comme excuse, l'entretien de l'épouse, et la quantité d'eau pour l'ablution. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14859}
+## La décision donnée à Sa'
+Ce livre concerne Sa' Zakat al-Fitr, l'expiation pour avoir rompu le jeûne pendant le Ramadan, l'expiation pour Zihar, la fidya pour Ihram, l'expiation pour avoir rompu le jeûne comme raison, l'entretien de l'épouse, et la quantité d'eau utilisée pour effectuer l'ablution. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14859}
 
-## L'Irak, Firaq, Qadah, Qurba, Qist, Qafiz et Qala
-L''araq est quinze sa'. Le faraq correspond à trois sa', soit seize ratls selon la vision hanbali ; pour le zakat sur le miel, Ibn Qudama donne dix faraqs et Muhammad ibn al-Hasan cinq. La qadah fait partie d'un sa'. Le qirba dépasse rarement cent ratls bagdadi. Le qist est un demi-sa'. Le qafiz est douze sa' selon al-Qalyubi. Le qullah contient deux cent cinquante ratls dans les écoles hanafite, shafi'i et hanbali et est nommé pour définir l'abondance d'eau stagnante. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14859} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14860} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14861} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14862}
+## Sueur, différence, coupe, nettoyage, justice, saut et rareté
+« Arq » équivaut à quinze sa''. La différence est de trois sa'', et on dit qu'elle est de seize livres selon Hanbali, et en zakat au miel, dix « ifra » selon Ibn Qudamah et cinq selon Muhammad ibn al-Hasan. La coupe fait partie de sa'. La poche (sachets d'eau) ne dépasse généralement pas cent livres de Baghdadi. Le qist est la moitié sa'. Qafiz fait douze sa' selon al-Qalyubi. Cette petite somme peut contenir deux cent cinquante livres selon Hanafi, Shafi'i et Hanbali, et est mentionnée dans le hadd de beaucoup d'eau stagnante. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14859} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14860} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14861} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14862}
 
-## Deux qullas et une eau abondante
-Les Shafi'is et les Hanbalis définissent l'abondance d'eau stagnante comme deux qullas, citant le hadith selon lequel l'eau de deux qullas ne porte pas d'impureté ; les Hanafis la définissent selon ce que l'observateur juge abondant, ou selon la question de savoir si l'impureté ne se propagerait pas d'un côté à l'autre selon la croyance, mesurée à dix coudées par dix. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14862} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14863}
+## Beaucoup de Qaltan et d'eau
+Shafi'i et Hanbali mesurent une grande quantité d'eau en deux qiwls, selon le hadith « Si l'eau est de deux qilah, elle n'apporte pas d'impureté », et les deux qiblas ne deviennent pas impurs lorsqu'ils rencontrent des impuretés. Les érudits hanafites la mesurent en fonction de ce que les observateurs pourraient exagérer, ou selon ce que l'impureté ne disparaîtra pas d'un bout à l'autre en supposant, et ils estiment la superficie à dix hasta multipliée par dix. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14862} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14863}
 
-## Le kurr, le kilaja, le makhtum et le mudd
-Le kurr fait soixante qafiz et ne comporte aucune décision. Le kilaja est une mesure irakienne. Le makhtum est le sa'. Le mudd représente un quart du sa' par accord, mais sa valeur ratl diffère : la majorité le considère comme un ratl et un tiers en mesure irakienne, les Hanafis deux ratls. Le mudd régit l'eau d'ablution, le zakat al-fitr et, pour certains juristes, l'entretien d'une épouse ; le hadith d'Anas que le Prophète a lavé avec un mudd est cité. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14863} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14864} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14865}
+## Al-Karr, Al-Kileja, Al-Mukhtoum, et Tide
+« Karr » représente soixante qafiz et n'est pas soumis à des décisions judiciaires. Kilajah est l'une des mesures en Irak. Le mot scellé est sa', ainsi nommé parce que les princes le scellaient. « Boue » correspond à un quart de sa selon le consensus, et l'estimation en livres varie ; la majorité dit que c'est un litre et un tiers en irakien, tandis que l'école hanafite détient deux livres. Les plus couramment associés au boud sont l'eau de wud, l'acte de rompre le jeûne et l'entretien des épouses selon certains juristes. Ils soutiennent le hadith d'Anas que le Prophète utilisait pour accomplir le wudu avec du mudd. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14863} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14864} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14865}
 
-## Zakat al-fitr, le mudi, le mikkuk et le wasq
-Pour le zakat al-fitr, un sa' de n'importe quel type listé est dû ; les Hanafis exigent un demi-sa', soit deux mudds, de blé. Le mudi est une mesure de la Syrie et de l'Égypte. Le mikkuk est un sa' et demi pour les Hanafis et Malikis, et deux et demi pour Abu 'Ubayd. Le wasq représente soixante sa', soit la charge d'un chameau, et fixe les seuils pour les récoltes et les fruits. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14865} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14866}
+## Zakat al-Fitr, Al-Madi (Muddi), navette et Wasq
+Dans la Zakat al-Fitr, un sa' de chaque type est obligatoire, et les Hanafis exigent une demi-sa' pour le blé, ce qui est considéré comme une punition. 'ma'di' est la mesure pour le Levant et l'Égypte, et on dit qu'elle dépasse quarante livres. 'Maqooq' est un sa' et demi selon les Hanafi et Maliki, et un sa' et demi selon Abu Ubaid. Wasq est soixante sa' pour le sa' du Prophète, qui est le fardeau pesant sur les chameaux, et concerne la détermination du zakat sur les cultures et les fruits. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14865} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14866}
 
-## Le wasq et le wayba
-La majorité des juristes fixa le seuil de zakat pour les récoltes à cinq wasqs, tandis qu'Abu Hanifa rend la zakat due sur toute quantité. Le wayba contient vingt-deux ou vingt-quatre mudds de la mesure du Prophète, ou trois kilajas ; un compte en fait une mesure égyptienne. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14867}
+## Al-Wasaq dan Al-Weibah
+Le nisab de la zakat sur les cultures selon la majorité est de cinq wasq, mais Abu Hanifa n'est pas d'accord et rend la zakat obligatoire pour les petites et les grandes quantités. « al-Wiba » est une mesure pouvant accueillir vingt-deux ou vingt-quatre ma'd par la maad du Prophète, soit trois kilos, et on dit qu'il s'agit de la mesure égyptienne. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14867}
 
-## Poids : dirham, dinar et ratl
-Le dirham, le dinar et le ratl sont les poids principaux ; les autres sont des multiples ou des parties de ces poids. L'istar fait six dirhams et demi ; l'uqiyya est de quarante dirhams, et Umar cita le hadith de la dot des épouses de douze uqiyyas et d'un nash. Un habba est un quarante-huitième d'un dirham, et lorsqu'il est utilisé seul, signifie un grain d'orge moyen. Par la majorité, un mithqal est soixante-douze grains et un dirham cinquante et un cinquième ; les Hanafis estiment le mithqal à cent grains et le dirham à soixante-dix. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14867} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14868} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14869}
+## Balances : Dirham, Dinar et Pound
+La norme la plus importante pour le poids est celle des dirhams, des dinars et des livres, et d'autres poids sont mentionnés en multiples ou en parties. L'istar est de six dirhams et demi, et l'once de quarante dirhams. Umar cite le hadith de la dot des épouses du Prophète, qui est de douze onces et d'une renifle. Un grain fait partie de quarante-huit dirhams, et si on en retire, c'est un grain moyen d'orge. Selon la majorité, Miqqal est soixante-douze grains, selon les hanafites cent grains, dirhams cinquante grains et cinq grains, et selon la vision hanafite, soixante-d'allonge. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14867} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14868} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14869}
 
-## Le ratl
-Le ratl de Bagdadi est la norme pour les juristes. La majorité le classe à 128 et quatre septièmes en dirhams ; les hanafis donnent 130 dans un rapport et 128 et quatre septièmes dans un autre ; les hanbali et les shhafi'is suivent ces derniers. Le ratl de Damascene est de six cents dirhams mais n'est utilisé que via celui de Bagdadi. Le sa' est de cinq ratls et un tiers pour la majorité et huit ratls pour les hanafis. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14869} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14870}
+## livre
+Le rial bagdadi est fiable, selon les spécialistes du droit, et la majorité estime cent vingt-huit dirhams et quatre septièmes d'un dirham ; Les hanafites disent cent trente dirhams dans une transmission et cent vingt-huit dans une autre. Shafi'i et Hanbal partagent la même opinion. Le Ratl de Damas est six cents dirhams, et personne n'estime, sauf selon Baghdadi. Sa', selon la majorité, est cinq litres et un tiers, et selon hanafi, huit livres. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14869} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14870}
 
-## Le ratl de Bagdadi selon les poids modernes
-La source indique que le ratl de Bagdadi pèse environ 381,6 grammes selon les poids modernes, et note qu'il s'agit d'une approximation. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14870}
+## La livre bagdadienne sur la balance moderne
+Les sources estiment la livre de Baghdadi, à l'échelle moderne, à environ trois cent quatre-vingt-un grammes six dixièmes de gramme, et notent que cette estimation est une estimation. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14870}
 
-## Tasuj
-Dans le lexique, le tasuj est un mot emprunté signifiant un district ou un quart d'un dang. Ibn al-Humam donne : le dang est de quatre tasujs, le tasuj de deux habbas, le habba de deux grains d'orge, et le mithqal est resté fixe depuis l'Antiquité. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14871}
+## Textiles
+En linguistique, « tasuj » est arabisé pour signifier « large » et un quart de danq. Selon les juristes, Al-Kamal ibn al-Hammam rapporte que danq se compose de quatre tasujat, tasuj de deux grains, et le grain de deux, et que le miqqal reste limité, sans augmenter ni diminuer. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14871}
 
-## Qafla
-La qafla est le dirham de la coutume à La Mecque, à Médine et dans le Hijaz. Certains juristes le considèrent plus petit que le dirham légal et d'autres plus grand ; Ibn 'Abidin le rapporte de six grains de moins que le dirham légal. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14871} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14872}
+## Verrouillage
+En linguistique, « qafla » signifie le poids du dirham, et en terminologie jurisprudentielle, c'est un dirham couramment utilisé à La Mecque, Médine et le Hijaz. Selon certains experts juridiques, il est plus petit que le dirham légal, tandis que d'autres le considèrent comme plus important. Ibn Abidin a rapporté que ce montant est six cheveux inférieur au montant légal. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14871} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14872}
 
-## Qamha
-Le qamha, un grain de blé, est utilisé par les juristes pour son poids, égal à celui d'un grain d'orge moyen, et constitue une norme pour les poids plus importants tels que le dirham et le dinar ; un quart d'un qirat selon un témoignage. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14871}
+## Blé
+En termes jurisprudentiels, le blé correspond à son poids, et c'est une mesure de poids plus lourde que ses peseurs, tels que les dirhams ou les dinars. Son poids est égal au poids d'un grain d'orge moyen, et on dit qu'il est d'un quart de carat. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14871}
 
-## Qintar
-Le qintar est un poids important dont les valeurs lexicales varient (quatre mille dinars, cent hommes, ratls, mithqals ou dirhams, ou quarante uqiyyas d'or). Un hadith attribué à Ubayy ibn Ka'b le donne comme 1 200 uqiyyas, qu'Ibn Kathir appelle munkar et juge plus probablement une phrase d'Ubayy ; Ibn 'Atiyya qualifie cette figure de la plus solide. Les juristes utilisent le qintar pour exprimer l'abondance, comme le fait le Coran dans la sourate al-Nisa'. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14871} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14872}
+## Quintal
+Le Qantar en langue est la norme, et il existe de nombreuses opinions parmi les linguistes à ce sujet : quatre mille dinars, ou cent mann, ou une livre, ou un miqqal, ou un dirham, ou quarante onces d'or, ou mille deux cents dinars. Il existe un hadith attribué à Abu ibn Ka'b qui fut affaibli par Ibn Kathir et préférait être utilisé comme waqiyah, et Ibn Atiyyah déclara que c'est l'opinion la plus authentique, malgré les différences d'onces entre les pays. Les juristes mentionnent le quntar pour indiquer l'abondance, comme mentionné dans la sourate An-Nisa. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14871} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14872}
 
-## Qirat
-Le qirat est un petit poids qui varie selon le lieu. Pour les Hanafis, c'est un quatorzième de dirham ou un vingtième de dinar, équivalent à cinq grains d'orge ; le dinar est de vingt qirats et le dirham de quatorze. Les Malikis le fixent plus bas ; les Shafi'is le considèrent comme trois grains d'orge, le dirham étant seize et quatre cinquièmes en qirats (ou quatorze, selon un autre point de vue). Les juristes n'attachent aucune décision directe au qirat. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14872} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14873}
+## Rouille
+En termes de langue, le qirat est une petite quantité qui varie selon le pays. Selon les hanafites, il fait partie de quatorze parties de dirhams, ou une partie de vingt dinars, soit le poids de cinq pièces, un dinar de vingt qirats et un dirham de quatorze. Selon Maliki, ce montant est inférieur à cela, selon les Hanafis, et selon Shafi'i, trois orges et un dirham correspondent à seize qirats et quatre cinquièmes, certains disent quatorze. Les experts juridiques n'attribuent pas directement les décisions juridiques aux qirat. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14872} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14873} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14873}
 
-## Mithqal
-Le mithqal dans l'usage des juristes est le poids d'un dinar d'or : un dirham et trois septièmes d'un dirham, donc sept mithqal font dix dirhams. Al-Shirbini soutient que le mithqal n'a pas changé à l'époque de l'ignorance ni dans l'islam et équivaut à soixante-douze grains d'orge moyens. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14873} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14874}
+## Lourd
+En terminologie juridique, le mithqal correspond au poids d'un dinar or, soit un dirham et trois quarts d'un dirham, et chaque sept mithqil représente dix dirhams. Al-Sharbini Al-Khatib a déclaré que le miqal n'a pas changé ni avant l'islam ni l'islam, et qu'il se composait de soixante-douze grains d'orge moyens. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14873} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14874}
 
-## Homme
-Pour les Haafi, un homme correspond à deux ratls bagdadi. Les Shafi'is distinguent un petit homme de deux ratls et un grand homme de six cents dirhams. Les juristes utilisent cet homme comme référence pour d'autres mesures telles que le wasq et le ratl, et non pour les décisions directes. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14873}
+## Qui
+Dans la terminologie hanafite, la manne correspond à deux livres de Baghdadi, et la division Shafi'i en petits est de deux livres de Baghdadi, et la grande est de six cents dirhams. Les experts juridiques ne prennent pas de décisions directes sur le manna, mais le désignent plutôt comme critères pour d'autres montants tels que wasq et ratl. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14873}
 
-## Nash
-Le nash est de vingt dirhams, soit un demi-uqiyya. Un hadith rapporté par Abu Salama explique que la dot des épouses du Prophète était de douze uqiyyas et d'un nash, soit cinq cents dirhams. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14874}
+## Niche
+En langage, « nish » signifie vingt dirhams, soit une demi-once, et d'autres encore. La source cite un hadith d'Abu Salama qui demanda à Aïcha la dot du Prophète pour sa femme, affirmant que la dot est de douze uqiyyah et nish, soit cinq cents dirhams. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14874}
 
-## Nawa
-Le nawa, dans le lexique, vaut vingt ou dix, ou en or cinq dirhams ou quatre dinars, selon divers témoignages. Les juristes divergent sur sa valeur car ils lisent différemment le hadith d'Anas à propos d'Abd al-Rahman ibn 'Awf qui se maria sur le poids d'un nawa d'or. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14874} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14875}
+## Noyau
+En termes de langue, les haricots comptent vingt ou dix, et pour l'or, on estime qu'ils sont cinq dirhams ou quatre dinars selon certaines opinions. Les juristes divergent dans leurs estimations techniques car l'interprétation du hadith d'Anas diffère de celle d'Abdur Rahman ibn Awf lorsqu'il s'est marié selon le motif de la perle d'or. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14874} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14875}
 
-## Longueurs et superficies
+## Longueur et superficie
 
-## Doigt (isba')
-Le doigt est une mesure de longueur égale à la largeur de six grains d'orge moyens posés côte à côte ; un grain d'orge correspond à six poils de mule. Selon la mesure moderne, la source indique environ 1,925 cm. Les juristes n'y attachent aucune règle mais l'utilisent pour mesurer le poing et le coudé. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14874} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14875}
+## doigt
+En termes juridiques, un doigt a la même longueur que la largeur de six poils moyens, et un poil correspond à six poils d'âne. Les mesures modernes estiment un doigt à environ 1 925 centimètres selon les estimations des sources. Les experts juridiques ne prennent pas de décisions sur les doigts, mais en font la norme pour les poignées et les bras. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14874} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14875}
 
-## Fathom (ba')
-La brasse est l'espace entre les mains tendues. Les Hanafis la considèrent comme quatre coudées, les Malikis comme deux. Les juristes n'y attachent pas de jugements mais l'utilisent pour des fractions de coudée, le mile et le farsakh. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14875} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14876}
+## Vendeur
+En langage, « ba » désigne la distance entre les mains si l'on l'étend. Selon les hanafis, quatre coudées, et selon les Maliki, deux coudées. Les juristes n'établissent pas de décisions, mais ne les mentionnent qu'en multiples d'une coudée, de la partie du mile, et de farsakh. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14875} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14876}
 
-## Barid
-Le baride est composé de quatre farsakhs, ou, dans une vision malikie faible, de deux. Lexiquement, il fait douze miles. La plupart des juristes relient le parcours juridique qui accorde les licences à la distance, et le considèrent comme quatre barides. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14875}
+## Publications
+En terminologie juridique, le terme « farsakh » correspond à quatre farsakh, et selon la vision privilégiée de Maliki, cette langue se compose de douze farsakh. La majorité des juristes associent les déplacements comme une désignation par la distance, qu'ils considèrent comme quatre « farsakh ». {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14875}
 
-## Jarib
-Le jarib est une mesure de surface, généralement considérée comme faisant trois mille six cents coudées carrées. Les Hanafis prennent soixante par soixante coudes par coudée de Kisra ; les Malikis soixante par soixante coudes par hachime ; les Hanbalis dix qasabas par dix. Le jarib fixe le kharaj sur la terre : pour les Hanafis un qafiz et un dirham par jérab cultivable ; pour les Malikis, quarante-huit dirhams sur les terres de blé, vingt-quatre sur l'orge et six sur les dattes ; pour les Shafi'is, un dirham pour l'orge et quatre pour le blé, suivant Uthman ibn Hunayf ; pour les Hanbalis, un dirham et un qafiz sur les terres semiées. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14876} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14877}
+## follicule
+Jrib est une mesure de superficie, et selon les juristes généralistes, sa superficie est de trois mille six cents coudées. Selon les hanafites, sa superficie est de soixante coudées sur soixante coudées avec un coudé de Kisra ; selon Maliki, soixante fois soixante coudées selon la coudée hachémite ; selon Hanbali, dix qasbah par dix ; et qasbah six coudées. Les juristes déterminent le montant de l'impôt imposé sur la terre. Selon les hanafites, un dirham et un dirham par jerib adapté à l'agriculture ; l'école Maliki, quarante-huit dirhams pour un pot d'orge ; selon Shafi'i, deux dirhams pour un grain d'orge et quatre pour un pot de blé ; et selon Hanbali, un dirham et un waf pour une tige de récolte. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14876} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14877}
 
-## Khatwa (step)
-Une khatwa mesure un quatremillième de mile, selon la vision shafi'i, et trois pieds. Les juristes l'utilisent rarement pour rendre des décisions ; un cas : un homme qui quitte sa ferme au-delà des maisons à seulement cinquante pas peut effectuer le tayammum et prier sur sa monture. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14877} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14878}
+## Étapes
+Dans la terminologie des experts juridiques, une marche correspond à une partie de quatre mille miles, alors que selon les Shafi'i, une marche correspond à quatre mille pas, et une marche à trois pieds. Les experts juridiques ne prennent des décisions que latéralement. Par exemple, toute personne qui se rend sur son terrain et quitte un bâtiment est autorisée à effectuer le tayammum et à prier sur une monture, même si ce n'est que cinquante pas. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14877} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14878}
 
-## Dhira' (coude)
-La coudée va du coude jusqu'au bout des doigts. Les juristes comptent plusieurs coudées de différentes longueurs : al-Mawardi en liste sept (al-qadiya, al-yusufiya, al-sawda', le petit Hashimi ou Bilaliya, le plus grand Hashimi ou Ziyadiya, l'Umariya et le Mizaniya), chacun mesuré par rapport au coudé noir. Les Hanafis préfèrent le coudite du tissu de coton, sept poings, ou six poings et un doigt ; les Malikis comptent trente-six doigts, et certains en comptent vingt-quatre ; les Shafi'is vingt-quatre. Les Hanafis utilisent la coudée pour l'abondance d'eau de dix par dix coudées et pour la distance qu'une femme doit se tenir d'un homme lors de la prière de la congrégation. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14878} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14879} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14880}
+## bras
+En langage, le bras s'étend du coude jusqu'au bout du doigt, et en terminologie juridique, ce bras est une mesure de longueur avec différents types. Al-Mawardi en énumère sept : Qadiya, Yusufiya, Al-Sawda, Petit-Hachémite (Al-Bilaliyyah), Grand Hachimite (Ziyadiya), Umariyya et Al-Mizna, et il détermine la longueur de chacun par rapport au noir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14878} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14879}
 
-## Shibr (span)
-L'envergure est d'un demi-coudite, douze doigts. Il est utilisé pour juger la hauteur d'un tumulus funéraire, la longueur du vêtement d'une femme et, selon une vision hanafite, la profondeur de l'eau stagnante. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14880} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14881}
+Les juristes divergent quant à la hasta utilisée pour estimer la mesure juridique. Les hanafites choisissent le kerbas de coudée, qui est de sept coups, tandis que certains disent six coups de poing et un doigt debout, et ce que certains considèrent comme la goutte de chaque ville. Maliki considère cela comme trente-six doigts, Ibn Habib vingt-quatre, et Shafi'i vingt-quatre doigts. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14879}
 
-## Sha'ra (cheveux)
-Au sens simple, la sha'ra est le poil d'un mulet, d'un sixième de la largeur d'un grain d'orge par accord ; il fait partie du doigt et du coudé. Les juristes n'y attachent pas directement de jugements. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14880} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14881}
+Parmi les règles concernant le « dhira » selon les hanafites, la quantité d'eau n'est pas dix fois dix, ce qui signifie dix adhra multiplié par dix, et des érudits ont ensuite émis des fatwas à ce sujet. Parmi elles figure le nombre qui doit être séparé entre hommes et femmes priant en congrégation si cela ne devient pas un obstacle. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14880}
 
-## Sha'ira (grain d'orge)
-Le grain d'orge est une norme pour les longueurs selon sa largeur et pour les poids selon sa masse ; le grain moyen avec les extrémités coupées est désigné. Six poils de mulet en font la largeur. C'est la norme pour le dirham, le mithqal et le qirat, et les juristes mentionnent l'orge comme aliment en zakat pour les cultures, le zakat al-fitr et l'entretien. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14881} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14882}
+## pouce
+En terminologie juridique, la portée est d'un demi-coudé, soit douze doigts. Son estimation apparaît dans plusieurs décisions, telles que l'inhumation de tombes, le déversement des vêtements féminins avec l'étendue ou la coudée, et la mesure de la profondeur de l'eau stagnante selon la vision hanafite. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14880} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14881}
 
-## Ushayr
-L'ushayr est un lotissement un qasaba par un qasaba, soit trente-six coudées et un dixième du qafiz. Les juristes le mentionnent parmi des fractions du coudé, le qasaba, le jarib et le qafiz, sans jugement propre. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14882}
+## Cheveux
+En terminologie juridique, les cheveux sont appelés poils d'âne, qui sont des poils d'âne, qui font un sixième de la longueur des cheveux selon l'accord et font partie des doigts et des bras. Les experts juridiques ne prennent pas de décisions directes à ce sujet. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14880} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14881}
 
-## Ghalwa
-Le ghalwa correspond à la portée d'un tir de flèche, variant de trois cents à quatre cents coudeurs, soit vingt-cinquième d'un farsakh. La vue hanafite la plus solide est de trois à quatre cents coudées. Un chercheur d'eau pour le tayammum doit chercher jusqu'à la portée d'un ghalwa, et un établissement n'est laissé derrière que s'il se trouve à plus d'un ghalwa de la ville. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14882} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14883} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14884}
+## Cheveux
+En mesure légale, l'orge est un grain, qui est une mesure de longueur en termes de largeur et de poids. Ce qu'on entend, c'est l'orge moyenne dont la tête est coupée et la largeur de six ânes. C'est la norme pour les dirhams, miqqal et qirat. Ibn Abidin mentionne que les dirhams légaux consistent en soixante-dix d'orge en dirhams de zakat, et selon Al-Sharbini Al-Khatib, les dirhams sont cinquante grains et cinq grains. Les juristes ne statuent pas de décisions concernant l'orge, mais mentionnent l'orge comme nourriture de valeur financière en zakat concernant les cultures, la charité al-fitr et les dépenses. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14881} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14882}
+
+## Couple
+En terminologie juridique, « ashir » désigne la surface de l'alang-alang dans l'alang-alang, et l'alang-alang est de six coudes, soit trente-six coudes, soit un dixième du qafiz. Les experts juridiques ne prennent pas de décision directe à ce sujet, mais le mentionnent plutôt entre le multiplicateur du coudé, l'alang-alang, la poche ainsi que le qafiz. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14882}
+
+## Colle
+En termes de langue, « ghalwa » signifie tirer une flèche aussi loin qu'elle peut atteindre, et on dit qu'il fait trois cents à quatre cents, et qu'il fait partie de vingt-cinq farsakh. Parmi les juristes, il existe diverses opinions, la plus correcte étant l'école hanafite : de trois cents hasta à quatre cents coudes. Certains mentionnent que quelqu'un qui pratique le tayammum doit demander une eau équivalente à un gulwa, et l'enterrement est autorisé si la distance entre lui et l'Égypte est inférieure à un ghalwa. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14882} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14883} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14884}
 
 ## Farsakh
-Le Farsakh fait trois miles. La majorité fixe le trajet légal en délivrant la licence des concessions à seize farsakhs, soit quarante-huit miles. Les Hanafis comptent par étapes plutôt qu'en farsakhs, car le farsakh varie selon la route. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14883} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14884}
+En terminologie juridique, Farsakh est de trois miles. La majorité des juristes estiment la distance confirmée pour l'autorisation à seize farsakh, soit quarante-huit miles. Ils ne sont pas d'accord avec les hanafites et considèrent les étapes du farsakh, car farsakh varie selon l'itinéraire. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14883} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14884}
 
-## Qabda (poing)
-Le poing est constitué de quatre doigts serrés ensemble, une partie du coudé et un multiple du doigt. Les juristes l'utilisent rarement pour les jugements ; dans l'excusation pour avoir enfreint les règles de l'ihram, une poignée de nourriture est donnée pour une violation d'une heure et une demi-sa' pour une période plus longue. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14883} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14884}
+## Prise
+En terminologie juridique, le poing est le fait de quatre doigts reliés à partir du majeur de la main d'une personne, qui fait partie du bras et est deux fois plus grand qu'un doigt. Les experts juridiques mentionnent rarement le mot « poing » dans leurs décisions. Parmi les exemples, on retrouve l'expiation pour avoir enfreint les règles de l'Ihram : si un pèlerin le porte moins d'une journée, il offre une demi-sa' en guise de charité, et moins d'une heure, une poignée de nourriture. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14883} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14884}
 
-## Qadam (pied)
-Le qadam est le pied. Les juristes l'utilisent comme unité de distance, une partie du coudé et du mile ; Al-Maqdisi attribue douze mille pieds au mile. Les juristes considèrent le pied comme un membre en représailles, punitions discrétionnaires, ablutions, bain et tayammum. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14884} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14885}
+## jambe
+Le pied chez l'homme est ce que l'homme marche sur le sol, et c'est un trait féminin. Les juristes peuvent utiliser le pied comme unité pour mesurer la distance, le considérant comme faisant partie du bras et de l'inclinaison, tandis que l'inclination, selon les habitants de Jérusalem, est de douze mille pieds. Les juristes mentionnent la règle du pied comme membre du qisa, ta'zir, wudu, ghusl et wudu sec. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14884} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14885}
 
-## Qasaba (baguette)
-La qasaba correspond à dix coudées dans le lexique, et dix qasabas forment un ashal ; un ashal multiplié par une qasaba est un qafiz. Les juristes attribuent le qasaba à six coudées et un tiers (al-Umayra), six coudées (al-Mawardi), ou six coudées de la cousue d'Umari (Ibn Muflih). La qasaba fait partie du jarib : le jarib fait dix qasabas par dix. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14884} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14885}
+## Kasbah
+En linguistique, la kasbah est appelée dix coudées, et chaque dix qasbah est appelée ashla, et « ashl » est multipliée par qasbah qafiz. En terminologie firi, la qasbah correspond à six adhra' et deux tiers d'un coudé selon Umaira, six adhra' selon Al-Mawardi, et selon Ibn Muflih, six coudées par coudite Umariyyy. Une kasbah fait partie d'un follicule ; furie est dix qasbah multipliée par dix. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14885} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14884}
 
-## Marhala (scène)
-La marhala est la distance parcourue par un voyageur en une journée. Les juristes la fixent par la distance et le temps. La majorité considère qu'une marche d'une journée d'un voyageur modéré, ou une marche nocturne avec des animaux chargés, est une seule étape, et le parcours légal en deux étapes : seize farsakhs, quatre barides ou quarante-huit miles. Les Hanafis comptent trois étapes, et pour eux la règle est le temps, pas la distance. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14885} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14886}
+## Stage
+En langage, une étape est la distance parcourue par un voyageur en une journée. Les spécialistes du droit tentent de la définir en fonction de la distance et du temps ; selon la majorité, c'est un trajet d'une journée complète modéré ou d'une nuit avec de mouvements intenses d'animaux, alors que selon Hanafi, un trajet d'une journée est l'un des jours les plus courts de l'année. La majorité estime que les deux étapes sont seize farsakh, quatre farsakh ou quarante-huit miles, tandis que selon Hanafi, trois étapes. On dit que les étapes sont six farsakh dans les fatwas. Ces étapes sont associées à des voyages qui confirment des concessions, telles que le raccourcissement et la fusion. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14885} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14886}
 
-## Mile (mil)
-Dans le lexique, le mile est aussi loin que l'œil peut voir ; les anciens le considèrent comme trois mille coudées et les modernes comme quatre mille. Le différend concerne la coudée, pas le mile. Dans l'usage des juristes, les Hanafis prennent quatre mille coudées, les Malikis trois mille cinq cents (ou deux mille selon Ibn Habib), les Shafi'is quatre mille pas, et les Hanbalis six mille coudes hashimies, soit douze mille pieds. Le mile fixe le parcours légal et la distance depuis l'eau pour les Hanafis : un mile pour les Hanafis, deux pour les Malikis, un demi-farsakh pour certains Shafi'is. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14886} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14887}
+## Tilt
+En linguistique, milli est la longueur de vue du sol ; selon les anciens, trois mille coudées, et chez les gens modernes, quatre mille coudes. La divergence d'opinion concerne le dra'a, pas la pente. Dans la terminologie des juristes : selon les hanafites, quatre mille coudes ; selon le Maliki, trois mille cinq cents coudées selon la vision correcte ; selon les Shafi'i, quatre mille pas ; et selon Hanbali, six mille coudées avec le bras. Mil est considéré comme la distance parcourue, et la distance par rapport à l'eau est autorisée pour le tayammum. Selon les hanafites, cette distance correspond à l'inclinaison, selon le Maliki, l'inclination, et selon certains Shafi'is, la moitié farsakh. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14886} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14887}

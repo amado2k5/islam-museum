@@ -2,30 +2,30 @@
 id: concept/mawizaj
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/concept/mawizaj.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/mawizaj.md}
 ---
 
 ## Nature et sélection
-Le raisin des montagnes, un grain noir ridé semblable au pois chiche noir {cite:canon-ibn-sina-print-v1 p.564}.
+Raisins secs de montagne, graines noires qui s'enroulent comme des pois chiches noirs {cite:canon-ibn-sina-print-v1 p.564}.
 
 ## Tempérament
-Chaud et sec au troisième degré {cite:canon-ibn-sina-print-v1 p.564}.
+Classe trois chaude et sèche {cite:canon-ibn-sina-print-v1 p.564}.
 
-## Actions et propriétés
-Brûlant, mangeant, aigu et âcre {cite:canon-ibn-sina-print-v1 p.564}.
+## Verbes et propriétés
+Elle brûle, elle mange, elle devient seule et solitaire {cite:canon-ibn-sina-print-v1 p.564}.
 
-## Usages cosmétiques
-Il tue les poux, surtout avec l'arsenic {cite:canon-ibn-sina-print-v1 p.564}.
+## Ornements
+Ce médicament tue les poux, surtout avec l'arsenic. {cite:canon-ibn-sina-print-v1 p.564}.
 
 ## Plaies et ulcères
-Avec de l'arsenic ou seul, sur croûte et détartrage {cite:canon-ibn-sina-print-v1 p.564}.
+Avec de l'arsenic ou seul, sur des écailles et des écailles {cite:canon-ibn-sina-print-v1 p.564}.
 
-## Tête, oreilles et dents
-Il est mâché de sorte que le mucus et l'humidité s'écoulent du cerveau ; bouilli dans du vinaigre, il est utilisé comme rinçage pour les maux de dents et l'humidité des gencives, et avec du miel il guérit les plaies de bouche {cite:canon-ibn-sina-print-v1 p.564}.
+## Orgue de tête
+Mâché pour éliminer le mucus et l'humidité du cerveau ; bouilli avec du vinaigre et utilisé comme rinçage pour traiter les maux de dents et l'humidité des gencives, et avec du miel, ce remède guérit les plaies de bouche. {cite:canon-ibn-sina-print-v1 p.564}.
 
-## Digestion et organes de nutrition
-Donnée avec l'eau de qaratin, elle provoque un chyme collant de vomi ; la quantité indiquée n'est pas copiée ici {cite:canon-ibn-sina-print-v1 p.564}.
+## Organes d'alimentation
+Lorsqu'on l'administre avec de l'eau provenant des deux continents, cela provoque le vomissement de la personne sous forme collante ; la quantité mentionnée ici n'est pas copiée {cite:canon-ibn-sina-print-v1 p.564}.
 
 ## Organes excréteurs
-La boire est dangereux, car elle ulcére la vessie ; avec des correcteurs et dans une mesure modérée, le livre indique qu'elle l'a purifiée {cite:canon-ibn-sina-print-v1 p.564}.
+La boire est dangereuse car elle provoque des ulcères d'estomac ; avec une correction modérée, le livre indique qu'elle les purifie {cite:canon-ibn-sina-print-v1 p.564}.
