@@ -2,10 +2,25 @@
 id: place/hijr
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/place/hijr.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/place/hijr.md}
 ---
-## Özet
-El-Hijr, Suriye güzergahı üzerinde yer alan ve İbn Battuta'nın seyahat günlüğünde bahsettiği Thamud'un kalıntılarını barındıran bir yerdir. {cite:rihla-ibn-battuta-1958}
 
-Koordinatlar, aynı isme sahip modern bir kasabaya karşılık gelmektedir; bu tanımlamayı doğrulamak için ek bir kaynak gereklidir.
+## الخلاصة
+الحجر موضع ديار ثمود في وادي القرى بين المدينة والشام، زاره ابن بطوطة في طريقه من تبوك فرأى دياراً منحوتة في صخر أحمر وعتبات منقوشة وعظاماً ناثرة، وبين الجبلين مسجد ناقة صالح.
+
+## Konum ve bağlam
+ترد الحجر في رحلة ابن بطوطة على بعد خمسة أيام من مفارقة تبوك، وفي معجم البلدان بوصفها اسم ديار ثمود بوادي القرى، وفي مروج الذهب للمسعودي بوصفها منزلاً نزلته ثمود بين الشام والحجاز. وهي اليوم تعرف بمدائن صالح، والسجل يأخذ هذا التعريف.
+
+## Metinlerde
+يقول ابن بطوطة: «فى الخامس من أيام رحيلهم عن تبوك يصلون إلى بئر الحجر حيجر ثمود وهى» ذات ماء كثير لا يقربه أحد، تقليداً لفعل النبي في مسير تبوك {cite:rihla-ibn-battuta-1958 p. 69}.
+ويرى فيها: «ديار عود فى جبال من الصخر الأحمر منحوتة» بعتبات منقوشة يُظن رآها حديثة الصنعة، وعظامهم ناثرة في داخل البيوت، وبين الجبلين مسجد ناقة صالح {cite:rihla-ibn-battuta-1958 p. 69}.
+ويقول ياقوت: «اسم ديار ثمود بوادي القرى بين المدينة والشام، قال الإصطخري: الحجر قرية» {cite:mujam-al-buldan-sader-1995 2 p.220}.
+ويقول المسعودي في مروج الذهب: «وكانوا ينزلون الحجر بين الشام والحجاز،» {cite:muruj-al-dhahab}.
+
+## ملاحظات للمحققين
+- في مسح الرحلة «حيجر ثمود» و«ديار عود» و«يظن رائها» حروف مشوهة من النسخ الضوئي؛ المعنى العام واضح والسياق يثبته.
+- ياقوت ينقل عن الإصطخري أن الحجر قرية صغيرة قليلة الناس فيها عيون بين جبال كانت ديار ثمود؛ ونسبه إلى وادي القرى بين المدينة والشام.
+- المسعودي يجعله منزلاً نزلته ثمود بين الشام والحجاز، ويوافقه الموضع الجغرافي العام.
+- إحداثيات السجل تطابق بلدة اسمها الحجر قريبة من الموقع الأثري؛ هذا تأييد جغرافي لا نصي.

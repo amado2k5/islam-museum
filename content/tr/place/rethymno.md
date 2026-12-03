@@ -2,11 +2,11 @@
 id: place/rethymno
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/place/rethymno.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/place/rethymno.md}
 ---
-## Özet
-Rethymno, Yunanistan'ın Girit adasında bir şehirdir ve bu sayfa Alman kataloğunda kaydedilenlere dayanmaktadır.
+## Genel Bakış
+Rethymno, Yunanistan'ın Girit adasında bir şehirdir ve bu sayfa Alman haritasında kaydedilenlere uygundur.
 
 ## Alman Arkeoloji Enstitüsü kataloğunda
-Alman Arkeoloji Enstitüsü kataloğunda bu alan 2764408 numarasıyla kaydedilir ve tercih edilen adı "Rhethymnon" [Almanca]dır; bu da onu arkeolojik alan ve nüfuslu bir yer olarak sınıflandırır; dizide ise "Rethymno (Bölgesel Bölge) adlanır" ve bu bir idari birimdir. Diğer isimler arasında "Resmo" [Türkçe], "Ρέθυμνο" [Yunanca], "Rhithymna" [Latince] bulunur. Kayıtları şu tanımlayıcıları taşır: Geomes 254352, Pleiades 590028, Alman Ulusal Kataloğu (GND) 4274296-1. {cite:idai-gazetteer 2764408}
+Alman Arkeoloji Enstitüsü iDAI.gazetteer (numara 2764408), bu yeri tercih edilen "Rhethymnon" (Almanca) isimiyle kaydeder; arkeolojik alan ve yerleşim yeri olarak sınıflandırılmıştır; hiyerarşideki ana adı "Rethymno (Bölgesel Bezirk)"dir ve bu idari bir birimdir. Diğer isimler arasında "Resmo" [Türkçe]; "Ρέθυμνο" [Yunanca]; "Rhithymna" [Latince] bulunmaktadır. Tanımlayıcılar GeoNames 254352, Pleiades 590028, GND 4274296-1'dir. {cite:idai-gazetteer 2764408}

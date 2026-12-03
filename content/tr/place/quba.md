@@ -2,17 +2,20 @@
 id: place/quba
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/place/quba.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/place/quba.md}
 ---
 
 ## Özet
-Şehrin güney ucundaki bir köy, Peygamber'in Hicret'ten döndükten sonra kaldığı bir köy, 8 Rebi'l-Awwal yılında, 1 Hicri yılının 8 Rabibül-Avvel'ine, yani 23 Eylül 622 {cite:mubarakpuri-raheeq p.170}-ye) tarihine karşılık gelir.
+Şehrin güney ucundaki bir köy, Peygamber'in hicretten sonra, 1 Hicri yılının 8 Rabi'al-Awwal Pazartesi günü kaldığı ve 23 Eylül 622 M.S. tarihine karşılık gelmektedir. {cite:mubarakpuri-raheeq p.170}.
 
 ## Konaklama
-Peygamber, İbn İşak'ın rivayetine göre Kuba'da dört gün kaldı — yazarın seçtiği rivayete göre — ve Buhari'de yirmi dört gece, birkaç onda bir on dört gün — ardından Cuma {cite:mubarakpuri-raheeq p.172} Medine'ye gitti.
+Peygamber, İbn İshaq'ın rivayetine göre Kuba'da dört gün kaldı — ve Buhari'de yirmi dört gece, birkaç onda bir on dört gün — sonra Cuma günü Medine'ye gitti {cite:mubarakpuri-raheeq p.172}.
 
-Orada Kube Camii'ni kurdu ve orada namaz kaldı; bu, peygamberlikten sonra dindarlık üzerine kurulan ilk cami oldu {cite:mubarakpuri-raheeq p.172}. Peygamber [[person/kulthum-ibn-al-hidm|, en güvenilir olan Kultum bin el-Haddam]]'a inmiş ve söylendiği gibi Sa'd ibn Khaythama {cite:mubarakpuri-raheeq p.171}.
+Orada Quba Camii'ni kurdu ve orada namaz kaldı; bu, peygamberlikten sonra dindarlık üzerine kurulan ilk camidi {cite:mubarakpuri-raheeq p.172}. Ve peygamber iniş etti [[person/kulthum-ibn-al-hidm|Kultum bin el-Haddam]] — ve o en güvenilir — ve söylendiği Saad bin Khaythama {cite:mubarakpuri-raheeq p.171}.
+
+## İslami İçerik Ansiklopedisi'nde
+Kartta, Quba'nın Medine'nin güneyinde, meyve bahçeleri, çiftlikler ve sakinlerle dolu bir mahalle olduğu ve bugün kentsel olarak Medine ile bağlantılı olduğu belirtilir. Ayrıca, Medine'de Müslümanlar tarafından inşa edilen ilk cami kabul edilen Quba Camii'ni de içerir. Peygamber'in Medine'ye varışında orada kaldığı belirtilir {cite:islamenc 103/5316}.
 
 ## Tomurcuklar için
 Quba, şehrin güney ucunda bir köydür; Peygamber, Hicre'den sonra, Pazartesi günü 1 Hicri yılının 8 Rabi'al-Awwal'ını kurmuş ve peygamberlikten sonraki ilk takvam camiyesini kurmuştur.

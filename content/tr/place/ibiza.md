@@ -2,13 +2,13 @@
 id: place/ibiza
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/place/ibiza.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/place/ibiza.md}
 ---
-## Özet
-Anakara, Balear Adaları'ndaki İbiza adasıdır. İbn Cubeyr, Sicilya'dan Endülüs'e giderken bu adayı geçti. {cite:geonames-gazetteer}
+## نظرة عامة
+يابيسا هي جزيرة إيبيزا في جزر البليار. مر ابن جبير عبرها في طريقه من صقلية إلى الأندلس. {cite:geonames-gazetteer}
 
-Ek bir kaynak gerekir: coğrafi sözlükten yer verileri ve İbn Cubeyr'in anlatımı sefer metninin atıfını gerektirir.
+هناك حاجة إلى مصدر إضافي: بيانات الموقع مأخوذة من السجل الجغرافي، وحساب ابن جبير يحتاج إلى استشهاد من نص السفر.
 
 ## Alman Arkeoloji Enstitüsü kataloğunda
-Alman Arkeoloji Enstitüsü'nün kataloğu iDAI.gazetteer bu alanı 2359879 numarasıyla kaydeder, yerleşim alanı olarak sınıflandırır; tercih edilen adı "Ibiza (Ciudad)" olarak kabul edilir ve hiyerarşik sırayla "Ibiza (Isla)" olarak yer alır. Kayıtlı isimleri arasında Ebusim, Ибица, Vila d'Eivissa bulunmaktadır. {cite:idai-gazetteer 2359879}
+سجل المعهد الألماني للآثار، iDAI.gazetteer، هذا المكان كرقم 2359879، مكتوب كمكان مأهول، مع الاسم المفضل «إيبيزا ⁦(سيوداد)⁩» تحت «إيبيزا ⁦(إيسلا)⁩» في تسلسلها، وأسماء مسجلة تشمل إبوسيم، وفايا ديفيسا. {cite:idai-gazetteer 2359879}

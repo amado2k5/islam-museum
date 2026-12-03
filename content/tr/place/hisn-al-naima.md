@@ -2,8 +2,21 @@
 id: place/hisn-al-naima
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/place/hisn-al-naima.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/place/hisn-al-naima.md}
 ---
-## Özet
-Naama Kalesi, Al-Idrisi tarafından güzel olarak tanımlanan küçük bir şehri andıran bir kaledir. Arazisinde en yaygın bitki keçiboynuzu ağaçlarıdır ve kırsalda keçiboynuzu temin edilir. {cite:nuzhat-al-mushtaq-2002 p.371}
+
+## الخلاصة
+حصن الناعمة حصن يشبه المدينة الصغيرة على ساحل الشام، مدينة حسنة أكثر نبات أرضها شجر الخرنوب الذي لا يعرف في المعمور مثله قدراً ولا طيباً، يتجهز به إلى الشام وديار مصر، وبينه وبين بيروت أربعة وعشرون ميلاً.
+
+## Konum ve bağlam
+ترد في نزهة المشتاق في وصف سواحل الشام على طريق المراكب، في سلسلة صيداء فالجية فحصن القلمون فحصن الناعمة فبيروت.
+
+## Metinlerde
+يقول الإدريسي: «ومن صيداء إلى الجية وهو حصن على البحر ثمانية أميال ومنه إلى حصن القلمون على البحر خمسة أميال وهذا الحصن على قنطرة والقنطرة على واد وهي عريضة جدا وقد بني الحصن عليها وهو حصن منيع في عطفة جون ومنه إلى حصن الناعمة وهو كالمدينة الصغيرة سبعة أميال والناعمة مدينة حسنة وأكثر نبات أرضها شجر الحرتوب الذي لا يعرف في معمور الأرض مثله قدرا ولا طيبا ومنها يتجهز به إلى الشام وإلى ديار مصر وإليها ينسب الحرنوب الثامي أما وإن كان الخرنوب في الشام كثيرا طيبا فهو بالناعمة أكثر وأطيب» {cite:nuzhat-al-mushtaq-2002 p. 371}.
+ويتابع: «ومن حصن الناعمة إلى طرف بيروت أربعة وعشرون ميلا ومدينة بيروت أيضا مدينة على ضفة البحر الملح عليها سور حجارة كبيرة واسعة» {cite:nuzhat-al-mushtaq-2002 p. 371}.
+
+## ملاحظات للمحققين
+- إحداثيات السجل ⁦(جنوب الأردن)⁩ لا تتفق مع موضع النص على ساحل فينيقية بين القلمون وبيروت — يحتاج تحققاً جغرافياً عاجلاً.
+- «الحرتوب/الحرنوب الثامي» في المسح قراءات للخرنوب؛ المعنى واضح من السياق.
