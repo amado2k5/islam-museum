@@ -2,26 +2,26 @@
 id: person/muhammad-hadi-assegaf
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/muhammad-hadi-assegaf.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/muhammad-hadi-assegaf.md}
 ---
-## Vue d'ensemble
-Muhammad Hadi Assegaf est un chanteur indonésien de shalawat (chants dévotionnels en louange au Prophète), né en 2012, qui a commencé sa carrière comme enfant artiste âgé de six ans en 2018, selon sa contribution dans la liste Wikipédia indonésienne des artistes enfants, qui indique ses genres comme qasidah, pop islamique et gambus. {cite:wikipedia-muhammad-hadi-assegaf-id}
+## Résumé
+Mohammed Hadi Asqaf est un chanteur indonésien de prière et de poésie, né en 2012, qui a commencé sa carrière artistique à l'âge de six ans en 2018, selon sa mention sur la liste Wikipédia des artistes indonésiens pour enfants, qui classe ses genres comme : poésie, pop islamique et gumbou. {cite:wikipedia-muhammad-hadi-assegaf-id}
 
-Ses descriptions vidéo officielles le qualifient de « jeune talentueux d'Indonésie » connu sous le nom de « Habib Assegaf », et ses enregistrements sont publiés par le label RPM (PT Royal Prima Musikindo) de Jakarta. {cite:youtube-muhammad-hadi-assegaf}
+La description officielle de la vidéo le décrit comme un « jeune talentueux d'Indonésie » connu sous le nom de « Habib Asqaf », et l'enregistrement a été produit par RPM (Royal Prima Musikindo) à Jakarta. {cite:youtube-muhammad-hadi-assegaf}
 
-Aucun article Wikipédia dédié ni aucun élément Wikidata n'existe à son encontre à la date de vérification (24 octobre 2026) ; ce dossier repose donc sur son entrée dans la liste Wikipédia indonésienne et sur sa propre chaîne, est délibérément court, et ne lui attribue rien que ces sources ne soutiennent pas.
+Muhammad Hadi Askaqaf ne dispose ni d'article Wikipédia autonome ni d'entrée sur Wikidata à la date de vérification (24 octobre 2026) ; par conséquent, cette carte est basée sur des entrées Wikipédia indonésiennes et ses canaux officiels, elle est donc brève et ne lie pas des faits non prouvés par ces sources.
 
-## Carrière et carrière
-La liste des artistes enfants nomme ses chansons les plus connues comme « Bahebbak Wa Baridak », « Innal Habibal Mustofa », « Syaikhona » (2020), ainsi que « Engkau Sang Nabi » (2021). {cite:wikipedia-muhammad-hadi-assegaf-id}
+## Carrière et œuvres
+La liste des artistes pour enfants mentionne ses célèbres chansons : « I Love You and Your Mail », « Indeed the Beloved Mustafa », « Our Sheikh » (2020) et « Anta al-Nabi » (2021). {cite:wikipedia-muhammad-hadi-assegaf-id}
 
-Ses enregistrements vidéo publiés incluent « Muhammad Nabina », « Qod Kafani » et « Huwannur », ainsi qu'une performance live de « Man Ana » partagée avec Habib Syech bin Abdul Qodir Assegaf. Ses crédits vidéo officiels mentionnent Abdul Kadir Assegaf comme producteur et réalisateur de ses enregistrements, avec Octav Panggabean pour RPM comme producteur exécutif à ses côtés. {cite:youtube-muhammad-hadi-assegaf}
+Parmi ses enregistrements publiés sur sa chaîne figurent : « Muhammad Nabina », « Qad Kafani » et « He is the Light », ainsi qu'une performance live de la chanson « Who Am I », à laquelle a participé Habib Sheikh bin Abdelkader Askaq. La description officielle de la vidéo attribue la production et la direction de l'enregistrement à Abdelkader Askaqaf, avec une production exécutive assurée par lui et Octave Bangapian chez RPM. {cite:youtube-muhammad-hadi-assegaf}
 
-Dans le milieu shalawat indonésien, il est présenté comme un petit-fils de Habib Syech bin Abdul Qodir Assegaf, le célèbre chanteur shalawat de Solo : les titres de vidéos en circulation l'appellent « le petit-fils de Habib Syech » et les profils des applications de chansons répètent cette description. Le musée enregistre cela tel que ces sources le présentent, sans documentation indépendante de la lignée de descendance. {cite:youtube-muhammad-hadi-assegaf}
+Il est décrit parmi les Cholawat indonésiens comme le petit-fils de Habib Sheikh bin Abdul Qadir Askaqaf, un célèbre chanteur de prière originaire de la ville de Sulu ; le titre de la vidéo circulante le décrit comme « le petit-fils de Habib Sheikh », et les fichiers de l'application de chansons répètent la même description, ce que le musée note car ces sources circulent sans documentation indépendante de sa lignée. {cite:youtube-muhammad-hadi-assegaf}
 
-## Portée
-La récolte du fondateur a enregistré environ 2,17 millions d'abonnés pour sa chaîne YouTube en octobre 2026, un chiffre de plateforme qui change constamment ; la récolte mentionne trois chaînes sous le nom Assegaf reprenant son travail, incluant des chaînes familiales et celle du label. {cite:youtube-muhammad-hadi-assegaf}
+## Impact et public
+La chaîne YouTube du fondateur du musée, Harvest, comptait environ 2,17 millions d'abonnés en octobre 2026, un numéro de plateforme qui change constamment ; Harvest désigne trois chaînes portant le nom Askaqaf qui publient ses œuvres, y compris la chaîne familiale et celle de la société de production. {cite:youtube-muhammad-hadi-assegaf}
 
 ## Références
-- Les sources définies citées ci-dessus, enregistrées à `data/source/`.
-- Les traductions et corrections ultérieures de cet article nécessitent un examen périodique avec des dates de mise à jour claires.
+- Les sources mentionnées ci-dessus, qui sont enregistrées dans `data/source/`.
+- Les traductions et corrections ultérieures des articles nécessitent une révision périodique avec des dates de mise à jour claires.

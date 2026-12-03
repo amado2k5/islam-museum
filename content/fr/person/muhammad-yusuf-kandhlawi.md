@@ -2,36 +2,36 @@
 id: person/muhammad-yusuf-kandhlawi
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/muhammad-yusuf-kandhlawi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/muhammad-yusuf-kandhlawi.md}
 ---
 
-# Muhammad Yusuf Kandhlawi
+# Mohamed Youssef Al-Kandhlawi
 
 ## Résumé
 
-Muhammad Yusuf Kandhlawi (20 mars 1917 – 2 avril 1965) était un érudit indien, fils de Muhammad Ilyas Kandhlawi, fondateur du Tablighi Jamaat, et son successeur en tant que deuxième émir du Jamaat. {cite:wikipedia-muhammad-yusuf-kandhlawi-en} {cite:wikipedia-muhammad-yusuf-kandhlawi-ur} Il écrivit Hayat al-Sahaba en trois volumes et Amani al-Ahbar fi Sharh Ma'ani al-Athar en quatre. {cite:wikipedia-muhammad-yusuf-kandhlawi-en}
+Muhammad Yusuf Al-Kandhlawi (20 mars 1917 – 2 avril 1965) était un érudit indien, fils de Muhammad Ilyas Al-Kandhlawi, fondateur du Tablighi Jamaat, et de son successeur comme émir des deux groupes.{cite:wikipedia-muhammad-yusuf-kandhlawi-ar}{cite:wikipedia-muhammad-yusuf-kandhlawi-ur} Il écrivit « La Vie des Compagnons » en trois volumes et « Amani al-Ahbar fi Sharh Ma'ani al-Athar » en quatre volumes.{cite:wikipedia-muhammad-yusuf-kandhlawi-ar}
 
-## Jeunesse et formation
+## Enfance et éducation
 
-Il naquit à Kandhla le 25 Jumada al-awwal 1335 H (20 mars 1917), alors que son père enseignait à Mazahir Uloom Saharanpur. {cite:wikipedia-muhammad-yusuf-kandhlawi-ur} Il mémorisa le Coran à dix ans sous Hafiz Imam Khan Mewati, et Syed Ahmad Faizabadi, frère aîné de Hussain Ahmad Madani, lui envoya un doctorat honorifique de Médine pour marquer la mémorisation. {cite:wikipedia-muhammad-yusuf-kandhlawi-en} {cite:wikipedia-muhammad-yusuf-kandhlawi-ur} Il lut les livres de fiqh jusqu'à Kanz al-Daqa'iq sous la direction de Hafiz Maqbul Hasan Gangohi, puis entra à Mazahir Uloom, où il lut les recueils de hadiths auprès de ses maîtres — parmi eux Muhammad Zakariya Kandhlawi, sous la direction de laquelle il lut Sunan Abi Dawud — et en sortit diplômé en 1936 (1355 H) à vingt ans. {cite:wikipedia-muhammad-yusuf-kandhlawi-ur} {cite:wikipedia-muhammad-yusuf-kandhlawi-en} En 1935, il épousa la fille aînée de Muhammad Zakariya Kandhlawi. {cite:wikipedia-muhammad-yusuf-kandhlawi-ur}
+Il est né à Kandhla le 25 Jumada al-Awwal 1335 H, ce qui correspond au 20 mars 1917, et à cette époque son père était professeur de sciences à Saharanpur.{cite:wikipedia-muhammad-yusuf-kandhlawi-ur} Il mémorisa le Coran à l'âge de dix ans sous la direction du mémorisateur Imam Khan Al-Miwati, et Sayyid Ahmad Faizabadi envoya un titre honorifique de Médine en hommage à sa mémorisation.{cite:wikipedia-muhammad-yusuf-kandhlawi-ar}{cite:wikipedia-muhammad-yusuf-kandhlawi-ur} Il étudia des romans de fiction jusqu'à « Kanz al-Daqa'iq » sous la direction de Hafiz Maqbool Hassan al-Kankouhi, puis rejoignit Mazhir Uloom, où il étudia « Al-Hidayah » et des hadiths authentiques auprès de ses professeurs, dont Muhammad Zakariya al-Kandhlawi, qui étudia sous la direction de « Sunan Abi Dawood » et fut diplômé en 1936 à l'âge de vingt ans.{cite:wikipedia-muhammad-yusuf-kandhlawi-ur}{cite:wikipedia-muhammad-yusuf-kandhlawi-ar} En 1935, il épousa la fille aînée de Muhammad Zakaria Al-Kandhlawi.{cite:wikipedia-muhammad-yusuf-kandhlawi-ur}
 
-## Amir du Tablighi Jamaat
+## Son groupe Tabligh Emirates
 
-Après la mort de son père en 1944, il devint le deuxième émir du Jamaat ; la biographie en ourdou lui attribue l'idée de l'organisation du système de fonctionnement du Jamaat composé de circuits et de périodes de voyage fixes, et à son époque, les voyages de prédication du mouvement à l'étranger commencèrent depuis la mosquée du Prophète à Médine. {cite:wikipedia-muhammad-yusuf-kandhlawi-ur} Ses discours au centre Nizamuddin à Delhi attirèrent de larges publics, dont de nombreux hindous. {cite:wikipedia-muhammad-yusuf-kandhlawi-ur}
+Après la mort de son père en 1944, il devint le deuxième émir du groupe Tabligh et instaura le célèbre système de formation, de visites et de fourniture à l'étranger. Son travail se répandit dans le monde entier au quartier général de son émir, et les visites externes commençaient depuis la mosquée du Prophète.{cite:wikipedia-muhammad-yusuf-kandhlawi-ur}{cite:wikipedia-muhammad-yusuf-kandhlawi-en} Il fut un orateur influent dont les discours furent suivis par de nombreux non-musulmans au Centre Nizamuddin de Delhi.{cite:wikipedia-muhammad-yusuf-kandhlawi-ur}
 
-## Œuvres
+## Ses œuvres
 
-Ses livres incluent Hayat al-Sahaba (La voie de vie des compagnons), trois volumes en arabe ; Amani al-Ahbar fi Sharh Ma'ani al-Athar, une annotation en quatre volumes de l'œuvre d'al-Tahawi ; et Muntakhab Ahadith en ourdou et en arabe. {cite:wikipedia-muhammad-yusuf-kandhlawi-en} {cite:wikipedia-muhammad-yusuf-kandhlawi-ar}
+Parmi ses œuvres figurent « La Vie des collègues » en trois volumes en arabe, « Les aspirations des scribes expliquant le sens de la tradition » en quatre volumes, et « Hadiths choisis » en ourdou et arabe.{cite:wikipedia-muhammad-yusuf-kandhlawi-ar}{cite:wikipedia-muhammad-yusuf-kandhlawi-en}
 
-## Décès
+## Sa mort
 
-Il tomba malade lors d'un rassemblement à Lahore lors d'un voyage de prédication au Pakistan et y mourut le 29 Dhu al-Qa'da 1384 H (2 avril 1965), à l'âge de 48 ans. {cite:wikipedia-muhammad-yusuf-kandhlawi-ur} {cite:wikipedia-muhammad-yusuf-kandhlawi-en} Sa prière funèbre à Delhi, dirigée par Muhammad Zakariya Kandhlawi, fut suivie par au moins deux cent mille personnes en deuil, et il fut enterré à côté de la tombe de son père. {cite:wikipedia-muhammad-yusuf-kandhlawi-en} {cite:wikipedia-muhammad-yusuf-kandhlawi-ar}
+Il se rendit au Pakistan, assista à des réunions à Lahore, fut transporté à l'hôpital et mourut à Lahore le 29 Dhu al-Qi'dah 1384 H, coïncidant avec le 2 avril 1965, à l'âge de 48 ans.{cite:wikipedia-muhammad-yusuf-kandhlawi-ur}{cite:wikipedia-muhammad-yusuf-kandhlawi-ar} À Delhi, Muhammad Zakariya Kandhlawi pria pour lui, assista à ses funérailles et fut enterré à côté de la tombe de son père, Muhammad Ilyas Kandhlawi.{cite:wikipedia-muhammad-yusuf-kandhlawi-ar}{cite:wikipedia-muhammad-yusuf-kandhlawi-en}
 
-## Une note sur son école
+## Notes sur la doctrine
 
-Aucun des trois articles Wikipédia ne mentionne une école en son honneur dans sa prose ; les valeurs du mouvement sunnite, hanafite et deobandi apparaissent dans les infoboxes des articles en anglais et en ourdou, qui sont des champs structurés plutôt que des attestations textuelles, et les classements par catégorie n'attestent pas, si bien que son dossier laisse l'école non classifiée avec les lectures conservées dans sa note de foi. {cite:wikipedia-muhammad-yusuf-kandhlawi-en} {cite:wikipedia-muhammad-yusuf-kandhlawi-ur} {cite:wikidata-muhammad-yusuf-kandhlawi}
+Les trois articles de Wikipédia ne mentionnent pas leurs écoles de pensée dans leurs textes ; les mouvements Sunnah, Hanafiyya et Deobandi apparaissent dans les infoboxes des articles en anglais et en ourdou, qui sont des données organisées plutôt que des témoignages textuels, et les classifications encyclopédiques ne sont pas considérées comme des témoignages, si bien que leurs doctrines restent non classifiées dans leurs archives, même si les deux lectures restent enregistrées dans les archives de l'école.{cite:wikipedia-muhammad-yusuf-kandhlawi-en}{cite:wikipedia-muhammad-yusuf-kandhlawi-ur}{cite:wikidata-muhammad-yusuf-kandhlawi}
 
 ## Références
 
-{{cite:wikipedia-muhammad-yusuf-kandhlawi-en}} {{cite:wikipedia-muhammad-yusuf-kandhlawi-ur}} {{cite:wikipedia-muhammad-yusuf-kandhlawi-ar}} {{cite:wikidata-muhammad-yusuf-kandhlawi}}
+{{cite:wikipedia-muhammad-yusuf-kandhlawi-ar}} {{cite:wikipedia-muhammad-yusuf-kandhlawi-en}} {{cite:wikipedia-muhammad-yusuf-kandhlawi-ur}} {{cite:wikidata-muhammad-yusuf-kandhlawi}}

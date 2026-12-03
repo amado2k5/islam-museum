@@ -2,11 +2,11 @@
 id: person/muhammad-hayat-al-sindi
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/muhammad-hayat-al-sindi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/muhammad-hayat-al-sindi.md}
 ---
 ## Vue d'ensemble
-Muhammad Hayat ibn Ibrahim al-Sindi al-Madani était un érudit des hadiths. Il est né à al-Sind, et a vécu et est mort à Médine. Al-Zirikli indique sa mort en 1163 H, 1750 ap. J.-C., sans année de naissance {cite:alam-zirikli-dar-al-ilm-2002 vol. 6 p. 111}.
+Muhammad Hayat ibn Ibrahim al-Sindi al-Madani était un érudit des hadiths. Il est né au Sindh, a vécu et est décédé à Médine. Al-Zarkali mentionne sa mort en 1163 H, 1750 apr. J.-C., sans connaître son année de naissance {cite:alam-zirikli-dar-al-ilm-2002 vol. 6 p. 111}.
 
 ## Œuvres
-Al-Zirikli cite parmi ses ouvrages : un commentaire sur al-Targhib wa-l-tarhib d'al-Mundhiri ; un Muqaddima sur le credo, en manuscrit ; Tuhfat al-muhibbin, en manuscrit, un commentaire sur les Quarante Hadiths d'al-Nawawi ; et un commentaire sur al-Hikam al-'Ata'iyya, en manuscrit ; il ajoute qu'il en existe d'autres {cite:alam-zirikli-dar-al-ilm-2002 vol. 6 p. 111}.
+Al-Zarkali cite parmi ses œuvres : commentaire sur Al-Tarqiyah wa al-Tarbi par Al-Mundhiri ; introduction au Credo, manuscrit ; Fath al-Muhibbin, en manuscrit, commentaire sur quarante hadiths d'al-Nawawi ; commentaire sur Al-Hikam al-Atiyah en manuscrit ; et il ajoute qu'il existe d'autres interprétations {cite:alam-zirikli-dar-al-ilm-2002 vol. 6 p. 111}.

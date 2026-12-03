@@ -2,39 +2,39 @@
 id: person/muhammad-ali-jauhar
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/muhammad-ali-jauhar.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/muhammad-ali-jauhar.md}
 ---
 
-# Muhammad Ali Jauhar
+# Muhammad Ali Jawhar
 
-Mohammad Ali Jauhar (10 décembre 1878 – 4 janvier 1931) était un homme politique, militant, journaliste et poète indien, cofondateur de la Ligue musulmane de toute l'Inde et de la Jamia Millia Islamia, et une figure de proue du mouvement Khilafat {cite:wikipedia-muhammad-ali-jauhar-en}. Il était le frère cadet de Shaukat Ali {cite:wikipedia-shaukat-ali-en}.
+Muhammad Ali Johar (10 décembre 1878 – 4 janvier 1931) était un homme politique, militant, journaliste et poète indien, l'un des fondateurs de la Ligue musulmane de toute l'Inde et de l'Université islamique Millia, ainsi que l'un des dirigeants les plus éminents du mouvement Khilafa {cite:wikipedia-muhammad-ali-jauhar-en}. Il était le frère cadet de Shawkat Ali {cite:wikipedia-shaukat-ali-en}.
 
-## Jeunesse et formation
+## Enfance et éducation
 
-Il naquit à Rampur en 1878 dans une famille aisée originaire de Najibabad ; son père Abdul Ali Khan mourut alors qu'il avait cinq ans, et sa mère Abadi Bano Begum, connue sous le nom de Bi Amman, guida l'éducation de ses fils et leur lutte ultérieure {cite:wikipedia-muhammad-ali-jauhar-en}. Il fréquenta l'Université musulmane d'Aligarh et l'Université d'Allahabad, puis déménagea en Angleterre en 1898 pour étudier l'histoire moderne au Lincoln College d'Oxford {cite:wikipedia-muhammad-ali-jauhar-en}{cite:wikipedia-muhammad-ali-jauhar-ar}. À son retour, il fut directeur de l'éducation de l'État de Rampur puis au sein de la fonction publique de Baroda, écrivant pour les principaux journaux britanniques et indiens {cite:wikipedia-muhammad-ali-jauhar-en}.
+Il est né à Rampur en 1878 dans une famille aisée de Najibabad ; son père, Abdul Ali Khan, est décédé alors qu'il avait cinq ans, et sa mère, Abadi Banu Begum, connue sous le nom de Bi Aman, fut la force motrice de l'éducation et des luttes de ses enfants {cite:wikipedia-muhammad-ali-jauhar-en}. Il s'inscrivit à l'Université islamique d'Alikara et à l'Université d'Allahabad, puis déménagea en Angleterre en 1898 pour étudier l'histoire moderne au Lincoln College d'Oxford {cite:wikipedia-muhammad-ali-jauhar-en}{cite:wikipedia-muhammad-ali-jauhar-ar}. À son retour, il travailla comme directeur de l'éducation dans l'État de Rampur puis dans la fonction publique de Baroda, écrivant pour les principaux journaux britanniques et indiens {cite:wikipedia-muhammad-ali-jauhar-en}.
 
-## Journalisme
+## Sa presse
 
-Il lança l'hebdomadaire anglais The Comrade à Calcutta en 1911, qui acquit rapidement une diffusion et une influence internationales ; s'installant à Delhi en 1912, il lança le quotidien ourdou Hamdard en 1913 {cite:wikipedia-muhammad-ali-jauhar-en}. La biographie en ourdou note que sa prose fut lue avec agoudement, tant en Inde, qu'à l'extérieur de l'Inde, et que Hamdard devint synonyme d'expression intrépide {cite:wikipedia-muhammad-ali-jauhar-ur}. Il œuvra à l'expansion du Muhammadan Anglo-Oriental College à Aligarh et cofonda la Jamia Millia Islamia en 1920 {cite:wikipedia-muhammad-ali-jauhar-en}.
+Il publia l'hebdomadaire en anglais « Comrede » à Calcutta en 1911, qui acquit rapidement une popularité et une influence internationales ; il déménagea à Delhi en 1912 et publia le quotidien en ourdou « Hamdard » en 1913 {cite:wikipedia-muhammad-ali-jauhar-en}. Les biographies en ourdou mentionnent que sa prose était lue avec enthousiasme tant à l'intérieur qu'à l'extérieur de l'Inde, et que « Hamdard » devint un proverbe pour une expression audacieuse. {cite:wikipedia-muhammad-ali-jauhar-ur}. Il œuvra à l'expansion du Collège musulman anglo-oriental à Alikra et participa à la fondation de l'Université islamique nationale en 1920 {cite:wikipedia-muhammad-ali-jauhar-en}.
 
-## Khilafat et Congrès
+## Calife et Conférence
 
-Il assista à la réunion fondatrice de la Ligue musulmane panindienne à Dacca en 1906 et en fut le président en 1918, y demeurant actif jusqu'en 1928 {cite:wikipedia-muhammad-ali-jauhar-en}. En 1919, il voyagea avec la délégation de la Ligue en Angleterre pour discuter de l'avenir du califat ottoman ; le rejet britannique des revendications conduisit au comité et au mouvement du Khilafat {cite:wikipedia-muhammad-ali-jauhar-en}. En 1921, il forma une large coalition avec Shaukat Ali, Abul Kalam Azad, Hakim Ajmal Khan, Mukhtar Ahmed Ansari et Gandhi ; il fut arrêté et emprisonné pendant deux ans pour un discours à la conférence du Khilafat, puis de nouveau puni de deux ans et demi en prison centrale de Karachi {cite:wikipedia-muhammad-ali-jauhar-en}. Il fut élu président du Congrès national indien en 1923, mais son mandat ne dura que quelques mois en raison de désaccords sur la fin du Mouvement de Non-Coopération {cite:wikipedia-muhammad-ali-jauhar-en}.
+Il assista à la réunion fondatrice de la Ligue islamique de toute l'Inde à Dhaka en 1906, fut président en 1918 et resta actif jusqu'en 1928 {cite:wikipedia-muhammad-ali-jauhar-en}. En 1919, il voyagea avec une délégation de la Ligue en Angleterre pour discuter de l'avenir du califat ottoman ; Le rejet de ces revendications par l'Angleterre conduisit à la formation et au déplacement du comité de succession {cite:wikipedia-muhammad-ali-jauhar-en}. En 1921, il forma une large coalition avec Shaukat Ali, Abu Kalam Azad, Hakim Ajmal Khan, Mukhtar Ahmad Ansari et Gandhi ; il fut arrêté et emprisonné pendant deux ans pour avoir pris la parole au Congrès du Khilafa, et fut de nouveau condamné à deux ans et demi à la prison centrale de Karachi {cite:wikipedia-muhammad-ali-jauhar-en}. Il fut élu président du Congrès national indien en 1923, mais sa présidence ne dura que quelques mois en raison de désaccords sur la fin du Mouvement de Non-Coopération {cite:wikipedia-muhammad-ali-jauhar-en}.
 
-Désillusionné par l'effondrement du mouvement Khilafat, il relança Hamdard, quitta le Congrès, s'opposa au rapport Nehru et soutint les Quatorze Points {cite:wikipedia-muhammad-ali-jauhar-en} de Jinnah.
+L'effondrement du Mouvement Khilafat le déçu, il réédita donc « Hamdard », quitta la conférence, s'opposa au rapport de Nehru et soutint les points du Pavillon des Quatorze {cite:wikipedia-muhammad-ali-jauhar-en}.
 
-## Londres, décès et inhumation
+## Londres, sa mort et son inhumation
 
-Malade de diabète et affaibli par ses emprisonnements, il assista à la première Conférence de la Table Ronde à Londres en 1930 ; ses propos rapportés au gouvernement britannique furent qu'il ne reviendrait pas vivant en Inde à moins que le pays ne soit libéré : « Je préférerais mourir dans un pays étranger tant que ce sera un pays libre, et si vous ne nous accordez pas la liberté en Inde, vous devrez me donner une tombe ici. » {cite:wikipedia-muhammad-ali-jauhar-en} Il mourut d'un AVC à Londres le 4 janvier 1931 et fut enterré à Jérusalem, dans la madrasa Khatuniyya près du Dôme du Rocher, du choix de ses proches, amis et admirateurs {cite:wikipedia-muhammad-ali-jauhar-en}{cite:wikipedia-muhammad-ali-jauhar-ur}.
+Il souffrait de diabète et s'était affaibli de la prison, il assista donc à la première Table Ronde à Londres en 1930 ; il déclara au gouvernement britannique qu'il ne reviendrait pas vivant en Inde tant qu'il n'était pas libéré, préférant mourir dans un pays étranger tant que celui-ci serait libre {cite:wikipedia-muhammad-ali-jauhar-en}. Il mourut d'un AVC à Londres le 4 janvier 1931 et fut enterré à Jérusalem, à l'école Khatuniya près du Dôme du Rocher, choisi par des proches, amis et admirateurs {cite:wikipedia-muhammad-ali-jauhar-en}{cite:wikipedia-muhammad-ali-jauhar-ur}.
 
-## La foi, comme l'attestent les sources
+## Cette école, comme en témoignent les sources
 
-Les articles présentent un dirigeant politique musulman dont la cause était la défense du califat et des musulmans de l'Inde : l'article arabe le qualifie de leader musulman indien, homme politique, journaliste et poète {cite:wikipedia-muhammad-ali-jauhar-ar}, et les infoboxes en anglais et en arabe indiquent sa religion comme l'islam {cite:wikipedia-muhammad-ali-jauhar-en}{cite:wikipedia-muhammad-ali-jauhar-ar} ; Wikidata ne donne l'islam que {cite:wikidata-muhammad-ali-jauhar}. Aucune source ne cite une école juridique, un ordre ou une branche pour lui, et les archives du musée le confirment.
+Ces articles mettaient en scène un dirigeant politique musulman dont l'objectif était de défendre le calife et les musulmans indiens : des articles arabes le présentaient comme un leader musulman indien, homme politique, journaliste et poète {cite:wikipedia-muhammad-ali-jauhar-ar}, et fournit une boîte d'information pour les articles en anglais et en arabe : La religion est l'islam {cite:wikipedia-muhammad-ali-jauhar-en}{cite:wikipedia-muhammad-ali-jauhar-ar} et ne fournit que Wikidata sur l'islam {cite:wikidata-muhammad-ali-jauhar}. Il n'existe aucune source lettrée mentionnant écoles, méthodes ou sectes jurisprudentielles à ce sujet, et les archives muséales l'indiquent explicitement.
 
-Il écrivit également de la poésie ourdoue sous le pseudonyme Jauhar ; l'article en ourdou cite ses ghazals et poèmes dans un esprit mujahide {cite:wikipedia-muhammad-ali-jauhar-ur}. India Post et Pakistan Post ont tous deux émis des timbres commémoratifs en son honneur en 1978, et des universités, collèges et quartiers en Inde, au Pakistan et au Bangladesh portent son nom {cite:wikipedia-muhammad-ali-jauhar-en}.
+Il écrivit également de la poésie en ourdou sous le nom de « Jawhar » al-Qalami ; des articles en ourdou présentaient ses poèmes d'amour et des poèmes dans l'esprit du moudjahid. {cite:wikipedia-muhammad-ali-jauhar-ur}. India Post et Pakistan Post ont émis des timbres commémoratifs en son honneur en 1978, portant son nom sur des universités, collèges et quartiers en Inde, au Pakistan et au Bangladesh {cite:wikipedia-muhammad-ali-jauhar-en}.
 
 ## Sources
 
-- Les entités sources définies citées ci-dessus, enregistrées dans `data/source/`.
-- Les révisions de cet article doivent être datées et doivent indiquer la source qui a modifié chaque fait.
+- Les entités de ressources définies ci-dessus sont listées dans `data/source/`.
+- Cette révision de l'article doit être datée et citer des sources qui modifient chaque fait.

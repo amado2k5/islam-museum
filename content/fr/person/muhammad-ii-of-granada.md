@@ -2,18 +2,18 @@
 id: person/muhammad-ii-of-granada
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/muhammad-ii-of-granada.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/muhammad-ii-of-granada.md}
 ---
 
 ## Résumé
 
-Muhammad II al-Faqih (v. 1235 - 8 avril 1302) fut le deuxième émir nasride de Grenade, fils et successeur du fondateur de la dynastie, Muhammad Ier. {cite:wikipedia-muhammad-ii-of-granada-en} {cite:wikipedia-muhammad-ii-of-granada-ar} Son règne, de 1273 à 1302, fixa les frontières de l'émirat nasride sous la pression de la Castille et du Maroc mérinide, entre lesquels il alternait guerre et alliance. {cite:wikipedia-muhammad-ii-of-granada-en}
+Muhammad II le Juriste (vers 1235 – 8 avril 1302) fut le deuxième prince nasride de Grenade, fils du fondateur du pays, Muhammad Ier, et de son successeur. {cite:wikipedia-muhammad-ii-of-granada-en} {cite:wikipedia-muhammad-ii-of-granada-ar} Pendant son règne, de 1273 à 1302, les frontières de l'Émirat nasride furent établies sous la pression de la Castille et du Maroc maronide, si bien que les deux camps interagirent alternativement et formèrent des alliances avec eux. {cite:wikipedia-muhammad-ii-of-granada-en}
 
-## L'épithète al-Faqih
+## Diplôme d'expert juridique
 
-L'article arabe affirme qu'il fut surnommé al-Faqih, « le juriste », en raison de sa piété et de sa religiosité, tandis que l'article anglais explique l'épithète par sa réputation de juriste canoniste, par son éducation et par son association avec la foi religieuse, la justice et les normes juridiques. {cite:wikipedia-muhammad-ii-of-granada-ar} {cite:wikipedia-muhammad-ii-of-granada-en} Aucun des deux textes ne nomme une école juridique pour l'émir lui-même, et le caractère maliki des tribunaux de Grenade nasride constitue le contexte de son État, et non une attestation de cet homme ; sa foi est donc enregistrée comme inconnue, ce contexte étant énoncé en détail. {cite:wikipedia-muhammad-ii-of-granada-en} {cite:wikipedia-muhammad-ii-of-granada-ar}
+Les articles arabes affirment qu'il fut surnommé « l'expert juridique » en raison de sa piété et de sa piété, tandis que les articles anglais justifient son titre par sa renommée en tant que spécialiste du droit islamique, ses enseignements et sa relation avec la foi, la justice et les règles religieuses. {cite:wikipedia-muhammad-ii-of-granada-ar} {cite:wikipedia-muhammad-ii-of-granada-en} Aucun des deux textes ne mentionne le courant jurisprudentiel du prince, et Malikis de la cour nasride de Grenade ne fait pas référence au contexte de son État, ni à un témoignage contre cet homme ; son parcours religieux est donc inconnu, bien que ce contexte soit pleinement prouvé. {cite:wikipedia-muhammad-ii-of-granada-en} {cite:wikipedia-muhammad-ii-of-granada-ar}
 
 ## Naissance et décès
 
-Les deux articles datent sa naissance en 633 H, ce qui regroupe 1235 et 1236 : le plomb anglais indique vers 1235, l'article arabe 1236, et l'article arabe situe sa naissance dans la région de Grenade. {cite:wikipedia-muhammad-ii-of-granada-en} {cite:wikipedia-muhammad-ii-of-granada-ar} Il mourut le 8 avril 1302, ce que l'article anglais assimile au 8 Shaban 701 H ; le rapport selon lequel son fils et successeur Muhammad III l'aurait empoisonné est enregistré comme une allégation que les textes ne confirment pas. {cite:wikipedia-muhammad-ii-of-granada-en} {cite:wikidata-muhammad-ii-of-granada}
+Les deux articles indiquent sa date de naissance comme étant 633 H, soit une année entre 1235 et 1236 : l'article anglais indique environ 1235 et les documents arabes 1236, et l'article arabe situe sa naissance dans la région de Grenade. {cite:wikipedia-muhammad-ii-of-granada-en} {cite:wikipedia-muhammad-ii-of-granada-ar} Il mourut le 8 avril 1302 H, ce qui, selon les articles anglais, correspond au 8 Sha'ban 701 H ; cependant, la nouvelle selon laquelle son fils et successeur Muhammad III l'aurait nommé demeure une accusation qui n'a pas été prouvée par ces textes. {cite:wikipedia-muhammad-ii-of-granada-en} {cite:wikidata-muhammad-ii-of-granada}

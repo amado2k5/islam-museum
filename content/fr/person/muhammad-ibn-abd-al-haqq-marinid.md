@@ -2,17 +2,17 @@
 id: person/muhammad-ibn-abd-al-haqq-marinid
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/muhammad-ibn-abd-al-haqq-marinid.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/muhammad-ibn-abd-al-haqq-marinid.md}
 ---
 
 ## Vue d'ensemble
-Muhammad ibn Abd al-Haqq al-Marini, connu sous le nom d'Abu Darba, qui prit la direction des Banu Marin après son frère [[person/uthman-ibn-abd-al-haqq-marinid|Uthman]], et qui était le fils d' [[person/abd-al-haqq-ibn-mahyu|Abd al-Haqq ibn Mahyu]]. {cite:tarikh-ibn-khaldun-ibar}
+Muhammad ben Abdul Haq Al-Marini, connu sous le nom d'Abu Darbah, prit la direction de Banu Marin après son frère [[person/uthman-ibn-abd-al-haqq-marinid|Osman]], et quiconque est un fils [[person/abd-al-haqq-ibn-mahyu|Abdelhaq Ben Mahio]]. {cite:tarikh-ibn-khaldun-ibar}
 
-## Règle
-Ibn Khaldun raconte qu'il suivait la coutume de son frère de soumettre les terres du Maghrib et de percevoir des amendes et des charges. Il affronta un commandant romain lors d'un combat singulier ; ils échangèrent deux coups, le Romain mourut d'un coup, et Muhammad fut blessé au visage par l'autre, si bien que la cicatrice subsista, et de celle-ci découla son titre. {cite:tarikh-ibn-khaldun-ibar}
+## Sagesse
+Ibn Khaldun raconta qu'il suivit la coutume de son frère en conquérant les terres marocaines et en percevant amendes et fonctions. Il affronta un commandant romain lors d'un combat en un contre un ; ils échangèrent des coups, un Romain étant tué lors d'une bataille, et Muhammad blessé au visage par un autre, laissant une cicatrice, raison pour laquelle il fut surnommé le Romain. {cite:tarikh-ibn-khaldun-ibar}
 
 ## Sa mort
-En 642 H, les Almohades envoyèrent une armée avec les tribus arabes, les Masmudas et les armées romaines, et les Banu Marin les rencontrèrent dans la vallée de Yabash. Les deux camps résistèrent ; puis Amir Muhammad mourut au combat aux mains d'un chef romain, et les Banu Marin furent mis en déroute et se réfugièrent dans les montagnes de Ghiyatha. {cite:tarikh-ibn-khaldun-ibar}
+En 642 H, les Almohades envoyèrent des troupes avec des armées arabes, des Masmudas et romaines, et affrontèrent les Banu Marin dans la vallée de Yabash. Les deux camps défendirent ; puis le prince Muhammad fut tué au combat par un chef romain, les Banu Marin furent vaincus et se réfugièrent dans les monts Ghayatha. {cite:tarikh-ibn-khaldun-ibar}
 
-La date grégorienne de sa mort (1244 ap. J.-C.) est dérivée de la date hijrie.
+Sa date de décès dans le calendrier grégorien (1244 ap. J.-C.) provient du calendrier hijri.

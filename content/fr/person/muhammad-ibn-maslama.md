@@ -2,21 +2,24 @@
 id: person/muhammad-ibn-maslama
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/muhammad-ibn-maslama.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/muhammad-ibn-maslama.md}
 ---
 
 ## Résumé
-[[person/muhammad-ibn-maslama|Muhammad ibn Maslama]] ibn Salama ibn Khalid al-Awsi al-Ansari al-Harithi, Abu Abd al-Rahman al-Madani, allié de Banu Abd al-Ashhal. Né vingt-deux ans avant la mission selon al-Waqidi ; il faisait partie de ceux nommés Muhammad dans la Jahiliyya {cite:ibn-hajar-isaba p. 1370}.
+[[person/muhammad-ibn-maslama|Muhammad bin Maslama]] Ibn Salamah ibn Khalid al-Awsi al-Ansari al-Harithi, Abu Abd al-Rahman al-Madani, allié de Banu Abd al-Ashhal. Il naquit vingt-deux ans avant le Prophète, selon al-Waqidi, et faisait partie de ceux appelés Muhammad à l'ère préislamique. {cite:ibn-hajar-isaba p.1370}.
 
-## Son islam et ses combats
-Ibn Sa'had a dit qu'il devint musulman tôt de la main de [[person/musab-ibn-umayr|Mus'ab ibn Umayr]], avant Sa'd ibn Mu'adh ; le Prophète fit de lui et d'[[person/abu-ubayda-ibn-al-jarrah|Abu Ubayda des]] frères. Il fut témoin de Badr et de tout ce qui suivit, sauf l'expédition de Tabuk — il resta sur place grâce à la permission du Prophète pour rester à Médine {cite:ibn-hajar-isaba p. 1370}. Il fut parmi ceux qui se rendirent à l'[[event/killing-of-kab-ibn-al-ashraf|assassinat de Ka'b ibn al-Ashraf]] et à Ibn Abi al-Huqayq {cite:ibn-hajar-isaba p. 1370}.
+## L'islam et ses observations
+Ibn Sa'd a déclaré : Il a embrassé l'islam il y a longtemps dans son [[person/musab-ibn-umayr|Moussab, ben Umair]] avant Sa'd ibn Mu'adh, et le Prophète formant une fraternité entre lui et [[person/abu-ubayda-ibn-al-jarrah|Abu Ubaidah]], et assista à la scène de Badr, ainsi qu'à la bataille de Tabuk, car il fut retardé par la permission du Prophète de rester à Médine {cite:ibn-hajar-isaba p.1370}. Il faisait partie de ceux qui sont allés à [[event/killing-of-kab-ibn-al-ashraf|Ka'b ibn al-Ashraf dibunuh]] Et à Ibn Abi al-Haqiq {cite:ibn-hajar-isaba p.1370}.
 
-## La fitna
-Ibn Abd al-Barr déclara : il faisait partie des Compagnons vertueux ; le Prophète le laissa en charge de Médine lors de certaines de ses expéditions ; et il faisait partie de ceux qui restèrent à l'écart de la fitna — il ne vit ni le chameau ni Siffin {cite:ibn-hajar-isaba p. 1370}. Hudhayfa dit à son sujet : « Je connais un homme à qui la fitna ne peut faire de mal », et déclara avoir entendu cela du Prophète — narré par al-Baghawi et d'autres {cite:ibn-hajar-isaba p. 1370}.
+## incitation
+Ibn Abd al-Barr déclara : Il faisait partie des compagnons honorables, et le Prophète le nomma gouverneur adjoint de Médine dans plusieurs de ses campagnes. Il fut parmi ceux qui se retirèrent de l'incitation, ne participèrent pas à la bataille de Camel ou de Siffin {cite:ibn-hajar-isaba p.1370}. Hudhayfah a dit à son sujet : « Je connais un homme qui n'a pas été blessé par les épreuves », et il l'a entendu explicitement du Prophète, comme le racontent al-Baghawi et d'autres {cite:ibn-hajar-isaba p.1370}.
 
-## Sous Umar
-Ibn al-Kalbi a dit qu'Umar l'avait placé sur les aumônes de Juhayna {cite:ibn-hajar-isaba p. 1370}. Un autre a affirmé qu'il était gardé par Umar pour enquêter sur des questions complexes — il était son envoyé pour enquêter [[person/saad-ibn-abi-waqqas|sur Sa'd ibn Abi Waqqas]] lorsqu'il construisit le palais de Koufa et incendia la porte du palais {cite:ibn-hajar-isaba p. 1370}.
+## Sous le règne d'Omar
+Ibn al-Kalbi déclara : Umar le nomma chef de la charité de Yuhaynah {cite:ibn-hajar-isaba p.1370}. D'autres ont dit : Umar avait des gens prêts à révéler des sujets complexes, et son messager était révélateur [[person/saad-ibn-abi-waqqas|Saad bin Abi Waqqas]] Quand il fit construire le palais à Kufa, la porte du palais fut brûlée {cite:ibn-hajar-isaba p.1370}.
 
 ## Sa mort
-Il habita à Médine puis à al-Rabadha après l'assassinat d'Uthman, selon Ibn Shahin {cite:ibn-hajar-isaba p. 1370}. Al-Waqidi dit qu'il mourut à Médine dans le Safar de l'an quarante-six à soixante-dix-sept ans ; al-Mada'ini le daté de l'an quarante-trois {cite:ibn-hajar-isaba p. 1370}. Ibn Abi Dawud et Ya'qub ibn Sufyan affirmèrent qu'un homme du peuple syrien, de Jordanie, le tua dans sa maison {cite:ibn-hajar-isaba p. 1370} ; Ibn Hajar mentionne qu'il était grand, bien bâti et chauve {cite:ibn-hajar-isaba p. 1371}.
+Il s'installa à Médine puis à Rabdhah après la mort d'Uthman, comme le dit Ibn Shahin {cite:ibn-hajar-isaba p.1370}. Al-Waqidi déclara : Il mourut à Médine, Safar, en l'an quarante-six à l'âge de soixante-dix-sept ans, et Al-Mada'ini l'enregistra en l'an quarante-trois {cite:ibn-hajar-isaba p.1370}. Ibn Abi Dawood et Ya'qub ibn Sufyan déclarèrent : Il fut tué par un homme de la tribu Sham de Jordanie alors qu'il se trouvait chez lui {cite:ibn-hajar-isaba p.1370}, et Ibn Hajar mentionna qu'il était grand, moyen et chauve {cite:ibn-hajar-isaba p.1371}.
+
+## Dans l'Encyclopédie du contenu islamique
+La carte indique qu'il était un Ansari d'Awsi qui assista à toutes les batailles contre le Messager d'Allah sauf à Tabuk, où il le nomma représentant de Médine, assista à la conquête de l'Égypte, et sa mort est estimée à 43 après J.-C. {cite:islamenc 108/10263}.

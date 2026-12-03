@@ -2,31 +2,31 @@
 id: person/mukhtar-ahmed-ansari
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/mukhtar-ahmed-ansari.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/mukhtar-ahmed-ansari.md}
 ---
 
-# Mukhtar Ahmed Ansari
+# Mukhtar Ahmed Al Ansari
 
-Mukhtar Ahmed Ansari (25 décembre 1880 – 10 mai 1936) était un médecin indien et un leader nationaliste, ancien président à la fois du Congrès national indien et de la Ligue musulmane, et l'un des fondateurs de la Jamia Millia Islamia, dont il fut chancelier de 1928 à 1936 {cite:wikipedia-mukhtar-ahmed-ansari-en}.
+Mukhtar Ahmed Al-Ansari (25 décembre 1880 – 10 mai 1936) était un médecin et un dirigeant national indien, qui dirigea le Congrès national indien et la Ligue islamique, ainsi que l'un des fondateurs et conseillers de l'Université islamique de Millia de 1928 à 1936. {cite:wikipedia-mukhtar-ahmed-ansari-ar}.
 
-## Jeunesse et médecine
+## Origines et médecine
 
-Il est né le 25 décembre 1880 à Yusufpur-Mohammadabad dans le district de Ghazipur, dans la famille Ansari de qazis et zamindars, que les articles décrivent comme descendant du saint soufi Abdullah Ansari d'Hérat, venu en Inde avec Babur {cite:wikipedia-mukhtar-ahmed-ansari-en}{cite:wikipedia-mukhtar-ahmed-ansari-ar}. Éduqué à la Victoria School puis à Hyderabad, il obtint son diplôme de médecine au Madras Medical College et partit en Angleterre grâce à une bourse, obtenant les diplômes de M.D. et M.S. en 1905 ainsi que la maîtrise en chirurgie à Édimbourg en 1910 {cite:wikipedia-mukhtar-ahmed-ansari-en}. Il travailla à l'hôpital London Lock et à l'hôpital Charing Cross, où une unité d'Ansari porte encore son nom, et fut un pionnier indien de la chirurgie {cite:wikipedia-mukhtar-ahmed-ansari-en}. Au cours de la dernière décennie de sa vie, il effectua des centaines d'opérations de greffage glanduaire à la manière de Steinach et Voronoff et publia ses résultats sous le titre *Régénération de l'homme* {cite:wikipedia-mukhtar-ahmed-ansari-en}.
+Il naquit le 25 décembre 1880 à Muhammadabad, district de Ghazipur, au sein de la famille Ansari Yusufpur, qui étaient juges et zamindars, dont la lignée est expliquée dans des articles et remonte au soufi hérati Abdullah Al-Ansari, qui vint en Inde avec Babur {cite:wikipedia-mukhtar-ahmed-ansari-en}{cite:wikipedia-mukhtar-ahmed-ansari-ar}. Il étudia à la Victoria School puis à Hyderabad, obtint un diplôme de médecine au Madras Medical College, et voyagea en Angleterre grâce à des bourses, obtenant un doctorat et une maîtrise en 1905 ainsi qu'une maîtrise en chirurgie à Édimbourg en 1910 {cite:wikipedia-mukhtar-ahmed-ansari-en}. Il travailla à l'hôpital London Lock and Charing Cross — où une aile porte encore son nom — et fut un pionnier indien de la chirurgie {cite:wikipedia-mukhtar-ahmed-ansari-en}. Au cours de sa dernière décennie, il a réalisé des centaines d'implants glanduaires utilisant les méthodes Steinach et Voronov et a publié les résultats dans le livre « Human Renewal » {cite:wikipedia-mukhtar-ahmed-ansari-en}.
 
-## Carrière nationaliste
+## Parade nationale
 
-Il assista à sa première session du Congrès en tant qu'étudiant en 1898 et présida le Congrès à Madras en 1927, exerçant plusieurs mandats comme secrétaire général du Comité du Congrès de toute l'Inde {cite:wikipedia-mukhtar-ahmed-ansari-en}. Il contribua à négocier le pacte de Lucknow de 1916, présida la Ligue musulmane en 1918 et 1920, dirigea la mission médicale indienne auprès des soldats turcs blessés des guerres balkaniques, et en mars 1920 dirigea une délégation du Khilafat en Angleterre qui rencontra Lloyd George {cite:wikipedia-mukhtar-ahmed-ansari-en}. À mesure que la politique de la Ligue devenait séparatiste, il se rapprocha de Gandhi et du Congrès ; lorsqu'il devint président du Congrès en 1927, il consacra presque toute sa fortune au mouvement {cite:wikipedia-mukhtar-ahmed-ansari-en}. Sa maison de Delhi, Darus Salaam, était un lieu régulier pour l'activité du Congrès et Gandhi un invité régulier {cite:wikipedia-mukhtar-ahmed-ansari-en}.
+Il assista à la première session de la conférence en tant qu'étudiant en 1898, dirigea la conférence à Madras en 1927 et en fut à plusieurs reprises le secrétaire {cite:wikipedia-mukhtar-ahmed-ansari-en}. Il participa aux négociations de la Charte de Lakhnu en 1916, dirigea la Ligue musulmane en 1918 et 1920, dirigea la mission médicale indienne pour les Turcs blessés lors des guerres balkaniques, et en mars 1920 mena une délégation du califat en Angleterre, où il rencontra Lloyd George {cite:wikipedia-mukhtar-ahmed-ansari-en}. À mesure que les politiques de la Ligue évoluaient vers le séparatisme, il se rapprocha de Gandhi et du Congrès, et après avoir été président du Congrès en 1927, il consacra la majeure partie de sa fortune au mouvement {cite:wikipedia-mukhtar-ahmed-ansari-en}. Sa maison à Delhi, Dar es Salaam, devint un lieu permanent pour les activités de la conférence, et Gandhi y était souvent un invité {cite:wikipedia-mukhtar-ahmed-ansari-en}.
 
-## La Jamia et sa mort
+## Université et décès
 
-Ansari fut l'un des fondateurs de la Jamia Millia Islamia et, après la mort de son premier chancelier Hakim Ajmal Khan en 1927, il fut chancelier de 1928 jusqu'à sa propre mort {cite:wikipedia-mukhtar-ahmed-ansari-en}{cite:wikipedia-mukhtar-ahmed-ansari-ur}. Il mourut d'une crise cardiaque le 10 mai 1936, dans un train reliant Mussoorie à Delhi, et est enterré dans les locaux de la Jamia à Delhi {cite:wikipedia-mukhtar-ahmed-ansari-en}{cite:wikipedia-mukhtar-ahmed-ansari-ar}.
+Ansari fut l'un des fondateurs de l'Université islamique de Millia et, après la mort de son premier conseiller, Hakim Ajmal Khan en 1927, il occupa la fonction de chancelier de 1928 jusqu'à sa mort {cite:wikipedia-mukhtar-ahmed-ansari-ar}{cite:wikipedia-mukhtar-ahmed-ansari-ur}. Il mourut d'une crise cardiaque le 10 mai 1936, dans un train de Mussoorie à Delhi, et fut enterré sur le campus de l'Université islamique Millia à Delhi {cite:wikipedia-mukhtar-ahmed-ansari-en}{cite:wikipedia-mukhtar-ahmed-ansari-ar}.
 
-## La foi, comme l'attestent les sources
+## La religion telle qu'attestée par les sources
 
-Les articles attestent de la descendance prétendue de sa famille du soufi d'Hérat, ce qui est un héritage familial, et ils relatent son plaidoyer du Khilafat ainsi que ses présidences de la Ligue et du Congrès, qui sont politiques ; aucun article ne nomme une école pour Ansari lui-même, et Wikidata indique sa religion uniquement comme islam {cite:wikidata-mukhtar-ahmed-ansari}. Les données du musée laissent donc son école inconnue et expose précisément les preuves.
+Ces articles prouvent la prétention de la famille d'être liée au soufi d'Hérat — l'origine familiale — et relatent sa défense du califat ainsi que sa présidence sur la Ligue et la Conférence — ce qui est une politique politique ; il n'existe aucun article mentionnant Ansari comme doctrine, et Wikidata ne désigne sa religion que comme « islam » {cite:wikidata-mukhtar-ahmed-ansari}. Ainsi, les archives du musée maintiennent sa doctrine inconnue, tout en présentant les preuves telles quelles.
 
 ## Sources
 
-- Les entités sources définies citées ci-dessus, enregistrées dans `data/source/`.
-- Les révisions de cet article doivent être datées et doivent indiquer la source qui a modifié chaque fait.
+- Les entités sources mentionnées ci-dessus sont listées dans `data/source/`.
+- Cette révision de l'article doit être datée et citer la source qui a modifié chaque incident.
