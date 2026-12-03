@@ -2,28 +2,28 @@
 id: person/abu-al-darda
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-person-02-b05
-  source: content/en/person/abu-al-darda.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/abu-al-darda.md}
 ---
+
 ## Résumé
-[[person/abu-al-darda|Abu al-Darda]] — « célèbre autant par sa kunya que par son nom », comme le dit Ibn Hajar ; son nom est Uwaymir ibn Qays al-Ansari al-Khazraji {cite:ibn-hajar-isaba p. 1161}. Son nom est discuté — certains disent que c'est Amir et qu'Uwaymir est un surnom, comme l'affirma al-Asma'i — et le nom de son père aussi : Amir, Malik, Tha'laba, Abdullah ou Zayd {cite:ibn-hajar-isaba p. 1161}.
+[[person/abu-al-darda|Abu Darda]] « Il est célèbre par sa kunya et son nom complet », comme le dit Ibn Hajar, et son nom est Uwaymir bin Qays al-Ansari al-Khazraji {cite:ibn-hajar-isaba p.1161}. Il y a des désaccords sur son nom ; on dit qu'il est 'Amir, et 'Uwaymir est un surnom, ce qu'a affirmé Al-Asma'i. Il y a des désaccords sur le nom de son père, d'autres disant 'Amir, Malik, Tha'labah, Abdullah ou Zaid. {cite:ibn-hajar-isaba p.1161}.
 
-## Sa conversion et Uhud
-Abu Shahr dit d'après Sa'id ibn Abd al-Aziz : il devint musulman le jour de Badr, assista à [[event/battle-of-uhud|Uhud]] et y combattit vaillamment {cite:ibn-hajar-isaba pp. 1161-1162}. Ibn Hajar rapporte de Shurayh ibn Ubayd que le Prophète dit le jour d'Uhud : « quel excellent cavalier qu'Uwaymir », et dit « il est le sage de ma communauté » {cite:ibn-hajar-isaba p. 1162}.
+## Son Islam et Uhud
+Abu Shahr déclara de Sa'id ibn Abdul Aziz : Il embrassa l'islam le jour de Badr et en fut témoin [[event/battle-of-uhud|Personne]] Et il le portait {cite:ibn-hajar-isaba p.1161} {cite:ibn-hajar-isaba p.1162}. Ibn Hajar raconta, dans Shurayh ibn Ubayd, que le Prophète dit le jour d'Ouhid : « Quel bel chevalier, Awamir, » et il répondit : « C'est l'homme sage de ma nation. » {cite:ibn-hajar-isaba p.1162}.
 
-## Le commerce et l'islam
-Al-A'mash dit d'après Khaythama, de lui : j'étais marchand avant la mission, puis j'essayai le commerce après l'islam, et les deux ne purent être réunis {cite:ibn-hajar-isaba p. 1162}. Ibn Hibban dit que Mu'awiya le nomma cadi de [[place/damascus|Damas]] sous le califat d'Umar {cite:ibn-hajar-isaba p. 1162}.
+## Commerce et islam
+Al-A'mash a raconté de Khaythamah de lui : J'étais marchand avant la résurrection, puis j'ai essayé de commercer après l'islam, mais ils ne se sont pas fusionnés. {cite:ibn-hajar-isaba p.1162}. Ibn Hibban déclara : Muawiya le nomma juge [[place/damascus|Damas]] Sous le califat d'Umar {cite:ibn-hajar-isaba p.1162}.
 
-## La transmission à partir de lui
-Il rapporta du Prophète et de Zayd ibn Thabit, A'isha, Abu Umama et Fadala ibn Ubayd ; rapportent de lui son fils Bilal, son épouse Umm al-Darda', Abu Idris al-Khawlani, Suwayd ibn Ghafla, Jubayr ibn Nufayr, Zayd ibn Wahb, Alqama ibn Qays et d'autres {cite:ibn-hajar-isaba p. 1162}.
+## Le roman à son sujet
+Il narra à partir du Prophète, de Zayd ibn Thabit, d'Aisha, d'Abu Umamah et de Fadala ibn Ubayd. Son fils Bilal et son épouse um al-Darda, Abu Idris al-Khawlani, Suwaid ibn Ghaflah, Jubayr ibn Nufayr, Zayd ibn Wahb, Alqama ibn Qays et d'autres ont raconté de lui. {cite:ibn-hajar-isaba p.1162}.
 
-## Sa mort : les avis divergents
-Abu Shahr dit d'après Sa'id ibn Abd al-Aziz : Abu al-Darda' et Ka'b al-Ahbar moururent dans les deux dernières années du califat d'Uthman ; al-Waqidi et un groupe dirent qu'il mourut en l'an trente-deux ; Ibn Abd al-Barr dit qu'il mourut après Siffin — et l'avis le plus solide chez les savants du hadith est qu'il mourut sous le califat d'Uthman {cite:ibn-hajar-isaba p. 1162}.
+## Sa mort : divergences d'opinion
+Abu Shahr raconte dans Saeed ibn Abd al-Aziz : Abu al-Darda et Ka'b al-Ahbar moururent deux ans restants du califat d'Uthman. Al-Waqidi et un groupe ont dit : Il mourut en l'an trente-deux. Ibn Abd al-Barr déclara : Il mourut après Siffin. L'opinion la plus juste parmi les érudits des hadiths est qu'il mourut sous le califat d'Uthman {cite:ibn-hajar-isaba p.1162}.
 
-## Parmi les Compagnons lecteurs et dans la chaîne d'Ibn Amir
+## Sur les récitateurs des Compagnons et la chaîne de récits d'Ibn Amir
 
-Al-Suyuti relève un second récit d'Anas qui compte Abu al-Darda' parmi ceux qui avaient rassemblé le Coran du vivant du Prophète, à la place d'Ubayy ibn Ka'b, avec Mu'adh ibn Jabal, Zayd ibn Thabit et Abu Zayd. {cite:itqan-suyuti-calcutta-1852 p. 167} Al-Dhahabi, cité par al-Suyuti, l'inclut parmi les sept Compagnons célèbres pour l'enseignement du Coran, et Khalifa ibn Sa'd est nommé comme son compagnon en Syrie. {cite:itqan-suyuti-calcutta-1852 p. 172} Dans al-Nashr, [[person/abdallah-ibn-amir-al-yahsibi|'Abd Allah ibn 'Amir al-Yahsubi]] lut auprès d'Abu al-Darda', comme l'affirma al-Dani et comme Ibn al-Jazari le juge fondé, et Abu al-Darda' lut auprès du Prophète. {cite:nashr-dahman-damascus-1345-v1 p. 154}
+Al-Suyuti rapporte qu'une seconde narration d'Anas considère Abu al-Darda parmi ceux qui ont compilé le Coran à l'époque du Prophète à la place d'Abu ibn Ka'b, ainsi qu'Abu ibn Jabal, Zayd ibn Tabit et Abu Zayd. {cite:itqan-suyuti-calcutta-1852 p. 167} Al-Dhahabi le mentionne, comme le raconte Al-Suyuti, parmi les sept célèbres compagnons qui récitaient le Coran, et il mentionne que Khalifa ibn Sa'd était le compagnon d'Abu al-Darda au Levant. {cite:itqan-suyuti-calcutta-1852 p. 172} Et dans « Al-Nashr », [[person/abdallah-ibn-amir-al-yahsibi|Abdullah bin Amer Al-Yahsabi]] Il a récité à Abu al-Darda' comme al-Dani l'a clarifié, et c'est authentique selon Ibn al-Jazari, et que c'est Abu al-Darda' récité au Prophète. {cite:nashr-dahman-damascus-1345-v1 p. 154}
+
+## Dans l'Encyclopédie du contenu islamique
+La carte mentionne qu'il est un Ansari Khazraji, le décrit comme l'imam exemplaire, l'homme sage de cette nation, juge de Damas et maître des récitateurs là-bas. Elle le compte parmi ceux qui ont récité au Prophète et compilé le Coran de son vivant. Elle date sa mort à l'an 32 durant le califat d'Uthman, et indique qu'on l'a dit autrement {cite:islamenc 108/10231}.

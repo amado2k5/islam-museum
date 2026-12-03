@@ -2,26 +2,31 @@
 id: person/abu-ayyub-al-ansari
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-person-02-b12
-  source: content/en/person/abu-ayyub-al-ansari.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/abu-ayyub-al-ansari.md}
 ---
-## En bref
-Khalid ibn Zayd ibn Kulayb al-Najjari, Abu Ayyub al-Ansari, l'hôte du Prophète à Médine {cite:sahih-al-bukhari}.
 
-## Il prend la sacoche de selle
-Lorsque la chamelle du Prophète s'agenouilla à l'endroit où se dresse aujourd'hui la Mosquée du Prophète — parmi les Banu al-Najjar, ses parents maternels —, Abu Ayyub se hâta vers la sacoche de selle et la fit entrer dans sa maison. Le Prophète disait : « L'homme est avec ses bagages » {cite:mubarakpuri-raheeq p.173}.
+## Résumé
+Khalid ibn Zayd ibn Kulayb al-Najari, Abu Ayyub al-Ansari, l'hôte du Prophète à Médine {cite:sahih-al-bukhari}.
 
-Dans le récit d'Anas chez al-Bukhari, le Prophète demanda : « Laquelle des maisons des nôtres est la plus proche ? » Abu Ayyub dit : « Moi, ô Messager de Dieu ; voici ma maison et voici ma porte. » Il dit : « Va nous préparer un lieu de repos » {cite:sahih-al-bukhari}.
+## Nomads Initiative
+Lorsque la chameau du Prophète fut bénie aujourd'hui sur le site de la mosquée du Prophète — à Banu al-Najjar, ses oncles maternels — Abu Ayyub se hâta de partir en route et l'amena chez lui, et le Prophète disait : « Une personne est avec sa caravane {cite:mubarakpuri-raheeq p.173}.
 
-## Par la suite
-Le Prophète resta chez lui jusqu'à la construction de la mosquée et de ses appartements. Abu Ayyub fut tué sous les murs de Constantinople et, selon le récit le plus connu, y fut enterré {cite:tabaqat-ibn-sad}.
+Dans le récit d'Anas par Al-Bukhari, le Prophète demanda : Quelles maisons de notre peuple sont les plus proches ? Abu Ayyub dit : Ô Messager d'Allah, c'est ma maison et voici ma porte ; alors il dit : Alors mets-toi en route et prépare un camp pour nous {cite:sahih-al-bukhari}.
 
-## Le séjour du Prophète dans sa maison (Le Nectar cacheté p.173)
-Lorsque le Prophète entra à Médine, sa chamelle passa devant les maisons. Il disait à quiconque saisissait sa bride : « Laissez-la, car elle est commandée », jusqu'à ce qu'elle s'agenouille à l'emplacement de la Mosquée du Prophète. Abu Ayyub dit que sa maison était la plus proche et invita le Prophète à y entrer. Le Prophète dit : « Va nous préparer un lieu de repos » ([[event/hijra-journey-to-medina|Le voyage de l'Hégire et l'entrée à Médine]]) {cite:mubarakpuri-raheeq p.173} {cite:sahih-al-bukhari 1/556}.
+## Après ça
+Le Prophète resta avec lui jusqu'à la construction de la mosquée et de ses pièces, Abu Ayyub fut tué près des murs de Constantinople, et il y fut enterré selon la célèbre {cite:tabaqat-ibn-sad}.
 
-## Le récit de l'Encyclopaedia of Islam
-La notice de l'Encyclopaedia of Islam (2e éd.) sur Abu Ayyub al-Ansari, Compagnon du Prophète, dit que le Prophète logea dans sa maison lors de l'émigration à Médine, avant que sa propre mosquée et sa maison ne soient bâties. Il prit part à toutes les expéditions du Prophète et servit sous 'Amr b. al-'As lors de la conquête de l'Égypte. 'Ali le nomma gouverneur de Médine, mais il dut rejoindre 'Ali en Iraq lorsque Busr b. Abi Artat approcha de la ville avec 3 000 hommes, et il combattit dans les batailles d''Ali là-bas. Sous Mu'awiya, il participa à l'invasion de Chypre et à l'expédition contre Constantinople, où il mourut de dysenterie en 52/672 (l'article donne aussi 50, 51 et 55), et fut enterré sous les murs de la ville à sa demande. Des 150 hadiths qui lui sont attribués, l'article dit qu'al-Bukhari en admit treize. {cite:encyclopaedia-of-islam-2 vol. 1 p. 127}
+
+
+## La descente du Prophète dans sa maison (Al-Raheeq Al-Makhutum, p. 173)
+Lorsque le Prophète entrait dans Médine et que sa monture passait devant la maison, il disait à tous ceux qui prenaient ses rênes de la libérer parce qu'on lui avait ordonné, jusqu'à ce qu'elle soit bénie sur le site de la mosquée du Prophète. Abu Ayyub dit que sa maison était la plus proche du sol et qu'il y entrerait dans sa maison. Le Prophète dit : Allez nous préparer un camp ([[event/hijra-journey-to-medina|Parcours d'immigration et entrée dans la ville]]) {cite:mubarakpuri-raheeq p.173} {cite:sahih-al-bukhari 1/556}.
+
+## Medina (tiré du livre d'Al-Sallabi)
+Après Sahl ibn Hunayf et Tamam ibn al-Abbas, Ali nomma Abu Ayyub al-Ansari gouverneur de Médine. Puis Médine sortit du règne d'Ali et entra dans celui de Muawiya, se transformant d'une base califale en une province parmi les provinces {cite:sallabi-ali-vol1 p. 325}.
+
+## Récit de l'Encyclopédie de l'Islam
+L'encyclopédie mentionne que le Prophète séjourna dans la maison d'Abu Ayyub lors de sa migration vers Médine avant que sa mosquée et sa maison ne soient construites. Abu Ayyub assista à toutes les campagnes du Prophète et servit sous le commandement d'Amr ibn al-As lors de la conquête de l'Égypte. Ali le nomma à Médine, mais il fut contraint de le rejoindre en Irak lorsque Basr ibn Abi Artah s'approcha avec trois mille hommes et participa aux guerres d'Ali. Sous le règne de Muawiya, il participa à l'invasion de Chypre et à la campagne contre Constantinople, où il mourut à Ducentria en 52 H / 672 ap. J.-C. (l'encyclopédie mentionne les années 50, 51 et 55), et fut enterré sous les murs de la ville selon son testament. Parmi les hadiths qui lui sont attribués, on compte environ cent cinquante, et l'encyclopédie mentionne qu'al-Boukharie en reconnut treize. {cite:encyclopaedia-of-islam-2 vol. 1 p. 127}
+
+## Dans l'Encyclopédie du contenu islamique
+La carte indique qu'il s'appelle Khalid ibn Zaid ibn Kulayb de Banu Najjar, et qu'il a été témoin d'Aqaba, Badr, Uhud, la Tranchée et d'autres sites. Il est décrit comme courageux, patient, pieux et dévoué à la bataille et au jihad, et qu'il a vécu jusqu'à l'époque des Omeyyades. {cite:islamenc 108/10167}.

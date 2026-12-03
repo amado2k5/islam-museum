@@ -2,23 +2,22 @@
 id: person/abu-bakr-ibn-al-arabi-qadi
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-person-02-b13
-  source: content/en/person/abu-bakr-ibn-al-arabi-qadi.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/abu-bakr-ibn-al-arabi-qadi.md}
 ---
-## Vue d'ensemble
-Le cadi Abu Bakr Muhammad ibn Abd Allah ibn al-Arabi al-Ma'afiri, l'un des savants d'al-Andalus. Il naquit la nuit du jeudi, huit nuits avant la fin de Sha'ban 468 H, mourut en 543 H et fut enterré à Fès. {cite:nafh-tib-maqqari p.30-31}
+## Résumé
+Le juge Abu Bakr Muhammad ibn Abdullah ibn al-Arabi al-Ma'afiri, l'un des érudits de l'Andalousie. Il naquit la nuit du jeudi huitième de Sha'ban, 468 H, mourut en 543 H et fut enterré à Fez. {cite:nafh-tib-maqqari p.30-31}
 
-## Ses voyages
-Il partit vers l'Orient avec son père au début de Rabi al-Awwal 485 H. Il entendit le hadith en al-Andalus, à Béjaïa, Mahdia, Alexandrie, en Égypte, à Damas, La Mecque et Bagdad. À Bagdad, il rencontra Abu Bakr al-Shashi et Abu Hamid al-Ghazali, et lut la littérature avec al-Tabrizi. {cite:nafh-tib-maqqari p.30-31}
+## Le voyage
+Il voyagea vers l'Orient avec son père au début de Rabi' al-Awwal en l'an 485 H. Il entendit en Andalousie, Bejaia, Mahdia, Alexandrie, Égypte, Damas, La Mecque et Bagdad. À Bagdad, il rencontra Abu Bakr al-Shashi et Abu Hamid al-Ghazali. Il étudia la littérature sous la direction d'al-Tabrizi. {cite:nafh-tib-maqqari p.30-31}
 
-Al-Maqqari le cite disant que tous ceux qui voyagèrent ne rapportèrent pas autant de savoir que lui, sauf al-Baji. {cite:nafh-tib-maqqari p.30-31}
+Al-Maqri cite de lui que tous ceux qui voyageaient n'apportaient pas le même savoir qu'il apportait, sauf Al-Baji. {cite:nafh-tib-maqqari p.30-31}
 
-## Sa judicature
-Il revint en al-Andalus en 493 H et fut nommé cadi de Séville. Al-Maqqari dit qu'il exerça la judicature avec rigueur dans la vérité, et l'on rapporte qu'il ordonna de percer les joues d'un joueur de flûte. Puis il fut démis de la judicature et se consacra à la diffusion du savoir. Il mourut à Mughayla, un village de [[place/fez|Fès]]. {cite:nafh-tib-maqqari p.30-31}
+## Pouvoir judiciaire
+Il retourna à al-Andalus en 493 H et fut nommé juge de Séville. Al-Maqri mentionne qu'il a exercé la fonction de juge avec une grande rigueur dans la justice, et il est raconté qu'il ordonna le forage d'Ashdaq Zamir. Il fut ensuite renvoyé de la justice et se consacra à la diffusion du savoir. Il mourut à Maghila, un village de la ville [[place/fez|Fès]]. {cite:nafh-tib-maqqari p.30-31}
 
 ## Ses œuvres
-Les données lui attribuent l'[[work/ahkam-al-quran-ibn-al-arabi|Ahkam al-Qur'an]], sur l'autorité du « Kashf al-Zunun ». Ses autres livres ne sont pas mentionnés ici, et demandent une source supplémentaire.
+Des données lui sont attribuées [[work/ahkam-al-quran-ibn-al-arabi|Décisions du Coran]], basé sur « Kashf al-Zunun ». Sauf mention ici : le reste de ses livres. Nécessite une source supplémentaire.
+
+## Dans l'Encyclopédie du contenu islamique
+La carte mentionne qu'il s'agit d'Abu Bakr Muhammad ibn Abdullah ibn al-Arabi al-Ma'afiri al-Andalusi al-Ishbil, érudit des hadiths, juriste malike, juge, né en 468 {cite:islamenc 108/10390}.
