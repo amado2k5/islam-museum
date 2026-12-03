@@ -2,11 +2,11 @@
 id: person/baha-al-din-al-qifti
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/baha-al-din-al-qifti.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/baha-al-din-al-qifti.md}
 ---
 ## Ringkasan
-Baha' al-Din al-Qifti al-Qadi; ia mempelajari hukum di bawah bimbingan al-Majd al-Qushayri, mempelajari prinsip-prinsip 'al-Shams al-Isfahani di Qus, dan bertemu di Kairo dengan Izz al-Din ibn Abd al-Salam dan al-Zaki al-Mundhiri. {cite:shadharat-dhahab p. 768-769}
+Baha' al-Din al-Qadi al-Qadir; ia mempelajari hukum di bawah bimbingan al-Majd al-Qushayri dan al-'Usl di bawah al-Shams al-Isfahani di al-Qas, serta bertemu dengan Izz al-Din ibn Abd al-Salam dan al-Zaki al-Mandari di Kairo. {cite:shadharat-dhahab p. 768-769}
 
-## Masa Peradilannya
-Ia diangkat menjadi hakim Asna dan menyampaikan belasungkawa di sana—Asna sangat dipengaruhi oleh Rafidah menurut sumber, sehingga ia mendukung Sunni sementara Rafidah membunuhnya, dan Tuhan melindunginya dari mereka. Di antara mereka yang mendapat manfaat darinya adalah Taqi al-Din Ibn Daqiq al-'Id, yang menulis banyak buku, dan waktunya terbagi antara membaca, mengajar, dan menulis. {cite:shadharat-dhahab p. 768-769}
+## Kebijaksanaan
+Ia mempraktikkan kebijaksanaan al-Isna dan ajaran Mu'izziyah — menurut sumbernya, al-Isna penuh dengan al-Rafidah — dan berdiri teguh pada Sunnah hingga al-Rafidah memutuskan untuk membunuhnya; Allah melindunginya. Taqi al-Din ibn Duqqaq al-'Id termasuk di antara mereka yang mendapat manfaat darinya; ia menulis banyak buku, dan waktunya terbagi antara pembacaan, pengajaran, dan penulisan. {cite:shadharat-dhahab p. 768-769}

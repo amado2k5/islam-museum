@@ -2,8 +2,8 @@
 id: person/bilal-ibn-rabah
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-23, source: content/ar/person/bilal-ibn-rabah.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/bilal-ibn-rabah.md}
 ---
 
 ## Ikhtisar
@@ -67,6 +67,9 @@ Sang sheikh menceritakan bahwa Abdul Rahman bin Awf menawarkan Bilal bin Rabah u
 Sheikh menceritakan bahwa para sahabat meminta Bilal untuk memanggil adhan di Masjid Al-Aqsa, sehingga ia memanggil adhan, yang membuat semua yang hadir menangis dan mengingatkan mereka pada Nabi ⁦(needs_source: رواية يذكرها الشيخ)⁩ {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep08 00:19:30}. Diceritakan bahwa Nabi memberitahu Bilal bahwa ia mendengar suara sepatunya di tangan di Surga. ⁦(needs_source: الجملة غير واضحة في بعض مواضعها)⁩ {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep08 01:12:30}.
 
 Sheikh mengatakan bahwa Islam menyamakan Khabbab ibn Al-Art dengan Ibn Umar ibn Al-Khattab dalam segala hal ⁦(needs_source: الترتيب كما يذكره الشيخ)⁩ {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep09 00:29:00}.
+
+## Dalam Ensiklopedia Konten Islam
+Kartu tersebut menyebutkan bahwa ibunya adalah seekor merpati, dan Abu Bakr al-Siddiq membelinya dari para musyrik yang menyiksanya karena monoteisme, sehingga ia membebaskannya. Ia setia kepada Nabi, memberi izin, dan menyaksikan semua pertempuran bersamanya. Nabi menjaga persaudaraan dengan Abu Ubaidah ibn al-Jarrah, lalu pergi sebagai mujahid setelah kematian Nabi hingga wafat di Suriah pada tahun 20 H {cite:islamenc 108/10146}.
 
 ## Untuk kuncup
 Bilal ibn Rabah adalah salah satu Muslim pertama, lahir di Mekah dari ibu Abyssinia. Kaumnya menyakitinya karena kepercayaannya, sehingga ia biasa mengucapkan 'Ahad Ahad,' hingga Abu Bakr membelinya dan membebaskannya. Nabi memilihnya sebagai muezzin, dan ia adalah suara pertama yang menyerukan Muslim untuk shalat, dan seruannya masih terdengar di seluruh dunia hingga hari ini.

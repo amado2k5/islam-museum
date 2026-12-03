@@ -2,20 +2,20 @@
 id: person/ashinas-al-turki
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/ashinas-al-turki.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/ashinas-al-turki.md}
 ---
-## Ringkasan
-Ashnas al-Turki, mantan al-Mu'tasim. {cite:futuh-buldan-maarif-1407}
+## Ikhtisar
+Ashinas Al-Turki, rekan Al-Mu'tasim. {cite:futuh-buldan-maarif-1407}
 
 ## Di Al-Baladhuri
-Al-Mu'tasim mempercayakan istana Al-Rashid kepadanya dengan Qatil. Kemudian ia menempatkannya di antara mereka yang berkumpul bersamanya dari para komandan seperti Rukh Fairuz secara diam-diam kepada siapa pun yang melihatnya. {cite:futuh-buldan-maarif-1407}
+Al-Mu'tasim memberinya Istana Rashid di Al-Qatul. Ia kemudian menetap di sana bersama para komandannya di Karkh Fayruz di Samarra. {cite:futuh-buldan-maarif-1407}
 
-## Di Al-Suyuti
-Al-Suyuti menyebutkan bahwa al-Wathiq mengangkatnya sebagai penerus kesultanan pada tahun 228 H, mengenakan dua syal berhias permata dan mahkota berhias permata. Al-Suyuti berkata: "Dan saya pikir dia adalah khalifah pertama yang menggantikan seorang sultan." {cite:tarikh-khulafa-minhaj-1434 p.529}
+## Di Soyuti
+Al-Suwaiti mengatakan bahwa al-Wathiq mengangkatnya sebagai sultan atas negara pada tahun 228 H, dan mengenakan dua syal berhiasi permata serta mahkota yang dihiasi permata. Ia berkata: "Saya percaya ia adalah khalifah pertama yang mengangkat seorang sultan." {cite:tarikh-khulafa-minhaj-1434 p.529}
 
 ## Di Al-Masoudi
-Al-Mu'tasim dan rekan-rekannya dari Turki memotong tempat yang dikenal sebagai Karkh Samarra. {cite:muruj-al-dhahab p.445}
+Al-Masoudi mengatakan bahwa Al-Mu'tasim dan para rekan-rekannya yang berasal dari Turki memberinya tempat yang dikenal sebagai Karkh Samarra. {cite:muruj-al-dhahab p.445}
 
 ## Catatan
-- Tiga sumber, masing-masing dipindahkan; Narasi Al-Suuti mungkin perlu ditinjau, karena ada dalam data entitas yang digabungkan dengan narasi Al-Baladhuri. Sumber tambahan diperlukan.
+- Tiga sumber, masing-masing menyajikan satu aspeknya. Laporan Ciuti mungkin perlu ditinjau; data entitas tersebut digabungkan dengan data Al-Baldouri. Sumber tambahan diperlukan.

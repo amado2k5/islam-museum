@@ -2,18 +2,18 @@
 id: person/bujayr-ibn-bujra
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/bujayr-ibn-bujra.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/bujayr-ibn-bujra.md}
 ---
 ## Ringkasan
-Seorang pria dari Tayy, Ibn Ishaq, menyebutkan bahwa ia melafalkan ayat-ayat tentang kisah sapi yang menunjukkan Akaidir, mengonfirmasi pernyataan Nabi kepada Khalid. {cite:ibn-hisham-saqqa 4/170}
+Seorang pria dari Tay, Ibn Ishaq, mengatakan bahwa ia menyampaikan ayat-ayat tentang kisah sapi yang merujuk pada Akedir, menegaskan firman Nabi kepada Khalid. {cite:ibn-hisham-saqqa 4/170}
 
 ## Dalam Pertempuran Tabuk
-Ibn Ishaq menyebutnya: "Seorang pria dari Tayy bernama Bujir ibn Bajrah." Ia membacakan ayat-ayat yang menyatakan Nabi kepada Khalid: 'Engkau akan menemukannya berburu ternak.' {cite:ibn-hisham-saqqa 4/170}
+Ibn Ishaq menyebutnya "seorang pria Tayti bernama Bajar ibn Bajrah," yang membacakan ayat-ayat yang menyebutkan kata-kata Nabi kepada Khalid: Kamu akan menemukannya berburu ternak. {cite:ibn-hisham-saqqa 4/170}
 
 ## Suku
-Garis keturunannya adalah Ibn Ishaq: seorang pria dari Tayy. {cite:ibn-hisham-saqqa 4/170}
+Ibn Ishaq menceritakan garis keturunannya: seorang pria dari Tayy. {cite:ibn-hisham-saqqa 4/170}
 
 ## Sumber dan catatan keperawatan
-- Nama tersebut terbaca pada gambar di hlm.170 sebagai 'Bujir bin Bajra'; pemindaian otomatis membingungkan huruf 'ba' dan 'm'.
-- Teks ini muncul dalam buku dalam dua bentuk; teksnya tidak mendukung ayat-ayat tersebut.
+- Nama tertulis di halaman gambar, hlm. 170 "Boujir bin Bajra"; pemindaian OCR membingungkan ba dan mim.
+- Buku ini muncul dalam dua bentuk; teksnya tidak menyebutkan urutan ayat.
