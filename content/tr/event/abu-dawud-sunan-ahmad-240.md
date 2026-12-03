@@ -2,11 +2,11 @@
 id: event/abu-dawud-sunan-ahmad-240
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/abu-dawud-sunan-ahmad-240.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/event/abu-dawud-sunan-ahmad-240.md}
 ---
-## Özet
-Ebu Davud'un 'Sünan'ı derleyip İmam Ahmed'e sunduğu, onun da namazını dilediği ve onayladığı söylenir {cite:tarikh-islam-dhahabi p. 359}; Ahmed 241 Hicri'de öldüğü için teklif ondan önce gerçekleşmiştir.
+## Genel Bakış
+Ebu Davud'un Sünnet'i yazdığı ve İmam Ahmed'e sunduğu, onun da beğendiği ve onayladığı söylenir {cite:tarikh-islam-dhahabi p. 359}; Ahmad 241 yılında öldüğünden, ücret o yıldan önce kaydedilmiştir.
 
 ## Beş yüz binden dört bin sekiz yüze kadar
-İbn Dasa şöyle dedi: Ebu Davud'un şöyle dediğini duydum: Allah'ın Elçi'nden beş yüz bin hadis yazdım ve Sünan Kitabı'nda yer alanları seçtim; Dört bin sekiz yüz hadis topladım, Sahih ve benzerlerinden bahsettim {cite:tarikh-islam-dhahabi p. 360}. Hadislere değer hakkında ayrıntılı notlar ekleyen ilk kişi oydu ve öğrencisi Tirmidi tarafından daha sistematik eleştirilerin yolunu açtı {cite:encyclopaedia-of-islam-2 vol. 1 p. 133}.
+İbn Dasa onun şöyle dediğini duydu: Allah'ın Resulef'inden beş yüz bin rivayet yazdım ve Sünnet'e eklediğim dört bin sekiz yüz rivayeti seçtim, ses rivayetlerini ve onlara benzeyenleri ya da yakınlarını belirttim {cite:tarikh-islam-dhahabi p. 360}. Geleneklerin kendisine olan değerine dair ayrıntılı notlar ekleyen ilk kişi oldu ve öğrencisi el-Tirmidi'ye yönelik daha sistematik eleştirilerin yolunu açtı {cite:encyclopaedia-of-islam-2 vol. 1 p. 133}.

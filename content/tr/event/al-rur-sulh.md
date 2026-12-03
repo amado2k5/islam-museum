@@ -2,19 +2,19 @@
 id: event/al-rur-sulh
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/al-rur-sulh.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/event/al-rur-sulh.md}
 ---
-## Özet
-Muhammed bin el-Kasim [[person/muhammad-ibn-al-qasim|, Sindh'in şehirlerinden biri]] olan El-Rur [[place/al-rur|'a ulaştı]], aylarca kuşattı ve ardından barışçıl bir şekilde yeniden ele geçirdi. {cite:futuh-buldan-maarif-1407}
+## Genel Bakış
+[[person/muhammad-ibn-al-qasim|Muhammed bin El-Kasım]] Varış [[place/al-rur|Ruhr]] Sindh'in şehirlerinden biriydi. Aylarca kuşattı, ardından antlaşmayla ele geçirdi. {cite:futuh-buldan-maarif-1407}
 
-## Kuşatma ve uzlaşma
-Rur bir dağdaydı, bu yüzden aylarca kuşattı. Onları öldürmemek ve kabilelerini ifşa etmemek şartıyla barışçıl bir şekilde fethetti. Çölün sadece Hristiyanların, Yahudilerin kiliselerinden ve Magianların ateşlerinin evlerinden ibaret olduğunu söyledi. {cite:futuh-buldan-maarif-1407}
+## Abluka ve Antlaşma
+Rur bir tepedeydi ve aylarca halkını kuşattı. Onları öldürmemek ya da tomurcuklarına müdahale etmemek şartıyla, bir antlaşmayla ele geçirdi. Tomurcukların sadece Hristiyanların ve Yahudilerin kiliseleri ile Magi'nin ateş tapınaklarından başka bir şey olmadığını söyledi. {cite:futuh-buldan-maarif-1407}
 
-Vergiyi Rur'da koydu ve bir cami inşa etti. {cite:futuh-buldan-maarif-1407}
+Rur'da vergi ödemek zorunda kaldılar ve orada bir cami inşa ettiler. {cite:futuh-buldan-maarif-1407}
 
 ## Rur'dan sonra
-Muhammed, demiryolu olan Don Piás şehrine doğru yola çıktı ve şehri fethetti. Kaynak, demiryolunun şimdi harabe halinde olduğunu belirtiyor. {cite:futuh-buldan-maarif-1407}
+Muhammed, Pias'ın arkasındaki Sika şehrine yürüdü ve şehri ele geçirdi. Kaynak, demiryolunun şu anda harabe halinde olduğunu söylüyor. {cite:futuh-buldan-maarif-1407}
 
 ## Notlar
-Verilerde bir olay tarihi belirtilmemektedir; ek bir kaynak gereklidir.
+Veri olay tarihi sağlamaz; ek bir kaynağa ihtiyacınız vardır.

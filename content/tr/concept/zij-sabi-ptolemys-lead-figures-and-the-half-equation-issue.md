@@ -2,11 +2,11 @@
 id: concept/zij-sabi-ptolemys-lead-figures-and-the-half-equation-issue
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/zij-sabi-ptolemys-lead-figures-and-the-half-equation-issue.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/zij-sabi-ptolemys-lead-figures-and-the-half-equation-issue.md}
 ---
 ## Özet
-Al-Battani, Ptolemaios'un ayın en fazla iki modifikasyondan üstünlüğünü hesapladığını belirtir; bu değişiklikler ay hizalanmasının beş parça, güneşin hizalanmasının ise iki parça ve yirmi üç ve yirmi dakika olduğu için erdemin yedi şah damarı ve beş buçuk dakika olduğunu, yani neredeyse bir saatlik öncelik verdiğini ve bunun ay hizalamasının üç parçaya ulaşması durumunda geçerli olmadığını belirtir. {cite:zij-sabi-nallino-byblion p.144}.
+Al-Battani, Ptolemaios'un ayın ilerlemesini aralarındaki daha büyük denkleme dayandırdığını söyler; ay beş parça, güneş ise iki parça yirmi üç dakika; bu fark yaklaşık yedi parça beş buçuk dakikaya ulaşır ve ilerleme yaklaşık bir saattir. Ay'ın denklemi üç parça olduğunda bunun geçerli olmadığını belirtir. {cite:zij-sabi-nallino-byblion p.144}.
 
-## Daha hassas hesaplama
-Al-Battani, lütufun yarısını ve yarısını alıp değiştirilmiş özellikten aya aitse çıkarıp, güneşe aitse ise ay'ın ortası olarak ayın özel statüsünü doğrulayan doğru ve en akıllıca yöntemi kabul eder. {cite:zij-sabi-nallino-byblion p.145}.
+## En doğru hesaplama
+Al-Batani en iyi ve daha doğru yöntemin farkın yarısını ve altıncıyı aldığına ya da düzeltilmiş anomaliye ekleyip çıkardığına inanır; çünkü fark güneşe veya aya aittir, böylece aydaki anomali gerçek ve merkezi kavuşumlar arasındaki orta noktaya uygundur. {cite:zij-sabi-nallino-byblion p.145}.

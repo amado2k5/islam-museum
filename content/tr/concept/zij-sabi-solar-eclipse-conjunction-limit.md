@@ -2,11 +2,11 @@
 id: concept/zij-sabi-solar-eclipse-conjunction-limit
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/zij-sabi-solar-eclipse-conjunction-limit.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/zij-sabi-solar-eclipse-conjunction-limit.md}
 ---
-## Toplantı ve Zümrüt Sınırları
-Güneş tutulmaları bölümü, buluşma sırasında orta enlem hareketini inceleyerek başlar: eğer tutulma, güneş için birleşimin üst kısmında çizilen ekliptik sınırları ile tam ayları arasında gerçekleşirse, tutulabilir, ancak artar veya azalırsa hiçbir bölgede gerçekleşmez. Daha sonra kavuşmanın gündüz mi yoksa gün doğumu ya da gün batımına yakın mı gerçekleştiğini incelerek tutulmanın tamamının mı yoksa kısmen mi görüldüğünü belirler. {cite:zij-sabi-nallino-byblion p.161}
+## Kavuşum ve Tutulma Sınırları
+Güneş tutulması bölümü, kavuşum sayfasındaki orta enlemin hareketini inceleyerek başlar. Eğer tutulma, kavuşum sayfasında basılı olan güneş tutulması sınırları ile dolunay sayfası arasında kalıyorsa, tutulma mümkündür; eğer tutulma aşılır veya geri çekilirse, hiçbir iklimde tutulma gerçekleşmez. Sonra muhasebeci, kavuşmanın gündüz mi yoksa gün doğumu ya da gün batımına yakın mı gerçekleştiğini sorar, böylece tamamının ya da bir kısmının görünür olup olmadığını kontrol eder. {cite:zij-sabi-nallino-byblion p.161}
 
-## Sınır Koruma
-Metin, tutulma gerçekleşmezse, şüphe durumlarında bu sınırların kullanıldığını ve tutulmanın şüpheli iki değer arasında olduğunu belirtir. {cite:zij-sabi-nallino-byblion p.161}
+## Sınır uyumu
+Metin, tutulma belirsiz olduğunda sınırların karar için kullanıldığını ve bu belirsizliğin iki değer arasında olduğunu belirtir. {cite:zij-sabi-nallino-byblion p.161}
