@@ -4,6 +4,7 @@ label: { ar: "محمد بن أحمد الخوارزمي الكاتب", en: "Muha
 names:
   - { value: "أبو عبد الله محمد بن أحمد بن يوسف الخوارزمي", kind: full, lang: ar }
   - { value: "author of Mafatih al-Ulum", kind: alternate, lang: en }
+  - { value: "الكاتب البلخي", kind: nisba, lang: ar }
 gender: male
 roles: [writer, scholar]
 faith:
@@ -22,6 +23,12 @@ summary:
 wings: [people]
 regions: [persia-central-asia]
 periods: [period/buyid-seljuk-fatimid-era]
-sources: [source/khwarizmi-mafatih-ulum-1930]
+sources: [source/khwarizmi-mafatih-ulum-1930, source/al-aalam]
 status: { review: published, completeness: 2 }
-provenance: { layer: own-research, generated_by: devin-drafter-w2-25, model: SWE-2, run: inventions-w2-25, source: "Mafatih al-Ulum 1930 Cairo printing, archive.org OCR in hand; the sakk passage in the diwan chapter read" }
+died: { edtf: "997", hijri: "0387", calendar: gregorian, precision: year, status: tradition, sources: [source/al-aalam] }
+provenance:
+  layer: own-research
+  source: "al-Zirikli, al-A'lam, vol. 5 p. 312 (entry read in the OpenITI/Shamela text); al-Khwarizmi, Mafatih al-Ulum (1930 Cairo printing), diwan chapter"
+  generated_by: "Claude Code subagent (prose-gaps drafter)"
+  model: claude-sonnet-5-5
+  run: prose-gaps-vast-49

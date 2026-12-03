@@ -8,15 +8,14 @@ label:
   fr: "Abu Hafs Umar ibn Ibrahim al-Ansari al-Awsi"
   ur: "ابو حفص عمر بن ابراہیم الانصاری العوسی"
 roles: [muqri]
+names:
+  - { kind: full, lang: ar, value: "عمر بن إبراهيم بن عمر الأنصاري الأوسي" }
+  - { kind: laqab, lang: ar, value: "سراج الدين" }
+  - { kind: kunya, lang: ar, value: "أبو حفص" }
 gender: male
 summary:
-  ar: "بطاقة أولية لأبي حفص عمر بن إبراهيم الأنصاري الأوسي، مقرئ مالكي أندلسي؛ تذكره معاجم الأعلام ولم تُراجع ترجمته على الصفحة بعد."
-  en: "Draft card for Abu Hafs Umar ibn Ibrahim al-Ansari al-Awsi, the Andalusian Maliki muqri; the biographical entry is not yet checked on the page."
-  es: "Ficha de borrador para Abu Hafs Umar ibn Ibrahim al-Ansari al-Awsi, el muqri malikí andalusí; la entrada biográfica aún no ha sido verificada en la página."
-  fr: "Fiche de recrutement d'Abu Hafs Umar ibn Ibrahim al-Ansari al-Awsi, le muqri malikite andalou; la notice biographique n'est pas encore vérifiée sur la page."
-  ur: "ابو حفص عمر بن ابراہیم الانصاری العوسی، اندلس کے مالکی مقری کے لیے ڈرافٹ کارڈ؛ سوانح عمری کے اندراج کو ابھی تک صفحہ پر چیک نہیں کیا گیا ہے۔"
-  tr: "Endülüslü Maliki şifacı Ebu Hafs Ömer bin İbrahim el-Ensari el-Avsi'nin ön kartı; Önemli Sözlükler ve biyografisi tarafından henüz incelenmemiştir."
-  id: "Kartu pendahuluan oleh Abu Hafs Umar ibn Ibrahim al-Ansari al-Awsi, seorang pembaca Maliki Andalusia; disebutkan oleh Kamus Terkenal dan biografinya belum ditinjau di halaman tersebut."
+  ar: "عمر بن إبراهيم بن عمر، سراج الدين، أبو حفص الأنصاري الأوسي، مقرئ مالكي من أهل مرسية، توفي سنة 751هـ ⁦(1350م)⁩، وله «زهر الكمام في قصة يوسف» في 17 مجلساً."
+  en: "Umar ibn Ibrahim ibn Umar, Siraj al-Din, Abu Hafs al-Ansari al-Awsi, a Maliki Qur'an reciter from Murcia who died in 751 AH (1350 CE); author of Zahr al-Kamam fi Qissat Yusuf in 17 sessions."
 wings: [people]
 regions: [andalus-europe]
 periods: [period/crusades-ayyubid-mamluk]
@@ -26,17 +25,19 @@ occupations:
     status: historical
     note: "merge-map link from role 'muqri', Job Browser linking wave 28"
     sources: [source/al-aalam]
-relations:
-  - { type: lived_in, target: place/al-andalus, sources: [source/al-aalam] }
 sources: [source/al-aalam]
 external_ids:
   wikidata: Q124328540
+status:
+  review: published
+  completeness: 3
+died: { edtf: "1350", hijri: "0751", calendar: gregorian, precision: year, status: tradition, sources: [source/al-aalam] }
+relations:
+  - { type: lived_in, target: place/murcia, sources: [source/al-aalam] }
+  - { type: lived_in, target: place/al-andalus, sources: [source/al-aalam] }
 provenance:
   layer: own-research
-  source: "Wikidata candidate; book source: al-Zirikli, al-A'lam — entry not yet read on the page"
-  generated_by: "Devin (SWE-2 High)"
-  model: "SWE-2 High"
-  run: wikidata-import-0067
-status:
-  review: draft
-  completeness: 1
+  source: "al-Zirikli, al-A'lam, vol. 5 p. 39 (entry read in the OpenITI/Shamela text)"
+  generated_by: "Claude Code subagent (prose-gaps drafter)"
+  model: claude-sonnet-5-5
+  run: prose-gaps-vast-50

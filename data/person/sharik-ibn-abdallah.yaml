@@ -3,10 +3,6 @@ class: person
 label: { ar: "شريك بن عبد الله", en: "Sharik ibn Abd Allah", es: "Sharik ibn Abd Allah", fr: "Sharik ibn Abd Allah", ur: "شریک بن عبد اللہ" }
 roles: [scholar, jurist]
 gender: male
-born:
-  hijri: "0095"
-  status: tradition
-  sources: [source/tarikh-baghdad-khatib]
 summary:
   ar: "أبو عبد الله شريك بن عبد الله بن أبي شريك، وهو الحارث بن أوس بن الحوث بن ذهل بن وهيب بن سعد بن مالك بن النخع النخعي المضحجي، قاضي الكوفة؛ ولد ببخارى بأرض خراسان سنة خمس وتسعين، وكان جده قد شهد القادسية. سمع عمر بن عبد العزيز وسمع أبا إسحاق السبيعي ومنصور بن المعتمر وعبد الملك بن عمير وسماك بن حرب وسلمة بن كهيل وحبيب بن أبي ثابت وعلي بن الأقمر وزبيداً اليامي وعاصم الأحول وعبد الله بن محمد بن عقيل ومخول بن راشد وهلال الوزان والأشعث بن سوار وشبيب بن غرقدة وحكيم بن جبير وجابراً الجعفي وعلي بن بذيمة وعماراً الدهني وسليمان الأعمش وإسماعيل بن أبي خالد؛ روى عنه عبد الله بن المبارك وعباد بن العوام ووكيع بن الجراح وعبد الرحمن بن مهدي وإسحاق الأزرق ويزيد بن هارون وأبو نعيم ويحيى بن الحماتي وعلي بن الجعد وخلف بن هشام ومحرز بن عوانة وبشر بن الوليد ومحمد بن سليمان لوين؛ قدم بغداد مراراً وحدّث بها، وقال له عبد الله بن المبارك: أما يكفيك علم شريك، ووصفه أبو حاتم بأنه كوفي ثقة {cite:tarikh-baghdad-khatib j.9 p.280}."
   en: "Sharik ibn Abd Allah al-Nakha'i, qadi of Kufa — born at Bukhara in 95 to a family whose grandfather had fought at al-Qadisiyya; Ibn al-Mubarak asked 'is Sharik's knowledge not enough for you?' {cite:tarikh-baghdad-khatib j.9 p.280}."
@@ -18,16 +14,7 @@ summary:
 wings: [people]
 periods: [period/abbasid-early, period/umayyad]
 regions: [levant-iraq, persia-central-asia]
-provenance:
-  layer: own-research
-  source: "تاريخ بغداد للخطيب البغدادي ⁦(ج9، ترجمة 4838، ص280)⁩، قراءة آبل فيجن"
-  generated_by: "Devin (SWE-2 Medium) from Apple Vision OCR"
-  run: lib-tarikh-baghdad-tb1
-relations:
-  - { type: born_in, target: place/bukhara, sources: [source/wikidata], confidence: low, note: "ar: 'أبو عبد الله شريك بن عبد الله بن أبي شريك، وهو الحارث بن أوس بن الحوث بن ذهل بن وهيب بن سعد بن مالك بن ال" }
-  - { type: ruler_of, target: place/kufa, sources: [source/wikidata], confidence: low, note: "ar: 'أبو عبد الله شريك بن عبد الله بن أبي شريك، وهو الحارث بن أوس بن الحوث بن ذهل بن وهيب بن سعد بن مالك بن ال" }
-  - { type: ruled_over, target: place/al-qadisiyya, sources: [source/wikidata], confidence: low, note: "ar: 'أبو عبد الله شريك بن عبد الله بن أبي شريك، وهو الحارث بن أوس بن الحوث بن ذهل بن وهيب بن سعد بن مالك بن ال" }
-sources: [source/tarikh-baghdad-khatib]
+sources: [source/tarikh-baghdad-khatib, source/al-aalam]
 status: { review: draft, completeness: 2, generated_by: "Devin (SWE-2 Medium)" }
 occupations:
   - job: job/faqih
@@ -35,3 +22,14 @@ occupations:
     status: historical
     note: "bootstrap from roles, 1 Nov 2026 merge map; dates, places and kind to be read in the Phase 3 sweep"
     sources: [source/tarikh-baghdad-khatib]
+born: { edtf: "713", hijri: "0095", calendar: gregorian, precision: year, status: tradition, sources: [source/tarikh-baghdad-khatib, source/al-aalam] }
+died: { edtf: "794", hijri: "0177", calendar: gregorian, precision: year, status: tradition, sources: [source/al-aalam] }
+relations:
+  - { type: born_in, target: place/bukhara, sources: [source/tarikh-baghdad-khatib, source/al-aalam] }
+  - { type: died_in, target: place/kufa, sources: [source/al-aalam] }
+provenance:
+  layer: own-research
+  source: "al-Khatib al-Baghdadi, Tarikh Baghdad vol. 9 p. 280; al-Zirikli, al-A'lam, vol. 3 p. 163"
+  generated_by: "Claude Code subagent (prose-gaps drafter)"
+  model: claude-sonnet-5-5
+  run: prose-gaps-vast-50

@@ -6,32 +6,29 @@ label:
   es: "Muhammad ibn Ibrahim al-Imadi"
   fr: "Muhammad ibn Ibrahim al-Imadi"
   ur: "محمد بن ابراہیم العمادی"
-roles: [scholar]
+roles: [mufti, poet]
 gender: male
 summary:
-  ar: "بطاقة أولية لمحمد بن إبراهيم العمادي؛ لم تُراجع ترجمته على الصفحة بعد."
-  en: "Draft card for Muhammad ibn Ibrahim al-Imadi; the entry is not yet checked on the page."
-  es: "Ficha preliminar para Muhammad ibn Ibrahim al-Imadi; la entrada aún no ha sido revisada en la página."
-  fr: "Fiche de candidature pour Muhammad ibn Ibrahim al-Imadi; l'inscription n'est pas encore vérifiée sur la page."
-  ur: "محمد بن ابراہیم العمادی کے لیے ڈرافٹ کارڈ؛ صفحہ پر اندراج ابھی تک چیک نہیں کیا گیا ہے۔"
-  tr: "Muhammed bin İbrahim El-İmadi için ön hazırlık kartı; biyografisi henüz sayfada incelenmemiştir."
-  id: "Kartu pendahuluan untuk Muhammad bin Ibrahim Al-Imadi; biografinya belum ditinjau di halaman tersebut."
+  ar: "محمد بن إبراهيم بن عبد الرحمن العمادي، مفتي الحنفية بدمشق، مولده ووفاته فيها ⁦(1075–1135هـ / 1665–1723م)⁩، اشتغل بالأدب ونظم دون الوسط."
+  en: "Muhammad ibn Ibrahim ibn Abd al-Rahman al-Imadi, Hanafi mufti of Damascus, born and died there (1075-1135 AH / 1665-1723 CE), who wrote verse that al-Zirikli rates as below average."
 wings: [people]
 regions: [levant-iraq]
 periods: [period/gunpowder-empires]
 born: { edtf: "1664", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Muradi (Silk al-Durar) Agrees with Wikidata Q107222342 (P569, a statement without a reference), item revision 2533250381, read on 13 November 2026.", sources: [source/wikidata] }
 relations:
-  - { type: born_in, target: place/damascus, sources: [source/wikidata], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q3766)" }
+  - { type: born_in, target: place/damascus, sources: [source/wikidata, source/al-aalam], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q3766); al-Zirikli says he was born in Damascus." }
+  - { type: died_in, target: place/damascus, sources: [source/al-aalam] }
   - { type: buried_in, target: place/bab-al-saghir-cemetery, sources: [source/wikidata], confidence: medium, note: "Wikidata P119 place of burial (Wikidata Q96372940)" }
 sources: [source/al-aalam]
 external_ids:
   wikidata: Q107222342
+status:
+  review: published
+  completeness: 3
+died: { edtf: "1723", hijri: "1135", calendar: gregorian, precision: year, status: tradition, sources: [source/al-aalam] }
 provenance:
   layer: own-research
-  source: "Wikidata candidate; entry not yet read on the page in a book source"
-  generated_by: "Devin (SWE-2 High)"
-  model: "SWE-2 High"
-  run: wikidata-import-wave2
-status:
-  review: draft
-  completeness: 1
+  source: "al-Zirikli, al-A'lam, vol. 5 p. 304 (entry read in the OpenITI/Shamela text)"
+  generated_by: "Claude Code subagent (prose-gaps drafter)"
+  model: claude-sonnet-5-5
+  run: prose-gaps-vast-49

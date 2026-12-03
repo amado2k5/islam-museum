@@ -33,17 +33,14 @@ sources:
 external_ids:
   wikidata: Q3503419
   viaf: '25295143'
-provenance:
-  layer: own-research
-  source: al-Zirikli, al-A'lam - entry read on the page in the OpenITI 2025.1.9 Shamela
-    text (v.3 p.121)
-  generated_by: Devin (SWE-2 Medium)
-  model: SWE-2 Medium
-  run: prose-fill-persons-batch5
 status:
   review: published
   completeness: 3
 relations:
+- type: lived_in
+  target: place/socotra
+  sources:
+  - source/al-aalam
 - type: lived_in
   target: place/mahra
   confidence: low
@@ -60,3 +57,10 @@ faith:
   sources:
   - source/wikipedia-kamal-en
   - source/encyclopaedia-of-islam-2
+died: { edtf: "1554~", hijri: "0961~", calendar: gregorian, precision: year, status: tradition, derived: true, note: "al-Zirikli prints 'about 961 AH = about 1554 CE'.", sources: [source/al-aalam] }
+provenance:
+  layer: own-research
+  source: "al-Zirikli, al-A'lam, vol. 3 p. 121 (entry read in the OpenITI/Shamela text)"
+  generated_by: "Claude Code subagent (prose-gaps drafter)"
+  model: claude-sonnet-5-5
+  run: prose-gaps-vast-50

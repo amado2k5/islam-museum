@@ -6,32 +6,31 @@ label:
   es: "Qasim ibn Husayn al-Khwarizmi"
   fr: "Qasim ibn Husayn al-Khwarizmi"
   ur: "قاسم بن حسین الخوارزمی"
-roles: [scholar]
+roles: [scholar, jurist]
+names:
+  - { kind: full, lang: ar, value: "القاسم بن الحسين بن أحمد الخوارزمي" }
+  - { kind: laqab, lang: ar, value: "مجد الدين" }
+  - { kind: laqab, lang: ar, value: "صدر الأفاضل" }
 gender: male
 summary:
-  ar: "بطاقة أولية لمجد الدين القاسم بن حسين الخوارزمي، اللغوي والنحوي المتوفى سنة ٦١٧هـ؛ لم تُراجع ترجمته على الصفحة بعد."
-  en: "Draft card for Majd al-Din al-Khwarizmi, the grammarian and philologist; his entry is not yet checked on the page."
-  es: "Ficha preliminar para Majd al-Din al-Khwarizmi, el gramático y filólogo; su entrada aún no ha sido revisada en la página."
-  fr: "Fiche provisoire de Majd al-Din al-Khwarizmi, grammairien et philologue; sa notice n'est pas encore cochée sur la page."
-  ur: "ماجد الدین الخوارزمی کے لیے ڈرافٹ کارڈ، گرامر اور ماہر فلکیات؛ اس کے اندراج کو ابھی تک صفحہ پر چیک نہیں کیا گیا ہے۔"
-  tr: "617 Hicri'de ölen dilbilimci ve dilbilgisi uzmanı Majeddin el-Kasım bin Hüseyin el-Harizmi için ön kart; biyografisi henüz sayfada incelenmemiştir."
-  id: "Kartu pendahuluan untuk Majd al-Din al-Qasim ibn Husayn al-Khwarizmi, ahli bahasa dan tata bahasa yang meninggal pada tahun 617 H; biografinya belum pernah diulas di halaman tersebut."
+  ar: "القاسم بن الحسين بن أحمد الخوارزمي، مجد الدين، الملقب بصدر الأفاضل ⁦(555–617هـ / 1160–1220م)⁩: عالم بالعربية من فقهاء الحنفية ومن أهل خوارزم، صاحب شرح المفصل للزمخشري و«ضرام السقط» في شرح سقط الزند، قتله التتار."
+  en: "Al-Qasim ibn al-Husayn ibn Ahmad al-Khwarizmi, Majd al-Din, titled Sadr al-Afadil (555-617 AH / 1160-1220 CE): a scholar of Arabic and Hanafi jurist of Khwarizm, author of a commentary on al-Zamakhshari's al-Mufassal and of Diram al-Saqt on al-Ma'arri's Saqt al-Zand; killed by the Tatars."
 wings: [people]
 regions: [persia-central-asia]
 periods: [period/crusades-ayyubid-mamluk]
-born: { edtf: "1160", precision: year, status: tradition, derived: true }
-died: { edtf: "1220", precision: year, status: tradition, derived: true }
 sources: [source/al-aalam]
 external_ids:
   wikidata: Q28713016
-provenance:
-  layer: own-research
-  source: "Wikidata candidate; entry not yet read on the page in a book source"
-  generated_by: "Devin (SWE-2 High)"
-  model: "SWE-2 High"
-  run: wikidata-import-wave2
 status:
-  review: draft
-  completeness: 1
+  review: published
+  completeness: 3
 relations:
   - { type: lived_in, target: place/khwarizm, confidence: low, note: "Association inferred from the nisba 'الخوارزمي'; specific birthplace or residence is not individually documented.", sources: [source/al-aalam] }
+born: { edtf: "1160", hijri: "0555", calendar: gregorian, precision: year, status: tradition, sources: [source/al-aalam] }
+died: { edtf: "1220", hijri: "0617", calendar: gregorian, precision: year, status: tradition, sources: [source/al-aalam] }
+provenance:
+  layer: own-research
+  source: "al-Zirikli, al-A'lam, vol. 5 p. 175 (entry read in the OpenITI/Shamela text)"
+  generated_by: "Claude Code subagent (prose-gaps drafter)"
+  model: claude-sonnet-5-5
+  run: prose-gaps-vast-50
