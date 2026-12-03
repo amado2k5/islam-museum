@@ -2,10 +2,20 @@
 id: place/chamchamal
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ["Devin subagent (prose-gaps place-42), draft translation"]
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps place-42)", model: "Devin", run: devin-place-42, source: "Wikidata Q870475 and iDAI.gazetteer 2281921; no text in the checked corpus" }
 ---
-## Overview
-Chamchamal is recorded by the German Archaeological Institute as a populated place, within Iraq. {cite:idai-gazetteer 2281921}
 
-## In the iDAI.gazetteer
-The iDAI.gazetteer of the German Archaeological Institute lists this place under no. 2281921 with the preferred name «Chamchamal», classed as a populated place; its parent in the hierarchy is Iraq. Among the names it records are «جمجمال», «Shamshamāl», «Chemchemāl», and it links the place to GeoNames no. 97417. {cite:idai-gazetteer 2281921}
+## Summary
+Chamchamal is a city in Iraq's Kurdistan region, in Sulaymaniyah governorate; it has no attestation in the checked medieval Arabic sources, so the page rests on the gazetteer records carried in the museum record.
+
+## Setting and context
+The museum record lists the place as a city in Iraq with approximate coordinates (35.5333, 44.8342); the fact file is empty — Chamchamal and its variants are a modern administrative district of Sulaymaniyah, not found in the checked Arabic geographic and historical texts.
+
+## In the texts
+No medieval Arabic text in the fact file. The museum record identifies the place with Wikidata item Q870475 {cite:wikidata Q870475} and iDAI.gazetteer record 2281921 {cite:idai-gazetteer 2281921}.
+
+## Curatorial notes
+- The fact file is empty; the district is modern with no documented counterpart in the checked sources.
+- The museum record spells the name in Arabic "جمجمال" while the common form is "چمچمال"; this draft uses the common form, and the record's spelling may need unification.
