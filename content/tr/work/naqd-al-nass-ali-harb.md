@@ -2,14 +2,14 @@
 id: work/naqd-al-nass-ali-harb
 lang: tr
 source_lang: ar
-translators: ["Devin, translation from the Arabic, run ulama-books210-art5c"]
-status: { review: published }
-provenance: { generated_by: "Devin", model: "unknown", run: "ulama-books210-art5c", source: "content/ar/work/naqd-al-nass-ali-harb.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/work/naqd-al-nass-ali-harb.md}
 ---
 ## Özet
 
-*Nakdü'n-Nass* (Metin Eleştirisi), Lübnanlı düşünür Ali Harb'in kitabı ve *en-Nass ve'l-Hakîka* (Metin ve Hakikat) dizisinin ilk kısmıdır. İlk baskısı 1993'te Beyrut ve Kazablanka'da el-Merkezü's-Sekâfiyyü'l-Arabî tarafından yayımlandı. {cite:archive-org-naqd-al-nass-ali-harb-1993}
+*Metin Eleştirisi*, Lübnanlı düşünür Ali Harb'ın bir kitabıdır ve *Metin ve Gerçek* serisinin ilk bölümüdür. İlk baskısı 1993 yılında Beyrut ve Kazablanka'daki Arap Turkifi Merkezi aracılığıyla yayımlanmıştır. {cite:archive-org-naqd-al-nass-ali-harb-1993}
 
 ## Yayın ve baskılar
 
-Girişinin başlığı "Akıl eleştirisinden metin eleştirisine"dir. Kitap, Harb'in çağdaş Arap düşünürlerinin metinlerini okuduğu yazılardan oluşur: Hasan Hanefî, Muhammed Arkun, Muhammed Âbid el-Câbirî, Sâdık Celâl el-Azm, es-Sâdık en-Neyhûm, Muhammed İmâre ve Nasr Hâmid Ebû Zeyd. Bir bölüm Arkun ile Câbirî'nin felsefi metni ele alış biçimlerini karşılaştırır; sonraki bölümler Kantçı eleştiriyi ve felsefenin ne olduğu sorusunu işler. {cite:archive-org-naqd-al-nass-ali-harb-1993}
+Kitabın girişi "Akıl Eleştirisinden Metin Eleştirisine" başlıklıdır. Kitap, Harb'ın çağdaş Arap düşünürlerinin metinlerini okuduğu denemelerden oluşur: Hasan Hanafi, Muhammed Arkun, Muhammed Abdülcebri, Sadiq Celal el-Azm, el-Sadiq el-Nihoum, Muhammed İmara ve Nasr Hamed Ebu Zaid. Bir bölüm, Arkoun ve al-Jabri'nin felsefi metinle nasıl ilgilendiğini karşılaştırırken, sonraki bölümler Kantçı eleştiriyi ve felsefenin ne olduğu sorusunu ele alır. {cite:archive-org-naqd-al-nass-ali-harb-1993}

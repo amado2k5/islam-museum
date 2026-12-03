@@ -2,8 +2,8 @@
 id: work/marini-letter-al-salih-745
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/work/marini-letter-al-salih-745.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/work/marini-letter-al-salih-745.md}
 ---
 ## Genel Bakış
 Fas Kralı Sultan Abu al-Hasan al-Marini'nin, Kral el-Nasir Muhammed bin Kalawun'un oğlu Kral el-Salih İsmail'e hitaben yazılmış bir mektubun kopyası. {cite:nafh-tib-maqqari p.390-391}
