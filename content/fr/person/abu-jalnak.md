@@ -2,15 +2,13 @@
 id: person/abu-jalnak
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-person-02-b19
-  source: content/en/person/abu-jalnak.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/abu-jalnak.md}
 ---
 ## Résumé
-Abu Jalnak Ahmad al-Halabi, le célèbre poète d'Alep — capturé par les Tatars à Alep ; quand ils l'interrogèrent sur l'armée musulmane, il la grandit, et ils le tuèrent, en 700 H {cite:shadharat-dhahab p. 795}.
+Abu Jalnak Ahmad al-Halabi, le célèbre poète d'Alep — capturé par les Tatars à Alep ; lorsqu'ils lui demandèrent des nouvelles de l'armée musulmane, il l'amplifica, alors ils le tuèrent en 700 H {cite:shadharat-dhahab p. 795}.
 
 ## Détails
-Parmi les morts de 700, Ibn al-'Imad consigne « Abu Jalnak Ahmad al-Halabi, le poète célèbre » : les Tatars le firent prisonnier à Alep et l'interrogèrent sur l'armée musulmane, sur quoi il la grandit et la multiplia à leurs yeux, et ils le tuèrent {cite:shadharat-dhahab p. 795}. Il périt lors de la prise d'Alep par les Tatars ; l'éditeur note qu'il n'a trouvé aucune biographie de lui dans les sources à sa disposition, de sorte que ce que nous savons de lui repose sur cette seule notice des Shadharat al-Dhahab {cite:shadharat-dhahab p. 795}. L'auteur cite deux de ses vers — « et tu es comme le désir, tu n'épargnes ni ne laisses / quelle excuse apporteras-tu devant les censeurs ? » — vestige des vers d'un homme que le malheur tua alors qu'il grandissait le courage des siens {cite:shadharat-dhahab p. 795}.
+Parmi les morts de l'an 700 H, Ibn al-Imad rapporte « Abu Jalnak Ahmad al-Halabi, le célèbre poète » : les Tatars le prirent prisonnier à Alep et lui posèrent des questions sur l'armée musulmane, après quoi il l'agrandit et la multiplia, et ils le tuèrent. {cite:shadharat-dhahab p. 795} La note de la rédaction indique qu'il n'a trouvé aucune biographie de lui dans les sources disponibles, donc ce que l'on sait de lui ici repose sur cette seule note dans Shadharat al-Dhahab. {cite:shadharat-dhahab p. 795}
+
+Ibn al-Imad cite ses vers qui commencent par la phrase « ata al-'idhar bi-madha anta mu'tadhir » et continuent « wa-anta ka-l-wajdi la tubqi wa-la tadharu » ; le poème décrit ensuite le visage d'un jeune homme dont la première barbe est apparue. {cite:shadharat-dhahab p. 795}
