@@ -2,13 +2,14 @@
 id: person/abu-al-fath-al-karajki
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/abu-al-fath-al-karajki.md}
 ---
 ## Overview
-Abu al-Fath al-Karajki, whose name was Muhammad ibn Ali, was a scholar of the Shia. What follows is taken from the Hanbali chronicler Ibn al-Imad in Shadharat al-Dhahab, who calls him the head of the Shia and the author of many works {cite:shadharat-dhahab vol. 5 p. 214}. Ibn al-Imad glosses his name by saying that al-Karajki means al-Khaymi {cite:shadharat-dhahab vol. 5 p. 214}.
+Abu al-Fath al-Karajiki, named Muhammad ibn Ali, was a Shia scholar. The following is taken from the Hanbali historian Ibn al-Imad in 'Shadharat al-Dhahab,' who describes him as the head of the Shi'a and the author of writings. {cite:shadharat-dhahab vol. 5 p. 214} Ibn al-Imad explains his lineage by saying that al-Karajaki is al-Khaymi. {cite:shadharat-dhahab vol. 5 p. 214}
 
-## Learning and companionship
-According to Ibn al-Imad he was a grammarian, philologist, astrologer, physician and theologian, versatile in many fields, and one of the chief companions of al-Sharif al-Murtada {cite:shadharat-dhahab vol. 5 p. 214}. He is the author of Talqin Awlad al-Mu'minin {cite:shadharat-dhahab vol. 5 p. 214}.
+## Science and Companionship
+Ibn al-Imad says he was a grammarian, linguist, astrologer, physician, eloquent, and eloquent, and one of the prominent companions of Sharif al-Murtada. {cite:shadharat-dhahab vol. 5 p. 214} He is the author of the book "Teaching the Children of the Believers." {cite:shadharat-dhahab vol. 5 p. 214}
 
-## Death
-He died at Tyre in Rabi' al-Akhir 449 AH, which corresponds to 1057 CE by the museum's conversion, as Ibn al-Imad lists him among the deaths of that year {cite:shadharat-dhahab vol. 5 p. 214}.
+## His Death
+He died in Tyre in Rabi' al-Thani, and Ibn al-Imad listed him as a death in the year 449 AH, which corresponds to the year 1057 AD with the museum conversion. {cite:shadharat-dhahab vol. 5 p. 214}

@@ -2,17 +2,18 @@
 id: person/abdullah-ibn-al-zibara
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/abdullah-ibn-al-zibara.md}
 ---
 
 ## Summary
-[[person/abdullah-ibn-al-zibara|Abdullah ibn al-Ziba'ra]] (with kasra on the zay) ibn Qays ibn Adi al-Sahmi al-Qurashi; his mother Atika bint Abdullah ibn Amr ibn Wahb ibn Hudhafa ibn Jumah {cite:ibn-hajar-isaba p. 875}. "He was among Quraysh's most poetic men, and was harsh on the Muslims, then became Muslim at the conquest" {cite:ibn-hajar-isaba p. 875}.
+[[person/abdullah-ibn-al-zibara|Abdullah bin al-Zuba'ari]] (With a kasra on the zay) bin Qays bin Adi Al-Sahmi Al-Qurashi, his mother was Atikah bint Abdullah bin Amr bin Wahb bin Hudhafah bin Jumah {cite:ibn-hajar-isaba p.875}. "He was among the most poetic Quraysh, and he was harsh against the Muslims, then embraced Islam during the conquest." {cite:ibn-hajar-isaba p.875}.
 
 ## After the conquest
-Ibn Ishaq said: when the Prophet [[event/conquest-of-mecca|conquered Mecca]] Hubayra ibn Abi Wahb and Abdullah ibn al-Ziba'ra fled to Najran; [[person/hassan-ibn-thabit|Hassan]] lampooned them in verses which reached Abdullah, who came and became Muslim {cite:ibn-hajar-isaba p. 875}.
+Ibn Ishaq said: When the Prophet conquered [[event/conquest-of-mecca|Mecca]] Hubayrah ibn Abi Wahb and Abdullah ibn al-Zuba'ari fled to Najran, and [[person/hassan-ibn-thabit|Hassan]] with verses, Abdullah reached that, so he came and embraced Islam {cite:ibn-hajar-isaba p.875}.
 
-## His verse on his Islam
-Of his verse when he became Muslim: he told the Prophet his tongue was "a mender of what I had split, when I was ill-starred", that he had raced Satan down the paths of error, and that today his heart believed in the Prophet Muhammad {cite:ibn-hajar-isaba p. 875}.
+## His poetry in his Islam
+From his poetry when he embraced Islam, he said to the Prophet that his tongue "has not parted when I am cold," and that he kept pace with Satan in the sins of error, then said that today his heart believes in the Prophet Muhammad {cite:ibn-hajar-isaba p.875}.
 
-## What was said of his poetry
-Al-Marzubani said: he was known as Abu Sa'd — Quraysh's poet — then became Muslim and praised the Prophet, who ordered a suit for him {cite:ibn-hajar-isaba p. 875}. Al-Zubayr said: in my view Dirar's poetry is stronger than his and less loose {cite:ibn-hajar-isaba p. 875}.
+## What was said about his poetry
+Al-Marzubani said: He is known as Abu Sa'd, he was a poet of Quraysh, then he converted to Islam and praised the Prophet, so he ordered him to wear a garment. {cite:ibn-hajar-isaba p.875}. Al-Zubayr said: In my opinion, the poetry of Dirar is stronger than it and less slippery {cite:ibn-hajar-isaba p.875}.

@@ -1,81 +1,85 @@
 ---
 id: person/abu-hurayra
 lang: en
-source_lang: en
-translators: []
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/abu-hurayra.md}
 ---
 ## Overview
-Abu Hurayra al-Dawsi al-Yamani was a Companion of [[person/muhammad|Muhammad]] from the Yemeni tribe of Daws. Encyclopaedia of Islam, second edition, introduces him as a Companion who came to Medina in the year of the Khaybar expedition, lived among the poor men of the Prophet's mosque, and became known as one of the most prolific narrators of traditions from the Prophet. The article also reports that the genuineness of much that is attributed to him is questioned, and this page sets out the positions it mentions, each labelled, without giving a verdict {cite:encyclopaedia-of-islam-2 vol. 1 p. 148}
+Abu Huraira Al-Dosi Al-Yamani my friends for [[person/muhammad|Mohammed]] From the Dows tribe of Yemen. Presented by the Islamic Encyclopedia, Second Edition, as a companion who came to Medina in the year of the Battle of Khaybar, lived among the poor of the Prophet's Mosque, and was known as one of the most frequent narrators of hadiths from the Prophet. The article also mentions that the authenticity of much of what is attributed to him is questionable, and this page presents the incidents each mentioned, each labeled with its author, without issuing a judgment {cite:encyclopaedia-of-islam-2 vol. 1 p. 148}
 
-## Name and kunya
-According to the article, his name was Abd Shams, and it was changed to Abd Allah or Abd al-Rahman when he became a Muslim, though many other names have also been mentioned for him. He was called Abu Hurayra, literally the father of a kitten, because while he herded his people's goats he kept a kitten to play with {cite:encyclopaedia-of-islam-2 vol. 1 p. 148} The record on [[concept/cat-in-hadith|cats in hadith]] treats the animal side of the tradition separately.
+## Name and surname
+The article mentions that his name was Abd Shams, then changed to Abdullah or Abdul Rahman when he converted to Islam, although many other names were mentioned for him. He was called Abu Huraira because he tended his people's sheep and had a small cat to play with {cite:encyclopaedia-of-islam-2 vol. 1 p. 148} And records are processed [[concept/cat-in-hadith|Cats in Conversation]] The aspect related to animals in heritage separately.
 
-## Arrival in Medina and companionship
-The article says that when he reached Medina the Prophet was away on the expedition to Khaybar, in 7 AH, 629 CE; the museum has a record of the [[event/battle-of-khaybar|Battle of Khaybar]]. He accepted Islam and stayed close to Muhammad, depending on his charity, and was counted among the poor men known as the [[concept/ahl-al-suffa|Ahl al-Suffa]] {cite:encyclopaedia-of-islam-2 vol. 1 p. 148} He is described as devoted to his mother, whom he persuaded to become a Muslim {cite:encyclopaedia-of-islam-2 vol. 1 p. 148} The article notes that he became a Muslim less than four years before the Prophet's death {cite:encyclopaedia-of-islam-2 vol. 1 p. 148}
+## Coming to the city and companionship
+The article states that when he arrived in Medina, the Prophet was in the Battle of Khaybar in 7 AH / 629 AD, and the museum records about [[event/battle-of-khaybar|Battle of Khaybar]]. He embraced Islam and remained close to Muhammad, relying on his charity, and was known among the poor as [[concept/ahl-al-suffa|People of the Status]] {cite:encyclopaedia-of-islam-2 vol. 1 p. 148} He is described as being dutiful to his mother and convinced her to convert to Islam {cite:encyclopaedia-of-islam-2 vol. 1 p. 148} The article warns that he converted to Islam less than four years before the Prophet's death {cite:encyclopaedia-of-islam-2 vol. 1 p. 148}
 
-## Offices after the Prophet
-[[person/umar-ibn-al-khattab|Umar]] appointed him governor of [[place/bahrayn|Bahrayn]]. The article records that a large sum of money in his possession was confiscated; the OCR of the passage is damaged, so the museum does not state who acted or on what grounds. When Umar later invited him to take up the post again, he refused {cite:encyclopaedia-of-islam-2 vol. 1 p. 148}
+## His Guardianship After the Prophet
+or [[person/umar-ibn-al-khattab|age]] on [[place/bahrayn|Bahrain]]. The article mentions that a large sum of money was confiscated in his possession; the scanned text here is damaged, so the museum does not mention who did this or on what basis. When Omar later called him back to work, he refrained {cite:encyclopaedia-of-islam-2 vol. 1 p. 148}
 
-The article adds that [[person/marwan-ibn-al-hakam|Marwan]] is said to have appointed him as his deputy when Marwan was absent from [[place/medina|Medina]], while another version says that [[person/muawiya-ibn-abi-sufyan|Muawiya]] gave him this appointment. It reports that he had a reputation both for piety and for a fondness for jesting {cite:encyclopaedia-of-islam-2 vol. 1 p. 148}
+The article adds that it is said that [[person/marwan-ibn-al-hakam|Marwan]] He appointed him as his deputy when he is absent from [[place/medina|City]], and in another narration that [[person/muawiya-ibn-abi-sufyan|Muawiya]] He was the one who entrusted this work to him. Remember that he was known for piety as well as for his love of humor {cite:encyclopaedia-of-islam-2 vol. 1 p. 148}
 
-## Death
-He is said to have died in 57, 58 or 59 AH. The article reasons that if it is true that he prayed at the funeral of [[person/aisha|Aisha]] in 58 AH, the date must be 58 AH, 678 CE, or 59 AH. It gives his age at death as seventy-eight {cite:encyclopaedia-of-islam-2 vol. 1 p. 148}
+## His Death
+It is said that he died in the year 57, 58, or 59 AH. The article concludes that if it is true that he prayed over a funeral [[person/aisha|Aisha]] The year 58 AH, so the date must be 58 AH / 678 AD or 59 AH. His age at death is considered seventy-eight years {cite:encyclopaedia-of-islam-2 vol. 1 p. 148}
 
-## Transmission of traditions
-Although he became a Muslim so late, the article describes him as noted for transmitting a very large number of traditions from the Prophet, and gives an estimate of 3,500. It says the Musnad of [[person/ahmad-ibn-hanbal|Ahmad ibn Hanbal]] devotes 213 pages to his traditions, and that eight hundred or more men are credited with transmitting from him {cite:encyclopaedia-of-islam-2 vol. 1 p. 148} Other records in the museum give a higher figure, about five thousand, so the count depends on how reports are counted and on the source consulted. Many of his traditions appear in the collections of [[work/sahih-al-bukhari|al-Bukhari]], according to the article, whose text breaks off at this point in the OCR {cite:encyclopaedia-of-islam-2 vol. 1 p. 148}
+## Narration of Hadiths
+With his late conversion to Islam, the article describes him as known for transmitting a very large number of hadiths from the Prophet, estimated at three thousand five hundred. It says that Musnad [[person/ahmad-ibn-hanbal|Ahmad ibn Hanbal]] He dedicates two hundred and thirteen pages to his hadiths, and eight hundred or more men are attributed with learning from him {cite:encyclopaedia-of-islam-2 vol. 1 p. 148} Other records in the museum mention a higher figure of about five thousand, depending on how the novels are counted and the source cited. The article states that many of his hadiths are found in books [[work/sahih-al-bukhari|Al-Bukhari]], and the text is cut here on the scanned page {cite:encyclopaedia-of-islam-2 vol. 1 p. 148}
 
-## The account of his large number of reports
-The article mentions a story, told in slightly different forms, in which he explains why he transmitted more than others. In this account, as the article gives it, other Companions were busy with their affairs while he stayed with Muhammad and so heard more. When he complained that he forgot what he heard, Muhammad told him to spread out his cloak while he spoke and to draw it round himself when he finished. Abu Hurayra did so, and from then on forgot nothing he heard the Prophet say {cite:encyclopaedia-of-islam-2 vol. 1 p. 148}
+## The news of his many narrations
+The article mentions a story told in similar ways, explaining why he narrated more than others. In this report, as the article presents, the other companions were busy with their affairs while he was staying with Muhammad and listened more. When he complained that he forgot what he heard, Muhammad ordered him to spread his garment as long as he spoke, then to take it to him when he finished. Abu Huraira did so, and he did not forget anything he had heard from the Prophet {cite:encyclopaedia-of-islam-2 vol. 1 p. 148}
 
-The article adds that he had to defend himself against suspicions about his traditions. It says it is impossible to prove whether this defence is genuine or was invented later to meet the doubts of people of a later period {cite:encyclopaedia-of-islam-2 vol. 1 p. 148}
+The article adds that he had to defend himself against doubts about his hadiths. It says it is impossible to prove whether this defense is true or if it was fabricated later to dispel the doubts of people of a later era {cite:encyclopaedia-of-islam-2 vol. 1 p. 148}
 
-## Positions on his reports
-The record keeps the positions apart, as the museum does for contested questions.
+## Situations from his narrations
+The museum separates the positions as it does in disputed matters.
 
-The Sunni scholarly position, set out in the sections of this record drawn from the classical biographical literature and from the lessons of contemporary teachers, treats him as a leading Companion and the foremost transmitter of hadith. The Encyclopaedia of Islam article does not state this position in its own words; it reports the tradition's own account of his memory, summarised above {cite:encyclopaedia-of-islam-2 vol. 1 p. 148}
+The Sunni scholarly stance, as presented by sections of this record taken from classical biographical books and lessons by contemporary teachers, considers him a great companion and one of the most prominent narrators of hadith. The Islamic Encyclopedia article does not present this stance in its own words; rather, it narrates the heritage from its memorization, and has been summarized above {cite:encyclopaedia-of-islam-2 vol. 1 p. 148}
 
-The academic view, as stated by the article's author, is that the traditions attributed to him contain much material that cannot be genuine. The author judges that Sprenger was scarcely justified in applying to him a harsh phrase of personal censure, because the traditions traced to him are not necessarily his own. The author suggests that he may be little more than a convenient authority to whom inventions of a later period were attributed, and that the authentic reports may be only a small part of the very large number traced to him. The author also writes that he presumably did tell many stories about Muhammad {cite:encyclopaedia-of-islam-2 vol. 1 p. 148}
+As for the academic opinion, as the article's author asserts, it is that the hadiths attributed to him contain much material that cannot be authentic. The author believes that Springer had no justification for describing him harshly in personal criticism, because the hadiths attributed to him are not necessarily from his own words. He suggests that perhaps he was no more than a suitable reference attributed to him by fabricated works from a later era, and that authentic hadiths may be only a small part of the vast number attributed to him. He also writes that he believes he told many stories about Muhammad {cite:encyclopaedia-of-islam-2 vol. 1 p. 148}
 
-The article does not report other positions in the text read for this page, such as Shia views, which appear in the record's perspectives block from other sources.
+The article in the text read to this page does not present other positions, such as the Shiite view, which are found in the viewpoints section of the record from other sources.
 
-## Summary
-Abu Hurayra kept company with the Prophet for only about three years, yet he narrated more of the hadith than anyone in the Sunni collections. How one man produced thousands of reports is a question scholars still ask.
+## Overview
+Abu Huraira accompanied the Prophet for only about three years — yet he narrated most of the hadith in the collections of the Sunnah. How one man produced thousands of narrations is a question that researchers still ask.
 
 ## Life
-A man of the tribe of Daws in the Yemeni highlands, he came to Medina and embraced Islam about 629 CE, around the time of [[event/battle-of-khaybar|Khaybar]] {cite:ibn-sad-tabaqat-bewley}. For the rest of the Prophet's life, the tradition pictures him at the edge of the mosque: poor, often hungry, and committing things to memory {cite:ibn-sad-tabaqat-bewley}.
+A man from the Daws tribe in the mountains of Yemen, who arrived in Medina and converted to Islam around the year 629 AD [[event/battle-of-khaybar|Khyber]] {cite:ibn-sad-tabaqat-bewley}. And what remains of the Prophet's age is portrayed by heritage as staying close to the edge of the mosque — poor, hungry, and memorizing {cite:ibn-sad-tabaqat-bewley}.
 
-After 632 CE he became a flood: reports from him fill the Sunni collections, on law, worship, the afterlife and the Prophet's sayings. He governed Bahrayn for a time on behalf of [[person/umar-ibn-al-khattab|Umar]], and died in Medina about 678–681 CE {cite:ibn-sad-tabaqat-bewley}.
+After the year 632 AD, it became a flood: the narrations about him in the collections of the Sunnah numbered in the thousands, covering jurisprudence, worship, the Hereafter, and the sayings of the Prophet. He once became a guardian of Bahrain from [[person/umar-ibn-al-khattab|age]], and died in Medina around 678–681 AD {cite:ibn-sad-tabaqat-bewley}.
 
-## Legacy
-However the reports are weighed, a large part of what the Sunni tradition knows of the Prophet's sayings reaches us through this one man's memory.
+## Impact
+No matter how much the narrations are weighed, a large part of what the Sunnah knows about the Prophet's sayings reaches us from the memory of this one man.
 
 ## In more detail
-He narrated his own hunger without ornament: 'I used to press my liver to the ground from hunger, and I used to tie a stone over my belly' — and how he once collapsed between the minbar and Aisha's room, so that passers-by stepped on his neck thinking it a fit, 'and there was nothing wrong with me except hunger' (Bukhari 7324). And the milk story: he asked Abu Bakr and Umar about a verse only hoping for an invitation to eat, until the Prophet understood, smiled, and shared a bowl of milk with all the suffa (Bukhari 6452).
+He narrated his hunger without embellishment: "I used to press my liver to the ground from hunger, and I would crush the stone on my stomach" — and how he once fell between the pulpit and Aisha's room until passersby stepped on his neck, thinking it was epilepsy, "and I have nothing but hunger" (Al-Bukhari 7324). And the story of the milk: He asked Abu Bakr and Umar about a verse that only meant an invitation to food, until the Prophet realized it, smiled, and shared a bowl of milk with the people of the Suffah (Al-Bukhari 6452).
 
 
-Abu Hurayra lived with the Prophet for three years and remembered so much that his name stands beneath thousands of stories and sayings, more than anyone else's.
+Abu Huraira lived with the Prophet for three years, memorizing his name until his name became among thousands of stories and sayings — more than anyone else.
+
+## In the Encyclopedia of Islamic Content
+The card quotes Ibn Abd al-Barr that the disagreement over the name Abu Huraira and his father's name is much unresolved, and it calls him Abd al-Rahman ibn Sakhr al-Dawsi, describes him as the Musnad of Islam, and describes him as the most narrated hadith among the Companions. It mentions that he used to recite twelve thousand tasbihs a day and held the leadership of Medina several times. His death is recorded as 57 AH, and some say 59 {cite:islamenc 108/10208}.
 
 ## For Sprouts
-A kind companion who loved animals and was gentle with a kitten, memorizing many traditions of the Prophet to teach us truth.
+A generous companion who loved animals and was gentle with cats, memorizing many hadiths from the Prophet to teach us truthfulness and goodness.
 
 ## For Explorers
-Abu Hurayra was a devoted companion known by his moniker for a small kitten he gently cared for. Living among the Ahl al-Suffa in the Prophet's Mosque, God gifted him an exceptional memory, making him the most prolific narrator of prophetic traditions regarding morals, worship, and daily life.
+Abu Huraira Abdul Rahman ibn Sakhr al-Dawsi was a noble companion known by the title Abu Huraira for a small girl whom he carried and cared for gently. He accompanied the Prophet in the Prophet's Mosque among the people of the Suffice, and God granted him memorization and a strong memory, becoming the most frequent narrator of the Prophet's hadith regarding ethics, worship, and dealings.
 
 ## For Scholars
-Abu Hurayra (c. 19 BH – 57 AH / 603–678 CE), the foremost narrator of Hadith in classical Sunni tradition. Embracing Islam and arriving in Medina from Yemen during the expedition of Khaybar in 7 AH, he dedicated himself to constant companionship with the Prophet as a member of the Ahl al-Suffa in the Prophet's Mosque, unencumbered by trade or farming. Blessed by the Prophet's prayer for an enduring memory, his transmissions in canonical Hadith collections exceed five thousand narrations covering theology, ethics, and ritual jurisprudence, transmitted through hundreds of disciples.
+Abu Huraira Abdul Rahman ibn Sakhr al-Dawsi (circa 19 BC – 57 AH / 603–678 CE) was a distinguished companion, the narrator of the first Islam, and one of the most memorized and transmitters of the noble prophetic hadith, unanimously agreed upon by the Imams of the Sunnah. He came to Medina in the year Khaybar in the year 7 AH as a Muslim, dedicating himself to accompanying the Prophet in the Prophet's Mosque, living among the people of the Suffah without preoccupation with trade or agriculture. The Prophet prayed for his memorization, strengthened his memory, and the collections of the Sunnah narrated from him more than five thousand hadiths on creed, worship, transactions, and etiquette. Hundreds of followers from judges and jurists of the regions studied under him.
 
-## Abu Hurayra in Sheikh Omar Abdelkafy's lessons (episode 3)
-The Sheikh relates that a man asked Abu Hurayra about the interval between the two blasts; Abu Hurayra gave a figure and then drew back, and the telling is broken off (needs_source). {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep03 00:24:30} {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep03 00:25:00}
+## Abu Huraira in the Lesson of Sheikh Omar Abdul Kafi (Episode Three)
+The Sheikh narrates that a man asked Abu Huraira about the duration between the two blows, so Abu Huraira mentioned a number and then retracted, and that this was a polite part of the man's manners in asking (needs_source). {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep03 00:24:30} {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep03 00:25:00}
 
 ## From Sheikh Omar Abdelkafy's lecture series Al Dinu Al Qayem
 
-Sheikh Omar Abdelkafy holds, as his own opinion, that accountability weakens when people hesitate to scrutinise officials, and he tells of Abu Hurayra, who was placed over Bahrain and was charged with trade {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep05 00:17:00}.
+The Sheikh personally believes that accountability weakens if people are intimidated by holding the responsible accountable. He mentions a story about Abu Huraira, who was appointed over Bahrain and was involved in trade {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep05 00:17:00}.
 
-He says Umar checked the matter and found the trade was far from his office. When Abu Hurayra's innocence was established, Abu Hurayra asked to be relieved, and Umar told him to return to his work (partly unclear) {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep05 00:17:30}.
+The Sheikh mentions that Umar investigated the matter and found that the trade was far from the emirate. When his innocence was confirmed, Abu Huraira requested to be pardoned, and Umar said to him: Go back to your work (partly unclear) {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep05 00:17:30}.
 
-Sheikh Omar Abdelkafy holds, as his own opinion, that the Companions did not compete for seats of power, and that such ethics come from "la ilaha illa Allah"; he mentions Abu Hurayra in this context {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep05 00:18:30}.
+The Sheikh personally believes that the Companions did not compete for seats of power, and that these morals are the fruit of 'There is no god but Allah.' Abu Huraira mentions in this context {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep05 00:18:30}.
 
-He sets the responses of Umar and Abu Hurayra to office against each other as opposite attitudes {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep05 00:25:30}, and says these ethics bore fruit because God's tree was planted in the heart {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep05 00:29:30}.
+The Sheikh compares Umar's stance and Abu Huraira's stance on the province, considering them two opposing positions {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep05 00:25:30} He says that these morals bore fruit because the tree of God was planted in the heart {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep05 00:29:30}.
 
 ## From Omar Abdelkafy's series on the Hikam of Ibn Ata Allah
-Omar Abdelkafy relates that Abu Hurayra's mother had not yet embraced Islam, and Abu Hurayra came weeping to the Prophet to ask him to pray for her; when he returned home he found she had bathed, water dripping from her hair, and had embraced Islam. {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep08 00:42:30} {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep08 00:44:00} He also relates that Umar summoned him from Bahrain and later invited him to govern again, and that he refused. {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep05 00:46:00} {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep05 00:46:30} {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep05 00:47:00}
+Umar Abdul Kafi narrates that Umm Abi Huraira had not yet embraced Islam, so Abu Huraira came to the Prophet weeping and asked him to pray for her. When he returned, he found her had washed with water dripping from her hair, and she had embraced Islam. {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep08 00:42:30} {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep08 00:44:00} It is also narrated that Umar summoned him from Bahrain and then invited him to the governorship, but he refused. {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep05 00:46:00} {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep05 00:46:30} {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep05 00:47:00}

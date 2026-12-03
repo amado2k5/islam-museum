@@ -2,14 +2,15 @@
 id: person/abu-bakr-al-khabbaz-al-isbahani
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/abu-bakr-al-khabbaz-al-isbahani.md}
 ---
 ## Overview
-Abu Bakr al-Khabbaz al-Isbahani, mentioned by Ibn al-Athir in the events of 318 AH, as the cause of the release of the sons of Ahmad ibn Isma'il al-Samani from the citadel of Bukhara. {cite:kamil-ibn-al-athir p.155}
+Abu Bakr al-Khabbaz al-Isfahani, whom Ibn al-Athir mentioned in the events of 318 AH, was the reason for the release of Ahmad ibn Ismail al-Samani from the fortress of Bukhara. {cite:kamil-ibn-al-athir p.155}
 
-## His story
-The office of the sons of Ahmad ibn Isma'il used to be brought to them from him. He worked on their behalf with a group of the troops, showed the gatekeeper piety and religion, and gave him five dinars to open the gate, and he released them in 318 AH. {cite:kamil-ibn-al-athir p.155}
+## His Story
+He used to bring them the office of Ahmad ibn Ismail's sons before him. He worked on their behalf with a group of soldiers, showed piety and religion to the gatekeeper, gave him five dinars to open the gate, and released them in 318 AH. {cite:kamil-ibn-al-athir p.155}
 
-Ibn al-Athir says that whenever al-Sa'id Nasr ibn Ahmad was mentioned he made a remark at which people laughed. {cite:kamil-ibn-al-athir p.155}
+Ibn al-Athir says that whenever al-Sa'id Nasr ibn Ahmad was mentioned, he would make a remark that made people laugh. {cite:kamil-ibn-al-athir p.155}
 
-What is not covered here: his birth, death and lineage. A second source is needed.
+What is not covered here: his birth, death, and lineage. A second source is needed.
