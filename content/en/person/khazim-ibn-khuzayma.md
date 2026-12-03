@@ -2,12 +2,11 @@
 id: person/khazim-ibn-khuzayma
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/khazim-ibn-khuzayma.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
-## Ringkasan
-Khazim ibn Khuzaymah al-Tamimi, pangeran al-Mansur, dan ia adalah putra dari [[person/khuzayma-ibn-khazim|Khuzaymah ibn Khazim]] {cite:futuh-buldan-maarif-1407}.
+## Overview
+Khazim ibn Khuzayma al-Tamimi, an amir of al-Mansur, and the son of [[person/khuzayma-ibn-khazim|Khuzayma ibn Khazim]]. {cite:futuh-buldan-maarif-1407}
 
 ## Tabaristan
-Al-Mansur mengirimnya bersama Ruh ibn Hatim al-Muhallabi ke Tabaristan ketika rakyatnya mengalahkan dan membunuh Muslim. Bersama mereka ada mantan budaknya, Marzuq Abu al-Khasib, yang merencanakan untuk menentang penaklukan (lihat [[event/marzuq-ispahbadh-ruse|Haila Marzouk]]), dan mengaitkan kepadanya istana Al-Khasib di Kufa {cite:futuh-buldan-maarif-1407}.
+Al-Mansur sent him with Ruh ibn Hatim al-Muhallabi to Tabaristan, when its people rebelled and killed the Muslims. With them was their client Marzuq Abu al-Khasib, who devised the conquest (see [[event/marzuq-ispahbadh-ruse|the stratagem of Marzuq]]), and the Palace of al-Khasib in Kufa was attributed to him. {cite:futuh-buldan-maarif-1407}

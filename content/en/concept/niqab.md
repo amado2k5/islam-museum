@@ -2,19 +2,16 @@
 id: concept/niqab
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/niqab.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Dalam bahasa, niqab adalah topeng yang dikenakan wanita di lubang hidung untuk menutupi wajahnya, dan dikaitkan dengan bagian pribadi wanita. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15962} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15963}
-Burqa, khimar, litham, dan hijab adalah istilah yang terkait; niqab lebih lebar daripada kerudung, dan hijab adalah penutup untuk seluruh wanita dari kerabat non-mahram. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15962} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15963}
+## Summary
+Niqab, in the lexicon, is a cover the woman puts over her nose to hide her face. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15962}
 
-## Peraturan Wajib, Doa, dan Ihram
-Wajah tidak dianggap 'awrah' menurut mayoritas ahli hukum; diperbolehkan menutupinya atau membuka penutupnya. Malik sama sekali tidak menyukai niqab, dan syafi'i mengatakan itu wajib, Sunnah, atau bertentangan dengan pandangan yang diinginkan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15963}
-Larangan niqab pada wanita dalam Ihram menurut hadits Ibn Umar, dan wajah harus diungkap dalam Ihram. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15964}
-Ketidaksukaan terhadap niqab dalam doa di antara jemaat, dan Maliki sangat tidak menyukainya, dan Hanbal tidak suka berdoa dengan niqab tanpa kebutuhan, juga tidak suka saat diperlukan, seperti di hadapan non-mahram. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15964}
+## Rulings
+Most jurists hold the face is not 'awra, so covering or uncovering it is allowed; the Malikis dislike the veil in every case. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15963}
+A woman in ihram may not veil her face, on the hadith of Ibn Umar; in prayer the veil is disliked by most jurists, but not when needed (for example in front of strangers). {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15964}
 
-## Pernikahan seorang wanita berjilbab dan kesaksian yang melawannya
-Hanafi: Kontrak berlaku jika wanita berjilbab yang hadir menunjukkannya atau saksi mengenalnya, dan tindakan pencegahan adalah mengungkapkan niqab, nama, dan garis keturunannya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15965}
-Kesaksian terhadap wanita berjilbab: Hanafi mengizinkannya berdasarkan nama dan garis keturunan, Malik tidak mengizinkan kesaksian terhadap wanita yang tidak dikenal sampai niqab diangkat, dan Shafi'i tidak mengizinkan membawa suara di balik kerudung, dan mereka mengizinkannya dengan pengetahuan dari mata, nama, dan garis keturunan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15965} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15966}
+## Marriage and testimony
+For the Hanafis a marriage with a veiled woman is valid when she is pointed out or known to the witnesses. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15965}
+Testimony about a veiled woman: the Hanafis accept it on name and lineage; the Malikis require unveiling unless the witnesses know her; the Shafi'is do not allow testimony on voice behind a veil, and allow it once she is known by sight or by name and lineage. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15965} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15966}
 

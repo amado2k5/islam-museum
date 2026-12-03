@@ -2,11 +2,10 @@
 id: event/jahiz-imamate-works-200
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/jahiz-imamate-works-200.md}
+translators: ["Devin (SWE-2 Medium), draft translation"]
 ---
 ## Overview
-Sekitar tahun 200/815-6, bukti pertama aktivitas sastra al-Jahaz muncul: beberapa karyanya tentang Imamate — subjek yang sangat khas pada era itu — mendapat pujian dari al-Ma'mun dan membuka pintu ke ibu kota yang kontroversial {cite:encyclopaedia-of-islam-2 vol. 2 p. 385}.
+About 200/815-6 comes the first proof of al-Jahiz's literary activity: several works of his on the imamate — a very characteristic subject of the age — won the compliments of al-Ma'mun and opened the door of the caliphal capital to him {cite:encyclopaedia-of-islam-2 vol. 2 p. 385}.
 
-## Dari Basra ke Baghdad dan Samra
-Sejak saat itu, tanpa meninggalkan Basra, Al-Khaddah tinggal lama di Baghdad dan kemudian di Samarra, mendedikasikan dirinya pada karya sastra, yang sebagian besar masih ada. Di Baghdad, ia menjabat sebagai penulis selama tiga hari dan sempat menjadi asisten Ibrahim ibn al-Abbas al-Sali dalam dewan penasihat {cite:encyclopaedia-of-islam-2 vol. 2 p. 385}.
+## From Basra to Baghdad and Samarra
+From then on, without abandoning Basra, al-Jahiz stayed for long periods in Baghdad and later Samarra, devoting himself to literary work of which an appreciable part has survived. In Baghdad he discharged the functions of scribe for three days and was very briefly assistant to Ibrahim ibn al-Abbas al-Suli at the Chancellery {cite:encyclopaedia-of-islam-2 vol. 2 p. 385}.

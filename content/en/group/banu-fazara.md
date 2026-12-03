@@ -2,12 +2,11 @@
 id: group/banu-fazara
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/group/banu-fazara.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
 ## Overview
-suku [[group/ghatafan|Ghetvan]], dan para pemimpin Banu Badr termasuk di antara mereka. Ibn Ishaq menyebutkan mereka dalam [[event/raid-of-zayd-on-banu-fazara-and-umm-qirfa|Kampanye Zaid ibn Haritha]]: Zayd bertemu mereka di Wadi al-Qura, memukul beberapa sahabatnya, dan menggendong seorang yang terluka. Ia bersumpah tidak akan membersihkan kotoran berat sampai menyerang mereka, maka Nabi mengirimnya melawan mereka dan membunuh mereka di Wadi al-Qura. [[person/umm-qirfa|Um Cinnamon]] و [[person/masada-ibn-hakama|Masada Ben Hikma]] Mereka dibunuh. {cite:ibn-hisham-saqqa 4/265} {cite:ibn-hisham-saqqa 4/266} Di antara Vaszara adalah [[person/uyayna-ibn-hisn|Uyayna bin Hisn]], yang disebutkan Ibn Ishaq dalam misi dan misi lainnya. {cite:ibn-hisham-saqqa 4/269}
+A tribe of [[group/ghatafan|Ghatafan]], whose leaders were Banu Badr. Ibn Ishaq mentions them in [[event/raid-of-zayd-on-banu-fazara-and-umm-qirfa|the expedition of Zayd ibn Haritha]]: Zayd met them at Wadi al-Qura, some of his companions were struck and he was carried away wounded. He swore not to wash from a state of major impurity until he had raided them, so the Prophet sent him against them, and he killed them at Wadi al-Qura. [[person/umm-qirfa|Umm Qirfa]] and [[person/masada-ibn-hakama|Masada ibn Hakama]] were killed. {cite:ibn-hisham-saqqa 4/265} {cite:ibn-hisham-saqqa 4/266} Among Fazara was [[person/uyayna-ibn-hisn|Uyayna ibn Hisn]], whom Ibn Ishaq mentions in other delegations and expeditions. {cite:ibn-hisham-saqqa 4/269}
 
-## Tokoh Sumber
-- Status mereka di antara Ghatvan diketahui dari buku-buku silsilah, dan tidak dibaca di halaman-halaman tersebut (needs_source).
+## Source flags
+- Their place among Ghatafan is known from the genealogy books, and is not read in these pages (needs_source).

@@ -2,22 +2,21 @@
 id: event/the-weepers-al-bakkaun
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/the-weepers-al-bakkaun.md}
+translators: ["Devin (SWE-2), draft translation"]
 ---
-## Ringkasan
-Tujuh orang dari Ansar dan lainnya dari Banu Amr ibn Awf datang kepada Nabi, yang disebut para penangis, orang-orang yang membutuhkan yang mampu menanggungnya. Dia berkata, 'Aku tidak membawa apa-apa untuk ditanggung olehmu.' Maka mereka berbalik, mata mereka berlinang air mata karena kesedihan, tidak menemukan apa pun untuk dibelanjakan; dan beberapa memberikan Ibn Yamin ibn Umair al-Nadhri buah yang matang dan subur. {cite:ibn-hisham-saqqa 4/161-162}
+## Summary
+Seven men of the Ansar and others of Banu Amr ibn Awf — called al-Bakka'un, "the Weepers" — came to the Prophet in need, asking mounts; he said he had nothing to carry them on, so they turned back with their eyes overflowing with tears, grieved at finding nothing to spend — and Ibn Yamin ibn Umayr al-Nadri gave some of them a water-camel and dates. {cite:ibn-hisham-saqqa 4/161-162}
 
-## The Novel
-Ibn Ishaq menyebutkan bahwa beberapa pria Muslim datang kepada Nabi saat mereka menangis, tujuh dari Ansar dan lainnya dari Banu Amr ibn Awf. {cite:ibn-hisham-saqqa 4/161}
+## The account
+Ibn Ishaq reports that men of the Muslims came to the Prophet — the Weepers — seven of the Ansar and of Banu Amr ibn Awf. {cite:ibn-hisham-saqqa 4/161}
 
-Ketujuh orang itu: Salim ibn Umair, 'Ullab ibn Zayd, saudara Banu Harithah, Abu Layla Abd al-Rahman ibn Ka'b, saudara Banu Mazin ibn al-Najjar, Amr ibn Hammam ibn al-Jumuh, saudara Banu Salamah, Abdullah ibn al-Mughafal al-Muzani, Harmi ibn Abdullah, saudara Banu Waqif, dan 'Arbad ibn Sariyah al-Fazari. {cite:ibn-hisham-saqqa 4/161}
+The seven: Salim ibn Umayr, Ulba ibn Zayd brother of Banu Haritha, Abu Layla Abd al-Rahman ibn Ka'b brother of Banu Mazin ibn al-Najjar, Amr ibn Humam ibn al-Jumuh brother of Banu Salama, Abdullah ibn al-Mughaffal al-Muzani, Harami ibn Abdullah brother of Banu Waqif, and Irbad ibn Sariya al-Fazari. {cite:ibn-hisham-saqqa 4/161}
 
-Mereka bertahan dari Nabi dan membutuhkan, tetapi Dia berkata, 'Aku tidak menemukan apa yang bisa membawamu.' Jadi mereka berpaling, mata mereka berlinang air mata karena kesedihan, tidak menemukan apa pun untuk dibelanjakan. {cite:ibn-hisham-saqqa 4/161}
+They asked the Prophet for mounts, being men of need; he said he found nothing to carry them on, and they turned back with eyes overflowing with tears, grieved at finding nothing to spend. {cite:ibn-hisham-saqqa 4/161}
 
-Ibn Ishaq melaporkan bahwa Ibn Yamin ibn Umair ibn Ka'b al-Nadri bertemu Abu Layla dan Abdullah ibn Mughfal saat mereka menangis. Ia bertanya kepada mereka, dan memberikan sepotong makanan segar. Mereka pergi dan memberikan kurma, lalu mereka pergi bersama Nabi. {cite:ibn-hisham-saqqa 4/161-162}
+It reached Ibn Ishaq that Ibn Yamin ibn Umayr ibn Ka'b al-Nadri met Abu Layla and Abdullah ibn Mughaffal weeping; he asked them, gave them a water-camel which they rode away on and provisioned them with dates — and they went out with the Prophet. {cite:ibn-hisham-saqqa 4/161-162}
 
 ## Markers of weakness and doubt
-- Ibn Ishaq berkata: "Dan beberapa orang berkata: Sebaliknya, dia adalah Abdullah ibn Amr al-Muzani" bukan Abdullah ibn al-Mughaffal (hal. 161).
-- Para peneliti menunjukkan perbedaan pendapat mengenai penamaan beberapa orang yang menangis, komentar Al-Zurqani tentang Al-Mawahib (catatan kaki hlm. 161), dan narasi Al-Zurqani sebagai "Yamin ibn Amr" alih-alih "Yamin ibn Umair" atas nama 'Man A'da Al-Nadh' (catatan kaki hlm. 161).
-- Ibn Ishaq berkata: "Maka itu sampai kepadaku" dalam kisah Ibn Yamin, yang berarti itu adalah narasi sebuah pesan, bukan rantai transmisi (hal. 161).
+- Ibn Ishaq said: "some people say: rather he is Abdullah ibn Amr al-Muzani" instead of Abdullah ibn al-Mughaffal (p. 161).
+- The editors note a disagreement on some of the Weepers' names and refer to al-Zurqani's commentary on al-Mawahib (note p. 161), and to al-Zurqani's reading "Yamin ibn Amr" instead of "Yamin ibn Umayr" for the camel-giver's name (note p. 161).
+- Ibn Ishaq says "it reached me" for the Ibn Yamin story — i.e. a report without a chain (p. 161).

@@ -2,17 +2,16 @@
 id: group/madhhij
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/group/madhhij.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Al-Madhij adalah salah satu cabang paling terkenal dari Al-Qahtani [[group/kahlan|Kahlan]] Dalam hitungan nektar tersegel, dengan Hamdan, Anmar,, Kinda, Lakhm, Yehudam, dan Azd. {cite:mubarakpuri-raheeq p.16} {cite:muhadarat-tarikh-al-umam-al-islamiyya 1/11-13}
+Madhhij is one of the best-known branches of the Qahtani [[group/kahlan|Kahlan]] in The Sealed Nectar's count, with Hamdan, Anmar, Tayy, Kinda, Lakhm, Judham and al-Azd. {cite:mubarakpuri-raheeq p.16} {cite:muhadarat-tarikh-al-umam-al-islamiyya 1/11-13}
 
-## Dalam Biografi Ibn Hisham (Volume 4)
-Nabi yang ditunjuk [[person/farwa-ibn-musayk|Farwah bin Messik Al-Murad]] "Ali Murad, Zabid, dan seluruh Mudhij," dan Khalid bin Sa'id bin Al-As mengirim pesan bersamanya untuk mengambil sedekah. Para Count Ibn Ishaq [[group/murad|Murad]] و [[group/banu-zubayd|Zabid]] Di antara bahan-bahan. {cite:ibn-hisham-saqqa 4/229}
+## In Ibn Hisham's biography (volume 4)
+The Prophet appointed [[person/farwa-ibn-musayk|Farwa ibn Musayk al-Muradi]] "over Murad, Zubayd and all of Madhhij", and sent Khalid ibn Sa'id ibn al-As with him to collect the alms. Ibn Ishaq counts [[group/murad|Murad]] and [[group/banu-zubayd|Zubayd]] among Madhhij. {cite:ibn-hisham-saqqa 4/229}
 
-## Apa yang tidak disebutkan di sini
-Nektar yang disegel tidak melebihi jumlah Madhij dalam cabang Kahlan. Persentasenya menurut Al-Masoudi ditemukan dalam data pendapatan ini.
+## Not covered here
+The Sealed Nectar does not go beyond counting Madhhij among the branches of Kahlan. Its lineage according to al-Mas'udi is in the data of this entry.
 
 ## For young visitors
-Al-Madhaj adalah suku Yaman besar dari Qahtan.
+Madhhij is a large Yemeni tribe of Qahtan.

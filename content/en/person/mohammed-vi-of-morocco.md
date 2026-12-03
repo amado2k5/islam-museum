@@ -2,23 +2,22 @@
 id: person/mohammed-vi-of-morocco
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/mohammed-vi-of-morocco.md}
+translators: []
 ---
-## Ringkasan
-Mohammed VI bin Hassan Al-Alaoui, Raja Kerajaan Maroko sejak 1999, dan Raja kedua puluh tiga Maroko dari garis keturunan Alaouite Fiali. Ia lahir pada 21 Agustus 1963 di Rabat pada masa pemerintahan ayahnya, Raja Hassan II. Ia berpartisipasi dalam kegiatan resmi atas nama ayahnya sejak kecil, menggantikan ayahnya setelah kematiannya, dan disumpah setia sebagai Raja pada hari Jumat, 9 Rabi' al-Thani 1420 H, yang bertepatan dengan 23 Juli 1999, di Istana Kerajaan Rabat. {cite:wikipedia-mohammed-vi-of-morocco-ar} {cite:wikipedia-mohammed-vi-of-morocco-en}
+## Summary
+Mohammed VI is king of Morocco, reigning since 23 July 1999. A member of the Alawi dynasty, he was born at Rabat on 21 August 1963 during the reign of his father, King Hassan II, and began taking part in public engagements on his father's behalf at an early age. On ascending the throne at his father's death he introduced several reforms, among them a change to the family code granting more rights to women in Morocco. {cite:wikipedia-mohammed-vi-of-morocco-en} {cite:wikipedia-mohammed-vi-of-morocco-ar}
 
-## Pendidikan
-Mohammed VI meraih gelar hukum dari Universitas Mohammed V di Agdal pada tahun 1985, kemudian meraih gelar doktor dari Universitas Nice Sophia Antipolis di Prancis pada Oktober 1993 untuk tesis tentang hubungan Komunitas Ekonomi Eropa dengan Maghreb. Ia juga memegang gelar doktor kehormatan dari Universitas George Washington. {cite:wikipedia-mohammed-vi-of-morocco-en}
+## Education
+He took a bachelor's degree in law at Mohammed V University at Agdal in 1985, and in October 1993 a doctorate from the French University of Nice Sophia Antipolis for a thesis on EEC–Maghreb relations. He has also received an honorary doctorate from George Washington University. {cite:wikipedia-mohammed-vi-of-morocco-en}
 
-## Perjanjian
-Pada awal pemerintahannya, Mohammed VI memperkenalkan beberapa reformasi, termasuk mengubah Kode Keluarga untuk memberikan hak yang lebih luas kepada perempuan Maroko. Sejak tahun-tahun awal naiknya ke tahta, ia menjadikan reformasi agama sebagai bidang fundamental, bertujuan mengelola urusan agama sekaligus memenuhi fondasi identitas spiritual negara. Ia menetapkan strategi multidimensi untuk memperbarui bidang keagamaan melalui reorganisasi Dewan Ilmiah Tertinggi dan memenuhi syarat imam — sebuah kebijakan negara dalam mengelola urusan keagamaan, seperti yang disajikan dalam artikel Arab. {cite:wikipedia-mohammed-vi-of-morocco-en} {cite:wikipedia-mohammed-vi-of-morocco-ar}
+## Reign
+In foreign policy Mohammed continued the moderate tradition established by his father, diversified Morocco's ties with the United States, the European Union and China, prioritised relations with African countries and international recognition of Morocco's claim to Western Sahara; Morocco became the sixth Arab League country to normalise ties with Israel under the Abraham Accords. The Arabic article gives extended treatment to his restructuring of Morocco's religious field from the first years of his reign — reorganising the Supreme Council of Scholars and the training of imams — as a matter of the kingdom's religious governance. {cite:wikipedia-mohammed-vi-of-morocco-en} {cite:wikipedia-mohammed-vi-of-morocco-ar}
 
-Dalam kebijakan luar negeri, ia melanjutkan tradisi moderat yang dibangun oleh ayahnya, mendiversifikasi hubungan Maroko dengan Amerika Serikat, Uni Eropa, dan Tiongkok, memprioritaskan hubungan dengan negara-negara Afrika dan pengakuan internasional atas klaim Maroko atas Sahara Barat. Maroko menjadi negara keenam Liga Arab yang menormalkan hubungannya dengan Israel dalam kerangka Abraham Accords. Ia memiliki properti komersial yang luas di beberapa sektor ekonomi di Maroko, dan majalah Forbes memperkirakan kekayaannya mencapai miliaran dolar pada tahun 2015. {cite:wikipedia-mohammed-vi-of-morocco-en}
+He has vast business holdings across several economic sectors in Morocco; in 2015 Forbes estimated his net worth in the billions of dollars, and leaked diplomatic cables of 2010 led to allegations of corruption in the royal court implicating him and his closest advisors. {cite:wikipedia-mohammed-vi-of-morocco-en}
 
 ## Faith
-Tidak ada teks dalam edisi mana pun yang secara pribadi menyebut aliran pemikiran Muhammad VI. Kotak informasi dalam edisi Inggris dan Arab hanya mencantumkan "Islam" secara umum, dan satu-satunya sertifikat sekolah di mana pun adalah nilai tunggal Wikidata (Islam Sunni). Pengelolaan bidang keagamaan di kerajaan adalah kebijakan negara, garis keturunan Alawit dan gelar Komandan Orang Beriman sebagai presiden, dan garis keturunannya bukan sertifikat sekte pribadi, sehingga catatan sektenya tidak diketahui. {cite:wikipedia-mohammed-vi-of-morocco-en} {cite:wikipedia-mohammed-vi-of-morocco-ar} {cite:wikidata-mohammed-vi-of-morocco}
+No text in any edition names a school for Mohammed VI personally. Both article infoboxes give only Islam in general; the one school attestation anywhere is the single Wikidata value of Sunni Islam. His direction of the kingdom's religious field is state policy, and his Alawi descent and Commander-of-the-Faithful style are headship, not attestation, so his faith is recorded as unknown. {cite:wikipedia-mohammed-vi-of-morocco-en} {cite:wikipedia-mohammed-vi-of-morocco-ar} {cite:wikidata-mohammed-vi-of-morocco}
 
 ## Sources
-- Entitas dari sumber yang didefinisikan di atas, terdaftar di `data/source/`.
-- Revisi artikel ini harus diberi tanggal dan menyebutkan sumber yang mengubah setiap insiden.
+- The defined source entities cited above, recorded in `data/source/`.
+- Revisions of this article must be dated, and must name the source that changed each fact.

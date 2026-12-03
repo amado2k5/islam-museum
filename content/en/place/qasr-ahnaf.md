@@ -2,16 +2,15 @@
 id: place/qasr-ahnaf
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/qasr-ahnaf.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Qasr Ahnaf dianggap sebagai salah satu kota-kota [[place/marw|Maru]] sungai, hanya satu tahap lagi di jalan menuju [[place/balkh|Balkh]], yang disebut al-Idrisi sebagai lima belas mil. Ini adalah kota kecil dengan pasar yang subur, air mengalir, kebun, dan buah-buahan yang melimpah. {cite:nuzhat-al-mushtaq-2002 p. 477}
+Qasr Ahnaf is counted among the towns of [[place/marw|Marw]] al-Rudh, one stage from it on the road to [[place/balkh|Balkh]], which al-Idrisi gives as fifteen miles. It is a small town with a thriving market, running water, gardens and abundant fruit. {cite:nuzhat-al-mushtaq-2002 p. 477}
 
-## Tetangga
-Di antara kota kecil di daerah ini adalah Diza, yang berjarak dua belas mil dari Qasr Ahnaf. Kota ini mencakup buah-buahan, kebun, kebun anggur, dan bangunan, serta dibagi menjadi dua bagian oleh Sungai Maru, dengan jembatan di antara kedua bagiannya. {cite:nuzhat-al-mushtaq-2002 p. 478}
+## Neighbours
+Among the small towns of the district is Diza, twelve miles from Qasr Ahnaf. It has fruit, gardens, vineyards and buildings, and the river of Marw divides it in two, with a bridge between the halves. {cite:nuzhat-al-mushtaq-2002 p. 478}
 
-## Di wilayah ini
-Al-Idrisi melanjutkan menggambarkan Al-Talaqan, sebuah kota besar sebesar Marw al-Rawd, dengan air mengalir, bangunan yang terus-menerus, dan sedikit taman. Kota ini dibangun dari tanah liat, udaranya lebih sehat daripada Marw al-Rawd, dan terletak tujuh puluh dua mil dari Marw al-Rawd. {cite:nuzhat-al-mushtaq-2002 p. 478}
+## In the region
+Al-Idrisi goes on to describe al-Talaqan, a large city about the size of Marw al-Rudh, with running water, continuous buildings and few gardens. It is built of clay, its air is healthier than that of Marw al-Rudh, and it lies seventy-two miles from Marw al-Rudh. {cite:nuzhat-al-mushtaq-2002 p. 478}
 
-Ringkasan data menyebutkan tembok tanah; OCR di halaman 477 membaca kata tersebut dengan tidak jelas, sehingga entitas tersebut tidak mengulangi klaim tersebut.
+The data summary mentions an earthen wall; the OCR of p. 477 reads the word unclearly, so the body does not repeat the claim.

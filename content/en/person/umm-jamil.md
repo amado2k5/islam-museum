@@ -2,26 +2,23 @@
 id: person/umm-jamil
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/umm-jamil.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
+## Overview
+[[person/umm-jamil|Umm Jamil bint Harb ibn Umayya]], sister of [[person/abu-sufyan-ibn-harb|Abu Sufyan ibn Harb]] and wife of [[person/abu-lahab|Abu Lahab]]. She was among the people most hostile to the Prophet {cite:mubarakpuri-raheeq p.86}.
 
-## Ringkasan
-[[person/umm-jamil|um Jamil bint Harb bin Umayyah]], saudara perempuan [[person/abu-sufyan-ibn-harb|Abu Sufyan bin Harb]], wanita [[person/abu-lahab|Abu Lahab]], dan dia termasuk di antara orang-orang paling keras yang bermusuhan dengan Nabi {cite:mubarakpuri-raheeq ص86}.
+## Her hostility to the Prophet
+She used to carry thorns and place them on the Prophet's path and at his door at night, and she spread her tongue against him with slander and malice, stirring up strife {cite:mubarakpuri-raheeq p.86}. For this the surah of al-Masad names her as a carrier of firewood {cite:mubarakpuri-raheeq p.86}; see [[passage/quran-111|the surah of al-Masad]].
 
-## Permusuhannya terhadap nabi
-Dia biasa membawa duri dan meletakkannya di jalan Nabi dan di depan pintunya pada malam hari, menjulurkan lidahnya dengan fitnah dan fitnah serta menimbulkan perselisihan {cite:mubarakpuri-raheeq ص86}. Oleh karena itu, Al-Qur'an menggambarkannya sebagai 'pembawa kayu bakar' {cite:mubarakpuri-raheeq ص86}; lihat [[passage/quran-111|Surah Al-Masad]].
+## After she heard what had been revealed about her
+When news reached her of what had been revealed about her and her husband, she came to the Prophet while he was sitting in the mosque by the Ka'ba with Abu Bakr, and she had a stone in her hand to throw at him {cite:mubarakpuri-raheeq p.86}. In another report about Abu Bakr, when she found him struck down after the assault of the polytheists of the Banu Taym, she said: "By God, a people who have done this to you are people of wickedness and disbelief" {cite:mubarakpuri-raheeq p.120}.
 
-## Setelah saya mendengar apa yang diposting di dalamnya
-Ketika ia mendengar apa yang telah diwahyukan kepadanya dan suaminya, ia datang kepada Nabi saat ia duduk di masjid dekat Ka'bah, bersama Abu Bakr, memegang sebuah batu di tangannya yang ingin ia lempar {cite:mubarakpuri-raheeq ص86}. Dalam narasi lain dari Abu Bakr, ketika ia menemukannya tergeletak mati setelah serangan para politeis Banu Taym, ia berkata: "Demi Tuhan, sebuah bangsa telah mengambil ini darimu untuk orang-orang yang tidak taat dan tidak percaya." {cite:mubarakpuri-raheeq ص120}.
+## For young visitors
+Umm Jamil was a woman who was angry at the Prophet and stood in his path with thorns. God revealed in the surah of al-Masad about her and her husband.
 
-## Untuk pengunjung muda
-um Jamil adalah wanita yang marah dan menghalangi jalannya dengan duri, dan Allah memahamikan surah tentang suaminya yang menyebutkan duri.
+## Notes for researchers
+- The description of the thorns and the stone is taken from al-Raheeq, which relies on the books of the sira. The original text in Ibn Ishaq in the accepted edition should be checked.
+- The citation of Abu Bakr's encounter (p.120) is brief. See [[person/abu-bakr|Abu Bakr al-Siddiq]] when the entry on him is completed.
 
-## Catatan untuk Peneliti
-- Deskripsi hadits tentang duri dan al-fahr diambil dari Al-Rahiq dari buku biografi; lihat teks asli bersama Ibn Ishaq dalam edisi yang disetujui.
-- Kutipan Pertempuran Abu Bakr (hlm. 120) disebutkan secara singkat; lihat [[person/abu-bakr|Abu Bakr al-Siddiq]] setelah menyelesaikan jalannya.
-
-
-## On the Call Aloud (Al-Raheeq Al-Makhutum, hlm. 86–87)
-Dia membawa duri dan meletakkannya di jalan Nabi dan di depan pintunya pada malam hari, sambil menyebarkan lidahnya dengan hinaan dan fitnah, seperti yang digambarkan Al-Qur'an sebagai pembawa kayu bakar. {cite:mubarakpuri-raheeq p.86}. Ketika itu turun menimpa dirinya dan suaminya, dia datang kepada Nabi saat dia berada di masjid dekat Ka'bah, dengan Abu Bakr memegang sebuah batu di tangannya. Allah mengalihkan pandangannya darinya, dan dia hanya melihat Abu Bakr. Dia berkata dia telah membaca puisi yang 'Aku telah membangkang,' lalu pergi. Abu Bakr bertanya kepada Nabi apakah dia melihatnya? Dia berkata: 'Dia tidak melihatku; Allah telah mengambil pandangannya dariku.' {cite:mubarakpuri-raheeq p.86} {cite:mubarakpuri-raheeq p.87}.
+## In open preaching (al-Raheeq al-Makhtum, pp.86-87)
+She carried thorns and placed them on the Prophet's path and at his door at night, and extended her tongue with abuse and slander, so the Qur'an names her as a carrier of firewood {cite:mubarakpuri-raheeq p.86}. When what had been revealed about her and her husband reached her, she came to the Prophet while he was in the mosque by the Ka'ba with Abu Bakr, with a stone in her hand. God took away her sight from him, so she saw only Abu Bakr. She said that she had composed verse in which she said "We disobeyed Mudhammam", and she went away. Abu Bakr asked the Prophet: "Did she not see you?" He said: "She did not see me; God took away her sight from me" {cite:mubarakpuri-raheeq p.86} {cite:mubarakpuri-raheeq p.87}.

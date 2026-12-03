@@ -2,15 +2,14 @@
 id: person/kafur-al-ikhshidi
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/kafur-al-ikhshidi.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
 ## Overview
-Profesor Kfour, editor Al-Ikhshid Muhammad ibn Taghaj, yang menjadi penguasa Mesir setelahnya. {cite:tarikh-khulafa-minhaj-1434 p. 615,620}
+Al-Ustadh Kafur, a freedman of al-Ikhshid Muhammad ibn Tughj, who became ruler of Egypt after him. {cite:tarikh-khulafa-minhaj-1434 p. 615,620}
 
-## Kenaikannya
-Al-Ikhshad membelinya dan naik dalam pelayanannya hingga ia menjadi komandan terbesarnya berkat pemerintahan, nasihat, dan keberaniannya. Ia kemudian menjadi wali (Atabij) Ibn Al-Ikhshid setelahnya. Putranya masih muda, sehingga nama penguasa tetap di tangan Abu al-Qasim Anojur, dan pemerintahan sebenarnya di tangan Kafur, yang mengelola urusan dengan baik hingga kematian Önojur. {cite:shadharat-dhahab p. 29}
+## His rise
+Al-Ikhshid bought him, and he advanced in his service until he became the greatest of his commanders for his judgement, his counsel and his courage. Then he became the guardian (atabeg) of al-Ikhshid's son after him. The son was young, so the name of rule remained with Abu al-Qasim Unujur and the real management with Kafur, who ran affairs well until Unujur died. {cite:shadharat-dhahab p. 29}
 
-## Setelah kematiannya
-Al-Suyuti mengatakan bahwa ketika Kafur meninggal, rezim runtuh dan dana yang tersedia bagi para tentara habis. Sekelompok orang menulis surat kepada Al-Mu'izz Al-Obaidi memintanya mengirim tentara untuk menguasai Mesir. {cite:tarikh-khulafa-minhaj-1434 p. 615,620}
+## After his death
+Al-Suyuti says that when Kafur died, order broke down and the money available for the soldiers dwindled. A group wrote to al-Mu'izz al-Ubaydi asking him to send an army to take Egypt over. {cite:tarikh-khulafa-minhaj-1434 p. 615,620}

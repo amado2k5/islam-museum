@@ -2,11 +2,10 @@
 id: concept/zij-sabi-moon-above-or-below-the-earth-for-parallax
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/zij-sabi-moon-above-or-below-the-earth-for-parallax.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Sebelum menerapkan pandangan ini, perhitungan menentukan apakah bulan berada di atas atau di bawah Bumi: jika derajat bulan berada di antara derajat matahari terbenam dan derajat kenaikan dan di sisi langit tengah, maka bulan berada di atas bumi; jika tidak, bulan berada di bawahnya. {cite:zij-sabi-nallino-byblion p.125}.
+## Summary
+Before applying the parallax the reckoner decides whether the Moon is above or below the ground: if the Moon's degree lies between the setting degree and the rising degree and on the side of mid-heaven, it is above the ground; if not, it is below. {cite:zij-sabi-nallino-byblion p.125}.
 
-## Tabel tanda
-Setelah diketahui bahwa bulan berada di atas Bumi, jam-jam jarak antara derajatnya dan titik tengah langit dicantumkan dalam bagan iklim, dan dicari dalam garis jam untuk tabel rasi bintang yang berisi bulan, dari cakrawala; kemudian bagan zodiak berikutnya digunakan. {cite:zij-sabi-nallino-byblion p.125}.
+## The table for the sign
+Once the Moon is known to be above the ground, the hours of its degree's distance from mid-heaven are entered in the table for the clime, and sought in the row of hours of the sign's table that contains the Moon, from the horizon; the next sign's table is then used. {cite:zij-sabi-nallino-byblion p.125}.

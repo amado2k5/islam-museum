@@ -2,11 +2,10 @@
 id: person/ibn-abi-usaibia
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibn-abi-usaibia.md}
+translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
 ---
 ## Overview
-Ahmad ibn al-Qasim ibn Khalifa ibn Yunus al-Khazraji, utusan agama Abu al-Abbas, yang dikenal sebagai Ibn Abi Asibiya, adalah seorang dokter, sejarawan, dan penulis buku "Ain al-Anba' fi Tabaqat al-'Atbah," yang diterbitkan dalam dua jilid. Ia lahir di Damaskus pada tahun 596 H, 1200 M, dan meninggal pada 668 H, 1270 M. {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 197}.
+Ahmad ibn al-Qasim ibn Khalifa ibn Yunus al-Khazraji, Muwaffaq al-Din, Abu al-Abbas, known as Ibn Abi Usaybi'a, was a physician and historian, author of "'Uyun al-Anba' fi Tabaqat al-Atibba'", printed in two volumes. He was born in Damascus in 596 AH, 1200 CE, and died in 668 AH, 1270 CE {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 197}.
 
-## Tempat tinggal dan buku-bukunya
-Ia tinggal di Damaskus, di mana ia menulis bukunya pada tahun 643 H. Ia mengunjungi Mesir pada tahun 634 H dan tinggal di sana selama sekitar satu tahun sebagai dokter {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 197}. Buku-buku lainnya termasuk "Experimentation and Benefits," "The Irony of Martyrs in the Turn of Infection," dan "The Teacher of Nations," serta ia menulis banyak puisi puitis. Ia meninggal di Sarkhad, di tanah Hurran, Suriah. {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 197}.
+## His residence and his books
+He was based in Damascus, where he composed his book in 643 AH. He visited Egypt in 634 AH and stayed there about a year as a physician {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 197}. His other books include "al-Tajarib wa-al-Fawa'id", "Hikayat al-Atibba' fi 'Ilajat al-Ad'wa'" and "Ma'alim al-Umam", and he wrote a great deal of verse. He died at Sarkhad, in the Hawran country of Syria {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 197}.

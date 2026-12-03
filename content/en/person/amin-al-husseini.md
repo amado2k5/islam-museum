@@ -2,28 +2,27 @@
 id: person/amin-al-husseini
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/amin-al-husseini.md}
+translators: []
 ---
 
-# Amin Al-Husseini
+# Amin al-Husseini
 
-## Ringkasan
+## Summary
 
-Muhammad Amin al-Husseini (sekitar 1897–1974) adalah seorang nasionalis Arab Palestina dan pemimpin Muslim dalam Palestina Mandat: Mufti Yerusalem dari tahun 1921 hingga 1937, presiden Dewan Islam Tertinggi, dan tokoh terkemuka di Komite Tinggi Arab selama revolusi 1936–1939. Artikel berbahasa Inggris menggambarkannya sebagai sosok yang sangat kontroversial, mencatat bahwa para sejarawan berbeda pendapat apakah penentangannya yang kuat terhadap Zionisme didasarkan pada nasionalisme, anti-Semitisme, atau keduanya. {cite:wikipedia-amin-al-husseini-ar} {cite:wikipedia-amin-al-husseini-en}.
+Mohammed Amin al-Husseini (c. 1897–1974) was a Palestinian Arab nationalist and Muslim leader in Mandatory Palestine: Grand Mufti of Jerusalem from 1921 to 1937, president of the Supreme Muslim Council, and the leading figure of the Arab Higher Committee during the 1936–1939 revolt. The English article describes him as a highly controversial figure and records that historians dispute whether his fierce opposition to Zionism was grounded in nationalism or antisemitism, or a combination of both {cite:wikipedia-amin-al-husseini-en} {cite:wikipedia-amin-al-husseini-ar}.
 
-## Masa kecilnya
+## Early life
 
-Ia lahir di Yerusalem, putra Tahir al-Husayni, Mufti Madinah; saudara tirinya Kamel memegang posisi yang sama. Tahun kelahirannya tidak pasti—artikel berbahasa Inggris yang mengutip Matar mencatat bahwa ia menulis sendiri pada tahun 1895 dan 1896 dalam dokumen resmi, dengan tanggal yang disarankan antara 1893 dan 1897, dan didasarkan pada tahun 1897; artikel Arab dan Wikidata menyebutkan tahun 1895. Ia belajar di sebuah buku Al-Quran, sekolah Rushidian Ottoman, dan sekolah Katolik di Yerusalem, lalu pergi ke Kairo pada tahun 1912 dan sempat belajar Syariah di Al-Azhar dan di Dar al-Da'wah wal-Irshad di bawah bimbingan Rashid Reda, yang menurut artikel Inggris sebagai pemandunya hingga tahun 1935. Ia bertugas di tentara Ottoman selama Perang Dunia I, dan setelah beberapa waktu di Damaskus mendukung Kerajaan Arab Suriah, ia kembali ke Yerusalem {cite:wikipedia-amin-al-husseini-ar} {cite:wikipedia-amin-al-husseini-en}.
+He was born in Jerusalem, son of Tahir al-Husayni, the city's mufti; his half-brother Kamil also held that office. His birth year is uncertain — the English article, citing Mattar, notes that he himself wrote both 1895 and 1896 on official documents, that proposed dates range from 1893 to 1897, and adopts circa 1897; the Arabic article and Wikidata give 1895. Educated at a Qur'an school, an Ottoman secondary school and a Catholic school in Jerusalem, he went to Cairo in 1912 and studied sharia briefly at al-Azhar and at Dar al-Da'wa wa-l-Irshad under Rashid Rida, whom the English article describes as his mentor until 1935. He served in the Ottoman army in the First World War and, after a period in Damascus supporting the Arab Kingdom of Syria, returned to Jerusalem {cite:wikipedia-amin-al-husseini-en} {cite:wikipedia-amin-al-husseini-ar}.
 
-## Mufti dan Revolusi
+## Mufti and revolt
 
-Ia dijatuhi hukuman atas perannya dalam peristiwa Nabi Musa pada tahun 1920, lalu diampuni. Komisaris Tinggi Herbert Samuel mengangkatnya sebagai Mufti Yerusalem pada tahun 1921, menjabat hingga 1937, dan memimpin Dewan Islam Tertinggi. Pada tahun 1937, menghindari surat perintah penangkapan Inggris atas perannya memimpin revolusi 1936–1939 sebagai kepala Komite Tinggi Arab, ia melarikan diri ke Lebanon dan kemudian ke Irak, di mana ia mendukung gerakan Rashid Ali al-Kilani pada tahun 1941 {cite:wikipedia-amin-al-husseini-ar} {cite:wikipedia-amin-al-husseini-en}.
+Sentenced for his role in the 1920 Nebi Musa riots and then pardoned, he was appointed Grand Mufti of Jerusalem by High Commissioner Herbert Samuel in 1921, a position he held until 1937, and presided over the Supreme Muslim Council. In 1937, evading a British arrest warrant for his part in leading the 1936–1939 revolt as head of the Arab Higher Committee, he fled to Lebanon and then to Iraq, where he supported the Rashid Ali coup of 1941 {cite:wikipedia-amin-al-husseini-en}.
 
-## Tahun-tahun Perang dan Setelahnya
+## The war years and after
 
-Ia pindah dari Irak ke Italia fasis dan kemudian ke Jerman Nazi. Artikel berbahasa Inggris menyebutkan bahwa ia bekerja sama dengan pemerintah Jerman selama Perang Dunia II melawan Inggris, bertemu Adolf Hitler untuk mencari dukungan bagi kemerdekaan Arab dan menentang pendirian tanah air nasional bagi orang Yahudi di Palestina, berpartisipasi dalam siaran propaganda dan perekrutan untuk unit yang disponsori Jerman. Artikel tersebut membahas secara rinci dan mengaitkan pernyataan kepada penulisnya mengenai pengetahuannya tentang Holocaust, perannya di dalamnya, dan perselisihan sejarah mengenai motifnya. Setelah perang, ia ditahan di Prancis dan kemudian melarikan diri ke Kairo, menentang resolusi pembagian PBB pada tahun 1947 dan rencana aneksasi Yordania, membentuk Tentara Jihad Suci untuk perang 1948, serta berpartisipasi dalam pemerintahan Seluruh Palestina yang dideklarasikan di Gaza pada September 1948. Ia terpinggirkan setelah tahun 1948 dan bahkan lebih setelah berdirinya Organisasi Pembebasan Palestina pada tahun 1964. Ia meninggal di Beirut pada 4 Juli 1974, dan dimakamkan di sana setelah Israel menolak mengizinkan pemakamannya di Sanctuary Noble. {cite:wikipedia-amin-al-husseini-en} {cite:wikipedia-amin-al-husseini-ar}.
+From Iraq he moved to Fascist Italy and then to Nazi Germany, where, the English article records, he collaborated with the German government during the Second World War against Britain, met Adolf Hitler to request backing for Arab independence and opposition to a Jewish national home in Palestine, and took part in propaganda broadcasts and in recruiting for German-sponsored units; the article treats his knowledge of and role in the Holocaust, and the historiographical dispute over his motives, at length and with attribution. After the war he was held in France, escaped to Cairo, opposed the 1947 UN Partition Plan and Jordan's annexation plans, raised the Holy War Army for the 1948 war, and took part in the All-Palestine Government proclaimed in Gaza in September 1948. Sidelined after 1948 and further after the PLO's founding in 1964, he died in Beirut on 4 July 1974 and was buried there after Israel refused permission to bury him on the Haram ash-Sharif {cite:wikipedia-amin-al-husseini-en}.
 
 ## Faith
 
-Dua teks independen tidak menyebutkan sekolahnya sendiri: infobox artikel bahasa Inggris mencantumkan Sunni dan Hanafi, artikel Arab mengklasifikasikannya sebagai "Hanafi," dan Wikidata menyebutkan Islam. Posisi mufti adalah peran, bukan bukti, dan sekolah gurunya bukanlah kesaksian baginya. Oleh karena itu, kepercayaannya tercatat sebagai tidak diketahui {cite:wikipedia-amin-al-husseini-en} {cite:wikipedia-amin-al-husseini-ar} {cite:wikidata-amin-al-husseini}.
+No two independent texts name a school for him personally: the English article's infobox gives Sunni and Hanafi, the Arabic article files him under a Hanafi category, and Wikidata gives Islam. The Grand Mufti office is a role, and his teacher's school is not his attestation. His affiliation is therefore recorded as unknown {cite:wikipedia-amin-al-husseini-en} {cite:wikipedia-amin-al-husseini-ar} {cite:wikidata-amin-al-husseini}.

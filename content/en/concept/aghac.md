@@ -1,15 +1,14 @@
 ---
 id: concept/aghac
 lang: en
-source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/aghac.md}
+source_lang: en
+translators: ["Claude Code (claude-haiku-5-5)"]
 ---
 
-## Ringkasan
-Aghaj adalah kata Turki yang berarti "pohon" dan "kayu," dan dalam bahasa Turki Timur, kata ini juga merujuk pada satuan pengukuran jarak, yaitu farsakh.
+## Summary
+Aghac is a Turkic word for "tree" and "wood". In eastern Turkic it also names a measure of distance, the parasang.
 
 ## Encyclopaedia of Islam account
-Dalam bahasa Ottoman, 'Aghaj' berarti pohon dan kayu. Bentuk yang paling umum dalam bahasa Turki Timur adalah 'Çağığ' dan 'Çağık,' tetapi Kashgari hanya menyebut 'Çağı,' yang baginya berarti pohon, kayu, penis, dan farsakh. Radlöf juga menyebutkan bentuk lain seperti 'Ägāt,' 'Ağığ,' 'Ağığ,' dan 'Yagağ,' dengan makna yang sama dan kesatuan jarak. {cite:encyclopaedia-of-islam-2 vol. 1 p. 269}
+In Ottoman Turkish aghac means "tree" and "wood". The eastern Turkic forms yighac and yighač are the more frequent; al-Kashgari records only yighač, which in his usage means "tree", "wood", the male member and the parasang. Radloff also records the forms yighat, aghač, aghatz, aghas and yaghač, with the same meanings of "tree" and "wood" and as a measure of distance. {cite:encyclopaedia-of-islam-2 vol. 1 p. 269}
 
-Al-Kashgari menggambarkan farsakh sebagai tiga kali jarak jarak di mana seseorang terdengar berdiri di antara dua pria. Nilainya diperkirakan berdasarkan berbagai perkiraan: dua lengan (curl) di sebuah rumah karya Mir Ali Sher Nawa'i, satu mil Spanyol atau Italia atau empat mil di Pietro della Valle, enam kilometer di Flandan dan Costa, dan antara enam hingga tujuh Everest Rusia di Radlov. {cite:encyclopaedia-of-islam-2 vol. 1 p. 269}
+Al-Kashgari describes the parasang as three times the distance at which a man standing between two others can make himself heard by them. Its value was given in different ways: as two cubits (karl) in a verse of Mir 'Ali Shir Nawa'i; as a Spanish league or four Italian miles by Pietro della Valle; as six kilometres by Flandin and Costa; and as between six and seven Russian versts by Radloff. {cite:encyclopaedia-of-islam-2 vol. 1 p. 269}

@@ -1,19 +1,18 @@
 ---
 id: concept/aywaz
 lang: en
-source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/aywaz.md}
+source_lang: en
+translators: ["Claude Code (claude-haiku-5-5)"]
 ---
 
-## Perannya di rumah tangga
-Ayvaz (juga dieja Ayvaz) adalah nama yang diberikan kepada pelayan kaki di rumah-rumah besar pada akhir Kekaisaran Ottoman. Mereka sebagian besar adalah orang Armenia di wilayah Van, dan kadang-kadang orang Kurdi. Tugas mereka meliputi melayani meja, menyalakan dan memberi makan tungku (meriam), mengisi dan membersihkan lampu, serta berbelanja untuk rumah. Sebuah peribahasa Turki mengatakan: "Ayvaz dan tukang daging adalah satu akun," karena berbelanja kadang-kadang menghasilkan keuntungan bagi pelayan dan pedagang. Ayvaz besar yang mengelola disebut Ayvaz Kahya (Katkhod). {cite:encyclopaedia-of-islam-2 vol. 1 p. 841}
+## Role in the household
+Aywaz (also ayvaz) was the term for the footmen employed in great households in the later Ottoman Empire. They were generally Armenians of Van, and sometimes Kurds. Their duties included waiting at table, lighting and stoking the mangals (braziers), filling and cleaning the lamps, and doing the household's shopping. In a Turkish saying, "the aywaz and the butcher: it all amounts to the same", the shopping was thought sometimes to bring a profit to both servant and tradesman. A senior aywaz who acted as steward was called aywaz kahya (ketkhuda). {cite:encyclopaedia-of-islam-2 vol. 1 p. 841}
 
-## Seragam
-Seragam biasa untuk Iwaz adalah jaket, rompi, celana ungu, kaus kaki wol berbagai warna, sepatu hitam dengan handuk putih di bahu, celemek bergaris lebar, dan turban fezez yang dibalut sorban. {cite:encyclopaedia-of-islam-2 vol. 1 p. 841}
+## Dress
+The usual dress of an aywaz was a purple jacket, waistcoat and trousers, coloured woollen stockings and black shoes, with a white towel over the shoulders, a broad-striped apron, and a fez wound with a turban. {cite:encyclopaedia-of-islam-2 vol. 1 p. 841}
 
-## Ordo tahun 1751 M
-Sebuah perintah bangsawan yang ditujukan kepada Javish Bashi, bertanggal Rabi' al-Awwal 1164 AH (Januari - Februari 1751 M), menyebutkan bahwa orang Armenia dari dhimmi telah bekerja beberapa waktu di rumah orang tua, minum alkohol, mencuri dari tempat kerja mereka, dan menghindari pembayaran jizya. Ia memerintahkan agar orang Armenia dan Yunani dari dhimmi digunakan di rumah orang tua dan agar Muslim menggantikan mereka. Tidak jelas sejauh mana orang Yunani benar-benar menggunakannya dengan cara ini, dan tampaknya masalah ini tidak berdampak jangka panjang; Ayvaz tetap menjadi sosok tetap di teater bayangan "Qaraqoz," di mana Sergis, seorang Armenia dari Van, adalah Ayvaz yang khas. {cite:encyclopaedia-of-islam-2 vol. 1 p. 841}
+## An order of 1751
+A hukm-i sherif to the çavuşbaşı, dated Rabi' I 1164 (January-February 1751), speaks of Armenian dhimmis who had for some time been employed in the houses of the great, drank wine, stole in their places of work and evaded the poll tax. It ordered that Armenian and Greek dhimmis should no longer be employed in the houses of the great but be replaced by Muslims. How far Greeks were in fact so employed is not clear, and the order seems to have had no lasting effect: the aywaz remained a stock figure in the Karagöz shadow-plays, where Sergis, an Armenian of Van, is the typical aywaz. {cite:encyclopaedia-of-islam-2 vol. 1 p. 841}
 
-## Etimologi
-Asal-usul kata ini tidak pasti. Diyakini merupakan distorsi dari kata Arab 'al-sawad,' dan tampaknya bentuk jamak 'awwad' lebih mungkin menjadi kata asli, meskipun bentuk 'al-sawad' dalam dialek İntab mirip dengan kata Turki, namun sulit membedakan hubungan antara kedua makna tersebut. Ayvaz lain, putra seorang tukang daging dan dianggap sebagai salah satu pengikut paling berani Kuroğlu dalam cerita rakyat, adalah karakter berbeda yang tidak dibahas di sini. {cite:encyclopaedia-of-islam-2 vol. 1 p. 841}
+## The word
+The origin of the word is doubtful. It is thought to be a corruption of the Arabic siwad; on formal grounds the plural 'awad would seem the likelier etymon, although the form the Arabic siwad takes in the dialect of Gaziantep is close to the Turkish word, and the connexion of ideas is hard to see. A second Aywaz, the son of a butcher and the most valiant follower of Köroğlu in the folk tales, is a different figure and is not treated here. {cite:encyclopaedia-of-islam-2 vol. 1 p. 841}

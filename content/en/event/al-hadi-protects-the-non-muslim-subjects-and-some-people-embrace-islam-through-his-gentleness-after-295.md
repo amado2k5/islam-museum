@@ -1,13 +1,12 @@
 ---
-id: event/al-hadi-protects-the-non-muslim-subjects-and-some-people-embrace-islam-through-his-gentleness-after-295
+id: "event/al-hadi-protects-the-non-muslim-subjects-and-some-people-embrace-islam-through-his-gentleness-after-295"
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/al-hadi-protects-the-non-muslim-subjects-and-some-people-embrace-islam-through-his-gentleness-after-295.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
 ## Overview
-Al-Hadi memeriksa kondisi protektorat, mengatakan aturan itu berlaku bagi mereka, dan memperingatkan bahwa siapa pun yang menyakiti mereka akan dimintai pertanggungjawaban. Satu atau dua pria, satu atau dua wanita memeluk Islam karena kebaikan dan keadilannya.
+Al-Hadi checked on the protected people, said that the rule applies to them, and warned that anyone who harmed them would answer for it. One or two men and a woman or two embraced Islam because of his gentleness and justice.
 
 ## Detail
-Dia memeriksa orang-orang yang dilindungi dan berkata bahwa hukum berlaku bagi mereka, dan Rasul memerintahkan perawatan untuk mereka. Dia berkata kepada mereka: Siapa pun yang menyakiti kalian, ceritakanlah tentang dia, dan siapa pun yang melihat tempat suci kalian atau menyerang kalian, aku akan membawa kepadanya apa yang terjadi pada mereka yang melanggar perjanjian Allah dan utusan-Nya. Satu atau dua pria, satu atau dua wanita, terus datang ke Islam karena kebaikan dan keadilan yang mereka lihat dalam dirinya.
+He checked on the protected people and said that the rule applies to them, and that the Messenger had enjoined concern for them. He told them: whoever harms you, tell me of him, and whoever looks upon your sanctuary or attacks you, I will bring upon him what came upon those who broke the covenant of God and of His messenger. One man or two, and a woman or two, kept coming to Islam because of the gentleness and justice they saw in him.

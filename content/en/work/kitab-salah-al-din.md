@@ -2,11 +2,10 @@
 id: work/kitab-salah-al-din
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/kitab-salah-al-din.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Novel oleh Tarek Ali (1998); seorang Yahudi dari Kairo mengenang Salah al-Din al-Ayyubi pada hari Yerusalem direbut kembali, seorang penguasa, bukan legenda: kelemahan, kemurahan hati, dan kebijakannya. {cite:wikidata}
+## Overview
+The novel by Tariq Ali (1998): a Jew from Cairo recalls Saladin on the day of the recovery of Jerusalem, as a ruler and not a myth: his weakness, his generosity and his policies. {cite:wikidata}
 
-## Dampak
-Novel pertama dalam seri Ali, "The Islamic Quintet," menampilkan Saladin kepada pembaca Barat sebagai politisi manusia, bukan pahlawan mitos. {cite:wikidata}
+## Legacy
+The first novel in Ali's 'Islamic Pentalogy'; it presented Saladin to Western readers as a human politician, not a legendary hero. {cite:wikidata}

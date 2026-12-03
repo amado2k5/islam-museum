@@ -2,32 +2,31 @@
 id: person/sattar-khan
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/sattar-khan.md}
+translators: []
 ---
 
 # Sattar Khan
 
 ## Summary
-Sattar Khan (1868 – 9 November 1914), yang diberi gelar terhormat 'Sardar Melli,' yang berarti 'pemimpin nasional,' adalah seorang pemimpin militer dalam Revolusi Konstitusional Iran dan dianggap sebagai pahlawan nasional di Iran. Dari distrik Amirkhiz di Tabriz, ia memimpin pertahanan kota melawan pasukan Mohammad Ali Shah sepanjang pengepungan tahun 1908-09. {cite:wikipedia-sattar-khan-en} {cite:iranica-sattar-khan}
+Sattar Khan (1868 – 9 November 1914), honorarily titled Sardar-e Melli, "National Commander", was a military leader of the Iranian Constitutional Revolution and is considered a national hero in Iran. From the Amirkhiz district of Tabriz he led the defence of the city against Mohammad Ali Shah's forces through the siege of 1908-09. {cite:wikipedia-sattar-khan-en} {cite:iranica-sattar-khan}
 
-Tanggalnya berbeda di antara sumber: Encyclopaedia Iranica mencatat kelahirannya di desa Janali pada tahun 1868 dan kematiannya di Teheran pada 9 November 1914, sementara kotak Wikipedia bahasa Inggris mencatat 20 Oktober 1866 di Sardar Kandi dan 17 November 1914. Catatan ini mengikuti bacaan Iranica dengan menyebutkan alternatif-alternatifnya. {cite:iranica-sattar-khan} {cite:wikipedia-sattar-khan-en}
+His dates are split across the sources: the Encyclopaedia Iranica gives his birth at Janali village in 1868 and his death at Tehran on 9 November 1914, while the English Wikipedia infobox gives 20 October 1866 at Sardar Kandy and 17 November 1914. This record follows the Iranica readings, with the variants stated. {cite:iranica-sattar-khan} {cite:wikipedia-sattar-khan-en}
 
-## Masa kecilnya
-Ia adalah putra ketiga Haj Hassan Bazzaz, seorang pedagang kain dari Qaradagh. Ketika kakak laki-lakinya, yang menjadi perampok jalanan, dieksekusi oleh pihak berwenang, keluarganya pindah ke Tabriz. Di sana, Sattar dipenjara selama dua tahun di Narin Qala karena menyembunyikan buronan Kaukasia, lalu melakukan perampokan jalan raya dan dipenjara untuk kedua kalinya, sebelum bertugas di gendarmerie di jalan Khoy–Marand dan di pasukan bersenjata yang mendampingi Putra Mahkota Muzaffar al-Din Mirza, yang memberinya gelar 'Khan.' Artikel Persia menganggapnya sebagai salah satu politeis gaya Sheikh di Tabriz, karena politeis kota memiliki dua tujuan: Sheikhisme dan legitimasi. {cite:iranica-sattar-khan} {cite:wikipedia-sattar-khan-en} {cite:wikipedia-sattar-khan-fa}
+## Early life
+He was the third son of Haj Hasan Bazzaz, a cloth merchant from Qaradagh. When his eldest brother, who had become a highway robber, was executed by the authorities, the family moved to Tabriz. There Sattar was imprisoned for two years in Narin Qal'a for sheltering two Caucasian fugitives, then himself turned to brigandage and was imprisoned again, before serving in the gendarmerie on the Khoy-Marand road and in the armed escort of the crown prince Mozaffar al-Din Mirza, from whom he received the title of khan. The Persian article counts him among the Sheikhi lutis of Tabriz, the city's lutis following two currents, the Sheikhiyya and the Shar'iyya. {cite:iranica-sattar-khan} {cite:wikipedia-sattar-khan-en} {cite:wikipedia-sattar-khan-fa}
 
-Pada tahun 1894-95, ia melakukan ziarah ke makam suci di Irak. Ia mendengar keluhan di Kadhimiya terhadap para penjaga makam Samarra dan secara pribadi mengalami perlakuan keras mereka terhadap pengunjung Syiah, sehingga ia melaporkan masalah tersebut kepada otoritas agama Mirza Hasan al-Shirazi; kemudian mengumpulkan sekelompok pemuda di Tabriz. {cite:iranica-sattar-khan}
+In 1894-95 he made the pilgrimage to the holy shrines, the Atabat, in Iraq. At Kazemayn he heard the grievances against the guards of the shrine at Samarra, tasted their harsh treatment of the Shi'ite pilgrims himself, and reported the situation to the marja' Mirza Hasan Shirazi; afterwards he assembled a gang of young men in Tabriz. {cite:iranica-sattar-khan}
 
-## Pertahanan Tabriz
-Sattar Khan naik ke tingkat Pemberontak Konstitusional distrik Amirkhiz. Setelah Majlis dibom pada Juni 1908, dewan militer tinggi didirikan di Tabriz, dipimpin oleh panglima tertinggi dan Baqir Khan sebagai wakilnya. Sepanjang pengepungan yang terjadi—dan sejak Februari 1909 semua jalur pasokan ke kota terputus—mujahidin di bawah kepemimpinannya mengalahkan pasukan anti-konstitusi dan mengusir pasukan pemerintah dari kota. Sebagai pengakuan atas keberanian mereka, Majelis Wilayah menganugerahkan gelar kehormatan 'Sardar Mali' dan 'Salar Mali.' {cite:iranica-sattar-khan} {cite:wikipedia-sattar-khan-en}
+## The defence of Tabriz
+Sattar Khan rose to head the constitutionalist rebels of the Amirkhiz district. After the shelling of the Majles in June 1908, a High Military Council was established at Tabriz with Sattar Khan as commander-in-chief and Bagher Khan as his deputy. Through the blockade that followed — from February 1909 the city was completely cut off from its supply routes — the mojahedin under his leadership prevailed over the anti-constitutionalist forces and drove the government troops from the town. In recognition of their courage, the provincial assembly awarded Sattar Khan and Bagher Khan the honorary titles Sardar-e Melli and Salar-e Melli. {cite:iranica-sattar-khan} {cite:wikipedia-sattar-khan-en}
 
-Komite-komite dibentuk atas namanya di Teheran, Rasht, Qazvin, dan Isfahan, dan para pemimpin suku Bakhtiari bergabung dengan para revolusioner Tabriz. {cite:wikipedia-sattar-khan-en}
+Committees bearing his name were formed in Tehran, Rasht, Qazvin and Isfahan, and the Bakhtiyari tribal leaders threw in their lot with the Tabriz rebels. {cite:wikipedia-sattar-khan-en}
 
-## Teheran, insiden Taman Atabek, dan kematiannya
-Pada Maret 1910, Sattar Khan dan Baqer Khan menuju Teheran bersama para pengikut mereka, di mana Majelis Nasional menyambut mereka dengan perayaan besar. Ketika Majlis memerintahkan para pejuang konstitusi untuk menyerahkan senjata mereka, pasukan Sattar Khan menolak; dalam konfrontasi di Taman Atabeg pada malam 7 Agustus 1910, pasukan kepala polisi Yabrim Khan melucuti senjata, menewaskan sekitar tiga puluh pejuang dan melukai kaki Sattar Khan. {cite:wikipedia-sattar-khan-en}
+## Tehran, Atabak Park and death
+In March 1910 Sattar Khan and Bagher Khan set out for Tehran with their followers and were received with a great ceremony at the National Assembly. When the Majles ordered the constitutionalist fighters disarmed, Sattar Khan's men refused; in the confrontation at Atabak Park on the night of 7 August 1910 the police chief Yeprem Khan's forces disarmed them, some thirty warriors were killed, and Sattar Khan was wounded in the leg. {cite:wikipedia-sattar-khan-en}
 
-Ia menghabiskan sisa hidupnya dalam isolasi, cacat akibat luka-lukanya, dan meninggal di Teheran pada 9 November 1914. Ia dimakamkan di pemakaman makam Shah Abdolazim pada bulan Rey. {cite:iranica-sattar-khan} {cite:wikipedia-sattar-khan-en}
+He lived his remaining years in isolation, disabled by the wound, and died at Tehran on 9 November 1914. He was buried in the Shah-Abdol-Azim shrine cemetery at Shahr-e Ray. {cite:iranica-sattar-khan} {cite:wikipedia-sattar-khan-en}
 
 ## Sources
-- Entitas sumber daya yang didefinisikan di atas, terdaftar di `data/source/`.
-- Revisi artikel ini harus diberi tanggal dan menyebutkan sumber yang mengubah setiap insiden.
+- The defined source entities cited above, recorded in `data/source/`.
+- Revisions of this article must be dated, and must name the source that changed each fact.

@@ -1,15 +1,15 @@
 ---
 id: person/hasan-ibn-ali-al-habil-al-yamani
 lang: en
-source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/hasan-ibn-ali-al-habil-al-yamani.md}
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/person/hasan-ibn-ali-al-habil-al-yamani.md}
 ---
 ## Overview
-Hasan bin Ali bin Jabir Al-Hubayl Al-Yamani adalah seorang penyair dari Sana'a, tempat ia lahir dan meninggal. Al-Zarqali menggambarkannya sebagai penyair Zaydi, karena aliran Zaydi berbeda dari mayoritas Sunni, dan merujuk pada kelahirannya pada tahun 1048 M, 1638 M, dan kematiannya pada tahun 1079 M, 1668 M. {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 205}.
+Hasan ibn Ali ibn Jabir al-Habil al-Yamani was a poet from Sanaa, where he was born and died. Al-Zirikli describes him as a Zaydi poet, as Zaydism is a distinct school from the Sunni majority, and indicates his birth in 1048 CE, 1638 CE, and his death in 1079 CE, 1668 CE. {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 205}.
 
 ## Life
-Keluarganya berasal dari desa Bani al-Habil, sebuah pemukiman yang dilindungi milik suku Khawlan {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 205}.
+His family came from the village of Bani al-Habil, a hijra (a protected settlement) of the Khawlan tribe {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 205}.
 
-## Rambut
-Al-Zarkali menggambarkannya sebagai penyair penuh semangat yang merasakan kualitas sebuah kertas, dan mengklaim memiliki salinan manuskrip Diwan-nya {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 205}.
+## Poetry
+Al-Zirikli describes him as a passionate poet whose poetry is of quality and delicacy, and claims to possess a manuscript copy of his diwan {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 205}.

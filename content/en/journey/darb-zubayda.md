@@ -2,18 +2,17 @@
 id: journey/darb-zubayda
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/journey/darb-zubayda.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Rute ziarah dari Kufa ke Mekah dicatat oleh Qudamah ibn Ja'far di stasiun pos dengan rute, rumah, jarak dalam mil, serta kolam, sumur, dan mimbar di setiap tempat. {cite:masalik-mamalik-ibn-khurdadhbih pp.193-194}
+## Overview
+The pilgrimage road from Kufa to Mecca, recorded by Qudama ibn Ja'far in the postal-station system, with its stations, its distances in miles, and the pools, wells and pulpits at each station {cite:masalik-mamalik-ibn-khurdadhbih pp.193-194}.
 
-## Dari Baghdad ke Kufa
-Cerita ini dimulai dari Kota Perdamaian ([[place/baghdad|Baghdad]]) hingga [[place/kufa|Kufa]], melewati Jembatan Kothi, istana Ibn Hubayrah, pasar Asad, dan Sai. Lima belas mil dari Kufa ke Al-Qadisiyyah. {cite:masalik-mamalik-ibn-khurdadhbih pp.193-194}
+## From Baghdad to Kufa
+It begins at the City of Peace ([[place/baghdad|Baghdad]]) and goes to [[place/kufa|Kufa]], passing the bridge of Kuthaa, the palace of Ibn Hubayra, and the markets of Asad and Sayy. From Kufa to al-Qadisiyya is fifteen miles {cite:masalik-mamalik-ibn-khurdadhbih pp.193-194}.
 
-## Rumah
-Kemudian Al-'Adhib, yang diperkuat di antara Arab dan Persia di tepi padang belantara dengan dua tembok. Kemudian Al-Mughitha, Al-Qar'a, Waqasa, Al-Aqaba, Al-Qa'a, Zabala Al-'Amirah, Al-Shuquq, makam Al-Abadi, dan Al-Tha'labiyyah. {cite:masalik-mamalik-ibn-khurdadhbih pp.193-194}
+## The stations
+Then al-Udhayb, which was a guard post between the Arabs and Persia at the edge of the desert, with two walls. Then al-Mughaytha, al-Qar'a, Waqisa, al-Aqaba, al-Qa', Zubala the inhabited, al-Shuqqa, the grave of al-Abbadi, and al-Tha'laba {cite:masalik-mamalik-ibn-khurdadhbih pp.193-194}.
 
-Al-Khuzamiyyah dikelilingi dinding, dengan mimbar dan pemandian air, dan disebut Zarud, dengan pasir merah. Di lembah rumah pekerja, terdapat kanal, tanaman, dan mimbar. Kemudian Touz, Al-Hajir, Ma'dan Al-Naqra, Al-Rabdha, air dan mimbar melimpah, serta mineral Bani Salim. {cite:masalik-mamalik-ibn-khurdadhbih pp.193-194}
+Al-Khuzayminya is walled, with a pulpit and a bath; it was called Zarud, and its sand is red. At Fayd there is a station for the agent, a canal, fields and a pulpit. Then come Tawz, al-Hajir and the mine of al-Nuqra. Al-Rabadha is rich in water and has a pulpit, and it is the mine of Banu Sulaym {cite:masalik-mamalik-ibn-khurdadhbih pp.193-194}.
 
-Kemudian jalan Hijaz menuju [[place/mecca|Mekah]]. {cite:masalik-mamalik-ibn-khurdadhbih pp.193-194}
+Then the Hijaz road to [[place/mecca|Mecca]] {cite:masalik-mamalik-ibn-khurdadhbih pp.193-194}.

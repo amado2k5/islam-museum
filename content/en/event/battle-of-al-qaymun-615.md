@@ -2,18 +2,23 @@
 id: event/battle-of-al-qaymun-615
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/battle-of-al-qaymun-615.md}
+translators: ["Claude Code (OCR-harvest worker J), translation from the Arabic"]
+status:
+  review: published
+provenance:
+  generated_by: "Claude Code (OCR-harvest worker J)"
+  model: claude-opus-5-5
+  run: ocr-harvest-2026-11-04
+  source: "source/mirat-al-zaman-risala-2013-v22 scan pp. 227-228, 231"
 ---
-## Ringkasan
-Dalam peristiwa tahun 615 H [[work/mirat-al-zaman|Cermin Waktu]] Sebutan [[person/sibt-ibn-al-jawzi|Sibt Ibn al-Jawzi]] bahwa [[person/al-malik-al-muazzam|Raja Al-Mu'azzam Isa]] Ia menghadapi bangsa Frank melawan para pemimpin di Jumada al-Akhirah dan mengalahkan mereka. Pertempuran terjadi selama [[event/franks-damietta-616|Pendaratan bangsa Frank di Damietta]], dan hanya beberapa hari sebelum kematian ayahnya [[person/al-malik-al-adil-ayyub|hanya]]. {cite:mirat-al-zaman-risala-2013-v22 p.228} {cite:mirat-al-zaman-risala-2013-v22 p.231}
+## Overview
+Among the events of 615 AH in [[work/mirat-al-zaman|Mir'at al-zaman]], [[person/sibt-ibn-al-jawzi|Sibt ibn al-Jawzi]] records that [[person/al-malik-al-muazzam|al-Malik al-Mu'azzam Isa]] met the Franks at al-Qaymun in Jumada II and defeated them. The battle took place during [[event/franks-damietta-616|the Frankish siege of Damietta]], a few days before the death of his father [[person/al-malik-al-adil-ayyub|al-Adil]]. {cite:mirat-al-zaman-risala-2013-v22 p.228} {cite:mirat-al-zaman-risala-2013-v22 p.231}
 
-## Latar Belakang
-Prancis mendarat di [[place/dimyat|Damietta]] Dalam Rabi' al-Awwal 615 H, saat al-Adil berada di Marj al-Safar, ia mengirim pasukan yang dimilikinya ke putranya al-Kamil di Mesir, "dan al-Mu'azzam tetap di pantai bersama tentara Suriah menghadapi Franka." {cite:mirat-al-zaman-risala-2013-v22 p.227} Al-Adil memanggil Al-Mu'azzam dan memerintahkannya untuk menghancurkan benteng Al-Tur yang telah ia bangun, agar pasukan dan jumlah cukup untuk melindungi Damietta. Al-Mu'azzam tinggal selama beberapa hari, lalu merespons dan memindahkan apa yang ada di benteng itu ke Yerusalem, Ajloun, Karak, dan Damaskus. {cite:mirat-al-zaman-risala-2013-v22 p.227}
+## Background
+The Franks landed before [[place/dimyat|Damietta]] in Rabi' I 615. Al-Adil, at Marj al-Suffar, sent the troops he had with him to his son al-Kamil in Egypt, "and al-Mu'azzam stayed on the coast with the army of Syria facing the Franks". {cite:mirat-al-zaman-risala-2013-v22 p.227} Al-Adil had summoned al-Mu'azzam and told him to dismantle the fortress of al-Tur that he had built, so that its men and equipment could be used to defend Damietta; al-Mu'azzam hesitated for some days, then agreed, and moved its contents to Jerusalem, Ajlun, al-Karak and Damascus. {cite:mirat-al-zaman-risala-2013-v22 p.227}
 
-## Insiden
-Subt Ibn al-Jawzi berkata: "Di Jumada al-Akhira, al-Mu'azzam bertemu dengan bangsa Franka melawan Qaymun dan mengalahkan mereka," dan ia membunuh banyak dari mereka, menangkap seratus penunggang kuda dari al-Dawiyah, dan membawa mereka ke tahanan [[place/jerusalem|Yerusalem]] "Bendera mereka diturunkan." {cite:mirat-al-zaman-risala-2013-v22 p.228} Hari tersebut disebutkan di tempat lain: "Kamis, tanggal lima Jumada al-Akhirah, dan diucapkan Rabu." {cite:mirat-al-zaman-risala-2013-v22 p.231}
+## The battle
+Sibt ibn al-Jawzi writes: "In Jumada II al-Mu'azzam met the Franks at al-Qaymun and was given victory over them." He killed a great many of them, captured a hundred Templar knights and brought them into [[place/jerusalem|Jerusalem]] "with their banners reversed". {cite:mirat-al-zaman-risala-2013-v22 p.228} Elsewhere he gives the day: "Thursday 5 Jumada II — some say Wednesday." {cite:mirat-al-zaman-risala-2013-v22 p.231}
 
-## Setelah itu
-Dua atau tiga hari kemudian, Al-Adil meninggal di Al-Taghain pada hari Jumat, tanggal tujuh atau delapan Jumada al-Akhirah, dan ia mengirimkan burung itu kepada Al-Mu'azzam di Nablus, yang datang dan menyembunyikan kematiannya, seperti dalam [[event/death-al-adil-615|Kematian Al-Adel]]. {cite:mirat-al-zaman-risala-2013-v22 p.231} {cite:mirat-al-zaman-risala-2013-v22 p.232} Dalam kematian tahun sebelumnya (614 H), Sibt Ibn al-Jawzi menyebutkan dalam biografi Badr al-Din Muhammad ibn Abi al-Qasim al-Hakkari, salah satu pangeran terbesar Kekaisaran Agung, bahwa ia "telah menjadi martir di Tur" dan menginginkan syahid, lalu membangun sekolah untuk para Shafi'i di Yerusalem. {cite:mirat-al-zaman-risala-2013-v22 p.226}
+## Afterwards
+Two or three days later al-Adil died at Aliqin on Friday 7 or 8 Jumada II; a carrier pigeon was sent to al-Mu'azzam at Nablus, who came and kept the death secret, as told in [[event/death-al-adil-615|the death of al-Adil]]. {cite:mirat-al-zaman-risala-2013-v22 p.231} {cite:mirat-al-zaman-risala-2013-v22 p.232} Among the deaths of the previous year (614), in his notice on Badr al-Din Muhammad ibn Abi al-Qasim al-Hakkari, one of al-Mu'azzam's senior amirs, Sibt ibn al-Jawzi says he "fell as a martyr at al-Tur", that he had always wished for martyrdom, and that he built a madrasa for the Shafi'is in Jerusalem. {cite:mirat-al-zaman-risala-2013-v22 p.226}

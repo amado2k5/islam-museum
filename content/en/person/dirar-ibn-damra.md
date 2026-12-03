@@ -2,14 +2,13 @@
 id: person/dirar-ibn-damra
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/dirar-ibn-damra.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
 ## Overview
-Dirar bin Damra, salah satu rekan dekat [[person/ali-ibn-abi-talib|Ali]], dikenal sebagai deskripsi lamanya [[person/muawiya-ibn-abi-sufyan|Muawiya]]. {cite:muruj-al-dhahab p.710-711}
+Dirar ibn Damra, one of the close companions of [[person/ali-ibn-abi-talib|Ali]], known for his description of him before [[person/muawiya-ibn-abi-sufyan|Muawiya]]. {cite:muruj-al-dhahab p.710-711}
 
-## Deskripsi untuk Ali
-Muawiya masuk sebagai utusan, dan Muawiya menekannya untuk menggambarkan Ali. Ia mengatakan bahwa ia berpikiran terbuka dan kuat dalam kekuasaannya, berbicara tegas dan menilai Ali, serta pengetahuan ini mengalir dari segala arah. {cite:muruj-al-dhahab p.710-711}
+## His description of Ali
+He entered upon Muawiya as an envoy, and Muawiya pressed him to describe Ali. He said that he was far-reaching in his vision and strong in his power, spoke with decisiveness and judged with justice, and that knowledge gushed forth from all sides of him. {cite:muruj-al-dhahab p.710-711}
 
-Ia mengatakan bahwa Ali menghormati umat beragama, menunjukkan belas kasihan kepada orang miskin, merasa terasing dari dunia, dan menemukan ketenangan di malam hari. Kemudian ia menggambarkan buku doanya, air matanya, dan kata-katanya: "Wahai sarjana, tipu orang lain." {cite:muruj-al-dhahab p.710-711}
+He said that Ali honoured the people of religion, showed mercy to the poor, felt estranged from the world and found comfort in the night. He then described his prayer niche, his weeping, and his words: "O world, deceive someone other than me." {cite:muruj-al-dhahab p.710-711}

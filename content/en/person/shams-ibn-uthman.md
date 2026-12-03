@@ -2,10 +2,9 @@
 id: person/shams-ibn-uthman
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/shams-ibn-uthman.md}
+translators: ["Devin (SWE-2 Medium), draft translation"]
 ---
-## Ringkasan
-Shammas ibn Uthman ibn al-Shurayd al-Makhzumi: Sahabat Nabi, salah satu pahlawan, yang menyaksikan Badr dan dibunuh pada hari Uhud tahun 3 H (625 M). {cite:al-aalam v.3 p.175}
+## Overview
+Shamas ibn 'Uthman ibn al-Sharid al-Makhzumi was a Companion and one of the heroes; he was present at Badr and was killed on the day of Uhud in 3 AH (625 CE). {cite:al-aalam v.3 p.175}
 
-Al-Zurayqi menyebutkan bahwa Nabi membandingkannya dengan perisai karena ia tidak akan mengalihkan pandangan ke kanan atau kiri sampai melihat seorang diakon di depannya melindunginya dengan pedangnya. Ketika ia pingsan, perisai menghantamnya dengan perisainya sendiri hingga ia terbunuh. Hassan memberi pujian kepadanya. {cite:al-aalam v.3 p.175}
+Al-Zirikli records that the Prophet likened him to a shield: whenever he glanced right or left he saw Shamas before him warding off blows with his sword, and when he was overwhelmed he shielded him with his own body until he was killed. Hassan composed his elegy. {cite:al-aalam v.3 p.175}

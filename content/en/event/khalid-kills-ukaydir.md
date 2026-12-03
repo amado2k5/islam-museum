@@ -2,16 +2,15 @@
 id: event/khalid-kills-ukaydir
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/khalid-kills-ukaydir.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Al-Baldhouri menceritakan bahwa Al-Aqaidir menahan sedekah dan melanggar perjanjiannya setelah wafatnya Nabi. Ia pergi [[place/dumat-al-jandal|Damat Al-Jandal]] Dan dia ikut campur dalam kebingungan. [[person/abu-bakr|Abu Bakr]] Kirim [[person/khalid-ibn-al-walid|Khalid]] Melawannya; Khalid Qalt [[person/ukaydir-ibn-abd-al-malik|Ogadir]] Dan dia menyerbu Douma. {cite:futuh-buldan-maarif-1407 p.83-84}
+Al-Baladhuri relates that Ukaydir withheld the alms and broke his covenant after the death of the Prophet. He left [[place/dumat-al-jandal|Dumat al-Jandal]] and joined al-Hira. [[person/abu-bakr|Abu Bakr]] sent [[person/khalid-ibn-al-walid|Khalid]] against him; Khalid killed [[person/ukaydir-ibn-abd-al-malik|Ukaydir]] and conquered Dumat. {cite:futuh-buldan-maarif-1407 p.83-84}
 
-## Latar Belakang
-Aqidar membangun sebuah bangunan di Al-Hirah yang disebut Duma, dinamai menurut Dumat Al-Jandal. Saudaranya, Harith ibn Abd al-Malik, memeluk Islam dengan apa yang dimilikinya, dan bangunan itu diserahkan kepadanya. {cite:futuh-buldan-maarif-1407 p.83-84}
+## Background
+Ukaydir had built in al-Hira a building he called Duma, after Dumat al-Jandal. His brother Hurayth ibn Abd al-Malik embraced Islam on what was in his hands, and it was handed to him. {cite:futuh-buldan-maarif-1407 p.83-84}
 
-## Novel Al-Waqidi
-Menurut catatan Al-Wuqaidi, Khalid melewati Dumat al-Jandal dalam perjalanannya dari Irak ke Suriah, menangkapnya, dan menangkap tawanan, termasuk Layla bint al-Jawadi al-Ghassani, yang kemudian dinikahi Abd al-Rahman ibn Abi Bakr. {cite:futuh-buldan-maarif-1407 p.83-84}
+## Al-Waqidi's account
+In al-Waqidi's account, Khalid passed by Dumat al-Jandal on his way from Iraq to Syria, took it and captured captives, among them Layla bint al-Jawdi al-Ghassani, whom Abd al-Rahman ibn Abi Bakr afterwards married. {cite:futuh-buldan-maarif-1407 p.83-84}
 
-Tanggalnya sekitar tahun 12 H, berdasarkan urutan peristiwa dalam narasi.
+The date is about 12 AH, derived from the order of events in the account.

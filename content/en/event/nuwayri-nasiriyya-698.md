@@ -2,11 +2,10 @@
 id: event/nuwayri-nasiriyya-698
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/nuwayri-nasiriyya-698.md}
+translators: ["Devin (SWE-2 Medium), draft translation"]
 ---
-## Ringkasan
-Dalam peristiwa tahun 698/1298, Al-Nuwayri untuk pertama kalinya menyebutkan — setelah kelahirannya tercatat — pendaftarannya di Diwan Al-Hasas di Kairo dan rumahnya di Sekolah Nasiriyah, yang dibuka oleh Raja Al-Adil sebagai buku kecil dan diperoleh oleh Al-Nasir Muhammad ibn Qalawun saat ia kembali berkuasa {cite:encyclopaedia-of-islam-2 vol. 8 p. 157}.
+## Summary
+Under the events of 698/1298 al-Nuwayri mentions for the first time — after recording his birth — his recruitment to the diwan al-khass at Cairo and his residence at the Nasiriyya madrasa, inaugurated by al-Malik al-Adil Kitbugha and acquired by al-Nasir Muhammad ibn Qalawun on his return to power {cite:encyclopaedia-of-islam-2 vol. 8 p. 157}.
 
-## Sekolah dan dana abadinya
-Ia menggambarkan Nasiriyah secara panjang lebar dan mereproduksi teks wakafnya, secara terbuka mengkritik direkturnya, Tushi Shujauddin Anbar Lala, guru Sultan, menuduhnya melakukan penggelapan dan menuntut pengembalian dana yang terutang kepada staf sekolah — sebuah keberanian yang ditunjukkan oleh Ensiklopedia Islam sebagai tanda kepercayaan dirinya {cite:encyclopaedia-of-islam-2 vol. 8 pp. 157-158}.
+## The madrasa and its waqf
+He describes the Nasiriyya at length and reproduces the text of its waqf, openly criticising its administrator, the tawashi Shuja' al-Din 'Anbar al-Lala, the sultan's tutor, accusing him of embezzlement and demanding he return money owed to the madrasa's staff — boldness the Encyclopaedia of Islam notes among the signs of his self-confidence {cite:encyclopaedia-of-islam-2 vol. 8 pp. 157-158}.

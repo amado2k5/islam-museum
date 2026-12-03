@@ -2,14 +2,13 @@
 id: place/ras-al-ayn
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/ras-al-ayn.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Ras Al Ain, Mata Air Mawar, adalah salah satu kota di pulau ini di Sungai Khabur. {cite:futuh-buldan-maarif-1407} Ini adalah bagian dari [[place/jazira|Al Jazeera]]. lihat [[event/conquest-of-ras-al-ayn|Membuka kepala mata]].
+Ras al-Ayn, which is the Spring of the Rose, is one of the cities of al-Jazira on the Khabur. {cite:futuh-buldan-maarif-1407} It is part of [[place/jazira|al-Jazira]]. See [[event/conquest-of-ras-al-ayn|The conquest of Ras al-Ayn]].
 
 ## The conquest
-Kota ini bertahan dari Iyad bin Ghanem. [[person/umayr-ibn-sad|Umair bin Saad]] Mereka mendudukinya dengan paksa setelah pertempuran sengit menggunakan katapel (Aradat). Kemudian perdamaian dibuat dengan rakyatnya dengan syarat tanah itu akan menjadi milik mereka, dengan pajak 'singkat' sebesar empat dinar pada kepala. Wanita dan anak-anak mereka tidak ditangkap, dan dia berteriak kepada mereka: "Tidak ada yang berbahaya, datanglah padaku, datanglah padaku" sebagai jaminan keselamatan. {cite:futuh-buldan-maarif-1407}
+The city held out against Iyad ibn Ghanm. [[person/umayr-ibn-sad|Umayr ibn Sa'd]] conquered it by force after fierce fighting with catapults (aradat). Then he made peace with its people on the terms that the land was theirs, with the poll-tax (jizya) on heads at four dinars. Their women and children were not taken captive, and he called out to them, "No harm, come to me, come to me," as a guarantee of safety. {cite:futuh-buldan-maarif-1407}
 
 ## After the conquest
-Beberapa penduduknya pergi, dan Muslim mulai mengolah tanah mereka serta mengolah tanah melalui pemberian tanah. {cite:futuh-buldan-maarif-1407}
+A number of its people departed, and the Muslims worked their lands and farmed them through land grants. {cite:futuh-buldan-maarif-1407}

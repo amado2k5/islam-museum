@@ -2,18 +2,17 @@
 id: concept/far
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/far.md}
+translators: [ai]
 ---
 
-## Ornamen
-Darahnya memotong kutil, dan kotoran tikus pada tusukan alopecia sangat bermanfaat, terutama jika diolesi madu, terutama saat luka bakar {cite:canon-ibn-sina-print-v1 p.635}
+## Cosmetics
+Its blood cuts warts, and mouse dung on alopecia areata is beneficial, especially smeared with honey and especially burnt {cite:canon-ibn-sina-print-v1 p.635}
 
-## Organ kepala
-Dikatakan bahwa air liur dapat dipanggang dan dikeringkan, lalu diberikan kepada anak untuk dimakan, sehingga air liur tidak keluar dari mulut {cite:canon-ibn-sina-print-v1 p.635}
+## Organs of the head
+It is said that roasted, dried and given to a child to eat, it stops the dribbling of saliva from his mouth {cite:canon-ibn-sina-print-v1 p.635}
 
 ## Excretory organs
-Dikatakan bahwa kotoran tikus yang direndam dengan kemenyan dan madu beralkohol memecah batu, supositoria mereka meringankan usus anak, dan memasak serta duduk di dalamnya bermanfaat bagi mereka yang kesulitan buang air kecil {cite:canon-ibn-sina-print-v1 p.635}
+It is said that mouse dung drunk with frankincense and wine-honey breaks the stone, that its suppository loosens a child's bowels, and that cooked in water and sat in by one with difficulty in urination it benefits {cite:canon-ibn-sina-print-v1 p.635}
 
-## toksin
-Orang-orang sepakat bahwa pembagian dan menempatkannya pada sengatan kalajengking menguntungkan {cite:canon-ibn-sina-print-v1 p.635}
+## Poisons and bites
+People agreed that split open and placed on a scorpion's sting it benefits {cite:canon-ibn-sina-print-v1 p.635}

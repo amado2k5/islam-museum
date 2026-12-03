@@ -1,13 +1,12 @@
 ---
-id: event/ibn-dhi-al-tawq-and-isa-al-yafii-rout-jarrah-and-ibn-kayyala-at-mujayyib-in-294-ah
+id: "event/ibn-dhi-al-tawq-and-isa-al-yafii-rout-jarrah-and-ibn-kayyala-at-mujayyib-in-294-ah"
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/ibn-dhi-al-tawq-and-isa-al-yafii-rout-jarrah-and-ibn-kayyala-at-mujayyib-in-294-ah.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
 ## Overview
-Ibn Dhi al-Tawuq dan Isa al-Yafi pergi ke Maroko dan berkemah di Mujiyib dan Musayb. Jarrah dan Ibn Kayali berbaris melawan mereka bersama pasukan Sana'a dan dikalahkan, membunuh sekitar empat ratus orang dari Sana'a dan lainnya.
+Ibn Dhi al-Tawq and Isa al-Yafi'i go to al-Maghrib and camp at Mujayyib and Musayyib. Jarrah and Ibn Kayyala march out against them with the men of Sanaa and are routed, with about four hundred killed among the men of Sanaa and others.
 
 ## Detail
-Kitab tersebut menyebutkan bahwa Ibn Dhi al-Tawuq dan Isa al-Yafi pindah ke Maroko dan berkemah di Mujib dan Musib. Jarrah dan Ibn Kayali melawan mereka bersama orang-orang Sana'a dan pasukan mereka. Teks menyebutkan mereka bertempur dan kalah, dan sekitar empat ratus orang tewas dari Sana'a dan tempat lain. Pihak yang kalah adalah pihak Jarrah, di mana yang tewas disebut sebagai orang-orang Sana'a dan lainnya.
+The book has Ibn Dhi al-Tawq and Isa al-Yafi'i move to al-Maghrib and camp at Mujayyib and Musayyib. Jarrah and Ibn Kayyala march out against them with the men of Sanaa and their forces. The text says they fought and were routed, and that about four hundred were killed from Sanaa and elsewhere. The routed side is Jarrah's, since the dead are named as men of Sanaa and others.

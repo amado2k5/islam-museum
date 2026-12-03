@@ -2,66 +2,65 @@
 id: person/nazli-fazl
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/nazli-fazl.md}
+translators: []
 ---
-## Ringkasan
-Nazli Zeinab Hanem (1853-1913) adalah seorang putri Mesir dari keluarga Alawi, putri Pangeran Mustafa Fadil Pasha, dan salah satu wanita pertama yang menghidupkan kembali tradisi salon sastra di dunia Arab, setelah mendirikan salon di istananya di Kairo dari tahun 1880-an hingga kematiannya. {cite:wikipedia-nazli-fazl-en} {cite:wikipedia-nazli-fazl-fr}
+## Overview
+Nazli Zainab Hanim (1853–1913) was an Egyptian princess of the Muhammad Ali dynasty and the daughter of Prince Mustafa Fazl Pasha, and one of the first women to revive the tradition of the literary salon in the Arab world, holding hers at her Cairo palace from the 1880s until her death. {cite:wikipedia-nazli-fazl-en} {cite:wikipedia-nazli-fazl-fr}
 
-Salon ini mempertemukan kelompok elit intelektual dan politisi zamannya, baik dari Mesir maupun orang asing. Para pelindungnya termasuk Muhammad Abdu, Saad Zaghloul, Qasim Amin, Lord Cromer, dan Lord Kitchener, dan memiliki dampak terdokumentasi pada perjalanan dua yang paling terkenal: Abdu dan muridnya Qasim Amin. {cite:wikipedia-nazli-fazl-en} {cite:wikipedia-nazli-fazl-ar}
+Her salon gathered the intellectual and political elite of her day, Egyptian and foreign; among its regulars were Muhammad Abduh, Saad Zaghloul and Qasim Amin, and her documented influence touched the course of two of the most famous of them, Abduh and his pupil Qasim Amin. {cite:wikipedia-nazli-fazl-en} {cite:wikipedia-nazli-fazl-ar}
 
-## Kehidupan Awal dan Pendidikan
-Nazli lahir pada tahun 1853 dan merupakan putra sulung Pangeran Mustafa Fadil Pasha, putra Ibrahim Pasha dan kemudian keponakan Khedive Ismail, dari istrinya Dil Azad Hanim dari Anatolia; sumber berbeda mengenai tempat kelahirannya: artikel Prancis dan Wikidata menyebutkan Konstantinopel, sementara artikel Inggris menyatakan dia lahir di Kairo. {cite:wikipedia-nazli-fazl-en} {cite:wikipedia-nazli-fazl-fr} {cite:wikidata-nazli-fazl}
+## Early life and education
+Nazli was born in 1853, the eldest child of Prince Mustafa Fazl Pasha — son of Ibrahim Pasha and brother of the future Khedive Isma'il — by his Anatolian wife Dilazad Hanim; the sources disagree on the place: the French article and Wikidata give Constantinople, while the English article says she was born in Cairo. {cite:wikipedia-nazli-fazl-en} {cite:wikipedia-nazli-fazl-fr} {cite:wikidata-nazli-fazl}
 
-Pada tahun 1866, pada usia tiga belas tahun, ia meninggalkan Mesir menuju Konstantinopel setelah perselisihan antara ayahnya dan saudaranya Khedive Ismail mengenai putra mahkota. Di sana, ia menerima pendidikan yang luas berbeda dari kondisi biasa pada zamannya, menerima tamu asing dan berbicara kepada mereka dalam bahasa mereka. {cite:wikipedia-nazli-fazl-en} {cite:wikipedia-nazli-fazl-fr}
+In 1866, aged thirteen, she left Egypt for Constantinople after her father's falling out with his brother the Khedive over the succession, and there she received an education exceptional for the time, receiving foreign visitors and entertaining them in their own languages. {cite:wikipedia-nazli-fazl-en} {cite:wikipedia-nazli-fazl-fr}
 
-Ia fasih berbahasa Turki, Arab, Prancis, dan Inggris, serta menambahkan bahasa Arab dan Prancis, Italia, serta Jerman ke dalam bahasanya. {cite:wikipedia-nazli-fazl-en} {cite:wikipedia-nazli-fazl-ar} {cite:wikipedia-nazli-fazl-fr}
+She spoke Turkish, Arabic, French and English, and the Arabic and French articles add Italian and German to her languages. {cite:wikipedia-nazli-fazl-en} {cite:wikipedia-nazli-fazl-ar} {cite:wikipedia-nazli-fazl-fr}
 
-## Pernikahan pertamanya dan kehidupan yang penuh kelincahan
-Pada Oktober 1872, ia menikah dengan Khalil Sharif Pasha, kerabat ayahnya dan duta besar Ottoman, lalu pindah bersamanya ke Kairo pada tahun 1875. Ketika ia menjadi duta besar di Sublime Porte di Prancis, ia menemaninya dalam perjalanan ke beberapa ibu kota Eropa, memanfaatkan pengalaman diplomatik ayahnya dalam latar belakang politik dan sosialnya. {cite:wikipedia-nazli-fazl-en}
+## First marriage and the travelling years
+In October 1872 she married Khalil Sherif Pasha, one of her father's cousins and an Ottoman ambassador, and moved with him to Cairo in 1875; when he became the Porte's ambassador to France she shared his postings across several European capitals, and her political and social formation benefited from his diplomatic experience. {cite:wikipedia-nazli-fazl-en}
 
-Pernikahan itu tidak bahagia, dan satu-satunya putri mereka, Haya Hanem, meninggal saat masih bayi. Ketika Khalil meninggal pada tahun 1879, Nazli kembali ke Kairo dan menetap di sebuah istana dekat istana kerajaan Abdeen, yang dikenal sebagai 'Villa Henry,' bersama putrinya dari pernikahan pertamanya, Layla. {cite:wikipedia-nazli-fazl-en} {cite:wikipedia-nazli-fazl-fr}
+It was not a happy marriage, and their one daughter, Hayya Hanim, died in infancy; on Khalil's death in 1879 Nazli returned to Cairo and settled in a palace near the royal Abdeen Palace, named "Villa Henry", with her stepdaughter Leila, the child of her husband's first marriage. {cite:wikipedia-nazli-fazl-en} {cite:wikipedia-nazli-fazl-fr}
 
-Sepanjang masa jandanya sejak 1879, ia menolak beberapa lamaran pernikahan—termasuk satu dari seorang pendeta dan satu dari seorang pangeran—lebih memilih kebebasan menjadi janda daripada pembatasan pernikahan, seperti yang diceritakan dalam artikel Inggris. {cite:wikipedia-nazli-fazl-en}
+Throughout her widowhood from 1879 she refused several marriage proposals — one from a government minister, another from a prince — preferring, in the English article's account, the liberty of widowhood to the constraints of marriage. {cite:wikipedia-nazli-fazl-en}
 
-## Salon Kebudayaan di Kairo
-Pada awal 1880-an, sang putri mendirikan salon budaya pertama yang dijalankan oleh seorang wanita di Mesir, di 'Villa Henry' yang terletak di belakang Istana Abdeen. Nama istana ini diambil dari Sir Henry Layard, arkeolog dan duta besar Inggris yang ditemuinya di Istanbul. {cite:wikipedia-nazli-fazl-ar}
+## The Cairo salon
+In the early 1880s she founded the first cultural salon run by a woman in Egypt, at the Villa Henry behind Abdeen Palace — a palace named, the Arabic article says, for Sir Henry Layard, the archaeologist and British ambassador whom she had met in Istanbul. {cite:wikipedia-nazli-fazl-ar}
 
-Dengan demikian, ia termasuk yang pertama menghidupkan kembali tradisi salon sastra di dunia Arab modern, bergaul di salonnya dengan pria tanpa hijab, bertentangan dengan kebiasaan segregasi gender yang ketat pada masanya. Para patronnya membahas isu politik dan sosial, termasuk 'isu perempuan.' {cite:wikipedia-nazli-fazl-en} {cite:wikipedia-nazli-fazl-fr}
+She was thereby among the first to revive the literary salon in the modern Arab world, receiving male guests unveiled, against the strict gender conventions of the time, while the company debated political and social questions including "the woman question". {cite:wikipedia-nazli-fazl-en} {cite:wikipedia-nazli-fazl-fr}
 
-Di antara pengunjung rutin salon tersebut adalah Mohamed Abdu, Saad Zaghloul, Qasim Amin, dan Abdul Rahman Al-Kawakibi. Di antara orang asing itu, Lord Cromer, penguasa de facto Mesir, dan Lord Kitchener; kemudian, Huda Shaarawi bergabung dengan lingkarannya. {cite:wikipedia-nazli-fazl-en} {cite:wikipedia-nazli-fazl-ar}
+The salon's regulars included Muhammad Abduh, Saad Zaghloul, Qasim Amin and Abd al-Rahman al-Kawakibi, and among foreigners Lord Cromer, the effective ruler of Egypt, and Lord Kitchener; Huda Sha'arawi belonged to its circle in a later period. {cite:wikipedia-nazli-fazl-en} {cite:wikipedia-nazli-fazl-ar}
 
-Atas desakan Shobi, Lord Cromer membujuknya untuk mengatur kembalinya Muhammad Abdu dari pengasingan pada tahun 1888, dan ia sendiri meminta Khedive Tawfiq untuk mengampuni dia, menurut artikel berbahasa Arab tersebut. {cite:wikipedia-nazli-fazl-en} {cite:wikipedia-nazli-fazl-ar}
+It was at her insistence that Lord Cromer coordinated Abduh's return from exile in 1888 — the Arabic article adds that she herself asked Khedive Tawfiq for his pardon. {cite:wikipedia-nazli-fazl-en} {cite:wikipedia-nazli-fazl-ar}
 
-Abdo memperkenalkannya kepada murid-muridnya Saad Zaghloul dan Qasim Amin: Zaghloul menunjuk pengacaranya, mendorongnya untuk belajar bahasa Prancis, dan melamarnya menikahi Safiya Hanem, putri Perdana Menteri Mustafa Fahmi Pasha. Fotonya masih tergantung di kamar tidur Abdo di House of the Nation hingga hari ini, menurut artikel berbahasa Arab tersebut. {cite:wikipedia-nazli-fazl-en} {cite:wikipedia-nazli-fazl-ar}
+Abduh presented two of his pupils to her, and her mark on both was deep: she took Saad Zaghloul as her legal adviser, encouraged him to learn French, and proposed his marriage to Safiya, daughter of the prime minister Mustafa Fahmi Pasha — and her portrait still hangs in his bedroom at the House of the Nation museum, the Arabic article says. {cite:wikipedia-nazli-fazl-en} {cite:wikipedia-nazli-fazl-ar}
 
-Adapun Qasim Amin, pengaruhnya menjadi titik balik intelektual: pada tahun 1894, ia menerbitkan buku Prancisnya 'The Egyptians' sebagai tanggapan kepada Duke of Darcourt, membela hijab dan larangan bercampur. Sang putri—hampir satu-satunya wanita Mesir yang duduk bersama pria di salonnya—mengira ia merujuk padanya, menjadi marah, dan meminta maaf kepadanya di salon melalui mediasi Abdo dan Zaghloul. Kemudian ia membalikkan sikapnya dan menulis 'The Liberation of Women,' yang dicetak atas biaya dan di bawah patronasenya. {cite:wikipedia-nazli-fazl-ar}
+Her effect on Qasim Amin was a turning of his thought: in 1894 he had published his French book "Les Égyptiens", a reply to the Duc d'Harcourt defending the veil and the separation of the sexes; Nazli — then almost the only Egyptian woman who received men in a salon — took the book to be aimed at her and was furious, and after Abduh and Zaghloul brought him to apologise at her salon he reversed his position and wrote "Tahrir al-Mar'a" (The Liberation of Women), printed at her expense and under her patronage. {cite:wikipedia-nazli-fazl-ar}
 
-## Tunisia dan Pernikahan Kedua
-Nazli mulai melakukan perjalanan ke Tunisia pada tahun 1896 untuk mengunjungi saudara perempuannya, Putri Ruqayya, istri pemimpin Tunisia Tahir Ben Ayad, dan melanjutkan perjalanan pada awal 1899; Otoritas Prancis percaya perjalanannya adalah kedok untuk pekerjaan Sultan Abdul Hamid II, sehingga polisi Prancis mengawasi pergerakannya dengan ketat. {cite:wikipedia-nazli-fazl-en} {cite:wikipedia-nazli-fazl-ar}
+## Tunis and the second marriage
+Nazli first travelled to Tunis in 1896 to visit her sister Princess Ruqayya, wife of the Tunisian notable Tahir ibn Ayyad, and again at the beginning of 1899; the French authorities suspected her journeys were a cover for work on behalf of Sultan Abdul Hamid II, and the French police followed her movements minutely. {cite:wikipedia-nazli-fazl-en} {cite:wikipedia-nazli-fazl-ar}
 
-Di Tunisia, ia bergaul dengan para reformis Tunisia dan berpartisipasi dalam kegiatan mereka. Ia diangkat sebagai presiden kehormatan Asosiasi Kebudayaan Khaldounia, kemudian menjabat sebagai presiden kehormatan Asosiasi Olahraga Muslim di Tunisia dari tahun 1906 hingga 1913, menurut artikel Prancis tersebut. {cite:wikipedia-nazli-fazl-ar} {cite:wikipedia-nazli-fazl-fr}
+In Tunis she mixed with Tunisian reformers and joined their activities, was made honorary president of the Khalduniyya cultural association, and, the French article adds, held the honorary presidency of the Muslim Sports Society of Tunisia from 1906 to 1913. {cite:wikipedia-nazli-fazl-ar} {cite:wikipedia-nazli-fazl-fr}
 
-Pada perjalanan keduanya, ia bertemu dengan Khalil Bouhajeb muda, putra hakim dan reformis Salem Bouhajeb, yang kemudian menjadi Perdana Menteri Tunisia, yang usianya dua puluh tahun lebih muda darinya. Ia menikahinya — artikel Inggris menandai pernikahan pada 22 April 1900, dan mendaftarkannya di konsulat Prancis di Kairo, sementara artikel Prancis menyebutkan tahun 1898 — dan menetap bersamanya di Tunisia dengan izin dari otoritas Prancis. {cite:wikipedia-nazli-fazl-en} {cite:wikipedia-nazli-fazl-fr}
+On her second Tunisian voyage she met the young civil servant Khelil Bouhageb, son of the judge and reformer Salem Bouhageb and a future prime minister of Tunisia, twenty years her junior, and decided to marry him: the English article dates the marriage 22 April 1900, registered at the French consulate in Cairo, while the French article gives 1898; with French permission the couple settled in Tunis. {cite:wikipedia-nazli-fazl-en} {cite:wikipedia-nazli-fazl-fr}
 
-Ia menetap di La Marsa, 'Villa Ramses,' sebuah pusat budaya yang mengumpulkan elit Tunisia dan pusat hubungan antara Tunisia dan Kairo: di sanalah Mohamed Abdo bertemu dengan elit Tunisia, dan melalui mereka, tokoh-tokoh Mesir terkemuka terhubung dengan Gerakan Pemuda Tunisia. {cite:wikipedia-nazli-fazl-en}
+She made her house at La Marsa, the Villa Ramses, a cultural centre for the Tunisian intelligentsia and the pivot of relations between Tunis and Cairo: there Muhammad Abduh met the Tunisian elite, and through her, leading Egyptians made contact with the Young Tunisians. {cite:wikipedia-nazli-fazl-en}
 
-## Posisi dan Kritik
-Bagian ini menyajikan posisi rekan-rekannya sebagaimana diceritakan oleh sumber dan bukan penilaian museum.
+## Perspectives and criticism
+This section sets out the positions of her contemporaries as the sources report them; it is not a verdict by the museum.
 
-Para pendukungnya melihat salon tersebut sebagai mercusuar kebangkitan dan pencerahan yang menyampaikan semangat zaman kepada para pelopornya. Artikel Arab tersebut mengaitkan pengaruhnya terhadap perkembangan intelektual Abdu, Zaghloul, dan Qasim Amin dalam pengaruh budaya mereka. {cite:wikipedia-nazli-fazl-ar}
+Her admirers saw the salon as a beacon of the Nahda and of enlightenment whose spirit passed to its guests; the Arabic article credits her with an influence on the intellectual development of Abduh, Zaghloul and Qasim Amin, men themselves of great cultural weight. {cite:wikipedia-nazli-fazl-ar}
 
-Di sisi lain, beberapa rekan sezamannya menuduhnya memanfaatkan salonnya untuk menyebarkan seruan Westernisasi dan pembusukan wanita, dan Mohamed Farid menggambarkannya dalam memoarnya sebagai pendukung Inggris, yang bertentangan dengan kecurigaan otoritas Prancis tentang motif di balik perjalanannya ke Tunisia. {cite:wikipedia-nazli-fazl-ar} {cite:wikipedia-nazli-fazl-en}
+Against her, some contemporaries accused the famous salon of spreading calls to westernisation and the loosening of women's constraints, and Muhammad Farid's memoirs describe her as a supporter of the English — a charge that sits alongside the French authorities' suspicions about her Tunisian journeys. {cite:wikipedia-nazli-fazl-ar} {cite:wikipedia-nazli-fazl-en}
 
-Di antara kenangan kenalannya yang disebutkan dalam artikel bahasa Inggris adalah bahwa dia cerdas dan suka foto, sampanye, rokok, dan pianola. {cite:wikipedia-nazli-fazl-en}
+From the memoirs of her acquaintances, the English article reports that she had a quick wit and loved photographs, champagne, cigarettes and her pianola. {cite:wikipedia-nazli-fazl-en}
 
-## Kematiannya
-Pada 13 Oktober 1913, ia jatuh saat berjalan, dan konsekuensi dari jatuhnya sangat fatal: setelah dipindahkan ke Kairo, ia meninggal pada 28 Desember 1913 — artikel Prancis menyebutkan ia meninggal karena serangan jantung pada 12 Desember, sementara artikel Arab mencatat kematiannya pada 28 Januari 1914 — dan ia dimakamkan di Makam Al-Fadil dekat Masjid Imam Al-Shafi'i di Kairo. {cite:wikipedia-nazli-fazl-en} {cite:wikipedia-nazli-fazl-fr} {cite:wikipedia-nazli-fazl-ar} {cite:wikidata-nazli-fazl}
+## Death and honours
+On 13 October 1913 she fell while walking, and the consequences were fatal: after being transported to Cairo she died there on 28 December 1913 — the French article gives cardiac arrest and the date 12 December, and the Arabic article dates her death 28 January 1914 — and she was buried in the Fazil Mausoleum by the Imam al-Shafi'i mosque in Cairo. {cite:wikipedia-nazli-fazl-en} {cite:wikipedia-nazli-fazl-fr} {cite:wikipedia-nazli-fazl-ar} {cite:wikidata-nazli-fazl}
 
-Ia telah menerima Order of Mercy, First Class, dari Sultan Abdulhamid II, dan menjabat sebagai presiden kehormatan East-West Women's Alliance, serta anggota kehormatan New England Conservatory of Music, menurut artikel berbahasa Inggris tersebut. {cite:wikipedia-nazli-fazl-ar} {cite:wikipedia-nazli-fazl-en}
+She had received the Order of Compassion (Shafqat), first class, from Sultan Abdul Hamid II, and was honorary president of the Alliance of Eastern and Western Women and an honorary member of the New England Conservatory of Music, according to the English article. {cite:wikipedia-nazli-fazl-ar} {cite:wikipedia-nazli-fazl-en}
 
-Karakternya dalam drama Mesir diperankan oleh aktris-aktris dalam serial "Qasim Amin" (2002), "Imam Muhammad Abduh" (2005), dan "Saraya Abdeen" (2014), menurut artikel Arab. {cite:wikipedia-nazli-fazl-ar}
+Egyptian television has portrayed her in the series "Qasim Amin" (2002), "Imam Muhammad Abduh" (2005) and "Saraya Abdeen" (2014), according to the Arabic article. {cite:wikipedia-nazli-fazl-ar}
 
-## Referensi
-- Artikel Wikipedia bahasa Inggris tentang Nazli Fadel (ulasan 1380998170); artikel Wikipedia Arab "Nazli Fadel" (ulasan 74032311); artikel Wikipedia Prancis (ulasan 238028955); elemen Wikidata Q7244764.
-- Kontroversi yang tercatat: Tempat lahir (Konstantinopel dalam artikel Prancis dan Wikidata, Kairo dalam artikel Inggris); tanggal kematian (28 Desember 1913 dalam artikel Inggris dan Wikidata, 12 Desember 1913 dalam bahasa Prancis, 28 Januari 1914 dalam bahasa Arab); tahun pernikahan keduanya (1898 dalam bahasa Prancis, 22 April 1900 dalam bahasa Inggris).
+## References
+- English Wikipedia article on Nazli Fazil (revision 1380998170); Arabic Wikipedia article «نازلي فاضل» (revision 74032311); French Wikipedia article "Nazli Fazıl" (revision 238028955); Wikidata item Q7244764.
+- Recorded conflicts: birthplace (Constantinople in the French article and Wikidata; Cairo in the English article); date of death (28 December 1913 in the English article and Wikidata; 12 December 1913 in the French; 28 January 1914 in the Arabic); year of her second marriage (1898 in the French article; 22 April 1900 in the English).

@@ -2,14 +2,13 @@
 id: concept/canon-signs-of-excess-of-black-bile
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/canon-signs-of-excess-of-black-bile.md}
+translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
 ---
-## Ringkasan
-Ibn Sina menunjukkan tanda-tanda dominan warna kekuningan-hitam, darah, pikiran, mulut, perut, nafsu makan, urin, struktur, dan penyakit yang menyertainya {cite:canon-ibn-sina-print-v1 p.165}.
+## Summary
+Ibn Sina gives the signs of a dominant black bile in colour, blood, thought, the mouth of the stomach, appetite, urine, build and accompanying ailments {cite:canon-ibn-sina-print-v1 p.165}.
 
-## Tag
-Warna kering dan pucat, darah hitam tebal, depresi dan kecemasan meningkat, maag di mulut, nafsu makan palsu, urin merah gelap atau padat, tubuh gelap dan berbulu (kuning hitam jarang muncul pada tubuh putih berambut tipis), vitiligo hitam berulang, tukak lambung parah, dan penyakit limpa {cite:canon-ibn-sina-print-v1 p.165}.
+## The signs
+Dry and dull colour, black and thick blood, more brooding and worry, a burning at the mouth of the stomach, false appetite, dark black or thick red urine, a dark and hairy body (black bile seldom arises in white, thinly haired bodies), frequent black vitiligo, bad ulcers and ailments of the spleen {cite:canon-ibn-sina-print-v1 p.165}.
 
-## Indikator dan Mimpi
-Usia, temperamen, kebiasaan, negara, perdagangan, musim, dan urutan awal juga bernilai, begitu juga mimpi buruk tentang kegelapan, lubang, hal-hal gelap, dan ketakutan {cite:canon-ibn-sina-print-v1 p.165}.
+## Indications and dreams
+Age, temperament, habit, country, trade, season and earlier regimen count too, and frightening dreams of darkness, pits, black things and fears {cite:canon-ibn-sina-print-v1 p.165}.

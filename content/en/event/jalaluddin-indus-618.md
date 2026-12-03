@@ -2,14 +2,13 @@
 id: event/jalaluddin-indus-618
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/jalaluddin-indus-618.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Ibn al-Imad menceritakan urusan Jalaluddin dengan bangsa Tatar pada tahun 618 H, termasuk pertemuannya dengan Genghis Khan di Sungai Indus di Shawwal. {cite:shadharat-dhahab p.79}
+Ibn al-Imad relates the affairs of Jalal al-Din with the Tatars in 618 AH, among them his meeting with Chinggis Khan at the Indus in Shawwal. {cite:shadharat-dhahab p.79}
 
-## Pertempuran
-Jalal al-Din mengumpulkan pasukannya dan bertemu Tuli Khan, putra Genghis Khan; Tuli Khan mengalahkan Tuli Khan dan menangkap sekelompok Tatar. Genghis Khan kemudian mengumpulkan pasukannya dan berbaris menuju Sungai Indus, di mana Jalal al-Din menemuinya di Shawwal dan juga mengalahkan pasukannya. {cite:shadharat-dhahab p.79}
+## The battles
+Jalal al-Din gathered his armies and met Tuli Khan, son of Chinggis Khan; Tuli Khan was defeated and a group of Tatars was taken captive. Chinggis Khan then gathered his army and marched toward the Indus, and Jalal al-Din met him in Shawwal, and his army was also defeated. {cite:shadharat-dhahab p.79}
 
-## penyergapan
-Ibn al-Imad mengatakan bahwa penyergapan sepuluh ribu orang menyatukan kembali umat Muslim, menghancurkan sayap kanan, dan menangkap Ibn al-Sultan. Rezimnya runtuh dan mundur ke tepi Sungai Indus. {cite:shadharat-dhahab p.79}
+## The ambush
+Ibn al-Imad says that an ambush of ten thousand came out against the Muslims, crushed the right wing and captured the sultan's son. His order fell apart and he retreated to the edge of the Indus. {cite:shadharat-dhahab p.79}

@@ -2,11 +2,10 @@
 id: place/al-najraniyya
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/al-najraniyya.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Al-Najraniya: Sebuah desa yang terletak di wilayah ini [[place/kufa|Kufa]]. Orang Kristen Najran dan pengikut Yahudi mereka menetap di sana ketika Umar ibn al-Khattab mengusir mereka dari Yaman selama masa kekhalifahannya, dan kota itu dinamai menurut mereka. {cite:futuh-buldan-maarif-1407 p.89-90}
+al-Najraniyya: a village in the district of [[place/kufa|Kufa]]. The Christians of Najran and those who followed them from its Jews settled in it when Umar ibn al-Khattab expelled them from Yemen in his caliphate, and it was named after them. {cite:futuh-buldan-maarif-1407 p.89-90}
 
-## Mengumpulkan pakaian
-Sayyid al-Najraniya biasa mengirim utusannya kepada mereka yang tercerai-berai di Levant dan daerah sekitarnya. Mereka mengumpulkan uang yang dibagikannya untuk menyediakan pakaian yang dikenakan kepada mereka. Mereka mengeluh tentang penyebaran mereka, kematian mereka yang meninggal, dan pertobatan mereka yang memeluk agama hingga Umar ibn Abd al-Aziz menemukan mereka hanya sepersepuluh dari jumlah aslinya. {cite:futuh-buldan-maarif-1407 p.89-90}
+## Collecting the garments
+The lord of al-Najraniyya used to send his envoys to those of them who had scattered in al-Sham and the surrounding districts. They collected money from them, which he divided among them to provide the garments imposed on them. They complained of their dispersal, the deaths of those who died, and the conversions of those who converted, until Umar ibn Abd al-Aziz found them at a tenth of their original number. {cite:futuh-buldan-maarif-1407 p.89-90}

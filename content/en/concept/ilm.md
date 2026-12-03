@@ -2,85 +2,81 @@
 id: concept/ilm
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/ilm.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Mencari ilmu dalam hadits Abu Huraira, yang merupakan hadis ketiga puluh enam dari empat puluh hadis tersebut, adalah salah satu jalan terbesar menuju Surga: "Siapa pun yang mengikuti jalan mencari ilmu, Allah akan memudahkan jalan menuju Surga." {cite:ibn-rajab-jami-ulum-hikam p.731}
+## Overview
+The pursuit of knowledge, in the hadith of Abu Hurayra, the thirty-sixth of the Forty, is among the greatest paths that lead to Paradise: "Whoever takes a path seeking knowledge in it, God makes easy for him a path to Paradise." {cite:ibn-rajab-jami-ulum-hikam p.731}
 
-## Pertemuan Peringatan
-Hadis disertai dengan pertemuan peringatan di rumah-rumah Allah, di mana Kitab dibacakan dan direnungkan. Ketenangan turun ke atas umatnya, rahmat menyelimuti mereka, malaikat mengelilingi mereka, dan Allah mengenang mereka di antara mereka yang bersama-Nya. {cite:ibn-rajab-jami-ulum-hikam p.731}
+## Gatherings of remembrance
+The hadith links the pursuit of knowledge with gatherings of remembrance in the houses of God, where the Book is recited and studied. Tranquillity descends upon those who attend, mercy covers them, the angels surround them, and God mentions them among those with Him. {cite:ibn-rajab-jami-ulum-hikam p.731}
 
-## Penutup pembicaraan
-Hadits menyimpulkan bahwa perbuatan adalah apa yang diselamatkan, bukan garis keturunan: "Dan siapa pun yang memperlambat perbuatannya, garis keturunannya tidak akan bergerak cepat melalui dirinya." {cite:ibn-rajab-jami-ulum-hikam p.731}
+## The end of the hadith
+The hadith ends by saying that it is deeds that save, not lineage: "Whoever is held back by his deeds, his lineage will not hasten him." {cite:ibn-rajab-jami-ulum-hikam p.731}
 
-## Dari lingkaran Sheikh: Kebahagiaan dalam Pengetahuan yang Bermanfaat
-Sheikh berkata bahwa kebahagiaan bukan terletak pada mengumpulkan kekayaan, melainkan pada memberikan pengetahuan kepada hamba yang menguntungkannya {cite:assabile-omar-abdelkafy aadau-al-islam/ep04 00:30:30}.
-Sheikh merekomendasikan untuk menghormati dan menghormati para cendekiawan, serta menyebutkan bahwa siapa pun yang merendahkan diri di hadapan Tuhan akan diangkat {cite:assabile-omar-abdelkafy aadau-al-islam/ep04 00:32:00}.
+## From the lectures: happiness in beneficial knowledge
+The speaker says that happiness is not in gathering wealth, but in God giving a person knowledge from which he benefits {cite:assabile-omar-abdelkafy aadau-al-islam/ep04 00:30:30}.
+He urges respect for people of knowledge and says that whoever humbles himself before God is raised by Him {cite:assabile-omar-abdelkafy aadau-al-islam/ep04 00:32:00}.
 
-## Pengetahuan dalam Pelajaran Sheikh Omar Abdul Kafi (Episode Pertama, Kedua, Ketiga, dan Kesembilan)
-Sheikh menyebutkan bahwa pencari pengetahuan menghadapi tiga rintangan: yang pertama adalah berbohong; yang kedua adalah iri hati yang menutup jurang antara manusia dan pengetahuan; dan yang ketiga adalah dunia meluap di hati (pendapatnya). {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep01 00:01:00} {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep01 00:04:00} {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep01 00:04:30}
-Sheikh mengatakan bahwa hati membutuhkan pelajaran pengetahuan setiap tiga hari, dan jika hati meninggalkan pelajaran itu, anggota tubuhnya melanggar dan dunia menyerangnya (needs_source). {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep01 00:25:30} Disebutkan bahwa pengumpulan ilmu adalah baik, dan ketaatan di dalamnya dapat membawa kesentuhan Allah, sehingga orang beriman tidak meremehkan apa pun darinya (pendapatnya). {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 00:03:00} {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 00:03:30}
-Dia mengatakan bahwa siapa pun yang terlalu banyak bicara tentang hal yang tidak dia ketahui, tidak tahu (pendapatnya). {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep03 00:25:30} Dia mengatakan bahwa orang yang duduk dalam lingkaran pengetahuan lebih baik daripada malaikat karena dia berjuang dengan dirinya sendiri (pendapatnya). {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep09 00:42:00}
+## Knowledge in Sheikh Omar Abdelkafy's lessons (episodes 1, 2, 3 and 9)
+The Sheikh says the seeker of knowledge meets three obstacles: first lying, second envy, which closes the way between people and knowledge, and third the world filling the heart (his view). {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep01 00:01:00} {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep01 00:04:00} {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep01 00:04:30}
+He says the heart needs a lesson of knowledge every three days, and that when the heart abandons the lesson the limbs disobey and the world overruns it (needs_source). {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep01 00:25:30} He holds that gatherings of knowledge are good, and that obedience in them may bring God's pleasure, so a believer should not despise any of it (his view). {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 00:03:00} {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 00:03:30}
+He says whoever talks much about what he does not know is not learned (his view). {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep03 00:25:30} He says the one who sits in a circle of knowledge is better than the angels, because he struggles against himself (his view). {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep09 00:42:00}
 
-## Dari pelajaran Sheikh Omar Abdul Kafi: Tafsir Al-Qur'an (Episode 3)
+## From Sheikh Omar Abdelkafy's Tafsir lectures (episode 3)
 
-Sheikh mengkritik penyelidikan ilmu yang tidak berguna, dan digambarkan dengan mencari nama serigala yang tidak memakan putra Yakub, dan melihatnya sebagai topik yang tidak berguna {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep03 00:26:00}.
+The Sheikh criticises delving into knowledge that brings no benefit, and gives as an example the search for the name of the wolf that did not eat Yaqub's son, which he sees as entering a subject with nothing to gain from it {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep03 00:26:00}.
 
-## Dari pelajaran Sheikh Omar Abdul Kafi: Penafsiran Al-Qur'an (Episode 7)
+## From Sheikh Omar Abdelkafy's Tafsir lectures (episode 7)
 
-Sheikh mengatakan bahwa seseorang dalam pengumpulan pengetahuan itu seperti ikan di air; hidupnya dijamin selama ia berada di lingkungan alaminya, dan jika ia jauh darinya, kehancuran sudah dekat. {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep07 00:43:30}. Dan dia bertanya-tanya bagaimana hati dipupuk dalam pertemuan seperti itu {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep07 00:43:30}.
+The Sheikh says that a person in a circle of knowledge is like a fish in water: his life is secure while he is in his natural setting, and if he is far from it destruction is nearer {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep07 00:43:30}. He asks how the heart is nourished in such gatherings {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep07 00:43:30}.
 
-Ia menunjukkan bahwa pelayan yang benar tidak pernah menderita karena teman-teman mereka (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep07 00:46:30}. Ia percaya bahwa seorang Muslim yang duduk dalam pengumpulan ilmu pengetahuan akan melampaui para malaikat, karena makanan para malaikat adalah pemuliaan, pujian, dan penyucian yang tidak pernah mereka tinggalkan {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep07 00:46:30}.
+He refers to the saying that the companion of such righteous sitters never comes to grief (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep07 00:46:30}. He holds that the Muslim who sits in a circle of knowledge ranks above the angels, since the angels' nourishment is glorification, declaring God's oneness and sanctification, which they never tire of {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep07 00:46:30}.
 
-Ia mengatakan bahwa orang beriman menyerupai malaikat dalam doa, menghubungkan sayap dengan sayap dua, tiga, dan seperempat serta jumlah rak'ah dalam lima doa (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep07 00:47:00}. Ia percaya bahwa di luar doa, ia melampaui malaikat dengan duduk dan mendengarkan kebaikan, dan rahmat telah turun {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep07 00:47:00}.
+He says the believer resembles the angels in prayer, and links the angels' wings, in twos, threes and fours, with the rak'as of the five prayers (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep07 00:47:00}. He holds that outside prayer he surpasses the angels by sitting and listening to what is good while mercies descend {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep07 00:47:00}.
 
-## Dari pelajaran Sheikh Omar Abdul Kafi: Penjelasan Kitab Manfaat (Episode 5)
-Sheikh menyebutkan sepuluh hal yang hilang yang tidak dimanfaatkan oleh pemiliknya, yang pertama adalah pengetahuan yang tidak dipraktikkan ⁦(needs_source: النص لا يسمّي صاحب هذا التعداد بوضوح)⁩, dan disebutkan bahwa yang kedua adalah tindakan tanpa ketulusan atau tiruan {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep05 00:19:30} {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep05 00:35:30}.
-Sheikh mengatakan bahwa pengetahuan bukan berasal dari narasi yang melimpah, melainkan pengetahuan adalah ketakutan (pendapatnya) {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep05 00:20:00}.
-Sheikh menjelaskan sebuah pepatah yang penulisnya tidak disebutkan namanya dalam bagian ini (needs_source), yang berarti bahwa orang-orang yang berpengetahuan dan bijaksana adalah mereka yang hatinya dihidupkan kembali dengan membunuh hasrat, dan bahwa siapa pun yang membunuh hatinya dan menghidupkan kembali hasrat, pengetahuan, dan kebijaksanaan itu terbuka di lidahnya {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep05 00:15:00}.
-Sheikh memberikan contoh seorang pria yang menghafal Al-Qur'an dan empat puluh ribu hadits, namun tidak menerapkan apa yang ia ketahui (contoh dari Sheikh, pendapatnya). {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep05 00:23:00}.
+## From Sheikh Omar Abdelkafy's Sharh Ketab al-Fawaed lectures (episode 5)
+The Sheikh lists ten things that are lost and benefit no one; the first is knowledge that is not acted upon (needs_source: the transcript does not clearly name who made the list), and he names the second as work without sincerity or following the example {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep05 00:19:30} {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep05 00:35:30}.
+The Sheikh says that knowledge lies not in much narration but in fear of God (his view) {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep05 00:20:00}.
+He explains a saying whose author is not named in this passage (needs_source): the people of knowledge and wisdom are those whose hearts are revived by killing desire, while whoever kills his heart and revives desire holds wisdom only as a borrowed thing on his tongue {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep05 00:15:00}.
+He gives the example of a man who has memorised the Qur'an and forty thousand sayings but does not apply what he knows (the Sheikh's example, his view) {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep05 00:23:00}.
 
-## Pure Spring: Permintaan dan Kesabaran
-Sheikh menyebutkan bahwa ahli kimia Jabir ibn Hayyan, setiap kali sesuatu menjadi sulit baginya, akan menggunakan doa malam, dan ia mengatakan bahwa kesulitan belajar berasal dari dosa, bukan dari kurikulum ⁦(needs_source: حكاية جابر بن حيان)⁩. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:19:00}
+## Al Naba Al Safi: seeking knowledge and perseverance
+He says that the chemist Jabir ibn Hayyan turned to night prayer when he was stuck on a problem, and that difficulty in study comes from sins rather than from the curriculum (needs_source: the story of Jabir ibn Hayyan). {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:19:00}
 
-Sheikh menceritakan bahwa Imam Al-Shafi'i menghafalnya setelah melihat seorang wanita, kemudian mengambilnya melalui pertobatan, dan ia biasa menutupi halaman kiri untuk menghafal, dan Sheikh menerapkan hal ini kepada para pelajar ilmu pengetahuan ⁦(needs_source: حكاية الشافعي)⁩. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:19:30}
+He tells how al-Shafi'i lost his memorisation after glancing at a woman and regained it after repentance; he says al-Shafi'i covered the left page in order to memorise, and he applies the method to students (needs_source: the story of al-Shafi'i). {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:19:30}
 
-Sheikh membandingkan seorang siswa yang berhasil dengan sabar dalam kurikulum dengan siswa yang gagal karena ketajamannya dalam kurikulum, dengan mengatakan bahwa kesabaran itu diperlukan dalam belajar sama seperti dalam pernikahan. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep02 00:10:00}
+He contrasts a student who succeeds through patience with the curriculum with a student who fails through impatience with it, and says that patience is needed in study as much as in marriage. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep02 00:10:00}
 
-Sheikh Imam Al-Shafi'i menggambarkan beliau sebagai seorang ulama yang memenuhi bumi dengan ilmu, sebagai pendiri prinsip-prinsip firisprudensi, dan sebagai salah satu dari Quraisy. ⁦(needs_source: أوصاف الشافعي)⁩. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep18 00:02:30}
+He describes Imam al-Shafi'i as one who filled the earth with knowledge, as the founder of the principles of jurisprudence, and as being of the Quraysh (needs_source: the descriptions of al-Shafi'i). {cite:assabile-omar-abdelkafy al-naba-al-safi/ep18 00:02:30}
 
-Sheikh mengatakan bahwa seorang Muslim harus mempelajari aturan hukum, yang merupakan hal minimum yang harus diketahui oleh seorang umat, dan bahwa zakat dibayarkan secara terbuka, sementara amal sukarela dapat diberikan secara rahasia. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep18 00:20:00}
+He says that one must learn the rules of jurisprudence, which are the minimum a believer must know; zakat should be given openly, while voluntary charity may be private. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep18 00:20:00}
 
-## Ilmu Pengetahuan dan Sarjana dalam Pelajaran
-Ia mengutip hadits dalam menyampaikan pidato seperti yang ia dengar, dan mengatakan bahwa pembawa ilmu mungkin tidak memahami apa yang dibawanya. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep05 00:08:30}
+## Knowledge and scholars in the lessons
+He cites a hadith on passing on sayings as they were heard, and says a bearer of knowledge may not understand what he carries. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep05 00:08:30}
 
-Diceritakan bahwa Umar ibn al-Khattab mengarahkan seorang pemohon tentang warisan kepada Mu'adh ibn Jabal, pertanyaan tentang pembacaan kepada Ubayy ibn Ka'b, dan lainnya kepada Ibn Mas'ud dan Ali, dengan mengatakan bahwa ia hanyalah seorang distributor. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep21 00:23:30}
+He recounts that Umar ibn al-Khattab directed a questioner about inheritance to Muadh ibn Jabal, a questioner about recitation to Ubay ibn Ka'b, and others to Ibn Mas'ud and Ali, saying that he himself was only a distributor. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep21 00:23:30}
 
-Ia mengatakan bahwa di antara para Sahabat, Pengikut, dan para cendekiawan sama-sama kaya maupun miskin, dan ketulusan tidak diukur dari kekayaan ⁦(needs_source: أمثلة الأغنياء من العلماء)⁩. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep05 00:41:00}
+He says that the companions, the successors and the scholars included both wealthy and poor people, and that sincerity is not measured by wealth (needs_source: the examples of wealthy scholars). {cite:assabile-omar-abdelkafy al-naba-al-safi/ep05 00:41:00}
 
-Sheikh mengatakan bahwa Qarun mengaitkan kekayaannya dengan pengetahuan di antara dirinya, dan ia mengatakan pernyataan seperti itu diulang tanpa menyadari maknanya. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep02 00:23:30}
+He refers to the Qur'an's account of Qarun, who attributed his wealth to knowledge he had, and says such claims are repeated without awareness. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep02 00:23:30}
 
-Sheikh menyebutkan pernyataan Qarun bahwa kekayaannya berasal dari pengetahuannya, dan ia mengatakan bahwa seseorang tidak boleh bersukacita seperti ia bersukacita. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep10 00:13:30}
+He recalls Qarun's claim that his wealth came from his own knowledge, and says one should not rejoice as he did. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep10 00:13:30}
 
-Ia mengutip sebuah ayat untuk menahan diri dari berbicara tanpa pengetahuan. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep15 00:29:30}
+He cites a Qur'anic verse on not speaking without knowledge. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep15 00:29:30}
 
-Ia mengutip sebuah ayat tentang menahan diri untuk tidak membahas hal-hal yang tidak diketahui oleh seseorang. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep20 00:10:00}
+He cites a Qur'anic verse on not pursuing what one has no knowledge of. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep20 00:10:00}
 
-Sheikh menganggap langkah pertama untuk mematuhi Al-Qur'an dan Sunnah; langkah kedua adalah kembali kepada ulama yang saleh di masa kesulitan; dan langkah ketiga adalah mengurangi dosa sebanyak mungkin. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep17 00:14:30}
+He sets out three steps: first holding to the Book and the Sunna, second consulting a godly scholar in crises, and third reducing sins as far as possible. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep17 00:14:30}
 
-Sheikh menjawab bahwa apa pun yang diinginkan seseorang, ia akan memberikannya di Surga, dengan mengatakan bahwa ia dapat bertemu dengan para sahabat dan ulama seperti Abu Hanifa dan Musa, jika Allah mengizinkan. ⁦(needs_source: ما يُقال عن الجنة)⁩. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep18 00:40:00}
+Answering a caller, he says that whatever a person wishes is granted in Paradise, and that he may meet the companions and scholars such as Abu Hanifa, and Moses, if he wishes (needs_source: statements about Paradise). {cite:assabile-omar-abdelkafy al-naba-al-safi/ep18 00:40:00}
 
-## Pendapat Sheikh: Tentang mencari pengetahuan dan bertindak berdasarkan itu
-Sang Sheikh mengatakan bahwa memerintahkan kebaikan dan melarang kejahatan hanya bisa dilakukan dengan pengetahuan dan kelembutan. Ia memberikan contoh seorang ayah yang melarang putranya merokok saat ia merokok, dengan mengutip sebuah baris puisi. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep05 00:19:30}
+## The speaker's view: seeking knowledge and acting on it
+He holds that good must be enjoined and evil forbidden only with knowledge and gentleness, and gives the example of a father warning his son about smoking while smoking himself, quoting a line of poetry. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep05 00:19:30}
 
-Sheikh mengkritik mereka yang tidak menghormati ulama dan orang tua, serta mereka yang memutuskan ikatan keluarga, menganggap hal ini sebagai pengabaian sekaligus kekerasan. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep05 00:22:00}
+He criticises those who do not honour scholars or elders and those who cut ties of kinship, and calls these forms of both neglect and harshness. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep05 00:22:00}
 
-Ia mengkritik mereka yang duduk bersama para ulama untuk berdebat dan hanya mengoreksi kata-kata mereka, dan ia menceritakan tentang Al-Hasan Al-Basri bahwa ia mendengarkan dengan seksama seorang pembicara muda dan menjelaskan etiket mendengarkan. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep14 00:01:30}
+He criticises people who attend a scholar only to argue and correct him. He recounts that Hasan al-Basri listened attentively to a young speaker, and describes the manners of listening. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep14 00:01:30}
 
-## Dari pelajaran Sheikh Omar Abdul Kafi: Penjelasan Kitab Manfaat (Episode 8)
+## From Sheikh Omar Abdelkafy's Sharh Ketab Al-Fawaed lectures (episode 8)
 
-Sheikh menyebutkan bahwa hati adalah alat pengetahuan dan manusia adalah sarjana, dan ia menyimpulkan pengetahuan dari malaikat melalui rahmat Adam. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep08 00:36:30} ⁦(needs_source: صياغة التسجيل مضطربة)⁩ Ia memberi hati contoh rumah yang membuka bagi hamba sebuah taman belas kasihan Tuhan, yang ditanam di tengahnya, sebuah pohon pengetahuan. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep08 00:19:30} ⁦(needs_source: نسبة المثل غير واضحة)⁩
-
-## In the Encyclopedia of Islamic Content
-Kartu ini menjadikan pencarian pengetahuan sebagai salah satu cabang iman yang paling penting dan salah satu tugas paling wajib dalam Islam, serta mengutamakan pengetahuan daripada tindakan karena itu adalah syarat dan menyamakannya dengan kemurnian dalam shalat. Kartu ini menjelaskan bahwa pengetahuan yang dipuji adalah pengetahuan yang diwariskan kepada para nabi. {cite:islamenc 114/22398}
+The Sheikh says the heart is the instrument of knowledge and man is the knower, arguing Adam's superiority over the angels by knowledge. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep8 00:36:30} ⁦(needs_source: the recording wording is partly garbled)⁩ He gives the parable of the heart as a house into whose midst a garden of God's mercy is opened and a tree of knowledge planted. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep8 00:19:30} ⁦(needs_source: the recording wording is partly garbled)⁩

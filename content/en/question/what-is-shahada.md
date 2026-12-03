@@ -2,17 +2,16 @@
 id: question/what-is-shahada
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/question/what-is-shahada.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
-## Jawaban singkatnya
-Kesaksian adalah kesaksian bahwa tidak ada tuhan selain Allah dan bahwa Muhammad adalah Rasulullah. Ini adalah tiang pertama yang melalui mana seseorang memasuki Islam.
+## Short answer
+The shahada is the testimony that there is no god but God and that Muhammad is the Messenger of God. It is the first of the pillars, and through it a person enters Islam.
 
-## Jawaban rinci
-Dalam Islam, kesaksian adalah pepatah: Tidak ada tuhan selain Allah, dan Muhammad adalah Rasulullah. Ini adalah kata pertama yang disebutkan dalam hadits: "Islam dibangun di atas lima tiang." {cite:sahih-al-bukhari 8}.
-Sertifikat berarti menegaskan baik hati maupun lidah. Rinciannya dijelaskan dalam entri [[concept/shahada|Sertifikasi]].
-Sertifikasi terkait dengan prinsip dasar penyatuan, seperti yang disebutkan dalam pengantar [[concept/tawhid|Penyatuan]], dan kepada lima pilar Islam, sebagaimana dijelaskan dalam [[concept/five-pillars|Pilar-pilar Islam]].
+## Detailed answer
+In Islam, the shahada is the statement: there is no god but God, and Muhammad is the Messenger of God. It is the first item named in the hadith "Islam is built upon five" {cite:sahih-al-bukhari 8}.
+The shahada means affirmation with both the heart and the tongue. Its details are set out in the entry on [[concept/shahada|the shahada]].
+The shahada is tied to the root principle of tawhid, covered in the entry [[concept/tawhid|Tawhid]], and to the five pillars of Islam, as set out in [[concept/five-pillars|the pillars of Islam]].
 
-## Apa yang tidak disebutkan di sini
-Rincian dan sengketa hukum ditambahkan dalam entri terkait.
+## Not covered here
+Details and jurisprudential disagreements are added in the related entries.

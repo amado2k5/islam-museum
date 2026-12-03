@@ -2,12 +2,11 @@
 id: person/harith-ibn-masud-al-qarmati
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/harith-ibn-masud-al-qarmati.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
 ## Overview
-Harith ibn Mas'ud al-Qarmati, salah satu pemimpin Qarmati yang muncul di pedesaan Irak. Ibn al-Athir menyebutkan dalam "Al-Kumail" bahwa lebih dari sepuluh ribu orang yang membawa Kredo Qatar dan menyembunyikannya berkumpul di sekelilingnya di pedesaan Wasit, lalu mengungkapkannya. {cite:kamil-ibn-al-athir p.137}
+Harith ibn Mas'ud al-Qarmati, a leader of the Qarmatians who appeared in the countryside of Iraq. Ibn al-Athir reports in "Al-Kamil" that more than ten thousand men who held the Qarmatian doctrine and had been concealing it gathered around him in the countryside of Wasit, and then revealed it. {cite:kamil-ibn-al-athir p.137}
 
-## Di tanah Al-Wafaqiya
-Harith pindah ke tanah Al-Wafaqiyah, membangun sebuah rumah di sana yang disebut "Rumah Migrasi," dan merebut wilayah itu. Ibn al-Athir menggambarkan para pengikutnya sebagai orang yang menjarah, menangkap, dan membunuh, serta mengatakan mereka mengalahkan Banu ibn Nufis. {cite:kamil-ibn-al-athir p.137}
+## In the lands of al-Muwaffaqiyya
+Harith moved to the lands of al-Muwaffaqiyya, built a house there which he named "the House of Emigration", and seized that district. Ibn al-Athir describes his followers as plundering, taking captives and killing, and says that they defeated the Banu Ibn Nufays. {cite:kamil-ibn-al-athir p.137}

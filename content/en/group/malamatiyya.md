@@ -2,26 +2,31 @@
 id: group/malamatiyya
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/group/malamatiyya.md}
+translators: ["Claude Code (OCR-harvest worker G), translation from the Arabic"]
+status:
+  review: published
+provenance:
+  generated_by: "Claude Code (OCR-harvest worker G)"
+  model: claude-opus-5-5
+  run: ocr-harvest-2026-11-04
+  source: "source/kashf-al-mahjub-qandil-2007-v1 pp. 262-266; source/risala-qushayriyya-minhaj-2017 p. 152"
 ---
-## Ringkasan
-"Ahl al-Malama" atau "Al-Malamatiya" adalah sekte Sufi yang mengatakan penerjemah [[work/kashf-al-mahjub|Al-Mahjoub mengungkapkan]] Buku ini muncul pada paruh kedua abad ketiga AH di Nishapur, dan Al-Hujwiri menyebutnya 'Qasariyya' atau 'Hamduniya' setelah [[person/hamdun-al-qassar|Hamdoun Al-Qassar]] (wafat 271 AH). {cite:kashf-al-mahjub-qandil-2007-v1 p. 262} Al-Qushayri mengatakan dalam biografi Hamdoun bahwa "dari dia ajaran kesalahan menyebar di Nishapur." {cite:risala-qushayriyya-minhaj-2017 p. 152} Ini adalah penyajian dari sebuah sekte Sufi dan pendapat dari orang-orang serta para pengkritiknya, tanpa preferensi di dalamnya.
+## Summary
+The "People of Blame" or Malamatiyya were a Sufi group which, the translator of [[work/kashf-al-mahjub|Kashf al-Mahjub]] says, appeared in Nishapur in the second half of the third century AH; al-Hujwiri calls them the "Qassariyya" or "Hamduniyya" after [[person/hamdun-al-qassar|Hamdun al-Qassar]] (d. 271 AH). {cite:kashf-al-mahjub-qandil-2007-v1 p. 262} Al-Qushayri says in his notice of Hamdun that "the way of the Malamatiyya spread from him in Nishapur". {cite:risala-qushayriyya-minhaj-2017 p. 152} What follows presents a Sufi group and the words of its members and critics without choosing between them.
 
-## Arti menyalahkan mereka
-Penerjemah menjelaskan bahwa kesalahan adalah kesalahan dari kesalahan itu sendiri, dan kesalahan orang lain ada padanya: dia tidak melihat keberuntungan bagi dirinya sendiri maupun merasa tenang tentang itu, dan dia ingin menjaga rahasia hubungannya dengan Tuhan, sampai-sampai mereka sengaja memicu ketidakpuasan orang karena takut penipuan meresap ke dalam diri mereka. Dia mengutip Abu Hafs al-Haddad yang menggambarkan mereka sebagai yang telah mengungkapkan kepada orang lain keburukan apa yang mereka alami dan menyembunyikan sifat baik mereka dari mereka. {cite:kashf-al-mahjub-qandil-2007-v1 p. 262} Disebutkan bahwa blame-takami bukanlah penulis buku, dan Al-Sulami menyusun pernyataan mereka dalam surat yang dinamai sesuai nama mereka. {cite:kashf-al-mahjub-qandil-2007-v1 p. 262}
+## What blame meant for them
+The translator explains that blame means the Malamati blaming himself and people blaming him: he sees no share for his self and does not trust it, and is anxious to hide his dealings with his Lord, so much that they deliberately did what drew people's displeasure for fear that pride would creep in; she quotes Abu Hafs al-Haddad describing them as showing people the bad in what they did and hiding their virtues. {cite:kashf-al-mahjub-qandil-2007-v1 p. 262} She notes that the Malamatiyya wrote no books, and that al-Sulami collected their sayings in an epistle named after them. {cite:kashf-al-mahjub-qandil-2007-v1 p. 262}
 
-## Posisi Kritis
-Penerjemah mengingat bahwa kesalahan itu dikritik [[person/ibn-al-jawzi|Ibn al-Jawzi]] dalam "The Deception of Satan," menggambarkan mereka telah menurunkan posisi di antara rakyat. {cite:kashf-al-mahjub-qandil-2007-v1 p. 262}
+## The critical position
+The translator notes that the Malamatiyya were criticised by [[person/ibn-al-jawzi|Ibn al-Jawzi]] in Talbis Iblis, who described them as having thrown away their standing with people. {cite:kashf-al-mahjub-qandil-2007-v1 p. 262}
 
-## Posisi Sufi: Menurut Al-Hujwiri
-Dimulai [[person/al-hujwiri|Al-Hujwiri]] Bab ini dengan mengatakan bahwa sekelompok sheikh Sufi telah mengambil jalan kesalahan, dan kesalahan itu memiliki pengaruh besar dalam cinta yang tulus. Dia percaya bahwa Allah telah memberikan ciptaan kepada orang-orang terkasih-Nya untuk menyalahkan mereka dan dengan demikian melindungi mereka dari keajaiban, karena tidak ada cacat dalam jalan ini yang lebih berat daripada seseorang yang dikagumi karena dirinya sendiri. {cite:kashf-al-mahjub-qandil-2007-v1 p. 262} {cite:kashf-al-mahjub-qandil-2007-v1 p. 263} Maka kesalahan dibagi menjadi tiga bagian: {cite:kashf-al-mahjub-qandil-2007-v1 p. 264}
-- **Menyalahkan atas kejujuran perilaku:** Seseorang melakukan pekerjaannya dengan baik dan menjaga agama, tetapi orang menyalahkannya saat dia kosong dari agama.
-- **Menyalahkan Tujuan:** Ketika seseorang memperoleh status di antara orang lain dan mengambil jalan kesalahan "dalam sesuatu yang tidak berbahaya dalam Syariah," sehingga orang berpaling darinya dan mengosongkan hati mereka demi kebenaran.
-- **Celaan atas pengabaian:** Ketika ketidakpercayaan dan kekeliruan memungkinkan seseorang mengklaim telah meninggalkan Syariah dan mengklaim bahwa apa yang dilakukannya adalah kesalahan; ini menurut pandangannya patut disalahkan.
+## The Sufi position: al-Hujwiri
+[[person/al-hujwiri|Al-Hujwiri]] opens the chapter by saying that some masters of the path took the way of blame, and that blame has a great effect on the purity of love; God, he holds, set people upon His friends to blame them and so guarded them from self-admiration, since no affliction on this path is harder than becoming pleased with oneself. {cite:kashf-al-mahjub-qandil-2007-v1 p. 262} {cite:kashf-al-mahjub-qandil-2007-v1 p. 263} He then divides blame into three kinds: {cite:kashf-al-mahjub-qandil-2007-v1 p. 264}
+- **The blame of right conduct:** a man does his work well and keeps the religion, and people blame him while he is indifferent to them.
+- **Deliberate blame:** a man gains standing among people and takes on the way of blame "in something that does no harm under the law" so that they turn away from him and his heart is free for God.
+- **The blame of abandonment:** unbelief and error take hold of a man until he professes abandoning the law and claims that what he does is blame; this al-Hujwiri condemns.
 
-Untuk mengkritik tujuan tersebut, ia menggunakan contoh dari Uthman ibn Affan yang membawa seikat kayu bakar di kepalanya saat ia menjadi khalifah untuk menguji dirinya. Ia juga menceritakan dari Abu Yazid bahwa ia memakan sepotong roti di pasar selama Ramadan ketika orang-orang menyambutnya dan berpaling; ini adalah cerita yang diceritakan oleh Al-Hujwiri dan tidak dikonfirmasi oleh museum. {cite:kashf-al-mahjub-qandil-2007-v1 p. 265} Dia berkata tentang masanya bahwa menyalahkan di masa lalu berarti tindakan yang tercela, tapi sekarang, siapa pun yang ingin disalahkan harus berdoa. {cite:kashf-al-mahjub-qandil-2007-v1 p. 266}
+As an example of deliberate blame he relates that 'Uthman ibn 'Affan, while caliph, carried a bundle of firewood on his head to test himself, and tells of Abu Yazid eating a loaf in the market in Ramadan when people came out to greet him, so that they left him; these are stories al-Hujwiri relates, not affirmed by the museum. {cite:kashf-al-mahjub-qandil-2007-v1 p. 265} Of his own time he says that blame once required some objectionable act, but now anyone who wants to be blamed need only pray long. {cite:kashf-al-mahjub-qandil-2007-v1 p. 266}
 
-## Posisi Sufi Lainnya
-Penerjemah melaporkan bahwa Al-Sulami memuji mereka, bahwa Ibn Arabi menempatkan mereka di tingkat tertinggi para pencari, dan bahwa Al-Suhrawardi mengambil sikap moderat terhadap mereka, menggambarkan Al-Malami sebagai orang yang tulus dan jujur namun mengangkat Sufi di atas dirinya. {cite:kashf-al-mahjub-qandil-2007-v1 p. 262}
+## Other Sufi positions
+The translator reports that al-Sulami praised them, Ibn 'Arabi placed them at the highest degree of the travellers, and al-Suhrawardi took a middle position, describing the Malamati as sincere and truthful but ranking the Sufi above him. {cite:kashf-al-mahjub-qandil-2007-v1 p. 262}

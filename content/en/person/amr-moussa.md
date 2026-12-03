@@ -2,26 +2,25 @@
 id: person/amr-moussa
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/amr-moussa.md}
+translators: []
 ---
 # Amr Moussa
 
-## Ringkasan
-Amr Moussa (lahir 3 Oktober 1936) adalah seorang diplomat dan politisi Mesir: duta besar Mesir untuk Perserikatan Bangsa-Bangsa, kemudian menteri luar negerinya selama sepuluh tahun (1991–2001), dan kemudian Sekretaris Jenderal keenam Liga Arab (2001–2011). Setelah revolusi 2011, ia mencalonkan diri dalam pemilihan presiden pada 2012 dan memimpin Komite Lima Puluh, yang mengubah konstitusi Mesir pada 2013. Tidak ada artikel tentang dirinya di Wikipedia Urdu; halaman museum Urdu ditulis dari artikel Inggris dan Arab. {cite:wikipedia-amr-moussa-en} {cite:wikipedia-amr-moussa-ar}
+## Summary
+Amr Moussa (born 3 October 1936) is an Egyptian diplomat and politician: ambassador to the United Nations, foreign minister of Egypt for ten years (1991–2001), and sixth Secretary-General of the Arab League (2001–2011). After the 2011 revolution he stood in the 2012 presidential election and chaired the Committee of Fifty that amended Egypt's constitution in 2013. There is no Urdu Wikipedia article about him; this museum's Urdu page is written from the English and Arabic articles. {cite:wikipedia-amr-moussa-en} {cite:wikipedia-amr-moussa-ar}
 
-## Asal Usul Diplomatik dan Karier
-Ia lahir di Kairo pada 3 Oktober 1936; artikel Arab menambahkan bahwa ia tinggal di sana selama dua tahun sebelum pindah sebagai anak kecil ke pedesaan di Gubernur Gharbia. Ia belajar hukum di Universitas Kairo dan bergabung dengan korps diplomatik, naik melalui posisi termasuk duta besar Mesir untuk India, dan sejak 1990 menjadi perwakilan tetap Mesir untuk Perserikatan Bangsa-Bangsa di New York. {cite:wikipedia-amr-moussa-en} {cite:wikipedia-amr-moussa-ar}
+## Early life and diplomatic career
+He was born in Cairo on 3 October 1936; the Arabic article adds that he spent his first two years in Cairo before the family moved to the countryside in Gharbia. He studied law at Cairo University and entered the foreign service, rising through postings that included ambassador to India and, from 1990, Egypt's permanent representative to the United Nations in New York. {cite:wikipedia-amr-moussa-en} {cite:wikipedia-amr-moussa-ar}
 
-## Menteri Luar Negeri dan kemudian Sekretaris Jenderal
-Pada 20 Mei 1991, ia menggantikan Ahmed Ismat Abdel Meguid di Kementerian Luar Negeri, di mana ia tetap di bawah tiga perdana menteri hingga 15 Mei 2001. Ia kembali digantikan oleh Abdel Meguid sebagai Sekretaris Jenderal Liga Arab pada 1 Juni 2001. Kontraknya di Liga mencakup Perang Irak dan dampaknya, serta pemberontakan Arab paling terkenal tahun 2011, menyerahkan posisi tersebut kepada Nabil El-Arabi pada 1 Juli 2011. {cite:wikipedia-amr-moussa-en}
+## Foreign minister and Secretary-General
+On 20 May 1991 he succeeded Ahmed Asmat Abdel-Meguid as foreign minister, holding the post under three prime ministers until 15 May 2001. He then succeeded Abdel-Meguid a second time, as Secretary-General of the Arab League, on 1 June 2001. His decade at the League covered the Iraq war and its aftermath and the first months of the 2011 Arab uprisings; he handed over to Nabil Elaraby on 1 July 2011. {cite:wikipedia-amr-moussa-en}
 
-## Setelah 2011
-Ia mencalonkan diri dalam pemilihan presiden pada tahun 2012, yang pertama setelah jatuhnya Hosni Mubarak. Pada tahun 2013, ia terpilih sebagai ketua Komite Lima Puluh yang bertugas mengubah konstitusi. Di tahun-tahun terakhirnya, ia bekerja dari kantornya di Kairo, memimpin Dewan Pengawas Universitas Nil, dan berpartisipasi dalam organisasi Afrika serta internasional, seperti yang dijelaskan dalam artikel berbahasa Arab. {cite:wikipedia-amr-moussa-en} {cite:wikipedia-amr-moussa-ar}
+## After 2011
+He stood in the presidential election of 2012, the first after Hosni Mubarak's fall. In 2013 he was elected president of the Committee of Fifty charged with amending the constitution. In later years he has worked from his office in Cairo, chairing the board of trustees of Nile University and serving on African and international bodies, as the Arabic article describes. {cite:wikipedia-amr-moussa-en} {cite:wikipedia-amr-moussa-ar}
 
-## Agamanya menurut sumber-sumber
-Teks kedua artikel tersebut tidak menyebutkan agama apa pun, dan infobox artikel Arab menyimpan kolom untuk agama yang dibiarkan kosong. Satu-satunya kesaksian di mana pun adalah satu nilai terorganisir dalam elemen Wikidata: Islam secara umum. Menurut aturan museum ini—satu nilai terorganisir tidak pernah menjadi saksi agama—catatan agamanya adalah "tidak diketahui," dan pembacaan disimpan dalam file data menunggu keputusan pendiri. {cite:wikidata-amr-moussa} {cite:wikipedia-amr-moussa-ar}
+## Religion, as the sources give it
+Neither article's text names any religion for him, and the Arabic article's infobox carries a religion field that is left blank. The only attestation anywhere is a single structured value on his Wikidata item, Islam in general. Under this museum's rule — one structured value never attests a faith — his faith is recorded as unknown, and the reading is preserved in his data record for the founder's ruling. {cite:wikidata-amr-moussa} {cite:wikipedia-amr-moussa-ar}
 
 ## Sources
-- Entitas sumber yang disebutkan di atas, terdaftar di `data/source/`.
-- Revisi artikel ini harus diberi tanggal dan menyebutkan sumber yang mengubah setiap insiden.
+- The defined source entities cited above, recorded in `data/source/`.
+- Revisions of this article must be dated, and must name the source that changed each fact.

@@ -2,14 +2,13 @@
 id: event/baghdad-sectarian-war-483
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/baghdad-sectarian-war-483.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Pada tahun 483 H, terjadi konflik sektarian besar di Baghdad antara Sunni dan Rif'a (Syiah). Banyak yang tewas, dan gubernur Madinah tidak mampu mengendalikannya {cite:shadharat-dhahab p. 368}.
+## Summary
+In 483 AH a great sectarian strife broke out in Baghdad between Sunnis and Rafida (Shi'a). Many were killed, and the city's governor could not control it {cite:shadharat-dhahab p. 368}.
 
-## Bagaimana semuanya berakhir
-Konflik berakhir dengan kekuasaan Sunni berkat jumlah mereka yang lebih besar dan pendukung Khalifah. Syiah ditindas dan mempraktikkan taqiyya. Mereka menerima bahwa masjid-masjid Karkh memuat prasasti: "Orang terbaik setelah Rasul Allah adalah Abu Bakr." {cite:shadharat-dhahab p. 368}.
+## How it ended
+The strife ended with the Sunnis gaining the upper hand through their greater numbers and the caliph's helpers. The Shi'a were subdued and practised taqiyya. They accepted that the mosques of al-Karkh bore the inscription: "The best of people after the Messenger of God is Abu Bakr" {cite:shadharat-dhahab p. 368}.
 
-## Konteks
-Konflik ini termasuk dalam rangkaian peristiwa sektarian yang disaksikan Baghdad di bawah pemerintahan negara Buyid dan Seljuk, termasuk insiden 422, yang tercatat di museum ini {cite:shadharat-dhahab p. 368}.
+## Context
+The strife belongs to a long series of sectarian events that Baghdad saw under the Buyid and Seljuq states, including the event of 422 recorded in this museum {cite:shadharat-dhahab p. 368}.

@@ -1,12 +1,12 @@
 ---
 id: screen/qiyamat-ertugrul-2014
 lang: en
-source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/screen/qiyamat-ertugrul-2014.md}
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/screen/qiyamat-ertugrul-2014.md}
 ---
 ## Overview
-"Derelis: Ertugrul" adalah serial drama sejarah yang dirilis pada tahun 2014, diproduksi di Turki dan disutradarai oleh [[person/metin-gunay|Metin Gunay]]. Di antara para pemain paling menonjol di dalamnya [[person/engin-altan-duzyatan|Engin Altan Dozyatan]], [[person/serdar-gokhan|Sardar Jokhan]], [[person/hulya-darcan|Hulya Darkan]], [[person/didem-balcin|Didem Balchin]] و [[person/kaan-tasaner|Kan Tashaner]]. Sebuah seri Turki tentang Ertugrul ibn Suleiman Shah, ayah dari Osman, pendiri Kekaisaran Ottoman; serial ini menyebar luas di dunia Arab, Pakistan, India, dan Asia Selatan berkat dubbing dan distribusi. {cite:wikidata} {cite:imdb}
+"Diriliş: Ertuğrul" is a historical drama series released in 2014, produced in Turkey, directed by [[person/metin-gunay|Metin Günay]]. Among its main players are [[person/engin-altan-duzyatan|Engin Altan Düzyatan]], [[person/serdar-gokhan|Serdar Gökhan]], [[person/hulya-darcan|Hülya Darcan]], [[person/didem-balcin|Didem Balçın]] and [[person/kaan-tasaner|Kaan Taşaner]]. A Turkish series about Ertuğrul ibn Suleyman Shah, father of Osman, founder of the Ottoman state; it spread widely throughout the Arab world, Pakistan, India, and South Asia thanks to dubbing and distribution. {cite:wikidata} {cite:imdb}
 
 ## Context and reception
-Karya ini membahas [[person/ertugrul-ghazi|Ertugrul]], [[place/anatolia|Dari Anatolia]], jika [[period/mongol-post-mongol|Hanya dari era Mongol dan seterusnya]].
+This work deals with [[person/ertugrul-ghazi|Ertuğrul]], [[place/anatolia|of Anatolia]], thus [[period/mongol-post-mongol|only from the Mongol era and beyond]].

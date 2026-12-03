@@ -2,20 +2,19 @@
 id: concept/tafaul
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/tafaul.md}
+translators: []
 ---
-## Ringkasan
-Sheikh Omar Abdul Kafi percaya bahwa Islam didasarkan pada optimisme berbeda dengan pesimisme orang Arab sebelum Islam, dan bahwa Al-Qur'an serta Sunnah mendorong optimisme serta menentang keputusasaan, dan bahwa Muslim secara alami optimis. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep07 00:13:30} {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep07 00:15:30} {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep07 00:40:00}
+## Summary
+Sheikh Omar Abdelkafy holds that Islam rests on optimism, in contrast with the pessimism of the Arabs before Islam. He holds that the Qur'an and the Sunna push towards optimism and against despair, and that the Muslim is optimistic by nature. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep07 00:13:30} {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep07 00:15:30} {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep07 00:40:00}
 
-## Pendapat Sheikh: Optimisme Antara Ummah dan Zaman Ketidaktahuan
-Sheikh percaya bahwa bangsa telah berada di garis depan selama berabad-abad ⁦(needs_source: عدد القرون غير مؤكد في التسجيل)⁩, kemudian meninggalkan Al-Qur'an dan Sunnah. Ia menetapkan bahwa Islam didasarkan pada optimisme berbeda dengan pesimisme orang Arab sebelum Islam. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep07 00:13:30}
+## The speaker's view: optimism between the community and the age of ignorance
+The Sheikh holds that the community was at the front for centuries (needs_source: the number of centuries is not certain in the recording), and then it left the Book and the Sunna. He states that Islam rests on optimism, in contrast with the pessimism of the Arabs before Islam. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep07 00:13:30}
 
-## Pendapat Sheikh: Al-Qur'an dan Sunnah adalah kebalikan dari keputusasaan, dan efek dari nama-nama tersebut
-Sheikh menyatakan bahwa Al-Qur'an dan Sunnah membangkitkan optimisme dan menentang frustrasi. Ia menyebutkan hadis yang tidak disebutkan dalam rekaman ⁦(needs_source: الحديث غير مسمّى)⁩, kemudian menceritakan kisah seorang pria bernama Hazn yang menolak mengganti namanya ⁦(needs_source: القصة غير مُسندة)⁩, dan ia percaya bahwa nama-nama memiliki pengaruh pada pemiliknya. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep07 00:15:30}
+## The speaker's view: the Qur'an and the Sunna against despair, and the effect of names
+The Sheikh holds that the Qur'an and the Sunna push towards optimism and oppose discouragement. He mentions a hadith that the recording does not name (needs_source: the hadith is not named). He then tells the story of a man called Hazn who refused to change his name (needs_source: the story is not sourced), and holds that names have an effect on those who bear them. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep07 00:15:30}
 
-## Pendapat Sheikh: Kepekaan dan optimisme para mukmin terhadap yang terbaik dari bangsa
-Sheikh percaya bahwa seorang Muslim yang sensitif optimis tentang apa yang ia dengar tentang kebaikan bagi umat Muslim, seperti pencapaian ilmiah atau keberhasilan bagi anak-anak bangsa di luar negeri. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep07 00:38:30}
+## The speaker's view: the sensitive believer and his optimism for the good of the community
+The Sheikh holds that the sensitive Muslim takes optimism from the good news he hears about Muslims, such as a scientific achievement or the success of members of the community abroad. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep07 00:38:30}
 
-## Pendapat Sheikh: Kepedulian terhadap bangsa mendorong kontribusi
-Sheikh percaya bahwa seorang Muslim secara alami optimis, dan bahwa membawa kepedulian bangsa mendorong seseorang untuk memikirkan melayani melalui pekerjaannya, seperti sebagai guru, dokter, atau insinyur. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep07 00:40:00}
+## The speaker's view: concern for the community leads to contribution
+The Sheikh holds that the Muslim is optimistic by nature, and that carrying the concern of the community leads a person to think about serving it through his work, as a teacher, a doctor or an engineer. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep07 00:40:00}

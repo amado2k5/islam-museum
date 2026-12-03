@@ -2,13 +2,12 @@
 id: person/al-zaghal
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-zaghal.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Abu Abdullah Muhammad ibn Sa'd, yang dikenal sebagai Al-Zaghal, adalah saudara dari Sultan Abu al-Hasan di Granada. {cite:nafh-tib-maqqari p.518}
+Abu Abd Allah Muhammad ibn Sa'd, known as al-Zaghal, the brother of Sultan Abu al-Hasan in Granada. {cite:nafh-tib-maqqari p.518}
 
-## Di Malaga
-Peristiwa itu terjadi di Malaga pada hari pertempuran Kristen di sana. Al-Maqri mengatakan bahwa sekitar tiga ribu dari mereka tewas dan sekitar dua ribu ditangkap, termasuk sekitar tiga puluh tokoh terkemuka. {cite:nafh-tib-maqqari p.518}
+## At Malaga
+He was at Malaga on the day of the Christians' battle there. Al-Maqqari says that about three thousand of them were killed and about two thousand captured, among them some thirty notables. {cite:nafh-tib-maqqari p.518}
 
-Ketika hubungan saudaranya menjadi sulit karena kehilangan penglihatan dan penderitaan, saudaranya menyerahkan kerajaan kepadanya. Ia kemudian mengambil alih kerajaan sendirian, sementara keponakannya Abu Abdullah tetap dalam tahanan musuh. {cite:nafh-tib-maqqari p.519}
+When his brother's affair became difficult, through the loss of his sight and his affliction, his brother put him forward and gave up the kingdom to him. He then held the kingdom alone, while his nephew Abu Abd Allah remained in the enemy's captivity. {cite:nafh-tib-maqqari p.519}

@@ -2,22 +2,21 @@
 id: work/fatwa-iifa-266-genetically-modified-animal-foods
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/fatwa-iifa-266-genetically-modified-animal-foods.md}
+translators: []
 ---
 
-## Ringkasan
+## Summary
 
-Keputusan kolektif oleh International Islamic Fiqh Academy mengizinkan konsumsi makanan hewani hasil rekayasa genetika berdasarkan tiga regulasi. {cite:iifa resolution 266}
+A collective resolution of the International Islamic Fiqh Academy permitting genetically modified foods of animal origin under three conditions. {cite:iifa resolution 266}
 
-## Pokok Keputusan
+## The subject
 
-Dewan Kompleks meninjau penelitian dan pembahasan tentang makanan hasil rekayasa genetika asal hewan. {cite:iifa resolution 266}
+The Academy's council considered the research and deliberations on genetically modified foods of animal origin. {cite:iifa resolution 266}
 
-## Apa yang diputuskan oleh Dewan
+## What the Academy resolved
 
-Kompleks ini mendefinisikan makanan ini sebagai produk yang diekstrak dari hewan hidup yang materi genetiknya telah direkayasa secara genetik, dengan memperkenalkan gen dari hewan lain atau menghapus, memodifikasi, atau mengatur ulang gen. {cite:iifa resolution 266} Ia menyatakan bahwa tujuan modifikasi adalah untuk meningkatkan ketahanan hewan terhadap hama, meningkatkan nilai gizinya, dan mempercepat pertumbuhan atau adaptasinya terhadap lingkungan tertentu. {cite:iifa resolution 266} Laporan ini mengizinkan konsumsinya dengan syarat tertentu: bahwa pengolahan dilakukan dengan cara yang aman tanpa melanggar Syariah maupun membahayakan kesehatan, harus dilakukan antara dua hewan yang diizinkan untuk dikonsumsi, dan bahwa informasi yang diperlukan tentang makanan olahan dan metode pembuatannya harus diungkapkan. {cite:iifa resolution 266}
+The Academy defined these foods as products taken from living animals whose genetic material has been altered by genetic engineering, by inserting genes from other animals or by deleting, modifying or rearranging genes. {cite:iifa resolution 266} It noted that the aims of such modification are to make the animal more resistant to disease, improve its nutritional value, speed its growth or adapt it to particular environments. {cite:iifa resolution 266} It permitted consuming them on conditions: the modification is done by safe methods that neither contravene the sharia nor harm health; it takes place between two animals that are lawful to eat; and the necessary information about the modified food and how it was produced is disclosed. {cite:iifa resolution 266}
 
 ## About this record
 
-Akademi Fiqh Islam Internasional, yang berafiliasi dengan Organisasi Kerjasama Islam, mengeluarkan keputusan No. 266 ini pada sidang kedua puluh enam di Doha (6–10 Dhu al-Qi'dah 1446 H, sesuai dengan 4–8 Mei 2025), dan mempublikasikannya di situs webnya iifa-aifi.org. {cite:iifa resolution 266} Museum mencatat teks ini sebagai dokumen sejarah yang dikaitkan dengan penulisnya dan tidak mengeluarkan fatwa.
+The International Islamic Fiqh Academy, an organ of the Organisation of Islamic Cooperation, adopted this as resolution 266 at its 26th session in Doha (6–10 Dhu al-Qa'da 1446, 4–8 May 2025), and published it on iifa-aifi.org. {cite:iifa resolution 266} The museum records this text as a historical document attributed to the body or scholar that issued it; it issues no ruling of its own.

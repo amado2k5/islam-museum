@@ -2,10 +2,9 @@
 id: event/fetret-interregnum
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/fetret-interregnum.md}
+translators: []
 ---
-## Ringkasan
-Periode Ottoman (perang saudara di antara putra-putra Bayezid); perang saudara yang meletus di tahta setelah kekalahan Ankara pada 804 H / 1402 M dan berlangsung sepuluh tahun (806–816 H / 1403–1413 M menurut kronologi buku). Al-Sallabi menyebutkan bahwa Bayezid memiliki lima putra yang ikut serta bersamanya dalam pertempuran: Mustafa, yang diduga tewas dalam pertempuran; Musa, yang ditangkap bersama ayahnya dan kemudian dibebaskan oleh Timur untuk memicu konflik; yang tertua adalah Suleiman, yang pergi ke Edirne dan menyatakan dirinya sultan; Isa, yang menyatakan dirinya sebagai penerus ayahnya di Brusa; dan yang termuda, Muhammad, yang mundur ke Amasya di Asia Kecil timur laut. Dengan demikian, perang pecah antara saudara yang berperang memperebutkan sisa-sisa negara yang terpecah dan musuh yang menunggu {cite:dawlat-uthmaniyya-salabi p. 70-71}.
+## Summary
+The Ottoman Interregnum (Fetret Devri) — the civil war over the throne that followed Bayezid's defeat and capture at Ankara in 804/1402 and lasted ten years (806–816/1403–1413 in the book's reckoning). Of Bayezid's five sons, Mustafa was presumed dead on the field; Musa, captured with his father, was released by Timur to stoke the strife; the eldest Süleyman proclaimed himself sultan at Edirne; İsa declared himself his father's successor at Bursa; and the youngest Mehmed held Amasya in north-east Anatolia — the brothers warring over the fragments while enemies circled {cite:dawlat-uthmaniyya-salabi p. 70-71}.
 
-Timur merebut kembali pangeran-pangeran Asia Kecil yang dianeksasi oleh Bayezid, menimbulkan perselisihan di antara kedua putra yang berkonflik, lalu meninggalkan pasukannya dan meninggalkan negara dalam keadaan hancur dan kacau yang terburuk {cite:dawlat-uthmaniyya-salabi p. 70-71}. Periode ini berakhir dengan Mehmed I mengambil alih pemerintahan tunggal pada tahun 1413 M dan menyatukan kembali tanah-tanah yang tersebar yang telah hilang oleh negara, yang menurut buku ini sebagai bukti kelangsungan hidup struktur yang didirikan oleh Orhan dan Aladdin {cite:dawlat-uthmaniyya-salabi p. 72-73}.
+Timur restored the Anatolian beyliks Bayezid had annexed and sowed discord among the princes before marching off, leaving the land in ruin {cite:dawlat-uthmaniyya-salabi p. 70-71}. The period closed when Mehmed stood alone in 1413 and gathered the lost territories — which the book reads as proof of the vitality of the structure Orhan and Alaeddin had built {cite:dawlat-uthmaniyya-salabi p. 72-73}.

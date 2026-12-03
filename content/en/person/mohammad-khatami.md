@@ -2,25 +2,24 @@
 id: person/mohammad-khatami
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/mohammad-khatami.md}
+translators: []
 ---
 # Mohammad Khatami
 
-Mohammad Khatami (lahir 14 Oktober 1943) adalah seorang ulama dan filsuf reformis Iran, Presiden Iran dari 3 Agustus 1997 hingga 3 Agustus 2005, menggantikan Akbar Hashemi Rafsanjani; diperkenalkan di kotak artikel ini sebagai penerus Rafsanjani dan pendahulu Mahmoud Ahmadinejad, serta memberikan bidang agama kepada "Islam" secara umum. {cite:wikipedia-khatami-ar} {cite:wikipedia-khatami-en}
+Mohammad Khatami (born 14 October 1943) is an Iranian cleric and reformist philosopher who served as president of Iran from 3 August 1997 to 3 August 2005, succeeding Akbar Hashemi Rafsanjani. The English article's lead calls him "an Iranian politician and Shia cleric" who won his elections on a platform of liberalisation and reform. {cite:wikipedia-khatami-en} {cite:wikipedia-khatami-ar}
 
-## Asal-usul dan Pendidikannya
+## Early life and formation
 
-Ia lahir di Ardakan, provinsi Yazd, putra Ruhollah Khatami, belajar di seminari Qom dan Isfahan, lalu meraih gelar filsafat. Artikel Persia menggambarkannya sebagai politisi reformis dan presiden kelima Republik Islam. Artikel Urdu menyebutkan kelahirannya pada 12 Oktober 1931, yang merupakan kesalahan dalam versi tersebut yang tidak didukung oleh versi lain dan tidak diikuti di sini. {cite:wikipedia-khatami-fa} {cite:wikipedia-khatami-ur} {cite:wikidata-khatami}
+He was born at Ardakan in Yazd province, the son of Ruhollah Khatami, and studied at the seminaries of Qom and Isfahan before taking degrees in philosophy. The Persian article presents him as a reformist politician and the fifth president of the Islamic Republic; the Urdu article gives his birth erroneously as 12 October 1931, a date no other edition supports and which is not followed here. {cite:wikipedia-khatami-fa} {cite:wikipedia-khatami-ur} {cite:wikidata-khatami}
 
-## Karier dan masa kepresidenannya
+## Career and presidency
 
-Ia memimpin Pusat Islam di Hamburg pada akhir 1970-an, terpilih menjadi anggota dewan pada tahun 1980, dan menjabat sebagai Menteri Kebudayaan dari tahun 1982 hingga 1992 ketika ia mengundurkan diri di bawah tekanan dari kaum konservatif. Ia terpilih sebagai presiden pada tahun 1997 dengan sekitar tujuh puluh persen suara dan terpilih kembali pada tahun 2001. Ia mengusulkan gagasan 'Dialog Peradaban' yang diadopsi oleh Perserikatan Bangsa-Bangsa pada tahun 2001, kemudian menjadi pemimpin kubu reformasi. {cite:wikipedia-khatami-en}
+Khatami headed the Islamic Centre in Hamburg in the late 1970s, was elected to the Majlis in 1980, and served as minister of culture from 1982 to 1992, when he resigned under conservative pressure. Elected president in 1997 with about seventy per cent of the vote and re-elected in 2001, he proposed the Dialogue Among Civilizations, which the United Nations adopted for the year 2001, and he later came to lead Iran's reformist camp; the Arabic article's infobox names Rafsanjani as his predecessor and Mahmoud Ahmadinejad as his successor. {cite:wikipedia-khatami-en} {cite:wikipedia-khatami-ar}
 
 ## Religion
 
-Ia mencatat agamanya tanpa diketahui, dan alasannya dinyatakan: hanya satu teks independen yang membuktikan afiliasi pribadinya, karena artikel bahasa Inggris dimulai dengan menyebutnya ulama Syiah. Teks Persia dan Arab tidak menyebutkan afiliasinya (kotak Arab umumnya mencantumkan Islam), dan teks Urdu menyebutnya cendekiawan dan ulama tanpa menyebutkan sekte, dan klasifikasinya diklasifikasikan di bawah judul Syiah—klasifikasi bukan teks. Wikidata umumnya hanya memuat Syiah. Ada konteks pendukung untuk cabang ini — seorang ulama yang dibentuk di seminari, seorang marja' senior, presiden republik yang konstitusinya menyatakan Syiah Dua Belas Ja'fari — tetapi aturan konversi museum mengharuskan dua teks independen yang membuktikan "Syiah," dan hanya ada satu teks, sehingga kesaksian dan konteksnya tetap terjaga di sini tanpa nilai yang tercatat. {cite:wikipedia-khatami-en} {cite:wikipedia-khatami-fa} {cite:wikipedia-khatami-ar} {cite:wikidata-khatami}
+His faith is recorded as unknown, and the reason is stated plainly. Only one independent text attests an affiliation for him personally: the English article's lead calls him a Shia cleric. The Persian and Arabic texts name no affiliation (the Arabic infobox gives Islam in general), the Urdu text calls him a scholar and cleric without naming a tradition, and its categories file him under Shia headings — a filing, not a text. Wikidata carries Shia Islam in general. Branch-supporting context exists — a seminary-formed cleric, son of a Grand Ayatollah, president of a republic whose constitution establishes Twelver Ja'fari Shi'ism — but the museum's mapping rule requires two independent texts attesting "Shia", and only one does, so the attestation and the context are preserved here without a recorded value. {cite:wikipedia-khatami-en} {cite:wikipedia-khatami-fa} {cite:wikipedia-khatami-ar} {cite:wikidata-khatami}
 
-## Referensi
-- Sumber-sumber yang disebutkan di atas, yang tercatat dalam `data/source/`.
-- Terjemahan dan penyuntingan selanjutnya dari artikel memerlukan tinjauan berkala dengan tanggal pembaruan yang jelas.
+## Sources
+- The defined source entities cited above, recorded in `data/source/`.
+- Revisions of this article must be dated, and must name the source that changed each fact.

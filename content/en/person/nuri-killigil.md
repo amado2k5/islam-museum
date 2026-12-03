@@ -2,27 +2,26 @@
 id: person/nuri-killigil
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/nuri-killigil.md}
+translators: []
 ---
 
-# Nuri Kilgiel
+# Nuri Killigil
 
 ## Summary
-Nuri Kılıgıl (1889–1949), juga dikenal sebagai Nuri Pasha, adalah seorang jenderal Ottoman dan saudara tiri Enver Pasha, Menteri Perang. Ia mengorganisir operasi formasi khusus di Libya, memimpin Tentara Islam di Kaukasus, merebut Baku pada tahun 1918, dan setelah perang membangun pabrik senjata di Istanbul yang menewaskannya dalam ledakan pada tahun 1949. {cite:wikipedia-nuri-killigil-en}
+Nuri Killigil (1889–1949), also known as Nuri Pasha, was an Ottoman general and the half-brother of the Minister of War Enver Pasha. He organised Special Organization operations in Libya, commanded the Army of Islam in the Caucasus and took Baku in 1918, and after the war built a weapons factory at Istanbul in whose explosion he died in 1949. {cite:wikipedia-nuri-killigil-en}
 
 ## Libya
-Kapten infanteri senapan mesin mengirim Nuri Bey ke Libya dengan kapal Jerman pada Februari 1915 bersama Mayor Jaafar al-Askari dan sepuluh ribu koin emas, untuk mengorganisir dan mengoordinasikan operasi formasi khusus (Teşkilat-ı Mahsusa) dengan pasukan lokal melawan Italia dan Inggris. Pada tahun 1917, Staf Umum Ottoman membentuk Komando Grup Afrika untuk wilayah pesisir Libya dan menunjuk Mayor Nuri Bey sebagai komandan pertamanya. {cite:wikipedia-nuri-killigil-en}
+An infantry machine-gun captain, Nuri Bey was sent to Libya on a German ship in February 1915 with Major Jafar al-Askari and 10,000 pieces of gold, to organise and coordinate the operations of the Special Organization (Teşkilat-ı Mahsusa) with local forces against the Italians and the British. In 1917 the Ottoman General Staff created the Africa Groups Command for the Libyan coastal regions and appointed the lieutenant colonel Nuri Bey its first commander. {cite:wikipedia-nuri-killigil-en}
 
-## Kaukasus dan Baku
-Setelah Revolusi Rusia mengusir Rusia dari perang, kakak tirinya Enver Pasha memanggilnya dari Libya, mempromosikannya, dan menugaskannya membentuk serta memimpin Tentara Relawan Islam. Yelizavet Paul (Ganja) tiba pada 25 Mei 1918 dan mengorganisir pasukannya; pada 15 September 1918, setelah Pertempuran Baku, Tentara Islam dan sekutu Azerbaijannya memasuki Baku. Artikel berbahasa Inggris, berdasarkan Erikson (2001) dan Institut Museum Genosida Armenia, menyebutkan bahwa selama kepemimpinannya, Nuri mengawasi pembantaian yang menewaskan 30.000 warga sipil Armenia di kota Baku, dan kelompok-kelompok tersebut mengklasifikasikannya sebagai pelaku Genosida Armenia. Dalam ingatan Turki, ia dikenal sebagai 'Baku Fatihī,' yang berarti penakluk Baku. {cite:wikipedia-nuri-killigil-en} {cite:wikipedia-nuri-killigil-tr}
+## The Caucasus and Baku
+After the Russian Revolution took Russia out of the war, his elder half-brother Enver Pasha called him back from Libya, promoted him, and gave him the volunteer-based Army of Islam to form and command. He reached Yelizavetpol (Ganja) on 25 May 1918 and organised his forces; on 15 September 1918, after the Battle of Baku, the Army of Islam and its Azerbaijani allies entered Baku. The English article states, citing Erickson (2001) and the Armenian Genocide Museum-Institute, that during his command Nuri presided over the massacre of 30,000 Armenian civilians in the city of Baku, and its categories file him among the perpetrators of the Armenian genocide. In Turkish memory he is known as "Bakü Fatihi", the Conqueror of Baku. {cite:wikipedia-nuri-killigil-en} {cite:wikipedia-nuri-killigil-tr}
 
-## Pabrik dan Kematiannya
-Setelah perang, Nuri menetap di Istanbul dan mendirikan pabrik senjata di Sütlüge. Pada 2 Maret 1949, pabrik tersebut meledak, menewaskan dirinya. Ia dimakamkan di Pemakaman Martir Edirnekapi di Istanbul. Sumber berbeda mengenai kelahirannya: dua kotak artikel mencantumkan tahun 1889 di Biara (Bitola), yang mengikuti catatan ini, tetapi pengantar dan kategori artikel Turki mencatat tahun 1890 dan Istanbul, dan para Wikipedian juga memiliki nilai tidak terdukung tahun 1881; sehingga catatan kelahirannya diperdebatkan. {cite:wikipedia-nuri-killigil-tr} {cite:wikidata-nuri-killigil}
+## The factory and his death
+After the war Nuri settled in Istanbul and founded a weapons factory at Sütlüce. On 2 March 1949 the factory exploded, killing him. He was buried at the Edirnekapı Martyrs' Cemetery in Istanbul. The sources disagree on his birth: both articles' infoboxes give 1889 at Manastır (Bitola), which this record follows, but the Turkish article's lead and categories give 1890 and Istanbul, and Wikidata also carries an unsupported value of 1881; his birth is therefore recorded as debated. {cite:wikipedia-nuri-killigil-tr} {cite:wikidata-nuri-killigil}
 
-## Masalah agamanya
-Tidak ada sumber yang menyebutkan penasihat agama untuknya: tidak ada artikel yang disebut agama dalam teks maupun kotak, dan Wikipedian tidak memuat pernyataan agamanya. Pengabdiannya dalam formasi tertentu dan kepemimpinannya atas kekuatan bernama Jaish al-Islam adalah organisasi dan militer, bukan bukti afiliasi pribadi. Menurut aturan sumber museum, keyakinannya dicatat secara anonim. {cite:wikipedia-nuri-killigil-en} {cite:wikipedia-nuri-killigil-tr} {cite:wikidata-nuri-killigil}
+## The question of his religion
+No source consulted states a religion for him: neither article names one in text or infobox, and Wikidata carries no religion statement for him. His service with the Special Organization and his command of a force named the Army of Islam are organisational and military facts, not an attestation of personal affiliation, so under the museum's two-source rule his faith is recorded as unknown. {cite:wikipedia-nuri-killigil-en} {cite:wikipedia-nuri-killigil-tr} {cite:wikidata-nuri-killigil}
 
 ## Sources
-- Entitas sumber daya yang didefinisikan di atas, terdaftar di `data/source/`.
-- Revisi artikel ini harus diberi tanggal dan menyebutkan sumber yang mengubah setiap insiden.
+- The defined source entities cited above, recorded in `data/source/`.
+- Revisions of this article must be dated, and must name the source that changed each fact.

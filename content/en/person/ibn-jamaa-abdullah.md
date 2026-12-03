@@ -2,11 +2,11 @@
 id: person/ibn-jamaa-abdullah
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibn-jamaa-abdullah.md}
+translators:
+  - ai:swe-2
 ---
-## Ringkasan
-Majd al-Din ibn Jama'ah al-Kinani al-Maqdisi, muezzin Shafi'i dan penceramah di sekolah Al-Tamaj; seorang penulis, guru, dan penyair terkemuka, lahir di Yerusalem pada tahun 779; ia menghafal Al-Qur'an, Minhaj, dan Alfiyya. Ia belajar hukum di bawah putranya Sheikh Abu al-Abbas Ahmad al-Maqdisi, mempelajari tata bahasa di bawah putranya Sheikh Yahya, belajar madhhab dari putranya Sheikh Yahya, dan tafsir dari Sheikh Sulayman ibn Rumaytha yang berbudi luhur. Ia belajar dengan mereka dan menjadi wakil dalam khotbah — yang memberinya status baik. {cite:shadharat-dhahab}
+## Summary
+Majd al-Din Ibn Jama'a al-Kinani al-Maqdisi the Shafi'i, muezzin and khatib of the Tamaj madrasa; adib, teacher and distinguished poet, born in Jerusalem 779; he memorised the Qur'an, the Minhaj and the Alfiyya, read fiqh under his son Shaykh Abu'l-'Abbas Ahmad al-Maqdisi, grammar under his son Shaykh Yahya, took the madhhab from his son Shaykh Yahya and tafsir from Shaykh al-'Afif Sulayman ibn Rumaytha, taught alongside them and deputised in the khitaba — gaining thereby a good standing. {cite:shadharat-dhahab}
 
-## Fatwa-nya
-Sheikh al-Islam Zakariya belajar di bawah bimbingannya; ia bekerja dan menghabiskan sisa hidupnya berpuasa dan mengajar, lalu beralih dari hakim Yerusalem ke dunia mengajar. {cite:shadharat-dhahab}
+## His fatwas
+Shaykh al-Islam Zakariyya read on him; he worked and spent the rest of his life in ifta' and teaching, and was moved from the judgeship of Jerusalem to teaching. {cite:shadharat-dhahab}

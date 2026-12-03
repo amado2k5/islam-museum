@@ -1,15 +1,15 @@
 ---
 id: event/mecca-flood-865
 lang: en
-source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/mecca-flood-865.md}
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/event/mecca-flood-865.md}
 ---
 ## Overview
-Laporan "Golden Knife" menyebutkan bahwa [[place/mecca|Mekah]] Kota ini mengalami banjir besar pada Safar 865 H. {cite:shadharat-dhahab p. 313}
+The "Shadharat al-Dhahab" reports that [[place/mecca|Mecca]] was hit by a major flood in Safar 865 H. {cite:shadharat-dhahab p. 313}
 
-## Apa yang dikatakan sumber
-Teks yang tersedia tidak memberikan informasi tambahan tentang topik ini: hanya bulan, tahun, dan deskripsi banjir sebagai signifikan. Tingkat kerusakan atau jumlah korban tidak disebutkan dalam data di halaman ini dan memerlukan sumber tambahan.
+## What the source says
+The available text provides no further information on this subject: only the month, year, and description of the flood as significant. The extent of the damage or the number of victims are not mentioned in the data on this page and require an additional source.
 
-## Sejarah
-Tanggal menurut kalender Hijriyah adalah Kitab 865 H. Padanan dalam kalender Gregorian (sekitar November 1460 M) berasal dari kalender ini, tetapi tidak disebutkan dalam sumber. {cite:shadharat-dhahab p. 313}
+## Date
+The date according to the Hijri calendar is Safar 865 H. Its equivalent in the Gregorian calendar (around November 1460 AD) is derived from it, not indicated in the source. {cite:shadharat-dhahab p. 313}

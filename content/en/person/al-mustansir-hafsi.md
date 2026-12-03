@@ -2,19 +2,18 @@
 id: person/al-mustansir-hafsi
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-mustansir-hafsi.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Abu Abdullah Muhammad ibn [[person/abu-zakariya-al-hafsi|Abu Zakaria]], Al-Mustansir Billah, khalifah kedua [[polity/hafsid-dynasty|Negara Hafsid]]. {cite:tarikh-ibn-khaldun-ibar}
+Abu Abd Allah Muhammad ibn [[person/abu-zakariya-al-hafsi|Abu Zakariya]], al-Mustansir billah, the second of the caliphs of the [[polity/hafsid-dynasty|Hafsid state]]. {cite:tarikh-ibn-khaldun-ibar}
 
-## Loyalitas dan Tata Kelola
-Ia menerima kesetiaan setelah kematian ayahnya pada tahun 647 H. Ia memilih sebagai tanda frasa 'pujian dan syukur kepada Tuhan' dan memberi dirinya gelar Imam Al-Mustansir Billah, Pemimpin Orang Beriman. {cite:tarikh-ibn-khaldun-ibar}
+## Allegiance and rule
+He was given the allegiance after his father died in 647 AH. He chose as his sign the phrase of praise and thanks to God, and he titled himself the Imam al-Mustansir billah, Commander of the Faithful. {cite:tarikh-ibn-khaldun-ibar}
 
-Ibn Khaldun mengatakan bahwa Mekah memasuki panggilan Hafsid di negaranya sendiri, dan yang mulia memberinya khotbah dari mimbar. {cite:tarikh-ibn-khaldun-ibar}
+Ibn Khaldun says that Mecca entered the Hafsid call in his state, and that its sharif gave the khutba for him from the pulpits. {cite:tarikh-ibn-khaldun-ibar}
 
-## Karya dan Laporannya
-Ia membangun monumen terkenal di Tunisia, termasuk kebun Abu Fahr, yang dijelaskan oleh Ibn Khaldun. Ia membunuh pamannya al-Lihani dan Abu Ibrahim serta membawa kepala mereka kepadanya. {cite:tarikh-ibn-khaldun-ibar}
+## His works and reports
+He built well-known monuments in Tunis, among them the orchard of Abu Fihr, which Ibn Khaldun describes. He killed his two uncles al-Lihyani and Abu Ibrahim and carried their heads to him. {cite:tarikh-ibn-khaldun-ibar}
 
-## Kematiannya
-Ia meninggal pada tahun 675 H menurut tanggal paling terkenal; transformasi Gregorian berasal dari sini. {cite:tarikh-ibn-khaldun-ibar}
+## His death
+He died in 675 AH according to the best-known dates; the Gregorian conversion is derived. {cite:tarikh-ibn-khaldun-ibar}

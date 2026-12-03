@@ -2,34 +2,30 @@
 id: concept/niyaha-fiqh
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/niyaha-fiqh.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Dalam bahasa tersebut, menangis berarti menangis keras seperti ratapan, dan para ahli hukum berbeda dalam definisinya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16701}
+## Summary
+Niyaha in the lexical sense is wailing aloud, as in keening; the jurists' definitions differ. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16701}
 
-## Definisinya menurut aliran pemikiran
-Menurut Hanafi, menangis dengan ratapan untuk almarhum berarti menyebutkan perbuatan baiknya; menurut Syafi'i dan sebagian besar Maliki, meninggikan suara dengan ratapan dilakukan tanpa menangis; dan di antara Hanbali, meninggikan suara dengan ratapan dilakukan dengan suara bergema atau pidato berima. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16701}
+## Definitions by school
+For the Hanafis it is weeping with praise of the dead; for the Shafi'is and most Malikis it is raising the voice in lament, even without weeping; for the Hanbalis it is raising the voice in lament with a chanted or rhymed cry. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16701}
 
-## Kata-kata terkait
-Meratap berbeda dengan menangis, ratapan, penghiburan, dan berkabung. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16702} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16703}
+## Related terms
+Niyaha differs from weeping, elegy, condolence and the announcement of death. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16702} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16703}
 
-## Pemerintahannya
-Maliki, Shafi'i, dan Hanbal memegang larangan meratap, sementara Hanafi mengatakan bahwa ketidaksukaan mereka adalah ketidaksukaan terhadap larangan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16703}
-Di antara hadits terdapat larangan, termasuk hadis um Atiyyah tentang sumpah setia, dan hadis Aisha yang ditinggalkan di mulut wanita yang berduka. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16703} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16704} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16705}
+## Ruling
+The Malikis, Shafi'is and Hanbalis hold wailing forbidden; the Hanafis hold it disliked in the sense of forbidden. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16703}
+The prophetic prohibitions are many, among them the report of Umm Atiyya at the pledge and the report of Aisha on throwing dust into the mouths of the mourners. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16703} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16704} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16705}
 
-## Menangisi orang sakit sebelum mereka mati
-Beberapa Malik membedakan antara menangis murni dan menangis yang disertai dengan meninggikan suara atau mengatakan sesuatu yang buruk, dan mereka mengizinkan menangis sebelum mati jika tidak disertai dengan ucapan buruk. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16706}
+## Weeping over one who is dying
+Some Malikis distinguish mere weeping from weeping with raised voice or ugly words, and allow loud crying before death when no ugly words are added. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16706}
 
-## Menyiksa orang mati dengan meratap di atasnya
-Mayoritas ahli hukum berpendapat bahwa orang yang telah meninggal tidak dihukum dengan meratap untuk mereka kecuali ia telah mewariskannya, dan mereka menafsirkan apa yang telah diceritakan sebaliknya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16707} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16708} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16709}
-Kehendak untuk berduka tidak sah dan dilarang. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16709}
+## The punishment of the dead for wailing
+Most jurists hold that the dead is punished for wailing over him only if he bequeathed it; they interpret the reports to the contrary. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16707} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16708} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16709}
+A bequest to wail is void and forbidden. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16709}
 
-## Hukuman bagi pelayat
-Menurut mayoritas, imam harus menegur dan memberi ta'zir kepada pelayat itu, sementara yang lain memberi nasihat dan memberi kelegaan tanpa dipukuli. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16709} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16710}
+## Punishment of the wailing woman
+Most jurists hold that the imam must discipline a wailing woman; others counsel her and give respite without beating. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16709} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16710}
 
-## Ijarah dan Penghasilan
-Menyewa untuk melayangkan tidak sah, dan penghasilan dari itu dilarang menurut mayoritas. Hanafi mengizinkan sewa jika itu adat. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16710} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16711}
-
-## In the Encyclopedia of Islamic Content
-Kartu ratapan didefinisikan sebagai menangis dan meratap di saat bencana, bersama dengan ratapan, yaitu mencantumkan kebajikan almarhum, dan menganggapnya sebagai salah satu dosa besar serta tanda kesedihan dan ketidaksenangan atas perintah Tuhan. {cite:islamenc 114/22543}
+## Hire and earnings
+Hire for wailing is void, and its earnings are unlawful according to the majority; the Hanafis allow a fee where custom makes it expected. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16710} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16711}

@@ -2,14 +2,13 @@
 id: event/ibn-al-khatib-murder
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/ibn-al-khatib-murder.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-[[person/ibn-al-khatib|Lisan al-Din ibn al-Khatib]], wazir Ibn al-Ahmar, dibunuh di penjaranya di Granada sekitar tahun 775 H. {cite:tarikh-ibn-khaldun-ibar p. 2016}
+[[person/ibn-al-khatib|Lisan al-Din ibn al-Khatib]], vizier of Ibn al-Ahmar, was killed in his prison in Granada around 775 AH. {cite:tarikh-ibn-khaldun-ibar p. 2016}
 
-## Novel Ibn Khaldun
-Ibn Khaldun menceritakan bahwa Ibn al-Khatib mengirimnya dari penjara, meminta bantuan dan memohon. Ia berbicara atas namanya kepada para negarawan dan mengandalkan Ibn Masai, namun intervensi itu gagal. Ibn al-Khatib dibunuh di penjaranya. {cite:tarikh-ibn-khaldun-ibar p. 2016}
+## Ibn Khaldun's account
+Ibn Khaldun relates of himself that Ibn al-Khatib sent to him from his prison, calling for help and pleading. He spoke on his behalf to the men of the state and relied on Ibn Masay, but the intercession did not succeed. Ibn al-Khatib was killed in his prison. {cite:tarikh-ibn-khaldun-ibar p. 2016}
 
-## Setelah itu
-Ibn Khaldun mengatakan ia mengalami penyiksaan karena campur tangannya terhadap Ibn al-Khatib. Ia menyarankan untuk tetap tinggal di Hunayn, lalu menetap di Tlemcen, di mana ia menyebarkan pengetahuan pada tahun 776 H. {cite:tarikh-ibn-khaldun-ibar p. 2016}
+## Afterwards
+Ibn Khaldun says that he was made to suffer for having interceded for Ibn al-Khatib. He was instructed to stay at Hunayn, then settled in Tlemcen, where he spread learning in 776 AH. {cite:tarikh-ibn-khaldun-ibar p. 2016}

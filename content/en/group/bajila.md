@@ -2,13 +2,12 @@
 id: group/bajila
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/group/bajila.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Bajilah adalah suku yang condong ke Yaman. Menurut Al-Mas'udi, dikatakan bahwa Bajilah dan Khatham berasal dari Anwar bin Nizar bin Ma'ad. {cite:muruj-al-dhahab p. 431}
+Bajila is a tribe inclined towards Yemen. According to al-Mas'udi, Bajila and Khath'am are said to descend from Anmar ibn Nizar ibn Ma'add. {cite:muruj-al-dhahab p. 431}
 
-Orang-orang berbeda pendapat tentang hal ini. Beberapa menganggap mereka orang Yaman, sementara yang lain menganggap mereka keturunan Anmars yang bermigrasi ke Yaman setelah menggulingkan saudara mereka Madar. {cite:muruj-al-dhahab p. 431}
+People differ about them. Some counted them among the Yemenis, and others made them descendants of Anmar, who migrated to Yemen after he put out the eye of his brother Mudar. {cite:muruj-al-dhahab p. 431}
 
-## Dalam biografi Ibn Hisham
-Ibn Hisham menyebutkan bahwa "Qays Kibbeh Bajila" datang kepada Nabi dalam keadaan sakit, sehingga ia mengizinkan mereka menggunakan unta susunya. Setelah mereka pulih, mereka membunuh gembanya Yasar dan mengusir unta itu. [[person/kurz-ibn-jabir-al-fihri|Kurz bin Jaber]] Aku mengejar mereka, dan mereka dihukum. Lihat [[event/sariyya-of-kurz-ibn-jabir-against-the-killers-of-yasar|Narasi dan Kesamaan]]. {cite:ibn-hisham-saqqa 4/290}
+## In Ibn Hisham's biography
+Ibn Hisham mentions that "Qays Kabba of Bajila" came to the Prophet sick, and he permitted them to use his milch camels. When they recovered, they killed his shepherd Yasar and drove off the camels. [[person/kurz-ibn-jabir-al-fihri|Kurz ibn Jabir]] pursued them, and they were punished. See [[event/sariyya-of-kurz-ibn-jabir-against-the-killers-of-yasar|the account and its parallels]]. {cite:ibn-hisham-saqqa 4/290}

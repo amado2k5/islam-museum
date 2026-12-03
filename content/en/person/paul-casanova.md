@@ -2,11 +2,10 @@
 id: person/paul-casanova
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/paul-casanova.md}
+translators: [ai]
 ---
-## Ringkasan
-Paul Casanova, orientalis Prancis yang belajar bahasa dan sastra Arab di Fakultas Prancis dan kemudian di Universitas Mesir, menulis buku *Muhammad and the End of the World*. {cite:al-islam-kama-yarahu-al-urubiyyun-azhar p. 78}
+## Summary
+Paul Casanova, the French orientalist who taught Arabic language and literature at the Collège de France and then at the Egyptian University, authored *Muhammad and the End of the World*. {cite:al-islam-kama-yarahu-al-urubiyyun-azhar p. 78}
 
-## Tesisnya yang dipresentasikan oleh Ghallab
-Ghallab mengaitkan kepadanya dalam buku ini tesis bahwa Al-Qur'an berubah setelah wafatnya Nabi dan bahwa Nabi percaya Jam Itu sudah dekat; Jallab menyajikan argumennya dan membahasnya bab demi bab {cite:al-islam-kama-yarahu-al-urubiyyun-azhar p. 79}, dan di mana Casanova mengandalkan pengantar Ibn Khaldun tentang Imamat, Jallab mengomentari hal itu {cite:al-islam-kama-yarahu-al-urubiyyun-azhar p. 92} — Ini menggambarkan penyajian Djellab atas tesis penulis, bukan penilaian terhadap pria tersebut.
+## His thesis as presented by Ghallab
+Ghallab attributes to him in this book the thesis that the Qur'an was altered after the Prophet's death and that the Prophet believed the Hour was near; Ghallab lays out his arguments and discusses them chapter by chapter {cite:al-islam-kama-yarahu-al-urubiyyun-azhar p. 79}, and where Casanova draws on Ibn Khaldun's Muqaddima on the imamate, Ghallab comments on it {cite:al-islam-kama-yarahu-al-urubiyyun-azhar p. 92} — this describes Ghallab's presentation of the book's thesis, not a judgement on the man.

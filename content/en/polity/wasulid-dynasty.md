@@ -2,17 +2,16 @@
 id: polity/wasulid-dynasty
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/polity/wasulid-dynasty.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Negara Banu Wassul bin Maslan bin Abi Yazul Para raja dan wilayah Sijilmasa berasal dari Meknasa. Kota Sijilmasa didirikan pada tahun 140 H (757 M), dan negara ini berakhir pada 366 H (977 M). {cite:tarikh-ibn-khaldun-ibar p.1619-1620}
+## Overview
+The Wasulid state of the Banu Wasul ibn Musalan ibn Abi Yazul, kings of Sijilmasa and its districts, from Miknasa. Sijilmasa was founded in 140 AH (757 CE), and the state ended in 366 AH (977 CE). {cite:tarikh-ibn-khaldun-ibar p.1619-1620}
 
-## Pendirian
-Ibn Khaldun menyebutkan bahwa orang-orang Sijilmasa dekat dengan agama Safriyyah dari Kharijit. Sekitar empat puluh orang mereka berkumpul, melanggar ketaatan khalifah, dan bersekutu dengan Isa ibn Yazid al-Aswad. Mereka merebut kota Sijilmasa pada tahun 140 H. {cite:tarikh-ibn-khaldun-ibar p.1619-1620}
+## Founding
+Ibn Khaldun says that the people of the Sijilmasa lands professed the Safriyya doctrine of the Kharijites. About forty of their men gathered, broke the obedience to the caliphs, and appointed Isa ibn Yazid al-Aswad. They founded the city of Sijilmasa in 140 AH. {cite:tarikh-ibn-khaldun-ibar p.1619-1620}
 
-## Eskalasi
-Emirat tersebut berpindah ke Abu al-Qasim Samko dan putra-putranya, dan kekuasaan mereka berkembang. Mereka membangun tembok kota, pabrik, dan istana. {cite:tarikh-ibn-khaldun-ibar p.1619-1620}
+## Consolidation
+The emirate passed to Abu al-Qasim Simku and his sons, and their rule grew strong. They built the city wall, its water works and its palaces. {cite:tarikh-ibn-khaldun-ibar p.1619-1620}
 
-## Tamat
-Negara mereka bertahan hingga Khazrun ibn Falful, salah satu raja Maghrawah, menyerbu pada tahun 366 H. Pangeran mereka, al-Mu'tazz Billah, dibunuh dan merebut kota serta harta bendanya. {cite:tarikh-ibn-khaldun-ibar p.1619-1620}
+## The end
+Their state lasted until Khazrun ibn Falful, one of the kings of the Maghrawa, marched on it in 366 AH. He killed their emir al-Mu'tazz bi-Allah, and seized his land and his treasure. {cite:tarikh-ibn-khaldun-ibar p.1619-1620}

@@ -2,11 +2,10 @@
 id: place/aghathublis
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/aghathublis.md}
+translators: ["Devin (SWE-2 Medium), draft translation"]
 ---
-## Ringkasan
-Agathhoples adalah sebuah kota di tepi laut di tanah Romawi, yang disebut oleh al-Idrisi sebagai bagian dari rangkaian kota pesisir antara Amedia dan Basilico. {cite:nuzhat-al-mushtaq-2002 p.896}
+## Summary
+Aghathublis was a coastal city in the Byzantine lands, listed by al-Idrisi in the chain of seaboard towns between Aimidia and Basilico. {cite:nuzhat-al-mushtaq-2002 p.896}
 
 ## Details
-Al-Idrisi mengatur jarak sepanjang pantai laut ini, dengan mengatakan: Dari Ailogis ke kota Amidia adalah dua puluh lima mil, yang merupakan kota yang indah dan makmur dekat laut; dari sana ke kota Agathobles dua puluh lima mil; dan dari sana ke Basilico, di tepi laut, dua puluh lima mil {cite:nuzhat-al-mushtaq-2002 p.896}. Tabel yang sama terulang di bagian lain buku, mengonfirmasi bahwa dari Amediaa ke Agathhoples adalah dua puluh lima mil, dan dari Agathobles ke Basilico dua puluh lima mil {cite:nuzhat-al-mushtaq-2002 p.908}. Bagi dia, ini adalah stasiun pesisir sedang antara dua kota di pantai tersebut. Al-Idrisi tidak menambah jarak pada pengaturan ini, karena ia menganggapnya sebagai salah satu kota di pesisir tersebut yang nama dan jumlahnya ditetapkan di antara dua stasiun yang diketahui.
+Al-Idrisi orders the distances along this coast: from Ailughis to the city of Aimidia twenty-five miles, a fine, populous town near the sea; thence to Aghathublis twenty-five miles; thence to Basilico on the seashore twenty-five miles {cite:nuzhat-al-mushtaq-2002 p.896}. He repeats the same table elsewhere, confirming twenty-five miles from Aimidia to Aghathublis and twenty-five from Aghathublis to Basilico {cite:nuzhat-al-mushtaq-2002 p.908}. In his geography it stands as an intermediate coastal station between two named cities of that shore.

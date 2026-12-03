@@ -2,14 +2,13 @@
 id: concept/canon-the-wet-nurses-regimen-and-abstinence
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/canon-the-wet-nurses-regimen-and-abstinence.md}
+translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
 ---
-## Ringkasan
-Anak yang menyusui merekomendasikan olahraga sedang, makan yang baik, dan tidak pernah berhubungan seks, karena merangsang darah menstruasi, merusak bau susu, mengurangi volumenya, dan dapat menyebabkan kehamilan yang membahayakan kedua bayi {cite:canon-ibn-sina-print-v1 p.209}.
+## Summary
+Ibn Sina bids the nursing woman take moderate exercise and food of good chyme, and not to have intercourse at all, because it stirs the menstrual blood, spoils the smell of the milk and lowers its amount, and she may conceive, which harms both children {cite:canon-ibn-sina-print-v1 p.209}.
 
-## Olahraga dan Diet
-Ibu yang menyusui harus diminta untuk berolahraga secara moderat dan diberi makanan yang menghasilkan kimia yang baik {cite:canon-ibn-sina-print-v1 p.209}.
+## Exercise and food
+The nursing woman should be told to take moderate exercise and be fed with food that makes good chyme {cite:canon-ibn-sina-print-v1 p.209}.
 
-## Hubungan seksual dan kehamilan
-Anda sebaiknya tidak pernah berhubungan seks, karena itu mengaduk darah menstruasi, yang merusak bau susu dan mengurangi jumlahnya, bahkan Anda mungkin ditoleransi, yang sangat merugikan kedua anak: untuk bayi karena sebagian kecil susu diubah untuk memberi makan janin, dan untuk janin karena menerima sedikit makanan karena bayi lain membutuhkan susu {cite:canon-ibn-sina-print-v1 pp.209-210}.
+## Intercourse and pregnancy
+She should not have intercourse at all, for it stirs her menstrual blood, which spoils the smell of the milk and reduces its quantity, and she may even conceive, with great harm to both children: to the nursling because the fine part of the milk turns to feeding the embryo, and to the embryo because it gets little food, as the other needs the milk {cite:canon-ibn-sina-print-v1 pp.209-210}.

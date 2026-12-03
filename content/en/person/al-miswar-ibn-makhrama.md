@@ -2,23 +2,19 @@
 id: person/al-miswar-ibn-makhrama
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-miswar-ibn-makhrama.md}
+translators: ["Devin (SWE-2), draft translation"]
 ---
 
-## Ringkasan
-[[person/al-miswar-ibn-makhrama|Al-Maswar bin Makhrama]] bin Nawfal al-Zuhri, yang dikenal sebagai Abu Abd al-Rahman, dan ibunya Atikah bint Awf adalah saudara perempuan dari [[person/abd-al-rahman-ibn-awf|Abd al-Rahman ibn Awf]] Saya memeluk Islam dan bermigrasi {cite:ibn-hajar-isaba p.1415}.
+## Summary
+[[person/al-miswar-ibn-makhrama|Al-Miswar ibn Makhrama]] ibn Nawfal al-Zuhri, kunya Abu Abd al-Rahman; his mother Atika bint Awf, sister of [[person/abd-al-rahman-ibn-awf|Abd al-Rahman ibn Awf]], who became Muslim and emigrated {cite:ibn-hajar-isaba p. 1415}.
 
-## Kelahiran dan kebersamaannya
-Yahya ibn Bukayr berkata: Ia lahir dua tahun setelah Hijrah, dan tiba di Madinah di Dhu al-Hijjah setelah penaklukan pada tahun ke-8 H, ketika ia masih anak laki-laki berusia enam tahun {cite:ibn-hajar-isaba p.1415}. Al-Baghawi berkata: Ia menghafal hadis dari Nabi, dan hadis dari Nabi dalam khutbah Ali bint Abi Jahl dalam dua Syahi dan lainnya {cite:ibn-hajar-isaba p.1415}.
+## His birth and companionship
+Yahya ibn Bukayr said he was born two years after the hijra and came to Medina in Dhu al-Hijja after the conquest, year 8 AH, a blooming lad of six {cite:ibn-hajar-isaba p. 1415}. Al-Baghawi said he preserved hadiths from the Prophet — his hadith from the Prophet on the betrothal of Aliya bint Abi Jahl is in the two Sahihs and elsewhere {cite:ibn-hajar-isaba p. 1415}.
 
-Dalam beberapa rantai transmisi dengan Muslim: "Saya mendengar Nabi saat saya bermimpi," yang menunjukkan bahwa dia lahir sebelum Hijrah, tetapi para ulama setuju bahwa dia lahir setelahnya; beberapa menafsirkan bahwa "muhtalim" berasal dari bentuk 'halm' dengan kasra, bukan al-hilm dengan damma, yang berarti dia rasional dan tepat {cite:ibn-hajar-isaba p.1415}.
+In one of Muslim's chains it reads: "I heard the Prophet while I was a man of wet dreams" — pointing to birth before the hijra; but the scholars are unanimous he was born after it, some explaining "muhtalim" as from hilm with kasra, not hukm with damma — meaning he was discerning and retentive {cite:ibn-hajar-isaba p. 1415}.
 
-## Beritanya
-Mus'ab berkata: Ia dulu setia kepada Umar ibn al-Khattab, dan Al-Zubayr berkata: Ia termasuk di antara orang-orang yang berbudi dan beragama {cite:ibn-hajar-isaba p.1415}. Ia bersama pamannya Abdul Rahman bin Awf pada malam-malam konsultasi dan menghafal hal-hal darinya, lalu bersama Ibn al-Zubayr {cite:ibn-hajar-isaba p.1415}.
+## His affairs
+Mus'ab said he kept close to Umar ibn al-Khattab; al-Zubayr said he was of the people of merit and religion. He was with his uncle Abd al-Rahman ibn Awf on the nights of the shura and preserved things from him, then was with Ibn al-Zubayr {cite:ibn-hajar-isaba p. 1415}.
 
-## Kematiannya
-Selama pengepungan pertama, ia terkena batu ketapel saat sedang berdoa, tinggal selama lima hari, dan meninggal pada hari Yazid ibn Muawiyah diperingati pada tahun 64 H, seperti yang dikatakan Yahya ibn Bukayr dan Abu Mushir {cite:ibn-hajar-isaba p.1415}. Al-Tabari mengutip Ibn Ma'in yang mengatakan ia meninggal pada tahun 73 H. Ibn Hajar membantah hal ini sebagai kesalahan karena para ulama sepakat bahwa ia meninggal selama pengepungan Ibn al-Zubayr I. Adapun pengepungan al-Hajjaj pada tahun 73 H, pengepungan tersebut tidak bertahan pada zamannya {cite:ibn-hajar-isaba p.1415}.
-
-## In the Encyclopedia of Islamic Content
-Kartu tersebut menyebutkan bahwa ia adalah seorang Qurayshi Zuhri yang memiliki teman, narasi, dan termasuk di antara sahabat muda seperti al-Nu'man ibn Bashir dan Ibn al-Zubayr. Ia biasa berpegang pada Umar dan menghafal darinya. Ia lahir di Mekah dua tahun setelah Hijra dan meninggal di sana {cite:islamenc 108/10265}.
+## His death
+In the first siege a mangonel stone struck him while he prayed; he lingered five days and died the day the news of Yazid ibn Mu'awiya's death came, year 64 AH, per Yahya ibn Bukayr and Abu Mushar {cite:ibn-hajar-isaba p. 1415}. Al-Tabari quotes Ibn Ma'in that he died in 73 AH, which Ibn Hajar rebuts as an error: the scholars agreed he died in the first siege of Ibn al-Zubayr, whereas al-Hajjaj's siege of 73 AH — al-Miswar did not live to its time {cite:ibn-hajar-isaba p. 1415}.

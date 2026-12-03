@@ -2,13 +2,12 @@
 id: person/badi-al-zaman-al-hamadhani
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/badi-al-zaman-al-hamadhani.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Abu al-Fadl Ahmad ibn al-Husayn, dikenal sebagai Bada' al-Zaman al-Hamadani, penulis "Maqamat" dan al-Rasa'il. "Shadrat al-Dhahab" menggambarkannya sebagai penyair yang fasih dan hebat, dan mengatakan bahwa al-Hariri mengikuti maqamat-nya. {cite:shadharat-dhahab p.158-159}
+Abu al-Fadl Ahmad ibn al-Husayn, known as Badi' al-Zaman al-Hamadhani, author of the "Maqamat" and of letters. "Shadharat al-Dhahab" describes him as eloquent and an excellent poet, and says that al-Hariri followed him in his maqamat. {cite:shadharat-dhahab p.158-159}
 
-Ia meninggal di Herat pada hari Jumat, tanggal sebelas Jumada al-Akhirah 398 H. Laporan tersebut menyebutkan ia diracun, dan juga dikatakan bahwa ia mengalami stroke dan segera dimakamkan. {cite:shadharat-dhahab p.158-159}
+He died in Herat on Friday, the eleventh of Jumada al-Akhira 398 AH. The report says that he was poisoned, and it is also said that he was struck by a stroke and buried quickly. {cite:shadharat-dhahab p.158-159}
 
 ## Works in the OpenITI corpus
-Suite OpenITI berisi dua karya di bawah ID penulis 0398BadicZamanHamadhani, termasuk: Diwan; Maqamat. {cite:openiti-corpus 0398BadicZamanHamadhani}
+The OpenITI corpus holds 2 works under the author identifier 0398BadicZamanHamadhani, among them: Diwan; Maqamat. {cite:openiti-corpus 0398BadicZamanHamadhani}

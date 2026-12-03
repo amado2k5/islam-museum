@@ -2,22 +2,21 @@
 id: work/fatwa-aliftaa-jo-eye-drops-while-fasting
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/fatwa-aliftaa-jo-eye-drops-while-fasting.md}
+translators: []
 ---
 
-## Ringkasan
+## Summary
 
-Pertanyaan tentang penggunaan tetes mata saat puasa, di mana [[group/general-iftaa-department-jordan|Administrasi Penjualan Umum di Yordania]] Dia menjawab bahwa itu tidak membatalkan puasa, meskipun orang yang berpuasa merasakannya di tenggorokannya. {cite:aliftaa-jo fatwa 4117}
+A question about using eye drops while fasting, in which [[group/general-iftaa-department-jordan|Jordan's General Iftaa Department]] answered that they do not invalidate the fast, even if the fasting person tastes them in the throat. {cite:aliftaa-jo fatwa 4117}
 
 ## The question
 
-Penanya menanyakan tentang aturan tetes mata untuk orang yang berpuasa. {cite:aliftaa-jo fatwa 4117}
+The questioner asked about the ruling on eye drops for someone who is fasting. {cite:aliftaa-jo fatwa 4117}
 
 ## The answer
 
-Administrasi tersebut menjawab bahwa tetes mata tidak membatalkan puasa, bahkan jika orang yang puasa merasakannya di tenggorokan. {cite:aliftaa-jo fatwa 4117} Dijelaskan bahwa mata bukanlah saluran terbuka ke tubuh (rongga). {cite:aliftaa-jo fatwa 4117}
+The Department answered that eye drops do not invalidate the fast, even if the fasting person tastes them in the throat. {cite:aliftaa-jo fatwa 4117} It explained that the eye is not an open passage to the body's interior (al-jawf). {cite:aliftaa-jo fatwa 4117}
 
 ## About this record
 
-Departemen Fatwa Umum di Yordania menerbitkan fatwa ini dalam aliftaa.jo No. 4117, tertanggal 27 Januari 2026. {cite:aliftaa-jo fatwa 4117} Museum mencatat teks ini sebagai dokumen sejarah yang dikaitkan dengan badan atau cendekiawan yang menerbitkannya; tidak ada putusan khusus yang dikeluarkan mengenainya.
+Jordan's General Iftaa Department published this fatwa on aliftaa.jo as no. 4117, dated 27 January 2026. {cite:aliftaa-jo fatwa 4117} The museum records this text as a historical document attributed to the body or scholar that issued it; it issues no ruling of its own.

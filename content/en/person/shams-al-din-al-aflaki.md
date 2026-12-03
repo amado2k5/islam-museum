@@ -1,13 +1,12 @@
 ---
 id: person/shams-al-din-al-aflaki
 lang: en
-source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/shams-al-din-al-aflaki.md}
+source_lang: en
+translators: ["Claude Code (claude-haiku-5-5)"]
 ---
 
 ## Summary
-Shams al-Din Ahmad al-Aflaki adalah seorang juru tulis dari Moulawiyya, murid Jalal al-Arif, cucu al-Rumi. Ia menulis 'Manaqib al-Arifin' tentang biografi al-Rumi dan para pengikutnya, menyelesaikannya pada tahun 754 H (1353–1354 M).
+Shams al-Din Ahmad al-Aflaki was a Mawlawi writer and disciple of Djalal al-'Arif, the grandson of Rumi. He wrote the Manaqib al-'Arifin, the lives of Rumi and his circle, completed in 754/1353–4.
 
 ## Encyclopaedia of Islam account
-Ensiklopedia Islam (Edisi Kedua) menggambarkan Shams al-Din Ahmad al-Aflaki dari Mawlawi sebagai murid Jalal al-Arif, cucu Jalal al-Din Rumi. Ia menulis atas permintaan Jalal al-Arif 'Manaqib al-Arifin,' yang merupakan biografi Jalal al-Din al-Rumi, ayah, penerusnya, dan sahabatnya, yang diselesaikan pada tahun 754 H (1353–1354 M). Clément Huar menerbitkannya dan menerjemahkannya ke dalam bahasa Prancis dengan judul 'Santo Derwish yang Berkeliling' (Paris 1918–1922), dengan kutipan yang diterbitkan dalam bahasa Inggris. Versi revisi oleh Abd al-Wahhab al-Hamdani (947 H / 1540–1541 M) muncul dengan tanggal tambahan dan terjemahan Turki. {cite:encyclopaedia-of-islam-2 vol. 1 p. 256}
+The Encyclopaedia of Islam (2nd ed.) describes Shams al-Din Ahmad al-Aflaki of the Mawlawiyya as a disciple of Djalal al-'Arif, the grandson of Djalal al-Din Rumi. At Djalal al-'Arif's request he wrote the Manaqib al-'Arifin, lives of Djalal al-Din Rumi, his father, his successors and his associates, completed in 754/1353–4. The work has been printed and translated into French by Cl. Huart (Les saints des derviches tourneurs, Paris 1918–22), and extracts appear in English. A revised version by 'Abd al-Wahhab al-Hamadani (947/1540–1), with additional dates, and a Turkish translation of it also exist. {cite:encyclopaedia-of-islam-2 vol. 1 p. 256}

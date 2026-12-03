@@ -2,11 +2,10 @@
 id: place/ardakan
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/ardakan.md}
+translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
 ---
 ## Overview
-Ardakan adalah sebuah kota di Provinsi Yazd di Iran, dan telah terdaftar oleh Institut Arkeologi Jerman sebagai tempat penduduk. {cite:idai-gazetteer 2110655}
+Ardakan is a city in Yazd Province in Iran, recorded by the German Archaeological Institute as a populated place. {cite:idai-gazetteer 2110655}
 
 ## In the iDAI.gazetteer
-Situs web iDAI.gazetteer, yang berafiliasi dengan Institut Arkeologi Jerman, mencantumkan tempat ini dengan nomor 2110655 dengan nama pilihan 'Ardakan' (dalam bahasa Persia), diklasifikasikan sebagai tempat berpenduduk; induk dalam hierarki adalah unit administratif Gubernur Yazd. Di antara nama-nama yang tercatat sebagai 'Ardakan' adalah 'Ardakan' dan 'Ardakan'. Catatan Jerman menambahkan 'bei Schiraz' dekat Shiraz, dan entri tersebut menghubungkan tempat ini dengan nama geografis nomor 143073 dan pengenal dari basis data Arashni. {cite:idai-gazetteer 2110655}
+The iDAI.gazetteer of the German Archaeological Institute lists this place under no. 2110655 with the preferred name «Ardakān» (Persian), classed as a populated place; its parent in the hierarchy is the administrative unit Yazd Province. Among the names it records are «Ardakan», «اردکان» and «Ardekan». A German note adds «bei Schiraz», near Shiraz, and the entry links the place to GeoNames no. 143073 and to two identifiers of the Arachne database. {cite:idai-gazetteer 2110655}

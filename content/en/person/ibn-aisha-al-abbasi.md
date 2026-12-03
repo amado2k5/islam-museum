@@ -2,15 +2,14 @@
 id: person/ibn-aisha-al-abbasi
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibn-aisha-al-abbasi.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
 ## Overview
-Ibrahim ibn Muhammad ibn Abd al-Wahhab ibn Ibrahim al-Imam, keturunan al-Abbas ibn Abd al-Muttalib. Al-Mas'udi menggambarkannya sebagai saudara al-Sifa dan al-Mansur. Al-Ma'mun menunggang kuda ke penjara al-Mutahaffaz pada malam hari dan membunuhnya pada tahun 209 H. Muhammad ibn Ibrahim al-Afriki juga dibunuh bersamanya. {cite:muruj-al-dhahab p.428}
+Ibrahim ibn Muhammad ibn Abd al-Wahhab ibn Ibrahim al-Imam, of the descendants of al-Abbas ibn Abd al-Muttalib. Al-Mas'udi describes him as a brother of al-Saffah and al-Mansur. Al-Ma'mun rode to him at night to the al-Mutbaq prison and killed him in 209 AH; Muhammad ibn Ibrahim al-Afriqi was killed with him. {cite:muruj-al-dhahab p.428}
 
-## Baja
-Al-Mas'udi mengatakan bahwa ia adalah Abbasiyah pertama yang disalibkan dalam Islam. {cite:muruj-al-dhahab p.428}
+## Crucifixion
+Al-Mas'udi says he was the first Abbasid to be crucified in Islam. {cite:muruj-al-dhahab p.428}
 
-## Apa yang tidak disebutkan di sini
-Garis keturunannya, seperti yang disebutkan dalam riwayat, memerlukan sumber tambahan, karena rumusan menyebutnya saudara Safa dan Al-Mansur, serta menempatkannya sebagai keturunan Imam Ibrahim.
+## What is not stated here
+His lineage as given in the report needs an additional source, since the wording calls him a brother of al-Saffah and al-Mansur while also placing him among the descendants of Imam Ibrahim.

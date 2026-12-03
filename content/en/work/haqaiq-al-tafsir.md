@@ -2,17 +2,22 @@
 id: work/haqaiq-al-tafsir
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/haqaiq-al-tafsir.md}
+translators: ["Claude Code (OCR-harvest worker G), translation from the Arabic"]
+status:
+  review: published
+provenance:
+  generated_by: "Claude Code (OCR-harvest worker G)"
+  model: claude-opus-5-5
+  run: ocr-harvest-2026-11-04
+  source: "source/tabaqat-sufiyya-sulami-khanji-1986 pp. 34, 43-44, 48"
 ---
-## Ringkasan
-"Haqaiq al-Tafsir" adalah sebuah buku yang disusun di dalamnya [[person/al-sulami|Abu Abd al-Rahman al-Sulami]] Pernyataan Sufi dalam Memahami Al-Qur'an. Dan ini dipertimbangkan oleh seorang peneliti [[work/tabaqat-al-sufiyya-sulami|Kelas Sufi]] Buku pertama dari tiga buku utama Al-Sulami disimpulkan dari Abu Hamid al-Isfarayini untuk dipertimbangkan saat ia memasuki Baghdad. {cite:tabaqat-sufiyya-sulami-khanji-1986 p. 48} Disebutkan bahwa awalnya adalah 'Segala puji bagi Allah yang telah menganugerahkan kepada umat kebenaran rahasia khusus rahasia-Nya,' dan banyak manuskrip yang ada dari sana, termasuk dua di Perpustakaan Nasional Mesir, yang salinannya selesai pada tahun 1270 H dan 1271 H. {cite:tabaqat-sufiyya-sulami-khanji-1986 p. 34}
+## Summary
+Haqa'iq al-Tafsir ("The Realities of Interpretation") is a book in which [[person/al-sulami|Abu 'Abd al-Rahman al-Sulami]] gathered the Sufis' sayings on understanding the Qur'an. The editor of [[work/tabaqat-al-sufiyya-sulami|Tabaqat al-Sufiyya]] counts it the first of al-Sulami's three major books, citing the fact that Abu Hamid al-Isfara'ini asked to see it when al-Sulami came to Baghdad. {cite:tabaqat-sufiyya-sulami-khanji-1986 p. 48} He gives its opening words, "Praise be to God, who singled out the people of realities for the special secrets", and says many manuscripts survive, among them two in the Egyptian National Library copied in 1270 and 1271 AH. {cite:tabaqat-sufiyya-sulami-khanji-1986 p. 34}
 
-## Perselisihan tentang hal itu
-Editor mengatakan bahwa sebelum Al-Sulami, para Sufi memiliki pandangan tentang pemahaman Al-Qur'an yang berbeda dari pandangan umum di kalangan ulama umum. Al-Sulami mengumpulkannya dalam buku ini "tanpa mengaitkannya dengan dasar ilmiah yang mendasar," dan pembaca tidak menemukan pendapat khusus tentang Al-Sulami di dalamnya. {cite:tabaqat-sufiyya-sulami-khanji-1986 p. 43}
+## The dispute over it
+The editor says that before al-Sulami the Sufis had views on understanding the Qur'an that differed from those current among scholars generally, and that al-Sulami gathered them in this book "without tracing that to any foundation of knowledge"; the reader finds no opinion of al-Sulami's own in it. {cite:tabaqat-sufiyya-sulami-khanji-1986 p. 43}
 
-- **Posisi kritis (dari ulama Ahl al-Sunnah):** Al-Muhaqqiq mengutip Al-Wahidi berkata: "Jika ia percaya itu adalah tafsir, maka ia telah tidak percaya," dan dari Al-Dhahabi bahwa itu mengandung "hal-hal yang sama sekali tidak diperbolehkan, beberapa imam menganggap itu murtad Batiniyah, sementara yang lain menganggapnya mistisisme dan kebenaran," dan ia menganggapnya "ketidakjujuran dan kebohongan," dan dari Al-Suyuti bahwa itu adalah interpretasi yang "tidak terpuji." {cite:tabaqat-sufiyya-sulami-khanji-1986 p. 43}
-- **Posisi Editor:** Nur al-Din Shreiba percaya bahwa buku ini terbatas pada interpretasi oleh para Sufi 'sebagaimana kata-katanya' tersirat, dan bahwa penyampai ketidakpercayaan bukanlah orang kafir, karena kampanye al-Wahidi dianggap sebagai 'kampanye yang tidak adil'; ia mendukung penerimaannya di kalangan beberapa ulama dengan mengatakan bahwa al-Isfarayini ingin mendengarnya dan mendirikan mimbar untuknya. {cite:tabaqat-sufiyya-sulami-khanji-1986 p. 44}
+- **The critical position (Sunni scholars):** the editor quotes al-Wahidi: "If he believed that this is tafsir, he has disbelieved"; al-Dhahabi: it contains "things that are in no way permissible, which some imams counted as Batini heresy and others counted as gnosis and reality", and he regarded its contents as "nonsense and Qarmatism"; and al-Suyuti, who called it an "unpraiseworthy" tafsir. {cite:tabaqat-sufiyya-sulami-khanji-1986 p. 43}
+- **The editor's position:** Nur al-Din Shurayba holds that the book confines itself to Sufi interpretations "from which the outward sense of the words shies away", that one who reports unbelief is not an unbeliever, and so al-Wahidi's attack is "an unjust attack"; he cites as evidence of its acceptance among leading scholars that al-Isfara'ini wished to hear it read and a pulpit was set up for it. {cite:tabaqat-sufiyya-sulami-khanji-1986 p. 44}
 
-Museum tidak mendukung kedua posisi tersebut.
+The museum does not decide between the two positions.

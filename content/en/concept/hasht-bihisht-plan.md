@@ -2,15 +2,20 @@
 id: concept/hasht-bihisht-plan
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/hasht-bihisht-plan.md}
+translators: ["Claude Code (OCR-harvest worker H), translation"]
+status:
+  review: published
+provenance:
+  generated_by: "Claude Code (OCR-harvest worker H)"
+  model: claude-opus-5-5
+  run: ocr-harvest-2026-11-04
+  source: "source/rezavi-iranian-influence-indian-architecture-2002, pp. 138-139"
 ---
-## Definisi
-'Rencana Hasht Behesht', yang juga dikenal sebagai rencana 9 garis, adalah pembagian dari sebuah denah segi delapan yang sebagian besar tidak beraturan (persegi miring sudut yang disebut 'Baghdadi oktagon') dengan empat garis yang berpotongan menjadi sembilan bagian: sebuah ruangan berkubah oktagonal di tengah, aula terbuka persegi panjang di sisi-sisinya, dan ruang segi delapan dengan dua lantai di sudut-sudutnya. Denah ini memberikan bangunan simetri radial, diperkuat oleh koridor aksial dan diagonal yang menghubungkan sembilan ruang tersebut. {cite:rezavi-iranian-influence-indian-architecture-2002 p.138}
+## Definition
+The hasht bihisht plan, also called the nine-part plan, divides a usually irregular octagon (a chamfered square, the *musamman-i baghdadi*) by four crossing lines into nine units: a domed octagonal chamber in the centre, open rectangular halls on the sides, and double-storeyed vaulted octagonal chambers at the corners. It gave buildings a radial symmetry, stressed further by axial and diagonal passages linking the nine chambers. {cite:rezavi-iranian-influence-indian-architecture-2002 p.138}
 
-## Asal-usul Timuridnya
-Di antara contoh Timuridnya adalah [[person/syed-ali-nadeem-rezavi|Radavi]] Makam Abu Nasr Parsa di Balkh (sekitar 1460 M), Ashratkhaneh di Samarkand (1464 M), dan makam Sharif Abdullah di Herat (1487 M). Pengaruh langsung makam Abu Nasr muncul di empat tempat suci Mughal: Sabz Burj dan Kubah Nili dekat makam Humayun (sekitar 1530–1540 M), makam Afsarwala di Delhi (1660-an), dan makam Shamshir Khan di Bethala (1588–1589 M). {cite:rezavi-iranian-influence-indian-architecture-2002 p.138}
+## Timurid origins
+[[person/syed-ali-nadeem-rezavi|Rezavi]] gives as Timurid examples the tomb of Abu Nasr Parsa at Balkh (c. 1460), the Ishratkhana at Samarqand (1464) and the tomb of Sharif Abdullah at Herat (1487). The Abu Nasr tomb directly influenced four Mughal tombs: the Sabz Burj and Nili Gumbad near Humayun's tomb (c. 1530-40), the Afsarwala tomb at Delhi (1560s) and the tomb of Shamsher Khan at Batala (1588-89). {cite:rezavi-iranian-influence-indian-architecture-2002 p.138}
 
-## Puncak Mongolnya
-Hal paling terkenal dibangun di atasnya [[building/humayun-tomb|Makam Humayun]] Di Delhi dan Taj Mahal di Accra; mahkota adalah Baghdad berbentuk segi delapan tunggal dengan denah sembilan skala, menggabungkan gaya Iran dengan elemen lokal. Contohnya termasuk makam Anarkali di Lahore, makam oktagonal reguler dari era Akbar seperti makam Shah Quli Khan di Narnol, serta paviliun yang lebih besar di Benteng Ajmer dan Buland Darwaza di Fatehpur Sikri. {cite:rezavi-iranian-influence-indian-architecture-2002 p.138} {cite:rezavi-iranian-influence-indian-architecture-2002 p.139}
+## Mughal culmination
+The most famous buildings on this plan are [[building/humayun-tomb|Humayun's tomb]] at Delhi and the Taj Mahal at Agra; the Taj is a single Baghdadi octagon on the nine-part plan, where Iranian planning is coupled with indigenous forms. Other examples are the tomb of Anarkali at Lahore and regular octagonal tombs of Akbar's reign such as that of Shah Quli Khan at Narnaul; the plan was also applied to Akbar's pavilion in Ajmer Fort and to the Buland Darwaza at Fathpur Sikri. {cite:rezavi-iranian-influence-indian-architecture-2002 p.138} {cite:rezavi-iranian-influence-indian-architecture-2002 p.139}

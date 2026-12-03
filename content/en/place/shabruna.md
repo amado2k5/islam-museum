@@ -2,14 +2,13 @@
 id: place/shabruna
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/shabruna.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Chobrouna adalah kota besar dan mulia dengan air melimpah dan pertanian, ramai dengan pasar dan jalanan. Rumah-rumahnya tinggi dan taman-tamannya juga tinggi. Kota ini terletak di tanah subur, dan berjarak dua puluh mil dari sungai. {cite:nuzhat-al-mushtaq-2002 p. 877}
+## Overview
+Shabruna is a large, splendid city with plentiful water and farmland, thriving markets and streets, tall houses and lofty promenades, on level fertile ground, twenty miles from the river. {cite:nuzhat-al-mushtaq-2002 p. 877}
 
 ## Distances
-Dari Chebrona ke Asterkona, basis Boamé, delapan puluh mil ke selatan, dan dari Astracona ke Chabrona, delapan puluh mil. Dari kota Jacques ke Boca ke Chabrona, enam puluh mil ke timur. {cite:nuzhat-al-mushtaq-2002 p. 877} {cite:nuzhat-al-mushtaq-2002 p. 878} Dari Chobrona ke Wayana ke selatan, empat puluh mil. {cite:nuzhat-al-mushtaq-2002 p. 877} Di halaman berikutnya, jarak dari Basso ke Chobrona berada di antara timur dan selatan. {cite:nuzhat-al-mushtaq-2002 p. 878}
+From Shabruna to Astarkuna, the capital of the land of Buwamiya (Bohemia), is eighty miles to the south, and the same from Astarkuna back to Shabruna. From the city of Jik Lbuqa to Shabruna is sixty miles east. {cite:nuzhat-al-mushtaq-2002 p. 877} {cite:nuzhat-al-mushtaq-2002 p. 878} From Shabruna south to Wiyana is forty miles. {cite:nuzhat-al-mushtaq-2002 p. 877} The next page gives eighty miles from Basu to Shabruna, between east and south. {cite:nuzhat-al-mushtaq-2002 p. 878}
 
-## Catatan
-Ejaan nama kota berubah dalam manuskrip buku (Shubruna, Shirona, Sharouta, Sharufa), dan halaman-halamannya tidak memberikan definisi modern untuk nama tersebut, sehingga catatan ini tidak memberikan definisi.
+## Note
+The name is written differently in the manuscripts (Shabruna, Shiruna, Shruta, Shrufa), and the pages give no modern identification, so this entry offers none.

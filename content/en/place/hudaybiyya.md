@@ -2,27 +2,23 @@
 id: place/hudaybiyya
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/hudaybiyya.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation", "Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation of the Yaqut sections"]
 ---
-## Ringkasan
-Hudaybiyyah terletak di perbatasan Masjid Agung di Mekah, di mana perjanjian damai dibuat antara Muslim dan Quraisy pada tahun 628 M. {cite:geonames-gazetteer}
+## Overview
+Al-Hudaybiyya is a place on the boundary of the sacred precinct of Mecca, where the peace agreement between the Muslims and Quraysh was concluded in 628 CE. {cite:geonames-gazetteer}
 
-Perkiraan lokasinya: Wilayah ini dikenal sebagai wilayah Al-Shumaisi di sebelah barat Mekah, dan kecocokan terdekat dalam kamus geografis berjarak sekitar 14 kilometer. Sumber tambahan diperlukan untuk laporan sejarah.
+Its location is approximate: it is identified with the Shumaysi area west of Mecca, and the nearest match in the gazetteer is about 14 kilometres away. An additional source is needed for the historical account.
 
 ## In Yaqut's Mu'jam al-buldan
-Yaqut menggambarkan Hudaybiyyah sebagai desa berukuran sedang, bukan besar, dan mengatakan bahwa namanya diambil dari sebuah sumur di sana dekat masjid pohon tempat Nabi bersumpah setia. Ia mengutip al-Khattabi dalam pernyataan lain Amali, bahwa sumur itu diambil dari pohon bungkuk yang ada di tempat itu, dan dalam hadis disebutkan bahwa itu adalah sumur. {cite:mujam-al-buldan-sader-1995 2 p.229}
+Yaqut describes al-Hudaybiyya as a medium-sized village, not a large one, and says it was named after a well there beside the mosque of the tree under which the Prophet received the pledge. He quotes al-Khattabi in his Amali for another explanation, that it was named after a crooked tree that stood on the spot, and he notes that a hadith calls it a well. {cite:mujam-al-buldan-sader-1995 2 p.229}
 
-Yaqut melaporkan perbedaan pendapat mengenai ejaan nama yang benar: Al-Shafi'i melaporkan bahwa pandangan yang benar adalah menekankan ya' dari Hudaybiyyah dan melembutkan 'Ja'ranah, dan siapa pun yang menetapkan petir itu secara keliru. Ia menambahkan pendapat lain bahwa keduanya benar, karena rakyat Madinah menekankannya, sementara rakyat Irak meringankannya. {cite:mujam-al-buldan-sader-1995 2 p.229}
+Yaqut sets out the disagreement over how the name is pronounced. He reports from al-Shafi'i that the correct form doubles the y of al-Hudaybiyya and lightens al-Ji'rana, and that whoever insisted on the lighter form was wrong; he adds another view that both are right, since the people of Medina stress it and the people of Iraq lighten it. {cite:mujam-al-buldan-sader-1995 2 p.229}
 
-Mengenai jarak, ia mengatakan ada satu tahap antara Haram dan Mekah, dan sembilan tahap antara Masjid dan Madinah. Disebutkan bahwa beberapa berada di halaman dan beberapa di Haram, dan lebih jauh dari Rumah, bukan dari panjang atau lebar Haram tetapi di sudut yang serupa. Oleh karena itu, jarak antara Masjid Suci dan Masjid Suci lebih dari sehari, dan Malik ibn Anas percaya bahwa semua itu adalah bagian dari Haram. {cite:mujam-al-buldan-sader-1995 2 p.229} {cite:mujam-al-buldan-sader-1995 2 p.230}
+On distance he says that it is one stage from Mecca and nine stages from Medina. He writes that part of it lies in the profane land and part in the sacred precinct, that it is the farthest point of the profane land from the House, and that it sits at a kind of corner of the precinct rather than along its length or breadth, which is why it is more than a day from the Sacred Mosque; Malik ibn Anas, he adds, holds that all of it belongs to the precinct. {cite:mujam-al-buldan-sader-1995 2 p.229} {cite:mujam-al-buldan-sader-1995 2 p.230}
 
-Diceritakan dari Muhammad ibn Musa al-Khwarizmi bahwa Nabi melaksanakan Umrah Hudaybiyyah dan menenangkan para musyrik setelah lima tahun sepuluh bulan sejak Hijrah. {cite:mujam-al-buldan-sader-1995 2 p.230}
+He quotes Muhammad ibn Musa al-Khwarizmi that the Prophet made the lesser pilgrimage of al-Hudaybiyya and agreed a truce with the polytheists when five years and ten months of the Hijra had passed. {cite:mujam-al-buldan-sader-1995 2 p.230}
 
-Dalam bagian lain dari buku, Yaqut melaporkan bahwa unta betina Rasul Allah diberkati di Thaniyat al-Marar, tempat peristirahatan Hudaybiyyah. Orang-orang mengatakan itu adalah harran, yang dijawab Yaqut bahwa itu bukan harran, dan itu bukan ciptaannya, melainkan gajah yang menjebaknya. {cite:mujam-al-buldan-sader-1995 5 p.92}
+Elsewhere in the book Yaqut gives a report that the camel of the Messenger of God knelt down at the pass of al-Mirar, which is the descent to al-Hudaybiyya. When the people said she had balked, he answered that she had not and that balking was not her nature, and that the One who held back the elephant had held her back. {cite:mujam-al-buldan-sader-1995 5 p.92}
 
 ## The museum's identification
-Catatan ini sesuai dengan Hudaybiyyah di Mu'jam al-Buldan, yang merupakan lokasi Perjanjian Hudaybiyyah. Adapun catatan yang menambahkan bahwa tempat ini dikenal sebagai wilayah Al-Shumaisi di sebelah barat Mekah dan koordinatnya perkiraan, maka diambil dari indeks geografis, bukan dari Yaqut; tidak menyebutkan Al-Shumaisi dan hanya memberikan satu tahap jarak dari Mekah.
-
-## In the Encyclopedia of Islamic Content
-Kartu Hudaybiyyah dikenal sebagai tempat di sebelah barat Mekah di jalan menuju Jeddah, disebut Al-Yum al-Shumaisi, sekitar 24 km dari Mekah. Kartu ini digambarkan sebagai desa kuno yang terkenal dengan penanda-penanda Haram yang mendefinisikan batas-batasnya. Kartu ini menyebutkan bahwa janji Ridwan dan Perjanjian Hudaybiyyah antara Muslim dan Quraiyah terjadi di sana dalam Dhu al-Qi'dah pada tahun keenam Hijrah. Nabi berkorban dan mengizinkan Umrah-nya di sana, setelah para musyrik mengusirnya dan kemudian kembali ke Madinah. Surah Al-Fath diturunkan di sana, dan diperbolehkan menggunakan Yaa kedua dari kata benda dengan shadda atau petir {cite:islamenc 103/5340}.
+This record is the al-Hudaybiyya of the Mu'jam al-buldan, the place of the Treaty of al-Hudaybiyya. The record's statement that the site is identified with the area of al-Shumaysi west of Mecca, and that its coordinates are approximate, comes from the gazetteer and not from Yaqut, who does not name al-Shumaysi and gives only a distance of one stage from Mecca.

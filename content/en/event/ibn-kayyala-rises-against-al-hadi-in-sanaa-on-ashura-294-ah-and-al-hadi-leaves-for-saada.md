@@ -1,13 +1,13 @@
 ---
 id: event/ibn-kayyala-rises-against-al-hadi-in-sanaa-on-ashura-294-ah-and-al-hadi-leaves-for-saada
 lang: en
-source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/ibn-kayyala-rises-against-al-hadi-in-sanaa-on-ashura-294-ah-and-al-hadi-leaves-for-saada.md}
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/event/ibn-kayyala-rises-against-al-hadi-in-sanaa-on-ashura-294-ah-and-al-hadi-leaves-for-saada.md}
 ---
 
 ## Overview
-Pada hari Ashura 294 H, Ibn Kayali berkumpul melawan al-Hadi di Sana'a. al-Hadi tidak melawannya dan meninggalkan Madinah menuju Sa'dah, sementara Ibn Kayyali tetap di Sana'a.
+On the day of Ashura, 294 H, Ibn Kayyala mobilized against al-Hadi in Sanaa. Al-Hadi did not confront him and left the city for Sa'da, and Ibn Kayyala remained in Sanaa.
 
 ## Detail
-Kitab ini menempatkan Asad ibn Abi Ya'four jauh di wilayah Hamdan, di mana ia bertahan selama perang, pada hari Ashura 294 H, mobilisasi Ibn Kayyali melawan al-Hadi di Sana'a. Al-Hadi tidak melawannya; ia meninggalkan Madinah menuju Sa'da, dan Ibn al-Kayyali tetap di sana. Tahun yang digunakan adalah 294 H, seperti yang tertera di halaman. Tanggal-tanggal yang digunakan dalam kitab ini adalah tanggal Hijriah.
+The book places Asad ibn Abi Ya'fur far away, in the Hamdan region, where he stayed in Warwar, at the time when, on the day of Ashura, 294 H, Ibn Kayyala mobilized against al-Hadi in Sanaa. Al-Hadi did not confront him; he left the city for Sa'da and Ibn Kayyala stayed there. The year is 294 H, as indicated on the page. The dates used in the book are Hijri dates.

@@ -2,17 +2,16 @@
 id: person/hisham-ibn-abi-hudhayfa
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/hisham-ibn-abi-hudhayfa.md}
+translators: ["Devin (SWE-2), draft translation"]
 ---
-## Ringkasan
-Dari Banu Makhzum, yang disebutkan oleh Ibn Ishaq dalam migrasi ke Abyssinia; dan Ibn Abd al-Barr menyebutkan di pinggir editor bahwa al-Waqidi berkata: 'Hashim ibn Abi Hudhayfah.' {cite:ibn-hisham-saqqa 4/7}
+## Summary
+Of Banu Makhzum; Ibn Ishaq names him among the Abyssinian emigrants — and in the editors' note Ibn Abd al-Barr mentions al-Waqidi's saying "Hashim ibn Abi Hudhayfa". {cite:ibn-hisham-saqqa 4/7}
 
 ## In the Abyssinian emigrants chapter
-Ibn Ishaq, anggota ketiga dari tiga anggota Banu Makhzum, menyebutnya dalam 'Sa'ir al-Muhajirat al-Abyssinia' sebagai 'Hisham ibn Abi Hudhayfah ibn al-Mughira.' {cite:ibn-hisham-saqqa 4/7} Para editor dalam catatan pinggir mengutip Ibn Abd al-Barr yang mengatakan bahwa al-Waqidi mengatakan tentang dirinya 'Hashim ibn Abi Hudhayfa,' dan bahwa Ibn Abd al-Barr menganggap pernyataan 'Hisham' sebagai keduanya, serta Musa ibn Uqbah dan Abu Ma'shar tidak menyebutnya di antara mereka yang bermigrasi ke Abyssinia. {cite:ibn-hisham-saqqa 4/7}
+Ibn Ishaq names him third of three men of Banu Makhzum in "the rest of the Abyssinian emigrants", as "Hisham ibn Abi Hudhayfa ibn al-Mughira". {cite:ibn-hisham-saqqa 4/7} The editors transmit in the note, from Ibn Abd al-Barr's Isti'ab, that al-Waqidi calls him "Hashim ibn Abi Hudhayfa", that Ibn Abd al-Barr counts "Hisham" an error, and that Musa ibn Uqba and Abu Ma'shar did not mention him among the emigrants to Abyssinia. {cite:ibn-hisham-saqqa 4/7}
 
 ## Tribe
-Menurut Ibn Ishaq, ia dikaitkan dengan [[group/banu-makhzum|Bani Makhzoom]] {cite:ibn-hisham-saqqa 4/7}
+He belongs, per Ibn Ishaq, to [[group/banu-makhzum|Banu Makhzum]] {cite:ibn-hisham-saqqa 4/7}
 
 ## Source notes and markers of doubt
-- Ada perselisihan mengenai nama: Hisham (Ibn Ishaq) atau Hashim (Al-Waqidi), dan ia tidak disebutkan oleh Musa ibn Uqbah atau Abu Ma'shar selama migrasi ke Abyssinia; ini berasal dari catatan kaki editor yang mengutip Al-Isti'ab (hlm.7), dan hanya peristiwa yang tercatat.
+- A name disagreement: Hisham (Ibn Ishaq) or Hashim (al-Waqidi); and neither Musa ibn Uqba nor Abu Ma'shar mentions him among the Abyssinian emigrants — this is from the editors' note citing the Isti'ab (p. 7), and only its facts are recorded.

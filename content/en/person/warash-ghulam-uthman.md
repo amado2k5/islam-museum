@@ -2,15 +2,14 @@
 id: person/warash-ghulam-uthman
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/warash-ghulam-uthman.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Warash, pelayan Othman, disebutkan oleh Al-Masoudi dalam laporan pengepungan Othman. {cite:muruj-al-dhahab p.638}.
+Warash, servant of Uthman, whom al-Mas'udi mentions in the report of the siege of Uthman {cite:muruj-al-dhahab p.638}.
 
-## Misi
-Al-Mas'udi menceritakan bahwa beberapa tentara yang kembali dari tentara rakyat Mesir menghadapinya dalam pertempuran menentukan saat ia menunggang unta dari Madinah. Mereka memintanya, dan ia menunjukkan surat kepada Ibn Abi Sarh, penguasa Mesir. Ada surat tentang memotong dan membunuh tangan pria ini, yang menyebutkan lebih banyak daripada mereka yang berada di tentara {cite:muruj-al-dhahab p.638}.
+## The letter
+al-Mas'udi reports that some of those returning from the army of the people of Egypt confronted him at Hasma, while he was riding a camel coming from Medina. They asked him, and he showed a letter to Ibn Abi Sarh, governor of Egypt. In it there was an order to cut off the hand of such a man and to kill such a man, and it listed more than those in the army {cite:muruj-al-dhahab p.638}.
 
-Al-Mas'udi menceritakan bahwa rakyat tahu pesan itu ada di tangan Marwan, sehingga mereka kembali dan mengepung Uthman {cite:muruj-al-dhahab p.638}.
+al-Mas'udi reports that the people learned that the letter was in Marwan's hand, so they returned and besieged Uthman {cite:muruj-al-dhahab p.638}.
 
-Ini adalah laporan Al-Masoudi dan membutuhkan sumber tambahan.
+This is al-Mas'udi's report, and it needs an additional source.

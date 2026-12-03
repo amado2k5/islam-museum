@@ -1,20 +1,20 @@
 ---
 id: group/yarbu
 lang: en
-source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/group/yarbu.md}
+source_lang: tr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-en-2026-12-01, source: content/tr/group/yarbu.md}
 ---
 
-## Ringkasan
-Banu Yarbu' ibn Hanzala ibn Malik ibn Zayd Manat ibn Tamim; ia adalah cabang Tamimi di Najd Hulu. Di antara mereka dalam Islam adalah Al-Ka'kah ibn Amr ibn Malik, salah satu ksatria murtad dan penaklukan, serta Banu Yarbu', yang merupakan salah satu suku Arab paling banyak dalam hal gelar kesatria {cite:tarikh-al-tabari}, {cite:kamil-ibn-al-athir}, {cite:isaba}.
+## Abstract
+Banu Yarbu' ibn Hanzala ibn Malik ibn Zayd Manat ibn Tamim; is a branch of the Tamimi in the upper Najd. Among them in Islam are al-Ka'ka' ibn Amr ibn Malik, one of the knights of apostasy and conquest, and Banu Yarbu', who are among the most numerous Arab tribes in terms of cavalry {cite:tarikh-al-tabari}, {cite:kamil-ibn-al-athir}, {cite:isaba}.
 
-## Pohon keluarga dan habitat
-Garis keturunan dan tempat tinggal: Yarbu' ibn Hanzala ibn Malik ibn Zaid Manat ibn Tamim; tempat tinggal mereka terletak di Al-Yamamah dan Najd. {cite:tarikh-al-tabari}.
+## Family Tree and Habitat
+Lineage and residence: Yarbu' ibn Hanzala ibn Malik ibn Zayd Manat ibn Tamim; their residences are in Al-Yamama and Najd {cite:tarikh-al-tabari}.
 
-## Dalam Islam dan Sejarah
-Banu Yarbu' adalah cabang dari suku Tamim; di antaranya adalah Al-Ka'ka ibn Amr.
+## In Islam and History
+Banu Yarbu' is a branch of the Tamim; among them is Al-Ka'ka ibn Amr.
 
 ## For young visitors
-Banu Yarbu' adalah suku Tamim — tanah kelahiran Al-Qa'qa' ibn Amr.
+Banu Yarbu' is a Tamim clan — home of al-Qa'qa' ibn Amr.
 

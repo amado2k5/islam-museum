@@ -2,17 +2,16 @@
 id: person/yazdegerd-i-al-athim
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/yazdegerd-i-al-athim.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Yazdegerd si Kesalahan, Raja Persia Sasanian {cite:tabari-tarikh-abu-al-fadl j.2 p.63}.
+Yazdegerd the Sinful, a king of the Sasanian Persians {cite:tabari-tarikh-abu-al-fadl j.2 p.63}.
 
-## Dalam Sejarah al-Tabari
-Al-Tabari menyebutnya dengan judul "Pemerintahan Yazdegerd yang Tersesat," dan pada tahap ini ia menceritakan apa yang dikatakan tentang tahun-tahun pemerintahannya dan urusannya {cite:tabari-tarikh-abu-al-fadl j.2 p.63}.
+## In al-Tabari's history
+al-Tabari mentions him under the heading "The Reign of Yazdegerd the Sinful", and reports at this point what was said about the years of his reign and his affairs {cite:tabari-tarikh-abu-al-fadl j.2 p.63}.
 
 ## Notes
-- Tidak ada detail lain dalam data tersebut. Portal memerlukan sumber tambahan.
+- No other details are given in the data. The entry needs an additional source.
 
 ## In al-Dinawari
-[[person/abu-hanifa-al-dinawari|Al-Danawari]] Yazdgurd menggambarkan kesalahan itu sebagai keras, menghukum kesalahan kecil maupun besar, meskipun menterinya bersikap jujur, dan mengatakan ia mempercayakan putranya Bahram kepada Al-Mundhir. {cite:akhbar-tiwal-amir p. 51} "Mereka bilang" bahwa ia meninggal setelah dua puluh satu setengah tahun, dan para bangsawan bersumpah tidak akan menobatkan putranya, memilih Khosrow dari dinasti Ardashir. {cite:akhbar-tiwal-amir p. 55}
+[[person/abu-hanifa-al-dinawari|Al-Dinawari]] describes Yazdagird the Sinner as harsh, punishing small faults like great ones, though his viziers were upright, and says he entrusted his son Bahram to al-Mundhir. {cite:akhbar-tiwal-amir p. 51} “They say” he died after twenty-one and a half years, and the nobles swore to crown none of his sons, choosing instead Khusraw of Ardashir's line. {cite:akhbar-tiwal-amir p. 55}

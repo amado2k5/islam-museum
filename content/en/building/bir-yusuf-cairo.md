@@ -2,15 +2,20 @@
 id: building/bir-yusuf-cairo
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/building/bir-yusuf-cairo.md}
+translators: ["Claude Code (OCR-harvest worker H), translation"]
+status:
+  review: published
+provenance:
+  generated_by: "Claude Code (OCR-harvest worker H)"
+  model: claude-opus-5-5
+  run: ocr-harvest-2026-11-04
+  source: "source/yeomans-islamic-cairo-2006, pp. 107-108"
 ---
-## Ringkasan
-Bir Yusuf di lumbung barat [[building/citadel-of-cairo|Benteng Kairo]], yang dikaitkan dengan [[person/salah-al-din-yusuf-ibn-ayyub|Salah al-Din]], dan Yumanz menyarankan bahwa monumen ini didirikan pada era Fatimiyah, karena merupakan ekspansi miliknya sendiri; bagaimanapun, ini adalah satu-satunya monumen yang dapat dikaitkan dengannya di sisi barat benteng. {cite:yeomans-islamic-cairo-2006 p.107} {cite:yeomans-islamic-cairo-2006 p.108}
+## Overview
+Joseph's Well, in the western enclosure of the [[building/citadel-of-cairo|Cairo Citadel]], is attributed to [[person/salah-al-din-yusuf-ibn-ayyub|Salah al-Din]], though Yeomans thinks it probably existed in Fatimid times and was enlarged by him; it is in any case the only possible work of his on the western side of the Citadel. {cite:yeomans-islamic-cairo-2006 p.107} {cite:yeomans-islamic-cairo-2006 p.108}
 
-## Konstruksi
-Sumur ini memiliki dua poros, dipahat pada batu kapur setinggi delapan puluh tujuh meter hingga ke permukaan air, dan Yomanz menganggapnya sebagai mahakarya rekayasa air. {cite:yeomans-islamic-cairo-2006 p.108} Ibn Abd al-Zahir (1223-1292 M) menggambarkannya sebagai sapi yang berputar di puncaknya, mengangkat air dari sebuah cekungan di tengah kedalamannya, sementara sapi lain berputar untuk mengangkatnya dari dasar, dan terdapat jalur di mana sapi-sapi turun ke air, semuanya terukir di batu tanpa struktur apapun. {cite:yeomans-islamic-cairo-2006 p.108} Tangga spiral tempat hewan-hewan turun diterangi dari batang dalam oleh pasangan jendela. {cite:yeomans-islamic-cairo-2006 p.108}
+## The structure
+The double-shafted well is cut 87 metres through the limestone to the water table, a remarkable piece of hydraulic engineering in Yeomans's view. {cite:yeomans-islamic-cairo-2006 p.108} Ibn Abd al-Zahir (1223-1292) described cattle turning at the top to raise water from a reservoir halfway down, where other cattle raised it from the depths, with a path for the cattle down to the spring, all cut in the rock with no masonry. {cite:yeomans-islamic-cairo-2006 p.108} The spiral ramp down which the cattle went was lit from the inner shaft by pairs of windows. {cite:yeomans-islamic-cairo-2006 p.108}
 
-## Perairan Citadel
-Sumur itu tidak sendirian; benteng tersebut memiliki sumur dan tangki air lainnya. Buhrnaz Abu Saif mengenang bahwa Salah al-Din membangun jembatan yang mengangkut air dari Sungai Nil dan mengangkatnya dengan kanal air. {cite:yeomans-islamic-cairo-2006 p.108}
+## The Citadel's water
+It was not the only source: there were other wells and cisterns on the Citadel, and Behrens-Abouseif notes that Salah al-Din built an aqueduct that carried and raised Nile water with waterwheels. {cite:yeomans-islamic-cairo-2006 p.108}

@@ -2,76 +2,75 @@
 id: person/halide-edib-adivar
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/halide-edib-adivar.md}
+translators: []
 ---
-## Ringkasan
-Khalida Adib Adevar (11 Juni 1884 – 9 Januari 1964) adalah seorang novelis, penulis, guru, nasionalis, dan pemikir feminis Turki, salah satu tokoh paling menonjol dalam sastra Turki modern dan gerakan nasional Turki. {cite:wikipedia-halide-edib-adivar-en} {cite:wikipedia-halide-edib-adivar-ar}
+## Overview
+Halide Edib Adıvar (11 June 1884 – 9 January 1964) was a Turkish novelist, teacher, and nationalist and feminist intellectual, among the leading names of modern Turkish literature and of the Turkish national movement. {cite:wikipedia-halide-edib-adivar-en} {cite:wikipedia-halide-edib-adivar-ar}
 
-Ia menjadi terkenal karena novel-novel yang mengkritik status rendah perempuan Turki dan memperhatikan kecanduan sebagian besar perempuan dalam mengubah status mereka, serta aktivismenya dalam Perang Kemerdekaan Turki hingga ia dikenal sebagai 'Kopral Khalida,' dan kemudian selama puluhan tahun menulis dan mengajar di universitas Istanbul setelah pengasingan panjang di Eropa. {cite:wikipedia-halide-edib-adivar-en} {cite:wikipedia-halide-edib-adivar-ar}
+She was best known for her novels criticising the low social status of Turkish women and what she observed as most women's lack of interest in changing their situation, and for her service in the Turkish War of Independence — which earned her the name "Corporal Halide" — followed by decades of writing and university teaching in Istanbul after a long European exile. {cite:wikipedia-halide-edib-adivar-en} {cite:wikipedia-halide-edib-adivar-ar}
 
-## Kehidupan Awal dan Pendidikan
-Khalida Adib lahir di Konstantinopel (Istanbul) dari keluarga bangsawan; ayahnya, Mehmed Adib Bey, adalah sekretaris Sultan Abdul Hamid II, dan rumah ayahnya menjadi pusat aktivitas intelektual yang ia ikuti sejak kecil. {cite:wikipedia-halide-edib-adivar-en} {cite:wikipedia-halide-edib-adivar-ar}
+## Early life and education
+Halide Edib was born in Constantinople (Istanbul) to an upper-class family; her father was a secretary of Sultan Abdul Hamid II, and his house was a centre of intellectual activity in which she participated even as a child. {cite:wikipedia-halide-edib-adivar-en} {cite:wikipedia-halide-edib-adivar-ar}
 
-Ia belajar di rumah dengan guru privat dalam sastra Eropa dan Ottoman, agama, filsafat, sosiologi, alat musik, bahasa Inggris, Prancis, dan Arab. Ia belajar bahasa Yunani dari tetangganya dan sempat belajar di sekolah Yunani. Ia kemudian sempat mendaftar di American College for Girls pada tahun 1893, kembali dari tahun 1899 hingga lulus pada tahun 1901; saat masih kecil, ia telah menerjemahkan buku Jacob Abbott "The Mother," dan Sultan menganugerahinya Order of Compassion. {cite:wikipedia-halide-edib-adivar-en}
+She was educated at home by private tutors in European and Ottoman literature, religion, philosophy, sociology, piano, English, French and Arabic, learned Greek from her neighbours and from brief attendance at a Greek school, attended the American College for Girls briefly in 1893, returned from 1899 and graduated in 1901; as a girl she had translated Jacob Abbott's Mother, for which the Sultan awarded her the Order of Charity (Şefkat Nişanı). {cite:wikipedia-halide-edib-adivar-en}
 
-Ia menikah dengan atlet dan astronom Saleh Zaki Bey dan memiliki dua putra. Ia melanjutkan aktivitas intelektualnya, mulai tahun 1908 menulis untuk surat kabar "Tanin" dan majalah perempuan "Damt" tentang pendidikan dan status perempuan. Ia menerbitkan novel pertamanya, "Suwaya Talib," pada tahun 1909; ia ditunjuk oleh Kementerian Pendidikan untuk mereformasi sekolah perempuan di Konstantinopel. Ia belajar pendidikan, etika, dan sejarah di beberapa sekolah, lalu mengundurkan diri karena perselisihan dengan kementerian mengenai sekolah masjid dan bercerai dengan Saleh Zaki pada tahun 1910. {cite:wikipedia-halide-edib-adivar-en}
+After graduating she married the mathematician and astronomer Salih Zeki Bey, with whom she had two sons; in 1908 she began writing on education and the status of women for Tevfik Fikret's newspaper Tanin and the women's journal Demet, published her first novel, Seviye Talip, in 1909, was hired by the education ministry to reform girls' schools in Constantinople, taught pedagogy, ethics and history, resigned over a disagreement concerning mosque schools, and divorced Salih Zeki in 1910. {cite:wikipedia-halide-edib-adivar-en}
 
-Rumahnya menjadi salon intelektual bagi para pelopor gagasan baru tentang 'ke-Turkian.' Ia bergabung dengan 'Turkish Ojaqat' pada tahun 1911, menjadi anggota perempuan pertamanya pada tahun 1912, dan berpartisipasi dalam pendirian asosiasi 'Taala Niswan' (Pengangkatan Perempuan). {cite:wikipedia-halide-edib-adivar-en}
+Her house became an intellectual salon for those interested in new concepts of Turkishness; she became involved with the Turkish Hearths (Türk Ocağı) in 1911 and its first female member in 1912, and was a founder of the Elevation of Women (Taali-i Nisvan) organisation. {cite:wikipedia-halide-edib-adivar-en}
 
-## Perang Dunia I dan Inspektorat Sham
-Khalida Adib menikah lagi pada tahun 1917 dengan Dr. Ali Adnan (kemudian Edwar), dan tahun berikutnya menjadi dosen sastra di Fakultas Seni Universitas Istanbul. Ia aktif dalam gerakan nasionalis Turki, dipengaruhi oleh gagasan Diyaya Gökçalp. {cite:wikipedia-halide-edib-adivar-en}
+## The First World War and the Syria inspectorship
+She married again in 1917, to Dr Ali Adnan (later Adıvar), and the next year took a lectureship in literature at Istanbul University's Faculty of Letters, becoming increasingly active in the nationalist movement under the influence of Ziya Gökalp. {cite:wikipedia-halide-edib-adivar-en}
 
-Pada tahun 1916–1917, ia menjabat sebagai inspektur Ottoman di sekolah-sekolah di Damaskus, Beirut, dan St. Joseph's College di Antoura, Gunung Lebanon. Sekolah-sekolah ini menampung ratusan anak yatim—Armenia, Arab, Asyur, Maronit, Kurdi, dan Turki. {cite:wikipedia-halide-edib-adivar-en}
+In 1916–1917 she acted as Ottoman inspector for schools in Damascus, Beirut and the Collège Saint Joseph in Antoura (Aintoura), Mount Lebanon, whose students included hundreds of Armenian, Arab, Assyrian, Maronite, Kurdish and Turkish orphans. {cite:wikipedia-halide-edib-adivar-en}
 
-Tahap hidupnya ini terkait dengan tuduhan paling serius terhadapnya, dalam bagian "Posisi dan Kritik" di bawah ini, sebagaimana diceritakan oleh saksi dan peneliti. {cite:wikipedia-halide-edib-adivar-en}
+That phase of her life carries the gravest accusations made against her, set out under "Positions and criticism" below in the words of the witnesses and scholars the sources cite. {cite:wikipedia-halide-edib-adivar-en}
 
-## Perang Kemerdekaan
-Setelah kekalahan Kekaisaran Ottoman dan pendudukan Sekutu atas Konstantinopel, Khalida Adib menjadi 'agitator berbahaya' di mata otoritas pendudukan dan berbicara kepada ribuan orang dalam demonstrasi Sultanahmet yang memprotes pendudukan Yunani di Smyrna (Izmir). {cite:wikipedia-halide-edib-adivar-en} {cite:wikipedia-halide-edib-adivar-ar}
+## The War of Independence
+After the Ottoman defeat and the Allied occupation of Constantinople, Edib gained a reputation in Istanbul as a "firebrand and a dangerous agitator" and addressed thousands at the Sultanahmet demonstrations protesting the Greek occupation of Smyrna. {cite:wikipedia-halide-edib-adivar-en} {cite:wikipedia-halide-edib-adivar-ar}
 
-Ia kemudian meninggalkan Konstantinopel menuju Anatolia bersama suaminya untuk bergabung dengan gerakan nasional. Dalam sebuah pertemuan di stasiun kereta Geva pada 31 Maret 1920, ia sepakat dengan jurnalis Yunus Nadi Abalioglu untuk mendirikan sebuah kantor berita guna menginformasikan publik dunia tentang perkembangan Perang Kemerdekaan, dan mereka sepakat untuk menamai 'Anadolu Agency.' {cite:wikipedia-halide-edib-adivar-en}
+She left Constantinople for Anatolia with her husband to join the Turkish National Movement; at a meeting in the Geyve train station on 31 March 1920 she and the journalist Yunus Nadi Abalıoğlu agreed on the importance of informing international opinion about the War of Independence and founded a news agency under the name "Anadolu Ajansı". {cite:wikipedia-halide-edib-adivar-en}
 
-Selama Perang Yunani-Turki, ia dianugerahi pangkat Sersan Pertama dan kemudian Sersan di Tentara Nasional — termasuk julukannya di kalangan Turki sebagai "Kopral Khalida" — dan melakukan perjalanan ke garis depan serta bekerja di markas besar İsmet Pasha, komandan Front Barat, mencatat pengamatannya tentang kebijakan tanah hangus dari tentara Yunani yang menyerbu dan kekejamannya terhadap warga sipil Turki dalam bukunya "The Turkish Ordeal." {cite:wikipedia-halide-edib-adivar-en} {cite:wikipedia-halide-edib-adivar-ar}
+During the Greco-Turkish War she was granted the ranks of first corporal and then sergeant in the nationalist army — the "Corporal Halide" of Turkish memory — travelled to the fronts, worked in the headquarters of İsmet Pasha on the Western Front, and recorded the invading Greek army's scorched-earth policy and atrocities against Turkish civilians in her book The Turkish Ordeal. {cite:wikipedia-halide-edib-adivar-en} {cite:wikipedia-halide-edib-adivar-ar}
 
-## Pengasingan dan Kembali
-Setelah suaminya Adnan Adwar ikut serta dalam pendirian Partai Republik Progresif, keluarga tersebut menjauhkan diri dari elit penguasa; ketika partai tersebut dibubarkan pada tahun 1926 dan dituduh melakukan pengkhianatan, mereka melarikan diri ke Eropa dan tinggal di Prancis dan Inggris dari tahun 1926 hingga 1939. {cite:wikipedia-halide-edib-adivar-en}
+## Exile and return
+After her husband Adnan Adıvar helped establish the Progressive Republican Party, the family fell away from the ruling elite; when the party was abolished in 1926 and the couple were accused of treason, they escaped to Europe and lived in France and the United Kingdom from 1926 to 1939. {cite:wikipedia-halide-edib-adivar-en}
 
-Khalida Adeeb banyak bepergian selama tahun-tahun tersebut, memberikan kuliah di Amerika Serikat dan India, serta mengumpulkan kesannya tentang India kolonial Inggris dalam bukunya 'Inside India.' {cite:wikipedia-halide-edib-adivar-en}
+She travelled widely, teaching and lecturing repeatedly in the United States and in India, and collected her impressions of India as a British colony in her book Inside India. {cite:wikipedia-halide-edib-adivar-en}
 
-Ia kembali ke Turki pada tahun 1939 dan menjadi profesor sastra Inggris di Fakultas Seni di Istanbul. Ia terpilih menjadi anggota parlemen pada tahun 1950 dan mengundurkan diri pada tahun 1954, satu-satunya posisi politik resmi yang dipegangnya. {cite:wikipedia-halide-edib-adivar-en}
+She returned to Turkey in 1939, becoming professor of English literature at the Faculty of Letters in Istanbul; in 1950 she was elected to Parliament, resigning in 1954 — the only formal political position she ever held. {cite:wikipedia-halide-edib-adivar-en}
 
-## Karya
-Tema yang berulang dalam novelnya adalah perempuan kuat dan mandiri yang mencapai tujuan mereka di tengah oposisi sengit. Ia adalah seorang nasionalis Turki yang penuh semangat, mengadvokasi dalam beberapa novel untuk Turanisme dan persatuan bangsa-bangsa Turki, termasuk 'Yeni Turan' (Turan Baru, 1912), yang menyerukan penyatuan Turki di Asia Tengah dan Kaukasus di bawah kekaisaran yang dipimpin oleh Turki. {cite:wikipedia-halide-edib-adivar-en}
+## Works
+The common themes of her novels were strong, independent female characters who reached their goals against strong opposition; she was also a fervent Turkish nationalist and a Pan-Turkist who promoted Turanism in several novels, among them Yeni Turan (New Turan, 1912), which calls for the unification of Turkic peoples in Central Asia and the Caucasus under an empire led by Turkey. {cite:wikipedia-halide-edib-adivar-en}
 
-Di antara karyanya adalah: 'Suya Talib' (1910), 'Handan' (1912), 'Karya Terakhirnya' (1919), 'Atçten Gümelek' (Kemeja dari Api, 1922; diterjemahkan ke dalam bahasa Inggris sebagai 'Putri Smyrna'), 'Hati Ağrisi' (1924), 'Furun Qabbeh Yeh' (1926), dan bukunya 'The Grocer Crow,' yang pertama kali diterbitkan dalam bahasa Inggris sebagai 'The Clown and His Daughter' (1935), kemudian dalam bahasa Turki (1936), dan novel kriminal 'Yulpalas Crime' (1936). {cite:wikipedia-halide-edib-adivar-en}
+Her works include Seviye Talip (1910), Handan (1912), Son Eseri (1919), Ateşten Gömlek (1922; in English The Daughter of Smyrna / The Shirt of Flame), Kalb Ağrısı (1924), Vurun Kahpeye (1926), The Clown and His Daughter (first published in English in 1935, in Turkish as Sinekli Bakkal in 1936) and the thriller Yolpalas Cinayeti (Murder in Yolpalas, 1936). {cite:wikipedia-halide-edib-adivar-en}
 
-Ia menulis memoarnya dalam bahasa Inggris: "Memoar Khalida Adib" (1926), "Ujian Turki" (1928), buku "Turkey Facing the West" (1930), dan "Inside India" (1937). Memoar Turkinya "The Turkish Exam by Fire" (Türk'ün Ateşle İmtihanı) diterbitkan pada tahun 1962. {cite:wikipedia-halide-edib-adivar-en}
+She wrote her memoirs in English — The Memoirs of Halide Edib (1926) and The Turkish Ordeal (1928) — and Turkey Faces West (1930) and Inside India (1937); her Turkish memoir, Türk'ün Ateşle İmtihanı, was published in 1962 and translated as House with Wisteria. {cite:wikipedia-halide-edib-adivar-en}
 
-## Posisi dan Kritik
-Bagian ini harus dibaca sebagai penyajian posisi dan tuduhan yang dikaitkan dengan pemilik, saksi, dan peneliti, bukan sebagai penilaian dari museum terhadap Khalida Adib atau lawan-lawannya.
+## Positions and criticism
+This section reports positions and accusations as their holders, witnesses and scholars state them; it is not the museum's verdict on Halide Edib or on her critics.
 
-### Antora
-Artikel berbahasa Inggris melaporkan bahwa Khalida Adib mengelola panti asuhan di Antora selama enam bulan di mana anak-anak yatim dari Genosida Armenia mengalami persalinan paksa; ia menyatakan dalam memoarnya bahwa ia bertanggung jawab mengelola panti asuhan tersebut tetapi tidak percaya bahwa kelahiran paksa itu bermoral, dan tujuan utamanya adalah menyelamatkan nyawa anak yatim Armenia. {cite:wikipedia-halide-edib-adivar-en}
+### Antoura
+The English article records that for six months she administered an orphanage at Antoura where children orphaned in the Armenian genocide were subjected to forced assimilation, and that in her memoirs she wrote that she was responsible for administering the orphanage but did not believe forced assimilation was ethical, her ultimate goal being to save the orphans' lives. {cite:wikipedia-halide-edib-adivar-en}
 
-Peneliti Keith David Watneborough percaya bahwa terlepas dari motifnya, apa yang terjadi di panti asuhan Antora dianggap sebagai genosida menurut standar Konvensi Genosida 1948, dan membandingkan perlakuan terhadap anak-anak non-Turki di sana dengan sekolah adat yang dipaksa di Amerika dan Kanada. {cite:wikipedia-halide-edib-adivar-en}
+Keith David Watenpaugh argues that, regardless of motive, what was done at the Antoura orphanage constitutes genocide under the 1948 Genocide Convention, and compares the treatment of non-Turkish orphans there to the American and Canadian schools for Native American children. {cite:wikipedia-halide-edib-adivar-en}
 
-Carnegie Banyan, seorang penyintas genosida yang berusia enam tahun pada tahun 1916 dan penulis buku 'Farewell Antora,' menceritakan bahwa namanya diubah menjadi nomor 551, bahwa anak-anak yang melawan Turkifikasi dihukum dengan pemukulan dan kelaparan, dan hukuman karena berbicara bahasa Armenia adalah dipukul di telapak kaki dengan falaqa oleh kepala sekolah Fawzi Bey, di hadapan Khalida Adib, menurut beliau. {cite:wikipedia-halide-edib-adivar-en}
+Karnig Panian, a six-year-old genocide survivor at the orphanage in 1916 and author of Goodbye, Antoura, recounts that his name was changed to the number 551, that children who resisted Turkification were beaten and starved, and that speaking Armenian was punished by beating on the soles of the feet (falakha), carried out, he says, by the director Fevzi Bey in Halide Edib's presence. {cite:wikipedia-halide-edib-adivar-en}
 
-Artikel tersebut mengutip Emil Joban, imam kepala St. Joseph's College di Antwera, yang mengatakan pada tahun 1947 bahwa anak yatim Armenia "berpindah ke Islam, disunat, dan diberi nama Arab atau Turki baru" yang mempertahankan inisial nama baptis mereka, serta mengutip laporan dari Palang Merah Amerika (1918) yang menyatakan bahwa setiap jejak asal-usul anak-anak Armenia atau Kurdi sengaja dihapus. {cite:wikipedia-halide-edib-adivar-en}
+The article also cites the head priest of the Collège Saint Joseph, Emile Joppin, writing in 1947 that the Armenian orphans were "Islamicised, circumcised and given new Arab or Turkish names" preserving the initials of their baptismal names, and a 1918 American Red Cross report by Major Stephen Trowbridge that every vestige of the children's Armenian or Kurdish origin was to be done away with. {cite:wikipedia-halide-edib-adivar-en}
 
-Sebaliknya, pada 21 Oktober 1918, Khalida Adib menulis artikel di surat kabar 'Waqt' yang mengutuk pembantaian tersebut, mengatakan: 'Kami membantai penduduk Armenia yang tidak bersalah,' 'dan mencoba memusnahkan orang Armenia dengan metode yang sudah ada sejak Abad Pertengahan.' Artikel tersebut mengutip sejarawan Jerman Helmar Kaiser yang mengatakan bahwa nasionalisme Turki tidak menjadikan pemiliknya pembunuh, dan bahwa Khalida Adib mendukung asimilasi orang Armenia tetapi sangat menentang segala bentuk pembunuhan. {cite:wikipedia-halide-edib-adivar-en}
+Against this, Halide Edib wrote in the newspaper Vakit on 21 October 1918 an article condemning the massacres: "We slaughtered the innocent Armenian population … We tried to extinguish the Armenians through methods that belong to the medieval times"; and the German historian Hilmar Kaiser is quoted defending her: "And even if you're a Turkish nationalist, that doesn't make you a killer … she advocated assimilation of Armenians, but she very strongly opposed any kind of murder." {cite:wikipedia-halide-edib-adivar-en}
 
-Peneliti lain yang dikutip dalam artikel tersebut, termasuk Selim Drengel dan Shushan Khachatrian, percaya bahwa kisah dirinya sendiri tentang pencarian itu dipertanyakan, dan bahwa Dringel menganggapnya secara pribadi terlibat dalam proyek Turkifikasi dan Islamisasi di Antora; sementara sejarawannya Hulia Adak percaya posisinya berkembang seiring waktu, mengadopsi pada tahun 1920-an "narasi republik defensif" dan membenarkan apa yang terjadi pada orang Armenia sebagai "pembunuhan bersama." {cite:wikipedia-halide-edib-adivar-en}
+Other scholars cited in the article, among them Selim Deringil and Shushan Khachatryan, question the accuracy of her own account of her inspectorship, with Deringil writing that she was personally involved in the project of Turkification and Islamization at Antoura; her biographer Hülya Adak holds that her position evolved over time and that in the 1920s she adopted the "defensive Republican narrative" and justified the events as "reciprocal killings". {cite:wikipedia-halide-edib-adivar-en}
 
-### Nasionalisme dan feminisme
-Seorang komisaris senior Amerika menggambarkannya sebagai "chauvinis" yang berusaha "merehabilitasi Turki," sementara aktivisme solidaritasnya dengan Armenia atas pertumpahan darah itu membuat anggota Union and Progress Association marah, yang menyerukan hukumannya. Talaat Pasha menolak menghukumnya, dengan mengatakan: "Dia melayani negaranya sesuai keyakinannya; biarkan dia menurunkan pendapatnya, dia jujur" — menurut artikel itu. {cite:wikipedia-halide-edib-adivar-en}
+### Nationalism and feminism
+A U.S. High Commissioner referred to her as a "chauvinist" who was "trying to rehabilitate Turkey", while her expressions of sympathy with Armenians over the bloodshed enraged members of the Committee of Union and Progress, who called for her punishment; Talat Pasha refused it, saying: "She serves her country in the way she believes. Let her speak her mind; she is sincere" — as the article reports. {cite:wikipedia-halide-edib-adivar-en}
 
-Para peneliti menggambarkannya sebagai nasionalis Turan yang menyerukan persatuan Turki, dan novelnya terus-menerus mengkritik status rendah perempuan Turki serta hilangnya minat untuk mengubahnya. {cite:wikipedia-halide-edib-adivar-en}
+Scholars describe her as a Pan-Turkist advocate of the unification of Turkic peoples, and her fiction as an unsparing criticism of the low status of Turkish women and of most women's lack of interest in changing it. {cite:wikipedia-halide-edib-adivar-en}
 
-## Kematian dan Dampak
-Khalida Adib meninggal pada 9 Januari 1964 di Istanbul dan dimakamkan di Pemakaman Pusat Efendi. {cite:wikipedia-halide-edib-adivar-en} {cite:wikipedia-halide-edib-adivar-ar}
+## Death and legacy
+Halide Edib died on 9 January 1964 in Istanbul and was laid to rest at the Merkezefendi Cemetery. {cite:wikipedia-halide-edib-adivar-en} {cite:wikipedia-halide-edib-adivar-ar}
 
-Sejak tahun 1970-an, Asosiasi Studi Ottoman dan Turki telah memberikan beasiswa yang dinamai Khalide Adib Adevar kepada para mahasiswa; ketika perannya dalam Genosida Armenia menjadi terkenal, masyarakat mencoba mengganti nama beasiswa tersebut, tetapi hingga 2021, nama tersebut tetap ada karena kurangnya persetujuan dari donatur. {cite:wikipedia-halide-edib-adivar-en}
+From the 1970s the Ottoman and Turkish Studies Association awarded a Halide Edip Adıvar scholarship; after her involvement in the Armenian genocide became widely known the Association attempted to rename it, but as of 2021 the name remains for want of the sponsoring donor's consent. {cite:wikipedia-halide-edib-adivar-en}
 
-## Referensi
-- Artikel Wikipedia bahasa Inggris tentang Khalida Adeeb Adiwar (ulasan 1367353072); artikel Wikipedia Arab "Khalida Adeeb" (ulasan 76310352); elemen Q234289 Wikidata (juga memiliki nilai 1883 untuk tahun kelahirannya, yaitu 1884 menurut kedua ensiklopedia). Materi Antura sangat diperdebatkan dan disajikan di sini dengan mengaitkan penulisnya di antara saksi dan peneliti, bukan dalam audio museum. Tidak ada sumber yang menyebutnya sebagai aliran Islam; Wikidata mencatat agamanya hanya sebagai Islam.
+## References
+- English Wikipedia article on Halide Edib Adıvar (revision 1367353072); Arabic Wikipedia article «خالدة أديب» (revision 76310352); Wikidata item Q234289 (which also carries an 1883 birth-year value; both encyclopedias give 1884). The Antoura material is deeply contested and is presented here attributed to its witnesses and scholars, not in the museum's voice. No source names a school of Islam for her; Wikidata records her religion as Islam only.

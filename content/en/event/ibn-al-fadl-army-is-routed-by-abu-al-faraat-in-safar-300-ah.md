@@ -1,13 +1,12 @@
 ---
-id: event/ibn-al-fadl-army-is-routed-by-abu-al-faraat-in-safar-300-ah
+id: "event/ibn-al-fadl-army-is-routed-by-abu-al-faraat-in-safar-300-ah"
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/ibn-al-fadl-army-is-routed-by-abu-al-faraat-in-safar-300-ah.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
 ## Overview
-Ali ibn al-Fadl mengirim pasukannya melawan Abu al-Fara'at. Kitab itu mengatakan bahwa Tuhan memberikan kemenangan kepada Abu al-Fara'at atas mereka dan membunuh banyak tentara di Safar pada tahun 300 H.
+Ali ibn al-Fadl sends his army against Abu al-Faraat. The book says God gave Abu al-Faraat the victory over them, and many of the army were killed in Safar 300 AH.
 
 ## Detail
-Buku tersebut menyebutkan bahwa Ibn al-Fadl mengirim pasukannya melawan Abu al-Furat, yang melawan mereka, mengalahkan mereka, dan memberikan kemenangan atas mereka; banyak anggota tentara tewas pada Safar 300 H. Catatan editor menyatakan bahwa baik versi asli maupun versi lain membaca kata kerja dalam bentuk jamak, yang dianggap editor sebagai kesalahan tunggal. Ini melengkapi kalimat yang dimulai di bagian bawah halaman 400.
+The book says Ibn al-Fadl sent his army against Abu al-Faraat, who fought them, routed them, and was given the victory over them by God; many of the army were killed in Safar 300 AH. The editor's note says the original and the other copy read the verb in the plural, which the editor takes to be an error for the singular. This completes the sentence begun at the foot of p. 400.

@@ -2,14 +2,14 @@
 id: work/the-great-arab-conquests
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/the-great-arab-conquests.md}
+translators: ["Devin, translation from the Arabic, run ulama-books210-art3b"]
+status: { review: published }
+provenance: { generated_by: "Devin", model: "unknown", run: "ulama-books210-art3b", source: "content/ar/work/the-great-arab-conquests.md" }
 ---
-## Ringkasan
+## Summary
 
-*Penaklukan Arab Besar: Bagaimana Penyebaran Islam Mengubah Dunia Tempat Kita Hidup* adalah sebuah buku karya Hugh Kennedy, diterbitkan oleh Weidenfeld & Nicholson di London pada tahun 2007 dalam 421 halaman, dan pada tahun yang sama oleh Da Capo Publishing di Philadelphia. {cite:openlibrary-great-arab-conquests-2007}
+*The Great Arab Conquests: How the Spread of Islam Changed the World We Live In* is a book by Hugh Kennedy, published by Weidenfeld & Nicolson in London in 2007 in 421 pages and in the same year by Da Capo Press in Philadelphia. {cite:openlibrary-great-arab-conquests-2007}
 
 ## Publication and editions
 
-Penerbit menggambarkannya sebagai mengatakan bahwa lebih dari satu abad setelah tahun 632, penaklukan Arab meluas dari Spanyol hingga Asia Tengah, menggulingkan Kekaisaran Sasanian dan mengecilkan Bizantium. Buku ini menggambarkannya sebagai catatan berbahasa Inggris pertama tentang hal itu untuk pembaca biasa dalam bertahun-tahun. {cite:archive-org-great-arab-conquests-kennedy}
+The publisher's description says that in little more than a century after 632 the Arab conquests reached from Spain to Central Asia, overthrowing the Sasanian empire and reducing Byzantium, and calls the book the first English-language account of them for general readers in many years. {cite:archive-org-great-arab-conquests-kennedy}

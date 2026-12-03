@@ -2,22 +2,21 @@
 id: person/mir-taqi-mir
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/mir-taqi-mir.md}
+translators: []
 ---
 
 ## Summary
 
-Mir Taqi Mir (1723 – 20 September 1810), lahir dengan nama Mir Muhammad Taqi di Agra, adalah seorang penyair pelopor di sekolah spin Urdu Delhi dan salah satu pelopor yang membentuk bahasa Urdu itu sendiri {cite:wikipedia-mir-taqi-mir-ar}.
+Mir Taqi Mir (1723 – 20 September 1810), born Mir Muhammad Taqi at Agra, was a principal poet of the Delhi school of the Urdu ghazal and one of the pioneers who gave shape to the Urdu language itself {cite:wikipedia-mir-taqi-mir-en}.
 
-## Delhi dan Lucknow
+## Delhi and Lucknow
 
-Ia menjadi yatim piatu saat remaja ketika ayahnya, seorang pria religius dengan banyak pengikut, meninggal dunia, meninggalkan utang. Agra pergi ke Delhi untuk melanjutkan pendidikannya dan mencari sponsor {cite:wikipedia-mir-taqi-mir-ar}. Ia menghabiskan sebagian besar hidupnya di Kocha Chelan di Mughal Delhi, dan setelah Ahmad Shah Abdali berulang kali menjarah kota tersebut atas undangan Asaf Daullah, ia pindah ke Lucknow, di mana para deputi memutuskan gajinya {cite:wikipedia-mir-taqi-mir-en} {cite:wikipedia-mir-taqi-mir-ur}. Autobiografinya 'Mir's Mention' adalah sumber utama kehidupannya, meskipun tersembunyi seperti yang terlihat; di antara karyanya adalah 'Jokes of Poets,' kamus biografi penyair Urdu, dan 'Fayd Mir,' lima cerita tentang Sufi dan orang miskin, yang ditulis untuk putranya {cite:wikipedia-mir-taqi-mir-en}. Kesedihan atas kehancuran Delhi adalah ciri khas puisinya. Ia meninggal di Lucknow pada 20 September 1810 {cite:wikipedia-mir-taqi-mir-en}.
+Orphaned in his teens when his father, a religious man with a large following, died leaving debts, he left Agra for Delhi to finish his education and find patrons {cite:wikipedia-mir-taqi-mir-en}. He lived much of his life at Kuchha Chelan in Mughal Delhi, and after Ahmad Shah Abdali's repeated sacks of the city he accepted Asaf-ud-Daula's invitation and moved to Lucknow, where the nawab settled a stipend on him {cite:wikipedia-mir-taqi-mir-en} {cite:wikipedia-mir-taqi-mir-ur}. His autobiography Zikr-e-Mir is the main source for his life, though it conceals as much as it reveals; his works include the Nikat-ush-Shuara, a biographical dictionary of Urdu poets, and Faiz-e-Mir, five stories about Sufis and faqirs written for his son {cite:wikipedia-mir-taqi-mir-en}. The grief of Delhi's downfall is the signature of his verse. He died at Lucknow on 20 September 1810 {cite:wikipedia-mir-taqi-mir-en}.
 
 ## Faith
 
-Sektenya tercatat sebagai tidak diketahui. Tidak ada sumber dari apa yang telah dibaca yang menyebutkan sekte atau sekte untuk pria itu sendiri — kotak info artikel Urdu hanya menyediakan Islam, begitu juga Wikidata {cite:wikipedia-mir-taqi-mir-ur} {cite:wikidata-mir-taqi-mir}. Rumah tangga ayahnya beragama dan bersifat Sufi, dan puisinya kaya akan tema Sufi, tetapi latar belakang keluarga dan warna sastra tidak dianggap sebagai kesaksian pribadi; apa yang diangkat artikel Arab tentang kemungkinan dia mempraktikkan arus Malami tersirat di dalamnya sebagai sikap puitis {cite:wikipedia-mir-taqi-mir-ar}. Di bawah aturan keraguan, pembacaan dipertahankan dan tidak ada keputusan yang diputuskan.
+His faith is recorded as unknown. No source read names a school or sect for the man himself — the Urdu article's infobox gives Islam alone, as does Wikidata {cite:wikipedia-mir-taqi-mir-ur} {cite:wikidata-mir-taqi-mir}. His father's household was religious and Sufi in temperament, and his poetry is steeped in Sufi themes, but family background and literary colouring never count as personal attestation; the Arabic article's suggestion that he may have practised the Malamati current is offered only as a possibility about a poetic stance {cite:wikipedia-mir-taqi-mir-ar}. Under the doubt rule the readings are preserved and nothing is settled.
 
-## Catatan untuk Peneliti
+## Notes for researchers
 
-Tahun kelahirannya diperdebatkan — artikel bahasa Inggris mencantumkan Februari 1723 (dan teks mengizinkan Agustus), Agustus Arab atau September 1723, dan edisi C. M. Naeem untuk 'Mir Mention' menempatkannya pada tahun 1725–1810, dan beberapa tulisan terbaru menyebutkan 1722; sedangkan untuk tanggal 28 Mei 1723 yang tepat di Wikidata, tidak didukung oleh artikel apa pun dan belum diadopsi {cite:wikipedia-mir-taqi-mir-en} {cite:wikipedia-mir-taqi-mir-ar} {cite:wikidata-mir-taqi-mir}. Nilai tempat di Wikidata di sini tidak dapat diandalkan dan belum digunakan. Kannau belum memiliki catatan tempat di museum, sehingga tidak ada hubungan kematian lokal yang tercatat; hubungannya dengan Agra dan Delhi juga tercatat.
+His birth year is debated — the English article gives February 1723 (its text allows August), the Arabic article August or September 1723, C. M. Naim's edition of the Zikr-e-Mir dates him 1725–1810, and some modern writing gives 1722; Wikidata's precise 28 May 1723 is supported by no article and is not adopted {cite:wikipedia-mir-taqi-mir-en} {cite:wikipedia-mir-taqi-mir-ar} {cite:wikidata-mir-taqi-mir}. His place values on Wikidata are unreliable and were not used. Lucknow has no museum place record yet, so no died_in edge is recorded; his edges to Agra and Delhi stand in his record.

@@ -2,17 +2,16 @@
 id: person/muhammad-ibn-abd-al-haqq-marinid
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/muhammad-ibn-abd-al-haqq-marinid.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
 ## Overview
-Muhammad bin Abdul Haq Al-Marini, yang dikenal sebagai Abu Darbah, mengambil alih kepemimpinan Banu Marin setelah saudaranya [[person/uthman-ibn-abd-al-haqq-marinid|Osman]], dan siapa pun yang merupakan putra [[person/abd-al-haqq-ibn-mahyu|Abdelhaq Ben Mahio]]. {cite:tarikh-ibn-khaldun-ibar}
+Muhammad ibn Abd al-Haqq al-Marini, known as Abu Darba, who took charge of the Banu Marin after his brother [[person/uthman-ibn-abd-al-haqq-marinid|Uthman]], and who was the son of [[person/abd-al-haqq-ibn-mahyu|Abd al-Haqq ibn Mahyu]]. {cite:tarikh-ibn-khaldun-ibar}
 
-## Kebijaksanaan
-Ibn Khaldun mengatakan ia mengikuti kebiasaan saudaranya dengan menaklukkan tanah Maroko dan mengumpulkan denda serta jabatan. Ia menghadapi seorang komandan Romawi dalam pertempuran satu lawan satu; mereka saling bertukar pukulan, dengan seorang Romawi tewas karena satu pertempuran, dan Muhammad terluka di wajah oleh yang lain, meninggalkan bekas luka tersebut, itulah sebabnya dijuluki Romawi tersebut. {cite:tarikh-ibn-khaldun-ibar}
+## Rule
+Ibn Khaldun says that he followed his brother's custom in subduing the lands of the Maghrib and in collecting fines and offices. He met a Roman commander in single combat; they exchanged two blows, the Roman died from one, and Muhammad was wounded on the face by the other, so the scar remained, and from it came his title. {cite:tarikh-ibn-khaldun-ibar}
 
-## Kematiannya
-Pada tahun 642 H, Almohad mengirim pasukan dengan suku Arab, Masmuda, dan tentara Romawi, dan menghadapi Banu Marin di Lembah Yabash. Kedua pihak bertahan; kemudian Pangeran Muhammad tewas dalam pertempuran oleh seorang pemimpin Romawi, Banu Marin dikalahkan, dan mereka berlindung di Pegunungan Ghayatha. {cite:tarikh-ibn-khaldun-ibar}
+## His death
+In 642 AH the Almohads sent an army with the Arab tribes, the Masmuda and the Roman hosts, and the Banu Marin met them in the valley of Yabash. Both sides endured; then Amir Muhammad died in the battle at the hands of a Roman chief, and the Banu Marin were routed and took refuge in the mountains of Ghiyatha. {cite:tarikh-ibn-khaldun-ibar}
 
-Tanggal kematiannya dalam Gregorian (1244 M) berasal dari kalender Hijriah.
+The Gregorian date of his death (1244 CE) is derived from the Hijri date.

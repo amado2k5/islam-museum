@@ -2,13 +2,12 @@
 id: concept/ras-fiqh
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/ras-fiqh.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Dalam kamus, Ra adalah puncak dari segala hal, dan secara metaforis berarti pemimpin rakyat. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8529}
+## Summary
+In the lexicon ra's is the top of anything, and by metaphor the chief of a people. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8529}
 
-## Kesimpulan Keseluruhan
-Mengelap kepala dengan wudah diperlukan berdasarkan kesepakatan para ahli hukum. Tidak diperbolehkan bagi seorang pria untuk menutup kepalanya saat dalam ihram untuk Haji atau Umrah, dan siapa pun yang melakukannya harus membayar fidya. Disarankan bagi seorang pria untuk menutupi kepalanya dengan sorban atau bahan serupa, dan seorang wanita harus menutupi kepalanya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8529} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8530}
+## General ruling
+Wiping the head in ablution is required by agreement of the jurists. A man in the state of ihram for hajj or umra may not cover his head, and whoever does owes a ransom. For prayer, a man is recommended to cover his head with a turban or the like, and a woman must cover her head. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8529} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8530}
 
-Mayoritas percaya bahwa kepala seseorang yang dihukum dengan hukuman tetap atau bersifat diskresi tidak boleh dipukul; Abu Yusuf tidak setuju dengan hal ini dan mengizinkannya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8530}
+The majority hold that the head of a person being punished by a fixed penalty or a discretionary one is not to be struck; Abu Yusuf disagrees and allows it. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8530}

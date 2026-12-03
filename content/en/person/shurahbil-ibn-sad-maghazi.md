@@ -2,15 +2,15 @@
 id: person/shurahbil-ibn-sad-maghazi
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/shurahbil-ibn-sad-maghazi.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+provenance: { generated_by: "Claude Code (OCR-harvest worker E)", model: claude-opus-5-5, run: ocr-harvest-2026-11-04, source: "source/sahih-sira-umari-ulum-hikam-1994 PDF pp. 55", note: "section added to earlier prose" }
 ---
 ## Overview
-Sharaf Bil ibn Sa'd, salah satu agen Ansar di Madinah. Ahmad Amin menganggapnya sebagai salah satu pilar awal kampanye penulisan (ekspedisi), bersama Aban ibn Uthman, Urwah ibn al-Zubayr, dan Wahb ibn Manabih {cite:duha-islam p.639-642}. Cerita ini diceritakan oleh Abdullah ibn Abi Bakr ibn Hazim dalam otobiografinya {cite:duha-islam p.639}.
+Shurahbil ibn Sa'd, a client of the Ansar in Medina. Ahmad Amin counts him among the first pillars of writing the campaigns (maghazi), together with Aban ibn Uthman, Urwa ibn al-Zubayr and Wahb ibn Munabbih {cite:duha-islam p.639-642}. Abd Allah ibn Abi Bakr ibn Hazm reported from him in the biography {cite:duha-islam p.639}.
 
 ## Death
-Ia meninggal pada tahun 123 H, menurut Pengorbanan Islam {cite:duha-islam p.639}.
+He died in the year 123 AH, according to Duha al-Islam {cite:duha-islam p.639}.
 
-## Dalam buku Al-Umari, Biografi Ramalan Otentik
-[[person/akram-diya-al-umari|Akram Diaa Al-Omari]] Ia mengatakan bahwa Sharhabil ibn Sa'd al-Madani (meninggal 123 H) adalah "jujur, tetapi ingatannya menjadi terdistorsi di usia tua," dan ia meninggal hampir seratus tahun; dan bahwa Ibn Khuzaymah dan Ibn Hibban memasukkan haditsnya dalam riwayat otentik mereka; ia mengutip Ibn Uyaynah: Tidak ada yang lebih mengenal kampanye atau orang-orang Badr selain dirinya. {cite:sahih-sira-umari-ulum-hikam-1994 p.55}
+## In al-Umari's al-Sira al-Nabawiyya al-Sahiha
+[[person/akram-diya-al-umari|Akram Diya' al-Umari]] says Shurahbil ibn Sa'd al-Madani (d. 123 AH) was "truthful, but his memory became confused in old age", dying at nearly a hundred; that Ibn Khuzayma and Ibn Hibban included his hadith in their Sahihs; and he quotes Ibn Uyayna: no one knew the campaigns and the men of Badr better than he. {cite:sahih-sira-umari-ulum-hikam-1994 p.55}
 

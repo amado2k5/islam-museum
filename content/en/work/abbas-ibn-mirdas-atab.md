@@ -2,14 +2,13 @@
 id: work/abbas-ibn-mirdas-atab
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/abbas-ibn-mirdas-atab.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Puisi yang diciptakannya [[person/abbas-ibn-mirdas|Al-Abbas bin Mirdas Al-Sulami]] Ia menegur Nabi di dalamnya ketika pemberiannya kurang dari seratus unta dan memihak kepadanya [[person/al-aqra-ibn-habis|botak]] و [[person/uyayna-ibn-hisn|Contoh]]. {cite:ibn-hisham-saqqa p.137}
+## Overview
+Verses composed by [[person/abbas-ibn-mirdas|Abbas ibn Mirdas al-Sulami]], in which he reproaches the Prophet after his share was less than a hundred camels while [[person/al-aqra-ibn-habis|al-Aqra]] and [[person/uyayna-ibn-hisn|Uyayna]] were given more. {cite:ibn-hisham-saqqa p.137}
 
-## Konteks
-Ini terjadi saat pembagian rampasan Hunayn di Al-Ja'ranah, di Dhu al-Qi'dah pada tahun 8 H, menurut data (tanggal yang diturunkan). Lihat [[event/distribution-of-hunayn-spoils|Pembagian rampasan kerinduan]]. {cite:ibn-hisham-saqqa p.137}
+## Context
+This happened during the division of the spoils of Hunayn at al-Ji'rana, in Dhu al-Qa'da 8 AH according to the derived date in the data. See [[event/distribution-of-hunayn-spoils|the distribution of the spoils of Hunayn]]. {cite:ibn-hisham-saqqa p.137}
 
-## Setelah celaan
-Narasi menyebutkan bahwa Nabi menyelesaikan seratus untuk Abbas sampai dia merasa puas. {cite:ibn-hisham-saqqa p.137}
+## After the rebuke
+The account says that the Prophet completed Abbas's share to one hundred camels, and that he was content. {cite:ibn-hisham-saqqa p.137}

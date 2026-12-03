@@ -2,13 +2,12 @@
 id: event/caliph-daughter-tughrul-marriage
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/caliph-daughter-tughrul-marriage.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Pada tahun 454 H, Khalifah [[person/al-qaim-billah|Al-Qa'im]] Ia menikahi putrinya [[person/tughril-beg|Tughril Bey]], menurut Al-Soyuti. {cite:tarikh-khulafa-minhaj-1434 p.645}
+In 454 AH the caliph [[person/al-qaim-billah|al-Qa'im]] married his daughter to [[person/tughril-beg|Tughril Beg]], according to al-Suyuti. {cite:tarikh-khulafa-minhaj-1434 p.645}
 
 ## The account
-Al-Suyuti mengatakan bahwa al-Qa'im menolak masalah itu dengan segala cara, mengganggunya, meminta pemecatannya, lalu mundur. Ia mengatakan bahwa tidak ada raja Buyid yang menerima hal yang sama, meskipun mereka menguasai para khalifah. {cite:tarikh-khulafa-minhaj-1434 p.645}
+al-Suyuti says that al-Qa'im resisted the matter with every means, was disturbed and asked to be excused, and then relented. He says that none of the Buyid kings had obtained the like, despite their control over the caliphs. {cite:tarikh-khulafa-minhaj-1434 p.645}
 
-Tughril Beg datang tahun berikutnya, menyelesaikan pernikahannya dengan putri khalifah, mengembalikan warisan dan biaya, serta menjamin Baghdad seratus lima puluh ribu dinar. Ia kemudian kembali ke Al-Rai dan meninggal di sana pada Ramadan. {cite:tarikh-khulafa-minhaj-1434 p.645}
+Tughril Beg came the following year, consummated the marriage with the caliph's daughter, restored the inheritances and the tolls, and guaranteed Baghdad for a hundred and fifty thousand dinars. Then he returned to al-Rayy and died there in Ramadan. {cite:tarikh-khulafa-minhaj-1434 p.645}

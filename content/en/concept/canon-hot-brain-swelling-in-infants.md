@@ -2,14 +2,13 @@
 id: concept/canon-hot-brain-swelling-in-infants
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/canon-hot-brain-swelling-in-infants.md}
+translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
 ---
-## Ringkasan
-Ibn Sunnah menyebutkan pembengkakan panas yang memengaruhi otak bayi, yang ia sebut 'al-Utas'; rasa sakit sering mencapai mata dan tenggorokan, wajah berubah menjadi kuning, dan diobati dengan mendinginkan dan melembapkan otak menggunakan peel, jus, dan minyak {cite:canon-ibn-sina-print-v1 p.215}.
+## Summary
+Ibn Sina mentions a hot swelling that befalls the brain of infants, which he calls al-'utas; its pain often reaches the eye and the throat and the face turns yellow, and it is treated by cooling and moistening the brain with peels, juices and oils {cite:canon-ibn-sina-print-v1 p.215}.
 
-## Tag
-Anak-anak mungkin mengalami pembengkakan panas yang disebut alutas, sering kali mencapai mata dan tenggorokan, dan wajah mereka berubah menjadi kuning {cite:canon-ibn-sina-print-v1 p.215}.
+## Signs
+A hot swelling may befall the brain of children, called al-'utas, whose pain often reaches the eye and the throat and the face turns yellow {cite:canon-ibn-sina-print-v1 p.215}.
 
-## Pengobatan
-Kemudian otak harus didinginkan dan dibasahi dengan kulit labu dan mentimun, air night shade, terutama jus porselen, dengan minyak mawar dan sedikit cuka, serta kuning telur dengan minyak mawar, sambil terus mengganti campuran dari satu mawar ke mawar lainnya {cite:canon-ibn-sina-print-v1 p.215}.
+## Treatment
+Then its brain must be cooled and moistened with gourd and cucumber peels, nightshade water, and the juice of purslane especially, with rose oil and a little vinegar, and egg yolk with rose oil, changing from one to another all the time {cite:canon-ibn-sina-print-v1 p.215}.

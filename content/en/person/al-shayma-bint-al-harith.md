@@ -2,21 +2,19 @@
 id: person/al-shayma-bint-al-harith
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-shayma-bint-al-harith.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
-## Ringkasan
-Al-Shaymaa bint Al-Harith Al-Sa'diyyah, seorang wanita dari Banu Sa'd bin Bakr dari [[group/hawazin|Kipas]], dan saudara perempuan Nabi dari menyusui di sebuah rumah [[person/halima-al-sadiyya|Halima Al-Saadiya]]; Aku jatuh ke dalam tahanan [[event/battle-of-hunayn|nostalgia]] Tahun 8 AH {cite:mubarakpuri-raheeq ص417}.
+## Summary
+Al-Shayma' bint al-Harith al-Sa'diyya was a woman of Banu Sa'd ibn Bakr of [[group/hawazin|Hawazin]], and the Prophet's foster-sister in the house of [[person/halima-al-sadiyya|Halima al-Sa'diyya]]. She fell among the captives of [[event/battle-of-hunayn|Hunayn]] in 8 AH {cite:mubarakpuri-raheeq p.417}.
 
-## Kehormatan Nabi untuknya
-Shaimaa berada dalam tawanan Haneen, yang dipenjara di [[place/al-jirana|Al-Ja'rana]] Ketika dia dibawa kepada Nabi, dia memperkenalkan dirinya kepadanya, dan dia mengenalinya melalui sebuah tanda. Dia menghormatinya, membentangkan jubahnya, dan mendudukkannya di atasnya, lalu memberinya keistimewaan dan mengembalikannya kepada umatnya {cite:mubarakpuri-raheeq ص417}.
+## The Prophet's honour to her
+Al-Shayma' was among the captives of Hunayn who were held at [[place/al-jirana|al-Ji'rana]]. When she was brought before the Prophet, she made herself known to him, and he recognised her by a sign. He honoured her, spread his cloak for her and had her sit on it. Then he showed her favour and returned her to her people {cite:mubarakpuri-raheeq p.417}.
 
-Hubungan kekerabatan menyusui di antara putra-putra Saad ibn Bakr adalah salah satu hal terbesar yang ia minati [[event/hawazin-delegation-and-amnesty|Delegasi Hawazin]] Nabi ketika mereka memintanya mengembalikan istri dan anak-anak mereka {cite:mubarakpuri-raheeq ص421}.
+Foster-kinship with Banu Sa'd ibn Bakr was among the strongest things that the [[event/hawazin-delegation-and-amnesty|Hawazin delegation]] invoked with the Prophet when they asked him to return their women and children {cite:mubarakpuri-raheeq p.421}.
 
-## Untuk pengunjung muda
-Al-Shaimaa adalah saudara perempuan Nabi yang menyusui karena ia tinggal bersamanya saat kecil di gurun Bani Sa'd. Ketika ia menemukannya di antara para tawanan, ia menghormatinya, mendudukkannya dengan jubahnya, dan menyerahkannya kepada keluarganya.
+## For young visitors
+Al-Shayma' was the Prophet's foster-sister, because she had lived with him as a child in the desert of Banu Sa'd. When he found her among the captives, he honoured her, seated her on his cloak, and released her to her people.
 
-
-## Namanya dan Hak Asuh Nabi (Al-Raheeq Al-Makhtum, hlm. 55)
-Nektar yang disegel menyebutnya Hudhafa atau Jadhama bint al-Harith, dan dikatakan bahwa Al-Shaima' adalah gelar yang sebagian besar melampaui namanya, dan ia menganggapnya sebagai saudara Nabi dari menyusui di rumah. [[person/halima-al-sadiyya|Halima]] bersama Abdullah dan Anisa putra-putra Al-Harith. Disebutkan bahwa dia biasa memeluk Nabi saat masa kecilnya {cite:mubarakpuri-raheeq p.55} {cite:zad-al-maad 1/19}.
+## Her name and her care of the Prophet (The Sealed Nectar, p.55)
+The Sealed Nectar calls her Hudhafa or Judhama bint al-Harith, and says that al-Shayma' became the title that prevailed over her own name. It counts her among the Prophet's foster-siblings in Halima's house, together with the two sons of al-Harith, Abd Allah and Unaysa. It notes that she used to tend the Prophet in his childhood {cite:mubarakpuri-raheeq p.55} {cite:zad-al-maad 1/19}.

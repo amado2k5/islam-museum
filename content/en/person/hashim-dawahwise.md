@@ -2,28 +2,27 @@
 id: person/hashim-dawahwise
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/hashim-dawahwise.md}
+translators: []
 ---
-## Ringkasan
-Hashem, seorang pengkhotbah dan penonton asal Inggris, serta salah satu manajer saluran 'DawahWise' di YouTube bersama Mansour, menyatakan bahwa situs resmi proyek menyatakan bahwa saluran tersebut 'dijalankan oleh Mansour dan Hashim,' dan menyediakan edukasi serta menangani isu-isu yang menarik bagi komunitas Muslim melalui debat, siaran langsung, dan video yang berpengetahuan. Semua sumber yang diverifikasi museum hanya memanggilnya dengan nama depan, 'Hashem,' tanpa nama keluarga yang terverifikasi. Kartu ini mengonfirmasi nama yang beredar oleh sumber dan tidak berspekulasi nama keluarga. {cite:dawahwise-website} {cite:youtube-dawahwise}
+## Overview
+Hashim is a British street preacher and debater, and a co-host of the DawahWise YouTube channel with Mansur; the project's official website states that "DawahWise is a YouTube channel run by Mansur and Hashim, dedicated to providing education and addressing issues relevant to the Muslim community" through debates, live streams and informative videos. Every source the museum could check bills him by his first name alone, "Hashim", with no documented family name, so this record carries the name exactly as the sources use it and guesses no surname. {cite:dawahwise-website} {cite:youtube-dawahwise}
 
-Hashem dikenal karena debat publiknya di Preachers' Corner di Hyde Park, London bersama orang Kristen, ateis, Yahudi, dan lainnya, membahas topik seperti deifikasi Yesus dan memperbaiki apa yang ia anggap sebagai kesalahan dalam narasi Kristen populer; klip-klipnya juga beredar di saluran Preachers' Corner lain seperti 'The Call in the Preachers' Corner' Corner' (SC Dawah). {cite:youtube-dawahwise}
+Hashim is known for his public debates at Speakers' Corner in London's Hyde Park with Christians, atheists, Jews and others, taking up subjects such as the deification of Jesus and correcting what he presents as common Christian misconceptions; his clips also circulate on other Speakers' Corner channels such as SC Dawah. {cite:youtube-dawahwise}
 
-Hashem tidak memiliki artikel Wikipedia atau entri Wikidata pada tanggal verifikasi (24 Oktober 2026); oleh karena itu, tag ini didasarkan pada saluran dan situs web proyek, sehingga singkat dan tidak mengaitkan fakta kepadanya yang tidak dibuktikan oleh sumber-sumber tersebut, dan museum tidak mengonfirmasi tanggal lahir atau lokasinya.
+No Wikipedia article and no Wikidata item exist for him as of the check date (24 October 2026); this record therefore rests on the channel and the project's website, is deliberately short, attributes to him nothing those sources do not support, and records no birth date or place for him.
 
-## Karier dan Karya
-Hashim menjadi pembawa acara bersama seri saluran bincang-bincang "Demystifying Hinduism" bersama Mansour dan Mohammed, yang telah menghadirkan akademisi dan pemimpin agama Hindu, termasuk Dr. Howard Reznick, bersama tamu Muslim seperti sejarawan Adnan Rashid; deskripsi seri menyatakan bahwa tujuan undangan Wise adalah untuk mengajar, belajar, dan menginspirasi audiens agar seimbang dan jelas dalam dialog antaragama mereka, serta membangun jembatan dan meningkatkan pemahaman antaragama adalah kepentingan bersama. {cite:youtube-dawahwise}
+## Career and work
+Hashim co-hosts the channel's "Demystifying Hinduism" dialogue series with Mansur and Mohammad, which has hosted Hindu academics and religious leaders, among them Dr Howard Resnick, alongside Muslim guests such as the historian Adnan Rashid; the series description states DawahWise's goal "to educate, inform and inspire you, so that you may be balanced and articulate in your interactions during interfaith discussions", and that building bridges and improving interfaith understanding is a common interest. {cite:youtube-dawahwise}
 
-Siaran langsung saluran tanya jawab menampilkan tim yang terdiri dari Mansour, Hakim, Al-Yamani, Ibn Hazm, dan Fouad. Pendiri museum mencatat sekitar 469.000 pelanggan untuk saluran ini pada Oktober 2026, jumlah platform yang terus berubah. Situs web proyek ini menghubungkan saluran saudara dalam berbagai bahasa dan saluran "Da'wah Wise Gold". {cite:youtube-dawahwise} {cite:dawahwise-website}
+He appears in the channel's live Q&A streams in a panel with Mansur, Hakim, Yemeni, Ibn Hazm and Fawad. The founder's harvest recorded about 469,000 subscribers for the channel in October 2026, a platform figure that changes constantly, and the project's website links sister channels in several languages and a DawahWise Gold channel. {cite:youtube-dawahwise} {cite:dawahwise-website}
 
-Situs web proyek menyatakan bahwa misinya adalah "memungkinkan orang memperoleh pemahaman yang lebih dalam tentang Islam," mendorong dialog yang bermakna, serta mengeksplorasi dan menerapkan ajaran Islam dalam kehidupan sehari-hari. {cite:dawahwise-website}
+The project's website states its mission as empowering people with a deeper understanding of Islam, fostering meaningful conversations and exploring Islamic teachings and their application in daily life. {cite:dawahwise-website}
 
-## Posisi dan Kritik
-Bagian ini harus dibaca sebagai penyajian posisi yang dikutip dari sumber, bukan sebagai penilaian dari museum.
+## Positions and criticism
+This section should be read as a presentation of positions reported by the sources, not as a verdict of the museum on them.
 
-Debat Speakers' Corner secara alami diadakan dalam suasana kompetitif yang panas, dengan cuplikan debat Hashem beredar dengan judul perayaan di saluran penggemar, sementara deskripsi video undangan Wise menegaskan aturan proyek: bahwa ia tidak pernah menyerukan kekerasan atau aktivitas ilegal, menolak pelakunya, dan mengharapkan penontonnya mematuhi hukum negara mereka. Saluran ini menekankan dalam siarannya bahwa pendapat tamu dan penelepon adalah pendapat mereka sendiri dan tidak selalu mencerminkan undangan Wise. {cite:youtube-dawahwise} {cite:dawahwise-website}
+Speakers' Corner debates are by nature adversarial and heated, and clips of Hashim's debates circulate under celebratory titles on fan channels, while DawahWise's own video descriptions publish the project's ground rules: it has never advocated or encouraged violence or illegal activity, completely disavows anyone who commits them, and expects its audience to obey the laws of their localities. In its live streams the channel stresses that the views of guests and callers are their own and do not necessarily reflect those of DawahWise. {cite:youtube-dawahwise} {cite:dawahwise-website}
 
-## Referensi
-- Sumber-sumber yang disebutkan di atas, yang tercatat dalam `data/source/`.
-- Terjemahan dan penyuntingan selanjutnya dari artikel memerlukan tinjauan berkala dengan tanggal pembaruan yang jelas.
+## References
+- The defined sources cited above, registered in `data/source/`.
+- Later translations and edits of this article need periodic review with clear update dates.

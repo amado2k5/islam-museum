@@ -2,40 +2,39 @@
 id: person/nasr-al-din-tubar
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/nasr-al-din-tubar.md}
+translators: []
 ---
 
-# Nasr al-Din Tobar
+# Nasr al-Din Tubar
 
 ## Summary
 
-Nasr El-Din Tobar (7 Juni 1920 – 16 November 1986) adalah seorang pembaca Al-Qur'an Mesir dan penyanyi religius, salah satu tokoh terkemuka dalam doa di radio Mesir, yang menyampaikan hampir dua ratus doa. {cite:wikipedia-nasr-al-din-tubar-ar} {cite:wikidata-nasr-al-din-tubar}
+Nasr al-Din Tubar (7 June 1920 – 16 November 1986) was an Egyptian Qur'an reciter and religious singer, one of the great voices of the supplication (ibtihal) on Egyptian radio, with some two hundred ibtihalat to his name. {cite:wikipedia-nasr-al-din-tubar-ar} {cite:wikidata-nasr-al-din-tubar}
 
-## Jalan Menuju Radio
+## The road to the radio
 
-Ia menghafal Al-Qur'an dan menjadi terkenal di kota dan desa Dakahlia. Teman-temannya menyarankan agar ia mengikuti ujian radio, gagal lima kali berturut-turut sampai ia bosan, lalu ketekunan orang-orang di sekitarnya mendorongnya untuk mencoba lagi, dan ia berhasil di kelas tujuh. {cite:wikipedia-nasr-al-din-tubar-ar}
+He memorised the Qur'an and became known across Dakahlia, and friends urged him to sit the radio's tests. He failed five times in a row, lost heart, and was pushed by those around him to try again — and passed at the seventh attempt. {cite:wikipedia-nasr-al-din-tubar-ar}
 
-## Doa
+## The ibtihalat
 
-Di antara permohonannya adalah: 'Wahai Pemilik Raja,' 'Yang Menjawab Para Pemohon,' 'Yang Paling Manggil,' 'Wahai Engkau yang Miliknya di Yathrib,' 'Antara Zamzam,' 'Wahai Tanah Kekasih,' 'Berdirilah Dengan Hormat,' 'Taha Al-Bashir,' 'Wahai Malam Putus,' 'Ramadan Cerah,' 'Paus dan Laba-laba,' 'Rakyat Gajah,' dan 'Wahai Penolong Orang Tertindas.' {cite:wikipedia-nasr-al-din-tubar-ar}
+His supplications include 'Ya Malik al-Mulk', 'Mujib al-Sa'ilin', 'Jalla al-Munadi', 'Ya Man Lahu fi Yathrib', 'Ma Bayna Zamzam', 'Ya Diyar al-Habib', 'Qif Adaban', 'Taha al-Bashir', 'Ya Laylat al-Qadr', 'Ramadan Ashraq', 'The Whale and the Spider', 'The People of the Elephant' and 'Ya Nasir al-Mazlumin'. {cite:wikipedia-nasr-al-din-tubar-ar}
 
-## Al-Qur'an dan Sekte yang Terhormat
+## The mujawwad Qur'an and the ensemble
 
-Pada tahun 1978, ia merekam bersama Mujood Quran of the Kingdom of Saudi Arabia Radio and Television bersama Sheikh Mahmoud Al-Bujairmi, menandai Al-Quran kedua yang direkam untuk radio dan televisi. {cite:wikipedia-nasr-al-din-tubar-ar}
+In 1978 he recorded the joint mujawwad Qur'an for the radio and television of Saudi Arabia with Shaykh Mahmoud al-Bujayrimi, the second Qur'an recorded for radio and television at once. {cite:wikipedia-nasr-al-din-tubar-ar}
 
-Pada tahun 1980, ia terpilih sebagai pengawas dan pemimpin kelompok nyanyian keagamaan yang berafiliasi dengan Academy of Arts, berpartisipasi dalam perayaan Hari Seni dan Budaya, bernyanyi di Albert Hall di London selama upacara Konferensi Islam Dunia, bepergian ke banyak negara Arab dan asing, dan pers Jerman menulis tentang dirinya bahwa suaranya "menyentuh tali hati." Ia diangkat sebagai pembaca dan penyanyi Tawasheeh di Masjid Al-Khazandara di Shubra. {cite:wikipedia-nasr-al-din-tubar-ar}
+In 1980 he was chosen to lead the religious-song ensemble of the Academy of Arts; he took part in Egypt's festival of art and culture, sang at the Royal Albert Hall in London at the World Islamic Conference's concert, travelled widely, and was described by the German press as a voice 'that strikes the strings of the heart'. He was appointed reciter and singer of tawashih at the Khazindara Mosque in Shubra. {cite:wikipedia-nasr-al-din-tubar-ar}
 
 ## Death
 
-Ia meninggal pada [[place/cairo|Kairo]] Pada 16 November 1986. {cite:wikipedia-nasr-al-din-tubar-ar} {cite:wikidata-nasr-al-din-tubar}
+He died in [[place/cairo|Cairo]] on 16 November 1986. {cite:wikipedia-nasr-al-din-tubar-ar} {cite:wikidata-nasr-al-din-tubar}
 
 ## Footprint
 
-Ia memiliki artikel di Wikipedia bahasa Arab saja menurut Wikidata pada 6 November 2026. {cite:wikidata-nasr-al-din-tubar}
+Wikidata listed an article on him in Arabic Wikipedia only on 6 November 2026. {cite:wikidata-nasr-al-din-tubar}
 
-## Referensi
+## References
 
-- Artikel Wikipedia Arab, ditinjau 31 Mei 2026. {cite:wikipedia-nasr-al-din-tubar-ar}
+- Arabic Wikipedia article, revision of 31 May 2026. {cite:wikipedia-nasr-al-din-tubar-ar}
 
-- Elemen Wikidata Q12248487. {cite:wikidata-nasr-al-din-tubar}
+- Wikidata item Q12248487. {cite:wikidata-nasr-al-din-tubar}

@@ -2,18 +2,19 @@
 id: person/khadija-sultana-of-the-maldives
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/khadija-sultana-of-the-maldives.md}
+translators: ["Claude Opus 5.5 (claude-opus-5-5)"]
+status:
+  review: published
+provenance: { generated_by: "Claude Code (OCR-harvest worker L)", model: claude-opus-5-5, run: ocr-harvest-2026-11-04, source: "rihla-ibn-battuta-ihya-al-ulum-1987 pp. 588, 591-592, 603; translated from the Arabic page" }
 ---
-## Ringkasan
-Khadija, Sultan Dhibat al-Mahl (Maladewa) selama kunjungan Ibn Battuta kepadanya, dan ia menganggap itu sebagai salah satu keajaiban Aljazair bahwa sultannya adalah seorang wanita {cite:rihla-ibn-battuta-ihya-al-ulum-1987 p. 591}. Garis keturunannya tercatat sebagai: Khadijah, putri Sultan Jalal al-Din Umar, putra Sultan Salah al-Din Saleh al-Banjali. Raja itu untuk kakeknya dan kemudian untuk ayahnya. {cite:rihla-ibn-battuta-ihya-al-ulum-1987 p. 591}.
+## Summary
+Khadija was the ruler of the islands of Dhibat al-Mahal (the Maldives) when Ibn Battuta visited them, and he counts it among the wonders of those islands that their ruler was a woman {cite:rihla-ibn-battuta-ihya-al-ulum-1987 p. 591}. He gives her lineage: Khadija daughter of Sultan Jalal al-Din Umar son of Sultan Salah al-Din Salih al-Banjali; the kingdom had belonged to her grandfather and then to her father {cite:rihla-ibn-battuta-ihya-al-ulum-1987 p. 591}.
 
-## Kenaikannya ke kekuasaan
-Ibn Battuta menceritakan bahwa ketika ayahnya meninggal, Shihab al-Din menjadi wali saat masih muda. Wazir Abdullah ibn Muhammad al-Hadrami menikahi ibunya dan menang atas kepemimpinannya. Ketika Shihab al-Din dewasa, ayah tirinya mengasingkan wazir itu ke Aljazair, Swedia, dan menjadi raja merdeka. {cite:rihla-ibn-battuta-ihya-al-ulum-1987 p. 591}. Juga disebutkan bahwa diceritakan tentang Shihab al-Din bahwa ia akan pergi ke tempat suci para penguasanya pada malam hari, sehingga mereka menggulingkannya dan mengasingkannya ke provinsi Haldatni, serta mengirim mereka yang membunuhnya. Hanya saudara perempuannya Khadijah yang Tua, Maryam, dan Fatima yang tersisa dari rumah tangga kerajaan, sehingga mereka membawa Khadijah Sultana {cite:rihla-ibn-battuta-ihya-al-ulum-1987 p. 591}.
+## Her accession
+Ibn Battuta relates that when her father died her brother Shihab al-Din succeeded while still young; the vizier Abdallah ibn Muhammad al-Hadrami married his mother and dominated him, and when Shihab al-Din came of age he exiled his stepfather the vizier to the al-Suwayd islands and ruled alone {cite:rihla-ibn-battuta-ihya-al-ulum-1987 p. 591}. He then says that Shihab al-Din was reported to visit the wives of his officials by night, so they deposed him, exiled him to the Haladutni district and sent someone who killed him there; none of the royal house was left but his sisters Khadija the eldest, Maryam and Fatima, and they made Khadija sultana {cite:rihla-ibn-battuta-ihya-al-ulum-1987 p. 591}.
 
-## Pemerintahannya
-Ibn Battuta mengatakan bahwa Khadijah menikah dengan tunangan mereka, Jamal al-Din, yang menjadi wazir dalam urusan tersebut dan menunjuk putranya Muhammad untuk berkhotbah menggantikannya. Namun, perintah dilaksanakan atas namanya, dan mereka menuliskannya di daun palem, dan pengkhotbah menyebutnya pada hari Jumat serta mendoakan untuknya {cite:rihla-ibn-battuta-ihya-al-ulum-1987 p. 591}. Disebutkan dalam adat mereka bahwa ketika seorang asing datang ke dewan, ia membawa dua pakaian, melayani atas nama Sultan, dan melempar salah satunya, lalu melayani wazirnya, suaminya Jamal al-Din, dan melemparkan yang lainnya {cite:rihla-ibn-battuta-ihya-al-ulum-1987 p. 592}. Ia mengatakan bahwa tentaranya sekitar seribu orang, sebagian besar adalah orang asing {cite:rihla-ibn-battuta-ihya-al-ulum-1987 p. 592}. Perlu disebutkan bahwa dia tidak menutupi kepalanya seperti wanita Aljazair lainnya {cite:rihla-ibn-battuta-ihya-al-ulum-1987 p. 588}.
+## Her rule
+Ibn Battuta says Khadija was married to their khatib Jamal al-Din, who became vizier and held real power and put his son Muhammad in his place as khatib, yet orders were issued only in her name, written on palm-leaves, and the khatib named her and prayed for her at the Friday sermon {cite:rihla-ibn-battuta-ihya-al-ulum-1987 p. 591}. He notes the custom that a stranger coming to the palace brought two cloths, bowing towards the sultana and throwing one, then bowing to her vizier, her husband Jamal al-Din, and throwing the other {cite:rihla-ibn-battuta-ihya-al-ulum-1987 p. 592}. He says her troops numbered about a thousand, mostly foreigners {cite:rihla-ibn-battuta-ihya-al-ulum-1987 p. 592}. He mentions that she, like the other women of the islands, did not cover her head {cite:rihla-ibn-battuta-ihya-al-ulum-1987 p. 588}.
 
-## Dalam berita wafatnya Ibn Battuta
-Ibn Battuta menyebutkan bahwa saudari Sultan mengeluh kepadanya tentang perjalanan ibunya bersamanya. Ketika dia tidak bisa mencegahnya, dia menuntut agar perhiasan yang dimilikinya dipulangkan karena itu milik Bandar kecuali ada saksi yang bersaksi bahwa Jalal al-Din memberikannya kepadanya. Dia mengembalikannya. {cite:rihla-ibn-battuta-ihya-al-ulum-1987 p. 603}.
+## In the account of Ibn Battuta's departure
+Ibn Battuta says the sultana's sister complained to her that their mother was travelling with him; unable to stop her, the sultana demanded the return of the jewellery she held, since it came from the bandar treasury unless witnesses showed Jalal al-Din had given it to her, and it was returned {cite:rihla-ibn-battuta-ihya-al-ulum-1987 p. 603}.

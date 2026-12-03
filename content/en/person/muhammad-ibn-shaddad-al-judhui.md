@@ -2,11 +2,10 @@
 id: person/muhammad-ibn-shaddad-al-judhui
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/muhammad-ibn-shaddad-al-judhui.md}
+translators: [ai]
 ---
-## Ringkasan
-Abu Abdullah al-Ansari, hakim yang dikenal sebagai al-Jadh'i, meneruskan dari Mas'ad ibn Musarrhad, Ali ibn al-Madini, Ibn al-'Uyaynah, dan lainnya; Abu Umar dan Ibn al-Samak meneruskan dari beliau, dan ia dapat dipercaya. {cite:muntazam-ibn-al-jawzi p. 189}
+## Summary
+Abu 'Abd Allah al-Ansari, the qadi known as al-Judh'u'i, transmitted from Musaddad ibn Musarhad, 'Ali ibn al-Madini and Ibn 'Uyayna among others; Abu 'Umar and Ibn al-Sammak transmitted from him, and he was reliable. {cite:muntazam-ibn-al-jawzi p. 189}
 
-## Sebelum Terakreditasi
-Diceritakan bahwa dua hakim dan saksi kota damai dibawa ke hadapan Al-Mu'tamid 'ala Allah untuk bersaksi melawannya mengenai utang yang ia timbulkan karena tekanan saat ia membayar pemimpin Zanj. Ismail ibn Bulbul membacakan dokumen itu kepada mereka dan berkata: Pemimpin umat beriman memerintahkan kalian untuk bersaksi melawannya seperti yang disebutkan dalam dokumen ini. Para pria bersaksi sampai dokumen itu sampai kepada al-Judh'i, yang mengambilnya dan naik takhta. {cite:muntazam-ibn-al-jawzi p. 189}
+## Before al-Mu'tamid
+It is related that the qadis and witnesses of the City of Peace were brought before al-Mu'tamid 'ala Allah to testify against him concerning a debt he had incurred under duress while spending on the Zanj leader. Isma'il ibn Bulbul read them the document and said: the Commander of the Faithful orders you to testify against him as this document states. The men testified until the document reached al-Judh'u'i, who took it in his hand and stepped forward to the throne. {cite:muntazam-ibn-al-jawzi p. 189}

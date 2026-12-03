@@ -2,12 +2,11 @@
 id: person/khalid-ibn-jafar-al-kilabi
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/khalid-ibn-jafar-al-kilabi.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
 ## Overview
-Khalid ibn Ja'far al-Kalbi, sahabat Nu'man al-Nu'man ibn al-Mundhir, raja al-Hirah. Ia bertengkar tentang al-Nabaqa al-Dhubyani dengan pelayan raja hingga akhirnya membawanya ke sana. {cite:muruj-al-dhahab p. 417-418}
+Khalid ibn Ja'far al-Kilabi, boon companion of al-Nu'man ibn al-Mundhir, king of al-Hira. He interceded for al-Nabigha al-Dhubyani with the king's chamberlain until he brought him in. {cite:muruj-al-dhahab p. 417-418}
 
-## Akun lain
-Al-Baldhuri mengatakan ia bertempur melawan Abbasiyah dan tewas bersama para sahabatnya ketika pemimpin mereka Zuhayr ibn Judhimah dibunuh. Kemudian ia pergi kepada al-Nu'man dan mencari perlindungan karena takut mengejar rakyatnya demi darah Zuhayr. Al-Harith ibn al-Zalim masuk dan membunuhnya, dan saudaranya Al-Ahwas pergi bersama Banu Amir untuk mencari pembunuhnya, yang terjadi pada hari mereka mundur. {cite:ansab-al-ashraf p. 40}
+## Other accounts
+Al-Baladhuri says that he fought the Banu Abs and was killed, with his companions, when their chief Zuhayr ibn Judhayma was killed. He then went to al-Nu'man and sought his protection, fearing the pursuit of his people for the blood of Zuhayr. Al-Harith ibn Zalim entered and killed him, and his brother al-Ahwas went out with the Banu Amir to seek his killer, and that was the day of Rahrahan. {cite:ansab-al-ashraf p. 40}

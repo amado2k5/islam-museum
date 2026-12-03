@@ -1,29 +1,28 @@
 ---
 id: person/mehmed-sevket-eygi
 lang: en
-source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/mehmed-sevket-eygi.md}
+source_lang: en
+translators: []
 ---
 
-# Mohamed Shawkat Aigi
+# Mehmed Şevket Eygi
 
-## Komposisi
+## Formation
 
-Mehmet Şukat Ayğı lahir pada 7 Februari 1933 di Erğli, provinsi Zonguldak di Laut Hitam, dan ia adalah satu-satunya putra dalam keluarganya. Ia belajar di Sekolah Menengah Galatasaray di Istanbul di mana ia belajar bahasa Prancis, memperoleh kursi di Fakultas Ilmu Politik Universitas Ankara pada tahun 1952, dan lulus pada tahun 1956. Ia bekerja sebagai penerjemah di Pusat Kebudayaan Prancis di Ankara dan selama dua tahun sebagai kepala urusan keagamaan, menjabat sebagai sekretaris pribadi untuk cendekiawan Omar Nusuhi Belman. {cite:source/wikipedia-mehmed-sevket-eygi-en} {cite:source/wikipedia-mehmed-sevket-eygi-tr}
+Mehmed Şevket Eygi was born on 7 February 1933 at Ereğli, in Zonguldak province on the Black Sea, the only child of his family. He was educated at Galatasaray High School in Istanbul, where he learned French, and won a place at Ankara University's Faculty of Political Science in 1952, graduating in 1956. He worked as a translator at the French Cultural Centre in Ankara and for two years at the Directorate of Religious Affairs, and served as private secretary to the scholar Ömer Nasuhi Bilmen. {cite:source/wikipedia-mehmed-sevket-eygi-en} {cite:source/wikipedia-mehmed-sevket-eygi-tr}
 
-## "Islam" dan "Bogun"
+## İslam and Bugün
 
-Pada tahun 1957, bersama sepuluh temannya, ia mendirikan majalah 'Islam,' proyek penerbitan pertamanya. Mulai tahun 1966, ia meluncurkan surat kabar harian 'Bogun,' yang menjadi salah satu surat kabar Islam paling terkenal pada masanya, didukung oleh guru Al-Qur'an Suleiman Helmi Tunahan. Pada 16 Februari 1969, 'Bogun' menerbitkan artikelnya 'Prepare for Jihad'; malam itu, kerumunan menyerang pawai kiri di Istanbul selama peristiwa yang dikenal sebagai 'Bloody Sunday,' menewaskan dua orang dan melukai sekitar dua ratus. Aygi membantah bertanggung jawab atas kekerasan tersebut dan kemudian memenangkan gugatan pencemaran nama baik terhadap jurnalis Soner Yalçin, yang dalam bukunya 'Bei Bebo' dituduh mengatur peristiwa hari itu. {cite:source/wikipedia-mehmed-sevket-eygi-en} {cite:source/zeytinburnu-mehmed-sevket-eygi}
+In 1957 he and ten friends founded the magazine İslam, his first publishing venture. From 1966 he published the daily newspaper Bugün, which became one of the best-known Islamist papers of its period; the Quran teacher Süleyman Hilmi Tunahan was among its supporters. On 16 February 1969 Bugün carried his article "Cihada Hazır Olun" ("Be Ready for Jihad"); that evening a crowd attacked a left-wing march in Istanbul in the events remembered as Bloody Sunday, in which two people were killed and around two hundred injured. Eygi denied responsibility for the violence, and later won a defamation suit against the journalist Soner Yalçın, whose book Bay Pipo had attributed the day's organising to him. {cite:source/wikipedia-mehmed-sevket-eygi-en} {cite:source/zeytinburnu-mehmed-sevket-eygi}
 
-## Pengasingan, kembali, dan 'Melli Gasata'
+## Exile, return and Millî Gazete
 
-Di bawah tekanan dari penuntutan hukum, ia melakukan ziarah pada tahun 1969 dan tinggal di luar negeri selama sekitar enam tahun—di Arab Saudi, Yordania, Beirut, dan Jerman—hingga kasus terhadapnya dibatalkan, dan ia kembali ke Turki pada tahun 1974. Kemudian ia menerbitkan atau menulis di Yeni Istiklal, Büyüküztütüt, Sun Huades, dan Sun Chagari, dan dari tahun 1991 hingga wafatnya, ia menulis kolomnya di Melli Gazate, surat kabar yang berafiliasi dengan gerakan Melli Görüş (Visi Nasional). Ia beberapa kali dipenjara oleh pengadilan karena artikel-artikelnya, termasuk pada tahun 2002 dan 2006, atas tuduhan hasutan dan 'demagogi.' {cite:source/wikipedia-mehmed-sevket-eygi-en} {cite:source/wikipedia-mehmed-sevket-eygi-tr}
+Facing prosecution, he left on the hajj in 1969 and stayed abroad some six years — in Saudi Arabia, Jordan, Beirut and Germany — until the cases against him lapsed; he returned to Turkey in 1974. He went on to publish or write for Yeni İstiklal, Büyük Gazete, Son Havadis and Son Çağrı, and from 1991 until his death he wrote his column in Millî Gazete, the paper associated with the Millî Görüş movement. The courts sent him to prison several times over his articles, including in 2002 and 2006, on convictions recorded as incitement and demagoguery. {cite:source/wikipedia-mehmed-sevket-eygi-en} {cite:source/wikipedia-mehmed-sevket-eygi-tr}
 
-## Posisi dan rekam jejaknya
+## Positions and record
 
-Aygi menulis sebagai pembela deklarasi Ahl al-Sunnah wal-Jama'ah: Ia merekam sebuah buku peringatan yang diterbitkan oleh pemerintah kota Zeytinburnu, ditulis oleh mereka yang mengenalnya, bahwa ia menolak reformasi agama, Islam 'lembut', dan Islam 'moderat', serta menegaskan Sunni sebagai sekte yang diselamatkan. Salah satu bukunya berjudul 'Saya Membela Ahl al-Sunnah.' Selama beberapa dekade, tulisannya memuat teori konspirasi anti-Semit, termasuk tulisan tentang Donma (Seventhists) dan penyangkalan Holocaust; laporan dari Kementerian Dalam Negeri Jerman pada tahun 2010 dan 2011 serta peneliti Rifaat Bali mendokumentasikan posisi ini, serta studi akademis tentang anti-Semitisme di Turki. {cite:source/zeytinburnu-mehmed-sevket-eygi} {cite:source/wikipedia-mehmed-sevket-eygi-en}
+Eygi wrote as a declared defender of the Ahl al-Sunnah wa'l-Jama'a: a municipal memorial volume by people who knew him records that he rejected religious reform and "light" and "moderate" Islam and held to the Ahl al-Sunnah as the saved sect, and one of his own books is titled Ehl-i Sünnet'i Savunuyorum — "I Defend the Ahl al-Sunnah". The same body of writing carried, over decades, antisemitic conspiracy theories, including writings on Dönmeh (Sabbatean) themes and Holocaust denial; German interior-ministry reports of 2010 and 2011 and the researcher Rıfat Bali document these positions, as does scholarship on Turkish antisemitism. {cite:source/zeytinburnu-mehmed-sevket-eygi} {cite:source/wikipedia-mehmed-sevket-eygi-en}
 
-## Kematiannya
+## Death
 
-Ayği tidak menikah maupun memiliki anak. Ia meninggal di rumah sakit di Istanbul pada 12 Juli 2019 karena penyakit jantung; salat diadakan di Masjid Fatih pada 13 Juli di hadapan Presiden Recep Tayyip Erdoğan dan lainnya, dan ia dimakamkan di Pemakaman Pusat Efendi. Ia mewariskan perpustakaannya, yang menyimpan lebih dari 45.000 buku, kepada Perpustakaan Umma di kompleks presiden di Ankara. {cite:source/wikipedia-mehmed-sevket-eygi-en} {cite:source/wikipedia-mehmed-sevket-eygi-tr}
+He never married and had no children. He died in an Istanbul hospital on 12 July 2019, of heart disease; funeral prayers were held at Fatih Mosque on 13 July, attended by President Recep Tayyip Erdoğan among others, and he was buried in Merkezefendi Cemetery. He left his library of more than 45,000 books to the Nation's Library at the Presidential Complex in Ankara. {cite:source/wikipedia-mehmed-sevket-eygi-en} {cite:source/wikipedia-mehmed-sevket-eygi-tr}

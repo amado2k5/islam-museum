@@ -2,13 +2,12 @@
 id: person/sad-ibn-amr-ibn-haram
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/sad-ibn-amr-ibn-haram.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Sa'd ibn Amr ibn Haram al-Ansari dikirim oleh Ammar ibn Yasir, gubernur Kufa, kepada Umar memimpin pasukan untuk menyerang wilayah di belakang Anbar, menurut al-Baldhuri {cite:futuh-buldan-maarif-1407 p.246}.
+Sa'd ibn Amr ibn Haram al-Ansari was sent by Ammar ibn Yasir, governor of Kufa for Umar, at the head of an army to raid the territory beyond al-Anbar, according to al-Baladhuri {cite:futuh-buldan-maarif-1407 p.246}.
 
-## Blow
-Orang-orang benteng Efrat datang kepadanya sejauh Hit, meminta perjalanan aman, dan dia memberikannya. Orang-orang Hit dibebaskan dari kehilangan setengah gereja mereka {cite:futuh-buldan-maarif-1407 p.246}. lihat [[event/conquest-of-hit|Invasi Hit]].
+## Hit
+The people of the fortresses of the Euphrates came to him as far as Hit and asked for safe conduct, and he granted it to them. He made an exception for the people of Hit, in that half of their church was to remain {cite:futuh-buldan-maarif-1407 p.246}. See [[event/conquest-of-hit|the conquest of Hit]].
 
-Dikatakan juga bahwa Mudlij ibn Amr al-Sulaymi sudah ada di sana sebelum beliau, dan dialah yang mengambil alih hathom dan membangunnya {cite:futuh-buldan-maarif-1407 p.246}.
+It is also said that Madhlaj ibn Amr al-Sulami had been there before him, and that he was the one who took charge of its conquest and built al-Hadithah {cite:futuh-buldan-maarif-1407 p.246}.

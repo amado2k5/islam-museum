@@ -2,12 +2,11 @@
 id: concept/lagh-noise-fiqh
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/lagh-noise-fiqh.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Dalam kamus, 'laag' adalah suara campuran dan terdistorsi, suara yang tidak dapat dipahami; 'lagu' adalah ucapan tanpa makna atau efek. Perbedaannya adalah 'lagh' memiliki makna yang dimaksudkan, sementara 'lagu' mungkin tidak memiliki makna yang dimaksudkan {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13646}.
+## Summary
+Lagh, in lexicon, is confused and mixed noise, a din that cannot be understood; lagw is speech without meaning or effect. The difference is that lagh has a meaning intended, while lagw may not {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13646}.
 
-## Putusan
-Sebagian besar ahli hukum menyarankan untuk menurunkan volume dan membawa suara yang tidak diinginkan di tiga tempat: saat pemakaman, perang, dan peringatan, baik melalui pembacaan, doa, tahleel, atau berkat Nabi, berdasarkan laporan Qais ibn Abbad {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13646}. Mayoritas tidak termasuk murid Haji, karena meninggikan suara dianjurkan dalam hadis Gabriel, yang memerintahkan para sahabat Nabi untuk meninggikan suara mereka selama Talbiyah, terutama ketika kondisi berubah, seperti saat naik, turun, atau naik {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13646} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13647}.
+## The ruling
+Most jurists recommend lowering the voice, and hold noise disliked in three places: while following a funeral, in war, and during remembrance, whether by recitation, invocation, tahlil or blessing the Prophet, on the report of Qays ibn Abbad {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13646}. The majority make an exception for the talbiya of the pilgrimage, where raising the voice is recommended, on the hadith of Gabriel bidding the Prophet's companions to raise their voices in talbiya, especially when the state changes, as in mounting, dismounting or ascending {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13646} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13647}.
 

@@ -2,12 +2,11 @@
 id: person/elton-mayo
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/elton-mayo.md}
+translators: ["Devin (SWE-2 High)"]
 ---
-## Ringkasan
-Tarek Al-Suwaidan menampilkan Elton Mayo sebagai seorang dokter yang membantah klaim Taylor bahwa uang adalah satu-satunya tujuan manusia, sebaliknya berargumen bahwa manusia memiliki kebutuhan sosial—apresiasi, keamanan, dan rasa memiliki—dalam apa yang kini dikenal sebagai Teori Y. {cite:assabile-tareq-al-suwaidan administrative-processus-abilities/ep01 00:31:00}.
+## Summary
+Tareq al-Suwaidan presents Elton Mayo as the physician who rebutted Taylor's claim that money is man's only goal, arguing instead that man has social needs — appreciation, security and belonging — in what became known as Theory Y {cite:assabile-tareq-al-suwaidan administrative-processus-abilities/ep01 00:31:00}.
 
-## Manusia sebagai makhluk sosial
-Al-Suwaidan menjelaskan bahwa Mayo percaya bahwa hal-hal yang lebih penting daripada uang ada bagi manusia, sehingga prinsip "manusia sebagai makhluk sosial" muncul melawan "manusia sebagai makhluk material" Taylor, dan para manajer pabrik mulai peduli pada aspek manusia, motivasi, dan kesetiaan {cite:assabile-tareq-al-suwaidan administrative-processus-abilities/ep01 00:31:30}.
-Menurutnya, Mayo adalah orang yang transformasi sosial dalam manajemen dapat ditelusuri sebelum Maslow {cite:assabile-tareq-al-suwaidan administrative-processus-abilities/ep01 00:32:00}.
+## Man as a social being
+Al-Suwaidan explains that Mayo held that things more important than money exist for man, so the principle of 'man as a social being' arose against Taylor's 'man as a material being', and factory managers began to care for the human side, motivation and loyalty {cite:assabile-tareq-al-suwaidan administrative-processus-abilities/ep01 00:31:30}.
+In his view, Mayo is the one to whom the social turn in management science can be traced, before Maslow {cite:assabile-tareq-al-suwaidan administrative-processus-abilities/ep01 00:32:00}.

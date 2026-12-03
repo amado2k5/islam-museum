@@ -2,14 +2,13 @@
 id: concept/ubna
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/ubna.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Opna, menurut penggunaan para ahli hukum, adalah keadaan ketegasan batin yang membuat seseorang menginginkan tindakan terlarang dari bangsa Lot. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1466}
+## Summary
+Ubna is, in the jurists' usage, a condition in the inner rectum that makes a person desire the forbidden act of the people of Lot. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1466}
 
-## Kesimpulan Keseluruhan
-Orang yang terluka diwajibkan melawan keinginan tersebut dan menahan diri dari penyebabnya. Jika tindakan terlarang dilakukan, aturan sodomi berlaku; jika orang lain menuduhnya, aturan pencemaran nama baik berlaku bagi terdakwa, baik sebagai hukuman tetap maupun sebagai hukuman diskresi. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1467}
+## General ruling
+The afflicted person is asked to struggle against the desire and to refrain from its causes. If he commits the forbidden act, the rules of sodomy apply to him; if another accuses him of it, the rules of slander apply to the accuser, as a fixed punishment or a discretionary one. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1467}
 
-## Area Diskusi
-Para ahli hukum menangani obna dalam konteks mengikuti imam dalam shalat berjamaah (di mana yang berikut dapat dibatalkan), dalam pemilihan cacat dalam penjualan dan fitnah, serta dalam aturan sodomi dalam memisahkan hukuman tetap. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1467}
+## Places of discussion
+Jurists treat ubna in the context of following an imam in congregational prayer (where it can invalidate the following), in the option of defect in a sale, in slander, and in the rules of sodomy in the chapter on fixed punishments. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1467}

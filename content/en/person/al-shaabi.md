@@ -2,16 +2,15 @@
 id: person/al-shaabi
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-shaabi.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Amir ibn Sharahil al-Sha'bi, seorang ahli hukum dari Kufa. Ia meninggal pada tahun 104 H menurut satu pandangan; juga dikatakan tahun 107 H, dan dikatakan ia berusia delapan puluh dua tahun, menurut buku "Tabaqat al-Fuqaha" karya Shirazi. {cite:tabaqat-fuqaha-abbas-1981}
+Amir ibn Sharahil al-Sha'bi, the jurist of Kufa. He died in 104 AH according to one view; it is also said 107 AH, and it is said he was eighty-two years old, according to al-Shirazi's "Classes of the Jurists". {cite:tabaqat-fuqaha-abbas-1981}
 
-## Laporan tentang dirinya
-Entri [[place/rayy|Opini]] bersama Qutaybah ibn Muslim, sehingga Qutaybah menanyakan minuman yang ia sukai. Ia memberikan jawaban yang terkenal dalam buku al-Mas'udi. Abd al-Malik ibn Marwan adalah sahabatnya dan mengajarinya arah angin. {cite:muruj-al-dhahab p.87}
+## Reports about him
+He entered [[place/rayy|al-Rayy]] with Qutayba ibn Muslim, and Qutayba asked him which drink he liked best. He gave a well-known answer recorded in al-Mas'udi's book. Abd al-Malik ibn Marwan was his boon companion, and taught him the directions of the winds. {cite:muruj-al-dhahab p.87}
 
-Sumber menunjukkan bahwa ia bersama Ibn Sirin ketika ia bertanya kepada Umar ibn Hubayrah pada tahun 103 H. {cite:muruj-al-dhahab p.190}
+The sources note that he was with Ibn Sirin when he asked Umar ibn Hubayra in 103 AH. {cite:muruj-al-dhahab p.190}
 
-## Catatan untuk Peneliti
-- Sumber kedua diperlukan untuk tanggal kematiannya.
+## Notes for researchers
+- A second source for the date of his death is needed.

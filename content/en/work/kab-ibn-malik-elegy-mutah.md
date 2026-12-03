@@ -2,12 +2,11 @@
 id: work/kab-ibn-malik-elegy-mutah
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/kab-ibn-malik-elegy-mutah.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Sebuah puisi oleh Ka'b ibn Malik al-Ansari ([[person/kaab-ibn-malik|Ka'b bin Malik]]) di mana ia menangis para syuhada Mu'tah dan menggambarkan kesabaran serta keberanian mereka di jalan Allah. Ibn Ishaq menceritakannya dalam konteks pembahasannya tentang Pertempuran Mu'tah. {cite:ibn-hisham-saqqa}
+## Overview
+A qasida by [[person/kaab-ibn-malik|Ka'b ibn Malik al-Ansari]] lamenting the martyrs of Mu'ta and describing their patience and boldness in the way of God. Ibn Ishaq transmits it in the course of his account of the Battle of Mu'ta. {cite:ibn-hisham-saqqa}
 
-Ingat puisinya [[person/jafar-ibn-abi-talib|Ja'far ibn Abi Talib]] و [[person/zayd-ibn-haritha|Zaid bin Haritha]] و [[person/abd-allah-ibn-rawaha|Abdullah bin Rawaha]]. {cite:ibn-hisham-saqqa}
+The qasida mentions [[person/jafar-ibn-abi-talib|Ja'far ibn Abi Talib]], [[person/zayd-ibn-haritha|Zayd ibn Haritha]] and [[person/abd-allah-ibn-rawaha|Abdullah ibn Rawaha]]. {cite:ibn-hisham-saqqa}
 
-Atribusinya kepada Ka'b belum diverifikasi dari sumber lain; di sini tercatat sebagai narasi Ibn Ishaq. Museum tidak mengirimkan teks ayat-ayat tersebut.
+Its attribution to Ka'b has not been confirmed from another source, so it is recorded here as Ibn Ishaq's transmission. The museum does not reproduce the text of the verses.

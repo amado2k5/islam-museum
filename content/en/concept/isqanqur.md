@@ -2,15 +2,14 @@
 id: concept/isqanqur
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/isqanqur.md}
+translators: [ai]
 ---
 
 ## Nature and selection
-Seekor kadal air yang tertangkap di Sungai Nil Mesir; mereka mengatakan itu adalah garis keturunan buaya, dan ketika diletakkan di luar air, tumbuh di luar {cite:canon-ibn-sina-print-v1 p.368}. Hal terbaik untuk diburu di musim semi dan saat bersemangat; bagian terbaiknya adalah pusar {cite:canon-ibn-sina-print-v1 p.368}. Ada catatan kaki yang menyebutkan nama saqqanqour {cite:canon-ibn-sina-print-v1 p.368}.
+A water lizard caught in the Nile of Egypt; they say it is of the crocodile's line and that, placed out of the water, it grows outside it {cite:canon-ibn-sina-print-v1 p.368}. The best is that caught in spring and at the time of its arousal; the best of its parts is the navel {cite:canon-ibn-sina-print-v1 p.368}. A footnote gives the name as al-saqanqur {cite:canon-ibn-sina-print-v1 p.368}.
 
 ## Temperament and actions
-Klip tersebut tidak memberikan karakter pada hal itu pada tahap ini.
+The passage gives no temperament for it at this point.
 
 ## Uses by organ
-Sendi: Membantu mengobati penyakit saraf dingin {cite:canon-ibn-sina-print-v1 p.369}. Organ ekskresi: Garamnya merangsang nafsu, terutama dagingnya, terutama daging di area pusar dan dekat ginjalnya, dan terutama lemaknya {cite:canon-ibn-sina-print-v1 p.369}.
+Joints: it helps cold ailments of the nerves {cite:canon-ibn-sina-print-v1 p.369}. Excretory organs: its salt stirs desire, how much more its flesh, especially the flesh of its navel region and near its kidney, and above all its fat {cite:canon-ibn-sina-print-v1 p.369}.

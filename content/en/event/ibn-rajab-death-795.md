@@ -2,12 +2,11 @@
 id: event/ibn-rajab-death-795
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/ibn-rajab-death-795.md}
+translators: ["Devin (SWE-2 Medium), draft translation"]
 ---
 
-## Ringkasan
-Ibn Rajab meninggal pada [[place/damascus|Damaskus]] Pada tahun 795 H, tidak ada perbedaan pendapat mengenai tahun, dan mereka berbeda pendapat mengenai bulan: Ramadan menurut Al-Sakhawi dan Ibn Al-Imad, Rajab menurut Ibn Hajar dan Al-Suyuti, serta Abu Al-Mahasin Al-Dimashqi berhenti di antara mereka; ia dimakamkan di Pemakaman Bab Al-Saghir di sebelah makam Sheikh Abu Al-Faraj Abdul Wahid Al-Shirazi Al-Maqdisi (wafat 486 H). {cite:ibn-rajab-jami-ulum-hikam p. 9} {cite:encyclopaedia-of-islam-2 vol. 3 p. 934} {cite:durar-kamina-jil-1993 2/322}
+## Overview
+Ibn Rajab died in [[place/damascus|Damascus]] in 795, with no disagreement over the year; the sources differ on the month — Ramadan for al-Sakhawi and Ibn al-Imad, Rajab for Ibn Hajar and al-Suyuti, while Abu al-Mahasin al-Dimashqi hesitated between them. He was buried at Bab al-Saghir cemetery beside the grave of the shaykh Abu al-Faraj Abd al-Wahid al-Shirazi al-Maqdisi (d. 486). {cite:ibn-rajab-jami-ulum-hikam p. 9} {cite:encyclopaedia-of-islam-2 vol. 3 p. 934} {cite:durar-kamina-jil-1993 2/322}
 
-## penggali kubur
-Ibn Nasir al-Din al-Dimashqi berkata: "Salah satu dari mereka yang menggali makam Ibn Rajab memberitahuku bahwa Sheikh Zain al-Din Ibn Rajab datang kepadanya beberapa hari sebelum dia meninggal dan berkata kepadaku: 'Gali makam di sini untukku.' Dia menunjuk ke tempat di mana dia dimakamkan. Dia berkata, 'Aku yang menggalinya untuknya.' Setelah selesai, dia turun ke dalam kubur dan berbaring di sana, yang membuatnya senang. Dia berkata: 'Ini baik.' Lalu dia keluar dan berkata: 'Demi Tuhan, setelah beberapa hari aku tidak merasa dia dibawa mati dibawa dalam peti matinya, jadi aku meletakkannya di kubur itu.'" {cite:ibn-rajab-jami-ulum-hikam p. 9}
+## The gravedigger
+Ibn Nasir al-Din al-Dimashqi relates: 'the man who dug Ibn Rajab's grave told me that the shaykh Zayn al-Din Ibn Rajab came to him days before his death and said, dig me a niche here, pointing to the very plot where he was buried. I dug it; when I finished he climbed down into the grave, lay in it and it pleased him — "this is good," he said, and came out. Within days, by God, he was brought to me dead in his coffin, and I laid him in that very niche.' {cite:ibn-rajab-jami-ulum-hikam p. 9}

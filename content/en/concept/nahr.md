@@ -2,11 +2,7 @@
 id: concept/nahr
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/nahr.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Dalam linguistik, penyembelihan berarti menusuk unta dengan tombaknya, di mana tenggorokannya terlihat dari atas dada. Menyembelih unta direkomendasikan oleh mayoritas ahli hukum, dan menyembelih apa pun yang lain. Telah ditetapkan bahwa Nabi menyembelih unta dan mengorbankan dua ekor domba jantan. Jika ia menyembelih apa yang disembelih atau membantai apa yang disembelih, maka yang disembelih diperbolehkan menurut mayoritas. Umat Malik mengatakan bahwa itu diperbolehkan karena kebutuhan. Hari penyembelihan menurut mayoritas adalah tiga: hari penyembelihan dan dua hari setelahnya, dan menurut syafi'i, empat hari menurut hadits hari-hari Tashreeq. Disarankan agar unta berdiri tegak dengan tangan kiri yang wajar, dan menurut Maliki, penyembelih mengarahkan hewan korban ke arah qiblah dan menusuknya di bibir, yang disebut nama tersebut. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15542} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15543} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15544} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15545}
-
-## In the Encyclopedia of Islamic Content
-Kartu penyembelihan mendefinisikan penyembelihan sebagai zakat unta dengan menusuk bagian bawah leher di dada saat mereka berdiri, dan menyatakan bahwa kartu ini menusuk unta dengan tombak atau sejenisnya di bagian bubur, yaitu pinggang antara pangkal leher dan dada. Kartu ini khusus untuk unta dari hewan ternak. Dalam bahasa disebutkan bahwa penyembelihan dilakukan di atas dada {cite:islamenc 105/1692}.
+## Summary
+Nahr, in the lexicon, is to stab a camel in its throat-hollow, where the windpipe shows above the chest. Most jurists hold that a camel is to be slaughtered by nahr and other animals by dhabh, on the example of the Prophet who slaughtered camels by nahr and two rams by dhabh. If one slaughters what is to be nahr or nahrs what is to be slaughtered, most jurists hold the animal lawful, while the Malikis allow it only in necessity. The days of nahr are three by the majority (the day and the two after), and four by the Shafi'is, citing the hadith that all days of tashriq are days of slaughter. The best practice is to stand the camel with its left foreleg tied; the Malikis have the slaughterer face the qibla, stand by the right side, hold the upper lip and stab the throat-hollow saying the name of God. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15542} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15543} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15544} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15545}

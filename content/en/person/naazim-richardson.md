@@ -2,34 +2,33 @@
 id: person/naazim-richardson
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/naazim-richardson.md}
+translators: []
 ---
 
-# Nazem Richardson
+# Naazim Richardson
 
-## Ringkasan
+## Summary
 
-Nazem Richardson (26 November 1965 – 24 Juli 2020) adalah pelatih tinju asal Amerika dari Philadelphia, yang paling dikenal karena melatih Bernard Hopkins dan Shane Mosley.{cite:wikipedia-naazim-richardson-en}{cite:wikidata-naazim-richardson}
-Artikel Wikipedia bahasa Inggris menggambarkannya sebagai Muslim yang taat, dan dia dipanggil 'Saudara Nazim.'{cite:wikipedia-naazim-richardson-en}
+Naazim Richardson (26 November 1965 – 24 July 2020) was an American boxing trainer from Philadelphia, most notable for training Bernard Hopkins and "Sugar" Shane Mosley.{cite:wikipedia-naazim-richardson-en}{cite:wikidata-naazim-richardson}
+The English Wikipedia article describes him as a devout Muslim who was often acknowledged as "Brother" Naazim.{cite:wikipedia-naazim-richardson-en}
 
-## Kehidupan Awal dan Karier
+## Career
 
-Richardson tumbuh besar di Philadelphia, meninggalkan rumah orang tuanya pada usia empat belas tahun, dan dipenjara saat remaja. The New York Times mengatakan tinju menariknya keluar dari jalanan North Philadelphia dan memberinya energi serta tujuan.{cite:wikipedia-naazim-richardson-en}
-Ia bekerja sebagai pelatih kepala di Concrete Jungle di Philadelphia dan gym lain di seluruh kota, bekerja untuk sementara waktu di bawah pelatih Bowie Fisher, dan putranya Rock Allen adalah petinju sebelum mengalami kecelakaan mobil.{cite:wikipedia-naazim-richardson-en}
-Pada tahun 2007, ia mengalami stroke yang membuatnya sempat tidak bisa berjalan atau berbicara, lalu kembali ke tinju sebagai pelatih.{cite:wikipedia-naazim-richardson-en}
-Setelah kembali, ia menjadi pelatih 'Sugar' Shane Moseley dalam tiga pertarungan besar: kemenangannya atas Antonio Margarito, dan dua kekalahannya dari Floyd Mayweather Jr. dan Manny Pacquiao.{cite:wikipedia-naazim-richardson-en}
-Sebelum pertarungan Mosley vs. Margarito pada Januari 2009, Richardson menemukan potongan plester keras di kumparan tangan Margarito, yang menghentikan Margarito untuk bertinju selama satu tahun penuh.{cite:wikipedia-naazim-richardson-en}
-Di antara petinju yang ia latih atau latih di sudut mereka juga ada Steve Cunningham dan kerabatnya Carl Dargan, Badr Hari, Yusuf Mack, dan Sergio Martinez.{cite:wikipedia-naazim-richardson-en}
+Richardson was raised in Philadelphia, left home at fourteen, and was jailed as a teenager; The New York Times wrote that boxing took him from the streets of North Philadelphia and gave him energy and purpose.{cite:wikipedia-naazim-richardson-en}
+He was a head trainer at the Concrete Jungle gym in Philadelphia and at other gyms across the city, and worked for a time under the trainer Bouie Fisher; his son Rock Allen was a boxer before a car accident.{cite:wikipedia-naazim-richardson-en}
+In 2007 he suffered a stroke that temporarily left him unable to walk or speak, and he then returned to boxing as a trainer.{cite:wikipedia-naazim-richardson-en}
+On his return he became Shane Mosley's trainer for three major fights: the win over Antonio Margarito and the losses to Floyd Mayweather Jr. and Manny Pacquiao.{cite:wikipedia-naazim-richardson-en}
+Before the Mosley–Margarito fight in January 2009, Richardson caught plaster knuckle pads in Margarito's hand wraps, which led to Margarito's one-year suspension from boxing.{cite:wikipedia-naazim-richardson-en}
+Other fighters he trained or advised include Steve Cunningham, his nephew Karl Dargan, Badr Hari, Yusaf Mack and Sergio Martinez.{cite:wikipedia-naazim-richardson-en}
 
-## Posisi dan Kritik
+## Positions and criticism
 
-Bagian ini harus dibaca sebagai penyajian posisi yang dikutip dari sumber, bukan sebagai penilaian dari museum.
-Artikel berbahasa Inggris menyebutkan agama Richardson di satu tempat: "Seorang Muslim taat, dikenal sebagai 'Saudara' Nazim."{cite:wikipedia-naazim-richardson-en}
-Para Wikipedian memberikan agama ini "Islam" dalam bentuk umum tanpa menyebutkan sekte.{cite:wikidata-naazim-richardson}
-Dan karena deskripsi religiusitas dan panggilan untuk gelar agama bukanlah bukti adanya sekte, doktrinnya tercatat dalam data museum sebagai "tidak diketahui."{cite:wikipedia-naazim-richardson-en}{cite:wikidata-naazim-richardson}
+This section sets out different positions as reported in the sources. It is not a verdict by the museum.
+The English article mentions Richardson's religion once: "A devout Muslim, Richardson was often acknowledged as 'Brother' Naazim."{cite:wikipedia-naazim-richardson-en}
+Wikidata gives his religion as Islam, generically, naming no school.{cite:wikidata-naazim-richardson}
+Because being described as devout and addressed by a religious title is not an attestation of a school, his school is recorded in the museum's data as unknown.{cite:wikipedia-naazim-richardson-en}{cite:wikidata-naazim-richardson}
 
-## Referensi
+## References
 
-- Nazem Richardson — Wikipedia bahasa Inggris{cite:wikipedia-naazim-richardson-en}
-- Nazem Richardson — Wikidata Q6956684{cite:wikidata-naazim-richardson}
+- Naazim Richardson — English Wikipedia{cite:wikipedia-naazim-richardson-en}
+- Naazim Richardson — Wikidata Q6956684{cite:wikidata-naazim-richardson}

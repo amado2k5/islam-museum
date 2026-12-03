@@ -2,66 +2,66 @@
 id: concept/mahr
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/mahr.md}
+translators: []
+status: draft
 ---
-## Definisi
-Mas kawin secara linguistik adalah mas kawin istri, yang merupakan apa yang dibayarkan suami kepada istrinya melalui kontrak pernikahan. Mahar memiliki sembilan nama, termasuk mas kawin, sarang lebah, kewajiban, dan hubungan. Syhafi'i mendefinisikannya sebagai sesuatu yang tidak wajib saat menikah, berhubungan seks, atau kehilangan beberapa bagian yang memaksa. Ini berbeda dengan nafkah; nafkah mewajibkan hadiah untuk dipertahankan, dan mas kawin adalah tanda kehormatan tempat tersebut. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15120}
+## Summary
+The mahr is what the husband gives his wife on marriage, called sadaq, nihla and faridha; it is due in every marriage, and the jurists differ on whether it is part of the contract. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15120}
 
-## Putusan tentang penyebutan dalam kontrak
-Mas kawin wajib dalam setiap pernikahan, dan menyebutkannya dalam kontrak bukanlah syarat keabsahannya menurut kesepakatan para ahli hukum, dan perceraian sah tanpa menyebutkannya. Nabi memutuskan dalam kasus Baru' tentang seorang putri Washiq yang memiliki mas kawin seperti istrinya. Jika penolakannya ditetapkan, kontrak tersebut sah menurut aliran Hanafi, Syafi'i, dan Hanbali, tetapi tidak berlaku menurut Maliki, yang menganggapnya sebagai pilar. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15121} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15122}
+## Its omission
+Naming it is not a condition of validity by consensus, and divorce before consummation is valid without it. Ibn Mas'ud's ruling and the report from Ma'qil in the case of Buru' bint Washiq are cited for the proper dower. Where a husband stipulates no dower, the Hanafis, Shafi'is and Hanbalis hold the marriage valid; the Malikis count the dower a pillar and hold it invalid. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15121} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15122}
 
-## Kondisi dan Jenis Mas Kawin
-Mahar diwajibkan adalah properti yang sudah mapan, dan apa yang berlaku sebagai harga dalam penjualan atau sewa dianggap sebagai mas kawin menurut mayoritas. Mas kawin terdiri dari dua jenis: ketentuan yang ditentukan dalam kontrak, dan mas kawin yang setara, yaitu jumlah yang diinginkan untuk istri dan dianggap sebagai kerabat dari pihak ayah dan kemudian ibu, sesuai dengan karakteristik mereka. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15122} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15123} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15124}
+## Kinds of dower
+Any property valued in sale or hire may serve as dower. There are two kinds: the named dower, fixed by the contract, and the proper dower (mahr al-mithl), the usual amount for women like the wife, judged by her paternal and maternal kin and her qualities. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15122} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15123} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15124}
 
-## Jadikan manfaat itu sebagai mas kawin
-Menurut mazhab Maliki dalam opini terkenal, Shafi'i dan Hanbali, manfaat tersebut diperbolehkan berupa mas kawin, seperti melayani suami untuk jangka waktu tertentu, atau mengajarkan Al-Qur'an kepadanya, yang bertentangan dengan hal ini. Hanafi melarang menjadikan manfaat orang merdeka sebagai mas kawin karena tidak berkelanjutan, dan mereka mengizinkan manfaat properti nyata seperti perumahan dan sejenisnya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15124} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15126} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15127}
+## A benefit as dower
+The Malikis in the better-known view, the Shafi'is and the Hanbalis allow a benefit to be the dower, such as service for a set period, or teaching the Qur'an, on which views differ. The Hanafis refuse a free man's service as dower but allow the use of things, such as lodging in a house. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15124} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15126} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15127}
 
-## Mas kawin terendah dan tertinggi
-Tidak ada batas tetap untuk mas kawin maksimum berdasarkan konsensus, dan ia mendukungnya dengan firman Allah dalam Surah An-Nisa mengenai quntar, serta kisah Umar dalam hal ini. Ada perbedaan pendapat: Syafi'i dan Hanbal tidak memiliki hukuman tetap, Hanafi setidaknya sepuluh dirham, dan Malik seperempat dinar atau tiga dirham. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15129} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15130} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15131}
+## The least and most
+There is no limit to the most, by consensus, citing the verse of the surah of Women on the great sum, and the report of 'Umar on the subject. The Shafi'is and Hanbalis set no least; the Hanafis set ten dirhams; the Malikis a quarter dinar or three dirhams. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15129} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15130} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15131}
 
-## Percepat dan tunda
-Menurut Hanafi dan Shafi'i, diperbolehkan mempercepat atau menunda seluruh mas kawin, baik yang tertunda maupun sebagian, dan kebiasaan menetapkan mas kawin segera jika terjadi keheningan. Penundaan ke periode yang diketahui berlaku menurut Hanafi, sementara Malili memerlukan tenggat waktu yang ditentukan. Hanbal memvalidasi sebagian mas kawin dan menunda sebagian karena kematian atau pemisahan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15135} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15136} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15137}
+## Prompt or deferred
+The Hanafis and Shafi'is allow the whole dower or part of it to be prompt or deferred, with custom deciding the prompt part when nothing is said. The Malikis require a known term. The Hanbalis allow part to fall due at death or separation. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15135} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15136} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15137}
 
-## Istri menolak sampai dia menerimanya
-Istri boleh menahan diri sampai menerima mas kawin, menurut Hanafi, Shafi'i, dan Hanbali, tetapi mas kawin yang ditunda tidak dilarang menurut mayoritas. Menurut sekolah Maliki di Al-Mu'tamid, dia tidak diperbolehkan menahan diri setelah persalinan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15140} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15141}
+## Withholding herself
+A wife may withhold herself until she receives a prompt dower, according to the Hanafis, Shafi'is and Hanbalis; a deferred dower gives no such right according to most jurists. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15140} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15141}
 
-## Apa yang mengonfirmasi mas kawin
-Prinsip aslinya adalah bahwa seorang wanita memiliki mas kawin melalui kontrak, tetapi dapat dibatalkan sampai dikonfirmasi. Mahar dikonfirmasi melalui hubungan seksual suami, kematian salah satu pasangan sebelum penyempurnaan, pembunuhan salah satu dari mereka, dan pengasingan yang benar menurut Hanafi dan Hanbali, tetapi tidak dikonfirmasi dengan ciuman atau kontak langsung menurut Malik dan Shafi'i. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15141} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15142} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15143}
+## What makes it certain
+The dower is owned by the wife on the contract but may fall away until it is made certain. It is made certain by intercourse, by the death of either spouse before consummation, by killing, and by valid seclusion according to the Hanafis and Hanbalis; kissing and touching do not make it certain according to the Malikis and Shafi'is. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15141} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15142} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15143}
 
-## Membagi mas kawin melalui perceraian sebelum penyempurnaan
-Para ahli hukum sepakat bahwa perceraian sebelum penyempurnaan setelah menetapkan mas kawin mewajibkan setengah dari mas kawin yang ditentukan, seperti yang dikatakan Allah Yang Maha Kuasa dalam Surah Al-Baqarah. Para Hanafi telah merinci tempat dan metode pembagian, serta penurunan atau peningkatan mas kawin yang ditentukan setelah kontrak. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15146} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15147} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15148} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15149} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15150} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15151}
+## Halving on divorce before consummation
+Jurists agree that divorce before consummation, after a named dower, requires half of the named sum, on the verse of the surah of the Cow. The Hanafis give details on how the halving works where the dower has grown, shrunk, or been lost. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15146} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15147} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15148} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15149} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15150} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15151}
 
-## Mahar yang disebut
-Mas kawin yang setara wajib didelegasikan menurut mayoritas ahli hukum, dalam kasus ketidakabsahan penamaan, hubungan seksual yang diragukan, dan dalam pemaksaan perzinaan menurut Shafi'i dan Hanbali, serta kualitas istri seperti usia, kecantikan, kekayaan, dan negara diperhitungkan dalam kasus ini. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15155} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15156} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15157} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15158}
+## Proper dower
+The proper dower is owed by most jurists when the marriage is by delegation, when the named dower is invalid, when intercourse is by mistake, and by the Shafi'is and Hanbalis when a woman is forced to fornicate. Her qualities such as age, beauty, wealth and place are weighed. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15155} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15156} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15157} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15158}
 
-## Runtuhnya mas kawin
-Seluruh mas kawin akan hangus oleh perpisahan sebelum penyempurnaan jika dibatalkan tanpa perceraian, seperti opsi, cacat, atau li'an, dan dibatalkan melalui pembebasan atau hadiah dari istri, dan setengahnya diambil kembali melalui perceraian dalam beberapa kasus. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15158} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15159} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15160} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15161}
+## Falling away
+The whole dower falls away on a separation before consummation that is an annulment and not a divorce, such as option, defect or mutual cursing. It falls away by the wife's release or gift; a gift made before the divorce is treated differently. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15158} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15159} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15160} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15161}
 
-## Mas Kawin Dipadukan dengan Kondisi
-Jika suami menyebutkan mas kawin yang kurang dari mas kawin setara dengan syarat manfaat bagi istri dan syarat tersebut tidak terpenuhi, mas kawin setara itu wajib, dan jika syarat tersebut merugikan atau tidak diperbolehkan, mas kawin yang ditentukan adalah wajib. Jika dia menikah dengan dua mas kawin, Hanafi dan kedua otoritas berbeda. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15161} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15162} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15163}
+## Conditions attached
+If a husband names a smaller dower on condition of a lawful benefit to the wife, the condition unmet requires the proper dower; if the condition harms her or is unlawful, the named dower is owed. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15161} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15162} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15163}
 
-## Menerima mas kawin dan istri menghabiskannya untuk itu
-Ayah menerima mas kawin perawan menurut Hanafi, sementara Maliki menganggap wali wajib sebagai penerimanya. Istri memiliki wewenang untuk mendapatkannya, dan keluarga Hanbal berpendapat bahwa ia memiliki dan warisan itu darinya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15164} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15165}
+## Receiving and spending
+The Hanafis hold that a father may receive the dower of a virgin daughter; the Malikis name the compelling guardian. The Hanbalis hold that the wife owns it, and it passes on her death. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15164} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15165}
 
-## Kehancuran dan layak
-Jika mas kawin hilang dalam kepemilikan istri setelah mengambil alih, maka tidak dikembalikan kepada suami, tetapi jika meninggal dalam kepemilikan suami sebelum mengambil alih, maka ia bertanggung jawab. Penjelasan rinci tentang tanggung jawab atas kekurangan dan cacat menurut Hanafi, Maliki, dan Hanbali. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15165} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15166} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15167}
+## Loss and liability
+If the dower perishes in the wife's hands after she received it she has no claim against the husband; if it perishes in his hands before she receives it, he is liable. Defects and shortfalls are treated in detail. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15165} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15166} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15167}
 
-## Perbedaan dalam Mas Kawin
-Jika pasangan tidak sepakat tentang asal nama, jumlah mas kawin, atau penerimaan sebagian darinya, keputusan Hanafi didasarkan pada bukti dan sumpah, serta mas kawin setara dalam aliansi. Keluarga Malik mempertimbangkan konsep kesamaan dan adat. Hanbal biasanya menempatkan pendapat pada suami. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15167} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15168} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15169} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15170} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15171}
+## Disputes
+Where the spouses differ on whether a dower was named, on its amount, or on whether part was paid, the Hanafis apply proof and oath and fall back on the proper dower where both swear; the Malikis consider what custom and the usual dower suggest; the Hanbalis largely accept the claim of the wife. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15167} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15168} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15169} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15170} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15171}
 
-## Mas kawin rahasia dan mas kawin publik
-Jika mereka sepakat secara pribadi mengenai mas kawin dan kemudian mengungkapkan lebih banyak daripada itu secara publik, Hanafi menganggap apa yang disebutkan dalam kontrak publik dalam pandangan yang diinginkan, sementara menurut Maliki apa yang mereka sepakati secara diam-diam, dan Hanbalis menerima jumlah berlebih. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15172} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15173} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15174}
+## Secret and public agreements
+If the spouses agree a dower in private and then announce a higher one, the Hanafis count the public one unless they agree it was for show; the Malikis take the private one; the Hanbalis take the larger. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15172} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15173} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15174}
 
-## Perangkat dan barang-barang rumah tangga
-Mas kawin adalah hak eksklusif bagi istri, yang dapat digunakan sesuka hati, dan menyiapkan rumah adalah kewajiban bagi suami menurut Hanafi, sementara Maliki menganggap istri harus menyiapkan dari itu. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15175} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15176}
+## Household goods
+The dower belongs to the wife to use as she wishes; furnishing the house is the husband's duty according to the Hanafis, while the Malikis hold that she may buy her trousseau from the dower. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15175} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15176}
 
-## Mas kawin dalam penyakit kematian
-Jika seorang pasien menikah dengan penyakit terminal dengan mas kawin setara, hal itu diperbolehkan; jika ia berutang, istri berhak atas warisan (pajak) dari para penghutang. Jika mas kawin melebihi mas kawin yang setara, kenaikan tersebut dianggap sebagai pilih kasih dan hanya berlaku dengan izin ahli waris menurut Hanafi dan Hanbali. Syafi'i dan Malik membedakan antara kematian istri dan kematiannya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15176} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15177} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15178}
+## Dower in fatal illness
+A man who marries in his last illness may do so at the proper dower, and if he owes debts she shares among the creditors. An excess over the proper dower is a gift to an heir that needs the heirs' consent, according to the Hanafis and Hanbalis; the Shafi'is and Malikis separate the case of the wife's death from the husband's. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15176} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15177} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15178}
 
-## Bersama Sheikh Omar Abd El Kafi
-Sheikh percaya bahwa utang yang ditangguhkan adalah hutang yang harus dibayar selama hidupnya, dan pemahaman umum bahwa dia hanya berhak atas perceraian atau kematian adalah pemahaman yang keliru. {cite:assabile-omar-abdelkafy aadau-al-islam/ep02 00:26:00} {cite:assabile-omar-abdelkafy aadau-al-islam/ep02 00:27:00}
-Sheikh mengkritik orang tua yang baru-baru ini meminta seorang rabbi untuk mendorong suami mereka bercerai. {cite:assabile-omar-abdelkafy aadau-al-islam/ep02 00:26:30} Putusan yurisprudensi dalam bagian sebelumnya tetap seperti sekarang; ini adalah pendapat Sheikh.
+## Sheikh Omar Abdelkafy's view
+He holds that the deferred dower is a debt on the husband that must be paid during his life, and that the common view that it falls due only at divorce or death is mistaken. {cite:assabile-omar-abdelkafy aadau-al-islam/ep02 00:26:00} {cite:assabile-omar-abdelkafy aadau-al-islam/ep02 00:27:00}
+He criticises fathers who ask for a large deferred dower to push the husband into divorce. {cite:assabile-omar-abdelkafy aadau-al-islam/ep02 00:26:30} The juristic rules in the sections above stand; this section records the speaker's view.
 
 ## From Omar Abdelkafy's series on the Hikam of Ibn Ata Allah
-Umar Abdul Kafi mengatakan bahwa orang-orang membuat apa yang sah menjadi sulit dan yang terlarang menjadi mudah, dan para Sahabat membuat apa yang sah dan yang terlarang menjadi lebih mudah. Ia berbicara tentang mas kawin yang dibayar di muka dan ditunda, serta tentang hak istri atas mas kawin yang ditunda sebagai hutang kepada suaminya jika ia meninggal. {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep13 00:40:00} {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep13 00:40:30} {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep13 00:43:30} {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep13 00:47:30}
+Omar Abdelkafy says that people made the lawful hard so the unlawful became easy, while the Companions made the lawful easy so the unlawful was hemmed in, and he speaks of the immediate and deferred dower and of the wife's right to her deferred dower as a debt on her husband's estate if he dies. {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep13 00:40:00} {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep13 00:40:30} {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep13 00:43:30} {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep13 00:47:30}

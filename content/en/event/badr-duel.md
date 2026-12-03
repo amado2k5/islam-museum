@@ -2,38 +2,32 @@
 id: event/badr-duel
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/badr-duel.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
-## Ringkasan
-Pembukaan anggar acara [[event/battle-of-badr|Badr]] Pada tanggal 17 Ramadan 2 H: Tiga bangsawan Quraisy melawan tiga Muslim; berakhir dengan pembunuhan tiga Quraisy dan luka fatal satu Muslim. {cite:mubarakpuri-raheeq pp.216-217}.
+## Summary
+The opening duel of the battle of [[event/battle-of-badr|Badr]], on 17 Ramadan 2 AH: three nobles of Quraysh against three Muslims. It ended with the death of the three Qurashis and a mortal wound to one of the Muslims {cite:mubarakpuri-raheeq pp.216-217}.
 
 ## What happened
-Korban pertama yang memicu pertempuran adalah Al-Aswad ibn Abd al-Asad al-Makhzumi, yang bersumpah untuk minum dari cekungan Muslim atau menghancurkannya, dan ia membunuhnya [[person/hamza|Hamza]] Di kolam {cite:mubarakpuri-raheeq p.216}. Kemudian tiga penunggang kuda terbaik Quraisy dari satu keluarga — Utbah, Shaybah, putra Rabi'ah, dan Al-Walid ibn Utbah — pergi mencari duel {cite:mubarakpuri-raheeq p.216}.
+The first death to ignite the battle was al-Aswad ibn Abd al-Asad al-Makhzumi, who had sworn to drink from the Muslims' cistern or to destroy it. [[person/hamza|Hamza]] killed him at the cistern {cite:mubarakpuri-raheeq p.216}. Then three of Quraysh's finest horsemen, from one family, came out seeking a duel: Utba and Shayba, the sons of Rabi'a, and al-Walid ibn Utba {cite:mubarakpuri-raheeq p.216}.
 
-Pertama, tiga pemuda dari Ansar datang kepada mereka—Awf dan Mu'awwaddh, putra Al-Harith, dan Abdullah ibn Rawaha—dan bertanya siapa mereka. Ketika mereka berkata, sekelompok Ansar berkata: Yang mampu dan mulia, kami tidak membutuhkan kamu. Mereka berseru: Wahai Muhammad, bawalah kami yang paling mampu dari umat kami; demikianlah perintah Nabi [[person/ubayda-ibn-al-harith|Ubaidah bin Al-Harith]] dan Hamza serta [[person/ali-ibn-abi-talib|Bayar aku]] dengan melakukan {cite:mubarakpuri-raheeq p.216}.
+Three young men of the Ansar went out to them first: 'Awf and Mu'awwidh, the sons of al-Harith, and Abdullah ibn Rawaha. The Quraysh asked who they were, and when they said they were a company of the Ansar, they answered: "Noble equals, but we have no need of you." They called out: "O Muhammad, bring out to us our equals from our own people." So the Prophet ordered [[person/ubayda-ibn-al-harith|Ubayda ibn al-Harith]], Hamza and [[person/ali-ibn-abi-talib|Ali]] to rise {cite:mubarakpuri-raheeq p.216}.
 
-## Duel
-Menurut riwayat Ibn Ishaq, Bariz Ubaidah — yang merupakan yang paling mulia di antara masyarakat — adalah Utbah, Hamza adalah Bariz Shaybah, dan Ali adalah Barz Al-Walid; dan dalam narasi Ahmad dan Abu Dawood, Ubaydah adalah Barz Al-Walid, Ali adalah Barz Shaybah, dan Hamza adalah Barz Utbah {cite:mubarakpuri-raheeq pp.216-217} {cite:mishkat-al-masabih}.
+## The duels
+In Ibn Ishaq's account, Ubayda, who was the eldest of the men, duelled Utba; Hamza duelled Shayba; and Ali duelled al-Walid. In the account of Ahmad and Abu Dawud, Ubayda duelled al-Walid, Ali duelled Shayba, and Hamza duelled Utba {cite:mubarakpuri-raheeq pp.216-217} {cite:mishkat-al-masabih}.
 
-Adapun Hamza dan Ali, mereka tidak mendapat kelegaan sampai mereka terbunuh. Sedangkan Ubaidah, ada dua pukulan antara dia dan tanduknya, masing-masing dengan pukulan terkuat satu sama lain. Kemudian teman-temannya menyerang Utbah dan membunuhnya, sementara Ubaidah menahan parahnya kakinya; Ubaidah meninggal [[place/al-safra|Warna kuning]] Setelah empat atau lima hari {cite:mubarakpuri-raheeq p.217}.
+Hamza and Ali gave their opponents no time before killing them. As for Ubayda, he and his opponent exchanged two blows, each of which crippled the other. Then his two companions turned on Utba and killed him, and carried Ubayda off with his leg cut off. Ubayda died at [[place/al-safra|al-Safra]] four or five days later {cite:mubarakpuri-raheeq p.217}.
 
-Ali bersumpah bahwa ayat 'Kedua musuh ini berselisih mengenai Tuhan mereka' (Al-Haji 19) telah diwahyukan mengenai yang berduel. {cite:mubarakpuri-raheeq p.217}. Akhir duel adalah awal yang buruk bagi para politeis, karena mereka kehilangan tiga ksatria dan pemimpin terbaik mereka sekaligus {cite:mubarakpuri-raheeq p.217}.
+Ali used to swear that the verse about the two opponents who dispute concerning their Lord (al-Hajj 19) was revealed about these duellists {cite:mubarakpuri-raheeq p.217}. The end of the duel was a bad start for the idolaters: they had lost three of their finest horsemen and leaders in a single stroke {cite:mubarakpuri-raheeq p.217}.
 
-
-
-## Dalam Nektar Tersegel (hlm. 216–217)
-Utbah, Syabah, dan Al-Walid ibn Utbah. Awf dan Mu'adh, putra Afra, dan Abdullah ibn Rawaha, keluar kepada mereka. Mereka mengatakan mereka menginginkan orang-orang yang mampu dari Quraisy. Ubaidah ibn al-Harith, Hamza, dan Ali bangkit, membunuh Hamza Utbah, Ali al-Walid, dan masing-masing Ubayda dan Shaybah menebas sahabatnya, lalu membunuhnya ([[event/badr-battle-day|Hari Badr]]) {cite:mubarakpuri-raheeq p.216} {cite:mubarakpuri-raheeq p.217}.
-
-## Duel Ali dan Talha ibn Abi Talha (Al-Sallabi)
-Buku tersebut menyebutkan bahwa panji para politeis pada hari Badr adalah [[person/talha-ibn-abi-talha|Talha ibn Abi Talha]], maka Ali membunuhnya, dan Al-Hajjaj ibn 'Alat al-Sulami membacakan ayat-ayat tentang hal ini, beberapa di antaranya menyebutkan bahwa Ali ibn Fatimah {cite:sallabi-ali-vol1 p. 79} {cite:sallabi-ali-vol1 p. 80}. Duel berlanjut setelah itu dalam narasi Ali: Ali, Hamza, dan Ubaidah melawan Utbah, Shaybah, dan al-Walid, dan Tuhan membunuh Utbah, Shaybah, dan al-Walid, serta melukai Ubaidah {cite:sallabi-ali-vol1 p. 79}.
+## In The Sealed Nectar (pp. 216–217)
+Utba, Shayba and al-Walid ibn Utba came out to duel. 'Awf and Mu'awwidh, the sons of 'Afra', and Abdullah ibn Rawaha came out to meet them. They said they wanted their equals from Quraysh. Then Ubayda ibn al-Harith, Hamza and Ali rose. Hamza killed Utba, and Ali killed al-Walid. Ubayda and Shayba each crippled the other, and then they killed him ([[event/badr-battle-day|the day of Badr]]) {cite:mubarakpuri-raheeq p.216} {cite:mubarakpuri-raheeq p.217}.
 
 ## For Sprouts
-Pertempuran Badr: Pembukaan pada 17 Ramadan 2 AH — tiga bangsawan Quraisy melawan tiga Muslim, berakhir dengan pembunuhan tiga anggota Quraisy.
+The duel of Badr: the opening combat on 17 Ramadan 2 AH — three of Quraysh's chiefs against three of the Muslims, ending with the three Qurayshis fallen.
 
 ## For Explorers
-Duel pembuka Badr pada 17 Ramadan 2 H: Yang pertama memicu pertempuran adalah Al-Aswad ibn Abd al-Asad al-Makhzumi, yang bersumpah akan minum dari kolam Muslim atau menghancurkannya, tetapi ia gugur di cekungan oleh Hamzah. Kemudian tiga penunggang kuda terbaik Quraisy dari satu keluarga—Utbah, Shaybah, putra Rabi'ah, dan Al-Walid ibn Utbah—datang terlebih dahulu kepada mereka. Pertama, tiga pemuda dari Ansar—Awf dan Mu'awdh, putra al-Harith, dan Abdullah ibn Rawaha—keluar kepada mereka. Mereka bertanya siapa mereka. Ketika mereka berkata, 'Sekelompok Ansar berkata: Yang kompeten dan mulia, kami tidak membutuhkan kamu.' Mereka berseru, 'Ya Muhammad, keluarkan yang paling mampu dari bangsa kami.' Nabi memerintahkan Ubaydah ibn al-Harith, Hamza, dan Ali untuk bangkit. Duel itu berakhir dengan jatuhnya tiga Quraisy dan luka fatal pada salah satu Muslim.
+The opening duel of Badr on 17 Ramadan 2 AH: the first to kindle the battle was al-Aswad ibn Abd al-Asad al-Makhzumi, who swore to drink from the Muslims' cistern or wreck it — Hamza felled him at the cistern. Then three of Quraysh's finest riders of one family — Utba and Shayba the sons of Rabi'a and al-Walid ibn Utba — came out asking single combat. Three Ansari youths stepped out first — Awf and Mu'awwadh the sons of al-Harith and Abdullah ibn Rawaha; asked who they were, they said a party of the Ansar, and the Qurayshis answered 'fine peers, we have no need of you' and called 'Muhammad, send us our peers of our own people' — so the Prophet ordered Ubayda ibn al-Harith, Hamza and Ali forward. The duel ended with the three Qurayshis fallen and a fatal wound to one Muslim.
 
 ## For Scholars
-Duel pembuka Pertempuran Badr pada 17 Ramadan 2 H: tiga bangsawan Quraisy melawan tiga Muslim; berakhir dengan pembunuhan tiga Quraisy dan luka fatal pada seorang Muslim. Yang pertama memicu pertempuran adalah al-Aswad ibn Abd al-Asad al-Makhzumi, yang bersumpah akan minum dari cekungan Muslim atau menghancurkannya, tetapi Hamza membunuhnya di cekungan. Kemudian tiga ksatria Quraisy terbaik dari satu keluarga — Utbah, Shaybah, putra Rabi'ah, dan allah -Walid ibn Utbah — datang kepada mereka untuk berduel. Pertama, tiga pemuda dari Ansar datang kepada mereka—Awf dan Mu'awwidh, putra al-Harith, dan Abdullah ibn Rawaha—dan bertanya siapa mereka. Ketika mereka berkata, 'Sekelompok Ansar, mereka berkata: Yang mampu dan mulia, kami tidak membutuhkan kalian.' Mereka berseru: 'Wahai Muhammad, bawalah kami yang paling mampu dari bangsa kami.' Nabi memerintahkan 'Ubayda ibn al-Harith, Hamza, dan 'Ali untuk bangkit.
+The opening duel of Badr on 17 Ramadan 2 AH: three of Quraysh's chiefs against three of the Muslims, ending with the three Qurayshis killed and a fatal wound to one Muslim. The first slain man to kindle the battle was al-Aswad ibn Abd al-Asad al-Makhzumi, who swore to drink from the Muslims' cistern or wreck it — Hamza killed him at the cistern. Then three of Quraysh's finest riders of one family — Utba and Shayba the sons of Rabi'a and al-Walid ibn Utba — came out asking single combat. Three Ansari youths stepped out first — Awf and Mu'awwadh the sons of al-Harith and Abdullah ibn Rawaha; asked who they were, they said a party of the Ansar, and the Qurayshis answered 'fine peers, we have no need of you' and called 'Muhammad, send us our peers of our own people' — so the Prophet ordered Ubayda ibn al-Harith, Hamza and Ali forward.

@@ -2,11 +2,10 @@
 id: person/bilarab-ibn-sultan
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/bilarab-ibn-sultan.md}
+translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
 ---
 ## Overview
-Belarabi bin Sultan bin Saif bin Malik Al-Ya'rubi adalah imam Yarubi ketiga di Oman. Al-Zariqili mengklasifikasikannya di antara Ibadi, sebuah aliran yang berbeda dari mayoritas Sunni, dan ia menyebutkan kematiannya pada tahun 1104 H, 1693 M {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 73}.
+Bil'arab ibn Sultan ibn Sayf ibn Malik al-Ya'rubi was the third of the Ya'rubi imams of Oman. Al-Zirikli classes him among the Ibadis, a school distinct from the Sunni majority, and gives his death as 1104 AH, 1693 CE {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 73}.
 
-## Putusan
-Ia mengucapkan sumpah setia secara spontan pada hari kematian ayahnya pada tahun 1091 H, dan ia mengikuti jejak leluhur yang benar dengan ketegasan dan keadilan. {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 73}. Kemudian terjadi perselisihan antara dia dan saudaranya Saif bin Sultan, yang melawannya dan merebut semua benteng Oman kecuali Yabrin, tempat dia mengepung Belarab; Belarbi meninggal selama pengepungan {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 73}. Al-Zarkali menambahkan bahwa ia adalah seorang ahli hukum dan sastra yang menulis puisi yang baik {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 73}.
+## Reign
+The oath of allegiance was given to him at Nizwa on the day his father died, in 1091 AH, and he followed the ways of his righteous forebears with firmness and justice {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 73}. A quarrel then arose between him and his brother Sayf ibn Sultan, who fought him and took all the forts of Oman except Yabrin, where he besieged his brother Bil'arab; Bil'arab died during the siege {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 73}. Al-Zirikli adds that he was a jurist and a man of letters who wrote good poetry {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 73}.

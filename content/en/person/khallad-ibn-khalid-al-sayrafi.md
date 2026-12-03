@@ -2,13 +2,12 @@
 id: person/khallad-ibn-khalid-al-sayrafi
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/khallad-ibn-khalid-al-sayrafi.md}
+translators: ["Claude Code (claude-sonnet-5-5), draft translation"]
 ---
 ## Overview
 
-Abu Isa Khalid bin Khalid Al-Shaybani Al-Kufi Al-Sirafi adalah salah satu utusan yang harus dibaca [[person/hamza-al-zayyat|Hamza Al-Ziyada]], dengan [[person/khalaf-ibn-hisham|Khalaf bin Hisham]]; Keduanya berbaring dari [[person/sulaym-ibn-isa-al-hanafi|Salim Ben Issa]], yang membaca dari Hamza. {cite:nashr-dahman-damascus-1345-v1 p. 175} Ia meninggal pada tahun 220 H. Ibn al-Jazari menggambarkannya sebagai imam pembacaan, dapat dipercaya, berpengetahuan, dapat diverifikasi, ahli dalam pembacaan, dan guru yang tepat. {cite:nashr-dahman-damascus-1345-v1 p. 177}
+Abu 'Isa Khallad ibn Khalid al-Shaybani al-Kufi al-Sayrafi is one of the two transmitters of the reading of [[person/hamza-al-zayyat|Hamza al-Zayyat]], with [[person/khalaf-ibn-hisham|Khalaf ibn Hisham]]; both took it from [[person/sulaym-ibn-isa-al-hanafi|Sulaym ibn 'Isa]], who read on Hamza. {cite:nashr-dahman-damascus-1345-v1 p. 175} He died in 220 AH. Ibn al-Jazari calls him an imam of the reading, reliable, knowing, a verifier, a master of recitation and a precise teacher. {cite:nashr-dahman-damascus-1345-v1 p. 177}
 
-## Apa yang dikatakan para sarjana dan jalur transmisi
+## What scholars said and his lines of transmission
 
-Ibn al-Jazari mengutip dari al-Dani: Dia adalah sahabat Sulaym yang paling tepat dan menonjol. {cite:nashr-dahman-damascus-1345-v1 p. 177} Ia memuat enam puluh delapan baris surat-surat Khalid, dan di antara yang mengambil darinya adalah Al-Talhi, Al-Wazzan, Ibn Al-Haytham, dan Ibn Shadhan. {cite:nashr-dahman-damascus-1345-v1 p. 175} Ibn al-Haytham adalah orang yang digambarkan oleh al-Dani sebagai sahabat Khalid yang paling menonjol, seorang pria yang berdiri untuk menghafal Hamza dan menghafalnya dengan cermat. {cite:nashr-dahman-damascus-1345-v1 p. 177}
+Ibn al-Jazari quotes al-Dani: he was the most exact and the most distinguished of Sulaym's companions. {cite:nashr-dahman-damascus-1345-v1 p. 177} He counts sixty-eight lines of transmission for Khallad, among those who took from him being al-Talhi, al-Wazzan, Ibn al-Haytham and Ibn Shadhan. {cite:nashr-dahman-damascus-1345-v1 p. 175} Ibn al-Haytham is the one whom al-Dani called the most distinguished of Khallad's companions, a man who stood by Hamza's reading and kept it precisely. {cite:nashr-dahman-damascus-1345-v1 p. 177}

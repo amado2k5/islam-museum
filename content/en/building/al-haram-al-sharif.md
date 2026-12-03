@@ -2,12 +2,11 @@
 id: building/al-haram-al-sharif
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/building/al-haram-al-sharif.md}
+translators: ["Devin (swe-2-medium), draft translation"]
 ---
 
-## Ringkasan
-Tempat Suci Mulia adalah tempat suci Masjid Al-Aqsa di Yerusalem, dan mencakup Kubah Batu, kubahnya, dan lengkungannya; Al-Qudsi menggambarkannya dalam bukunya 'The Best Division.' Nama ini diambil dari deskripsi referensi terbuka (Wikidata), dan detailnya belum diverifikasi di halaman ini {cite:wikidata}.
+## Summary
+al-Haram al-Sharif is the sanctuary esplanade of the Aqsa mosque in Jerusalem, holding the Dome of the Rock, its domes and arcades; al-Muqaddasi describes it in Ahsan al-Taqasim. The name is taken from an open reference description (Wikidata), and its details are not yet checked on this page {cite:wikidata}.
 
 ## In the sources
-Masjid Al-Aqsa di dalam tempat suci ini dinamai dalam ayat 'Perjalanan Malam,' dan sumber Sunnah, biografi, serta buku sejarah memuat laporan tentang Yerusalem dan sekitarnya; halaman tempat ini di Penjelajah Situs Suci mengumpulkan kenangan tersebut yang diatur berdasarkan koleksi.
+The Aqsa mosque within this sanctuary is named in the verse of the Night Journey, and the sources of the Sunnah, the seerah and the history books carry reports of Bayt al-Maqdis and its surroundings; this place's page in the Sacred Places Browser gathers those mentions grouped by corpus.

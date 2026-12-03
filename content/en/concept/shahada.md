@@ -1,46 +1,42 @@
 ---
 id: concept/shahada
 lang: en
-source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/shahada.md}
+source_lang: en
+translators: []
 ---
 
-## Ringkasan
-"Dua kesaksian" adalah kesaksian bahwa tidak ada tuhan selain Allah dan Muhammad adalah Rasulullah, dan itulah yang pertama kali disebutkan oleh Nabi dalam ucapannya: "Islam dibangun di atas lima orang." {cite:sahih-ibn-khuzayma p.192}. Dan mereka memang satu [[concept/five-pillars|Lima Pilar Islam]].
+## Summary
+"The two testimonies" are the testimony that there is no god but God and that Muhammad is God's messenger — the first thing the Prophet mentioned in his saying "Islam is built on five" {cite:sahih-ibn-khuzayma p.192}. They are one of [[concept/five-pillars|the five pillars of Islam]].
 
-## Kata-kata kesaksian dan maknanya
-Ensiklopedia Islam, edisi kedua, memperlakukan kesaksian sebagai kata benda dari kata kerja 'saksi,' dan maknanya secara bertahap berkembang sebagai berikut: kehadiran di suatu tempat, bukan ketidakhadiran; kemudian melihat dengan mata dan alam semesta sebagai saksi suatu peristiwa; kemudian mengungkapkan apa yang telah dilihat seseorang; kemudian mengonfirmasi dan mengakui sesuatu secara umum {cite:encyclopaedia-of-islam-2 vol. 9 p. 210}. Lingkaran kemudian membagi penggunaan kata menjadi empat.
+## The word shahada and its senses
+The Encyclopaedia of Islam, second edition, treats shahada as the verbal noun of the verb shahida, whose meanings run in a sequence: to be present somewhere, as the opposite of being absent; from that, to see with one's own eyes and be a witness of an event; from that, to bear witness to what one has seen; and finally to attest or certify something in general {cite:encyclopaedia-of-islam-2 vol. 9 p. 210}. The article then separates the uses of the noun into four.
 
-## Empat penggunaan istilah ini
-Pertama-tama, kesaksian dapat berarti apa yang terlihat, yaitu pengamat. Lingkaran ini mengaitkan ini dengan deskripsi Al-Qur'an tentang Tuhan sebagai yang mengetahui yang tidak terlihat dan memberikan kesaksian {cite:encyclopaedia-of-islam-2 vol. 9 p. 210}.
+## Four uses of the term
+In the first, shahada can mean what is seen, what is visible. The article links this to the Qur'anic description of God as knowing both the unseen and the seen {cite:encyclopaedia-of-islam-2 vol. 9 p. 210}.
 
-Yang kedua, yang lebih umum, adalah tindakan memberikan kesaksian, di mana saksi menyatakan bahwa apa yang ia lihat atau klaim telah dilihat benar-benar terjadi. Sirkuit menyebutkan tempat-tempat penggunaan ini dalam Al-Qur'an: hutang, wasiat, tuduhan perselingkuhan, dan perceraian, serta menunjukkan bahwa bahasa hukum berasal dari titik ini dan mengarahkan pembaca ke entri saksi, yaitu, [[concept/shahid|Saksi]] {cite:encyclopaedia-of-islam-2 vol. 9 p. 210}. Registrasi museum untuk kesaksian di pengadilan adalah [[concept/testimony-shahada|Sertifikasi]].
+In the second and more common use, it is the act of witnessing, in which a person declares that what he saw or claims to have seen really took place. The article lists the Qur'anic settings of this use as a debt, a bequest, an accusation of adultery and a divorce, and notes that legal language developed from this starting point; it refers readers to the entry on the witness, [[concept/shahid|shahid]] {cite:encyclopaedia-of-islam-2 vol. 9 p. 210}. The museum's record of testimony in law is [[concept/testimony-shahada|testimony]].
 
-Penggunaan ketiga, yang menjadi subjek catatan ini, adalah keagamaan. Sirkuit mengatakan bahwa ini tidak langsung bersifat Al-Qur'an tetapi tersirat dalam beberapa ayat, dan kesaksian di dalamnya berarti menyatakan iman Islam, yaitu menyatakan bahwa tidak ada Tuhan selain Allah dan bahwa Muhammad adalah Rasulullah. Laporan ini menambahkan bahwa terkadang dalam kasus ini disebut "dua kesaksian," dan merujuk pada pengantar [[concept/tashahhud-testimony-in-prayer|Tashahhud]] {cite:encyclopaedia-of-islam-2 vol. 9 p. 210} {cite:encyclopaedia-of-islam-2 vol. 9 p. 211}.
+The third use, the subject of this record, is the religious one. The article says it is not directly Qur'anic but is implicit in several verses, and that in it shahada means the Islamic profession of faith, the act of declaring that there is no god but God and that Muhammad is the Messenger of God. It adds that one sometimes speaks in this case of al-shahadatan, "the two shahadas", and refers readers to the entry on the [[concept/tashahhud-testimony-in-prayer|tashahhud]] {cite:encyclopaedia-of-islam-2 vol. 9 p. 210} {cite:encyclopaedia-of-islam-2 vol. 9 p. 211}.
 
-Penggunaan keempat merupakan perpanjangan dari yang ketiga. Lingkaran mengatakan bahwa kesaksian dapat menunjukkan bentuk tertinggi pengakuan iman Islam, yaitu gambar seseorang yang mati demi Islam, merujuk pada pintu masuk makam dan syahid, yaitu, [[concept/martyr-shahid|Sang martir]] {cite:encyclopaedia-of-islam-2 vol. 9 p. 211}.
+The fourth use extends the third. The article says shahada can denote the supreme way of affirming the Islamic faith, that of the martyr in the cause of Islam, and refers to the entries on the place of martyrdom and on the martyr, [[concept/martyr-shahid|martyr]] {cite:encyclopaedia-of-islam-2 vol. 9 p. 211}.
 
-## Kesaksian Pertama dan Pengucapan Kata
-Di pintu masuk firman, yaitu kata-kata yang diucapkan, lingkaran yang sama mencatat bacaan terkait. Dalam ayat Al-Qur'an yang menyebutkan bahwa Abraham membuat sebuah firman yang bertahan setelah dirinya, para komentator, termasuk [[person/al-baydawi-abd-allah-ibn-umar|Al-Baydawi]], terutama untuk menekankan bahwa yang dimaksud adalah penegasan atas keesaan Allah, dan Sirkuit menyebutnya setara dengan kesaksian pertama {cite:encyclopaedia-of-islam-2 vol. 4 p. 545}. Artikel ini juga membahas firman ilahi secara lebih luas, termasuk deskripsi [[person/isa-ibn-maryam|Isa]] Bahwa itu adalah firman dari Tuhan dan sebuah urusan [[concept/kalam-allah|Firman Tuhan]], dan topik-topik ini disajikan dalam catatan mereka sendiri yang tidak ada di sini {cite:encyclopaedia-of-islam-2 vol. 4 p. 545}.
+## The first shahada and the word kalima
+In its entry on kalima, the spoken word, the same encyclopaedia records a related reading. In the Qur'anic passage that says Abraham made an everlasting word among his descendants, the commentators, among them [[person/al-baydawi-abd-allah-ibn-umar|al-Baydawi]], usually stressed that the word meant an affirmation of the Oneness of God, which the entry calls the equivalent of the first shahada {cite:encyclopaedia-of-islam-2 vol. 4 p. 545}. The entry also treats the divine word more widely, including the title of [[person/isa-ibn-maryam|Jesus]] as a word from God and the discussion of [[concept/kalam-allah|the speech of God]], and these topics are described in their own records rather than here {cite:encyclopaedia-of-islam-2 vol. 4 p. 545}.
 
-## Apa yang tidak dikatakan artikel
-Materi ini adalah pengantar singkat. Materi ini tidak merinci syarat kesaksian maupun perbedaan pendapat di antara sekolah-sekolah mengenai hal ini, sehingga museum tidak mencatat apa pun tentang sumber ini. Bagian-bagian yang disebutkan di atas dan di bawah tetap menjadi sumber kredo dan hadits, dan rangkaian pelajaran ini merupakan bukti lain untuk catatan ini.
+## What the article does not say
+The article is a short headword entry. It does not set out the conditions attached to the profession or any difference between the schools about it, and so the museum records none from this source. The sections above from the creed and hadith sources and from the lecture series remain the record's other witnesses.
 
-## Dalam Hadits Gabriel
-Ketika nabi tahu [[concept/islam-din|Islam]] Jibril berkata: "Agar kamu menyembah Allah dan tidak mengaitkan diri dengan-Nya." {cite:sahih-al-bukhari 50}.
+## In Gabriel's hadith
+When the Prophet defined [[concept/islam-din|Islam]] for Gabriel he said: "That you worship God and associate nothing with Him" {cite:sahih-al-bukhari 50}.
 
-## Apa yang tidak disebutkan di sini
-Kitab-kitab kredo membahas makna 'Tidak ada tuhan selain Allah,' syarat-syaratnya, dan kategori monoteisme; mereka akan ditambahkan dalam kumpulan sumber doktrin berikutnya dengan pernyataan penulisnya, tetapi tidak disajikan di sini karena tidak ada dalam sumber yang ia sebutkan.
+## What is not covered here
+The creed books treat the meaning of "there is no god but God", its conditions and the categories of tawhid; that will be added in a later batch from the creed sources with their authors' sayings, and is not presented here since it is not in the sources consulted.
 
 ## From Sheikh Omar Abdelkafy's lecture series Al Dinu Al Qayem
 
-Sheikh mengatakan bahwa cabang tertinggi dari iman adalah pepatah 'Tidak ada Tuhan selain Allah,' dan yang pertama adalah syahid, dan Abu Jahl memahami maknanya {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep01 00:05:30} {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep01 00:39:00}. Disebutkan bahwa salah satu Sahabat menjadikan kepercayaan, kejujuran, dan menghindari kesaksian palsu sebagai makna 'Tidak ada tuhan selain Allah,' dan baginya, doa tidak dipisahkan dari kepercayaan {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep03 00:09:30}.
+The Sheikh says that the highest branch of faith is the saying "there is no god but God", that the first of the branches is the testimony, and that Abu Jahl understood its meaning {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep01 00:05:30} {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep01 00:39:00}. He says that one Companion treated trustworthiness, truthfulness and refusing false witness as part of the meaning of "there is no god but God", so that for him prayer was not separated from trustworthiness {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep03 00:09:30}.
 
-Sheikh percaya, dan ini adalah pendapat pribadinya, bahwa orang yang beriman membawa moral 'Tidak ada Tuhan selain Allah' {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep06 00:15:30}, dan bahwa firman monoteisme muncul di masa kesulitan sebagai bukti bahwa hati dipenuhi dengan iman {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep11 00:17:00}.
+The Sheikh holds, as his own opinion, that the believer who prays carries the ethics of "there is no god but God" {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep06 00:15:30}, and that the words of the testimony that come out at a critical moment are a sign of a heart full of faith {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep11 00:17:00}.
 
 ## In The Oxford Dictionary of Islam
-Pendahuluan Kamus Pilar menganggap kesaksian sebagai pilar pertama kesaksian, yang terdiri dari dua kesaksian: yang pertama mengakui keyakinan pada satu realitas ilahi, yaitu monoteisme, dan yang kedua mengakui penerimaan pesan Allah sebagaimana diwahyukan melalui Muhammad. Entri tersebut menyebutkan bahwa mengucapkannya menunjukkan masuknya orang beriman ke dalam komunitas yang lebih luas, yaitu bangsa, dan bahwa kesaksian itu diwajibkan dari mereka yang memeluk Islam, dan diulang kembali di akhir setiap doa wajib. {cite:oxford-dictionary-of-islam e1859}
-
-## In the Encyclopedia of Islamic Content
-Kartu ini mendefinisikan Islam sebagai penyerahan kepada Allah melalui monoteisme dan penyerahan kepada-Nya melalui ketaatan dan pemisahan dari politeisme dan umatnya. Kartu ini mendefinisikan kesaksian bahwa tidak ada Tuhan selain Allah sebagai keyakinan teguh hamba bahwa tidak ada dewa sejati selain Allah dan hanya menyembah-Nya. Kartu ini hanya terwujud melalui dua pilar: penolakan ketuhanan dari apa pun selain Allah dan penegasan ibadah sejati hanya kepada-Nya. Ini mencakup delapan syarat: pengetahuan, kepastian, ketulusan, kebenaran, kasih, penyerahan, penerimaan, dan ketidakpercayaan terhadap apa yang disembah selain Allah. Kartu ini juga mendefinisikan kesaksian bahwa Muhammad adalah Rasulullah sebagai ketaatan kepada-Nya atas apa yang Dia perintahkan, mempercayai apa yang Dia perintahkan, menghindari apa yang dilarang dan dilarang-Nya, dan tidak menyembah Allah kecuali dengan apa yang telah Dia atur. {cite:islamenc 114/20749} {cite:islamenc 114/20751} {cite:islamenc 114/20752} {cite:islamenc 114/20753}
+The Dictionary's entry on the pillars treats the shahada as the first pillar and as two declarations: the first affirms belief in one divine reality, tawhid, and the second affirms acceptance of God's message as revealed through Muhammad. The entry says the declaration marks a believer's entry into the wider community, the ummah, that converts are required to make it, and that it is recited again at the close of every canonical prayer. {cite:oxford-dictionary-of-islam e1859}

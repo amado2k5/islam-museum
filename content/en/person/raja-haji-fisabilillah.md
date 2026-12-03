@@ -2,36 +2,35 @@
 id: person/raja-haji-fisabilillah
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/raja-haji-fisabilillah.md}
+translators: []
 ---
 
 ## Summary
 
-Raja Haji fi Sabilullah (1727 – 18 Juni 1784), nama lengkap Raja Haji fi Sabilullah bin Daeng Jilak, adalah seorang pangeran pejuang dari Bogis dan Malayo, yang memegang jabatan Yang de Bertuan Moda — wakil Sultan — yang keempat di Riau dari tahun 1777 hingga 1784 {cite:wikipedia-raja-haji-fisabilillah-en}. Blog Melayu 'Tuhfat Al-Nafis' mengenangnya sebagai pahlawan besar {cite:wikipedia-raja-haji-fisabilillah-en}.
+Raja Haji Fisabilillah (1727 – 18 June 1784), full name Raja Haji Fisabilillah ibni Daeng Chelak, was a Bugis-Malay warrior prince who served as the fourth Yang di-Pertuan Muda — the viceroy — of Riau from 1777 to 1784 {cite:wikipedia-raja-haji-fisabilillah-en}. The Malay chronicle Tuhfat al-Nafis remembers him as a great hero {cite:wikipedia-raja-haji-fisabilillah-en}.
 
-## Asal-usulnya dan penciptaan raja-raja
+## Origins and kingmaking
 
-Ia lahir di Ulu Sungai Briao pada tahun 1727, putra dari pejuang Bogisi Daeng Jelak, dan adik dari Raja Lomu, yang kemudian menjadi Sultan Salehuddin Shah dari Selangor. {cite:wikipedia-raja-haji-fisabilillah-en}. Sejak tahun 1760, ia berusaha mendamaikan dunia Johor yang terpecah-pecah: ia menundukkan penguasa Jambi dan Indragiri, menikahkan putri-putri mereka, memaksa Sultan Firuq Mahmud II menikahkan keponakannya dengan saudaranya Raja Lomu pada tahun 1766, mengalahkan Siyak, dan pada tahun 1771 mengangkat Sharif Abdul Rahman Qadiri sebagai Sultan pertama Pontianak sebagai pembuat raja {cite:wikipedia-raja-haji-fisabilillah-en}. Belanda sudah takut padanya sejak awal; mantan gubernur Belanda Malaga, Thomas Schippers, telah merencanakan serangan terhadap pasukannya sejak 1773 {cite:wikipedia-raja-haji-fisabilillah-en}.
+He was born at Ulusungai in Riau in 1727, a son of the Bugis warrior Daeng Chelak and a younger brother of Raja Lumu, the future Sultan Salehuddin Shah of Selangor {cite:wikipedia-raja-haji-fisabilillah-en}. From 1760 he worked to reassemble the fragmented Johor world: he coerced the rulers of Jambi and Indragiri and married their daughters, forced Sultan Mahmud II of Perak to give his niece in marriage to Raja Lumu in 1766, defeated Siak, and in 1771 acted as kingmaker by installing Syarif Abdurrahman Alkadrie as the first sultan of Pontianak {cite:wikipedia-raja-haji-fisabilillah-en}. The Dutch feared his strength early — the former Dutch governor of Malacca, Thomas Schippers, was already planning against his bands in 1773 {cite:wikipedia-raja-haji-fisabilillah-en}.
 
-## Wakil Raja Sultan Riau
+## Viceroy of Riau
 
-Ketika pamannya Daeng Kambuja meninggal sekitar Desember 1777, Pandahara Tun mengangkatnya sebagai Abdul Majid Yang de Pertuan Moda IV dari Riau, dan gubernur Belanda Malaka mengakui pengangkatan tersebut melalui surat pada 28 Desember 1777 {cite:wikipedia-raja-haji-fisabilillah-en}.
+When his uncle Daeng Kemboja died around December 1777, the Bendahara Tun Abdul Majid appointed Raja Haji the fourth Yang di-Pertuan Muda of Riau, and the Dutch governor of Malacca acknowledged the appointment by letter on 28 December 1777 {cite:wikipedia-raja-haji-fisabilillah-en}.
 
-## Perang Riau dan Kematiannya
+## The Riau War and his death
 
-Belanda takut akan pendaratan Bogis di Riau, sehingga mereka menyerbu wilayah itu pada tahun 1784 dan melancarkan Pertempuran Riau; setelah pengepungan selama tiga bulan, mereka mundur tanpa kemenangan, hanya untuk mendapati Malaka diserang oleh gabungan pasukan Selangor dan Bogis {cite:wikipedia-raja-haji-fisabilillah-en}. Raja Haji memimpin serangkaian serangan ke benteng Belanda A Famosa di Malaka, dan hampir meraih kemenangan — setelah mengepung pasukan Belandanya di salah satu benteng — ketika peluru jarak jauh membunuhnya seketika pada 18 Juni 1784 di Teluk Kitabang {cite:wikipedia-raja-haji-fisabilillah-en}. Keponakannya, Raja Ibrahim, marah ketika perang di Selangor merebutnya {cite:wikipedia-raja-haji-fisabilillah-en}.
+Fearing a Bugis descent on Riau, the Dutch invaded in 1784 and opened the Riau War; after a three-month siege they withdrew without victory, only to find Malacca itself attacked by the combined Selangor and Bugis forces {cite:wikipedia-raja-haji-fisabilillah-en}. Raja Haji led a series of raids on A Famosa, the Dutch fortress at Malacca, and was on the verge of victory — his men had surrounded the Dutch in one of the forts — when a shot from a distance killed him instantly, on 18 June 1784 at Teluk Ketapang {cite:wikipedia-raja-haji-fisabilillah-en}. His nephew Raja Ibrahim was angered at how the war had drawn Selangor in {cite:wikipedia-raja-haji-fisabilillah-en}.
 
-Menurut Monshi Abdullah, Belanda menemukan jasadnya dan rumor menyebar bahwa mereka menguburnya di peternakan babi; ketika Inggris merebut Malaka, keluarga kerajaan menemukan jenazahnya dan menguburkannya di pemakaman Islam yang layak di Phuket Corsi di Pulau Beningat, pada masa pemerintahan putranya Raja Jafar, Yang de Pertuan Muda VI {cite:wikipedia-raja-haji-fisabilillah-en}. Gelar anumerta beliau adalah 'Teluk Kitabang yang Telah Teruang' {cite:wikipedia-raja-haji-fisabilillah-ms}. Cucunya, Raja Ali Haji, menjadi seorang sejarawan, penyair, dan cendekiawan terkenal. {cite:wikipedia-raja-haji-fisabilillah-en}.
+According to Munshi Abdullah, the Dutch recovered his body and were rumoured to have buried it in a pig farm; only after the English conquered Malacca did the royal family obtain its return, and he was given a proper Muslim burial at Bukit Kursi on Penyengat Island, in the reign of his son Raja Ja'far, the sixth Yang di-Pertuan Muda {cite:wikipedia-raja-haji-fisabilillah-en}. His posthumous style was Marhum Teluk Ketapang, "the late one of Teluk Ketapang" {cite:wikipedia-raja-haji-fisabilillah-ms}. His grandson Raja Ali Haji became a renowned historian, poet and scholar {cite:wikipedia-raja-haji-fisabilillah-en}.
 
 ## Legacy
 
-Indonesia menyatakan dia sebagai pahlawan nasional secara anumerta pada 11 Agustus 1997, dan Bandara Tanjung Penang di Kepulauan Riau dinamai menurut namanya pada tahun 2008 {cite:wikipedia-raja-haji-fisabilillah-en}. Ia menyelesaikan sebuah masjid yang dinamai namanya di Cyberjaya, Selangor, pada 24 Februari 2015, dan pada 20 September 2024, kapal patroli Angkatan Laut Indonesia 'Kri Raja Haji fi Sabilillah' dinamai menurut namanya {cite:wikipedia-raja-haji-fisabilillah-en}.
+Indonesia posthumously proclaimed him a National Hero on 11 August 1997, and the airport of Tanjungpinang in the Riau Islands was renamed Raja Haji Fisabilillah Airport in 2008 {cite:wikipedia-raja-haji-fisabilillah-en}. A mosque bearing his name was completed at Cyberjaya in Selangor on 24 February 2015, and on 20 September 2024 the Indonesian Navy patrol vessel KRI Raja Haji Fisabilillah was named after him {cite:wikipedia-raja-haji-fisabilillah-en}.
 
-## Iman
+## Faith
 
-Tidak ada sumber yang dibaca dalam catatan ini yang menyebutkan aliran atau metode hukum dari pria itu sendiri. Dia adalah seorang pangeran dari dunia Riao dan Johor, Muslim Boghisi Melayu; gelarnya 'Di jalan Allah' berarti 'di jalan Allah.' Setelah jenazahnya ditemukan dari pemakaman pertamanya, keluarganya menguburkannya dengan cara Islam yang sesuai di Pulau Beningat {cite:wikipedia-raja-haji-fisabilillah-en}. Infobox artikel Melayu mengklasifikasikannya sebagai Islam Sunni {cite:wikipedia-raja-haji-fisabilillah-ms}, dan Wikidata tidak memiliki nilai untuk agama {cite:wikidata-raja-haji-fisabilillah}. Judul, pemakaman Islam, dan tiruan ulama Melayu Shafi'i adalah konteks, bukan nama untuk sekte pria itu, sehingga museum mencatat imannya sebagai tidak diketahui.
+No source read names a legal school or an order for Raja Haji himself. He was a prince of the Islamised Bugis-Malay world of Riau and Johor; his style Fisabilillah means "in the path of God", and after his body was recovered from its first burial his family had him reburied with a proper Muslim burial on Penyengat Island {cite:wikipedia-raja-haji-fisabilillah-en}. The Malay article's infobox files him as Sunni Islam {cite:wikipedia-raja-haji-fisabilillah-ms} and Wikidata carries no religion value {cite:wikidata-raja-haji-fisabilillah}. A name style, a Muslim burial and the Malay world's Shafi'i tradition are context, not a naming of the man's school, so the museum records his faith as unknown.
 
-## Catatan untuk Peneliti
+## Notes for researchers
 
-Tahun kelahirannya dibagi: artikel bahasa Inggris dan Wikidata memberikan 1727, dan artikel Indonesia memberikan 1725 {cite:wikipedia-raja-haji-fisabilillah-id} {cite:wikidata-raja-haji-fisabilillah}; dan tempat kelahirannya juga Ulu Sungai dalam artikel bahasa Inggris, Kota Lama dalam bahasa Ulu Sungai dalam bahasa Indonesia, dan Linge dalam kotak info artikel Melayu {cite:wikipedia-raja-haji-fisabilillah-ms}. Infobox artikel Melayu merusak pemerintahan dan kematiannya hingga 1787, berbeda dengan teks yang sama dengan 1784 {cite:wikipedia-raja-haji-fisabilillah-ms}. Nilai tempat kematian di Wikidata — Pulau Beningat — adalah pulau pemakaman, bukan tempat kejatuhannya. {cite:wikidata-raja-haji-fisabilillah}.
+His birth year is split: the English article and Wikidata give 1727, while the Indonesian article gives 1725 {cite:wikipedia-raja-haji-fisabilillah-id} {cite:wikidata-raja-haji-fisabilillah}; his birthplace is likewise Ulusungai in the English article, Kota Lama at Ulusungai in the Indonesian, and Linggi in the Malay article's infobox {cite:wikipedia-raja-haji-fisabilillah-ms}. The Malay article's infobox corrupts his reign and death to 1787 against its own lead, which agrees on 1784 {cite:wikipedia-raja-haji-fisabilillah-ms}. Wikidata's place-of-death value, Penyengat Island, is his burial island rather than the place he fell {cite:wikidata-raja-haji-fisabilillah}.

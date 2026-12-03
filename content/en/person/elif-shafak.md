@@ -2,21 +2,20 @@
 id: person/elif-shafak
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/elif-shafak.md}
+translators: []
 ---
 
 ## Summary
 
-Alif Shafak (lahir 1971) adalah seorang novelis, esais, dan ilmuwan politik Turki-Inggris yang menulis dalam bahasa Turki dan Inggris. Ia telah menerbitkan dua puluh satu buku yang diterjemahkan ke sekitar enam puluh bahasa. {cite:wikipedia-elif-shafak-en} {cite:wikipedia-elif-shafak-ar}. Financial Times menggambarkannya sebagai novelis paling terkemuka di Turki {cite:wikipedia-elif-shafak-en}.
+Elif Shafak (born 1971) is a Turkish-British novelist, essayist and political scientist who writes in Turkish and English and has published twenty-one books translated into almost sixty languages {cite:wikipedia-elif-shafak-en} {cite:wikipedia-elif-shafak-ar}. The Financial Times has described her as Turkey's leading female novelist {cite:wikipedia-elif-shafak-en}.
 
 ## Life
 
-Shafak lahir di Strasbourg pada 25 Oktober 1971, dari seorang profesor psikologi sosial dan seorang ibu yang kemudian menjadi diplomat. Dia tumbuh besar di Ankara bersama ibu dan neneknya setelah orang tuanya berpisah. {cite:wikipedia-elif-shafak-en} {cite:wikipedia-elif-shafak-ar}. Ia meraih gelar di bidang Hubungan Internasional dan Studi Perempuan dari Middle East Technical University serta gelar PhD di bidang Ilmu Politik, serta belajar di Turki dan Amerika Serikat sebelum menetap di London pada tahun 2013. {cite:wikipedia-elif-shafak-en}.
+Shafak was born in Strasbourg on 25 October 1971 to a professor of social psychology and a mother who later became a diplomat, and was raised in Ankara by her mother and maternal grandmother after her parents separated {cite:wikipedia-elif-shafak-en} {cite:wikipedia-elif-shafak-ar}. She took degrees in international relations and women's studies at Middle East Technical University and a PhD in political science, and taught in Turkey and the United States before settling in London in 2013 {cite:wikipedia-elif-shafak-en}.
 
-## Karya-karyanya
+## Work
 
-Di antara novelnya adalah "The Istanbul Bastard," yang liputannya tentang Genosida Armenia membawanya ke pengadilan atas tuduhan "menghina identitas Turki" pada 2006 dan pembebasannya pada September tahun itu, serta "The Forty Rules of Love," novel terlaris "Rumi and the Tabrizi Sun," di mana Sufisme menjadi tema utama novel tersebut {cite:wikipedia-elif-shafak-en} {cite:wikipedia-elif-shafak-ar}. Karya-karya terbarunya termasuk "Three Daughters of Eve," "10 Minutes and 38 Seconds in This Strange World," yang dinominasikan untuk Booker Prize, dan "There Are Rivers in the Sky" (2024). {cite:wikipedia-elif-shafak-en}. Ia menulis untuk surat kabar internasional, menjadi fellow di Oxford, dan pada Desember 2025 menjabat sebagai presiden Royal Society of Literature {cite:wikipedia-elif-shafak-en}. Tidak ada teks yang dibaca dari catatan ini yang membuktikan afiliasi agama Shafaq sendiri — mistisisme novelnya adalah bahan sastranya, bukan afiliasinya — sehingga catatan agamanya tidak diketahui. {cite:wikipedia-elif-shafak-en} {cite:wikipedia-elif-shafak-ar} {cite:wikidata-elif-shafak}.
+Her novels include The Bastard of Istanbul, whose treatment of the Armenian genocide led to her prosecution for 'insulting Turkishness' in 2006 and acquittal that September, and The Forty Rules of Love, a bestselling novel of Rumi and Shams of Tabriz in which Sufism is her subject matter {cite:wikipedia-elif-shafak-en} {cite:wikipedia-elif-shafak-ar}. Later works include Three Daughters of Eve, 10 Minutes 38 Seconds in This Strange World, shortlisted for the Booker Prize, and There Are Rivers in the Sky (2024) {cite:wikipedia-elif-shafak-en}. She contributes to international newspapers, has been a fellow at Oxford, and in December 2025 became president of the Royal Society of Literature {cite:wikipedia-elif-shafak-en}. No text read for this record attests a religious affiliation for Shafak herself - the Sufism of her fiction is her material, not her affiliation - so her faith is recorded as unknown {cite:wikipedia-elif-shafak-en} {cite:wikipedia-elif-shafak-ar} {cite:wikidata-elif-shafak}.
 
 ## Sources
 

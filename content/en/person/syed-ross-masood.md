@@ -2,16 +2,15 @@
 id: person/syed-ross-masood
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/syed-ross-masood.md}
+translators: []
 ---
-# Ras Masoud
+# Syed Ross Masood
 
 ## Summary
-Syed Ras Masood (15 Februari 1889 – 30 Juli 1937) adalah seorang pendidik India yang menjabat sebagai wakil presiden Universitas Islam Aligarh dari tahun 1929 hingga kematiannya. Tidak ada artikel tentang dirinya di Wikipedia bahasa Arab; teks ini ditulis dari artikel bahasa Inggris dan Urdu. Ia adalah putra Syed Mahmood dan cucu dari Syed Ahmed Khan, pendiri universitas tersebut; tidak ada kaitan khusus dengan cucu-cucu dalam rencana museum, sehingga hubungan kekerabatan ini disebutkan di sini dan dalam sumber yang ia catat, namun hubungan paternitas tidak dibuat. Temannya, novelis E.M. Forster, memberinya novel "A Passage to India" (1924). {cite:wikipedia-ross-masood-en} {cite:wikidata-ross-masood}
+Syed Ross Masood (15 February 1889 – 30 July 1937) was an Indian educationist who served as vice-chancellor of Aligarh Muslim University from 1929 until his death. He was the son of Syed Mahmood and the grandson of Syed Ahmad Khan, the university's founder figure; predicates for grandparenthood do not exist in the museum's schema, so that kinship is stated here and in his record's provenance rather than drawn as a parent edge. The novelist E. M. Forster, his friend, dedicated A Passage to India (1924) to him. {cite:wikipedia-ross-masood-en} {cite:wikidata-ross-masood}
 
-## Karier Pendidikannya
-Ia belajar di Alikra dan Universitas Oxford, kemudian kembali ke India untuk praktik hukum di Patna, dan memasuki pendidikan India: kepala Sekolah Menengah Patna, profesor sejarah di Ravenshu College di Kottak, dan salah satu pendiri Universitas Ottoman. Dari tahun 1916 hingga 1928, ia mengelola pendidikan publik di Hyderabad Deccan. Pada tahun 1922, ia dikirim ke Jepang untuk mempelajari sekolah-sekolahnya, menerbitkan 'Japan and Its Educational System' (1923), merekomendasikan agar Hyderabad membangun pendidikannya berdasarkan model nasional Jepang yang bebas dari dominasi asing. {cite:wikipedia-ross-masood-en} {cite:wikipedia-ross-masood-ur}
+## Education career
+Educated at Aligarh and at the University of Oxford, he returned to India to practise law at Patna, then joined the Indian Education Service: headmaster of Patna High School, professor of history at Ravenshaw College, Cuttack, and one of the founders of Osmania University. From 1916 to 1928 he was Director of Public Instruction in Hyderabad Deccan. Sent to Japan in 1922 to study its schools, he published Japan and its Educational System (1923), recommending that Hyderabad modernise on a Japanese model of patriotic education free of foreign control. {cite:wikipedia-ross-masood-en} {cite:wikipedia-ross-masood-ur}
 
-## Alikara dan tahun-tahun terakhirnya
-Ia menjadi wakil presiden Universitas Islam Aligarh pada tahun 1929, memperkenalkan kurikulum baru, mengembangkan kurikulum, mendirikan laboratorium sains, dan dianugerahi gelar Ksatria pada tahun 1933. Ia juga menjabat sebagai presiden Asosiasi Promosi Urdu, yang menerbitkan biografinya pada tahun 2011. Ia meninggal di Bhopal pada 30 Juli 1937 saat sedang menjabat, dan sebuah asrama universitas yang dibangun di Aligarh pada tahun 1969 dinamai atas namanya. {cite:wikipedia-ross-masood-en} {cite:wikipedia-ross-masood-ur}
+## Aligarh and last years
+He became vice-chancellor of Aligarh Muslim University in 1929, introduced new courses, revised the syllabi and built science laboratories, and was knighted in the 1933 Birthday Honours. He was also president of the Anjuman Taraqqi-i-Urdu, which published his biography in 2011. He died at Bhopal on 30 July 1937, still in office; a residential hall built at Aligarh in 1969 bears his name. {cite:wikipedia-ross-masood-en} {cite:wikipedia-ross-masood-ur}

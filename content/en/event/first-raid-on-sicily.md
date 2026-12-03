@@ -2,14 +2,13 @@
 id: event/first-raid-on-sicily
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/first-raid-on-sicily.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Al-Baldhouri mengatakan bahwa [[person/muawiya-ibn-khudayj|Muawiyah bin Hudayj al-Kindi]] gua [[place/siqilliya|Sisilia]] Dalam beberapa hari [[person/muawiya-ibn-abi-sufyan|Muawiyah ibn Abi Sufyan]], dan bahwa dia adalah yang pertama menyerangnya, dan bahwa serangan terus berlanjut setelah dia. {cite:futuh-buldan-maarif-1407 p.329}
+Al-Baladhuri says that [[person/muawiya-ibn-khudayj|Mu'awiya ibn Hudayj al-Kindi]] raided [[place/siqilliya|Sicily]] in the days of [[person/muawiya-ibn-abi-sufyan|Mu'awiya ibn Abi Sufyan]], that he was the first to raid it, and that it continued to be raided after him. {cite:futuh-buldan-maarif-1407 p.329}
 
-## Ditangkap oleh Abdullah bin Qais
-Laporan Al-Baldari dari Al-Waqidi bahwa [[person/abdallah-ibn-qays-al-dazzaqi|Abdullah bin Qais Al-Dazaqi]] Ia menangkap tawanan di Sisilia dan menemukan patung-patung emas dan perak yang dihiasi permata. Ia mengirim patung-patung itu ke Muawiya, yang kemudian mengirim mereka ke Basra untuk diangkut ke India dan dijual di sana. {cite:futuh-buldan-maarif-1407 p.329}
+## The capture by Abd Allah ibn Qays
+Al-Baladhuri, from al-Waqidi, reports that [[person/abdallah-ibn-qays-al-dazzaqi|Abd Allah ibn Qays al-Dazzaqi]] took captives in Sicily, and found idols of gold and silver set with jewels. He sent them to Mu'awiya, who sent them on to Basra to be carried to India and sold there. {cite:futuh-buldan-maarif-1407 p.329}
 
-## Sejarah
-Sumber tersebut tidak menyebutkan tahun tertentu, melainkan hanya mengatakan "pada masa Muawiya ibn Abi Sufyan." Oleh karena itu, periode ini kira-kira antara 660 dan 680 M, dan berasal dari era Muawiya daripada pernyataan yang sudah bertanggal dalam teks.
+## The date
+The source gives no particular year, saying only "in the days of Mu'awiya ibn Abi Sufyan". The period is therefore set approximately between 660 and 680 CE, and it is derived from Mu'awiya's reign, not from a dated statement in the text.

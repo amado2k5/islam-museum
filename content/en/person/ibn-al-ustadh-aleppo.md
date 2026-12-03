@@ -2,11 +2,11 @@
 id: person/ibn-al-ustadh-aleppo
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibn-al-ustadh-aleppo.md}
+translators:
+  - ai:swe-2
 ---
-## Ringkasan
-Ibn al-Ustadh, hakim Aleppo; ia bekerja di aliran pemikiran dan unggul dalam ilmu pengetahuan dan hadis, menyampaikan fatwa, mengajar, dan mengambil alih kekuasaan di Aleppo di bawah pemerintahan dua suku al-Nusayri dan al-Zahiri; al-Dhahabi mengatakan bahwa ia adalah sosok yang dihormati, sangat dihormati, dan bersatu dalam kebajikan. {cite:shadharat-dhahab p. 534-535}
+## Summary
+Ibn al-Ustadh, qadi of Aleppo; he worked at the madhhab and excelled in the sciences and hadith, gave fatwas, taught, and held the judgeship of Aleppo under both the Nasiri and Zahiri dynasties; al-Dhahabi said he was a dignified breast, deep in reverence, gathered of virtues. {cite:shadharat-dhahab p. 534-535}
 
-## Komentar tentang komentar yang hilang
-Di antara karyanya terdapat komentar tentang bagian tengah dalam sekitar sepuluh volume, yang hampir tidak tersisa — tampaknya ia hilang dalam bencana Tatar di Aleppo, di mana ia kehilangan kekayaan dan keluarganya; al-Subki mengatakan ia memiliki catatan pinggir pada fatwa Ibn Salah yang menunjukkan keunggulan yang melimpah dan pemahaman yang baik tentang aliran tersebut. {cite:shadharat-dhahab p. 534-535}
+## His lost commentary
+Among his works was a commentary on the Wasit in about ten volumes, of which almost nothing survives — apparently lost in the Tatar calamity at Aleppo, in which he lost wealth and family; al-Subki said he has marginal notes on Ibn al-Salah's fatwas showing abundant excellence and sound grasp of the madhhab. {cite:shadharat-dhahab p. 534-535}

@@ -2,13 +2,19 @@
 id: person/nancy-pence-britton
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/nancy-pence-britton.md}
+translators: ["Claude Code (OCR-harvest worker I), claude-opus-5-5"]
+status:
+  review: published
+provenance:
+  generated_by: "Claude Code (OCR-harvest worker I)"
+  model: claude-opus-5-5
+  run: ocr-harvest-2026-11-04
+  source: "source/britton-early-islamic-textiles-mfa-boston-1938 scan pp. 1, 15, 20, 23"
+  translator_of: content/ar/person/nancy-pence-britton.md
 ---
-## Ringkasan
-Menurut halaman judul bukunya, Nancy Pence Britton adalah mantan asisten di departemen tekstil Museum of Fine Arts di Boston, yang menulis "A Study of Some Early Islamic Textiles" (1938). {cite:britton-early-islamic-textiles-mfa-boston-1938 p. 1} Dalam pengantarnya, ia mengucapkan terima kasih kepada Gertrude Townsend atas bantuannya dalam menyiapkan naskah tersebut. {cite:britton-early-islamic-textiles-mfa-boston-1938 p. 15}
+## Summary
+Nancy Pence Britton is described on the title page of her book as formerly assistant in the Department of Textiles of the Museum of Fine Arts, Boston; she wrote *A Study of Some Early Islamic Textiles* (1938). {cite:britton-early-islamic-textiles-mfa-boston-1938 p. 1} In her foreword she thanks Gertrude Townsend for help in preparing the manuscript. {cite:britton-early-islamic-textiles-mfa-boston-1938 p. 15}
 
-## Dari pendapatnya
-- Ia melihat bahwa tulisan tekstil awal (dari abad kedelapan hingga kesebelas) lebih sederhana dan lebih tepat, bahwa tulisan akhir (mulai abad kesebelas) lebih kompleks dan memiliki tulisan tangan yang lebih lemah, serta bahwa penyalinan tidak banyak ditemukan pada tekstil sebelum abad kedua belas. {cite:britton-early-islamic-textiles-mfa-boston-1938 p. 20}
-- Perubahan gaya setelah masa pemerintahan Al-Mustansir al-Fatimid (1036–1094 M) dijelaskan oleh melemahnya status khalifah, karena gaya ini menjadi frasa propaganda pendek yang diulang dalam garis yang memburuk dengan kepang yang saling terkait, dan dipandang sebagai dasar bagi gaya ukiran kayu dan logam pada akhir era Mamluk. {cite:britton-early-islamic-textiles-mfa-boston-1938 p. 23}
+## Her views
+- She finds early textile inscriptions (eighth to eleventh centuries) simpler and more precise, and later ones (from the eleventh century) more elaborate and debased, and notes that *naskh* is unusual on textiles before the twelfth century. {cite:britton-early-islamic-textiles-mfa-boston-1938 p. 20}
+- She explains the change in tiraz after the reign of the Fatimid caliph al-Mustansir (1036–1094) by the caliph's diminished importance: tiraz became a short pious formula endlessly repeated in debased script among scrolled bands, which she sees as anticipating late Mamluk wood-carving and metalwork. {cite:britton-early-islamic-textiles-mfa-boston-1938 p. 23}

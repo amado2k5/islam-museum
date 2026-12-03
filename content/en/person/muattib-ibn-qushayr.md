@@ -1,16 +1,16 @@
 ---
 id: person/muattib-ibn-qushayr
 lang: en
-source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/muattib-ibn-qushayr.md}
+source_lang: ur
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ur-en-2026-12-01, source: content/ur/person/muattib-ibn-qushayr.md}
 ---
-## Ringkasan
-Menurut Ibn Ishaq, salah satu dari dua belas orang yang membangun Masjid Dhahr. Garis keturunannya berasal dari Banu Dhubay'ah ibn Zayd. {cite:ibn-hisham-saqqa 4/174}
+## Synopsis
+According to Ibn Ishaq, one of the twelve men who built Masjid al-Dhirar. His lineage was from Banu Dhubay'ah bin Zaid. {cite:ibn-hisham-saqqa 4/174}
 
-## Di Masjid Dirar
-Ibn Ishaq menganggapnya sebagai salah satu yang membangun masjid yang diperintahkan Nabi untuk dihancurkan setelah kembali dari Tabuk. {cite:ibn-hisham-saqqa 4/174}
+## In Masjid Dirar
+Ibn Ishaq counted him among those who built the mosque that the Prophet ordered to be demolished on his return from Tabuk. {cite:ibn-hisham-saqqa 4/174}
 
-## Penjelasan sumber dan tiruan
-- Pada tahap ini, Ibn Ishaq tidak menyebutkan apa pun tentang orang ini di antara dua belas kecuali garis keturunan dan namanya.
-- Dalam kitab ini, kelompok ini disebut 'orang munafik,' tetapi sifat ini tidak dapat secara spesifik dikaitkan dengan orang ini; ayat Al-Qur'an tentang kelompok ini disebutkan secara rinci. (hlm. 174)
+## Explanation of source and tradition
+- At this point, Ibn Ishaq did not mention anything about this person among the twelve except his lineage and name.
+- In the book, this group is called 'hypocrites,' but this attribute cannot be specifically attributed to this person; the Quranic verse about this group is mentioned in detail. (p.174)

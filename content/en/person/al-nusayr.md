@@ -2,16 +2,15 @@
 id: person/al-nusayr
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-nusayr.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Al-Nusayr, komandan serangan di perbatasan Irak pada saat penaklukan. Namanya muncul di beberapa tempat sebagai "Al-Tusur." {cite:futuh-buldan-maarif-1407 p. 348-349}
+Al-Nusayr, a leader of raids on the borders of Iraq at the time of the conquest. His name appears in some places as "al-Tusayr". {cite:futuh-buldan-maarif-1407 p. 348-349}
 
-## penggerebekan
-Al-Baldhari mengatakan bahwa Al-Muthanna ibn Haritha dan Hudhayfah ibn Mahsan mengirimnya ke Tikrit setelah Pertempuran Jembatan. Ia menyerang Banu Taghlib, menangkap ternak dan domba, mengalahkan rakyat Akbar dan Al-Bardan dengan selamat, serta mengalahkan Kharzad ibn Mahbandad di istana Shapur. {cite:futuh-buldan-maarif-1407 p. 348-349}
+## His raids
+Al-Baladhuri says that al-Muthanna ibn Haritha and Hudhayfa ibn Mihsan sent him to Tikrit after the battle of the Bridge. He raided the Banu Taghlib and took cattle and sheep, gave safe conduct to the people of Akbara and al-Bardan, and defeated Kharzad ibn Mahbandadh at the palace of Shapur. {cite:futuh-buldan-maarif-1407 p. 348-349}
 
-Juga diceritakan bahwa ia berangkat atas perintah Khalid ibn al-Walid dan melancarkan serangan ke desa Maskan dan Qartbul. {cite:futuh-buldan-maarif-1407 p. 348-349}
+He also relates that he set out at the command of Khalid ibn al-Walid, and raided the villages of Maskan and Qatarbul. {cite:futuh-buldan-maarif-1407 p. 348-349}
 
-## Catatan untuk Peneliti
-- Kedua laporan berbeda mengenai siapa yang mengirimnya, dan keseimbangan di antara mereka tidak dijelaskan di sini.
+## Notes for researchers
+- The two reports differ on who sent him, and the balance between them is not decided here.

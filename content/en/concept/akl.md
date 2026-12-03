@@ -2,40 +2,39 @@
 id: concept/akl
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/akl.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Aturan tentang makanan
-Menjelaskan apa yang diperbolehkan dan dilarang dari makanan adalah salah satu kewajiban agama, dan ada peringatan untuk tidak mengonsumsi hal-hal terlarang. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3252} Allah melarang hal-hal dalam Al-Qur'an, seperti bangkai, darah, dan daging babi, serta melarang hal-hal dalam Sunnah, seperti taring binatang, dan Syariah diam tentang beberapa hal. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3252} Rincian dari ini merujuk pada (makanan).
+## Lawful and forbidden food
+Knowing what is lawful and what is forbidden in food is part of the religion, and the forbidden foods are warned against. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3252} The Qur'an forbids certain things, such as carrion, blood and pork; the Sunna forbids others, such as predators with fangs; the Law is silent on some. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3252} Details are treated in the entry on food (أطعمة).
 
-## Atribut Makan
-- Makan wajib sejauh mencegah kehancuran, dan wajib sejauh orang yang wajib melakukan doa sambil berdiri dan berpuasa, direkomendasikan untuk mendapatkan makanan dan pengetahuan, diperbolehkan sampai kenyang, dan dilarang melebihi kenyang atau jika diketahui merusak perut. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3253}
-- Di antara makan ada yang tidak disukai, yaitu sesuatu yang sedikit melebihi kenyang. Beberapa mengatakan tidak pantas mencari kesenangan, dan diperbolehkan mencari rasa syukur, karena dilakukan dengan niat bersyukur dan kesalehan dalam ketaatan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3253}
+## Grades of eating
+- Eating is obligatory up to what keeps a person alive, required for standing prayer and obligatory fasts, recommended for earning and learning, permitted up to satiety, and forbidden beyond satiety or where it is known to damage the stomach. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3253}
+- Eating a little beyond satiety is disliked. Some held that one should not eat for pleasure; the sound view is that it is permitted for thanks and for strength in good works. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3253}
 
-## Makan dari korban, aqiqah, penebusan, dan sumpah
-- Disarankan bagi yang berkorban untuk makan dari korbannya dan memberi makan orang lain, dan para ahli hukum sepakat tentang pengorbanan yang tidak diterima. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3254}
-- Jika pengorbanan wajib berdasarkan sumpah atau penunjukan, Malikis dan Hanbalis dalam pandangan yang lebih benar mengizinkan makan, Shafi'i melarangnya, dan Hanafi memisahkan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3254}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3255}
-- Siapa pun yang diwajibkan untuk mempersembahkan kurban dan hari-hari pengorbanan telah berlalu, menurut mayoritas ia menyembelihnya sebagai doa penebusan, sementara menurut mazhab Hanafi, ia memberikannya sebagai amal seperti ular. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3254}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3255}
-- 'aqiqah seperti korban dalam rekomendasi untuk makan darinya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3255}
-- Dalam penebusan, tidak diperbolehkan bagi orang yang ditebus untuk makan dari mereka. Adapun yang layak, Syafi'i dan Hanbal mengharuskan kepemilikan atas hak tersebut. Malik memegang pandangan ini, dan beberapa mengizinkan makan jika jumlah itu mencapai batas yang diinginkan, sementara Hanafi cukup dengan hak tersebut. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3255}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3256}
-- Dalam kasus sumpah, tidak diperbolehkan bagi sumpah untuk makan dari apa yang dijanjikan karena itu adalah kasih, dan diperbolehkan sumpah dibuat sesuai dengan cara sumpah. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3256}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3257}
+## Sacrifice, aqiqa, expiation and vows
+- It is recommended for the one who sacrifices to eat from his sacrifice and give some to others; the jurists agree on this for a sacrifice that was not obligatory. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3254}
+- If the sacrifice became obligatory by vow or by designation, the Malikis and, in the preferred view, the Hanbalis permit eating from it; the Shafi'is forbid it, and the Hanafis distinguish. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3254}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3255}
+- If the time of sacrifice passes, the majority slaughter it late; the Hanafis give it away alive. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3254}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3255}
+- The aqiqa, sacrificed for a newborn, follows the same rule on eating. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3255}
+- In expiation the one who pays may not eat from it. For the recipient, the Shafi'is and the Hanbalis require transfer of ownership; the Malikis take transfer as the norm and some allow a meal if it reaches the due amount; the Hanafis accept enabling them to eat. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3255}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3256}
+- In a vow the one who vowed may not eat from it, since it is charity; the recipient may eat according to the form of the vow. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3256}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3257}
 
-## Jamuan dan Etiket Keramahan
-- Siapa pun yang diundang ke pesta saat berbuka puasa, disarankan untuk makan; dan siapa pun yang berpuasa secara sukarela, disarankan untuk memutus puasa sesuai dengan Shafi'i dan Hanbalis untuk menenangkan pikiran yang mengundang, sementara menurut Hanafi dan Maliki, cukup berdoa. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3256}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3257}
-- Lebih baik jika pengunjung makan bersama tamunya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3257}
+## The wedding feast and hospitality
+- A guest invited to a wedding feast who is not fasting is recommended to eat; a guest who is fasting voluntarily is recommended to break the fast by the Shafi'is and Hanbalis, to honour the host, while the Hanafis and Malikis accept a prayer for the host. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3256}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3257}
+- The host should eat with his guest. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3257}
 
-## Etika Makan
-- Sebelum makan: tanyakan tentang makanan jika tamu tidak mengetahuinya, memulai makan, mencuci tangan, dan menyebutkan nama. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3257}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3258}
-- Saat makan: makan dengan tangan kanan, makan makanan berikut, hindari duduk di antara yang hadir, hormati roti, dan tidak meludah. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3258}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3259}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3261}
-- Makan dengan tiga jari adalah Sunnah, dan makan dengan lebih dari tiga jari tidak disukai kecuali jika diperlukan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3260}
-- Jika potongan jatuh, biarkan lukanya dihilangkan dan dimakan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3260}
-- Makanan tidak menjanjikan keadaan, karena Nabi biasa makan apa yang diinginkannya dan meninggalkan apa yang tidak disukainya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3262}
-- Makan dengan pisau, sendok, dan peralatan makan diperbolehkan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3262}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3263}
-- Setelah makan: Pujian dan permohonan untuk tuan rumah, serta disarankan untuk membilas. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3259}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3261}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3262}
+## Manners of eating
+- Before eating: ask what a guest does not know, be quick to eat when served, wash the hands, and say the basmala. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3257}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3258}
+- During eating: eat with the right hand, from what is nearest, without reclining, equal share among those present, honour the bread, and do not spit. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3258}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3259}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3261}
+- Three fingers is the sunna; more fingers is disliked except from need. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3260}
+- A fallen morsel is wiped clean and eaten, not left for the devil. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3260}
+- Food should not be blamed: the Prophet ate what he liked and left what he disliked. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3262}
+- Using a knife, a spoon or other utensils is allowed. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3262}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3263}
+- After eating: give thanks and pray for the host; rinsing the mouth is recommended. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3259}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3261}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3262}
 
-## Makan tanpa hak
-- Prinsip dasar menurut Al-Shafi'i adalah bahwa makanan diperbolehkan jika tidak dimiliki oleh pemilik manusia atau tidak diizinkan oleh pemiliknya, kecuali yang dilarang oleh Allah atau Rasulullah. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3263}
-- Orang yang dipaksa harus makan dari bangkai atau harta orang lain sejauh ia dapat menyelamatkan dirinya sendiri. Siapa pun yang menempuh jalan atau keluar dengan tidak patuh, ia tidak diizinkan sampai ia bertobat. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3263}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3264}
-- Siapa pun yang melewati kebun buah orang lain boleh makan dari kebun itu jika tidak memiliki dinding, setelah memanggil pemiliknya tiga kali, dan ia tidak diizinkan mengambil khabna (apa yang dibawanya keluar dari kebun). {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3264}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3265}
-- Makan dari tanaman dalam narasi Ahmad berbeda, tetapi pendapat yang lebih disukai adalah bahwa makanan tersebut tidak boleh dimakan kecuali dengan izin. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3265}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3266}
-- Penyebaran di pernikahan tidak disukai oleh mayoritas ahli hukum. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3266}
+## Eating what belongs to others
+- For al-Shafi'i the default is that food is lawful unless God or the Prophet forbade it or the owner forbids it. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3263}
+- A person in necessity must eat carrion or another's property only enough to keep alive, and a highway robber or a fugitive in sin has no relief until he repents. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3263}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3264}
+- A passer-by may eat from an orchard that has no wall, after calling out to the owner three times; he may not carry any away. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3264}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3265}
+- Views on eating from crops are divided; the safer view is to ask leave. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3265}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3266}
+- Throwing sweets at weddings is disliked by most jurists. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3266}

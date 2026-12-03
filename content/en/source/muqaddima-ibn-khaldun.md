@@ -2,12 +2,10 @@
 id: source/muqaddima-ibn-khaldun
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/source/muqaddima-ibn-khaldun.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-
-## Ikhtisar
-"Pendahuluan Ibn Khaldun" — Ibn Khaldun. Sumber primer — Buku — dalam bahasa Arab. Pendahuluan Abd al-Rahman ibn Khaldun, Jilid Satu Kitab Pelajaran, diambil dari teks yang tertanam dalam salinan digital modern (653 halaman) di Perpustakaan Al-Hasad setempat.
+## Overview
+Muqaddimat Ibn Khaldun, the first volume of Kitab al-Ibar by Abd al-Rahman ibn Khaldun, taken from a modern digital copy in the local al-Hasad library (653 pages). Primary source, book, in Arabic.
 
 ## Reliance on it
-Sumber ini dikutip dalam 29 catatan museum.
+This source is cited in 29 museum records.

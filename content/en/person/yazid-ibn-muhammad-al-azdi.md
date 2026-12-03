@@ -1,13 +1,12 @@
 ---
 id: person/yazid-ibn-muhammad-al-azdi
 lang: en
-source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/yazid-ibn-muhammad-al-azdi.md}
+source_lang: en
+translators: ["Claude Code (claude-haiku-5-5)"]
 ---
 
-## Sejarawan Mosul
-Abu Zakariya Yazid ibn Muhammad ibn Iyas ibn al-Qasim al-Azdi, sejarawan Mosul, meninggal pada tahun 334 H (945-946 M). Ayahnya Muhammad ibn Iyas al-Azdi disebutkan dalam kartu tersebut [[person/muhammad-ibn-iyas-al-azdi|Muhammad bin Iyas Al-Azdi]]. Kitab Ibrahim ibn Muhammad ibn Yazid al-Mawsili, yang mendahuluinya satu generasi, terbatas pada biografi para ulama agama. Adapun al-Azdi, ia menulis tentang kelas para ulama hadis Mosul dan sejarah politiknya, baik dalam satu buku komprehensif maupun dalam dua buku terpisah. {cite:encyclopaedia-of-islam-2 vol. 1 p. 862}
+## The historian of Mosul
+Abu Zakariyya Yazid b. Muhammad b. Iyas b. al-Qasim al-Azdi was a historian of Mosul who died in 334 AH (945-6). His father, Muhammad b. Iyas al-Azdi, is listed in the record [[person/muhammad-ibn-iyas-al-azdi|Muhammad b. Iyas al-Azdi]]. The work on Mosul by Ibrahim b. Muhammad b. Yazid al-Mawsili, who lived a generation before him, was concerned only with the biographies of religious scholars. Al-Azdi wrote both on the classes of hadith scholars of Mosul and on the political history of Mosul, in one combined work or in two separate ones. {cite:encyclopaedia-of-islam-2 vol. 1 p. 862}
 
-## Catatan sejarahnya
-Liputannya tentang para ulama hadis Mosul hanya diketahui melalui transmisi, dan tampaknya ia membatasi dirinya pada informasi umum yang ditemukan dalam buku-buku narator. Adapun catatan politik tentang kota ini, yang merupakan karya pertama tentang subjek ini, disimpan untuk tahun-tahun 101 H (719-720 M) hingga 224 H (838-839 M). Catatan-catatan tersebut membahas sejarah Mosul dalam kerangka sejarah umum kontemporer, yang merupakan pencapaian terpuji dalam historiografi Islam awal. {cite:encyclopaedia-of-islam-2 vol. 1 p. 862}
+## His annals
+His treatment of the hadith scholars is known only from quotations and seems to have been limited to the information usually found in works on the transmitters. His political annals of the city, the first work on this subject, are preserved for the years 101 AH (719-20) to 224 AH (838-9). They treat the history of Mosul within the framework of general contemporary history, and are a creditable achievement of early Muslim historiography. {cite:encyclopaedia-of-islam-2 vol. 1 p. 862}

@@ -2,21 +2,20 @@
 id: concept/mamitha
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/mamitha.md}
+translators: [ai]
 ---
 
 ## Nature and selection
-Kelompok bervariasi dari kuning hingga hitam, mudah pecah, dengan rasa pahit dan zat berair serta tanah; airnya tidak terlalu dingin tetapi mirip air kolam; awalnya berasal dari herbal di Manbij dengan aroma kuat, rasa pahit, dan jusnya berwarna saffron. {cite:canon-ibn-sina-print-v1 p.567}.
+Lumps yellow in colour to black, easily broken, with bitterness and a watery and an earthy substance; the coolness of its wateriness is not severe but like pond water; its origin is a herb at Manbij with a strong scent, a bitter taste and a saffron-coloured juice {cite:canon-ibn-sina-print-v1 p.567}.
 
 ## Temperament
-Dingin dan kering kelas satu {cite:canon-ibn-sina-print-v1 p.567}.
+Cold and dry in the first degree {cite:canon-ibn-sina-print-v1 p.567}.
 
-## Kata kerja dan Properti
-Kopling volume {cite:canon-ibn-sina-print-v1 p.567}.
+## Actions and properties
+Astringent to a sound degree {cite:canon-ibn-sina-print-v1 p.567}.
 
 ## Swellings and pustules
-Berguna untuk pembengkakan panas yang tebal, dan mengobati scarlet yang tidak kuat atau baik untuk tubuh keras, tetapi juga tidak kecil atau lunak, karena membuat kulit menjadi terlalu kering {cite:canon-ibn-sina-print-v1 p.567}.
+Helpful for thick hot swellings, and it cures erysipelas that is not strong or great in hard bodies, but not the small ones nor in soft bodies, because it over-dries them {cite:canon-ibn-sina-print-v1 p.567}.
 
-## Organ mata
-Membantu mengatasi peradangan mata saat mulai muncul {cite:canon-ibn-sina-print-v1 p.567}.
+## Eyes
+It helps in remedies for ophthalmia at its onset {cite:canon-ibn-sina-print-v1 p.567}.

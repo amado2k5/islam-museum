@@ -2,25 +2,24 @@
 id: person/mohammed-shia-al-sudani
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/mohammed-shia-al-sudani.md}
+translators: []
 ---
-# Mohammed Syia' Al Sudani
+# Mohammed Shia' Al Sudani
 
-Mohammed Syiah' Sabbar Hatem Al-Sudani (lahir 4 Maret 1970) adalah seorang politikus Irak, Perdana Menteri Irak dari 27 Oktober 2022 hingga 14 Mei 2026, menggantikan Mustafa Al-Kadhimi. {cite:wikipedia-mohammed-shia-al-sudani-ar} {cite:wikipedia-mohammed-shia-al-sudani-en}
+Mohammed Shia' Sabbar al-Sudani (born 4 March 1970) is an Iraqi politician who served as prime minister of Iraq from 27 October 2022 to 14 May 2026, in succession to Mustafa Al-Kadhimi. {cite:wikipedia-mohammed-shia-al-sudani-en} {cite:wikipedia-mohammed-shia-al-sudani-ar}
 
-## Masa kecilnya
-Al-Sudani lahir di Baghdad pada 4 Maret 1970, dari keluarga kelas menengah dari Gubernur Maysan di selatan; ayahnya adalah pegawai di Bank Koperasi Pertanian. Saat berusia sepuluh tahun, ayahnya dan lima kerabat lainnya dieksekusi karena keanggotaan mereka dalam Partai Islam Dawa yang saat itu dilarang. Ia lulus dari Universitas Baghdad dengan gelar Sarjana Ilmu Pertanian dan Magister Manajemen Proyek, dan sejak 1997 bekerja di Departemen Pertanian Maysan hingga menjadi kepala Departemen Produksi Pertanian di sana, mengawasi program penelitian nasional bersama Organisasi Pangan dan Pertanian. {cite:wikipedia-mohammed-shia-al-sudani-en}
+## Early life
+Al-Sudani was born in Baghdad on 4 March 1970 to a middle-class family hailing from Maysan province in the south; his father worked at the Agricultural Cooperative Bank. When he was about ten, his father and five other relatives were executed for membership of the then-banned Islamic Dawa Party. He graduated from the University of Baghdad with a bachelor's degree in agricultural science and a master's in project management, and from 1997 worked in the Maysan agriculture administration, rising to head its agricultural production department and supervising an FAO research programme. {cite:wikipedia-mohammed-shia-al-sudani-en}
 
-## Karier politiknya
-Setelah invasi tahun 2003, Al-Sudani bergabung dengan Partai Islam Dawa, diangkat sebagai Dekan (Wali Kota) kota Amarah pada tahun 2004, bergabung dengan Dewan Provinsi Maysan, dan kemudian menjadi Gubernur Maysan pada tahun 2009. Ia menjabat sebagai Menteri Hak Asasi Manusia dari tahun 2010 hingga 2014 dan Menteri Tenaga Kerja serta Urusan Sosial dari tahun 2014 hingga 2018, serta juga memegang beberapa kementerian sementara lainnya termasuk Industri, Perdagangan, Keuangan, dan Pertanian. Ia meninggalkan Partai Dawa pada tahun 2019 dan mendirikan Gerakan Al-Furatain. Unsur 'Syiah' dalam nama ayahnya adalah Syiah, bukan deskripsi sektarian. {cite:wikipedia-mohammed-shia-al-sudani-en} {cite:wikipedia-mohammed-shia-al-sudani-ar}
+## Political career
+After the 2003 invasion al-Sudani joined the Islamic Dawa Party, was appointed mayor of Amarah in 2004, sat on the Maysan provincial council, and became governor of Maysan in 2009. He was Minister of Human Rights from 2010 to 2014 and Minister of Labour and Social Affairs from 2014 to 2018, holding several other portfolios in an acting capacity, including industry, trade, finance and agriculture. He left the Dawa Party in 2019 and founded the Furatayn Movement. The element 'Shia'' in his name is his father's given name, Shayya', not a sect label. {cite:wikipedia-mohammed-shia-al-sudani-en} {cite:wikipedia-mohammed-shia-al-sudani-ar}
 
-## Masa jabatan perdana menterinya
-Ia dinominasikan oleh Kerangka Koordinasi dan diangkat oleh Presiden Abdul Latif Rashid, dan menjabat pada 27 Oktober 2022. Pemerintahannya menghadapi konsekuensi dari 'Pencurian Abad,' yang termasuk hilangnya sekitar $2,5 miliar deposito pajak selama masa jabatan pendahulunya. Pada tahun 2025, ia masuk dalam daftar 'Lima Ratus Muslim' sebagai salah satu politisi Muslim paling berpengaruh. Masa jabatannya berakhir pada 14 Mei 2026, ketika ia digantikan oleh Ali al-Zaidi. {cite:wikipedia-mohammed-shia-al-sudani-en}
+## Premiership
+Designated by the Coordination Framework and appointed by President Abdul Latif Rashid, al-Sudani took office on 27 October 2022. His government pursued development and services programmes and confronted the fallout of the 'theft of the century', the disappearance of some $2.5 billion of tax deposits under his predecessor. In 2025 The Muslim 500 listed him among the most influential Muslim politicians. His term ended on 14 May 2026, when Ali al-Zaidi succeeded him. {cite:wikipedia-mohammed-shia-al-sudani-en}
 
 ## Religion
-Ia mencatat agamanya sebagai tidak diketahui. Teks artikel berbahasa Inggris menyatakan bahwa ia lahir dalam keluarga Arab Syiah, yang merupakan latar belakang keluarga yang diambil dari biografi resminya; ia memiliki dua bidang agama dan sekte dalam kotak artikel Arab dan mengklasifikasikannya di antara Syiah Irak sebagai satu kotak keluarga; ia menyediakan Wikidata tentang Islam secara umum; dan keanggotaannya di Partai Dawa dari 2003 hingga 2019 bersifat partisan. Dua teks independen tidak menyebutkan sekte pribadinya. {cite:wikipedia-mohammed-shia-al-sudani-en} {cite:wikipedia-mohammed-shia-al-sudani-ar} {cite:wikidata-mohammed-shia-al-sudani}
+His faith is recorded as unknown. The English article says he was born to a Shia Arab family, which is family background drawn from his official biography; the Arabic infobox's religion and sect fields and its Shia category filing are one infobox family; Wikidata gives Islam in general; and his Dawa Party membership is a party affiliation. No two independent texts name his personal school. {cite:wikipedia-mohammed-shia-al-sudani-en} {cite:wikipedia-mohammed-shia-al-sudani-ar} {cite:wikidata-mohammed-shia-al-sudani}
 
-## Referensi
-- Sumber-sumber yang disebutkan di atas, yang tercatat dalam `data/source/`.
-- Terjemahan dan penyuntingan selanjutnya dari artikel memerlukan tinjauan berkala dengan tanggal pembaruan yang jelas.
+## Sources
+- The defined source entities cited above, recorded in `data/source/`.
+- Revisions of this article must be dated, and must name the source that changed each fact.

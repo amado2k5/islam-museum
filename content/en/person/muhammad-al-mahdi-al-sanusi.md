@@ -2,18 +2,16 @@
 id: person/muhammad-al-mahdi-al-sanusi
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/muhammad-al-mahdi-al-sanusi.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Muhammad bin Muhammad bin Ali Al-Sanusi, yang dikenal sebagai Al-Mahdi (1843 – sekitar 1902 M), adalah pemimpin kedua Sanusiyya. Ia adalah putra dari [[person/muhammad-ibn-ali-al-sanusi|Muhammad bin Ali Al-Sanusi]], menggantikan ayahnya setelah kematiannya dan menjadi terkenal karena kebenaran. {cite:al-aalam}
 
-## Metode di masa-masanya
-Al-Zarkali menyebutkan bahwa tarekat ini tumbuh kuat selama masa pemerintahannya hingga zawiya menyebar dari barat jauh ke India, dari Ouadi hingga Istanbul, terutama di Sahara dan Afrika Utara. Setiap zawiya memiliki khalifah yang mengelola urusannya, mendidik rakyat, membeli ternak, bekerja di bidang pertanian, dan diangkat oleh para murid. Segala kelebihan biaya zawiya dikirim ke sheikh. {cite:al-aalam}
+## Overview
+Muhammad ibn Muhammad ibn Ali al-Sanusi, known as al-Mahdi (1843 – around 1902 CE), the second leader of the Sanusiyya. He was the son of [[person/muhammad-ibn-ali-al-sanusi|Muhammad ibn Ali al-Sanusi]], succeeded his father after his death, and was known for righteousness. {cite:al-aalam}
 
-Al-Zarkali percaya bahwa pengikut ordo menjadi seperti raja yang menerima upeti. {cite:al-aalam}
+## The order in his time
+Al-Zirikli says that the order grew strong in his time, until its lodges spread from the Far Maghrib to India, and from Wadai to Istanbul, most of them in the Sahara and North Africa. Each lodge had a deputy who ran its affairs, taught people's children, kept livestock and farmed, and was aided by the disciples. {cite:al-aalam} What exceeded the lodge's expenses went to the head of the order, and Al-Zirikli holds that the head of the order had come to resemble a king to whom tribute is paid. {cite:al-aalam}
 
-## Keberangkatan
-Al-Zarkali menyebutkan bahwa Sultan Abdul Hamid takut akan konsekuensi nasibnya, sehingga Sheikh menyadari hal ini, dan pada tahun 1312 H ia pergi ke oasis Kufra, kemudian pindah ke Wadai dan meninggal di sana. {cite:al-aalam}
+## The departure
+Al-Zirikli says that Sultan Abd al-Hamid feared the outcome of his affair. The shaykh sensed this, and in 1312 AH he left for the oasis of Kufra, then moved to Wadai, and died there. {cite:al-aalam}
 
-Tahun kematian (sekitar 1902 M) diubah dari kalender Hijriah, dan sumber kedua direkomendasikan untuk verifikasi.
+The year of death (around 1902 CE) is converted from the Hijri date, and a second source is advised to check it.

@@ -2,23 +2,22 @@
 id: person/attahiru-jega
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/attahiru-jega.md}
+translators: []
 ---
 
-# Atahhiro Jiga
+# Attahiru Jega
 
-Atahhiro Mohammed Jiga (lahir 11 Januari 1957 di Jiga, Wilayah Utara, Nigeria) adalah seorang akademisi Nigeria dari Hausa, seorang ilmuwan politik yang belajar di Universitas Bayero Bakano {cite:wikipedia-attahiru-jega-en}. Ia lulus dari universitas tersebut, kemudian meraih gelar PhD dari Northwestern University pada tahun 1985, dan menjadi terkenal sebagai presiden University Professors Union (ASUU) selama pemerintahan militer. {cite:wikipedia-attahiru-jega-en}.
+Attahiru Muhammadu Jega (born 11 January 1957 at Jega, Northern Region, Nigeria) is a Nigerian academic and Hausa political scientist who taught at Bayero University Kano {cite:wikipedia-attahiru-jega-en}. He graduated from Bayero and took his doctorate at Northwestern University in 1985, and he first came to national prominence as president of the Academic Staff Union of Universities (ASUU) under Nigeria's military governments {cite:wikipedia-attahiru-jega-en}.
 
-## Karier akademik dan elektoral
+## From the university to the elections
 
-Jiga menjadi Rektor Universitas Bayreau pada tahun 2005 {cite:wikipedia-attahiru-jega-en}. Pada 30 Juni 2010, Presiden Goodluck Jonathan mengangkatnya sebagai Ketua Komisi Pemilihan Nasional Independen (INEC), mengawasi pemilihan tahun 2011 dan 2015, yang dipenuhi persaingan sengit dan melihat mantan Presiden Muhammadu Buhari meraih transfer kekuasaan demokratis pertama kepada partai oposisi dalam sejarah Nigeria {cite:wikipedia-attahiru-jega-en}. Masa jabatannya berakhir pada 30 Juni 2015, dan ia kembali ke Universitas Bairu, Presiden Bola Tinubu saat itu mengangkatnya pada Maret 2025 sebagai penasihat khusus dan pengawas inisiatif reformasi peternakan presiden {cite:wikipedia-attahiru-jega-en}.
+Jega became vice-chancellor of Bayero University in 2005 {cite:wikipedia-attahiru-jega-en}. On 30 June 2010 President Goodluck Jonathan appointed him chairman of the Independent National Electoral Commission (INEC); he conducted the 2011 general elections and the fiercely contested 2015 elections in which former head of state Muhammadu Buhari achieved Nigeria's first democratic transfer of power to an opposition party {cite:wikipedia-attahiru-jega-en}. His term ended on 30 June 2015 and he returned to Bayero University; in March 2025 President Bola Tinubu appointed him Special Adviser and Coordinator of the Presidential Livestock Reform Initiative {cite:wikipedia-attahiru-jega-en}.
 
-## Afiliasi menurut sumber
+## Affiliation, as the sources attest it
 
-Artikel bahasa Inggris yang digunakan di sini — sebuah biografi profesional lengkap — sama sekali tidak menyebutkan agama Giga, tidak menyebutnya sebagai sekte, dan satu-satunya nilai Wikidata adalah agama "Islam" {cite:wikipedia-attahiru-jega-en} {cite:wikidata-attahiru-jega}. Memegang jabatan publik atau ketenaran nasional bukanlah sertifikat afiliasi, sehingga catatan museum menjaga doktrinnya tetap rahasia tanpa mengibarkan bendera: tidak ada pembacaan yang berdiri jauh dari satu kesaksian, melainkan ketiadaan sama sekali.
+The English article used here — a full career biography — makes no statement of Jega's religion at all and names no school for him, and Wikidata's only religion value is Islam {cite:wikipedia-attahiru-jega-en} {cite:wikidata-attahiru-jega}. Public office and national reputation are not attestations, so the data record leaves his school unknown, unflagged: there is no reading standing one attestation short, only an absence.
 
 ## Sources
 
-- Entitas sumber yang disebutkan di atas, terdaftar di `data/source/`.
-- Setiap ulasan artikel ini bertanggal dan menyebutkan sumber yang mengubah setiap insiden.
+- The defined source entities cited above, recorded in `data/source/`.
+- Revisions of this article must be dated, and must name the source that changed each fact.

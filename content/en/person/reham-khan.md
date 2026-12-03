@@ -2,17 +2,16 @@
 id: person/reham-khan
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/reham-khan.md}
+translators: []
 ---
-## Ringkasan
-Reham Nair Khan (lahir 3 April 1973) adalah seorang jurnalis, penulis, dan pembuat film asal Inggris-Pakistan. Ia telah bekerja sebagai pembawa acara cuaca di BBC sejak 2008, pindah ke televisi Pakistan pada 2013, membawakan acaranya sendiri, memproduksi film 'Janan' (2016), menerbitkan memoarnya pada 2018, dan meluncurkan Partai Republik Pakistan pada 2025. {cite:wikipedia-reham-khan-en}
+## Summary
+Reham Nayyar Khan (born 3 April 1973) is a British-Pakistani journalist, author and filmmaker. A BBC weather presenter from 2008, she moved to Pakistani television in 2013, hosted The Reham Khan Show, produced the film Janaan (2016), published a memoir in 2018, and in 2025 launched the Pakistan Republic Party. {cite:wikipedia-reham-khan-en}
 
 ## Life
-Khan lahir di Ajdabiya, Libya, pada 3 April 1973, dari sebuah keluarga dari Bafa di wilayah Hazara, Khyber Pakhtunkhwa, Pakistan; ayahnya adalah Nir Ramadan. {cite:wikipedia-reham-khan-en} {cite:wikipedia-reham-khan-ur} {cite:wikidata-reham-khan} Ia meraih gelar Sarjana Pendidikan dari Jinnah College for Women di Peshawar. {cite:wikipedia-reham-khan-en} Ia menikah dengan Ijaz Rahman pada tahun 1993 dan memiliki tiga anak darinya. Setelah bercerai, ia menikah dengan pemain kriket dan politisi Imran Khan pada 6 Januari 2015; pernikahan itu berakhir dengan perceraian pada 30 Oktober 2015. {cite:wikipedia-reham-khan-en} Pada 23 Desember 2022, dia menikah dengan Mirza Bilal. {cite:wikipedia-reham-khan-en}
+Khan was born in Ajdabiya, Libya, on 3 April 1973, to a family from Baffa, in the Hazara country of Khyber Pakhtunkhwa, Pakistan; her father was Nayyar Ramzan. {cite:wikipedia-reham-khan-en} {cite:wikipedia-reham-khan-ur} {cite:wikidata-reham-khan} She took a bachelor's degree in education from Jinnah College for Women, Peshawar. {cite:wikipedia-reham-khan-en} She married Ejaz Rehman in 1993, with whom she has three children, and after their divorce married the cricketer and politician Imran Khan in a ceremony on 6 January 2015; that marriage ended in divorce on 30 October 2015. {cite:wikipedia-reham-khan-en} On 23 December 2022 she married Mirza Bilal. {cite:wikipedia-reham-khan-en}
 
-## Karya
-Khan mulai menjadi presenter pada tahun 2006 di Legal TV dan pada tahun 2007 di Sunshine Radio, dan pada tahun 2008 ia bergabung dengan BBC sebagai pembawa cuaca. {cite:wikipedia-reham-khan-en} Ia kembali ke Pakistan pada tahun 2013 dan bekerja di News One, AJ TV, dan BTV sebelum bergabung dengan Akhbar Dawn, di mana ia membawakan program 'In Fox' dan, sejak Mei 2015, acara miliknya sendiri yang merayakan juara Pakistan, lalu program 'Tabdeli' di New TV hingga Juni 2016. {cite:wikipedia-reham-khan-en} Ia memproduksi film komedi romantis "Janan," yang berlatar di Swat dan tayang perdana pada 13 September 2016. {cite:wikipedia-reham-khan-en} Memoarnya, 'Reham Khan,' diterbitkan pada 2018 dan menarik perhatian luas di Pakistan menjelang pemilihan tahun itu. {cite:wikipedia-reham-khan-en} Pada 15 Juli 2025, ia meluncurkan Partai Republik Pakistan di Karachi Press Club, menyatakan bahwa partai ini akan mewakili kelompok terpinggirkan dan menantang politik keluarga. {cite:wikipedia-reham-khan-en}
+## Work
+Khan began presenting in 2006 on Legal TV and in 2007 on Sunshine Radio in Hereford and Worcester, and in 2008 she joined the BBC as a weather presenter. {cite:wikipedia-reham-khan-en} In 2013 she returned to Pakistan, working for News One, Aaj TV and PTV before joining Dawn News, where she presented the current-affairs programme In Focus and, from May 2015, The Reham Khan Show, a programme celebrating Pakistani heroes; she then hosted Tabdeeli on Neo TV until June 2016. {cite:wikipedia-reham-khan-en} She produced the romantic comedy film Janaan, set in Swat, which premiered on 13 September 2016. {cite:wikipedia-reham-khan-en} Her memoir, Reham Khan, appeared in 2018 and drew wide attention in Pakistan ahead of that year's general election. {cite:wikipedia-reham-khan-en} On 15 July 2025 she launched the Pakistan Republic Party at the Karachi Press Club, saying it would represent marginalised groups and challenge dynastic politics. {cite:wikipedia-reham-khan-en}
 
 ## Sources
-- Entitas sumber yang disebutkan di atas, terdaftar di bawah `data/source/`.
+- The source entities cited above, registered under `data/source/`.

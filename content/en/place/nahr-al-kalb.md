@@ -2,14 +2,13 @@
 id: place/nahr-al-kalb
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/nahr-al-kalb.md}
+translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
 ---
 ## Overview
-Yaqout Nahr al-Kalb memberikan satu kalimat singkat dalam kompleks negara, karena menentukan lokasinya di pesisir Suriah antara Beirut dan Sidon. {cite:mujam-al-buldan-sader-1995 5 p.323}
+Yaqut gives Nahr al-Kalb a single short sentence in the Mu'jam al-buldan, fixing its place on the Syrian coast between Beirut and Sidon. {cite:mujam-al-buldan-sader-1995 5 p.323}
 
 ## In Yaqut's Mu'jam al-buldan
-Yaqut menulis nama Nahr al-Kalb dengan sukun di lam, dan mengatakan bahwa al-Hazmi menetapkan suara tersebut dengan cara ini. Ia menempatkannya di antara Beirut dan Sidon di tepi 'Awseem al-Sham'. Entri tersebut tidak menyebutkan lebih lanjut: panjang sungai tidak disebutkan, tidak ada asal nama atau peristiwa terkait sungai, sehingga yang Yaqub simpan di sini hanyalah nama, pengucapan, dan lokasinya. {cite:mujam-al-buldan-sader-1995 5 p.323}
+Yaqut writes the name as Nahr al-Kalb with a sukun on the lam, and says al-Hazimi fixed the vowelling in this way. He places it between Beirut and Sidon on the coasts of the 'awasim of al-Sham. The entry says no more: it gives no length for the river, no derivation of the name and no event connected to it, so all Yaqut keeps here is the name, its vowelling and its position. {cite:mujam-al-buldan-sader-1995 5 p.323}
 
 ## The museum's identification
-Catatan museum menempatkan Sungai Kalb di Lebanon, yang tidak bertentangan dengan posisi Yaqub antara Beirut dan Sidona. Entri yang menggambarkan sungai ini adalah pembacaan museum, bukan pernyataan dalam teks Ruby.
+The museum's record places Nahr al-Kalb in Lebanon, which does not contradict Yaqut's position between Beirut and Sidon. That the entry describes this very river is the museum's reading, not a statement in Yaqut's text.

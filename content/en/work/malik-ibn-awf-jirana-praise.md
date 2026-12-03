@@ -2,14 +2,13 @@
 id: work/malik-ibn-awf-jirana-praise
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/malik-ibn-awf-jirana-praise.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Puisi yang ia ciptakan [[person/malik-ibn-awf|Malik bin Awf Al-Nasri]] Ketika ia datang kepada Nabi sebagai seorang Muslim di taman. Nabi mengembalikan keluarganya dan harta bendanya dan memberinya seratus unta. {cite:ibn-hisham-saqqa}
+Verses composed by [[person/malik-ibn-awf|Malik ibn Awf al-Nasri]] when he came to the Prophet as a Muslim at al-Ji'rana. The Prophet returned to him his family and his property and gave him a hundred camels. {cite:ibn-hisham-saqqa}
 
-## Konteks
-Karya ini disusun pada abad ke-8 AH dalam Jarna (tanggal turunan; penempatannya dalam data adalah transfer untuk transportasi). Ini merupakan bagian dari [[event/distribution-of-hunayn-spoils|Pembagian rampasan Haeen]], dan mereka menyebutkan [[person/muhammad|Sang Nabi]]. {cite:ibn-hisham-saqqa}
+## Context
+They were composed in Dhu al-Qa'da 8 AH at al-Ji'rana (a derived date; its status in the data is that of a transmission). They are part of [[event/distribution-of-hunayn-spoils|the distribution of the spoils of Hunayn]], and they mention [[person/muhammad|the Prophet]]. {cite:ibn-hisham-saqqa}
 
-## Pembukaan
-Kalimat pembuka, menurut catatan, mengatakan: "Saya belum pernah melihat atau mendengar siapa pun seperti dia di antara semua orang, seperti Muhammad." {cite:ibn-hisham-saqqa}
+## Opening
+Its opening line, according to what the data records, reads: "I have not seen nor heard of anyone like him among all the people, like Muhammad." {cite:ibn-hisham-saqqa}

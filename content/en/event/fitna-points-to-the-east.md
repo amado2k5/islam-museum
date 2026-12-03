@@ -2,15 +2,14 @@
 id: event/fitna-points-to-the-east
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/fitna-points-to-the-east.md}
+translators: ["Devin (SWE-2 High), draft translation"]
 ---
 
 ## The story
-Malik menceritakan dari Abdullah ibn Dinar dari Abdullah ibn Umar yang berkata: Aku melihat Rasulullah menunjuk ke timur dan berkata: Di sini — fitna ada di sini, fitna ada di sini — dari mana tanduk Setan muncul {cite:muwatta-maruf-1997} [[passage/muwatta-31-2794|Moata 2794]].
+Malik relates from Abdullah ibn Dinar from Abdullah ibn Umar who said: I saw the Messenger of God pointing to the east and saying: here — the fitna is here, the fitna is here — from where the shaytan horn rises {cite:muwatta-maruf-1997} [[passage/muwatta-31-2794|Muwatta 2794]].
 
-## Makna
-Dalam pernyataan ini, Nabi menunjuk ke Timur, tempat tanduk Setan berdiri, dan berkata bahwa fitna ada di sana; itu termasuk dalam hadits hasutan yang menghubungkan arah pengadilan dengan zaman Setan {cite:muwatta-maruf-1997}.
+## The meaning
+In this report the Prophet pointed to the east, where the shaytan horn rises, and said the fitna is there; it belongs to the fitna hadiths that tie the direction of trial to the shaytan times {cite:muwatta-maruf-1997}.
 
 ## Notes
-Dari hadis hasutan dalam persahabatan; browser ini menampilkannya di bagian tentang iblis {cite:muwatta-maruf-1997}.
+Among the fitna hadiths in the Muwatta; this browser shows it in the devils section {cite:muwatta-maruf-1997}.

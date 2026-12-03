@@ -2,11 +2,10 @@
 id: screen/mukhtarnameh-2011
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/screen/mukhtarnameh-2011.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-"Mokhtarnameh" adalah serial drama sejarah yang dirilis pada tahun 2011, diproduksi dan disutradarai di Iran [[person/davood-mir-bagheri|Davood Mirbagheri]]. Salah satu penampil paling menonjol di dalamnya [[person/fariborz-arabnia|Fariburs Arabnia]], [[person/mehdi-fakhimzadeh|Tidak ada apa-apa]], [[person/farhad-aslani|Farhad Aslani]], [[person/nasrin-moghanloo|Tidak ada apa-apa]] و [[person/davoud-rashidi|Daoud Rashidi]]. Sebuah serial Iran karya Dawood Mirbagheri tentang al-Mukhtar ibn Abi Ubaid al-Thaqafi dan pemberontakannya di Kufa untuk membalas para martir Karbala; menggambarkan para Imam Ahl al-Bayt dengan wajah-wajah, sesuai dengan tradisi Syiah. {cite:wikidata} {cite:imdb}
+"Mukhtarnameh" is a historical drama series released in 2011, produced in Iran, directed by [[person/davood-mir-bagheri|Davood Mirbagheri]]. Its leading performers include [[person/fariborz-arabnia|Fariborz Arabnia]], [[person/mehdi-fakhimzadeh|None]], [[person/farhad-aslani|Farhad Aslani]], [[person/nasrin-moghanloo|None]] and [[person/davoud-rashidi|Davoud Rashidi]]. An Iranian series by Davood Mirbagheri about al-Mukhtar ibn Abi Ubayd al-Thaqafi and his uprising in Kufa to avenge the dead of Karbala; it depicts the Imams of the Ahl al-Bayt with faces, in line with Shi'i tradition. {cite:wikidata} {cite:imdb}
 
 ## Context and reception
-Karya ini membahas [[person/al-mukhtar-ibn-abi-ubayd|Al-Mukhtar ibn Abi Ubaid]], [[event/battle-of-karbala|Pertempuran Karbala]], [[place/kufa|Kufa]]، و [[period/umayyad|Era Umayyah]]. Nabi tidak muncul secara pribadi.
+This work deals with [[person/al-mukhtar-ibn-abi-ubayd|al-Mukhtar ibn Abi Ubayd]], [[event/battle-of-karbala|the battle of Karbala]], [[place/kufa|Kufa]], and [[period/umayyad|the Umayyad era]]. It does not show the Prophet in person.

@@ -2,14 +2,13 @@
 id: work/kitab-al-wahida
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/kitab-al-wahida.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Sebuah buku tentang kebajikan dan keburukan orang Arab, memberikan setiap suku perlakuan sendiri atas apa yang tidak dibagikan kepada yang lain. {cite:muruj-al-dhahab p.199}
+A book on the virtues and vices of the Arabs, giving each tribe its own treatment of what is not shared with the others. {cite:muruj-al-dhahab p.199}
 
-## Mengapa Anda menulis
-Al-Mas'udi mengaitkan pembentukannya dengan diskusi yang terjadi di kompleks Hisham ibn Abd al-Malik, antara Al-Abrash Al-Kalbi, Al-Abbas ibn Al-Walid, Khalid ibn Maslamah Al-Makhzumi, dan Al-Nader ibn Maryam Al-Himyari mengenai kebajikan dan kekurangan Al-Qahtan dan Al-Nizar. {cite:muruj-al-dhahab p.199}
+## Why it was written
+Al-Mas'udi links its composition to a discussion held in the assembly of Hisham ibn Abd al-Malik, between al-Abrash al-Kalbi, al-Abbas ibn al-Walid, Khalid ibn Muslima al-Makhzumi and al-Nadr ibn Maryam al-Himyari, about the virtues and vices of Qahtan and Nizar. {cite:muruj-al-dhahab p.199}
 
-## Penulis
-Ada dua catatan tentang komposisi kitab ini. Dikatakan bahwa Abu Ubaidah Muammar ibn al-Muthanna menulisnya dengan kata-kata mereka, dan dikatakan bahwa orang lain dari kedua Sha'biyyin menulisnya. {cite:muruj-al-dhahab p.199}
+## The author
+There are two accounts of the book's authorship. It is said that Abu Ubayda Ma'mar ibn al-Muthanna composed it in their words, and it is said that someone else among the Shu'ubiyya composed it. {cite:muruj-al-dhahab p.199}

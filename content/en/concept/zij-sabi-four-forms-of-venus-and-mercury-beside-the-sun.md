@@ -2,11 +2,10 @@
 id: concept/zij-sabi-four-forms-of-venus-and-mercury-beside-the-sun
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/zij-sabi-four-forms-of-venus-and-mercury-beside-the-sun.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Empat Bentuk
-Untuk Venus, ketika anomali yang telah dikoreksi melewati serangkaian wilayah, ia terbit pada malam hari, saat berada di cakrawala barat dan pada titik tercepatnya. Pada seri berikutnya, ia terbenam di sore saat melambat, dan matahari kembali melewatinya; pada seri berikutnya, ia terbit perlahan di pagi hari; dan pada seri terakhir, ia terbenam di pagi hari sampai matahari menaklukkannya dan menyembunyikannya dalam sinar, pada titik itu ia kembali menjadi yang tercepat. Merkurius mengikuti bentuk yang sama dengan Venus. Batas-batas rentang diberikan dalam huruf Abjad yang sebagian terdistorsi. {cite:zij-sabi-nallino-byblion pp.180-181}
+## The four forms
+For Venus, when the corrected anomaly runs over one range she rises in the evening, when she is on the western horizon and at her fastest. Over the next range she sets in the evening as she slows, turns back and is overtaken by the Sun; over the next she rises in the morning at her slowest; over the last she sets in the morning until the Sun overtakes her and hides her in the rays, when she is again fastest. Mercury follows the same forms as Venus. The range boundaries are given in abjad letters that are partly garbled. {cite:zij-sabi-nallino-byblion pp.180-181}
 
-## Batas model
-Batas bentuk ditulis dengan huruf Abjad, beberapa di antaranya tidak jelas, sehingga keempat bentuk tersebut dijelaskan dan batas pastinya tidak diulang. {cite:zij-sabi-nallino-byblion pp.180-181}
+## The limits of the forms
+The limits of the forms are written in abjad letters, some of them unclear, so the four forms are described and the exact limits are not reproduced. {cite:zij-sabi-nallino-byblion pp.180-181}

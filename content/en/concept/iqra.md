@@ -2,30 +2,30 @@
 id: concept/iqra
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/iqra.md}
+translators: []
+status: draft
 ---
-## Definisi
-'Iqra' adalah makna linguistik dari makna membaca; dikatakan: 'Bacakan sesuatu yang lain.' Penggunaan istilah ini oleh ahli hukum tidak melampaui makna linguistiknya, baik untuk tujuan mendengarkan dan mengenang maupun untuk mengajar dan menghafal. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3184}
+## Definition
+Iqra' means causing another to read; the jurists keep this lexical sense, whether the aim is listening and remembrance or teaching and memorisation. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3184}
 
-## Kata-kata terkait
-Pembacaan dan pembacaan memiliki makna yang sama, dan sebagian besar bacaan adalah untuk Al-Qur'an, meskipun beberapa orang membuatnya lebih luas daripada hanya membaca Al-Qur'an dan lainnya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3184}
-Dan belajar adalah ketika seseorang membacakan kepada orang lain dan orang lain membaca lebih dari dirinya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3184}
-Administrasi adalah beberapa anggota kelompok membacakan sebuah karya, lalu yang lain membaca apa yang muncul setelahnya, dan seterusnya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3184}
+## Related terms
+Qira'a (reading) and tilawa (recitation) mean the same thing, and recitation is most often used for the Qur'an, though some take it to be wider. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3184}
+Mudarasa is two people reading to each other in turn. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3184}
+Idara is a group reading a portion each in turn. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3184}
 
-## Kesimpulan Keseluruhan
-Disarankan untuk membaca Al-Qur'an dengan tujuan mengenang dan mendengarkan Al-Qur'an, terutama dari seseorang yang bersuara indah. Hal ini didukung oleh laporan dari Ibn Mas'ud, di mana Nabi meminta untuk dibacakan kepadanya, dan ketika ia mencapai bagian surah, ia berkata kepadanya: 'Sudah cukup bagimu.' {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3184}
+## General ruling
+Causing someone to recite for remembrance and for listening to the Qur'an, especially from a person with a good voice, is recommended. The jurists cite a report about Ibn Mas'ud in which the Prophet asked him to recite to him, and stopped him at a point in the surah. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3184}
 
-Pembacaan dengan tujuan mengajar dan menghafal secara umum adalah salah satu tugas kolektif wajib, yaitu melaksanakan ilmu Syariah oleh mereka yang memenuhi syarat untuk itu, dan apa yang dibutuhkan seseorang dalam dirinya sendiri wajib dilakukan secara langsung. Dengan melakukannya, berarti menghafal, menghafal, menghafal, dan memenuhinya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3184} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3185}
+Iqra' for teaching and memorisation is in general a communal obligation (fard kifaya) on those qualified to carry the religious sciences; what a person needs for himself is an individual obligation. Carrying them means keeping, teaching, reciting and verifying them. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3184} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3185}
 
-Berbagai putusan terkait hal ini, seperti mengenakan biaya, dan rinciannya diperiksa dalam (Pendidikan - Ijarah - I'tikaf). {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3185}
+Related rulings include taking payment for teaching; see the entries on teaching, hire and i'tikaf. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3185}
 
-## Dari rangkaian kemenangan jelas
+## From the series Al Fawzu Al Moubeen
 
-Sheikh mengatakan bahwa topik membaca sangat serius karena mendefinisikan budaya bangsa dalam kaitannya dengan budaya global. Ia menyebutkan bahwa perintah pertama yang diwahyukan melalui wahyu adalah perintah untuk membaca, dan ia bertanya-tanya mengapa banyak anak-anak membenci buku itu, mengutip [[passage/quran-96-1|Bait pertama Surah Al-Alaq]] {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep03 00:01:00}.
+The Sheikh says that the subject of reading is very serious, because it defines a nation's culture against world culture. He says the first command that came with revelation was a command to read, and asks why many children dislike books, citing [[passage/quran-96-1|the first verse of Surah Al-Alaq]] {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep03 00:01:00}.
 
-Ia menceritakan kisah wahyu pertama seperti yang diceritakan oleh hadits, dan bertanya-tanya bagaimana Allah menugaskan Nabi-Nya untuk urusan yang tidak akan dilakukan Nabi meski buta huruf, dan narasi di sini tidak memiliki rantai transmisi dalam catatan {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep03 00:07:00}. Disebutkan bahwa lupa memiliki tiga penyebab: dosa berlebihan, meninggalkan penggunaan pikiran melalui membaca terus-menerus, dan kurangnya cinta terhadap Kitab {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep03 00:12:30}. Ia percaya bahwa kurangnya membaca mempersempit wawasan, dan anak-anak hanya mengaitkan membaca dengan buku teks {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep03 00:15:00}.
+He tells the story of the first revelation as the hadith narrates it, and asks how God would charge his Prophet with something the Prophet did not do well, given that he was unlettered; the recording gives this narration without a chain {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep03 00:07:00}. He lists three causes of forgetting: many sins, leaving the mind idle through constant reading, and not loving books {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep03 00:12:30}. He holds that little reading narrows the horizon, and that children have tied reading to the school textbook alone {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep03 00:15:00}.
 
-Ia percaya bahwa bangsa adalah bangsa yang suka membaca, dan setiap tindakan dimulai atas nama Tuhan, mulai dari doa hingga berinteraksi dengan orang {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep03 00:28:00}. Ia menyarankan pembaca untuk merangkum apa yang telah ia bacakan kepada keluarganya di meja makan siang atau makan malam, memastikan bahwa bangsa terhubung melalui Kitab tersebut, dan menanyakan kepada para pemuda tentang nama-nama Para Sahabat, karena mereka sangat sedikit tahu. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep03 00:31:00}.
+He holds that the nation is a nation of reading, and that every act, from prayer to dealing with people, begins with God's name {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep03 00:28:00}. He suggests that a reader summarise for his household what he has read at lunch or dinner, and holds that the nation is bound together by the book; he asks young people for the names of the Companions, and they know only a few {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep03 00:31:00}.
 
-Seorang penonton bertanya bagaimana seseorang suka membaca, dan sang sheikh menjawab bahwa seseorang bersikap tidak ramah terhadap apa yang tidak diketahuinya, dan banyak yang tidak melihat manfaat dari buku karena mereka tidak tahu nilainya {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep03 00:41:00}.
+A viewer asked how a person can come to love reading. The Sheikh answers that people oppose what they do not know, and that many see no benefit in books because they do not know their value {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep03 00:41:00}.

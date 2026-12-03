@@ -2,12 +2,11 @@
 id: work/kaab-ibn-malik-hunayn
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/kaab-ibn-malik-hunayn.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Sebuah puisi oleh Ka'b ibn Malik al-Ansari ([[person/kaab-ibn-malik|Ka'b bin Malik]]) pada hari Hunayn dan perjalanan pasukan untuk mengepung Taif. Buku ini menggambarkan kemenangan Allah bagi Nabi-Nya, kekalahan politeisme, dan kehancuran benteng-benteng Taif. {cite:ibn-hisham-saqqa}
+## Overview
+A qasida by [[person/kaab-ibn-malik|Ka'b ibn Malik al-Ansari]] on the day of Hunayn and the army's march to besiege al-Ta'if. It describes God's victory for His Prophet, the defeat of idolatry and the demolition of the fortresses of al-Ta'if. {cite:ibn-hisham-saqqa}
 
-Anda menelepon [[event/battle-of-hunayn|Pertempuran Hunayn]], dan itu disebutkan [[event/siege-of-taif|Pengepungan Taif]]. Data museum menempatkannya pada Shawwal pada tahun 8 AH, tanggal yang berasal dan terkait dengan novel tersebut. {cite:ibn-hisham-saqqa}
+It relates to [[event/battle-of-hunayn|the Battle of Hunayn]] and mentions [[event/siege-of-taif|the siege of al-Ta'if]]. The museum's data dates it to Shawwal 8 AH; this is a derived date tied to the transmission. {cite:ibn-hisham-saqqa}
 
-Museum tidak mengirimkan teks bait-bait.
+The museum does not reproduce the text of the verses.

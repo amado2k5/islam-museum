@@ -2,11 +2,10 @@
 id: concept/zij-sabi-aspect-limits-by-the-chord-of-latitude
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/zij-sabi-aspect-limits-by-the-chord-of-latitude.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Senar penuh dan sisi kedua
-Untuk mengetahui berapa banyak bagian yang tubuh lempar heksagon atau segitiga pada zodiak ketika memiliki lintang, akor sisi kedua tabel semichord diambil dan dikuadratkan, dan akor lintang penuh ditemukan dan dikuadratkan juga. Sisi kedua yang dikoreksi diperoleh dengan mengurangi akor penuh sisi dari kotak, kemudian akor yang dikoreksi menjadi busur, menghasilkan heksagon dan triad pada tanda zodiak. {cite:zij-sabi-nallino-byblion pp.200-201}
+## The full chord and the second side
+To find how many parts a body throws its ray of sextile or trine onto the ecliptic when it has a latitude, the chord of the remainder of the second side is taken from the half-chord tables, squared, and the full chord of the latitude is found and squared as well. The corrected second side is obtained by subtraction from the square of the full chord of the aspect, and the corrected chord is then turned into an arc, giving the sextile and trine on the ecliptic. {cite:zij-sabi-nallino-byblion pp.200-201}
 
-## Nilai tabel
-Karakter tabel dalam klip ini banyak dan membingungkan, dan harus diperiksa dengan karakter asli sebelum dipindahkan. {cite:zij-sabi-nallino-byblion pp.200-201}
+## The table values
+The table figures in this passage are many and disturbed, and they are to be checked against the original before being carried over. {cite:zij-sabi-nallino-byblion pp.200-201}

@@ -2,17 +2,16 @@
 id: person/hujr-ibn-al-harith-al-kindi
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/hujr-ibn-al-harith-al-kindi.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
 ## Overview
-Hujr ibn al-Harith ibn Amr al-Kindi, Abu Amr al-Qais, putra sulung [[person/al-harith-ibn-amr-al-kindi|Al-Harith bin Amr Al-Kindi]] Dan ayah dari penyair Amru al-Qais. Dia adalah salah satu dari [[group/kinda|Agak seperti]]. {cite:kamil-ibn-al-athir p.382-383}
+Hujr ibn al-Harith ibn Amr al-Kindi, Abu Imru al-Qays, the eldest son of [[person/al-harith-ibn-amr-al-kindi|al-Harith ibn Amr al-Kindi]] and father of the poet Imru al-Qays. He was of [[group/kinda|Kinda]]. {cite:kamil-ibn-al-athir p.382-383}
 
-## Kebijaksanaan
-Ibn al-Athir menceritakan bahwa ayahnya mengangkatnya sebagai gubernur atas Banu Asad ibn Khuzaymah, Ghatfan, dan Kinana, serta memberinya hadiah dan upeti dari mereka. {cite:kamil-ibn-al-athir p.382-383}
+## His rule
+Ibn al-Athir reports that his father made him ruler over the Banu Asad ibn Khuzayma, Ghatafan and Kinana, and set for him a reward and a tribute from them. {cite:kamil-ibn-al-athir p.382-383}
 
-## Pembunuhan
-Ketika pemungut pajak dikirim, Banu Asad mengusir utusannya. Ia berbaris melawan mereka, menangkap para pemimpin mereka, menyita harta mereka, dan memenjarakan sekelompok bangsawan mereka, termasuk Ubayd ibn al-Abras. Kemudian peramal mereka, Awf ibn Rabi'ah, meramalkan, menyerangnya di tendanya, membunuh Alba ibn al-Harith al-Kahili, dan membunuh batu ayahnya. Qays dan Kinana menjarah rampasannya. {cite:kamil-ibn-al-athir p.382-383}
+## His killing
+When he sent his tax collector, the Banu Asad drove away his envoys. He marched against them, took their leaders, seized their property and imprisoned a group of their nobles, among them Ubayd ibn al-Abras. Then their soothsayer Awf ibn Rabi'a prophesied, and they fell upon him in his tent, and Alba' ibn al-Harith al-Kahili killed him, as Hujr had killed his father. Qays and Kinana plundered his spoils. {cite:kamil-ibn-al-athir p.382-383}
 
-Saudara-saudaranya, menurut data kami, adalah [[person/shurahbil-ibn-al-harith|Sharhabil ibn al-Harith]] و [[person/salama-ibn-al-harith-al-taghlibi|Salama ibn al-Harith al-Taghlibi]]. {cite:kamil-ibn-al-athir}
+His brothers, in our data, are [[person/shurahbil-ibn-al-harith|Shurahbil ibn al-Harith]] and [[person/salama-ibn-al-harith-al-taghlibi|Salama ibn al-Harith al-Taghlibi]]. {cite:kamil-ibn-al-athir}

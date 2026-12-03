@@ -2,13 +2,12 @@
 id: concept/hammam
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/hammam.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-*Pemandian* adalah pemandian umum. Data di sini mencakup pemandian pertama di Basra. {cite:futuh-buldan-maarif-1407}
+The *hammam* is the public bathhouse. The data here cover the first bathhouses in Basra. {cite:futuh-buldan-maarif-1407}
 
-## Pemandian Basra
-Pemandian pertama yang dibangun di Basra adalah pemandian milik Abdullah ibn Uthman ibn Abi al-As al-Thaqafi. Pemandian kedua adalah pemandian Fil, seorang agen Ziyad. Yang ketiga adalah pemandian milik Muslim ibn Abi Bakra di Bilalabad. {cite:futuh-buldan-maarif-1407}
+## The bathhouses of Basra
+The first bathhouse built in Basra was that of Abd Allah ibn Uthman ibn Abi al-As al-Thaqafi. The second was the bathhouse of Fil, client of Ziyad. The third was the bathhouse of Muslim ibn Abi Bakra in Balalabadh. {cite:futuh-buldan-maarif-1407}
 
-Basra hanya tinggal dengan pemandian ini untuk waktu yang lama, dan hanya bisa dibangun dengan izin dari para penguasa. Kemudian izin diberikan kepada sejumlah orang, dan mereka bertambah banyak. {cite:futuh-buldan-maarif-1407}
+Basra remained for a long time with only these bathhouses, and they could not be built except with the permission of the governors. Then they gave permission to a number of people, and they multiplied. {cite:futuh-buldan-maarif-1407}

@@ -2,14 +2,13 @@
 id: person/hasan-pasha-al-jazairi
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/hasan-pasha-al-jazairi.md}
+translators: ["Devin (SWE-2 Medium), prose-fill-persons batch 13"]
 ---
-## Ringkasan
-Hassan Pasha bin Khair al-Din Barbarossa, pemimpin Aljazair dan saat itu Panglima Tertinggi armada Ottoman; Al-Sallabi mendedikasikan bagian untuknya berjudul "Mujahid Hassan bin Khayr al-Din Barbarossa." {cite:dawlat-uthmaniyya-salabi p.230}
+## Overview
+Hasan Pasha, son of Khayr al-Din Barbarossa, was beylerbey of Algiers and later commander-in-chief of the Ottoman fleet; al-Sallabi devotes a whole section to him titled "The mujahid Hasan ibn Khayr al-Din Barbarossa." {cite:dawlat-uthmaniyya-salabi p.230}
 
-## Provinsi Algiers
-Setibanya di sana, ia mulai memperkuat Aljir di daerah yang melemah akibat serangan Charles V, memperkuat ketertiban di negara dan dalam militer. Ia kemudian beralih menyelesaikan masalah Tlemcen, di mana keluarga Zayyanid dan kehadiran Spanyol di Oran menghambat masalah tersebut. Ia mengalahkan Saadian di Tlemcen dan memperkuat kekuasaan Ottoman di sana pada tahun 959 H (sekitar 1552 M). Ia menjalankan kebijakan independen, bahkan menyatakan permusuhan terhadap Prancis meskipun memiliki hubungan resmi dengan Kekaisaran Ottoman dan menolak menawarkan bantuan militer kepada duta besarnya. Para Janissari menangkapnya pada musim panas 969 H (1561 M) dan mengirimnya terikat ke Istanbul. {cite:dawlat-uthmaniyya-salabi p.230-231}
+## Governor of Algiers
+On arrival he set about fortifying the city of Algiers at the points where Charles V's attack had exposed its weakness, consolidated order in the country and within the army, then turned to the problem of Tlemcen, where the Zayyanid house and the Spanish presence in Oran stood in the way. He defeated the Sa'dis at Tlemcen and consolidated Ottoman rule there in 959 AH (c. 1552 CE), pursued an independent policy that included declared hostility to France despite its official ties with the Ottoman state, and refused the French ambassador's offer of military aid. The Janissaries arrested him in the summer of 969 AH (1561 CE) and sent him in chains to Istanbul. {cite:dawlat-uthmaniyya-salabi p.230-231}
 
-## Komando Armada
-Ketika Sultan Suleiman yang Agung menggantikan Sultan Selim II, Hassan bin Khayr al-Din diangkat sebagai panglima tertinggi armada Ottoman. Ia meninggalkan Aljazair menuju Istanbul pada tahun 975 H (1567 M), dan digantikan oleh Muhammad bin Salih Rais sebagai Bilerbek Aljazair. {cite:dawlat-uthmaniyya-salabi p.249}
+## Command of the fleet
+When Selim II succeeded Suleiman the Lawgiver, he appointed Hasan ibn Khayr al-Din commander-in-chief of the Ottoman fleet; Hasan left Algiers for Istanbul in 975 AH (1567 CE), and Muhammad ibn Salih Ra'is succeeded him as beylerbey of Algiers. {cite:dawlat-uthmaniyya-salabi p.249}

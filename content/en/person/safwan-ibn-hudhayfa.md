@@ -2,14 +2,13 @@
 id: person/safwan-ibn-hudhayfa
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/safwan-ibn-hudhayfa.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Anak [[person/hudhayfa-ibn-al-yaman|Hudhayfah ibn al-Yaman]]. Ia dibunuh sebagai martir di Siffin pada tahun 36 H bersama saudaranya [[person/sad-ibn-hudhayfa|Saad]] {cite:muruj-al-dhahab p.675}.
+Son of [[person/hudhayfa-ibn-al-yaman|Hudhayfa ibn al-Yaman]]. He was killed as a martyr at Siffin in the year 36 AH, together with his brother [[person/sad-ibn-hudhayfa|Sa'd]] {cite:muruj-al-dhahab p.675}.
 
-## Penasihat ayahnya
-Al-Masoudi menceritakan bahwa ayah mereka mengundang dia dan saudaranya ke ranjang kematiannya dan mendesak mereka untuk menjadi martir bersama Saraka [[person/ali-ibn-abi-talib|Ali]]. Dia berkata kepada mereka: "Bawalah aku dan tetaplah bersama-Nya, karena akan ada perang di mana banyak yang akan gugur. Berusahalah untuk menjadi martir bersama-Nya, karena Dia benar." Keduanya menjadi martir di Siffin {cite:muruj-al-dhahab p.675}.
+## His father's counsel
+Al-Mas'udi reports that their father called him and his brother to his deathbed and urged them toward martyrdom alongside [[person/ali-ibn-abi-talib|Ali]]. He said to them: "Carry me and stay with him, for there will be wars in which many people will perish. Strive to be martyred alongside him, for he is upon the truth." Both of them were martyred at Siffin {cite:muruj-al-dhahab p.675}.
 
-## Catatan untuk Peneliti
-- Penilaian bahwa Ali "berdasarkan kebenaran" adalah kata-kata Hudhayfah yang dinarasikan oleh Al-Mas'udi, bukan sudut pandang museum. Perlu sumber tambahan.
+## Notes for researchers
+- The judgement that Ali was "upon the truth" is Hudhayfa's words as al-Mas'udi reports them, not the museum's view. It needs an additional source.

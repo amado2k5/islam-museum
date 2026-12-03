@@ -2,25 +2,24 @@
 id: person/bilquis-edhi
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/bilquis-edhi.md}
+translators: []
 ---
-# Balqees Edhi
+# Bilquis Edhi
 
-Balqis Bano Edhi (14 Agustus 1947 – 15 April 2022) adalah seorang perawat dan dermawan asal Pakistan. Ia menjadi ketua bersama Yayasan Edhi bersama suaminya Abdul Sattar Edhi dan merupakan salah satu dermawan paling aktif di Pakistan; ia dikenal telah menyelamatkan nyawa lebih dari enam belas ribu anak dan dijuluki 'Ibu Pakistan.' Ia menerima Penghargaan Pelayanan Publik Ramon Magsaysay pada tahun 1986 (bersama suaminya), Penghargaan Memorial Internasional Bunda Teresa untuk Keadilan Sosial (2015), dan Bulan Sabit Keunggulan Pakistan. {cite:wikipedia-bilquis-edhi-ar} {cite:wikipedia-bilquis-edhi-en} {cite:wikipedia-bilquis-edhi-ur} {cite:wikidata-bilquis-edhi}
+Bilquis Bano Edhi (14 August 1947 – 15 April 2022) was a Pakistani nurse and philanthropist who, with her husband Abdul Sattar Edhi, co-chaired the Edhi Foundation and was one of the most active philanthropists in Pakistan; she is credited with helping save the lives of more than 16,000 children, and was called "The Mother of Pakistan". She received the 1986 Ramon Magsaysay Award for Public Service (shared with her husband), the Mother Teresa Memorial International Award for Social Justice (2015) and Pakistan's Hilal-i-Imtiaz. {cite:wikipedia-bilquis-edhi-en} {cite:wikipedia-bilquis-edhi-ar} {cite:wikipedia-bilquis-edhi-ur} {cite:wikidata-bilquis-edhi}
 
-## Biografinya
+## Biography
 
-Balqees lahir di Pantfa, Gujarat, India Britania—jadi artikel berbahasa Inggris sesuai dalam kotak dan isinya, artikel Arab, dan isi artikel dalam bahasa Urdu; Wikidata dan kotak artikel Urdu Karachi, tempat keluarganya pindah setelah pemisahan—dia adalah remaja yang tidak menikmati sekolah ketika, pada tahun 1965, dia bergabung dengan klinik kecil di lingkungan Mithadar, Karachi. Pendiri klinik tersebut, Abdul Sattar Edhi, menyadari antusiasmenya selama enam bulan pelatihan kebidanan dan perawatan kesehatan primer, sehingga dia menempatkannya di kepala departemen keperawatan; mereka menikah—biografi menyebutkan dia berusia sembilan belas tahun, dan kotak itu mencatat pernikahan itu pada tahun 1965. Ia mengelola proyek buaian (Jhula), yang dimulai suaminya pada tahun 1952, mendirikan lebih dari 300 buaian di seluruh Pakistan di mana ayah bayi yang tidak diinginkan ditinggalkan alih-alih membunuh mereka. Buaian tersebut memuat ungkapan "Jangan membunuh, biarkan anak hidup di buaian," dan lebih dari sembilan puluh persen anak yang ditinggalkan adalah perempuan. Di antara anak-anak yang dirawatnya adalah Geeta, gadis India tuli dan bisu yang terdampar di Pakistan, yang ia lindungi selama bertahun-tahun hingga kembali ke India. Pada tahun 2022, ia masuk dalam daftar "Muslim 500". {cite:wikipedia-bilquis-edhi-en} {cite:wikipedia-bilquis-edhi-ar} {cite:wikipedia-bilquis-edhi-ur}
+Bilquis was born at Bantva, Gujarat, in British India — so the English article's infobox and biography, the Arabic article, and the Urdu article's text agree; Wikidata and the Urdu infobox say Karachi, whither her family moved after Partition — and as a teenager who had not enjoyed school she joined the small Edhi dispensary in Karachi's Mithadar district as a nurse in 1965. Its founder, Abdul Sattar Edhi, recognised her enthusiasm through her six months' training in midwifery and basic healthcare and put her in charge of the nursing department; the two were married — the biography says she was nineteen, and the infobox dates the marriage to 1965. She took over the management of the jhoola project — the baby cradles her husband had begun in 1952 — and established more than 300 cradles across Pakistan where parents can leave unwanted infants rather than kill them; the cradles carry the message "Do not kill, leave the baby to live in the cradle", and over ninety per cent of the surrendered infants are girls. Among the children in her care was Geeta, a deaf-mute Indian girl stranded in Pakistan, whom she sheltered for years until her repatriation to India. In 2022 she was named among The Muslim 500. {cite:wikipedia-bilquis-edhi-en} {cite:wikipedia-bilquis-edhi-ur}
 
-## Kematiannya
+## Death
 
-Balqees Edhi meninggal di Rumah Sakit Aga Khan di Karachi pada 15 April 2022, pada usia 74 tahun, akibat gagal jantung setelah sakit panjang. Shalat pemakaman diadakan di Masjid Maimun Baru dan ia dimakamkan di Pemakaman Mewa Shah di Karachi pada 16 April 2022; pemerintah Sindh mengeluarkan obituari resmi dan menetapkan hari berkabung. {cite:wikipedia-bilquis-edhi-en} {cite:wikipedia-bilquis-edhi-ar}
+Bilquis Edhi died at the Aga Khan Hospital, Karachi, on 15 April 2022, aged 74, of congestive heart failure after a prolonged illness. Her funeral prayers were offered at New Memon Masjid and she was buried at Mewa Shah Graveyard, Karachi, on 16 April 2022; the Government of Sindh issued an official obituary and announced a day of mourning. {cite:wikipedia-bilquis-edhi-en} {cite:wikipedia-bilquis-edhi-ar}
 
-## Agamanya
+## Religion
 
-Agamanya tercatat sebagai tidak diketahui, diberi label kepada pendiri, karena satu-satunya materi keagamaan adalah latar belakang keluarganya dan ritual yang dilakukan untuknya. Biografi Inggris menyebutkan dia lahir "dari orang tua Muslim" di Pantfa dan bahwa dia "tidak biasa, berlatar belakang Muslim" di antara perawat di klinik, yang sebagian besar Kristen dan Hindu—latar belakang keluarga dan bukan bukti afiliasinya sendiri. Doa pemakamannya di masjid membuktikan praktiknya dalam jemaat, bukan sektenya; kemasukannya dalam daftar "Muslim 500" termasuk dalam kategori; dan satu-satunya nilai agama di Wikidata adalah "Islam" dalam bentuk umum. Tidak ada teks yang menyebutnya sebagai sekte maupun menyatakan afiliasi. {cite:wikipedia-bilquis-edhi-en} {cite:wikipedia-bilquis-edhi-ar} {cite:wikidata-bilquis-edhi}
+Her faith is recorded as unknown, flagged for the founder, because the only religion material is her family's background and a rite performed for her. The English biography states that she was born "to Muslims" in Bantva and was "unusually, from a Muslim background" among the dispensary's mostly Christian and Hindu nurses — family background, which is never an attestation of the person's own affiliation. Her funeral prayers at a mosque attest the community's practice, not her school; her naming in The Muslim 500 is a listing; and Wikidata's only religion value is Islam, generically. No text names a school or records any statement of affiliation by her. {cite:wikipedia-bilquis-edhi-en} {cite:wikipedia-bilquis-edhi-ar} {cite:wikidata-bilquis-edhi}
 
-## Referensi
-- Sumber-sumber yang disebutkan di atas, yang tercatat dalam `data/source/`.
-- Terjemahan dan penyuntingan selanjutnya dari artikel memerlukan tinjauan berkala dengan tanggal pembaruan yang jelas.
+## Sources
+- The defined source entities cited above, recorded in `data/source/`.
+- Revisions of this article must be dated, and must name the source that changed each fact.

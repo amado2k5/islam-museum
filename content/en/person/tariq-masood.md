@@ -2,25 +2,24 @@
 id: person/tariq-masood
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/tariq-masood.md}
+translators: []
 ---
-## Ringkasan
-Mufti Tariq Masood adalah seorang pengkhotbah dan mufti Pakistan yang lahir di Sargodha, provinsi Punjab, pada tahun 1975. Ia mempelajari kurikulum formal di Universitas Al-Rasheed di Karachi dan mengkhususkan diri dalam bidang hukum. Ia mengajar Tafsir dan Hadis di sana dan di Dar al-Ifta. Ia adalah imam Masjid Al-Falahiya di Karachi dan dikenal karena khotbahnya yang disiarkan di YouTube dan media sosial, di mana ia membahas isu keluarga, pernikahan, dan sosial secara langsung dan tanpa kontroversi. {cite:wikipedia-tariq-masood-en}
+## Summary
+Mufti Tariq Masood is a Pakistani preacher and mufti, born in Sargodha, Punjab, in 1975. He completed the Dars-i Nizami curriculum at Jamia Tur Rasheed in Karachi and specialised in fiqh; he lectures at the seminary and its Darul Ifta, teaches at madrasas, and is imam of Masjid al-Falahia in Karachi. He is known for Urdu sermons distributed online, addressing family, marriage and social questions in a direct and often debated style. {cite:wikipedia-tariq-masood-en}
 
-## Kehidupan Awal dan Pendidikan
-Tariq Masoud lahir pada tahun 1975 di Sargodha, Punjab, menurut artikel tersebut, yang tidak memberikan tanggal yang lebih tepat. Sebelum bergabung dengan studi Syariah, ia bekerja sebagai perwira di Angkatan Laut Komersial. Ia belajar 'Dars' Nizami di Universitas Al-Rasheed di Karaji, dengan spesialisasi dalam bidang hukum, dan kini mengajar di universitas yang sama serta Dar al-Ifta-nya. Ia memimpin pengajaran di sekolah agama dan merupakan imam Masjid Al-Falahiya di Karaji. {cite:wikipedia-tariq-masood-en}
+## Early life and education
+Tariq Masood was born in Sargodha, Punjab, in 1975 — the article gives the year only. Before his religious studies he served as a merchant navy officer. He completed the Dars-i Nizami at Jamia Tur Rasheed in Karachi, specialised in fiqh, and now lectures on tafsir and hadith at the seminary and in its Darul Ifta; he also heads teaching at madrasas and serves as imam of Masjid al-Falahia in Karachi. {cite:wikipedia-tariq-masood-en}
 
 ## Career
-Tariq Masood berkhotbah dalam bahasa Urdu melalui khotbah-khotbah yang klipnya dipublikasikan di YouTube, dengan saluran resminya memiliki hampir 4,97 juta pelanggan menurut vidIQ (3 November 2026). Dalam khotbahnya, ia membahas topik keluarga, pernikahan, perceraian, dan dinamika gender, dan sebuah bab akademis yang diterbitkan oleh De Gruyter pada tahun 2023 — yang dikutip dalam artikel tersebut — menggambarkannya sebagai salah satu pengkhotbah Deobandi paling berpengaruh dalam rekaman khotbah di Pakistan. Ia menulis sebuah buku dalam bahasa Urdu berjudul "Ek C Plus Shadiyon Ki Urzat Kiyun?" ("Mengapa Anda Butuh Lebih Dari Satu Istri?") Dalam buku itu, ia membela poligami. {cite:wikipedia-tariq-masood-en}
+Masood preaches in Urdu through sermons distributed as clips on YouTube — his official channel had about 4.97 million subscribers by vidIQ's count read on 3 November 2026. His sermons address family life, marriage, divorce and gender dynamics. A 2023 De Gruyter academic chapter cited by the article counts him among the more impactful Deobandi preachers in Pakistani recorded preaching. His book Ek Se Za'id Shadiyon Ki Zarurat Kiyun? ("Why Is There a Need for More Than One Wife?") argues for polygyny. {cite:wikipedia-tariq-masood-en}
 
-## Posisi dan Kritik
-Bagian ini menyajikan posisi yang dilaporkan oleh sumber dan bukan penilaian dari museum. Ia dikenal karena sikap pro-poligami dan pernyataannya tentang pernikahan anak pada tahun 2021 yang mendapat kritik luas, lalu memperjelas posisinya dan menuduh Partai Rakyat Pakistan mempromosikan klip-klipnya selama kampanye pemilihan lokal Karachi. Pada Juli 2024, pemerintah Sindh melarang pidatonya selama Muharram karena sensitivitas sektarian. {cite:wikipedia-tariq-masood-en}
+## Perspectives and criticism
+This section sets out positions as reported in the sources; it is not a verdict by the museum. Masood is known for advocacy of polygyny, and for remarks on child marriage in 2021 that drew wide criticism; he later clarified his position and accused the Pakistan People's Party of circulating his videos during the Karachi local-election campaign. In July 2024 the Sindh government banned his speeches during Muharram on sectarian-sensitivity grounds. {cite:wikipedia-tariq-masood-en}
 
-Pada September 2024, ia menghadapi tuduhan penistaan agama setelah kutipan dari khotbahnya membahas buta huruf Nabi dan tata bahasa Al-Qur'an; ia berulang kali mengeluarkan permintaan maaf secara terbuka, mengatakan klip-klipnya diambil di luar konteks, dan guru sekolah Deobandi serta Mufti Tariq Jameel membelanya. Menurut artikel tersebut, penyelidikan sekolah menyimpulkan bahwa klip-klip tersebut dipelintir dengan memotongnya di luar konteks. Pada Juli 2025, ia mengadakan tur kuliah di Bangladesh, termasuk kuliah utama di Dhaka pada 4 Juli. {cite:wikipedia-tariq-masood-en}
+In September 2024 he faced blasphemy allegations after clips from his sermons on the Prophet's illiteracy and on grammar in the Qur'an; he apologised publicly several times, said the clips were cut out of context, and was defended by teachers at Deobandi seminaries and by Tariq Jameel. A seminary investigation reported by the article found the clips had been edited out of context. In July 2025 he toured Bangladesh, including a keynote lecture in Dhaka on 4 July. {cite:wikipedia-tariq-masood-en}
 
-## Dampak dan Audiens
-Channel YouTube-nya memiliki sekitar 4,97 juta pelanggan menurut vidIQ per 3 November 2026, dan kontennya tersebar luas di Asia Selatan; ini adalah angka platform yang sudah usang dan museum tidak mengandalkan fakta tersendiri. {cite:wikipedia-tariq-masood-en}
+## Reach
+His YouTube channel had about 4.97 million subscribers by vidIQ's count read on 3 November 2026, and his content circulates widely in South Asia — dated platform figures, not facts verified by the museum. {cite:wikipedia-tariq-masood-en}
 
-## Referensi
-- Artikel Wikipedia bahasa Inggris «Tariq Masood», seperti yang dibaca pada 4 November 2026. {cite:wikipedia-tariq-masood-en}
+## References
+- English Wikipedia, "Tariq Masood", as read on 4 November 2026. {cite:wikipedia-tariq-masood-en}

@@ -2,34 +2,33 @@
 id: person/zahir-shah
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/zahir-shah.md}
+translators: []
 ---
-## Ringkasan
-Mohammad Zahir Shah (15 Oktober 1914 – 23 Juli 2007) adalah raja terakhir Afghanistan; ia memerintah dari 8 November 1933 hingga digulingkan pada 17 Juli 1973, menjadikannya raja dengan masa pemerintahan terlama sejak berdirinya Kekaisaran Durranian, dan masa pemerintahannya dikenang sebagai masa damai yang panjang. Setelah dua puluh sembilan tahun pengasingan di Italia, ia kembali pada tahun 2002 dan memegang gelar Bapak Bangsa hingga wafat. {cite:wikipedia-zahir-shah-en}
+## Summary
+Mohammad Zahir Shah (15 October 1914 – 23 July 2007) was the last king of Afghanistan, reigning from 8 November 1933 until he was deposed on 17 July 1973. Ruling for almost forty years, he was the country's longest-serving ruler since the foundation of the Durrani Empire, and his reign is remembered as a long era of peace. After twenty-nine years of exile in Italy he returned in 2002 and held the title Father of the Nation until his death. {cite:wikipedia-zahir-shah-en}
 
-## Kehidupan Awal dan Pendidikan
-Zahir Shah lahir di distrik Deh Afghan, Kabul, dalam keluarga Musahibani dari suku Muhammad Zai dari suku Barakzai, putra Raja Muhammad Nadir Shah dan Mah Purur Begum. Artikel berbahasa Arab menyebutkan kelahirannya pada 16 Oktober 1914, yaitu satu hari setelah tanggal yang diberikan oleh artikel Inggris yang didasarkan pada Britannica, dan museum mengikuti sejarah Britannica dengan variabel tersebut tercatat. {cite:wikipedia-zahir-shah-en} {cite:wikipedia-zahir-shah-ar}
+## Early life and education
+He was born in the Deh Afghanan quarter of Kabul into the Musahiban family of the Mohammadzai clan of the Barakzai tribe, the son of Mohammad Nadir Shah and Mah Parwar Begum. The Arabic article gives his birth as 16 October 1914, one day later than the English article's Britannica-backed date, which the museum follows. {cite:wikipedia-zahir-shah-en} {cite:wikipedia-zahir-shah-ar}
 
-Ia belajar di sekolah menengah Habibiya dan Amania (kemudian Istiqlal) serta di sekolah militer infanteri, dan melanjutkan pendidikannya di Prancis, di mana ia belajar di Institut Pasteur dan Universitas Montpellier, lalu kembali untuk membantu ayah dan pamannya memulihkan ketertiban. {cite:wikipedia-zahir-shah-en}
+He was educated at Habibia and Amaniya (later Esteqlal) high schools in Kabul and at a military infantry school, and continued his education in France, studying at the Pasteur Institute and the University of Montpellier, before returning to help his father and uncles restore order. {cite:wikipedia-zahir-shah-en}
 
-## Putusan
-Ia dinobatkan sebagai raja pada 8 November 1933, di usia sembilan belas tahun, setelah pembunuhan ayahnya. Dalam dua puluh tahun pertama, ia menyerahkan pemerintahan yang sebenarnya kepada pamannya Muhammad Hashim Khan dan Shah Mahmood Khan, para perdana menteri. Afghanistan bergabung dengan Liga Bangsa-Bangsa pada tahun 1934 dan tetap netral dalam Perang Dunia II. {cite:wikipedia-zahir-shah-en}
+## Reign
+He was proclaimed king on 8 November 1933, aged nineteen, after the assassination of his father. For the first twenty years he ceded effective power to his uncles Mohammad Hashim Khan and Shah Mahmud Khan as prime ministers. Afghanistan joined the League of Nations in 1934 and remained neutral in the Second World War. {cite:wikipedia-zahir-shah-en}
 
-Setelah perang, modernisasi didirikan: universitas modern pertama didirikan, dan Konstitusi 1964 menjadikan Afghanistan sebagai monarki konstitusional dengan pemilihan bebas, parlemen, serta hak sipil dan politik, termasuk hak pilih perempuan. Ia digambarkan sebagai penguasa yang relatif lunak dan tidak pernah menandatangani hukuman mati politik. {cite:wikipedia-zahir-shah-en}
+After the war he pursued modernisation: a first modern university was founded, and the 1964 constitution made Afghanistan a constitutional monarchy with free elections, a parliament and civil and political rights, including women's suffrage. He was considered a relatively lenient ruler who never signed a political execution warrant. {cite:wikipedia-zahir-shah-en}
 
-## Pengusiran dan Pengasingan
-Pada Juli 1973, saat berada di Italia untuk perawatan, ia digulingkan oleh sepupunya dan mantan perdana menteri Muhammad Daoud Khan dan mendeklarasikan republik. Zahir Shah mengirim surat konsesi dari Roma yang menyatakan ia menghormati kehendak warganya. Ia tinggal dekat Roma selama dua puluh sembilan tahun, pertama di sebuah apartemen kecil di Via Cassia, kemudian di vila di Olgiata, dan dicegah kembali selama pemerintahan komunis dan kemudian selama tahun-tahun perang. {cite:wikipedia-zahir-shah-en}
+## Deposition and exile
+In July 1973, while he was in Italy for medical treatment, his cousin and former prime minister Mohammad Daoud Khan overthrew the monarchy and proclaimed a republic. From Rome he sent a letter abdicating, saying he respected the will of his compatriots. He lived near Rome for twenty-nine years, first in a small apartment on the Via Cassia and later in a villa in Olgiata, and was barred from returning by the communist governments and then by the wars that followed. {cite:wikipedia-zahir-shah-en}
 
-## Kembali dan kematian
-Pada 18 April 2002, di usia delapan puluh tujuh tahun, ia kembali ke Kabul dan disambut oleh warga Afghanistan dari berbagai etnis. Dalam Loya Jirga, ia menerima tanggung jawab sebagai presiden jika diminta, tetapi menolak pemulihan monarki, dan Presiden Karzai memberinya gelar Bapak Bangsa. Ia meninggal pada 23 Juli 2007 di kompleks Arg di Kabul dan dimakamkan di mausoleum kerajaan di Bukit Marangan sebelah timur Kabul. {cite:wikipedia-zahir-shah-en}
+## Return and death
+On 18 April 2002, aged eighty-seven, he returned to Kabul and was welcomed by Afghans of all ethnic groups. At the Loya Jirga he accepted the role of head of state if demanded of him but renounced any restoration of the monarchy, and President Karzai gave him the title Father of the Nation. He died on 23 July 2007 in the Arg compound in Kabul, and was buried in the royal mausoleum on Maranjan Hill in eastern Kabul. {cite:wikipedia-zahir-shah-en}
 
-## Register Iman
-Tidak ada sumber yang membaca catatan ini yang menyebutkan doktrinnya dalam teksnya. Imannya tercatat secara anonim: Sunniisme hanya muncul dalam satu keluarga struktural, yaitu kotak info artikel Inggris dan Urdu serta nilai Wikidata, sementara artikel Arab hanya menyediakan Islam umum. Sertifikat-sertifikat disimpan dalam file data. {cite:wikipedia-zahir-shah-en} {cite:wikipedia-zahir-shah-ar} {cite:wikidata-zahir-shah}
+## Faith record
+No source read for this record names his school in its text. His faith is recorded as unknown: Sunni appears only in one structured family — the English and Urdu infoboxes and the Wikidata value — and the Arabic infobox gives generic Islam. The attestations are preserved in the data file. {cite:wikipedia-zahir-shah-en} {cite:wikipedia-zahir-shah-ar} {cite:wikidata-zahir-shah}
 
 ## Personal life
-Ia menikah dengan Humayra Begum pada tahun 1931 dan meninggal pada tahun 2002 tak lama setelah mereka kembali. Ia memiliki delapan anak darinya. Ia dikenal karena ketenangannya, suara yang pelan, dan kecintaannya pada fotografi, catur, dan cerutu. {cite:wikipedia-zahir-shah-en}
+He married Humaira Begum in 1931; she died in 2002, shortly after their return. They had eight children. He was known as a quiet, soft-spoken man who liked photography, chess and cigars. {cite:wikipedia-zahir-shah-en}
 
-## Referensi
-- Entitas dari sumber yang didefinisikan di atas, terdaftar di `data/source/`.
-- Setiap ulasan artikel ini memberi tanggal dan menyebutkan sumber yang mengubah setiap peristiwa.
+## Sources
+- The defined source entities cited above, recorded in `data/source/`.
+- Revisions of this article must be dated, and must name the source that changed each fact.

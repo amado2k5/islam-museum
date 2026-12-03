@@ -2,11 +2,10 @@
 id: person/al-mundhiri-nabulsi
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-mundhiri-nabulsi.md}
+translators: []
 ---
 ## Overview
-Al-Mundhiri, para ulama hadis Hanbali di Nablus dan kemudian Damaskus; ia melakukan perjalanan ke hadits melalui Pegunungan Persia—di mana ia mendengarkan Ibn al-Husri di Mekah, al-Basiri, al-Artahi, al-Hafiz Abd al-Ghani di Mesir, Mubarak ibn Kulayb dan Ibn al-Jawzi di Baghdad, Abu al-Mukarim al-Laban di Isfahan, Abd al-Mun'im al-Farawi dan al-Mu'id al-Tusi di Khorasan, Abu Sa'd al-Saffar di Nishapur, dan al-Hafiz Abd al-Qadir al-Rahawi di Harran, tempat ia menetap untuk sementara waktu. {cite:shadharat-dhahab p. 203-204}
+Al-Mundhiri, the Hanbali muhaddith of Nablus then Damascus; he travelled for hadith through the amsar — hearing Ibn al-Hasri at Mecca, al-Busiri, al-Artahi and the hafiz 'Abd al-Ghani in Egypt, al-Mubarak b. Kulayb and Ibn al-Jawzi at Baghdad, Abu'l-Makarim al-Labban at Isfahan, 'Abd al-Mun'im al-Farawi and al-Mu'ayyad al-Tusi in Khurasan, Abu Sa'd al-Saffar at Nishapur, and the hafiz 'Abd al-Qadir al-Ruhawi at Harran where he attached himself for a time. {cite:shadharat-dhahab p. 203-204}
 
-## Kondisinya
-Umar ibn al-Hajib menggambarkannya sebagai "pelayan yang benar, pria penuh keajaiban, pria dalam kemiskinan ekstrem"; al-Diya, al-Mandiri, al-Barzali, dan Hakim Suleiman ibn Hamza mengutipnya. {cite:shadharat-dhahab p. 203-204}
+## His condition
+'Umar b. al-Hajib called him "a righteous servant, a man of wonders, of manliness amid utter poverty"; al-Diya', al-Mundhiri, al-Birzali and the qadi Sulayman b. Hamza transmitted from him. {cite:shadharat-dhahab p. 203-204}

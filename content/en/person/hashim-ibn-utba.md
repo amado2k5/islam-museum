@@ -2,15 +2,14 @@
 id: person/hashim-ibn-utba
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/hashim-ibn-utba.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
 ## Overview
-Hashim ibn Utbah ibn Abi Waqqas al-Zuhri, dikenal sebagai Al-Marqal. Ia berasal dari Banu Abi Waqqas. Al-Baldhuri menyebutkan bahwa ia kehilangan matanya pada hari itu [[event/battle-of-yarmuk|Yarmouk]], dan lainnya yang kehilangan penglihatan di sana, seperti Al-Ash'ath ibn Qays dan Qays ibn Maksouh. {cite:futuh-buldan-maarif-1407}
+Hashim ibn Utba ibn Abi Waqqas al-Zuhri, known as al-Mirqal. He was of the Banu Abi Waqqas. Al-Baladhuri reports that he lost an eye on the day of [[event/battle-of-yarmuk|Yarmuk]], along with others who lost their eyes there, such as al-Ash'ath ibn Qays and Qays ibn Maksuh. {cite:futuh-buldan-maarif-1407}
 
-## Di Al-Qadisiyah
-Al-Mas'udi menceritakan bahwa ia memimpin bala bantuan yang dikirim dari Suriah ke Al-Qadisiyyah: lima ribu kavaleri dari Rabi'ah dan Madar, dan seribu dari Yaman, ditemani oleh Al-Qaqa'a ibn Amr, sebulan setelah penaklukan Damaskus. {cite:muruj-al-dhahab p. 609}
+## At al-Qadisiyya
+Al-Mas'udi reports that he commanded the reinforcements sent from Syria to al-Qadisiyya: five thousand horsemen from Rabi'a and Mudar, and a thousand from Yemen, with them al-Qa'qa' ibn Amr, a month after the conquest of Damascus. {cite:muruj-al-dhahab p. 609}
 
-## Dalam dua pedang
-Menurut Al-Mas'udi, ia dibunuh di Siffin bersama Dhu al-Kalla, pembawa panji Al-Himyar. Putranya mengangkat panji saat ia dibunuh. Ali berdiri di atas tubuhnya dan tubuh Muslim yang dibunuh di sekelilingnya; ia berdoa agar Tuhan memohon rahmat kepada mereka dan menemukan sebuah ayat pujian untuk mereka. {cite:muruj-al-dhahab p. 674-675}
+## At Siffin
+According to al-Mas'udi, he was killed at Siffin together with Dhu al-Kala', the bearer of the standard of Himyar. His son took up the banner when he was killed. Ali stood over his body and the bodies of the Aslamis killed around him; he asked God's mercy on them and recited a verse in their praise. {cite:muruj-al-dhahab p. 674-675}

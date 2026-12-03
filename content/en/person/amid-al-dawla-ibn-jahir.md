@@ -2,11 +2,10 @@
 id: person/amid-al-dawla-ibn-jahir
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/amid-al-dawla-ibn-jahir.md}
+translators: []
 ---
-## Ringkasan
-Pada masa pemerintahan al-Dawla Sharaf al-Din Abu Mansur Muhammad, putra wazir Fakhr al-Dawla ibn Jahir, ia menjadi wakil ayahnya dalam wazir. Ketika Abu al-Ghanam ibn Darst menyingkirkannya atas sinyal Nizam al-Mulk, ia pergi kepada Nizam al-Mulk Abu Ali, wazir Malik Shah ibn Alp Arslan al-Seljuqi, untuk mengembalikan wazir kepada ayahnya. {cite:wafayat-ayan}
+## Summary
+'Amid al-Dawla Sharaf al-Din Abu Mansur Muhammad, son of the vizier Fakhr al-Dawla Ibn Jahir; he deputised for his father in the vizierate, and when Abu'l-Ghana'im Ibn Darast displaced him at Nizam al-Mulk's signal, he went out to Nizam al-Mulk Abu 'Ali, vizier of Malikshah b. Alp Arslan the Seljuk, seeking to restore the vizierate to his father. {cite:wafayat-ayan}
 
-## Apa yang terjadi selanjutnya
-Ayahnya telah membuat kesepakatan dengan Sultan Malikshah dan mengatur Diyarbakir untuknya; putranya Abu al-Qasim merebut kota Amid setelah pengepungan berat—'Master of Chiefs'—dan kemudian sendiri merebut Miafriqin pada tahun 479. {cite:wafayat-ayan}
+## What followed
+His father had made terms with Sultan Malikshah and arranged Diyar Bakr for him; his son Abu'l-Qasim took the city of Amid after a hard siege — 'lord of the chiefs' — and then he himself took Mayyafariqin in 479. {cite:wafayat-ayan}

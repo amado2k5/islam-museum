@@ -2,11 +2,10 @@
 id: concept/zij-sabi-altitude-of-a-star-from-the-night-hours
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/zij-sabi-altitude-of-a-star-from-the-night-hours.md}
+translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
 ---
-## Ringkasan
-Ketika Anda mengetahui jarak bintang dari garis meridian, akor yang kembali dari jarak itu diambil dan dikurangi dari akor yang kembali ke busur tengah hari, sisanya dikalikan dengan akor ketinggian bintang di tengah langit, dibagi dengan akor busur tengah hari, dan busur yang dihasilkan diambil ketika akor berubah menjadi busur; busur ini adalah ketinggian bintang pada jam tersebut. {cite:zij-sabi-nallino-byblion p.57}.
+## Summary
+When the star's distance from the meridian line is known, one takes the returned chord of that distance and subtracts it from the returned chord of the half day arc, multiplies the remainder by the chord of the star's altitude at midheaven, divides by the returned chord of the half day arc, and takes the arc of the result as chords are turned into arcs; that arc is the star's altitude at that hour. {cite:zij-sabi-nallino-byblion p.57}.
 
-## Berbeda dengan bab sebelumnya
-Karya ini berlawanan dengan apa yang ada di Bab 21: di mana ketinggian didefinisikan dan waktu yang telah berlalu diturunkan, di mana waktu dan ketinggian diturunkan, dan dalam kedua kasus, instrumen adalah akor yang dihitung. {cite:zij-sabi-nallino-byblion p.57}.
+## The reverse of the previous chapter
+This working is the reverse of the one in chapter 21: there the altitude is known and the elapsed time is derived, and here the time is known and the altitude derived, the tool in both cases being the returned chord. {cite:zij-sabi-nallino-byblion p.57}.

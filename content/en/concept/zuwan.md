@@ -2,16 +2,15 @@
 id: concept/zuwan
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/zuwan.md}
+translators: [ai]
 ---
 
 ## Nature and selection
-Alam: Zwan adalah nama yang diberikan orang untuk dua hal. Yang pertama adalah biji-bijian yang mirip gandum yang digunakan orang untuk membuat roti; yang lainnya adalah biji-bijian yang miskin dan manis. Diskusi di sini membahas yang pertama, bukan yang kedua. {cite:canon-ibn-sina-print-v1 p.473}
-Pilihan: Yang terbaik adalah daun yang ringan, tidak cacing atau remah, lengket saat dikunyah hingga berwarna merah, dengan sedikit astringen. {cite:canon-ibn-sina-print-v1 p.473}
+Nature: zuwan is a name people give to two things. One is a grain like wheat from which people make bread; the other is a poor intoxicating grain. The discussion here is of the first, not the second. {cite:canon-ibn-sina-print-v1 p.473}
+Selection: the best is light in leaf, not worm-eaten or crumbling, sticky when chewed to a reddish colour, with a slight astringency. {cite:canon-ibn-sina-print-v1 p.473}
 
 ## Temperament and actions
-Paulus mengatakan kekuatannya hampir sama dengan panas dan dingin, dan dia mengering. {cite:canon-ibn-sina-print-v1 p.473}
+Paulus said its strength is close to that of wheat in heat and cold, and that it dries. {cite:canon-ibn-sina-print-v1 p.473}
 
-## Akhir pesan
-Ini adalah akhir dari diskusi tentang huruf Z, yaitu dua puluh tujuh obat. {cite:canon-ibn-sina-print-v1 p.473}
+## Close of the letter
+This is the end of the discussion of the letter zay, which is twenty-seven drugs. {cite:canon-ibn-sina-print-v1 p.473}

@@ -1,12 +1,12 @@
 ---
 id: event/jahiz-zayyat-fall-233
 lang: en
-source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/jahiz-zayyat-fall-233.md}
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/event/jahiz-zayyat-fall-233.md}
 ---
 ## Overview
-Di Baghdad, al-Khuziyad mendekati wazir Muhammad ibn Abd al-Malik al-Ziyada; ketika al-Zayada jatuh dari posisinya pada tahun 233/847, dikatakan bahwa peristiwa ini hampir berakibat fatal bagi kedua pria tersebut {cite:encyclopaedia-of-islam-2 vol. 2 p. 385}.
+In Baghdad, al-Jahiz drew closer to the vizier Muhammad ibn Abd al-Malik al-Zayyat; when al-Zayyat fell from favor in 233/847, this event is said to have had almost fatal consequences for both men {cite:encyclopaedia-of-islam-2 vol. 2 p. 385}.
 
-## Sponsornya setelah kenaikan
-Setelah skandal kenaikan tersebut, al-Khadhaz menempatkan dirinya di bawah perlindungan hakim utama Ahmad ibn Abi 'Ad (meninggal 240/854) dan putranya Muhammad (meninggal 239/853), sebelum bergabung dalam penaklukan ibn Khakan (meninggal 247/861), sambil mempertahankan kemerdekaan besarnya; ia tidak pernah menjadi bagian dari istana {cite:encyclopaedia-of-islam-2 vol. 2 p. 385}.
+## His patrons after al-Zayyat
+After al-Zayyat's disgrace, al-Jahiz successively placed himself under the protection of the chief qadi, Ahmad ibn Abi Du'ad (died 240/854), and his son, Muhammad (died 239/853), before attaching himself to al-Fath ibn Khakan (died 247/861), while maintaining great independence; he was never a courtier {cite:encyclopaedia-of-islam-2 vol. 2 p. 385}.

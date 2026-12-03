@@ -2,15 +2,14 @@
 id: person/ibn-al-ahmar
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibn-al-ahmar.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
 ## Overview
-Abu Abdullah ibn al-Ahmar, sultan Muslim di al-Andalus. Al-Suyuti mengatakan ia mengalahkan bangsa Franka pada tahun 663 H dan merebut kembali tiga puluh dua kota dari mereka, termasuk Sevilla dan Murcia. {cite:tarikh-khulafa-minhaj-1434 p.727}
+Abu Abdallah Ibn al-Ahmar, sultan of the Muslims in al-Andalus. Al-Suyuti says that he defeated the Franks in 663 AH and recovered from their hands thirty-two towns, among them Seville and Murcia. {cite:tarikh-khulafa-minhaj-1434 p.727}
 
-## Dalam Ibn Khaldun
-Ibn Khaldun menceritakan bahwa ketika otoritas Almohad hilang, Muhammad ibn Yusuf ibn Nasr mulai memberontak melawan Ibn Hud dan mengucapkan sumpah setia pada tahun 629 H. Ia dikenal sebagai Sheikh dan disebut Abu Dabus. {cite:tarikh-ibn-khaldun-ibar p.1008}
+## In Ibn Khaldun
+Ibn Khaldun relates that when the power of the Almohads failed, Muhammad ibn Yusuf ibn Nasr took up the revolt against Ibn Hud, and was given the oath of allegiance in 629 AH. He was known as al-Shaykh and called Abu Dabbus. {cite:tarikh-ibn-khaldun-ibar p.1008}
 
-## Poin-poin yang perlu ditinjau
-Al-Suyuti menyebut Nasr Nasr pada tahun 663 H, dan Ibn Khaldun menyebutkan sumpah setia pada tahun 629 H. Data tersebut tidak menyebutkan identitas pasti pria tersebut atau urutan kejadian. Sumber tambahan diperlukan.
+## Points that need review
+Al-Suyuti mentions a victory of Nasr in 663 AH, and Ibn Khaldun mentions an oath of allegiance in 629 AH. The data do not settle the precise identity of the man or the order of the events. It needs an additional source.

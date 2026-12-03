@@ -1,12 +1,11 @@
 ---
 id: concept/amin
 lang: en
-source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/amin.md}
+source_lang: en
+translators: ["Claude Code (claude-haiku-5-5)"]
 ---
-## Makna dan Penggunaan
-Amin berarti "aman" atau "aman." Dalam bentuk yang paling umum ini, "Amin" digunakan, seperti dalam bahasa Ibrani dan Siria, Amen, oleh Muslim serta oleh Yahudi dan Kristen, sebagai penegasan doa, yang berarti "dijawab" atau "biarlah terjadi." {cite:encyclopaedia-of-islam-2 vol. 1 p. 458}
+## Meaning and use
+Amin means "safe" or "secure". In this and the more frequent form amin, it is used like the Hebrew and Syriac amen, by Muslims as by Jews and Christians, as a confirmation of prayers, in the sense of "answer" or "so be it". {cite:encyclopaedia-of-islam-2 vol. 1 p. 458}
 
-## Dalam doa
-Surat ini diucapkan setelah Surah Al-Bidaya dalam Al-Quran, tanpa menjadi bagian dari surah. Menurut sebuah hadits, Nabi mempelajarinya dari Gabriel di akhir surah tersebut. Dalam doa, imam memimpinnya dengan lantang atau, menurut beberapa orang, diam-diam setelah fatha, dan jamaah mengulangnya. Konon Allah menyegel segel pada umat beriman karena Dia melindungi mereka dari kejahatan. {cite:encyclopaedia-of-islam-2 vol. 1 p. 458}
+## In prayer
+It is said after the opening sura of the Qur'an, without being part of the sura. According to a hadith the Prophet learned it from Gabriel at the end of that sura. In the prayer the imam says it aloud or, according to others, softly after the Fatiha, and the congregation repeats it. It is said to be God's seal on the believers because it protects them from evil. {cite:encyclopaedia-of-islam-2 vol. 1 p. 458}

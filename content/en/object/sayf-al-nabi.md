@@ -2,16 +2,15 @@
 id: object/sayf-al-nabi
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/object/sayf-al-nabi.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Pedang yang dikenal sebagai pedang [[person/muhammad|Sang Nabi]]. Al-Bukhari menceritakan bahwa [[person/ali-zayn-al-abidin|Ali bin Al-Hussein]] Dia datang ke kota dari [[person/yazid-ibn-muawiya|Yazid ibn Muawiya]] Setelah pembunuhan Hussein, dan [[person/al-miswar-ibn-makhrama|Al-Maswar bin Makhrama]] Dia menawarkan untuk menyimpannya untuknya. {cite:sahih-al-bukhari 3110}
+A sword known as the sword of [[person/muhammad|the Prophet]]. Al-Bukhari relates that [[person/ali-zayn-al-abidin|Ali ibn al-Husayn]] came to Medina from [[person/yazid-ibn-muawiya|Yazid ibn Muawiya]] after the killing of al-Husayn, and [[person/al-miswar-ibn-makhrama|al-Miswar ibn Makhrama]] offered to keep it for him. {cite:sahih-al-bukhari 3110}
 
-## Narasi
-Al-Maswar berkata: "Aku takut orang-orang akan mengalahkanmu." Ia bersumpah bahwa jika ia diberikan tulisan-tulisan itu, mereka tidak akan sampai padanya selama ia masih memiliki jiwa. {cite:sahih-al-bukhari 3110}
+## The narration
+Al-Miswar said: "I fear the people will overpower you over it." He swore that if it were given to him, they would never reach him while there was breath in him. {cite:sahih-al-bukhari 3110}
 
-## Dalam bab tentang harta Nabi
-Al-Bukhari menyebutkan pedangnya dalam bab "Apa yang telah dilaporkan tentang lambang Nabi berupa perisai, tongkat, pedang, mangkuk, dan cincin" di antara harta yang dicari oleh para sahabatnya setelah kematiannya. {cite:sahih-al-bukhari 3110}
+## In the chapter on the Prophet's belongings
+Al-Bukhari mentions his sword under the chapter "What has been related of the Prophet's coat of mail, staff, sword, bowl and ring," among the belongings that his Companions sought blessing through after his death. {cite:sahih-al-bukhari 3110}
 
-Apa yang terjadi pada pedang berikutnya: Sumber tambahan diperlukan.
+What became of the sword afterwards: an additional source is needed.

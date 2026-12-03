@@ -1,20 +1,20 @@
 ---
 id: work/al-shatibiyya
 lang: en
-source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/al-shatibiyya.md}
+source_lang: tr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-en-2026-12-01, source: content/tr/work/al-shatibiyya.md}
 ---
 
-## Ringkasan
-Al-Omani dan Al-Tahani yang terkenal gemar undian pagi, puisi Bahr al-Tawil dalam sekitar seribu seratus tujuh puluh tiga baris oleh Al-Qasim Al-Shatibi (meninggal 590 H); puisi 'Ilmu Lotere' yang merangkum Tayyiba? Tidak — yang menggabungkan Tahrir dan Tayyiba dalam tujuh pembacaan Al-Shatibiyyah {cite:al-mutun-al-ilmiyya-azhar} {cite:al-aalam}.
+## Abstract
+Harz al-Amani wa Wajih al-Tahani fi al-Qira'at al-Saba, the poem of Bahr al-Tawil in about one thousand one hundred seventy-three lines by al-Qasim al-Shatibi (d. 590 H); The poem 'Ilm al-Qira'at' summarizing Tayyiba? No — which unites al-Tahrir and al-Tayyiba in the seven recitations of al-Shatibiyyah {cite:al-mutun-al-ilmiyya-azhar} {cite:al-aalam}.
 
-## Penulis
-Penulis: Al-Qasim ibn Firu al-Shatibi al-Andalusi, salah satu pembaca paling terkemuka di Andalusia.
+## Author
+Author: Al-Kasim ibn Firu al-Shatibi al-Andalusi, a leading reader of al-Andalusi.
 
-## Penjelasan dan Pelajaran
-Karya ini didasarkan pada Tafhad Al-Shatibi "Al-Aqsa al-Jawhar" dan komentar para ulama berikutnya, serta merupakan dimensi kedua Aljazair dalam lingkup teks-teks Al-Qur'an {cite:al-mutun-al-ilmiyya-azhar}.
+## Explanations and Lesson
+This work is based on Al-Shatibi's "Al-Aqsa al-Jawhar" tafhid and later scholars' comments, and constitutes the second dimension of Algeria within the scale of Quranic texts {cite:al-mutun-al-ilmiyya-azhar}.
 
 ## For young visitors
-Al-Shatibiyyah adalah sebuah puisi yang menggabungkan tujuh bacaan dalam bait yang dihafal.
+Al-Shatibiyyah is a poem that compiles seven recitations into memorized verses.
 

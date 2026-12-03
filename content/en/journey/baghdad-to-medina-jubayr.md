@@ -2,17 +2,16 @@
 id: journey/baghdad-to-medina-jubayr
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/journey/baghdad-to-medina-jubayr.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Potong dari [[person/ibn-jubayr-muhammad|Perjalanan Ibn Jubayr]] Di rute peziarah Irak dari [[place/baghdad|Baghdad]] Ke [[place/kufa|Kufa]] Kemudian ke [[place/medina|Kota]], melintasi gurun {cite:rihla-ibn-jubayr-1907 pp.205–219}.
+A passage from [[person/ibn-jubayr-muhammad|Ibn Jubayr's journey]] on the Iraqi pilgrim road from [[place/baghdad|Baghdad]] to [[place/kufa|Kufa]] and then to [[place/medina|Medina]], through the desert {cite:rihla-ibn-jubayr-1907 pp.205–219}.
 
-## Jalur
-Dari Baghdad ke Hillah melalui Qantarah, Al-Qarsh, dan Al-Zar'iran, lalu ke Kufa. Dari Kufa, para peziarah melakukan perjalanan melalui Aqaba, Al-Qissa, Al-Ghara, Al-Shaqra, Al-Zabala, Al-Haytham, Barakat Al-Marjoom, Al-Bayda, Al-Zaroud, Al-Satirah, Al-Naqranah, dan Al-Hajar, lalu ke Madinah di mana mereka tinggal selama lima hari {cite:rihla-ibn-jubayr-1907 pp.205–219}.
+## The route
+From Baghdad to al-Hilla by way of al-Qantara, al-Qurash and Zarairan, then on to Kufa. From Kufa the pilgrims travelled through al-Aqaba, Waqisa, al-Gharra', al-Shuqra, Zubala, al-Haytham, Birkat al-Marjum, al-Bayda, Zurud, Sutayra, al-Naqranat and al-Hajir, and then to Medina, where they stayed five days {cite:rihla-ibn-jubayr-1907 pp.205–219}.
 
-## Catatan tentang pemisahan halaman
-Nomor halaman mengikuti file hasil scan edisi 1907. Teks tidak menyebutkan tahun bagian ini sebagai gantinya, dan tidak ada tanggal yang dihitung. Beberapa stasiun tidak memiliki file tempat di sini, sehingga mereka hanya dinamai dengan nama Arab mereka.
+## Notes on pagination
+The page numbers follow the scanned file of the 1907 edition. The text does not state the year of this passage at its place, and no date has been calculated. Some stations have no place file here, so they are named by their Arabic names only.
 
 ## Sources
 - {cite:rihla-ibn-jubayr-1907}

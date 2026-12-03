@@ -2,24 +2,20 @@
 id: person/muhammad-ibn-maslama
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/muhammad-ibn-maslama.md}
+translators: ["Devin (SWE-2), draft translation"]
 ---
 
-## Ringkasan
-[[person/muhammad-ibn-maslama|Muhammad bin Maslama]] Ibn Salamah ibn Khalid al-Awsi al-Ansari al-Harithi, Abu Abd al-Rahman al-Madani, sekutu Banu Abd al-Ashhal. Ia lahir dua puluh dua tahun sebelum Nabi, menurut al-Waqidi, dan termasuk di antara mereka yang disebut Muhammad pada masa pra-Islam. {cite:ibn-hajar-isaba p.1370}.
+## Summary
+[[person/muhammad-ibn-maslama|Muhammad ibn Maslama]] ibn Salama ibn Khalid al-Awsi al-Ansari al-Harithi, Abu Abd al-Rahman al-Madani, ally of Banu Abd al-Ashhal. Born twenty-two years before the mission per al-Waqidi; he was among those named Muhammad in the Jahiliyya {cite:ibn-hajar-isaba p. 1370}.
 
-## Islam dan pengamatannya
-Ibn Sa'd berkata: Dia memeluk Islam sejak lama di tangan [[person/musab-ibn-umayr|Musab bin Umair]] sebelum Sa'd ibn Mu'adh, dan Nabi membentuk persaudaraan antara dia dan [[person/abu-ubayda-ibn-al-jarrah|Abu Ubaidah]], dan menyaksikan adegan Badr, serta yang terjadi kemudian adalah Pertempuran Tabuk, karena ia tertunda oleh izin Nabi untuk tinggal di Madinah {cite:ibn-hajar-isaba p.1370}. Dia termasuk di antara mereka yang pergi ke [[event/killing-of-kab-ibn-al-ashraf|Ka'b ibn al-Ashraf dibunuh]] Dan kepada Ibn Abi al-Haqiq {cite:ibn-hajar-isaba p.1370}.
+## His Islam and his battles
+Ibn Sa'd said he became Muslim early at the hand of [[person/musab-ibn-umayr|Mus'ab ibn Umayr]], before Sa'd ibn Mu'adh; the Prophet made brothers of him and [[person/abu-ubayda-ibn-al-jarrah|Abu Ubayda]]. He witnessed Badr and all that followed except the Tabuk expedition — he stayed behind by the Prophet's leave to remain in Medina {cite:ibn-hajar-isaba p. 1370}. He was among those who went to the [[event/killing-of-kab-ibn-al-ashraf|killing of Ka'b ibn al-Ashraf]] and to Ibn Abi al-Huqayq {cite:ibn-hajar-isaba p. 1370}.
 
-## Hasutan
-Ibn Abd al-Barr berkata: Ia termasuk di antara para sahabat terhormat, dan Nabi mengangkatnya sebagai wakil gubernur Madinah dalam beberapa kampanyenya. Ia termasuk di antara mereka yang mundur dari hasutan, tidak menghadiri Pertempuran Unta atau Siffin {cite:ibn-hajar-isaba p.1370}. Hudhayfah berkata tentangnya: "Aku mengenal seorang pria yang tidak disakiti oleh ujian," dan ia secara eksplisit mendengar hal ini dari Nabi, seperti yang diceritakan oleh al-Baghawi dan lainnya {cite:ibn-hajar-isaba p.1370}.
+## The fitna
+Ibn Abd al-Barr said: he was among the virtuous Companions; the Prophet left him in charge of Medina on some of his expeditions; and he was among those who kept clear of the fitna — he witnessed neither the Camel nor Siffin {cite:ibn-hajar-isaba p. 1370}. Hudhayfa said of him: "I know a man whom the fitna cannot harm", and stated he had heard that from the Prophet — narrated by al-Baghawi and others {cite:ibn-hajar-isaba p. 1370}.
 
-## Selama masa pemerintahan Omar
-Ibn al-Kalbi berkata: Umar mengangkatnya sebagai pemimpin sedekah Yuhaynah {cite:ibn-hajar-isaba p.1370}. Yang lain berkata: Umar memiliki orang yang siap untuk mengungkap hal-hal kompleks, dan utusannya sedang mengungkap [[person/saad-ibn-abi-waqqas|Saad bin Abi Waqqas]] Ketika ia membangun istana di Kufa, pintu istana dibakar {cite:ibn-hajar-isaba p.1370}.
+## Under Umar
+Ibn al-Kalbi said Umar put him over Juhayna's alms {cite:ibn-hajar-isaba p. 1370}. Another said he was kept by Umar for probing knotty matters — he was his envoy in investigating [[person/saad-ibn-abi-waqqas|Sa'd ibn Abi Waqqas]] when he built the palace at Kufa, and burned the palace's gate {cite:ibn-hajar-isaba p. 1370}.
 
-## Kematiannya
-Ia menetap di Madinah dan kemudian Rabdhah setelah kematian Uthman, seperti yang dikatakan Ibn Shahin {cite:ibn-hajar-isaba p.1370}. Al-Waqidi berkata: Ia meninggal di Madinah, Safar, pada tahun empat puluh enam pada usia tujuh puluh tujuh tahun, dan Al-Mada'ini mencatatnya pada tahun empat puluh tiga {cite:ibn-hajar-isaba p.1370}. Ibn Abi Dawood dan Ya'qub ibn Sufyan berkata: Ia dibunuh oleh seorang pria dari suku Sham dari Yordania saat berada di rumahnya {cite:ibn-hajar-isaba p.1370}, dan Ibn Hajar menyebutkan bahwa ia tinggi, sedang, dan botak {cite:ibn-hajar-isaba p.1371}.
-
-## In the Encyclopedia of Islamic Content
-Kartu tersebut menyebutkan bahwa ia adalah seorang Ansari dari Awsi yang menyaksikan semua pertempuran dengan Rasul Allah kecuali Tabuk, di mana ia mengangkatnya sebagai wakil Madinah, menyaksikan penaklukan Mesir, dan kematiannya diperkirakan pada tahun 43 {cite:islamenc 108/10263}.
+## His death
+He dwelt in Medina then al-Rabadha after Uthman's killing, per Ibn Shahin {cite:ibn-hajar-isaba p. 1370}. Al-Waqidi said he died in Medina in Safar of year forty-six at seventy-seven; al-Mada'ini dated it year forty-three {cite:ibn-hajar-isaba p. 1370}. Ibn Abi Dawud and Ya'qub ibn Sufyan said a man of Syria's people, of Jordan, killed him in his house {cite:ibn-hajar-isaba p. 1370}; Ibn Hajar mentions he was tall, well-built and bald {cite:ibn-hajar-isaba p. 1371}.

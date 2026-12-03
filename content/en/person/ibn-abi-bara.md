@@ -2,15 +2,14 @@
 id: person/ibn-abi-bara
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibn-abi-bara.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
 ## Overview
-Muhammad ibn al-Husayn, yang dikenal sebagai Ibn Abi Barrah, berasal dari kota al-Haditha, kolektor buku. Ibn al-Nadim mengatakan ia memiliki perpustakaan melimpah yang belum pernah ia lihat sebelumnya, berisi koleksi buku langka tentang tata bahasa, linguistik, sastra, dan tulisan kuno. {cite:fihrist-ibn-al-nadim p.106}
+Muhammad ibn al-Husayn, known as Ibn Abi Bara, from the town of al-Hadītha, a collector of books. Ibn al-Nadim says he had a library, the like of which he had not seen for abundance, holding a body of rare books on grammar, philology, literature and older writings. {cite:fihrist-ibn-al-nadim p.106}
 
-## Seperti yang dilihat Ibn al-Nadim
-Ibn al-Nadim menggambarkannya sebagai pendiam, pelit dengan apa yang dimilikinya, dan takut pada Banu Hamdan. Ia membawa Ibn al-Nadim sebuah peti besar berisi sekitar tiga ratus pon perkamen (feljan, kulit kepala, dan kertas). {cite:fihrist-ibn-al-nadim p.106}
+## As Ibn al-Nadim saw him
+Ibn al-Nadim describes him as reserved and stingy with what he had, and fearful of the Banu Hamdan. He brought out for Ibn al-Nadim a large chest holding about three hundred pounds of parchment (al-falajan, al-sakkal and paper). {cite:fihrist-ibn-al-nadim p.106}
 
-## Apa yang tidak disebutkan di sini
-Data tidak mencatat tahun lahir atau kematian. Anda memerlukan sumber tambahan.
+## What is not stated here
+The data do not record his year of birth or death. It needs an additional source.

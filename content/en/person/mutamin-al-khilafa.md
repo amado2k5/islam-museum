@@ -2,22 +2,21 @@
 id: person/mutamin-al-khilafa
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/mutamin-al-khilafa.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
-## Ringkasan
-Mu'tamin al-Khalifa adalah seorang kasim yang berada di istana al-Adid, khalifah Fatimiyah terakhir, dan ia memegang kekuasaan di sana. Ia dibunuh oleh Salah al-Din pada awal Dhu al-Qi'dah tahun 564 H, dan Ibn al-Athir menyebutkan bahwa pembunuhannya menjadi penyebab Pertempuran Sudan. {cite:kamil-ibn-al-athir p.18-19}
+## Overview
+Mu'tamin al-Khilafa, a eunuch in the palace of al-Adid, the last of the Fatimid caliphs, who held authority over it. Salah al-Din killed him in early Dhu al-Qa'da 564 AH, and Ibn al-Athir says that his killing was the cause of the battle of the Sudan. {cite:kamil-ibn-al-athir p.18-19}
 
-## Korespondensi Franka
-Ibn al-Athir menceritakan bahwa ia sepakat dengan sekelompok orang Mesir untuk berkorespondensi dengan bangsa Franka dan mengajak mereka memperkuat dukungan melawan Salah al-Din. {cite:kamil-ibn-al-athir p.18-19}
+## Correspondence with the Franks
+Ibn al-Athir relates that he agreed with a group of Egyptians to write to the Franks and summon them to strengthen themselves against Salah al-Din. {cite:kamil-ibn-al-athir p.18-19}
 
-Rencananya adalah memberontak bersama pasukannya melawan mereka yang tertinggal jika Salah al-Din keluar menghadapi orang Franka, agar mereka datang dari belakangnya. {cite:kamil-ibn-al-athir p.18-19}
+His plan was that, when Salah al-Din went out to meet the Franks, he would rise with those with him against the soldiers who stayed behind, and they would come at him from behind. {cite:kamil-ibn-al-athir p.18-19}
 
-## Pengungkapan Materi
-Seorang pria Turkmen yang hendak membaca buku itu menemuinya di Sumur Putih, menjadi curiga dengan sepatu barunya, sehingga ia membuka ikatannya dan menemukan buku itu. Penulis buku itu, yang merupakan seorang Yahudi yang memeluk Islam di bawah penyiksaan, memberikan kesaksian tentang hal tersebut. {cite:kamil-ibn-al-athir p.18-19}
+## The matter is exposed
+A Turkman man carrying the letter met a man at al-Bi'r al-Bayda, became suspicious of his new sandals, slit them open and found the letter. The scribe of the letter, who was a Jew who had converted to Islam under torture, pointed to the plot. {cite:kamil-ibn-al-athir p.18-19}
 
-## Pembunuhannya
-Mu'tamin tinggal di istana karena ketakutan, lalu pergi ke desanya Al-Kharqaniyya, mengirim seseorang untuk menangkap dan membunuhnya, membawanya bersama kepalanya. {cite:kamil-ibn-al-athir p.18-19}
+## His death
+Mu'tamin al-Khilafa stayed in the palace out of fear, then went out to his village of al-Kharqaniyya. Salah al-Din sent men who seized him and killed him, and brought his head. {cite:kamil-ibn-al-athir p.18-19}
 
-Kalender Gregorian (sekitar Agustus 1169 M) berasal dari kalender Hijriah. {cite:kamil-ibn-al-athir p.18}
+The Gregorian date (around August 1169 CE) is derived from the Hijri date. {cite:kamil-ibn-al-athir p.18}

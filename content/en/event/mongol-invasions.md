@@ -2,18 +2,17 @@
 id: event/mongol-invasions
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/mongol-invasions.md}
+translators: ["Devin, draft translation"]
 ---
 
-## Ringkasan
-Ibn Khaldun menggambarkan kemunculan tarekat Tatar segera setelah kekuasaan mereka berkembang, hingga "Hulagu ibn Tuli ibn Genghis Khan berbaris dari Khorasan ke Baghdad, memerintahnya, dan membunuh khalifah," sehingga mengakhiri Kekhalifahan Abbasiyah di Baghdad pada tahun 656 H {cite:tarikh-ibn-khaldun-ibar p.2110}. Ia merangkum luasnya kemajuan mereka dengan mencakup semua kerajaan Islam dari Levant hingga ke seberang sungai {cite:tarikh-ibn-khaldun-ibar p.2120}.
+## Summary
+Ibn Khaldun describes the rise of the Tatars as an affair that, once their dominion swelled, sent "Hūlāgū b. Tūlī b. Genghis Khan from Khorasan to Baghdad; he took it and killed the caliph", ending the Abbasid caliphate at Baghdad in 656 {cite:tarikh-ibn-khaldun-ibar p.2110}. He sums up the sweep by saying they absorbed all the kingdoms of Islam from Syria to Transoxiana {cite:tarikh-ibn-khaldun-ibar p.2120}.
 
-## Kursus Kecelakaan
-Ibn Khaldun menceritakan bahwa Hulagu berbaris pada tahun 650 dengan pasukan besar hingga ia mendarat di Baghdad, mengepungnya, dan merebutnya. {cite:tarikh-ibn-khaldun-ibar p.961}. Ia disebutkan dalam biografi Al-Musta'sim dan serangkaian perjanjian bahwa panggilan Abbasiyah dipindahkan setelahnya ke Mesir, di mana putra-putra khalifah ditempatkan di bawah perlindungan Mamluk {cite:tarikh-ibn-khaldun-ibar p.2124}. Ia menyimpulkan bahwa transformasi itu berasal dari dalam kerajaan itu sendiri: "Tuhan membimbing Abgha putra Hulagu ke Islam dan ia memeluk Islam," diikuti oleh dinasti Jaqtai dan raja-raja Tatar {cite:tarikh-ibn-khaldun-ibar p.2120}.
+## The course of events
+Ibn Khaldun relates that Hulagu marched in the year fifty and six hundred with massed armies until he reached and besieged Baghdad {cite:tarikh-ibn-khaldun-ibar p.961}. In the caliphal sequence he notes that the Abbasid daʿwa moved to Egypt, where caliphs' sons were installed under Mamluk protection {cite:tarikh-ibn-khaldun-ibar p.2124}. He closes with the turn inside the conqueror's own house: "God guided Abaghā b. Hulagu to Islam and he became Muslim," and after him the Jochids and other Tatar kings {cite:tarikh-ibn-khaldun-ibar p.2120}.
 
-## Untuk pengunjung muda
-Sebuah tentara besar datang dari negeri-negeri jauh di Asia dan menduduki banyak kota, termasuk Baghdad, ibu kota kekhalifahan; bertahun-tahun kemudian, banyak keturunan para penjajah sendiri memeluk Islam.
+## For young visitors
+A great army came from far away in Asia and captured many cities, including Baghdad the caliph's capital; years later many of the invaders' own descendants became Muslims.
 
-## Catatan untuk Peneliti
-- Teks ini diambil dari Harvest of Lessons karya Ibn Khaldun (edisi Halyupolis 1957): hlm. 952, 961, 2110, 2120, dan 2124. Catatan sejarawan kontemporer tentang peristiwa besar; rincian pertempuran (Ain Jalut 658 H, Shifayat al-Iraq) dan jatuhnya kota-kota satu per satu perlu dibandingkan dengan sumber Mamluk (Ibn al-Athir, al-Maqrizi), yang tidak sepenuhnya diekstrak dalam bentuk cakram.
+## Research notes
+- Text from the harvested Ibar of Ibn Khaldun (Heliopolis 1957): pp. 952, 961, 2110, 2120, 2124. A near-contemporary historian's account of the main events; battle detail (ʿAyn Jālūt 658, the Iraqi sieges) and the fall of individual cities await collation with Mamluk-era sources (Ibn al-Athir, al-Maqrizi) not fully extracted on the drive.

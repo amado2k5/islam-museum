@@ -2,42 +2,41 @@
 id: person/nour-el-sherbini
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/nour-el-sherbini.md}
+translators: []
 ---
-## Ringkasan
-Nour Atef Ahmed Zaki El Sherbiny adalah pemain squash profesional asal Mesir, lahir di Alexandria pada 1 November 1995. Ia berbagi rekor dengan Nicole David dari Malaysia untuk gelar Dunia Tunggal Putri terbanyak dengan delapan gelar: 2015, 2016, 2018-19, 2019-20, 2020-21, 2022, 2023, dan 2025. Ia beberapa kali memuncaki peringkat dunia putri, memenangkan British Open empat kali, dan total gelar profesional Tour mencapai 45 per Mei 2025. {cite:wikipedia-nour-el-sherbini-en} {cite:wikidata-nour-el-sherbini}
+## Summary
+Nour Atef Ahmed Zaki El Sherbini is an Egyptian professional squash player, born in Alexandria on 1 November 1995. She holds the record, jointly with Malaysia's Nicol David, for the most women's world individual titles, with eight: 2015, 2016, 2018-19, 2019-20, 2020-21, 2022, 2023 and 2025. She has been ranked world No. 1 in women's singles by the Women's Squash Association on several occasions, has won the British Open four times, and as of May 2025 held 45 PSA titles. {cite:wikipedia-nour-el-sherbini-en} {cite:wikidata-nour-el-sherbini}
 
-## Kehidupan Awal dan Pendidikan
-Dia lahir dan besar di Alexandria dan mulai bermain squash pada usia enam tahun, berpartisipasi dalam kejuaraan sebelum usia delapan tahun. Dia berlatih di Sporting Club di Alexandria. Dia mengatakan bahwa olahraga adalah bagian dari keluarganya: ayahnya adalah pemain sepak bola dan perenang yang baik, ibunya adalah atlet yang baik, dan saudaranya Omar El-Sherbiny mempertahankan minatnya pada olahraga ini dengan meluangkan waktu menonton dan belajar dari pelajarannya. Artikel berbahasa Arab menyebutkan bahwa dia lulus dari Akademi Arab untuk Ilmu Pengetahuan, Teknologi dan Transportasi Maritim. {cite:wikipedia-nour-el-sherbini-en} {cite:wikipedia-nour-el-sherbini-ar}
+## Early life and education
+She was born and raised in Alexandria, Egypt. She started playing squash when she was six years old and was already participating in tournaments before she was eight, training at the Alexandria Sporting Club. Her brother Omar El Sherbini kept her interested in the game, as she spent time watching him and learning from his sessions. She has said that sport runs in her family: "My father used to be a football player and a good swimmer. Also my mum was a good athlete." The Arabic article adds that she graduated from the Arab Academy for Science, Technology and Maritime Transport. {cite:wikipedia-nour-el-sherbini-en} {cite:wikipedia-nour-el-sherbini-ar}
 
-## Karier Junior
-Ia memenangkan British Open untuk kategori U-13 pada tahun 2007 dan 2008. Beberapa bulan setelah ulang tahunnya yang ketiga belas, ia bergabung dengan WTA pada awal 2009 dan memenangkan penghargaan Young Player of the Year dari asosiasi tersebut pada 28 November 2009. Pada 2 Agustus 2009, di usia tiga belas tahun, ia menjadi juara dunia termuda dalam sejarah olahraga tersebut ketika ia memenangkan Kejuaraan Dunia Junior (U-19) di Chennai, India, dan menambah gelar tim junior dunia bersama Mesir. {cite:wikipedia-nour-el-sherbini-en}
+## Junior career
+She won the British Junior Open Under-13 category in 2007 and 2008. A few months after her thirteenth birthday she joined WISPA in early 2009, and on 28 November 2009 she was awarded the 2009 Young WISPA Player of the Year. On 2 August 2009, at 13, she became the youngest world champion in the history of the sport when she won the women's title at the World Junior Championships (U-19) in Chennai, India, and added the World Junior Team title with Egypt. {cite:wikipedia-nour-el-sherbini-en}
 
-Artikel berbahasa Arab berbeda dalam sejarah gelar British U-13 Open, menempatkannya pada tahun 2009 dan menyatakan bahwa ia mengalahkan rekan senegaranya, Nouran Johar; artikel ini mengandalkan sejarah artikel berbahasa Inggris (2007 dan 2008) dan mencatat perbedaan sumber artikel Arab. Pada Januari 2010, ia memenangkan British U-19 Open pada usia empat belas tahun. {cite:wikipedia-nour-el-sherbini-en} {cite:wikipedia-nour-el-sherbini-ar}
+The Arabic article dates her British Junior Open under-13 title to 2009, beating her compatriot Nouran Gohar; this article follows the English article's dating (2007 and 2008), and the difference is recorded in the Arabic source entity's reliability note. The following January she won the British Junior Under-19 Open at the age of 14. {cite:wikipedia-nour-el-sherbini-en} {cite:wikipedia-nour-el-sherbini-ar}
 
-## Karier profesional
-Penampilan profesional pertamanya adalah di Heliopolis Open sebagai kualifikasi, kemudian dia memenangkan gelar WTA pertamanya pada 2010. Pada 2011, dia memenangkan Alexandria International Open sebagai unggulan kelima. Pada 2012, dia melonjak 208 peringkat untuk mencapai posisi ketujuh dunia di posisi keenam belas, menjadi pemain termuda yang masuk sepuluh besar. Dia mencapai final British Open pada 19 Mei 2012, menjadi yang termuda yang mencapai final dan orang Mesir pertama yang mencapai final, tetapi kalah di final dari Nicole David. {cite:wikipedia-nour-el-sherbini-en}
+## Professional career
+Her first professional competition came at the Heliopolis Open as a qualifier; in 2010 she returned to Heliopolis to claim her first WSA title, and in 2011 she won the Alexandria International Open as fifth seed. In 2012 she rose 208 places in the rankings to world No. 7 at the age of 16 — the youngest player ever to enter the world's top ten — and on 19 May 2012 reached the British Open final, the youngest-ever and first Egyptian finalist in the event, losing to Nicol David. {cite:wikipedia-nour-el-sherbini-en}
 
-### Gelar dunia dan posisi teratas
-Ia memenangkan gelar dunia pertamanya di Women's World Open 2015 di Kuala Lumpur, mengalahkan Laura Massaro, pembalap Inggris, yang bangkit dari ketertinggalan dua set di final. Pada April 2016, ia telah mencapai puncak peringkat dunia, memenangkan gelar pertamanya di British Open, dan gelar dunia keduanya di El Gouna Championship 2016. Ia kemudian memenangkan lima gelar dunia berturut-turut pada 2018-19, 2019-20, 2020-21, 2022, dan 2023. Gelar 2023 adalah gelar ketujuhnya, menjadikannya gelar kedua dalam sejarah di belakang Nicole David, dan menambah gelar keempatnya di British Open pada tahun yang sama. {cite:wikipedia-nour-el-sherbini-en} {cite:wikipedia-nour-el-sherbini-ar}
+### World No. 1 and world titles
+She won her first world title at the 2015 Women's World Open in Kuala Lumpur, defeating England's Laura Massaro in the final after coming back from two games down. By April 2016 she had reached world No. 1, won her first British Open, and won a second world title at the 2016 Women's World Open in El Gouna. Five consecutive world titles followed in 2018-19, 2019-20, 2020-21, 2022 and 2023; the 2023 title was her seventh, taking her to second in the all-time list behind Nicol David, and that year she also won her fourth British Open. {cite:wikipedia-nour-el-sherbini-en} {cite:wikipedia-nour-el-sherbini-ar}
 
-Pada Oktober 2022, ia menjadi pemain termuda yang mencapai 400 pertandingan profesional dalam sejarah tur, yaitu 26 tahun 11 bulan, melampaui Nicole David yang berusia 27 tahun 2 bulan, setelah memenangkan 319 pertandingan tersebut. {cite:psa-nour-el-sherbini-400-matches}
+In October 2022 she became the youngest woman ever to reach 400 professional matches on the tour, at 26 years and 11 months, younger than Nicol David had been (27 years and two months); she had won 319 of those 400 matches. {cite:psa-nour-el-sherbini-400-matches}
 
-### Persamaan Indeks
-Pada Kejuaraan Dunia 2025 di Chicago, dia memenangkan gelar dunia kedelapannya, mengalahkan Hania Hammami di final, menyamai rekor bersejarah yang dibuat Nicole David antara 2005 dan 2014, dan hampir menjadi pemain terhebat dalam sejarah olahraga tersebut. Dia kemudian memenangkan gelar ke-45 di Tour of the Professionals pada Hong Kong Open 2025-26. Pada 2026, dia kehilangan gelar dunianya dari Amina Arfi di final Kejuaraan Dunia 2026, seperti yang disebutkan dalam artikel bahasa Inggris. {cite:wikipedia-nour-el-sherbini-en}
+### The record-equalling title
+At the 2025 Women's World Squash Championship in Chicago she won her eighth world title, defeating Hania El Hammamy in the final, equalling the all-time record set by Nicol David between 2005 and 2014 and putting her on the verge of being classed as the greatest women's player of all time. She then won her 45th PSA title at the Hong Kong Open during the 2025-26 season. In 2026 she lost her world title to Amina Orfi in the 2026 World Championship final, as the English article records. {cite:wikipedia-nour-el-sherbini-en}
 
-## Mewakili Mesir
-Ia memenangkan Kejuaraan Dunia Junior bersama Mesir pada tahun 2009 dan 2011, serta Kejuaraan Dunia Putri pada tahun 2012, 2016, 2018, dan 2022, meraih medali perunggu bersama tim pada tahun 2014, dan membantu Mesir meraih gelar Kejuaraan Dunia Tim keempat berturut-turut pada Desember 2024. {cite:wikipedia-nour-el-sherbini-en}
+## National representation
+She won the WSF World Junior Team title with Egypt in 2009 and again in 2011, and the Women's World Team Championships in 2012, 2016, 2018 and 2022, with a bronze in 2014; in December 2024 she helped Egypt win its fourth consecutive World Team title. {cite:wikipedia-nour-el-sherbini-en}
 
-## Posisi dan Rekam Jejak Umum
-Bagian ini sebaiknya dibaca sebagai presentasi dari apa yang disebutkan sumber, bukan sebagai penilaian dari museum.
+## The public record
+This section states what the sources do and do not record. It is not a verdict by the museum.
 
-Artikel dalam bahasa Inggris atau Arab tidak menyebutkan apa pun tentang agama Nour El Sherbini, juga Wikidata tidak memuat pernyataan tentang agamanya; oleh karena itu, museum tidak mencatat deskripsi agama atau sektarian, juga tidak ada inferensi dari nama, keluarga, atau negaranya. Rekam jejak keseluruhan dalam sumber berfokus pada preseden olahraganya: juara dunia junior termuda, termuda yang mencapai final British Open dan orang Mesir pertama yang mencapai final, termuda yang mencapai 400 pertandingan profesional, dan menyamai rekor gelar dunia individu. {cite:wikipedia-nour-el-sherbini-en} {cite:wikipedia-nour-el-sherbini-ar} {cite:wikidata-nour-el-sherbini} {cite:psa-nour-el-sherbini-400-matches}
+Neither the English nor the Arabic article says anything about her religion, and her Wikidata item carries no religion statement at all; the museum therefore records no religious or school description for her, and infers nothing from her name, family or country. Her public record in the sources is a sequence of sporting firsts: the youngest world junior champion, the youngest and first Egyptian British Open finalist, the youngest woman to 400 professional matches, and the joint record-holder for women's world titles. {cite:wikipedia-nour-el-sherbini-en} {cite:wikipedia-nour-el-sherbini-ar} {cite:wikidata-nour-el-sherbini} {cite:psa-nour-el-sherbini-400-matches}
 
-## Dampak dan Audiens
-Dia dinobatkan sebagai Pemain Terbaik Tahun Ini pada Tur Wanita 2017-18 untuk musim 2017-18, dan pada Mei 2025, total 45 gelar dalam babak tersebut mencapai rekornya. Ketenarannya didasarkan pada satu setengah dekade memimpin dunia squash wanita dari Alexandria. {cite:wikipedia-nour-el-sherbini-en}
+## Reach
+She was PSA Player of the Year for 2017/18, and by May 2025 her 45 tour titles were a dated total as reported then. Her prominence rests on a decade and a half at the top of the women's world game from Alexandria. {cite:wikipedia-nour-el-sherbini-en}
 
-## Referensi
-- Sumber-sumber yang disebutkan di atas, yang tercatat dalam `data/source/`.
-- Tidak ada artikel tentang hal ini di Wikipedia Urdu; verifikasi dilakukan melalui tautan ke bahasa Arab artikel tersebut.
+## Sources
+- The defined source entities cited above, recorded in `data/source/`.
+- No Urdu Wikipedia article exists for her; this was checked via the Arabic article's language links.

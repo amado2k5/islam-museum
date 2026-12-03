@@ -2,22 +2,21 @@
 id: person/umra-khan-of-jandol
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/umra-khan-of-jandol.md}
+translators: []
 ---
 
-## Khan Jandol dan Deir Deputi
+## Khan of Jandol and Nawab of Dir
 
-Umra Khan (sekitar 1860–1904) adalah seorang pemimpin Pashtun dari dinasti Must Khail Turkalani di Gondol, di perbatasan barat laut India Britania.{cite:wikipedia-umra-khan-en} Ia adalah putra bungsu Khan Gondoul, sehingga ia membunuh kakak laki-lakinya, merebut takhta, dan menegaskan dirinya sebagai kekuatan di perbatasan.{cite:wikipedia-umra-khan-en} Ia merebut negara Mongol dan memerintahnya sebagai deputi dari tahun 1890 hingga 1895, dan pada tahun 1894 ia memiliki pengaruh mutlak atas hampir seluruh Baghor.{cite:wikipedia-umra-khan-en}
+Umra Khan (c. 1860 – 1904) was a Pashtun chief of the Tarkalani Mast Khel ruling house of Jandol, on the north-western frontier of British India.{cite:wikipedia-umra-khan-en} He was the younger son of the Khan of Jandol; he killed his elder brother, seized the throne, and made himself a power on the frontier.{cite:wikipedia-umra-khan-en} From Jandol he captured the state of Dir and reigned as its Nawab from 1890 to 1895, and by 1894 he held undisputed sway over almost the whole of Bajaur.{cite:wikipedia-umra-khan-en}
 
-## Chitral dan pengasingan
+## Chitral and exile
 
-Pada tahun 1894, ambisinya menyeretnya ke urusan pedalaman Kota Chitral: Afzal al-Mulk, putra Mahtar Aman al-Mulk, menghasut pembunuhan saudaranya Nizam al-Mulk, lalu berbalik melawan pembunuh itu dan mendukung tuntutan paman mereka Shir Afzal untuk tahta.{cite:wikipedia-umra-khan-en} Pemerintah India Inggris memerintahkannya untuk meninggalkan Chitral, dan ketika ia menolak, kampanye diluncurkan terhadapnya pada tahun 1895, dan Umra Khan diusir ke pengasingan di Afghanistan.{cite:wikipedia-umra-khan-en} Winston Churchill, yang mendampingi pasukan Malawak dan menulis kisahnya, menggambarkannya sebagai "orang terpenting antara Chitral dan Peshawar" dan sebagai "Napoleon dari Afghanistan" — gelar perwira Inggris yang sezamannya, yang di sini dikaitkan dengan penulis, bukan sebagai hakim museum.{cite:wikipedia-umra-khan-en}
+In 1894 his ambition drew him into the internal affairs of Chitral: he instigated Afzal ul-Mulk, a son of the Mehtar Aman ul-Mulk, to murder his brother Nizam ul-Mulk, then overthrew the fratricide and backed the claims of their uncle Sher Afzul to the throne.{cite:wikipedia-umra-khan-en} The Government of British India ordered him to leave Chitral; when he refused, the Chitral Expedition of 1895 was despatched against him, and Umra Khan was driven into exile in Afghanistan.{cite:wikipedia-umra-khan-en} Winston Churchill, who served with the Malakand Field Force and wrote its story, called him "the most important man between Chitral and Peshawar" and "the Afghan Napoleon" — a contemporary British officer's epithet, recorded here as his, not as the museum's.{cite:wikipedia-umra-khan-en}
 
-## Kematian dan Tanggalnya
+## Death and dates
 
-Ia meninggal dalam pengasingan di Kabul.{cite:wikipedia-umra-khan-en} Artikel tersebut, yang mengikuti Britannica Encyclopedia tahun 1911, mencatat kematiannya pada 11 September 1904, sementara Wikidata baru disebutkan pada tahun 1903; kelahirannya dicatat sekitar tahun 1860.{cite:wikipedia-umra-khan-en}{cite:wikidata-umra-khan} Oleh karena itu, ia mencatat kedua tanggal tersebut dalam catatannya sebagai sesuatu yang diperdebatkan, dengan lebih memilih tanggal eksplisit kematian artikel tersebut.
+He died in exile at Kabul.{cite:wikipedia-umra-khan-en} The article, following the Encyclopaedia Britannica of 1911, dates his death to 11 September 1904, while Wikidata gives only the year 1903; his birth is given as about 1860.{cite:wikipedia-umra-khan-en}{cite:wikidata-umra-khan} Both dates are therefore carried as debated in his record, with the article's dated value preferred for the death.
 
-## Identitas dan doktrin
+## Identity and faith
 
-Tidak ada sumber yang pernah dibaca menyebut agama atau aliran pemikirannya: artikel ini tidak memuat bidang untuk agama, sama sekali tidak mengangkat topik tersebut, dan tidak memuat Wikidata berharga untuk agama.{cite:wikipedia-umra-khan-en}{cite:wikidata-umra-khan} Gelarnya 'Ghazi' dan statusnya sebagai pemimpin Pashtun hanyalah gelar dan posisi, bukan sertifikat afiliasi, sehingga ia membawa doktrin 'tak diketahui' secara in absentia dan tidak mengambil apa pun dari perangnya melawan Inggris.
+No source read names a religion or a school for him: the article has no religion field and never raises the subject, and Wikidata carries no religion value.{cite:wikipedia-umra-khan-en}{cite:wikidata-umra-khan} His honorific Ghazi and his standing as a Pashtun chief are title and office, not attestations, so his faith is recorded as unknown on an absence, and nothing is inferred from his wars against the British.

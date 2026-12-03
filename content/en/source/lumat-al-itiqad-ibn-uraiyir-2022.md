@@ -2,12 +2,10 @@
 id: source/lumat-al-itiqad-ibn-uraiyir-2022
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/source/lumat-al-itiqad-ibn-uraiyir-2022.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-
-## Ikhtisar
-"Kilau Iman Al-Hadi ila Sabil Al-Rashad" — Ibn Qudamah Al-Maqdisi, Dar Rukaiz, Riyadh (didistribusikan oleh Dar Atlas Al-Khadra). Sumber primer — Buku — dalam bahasa Arab. Edisi studi dan verifikasi oleh editor Dr. Muhammad bin Abdul Rahman Al-Farhan bin Ari'ar, dengan pengantar dari penulis dan deskripsi manuskrip, edisi kedua (Riyadh, 1443 H / 2022 M). Digunakan di sini untuk pengantar, biografi, dan jenis karya kredo, dan teks teks tidak dikutip dari mereka.
+## Overview
+Lum'at al-I'tiqad al-Hadi ila Sabil al-Rashad by Ibn Qudama al-Maqdisi, Dar Rakaiz, Riyadh (distributed by Dar Atlas al-Khadra). Primary source, book, in Arabic. The study and critical edition by Dr. Muhammad ibn Abd al-Rahman al-Farhan ibn Uraiyir, with its introduction on the author and a description of the manuscripts, 2nd edition (Riyadh, 1443 AH / 2022 CE). It is used here for the introduction, the biography and the types of creedal writings, and the text itself is not quoted from it.
 
 ## Reliance on it
-Sumber ini dikutip dalam 36 catatan museum.
+This source is cited in 36 museum records.

@@ -2,20 +2,16 @@
 id: concept/ilm-al-kalam
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/ilm-al-kalam.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Ilmu kalam, seperti yang disajikan oleh Ahmad Amin pada awal Islam, adalah disiplin baru yang muncul pada era awal Abbasiyah dari akumulasi penelitian tentang agama. {cite:duha-islam p.688-689}
+## Overview
+*Ilm al-kalam* (theology), as Ahmad Amin presents it in *Duha al-Islam*, is a new science that took shape in the early Abbasid period out of the accumulation of inquiry into creeds. {cite:duha-islam p.688-689}
 
-## Alasan Didikan Batinnya
-Ahmad Amin mencantumkan alasan internal dan eksternal munculnya. Di antara aspek internal adalah Al-Qur'an yang menyajikan sekte dan agama paling penting yang ada pada zamannya, menanggapinya, dan menceritakan tentang mereka yang menolak nubuat, kebangkitan, serta isu takdir dan pilihan bebas. {cite:duha-islam p.688-689}
+## Its internal causes
+Ahmad Amin lists internal and external causes for its emergence. Among the internal ones: the Qur'an set out the most important sects and religions prevalent in its time and refuted them, and it reported the views of those who denied prophethood and resurrection, and questions of predestination and free will. {cite:duha-islam p.688-689}
 
-Disebutkan bahwa Nabi memerintahkan agar para penentang diperdebatkan dengan cara terbaik. Sudah menjadi hal yang wajar bagi para ulama sekte untuk mengikuti pendekatan ini, merespons dan memperbarui argumen mereka setiap kali para penentang memperbarui keberatan mereka. {cite:duha-islam p.688-689}
+He notes that the Messenger was commanded to dispute with opponents in the best manner. It was natural for the scholars of the community to follow this method, refuting and renewing their arguments whenever opponents renewed their attacks. {cite:duha-islam p.688-689}
 
-Salah satunya adalah ketika Muslim menyelesaikan penaklukan dan urusan mereka stabil, pikiran mereka mulai berfilosofi tentang agama, memicu perselisihan dan berusaha menyelidikinya. {cite:duha-islam p.688-689}
+Another cause is that when the Muslims finished the conquests and their affairs were settled, their minds began to philosophise about religion, raising disputes and striving to examine them. {cite:duha-islam p.688-689}
 
-Alasan eksternal hanya disebutkan dalam ringkasan data secara ringkas. Rincian rincinya memerlukan sumber tambahan.
-
-## In the Encyclopedia of Islamic Content
-Kartu ini mendefinisikan umat teologi sebagai sekte-sekte yang mengadopsi teologi dan aturan filosofisnya sebagai metode penalaran tentang masalah kepercayaan. Kartu ini menyebutkan bahwa kemunculan mereka terjadi pada akhir era para pengikut di Basra, dan bahwa nama tersebut adalah salah satu perselisihan pertama yang muncul dalam ucapan Tuhan: apakah Dia diciptakan atau tidak, dan dikatakan karena diskusi dan debat mereka yang luas mengenai isu atribut, kebangkitan, dan lainnya. Di antaranya adalah Jahmiyyah, Mu'tazilite, Ash'arites, dan lainnya, dan dikatakan bahwa mereka tidak setaraf. Kartu ini menambahkan bahwa istilah dalam prinsip yurisprudensi merujuk pada ahli hukum yang berafiliasi dengan teologi yang menjadikannya profesi dan jalan untuk pendirian dan cabang {cite:islamenc 109/10436}. Kartu ini mengatur kelompok ini berdasarkan keputusan yang dikeluarkan dari perspektif Salafi Sunni yang kritis; kartu ini dikaitkan dengan kartu tersebut dan tidak diadopsi oleh museum, dan tidak dilaporkan di sini. {cite:islamenc 109/10436}
+The external causes are mentioned in the summary of the data only in general terms. Their detail needs a further source.

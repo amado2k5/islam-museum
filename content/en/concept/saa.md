@@ -2,21 +2,20 @@
 id: concept/saa
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/saa.md}
+translators: []
 ---
 
-## Ringkasan
-Dalam bahasa, 'sa' berarti apa yang digunakan untuk mengukurnya, dan merupakan bentuk jamak tunggal dari 'aswa' dan 'sa'i'; dalam terminologi yurisprudensi, 'mikyal' digunakan dalam jual beli dan digunakan untuk menentukan banyak keputusan agama. Juga dikatakan sebagai wadah yang digunakan untuk minum {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14858}.
+## Summary
+In the language the sa' is whatever measure grain is weighed with — a singular noun with plurals such as aswu' and si'an. In the jurists' technical usage it is a dry measure used in buying and selling, by which many legal rulings are quantified; it is also glossed as a drinking vessel {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14858}.
 
-## Sa'a Hukum
-Di antara para ahli hukum, dua sa yang terkenal: sa' dari masyarakat Madinah yang disebut Hijazi sa' dan sa' dari rakyat Irak, disebut al-Hajjaji, al-Qafiz al-Hajjaji, atau al-Baghdadi sa', dengan yang pertama lebih kecil dari yang kedua; mayoritas ahli hukum berpendapat bahwa sah sah yang digunakan untuk memperkirakan putusan adalah yang terkecil — sa' dari Madinah — sementara Abu Hanifa berpendapat bahwa sa' Irak adalah sah sah, dan narasi dari Abu Yusuf dan Muhammad membingungkan tentang hal ini {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14858} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14859}. Para ahli hukum sepakat bahwa sa' adalah empat imdad, lalu mereka berbeda pendapat mengenai jumlah mudd: rakyat Irak mengatakan itu dua pound dalam bahasa Irak, dan orang Madinah menurutnya satu dan sepertiga; jadi sa' kota bisa menampung lima pound dan dua pertiga pound Irak, dan sa' Irak delapan pound {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14858}.
+## The legal sa'
+Two sa's circulated among the jurists: the sa' of Medina, called the Hijazi sa', and the sa' of Iraq, called the Hajjaji sa', the Hajjaji qafiz or the Baghdadi sa' — the Medinese one being the smaller. The majority of jurists hold that the legal sa' used in the rulings is the smaller Medinese one, while Abu Hanifa took the Iraqi sa' as the legal standard, the reports from Abu Yusuf and Muhammad being inconsistent {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14858} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14859}. The jurists agree that a sa' is four mudds, then differ over the mudd: the Iraqis make it two Iraqi ratls and the Medinese a ratl and a third, so the Medinese sa' holds five and a third ratls and the Iraqi one eight ratls {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14858}.
 
-## Dia tidak bisa melakukannya dengan pesangon itu
-Banyak peraturan berkaitan dengan Sa' (Sa'a), termasuk Zakat al-Fitr, penebusan untuk memutus puasa selama Ramadan, penebusan untuk Zihar, fidya untuk Ihram, penebusan untuk memutus puasa di Ramadan untuk alasan yang diizinkan, penebusan untuk menunda puasa yang terlewat, pemeliharaan untuk istri, dan jumlah air yang digunakan untuk wudhu atau mandi {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14859}.
+## Rulings measured by the sa'
+Many rulings are fixed by the sa': zakat al-fitr, the expiation for deliberately breaking a Ramadan fast, the zihar expiation, the ihram fidyah, expiation for breaking the fast with a valid excuse, expiation for delaying makeup fasts, the wife's maintenance and the quantity of water used for wudu and ghusl {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14859}.
 
-## Untuk pengunjung muda
-Sa' adalah ukuran lama yang digunakan oleh Muslim untuk mengukur biji-bijian dan buah-buahan, dan digunakan untuk menentukan jumlah seperti Zakat al-Fitr; masyarakat Madinah dan Irak berbeda pendapat mengenai jumlahnya.
+## For young visitors
+The sa' was an old measuring scoop the Muslims used for grain and fruit, and amounts such as the zakat al-fitr gift are set by it; the people of Medina and of Iraq disagreed over exactly how much it held.
 
-## Catatan untuk Peneliti
-- Teks dari Ensiklopedia Yurisprudensi Kuwait Istilah "kuantitas" (paragraf 6-9) pada salinan Noor-Book yang diekstrak; kuantitas modern dalam liter dan gram muncul dalam catatan kaki yang sama dan layak dikutip saat ditinjau.
+## Research notes
+- Text from the Kuwaiti Fiqh Encyclopedia, headword «مقادير» (paragraphs 6-9 on the sa'), in the extracted Noor-Book copy; the modern litre and gram equivalents given in the same footnote await verification on the page image.

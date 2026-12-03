@@ -2,14 +2,13 @@
 id: person/andrea-doria
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/andrea-doria.md}
+translators: ["Devin (SWE-2 Medium), draft translation"]
 ---
-## Ringkasan
-Komandan armada Kristen di Mediterania di bawah pemerintahan [[person/charles-v|Charles V]], menurut ekspresi negatif {cite:dawlat-uthmaniyya-salabi p. 216}.
+## Summary
+Leader of the Christian fleet in the Mediterranean under [[person/charles-v|Charles V]], in al-Salabi's phrase {cite:dawlat-uthmaniyya-salabi p. 216}.
 
-## Trik Para Narapidana
-Dengar itu, Sultan. [[person/sulayman-al-qanuni|Solomon]] Spanyol dijadwalkan untuk diserang dan dipanggil [[person/khayr-al-din-barbarossa|Khair al-Din]] Dari Aljazair, surat itu beredar di antara tawanan Kristen tentang serangan Spanyol yang akan segera terjadi untuk membebaskan mereka; mereka bersukacita dan memberontak—dan Khair al-Din mengeksekusi mereka, yang Al-Passabi sebut sebagai langkah pencegahan demi kepentingan umum sebelum kepergiannya pada 940/1533 {cite:dawlat-uthmaniyya-salabi p. 216}.
+## The captives' ruse
+Hearing that Sultan [[person/sulayman-al-qanuni|Süleyman]] meant to invade Spain and had summoned [[person/khayr-al-din-barbarossa|Khayr al-Din]] from Algiers, Doria spread word among the Christian captives there of an imminent Spanish attack to free them; they rejoiced and rebelled — and Khayr al-Din executed them, which al-Salabi frames as the public-interest precaution before his 940/1533 departure {cite:dawlat-uthmaniyya-salabi p. 216}.
 
-## Dalam perjalanan Khair al-Din
-Ketika Khair al-Din tiba di Preveza, rakyatnya bersukacita, sama takutnya dengan ketakutan akan serangan Doria—yang mundur setelah mendengar kedatangannya {cite:dawlat-uthmaniyya-salabi p. 216-217}.
+## In Khayr al-Din's path
+When Khayr al-Din reached Preveza its people rejoiced, fearing as they had Doria's attack — which withdrew on hearing of his coming {cite:dawlat-uthmaniyya-salabi p. 216-217}.

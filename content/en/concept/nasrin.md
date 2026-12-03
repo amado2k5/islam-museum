@@ -2,27 +2,26 @@
 id: concept/nasrin
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/nasrin.md}
+translators: [ai]
 ---
 
 ## Nature and selection
-Kekuatan melati dan lebih lemah, menyerupai narsis; minyaknya hampir sekuat minyak melati dan lebih lemah {cite:canon-ibn-sina-print-v1 p.576}.
+It is like jasmine in power and weaker, and like narcissus; its oil is near jasmine oil in power and weaker {cite:canon-ibn-sina-print-v1 p.576}.
 
 ## Temperament
-Kelas dua panas dan kering {cite:canon-ibn-sina-print-v1 p.576}.
+Hot and dry in the second degree {cite:canon-ibn-sina-print-v1 p.576}.
 
-## Kata kerja dan Properti
-Semua spesiesnya memurnikan dan mengencerkan, dan bunganya sangat {cite:canon-ibn-sina-print-v1 p.576}.
+## Actions and properties
+All its kinds cleanse and thin, and its flower more especially {cite:canon-ibn-sina-print-v1 p.576}.
 
 ## Joints
-Dikatakan dapat membantu meredakan dingin saraf {cite:canon-ibn-sina-print-v1 p.576}.
+It is said to help cold of the nerve {cite:canon-ibn-sina-print-v1 p.576}.
 
-## Organ kepala
-Obat ini membunuh cacing di telinga, membantu tinnitus, dering, dan sakit gigi; jenis liar mengejutkan dahi dan meredakan sakit kepala. Ia membuka sumbatan di lubang hidung. {cite:canon-ibn-sina-print-v1 p.576}.
+## Head, ears and teeth
+It kills worms in the ears, helps tinnitus and ringing and toothache; the wild kind is smeared on the forehead and calms headache. Its kinds open obstructions of the nostrils {cite:canon-ibn-sina-print-v1 p.576}.
 
 ## Chest and breathing
-Membantu pembengkakan tenggorokan dan amandel {cite:canon-ibn-sina-print-v1 p.576}.
+It helps swellings of the throat and the tonsils {cite:canon-ibn-sina-print-v1 p.576}.
 
-## Organ makanan
-Saat mabuk, ini menenangkan muntah (ukuran yang disebutkan tidak diterapkan di sini) dan menenangkan muntah, terutama jenis liar {cite:canon-ibn-sina-print-v1 p.576}.
+## Digestion and the organs of nourishment
+Drunk, it calms vomiting (the stated measure is not carried over here) and calms hiccup, especially the wild kind {cite:canon-ibn-sina-print-v1 p.576}.

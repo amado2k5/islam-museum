@@ -2,24 +2,20 @@
 id: person/kab-ibn-ujra
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/kab-ibn-ujra.md}
+translators: ["Devin (SWE-2), draft translation"]
 ---
 
-## Ringkasan
-[[person/kab-ibn-ujra|Ka'b ibn Ajra]] Al-Balawi al-Quda'i, sekutu Ansar, dikenal sebagai Abu Muhammad, dan dikatakan Abu Ishaq sebagai putranya Ishaq, dan disebut Abu Abdullah {cite:ibn-hajar-isaba p.1279}. Al-Waqidi mengklaim bahwa ia adalah seorang Ansari di antara mereka sendiri, tetapi juru tulisnya Muhammad ibn Sa'd membantahnya dengan berkata: "Saya mencari garis keturunannya di antara bangsa Ansar tetapi tidak menemukannya." Al-Bukhari menyebutnya Ansari dan berkata: Ia adalah seorang Madinah dengan teman {cite:ibn-hajar-isaba p.1279}.
+## Summary
+[[person/kab-ibn-ujra|Ka'b ibn Ujra]] al-Balawi al-Quda'i, an ally of the Ansar; his kunya Abu Muhammad — also said Abu Ishaq after his son Ishaq, also said Abu Abdullah {cite:ibn-hajar-isaba p. 1279}. Al-Waqidi claimed he was an Ansari of themselves; his scribe Muhammad ibn Sa'd refuted him, saying "I sought his lineage among the Ansar and did not find it"; Bukhari stated outright he was an Ansari and said: Medinan, with companionship {cite:ibn-hajar-isaba p. 1279}.
 
-## Hudaybiyyah dan tebusan
-Ia menceritakan dari Nabi dan Umar, dan ia menyaksikan Umrah-nya [[event/treaty-of-hudaybiyya|Hudaybiyyah]]"Dan kisah tebusan terungkap dalam dirinya." {cite:ibn-hajar-isaba p.1279}. Kedua Syahid menceritakannya melalui berbagai rantai, termasuk bahwa Nabi melewatinya saat dia dalam ihar, menyalakan cahaya di bawah panci sementara kutu mengalir di wajahnya, dan dia berkata kepadanya: "Cukur kepalamu dan beri perbedaan di antara enam orang miskin." {cite:ibn-hajar-isaba p.1279}. Ka'b berkata dalam beberapa rantai: "Itu istimewa bagiku dan juga untukmu secara umum." {cite:ibn-hajar-isaba p.1279}. Dan baitnya adalah [[passage/quran-2-196|Al-Baqarah 196]].
+## Hudaybiyya and the fidyah
+He related from the Prophet and from Umar, and witnessed the umra of [[event/treaty-of-hudaybiyya|Hudaybiyya]] — "in him descended the story of the fidyah" {cite:ibn-hajar-isaba p. 1279}. The two Sahihs narrate it by several routes, among them that the Prophet passed by him while he was in ihram, lighting a fire under a pot with lice falling onto his face, and told him: "shave your head and feed a farq among six poor people" {cite:ibn-hajar-isaba p. 1279}. Ka'b says in some routes: "it came down for me in particular, and it is for you in general" {cite:ibn-hajar-isaba p. 1279}. The verse is [[passage/quran-2-196|al-Baqara 196]].
 
-## Perbedaan Akun di Ransom
-Ibn Hajar menceritakan di antara cara-cara aneh dalam bercerita apa yang diceritakan Ibn al-Maqri melalui Nafi' dari seorang pria dari Ansar, di mana Nabi memerintahkannya untuk memberi hadiah seekor sapi. Sesuai dengan apa yang diceritakan al-Baghawi dari al-Hasan adalah bahwa Ka'b ditanya tentang tebusannya dan berkata: seekor domba {cite:ibn-hajar-isaba p.1279}.
+## Variant accounts of the fidyah
+Ibn Hajar conveys odd routes of the story: what Ibn al-Muqri narrated from Nafi' from a man of the Ansar, in which the Prophet ordered him to offer a cow — opposite what al-Baghawi narrated from al-Hasan: that Ka'b, asked about his fidyah, said a sheep {cite:ibn-hajar-isaba p. 1279}.
 
-## Berita Lain
-Ibn Sa'd menceritakan dengan rantai yang baik dari Thabit ibn Ubayd bahwa tangan Ka'b terputus dalam beberapa ekspedisi, lalu ia menetap [[place/kufa|Kufa]] {cite:ibn-hajar-isaba p.1279}. Ibn Umar, Jabir, Ibn Abbas, Tariq ibn Shihab, Zayd ibn Wahb, dan lainnya menceritakan darinya, serta putra-putranya Ishaq, Muhammad, Abd al-Malik, dan Al-Rabi {cite:ibn-hajar-isaba p.1279}.
+## Other reports
+Ibn Sa'd narrated with a good chain from Thabit ibn Ubayd that Ka'b's hand was cut off in one of the campaigns, and afterwards he settled in [[place/kufa|Kufa]] {cite:ibn-hajar-isaba p. 1279}. Ibn Umar, Jabir, Ibn Abbas, Tariq ibn Shihab, Zayd ibn Wahb and others narrated from him; his sons are Ishaq, Muhammad, Abd al-Malik and al-Rabi' {cite:ibn-hajar-isaba p. 1279}.
 
-## Kematiannya
-Dikatakan ia meninggal di Madinah pada tahun lima puluh satu, dan dikatakan dua tahun, dan dikatakan lima puluh tiga {cite:ibn-hajar-isaba p.1279}.
-
-## In the Encyclopedia of Islamic Content
-Kartu tersebut mengidentifikasinya sebagai Ansari Salmi Madani dari orang-orang Sumpah Radwan {cite:islamenc 108/10236}.
+## His death
+It is said he died in Medina in year fifty-one, or fifty-two, or fifty-three {cite:ibn-hajar-isaba p. 1279}.

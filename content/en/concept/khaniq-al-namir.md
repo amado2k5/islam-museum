@@ -2,14 +2,13 @@
 id: concept/khaniq-al-namir
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/khaniq-al-namir.md}
+translators: [ai]
 ---
 ## Nature
-Buku ini mengutip Dioscorides sebagai tanaman dengan batang tipis dan panjang yang sulit dihancurkan, daun seperti daun ivy tetapi lebih lembut dan tajam di ujungnya, bau pekat yang dipenuhi kelembapan kuning lengket, dan buah seperti polong kacang, sekitar satu jari, dengan biji hitam kecil yang keras di dalamnya {cite:canon-ibn-sina-print-v1 p.711}
+The book quotes Dioscorides that it is a plant with thin long stalks hard to crush, a leaf like the ivy leaf but softer and sharper at the tip, heavy in smell and full of a sticky yellow moisture, and a fruit like the pods of the bean, a finger in length, with small hard black seeds inside {cite:canon-ibn-sina-print-v1 p.711}
 
-## Kata kerja dan Properti
-Buku ini menceritakan bahwa daun tanaman ini membunuh serigala, anjing, rubah, dan macan tutul (harimau atau macan tutul), melemahkan kekuatan mereka pada jam makan, dan tidak digunakan di dalam atau luar hewan; namun, metode pemberiannya kepada hewan telah diabaikan {cite:canon-ibn-sina-print-v1 p.711}
+## Actions and properties
+The book relates that the leaf of this plant kills wolves, dogs, foxes and the nimr (leopard or tiger) and weakens their strength at the hour they eat it, and it is used neither inside nor outside; the way of giving it to the animals is left out {cite:canon-ibn-sina-print-v1 p.711}
 
-## toksin
-Racun mematikan; dikatakan bahwa jika ia mendekati kalajengking, ia menaklukkannya; sebuah laporan yang dikaitkan dengan buku {cite:canon-ibn-sina-print-v1 p.711}
+## Poisons
+A deadly poison; it is said that if brought near a scorpion it subdues it; a report attributed to the book {cite:canon-ibn-sina-print-v1 p.711}

@@ -2,15 +2,14 @@
 id: group/sumaniyya
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/group/sumaniyya.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Sumania adalah sebuah komunitas. Ibn al-Nadim mengatakan nabinya adalah Budasaf. Ia mengatakan bahwa sebagian besar orang di luar Oxus mengikuti ajaran ini sebelum Islam dan pada zaman kuno. {cite:fihrist-ibn-al-nadim p.484}
+The Sumaniyya are a community whose prophet, Ibn al-Nadim says, was Budasaf. He says that most people beyond the Oxus followed this doctrine before Islam and in ancient times. {cite:fihrist-ibn-al-nadim p.484}
 
-## Nama dan Keyakinan
-Nama ini berasal dari "Somani." Ibn al-Nadim menggambarkan mereka sebagai orang paling dermawan di bumi dan dalam agama. {cite:fihrist-ibn-al-nadim p.484}
+## Name and belief
+The name is traced to "Sumani". Ibn al-Nadim describes them as the most generous people on earth and in religions. {cite:fihrist-ibn-al-nadim p.484}
 
-Dalam riwayatnya, nabi mereka mengajarkan bahwa mengatakan "tidak" pada segala sesuatu tidak diperbolehkan bagi seseorang untuk percaya atau berbuat demikian, sehingga mereka menjauhinya dalam kata-kata dan perbuatan. Bagi mereka, itu adalah pekerjaan Setan, dan kepercayaan mereka adalah untuk mengusir Setan. {cite:fihrist-ibn-al-nadim p.484}
+In his account, their prophet taught them that saying "no" to everything is not lawful for a person to believe or to do, so they refrain from it in word and deed. For them it is the work of the devil, and their doctrine is the repelling of the devil. {cite:fihrist-ibn-al-nadim p.484}
 
-Tidak dibahas di sini: sejarah komunitas dan keyakinannya dari sumber lain. Sumber kedua diperlukan.
+Not covered here: the history of the community and its beliefs from other sources. A second source is needed.

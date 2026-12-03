@@ -2,18 +2,17 @@
 id: event/ally-white-debates
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/ally-white-debates.md}
+translators: ["Devin (SWE-2), draft translation"]
 ---
-## Ringkasan
-Serangkaian debat tahun 2006–2014 antara Shabir Ali dan James White tentang transmisi Perjanjian Baru, keilahian Kristus, dan penyaliban-Nya, termasuk Debat Pretoria 2013. {cite:aomin-pretoria-debate-2013}
+## Summary
+The Shabir Ally–James White debate series, 2006–2014, on New Testament transmission, the deity of Christ and the crucifixion — including the Pretoria debate of 2013. {cite:aomin-pretoria-debate-2013}
 
-## Garis Debat
-Debat tekstual yang tepat: Kritik terhadap transmisi Perjanjian Baru, bahasa keilahian Yesus, dan penafsiran teks-teks yang diperdebatkan oleh kedua belah pihak.
+## The line of the debates
+A precise textual contest: criticism of New Testament transmission, the language of Jesus' deity, and the exegesis of the contested texts on both sides.
 
 ## The exchange — what each side said
-- **Ali**: Secara historis menelusuri kemunculan ketuhanan Yesus — bahwa kelompok Yahudi-Kristen terdekat tidak menyajikan doktrin dalam bentuk Nicaean, dan bahwa transmisi Perjanjian Baru ternoda oleh intervensi gerejawi yang terlambat dalam teks-teks penting.
-- **White**: Ia membela transmisi Perjanjian Baru dan manuskrip awalnya, fakta bahwa keilahian dalam teks Injil itu sendiri tidak dikembangkan kemudian, serta kredibilitas teks Masoretik yang sesuai.
-- **Ali (Tanggapan)**: Menetapkan Keseimbangan Kritik Tekstual: Kapan Bacaan Turunan Cocok untuk Protes? Dan ia menantang konsistensi 'teks yang dilestarikan' dengan sejarah perbedaan manuskrip.
-- **White (Balasan)**: Ia berargumen dengan asal-usul Yunani dan bukti transisi, dan bahwa perselisihan manuskrip tidak memengaruhi doktrin fundamental.
-- **Bab**: Serangkaian analisis tekstual yang tepat — "teks demi teks," seperti yang dijelaskan dalam debat itu sendiri — dan kekosongannya menjadi referensi kritik tekstual dalam literatur debat. {cite:aomin-pretoria-debate-2013}
+- **Ally**: traced the deity of Jesus historically — the earliest Jewish-Christian communities do not show the Nicene form of the doctrine, and New Testament transmission shows later ecclesial intervention at the decisive texts.
+- **White**: defended New Testament transmission and its early manuscripts, that the deity is in the Gospel text itself rather than a later development, and the soundness of the parallel Masoretic record.
+- **Ally (rebuttals)**: pressed the measure of textual criticism — when may a derivative reading ground an argument? — and challenged the coherence of 'preserved text' with the manuscript tradition's history of variation.
+- **White (rebuttals)**: argued from the Greek evidence and transmissional criteria, holding manuscript variation does not touch the core doctrine.
+- **The verdict**: a close textual-criticism series — 'text for text' as the debates styled themselves — their transcripts a reference in polemic source-criticism. {cite:aomin-pretoria-debate-2013}

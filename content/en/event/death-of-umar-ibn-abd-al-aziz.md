@@ -2,16 +2,15 @@
 id: event/death-of-umar-ibn-abd-al-aziz
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/death-of-umar-ibn-abd-al-aziz.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Meninggal [[person/umar-ibn-abd-al-aziz|Omar bin Abdulaziz]] Deir Simeon berada di distrik Homs di Rajab 101 H, dan telah berusia tiga puluh sembilan tahun enam bulan. Ada perselisihan antara sepuluh dan lima hari tersisa dalam bulan tersebut. {cite:tarikh-khulafa-minhaj-1434 p.397}
+## Overview
+[[person/umar-ibn-abd-al-aziz|Umar ibn Abd al-Aziz]] died at Dayr Simʿan, in the lands of Homs, in Rajab 101 AH, aged thirty-nine and a half years. The day is disputed between the tenth and the fifth from the end of the month. {cite:tarikh-khulafa-minhaj-1434 p.397}
 
-## Kematian akibat racun
-Al-Suyuti menyebutkan bahwa kematiannya adalah akibat racun. Menurutnya, alasannya adalah karena orang Umayyah merasa terpukul olehnya karena dia keras kepada mereka dan dia mengambil banyak dari apa yang mereka rampas dari tangan mereka, serta mengabaikan tindakan pencegahan. {cite:tarikh-khulafa-minhaj-1434 p.397-398}
+## Death by poison
+al-Suyuti says that his death was by poison. The reason, in his account, is that the Umayyads grew hostile to him when he pressed them hard and took from their hands much of what they had seized, and that he neglected to take precautions. {cite:tarikh-khulafa-minhaj-1434 p.397-398}
 
-Dalam narasi lain, ia mengatakan ia bertanya kepada Mujahid apa yang dikatakan orang-orang tentang dirinya, dan Mujahid mengatakan mereka mengatakan ia terpesona. Umar menjawab bahwa ia tidak terpesona dan ia tahu waktu tepat ia diberi air. Kemudian ia memanggil pelayannya dan mengakui bahwa ia telah mengambil seribu dinar untuk memberinya air. Umar membuang uang itu ke kas umum dan melepaskan anak itu di tempat yang tidak bisa dilihat siapa pun. {cite:tarikh-khulafa-minhaj-1434 p.397-398}
+In a report that he relates, he asked Mujahid what people were saying of him, and Mujahid said that they said he was bewitched. Umar answered that he was not bewitched, and that he knew the hour in which he had been given the drink. Then he called his servant, who confessed that he had taken a thousand dinars on condition that he give him the drink. Umar put the money into the treasury and let the servant go where no one would see him. {cite:tarikh-khulafa-minhaj-1434 p.397-398}
 
-## Sejarah
-Tanggal Gregorian yang sesuai (sekitar Februari 720 M) dihitung dari kalender Hijriah, yang tidak secara eksplisit disebutkan dalam sumber. {cite:tarikh-khulafa-minhaj-1434 p.397}
+## Dating
+The corresponding Gregorian date (around February 720 CE) is derived from the Hijri date and is not stated in the source. {cite:tarikh-khulafa-minhaj-1434 p.397}

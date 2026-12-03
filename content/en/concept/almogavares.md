@@ -1,12 +1,11 @@
 ---
 id: concept/almogavares
 lang: en
-source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/almogavares.md}
+source_lang: en
+translators: ["Claude Code (claude-haiku-5-5)"]
 ---
-## Nama dan Asal Usul
-Tampaknya Maghavaris, atau megavaris, tampaknya berasal dari kata Arab 'maghawair,' yang berarti "orang yang melakukan serangan musuh." {cite:encyclopaedia-of-islam-2 vol. 1 p. 441}
+## Name and origin
+Almogavares, or Almugavares, is apparently derived from the Arabic al-mughawir, "one who makes hostile incursions". {cite:encyclopaedia-of-islam-2 vol. 1 p. 441}
 
-## Layanan dan serangan
-Pada akhir Abad Pertengahan, nama ini diberikan kepada unit tentara bayaran yang direkrut dari para pendaki Aragon, sebuah bangsa yang tegas dan seimbang namun tidak disiplin. Mereka bertempur dengan berjalan kaki dalam pelayanan raja Aragon dan Kastilia, serta menembus pasukan Prancis yang dipimpin oleh Philip III yang Berani dalam kampanye Roussillon tahun 1285. Kemudian, dengan nama Kompi Besar Catalan, mereka melancarkan serangan berani di Mediterania timur. {cite:encyclopaedia-of-islam-2 vol. 1 p. 441}
+## Service and raids
+At the end of the Middle Ages the name was given to contingents of mercenaries levied from the mountaineers of Aragon, a tough, sober but undisciplined people. They fought on foot in the service of the kings of Aragon and Castile, and cut to pieces the French army of Philip III the Bold on his campaign of 1285 at Roussillon. Later, under the name of the Grande Compagnie Catalane, they made daring raids in the eastern Mediterranean. {cite:encyclopaedia-of-islam-2 vol. 1 p. 441}

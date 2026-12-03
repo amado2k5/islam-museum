@@ -2,11 +2,10 @@
 id: concept/canon-poor-breathing-in-infants
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/canon-poor-breathing-in-infants.md}
+translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
 ---
-## Ringkasan
-Ibn Sina menyebutkan pernapasan yang buruk pada anak dan perlakuannya: melumasi akar telinga dan pangkal lidah, membuatnya muntah, menekan lidah, meneteskan air panas ke mulut, dan menjilat biji rami dengan madu {cite:canon-ibn-sina-print-v1 p.214}.
+## Summary
+Ibn Sina mentions poor breathing in a child and its treatment: oiling the roots of the ears and the base of the tongue, making it vomit, pressing the tongue down, dripping hot water into the mouth and a lick of flaxseed with honey {cite:canon-ibn-sina-print-v1 p.214}.
 
-## Pengobatan
-Anak mungkin mengalami sesak napas, maka akar telinga dan pangkal lidahnya harus dilumasi agar mereka muntah; menekan lidah juga sangat bermanfaat; air panas dituangkan ke mulut, dan sedikit biji rami dengan madu diaplikasikan untuk menjilat {cite:canon-ibn-sina-print-v1 p.214}.
+## Treatment
+A child may suffer poor breathing, and then the roots of its ears and the base of its tongue should be oiled and it made to vomit; pressing its tongue down is also very useful; hot water is dripped into their mouths, and they are given a little flaxseed with honey to lick {cite:canon-ibn-sina-print-v1 p.214}.

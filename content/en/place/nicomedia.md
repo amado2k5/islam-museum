@@ -2,11 +2,10 @@
 id: place/nicomedia
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/nicomedia.md}
+translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
 ---
 ## Overview
-Pleiades menyatakan bahwa Nicomedia didirikan pada tahun 712/711 SM sebagai koloni Megarian yang disebut Astacus, dan Nicomedes I, raja Bithynia, membangunnya kembali pada tahun 264 SM, serta menjadi pusat administrasi penting Kekaisaran Romawi. {cite:pleiades 511337}
+Pleiades says Nicomedia was founded in 712/711 BCE as a Megarian colony named Astacus, was rebuilt by Nicomedes I of Bithynia in 264 BCE, and served as an important administrative centre of the Roman Empire. {cite:pleiades 511337}
 
 ## In the Pleiades gazetteer
-Pleiades, daftar terbuka situs kuno, mencantumkan situs ini dengan judul 'Nicomedia' (Pleiades No. 511337), diklasifikasikan sebagai pemukiman, mendokumentasikan aktivitas dari 330 SM hingga 640 M. Nama-nama yang tercatat di sana antara lain 'Nicomedia, Nicomedia, Nicomedia' (1200 SM hingga 1918 M) dan 'Kocaeli, Kodjeli, Kodja-Ili, Koja-Ili' (1918 hingga 2000 M). {cite:pleiades 511337}
+Pleiades, the open gazetteer of ancient places, it lists this place under the title «Nicomedia» (Pleiades no. 511337), classed as a settlement, with activity attested from 330 BCE to 640 CE. Names recorded there include «Nikomēdeia, Nikomedeia, Nikomedia» (1200 BCE to 1918 CE) and «Kocaeli, Kodjaeli, Kodja-Eli, Koja-Eli» (1918 to 2000 CE). {cite:pleiades 511337}

@@ -2,14 +2,13 @@
 id: concept/tatbiq-hands-in-bowing
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/tatbiq-hands-in-bowing.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Tatipek adalah pemuja yang menempatkan sisi dalam telapak tangan di sisi dalam sisi lain dan membengkokkannya di antara lutut dan paha. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5305}
+Tatbiq is the worshipper placing the inner side of one palm on the inner side of the other and setting them between his knees and thighs in bowing. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5305}
 
-## Putusan
-Sebagian besar ahli hukum tidak menyukainya, mengutip Mus'ab ibn Sa'd, yang berdoa di samping ayahnya, mengikat telapak tangannya, dan melarangnya, berkata: "Kami dulu melakukan itu dan dilarang, dan saya memerintahkan tangan kami diletakkan di lutut." {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5306}
+## Ruling
+Most jurists dislike it, citing the report of Musab ibn Sad who prayed beside his father, joined his palms and was forbidden by him: «we used to do it and were forbidden, and we were ordered to place our hands on the knees». {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5306}
 
-## Mereka yang menganggapnya Sunni
-Ibn Mas'ud dan para sahabatnya, baik yang tinggi maupun berkulit hitam, menganggap al-Tabbuk sebagai Sunnah; al-Nakha'i dan Abu Ubaidah mengambilnya. Al-Nawawi menjelaskan bahwa pembatalan belum sampai kepada mereka. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5306}
+## Those who held it the sunna
+Ibn Masud and his companions Alqama and al-Aswad held tatbiq to be the sunna; al-Nakha'i and Abu Ubayda took it up, and an-Nawawi explains that the abrogation had not reached them. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5306}

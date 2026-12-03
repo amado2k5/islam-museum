@@ -2,14 +2,13 @@
 id: concept/canon-pulse-of-the-two-sides-and-the-nature-of-pulsation
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/canon-pulse-of-the-two-sides-and-the-nature-of-pulsation.md}
+translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
 ---
-## Ringkasan
-Dari perbedaan antara denyut lateral satu orang, Ibn Sunnah berargumen bahwa ekspansi dan kontraksi adalah bagian dari esensi arteri itu sendiri {cite:canon-ibn-sina-print-v1 p.177}.
+## Summary
+From the difference between the pulse of the two sides of one person, Ibn Sina argues that expansion and contraction belong to the artery's own substance {cite:canon-ibn-sina-print-v1 p.177}.
 
-## Dua sisi berbeda
-Seseorang mungkin mengalami suasana hati yang berbeda di kedua sisi—satu sisi dingin dan sisi lain panas, sehingga denyut di kedua sisi berbeda tergantung kebutuhan panas dan dingin. Sisi panas memiliki denyut sisi hangat, dan sisi dingin memiliki denyut dingin. {cite:canon-ibn-sina-print-v1 p.177}.
+## Two sides that differ
+It may happen to one person that the temperament of his two sides differs, one side cold and the other hot, so that the pulses of the two sides differ as heat and cold require, the hot side having the pulse of a hot temperament and the cold side that of a cold one {cite:canon-ibn-sina-print-v1 p.177}.
 
-## Apa yang ditampilkan
-Dari sini, dipahami bahwa detak jantung dalam ekspansi dan kontraksinya bukanlah sirkulasi atau aliran jantung, melainkan ekspansi dan kontraksi material arteri itu sendiri {cite:canon-ibn-sina-print-v1 p.177}.
+## What it shows
+From this it is known that the pulse in its expansion and contraction is not an ebb and flow from the heart but an expansion and contraction of the artery's own substance {cite:canon-ibn-sina-print-v1 p.177}.

@@ -2,21 +2,20 @@
 id: person/nawal-el-moutawakel
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/nawal-el-moutawakel.md}
+translators: []
 ---
 
 ## Summary
 
-Nawal El Moutawakel (lahir 15 April 1962 di Casablanca) adalah mantan pelari Maroko yang mengkhususkan diri dalam nomor 400 meter gawang. Ia memenangkan medali emas di Olimpiade Los Angeles 1984 pada edisi pertama wanita dari lomba tersebut, menjadi wanita Maroko, Arab, Afrika, dan Muslim pertama yang meraih emas Olimpiade; ia menjabat sebagai Menteri Pemuda dan Olahraga Maroko pada tahun 2007 dan telah menjadi anggota Komite Olimpiade Internasional sejak 1998 serta wakil presidennya {cite:wikipedia-nawal-el-moutawakel-en} {cite:wikipedia-nawal-el-moutawakel-ar}.
+Nawal El Moutawakel (born 15 April 1962 in Casablanca) is a Moroccan former hurdler who won the inaugural women's 400 metres hurdles at the 1984 Los Angeles Olympics, becoming the first Moroccan, Arab, African, and Muslim woman to win an Olympic gold medal; she became Morocco's Minister of Youth and Sports in 2007 and has been an International Olympic Committee member since 1998 and one of its vice-presidents {cite:wikipedia-nawal-el-moutawakel-en} {cite:wikipedia-nawal-el-moutawakel-ar}.
 
 ## Life
 
-Al-Mutawakkil lahir di Casablanca dan mulai berlari sejak kecil, kemudian pindah ke Amerika Serikat untuk belajar dan berlatih di Iowa State University. Dia adalah mahasiswa di sana ketika dia mengejutkan dunia dengan kemenangan di Los Angeles; Raja Hassan II meneleponnya untuk mengucapkan selamat dan memerintahkan agar setiap bayi yang lahir di negaranya diberi nama Nawal pada hari dia menang {cite:wikipedia-nawal-el-moutawakel-en} {cite:wikipedia-nawal-el-moutawakel-ar}. Artikel dalam bahasa Inggris dan Arab menggambarkannya sebagai wanita Arab, Muslim, dan Afrika pertama yang mencapai pencapaian tersebut, yang merupakan bukti umum bahwa dia Muslim tanpa sekte yang disebutkan, sehingga agamanya tetap tidak diketahui dalam catatan ini {cite:wikipedia-nawal-el-moutawakel-en} {cite:wikipedia-nawal-el-moutawakel-ar} {cite:wikidata-nawal-el-moutawakel}.
+El Moutawakel was born in Casablanca, took up running as a child, and moved to the United States to study and train at Iowa State University, where she was a student when her Los Angeles victory surprised the sporting world; King Hassan II telephoned his congratulations and ordered that every girl born in Morocco that day be named Nawal {cite:wikipedia-nawal-el-moutawakel-en} {cite:wikipedia-nawal-el-moutawakel-ar}. Both articles describe her generically as a Muslim woman — the first Arab, Muslim and African woman to achieve her feat — which attests no legal school, so her faith is recorded as unknown {cite:wikipedia-nawal-el-moutawakel-en} {cite:wikipedia-nawal-el-moutawakel-ar} {cite:wikidata-nawal-el-moutawakel}.
 
-## Karya-karyanya
+## Work
 
-Setelah pensiun dari dunia balap, Al-Mutawakkil memasuki dunia manajemen olahraga: menjadi anggota Komite Olimpiade Internasional sejak 1998, memimpin komite evaluasi untuk Olimpiade 2016, terpilih sebagai Wakil Presiden Komite Olimpiade Internasional pada 2016 dan terpilih kembali pada 2024, memimpin Kementerian Pemuda dan Olahraga di Maroko pada 2007, bekerja mempromosikan olahraga wanita di Maroko, dunia Arab, dan Afrika; pada Agustus 2024, Asosiasi Jurnalis Olahraga Internasional memilihnya sebagai atlet wanita terbaik keempat dalam seratus tahun {cite:wikipedia-nawal-el-moutawakel-en} {cite:wikipedia-nawal-el-moutawakel-ar}.
+After retiring from competition she moved into world sports administration: an IOC member since 1998, she chaired the evaluation commission for the 2016 Olympics, was elected an IOC vice-president in 2016 and re-elected in 2024, served as Morocco's Minister of Youth and Sports from 2007, and worked to spread women's sport in Morocco and across the Arab and African worlds; in August 2024 the International Sports Press Association voted her the fourth-best female athlete of the past hundred years {cite:wikipedia-nawal-el-moutawakel-en} {cite:wikipedia-nawal-el-moutawakel-ar}.
 
 ## Sources
 

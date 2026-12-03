@@ -2,11 +2,10 @@
 id: person/zayn-al-din-yusuf-irbil
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/zayn-al-din-yusuf-irbil.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Zain al-Din Yusuf, putra Zain al-Din Ali, penguasa Erbil. Ia datang ke Salah al-Din bersama pasukannya, jatuh sakit, dan meninggal pada tanggal delapan belas Ramadan, 586 H. Ia tidak memiliki saudara selain [[person/muzaffar-al-din-kokburi|Muzaffar al-Din]], juga tidak memiliki anak {cite:kamil-ibn-al-athir p. 199}.
+Zayn al-Din Yusuf, son of Zayn al-Din Ali, lord of Irbil. He came to Salah al-Din with his armies, fell ill, and died on the eighteenth of Ramadan in the year 586 AH. He had no brother other than [[person/muzaffar-al-din-kokburi|Muzaffar al-Din]], and no son {cite:kamil-ibn-al-athir p. 199}.
 
-## Khalifah Erbil
-Penduduk Erbil menulis surat kepada Mujahid al-Din Qymaz, menuntut kedatangannya dan mengangkat mereka sebagai penguasa mereka, karena mereka lebih menyukai dan perilaku baiknya. Ia tidak berani melakukannya karena takut pada Salah al-Din. Kemudian Salah al-Din memberikan Erbil kepada Muzaffar al-Din, dan menambahkan Scherazur serta daerah sekitarnya, Darband Qarbagli dan Bani Qafqaq, sebagai imbalan atas Harran dan hipotek {cite:kamil-ibn-al-athir p. 199}.
+## Succession of Irbil
+The people of Irbil wrote to Mujahid al-Din Qaymaz asking him to come and make them their ruler, because of their preference for him and the goodness of his conduct. He did not dare to, out of fear of Salah al-Din. Then Salah al-Din granted Irbil to Muzaffar al-Din, and added to it Shahrazur and its districts, Darband Qurabaqli and Banu Qufchaq, in exchange for Harran and Edessa {cite:kamil-ibn-al-athir p. 199}.

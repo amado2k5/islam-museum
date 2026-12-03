@@ -2,13 +2,12 @@
 id: person/mindful-muslimah
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/mindful-muslimah.md}
+translators: []
 ---
-# Muslim Al-Wa'i
+# Mindful Muslimah
 
-## Ringkasan
-Muslima Al-Mindiyah adalah seorang guru dan pelatih pernikahan yang sepenuhnya bekerja dengan nama umum ini. Posisinya menggambarkannya sebagai pemimpin komunitas, pembicara internasional, pendidik, dan mentor yang telah bekerja sebagai administrator dan konsultan di sistem pendidikan Amerika Serikat dan Dubai. {cite:mindful-muslimah-website}
+## Summary
+Mindful Muslimah is an educator and marriage coach who works entirely under this public name. Her website describes a community leader, international speaker, educator and mentor who has worked as an administrator and consultant in education systems in the United States and Dubai. {cite:mindful-muslimah-website}
 
-## Podcast dan Sekolah
-Dia adalah pendiri Islamic Mindfulness School dan pembawa acara podcast "Conscious Muslim Speaks to Them." Deskripsi saluran ini disajikan oleh pelatih pernikahan dengan pengalaman lebih dari 25 tahun dan ibu dari lima anak, membimbing wanita dan pria Muslim dalam berkencan dan menikah berdasarkan prinsip Islam. {cite:mindful-muslimah-website} {cite:toppodcast-mindful-muslimah-speaks}
+## Podcast and school
+She is the founder of the Muslim Mindfulness School and the host of the Mindful Muslimah Speaks podcast. The channel's own description presents a marriage coach with over 25 years of experience and a mother of five, guiding Muslim women and men through courtship and marriage on Islamic principles. {cite:mindful-muslimah-website} {cite:toppodcast-mindful-muslimah-speaks}

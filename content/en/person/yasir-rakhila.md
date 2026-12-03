@@ -2,13 +2,12 @@
 id: person/yasir-rakhila
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/yasir-rakhila.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Yasser, pelayan Al-Rashid, yang ditunjuk oleh Khalifah untuk memimpin Ja'far ibn Yahya {cite:muruj-al-dhahab p. 364-366}.
+Yasir, a servant of al-Rashid, whom the caliph appointed to take the head of Ja'far ibn Yahya {cite:muruj-al-dhahab p. 364-366}.
 
 ## The report
-Al-Mas'udi menceritakan bahwa Ja'far menyuruhnya kembali kepada Al-Rashid dan mengatakan bahwa ia telah melaksanakan apa yang diperintahkan. Jika ia menyesal, nyawanya akan berada di tangan Abdu. Yasser membawanya ke tenda Al-Rashid. Ketika ia mendengar kata-kata itu, "Bawa dia padaku atau aku akan membunuhmu sebelum dia," ia menutup matanya dan memukul lehernya {cite:muruj-al-dhahab p. 364-366}.
+al-Mas'udi reports that Ja'far told him to return to al-Rashid and tell him that he had carried out what he was ordered. If he regretted it, his life would be at the hands of a slave-girl. Yasir took him captive to the tent of al-Rashid. When he heard him say, "Bring him to me, or I will kill you before him", he blindfolded Ja'far and struck off his neck {cite:muruj-al-dhahab p. 364-366}.
 
-Kemudian Al-Rashid memerintahkan untuk memukul leher Yasser dan mengatakan bahwa ia tidak sanggup menatap pembunuh Jaafar {cite:muruj-al-dhahab p. 364-366}.
+Then al-Rashid ordered Yasir's own neck struck, and said that he could not bear to look at the killer of Ja'far {cite:muruj-al-dhahab p. 364-366}.

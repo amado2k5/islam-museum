@@ -2,17 +2,16 @@
 id: person/marwan-ibn-abi-al-janub
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/marwan-ibn-abi-al-janub.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
 ## Overview
-Marwan bin Abi al-Janab, seorang penyair yang disebutkan oleh sumber museum dalam sebuah pertemuan [[person/al-mutawakkil|Al-Mutawakkil]]. {cite:tarikh-khulafa-minhaj-1434 p.541-542}
+Marwan ibn Abi al-Janub, a poet whom the museum's sources mention at the assembly of [[person/al-mutawakkil|al-Mutawakkil]]. {cite:tarikh-khulafa-minhaj-1434 p.541-542}
 
-## Penghargaan
-Al-Suyuti menceritakan bahwa Al-Mutawakkil memberinya sebuah puisi beserta seratus dua puluh ribu lima puluh pakaian. Ia juga menceritakan bahwa ia membacakan sebuah bait tentang khalifah yang berarti ia takut menjadi tiran dan meminta agar hadiah ditahan. Al-Mutawakkil menjawab bahwa ia tidak akan mencegah hadiah-hadiah itu sampai kemurahan hatinya menguasainya. {cite:tarikh-khulafa-minhaj-1434 p.541-542}
+## The prize
+Al-Suyuti relates that al-Mutawakkil rewarded him for a poem with a hundred and twenty thousand, and fifty garments. He also relates that he said a verse about the caliph meaning that he feared he would become tyrannical, and asked that the gifts be withheld. Al-Mutawakkil answered that he would not withhold them until his generosity drowned him. {cite:tarikh-khulafa-minhaj-1434 p.541-542}
 
-## Di Al-Masoudi
-Al-Mas'udi mengatakan ia menulis bait-bait tentang sumpah setia yang disampaikan Al-Mutawakkil kepada ketiga putranya, dan berbicara kepada khalifah, berkata, "O sepuluh khalifah." {cite:muruj-al-dhahab p.519-520}
+## In al-Mas'udi
+Al-Mas'udi says that he composed verses on the oath of allegiance al-Mutawakkil gave to his three sons, and addressed the caliph as "O tenth of the caliphs". {cite:muruj-al-dhahab p.519-520}
 
-Tanggal lahir, kematian, dan garis keturunan lengkapnya memerlukan sumber tambahan.
+The date of his birth, his death and his full lineage need an additional source.

@@ -2,14 +2,13 @@
 id: person/al-nasir-ahmad-rasulid
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-nasir-ahmad-rasulid.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Raja Al-Nasir Ahmad bin Al-Ashraf, Ismail bin Al-Afdal Abbas, penguasa Yaman untuk putra-putra Nabi. {cite:shadharat-dhahab p. 190}
+Al-Malik al-Nasir Ahmad ibn al-Ashraf Isma'il ibn al-Afdal Abbas, lord of Yemen of the Banu Rasul. {cite:shadharat-dhahab p. 190}
 
-## Kebijaksanaan
-Ia menetap di Kerajaan setelah ayahnya pada tahun 803 H, dan peristiwa terjadi pada masanya. Ibn al-Imad menggambarkannya sebagai korup dan menindas. {cite:shadharat-dhahab p. 190}
+## His rule
+He established himself in the kingdom after his father in 803 AH, and events occurred in his time. Ibn al-Imad describes him as dissolute and oppressive. {cite:shadharat-dhahab p. 190}
 
-## Kematiannya
-Ibn al-Imad menceritakan dari Ibn Hajar bahwa ia meninggal karena sebuah petir jatuh di benteng kacanya; suaranya retak, ia jatuh sakit dan meninggal. Hal ini terjadi pada tanggal keenam belas dari pembekuan terakhir, tahun 827 H. Ibn al-Imad mengomentari sebuah ayat tentang petir: [[passage/quran-13-13|Thunder 13]]. {cite:shadharat-dhahab p. 190}
+## His death
+Ibn al-Imad relates from Ibn Hajar that he died because a thunderbolt fell on his fortress of glass; he was startled by its sound, fell ill and died. This happened on the sixteenth of Jumada al-Akhira 827 AH. Ibn al-Imad comments with a verse about thunderbolts: [[passage/quran-13-13|al-Ra'd 13]]. {cite:shadharat-dhahab p. 190}

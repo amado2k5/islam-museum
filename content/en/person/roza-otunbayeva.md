@@ -2,80 +2,79 @@
 id: person/roza-otunbayeva
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/roza-otunbayeva.md}
+translators: []
 ---
-## Ringkasan
-Rosa Otunbayeva (lahir 23 Agustus 1950) adalah seorang politikus dan diplomat Kyrgyz yang memimpin pemerintahan transisi negaranya setelah revolusi April 2010. Ia menjabat sebagai Presiden Kirgizstan dari 3 Juli 2010 hingga 1 Desember 2011, menjadi perempuan pertama yang memimpin sebuah negara di Asia Tengah. {cite:wikipedia-roza-otunbayeva-en} {cite:wikipedia-roza-otunbayeva-ur}
+## Summary
+Roza Otunbayeva (born 23 August 1950) is a Kyrgyz politician and diplomat who led her country's interim government after the April 2010 revolution and served as President of Kyrgyzstan from 3 July 2010 to 1 December 2011, the first woman head of state in Central Asia. {cite:wikipedia-roza-otunbayeva-en} {cite:wikipedia-roza-otunbayeva-ur}
 
-Dia adalah seorang filsuf berdasarkan latar belakang, dan sebelum menjalani transisi, dia pernah menjabat sebagai menteri luar negeri negaranya sebanyak tiga kali, menjadi duta besar pertama negaranya untuk Amerika Serikat, duta besar untuk Inggris, dan utusan PBB untuk Georgia. {cite:wikipedia-roza-otunbayeva-en}
+A philosopher by training, she had already been her country's foreign minister three times over, its first ambassador to the United States, its ambassador to Britain and a UN envoy to Georgia before she took charge of the transition. {cite:wikipedia-roza-otunbayeva-en}
 
-Sembilan belas bulan kekuasaannya membawa Kyrgyzstan dari revolusi melalui kekerasan etnis dan referendum konstitusional menuju apa yang disebut Britannica sebagai transfer kekuasaan damai pertama dalam sejarah negara itu. {cite:britannica-roza-otunbayeva}
+Her nineteen months in office carried Kyrgyzstan from revolution through ethnic violence and a constitutional referendum to what Britannica calls its first peaceful transfer of power. {cite:britannica-roza-otunbayeva}
 
-## Kehidupan Awal dan Pendidikan
-Rosa Isakovna Otunbayeva lahir pada 23 Agustus 1950 di Frunze, ibu kota Kirgizstan yang kini dikenal sebagai Bishkek, dari seorang ayah bernama Isaac Otunbayev, anggota Mahkamah Agung Republik Soviet Kirgizstan dari tahun 1967 hingga 1992, dan seorang ibu guru, Salika Danyarova. {cite:wikipedia-roza-otunbayeva-en} {cite:wikipedia-roza-otunbayeva-ur}
+## Early life and education
+Roza Isakovna Otunbayeva was born on 23 August 1950 at Frunze, the Kyrgyz capital now called Bishkek, to Isak Otunbayev, a member of the Kirghiz SSR's Supreme Court from 1967 to 1992, and Salika Daniyarova, a teacher. {cite:wikipedia-roza-otunbayeva-en} {cite:wikipedia-roza-otunbayeva-ur}
 
-Britannica menyatakan bahwa tempat kelahirannya adalah Osh; sementara tiga artikel dan Wikidata Frunze, yang mengikuti catatan ini, mencatat ketidaksepakatan tersebut. {cite:britannica-roza-otunbayeva} {cite:wikidata-roza-otunbayeva}
+Britannica gives her birthplace as Osh; the three Wikipedia articles and Wikidata give Frunze, which this record follows, and the variant is recorded. {cite:britannica-roza-otunbayeva} {cite:wikidata-roza-otunbayeva}
 
-Ia lulus dari Fakultas Filsafat di Universitas Negeri Moskow pada tahun 1972, dan pada tahun 1975 membela tesisnya sebagai kandidat ilmu pengetahuan, yang merupakan kritik terhadap perlakuan Frankfurt School of Marxis-Leninist dialektika. {cite:wikipedia-roza-otunbayeva-en}
+She graduated from the philosophy faculty of Moscow State University in 1972, and in 1975 defended her Candidate of Sciences dissertation, a critique of the Frankfurt School's treatments of Marxist-Leninist dialectics. {cite:wikipedia-roza-otunbayeva-en}
 
-Ia belajar filsafat di Universitas Nasional Kirgizstan dari tahun 1975 hingga 1981, hingga memimpin departemen tersebut sebelum bergabung dengan Partai Komunis pada tahun 1981. {cite:wikipedia-roza-otunbayeva-en} {cite:wikipedia-roza-otunbayeva-ur}
+She taught philosophy at Kyrgyz State National University from 1975 to 1981, rising to head of department, before entering Communist Party work in 1981. {cite:wikipedia-roza-otunbayeva-en} {cite:wikipedia-roza-otunbayeva-ur}
 
-## Perjalanan Soviet dan Diplomatik
-Pada tahun 1986, ia menjadi Wakil Perdana Menteri Republik Soviet Kirgizstan dan sekaligus Menteri Luar Negeri. Dari tahun 1989 hingga 1992, ia memimpin Komite UNESCO Uni Soviet dan menjabat sebagai Wakil Presiden Dewan Eksekutif UNESCO. {cite:wikipedia-roza-otunbayeva-en}
+## Soviet and diplomatic career
+In 1986 she became deputy chair of the Kirghiz SSR's Council of Ministers and concurrently its foreign minister, and from 1989 to 1992 she chaired the USSR's UNESCO committee and served as a vice-president of UNESCO's Executive Board. {cite:wikipedia-roza-otunbayeva-en}
 
-Catatan singkat Britannica tentang tahun-tahun ini justru menyebutkan bahwa layanan Sovietnya termasuk kedutaan di Malaysia, sebuah detail yang tidak disebutkan dalam artikel bahasa Inggris yang lebih panjang; mereka mencatat perbedaan tersebut tetapi tidak menyelesaikannya. {cite:britannica-roza-otunbayeva}
+Britannica's shorter account of these years instead describes her Soviet service as including an ambassadorship to Malaysia, a detail the longer English article does not carry; the difference is recorded rather than resolved. {cite:britannica-roza-otunbayeva}
 
-Setelah kemerdekaan, ia menjabat sebagai Menteri Luar Negeri dan Wakil Perdana Menteri Kyrgyzstan pada tahun 1992, kemudian menjadi duta besar pertama untuk Amerika Serikat dan Kanada dari tahun 1992 hingga 1994, kembali menjadi menteri luar negeri dari tahun 1994 hingga 1997, dan duta besar untuk Inggris dari tahun 1997 hingga 2002. {cite:wikipedia-roza-otunbayeva-en}
+After independence she served as Kyrgyzstan's foreign minister and deputy prime minister in 1992, then as its first ambassador to the United States and Canada from 1992 to 1994, foreign minister again from 1994 to 1997, and ambassador to the United Kingdom from 1997 to 2002. {cite:wikipedia-roza-otunbayeva-en}
 
-Dari tahun 2002 hingga 2004, ia menjabat sebagai Wakil Perwakilan Khusus Sekretaris Jenderal Perserikatan Bangsa-Bangsa di Georgia. {cite:wikipedia-roza-otunbayeva-en}
+From 2002 to 2004 she was the UN Secretary-General's Deputy Special Representative for Georgia. {cite:wikipedia-roza-otunbayeva-en}
 
-## Oposisi dan Revolusi Tulip
-Pada Desember 2004, ia ikut serta dalam pendirian gerakan Atagort dan memisahkan diri dari Presiden Askar Akayev, menuduhnya melakukan korupsi dan pilih kasih; pemerintahannya mencegah gerakannya untuk ikut serta dalam pemilihan 2005. {cite:wikipedia-roza-otunbayeva-en} {cite:britannica-roza-otunbayeva}
+## Opposition and the Tulip Revolution
+In December 2004 she co-founded the Ata-Jurt movement and broke with President Askar Akayev, accusing him of corruption and nepotism; his government blocked her movement from the 2005 elections. {cite:wikipedia-roza-otunbayeva-en} {cite:britannica-roza-otunbayeva}
 
-Setelah kejatuhan Akayev dalam Revolusi Tulip pada Maret 2005, ia menjabat sebagai Menteri Luar Negeri sementara, namun parlemen menolak menyetujui pengangkatannya, sehingga ia kehilangan jabatan tersebut dalam beberapa bulan. {cite:wikipedia-roza-otunbayeva-en} {cite:britannica-roza-otunbayeva}
+After Akayev's fall in the Tulip Revolution of March 2005 she served as acting foreign minister, but parliament refused to approve her appointment and she lost the post within months. {cite:wikipedia-roza-otunbayeva-en} {cite:britannica-roza-otunbayeva}
 
-Ia memenangkan kursi di parlemen (Gögurko Keniş) pada Desember 2007 sebagai kepala blok Sosial Demokrat dan memimpin oposisi parlemen dari 2008 hingga 2010. {cite:wikipedia-roza-otunbayeva-en}
+She won a seat in the Jogorku Kenesh in December 2007 at the head of the Social Democratic bloc and led the parliamentary opposition from 2008 to 2010. {cite:wikipedia-roza-otunbayeva-en}
 
-## Revolusi April dan Pemerintahan Transisi
-Pada 7 April 2010, setelah kerusuhan berdarah di mana artikel Arab mencatat lebih dari enam puluh tewas, oposisi memilihnya untuk memimpin pemerintahan transisi; Presiden Gurbanbek Bakayev melarikan diri, mengundurkan diri, dan pergi melalui Kazakhstan ke Minsk. {cite:wikipedia-roza-otunbayeva-en} {cite:wikipedia-roza-otunbayeva-ar}
+## The April Revolution and the interim presidency
+On 7 April 2010, after bloody unrest in which the Arabic article counts more than sixty dead, the opposition chose Otunbayeva to head an interim government; President Kurmanbek Bakiyev fled and resigned, leaving via Kazakhstan for Minsk. {cite:wikipedia-roza-otunbayeva-en} {cite:wikipedia-roza-otunbayeva-ar}
 
-Ia mengumumkan bahwa pemerintahannya akan membubarkan parlemen, merancang konstitusi baru, dan mengadakan pemilihan demokratis, berjanji tidak akan mengulangi kesalahan Baqayev. {cite:wikipedia-roza-otunbayeva-ar}
+She announced that her government would dissolve parliament, prepare a new constitution and hold democratic elections, vowing not to repeat Bakiyev's mistakes. {cite:wikipedia-roza-otunbayeva-ar}
 
-Dalam referendum konstitusional, lebih dari 90 persen menyetujui, Kirgizstan menjadi republik parlementer, dan pada 3 Juli 2010, ia dilantik sebagai presiden untuk sisa masa transisi, namun konstitusi baru mencegahnya mencalonkan diri dalam pemilihan 2011. {cite:wikipedia-roza-otunbayeva-en}
+A constitutional referendum, passed with more than 90 per cent support, turned Kyrgyzstan into a parliamentary republic, and on 3 July 2010 she was sworn in as president for the remainder of the transition, barred by the new constitution from standing in the 2011 election. {cite:wikipedia-roza-otunbayeva-en}
 
-Masa jabatannya berakhir pada 1 Desember 2011 — satu bagian dalam artikel berbahasa Inggris menyebutkan 31 Desember, tetapi editorialnya, artikel Urdu, dan Britannica semuanya mendukung 1 Desember — pengunduran dirinya setelah terpilihnya Almazbek Atambayev, menurut Britannica, merupakan transfer kekuasaan damai pertama di Kyrgyzstan. {cite:wikipedia-roza-otunbayeva-en} {cite:wikipedia-roza-otunbayeva-ur} {cite:britannica-roza-otunbayeva}
+Her term ended on 1 December 2011 — one passage in the English article's body gives 31 December, but its lead, the Urdu article and Britannica all support 1 December — and her stepping down after Almazbek Atambayev's election was, in Britannica's words, Kyrgyzstan's first peaceful transfer of power. {cite:wikipedia-roza-otunbayeva-en} {cite:wikipedia-roza-otunbayeva-ur} {cite:britannica-roza-otunbayeva}
 
-## Kekerasan Juni 2010 dan penyelidikan terhadapnya
-Beberapa minggu sebelum pelantikannya, kekerasan etnis antara orang Kyrgyz dan Uzbek di selatan menewaskan lebih dari 400 orang dan menghancurkan ribuan rumah. {cite:wikipedia-roza-otunbayeva-en}
+## The June 2010 violence and its inquiries
+Weeks before her swearing-in, ethnic violence between Kyrgyz and Uzbeks in the south killed more than 400 people and destroyed thousands of homes. {cite:wikipedia-roza-otunbayeva-en}
 
-Komisi Penyelidikan Internasional yang dipimpin oleh Kimo Kilgoonen mengutuk pemerintah interimnya atas ketidakaktifan dan kegagalan melindungi penduduk, dan Amnesty International mengkritik respons otoritas; pada Mei 2011, pemerintahnya menolak kesimpulan komisi bahwa kejahatan terhadap kemanusiaan telah dilakukan. {cite:wikipedia-roza-otunbayeva-en}
+The international inquiry commission led by Kimmo Kiljunen condemned her provisional government for inaction and for failing to protect the population, and Amnesty International criticised the authorities' response; in May 2011 her government rejected the commission's conclusion that crimes against humanity had been committed. {cite:wikipedia-roza-otunbayeva-en}
 
-Organisasi untuk Keamanan dan Kerja Sama di Eropa merekam kesaksian yang menggambarkan kekerasan sistematis terhadap lingkungan Uzbek, dan kasus aktivis Azim Jan Askarov terus mendapat kritik: Askarov mengklaim di pengadilan bahwa ia dihukum atas perintah langsung dari Otunbayeva, dan mantan Jaksa Agung Qobat Bek Beybulov mengatakan kepada penyidik bahwa kasus tersebut dipolitisasi dan dipimpin olehnya. Pada 31 Maret 2016, Komite Hak Asasi Manusia PBB menyimpulkan bahwa pelanggaran terhadap Kovenan Internasional tentang Hak Sipil dan Politik terjadi dalam kasusnya, termasuk penyiksaan dan pelanggaran persidangan yang adil — semua tersebut dikutip di sini sesuai dengan artikel tersebut. {cite:wikipedia-roza-otunbayeva-en}
+The OSCE recorded statements describing systematic violence against Uzbek neighbourhoods, and the case of the activist Azimjon Askarov drew sustained criticism: Askarov claimed in court that he had been convicted on Otunbayeva's direct order, the former prosecutor general Kubatbek Baibolov told investigators the case was politically motivated and directed by her, and on 31 March 2016 the UN Human Rights Committee found violations of the International Covenant on Civil and Political Rights in his case, including torture and fair-trial breaches — all of it carried here as the article attributes it. {cite:wikipedia-roza-otunbayeva-en}
 
-Artikel tersebut juga mencatat penangkapan pendukung Bariktabasov pada 5 Agustus 2010, bersama dengan laporan yang dikaitkan dengan penyiksaan, dan tuduhan Kamshibek Tashiyev terhadap kepala keamanan terkait serangan terhadap rumahnya. {cite:wikipedia-roza-otunbayeva-en}
+The article likewise records the arrests of the Baryktabasov supporters on 5 August 2010 with attributed reports of torture, and Kamchybek Tashiev's accusation against her security chief over an attack on his house. {cite:wikipedia-roza-otunbayeva-en}
 
-Sebaliknya, Britannica mengakui bahwa negara ini sebagian besar telah meredam kerusuhan dan mengembalikan stabilitas negara. {cite:britannica-roza-otunbayeva}
+Against this, Britannica credits her with having largely quelled the unrest and brought stability to the country. {cite:britannica-roza-otunbayeva}
 
-## Setelah Masa Kepresidenan
-Pada Januari 2012, ia mendirikan Rosa Otunbayeva Initiative, sebuah organisasi yang bergerak di bidang pendidikan dan pembangunan. {cite:wikipedia-roza-otunbayeva-en}
+## After the presidency
+In January 2012 she founded the Roza Otunbayeva Initiative, a foundation working on education and development. {cite:wikipedia-roza-otunbayeva-en}
 
-Pada tahun 2022, ia menjadi Perwakilan Khusus Sekretaris Jenderal PBB di Afghanistan dan Kepala Misi Bantuan Perserikatan Bangsa-Bangsa di sana, sebuah layanan yang artikel berbahasa Inggris bertanggal hingga 2025; artikel dalam bahasa Urdu masih membahas dirinya dalam waktu sekarang. {cite:wikipedia-roza-otunbayeva-en} {cite:wikipedia-roza-otunbayeva-ur}
+In 2022 she became the UN Secretary-General's Special Representative for Afghanistan and head of the UN Assistance Mission in Afghanistan, a service the English article dates to 2025; the Urdu article still speaks of it in the present tense. {cite:wikipedia-roza-otunbayeva-en} {cite:wikipedia-roza-otunbayeva-ur}
 
-Penghargaannya termasuk American International Women of Courage Award pada tahun 2011, French Legion of Honor dengan pangkat Komandan, Order of the Mongolian Polar Star, dan tempat di daftar 150 wanita paling berpengaruh di Newsweek dan The Daily Beast pada tahun 2011. {cite:wikipedia-roza-otunbayeva-en}
+Her honours include the United States' International Women of Courage Award in 2011, commandership of the French Légion d'honneur, Mongolia's Order of the Polar Star, and a place in Newsweek and The Daily Beast's 2011 list of 150 influential women. {cite:wikipedia-roza-otunbayeva-en}
 
-## Posisi dan Kritik
-Posisi dan putusan dalam bagian ini adalah keputusan dari sumber yang dikutip, yang dikutip sebagai putusan mereka, bukan milik museum.
+## Positions and criticism
+The positions and judgements in this section are those of the cited sources, reported as theirs; they are not the museum's verdict.
 
-Britannica menilai bahwa mereka telah menstabilkan negara yang sedang krisis dan mengawasi transfer kekuasaan damai pertamanya, sementara catatan artikel berbahasa Inggris yang lebih panjang menekankan kegagalan yang dikaitkan dengan pemerintahannya pada Juni 2010 dan dalam kasus Askarov yang disajikan di atas. {cite:britannica-roza-otunbayeva} {cite:wikipedia-roza-otunbayeva-en}
+Britannica's assessment is that she stabilised a country in crisis and presided over its first peaceful transfer of power, while the English article's longer record emphasises the failures attributed to her government in June 2010 and in the Askarov case, set out above. {cite:britannica-roza-otunbayeva} {cite:wikipedia-roza-otunbayeva-en}
 
-## Iman dan rasa memiliki
-Tidak ada artikel yang ditinjau yang menyebutkan agama Rosa Otunbayeva, dan satu-satunya klaim Wikidata tentang agama tentang hal itu adalah satu bukti struktural kepatuhan. {cite:wikipedia-roza-otunbayeva-en} {cite:wikidata-roza-otunbayeva}
+## Belief and affiliation
+No article consulted names any religion for Roza Otunbayeva, and Wikidata's only religion claim for her is a single structured assertion of agnosticism. {cite:wikipedia-roza-otunbayeva-en} {cite:wikidata-roza-otunbayeva}
 
-Satu klaim struktural tunggal bukanlah bukti atas aturan jalan ini, dan pembentukannya dalam filsafat Marxis Soviet adalah sebuah biografi, bukan kesaksian atas keyakinan ke arah manapun; oleh karena itu, keyakinannya tercatat dalam pernyataan sebagai "tidak diketahui." {cite:wikidata-roza-otunbayeva}
+One structured-data claim cannot support a faith segment under this lane's rules, and her formation in Soviet Marxist philosophy is biography rather than an attestation of belief either way; her faith is recorded as unknown in the data. {cite:wikidata-roza-otunbayeva}
 
 ## Personal life
-Otunbayeva telah bercerai dan memiliki dua putra, serta fasih berbahasa Kirgizz, Rusia, Inggris, Jerman, dan Prancis. {cite:wikipedia-roza-otunbayeva-en} {cite:wikipedia-roza-otunbayeva-ur}
+Otunbayeva is divorced and has two children, and she is fluent in Kyrgyz, Russian, English, German and French. {cite:wikipedia-roza-otunbayeva-en} {cite:wikipedia-roza-otunbayeva-ur}
 
-## Referensi
-Sumber untuk catatan ini adalah artikel Wikipedia bahasa Inggris "Roza Otunbayeva" (ulasan 1378243999), artikel Wikipedia Arab "Roza Otunbayeva" (ulasan 76473823), artikel Wikipedia Urdu "Rosa Otunbayeva" (ulasan 10977772), entri Ensiklopedia Britannica "Roza Otunbayeva" (awalnya diterbitkan 24 Juni 2010), dan item Q485136 Wikidata, semuanya terdaftar sebagai entitas sumber dalam data museum dan diverifikasi pada 25 Oktober 2026.
+## References
+The sources for this record are the English Wikipedia article "Roza Otunbayeva" (revision 1378243999), the Arabic Wikipedia article «روزا أوتونباييفا» (revision 76473823), the Urdu Wikipedia article «روزا اوتونبایوا» (revision 10977772), Encyclopaedia Britannica's entry "Roza Otunbayeva" (first published 24 June 2010), and Wikidata item Q485136, all registered as source entities in the museum's data and checked on 25 October 2026.

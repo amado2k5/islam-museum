@@ -2,16 +2,15 @@
 id: concept/wasl-al-bahrayn
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/wasl-al-bahrayn.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Al-Mas'udi menampilkan upaya lama untuk menghubungkan Laut Qalzam (Merah) dengan Laut Mediterania, yang tidak terwujud. {cite:muruj-al-dhahab p.558}
+## Overview
+Al-Masudi presents old attempts to join the Red Sea (the Qulzum) with the Roman Sea (the Mediterranean), which were never completed. {cite:muruj-al-dhahab p.558}
 
-## Upaya Kaisar Romawi
-Ia mengatakan bahwa beberapa raja Romawi menggali jalan di antara laut namun tidak menemukannya, karena tingginya Qalzam dan permukaan rendah Laut Romawi. Lokasi penggaliannya dikenal sebagai ekor Buaya dekat kota Qalizm. Ia juga menggali teluk lain dekat Tinis dan Damietta, yang dikenal sebagai Al-Zabr dan Al-Khabiyya, dari mana kapal-kapal biasa masuk dan kemudian menghilang seiring waktu. {cite:muruj-al-dhahab p.558}
+## A Roman king's attempt
+He says that one of the Roman kings dug a channel between the two seas and did not succeed, because the Qulzum was higher and the Roman sea lower. The place of his digging is known as "the crocodile's tail" near the city of Qulzum. He also dug another gulf near Tinnis and Damietta known as al-Zabr and al-Khabiyya, through which ships used to enter, until it was filled in over the passage of ages. {cite:muruj-al-dhahab p.558}
 
-## Al-Rashid dan Amr ibn al-As
-Al-Mas'udi menyebutkan bahwa Al-Rashid mencapai Bahrain tetapi tidak diberikan distribusi air Nil, lalu ia menyeberanginya dari daerah Farma dan Tanis. Yahya ibn Khalid memberitahunya bahwa orang Romawi menculik orang-orang dari Masjid Suci dan Tawaf karena perahu mereka mencapai Laut Hijaz, sehingga ia menolak. {cite:muruj-al-dhahab p.558}
+## Harun and Amr ibn al-As
+Al-Masudi mentions that al-Rashid tried to join the two seas, but the division of the Nile's water did not allow it for him. Then he tried it from the direction of al-Farama and Tinnis. Yahya ibn Khalid told him that the Romans would snatch people from the Sacred Mosque and the circumambulation, because their ships would reach the sea of the Hijaz, and so he refrained. {cite:muruj-al-dhahab p.558}
 
-Diceritakan bahwa Amr ibn al-As bermaksud demikian saat ia berada di Mesir, sehingga Umar ibn al-Khattab mencegahnya karena alasan yang sama. {cite:muruj-al-dhahab p.558}
+He relates that Amr ibn al-As attempted it when he was in Egypt, and that Umar ibn al-Khattab forbade him for the same reason. {cite:muruj-al-dhahab p.558}

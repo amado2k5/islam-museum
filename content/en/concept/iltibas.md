@@ -2,17 +2,16 @@
 id: concept/iltibas
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/iltibas.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Definisi
-Ambiguitas dalam bahasa berasal dari kebingungan, yang berarti kebingungan, dan datang dengan makna keraguan atau kebingungan. Dikatakan bahwa materi menjadi membingungkan atau menjadi membingungkan, artinya menjadi membingungkan dan membingungkan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3282}
-Beberapa ahli hukum menyamakan istilah 'kebingungan' dan 'al-tabab' (ambiguitas), sementara orang Malik menggunakan istilah 'al-attubah' (kebingungan), sementara yang lain menggunakan istilah 'kecurigaan' dan 'sukbak' (keraguan). {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3282}
+## Definition
+Iltibas in the lexical sense is mixing, and also resemblance and perplexity; one says that a matter became confused for him, meaning it was unclear. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3282}
+Some jurists treat it as the same as ishtibah; the Malikis alone use the word iltibas, while others mostly use ishtibah or shakk. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3282}
 
-## Kesimpulan Keseluruhan
-Putusan tentang kebingungan bervariasi tergantung konteksnya. Jika yang sah dan yang tidak sah disalahartikan, aspek larangan lebih disukai sebagai tindakan pencegahan, seperti jika seorang wanita non-mahram bingung tentang saudara perempuannya untuk menyusui, dan keduanya dilarang bersama-sama, dan demikian juga jika almarhum bingung. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3283}
-Dan siapa pun yang bingung oleh qibla itu bertanya, berusaha, dan berusaha berhati-hati; jika itu disembunyikan, ia memilih untuk berdoa. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3283}
-Menurut mayoritas ahli hukum, jika air murni disalahartikan dengan air yang tidak murni, atau jika peralatan atau pakaian menjadi bingung, seseorang harus melakukan ijtihad dan mencari penyucian, meskipun menurut beberapa Hanafi lebih baik memurnikan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3283}
+## Ruling
+The ruling depends on what is confused. When the lawful is mixed with the forbidden, the forbidden side is preferred as a precaution: a stranger woman confused with a sister by nursing makes both forbidden, and so does a slaughtered animal confused with carrion. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3283}
+When the qibla is unclear, one asks, searches and reasons; if it cannot be known, one chooses and prays. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3283}
+Most jurists hold that when clean water is confused with unclean water, or vessels or clothes are confused, one searches and reasons; some Hanafis held the cleanness the stronger view. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3283}
 
-## Lokasi Pencarian
-Rincian aturan ambiguitas dan istilah terkait dalam istilah tersebut (kebingungan). {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3283}
+## See also
+The detailed rules and related terms are in the entry on ishtibah (اشتباه). {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3283}

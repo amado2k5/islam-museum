@@ -2,23 +2,22 @@
 id: person/kabiru-gombe
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/kabiru-gombe.md}
+translators: []
 ---
 
-# Mohammed Kabir Harouna
+# Kabiru Gombe
 
-Mohammed Kabir Haruna, yang dikenal sebagai Kabiru Gombe, adalah seorang cendekiawan dan misionaris Nigeria dari Yamalto/Diba di Negara Bagian Gombe {cite:wikipedia-kabiru-gombe-en}. Ia memulai sejak kecil di kelompok bantuan pemuda yang berafiliasi dengan Kelompok Penghapusan Inovasi dan Pendirian Sunnah (Izala) — ia menghafal Al-Qur'an dan menerima pendidikan di Gombi, kemudian melakukan perjalanan ke Arab Saudi untuk studi lanjutan — dan menjadi sekretaris jenderal nasional kelompok tersebut pada Desember 2011 {cite:wikipedia-kabiru-gombe-en}.
+Muhammad Kabir Haruna, popularly known as Kabiru Gombe, is a Nigerian scholar and preacher from Yamaltu/Deba in Gombe State {cite:wikipedia-kabiru-gombe-en}. He began as a youth in the first-aid group of the Izala Society — memorising the Qur'an and studying in Gombe before travelling to Saudi Arabia for further study — and in December 2011 he became the society's National Secretary General {cite:wikipedia-kabiru-gombe-en}.
 
-## Undangan
+## Preaching
 
-Gombe mengadakan interpretasi Ramadan tahunan dan tur khotbah di Nigeria, negara tetangga, dan Inggris, dengan pelajaran khusus yang membahas isu keluarga dan perempuan {cite:wikipedia-kabiru-gombe-en}. Ia adalah salah satu kritikus paling menonjol terhadap apa yang dianggap sesat oleh Salafisme, dan sikapnya tegas menentang Sufisme—terutama Tijaniyya—serta Syiah. Mereka yang disebut berpengaruh dalam artikel tersebut adalah: Malik ibn Anas dan Abu Bakr Gumi {cite:wikipedia-kabiru-gombe-en}. Sumber yang digunakan untuk tahun kelahirannya bervariasi: infobox artikel bahasa Inggris dan Wikidata mencantumkan 1 Juni 1969, sementara artikel Hausa sama sekali tidak menyebutkan tanggal, dan daftar tunggu menyebutkan 1968; tanggal yang diadopsi dicatat dengan pernyataan lemah di log data {cite:wikipedia-kabiru-gombe-en} {cite:wikidata-kabiru-gombe}.
+Gombe delivers an annual Ramadan tafsir and preaches across Nigeria, neighbouring countries and the United Kingdom, with sermons often addressing family and women's affairs {cite:wikipedia-kabiru-gombe-en}. He is a prominent critic of what Salafism counts as innovation, with a strong stance against Sufism — notably the Tijaniyya — and against Shi'ism; the article names Malik ibn Anas and Abubakar Gumi among his influences {cite:wikipedia-kabiru-gombe-en}. The sources used differ on his birth year: the English infobox and Wikidata give 1 June 1969, the Hausa article gives no date at all, and this lane's queue had said 1968; the data record keeps 1969 with the weakness stated {cite:wikipedia-kabiru-gombe-en} {cite:wikidata-kabiru-gombe}.
 
-## Afiliasi menurut sumber
+## Affiliation, as the sources attest it
 
-Artikel berbahasa Inggris menggambarkannya sebagai orang yang naik dalam Azala, menyebut kelompok itu "gerakan Salafi terbesar di Nigeria," yang merupakan afiliasi gerakan, bukan nama sekte; sekte ini hanya muncul dalam satu keluarga struktural: infobox mencantumkan afiliasinya sebagai "Sunni," doktrinnya sebagai "Maliki" tanpa rujukan, dan Wikidata cukup dengan "Islam." {cite:wikipedia-kabiru-gombe-en} {cite:wikidata-kabiru-gombe}. Oleh karena itu, catatan museum menyimpan doktrinnya tetap tidak diketahui, yang menjadi tonggak bagi pengambil keputusan, dan pembacaan Maliki tetap tercatat dalam catatan catatan.
+The English article's text places the man inside the Izala movement and calls the society "the largest Salafiyyah movement in Nigeria" — a movement affiliation, not the naming of a school. A school appears only inside one structured family: the uncited infobox gives his denomination as Sunni and his jurisprudence as Maliki, and Wikidata records Islam only {cite:wikipedia-kabiru-gombe-en} {cite:wikidata-kabiru-gombe}. The museum's data record therefore leaves his school unknown, flagged for the founder, with the Maliki infobox reading preserved in the record's note.
 
 ## Sources
 
-- Entitas sumber yang disebutkan di atas, terdaftar di `data/source/`.
-- Setiap ulasan artikel ini bertanggal dan menyebutkan sumber yang mengubah setiap insiden.
+- The defined source entities cited above, recorded in `data/source/`.
+- Revisions of this article must be dated, and must name the source that changed each fact.

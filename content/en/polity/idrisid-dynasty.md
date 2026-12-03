@@ -2,17 +2,16 @@
 id: polity/idrisid-dynasty
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/polity/idrisid-dynasty.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Negara Idriyah di Maghreb jauh, yang menurut Ibn Khaldun adalah negara pertama yang didirikan oleh Alawit di Maroko. Negara ini dimulai pada tahun 172 H (789 M) dengan sumpah setia kepada Idris ibn Abdullah ibn al-Hasan dalam semalam. Pernyataan tersebut mencatat akhir sekitar tahun 375 H (985 M). {cite:tarikh-ibn-khaldun-ibar}
+## Overview
+The Idrisid state in the far Maghrib, which Ibn Khaldun regards as the first state founded by the Alawids in the Maghrib. It began in 172 AH (789 CE), when Idris ibn Abd Allah ibn al-Hasan was given the oath of allegiance in Walila. The data date its end roughly to 375 AH (985 CE). {cite:tarikh-ibn-khaldun-ibar}
 
-## Pendirian dan pembagian
-Idris mencari perlindungan di Walila, yang bersumpah setia kepadanya. Putranya Muhammad membagi urusan di antara anak-anaknya, sehingga Ghamara, Rif, dan Nkour memiliki bagian di dalamnya. {cite:tarikh-ibn-khaldun-ibar}
+## Founding and division
+Idris sought refuge in Walila, and the Berbers gave him their allegiance. His son Muhammad divided the territories among his sons, and Ghumara, al-Rif and Nukur had shares of them. {cite:tarikh-ibn-khaldun-ibar}
 
-## Perang dan Mundur
-Negara mereka melawan Aghlabid dan Ubaydid. Musa ibn Abi al-Afiyyah kemudian memberontak dan mengusir mereka dari Fez pada tahun 313 H ke pegunungan Ghamara dan Hajar al-Nasr, benteng mereka. {cite:tarikh-ibn-khaldun-ibar}
+## Wars and decline
+Their state fought the Aghlabids and the Fatimids. Then Musa ibn Abi al-Afiya arose and drove them out of Fez in 313 AH to the mountains of Ghumara and Hajar al-Nasr, their stronghold. {cite:tarikh-ibn-khaldun-ibar}
 
-## Urusan terakhir mereka
-Abu al-'Aysh ibn Idris, kemudian al-Hasan ibn Kanun, bersumpah setia kepada al-Nasir al-Umayyad dan mengalahkan pasukan al-Hakam pada tahun 362 H. Hingga Ghalib ibn Abd al-Rahman mengusir mereka ke Timur, dan al-Hasan tewas saat kembali ke Maghreb. Kerajaan mereka berakhir kecuali kembalinya Banu Hamoud dari mereka ke Ceuta dan Tangier. {cite:tarikh-ibn-khaldun-ibar}
+## Their last days
+Abu al-'Ish ibn Idris rose among them, and then al-Hasan ibn Kanun, on the allegiance to the Umayyad al-Nasir, and defeated the army of al-Hakam in 362 AH. Ghalib ibn Abd al-Rahman then drove them out to the east, and al-Hasan was killed on his return to the Maghrib. Their rule died out, except for the return of the Banu Hammud among them in Ceuta and Tangier. {cite:tarikh-ibn-khaldun-ibar}

@@ -2,21 +2,20 @@
 id: concept/yasmin
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/yasmin.md}
+translators: [ai]
 ---
 
-## Alam dan Temperamen
-Tipe putih lebih panas dari kuning, dan kuning lebih panas dari ungu. Secara keseluruhan, menurut buku ini panas dan kering dengan derajat kedua. {cite:canon-ibn-sina-print-v1 p.511}
+## Nature and temperament
+The white kind is hotter than the yellow, and the yellow hotter than the purple. Taken as a whole, it is hot and dry in the second degree, the book says. {cite:canon-ibn-sina-print-v1 p.511}
 
 ## Properties
-Melarutkan campuran. Minyaknya bermanfaat bagi lansia saat digunakan. {cite:canon-ibn-sina-print-v1 p.512}
+It dissolves the humours. Its oil benefits the elderly when applied. {cite:canon-ibn-sina-print-v1 p.512}
 
-## Dekorasi
-Mencuci wajah dengan freckles di kamar mandi, baik basah maupun kering, menghilangkan bintik-bintik bintik. Buku ini menambahkan bahwa baunya yang sering menyebabkan kulit menguning, klaim yang telah dicatat seperti yang disebutkan. {cite:canon-ibn-sina-print-v1 p.512}
+## Adornment
+Washing the face with it in the bath, wet or dry, removes freckles. The book adds that frequent smelling of it produces yellowness of the complexion, a claim recorded as stated. {cite:canon-ibn-sina-print-v1 p.512}
 
 ## Joints
-Minyaknya membantu mengobati flu saraf. Sisa garis menjadi buram dalam teks dan telah dihapus. {cite:canon-ibn-sina-print-v1 p.512}
+Its oil helps the cold diseases of the nerves. The rest of the line is garbled in the text and is left out. {cite:canon-ibn-sina-print-v1 p.512}
 
-## Kepala
-Baunya menyebabkan sakit kepala, tetapi menurut buku itu menghilangkan sakit kepala panas saat tercium baunya. {cite:canon-ibn-sina-print-v1 p.512}
+## Head
+Its smell causes headache, yet it dissolves the headache of hot origin when it is smelled, the book says. {cite:canon-ibn-sina-print-v1 p.512}

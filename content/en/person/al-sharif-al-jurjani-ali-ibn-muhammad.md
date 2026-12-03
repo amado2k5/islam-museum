@@ -2,14 +2,13 @@
 id: person/al-sharif-al-jurjani-ali-ibn-muhammad
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-sharif-al-jurjani-ali-ibn-muhammad.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Ali ibn Muhammad ibn Ali al-Jurjani, yang dikenal sebagai al-Sharif, adalah seorang cendekiawan filsafat, logika, teologi, dan retorika. Ia lahir di Tajo pada tahun 740 H (1340 M) dan meninggal pada tahun 816 H (1413 M), menurut "Ensiklopedia Sarjana dan Tokoh Sastra Terkemuka." {cite:mawsuat-a3lam-ulama-adaba}
+Ali ibn Muhammad ibn Ali al-Jurjani, known as al-Sharif, a scholar of philosophy, logic, theology and rhetoric. He was born in Taju in 740 AH (1340 CE) and died in 816 AH (1413 CE), according to the "Encyclopaedia of Notable Scholars and Men of Letters". {cite:mawsuat-a3lam-ulama-adaba}
 
-## Catatan untuk Peneliti
-- Karya-karyanya, guru, dan murid-muridnya membutuhkan sumber daya tambahan.
+## Notes for researchers
+- His works, teachers and pupils need an additional source.
 
 ## In the Biblissima authority file
-Berkas referensi Alkitab Prancis mencatat orang ini dengan pengenal Q16861 sebagai 'Ali ibn Muhammad al-Khurjani (1339?-1413),' dan angka tersebut mencakup tahun lahir dan kematian sebagaimana disebutkan dalam berkas. {cite:biblissima Q16861}
+The French Biblissima authority file records this person under the identifier Q16861 with the name form «ʿAlī ibn Muḥammad al- Ǧurǧānī (1339?-1413)», the form including the years of birth and death as the file gives them. {cite:biblissima Q16861}

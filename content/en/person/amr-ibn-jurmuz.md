@@ -2,13 +2,12 @@
 id: person/amr-ibn-jurmuz
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/amr-ibn-jurmuz.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Amr ibn Jariz al-Tamimi, pria yang membunuh al-Zubayr ibn al-Awwam di Wadi al-Saba'. {cite:muruj-al-dhahab p.657}
+Amr ibn Jurmuz al-Tamimi, the man who killed al-Zubayr ibn al-Awwam at Wadi al-Siba'. {cite:muruj-al-dhahab p.657}
 
 ## The report
-Al-Mas'udi menceritakan bahwa Al-Zubair turun untuk berdoa, dan Amr berkata kepadanya: "Apakah engkau akan memberiku keselamatan atau aku yang memberimu keselamatanku?" Al-Zubair memberinya keselamatan, sehingga ia membunuhnya saat berdoa. Kemudian ia datang kepada Ali dengan pedang, cincin, dan kepalanya. {cite:muruj-al-dhahab p.657}
+Al-Mas'udi relates that al-Zubayr went down to pray, and Amr said to him: "Will you grant me safety or shall I grant you?" Al-Zubayr granted him safety, and he killed him in the prayer. Then he came to Ali with his sword, his ring and his head. {cite:muruj-al-dhahab p.657}
 
-Al-Mas'udi mengatakan bahwa Ali mengatakan sesuatu tentang pedang itu lalu berkata: "Bertarunglah dengan putra al-Safiyyah dalam api." Ia juga mengatakan bahwa Amr membacakan bait-bait dalam hatinya, menyesali apa yang telah dilakukannya. Semua ini menurut catatan al-Mas'udi. {cite:muruj-al-dhahab p.657}
+Al-Mas'udi says that Ali said something about the sword and then said: "The killer of the son of Safiyya is in the fire." He also says that Amr said verses to himself, regretting what he had done. All of this is according to al-Mas'udi's report. {cite:muruj-al-dhahab p.657}

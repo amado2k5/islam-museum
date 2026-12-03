@@ -2,10 +2,9 @@
 id: concept/alamat-al-zukam-wa-al-nazla
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/alamat-al-zukam-wa-al-nazla.md}
+translators: [ai]
 ---
-## Tanda Orang Panas
-Tanda air liur tajam dan panas, jika bernasal, adalah kemerahan pada wajah dan mata, daun aliran terbakar, dan distorsi limpa saat disentuh; demam bisa terjadi dan tidak memberikan manfaat. Jika dari tenggorokan, intensitas yang masuk ke tenggorokan, intensitas rasa terbakar dan tipisnya, bersama dengan peradangan {cite:canon-ibn-sina-print-v2 p.242}
-## Cold Mark
-Tanda flu turun adalah aliran dingin jika berada di hidung, menggelitik hidung dengan dahi yang membesar, penyumbatan kuat, dan suara hidung. Ketebalan zat dapat terlihat jika mengarah ke tenggorokan. Dinginnya tangkapan ikan, putihnya, dan manfaat demam jika terjadi {cite:canon-ibn-sina-print-v2 p.242}
+## The sign of the hot one
+The sign of the acute hot nazla, if nasal, is redness of the face and eyes, the burning and thinness of the flow and its heat to the touch; a fever may occur with it and brings no benefit. If it is of the throat, then the severity of what descends to the throat, the intensity of its burning and thinness, together with inflammation {cite:canon-ibn-sina-print-v2 p.242}
+## The sign of the cold one
+The sign of the cold nazla is the coldness of the flow if it is in the nose, tickling in the nose with a stretching of the forehead, a strong occlusion and nasal voice, and the thickness of the matter may betray it; if it is toward the throat, then the coldness of what is hawked up, its whiteness, and the benefit from a fever if one occurs {cite:canon-ibn-sina-print-v2 p.242}

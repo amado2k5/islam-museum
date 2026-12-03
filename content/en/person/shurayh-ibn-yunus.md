@@ -2,24 +2,24 @@
 id: person/shurayh-ibn-yunus
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-status: {review: draft}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/shurayh-ibn-yunus.md}
+translators: ["Claude Code, claude-fable-5-2, translation"]
+status: { review: draft }
+provenance: { generated_by: "Claude Code", model: claude-fable-5-2, run: microsd-books-b42, source: "حلية الأولياء (دار الكتب العلمية 1988) 10/113-115" }
 ---
-## Ringkasan
-Abu al-Harith Shurayh ibn Yunus. Ia adalah biografi dari [[person/abu-nuaym-al-asbahani-ahmad|Abu Naeem]] Pada bagian kesepuluh "[[work/hilyat-al-awliya|Ornamen para santo]]" (Biografi 468), menggambarkannya sebagai salah satu yang terkenal atas pencapaiannya dalam ibadah dan perbudakan, serta bahwa tata krama mulia dipelajari darinya, banyak tradisi agama dikutip darinya, dan kondisi Sunni diwariskan darinya. Ia meninggal pada tahun 235 H. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/113}
+## Summary
+Abu al-Harith Shurayh ibn Yunus. [[person/abu-nuaym-al-asbahani-ahmad|Abu Nu'aym]] gives him notice 468 in the tenth volume of [[work/hilyat-al-awliya|Hilyat al-Awliya]], the notice runs from page 113 to page 115, and the next notice, al-Sari al-Saqati, begins on page 116. He is described as one known for the perfection of worship and servitude, from whom noble manners were taken, from whom much of the traces of the law was drawn, and from whom noble states were related; he died in 235 AH. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/113}
 
-## Visi
-Ahmad ibn al-Dahhak, yang termasuk di antara para petangis, menceritakan bahwa dia melihat seorang pria dalam mimpi dan menanyakan kondisinya. Dia berkata telah memaafkannya, dan bahwa Allah telah menempatkan istananya di sebelah istana Muhammad ibn Bashir ibn Ata al-Skandi. Dia berkata kepadanya: Engkau lebih besar bagi kami daripada Muhammad ibn Bashir! Dia berkata: Janganlah berkata demikian, karena Allah memberikan Muhammad ibn Bashir bagian dalam menggendong setiap pria dan wanita beriman, karena setiap kali dia berdoa, dia akan berkata: Ya Allah, ampunilah pria dan wanita beriman, pria dan wanita Muslim, dan semua yang ada di antara mereka. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/113}
+## A dream
+Ahmad ibn al-Dahhak, one of the frequent weepers, relates that he saw Shurayh in a dream and asked how he fared. Shurayh said he had been forgiven and that his palace stood beside the palace of Muhammad ibn Bishr ibn Ata al-Sakandi. Ahmad said: you are greater for us than Muhammad ibn Bishr! Shurayh said: do not say that; God gave Muhammad a share in bearing every believing man and woman, because whenever he prayed he said: O God, forgive the believing men and women, the Muslim men and women, and those among them. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/113}
 
-## Dari beritanya
-Shurayh berkata bahwa ia melihat Tuhan Kemuliaan dalam mimpi dan berkata kepadanya: Wahai Shurayh, mintalah kebutuhanmu. Muhammad ibn Ibrahim menceritakan dari Ma'mal ibn Shu'ayb dari Shurayh bahwa suatu malam ia sedang tidur di atas ranjang ketika mendengar suara katak di mulut ular, maka ia berkata: Aku mohon demi Allah agar kau tinggalkan, maka aku meninggalkannya. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/113}
+## Other reports
+Shurayh said that he saw the Lord of might in a dream, and He said to him: Shurayh, ask your need. Muhammad ibn Ibrahim relates from Ma'mal ibn Shu'ayb that Shurayh once lay asleep above a water-channel, heard the sound of a frog in the mouth of a snake, and said: I ask you by God to release it; and it was released. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/113}
 
-## Hadis yang ia ceritakan
-Shurayh menceritakan banyak hadits, termasuk hadis Jabir yang menanyakan kepada umat Badui tentang garis keturunan Tuhan, di mana Surah Al-Ikhlas diwahyukan, yang tidak tertulis di sini. Di antaranya adalah hadis Jabir tentang membaca Surah Al-Ikhlas setelah selesai makan, hadis Abu Huraira tentang orang yang meninggalkan masjid saat iqama, hadis Abu Sa'id tentang orang-orang yang paling dihukum berat pada Hari Kebangkitan sebagai imam yang tidak adil, hadis Ali tentang menyamakan pertengkaran, dan hadis Abu Huraira tentang Nabi yang memenjarakan seorang pria kecil sampai dia menjadi jelas. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/113-114}
+## Hadiths he transmitted
+Shurayh transmitted many hadiths. Among them is a hadith from Jabir about a Bedouin who asked about the lineage of the Lord, in which the surah of sincerity was sent down (the surah is referred to, not quoted); a hadith from Jabir on reciting that surah at the end of a meal; a hadith from Abu Hurayra about a man who left the mosque when the call to the iqama was being given; a hadith from Abu Sa'id that the most severely punished on the Day of Resurrection is an unjust ruler; a hadith from Ali on straightening the rows; and a hadith from Abu Hurayra that the Prophet held a man briefly until he was sure of him. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/113-114}
 
-## Khotbah Al-Arabad ibn Sariyah
-Shurayh menceritakan nasihat Al-Arbad ibn Sariyah, yang berkata: Nabi memimpin kami dalam shalat pagi dan memberikan khotbah yang membuat air mata mengalir dan membuat hati menjijikkan. Beliau berkata: Wahai Rasulullah, ini adalah peringatan perpisahan, maka beliau mempercayakan sesuatu kepada kami. Beliau berkata: Saya menasihati Anda untuk takut kepada Allah, mendengar, dan menaati kepada-Mu. Siapa pun di antara kalian yang hidup setelah saya akan melihat banyak perselisihan. Maka berpegang pada Sunnah saya dan Sunnah para khalifah yang dibimbing dengan benar, dan berpegang pada mereka dengan taringmu, dan waspadalah terhadap hal-hal baru yang dibuat, karena setiap inovasi adalah kekeliruan. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/115}
+## The admonition of al-Irbad ibn Sariya
+Shurayh relates the admonition of al-Irbad ibn Sariya: the Prophet led the dawn prayer and admonished them with an admonition that brought tears and fear to the heart; someone asked whether it was a farewell; he said: I counsel you to fear God and to hear and obey, and whoever lives after me will see much disagreement; hold to my Sunna and that of the rightly guided caliphs, bite onto it with your molars, and beware of newly invented matters, for every innovation is error. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/115}
 
-## Kisah Zamzam
-Shurayh menceritakan dari Ibn Abbas bahwa Abdul Muttalib melihat dalam mimpi untuk menggali 'bara', lalu memerintahkan penggalian Zamzam, kemudian menunjukkan lokasinya antara 'Farth' dan 'Bendungan' di jalur dhar, serta lokasi burung gagak. Ia menggali bersama putranya Al-Harith, dan mereka mengeluarkan gazel emas, perhiasan, dan pedang, lalu air, dan kemudian gazel, perhiasan, dan pedang. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/115}
+## The story of Zamzam
+Shurayh relates from Ibn Abbas that Abd al-Muttalib saw in a dream that he should dig up a thing (the word is garbled in the scan), then was told to dig up Zamzam, and was shown its place between the dung and the blood, where the ants walk and the crow stands. He dug with his son al-Harith, and they brought up golden gazelles, ornaments, and swords; then the water. Then the lots were cast for the gazelle, the ornaments and the swords. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/115}

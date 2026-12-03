@@ -1,25 +1,16 @@
 ---
 id: concept/asma-al-karim
 lang: en
-source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/asma-al-karim.md}
+source_lang: id
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-en-2026-12-01, source: content/id/concept/asma-al-karim.md}
 ---
 
-## Ringkasan
-Yang Dermawan: Yang Murah hati yang memberi tanpa batas dan memaafkan tanpa usaha. Ini adalah nama keempat puluh dua dalam daftar nama Allah terindah yang disebutkan dalam hadis Abu Huraira di Al-Tirmidhi {cite:jami-al-tirmidhi}; Ibn Qayyim al-Jawziyyah mendedikasikan satu bab untuk menjelaskan nama-nama ini dalam Jalal al-Afham {cite:jala-afham-ibn-qayyim}.
+## Summary
+The generous: the generous who gives without limit and forgives without fatigue. This is the 42nd name on the list of the Most Beautiful Names of Allah mentioned in the hadith of Abu Huraira in Al-Tirmidhi {cite:jami-al-tirmidhi}; Ibn Qayyim al-Jawziyyah dedicates a chapter to explaining these names in Jala al-Afham {cite:jala-afham-ibn-qayyim}.
 
 ## In the Qur'an
-Nama ini muncul dalam ayat-ayat, termasuk: [[passage/quran-23-116|23:116]], [[passage/quran-44-49|44:49]], [[passage/quran-82-6|82:6]].
+This name appears in verses, including: [[passage/quran-23-116|23:116]], [[passage/quran-44-49|44:49]], [[passage/quran-82-6|82:6]].
 
-## Per tahun
-Mereka menceritakan dalam hadits Abu Harira: "Allah memiliki sembilan puluh sembilan nama, seratus kecuali satu; dan siapa pun yang mengingatnya akan masuk Surga." {cite:sahih-muslim}.
-
-## In the Encyclopedia of Islamic Content
-Kartu ini mendefinisikan nama "Al-Karim - Al-Akram" sebagai yang kaya akan kebaikan dan pemberian, di tangannya adalah segala kebaikan, dan segala kebaikan dari-Nya, kemuliaan-Nya. Kartu ini mengutip maknanya dari Al-Khattabi, Ibn Taymiyyah, Ibn Al-Qayyim, dan Al-Sa'di, dan menyatakan bahwa nama ini termasuk nama yang mapan bagi Allah Yang Maha Kuasa, meskipun sebagian besar penulis tentang Nama-nama Indah menyebutkannya {cite:islamenc 104/1589}.
-
-Nama ini disebutkan di antara tempat-tempat nama dalam Al-Qur'an: [[passage/quran-27-40|27:40]]، [[passage/quran-82-6|82:6]]، [[passage/quran-23-116|23:116]]، [[passage/quran-96-3|96:3]] {cite:islamenc 104/1589}.
-
-Kartu ini mendefinisikan nama 'Al-Karim' sebagai kaya akan kebaikan dan manfaat besar, serta menyampaikan pepatah tentang maknanya dari Ibn Taymiyyah, putra Al-Qayyim dan Al-Sa'di {cite:islamenc 104/36285}.
-
-Kartu tersebut mendefinisikan nama "Al-Akram" sebagai kaya akan kebaikan dan pemberian, di tangannya segala kebaikan dan kebaikan berasal dari-Nya, kemuliaan bagi-Nya. Perkataan tentang ini disampaikan dari Ibn Taymiyyah dan Ibn al-Qayyim {cite:islamenc 104/36286}.
+## Per year
+He is narrated in the hadith of Abu Huraira: "Indeed, Allah has ninety-nine names, one hundred except one; whoever mentions them will enter Paradise." {cite:sahih-muslim}.

@@ -2,27 +2,23 @@
 id: concept/hanif
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/hanif.md}
+translators: []
 ---
 
-## Ringkasan
-Al-Qur'an menggambarkan Abraham sebagai orang yang tegak dan merupakan seorang Muslim, sebuah karakteristik yang ditafsirkan Al-Shaarawi sebagai akar kata tersebut. Dalam bahasa tersebut, 'Hanaf' merujuk pada kecenderungan ke bawah pada kaki, lalu maknanya bergeser menjadi apa pun yang mengandung distorsi {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1525}.
+## Summary
+The Qur'an describes Abraham as a hanif who was a Muslim. Sha'rawi explains the word through its root: in the language, hanf is a bend in the lower legs, and the sense then passed to anything crooked {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1525}.
 
-## Kecenderungan distorsi
-Al-Shaarawi mengatakan bahwa Abraham benar dalam dirinya sendiri, tetapi ia datang kepada bangsa dengan paganisme dan kegelapan yang jelas, sehingga ia bersikap lurus dan menyimpang dari kegelapan zamannya. Ia percaya bahwa utusan hanya datang ketika kontrak dan undang-undang benar-benar korup {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1525}{cite:tafsir-sharawi-khawatir-scan-vol-2 p.1526}.
+## Turning from crookedness
+Sha'rawi says Abraham was upright in himself, but came to a people in idolatry and open crookedness, and was a hanif by turning away from the crookedness of his time. He holds that prophets come only when belief and law have become corrupt throughout {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1525}{cite:tafsir-sharawi-khawatir-scan-vol-2 p.1526}.
 
-## Mengapa tidak digambarkan sebagai hetero?
-Al-Shaarawi bertanya mengapa Al-Qur'an tidak mengatakan bahwa Abraham itu benar, dan ia menjawab bahwa deskripsi orang lurus dipahami mengikuti jalan zamannya, yang berada dalam keadaan terdistorsi, sehingga deskripsi tentang yang benar menunjukkan pemisahannya dari mereka. Adapun umat Muslim, ia merujuk pada Islam yang memegang kendali kepada Tuhan, yang berarti penyerahan pada apa yang dituntut oleh metodologi {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1527}.
+## Why not "upright"
+Sha'rawi asks why the verse did not simply call Abraham upright. His answer is that "upright" could be taken to mean he followed the ways of his people, who were crooked. The word hanif marks his departure from them. Being muslim, in his reading, points to having handed over one's reins to God, that is, submitting to what the law asks {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1527}.
 
-## Dia bukan Yahudi maupun Kristen
-Al-Shaarawi menyatakan bahwa Yudaisme dan Kristen datang setelah Abraham, jadi keduanya tidak dikaitkan dengannya. Ia menganggap argumen ini sebagai respons terhadap mereka yang mengklaim Abraham untuk diri mereka dari Umat Kitab {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1524}{cite:tafsir-sharawi-khawatir-scan-vol-2 p.1525}.
+## Neither Jew nor Christian
+Sha'rawi holds that Judaism and Christianity both came after Abraham, so neither can claim him as its own. He presents this as a reply to those among the People of the Book who claimed him {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1524}{cite:tafsir-sharawi-khawatir-scan-vol-2 p.1525}.
 
-## Catatan di pintu masuk
-Ini adalah bacaan Al-Shaarawi, dari fotokopi yang edisinya belum diverifikasi, dan disajikan dengan atribusi kepadanya. Belum ada presentasi linguistik yang ditambahkan dari kamus atau buku Al-Qur'an mengenai makna akar (needs_source). Lihat juga [[concept/islam-common-religion-of-prophets|Islam adalah agama bersama para nabi]]، و [[person/ibrahim|Ibrahim]].
+## Note on this entry
+This is Sha'rawi's reading, taken from a scanned copy whose edition is not yet verified, and it is presented under his name. A lexical reading of the root from dictionaries and Qur'anic vocabulary works has not yet been added (needs_source). See also [[concept/islam-common-religion-of-prophets|Islam as the shared religion of the prophets]] and [[person/ibrahim|Abraham]].
 
 ## In The Oxford Dictionary of Islam
-Oxford Dictionary of True Islam mendefinisikan seseorang yang benar dalam segala urusannya, mengikuti contoh Abraham dalam monoteisme murni, ketulusan, penyerahan, dan ketaatan kepada Tuhan. Ia mengatakan bahwa ini adalah unsur-unsur dari agama mulia, yang diyakini Muslim sebagai sifat bawaan dan kebaikan asli yang menjadi dasar penciptaan manusia. Ia percaya bahwa Hanifisme berarti kelanjutan orientasi monoteistik ini sepanjang hidup, dan menghindari semua politeisme dan partisan sektarian yang diperkenalkan oleh kelompok agama seperti Yahudi dan Kristen. Ia menambahkan bahwa istilah ini digunakan sebelum Islam untuk menggambarkan orang-orang benar yang menerima monoteisme tetapi tidak bergabung dengan Yahudi atau Kristen. {cite:oxford-dictionary-of-islam e800} Ini berbeda dari pembacaan Al-Shaarawi yang disebutkan di atas, yang merupakan bacaan linguistik berdasarkan akar kata tersebut.
-
-## In the Encyclopedia of Islamic Content
-Kartu Hanafi didefinisikan sebagai ketulusan dalam penyembahan kepada Tuhan dan penyimpangan dari penyembahan berhala. Kartu ini menjelaskan bahwa ini adalah agama Abraham, yang menjadi dasar ciptaan Tuhan para hamba-Nya, menganggapnya sebagai ajaran Muhammad dan realitas Islam yang dikirim oleh semua utusan. Kartu ini menyatakan bahwa agama ini mencakup iman kepada Tuhan, malaikat-Nya, kitab-kitab-Nya, utusan-Nya, Hari Terakhir, dan takdir. Dalam bahasa disebutkan bahwa aliran Hanafi adalah jalan lurus, dan akar Hanafi adalah kecenderungan {cite:islamenc 109/10470}.
+A hanif, says The Oxford Dictionary of Islam, is a person who is entirely straight in every matter, following Abraham, whose worship was purely monotheistic, sincere, and wholly surrendered and obedient to God. These qualities make up the straight religion of Islam, which Muslims take to be the original nature and goodness in which humankind was made. To be a hanif, the Dictionary explains, is to keep this orientation to the one God for life, and to stay clear of every kind of polytheism and of the divisions into sects that religious communities like the Jews and Christians brought in. It notes that before Islam the word named devout people who held to one God without joining a Jewish or Christian community. {cite:oxford-dictionary-of-islam e800} This is a different reading from Sha'rawi's, given above, which starts from the root of the word.

@@ -2,32 +2,31 @@
 id: person/mohammad-khiabani
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/mohammad-khiabani.md}
+translators: []
 ---
 
-# Mohamed Khiabani
+# Mohammad Khiabani
 
 ## Summary
-Sheikh Mohammad Khiabani (1880 – 14 September 1920) adalah seorang ulama Syiah Iran, pemimpin politik, dan anggota Majlis Kedua. Ia memimpin pemerintahan Azadistan pada tahun 1920 di Azerbaijan. Ia memenuhi syarat untuk ijtihad dan memimpin shalat di Masjid Agung Tabriz sebelum menjadi tokoh utama di Partai Demokrat Azerbaijan. {cite:wikipedia-mohammad-khiabani-en} {cite:iranica-khiabani}
+Shaikh Mohammad Khiabani (1880 – 14 September 1920) was an Iranian Shia cleric, political leader and member of the Second Majles who led the 1920 Azadistan government in Azerbaijan. He had qualified for ijtihad and served as a prayer leader at Tabriz's Jameh mosque before becoming the leading figure of the Democrat Party of Azerbaijan. {cite:wikipedia-mohammad-khiabani-en} {cite:iranica-khiabani}
 
-Tahun kelahirannya disebutkan oleh Encyclopaedia Iranica sekitar 1297 (1879-80), dan sumber lain menyebutnya sebagai 1880; tahun kelahirannya adalah Khamenei dekat Tabriz — dan Najaf yang disebutkan di Wikidata adalah kesalahan yang bertentangan dengan semua sumber teks. {cite:iranica-khiabani} {cite:wikidata-mohammad-khiabani}
+His birth year is given as about 1297 (1879-80) by the Encyclopaedia Iranica and as 1880 by the other sources; his birthplace is Khameneh near Tabriz — the Najaf given by Wikidata is an error against every text source. {cite:iranica-khiabani} {cite:wikidata-mohammad-khiabani}
 
-## Asal-usul dan Pendidikannya
-Ia lahir di Khameneh, sebuah distrik di Shabestar, dari Haji Abdul Hamid, seorang pedagang dari kota tersebut yang tinggal selama tiga puluh tahun di Petrovskoye (Makhachkala) di Dagestan, Rusia; keluarganya pindah ke Tabriz saat ia berusia sembilan tahun dan menetap di lingkungan Khyaban, dari mana gelarnya kemudian berasal. Setelah menjabat, ia bepergian bersama ayahnya ke Petrovskoye dan Istanbul saat remaja, kemudian melanjutkan studinya di seminari Tabriz, menyelesaikan studi agamanya dengan Haj Mirza Abu al-Hasan Anghji, serta astronomi dan matematika tradisional dengan Mirza Abdul Ali Monjem Bashi. {cite:iranica-khiabani}
+## Early life and formation
+He was born in Khameneh, in the Shabestar district, to Haji Abdolhamid, a merchant of the town who had resided for thirty years in Petrovskoye (Makhachkala) in Russian Dagestan; the family moved to Tabriz when Mohammad was nine and settled in the Khiaban ward, from which his later surname came. After maktab he travelled with his father to Petrovskoye and Istanbul in his teens, then resumed his studies at the seminary in Tabriz, completing his religious studies under Hajj Mirza Abu'l-Hasan Angaji, with traditional astronomy and mathematics under Mirza Abd-al-Ali Monajjem-bashi. {cite:iranica-khiabani}
 
-Di bawah pengawasan Haji Seyyed Hossein Khamenei, imam Masjid Agung Tabriz, ia memenuhi syarat untuk ijtihad dan menikahi putri gurunya. Setelah Khamenei wafat, ia melakukan shalat siang di Masjid Agung selama sekitar tiga tahun, berdoa fajar dan salat di Masjid Karim Khan, dan belajar di Sekolah Talbiya; artikel Persia merangkum komposisinya dengan menyatakan bahwa ia mempelajari hukum dan prinsip "hingga mendekati tahap ijtihad." Ia menjadi terkenal sebagai pengkhotbah yang dicintai di kota tersebut. {cite:iranica-khiabani} {cite:wikipedia-mohammad-khiabani-fa}
+Under the guidance of Hajji Sayyed Hosayn Khamena'i, prayer leader of Tabriz's Jameh mosque, he qualified for ijtihad, married his mentor's daughter, and after Khamena'i's death served as the mosque's noon prayer leader for nearly three years, leading morning and evening prayers at the Karim Khan mosque and teaching at the Talebiya school; the Persian article summarises his formation as jurisprudence and its principles studied "to near the level of ijtihad". He was reputed a popular preacher in the city. {cite:iranica-khiabani} {cite:wikipedia-mohammad-khiabani-fa}
 
-## Tahun-tahun Konstitusi
-Ia termasuk di antara pemimpin agama Tabriz yang bergabung dengan Blok Konstitusional pada tahun 1908 melawan kubu kerajaan Mohammad Ali Shah; sementara banyak ulama Syiah di kota itu mengutuk pemberontakan tersebut, Khiabani mengikuti contoh pemimpin konstitusional Mirza Ali Agha Trusta al-Islam, mengangkat senjata di barikade, dan diterima di dewan provinsi pada bulan September. Ia duduk di dewan kedua (1909-11) dan mengalami penindasan gerakan tersebut setelahnya; Ottoman mengasingkannya pada tahun 1918. {cite:iranica-khiabani} {cite:wikipedia-mohammad-khiabani-en}
+## The constitutional years
+He was among the clerics of Tabriz who in 1908 joined the constitutionalist bloc against Mohammad Ali Shah's royalist camp; while many Shia clerics of the city denounced the insurgency, Khiabani followed the example of the leading pro-constitutionalist cleric Mirza Ali Aqa Seqat al-Eslam, took up arms at the barricades, and was admitted to the provincial anjoman that September. He sat in the Second Majles (1909-11), and after its closure lived through the suppression of the movement; the Ottomans exiled him in 1918. {cite:iranica-khiabani} {cite:wikipedia-mohammad-khiabani-en}
 
-Setelah Revolusi Rusia tahun 1917, ia mendirikan kembali Partai Demokratik Azerbaijan, yang telah dilarang selama lima tahun, dan menerbitkan surat kabarnya "Tajaddod," yang diedit oleh Taqi Rifaat. {cite:wikipedia-mohammad-khiabani-en}
+After the Russian Revolution of 1917 he re-established the Democrat Party of Tabriz, banned for five years, and published its organ, the newspaper Tajaddod, edited by Taqi Rafat. {cite:wikipedia-mohammad-khiabani-en}
 
 ## Azadistan
-Sebagai protes terhadap Perjanjian Anglo-Persia tahun 1919, yang memindahkan urusan militer, keuangan, dan bea cukai Persia secara eksklusif kepada Inggris, ia memberontak pada 7 April 1920, merebut Tabriz dan sekitarnya, membentuk pemerintahan di Azerbaijan, dan menamai provinsi tersebut 'Azadistan,' yang berarti tanah kebebasan—sebagai protes, seperti yang ditekankan dalam artikel bahasa Inggris, atas nama 'Azerbaijan' untuk pemerintahan yang berbasis di Baku, bukan sebagai langkah separatis. {cite:wikipedia-mohammad-khiabani-en} {cite:iranica-khiabani}
+In protest against the 1919 Anglo-Persian Agreement, which transferred decisions on Persia's military, financial and customs affairs exclusively to the British, he revolted on 7 April 1920, took Tabriz and its surroundings, formed a government in Azerbaijan and renamed the province Azadistan, "land of liberty" — a protest, the English article stresses, against the giving of the name "Azerbaijan" to the government centred on Baku, not a separatist move. {cite:wikipedia-mohammad-khiabani-en} {cite:iranica-khiabani}
 
-Pemerintahannya bertahan hingga 13 September 1920. Perdana menteri baru, Mahdi Quli Hidayat, mengirim seorang (informan Kesultanan) ke Tabriz dengan otoritas penuh; ia menemukan Khiabani, yang terkejut pada pagi hari 14 September, di ruang bawah tanah tetangga dan dibunuh di sana; Hidayat mengklaim bahwa ia bunuh diri. {cite:iranica-khiabani} {cite:wikipedia-mohammad-khiabani-en}
+His government lasted until 13 September 1920. The new prime minister sent Mehdi Qoli Hedayat (Mokhber al-Saltaneh) to Tabriz with full authority; caught unprepared, Khiabani was found on the morning of 14 September in a neighbour's basement, where he was killed; Hedayat claimed he had committed suicide. {cite:iranica-khiabani} {cite:wikipedia-mohammad-khiabani-en}
 
 ## Sources
-- Entitas sumber daya yang didefinisikan di atas, terdaftar di `data/source/`.
-- Revisi artikel ini harus diberi tanggal dan menyebutkan sumber yang mengubah setiap insiden.
+- The defined source entities cited above, recorded in `data/source/`.
+- Revisions of this article must be dated, and must name the source that changed each fact.

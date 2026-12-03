@@ -2,16 +2,15 @@
 id: person/mutarrif-al-jurjani
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/mutarrif-al-jurjani.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
 ## Overview
-Mutref al-Jurjani, menteri Asfar bin Shirouya, yang disebut sebagai "presiden." Al-Masoudi menceritakan rencananya untuk mengumpulkan dana. {cite:muruj-al-dhahab p.722-724}
+Mutarrif al-Jurjani, the minister of Asfar ibn Shiruya, who was addressed as "the President". Al-Mas'udi relates the account of his plan to collect money. {cite:muruj-al-dhahab p.722-724}
 
-## Rencana Uang
-Ia menasihati Asfar, yang seharusnya memuji gubernur Khorasan dan membujuknya dengan uang serta mendirikan misi tersebut. {cite:muruj-al-dhahab p.722-724}
+## The money plan
+He advised Asfar to flatter the ruler of Khurasan and tempt him with money and with establishing the call. {cite:muruj-al-dhahab p.722-724}
 
-Gubernur Khorasan menjadikan uang sebagai syarat dan memberlakukan satu dinar pada setiap kepala, baik Muslim, dhimmi, maupun orang asing. Jumlah besar dikumpulkan, dan setelah pengiriman jumlah yang disepakati, satu juta dinar atau lebih tersisa. {cite:muruj-al-dhahab p.722-724}
+The ruler of Khurasan made money a condition, and a dinar was levied on every head, Muslim, dhimmi and stranger alike. Great sums were gathered, and after the agreed amount was sent, a million dinars and more remained. {cite:muruj-al-dhahab p.722-724}
 
-Ketika Murdoj mengambil alih komando tentara, ia memanggil Mutreef dan mengambil uang darinya. {cite:muruj-al-dhahab p.722-724}
+When Mardawij took control of the army, he summoned Mutarrif and extracted money from him. {cite:muruj-al-dhahab p.722-724}

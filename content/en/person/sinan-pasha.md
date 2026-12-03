@@ -2,14 +2,13 @@
 id: person/sinan-pasha
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/sinan-pasha.md}
+translators: ["Devin (SWE-2 Medium), prose-fill-persons batch 12"]
 ---
-## Ringkasan
-Sinan Pasha (Sinan Pasha yang Agung) adalah seorang wazir Ottoman serta komandan angkatan laut dan darat selama masa pemerintahan Sultan [[person/selim-ii-uthmani|Selim II]], memimpin kampanye untuk menaklukkan Tunisia dan Yaman.
+## Overview
+Sinan Pasha (Koca Sinan Pasha) was an Ottoman vizier and commander by sea and land under Sultan [[person/selim-ii-uthmani|Selim II]], who led the campaigns that took Tunis and Yemen.
 
-## Penaklukan Tunisia
-Sultan Selim II memerintahkan Sinan Pasha dan pelayannya Kilij Ali untuk mempersiapkan penaklukan akhir Tunis. Armada Ottoman di bawah komando mereka berlayar pada 23 Muharram 982 AH (14 Mei 1574 M), menyerang pantai Calabria dan Messina, lalu menyeberangi laut. Ottoman berhasil merebut Halq al-Wad dan mengepung kota Tunis hingga Spanyol melarikan diri. {cite:dawlat-uthmaniyya-salabi p.285}
+## The conquest of Tunis
+Selim II ordered Sinan Pasha and his kapudan Qilij Ali to prepare for the final conquest of Tunis. The Ottoman fleet sailed under their command on 23 Muharram 982 AH (14 May 1574 CE), struck the Calabrian coast and Messina, then crossed the open sea; the Ottomans took La Goletta and besieged the city of Tunis until the Spaniards fled it. {cite:dawlat-uthmaniyya-salabi p.285}
 
-## Kampanye Yaman
-Ketika Imam Zaydi al-Mutahhar merebut Sana'a dan mengalahkan Ottoman, pemerintah memutuskan untuk mengirim kampanye besar yang dipimpin oleh Sinan Pasha, karena Yaman merupakan bagian dari strategi menutup Laut Merah dari ancaman Portugis dan menjadi perisai bagi Hejaz. Sinan Pasha tiba di Mesir, di mana para tentara berkumpul untuknya, kemudian pindah ke Yanbu dan Mekah, di mana rakyatnya menyambutnya. Ia tinggal di Jazan, di mana orang Arab datang kepadanya menuntut ketaatan. Ia segera menuju Taiz, menyelamatkan gubernur yang terkepung, dan mengalahkan Zaydi di Jabal al-Ughbar. Ia kemudian mempersiapkan dua kampanye untuk merebut Aden, satu melalui laut, dipimpin oleh saudaranya Qurtuoghli. {cite:dawlat-uthmaniyya-salabi p.286-287}
+## The Yemen campaign
+When the Zaydi imam al-Mutahhar took Sana'a and defeated the Ottomans, the government resolved on a major expedition under Sinan Pasha, since Yemen was part of the strategy of closing the Red Sea to the Portuguese threat and shielding the Hijaz. Sinan Pasha reached Egypt and gathered the troops, then moved via Yanbu to Mecca, where its people received him. He stayed in Jazan, where the Arabs came seeking his authority, hurried to relieve the besieged Ottoman governor of Taiz and routed the Zaydis at Mount al-Aghbar, then prepared two expeditions to take Aden — one by sea under his brother Qurtoghli. {cite:dawlat-uthmaniyya-salabi p.286-287}

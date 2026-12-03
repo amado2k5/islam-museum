@@ -2,14 +2,13 @@
 id: person/qabiha
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/qabiha.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
 ## Overview
-Al-Qiblah, ibu dari al-Mu'tazz, adalah ibu keturunan Romawi. Menurut al-Suyuti dalam "Sejarah Khalifah," putranya menahan uang yang akan ia gunakan untuk Turki, sehingga ia meninggalkannya. Kemudian ia menghilang dan muncul kembali selama Ramadan, memberikan Salih ibn al-Wasif sejumlah besar uang. Ia mengambil semua uang itu dan mengasingkannya ke Mekah sampai al-Mu'tami berkuasa dan mengembalikannya. Ia meninggal pada tahun 264 H. {cite:tarikh-khulafa-minhaj-1434 p.557-559}
+Qabiha, mother of al-Mu'tazz, a Roman-born umm walad. According to al-Suyuti in "Tarikh al-Khulafa", she withheld money from her son that he meant to spend on the Turks, and they deposed him. She then disappeared, reappeared in Ramadan, and gave Salih ibn Wasif a great sum. He took all of it and banished her to Mecca until al-Mu'tamid came to power and returned her. She died in 264 AH. {cite:tarikh-khulafa-minhaj-1434 p.557-559}
 
-## Al-Mas'udi Novel
-Al-Mas'udi menceritakan bahwa pada malam al-Mutawakkil dibunuh, ia mengirimkan jubah kehormatan yang berisi kemeja merah dan jubah sutra. Ia merobek jubah itu dan memerintahkan pelayannya untuk menyimpannya sebagai kain kafan. {cite:muruj-al-dhahab p.506}
+## al-Mas'udi's account
+al-Mas'udi reports that on the night of al-Mutawakkil's killing she sent him a robe of honour that contained a red shirt and a silk mantle. He tore the mantle and told her servant to keep it, so that it might serve as his shroud. {cite:muruj-al-dhahab p.506}
 
-Bidang gender dalam data museum dicatat sebagai "laki-laki," yang kemungkinan besar salah dan perlu ditinjau.
+The gender field in the museum's data is recorded as "male", which is probably an error and needs review.

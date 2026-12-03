@@ -2,25 +2,24 @@
 id: person/nader-engheta
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/nader-engheta.md}
+translators: []
 ---
-# Gangguan langka
+# Nader Engheta
 
-Nader Enqatat (lahir 8 Oktober 1955) adalah seorang ilmuwan dan insinyur listrik Iran-Amerika di Universitas Pennsylvania, serta pelopor dalam supermaterial (metamaterial) dan nanooptik. Artikel dalam bahasa Persia menyebutkan kelahirannya pada 16 Mehr 1334, hari yang sama dengan artikel berbahasa Inggris yang menyebutkan 8 Oktober 1955. Tidak ada edisi Arab dari artikelnya; teks ini ditulis dari sumber yang sama. {cite:wikipedia-engheta-en} {cite:wikipedia-engheta-fa} {cite:wikidata-engheta}
+Nader Engheta (born 8 October 1955) is an Iranian-American scientist and electrical engineer at the University of Pennsylvania, a pioneer of metamaterials and nano-optics. The Persian article gives his birth on 16 Mehr 1334, the same day as the English article's 8 October 1955. No Arabic edition of his article exists; this file's companion Arabic text is written from the same sources. {cite:wikipedia-engheta-en} {cite:wikipedia-engheta-fa} {cite:wikidata-engheta}
 
-## Masa kecil dan pendidikannya
+## Early life and education
 
-Ia lahir di Teheran dan meraih gelar sarjana dari University of Teheran, kemudian pindah ke Amerika Serikat untuk studi pascasarjana dan menyelesaikan PhD di California Institute of Technology (Caltech) pada tahun 1982 di bawah bimbingan Charles Pappas, dengan tesis tentang pola radiasi antarantena. {cite:wikipedia-engheta-en} {cite:wikipedia-engheta-fa}
+Born in Tehran, he took his bachelor's degree at the University of Tehran and moved to the United States for graduate study, completing his doctorate at the California Institute of Technology in 1982 under Charles H. Papas, with a dissertation on the radiation patterns of interfacial antennas. {cite:wikipedia-engheta-en} {cite:wikipedia-engheta-fa}
 
-## Karier dan Risetnya
+## Career and research
 
-Ia memegang jabatan H. Needwell Ramsey Professorship di University of Pennsylvania. Ia mendirikan bagian penting dari bidang metamaterial modern dan nanosirkuit optik, dan karyanya meliputi optik plasmonik, nanofotonik, fotonik graphene, nanoantenna, dan pencitraan yang terinspirasi oleh polarisasi alam. Penghargaannya meliputi Guggenheim Fellowship (1999), Institute of Electrical Engineers Award in Electromagnetism (2012), SPIE Gold Medal (2015), Isaac Newton Medal (2020), dan Franklin Medal (2023). {cite:wikipedia-engheta-en}
+Engheta is the H. Nedwill Ramsey Professor at the University of Pennsylvania. He founded much of the modern field of metamaterials and optical nanocircuits, and his work spans plasmonic optics, nanophotonics, graphene photonics, nano-antennas and bio-inspired imaging of polarisation vision. His honours include the Guggenheim Fellowship (1999), the IEEE Electromagnetics Award (2012), the SPIE Gold Medal (2015), the Isaac Newton Medal (2020) and the Franklin Medal (2023). {cite:wikipedia-engheta-en}
 
 ## Religion
 
-Ia mencatat agamanya sebagai tidak diketahui, tanpa kesaksian sama sekali: tidak ada teks artikel, kotak, kategori, atau nilai di Wikidata yang menyebutnya agama dalam edisi yang dibaca, dan artikel dalam bahasa Urdu hanyalah stub yang berasal dari bahasa Inggris. {cite:wikipedia-engheta-en} {cite:wikipedia-engheta-fa} {cite:wikipedia-engheta-ur} {cite:wikidata-engheta}
+His faith is recorded as unknown, on a complete absence of attestation: no article text, infobox, category filing or Wikidata value names any religion for him in any edition read, and the Urdu article is only a stub derived from the English. {cite:wikipedia-engheta-en} {cite:wikipedia-engheta-fa} {cite:wikipedia-engheta-ur} {cite:wikidata-engheta}
 
-## Referensi
-- Sumber-sumber yang disebutkan di atas, yang tercatat dalam `data/source/`.
-- Terjemahan dan penyuntingan selanjutnya dari artikel memerlukan tinjauan berkala dengan tanggal pembaruan yang jelas.
+## Sources
+- The defined source entities cited above, recorded in `data/source/`.
+- Revisions of this article must be dated, and must name the source that changed each fact.

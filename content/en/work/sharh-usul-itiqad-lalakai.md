@@ -2,32 +2,53 @@
 id: work/sharh-usul-itiqad-lalakai
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/sharh-usul-itiqad-lalakai.md}
+translators: ["Claude Code (OCR-harvest worker C), claude-opus-5-5, translation"]
+provenance: { generated_by: "Claude Code (OCR-harvest worker C)", model: claude-opus-5-5, run: ocr-harvest-2026-11-04, source: "source/sharh-usul-itiqad-basira pp. 1–46, 256–257, 1600–1626" }
 ---
-## Ringkasan
-"Penjelasan Prinsip-Prinsip Kredo Ahl al-Sunnah wa al-Jama'ah min al-Kitab wa al-Sunnah wa Ijma' al-Sahabah, Tabi'in, dan Pengikut wa wa Abiha" adalah sebuah buku musnad tentang ajaran umat hadis, yang ditulis oleh penghafal Abu al-Qasim Hibatullah ibn al-Hasan [[person/al-lalakai|Lalakai]] Al-Shafi'i, dan ia menceritakannya di Baghdad dalam Rabi' al-Awwal pada tahun 416 H, sebagaimana tertulis dalam rantai otentik di awal. {cite:sharh-usul-itiqad-basira p. 1} {cite:sharh-usul-itiqad-basira p. 31}
+## Summary
+*Sharh Usul I'tiqad Ahl al-Sunna wa-al-Jama'a min al-Kitab wa-al-Sunna wa-Ijma' al-Sahaba wa-al-Tabi'in wa-man ba'dahum* ("Exposition of the Principles of the Creed of Ahl al-Sunna wa-al-Jama'a from the Book, the Sunna and the Consensus of the Companions, the Successors and Those After Them") is a narrated book on the creed of the hadith scholars. Its author is the Shafi'i hadith master Abu al-Qasim Hibat Allah ibn al-Hasan [[person/al-lalakai|al-Lalaka'i]], and according to the chain at its head he dictated it in Baghdad in Rabi' I 416 AH. {cite:sharh-usul-itiqad-basira p. 1} {cite:sharh-usul-itiqad-basira p. 31}
 
-## Alasan komposisi dan tujuannya
-Al-Lalakai menyebutkan bahwa para ulama berulang kali memintanya menjelaskan 'kepercayaan aliran pemikiran di antara umat hadits,' dan ia menjawab, melihat manfaatnya, terutama pada saat ia mengatakan para ulamanya telah melupakan aturan mazhab Ahl al-Sunnah dan fokus pada ilmu yang mereka perkenalkan. Ia ingin memperbarui metode ini untuk memahami makna dan argumennya. {cite:sharh-usul-itiqad-basira p. 44} Ia membuka buku dengan menyatakan bahwa hal yang paling wajib diketahui seseorang adalah kepercayaan pada agama, dan bukti terbesar adalah Kitab Allah, diikuti oleh kata-kata Rasul dan para sahabatnya, lalu apa yang disepakati oleh generasi awal. {cite:sharh-usul-itiqad-basira p. 32}
+## Why it was written and what it aims at
+Al-Lalaka'i says that people of learning asked him again and again to expound "the creed of the schools of the hadith scholars", and he agreed because he saw benefit in it. This was especially so, he says, in an age whose scholars had forgotten the marks of the Sunni way and busied themselves with newly invented sciences. He wanted to renew this way so that its meanings and proofs would be known. {cite:sharh-usul-itiqad-basira p. 44} He opens the book by saying that the first duty of a person is to know the creed of the religion. The greatest proofs, in his view, are God's Book, then the words of the Messenger and his Companions, then what the early generations agreed on. {cite:sharh-usul-itiqad-basira p. 32}
 
-## Metodologi
-Al-Lalakai mengatakan ia meninjau buku-buku umum para imam sebelumnya sebelum memulai, lalu merinci isu-isu di mana muncul perselisihan, dan menjelaskan dalam biografi setiap edisi kapan perbedaan itu muncul dan siapa yang memperkenalkannya, sehingga mengetahui bahwa artikel ini tidak memiliki dasar dalam edisi asli. {cite:sharh-usul-itiqad-basira p. 45} Kemudian ia menggunakan Al-Qur'an dan Hadis sebagai bukti; jika tidak menemukannya, maka melalui pernyataan para sahabat; jika tidak, maka berdasarkan pernyataan para Pengikut, dan mengandalkan apa yang telah mereka sepakati. {cite:sharh-usul-itiqad-basira p. 45} Di awal buku, nama-nama mereka yang menjadi sumber jalan ini disebutkan agar mereka dikenal dan didoakan. {cite:sharh-usul-itiqad-basira p. 45} Bagian-bagiannya disajikan dalam bentuk 'konteks apa yang telah diceritakan dalam...' dan di mana hadits serta tradisi diceritakan dengan rantai transmisinya. {cite:sharh-usul-itiqad-basira p. 1600}
+## Method
+Al-Lalaka'i says that before starting he went through most of the books of earlier imams. He then set out the disputed questions one by one, stating under each when the dispute arose and who started it, so that it would be known that the doctrine had no root among the first generation. {cite:sharh-usul-itiqad-basira p. 45} He then argues from the Qur'an and hadith. Failing those he uses the sayings of the Companions, and failing those the sayings of the Successors, and he relies on what they agreed on. {cite:sharh-usul-itiqad-basira p. 45} At the start of the book he names those from whom this way is to be taken, so that they may be known and prayed for. {cite:sharh-usul-itiqad-basira p. 45} His chapters are headed "the account of what is narrated on...", and he narrates hadiths and reports in them with his own chains. {cite:sharh-usul-itiqad-basira p. 1600}
 
-## Sikapnya terhadap para pelanggar
-Dalam pengantarnya, ia memuji para ulama hadis sebagai mereka yang mempertahankan prinsip-prinsip Sunnah, dan bahwa setiap aliran pemikiran dikaitkan dengan pendirinya kecuali para ulama hadits, karena penulis doktrin mereka adalah Sang Rasululan. {cite:sharh-usul-itiqad-basira p. 42} dan serangan [[group/mutazila|The Mu'tazila]] Ia menyebut Al-Nizam, Al-'Alaf, Al-Jiba'i, dan putranya, serta mengkritik mereka karena menuduh Ahl al-Sunnah meniru dan berniat takhayul, serta percaya bahwa artikel-artikel dari orang-orang inovasi hanya muncul di bawah otoritas yang kuat. {cite:sharh-usul-itiqad-basira p. 34} {cite:sharh-usul-itiqad-basira p. 35} {cite:sharh-usul-itiqad-basira p. 36} Ini adalah penilaian penulis, yang dipamerkan oleh museum yang dikaitkan dengannya.
+## His view of his opponents
+In his introduction he praises the hadith scholars as those through whom the principles of the Sunna were preserved. Every school, he says, is named after whoever originated it, except the hadith scholars, whose master is the Messenger. {cite:sharh-usul-itiqad-basira p. 42} He attacks the [[group/mutazila|Mu'tazila]], naming al-Nazzam, al-Allaf, al-Jubba'i and his son. He rejects their charge that Sunnis are blind imitators and literalists, and holds that the doctrines of innovators prevailed only with the backing of a coercive ruler. {cite:sharh-usul-itiqad-basira p. 34} {cite:sharh-usul-itiqad-basira p. 35} {cite:sharh-usul-itiqad-basira p. 36} These are the author's judgements, which the museum presents as his.
 
-## Topiknya
-Penjaga buku ini mencantumkan topiknya: menyebutkan mereka yang diangkat sebagai Imamat dalam Sunnah setelah Rasululan, mendorong kepatuhan pada Kitab dan Sunnah, nama dan sifat, Al-Qur'an, takdir, kenabian, iman, apa yang datang setelah kematian, tanda-tanda Jam, kebajikan para sahabat, dan mukjizat para wali. {cite:sharh-usul-itiqad-basira p. 16} Menurut indeksnya, bab-babnya meliputi: bahwa nama dan nama itu satu, menyatakan mereka yang berdiri dalam Al-Qur'an sebagai kafir, orang yang beriman melihat Tuhan mereka melalui riwayat dari beberapa sahabat, melarang kontemplasi tentang esensi Allah, bahwa predestinasi adalah bentuk pertama politeisme yang muncul dalam Islam, dan bahwa Qadariyyah mengklaim bahwa Allah tidak menciptakan tindakan hamba-hamba-Nya, kebajikan dan mukjizat Nabi, ketaatan kepada imam dan pangeran, serta tata khalifah Abu Bakr dan kemudian Uthman. {cite:sharh-usul-itiqad-basira p. 1601} {cite:sharh-usul-itiqad-basira p. 1603} {cite:sharh-usul-itiqad-basira p. 1606} {cite:sharh-usul-itiqad-basira p. 1608} {cite:sharh-usul-itiqad-basira p. 1611} {cite:sharh-usul-itiqad-basira p. 1612} {cite:sharh-usul-itiqad-basira p. 1613} {cite:sharh-usul-itiqad-basira p. 1618} {cite:sharh-usul-itiqad-basira p. 1619}
+## Contents
+The editor lists the book's subjects:
+- the people marked out as imams of the Sunna after the Messenger;
+- holding to the Book and the Sunna;
+- the names and attributes of God;
+- the Qur'an;
+- predestination;
+- prophethood;
+- faith;
+- what comes after death and the signs of the Hour;
+- the virtues of the Companions;
+- the miracles of the saints. {cite:sharh-usul-itiqad-basira p. 16}
 
-## Al-Qur'an adalah firman Tuhan
-Di antara tempat terkenalnya adalah mencantumkan nama-nama mereka yang mengatakan bahwa Al-Qur'an adalah firman Tuhan, bukan ciptaan, lalu pernyataan-Nya: Ini adalah lima ratus lima puluh jiwa atau lebih dari para Pengikut dan para imam mereka, tidak termasuk para Sahabat, di antaranya ada sekitar seratus Imam, dan ia secara singkat menghilangkan rantai transmisi. {cite:sharh-usul-itiqad-basira p. 256} Disebutkan bahwa tidak ada perbedaan pendapat di antara umat bahwa yang pertama mengucapkan penciptaan Al-Qur'an [[person/jad-ibn-dirham|Al-Jaad bin Dirham]] Pada usia dua puluh tahun saat itu [[person/jahm-ibn-safwan|Al-Jahm bin Safwan]]. {cite:sharh-usul-itiqad-basira p. 256} lihat [[concept/khalq-al-quran|Penciptaan Al-Qur'an]].
+Chapters in its index include the following:
+- that the name and the named are one;
+- the unbelief of whoever suspends judgement on the Qur'an;
+- the believers' vision of their Lord, in the narrations of several Companions;
+- the prohibition on reflecting on God's essence;
+- predestination as the first polytheism to appear in Islam;
+- the Qadariyya's claim that God did not create human acts;
+- the Prophet's virtues and miracles;
+- obedience to imams and rulers;
+- the order of the caliphates of Abu Bakr and then Uthman. {cite:sharh-usul-itiqad-basira p. 1601} {cite:sharh-usul-itiqad-basira p. 1603} {cite:sharh-usul-itiqad-basira p. 1606} {cite:sharh-usul-itiqad-basira p. 1608} {cite:sharh-usul-itiqad-basira p. 1611} {cite:sharh-usul-itiqad-basira p. 1612} {cite:sharh-usul-itiqad-basira p. 1613} {cite:sharh-usul-itiqad-basira p. 1618} {cite:sharh-usul-itiqad-basira p. 1619}
 
-## Mukjizat Para Santo
-Di akhir buku, "Keajaiban Para Sahabat Allah," yang memuat bab-bab tentang mukjizat Husayn ibn Ali, Abdullah ibn Umar, dan Abdullah ibn al-Zubayr, mukjizat para pengikut dari Mekah dan Levant, serta mukjizat rakyat Baghdad seperti Ma'ruf al-Karkhi dan Bishr al-Hafi. {cite:sharh-usul-itiqad-basira p. 1621} {cite:sharh-usul-itiqad-basira p. 1624} {cite:sharh-usul-itiqad-basira p. 1625} {cite:sharh-usul-itiqad-basira p. 1626}
+## The Qur'an as God's speech
+One of its best-known passages lists the names of those who said the Qur'an is God's speech and uncreated. He then says that these are 550 or more Successors, their followers and imams, not counting the Companions, among them about a hundred imams, and that he dropped the chains for brevity. {cite:sharh-usul-itiqad-basira p. 256} He states that the community agrees that the first to say the Qur'an is created was [[person/jad-ibn-dirham|al-Ja'd ibn Dirham]], "in the years of twenty-odd", as he puts it (without naming the century), and then [[person/jahm-ibn-safwan|al-Jahm ibn Safwan]]. {cite:sharh-usul-itiqad-basira p. 256} See [[concept/khalq-al-quran|the createdness of the Qur'an]].
 
-## Edisi di museum
-Salinan lengkap hadit-haditnya dibuat dan dikomentari oleh Abu Ya'qub Nasha'at ibn Kamal al-Masri, diawasi oleh kantor Dar Al-Basira di Alexandria, bersama dengan Dar Al-Athar di Sana'a. Di awal terdapat pengantar Al-Mu'ta'tani bertanggal 14 Jumada al-Akhirah 1422 H (2 September 2001 M), dan biografi oleh penulisnya. {cite:sharh-usul-itiqad-basira p. 1} {cite:sharh-usul-itiqad-basira p. 2} {cite:sharh-usul-itiqad-basira p. 16} Al-Mu'tahani menyebutkan bahwa buku ini memiliki singkatan tulisan tangan oleh penulis tak dikenal bernama "Kashif al-Ghumma," yang menghilangkan rantai transmisi dan mempertahankan teksnya. {cite:sharh-usul-itiqad-basira p. 21}
+## The miracles of the saints
+The book closes with *Karamat Awliya' Allah*. It has chapters on the miracles of al-Husayn ibn Ali, Abd Allah ibn Umar and Abd Allah ibn al-Zubayr, of the Successors of Mecca and Syria, and of the people of Baghdad such as Ma'ruf al-Karkhi and Bishr al-Hafi. {cite:sharh-usul-itiqad-basira p. 1621} {cite:sharh-usul-itiqad-basira p. 1624} {cite:sharh-usul-itiqad-basira p. 1625} {cite:sharh-usul-itiqad-basira p. 1626}
 
-## Apa yang tidak disebutkan di sini
-Bab-bab dalam kitab itu sendiri belum dibaca kecuali dalam konteks Al-Qur'an; perkataan Ash'ari dan Maturidis tentang firman Tuhan, serta pembacaan para sejarawan tentang cobaan penciptaan Al-Qur'an, memerlukan sumbernya.
+## The edition in the museum
+This is a complete text with hadith references and notes by Abu Ya'qub Nash'at ibn Kamal al-Misri, prepared under the Dar al-Basira office in Alexandria together with Dar al-Athar in Sana'a. It opens with the editor's introduction, dated Cairo, 14 Jumada II 1422 AH (2 September 2001), and a life of the author. {cite:sharh-usul-itiqad-basira p. 1} {cite:sharh-usul-itiqad-basira p. 2} {cite:sharh-usul-itiqad-basira p. 16} The editor notes a manuscript abridgement by an unknown author, *Kashif al-Ghumma*, which drops the chains and keeps the texts. {cite:sharh-usul-itiqad-basira p. 21}
+
+## Not covered here
+The book's chapters themselves have not yet been read, apart from the passage on the Qur'an. The Ash'ari and Maturidi positions on God's speech, and historians' readings of the inquisition over the created Qur'an, need their own sources.

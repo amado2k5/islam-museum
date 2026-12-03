@@ -1,12 +1,12 @@
 ---
 id: concept/zij-sabi-cause-of-retrograde-motion-in-the-planets
 lang: en
-source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/zij-sabi-cause-of-retrograde-motion-in-the-planets.md}
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/concept/zij-sabi-cause-of-retrograde-motion-in-the-planets.md}
 ---
-## Ringkasan
-Al-Battani menunjukkan bahwa planet pengembara tampak mundur ketika berada di paruh bawah yang lebih dekat dengan siklus bujurnya, karena persamaannya berubah dalam sehari lebih lama daripada gerakan rata-ratanya. Kemudian posisinya di zodiak tertinggal dari posisi sebelumnya, dan melanjutkan gerakan maju setelah melewati titik singgung siklus longitudinal. {cite:zij-sabi-nallino-byblion p.98}.
+## Summary
+Al-Battani shows that a wandering planet seems to recede when it is in the lower half closer to its epicycle, because its equation changes in one more day than its average movement. Its position on the zodiac then lags behind its previous position, and it resumes its forward movement after passing the tangent point of the epicycle. {cite:zij-sabi-nallino-byblion p.98}.
 
-## Bukan gerakan dari planet itu sendiri
-Ia berpendapat bahwa planet ini tidak memiliki gerak retrograde sendiri; penampilannya berasal dari perubahan posisi bola dan posisi rotasinya. {cite:zij-sabi-nallino-byblion p.98}.
+## Not a movement of the planet itself
+He argues that the planet does not have retrograde motion in itself; its appearance comes from the changing centers of its spheres and its position on the epicycle. {cite:zij-sabi-nallino-byblion p.98}.

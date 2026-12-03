@@ -2,27 +2,26 @@
 id: concept/rutab
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/rutab.md}
+translators: [ai]
 ---
 
-## Seleksi
-Baru dipilih dari berbagai jenis {cite:canon-ibn-sina-print-v1 p.664}
+## Choice
+The freshly picked of every kind {cite:canon-ibn-sina-print-v1 p.664}
 
 ## Temperament
-Panas di derajat kedua, lembap di derajat pertama, dan dikatakan bahwa suhunya lebih tinggi daripada kelembapannya; jenisnya tidak semuanya sama, tetapi semakin manis jenisnya, semakin panas {cite:canon-ibn-sina-print-v1 p.664}
+Hot in the second degree, moist in the first, and it is said that its heat is greater than its moisture; its kinds are not all equal, but the sweeter a kind, the hotter it is {cite:canon-ibn-sina-print-v1 p.664}
 
-## Kata kerja dan Properti
-Darah yang dihasilkan cepat membusuk dan buruk, dan almond serta jalanjapine mengatasinya, dengan selada, cuka, dan cycanjapine yang sudah dibuat di bagian akhir {cite:canon-ibn-sina-print-v1 pp.664-665}
+## Actions and properties
+The blood engendered from it is quick to putrefy and poor, and almond and jallanjabin set it right, with lettuce taken beforehand and vinegar and sikanjabin at the end {cite:canon-ibn-sina-print-v1 pp.664-665}
 
-## Organ makanan
-Bermanfaat untuk dingin perut {cite:canon-ibn-sina-print-v1 p.665}
+## Digestion and the organs of nourishment
+It is beneficial for the cold stomach {cite:canon-ibn-sina-print-v1 p.665}
 
-## Organ jiwa
-Merusak laring dan suara {cite:canon-ibn-sina-print-v1 p.665}
+## Respiratory organs
+It harms the larynx and the voice {cite:canon-ibn-sina-print-v1 p.665}
 
 ## Excretory organs
-Itu melembutkan feses. {cite:canon-ibn-sina-print-v1 p.665}
+It softens the stool {cite:canon-ibn-sina-print-v1 p.665}
 
 ## Womb, menses, foetus and desire (labelled book listing, held for the founder's ruling)
-Buku tersebut menyebutkan bahwa itu menambah sperma {cite:canon-ibn-sina-print-v1 p.665}
+The book lists that it adds to the substance of semen {cite:canon-ibn-sina-print-v1 p.665}

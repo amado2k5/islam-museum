@@ -2,21 +2,26 @@
 id: building/qaytbay-complex-cairo
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/building/qaytbay-complex-cairo.md}
+translators: ["Claude Code (OCR-harvest worker H), translation"]
+status:
+  review: published
+provenance:
+  generated_by: "Claude Code (OCR-harvest worker H)"
+  model: claude-opus-5-5
+  run: ocr-harvest-2026-11-04
+  source: "source/yeomans-islamic-cairo-2006, pp. 219-224"
 ---
-## Ringkasan
-Kompleks [[person/qaytbay|Ashraf Qaitbay]] Al-Funeral (1472-1474 M) di selatan [[place/eastern-cemetery-cairo|Pemakaman Timur]], di lingkungan perumahan yang padat penduduk saat ini, Yumanz dianggap sebagai mahakarya arsitektur dan salah satu bangunan terbaik pada masa itu dari segi garis keturunan dan keahlian, dan desain serta tata letaknya terinspirasi oleh sebuah kompleks [[building/emir-qurqumas-complex|Qarqamas]] Setelah itu. {cite:yeomans-islamic-cairo-2006 p.219}
+## Overview
+[[person/qaytbay|Al-Ashraf Qaytbay]]'s funerary complex (1472-1474) in the south of the [[place/eastern-cemetery-cairo|Eastern Cemetery]], today a dense residential quarter, is in Yeomans's view a masterpiece and one of the best proportioned and crafted buildings of its age; its composition and plan inspired the later [[building/emir-qurqumas-complex|Qurqumas complex]]. {cite:yeomans-islamic-cairo-2006 p.219}
 
-## Antarmuka
-Gerbang di sisi timur laut dikelilingi oleh menara di sebelah kanan dan [[concept/sabil-kuttab|Jalan dan Buku]] Di sebelah kiri; ia menaiki dengan tangga, dan memiliki tutup tiga lapis dengan muqarna dan langit-langit bersilang dengan inlay berkilau seperti kakalogram, dengan batu berwarna tanah liat panggang dan biskuit. {cite:yeomans-islamic-cairo-2006 p.219} Menara ini berada di atas dasar persegi dengan tiga batang: segi delapan dengan ceruk melengkung, batang dengan tulisan bintang, giosk dengan delapan kolom, dan puncak bulat. {cite:yeomans-islamic-cairo-2006 p.219} Air mancur dan buku itu seimbang, kokoh dan berongga: jendela perunggu berat di bagian bawah, mashrabiya halus di pakan buku, di bawah langit-langit kayu mencolok yang dicat emas di dalamnya. {cite:yeomans-islamic-cairo-2006 p.221} Yomanz melihat pengaturan jendela dari sabil ke kubah sebagai pelajaran proporsi, dengan kanopi berbentuk bunga lily. {cite:yeomans-islamic-cairo-2006 p.221}
+## The façade
+The portal on the north-east is flanked by the minaret on the right and the [[concept/sabil-kuttab|sabil-kuttab]] on the left; reached by steps, it has a trilobed muqarnas hood and a groined vault filled with kaleidoscopic ablaq inlay in terracotta and biscuit-coloured stone. {cite:yeomans-islamic-cairo-2006 p.219} The minaret rises from a square base in three shafts: an octagon with keel-arched niches, a shaft with stellar strapwork, and an eight-columned pavilion with a bulbous finial. {cite:yeomans-islamic-cairo-2006 p.219} The sabil-kuttab balances solid and void: heavy bronze grilles below, fragile mashrabiyya in the kuttab arcades above, under cantilevered eaves gilded and painted inside. {cite:yeomans-islamic-cairo-2006 p.221} Yeomans calls the fenestration from sabil-kuttab to mausoleum a masterly piece of proportioning, finished by fleur-de-lis crenellation. {cite:yeomans-islamic-cairo-2006 p.221}
 
-## Kubah
-Kubah ini berdiri di atas gulungan bergelombang di sudut area transisi, ditutupi motif bintang yang saling terkait dengan arabesque. Pengenalan arabesque dianggap sebagai inovasi, karena sebelumnya, hanya kubahnya yang bersifat geometris. {cite:yeomans-islamic-cairo-2006 p.221} Behrens Abu Saif menganalisis desain ini sebagai gambar dari pandangan atas: sebuah bintang dengan enam belas titik yang berpusat di bagian atas kubah menutupi bagian atasnya, dengan garis-garis yang memanjang membentuk deretan bintang tidak beraturan dengan tujuh belas titik mengarah ke dasar, dengan arabesque mengisi ruang untuk menyembunyikan ketidakteraturan. {cite:yeomans-islamic-cairo-2006 p.221} {cite:yeomans-islamic-cairo-2006 p.222}
+## The dome
+The dome rises on rippling scrolls at the corners of the zone of transition and is covered with stellar strapwork interlaced with arabesque, an innovation, Yeomans notes, since earlier domes carried only geometric ornament. {cite:yeomans-islamic-cairo-2006 p.221} Behrens-Abouseif analyses the design as drawn from a bird's-eye view: a sixteen-pointed star centred on the apex covers the upper half, its lines continued into a row of irregular seventeen-pointed stars towards the base, with arabesque filling the spaces to hide the irregularities. {cite:yeomans-islamic-cairo-2006 p.221} {cite:yeomans-islamic-cairo-2006 p.222}
 
-## Sekolah
-Di dalam sekolah, seorang pejuang berbentuk [[concept/qaa|Aula]], dengan aula rendah di tengah yang beratap lentera segi delapan, dikelilingi oleh dua iwan yang tidak rata dengan lengkungan pedestal, yang terbesar adalah aula doa, dan dua iwan samping seperti ceruk sempit dan tinggi. {cite:yeomans-islamic-cairo-2006 p.222} Langit-langitnya dilapisi emas dan dicat dengan kemewahan yang luar biasa, dan lentera menampilkan motif bintang dengan empat belas bentuk sisi dengan delapan cangkir arabesque dan langit-langit tengah dengan tulisan, dan lantai terbuat dari marmer berwarna dengan lingkaran yang saling mengunci dan dekorasi yang pecah. {cite:yeomans-islamic-cairo-2006 p.222} Marmer mihrab telah dilucutkan, tetapi mimbar asli tetap ada, salah satu yang terbaik pada era itu, sebanding dengan mimbar Qaitbay lainnya di Victoria and Albert Museum. {cite:yeomans-islamic-cairo-2006 p.223}
+## The madrasa
+The madrasa interior is cruciform on the [[concept/qaa|qa'a]] model: a sunken durqa'a under an octagonal lantern, two unequal iwans framed by horseshoe arches, the larger the prayer hall, and lateral iwans as tall narrow recesses. {cite:yeomans-islamic-cairo-2006 p.222} The gilded, painted roofing is magnificent: the lantern holds a stellar pattern of fourteen-sided figures with eight arabesque roundels and a central calligraphic medallion, over a polychrome marble floor of interlacing circles and chevrons. {cite:yeomans-islamic-cairo-2006 p.222} The mihrab has lost its marble, but the original minbar survives, one of the finest of the period, equal to Qaytbay's other minbar in the Victoria and Albert Museum. {cite:yeomans-islamic-cairo-2006 p.223}
 
-## Kompleks multifungsi
-Kompleks ini mencakup, bersama dengan masjid, kubah, dan sekolah, sebuah bangku, yaitu arcade resepsi di lantai dua, yang diambil dari bangunan rumah, tempat tinggal untuk para Sufi, dan gudang seperempat di atas agen. {cite:yeomans-islamic-cairo-2006 p.224}
+## A multi-purpose complex
+Besides mosque, mausoleum and madrasa, the complex included a maq'ad (a second-storey reception loggia drawn from domestic architecture), lodgings for Sufis, and a rab' built over the storerooms of a wakala. {cite:yeomans-islamic-cairo-2006 p.224}

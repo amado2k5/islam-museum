@@ -2,31 +2,30 @@
 id: concept/amn
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/amn.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Definisi
-Keamanan adalah kebalikan dari ketakutan, yang tidak mengharapkan bahaya dalam waktu mendatang, dan penggunaannya oleh para ahli hukum tidak melampaui makna linguistiknya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3409}
-Istilah terkait: keselamatan, yang menurut para ahli hukum adalah kontrak yang menunjukkan penolakan sementara atau permanen untuk tidak bertarung dengan orang kafir, baik secara individu maupun kolektif; ketakutan, yaitu kepanikan; dan pengepungan, yaitu pencegahan dan penahanan selama Haji. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3409}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3410}
+## Definition
+Amn is the opposite of fear: the absence of an expected harm in the time to come, and the jurists keep the lexical meaning. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3409}
+Related terms are aman, the contract of abstaining from fighting unbelievers, temporary or permanent, for one or more; khawf, fear; and ihsar, being prevented by an enemy from completing the rites of hajj or umra. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3409}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3410}
 
-## Kebutuhan masyarakat akan keamanan dan kewajiban Imam
-Keamanan bagi individu, masyarakat, dan negara adalah salah satu aspek terpenting dalam kehidupan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3410} Al-Mawardi menjelaskan bahwa Imamat didirikan untuk mewakili suksesi Nabi dalam menjaga agama dan urusan duniawi, dan bahwa tugas Imam meliputi: menjaga agama, melaksanakan keputusan, melindungi telur, menetapkan hukuman hudud, memperkuat perbatasan, melawan mereka yang menentang Islam, mengumpulkan amal dan amal, menghitung hadiah, mengangkat wali, dan mengelola urusan sendiri. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3410}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3411}
+## Need for security and the ruler's duty
+Security for the person, the community and the state is among the most necessary foundations of life. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3410} Al-Mawardi held that the imamate is to succeed the Prophet in guarding the religion and governing the world, and lists the duties of the imam: guarding the religion, enforcing rulings, protecting the realm, enforcing penalties, fortifying the frontiers, fighting those who oppose Islam, collecting the fay' and alms, setting stipends, appointing trustworthy agents, and attending to affairs in person. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3410}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3411}
 
-## Memerlukan keamanan dalam ibadah
-Keamanan mengacu pada keselamatan nyawa, kekayaan, kehormatan, agama, dan intelek, yang merupakan hal-hal esensial. Para ahli hukum sepakat bahwa keamanan seseorang adalah syarat untuk kewajiban melakukan ibadah. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3411}
-- Penyucian: Siapa pun yang takut akan kehancuran dengan menggunakan air, baik untuk musuh, pencuri, singa, luka, atau penyakit, harus melakukan tayammum, seperti yang Allah katakan dalam Surah An-Nisa dan firman-Nya: "Dan jangan bunuh diri." {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3411}
-- Doa: Menghadapi Qibla menjadi batal ketika ada ketakutan terhadap musuh atau singa, seperti yang Dia katakan: "Jika Aku memerintahkanmu melakukan sesuatu, maka lakukanlah sebanyak yang kamu bisa." {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3411}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3412}
-- Kelompok: Disebabkan oleh ketakutan akan nyawa, kekayaan, atau kehormatan seseorang, seperti dalam hadis Ibn Abbas: "takut atau sakit." {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3412}
-- Haji: Tidak wajib bagi siapa pun yang takut akan dirinya sendiri, kekayaannya, atau kehormatannya dari musuh, singa, atau pencuri. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3412}
+## Security as a condition of worship
+Security means the safety of life, property, honour, religion and reason, the necessities of life. The jurists agree that a person's safety is a condition of the obligation to worship. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3411}
+- Purity: one who fears death from using water, from an enemy, a thief, a beast, a wound or an illness makes tayammum, citing the verses of al-Nisa and the words "do not kill yourselves". {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3411}
+- Prayer: facing the qibla lapses under fear of an enemy or a beast, citing the saying "if I command you something, do as much of it as you can". {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3411}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3412}
+- Congregation: lapses for fear to life, property or honour, citing the report of Ibn Abbas on fear and illness as excuses. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3412}
+- Pilgrimage: not obligatory on one who fears for his life, property or honour from an enemy, a beast or a thief. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3412}
 
-## Keamanan dalam Transaksi dan Kejahatan Berat
-- Perumahan: Suami harus menyediakan tempat tinggal untuk istrinya, dan salah satu syaratnya adalah dia mengasuransikan dirinya sendiri dan propertinya di sana. Jika suami memperlakukannya dengan buruk, hakim harus menyediakan tempat tinggal yang dapat dipercaya untuknya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3413}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3414}
-- Pembalasan bagi mereka yang kurang dari kehidupan: Diperlukan untuk memenuhi kewajiban yang ditetapkan tanpa perlindungan dan keamanan tambahan dari proses persalinan, dan pembalasan ditunda karena takut bahaya seperti panas dan dingin ekstrem, atau bagi wanita hamil. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3414}
-- Hukuman cambuk: Tidak dilakukan jika ada rasa takut akan kematian, karena bersifat pencegahan dan tidak merusak. Hukuman ini tidak diterapkan dalam panas dan dingin ekstrem, maupun pada orang sakit sampai mereka pulih, maupun pada wanita hamil sampai dia melahirkan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3414}
-- Bepergian dengan uang perusahaan atau spekulasi secara menakutkan tidak diperbolehkan kecuali dengan izin dari mitra. Deposit juga diperhitungkan oleh Hanafi, Hanbali, Shafi'i dan Maliki, dan harus diserahkan kepada pemiliknya jika ia ingin bepergian. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3415}
-- Mewajibkan lembaga peradilan di negara lain untuk melindungi pemberi pinjaman dari bahaya jalan: dilarang oleh mayoritas, diizinkan oleh Malili dalam kasus ketakutan umum, dan diizinkan oleh Hanbalis dalam pandangan yang paling benar. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3415}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3416}
+## Security in dealings and penalties
+- Lodging: a husband must lodge his wife, and the lodging must be safe for her person and property; if he treats her badly, the judge lodges her beside a trustworthy neighbour. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3413}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3414}
+- Retaliation below the level of killing requires that the like can be taken without excess or spread of harm; it is delayed in extreme heat or cold, illness, or pregnancy. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3414}
+- Flogging as a penalty is not carried out where death is feared; not in extreme heat or cold, not on the sick until recovery, not on a pregnant woman until she delivers. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3414}
+- Travel with partnership or profit-sharing capital on an unsafe road needs the partner's leave; with a deposit, the Hanafis and Hanbalis hold that it is forbidden on an unsafe road, and the Shafi'is and Malikis require return of the deposit to its owner. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3415}
+- A loan made on condition that it is repaid in another town, to avoid the danger of the road, is forbidden by most jurists; the Malikis allow it in general danger, and the Hanbalis allow it in the sounder view. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3415}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3416}
 
-## Keamanan di Haram dan keselamatan non-Muslim
-- Tempat suci ini adalah tempat aman bagi umatnya dan mereka yang mencari perlindungan di sana, dan Nabi berfirman pada hari penaklukan bahwa tempat itu dilarang sampai Hari Penghakiman. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3416}
-- Ketidaksalahan seorang Muslim dalam dirinya dan kekayaannya, menurut hadits: "Aku diperintahkan untuk melawan rakyat sampai mereka berkata, 'Tidak ada tuhan selain Allah.'" {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3416}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3417}
-- Keamanan bagi kafir ada dua jenis: yang pertama dikontrak oleh Imam atau wakilnya, yang bersifat sementara seperti gencatan senjata, atau seumur hidup, seperti kontrak dhimma, asalkan jizya dibayar, seperti yang Allah katakan: "Lawanlah orang yang tidak percaya kepada Allah. Sampai mereka membayar jizya." Yang kedua dikeluarkan oleh Muslim untuk jumlah terbatas, berdasarkan hadits: "Orang beriman akan memiliki darah yang setara." {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3417}
+## The sanctuary and the security of unbelievers
+- The sanctuary was a place of safety for its people and for those who took refuge there; the Prophet declared it sacred until the Day of Resurrection. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3416}
+- A Muslim's life and property are protected, following the saying "I am commanded to fight people until they say there is no god but God". {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3416}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3417}
+- Aman for unbelievers is of two kinds: one granted by the imam or his deputy, either temporary as a truce, or permanent as the covenant of protection on paying the poll-tax, citing the verse on fighting those who do not believe until they pay the poll-tax; and one granted by an individual Muslim to a limited number, citing the hadith that believers' blood is equal and the least of them may give protection. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3417}

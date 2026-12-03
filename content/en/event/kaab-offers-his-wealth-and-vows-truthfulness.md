@@ -2,24 +2,23 @@
 id: event/kaab-offers-his-wealth-and-vows-truthfulness
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/kaab-offers-his-wealth-and-vows-truthfulness.md}
+translators: ["Devin (SWE-2), draft translation"]
 ---
-## Ringkasan
-Ka'b menawarkan hartanya sebagai amal, sehingga Nabi memerintahkannya untuk menahan sebagian, sehingga ia mengambil panahnya dari Khaybar dan bersumpah akan benar-benar dalam hadits yang tersisa. {cite:ibn-hisham-saqqa 4/180-181}
+## Summary
+Ka'b offered his wealth in charity; the Prophet ordered him to keep part of it, so he kept his share of Khaybar and vowed to speak only truth for the rest of his life. {cite:ibn-hisham-saqqa 4/180-181}
 
-## Penawaran
-Ka'b bersabda: Wahai Rasulullah, di antara pertobatan saya kepada Allah adalah menarik dari harta saya sebagai amal kepada Allah dan Rasul-Nya. Nabi bersabda: "Saya menahan sebagian dari harta Anda darimu, karena itu lebih baik untuk Anda." {cite:ibn-hisham-saqqa 4/180}
+## The offer
+Ka'b said: Messenger of God, part of my repentance to God is that I divest myself of my wealth as charity to God and His Messenger. The Prophet said: "keep part of your wealth — it is better for you." {cite:ibn-hisham-saqqa 4/180}
 
-## Khyber Share
-Dia berkata: Aku memegang panahku yang ada di Khaybar. Dia berkata: Allah menyelamatkannya dengan kebenaran, dan di antara pertobatannya adalah tidak berkata apa pun selain kebenaran selama dia hidup. {cite:ibn-hisham-saqqa 4/180}
+## The Khaybar share
+He said: then I keep my share at Khaybar. And he said that God saved him through truthfulness, and part of his repentance was to speak nothing but truth as long as he lived. {cite:ibn-hisham-saqqa 4/180}
 
-## Meditasi tumit
-Ka'b berkata bahwa ia tidak mengenal siapa pun yang telah diuji Allah dalam kebenaran hadits lebih baik daripada yang telah ia uji, dan ia tidak pernah berbohong dengan sengaja sejak mengatakan itu, dan ia berharap Allah akan melindunginya dari apa yang tersisa. {cite:ibn-hisham-saqqa 4/181}
+## Ka'b's reflection
+Ka'b said he knew no one God had tried in truthfulness of speech better than He had tried him, and that he had not deliberately lied since he said that — and he hoped God would preserve him for what remained. {cite:ibn-hisham-saqqa 4/181}
 
-## berkah terbesar
-Ia berkata bahwa Allah tidak memberinya berkah yang lebih besar dalam diri-Nya setelah membimbingnya kepada Islam daripada kebenaran Nabi pada masa itu, agar kebohongannya tidak musnah seperti mereka yang berbohong. {cite:ibn-hisham-saqqa 4/181}
+## The greatest blessing
+He said God had not blessed him, after guiding him to Islam, with a blessing greater in his eyes than his truthfulness to the Prophet that day — that he did not lie to him and perish as those who lied perished. {cite:ibn-hisham-saqqa 4/181}
 
 ## Source notes and markers of doubt
-- Dalam versi (A), 'ma baqiyat' menggantikan 'ma hayyat' menurut editor (hlm.180, catatan kaki 1).
-- Frasa "karena mereka yang berbohong meninggal" berasal dari kata-kata Ka'b, bukan dari museum.
+- In manuscript (a) "as long as I remain" appears instead of "as long as I live", per the editors (p. 180 n. 1).
+- The phrase "as those who lied perished" is Ka'b's words, not the museum's.

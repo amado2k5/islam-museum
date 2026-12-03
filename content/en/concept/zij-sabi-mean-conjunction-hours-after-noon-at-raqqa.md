@@ -2,11 +2,10 @@
 id: concept/zij-sabi-mean-conjunction-hours-after-noon-at-raqqa
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/zij-sabi-mean-conjunction-hours-after-noon-at-raqqa.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Konjungsi dihitung dari hari-hari bulan dan jam yang sama dari tengah hari di Raqqa hingga waktu konjungsi atau oposisi dengan gerakan moderat. Kemudian matahari rata-rata, bulan rata-rata, anomali bulan, dan pergerakannya di lintang diambil dari empat tabel untuk waktu tersebut. {cite:zij-sabi-nallino-byblion p.139}.
+## Summary
+Al-Battani reckons the mean conjunction from the days that have passed in the month and the equated hours from noon at Raqqa to the time of conjunction or opposition by their mean motions. The mean Sun, the mean Moon, the Moon's anomaly and its motion in latitude are then taken from the four tables for that time. {cite:zij-sabi-nallino-byblion p.139}.
 
-## Perhitungan menurut sejarah Koptik
-Saat menghitung tanggal Koptik, tahun dari Dhu al-Qarnayn dihitung dengan tahun saat ini, dan dua ratus delapan puluh tujuh dikurangi; sisanya dihitung dalam tabel, dan hari Koptik dihitung sebagai Tutat. {cite:zij-sabi-nallino-byblion p.139}.
+## Reckoning by the Coptic date
+When the reckoning uses the Coptic date, the years are counted from Dhu al-Qarnayn with the current year, and two hundred and eighty-seven is taken away; the remainder is looked up in the tables, and the Coptic days are counted from Tut. {cite:zij-sabi-nallino-byblion p.139}.

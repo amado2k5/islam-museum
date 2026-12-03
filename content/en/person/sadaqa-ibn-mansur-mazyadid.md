@@ -2,20 +2,19 @@
 id: person/sadaqa-ibn-mansur-mazyadid
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/sadaqa-ibn-mansur-mazyadid.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Sadaqah bin Mansur bin Dubays bin Ali bin Mazid Al-Asadi, Emir [[group/banu-mazyad|Bani Mazid]] Pembangun Hillah di Irak. Dia dijuluki 'Raja orang Arab.' {cite:tarikh-ibn-khaldun-ibar}
+## Overview
+Sadaqa ibn Mansur ibn Dubays ibn Ali ibn Mazyad al-Asadi, amir of the [[group/banu-mazyad|Banu Mazyad]] and builder of al-Hilla in Iraq. He was given the title "King of the Arabs" {cite:tarikh-ibn-khaldun-ibar}.
 
-## Emiratnya
-Dia adalah salah satu penguasa [[polity/mazyadid-dynasty|Negara Muzaidi]]. Ia adalah salah satu pendukung terbesar Sultan Muhammad bin Malik Shah atas saudaranya Barkiyarq, sehingga ia memberinya mediator dan izin untuk memerintah Basra. {cite:tarikh-ibn-khaldun-ibar}
+## His rule
+He was one of the rulers of the [[polity/mazyadid-dynasty|Mazyadid state]]. He was among the greatest supporters of Sultan Muhammad ibn Malik Shah against his brother Barkiyaruq. The Sultan granted him Wasit and permitted him to rule Basra {cite:tarikh-ibn-khaldun-ibar}.
 
-## Pembunuhannya
-Nazi'ah al-Sultan [[person/muhammad-tapar|Muhammad]] di kerajaan setelah ia menyewakan Sarkhab ibn Kay Khosrow. Ketika mereka bertemu di akhir Rajab tahun 501 H, pemujaan dan kesombongan meninggalkannya. Ia menyerang Turki sambil berteriak, 'Aku adalah Raja orang Arab, aku adalah Amal.' Sebuah panah mengenai dia, membunuhnya oleh seorang pelayan Turki bernama Barghash, dan mengangkat kepalanya ke arah sultan. Ini selama dua puluh satu tahun masa emiratnya. {cite:tarikh-ibn-khaldun-ibar}
+## His death
+Sultan [[person/muhammad-tapar|Muhammad]] contested his rule after he had given protection to Sarkhab ibn Kaykhusraw. When the two met at the end of Rajab in the year 501 AH, the Ubada and the Khafaja deserted him. He charged the Turks, calling out, "I am the King of the Arabs, I am Sadaqa." An arrow struck him, and a Turkish youth named Barghash killed him, and his head was carried to the Sultan. This was twenty-one years into his rule {cite:tarikh-ibn-khaldun-ibar}.
 
-## Karakteristiknya
-Ibn Khaldun menggambarkannya sebagai sosok yang dermawan, pemaaf, jujur, dan adil, yang membaca tetapi tidak menulis, serta memiliki perpustakaan buku dalam kaligrafi yang dikaitkan. {cite:tarikh-ibn-khaldun-ibar}
+## His character
+Ibn Khaldun describes him as generous, forbearing, truthful and just. He could read but not write, and he had a library of books in attributed hands {cite:tarikh-ibn-khaldun-ibar}.
 
-## Catatan untuk Peneliti
-- Tanggal kematian (501 H, sekitar April 1108 M) diturunkan, dan catatan ini tidak didukung oleh sumber sekunder. Sumber tambahan diperlukan.
+## Notes for researchers
+- The date of death (501 AH, around April 1108 CE) is derived, and the calculation is not confirmed by a second source. It needs an additional source.

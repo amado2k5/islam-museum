@@ -2,22 +2,21 @@
 id: work/fatwa-iifa-262-sharia-governance-in-islamic-finance
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/fatwa-iifa-262-sharia-governance-in-islamic-finance.md}
+translators: []
 ---
 
-## Ringkasan
+## Summary
 
-Keputusan kolektif oleh International Islamic Fiqh Academy yang mendefinisikan tata kelola Syariah di lembaga keuangan Islam dan menetapkan regulasi untuknya. {cite:iifa resolution 262}
+A collective resolution of the International Islamic Fiqh Academy defining sharia governance in Islamic financial institutions and setting rules for it. {cite:iifa resolution 262}
 
-## Pokok Keputusan
+## The subject
 
-Dewan meninjau penelitian dan pembahasan yang diajukan mengenai tata kelola Syariah di lembaga keuangan Islam kontemporer. {cite:iifa resolution 262}
+The Academy's council considered the research papers and deliberations on sharia governance in contemporary Islamic financial institutions. {cite:iifa resolution 262}
 
-## Apa yang diputuskan oleh Dewan
+## What the Academy resolved
 
-Akademi menegaskan keputusan No. 177 (19/3) mengenai peran pengawasan Syariah atas bank-bank Islam dan aturan ijtihad serta fatwa dalam badan Syariah. {cite:iifa resolution 262} Ia mendefinisikan tata kelola Syariah sebagai sistem sistem, aturan, kebijakan, dan prosedur yang mengatur kepatuhan Syariah serta menyeimbangkan tujuan ekonomi, kepatuhan, dan reputasi institusional, serta menyerukan penyatuan referensi Syariah untuk industri keuangan Islam. {cite:iifa resolution 262} Diputuskan bahwa administrasi kelembagaan tidak memiliki wewenang untuk mempengaruhi independensi anggota badan Syariah, dan bahwa otoritas serta otoritas pemeringkat dan audit harus mematuhi keputusan grup serta menghindari produk yang melarangnya. Otoritas pengawas harus mengatur penerbitan sukuk untuk memastikan kepemilikan sebenarnya atas aset mereka dan tanggung jawab atas konsekuensinya. {cite:iifa resolution 262}
+The Academy reaffirmed its resolution 177 (3/19) on the role of sharia supervision in Islamic banks and the rules it laid down for ijtihad and fatwa in sharia boards. {cite:iifa resolution 262} It defined sharia governance as a system of regulations, rules, policies and procedures that secures sharia compliance while balancing economic aims, compliance and institutional reputation, and called for a unified sharia reference for the Islamic finance industry. {cite:iifa resolution 262} It resolved that institutions' management may hold no power that affects the independence of sharia board members; that boards, rating and audit bodies must follow the Academy's resolutions and avoid products it has barred; and that supervisory authorities must govern sukuk issues so that holders truly own the underlying assets and bear their consequences. {cite:iifa resolution 262}
 
 ## About this record
 
-Akademi Fiqh Islam Internasional, yang berafiliasi dengan Organisasi Kerjasama Islam, mengeluarkan resolusi No. 262 ini pada sesi ke-26 di Doha (6–10 Dhu al-Qi'dah 1446 H, sesuai dengan 4–8 Mei 2025), dan menerbitkannya di situs webnya iifa-aifi.org. {cite:iifa resolution 262} Museum mencatat teks ini sebagai dokumen sejarah yang dikaitkan dengan penulisnya dan tidak mengeluarkan fatwa.
+The International Islamic Fiqh Academy, an organ of the Organisation of Islamic Cooperation, adopted this as resolution 262 at its 26th session in Doha (6–10 Dhu al-Qa'da 1446, 4–8 May 2025), and published it on iifa-aifi.org. {cite:iifa resolution 262} The museum records this text as a historical document attributed to the body or scholar that issued it; it issues no ruling of its own.

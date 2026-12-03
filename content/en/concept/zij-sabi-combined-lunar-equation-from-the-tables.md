@@ -2,11 +2,10 @@
 id: concept/zij-sabi-combined-lunar-equation-from-the-tables
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/zij-sabi-combined-lunar-equation-from-the-tables.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Al-Batani menjelaskan bahwa gambar dari Tabel 3 adalah persamaan anomali, dan gambar dari Tabel 4 adalah persamaan elongasi. Jika anomali yang dikoreksi kurang dari seratus delapan puluh derajat, persamaan majemuk ditambahkan ke posisi rata-rata bulan, dan jika lebih besar, dikurangi. {cite:zij-sabi-nallino-byblion p.112}.
+## Summary
+Al-Battani explains that the figure from the third table is the equation of the anomaly and the figure from the fourth table is the equation of the elongation. If the corrected anomaly is less than a hundred and eighty degrees the composite equation is added to the Moon's mean place, and if it is more it is subtracted. {cite:zij-sabi-nallino-byblion p.112}.
 
-## Tabel Lima dan Penambahan
-Tabel Lima menunjukkan jumlah yang ditambahkan ke persamaan terpadu menurut perekam; hasilnya ditambahkan ke persamaan tunggal untuk membentuk komposisi, lalu ditambahkan atau dikurangi dari posisi rata-rata bulan sesuai lokasi. {cite:zij-sabi-nallino-byblion p.112}.
+## The fifth table and the addition
+The fifth table gives the amount added to the single equation according to the minutes; the result is added to the single equation to give the composite, which is then added to or subtracted from the Moon's mean place according to position. {cite:zij-sabi-nallino-byblion p.112}.

@@ -2,14 +2,13 @@
 id: concept/canon-the-wet-nurses-food
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/canon-the-wet-nurses-food.md}
+translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
 ---
-## Ringkasan
-Setelah pengasuh memenuhi persyaratannya, makanannya harus berkualitas tinggi: gandum, anggur tua, daging domba dan bayi, ikan yang dagingnya tidak busuk maupun keras, bersama dengan selada, almond, dan hazelnut, sementara rempah terburuk untuk susunya adalah rocket, mustard, basil, dan mint memiliki kekuatan ini {cite:canon-ibn-sina-print-v1 pp.205-206}.
+## Summary
+Once the wet nurse meets her conditions, her food must be of good quality: wheat, old wine, meat of lambs and kids, fish whose flesh is neither rotten nor hard, with lettuce, almonds and hazelnuts, while the worst herbs for her milk are rocket, mustard and basil, and mint has some of that force {cite:canon-ibn-sina-print-v1 pp.205-206}.
 
-## Apa yang patut dipuji
-Ketika memenuhi persyaratannya, makanannya harus sangat baik: terbuat dari gandum, anggur tua, daging domba dan bayi kecil, serta ikan yang dagingnya tidak busuk maupun keras. Selada adalah makanan yang dipuji, begitu juga almond dan kacang hazel {cite:canon-ibn-sina-print-v1 p.205}.
+## What is praised
+When she meets her conditions, her food must be made excellent: it is drawn from wheat, old wine, meat of lambs and kids, and fish whose flesh is neither putrid nor tough. Lettuce is a praised food, and almonds and hazelnuts as well {cite:canon-ibn-sina-print-v1 p.205}.
 
-## Apa yang merusak susu
-Herbal terburuk untuk mereka adalah rocket, mustard, dan basil, yang merusak susu, dan mint memiliki sebagian kekuatan ini {cite:canon-ibn-sina-print-v1 p.206}.
+## What spoils milk
+The worst herbs for her are rocket, mustard and basil, which spoil the milk, and mint has some of that force {cite:canon-ibn-sina-print-v1 p.206}.

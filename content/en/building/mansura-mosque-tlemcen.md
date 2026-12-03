@@ -2,12 +2,17 @@
 id: building/mansura-mosque-tlemcen
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/building/mansura-mosque-tlemcen.md}
+translators: ["Claude Code (OCR-harvest worker H), translation"]
+status:
+  review: published
+provenance:
+  generated_by: "Claude Code (OCR-harvest worker H)"
+  model: claude-opus-5-5
+  run: ocr-harvest-2026-11-04
+  source: "source/newcomb-decorative-tiles-north-africa-1929, pp. 28, 30"
 ---
 ## Overview
-dalam [[place/mansura-tlemcen|Mansoura]], sekitar satu setengah mil ke barat [[place/tlemcen|Tlemcen]], berdiri runtuhan sebuah masjid yang dianggap banyak orang sebagai salah satu masjid termulia yang diproduksi oleh Maghreb. {cite:newcomb-decorative-tiles-north-africa-1929 p.28} {cite:newcomb-decorative-tiles-north-africa-1929 p.30}
+At [[place/mansura-tlemcen|al-Mansura]], about a mile and a half west of [[place/tlemcen|Tlemcen]], stand the ruins of a mosque whose minaret many consider one of the noblest the Maghreb produced. {cite:newcomb-decorative-tiles-north-africa-1929 p.28} {cite:newcomb-decorative-tiles-north-africa-1929 p.30}
 
-## Menara
-Menara ini terletak di sumbu bangunan dan merupakan pintu masuk utama, dengan pintu yang diukir dengan sangat tepat. Tingginya 125 kaki, sebagian besar terbuat dari batu ukir, dan sebuah prasasti mencatat bahwa menara ini dibangun atas perintah [[person/abu-yaqub-yusuf-an-nasr|Abu Yaqub Yusuf]]. [[person/rexford-newcomb|Newcombe]] Kutipan dari Salah al-Din: Seperti Menara Hassan di Rabat, bagian atasnya dihiasi dengan teralis pita yang saling terkait dengan arcade buta di atasnya, dan ubin hijau serta coklat Faience sebagian besar hilang, berkilau di ceruk ukiran. {cite:newcomb-decorative-tiles-north-africa-1929 p.30}
+## The minaret
+The minaret stands on the axis of the building and served as its main entrance, with a finely carved doorway. It is 125 feet high, largely of hewn stone, and an inscription records that it was erected by order of [[person/abu-yaqub-yusuf-an-nasr|Abu Ya'qub Yusuf]]. [[person/rexford-newcomb|Newcomb]] quotes Saladin: like the Hassan tower at Rabat, its upper part is dressed with a trellis of interlacing bands with blind arcades above, and green and brown faience tiles, now mostly lost, once glinted in the hollows of the carving. {cite:newcomb-decorative-tiles-north-africa-1929 p.30}

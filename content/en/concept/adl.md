@@ -2,20 +2,16 @@
 id: concept/adl
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/adl.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Keadilan dalam bahasa adalah kebalikan dari ketidakadilan, yang merupakan niat dalam masalah dan jalan tengah antara kelebihan dan kelalaian. Dalam istilah ahli hukum, keadilan adalah seseorang yang perbuatan baiknya lebih banyak daripada perbuatan buruknya, dan yang berkarakter mulia tanpa tuduhan {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11512}.
+## Summary
+Linguistically, adl is the opposite of injustice: aiming at what is right and standing between excess and deficiency. In the jurists' usage, an adl is one whose good deeds outweigh his bad ones, a person of good standing who is not open to suspicion {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11512}.
 
 ## Related terms
-Keadilan lebih luas dari keadilan dalam maknanya, dan ketidakadilan berasal dari ketidakadilan dan melampaui batas, dan ketidakmoralan adalah penyimpangan dari ketaatan, yang lebih luas dari ketidakadilan {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11512} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11513}.
+Qist is wider than adl in meaning; zulm originally means injustice and going beyond a limit; fisq means going out of obedience and is wider than zulm {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11512} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11513}.
 
-## Kesimpulan Keseluruhan
-Para ahli hukum menuntut keadilan dalam berbagai kasus, dan ada perbedaan pendapat di antara mereka dalam beberapa di antaranya: memimpin doa; baik Hanafi maupun Shafi'i tidak mewajibkannya, tetapi Hanbalis tidak. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11513}; dan pembayar zakat, yang disepakati untuk menuntut keadilan di dalamnya {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11513}; dan penampakan bulan sabit Ramadan, qibla, kemurnian dan ketidakmurnian air, pengawasan pernikahan, perwalian, pengawasan wakaf, pengawasan anak-anak, imamat besar, peradilan, kesaksian, dan narasi hadits, dengan perbedaan jenis keadilan yang bersyarat antara yang tampak dan tersembunyi {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11514} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11515} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11516} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11517} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11518}. Dalam modifikasi dan kritik narator, kritik yang diinterpretasikan lebih diutamakan daripada modifikasi di pertemuan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11519}. Keadilan harus ditegakkan dalam penilaian antar rakyat, dan dalam keadilan antara istri dan anak dalam pemberian {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11520} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11521}.
+## General ruling
+The jurists require uprightness in several matters and differ on some of them: leading the prayer, where the Hanafis and Shafi'is do not require it and the Hanbalis do {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11513}; the zakat collector, where all agree it is required {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11513}; sighting the crescent of Ramadan, the qibla, the purity or impurity of water, the marriage guardian, the executor, the trustee of an endowment, the guardian of a minor, the supreme imamate, judgeship, testimony and the transmission of hadith, with disagreement about whether the uprightness required is the outward or the inward kind {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11514} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11515} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11516} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11517} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11518}. For a narrator, a reasoned criticism is preferred over a bare commendation when both occur {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11519}. Justice in judgement, and justice between wives and between children in gifts, are also required {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11520} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11521}.
 
-## Lokasi Pencarian
-Sebutkan isu-isu keadilan dalam konteks masing-masing: istilah 'doa memimpin,' 'peradilan,' 'perwalian,' 'kesaksian,' 'wakaf,' 'imamat utama,' 'penampakan bulan sabit,' dan 'penyelesaian' dalam keadilan antara istri dan anak {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11513} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11521}.
-
-## In the Encyclopedia of Islamic Content
-Kartu tersebut menyebutkan bahwa keadilan adalah pilar terpenting dalam pembangunan dan pembangunan serta fondasi di mana negara dan sistem dibangun, dan salah satu karakteristik Islam adalah keadilan dalam biaya dan perintah, serta bahwa manusia setara di hadapan Syariah. {cite:islamenc 114/22432}
+## Where it is discussed
+Matters of uprightness are treated in their own entries: prayer leadership, judgeship, guardianship, testimony, endowments, the supreme imamate, the sighting of the crescent, and equality between wives and children {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11513} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11521}.

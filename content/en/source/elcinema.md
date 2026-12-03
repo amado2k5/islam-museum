@@ -2,12 +2,10 @@
 id: source/elcinema
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/source/elcinema.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-
-## Ikhtisar
-"elCinema.com, Dahlia untuk Teknologi Informasi (elCinema.com). Data referensi — halaman web — dalam bahasa Arab. Basis data bioskop dan televisi Arab terbesar; digunakan untuk ID bisnis Arab, tahun, dan daftar representatif, serta menganalisis setiap peristiwa yang sudah bertanggal berdasarkan sumber sekunder.
+## Overview
+elCinema.com, Dahlia for Information Technology. The largest Arabic database of cinema and television. It is used for the identifiers of Arabic works, their years and their cast lists, and each dated fact is checked against a second source. Reference data, webpage, in Arabic.
 
 ## Reliance on it
-Sumber ini dikutip dalam 54 catatan museum. Tautan: https://elcinema.com (Akses terbuka).
+This source is cited in 54 museum records. Link: https://elcinema.com (open access).

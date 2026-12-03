@@ -2,31 +2,30 @@
 id: person/oki-setiana-dewi
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/oki-setiana-dewi.md}
+translators: []
 ---
-## Ringkasan
-Oki Stiana Dewey adalah seorang aktris, penulis, dan pengkhotbah asal Indonesia, lahir di Batam pada 13 Januari 1989. Ia menjadi terkenal lewat peran utamanya (Anna) dalam film "When Love Swims" (Ketika Cinta Bertasbih) pada tahun 2009, kemudian menjadi salah satu pengkhotbah paling terkemuka di Indonesia melalui televisi dan platform media sosial; saluran YouTube-nya memiliki lebih dari tiga juta pelanggan, dan yayasannya, "Shelter House," memiliki cabang di seluruh Indonesia. {cite:wikipedia-oki-setiana-dewi-id}
+## Summary
+Oki Setiana Dewi is an Indonesian actress, writer and preacher, born in Batam on 13 January 1989. She became known for the lead role of Anna in the film Ketika Cinta Bertasbih (2009) and went on to become one of Indonesia's most visible women preachers on television and social media; her YouTube channel has more than three million subscribers, and her Maskanul Huffadz foundation runs branches across Indonesia. {cite:wikipedia-oki-setiana-dewi-id}
 
-## Kehidupan Awal dan Pendidikan
-Aoki lahir di Batam—yang saat itu merupakan bagian dari Riau—pada 13 Januari 1989. Ia adalah putri sulung dari Solianto dan Univah Lismawati, serta memiliki dua adik perempuan. Ia menghabiskan masa kecilnya di Batam hingga usia enam belas tahun, belajar di sekolah-sekolah tersebut dan kemudian di Depok. Pada tahun 2007, ia mendaftar sastra Belanda di Fakultas Ilmu Kebudayaan Universitas Indonesia, terpilih sebagai mahasiswa baru terbaik di universitas dan perguruan tingginya, lulus pada tahun 2012. {cite:wikipedia-oki-setiana-dewi-id}
+## Early life and education
+Oki was born in Batam — then part of Riau — on 13 January 1989, the first daughter of Sulyanto and Yunifah Lismawati; she has two younger sisters. She spent her childhood in Batam until she was sixteen, then schooled in Depok. In 2007 she began studying Dutch literature at the Faculty of Cultural Sciences, University of Indonesia, was chosen best new student of both the university orientation and her faculty, and graduated in 2012. {cite:wikipedia-oki-setiana-dewi-id}
 
-Setelah lulus, ia belajar hafalan Al-Qur'an dan bahasa Arab di Dar Al-Tarbiah di Debuk dan sebulan di Universitas um Al-Qura di Mekah, kemudian meraih gelar magister pendidikan anak usia dini dari Universitas Negeri Jakarta pada tahun 2016. Pada tahun yang sama, ia mulai belajar doktoral di dua universitas bersama: Studi Islam di Universitas Negeri Islam Sharif Hidayatullah di Jakarta (PhD tahun 2020, tesisnya tentang pelajaran "migrasi" terkenal di kalangan Muslim kelas menengah dan respons mereka terhadap Salafisme dan kelompok Tablighi), serta Ilmu Pengetahuan Al-Qur'an dan Tafsir di Institut PTIQ Jakarta (PhD tahun 2022, dan disertasinya tentang pendidikan moderasi agama dalam keluarga berdasarkan Al-Qur'an). Pada tahun 2017, ia menerima beasiswa untuk belajar Islam di Australia dan Jerman. {cite:wikipedia-oki-setiana-dewi-id}
+After graduating she studied Qur'an memorisation and Arabic at Rumah Quran Darut Tarbiyah in Depok and for a month at Umm Al-Qura University in Mecca. She took a master's degree in early-childhood education at Jakarta State University in 2016, and the same year began doctoral studies at two institutions at once: Islamic studies at UIN Syarif Hidayatullah Jakarta (doctorate in 2020; her dissertation examined middle-class celebrity hijrah preaching and its responses to Salafi dawah and the Tablighi Jama'at) and Qur'an and tafsir studies at Institut PTIQ Jakarta (doctorate in 2022; her dissertation treated Qur'an-based education in religious moderation within the family). In 2017 she received scholarships to study Islam in Australia and Germany. {cite:wikipedia-oki-setiana-dewi-id}
 
-## Awal Mula dan Karier
-Pada tahun 2008, ia mengikuti audisi untuk film "When Love Swims," di mana ia terpilih untuk membintangi dan syuting di Mesir. Ia memenangkan penghargaan "Aktris Baru Terbaik" dan "Aktris Baru Favorit" di Indonesian Film Awards 2010. Sejak 2011, ia menerbitkan buku, dan sejak 2014, ia menjadi advokat tetap di program "Islam Itu Indah" di Trans TV. Pada tahun 2017, ia berpartisipasi sebagai juri dalam kompetisi musik Islam "Jema Jigar Faganza" di saluran Astro Oasis Malaysia. {cite:wikipedia-oki-setiana-dewi-id}
+## Career
+In 2008 she auditioned for Ketika Cinta Bertasbih and was cast as its lead; the film was shot in Egypt, and she won Best New Actress and Favourite New Actress at the 2010 Indonesian Movie Awards. She has published books since 2011, has been a regular preacher on Trans TV's daily programme Islam Itu Indah since 2014, and in 2017 served as a judge on the Malaysian Islamic music competition Gema Gegar Vaganza on Astro Oasis. {cite:wikipedia-oki-setiana-dewi-id}
 
 ## Projects and initiatives
-Pada tahun 2016, Aoki mendirikan dan memimpin Yayasan Maskanul Huffadz Foundation, yang berbasis di Bintaro di selatan Tangerang; yayasan ini memberikan beasiswa penuh dan residensi satu tahun kepada anak perempuan yatim piatu dan miskin untuk menghafal Al-Qur'an dan kemudian mengajarkannya di seluruh Indonesia, dan memiliki delapan cabang. {cite:wikipedia-oki-setiana-dewi-id}
+In 2016 she founded and leads the Maskanul Huffadz Foundation, based in Bintaro, South Tangerang. The foundation gives orphaned and poor girls full one-year scholarships and housing to memorise the Qur'an and then teach it across Indonesia, and has eight branches. {cite:wikipedia-oki-setiana-dewi-id}
 
-## Posisi dan Kritik
-Bagian ini menyajikan situasi sesuai laporan sumber, dan ini bukan penilaian dari museum. Sebuah video kuliahnya pada Februari 2022 memicu kontroversi ketika Komite Nasional untuk Memerangi Kekerasan terhadap Perempuan menganggapnya sebagai kesalahan ketik kekerasan dalam rumah tangga ketika mengatakan bahwa kekerasan suami terhadap istrinya adalah aib yang tidak boleh diungkapkan. Pengguna media sosial juga mengkritiknya terkait rumor tentang permintaan peralatan mewah dan biaya tinggi saat diundang ke kuliah, menurut artikel tersebut. {cite:wikipedia-oki-setiana-dewi-id}
+## Perspectives and criticism
+This section sets out positions as reported in the sources; it is not a verdict by the museum. A sermon video of February 2022 drew criticism from the National Commission on Violence Against Women, which held that she had normalised domestic violence by saying a husband's violence against his wife is a disgrace that should not be exposed. Social-media users also criticised reports that she demanded luxury facilities and high fees when invited to preach, as the article records. {cite:wikipedia-oki-setiana-dewi-id}
 
-## Publikasi
-Di antara bukunya adalah: "Menggambar Pelangi" (Melukis Pelangi, 2011), "Light upon Light" (Cahaya di Atas Cahaya, 2012), "Hijab, I'm in Love" (2013), dan "Living in Peace in a Multicultural Country" (2017). {cite:wikipedia-oki-setiana-dewi-id}
+## Books
+Her books include Melukis Pelangi (Painting the Rainbow, 2011), Cahaya di Atas Cahaya (Light upon Light, 2012), Hijab, I'm in Love (2013) and Hidup Damai di Negeri Multikultur (Living in Peace in a Multicultural Country, 2017). {cite:wikipedia-oki-setiana-dewi-id}
 
-## Dampak dan Audiens
-Saluran YouTube-nya (@osdokisetianadewi) memiliki sekitar 3,36 juta pelanggan menurut infobox artikel (diperbarui 18 Agustus 2026), dan hampir 3,41 juta menurut statistik vidIQ yang dibaca pada 3 November 2026, dan akun Instagram-nya memiliki sekitar 21,2 juta pengikut menurut studi akademik pada tahun 2025; ini adalah angka dari platform lama yang disediakan oleh artikel dan sumber akademik, bukan fakta yang dijadikan dasar museum. {cite:wikipedia-oki-setiana-dewi-id}
+## Reach
+Her YouTube channel (@osdokisetianadewi) had about 3.36 million subscribers in the article's channel box (updated 18 August 2026) and about 3.41 million by vidIQ's count read on 3 November 2026; her Instagram account had about 21.2 million followers in 2025 academic studies. These are dated platform figures reported by the sources, not facts verified by the museum. {cite:wikipedia-oki-setiana-dewi-id}
 
-## Referensi
-- Artikel Wikipedia Indonesia "Oki Setiana Dewi," seperti yang dibaca pada 4 November 2026. {cite:wikipedia-oki-setiana-dewi-id}
+## References
+- Indonesian Wikipedia, "Oki Setiana Dewi", as read on 4 November 2026. {cite:wikipedia-oki-setiana-dewi-id}

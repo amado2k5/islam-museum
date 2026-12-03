@@ -2,12 +2,11 @@
 id: event/birth-ibn-fadl-allah-umari-700
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/birth-ibn-fadl-allah-umari-700.md}
+translators: ["Devin (SWE-2 Medium), draft translation"]
 ---
 
-## Ringkasan
-Shihab al-Din Abu al-Abbas Ahmad ibn Yahya ibn Fadlallah al-Adawi al-Umari lahir di Damaskus pada 3 Shawwal 700 (12 Juni 1301), dalam keluarga Shafi'i yang sudah mapan dalam lingkaran Mamluk; garis keturunan yang ditentukan olehnya sendiri menelusuri garis keturunan hingga Umar ibn al-Khattab—oleh karena itu garis keturunan al-Umari {cite:durar-kamina-jil-1993 1/331} {cite:encyclopaedia-of-islam-2 vol. 3 pp. 790-791}.
+## Summary
+Shihab al-Din Abu al-Abbas Ahmad ibn Yahya ibn Fadl Allah al-Adawi al-Umari was born at Damascus on 3 Shawwal 700 (12 June 1301), into a Shafi'i family already established in the Mamluk chancery; the nasab he himself dictated traced the line back to Umar ibn al-Khattab — whence the nisba al-Umari {cite:durar-kamina-jil-1993 1/331} {cite:encyclopaedia-of-islam-2 vol. 3 pp. 790-791}.
 
 ## Details
-Ia mempelajari tata bahasa Arab di bawah bimbingan Kamal al-Din ibn Qadi Shibah, dan pemerintahan yang lebih rendah di bawah Ibn Taymiyyah. Ia belajar sastra di bawah bimbingan al-Shihab Mahmoud dan lainnya, serta mendengarkan hadits dari Ibn al-Wazir dan al-Hajjar, menjadi terkenal karena kecerdasan cepat, ingatan yang kuat, serta penguasaan puisi dan prosa {cite:durar-kamina-jil-1993 1/331-332}.
+He read Arabic grammar under Kamal al-Din Ibn Qadi Shuhba and the Ahkam al-Sughra under Ibn Taymiyya, trained in letters under al-Shihab Mahmud and others, and heard hadith from Ibn al-Wazir and al-Hajjar, until he was known for quick wit, a strong memory and command of verse and prose {cite:durar-kamina-jil-1993 1/331-332}.

@@ -2,23 +2,22 @@
 id: person/muhammad-imran-attari
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/muhammad-imran-attari.md}
+translators: []
 ---
-## Ringkasan
-Haji Muhammad Imran Attari adalah seorang pengkhotbah Pakistan dan penyangkal (kepala) Dewan Syura Pusat di Da'wah Islami, dewan yang memimpin gerakan tersebut. {cite:youtube-maulana-imran-attari} Saluran resminya menggambarkan tujuannya sebagai menyediakan ceramah Islam, bimbingan spiritual, dan ajaran Sunnah kepada audiens global, berdasarkan kepemimpinan Da'wah Islam. {cite:youtube-maulana-imran-attari}
+## Summary
+Haji Muhammad Imran Attari is a Pakistani preacher and the Nigran (head) of the Markazi Majlis-e-Shura of Dawat-e-Islami, the central council that leads the movement. {cite:youtube-maulana-imran-attari} His official channel describes its purpose as providing worldwide access to Islamic lectures, spiritual guidance and Sunnah-based teachings from the leadership of Dawat-e-Islami. {cite:youtube-maulana-imran-attari}
 
-## Biografinya yang disajikan oleh organisasinya
-Menurut biografi yang diterbitkan oleh Departemen Media Sosial di Da'wah Islami di saluran resminya, ia lahir pada 8 Juli 1970 di Karachi. {cite:youtube-maulana-imran-attari} Setelah menyelesaikan studi sekolah dan pascasarjana di bidang bisnis, ia bergabung dengan profesi ayahnya dan kemudian mendirikan bisnis pakaian yang sukses. {cite:youtube-maulana-imran-attari} Ia bergabung dengan Da'wah Islami pada tahun 1992 sebagai relawan yang berdedikasi, akhirnya memimpin Dewan Pusat Majelis Konsultatif. {cite:youtube-maulana-imran-attari}
+## Biography as his organisation presents it
+According to the biography published by Dawat-e-Islami's Social Media Department on his official channel, he was born on 8 July 1970 in Karachi. {cite:youtube-maulana-imran-attari} After finishing his school and higher business studies, he took part in his father's business and later founded his own successful garment business. {cite:youtube-maulana-imran-attari} He joined Dawat-e-Islami in 1992 as a devoted volunteer and rose to lead the Markazi Majlis-e-Shura. {cite:youtube-maulana-imran-attari}
 
-Museum mencatat bahwa biografi ini adalah presentasi organisasi sendiri kepada pemimpinnya; tidak ditemukan sumber independen mengenai tanggal lahir. {cite:youtube-maulana-imran-attari}
+This museum notes that this biography is the organisation's own presentation of its leader; no independent source for the birth date was found. {cite:youtube-maulana-imran-attari}
 
-## Karya
-Salurannya menyiarkan khotbah Jumat (pernyataan), khutbah Ramadan, sesi tanya jawab, dan dikelola oleh Departemen Media Sosial Da'wah Islam di bawah pengawasannya. {cite:youtube-maulana-imran-attari} Klip dengan jumlah penonton terbanyak adalah rekaman perpisahan Ramadan "Alvida Alvida Mahe Ramzan," dengan sekitar 7,92 juta penonton. {cite:vidiq-maulana-imran-attari}
+## Work
+His channel carries his Friday sermons (bayans), Ramadan addresses and question-and-answer sessions, and is managed under the supervision of the Social Media Department of Dawat-e-Islami. {cite:youtube-maulana-imran-attari} His most-viewed upload is a Ramadan farewell recording, "Alvida Alvida Mahe Ramzan", at 7.92 million views. {cite:vidiq-maulana-imran-attari}
 
-## Dampak dan Audiens
-Saluran YouTube resminya (@maulanaimranattari) memiliki 895.000 pelanggan dan 128.643.388 tayangan di 2.225 klip per 5 November 2026 — angka dari platform yang sudah usang, belum diverifikasi oleh museum. {cite:vidiq-maulana-imran-attari} Saluran ini didirikan pada 29 Desember 2018. {cite:vidiq-maulana-imran-attari}
+## Reach
+His official YouTube channel, @maulanaimranattari, counted 895,000 subscribers, 128,643,388 total views and 2,225 videos as of 5 November 2026 — dated platform figures, not museum-verified facts. {cite:vidiq-maulana-imran-attari} The channel was created on 29 December 2018. {cite:vidiq-maulana-imran-attari}
 
-## Referensi
-- Saluran resmi Mawlana Imran Attari, teks biografi yang disampaikan melalui deskripsi segmen-segmennya, seperti yang dibacakan pada 5 November 2026. {cite:youtube-maulana-imran-attari}
-- situs web vidIQ, statistik saluran Mawlana Imran Attari, diperbarui pada 5 November 2026. {cite:vidiq-maulana-imran-attari}
+## References
+- Maulana Imran Attari official channel, channel biography as carried in its video descriptions, as read on 5 November 2026. {cite:youtube-maulana-imran-attari}
+- vidIQ, "Maulana Imran Attari YouTube Stats", updated 5 November 2026. {cite:vidiq-maulana-imran-attari}

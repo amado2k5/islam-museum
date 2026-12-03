@@ -2,24 +2,23 @@
 id: event/boycott-of-the-three
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/boycott-of-the-three.md}
+translators: ["Devin (SWE-2), draft translation"]
 ---
-## Ringkasan
-Orang-orang dilarang berbicara selama lima puluh malam, di mana mereka berubah pikiran, menurut kisah Ka'b ibn Malik. {cite:ibn-hisham-saqqa 4/175, 178-179}
+## Summary
+The people were forbidden to speak to the three for fifty nights, and in that time people changed toward them — in Ka'b ibn Malik's account. {cite:ibn-hisham-saqqa 4/175, 178-179}
 
-## Pesanan
-Nabi melarang pidato ketiga orang di antara mereka yang tertinggal, sehingga orang-orang menghindari mereka dan mengubah sikap mereka hingga mereka menyamar dan bumi itu, "Apa tanah yang pernah aku kenal?" Mereka tinggal di sini selama lima puluh malam. {cite:ibn-hisham-saqqa 4/178}
+## The order
+The Prophet forbade speaking to the three of those who had stayed behind him; the people shunned them and changed toward them until the earth itself grew strange to Ka'b — "it was not the earth I used to know" — and they remained so for fifty nights. {cite:ibn-hisham-saqqa 4/178}
 
-## Situasi ketiga
-Adapun dua temannya, mereka tetap tenang dan tinggal di rumah; sedangkan Ka'b, ia adalah yang paling flamboyan dan paling sering dicambuk, keluar dan menghadiri salat bersama Muslim, berkeliling pasar tanpa ada yang berbicara dengannya. {cite:ibn-hisham-saqqa 4/178}
+## The state of the three
+His two companions yielded and stayed shut in their houses; Ka'b, the youngest and hardiest of the three, would go out, attend the prayers with the Muslims and walk the markets while no one spoke to him. {cite:ibn-hisham-saqqa 4/178}
 
-## Dengan nabi
-Nabi akan datang dan menyapanya saat dia sedang berkumpul setelah doa, dan dia akan berkata pada dirinya sendiri: Apakah dia menggerakkan bibirnya sebagai jawaban atas salam itu? Kemudian dia akan berdoa dekat dengannya dan mencuri pandangannya. Ketika dia berbalik untuk berdoa, Nabi akan memandangnya, dan ketika dia menoleh ke arahnya, dia akan berpaling. {cite:ibn-hisham-saqqa 4/178}
+## With the Prophet
+He would come to the Prophet and greet him while he sat in his gathering after prayer, saying to himself: did he move his lips returning my greeting? Then he would pray near him and steal glances at him: when Ka'b turned to his prayer the Prophet looked at him, and when Ka'b turned toward him he looked away. {cite:ibn-hisham-saqqa 4/178}
 
-## Acara di dalam distrik
-[[event/kaab-and-abu-qatada-at-the-garden-wall|Abu Qatada]]، و [[event/ghassan-kings-letter-to-kaab|Kitab Raja Ghassan]]، و [[event/order-to-the-three-to-separate-from-their-wives|Pensiun wanita]], dan kesimpulan [[event/repentance-of-the-three-accepted|Penerimaan pertobatan]].
+## Events within the boycott
+[[event/kaab-and-abu-qatada-at-the-garden-wall|Abu Qatada]], the [[event/ghassan-kings-letter-to-kaab|letter of the king of Ghassan]], the [[event/order-to-the-three-to-separate-from-their-wives|separation from the wives]], and its close at the [[event/repentance-of-the-three-accepted|acceptance of repentance]].
 
 ## Source notes and markers of doubt
-- "Lima Puluh Malam" adalah angka narator, dan dari angka itu dihitung malam keempat puluh, lalu sepuluh malam (hlm. 179).
-- Teks tersebut tidak menyebutkan periode spesifik untuk perubahan kondisi Mararah dan Hilal, tetapi mereka "tetap dan tinggal di rumah mereka."
+- "Fifty nights" is the narrator's figure; from it the fortieth night and ten further nights are counted (p. 179).
+- The text gives no set duration for the changed state of Marara and Hilal beyond that they "yielded and stayed in their houses".

@@ -2,15 +2,14 @@
 id: concept/itriya
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/itriya.md}
+translators: [ai]
 ---
 
 ## Nature and selection
-Makanan matang yang terbuat dari adonan, disebut 'rishta' di negara penulis, menyerupai ikat pinggang atau tali, direbus dalam air dengan atau tanpa daging {cite:canon-ibn-sina-print-v1 p.380}. Catatan editor: Buku ini menggambarkan mereka sebagai benang makanan yang menyerupai tepung. {cite:canon-ibn-sina-print-v1 p.380}.
+A cooked food made of dough, called rishta in the author's country, like straps or strands, boiled in water with meat or without {cite:canon-ibn-sina-print-v1 p.380}. The editor's note calls it a flour food like threads {cite:canon-ibn-sina-print-v1 p.380}.
 
 ## Temperament and actions
-Panas dan sangat lembap {cite:canon-ibn-sina-print-v1 p.380}. Roti ini lambat dicerna dan keluar dari lambung karena adonan roti tanpa ragi; beberapa orang menganggap versi yang dimasak tanpa daging lebih ringan, dan para penulis meragukan hal ini {cite:canon-ibn-sina-print-v1 p.380}. Dengan merica dan minyak almond, kondisinya sedikit membaik, dan setelah dicerna, memberikan banyak nutrisi. {cite:canon-ibn-sina-print-v1 p.380}.
+Hot, and its moisture excessive {cite:canon-ibn-sina-print-v1 p.380}. Slow to digest and to leave the stomach, because it is unleavened bread-dough; some find the version cooked without meat lighter, and the book doubts this {cite:canon-ibn-sina-print-v1 p.380}. With pepper and almond oil its state improves a little, and once digested it gives much nourishment {cite:canon-ibn-sina-print-v1 p.380}.
 
 ## Uses by organ
-Organ pernapasan: Membantu paru-paru, batuk, dan ludah, terutama saat dimasak bersama sayuran Bergena {cite:canon-ibn-sina-print-v1 p.380}.
+Respiratory organs: it helps the lung, cough and spitting of blood, especially when cooked with hamqa' greens {cite:canon-ibn-sina-print-v1 p.380}.

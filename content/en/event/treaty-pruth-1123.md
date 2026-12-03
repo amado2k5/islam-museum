@@ -2,13 +2,12 @@
 id: event/treaty-pruth-1123
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/treaty-pruth-1123.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Sebuah perjanjian yang ditandatangani pada Jumat Terakhir tahun 1123 H selama masa pemerintahan Sultan [[person/ahmed-iii-uthmani|Ahmed III]], setelah pasukan Ottoman mengepung Tsar Rusia Peter. {cite:dawlat-uthmaniyya-salabi p.310}
+A treaty signed in Jumada al-Akhira 1123 AH in the reign of Sultan [[person/ahmed-iii-uthmani|Ahmed III]], after Ottoman forces had besieged the Russian tsar Peter. {cite:dawlat-uthmaniyya-salabi p.310}
 
 ## The report
-Al-Salbi menceritakan bahwa para prajurit suci Ottoman mengepung Tsar, selirnya, dan dua ratus ribu orang bersama mereka, yang hampir menangkap mereka. Kemudian Wazir Agung Baltaji Pasha mengangkat pengepungan, yang oleh Al-Salbi disebut sebagai pengkhianatan. {cite:dawlat-uthmaniyya-salabi p.310}
+Al-Salabi relates that the Ottoman holy warriors besieged the tsar, his mistress and two hundred thousand men with them, who were nearly taken captive. Then the grand vizier Baltaci Pasha lifted the siege, which al-Salabi describes as treason. {cite:dawlat-uthmaniyya-salabi p.310}
 
-Perjanjian tersebut membeli evakuasi Azov dari Rusia dan berjanji tidak akan ikut campur dalam urusan Cossack. Kemudian Sultan memberhentikan Grand Vizier. {cite:dawlat-uthmaniyya-salabi p.310}
+The treaty required the Russians to evacuate Azov and undertook not to interfere in the affairs of the Cossacks. The sultan then dismissed the grand vizier. {cite:dawlat-uthmaniyya-salabi p.310}

@@ -2,15 +2,14 @@
 id: event/umar-devil-avoids-his-path
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/umar-devil-avoids-his-path.md}
+translators: ["Devin (SWE-2 High), draft translation"]
 ---
 
 ## The story
-Nabi berkata kepada Umar ibn al-Khattab: "Demi Allah, yang berada di tangan jiwaku, Setan tidak pernah melihatmu berjalan di satu jalan, melainkan Dia mengambil jalan lain darimu." [[passage/muslim-2396|Muslim 2396]].
+The Prophet says to Umar ibn al-Khattab: 'by Him in Whose hand is my soul, Satan has never met you walking a path but he took another path than yours' [[passage/muslim-2396|Muslim 2396]].
 
-## Makna
-Hadis memuji kejujuran dan keteguhan Umar dalam kebenaran; Setan melarikan diri dari jalan yang telah ditetapkan Allah dengan kebenaran, sama seperti Umar berada di antara umat keadilan dan kesalehan {cite:sahih-muslim}. Buku ini dibaca dalam buku-buku asketisme dan sastra sebagai salah satu teks paling jelas tentang iblis yang melarikan diri dari orang percaya yang tetap teguh {cite:sahih-muslim}.
+## The meaning
+The hadith praises Umar's uprightness and steadfastness on truth; Satan flees from the path of one whom God has established in right, as Umar was among the people of justice and piety {cite:sahih-muslim}. It is read in the books of asceticism and etiquette as among the clearest texts of the shaytan fleeing from the believer who stands firm {cite:sahih-muslim}.
 
 ## Notes
-Narasi ini berasal dari Sahih Muslim, dan memiliki kemiripan dengan kitab-kitab Sunnah tentang iblis yang melarikan diri dari jalan orang beriman; penjelajah ini menampilkannya bersama laporan lain tentang jin dan iblis yang berurusan dengan manusia. {cite:sahih-muslim}.
+The report is from Sahih Muslim, and has parallels in the Sunan books on the shaytan fleeing the believer's path; this browser shows it with the rest of the reports of jinn and devils dealing with human beings {cite:sahih-muslim}.

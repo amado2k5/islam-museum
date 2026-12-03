@@ -2,12 +2,11 @@
 id: person/ishaq-ibn-kundaj
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ishaq-ibn-kundaj.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
 ## Overview
-Ishaq ibn Qandaj, Emir al-Muwaffiq. Al-Suyuti mengatakan bahwa al-Mufaq menulis kepadanya pada tahun 269 H untuk mengembalikan al-Mu'tamid, sehingga ia meninggalkan Nisibiyin dan bertemu dengannya antara Mosul dan al-Haditha. {cite:tarikh-khulafa-minhaj-1434 p.566-567}
+Ishaq ibn Kundaj, an amir of al-Muwaffaq. Al-Suyuti says that al-Muwaffaq wrote to him in 269 AH to bring back al-Mu'tamid, and he rode out from Nasibin and met him between Mosul and al-Hadītha. {cite:tarikh-khulafa-minhaj-1434 p.566-567}
 
-## Pengembalian para yang terakreditasi
-Ia mengembalikannya ke Samarra dan menempatkannya di rumah Ahmad ibn al-Khusayb, mencegahnya masuk ke istana kekhalifahan, dan menugaskan lima ratus orang untuk menjaganya. Mawaqi mengirimkan jubah kehormatan dan kekayaan, memberinya harta para komandan yang bersama al-Mu'tamid, dan memberinya gelar "Pembawa Dua Pedang." {cite:tarikh-khulafa-minhaj-1434 p.566-567}
+## Al-Mu'tamid's return
+He brought him back to Samarra and lodged him in the house of Ahmad ibn al-Khasib, prevented him from the palace of the caliphate, and set five hundred men to guard him. Al-Muwaffaq sent to him robes of honour and money, granted him the estates of the commanders who had been with al-Mu'tamid, and gave him the title "Possessor of Two Swords". {cite:tarikh-khulafa-minhaj-1434 p.566-567}

@@ -2,15 +2,20 @@
 id: building/aqsunqur-mosque-cairo
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/building/aqsunqur-mosque-cairo.md}
+translators: ["Claude Code (OCR-harvest worker H), translation"]
+status:
+  review: published
+provenance:
+  generated_by: "Claude Code (OCR-harvest worker H)"
+  model: claude-opus-5-5
+  run: ocr-harvest-2026-11-04
+  source: "source/yeomans-islamic-cairo-2006, pp. 151-154"
 ---
-## Ringkasan
-Masjid Pangeran Aqsanqur (1347 M), menantu [[person/al-nasir-muhammad-ibn-qalawun|Al-Nasser Mohammed]] Masjid ini dikenal sebagai Masjid Biru karena banyaknya ubin Ottoman, dan merupakan salah satu dari dua masjid yang dibangun oleh penduduk lingkungan yang membentang antara Benteng dan Bab Zuweila. {cite:yeomans-islamic-cairo-2006 p.151} {cite:yeomans-islamic-cairo-2006 p.152} Ada banyak ketidakteraturan akibat restorasi. {cite:yeomans-islamic-cairo-2006 p.152}
+## Overview
+The mosque of the amir Aqsunqur (1347), son-in-law of [[person/al-nasir-muhammad-ibn-qalawun|al-Nasir Muhammad]], is known as the Blue Mosque for its profusion of Ottoman tiles, one of two mosques built for the quarter spreading between the Citadel and Bab Zuwayla. {cite:yeomans-islamic-cairo-2006 p.151} {cite:yeomans-islamic-cairo-2006 p.152} It is full of irregularities from successive restorations. {cite:yeomans-islamic-cairo-2006 p.152}
 
-## Konstruksi
-Menara masjidnya memiliki empat lantai, yang kemudian menjadi tiga pada restorasi awal abad kedua puluh: batang silinder halus, satu lagi beralur, dan tengkorak segi delapan dengan bagian atas bawang. {cite:yeomans-islamic-cairo-2006 p.152} Di antara keanehannya adalah pilar oktagonal berat yang ditopang genteng dengan kubah yang saling berpotongan. Diduga ini merupakan efek Levant karena Aksanqur adalah gubernur Tripoli dan ikut serta dalam pembangunan; Ibrahim Agha mengganti banyak kubah dengan kolom dan atap datar selama restorasi Ottoman pada tahun 1652. {cite:yeomans-islamic-cairo-2006 p.152} Sejak awal, kubah Sultan si Anak Kajak dimasukkan, yang lebih tua darinya dan menghadap ke jalan, bukan ke kibla, sehingga rencana masjid dibatalkan dan portiko barat lautnya menjadi berbentuk baji. {cite:yeomans-islamic-cairo-2006 p.152} {cite:yeomans-islamic-cairo-2006 p.153}
+## The building
+Its minaret once had four storeys, reduced to three in early twentieth-century restoration: a plain cylindrical shaft, a ribbed one, and an octagonal pavilion with a bulbous finial. {cite:yeomans-islamic-cairo-2006 p.152} Unusually, heavy octagonal piers carry cross-vaulted bays, possibly a Syrian influence since Aqsunqur had governed Tripoli and took part in the building; much of the vaulting was replaced by columns and flat roofs in Ibrahim Agha's Ottoman restoration of 1652. {cite:yeomans-islamic-cairo-2006 p.152} The mausoleum of the child sultan Kujuk, older than the mosque and aligned to the street rather than Mecca, was built in from the start, so the plan is bent and the north-west arcade wedge-shaped. {cite:yeomans-islamic-cairo-2006 p.152} {cite:yeomans-islamic-cairo-2006 p.153}
 
-## Mihrab, Minbar, dan Ubin
-Di ruang doa, terdapat mihrab yang indah yang dibingkai oleh lengkungan ganda yang terbuat dari simbal yang saling bersilang, tutupnya terbuat dari marmer putih, dan mimbar dari marmer putih dengan kubah bulat dan lempengan marmer berwarna. {cite:yeomans-islamic-cairo-2006 p.153} Dinding qibla ditutupi ubin Iznik dengan bunga, wadah, dan cemara, dan pohon cemara, dan Youmanz percaya bahwa itu menutupi kehangatan marmer Mamluk; namun kombinasi kedua gaya tersebut lebih berhasil pada makam Ibrahim Agha, yang ia bangun untuk dirinya sendiri, dan digambarkan oleh Ludwig Deutsch dalam lukisan "Doa di Makam." {cite:yeomans-islamic-cairo-2006 p.153} {cite:yeomans-islamic-cairo-2006 p.154}
+## Mihrab, minbar and tiles
+The prayer hall has a fine mihrab framed by a double arch of joggled voussoirs with a white marble hood, and a white marble minbar with a bulbous canopy and coloured marble panels. {cite:yeomans-islamic-cairo-2006 p.153} Iznik tiles with flowers, vases and cypresses now cover the qibla wall, overshadowing, in Yeomans's view, the warmth of the Mamluk marble; the mix works better in the tomb Ibrahim Agha built for himself, captured in Ludwig Deutsch's painting *The Prayer at the Tomb*. {cite:yeomans-islamic-cairo-2006 p.153} {cite:yeomans-islamic-cairo-2006 p.154}

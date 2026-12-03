@@ -2,9 +2,8 @@
 id: person/ibn-al-baddhukh-umar
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibn-al-baddhukh-umar.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
-## Ringkasan
-Abu Ja'far Umar ibn Ali ibn al-Budhukh al-Qala'i al-Maghribi adalah seorang dokter dan apoteker dari Maghreb. Ia dikenal karena keahliannya dalam obat tunggal dan majemuk serta cara persiapannya, dan ia menulis puisi. Ia meninggal pada tahun 576 H (1180 M). {cite:mawsuat-a3lam-ulama-adaba}
+## Overview
+Abu Ja'far Umar ibn Ali ibn al-Baddhukh al-Qal'i al-Maghribi, a physician and pharmacist from the Maghrib. He was known for his knowledge of simple and compound medicines and their preparation, and he wrote verse. He died in 576 AH (1180 CE). {cite:mawsuat-a3lam-ulama-adaba}

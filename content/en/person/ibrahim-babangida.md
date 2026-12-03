@@ -2,29 +2,28 @@
 id: person/ibrahim-babangida
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibrahim-babangida.md}
+translators: []
 ---
 
 # Ibrahim Babangida
 
-Ibrahim Badamasi Babangida (lahir 17 Agustus 1941) adalah seorang jenderal dan politisi Nigeria dari Mina. Ia memerintah Nigeria sebagai presiden militer dari tahun 1985 hingga 1993 setelah kudetanya terhadap Muhammadu Buhari, mengakhiri masa pemerintahannya dengan krisis pembatalan pemilihan umum Juni 1993. {cite:wikipedia-ibrahim-babangida-en} {cite:wikidata-ibrahim-babangida}
+Ibrahim Badamasi Babangida (born 17 August 1941) is a Nigerian general and politician from Minna who ruled Nigeria as military president from 1985 to 1993 after his coup against Muhammadu Buhari, his rule ending in the crisis over the annulled June 1993 election. {cite:wikipedia-ibrahim-babangida-en} {cite:wikidata-ibrahim-babangida}
 
-## Kehidupan awal dan karier militer
+## Early life and military career
 
-Babangida lahir di Mina pada 17 Agustus 1941, dan menerima pendidikan Islam sejak awal sebelum bersekolah dasar (1950–1956), seperti yang disebutkan dalam artikel bahasa Inggris. {cite:wikipedia-ibrahim-babangida-en} Ia bergabung dengan tentara pada tahun 1962 dan bertempur dalam Perang Saudara Nigeria, naik pangkat hingga menjadi Kepala Staf (1984–1985). {cite:wikipedia-ibrahim-babangida-en}
+Babangida was born in Minna on 17 August 1941 and received early Islamic education before attending primary school from 1950 to 1956, as the English article records. {cite:wikipedia-ibrahim-babangida-en} He joined the army in 1962, fought in the Nigerian Civil War and rose through the ranks to become Chief of Army Staff (1984–1985). {cite:wikipedia-ibrahim-babangida-en}
 
-## Kepresidenan Militer
+## Military presidency
 
-Pada 27 Agustus 1985, Babangida memimpin kudeta yang menggulingkan Buhari dan menjadi presiden militer Nigeria. {cite:wikipedia-ibrahim-babangida-en} Pada tahun 1986, Nigeria bergabung dengan Organisasi Kerjasama Islam selama masa jabatannya, keputusan yang disambut baik oleh wilayah utara mayoritas Muslim dan dikritik oleh non-Muslim sebagai agenda Islamisasi negara sekuler, yang menyebabkan pemecatan wakilnya, Ebitu Okwi, yang menentangnya. {cite:wikipedia-ibrahim-babangida-en}
+On 27 August 1985 Babangida led the coup that overthrew Buhari and became Nigeria's military president. {cite:wikipedia-ibrahim-babangida-en} In 1986 Nigeria under him joined the Organisation of Islamic Cooperation, a move welcomed in the Muslim-majority north and criticised by non-Muslims as an Islamisation agenda for a secular country; his deputy Ebitu Ukiwe, who opposed the decision, was removed. {cite:wikipedia-ibrahim-babangida-en}
 
-## Krisis 1993 dan Pengunduran Diri
+## The 1993 crisis and stepping aside
 
-Rezim Babangida mengawasi pemilihan 12 Juni 1993, yang tampaknya dimenangkan oleh Mashoud Abiola, namun kemudian membatalkan hasilnya, yang menyebabkan pecahnya krisis Republik Ketiga, dan pada 26 Agustus 1993, ia mengundurkan diri dan menyerahkan kekuasaan kepada pemerintahan sementara yang dipimpin oleh Ernst Chonikan. {cite:wikipedia-ibrahim-babangida-en}
+Babangida's regime supervised the election of 12 June 1993, which Moshood Abiola appeared to have won, and then annulled its results; the ensuing Third Republic crisis ended with Babangida stepping aside on 26 August 1993, handing power to an interim government under Ernest Shonekan. {cite:wikipedia-ibrahim-babangida-en}
 
-## Catatan tentang agama dalam sumber-sumber
+## A note on religion in the sources
 
-Sumber yang digunakan di sini tidak mengaitkan afiliasi agama pribadi dengan Babangida: artikel bahasa Inggris hanya menyebutkan pendidikan Islam awalnya (yang merupakan bentuk pembentukan, bukan afiliasi), dan bidang agama dalam template artikel Arab kosong, dan artikel Arab serta Urdu mengklasifikasikannya sebagai "Muslim Nigeria," dan Wikidata memberikan satu nilai: "Islam." Tidak ada sumber yang menyebutkan sektenya, sehingga nilai agamanya tetap tidak diklasifikasikan (tidak diketahui). {cite:wikipedia-ibrahim-babangida-en} {cite:wikipedia-ibrahim-babangida-ar} {cite:wikipedia-ibrahim-babangida-ur} {cite:wikidata-ibrahim-babangida}
+The sources used here attribute no personal religious affiliation to Babangida: the English article records only his early Islamic education (formation, not affiliation), the Arabic stub's infobox religion field is blank, the Arabic and Urdu articles file him under "Nigerian Muslims", and Wikidata gives a single value, Islam. No source names a school for him, so his faith value is left unclassified (unknown). {cite:wikipedia-ibrahim-babangida-en} {cite:wikipedia-ibrahim-babangida-ar} {cite:wikipedia-ibrahim-babangida-ur} {cite:wikidata-ibrahim-babangida}
 
-## Referensi
+## Sources
 - The defined source entities cited above, recorded in `data/source/`.

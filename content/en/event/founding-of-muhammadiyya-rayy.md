@@ -2,16 +2,15 @@
 id: event/founding-of-muhammadiyya-rayy
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/founding-of-muhammadiyya-rayy.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Laporan Beladori menyebutkan bahwa [[person/al-mahdi|Mahdi]] Tercapai [[place/rayy|Opini]] Pada masa kekhalifahan ayahnya Al-Mansur, ia membangun kota tempat tinggal penduduk saat ini, menamainya Al-Muhammadiyah. {cite:futuh-buldan-maarif-1407}
+Al-Baladhuri reports that [[person/al-mahdi|al-Mahdi]] came to [[place/rayy|Rayy]] in the caliphate of his father al-Mansur, and built the city in which people live today, and named it al-Muhammadiyya. {cite:futuh-buldan-maarif-1407}
 
-## Bangunan
-Ia membangun parit di sekelilingnya dan membangun masjid komunal, yang ia laksanakan dengan bantuan [[person/ammar-ibn-abi-al-khasib|Ammar ibn Abi al-Khasib]], dan namanya tertulis di dindingnya. Bangunan ini diperkirakan berasal dari tahun 158 H. {cite:futuh-buldan-maarif-1407}
+## The building
+He put a ditch around it, and built a congregational mosque, carried out by the hand of [[person/ammar-ibn-abi-al-khasib|Ammar ibn Abi al-Khasib]], and his name was written on its wall. He dated the building to 158 AH. {cite:futuh-buldan-maarif-1407}
 
-Kota ini dikelilingi oleh tembok bata yang terbakar. Orang Rai menyebut kota dalam dan tembok luar sebagai kota luar. {cite:futuh-buldan-maarif-1407}
+He surrounded it with a wall of fired brick. The people of Rayy call the inner city and the outer wall the outer city. {cite:futuh-buldan-maarif-1407}
 
-## Benteng Al-Zanbadi
-Benteng Al-Zanbadi berada di dalam Mohammedia, dan Al-Mahdi memerintahkan perbaikannya dan menetap di sana; benteng ini menghadap masjid komunal dan rumah pemerintahan. Saat pertama kali tiba, Al-Mahdi menetap di sebuah desa bernama Sirwan. {cite:futuh-buldan-maarif-1407}
+## The fortress of al-Zinbadi
+The fortress of al-Zinbadi was within al-Muhammadiyya, and al-Mahdi ordered it repaired and lodged in it; it overlooks the congregational mosque and the house of government. At his first arrival al-Mahdi had lodged in a village called al-Siruwan. {cite:futuh-buldan-maarif-1407}

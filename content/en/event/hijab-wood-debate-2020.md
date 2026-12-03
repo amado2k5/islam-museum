@@ -2,18 +2,17 @@
 id: event/hijab-wood-debate-2020
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/hijab-wood-debate-2020.md}
+translators: ["Devin (SWE-2), draft translation"]
 ---
-## Ringkasan
-Perdebatan panjang tahun 2020 antara Mohamed Hijab dan David Wood mengenai keaslian Al-Qur'an dan Injil. {cite:answering-islam-debates-index}
+## Summary
+The long 2020 debate between Muhammad Hijab and David Wood on the reliability of the Qur'an and the Gospels. {cite:answering-islam-debates-index}
 
-## Garis Debat
-Kritik sejarah bersama terhadap transmisi, naskah, dan narasi, dalam format digital format terbuka.
+## The line of the debate
+Mutual historical criticism of transmission, manuscripts and narrative, in an open-length digital format.
 
 ## The exchange — what each side said
-- **Hijab**: Al-Qur'an secara historis dipercaya melalui transmisi kolektif yang berkelanjutan — pertanyaan utamanya: Rantai transmisi teks mana yang diterima oleh kritikus? Ia menantang stabilitas teks Injil dan banyaknya bacaan di antara saksi awalnya.
-- **Wood**: Ia membela keandalan kabar bahagia sejarah — termasuk naskah dan kesaksian para leluhur, serta bahwa teks Al-Qur'an itu sendiri dapat dikritik terhadap pembentukan dan rantai transmisi.
-- **Hijab (Tanggapan)**: Ia fokus pada batas-batas metode sejarah: tidak ada saksi eksternal independen untuk wahyu itu sendiri, karena masalahnya adalah penerimaan transmisi; ia mengajukan argumen hafalan Al-Qur'an yang praktis.
-- **Wood (Tanggapan)**: Metodologi bertemu metodologi: Ia menerapkan standar sejarah pada materi Al-Qur'an yang lebih baru dan berargumen untuk konsistensi narasinya.
-- **Bab**: Debat Panjang Generasi Digital — Para aktivis menganalisisnya satu per satu segmen dan menjadi referensi untuk debat historis–tekstual secara online. {cite:answering-islam-debates-index}
+- **Hijab**: the Qur'an is historically reliable by continuous communal transmission — his pivot question: what chain of transmission would satisfy the critic? — and he attacked the instability of the Gospel text among its earliest witnesses.
+- **Wood**: defended the Gospels' historical reliability — manuscript earliness and patristic testimony — and argued the Qur'anic text itself is open to compositional and transmission criticism.
+- **Hijab (rebuttal)**: worked the limits of the historical method: no external observer can attest revelation itself, so the question is acceptance of transmission; he put the practical-memorisation argument for the Qur'an.
+- **Wood (rebuttal)**: met method with method — applied historical criteria to the later Qur'anic materials and argued his accounts' coherence.
+- **The verdict**: the digital generation's long-form debate — dissected clip by clip online, it became the reference for the historical-textual argument on the internet. {cite:answering-islam-debates-index}

@@ -2,19 +2,18 @@
 id: building/edirne-palace
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/building/edirne-palace.md}
+translators: []
 ---
 
 ## Summary
-Istana Edirne (Edirne Saray) adalah istana kerajaan tua; dibangun oleh Mehmed Sang Penakluk pada tahun 1432 M, dan ketika ia naik takhta pada tahun 1451 M, istana ini diperluas dan diperindah {cite:freely-ottoman-architecture-2011 p.103}. Buku ini mengutip Krytopoulos dari Imbrose yang menggambarkan keindahannya pada masa awal pemerintahannya: sebuah istana megah di tepi Sungai Heberus, dihiasi dengan emas, perak, patung, dan lukisan, dikelilingi oleh kebun buah, hewan, dan burung {cite:freely-ottoman-architecture-2011 p.103}.
+Edirne Sarayı was the old imperial palace of Edirne, where Mehmet the Conqueror was born in 1432; when he succeeded as sultan in 1451 he enlarged and embellished it {cite:freely-ottoman-architecture-2011 p.103}. The book quotes Kritoboulos of Imbros describing how Mehmet adorned it in his first year: a splendid palace on the Hebrus river resplendent with gold, silver, sculpture and painting, ringed by gardens of fruit trees, animals and birds {cite:freely-ottoman-architecture-2011 p.103}.
 
-## Era dan Kehancuran
-Mehmed dan penerusnya terus menghabiskan waktu sebanyak mungkin di istana bahkan setelah Istanbul menjadi ibu kota, dan Suleiman Sinan memerintahkan pembangunan dua sayap di sana, yaitu Adlit Kasr dan Tarazi Kasri {cite:freely-ottoman-architecture-2011 p.103-104}. Mehmed IV (1648–1687) menghabiskan sebagian besar masa pemerintahannya di sana, menyerahkan kekaisaran kepada para menteri agungnya saat berburu di pedesaan Edirne {cite:freely-ottoman-architecture-2011 p.104}. Istana ini hancur pada tahun 1877 ketika tentara Rusia menduduki Edirne, dan saat ini hanya tersisa empat bangunan reruntuhan di Saray Ichii, salah satunya telah direnovasi dan direnovasi {cite:freely-ottoman-architecture-2011 p.103-104}.
+## Reign and ruin
+Mehmet and his successors kept spending as much time there as they could even after Istanbul became the capital, and Süleyman commissioned Sinan to build two palatial kiosks there, Adalet Kasrı and Terazi Kasrı {cite:freely-ottoman-architecture-2011 p.103-104}. Mehmet IV (r. 1648–87) virtually abandoned Istanbul and spent most of his reign in the palace, hunting the Edirne countryside while grand vezirs governed {cite:freely-ottoman-architecture-2011 p.104}. The palace was destroyed in 1877 when the Russian army captured Edirne; today only four ruined structures remain at Sarayiçi, one of them restored — Adalet Kasrı, one of Sinan's two pavilions for Süleyman {cite:freely-ottoman-architecture-2011 p.103-104}.
 
 ## For young visitors
-Istana tempat penakluk Konstantinopel lahir, yang hancur akibat perang pada tahun 1877, hanya tersisa sebagai ruang kecil keadilan yang dipulihkan Sinan.
+The palace where the Conqueror was born was destroyed in war in 1877 — only the little Hall of Justice that Sinan restored still stands.
 
 ## Curatorial notes
-- المصدر المقروء: Freely, Sejarah Arsitektur Ottoman (2011)، ص103-104 (Edirne Sarayı).
-- Kartu yang sudah ada (wikidata-import) yang saya selesaikan dengan scattering dan saya lewatkan dalam batch ini.
+- Source read: Freely, *A History of Ottoman Architecture* (2011), pp. 103–104 (Edirne Sarayı).
+- Existing wikidata-import stub completed and upgraded in this batch.

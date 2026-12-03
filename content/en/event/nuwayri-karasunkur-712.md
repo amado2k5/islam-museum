@@ -2,11 +2,10 @@
 id: event/nuwayri-karasunkur-712
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/nuwayri-karasunkur-712.md}
+translators: ["Devin (SWE-2 Medium), draft translation"]
 ---
-## Ringkasan
-Ketika Sultan al-Nasir mulai menyingkirkan para pangeran utama, gubernur Aleppo, Shams al-Din Karasankur, melarikan diri ke Mongol pada tahun 712/1312 bersama gubernur Damaskus, Jamal al-Din Aqqush al-Afram—setelah awalnya mencoba mendapatkan dukungan para pangeran Suriah, termasuk wakil Tripoli. Al-Nuwayri mencoba membujuk gubernur, menyembunyikan argumen dan argumen mereka, lalu meyakinkan semua pangeran Tripoli kecuali satu untuk tidak mengikuti kesetiaan dan mendorong mereka untuk memperbarui sumpah setia kepada sultan {cite:encyclopaedia-of-islam-2 vol. 8 p. 158}.
+## Summary
+When Sultan al-Nasir set about eliminating the senior amirs, Aleppo's governor Shams al-Din Karasunkur fled to the Mongols in 712/1312 together with Damascus's governor Jamal al-Din Aqqush al-Afram — having first tried to win over Syrian amirs including the na'ib of Tripoli. Al-Nuwayri sought to dissuade the governor, recounting their conversation and his arguments, then how he persuaded all but one of Tripoli's amirs not to follow and induced them to renew their oath of allegiance to the sultan {cite:encyclopaedia-of-islam-2 vol. 8 p. 158}.
 
-## Di inti peristiwa
-Ensiklopedia Islam menunjukkan bahwa Tripoli menjadi pusat peristiwa besar: para pembangkang mencoba menikahkannya, dan meskipun ia tidak dapat mencegah pelariannya, ia menanggung kerusakan dan memperbarui kesetiaan para pangeran {cite:encyclopaedia-of-islam-2 vol. 8 p. 158}.
+## At the centre of events
+The Encyclopaedia of Islam notes that at Tripoli al-Nuwayri stood at the centre of great events: the defectors courted him, and though he could not prevent the flight he contained the damage and renewed the amirs' loyalty {cite:encyclopaedia-of-islam-2 vol. 8 p. 158}.

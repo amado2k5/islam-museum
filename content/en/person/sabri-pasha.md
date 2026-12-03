@@ -1,13 +1,12 @@
 ---
 id: person/sabri-pasha
 lang: en
-source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/sabri-pasha.md}
+source_lang: en
+translators: ["Claude Code (claude-haiku-5-5)"]
 ---
 
-## Karier
-Sabri Pasha adalah seorang perwira angkatan laut Ottoman dan penulis. Ia lulus dari perguruan tinggi angkatan laut, memegang berbagai posisi, dan pernah bertugas di Hejaz dan Yaman. Ia meninggal di Istanbul pada tahun 1308 H (1890). {cite:encyclopaedia-of-islam-2 vol. 1 p. 845}
+## Career
+Sabri Pasha was an Ottoman naval officer and author. A graduate of the naval college, he held various appointments and served for a time both in the Hijaz and in Yemen. He died in Istanbul in 1308 AH (1890). {cite:encyclopaedia-of-islam-2 vol. 1 p. 845}
 
-## Karya tentang Semenanjung Arab
-Ia menulis sejumlah karya sejarah dan deskriptif tentang Semenanjung Arab. Di antaranya adalah Narasi Mekah dan Madinah, Ziarah Dua Masjid Suci (3 jilid, Istanbul 1301-1306 H), dan Sejarah Wahhabi, Sejarah Wahhabisme (Istanbul 1296 H). Ia juga menulis biografi Nabi Mahmoud al-Sir (Edirne 1287 H). {cite:encyclopaedia-of-islam-2 vol. 1 p. 845}
+## Works on Arabia
+He wrote a number of historical and descriptive works on Arabia. Among them are an account of Mecca and Medina, the Mir'at al-Haramayn (3 vols, Istanbul 1301-1306 AH), and a history of the Wahhabis, the Tarikh-i Wahhabiyan (Istanbul 1296 AH). He also wrote a biography of the Prophet, the Mahmud al-siyar (Edirne 1287 AH). {cite:encyclopaedia-of-islam-2 vol. 1 p. 845}

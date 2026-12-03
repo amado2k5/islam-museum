@@ -2,11 +2,10 @@
 id: person/uthman-ii-uthmani
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/uthman-ii-uthmani.md}
+translators: ["Devin (SWE-2 Medium), prose-fill-persons batch 12"]
 ---
-## Ringkasan
-Osman II, Sultan Ottoman (1031-1026 H / 1621-1617 M), mengambil alih kekuasaan setelah penggulingan pamannya Mustafa I, dan usianya tidak lebih dari tiga belas tahun. {cite:dawlat-uthmaniyya-salabi p.304}
+## Overview
+Osman II was Ottoman sultan from 1026 to 1031 AH (1617–1621 CE). He came to the throne after the deposition of his uncle Mustafa I when he was no more than thirteen years old. {cite:dawlat-uthmaniyya-salabi p.304}
 
-## Perjuangan dengan Janissari
-Ia menyatakan jihad terhadap Polandia karena campur tangannya dalam urusan Emirat Baghdad. Perdamaian dicapai antara kedua pihak pada tahun 1029 AH atas permintaan Polandia dan para Janissary, yang sudah lelah bertempur. Ia marah kepada mereka dan bertekad untuk menyingkirkan mereka, memerintahkan mobilisasi pasukan baru di provinsi-provinsi Asia, serta berhati-hati melatih dan mengorganisir mereka. Para Janissari mengetahui hal ini dan setuju untuk menggulingkannya. Hal ini dilakukan pada 9 Rajab 1031 H (20 Mei 1622 M), mengembalikan Mustafa I ke takhta dan membunuh Uthman II; beberapa puisinya masih bertahan, yang dikutip oleh para sejarawan. {cite:dawlat-uthmaniyya-salabi p.304}
+## The struggle with the Janissaries
+He declared war on Poland over its interference in the affairs of the principality of Bogdan (Moldavia); peace was concluded in 1029 AH at Poland's request and at the request of the Janissaries, who were weary of fighting. Angered by this, he resolved to rid himself of that corps, ordered fresh armies raised in the provinces of Asia and set about training and organizing them. The Janissaries learned of it, mutinied and agreed to depose him, which they did on 9 Rajab 1031 AH (20 May 1622 CE); they restored Mustafa I to the throne and killed Osman II. Some verses of his poetry survive in the historians. {cite:dawlat-uthmaniyya-salabi p.304}

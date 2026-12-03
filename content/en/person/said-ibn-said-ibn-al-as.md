@@ -2,15 +2,14 @@
 id: person/said-ibn-said-ibn-al-as
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/said-ibn-said-ibn-al-as.md}
+translators: ["Devin (SWE-2), draft translation"]
 ---
 
-## Ringkasan
-Sahabat terkemuka Umayyah [[group/quraysh|Quraisy]]; Saudara Khalid dan Amr, putra Saeed ibn Al-As; ia bermigrasi ke Abyssinia selama migrasi kedua, menyaksikan pertempuran dengan Nabi, dan menjadi martir dengan panah dari Al-Saqif pada tahun [[event/siege-of-taif|Pengepungan Taif]] {cite:ibn-hisham-saqqa 4/128-129}.
+## Summary
+An eminent Companion of Banu Umayya of [[group/quraysh|Quraysh]]; brother of Khalid and Amr, sons of Sa'id ibn al-As; he emigrated to Abyssinia in the second emigration, witnessed the battles with the Prophet, and was martyred by an arrow of Thaqif in the [[event/siege-of-taif|siege of Ta'if]] {cite:ibn-hisham-saqqa 4/128-129}.
 
-## Garis keturunan dan kemartiran
-Dia adalah Saeed bin Saeed bin Al-As bin Umayyah bin Abd Shams; dia termasuk di antara para pelopor pertama dan di antara mereka yang bermigrasi ke tanah Abyssinia dan menyebarkan agama mereka {cite:ibn-hisham-saqqa 4/129}. Ia ikut serta dalam pengepungan Benteng Taif di Shawwal pada tahun 8 H, dan terkena panah dari Waqif—dan gugur di bawah tembok benteng. {cite:ibn-hisham-saqqa 4/128-129}.
+## His lineage and martyrdom
+He is Sa'id ibn Sa'id ibn al-As ibn Umayya ibn Abd Shams; one of the first forerunners and of those who emigrated to the land of Abyssinia fleeing with their religion {cite:ibn-hisham-saqqa 4/129}. He took part in besieging Ta'if's fortress in Shawwal of year 8 AH, and an arrow of Thaqif's arrows struck him — he was martyred beneath the fortress wall {cite:ibn-hisham-saqqa 4/128-129}.
 
 ## For young visitors
-Ia adalah teman para emigran pertama ke Abyssinia; ia tetap teguh pada imannya dan menyaksikan pertempuran Muslim hingga ia menjadi martir di benteng Taif.
+A Companion of the first emigrants to Abyssinia; he stayed firm in his faith and witnessed the Muslims' battles until he won martyrdom at Ta'if's fortress.

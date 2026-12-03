@@ -2,24 +2,23 @@
 id: concept/usfur
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/usfur.md}
+translators: [ai]
 ---
 
 ## Nature
-Dioscorides mengatakan bahwa tanaman ini memiliki daun panjang, berbelah, kasar, berduri dan batang tanpa gelinci dengan kepala bulat seperti batu zaitun besar. Bunganya menyerupai saffron, dan bunganya berwarna putih, beberapa cenderung merah. Bunganya kadang-kadang digunakan dalam makanan {cite:canon-ibn-sina-print-v1 p.611}
+Dioscorides said that it is a plant with long, notched, rough, thorny leaves and a stem without a thorn bearing round heads like large olive stones, with a flower resembling saffron and a white bloom, some of it inclining to red, and its flower is sometimes used in food {cite:canon-ibn-sina-print-v1 p.611}
 
 ## Temperament
-Panas di tingkat pertama dan kering di tingkat kedua {cite:canon-ibn-sina-print-v1 p.611}
+Hot in the first degree and dry in the second {cite:canon-ibn-sina-print-v1 p.611}
 
-## Kata kerja dan Properti
-Memiliki cengkeraman sedang saat sudah matang {cite:canon-ibn-sina-print-v1 p.611}
+## Actions and properties
+It has a moderate astringency together with ripening {cite:canon-ibn-sina-print-v1 p.611}
 
-## Ornamen
-Membersihkan bintik-bintik dan vitiligo {cite:canon-ibn-sina-print-v1 p.611}
+## Cosmetics
+It cleanses freckles and vitiligo {cite:canon-ibn-sina-print-v1 p.611}
 
 ## Wounds and ulcers
-Oleskan dengan cuka pada kurap kulit {cite:canon-ibn-sina-print-v1 p.611}
+It is put with vinegar on ringworm {cite:canon-ibn-sina-print-v1 p.611}
 
-## Organ kepala
-Bunga hyacinth liar bermanfaat jika dibuat dari madu untuk bangau pada anak-anak {cite:canon-ibn-sina-print-v1 p.611}
+## Organs of the head
+Wild safflower, if a liniment of it is made with honey, benefits thrush of children {cite:canon-ibn-sina-print-v1 p.611}

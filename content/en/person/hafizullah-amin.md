@@ -2,29 +2,28 @@
 id: person/hafizullah-amin
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/hafizullah-amin.md}
+translators: []
 ---
-## Ringkasan
-Hafizullah Amin (1 Agustus 1929 – 27 Desember 1979) adalah seorang politikus komunis Afghanistan. Ia adalah salah satu tokoh paling menonjol dari faksi Partai Demokratik Rakyat, mengorganisir kudeta Bull 1978, menjabat sebagai Menteri Luar Negeri dan kemudian Perdana Menteri pada masa Nur Muhammad Turki, menggulingkan Turki, membunuhnya pada September 1979, dan memimpin negara selama sekitar seratus hari hingga ia dibunuh oleh Soviet dalam serangan ke istana Taj Beg, yang memicu intervensi mereka. {cite:wikipedia-hafizullah-amin-en}
+## Summary
+Hafizullah Amin (1 August 1929 – 27 December 1979) was an Afghan communist politician. A leading figure of the PDPA's Khalq faction, he organised the Saur Revolution of 1978, served as foreign minister and then prime minister under Nur Muhammad Taraki, overthrew and murdered Taraki in September 1979, and headed the state for about a hundred days until Soviet special forces killed him in the assault on the Tajbeg Palace that opened the Soviet intervention. {cite:wikipedia-hafizullah-amin-en}
 
-## Kehidupan Awal dan Pendidikan
-Amin lahir di Boghman dekat Kabul, belajar di Universitas Kabul, lalu bekerja sebagai guru dan kepala sekolah. Pada tahun 1957, ia melanjutkan studi master di Columbia University di New York, tertarik pada gagasan Marxis, lalu kembali ke Amerika Serikat untuk studi lebih lanjut sebelum terjun ke politik radikal di Afghanistan. {cite:wikipedia-hafizullah-amin-en} {cite:wikipedia-hafizullah-amin-ur}
+## Early life and education
+He was born at Paghman, near Kabul, and educated at Kabul University, after which he worked as a teacher and school principal. In 1957 he went to Columbia University in New York for a master's degree, where he was drawn to Marxist ideas, and he later returned to the United States for further study before entering radical politics in Afghanistan. {cite:wikipedia-hafizullah-amin-en} {cite:wikipedia-hafizullah-amin-ur}
 
-Ia bergabung dengan Partai Demokrat Rakyat saat didirikan dan gagal dalam pemilihan parlemen tahun 1965. Pada tahun 1969, ia menjadi satu-satunya anggota moral yang terpilih di parlemen, meningkatkan pengaruhnya dalam partai. {cite:wikipedia-hafizullah-amin-en}
+He joined the PDPA at its founding, failed to win a seat in the 1965 parliamentary election, and in 1969 was the only Khalq member elected to parliament, which increased his influence in the party. {cite:wikipedia-hafizullah-amin-en}
 
-## Kebangkitan dan Pemerintahan
-Dikatakan bahwa dari tahanan rumahnya, Thor memimpin kudeta pada 27 April 1978. Dalam rezim baru, ia mengambil alih urusan luar negeri sejak Mei 1978 dan kemudian perdana menteri pada Maret 1979, memperkuat kendali atas partai dan badan keamanan. Kenaikannya mengikuti kebijakan moderasi terhadap agama: pemerintahnya berinvestasi dalam restorasi masjid, membagikan salinan Al-Quran kepada kelompok agama, dan setelah didukung oleh Dewan Ulama, menyatakan bahwa Taqi Muslim Amin dideklarasikan; ia mengklaim bahwa kudeta Thawr "sepenuhnya didasarkan pada prinsip-prinsip Islam." Artikel berbahasa Inggris mencatat bahwa kampanye tersebut tidak meyakinkan sebagian besar warga Afghanistan. Pada September 1979, ia menggulingkan Turki, yang dibunuh atas perintahnya bulan berikutnya. {cite:wikipedia-hafizullah-amin-en}
+## Rise and rule
+From house arrest, he reportedly directed the Saur Revolution of 27 April 1978. In the new regime he was foreign minister from May 1978, then prime minister from March 1979, accumulating control of the party and security apparatus. His rise was followed by a policy of moderation toward religion: his government invested in repairing mosques, distributed copies of the Quran to religious groups, and announced, after the ulama council's endorsement, that Amin was a pious Muslim; he claimed the Saur Revolution was "totally based on the principles of Islam". The English article records that the campaign failed to persuade most Afghans. In September 1979 he overthrew Taraki, who was murdered on his orders the following month. {cite:wikipedia-hafizullah-amin-en}
 
 ## Death
-Dicurigai oleh Moskow dan memberontak, ia tewas pada 27 Desember 1979, ketika pasukan khusus Soviet menyerbu Istana Taj Bek di Kabul selama Operasi Storm-333, gerakan pembuka intervensi Soviet; tempat peristirahatannya adalah halaman istana. {cite:wikipedia-hafizullah-amin-en}
+Distrusted by Moscow and facing rebellion, he was killed on 27 December 1979 when Soviet special forces stormed the Tajbeg Palace in Kabul in Operation Storm-333, the opening move of the Soviet intervention; his resting place is the palace grounds. {cite:wikipedia-hafizullah-amin-en}
 
-## Register Iman
-Tidak ada sumber yang membaca catatan ini menyebut doktrinnya, dan satu-satunya nilai agama di mana pun adalah Islam umum di Wikidata. Apa yang dicatat artikel bahasa Inggris tentang kampanye pro-Islamnya adalah catatan orientasi rezim, dan kolom agama dalam artikel Arab kosong. Oleh karena itu, imannya dicatat secara anonim, dengan kesaksian umum disimpan dalam file data. {cite:wikipedia-hafizullah-amin-en} {cite:wikipedia-hafizullah-amin-ar} {cite:wikidata-hafizullah-amin}
+## Faith record
+No source read for this record names a school for him, and the only religion value anywhere is Wikidata's generic Islam. The English article's account of his pro-Islam campaign is a record of regime positioning, and the Arabic article's religion field is blank. His faith is therefore recorded as unknown, with the generic attestation preserved in the data file. {cite:wikipedia-hafizullah-amin-en} {cite:wikipedia-hafizullah-amin-ar} {cite:wikidata-hafizullah-amin}
 
 ## Personal life
-Ia menikah dengan harapan dan memiliki tujuh anak. {cite:wikipedia-hafizullah-amin-en}
+He was married to Patmanah and had seven children. {cite:wikipedia-hafizullah-amin-en}
 
-## Referensi
-- Entitas dari sumber yang didefinisikan di atas, terdaftar di `data/source/`.
-- Setiap ulasan artikel ini memberi tanggal dan menyebutkan sumber yang mengubah setiap peristiwa.
+## Sources
+- The defined source entities cited above, recorded in `data/source/`.
+- Revisions of this article must be dated, and must name the source that changed each fact.

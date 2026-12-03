@@ -2,11 +2,10 @@
 id: event/ata-inheritance-cases
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/ata-inheritance-cases.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Laporan ini mengumpulkan kasus-kasus terkait tunjangan (ATA') untuk almarhum, ahli waris, dan bayi baru lahir. {cite:futuh-buldan-maarif-1407}
+The report gathers cases concerning the stipends (ata') of the dead, of heirs, and of newborns. {cite:futuh-buldan-maarif-1407}
 
-## Masalah
-Secara anumerta [[person/abdullah-ibn-masud|Abdullah bin Masoud]], [[person/zubayr-ibn-al-awwam|Al-Zubair bin Al-Awwam]] Dia berkata kepada [[person/uthman-ibn-affan|Osman]]: "Berikan aku pengganti Abdullah, karena Yang Mulia memiliki hak lebih besar atas uang tersebut daripada perbendaharaan." Al-Zubayr adalah pelaksana wasiat bin Mas'ud, dan Uthman memberinya lima belas ribu. Umar bin Abdul Aziz biasa memberikan ahli waris seorang pria yang menerima gaji lalu meninggal. Dia memberikan dua pertiga tunjangan kepada seorang pria yang meninggal setelah delapan bulan. Ali membawa seorang anak untuk didaftarkan pada usia seratus tahun. Umar bin Abdul Aziz mendaftarkan Marwan bin Shuja' saat dia masih disapih dengan sepuluh dinar. Al-Husayn bin Ali atau Al-Hasan ditanya kapan bagian bayi baru lahir jatuh tempo, dan dia berkata: "Ketika dia menjerit." {cite:futuh-buldan-maarif-1407}
+## The cases
+After the death of [[person/abdullah-ibn-masud|Abd Allah ibn Mas'ud]], [[person/zubayr-ibn-al-awwam|al-Zubayr ibn al-Awwam]] said to [[person/uthman-ibn-affan|Uthman]]: "Give me the stipend of Abd Allah, for his dependants have a better claim to it than the treasury." al-Zubayr was the executor of Ibn Mas'ud, and Uthman gave him fifteen thousand. Umar ibn Abd al-Aziz used to give the heirs of a man who had earned his stipend and then died. He gave two-thirds of the stipend to a man who died eight months later. Ali was brought a foundling and enrolled him for a hundred. Umar ibn Abd al-Aziz enrolled Marwan ibn Shuja', while still weaned, at ten dinars. Al-Husayn ibn Ali, or al-Hasan, was asked when the share of a newborn becomes due, and he said: "When he cries out." {cite:futuh-buldan-maarif-1407}

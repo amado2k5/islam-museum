@@ -2,12 +2,17 @@
 id: building/veli-bey-bath-buda
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/building/veli-bey-bath-buda.md}
+translators: ["Claude Code (OCR-harvest worker H), translation"]
+status:
+  review: published
+provenance:
+  generated_by: "Claude Code (OCR-harvest worker H)"
+  model: claude-opus-5-5
+  run: ocr-harvest-2026-11-04
+  source: "source/yilmaz-ottoman-architecture-hungary-2024, pp. 32-33"
 ---
 ## Overview
-Pemandian ini dibangun oleh Soqolli Mustafa Pasha, di Klırbaki Buda, pada tahun 1569, dan dikenal sebagai Pemandian Walli Bey atau Pemandian Kaisar (Chasar). {cite:yilmaz-ottoman-architecture-hungary-2024 p. 33} Aula utamanya diatur dengan empat awwan dan empat ruang di sekitar baskom segi delapan. Aula pendingin dihapus setelah berakhirnya pemerintahan Ottoman dan diperluas dengan tambahan penambahan. {cite:yilmaz-ottoman-architecture-hungary-2024 p. 33}
+This bath was built by Sokollu Mustafa Pasha, governor of Buda, in 1569, and is known as the Veli Bey Bath or the Császár ("Emperor's") Bath. {cite:yilmaz-ottoman-architecture-hungary-2024 p. 33} Its main hall is laid out with four iwans and four private rooms round an octagonal pool; its cold room was removed after Ottoman rule ended and it was enlarged with other additions. {cite:yilmaz-ottoman-architecture-hungary-2024 p. 33}
 
 ## In the sources
-Akram Haqi Ayurvedi menulis bahwa secara arsitektural pemandian ini lebih unggul dibandingkan pemandian 'Kolom Hijau' (Rudsh), yang direncanakan sepenuhnya dengan tempat peristirahatan dan rumah mewahnya, namun lebih lambat karena jaraknya dari pusat kota. {cite:yilmaz-ottoman-architecture-hungary-2024 p. 33} Diceritakan bahwa mayat dibasuh dengan airnya selama era Ottoman, dan Uliya Çelebi menyebutkan bahwa Gul Baba merekomendasikan untuk dicuci dengan air dari bak ini. {cite:yilmaz-ottoman-architecture-hungary-2024 p. 33} Saat ini, tempat ini menjadi pemandian air panas yang berfungsi dan dikelilingi oleh rumah sakit, hotel, dan kolam renang. {cite:yilmaz-ottoman-architecture-hungary-2024 p. 33}
+Ekrem Hakkı Ayverdi wrote that it was architecturally more advanced than the "Green Column" (Rudas) Bath, flawless in its arrangement of rooms and iwans, and fell behind only because it lay further from the centre. {cite:yilmaz-ottoman-architecture-hungary-2024 p. 33} It is said that the dead were washed with its water in Ottoman times, and Evliya Çelebi reports that Gül Baba asked to be washed with it. {cite:yilmaz-ottoman-architecture-hungary-2024 p. 33} It is still a working thermal bath, surrounded by hospitals, hotels and pools. {cite:yilmaz-ottoman-architecture-hungary-2024 p. 33}

@@ -2,23 +2,22 @@
 id: work/al-mawsua-al-fiqhiyya-al-kuwaitiyya
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/al-mawsua-al-fiqhiyya-al-kuwaitiyya.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-"Ensiklopedia Yurisprudensi Kuwait" adalah ensiklopedia yurisprudensi kontemporer yang diterbitkan oleh Kementerian Awqaf dan Urusan Islam di Kuwait. Ensiklopedia ini didasarkan pada susunan alfabetis terminologi firisprudensi, menyajikan berbagai tren yurisprudensi beserta buktinya, dan mencakup warisan yurisprudensi hingga abad ketiga belas H. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1326} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1331}
+## Summary
+The Kuwaiti Jurisprudential Encyclopedia is a modern encyclopedia of jurisprudence published by the Ministry of Awqaf and Islamic Affairs in Kuwait. It arranges the terms of jurisprudence alphabetically, sets out in each question the different jurisprudential positions with their evidence, and covers the jurisprudential heritage up to the thirteenth century AH. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1326} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1331}
 
-## Apa sebenarnya ensiklopedia di sini?
-Pendahuluan mendefinisikan ensiklopedia sebagai buku komprehensif berisi satu atau lebih informasi ilmiah, disajikan melalui judul-judul yang diakui dalam urutan tertentu dan gaya yang disederhanakan, dengan informasi yang dikaitkan dengan referensinya; dan pengaturannya didasarkan pada istilah yang umum digunakan dalam yurisprudensi. Pendahuluan membedakannya dari blog dan karya panjang yang tidak menggunakan terminologi sebagai dasar penelitian. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1326}
+## What the encyclopedia is here
+The introduction defines the encyclopedia as a book comprising the information of one or more sciences, presented under commonly accepted headings in a set order, in a simplified style, with the information attributed to its sources. Its basic arrangement is by the terms in common use in jurisprudence. The introduction distinguishes it from compendia and lengthy treatises that do not take terms as the basis of research. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1326}
 
-## Apa yang termasuk dan tidak termasuk
-Pendahuluan menyatakan bahwa ensiklopedia ini memuat rumusan kontemporer tentang warisan fiorprudensi Islam hingga abad ketiga belas H. Ensiklopedia ini mengecualikan kodifikasi, baik yang positivis karena bukan yurisprudensi Islam, maupun yurisprudensi Syariah, karena sering bergantung pada ijtihad modern; juga mengecualikan preferensi pribadi dan diskusi sektarian. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1331}
+## What it includes and excludes
+The introduction says that the encyclopedia includes a modern formulation of the heritage of Islamic jurisprudence up to the thirteenth century AH. It excludes codifications, whether positive, because they are not Islamic jurisprudence, or legislative, because they generally rest on recent independent reasoning, and it also excludes personal preference and sectarian debate. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1331}
 
-## Metode tampilan
-Edisi ini disajikan dengan merangkum berbagai pendapatnya, menyajikan pendekatan yang diambil oleh sebagian besar ahli hukum, mengikuti setiap pendekatan sesuai dengan yurisprudensi keempat aliran tersebut, dan merujuk pada aliran yang tersedia dari para sarjana awal. Pendahuluan mencatat bahwa metode ini sulit bagi buku ini dan memungkinkan pembaca memahami poin-poin kesepakatan dan ketidaksepakatan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1341}
+## How it presents matters
+A question is presented by listing its various opinions. The position taken by most jurists is given first, each position is followed by the views of the four schools that agree with it, and the positions of the early generations are noted where available. The introduction says that this method is difficult for authors, and that it allows the reader to see the points of agreement and disagreement. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1341}
 
-## Salinan arsip
-File yang disimpan adalah salinan digital dalam format Noor Book. Nama file tertulis "Volume 3 dari 45," tetapi halaman judul dalam scan bertuliskan "Bagian Satu" dan menyebutkan edisi kedua. Edisi, nomor bagian, atau jumlah volume belum diverifikasi, dan entri tersebut tidak dikaitkan dengan edisi tertentu sampai diverifikasi. Penerbitnya adalah seperti yang disebutkan di halaman rilis: Kementerian Awqaf dan Urusan Islam, Kuwait. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.2} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5}
+## The copy on file
+The file held here is a digital copy in Nur Book format. The file name says "Part 3 of 45", but the title page of the scan says "Part One" and names a second edition. The edition, the part number and the number of parts have not been verified, and the entry is not attributed to a particular edition until these are checked. The publisher is what the imprint page states: the Ministry of Awqaf and Islamic Affairs, Kuwait. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.2} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5}
 
-## Catatan
-Ensiklopedia ini berbeda dari versi digital lain yang disimpan di museum dengan nama 'Ensiklopedia Yurisprudensi Komprehensif,' yang halaman judulnya mengaitkannya dengan Al-Durar al-Saniyya. Halaman-halaman yang dibaca di sini hanyalah pengantar dan entri pertama.
+## Note
+This encyclopedia is not the other digital copy held in the museum under the name "Jurisprudential Encyclopedia" (the comprehensive version), which its title page attributes to Durar al-Sunniyya. The pages read here are the introduction and the first entries only.

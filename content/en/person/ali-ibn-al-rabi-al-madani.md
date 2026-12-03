@@ -2,11 +2,10 @@
 id: person/ali-ibn-al-rabi-al-madani
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ali-ibn-al-rabi-al-madani.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Seorang pria dari garis keturunan Madinah, yang digambarkan dalam kitab Zaydi sebagai salah satu yang korup dan menghasut Imam al-Hadi. Al-Hadi memerintahkan penahanannya dalam rantai selama dua belas hari selama Hijrah (294 H).
+A man of the nisba al-Madani, whom the Zaydi book describes as one of the people of corruption and sedition against the imam al-Hadi. Al-Hadi ordered him held in irons for twelve days at al-Hijr (294 AH).
 
 ## Detail
-Buku tersebut menyebutkan bahwa pada hari kedua setelah al-Hadi mencapai kalender Hijriah, ia dipenjara dan dirantai serta ditahan di sana selama dua belas hari, setelah itu Banu al-Harith datang ke al-Hadi. Catatan pinggir dalam naskah juga menunjukkan bahwa dialah penyebab korupsi tersebut. Semua tuduhan berasal dari narator; museum tidak mengeluarkan putusan tentang pria tersebut, dan tidak ada hal lain yang diketahui tentang dirinya dari halaman-halaman tersebut.
+The book says that on the second day after al-Hadi's arrival at al-Hijr he was thrown into prison and irons and held there twelve days, after which Banu al-Harith came to al-Hadi. A marginal note in the manuscript also calls him the one who caused corruption. All the charges come from the narrator; the museum gives no verdict on the man, and nothing more about him is known from these pages.

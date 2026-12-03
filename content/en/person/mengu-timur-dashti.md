@@ -2,17 +2,16 @@
 id: person/mengu-timur-dashti
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/mengu-timur-dashti.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
 ## Overview
-Mangu Timur bin Tughan bin Nazu Khan bin Doshi (Guchi), raja dataran di utara setelah Berke, pada tahun 665 H. {cite:tarikh-ibn-khaldun-ibar p.1539}
+Mengu Timur ibn Tughan ibn Nazu Khan ibn Dushi (Jochi), king of the Dasht in the north after Berke, in 665 AH. {cite:tarikh-ibn-khaldun-ibar p.1539}
 
-## Kebijaksanaan
-Ibn Khaldun mengatakan bahwa hari-harinya panjang, dan pada tahun 670 H ia berbaris menuju Konstantinopel, di mana rajanya menyambutnya dengan penyerahan dan hasrat, namun ia mundur darinya. {cite:tarikh-ibn-khaldun-ibar p.1539}
+## His rule
+Ibn Khaldun says that his days were long, and that in 670 AH he marched on Constantinople, where its king met him in submission and desire, and he turned back from it. {cite:tarikh-ibn-khaldun-ibar p.1539}
 
-Kemudian, pada tahun 680 H, ia memasuki wilayah Suriah mendukung pemberontakan Ibn Hallaju dan mengepung Hama. Namun hasil sebaliknya, ia berada dekat dengan Homs bersama al-Mansur Qalawun. {cite:tarikh-ibn-khaldun-ibar p.1539}
+Then in 680 AH he marched on the lands of Syria in support of Abagha ibn Hulagu, and besieged Hama. The reverse came upon him near Homs from al-Mansur Qalawun. {cite:tarikh-ibn-khaldun-ibar p.1539}
 
-## Kematiannya
-Ia meninggal pada tahun 681 H (1282 M), dan putranya Tudan memerintah setelahnya. Ia adalah salah satu penguasa [[polity/golden-horde|Golden Horde]]. {cite:tarikh-ibn-khaldun-ibar p.1539}
+## His death
+He died in 681 AH (1282 CE, the conversion is derived), and his son Tudan ruled after him. He is one of the rulers of the [[polity/golden-horde|Golden Horde]]. {cite:tarikh-ibn-khaldun-ibar p.1539}

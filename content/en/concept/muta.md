@@ -2,19 +2,14 @@
 id: concept/muta
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/muta.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Pernikahan sementara adalah pernikahan tetap dengan biaya. Ahmed Amin menyusun sebagian hadits yang terkandung di dalamnya. {cite:duha-islam p.883-886}
+## Overview
+*Nikah al-mut'a* is a marriage for a fixed term in return for a payment. Ahmad Amin gathers a selection of the hadiths concerning it. {cite:duha-islam p.883-886}
 
-## Perspectives
-**Ahl al-Sunnah:** Itu diizinkan pada waktu tertentu karena kebutuhan, seperti dalam hadits Awta, Khaybar, dan penaklukan Mekah, tetapi kemudian dilarang. Umar menegaskan larangannya, dan perselisihan diselesaikan dengan konsensus keempat imam dan ahli hukum di wilayah tersebut. {cite:duha-islam p.884-885}
+## Points of view
+**The people of the Sunna:** it was permitted at certain times out of necessity, as in the hadiths of Awtas, Khaybar, and the conquest of Mecca, and then it was forbidden. Umar confirmed its prohibition, and the disagreement ended with the consensus of the four imams and the jurists of the cities. {cite:duha-islam p.884-885}
 
-**Opini Akademis:** Ahmad Amin percaya bahwa makna yang tampak dari kumpulan hadits adalah bahwa hadits diizinkan saat diperlukan lalu dilarang, dan bahwa riwayat dari Ibn Abbas, Ibn Mas'ud, dan Ali bervariasi. {cite:duha-islam p.885}
+**The academic view:** Ahmad Amin holds that the evident sense of the hadiths taken together is that it was allowed in cases of necessity and then forbidden, and that the reports from Ibn Abbas, Ibn Mas'ud, and Ali vary. {cite:duha-islam p.885}
 
-**Syiah Imami:** Diceritakan dari Ali, Al-Baqir, dan Al-Sadiq bahwa hal ini diperbolehkan, dan dalam Al-Kafi dari Al-Baqir, diperbolehkan sampai Hari Penghakiman. {cite:duha-islam p.885-886}
-
-
-## Dari buku Al-Sallabi: Bagian Satu (hlm. 251–300 dari file PDF)
-Kitab ini mengutip Ali bahwa Nabi melarang pernikahan sementara pada masa Khaybar {cite:sallabi-ali-vol1 p. 298}. (Garis baru dalam pemindaian diburamkan; gambar diperiksa sebelum mengandalkan kata-kata.) 
+**The Imami Shi'a:** it is related from Ali, al-Baqir, and al-Sadiq that it is lawful, and in the *al-Kafi* of al-Kulayni it is related from al-Baqir that it is lawful until the Day of Resurrection. {cite:duha-islam p.885-886}

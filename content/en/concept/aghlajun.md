@@ -2,15 +2,14 @@
 id: concept/aghlajun
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/aghlajun.md}
+translators: [ai]
 ---
 
 ## Nature and selection
-Kayu yang dibawa dari India dan tanah Barat. Keras, berbintik, dan beraroma menyenangkan, dengan kulit kayu seperti kulit yang ditandai dengan berbagai warna {cite:canon-ibn-sina-print-v1 p.356}.
+Wood brought from India and from the western lands. It is hard, speckled and pleasant-smelling, with a bark like skin marked in varied colours {cite:canon-ibn-sina-print-v1 p.356}.
 
 ## Temperament and actions
-Klip ini belum memberikan karakter pada hal itu pada tahap ini. {cite:canon-ibn-sina-print-v1 p.356}.
+The passage gives no temperament for it at this point {cite:canon-ibn-sina-print-v1 p.356}.
 
 ## Uses by organ
-Dekorasi: Dikunyah atau digunakan sebagai obat kumur dalam pemanis rebus dan napas; dapat diubah menjadi bubuk yang disemprotkan pada tubuh untuk aromanya, dan digunakan dalam dupa sebagai pengganti kemenyan {cite:canon-ibn-sina-print-v1 p.356}. Perut: dosis yang dihitung dari akar, mencegah viskositas lambung dan membantu mengurangi nyeri hati {cite:canon-ibn-sina-print-v1 p.356}. Organ buang: meminumnya membantu dengan tukak lambung dan keluhan; buku ini mengatakan Dioscorides membuktikan hal ini {cite:canon-ibn-sina-print-v1 p.356}.
+Ornament: chewed, or used as a mouthwash in decoction, it sweetens the breath; it can be made into a powder dusted on the body to scent it, and used in incense in place of frankincense {cite:canon-ibn-sina-print-v1 p.356}. Stomach: a measured dose of the root, drunk, prevents stickiness of the stomach and helps liver pain {cite:canon-ibn-sina-print-v1 p.356}. Excretory organs: drinking it helps ulcers of the intestines and gripes; the book says Dioscorides testifies to this {cite:canon-ibn-sina-print-v1 p.356}.

@@ -2,14 +2,10 @@
 id: person/bishr-al-hafi
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/bishr-al-hafi.md}
+translators: []
 ---
 ## Overview
-Abu Nasr Bishr ibn al-Harith ibn Abd al-Rahman ibn Ata al-Marwazi, dikenal sebagai al-Hafi, adalah salah satu pertapa dan pemuja paling terkenal di Baghdad pada abad ketiga. Ia lahir pada tahun 152 H dan meninggal di Baghdad pada tahun 227 H. Ibn al-Nadim menggambarkannya sebagai seorang pertapa yang taat dan menyebutkan tindakan penolakan (asketisme). {cite:siyar-alam-nubala-ideas-house p.1204} {cite:fihrist-ibn-al-nadim p.261} {cite:muruj-al-dhahab p.453}
+Abu Nasr Bishr ibn al-Harith ibn 'Abd al-Rahman ibn 'Ata' al-Marwazi, known as al-Hafi, was among the most renowned ascetics and worshippers of third-century Baghdad. Born in 152 AH, he died in Baghdad in 227 AH. Ibn al-Nadim describes him as the ascetic worshipper and lists a work on renunciation (al-Zuhd) for him. {cite:siyar-alam-nubala-ideas-house p.1204} {cite:fihrist-ibn-al-nadim p.261} {cite:muruj-al-dhahab p.453}
 
 ## Life
-Mereka yang setara dengan hakim Hammad ibn Zayd, Ibn Mubarak, dan lainnya mendengar darinya, dan mereka menceritakan dari dia guru-guru hadis terkemuka. Kemudian, dia menjadi terkenal karena lebih memilih kesalehan daripada pengetahuan, sampai-sampai dikatakan dia mengubur bukunya. Namanya dikaitkan dengan Baghdad karena penyangkalan diri yang tepat, dan Al-Dhahabi menyebutkan bahwa makamnya pernah dikunjungi untuk berkat. {cite:siyar-alam-nubala-ideas-house p.1204-1205}
-
-## In the Encyclopedia of Islamic Content
-Kartu tersebut menyebutkan bahwa ia adalah Abu Nasr al-Marwazi yang saat itu al-Baghdadi, ulama hadis terkemuka dan pertapa yang lahir pada tahun 150 H, dan bahwa ia tinggal di Abadan minum air laut tetapi tidak dari cekungan sultan, yang menyebabkan kerusakan pada perutnya {cite:islamenc 108/10285}.
+He heard from Sharik al-Qadi, Hammad ibn Zayd, Ibn al-Mubarak and others, and leading hadith masters narrated from him. He later became so famous for preferring piety over learning that it was said he buried his books. His name became a byword in Baghdad for scrupulous self-denial, and al-Dhahabi reports that his grave was visited for blessing. {cite:siyar-alam-nubala-ideas-house p.1204-1205}

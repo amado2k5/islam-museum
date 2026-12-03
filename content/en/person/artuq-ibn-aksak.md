@@ -2,19 +2,18 @@
 id: person/artuq-ibn-aksak
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/artuq-ibn-aksak.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Artuq ibn Aksak dari Mamluk Sultan [[person/malikshah|Malak Shah]] Ibn Alp Arslan, dan ia memegang 'status terpuji' di negara mereka menurut Ibn Khaldun. {cite:tarikh-ibn-khaldun-ibar}
+## Overview
+Artuq ibn Aksak, a Mamluk of Sultan [[person/malikshah|Malik Shah]] ibn Alp Arslan. Ibn Khaldun gives him a "praised station" in their state. {cite:tarikh-ibn-khaldun-ibar}
 
-## Biografinya
-Ia menguasai Helwan dan wilayah sekitarnya di Irak. Malik Shah mengirimnya ke pasukan untuk mengepung Mosul bersama Fakhr al-Dawla ibn Juhayr pada tahun 477 H, tetapi Muslim ibn Quraysh mengalahkannya dan mengepungnya di Amad. {cite:tarikh-ibn-khaldun-ibar}
+## His career
+He was over Hulwan and its neighbouring lands in Iraq. Malik Shah sent him with an army to besiege Mosul together with Fakhr al-Dawla ibn Jahir in 477 AH, and Muslim ibn Qurayshi defeated him and besieged him at Amid. {cite:tarikh-ibn-khaldun-ibar}
 
-Kemudian ia mengejar Batch, bertemu dengannya, dan mengalahkannya. Ia memegang posisi terhormat dalam pertempuran itu. Ia mencari perlindungan kepada komandan Ibn al-Husayn dari Aleppo, yang melindunginya dari Tach. {cite:tarikh-ibn-khaldun-ibar}
+He then joined Tutush, who met him and defeated him; in that battle he had the praised station. The ruler of Aleppo, Ibn al-Husayn, sought his protection and he gave it against Tutush. {cite:tarikh-ibn-khaldun-ibar}
 
-## Kematiannya
-Ia meninggal pada tahun 483 AH [[place/jerusalem|Yerusalem]], dan setelahnya, kedua putranya Abu al-Ghazi dan Siqman memerintah. {cite:tarikh-ibn-khaldun-ibar}
+## His death
+He died in 483 AH at [[place/jerusalem|Jerusalem]], and his two sons Abu al-Ghazi and Suqman ruled after him. {cite:tarikh-ibn-khaldun-ibar}
 
 ## Notes
-- Satu-satunya sumber: Ibn Khaldun (Al-Ibar), hlm. 1357 Menurut data entitas; Konversi tanggal Hijriyah diturunkan. Diperlukan sumber tambahan.
+- The only source is Ibn Khaldun's "al-Ibar", p. 1357 according to the entity's data. The conversion of the Hijri date is derived, and it needs an additional source.

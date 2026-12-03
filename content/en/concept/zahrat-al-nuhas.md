@@ -2,17 +2,16 @@
 id: concept/zahrat-al-nuhas
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/zahrat-al-nuhas.md}
+translators: [ai]
 ---
 
 ## Nature and selection
-Nature: Bunga tembaga, sampah yang tumbuh di atas tembaga saat meleleh, menurut catatan editor. {cite:canon-ibn-sina-print-v1 p.465}
+Nature: copper flower, the scum that rises on copper when it is melted, according to the editor's note. {cite:canon-ibn-sina-print-v1 p.465}
 
-## Kata kerja dan Properti
-Kata kerja: Sembelit, makan, dan menderita. {cite:canon-ibn-sina-print-v1 p.465}
+## Actions
+Actions: astringent, eats away and stings. {cite:canon-ibn-sina-print-v1 p.465}
 
 ## Uses by organ
-Luka dan luka: Makan daging oleh yang sombong. {cite:canon-ibn-sina-print-v1 p.465}
-Organ kepala: Digunakan dalam pengobatan luka telinga yang mengering; tipe putih, digiling dan bengkak di telinga, menghilangkan tuli kronis, dan digosok dengan madu untuk mengobati tenggorokan serta pembengkakan laktat. {cite:canon-ibn-sina-print-v1 p.465}
-Ekskresi: dosis terhitung yang memurnikan humor kental dan memurnikan air kuning; digunakan dalam perawatan pengeringan untuk wasiau dan tukak anus, seperti yang dilaporkan. {cite:canon-ibn-sina-print-v1 p.466}
+Wounds and ulcers: it eats proud flesh. {cite:canon-ibn-sina-print-v1 p.465}
+Head organs: it enters the drying remedies for ear sores; the white kind, ground and blown into the ear, removes chronic deafness, and it is rubbed on with honey for swellings of the throat and uvula. {cite:canon-ibn-sina-print-v1 p.465}
+Excretory organs: a measured dose purges thick humour, and purges yellow water; it is used in drying remedies for piles and ulcers of the anus, as is said. {cite:canon-ibn-sina-print-v1 p.466}

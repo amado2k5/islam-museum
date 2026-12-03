@@ -2,15 +2,14 @@
 id: event/yawm-al-sarara
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/yawm-al-sarara.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Hari Al-Sarara adalah perang antara Banu Amr ibn Awf dan Banu Akhirat di Yathrib sebelum Islam. Ibn al-Athir menyajikan laporannya pada halaman 491 hingga 496. {cite:kamil-ibn-al-athir p. 491-496}
+The Day of al-Sarara was a war between the Banu Amr ibn Awf and the Banu Akhrath of Yathrib before Islam. Ibn al-Athir presents its reports on pages 491 to 496. {cite:kamil-ibn-al-athir p. 491-496}
 
-## Rambut
-Saat ini, hal ini berkaitan dengan rambut [[person/hassan-ibn-thabit|Hassan bin Thabit]] Di antaranya terdapat sebuah puisi yang dengan bangga menghormati Banu Al-Najjar. Puisi tersebut memuat pertukaran puitis antara dia dan [[person/qays-ibn-al-khatim|Qais ibn al-Khatim]]. {cite:kamil-ibn-al-athir p. 491-496}
+## The poetry
+The day is linked to the poetry of [[person/hassan-ibn-thabit|Hassan ibn Thabit]], among it a verse in which he boasts of the Banu al-Najjar. It contains a poetic exchange between him and [[person/qays-ibn-al-khatim|Qays ibn al-Khatim]]. {cite:kamil-ibn-al-athir p. 491-496}
 
-Perang terjadi pada [[place/medina|Kota]], yang disebut Yathrib. Tanggalnya perkiraan dan berasal dari masa Al-Aws dan Khazraj.
+The war took place in [[place/medina|Medina]], which was called Yathrib. The date is approximate and belongs to the days of the Aws and the Khazraj.
 
-Yang tidak dibahas di sini: jalur tempur dan hasilnya. Ini membutuhkan sumber tambahan.
+What is not covered here: the course of the fighting and its outcome. This needs an additional source.

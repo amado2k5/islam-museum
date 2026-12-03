@@ -2,19 +2,18 @@
 id: person/dirar-ibn-al-azwar
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/dirar-ibn-al-azwar.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
 ## Overview
-Durar ibn al-Azwar al-Asadi, salah satu sahabat [[person/khalid-ibn-al-walid|Khalid ibn al-Walid]], yang kisahnya dicatat oleh Beldouri. {cite:futuh-buldan-maarif-1407}
+Dirar ibn al-Azwar al-Asadi, one of the companions of [[person/khalid-ibn-al-walid|Khalid ibn al-Walid]], whose story is recorded by al-Baladhuri. {cite:futuh-buldan-maarif-1407}
 
-## Bersama Malik bin Nuwaira
-Dia memimpin unit yang dikirim melawan Banu Tamim setelah Buzakha. Dia bertemu [[person/malik-ibn-nuwayra|Malik bin Nuwaira]], ia membunuhnya, menangkap Malik, dan sekelompok orang lain, dan membawa mereka kepada Khalid. Khalid memerintahkan mereka dipukuli, dan Deirar mengambil alih pembunuhan Malik. {cite:futuh-buldan-maarif-1407} lihat [[event/killing-of-malik-ibn-nuwayra|Malik bin Nuwayra tewas]].
+## With Malik ibn Nuwayra
+He led a detachment sent against Banu Tamim after Buzakha. He met [[person/malik-ibn-nuwayra|Malik ibn Nuwayra]], fought him, and took him and a group of others prisoner, and brought them to Khalid. Khalid ordered their necks struck, and Dirar undertook the killing of Malik. {cite:futuh-buldan-maarif-1407} See [[event/killing-of-malik-ibn-nuwayra|the killing of Malik ibn Nuwayra]].
 
-Dikatakan bahwa Malik mengatakan kepada Khalid bahwa ia tidak murtad. {cite:futuh-buldan-maarif-1407}
+It is said that Malik told Khalid that he had not apostatised. {cite:futuh-buldan-maarif-1407}
 
-## Pada masa Omar
-Ia masuk ke Dirar [[person/umar-ibn-al-khattab|usia]] tentang harta Malik, dan dia mengatakan bahwa dia membunuhnya setelah diberitahu bahwa tidak ada yang akan memaafkannya. Umar berkata kepadanya: "Semoga Tuhan membunuhmu." {cite:futuh-buldan-maarif-1407}
+## In Umar's time
+Dirar entered upon [[person/umar-ibn-al-khattab|Umar]] with Malik's property, and said that he had killed him after being told that no one would pardon him. Umar said to him: "May God kill you." {cite:futuh-buldan-maarif-1407}
 
-Data tersebut memuat catatan tentang kematiannya dan statusnya terhadap Ali, yang tidak jelas; sumber tambahan diperlukan.
+The data contains an account of his death and of his position regarding Ali, which is not clear; an additional source is needed.

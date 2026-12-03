@@ -2,21 +2,20 @@
 id: concept/ahd-allah
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/ahd-allah.md}
+translators: []
 ---
 
-## Ringkasan
-Al-Shaarawi berhenti sejenak pada ayat yang mengancam mereka yang membeli perjanjian dan sumpah Allah dengan harga kecil ([[passage/quran-3-77|Al Imran 77]]) Ia melihat bahwa itu berlaku untuk siapa saja yang menjual ayat-ayat Tuhan demi keuntungan, dan tidak terbatas pada satu kejadian {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1552}.
+## Summary
+Sha'rawi reads the verse that threatens those who sell God's covenant and their oaths for a small price ([[passage/quran-3-77|Al Imran 77]]) as covering anyone who sells a sign of God for gain. He does not limit it to one occasion {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1552}.
 
-## Insiden Penurunan
-Al-Shaarawi menyebutkan bahwa sekelompok orang di masa kekeringan dan kelaparan memasuki [[person/kab-ibn-al-ashraf|Ka'b ibn al-Ashraf]] Mereka meminta makanan dan pakaian, sehingga Tuhan mengatakan bahwa itu adalah tanggung jawab mereka untuk memberi makan dan pakaian, tetapi Tuhan merampas banyak kebaikan mereka karena mereka menyatakan iman kepada Nabi. Setelah beberapa waktu, mereka lebih memilih makanan dan pakaian daripada iman, mengatakan bahwa mereka telah membaca kesalahan dalam kitab mereka tentang hal itu. Al-Shaarawi percaya ini adalah membeli dengan ayat-ayat {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1553}{cite:tafsir-sharawi-khawatir-scan-vol-2 p.1554}. Tidak ada sumber spesifik untuk narasi ini disebutkan di sini, karena memerlukan referensi (needs_source).
+## The occasion of revelation
+Sha'rawi reports that a group in a time of drought and famine came to [[person/kab-ibn-al-ashraf|Ka'b ibn al-Ashraf]] asking for food and clothing. He told them that he wished to feed and clothe them, but that God had withheld great good from them because they had professed faith in the Prophet. After a while they preferred food and clothing to faith and claimed that they had misread their own books about him. Sha'rawi reads this as buying a price with the signs {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1553}{cite:tafsir-sharawi-khawatir-scan-vol-2 p.1554}. He names no collection for this report, so it needs a source (needs_source).
 
-## Pelajaran secara umum
-Al-Shaarawi mengatakan bahwa pelajaran terletak pada keumuman subjek, bukan alasannya. Siapa pun yang membuat ayat Tuhan dijual untuk mengambil harga akan masuk dalam teks, baik dengan mengubah aturan agar tampak modern atau dengan memenuhi keinginan {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1553}.
+## The lesson lies in the general wording
+Sha'rawi says the lesson lies in the general subject and not in the particular cause. Anyone who makes a sign of God an article for sale in order to take a price falls under the text, whether by altering a ruling to appear modern or by following desires {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1553}.
 
-## Perjanjian dan Penciptaan
-Al-Shaarawi menyebutkan dua kemungkinan untuk perjanjian ini: perjanjian sifat alami, atau perjanjian yang dibuat Allah kepada umat Kitab untuk percaya kepada Nabi jika mereka berhasil menyusulnya. Ia kemudian menjelaskan penciptaan sebagai kemampuan yang telah mapan kuat dalam seseorang, sehingga tindakan mudah muncul darinya, seperti kejujuran dan kemurahan hati, dan kekurangan ciptaan berarti kemampuan ini tidak memiliki bagian dalam pemiliknya {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1554}{cite:tafsir-sharawi-khawatir-scan-vol-2 p.1555}{cite:tafsir-sharawi-khawatir-scan-vol-2 p.1556}.
+## Covenant and disposition
+Sha'rawi offers two readings of the covenant: the covenant of primordial nature, or the covenant God took from the People of the Book to believe in the Prophet if they reached him. He then explains khuluq as a settled disposition in the soul, from which acts come with ease, such as truthfulness or generosity. To be without khalaq in the Hereafter means that this disposition has no share for its holder {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1554}{cite:tafsir-sharawi-khawatir-scan-vol-2 p.1555}{cite:tafsir-sharawi-khawatir-scan-vol-2 p.1556}.
 
-## Catatan di pintu masuk
-Ini adalah bacaan Al-Shaarawi saja, dari fotokopi yang edisinya belum diverifikasi, dan disajikan dengan mengatributkannya kepadanya. Peristiwa Wahyu Memerlukan Referensi dari Kitab Hadits atau Alasan untuk Wahyu (needs_source). Lihat juga [[concept/amanah|Sekretariat]]، و [[concept/talbis-al-haqq|Kebingungan antara benar dan salah]].
+## Note on this entry
+This is Sha'rawi's reading alone, taken from a scanned copy whose edition is not yet verified, and it is presented under his name. The occasion of revelation needs a named source from the hadith collections or the works on occasions of revelation (needs_source). See also [[concept/amanah|Trust]] and [[concept/talbis-al-haqq|Mixing truth with falsehood]].

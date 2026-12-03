@@ -2,15 +2,14 @@
 id: person/zayd-ibn-jariya
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/zayd-ibn-jariya.md}
+translators: ["Devin (SWE-2), draft translation"]
 ---
-## Ringkasan
-Salah satu dari dua belas pria yang membangun Masjid Dirar untuk menghormati Ibn Ishaq; garis keturunannya adalah Ibn Jurayya ibn Amir. {cite:ibn-hisham-saqqa 4/174}
+## Summary
+One of the twelve men who built the mosque of Dirar per Ibn Ishaq; his lineage: ibn Jariya ibn Amir. {cite:ibn-hisham-saqqa 4/174}
 
-## Di Masjid Dirar
-Ibn Ishaq menyebutkannya dalam daftar para pendiri masjid yang diperintahkan Nabi untuk dihancurkan setelah kembali dari Tabuk. {cite:ibn-hisham-saqqa 4/174} Ia adalah salah satu putra Jariya, yang disebutkan oleh Ibn Ishaq di antara dua belas orang. {cite:ibn-hisham-saqqa 4/174}
+## In the mosque of Dirar
+Ibn Ishaq names him in the list of those who built the mosque the Prophet ordered demolished on his return from Tabuk. {cite:ibn-hisham-saqqa 4/174} He is one of the two sons of Jariya whom Ibn Ishaq mentions among the twelve. {cite:ibn-hisham-saqqa 4/174}
 
 ## Source notes and markers of doubt
-- Ibn Ishaq tidak menyebutkan apa pun tentang pria di tempat ini kecuali garis keturunannya dan namanya di antara dua belas orang.
-- Deskripsi dalam buku tentang kelompok tersebut sebagai "munafik" tidak secara khusus terkait dengan pria ini; atribusi ayat tersebut berlaku untuk mereka secara kolektif (hal. 174).
+- Ibn Ishaq mentions nothing about the man in this place beyond his lineage and name among the twelve.
+- The book's description of the group as "hypocrites" is not attached here to this man specifically; the verse's descent applies to them collectively (p. 174).

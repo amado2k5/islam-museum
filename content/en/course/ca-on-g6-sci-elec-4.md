@@ -1,13 +1,12 @@
 ---
 id: course/ca-on-g6-sci-elec-4
 lang: en
-source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/course/ca-on-g6-sci-elec-4.md}
+source_lang: en
+translators: []
 ---
 
-## Ringkasan
-Pelajaran ini meminta Anda menilai dampak jangka pendek dan panjang pembangkitan listrik di Kanada terhadap masyarakat dan lingkungan, termasuk dampaknya terhadap komunitas First Nations, Métis, Inuit, dan perubahan iklim, serta mengevaluasi opsi yang mengurangi penggunaan listrik Anda sendiri dan mendorong penggunaan yang bertanggung jawab di sekolah Anda. Museum sejauh ini tidak menyimpan catatan yang memenuhi harapan tersebut, jadi pelajaran ini tidak menawarkan kartu apa pun. {cite:ontario-science-tech-2022}
+## Brief
+This lesson asks you to assess the short- and long-term impacts of generating electrical energy in Canada on society and the environment, including impacts on First Nations, Métis and Inuit communities and on climate change, and to assess choices that reduce your own use of electrical energy and speak up for its responsible use in your school. The museum holds no record that serves these expectations yet, so this lesson offers no cards. {cite:ontario-science-tech-2022}
 
-## Pendapat siapa yang menimbangnya?
-Untuk setiap pilihan, sebutkan siapa yang terdampak dan apa yang akan mereka katakan; lalu tuliskan bukti mana yang akan mengubah penilaian Anda sendiri.
+## Whose view are you weighing?
+For each choice, list who is affected and what each would say; then write which evidence would change your own assessment.

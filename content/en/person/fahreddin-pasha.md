@@ -2,24 +2,23 @@
 id: person/fahreddin-pasha
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/fahreddin-pasha.md}
+translators: []
 ---
 
-# Omar Fakhruddin Turkan
+# Fahreddin Pasha
 
 ## Summary
-Omar Fahrettin Turkan (1868–1948), yang dikenal sebagai Fakhr al-Din Pasha atau Fakhri Pasha, adalah seorang perwira profesional Turki yang memimpin pasukan Ottoman di Madinah dan memerintah mereka dari tahun 1916 hingga 1919. Pertahanannya yang kokoh sepanjang pengepungan memberinya gelar Pembela Kota, dan lawan Inggrisnya menjulukinya Singa Gurun dan Harimau Gurun. {cite:wikipedia-fahreddin-pasha-en}
+Ömer Fahreddin Türkkan (1868–1948), commonly known as Fahreddin Pasha or Fakhri Pasha, was a Turkish career officer who commanded the Ottoman forces at Medina and governed the city from 1916 to 1919. His determined defence through the siege of Medina earned him the name Defender of Medina, and his British opponents called him the Lion of the Desert and the Tiger of the Desert. {cite:wikipedia-fahreddin-pasha-en}
 
-## Pertahanan kota
-Ia lahir pada tahun 1868 di Rusjuk (Russe), putra Muhammad Nahed Bey dan Fatma Adila Khanim; keluarganya pindah ke Istanbul setelah Perang Rusia-Turki. Ia adalah perwira profesional yang menjabat sebagai wakil komandan Angkatan Darat Keempat saat Perang Dunia I dimulai—artikel Turki mencatat bahwa dalam posisi itu ia mengawasi pemukiman kembali orang Armenia yang dideportasi dan penindasan pemberontakan Armenia di Urfa, Zeytun, Musdağ, dan Hajin. Pada tahun 1916, ia mengambil alih komando dan administrasi di kota tersebut. Ketika Pemberontakan Arab memutuskan jalur Kereta Hejaz, ia bertahan di kota dari 10 Juni 1916 hingga 10 Januari 1919, menolak menyerah bahkan setelah Kekaisaran Ottoman menandatangani Gencatan Senjata Modros, dan tidak menyerah sampai para perwiranya sendiri menangkapnya. Artikel berbahasa Inggris itu, mengutip Peters (1994), mempertahankan kata-katanya kepada para perwiranya: "Saya Muhammadi. Saya Ottoman. Saya putra Bayer Bay. Saya seorang prajurit." {cite:wikipedia-fahreddin-pasha-en} {cite:wikipedia-fahreddin-pasha-tr}
+## The defence of Medina
+He was born in 1868 at Rusçuk (Ruse), the son of Mehmed Nahid Bey and Fatma Adile Hanım; the family moved to Istanbul after the Russo-Turkish War. A career officer, he was serving as deputy commander of the Fourth Army when the First World War began — the Turkish article records that in that post he dealt with the resettlement of deported Armenians and suppressed the Armenian revolts at Urfa, Zeytun, Musa Dagh and Haçin. In 1916 he took command at Medina and governed the city. When the Arab Revolt cut the Hejaz railway, he held Medina from 10 June 1916 to 10 January 1919, refusing to surrender even after the Ottoman Empire signed the Armistice of Mudros, and gave up the city only when his own officers arrested him. The English article preserves, quoting Peters (1994), his words to his officers: "I am a Muhammadan. I am an Ottoman. I am the son of Bayer Bay. I am a soldier." {cite:wikipedia-fahreddin-pasha-en} {cite:wikipedia-fahreddin-pasha-tr}
 
-## Kabul dan tahun-tahun akhirnya
-Setelah perang, ia bergabung dengan gerakan nasional Turki, dan dari tahun 1922 hingga 1926 menjabat sebagai duta besar Turki untuk Kabul, Afghanistan. Ia pensiun dari militer pada tahun 1936. Pada 22 November 1948, ia mengalami serangan jantung di kereta dekat Eskişehir dan meninggal dunia; ia dimakamkan, sesuai rekomendasi, di Pemakaman Çayan di Istanbul. Wikidata setuju dengan tanggal kematiannya tetapi menempatkannya di Istanbul, kota pemakamannya, bukan di kereta — dan dua artikel tersebut adalah yang tercantum di sini. Wikidata juga memiliki nilai kelahiran yang tidak didukung secara tepat saat ini, 4 Januari 1868, dibandingkan dengan tahun 1868 yang diberikan oleh kedua artikel tersebut. {cite:wikipedia-fahreddin-pasha-en} {cite:wikidata-fahreddin-pasha}
+## Kabul and his last years
+After the war he joined the Turkish national movement, and from 1922 to 1926 he served as Turkey's ambassador to Kabul, Afghanistan. He retired from the army in 1936. On 22 November 1948 he suffered a heart attack on a train near Eskişehir and died; as he wished, he was buried at Aşiyan Cemetery in Istanbul. Wikidata agrees on the day of his death but places it at Istanbul, his burial city, rather than on the train — the articles are followed here. Wikidata also carries an unsupported day-precision birth value of 4 January 1868, against the year 1868 that both articles give. {cite:wikipedia-fahreddin-pasha-en} {cite:wikidata-fahreddin-pasha}
 
-## Isu doktrinnya
-Pembelaannya terhadap kota adalah komando militer berdasarkan perintah, dan museum tidak membaca layanan sebagai bukti afiliasi. Sumber memberikan ini: tidak ada artikel yang menyebutkan agamanya dalam teks maupun kotak; satu-satunya teks yang berkaitan dengan agama adalah pidatonya yang dikutip di atas, yang merupakan definisi umum diri yang tidak menyebutnya sekolah; dan Wikidata menyediakan Islam dalam bentuk umum dan dengan satu tautan referensi. Menurut aturan sumber, kepercayaannya dicatat secara anonim, dengan bukti disimpan dalam buku lognya. {cite:wikipedia-fahreddin-pasha-en} {cite:wikipedia-fahreddin-pasha-tr} {cite:wikidata-fahreddin-pasha}
+## The question of his faith
+His defence of Medina was a military command held under orders, and the museum does not read service as attestation. What the sources give is this: neither article states a religion for him in text or infobox; the one faith-adjacent text is his own address quoted above, a general self-identification naming no school; and Wikidata gives Islam generically, with a single URL reference. Under the two-source rule his faith is therefore recorded as unknown, with the evidence preserved in his data record. {cite:wikipedia-fahreddin-pasha-en} {cite:wikipedia-fahreddin-pasha-tr} {cite:wikidata-fahreddin-pasha}
 
 ## Sources
-- Entitas sumber daya yang didefinisikan di atas, terdaftar di `data/source/`.
-- Revisi artikel ini harus diberi tanggal dan menyebutkan sumber yang mengubah setiap insiden.
+- The defined source entities cited above, recorded in `data/source/`.
+- Revisions of this article must be dated, and must name the source that changed each fact.

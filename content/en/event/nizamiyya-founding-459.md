@@ -2,25 +2,24 @@
 id: event/nizamiyya-founding-459
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/nizamiyya-founding-459.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Pada tahun 459 H, ia lulus dari Sekolah Nizamiyya di Baghdad dan memutuskan untuk mengajarnya [[person/abu-ishaq-al-shirazi|Abu Ishaq al-Shirazi]]. dan membangunnya [[person/nizam-al-mulk|Nizam al-Mulk]] Dikatakan juga bahwa ini adalah sekolah pertama yang dibangun untuk ahli hukum menurut Al-Dhahabi. {cite:tarikh-khulafa-minhaj-1434 p.645-646}
+## Summary
+In 459 AH the Nizamiyya madrasa in Baghdad was completed, and [[person/abu-ishaq-al-shirazi|Abu Ishaq al-Shirazi]] was appointed to teach in it. [[person/nizam-al-mulk|Nizam al-Mulk]] built it, and according to al-Dhahabi it was said to be the first madrasa built for jurists. {cite:tarikh-khulafa-minhaj-1434 p.645-646}
 
-## Konstruksi
-Ibn al-Jawzi menyebutkan bahwa pekerjaan dimulai pada Dhu al-Hijjah tahun 457 H, dan bahwa rumah-rumah pantai yang tersisa di sudut-sudut ruangan, fardah, gerbang jelai, dan jalur Za'farani dibongkar untuk pembangunan. {cite:muntazam-ibn-al-jawzi j.8 p.140}
+## Construction
+Ibn al-Jawzi says that work began in Dhu al-Hijja 457 AH, and that the remaining riverside houses at Mashra'at al-Zawaya, al-Farda, Bab al-Sha'ir and Darb al-Za'farani were demolished to make way for it. {cite:muntazam-ibn-al-jawzi j.8 p.140}
 
-## Pengajaran Pertama
-Ketika orang-orang berkumpul, al-Shirazi tidak hadir dan menghilang. Ibn al-Imad menceritakan bahwa seorang anak laki-laki menemuinya dan berkata: Bagaimana mungkin kamu belajar di tempat yang direbut kuasa? Ibn al-Sabbagh, penulis 'Al-Shamil', belajar. {cite:shadharat-dhahab p.315}
+## The first lessons
+When people gathered, al-Shirazi did not attend and went into hiding. Ibn al-Imad reports that a boy met him and asked: "How can you teach in a usurped place?" So Ibn al-Sabbagh, author of *al-Shamil*, taught instead. {cite:shadharat-dhahab p.315}
 
-Kemudian mereka memperlakukan sheikh dengan lembut sampai ia menjawab. Ibn al-Jawzi menyebutkan bahwa ia duduk di sana pada tanggal sepuluh Dhu al-Hijjah tahun 459 H, dua puluh hari setelah Ibn al-Sabbagh mengajar. Setiap kali ia menghadiri waktu shalat, ia akan pergi dan salat di beberapa masjid. {cite:muntazam-ibn-al-jawzi j.8 p.246-247}
+The people then persuaded the sheikh until he agreed. Ibn al-Jawzi reports that he began teaching there on the tenth of Dhu al-Hijja 459 AH, twenty days after Ibn al-Sabbagh's lesson. Whenever the time for prayer came, he would leave and pray in one of the mosques. {cite:muntazam-ibn-al-jawzi j.8 p.246-247}
 
 ## For Sprouts
-Sebuah sekolah ilmiah besar didirikan di Baghdad untuk mendidik siswa dan menyediakan buku serta pelajaran secara gratis dalam suasana cinta.
+A great academic college founded in Baghdad to teach students, providing them with books and classes freely in an environment of care.
 
 ## For Explorers
-Sekolah Nizamiyya di Baghdad adalah salah satu universitas bersejarah paling terkenal di dunia Islam, dibangun oleh wazir Seljuk Nizam al-Mulk pada tahun 459 H. Sekolah ini menyediakan tempat tinggal, makanan, buku, dan guru secara gratis bagi siswa, serta mengajar ulama terkemuka seperti Imam Abu Hamid al-Ghazali dan Sheikh Abu Ishaq al-Shirazi.
+The Nizamiyya of Baghdad was one of the most celebrated collegiate academies in Islamic history, founded by the Seljuk vizier Nizam al-Mulk in 459 AH. The college provided students with lodging, food, books, and expert instruction free of charge, with illustrious scholars like Abu Hamid al-Ghazali and Abu Ishaq al-Shirazi teaching there.
 
 ## For Scholars
-Peresmian Sekolah Nizamiyya di Baghdad pada tahun 459 H (1067 M), dibangun oleh wazir Seljuk Nizam al-Malik al-Hasan ibn Ali al-Tusi, sebagai institusi wakaf pendidikan yang inovatif. Nizamiyya dianggap sebagai lompatan kualitatif dalam sejarah pendidikan Islam; sekolah ini mendirikan sistem sekolah khusus dengan residensi penuh dan gaji yang menguntungkan bagi guru dan siswa, serta dana abadi mandiri untuk membiayai pengeluaran buku dan makanan. Ulama Islam seperti Abu Ishaq al-Shirazi dan Abu Hamid al-Ghazali mengajar di sana, dan memainkan peran penting dalam menyebarkan mazhab Shafi'i dan ajaran Ash'ari, serta menghasilkan kompetensi yudisial dan administrasi di dunia Islam.
+The inauguration of the renowned al-Madrasa al-Nizamiyya in Baghdad in Dhu al-Qada 459 AH (1067 CE), established by the Seljuk grand vizier Nizam al-Mulk al-Tusi as a pioneering endowed collegiate institution. The Nizamiyya revolutionized institutional higher education in Islam by establishing dedicated residential colleges with salaried professorships, student stipends, endowed libraries, and structured curricula. Instructed by luminary scholars including Abu Ishaq al-Shirazi and Abu Hamid al-Ghazali, it played an influential role in academic scholarship, legal training, and state administration.

@@ -2,11 +2,10 @@
 id: place/pre-ov
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/pre-ov.md}
+translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
 ---
 ## Overview
-Berešov adalah sebuah kota di Slovakia. Liaqat tidak muncul dalam dua volume pertama buku "Jami' al-Buldan," sehingga halaman ini mempertahankan apa yang tercatat dalam buku Pleiades. {cite:pleiades 128495}
+Prešov is a city in Slovakia. It did not turn up in the first two volumes of Yaqut's Mu'jam al-buldan, so this page keeps to what the Pleiades gazetteer records. {cite:pleiades 128495}
 
 ## In the Pleiades gazetteer
-Buku Pleiades, daftar terbuka situs kuno, mencantumkan tempat ini dengan judul 'Preshov' (Pleiades No. 128495), mengklasifikasikannya sebagai pemukiman, dan mencatat lokasinya dari tahun 30 SM hingga 640 M, yaitu periode Romawi akhir dan kuno. Tidak ada nama yang tercatat. Deskripsinya hanya mengatakan bahwa ini adalah tempat kuno yang disebutkan dalam Barrington Atlas, Peta 13, Kotak G4, dan bahwa Panduan Atlas mencantumkannya sebagai 'Preshov, SVK.' {cite:pleiades 128495}
+Pleiades, the open gazetteer of ancient places, lists this place under the title «Prešov» (Pleiades no. 128495), classed as a settlement, with its recorded location dated from 30 BCE to 640 CE, that is the Roman and late-antique periods. It records no names. Its description says only that this is an ancient place cited in the Barrington Atlas, map 13, square G4, and that the Atlas directory gives it as «Prešov, SVK». {cite:pleiades 128495}

@@ -2,58 +2,45 @@
 id: person/dimash-kudaibergen
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/dimash-kudaibergen.md}
+translators: []
 ---
-## Ikhtisar
-Dimash Gudaibergen — nama panggung dari Din Muhammad Kanat Gudaibergen — adalah penyanyi dan musisi Kazakh yang lahir pada Oktober 1994, terkenal secara internasional karena jangkauan vokalnya yang luar biasa luas; Muslim menganggapnya sebagai salah satu dari lima ratus artis Muslim berpengaruh. {cite:muslim500-dimash-kudaibergen} {cite:wikipedia-dimash-kudaibergen}
+## Summary
+Dimash Qudaibergen — stage name of Dinmukhammed Kanatuly Kudaibergen — is a Kazakh singer and multi-instrumentalist born in Aktobe in 1994, globally celebrated for an unusually wide vocal range; The Muslim 500 lists him among influential Muslim artists. {cite:muslim500-dimash-kudaibergen} {cite:wikipedia-dimash-kudaibergen}
 
-## Komposisi
-Ia lahir dalam keluarga musik, dilatih sejak kecil dalam menyanyi rakyat Kazakhstan dan teknik nyanyian klasik, belajar di Universitas Seni Nasional Kazakhstan, dan memenangkan kompetisi internasional saat remaja, sebelum penampilannya pada tahun 2017 di acara Tiongkok "The Singer" membuatnya terkenal di Asia. {cite:wikipedia-dimash-kudaibergen}
+## Formation
+Born into a musical family, he trained from childhood in Kazakh folk singing and classical vocal technique, studied at Kazakh National University of Arts and won international competitions in his teens before his 2017 appearance on the Chinese television competition Singer made him famous across Asia. {cite:wikipedia-dimash-kudaibergen}
 
-## Musik
-Ia membawakan pop, opera, folklor, dan crossover dalam bahasa Kazakh, Rusia, Cina, Inggris, Italia, dan lainnya, berpindah antara bariton dan soprano dalam satu pertunjukan; lagu-lagu seperti SOS d'un terrien en détresse dan komposisinya memimpin tur dengan audiens yang besar. {cite:wikipedia-dimash-kudaibergen}
+## Music
+He performs pop, opera, folk and crossover repertoire in Kazakh, Russian, Chinese, English, Italian and other languages, moving between baritone and soprano registers in single performances; songs such as SOS d'un terrien en détresse and his own compositions anchor sold-out arena tours. {cite:wikipedia-dimash-kudaibergen}
 
-## Peran Umum
-Ia menjabat sebagai duta budaya Kazakhstan di acara resmi, bernyanyi di konser televisi Kazakhstan dan internasional, serta menarik basis penggemar (menyebut diri mereka "the dear ones") di Tiongkok, Rusia, dunia Turki, dan sekitarnya. {cite:wikipedia-dimash-kudaibergen}
+## Public role
+He serves as a cultural ambassador for Kazakhstan at state occasions, sings on Kazakh and international television galas, and draws a fan base ⁦(self-named 'Dears')⁩ across China, Russia, the Turkic world and beyond. {cite:wikipedia-dimash-kudaibergen}
 
-## Apresiasi
-Para kritikus memuji tekniknya—salah satu yang paling luas terdokumentasi dalam nyanyian rakyat—sementara ia menyajikan perdebatan tentang peran budayanya yang dekat di Kazakhstan, mengaitkannya dengan sumbernya tanpa penilaian museum. {cite:wikipedia-dimash-kudaibergen} {cite:muslim500-dimash-kudaibergen}
-
-
-## Rentang audio
-Jangkauan penampilannya yang terdokumentasi mencakup lebih dari enam oktaf, bergerak dari bariton dalam melalui tenor hingga register peluit soprano; pelatih vokal mengutip penampilannya dalam "The Singer" — SOS, The Love of Tired Swans, dan Adagio — studi kasus teknis. {cite:wikipedia-dimash-kudaibergen}
-
-## Pesta dan Penghargaan
-Ia memimpin konser dari Astana hingga Beijing, London, dan Dubai, bernyanyi di acara negara Kazakhstan termasuk upacara pelantikan presiden, dan memegang gelar Artis Rakyat Kazakhstan — penghargaan artistik tertinggi negara tersebut. {cite:wikipedia-dimash-kudaibergen}
-
-## Identitas Kazakh
-Ia membawakan lagu-lagu rakyat Kazakh dan repertoar dombra bersama pop internasional, secara terbuka menampilkan dirinya sebagai pembawa budaya Kazakh kepada dunia — peran soft power yang diterima oleh negara Kazakh dan diperhatikan oleh media asing. {cite:wikipedia-dimash-kudaibergen} {cite:muslim500-dimash-kudaibergen}
-
-## Mulai Oktober
-Dinmohammad Kudebergin lahir pada bulan Oktober 1994 dari keluarga musisi Kazakh terkenal, dan ia berlatih meniru lagu-lagu rakyat Kazakh dan bal canto klasik bersama-sama—instruksi ganda melalui rekamannya. {cite:wikipedia-dimash-kudaibergen}
-
-## Peretasan 'The Singer' 2017
-Ia memperkenalkan kariernya di acara TV Hunan Singer pada tahun 2017 — finis kedua sambil bernyanyi dalam lebih dari selusin gaya dan bahasa — kepada penonton besar dari Tiongkok dan mengubah rekaman konsernya menjadi penampilan vokal yang paling banyak ditonton secara online. {cite:wikipedia-dimash-kudaibergen}
-
-## Penggemar global
-Komunitas penggemarnya — 'penyelenggara yang dicintai' — mencakup lebih dari seratus negara dan mendukung tur konser terbesar oleh artis Asia Tengah, dengan aula penuh dari Dubai hingga Los Angeles. {cite:wikipedia-dimash-kudaibergen} {cite:muslim500-dimash-kudaibergen}
-
-## Pembawa Global Budaya Kazakh
-Karier Dimash Kodbergin tak terpisahkan dari perannya sebagai pembawa budaya Kazakh kepada audiens global. Ia membawakan lagu-lagu rakyat Kazakh dan repertoar dombra bersama pop internasional, secara terbuka menampilkan dirinya sebagai duta tradisi musik Kazakhstan, dan memegang gelar Artis Rakyat Kazakhstan — penghargaan artistik tertinggi negara itu. Komunitas penggemar globalnya — komunitas terorganisir "Dear Ones" yang mencakup lebih dari seratus negara — mendukung tur konser terbesar artis Asia Tengah manapun, menjadikannya sosok soft power yang diterima oleh negara Kazakhstan dan dikenal oleh media asing. {cite:wikipedia-dimash-kudaibergen}
-
-## Daftar Muslim 500
-Muslim 500 menempatkannya di antara Muslim paling berpengaruh di bidang seni, dengan menyebutkan jangkauan vokalnya yang luar biasa, perannya sebagai penyanyi Kazakh kontemporer terkemuka, dan posisinya sebagai pembawa budaya musik Kazakh kepada audiens festival dan siaran global. {cite:muslim500-dimash-kudaibergen}
+## Assessment
+Critics marvel at his technique — among the widest documented ranges in popular singing — while debate about his state-adjacent cultural role in Kazakhstan is reported attributed by the museum, without verdict. {cite:wikipedia-dimash-kudaibergen} {cite:muslim500-dimash-kudaibergen}
 
 
+## The vocal range
+Documented spanning more than six octaves in performance, his range moves from deep baritone through tenor to soprano whistle register; vocal coaches cite his Singer performances — 'SOS', 'The Love of Tired Swans', 'Adagio' — as technical case studies. {cite:wikipedia-dimash-kudaibergen}
 
-## Status di bidang
+## Concerts and honours
+He headlines arenas from Astana to Beijing, London and Dubai, performs at Kazakh state galas including the presidential inauguration concert, and holds the title People's Artist of Kazakhstan — the country's highest artistic honour. {cite:wikipedia-dimash-kudaibergen}
 
-Dimash Quidbergin berdiri di antara penampilan vokal penyanyi Kazakh yang jangkauannya terdokumentasi enam oktaf telah menjadi fenomena global—posisi yang menjelaskan tingkat perhatian publik yang didapat karier ini. Inklusi Muslim 500 menempatkan Dimash Qudybergin di antara Muslim paling berpengaruh generasi saat ini di bidang ini, mencerminkan besarnya audiens yang dijangkau karya ini dan sejauh mana karakter ini menjadi representasi di luar lingkaran khusus. {cite:muslim500-dimash-kudaibergen}
+## Kazakh identity
+He performs Kazakh folk songs and dombra repertoire alongside international pop, and presents himself explicitly as a carrier of Kazakh culture to the world — a soft-power role the Kazakh state embraces and foreign media note. {cite:wikipedia-dimash-kudaibergen} {cite:muslim500-dimash-kudaibergen}
 
+## From Aktobe
+Born Dinmukhamed Qudaibergen in 1994 in Aktobe into a family of celebrated Kazakh musicians, he trained in both the Kazakh folk-song tradition and classical bel canto — a dual schooling audible throughout his catalogue. {cite:wikipedia-dimash-kudaibergen}
 
+## The Singer 2017 breakthrough
+His run on Hunan Television's Singer in 2017 — finishing second while singing in a dozen styles and languages — introduced him to a mass Chinese audience and turned his concert footage into some of the most-viewed vocal performance online. {cite:wikipedia-dimash-kudaibergen}
 
+## Global fandom
+His fan community — organised as 'Dears' — spans more than a hundred countries and sustains one of the largest concert-touring operations of any Central Asian artist, with sold-out arenas from Dubai to Los Angeles. {cite:wikipedia-dimash-kudaibergen} {cite:muslim500-dimash-kudaibergen}
 
-## Gema di audiens yang lebih luas
+## Kazakh culture's global carrier
+Dimash Kudaibergen's career is inseparable from his role as a carrier of Kazakh culture to global audiences. He performs Kazakh folk songs and dombra repertoire alongside international pop, presents himself explicitly as an ambassador of Kazakh musical tradition, and holds the title People's Artist of Kazakhstan — the country's highest artistic honour. His global fandom — the organised 'Dears' community spanning more than a hundred countries — sustains one of the largest concert-touring operations of any Central Asian artist, making him a soft-power figure the Kazakh state embraces and foreign media note. {cite:wikipedia-dimash-kudaibergen}
 
-Yang mencolok dari perjalanan Dimash Quidbergin adalah dampaknya melampaui audiens khusus pertunjukan vokal ke lingkaran yang lebih luas; namanya mulai muncul dalam liputan media publik setiap kali bidang ini berkembang dan berkembang. Hal ini membuat memasukkan Muslim 500 menjadi salah satu tokoh paling berpengaruh yang konsisten dengan angka dan rekor lanjutan. {cite:muslim500-dimash-kudaibergen}
+## The Muslim 500 listing
+The Muslim 500 lists him among the most influential Muslims in arts, citing his extraordinary vocal range, his role as Kazakhstan's leading contemporary singer and his position as a carrier of Kazakh musical culture to global festival and streaming audiences. {cite:muslim500-dimash-kudaibergen}
+

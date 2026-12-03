@@ -2,20 +2,19 @@
 id: person/hamza-yerlikaya
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/hamza-yerlikaya.md}
+translators: []
 ---
-## Ringkasan
-Hamza Yerlikaya adalah pegulat Rumania-Turki, lahir di Kaziköy, Istanbul, pada 6 Juni 1976, dari keluarga yang berasal dari provinsi Sivas. Ia memenangkan medali emas Olimpiade dua kali (1996 dan 2000), Kejuaraan Dunia tiga kali, dan Kejuaraan Eropa delapan kali, serta dipilih oleh Federasi Gulat Internasional sebagai 'Pegulat Abad Ini.' Setelah pensiun pada tahun 2007, ia menjadi anggota parlemen Turki, kemudian presiden Federasi Gulat, dan kemudian wakil menteri pemuda dan olahraga. {cite:wikipedia-hamza-yerlikaya-en} {cite:wikidata-hamza-yerlikaya}
+## Summary
+Hamza Yerlikaya is a Turkish Greco-Roman wrestler, born in Kadıköy, Istanbul on 6 June 1976 to a family from Sivas. He won the Olympic gold medal twice (1996 and 2000), the world championship three times and the European championship eight times, and FILA named him its Wrestler of the Century. After retiring in 2007 he became a member of the Turkish parliament, then president of the Turkish Wrestling Federation and a deputy minister of youth and sports. {cite:wikipedia-hamza-yerlikaya-en} {cite:wikidata-hamza-yerlikaya}
 
-## Kehidupan Awal dan Awal Dunia Gulat
-Yerlikaya lahir di Istanbul dari keluarga yang berimigrasi dari Sivas, dan ayahnya, Mustafa, adalah mantan pegulat. Ia mulai bergulat pada usia sebelas tahun, dan pada tahun 1993 ia memenangkan Kejuaraan Dunia di Stockholm pada usia tujuh belas tahun, menjadi juara dunia termuda dalam sejarah gulat. {cite:wikipedia-hamza-yerlikaya-en}
+## Early life and start in wrestling
+Yerlikaya was born in Istanbul to a family that had moved there from Sivas; his father Mustafa was a former wrestler. He took up wrestling at eleven, and in 1993 he won the world championship in Stockholm at the age of seventeen — the youngest world wrestling champion ever. {cite:wikipedia-hamza-yerlikaya-en}
 
 ## Career
-Pada Olimpiade Atlanta 1996, Yırlikaya memenangkan medali emas di kelas berat 82 kg pada usia dua puluh tahun dan kini bertugas di militer, menjadi satu-satunya atlet Turki yang memenangkan medali emas Olimpiade selama masa tugasnya. Ia membawa bendera Turki pada Olimpiade Sydney 2000 dan meraih medali emas kedua. {cite:wikipedia-hamza-yerlikaya-en} Ia memenangkan Kejuaraan Dunia pada tahun 1993, 1995, dan 2005, serta Kejuaraan Eropa delapan kali antara tahun 1996 dan 2006, serta dinobatkan sebagai Pegulat Internasional Abad Ini. Ia pensiun pada tahun 2007 setelah mengalami patah tulang di leher yang belum sepenuhnya sembuh. {cite:wikipedia-hamza-yerlikaya-tr}
+At the Atlanta 1996 Olympics Yerlikaya won the 82 kg gold medal at the age of twenty while performing his military service, the only Turkish athlete to win Olympic gold during service. He carried Turkey's flag at Sydney 2000 and won a second gold there. {cite:wikipedia-hamza-yerlikaya-en} He took the world titles of 1993, 1995 and 2005 and eight European titles between 1996 and 2006, and FILA named him Wrestler of the Century. He retired in 2007 after neck fractures that did not heal fully. {cite:wikipedia-hamza-yerlikaya-tr}
 
-## Setelah pensiun
-Yerlikaya terpilih sebagai wakil rakyat mewakili Sivas di parlemen Turki dan menjabat di sana dari 2007 hingga 2011. Ia kemudian memimpin Federasi Gulat Turki antara 2012 dan 2015, dan menjadi Wakil Menteri Pemuda dan Olahraga sejak Juli 2018. Artikel berbahasa Inggris juga menyebutkan pekerjaannya sebagai penasihat presiden. Sebuah kompleks olahraga di distrik Gaziosmanpasha, Istanbul, dinamai dengan namanya. {cite:wikipedia-hamza-yerlikaya-tr} {cite:wikipedia-hamza-yerlikaya-en}
+## After wrestling
+Yerlikaya was elected to the Turkish parliament for Sivas and served from 2007 to 2011; he then presided over the Turkish Wrestling Federation from 2012 to 2015 and has been a Deputy Minister of Youth and Sports since July 2018, while the English article also reports him as an adviser to the Presidency. A sports complex in Istanbul's Gaziosmanpaşa district bears his name. {cite:wikipedia-hamza-yerlikaya-tr} {cite:wikipedia-hamza-yerlikaya-en}
 
-## Referensi
-- Entitas sumber yang disebutkan di atas, terdaftar di `data/source/`.
+## Sources
+- The source entities cited above, registered under `data/source/`.

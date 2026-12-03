@@ -1,13 +1,12 @@
 ---
-id: event/ibn-dhi-al-tawq-is-killed-by-abd-allah-ibn-abi-al-faraat-in-dhu-al-hijja-299-ah
+id: "event/ibn-dhi-al-tawq-is-killed-by-abd-allah-ibn-abi-al-faraat-in-dhu-al-hijja-299-ah"
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/ibn-dhi-al-tawq-is-killed-by-abd-allah-ibn-abi-al-faraat-in-dhu-al-hijja-299-ah.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
 ## Overview
-Pada hari Jumat, tiga belas hari setelah Dhu al-Hijjah 299 H, Abdullah ibn Abi al-Furat ibn Dhi al-Tawuq menangkap pasukan bersama salah satu rekannya dan membunuh mereka bersama-sama. Ia mengirimkan kepala mereka kepada Malhaz ibn Abdullah.
+On Friday, thirteen days into Dhu al-Hijja 299 AH, Abd Allah ibn Abi al-Faraat catches Ibn Dhi al-Tawq al-Jayshani with one companion and kills them both. Their heads are sent to Mulahiz ibn Abd Allah.
 
 ## Detail
-Buku tersebut menyatakan bahwa Abdullah ibn Abi al-Furat menangkap Ibn Dhi al-Tawq al-Jaishani dan membunuhnya serta salah satu anak buahnya, lalu mengirimkan kepala mereka kepada Malahiz ibn Abdullah. Penulis menggambarkan Ibn Dhi al-Tawuq sebagai pembuat onar yang secara terbuka menyatakan ketidakpercayaan dan murtad; ini adalah putusan penulis, yang tercatat sebagai putusannya sendiri. Kalimat berakhir di akhir halaman 400 dengan frasa 'dan dikirim,' dan berlanjut di halaman 401, di mana Ibn al-Fadl mengirim pasukannya melawan Abu al-Fara'at.
+The book says Abd Allah ibn Abi al-Faraat caught Ibn Dhi al-Tawq al-Jayshani and killed him and one man with him, and sent their heads to Mulahiz ibn Abd Allah. The author calls Ibn Dhi al-Tawq a man of great trouble who showed unbelief and apostasy; that is the author's judgement, recorded as his. The sentence ends at the foot of p. 400 with 'and he sent', and continues on p. 401, where Ibn al-Fadl sends his army against Abu al-Faraat.

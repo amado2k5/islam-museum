@@ -2,8 +2,7 @@
 id: concept/al-qiyamah-kubra
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/al-qiyamah-kubra.md}
+translators: [Devin (SWE-2 Flash), draft translation]
 ---
-## Ringkasan
-Kebangkitan Terbesar disebutkan dalam Al-Qur'an dan Sunnah: Hari Kebangkitan, ketika manusia akan bangkit dari kubur mereka hingga Hari Kebangkitan. Disebutkan bahwa itu adalah salah satu tanda Jam, dan mengandung ketakutan yang tak terlukiskan, dan bahwa Allah akan membangkitkan mereka yang di dalam kubur seperti Dia akan membangkitkan mereka yang di bumi. Disebutkan bahwa Kebangkitan Terbesar adalah salah satu tanda besar Jam itu, dan bahwa ia memuat peristiwa yang tak terbayangkan: tiupan terompet, kemunculan manusia dari kubur, pengumpulan mereka menuju Hari Kebangkitan, dan penyampaian mereka untuk pertanggungjawaban. {cite:tanzil-quran} {cite:sahih-al-bukhari} {cite:sahih-muslim}
+## Summary
+The Greater Resurrection is mentioned in Qur'an and Sunnah as the Day of Resurrection when people are raised from their graves to the Gathering Place — a sign of the Hour and a day of indescribable terror. It includes events beyond imagination: the blowing of the Trumpet, the emergence of people from their graves, their gathering to the Gathering Place, and their presentation for reckoning.

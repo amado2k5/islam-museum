@@ -2,34 +2,29 @@
 id: person/hassan-yang-faming
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/hassan-yang-faming.md}
+translators: []
 ---
-## Ringkasan
-Hassan Yang Faming (Yang Faming, lahir Juli 1965) adalah seorang Imam Muslim Tionghoa (Ahung) dari kelompok etnis Hui, terpilih sebagai presiden Asosiasi Islam Tiongkok pada November 2016, badan resmi yang berafiliasi dengan negara yang menghubungkan pemerintah Republik Rakyat Tiongkok dengan komunitas Muslim di negara tersebut. Ia juga merupakan anggota Komite Nasional Konferensi Konsultatif Politik Rakyat Tiongkok. {cite:wikipedia-yang-faming-zh} {cite:themuslim500-hassan-yang-faming}
+## Summary
+Hassan Yang Faming (Yang Faming, born July 1965) is a Chinese Hui Muslim imam (ahong) who was elected president of the China Islamic Association in November 2016 — the state-linked body that liaises between the government of the People's Republic of China and the country's Muslim communities. He is also a member of the National Committee of the Chinese People's Political Consultative Conference (CPPCC). {cite:wikipedia-yang-faming-zh} {cite:themuslim500-hassan-yang-faming}
 
-## Asal Usul dan Komposisi
-Yang Faming lahir pada Juli 1965 di Distrik Khilan, Wilayah Otonomi Hui Ningxia, salah satu benteng bersejarah suku Hui—Muslim berbahasa Tionghoa yang merupakan kelompok etnis Muslim terbesar yang diakui di Tiongkok. Nama agamanya (penugasan agama) adalah Hassan. Ia dilatih sebagai ulama dan naik pangkat dalam administrasi agama di Ningxia, menjabat sebagai wakil presiden Asosiasi Islam Regional Ningxia dan presiden Asosiasi Islam Yinchuan di ibu kota provinsi. {cite:wikipedia-yang-faming-zh}
+## Origins and formation
+Yang Faming was born in July 1965 in Helan County in the Ningxia Hui Autonomous Region, a historic heartland of the Hui — Chinese-speaking Muslims who form the most populous of China's recognised Muslim ethnic groups. His religious (scriptural) name is Hassan. He was trained as a member of the clergy and rose through the religious administration of Ningxia, serving as vice-president of the Ningxia regional Islamic association and as president of the Islamic association of Yinchuan, the regional capital. {cite:wikipedia-yang-faming-zh}
 
-## Asosiasi Islam Tionghoa
-Asosiasi Islam Tiongkok adalah payung resmi yang berafiliasi dengan negara untuk urusan Islam di Tiongkok. Asosiasi ini didirikan pada tahun 1950-an, mengorganisir ritual Haji, mengawasi pelatihan dan sertifikasi imam, menerbitkan edisi Al-Quran dan materi agama, serta mewakili umat Muslim negara dalam hubungan mereka dengan negara. Kongres nasionalnya, yang diadakan setiap lima tahun, memilih pimpinan organisasi. {cite:themuslim500-hassan-yang-faming}
+## The China Islamic Association
+The China Islamic Association is the official, government-linked umbrella body for Islam in China. Founded in the 1950s, it organises pilgrimage affairs, oversees the training and accreditation of imams, publishes Qur'an editions and religious materials, and represents the country's Muslims in relations with the state. Its national congress, held once every five years, elects the leadership of the organisation. {cite:themuslim500-hassan-yang-faming}
 
-## Kepresidenan dan Peran Nasional
-Pada Kongres Nasional ke-10 Majelis di Beijing pada November 2016, lebih dari 370 delegasi dari seluruh Tiongkok memilih Yang Faming sebagai presiden, menggantikan Chen Guangyuan, dan media resmi saat itu menggambarkannya sebagai imam terkenal dari Ningxia pada usia lima puluh satu tahun. Ia terpilih kembali pada kongres berikutnya, dan dalam kapasitas ini, ia berbicara di konferensi nasional para ulama, menandatangani posisi asosiasi, dan mewakili Islam Tiongkok di luar negeri. Konferensi Konsultatif Politik Rakyat — badan penasihat politik tertinggi di Tiongkok — menjadi anggota sektor keagamaan pada tahun 2008 dan mempertahankan kursinya di komite-komite berturut-turut. {cite:wikipedia-yang-faming-zh} {cite:themuslim500-hassan-yang-faming}
+## Presidency and national role
+At the association's tenth national congress in Beijing in November 2016, more than 370 delegates from across China elected Yang Faming president, succeeding Chen Guangyuan; state media described him at the time as a renowned imam from Ningxia, then aged fifty-one. He was re-elected at the following congress, and in that capacity he addresses national conferences of clergy, signs off on the association's positions and represents Chinese Islam abroad. He entered the CPPCC — China's top political advisory body — as a member for the religious sector in 2008 and has retained his seat in successive committees. {cite:wikipedia-yang-faming-zh} {cite:themuslim500-hassan-yang-faming}
 
-## Konteks dan Kontroversi
-Berkas '500 Muslim' mencatat bahwa asosiasi ini beroperasi dalam kerangka urusan agama negara, pada masa ketika kebijakan yang dikenal sebagai 'sekularisasi' semakin intensif, dengan sekitar tiga puluh juta Muslim dari berbagai etnis—Hui adalah yang terbesar, dan Uyghur paling terkonsentrasi di Xinjiang—hidup di bawah regulasi ketat praktik keagamaan. Organisasi hak asasi manusia mengaitkan kerangka ini dengan penahanan sejumlah besar Muslim Uyghur, sementara pemerintah Tiongkok menggambarkannya sebagai pusat pendidikan vokasi; museum mengaitkan situasi ini tanpa penilaian. {cite:themuslim500-hassan-yang-faming}
+## Context and debate
+The Muslim 500 profile notes that the association operates under the state's religious-affairs framework, at a time when the policy known as the Sinicization of religion has intensified, and when an estimated thirty million Muslims of several ethnicities — Hui the most numerous, Uyghurs the most concentrated in Xinjiang — live under close regulation of religious practice. Human-rights organisations attribute to this framework the internment of a large number of Uyghur Muslims; the Chinese government describes the same facilities as vocational education. The museum reports these positions attributed, without verdict. {cite:themuslim500-hassan-yang-faming}
 
-## Catatan tentang rekaman
-Sumber tertulis tidak menyebutkan doktrin Liang Faming, sehingga catatan ini tidak menyebutkan dirinya; dominasi Sunni atas Muslim Hui adalah konteks sosial, bukan kesaksian pribadi. Catatan ini terutama didasarkan pada dokumentasi berbahasa Tionghoa tentang posisinya dan daftar '500 Muslim.' {cite:wikipedia-yang-faming-zh}
+## Notes on this record
+No source read names a religious school for Yang Faming, and this record records none; the predominantly Sunni character of Hui Islam is community context, not a personal attestation. His entry rests principally on the Chinese-language record of his offices and on the Muslim 500 listing. {cite:wikipedia-yang-faming-zh}
 
-## Tugas posisi
-Sebagai presiden, Yang mengawasi badan administrasi agama yang meliputi dari sekretariat pusat di Beijing hingga asosiasi Islam di tingkat provinsi dan provinsi. Asosiasi ini mengorganisir misi ziarah tahunan ke Mekah, memperbarui pengangkatan Ahung, dan mengeluarkan arahan tentang khotbah dan pendidikan agama dalam batas yang ditetapkan oleh peraturan urusan agama negara. Pernyataan publiknya, seperti yang dilaporkan oleh media resmi, secara konsisten membingkai karya Islam Tiongkok dalam konteks nasionalisme dan harmoni antara agama dan masyarakat sosialis tempat Islam itu berada. {cite:wikipedia-yang-faming-zh}
-
-Perlu dicatat bahwa Hui, kelompok Muslim terbesar di Tiongkok, tersebar di seluruh negeri dan memiliki sejarah panjang mereka karena posisi khusus di antara minoritas; kepemimpinan historis mereka telah menjadi jembatan antara ritual Islam dan bahasa serta budaya Tiongkok, sebuah peran yang saat ini, secara institusional dan resmi, dimainkan oleh asosiasi yang dipimpin oleh Yang Faming. {cite:wikipedia-yang-faming-zh} {cite:themuslim500-hassan-yang-faming}
-
-Perlu dicatat bahwa posisinya menggabungkan otoritas keagamaan institusional dan perwakilan politik konsultatif, dalam tradisi negara Tiongkok dalam mengelola urusan keagamaan melalui majelis 'nasional' yang diakui—kerangka kerja yang mendefinisikan kehadiran publiknya dan cakupan apa yang dapat dikatakan oleh majelis atas nama Muslim Tiongkok. {cite:wikipedia-yang-faming-zh} {cite:themuslim500-hassan-yang-faming}
+## Duties of the office
+As president, Yang presides over a bureaucracy of religious administration that reaches from the central secretariat in Beijing to provincial and county-level Islamic associations. The association arranges the annual pilgrimage mission to Mecca, reviews the appointment of ahongs, and issues guidance on sermons and religious education within the limits set by the state's religious-affairs regulations. Yang's public statements, carried by official media, consistently frame the work of Chinese Islam in the vocabulary of patriotism and harmony between religion and the socialist society in which it exists. {cite:wikipedia-yang-faming-zh}
 
 ## Sources
-- Entitas sumber yang disebutkan di atas, terdaftar di `data/source/`.
-- Revisi artikel ini harus diberi tanggal dan menyebutkan sumber yang mengubah setiap kejadian.
+- The defined source entities cited above, recorded in `data/source/`.
+- Revisions of this article must be dated, and must name the source that changed each fact.

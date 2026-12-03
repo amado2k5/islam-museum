@@ -2,13 +2,12 @@
 id: event/execution-of-salih-ibn-abd-al-quddus
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/execution-of-salih-ibn-abd-al-quddus.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Al-Suwaiti menceritakan bahwa Saleh ibn Abd al-Quds dari Basra dibawa ke hadapan Khalifah [[person/al-mahdi|Mahdi]] dituduh melakukan ajaran sesat, lalu memerintahkan Mahdi untuk membunuhnya. {cite:tarikh-khulafa-minhaj-1434 p. 444}
+Al-Suyuti relates that Salih ibn Abd al-Quddus of Basra was brought before the caliph [[person/al-mahdi|al-Mahdi]] on a charge of heresy, and then al-Mahdi ordered him killed. {cite:tarikh-khulafa-minhaj-1434 p. 444}
 
 ## The account
-Mahdi ingin membunuhnya, tetapi Saleh mengatakan dia bertobat, dan mereka melafalkan bait-bait tentang pria tua yang tidak pernah meninggalkan karakternya. Mahdi mengusirnya, lalu membawanya kembali saat dia hendak pergi, mengingatkannya akan kata-katanya. Dia mengatakan bahwa dia tidak akan meninggalkan karakternya sampai dia meninggal, lalu memerintahkan pembunuhannya. {cite:tarikh-khulafa-minhaj-1434 p. 444}
+Al-Mahdi wanted to kill him, and Salih said he repented, and recited verses about the old man who does not abandon his character. Al-Mahdi dismissed him, then brought him back as he was about to leave, and reminded him of his words. He told him that he would not give up his character until he died, and then ordered him killed. {cite:tarikh-khulafa-minhaj-1434 p. 444}
 
-Kisah ini terkait dengan kampanye Mahdi melawan para bidat, dan tautan ini membutuhkan sumber tambahan.
+The account is linked with al-Mahdi's campaign against the heretics, and that link needs an additional source.

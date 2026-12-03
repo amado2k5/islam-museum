@@ -2,38 +2,37 @@
 id: person/karim-khan-zand
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/karim-khan-zand.md}
+translators: []
 ---
 
 ## Summary
 
-Muhammad Karim Khan Zand (sekitar 1705 – 1 Maret 1779) adalah pendiri dinasti Zand, yang memerintah seluruh Iran kecuali Khorasan dan Baluchestan dari tahun 1751 hingga 1779 {cite:wikipedia-karim-khan-zand-en} {cite:wikipedia-karim-khan-zand-ur}. Ia menolak gelar Shah dan memerintah dari Shiraz dengan gelar 'Agen Rakyat.' Tahun-tahun dari 1765 hingga kematiannya adalah puncak pemerintahan Zindi, saat negara kembali mendapatkan ketenangan, keamanan, dan kemakmuran setelah empat puluh tahun perang {cite:wikipedia-karim-khan-zand-en} {cite:wikipedia-karim-khan-zand-ar}.
+Mohammad Karim Khan Zand (c. 1705 – 1 March 1779) was the founder of the Zand dynasty, ruling all of Iran except Khorasan and Balochistan from 1751 to 1779 {cite:wikipedia-karim-khan-zand-en} {cite:wikipedia-karim-khan-zand-ur}. Refusing the title of shah, he ruled from Shiraz as Vakil al-Ra'aya, representative of the people, and his years from 1765 to 1779 are remembered as the zenith of Zand rule, when a country devastated by forty years of war recovered tranquillity, security and prosperity {cite:wikipedia-karim-khan-zand-en}.
 
-## Asal-usul dan pengabdiannya bersama Nadir Shah
+## Origins and service under Nader Shah
 
-Karim lahir sekitar tahun 1705 di desa Pari di subdistrik Malayer. Ia adalah putra sulung Inaq Khan Zand, dari suku Zand Lakiya yang berpusat di desa Pari dan Kamazan {cite:wikipedia-karim-khan-zand-en}. Ketika Nader menaklukkan suku-suku di Zagros pada tahun 1732, ia membunuh pemimpin Zand Mahdi Khan dan empat ratus kerabatnya, serta memaksa para penyintas pindah ke Abiyurd dan Dargiz. Ia bergabung dengan pasukan mereka yang cakap, termasuk Karim, yang bertugas sebagai ksatria sederhana dan kemudian menceritakan kepada dirinya sendiri kisah pelana berlapis emas yang dicuri oleh seorang prajurit miskin dan diam-diam mengembalikannya saat menyesalinya {cite:wikipedia-karim-khan-zand-en}.
+Karim was born about 1705 in the village of Pari in the Malayer district, eldest son of Inaq Khan Zand, of the Zand tribe of Laks concentrated on Pari and Kamazan {cite:wikipedia-karim-khan-zand-en}. When Nader subdued the Zagros tribes in 1732 he killed the Zand chief Mehdi Khan and four hundred of his kinsmen and force-migrated the survivors to Abivard and Dargaz, where the able men, Karim among them, were incorporated into Nader's army; Karim served as a cavalryman of no high status, and later used to tell against himself the story of a gold-embossed saddle he stole as a poor trooper and, conscience-smitten, secretly returned {cite:wikipedia-karim-khan-zand-en}.
 
-## Kenaikannya
+## Rise to power
 
-Pembunuhan Nader Shah pada tahun 1747 membawa Zandid kembali ke Iran barat {cite:wikipedia-karim-khan-zand-en}. Pada tahun 1750, Karim berpartisipasi bersama Ali Mardan Khan dari Bakhtiari dan Abu al-Fath Khan dalam menyerbu Isfahan dan mengangkat pangeran Safavid Abu Turab dengan nama Ismail III. Ia mengambil alih komando tentara; ketika Ali Mardan melanggar janji, memecat Abu al-Fath, membunuhnya, dan menjarah dalam perjalanan ke Shiraz, Karim melawannya hingga ia membunuhnya dan memerintah seluruh Iran kecuali Khorasan saja {cite:wikipedia-karim-khan-zand-en} {cite:wikipedia-karim-khan-zand-ar}.
+Nader Shah's murder in 1747 let the Zands return to western Iran {cite:wikipedia-karim-khan-zand-en}. In 1750 Karim joined Ali Mardan Khan Bakhtiari and Abu'l-Fath Khan in storming Isfahan and setting up the Safavid prince Abu Turab as Ismail III, taking command of the army himself; when Ali Mardan broke the compact, deposed and killed Abu'l-Fath and pillaged towards Shiraz, Karim defeated him in a war that ran through 1753, and in the end killed him and gained control of all Iran except Khorasan {cite:wikipedia-karim-khan-zand-en} {cite:wikipedia-karim-khan-zand-ar}.
 
-## Kebijaksanaan
+## Rule
 
-Karim menjadikan Shiraz sebagai ibu kota dan membangun benteng, taman, masjid, tembok baru, pemandian, karavanserai, dan bazar, serta merenovasi makam Shah Shuja, Hafez, dan Saadi {cite:wikipedia-karim-khan-zand-en}. Ia memulihkan hubungan dengan Inggris dengan mengizinkan East India Company memiliki pos dagang di Iran selatan {cite:wikipedia-karim-khan-zand-en}. Cerita-cerita tersebut menggambarkan dia sebagai penguasa yang penyayang dan rendah hati yang duduk di atas karpet murah, bukan di atas takhta. Artikel tersebut mengutip Oxford Dictionary of Islam sebagai penguasa paling penyayang di Iran pada era Islam {cite:wikipedia-karim-khan-zand-en}.
+Karim made Shiraz his capital and rebuilt it — his castle, gardens, mosques, a new city wall, baths, a caravanserai and a bazaar — and he had the tombs of Shah Shoja, Hafez and Saadi renovated {cite:wikipedia-karim-khan-zand-en}. Relations with Britain were restored and the East India Company was allowed a trading post in southern Iran {cite:wikipedia-karim-khan-zand-en}. Tales and anecdotes portray him as a compassionate ruler of modest tastes who sat on an inexpensive carpet rather than a throne, and the Oxford Dictionary of Islam, as the article reports it, calls him the most humane Iranian ruler of the Islamic era {cite:wikipedia-karim-khan-zand-en}.
 
-## Perang antara Ottoman dan Basra
+## The Ottoman war and Basra
 
-Karim menyatakan perang terhadap Ottoman pada tahun 1775 karena perdagangan Baban dan Basra, keluhan Omar Pasha terhadap peziarah Iran ke Najaf dan Karbala, serta penyitaan jenazah mereka yang meninggal akibat wabah tahun 1773 {cite:wikipedia-karim-khan-zand-en}. Saudaranya, Sadiq Khan, mengepung Basra dengan tiga puluh ribu orang dari April 1775 hingga komandannya, Suleiman Agha, menyerah pada 16 April 1776 {cite:wikipedia-karim-khan-zand-en}. Ia menahan Agha Muhammad Khan muda sebagai tamu sandera di istana Qajar-nya, bukan sebagai tahanan yang dijuluki 'Piran Weiseh' dan berkonsultasi dengannya dalam urusan negara {cite:wikipedia-karim-khan-zand-en}.
+In 1775 Karim declared war on the Ottomans over Baban, Basra's trade and Omar Pasha's exactions on Iranian pilgrims to Najaf and Karbala and his seizure of the effects of pilgrims who had died in the 1773 plague {cite:wikipedia-karim-khan-zand-en}. His brother Sadeq Khan besieged Basra with 30,000 men from April 1775 until its commander Suleiman Agha surrendered on 16 April 1776 {cite:wikipedia-karim-khan-zand-en}. At his court Karim kept the young Qajar hostage Agha Mohammad Khan as a respected guest rather than a captive, calling him his Piran-e Viseh and asking his advice on affairs of state {cite:wikipedia-karim-khan-zand-en}.
 
-## Kematian dan suksesinya setelah dia
+## Death and succession
 
-Karim Khan meninggal pada 1 Maret 1779, bertepatan dengan 13 Safar 1193, setelah sakit selama enam bulan yang diduga sebagai tuberkulosis, dan dimakamkan tiga hari kemudian di Taman Nizar di Shiraz {cite:wikipedia-karim-khan-zand-en} {cite:wikipedia-karim-khan-zand-ar}. Segera setelah kematiannya, perang saudara pecah di antara keturunannya, namun tidak ada yang memimpin dengan kemampuannya, dan yang terakhir dibunuh oleh Agha Muhammad Khan Qajar {cite:wikipedia-karim-khan-zand-en}.
+Karim Khan died on 1 March 1779, 13 Safar 1193, after six months of illness, most likely tuberculosis, and was buried three days later in the Nazar Garden at Shiraz {cite:wikipedia-karim-khan-zand-en} {cite:wikipedia-karim-khan-zand-ar}. Civil war broke out at once among his descendants, none of whom ruled as effectively as he had, and the last of them, Lotf Ali Khan, was killed by Agha Mohammad Khan Qajar {cite:wikipedia-karim-khan-zand-en}.
 
-## Agama
+## Faith
 
-Tidak ada sumber yang dapat dipercaya yang menyebutkan agama atau sekolah yurisprudensi orang yang sama, dan Wikidata sama sekali tidak memiliki nilai keagamaan. {cite:wikidata-karim-khan-zand}. Sumber menggambarkan negara yang ia pimpin: makam Syiah di Irak penting bagi rakyatnya sehingga keluhan al-Hajjaj menjadi salah satu alasan utama perangnya, sementara kebijakan agamanya berbeda dari gaya Safawi, karena ia tidak berusaha — berbeda dengan Safavid — untuk memuaskan para ulama {cite:wikipedia-karim-khan-zand-en}. Kekuasaan negara Syiah berada dalam konteks dinasti yang tidak menyebutkan sekte pria tersebut, sehingga catatan agamanya tidak diketahui.
+No source read names a religion or a legal school for the man himself, and Wikidata carries no religion value for him {cite:wikidata-karim-khan-zand}. What the sources describe is the state he ruled: the Twelver Shia sanctuaries of Iraq mattered enough to his subjects that the pilgrim grievances stood among his declared grounds for war, while his own religious policy broke with the Safavid pattern — unlike the Safavids, he did not seek the approval of the ulama {cite:wikipedia-karim-khan-zand-en}. Rule over a Shia state is dynastic context, not a naming of the man's school, so his faith is recorded as unknown.
 
-## Catatan untuk Peneliti
+## Notes for researchers
 
-Artikel Arab mengaitkan perkiraan tahun kelahirannya 1705 dengan 1119 H, yang berada di antara 1707–1708, dan mencetak tahun kematiannya sebagai 1709 dalam bahasa Gregorian secara keliru; karena ketidaksesuaian dalam korespondensi, tahun kelahiran Hijriyah dihilangkan dari catatannya {cite:wikipedia-karim-khan-zand-ar}. Wikidata mencatat 23 Mei 1705, tepat hari yang tidak didukung oleh artikel yang dibaca. {cite:wikidata-karim-khan-zand}. Tidak ada catatan tempat kelahirannya di museum, sehingga catatannya tidak terkait dengan tempat kelahirannya.
+The Arabic article pairs its c. 1705 birth year with 1119 AH, which falls in 1707–1708, and misprints his Gregorian death year as 1709; the pairing is inconsistent, so his record omits a birth Hijri year {cite:wikipedia-karim-khan-zand-ar}. Wikidata's 23 May 1705 gives a day precision no article read supports {cite:wikidata-karim-khan-zand}. His birthplace Pari has no museum place record, so he carries no birth-place edge.

@@ -2,14 +2,13 @@
 id: object/mahakala
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/object/mahakala.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Sebuah patung India yang dideskripsikan oleh Ibn al-Nadim. Patung ini memiliki empat lengan, berwarna nila, dengan rambut kepala tebal, gigi terbuka, dan perut yang terbuka. {cite:fihrist-ibn-al-nadim p.488}
+An Indian idol described by Ibn al-Nadim. It has four arms and is indigo in colour, with abundant head hair, bared teeth and an exposed belly. {cite:fihrist-ibn-al-nadim p.488}
 
 ## Description
-Di punggungnya terdapat kulit gajah yang menetes darah. Di satu tangan terdapat ular besar dengan mulut terbuka, di tangan lainnya sebuah tongkat, di tangan ketiga kepala manusia, dan tangan keempat diangkat. Di telinganya terdapat ular yang menyerupai anting-anting, dan di kepalanya terdapat mahkota tulang. {cite:fihrist-ibn-al-nadim p.488}
+On its back is an elephant hide, dripping with blood. In one hand is a great serpent with its mouth open, in another a staff, in the third a human head, and the fourth is raised. In its ears are snakes like earrings, and on its head is a crown of bones. {cite:fihrist-ibn-al-nadim p.488}
 
-## Kepercayaan para pengikutnya
-Ibn al-Nadim menyebutkan bahwa mereka mengklaim bahwa ia adalah iblis di antara para iblis, layak disembah karena pangkatnya yang tinggi, dan bahwa ia adalah sesuatu yang ditakuti. {cite:fihrist-ibn-al-nadim p.488}
+## Beliefs of its followers
+Ibn al-Nadim reports that they claim it is a demon among the devils, deserving worship because of its great rank, and that it is the Terrifier. {cite:fihrist-ibn-al-nadim p.488}

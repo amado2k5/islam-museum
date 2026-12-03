@@ -2,28 +2,27 @@
 id: person/khwaja-ghulam-farid
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/khwaja-ghulam-farid.md}
+translators: []
 ---
 
-# Khawaja Ghulam Farid
+# Khwaja Ghulam Farid
 
-## Ringkasan
+## Summary
 
-Khwaja Ghulam Farid (25 November 1845 – 24 Juli 1901) adalah seorang penyair Sufi dari Bahawalpur, Punjab pada abad kesembilan belas. Ia berasal dari tarekat Jashti. Ia menulis sebagian besar karyanya dalam bahasa Multani, tanah kelahirannya, yang kemudian berkembang menjadi Saraiki, dan juga menulis dalam bahasa Punjabi, Urdu, Pashto, Sindhi, Hindi, dan Persia.{cite:wikipedia-khwaja-ghulam-farid-ar} Artikel Urdu mencatat tanggal kelahirannya di Chachran pada 25 November 1845, sesuai dengan 25 Dhu al-Qi'dah 1261 H, sementara artikel bahasa Inggris mencatatnya sekitar tahun 1841/1845.{cite:wikipedia-khwaja-ghulam-farid-ur}
+Khwaja Ghulam Farid (25 November 1845 – 24 July 1901) was a 19th-century Sufi poet and mystic from Bahawalpur in the Punjab, belonging to the Chishti Order; most of his work is in his mother tongue, Multani — now known as Saraiki — though he also wrote in Punjabi, Urdu, Pashto, Sindhi, Hindi and Persian.{cite:wikipedia-khwaja-ghulam-farid-en} The Urdu article gives his birth at Chachran on 25 November 1845, corresponding to 25 Dhu al-Qa'da 1261 AH, while the English article dates him only circa 1841/1845.{cite:wikipedia-khwaja-ghulam-farid-ur}
 
-## Kehidupannya
+## Life
 
-Ia lahir dari cabang keluarga Korija yang mengklaim garis keturunan dari Umar ibn al-Khattab melalui salah satu migran pertama ke Sindh. Keluarga ini didirikan oleh para wali yang berafiliasi dengan ordo Suhrawardi, namun kemudian kesetiaannya bergeser ke tarekat Jashti.{cite:wikipedia-khwaja-ghulam-farid-ar} Ayahnya meninggal saat ia berusia sekitar delapan tahun, dan ia dibesarkan oleh kakak laki-lakinya Khwaja Fakhruddin, serta menerima pendidikan formal yang baik di istana Sadiq Muhammad IV, Nawab di Hawalpur.{cite:wikipedia-khwaja-ghulam-farid-ar} Artikel dalam bahasa Urdu menyebutkan bahwa ia bersumpah setia kepada kakak laki-lakinya, Fakhr Jahan, saat berusia tiga belas tahun, dan ketika saudara sekaligus mentornya meninggal pada usia dua puluh tujuh tahun, ia duduk di atas matras doa setelahnya.{cite:wikipedia-khwaja-ghulam-farid-ur} Ia melakukan ziarah pada tahun 1875, kemudian pensiun ke gurun Cholstan, yang dikenal sebagai Brohi, untuk menyendiri, di mana ia menghabiskan delapan belas tahun.{cite:wikipedia-khwaja-ghulam-farid-ar}
+He was born into a branch of the Koreja family that claimed descent from Umar, the second caliph, through an early migrant to Sindh; the family had been established as saints of the Suhrawardi order and later transferred their allegiance to the Chishti order.{cite:wikipedia-khwaja-ghulam-farid-en} His father died when he was about eight, and he was brought up by his elder brother, Khwaja Fakhr al-Din, receiving a fine formal education at the royal palace of Sadiq Muhammad IV, the Nawab of Bahawalpur.{cite:wikipedia-khwaja-ghulam-farid-en} The Urdu article states that at thirteen he took bay'ah with his elder brother Fakhr Jahan, and that when his brother and murshid died, when Farid was twenty-seven, he succeeded him as sajjada-nashin.{cite:wikipedia-khwaja-ghulam-farid-ur} He performed the hajj in 1875 and then retired to the Cholistan desert, called Rohi, for chilla retreats totalling eighteen years.{cite:wikipedia-khwaja-ghulam-farid-en}
 
-## Karya-karyanya
+## Works
 
-Di antara karya-karya terkenalnya adalah 'Masnavi Ma'dan al-Ishq' (1882), 'Diwan Farid,' dan dua karya Persia 'Manaqib al-Mahbubiyya' serta 'Fawaid Faridiyya.'{cite:wikipedia-khwaja-ghulam-farid-ar} Artikel dalam koleksi Saraiki miliknya adalah 271 kafiya, menunjukkan penguasaannya dalam musik, karena ia menguasai tiga puluh sembilan raga dan penyanyi serta menggubah semuanya dalam kafiya.{cite:wikipedia-khwaja-ghulam-farid-ur}
+His most significant works include the Masnavi Madan-e-Ishq (1882), the Diwan-e-Farid, and the Persian prose works Manaqib-e-Mehboobia and Fawaid Faridia.{cite:wikipedia-khwaja-ghulam-farid-en} The Urdu article counts 271 kafis in his Saraiki diwan and remarks on his mastery of music, saying he commanded thirty-nine rags and raginis and composed kafis in all of them.{cite:wikipedia-khwaja-ghulam-farid-ur}
 
-## Kematian dan dampaknya
+## Death and legacy
 
-Ia meninggal di Chhacharan pada 24 Juli 1901, dan dimakamkan di Mithankot.{cite:wikipedia-khwaja-ghulam-farid-ar} Penghargaan sastra tahunan yang dinamai menurut namanya, Khawaja Ghulam Farid Award, diberikan oleh Pakistan Academy of Letters, dan Khawaja Farid University of Engineering and Information Technology di Rahim Yar Khan dinamai menurut namanya. Mausoleumnya di Rajanpur adalah salah satu tempat suci yang paling banyak dikunjungi di Pakistan.{cite:wikipedia-khwaja-ghulam-farid-ar}
+He died at Chachran on 24 July 1901 and was buried at Mithankot.{cite:wikipedia-khwaja-ghulam-farid-en} A literary award named after him, the Khwaja Ghulam Farid Award, is given yearly by the Pakistan Academy of Letters; the Khawaja Fareed University of Engineering and Information Technology in Rahim Yar Khan bears his name, and his shrine at Rajanpur is counted among the ten most visited shrines in Pakistan.{cite:wikipedia-khwaja-ghulam-farid-en}
 
-## Referensi
+## References
 
-{{cite:wikipedia-khwaja-ghulam-farid-ar}} {{cite:wikipedia-khwaja-ghulam-farid-en}} {{cite:wikipedia-khwaja-ghulam-farid-ur}} {{cite:wikidata-khwaja-ghulam-farid}}
+{{cite:wikipedia-khwaja-ghulam-farid-en}} {{cite:wikipedia-khwaja-ghulam-farid-ar}} {{cite:wikipedia-khwaja-ghulam-farid-ur}} {{cite:wikidata-khwaja-ghulam-farid}}

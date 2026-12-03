@@ -2,22 +2,19 @@
 id: person/al-mustawrad-ibn-shaddad
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-mustawrad-ibn-shaddad.md}
+translators:
+- "Devin (SWE-2 Medium)"
 ---
 
-## Ringkasan
-Al-Mustawrid ibn Shaddad ibn Amr ibn Hasal ibn al-Ahb ibn Habib ibn Amr ibn Sufyan ibn Muharib ibn Fihr, al-Qurashi al-Fihri al-Makki, penduduk Kufa, sahabat beliau dan sahabat-sahabat ayahnya, diceritakan dari Nabi dan ayahnya, dan haditsnya ada dalam Sahih dan Sunan. {cite:ibn-hajar-isaba p.1399}.
+## Summary
+Al-Mustawrid ibn Shaddad ibn Amr ibn Hasal ibn al-Ahab ibn Habib ibn Amr ibn Sufyan ibn Muharib ibn Fihr, al-Qurashi al-Fihri al-Makki, resident of Kufa — a Companion, he and his father both having companionship; he transmitted from the Prophet and from his father, and his hadith is in the Sahih and the Sunan {cite:ibn-hajar-isaba p.1399}.
 
-## Terjemahannya dalam Al-Isabah
-Ibn Hajar berkata: Dia dan ayahnya adalah sahabat, dan diceritakan oleh Nabi dan ayahnya bahwa dia ceritakan dari Qays ibn Abi Hazim. Hadis-hadits dalam Sahih, At-Tirmidhi, dan lainnya berasal dari Abu Hazim darinya: "Dunia di akhirat hanya seperti salah satu dari kalian meletakkan jarinya di laut, maka biarlah dia melihat apa yang akan dia kembalikan." Dia memiliki beberapa hadis dengan Muslim dan Sunan. {cite:ibn-hajar-isaba p.1399}. Dan Al-Bukhari mengomentari hadits di lembah yang dikaitkan dengan Muslim {cite:ibn-hajar-isaba p.1400}. Ibn Yunus berkata: Ia meninggal di Alexandria pada tahun empat puluh lima setelah Hijrah {cite:ibn-hajar-isaba p.1400}.
+## His entry in al-Isaba
+Ibn Hajar says: he and his father had companionship; he transmitted from the Prophet and from his father, who transmitted from Qays ibn Abi Hazim; his hadith is in the Sahih, al-Tirmidhi and elsewhere through Abu Hazim from him: "This world beside the hereafter is only like one of you dipping a finger in the sea — let him see what it brings back"; he has several hadiths with Muslim and in the Sunan {cite:ibn-hajar-isaba p.1399}. Al-Bukhari suspended a hadith of his on the Basin (al-Hawd) which Muslim connected with full chain {cite:ibn-hajar-isaba p.1400}. Ibn Yunus says he died at Alexandria in the year forty-five of the Hijra {cite:ibn-hajar-isaba p.1400}.
 
-## Untuk pengunjung muda
-Al-Mustawrid ibn Shaddad adalah seorang sahabat Quraisy dari Banu Fihr yang tinggal di Kufa. Ia menceritakan hadits terkenal dari Nabi di mana ia mengukur dunia dari akhirat dengan jari yang dicelupakan ke laut.
+## For younger visitors
+Al-Mustawrid ibn Shaddad was a Qurashi Companion of Banu Fihr who settled in Kufa; he transmitted a famous hadith comparing this world to the hereafter by a finger dipped in the sea.
 
-## Catatan untuk Peneliti
-- Biografinya dapat ditemukan dalam Al-Isabah No. 8157 (Survei Perpustakaan Modern, hlm. 1399–1400).
-- Sebelum beliau, Ibn Hajar mengutip dua terjemahan dari importir lain (Masawer ibn Hind, Al-Mustadhil ibn Hisn al-Barqi); biografi kami secara khusus adalah al-Fihri al-Makki, seorang penduduk Kufa.
-
-## In the Encyclopedia of Islamic Content
-Kartu tersebut mengatributkan dia kepada Fahr dari Quraisy, menyatakan bahwa dia dan ayahnya adalah teman dan bahwa dia masih muda ketika Nabi wafat, menyaksikan penaklukan Mesir, dan wafat di Alexandria pada tahun 45 H. {cite:islamenc 108/10264}.
+## Notes for researchers
+- Al-Isaba entry no. 8157 (al-Maktaba al-Asriyya scan, pp. 1399–1400).
+- Ibn Hajar places his entry beside two other Mustawrids (Musawir ibn Hind and al-Mustazill ibn Hisn al-Bariqi); ours is specifically the Fihri Makki resident of Kufa.

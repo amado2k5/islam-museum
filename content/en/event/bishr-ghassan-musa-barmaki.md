@@ -2,14 +2,13 @@
 id: event/bishr-ghassan-musa-barmaki
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/bishr-ghassan-musa-barmaki.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Al-Baldhuri menceritakan bahwa urusan perbatasan Sindh masih berlaku hingga ia menjabat sebagai gubernur [[person/bishr-ibn-dawud|Bishr bin Dawood]] Ia memberontak melawan kekhalifahan al-Ma'mun, dan rezim pun berubah. {cite:futuh-buldan-maarif-1407}
+al-Baladhuri relates that the affairs of the Sind frontier were set right until its governor [[person/bishr-ibn-dawud|Bishr ibn Dawud]] rebelled in the caliphate of al-Ma'mun, and the governorship was changed. {cite:futuh-buldan-maarif-1407}
 
-## Pemberontakan Manusia
-[[person/ghassan-ibn-abbad|Ghassan bin Abbad]], yang termasuk di antara penduduk Al-Sawad di Kufa, dikirim melawan Bishr. Bishr pergi dengan selamat kepadanya dan ikut bersamanya ke kota damai. {cite:futuh-buldan-maarif-1407}
+## Bishr's rebellion
+[[person/ghassan-ibn-abbad|Ghassan ibn Abbad]], who was from the people of the Sawad of Kufa, was sent against Bishr. Bishr came out to him under safe-conduct, and came with him to the City of Peace. {cite:futuh-buldan-maarif-1407}
 
-## Pemerintahan Musa ibn Yahya
-Ghassan pergi [[person/musa-ibn-yahya|Musa bin Yahya bin Khalid bin Barmak]] Melintasi perbatasan. Ia membunuh Bala, raja Tanah Timur, yang menawarkan lima ratus ribu dirham untuk melindungi nyawanya. Bala keras kepala terhadap Ghassan di depan pasukannya. Musa meninggalkan jejak baik di sana dan meninggal pada tahun 215 H, bersama putranya [[person/imran-ibn-musa-al-barmaki|Imran bin Musa]] Di belakangnya. {cite:futuh-buldan-maarif-1407}
+## The governorship of Musa ibn Yahya
+Ghassan left [[person/musa-ibn-yahya|Musa ibn Yahya ibn Khalid ibn Barmak]] over the frontier. He killed Balla, king of the eastern lands, who had offered him five hundred thousand dirhams to spare his life. Balla had been obstinate toward Ghassan in the presence of his army. Musa made a good mark there and died in 215 AH, and his son [[person/imran-ibn-musa-al-barmaki|Imran ibn Musa]] succeeded him. {cite:futuh-buldan-maarif-1407}

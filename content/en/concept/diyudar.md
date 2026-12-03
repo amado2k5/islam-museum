@@ -2,19 +2,18 @@
 id: concept/diyudar
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/diyudar.md}
+translators: [ai]
 ---
 
 ## Nature and selection
-Alam: Jenis pinus yang disebut pinus India. Batangnya mirip dengan pohon Zarnabad; memiliki ketajaman yang ringan. Susunya panas dan permeabel, menyebabkan rasa haus. {cite:canon-ibn-sina-print-v1 p.440}
-Temperamen: Kekeringannya, tingkat tiga, lebih besar daripada suhunya. {cite:canon-ibn-sina-print-v1 p.440}
+Nature: a kind of pine called the Indian pine, its stalks resemble those of the zarnabad; it has slight sharpness. Its milk is hot, pungent and thirst-causing. {cite:canon-ibn-sina-print-v1 p.440}
+Temperament: its dryness, in the third degree, is greater than its heat. {cite:canon-ibn-sina-print-v1 p.440}
 
-## Kata kerja dan Properti
-Susunya memiliki penetrasi yang membara, dan esensinya adalah muntah seorang pendongeng. {cite:canon-ibn-sina-print-v1 p.440}
+## Actions
+Its milk has a burning pungency, and its emetic essence has astringency. {cite:canon-ibn-sina-print-v1 p.440}
 
 ## Uses by organ
-Sendi: Baik untuk gangguan saraf, kelumpuhan, dan kelumpuhan wajah; buku ini mengatakan tidak ada yang lebih baik untuk kondisi ini. {cite:canon-ibn-sina-print-v1 p.440}
-Kepala: Berguna untuk flu di otak. {cite:canon-ibn-sina-print-v1 p.440}
-Organ pencernaan: Susunya menyebabkan haus. {cite:canon-ibn-sina-print-v1 p.440}
-Organ ekskretal: Ia memecah batu di ginjal dan kandung kemih, mengikat usus, dan menghilangkan kendur anus saat duduk dalam bisul. {cite:canon-ibn-sina-print-v1 p.440}
+Joints: good for slackness of the nerve, paralysis and facial palsy; the book says nothing is better for these. {cite:canon-ibn-sina-print-v1 p.440}
+Head: good for cold diseases of the brain. {cite:canon-ibn-sina-print-v1 p.440}
+Digestive organs: its milk causes thirst. {cite:canon-ibn-sina-print-v1 p.440}
+Excretory organs: it breaks up stones in the kidney and bladder, binds the bowels, and removes slackness of the anus when one sits in its decoction. {cite:canon-ibn-sina-print-v1 p.440}

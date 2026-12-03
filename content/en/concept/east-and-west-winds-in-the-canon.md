@@ -2,14 +2,13 @@
 id: concept/east-and-west-winds-in-the-canon
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/east-and-west-winds-in-the-canon.md}
+translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
 ---
-## Ringkasan
-Ibn Sina mengakhiri musim angin dengan angin timur dan barat serta mengaitkan karakter masing-masing dengan jam alarm hari {cite:canon-ibn-sina-print-v1 p.126}.
+## Summary
+Ibn Sina closes the chapter on winds with the east and west winds and ties the character of each to the hour of the day at which it blows {cite:canon-ibn-sina-print-v1 p.126}.
 
-## Angin Timur
-Jika angin timur datang di akhir malam dan awal hari, maka berasal dari udara yang telah memoderasi matahari, sehingga menjadi lembut dan sedikit lembap, sehingga menjadi semakin kering; jika datang di akhir hari dan awal malam, maka sebaliknya. Angin timur, secara umum, lebih baik daripada angin barat {cite:canon-ibn-sina-print-v1 p.126}.
+## The east wind
+If the east wind comes at the end of the night and the start of the day, it comes from air that the sun has tempered and made fine and whose moisture is slight, so it is drier and finer; if it comes at the end of the day and the start of the night the case is the reverse. The east wind is, overall, better than the west {cite:canon-ibn-sina-print-v1 p.126}.
 
-## angin barat
-Jika angin barat datang di akhir malam dan awal hari, dari udara yang tidak dioperasikan oleh matahari, maka angin itu semakin padat; tetapi jika datang di akhir hari dan awal malam, situasinya justru sebaliknya {cite:canon-ibn-sina-print-v1 p.126}.
+## The west wind
+If the west wind comes at the end of the night and the start of the day, from air on which the sun has not worked, it is denser and thicker; if it comes at the end of the day and the start of the night the case is the reverse {cite:canon-ibn-sina-print-v1 p.126}.

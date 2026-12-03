@@ -2,11 +2,11 @@
 id: person/mustafa-hilmi
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/mustafa-hilmi.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Mohamed Mostafa Helmy adalah salah satu pelopor studi filsafat di Mesir dan dunia Arab {cite:mawsuat-a3lam-ulama-adaba}.
 
-## Sejarah
-Ia lahir pada tahun 1322 AH (1904 M) dan meninggal pada tahun 1389 H (1969 M) dalam novel yang ditransmisikan {cite:mawsuat-a3lam-ulama-adaba}.
+## Overview
+Muhammad Mustafa Hilmi, one of the pioneers of philosophical studies in Egypt and the Arab world. {cite:mawsuat-a3lam-ulama-adaba}
+
+## Dates
+He was born in 1322 AH (1904 CE) and died in 1389 AH (1969 CE), according to the account reported. {cite:mawsuat-a3lam-ulama-adaba}

@@ -2,11 +2,10 @@
 id: event/al-hakam-ii-expands-cordoba-mosque
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/al-hakam-ii-expands-cordoba-mosque.md}
+translators: ["Devin (SWE-2 Medium), draft translation"]
 ---
-## Ringkasan
-Memperluas [[person/al-mustansir-hakam|Al-Hakam Al-Mustansir]] [[building/great-mosque-cordoba|Masjid Cordoba]] Penambahan terkenalnya (961–976 M) serta mihrab dan istananya dihiasi dengan kubah yang saling terkait serta mosaik yang dikirim oleh Raja Roma. {cite:nafh-tib-maqqari}
+## Overview
+[[person/al-mustansir-hakam|Al-Hakam al-Mustansir]] made the [[building/great-mosque-cordoba|mosque's]] celebrated enlargement (961–976), perfecting the mihrab and maqsura with interlaced ribbed domes and mosaic sent by the Byzantine king. {cite:nafh-tib-maqqari}
 
 ## What happened
-Al-Maqri, Ziyad al-Hakam, menganggap masjid ini sebagai yang terbaik dari nilainya: mihrab berlapis emas, kubah berselang-selin, dan mosaik yang dibawa oleh Raja Bizantium bersama para pengrajinnya. {cite:nafh-tib-maqqari}
+Al-Maqqari counts al-Hakam's enlargement the finest work done on the mosque: a gilded mihrab, interlacing ribbed domes, and mosaic sent by the Byzantine king together with his craftsmen. {cite:nafh-tib-maqqari}

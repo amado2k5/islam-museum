@@ -2,20 +2,20 @@
 id: person/burda-al-sarimiyya
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/burda-al-sarimiyya.md}
+translators: ["Claude Code (OCR-harvest worker E), claude-opus-5-5, translation"]
+provenance: { generated_by: "Claude Code (OCR-harvest worker E)", model: claude-opus-5-5, run: ocr-harvest-2026-11-04, source: "source/sifat-al-safwa-tartusi-2012 p.712–713" }
 ---
-## Ringkasan
-Tirai Suriah adalah pemuja dari rakyat [[place/basra|Basra]], Ibn al-Jawzi menerjemahkannya dalam [[work/sifat-al-safwa|Karakteristik elit]] (Terjemahan 596), dan Thabit al-Banani menggambarkannya sebagai wanita dari generasi terawal yang menangis begitu banyak hingga penglihatannya rusak. {cite:sifat-al-safwa-tartusi-2012 p.712}
+## Summary
+Burda al-Sarimiyya was a devout woman of [[place/basra|Basra]]; Ibn al-Jawzi gives her entry in [[work/sifat-al-safwa|Sifat al-Safwa]] (no. 596), and Thabit al-Bunani describes her as a woman of the first generations who wept so much that her sight was ruined. {cite:sifat-al-safwa-tartusi-2012 p.712}
 
-## Tamu di tanah pengasingan
-Ketika ditanya kepadanya: Bagaimana Anda bisa sampai di sini? Dia berkata: Kami telah menjadi tamu dan resor di negeri asing, menunggu jawaban dari penelepon. {cite:sifat-al-safwa-tartusi-2012 p.712}
+## Guests in a strange land
+When asked how she was that morning, she would say: "We have woken as guests seeking pasture in a land of exile, waiting to answer the caller." {cite:sifat-al-safwa-tartusi-2012 p.712}
 
-## Bersama Al-Hassan Al-Basri
-Dikatakan kepadanya: Takutlah kepada Allah, apakah engkau tidak takut penglihatanmu hilang? Dia berkata: Jika aku di antara umat neraka, Allah akan menjauhkan aku dan penglihatanku. Jika aku berada di antara umat Surga, Allah akan menggantikan aku dengan dua mata yang lebih baik dariku. Dinawayatkan bahwa [[person/al-hasan-al-basri|Al-Hassan Al-Basri]] Dia mendekatinya dan berkata: Wahai jubah tubuhmu, tubuhmu berhak atas dirimu dan penglihatanmu berhak atasmu. Dia membalas dengan cara yang sama. {cite:sifat-al-safwa-tartusi-2012 p.712}
+## With al-Hasan al-Basri
+She was told: "Fear God — are you not afraid your sight will go?" She replied: "If I am of the people of the Fire, may God put me and my sight far away; if I am of the people of the Garden, God will give me eyes better than these." [[person/al-hasan-al-basri|Al-Hasan al-Basri]] visited her and said, "Burda, your body has a right over you, and your sight has a right over you," and she answered him in the same words. {cite:sifat-al-safwa-tartusi-2012 p.712}
 
-## Permohonannya
-Ata ibn al-Mubarak menceritakan bahwa ia adalah wanita mulia dan taat yang akan berdoa di malam hari. Ketika gerakannya tenang dan matanya tenang, ia akan memanggil dengan suara sedih, konon kepada Tuhannya, mengatakan bahwa ia telah sendirian bersama Tuhan dan cintanya di hatinya, memohon agar Tuhan tidak menghukumnya. {cite:sifat-al-safwa-tartusi-2012 p.712} {cite:sifat-al-safwa-tartusi-2012 p.713} Al-Humaydi menceritakan dari Sufyan bahwa ia berkata: Tidak ada seorang pun di antara wanita tetangga yang lebih rajin darinya; ia menangis hingga kehilangan penglihatan, dan setiap kali mendengar suara petir, ia akan berteriak hingga pingsan. {cite:sifat-al-safwa-tartusi-2012 p.713}
+## Her intimate prayer
+From Ata' ibn al-Mubarak: she was an eminent devout woman who stood the night, and when all movement stilled and eyes were at rest she would call out in a sorrowful voice, telling her Lord she was alone with Him with His love in her heart, and asking Him not to punish her. {cite:sifat-al-safwa-tartusi-2012 p.712} {cite:sifat-al-safwa-tartusi-2012 p.713} Al-Humaydi reports Sufyan saying that none of those women who lived as neighbours of the sanctuary was more strenuous than she; she wept until her sight went, and when she heard thunderclaps she cried out until she fainted. {cite:sifat-al-safwa-tartusi-2012 p.713}
 
-## Untuk pengunjung muda
-Barda adalah seorang wanita dari Basra yang menangis karena takut besar kepada Tuhan, dan ketika orang-orang takut akan matanya, dia berkata bahwa Tuhan akan memberinya mata yang lebih baik di Surga.
+## For young visitors
+Burda was a woman of Basra who wept much from awe of God; when people feared for her eyes, she said God would give her better eyes in Paradise.

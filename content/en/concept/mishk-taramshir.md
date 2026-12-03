@@ -2,21 +2,20 @@
 id: concept/mishk-taramshir
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/mishk-taramshir.md}
+translators: [ai]
 ---
 
 ## Nature and selection
-Batang yang menyerupai saffron; jenis kering awalnya tidak memiliki rasa atau bau, lalu meninggalkan tepi pahit; saat domba digembala, mereka menuangkan darah ke dalam susunya. Ia menggantikan Penniroyal dan jauh lebih kuat; ada dua jenis, benar dan salah, yang lebih lemah. Catatan editor: Penny Royal Wild {cite:canon-ibn-sina-print-v1 p.560}.
+Rods resembling shahsafram; the dry kind has little taste or smell at first, then leaves bitterness and sharpness; when sheep graze it they give blood in their milk. It stands in for pennyroyal and is much stronger; it has two kinds, the true and the false, which is weaker. The editor's note calls it wild pennyroyal {cite:canon-ibn-sina-print-v1 p.560}.
 
 ## Temperament
-Panas dan kering menuju derajat ketiga {cite:canon-ibn-sina-print-v1 p.560}.
+Hot and dry toward the third degree {cite:canon-ibn-sina-print-v1 p.560}.
 
 ## Chest and breathing
-Menghilangkan kelembapan lengket dari dada dan paru-paru {cite:canon-ibn-sina-print-v1 p.560}.
+It brings sticky moistures out of the chest and lung {cite:canon-ibn-sina-print-v1 p.560}.
 
-## Organ makanan
-Anggur berguna untuk mengatasi stres dan pingsan {cite:canon-ibn-sina-print-v1 p.560}.
+## Digestion and the organs of nourishment
+Its wine is useful against distress and fainting {cite:canon-ibn-sina-print-v1 p.560}.
 
 ## Womb, menses and desire (labelled book listing, held for the founder's ruling)
-Buku tersebut menyatakan bahwa ia menyebabkan menstruasi dan buang air kecil dengan sangat intens sehingga darah mengalir melalui urine, mengeluarkan janin sebagai mabuk, steril, atau mabuk, dan anggurnya menurunkan darah persalinan {cite:canon-ibn-sina-print-v1 p.560}.
+The book says it brings on the menses and urine strongly, to the point of passing blood in the urine, drives out the foetus drunk, fumigated or as a pessary, and that its wine brings down the blood of childbirth {cite:canon-ibn-sina-print-v1 p.560}.

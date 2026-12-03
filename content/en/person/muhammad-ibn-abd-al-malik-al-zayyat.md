@@ -2,18 +2,17 @@
 id: person/muhammad-ibn-abd-al-malik-al-zayyat
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/muhammad-ibn-abd-al-malik-al-zayyat.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
 ## Overview
-Mohamed bin Abdul Malik Al-Ziyada, Menteri [[person/al-mutasim-abi-ishaq|Al-Mu'tasim]]. {cite:tarikh-khulafa-minhaj-1434 p.526-527}
+Muhammad ibn Abd al-Malik al-Zayyat, vizier of [[person/al-mutasim-abi-ishaq|al-Mu'tasim]]. {cite:tarikh-khulafa-minhaj-1434 p.526-527}
 
-## elegi
-Al-Suyuti mengatakan ia berduka atas kematian Al-Mu'tasim, memadukan ucapan belasungkawa dan ucapan selamat dalam eleginya. {cite:tarikh-khulafa-minhaj-1434 p.526-527}
+## His lament
+Al-Suyuti says that he lamented al-Mu'tasim at his death, combining consolation and congratulation in his lament. {cite:tarikh-khulafa-minhaj-1434 p.526-527}
 
-## Tuduhan bid'ah
-Ibn al-Nadim mengatakan bahwa ia dikatakan seorang sesat (sesat), dan ia menganggapnya sebagai salah satu raja dan bangsawan yang dituduh bid'ah. Ini adalah pendapat yang dikaitkan dengan Ibn al-Nadim dan bukan keputusan museum. {cite:fihrist-ibn-al-nadim p.473}
+## Accusation of heresy
+Ibn al-Nadim says that it was said that he was a heretic (zindiq), and counts him among the kings and notables who were accused of heresy. This is a view attributed to Ibn al-Nadim, not the judgement of the museum. {cite:fihrist-ibn-al-nadim p.473}
 
-## Keluarganya
-Di antara putranya adalah Ahmad ibn Muhammad ibn Abd al-Malik al-Zayyat, dan dari keturunannya adalah Abu Talib Ahmad ibn al-Husayn, sahabat Ibn Wahmiyya dan penyalur buku-bukunya. {cite:fihrist-ibn-al-nadim p.433}
+## His family
+From his children was Ahmad ibn Muhammad ibn Abd al-Malik al-Zayyat, and among his descendants Abu Talib Ahmad ibn al-Husayn, the companion of Ibn Wahshiyya and the transmitter of his books from him. {cite:fihrist-ibn-al-nadim p.433}

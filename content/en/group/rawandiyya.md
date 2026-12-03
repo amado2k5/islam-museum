@@ -2,11 +2,10 @@
 id: group/rawandiyya
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/group/rawandiyya.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Menurut Al-Mas'udi, orang Rwanda adalah Syiah dari putra-putra Abbas ibn Abd al-Muttalib, dari Khorasan dan tempat lain. Mereka percaya bahwa orang yang paling layak menjadi Imamat setelah Nabi adalah Abbas, karena ia adalah pamannya, ahli waris, dan kerabatnya. {cite:muruj-al-dhahab p.224}
+The Rawandiyya, according to al-Mas'udi, were Shi'a of the sons of al-Abbas ibn Abd al-Muttalib, from Khurasan and elsewhere. They held that the person most entitled to the imamate after the Prophet was al-Abbas, because he was his uncle, heir and kin. {cite:muruj-al-dhahab p.224}
 
-## Sudut pandang mereka
-Al-Mas'udi mengatakan mereka mengklaim bahwa orang-orang telah merebut haknya sampai Tuhan mengembalikannya kepada mereka. Mereka menolak Abu Bakr dan Umar dan membiarkan kesetiaan kepada Ali karena dia mengizinkan mereka. Dia mengatakan Al-Jakhz menulis sebuah buku tentang Imamate putra-putra Abbasiyah. {cite:muruj-al-dhahab p.224}
+## Their view
+Al-Mas'udi says they claimed that people had usurped his right until God returned it to them. They disowned Abu Bakr and Umar, and permitted the allegiance to Ali because he had permitted it. He says that al-Jahiz wrote a book for them on the imamate of the sons of al-Abbas. {cite:muruj-al-dhahab p.224}

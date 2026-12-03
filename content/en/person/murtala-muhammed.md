@@ -2,27 +2,26 @@
 id: person/murtala-muhammed
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/murtala-muhammed.md}
+translators: []
 ---
 
-# Murtala Muhammad
+# Murtala Muhammed
 
-Murtala Ramat Mohammed (8 November 1938 – 13 Februari 1976) adalah seorang perwira Nigeria dan Presiden keempat Nigeria. Ia lahir di Kano, berlatih di Akademi Militer Sandhurst, bertugas di Kongo, dan mencapai pangkat Brigadir Jenderal pada tahun 1971 di usia tiga puluh tiga tahun {cite:wikipedia-murtala-muhammed-en} {cite:wikidata-murtala-muhammed}.
+Murtala Ramat Muhammed (8 November 1938 – 13 February 1976) was a Nigerian military officer and the fourth head of state of Nigeria. Born in Kano, he trained at the Royal Military Academy Sandhurst, served in the Congo and rose to brigadier general by 1971, aged 33 {cite:wikipedia-murtala-muhammed-en} {cite:wikidata-murtala-muhammed}.
 
-## Perang Saudara dan Jalan Menuju Kekuasaan
+## Civil war and the road to power
 
-Mohammed memimpin Divisi Infanteri Kedua selama Perang Saudara Nigeria, menjadi salah satu pemimpin kudeta balasan pada 29 Juli 1966, dan menjadi Komisaris Federal untuk Komunikasi pada tahun 1974. Kemudian, pada 29 Juli 1975, ia memimpin kudeta yang menggulingkan rezim Jacob Gowon, menjadi kepala negara {cite:wikipedia-murtala-muhammed-en}.
+During the Nigerian Civil War he commanded the Second Infantry Division. He played a leading part in the counter-coup of 29 July 1966, became Federal Commissioner for Communications in 1974, and on 29 July 1975 led the coup that overthrew Yakubu Gowon's regime, becoming head of state {cite:wikipedia-murtala-muhammed-en}.
 
-## Penghakiman dan Pembunuhan
+## Rule and assassination
 
-Mohammed memerintah dengan konsentrasi kekuasaan yang belum pernah ada di antara pemimpin Nigeria sebelumnya maupun sesudahnya, menjaga Nigeria tetap dalam Gerakan Non-Blok dan mendukung gerakan pembebasan Afrika, terutama di Angola. Pada 13 Februari 1976, ia dibunuh di Lagos selama upaya kudeta gagal yang dipimpin oleh Letnan Kolonel Buka Soka Dimka, ketika mobilnya disergap saat menuju kantornya di barak Dudan {cite:wikipedia-murtala-muhammed-en} {cite:wikipedia-murtala-muhammed-ar}. Bandara Internasional Lagos menggunakan namanya hingga kini.
+Murtala ruled with a concentration of power unmatched by any Nigerian leader before or since, kept Nigeria in the Non-Aligned Movement and backed African liberation movements, notably in Angola. On 13 February 1976 he was assassinated in Lagos in the failed coup attempt led by Lieutenant Colonel Bukar Suka Dimka, when his car was ambushed on his way to his office at Dodan Barracks {cite:wikipedia-murtala-muhammed-en} {cite:wikipedia-murtala-muhammed-ar}. Lagos's international airport now bears his name.
 
-## Afiliasi menurut sumber
+## Affiliation, as the sources attest it
 
-Artikel berbahasa Inggris yang mengutip majalah "Africa Confidential" mengutip Muhammad sebagai "Muslim utara dari Kano"; adapun penyebutan keluarga ayahnya — garis keturunan hakim sah yang memahami yurisprudensi Kano — itu adalah latar belakang keluarga, bukan kesaksian pribadi. Artikel Arab singkat itu tidak menyebutkan agamanya, dan Wikidata cukup dengan nilai "Islam" serta tidak menyebut sumber sebagai sekte. Oleh karena itu, catatan tersebut tidak menyebutkan afiliasinya {cite:wikipedia-murtala-muhammed-en} {cite:wikipedia-murtala-muhammed-ar} {cite:wikidata-murtala-muhammed}.
+The English article quotes Africa Confidential calling Muhammed personally "a northern Muslim from Kano"; its detail about his father's family — a line of Kano chief judges learned in Islamic jurisprudence — is family background. The Arabic stub says nothing of his religion, Wikidata gives only Islam, and no source used names a school. The record therefore keeps his affiliation unknown {cite:wikipedia-murtala-muhammed-en} {cite:wikipedia-murtala-muhammed-ar} {cite:wikidata-murtala-muhammed}.
 
 ## Sources
 
-- Entitas sumber yang disebutkan di atas, terdaftar di `data/source/`.
-- Setiap ulasan artikel ini bertanggal dan menyebutkan sumber yang mengubah setiap insiden.
+- The defined source entities cited above, recorded in `data/source/`.
+- Revisions of this article must be dated, and must name the source that changed each fact.

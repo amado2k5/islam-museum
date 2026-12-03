@@ -2,12 +2,11 @@
 id: person/muhammad-ibn-al-musayyib
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/muhammad-ibn-al-musayyib.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
 ## Overview
-Abu al-Darda Muhammad ibn al-Musayyib ibn Rafi' ibn Muqallid, seorang pangeran [[group/banu-uqayl|Bani Aqil]]. Ia mendirikan kekuasaan mereka di Mosul setelah membunuh Abu Tahir dan rekan-rekannya, lalu berbaris ke sana, dan merebutnya. {cite:tarikh-ibn-khaldun-ibar}
+Abu al-Dardaʾ Muhammad ibn al-Musayyib ibn Rafi' ibn Muqallad, amir of the [[group/banu-uqayl|Banu Uqayl]]. He founded their rule at Mosul after killing Abu Tahir and his companions and marching there, and he took it. {cite:tarikh-ibn-khaldun-ibar}
 
 ## Mosul
-Baha' al-Dawla mengirim Abu Ja'far al-Hajjaj ibn Hurmuz, yang mengalahkan mereka. Muhammad berbaris melawannya bersama rakyatnya dan orang Arab yang berkumpul bersamanya, dan kemenangan diraih Daylam. Ia meninggal pada tahun 386 H (996 M, sesuai kebiasaan konversi ini), dan digantikan oleh saudaranya Ali, hingga pemerintahan saudara mereka al-Muqallid selesai. {cite:tarikh-ibn-khaldun-ibar}
+Baha' al-Dawla sent Abu Ja'far al-Hajjaj ibn Hurmuz, who prevailed over it. Muhammad marched against him with his people and those Arabs who had gathered to him, and victory went to the Daylam. He died in 386 AH (996 CE, the conversion is derived), and his brother Ali succeeded him, until the rule was settled for their brother al-Muqallad. {cite:tarikh-ibn-khaldun-ibar}

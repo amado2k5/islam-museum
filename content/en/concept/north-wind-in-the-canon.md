@@ -2,14 +2,13 @@
 id: concept/north-wind-in-the-canon
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/north-wind-in-the-canon.md}
+translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
 ---
-## Ringkasan
-Pada bab sepuluh, tentang penyebab angin, Ibn Sunnah kembali ke angin dalam urutan yang berbeda, dimulai dengan angin utara {cite:canon-ibn-sina-print-v1 p.126}.
+## Summary
+In the tenth chapter, on the causes of winds, Ibn Sina returns to the winds in another order and begins with the north wind {cite:canon-ibn-sina-print-v1 p.126}.
 
-## Apa yang dilakukan angin utara
-Angin utara menguat dan mengeratkan, mencegah sekresi eksternal, menutup pori-pori, memperkuat pencernaan, mengikat lambung, meningkatkan buang air kecil, dan memperbaiki udara epidemi yang tidak menyenangkan. {cite:canon-ibn-sina-print-v1 p.126}.
+## What the north wind does
+The north wind strengthens and tightens, checks outward discharges, closes the pores, strengthens digestion, binds the belly, promotes urine and corrects putrid epidemic air {cite:canon-ibn-sina-print-v1 p.126}.
 
-## Ketika Selatan mengikuti
-Ketika angin selatan datang lebih dulu dan utara mengikuti angin, angin selatan menyebabkan aliran dan utara mendorong ke dalam, yang dapat menyebabkan lubang luar; kemudian aliran dari kepala menjadi sering, dengan penyakit dada, nyeri saraf, kandung kemih, dan rahim, kesulitan buang air kecil, batuk, nyeri di tulang rusuk, samping, dan dada, serta aktivasi. {cite:canon-ibn-sina-print-v1 p.126}.
+## When it follows the south
+When the south wind comes first and the north follows, the south causes flowing and the north squeezes inward, and this may lead to an opening outward; then flows from the head become frequent, with chest ailments, the northern diseases and pains of the nerve, of the bladder and womb, difficulty in urinating, cough, pains of the ribs, side and chest, and horripilation {cite:canon-ibn-sina-print-v1 p.126}.

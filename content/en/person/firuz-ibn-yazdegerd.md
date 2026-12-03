@@ -2,14 +2,13 @@
 id: person/firuz-ibn-yazdegerd
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/firuz-ibn-yazdegerd.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
 ## Overview
-Fairuz ibn Yazdegerd, raja Persia Sasanian. Al-Tabari menyebutnya dengan judul "Pemerintahan Fairuz ibn Yazdegerd." {cite:tabari-tarikh-abu-al-fadl j.2 p.82}
+Firuz ibn Yazdegerd, a king of the Sasanian Persians. Al-Tabari mentions him under the heading "The reign of Firuz ibn Yazdegerd". {cite:tabari-tarikh-abu-al-fadl j.2 p.82}
 
-Sumber tambahan diperlukan: Anda belum membaca rincian tahun-tahun pemerintahan dan urusannya.
+An additional source is needed: the details of the years of his reign and his affairs have not yet been read.
 
 ## In al-Dinawari
-[[person/abu-hanifa-al-dinawari|Al-Danawari]] Dilaporkan bahwa Pyrroz melarikan diri dari saudaranya Hormizd ke Phthalites, yang memberinya tiga puluh ribu orang, dan seperti yang dikatakan orang, selama tujuh tahun kekeringan, ia menaikkan pajak tanah dan mengancam para penguasanya jika ada yang mati kelaparan sampai hujan turun. {cite:akhbar-tiwal-amir p. 58} {cite:akhbar-tiwal-amir p. 59} Ia mengatakan bahwa Piruz membangun Ray (Ram Fairuz) dan Ardabil (Bad Fairuz). {cite:akhbar-tiwal-amir p. 59} {cite:akhbar-tiwal-amir p. 60}
+[[person/abu-hanifa-al-dinawari|Al-Dinawari]] reports that Peroz fled from his brother Hormizd to the Hephthalites, who gave him thirty thousand men, and that, as “they say”, during seven years of drought he lifted the land tax and threatened his governors if anyone died of hunger, until the rain came. {cite:akhbar-tiwal-amir p. 58} {cite:akhbar-tiwal-amir p. 59} He says Peroz built Rayy (Ram-Firuz) and Ardabil (Badh-Firuz). {cite:akhbar-tiwal-amir p. 59} {cite:akhbar-tiwal-amir p. 60}

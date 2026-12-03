@@ -2,23 +2,22 @@
 id: concept/al-wasiyya
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/al-wasiyya.md}
+translators: []
 ---
-## Ringkasan
-Al-Shaarawi membahas wasiat dalam konteks warisan: surat wasiat disebutkan dalam ayat sebelum utang, dan utang dieksekusi terlebih dahulu karena memiliki klaim. Ia percaya bahwa Islam menetapkan batas wasiat hingga sepertiga agar tidak merugikan ahli waris. {cite:tafsir-sharawi-khawatir-scan-vol-2 p. 2029}
+## Summary
+Al-Sha'rawi treats the bequest within inheritance law. The verse mentions it before the debt; in execution the debt is paid first because it has a claimant. He says Islam limited the bequest to a third so that heirs are not harmed. {cite:tafsir-sharawi-khawatir-scan-vol-2 p. 2029}
 
-## Urutan Wasiat dan Utang
-Al-Shaarawi menyatakan bahwa wasiat disebutkan sebelum hutang dalam ayat untuk merawatnya, karena tidak memiliki klaim, sedangkan utang memiliki tuntutan yang menuntut haknya. Dalam pelaksanaan, utang diprioritaskan karena itu adalah hak hutang, dan wasiat adalah sumbangan. {cite:tafsir-sharawi-khawatir-scan-vol-2 p. 2029}{cite:tafsir-sharawi-khawatir-scan-vol-2 p. 2033}
+## Order of bequest and debt
+He says the bequest is named first in the verse out of care for it, since it has no claimant, while a debt has one. In execution the debt comes first because it is a duty owed, whereas a bequest is a gift. {cite:tafsir-sharawi-khawatir-scan-vol-2 p. 2029}{cite:tafsir-sharawi-khawatir-scan-vol-2 p. 2033}
 
-## Batas sepertiga dan tidak ada bahaya
-Al-Shaarawi menyebutkan bahwa Islam membatasi wasiat hanya sepertiga agar tidak ada kerugian yang terjadi pada ahli waris, dan frasa "tidak berbahaya" berarti pewasiat tidak bermaksud menyakiti ahli waris. {cite:tafsir-sharawi-khawatir-scan-vol-2 p. 2033}{cite:tafsir-sharawi-khawatir-scan-vol-2 p. 2034}
+## The third and the prohibition of harm
+He states that Islam fixed the bequest at a third so that heirs are not harmed, and that the words "without harm" mean the testator must not intend to injure his heirs. {cite:tafsir-sharawi-khawatir-scan-vol-2 p. 2033}{cite:tafsir-sharawi-khawatir-scan-vol-2 p. 2034}
 
-## agama palsu
-Al-Shaarawi menggambarkan kasus seseorang yang mengakui hutang yang tidak benar sehingga merampas warisan beberapa kerabatnya, dan mengatakan bahwa putusan pengadilan mungkin disahkan olehnya, tetapi tidak membebaskan pemilik di hadapan Tuhan. {cite:tafsir-sharawi-khawatir-scan-vol-2 p. 2034}{cite:tafsir-sharawi-khawatir-scan-vol-2 p. 2035}
+## A false debt
+He describes a man who acknowledges a debt that does not exist in order to deprive relatives. A court may enforce it, he says, but it does not clear the man before God. {cite:tafsir-sharawi-khawatir-scan-vol-2 p. 2034}{cite:tafsir-sharawi-khawatir-scan-vol-2 p. 2035}
 
-## Apa yang tidak ditampilkan di sini
-Tidak ada pendapat akademis tentang batas sepertiga atau urutan pelaksanaan yang disajikan dalam bagian ini; hal ini memerlukan referensi khusus (needs_source).
+## Not checked here
+No academic reading of the third limit or of the order of execution is set out in this part; one is needed from a named source (needs_source).
 
-## Dari program Al-Manjiyat (Omar Abdelkafi)
-Omar Abd al-Kafi mendorong penulisan surat wasiat, mengatakan bahwa itu bukan hanya tentang kekayaan, tetapi juga mencakup siapa yang mencucinya, siapa yang menyelubunginya, dan siapa yang berdoa atasnya. Ia menyimpulkan bahwa siapa pun yang mengubahnya setelah mendengarnya hanyalah dosa bagi mereka yang menggantikannya. {cite:assabile-omar-abdelkafy al-manjeyat/ep07 00:15:30} {cite:assabile-omar-abdelkafy al-manjeyat/ep07 00:16:00} {cite:assabile-omar-abdelkafy al-manjeyat/ep07 00:16:30}
+## From Omar Abdelkafy's programme al-Munjiyat
+Omar Abdelkafy urges writing a will, saying it is not about money alone: one should write in it who is to wash him, shroud him and lead the prayer over him, ending with the warning that whoever alters it after hearing it bears the sin of altering it. {cite:assabile-omar-abdelkafy al-manjeyat/ep07 00:15:30} {cite:assabile-omar-abdelkafy al-manjeyat/ep07 00:16:00} {cite:assabile-omar-abdelkafy al-manjeyat/ep07 00:16:30}

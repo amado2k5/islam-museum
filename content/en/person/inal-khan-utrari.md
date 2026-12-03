@@ -2,17 +2,16 @@
 id: person/inal-khan-utrari
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/inal-khan-utrari.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
 ## Overview
-Inalchuq Khan, sepupu Sultan Muhammad Khwarazm Shah dan penguasa Uttarar. Ibn Khaldun mengatakan hubungannya adalah alasan Tatar maju menuju kerajaan Khwarazmian. {cite:tarikh-ibn-khaldun-ibar}
+Inalchuq Khan, cousin of the sultan Muhammad Khwarazm-shah, and lord of Otrar. Ibn Khaldun says that his affair was the cause of the Tatars' march on the Khwarazmian kingdom. {cite:tarikh-ibn-khaldun-ibar}
 
-## Pedagang Otrar
-Beberapa pedagang dari tanah Genghis Khan datang kepadanya dan menemukan barang-barang mereka. Sultan diberitahu bahwa mereka adalah mata-mata atas tanah tersebut, bukan pedagang, dan sultan memerintahkannya untuk mengambil tindakan pencegahan terhadap mereka. Ia menyita barang-barang mereka dan diam-diam membunuhnya. {cite:tarikh-ibn-khaldun-ibar}
+## The merchants of Otrar
+Some merchants from the lands of Genghis Khan came to him, and he found their goods. He reported to the sultan that they were spies on the lands and not merchants, and the sultan ordered him to take precautions against them. He seized their goods and killed them in secret. {cite:tarikh-ibn-khaldun-ibar}
 
-## Hasil
-Genghis Khan menuntut penyerahannya, yang membuat Sultan panik dan membunuh para utusan. Menurut catatan Ibn Khaldun, inilah alasan Tatar maju ke kerajaannya. {cite:tarikh-ibn-khaldun-ibar}
+## The outcome
+Genghis Khan demanded that he be handed over, and the sultan was alarmed and killed the envoys. According to Ibn Khaldun's account, that was the cause of the Tatars' march on his kingdom. {cite:tarikh-ibn-khaldun-ibar}
 
-Nomor halaman tidak tercatat dalam data. Memerlukan sumber tambahan.
+The page number is not recorded in the data. It needs an additional source.

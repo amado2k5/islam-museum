@@ -2,17 +2,18 @@
 id: person/murad-iii-uthmani
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/murad-iii-uthmani.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Sultan Murad III bin Selim II memerintah dari tahun 982 hingga 1003 H (1574–1595 M), dan ia adalah putra dari [[person/selim-ii-uthmani|Selim II]] dan penerusnya. Al-Sallabi menyebutkan bahwa ia tertarik pada pengetahuan, sastra, dan puisi, menguasai bahasa Turki, Arab, dan Persia, serta condong ke arah Sufisme. {cite:dawlat-uthmaniyya-salabi p. 292-294}
 
-Diceritakan bahwa pada awal pemerintahannya, ia memerintahkan larangan minum alkohol, yang menyebabkan para Janissari memberontak dan memaksanya mundur, yang dianggap sebagai tanda awal kelemahan negara. Selama pemerintahannya, Polandia berada di bawah perlindungan Ottoman, Tbilisi ditaklukkan pada tahun 985 H, dan Ottoman memasuki Tabriz pada tahun 993 H. {cite:dawlat-uthmaniyya-salabi p. 292-294}
+## Overview
+Sultan Murad III ibn Selim II, who ruled from 982 to 1003 AH (1574–1595 CE), and was the son and successor of [[person/selim-ii-uthmani|Selim II]]. Al-Salabi says that he cared for learning, literature and poetry, mastered Turkish, Arabic and Persian, and inclined to Sufism. {cite:dawlat-uthmaniyya-salabi p. 292-294}
 
-Pada Rajab 988 H, ia mengusulkan kepada Saadian aliansi militer melawan Spanyol. Selama pemerintahannya, Wazir Agung Socille, Muhammad Pasha, dibunuh. Al-Sallabi mengatakan kematiannya membuka pintu kejahatan dalam pemasangan dan penggulingan Sadr. {cite:dawlat-uthmaniyya-salabi p. 292-294}
+## Early reign
+He ordered at the beginning of his reign the prohibition of wine-drinking, and the Janissaries rebelled and forced him to retreat. This is counted as an early sign of the state's weakness. In his reign Poland came under Ottoman protection, Tbilisi was taken in 985 AH, and the Ottomans entered Tabriz in 993 AH. {cite:dawlat-uthmaniyya-salabi p. 292-294}
 
-Ia meninggal pada 16 Januari 1595, pada usia sekitar empat puluh sembilan tahun dan dimakamkan di halaman Hagia Sophia. {cite:dawlat-uthmaniyya-salabi p. 292-294}
+He proposed a military alliance to the Sa'dis in Rajab 988 AH against the Spaniards. In his reign the grand vizier Sokollu Mehmed Pasha was killed. Al-Salabi says that his death opened a door of evil in the appointment and dismissal of viziers. {cite:dawlat-uthmaniyya-salabi p. 292-294}
 
-## Tawaran Saadi dan Kemunduran Maroko
-Setelah Spanyol menganeksasi Portugal pada tahun 988 H / 1580 M, Murad III mengirim dua surat di Rajab tahun yang sama menawarkan aliansi militer kepada Saadians melawan Spanyol dengan syarat menyediakan armada dan pasukan militer — "Kami akan menyerahkan kepada Anda tiga ratus garab kerajaan, pasukan kemuliaan dan kemenangan, serta garnisun Ottoman untuk menaklukkan, jika Insya Allah, tanah al-Andalus." Ketika komandan armadanya, Kilij Ali, tiba di Aljir di Jumada al-Akhira 989 H / Juni 1581 M untuk menganeksasi Maroko, ia menemukan Ahmad al-Mansur ditempatkan di Sungai Tensift, memperkuat benteng-bentengnya dan membuat kesepakatan dengan Spanyol. Murad menerima fakta yang telah terjadi dan memerintahkannya untuk meninggalkan Maroko dan bergerak ke timur, karena urusan di Hijaz menjadi tidak stabil {cite:dawlat-uthmaniyya-salabi p. 270-271}.
+He died on 16 January 1595 CE aged about forty-nine, and was buried in the courtyard of Hagia Sophia. {cite:dawlat-uthmaniyya-salabi p. 292-294}
+
+## The Sa'di offer and the Moroccan retreat
+After Spain annexed Portugal in 988/1580, Murad III sent two letters that Rajab offering the Sa'dis a military alliance against the Spanish on the basis of a war fleet and troops — "we shall send you three hundred sultanic galleys and an army of might and victory and Ottoman braves, with which, God willing, you may conquer the lands of al-Andalus." When his fleet commander Uluj Ali reached Algiers in Jumada II 989/June 1581 to annex Morocco, he found Ahmad al-Mansur camped at the Tensift with his shores fortified and a near-agreement with Spain — so Murad accepted the fait accompli and ordered him to abandon Morocco for the east, where the Hejaz had grown troubled {cite:dawlat-uthmaniyya-salabi p. 270-271}.

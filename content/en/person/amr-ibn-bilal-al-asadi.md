@@ -2,11 +2,10 @@
 id: person/amr-ibn-bilal-al-asadi
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/amr-ibn-bilal-al-asadi.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Amr ibn Bilal al-Asadi, seorang pria dari Banu al-Asad, menikahi putri putri neneknya. {cite:muruj-al-dhahab p.110-111}
+Amr ibn Bilal al-Asadi, a man of the Banu Asad, who married the daughter of Zinba' al-Judhami. {cite:muruj-al-dhahab p.110-111}
 
 ## The report
-Al-Mas'udi menceritakan bahwa ia menipu Abd al-Malik terhadap Atika, putri Yazid, ketika Atika marah kepadanya. Ia mengklaim bahwa putranya membunuh saudaranya dan Abd al-Malik memutuskan membunuhnya saat ia berhak membalas dendam dengan berdarah, meskipun ia memaafkannya sampai Atiqa setuju. Abd al-Malik menjatuhkan hukuman seribu dinar, sebuah pertanian dengan apa yang dimilikinya, dan bagian warisan untuk anak-anaknya. {cite:muruj-al-dhahab p.110-111}
+Al-Mas'udi relates that he tricked Abd al-Malik on Atika daughter of Yazid, when she was angry with him. He claimed that his son had killed his brother, and that Abd al-Malik had resolved to kill him while he was the one with the right of blood-vengeance, though he had pardoned, until Atika was content. Abd al-Malik judged him a thousand dinars, a farm with what was in it, and shares of inheritance for his children. {cite:muruj-al-dhahab p.110-111}

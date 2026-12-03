@@ -2,11 +2,10 @@
 id: event/al-ashari-moves-baghdad
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/al-ashari-moves-baghdad.md}
+translators: ["Devin (SWE-2 Medium), draft translation"]
 ---
 ## Overview
-Di tahun-tahun terakhirnya, Abu al-Hasan al-Ash'ari pindah ke Baghdad, di mana ia tinggal dan belajar {cite:encyclopaedia-of-islam-2 vol. 1 p. 743}. Sekelompok imam belajar di bawah bimbingannya, termasuk Abu al-Hasan al-Buhaili, Abu al-Hasan al-Kirmani, Abu Zayd al-Marwazi, Abu Abdullah ibn Mujahid al-Basri, Zahir ibn Ahmad al-Sarakhsi, dan Abu Sahl al-Salqi; melalui tokoh-tokoh ini dan tokoh-tokoh serupa, jalan teologisnya menyebar hingga para pengikutnya dikenal sebagai Ash'ari. {cite:siyar-alam-nubala 15/86} {cite:encyclopaedia-of-islam-2 vol. 1 p. 743}.
+Late in life Abu al-Hasan al-Ash'ari moved to Baghdad, where he lived and taught {cite:encyclopaedia-of-islam-2 vol. 1 p. 743}. A group of imams took from him, among them Abu al-Hasan al-Bahili, Abu al-Hasan al-Kirmani, Abu Zayd al-Marwazi, Abu Abd Allah ibn Mujahid al-Basri, Zahir ibn Ahmad al-Sarakhsi and Abu Sahl al-Su'luki; through these and their like his way in kalam spread until his followers came to be known as the Ash'ariyya {cite:siyar-alam-nubala 15/86} {cite:encyclopaedia-of-islam-2 vol. 1 p. 743}.
 
-## Lingkaran dan muridnya
-Al-Dhahabi menyebutkan nama-nama imam yang belajar darinya, dan Al-Bayhaqi menyebutkan melalui Zahir ibn Ahmad al-Sarshaqasi bahwa al-Ash'ari memanggilnya untuk bersaksi di rumahnya di Baghdad menjelang kematiannya {cite:siyar-alam-nubala 15/86}.
+## His circle and pupils
+Al-Dhahabi gives the names of the imams who took from him, and al-Bayhaqi reports through Zahir ibn Ahmad al-Sarakhsi that al-Ash'ari called him to witness at his house in Baghdad near his death {cite:siyar-alam-nubala 15/86}.

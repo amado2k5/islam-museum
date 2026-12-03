@@ -1,13 +1,13 @@
 ---
 id: event/mulahiz-dies-at-zabid-in-early-rabi-i-303-ah-and-the-city-passes-to-ibn-abi-al-faraat-then-al-harmali
 lang: en
-source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/mulahiz-dies-at-zabid-in-early-rabi-i-303-ah-and-the-city-passes-to-ibn-abi-al-faraat-then-al-harmali.md}
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/event/mulahiz-dies-at-zabid-in-early-rabi-i-303-ah-and-the-city-passes-to-ibn-abi-al-faraat-then-al-harmali.md}
 ---
 
 ## Overview
-Malhaz meninggal di Zabid pada awal Rabi' al-Awwal tahun 303 H, dan kota ini berada di bawah kendali Ibn Abi al-Fara'at, yang saat itu dikenal sebagai al-Harmali.
+Mulahiz died in Zabid at the beginning of Rabi' I 303 H, and the city came under the control of Ibn Abi al-Faraat, then al-Harmali.
 
 ## Details
-Malahiz meninggal di Zabid pada awal Rabi' al-Awwal 303 H. Abdullah ibn Abi al-Furat menguasai kota itu selama lima puluh hari. Kemudian Ibrahim ibn Muhammad al-Hirmili, salah satu komandan sultan yang bertugas di bawah perintah Muslih, mengambil alih komando dan menetap di Zabid. Menjelang akhir Rabi' al-Thani tahun yang sama, ia mundur ke Ibn Abi al-Furat di kota tersebut. Frasa tersebut tetap dipertahankan seperti yang dicetak.
+Mulahiz died in Zabid at the beginning of Rabi' I 303 H. Abd Allah ibn Abi al-Faraat controlled the city for fifty days. Then, Ibrahim ibn Muhammad al-Harmali, one of the Sultan's commanders who served under Mulahi's orders, took command and settled in Zabid. Towards the end of Rabi' II of the same year, he withdrew to Ibn Abi al-Faraat in the latter city. The phrase is preserved as it was printed.

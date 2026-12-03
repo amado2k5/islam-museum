@@ -2,26 +2,25 @@
 id: person/muhammad-ajmal-raza-qadri
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/muhammad-ajmal-raza-qadri.md}
+translators: []
 ---
-## Ringkasan
-Muhammad Ajmal Raza Qadri, yang dikenal sebagai 'Pir Ajmal Raza Qadri,' adalah seorang pengkhotbah dan pengkhotbah Pakistan yang tinggal di kota Gujranwala, provinsi Punjab. Ia adalah pengkhotbah Masjid Rahmani Razavi dan pendiri gerakan 'Tehreek-e-Islah Musaama' (Gerakan untuk Reformasi Sosial). Ia menjadi pembawa acara program 'Rah Aamal' di ARY Qtv. Ia tidak memiliki artikel Wikipedia, dan sumber yang tersedia juga tidak menyebutkan tanggal lahirnya, sehingga museum membangun catatan ini di saluran resmi dan biografi yang diterbitkan yang beredar seperti adanya. {cite:youtube-muhammad-ajmal-raza-qadri} {cite:clipzag-ajmal-raza-qadri-bio}
+## Summary
+Muhammad Ajmal Raza Qadri, known as Peer Ajmal Raza Qadri, is a Pakistani preacher residing in Gujranwala, Punjab. He is the khateeb of Jama Masjid Rahmaniya Rizvia, the founder of Tehreek-e-Islahe Muashra (the Movement for the Reform of Society), and the presenter of "Rah-e-Aamaal" on ARY Qtv. He has no Wikipedia article, and no available source gives his date of birth, so the museum builds this record on his official channel and on a circulated published biography, taken as they are. {cite:youtube-muhammad-ajmal-raza-qadri} {cite:clipzag-ajmal-raza-qadri-bio}
 
 ## Career
-Qadri tinggal di Gujranwala, dan desa asalnya adalah Sultanpura di Ghakhar. Ia adalah murid (murid Sufi) Mufti Akhtar Raza Khan Qadri Barelvi, mantan Mufti Agung India dan penceramah Masjid Rahmani Razavi. Ia mendirikan gerakan 'Tehreek-e-Islah Musa'ah,' yang berkantor pusat di 'Islah As-Amara / Sharif Khanqah Ghakhar' di Jalan GTV Ghakhar, tempat pertemuan keagamaan termasuk 'Shabbat Qadr' diadakan pada tahun 2023. {cite:clipzag-ajmal-raza-qadri-bio}
+Qadri resides in Gujranwala; his native village is Sultan Pura in Ghakhar. He is a mureed (Sufi disciple) of Mufti Akhtar Raza Khan Qadri Barelvi, the former Grand Mufti of India, and khateeb at Jama Masjid Rahmaniya Rizvia. He founded Tehreek-e-Islahe Muashra; its centre is the Markaz Islahe Muashra / Khanqah Shareef Ghakkhar on G.T. Road, Ghakhar, where religious gatherings are held, including a Mehfil Shab-e-Qadr in 2023. {cite:clipzag-ajmal-raza-qadri-bio}
 
-Saluran YouTube resminya, yang dikelola oleh tim resminya, menerbitkan kuliahnya tentang tafsir Al-Qur'an, Hadis, sejarah Islam, cara hidup Islam, Sunnah, biografi para nabi, sahabat, dan wali. Ia telah berpartisipasi dalam kuliah tentang program 'Pernikahan Hamba Tertinggi', termasuk kuliah berjudul 'Yang Maha Agung Menghadiri, dan Fatwa adalah Penulisku.' {cite:youtube-muhammad-ajmal-raza-qadri}
+His official YouTube channel, run by his official team, publishes his lectures on the Quran, Hadith, the history of Islam, the Islamic way of life and the Sunnah, and the lives of the prophets, the Companions and the awliya (Sufi saints). He has lectured at Urs-e-Ala-Hazrat programmes, including a lecture titled "Ala Hazrat Aor Fatwa Navesi". {cite:youtube-muhammad-ajmal-raza-qadri}
 
-## Karya
-Qadri membawakan program 'Rah Aamal' di ARY Qtv. Ia menulis buku 'The Life of Sadr al-Ulama' dalam biografi Sheikh Tahseen Raza Khan (sarjana hadis Barilvi), yang diterbitkan oleh Reza Academy di Mumbai. Situs resmi gerakannya adalah situs gerakannya (tehreekislahemuashra.com). {cite:clipzag-ajmal-raza-qadri-bio}
+## Works
+Qadri presents "Rah-e-Aamaal" on ARY Qtv. He authored "Hayat-e-Sadr-ul-Ulama", on the life of Shaykh Tahseen Rida Khan (Muhaddis-e-Barelvi), published by Raza Academy, Mumbai. His official website is his movement's site (tehreekislahemuashra.com). {cite:clipzag-ajmal-raza-qadri-bio}
 
-## Sekolah dan Rasa Memiliki
-Berbagai teks yang beredar menggambarkan Qadri sebagai ulama Sufi Muslim Sunni, biasanya berbicara tentang para wali Allah dan mengikuti puisi Ahmad Raza Khan Qadri, murid Mufti Akhtar Raza Khan Al-Barilvi, seperti yang telah disebutkan sebelumnya. Museum memberikan deskripsi ini sebagaimana dilaporkan dalam sumber, dan tidak mencatat aliran yurisprudensi atau doktrin dalam pernyataan resmi atas namanya, karena syarat museum adalah dua sumber independen secara eksplisit menyebutkan nama mereka. {cite:clipzag-ajmal-raza-qadri-bio}
+## School and affiliation
+The circulated biographical text describes Qadri as a Sunni, Sufi Muslim scholar; he usually speaks on the awliya Allah and follows the poetry of Ahmed Raza Khan Qadri, and he is a disciple of Mufti Akhtar Raza Khan Barelvi, as recorded above. The museum reports this description as the sources give it, and does not record a school in his structured data, because its rule requires two independent sources naming it explicitly. {cite:clipzag-ajmal-raza-qadri-bio}
 
-## Dampak dan Audiens
-Kuliah Qadri di saluran resmi dan kehadiran televisinya telah menjangkau audiens luas di Pakistan dan di antara diaspora Muslim; nomor platform bervariasi dan museum hanya mengonfirmasinya pada tanggal tertentu. Jumlah pelanggan salurannya mencapai sekitar 971.000 per Oktober 2026. {cite:youtube-muhammad-ajmal-raza-qadri}
+## Reach
+Through his official channel and his television presence, Qadri's lectures have reached a wide audience in Pakistan and among the Muslim diaspora. Platform figures change constantly and are recorded here only with a date; his channel stood at about 971,000 subscribers in the harvest of October 2026. {cite:youtube-muhammad-ajmal-raza-qadri}
 
-## Referensi
-- Sumber-sumber yang disebutkan di atas, yang tercatat dalam `data/source/`.
-- Terjemahan dan penyuntingan selanjutnya dari artikel memerlukan tinjauan berkala dengan tanggal pembaruan yang jelas.
+## Sources
+- The defined source entities cited above, recorded in `data/source/`.
+- Revisions of this article must be dated, and must name the source that changed each fact.

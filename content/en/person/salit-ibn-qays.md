@@ -2,21 +2,20 @@
 id: person/salit-ibn-qays
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/salit-ibn-qays.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Sulayt ibn Qays ibn Amr al-Ansari dikirim oleh Umar bersama Abu Ubayd ke Irak. Al-Baladhuri menceritakan bahwa Umar berkata kepadanya: Jika bukan karena terburu-buru dalam dirimu, aku akan menjadi pelindungmu, tetapi perang adalah pelanggan yang hanya layak dihadapi oleh orang yang rendah hati. {cite:futuh-buldan-maarif-1407}
+## Overview
+Salit ibn Qays ibn Amr al-Ansari, sent by Umar with Abu Ubayd to Iraq. al-Baladhuri reports that Umar said to him: "Were it not for a haste in you, I would have appointed you. But war is a cruel thing, and only a steady man is fit for it" {cite:futuh-buldan-maarif-1407}.
 
-## Hari Jembatan
-Pada hari jembatan, ia mengatakan kepada Abu Ubayd bahwa ia melarangnya memotong jembatan ke arah mereka, dan ia menyarankan agar Sulayd mengambil pihak dan menulis surat kepada Komandan Orang Beriman meminta bala bantuan, tetapi Abu Ubayd menolak. Ia bertempur melawan Sulayt hingga akhirnya tewas. {cite:futuh-buldan-maarif-1407}
+## The Battle of the Bridge
+On the day of the Bridge, he told Abu Ubayd that he had forbidden him to cut the bridge to the enemy. He advised him to withdraw, and to write to the Commander of the Faithful asking for reinforcements, but Abu Ubayd refused. Salit fought until he was killed {cite:futuh-buldan-maarif-1407}.
 
-Kematiannya dilaporkan terjadi pada akhir Ramadan tahun 13 H, dan tanggal tersebut dianggap sebagai satu narasi tunggal dari al-Baladhuri saja (hlm. 351–352), sehingga memerlukan sumber tambahan.
+His death is reported at the end of Ramadan of the year 13 AH. This date rests on al-Baladhuri alone (pp.351-352), and it needs an additional source.
 
-## Di Al-Masoudi
-Sulayt ibn Qays adalah salah satu orang Badr, dan kabarnya dilaporkan oleh al-Mas'udi dalam Pertempuran Jembatan. {cite:muruj-al-dhahab p.604}
+## In al-Mas'udi
+Sulayt ibn Qays, one of the people of Badr, whose reports appear in al-Mas'udi's account of the Battle of the Bridge {cite:muruj-al-dhahab p.604}.
 
-## Nasihatnya
-Al-Mas'udi menyebutkan bahwa Umar melibatkan dia dengan Abu Ubaid dan menyarankan agar dia berkonsultasi dengannya, bukan menentangnya. Pendapatnya adalah bahwa Muslim tidak boleh menyeberangi Sungai Efrat sampai musuh menyeberangnya, dan jembatan tidak boleh dipotong untuk memberi mereka tempat perlindungan jika dikalahkan. {cite:muruj-al-dhahab p.604}
+## His counsel
+al-Mas'udi reports that Umar associated him with Abu Ubayd and instructed him to consult him and not to oppose him. His view was that the Muslims should not cross the Euphrates until the enemy crossed to them, and that the bridge should not be cut, so that it would remain a refuge for them if they were defeated {cite:muruj-al-dhahab p.604}.
 
-Ketika Abu Ubayd berkata kepadanya: 'Kamu pengecut,' dia menjawab bahwa dia lebih berani darinya dalam semangat dan suku, dan hanya menunjukkan dengan pendapat. Dia berkata bahwa dia mendengarkan dan taat karena tidak suka karena tidak setuju dengan ketaatan. {cite:muruj-al-dhahab p.604}
+When Abu Ubayd said to him, "You have been cowardly", he answered that he was bolder of spirit and of tribe than he was, and that he had only given his opinion. He said that he would hear and obey, out of dislike for disobeying the obedience {cite:muruj-al-dhahab p.604}.

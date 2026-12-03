@@ -2,14 +2,10 @@
 id: person/ibn-hisham-al-ansari
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibn-hisham-al-ansari.md}
+translators: ["Claude Opus 5.5 (claude-opus-5-5)"]
 ---
 ## In Ibn Hajar's al-Durar al-Kamina
-dia menerjemahkan [[person/ibn-hajar-al-asqalani|Ibn Hajar]] Abdullah ibn Yusuf ibn Hisham, Jamal al-Din Abu Muhammad al-Nahwi, dan disebutkan bahwa ia lahir di Dhu al-Qi'dah pada tahun 708 H, dan ia adalah seorang Shafi'i yang kemudian menjadi Hanbal, sehingga ia menghafal Mukhtasar al-Kharqi dalam waktu kurang dari empat bulan. {cite:durar-kamina-jil-1993 2/308} Di antara bukunya adalah "Mughni Al-Labib," "Qatr Al-Nada," dan "Shudhur Al-Dhahab." {cite:durar-kamina-jil-1993 2/308} {cite:durar-kamina-jil-1993 2/309} Diceritakan dari Ibn Khaldun bahwa mereka mendengar di Maroko seorang ahli tata bahasa Mesir yang lebih merupakan keturunan Sibawayh. Ia meninggal pada malam Jumat, tanggal 5 Dhu al-Qi'dah, 761 H. {cite:durar-kamina-jil-1993 2/309}
+[[person/ibn-hajar-al-asqalani|Ibn Hajar]] gives an entry for Abd Allah ibn Yusuf Ibn Hisham, Jamal al-Din Abu Muhammad the grammarian: born in Dhu al-Qa'da 708, he was first a Shafi'i and then became a Hanbali, memorising al-Khiraqi's Mukhtasar in under four months. {cite:durar-kamina-jil-1993 2/308} His works include Mughni al-Labib, Qatr al-Nada and Shudhur al-Dhahab. {cite:durar-kamina-jil-1993 2/308} {cite:durar-kamina-jil-1993 2/309} Ibn Hajar reports from Ibn Khaldun that in the Maghrib they heard of an Egyptian grammarian more learned in grammar than Sibawayh. He died on the night of Friday 5 Dhu al-Qa'da 761 AH. {cite:durar-kamina-jil-1993 2/309}
 
 ## In the Biblissima authority file
-Berkas referensi Prancis Biblissima mencatat bendera ini di bawah ID Q16816 dengan nama bentuk «ʿAbd Allâh ibn Yūsuf ibn Aḥmad ibn ʿAbd Allāh Ibn Hišām (1309–1360)), dan formatnya mencakup tahun kelahiran dan kematian sebagaimana tercantum dalam berkas. {cite:biblissima Q16816}
-
-## In the Encyclopedia of Islamic Content
-Kartu tersebut mengidentifikasinya sebagai Abdullah ibn Yusuf al-Masri Abu Muhammad ibn Hisham, seorang ahli tata bahasa yang lahir pada tahun 708, salah satu ulama Arab terkemuka, lahir dan meninggal di Mesir, dan mengutip Ibn Khaldun mengenai statusnya dalam bahasa Arab {cite:islamenc 108/10363}.
+The French Biblissima authority file records this person under the identifier Q16816 with the name form «ʿAbd Allâh ibn Yūsuf ibn Aḥmad ibn ʿAbd Allāh Ibn Hišām (1309-1360)», the form including the years of birth and death as the file gives them. {cite:biblissima Q16816}

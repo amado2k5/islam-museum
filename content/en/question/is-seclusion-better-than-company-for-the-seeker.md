@@ -2,29 +2,29 @@
 id: question/is-seclusion-better-than-company-for-the-seeker
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/question/is-seclusion-better-than-company-for-the-seeker.md}
+translators: ["Claude Code (OCR-harvest worker C), claude-opus-5-5, translation"]
+provenance: { generated_by: "Claude Code (OCR-harvest worker C)", model: claude-opus-5-5, run: ocr-harvest-2026-11-04, source: "source/majmu-fatawa-qasim-v10 pp. 425–426, 773" }
 ---
-## Ringkasan
-Dalam volume sepuluh [[work/majmu-al-fatawa|Koleksi Fatwa]] Jawaban untuk [[person/ibn-taymiyya|Ibn Taymiyyah]] Tentang pertanyaannya: Apakah ini lebih baik untuk seeker? [[concept/uzla|Isolasi]] Atau campurannya? {cite:majmu-fatawa-qasim-v10 p. 425} {cite:majmu-fatawa-qasim-v10 p. 773} Dimulai dengan orang-orang yang memperdebatkannya sepenuhnya atau saat ini, kemudian diputuskan bahwa bercampur kadang wajib atau direkomendasikan, dan seseorang mungkin diperintahkan untuk berbaur kadang-kadang dan kadang sendiri. {cite:majmu-fatawa-qasim-v10 p. 425}
-
-## Pejabat: Kerja sama dalam kebenaran atau dosa
-Konsensusnya adalah jika pencampuran melibatkan kerja sama dalam kebenaran dan kesalehan, maka diperintahkan; jika melibatkan kerja sama dalam dosa dan agresi, maka dilarang. {cite:majmu-fatawa-qasim-v10 p. 425} Bercampur dengan Muslim dalam ibadah, seperti shalat lima harian, shalat Jumat, dua Idul Fitri, shalat gerhana, dan shalat hujan hujan, diperintahkan oleh Allah dan Rasul-Nya, serta bercampur dengan mereka selama Haji dan pertempuran, meskipun para pemimpin dianggap tidak diperbolehkan, dan jika dalam kelompok tersebut dilarang. {cite:majmu-fatawa-qasim-v10 p. 425} Ini diikuti oleh setiap pertemuan yang meningkatkan iman hamba, baik untuk kebaikannya maupun untuk kebaikan orang lain. {cite:majmu-fatawa-qasim-v10 p. 426}
-
-## Waktu solo
-Di sisi lain, ditetapkan bahwa hamba harus memiliki saat-saat ketika dia sendirian dalam permohonan, ingatan, doa, remunungan, tanggung jawab diri, dan reformasi hatinya, serta hal-hal yang menyangkutnya yang tidak dibagikan oleh orang lain, baik di rumahnya sendiri, seperti yang dia katakan [[person/tawus-ibn-kaysan|merak]]: "Ya, silo seseorang adalah rumahnya; di dalamnya, penglihatan dan lidahnya tertahan di sana," atau di sesuatu selain rumahnya. {cite:majmu-fatawa-qasim-v10 p. 426}
-
 ## Summary
-Ibn Taymiyyah berkata: "Memilih untuk bersosialisasi benar-benar salah, dan memilih untuk sendiri adalah benar-benar salah." Adapun sejauh mana apa yang dibutuhkan setiap orang dari ini dan itu, serta apa yang terbaik untuknya dalam setiap situasi, hal itu memerlukan pertimbangan khusus. {cite:majmu-fatawa-qasim-v10 p. 426}
+Volume 10 of [[work/majmu-al-fatawa|Majmu' al-Fatawa]] contains an answer by [[person/ibn-taymiyya|Ibn Taymiyya]] to the question: is [[concept/uzla|seclusion]] or company better for the seeker? {cite:majmu-fatawa-qasim-v10 p. 425} {cite:majmu-fatawa-qasim-v10 p. 773} He begins by noting that people dispute over it either in general terms or according to circumstances, then states that company is sometimes obligatory or recommended, and that one and the same person may be commanded to mix with people at one time and to be alone at another. {cite:majmu-fatawa-qasim-v10 p. 425}
 
-## Alasan dan tinggalkan alasannya
-Ia membandingkan ini dengan masalah mengambil cara: siapa pun yang mampu mengambil cara dan tidak mengalihkan perhatiannya dari apa yang lebih bermanfaat baginya dalam agamanya diperintahkan untuk melakukannya sambil bergantung pada Allah. Ini lebih baik baginya daripada mengambil dari orang lain meskipun ia datang kepadanya tanpa bertanya; jika ia melakukannya tanpa niat baik atau tidak bergantung pada Allah, berarti ia tidak taat dalam kedua hal tersebut. Maka ia membebaskan orang miskin yang terhalang di jalan Allah. {cite:majmu-fatawa-qasim-v10 p. 426}
+## The rule: cooperation in good or in sin
+The gist for him is that company involving cooperation in righteousness and piety is commanded, and company involving cooperation in sin and aggression is forbidden. {cite:majmu-fatawa-qasim-v10 p. 425} Mixing with Muslims in acts of worship – the five prayers, Friday, the two feasts, the eclipse prayer and the prayer for rain – is among what God and His Messenger commanded, as is mixing with them in pilgrimage and in campaigns, even if the leaders of these are wicked and even if there are wicked people in those gatherings. {cite:majmu-fatawa-qasim-v10 p. 425} To this belongs every gathering by which the servant grows in faith, either by benefiting from it or by benefiting others. {cite:majmu-fatawa-qasim-v10 p. 426}
+
+## Times of solitude
+On the other side he holds that the servant must have times when he is alone with himself in his supplication, remembrance, prayer, reflection, self-examination and the mending of his heart, and in matters particular to him that no one else shares – either in his house, as [[person/tawus-ibn-kaysan|Tawus]] said, "What a fine hermitage a man's house is: in it he restrains his eyes and his tongue", or outside it. {cite:majmu-fatawa-qasim-v10 p. 426}
+
+## Conclusion
+Ibn Taymiyya says: "Choosing company absolutely is a mistake, and choosing solitude absolutely is a mistake"; how much of each a person needs, and what is best for him in each state, requires particular judgement. {cite:majmu-fatawa-qasim-v10 p. 426}
+
+## Using means and leaving them
+He applies the same reasoning to taking up means of livelihood: one who is able to use a means without its distracting him from what is more beneficial for his religion is commanded to do so, with reliance on God, and this is better for him than taking from people even if it comes without asking; if he uses a means without a sound intention or without reliance on God, he is obedient in neither. He then makes an exception for the poor who are confined in the path of God. {cite:majmu-fatawa-qasim-v10 p. 426}
 
 :::perspectives
-**Ahl al-Sunnah (Hanbali): Ibn Taymiyyah.** Tidak ada preferensi sama sekali; perintahkan untuk bercampur dalam ibadah menyeluruh dan bekerja sama dalam kebenaran, bahkan dengan imam dan pemimpin jahat. Peringatan eksklusif dan akuntabilitas diri sangat penting, dan setiap orang memiliki perspektif khusus. {cite:majmu-fatawa-qasim-v10 p. 425} {cite:majmu-fatawa-qasim-v10 p. 426}
+**Ahl al-Sunna (Hanbali): Ibn Taymiyya.** No absolute preference: company in communal worship and cooperation in good is commanded, even with wicked leaders; solitude for remembrance and self-examination is indispensable; each person needs particular judgement. {cite:majmu-fatawa-qasim-v10 p. 425} {cite:majmu-fatawa-qasim-v10 p. 426}
 
-**Pendapat mutlak yang dirujuk oleh Ibn Taymiyyah.** Di antara orang-orang yang memperdebatkan suatu masalah secara mendalam, dan lebih memilih salah satu hal secara mutlak; ia tidak menyebutkan mereka dalam konteks ini. {cite:majmu-fatawa-qasim-v10 p. 425}
+**Absolute views Ibn Taymiyya refers to.** Some people disputed over the question in general terms, preferring one of the two absolutely; he does not name them here. {cite:majmu-fatawa-qasim-v10 p. 425}
 :::
 
-## Apa yang tidak disebutkan di sini
-Mereka belum menambahkan pernyataan tentang keutamaan pengasingan mutlak atau pencampuran mutlak dari buku-buku mereka, seperti bab tentang isolasi dalam buku-buku asketisme, maupun kata-kata Ibn Taymiyyah tentang pengasingan inovatif; lihat [[concept/khalwa|Mundur]].
+## Not yet covered
+The words of those who preferred seclusion or company absolutely, from their own books (such as the chapters on seclusion in the books of renunciation), and Ibn Taymiyya's discussion of innovated retreats have not yet been added; see [[concept/khalwa|the retreat (khalwa)]].

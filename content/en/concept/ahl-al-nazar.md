@@ -1,13 +1,12 @@
 ---
 id: concept/ahl-al-nazar
 lang: en
-source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/ahl-al-nazar.md}
+source_lang: en
+translators: ["Claude Code (claude-haiku-5-5)"]
 ---
 
-## Ringkasan
-Orang-orang Nizar, "mereka yang menerapkan pemikiran," adalah istilah pertama untuk Mu'tazilite, yang mungkin mereka ciptakan sendiri. Kemudian, istilah ini berarti para sarjana yang berhati-hati yang memiliki pendapat yang kuat dan logis tentang suatu isu tertentu.
+## Summary
+Ahl al-nazar, "those who apply reasoning", was first the name of the Mu'tazila, who probably coined it themselves. Later it meant careful scholars who held a sound, well-reasoned opinion on a question.
 
-## Ensiklopedia Novel Islam
-Istilah ini awalnya merujuk pada Mu'tazilite, dan artikel tersebut menyimpulkan bahwa kemungkinan besar mereka yang menciptakannya. Dalam buku Ibn Qutaybah "Tawil - Mukhtafiṭat al-Hadith," al-Mas'udi membahas orang-orang al-Bahth dan al-Nizar. Sinonim mereka adalah "Ahl al-Kalam" (digunakan oleh al-Shafi'i) dan al-Mutakallalimun (digunakan oleh al-Ashari). Kemudian, "Ahl" (atau Ash'ab) al-Nazir menjadi berarti ulama yang tepat yang memiliki pendapat yang kuat dan terpelajari tentang suatu isu tertentu. {cite:encyclopaedia-of-islam-2 vol. 1 p. 288}
+## Encyclopaedia of Islam account
+The term originally denotes the Mu'tazila, and the article judges it probable that they coined it. It occurs in Ibn Qutayba's Ta'wil mukhtalif al-hadith; al-Mas'udi speaks of ahl al-bahth wa l-nazar. Its synonyms are ahl al-kalam (used by al-Shafi'i) and al-mutakallimun (used by al-Ash'ari). Later ahl (or ashab) al-nazar came to mean the careful scholars who held a sound, well-reasoned opinion on any particular question. {cite:encyclopaedia-of-islam-2 vol. 1 p. 288}

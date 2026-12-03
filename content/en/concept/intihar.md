@@ -2,55 +2,51 @@
 id: concept/intihar
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/intihar.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Definisi
-Secara linguistik, bunuh diri adalah kata benda verbal dari 'manusia bunuh diri,' yang berarti dia membunuh dirinya sendiri. Para ahli hukum tidak menggunakannya dalam arti ini, melainkan mengungkapkannya sebagai bunuh diri, dengan cara apapun. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3420}
+## Definition
+Intihar in the lexical sense is the verb "to slaughter oneself", but the jurists use it as the killing of a person by himself by any means. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3420}
 
-## Jenis-jenis
-- Bunuh diri dengan tindakan afirmatif: melakukan tindakan terlarang yang mengambil jiwa. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3421}
-- Bunuh diri melalui perampokan: dengan menahan diri dari kewajiban yang menjaga kehidupan, seperti menahan diri dari makan dan minum yang berujung pada kematian. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3421}
-- Keputusan ini dibagi menurut kehendak orang yang bunuh diri menjadi yang disengaja dan yang tidak disengaja. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3421}
+## Kinds
+- Killing by an act: doing a forbidden deed that takes life. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3421}
+- Killing by refusal: refusing a duty that keeps life, such as refusing food and drink until death. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3421}
+- By intention, it is deliberate or by error. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3421}
 
-## Contoh bunuh diri melalui perampokan
-- Siapa pun yang menahan diri dari apa yang diperbolehkan sampai ia mati dianggap sebagai pembunuh jiwanya dan penyebab kehancuran menurut semua ulama. Siapa pun yang dipaksa masuk ke keadaan ihram untuk menyelamatkan nyawanya dan menahan diri sampai mati, telah menjadi pembunuh itu sendiri. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3421}
-- Siapa pun yang berhenti bergerak di air atau api meskipun bisa bertahan hidup dan mati dianggap bunuh diri, tanpa bahan bakar atau uang darah untuk apa yang dia lempar menurut mayoritas sarjana. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3421}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3422}
-- Menolak pengobatan untuk penyakit tidak dianggap bunuh diri menurut mayoritas ahli hukum, dan siapa pun yang meninggalkan pengobatan sederhana dan dapat diandalkan lalu meninggal, menurut sebagian orang, dianggap seolah-olah bunuh diri. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3422}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3423}
+## Examples of killing by refusal
+- One who refuses what is lawful until he dies has killed himself, in the view of all scholars; one who is forced to eat what is forbidden to keep himself alive, and refuses until he dies, does the same. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3421}
+- One who stops moving in water or fire while able to escape and dies is a self-killer; the one who threw him in bears no retaliation or diya, according to the general view. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3421}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3422}
+- Refusing treatment in illness is not self-killing for most jurists; neglecting a simple, reliable treatment for a wound is treated by some like self-killing. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3422}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3423}
 
-## Kebijaksanaan
-Bunuh diri secara bulat dilarang dan dianggap sebagai salah satu dosa paling berat setelah politeisme, seperti yang dikatakan Allah Yang Maha Kuasa dalam Surah An-Nisa (4:29). Para ahli hukum telah menetapkan bahwa orang yang bunuh diri lebih berat daripada orang yang membunuh orang lain. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3423}
+## Ruling
+Self-killing is forbidden by agreement and counted among the greatest sins after polytheism, citing al-Nisa (4:29). The jurists hold the self-killer's burden greater than that of one who kills another. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3423}
 
-## Kasus yang menyerupai bunuh diri dan bukan dari itu
-- Berpindah dari satu penyebab kematian ke penyebab lain, seperti seseorang yang memilih antara kebakaran dan tenggelam, diperbolehkan memilih salah satu dari masyarakat. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3423}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3424}
-- Satu serangan terhadap barisan musuh dengan kecurigaan kuat membunuh jika ada niat jahat terhadap musuh, dan Hanafi mengatakan bahwa diperbolehkan jika dijadikan bahan ejekan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3424}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3425}
-- Melawan kafir jika mereka berlindung bersama Muslim, asalkan niatnya ditujukan kepada kafir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3426}
+## Acts that resemble it but are not it
+- Moving from one cause of death to another: one who is between fire and drowning may choose, according to the majority. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3423}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3424}
+- A single fighter who charges enemy ranks while believing he will be killed, if he will inflict harm on the enemy; the Hanafis allow it on that condition. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3424}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3425}
+- Fighting unbelievers who use Muslims as cover, provided the aim is the unbelievers. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3426}
 
-## Memerintahkan orang lain untuk membunuh dan memaksa mereka
-- Jika seorang pria berkata kepada orang lain: Bunuh aku, bunuh dia: menurut Hanafi, membunuh tanpa pembalasan dianggap dengan uang darah atas properti pembunuh. Zafar dan Malik mengatakan dalam pandangan pembalasan, sementara Hanbalis dan Shafi'i dalam pandangan yang paling jelas mengatakan bahwa pembalasan dan uang darah dibebaskan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3426}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3427}
-- Siapa pun yang memaksa orang lain karena kebutuhan untuk membunuh orang yang dipaksa dianggap sebagai bunuh diri menurut mayoritas; tidak ada pembalasan atau uang darah pada pembunuhnya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3428}
+## Ordering or compelling a killing
+- If a man says to another "kill me" and is killed: the Hanafis treat it as a killing without retaliation but with a diya from the killer's property; Zufar and a Maliki view impose retaliation; the Hanbalis and the preferred Shafi'i view remove both. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3426}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3427}
+- One who compels another by a complete threat to kill the compelled is treated as a self-killer by the majority: no retaliation and no diya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3428}
 
-## Kolaborasi dengan pihak lain dalam melukai dan membunuh
-Ahli hukum berbeda pendapat mengenai seseorang yang melukai dirinya sendiri lalu orang lain dan meninggal karena keduanya. Qis dan uang darah berbeda tergantung pada sifat cedera yang disengaja dan keliru. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3429}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3430}
+## Joint wounds and killing
+The jurists differ on one who wounds himself and is then wounded by another and dies of both; retaliation and diya depend on whether each wound was deliberate or by error. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3429}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3430}
 
-## Dampak Bunuh Diri
-- Orang yang bunuh diri tidak meninggalkan Islam menurut mayoritas ahli hukum, dan hadits tentang keabadiannya dalam Api dikaitkan dengan mereka yang mengizinkan tindakan itu, dan beberapa orang menyebutkan sumber teguran. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3430}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3431}
-- Mereka yang mencoba bunuh diri dan tidak mati akan dihukum, dan menurut mayoritas ahli hukum, tidak ada uang darah (diyah) bagi mereka jika mereka meninggal. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3431}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3432}
-- Penebusan untuk seseorang yang bunuh diri, baik secara tidak sengaja maupun sengaja, masih diperdebatkan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3432}
-- Orang yang bunuh diri dibiarkan dan ditipu-puas oleh mayoritas ahli hukum, tetapi beberapa melarang shalat atas dirinya, sementara Hanbal melarang imam. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3433}
+## Effects of self-killing
+- Most jurists hold that the self-killer does not leave Islam, so the hadith on his eternal fire are taken for one who makes the act lawful, or as a warning. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3430}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3431}
+- One who attempts self-killing and survives is punished; no diya is due if he dies, according to most jurists. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3431}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3432}
+- Expiation for killing oneself, by error or deliberately, is disputed. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3432}
+- The self-killer is washed and prayed over by most jurists; some refuse the prayer, and the Hanbalis have the imam refrain while others pray. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3433}
 
-## Ringkasan dari apa yang disebutkan dalam pelajaran
-Dalam pelajaran Sheikh Omar Abdul Kafi, Sheikh bertanya-tanya apakah boleh mengatakan kepada ibu yang berduka bahwa anaknya bunuh diri, dan ia menyebutkan bahwa putusannya adalah seseorang yang naik ke laut dalam keadaan gelisah dan meninggal dianggap telah bunuh diri menurut pandangannya. {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep06 00:30:30}.
+## Summary of the lecture
+In Sheikh Omar Abdelkafy's lesson the Sheikh asks whether it is permissible to tell a bereaved mother that her son was a suicide, and says that in his view someone who rode a rough sea and died is counted a suicide {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep06 00:30:30}.
 
-## Dari pelajaran Sheikh Omar Abdel Kafi: Penafsiran Al-Qur'an (Episode 6)
+## From Sheikh Omar Abdelkafy's Tafsir lectures (episode 6)
 
-Sheikh bertanya-tanya apakah diperbolehkan mengatakan kepada ibu yang berduka bahwa anaknya ingin bunuh diri, dan ia menyebutkan bahwa keputusan Islam untuk seseorang yang naik ke laut dalam kekacauan dan meninggal dianggap bunuh diri, dan ia menambahkan bahwa pencegahan lebih baik daripada penyembuhan {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep06 00:30:30}.
+The Sheikh asks whether it is permissible to tell a bereaved mother that her son was a suicide, and says that in his understanding the sharia ruling on someone who rode the sea while it was rough and died is that he is a suicide; he adds that prevention is better than cure {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep06 00:30:30}.
 
 :::perspectives
-- **Ahl al-Sunnah (belum diatribusikan)**: Posisi Ahl al-Sunnah dalam isu ini belum disebutkan.
-- **Pendapat Sheikh Omar Abdel Kafi (pendapat pribadi)**: Sheikh percaya bahwa siapa pun yang naik laut dalam badai dan meninggal dianggap bunuh diri, dan ia bertanya seberapa boleh mengatakan hal ini kepada ibunya. {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep06 00:30:30}.
-- **Pendapat akademik atau pendapat lain (belum dikutip)**: Pendapat akademik dan pendapat lain mengenai hal ini belum dikutip.
+- **Sunni view (not yet sourced)**: The Sunni position on this question has not yet been sourced.
+- **The speaker's view (opinion)**: The Sheikh holds that someone who rode a rough sea and died is counted a suicide, and asks how far it is permissible to say so to his mother {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep06 00:30:30}.
+- **Academic and other views (not yet sourced)**: Academic and other views on this question have not yet been sourced.
 :::
-
-## In the Encyclopedia of Islamic Content
-Kartu tersebut menyebutkan bahwa bunuh diri, yang dikenal sebagai bunuh diri, adalah jenis pembunuhan yang dilarang Tuhan, dan dianggap sebagai salah satu jenis pembunuhan paling mengerikan karena kepedulian manusia terhadap nyawa adalah bawaan. {cite:islamenc 114/22496}

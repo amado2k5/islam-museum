@@ -2,14 +2,13 @@
 id: concept/veins
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/veins.md}
+translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
 ---
-## Ringkasan
-Kelompok kelima anatomi organ sederhana dalam Avicenna adalah pembuluh darah, pembuluh tetap, dibagi menjadi lima bab; semuanya tumbuh dari hati, dengan dua yang pertama tumbuh dari sana adalah vena portal dan pembuluh darah berongga {cite:canon-ibn-sina-print-v1 p.87}.
+## Summary
+The fifth group of the anatomy of the simple organs in Ibn Sina is the veins, the still vessels, in five chapters; all of them grow from the liver, and the first two to grow from it are the gate vein and the hollow vein {cite:canon-ibn-sina-print-v1 p.87}.
 
-## Asal-usul mereka
-Ia mengatakan bahwa semua pembuluh darah tetap tumbuh dari hati, dan dua pembuluh pertama yang tumbuh darinya adalah: satu dari sisi cekung, yang tujuan utamanya adalah menarik makanan ke hati, disebut portal; dan satu lagi dari sisi cembung, yang digunakan untuk mengangkut makanan dari hati ke organ, disebut rongga {cite:canon-ibn-sina-print-v1 p.87}.
+## Their origin
+He says that all the still vessels grow from the liver, and that the first two to grow from it are: one from the concave side, whose main use is drawing food to the liver, called the gate; and one from the convex side, whose use is carrying food from the liver to the organs, called the hollow {cite:canon-ibn-sina-print-v1 p.87}.
 
-## Bab
-Kemudian vena portal dirawat, kemudian vena berongga dan apa yang naik darinya, kemudian vena lengan, lalu vena yang turun {cite:canon-ibn-sina-print-v1 pp.87-92}.
+## The chapters
+He goes on to treat the gate vein, then the hollow vein and what rises from it, then the veins of the arms, then the descending hollow vein {cite:canon-ibn-sina-print-v1 pp.87-92}.

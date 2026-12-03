@@ -2,31 +2,30 @@
 id: person/zainal-abidin-ahmad
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/zainal-abidin-ahmad.md}
+translators: []
 ---
 
-# Zain El Abidine Ben Ahmed
+# Zainal Abidin Ahmad
 
-## Ringkasan
-Zain Al-Abidin bin Ahmed (16 September 1895 – 23 Oktober 1973), dikenal dengan pena 'Zaaba' (juga dieja 'Zaaba'), adalah seorang penulis dan ahli bahasa Malaysia yang memperkenalkan bahasa Melayu. Seri 'Pleta Bhasa' merumuskan ulang struktur bahasa Melayu, dan sistem ejaan yang digunakan adalah ejaan resmi bahasa Melayu di Malaya dan Negara Bagian Penerus hingga tahun 1972. {cite:wikipedia-zainal-abidin-ahmad-en} {cite:wikipedia-zainal-abidin-ahmad-ms}
+## Summary
+Zainal Abidin bin Ahmad (16 September 1895 – 23 October 1973), known by his pen name Za'ba (also spelled Za'aba), was a Malaysian writer and linguist who modernised the Malay language. His Pelita Bahasa grammar series recast Malay syntax, and his Za'aba spelling system was the official orthography of Malay in Malaya and its successor states until 1972. {cite:wikipedia-zainal-abidin-ahmad-en} {cite:wikipedia-zainal-abidin-ahmad-ms}
 
-## Kehidupan Awal dan Pendidikan
-Ia lahir di desa Bukit Kerdas di Batu Kikire, Jambol, Nkri Sembelen. Ia adalah anak tertua dari tiga bersaudara dari ibu dari Minangkapo dan ayah dari Kepulauan Riau. Ia adalah satu-satunya orang terpelajar di desa tersebut. Ia belajar membaca dan menulis sendiri pada usia lima tahun, magang dengan daun pisang; ibunya meninggal pada tahun 1907. Ia masuk sekolah Melayu di Batu Kikire pada kelas dua belas, dan pada tahun 1909 ia dipindahkan ke Langi karena ayahnya ingin ia belajar bahasa Arab dan hukum agar bisa menjadi cendekiawan, sehingga minatnya beralih ke bidang lain. Di Institut St. Paul di Serembane, ia menjadi orang Malaya pertama yang lulus Ujian Tinggi Cambridge pada tahun 1915. {cite:wikipedia-zainal-abidin-ahmad-en} {cite:wikipedia-zainal-abidin-ahmad-ms}
+## Early life and education
+He was born at Kampung Bukit Kerdas, Batu Kikir, Jempol, in Negeri Sembilan, the eldest of three children of a Minangkabau mother and a Bugis father from the Riau Islands, the only literate man in the village. He taught himself to read and write at five, practising on banana leaves; his mother died in 1907. He entered a Malay school at Batu Kikir at twelve, already two grades ahead, and was moved to Linggi in 1909 because his father hoped he would study Arabic and fiqh and become an ulama; his own interests turned elsewhere. At St Paul's Institution, Seremban, he became the first Malay to take and pass the Senior Cambridge examination, in 1915. {cite:wikipedia-zainal-abidin-ahmad-en} {cite:wikipedia-zainal-abidin-ahmad-ms}
 
-## Jalur Karier
-Ia belajar di English College di Johor Bahru (1916), Malay College di Kuala Kangsar (1918), Departemen Pendidikan di Kuala Lumpur (1923), dan Sultan Idris Teacher Training College di Tanjung Malem (1924). Ia kemudian bekerja di Departemen Informasi di Singapura (1939–1942), School of Oriental and African Studies di London (1942–1951), dan University of Malaya di Singapura (1954–1959). Setelah Jepang menyerah, ia menjadi Sekretaris Jenderal pertama organisasi Amno, namun ia segera meninggalkan posisi tersebut dan lebih memilih pekerjaan menulis dan bahasa. {cite:wikipedia-zainal-abidin-ahmad-en} {cite:wikipedia-zainal-abidin-ahmad-ms}
+## Career
+He taught at the English College in Johor Bahru (1916), Malay College Kuala Kangsar (1918), the Education Department in Kuala Lumpur (1923) and the Sultan Idris Training College at Tanjung Malim (1924), then worked for the Information Department in Singapore (1939–1942), at the School of Oriental and African Studies in London (1942–1951) and at the University of Malaya in Singapore (1954–1959). After the Japanese surrender he was made the first secretary-general of UMNO, but left the post quickly, preferring writing and language work. {cite:wikipedia-zainal-abidin-ahmad-en} {cite:wikipedia-zainal-abidin-ahmad-ms}
 
-## Karya dan Tulisan Linguistik
-Seri 'Pleta Bhasa' (dari 1936/1940) menggambarkan struktur bahasa Melayu modern, dan sistem ejaan yang ditentukan oleh bahasa Melayu hingga digantikan oleh ejaan Romawi baru pada tahun 1972. Karya lain termasuk 'Elmo Mengarang Malayu' dan daftar 'Malay Spelling Notebook' (1938), artikel kritik sosial tentang penyakit masyarakat Melayu dan pemerintahan kolonial Inggris, terjemahan Shakespeare yang diterbitkan di Singapura, serta artikel ilmiah tentang festival, mitos, dan nama tempat Melayu di jurnal cabang Royal Asian Society di Malaya. Ia dianugerahi gelar 'Pandita' (1956), pangkat Komandan Ordo Pelindung Kerajaan dengan gelar Tan Sri (1962), dan gelar doktor kehormatan dari Universitas Nasional Malaysia (1973), serta perguruan tinggi asrama di tiga universitas Malaysia menggunakan namanya. {cite:wikipedia-zainal-abidin-ahmad-en} {cite:wikipedia-zainal-abidin-ahmad-ms}
+## Language work and writings
+His Pelita Bahasa series (from 1936/1940) set out the modern structure of Malay, and his spelling system governed Malay orthography until the New Rumi Spelling replaced it in 1972. His other works include Ilmu Mengarang Melayu, the Daftar Ejaan Melayu spelling list (1938), essays of social criticism against the ills of Malay society and British colonial rule, translations of Shakespeare published in Singapore, and scholarly articles on Malay festivals, legends and place-names in the Journal of the Malayan Branch of the Royal Asiatic Society. He was honoured with the title Pendeta (1956), the PMN with the style Tan Sri (1962), and an honorary doctorate from the National University of Malaysia (1973); residential colleges at three Malaysian universities bear his name. {cite:wikipedia-zainal-abidin-ahmad-en} {cite:wikipedia-zainal-abidin-ahmad-ms}
 
 ## Faith
-Tidak ada sumber yang ia sebut sebagai sekte, juga tidak ada artikel yang membahas afiliasi agamanya. Infobox artikel Melayu mencantumkan agamanya sebagai "Islam" secara umum, begitu juga Wikidata; artikel bahasa Inggris tidak mencantumkan agamanya kecuali kategori. Oleh karena itu, catatannya mencatat sektenya tidak diketahui tanpa pendidikan: Islam umum dibuktikan dari satu keluarga sumber, dan tidak ada bacaan sektarian di mana pun. {cite:wikipedia-zainal-abidin-ahmad-ms} {cite:wikidata-zainal-abidin-ahmad} {cite:wikipedia-zainal-abidin-ahmad-en}
+No source consulted names a school of law for him, and no article text discusses his religious affiliation. The Malay article's infobox gives his religion as Islam in general, as does Wikidata; the English article carries no religion datum beyond category filings. His record therefore carries his faith as unknown — generic Islam is attested by one family, and no school reading exists anywhere. {cite:wikipedia-zainal-abidin-ahmad-ms} {cite:wikidata-zainal-abidin-ahmad} {cite:wikipedia-zainal-abidin-ahmad-en}
 
 ## Death
-Ia meninggal di Bataling Jaya pada 23 Oktober 1973, pada usia 78 tahun setelah operasi batu ginjal, dan dimakamkan di Pemakaman Islam Jalan Ampang di Kuala Lumpur. {cite:wikipedia-zainal-abidin-ahmad-ms} {cite:wikipedia-zainal-abidin-ahmad-en}
+He died at Petaling Jaya on 23 October 1973, aged 78, after kidney-stone surgery, and was buried at the Jalan Ampang Muslim Cemetery in Kuala Lumpur. {cite:wikipedia-zainal-abidin-ahmad-ms} {cite:wikipedia-zainal-abidin-ahmad-en}
 
 ## Sources
-- Entitas sumber yang disebutkan di atas, tercantum dalam `data/source/`.
-- Ia tidak memiliki artikel tentang Wikipedia Arab atau Urdu; halaman ini dan halaman Urdu ditulis dari artikel berbahasa Inggris dan Melayu serta elemen Wikidata yang disebutkan di atas. Halaman disambiguasi bahasa Inggris mencantumkan dua pria lain yang dinamai menurut namanya (seorang politisi Malaysia 1939–2010 dan seorang politisi Indonesia dari 1911 hingga 1983) yang tidak memiliki catatan ini.
-- Revisi artikel ini harus diberi tanggal dan nama sumber yang mengubah setiap insiden.
+- The defined source entities cited above, recorded in `data/source/`.
+- No Arabic or Urdu Wikipedia article exists for him; the Arabic and Urdu versions of this page are written from the English and Malay articles and the Wikidata item cited above. The English disambiguation page of his name lists two other men (a Malaysian politician, 1939–2010, and an Indonesian politician, 1911–1983) who are not this record's subject.
+- Revisions of this article must be dated, and must name the source that changed each fact.

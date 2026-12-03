@@ -2,13 +2,12 @@
 id: event/purge-of-salih-ibn-wasif
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/purge-of-salih-ibn-wasif.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Pada tahun 256 H, orang-orang terbangun dan mendapati Saleh ibn al-Wasif telah menghilang. Al-Tabari menyebutkan nama-nama komandan senior dan sekretaris yang diselidiki dalam konflik itu, dan menyebutkan bahwa al-Hasan ibn Mikhlad dibebaskan dari penjara rumah tangga Salih. {cite:tabari-tarikh-abu-al-fadl j.9 p.440}
+## Summary
+In 256 AH people woke to find that Salih ibn Wasif had gone into hiding. al-Tabari names the senior commanders and secretaries who were sought in that strife, and reports that al-Hasan ibn Makhlad was released from the prison of Salih's house. {cite:tabari-tarikh-abu-al-fadl j.9 p.440}
 
-## Akhir Saleh di Al-Masoudi
-Al-Mas'udi menceritakan bahwa Musa ibn Bagha takut Saleh mungkin bersekongkol melawan mereka saat menghilang, sehingga ia mengirim mata-mata untuk mencarinya sampai mereka menemukannya sekarang. Saleh bertarung dan melawan, lalu membunuh dan memenggal kepala. Dalam laporan lain, sebuah pemandian dipanaskan untuknya dan ia meninggal di dalamnya. {cite:muruj-al-dhahab p. 559}
+## Salih's end in al-Mas'udi
+al-Mas'udi reports that Musa ibn Bugha feared that Salih would plot against them while he was in hiding, so he sent spies in search of him until they found him. Salih fought and resisted, and was then killed and his head was cut off. In another report, a bath was heated for him and he died in it. {cite:muruj-al-dhahab p. 559}
 
-Kedua laporan berasal dari sumber yang berbeda, dan referensi yang dikutip di sini tidak menggabungkan keduanya menjadi satu penjelasan. Urutan kronologis memerlukan sumber tambahan.
+The two reports come from different sources, and the authority cited here does not combine them into a single account. The chronological order needs an additional source.

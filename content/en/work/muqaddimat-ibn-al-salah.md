@@ -2,29 +2,51 @@
 id: work/muqaddimat-ibn-al-salah
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/muqaddimat-ibn-al-salah.md}
+translators: ["Claude Opus 5.5 (claude-opus-5-5)"]
+status:
+  review: published
+provenance:
+  generated_by: "Claude Code (OCR-harvest worker F)"
+  model: claude-opus-5-5
+  run: ocr-harvest-2026-11-04
+  source: "muqaddima-ibn-salah-itr pp. 3, 5–8, 11–12, 16–17, 27–30, 293–294, 405–407"
 ---
 
 ## Overview
-Kitab Abu Amr Uthman ibn Abd al-Rahman ibn al-Salah al-Shahrazuri (577–643 H) tentang ilmu hadis. Ia menyebutkan dalam khotbahnya bahwa ilmu hadis dulunya besar, tetapi rakyatnya menjadi kelompok kecil yang tidak peduli untuk mendengarnya lebih dari yang tertulis. Ia menulis buku "Mengetahui Jenis-Jenis Ilmu Hadis" untuk mengungkap masalahnya dan mengumpulkan fragmen ilmunya. {cite:muqaddima-ibn-salah-itr p. 5} {cite:muqaddima-ibn-salah-itr p. 6}
+This is the book on the hadith sciences by Abu Amr Uthman ibn Abd al-Rahman ibn al-Salah al-Shahrazuri (577–643 AH). In his preface he writes that the study of hadith had once been great. Its people had since become a small band who, in receiving it, cared for little more than hearing it, and in recording it for little more than writing it down. So he wrote *Ma'rifat Anwa' Ilm al-Hadith* to clear up its difficulties and gather its scattered sciences. {cite:muqaddima-ibn-salah-itr p. 5} {cite:muqaddima-ibn-salah-itr p. 6}
 
-## Enam Puluh Lima Spesies
-Pada awalnya, ia mencantumkan jenis-jenisnya: pertama, mengetahui yang otentik (otentik), lalu Hasan, kemudian lemah, kemudian Musnad, yang terhubung, marfu' (marfu'), yang terhenti, yang terputus, yang tak terlihat, yang terputus, yang terputus, mu'addil, tadli, yang ganjil, dan yang ditolak. Kemudian ia melanjutkan dengan deskripsi siapa yang menerima narasinya dan siapa yang menolaknya, bagaimana mendengarkan hadis, jenis otorisasi, cara menulis dan memverifikasi hadits, lalu pengetahuan para narator; dan akhirnya, yang ke-enam puluh lima: mengetahui tanah air dan tanah para narator. Ia mengatakan bahwa ini bukanlah hal terakhir yang mungkin, karena dapat didiversifikasi ke berbagai tingkat, karena kondisi narator dan ketentuan teks sangat banyak. {cite:muqaddima-ibn-salah-itr p. 7} {cite:muqaddima-ibn-salah-itr p. 8}
+## The sixty-five types
+He opens with an index of the types:
+- first the knowledge of the sound (sahih), then the good (hasan), then the weak;
+- then the supported, the connected, the raised, the stopped, the cut-off, the hurried (mursal), the broken and the problematic chains (mu'dal), concealment (tadlis), the anomalous and the denounced;
+- then the qualities of those whose transmission is accepted or rejected, how hadith is heard and the kinds of licence (ijaza), and the writing and checking of hadith;
+- then the knowledge of transmitters.
 
-## Definisi Benar
-Hadis otentik didefinisikan sebagai hadis musnad yang rantainya terhubung dengan transmisi hadis yang benar dan tepat dari yang benar ke akhir, dan itu bukan anomali maupun masuk akal. Ia mengatakan bahwa dalam deskripsi ini ada kehati-hatian terhadap pengirim dan yang terputus, yang bermasalah, yang anomali, yang anomali, apa yang mengandung cacat definitif, dan apa yang dimiliki narator adalah jenis kritik. {cite:muqaddima-ibn-salah-itr p. 11} {cite:muqaddima-ibn-salah-itr p. 12} Editor menyebutkan bahwa pihak lain, seperti Al-Nawawi, memilih untuk menghilangkan kata "musnad" dari definisi karena aturan tentang keaslian berlaku untuk nominatif dan hal-hal lainnya. {cite:muqaddima-ibn-salah-itr p. 11}
+The sixty-fifth and last is the homelands and towns of transmitters. That, he says, is not the last possible type, for the subject can be divided without limit, since the states of transmitters and of texts are beyond counting. {cite:muqaddima-ibn-salah-itr p. 7} {cite:muqaddima-ibn-salah-itr p. 8}
 
-Dalam Al-Hasan, ia mengutip definisi Al-Khattabi: apa yang diketahui oleh naratornya dan siapa naratornya menjadi terkenal. Definisi Al-Tirmidhi adalah rantainya tidak boleh dituduh berbohong, tidak boleh dianggap anomali, atau diceritakan dari sumber lain seperti itu. Kemudian ia berkata: Semua ini dianggap sebagai bukti yang jelas dan tidak menyembuhkan keseriusannya. Tidak ada yang membedakan Al-Tirmidhi dan Al-Khattabi yang membedakan Al-Hasan dari yang otentik. {cite:muqaddima-ibn-salah-itr p. 29} {cite:muqaddima-ibn-salah-itr p. 30}
+## The definition of the sound hadith
+He defines the sound hadith as a supported hadith whose chain is connected, through upright and precise transmitters on the authority of upright and precise transmitters, to its end, and which is neither anomalous nor defective. These qualities, he says, exclude:
+- the hurried, broken and problematic chains;
+- the anomalous;
+- reports with a damaging hidden defect;
+- reports whose transmitter has some flaw.
+{cite:muqaddima-ibn-salah-itr p. 11} {cite:muqaddima-ibn-salah-itr p. 12}
 
-## Edisi yang Terkenal Karena Hal Ini
-- Ia percaya bahwa pada zamannya, mustahil menentukan rantai otentik secara independen hanya dengan mempertimbangkan rantai transmisi, dan bahwa masalah tersebut bergantung pada apa yang dinyatakan para imam dalam karya mereka yang dapat diandalkan; ia tidak setuju dalam hal ini (lihat [[question/tashih-al-hadith-fi-al-usur-al-mutaakhkhira|Isu koreksi untuk siswa yang terlambat]]). {cite:muqaddima-ibn-salah-itr p. 16} {cite:muqaddima-ibn-salah-itr p. 17}
-- Kategori Sahih dibagi menjadi tujuh kategori, yang tertinggi adalah apa yang disepakati oleh Al-Bukhari dan Muslim, dan mereka menetapkan bahwa kategori ini menentukan keasliannya; dan juga ada perbedaan pendapat mengenai hal ini (lihat [[question/ifadat-ma-ittafaqa-alayhi-al-shaykhan-al-qat|Masalah pemberian pernyataan yang disepakati dari pemotong]]). {cite:muqaddima-ibn-salah-itr p. 27} {cite:muqaddima-ibn-salah-itr p. 28}
-- Dalam 'Ma'rifat al-Sahabah,' disebutkan bahwa sudah diketahui dari metode para ulama hadis bahwa setiap Muslim yang melihat Nabi adalah salah satu Sahabat, dan semua Sahabat memiliki ciri khas: mereka tidak dipertanyakan tentang keadilan siapa pun (lihat [[concept/adalat-al-sahaba|Keadilan Para Sahabat]]). {cite:muqaddima-ibn-salah-itr p. 293} {cite:muqaddima-ibn-salah-itr p. 294}
+The editor notes that others, such as al-Nawawi, preferred to drop the word "supported" (musnad) from the definition. The judgement of soundness is applied both to reports traced to the Prophet and to others. {cite:muqaddima-ibn-salah-itr p. 11}
 
-## Kesimpulan
-Tipe ke-enam puluh lima diakhiri dengan hadits yang diceritakan beserta rantai transmisinya, termasuk apa yang ia bacakan di Nishapur kepada Abu al-Hasan al-Mu'ayyad ibn Muhammad ibn Ali al-Muqri' suatu kali di makam Muslim ibn al-Hajjaj, memperingatkan tentang kota-kota yang naratornya adalah Basran, Baghdadi, dan Nishapuris, mengikuti contoh penguasa Abu Abdullah. {cite:muqaddima-ibn-salah-itr p. 405} {cite:muqaddima-ibn-salah-itr p. 406} {cite:muqaddima-ibn-salah-itr p. 407}
+On the good hadith he quotes two definitions:
+- al-Khattabi: a report whose origin is known and whose men are well known;
+- al-Tirmidhi: no one in the chain is accused of lying, it is not anomalous, and it is transmitted by more than one route.
 
-## Edisi bekas
-Edisi Nur al-Din 'Attar, dengan verifikasi dan penjelasannya di margin, dibandingkan dengan salinan yang ditandai dengan 'A', 'A', dan 'Q'. {cite:muqaddima-ibn-salah-itr p. 3} {cite:muqaddima-ibn-salah-itr p. 5}
+He then says: all this is unclear and does not satisfy, and nothing in what al-Tirmidhi and al-Khattabi say separates the good from the sound. {cite:muqaddima-ibn-salah-itr p. 29} {cite:muqaddima-ibn-salah-itr p. 30}
+
+## Positions he is known for
+- **Independent authentication.** He held that in his age independent recognition of the sound by examining chains had become impracticable. The matter had come to rest on what the imams stated in their recognised works. Others disagreed (see [[question/tashih-al-hadith-fi-al-usur-al-mutaakhkhira|the question of authentication by later scholars]]). {cite:muqaddima-ibn-salah-itr p. 16} {cite:muqaddima-ibn-salah-itr p. 17}
+- **The two Sahihs.** He divided the sound into seven classes, the highest being what al-Bukhari and Muslim agree on, and held that this class is certainly sound. Here too he was opposed (see [[question/ifadat-ma-ittafaqa-alayhi-al-shaykhan-al-qat|the question of certainty for the agreed hadith]]). {cite:muqaddima-ibn-salah-itr p. 27} {cite:muqaddima-ibn-salah-itr p. 28}
+- **The Companions.** He states that the hadith scholars' known practice counts every Muslim who saw the Prophet as a Companion. He adds that the Companions as a whole share one distinction: no one's uprightness among them is questioned (see [[concept/adalat-al-sahaba|the uprightness of the Companions]]). {cite:muqaddima-ibn-salah-itr p. 293} {cite:muqaddima-ibn-salah-itr p. 294}
+
+## The close
+He ends the sixty-fifth type with hadith he transmits through his own chains, following the example of al-Hakim Abu Abd Allah. One of them he read at Nishapur to Abu al-Hasan al-Mu'ayyad ibn Muhammad ibn Ali al-Muqri, once at the head of the grave of Muslim ibn al-Hajjaj. For each chain he names the towns of its transmitters: men of Basra, Baghdad and Nishapur. {cite:muqaddima-ibn-salah-itr p. 405} {cite:muqaddima-ibn-salah-itr p. 406} {cite:muqaddima-ibn-salah-itr p. 407}
+
+## The edition used
+The edition used is Nur al-Din Itr's, with his commentary in the footnotes, collated with manuscripts marked 'آ', 'ع' and 'ق'. {cite:muqaddima-ibn-salah-itr p. 3} {cite:muqaddima-ibn-salah-itr p. 5}

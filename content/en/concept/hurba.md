@@ -2,18 +2,17 @@
 id: concept/hurba
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/hurba.md}
+translators: [ai]
 ---
 
 ## Nature
-Buku ini memberinya nama lain yang berasal dari Yunani, tetapi dibiarkan di sini. Itu adalah biji segitiga yang menyerupai tombak, dengan daun segitiga yang menyerupai daun tanaman lain yang juga disebut dalam bahasa Yunani. {cite:canon-ibn-sina-print-v1 p.488}
+The book gives it another name of Greek origin, left out here. It is a three-cornered seed like a spear, with a three-cornered leaf like that of another plant the book names in Greek, also left out. {cite:canon-ibn-sina-print-v1 p.488}
 
 ## Temperament
-Tipe taman memiliki sedikit panas; tipe liar adalah panas tingkat dua. {cite:canon-ibn-sina-print-v1 p.488}
+The garden kind has little heat; the wild kind is hot in the second degree. {cite:canon-ibn-sina-print-v1 p.488}
 
 ## Uses by organ
-Luka dan tukak lambung: Herbal segarnya menyembuhkan luka. {cite:canon-ibn-sina-print-v1 p.488}
-Organ pencernaan: Cangkangnya yang dilapisi cuka pada limpa, dan daun kering yang diminumnya, dikatakan dapat mengobati limpa. {cite:canon-ibn-sina-print-v1 p.488}
-Entri yang diberi label didedikasikan untuk penilaian pendiri: buku tersebut mengatakan bahwa itu meningkatkan aliran, terutama daun, dan tidak menjelaskan apakah itu merujuk pada urine atau menstruasi. {cite:canon-ibn-sina-print-v1 p.488}
+Wounds and ulcers: its fresh herb heals wounds. {cite:canon-ibn-sina-print-v1 p.488}
+Organs of digestion: its husk with vinegar on the spleen, and its dried leaf drunk, is said to cure the spleen. {cite:canon-ibn-sina-print-v1 p.488}
+Labelled listing, set aside for the founder's ruling: the book says it promotes flow, especially its leaf, and does not say whether urine or menses is meant. {cite:canon-ibn-sina-print-v1 p.488}
 

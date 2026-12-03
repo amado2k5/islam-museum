@@ -2,16 +2,15 @@
 id: person/waki-ibn-abi-sud
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/waki-ibn-abi-sud.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Al-Waki bin Abi Saud Al-Tamimi, disebutkan oleh Al-Baldhuri dalam Futuh al-Buldan {cite:futuh-buldan-maarif-1407}.
+Waki' ibn Abi Sud al-Tamimi, mentioned by al-Baladhuri in Futuh al-Buldan {cite:futuh-buldan-maarif-1407}.
 
-## Di Basra
-Al-Baldhuri menceritakan bahwa ia menulis kepada Uday ibn Artat ketika ia berkonsultasi dengan masyarakat Basra tentang penggalian sungai. Ia mengatakan bahwa jika sungai tidak digali untuk mereka, Basra tidak akan menjadi rumah mereka {cite:futuh-buldan-maarif-1407}.
+## In Basra
+al-Baladhuri reports that he wrote to Adi ibn Artat when he consulted the people of Basra about digging a river. He told him that if he did not dig them a river, Basra would not be a home for them {cite:futuh-buldan-maarif-1407}.
 
-## Di Khorasan
-Ia berada di atas Banu Tamim di Khorasan, dan Qutaybah mengusirnya dari mereka. Kitab tersebut menyebutkan bahwa ketika Qutaybah membunuh Banu Atham, ia mengatakan ia tidak akan berdoa kepada tuan yang tidak marah untuk mereka, dan doa itu tidak membuatnya marah {cite:futuh-buldan-maarif-1407}.
+## In Khurasan
+He was over the Banu Tamim in Khurasan, and Qutayba removed him from them. The book reports that when Qutayba killed the Banu al-Ahtham, he said that he would not pray to a lord who was not angry on their behalf, and that the prayer was missed by him {cite:futuh-buldan-maarif-1407}.
 
-Ini adalah laporan Al-Baldouri, dan sumber tambahan diperlukan untuk menentukan makna dan konteksnya.
+These are al-Baladhuri's reports, and they need an additional source to establish their meaning and context.

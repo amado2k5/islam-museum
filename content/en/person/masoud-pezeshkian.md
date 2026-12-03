@@ -2,25 +2,24 @@
 id: person/masoud-pezeshkian
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/masoud-pezeshkian.md}
+translators: []
 ---
-# Masoud Bezeshkian
+# Masoud Pezeshkian
 
-Masoud Pezeshkian (lahir 29 September 1954) adalah seorang politikus dan dokter Iran, Presiden Iran sejak 28 Juli 2024. Ia pernah menjadi ahli bedah jantung, Menteri Kesehatan dari tahun 2001 hingga 2005, dan menjadi wakil untuk Tabriz di parlemen enam belas tahun sebelum terpilih. Artikel-artikel dalam bahasa Inggris dan Persia juga menceritakan kembali perkara. {cite:wikipedia-pezeshkian-en} {cite:wikipedia-pezeshkian-fa}
+Masoud Pezeshkian (born 29 September 1954) is an Iranian politician and physician who has served as president of Iran since 28 July 2024. A cardiac surgeon by training, he was minister of health from 2001 to 2005 and represented Tabriz in the Majlis for sixteen years before his election, as the English and Persian articles recount. {cite:wikipedia-pezeshkian-en} {cite:wikipedia-pezeshkian-fa}
 
-## Kehidupan dan Karier Awal
+## Early life and career
 
-Ia lahir di Mahabad, Provinsi Azerbaijan Barat, dari ayah Azerbaijan dan ibu Kurdi. Ia bertugas sebagai paramedis dalam Perang Iran-Irak, dan berlatih bedah umum dan jantung di Tabriz dan Teheran. Artikel berbahasa Inggris menggambarkan religiusitasnya secara pribadi: Ia adalah guru Al-Quran dan pembaca Nahj al-Balagha, kumpulan khotbah Ali. {cite:wikipedia-pezeshkian-en} {cite:wikidata-pezeshkian}
+He was born at Mahabad in West Azerbaijan province, of an Iranian Azerbaijani father and a Kurdish mother, served as a medic in the Iran–Iraq War, and trained in general and cardiac surgery at Tabriz and Tehran. The English article describes his public devotion in personal terms: he is a teacher of the Quran and a reciter of Nahj al-balagha, the collection of Ali's sermons. {cite:wikipedia-pezeshkian-en} {cite:wikidata-pezeshkian}
 
-## Masa jabatannya sebagai presiden
+## Accession to the presidency
 
-Presiden Ebrahim Raisi meninggal dalam kecelakaan helikopter pada 19 Mei 2024. Kotak artikel dalam bahasa Inggris memberikan Raisi uang muka kepada Pezeshkian, tetapi teksnya secara eksplisit menyatakan bahwa Mohammad Mokhber bertindak sebagai presiden sementara antara kematian Raisi dan pelantikan Pezeshkian: Pezeshkian memenangkan pemilihan awal pada Juli 2024 dan dilantik pada 28 Juli 2024, setelah masa perwakilan, sehingga catatan ini menyebutkan suksesi dalam teks ini tanpa hubungan suksesi langsung. Artikel yang sama mencatat bahwa setelah pembunuhan Ali Khamenei, ia duduk di Dewan Kepemimpinan Sementara dari 1 hingga 8 Maret 2026, hingga Mojtaba Khamenei terpilih sebagai Pemimpin Tertinggi. {cite:wikipedia-pezeshkian-en}
+President Ebrahim Raisi died in a helicopter crash on 19 May 2024. The English article's infobox names Raisi as Pezeshkian's predecessor, but its text states expressly that "Mohammad Mokhber served as acting president between Raisi's death and Pezeshkian's inauguration": Pezeshkian won the snap election of July 2024 and was inaugurated on 28 July 2024 after an acting interlude, and the record therefore states the succession in this prose rather than as a direct successor relation. The same article records that after the assassination of Ali Khamenei he sat on the Interim Leadership Council of 1–8 March 2026, until Mojtaba Khamenei was elected Supreme Leader. {cite:wikipedia-pezeshkian-en}
 
 ## Religion
 
-Ia mencatat agamanya tanpa diketahui: tidak ada teks dalam versi mana pun yang menyebutnya sebagai pribadi yang berafiliasi. Artikel berbahasa Inggris menggambarkan pengajarannya tentang Al-Qur'an dan pembacaan Nahj al-Balagha, yang Anda sebut "teks fundamental di antara Muslim Syiah," yang menggambarkan kitab dan praktik devosinya — buku itu tidak menjadi saksi tentang sekolahnya, dan praktik publiknya bukanlah kesaksian. Baik versi Arab maupun Urdu memuat paragraf yang sama. Satu-satunya kesaksian cabang di mana pun terorganisir: mereka menyimpan Wikidata untuk Syiah Dua Belas dan Syiah secara umum bersama — satu keluarga terorganisir tanpa dua teks terpisah — sehingga disimpan di sini tanpa nilai yang tercatat. {cite:wikipedia-pezeshkian-en} {cite:wikipedia-pezeshkian-ar} {cite:wikidata-pezeshkian}
+His faith is recorded as unknown. No text in any edition names an affiliation for him personally. The English article's account of his Quran teaching and his recitation of Nahj al-balagha, which it calls "a key text for Shia Muslims", describes the book and his devotional practice — it does not attest his school, and public practice is not an attestation. The Arabic and Urdu texts carry the same passage. The only branch attestation anywhere is structured: Wikidata carries both Twelver Shi'ism and Shia Islam in general — one structured family, short of two independent texts — and it is preserved here without a recorded value. {cite:wikipedia-pezeshkian-en} {cite:wikipedia-pezeshkian-ar} {cite:wikidata-pezeshkian}
 
-## Referensi
-- Sumber-sumber yang disebutkan di atas, yang tercatat dalam `data/source/`.
-- Terjemahan dan penyuntingan selanjutnya dari artikel memerlukan tinjauan berkala dengan tanggal pembaruan yang jelas.
+## Sources
+- The defined source entities cited above, recorded in `data/source/`.
+- Revisions of this article must be dated, and must name the source that changed each fact.

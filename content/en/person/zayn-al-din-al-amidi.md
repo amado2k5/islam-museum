@@ -2,10 +2,9 @@
 id: person/zayn-al-din-al-amidi
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/zayn-al-din-al-amidi.md}
+translators: ["Devin (SWE-2 Medium), draft translation"]
 ---
-## Ringkasan
-Ali ibn Ahmad ibn Yusuf ibn al-Khidr, Zayn al-Din al-Amidi: Yang pertama membuat surat Tarza, berasal dari Amad (Diyarbakir), yang tinggal di Baghdad dan meninggal di sana pada tahun 714 H (1314 M). Ia adalah salah satu Hanbal terkemuka dalam bidang hukum, kebenaran, kejujuran, dan bermartabat. {cite:al-aalam v.4 p.257}
+## Overview
+Ali ibn Ahmad ibn Yusuf ibn al-Khidr, Zayn al-Din al-Amidi, was the first to make the 'marking letters' (al-huruf al-tariza); of Amid (Diyarbakir) by origin, he lived at Baghdad and died there in 714 AH (1314 CE), one of the chief Hanbalis in fiqh, piety, honesty and presence. {cite:al-aalam v.4 p.257}
 
-Ia buta saat kecil dan merupakan tanda wawasan tajam, pikiran tajam, dan ekspresi penglihatan. Ia fasih dalam banyak bahasa termasuk Persia, Turki, Mongolia, dan Romawi. Ia menguasai perdagangan dengan melempar dan mengumpulkan banyak bahasa. Saat membeli buku, ia akan menggulung selembar kertas dan membuat satu atau lebih huruf alfabet untuk menghitung harga buku berdasarkan jumlah kalimat, menempelkannya di tepi sampul buku, dan meletakkan selembar di atasnya untuk mengamankannya. Jika harganya tidak ada, ia akan menyentuh huruf kertas dan mengenalinya. Ia menulis dua buku, termasuk "Permata Wawasan dalam Ilmu Ekspresi." {cite:al-aalam v.4 p.257}
+Blind from childhood, he was a marvel of discernment, sharpness of mind and dream-interpretation, and knew many languages including Persian, Turkish, Mongol and Greek. He traded in books and amassed many; whenever he bought a book he would twist a paper into one or more alphabet letters for the price in abjad reckoning, paste it at the book's edge under a fixing leaf, and when the price slipped his mind he would touch the paper letters and recall it. He wrote books including Jawahir al-Tabsir fi 'Ilm al-Ta'bir. {cite:al-aalam v.4 p.257}

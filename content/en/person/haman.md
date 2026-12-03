@@ -2,16 +2,15 @@
 id: person/haman
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/haman.md}
+translators: []
 ---
-## Ringkasan
-Sheikh Haman menggambarkannya sebagai sosok berbahaya yang disebut enam kali dalam Al-Quran, dan bahwa dia adalah lengan kanan Firaun. Dia berkata: Berapa banyak Haman dalam sejarah kuno dan modern ⁦(needs_source: عدد المرات كما قاله الشيخ)⁩. {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep28 00:01:30} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep28 00:02:00}
+## Summary
+The Sheikh describes Haman as a dangerous figure mentioned six times in the Qur'an, Pharaoh's right hand, and says: how many Hamans there are in ancient and modern history (needs_source: the count as the Sheikh gives it). {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep28 00:01:30} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep28 00:02:00}
 
-## Novel Sheikh tentang Hieroglif
-Ia mengatakan bahwa ketika ia melihat kitab suci sebelum Al-Quran, ia tidak menemukan penyebutan Hamann dalam Taurat maupun dalam Alkitab. {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep28 00:02:00} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep28 00:02:30} Diceritakan bahwa Champollion datang bersama kampanye Prancis ke Mesir, dan bahwa Batu Rosetta, yang disimpan di British Museum dan Museum Mesir, sebagian ditulis dalam bahasa Yunani dan sebagian dalam hieroglif. Ketika huruf-huruf hieroglif dihapus, ditemukan di antara para menteri pada masa Musa bahwa Haman adalah Menteri Kastil dan Konstruksi, yang berarti 'Menteri Konstruksi,' yang mengaitkan ini dengan perintah Firaun kepada Haman untuk membangun monumen untuknya. {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep28 00:02:30} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep28 00:03:00} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep28 00:03:30} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep28 00:04:00} Ia percaya bahwa Al-Qur'an adalah firman Tuhan, dan mengatakan bahwa arkeolog Eropa memeluk Islam karena hal itu. {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep28 00:04:00} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep28 00:04:30}
+## The Sheikh's account of the hieroglyphs
+He says that when he studied the scriptures before the Qur'an he found no mention of Haman in the Torah or the Gospel. {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep28 00:02:00} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep28 00:02:30} He relates that Champollion came to Egypt with the French expedition, and that the Rosetta Stone, kept in his account in the British Museum and the Egyptian Museum, is partly in Greek and partly in hieroglyphs; once the hieroglyphic letters were deciphered, it was found among Pharaoh's ministers in Musa's time that Haman was minister of fortresses and building works, a 'minister of construction', which he links to Pharaoh's order to Haman to build him a tower. {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep28 00:02:30} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep28 00:03:00} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep28 00:03:30} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep28 00:04:00} He holds that this proves decisively that the Qur'an is God's word, and says European archaeologists embraced Islam because of it. {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep28 00:04:00} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep28 00:04:30}
 
 :::perspectives
-- **Pendapat Pembicara:** Membaca hieroglif mengungkapkan bahwa Haman adalah menteri pembangunan Firaun, yang merupakan bukti bahwa Al-Qur'an adalah firman Tuhan. {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep28 00:03:30} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep28 00:04:00}
-- **Opini Akademis:** Belum didokumentasikan dengan sumber.
+- **Speaker's view:** the reading of the hieroglyphs showed that Haman was Pharaoh's minister of building works, which proves the Qur'an is God's word. {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep28 00:03:30} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep28 00:04:00}
+- **Academic view:** not yet sourced.
 :::

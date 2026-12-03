@@ -2,27 +2,26 @@
 id: person/ghazi-muhammad
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ghazi-muhammad.md}
+translators: []
 ---
 
-# Ghazi Mohamed Al-Ghimrawi
+# Ghazi Muhammad
 
-Ghazi Muhammad bin Ismail al-Ghimrawi (1795 – 17/29 Oktober 1832), yang dikenal dalam sumber Rusia sebagai Qazi Mullah, adalah seorang ulama Dagestan dan Sufi Naqshbandi yang menjabat sebagai imam pertama Dagestan dan Chechnya dari tahun 1829 hingga 1832 serta memimpin perlawanan bersenjata terhadap ekspansi Rusia hingga kematiannya dalam pertempuran {cite:wikipedia-ghazi-muhammad-en}.
+Ghazi Muhammad ibn Ismail al-Gimrawi (1795 – 17/29 October 1832), called Kazi-Mulla in Russian sources, was a Dagestani scholar and Naqshbandi Sufi who served as the first Imam of Dagestan and Chechnya from 1829 to 1832 and led the armed resistance to Russian expansion until his death in battle {cite:wikipedia-ghazi-muhammad-en}.
 
-## Pendidikan dan Naqshbandi
+## Education and the Naqshbandiyya
 
-Ia lahir di Gemri dan mempelajari bahasa Arab serta Al-Qur'an dalam Qaranai serta sejumlah ulama Dagestan {cite:wikipedia-ghazi-muhammad-en}. Pada tahun 1825, Ghazi pergi ke Qomuk dan menjadi anggota setia ordo Naqshbandi. Ia belajar di bawah bimbingan sheikh Jamal al-Din al-Ghazi Gomouqi dan kemudian di bawah bimbingan spiritual Muhammad al-Yaraghi, yang menikahkannya dengan putrinya dan, menurut beberapa sumber, memberinya gelar Sheikh dan ijazah dalam penerimaan anggota baru {cite:wikipedia-ghazi-muhammad-en}. Artikel Rusia mencatat masuknya ia ke dalam ordo Naqshbandi melalui Jamal al-Din {cite:wikipedia-ghazi-muhammad-ru}. Dia juga mengenal sahabat dekatnya Shlama sebagai profesor itu sendiri. {cite:wikipedia-ghazi-muhammad-en}.
+Born at Gimry, he studied Arabic and the Qur'an at Karanay and under several Dagestani ulama {cite:wikipedia-ghazi-muhammad-en}. In 1825 he went to Gazi-Kumukh, became a dedicated member of the Naqshbandi order, and studied under its sheikh Jamal al-Din al-Ghazi-Ghumuqi and then under the latter's murshid Muhammad al-Yaraghi, who gave him a daughter in marriage and, according to some sources, the title of sheikh and ijaza to initiate members {cite:wikipedia-ghazi-muhammad-en}. The Russian article independently records that he entered the Naqshbandi tariqa under Jamal al-Din {cite:wikipedia-ghazi-muhammad-ru}. He introduced his close friend Shamil to the same teacher {cite:wikipedia-ghazi-muhammad-en}.
 
-## Imamate dan Kematian
+## Imamate and death
 
-Sebagai seorang rohaniwan dan hakim di Guimari, ia memimpin kampanye untuk menggantikan hukum adat dengan Syariah, dan berhasil memenangkan Guimari serta federasi tetangga dalam programnya pada tahun 1826–1827 {cite:wikipedia-ghazi-muhammad-en}. Ia mendeklarasikan imam pada akhir 1829, mengumumkan invasi terhadap Rusia pada 1830, dan mencapai puncaknya pada 1831 dengan menguasai sebagian besar Chechnya dan Dagestan {cite:wikipedia-ghazi-muhammad-en}. Setelah mengalami kemunduran yang semakin parah, ia dikepung di Guimari dan tewas pada 17 (29) Oktober 1832. Dikatakan bahwa ia melompat ke atas tombak Rusia; ia adalah Shamal, terluka, dan salah satu dari hanya dua yang selamat {cite:wikipedia-ghazi-muhammad-en}. Ia digantikan dalam beberapa hari oleh wakilnya Hamza Bey {cite:wikipedia-ghazi-muhammad-en}.
+As mullah and qadi of Gimry he campaigned to replace customary law (adat) with sharia, winning Gimry and the neighbouring confederations to his programme in 1826–1827 {cite:wikipedia-ghazi-muhammad-en}. Proclaimed imam in late 1829, he declared ghazavat against the Russians in 1830 and at his peak in 1831 held most of Chechnya and Dagestan {cite:wikipedia-ghazi-muhammad-en}. After mounting setbacks he was trapped at Gimry and killed on 17 (29) October 1832, leaping, it is said, onto the Russian bayonets; Shamil, wounded, was one of only two survivors {cite:wikipedia-ghazi-muhammad-en}. He was succeeded within days by his deputy Hamzat Bek {cite:wikipedia-ghazi-muhammad-en}.
 
-## Agama
+## Faith
 
-Dua teks independen membuktikan afiliasi pribadi Ghazi Muhammad al-Naqshbandi — The English Essay Novel of His Membership, Discipleship, and Permission to the Sheikhdom {cite:wikipedia-ghazi-muhammad-en} Artikel Rusia tersebut mencatat masuknya ia ke ordo melalui Jamal al-Din {cite:wikipedia-ghazi-muhammad-ru}, dan artikel berbahasa Arab menambahkan bahwa Al-Yaragi adalah pemandunya {cite:wikipedia-ghazi-muhammad-ar}. Oleh karena itu, bidang agamanya dicatat sebagai 'Sufi' seperti yang terdokumentasi, dan keanggotaannya dalam tarekat Naqshbandi ditulis sebagai 'hubungan'. Tidak ada bidang sektarian yang tercatat: 'Islam Sunni' dalam infobox artikel bahasa Inggris dan Arab adalah satu keluarga, dan nilai Wikidata adalah 'Islam' secara umum {cite:wikidata-ghazi-muhammad}; dan bahwa ia lebih memilih aturan mazhab Shafi'i {cite:wikipedia-ghazi-muhammad-en} Ia menjelaskan hukum yang ia terapkan, bukan teks sekunder yang menyebutkan doktrinnya.
+Two independent texts attest Ghazi Muhammad's Naqshbandi affiliation personally — the English article's account of his membership, discipleship and sheikh-permission {cite:wikipedia-ghazi-muhammad-en} and the Russian article's record of his entering the tariqa under Jamal al-Din {cite:wikipedia-ghazi-muhammad-ru}, with the Arabic article adding that al-Yaraghi was his murshid {cite:wikipedia-ghazi-muhammad-ar}. His faith segment is therefore recorded as sufi, documented, and his membership of the Naqshbandiyya is written as a relation. No madhhab segment is recorded: the "Sunni Islam" of the English and Arabic infoboxes is one family and Wikidata's value is Islam in general {cite:wikidata-ghazi-muhammad}; that he favoured the legal norms of the Shafi'i school {cite:wikipedia-ghazi-muhammad-en} states the law he enforced, not a second text naming his own madhhab.
 
 ## Sources
 
-- Entitas dari sumber yang didefinisikan di atas, terdaftar di `data/source/`.
-- Revisi artikel ini harus diberi tanggal dan menyebutkan sumber yang mengubah setiap insiden.
+- The defined source entities cited above, recorded in `data/source/`.
+- Revisions of this article must be dated, and must name the source that changed each fact.

@@ -2,14 +2,13 @@
 id: person/al-numan-ibn-jabala-al-tanukhi
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-numan-ibn-jabala-al-tanukhi.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Al-Nu'man ibn Jabala al-Tanukhi, pembawa panji Tanukh dan Bahra dalam pasukan Muawiya di Siffin. {cite:muruj-al-dhahab p. 676}
+Al-Nu'man ibn Jabala al-Tanukhi, bearer of the banner of Tanukh and Bahra' in the army of Mu'awiya at Siffin. {cite:muruj-al-dhahab p. 676}
 
-## Jawabannya kepada Muawiya
-Al-Mas'udi menceritakan bahwa ketika pembunuhan di antara rakyat Suriah menjadi berkepanjangan, Muawiya menanggapi dengan sebuah pepatah yang terkenal. Ia mengatakan ia menasihatinya atas nama sendiri, lebih memilih kepemilikan daripada agamanya, dan menyerahkan pedoman yang benar kepada keinginannya sendiri, meskipun ia mengetahuinya. Ia mengatakan mereka akan berperang untuk mendapatkan buah ara dan zaitun di Ghouta, karena mereka kehilangan buah dan sungai Surga. Kemudian ia melanjutkan perang. {cite:muruj-al-dhahab p. 676}
+## His answer to Mu'awiya
+Al-Mas'udi relates that when the killing lengthened among the people of Syria, Mu'awiya answered with a well-known saying. In it he said that he advised him about himself, preferred his kingship over his religion, and left right guidance for his desire though he knew it. He said they would fight for the figs and olives of Ghuta, since they had been deprived of the fruits and rivers of Paradise. Then he pressed on to war. {cite:muruj-al-dhahab p. 676}
 
-## Catatan untuk Peneliti
-- Laporan ini hanya disampaikan oleh Al-Masoudi dalam pernyataan, dan tidak ada teks lain yang mendukungnya; laporan ini memerlukan sumber tambahan.
+## Notes for researchers
+- The report is given by al-Mas'udi alone in the data, and no other text supports it; it needs an additional source.

@@ -2,24 +2,30 @@
 id: concept/iznik-pottery
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/iznik-pottery.md}
+translators: ["Claude Code (OCR-harvest worker I), claude-opus-5-5"]
+status:
+  review: published
+provenance:
+  generated_by: "Claude Code (OCR-harvest worker I)"
+  model: claude-opus-5-5
+  run: ocr-harvest-2026-11-04
+  source: "source/hobson-guide-islamic-pottery-near-east-1932 scan pp. 130–137"
+  translator_of: content/ar/concept/iznik-pottery.md
 ---
-## Ringkasan
-R. L. Hobson menggambarkan gaya baru yang luar biasa dalam dekorasi keramik yang muncul di Kekaisaran Ottoman sekitar pertengahan abad ke-16, terutama desain berani bunga alami, setelah keramik Turki sebelumnya yang didominasi oleh arabesque dan bunga yang diberikan yang dipengaruhi oleh porselen Tiongkok. {cite:hobson-guide-islamic-pottery-near-east-1932 p. 130}
+## Summary
+R. L. Hobson describes a new and striking style of pottery decoration that developed in the Ottoman lands towards the middle of the sixteenth century, marked by bold designs of naturalistic flowers, after an earlier Turkish ware dominated by arabesques and stylised flowers influenced by Chinese porcelain. {cite:hobson-guide-islamic-pottery-near-east-1932 p. 130}
 
-## Tiga kelompoknya
-- **Pertama**: Merah tomat mengkilap dengan garis biru, hijau, turquoise, dan hitam, bunga alami yang dikenal sebagai mawar, cengkeh, tulip, spike, dan lainnya, bersama dengan pohon cemara yang tidak berukuran dan daun berbulu. {cite:hobson-guide-islamic-pottery-near-east-1932 p. 130} Warna merah ini terbuat dari tanah liat yang disebut 'Banteng Armenia', dan lapisan tebal ditempatkan. {cite:hobson-guide-islamic-pottery-near-east-1932 p. 136} {cite:hobson-guide-islamic-pottery-near-east-1932 p. 137}
-- **Kedua**: Lama dikenal sebagai "porselen Damask," di mana ungu mangan menggantikan merah, dan hijau berwarna sage. {cite:hobson-guide-islamic-pottery-near-east-1932 p. 130} {cite:hobson-guide-islamic-pottery-near-east-1932 p. 131}
-- **Ketiga**: Desain serupa dalam dua nuansa biru. {cite:hobson-guide-islamic-pottery-near-east-1932 p. 131}
+## Three groups
+- **Group I**: a brilliant tomato red with blue, leaf green, turquoise and black outlines, and naturalistic flowers in which the rose, carnation, tulip, hyacinth and others can be recognised, alongside cypress trees out of scale and feathery leaves. {cite:hobson-guide-islamic-pottery-near-east-1932 p. 130} The red is made from a clay called Armenian bole and applied as a thick slip. {cite:hobson-guide-islamic-pottery-near-east-1932 p. 136} {cite:hobson-guide-islamic-pottery-near-east-1932 p. 137}
+- **Group II**: long known as "Damascus ware", with manganese purple in place of the red and a sage or verdigris green. {cite:hobson-guide-islamic-pottery-near-east-1932 p. 130} {cite:hobson-guide-islamic-pottery-near-east-1932 p. 131}
+- **Group III**: similar designs in two shades of blue. {cite:hobson-guide-islamic-pottery-near-east-1932 p. 131}
 
-Adonan pada ketiganya sama: bahan berpasir halus yang dilapisi lapisan putih, dihias lalu ditutupi lapisan silika transparan. {cite:hobson-guide-islamic-pottery-near-east-1932 p. 131}
+The body is the same in all three, a fine-grained sandy material dressed with white slip, painted and covered with a clear siliceous glaze. {cite:hobson-guide-islamic-pottery-near-east-1932 p. 131}
 
-## Isu Rasio
-- Hobson mengatakan nama 'Rhodes' berasal dari potongan-potongan yang ditemukan di Landus Brodus, dan kesalahan itu telah berulang kali terungkap. {cite:hobson-guide-islamic-pottery-near-east-1932 p. 131}
-- Istilah "Damaskus" bertahan hingga tahun 1909, ketika F. R. Martin meragukannya, yang melihat ribuan ubin dari Grup II di Pemandian Brusa dipulihkan oleh Rustam Pasha, dan mengatakan bahwa "hidangan Damaskus" lebih sering rusak di Izznik daripada di tempat lain. {cite:hobson-guide-islamic-pottery-near-east-1932 p. 131} {cite:hobson-guide-islamic-pottery-near-east-1932 p. 132} {cite:hobson-guide-islamic-pottery-near-east-1932 p. 133}
-- Ia mengutip apa yang dilaporkan Megon dan Sakesian dari Gharlakh (1577) mengenai permintaan genteng dari Nicaea, perintah Sultan Murad III pada tahun 1589 kepada hakim Nicaea untuk mempercepat pengiriman genteng untuk sayap baru di Istanbul, dan pernyataan sejarawan Saad al-Din bahwa tanah liat Nicaean menghasilkan wadah yang sulit dibedakan dari porselen. {cite:hobson-guide-islamic-pottery-near-east-1932 p. 132}
-- Dilaporkan dari Uliya Çelebi bahwa bengkel tembikar di kota ini ada selama masa pemerintahan Ahmad Khan selama 300 tahun, kemudian menjadi sembilan toko, dan akhirnya dihancurkan oleh penganiayaan. {cite:hobson-guide-islamic-pottery-near-east-1932 p. 132} {cite:hobson-guide-islamic-pottery-near-east-1932 p. 133}
+## The question of attribution
+- Hobson says the name "Rhodian" arose from pieces found at Lindos on Rhodes and that the fallacy had been exposed many times. {cite:hobson-guide-islamic-pottery-near-east-1932 p. 131}
+- "Damascus ware" went unchallenged until 1909, when F. R. Martin questioned it; Martin had seen thousands of Group II tiles in the baths of Bursa restored by Rustem Pasha and reported more fragments of "Damascus" plates at Iznik than anywhere else. {cite:hobson-guide-islamic-pottery-near-east-1932 p. 131} {cite:hobson-guide-islamic-pottery-near-east-1932 p. 132} {cite:hobson-guide-islamic-pottery-near-east-1932 p. 133}
+- He cites Migeon and Sakisian's quotation of Gerlach (1577) on an order for tiles from Nicaea, Sultan Murad III's order of 1589 to the magistrate of Nicaea to hasten tiles for a new pavilion in Istanbul, and the chronicler Sa'd al-Din's statement that the clay of Nicaea produced vessels hard to tell from Chinese porcelain. {cite:hobson-guide-islamic-pottery-near-east-1932 p. 132}
+- He reports Evliya Çelebi's statement that the town's potters' workshops, three hundred under Ahmad Khan, had shrunk to nine quarters and been ruined by persecutions. {cite:hobson-guide-islamic-pottery-near-east-1932 p. 132} {cite:hobson-guide-islamic-pottery-near-east-1932 p. 133}
 
-Ia menyimpulkan bahwa ketiga jenis tersebut kemungkinan besar dibuat di İznik, tanpa menjadi satu-satunya lokasi, dan lebih tepat disebut semuanya "Turki." {cite:hobson-guide-islamic-pottery-near-east-1932 p. 135} {cite:hobson-guide-islamic-pottery-near-east-1932 p. 136}
+He concludes that all three groups were probably made at Iznik, though not necessarily there alone, and that it is safest to call them all "Turkish". {cite:hobson-guide-islamic-pottery-near-east-1932 p. 135} {cite:hobson-guide-islamic-pottery-near-east-1932 p. 136}

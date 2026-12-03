@@ -2,13 +2,12 @@
 id: event/tripoli-rising-against-normans
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/tripoli-rising-against-normans.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Ketika [[person/roger-of-sicily|Roger Sisilia]] Ambil [[place/tarabulus-gharb|Tripoli]] Di Afrika, ia meninggalkan umat Muslim di bawah pemerintahannya. Ibn Khaldun menceritakan bahwa [[person/abu-yahya-ibn-matruh|Abu Yahya ibn Matrouh]], salah satu bangsawan kota menyerukan para pemimpin untuk menyerang orang Kristen, sehingga mereka memberontak dan membakar mereka. {cite:tarikh-ibn-khaldun-ibar p.1638}
+When [[person/roger-of-sicily|Roger of Sicily]] took [[place/tarabulus-gharb|Tripoli]] in Ifriqiya, he left the Muslims in it under his rule. Ibn Khaldun relates that [[person/abu-yahya-ibn-matruh|Abu Yahya ibn Matruh]], one of the notables of the city, called the leading men to attack the Christians, and they rose against them and burned them. {cite:tarikh-ibn-khaldun-ibar p.1638}
 
-## Setelah Intifada
-Ibn Matrouh tetap menjadi gubernur Tripoli hingga Abd al-Mu'min mengangkatnya pada tahun 555 H, mengirimnya ke sana, dan mengembalikan rakyatnya. {cite:tarikh-ibn-khaldun-ibar p.1638}
+## After the rising
+Ibn Matruh remained governor of Tripoli until Abd al-Mu'min appointed him over it in 555 AH, sending him there and returning its people to it. {cite:tarikh-ibn-khaldun-ibar p.1638}
 
-Tanggalnya perkiraan, sekitar 548 H, dan konversi tersebut diturunkan. Sumber kedua diperlukan untuk tanggal tersebut.
+The date is approximate, around 548 AH, and the conversion is derived. A second source is needed for the date.

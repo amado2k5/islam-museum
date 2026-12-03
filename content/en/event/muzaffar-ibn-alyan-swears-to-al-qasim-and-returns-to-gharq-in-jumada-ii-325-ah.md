@@ -1,13 +1,13 @@
 ---
 id: event/muzaffar-ibn-alyan-swears-to-al-qasim-and-returns-to-gharq-in-jumada-ii-325-ah
 lang: en
-source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/muzaffar-ibn-alyan-swears-to-al-qasim-and-returns-to-gharq-in-jumada-ii-325-ah.md}
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/event/muzaffar-ibn-alyan-swears-to-al-qasim-and-returns-to-gharq-in-jumada-ii-325-ah.md}
 ---
 
 ## Overview
-Muzaffar bin Alyan menghubungi Al-Qasim bin Ahmad, menjanjikan bagiannya atas tanahnya, bersumpah setia kepadanya, lalu kembali ke barat pada hari Sabtu, sekitar pertengahan Jumada al-Thani 325 H.
+Muzaffar ibn Alyan corresponded with al-Qasim ibn Ahmad, promised him a share of his lands, swore allegiance to him, then returned to Gharq on Saturday, around the middle of the month of Jumada II 325 H.
 
 ## Detail
-Kisah tersebut menunjukkan bahwa Ibn al-Dahhak tidak memenuhi kewajibannya kepada Muzaffar ibn 'Alyan. Muzaffar kemudian menghubungi al-Qasim ibn Ahmad, setuju memberinya sebagian tanahnya, bersumpah setia kepadanya, lalu kembali tenggelam pada hari Sabtu, sekitar pertengahan Jumada al-Thani tahun yang sama. al-Qasim kembali berperang pada hari Kamis, dua hari sebelum akhir bulan.
+The account indicates that Ibn al-Dahhak did not honor his commitments to Muzaffar ibn Alyan. Muzaffar then corresponded with al-Qasim ibn Ahmad, agreed to grant him part of his lands, swore allegiance to him, then returned to Gharq on Saturday, around the middle of Jumada II of the same year. Al-Qasim returned to Warwar on Thursday, two days before the end of the month.

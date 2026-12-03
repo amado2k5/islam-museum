@@ -2,14 +2,13 @@
 id: person/harish-al-tunisi
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/harish-al-tunisi.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
 ## Overview
-Harsh, seorang pria dari tentara perbatasan di Tunisia. Al-Baldhuri menyebutkan dalam "Penaklukan Tanah" bahwa ia mengumpulkan pasukan melawan Al-Aghlab ibn Sulaym, gubernur Musa al-Hadi, dan mengepungnya di Kairouan. {cite:futuh-buldan-maarif-1407}
+Harish, a man of the army of the frontier in Tunisia. Al-Baladhuri reports in "The Conquests of the Lands" that he gathered a host against al-Aghlab ibn Salim, the governor of Musa al-Hadi, and besieged him in Kairouan. {cite:futuh-buldan-maarif-1407}
 
-## Akhir dari pengepungan
-Ghlab terkena panah dan tewas, dan Harish beserta pasukannya dikalahkan. Orang-orang Ghalab mengejar mereka selama tiga hari dan membunuh mereka, dan mereka membunuh Harish di tempat yang dikenal sebagai Pasar Minggu. Data museum menunjukkan bahwa salinan asli juga memuat "Nafid" dan "Khareesh," jadi nama yang benar perlu sumber tambahan. {cite:futuh-buldan-maarif-1407}
+## The end of the siege
+Al-Aghlab was struck by an arrow and died, and Harish and his army were routed. Al-Aghlab's men pursued them for three days and killed them, and they killed Harish at a place known as the Sunday Market. The museum's data notes that the original also has "Nafid" and "Khurayish", so the correct form of the name needs an additional source. {cite:futuh-buldan-maarif-1407}
 
-Berpartisipasi dalam [[event/death-of-al-aghab|Membunuh Penghuni]] Seperti pengepung yang kalah dan terbunuh.
+He took part in [[event/death-of-al-aghab|the killing of al-Aghlab]] as the defeated besieger who was killed.

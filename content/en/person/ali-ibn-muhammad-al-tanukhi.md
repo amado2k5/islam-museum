@@ -2,17 +2,16 @@
 id: person/ali-ibn-muhammad-al-tanukhi
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ali-ibn-muhammad-al-tanukhi.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Abu al-Qasim Ali ibn Muhammad Abi al-Fahm al-Tanukhi, dari suku Tanukh, dan ayah dari Abu Ali al-Muhsin ibn Ali al-Tanukhi. Nama ayahnya adalah Dawud ibn Ibrahim ibn Tamim. {cite:mawsuat-a3lam-ulama-adaba}
+Abu al-Qasim Ali ibn Muhammad Abi al-Fahm al-Tanukhi, of the Tanukh tribe, and father of Abu Ali al-Muhsin ibn Ali al-Tanukhi. His father's name was Dawud ibn Ibrahim ibn Tamim. {cite:mawsuat-a3lam-ulama-adaba}
 
-## Di Al-Masoudi
-Al-Mas'udi menyebutnya Abu al-Qasim Ali ibn Muhammad ibn Dawud ibn Fahm al-Tanukhi al-Antaki. Pada tahun 332 H, ia berada di Basra antara dua danau dan menentang Ibn Duraid dalam puisi "The Chamber." {cite:muruj-al-dhahab p.674}
+## In al-Mas'udi
+Al-Mas'udi calls him Abu al-Qasim Ali ibn Muhammad ibn Dawud ibn Fahm al-Tanukhi al-Antaki. In 332 AH he was in Basra among the Buhayris, and he opposed Ibn Durayd in the latter's "Maqsura" ode. {cite:muruj-al-dhahab p.674}
 
-## Tanggal
-"Ensiklopedia Sarjana dan Sastra Terkemuka" menyebutkan kelahirannya pada tahun 278 H dan kematiannya pada 342 H (sekitar 891 dan 953 M). {cite:mawsuat-a3lam-ulama-adaba}
+## Dates
+The "Encyclopaedia of Notable Scholars and Men of Letters" gives his birth as 278 AH and his death as 342 AH (about 891 and 953 CE). {cite:mawsuat-a3lam-ulama-adaba}
 
-## Catatan untuk Peneliti
-- Kedua sumber tersebut berbeda mengenai nama kakeknya, dan pilihan tersebut memerlukan sumber tambahan.
+## Notes for researchers
+- The two sources differ on the name of his grandfather, and the choice needs an additional source.

@@ -2,16 +2,15 @@
 id: person/al-suli
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-suli.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Abu Bakr Muhammad ibn Yahya al-Suli, seorang pemain catur dan sejarawan, penulis "Al-Araq fi Akhbar al-Abbasiyyin," yang meninggal pada tahun 335 H selama masa kekhalifahan al-Muta'i. {cite:muruj-al-dhahab p.463}
+Abu Bakr Muhammad ibn Yahya al-Suli, the chess-player and historian, author of "al-Awraq fi Akhbar al-Abbasiyyin", who died in 335 AH in the caliphate of al-Muti'. {cite:muruj-al-dhahab p.463}
 
-## Buku
-Ia menyusun sebuah buku tentang laporan dan puisi Abu Tammam. {cite:muruj-al-dhahab p.463} Al-Suyuti mengandalkannya dalam bukunya "Sejarah Khalifah." {cite:tarikh-khulafa-minhaj-1434}
+## His books
+He gathered a book on the reports and poetry of Abu Tammam. {cite:muruj-al-dhahab p.463} Al-Suyuti relied on him in "History of the Caliphs". {cite:tarikh-khulafa-minhaj-1434}
 
-## Laporan di Al-Masoudi
-Al-Mas'udi menceritakan bahwa ia menerima janji dari sang pelaku, sehingga ia menulis puisi yang menyebut Badr, sang pelaku tertawa, dan memerintahkannya untuk memberikan apa yang telah dijanjikan. {cite:muruj-al-dhahab p.636-637}
+## Reports in al-Mas'udi
+Al-Mas'udi relates that he had a promise from al-Mu'tadid, so he composed an ode in which he mentioned Badr, and al-Mu'tadid laughed and ordered him given what he had promised. {cite:muruj-al-dhahab p.636-637}
 
-Juga diceritakan bahwa Al-Sulaye bermain catur dengan Al-Murdi di hadapan Al-Mukatafi dan mengalahkannya. {cite:muruj-al-dhahab p.677}
+He also relates that al-Suli played chess with al-Mawardi in the presence of al-Muktafi, and beat him. {cite:muruj-al-dhahab p.677}

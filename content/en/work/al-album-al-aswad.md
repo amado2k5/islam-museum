@@ -2,11 +2,10 @@
 id: work/al-album-al-aswad
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/al-album-al-aswad.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Novel karya Hanif Qureshi (1995); seorang saksi Muslim Inggris antara keluarganya yang berasal dari Pakistan, istrinya yang berasal dari Inggris, dan temannya yang terpesona oleh sebuah buku yang membakar jiwa, di tengah fatwa yang mirip dengan kasus Rushdie. {cite:wikidata}
+## Overview
+The novel by Hanif Kureishi (1995): a British Muslim witness between his Pakistani family, his English wife and his friend, who is enchanted by a book that burns souls, against a fatwa resembling the Rushdie case. {cite:wikidata}
 
-## Dampak
-Salah satu novel pertama yang masuk ke Inggris Muslim Asia dari dalam setelah peristiwa 'Satanic Verses.' {cite:wikidata}
+## Legacy
+One of the first novels to enter the Muslim Asian Britain from within after the 'Satanic Verses' affair. {cite:wikidata}

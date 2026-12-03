@@ -2,18 +2,17 @@
 id: concept/jahala
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/jahala.md}
+translators: ["Claude Haiku 5.5, draft translation"]
 ---
 
 ## Overview
 
-Dalam kontrak, ketidaktahuan adalah ketidaktahuan terhadap hal yang dikontrakkan, atau orang yang diakui, atau klaim tersebut. Ensiklopedia memberikan tiga tingkat; jenis eksplisit, yang menyebabkan perselisihan, membatalkan kontrak. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6626} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6628}
+In contracts, jahala is ignorance of the thing contracted for, of the person in whose favour an acknowledgement is made, or of the claim. The encyclopedia gives three degrees; the gross kind, which leads to dispute, voids the contract. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6626} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6628}
 
-## Penjualan
+## Sales
 
-Menjual dengan menyentuh dan melempar dilarang dan batal. Barang diperbolehkan dijual secara undian tanpa berat karena kebutuhan, meskipun ada ketidakpastian. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6630} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6632}
+The sales of touching and throwing are forbidden and void. The sale of goods by lot without weighing is allowed out of need, despite the uncertainty. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6630} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6632}
 
-## Kondisi, Pengakuan, dan Klaim
+## Term, acknowledgement and claim
 
-Sebagian besar ahli hukum percaya bahwa klausul anonim membatalkan kontrak. Pengakuan memerlukan penerima manfaat yang diketahui, dan klaim memerlukan entitas yang diketahui. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6633} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6637} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6638}
+Most jurists hold that an unknown term voids the contract. An acknowledgement needs a known beneficiary, and a claim needs a known object. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6633} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6637} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6638}

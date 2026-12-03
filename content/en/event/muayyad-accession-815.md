@@ -2,14 +2,13 @@
 id: event/muayyad-accession-815
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/muayyad-accession-815.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Pada tahun 815 H, Sheikh al-Mahmudi merebut kesultanan dan diberi gelar 'Al-Mu'id,' dan dinamai Abu Nasr. Ini terjadi setelah al-Nasir Faraj digulingkan, Kesultanan dan khalifah al-Musta'in digulingkan, dan al-Nasir Faraj dibunuh. Inilah yang diceritakan oleh 'Shadhrat al-Dhahab.' {cite:shadharat-dhahab p. 108}
+In 815 AH Shaykh al-Mahmudi took the sultanate, was given the title al-Mu'ayyad, and was called Abu Nasr. This came after the deposition of al-Nasir Faraj, the sultanate and deposition of the caliph al-Musta'in, and the killing of al-Nasir Faraj. This is what the "Shadharat al-Dhahab" relates. {cite:shadharat-dhahab p. 108}
 
-## Apa yang dikatakan sumber
-Sumber mengatur peristiwa dengan cara ini: perpanjangan, kemudian pembunuhan, kemudian al-Mu'ayyad merebut kesultanan. Pernyataan tersebut tidak menyebutkan tempat penobatan atau rincian sumpah setia, yang memerlukan sumber tambahan.
+## What the source says
+The source arranges the events this way: deposition, then killing, then al-Mu'ayyad took the sultanate. The data does not give the place of the coronation or the details of the oath of allegiance, which need an additional source.
 
-## Sejarah
-pada tahun 815 H, dengan versi Gregorian (sekitar 1412 M) yang diturunkan. {cite:shadharat-dhahab p. 108}
+## Date
+815 AH, with a Gregorian equivalent (around 1412 CE) that is derived. {cite:shadharat-dhahab p. 108}

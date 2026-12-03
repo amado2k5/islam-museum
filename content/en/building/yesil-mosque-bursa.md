@@ -2,19 +2,18 @@
 id: building/yesil-mosque-bursa
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/building/yesil-mosque-bursa.md}
+translators: []
 ---
 
 ## Summary
-Masjid Hijau (Masjid Yashel) di Bursa diperintahkan untuk dibangun oleh Çalbi Mehmed pada tahun 1412 M, yang pada tahun berikutnya menjadi penguasa tunggal Kekaisaran Ottoman Mehmed I; arsiteknya adalah Haji Awad Pasha. {cite:freely-ottoman-architecture-2011 p.60}.
+The Green Mosque (Yeşil Cami) in Bursa was commissioned in 1412 by Çelebi Mehmet, who the following year became sole ruler of the Ottoman Empire as Mehmet I; its architect was Hacı Ivaz Pasha {cite:freely-ottoman-architecture-2011 p.60}.
 
-## Konstruksi dan dekorasi
-Masjid tersebut belum selesai ketika Muhammad wafat pada tahun 1421 M, sehingga pekerjaan dekorasi berlanjut selama empat tahun berikutnya; figur yang terlihat di fasad menunjukkan bahwa desain tersebut mencakup portiko lima bagian yang tidak pernah dibangun. Dua menara yang berdiri berasal dari abad kesembilan belas, dan menara asli tampaknya hanya satu menara, dengan seluruh struktur terbuat dari batu ukir dan marmer {cite:freely-ottoman-architecture-2011 p.60}. Denah masjid ini merupakan variasi gaya iwan bersilang: pintu masuk mengarah ke aula yang dikelilingi dua sayap yang naik tangga menuju istana Sultan, lalu ke aula persegi tengah yang ditutupi kubah, dengan kolam segi delapan di tengahnya, dan dua iwan yang ditinggikan di kedua sisinya. Iwan utama—aula shalat—empat anak tangga lebih tinggi, dan empat ruangan yang bersebelahan adalah sudut bagi para dervish yang lewat {cite:freely-ottoman-architecture-2011 p.61-62}. Masjid ini terkenal dengan ubin keramik berwarna-warni yang menggunakan teknik benang kering, terutama biru tua dan hijau yang menjadi asal nama masjid; mihrab menjulang setinggi lima belas meter dan ditutupi ubin. Nama pembuat ubin 'Muhammad Al-Majnun' dan nama pengawas dekorasi, 'Naqqash Ali bin Ilyas Ali', terukir di halaman kerajaan {cite:freely-ottoman-architecture-2011 p.62-63}.
+## Construction and decoration
+The mosque was unfinished when Mehmet died in 1421, and decorative work continued for four more years; arch springs visible on the façade show the design called for a five-bayed porch that was never built. The two minarets date from the nineteenth century — the original apparently had one — and the building is entirely of hewn stone and marble {cite:freely-ottoman-architecture-2011 p.60}. Its plan is a variant of the cross-axial eyvan type: the entry opens into a lobby flanked by halls, with stairs rising to the royal loge, then a domed square central hall with an octagonal şadırvan pool, side eyvans raised one step and the prayer-hall eyvan raised four; the four adjoining rooms originally served as hospice cells for itinerant dervishes {cite:freely-ottoman-architecture-2011 p.61-62}. The mosque is famed for its polychrome cuerda seca tiles, above all the deep blue and the green that gave it its name; the mihrab rises fifteen metres sheathed in tile, and inscriptions in the royal loge name the tile-maker Mehmet el-Mecnun and the decorator Nakkas Ali ibn Ilyas Ali {cite:freely-ottoman-architecture-2011 p.62-63}.
 
 ## For young visitors
-Di kota Bursa, Turki, terdapat sebuah masjid bernama Masjid Hijau, dibangun oleh seorang sultan Ottoman enam ratus tahun lalu, yang mengisinya dengan ubin berwarna terbaik pada zamannya, sampai-sampai orang-orang menamainya berdasarkan warnanya.
+In Bursa, Türkiye, a sultan built a mosque six hundred years ago and filled it with the finest coloured tiles of his age — so fine that people named it the Green Mosque.
 
 ## Curatorial notes
-- المصدر المقروء: John Freely, A History of Ottoman Architecture (WIT Press 2011)، مسح الحصاد extra-architecture، ص60-63 ⁦(قسم Yeşil Cami)⁩.
-- Kartu rekaman merujuk pada Goodwin 1971; buku Freilly masih dapat dibaca, sehingga sumbernya ditambahkan ke kartu.
+- Source read: John Freely, *A History of Ottoman Architecture* (WIT Press, 2011), harvest scan extra-architecture, pp. 60–63 (Yeşil Cami section).
+- The record previously cited only Goodwin 1971; the read source (Freely) was added to the YAML.

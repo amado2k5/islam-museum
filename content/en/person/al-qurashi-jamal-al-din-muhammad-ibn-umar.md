@@ -2,11 +2,9 @@
 id: person/al-qurashi-jamal-al-din-muhammad-ibn-umar
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-qurashi-jamal-al-din-muhammad-ibn-umar.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
+## Overview
+Abu al-Fadl Jamal al-Din Muhammad ibn Umar al-Qurashi, a scholar of the Sunnis. He was born in 628 AH (1231 CE) and died in 702 AH (1303 CE), and his mother was from Merv. {cite:mawsuat-a3lam-ulama-adaba}
 
-## Ringkasan
-Abu al-Fadl Jamal al-Din Muhammad ibn Umar al-Qurashi adalah seorang ulama Sunni. Ia lahir pada tahun 628 H (1231 M) dan meninggal pada tahun 702 H (1303 M). Ibunya berasal dari Marw. {cite:mawsuat-a3lam-ulama-adaba}
-
-Sumber tambahan diperlukan: tulisan, guru, dan detail lain dari biografinya tidak disebutkan dalam data. Tahun kelahiran dan kematian dicatat sebagai bagian dari narasi yang sering disampaikan.
+His works, his teachers and the other details of his life are not recorded in the data and need an additional source. The years of birth and death are recorded as commonly reported.

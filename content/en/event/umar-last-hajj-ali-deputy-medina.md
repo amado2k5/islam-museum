@@ -2,16 +2,16 @@
 id: event/umar-last-hajj-ali-deputy-medina
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/umar-last-hajj-ali-deputy-medina.md}
+translators: ['Google Gemini (gemini.google.com, Task mode, model shown as Hydrogen, 2026-11-19), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Gemini in the browser, managed by Claude Code)', model: gemini (Hydrogen), run: gemini-en-2026-11-19, source: content/ar/event/umar-last-hajj-ali-deputy-medina.md}
 ---
 
-## Ringkasan
-Perjalanan Haji terakhir [[person/umar-ibn-al-khattab|usia]] Ia memimpin umat pada tahun 23 H, di mana ia memimpin para Ibu orang Percaya dan kehendak mereka yang tidak berjilat di depan mereka, dan menunjuk [[person/ali-ibn-abi-talib|Ali ibn Abi Talib]] Wakilnya [[place/medina|Kota]] {cite:sallabi-ali-vol1 p.146}.
+## Summary
+The last pilgrimage [[person/umar-ibn-al-khattab|Umar]] led for the people was in the year 23 AH, during which he led the Mothers of the Believers and their guardians before whom they did not veil, and he appointed [[person/ali-ibn-abi-talib|Ali ibn Abi Talib]] as his deputy over [[place/medina|Medina]] {cite:sallabi-ali-vol1 p.146}.
 
-## Pengangkatannya sebagai wakil selama kampanye
-Buku tersebut menyebutkan bahwa Ali adalah penasihat pertama Omar dan bahwa Umar beberapa kali mengangkatnya sebagai wakilnya atas kota, termasuk ketika ia mendirikan kemah di Al-Jabiya setelah komandan Romawi Artabon menulis kepadanya bahwa penakluk itu adalah seorang pria bernama Tiga Surat; Amr ibn al-As menyadari bahwa ia adalah Umar, memanggil rakyat, dan menunjuk Umar Ali sebagai wakilnya {cite:sallabi-ali-vol1 p.146}.
+## Deputizing Him During Campaigns
+The book notes that Ali was Umar's foremost advisor and that Umar appointed him as his deputy over Medina several times, including when he encamped at al-Jabiya after the Roman commander Artabun wrote to him that the conqueror was a man whose name had three letters; Amr ibn al-As realized it was Umar, so he summoned the people, and Umar appointed Ali as his deputy {cite:sallabi-ali-vol1 p.146}.
 
-## Catatan untuk Peneliti
-- Al-Qur'an menyebutkan Sunnah tetapi tidak menyebutkan bulan Haji.
-- Rincian penunjukan Umar sebagai wakil di Al-Jabiyyah disampaikan dari Al-Muntazam melalui Ibn al-Jawzi, seperti yang tercantum dalam buku tersebut.
+## Notes for Researchers
+- The book mentions the year but does not mention the month of the pilgrimage.
+- The details of Umar's appointment of a deputy at al-Jabiya are transmitted from al-Muntazam by Ibn al-Jawzi, as the book indicates.

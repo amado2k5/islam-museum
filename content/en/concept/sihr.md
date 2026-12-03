@@ -2,18 +2,14 @@
 id: concept/sihr
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/sihr.md}
+translators: []
 ---
 
-## Ringkasan
-Sihir adalah realitas yang sudah mapan dengan efek atas izin Tuhan; ia mempelajarinya dari ketidakpercayaan dan memperingatkannya dalam Harut dan Marut di Babilon, dan Nabi melindungi dirinya dengan dua Mu'awwidhatayn.
+## Summary
+Sorcery is real and effective by God's leave; learning it is disbelief, warned of in Harut and Marut at Babylon — the Prophet sought refuge through the mu'awwidhatayn.
 
 ## In the texts
-[[passage/quran-2-102|Dan mereka tidak tahu dari siapa pun sampai mereka berkata, "Kita hanyalah ujian, jadi jangan tidak percaya."]]
+[[passage/quran-2-102|we are only a trial, so do not disbelieve]]
 
-## Catatan
-Efeknya adalah imajinasi sekaligus kenyataan: ia melelahkan mata dan merusak tubuh; perlakuannya adalah ruqyah yang sah, bukan jimat.
-
-## In the Encyclopedia of Islamic Content
-Kartu tersebut menganggap sihir sebagai salah satu dosa besar dan menyebutkan bahwa sihir adalah penyebab korupsi dalam masyarakat, menggambarkan penyihir sebagai orang yang tersesat dan bekerja untuk iblis. {cite:islamenc 114/22491}
+## Note
+Its effect is illusion and reality together: it deceives sight and harms bodies; lawful ruqya is its remedy, not amulets.

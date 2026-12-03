@@ -2,12 +2,18 @@
 id: person/milo-cleveland-beach
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/milo-cleveland-beach.md}
+translators: ["Claude Code (OCR-harvest worker I), claude-opus-5-5"]
+status:
+  review: published
+provenance:
+  generated_by: "Claude Code (OCR-harvest worker I)"
+  model: claude-opus-5-5
+  run: ocr-harvest-2026-11-04
+  source: "source/beach-grand-mogul-1978 scan pp. 3, 4, 5, 9, 18"
+  translator_of: content/ar/person/milo-cleveland-beach.md
 ---
-## Ringkasan
-Milo Cleveland Beach adalah seorang penulis [[work/the-grand-mogul-beach|Mughal Agung: Lukisan Kekaisaran di India 1600–1660]], katalog pameran yang diselenggarakan oleh Sterling and Francine Clark Institute of Art, Williamstown, pada tahun 1978, dengan kontribusi dari Stewart Carey Welsh dan Glenn D. Laurie. {cite:beach-grand-mogul-1978 p. 3} {cite:beach-grand-mogul-1978 p. 4}
+## Summary
+Milo Cleveland Beach is the author of [[work/the-grand-mogul-beach|The Grand Mogul: Imperial Painting in India 1600–1660]], the catalogue of the exhibition organised by the Sterling and Francine Clark Art Institute, Williamstown, in 1978, with contributions by Stuart Cary Welch and Glenn D. Lowry. {cite:beach-grand-mogul-1978 p. 3} {cite:beach-grand-mogul-1978 p. 4}
 
-## Pendekatan
-Pendahuluannya mencatat hibah untuk memeriksa lukisan di London dan Teheran serta membantu membaca prasasti, mengakui pengetahuan dan penilaian visual Stuart Carey Welch. {cite:beach-grand-mogul-1978 p. 9} Ia menganggap eksplorasi alam antara sekitar tahun 1600 dan 1660 sebagai pencapaian utama lukisan Mughal, dan menutup buku ini dengan "visi pribadi" tentangnya. {cite:beach-grand-mogul-1978 p. 5} {cite:beach-grand-mogul-1978 p. 18}
+## Approach
+His preface records a grant to examine paintings in London and Tehran and help in reading inscriptions, and acknowledges Stuart Cary Welch's information and visual judgement. {cite:beach-grand-mogul-1978 p. 9} He sees the exploration of naturalism between about 1600 and 1660 as the central achievement of Mughal painting, and closes the book with "a personal view" of it. {cite:beach-grand-mogul-1978 p. 5} {cite:beach-grand-mogul-1978 p. 18}

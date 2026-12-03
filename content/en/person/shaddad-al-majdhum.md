@@ -2,12 +2,12 @@
 id: person/shaddad-al-majdhum
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-status: {review: draft}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/shaddad-al-majdhum.md}
+translators: ["Claude Code, claude-fable-5-2, translation"]
+status: { review: draft }
+provenance: { generated_by: "Claude Code", model: claude-fable-5-2, run: microsd-books-b61, source: "حلية الأولياء ⁦(دار الكتب العلمية 1988)⁩ 10/145-146" }
 ---
-## Ringkasan
-Leper Pull adalah tempat suci terkenal di antara mereka yang senang dengan Tuhan. [[person/abu-nuaym-al-asbahani-ahmad|Abu Ya]] Dia memberinya pemberitahuan di volume sepuluh [[work/hilyat-al-awliya|Al-Awliyah Halliyat]], nomor cetak 509, seri 510, pada halaman 145 dan 146. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/145} {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/146}
+## Summary
+Shaddad al-Majdhum was a famous worshipper named among those content with God. [[person/abu-nuaym-al-asbahani-ahmad|Abu Nu'aym]] gives him a notice in the tenth volume of [[work/hilyat-al-awliya|Hilyat al-Awliya]], printed number 509, sequence 510, on pages 145 and 146. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/145} {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/146}
 
-## Para sahabat Al-Hasan mengunjunginya
-Mikhlad ibn al-Husayn menceritakan bahwa di Basra ada seorang pria bernama Shaddad, yang menderita kusta tanpa henti. Teman-teman Hasan datang mengunjunginya dan menanyakan kondisinya. Ia berkata: Baiklah; Saya tidak pernah melewatkan doa malam sejak sakit, dan satu-satunya masalah saya adalah saya tidak bisa menghadiri doa jemaat. Beberapa nama dalam rantai itu tidak jelas dalam survei yang jelas dan tidak disebutkan di sini. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/146}
+## Visited by companions of al-Hasan
+Mukhallad ibn al-Husayn relates that in Basra there was a man called Shaddad, whom leprosy struck without end. Companions of al-Hasan came to visit him and asked how he was. He said: well; I have not missed my night portion since I fell ill, and my only trouble is that I cannot attend the congregational prayer. Some names in the chain are unclear in the scan and are not given here. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/146}

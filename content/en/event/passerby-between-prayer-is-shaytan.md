@@ -2,15 +2,14 @@
 id: event/passerby-between-prayer-is-shaytan
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/passerby-between-prayer-is-shaytan.md}
+translators: ["Devin (SWE-2 High), draft translation"]
 ---
 
 ## The story
-Malik mengisahkan dari Zaid bin Aslam dari Abdul Rahman bin Abi Sa'id Al-Khudri dari ayahnya: Nabi memerintahkan para penyembah agar tidak membiarkan siapa pun melewati di depannya dan mendorongnya sejauh mungkin; dan jika dia menolak, biarlah dia bertarung bersamanya, karena dia hanyalah iblis. {cite:muwatta-maruf-1997} [[passage/muwatta-1-421|Moata 421]].
+Malik relates from Zayd ibn Aslam from Abd al-Rahman ibn Abi Said al-Khudri from his father: the Prophet ordered the praying person not to let anyone pass between his hands and to push him away as much as he can; if he refuses, let him fight him — for he is only a shaytan {cite:muwatta-maruf-1997} [[passage/muwatta-1-421|Muwatta 421]].
 
-## Makna
-Dalam laporan ini, siapa pun yang melewati di depan penyembah melakukan tindakan mirip dengan Setan yang memutus doa, dan Nabi sangat tegas dalam kesuciannya {cite:muwatta-maruf-1997}.
+## The meaning
+In this report, whoever passes before the praying person commits an act likened to the shaytan s cutting of the prayer, and the Prophet was stern in forbidding it {cite:muwatta-maruf-1997}.
 
 ## Notes
-Dari etiket berdoa di Moata; penjelajah jin dan iblis menunjukkan hal ini di bagian iblis. {cite:muwatta-maruf-1997}.
+From the manners of prayer in the Muwatta; the Jinn & Devils Browser shows it in the devils section {cite:muwatta-maruf-1997}.

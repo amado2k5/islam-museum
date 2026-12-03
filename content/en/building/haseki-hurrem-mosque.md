@@ -2,19 +2,18 @@
 id: building/haseki-hurrem-mosque
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/building/haseki-hurrem-mosque.md}
+translators: []
 ---
 
 ## Summary
-Masjid Khaskey Khurm adalah kompleks besar pertama yang dibangun oleh Sinan di Istanbul, di lereng bukit ketujuh dekat pantai Marmara, oleh istri Suleiman Rukslana, yang dikenal sebagai Khaski Khurram. {cite:freely-ottoman-architecture-2011 p.233}. Perguruan tinggi ini mencakup sebuah masjid, sekolah, kantor dasar, gedung vaksinasi, dan rumah sakit; menurut Couran, masjid, sekolah, dan kantor dibangun pada tahun 1538–9 M, bangunan ini dibangun pada tahun 1548–9 M, dan rumah sakit ini dimulai pada tahun 1550 M dan selesai dibangun pada tahun 1558 M, tahun kematian Roxlana {cite:freely-ottoman-architecture-2011 p.233}.
+Haseki Hürrem Camii was the first monumental mosque complex Sinan built in Istanbul, on the lower slope of the Seventh Hill near the Marmara shore, for Süleyman's wife Roxelana, known in Turkish as Haseki Hürrem {cite:freely-ottoman-architecture-2011 p.233}. The complex included a mosque, medrese, primary school, imaret and hospital; Kuran dates the mosque, medrese and school to 1538–9, the imaret to 1548–9, and the hospital, begun 1550, completed 1558 — the year Roxelana died {cite:freely-ottoman-architecture-2011 p.233}.
 
-## Masjid dan aneks-aneksnya
-Masjid itu sendiri sederhana dibandingkan dengan kemegahan institusi tersebut: awalnya sebuah ruangan kecil berbentuk persegi dengan kubah di sudut muqarnas dan portiko lima sudut. Kemudian, pada tahun 1612 M, ruangan serupa kedua ditambahkan di sebelah timur, dinding timur dihilangkan, diganti dengan lengkungan dua kolom, dan mihrab dipindahkan {cite:freely-ottoman-architecture-2011 p.234-235}. Sekolah yang menghadapnya memiliki halaman besar yang proporsional, kolom yang terbuat dari granit, marmer Proconesi, dan fjord antik dengan kapitel rhomboid yang dihias secara unik, termasuk dua pasang kapitel berbentuk teratai {cite:freely-ottoman-architecture-2011 p.235}. Rumah sakit (Dar Al-Shifa) adalah bangunan yang tidak biasa di sekitar halaman segi delapan tanpa arcade, dan telah dipugar serta rumah sakit kembali berfungsi {cite:freely-ottoman-architecture-2011 p.235-236}. Bangunan ini terus memberi makan sekitar lima ratus orang miskin setiap hari hingga awal tahun tujuh puluhan {cite:freely-ottoman-architecture-2011 p.236-237}.
+## Mosque and dependencies
+The mosque itself is modest for so grand a foundation: originally a small square room under a dome on stalactited pendentives behind a five-bay porch; in 1612 an identical second room was added to the east, the east wall removed for a great arch on two columns and the mihrab moved {cite:freely-ottoman-architecture-2011 p.234-235}. The medrese across the street has an imperial-scale courtyard with twenty columns of granite, Proconnesian marble and verd antique, unique lozenge and lotus-flower capitals {cite:freely-ottoman-architecture-2011 p.235}. The darüşşifa, built around a portico-less octagonal courtyard, has been well restored and is once again a working hospital {cite:freely-ottoman-architecture-2011 p.235-236}. The imaret still fed some five hundred poor people daily until the early 1970s {cite:freely-ottoman-architecture-2011 p.236-237}.
 
 ## For young visitors
-Kompleks besar pertama yang dibangun oleh insinyur Sinan adalah hadiah dari Sultan kepada istrinya — termasuk dapur yang memberi makan orang miskin selama empat ratus tahun.
+Sinan's first big complex was a sultan's gift to his wife — and its kitchen fed the poor for four centuries.
 
 ## Curatorial notes
-- المصدر المقروء: Freely, A History of Ottoman Architecture (2011)، ص233-237 (Haseki Hürrem Camii).
-- Sebuah kartu dibuat dalam batch ini.
+- Source read: Freely, *A History of Ottoman Architecture* (2011), pp. 233–237 (Haseki Hürrem Camii).
+- Record created in this batch.

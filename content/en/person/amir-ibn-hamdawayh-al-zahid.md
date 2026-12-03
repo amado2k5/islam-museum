@@ -2,12 +2,12 @@
 id: person/amir-ibn-hamdawayh-al-zahid
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-status: {review: draft}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/amir-ibn-hamdawayh-al-zahid.md}
+translators: ["Claude Code, claude-fable-5-2, translation"]
+status: { review: draft }
+provenance: { generated_by: "Claude Code", model: claude-fable-5-2, run: microsd-books-b86, source: "حلية الأولياء (دار الكتب العلمية 1988) 10/390" }
 ---
-## Ringkasan
-Amer bin Hamdawiya al-Zahid, tinggal di M'sila, dan menemani Sufyan al-Thawri. Biografi Dia [[person/abu-nuaym-al-asbahani-ahmad|Abu Naeem]] Pada bagian kesepuluh "[[work/hilyat-al-awliya|Ornamen para santo]]» (Biografi cetak 663) pada halaman 390, seri 664. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/390}
+## Summary
+Amir ibn Hamdawayh al-Zahid settled in Musayla and kept the company of Sufyan al-Thawri. [[person/abu-nuaym-al-asbahani-ahmad|Abu Nu'aym]] gives him a notice in the tenth volume of [[work/hilyat-al-awliya|Hilyat al-Awliya]], printed number 663, sequence 664, on page 390. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/390}
 
-## Narasinya dari Sufyan
-Narator mengatakan ia mendengar Amir ibn Hamdawiyah menceritakan beberapa isu dari Sufyan al-Thawri, tetapi ia tidak menyebutkan laporan lain dari mereka. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/390}
+## His transmission from Sufyan
+The narrator says he heard Amir ibn Hamdawayh narrate questions from Sufyan al-Thawri. The notice gives nothing further. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/390}

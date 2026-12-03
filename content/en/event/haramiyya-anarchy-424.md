@@ -2,14 +2,13 @@
 id: event/haramiyya-anarchy-424
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/haramiyya-anarchy-424.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Pada tahun 424 H, Baghdad mengalami kekacauan di bawah pemerintahan bandit, yang mengambil uang rakyat di siang bolong, membunuh kepala polisi, dan mengambil barang senilai 10.000 dinar dari seorang pedagang {cite:shadharat-dhahab p. 227}.
+## Summary
+In 424 AH Baghdad was in turmoil under the rule of the bandits, who took people's money in broad daylight, killed the police chief's men, and took goods worth 10,000 dinars from one merchant {cite:shadharat-dhahab p. 227}.
 
-## Barjami
-Orang-orang menyerbu rumah, yang mereka kira tidak bisa dilakukan siapa pun, karena takut pada pemimpin mereka, Barjami. Dia dikenal tidak pernah menyentuh wanita dan tidak membiarkan siapa pun mengambil apa pun darinya {cite:shadharat-dhahab p. 227}.
+## Al-Barjami
+People broke into houses, which they had thought no one could do, out of fear of their chief al-Barjami. He was known never to touch a woman and never to let anyone take anything from one {cite:shadharat-dhahab p. 227}.
 
-## Masalah yang semakin parah
-Pada tahun 426 H, kerusakan yang disebabkan oleh bandit meningkat. Mereka mengambil uang secara terbuka, mengungkap korupsi, dan dikepung secara terbuka selama Ramadan, hingga mereka secara efektif menguasai Baghdad {cite:shadharat-dhahab p. 230}.
+## Worsening trouble
+In 426 AH the bandits' harm grew. They took money openly, showed immorality and openly broke the fast in Ramadan, until they effectively controlled Baghdad {cite:shadharat-dhahab p. 230}.

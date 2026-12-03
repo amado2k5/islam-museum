@@ -2,15 +2,14 @@
 id: concept/bull
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/bull.md}
+translators: [ai]
 ---
 
 ## Nature and selection
-Mentimun India mirip dengan mentimun besar, tetapi pahitnya dan menyerupai jahe {cite:canon-ibn-sina-print-v1 p.397}. Margin editor juga menunjukkan bahwa banteng itu adalah mentimun India {cite:canon-ibn-sina-print-v1 p.397}.
+The Indian cucumber is like the large cucumber, but it is bitter and resembles ginger {cite:canon-ibn-sina-print-v1 p.397}. The editor's footnote also gives bull as the Indian cucumber {cite:canon-ibn-sina-print-v1 p.397}.
 
 ## Temperament and actions
-Panas dan kering di derajat kedua, dan di derajat ketiga tergantung pada beberapa derajat {cite:canon-ibn-sina-print-v1 p.398}. Astringen, memperkuat organ {cite:canon-ibn-sina-print-v1 p.398}.
+Hot and dry in the second degree, and in the third according to some {cite:canon-ibn-sina-print-v1 p.398}. Astringent, and it strengthens the organs {cite:canon-ibn-sina-print-v1 p.398}.
 
 ## Uses by organ
-Sendi: Membantu mengatasi kekakuan saraf serta kelembapan dan gangguan dingin, seperti kelumpuhan dan kelumpuhan wajah {cite:canon-ibn-sina-print-v1 p.398}. Organ nutrisi: Mereka menyalakan api perut, membantu muntah, dan masuk ke saluran listrik. {cite:canon-ibn-sina-print-v1 p.398}. Organ ekskretori: Pasang perut dan keluarkan angin {cite:canon-ibn-sina-print-v1 p.398}.
+Joints: it helps hardness and dampness of the nerves and their cold disorders, such as paralysis and facial palsy {cite:canon-ibn-sina-print-v1 p.398}. Food organs: it kindles the stomach's fire, helps vomiting, and enters the electuaries {cite:canon-ibn-sina-print-v1 p.398}. Excretory organs: it binds the belly and dispels wind {cite:canon-ibn-sina-print-v1 p.398}.

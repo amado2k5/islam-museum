@@ -2,13 +2,12 @@
 id: person/alfonso-xi-castile
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/alfonso-xi-castile.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Alfonso, Raja Kastilia, yang oleh sejarawan Maghreb disebut "tiran," yang menurut data museum adalah Alfonso XI. Berpartisipasi dalam [[event/battle-of-tarifa-741|Pertempuran Turaifa]]. {cite:tarikh-ibn-khaldun-ibar}
+Alfonso, king of Castile, whom the Maghribi historians call "the tyrant", and who is Alfonso XI according to the museum's data. He took part in [[event/battle-of-tarifa-741|the battle of Tarifa]]. {cite:tarikh-ibn-khaldun-ibar}
 
-## Novel Ibn Khaldun
-Ibn Khaldun menceritakan bahwa ia bertemu Sultan Abu al-Hasan al-Marini dalam Pertempuran Turayfa. Armadanya merebut Selat Gibraltar dan memutus pasokan dari kamp Muslim. {cite:tarikh-ibn-khaldun-ibar}
+## Ibn Khaldun's account
+Ibn Khaldun relates that he met Sultan Abu al-Hasan al-Marini in the battle of Tarifa. His fleet took control of the Strait of Gibraltar and cut off the supplies to the camp of the Muslims. {cite:tarikh-ibn-khaldun-ibar}
 
-Bangsa-bangsa Kristen bersatu di sekitarnya, dan Raja Portugal mendukungnya. Ia mengirim pasukan penyergapan ke Turaifa, dan ketika pertempuran pecah, ia mengalahkan kamp Maroko dan al-Andalus pada tahun 741 H serta merebut selir dan harta sultan. {cite:tarikh-ibn-khaldun-ibar}
+The nations of Christendom gathered to him, and the king of Portugal backed him. He sent an ambush force to Tarifa, and when the fighting broke out the camp of the Maghrib and al-Andalus was defeated in 741 AH, and he seized the sultan's concubines and treasures. {cite:tarikh-ibn-khaldun-ibar}

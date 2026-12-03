@@ -1,14 +1,14 @@
 ---
 id: person/al-qazwini
 lang: en
-source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-qazwini.md}
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/person/al-qazwini.md}
 ---
 ## Overview
-Zakariya ibn Muhammad al-Qazwini, penulis "Keajaiban Penciptaan" dan "Jejak Tanah dan Hubungan Hamba," yang diklaim oleh al-Hajj Khalifa sebagai penulis pada tahun 674 H. {cite:kashf-zunun-furqan p. 179-180}
+Zakariya ibn Muhammad al-Qazwini, author of "The Wonders of Creation" and "The Monuments of the Lands and the Relations of the Servants," which Haji Khalifa claims to have composed in 674 of the Hijra. {cite:kashf-zunun-furqan p. 179-180}
 
-## Kematiannya
-Muridnya, Ibn al-Fuwati, menceritakan bahwa ia meninggal pada Muharram 682 H. {cite:kashf-zunun-furqan p. 179-180} Tanggal Gregorian yang tercatat dalam data (sekitar 1283 M) berasal dari tanggal Hijriah. Data menggambarkannya sebagai seorang terpelajar dan penulis di Persia dan Asia Tengah.
+## His death
+His student Ibn al-Fuwati recounts that he died in Muharram 682 of the Hijra. {cite:kashf-zunun-furqan p. 179-180} The Gregorian date recorded in the data (around 1283 CE) is derived from the Hijri date. The data describe him as a man of learning and writing in Persia and Central Asia.
 
-Tanggal lahir dan rincian kehidupannya memerlukan sumber tambahan.
+His date of birth and details of his life require an additional source.

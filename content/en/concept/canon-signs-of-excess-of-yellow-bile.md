@@ -2,14 +2,13 @@
 id: concept/canon-signs-of-excess-of-yellow-bile
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/canon-signs-of-excess-of-yellow-bile.md}
+translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
 ---
-## Ringkasan
-Ibn Sina mencantumkan tanda-tanda utama penyakit kuning dalam warna, mulut, lidah, haus, pernapasan, muntah, tinja, dan mimpi {cite:canon-ibn-sina-print-v1 p.165}.
+## Summary
+Ibn Sina lists the signs of a dominant yellow bile in colour, mouth, tongue, thirst, breathing, vomiting, stools and dreams {cite:canon-ibn-sina-print-v1 p.165}.
 
-## Tag
-Kulit dan mata menguning, kepahitan di mulut, kasar dan kering lidah, lubang hidung kering, kesenangan angin dingin, haus kuat, napas cepat, nafsu makan lemah, mual, muntah kekuningan-kuning dan hijau, tinja yang menggigit dan kendur, serta menggigil seperti jarum {cite:canon-ibn-sina-print-v1 p.165}.
+## The signs
+Yellowness of the skin and eyes, bitterness in the mouth, roughness and dryness of the tongue, dry nostrils, pleasure in a cool breeze, strong thirst, quick breathing, weak appetite, nausea, yellow and green bilious vomiting, biting loose stools, and a shiver like the prick of needles {cite:canon-ibn-sina-print-v1 p.165}.
 
-## Indikator dan Mimpi
-Rezim sebelumnya, usia, temperamen, kebiasaan, negara, musim, dan perdagangan juga ditimbang, dan mimpi di mana api dan bendera kuning muncul, dan benda tanpa kuning tampak kuning, dan seseorang melihat peradangan serta panas mandi atau matahari {cite:canon-ibn-sina-print-v1 p.165}.
+## Indications and dreams
+Earlier regimen, age, temperament, habit, country, season and trade are weighed too, and dreams in which fires and yellow banners appear, things that have no yellow look yellow, and one sees inflammation and the heat of a bath or the sun {cite:canon-ibn-sina-print-v1 p.165}.

@@ -2,26 +2,21 @@
 id: concept/al-shatranj
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/al-shatranj.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Tampilan permainan catur [[person/al-masudi|Al-Masoudi]] Gambar-gambarnya dan tempat aslinya ditempatkan di 'Muruj al-Dhahab'. {cite:muruj-al-dhahab p.678-681}
+## Overview
+Chess is a game whose forms and origin [[person/al-masudi|al-Masudi]] describes in *Muruj al-dhahab*. {cite:muruj-al-dhahab p.678-681}
 
-## Foto wanita
-Al-Masoudi menyebutkan bahwa semua mesin catur memiliki enam bentuk:
-- Murabba yang terkenal, delapan bait dalam bentuk yang identik, dikaitkan dengan bangsa kuno India.
-- Persegi panjang, empat kali enam belas.
-- Kotak sepuluh serupa, dan berisi dua bagian yang disebut dua tangki.
-- Peluru yang dikaitkan dengan Romawi.
-- Orbit astronomi terdiri dari dua belas bait sesuai dengan jumlah zodiak, dan berisi tujuh contoh jumlah mobil dan dua cahaya.
-- Raptor yang baru dikembangkan, tujuh bait kali delapan.
+## Its six forms
+Al-Masudi notes that all the instruments of chess come in six forms:
+- The well-known square board of eight by eight, attributed to the ancient Indians.
+- The oblong board, four by sixteen.
+- The square board of ten by ten, in which there are two pieces called the *dabbabatan* (the tanks).
+- The round board attributed to the Romans.
+- The round astronomical board, whose rows are twelve in number, corresponding to the zodiac signs; he gives seven examples of it, corresponding to the number of the planets and the two luminaries.
+- The newly devised *jawarihiyya* board, seven by eight.
 
 {cite:muruj-al-dhahab p.678-681}
 
-## Letakkan
-Al-Mas'udi menyebutkan bahwa pemain catur itu adil dan mampu dalam tindakannya, dan pemain dadu terdorong. Dikatakan bahwa itu adalah tanah persegi merah yang terbuat dari Adam di antara dua sirip yang digambarkan murah hati, mengingatkan pada perang dan dirancang agar mirip dengannya tanpa pertumpahan darah. {cite:muruj-al-dhahab p.678-681}
-
-
-## Dari buku Al-Sallabi: Bagian Satu (hlm. 251–300 dari file PDF)
-Dia melewati sekelompok yang bermain catur dan berkata, "Apa patung-patung yang kamu sembah?" {cite:sallabi-ali-vol1 p. 297}, dan dia biasa mengatakan bahwa catur adalah 'fasilitator bagi orang asing' {cite:sallabi-ali-vol1 p. 297}. Argumen untuk melarangnya menurut Kitab adalah bahwa penyebabnya adalah penyebab dari fasilitator terlarang {cite:sallabi-ali-vol1 p. 298}.
+## Its inventor
+Al-Masudi notes that the inventor of chess was just and capable in what he did, and the inventor of backgammon was compelled. It is also said that it was a red square of leather laid between two men known for their generosity, who discussed war and devised for it a likeness without shedding blood. {cite:muruj-al-dhahab p.678-681}

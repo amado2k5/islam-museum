@@ -2,12 +2,10 @@
 id: source/shahid
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/source/shahid.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-
-## Ikhtisar
-"Shahid," MBC Group. Data referensi — halaman web — dalam bahasa Arab. Platform siaran MBC Group; digunakan untuk mendokumentasikan ketersediaan karya Arab untuk dilihat secara resmi.
+## Overview
+Shahid, MBC Group. A streaming platform of the MBC Group. It is used to document the availability of Arabic works for official viewing. Reference data, webpage, in Arabic.
 
 ## Reliance on it
-Sumber ini dikutip dalam 2 catatan museum. Tautan: https://shahid.mbc.net (Akses terbuka).
+This source is cited in 2 museum records. Link: https://shahid.mbc.net (open access).

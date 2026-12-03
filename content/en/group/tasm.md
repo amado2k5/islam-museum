@@ -2,15 +2,14 @@
 id: group/tasm
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/group/tasm.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Tasm adalah kelompok yang dikaitkan dengan Tasm ibn Laudh ibn Iram ibn Shem ibn Noah, dan ia menganggap mereka sebagai salah satu bangsa Arab dari arivine yang punah. Tasm berangkat bersama putranya dan mereka yang mengikutinya setelah Agamaq ibn Laudh, dan mereka menetap di Bahrain. {cite:muruj-al-dhahab p.451}
+## Overview
+Tasm is a people whom al-Mas'udi traces to Tasm ibn Lawadh ibn Iram ibn Sam ibn Nuh, and counts among the perished original Arabs. After Amaliq ibn Lawadh, Tasm went with his children and those who followed him, and settled in Bahrain. {cite:muruj-al-dhahab p.451}
 
-## Posisi mereka dan kehancuran mereka
-Al-Mas'udi menyebutkan bahwa Allah menghancurkan mereka sama seperti Dia menghancurkan Jadis. Di antara tempat-tempat mereka menyebutkan tanah Samawah, Damas, Golan, Jazir dari tanah Nawa Bahuran, dan Al-Bathaniyya antara Damaskus dan Tiberias. {cite:muruj-al-dhahab p.456}
+## Their places and their end
+Al-Mas'udi says that God destroyed them as He destroyed Jadis. Among their places he mentions the land of al-Samawa, Dasim, al-Jawlan, Jazir in the land of Nawa in Hawran, and al-Buthniyya between Damascus and Tiberias. {cite:muruj-al-dhahab p.456}
 
-Menurut al-Baladhuri, mereka menetap di antara Yaman dan al-Yamama. Terjadi perang antara mereka dan Jadis yang menghancurkan mereka, sampai tercipta pepatah: 'Wahai Tasm, apa yang kau temui dari Jadis.' Kemudian yang lain bergabung dengan Jadis, dan Abd Kilal ibn Mathub al-Taba' memusnahkan mereka semua di Yamama. {cite:ansab-al-ashraf p.8}
+According to al-Baladhuri they settled between Yemen and Yamama. There were wars between them and Jadis, which destroyed them, until the proverb arose, "O Tasm, what you met from Jadis!" Then their remnants joined Jadis, and Abd Kalal ibn Mathwab, the Tubba', destroyed them all at Yamama. {cite:ansab-al-ashraf p.8}
 
-Kedua narasi berbeda dalam asal usulnya (Bahrain menurut al-Mas'udi, dan antara Yaman dan al-Yamama menurut al-Baladhuri). Perlu sumber tambahan.
+The two accounts differ about where they settled (Bahrain in al-Mas'udi, between Yemen and Yamama in al-Baladhuri). A second source is needed.

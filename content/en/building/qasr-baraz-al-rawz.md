@@ -2,12 +2,11 @@
 id: building/qasr-baraz-al-rawz
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/building/qasr-baraz-al-rawz.md}
+translators: ["Devin (SWE-2 Medium), draft translation"]
 ---
 
 ## Overview
-Istana Baraz al-Rose terletak dekat Baghdad; sang penjajah membangun bangunan indah di Baraz al-Rose, dan pada tahun 287 AH ia memasuki Baghdad dari taman hiburan di sana dan memerintahkan pembangunan istana di lokasi yang ia pilih, membawa peralatan, dan mulai bekerja {cite:muntazam-ibn-al-jawzi v12 pp.335,410}.
+The palace of Baraz al-Rawz lay near Baghdad; al-Mu'tadid erected fine buildings at Baraz al-Rawz, and in AH 287 he entered Baghdad from his pleasure park there and ordered a palace built at a site he had chosen, the equipment being brought and work begun {cite:muntazam-ibn-al-jawzi v12 pp.335,410}.
 
 ## In the sources
-Ibn al-Jawzi menceritakan bahwa pelaku merasa udara di Baghdad tidak sehat akibat asap dari pasar, sehingga ia membangun lampu gantung, menghubungkannya ke Istana Hassani, pindah ke sana, dan membangun bangunan indah di saluran pembuangan taman; ketika ia jatuh sakit di hari-hari terakhirnya, ia memerintahkan pembangunan istana di atas Al-Shamsiyah untuk menyediakan udara segar, namun ia meninggal sebelum selesai {cite:muntazam-ibn-al-jawzi v12 p335}.
+Ibn al-Jawzi relates that al-Mu'tadid found Baghdad's air unwholesome because of the markets' smoke, so he staked out and built al-Thurayya, joined it to the Hasani palace and moved into it, and erected fine buildings at Baraz al-Rawz; when he fell ill in his last days he ordered a palace above al-Shammasiyya for the clean air but died before it was finished {cite:muntazam-ibn-al-jawzi v12 p335}.

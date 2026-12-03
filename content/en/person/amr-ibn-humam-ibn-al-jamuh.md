@@ -2,17 +2,16 @@
 id: person/amr-ibn-humam-ibn-al-jamuh
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/amr-ibn-humam-ibn-al-jamuh.md}
+translators: ["Devin (SWE-2), draft translation"]
 ---
-## Ringkasan
-Yang keempat menangis adalah saudara Banu Salama; Ibn Ishaq menyebutnya sebagai salah satu dari mereka yang meminta kuda kepada Nabi dalam kampanye Tabuk ketika dia tidak menemukan apa pun untuk membawanya. {cite:ibn-hisham-saqqa 4/161}
+## Summary
+The fourth of the Weepers, brother of Banu Salama; Ibn Ishaq names him among those who asked the Prophet for mounts on the Tabuk expedition when he found nothing to carry them on. {cite:ibn-hisham-saqqa 4/161}
 
 ## In the Tabuk expedition
-Ibn Ishaq menganggap dia sebagai yang keempat menangis, saudara Banu Salama, di antara tujuh orang yang datang meminta kuda kepada Nabi — dia berkata tidak menemukan apa pun untuk membawanya, sehingga mereka berbalik dan mata mereka berlinang air mata. {cite:ibn-hisham-saqqa 4/161}
+Ibn Ishaq names him fourth of the Weepers, brother of Banu Salama, among the seven men who came asking the Prophet for mounts — he said he found nothing to carry them on, and they turned back with eyes overflowing with tears. {cite:ibn-hisham-saqqa 4/161}
 
 ## Tribe
-Ibn Ishaq menyebutkan garis keturunannya: saudara Banu Salama. {cite:ibn-hisham-saqqa 4/161}
+Ibn Ishaq gives his lineage: brother of Banu Salama. {cite:ibn-hisham-saqqa 4/161}
 
 ## Source notes and markers of doubt
-- Para editor menunjuk pada perselisihan mengenai nama-nama beberapa orang yang menangis (catatan hlm. 161).
+- The editors note a disagreement on some of the Weepers' names (note p. 161).

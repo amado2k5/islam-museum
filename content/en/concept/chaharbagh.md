@@ -2,21 +2,26 @@
 id: concept/chaharbagh
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/chaharbagh.md}
+translators: ["Claude Code (OCR-harvest worker H), translation"]
+status:
+  review: published
+provenance:
+  generated_by: "Claude Code (OCR-harvest worker H)"
+  model: claude-opus-5-5
+  run: ocr-harvest-2026-11-04
+  source: "source/rezavi-iranian-influence-indian-architecture-2002, pp. 129-131; source/brookes-gardens-of-paradise-1987, pp. 116, 125-127, 132, 151, 154"
 ---
-## Definisi
-Al-Jaharbagh adalah kebun buah yang terbagi menjadi empat bagian dengan saluran air dan lorong yang saling berpotongan, dikelilingi oleh tembok dan gerbang. Disiapkan oleh [[person/syed-ali-nadeem-rezavi|Sayed Ali Nadim Radwi]] Di antara hal-hal paling menonjol yang diwariskan Mongol dari tradisi Timurid Iran. {cite:rezavi-iranian-influence-indian-architecture-2002 p.129}
+## Definition
+The chaharbagh is a garden divided into four quarters by crossing water channels and walks, enclosed by screen walls and gateways. [[person/syed-ali-nadeem-rezavi|Syed Ali Nadeem Rezavi]] counts it among the most important things the Mughals took from the Iranian-Timurid tradition. {cite:rezavi-iranian-influence-indian-architecture-2002 p.129}
 
-## Masuknya ke India
-Babur memperkenalkan Jaharbagh ke India setelah tahun 1526 M. Di antara kebun buahnya yang dikenal adalah 'Bagh Fath' dan 'Bagh Nilofar' di Dolapur, kebun yang sekarang dikenal sebagai 'Ram Bagh' (Aram Bagh atau Bagh Gul Afshan, yang direnovasi dan dinamai Bagh Nur Afshan), dan 'Bagh Hasht Behesht,' keduanya di tepi kiri Sungai Jamna pada [[place/agra|Aku benci]]. {cite:rezavi-iranian-influence-indian-architecture-2002 p.129} {cite:rezavi-iranian-influence-indian-architecture-2002 p.130}
+## Arrival in India
+Babur introduced the chaharbagh to India after 1526. Among his gardens that have been identified are the Bagh-i Fath, the Bagh-i Nilufar at Dholpur, the garden now called Rambagh (Aram Bagh or Bagh-i Gul Afshan, later renovated by Nur Jahan and renamed Bagh-i Nur Afshan), and the Bagh-i Hasht Bihisht, the last two on the left bank of the Yamuna at [[place/agra|Agra]]. {cite:rezavi-iranian-influence-indian-architecture-2002 p.129} {cite:rezavi-iranian-influence-indian-architecture-2002 p.130}
 
-## Bingkai untuk kuil
-Jaharbagh menjadi bingkai biasa untuk tempat suci Mughal, dengan sebuah platform besar di tengah tempat makam berdiri, seperti dalam [[building/humayun-tomb|Makam Humayun]] Delhi, makam Akbar dan Maryam di Alexandra, makam Itimad al-Daula di Akhra, dan mausoleum Jahangir di Shahdira, Lahore. Adapun Taj Mahal, pusatnya bergeser dari pusat ke tepi sungai tempat mausoleum didirikan. {cite:rezavi-iranian-influence-indian-architecture-2002 p.129}
+## A setting for tombs
+The chaharbagh became the standard setting for Mughal tombs, with a large platform marking its centre: [[building/humayun-tomb|Humayun's tomb]] at Delhi, the tombs of Akbar and Mariam at Sikandara, the tomb of I'timad al-Dawla at Agra and the tomb of Jahangir at Shahdara near Lahore. At the Taj Mahal the focus moved from the centre to the edge, the river front, where the mausoleum was built. {cite:rezavi-iranian-influence-indian-architecture-2002 p.129}
 
-## Model untuk Kota
-Rizvi percaya bahwa Jharbagh tidak hanya menjadi elemen lanskap perkotaan Mughal tetapi juga menginspirasi perencanaan kota-kota itu sendiri, membangkitkan simetri sentralnya dalam perencanaan Fatehpur Sikri dan Shah Jahanabad. {cite:rezavi-iranian-influence-indian-architecture-2002 p.130} {cite:rezavi-iranian-influence-indian-architecture-2002 p.131}
+## A model for cities
+Rezavi holds that the chaharbagh became not only an element of the Mughal urban landscape but also inspired the layout of Mughal cities themselves, its centripetal symmetry being invoked in the planning of Fathpur Sikri and Shahjahanabad. {cite:rezavi-iranian-influence-indian-architecture-2002 p.130} {cite:rezavi-iranian-influence-indian-architecture-2002 p.131}
 
-## Dari Kabul ke Taj Mahal di Brooks
-melihat [[person/john-brookes|John Brooks]] Tradisi kebun yang dibawa Babur ke dataran India murni Persia: berpagar, pribadi, segi empat. {cite:brookes-gardens-of-paradise-1987 p.116} Dan contoh pertamanya [[building/bagh-i-vafa-kabul|Taman Vafa]] Di Kabul (1504 M) dengan surah, saluran, dan cekungan, {cite:brookes-gardens-of-paradise-1987 p.125} {cite:brookes-gardens-of-paradise-1987 p.127} maka [[building/ram-bagh-agra|Rambagh]] Di Akra. Dari tata letak persegi ini tumbuh kebun buah [[building/humayun-tomb|Makam Humayun]] yang kemudian menjadi jaringan saluran sempit dengan cekungan dangkal di persimpangannya, lalu saluran reflektif terkenal di depan. [[building/taj-mahal|Taj Mahal]]. {cite:brookes-gardens-of-paradise-1987 p.132} {cite:brookes-gardens-of-paradise-1987 p.154} Di kebun buah Shah Jahan di dataran, Jaharbagh kembali ke asal-usul Persia, tetapi kebun ini melebar dan kanal-kanal sempit berubah menjadi saluran air yang lebar. {cite:brookes-gardens-of-paradise-1987 p.151}
+## From Kabul to the Taj, in Brookes
+[[person/john-brookes|John Brookes]] calls the garden tradition Babur carried to the plains of India purely Persian: enclosed, private and quadripartite. {cite:brookes-gardens-of-paradise-1987 p.116} Its first instances are the [[building/bagh-i-vafa-kabul|Bagh-i Vafa]] at Kabul (1504), with wall, channels and tank, {cite:brookes-gardens-of-paradise-1987 p.125} {cite:brookes-gardens-of-paradise-1987 p.127} and then the [[building/ram-bagh-agra|Ram Bagh]] at Agra. From that squared layout grew the garden of [[building/humayun-tomb|Humayun's tomb]], a water parterre of narrow channels with shallow tanks at their crossings, and from it the famous reflecting canal of the [[building/taj-mahal|Taj Mahal]]. {cite:brookes-gardens-of-paradise-1987 p.132} {cite:brookes-gardens-of-paradise-1987 p.154} In Shah Jahan's gardens on the plains the chaharbagh returned to its Persian form, though much enlarged, its narrow channels becoming smooth canals. {cite:brookes-gardens-of-paradise-1987 p.151}

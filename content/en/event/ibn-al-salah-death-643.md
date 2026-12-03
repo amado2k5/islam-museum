@@ -1,12 +1,12 @@
 ---
 id: event/ibn-al-salah-death-643
 lang: en
-source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/ibn-al-salah-death-643.md}
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/event/ibn-al-salah-death-643.md}
 ---
-## Ringkasan
-Ibn Salah meninggal pada fajar hari Rabu, 25 Rabi' al-Thani 643 (September 1245) di Damaskus; usianya enam puluh enam tahun. {cite:tarikh-islam-dhahabi p. 188} {cite:shadharat-dhahab p. 230}
+## Summary
+Ibn al-Salah died at dawn, on Wednesday, 25 Rabi' II 643 (September 1245), in Damascus; he was sixty-six years old. {cite:tarikh-islam-dhahabi p. 188} {cite:shadharat-dhahab p. 230}
 
-## Pemakaman yang dikepung
-Ia digendong di pundaknya, dan kerumunan berkumpul di sekelilingnya penuh kekaguman dan kerendahan hati; shalat pemakaman diadakan di masjid, diikuti dengan shalat kedua di dalam Bab al-Faraj. Karena pengepungan kota oleh Khwarazmian, masyarakat terpaksa mundur; kurang dari sepuluh orang menggendongnya ke kandung kemih terakhirnya dan menguburnya di pemakaman Sufi, dan makamnya terlihat di sisi barat jalan. {cite:tarikh-islam-dhahabi p. 188}
+## Funerals under siege
+He was carried on his shoulders, and the crowd gathered around him, filled with admiration and humility; the funeral prayer was celebrated at the mosque, then a second prayer was recited inside Bab al-Faraj. Because of the siege of the city by the Khwarizmians, people had to turn back; fewer than ten people carried him to his final resting place and buried him in the Sufi cemetery, his grave being visible on the west side of the road. {cite:tarikh-islam-dhahabi p. 188}

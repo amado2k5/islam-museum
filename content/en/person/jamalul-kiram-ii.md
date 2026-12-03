@@ -2,26 +2,25 @@
 id: person/jamalul-kiram-ii
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/jamalul-kiram-ii.md}
+translators: []
 ---
 
-# Jamal Al-Karam II
+# Jamalul Kiram II
 
-## Ringkasan
-Jamal al-Karam II (27 Maret 1868 – 7 Juni 1936) adalah Sultan Sulu terakhir yang memiliki kedaulatan nyata, memerintah dari 22 Februari 1894 hingga ia turun tahta dari kekuasaan temporal pada 22 Maret 1915, dan tetap menjabat hingga wafat. Ia lahir sebagai Pangeran Karam, putra Sultan Jamal yang Agung, dan berurusan dengan Spanyol lalu Amerika Serikat: ia menandatangani Perjanjian Karam–Bates pada tahun 1899, menolak aneksasi setelah Washington membatalkannya pada tahun 1904, dan menandatangani Perjanjian Tukang Kayu pada tahun 1915, yang mengakhiri lebih dari empat abad pemerintahan Sulu. Ia kemudian menjabat di Senat Filipina dari tahun 1931 hingga 1934. {cite:wikipedia-jamalul-kiram-ii-en} {cite:wikidata-jamalul-kiram-ii}
+## Summary
+Jamalul Kiram II (27 March 1868 – 7 June 1936) was the last sultan of Sulu to hold sovereignty, reigning from 22 February 1894 until the surrender of his temporal power on 22 March 1915, and remaining titular sultan until his death. Born Amirul Kiram, a son of Sultan Jamal ul-Azam, he dealt with Spain and then with the United States: he signed the Kiram–Bates Treaty of 1899, resisted annexation after Washington abrogated it in 1904, and in 1915 signed the Carpenter Agreement that ended more than four centuries of Sulu sovereignty. He afterwards sat in the Philippine Senate from 1931 to 1934. {cite:wikipedia-jamalul-kiram-ii-en} {cite:wikidata-jamalul-kiram-ii}
 
-## Kenaikan dan Pemerintahan
-Ia naik takhta setelah Sultan Harun al-Rashid terpaksa turun tahta, seperti yang diklaim pada tahun 1894, ketika pendukung Datu memilihnya sebagai sultan; ia naik takhta setelah ketidakhadiran seremonial, ritual tradisional di mana sultan menjadi penguasa resmi. Selama dekade berikutnya, saat berperang dalam Perang Filipina-Amerika di Utara, Amerika Serikat merundingkan Perjanjian Karam–Bates tahun 1899, percaya bahwa sultan dapat membatasi perlawanan Moro dan menjaga Sulu tetap netral; Karam dan para penasihatnya, dipimpin oleh Haji Bhutto, menerima hal ini, mencari dukungan ekonomi Amerika dan takut akan agresi Amerika. {cite:wikipedia-jamalul-kiram-ii-en}
+## Accession and rule
+He rose to the throne after Sultan Harun Ar-Rashid was allegedly forced to abdicate in 1894, his datu supporters having elected him sultan; he ascended after the Gibha ceremony, the traditional rite by which a sultan formally becomes ruler. Over the following decade the United States, fighting the Philippine–American War to the north, negotiated the Kiram–Bates Treaty of 1899 in the belief that the sultan could suppress Moro resistance and keep Sulu neutral; Kiram and his advisers, most notably Hadji Butu, accepted it for American economic support and from fear of American aggression. {cite:wikipedia-jamalul-kiram-ii-en}
 
-Pada 2 Maret 1904, kantor Presiden Theodore Roosevelt menyatakan perjanjian tersebut batal demi hukum. Dengan aneksasi yang semakin dekat, Karam bergabung dalam perjuangan Moro melawan ekspansi Amerika, memperpanjang perang yang tidak seimbang di seluruh Kepulauan Sulu selama sembilan tahun. Pada 22 Maret 1915, ia tunduk pada Perjanjian Carpenter, yang menetapkan jatuhnya Kesultanan dan kedaulatan penuh Amerika atas wilayah lamanya; di bawah pemerintahan ini, ia diizinkan mempertahankan gelar dan statusnya sebagai kepala Islam di Sulu hingga kematiannya, posisi yang syaratnya kemudian memicu konflik di Borneo utara. {cite:wikipedia-jamalul-kiram-ii-en}
+On 2 March 1904 President Theodore Roosevelt's office declared the treaty null and void. With annexation looming, Kiram joined the Moro struggle against American expansion, prolonging an asymmetrical war across the Sulu Archipelago for nine years. On 22 March 1915 he resigned himself to the Carpenter Agreement, constituting the fall of the sultanate and full American sovereignty over its former lands; under it he was allowed to keep his title and his role as head of Islam in Sulu until his death, a retention whose terms later fed the North Borneo dispute. {cite:wikipedia-jamalul-kiram-ii-en}
 
-## Kehidupan kemudian dan kematian
-Ia diangkat menjadi anggota Senat Filipina untuk distrik ke-12 pada tahun 1931 dan menjabat satu periode hingga 1934. Ia tetap tinggal di Mayimpong sepanjang sisa hidupnya, di mana ia meninggal setelah sakit ginjal pada 7 Juni 1936. Meskipun ia memiliki tujuh putri, tidak mungkin menunjuk ahli waris perempuan sesuai aturan yang disebutkan dalam artikel tersebut karena ia tidak memiliki putra; adik laki-lakinya, Raja Muda Muwalal Wasit, dinyatakan sebagai sultan baru (pemegang gelar), tetapi ia dibunuh sebelum dinobatkan. {cite:wikipedia-jamalul-kiram-ii-en}
+## Later life and death
+He was appointed a senator of the Philippines for the 12th district in 1931 and served one term, until 1934. He continued to live at his residence at Maimbung for the remainder of his life, dying there after kidney troubles on 7 June 1936. Although he had seven daughters, no woman could be appointed heir under the rule the article states, for he had no son; his youngest brother, the Rajah Muda Muwallil Wasit, was proclaimed the new (titular) sultan, but was murdered before being crowned. {cite:wikipedia-jamalul-kiram-ii-en}
 
 ## Faith
-Catatan sektenya anonim, dan statusnya tidak ditandai. Tidak ada sumber yang memberinya nilai agama sama sekali: infobox artikel bahasa Inggris tidak memiliki bidang agama, Wikidata tidak memiliki nilai agama, dan tidak ada teks yang menyebutkan sekte atau afiliasi pribadi dengannya. Apa yang dicatat artikel hanyalah sebuah posisi: bahwa berdasarkan Konvensi 1915, dia mempertahankan posisinya sebagai kepala Islam di Sulu, dan kepresidenan kesultanan Muslim yang bukan sekte pribadi. Tanpa pembacaan sektarian, tidak ada yang berada di batas satu sumber. {cite:wikipedia-jamalul-kiram-ii-en} {cite:wikidata-jamalul-kiram-ii}
+His faith is recorded as unknown, and the case is not flagged. No source gives him a religion value at all: the English article's infobox carries no religion field, Wikidata carries none, and no text names a school or an affiliation for him personally. What the article records is an office — that under the 1915 agreement he kept his role as head of Islam in Sulu — and the headship of a Muslim sultanate is not a personal school. With no school reading in existence, there is nothing to stand one source short. {cite:wikipedia-jamalul-kiram-ii-en} {cite:wikidata-jamalul-kiram-ii}
 
-## Referensi
-- Sumber-sumber yang disebutkan di atas, yang tercatat dalam `data/source/`.
-- Terjemahan dan penyuntingan selanjutnya dari artikel memerlukan tinjauan berkala dengan tanggal pembaruan yang jelas.
+## Sources
+- The defined source entities cited above, recorded in `data/source/`.
+- Revisions of this article must be dated, and must name the source that changed each fact.

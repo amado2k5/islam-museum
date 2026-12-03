@@ -2,17 +2,16 @@
 id: person/mustafa-akyol
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/mustafa-akyol.md}
+translators: []
 ---
-## Ringkasan
-Mustafa Akyol (lahir 20 Februari 1972) adalah seorang penulis, jurnalis, dan intelektual Turki, dikenal karena advokasinya dalam mereformasi isu-isu penistaan agama, murtad, dan hubungan gender di dunia Muslim. {cite:wikipedia-mustafa-akyol-en} {cite:wikidata-mustafa-akyol}
+## Summary
+Mustafa Akyol (born 20 February 1972) is a Turkish writer, intellectual and journalist, known for his advocacy of reform on blasphemy, apostasy and gender relations in the Muslim world, and described as a notable Muslim modernist and reformer. {cite:wikipedia-mustafa-akyol-en} {cite:wikidata-mustafa-akyol}
 
-## Kehidupan Awal dan Pendidikan
-Ia lahir dari jurnalis Taha Akyol dan menerima pendidikan awalnya di Ankara. Ia lulus dari Departemen Hubungan Internasional di Universitas Bogazici di Istanbul dan meraih gelar magister sejarah dengan tesis tentang isu Kurdi di Turki, yang kemudian diterbitkan dalam sebuah buku. {cite:wikipedia-mustafa-akyol-en}
+## Early life and education
+He was born to the journalist Taha Akyol and received his early education in Ankara. He graduated from Istanbul Nişantaşı Anadolu Lisesi and from the International Relations Department of Boğaziçi University, and earned his master's in its History Department with a thesis on Turkey's Kurdish question, later published as a book. {cite:wikipedia-mustafa-akyol-en}
 
-## Karier dan Karya
-Ia menulis kolom reguler untuk Hürriyet Daily News dan publikasi Turki serta internasional, menjadi penulis opini kontributor untuk International New York Times pada 2013, dan berbicara di TED tentang "Iman versus Tradisi dalam Islam." Buku-bukunya dalam bahasa Inggris meliputi: "Islam Tanpa Ekstremisme: Argumen Muslim untuk Kebebasan" (2011) dan "The Islamic Jesus" (2017). Ia mengkritik ekstremisme Islam dan sekularisme Turki dan telah menjadi senior fellow di Cato Institute sejak 2018. {cite:wikipedia-mustafa-akyol-en}
+## Career and works
+He has written regular columns for Hürriyet Daily News and other Turkish and international publications, became a contributing opinion writer for the International New York Times in 2013, and spoke at TED on 'Faith versus tradition in Islam'. His English-language books are Islam without Extremes: A Muslim Case for Liberty (2011), long-listed for the Lionel Gelber Prize, and The Islamic Jesus (2017). He has criticised both Islamic extremism and Turkish secularism, and his later commentary criticised the governing AKP for adopting authoritarian habits. Since 2018 he has been a senior fellow at the Cato Institute. {cite:wikipedia-mustafa-akyol-en}
 
-## Referensi
-- Sumber-sumber yang disebutkan di atas, yang tercatat dalam `data/source/`.
+## Sources
+- The defined source entities cited above, recorded in `data/source/`.

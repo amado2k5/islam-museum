@@ -2,14 +2,13 @@
 id: building/juyushi-mosque-cairo
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/building/juyushi-mosque-cairo.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Masjid Juwaishi di Kairo, yang juga dikenal sebagai Ras (Observatorium), terletak di sebelah Rumah Al-Antaki. Al-Afdal memulai masjid tersebut tetapi tidak menyelesaikannya; masjid itu selesai ketika ia diangkat ke observatorium {cite:khitat-maqrizi-1998 p.400}.
+The Juyushi Mosque in Cairo, also called al-Rasd (the observatory), stood next to al-Antaki's house. Al-Afdal began it and did not finish it; it was completed when it was assigned to the observatory {cite:khitat-maqrizi-1998 p.400}.
 
-## Cincin Agung
-Sebuah cincin besar yang terletak di Masjid Gajah dipindahkan ke sini. Tiang-tiang panjangnya dipasang, cincin tersebut dinaikkan ke atap, dan diletakkan di dua kolom marmer {cite:khitat-maqrizi-1998 p.400}.
+## The great ring
+A large ring that had been in the Fil mosque was moved here. Its long masts were brought in, the ring was hauled up to the roof, and it was set on two marble columns {cite:khitat-maqrizi-1998 p.400}.
 
-## Transportasi Observatorium
-Cincin kedua yang terbuat dari bata merah dibangun di bawah masjid. Ketika masjid selesai dibangun, Al-Afdal tewas, dan uang Sultan yang digunakan untuk upah dan persediaan hanya sekitar seratus enam puluh dinar. Kemudian, Al-Ma'mun Al-Bataihi memerintahkan observatorium dipindahkan ke Bab al-Nasr di Kairo {cite:khitat-maqrizi-1998 p.401}.
+## Moving the observatory
+A second ring, of red brick, was built under the mosque. When it was finished, al-Afdal was killed, and the sultan's money spent on wages and supplies came to only about a hundred and sixty dinars. Later al-Ma'mun al-Bata'ihi ordered the observatory moved to Bab al-Nasr in Cairo {cite:khitat-maqrizi-1998 p.401}.

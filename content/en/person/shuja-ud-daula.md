@@ -2,22 +2,21 @@
 id: person/shuja-ud-daula
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/shuja-ud-daula.md}
+translators: []
 ---
 
 ## Summary
 
-Shuja al-Dawla (19 Januari 1732 – 26 Januari 1775) adalah wakil Uddha III dan Wazir Agung Kekaisaran Mughal dari 5 Oktober 1754 hingga kematiannya. Ia adalah putra Safdar Genk {cite:wikipedia-shuja-ud-daula-ar}.
+Shuja-ud-Daula (19 January 1732 – 26 January 1775) was the third Nawab of Awadh and Grand Vizier of the Mughal Empire, from 5 October 1754 until his death, a son of Safdar Jang {cite:wikipedia-shuja-ud-daula-en}.
 
-## Banipat dan Boxar serta Allahabad
+## Panipat, Buxar and Allahabad
 
-Ia membenci wazir Imad Mulk yang didukung Maratha, sehingga ia mendukung pangeran pengasingan Ali Kohar — yang kemudian menjadi Shah Alam II — melawan para perebut kekuasaan di Delhi dan menjadi wazir agung kekaisaran {cite:wikipedia-shuja-ud-daula-en}. Pada Pertempuran Ketiga Panipat tahun 1761, ia bertempur bersama Ahmad Shah si Abdali dan membantu memutus jalur pasokan Maratha {cite:wikipedia-shuja-ud-daula-en}. Pada tahun 1764, ia bersekutu dengan Shah Alam II dan Mir Qasim melawan East India Company dan dikalahkan di Buxar; Perjanjian Allahabad tahun 1765 mengembalikan negaranya kepadanya dengan konsesi tanah dan denda berat, menandai awal dari subordinasi Oudh kepada perusahaan tersebut {cite:wikipedia-shuja-ud-daula-en}. Ia memerintah dari Faizabad, yang ia bangun sebagai ibu kotanya, meninggal di sana pada 26 Januari 1775, dan dimakamkan di Kalab Bari {cite:wikipedia-shuja-ud-daula-en} {cite:wikidata-shuja-ud-daula}.
+He despised the Maratha-backed vizier Imad-ul-Mulk, backed the exiled Prince Ali Gauhar — the future Shah Alam II — against the usurpers at Delhi, and rose to Grand Vizier of the empire {cite:wikipedia-shuja-ud-daula-en}. At the Third Battle of Panipat in 1761 he fought beside Ahmad Shah Durrani and helped cut the Marathas' supply lines {cite:wikipedia-shuja-ud-daula-en}. In 1764 he allied with Shah Alam II and Mir Qasim against the East India Company and was defeated at Buxar; the Treaty of Allahabad of 1765 restored his state at the price of territory and a heavy indemnity, and began Awadh's subordination to the Company {cite:wikipedia-shuja-ud-daula-en}. He ruled from Faizabad, which he developed into his capital, died there on 26 January 1775, and was buried at Gulab Bari {cite:wikipedia-shuja-ud-daula-en} {cite:wikidata-shuja-ud-daula}.
 
 ## Faith
 
-Ia mencatat doktrinnya sebagai Syiah Dua Belas dan mendokumentasikan. Artikel Arab menyatakan bahwa agamanya adalah Muslim Syiah. {cite:wikipedia-shuja-ud-daula-ar}, dan artikel tentang negara bagian Oude di Inggris, yang mengutip Ensiklopedia Islam, menyatakan bahwa para deputi Oude adalah Muslim Syiah yang menjadikan Syiah sebagai agama resmi negara {cite:wikipedia-oudh-state-en}; artikel berbahasa Inggrisnya menggambarkan Oudh selama masa pemerintahannya sebagai kerajaan Syiah yang imigran Syiah dari Kashmir memandang negara bagian ini sebagai lengan Syiah dominan di India {cite:wikipedia-shuja-ud-daula-en}. Menurut aturan pendiri pada 1 November 2026, sertifikat-sertifikat ini membuktikan, dalam konteks rumah dan pengadilan Nisaburi Twelver, nilai 'Dua Belas Syia'a'; nilai kategori Wikidata dan artikel adalah data struktural yang belum dihitung.
+His faith is recorded as Shia Twelver, documented. The Arabic article gives his religion as Shia Muslim {cite:wikipedia-shuja-ud-daula-ar}, and the English Oudh State article states, citing the Encyclopaedia of Islam, that the Nawabs of Oudh were Shia Muslims who promoted Shia as the state religion {cite:wikipedia-oudh-state-en}; his own English article's body describes his Awadh as a Shi'a kingdom whose Kashmiri Shi'a migrants looked to the state as the sword-arm of the Shi'as in India {cite:wikipedia-shuja-ud-daula-en}. Under the founder's mapping of 1 November 2026 these attestations, in the Twelver context of his Nishapuri house and court, settle shia-twelver; Wikidata's religion value and the articles' category filings are structured data and were not counted.
 
-## Catatan untuk Peneliti
+## Notes for researchers
 
-Artikel berbahasa Inggris dan Wikidata sepakat tentang akurasi harian kelahirannya (19 Januari 1732 di Delhi) dan kematiannya (26 Januari 1775 di Faizabad). {cite:wikipedia-shuja-ud-daula-en} {cite:wikidata-shuja-ud-daula}. Ayahnya, Safdar Jank, belum memiliki catatan di museum, sehingga tidak ada hubungan ayah yang tercatat; putranya Asif al-Dawla memiliki hubungan anak laki-laki dalam catatannya. Faizabad belum memiliki catatan tempat, jadi tidak ada tempat kematian yang tercatat.
+The English article and Wikidata agree at day precision on both his birth (19 January 1732, at Delhi) and his death (26 January 1775, at Faizabad) {cite:wikipedia-shuja-ud-daula-en} {cite:wikidata-shuja-ud-daula}. His father Safdar Jang has no museum record yet, so no father edge is recorded; his son Asaf-ud-Daula carries the child edge in his own record. Faizabad has no museum place record yet, so no death-place edge is recorded.

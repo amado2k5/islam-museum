@@ -2,10 +2,10 @@
 id: person/salah-al-din-ibn-yusuf-al-kahhal
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/salah-al-din-ibn-yusuf-al-kahhal.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Salah al-Din ibn Yusuf al-Kahal adalah seorang dokter dari generasi terakhir resi Arab, yang tumbuh di kota Aleppo menurut ensiklopedia tersebut. {cite:mawsuat-a3lam-ulama-adaba}
+## Overview
+Salah al-Din ibn Yusuf al-Kahhal, a physician of the last generation of Arab sages. He grew up in the city of Aleppo, according to the encyclopedia {cite:mawsuat-a3lam-ulama-adaba}.
 
-Ia meninggal pada tahun 696 H (1296 M). {cite:mawsuat-a3lam-ulama-adaba}
+## Death
+He died in the year 696 AH (1296 CE) {cite:mawsuat-a3lam-ulama-adaba}.

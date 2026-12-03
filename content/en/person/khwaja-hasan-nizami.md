@@ -2,36 +2,35 @@
 id: person/khwaja-hasan-nizami
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/khwaja-hasan-nizami.md}
+translators: []
 ---
 
-# Khawaja Hassan al-Nizami
+# Khwaja Hasan Nizami
 
-## Ringkasan
+## Summary
 
-Khawaja Hassan Al-Nizami (lahir dengan nama Sayyid Ali Hassan; 1878–1955) adalah seorang wali Sufi India, seorang esais, humoris, dan satiris Urdu yang terkenal. Ia menulis banyak artikel untuk majalah "Makhzan Al-Akhbar."{cite:wikipedia-khwaja-hasan-nizami-ar} Artikel Urdu menggambarkannya sebagai seorang Sufi dari tarekat Jashti dan tokoh sastra Urdu, lahir di makam Nizamuddin Auliya di Delhi, tempat ayahnya terkait dengan makam tersebut.{cite:wikipedia-khwaja-hasan-nizami-ur}
+Khwaja Hasan Nizami (born Syed Ali Hasan; 26 December 1878 – 31 July 1955) was an Indian Sufi saint and a noted Urdu essayist, humorist and satirist who wrote many essays for the Makhzan Akhbar magazine.{cite:wikipedia-khwaja-hasan-nizami-en} The Urdu article calls him a Sufi of the Chishti silsila and an Urdu writer, and records that he was born at the shrine of Nizamuddin Auliya in Delhi, where his father was attached to the shrine.{cite:wikipedia-khwaja-hasan-nizami-ur}
 
-## Masa kecilnya
+## Early life
 
-Kakek dari pihak ibu, Ghulam Hassan al-Jashti, adalah teman dan penasihat spiritual Bahadur Shah Zafar, kaisar Mughal terakhir. Ia sering mengunjungi Benteng Merah; ibunya sering menceritakan kisah tentang keluarga Mongol yang pernah ia dengar dari ayahnya. Ia sendiri bertemu dengan putri Zafar, Kulthum Zamani Begum.{cite:wikipedia-khwaja-hasan-nizami-ar} Artikel Urdu menambahkan bahwa ia tidak menerima pendidikan formal tetapi belajar sendiri hingga menguasai bahasa Arab, Persia, dan Urdu, dan memulai hidupnya dengan menjual buku yang membawa bundel mereka berjalan dari Delhi Lama ke New Delhi.{cite:wikipedia-khwaja-hasan-nizami-ur}
+His maternal grandfather, Ghulam Hasan Chisti, was a friend and spiritual adviser to Bahadur Shah Zafar, the last Mughal emperor, and frequently visited the Red Fort; his mother told him the stories of the Mughal family she had heard from her father, and he himself met Zafar's daughter Kulsum Zamani Begum.{cite:wikipedia-khwaja-hasan-nizami-en} The Urdu article adds that he received no formal schooling but educated himself, attaining command of Arabic, Persian and Urdu, and that he began by carrying bundles of books on foot from Old Delhi to New Delhi to sell.{cite:wikipedia-khwaja-hasan-nizami-ur}
 
-## Karya-karyanya
+## Writings
 
-Ia dikreditkan dengan lebih dari lima ratus buku tentang berbagai topik, termasuk peristiwa Revolusi India tahun 1857.{cite:wikipedia-khwaja-hasan-nizami-en} Di antara bukunya adalah: "Fatimi Da'wat Islam" (1920), "Ghadar Ki Subh Aur Sham," "Krishan Beiti," dan "Air Mata Babi," yang merupakan kisah para penyintas pemberontakan 1857, serta otobiografinya "Ab Beiti"; ia juga menerbitkan memoar Bahadur Shah Zafar.{cite:wikipedia-khwaja-hasan-nizami-ar} Artikel dalam bahasa Urdu menyebutkan bahwa beberapa karyanya berjumlah sekitar empat puluh dan sekitar tiga ratus karya lainnya, yang merinci karier jurnalistiknya di surat kabar "Ra'it," "Munadi," dan surat kabarnya "Tawhid," yang ia terbitkan dari Meerut.{cite:wikipedia-khwaja-hasan-nizami-ur}
+He is credited with more than five hundred books on an amazing variety of subjects, including accounts of the Indian Rebellion of 1857.{cite:wikipedia-khwaja-hasan-nizami-en} Among his many books are Fatami Dawat-i-Islam (1920), Gadar ki Subah aur Sham, Krishan Beeti, Begumat Kay Ansoo ("Tears of the Begums", stories of survivors of the uprising of 1857), and his autobiography Ap Biti; he also published Bahadur Shah Zafar's diary.{cite:wikipedia-khwaja-hasan-nizami-en} The Urdu article puts his works at around forty by one count and near three hundred by another, and notes his journalistic career with the newspapers Raiyyat, Munadi and his own Tauheed, published from Meerut.{cite:wikipedia-khwaja-hasan-nizami-ur}
 
-## Sufisme dan Murid-muridnya
+## Sufism and disciples
 
-Ia berasal dari garis keturunan Nizam al-Din Awliya yang terkenal, menikmati kehormatan luas di dunia Islam, dan memiliki banyak murid yang pengaruhnya muncul dalam sastranya.{cite:wikipedia-khwaja-hasan-nizami-ar} Artikel Urdu menyatakan bahwa ia menjaga rantai kesetiaan dan bimbingan tetap berjalan, dan bahwa tak terhitung orang bergabung dengan lingkaran murid-muridnya.{cite:wikipedia-khwaja-hasan-nizami-ur}
+He was of Nizamuddin Auliya's known silsila, and widely honoured in the Muslim world.{cite:wikipedia-khwaja-hasan-nizami-en} Being a Sufi, he had many disciples, and it appeared in his literature.{cite:wikipedia-khwaja-hasan-nizami-en} The Urdu article states that he maintained the practice of piri-muridi — taking and guiding disciples — and that countless people entered his circle of discipleship.{cite:wikipedia-khwaja-hasan-nizami-ur}
 
-## Muharram di Delhi
+## Muharram in Delhi
 
-Setelah pemisahan India pada tahun 1947, sebagian besar Muslim Delhi bermigrasi ke Pakistan, dan tidak ada lagi penceramah Syiah di kota yang berpidato di dewan selama Muharram; jadi Khwaja Hasan Nizami mengisi kekosongan itu dengan berbicara di dewan di Banga Sharif, didukung oleh Maulana Ahmad Saeed, Maulana Zubair Qureshi, dan Hakim Vyas Dev Mishra, meskipun ia sendiri berafiliasi dengan komunitas Sunni.{cite:wikipedia-khwaja-hasan-nizami-ar}
+After Partition in 1947, most of Delhi's Muslims had migrated to Pakistan and the city had no Shia orator to address the majlis during Muharram; Nizami filled the gap by addressing the majlis at Panja Sharif, supported by Maulana Ahmad Saeed, Maulana Zubair Qureshi and Justice Vyas Dev Mishra, despite his himself being part of the Ahl us Sannah wal Jammah.{cite:wikipedia-khwaja-hasan-nizami-en}
 
-## Kematian dan dampaknya
+## Death and legacy
 
-Ia meninggal pada 31 Juli 1955 di Delhi dan dimakamkan di makam Nizamuddin Auliya.{cite:wikipedia-khwaja-hasan-nizami-ur} Dr. Majid Deobandi menulis disertasi doktoral tentang dirinya, dan Marcia Hermansen dari Loyola University di Chicago menyusun daftar bibliografi karya-karyanya.{cite:wikipedia-khwaja-hasan-nizami-en}
+He died on 31 July 1955 in Delhi and was buried within the enclosure of Nizamuddin Auliya's shrine.{cite:wikipedia-khwaja-hasan-nizami-ur} A doctoral thesis has been written on him by Dr Majid Deobandi, and Marcia Hermansen of Loyola University Chicago has compiled a bibliography of his publications.{cite:wikipedia-khwaja-hasan-nizami-en}
 
-## Referensi
+## References
 
-{{cite:wikipedia-khwaja-hasan-nizami-ar}} {{cite:wikipedia-khwaja-hasan-nizami-en}} {{cite:wikipedia-khwaja-hasan-nizami-ur}} {{cite:wikidata-khwaja-hasan-nizami}}
+{{cite:wikipedia-khwaja-hasan-nizami-en}} {{cite:wikipedia-khwaja-hasan-nizami-ar}} {{cite:wikipedia-khwaja-hasan-nizami-ur}} {{cite:wikidata-khwaja-hasan-nizami}}

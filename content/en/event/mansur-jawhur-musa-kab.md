@@ -1,14 +1,14 @@
 ---
 id: event/mansur-jawhur-musa-kab
 lang: en
-source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/mansur-jawhur-musa-kab.md}
+source_lang: id
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-en-2026-12-01, source: content/id/event/mansur-jawhur-musa-kab.md}
 ---
-## Ringkasan
-Al-Baldhari menceritakan bahwa [[person/mughallis-al-abdi|Mughles Al-Abdi]] Pergi ke [[person/mansur-ibn-jawhur|Mansour bin Jamhar Al-Kalbi]] Saat berada di rantai transportasi, dia menemukannya, membunuhnya, dan mengalahkan pasukannya. {cite:futuh-buldan-maarif-1407}
+## Summary
+Al-Baladhuri narrated that [[person/mughallis-al-abdi|Mughlis al-Abdi]] go to [[person/mansur-ibn-jawhur|Mansur ibn Jumhur al-Kalbi]] while in the transmission chain, he finds her, kills her, and defeats her troops. {cite:futuh-buldan-maarif-1407}
 
 ## Musa ibn Ka'b
-Abu Muslim menandatangani kontrak dengan [[person/musa-ibn-kab-al-tamimi|Musa ibn Ka'b al-Tamimi]] Ia mengarahkannya ke cabang itu. Ia bertemu Mansur, yang ia dan tentaranya kalahkan, dan saudaranya Mansur tewas dalam pertempuran. Mansur melarikan diri hingga pasir mengendap dan mati karena haus. {cite:futuh-buldan-maarif-1407}
+Abu Muslim made a contract with [[person/musa-ibn-kab-al-tamimi|Musa ibn Ka'b al-Tamimi]] and directed him to that branch. He met Mansur, who defeated him and his troops, and killed his brother Manzur in battle. Mansur fled until the sand settled, and he died of thirst. {cite:futuh-buldan-maarif-1407}
 
-Ia menunjuk Musa, gubernur Sindh, yang kemudian menghancurkan [[place/al-mansura|Mansura]], memperluas masjidnya, dan menaklukkan serta menaklukkannya. {cite:futuh-buldan-maarif-1407}
+Moses appointed the governor of Sindh, destroying [[place/al-mansura|Mansurah]], expanding his mosque, and conquering and conquering it. {cite:futuh-buldan-maarif-1407}

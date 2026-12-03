@@ -2,11 +2,10 @@
 id: person/al-nayhi-imad-al-din
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-nayhi-imad-al-din.md}
+translators: []
 ---
 ## Overview
-Imad al-Din Abu Muhammad Abd al-Rahman ibn Abdullah al-Nihy al-Shafi'i — dari Nayeh, sebuah kota kecil di antara Sijistan dan Isfarayen; Ibn al-Sam'ani dalam silsilahnya mengatakan bahwa ia "baik berbudi luhur, berpengetahuan dan pekerja keras, menghafal emas, bersemangat untuk hadis dan penyebarannya, religius, diberkati, sering berdoa dan beribadah, serta memiliki kepribadian yang mulia." {cite:shadharat-dhahab p. 628-629}
+'Imad al-Din Abu Muhammad 'Abd al-Rahman b. 'Abdallah al-Nayhi the Shafi'i — of Nayh, a small town between Sijistan and Isfarayin; Ibn al-Sam'ani says in al-Ansab he was "a virtuous imam, learned and working, a memoriser of gold, eager for hadith and its spread, devout, blessed, much praying and worshipping, of fine character." {cite:shadharat-dhahab p. 628-629}
 
-## sekte
-Ia belajar hukum di bawah bimbingan al-Baghawi, dan sekelompok besar ulama terbentuk di bawah bimbingannya; Ibn al-Sam'ani menghadiri sesi dikte di Marw. Ulama Syafi'i di negeri itu, ia memiliki sebuah buku tentang sekolah yang diperiksa Ibn Salah, beserta kutipan langka. Ia meninggal pada Sha'ban 548 H. {cite:shadharat-dhahab p. 628-629}
+## His madhhab
+He read fiqh under al-Baghawi and a great company of scholars was formed on him; Ibn al-Sam'ani attended his dictation sessions at Marw. Shaykh of the Shafi'is of that land, he has a book in the madhhab which Ibn al-Salah inspected and excerpted for rarities. He died in Sha'ban 548. {cite:shadharat-dhahab p. 628-629}

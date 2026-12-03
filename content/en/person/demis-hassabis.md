@@ -2,25 +2,24 @@
 id: person/demis-hassabis
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/demis-hassabis.md}
+translators: []
 ---
-# Dems Haspice
+# Demis Hassabis
 
-Dems Hasabes (lahir 27 Juli 1976) adalah peneliti dan pengusaha AI asal Inggris, salah satu pendiri DeepMind, serta penerima Nobel Kimia 2024. Artikel Inggris, Arab, Persia, Urdu, dan Wiki memberikan data kelahirannya pada 27 Juli 1976 di London. {cite:wikipedia-hassabis-en} {cite:wikipedia-hassabis-ar} {cite:wikipedia-hassabis-fa} {cite:wikipedia-hassabis-ur} {cite:wikidata-hassabis}
+Demis Hassabis (born 27 July 1976) is a British artificial-intelligence researcher and entrepreneur, co-founder of DeepMind and co-recipient of the 2024 Nobel Prize in Chemistry. The English, Arabic, Persian and Urdu articles and Wikidata give his birth on 27 July 1976 at London. {cite:wikipedia-hassabis-en} {cite:wikipedia-hassabis-ar} {cite:wikipedia-hassabis-fa} {cite:wikipedia-hassabis-ur} {cite:wikidata-hassabis}
 
-## Masa kecil dan pendidikannya
+## Early life and education
 
-Hasabes lahir di London dari pasangan Kostas dan Angela Hasabes; ayahnya adalah Siprus Yunani dan ibunya keturunan Tionghoa-Singapura, dan ia tumbuh besar di London Utara. Ia adalah seorang prodigi catur, mencapai tingkat master pada usia tiga belas tahun, membeli komputer catur pertamanya, dan belajar pemrograman secara otodidak. Setelah berkarier awal di bidang video game di Bullfrog Productions, ia belajar ilmu komputer di University of Cambridge, mendirikan perusahaan game Elixir Studios, dan kemudian meraih gelar PhD di bidang neurosains dari University College London pada tahun 2009. {cite:wikipedia-hassabis-en}
+Hassabis was born in London to Costas and Angela Hassapis; his father is a Greek Cypriot and his mother a Chinese Singaporean, and he grew up in North London. A chess prodigy who reached master standard at thirteen, he bought his first computer from chess winnings and taught himself to program. After early work in video games at Bullfrog Productions he studied computer science at the University of Cambridge, founded the games company Elixir Studios, and then took a doctorate in neuroscience at University College London in 2009. {cite:wikipedia-hassabis-en}
 
-## Karier dan Risetnya
+## Career and research
 
-Pada tahun 2010, Hasabase ikut mendirikan DeepMind di London, yang diakuisisi oleh Google pada tahun 2014. Di bawah kepemimpinannya, DeepMind memproduksi AlphaGo, yang mengalahkan pemain global Go Lee Sedwell pada tahun 2016, dan Alphafold, yang prediksi struktur proteinnya membuat Hasabase dan John Gamper meraih Nobel Kimia pada tahun 2024, serta Breakthrough Prize, Gardner Prize, dan Lasker Prize. Ia mendirikan perusahaan penemuan farmasi Isomorphic Labs pada tahun 2021, menerima Order of the British Empire pada tahun 2017, gelar Persian pada tahun 2024, dan bekerja sebagai penasihat pemerintah Inggris tentang kecerdasan buatan. Artikel tersebut juga mencatat transisinya menjadi ketua Google DeepMind dan posisi Chief Alphabet Scientist. {cite:wikipedia-hassabis-en}
+In 2010 Hassabis co-founded DeepMind in London; Google acquired the company in 2014. Under his leadership DeepMind produced AlphaGo, which defeated the world-class Go player Lee Sedol in 2016, and AlphaFold, whose protein-structure predictions earned Hassabis and John Jumper the 2024 Nobel Prize in Chemistry, along with the Breakthrough Prize, the Gairdner Award and the Lasker Award. He founded the drug-discovery company Isomorphic Labs in 2021, was appointed CBE in 2017 and knighted in 2024, and serves as a UK government AI adviser. The article as read records his move to chairman of Google DeepMind and chief scientist of Alphabet. {cite:wikipedia-hassabis-en}
 
 ## Religion
 
-Ia mencatat agamanya secara anonim. Tidak ada sumber dari apa yang ia baca yang menyebutkan afiliasi agama: artikel dalam bahasa Inggris, Arab, Persia, dan Urdu tidak membahas agama, dan Wikidata tidak memiliki nilai agama. Orang tuanya — ayah Siprus Yunani dan ibu Tionghoa Singapura — memiliki latar belakang keluarga, tidak ada kesaksian afiliasi, dan komentar umumnya tentang filsafat dan kesadaran tidak menunjukkan afiliasi apapun. {cite:wikipedia-hassabis-en} {cite:wikipedia-hassabis-ar} {cite:wikidata-hassabis}
+His faith is recorded as unknown. No source read names any religious affiliation for him: the English, Arabic, Persian and Urdu articles are silent on religion, and Wikidata carries no religion value. His parentage — a Greek Cypriot father and a Chinese Singaporean mother — is family background, not attestation, and his public commentary on philosophy and consciousness is not an affiliation statement either way. {cite:wikipedia-hassabis-en} {cite:wikipedia-hassabis-ar} {cite:wikidata-hassabis}
 
 ## Sources
-- Entitas sumber yang disebutkan di atas, terdaftar di `data/source/`.
-- Ulasan artikel ini harus diberi tanggal dan disebutkan sumber yang mengubah setiap insiden.
+- The defined source entities cited above, recorded in `data/source/`.
+- Revisions of this article must be dated, and must name the source that changed each fact.

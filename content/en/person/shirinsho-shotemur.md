@@ -2,15 +2,14 @@
 id: person/shirinsho-shotemur
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/shirinsho-shotemur.md}
+translators: []
 ---
-## Ringkasan
+## Summary
 
-# Cherincho Shotmore
+# Shirinsho Shotemur
 
-Shirinshoh Shohtemur (Tajik: Shirinshoh Shohtemur; 1 Desember 1899 – 27 Oktober 1937) adalah seorang politikus Soviet Tajik yang memainkan peran penting dalam pendirian Soviet Tajikistan. Ia lahir di wilayah Shognon, Emirat Bukhara, dari keluarga petani miskin, bekerja di pabrik di Tashkent dari tahun 1914 hingga 1918, dan memulai karier politiknya pada tahun 1921 ketika ia bergabung dengan Partai Komunis dan dikirim kembali ke Pamir sebagai anggota tim politik-militer; dari tahun 1923 hingga 1924, ia bekerja sebagai instruktur di Bagian Minoritas Nasional Komite Sentral Partai Komunis Tajikistan, sambil secara bersamaan memimpin Departemen Komunis Tajikistan.{cite:wikipedia-shirinsho-shotemur-en}
+Shirinsho Shotemur (Tajik: Shirinshoh Shohtemur; 1 December 1899 – 27 October 1937) was a Tajik Soviet politician who played a leading part in the founding of Soviet Tajikistan. He was born in Shughnon District in the Emirate of Bukhara to a poor farmer family, worked at a factory in Tashkent from 1914 to 1918, and began a political career in 1921, when he joined the Communist Party and was sent back to the Pamirs as a member of a political-military team; in 1923–1924 he worked as an instructor of the department of national minorities of the Tajik Communist Party Central Committee and at the same time headed the Tajik communist section.{cite:wikipedia-shirinsho-shotemur-en}
 
-Shotmur adalah salah satu penggagas utama Republik Sosialis Soviet Tajik dalam Republik Sosialis Soviet Uzbek, yang didirikan pada tahun 1924. Sejak tahun 1927, ia menjadi perwakilan Republik Soviet Tajikistan di Republik Soviet Uzbekistan; pada tahun 1929, ia berhasil bersikeras untuk menggabungkan wilayah Sughd ke Republik Soviet Tajikistan, dan pada tahun yang sama, ia memprakarsai keluarnya Tajikistan dari Republik Sosialis Soviet Uzbekistan dan mendirikan Republik Soviet Tajikistan yang baru. Ia memegang banyak posisi kepemimpinan di pemerintahan dan partai Tajikistan, dan sejak 1933 ia memimpin Komite Eksekutif Pusat Republik Soviet Tajikistan.{cite:wikipedia-shirinsho-shotemur-en}
+Shotemur was one of the main initiators of the Tajik Autonomous Soviet Socialist Republic within the Uzbek SSR, established in 1924. From 1927 he was the Tajik ASSR's representative in the Uzbek SSR; in 1929 he successfully insisted on joining Sughd Province to the Tajik ASSR, and the same year he initiated Tajikistan's exit from the Uzbek SSR and the establishment of the new Tajik Soviet Socialist Republic. He held many leading posts in the Tajik government and party, and from 1933 he chaired the Central Executive Committee of the Tajik SSR.{cite:wikipedia-shirinsho-shotemur-en}
 
-Pada tahun 1937, Shotmor didakwa terlibat dalam organisasi nasionalis anti-Soviet dan ditangkap di Moskow; ia dijatuhi hukuman mati oleh Akademi Militer Mahkamah Agung Uni Soviet dan dieksekusi pada 27 Oktober 1937. Ia direhabilitasi secara anumerta pada tahun 1956. Setelah kemerdekaan Tajikistan, ia diangkat sebagai Pahlawan Tajikistan pada 27 Juni 2006, bersama Nasratulu Maksum; gambarnya muncul pada uang kertas tiga somoni pada tahun 2010, dan Universitas Pertanian Tajik dinamai ulang untuk menghormatinya pada tahun 2009.{cite:wikipedia-shirinsho-shotemur-en}
+In 1937 Shotemur was charged with participation in an anti-Soviet nationalist organisation and arrested in Moscow; the Military Collegium of the Supreme Court of the USSR sentenced him to death, and he was executed on 27 October 1937. He was posthumously rehabilitated in 1956. After Tajikistan's independence he was named a Hero of Tajikistan on 27 June 2006, jointly with Nusratullo Maksum; his portrait appeared on the three-somoni banknote in 2010, and the Tajik Agrarian University was renamed in his honour in 2009.{cite:wikipedia-shirinsho-shotemur-en}

@@ -2,17 +2,16 @@
 id: concept/insat
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/insat.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Definisi
-Humaniora, dalam hal pengagum dan penggunaan, adalah diam untuk didengarkan; beberapa orang hanya mendefinisikannya sebagai keheningan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3505}
+## Definition
+Insat is, lexically and in usage, silence for listening; some define it simply as silence. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3505}
 
-## Istilah terkait
-- 'Estima': niat untuk mendengarkan guna memahami atau mendapatkan manfaat dari apa yang didengar. Kemanusiaan adalah keheningan dengan niat ini. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3505}
-- Al-Sama: Mendengarkan, yang tidak memerlukan niat terhadap apa yang didengar, sementara wanita melakukannya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3506}
+## Related terms
+- Istima': the intent to hear in order to grasp or benefit from what is heard. Insat is silence with that intent. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3505}
+- Sama': hearing, which does not require intent toward what is heard, whereas insat does. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3506}
 
-## Jika asuransi berlaku
-- Khotbah Jumat: Mayoritas memberikan perhatian diam kepada yang hadir; isu ini melibatkan perselisihan dan detail. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3506}
-- Khotbah Idul Fitri: Hanafi dan Shafi'i memperlakukannya seperti khotbah Jumat; Maliki menganggapnya sebagai rekomendasi. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3506}
-- Pembacaan Al-Qur'an: Perhatikan keheningan yang mencari Syariah, baik saat shalat ketika imam melafalkan dengan lantang maupun di luar Syariah, berdasarkan Surah Al-'Arf (7:204). {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3506}
+## Where insat applies
+- The Friday sermon: the majority hold silent attention obligatory on those who attend; the matter has disputes and detail. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3506}
+- The Eid sermons: the Hanafis and Shafi'is treat them as the Friday sermon; the Malikis hold it recommended. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3506}
+- Qur'an recitation: attentive silence is sought by the law both within prayer when the imam recites aloud and outside it, on the basis of sura al-A'raf (7:204). {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3506}

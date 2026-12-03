@@ -2,36 +2,35 @@
 id: person/chaudhry-khaliquzzaman
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/chaudhry-khaliquzzaman.md}
+translators: []
 ---
 
-# Chaudhry Khaliq al-Zaman
+# Chaudhry Khaliquzzaman
 
-## Ringkasan
+## Summary
 
-Chaudhry Khaliq-uz-Zaman (25 Desember 1889 – 18 Mei 1973) adalah seorang politikus Pakistan, salah satu pemimpin senior Liga Muslim India Seluruh India dan salah satu pendiri Pakistan.{cite:wikipedia-chaudhry-khaliquzzaman-ar} Ia mendukung Keputusan Lahore pada Maret 1940, menjadi presiden pertama Liga Muslim (Pakistan), dan menjadi gubernur Bengal Timur dari 1953 hingga 1954, serta mencatat kisahnya tentang gerakan Pakistan dalam memoarnya 'Path to Pakistan.'{cite:wikipedia-chaudhry-khaliquzzaman-en}
+Chaudhry Khaliquzzaman (25 December 1889 – 18 May 1973) was a Pakistani politician, one of the top leaders of the All-India Muslim League and a founding father of Pakistan.{cite:wikipedia-chaudhry-khaliquzzaman-en} He seconded the Lahore Resolution of March 1940, served as the first president of the Muslim League (Pakistan), governed East Bengal in 1953–1954, and recorded his account of the Pakistan movement in his memoir Pathway to Pakistan.{cite:wikipedia-chaudhry-khaliquzzaman-en}
 
-## Masa kecilnya
+## Early life
 
-Ia lahir di Chonar, sebuah kota tua di distrik Mirzapur, United Provinces, di mana ayahnya, Chaudhry Muhammad Zaman, bekerja di departemen pendapatan.{cite:wikipedia-chaudhry-khaliquzzaman-ar} Adik laki-lakinya, Salim al-Zaman Siddiqi (1897–1994), adalah seorang cendekiawan dan peneliti.{cite:wikipedia-chaudhry-khaliquzzaman-en}
+He was born at Chunar, an ancient town in the Mirzapur district of the United Provinces, where his father, Chaudhry Muhammad Zaman, was a revenue officer.{cite:wikipedia-chaudhry-khaliquzzaman-en} His younger brother was Salimuzzaman Siddiqui (1897–1994), the scientist.{cite:wikipedia-chaudhry-khaliquzzaman-en}
 
-## Gerakan Pakistan
+## The Pakistan movement
 
-Pada saat kemerdekaan pada 14 Agustus 1947, Khaliq al-Zaman masih menjadi anggota Liga Muslim di Majelis Konstituante India, dan ia adalah salah satu dari empat orang yang berbicara di ruang tengah parlemen tersebut selama sesi tengah malam, bersama Nehru, Rajendra Prasad, dan Radhakrishnan.{cite:wikipedia-chaudhry-khaliquzzaman-ar} Ia bermigrasi ke Pakistan pada November 1947, diangkat sebagai pengorganisir utama Liga Muslim (Pakistan), dan kemudian menjadi presiden pertamanya dari tahun 1948 hingga 1950.{cite:wikipedia-chaudhry-khaliquzzaman-en}
+At the moment of independence on 14 August 1947, Khaliquzzaman was still a Muslim League member of the Constituent Assembly of India, and he was one of the four individuals who addressed that assembly in the central hall of Parliament at the midnight session, alongside Nehru, Rajendra Prasad and Radhakrishnan.{cite:wikipedia-chaudhry-khaliquzzaman-en} He migrated to Pakistan in November 1947, was appointed chief organizer of the Muslim League (Pakistan), and became its first president, serving from 1948 to 1950.{cite:wikipedia-chaudhry-khaliquzzaman-en}
 
-## Gubernur dan Kedutaan Besar
+## Governor and ambassador
 
-Ia memerintah Bengal Timur dari 31 Maret 1953 hingga Mei 1954, menggantikan Firoz Khan Noon dalam posisi tersebut, dan Iskandar Mirza menggantikannya.{cite:wikipedia-chaudhry-khaliquzzaman-en} Pada tahun 1954, ia menjadi duta besar Pakistan untuk Indonesia dan Filipina.{cite:wikipedia-chaudhry-khaliquzzaman-ar}
+He served as governor of East Bengal from 31 March 1953 to May 1954, succeeding Firoz Khan Noon in that office and followed by Iskander Mirza.{cite:wikipedia-chaudhry-khaliquzzaman-en} In 1954 he became Pakistan's ambassador to Indonesia and the Philippines.{cite:wikipedia-chaudhry-khaliquzzaman-en}
 
-## "Jalan Menuju Pakistan"
+## Pathway to Pakistan
 
-Pada tahun 1961, ia menerbitkan memoarnya 'Path to Pakistan' (dan versi Urdu-nya 'Shahrah-e-Pakistan' diterbitkan pada tahun 1967), yang dianggap banyak orang sebagai koleksi informasi langka tentang gerakan Pakistan.{cite:wikipedia-chaudhry-khaliquzzaman-en} Ia melihat bahwa teori kedua negara, setelah pemisahan, merugikan sisa umat Muslim India, dan Jinnah sendiri mengucapkan selamat tinggal pada teori tersebut dalam pidatonya pada 11 Agustus 1947.{cite:wikipedia-chaudhry-khaliquzzaman-en}
+In 1961 he published his memoirs, Pathway to Pakistan (the Urdu version, Shahrah-e-Pakistan, followed in 1967), which many regard as a rare treasure house of information on the Pakistan movement.{cite:wikipedia-chaudhry-khaliquzzaman-en} In it he argued that the two-nation theory, after partition, had proved injurious to the Muslims left in India, and that Jinnah himself had bid farewell to it in his speech of 11 August 1947.{cite:wikipedia-chaudhry-khaliquzzaman-en}
 
-## Kematian dan Penghormatan
+## Death and recognition
 
-Ia meninggal pada 18 Mei 1973; Wikidata Karachi mencatat tempat kematiannya.{cite:wikidata-chaudhry-khaliquzzaman} Pada tahun 1990, Pakistan Post menerbitkan perangko peringatan untuk menghormatinya dalam seri 'Pioneers of Freedom'.{cite:wikipedia-chaudhry-khaliquzzaman-en}
+He died on 18 May 1973; Wikidata gives Karachi as the place of his death.{cite:wikidata-chaudhry-khaliquzzaman} In 1990 Pakistan Post issued a commemorative stamp in his honour in its Pioneers of Freedom series.{cite:wikipedia-chaudhry-khaliquzzaman-en}
 
-## Referensi
+## References
 
-{{cite:wikipedia-chaudhry-khaliquzzaman-ar}} {{cite:wikipedia-chaudhry-khaliquzzaman-en}} {{cite:wikipedia-chaudhry-khaliquzzaman-ur}} {{cite:wikidata-chaudhry-khaliquzzaman}}
+{{cite:wikipedia-chaudhry-khaliquzzaman-en}} {{cite:wikipedia-chaudhry-khaliquzzaman-ur}} {{cite:wikipedia-chaudhry-khaliquzzaman-ar}} {{cite:wikidata-chaudhry-khaliquzzaman}}

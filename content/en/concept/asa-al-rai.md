@@ -2,33 +2,32 @@
 id: concept/asa-al-rai
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/asa-al-rai.md}
+translators: [ai]
 ---
 
 ## Nature
-Dia adalah kelelawar, jantan dan betina, dan jantan adalah yang terkuat {cite:canon-ibn-sina-print-v1 p.610}
+It is the batbat, male and female, and the male is the stronger {cite:canon-ibn-sina-print-v1 p.610}
 
-## Kata kerja dan Properti
-Ia memiliki penjepit, tetapi bagian airnya besar, dan karena mendorong bahan yang lembut dengan kuat, diduga akan mengering, dan juga mencegah pendarahan. {cite:canon-ibn-sina-print-v1 p.610}
+## Actions and properties
+It has astringency, but the watery part in it is large, and because it repels the descending matter so much it is thought to be drying, and likewise it prevents haemorrhages {cite:canon-ibn-sina-print-v1 p.610}
 
 ## Swellings and pustules
-Kompresan yang sangat berguna untuk dahak, rekibil, herpes, dan pembengkakan tukak {cite:canon-ibn-sina-print-v1 p.610}
+As a poultice it is very beneficial for phlegmon, erysipelas, herpes and the swellings of ulcers {cite:canon-ibn-sina-print-v1 p.610}
 
 ## Wounds and ulcers
-menyembuhkan luka yang sangat baru {cite:canon-ibn-sina-print-v1 p.610}
+It heals very fresh wounds {cite:canon-ibn-sina-print-v1 p.610}
 
-## Organ kepala
-Pemeras jusnya membunuh cacing telinga dan mengeringkan tukak lambungnya {cite:canon-ibn-sina-print-v1 p.610}
+## Organs of the head
+Its juice kills worms of the ear and dries its ulcers {cite:canon-ibn-sina-print-v1 p.610}
 
 ## Organs of the chest
-Airnya berguna untuk meludah darah {cite:canon-ibn-sina-print-v1 p.610}
+Its water benefits spitting of blood {cite:canon-ibn-sina-print-v1 p.610}
 
-## Organ makanan
-Digunakan sebagai kompres untuk mengobati gastritis; ini menyejukkan dan bermanfaat. {cite:canon-ibn-sina-print-v1 p.610}
+## Digestion and the organs of nourishment
+It is used as a poultice for inflammation of the stomach; it is cooling and beneficial {cite:canon-ibn-sina-print-v1 p.610}
 
 ## Excretory organs
-Obat ini menyembuhkan tukak lambung usus, dan Dioscorides mengklaim bahwa ini meningkatkan buang air kecil serta mengurangi retensi urine {cite:canon-ibn-sina-print-v1 p.610}
+It heals ulcers of the intestines, and Dioscorides claimed that it promotes urine and relieves the one with retention {cite:canon-ibn-sina-print-v1 p.610}
 
 ## Womb, menses and desire (labelled book listing, held for the founder's ruling)
-Buku tersebut menyebutkan bahwa obat ini mencegah aliran darah dari rahim {cite:canon-ibn-sina-print-v1 p.610}
+The book lists it as preventing the flow of blood from the womb {cite:canon-ibn-sina-print-v1 p.610}

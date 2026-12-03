@@ -2,26 +2,22 @@
 id: person/ubayda-ibn-al-harith
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ubayda-ibn-al-harith.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
-## Ringkasan
-Ubaidah ibn al-Harith ibn al-Muttalib ibn Abd Manaf al-Hashimi, seorang sahabat Muhajiri, yang tertua dari tiga duelmen pada hari itu [[event/battle-of-badr|Badr]] {cite:mubarakpuri-raheeq p.216}.
+## Summary
+Ubayda ibn al-Harith ibn al-Muttalib ibn Abd Manaf al-Hashimi was a Muhajir Companion and the oldest of the three who fought in single combat on the day of [[event/battle-of-badr|Badr]]. {cite:mubarakpuri-raheeq p.216}.
 
-## Dalam anggar
-Ketika tiga bangsawan Quraisy meminta duel — Utbah, Shaybah, putra Rabi'ah, dan Al-Walid ibn Utbah — orang Ansarite kembali meminta sepupu yang paling kompeten, Nabi memerintahkan Ubaidah, Hamza, dan Ali untuk berdiri {cite:mubarakpuri-raheeq p.216}. Menurut riwayat Ibn Ishaq, tokoh terkemuka Ubaidah — yang merupakan yang paling menonjol di antara masyarakat — Utbah ibn Rabi'ah, dan dalam narasi Ahmad dan Abu Dawud, Ubaydah adalah tokoh utama al-Walid {cite:mubarakpuri-raheeq p.217} {cite:mishkat-al-masabih}.
+## The single combat
+When three nobles of Quraysh asked for single combat, namely Utba and Shayba, the sons of Rabia, and al-Walid ibn Utba, and turned down the two Ansari challengers because they wanted opponents from their own kin, the Prophet ordered Ubayda, Hamza and Ali to stand up. {cite:mubarakpuri-raheeq p.216}. In Ibn Ishaq's account, Ubayda, who was the oldest of the group, fought Utba ibn Rabia. In the report of Ahmad and Abu Dawud, Ubayda fought al-Walid. {cite:mubarakpuri-raheeq p.217} {cite:mishkat-al-masabih}.
 
-Dia membedakan dirinya dan tanduknya dengan dua pukulan, masing-masing lebih berat dari yang lain. Ali dan Hamza menyerang ambang pintu dan membunuhnya, sementara Ubayda mengambilnya setelah kakinya diamputasi. {cite:mubarakpuri-raheeq p.217}.
+Each of him and his opponent struck the other with two blows, and each left the other badly wounded. Ali and Hamza then charged at Utba and killed him, and they carried Ubayda away after his leg had been cut off. {cite:mubarakpuri-raheeq p.217}.
 
-## Bunuh dia
-Ia tetap diam hingga meninggal [[place/al-safra|Warna kuning]] Empat atau lima hari setelah Pertempuran Badr, umat Muslim dalam perjalanan menuju Madinah. {cite:mubarakpuri-raheeq p.217}.
+## His death
+He remained silent until he died at al-Safra, four or five days after the Battle of Badr, while the Muslims were on their way to Medina. {cite:mubarakpuri-raheeq p.217}.
 
+## In the secret call (The Sealed Nectar p.76)
+The book counts him among those who followed the first vanguard, among the early Muslims during the [[event/al-dawa-al-sirriyya|secret call]]. He was among more than forty people from all the clans of Quraysh whom Ibn Hisham counts. {cite:mubarakpuri-raheeq p.76} {cite:ibn-hisham-sira 1/245-262}. The book names him Ubayda ibn al-Harith ibn al-Muttalib ibn Abd Manaf, and so he is from the [[group/banu-al-muttalib|Banu al-Muttalib]]. {cite:mubarakpuri-raheeq p.76}.
 
-
-## Tentang Panggilan Rahasia (Al-Raheeq Al-Maktoum, hlm. 76)
-Buku ini dianggap sebagai salah satu yang mengikuti generasi pertama Muslim paling awal pada [[event/al-dawa-al-sirriyya|Panggilan Rahasia]] Di antara mereka yang dihitung Ibn Hisham lebih dari empat puluh dari semua klan Quraisy {cite:mubarakpuri-raheeq p.76} {cite:ibn-hisham-sira 1/245-262}. Dan dia disebut Ubaidah ibn al-Harith ibn al-Muttalib ibn Abd Manaf, jadi dia adalah salah satu dari [[group/banu-al-muttalib|Bani Al-Muttalib]] {cite:mubarakpuri-raheeq p.76}.
-
-
-## Ekspedisi Rabigh (The Sealed Nectar, hlm. 198)
-Nabi mengirimnya dengan enam puluh penunggang dari para emigran, dan ia bertemu Abu Sufyan dengan dua ratus orang di Batn Rabigh, dan kedua pihak mampu bersaing dengan bangsawan, tetapi tidak terjadi pertempuran ([[event/expedition-of-rabigh|Rabigh Secret Service]]) {cite:mubarakpuri-raheeq p.198}.
+## The expedition of Rabigh (The Sealed Nectar p.198)
+The Prophet sent him with sixty riders from the Muhajirun, and he met Abu Sufyan with two hundred men in the valley of Rabigh. The two sides shot arrows at each other, and no fighting broke out. ([[event/expedition-of-rabigh|the expedition of Rabigh]]) {cite:mubarakpuri-raheeq p.198}.

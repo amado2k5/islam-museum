@@ -2,23 +2,19 @@
 id: practice/salat-al-khawf
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/practice/salat-al-khawf.md}
+translators: ["Claude (Haiku 5.5), draft translation"]
 ---
-## Ringkasan
-Salat al-Khawf adalah shalat yang dilakukan dalam keadaan takut akan musuh. Al-Shaarawi menyatakan bahwa doa tidak jatuh saat bertemu musuh, dan gambar-gambar rinci yang disebutkan oleh para ahli hukum adalah untuk pertempuran yang dipimpin oleh Nabi, dan ia percaya bahwa setelah kematiannya, adalah benar bagi setiap kelompok untuk berdoa bersama pemimpinnya sendiri. {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1026} {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1027}
+## Summary
+Prayer in fear is the prayer performed when an enemy is feared. Sha'rawi holds that it does not lapse at the meeting with the enemy. He reads the detailed forms the jurists describe as belonging to battles the Prophet led, and holds in his own view that after the Prophet's death each group may pray behind its own imam. {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1026} {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1027}
 
-## Doa tidak pernah gagal
-Al-Shaarawi melihat dalam perkataannya tentang doa dalam keadaan takut saat berjalan atau menunggang kuda [[passage/quran-2-239|Al-Baqarah 239]] Orang percaya tidak mengabaikan ingatan akan Tuhan dalam medan perang, karena itu sangat diperlukan pada saat itu. Disebutkan bahwa kaki adalah orang yang berjalan kaki, dan doa dilakukan dengan berjalan kaki atau menunggang kuda. {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1026}
+## The prayer is not dropped
+On the words 'if you fear, on foot or mounted' in [[passage/quran-2-239|al-Baqara 239]], Sha'rawi holds that the believer does not drop the remembrance of God in battle, when the need for God is greatest. He explains that the believer prays on foot or mounted. {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1026}
 
-## Pasien
-Al-Shaarawi menyatakan bahwa orang sakit berdoa berdiri; jika tidak bisa, duduk; jika tidak bisa, maka berbaring. Siapa pun yang tidak bisa berdoa karena takut harus mengucapkan dua takbir, seperti yang disebutkan dalam catatan kaki bahwa ini ada dalam Tafsir. {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1026} {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1027}
+## The sick and the unable
+Sha'rawi holds that the sick person prays standing, then seated, then lying down. One who cannot pray in fear says the takbir twice, as he reports in the note to his text. {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1026} {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1027}
 
-## Gambar doa
-Al-Shaarawi menggambarkan Doa Ketakutan yang dilakukan oleh Nabi selama Pertempuran Dhat al-Riqa': satu kelompok berdoa rak'ah bersamanya, lalu menyelesaikannya sendirian dan berjaga, dan kelompok lain datang dan berdoa rak'ah berikutnya bersamanya lalu menyelesaikannya sendirian. {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1026}
+## The form described
+He describes the fear prayer the Prophet performed at the battle of Dhat al-Riqa': one group prays one rak'a with him, completes alone, and stands guard; the other group then prays the next rak'a with him and completes alone. {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1026}
 
-## Pendapat Shaarawi tentang aplikasi
-Al-Shaarawi mengatakan gambar-gambar ini hanya terjadi dalam pertempuran yang dipimpin oleh Nabi, karena Allah tidak ingin melarang sekelompok orang untuk berdoa di belakang-Nya. Ketika Nabi menyerahkan diri kepada Sahabat Tertinggi, adalah benar bagi setiap kelompok untuk berdoa dengan imamnya sendiri, dan ini adalah pendapatnya, tanpa mengutip siapa pun. {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1027}
-
-## In the Encyclopedia of Islamic Content
-Kartu tersebut menyebutkan bahwa shalat ketakutan diwajibkan dalam setiap pertempuran yang diperbolehkan dengan dua syarat: bahwa musuh diizinkan melawannya dan bahwa mereka takut akan serangannya terhadap Muslim saat shalat, serta memiliki beberapa karakteristik, yang paling terkenal adalah yang disajikan. {cite:islamenc 114/20784}
+## Sha'rawi's own view on application
+Sha'rawi says these forms belonged to battles the Prophet led, since God did not want any group kept from praying behind him. After his death, each group may pray behind its own imam. This is stated as his own view and not as a report from another scholar. {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1027}

@@ -2,17 +2,16 @@
 id: event/djerba-capture-683
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/djerba-capture-683.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Pada Rajab 683 H, armada Frederick putra Raja Barcelona berhasil merebut [[place/jarba|Pulau Djerba]], dalam sekitar tujuh puluh kapal gagak dan gembala. Ibn Khaldun menggambarkan ini sebagai salah satu peristiwa terbesar dan paling tragis bagi umat Muslim. {cite:tarikh-ibn-khaldun-ibar}
+## Overview
+In Rajab 683 AH the fleets of Frederick, son of the king of Barcelona, took the [[place/jarba|island of Djerba]], with about seventy ships of ravens and galleys. Ibn Khaldun describes it as among the greatest events and the most grievous to the Muslims. {cite:tarikh-ibn-khaldun-ibar}
 
-## Al Jazeera pada masa itu
-Kepemimpinan Jazira dipegang oleh Muhammad ibn Samun, salah satu sheikh Wahbi, dan oleh Ibn Amghar, Sheikh Nakaza, keduanya merupakan faksi Kharijite menurut Ibn Khaldun. {cite:tarikh-ibn-khaldun-ibar}
+## The island at the time
+The leadership of the island belonged to Muhammad ibn Sammun, one of the elders of the Wahbiyya, and to Ibn Amghar, the elder of the Nakkaza. These are two sects of the Kharijites, according to Ibn Khaldun. {cite:tarikh-ibn-khaldun-ibar}
 
 ## What happened
-Mereka menjarah kekayaannya dan mengambil penduduknya sebagai tawanan dan tawanan, dan dikatakan mereka mencapai delapan ribu setelah melemparkan bayi ke dalam kendi itu. Mereka membangun sebuah benteng di pesisirnya dan memuat dengan garnisun dan senjata, serta mengenakan denda seratus ribu dinar setiap tahun kepada sisanya. Benteng itu tetap berada di bawah pemerintahan Kristen hingga akhir abad ke-40 H. {cite:tarikh-ibn-khaldun-ibar}
+They plundered its wealth and carried its people off as captives and slaves. It is said they reached eight thousand, after they threw the infants into the water jars. They built a fortress on its shore and garrisoned it with troops and weapons, and imposed on the rest a fine of a hundred thousand dinars each year. It remained in the hands of the Christians until the late forties of the eighth century. {cite:tarikh-ibn-khaldun-ibar}
 
-## Sejarah
-Tanggal Gregorian (sekitar September 1284 M) dihitung dari kalender Hijriah. {cite:tarikh-ibn-khaldun-ibar}
+## The date
+The Gregorian date (about September 1284 CE) is calculated from the Hijri date. {cite:tarikh-ibn-khaldun-ibar}

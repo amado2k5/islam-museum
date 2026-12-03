@@ -2,16 +2,15 @@
 id: event/first-jumua-bani-salim
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/first-jumua-bani-salim.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Menurut Al-Mas'udi, ini adalah shalat Jumat pertama yang diadakan dalam Islam. Nabi keluar dari topi Jumatnya, dan para asisten memegang tali kekangnya, berkata: "Biarkan saja, karena diperintahkan." Kemudian waktu shalat tiba di Banu Sulaym dan dia berdoa bersama mereka. {cite:muruj-al-dhahab p.577-578}
+According to al-Mas'udi this was the first Friday prayer ever held in Islam. The Prophet set out from Quba on a Friday, with the Helpers clinging to the reins of his she-camel, and he said: "Leave her alone, for she is commanded." Then the time of prayer overtook him in the Banu Salim, and he prayed with them. {cite:muruj-al-dhahab p.577-578}
 
-## Lokasi
-Hal ini terjadi di dasar lembah yang dikenal sebagai Lembah Ranona. {cite:muruj-al-dhahab p.577-578}
+## The place
+It happened in the bottom of the valley known as the valley of Ranunaa. {cite:muruj-al-dhahab p.577-578}
 
-## Perbedaan di antara ahli hukum
-Al-Mas'udi mengatakan bahwa para ahli hukum berbeda pendapat mengenai jumlah salat Jumat yang diselesaikan. Al-Shafi'i dan orang-orang di sekitarnya percaya bahwa hanya diperbolehkan untuk empat puluh atau lebih doa, sementara yang lain di antara para ahli hukum tidak setuju mengenai skala doa. {cite:muruj-al-dhahab p.577-578}
+## The disagreement of the jurists
+Al-Mas'udi says the jurists disputed the number by which the Friday prayer is complete. Al-Shafi'i and those with him held that it is not obligatory until there are forty or more, and others among the jurists of Kufa disagreed with him. {cite:muruj-al-dhahab p.577-578}
 
-Sumber lain menyebutkan Jumat pertama sebelum Hijrah; lihat [[event/first-jumua-yathrib|Doa Jumat pertama di Yathrib]]. Membandingkan kedua akun memerlukan referensi tambahan.
+Other sources report the first Friday before the Hijra; see [[event/first-jumua-yathrib|the first Friday prayer in Yathrib]]. Comparing the two accounts needs an additional source.

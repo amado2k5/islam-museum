@@ -1,13 +1,12 @@
 ---
 id: group/bab-i-seraskeri
 lang: en
-source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/group/bab-i-seraskeri.md}
+source_lang: en
+translators: []
 ---
 
-## Ringkasan
-Bab al-Saraskari, atau Sar Askar Qapisi, adalah nama Kementerian Perang di Kekaisaran Ottoman pada abad kesembilan belas. Setelah penghapusan Janissari pada tahun 1241 H/1826 M, seorang komandan baru menggantikan Janissary Agha — gelar lama yang diberikan kepada komandan tentara. Menurut Mahmud II, gelar ini merujuk pada seorang perwira yang menggabungkan tugas Panglima Agung dan Menteri Perang, dengan tanggung jawab khusus atas tentara baru. Ia juga mewarisi dari Agha tanggung jawab keamanan publik, pemadam kebakaran, dan hal-hal serupa di ibu kota; di era yang semakin terpusat dan penuh paksa, peran ini menjadi lebih penting, dan memelihara serta memperluas kepolisian menjadi salah satu tugas utama Sar Sakar. Pada tahun 1262 H / 1845 M, polisi dipindahkan dari yurisdiksinya ke dalam administrasi independen, yaitu Penasihat Kepolisian. {cite:encyclopaedia-of-islam-2 vol. 1 p. 895}
+## Overview
+Bab-i Ser'askeri, or Ser'asker Qapisi, was the name of the War Department in the Ottoman Empire in the nineteenth century. After the destruction of the Janissaries in 1241/1826, the Agha of the Janissaries was replaced by a new commanding officer, the Ser'asker — an old title formerly given to army commanders. As applied by Mahmud II it came to connote an officer combining the functions of commander-in-chief and minister of war, with special responsibility for the new-style army. He also inherited from the Agha responsibility for public security, firefighting and the like in the capital; in a period of growing centralisation and enforced change this function grew in importance, the maintenance and extension of the police system becoming one of the Ser'asker's chief duties. In 1262/1845 the police were taken from his jurisdiction and placed under a separate department, the Zabtiyye Mushiriyyeti. {cite:encyclopaedia-of-islam-2 vol. 1 p. 895}
 
-## Kantor pusat dan nama baru
-Mahmud II pertama kali menempatkan istana militer di istana lama setelah memindahkan sisa istana kekaisaran ke istana baru; kemudian bangunan baru dibangun untuk mereka pada tahun 1282 H/1865 M. Nama 'Kementerian Perang' (Harbiyya) menggantikan nama lama untuk waktu singkat pada tahun 1297 H/1879-1880 M, kemudian akhirnya pada 1324 H/1908 M. Bangunan-bangunan ini tetap menjadi markas kementerian hingga ibu kota dipindahkan ke Ankara, yang kemudian diserahkan kepada Universitas Istanbul. {cite:encyclopaedia-of-islam-2 vol. 1 p. 895}
+## Buildings and renaming
+Mahmud II at first lodged the Ser'askerate in the old Saray, from which the few remaining parts of the Imperial Household were moved to the new Saray; later, in 1282/1865, new buildings were provided for the Ser'asker and his staff. The old name Ser'askerate was replaced by Ministry of War (Harbiyye) briefly in 1297/1879-80 and permanently in 1324/1908. These buildings remained the seat of the ministry until the capital moved to Ankara, when they were handed over to the University of Istanbul. {cite:encyclopaedia-of-islam-2 vol. 1 p. 895}

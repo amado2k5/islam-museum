@@ -2,12 +2,11 @@
 id: event/raghib-writes-dabbi-390
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/raghib-writes-dabbi-390.md}
+translators: ["Devin (SWE-2 Medium), draft translation"]
 ---
 
 ## Overview
-Dalam karyanya [[person/al-raghib-al-isfahani|Al-Gharib]] Penerus Ibn Abbad dalam wazir, Abu al-Abbas al-Dubaiy (meninggal 399/1008), sangat disebutkan dalam judul lengkapnya; dari akurasi ini, biografinya dalam EI2 menunjukkan bahwa ia mungkin menulis selama periode Wazi al-Dubai, menempatkan sebagian besar karyanya kira-kira antara tahun 385 dan 399 {cite:encyclopaedia-of-islam-2 vol. 8 pp. 389-390}.
+In his works [[person/al-raghib-al-isfahani|al-Raghib]] names Ibn Abbad's successor in the vizierate, Abu al-Abbas al-Dabbi (d. 399/1008), exceptionally by his full title; from this precision his EI2 biographer infers that he may have been writing during al-Dabbi's own vizierate, placing the bulk of his output roughly between 385 and 399 {cite:encyclopaedia-of-islam-2 vol. 8 pp. 389-390}.
 
-## Seorang penulis, penulis di era para pendeta
-Tidak ada sumber yang menyatakan bahwa Al-Raghib terkait dengan menteri atau memegang posisi apapun, tetapi bukunya berbentuk sesuai dengan era mereka: pilihan sastra, hukum, dan etika yang menggabungkan kefasihan dan kebijaksanaan, serta menghubungkan lingkaran pemilik pena dengan menteri {cite:encyclopaedia-of-islam-2 vol. 8 pp. 389-390}.
+## A littérateur writing in the viziers' age
+No source attests that al-Raghib attached himself to the vizier or held any office, but his books took the shape of their time: anthologies of adab, law and ethics joining eloquence to wisdom, as the Sahib's circle joined the pen to the vizierate {cite:encyclopaedia-of-islam-2 vol. 8 pp. 389-390}.

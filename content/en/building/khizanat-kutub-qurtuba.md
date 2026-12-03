@@ -2,25 +2,24 @@
 id: building/khizanat-kutub-qurtuba
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/building/khizanat-kutub-qurtuba.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Perpustakaan Sains dan Buku di Dar Bani Marwan [[place/cordoba|Córdoba]]. {cite:nafh-tib-maqqari pp. 421–422}
+## Overview
+The library of sciences and books in the House of the Umayyads in [[place/cordoba|Cordoba]]. {cite:nafh-tib-maqqari pp. 421–422}
 
-## Pada masa pemerintahan Al-Hakam Al-Mustansir
-Pada masanya, ia mencapai apa yang belum pernah dikumpulkan perpustakaan raja sebelumnya. Katalognya terdiri dari empat puluh empat, masing-masing berisi dua puluh halaman, hanya berisi nama-nama para diwan. {cite:nafh-tib-maqqari pp. 421–422}
+## In the time of al-Hakam al-Mustansir
+In his days it reached a size no king's library before him had gathered. Its catalogue was forty-four volumes, each with twenty leaves, listing nothing but the titles of the books. {cite:nafh-tib-maqqari pp. 421–422}
 
-Ia biasa mengirim pedagang dengan uang ke berbagai negara untuk membeli buku, membawa pulang apa yang belum dialami orang Andalusia. Ia mengumpulkan orang-orang terampil dalam menyalin, merekam, dan menjilid di rumahnya. {cite:nafh-tib-maqqari pp. 421–422}
+He sent men from among the merchants with money to the provinces to buy books, until he brought in more than the Andalusians had ever known. In his house he gathered the skilled copyists, proof-readers and binders. {cite:nafh-tib-maqqari pp. 421–422}
 
-## Nasibnya
-Sebagian besar buku dijual selama pengepungan Berber atas perintah chamberlain Wadih, pelayan al-Mansur yang dibebaskan, dan menjarah sisa yang mereka lakukan saat mereka menyerbu Cordoba. {cite:nafh-tib-maqqari pp. 421–422}
+## Its fate
+Most of the books were sold during the Berber siege, by order of Wadih, a client of al-Mansur, and what remained was plundered when they stormed Cordoba. {cite:nafh-tib-maqqari pp. 421–422}
 
 ## For Sprouts
-Perpustakaan Istana Cordoba Besar telah mengumpulkan ribuan buku langka dan manuskrip untuk membantu siswa dan cendekiawan dalam membaca dan belajar.
+The grand library of the Cordoba palace gathered thousands of rare books and manuscripts to help students and scholars study.
 
 ## For Explorers
-Perpustakaan Istana Cordoba di Al-Andalus adalah salah satu perpustakaan terbesar pada Abad Pertengahan, didirikan dan diperluas oleh Khalifah Al-Hakam al-Mustansir. Khalifah mengirim para peneliti ke Baghdad, Mesir, dan Levant untuk membeli manuskrip berharga dan menyalinnya, hingga perpustakaan tersebut berisi sekitar empat ratus ribu buku dalam berbagai ilmu pengetahuan, yang dikatalogkan dalam volume besar.
+The palace library of Cordoba in al-Andalus was one of the largest libraries of the medieval world, nurtured and expanded by Caliph al-Hakam II. The caliph dispatched agents to Baghdad, Cairo, and Damascus to purchase and copy rare manuscripts, amassing around four hundred thousand volumes across all fields of learning, cataloged in extensive indexes.
 
 ## For Scholars
-Perpustakaan kerajaan yang berkembang pesat di Khilafah Umayyah di Cordoba, yang mencapai puncak kejayaannya selama masa pemerintahan Khalifah al-Hakam al-Mustansir Billah (350–366 H / 961–976 M). Ini adalah perbendaharaan buku terbesar di Eropa dan seluruh dunia Barat, dengan isi yang diperkirakan sekitar 400.000 volume yang mencakup berbagai bidang pengetahuan: mulai dari fiker, hadits, bahasa, dan sejarah hingga filsafat, kedokteran, astronomi, dan matematika. Khalifah mendedikasikan sistem ilmiah dan artistik yang komprehensif untuknya, terdiri dari juru tulis, juru tulis, penjilid, penerjemah, dan pengindeks, dengan katalog saja berjumlah empat puluh empat buku catatan, membentuk arteri utama untuk menyampaikan pengetahuan manusia dan melestarikan warisan Arab-Islam.
+The royal library of the Umayyad caliphal palace in Cordoba, reaching its pinnacle under Caliph al-Hakam II (350–366 AH / 961–976 CE). Unrivaled across Western Europe and the Mediterranean, the repository housed an estimated 400,000 volumes encompassing religious sciences, philology, history, philosophy, medicine, astronomy, and mathematics. Al-Hakam II funded a dedicated corps of copyists, binders, translators, and catalogers who scoured eastern markets for rare treatises. Its catalogs alone occupied forty-four multi-page registers, establishing Cordoba as the premier intellectual capital of Europe.

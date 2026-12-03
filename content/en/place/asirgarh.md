@@ -1,13 +1,12 @@
 ---
 id: place/asirgarh
 lang: en
-source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/asirgarh.md}
+source_lang: en
+translators: ["Claude Code (claude-haiku-5-5)"]
 ---
 
-## Ensiklopedia Islam: Lokasi dan Deskripsi
-Asirkara adalah sebuah benteng di distrik Burhanpur, distrik Nimar, Madhya Pradesh, pada ketinggian sekitar 2200 kaki di atas permukaan laut dan sekitar 850 kaki dari dasarnya, mengendalikan satu-satunya jalur melalui pegunungan antara Narpada dan Tapti dari barat laut India menuju Deccan. {cite:encyclopaedia-of-islam-2 vol. 1 p. 759}
+## Overview
+Asirgarh is a fortress in the Burhanpur tahsil of the Nimar district of Madhya Pradesh, about 2,200 feet above sea level and 850 feet high from its base. It dominates the only route through the range between the Narbada and the Tapti from north-west India to the Deccan. {cite:encyclopaedia-of-islam-2 vol. 1 p. 759}
 
-## Sejarah
-Kemungkinan besar kota ini sangat kuno dan pasti merupakan benteng cabang Tak dari Rajput Shauhan sejak abad ketiga H (abad kesembilan M). Kota ini ditaklukkan oleh tentara Khalji, yang saat itu merupakan bagian dari Kara, pada musim dingin tahun 695 H (1295-1296 M) dalam perjalanan pulang dari serangan mereka ke Deccan, tetapi tentara Muslim tidak mendudukinya secara permanen hingga sekitar tahun 802 H (1400 M), ketika Raja Nasir Khan al-Faruqi merebutnya dan menjadikannya benteng para sultan Khandash yang berkuasa. Akbar merebutnya, dan menjadi kediaman gubernur perbatasan di kereta bawah tanah Danish. Shah Jahan mencari perlindungan di sana pada tahun 1032 H (1623 M) ketika ia memberontak melawan Jahangir dan membangun sebuah masjid di sana pada tahun 1061 H (1650-1651 M). Pada tahun 1132 H (1720 M), ia mewarisi Nizam al-Mulk Subedar dari Malwa, namun hilang dari tangan Mughal ketika Mahrata yang dipimpin oleh Baji Rao Peshwa merebutnya. Inggris pertama kali merebutnya pada tahun 1218 H (1803 M), kemudian mendudukinya secara permanen. {cite:encyclopaedia-of-islam-2 vol. 1 p. 759}
+## History
+It was probably of great antiquity, and was certainly a stronghold of the Tak branch of the Chauhan Rajputs from the third/ninth century. It was stormed by Khalji's forces, then mukta of Karra, in the winter of 695 AH (1295-1296), on his way back from his Deccan raid, but was not permanently occupied by Muslim forces until about 802 AH (1400), when Malik Nasir Khan Faruqi seized it to make it the supposedly impregnable stronghold of the Faruqi sultans of Khandesh. Akbar captured it, and it became the headquarters of the marzuban of the frontier suba of Dandish. Shah Jahan took refuge there in 1032 AH (1623) when rebelling against Jahangir, and built a mosque there in 1061 AH (1650-1651). In 1132 AH (1720) it passed to Nizam al-Mulk, subadar of Malwa, and was later lost to the Mughals when the Mahrattas under Baji Rao Peshwa took it. The British first captured it in 1218 AH (1803) and finally occupied it. {cite:encyclopaedia-of-islam-2 vol. 1 p. 759}

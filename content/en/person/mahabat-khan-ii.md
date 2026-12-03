@@ -2,18 +2,17 @@
 id: person/mahabat-khan-ii
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/mahabat-khan-ii.md}
+translators: []
 ---
 
 ## Summary
 
-Mahaba Khan II (wafat 2 Januari 1675), lahir dengan nama Mirza Lahrasp dan dikenal di awal kariernya sebagai Bahrasp Khan, adalah seorang bangsawan Mongol pada masa pemerintahan Shah Jahan dan Aurangzeb {cite:wikipedia-mahabat-khan-ii-en}. Ia adalah putra kedua Zamana Beg, yang dijuluki Mahaba Khan — komandan yang menangkap Jahangir pada tahun 1626 dan meninggal pada tahun 1634, dan catatannya di museum ditetapkan secara terpisah — dan ia mewarisi gelar ayahnya pada tahun 1652 {cite:wikipedia-mahabat-khan-ii-en} {cite:wikidata-mahabat-khan-ii}. Tanggal panennya, 1610–1678, tidak didukung oleh sumber: tidak ada tanggal lahir yang pasti untuknya, dan ia meninggal pada tahun 1675 {cite:wikipedia-mahabat-khan-ii-en}.
+Mahabat Khan II (d. 2 January 1675), born Mirza Luhrasp and known in his early career as Luhrasp Khan, was a Mughal noble under Shah Jahan and Aurangzeb {cite:wikipedia-mahabat-khan-ii-en}. He was the second son of Zamana Beg, titled Mahabat Khan — the general who seized Jahangir in 1626 and died in 1634, whose record on the museum stands separately — and he inherited his father's title in 1652 {cite:wikipedia-mahabat-khan-ii-en} {cite:wikidata-mahabat-khan-ii}. The harvest queue's dates for him, 1610–1678, are not supported by the sources: no birth date is attested, and he died in 1675 {cite:wikipedia-mahabat-khan-ii-en}.
 
-## Kariernya selama masa pemerintahan Shah Jahan
+## Career under Shah Jahan
 
-Larrasp memulai kampanye ayahnya, bertugas dalam pengepungan Dawlatabad pada tahun 1633, memperoleh gelar kehormatan Khan pada tahun 1637, mempertahankan Kandahar pada tahun 1642, dan menaklukkan Balkh pada tahun 1646 {cite:wikipedia-mahabat-khan-ii-en}. Pada Februari 1651, Mir Bakhshi diangkat sebagai kepala administrasi militer kekaisaran dan menjadi orang terkuat kedua {cite:wikipedia-mahabat-khan-ii-en}. Ia memerintah Kabul — sementara pada tahun 1650, secara resmi dari 1651 hingga 1655 bersama Dara Shikuh, dan kembali pada akhir 1950-an — serta bertempur dalam Pengepungan Kedua dan Ketiga Kandahar {cite:wikipedia-mahabat-khan-ii-en}.
+Luhrasp began in his father's campaigns, serving at the siege of Daulatabad in 1633, received the honorific Khan in 1637, defended Kandahar in 1642 and campaigned in Balkh in 1646 {cite:wikipedia-mahabat-khan-ii-en}. In February 1651 he was appointed mir bakhshi, head of the empire's military administration and its second most powerful official {cite:wikipedia-mahabat-khan-ii-en}. He governed Kabul — briefly in 1650, officially from 1651 to 1655 alongside Dara Shikoh, and again in the later 1650s — and fought in the second and third Mughal sieges of Kandahar {cite:wikipedia-mahabat-khan-ii-en}.
 
-## Selama masa pemerintahan Aurangzeb
+## Under Aurangzeb
 
-Aurangzeb mengangkatnya sebagai gubernur Gujarat pada tahun 1662, menjabat selama enam tahun, dan mengembalikannya ke Kabul pada tahun 1669 untuk menghadapi pemberontakan Pashtun. Namun, diplomasinya dengan pelindung lamanya Khoshal Khan Khattak tidak berhasil, dan ia digulingkan pada tahun 1670 {cite:wikipedia-mahabat-khan-ii-en}. Ia jujur: dalam surat kepada kaisar, ia mengkritik meningkatnya otoritas yang diberikan Aurangzeb kepada hakim Muslim dan bobot yang diberikan pada pendapat para ahli hukum dalam urusan politik {cite:wikipedia-mahabat-khan-ii-en}. Para peneliti mengaitkan pembangunan Masjid Mahaba Khan di Peshawar dengan dirinya, berdasarkan tradisi lisan dan kelangsungan masjid tersebut di wilayah tersebut, meskipun tanggal pembangunannya masih belum jelas {cite:wikipedia-mahabat-khan-ii-en}. Ia meninggal pada 2 Januari 1675 di Punjab {cite:wikipedia-mahabat-khan-ii-en} {cite:wikidata-mahabat-khan-ii}.
+Aurangzeb made him governor of Gujarat in 1662, where he served six years, and sent him back to Kabul in 1669 against the Pashtun rising, though his diplomacy with his old protégé Khushal Khan Khattak achieved little and he was replaced in 1670 {cite:wikipedia-mahabat-khan-ii-en}. He was outspoken: in a letter to the emperor he criticised the increased power Aurangzeb had given the Islamic judges and the weight placed on theologians' opinions in political matters {cite:wikipedia-mahabat-khan-ii-en}. Scholars have attributed the construction of Peshawar's Mahabat Khan Mosque to him, on verbal tradition and his long presence in the region, though its date is unclear {cite:wikipedia-mahabat-khan-ii-en}. He died on 2 January 1675 in the Punjab {cite:wikipedia-mahabat-khan-ii-en} {cite:wikidata-mahabat-khan-ii}.

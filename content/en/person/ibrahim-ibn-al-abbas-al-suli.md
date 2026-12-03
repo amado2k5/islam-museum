@@ -2,20 +2,19 @@
 id: person/ibrahim-ibn-al-abbas-al-suli
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibrahim-ibn-al-abbas-al-suli.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
 ## Overview
-Ibrahim ibn al-Abbas al-Suli, penyair. Al-Mas'udi menyebutkan kematiannya pada tahun 246 H. {cite:muruj-al-dhahab p.492-495}
+Ibrahim ibn al-Abbas al-Suli, a poet. Al-Mas'udi gives his death as 246 AH. {cite:muruj-al-dhahab p.492-495}
 
-## Dalam pembicaraan yang tidak pernah membosankan
-Al-Mas'udi menganggap hal terbaik yang pernah dikatakan tentang hadits yang tidak pernah lelah adalah keturunannya: "Saya hanya merasa bosan ketika bertemu narator hadits indah yang menambah pengetahuan saya." {cite:muruj-al-dhahab p.255}
+## On a hadith that never wearies
+Al-Mas'udi considers the best thing said about a hadith that never wearies to be his line: "I am never bored except at meeting a narrator of fine hadith, who adds to my learning." {cite:muruj-al-dhahab p.255}
 
-## Laporan Pemecatan
-Al-Mas'udi menceritakan bahwa seorang pejabat setidaknya karena konspirasi menolak mengucapkan sumpah, mengatakan bahwa sumpah Sultan bukanlah sumpahnya karena ia berasal dari Rafidian. Ia membalas dengan kata-kata penolakan, mengeluarkan daftar itu, dan konspirasi itu terbongkar. {cite:muruj-al-dhahab p.492-495}
+## The account of dismissal
+Al-Mas'udi relates that an official dismissed him over a conspiracy, and refused his oath, saying that the sultan's oath was not an oath to him, because he was a Rafidi. He replied with words on rejection, brought out the register, and the conspiracy was unravelled. {cite:muruj-al-dhahab p.492-495}
 
-## Dari ucapannya
-Ia berkata, seperti yang diceritakan Al-Mas'udi: "Para sahabat Sultan seperti bangsa yang mendaki gunung lalu jatuh darinya: yang paling dekat dengan kehancuran adalah yang paling jauh dari pendakian." {cite:muruj-al-dhahab p.492-495}
+## From his sayings
+He says, as al-Mas'udi relays: "The companions of the sultan are like a people who climbed a mountain and then fell from it: the nearest of them to destruction is the furthest from the climb." {cite:muruj-al-dhahab p.492-495}
 
-Laporan ini memerlukan sumber tambahan, dan didasarkan pada satu sumber tunggal.
+This report needs an additional source, and it rests on a single source.

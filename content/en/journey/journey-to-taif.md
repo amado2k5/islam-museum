@@ -2,29 +2,27 @@
 id: journey/journey-to-taif
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/journey/journey-to-taif.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
+## Overview
+The route to al-Taif: in Shawwal of the 10th year of prophethood, the Prophet went on foot from [[place/mecca|Mecca]] to [[place/taif|al-Taif]], with [[person/zayd-ibn-haritha|Zayd ibn Haritha]], seeking support from Thaqif after the Year of Sorrow {cite:mubarakpuri-raheeq pp.117, 125}. He then stayed in al-Taif for ten days and returned by way of [[place/wadi-nakhla|Wadi Nakhla]] to Mecca {cite:mubarakpuri-raheeq pp.125-129}.
 
-## Ringkasan
-Jalan Taif: Nabi berangkat dengan berjalan kaki dari [[place/mecca|Mekah]] Ke [[place/taif|Taif]] Di Shawwal, tahun ke-10 kenabian, dan bersamanya [[person/zayd-ibn-haritha|Zaid bin Haritha]] mencari dukungan dari Thaqif setelah setahun penuh kesedihan {cite:mubarakpuri-raheeq pp.117, 125}. Kemudian ia tinggal di Taif selama sepuluh hari dan kembali melalui [[place/wadi-nakhla|Wadi Nakhla]] Ke Mekah {cite:mubarakpuri-raheeq pp.125-129}.
+## Background: the Year of Sorrow
+The siege of the Banu Hashim in the Shi'b of Abu Talib ended after three years. Abu Talib died in Rajab of the 10th year of prophethood, and Khadija died in Ramadan of the same year {cite:mubarakpuri-raheeq pp.110, 115-116}. After that, Quraysh became bold against the Prophet, and the year was named the Year of Sorrow {cite:mubarakpuri-raheeq p.117}. From there he went out to al-Taif, hoping that they would shelter and support him {cite:mubarakpuri-raheeq p.117}.
 
-## Latar Belakang: Tahun Kesedihan
-Pengepungan Banu Hashim di Lembah Abu Talib berakhir setelah tiga tahun, kemudian Abu Talib meninggal di Rajab pada tahun ke-10 masa kenabian, dan Khadijah meninggal pada Ramadan tahun yang sama {cite:mubarakpuri-raheeq pp.110, 115-116}. Setelah itu, Quraisy berani menghadapi Nabi, sehingga ia menyebutnya Tahun Duka {cite:mubarakpuri-raheeq p.117}. Dari sini ia pergi ke Taif dengan harapan bisa berlindung dan mendukungnya {cite:mubarakpuri-raheeq p.117}.
+## Al-Taif
+When the Prophet reached al-Taif, he approached three brothers, leaders of the town: [[person/abd-yalil-ibn-amr|Abd Yalil]], Mas'ud and Habib, who were sons of Amr ibn Umayr al-Thaqafi. He invited them to Islam and to support him, but they rejected him {cite:mubarakpuri-raheeq p.125}. He then stayed for ten days meeting its notables, but none of them responded. When he prepared to leave, they set their foolish men and slaves on him, and they stoned him until his sandals were stained with blood. Zayd shielded him with his own body {cite:mubarakpuri-raheeq p.125}.
 
-## Taif
-Nabi tiba di Ta'if dan bertemu tiga saudara di antara para pemimpinnya: [[person/abd-yalil-ibn-amr|Abd Yaleel]] serta Mas'ud dan Habib, yang merupakan putra Amr ibn Umair al-Thaqafi, sehingga ia mengundang mereka ke Islam dan mendukungnya, tetapi mereka mengembalikannya {cite:mubarakpuri-raheeq p.125}. Kemudian ia tinggal selama sepuluh hari untuk bertemu para bangsawan, namun ia tidak menjawab. Ketika ia ingin pergi, para bodoh dan budak mereka menggoda ia untuk berbatu, sehingga mereka melempari hingga sandalnya berlumuran darah, dan Zaid melindunginya dengan nyawanya sendiri {cite:mubarakpuri-raheeq p.125}.
+## On the road back to Mecca
+The stoning brought him to a wall belonging to Utba and Shayba, the sons of Rabi'a, three miles from al-Taif. He sat in the shade of a grape vine and made the well-known supplication, complaining of the weakness of his strength and the scarcity of his resources {cite:mubarakpuri-raheeq pp.125-126}. The two sons of Rabi'a sent him a bunch of grapes through their Christian slave [[person/addas|Addas]]. When the Prophet named God before eating and the two talked, Addas became Muslim {cite:mubarakpuri-raheeq p.126}.
 
-## Dalam perjalanan ke Mekah
-Lempari batu berakhir dengan dia sampai ke tembok tempat suci dan orang tua Rabi'ah, tiga mil dari Taif; dia duduk di bawah naungan ikatan anggur dan melafalkan doa terkenal di mana dia mengeluh tentang kelemahan dan ketidakberdayaannya {cite:mubarakpuri-raheeq pp.125-126}. Jadi putra Rabia mengirimkan pemetik anggur bersama pelayan Kristen mereka [[person/addas|Edas]] Ketika Nabi menunjuknya pada saat makan dan percakapan terjadi di antara mereka, Adas menerima Islam {cite:mubarakpuri-raheeq p.126}.
+Then the Prophet returned on the road to Mecca. When he reached Qarn al-Manazil, God sent Gabriel to him, with the angel of the mountains, asking his leave to close the two mountains upon the people of Mecca. The Prophet refused and hoped that God would bring forth from their loins someone who would worship Him {cite:mubarakpuri-raheeq pp.126-127}. Then he reached Wadi Nakhla and stayed there for some days, and a group of jinn listened to him and believed {cite:mubarakpuri-raheeq pp.127-128}.
 
-Kemudian Nabi kembali ke jalan menuju Mekah. Ketika ia tiba di Qarn al-Manazil, Allah mengutus Gabriel kepadanya bersama Raja Pegunungan untuk bersekongkol dengannya memblokir dua pohon kayu bagi orang-orang Mekah. Nabi menolak dan berharap Tuhan akan mengeluarkan seseorang dari pangkal mereka untuk disembah {cite:mubarakpuri-raheeq pp.126-127}. Kemudian ia tiba di Wadi Nakhlah dan tinggal di sana selama beberapa hari, di mana sekelompok jin mendengarkan dan percaya {cite:mubarakpuri-raheeq pp.127-128}.
+## Protection in Mecca
+When he drew near Mecca, he sent to [[person/mutim-ibn-adi|al-Mut'im ibn Adi]] asking for his protection, and he granted it. He proclaimed among Quraysh that he had given protection to Muhammad, so no one should harm him. Then the Prophet entered the Sacred Mosque, touched the Corner, prayed two rak'as and went home, while al-Mut'im and his sons stood around him with weapons {cite:mubarakpuri-raheeq pp.128-129}.
 
-## Lingkungan di Mekah
-Ketika kami mendekati Mekah, dia mengirim ke [[person/mutim-ibn-adi|Restoran Bin Uday]] Dia mencari perlindungan, maka dia mencari perlindungan bersamanya. Dia berseru kepada Quraisy bahwa dia telah mengamankan Muhammad agar tidak ada yang mengganggunya; kemudian Nabi masuk ke Masjid Suci, mengambil sudut ruangan, shalat dua rak'ah, dan kembali ke rumahnya, dikelilingi oleh pria bersenjata dan putranya. {cite:mubarakpuri-raheeq pp.128-129}.
-
-## Apa yang tidak disebutkan dalam teks
-- Nektar tidak menyebutkan hari keberangkatan dari Mekah maupun hari mencapai Taif; hari-hari di jalur ini berurutan relatif, bukan tanggal.
-- Nektar tidak disebutkan sebagai sarana perjalanan setelah Ta'if, maupun jumlah hari antara Wadi Nakhlah dan Mekah.
-- Al-Rahiq tidak menyebutkan nama-nama suku yang dilewati Nabi dalam perjalanan ke Taif, dan mengatakan mereka tidak merespons.
-- Tanggal Gregorian (awal musim panas 619 M) adalah perkiraan bulan Hijriyah pada tahun kenabian, bukan tanggal independen.
+## What the text does not say
+- Al-Rahiq does not fix the day of departure from Mecca or the day of arrival at al-Taif. The days on this route are a relative order, not dates.
+- Al-Rahiq does not mention the means of travel after al-Taif, nor the number of days between Wadi Nakhla and Mecca.
+- Al-Rahiq does not name the tribes the Prophet passed on the road to al-Taif, and says that they did not respond.
+- The Gregorian date (early summer 619 CE) is al-Rahiq's estimate for the Hijri month in the year of prophethood, not an independent date.

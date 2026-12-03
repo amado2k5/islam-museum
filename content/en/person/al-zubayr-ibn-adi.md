@@ -2,17 +2,16 @@
 id: person/al-zubayr-ibn-adi
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-zubayr-ibn-adi.md}
+translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
 ---
 ## Overview
-Al-Zubayr ibn al-'Adhi, Abu 'Adi al-Hamdani al-Yami al-Kufi, disebut oleh al-Dhahabi sebagai ulama dan hakim besar yang dapat dipercaya di padang rumput {cite:siyar-alam-nubala-ideas-house ص1711}. Tanda cetak dengan isinya menunjukkan bahwa hadis miliknya ditemukan dalam enam kitab gereja {cite:siyar-alam-nubala-ideas-house ص1711}.
+Al-Zubayr ibn Adi, Abu Adi al-Hamdani al-Yami al-Kufi, is called by al-Dhahabi the great scholar, the reliable, and judge of Rayy {cite:siyar-alam-nubala-ideas-house ص1711}. The sign printed with his entry shows his hadith is in the six canonical books {cite:siyar-alam-nubala-ideas-house ص1711}.
 
 ## Teachers and students
-Dinawayaskan oleh Anas ibn Malik, Abu Wail Shaqiq, Al-Harith, dan lainnya, serta dari Malik ibn Mighwal, Masir, Sufyan al-Thawri, Bishr ibn al-Husayn, dan lainnya dari ceritanya {cite:siyar-alam-nubala-ideas-house ص1711}.
+He narrated from Anas ibn Malik, Abu Wa'il Shaqiq, al-Harith and others, and Malik ibn Mighwal, Mis'ar, Sufyan al-Thawri, Bishr ibn al-Husayn and others narrated from him {cite:siyar-alam-nubala-ideas-house ص1711}.
 
-## Apa yang dikatakan para kritikus
-Ahmed menggambarkannya sebagai orang yang dapat dipercaya, dan dia adalah pria yang berjasa serta seorang Sunnah {cite:siyar-alam-nubala-ideas-house ص1711}. Al-Ajli mengatakan bahwa ia dapat dipercaya dan teguh di antara para sahabat Ibrahim al-Nakha'i, dan ketika bersama Qutaibah al-Buhaili, Ibrahim memerintahkannya untuk takut kepada Tuhan dan tidak dibunuh bersama Qutaibah {cite:siyar-alam-nubala-ideas-house ص1711}.
+## What the critics said
+Ahmad called him reliable, and he was a man of merit and of the sunna {cite:siyar-alam-nubala-ideas-house ص1711}. Al-Ijli said he was reliable and firm, among the companions of Ibrahim al-Nakha'i, and that when he was with Qutayba al-Bahili, Ibrahim told him to fear God and not to be killed with Qutayba {cite:siyar-alam-nubala-ideas-house ص1711}.
 
-## Kematiannya
-Dikatakan bahwa ia meninggal pada tahun 131 H {cite:siyar-alam-nubala-ideas-house ص1711}.
+## His death
+It is said that he died in 131 AH {cite:siyar-alam-nubala-ideas-house ص1711}.

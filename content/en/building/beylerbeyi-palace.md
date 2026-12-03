@@ -2,15 +2,14 @@
 id: building/beylerbeyi-palace
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/building/beylerbeyi-palace.md}
+translators: ["Devin (SWE-2 Medium), draft translation"]
 ---
 
-## Ringkasan
-Istana Beklerbeki di tepi Asia selat tepat di atas Jembatan Bosphorus Pertama; dibangun untuk Abdulaziz antara tahun 1861 dan 1865 oleh Sarkis Balyan, saudara Nikogus Palian, arsitek Dolmabahçe {cite:freely-ottoman-architecture-2011 pp.414-415}.
+## Overview
+Beylerbey Sarayı stands on the Asian shore of the Bosphorus just above the first Bosphorus Bridge; it was built for Abdül Aziz in 1861-5 by Sarkis Balyan, brother of Nikoğos Balyan, the architect of Dolmabahçe {cite:freely-ottoman-architecture-2011 pp.414-415}.
 
-## Sejarah
-Desa ini dinamai menurut Beklerbeki Muhammad Pasha, gubernur Rumeli pada masa pemerintahan Murad III, yang membangun sebuah rumah di sana (Yali). Rumah itu dibongkar untuk memberi ruang bagi istana yang akan dibangun di tempatnya. Istana ini menjadi kediaman musim panas dan kediaman tamu kerajaan, dimulai dengan Permaisuri Eugenie dari Prancis, kemudian Kaisar Franz Joseph dari Austria, Shah Faris Nasir al-Din, dan Raja Edward VIII dari Inggris. Abdul Hamid II tinggal di sana setelah kembali dari pengasingan dan meninggal di sana pada tahun 1918. Istana ini dipugar dengan cermat dan kini menjadi museum. {cite:freely-ottoman-architecture-2011 p.415}.
+## History
+The village was named after Beylerbey Mehmet Pasha, governor of Rumelia under Murat III, who had built a yalı here that was demolished for the palace; Beylerbey served mainly as a summer residence and a house for visiting royalty — beginning with the Empress Eugénie of France, then Franz Joseph of Austria, Shah Nasireddin of Persia and Edward VIII of England. Abdül Hamit II lived here after returning from exile and died in the palace in 1918; it has been splendidly restored and is now a museum {cite:freely-ottoman-architecture-2011 p.415}.
 
-## Otoritas
-Istana ini memiliki tiga lantai yang dibagi menjadi salamlik dan harem biasa: lantai dasar untuk dapur, gudang, serta ruang resmi dan kerajaan di dua lantai atas; dua puluh enam ruangan berperabot termasuk enam aula besar, yang terbesar adalah sayap kuning dan sayap marmer dengan baskom besar di tengah dengan air mancur bertingkat; serta perabotan dolmabah mewah: karpet Herka, lampu gantung kristal bohemia, jam dan wadah Prancis dari Tiongkok, Jepang, dan Prancis, pabrik Yildiz, serta lukisan Eropa, terutama karya Ivazowski {cite:freely-ottoman-architecture-2011 p.415}.
+## Structure
+The three-storey palace divides into the usual selamlık and harem: kitchens and storage on the ground floor, staterooms and imperial apartments on the two floors above — 26 rooms with six grand salons, the grandest the Yellow Pavilion and the Marble Pavilion centred on a pool with a cascade fountain. Its furnishing rivals Dolmabahçe: Hereke carpets, Bohemian crystal chandeliers, French clocks, vases from China, Japan, France and the Yıldız factory, and paintings by European artists, notably Aivazovski {cite:freely-ottoman-architecture-2011 p.415}.

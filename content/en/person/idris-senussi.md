@@ -2,32 +2,31 @@
 id: person/idris-senussi
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/idris-senussi.md}
+translators: []
 ---
 
-# Mohamed Idris Al-Sanousi
+# Idris of Libya
 
-## Ringkasan
+## Summary
 
-Muhammad Idris bin Muhammad al-Mahdi al-Sanusi (12 Maret 1889 – 25 Mei 1983; artikel Arab menyebutkan tahun 1890) adalah Raja Libya dari 24 Desember 1951 hingga penggulingannya pada 1 September 1969. Sebelumnya, ia adalah pemimpin ordo Sanusi dan Emir Cyrenaica serta Tripoli.{cite:wikipedia-idris-senussi-ar}
+Idris (Muhammad Idris bin Muhammad al-Mahdi as-Senussi; 12 March 1889 – 25 May 1983) was King of Libya from 24 December 1951 until his overthrow on 1 September 1969, and before that head of the Senussi order and Emir of Cyrenaica and Tripolitania.{cite:wikipedia-idris-senussi-en}
 
-## Masa kecilnya
+## Early life
 
-Ia lahir di Al-Jaghbub, pusat gerakan Sanusi, putra Muhammad al-Mahdi al-Sanusi dan cucu Muhammad ibn Ali al-Sanusi, pendiri tarekat Sufi Sanusi. Artikel Arab dimulai dengan menyatakan bahwa ia lahir dalam tarekat Sanusi dan mewarisi posisi kakeknya, menjadi pemimpinnya.{cite:wikipedia-idris-senussi-ar}
+He was born at Jaghbub, the headquarters of the Senussi movement — the English and French texts give 12 March 1889, while some sources, and the Arabic article, give 1890 — a son of Muhammad al-Mahdi as-Senussi and a grandson of Muhammad ibn Ali as-Senussi, founder of the Senussi Sufi order.{cite:wikipedia-idris-senussi-en}
 
-## Kepemimpinan Ordo
+## Head of the order
 
-Pada tahun 1916, ia menggantikan sepupunya Ahmed al-Sharif sebagai pemimpin ordo, menghentikan serangannya terhadap pasukan Inggris di Mesir dan menjalin penyelesaian dengan Italia yang berakhir dengan Perjanjian Rajma pada tahun 1920, yang mengakuinya sebagai Emir Cyrenaica. Kemudian, Emirat Tripoli ditawarkan kepadanya pada tahun 1922. Setelah pendudukan Italia atas Libya selesai, ia mencari perlindungan dalam pengasingan untuk waktu yang lama di Mesir.{cite:wikipedia-idris-senussi-en}
+In 1916 he succeeded his cousin Ahmed Sharif as chief of the Senussi order, ended the order's attacks on British forces in Egypt, and negotiated the settlements of al-Zuwaytina and Acroma with Italy; in 1920 the Accord of al-Rajma recognised him as Emir of Cyrenaica, and in 1922 the Tripolitanians offered him their emirate too.{cite:wikipedia-idris-senussi-en} As Italy reconquered Libya he withdrew into long exile in Egypt.{cite:wikipedia-idris-senussi-en}
 
-## Raja
+## King
 
-Setelah Perang Dunia II, Perserikatan Bangsa-Bangsa memutuskan kemerdekaan Libya, sehingga Idris dinyatakan sebagai raja Kerajaan Libya pada 24 Desember 1951. Ia melarang partai politik dan mengubah kerajaan menjadi negara kesatuan pada tahun 1963 serta mengawasi awal ledakan minyak hingga ia digulingkan oleh perwira militer yang dipimpin Muammar Gaddafi pada 1 September 1969, saat ia berada di Turki untuk perawatan.{cite:wikipedia-idris-senussi-en}
+After the Second World War the United Nations resolved on Libyan independence, and Idris was proclaimed king of the federal United Kingdom of Libya on 24 December 1951.{cite:wikipedia-idris-senussi-en} He banned political parties, made the kingdom a unitary state in 1963, and presided over the first oil boom. While he was in Turkey for medical treatment, army officers under Muammar Gaddafi deposed him on 1 September 1969.{cite:wikipedia-idris-senussi-en}
 
-## Kematiannya
+## Death
 
-Ia hidup dalam pengasingan di Kairo, di mana ia meninggal pada 25 Mei 1983, dan dimakamkan di Pemakaman Al-Baqi di Madinah.{cite:wikipedia-idris-senussi-ar}
+He lived in exile in Cairo, where he died on 25 May 1983; he was buried in Al-Baqi Cemetery in Medina.{cite:wikipedia-idris-senussi-en}
 
-## Referensi
+## References
 
-{{cite:wikipedia-idris-senussi-ar}} {{cite:wikipedia-idris-senussi-en}} {{cite:wikipedia-idris-senussi-fr}}
+{{cite:wikipedia-idris-senussi-en}} {{cite:wikipedia-idris-senussi-fr}} {{cite:wikipedia-idris-senussi-ar}}

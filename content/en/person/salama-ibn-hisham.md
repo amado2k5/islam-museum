@@ -2,13 +2,12 @@
 id: person/salama-ibn-hisham
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/salama-ibn-hisham.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Salamah ibn Hisham ibn al-As ibn al-Mughira al-Makhzumi, saudara Abu Jahl, termasuk di antara para sahabat dan pejuang {cite:futuh-buldan-maarif-1407}.
+Salama ibn Hisham ibn al-As ibn al-Mughira al-Makhzumi, brother of Abu Jahl, counted among the Companions and the fighters {cite:futuh-buldan-maarif-1407}.
 
-## Ma'ta dan Kematiannya
-Ia melarikan diri dari Al-Ma'ta, dan dikatakan bahwa ia menarik diri dari shalat karena malu atas apa yang dikatakan tentang pasukannya {cite:futuh-buldan-maarif-1407}.
+## Mu'ta and his death
+He escaped from Mu'ta, and it is reported that he withdrew from prayer out of shame at what was said about his army {cite:futuh-buldan-maarif-1407}.
 
-Al-Baldhouri mengenangnya di antara para martir [[event/battle-of-ajnadayn|Pertempuran Agnadain]] di Jumada al-Ula pada tahun 13 H. Dikatakan juga bahwa ia dibunuh pada Marj al-Safar pada Muharram tahun 14 M. Tahun kematiannya diperdebatkan dalam sumbernya, dan transisinya bermula pada Era Umum sekitar tahun 634 M. {cite:futuh-buldan-maarif-1407 p.156}.
+al-Baladhuri lists him among the martyrs of the [[event/battle-of-ajnadayn|Battle of Ajnadayn]] in Jumada al-Ula of the year 13 AH. It is also said that he was killed at Marj al-Safar in Muharram of the year 14 AH. The year of his death is disputed in the source, and the conversion to the Common Era is derived, approximately 634 CE {cite:futuh-buldan-maarif-1407 p.156}.

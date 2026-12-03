@@ -2,20 +2,19 @@
 id: event/medina-fire-654
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/medina-fire-654.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Di Jumada al-Akhirah pada tahun 654 H, sebuah api besar terjadi di Al-Harrah dekat [[place/medina|Kota]]. Al-Suyuti menceritakan deskripsinya dari Abu Shama, dan Ibn al-Imad menyebutkan laporan serupa dalam 'Shadharat al-Dhahab'. {cite:tarikh-khulafa-minhaj-1434 p. 709-710} {cite:shadharat-dhahab p. 271-272}
+## Overview
+In Jumada al-Akhira 654 AH a great fire appeared in the Harra near [[place/medina|Medina]]. Al-Suyuti quotes Abu Shama's description of it, and Ibn al-Imad in "Shadharat al-Dhahab" gives a similar report. {cite:tarikh-khulafa-minhaj-1434 p. 709-710} {cite:shadharat-dhahab p. 271-272}
 
-## Deskripsi Abi Shama
-Al-Suyuti mengirimkan surat dari Abu Shama yang diterimanya dari Madinah. Disebutkan bahwa gemuruh besar diikuti gempa bumi terjadi pada malam Rabu, tanggal tiga Jumada al-Akhirah, dan berlanjut hingga tanggal lima bulan itu. Kemudian api menyala di Al-Harrah dekat Quraiza, terlihat dari rumah-rumah di kota. Wadi mengalir dari sana ke Wadi Shaza, percikan api seperti istana beterbangan, dan cahayanya terlihat dari Mekah. Orang-orang berkumpul di makam bangsawan, memohon pengampunan dan pertobatan, dan ini berlangsung lebih dari sebulan. {cite:tarikh-khulafa-minhaj-1434 p. 709-710}
+## Abu Shama's description
+Al-Suyuti quotes from Abu Shama a letter that came to him from Medina. It said that a great noise and then an earthquake took place on the night of Wednesday, the third of Jumada al-Akhira, and continued until the fifth of the month. Then a fire appeared in the Harra near Quraysa, which could be seen from the houses of Medina. Streams from it ran to the valley of Shazha, sparks flew like a palace, and its light was seen from Mecca. The people gathered at the noble grave, seeking forgiveness and repenting, and it continued for more than a month. {cite:tarikh-khulafa-minhaj-1434 p. 709-710}
 
-## Ucapan Al-Dhahabi
-Al-Suyuti mengutip Al-Dhahabi bahwa masalah api ini adalah mutawatir. Ia menemukan keaslian hadits di dalamnya: "Jam tidak akan ditetapkan sampai api keluar dari tanah Hijaz untuk menerangi leher unta di Bosra," dan menyebutkan bahwa lebih dari satu orang di Bosra melihat leher unta dalam cahaya mereka. {cite:tarikh-khulafa-minhaj-1434 p. 709-710}
+## Al-Dhahabi's judgement
+Al-Suyuti quotes al-Dhahabi as saying that the report of this fire is widely transmitted. He saw in it the fulfilment of the hadith: "The Hour will not come until a fire comes out of the land of the Hijaz that lights the necks of camels at Busra", and he noted that more than one person who was at Busra saw the necks of camels in its light. {cite:tarikh-khulafa-minhaj-1434 p. 709-710}
 
-## Novel 'Fragmen Emas'
-Ibn al-Imad menyebutkan bahwa api itu berlangsung selama beberapa hari, atau beberapa orang mengatakan tiga bulan, dan para wanita di kota menangis di bawah cahayanya. Api itu muncul dari lembah Ahilin di al-Harrah timur, dan bergerak ke utara, memakan batu dan gunung tetapi tidak pohon. Diceritakan bahwa pemilik kota, Munif ibn Shabha, mengirim dua orang untuk membawa kabar tentang kebakaran itu. Disebutkan bahwa api itu memblokir Wadi Shadha dengan batu cor, sehingga air terperangkap di belakangnya, lalu air memecahkannya pada tahun 690 H. {cite:shadharat-dhahab p. 271-272}
+## The account of "Shadharat al-Dhahab"
+Ibn al-Imad says that the fire remained for days, some say three months, and that the women of Medina span by its light. It appeared from the valley of Uhayleen in the eastern Harra and moved north, consuming stones and mountains but not trees. He relates that the lord of Medina, Munif ibn Shabaha, sent two men to bring back news of it. He says that it blocked the valley of Shazha with a cast stone so that the water was held back behind it, until the water broke through in 690 AH. {cite:shadharat-dhahab p. 271-272}
 
-## Sejarah
-Jumada al-Akhirah 654 H, dan padanan Gregorian (sekitar 1256 M) adalah transformasi turunan. {cite:tarikh-khulafa-minhaj-1434 p. 710}
+## Date
+Jumada al-Akhira 654 AH, with a Gregorian equivalent (around 1256 CE) that is derived. {cite:tarikh-khulafa-minhaj-1434 p. 710}

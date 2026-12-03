@@ -2,26 +2,25 @@
 id: person/deli-fuad-pasha
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/deli-fuad-pasha.md}
+translators: []
 ---
 
-# Fouad Pasha
+# Deli Fuad Pasha
 
 ## Summary
-Fuad Pasha (1835 – 17 April 1931), dikenal sebagai 'Dali Fuad Pasha' karena keberaniannya dan keterusterangannya, adalah seorang marsekal Ottoman Circassian. Ia bertempur dalam perang 1877–1878 dan dijuluki 'Pahlawan Elena,' menjabat sebagai duta besar negara di Berlin (1913–1915), berpartisipasi dalam pendirian Partai Kebebasan dan Koalisi, dan merupakan salah satu pendiri Klub Beşiktaş. Ia berbeda dengan Kçüçızı Fuad Pasha, Wazir Agung yang meninggal pada tahun 1869. {cite:wikipedia-deli-fuad-pasha-en} {cite:wikipedia-deli-fuad-pasha-tr}
+Fuad Pasha (1835 – 17 April 1931), known as Deli Fuad Pasha — "Mad Fuad" — for his boldness and outspokenness, was an Ottoman marshal of Circassian origin. He fought in the Russo-Turkish War of 1877–78 and was hailed as the Hero of Elena, served as ambassador in Berlin (1913–1915), helped found the Freedom and Accord Party, and was among the founders of Beşiktaş JK. He is not Keçecizade Fuad Pasha, the grand vizier who died in 1869. {cite:wikipedia-deli-fuad-pasha-en} {cite:wikipedia-deli-fuad-pasha-tr}
 
-Tempat kelahirannya diperdebatkan: artikel bahasa Inggris menyebutkan Kairo, artikel Turki menyebutkan Istanbul — tempat ia lahir sebelum menghabiskan masa mudanya di Mesir — dan Wikipedia menggabungkan kedua nilai tersebut. {cite:wikipedia-deli-fuad-pasha-en} {cite:wikipedia-deli-fuad-pasha-tr} {cite:wikidata-deli-fuad-pasha}
+His birthplace is disputed: the English article gives Cairo, the Turkish article Istanbul — where it says he was born before spending his youth in Egypt — and Wikidata carries both. {cite:wikipedia-deli-fuad-pasha-en} {cite:wikipedia-deli-fuad-pasha-tr} {cite:wikidata-deli-fuad-pasha}
 
 ## Career
-Fouad belajar di Akademi Militer Kairo dan naik pangkat menjadi Miralay di tentara Mesir sebelum kembali ke Istanbul bersama ayahnya pada tahun 1869. Ia bertempur di Kirkuk, dalam Perang Montenegro, dan di Front Danube pada tahun 1877–1878, di mana ia memimpin Pertempuran Elena dan dipromosikan sebagai marsekal dan yaura untuk Sultan. Penentangannya terhadap pemerintahan pengasingan membawanya ke Damaskus pada tahun 1902; ia kembali pada tahun 1908, masuk Senat pada tahun 1909, dan ikut serta dalam mempertahankan Istanbul dalam Perang Balkan sebelum pensiun pada tahun 1913. {cite:wikipedia-deli-fuad-pasha-tr}
+Fuad was educated at the Cairo military school and rose to colonel in the Egyptian army before returning to Istanbul with his father in 1869. He fought at Kirkuk, in the Montenegrin war and on the Danube front in 1877–78, commanding at the Battle of Elena, and was made field marshal and imperial aide-de-camp. His opposition to the regime brought exile to Damascus in 1902; he returned in 1908, entered the Senate in 1909, and took part in the defence of Istanbul in the Balkan Wars before retiring in 1913. {cite:wikipedia-deli-fuad-pasha-tr}
 
-## Tahun-tahun Akhir Hidupnya
-Selama Perang Kemerdekaan Turki, ia mendukung gerakan nasionalis dan bekerja untuk menerima keputusan Konferensi Sivas di istana. Tiga putranya tewas dalam perang tahun 1912–1915. Ia meninggal di Istanbul pada 17 April 1931, dan dimakamkan di Eyüp Sultan. {cite:wikipedia-deli-fuad-pasha-en} {cite:wikipedia-deli-fuad-pasha-tr}
+## Later life
+During the Turkish War of Independence he supported the national movement and worked to have the Sivas Congress decisions accepted at the palace. Three of his sons were killed in the wars of 1912–1915. He died at Istanbul on 17 April 1931 and was buried at Eyüp Sultan. {cite:wikipedia-deli-fuad-pasha-en} {cite:wikipedia-deli-fuad-pasha-tr}
 
-## Keyakinan
-Tidak ada sumber yang mengulas agama atau aliran Fuad Pasha yang menyebutkannya secara pribadi: kedua artikel tersebut tidak memuat bidang agama, dan Wikidata juga tidak mencatat nilai agama untuknya; artikel Turki cukup dengan asal usul Circassian-nya. Oleh karena itu, ia mencatat keyakinannya secara anonim dalam data museum. {cite:wikipedia-deli-fuad-pasha-tr} {cite:wikidata-deli-fuad-pasha}
+## Faith
+No consulted source names a religion or school for Fuad Pasha personally: neither article carries a religion field, and Wikidata records no religion value for him; the Turkish article gives only his Circassian origin. His faith is therefore recorded as unknown in the museum's data. {cite:wikipedia-deli-fuad-pasha-tr} {cite:wikidata-deli-fuad-pasha}
 
 ## Sources
-- Entitas sumber daya yang didefinisikan di atas, terdaftar di `data/source/`.
-- Revisi artikel ini harus diberi tanggal dan menyebutkan sumber yang mengubah setiap insiden.
+- The defined source entities cited above, recorded in `data/source/`.
+- Revisions of this article must be dated, and must name the source that changed each fact.

@@ -2,13 +2,12 @@
 id: event/saladin-cairo-wall-citadel-572
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/saladin-cairo-wall-citadel-572.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Al-Suyuti mengatakan bahwa pada tahun 572 AH [[person/salah-al-din-yusuf-ibn-ayyub|Salah al-Din]] Ia memerintahkan pembangunan Tembok Besar Tiongkok yang mengelilingi Mesir dan Kairo, dan menempatkan [[person/bahaa-al-din-qaraqush|Bahaa al-Din Qaraqoush]] Bertanggung jawab atas pembangunannya. {cite:tarikh-khulafa-minhaj-1434 p.684-685}
+Al-Suyuti says that in 572 AH [[person/salah-al-din-yusuf-ibn-ayyub|Salah al-Din]] ordered the building of the great wall surrounding Egypt and Cairo, and put [[person/bahaa-al-din-qaraqush|Baha' al-Din Qaraqush]] in charge of its building. {cite:tarikh-khulafa-minhaj-1434 p.684-685}
 
-## Tembok dan Kastil
-Al-Suyuti, putra Al-Athir, mengutip bahwa lingkaran tembok adalah dua puluh sembilan ribu tiga ratus hasta menurut ukuran Hashemite. Pada tahun yang sama, ia memerintahkan pembangunan benteng di Gunung Mokattam, yang kemudian menjadi pusat kesultanan. Benteng itu baru selesai pada masa pemerintahan Raja Kamil, yang pertama tinggal di sana. {cite:tarikh-khulafa-minhaj-1434 p.684-685}
+## The wall and the citadel
+Al-Suyuti quotes Ibn al-Athir that the circuit of the wall was twenty-nine thousand three hundred cubits by the Hashimi measure. In the same year he ordered a citadel built on the Muqattam mountain, which became the seat of the sultanate. It was not completed until the days of al-Malik al-Kamil, the first to live in it. {cite:tarikh-khulafa-minhaj-1434 p.684-685}
 
-Ia mengatakan bahwa Salah al-Din juga membangun makam Imam al-Shafi'i. {cite:tarikh-khulafa-minhaj-1434 p.684-685}
+He says that Salah al-Din also built the tomb of Imam al-Shafi'i. {cite:tarikh-khulafa-minhaj-1434 p.684-685}

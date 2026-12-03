@@ -2,16 +2,15 @@
 id: event/ajlan-sack-of-medina-829
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/ajlan-sack-of-medina-829.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-"Shadrat al-Dhahab" menyebutkan bahwa pada tahun 829 H, Ajlan ibn Thabit, gubernur Madinah, menjarah kota itu ketika ia mengetahui kota itu telah dipindahkan untuk sepupunya Hasan ibn Jammaz. {cite:shadharat-dhahab p. 195-196}
+"Shadharat al-Dhahab" reports that in 829 AH Ajlan ibn Thabit, the governor of Medina, sacked the city when he learned that he had been removed in favour of his cousin Hasan ibn Jammaz. {cite:shadharat-dhahab p. 195-196}
 
 ## What happened
-Ia menghancurkan Al-Ajlan dan membakar sebagian besar rumah di kota itu. "Al-Shadararat" mengatakan ia mengampuni rumah-rumah mereka yang disebut Al-Rafidah dan menunjuk seorang hakim dari agama itu bernama Al-Saqqal. Deskripsi ini adalah kata-kata dari sumbernya sendiri. {cite:shadharat-dhahab p. 195-196}
+Ajlan tore down and burned most of the houses of Medina. The "Shadharat" says that he spared the houses of those whom it calls the Rafida, and he appointed as judge a man of that persuasion called al-Siqal. This description is the source's own wording. {cite:shadharat-dhahab p. 195-196}
 
-Di antara para pemegang, Hakim Al-Shafi'i tidak hanya diberhentikan, tetapi juga karena ia beralih kepada kerabat Ajlan bernama Mani', yang memberinya perlindungan. {cite:shadharat-dhahab p. 195-196}
+Of the office-holders, only the Shafi'i judge was spared, because he sought refuge with a relative of Ajlan called Mani', who granted him protection. {cite:shadharat-dhahab p. 195-196}
 
 ## Notes
-Sejarah Gregorian telah diturunkan dan memerlukan sumber tambahan.
+The Gregorian date is derived, and it needs an additional source.

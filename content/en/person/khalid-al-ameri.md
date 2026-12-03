@@ -2,63 +2,52 @@
 id: person/khalid-al-ameri
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/khalid-al-ameri.md}
+translators: []
 ---
-## Ikhtisar
-Khalid Al Amri adalah seorang pembuat konten Emirat yang lahir pada tahun 1983. Ia adalah salah satu tokoh media sosial yang paling banyak diikuti di dunia Arab; Muslim menganggapnya sebagai salah satu dari lima ratus influencer dan atlet. {cite:muslim500-khalid-al-ameri} {cite:wikipedia-khalid-al-ameri}
+## Summary
+Khalid Al Ameri is an Emirati content creator born in 1983, one of the most followed social-media personalities in the Arab world; The Muslim 500 lists him among influential creators. {cite:muslim500-khalid-al-ameri} {cite:wikipedia-khalid-al-ameri}
 
-## Latar Belakang
-Ia lahir di Abu Dhabi dari ayah Emirat dan ibu Skotlandia, belajar di Amerika Serikat, dan bekerja di bidang keuangan sebelum beralih penuh waktu ke pembuatan konten sekitar tahun 2016. {cite:wikipedia-khalid-al-ameri}
-
-## Content
-Segmen-segmennya — kebanyakan drama pendek keluarga bersama istrinya Salama Mohammed dan anak-anak mereka — memadukan komedi dengan penggambaran kehidupan keluarga Emirat dan Muslim, kesadaran disabilitas, serta pertukaran budaya, dalam bahasa Arab dan Inggris. {cite:wikipedia-khalid-al-ameri}
-
-## Distribusi
-Dengan lebih dari dua puluh juta pengikut di berbagai platform, ia adalah salah satu kreator konten Gulf yang paling banyak ditonton; mewakili UEA di acara pembuat konten, memenangkan penghargaan digital regional, dan berbicara tentang pemahaman budaya. {cite:wikipedia-khalid-al-ameri}
-
-## Apresiasi
-Museum ini dikenal sebagai model konten keluarga yang membuat kehidupan Emirat dapat dipahami oleh audiens global; museum ini menyajikan perkiraan yang diberikan tanpa penilaian. {cite:wikipedia-khalid-al-ameri} {cite:muslim500-khalid-al-ameri}
-
+## Background
+Born in Abu Dhabi to an Emirati father and Scottish mother, he studied in the United States and worked in finance before turning to content creation full-time around 2016. {cite:wikipedia-khalid-al-ameri}
 
 ## Content
-Video keluarga dan perjalanannya — sering bersama istrinya Salama Mohammed dan anak-anak mereka — mengadopsi genre komedi keluarga Emirat yang khas; saluran pasangan ini menjangkau audiens di luar Teluk. {cite:wikipedia-khalid-al-ameri}
+His videos — largely family sketches with his wife Salama Mohamed and their children — mix comedy with portrayals of Emirati and Muslim family life, disability awareness and intercultural exchange, presented in Arabic and English. {cite:wikipedia-khalid-al-ameri}
 
-## Transformasi Profesional
-Ia beralih dari karier institusional ke kreativitas penuh waktu setelah penyebaran video awalnya, jalur yang sering disebut karena meliput ekonomi kreatif Teluk sebagai transformasi model. {cite:wikipedia-khalid-al-ameri}
+## Reach
+With more than twenty million followers across platforms, he is among the most-watched Gulf creators; he has represented the UAE at creator events, won regional digital awards and spoken on cross-cultural understanding. {cite:wikipedia-khalid-al-ameri}
 
-## Ukuran dan Kehormatan
-Gabungan pengikutnya—puluhan juta di YouTube, Instagram, dan TikTok—serta profil media arus utama menjadikannya salah satu kreator paling terkenal di Teluk secara global. {cite:wikipedia-khalid-al-ameri} {cite:muslim500-khalid-al-ameri}
-
-## Aset
-Ia lahir pada tahun 1983 di Abu Dhabi dari ayah Emirat dan ibu Skotlandia. Ia belajar di Stanford dan bekerja di bidang media dan komunikasi sebelum video keluarganya menjadikannya pencipta Emirat paling terkenal di dunia. {cite:wikipedia-khalid-al-ameri}
-
-## Formula keluarga
-Video-videonya bersama istrinya Salama Mohammed dan anak-anak mereka — sebuah komedi keluarga dengan sentuhan Emirat — membangun jenis konten kreatif Teluk yang khas yang menjangkau audiens di luar kawasan. {cite:wikipedia-khalid-al-ameri}
-
-## Transformasi Profesional
-Transisinya dari karier institusional ke kreativitas penuh waktu setelah penyebaran video awalnya—jalur yang sering disebut dalam meliput ekonomi kreator Teluk—menjadikannya model bagi kreator konten di kawasan tersebut. {cite:wikipedia-khalid-al-ameri} {cite:muslim500-khalid-al-ameri}
-
-## Model kreatif Emirat
-Karier Khaled Al Ameri adalah contoh utama model kreatif Teluk: seorang profesional lulusan Stanford yang beralih dari karier institusional menjadi kreativitas penuh waktu setelah video keluarganya menjadi viral, membangun gaya komedi keluarga Emirat yang khas bersama istrinya Salama Mohammed dan anak-anak mereka. Pengikutnya yang digabungkan—puluhan juta di YouTube, Instagram, dan TikTok—menjadikannya kreator Emirat paling terkenal di dunia dan menjadi titik acuan bagi ekonomi kreatif di wilayah tersebut. {cite:wikipedia-khalid-al-ameri}
-
-## Daftar Muslim 500
-Muslim 500 menempatkannya di antara Muslim paling berpengaruh di media, dengan menyebut situs webnya sebagai kreator konten Emirat paling terkenal dan perannya dalam membangun kategori konten keluarga Teluk. {cite:muslim500-khalid-al-ameri}
+## Assessment
+He is credited with a family-friendly content model that made Emirati life legible to a global audience; the museum reports assessments attributed, without verdict. {cite:wikipedia-khalid-al-ameri} {cite:muslim500-khalid-al-ameri}
 
 
+## Content
+His family-and-travel videos — often with wife Salama Mohamed and their children — build a distinctly Emirati-inflected family-comedy genre; the couple's joint channels reach audiences well beyond the Gulf. {cite:wikipedia-khalid-al-ameri}
 
-## Status di bidang
+## Career turn
+He moved from a corporate career into full-time creation after his early videos went viral, a trajectory often cited in Gulf creator-economy coverage as a model shift. {cite:wikipedia-khalid-al-ameri}
 
-Khaled Al Amri berdiri di antara para pencipta konten keluarga, pembuat konten Emirat paling terkenal di dunia—sebuah situs yang menjelaskan tingkat perhatian publik yang telah diterima kariernya. Inklusi Muslim 500 menempatkan Khalid Al Amri di antara Muslim paling berpengaruh generasi saat ini di bidang ini, mencerminkan besarnya audiens yang dijangkau karya ini dan sejauh mana karakter tersebut telah menjadi perwakilan di luar lingkaran khusus. {cite:muslim500-khalid-al-ameri}
+## Scale and recognition
+His combined following — tens of millions across YouTube, Instagram and TikTok — and mainstream-media profiles make him among the best-known Gulf creators globally. {cite:wikipedia-khalid-al-ameri} {cite:muslim500-khalid-al-ameri}
 
+## Origins
+Born in 1983 in Abu Dhabi to an Emirati father and Scottish mother, he studied at Stanford and worked in media and communications before his family videos made him the best-known Emirati creator globally. {cite:wikipedia-khalid-al-ameri}
 
-## Warisan dan Dampak
+## The family format
+His videos with wife Salama Mohamed and their children — family comedy with an Emirati-inflected warmth — built a distinct genre of Gulf creator content that reached audiences well beyond the region. {cite:wikipedia-khalid-al-ameri}
 
-Saat ini, nama Khaled Al-Amri tercatat di antara tokoh Muslim yang membentuk ciri pembuatan konten keluarga dalam beberapa dekade terakhir; karya dan visibilitasnya telah bertambah hingga ia menjadi referensi yang banyak digunakan oleh masyarakat umum, bukan hanya di kalangan spesialis. Pemilihan Muslim atas 500 orang dalam daftar Muslim paling berpengaruh mencerminkan situs ini, karena daftar tersebut didasarkan pada dampak keseluruhan kepribadian di bidangnya, bukan pada satu kriteria tunggal. {cite:muslim500-khalid-al-ameri}
+## The career turn
+His move from a corporate career into full-time creation after his early videos went viral — a trajectory often cited in Gulf creator-economy coverage — made him a model for the region's content creators. {cite:wikipedia-khalid-al-ameri} {cite:muslim500-khalid-al-ameri}
 
+## The Emirati creator model
+Khalid Al-Ameri's career is the leading example of the Gulf creator model: a Stanford-educated professional who moved from a corporate career into full-time creation after his family videos went viral, building a distinctly Emirati-inflected family-comedy genre with wife Salama Mohamed and their children. His combined following — tens of millions across YouTube, Instagram and TikTok — made him the best-known Emirati creator globally and a reference point for the region's creator economy. {cite:wikipedia-khalid-al-ameri}
+
+## The Muslim 500 listing
+The Muslim 500 lists him among the most influential Muslims in media, citing his position as the best-known Emirati content creator and his role in building the Gulf's family-content genre. {cite:muslim500-khalid-al-ameri}
 
 
 
-## Gema di audiens yang lebih luas
+## Standing in the field
 
-Yang mencolok dari karier Khaled Al-Amri adalah dampaknya melampaui audiens untuk pembuatan konten keluarga khusus ke lingkaran yang lebih luas; namanya sering disebut dalam liputan pers publik setiap kali bidang ini berkembang dan berkembang. Hal ini membuat pencantuman dia sebagai salah satu tokoh paling berpengaruh Muslim 500 konsisten dengan angka dan jumlah kehadiran berikutnya. {cite:muslim500-khalid-al-ameri}
+Within family content creation, Khalid Al-Ameri stands as the best-known Emirati content creator globally — a position that explains the scale of public attention the career has attracted. The Muslim 500's listing places Khalid Al-Ameri among the most influential Muslims of the present generation in this field, reflecting both the size of the audience the work reaches and the extent to which the figure has come to represent it beyond specialist circles. {cite:muslim500-khalid-al-ameri}
+
+

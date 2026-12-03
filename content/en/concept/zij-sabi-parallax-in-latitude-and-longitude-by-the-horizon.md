@@ -2,11 +2,10 @@
 id: concept/zij-sabi-parallax-in-latitude-and-longitude-by-the-horizon
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/zij-sabi-parallax-in-latitude-and-longitude-by-the-horizon.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Selimut menunjukkan bahwa penampang penampang hanya berkurang dalam ketinggian, bukan bujur, ketika bagian tetap zodiak berlawanan, yaitu pada jarak setengah lingkaran. Bagian ini hanya terletak di titik tengah langit pada titik titik balik matahari militer; di tempat lain, penampang lintang dan bujur miring sesuai dengan sudut zodiak terhadap cakrawala. {cite:zij-sabi-nallino-byblion p.115}.
+## Summary
+Al-Battani shows that the parallax falls in altitude only, and not in longitude, when the setting part of the zodiac is opposite, that is half a circle away. It lies on the mid-heaven line only at the two solstitial points; elsewhere the parallax in latitude and longitude tilts according to the angle of the zodiac with the horizon. {cite:zij-sabi-nallino-byblion p.115}.
 
-## Persentase Zueatin
-Rasio perbedaan pandangan dari lintang ke penampang miring bujur adalah rasio antara satu tali sudut terhadap sudut sempurna dan sudut siku-siku; hasil kali baik faallaxin maupun dirinya sendiri sama dengan hasil kali pandangan antara apogee dan bulan pada lingkaran ketinggian dengan dirinya sendiri. {cite:zij-sabi-nallino-byblion p.115}.
+## The ratio of the two angles
+The ratio of the parallax in latitude to the parallax in longitude is the ratio of the chord of one angle to the chord of its complement to a right angle; the product of each of the two parallaxes with itself equals the product of the parallax between the zenith point and the Moon on the altitude circle with itself. {cite:zij-sabi-nallino-byblion p.115}.

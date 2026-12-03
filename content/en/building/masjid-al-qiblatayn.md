@@ -2,28 +2,27 @@
 id: building/masjid-al-qiblatayn
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/building/masjid-al-qiblatayn.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Masjid Bani Salama di [[place/medina|Kota]], di rumah Bani Salama dekat lelang. Masjid ini dinamai Masjid Dua Qibla karena kibla dialihkan ke sana. Ini adalah tempat yang terkait dengan sebuah acara [[event/change-of-qibla|Konversi Qibla]]. {cite:samhudi-wafa-al-wafa p. 373-376}
+## Overview
+The mosque of Banu Salima in [[place/medina|Medina]], in the house of Banu Salima near al-Madhadh. It is called the Mosque of the Two Qiblas because the qibla was changed there. It is a place linked with the event of the [[event/change-of-qibla|change of the qibla]]. {cite:samhudi-wafa-al-wafa p. 373-376}
 
-## Alasan Nama
-Al-Samhudi menceritakan dari Ibn Zabala bahwa seorang manusia dari [[group/banu-salima|Bani Salama]] Dia datang kepada mereka saat mereka sedang berdoa Fajr dan menyuruh mereka membalikkan Qibla. Mereka berbalik dan berdoa dua rak'ah sampai mereka menghadap Ka'bah. {cite:samhudi-wafa-al-wafa p. 373-376}
+## Why it is called that
+Al-Samhudi reports from Ibn Zabala that a man from [[group/banu-salima|Banu Salima]] came to them while they were praying the dawn prayer, and told them that the qibla had been changed. They turned around after having prayed two rak'as, until they faced the Ka'ba. {cite:samhudi-wafa-al-wafa p. 373-376}
 
-## Perbedaan dalam Narasi
-Ada perbedaan pendapat di antara para narator mengenai waktu pertobatan. Al-Zamakhshari dan para penulis biografi menempatkannya dalam shalat Dhuhr, ketika Nabi berdoa dua rak'ah bersama para sahabatnya, lalu berbalik dan menghadap aliran air, dan para pria menggantikan wanita dan wanita menggantikan posisi pria. {cite:samhudi-wafa-al-wafa p. 373-376}
+## Differing reports
+There is disagreement among the transmitters about the time of the change. Al-Zamakhshari and the writers of the biographies place it at the noon prayer, when the Prophet prayed two rak'as with his companions and then turned and faced the spout, and the men moved to the women's place and the women to the men's. {cite:samhudi-wafa-al-wafa p. 373-376}
 
-Ibn Hajar menyusun riwayat-riwayat tersebut. Al-Majd mencatat bahwa, menurut narasi Ibn Zubala, Masjid Quba lebih layak mendapat nama tersebut. {cite:samhudi-wafa-al-wafa p. 373-376}
+Ibn Hajar reconciled the reports. Al-Majd noted that according to the report of Ibn Zabala, the mosque of Quba was the more fitting to carry this name. {cite:samhudi-wafa-al-wafa p. 373-376}
 
-## Untuk siapa masjid itu
-Menurut Ibn Zubala, masjid tersebut milik Banu Sawad ibn Ghanam ibn Ka'b ibn Salamah di daerah Al-Madhadad. Al-Matari mengembalikannya kepada Banu Haram. {cite:samhudi-wafa-al-wafa p. 213}
+## Whose mosque it was
+According to Ibn Zabala, the mosque belonged to Banu Sawad ibn Ghanm ibn Ka'b ibn Salima, in the area of al-Madhadh. Al-Mutarri returned it to Banu Haram. {cite:samhudi-wafa-al-wafa p. 213}
 
 ## For Sprouts
-Sebuah masjid bersejarah di Madinah menjadi saksi perintah Allah untuk menggeser Qibla saat shalat menuju Ka'bah Suci di Mekah.
+A historic mosque in Medina where God's command was received to turn the prayer direction toward the Kaaba in Mecca.
 
 ## For Explorers
-Masjid Dua Kiblas terletak di Madinah di tanah Banu Salamah, dan menjadi terkenal dengan nama ini karena Kiblanya dibalikkan saat shalat. Awalnya umat Islam berdoa menuju Yerusalem, tetapi perintah Allah diungkapkan untuk menghadapi Ka'bah Suci di Mekah, dan para jemaah berkumpul dalam penghormatan dan ketaatan kepada Tuhan.
+The Mosque of the Two Qiblas is located in Medina in the district of Banu Salama, named because the prayer orientation shifted during prayer there. Muslims initially prayed facing Jerusalem until God revealed the command to turn toward the Kaaba in Mecca, and the congregation turned together in devotion.
 
 ## For Scholars
-Sebuah masjid kuno yang terkenal di Madinah terletak di bagian barat laut tanah Bani Salama. Masjid ini mendapat nama historisnya, 'Masjid Dua Kibla,' dari tempat di mana perintah ilahi dikirim untuk mengubah Qibla dari Masjid Al-Aqsa di Yerusalem menjadi Masjid Suci di Mekah, selama shalat Dhuhr atau Asr pada tahun kedua Hijrah (sekitar 624 M), memenuhi keinginan Nabi, seperti yang ditunjukkan oleh ayat mulia: 'Kami telah melihat Engkau memalingkan wajahmu ke langit, jadi pasti Kami akan menemukan Qibla yang menyenangkanmu.' Secara historis, masjid ini dikenal oleh arsitekturnya, yang menggabungkan simbol dua qibla dan mengalami perluasan berturut-turut, yang terbesar di masa kini sambil tetap menjaga identitas warisannya.
+A historic sanctuary in northwestern Medina situated in the ancestral lands of Banu Salama. Known universally as Masjid al-Qiblatayn (The Mosque of the Two Qiblas), it marks the site where divine revelation directed the Prophet and his companions during prayer in the second year of the Hijra (c. 624 CE) to change the liturgical direction (Qibla) from Jerusalem to the Kaaba in Mecca, as articulated in Surat al-Baqarah. Historically celebrated for featuring indicators for both early and definitive Qiblas, the mosque has been preserved and expanded across the centuries, remaining an enduring monument to this central transition in Islamic religious identity.

@@ -2,11 +2,10 @@
 id: person/sinan-rashid-al-din
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/sinan-rashid-al-din.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Sinan, pemimpin Ismaili di wilayah Suriah pada masa Saladin. Ibn al-Athir menyebutkan bahwa Salah al-Din mengirimnya meminta seseorang untuk membunuh Raja Inggris, dan jika Marquis, penguasa Tyre, dibunuh, ia akan memiliki sepuluh ribu dinar {cite:kamil-ibn-al-athir p.213-214}.
+Sinan, leader of the Isma'ilis in the lands of Syria in the time of Salah al-Din. Ibn al-Athir reports that Salah al-Din sent to him asking him to send someone to kill the king of England, and that if he killed the Marquis, lord of Tyre, there would be ten thousand dinars for him {cite:kamil-ibn-al-athir p.213-214}.
 
-## Marquis
-Menurut Ibn al-Athir, Sinan tidak bisa membunuh Raja Inggris, dan ia juga tidak melihatnya sebagai kepentingan mereka, karena takut sayap Saladin akan dibiarkan bebas dari bangsa Frank dan beralih kepada mereka. Ia mengirim dua orang berpakaian seperti biarawan, yang tinggal enam bulan bersama tuan Sidon dan Ibn Birzan, menunjukkan kesetiaan, hingga sang marquis mempercayai mereka dan membunuhnya pada tanggal ketiga belas Rabi' al-Khair tahun 588 H {cite:kamil-ibn-al-athir p.213-214}.
+## The Marquis
+According to Ibn al-Athir, Sinan could not kill the king of England, and did not see it as in their interest, lest Salah al-Din's flank be left free of the Franks and he be free to turn to them. He sent two men dressed as monks, who stayed six months with the lord of Sidon and Ibn Birzan, showing devotion, until the Marquis trusted them, and they killed him on the 13th of Rabi' al-Akhir in the year 588 AH {cite:kamil-ibn-al-athir p.213-214}.

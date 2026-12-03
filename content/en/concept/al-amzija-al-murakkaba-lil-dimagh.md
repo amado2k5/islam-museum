@@ -2,15 +2,14 @@
 id: concept/al-amzija-al-murakkaba-lil-dimagh
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/al-amzija-al-murakkaba-lil-dimagh.md}
+translators: [ai]
 ---
 
-## Pola Komposit
-Tanda-tanda suasana hati panas dan kering: tidak berlebihan, indera jernih, kekuatan untuk tetap terjaga, kurang tidur, pertumbuhan rambut cepat dan kuat pada awalnya, rambut hitam dan keriting, kebotakan sangat cepat, sentuhan panas dan kering kepala dengan sedikit kemerahan di mata dan mata, perubahan dan kecepatan tekad, pemahaman kuat, ingatan, dan kecepatan semangat {cite:canon-ibn-sina-print-v2 p.24}
+## The compound temperaments
+The signs of the hot dry temperament: absence of superfluities, clear senses, strength in staying awake, little sleep, quick growth of hair at first and its strength, blackness and curliness, very quick baldness, a hot and dry touch of the head with a plain redness in it and in the eye, changing and haste in resolves, strong understanding and memory and quick acts of the soul {cite:canon-ibn-sina-print-v2 p.24}
 
-Tanda-tanda suasana hati panas dan basah: jika tidak jauh dari sedang, warnanya bagus, pembuluh darah dangkal, sentuhan panas dan lembut, kelebihan rambut lebih matang, rambut tegang dan cenderung ringan, tidak cepat botak, dan penghangatan serta hidrasi datang dengan cepat. {cite:canon-ibn-sina-print-v2 p.24} Jika jauh dari itu, dia sakit, siap terluka oleh panas dan dingin, cepat membusuk dalam esensinya, inderanya berat dan kabur, dia tidak tahan tidur, dan dia melihat mimpi yang membingungkan {cite:canon-ibn-sina-print-v2 p.24}
+The signs of the hot moist temperament: if it is not very far from moderation, the colour is good, the vessels plain, the touch hot and soft, the superfluities more and riper, the hair lanker and tending to fair, not quick to bald, and heating and moistening come quickly to it {cite:canon-ibn-sina-print-v2 p.24} If it is far from it, the person is sickly, ready to be hurt by heat and cold and quick to putrefactive diseases in his substance, his senses heavy and murky, he cannot hold out against sleep and sees confused dreams {cite:canon-ibn-sina-print-v2 p.24}
 
-Tanda-tanda suasana hati yang kering dan dingin: dingin saat disentuh, warna pucat, pembuluh darah tersembunyi di tubuh dan mata, pertumbuhan rambut yang lambat, kemerahan dan kurus, kebotakan yang lambat, indra yang jernih pada orang tua, tetapi seiring bertambahnya usia, kejang, pembusukan, dan kontraksi muncul di area kepala {cite:canon-ibn-sina-print-v2 p.24} Dia cepat menua dan kesehatannya tidak stabil, kadang pusing dengan lorong terbuka, kadang sebaliknya {cite:canon-ibn-sina-print-v2 p.24}
+The signs of the cold dry temperament: the head cold to the touch, the colour pale, the veins hidden in it and in the eyes, slow growth of hair, reddish and thin, slow baldness, the senses clear in the elderly, but when he advances in age he weakens quickly and ages, and convulsion, putrefaction and contraction show in the regions of his head {cite:canon-ibn-sina-print-v2 p.24} He ages quickly and his health is unsteady, at times light of head with open passages, at times the opposite {cite:canon-ibn-sina-print-v2 p.24}
 
-Dalam suasana hati dingin dan basah, seseorang tidur banyak dan nyenyak, memiliki indera yang lemah, malas dan sempurna, serta mengeluarkan banyak kelebihan dari kepala. Kebotakan yang lambat dan penurunan cepat juga menunjukkan hal ini {cite:canon-ibn-sina-print-v2 p.24}
+In the cold moist temperament the person sleeps much and deeply, has poor senses, is lazy and dull, with much expelling of superfluities from the head, and slow baldness and quick coming of descents also indicate it {cite:canon-ibn-sina-print-v2 p.24}

@@ -2,20 +2,19 @@
 id: person/seyed-hossein-nasr
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/seyed-hossein-nasr.md}
+translators: []
 ---
-## Ringkasan
-Seyyed Hossein Nasr (lahir 7 April 1933) adalah seorang filsuf, teolog, dan peneliti studi Islam Iran, serta profesor studi Islam di Universitas George Washington. {cite:wikipedia-seyed-hossein-nasr-en} {cite:wikidata-seyed-hossein-nasr} Museum mencatat sekte Syiah Dua Belas miliknya berdasarkan dua kesaksian yang tercatat dalam catatan datanya, salah satunya adalah artikel majalah yang telah ditinjau sejawat yang menyatakan bahwa keberadaannya sebagai Syiah masih menjadi bagian dari identitasnya. {cite:ajis-nasr-shia}
+## Summary
+Seyyed Hossein Nasr (born 7 April 1933) is an Iranian philosopher, theologian and Islamic scholar, University Professor of Islamic Studies at George Washington University. {cite:wikipedia-seyed-hossein-nasr-en} {cite:wikidata-seyed-hossein-nasr} The museum records his faith as Twelver Shia on the two attestations set out in his data record, one of them a journal article stating that his being a Shi'ah is a dimension of his own identity. {cite:ajis-nasr-shia}
 
-## Kehidupan Awal dan Pendidikan
-Ia lahir di Teheran dari ayah yang merupakan dokter dari keluarga kerajaan Iran dan salah satu pendiri pendidikan modern di Iran. Ia dikirim sebagai anak laki-laki ke Amerika Serikat, lulus dari Bedi School pada tahun 1950, meraih gelar Bachelor of Physics dari Massachusetts Institute of Technology, kemudian gelar master geologi dan PhD dalam sejarah ilmu pengetahuan dari Harvard pada tahun 1958. {cite:wikipedia-seyed-hossein-nasr-en}
+## Early life and education
+He was born in Tehran to Seyyed Valiollah Nasr, a physician to the Iranian royal family and a founder of modern education in Iran. Sent to the United States as a boy, he graduated from the Peddie School in New Jersey in 1950, took a bachelor's degree in physics at MIT, then a master's in geology and geophysics and a doctorate in the history of science at Harvard, completed in 1958. {cite:wikipedia-seyed-hossein-nasr-en}
 
-## Pawai di Iran dan pengasingan
-Ia kembali ke Iran pada tahun 1958 dan menjadi profesor filsafat dan ilmu Islam di Universitas Teheran, menjabat sebagai dekan seni, wakil presiden universitas, dan presiden Universitas Aryamehr. Ia mendirikan Akademi Filsafat Kekaisaran Iran atas permintaan Permaisuri Farah Pahlavi. Revolusi tahun 1979 memaksanya untuk mengasingkan diri ke Amerika Serikat, sehingga ia belajar di Universitas Kuil dan kemudian pindah ke Universitas George Washington pada tahun 1984. {cite:wikipedia-seyed-hossein-nasr-en}
+## Career in Iran and exile
+Returning to Iran in 1958, he became professor of philosophy and Islamic sciences at Tehran University, served as its dean of letters and academic vice-chancellor and as president of Aryamehr University, and founded the Imperial Iranian Academy of Philosophy at the request of Empress Farah Pahlavi. In Iran he also studied with traditional masters of Islamic philosophy. The 1979 revolution forced him into exile in the United States, where he taught at Temple University before joining George Washington University in 1984. {cite:wikipedia-seyed-hossein-nasr-en}
 
-## Pemikiran dan Karya
-Nasr, salah satu perwakilan paling menonjol dari sekolah permanen (tradisional): Ia percaya bahwa pengetahuan modern telah menghilangkan kesuciannya dengan memisahkannya dari sumber ilahi, dan ia menyerukan pemulihan kesuciannya melalui warisan suci dan ilmu suci, serta mengembangkan filosofi lingkungan Islam. Ia adalah Muslim pertama yang menyampaikan Gifford Lectures (1981). Ia menulis lebih dari lima puluh buku dan lima ratus artikel, termasuk "Ilmu dan Peradaban dalam Islam" dan "Hati Islam." {cite:wikipedia-seyed-hossein-nasr-en}
+## Thought and works
+Nasr is a leading representative of the perennialist or Traditionalist school: he argues that modern knowledge has been desacralised — severed from its divine source — and calls for its resacralisation through sacred tradition and sacred science, and he has developed an Islamic environmental philosophy of the resacralisation of nature. He was the first Muslim to deliver the Gifford Lectures (1981, published as Knowledge and the Sacred). He has written more than fifty books and five hundred articles, including Science and Civilization in Islam, The Heart of Islam and Shi'ism: Doctrines, Thought, and Spirituality (as editor, 1988). {cite:wikipedia-seyed-hossein-nasr-en}
 
-## Referensi
-- Sumber-sumber yang disebutkan di atas, yang tercatat dalam `data/source/`.
+## Sources
+- The defined source entities cited above, recorded in `data/source/`.

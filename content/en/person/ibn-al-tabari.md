@@ -2,10 +2,9 @@
 id: person/ibn-al-tabari
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibn-al-tabari.md}
+translators: ["Devin (SWE-2 Medium), draft translation"]
 ---
-## Ringkasan
-Ahmad ibn al-Husayn ibn Ali, Abu Hamid al-Marwazi, dikenal sebagai Ibn al-Tabari: hakim, salah satu pengapal hadis dari Tabaristan, dan seorang ulama sejarah. Ia meninggal pada tahun 376 H (986 M). {cite:al-aalam v.1 p.115}
+## Overview
+Ahmad ibn al-Husayn ibn Ali, Abu Hamid al-Marwazi, known as Ibn al-Tabari, was a judge, one of the memorisers of hadith, of Tabaristan, versed in history. He died in 376 AH (986 CE). {cite:al-aalam v.1 p.115}
 
-Ia belajar hukum di Baghdad dan Balkh, menjabat sebagai hakim di Khorasan, dan tinggal di Bukhara, di mana ia meninggal pada usia lanjut. Ia menulis buku 'Al-Tarikh' yang digambarkan sebagai luar biasa. {cite:al-aalam v.1 p.115}
+He studied fiqh at Baghdad and Balkh, held the chief judgeship of Khurasan, and settled at Bukhara where he died at an advanced age. He wrote a Kitab al-Tarikh described as admirable. {cite:al-aalam v.1 p.115}

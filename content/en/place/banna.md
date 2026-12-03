@@ -2,11 +2,10 @@
 id: place/banna
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/banna.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Bana: sebuah kota di antara Multan dan Kabul, dekat rawa, menurut Al-Baladri. Al-Muhl ibn Abi Safra datang ke sana pada tahun 44 H, dan Al-Azd menginap di sana. Sebuah puisi yang memuji Al-Azd diucapkan tentang hal ini. {cite:futuh-buldan-maarif-1407}
+Banna: a town between Multan and Kabul, near the marshes, according to al-Baladhuri. al-Muhallab ibn Abi Safra came to it in the year 44 AH, and the Azd spent the night in it. Poetry praising the Azd was said about that. {cite:futuh-buldan-maarif-1407}
 
 ## In Yaqut's Mu'jam al-Buldan
-Yaqut dikatakan memiliki surat pertama dengan fatha dan biarawati yang berpesan dua teks, dan dikatakan sebagai sebuah kota di Kabul. {cite:mujam-al-buldan-sader-1995 1 p.500} Dari buku Al-Futuhat, disebutkan bahwa Al-Muhallab ibn Abi Safra menyerang perbatasan Sindh pada tahun 44 H, selama masa pemerintahan Muawiyah, dan mencapai Bana dan Lahur, yang terletak di antara Multan dan Kabul; musuh menghadapnya, dan Al-Muhallab membunuh mereka bersama pasukannya, menyebutkan garis dari salah satu Azd di dalamnya. {cite:mujam-al-buldan-sader-1995 1 p.501} Ia kemudian menyebutkan sebuah desa di wilayah Baghdad dan sebuah kastil di al-Andalus yang memiliki nama yang sama, serta tempat-tempat lainnya.
+Yaqut vocalises the name with a fatha on the first letter and a doubled nun, and says it is a city in Kabul. {cite:mujam-al-buldan-sader-1995 1 p.500} From a book of conquests he reports that al-Muhallab ibn Abi Sufra raided the frontier of Sind in the year 44, in the days of Mu'awiya, and came to Banna and Lahur, which lie between Multan and Kabul; the enemy met him and al-Muhallab killed them with his men, and he cites a line by one of the Azd on it. {cite:mujam-al-buldan-sader-1995 1 p.501} He then lists a village of the Baghdad district and a fortress in al-Andalus of the same name, which are other places.

@@ -2,22 +2,28 @@
 id: concept/magic-healing-bowls
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/magic-healing-bowls.md}
+translators: ["Claude Code (OCR-harvest worker I), claude-opus-5-5"]
+status:
+  review: published
+provenance:
+  generated_by: "Claude Code (OCR-harvest worker I)"
+  model: claude-opus-5-5
+  run: ocr-harvest-2026-11-04
+  source: "source/joudaki-azizi-batil-al-sihr-bowl scan pp. 3–5, 13, 16, 23–25"
+  translator_of: content/ar/concept/magic-healing-bowls.md
 ---
-## Ringkasan
-Asadullah Joudaki Azizi mempelajari dalam sebuah artikel di majalah 'Banyan Honar,' jenis peralatan yang dikenal pada abad Islam akhir sebagai 'Tas/Jam Chehel Klid' (Empat Puluh Kunci) atau 'Jam Batil Sahar.' {cite:joudaki-azizi-batil-al-sihr-bowl p. 3} Ia menempatkannya dalam konteks apa yang ia sebut upaya manusia yang berkelanjutan untuk mengusir kejahatan dan memprediksi yang tak terlihat, dengan mempertimbangkan beberapa hal seperti jimat, astrologi, dan sihir sebagai ilusi, sambil mengakui nilai artistik karya-karya tersebut. {cite:joudaki-azizi-batil-al-sihr-bowl p. 3} {cite:joudaki-azizi-batil-al-sihr-bowl p. 5} {cite:joudaki-azizi-batil-al-sihr-bowl p. 23}
+## Summary
+In an article in the journal *Bonyan-e Honar*, Asadollah Joudaki Azizi studies a class of vessel known in later Islamic centuries as the *tas/jam-i chihil kilid* ("bowl of forty keys") or *jam-i batil al-sihr* ("bowl that annuls magic"). {cite:joudaki-azizi-batil-al-sihr-bowl p. 3} He places them among what he calls humanity's constant efforts to ward off evil and foretell the unseen, and counts some of these practices, such as talismans, astrology and magic, among illusions, while recognising the artistic value of the objects. {cite:joudaki-azizi-batil-al-sihr-bowl p. 3} {cite:joudaki-azizi-batil-al-sihr-bowl p. 5} {cite:joudaki-azizi-batil-al-sihr-bowl p. 23}
 
-## Sejarahnya menurut Pendapat Penulis
-- Dipercaya asal-usulnya kembali ke legenda raja-raja Iran awal seperti Jamshid dan Khosrow, dan model tembikar sederhana muncul pada akhir era Sasanian dengan tulisan yang mencari penghidupan dan mengusir kejahatan. {cite:joudaki-azizi-batil-al-sihr-bowl p. 23}
-- Penggunaannya hampir dibatalkan pada abad-abad awal Islam karena gagasan yang meluas yang mengutuk hal-hal ini, sehingga alih-alih teks mereka di wadah tembikar, frasa permohonan, kebijaksanaan, etika, dan hadis menggantikan tema. {cite:joudaki-azizi-batil-al-sihr-bowl p. 13} {cite:joudaki-azizi-batil-al-sihr-bowl p. 23}
-- Contoh logam paling awal dari ini muncul pada era Atabeg Zeningid, termasuk sebuah wadah yang dibuat atas perintah Nur al-Din Mahmoud Zangi yang memuat namanya, doa, dan bait-bait. Bahan-bahan ini menjadi lebih umum selama era Safavid dan tetap populer hingga abad terakhir. {cite:joudaki-azizi-batil-al-sihr-bowl p. 13} {cite:joudaki-azizi-batil-al-sihr-bowl p. 23} {cite:joudaki-azizi-batil-al-sihr-bowl p. 24}
+## Their history in the author's view
+- He traces their origin to the legends of early Iranian kings such as Jamshid and Kaykhusraw, and sees simple pottery examples appearing in the late Sasanian period with inscriptions seeking sustenance and protection from evil. {cite:joudaki-azizi-batil-al-sihr-bowl p. 23}
+- He holds that their use almost lapsed in the early Islamic centuries because of ideas that disapproved of such things, and that on pottery bowls prayers, maxims, moral sayings and hadiths replaced the earlier texts. {cite:joudaki-azizi-batil-al-sihr-bowl p. 13} {cite:joudaki-azizi-batil-al-sihr-bowl p. 23}
+- He dates the first metal examples to the Zangid atabegs, among them a bowl made by order of Nur al-Din Mahmud Zangi bearing his name, prayers and verses; they multiplied under the Safavids and remained popular into the last century. {cite:joudaki-azizi-batil-al-sihr-bowl p. 13} {cite:joudaki-azizi-batil-al-sihr-bowl p. 23} {cite:joudaki-azizi-batil-al-sihr-bowl p. 24}
 
-## Karakteristiknya
-- Sebagian besar terbuat dari kuningan, yang dijelaskan oleh penulis melalui ketahanannya terhadap kelembapan dan keyakinan bahwa logam ini mendeteksi racun arsenik dengan mengubah warnanya. {cite:joudaki-azizi-batil-al-sihr-bowl p. 24}
-- Tulisan biasanya dimulai dengan Surah Al-Fatiha di tepi, lalu Ayat al-Kursi secara keseluruhan atau sebagian. Di antara ayat-ayat yang paling umum adalah ayat-ayat dari Al-Baqarah, Al-Ma'idah, Al-Qalam, Al-Nasr, Al-Tawhid, Taha, Yusuf, dan Was, bersama dengan nama-nama indah, berkat atas Nabi dan para Imam, serta doa "Nad Aliya" dalam lingkaran pertama Al-Qa'a; penulis menyebutkan bahwa ini berkaitan dengan model Safawiyah Iran. {cite:joudaki-azizi-batil-al-sihr-bowl p. 24}
-- Tulisan ini ditulis dalam Thuluth, Naskh, dan Nasliq, dengan ukiran dan teknik 'Siah Pen', dengan gambar dua belas zodiak dan kadang-kadang tujuh planet di tengahnya, jarang sekali mencantumkan nama pembuat, komandan, atau Sunnah. {cite:joudaki-azizi-batil-al-sihr-bowl p. 16} {cite:joudaki-azizi-batil-al-sihr-bowl p. 24}
+## Characteristics
+- Most are of brass, which the author explains by its resistance to damp and by the belief that it revealed arsenic poisons by changing colour. {cite:joudaki-azizi-batil-al-sihr-bowl p. 24}
+- The inscriptions usually begin with Surat al-Fatiha on the rim, then all or part of the Throne Verse; common passages come from al-Baqara, al-Ma'ida, al-Qalam, al-Nasr, al-Ikhlas, Ta Ha, Yusuf and Sad, with the Beautiful Names, blessings on the Prophet and the Imams, and the prayer *Nadi Aliyyan* in the first ring of the inner base; the author is describing Safavid Iranian examples. {cite:joudaki-azizi-batil-al-sihr-bowl p. 24}
+- They are written in thuluth, naskh and nasta'liq, engraved and in the *siyah qalam* technique, centred on the twelve signs of the zodiac and sometimes the seven planets, and rarely name maker, patron or year. {cite:joudaki-azizi-batil-al-sihr-bowl p. 16} {cite:joudaki-azizi-batil-al-sihr-bowl p. 24}
 
-## Penggunaan
-Penulis menyebutkan bahwa orang menggunakannya untuk mengusir mata jahat, meniadakan sihir, menyembuhkan, melindungi ibu pasca melahirkan, bayi baru lahir, harapan akan anak, dan pernikahan. Doa yang tertulis di atas kertas dilarutkan dalam air mangkuk dan diberikan untuk diminum, atau air dituangkan empat puluh kali ke kepala bayi pasca melahirkan dan bayi baru lahir di pemandian. {cite:joudaki-azizi-batil-al-sihr-bowl p. 4} {cite:joudaki-azizi-batil-al-sihr-bowl p. 24} {cite:joudaki-azizi-batil-al-sihr-bowl p. 25}
+## Use
+The author says people sought from them protection from the evil eye, the undoing of magic, healing, protection of women in childbirth and newborns, children and marriage; a prayer written on paper was dissolved in the bowl's water and drunk, or water was poured from it forty times over the head of a new mother or infant in the bath. {cite:joudaki-azizi-batil-al-sihr-bowl p. 4} {cite:joudaki-azizi-batil-al-sihr-bowl p. 24} {cite:joudaki-azizi-batil-al-sihr-bowl p. 25}

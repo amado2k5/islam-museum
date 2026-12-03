@@ -2,11 +2,10 @@
 id: event/yildirim-bayezid-kulliye-bursa-1390
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/yildirim-bayezid-kulliye-bursa-1390.md}
+translators: ["Devin (SWE-2 Medium), draft translation"]
 ---
-## Ringkasan
-Bayezid I membangun perguruan tinggi kerajaannya di atas bukit di sebelah timur pusat Bursa antara tahun 1390 dan 1396 M. {cite:freely-ottoman-architecture-2011 p. 41}
+## Overview
+Bayezid I erected his imperial külliye on a hilltop east of central Bursa in 1390-1396 CE. {cite:freely-ottoman-architecture-2011 p. 41}
 
-## Kompleks
-Perguruan tinggi ini mencakup sebuah masjid dengan zawiya (asrama untuk para derviki), dua sekolah, sebuah dapur, sebuah istana, dan makam pembangun; saat ini, hanya masjid, salah satu dari dua sekolah, dan makam yang tersisa. Makam ini rusak parah akibat gempa bumi tahun 1855, kehilangan dua menara dan tidak menggantikannya. {cite:freely-ottoman-architecture-2011 p. 41}
+## The complex
+The külliye comprised a mosque with its zaviye (dervish hospice), two medreses, an imaret, a palace and the founder's türbe; only the mosque, one medrese and the türbe survive. The 1855 earthquake damaged it badly and cost it both minarets, never replaced. {cite:freely-ottoman-architecture-2011 p. 41}

@@ -2,11 +2,10 @@
 id: place/warthan
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/warthan.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Vartan adalah sebuah kota di Azerbaijan, dengan jembatan yang menyerupai jembatan Wahsh dan Arshaf yang dibangun pada masa Babak. Jembatan ini dibangun oleh Marwan bin Muhammad, yang memulihkan tanah dan bentengnya, dan menjadi miliknya. {cite:futuh-buldan-maarif-1407}
+Warthan is a town in Azerbaijan, which has a bridge like the two bridges of Wahsh and Arshaf that were built in the days of Babak. Marwan ibn Muhammad built it, revived its land and fortress, and it became his estate. {cite:futuh-buldan-maarif-1407}
 
-## Setelah Umayyah
-Al-Baldhuri menceritakan bahwa bangunan itu disita bersama dengan harta Umayyah untuk Zubaida, ibu Ja'far. Waksluba merobohkan tembok bangunan itu, lalu memperbaikinya dan memperbaruinya tak lama kemudian. Afshin mengemah Haidar ibn Kawus selama pertempuran dengan Babik dan memperkuatnya. {cite:futuh-buldan-maarif-1407}
+## After the Umayyads
+Al-Baladhuri relates that it was confiscated along with the estates of the Banu Umayya for Zubayda, mother of Ja'far. Her agents demolished its wall, and then it was repaired and renewed soon after. In it al-Afshin Haydar ibn Kawus camped during the fighting with Babak, and he fortified it. {cite:futuh-buldan-maarif-1407}

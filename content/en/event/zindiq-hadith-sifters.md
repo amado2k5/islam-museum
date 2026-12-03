@@ -2,13 +2,12 @@
 id: event/zindiq-hadith-sifters
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/zindiq-hadith-sifters.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Buku-buku sejarah menceritakan hal itu [[person/harun-al-rashid|Harun al-Rashid]] Ia menangkap seorang bidah (sesat) dan memerintahkan lehernya dipukul. {cite:tarikh-khulafa-minhaj-1434 p.467}
+Historical books relate that [[person/harun-al-rashid|Harun al-Rashid]] seized a heretic (zindiq) and ordered his neck struck. {cite:tarikh-khulafa-minhaj-1434 p.467}
 
-## Dialog
-Al-Badqi bertanya mengapa ia dibunuh, dan Al-Rashid menjawab bahwa ia akan membebaskan hamba-hamba Allah darinya. Al-Hartaqi mengatakan ia memalsukan seribu hadis tentang Rasul Allah tanpa mengucapkan satu pun surat. Al-Rashid menjawab bahwa Abu Ishaq Al-Fazari dan Abdullah ibn Mubarak sedang memeriksa dan menyerahkan mereka kata demi huruf. {cite:tarikh-khulafa-minhaj-1434 p.467}
+## The dialogue
+The heretic asked him why he was being killed, and al-Rashid answered that he would relieve the servants of God from him. The heretic said that he had forged a thousand hadiths on the Messenger of God, not one letter of which he had uttered. Al-Rashid replied that Abu Ishaq al-Fazari and Abd Allah ibn al-Mubarak sift them, bringing them out letter by letter. {cite:tarikh-khulafa-minhaj-1434 p.467}
 
-Laporan ini terkait dengan topik [[concept/ittisal-al-isnad|Kesinambungan seri]] Dan melindungi hadis dari pemalsuan. Ini adalah laporan Cioti, dan keaslian rantainya membutuhkan sumber tambahan.
+The report is linked to the subject of [[concept/ittisal-al-isnad|the continuity of the chain]] and the protection of hadith from forgery. This is al-Suyuti's report, and the authenticity of its chain needs an additional source.

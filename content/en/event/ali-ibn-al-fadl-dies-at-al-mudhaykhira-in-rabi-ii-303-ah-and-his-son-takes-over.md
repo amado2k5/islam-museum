@@ -1,13 +1,12 @@
 ---
-id: event/ali-ibn-al-fadl-dies-at-al-mudhaykhira-in-rabi-ii-303-ah-and-his-son-takes-over
+id: "event/ali-ibn-al-fadl-dies-at-al-mudhaykhira-in-rabi-ii-303-ah-and-his-son-takes-over"
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/ali-ibn-al-fadl-dies-at-al-mudhaykhira-in-rabi-ii-303-ah-and-his-son-takes-over.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
 ## Overview
-Ali ibn al-Fadl meninggal di Al-Mutadhakira pada Rabi' al-Thani 303 H, dan putranya mengambil alih tahta.
+Ali ibn al-Fadl dies at al-Mudhaykhira in Rabi II 303 AH, and his son takes over.
 
 ## Detail
-Ali ibn al-Fadl jatuh sakit; buku tersebut menyatakan bahwa penyakit itu menyebar dari bawah perutnya dan ia meninggal dalam kondisi terburuknya. Ia meninggal pada hari Rabu, pertengahan Rabi' al-Thani 303 H. Putranya mengambil alih komando Muttakhira dan membunuh banyak rekan ayahnya. Catatan editor mengutip kisah Al-Khazraji bahwa ia diam-diam diracun saat mengejarnya. Kutukan dalam kitab terhadap almarhum dan putranya tidak diterbitkan ulang dalam catatan ini.
+Ali ibn al-Fadl falls ill; the book says the illness burst from his lower belly, and that he died in the worst state. He died on Wednesday in the middle of Rabi II 303 AH. His son takes over at al-Mudhaykhira and kills many of his father's companions. The editor's note quotes al-Khazraji's account that he was killed by poison in secret while being bled. The book's curses on the dead man and his son are not reproduced in this record.

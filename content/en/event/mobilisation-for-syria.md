@@ -2,24 +2,23 @@
 id: event/mobilisation-for-syria
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/mobilisation-for-syria.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Al-Baladhuri menceritakan dalam 'Futuh al-Buldan' bahwa [[person/abu-bakr|Aba Bakr]] Setelah menyelesaikan masalah murtad, ia memutuskan untuk mengarahkan pasukan ke Levant. Ia menulis kepada rakyat Mekah, Taif, Yaman, dan Arab di Najd dan Hejaz, memobilisasi mereka untuk jihad, sehingga mereka segera mendekatinya. {cite:futuh-buldan-maarif-1407 p. 149}
+## Overview
+Al-Baladhuri relates in "Futuh al-Buldan" that when [[person/abu-bakr|Abu Bakr]] had finished with the apostates, he decided to send armies to Syria. He wrote to the people of Mecca, Ta'if, Yemen, and the Arabs of Najd and the Hijaz, calling them to the holy war, and they hurried to him. {cite:futuh-buldan-maarif-1407 p. 149}
 
-## Kontrak Brigade
-Abu Bakr menunjuk tiga brigade: [[person/khalid-ibn-said-ibn-al-as|Khalid bin Saeed bin Al As]], Vol [[person/shurahbil-ibn-hasana|Sharhabil bin Hasna]], Vol [[person/amr-ibn-al-as|Amr ibn al-As]]. Itu terjadi pada hari Kamis, awal Safar tahun 13 H, dan pasukan berkemah di Al-Jurf. Dan [[person/abu-ubayda-ibn-al-jarrah|Abu Ubaidah ibn al-Jarrah]] Ia berdoa bersama mereka, dan ia mengundurkan diri dari jabatan jenderal. {cite:futuh-buldan-maarif-1407 p. 149}
+## Appointing the commanders
+Abu Bakr appointed three banners: for [[person/khalid-ibn-said-ibn-al-as|Khalid ibn Sa'id ibn al-As]], for [[person/shurahbil-ibn-hasana|Shurahbil ibn Hasana]], and for [[person/amr-ibn-al-as|Amr ibn al-As]]. This was on Thursday, at the beginning of Safar 13 AH, while the armies were camped at al-Jurf. [[person/abu-ubayda-ibn-al-jarrah|Abu Ubayda ibn al-Jarrah]] led them in prayer, having declined the banner. {cite:futuh-buldan-maarif-1407 p. 149}
 
-Al-Baladhuri melaporkan perbedaan garis keturunan Sharhabil: menurut al-Waqidi, ia adalah putra Abdullah ibn al-Muta' al-Kindi dan ibu baik dari ibunya, sedangkan menurut al-Kalbi ibn Rabi'ah ibn al-Muta'. Ia menyebutkan bahwa riwayat 'Aqd al-Liwa' oleh Abu Ubaidah 'tidak dapat dipercaya.' {cite:futuh-buldan-maarif-1407}
+Al-Baladhuri gives a difference over the lineage of Shurahbil: according to al-Waqidi he was the son of Abd Allah ibn al-Mutta'im al-Kindi, with Hasana as his mother; according to al-Kalbi he was the son of Rabi'a ibn al-Mutta'im. He says that the report that Abu Ubayda was given the banner "is not established". {cite:futuh-buldan-maarif-1407}
 
-## Khalid bin Said diberhentikan
-Al-Baladhuri menyebutkan bahwa [[person/umar-ibn-al-khattab|usia]] Ia tidak menyukai jabatan gubernur Khalid ibn Sa'id dan berbicara kepada Abu Bakr tentang pemecatannya. Ia mengatakan bahwa ia adalah orang yang bangga yang memimpin komandonya menuju dominasi dan fanatisme, sehingga Abu Bakr memecatnya. Ia mengirimkan panjinya ke [[person/yazid-ibn-abi-sufyan|Yazid ibn Abi Sufyan]], dan saudaranya menggendongnya di tangannya [[person/muawiya-ibn-abi-sufyan|Muawiya]]. Khalid berbaris dengan pasukan Sharhabil untuk mencari suksesi. {cite:futuh-buldan-maarif-1407}
+## Removing Khalid ibn Sa'id
+Al-Baladhuri says that [[person/umar-ibn-al-khattab|Umar]] disliked appointing Khalid ibn Sa'id, and spoke to Abu Bakr about removing him. He said that he was a proud man who drove his command toward rivalry and partisanship, so Abu Bakr removed him. His banner was given to [[person/yazid-ibn-abi-sufyan|Yazid ibn Abi Sufyan]], and his brother [[person/muawiya-ibn-abi-sufyan|Mu'awiya]] carried it before him. Khalid went with Shurahbil's army seeking reward. {cite:futuh-buldan-maarif-1407}
 
-## Metode dan Angka
-Abu Bakr memerintahkan Amr untuk mengambil rute Ayla menuju Palestina, dan Yazid serta Sharhabil mengambil jalur menuju Tabuk. Setiap pangeran awalnya memiliki tiga ribu, kemudian bala bantuan mengikuti mereka hingga setiap pangeran memiliki tujuh ribu lima ratus, sehingga totalnya menjadi dua puluh empat ribu. {cite:futuh-buldan-maarif-1407}
+## Routes and numbers
+Abu Bakr ordered Amr to take the road of Aila toward Palestine, and Yazid and Shurahbil the road of Tabuk. Each commander had three thousand at first; then reinforcements reached them, until each had seven thousand five hundred, and their total reached twenty-four thousand. {cite:futuh-buldan-maarif-1407}
 
-Al-Baladhuri menceritakan dari Abu Yakhnaf bahwa Abu Bakr berkata kepada para pangeran: Jika kalian berkumpul untuk bertempur, komandan kalian adalah Abu Ubaidah; jika tidak, dia akan bertambah. Dan dari Al-Waqidi, dia mengangkat Amr Palestina, Sharhabil di Yordania, dan Yazid di Damaskus. {cite:futuh-buldan-maarif-1407}
+Al-Baladhuri relates from Abu Yakhnaf that Abu Bakr told the commanders: if you gather to fight, your commander is Abu Ubayda, and otherwise Yazid. From al-Waqidi, he appointed Amr over Palestine, Shurahbil over Jordan, and Yazid over Damascus. {cite:futuh-buldan-maarif-1407}
 
-## Sejarah
-Awal Safar 13 H, dan Gregorian yang sesuai (sekitar April 634 M) adalah transformasi turunan. {cite:futuh-buldan-maarif-1407 p. 149}
+## The date
+The beginning of Safar 13 AH, with a Gregorian equivalent (around April 634 CE) that is derived. {cite:futuh-buldan-maarif-1407 p. 149}

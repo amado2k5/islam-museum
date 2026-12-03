@@ -2,18 +2,17 @@
 id: concept/warl
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/warl.md}
+translators: [ai]
 ---
 
 ## Nature and selection
-Alam: Kadal terbesar (wasaghag) dan dari spesies yang disebut sawam abras, dengan ekor panjang dan kepala kecil. Bukan dab, dan jarang ditemukan kecuali di gurun; kepala, tubuh, dan ekornya berbeda dari warbler, meskipun sifatnya mirip. {cite:canon-ibn-sina-print-v1 p.455}
-Temperamen: Daging sangat pedas. {cite:canon-ibn-sina-print-v1 p.455}
+Nature: the largest of the geckos (wazagh) and of the kind called sawam abras, with a long tail and a small head. It is not the dabb, which is rare except in the desert; its head, body and tail differ from the warl, though its temperaments are close. {cite:canon-ibn-sina-print-v1 p.455}
+Temperament: its flesh is very hot. {cite:canon-ibn-sina-print-v1 p.455}
 
-## Kata kerja dan Properti
-Aksi: Memiliki kemampuan untuk mengeluarkan fragmen dan duri. {cite:canon-ibn-sina-print-v1 p.455}
+## Actions
+Actions: it has a power to draw out splinters and thorns. {cite:canon-ibn-sina-print-v1 p.455}
 
 ## Uses by organ
-Dekorasi: kotoran membantu dengan kallas dan namash. {cite:canon-ibn-sina-print-v1 p.455}
-Pembengkakan dan jerawat: Kotoran tanah yang digiling menyebabkan kutil. {cite:canon-ibn-sina-print-v1 p.455}
-Organ mata: Kotorannya, seperti kotoran kalajengking, membantu mengurangi keputihan mata, seperti yang telah dikatakan. {cite:canon-ibn-sina-print-v1 p.455}
+Adornment: its dung helps kalaf and namash. {cite:canon-ibn-sina-print-v1 p.455}
+Swellings and pustules: its powdered dung pulls out warts. {cite:canon-ibn-sina-print-v1 p.455}
+Eye organs: its dung, like the dung of the dabb, helps whiteness of the eye, as is said. {cite:canon-ibn-sina-print-v1 p.455}

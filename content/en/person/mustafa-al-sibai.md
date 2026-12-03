@@ -2,32 +2,31 @@
 id: person/mustafa-al-sibai
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/mustafa-al-sibai.md}
+translators: []
 ---
 
-# Mustafa Al-Sebai
+# Mustafa al-Siba'i
 
-## Homs dan Al-Azhar
+## Homs and al-Azhar
 
-Mustafa Hosni Al-Sibai lahir di Homs pada tahun 1915 (1333 H), dalam keluarga yang dikenal dengan pengetahuan dan khotbah masjid; ayahnya, Sheikh Hosni Al-Sibai, adalah salah satu pengkhotbah di Homs. Al-Sibai bergabung dengan Al-Azhar pada tahun 1933, dan di Mesir ia bertemu dengan pendiri Ikhwanul Muslimin, Hassan al-Banna, dan bergabung dengan kelompok tersebut—artikel berbahasa Inggris mencatat ia bergabung pada tahun 1930—dan ikut serta dalam kegiatan mahasiswa Islam. Pada tahun 1941, ia ditahan di Mesir selama sekitar tiga bulan, lalu dipindahkan ke penjara Sarafand di Palestina di mana ia menghabiskan empat bulan. {cite:source/wikipedia-mustafa-al-sibai-ar} {cite:source/wikipedia-mustafa-al-sibai-en}
+Mustafa Husni al-Siba'i was born at Homs in 1915 (1333 AH), into a family known for learning and for preaching in the city's mosques; his father, Shaykh Husni al-Siba'i, was one of Homs' khatibs. He entered al-Azhar in 1933, and in Egypt he met Hassan al-Banna, founder of the Muslim Brotherhood, and joined the society — the English article dates his joining to 1930 — taking part in Islamic student activism. In 1941 he was detained in Egypt for about three months and then held for four months at the Sarafand camp in Palestine. {cite:source/wikipedia-mustafa-al-sibai-ar} {cite:source/wikipedia-mustafa-al-sibai-en}
 
-Ia meraih gelar doktor Syariah dari Al-Azhar pada tahun 1949—orang Suriah pertama yang menerimanya—dengan tesisnya "Sunnah dan Statusnya dalam Legislasi Islam," yang menjadi buku referensi di bidangnya. {cite:source/wikipedia-mustafa-al-sibai-en} {cite:source/encyclopedia-sibai-mustafa-al}
+He took his doctorate in Sharia from al-Azhar in 1949 — the first Syrian to do so — with the thesis The Sunna and its Place in Islamic Legislation, which became a standard work on its subject. {cite:source/wikipedia-mustafa-al-sibai-en} {cite:source/encyclopedia-sibai-mustafa-al}
 
-## Pendirian Ikhwanul Muslimin di Suriah
+## Founding the Brotherhood in Syria
 
-Al-Sibai kembali ke Suriah dan mendirikan Asosiasi 'Shabab Muhammad' pada tahun 1941, kemudian bekerja untuk menyatukan Asosiasi Islam Suriah, yang selesai pada tahun 1942. Pada tahun 1945, asosiasi Ikhwanul Muslimin bersatu menjadi satu kelompok dan mengangkatnya sebagai pengamat umum pertama Ikhwanul Muslimin di Suriah. Setelah penangkapan Pemimpin Tertinggi Hassan Al-Hudaybi di Mesir, Al-Sibai mengambil alih jabatan presiden kantor eksekutif Ikhwanul Muslimin di negara-negara Arab. {cite:source/wikipedia-mustafa-al-sibai-ar} {cite:source/wikipedia-mustafa-al-sibai-en}
+Back in Syria he founded the Shabab Muhammad association in 1941, worked to unite the country's Islamic associations — achieved in 1942 — and in 1945 the Brotherhood groups merged into one society and chose him as the first General Guide (murāqib ʿāmm) of the Muslim Brotherhood in Syria. After the arrest of the Egyptian guide Hasan al-Hudaybi, al-Siba'i also headed the Brotherhood's executive bureau for the Arab countries. {cite:source/wikipedia-mustafa-al-sibai-ar} {cite:source/wikipedia-mustafa-al-sibai-en}
 
-Artikel berbahasa Arab menyebutkan bahwa kelompok tersebut dibubarkan pada tahun 1956, dipecat dari universitas, dan diasingkan ke Lebanon, yang dalam konteks ini dikaitkan dengan pemerintahan Shishakli. {cite:source/wikipedia-mustafa-al-sibai-ar}
+The Arabic article records that in 1956 the society was dissolved, he was dismissed from the university and exiled to Lebanon, in a passage it sets in the Shishakli period. {cite:source/wikipedia-mustafa-al-sibai-ar}
 
-## Parlemen, Universitas, dan Pers
+## Parliament, university and press
 
-Al-Sibai terpilih sebagai deputi untuk Damaskus pada tahun 1949, menjadi wakil ketua parlemen, dan anggota Komite Kesembilan yang merancang konstitusi tahun 1950. Ia diangkat sebagai profesor di Fakultas Hukum pada tahun 1950 dan mendirikan Fakultas Syariah di Universitas Damaskus pada tahun 1955, menjabat sebagai dekan pertamanya. {cite:source/wikipedia-mustafa-al-sibai-ar} {cite:source/wikipedia-mustafa-al-sibai-en}
+Al-Siba'i was elected deputy for Damascus in 1949, became deputy speaker of parliament, and sat on the nine-member committee that drafted the 1950 constitution. He was appointed professor in the Faculty of Law in 1950, and in 1955 he founded the Faculty of Sharia at Damascus University and became its first dean. {cite:source/wikipedia-mustafa-al-sibai-ar} {cite:source/wikipedia-mustafa-al-sibai-en}
 
-Adapun jurnalismenya, majalah itu berlanjut: majalah "Al-Manar" pada tahun 1947, yang ditutup setelah kudeta Hosni al-Za'im pada tahun 1949; kemudian "Al-Shihab" pada tahun 1955; kemudian "Al-Muslimun" (1955–1958), yang kemudian pindah ke Jenewa di bawah pengawasan Said Ramadan; dan kemudian "Peradaban Islam" dari tahun 1958 hingga kematiannya. {cite:source/wikipedia-mustafa-al-sibai-ar}
+His journals followed in sequence: al-Manar in 1947, closed after Husni al-Za'im's coup of 1949; al-Shihab in 1955; al-Muslimun (1955–1958), which afterwards moved to Geneva under Said Ramadan; and Hadarat al-Islam from 1958 until his death. {cite:source/wikipedia-mustafa-al-sibai-ar}
 
-## Tulisan-tulisannya dan kematian
+## Books and death
 
-Di antara bukunya adalah: "Sosialisme Islam" (1959/1960), diterbitkan ulang dengan judul "Solidaritas Sosial dalam Islam"; "Perempuan Antara Yurisprudensi dan Hukum"; "Dari Mahakarya Peradaban Kita"; "Agama dan Negara dalam Islam" (1954); "Orientalisme dan Orientalis"; dan buku terbarunya "This Is How Life Taught Me," yang ia diktekan selama sakit dan diterbitkan secara anumerta pada tahun 1972. {cite:source/wikipedia-mustafa-al-sibai-ar} {cite:source/wikipedia-mustafa-al-sibai-en}
+His books include The Socialism of Islam (1959/1960), reprinted as Social Solidarity in Islam; Woman between Fiqh and Law; Glimpses of our Civilisation; Religion and State in Islam (1954); Orientalism and the Orientalists; and his last work, This is How Life Taught Me, dictated during his illness and published after his death in 1972. {cite:source/wikipedia-mustafa-al-sibai-ar} {cite:source/wikipedia-mustafa-al-sibai-en}
 
-Al-Siba'i mengalami kelumpuhan parsial di sisi kiri selama delapan tahun, dan ia meninggal pada hari Sabtu, 27 Jumada al-Awwal 1384 H, yang bertepatan dengan 3 Oktober 1964 — artikel Inggris menyatakan kematiannya di Homs — dan doa diadakan untuknya di Masjid Umayyah di Damaskus. Artikel berbahasa Arab tersebut memperbaiki kesalahan Al-Zarkali, yang mengaitkan kematiannya pada tahun 1967 dan dikutip oleh orang lain. {cite:source/wikipedia-mustafa-al-sibai-ar} {cite:source/wikipedia-mustafa-al-sibai-en}
+Al-Siba'i suffered hemiparesis on his left side for eight years and died on Saturday 27 Jumada al-awwal 1384 AH, 3 October 1964 — the English article places his death at Homs — and the funeral prayer was held at the Umayyad Mosque in Damascus. The Arabic article corrects the erroneous 1967 death year given by al-Zirikli and copied by later writers. {cite:source/wikipedia-mustafa-al-sibai-ar} {cite:source/wikipedia-mustafa-al-sibai-en}

@@ -2,16 +2,15 @@
 id: event/killing-of-al-walid-ii
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/killing-of-al-walid-ii.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Al-Suyuti menyebutkan bahwa [[person/yazid-ibn-al-walid|Yazid ibn al-Walid]] (Yang Tidak Lengkap) memberontak melawan sepupunya [[person/al-walid-ibn-yazid|Al-Waleed ibn Yazid]] Ia membunuhnya dan mengambil alih kekhalifahan, sekitar tahun 126 H. {cite:tarikh-khulafa-minhaj-1434 p.408}
+## Overview
+Al-Suyuti relates that [[person/yazid-ibn-al-walid|Yazid ibn al-Walid]] (the "deficient") rebelled against his cousin [[person/al-walid-ibn-yazid|al-Walid ibn Yazid]], killed him and took the caliphate, in about 126 AH. {cite:tarikh-khulafa-minhaj-1434 p.408}
 
-## Khotbah
-Yazid berdiri sebagai pengkhotbah dan berkata, menurut Al-Suyuti, bahwa ia tidak datang karena niat jahat, sombong, atau keserakahan akan kekuasaan, melainkan karena amarah kepada Allah dan agama-Nya, menyerukan Kitab-Nya dan Sunnah Nabi-Nya ketika penanda-penanda bimbingan dipelajari. Ini adalah pernyataan Yazid yang membenarkan kepergiannya, seperti yang dilaporkan oleh Al-Suyuti. {cite:tarikh-khulafa-minhaj-1434 p.408}
+## The sermon
+Yazid stood up to preach, and according to al-Suyuti he said that he had not gone out of wickedness, or insolence, or greed for power, but out of anger for God and His religion, calling to His Book and the Sunna of His Prophet when the markers of guidance had been effaced. This is Yazid's own justification for his rising, as al-Suyuti transmits it. {cite:tarikh-khulafa-minhaj-1434 p.408}
 
-Kecuali disebutkan di sini: detail pertempuran dan posisi sumber lain tentang insiden ini diperlukan.
+What is not covered here: the details of the battle and the position of other sources on the event. This needs an additional source.
 
 ## In Khalifa ibn Khayyat
-Sebutan [[person/khalifa-ibn-khayyat|Khalifa bin Khayyat]] Bahwa al-Walid ibn Yazid dibunuh di al-Bukhara pada hari Kamis, dua malam tersisa dari Jumada al-Akhirah pada tahun seratus dua puluh enam. {cite:tarikh-khalifa-umari-1985 p. 363}
+[[person/khalifa-ibn-khayyat|Khalifa ibn Khayyat]] says al-Walid ibn Yazid was killed at al-Bakhra' on Thursday, two nights before the end of Jumada al-Akhira, 126. {cite:tarikh-khalifa-umari-1985 p. 363}

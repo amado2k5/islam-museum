@@ -2,37 +2,36 @@
 id: person/kifah-abu-hanoud
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/kifah-abu-hanoud.md}
+translators: []
 ---
-## Ringkasan
-Kifah Kamel Abu Hanood adalah akademisi dan peneliti Yordania dalam studi Syariah, yang mengkhususkan diri dalam Tafsir. {cite:m3aarf-kifah-abu-hanoud}
+## Summary
+Kifah Kamil Abu Hanoud is a Jordanian academic and researcher in Islamic studies, specialising in tafsir (Qur'an exegesis). {cite:m3aarf-kifah-abu-hanoud}
 
-Dia adalah asisten profesor di College of Sharia di University of Applied Sciences di Yordania dan pendiri inisiatif perempuan "Mishkat." {cite:m3aarf-kifah-abu-hanoud} {cite:qasemi-kifah-abu-hanoud}
+She is an assistant professor at the Faculty of Sharia of the Applied Science University in Jordan, and the founder of the Mishkah initiative for women. {cite:m3aarf-kifah-abu-hanoud} {cite:qasemi-kifah-abu-hanoud}
 
 ## Career
-Ia meraih gelar sarjana Syariah dari University of Jordan dan meraih gelar PhD Tafsir pada tahun 2010 dari International Islamic University Malaysia, di mana ia juga bekerja sebagai asisten peneliti. {cite:m3aarf-kifah-abu-hanoud}
+She holds a bachelor's degree in Sharia from the University of Jordan and earned her doctorate in tafsir in 2010 from the International Islamic University Malaysia, where she also worked as a research assistant. {cite:m3aarf-kifah-abu-hanoud}
 
-Ia bekerja sebagai asisten profesor di Universitas um Al-Qura (University College di Al-Qunfudhah) di Kerajaan Arab Saudi dari tahun 2011 hingga 2018, kemudian memimpin Departemen Studi Islam di sana pada tahun 2012, dan kemudian menjadi asisten profesor di Universitas Dumlupinar di Kutahya, Turki, pada tahun 2019. {cite:m3aarf-kifah-abu-hanoud}
+She was an assistant professor at Umm al-Qura University's university college in al-Qunfudhah, Saudi Arabia, from 2011 to 2018, heading its Islamic Studies department in 2012, and later an assistant professor at Dumlupınar University in Kütahya, Türkiye, in 2019. {cite:m3aarf-kifah-abu-hanoud}
 
-Sejak 2020, ia menjadi asisten profesor di College of Sharia di University of Applied Sciences di Yordania. {cite:m3aarf-kifah-abu-hanoud} Pada Desember 2023, Akademi Al-Qasemi mengadakan kuliah tentang konsep gender dalam Islam sebagai bagian dari program magister Studi Islam. {cite:qasemi-kifah-abu-hanoud}
+Since 2020 she has been an assistant professor at the Faculty of Sharia of the Applied Science University in Jordan. {cite:m3aarf-kifah-abu-hanoud} In December 2023 Al-Qasemi Academic College hosted her for a lecture on the concept of gender in Islam in its master's programme in Islamic studies. {cite:qasemi-kifah-abu-hanoud}
 
-## Karya
-Di antara buku-bukunya yang diterbitkan oleh Dar Asir Al-Kutub: "The Jurisprudence of Building Man in the Qur'an," "In the Company of the Most Beautiful Names," "In the Steps of Abraham," dan "The Methodology of Walking to God." {cite:m3aarf-kifah-abu-hanoud}
+## Works
+Her books, published by عصير الكتب, include Fiqh Bina' al-Insan fi'l-Qur'an (The Jurisprudence of Building the Human in the Qur'an), Fi Suhbat al-Asma' al-Husna (In the Company of the Most Beautiful Names), Ala Khuta Ibrahim (In the Footsteps of Ibrahim) and Manhajiyyat al-Sayr ila Allah. {cite:m3aarf-kifah-abu-hanoud}
 
-Pada tahun 2019, ia mendirikan inisiatif "Mishkat", yang berfokus pada membangun kesadaran agama yang seimbang dan menghubungkan pengetahuan agama dengan konteks kehidupan nyata. {cite:m3aarf-kifah-abu-hanoud} Programnya "Rawwa" berlangsung selama lima tahun untuk anggota perempuan dan mencakup kuliah audio mingguan, rencana membaca terbagi, artikel, dan diskusi panel dalam kelompok tertutup untuk anggota. {cite:mishkah-kifah-abu-hanoud}
+In 2019 she founded the Mishkah initiative, which works to build balanced Sharia awareness and connect religious knowledge to lived reality. {cite:m3aarf-kifah-abu-hanoud} Its Riwaa programme runs for five years for women enrollees, with her weekly audio lectures, a structured reading plan, articles and discussion circles held in closed groups for the members. {cite:mishkah-kifah-abu-hanoud}
 
-Dia menerbitkan tulisan dan pelajaran audio yang ditandatangani atas namanya di saluran Telegram miliknya sendiri (@drkefah), termasuk seri Ramadannya "In the Company of the Most Beautiful Names." {cite:telegram-drkefah}
+Her own Telegram channel (@drkefah) carries her writings and audio lessons signed with her name, including her Ramadan series on the divine names drawn from Fi Suhbat al-Asma' al-Husna. {cite:telegram-drkefah}
 
-## Posisi dan Kritik
-Bagian ini menyajikan apa yang disebutkan sumber tentang karya dan subjeknya; ini bukan penilaian museum atas dirinya atau pendapatnya.
+## Positions and criticism
+This section presents what the sources report about her work and its themes; it is not the museum's verdict on her or on her opinions.
 
-Biografinya menggambarkan dirinya sebagai pemikir yang tertarik pada isu kesadaran agama dan fondasi epistemologi kontemporer, dan tujuan Mishkat yang dinyatakan adalah membangun kesadaran agama yang seimbang dan terhubung dengan realitas kehidupan. {cite:m3aarf-kifah-abu-hanoud}
+Her profiles describe her as a thinker concerned with religious awareness and with grounding contemporary knowledge in the sources, and Mishkah's stated aim is a balanced Sharia awareness linked to the contexts of real life. {cite:m3aarf-kifah-abu-hanoud}
 
-Dalam kuliahnya yang diadakan di Akademi Al-Qasemi, ia membahas konsep kata gender, bagaimana penggunaannya, bagaimana Syariah menghadapinya, dan apa yang digambarkan Khabar dari akademi sebagai masalah yang dihadapi orang karena kurangnya pengetahuan mereka tentang penggunaan ini. {cite:qasemi-kifah-abu-hanoud}
+In her hosted lecture at Al-Qasemi College she treated the concept of gender and how it is used, the Sharia's approach to it, and what the college's report described as the difficulties Muslims face from its misuse. {cite:qasemi-kifah-abu-hanoud}
 
-## Referensi
-- "Ditulis oleh Kifah Abu Hanoud," halaman penulis di platform Maaef. {cite:m3aarf-kifah-abu-hanoud}
-- "Layanan — Mishkat (Program Rawa)," situs web Mishkat. {cite:mishkah-kifah-abu-hanoud}
-- "Departemen Studi Islam dalam Gelar Magister Menjadi Tuan Rumah Dr. Kifah Abu Hanoud," Akademi Al-Qasemi, 14 Februari 2024. {cite:qasemi-kifah-abu-hanoud}
-- «Dr. Kifah Abu Hanoud — Telegram channel (@drkefah)». {cite:telegram-drkefah}
+## References
+- "من تأليف كفاح أبو هنود", Maaref platform author page. {cite:m3aarf-kifah-abu-hanoud}
+- "الخدمة — مشكاة (برنامج رِواء)", Mishkah website. {cite:mishkah-kifah-abu-hanoud}
+- "قسم الدراسات الإسلامية في اللقب الثاني يستضيف الدكتورة كفاح أبو هنود", Al-Qasemi Academic College, 14 February 2024. {cite:qasemi-kifah-abu-hanoud}
+- "Dr. Kifah Abu Hanoud — Telegram channel (@drkefah)". {cite:telegram-drkefah}

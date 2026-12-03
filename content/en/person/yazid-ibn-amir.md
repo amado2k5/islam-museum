@@ -2,23 +2,23 @@
 id: person/yazid-ibn-amir
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/yazid-ibn-amir.md}
+translators:
+- "Devin (SWE-2 Medium)"
 ---
 
-## Ringkasan
-Yazid ibn Amir ibn Hudaydah ibn Ghanam ibn Suwad ibn Ka'b ibn Salamah al-Ansari al-Khazraji, Abu al-Mundhir, dari masyarakat Aqaba menurut Ibn Ishaq, dan kemudian salah satu dari mereka yang ikut serta dalam perangnya bersama Ali dan mengangkatnya dalam beberapa posisi {cite:ibn-hajar-isaba p.1593}.
+## Summary
+Yazid ibn Amir ibn Hadida ibn Ghanm ibn Sawad ibn Ka'b ibn Salama al-Ansari al-Khazraji, Abu al-Mundhir, counted by Ibn Ishaq among the men of the Aqaba pledge; he later sided with Ali in his wars, which put him in charge of Ali's guard and then of districts in Isfahan, Rayy and Hamadan {cite:ibn-hajar-isaba p.1593}.
 
-## Terjemahannya dalam Al-Isabah
-Ibn Hajar berkata dalam Al-Isabah: Yazid ibn Amir ibn Hudaydah ibn Ghanam ibn Suwad ibn Ka'b ibn Salamah al-Ansari al-Khazraji, Abu al-Mundhir: Ibn Ishaq menyebutnya di antara orang-orang Uqbah {cite:ibn-hajar-isaba p.1593}. Kemudian ia bersama Ali dalam perangnya, menunjuk polisinya, dan kemudian menunjuknya sebagai Asfahan, Rayy, dan Hamdan {cite:ibn-hajar-isaba p.1593}. Ia menceritakan dari Mu'adh, Ibn Mas'ud, dan lainnya, serta Abu Idris al-Khawlani, Atiyyah ibn Qays, Abu Qilabah, dan Ma'bad al-Juhani menceritakan darinya {cite:ibn-hajar-isaba p.1593}.
+## His entry in al-Isaba
+Ibn Hajar writes in al-Isaba: Yazid ibn Amir ibn Hadida ibn Ghanm ibn Sawad ibn Ka'b ibn Salama al-Ansari al-Khazraji, Abu al-Mundhir — Ibn Ishaq counted him among the people of Aqaba {cite:ibn-hajar-isaba p.1593}. He was then with Ali in his wars, so Ali put him in charge of his guard, and afterwards appointed him over Isfahan, Rayy and Hamadan {cite:ibn-hajar-isaba p.1593}. He transmitted from Mu'adh, Ibn Mas'ud and others, and Abu Idris al-Khawlani, Atiyya ibn Qays, Abu Qilaba and Ma'bad al-Juhani transmitted from him {cite:ibn-hajar-isaba p.1593}.
 
-## Yang membuatnya mengalami setengah cedera
-Teks Al-Isabah menampilkan seorang pria dari Khazraj yang bersumpah setia di Aqaba, kemudian muncul dalam peristiwa berikutnya di pihak Ali, mengambil alih tugas kepolisiannya, dan kemudian beberapa tugas administratif di Isfahan, Rayy, dan Hamdan; teks tersebut juga menyatakan bahwa ia adalah penyampai dari Mu'adh ibn Jabal dan Ibn Mas'ud, dan sekelompok pengikut menceritakan darinya {cite:ibn-hajar-isaba p.1593}.
+## What the Isaba text conveys
+The entry presents a Khazraji who gave the pledge at Aqaba, then appears in the later conflicts on Ali's side — first commanding his guard, then holding offices in Isfahan, Rayy and Hamadan; it also makes him a transmitter from Mu'adh ibn Jabal and Ibn Mas'ud, with a generation of Successors narrating from him {cite:ibn-hajar-isaba p.1593}.
 
-## Untuk pengunjung muda
-Yazid ibn Amir adalah seorang sahabat dari Khazraj yang menyaksikan sumpah Aqabah, kemudian bekerja pada masa Ali, memimpin polisi dan mengelola beberapa negara, serta menceritakan pengetahuan dari para sahabat utama.
+## For younger visitors
+Yazid ibn Amir was a Companion of Khazraj who witnessed the pledge of Aqaba; in the time of Ali he led his guard and governed several districts, and he narrated knowledge from senior Companions.
 
-## Catatan untuk Peneliti
-- Al-Isabah fi Tamyiz al-Sahabah, biografi 9377 (Survey 20200217, hlm. 1593-1594).
-- Teks dalam survei dicetak pada dua kolom yang saling tumpang tindih; urutan kalimat di sini mengikuti konteks terjemahan itu sendiri.
-- "Ia menunjuknya sebagai polisinya" dan muncul dalam survei tersebut sebelum karya Isfahan, Rayy, dan Hamadan.
+## Notes for researchers
+- Al-Isaba fi tamyiz al-sahaba, entry 9377 (scan 20200217, pp. 1593–1594).
+- The scan text is set in two interleaved columns; the sentence order here follows the entry's own context.
+- "Put him in charge of his guard" precedes the postings to Isfahan, Rayy and Hamadan in the scan.

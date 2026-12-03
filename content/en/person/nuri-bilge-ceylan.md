@@ -2,30 +2,29 @@
 id: person/nuri-bilge-ceylan
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/nuri-bilge-ceylan.md}
+translators: []
 ---
 ## Summary
-Nuri Bilge Ceylan (lahir 26 Januari 1959) adalah seorang sutradara dan fotografer asal Turki, lahir di Istanbul. {cite:wikipedia-nuri-bilge-ceylan-en} Filmnya "Winter Hibernation" (2014) memenangkan Palme d'Or di Cannes, dan enam dari sembilan film layar lebarnya dinominasikan untuk Oscar kategori Film Fitur Internasional Terbaik oleh Turki. {cite:wikipedia-nuri-bilge-ceylan-en} Tidak ada sumber yang telah membaca catatan ini yang membuktikan utang pribadinya, dan utangnya tercatat sebagai "tidak diketahui" dalam catatan datanya. {cite:wikipedia-nuri-bilge-ceylan-en}
+Nuri Bilge Ceylan (born 26 January 1959) is a Turkish film director and photographer, born in Istanbul. {cite:wikipedia-nuri-bilge-ceylan-en} His Winter Sleep (2014) won the Palme d'Or at Cannes, and six of his nine feature films have been selected as Turkey's submission for the Academy Award for Best International Feature Film. {cite:wikipedia-nuri-bilge-ceylan-en} No source read for this record attests a personal religion for him, and his faith is recorded as unknown in his data record. {cite:wikipedia-nuri-bilge-ceylan-en}
 
-## Kehidupan Awal dan Pendidikan
-Ia lahir di Bakırköy, Istanbul, dari seorang insinyur pertanian bernama Mehmet Emin Ceylan, dan ibu bernama Fatma Ceylan. Ia menghabiskan sebagian besar masa kecilnya di Yenica, kampung halaman ayahnya di Canakkale. {cite:wikipedia-nuri-bilge-ceylan-en} Ia menyelesaikan pendidikan dasar di Yenica dan pendidikan menengah di Istanbul, mulai belajar kimia di Universitas Teknik Istanbul pada tahun 1976, kemudian pindah pada tahun 1978 ke Universitas Boğaziçi untuk belajar teknik elektro. {cite:wikipedia-nuri-bilge-ceylan-en}
+## Early life and education
+He was born in Bakırköy, Istanbul, to Mehmet Emin Ceylan, an agricultural engineer, and Fatma Ceylan, and spent most of his childhood in his father's hometown of Yenice, Çanakkale. {cite:wikipedia-nuri-bilge-ceylan-en} He completed primary school in Yenice and high school in Istanbul, began studying chemistry at Istanbul Technical University in 1976, and transferred to Boğaziçi University in 1978 to study electrical engineering. {cite:wikipedia-nuri-bilge-ceylan-en}
 
-## Fotografi
-Di Boğaziçi, ia mulai dikenal sebagai fotografer: ia tampil di majalah 'Milliyet Sanat' pada tahun 1982, diterbitkan di majalah termasuk 'Gurgadan' pada tahun 1980-an, dan pada tahun 1989 memenangkan kompetisi nasional untuk mewakili Turki di acara internasional yang diselenggarakan oleh Kodak, serta berpartisipasi dalam fotografi di London dan Kathmandu. {cite:wikipedia-nuri-bilge-ceylan-en} Setelah menjalani dinas militer di Mamak, Ankara, ia belajar sinema di Universitas Mimar Sinan. {cite:wikipedia-nuri-bilge-ceylan-en}
+## Photography
+At Boğaziçi he began to win recognition as a photographer: he was featured in Milliyet Sanat in 1982, published in magazines including Gergedan during the 1980s, and in 1989 won a national competition to represent Turkey at an international Kodak event, taking part in shoots in London and Kathmandu. {cite:wikipedia-nuri-bilge-ceylan-en} After military service in Mamak, Ankara, he studied film at Mimar Sinan University. {cite:wikipedia-nuri-bilge-ceylan-en}
 
-## Trio Pedesaan
-Film pendeknya "Cocoon" (1995) adalah film pendek Turki pertama yang diputar di Festival Cannes. {cite:wikipedia-nuri-bilge-ceylan-en} Film fitur pertamanya, "The Small Town" (1997), membuka trilogi pedesaan yang diselesaikan dengan "Guillaume Mayo" (1999) yang dibintangi ayahnya, dan "Far Away" (2002). {cite:wikipedia-nuri-bilge-ceylan-en} Ia mengambil banyak tugas produksi sendiri—menulis, sinematografi, dan menyutradarai—dan sebagian besar memerankan anggota keluarga serta amatir dalam film-filmnya. {cite:wikipedia-nuri-bilge-ceylan-en} "Away" memenangkan Grand Prix di Cannes pada tahun 2003, dan kedua bintang film ini berbagi penghargaan Aktor Terbaik. {cite:wikipedia-nuri-bilge-ceylan-en}
+## The provincial trilogy
+His short Cocoon (Koza, 1995) was the first Turkish short film screened at the Cannes Film Festival. {cite:wikipedia-nuri-bilge-ceylan-en} His first feature, Kasaba (The Small Town, 1997), opened a "provincial trilogy" completed by Clouds of May (1999), starring his father, and Distant (Uzak, 2002). {cite:wikipedia-nuri-bilge-ceylan-en} Ceylan took on much of the production himself — writing, cinematography and directing — and cast mainly family members and amateurs. {cite:wikipedia-nuri-bilge-ceylan-en} Distant won the Grand Prix at Cannes in 2003, and its two stars were jointly awarded Best Actor. {cite:wikipedia-nuri-bilge-ceylan-en}
 
-## Tahun-tahun telah
-"Menakhat" (2006), yang dibintangi bersama istrinya Ebru Gilan, memenangkan Penghargaan Vibriski di Cannes. {cite:wikipedia-nuri-bilge-ceylan-en} "Three Monkeys" (2008), film pertamanya yang menampilkan aktor profesional, memenangkan penghargaan Sutradara Terbaik di Cannes. {cite:wikipedia-nuri-bilge-ceylan-en} "Once Upon a Time in Anatolia" (2011) memenangkan Grand Prix di Cannes untuk kedua kalinya. {cite:wikipedia-nuri-bilge-ceylan-en} 'Winter Hibernation' (2014) memenangkan Palme d'Or, film Turki pertama yang memenangkannya sejak 'Yul' pada tahun 1982. {cite:wikipedia-nuri-bilge-ceylan-en}
+## Cannes years
+Climates (2006), co-starring Ceylan and his wife Ebru Ceylan, won the FIPRESCI Prize at Cannes. {cite:wikipedia-nuri-bilge-ceylan-en} Three Monkeys (2008), his first film with professional actors, won Best Director at Cannes. {cite:wikipedia-nuri-bilge-ceylan-en} Once Upon a Time in Anatolia (2011) won the Grand Prix at Cannes a second time. {cite:wikipedia-nuri-bilge-ceylan-en} Winter Sleep (2014) won the Palme d'Or, the first Turkish film to do so since Yol in 1982. {cite:wikipedia-nuri-bilge-ceylan-en}
 
-## Film-film terbarunya
-"The Wild Pear Tree" (2018) menceritakan kisah seorang penulis muda yang kembali ke kampung halamannya untuk mencari pendana untuk bukunya sementara perjudian ayahnya semakin intens. {cite:wikipedia-nuri-bilge-ceylan-en} "About Dry Grasses" (2023) diputar di Cannes, di mana aktris utamanya Marwa Dizdar memenangkan penghargaan Aktris Terbaik. {cite:wikipedia-nuri-bilge-ceylan-en}
+## Later films
+The Wild Pear Tree (2018) follows a young writer who returns to his hometown seeking sponsors for his book while his father's gambling worsens. {cite:wikipedia-nuri-bilge-ceylan-en} About Dry Grasses (2023) premiered at Cannes, where its star Merve Dizdar won Best Actress. {cite:wikipedia-nuri-bilge-ceylan-en}
 
-## Gaya Hidupnya
-Tema berulangnya meliputi keterasingan, eksistensialisme, monoton, dan pengalaman manusia; ia menggunakan adegan diam dan jarak jauh di latar alami, keheningan untuk membangkitkan kecemasan, dan ia sering merekam para protagonisnya dari belakang agar penonton bisa merenungkan motif mereka. {cite:wikipedia-nuri-bilge-ceylan-en}
+## Style
+His recurring themes include estrangement, existentialism, monotony and the human experience; he uses static shots and long takes in natural settings, silence to create unease, and often films his protagonists from behind so that audiences speculate on their motives. {cite:wikipedia-nuri-bilge-ceylan-en}
 
 ## Sources
-- Entitas sumber yang disebutkan di atas, terdaftar di `data/source/`.
-- Revisi artikel ini harus diberi tanggal dan menyebutkan sumber yang mengubah setiap insiden.
+- The defined source entities cited above, recorded in `data/source/`.
+- Revisions of this article must be dated, and must name the source that changed each fact.

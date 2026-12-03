@@ -2,18 +2,17 @@
 id: polity/zunbil-dynasty
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/polity/zunbil-dynasty.md}
+translators: ["Devin, draft translation"]
 ---
 
-## Ringkasan
-Al-Zanbil — dalam naskah Al-Baladhuri "Ratbil" dan "Watbil" — adalah raja Sijistan dan Kabul pada abad pertama, sebuah kekuatan regional yang stabil yang terus bernegosiasi dengan gubernur Arab Sindh dan Khorasan tanpa negaranya hancur. Al-Baladhuri memulai kisahnya dengan menyebutkan dominasinya atas Dhabulistan dan Rukhj hingga mencapai usia enam tahun, ketika Al-Rabi' ibn Ziyad melawannya dan mengalahkannya {cite:futuh-buldan-maarif-1407 p.571}.
+## Summary
+The Zunbīl — "Rutbīl" and "Watbīl" in the manuscripts of al-Balādhurī — was the king of Sijistān and Kabul in the first Islamic century, a settled regional power that treated and fought with the Arab governors of Sijistan and Khorasan without its state breaking. Al-Balādhurī opens his reports with the Zunbil overrunning Dhābilistān and al-Rukhkhaj as far as Bust, until al-Rabīʿ b. Ziyād fought and routed him {cite:futuh-buldan-maarif-1407 p.571}.
 
-## Rekonsiliasi, pengkhianatan, dan gencatan senjata
-Bab-bab panjang pengepungan dan perdamaian berlanjut di Al-Baladhuri: Ubayd Allah ibn Abi Bakrah al-Zanbil diberikan dua ribu dirham, kemudian pasukan dikalahkan olehnya dalam maghazah dengan enam korban akibat haus dan kelaparan akibat trik musuh di lembah dan ngarai {cite:futuh-buldan-maarif-1407 p.573}. Pada masa para peziarah, ia 'menyerahkannya karena takut pada para peziarah' karena ia telah menulis surat ancamannya, sehingga ia berdamai dengan syarat mereka tidak akan menyerangnya selama tujuh tahun dan ia membayar sembilan ratus ribu dirham setiap tahun setelah itu {cite:futuh-buldan-maarif-1407 p.574}. Kemudian, ketika Qutaybah ibn Muslim menjadi gubernur Khorasan dan Sijistan, ia mengirim Al-Zaminbil kepadanya dengan berkata: "Kami tidak meninggalkan ketaatan; sebaliknya, engkau telah memisahkan kami karena kehormatan, jadi janganlah Anda menyakiti kami." {cite:futuh-buldan-maarif-1407 p.576}.
+## Truce, breach and tribute
+Long chapters of siege and settlement follow in al-Balādhurī: ʿUbayd Allāh b. Abī Bakra made peace with the Zunbil for two million dirhams, then the army was destroyed in the defiles of Bust by thirst and hunger after the enemy seized the passes {cite:futuh-buldan-maarif-1407 p.573}. In al-Ḥajjāj's days the Zunbil "gave himself up for fear of al-Ḥajjāj" when the letter of threat reached him, and made peace on seven years' immunity and a yearly tribute of nine hundred thousand dirhams in goods thereafter {cite:futuh-buldan-maarif-1407 p.574}. When Qutayba b. Muslim governed Khorasan and Sijistan the Zunbil sent word: "we have not withdrawn our hand from obedience — you parted with us over trade-goods, so do not wrong us" {cite:futuh-buldan-maarif-1407 p.576}.
 
-## Untuk pengunjung muda
-Al-Zanbil adalah gelar para raja Sijistan dan Kabul; mereka berperang melawan tentara Muslim dan kemudian berdamai dengan mereka demi uang dan perdamaian yang panjang.
+## For young visitors
+The Zunbil was the title of the kings of Sijistan and Kabul; they fought the Muslim armies, then made long peace treaties for payments and calm.
 
-## Catatan untuk Peneliti
-- Teks ini berasal dari Hasad Futuh al-Buldan oleh al-Baladhuri (Ma'arif Foundation edisi 1407 H): Bab tentang Penaklukan Sijistan, hlm. 571–577. Bentuk nama dalam survei ini berubah-ubah (Ratbil/Watbil/al-Zanbadi di beberapa tempat); nama yang biasa dalam edisi modern adalah 'al-Zanbil'. Tidak ditemukan raja-raja berturut-turut dengan nama pribadi yang jelas dalam teks—gelar ini tersebar luas dalam garis keturunan—sehingga terbatas pada deskripsi negara daripada mencantumkan nama-nama tersebut.
+## Research notes
+- Text from the harvested Futūḥ al-Buldān of al-Balādhurī (Maʿārif 1407 edition): the Sijistan conquest chapter pp. 571–577. The name wavers in the scan (Rutbīl/Watbīl/al-Zunbadī in places); the modern printed form is "al-Zunbīl". No clear succession of personal names appears in the text — the title covers the dynasty — so the page describes the state rather than listing rulers.

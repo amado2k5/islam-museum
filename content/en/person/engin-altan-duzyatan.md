@@ -2,58 +2,45 @@
 id: person/engin-altan-duzyatan
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/engin-altan-duzyatan.md}
+translators: []
 ---
-## Ikhtisar
-Engin Altan Düzyatan adalah aktor Turki yang lahir di Izmir pada tahun 1979. Ia menjadi terkenal secara internasional karena perannya sebagai Ertugrul dalam serial sejarah "Kebangkitan Ertugrul." Muslim menganggapnya sebagai salah satu dari lima ratus tokoh berpengaruh dalam seni dan budaya. {cite:muslim500-engin-altan-duzyatan} {cite:wikipedia-engin-altan-duzyatan}
+## Summary
+Engin Altan Düzyatan is a Turkish actor born in Izmir in 1979, best known worldwide as Ertuğrul in the historical drama Diriliş: Ertuğrul; The Muslim 500 lists him among influential figures in arts and culture. {cite:muslim500-engin-altan-duzyatan} {cite:wikipedia-engin-altan-duzyatan}
 
 ## Career
-Ia lulus dari bidang teater dan sinema dari Universitas Dokuz İlul, bekerja di panggung Istanbul, sinema Turki—termasuk New York'ta Beş Minare—dan drama televisi sebelum terpilih pada tahun 2014 untuk peran Ertugrul, ayah Osman I pada abad ke-13. {cite:wikipedia-engin-altan-duzyatan}
+A theatre and film graduate of Dokuz Eylül University, he worked on the Istanbul stage and in Turkish cinema — including New York'ta Beş Minare — and television dramas before being cast in 2014 as the thirteenth-century frontier leader Ertuğrul, father of Osman I. {cite:wikipedia-engin-altan-duzyatan}
 
-## Ertugrul
-"Resurrection: Ertugrul" (2014–2019) berjalan selama lima musim di TRT dan dirilis di puluhan negara, menjadi fenomena populer terutama di Pakistan, dunia Arab, dan Asia Selatan, di mana film ini dianggap telah membangkitkan kembali minat terhadap sejarah Ottoman; Penampilan Doziatan adalah karakter utama sepanjang serial. {cite:wikipedia-engin-altan-duzyatan}
+## Ertuğrul
+Diriliş: Ertuğrul ⁦(2014–2019)⁩ ran five seasons on TRT and was exported to dozens of countries, becoming a mass phenomenon especially in Pakistan, the Arab world and South Asia, where it was credited with renewing interest in Ottoman history; Düzyatan's lead performance carried the series. {cite:wikipedia-engin-altan-duzyatan}
 
-## Karya-karya selanjutnya
-Sejak saat itu, ia telah berakting dan memproduksi serial serta film Turki, menjabat sebagai Duta Besar Goodwill untuk Komisaris Tinggi PBB untuk Pengungsi, mengunjungi program pengungsi, dan mempresentasikan dokumenter alam Sen de Tanık Ol. {cite:wikipedia-engin-altan-duzyatan}
+## Later work
+He has since starred in and produced Turkish series and films, served as a UNHCR Goodwill Ambassador visiting refugee programmes, and hosted the natural-history documentary Sen de Tanık Ol. {cite:wikipedia-engin-altan-duzyatan}
 
-## Apresiasi
-Para komentator membaca fenomena Ertugrul sebagai tonggak dalam kekuatan lunak Turki dan dalam televisi sejarah dengan nada Islam; perdebatan tentang politik drama ditampilkan di museum sebagai sesuatu yang diatribusikan tanpa penilaian. {cite:wikipedia-engin-altan-duzyatan} {cite:muslim500-engin-altan-duzyatan}
-
-
-## Fenomena Ertugrul
-Sebagai Ertugrul Ghazi dalam 'Resurrection of Ertugrul' (2014-2019), ia menyutradarai serial yang dijual oleh distributor Turki ke lebih dari seratus provinsi dan disiarkan oleh media seperti Pakistan Television kepada penonton besar — yang diakui telah mengubah pandangan dunia Muslim terhadap drama sejarah Turki. {cite:wikipedia-engin-altan-duzyatan}
-
-## Perluasan perjalanan
-Karier layar lebarnya dimulai pada tahun 2001 dan mencakup kisah cinta, komedi, film seperti 'Five Towers in New York,' serial kriminal seperti Cop, serta pekerjaan teater — sebuah ekspansi yang mendahului dan bertahan selama peran terkenal tersebut. {cite:wikipedia-engin-altan-duzyatan}
-
-## Penerimaan global
-Ketenarannya di Asia Selatan, Teluk, dan Amerika Latin—tur penggemar, promosi produk, dan kunjungan media—menjadikannya salah satu aktor Turki paling dikenal di luar negeri, meraih medali dari Pakistan dan negara lain atas perpanjangan serial ini. {cite:wikipedia-engin-altan-duzyatan} {cite:muslim500-engin-altan-duzyatan}
-
-## Aset dan Pelatihan
-Ia lahir di Izmir pada tahun 1979 dan belajar drama di Universitas Doğuz Eyhul, kemudian pindah ke Istanbul dan membangun karier yang stabil di televisi dan perfilman Turki selama dua ribu tahun sebelum perannya menjadi terkenal di luar negeri. {cite:wikipedia-engin-altan-duzyatan}
-
-## Pembentukan Ertugrul
-Ia bertindak sebagai pemimpin suku Kayi pada abad ke-13 dalam serial TRT 'Resurrection of Ertugrul,' memerankan peran tersebut selama lima musim; berkas-berkas tersebut mencakup skala produksi dan persiapan fisiknya untuk peran tersebut sebagai pusat kesuksesan serial tersebut. {cite:wikipedia-engin-altan-duzyatan}
-
-## Setelah Ertuğrul
-Karya-karya selanjutnya — serial kriminal, film layar lebar, dan proyek produksi — membuatnya tetap di antara aktor Turki dengan pendapatan tertinggi, dengan ketenarannya di Asia Selatan dan Teluk memperpanjang serial itu sendiri. {cite:wikipedia-engin-altan-duzyatan} {cite:muslim500-engin-altan-duzyatan}
-
-## Fenomena Ertugrul
-Karier Engin Altan Düzyatan sebagai Ertugrul Gazi dalam serial TRT "Resurrection of Ertugrul" — sebuah serial yang dijual oleh distributor Turki ke lebih dari seratus provinsi dan disiarkan oleh media seperti Pakistan Television kepada penonton besar. Perluasan serial ini — yang mencakup Asia Selatan, Teluk, Amerika Latin, dan lebih luas — menjadikannya salah satu aktor Turki paling terkenal di luar negeri, dan liputan pers mengakui bahwa ia telah mengubah pandangan dunia Muslim terhadap drama sejarah Turki: menghasilkan pahlawan Ottoman yang membawa penonton besar di puluhan negara. {cite:wikipedia-engin-altan-duzyatan}
-
-## Daftar Muslim 500
-Muslim 500 menempatkannya di antara Muslim paling berpengaruh di bidang seni dan hiburan, dengan menyebutkan perannya dalam "Kebangkitan Ertugrul" dan penyebaran seri yang belum pernah terjadi sebelumnya di dunia Muslim dan sekitarnya. {cite:muslim500-engin-altan-duzyatan}
+## Assessment
+Commentators read the Ertuğrul phenomenon as a landmark of Turkish soft power and of Islam-inflected historical television; debates about the drama's politics are reported by the museum attributed, without verdict. {cite:wikipedia-engin-altan-duzyatan} {cite:muslim500-engin-altan-duzyatan}
 
 
+## Ertugrul phenomenon
+As Ertugrul Ghazi in Dirilis: Ertugrul ⁦(2014-2019)⁩ he led a series that Turkish distributors sold to more than a hundred territories and that broadcasters such as Pakistan's PTV aired to mass audiences — credited with reshaping how the Muslim world saw Turkish historical drama. {cite:wikipedia-engin-altan-duzyatan}
 
-## Status di bidang
+## Career breadth
+His screen career began in 2001 and spans romances, comedies, films such as New York'ta Bes Minare and crime series such as Cop, alongside stage work — a breadth that preceded and outlasted the single famous role. {cite:wikipedia-engin-altan-duzyatan}
 
-Engin Altan Düzyatan termasuk dalam drama TV Turki "Resurrection: Ertugrul," yang terjual ke lebih dari seratus provinsi—posisi yang menjelaskan tingkat perhatian publik yang didapat perjalanan ini. Masuknya 500 Muslim menempatkan Engin Altan Düzyatan di antara Muslim paling berpengaruh generasi saat ini di bidang ini, mencerminkan besarnya audiens yang dijangkau karya ini dan sejauh mana karakter ini menjadi representasi di luar lingkaran khusus. {cite:muslim500-engin-altan-duzyatan}
+## Global reception
+His fame in South Asia, the Gulf and Latin America — fan tours, product endorsements and media visits — made him one of the most recognisable Turkish actors abroad, and he has received Pakistan's and other states' honours for the show's reach. {cite:wikipedia-engin-altan-duzyatan} {cite:muslim500-engin-altan-duzyatan}
 
+## Origins and training
+Born in Izmir in 1979 and educated at Dokuz Eylul University in drama, he moved to Istanbul and built a steady career in Turkish television and film through the 2000s before the role that made him famous abroad. {cite:wikipedia-engin-altan-duzyatan}
 
+## Becoming Ertugrul
+Cast as the thirteenth-century Kayi leader in TRT's Dirilis: Ertugrul, he played the role across five seasons; the production's scale and his physical preparation for the part are covered in profiles as central to the show's success. {cite:wikipedia-engin-altan-duzyatan}
 
+## After Ertugrul
+His later work — crime series, feature films and producing ventures — has kept him among Turkey's most bankable male leads, with his fame in South Asia and the Gulf outlasting the series itself. {cite:wikipedia-engin-altan-duzyatan} {cite:muslim500-engin-altan-duzyatan}
 
-## Gema di audiens yang lebih luas
+## The Ertugrul phenomenon
+Engin Altan Düzyatan's career was transformed by his role as Ertugrul Ghazi in TRT's Dirilis: Ertugrul — a series that Turkish distributors sold to more than a hundred territories and that broadcasters such as Pakistan's PTV aired to mass audiences. The show's reach — spanning South Asia, the Gulf, Latin America and beyond — made him one of the most-recognised Turkish actors abroad, and press coverage credits it with reshaping how the Muslim world saw Turkish historical drama: a production that carried Ottoman-era heroes into prime-time viewing across dozens of countries. {cite:wikipedia-engin-altan-duzyatan}
 
-Yang mencolok dari perjalanan Engin Altan Düzyatan adalah dampaknya melampaui penonton khusus drama televisi Turki ke lingkaran yang lebih luas; namanya mulai disebut dalam liputan media publik setiap kali bidang ini berkembang dan berkembang. Hal ini membuat memasukkan Muslim 500 menjadi salah satu tokoh paling berpengaruh yang konsisten dengan angka dan catatan lanjutan. {cite:muslim500-engin-altan-duzyatan}
+## The Muslim 500 listing
+The Muslim 500 lists him among the most influential Muslims in arts and entertainment, citing his role in Dirilis: Ertugrul and the unprecedented reach of the series across the Muslim world and beyond. {cite:muslim500-engin-altan-duzyatan}
+

@@ -2,27 +2,23 @@
 id: concept/nabi-and-rasul
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/nabi-and-rasul.md}
+translators: []
 ---
 
-## Ringkasan
-Al-Shaarawi membahas perbedaan antara Nabi dan Rasul saat menafsirkan ayat yang menyangkal bahwa Allah memberikan manusia Kitab, hikmah, dan kenabian, lalu memerintahkan manusia untuk menjadi hamba-Nya ([[passage/quran-3-79|Al Imran 79]]). [eos]It is established that both the Messenger and the Prophet are sent by God, but their roles differ {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1561}.
+## Summary
+Sha'rawi takes up the difference between the prophet and the messenger in his reading of the verse that denies that God would give a human the scripture, wisdom and prophethood and then tell people to become his servants instead of God's ([[passage/quran-3-79|Al Imran 79]]). He holds that both are sent by God, though their functions differ {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1561}.
 
-## Peran Utusan
-Al-Shaarawi mengatakan bahwa Rasul adalah sarana penyampaian sekaligus model perilaku; ia menerima metodologi, menerapkannya pada dirinya sendiri, lalu menyampaikannya kepada orang sehingga mereka tidak hanya mendengar metodologi sebagai kata-kata tetapi melihatnya sebagai aplikasi {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1561}{cite:tafsir-sharawi-khawatir-scan-vol-2 p.1562}.
+## The function of the messenger
+Sha'rawi says the messenger is both an intermediary of conveyance and a model of conduct. He receives the law, applies it to himself, and then conveys it, so that people see the law applied and do not only hear it {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1561}{cite:tafsir-sharawi-khawatir-scan-vol-2 p.1562}.
 
-## Fungsi Nabi
-Adapun Nabi, dia adalah model perilaku dan bukan sarana penyampaian. Dia percaya bahwa kebutuhan akan dirinya muncul pada masa ketika metodologi itu ada dan orang mengetahuinya, tetapi motivasi diri untuk itu tidak ada, seperti pada zamannya yang dia gambarkan {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1562}.
+## The function of the prophet
+The prophet, in Sha'rawi's account, is a model of conduct and not an intermediary of conveyance. He says the need for such a model appears in a time when the law is known but the soul is not made to keep it, as in the age he describes {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1562}.
 
-## Kebijaksanaan dan Kebijaksanaan
-Al-Shaarawi percaya bahwa menyebut hikmat setelah Kitab dan kenabian menunjukkan bahwa hikmat mungkin milik orang lain selain Nabi dan Nabi, seperti nasihat Luqman kepada putranya. Seseorang dapat diyakinkan oleh metodologi tersebut, bertindak berdasarkan itu, dan menyampaikannya tanpa mengklaim telah diutus oleh Tuhan {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1562}.
+## Wisdom and rule
+Sha'rawi notes that the verse names rule after scripture and prophethood, which shows that wisdom may be given to someone who is neither prophet nor messenger. The advice of Luqman to his son is his example. A person may be convinced by the law, act by it and convey it without claiming to be sent by God {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1562}.
 
-## Catatan di pintu masuk
-Ini adalah bacaan Al-Shaarawi saja, dari salinan fotokopi yang edisinya belum diverifikasi, dan disajikan dengan atribusi kepadanya. Perbedaan antara kedua istilah ini menjadi bahan perdebatan dalam kitab kredo dan tafsir, dan belum ada pendapat lain yang ditinjau (needs_source). Lihat juga [[concept/mithaq-al-nabiyyin|Perjanjian Para Nabi]]، و [[concept/rabbaniyyun|Para Rabbi]].
+## Note on this entry
+This is Sha'rawi's reading alone, taken from a scanned copy whose edition is not yet verified, and it is presented under his name. The distinction between the two words is disputed in works of creed and exegesis, and no other view has yet been checked (needs_source). See also [[concept/mithaq-al-nabiyyin|The covenant of the prophets]] and [[concept/rabbaniyyun|The rabbaniyyun]].
 
 ## In The Oxford Dictionary of Islam
-Oxford Dictionary of Islam menjelaskan Nabi sebagai Rasulullah, menganggapnya sebagai salah satu dari dua istilah Al-Quran yang digunakan untuk merujuk pada Muhammad dan nabi lain, dan yang lainnya sebagai nabi, dan biasanya diterjemahkan ke dalam bahasa Inggris sebagai nabi. Disebutkan bahwa beberapa ulama menggambarkan Nabi sebagai nabi yang menyampaikan wahyu tertulis yang hidup, yaitu sebuah buku, sementara tampaknya Al-Qur'an menggunakan kedua istilah tersebut secara bergantian. Ia mengatakan bahwa Al-Qur'an menggambarkan rantai nabi dan utusan yang koheren yang dikirim oleh Allah, bersama dengan kitab-kitab yang dikaitkan dengan mereka: Adam, Nuh, Abraham, Daud (dan bukunya Mazmur), Salomo, Musa (yang membawa Taurat), Yesus (dan bukunya, Injil), dan Muhammad (yang membawa Al-Qur'an). Ia mengutip [[passage/quran-10-47|10:47]] Namun, setiap bangsa memiliki utusan yang dikirim kepadanya, dan ia mengatakan bahwa semua utusan memanggil orang untuk beribadah kepada satu Allah dan meninggalkan kejahatan, serta bahwa umat Muslim diwajibkan untuk percaya kepada semuanya. Ia menambahkan bahwa syahid berarti mengakui keesaan Allah dan bahwa Muhammad adalah Rasulullah. {cite:oxford-dictionary-of-islam e1984}
-
-## In the Encyclopedia of Islamic Content
-Kartu tersebut menyebutkan dalam definisi singkatnya bahwa nabi dan utusan adalah elit ciptaan yang dipilih Tuhan untuk membimbing manusia, dan bahwa semua Muslim percaya kepada mereka serta yakin bahwa pesan asli mereka adalah satu: memanggil orang untuk menyembah Tuhan saja. {cite:islamenc 115/35791}
+The Oxford Dictionary of Islam glosses rasul as messenger of God and calls it one of two Qur'anic terms for Muhammad and the other prophets, the second being nabi, usually translated prophet. It reports that some scholars hold a rasul to be a nabi who was given a written revelation, a scripture, and delivered it, though the Qur'an seems to use the two words without distinction. In its account the Qur'an sets out a connected series of prophets and messengers, each linked with scriptures and sent by God: Adam, Noah, Abraham, David (his scripture is the Psalms), Solomon, Moses (bringer of the Torah), Jesus (his scripture is the Gospels) and Muhammad (bringer of the Qur'an). It cites [[passage/quran-10-47|10:47]] for the statement that every community (ummah) has had a rasul sent to it, says that all the messengers invite people to the worship of the one God and to the renunciation of evil, and says Muslims are called on to believe in every one of them. The profession of faith (shahada), it adds, consists of bearing witness to God's oneness and to Muhammad as God's messenger. {cite:oxford-dictionary-of-islam e1984}

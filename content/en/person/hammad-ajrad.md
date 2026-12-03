@@ -2,16 +2,15 @@
 id: person/hammad-ajrad
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/hammad-ajrad.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
 ## Overview
-Hammad al-Ajrad, seorang penyair dari generasi Wilayah (penutur Arab, bukan kelahiran Arab), adalah salah satu agen Persia. Ia adalah sekretaris Yahya ibn Muhammad ibn Sul di Mosul. {cite:duha-islam p.138-139}.
+Hammad al-Ajrad, a poet of the muwallad (Arabic-speaking, non-Arab-born) generation, one of the clients of the Persians. He was a secretary to Yahya ibn Muhammad ibn Sawl in Mosul. {cite:duha-islam p.138-139}.
 
-## Tuduhan bidah
-Ia dikenal karena ajaran sesat. Ahmed Amin, dalam "Duha al-Islam," mengutip kata-kata Abu Nuwas, yang percaya Hammad dituduh bid'ah karena korupsi bait-baitnya, hingga ia dipenjara di penjara para bidat dan ditemukan di antara para pemimpin mereka. {cite:duha-islam p.138-139}.
+## Accusations of heresy
+He was well known for heresy. Ahmad Amin, in "Duha al-Islam", transmits the words of Abu Nuwas, who thought that Hammad was accused of heresy because of the licentiousness of his verse, until he was imprisoned in the prison for heretics and found among their leaders. {cite:duha-islam p.138-139}.
 
-Juga dilaporkan dari Al-Mas'udi bahwa Hammad termasuk di antara mereka yang menerjemahkan kitab Mani dan Disan dari bahasa Persia dan Pahlavi ke dalam bahasa Arab. Di antara mereka yang dikumpulkan al-Mansur bersama Muhammad ibn Abi al-Abbas termasuk para bidat dan tokoh korup di Basra. {cite:duha-islam p.149}.
+He also transmits from al-Mas'udi that Hammad was among those who translated the books of Mani and Daysan from Persian and Pahlavi into Arabic. He was among those whom al-Mansur gathered with Muhammad ibn Abi al-Abbas from among the heretics and the libertines in Basra. {cite:duha-islam p.149}.
 
-Laporan-laporan ini berasal dari sumber sekunder dan memerlukan sumber tambahan.
+These reports come from a secondary source and need an additional source.

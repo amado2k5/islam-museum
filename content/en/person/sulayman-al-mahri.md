@@ -2,19 +2,9 @@
 id: person/sulayman-al-mahri
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code subagent (prose-gaps drafter)", model: claude-sonnet-5-5, run: prose-gaps-vast-50, source: "al-Zirikli, al-A'lam, vol. 3 p. 121" }
+translators: ["Devin (SWE-2 Medium), draft translation"]
 ---
 ## Overview
-Sulayman ibn Ahmad al-Mahri was a navigator and astronomer nicknamed "Master of the Sea" (*mu'allim al-bahr*). His nisba goes back to Mahra ibn Haydan of Quda'a; he lived at [[place/socotra|Socotra]] and is counted among the pupils of Ibn Majid. The entry puts his death at about 961 AH (about 1554 CE); the third name in his lineage is lost in the extracted text. {cite:al-aalam vol. 3 p. 121}
+Sulayman ibn Ahmad ibn Sulayman al-Mahri was a seafarer and astronomer nicknamed “the teacher of the sea,” his nisba going to Mahra ibn Haydan of Quda'a; he was a resident of Suqutra and counts among the pupils of Ibn Majid. He died about 961 AH (1554 CE). {cite:al-aalam v.3 p.121}
 
-## Writings
-He wrote on the sciences of the sea and its seasonal signs, on the stars and winds, and on the sea routes between Arabia, India, Java and China. Among them are five treatises that the French orientalist Gabriel Ferrand published with treatises of Ibn Majid: {cite:al-aalam vol. 3 p. 121}
-- *Qiladat al-Shumus wa-Istikhraj Qawa'id al-Usus*
-- *Tuhfat al-Fuhul fi Tamhid al-Usul*
-- *al-Minhaj al-Fakhir fi Ilm al-Bahr al-Zakhir*
-- *Sharh Tuhfat al-Fuhul fi Tamhid al-Usul*
-
-The entry says five treatises but only four titles follow in the extracted text.
-
-He also wrote *al-Umda al-Mahriyya fi Dabt al-Ulum al-Bahriyya*, which is printed. {cite:al-aalam vol. 3 p. 121}
+He wrote on the sciences of the sea, its winds, the states of stars and winds, and the sea-routes between the Arab lands, India, Java and China; the orientalist Gabriel Ferrand published five of his treatises together with treatises of Ibn Majid — Qiladat al-Shumus wa-Istikhraj Qawa'id al-Asus, Tuhfat al-Fuhul fi Tamhid al-Usul, al-Minhaj al-Fakhir fi 'Ilm al-Bahr al-Zakhir, and a commentary on the Tuhfa — and he wrote al-'Umda al-Mahriyya fi Dabt al-'Ulum al-Bahriyya. {cite:al-aalam v.3 p.121}

@@ -2,15 +2,21 @@
 id: concept/color-splashed-ware
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/color-splashed-ware.md}
+translators: ["Claude Code (OCR-harvest worker I), claude-opus-5-5"]
+status:
+  review: published
+provenance:
+  generated_by: "Claude Code (OCR-harvest worker I)"
+  model: claude-opus-5-5
+  run: ocr-harvest-2026-11-04
+  source: "source/wilkinson-nishapur-pottery scan pp. 97–98"
+  translator_of: content/ar/concept/color-splashed-ware.md
 ---
-## Ringkasan
-Porselen semprot berwarna dari koleksi terbesar tembikar glasir di [[place/nishapur|Nishapur]]: Bagian-bagian tersebut ditutupi bagian dalam dan luar dengan lapisan putih (anjob), dihiasi dengan bintik, titik, atau garis kuning, hijau, coklat, dan ungu, lalu dicat abu-abu transparan dituangkan di atasnya, yang mungkin cenderung berubah menjadi hijau. {cite:wilkinson-nishapur-pottery p. 97} dan membaginya [[work/nishapur-pottery-of-the-early-islamic-period|Wilkinson]] Dua bagian: di mana semua titik warna dihias, dan bagian yang lebih besar dan baru di mana warna-warna dilengkapi dengan pola beralur. {cite:wilkinson-nishapur-pottery p. 97}
+## Summary
+Colour-splashed ware is one of the largest groups of glazed earthenware at [[place/nishapur|Nishapur]]: pieces were covered inside and out with a white engobe and decorated with dabs, spots or streaks of yellow, green and purplish brown before a clear lead glaze, sometimes greenish, was applied. {cite:wilkinson-nishapur-pottery p. 97} [[work/nishapur-pottery-of-the-early-islamic-period|Wilkinson]] divides it into two groups: one in which the splashes are the whole decoration, and a larger, later one in which the colours supplement incised (graffiato) designs. {cite:wilkinson-nishapur-pottery p. 97}
 
-## Asal-usulnya berasal dari bahasa Tionghoa
-Keramik ini tidak ditemukan di Timur Dekat; melainkan, pertama kali dibuat di Tiongkok pada era Tang (618–906 M) dari tubuh kaolin putih. {cite:wilkinson-nishapur-pottery p. 97} Karena kaolin tidak tersedia bagi pembuat tembikar dunia Islam, mereka meniru tubuh Tiongkok dengan menutupi tanah liat mereka, yang dicokelat atau menguning di oven, dengan lapisan putih yang memantulkan warna di bawah lapisan transparan. {cite:wilkinson-nishapur-pottery p. 97} Wilkinson menyebutkan kisah Al-Bayhaqi pada abad kesebelas bahwa Khalifah [[person/harun-al-rashid|Harun al-Rashid]] Saya akan menghadiahkan dua puluh potong 'Chinese Faghfuri' yang belum pernah terlihat di istana Khalifa, dan dua ribu lagi. {cite:wilkinson-nishapur-pottery p. 97} {cite:wilkinson-nishapur-pottery p. 98}
+## Its Chinese origin
+The ware was not invented in the Near East but first made in China in the Tang period (618–906), on a white kaolin body. {cite:wilkinson-nishapur-pottery p. 97} Kaolin being unavailable to Islamic potters, they imitated the Chinese body by coating their clay, which fired buff to red, with a white slip that reflected the colour under the clear glaze. {cite:wilkinson-nishapur-pottery p. 97} Wilkinson cites the eleventh-century historian Bayhaqi on Chinese wares given to [[person/harun-al-rashid|Harun al-Rashid]]: twenty pieces of "chini faghfuri" such as had never been seen at a caliph's court, besides two thousand others. {cite:wilkinson-nishapur-pottery p. 97} {cite:wilkinson-nishapur-pottery p. 98}
 
-## Publikasi
-Pabrik ini dibuat secara luas di Nishapur pada abad ke-9 dan ke-10, serta di pusat-pusat lain di Iran, Transoxiana, Afghanistan, Irak, Arab timur, Levant, dan Mesir. Sisa-sisa tungku-tungkunya ditemukan di timur di Afrasiab dan di barat di Fustat. {cite:wilkinson-nishapur-pottery p. 97} Tanggalnya pada abad kesembilan ditetapkan dengan pecahan yang ditemukan di [[place/samarra|Samarra]] yang merupakan pusat kekhalifahan antara tahun 836 dan 892 M. {cite:wilkinson-nishapur-pottery p. 98}
+## Distribution
+It was made in vast numbers at Nishapur in the ninth and tenth centuries, and in other centres in Iran, Transoxiana, Afghanistan, Iraq, eastern Arabia, Syria and Egypt; kiln wasters have been found as far east as Afrasiyab and as far west as Fustat. {cite:wilkinson-nishapur-pottery p. 97} Its ninth-century date is certain from fragments found at [[place/samarra|Samarra]], seat of the caliphate between 836 and 892. {cite:wilkinson-nishapur-pottery p. 98}

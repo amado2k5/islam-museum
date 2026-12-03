@@ -2,26 +2,25 @@
 id: person/insha-allah-khan
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/insha-allah-khan.md}
+translators: []
 ---
 
 ## Summary
 
-Syed Inshallah Khan, yang dikenal sebagai Nisha (sekitar 1752–1817), adalah seorang penyair dan penulis India dalam bahasa Urdu, Persia, dan Hindi, serta penulis tata bahasa pertama dalam bahasa Urdu {cite:wikipedia-insha-allah-khan-en}.
+Syed Insha Allah Khan, known as Insha (c. 1752–1817), was an Indian poet and writer in Urdu, Persian and Hindi at the courts of Delhi and Lucknow, and the author of the first grammar of Urdu {cite:wikipedia-insha-allah-khan-en}.
 
-## Dari Murshidabad ke Delhi dan Lahore
+## From Murshidabad to Delhi and Lucknow
 
-Ayahnya, Mir Masha Allah Khan, adalah seorang dokter terkenal yang melayani Nawab Murshidabad Siraj al-Daullah, tempat ia lahir {cite:wikipedia-insha-allah-khan-en}. Artikel dalam bahasa Urdu menceritakan bahwa keluarga Sayyid-nya berasal dari Najaf, dan bahwa kakeknya adalah seorang dokter yang dipanggil oleh Kaisar Farkh Sir ke Delhi {cite:wikipedia-insha-allah-khan-ur}. Kemudian Insha datang ke Delhi pada masa pemerintahan Shah Alam II, di mana ia bergabung dengan pasukan Mirza Najaf Khan, tiba di istana, dan menjadi terkenal karena kecerdasan dan kecerdasannya, yang membuat para penyair Delhi kesal {cite:wikipedia-insha-allah-khan-en}. Setelah Shah Alam II menjadi buta pada tahun 1788, ia pindah ke Lucknow pada tahun 1791, masuk ke istana Pangeran Mirza Suleiman Shikoh, bersaing dengan gurunya, seorang ulama musahfi, hingga akhirnya ia dicopot. Ia kemudian bergabung dengan istana Saadat Ali Khan dan memperoleh kekayaannya, namun statusnya menurun akibat lelucon atas Nawab. Ia menghabiskan tahun-tahun terakhirnya tanpa perawatan dan kesehatan yang buruk hingga wafat pada tahun 1817. {cite:wikipedia-insha-allah-khan-en}.
+His father, Mir Masha Allah Khan, was a famous physician in the service of Nawab Siraj-ud-Daula at Murshidabad, where Insha was born {cite:wikipedia-insha-allah-khan-en}. The Urdu article traces his Sayyid family to Najaf, his grandfather a physician summoned to Delhi by the emperor Farrukhsiyar {cite:wikipedia-insha-allah-khan-ur}. Insha came to Delhi under Shah Alam II, joined Mirza Najaf Khan's army in 1780 and reached the royal court, where his wit made him famous and unpopular in equal measure {cite:wikipedia-insha-allah-khan-en}. After the blinding of Shah Alam II in 1788 he tried Lucknow in 1791, entered the court of the exiled prince Mirza Sulaiman Shikoh and displaced his ustad Mushafi in a legendary rivalry, then passed to the court of Saadat Ali Khan, from whose favour he fell after a joke at the ruler's expense; he died in 1817, patronless and in poor health {cite:wikipedia-insha-allah-khan-en}.
 
-## Karya-karyanya
+## His work
 
-Ia adalah karya ilmiah yang disusun dalam bahasa Urdu, Persia, Arab, dan kadang-kadang Hindi, Punjabi, dan lainnya, serta mengumpulkan puisinya di 'Colleges of Composition' {cite:wikipedia-insha-allah-khan-en}. Di antara karyanya adalah 'Rani Kitki Ki Kahani,' sebuah cerita pendek dari prosa India paling awal tanpa kata Arab atau Persia, dan 'Daryai Latafat' (1807), sebuah buku dalam bahasa Persia tentang tata bahasa, kefasihan, dan dialek Delhi serta Lucknow, yang ia perkenalkan istilah-istilah tata bahasa yang masih digunakan hingga kini {cite:wikipedia-insha-allah-khan-en} {cite:wikipedia-insha-allah-khan-ur}. Puisinya dibedakan oleh tema-tema yang tidak biasa dan jenis pembacaan yang meniru kata-kata perempuan {cite:wikipedia-insha-allah-khan-en}.
+Insha composed in Urdu, Persian, Arabic and at times Hindi, Punjabi and other tongues, and his verse is gathered in the Kullyat-i-Insha {cite:wikipedia-insha-allah-khan-en}. Two works display his linguistics — Rani Ketki Ki Kahani, a short romance among the earliest Hindi prose, written without a single Arabic or Persian word, and Darya-e-Latafat (1807), a Persian treatise on Urdu grammar and rhetoric and on the dialects of Delhi and Lucknow whose grammatical terminology is used to this day {cite:wikipedia-insha-allah-khan-en} {cite:wikipedia-insha-allah-khan-ur}. His themes were deliberately eccentric, down to a whole ghazal on a woman's undergarment and a masnavi on cock-fighting {cite:wikipedia-insha-allah-khan-en}.
 
 ## Faith
 
-Sumber tertulis tidak menyebutkan sekte atau metode untuk pria itu sendiri; asal keluarganya berasal dari Najaf, dengan garis keturunan dan latar belakang keluarga yang tidak dijadikan bukti, dan Wikidata sama sekali tidak memiliki nilai keagamaan {cite:wikipedia-insha-allah-khan-ur} {cite:wikidata-insha-allah-khan}. Oleh karena itu, doktrinnya tercatat sebagai tidak diketahui.
+No source read names a school or order for the man himself; his Sayyid family's Najaf origin is descent and family background, which never count, and Wikidata carries no religion value for him at all {cite:wikipedia-insha-allah-khan-ur} {cite:wikidata-insha-allah-khan}. His faith is therefore recorded as unknown.
 
-## Catatan untuk Peneliti
+## Notes for researchers
 
-Tahun kelahirannya diperdebatkan: artikel berbahasa Inggris dan kotaknya diterbitkan, dan artikel dalam bahasa Urdu diterbitkan sekitar tahun 1752, sementara teks utama artikel Urdu menyatakan bahwa ia lahir pada tahun 1756 di Murshidabad, dan Wikidata membawa dua nilai yang saling bertentangan {cite:wikipedia-insha-allah-khan-en} {cite:wikipedia-insha-allah-khan-ur} {cite:wikidata-insha-allah-khan}. Dibangun tahun 1752 dan pembacaan tahun 1756 disimpan dalam catatannya. Sumber sepakat bahwa ia meninggal pada 19 Mei 1817 di Lucknow {cite:wikipedia-insha-allah-khan-en} {cite:wikipedia-insha-allah-khan-ur}. Baik Murshidabad maupun Lakhnu belum mendaftarkan tempat di museum ini, sehingga museum ini tidak memiliki ikatan ruang.
+His birth year is debated — the English article's lead and infobox and the Urdu article's lead give about 1752, the Urdu article's body states 1756 at Murshidabad, and Wikidata carries both years as competing statements {cite:wikipedia-insha-allah-khan-en} {cite:wikipedia-insha-allah-khan-ur} {cite:wikidata-insha-allah-khan}. The museum builds 1752 and preserves 1756 in his record. All sources agree on his death on 19 May 1817 at Lucknow {cite:wikipedia-insha-allah-khan-en} {cite:wikipedia-insha-allah-khan-ur}. Neither Murshidabad nor Lucknow has a museum place record yet, so he carries no place edges.

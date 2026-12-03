@@ -2,14 +2,13 @@
 id: concept/fath-sulh
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/fath-sulh.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Di al-Baladhouri, *Fath al-Salhan* (penaklukan melalui perjanjian) adalah penaklukan sebuah kota melalui kesepakatan dan penyelesaian damai, tanpa pertempuran. Contoh pertama dari ini adalah Fadak. Kota ini dibandingkan dengan [[concept/fath-anwa|Penaklukan dengan Paksa]]. {cite:futuh-buldan-maarif-1407 p.41}
+In al-Baladhuri, *fath sulhan* (conquest by treaty) is the taking of a town by agreement and peaceable settlement, without fighting. His first example of it is Fadak. It is contrasted with [[concept/fath-anwa|conquest by force]]. {cite:futuh-buldan-maarif-1407 p.41}
 
-## Contoh Fadak
-Setelah kembali dari Khaybar, Nabi mengutus Al-Muhaysi ibn Mas'ud al-Ansari untuk mengundang umat Al-Fadq ke Islam. Mereka berdamai dengan menyerahkan setengah tanah dan hasil panennya, dan Nabi menerimanya dari mereka. Orang-orang itu tetap tinggal di tanah itu sepanjang kehidupan Nabi dan Abu Bakr hingga Umar mengusir mereka. {cite:futuh-buldan-maarif-1407 p.41}
+## The example of Fadak
+On his return from Khaybar, the Prophet sent Muhayyisa ibn Mas'ud al-Ansari to invite the people of Fadak to Islam. They made peace with him by giving up half the land and its produce, and he accepted it from them. Its people remained on it during the lives of the Prophet and Abu Bakr, until Umar expelled them. {cite:futuh-buldan-maarif-1407 p.41}
 
-## Dampak
-Mereka yang berdamai tetap berada di tanah mereka sesuai ketentuan perjanjian, dan properti mereka tetap bersama mereka kecuali untuk apa yang ditentukan. Karena Muslim tidak maju dengan kuda atau unta, setengah dari tebusan yang diberikan berdasarkan perjanjian menjadi [[concept/fay|Fay']] (Harta yang dikembalikan kepada komunitas), yang hanya milik Nabi dan salam sejahtera ke atasnya. {cite:futuh-buldan-maarif-1407 p.41}
+## The effect
+Those who made peace remain on their land under the terms of the treaty, and their property stays with them except what was stipulated. Because the Muslims did not advance against it with horse or camel, the half of Fadak given by treaty became [[concept/fay|fay']] (property returned to the community), belonging solely to the Prophet. {cite:futuh-buldan-maarif-1407 p.41}

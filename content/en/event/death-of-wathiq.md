@@ -2,17 +2,16 @@
 id: event/death-of-wathiq
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/death-of-wathiq.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Khalifah meninggal [[person/al-wathiq|Al-Wathiq]] dalam [[place/samarra|Rahasia siapa yang melihat]] Rabu bukanlah terakhir kalinya Dhu al-Hijjah di tahun 232 H. {cite:tarikh-khulafa-minhaj-1434 p.534}
+## Overview
+The caliph [[person/al-wathiq|al-Wathiq]] died in [[place/samarra|Samarra]] on Wednesday, six nights before the end of Dhu al-Hijja 232 AH. {cite:tarikh-khulafa-minhaj-1434 p.534}
 
-## Sebuah cerita setelah kematiannya
-Al-Suyuti menceritakan bahwa ia ditinggalkan sendirian saat meninggal, dan orang-orang menjadi sibuk mengucapkan sumpah setia kepada Al-Mutawakkil. Kemudian tikus-tikus datang, matanya dicungkir, dan mereka memakannya. {cite:tarikh-khulafa-minhaj-1434 p.534}
+## A story after his death
+al-Suyuti relates that he was left alone when he died, and while people were busy with the oath to al-Mutawakkil, a large rat came and pulled out his eye and ate it. {cite:tarikh-khulafa-minhaj-1434 p.534}
 
-## Sejarah
-Tanggal Gregorian yang sesuai (sekitar Agustus 847 M) dihitung dari kalender Hijriah, yang tidak secara eksplisit disebutkan dalam sumber. {cite:tarikh-khulafa-minhaj-1434 p.534}
+## Dating
+The corresponding Gregorian date (around August 847 CE) is derived from the Hijri date and is not stated in the source. {cite:tarikh-khulafa-minhaj-1434 p.534}
 
 ## In al-Ya'qubi
-mengatakan [[person/al-yaqubi|Al, Yacoubi]] Kematian al-Wathiq terjadi pada hari Rabu, enam bulan tersisa di Dhu al-Hijjah, dan usianya saat itu adalah tiga puluh empat tahun, kekhalifahannya lima tahun, sembilan bulan, dan tiga belas hari, meninggalkan enam anak laki-laki. Harinya (saya bukan sisa Dhu al-Hijjah) bertentangan dengan narasi tanggal enam bulan tersebut. {cite:tarikh-yaqubi-houtsma-1883 vol. 2 p. 590}
+[[person/al-yaqubi|Al-Ya'qubi]] says al-Wathiq died on a Wednesday with six nights of Dhu al-Hijja remaining, aged thirty-four, after a caliphate of five years, nine months and thirteen days, and left six sons. His day (six nights before the month's end) differs from the report of the sixth of the month. {cite:tarikh-yaqubi-houtsma-1883 vol. 2 p. 590}

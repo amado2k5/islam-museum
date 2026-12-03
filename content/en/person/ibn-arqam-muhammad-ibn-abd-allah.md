@@ -2,10 +2,10 @@
 id: person/ibn-arqam-muhammad-ibn-abd-allah
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibn-arqam-muhammad-ibn-abd-allah.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Abu Amir Muhammad ibn Abdullah ibn Abd al-Azim ibn Arqam al-Nimiri adalah seorang cendekiawan dan penyair Andalusia. Ia melakukan perjalanan ke Ceuta dan memiliki hubungan dengan peristiwa pada zamannya. Ensiklopedia Tokoh Ulama dan Penulis menyebutkan kematiannya pada tahun 740 H (1339 M). {cite:mawsuat-a3lam-ulama-adaba}
 
-Tidak ada detail lebih lanjut yang tersedia dalam data museum dan memerlukan sumber tambahan.
+## Overview
+Abu Amir Muhammad ibn Abdallah ibn Abd al-Azim ibn Arqam al-Numayri, an Andalusian scholar and poet. He travelled to Ceuta, and had connections with the young men of his age. The *Mawsu'at A'lam al-Ulama' wa al-Udaba'* gives his death as 740 AH (1339 CE). {cite:mawsuat-a3lam-ulama-adaba}
+
+The data hold no other details. It needs an additional source.

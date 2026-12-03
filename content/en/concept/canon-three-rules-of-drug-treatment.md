@@ -2,11 +2,10 @@
 id: concept/canon-three-rules-of-drug-treatment
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/canon-three-rules-of-drug-treatment.md}
+translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
 ---
-## Ringkasan
-Ibn Sina mendefinisikan pengobatan obat dalam tiga aturan: memilih kualitas obat, menentukan jumlah berat dan tingkat keparahannya, serta mengatur waktunya. Ia menekankan bahwa penyakit diobati sebaliknya sementara kesehatan tetap mempertahankannya {cite:canon-ibn-sina-print-v1 p.268}.
+## Summary
+Ibn Sina sets treatment by drugs under three rules: the choice of the drug's quality, the choice of its quantity in weight and in degree, and the ordering of its time, and he states that disease is treated by the contrary while health is kept by the like {cite:canon-ibn-sina-print-v1 p.268}.
 
-## Kualitas, kuantitas, dan waktu
-Yang pertama adalah memilih kualitas obat, baik panas, dingin, basah, atau kering, ditentukan oleh mengetahui jenis penyakit: setelah kualitas penyakit diketahui, obat yang dipilih adalah yang berlawanan kualitasnya. Yang kedua adalah memilih kuantitasnya, dibagi dengan berat dan kualitasnya, yaitu suhu atau dingin. Yang ketiga adalah urutan waktunya {cite:canon-ibn-sina-print-v1 p.268}.
+## Quality, quantity and time
+The first is choosing the drug's quality, hot, cold, moist or dry, found by knowing the kind of disease: once the disease's quality is known, the drug chosen is the one opposed to it in quality. The second is choosing its quantity, divided into reckoning its weight and reckoning its quality, that is, its degree of heat or cold. The third is ordering its time {cite:canon-ibn-sina-print-v1 p.268}.

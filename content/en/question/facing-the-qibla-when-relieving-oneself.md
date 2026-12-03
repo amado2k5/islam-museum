@@ -2,29 +2,29 @@
 id: question/facing-the-qibla-when-relieving-oneself
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/question/facing-the-qibla-when-relieving-oneself.md}
+translators: ["Claude Code (OCR-harvest worker K), claude-opus-5-5, translation from the Arabic, run ocr-harvest-2026-11-04"]
+status: { review: published }
+provenance: { generated_by: "Claude Code (OCR-harvest worker K)", model: claude-opus-5-5, run: ocr-harvest-2026-11-04, source: "Sunan Abi Dawud with Ma'alim al-Sunan, Dar Ibn Hazm 1997 vol. 1 pp. 19–22" }
 ---
-## Ringkasan
-Kontrak [[person/abu-dawud-al-sijistani|Abu Dawood]] dalam [[work/sunan-abi-dawud|Sunnah]] Ayah benci sambutan [[concept/qibla|Qibla]] saat melepaskan diri, diikuti dengan bab tentang konsesi di dalamnya; dan itu digabungkan [[person/abu-sulayman-al-khattabi|Al-Khattabi]] Dalam penjelasannya di antara dua bab, ia menceritakan kedua pendapat di dalamnya. {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 19} {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 21-22}
+## Summary
+In the [[work/sunan-abi-dawud|Sunan]], [[person/abu-dawud-al-sijistani|Abu Dawud]] gives a chapter on the dislike of facing [[concept/qibla|the qibla]] when relieving oneself, followed by a chapter on the permission to do so; in his commentary [[person/abu-sulayman-al-khattabi|al-Khattabi]] brings the two chapters together and relates the two views on them. {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 19} {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 21-22}
 
-## Hadis Larangan
-- [[person/salman-al-farisi|Salman]]: Ia diberitahu, 'Nabi kalian bahkan mengajarkan segalanya.' Beliau berkata: 'Ya, kami melarang kami menghadapi Qibla dengan kotoran atau urin, mencari pembersihan dengan tangan kanan, dan salah satu dari kami menyucikan diri dengan kurang dari tiga batu.' {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 19-20}
-- [[person/abu-hurayra|Abu Huraira]]: "Aku hanya bagi kalian sebagai orang tua yang paling tahu. Ketika salah satu dari kalian datang untuk buang air besar, dia tidak boleh menghadapi kiblah atau berpaling." {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 20} Al-Khattabi mengatakan ini adalah pidato sederhana dan akrab bagi para penerima agar mereka tidak malu untuk bertanya kepadanya, sama seperti seorang anak tidak malu untuk bertanya kepada ayahnya. {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 20}
-- [[person/abu-ayyub-al-ansari|Abu Ayoub]]: "Saat kamu datang ke toilet, jangan hadapi qibla..." Tapi mereka pergi ke timur atau barat," katanya: Jadi kami datang [[place/al-sham|Damaskus]] Kami menemukan toilet yang dibangun sebelum Qibla, jadi kami berpaling dan memohon ampun kepada Tuhan. {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 20-21} Al-Khattabi mengatakan bahwa 'mereka memiliki Timur atau Barat' adalah pesan kepada rakyat Madinah dan kibla mereka atas nama mereka, tetapi siapa pun yang menghadap timur atau barat tidak bangkit atau barat. {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 20}
-- Dalam hadits Ma'qil al-Asadi, 'dua qibla' disebutkan, dan al-Khattabi menjelaskannya sebagai [[building/kaaba|Ka'bah]] و [[place/jerusalem|Yerusalem]], dan mungkin larangan itu karena siapa pun yang menghadapi Yerusalem di Madinah beralih ke Ka'bah, atau sebagai bentuk penghormatan kepada Yerusalem karena itu adalah qibla. {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 21} (Teks hadits ini ada dalam teks survei yang dapat dibaca mesin yang diblurkan; didasarkan pada catatan kaki.) 
+## The reports of prohibition
+- [[person/salman-al-farisi|Salman]]: he was told, "Your Prophet has taught you everything, even how to relieve yourselves!" He said, "Yes: he forbade us to face the qibla when defecating or urinating, to cleanse ourselves with the right hand, or to cleanse ourselves with fewer than three stones." {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 19-20}
+- [[person/abu-hurayra|Abu Hurayra]]: "I am to you like a father teaching you: when one of you goes to relieve himself, let him neither face the qibla nor turn his back to it." {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 20} Al-Khattabi calls this a word of ease and reassurance, so that they would not be shy of asking him, as a child is not shy of asking his father. {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 20}
+- [[person/abu-ayyub-al-ansari|Abu Ayyub]]: "When you go to relieve yourselves, do not face the qibla… but face east or west." He said: we came to [[place/al-sham|Syria]] and found latrines built facing the qibla, and we would turn away from it and ask God's forgiveness. {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 20-21} Al-Khattabi says "face east or west" is addressed to the people of Medina and those whose qibla lies in the same direction; those whose qibla lies east or west do not turn east or west. {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 20}
+- The report of Ma'qil al-Asadi mentions "the two qiblas", which al-Khattabi explains as [[building/kaaba|the Ka'ba]] and [[place/jerusalem|Jerusalem]]; the prohibition may be because whoever faces Jerusalem from Medina turns his back on the Ka'ba, or out of respect for Jerusalem as a former qibla. {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 21} (The text of this report is garbled in the machine-read scan; the footnote has been relied on.)
 
-## Pembicaraan lisensi
-- Marwan Al-Asfar: Saw [[person/abdullah-ibn-umar|Ibn Umar]] Dia meletakkan tunggangannya menghadap qibla, lalu duduk kencing ke arahnya. Dia bertanya, dan berkata: Hanya dilarang di luar angkasa. Jika ada sesuatu antara kamu dan qibla yang menutupimu, maka tidak ada bahaya. {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 21-22}
-- Ibn Umar: Ia naik ke belakang rumah dan melihat Nabi di atas dua batu bata menghadap Yerusalem untuk kebutuhannya. {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 22}
-- [[person/jabir-ibn-abdullah|Jabir bin Abdullah]]: Nabi melarang kami menghadapi Qibla dengan urin, jadi saya melihat dia menghadapinya setahun sebelum dia tertangkap; dan komentator mengutip Al-Tirmidhi berkata: Bagus, aneh. {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 22}
+## The reports of permission
+- Marwan al-Asfar: he saw [[person/abdullah-ibn-umar|Ibn 'Umar]] make his camel kneel facing the qibla and then sit urinating towards it; asked about it, he said, "That was forbidden only in open country; if there is something between you and the qibla that screens you, there is no harm." {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 21-22}
+- Ibn 'Umar: he climbed onto the roof of the house and saw the Prophet on two bricks facing Jerusalem while relieving himself. {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 22}
+- [[person/jabir-ibn-abdullah|Jabir ibn 'Abd Allah]]: the Prophet forbade us to face the qibla when urinating, then I saw him facing it a year before he died; the annotator quotes al-Tirmidhi calling it *hasan gharib*. {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 22}
 
 :::perspectives
-**Ahl al-Sunnah (Maliki dan Shafi'i): Ibn Umar, Al-Sha'bi, Malik, dan Al-Shafi'i, dan Al-Khattabi mendukungnya. ** Larangan berlaku untuk gurun, dan tidak ada bahaya dalam konstruksi; menurut Al-Khattabi, ini "lebih baik karena menggabungkan berbagai laporan dan menggunakannya dalam segala bentuknya." Dalam perjuangannya diceritakan bahwa ruang adalah tempat shalat dan tempat ibadah bagi malaikat, manusia, dan jin, dan orang yang duduk di sana menjadi sasaran mata, yang aman di dalam bangunan. {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 21}
+**Sunni (Maliki and Shafi'i): Ibn 'Umar, al-Sha'bi, Malik and al-Shafi'i, preferred by al-Khattabi.** The prohibition concerns open country; within buildings there is no harm. For al-Khattabi this view "is preferable, because it reconciles the differing reports and uses each of them". The reason given is that open ground is a place of prayer and worship for angels, humans and jinn, where one who sits is exposed to view, which does not apply within buildings. {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 21}
 
-**Ahl al-Sunnah: Abu Ayyub al-Ansari dan Sufyan al-Thawri.** Larangan ini bersifat umum, menyamakan gurun dengan bangunan, sehingga Abu Ayyub menyimpang dari toilet yang dibangun di Levant. Al-Khattabi menganggap pandangan ini sebagai penolakan terhadap beberapa laporan dan penolakan terhadapnya. {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 20-21}
+**Sunni: Abu Ayyub al-Ansari and Sufyan al-Thawri.** The prohibition is general and makes no distinction between open country and buildings; hence Abu Ayyub turned away from the latrines built in Syria. Al-Khattabi considers that this view leaves some of the reports unused and set aside. {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 20-21}
 :::
 
-## Apa yang tidak disebutkan di sini
-Al-Khattabi tidak menyebutkan di sini pernyataan Abu Hanifa dan Ahmad tentang isu ini, maupun rincian antara penerimaan dan mundur; hal ini ditambahkan dari aliran pemikiran mereka.
+## Not covered here
+Al-Khattabi does not give here the views of Abu Hanifa and Ahmad or their distinction between facing and turning one's back; these are to be added from their schools' books.

@@ -1,12 +1,12 @@
 ---
 id: event/fall-of-barcelona-185
 lang: en
-source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/fall-of-barcelona-185.md}
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/event/fall-of-barcelona-185.md}
 ---
 ## Overview
-Al-Maqri menyebutkan bahwa selama kerusuhan antara Al-Hakam ibn Hisham dan pamannya, bangsa Frank menargetkan Barcelona dan mendudukinya pada tahun 185 H. {cite:nafh-tib-maqqari p. 375}
+Al-Maqqari reports that, during the unrest between al-Hakam ibn Hisham and his uncles, the Franks targeted Barcelona and conquered it in 185 H. {cite:nafh-tib-maqqari p. 375}
 
 ## The story
-Pasukan Islam tiba terlambat di daerah tersebut. Al-Hakim mengirim pasukan ini di bawah komando Khadim Abd al-Karim ibn Mughith ke wilayah Galia, di mana mereka menimbulkan kerugian besar pada musuh. Meski begitu, musuh berhasil menempatkan diri di celah sempit di depan mereka, tetapi Al-Hakim mengatur ulang pasukannya, meraih kemenangan, dan mendorong musuh mundur. {cite:nafh-tib-maqqari p. 375}
+The Muslim armies arrived late in the region. Al-Hakam sent these armies, under the command of Chamberlain Abd al-Karim ibn Mughith, to the land of the Galicians, where they inflicted heavy losses on the enemy. However, the enemy managed to take position in the narrow passes before them, but Al-Hakam reorganized his troops, won the victory, and pushed back the enemy. {cite:nafh-tib-maqqari p. 375}

@@ -2,17 +2,17 @@
 id: person/kamal-al-din-ibn-al-sharishi
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/kamal-al-din-ibn-al-sharishi.md}
+translators: ["Claude Code (OCR-harvest worker C), claude-opus-5-5, translation"]
+provenance: { generated_by: "Claude Code (OCR-harvest worker C)", model: claude-opus-5-5, run: ocr-harvest-2026-11-04, source: "source/dar-taarud-salim-v1-1411 PDF pp. 4, 8–10" }
 ---
-## Ringkasan
-Kamal al-Din Ibn al-Shuraishi adalah seorang ulama Damaskus dari sezaman saya [[person/ibn-taymiyya|Ibn Taymiyyah]], dikenal oleh Muhammad Rashad Salem dalam catatan kaki pengantar [[work/dar-taarud-al-aql-wal-naql|Menghindari konflik antara akal dan transmisi]] Ia adalah Sheikh Dar al-Hadith dan Sheikh Nasiri Rabat, lahir pada tahun 653 H dan meninggal pada Shawwal tahun 718 H saat menuju Haji. Dalam biografinya, ia menyebut 'Shadharat al-Dhahab,' 'Al-Durar al-Kaminah,' dan 'Fawat al-Wafayat.' {cite:dar-taarud-salim-v1-1411 p. 8}
+## Summary
+Kamal al-Din Ibn al-Sharishi was a Damascene scholar and contemporary of [[person/ibn-taymiyya|Ibn Taymiyya]]. Muhammad Rashad Salim, in a note to his introduction to [[work/dar-taarud-al-aql-wal-naql|Dar' Ta'arud al-'Aql wa'l-Naql]], identifies him as shaykh of the Dar al-Hadith and of the Ribat al-Nasiri, born in 653 AH and died in Shawwal 718 AH on his way to the pilgrimage, referring for his biography to *Shadharat al-Dhahab*, *al-Durar al-Kamina* and *Fawat al-Wafayat*. {cite:dar-taarud-salim-v1-1411 p. 8}
 
-## Posisinya di Damaskus
-Peneliti melaporkan dari Ibn Kathir bahwa Ibn al-Shurayshi mengambil posisi pengawas di Safar tahun 703 H. [[building/umayyad-mosque|Masjid Umayyah]] Kemudian ia mengundurkan diri di Rajab pada tahun yang sama, dan ketika Al-Afram, wakil kesultanan, [[place/damascus|Damaskus]] Ia diangkat sebagai Sekolah Ilmu Luar Shami dan Rumah Hadis "atas arahan Sheikh Taqi al-Din ibn Taymiyyah." {cite:dar-taarud-salim-v1-1411 p. 9} Dilaporkan juga bahwa ia meninggalkan badan Bayt al-Mal pada tahun 708 H dan menolak kembali ke sana, tetap terisolasi hingga hari Ashura pada 709 H, setelah itu ia memperbarui tradisinya di negara baru. {cite:dar-taarud-salim-v1-1411 p. 10}
+## Offices in Damascus
+The editor quotes Ibn Kathir that Ibn al-Sharishi became superintendent of the [[building/umayyad-mosque|Umayyad Mosque]] in Safar 703 AH and resigned in Rajab of the same year, and that when al-Afram, the sultan's deputy, came to [[place/damascus|Damascus]], the Shamiyya Barraniyya college and the Dar al-Hadith were assigned to him "on the advice of Shaykh Taqi al-Din Ibn Taymiyya". {cite:dar-taarud-salim-v1-1411 p. 9} He also quotes him that in 708 AH Ibn al-Sharishi resigned as agent of the treasury and refused to return, remaining out of office until Ashura of 709 AH, when his appointment was renewed under the new regime. {cite:dar-taarud-salim-v1-1411 p. 10}
 
-## Tanggapannya terhadap pencegahan konflik
-Editor mengutip Ibn Abd al-Hadi dalam 'Al-'Uqud al-Durriyyah' bahwa Ibn Taymiyyah memiliki 'sebuah buku dalam sebuah volume di mana ia menanggapi apa yang dibawa Kamal al-Din ibn al-Sharishi ke dalam buku ini,' yang berarti untuk mencegah konflik. {cite:dar-taarud-salim-v1-1411 p. 4} Editor menganggap kematian Ibn al-Shurayshi pada Shawwal 718 H sebagai tanggal tertinggi untuk penyusunan Dar' al-Ta'arud, dan menyarankan bahwa Ibn al-Shurayshi menulis penolakannya di Damaskus setelah Ibn Taymiyyah kembali ke sana. {cite:dar-taarud-salim-v1-1411 p. 8} {cite:dar-taarud-salim-v1-1411 p. 10}
+## His reply to the Dar'
+The editor quotes Ibn Abd al-Hadi in *al-'Uqud al-Durriyya* that Ibn Taymiyya had "a book of about a volume in which he answered what Kamal al-Din Ibn al-Sharishi raised against this book", that is, the Dar'. {cite:dar-taarud-salim-v1-1411 p. 4} The editor takes Ibn al-Sharishi's death in Shawwal 718 AH as the latest possible date for the Dar', and judges that Ibn al-Sharishi wrote his reply in Damascus after Ibn Taymiyya's return there. {cite:dar-taarud-salim-v1-1411 p. 8} {cite:dar-taarud-salim-v1-1411 p. 10}
 
-## Catatan
-Teks tanggapannya atau namanya tidak diketahui dari sumber-sumber ini; jangan disamakan dengan [[person/al-sharishi|Al-Shuraishi]] Sharh al-Maqamat (wafat 685 H).
+## Note
+These sources give neither the text nor the title of his reply. He is not to be confused with [[person/al-sharishi|al-Sharishi]], the commentator on the Maqamat (d. 685 AH).

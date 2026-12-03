@@ -2,13 +2,12 @@
 id: person/ubayda-ibn-amr-al-salmani
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ubayda-ibn-amr-al-salmani.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Abu Muslim, yang juga disebut sebagai Abu Amr, Ubaidah ibn Amr al-Salmani, al-Murad al-Hamdani, seorang ahli hukum Kufan {cite:tabaqat-fuqaha-abbas-1981 p.43}.
+Abu Muslim, also said to be Abu Amr, Ubayda ibn Amr al-Salmani al-Muradi al-Hamdani, a Kufan jurist {cite:tabaqat-fuqaha-abbas-1981 p.43}.
 
-## Islam dan Pendidikan
-Al-Shirazi menceritakan bahwa ia memeluk Islam dua tahun sebelum wafatnya Nabi tanpa melihatnya, dan bahwa ia meninggal pada tahun 72 H. Dinawayatkan dari Abu Ishaq bahwa tidak ada seorang pun di Kufa yang lebih memahami warisan (al-Faraid) selain dirinya dan al-Harith al-Awar {cite:tabaqat-fuqaha-abbas-1981 p.43}.
+## Islam and learning
+al-Shirazi reports that he embraced Islam two years before the Prophet's death without having seen him, and that he died in the year 72 AH. He transmits from Abu Ishaq that there was no one in Kufa more knowledgeable of inheritance (al-fara'id) than him and al-Harith al-A'war {cite:tabaqat-fuqaha-abbas-1981 p.43}.
 
-Buku ini menganggapnya sebagai salah satu teman-temannya [[person/abdullah-ibn-masud|Abdullah bin Masoud]]. Laporan tentang transformasinya dua tahun sebelum kematian Nabi memerlukan sumber tambahan. Di pinggiran Ibn Sa'd, terdapat seseorang bernama Ubaydah ibn Qays {cite:tabaqat-fuqaha-abbas-1981}.
+The book counts him among the companions of [[person/abdullah-ibn-masud|Abd Allah ibn Mas'ud]]. The report of his conversion two years before the Prophet's death needs an additional source. In the margin of Ibn Sa'd he is called Ubayda ibn Qays {cite:tabaqat-fuqaha-abbas-1981}.

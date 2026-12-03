@@ -2,22 +2,21 @@
 id: person/nasser-al-qatami
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/nasser-al-qatami.md}
+translators: []
 ---
 
-# Nasser Al, Qatami
+# Nasser Al-Qatami
 
 ## Summary
 
-Nasser bin Ali Al-Qatami (lahir 1400 H / 1980 M) adalah seorang pembaca Al-Qur'an dan penulis, imam, serta pengkhotbah Masjid Abdullah bin Nasser Al-Muhaini di Riyadh, yang meraih ketenaran di kawasan Teluk dan dunia Arab. {cite:wikipedia-nasser-al-qatami-ar}{cite:wikipedia-nasser-al-qatami-ur}
+Nasser ibn Ali Al-Qatami (born 1400 AH / 1980 CE) is a Saudi Qur'an reciter and author, imam and khatib of the Abdullah ibn Nasser Al-Muhaini Mosque in Riyadh, known across the Gulf and the Arab world. {cite:wikipedia-nasser-al-qatami-ar}{cite:wikipedia-nasser-al-qatami-ur}
 
-## Immamate dan Pendidikannya
+## Imamate and teaching
 
-Ia mulai memimpin shalat di masjid pada usia empat belas tahun dan memimpin beberapa masjid berturut-turut di Riyadh, termasuk Masjid Al-Salam, Masjid Al-Qurai, Masjid Al-Faris di lingkungan Shubra, Masjid Putri Latifa bint Sultan, Masjid Raja Abdullah bin Abdulaziz di lingkungan Al-Rahmaniyah, dan yang terbaru Masjid Abdullah bin Nasser Al-Muhaini di lingkungan Al-Arid. Ia memiliki gelar sarjana dalam studi Islam dan gelar magister dalam studi Al-Quran. {cite:wikipedia-nasser-al-qatami-ar}{cite:wikipedia-nasser-al-qatami-ur}
+He began leading prayer at the age of fourteen and went on to serve as imam of a succession of Riyadh mosques — among them the Al-Salam, Al-Quraini and Al-Fares mosques in Shubra, the Princess Latifa bint Sultan Mosque and the King Abdullah ibn Abd al-Aziz Mosque in Al-Rahmaniyya, and finally the Abdullah ibn Nasser Al-Muhaini Mosque in Al-Arid. He holds a bachelor's degree in Islamic studies and pursued a master's in Qur'anic studies. {cite:wikipedia-nasser-al-qatami-ar}{cite:wikipedia-nasser-al-qatami-ur}
 
-Ia memimpin Departemen Pengembangan Sumber Daya di Northern Ring Road Center yang berafiliasi dengan Charitable Association for Quran Memorization di Riyadh, berpartisipasi dalam ujian untuk siswa di pusat hafalan asosiasi, serta mengawasi dan mengajar lingkaran hafalan Quran selama lebih dari sebelas tahun. Ia pernah diundang oleh Kuwait, UEA, Bahrain, Qatar, dan Yordania selama Ramadan untuk memimpin shalat Taraweeh dan melakukan tur misionaris atas undangan Kementerian Awqaf dan Urusan Islam di negara-negara tersebut. {cite:wikipedia-nasser-al-qatami-ar}
+He headed the resource-development department of the Northern Ring Road centre of Riyadh's Charitable Society for Qur'an Memorisation, examined students at its memorisation centres, and supervised and taught memorisation circles for more than eleven years. Invited by the awqaf ministries of Kuwait, the Emirates, Bahrain, Qatar and Jordan, he led Ramadan Tarawih prayers and made preaching tours in those countries. {cite:wikipedia-nasser-al-qatami-ar}
 
-## Karya dan Tulisannya
+## Writings and recordings
 
-Ia menerbitkan lebih dari dua puluh edisi audio dalam bentuk pembacaan. Di antara karya-karyanya adalah: "Dua Puluh Ta kepada Taabbur al-Qur'an" (2017), "Empat Puluh Yang Ber-Qur'an" dan komentarnya, "Harta Karun Berharga dari Refleksi Ulama Ibn Uthaymeen," dan "Shifa'." Ia mengedit buku "Kashf al-Ma'ani fi al-Mutashabah al-Mathani" karya Badr al-Din ibn Jama'ah, yang diperkenalkan oleh Ali al-Hudhaifi. {cite:wikipedia-nasser-al-qatami-ar}{cite:wikipedia-nasser-al-qatami-ur}{cite:wikidata-nasser-al-qatami}
+More than twenty audio releases of his recitation have appeared. His books include Al-Ta'at al-Ishrun li-Tadabbur al-Qur'an (The Twenty Ta's for Contemplating the Qur'an, 2017), Al-Arba'un al-Qur'aniyya (The Qur'anic Forty) and its commentary, Al-Kanz al-Thamin drawn from the contemplations of Ibn Uthaymin, and Shifa'; he also prepared an edition of Badr al-Din ibn Jama'a's Kashf al-Ma'ani fi al-Mutashabih al-Mathani, introduced by Ali al-Hudhaify. {cite:wikipedia-nasser-al-qatami-ar}{cite:wikipedia-nasser-al-qatami-ur}{cite:wikidata-nasser-al-qatami}

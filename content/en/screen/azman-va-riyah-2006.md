@@ -2,11 +2,10 @@
 id: screen/azman-va-riyah-2006
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/screen/azman-va-riyah-2006.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-"Waktu dan Angin" adalah film tentang kehidupan Islam kontemporer, dirilis pada tahun 2006, diproduksi di Turki, dan disutradarai oleh [[person/reha-erdem|Riha Irdem]]. Salah satu penampil paling menonjol di dalamnya [[person/taner-birsel|Tanner Percel]], [[person/koksal-engur|Tidak ada apa-apa]], [[person/sevinc-erbulak|Sifink Erbolak]], [[person/selma-ergec|Salma Erjić]] و [[person/elit-i-scan|Elite Ishgan]]. Film Turki yang disutradarai oleh Ryha Erdem tentang tiga anak di sebuah desa Anatolia yang hari mereka diatur selama lima waktu doa; salah satu film terindah tentang ritme ibadah dalam kehidupan pedesaan. {cite:wikidata} {cite:imdb}
+"Times and Winds" is a film about contemporary Muslim life, released in 2006, produced in Turkey, directed by [[person/reha-erdem|Reha Erdem]]. Its leading performers include [[person/taner-birsel|Taner Birsel]], [[person/koksal-engur|None]], [[person/sevinc-erbulak|Sevinc Erbulak]], [[person/selma-ergec|Selma Ergeç]] and [[person/elit-i-scan|Elit Işcan]]. A Turkish film by Reha Erdem about three children in an Anatolian village whose day is organised by the times of the five prayers; one of the most beautiful films on the rhythm of worship in rural life. {cite:wikidata} {cite:imdb}
 
 ## Context and reception
-Karya tersebut tercantum dalam indeks ruang ujian beserta data dan tautan eksternalnya.
+The work is listed in the screening room index with its data and external links.

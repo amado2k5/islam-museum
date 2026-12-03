@@ -2,11 +2,10 @@
 id: concept/zij-sabi-moon-eclipse-fall-and-stay-times
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/zij-sabi-moon-eclipse-fall-and-stay-times.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Konversi menit menjadi jam
-Menit musim gugur dibagi dengan gerakan jam bulan untuk menentukan jam musim gugur. Mengurangi jam-jam ini dari tengah gerhana menghasilkan waktu mulai, dan menjumlahkannya menghasilkan waktu akhir gerhana. Ketika ada jeda, jamnya dijumlahkan atau diambil dari angka yang sama untuk menentukan awal dan akhir gerhana total. {cite:zij-sabi-nallino-byblion pp.152-153}
+## Turning the minutes into hours
+The minutes of fall are divided by the Moon's hourly motion to give the hours of fall. Subtracting these from the hours of mid-eclipse gives the time of the beginning, and adding them gives the time of the end of the eclipse. Where there is a stay, its hours are added to or taken from the same figures to fix the beginning and end of totality. {cite:zij-sabi-nallino-byblion pp.152-153}
 
-## Efek Waktu Gerak
-Teks menunjukkan bahwa waktu-waktu ini umumnya diberikan, dengan lintang bulan berubah antara awal dan tengah gerhana dan kembali antara pertengahan akhir. Oleh karena itu, waktu-waktu ini dikoreksi dengan mengubah lintang, yang dilakukan dengan mengulang perhitungan. {cite:zij-sabi-nallino-byblion pp.152-153}
+## The effect of the time of motion
+The text notes that these times are given in general terms, since the Moon's latitude changes between the start and the middle of the eclipse and again between the middle and the end. The times are therefore corrected by the change in latitude, which is done by repeating the calculation. {cite:zij-sabi-nallino-byblion pp.152-153}

@@ -2,12 +2,12 @@
 id: person/muhammad-ibn-ulayyan-al-nasawi
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-status: {review: draft}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/muhammad-ibn-ulayyan-al-nasawi.md}
+translators: ["Claude Code, claude-fable-5-2, translation"]
+status: { review: draft }
+provenance: { generated_by: "Claude Code", model: claude-fable-5-2, run: microsd-books-b17, source: "حلية الأولياء (دار الكتب العلمية 1988) 10/376" }
 ---
-## Ringkasan
-Muhammad bin Ali Al-Nasawi, dikenal sebagai Muhammad bin Alyan. Biografi Beliau [[person/abu-nuaym-al-asbahani-ahmad|Abu Naeem]] Pada akhir bagian kesepuluh dari "[[work/hilyat-al-awliya|Ornamen para santo]]" (Biografi 649) Di antara para mistikus yang mengatakan ia hidup sepanjang hari-hari mereka, menggambarkannya sebagai seseorang yang sangat ambisius dan memiliki mukjizat yang tampak. Biografinya singkat, tanpa sheikh atau sejarah, dan semuanya diceritakan [[person/al-sulami|damai]] Melalui dirinya. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/376}
+## Summary
+Muhammad ibn Ali al-Nasawi was known as Muhammad ibn Ulayyan. [[person/abu-nuaym-al-asbahani-ahmad|Abu Nu'aym]] gives him notice 649 near the end of the tenth volume of [[work/hilyat-al-awliya|Hilyat al-Awliya]], among the gnostics whose days he says he reached, and describes him as a man of high aspiration and manifest marvels. The notice is short. It names no teachers and gives no date, and everything in it is related by [[person/al-sulami|al-Sulami]] through one intermediary. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/376}
 
-## Dari kata-katanya
-Dia mengatakan bahwa asketisme di dunia ini adalah kunci keinginan untuk akhirat. Dia mengatakan bahwa ayat-ayat dan kehormatan para santo adalah kepuasan mereka terhadap apa yang tidak disukai orang biasa dari aliran apa yang mungkin. Dia mendefinisikan kesatria sebagai melestarikan agama, menjaga jiwa, menjaga kesucian orang beriman, dan bersikap murah hati terhadap apa yang ada. Dia biasa berkata: Bagaimana mungkin kamu tidak mencintai seseorang yang kebenarannya tidak pernah berhenti dalam sekejap mata, dan bagaimana kamu bisa mengaku mencintai seseorang yang cintanya tidak cocok bahkan sekejap mata? {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/376}
+## Sayings
+He said that renouncing this world is the key to desiring the next. He said that the signs and marvels of God's friends are their contentment with what ordinary people resent in the course of destiny. He defined manly virtue as guarding one's religion, protecting one's self, respecting what is inviolable for the believers, and being generous with what one has. He used to say: how can you not love One whose kindness never leaves you for the blink of an eye, and how can you claim to love One with whom you do not agree for the blink of an eye? {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/376}

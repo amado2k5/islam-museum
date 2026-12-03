@@ -2,15 +2,14 @@
 id: person/mulabbid-ibn-harmala-al-shaybani
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/mulabbid-ibn-harmala-al-shaybani.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
 ## Overview
-Mulb ibn Harmala al-Shaybani, pemimpin Kharijit di Semenanjung Arab. Ia naik ke kekhalifahan al-Mansur pada tahun 137 H dan tewas pada 138 H. {cite:duha-islam p. 951}
+Mulabbid ibn Harmala al-Shaybani, leader of the Kharijites in al-Jazira. He rose in the caliphate of al-Mansur in 137 AH, and was killed in 138 AH. {cite:duha-islam p. 951}
 
-## Kenaikannya
-Sumber tersebut mengatakan bahwa al-Mansur mengirim Yazid ibn Hatim al-Muhallabi melawannya, dan Malbid mengalahkannya. Al-Mansur terus mengirim komandan demi komandan, dan Malbid terus mengalahkan mereka. {cite:duha-islam p. 951}
+## His rising
+The source says that al-Mansur sent Yazid ibn Hatim al-Muhallabi against him, and Mulabbid defeated him. Al-Mansur kept sending commander after commander, and Mulabbid kept defeating them. {cite:duha-islam p. 951}
 
-## Kematiannya
-Al-Mansur akhirnya mengirim Khazim ibn Khuzaymah melawannya bersama sekitar delapan ratus ribu orang dari Marw al-Rawd, menurut sumber tersebut. Mereka bertempur lama, lalu Khazim memerintahkan rekan-rekannya untuk menembakkan panah ke arah mereka. Mereka menembak Malbid, dan banyak yang tewas bersamanya pada tahun 138 H. {cite:duha-islam p. 951}
+## His death
+Al-Mansur at last sent Khazim ibn Khuzayma against him with about eight hundred thousand men of Marw al-Rudh, according to the source. They fought at length, and then Khazim ordered his companions to shoot them with arrows. They shot Mulabbid, and many were killed with him in 138 AH. {cite:duha-islam p. 951}

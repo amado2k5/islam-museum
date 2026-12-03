@@ -2,14 +2,13 @@
 id: event/mecca-medina-war-601
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/mecca-medina-war-601.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Pada tahun 601 H, perang pecah antara Emir Mekah, [[person/qatada-ibn-idris-al-alawi|Qatadah Al-Husseini]], dan Emir Madinah, [[person/salim-ibn-qasim|Salim bin Qasim Al-Husseini]], masing-masing dengan kekuatan besar. {cite:kamil-ibn-al-athir p. 245}
+In 601 AH a war broke out between the amir of Mecca, [[person/qatada-ibn-idris-al-alawi|Qatada al-Husayni]], and the amir of Medina, [[person/salim-ibn-qasim|Salim ibn Qasim al-Husayni]], each with a large force. {cite:kamil-ibn-al-athir p. 245}
 
-## Perjalanan menuju kota
-Para pemimpin berangkat ke [[place/medina|Kota]] untuk mengepung dan merebutnya. Sulaym menemuinya di Dhu al-Hulayfah, setelah mengunjungi kamar Nabi, di mana ia berdoa dan berdoa. Ia mengalahkan al-Qatadah, mengikuti Sulaym ke Mekah, dan mengepungnya di sana. {cite:kamil-ibn-al-athir p. 245}
+## The march on Medina
+Qatada set out for [[place/medina|Medina]] to besiege it and take it. Salim met him at Dhu al-Hulayfa, after visiting the Prophet's chamber, where he prayed and made supplication. Qatada was defeated, and Salim followed him to Mecca and besieged him there. {cite:kamil-ibn-al-athir p. 245}
 
-## Kudeta
-Ibn al-Athir menceritakan bahwa al-Qatadah mengirim surat kepada para komandan bersama Sulaym dan membalikkan mereka melawannya. Mereka berdiri di sisinya dan bersekutu dengannya. Sulaym kembali ke Madinah, dan posisi al-Qatadah kembali diperkuat. {cite:kamil-ibn-al-athir p. 245}
+## The reversal
+Ibn al-Athir relates that Qatada sent to the commanders with Salim and turned them against him. They sided with him and made an alliance with him. Salim returned to Medina, and Qatada's position became strong again. {cite:kamil-ibn-al-athir p. 245}

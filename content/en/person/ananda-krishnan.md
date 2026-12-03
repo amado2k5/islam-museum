@@ -2,21 +2,20 @@
 id: person/ananda-krishnan
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ananda-krishnan.md}
+translators: []
 ---
 
 ## Summary
 
-Ananda Krishnan (1 April 1938 – 28 November 2024) adalah seorang pengusaha Malaysia, pendiri Grup Osaha Tegas, yang sejak awal kariernya di bidang konsultasi dan minyak membangun salah satu kerajaan telekomunikasi dan media terbesar di Asia Tenggara — satelit Maxis, Astro, dan Mesat — dan pada saat kematiannya, ia adalah orang terkaya ketiga di Malaysia {cite:wikipedia-ananda-krishnan-en} {cite:wikidata-ananda-krishnan}.
+Ananda Krishnan (1 April 1938 – 28 November 2024) was a Malaysian entrepreneur, founder of the Usaha Tegas group, who built one of Southeast Asia's great telecommunications and media empires — Maxis, Astro and the MEASAT satellites — from consultancy and oil beginnings, and was at his death Malaysia's third-richest man {cite:wikipedia-ananda-krishnan-en} {cite:wikidata-ananda-krishnan}.
 
-## Kehidupannya
+## Life
 
-Krishnan lahir pada 1 April 1938 di Brickfields, Kuala Lumpur, dari orang tua Tamil. Ia menempuh pendidikan di Vivekananda Tamil School dan Victoria Institute, kemudian di University of Melbourne, sebelum meraih gelar MBA dari Harvard Business School pada tahun 1964. Ia mendirikan firma konsultasi MAI Holdings, lalu melalui perusahaan induk Osaha Tegas beralih ke bidang konsultasi perdagangan minyak dan perjudian sebelum proyek-proyek yang membuat namanya terkenal. Ia meninggal karena sebab alami pada 28 November 2024 di Pegunungan Alpen Swiss pada usia 86 tahun {cite:wikipedia-ananda-krishnan-en} {cite:wikidata-ananda-krishnan}. Dua teks independen membuktikan agamanya sendiri: artikel bahasa Inggris menyatakan bahwa ia adalah pengikut Buddhisme, dan artikel Tamil menyatakan hal ini dengan kata-katanya sendiri; fakta bahwa satu-satunya putranya adalah biksu Buddha Theravadhya adalah latar belakang keluarga yang tidak didukung oleh catatan {cite:wikipedia-ananda-krishnan-en} {cite:wikipedia-ananda-krishnan-ta}.
+Krishnan was born on 1 April 1938 at Brickfields, Kuala Lumpur, to Tamil parents, and was educated at Vivekananda Tamil School and Victoria Institution, then at the University of Melbourne, before taking an MBA at Harvard Business School, graduating in 1964. He founded the consultancy MAI Holdings and then, through Usaha Tegas, his holding company, moved into oil trading and gambling consultancy before the ventures that made his name. He died of natural causes on 28 November 2024 in the Swiss Alps, aged 86 {cite:wikipedia-ananda-krishnan-en} {cite:wikidata-ananda-krishnan}. Two independent texts attest his faith for the man himself: the English article states that he was a follower of Buddhism, and the Tamil article states it in its own wording; his son's vocation as a Theravada Buddhist monk is family background and is not what the record rests on {cite:wikipedia-ananda-krishnan-en} {cite:wikipedia-ananda-krishnan-ta}.
 
-## Karya-karyanya
+## Work
 
-Pada tahun 1996, Krishnan meluncurkan layanan Astro, televisi satelit langsung pertama untuk rumah-rumah di Malaysia, membangun jaringan seluler Maxis menjadi salah satu operator terbesar di negara ini, dan meluncurkan satelit Misat ke orbit; minatnya meluas ke properti, pembangkit listrik, dan hiburan. Ia dikenal karena sikap kuat dalam sorotan, dan melalui UKI Foundation, ia berkontribusi pada pendidikan dan berbagai tujuan lainnya {cite:wikipedia-ananda-krishnan-en}.
+Krishnan launched Malaysia's first direct-to-home satellite television service, Astro, in 1996, built the Maxis mobile network into one of the country's largest operators, and put the MEASAT satellites into orbit; his interests also ran to property, power generation and entertainment. He was known for shunning publicity, and gave through the Yu Cai Foundation to education and other causes {cite:wikipedia-ananda-krishnan-en}.
 
 ## Sources
 

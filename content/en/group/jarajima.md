@@ -2,19 +2,18 @@
 id: group/jarajima
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/group/jarajima.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Al-Jarajmeh adalah sebuah komunitas dari kota Al-Jarajoma ([[place/jurjuma|Al-Jarjouma]]) di Gunung Lakam antara Pias dan Buqa. Mereka berada di bawah kekuasaan Romawi penguin Antiokhia. {cite:futuh-buldan-maarif-1407}
+## Overview
+The Jarajima are a community from the town of Jurjuma ([[place/jurjuma|Jurjuma]]) on the Lukkam mountain between Bayas and Buqa. In the Roman period they were subject to the patriarch of Antioch. {cite:futuh-buldan-maarif-1407}
 
-## Rekonsiliasi
-Muslim mendamaikan mereka dengan syarat mereka menjadi pembantu, pelindung, dan pendukung, tanpa pajak, dan akan memberi kompensasi kepada yang terbunuh. Pedagang, tentara bayaran, dan Nabatean memasuki perdamaian mereka, sehingga mereka disebut Rawadees. {cite:futuh-buldan-maarif-1407} lihat [[event/treaty-with-jarajima|Perjanjian dengan Jarjammeh]].
+## The treaty
+The Muslims made peace with them on condition that they be helpers, informants and garrison guards, without poll tax, and that they be given a share of the spoils of those they killed. Merchants, hired workers and the Nabateans entered into their treaty, and so they were called the Rawadif. {cite:futuh-buldan-maarif-1407} See [[event/treaty-with-jarajima|the agreement with the Jarajima]].
 
-## Pada era Al-Walid
-Al-Baladhuri menceritakan bahwa Abd al-Malik ibn Marwan mempercayai mereka setelah pemberontakan Ibn al-Zubayr. Kemudian al-Walid menaklukkan kota mereka pada tahun 88 H, dengan syarat mereka menetap di mana pun di Levant, dan mereka akan memiliki delapan dinar per orang serta makanan keluarga berupa gandum dan minyak. Mereka tidak dihalangi meninggalkan agama Kristen, dan mereka mengenakan pakaian Muslim, dan tidak ada jizya pada mereka maupun pada anak-anak atau wanita mereka. Mereka melakukan serangan bersama Muslim, dan dari perdagangan mereka apa yang diambil dari Muslim. {cite:futuh-buldan-maarif-1407}
+## In the time of al-Walid
+Al-Baladhuri reports that Abd al-Malik ibn Marwan secured their loyalty after the strife of Ibn al-Zubayr. Then al-Walid opened their city for them in the year 88 AH, on condition that they might settle wherever they chose in Syria, that each man receive eight dinars and food for his dependants of wheat and oil. They were not forced to leave Christianity, they wore the clothing of the Muslims, and there was no poll tax on them or on their children and women. They fought with the Muslims, and what was taken from their trade was what was taken from the Muslims. {cite:futuh-buldan-maarif-1407}
 
-Al-Walid menghancurkan kota mereka, menempatkan mereka di Gunung Al-Mawar, Sanh Al-Lulun, dan jauh di Tizin, dan beberapa dari mereka pergi ke Homs. {cite:futuh-buldan-maarif-1407}
+Al-Walid destroyed their town and settled them on the mountain of al-Mawar, the Sanh al-Lulun and the depths of Tizin, and some of them went to Homs. {cite:futuh-buldan-maarif-1407}
 
-## Jizya Setelah Itu
-Beberapa gubernur di Antiokhia mewajibkan mereka membayar jizya (jizya al-'us), sehingga mereka membawa masalah ini ke al-Wathiq, yang kemudian membebaskannya dari mereka. Kemudian al-Mutawakkil memerintahkan agar jizya itu diambil dari mereka beserta menyediakan makanan bagi mereka, karena mereka termasuk di antara mereka yang mencari bantuan di al-Masalih. {cite:futuh-buldan-maarif-1407}
+## The poll tax afterwards
+Some of the agents in Antioch imposed the head tax on them. They appealed to al-Wathiq, who waived it for them. Then al-Mutawakkil ordered it collected from them again, with their allowances continued, because they were among those used for garrison duty. {cite:futuh-buldan-maarif-1407}

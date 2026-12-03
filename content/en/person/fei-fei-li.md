@@ -2,20 +2,19 @@
 id: person/fei-fei-li
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/fei-fei-li.md}
+translators: []
 ---
-# Vi-Fi Li
+# Fei-Fei Li
 
-Fei-Fei Li (李飞飞, lahir 3 Juli 1976) adalah seorang ilmuwan komputer Amerika keturunan Tionghoa, profesor di Universitas Stanford, dan salah satu peneliti terkemuka dalam bidang visi komputer dan kecerdasan buatan. Ia lahir di Beijing dan dibesarkan di Chengdu, kemudian berimigrasi ke Amerika Serikat saat remaja, belajar di Princeton, dan meraih gelar PhD dari California Institute of Technology (Caltech). {cite:wikipedia-fei-fei-li-en} {cite:wikipedia-fei-fei-li-ar} {cite:wikidata-fei-fei-li}
+Fei-Fei Li (李飞飞; born 3 July 1976) is a Chinese-American computer scientist, a professor at Stanford University and one of the leading researchers in computer vision and artificial intelligence. Born in Beijing and raised in Chengdu, she emigrated to the United States as a teenager, studied at Princeton and earned her doctorate at the California Institute of Technology (Caltech). {cite:wikipedia-fei-fei-li-en} {cite:wikipedia-fei-fei-li-ar} {cite:wikidata-fei-fei-li}
 
-## ImageNet dan Stanford
+## ImageNet and Stanford
 
-Lee dikenal karena menciptakan basis data ImageNet dan pesaingnya, yang memungkinkan kemajuan pesat dalam pembelajaran mendalam dan visi komputer pada dekade kedua abad ke-21. Dia adalah profesor ilmu komputer di Stanford, ikut mendirikan Stanford Institute for Human-Centered Artificial Intelligence (HAI), dan mendirikan organisasi nirlaba AI4ALL yang bekerja untuk meningkatkan keberagaman dalam kecerdasan buatan. Pada tahun 2024, dia mendirikan World Labs, sebuah perusahaan yang mengkhususkan diri pada kecerdasan spasial. Dia pernah menjadi anggota National Academy of Engineering, National Academy of Medicine, dan American Academy of Arts and Sciences. {cite:wikipedia-fei-fei-li-en} {cite:wikipedia-fei-fei-li-ur}
+Li is best known for creating the ImageNet dataset and its associated challenge, which enabled the rapid advances in deep learning and computer vision in the 2010s. A professor of computer science at Stanford, she co-founded the Stanford Institute for Human-Centered Artificial Intelligence (HAI) and co-founded AI4ALL, a nonprofit working to increase diversity in artificial intelligence. In 2024 she founded World Labs, a company working on "spatial intelligence". She has been elected to the National Academy of Engineering, the National Academy of Medicine and the American Academy of Arts and Sciences. {cite:wikipedia-fei-fei-li-en} {cite:wikipedia-fei-fei-li-ur}
 
-## Agama
+## Religion
 
-Imannya tercatat sebagai 'tidak diketahui' berdasarkan ketidakhadiran: baik teks artikel dalam edisi bahasa Inggris, Arab, maupun Urdu tidak menyebut agama atau afiliasinya, kotak info-nya tidak memuat bidang agama, dan elemen Wikidata-nya sama sekali tidak bernilai bagi agama. Satu-satunya kata yang terkait dengan agama dalam artikel bahasa Inggris adalah judul jurnalistiknya 'Godmother of AI,' sebuah judul kiasan yang menggambarkan statusnya di bidangnya, bukan kesaksian atas kepercayaan. Asal-usul Tionghoanya berasal dari latar belakang keluarga yang tidak dihitung sebagai sertifikat, sehingga tidak ada nilai yang tercatat. {cite:wikipedia-fei-fei-li-en} {cite:wikipedia-fei-fei-li-ar} {cite:wikipedia-fei-fei-li-ur} {cite:wikidata-fei-fei-li}
+Her faith is recorded as unknown, in the absence configuration: no article text in the English, Arabic or Urdu edition names any religion or affiliation for her, no infobox carries a religion field, and her Wikidata item carries no religion claim at all. The only religion-adjacent word in the English article is the journalistic nickname "Godmother of AI", a metaphor about her standing in her field, not an attestation of belief. Her Chinese origin is family background, never an attestation, so no value is recorded. {cite:wikipedia-fei-fei-li-en} {cite:wikipedia-fei-fei-li-ar} {cite:wikipedia-fei-fei-li-ur} {cite:wikidata-fei-fei-li}
 
 ## Sources
 - The defined source entities cited above, recorded in `data/source/`.

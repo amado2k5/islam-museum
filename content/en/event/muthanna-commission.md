@@ -2,18 +2,17 @@
 id: event/muthanna-commission
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/muthanna-commission.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Al-Baladhuri menceritakan bahwa [[person/al-muthanna-ibn-haritha|Al-Muthanna bin Haritha Al-Shaybani]] Dia dulu memberontak terhadap pria kulit hitam dari bangsanya, dan dia belajar [[person/abu-bakr|Aba Bakr]] Jadi dia bertanya tentang itu. {cite:futuh-buldan-maarif-1407}
+## Overview
+Al-Baladhuri relates that [[person/al-muthanna-ibn-haritha|al-Muthanna ibn Haritha al-Shaybani]] used to raid the Sawad with men of his tribe, and his news reached [[person/abu-bakr|Abu Bakr]], who asked about him. {cite:futuh-buldan-maarif-1407}
 
-## Pengantar Al-Muthanna
-Arafah [[person/qays-ibn-asim|Qais bin Asim Al-Manqari]] Abu Bakr mengatakan bahwa ia adalah pria yang tidak malas maupun berasal dari garis keturunan yang tidak diketahui. {cite:futuh-buldan-maarif-1407}
+## Introducing al-Muthanna
+[[person/qays-ibn-asim|Qays ibn Asim al-Minqari]] told Abu Bakr that he was a man of no obscure fame and no unknown lineage. {cite:futuh-buldan-maarif-1407}
 
-## Perjanjian
-Al-Muthanna datang kepada Abu Bakr dan meminta untuk diangkat sebagai pengganti kaumnya yang telah memeluk Islam untuk melawan Persia. Abu Bakr menulis perjanjian kepadanya mengenai hal ini, sehingga ia melakukan perjalanan sampai Khafan menetap dan mengundang kaumnya ke Islam, dan mereka memeluk Islam. {cite:futuh-buldan-maarif-1407}
+## The commission
+Al-Muthanna came to Abu Bakr and asked to be put in charge of those among his people who had accepted Islam, to fight the Persians. Abu Bakr wrote him a commission to that effect, and he marched until he camped at Khafan and called his people to Islam, and they accepted it. {cite:futuh-buldan-maarif-1407}
 
-Setelah itu, Abu Bakr menulis surat kepada Khalid ibn al-Walid memerintahkannya untuk berbaris ke Irak, dan ia menulis kepada al-Muthanna menginstruksikan agar ia mendengarkan dan patuh. Al-Baladhuri menyebutkan bahwa Abu Bakr mengarahkan Khalid dari [[place/medina|Kota]], dan pendapat lain berbeda dalam hal ini. {cite:futuh-buldan-maarif-1407}
+Afterwards Abu Bakr wrote to Khalid ibn al-Walid ordering him to march to Iraq, and wrote to al-Muthanna ordering him to hear and obey Khalid. Al-Baladhuri says that Abu Bakr sent Khalid from [[place/medina|Medina]], and that the other account on this differs. {cite:futuh-buldan-maarif-1407}
 
-Tanggalnya perkiraan, sebelum perjalanan Khalid ke Irak pada tahun 12 H menurut Al-Baladhuri (hlm. 337), dan konversi ke Gregorian merupakan turunan.
+The date is approximate, before Khalid's march to Iraq in 12 AH according to al-Baladhuri (p. 337), and the conversion to the Gregorian calendar is derived.

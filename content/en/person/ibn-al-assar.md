@@ -2,11 +2,10 @@
 id: person/ibn-al-assar
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibn-al-assar.md}
+translators: []
 ---
-## Ringkasan
-Abu al-Hasan Ali ibn Abd al-Rahim ibn al-Hasan ibn Abd al-Malik, yang dikenal sebagai Ibn al-'Asr al-Lughawi, belajar sastra di bawah bimbingan bangsawan Abu al-Sa'da ibn al-Shajari dan Abu Mansur ibn al-Jawalqi. Ia unggul dalam seni dan mengajar orang untuk beberapa waktu, kemudian pergi ke Mesir dan bertemu Abu Muhammad ibn Bari dan al-Muwafaq ibn al-Khallal, sekretaris dewan tersebut. {cite:wafayat-ayan}
+## Summary
+Abu'l-Hasan 'Ali b. 'Abd al-Rahim b. al-Hasan b. 'Abd al-Malik, known as Ibn al-'Assar the philologist; he read adab under al-Sharif Abu'l-Sa'adat Ibn al-Shajari and Abu Mansur Ibn al-Jawaliqi, excelled in his art and taught people for a time, then journeyed to Egypt and met Abu Muhammad Ibn Burri and al-Muwaffaq b. al-Khallal, the chancery secretary. {cite:wafayat-ayan}
 
-## Teks
-Ia dikenal karena Diwan Abu al-Tayyib al-Mutanabbi secara umum dan melalui transmisi, menyalin salinan langka Khorasan, Suriah, dan Mesir, serta menulis banyak buku sastra dan puisi Arab secara manual — gayanya bagus, dan orang-orang bersaing untuk mendapatkan teksnya serta menyajikannya dengan tingkat tinggi. {cite:wafayat-ayan}
+## His script
+He knew Abu'l-Tayyib al-Mutanabbi's diwan generally and by transmission, copied the rarities of Khurasan, Syria and Egypt, and wrote out in his hand many books of adab and Arab poetry — his style was fine and people competed for his script and bid it high. {cite:wafayat-ayan}

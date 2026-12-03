@@ -2,16 +2,16 @@
 id: person/khalid-al-azhari
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/khalid-al-azhari.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Khalid ibn Abdullah ibn Abi Bakr al-Azhari adalah seorang ahli tata bahasa dan ahli bahasa Mesir. Ia belajar bahasa Arab dari para sarjana pada masanya di Mesir. {cite:mawsuat-a3lam-ulama-adaba}
 
-Data tidak menyebutkan tanggal lahir atau kematian mereka. Sumber tambahan diperlukan.
+## Overview
+Khalid ibn Abdallah ibn Abi Bakr al-Azhari, an Egyptian grammarian and philologist. He took Arabic from the scholars of his age in Egypt. {cite:mawsuat-a3lam-ulama-adaba}
 
-## Kehidupan dan Ketenarannya
-Khalid ibn Abdullah ibn Abi Bakr al-Azhari adalah seorang ahli tata bahasa Mesir yang lahir di Girga, Mesir Hulu, sehingga nisba kadang-kadang menyebutnya al-Jurjawi. Ia meninggal di Kairo pada tahun 905 H (1499 M). Ia sangat terkenal pada masanya, dan al-Suyuti dianggap sebagai salah satu muridnya. {cite:encyclopaedia-of-islam-2 vol. 1 p. 870-871}
+The data do not record his birth or death dates. It needs an additional source.
 
-## Karya-karyanya
-Buku tata bahasanya yang paling terkenal adalah "Al-Muqaddimah Al-Azhariyya fi 'Ilm al-Arabiya," yang dicetak di Bulaq pada tahun 1252 AH dengan komentar dari penulisnya, dan dalam edisi-edisi berikutnya dengan anotasi oleh beberapa sarjana. Ia menulis banyak buku pendidikan tentang tata bahasa, komentar atas komentar Ibn Hisham atas Alfiyyah karya Ibn Malik, komentar tentang Al-Burda oleh Al-Busiri, dan tentang Al-Jarumiyyah. {cite:encyclopaedia-of-islam-2 vol. 1 p. 870-871}
+## Life and renown
+Khalid b. 'Abd Allah b. Abi Bakr al-Azhari, an Egyptian grammarian, was born at Jirja in Upper Egypt, whence the ethnic appellation al-Jirjawi is sometimes applied to him. He died at Cairo in 905 AH (1499). He enjoyed great renown in his time, and al-Suyuti is reckoned among his pupils. {cite:encyclopaedia-of-islam-2 vol. 1 p. 870-871}
+
+## Works
+His grammatical treatise is the Muqaddima al-Azhariyya fi 'ilm al-'arabiyya, printed at Bulaq (1252 AH) with his own commentary and in later editions with glosses by various schoolmen. He wrote a number of grammar manuals, a commentary on the commentary of Ibn Hisham on the Alfiyya of Ibn Malik, and commentaries on the Burda of al-Busiri and on the Jarrumiyya. {cite:encyclopaedia-of-islam-2 vol. 1 p. 870-871}

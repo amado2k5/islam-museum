@@ -2,11 +2,10 @@
 id: work/istislam
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/istislam.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Novel karya Michel Welbeck (2015); France 2022, di mana partai Islam moderat memenangkan kursi presiden, dan Profesor Sorbonne merenungkan transformasi Paris yang lambat dan lembut menjadi masyarakat Muslim. {cite:wikidata}
+## Overview
+The novel by Michel Houellebecq (2015): in 2022 France, a moderate Islamic party wins the presidency, and a Sorbonne professor reflects on Paris turning slowly and gently into a Muslim society. {cite:wikidata}
 
-## Dampak
-Novel polemik yang dibaca oleh sebagian orang sebagai imajinasi tinggi dan yang lain sebagai cermin ketakutan Eropa; novel ini memicu perdebatan tentang Islam dan demokrasi di Prancis. {cite:wikidata}
+## Legacy
+A controversial novel read by some as a transcendent fiction and by others as a mirror of European fears; it provoked debate about Islam and democracy in France. {cite:wikidata}

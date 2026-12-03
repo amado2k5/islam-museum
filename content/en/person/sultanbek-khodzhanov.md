@@ -2,17 +2,16 @@
 id: person/sultanbek-khodzhanov
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/sultanbek-khodzhanov.md}
+translators: []
 ---
-## Ringkasan
+## Summary
 
-# Sultanbek Khodjanov
+# Sultanbek Khodzhanov
 
-Sultanbek Khodjanov (10 September 1894 – 10 Februari 1938) adalah seorang negarawan, cendekiawan, dan aktivis jurnalistik Soviet Kazakh, lahir di desa Aksumbi di wilayah Syr Darya, termasuk dalam suku Kungrat. Namanya "Kuzanov" tertulis dalam judul artikel Rusia dan Kazakh, dan "Khodjanov" muncul dalam pengantar artikel Rusia. Ia dididik di sekolah Rusia-Kazakh dan di Institut Guru di Tashkent, dan aktif secara politik sejak bertahun-tahun studinya di organisasi pemuda rahasia Kennes. Pada tahun 1917, di Tashkent, ia bekerja sama dengan Mustafa Shoki dan lainnya untuk membangun otonomi Turkistan dan menerbitkan surat kabar Birlik Tuy.{cite:wikipedia-sultanbek-khodzhanov-ru}{cite:wikipedia-sultanbek-khodzhanov-kk}
+Sultanbek Khodzhanov (10 September 1894 – 10 February 1938) was a Kazakh Soviet statesman, scholar and publicist, born in the village of Aksumbe in Syr-Darya Oblast, of the Qongrat tribe. His surname is written "Kozhanov" in the titles of the Russian and Kazakh articles and "Khodzhanov" in the Russian article's lead. Educated at a Russian-Kazakh school and at the Tashkent teachers' seminary, he was politically active from his student years in the underground youth organisation Kenes, and in 1917 in Tashkent he worked with Mustafa Shokay and others to create the Turkestan Autonomy and to publish the newspaper Birlik Tuy.{cite:wikipedia-sultanbek-khodzhanov-ru}{cite:wikipedia-sultanbek-khodzhanov-kk}
 
-Selama masa kelaparan, ia mengorganisir tempat makan di seluruh Turkestan sebagai anggota Komite Pusat untuk Memerangi Kelaparan. Pada akhir tahun 1920, ia diangkat sebagai Komisaris Urusan Dalam Negeri di Republik Soviet Otonom Turkestan, dan pada Oktober 1921 sebagai Komisaris Rakyat untuk Pendidikan, di mana ia mendukung pengajaran dalam bahasa lokal dan mendirikan surat kabar Ak Gul. Ia memainkan peran utama dalam mendefinisikan batas negara Asia Tengah, mengembalikan nama yang telah diperbaiki "Kazakh" menggantikan "Kyrgyz" selama era Tsar, dan memindahkan ibu kota Kazakhstan dari Orenburg ke Ak-Mechit; sejak November 1924, ia menjadi sekretaris kedua Komite Regional Partai Kazakhstan. Kemudian, ia bekerja di aparatus pusat partai, membentuk cabang Akademi Pertanian di Tashkent, dan menjadi presiden pertama Institut Asia Tengah untuk Kapas dan Irigasi Teknis.{cite:wikipedia-sultanbek-khodzhanov-ru}
+In the famine years he organised feeding points across Turkestan as a member of the central commission against hunger. At the end of 1920 he was appointed people's commissar of internal affairs of the Turkestan ASSR, and in October 1921 people's commissar of education, where he argued for teaching in the language of the local population and founded the newspaper Aq Jol. He played a leading part in the national delimitation of Central Asia, in restoring the corrected name "Kazakh" in place of the tsarist-era "Kirgiz", and in moving the Kazakh capital from Orenburg to Ak-Mechet; from November 1924 he was second secretary of the Kazakh regional party committee. Later he worked in the central party apparatus, organised a branch of the agricultural academy in Tashkent and became the first rector of the Central Asian Cotton and Irrigation Polytechnic Institute.{cite:wikipedia-sultanbek-khodzhanov-ru}
 
-Khodjanov ditangkap pada 16 Juli 1937, dijatuhi hukuman mati pada 8 Februari 1938, dan dieksekusi dengan regu tembak di penjara Buterka di Moskow pada 10 Februari 1938; ia direhabilitasi setelah kematiannya pada tahun 1957.{cite:wikipedia-sultanbek-khodzhanov-ru}{cite:wikidata-sultanbek-khodzhanov}
+Khodzhanov was arrested on 16 July 1937, sentenced to death on 8 February 1938 and shot in Moscow's Butyrka Prison on 10 February 1938; he was posthumously rehabilitated in 1957.{cite:wikipedia-sultanbek-khodzhanov-ru}{cite:wikidata-sultanbek-khodzhanov}
 
-Dalam agama, tidak ada sumber yang dapat dibaca yang menyebutkan agamanya: tidak ada artikel yang memuat bidang agama atau pernyataan, Wikipedia tidak memiliki nilai agama, sementara pendidikannya adalah pembentukan dan pekerjaan nasional serta partainya adalah aktivitas — sehingga imannya tercatat sebagai tidak diketahui.
+On faith, no source read names any religion for him: neither article has a religion field or statement and Wikidata carries no religion value, while his schooling is formation and his national and party work is activity — so his faith is recorded as unknown.

@@ -2,29 +2,28 @@
 id: concept/husn-al-zann-billah
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/husn-al-zann-billah.md}
+translators: []
 ---
-## Ringkasan
-Sheikh Omar Abdul Kafi mendefinisikan kabar gembira sebagai mengharapkan kebaikan, membuat seseorang bahagia dengan anak yang benar, perbuatan yang benar, dan seorang putri yang taat. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep10 00:16:00} Ia mengkritik sheikh pesimis yang hanya melihat duri dan padang gurun, dengan mengatakan bahwa bangsa Muslim harus optimis dan aktif. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep22 00:04:30}
+## Summary
+Sheikh Omar Abdelkafy defines istibshar as expecting good: a person is glad at a righteous child, a good deed, or an obedient daughter. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep10 00:16:00} He criticises the pessimist who sees only thorns and desert, and says that the Muslim community should be optimistic and active. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep22 00:04:30}
 
-## Pendapat Sheikh: Kabar baik dan menunggu kabar baik
-Sheikh menyebutkan kabar baik para malaikat kepada Abraham bersama Ishak dan kemudian Yakub setelahnya, dan percaya bahwa kabar bahagia adalah penampilan kebaikan. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep10 00:17:30}
-Disebutkan bahwa Yakub berharap akan belas kasihan Tuhan, tetapi saya menjawab, mengatakan bahwa seseorang tidak tahu di mana letak kebaikan, jadi bersabarlah. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep22 00:13:00}
-Disebutkan bahwa Yakub tahu bahwa Tuhan akan menyelamatkan Yusuf, dan harapan kembali kepadanya ketika ia kehilangan putra keduanya, hingga penglihatan itu menjadi kenyataan. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep23 00:31:00}
+## The speaker's view: good tidings and expecting good
+He recounts the angels bringing Abraham good news of Isaac, and then of Jacob after him, and holds that bushra means that something good has appeared. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep10 00:17:30}
+He says that Jacob hoped for God's mercy and was answered, and that a person cannot know where good lies, so should be patient. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep22 00:13:00}
+He says that Jacob knew God would save Joseph, and that his hope returned when his second son was lost, until the vision was fulfilled. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep23 00:31:00}
 
-## Pendapat Sheikh: Pendapat baik mengenai kebutuhan hidup dan kepemilikan
-Sheikh bertanya tentang efek memiliki harapan baik kepada Tuhan terhadap kelangsungan hidup dan kedaulatan, sehingga ia merujuk pengetahuan kepada Tuhan dan mengatakan Dia yang paling tahu. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep12 00:33:30}
+## The speaker's view: good opinion of God in provision and ownership
+Asked about the effect of good opinion of God on provision and ownership, the Sheikh leaves the knowledge to God and says that God knows best. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep12 00:33:30}
 
-## Pendapat Sheikh: Kritik terhadap pesimisme dan takhayul
-Sheikh menyebutkan bahwa orang Arab dulu optimis dan mengikuti jalan burung, dan Islam menggantinya dengan shalat Istikhara ⁦(needs_source: وصف الممارسة قبل الإسلام لم يُسند في التسجيل)⁩. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep10 00:04:30}
-Dia mengatakan bahwa mereka yang tersandung dalam kesedihan atas masa lalu dan mencari posisi melalui suap atau cara terlarang berbeda dengan mereka yang memfasilitasi masalah karena mereka tahu bahwa takdir itu adil dan penuh belas kasih. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep22 00:30:30}
-Ia mengutip hadits tentang takdir yang menjadi dasar optimisme. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep22 00:07:30} Ia mengatakan bahwa keputusasaan bukanlah ciri khas seorang percaya, dan bahwa kesedihan yang semakin intens mendekati kelegaan. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep22 00:11:30}
+## The speaker's view: criticism of pessimism and omens
+He says that the Arabs used to take omens of good and ill from the flight of birds, and that Islam replaced this with the prayer of istikhara (needs_source: the description of the pre-Islamic practice is not sourced in the recording). {cite:assabile-omar-abdelkafy al-naba-al-safi/ep10 00:04:30}
+He contrasts the one who dwells in grief over the past and seeks posts through bribery or what is forbidden with the one who makes matters easy, because he knows that destiny is just and merciful. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep22 00:30:30}
+He cites a hadith about destiny that is used to ground optimism. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep22 00:07:30} He holds that despair is not a quality of the believer, and that when hardship grows relief is near. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep22 00:11:30}
 
-## Pendapat Sheikh: Harapan dan tindakan
-Sheikh berkata bahwa seorang mukmin harus selalu menunggu kebaikan, mengusir depresi, berbuat baik, dan mengatakan bahwa besok akan lebih baik. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep08 00:35:30}
-Dinawayatkan dari Ali bahwa dia hidup dengan harapan; jika itu terwujud, itu adalah dengan rahmat Allah, dan jika tidak, dia telah hidup dengan harapan itu ⁦(needs_source: القول غير موثّق في التسجيل)⁩. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep08 00:34:30}
-Dia berkata bahwa siapa yang kehilangan kepercayaan pada sesuatu menjadi putus asa, tetapi orang yang beriman akan berdoa berada di hadapan Allah. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep24 00:12:00}
+## The speaker's view: hope and action
+He holds that a believer should always expect good, banish depression, do good, and say that tomorrow will be better. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep08 00:35:30}
+He recounts Ali saying that he lives on hope: if it is fulfilled, that is by God's favour, and if not, he has still lived with it (needs_source: the saying is not sourced in the recording). {cite:assabile-omar-abdelkafy al-naba-al-safi/ep08 00:34:30}
+He says that one who loses trust in a thing becomes hopeless, while the believer who prays stands in God's presence. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep24 00:12:00}
 
 ## From Omar Abdelkafy's programme Bustan al-Amal
-Sheikh percaya bahwa hari esok bukan di tangan manusia, melainkan di tangan Tuhan, dan bahwa tindakan ibadah terbesar yang dilakukan seorang hamba adalah memiliki harapan yang baik kepada Tuhan. Ia mengatakan hal ini kepada orang tua yang khawatir tentang masa depan putri mereka. {cite:assabile-omar-abdelkafy bustan-el-amal/ep16 00:05:00}
+The Sheikh holds that tomorrow is not in man's hand but in God's, and that the greatest worship a servant can offer is to think well of God; he says this to parents anxious about their daughters' future. {cite:assabile-omar-abdelkafy bustan-el-amal/ep16 00:05:00}

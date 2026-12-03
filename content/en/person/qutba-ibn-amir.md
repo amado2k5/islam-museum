@@ -2,15 +2,14 @@
 id: person/qutba-ibn-amir
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/qutba-ibn-amir.md}
+translators: ["Devin (SWE-2), draft translation"]
 ---
 
-## Ringkasan
-Qutbah ibn Amir ibn Hadidah al-Ansari al-Khazraji; salah satu dari enam Khazraj yang bertemu Nabi pada pertemuan pertama Aqaba, dan salah satu dari dua belas wakilnya — menyaksikan Badr dan al-Namur {cite:mubarakpuri-raheeq p. 426}.
+## Summary
+Qutba ibn Amir ibn Hadida al-Ansari al-Khazraji; one of the six Khazraj who met the Prophet at the first Aqaba meeting, and one of its twelve deputies — he witnessed Badr and the pledges {cite:mubarakpuri-raheeq p. 426}.
 
-## Khatham Unit
-Dalam Safar, 9 H, Nabi meletakkannya padanya. [[event/sariyya-of-qutba-to-khatham|Satu unit berjumlah dua puluh orang]] di atas sepuluh unta yang bergantian menunggang ke suku [[group/khathum|Khaatham]] Di daerah Tabla; mereka melancarkan serangan, bertempur sengit, dan Muslim mengusir ternak, wanita, dan domba ke kota {cite:mubarakpuri-raheeq p. 426}.
+## The Kha'tham detachment
+In Safar of year 9 AH the Prophet placed him over [[event/sariyya-of-qutba-to-khatham|a detachment of twenty men]] on ten camels they rode in turns, to a tribe of [[group/khathum|Kha'tham]] in the region of Tabala; he launched the raid, they fought a hard fight, and the Muslims drove off the cattle, women and sheep to Medina {cite:mubarakpuri-raheeq p. 426}.
 
 ## For young visitors
-Qutb adalah salah satu orang pertama di Madinah yang percaya kepada Nabi di Aqaba sebelum Hijrah; ia menyaksikan Badr dan kemudian memimpin perpecahan di bagian selatan semenanjung.
+Qutba was among the first of Medina's people to believe in the Prophet at Aqaba before the hijra; he witnessed Badr and later led a detachment in the south of the Peninsula.

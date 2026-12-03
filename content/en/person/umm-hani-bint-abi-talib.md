@@ -2,21 +2,17 @@
 id: person/umm-hani-bint-abi-talib
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/umm-hani-bint-abi-talib.md}
+translators: ["Devin (SWE-2), draft translation"]
 ---
 
-## Ringkasan
-[[person/umm-hani-bint-abi-talib|um Hani]] Gadis [[person/abu-talib|Abu Talib]] Ben Abdul-Muttalib, sepupu [[person/muhammad|Sang Nabi]]; dikatakan namanya Fakhta, disebut Fatimah, disebut Hind, dan yang pertama lebih terkenal {cite:ibn-hajar-isaba p.2042}.
+## Summary
+[[person/umm-hani-bint-abi-talib|Umm Hani]] bint [[person/abu-talib|Abi Talib]] ibn Abd al-Muttalib, [[person/muhammad|the Prophet]]'s cousin; it is said her name was Fakhita, or Fatima, or Hind — the first is best known {cite:ibn-hajar-isaba p. 2042}.
 
-## Pernikahannya
-Dia adalah suami Hubaira bin Amr Al-Makhzoumi {cite:ibn-hajar-isaba p.2042}. Ibn al-Kalbi menceritakan dari Ibn Abbas bahwa Nabi melamar Abu Talib, dan Hubayrah melamarnya, sehingga ia menikahinya, lalu Islam memisahkan mereka. {cite:ibn-hajar-isaba p.2043}. Dalam riwayat Ibn Sa'd, dengan rantai suara dari Al-Sha'bi, dia meminta maaf ketika Nabi berbicara kepadanya, mengatakan bahwa dia takut kehilangan hak suaminya. Dalam riwayat lain, dia berkata: "Aku adalah wanita yang sedang sedih, jadi aku benci bahwa dia menyakitimu." {cite:ibn-hajar-isaba p.2043}. Dalam riwayat Al-Suddi, dia bukan di antara para emigran dan oleh karena itu tidak sah baginya. Dalam hal ini, Dia menyebutkan perkataan-Nya dalam Surah Al-Ahzab: [[passage/quran-33-50|Partai 50]] {cite:ibn-hajar-isaba p.2043}.
+## Her marriage
+She was wife of Hubayra ibn Amr al-Makhzumi {cite:ibn-hajar-isaba p. 2042}. Ibn al-Kalbi relates from Ibn Abbas that the Prophet asked Abu Talib for her hand, and Hubayra also asked, so Abu Talib married her to him — then Islam parted them {cite:ibn-hajar-isaba p. 2043}. In Ibn Sa'd's account, with a sound chain from al-Sha'bi, she made excuse when the Prophet asked for her, fearing she would fail a husband's rights; in another account she said: "I am a woman with small children, and I would not have them harm you" {cite:ibn-hajar-isaba p. 2043}. In al-Suddi's account she was not of the emigrant women and so was not lawful to him — in that connection [[passage/quran-33-50|al-Ahzab 50]] is cited {cite:ibn-hajar-isaba p. 2043}.
 
-## Hari Kemenangan
-Abu Umar mengatakan bahwa Hubayrah melarikan diri ketika Mekah ditaklukkan ke Najran, dan menulis puisi yang meminta maaf atas pelariannya. Ketika ia mendengar bahwa um Hani telah memeluk Islam, ia menulis puisi tentangnya {cite:ibn-hajar-isaba p.2043}. Dia memiliki Amr dari Spen, dan dia dikenal oleh kunya (kunya), Hubayrah, dan lainnya {cite:ibn-hajar-isaba p.2043}.
+## The conquest day
+Abu Umar says Hubayra fled to Najran when Mecca was conquered, and spoke a poem apologising for his flight; when it reached him that Umm Hani had become Muslim he spoke verses on her {cite:ibn-hajar-isaba p. 2043}. She had Amr by him — by whom she took her kunya — Hubayra and others {cite:ibn-hajar-isaba p. 2043}.
 
-## The Novel
-um Hani menceritakan hadits dari Nabi dalam enam kitab dan lainnya, dan putranya Ja'dah, cucunya Harun, pengikutnya Abu Murrah, Abu Salih, dan sepupunya menceritakan darinya. [[person/abdullah-ibn-abbas|Abdullah bin Abbas]] dan lainnya {cite:ibn-hajar-isaba p.2043}. Al-Tirmidhi dan lainnya menyebutkan bahwa dia hidup setelah Ali {cite:ibn-hajar-isaba p.2043}.
-
-## In the Encyclopedia of Islamic Content
-Kartu tersebut menyebutkan bahwa namanya adalah Fakhta, atau dikatakan Hind, putri Abi Talib dan sepupu Nabi, yang memeluk Islam pada hari penaklukan dan menceritakan beberapa hadis dari Nabi dan hidup lama setelah Ali {cite:islamenc 108/10232}.
+## Narration
+Umm Hani related hadiths from the Prophet in the Six Books and others; from her related her son Ja'da, her grandson Harun, her two clients Abu Murra and Abu Salih, her cousin [[person/abdullah-ibn-abbas|Abdullah ibn Abbas]] and others {cite:ibn-hajar-isaba p. 2043}. Al-Tirmidhi and others mention that she outlived Ali {cite:ibn-hajar-isaba p. 2043}.

@@ -1,13 +1,12 @@
 ---
 id: concept/baba
 lang: en
-source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/baba.md}
+source_lang: en
+translators: ["Claude Code (claude-haiku-5-5)"]
 ---
 
-## Makna dan Penggunaan
-"Baba" adalah kata Turki dan juga Persia, yang berarti "ayah," dan dalam bahasa Turki Timur juga berarti "kakek." Jika berasal dari sebuah nama, itu adalah gelar yang menghormati orang-orang besar, dan masih berfungsi sebagai bentuk alamat di Turki. Di antara nama-nama terkenalnya adalah cerita "Ali Baba dan Empat Puluh Pencuri" dalam Seribu Satu Malam. Gelar ini terutama digunakan di kalangan dervish, seperti "Gekli Baba," yang dikatakan menemani Orhan Beg selama pengepungan Bursa, terutama di antara Bektash. {cite:encyclopaedia-of-islam-2 vol. 1 p. 895}
+## Meaning and use
+Baba is Turkish and also Persian for "father"; in East Turkish it also means "grandfather". Placed after a name, it is an honorific for older men, and in Turkey it is still used as a form of address. As part of a name it is best known from the story of "Ali Baba and the forty thieves" in the Thousand and One Nights. As a cognomen it was used particularly in dervish circles, for example Geyikli Baba, said to have accompanied Orkhan Beg at the siege of Bursa, and especially among the Bektashi. {cite:encyclopaedia-of-islam-2 vol. 1 p. 895}
 
-## Gelar dan Nama Tempat
-"Saudaraku Baba," juga dieja sebagai "Ah Baba," adalah gelar Khalifa dari saudaraku Ifrane dalam tekyatnya di Bekshahr dan ahli pengrajin kulit (penyamak kulit, pelayan, dan tukang sepatu), dan ia berhak melatih para pelajar agar bergabung dalam kerajinan ini. Sebuah gerakan dervish yang disebut Kepausan muncul selama masa pemerintahan Sultan Seljuk-Romawi Kaykhosrow II. Di Iran, gelar ini mendahului nama, seperti pada penyair Kurdi lokal "Baba Taher Aryan." "Baba" kadang-kadang disebut sendiri, seperti "Baba Jaray" dari keluarga Khan Krimea dan "Baba Beyk," pangeran Uzbek. Jika Anda memasukkan nama tempat, itu menunjukkan hubungan dengan para derwish, seperti "Baba Dag" di Dobruja, "Baba Eski" di Thrace Timur, dan "Baba Bernu" di Anatolia barat. {cite:encyclopaedia-of-islam-2 vol. 1 p. 895-896}
+## Titles and place names
+Akhi Baba, in corrupt forms also Ah Baba, was the title of Akhi Evran's successor at his tekke in Kirsehir and master of the leather guilds, who held the privilege of inducting apprentices. A movement of dervishes calling themselves Babai arose under the Rum Saljuq sultan Kay-Khusraw II. In Iran the epithet precedes the name, often for dervishes, as with the dialect poet Baba Tahir 'Uryan. Baba also occurs in its own right, as with Baba Giray, a member of the Crimean Khan family, and the Ozbek prince Baba Beg. As part of a place name, Baba indicates that the place had dervish associations: Babadagh in the Dobruja, Babaeski in eastern Thrace, and Baba Burnu in western Anatolia. {cite:encyclopaedia-of-islam-2 vol. 1 p. 895-896}

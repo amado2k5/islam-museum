@@ -2,26 +2,25 @@
 id: polity/lakhmid-kingdom
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/polity/lakhmid-kingdom.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
-## Ringkasan
-Kerajaan [[place/al-hira|Kebingungan]], Kerajaan House [[group/banu-lakhm|Lakham]] (Al-Munadhara) Gubernur Persia atas bangsa Arab Irak dan gurun: nektar yang disegel dianggap sebagai raja Yaman dan dinasti Ghassan di antara raja-raja yang dimahkotai namun belum benar-benar merdeka {cite:mubarakpuri-raheeq p.23}.
+## Summary
+The kingdom of [[place/al-hira|al-Hira]], the kingdom of the house of [[group/banu-lakhm|Lakhm]] (the Mundhirids), who were the Persians' governors over the Arabs of Iraq and the desert. Al-Raheeq al-Makhtum counts it, along with the kings of Yemen and the house of Ghassan, among the crowned kings who were not in fact independent {cite:mubarakpuri-raheeq p.23}.
 
-## Mengapa raja Persia atas mereka memiliki seorang pria dari mereka?
-Gergaji [[person/ardashir-i-ibn-babak|Ardeshir]] Ia tidak bisa memerintah orang Arab secara langsung dan mencegah mereka menyerang perbatasannya kecuali dengan memiliki seorang pria di antara mereka yang mendukungnya, yang bisa ia gunakan untuk membantu Romawi, sehingga orang Arab Irak akan melawan bangsa Arab di Levant, yang telah direkayasa oleh Romawi, dan ia akan mempertahankan satu batalion tentara Persia bersama raja Al-Hirah {cite:mubarakpuri-raheeq p.26} {cite:muhadarat-tarikh-al-umam-al-islamiyya 1/29-32}.
+## Why the Persians made a man of their own people king over them
+[[person/ardashir-i-ibn-babak|Ardashir]] judged that he could not rule the Arabs directly or stop them from raiding his frontiers, unless he made over them a man of their own with a supporting tribal following (asabiyya), whom he could use against the Romans. This would also place the Arabs of Iraq opposite the Arabs of Syria, whom the Romans had cultivated. He kept at the court of the king of al-Hira a unit of Persian troops {cite:mubarakpuri-raheeq p.26} {cite:muhadarat-tarikh-al-umam-al-islamiyya 1/29-32}.
 
-## Raja-raja
-- [[person/jadhima-al-abrash|Kusta Al-Wadah]] Ia memerintah Al-Hirah dan gurun-gurun lain di Irak serta wilayah Jazira dari Rabi'ah dan Mudar selama masa pemerintahan Ardashir, dan meninggal sekitar tahun 268 M {cite:mubarakpuri-raheeq p.26}.
-- [[person/amr-ibn-adi|Amr bin Adi bin Nasr Al-Lakhmi]] Raja-raja pertama Lakhmit, pada masa pemerintahan Khosrow Sapur putra Ardashir, kemudian raja-raja berturut-turut dari Lakhmit. {cite:mubarakpuri-raheeq p.26}.
-- [[person/al-mundhir-ibn-ma-al-sama|Al-Mundhir bin Ma' Al-Sama]] Ia dipecat oleh Qabad karena ia adalah sekte Mazdaki dan ia pergi [[person/al-harith-ibn-amr-al-kindi|Al-Harith bin Amr Al-Kindi]], lalu Anushirwan mengembalikannya {cite:mubarakpuri-raheeq p.26}.
-- Setelah peringatan sampai [[person/al-numan-ibn-al-mundhir|Al-Nu'man ibn al-Mundhir]] Yang membuat Khosrow marah dengan bisikan [[person/zayd-ibn-adi-al-ibadi|Zaid bin Uday al-Abadi]] Jadi dia memenjarakannya sampai kematiannya {cite:mubarakpuri-raheeq p.26}.
-- [[person/iyas-ibn-qabisa|Iyas bin Qubaysa Al-]] Setelah dia, dan di hari-harinya [[event/battle-of-dhu-qar|Dhu Qar]], dan Nabi lahir delapan bulan setelah pemerintahannya {cite:mubarakpuri-raheeq p.26}.
-- Seorang penguasa Persia setelah Iyas, kemudian pada tahun 632 M raja kembali ke keluarga Lakhm-fuli [[person/al-mundhir-al-marur|Al-Mundhir, dijuluki Al-Ma'roor]] Pemerintahannya tidak lebih dari delapan bulan sampai Khalid ibn al-Walid datang kepadanya bersama pasukan Muslim {cite:mubarakpuri-raheeq p.27} {cite:muhadarat-tarikh-al-umam-al-islamiyya 1/29-32}.
+## The kings
+- [[person/jadhima-al-abrash|Jadhima al-Abrash]] was governor of al-Hira and of all who lived in the Iraqi desert and the Jazira from Rabi'a and Mudar in the time of Ardashir. He died around 268 CE {cite:mubarakpuri-raheeq p.26}.
+- [[person/amr-ibn-adi|Amr ibn Adi ibn Nasr al-Lakhmi]] was the first of the Lakhmid kings, in the time of Khosrow Shapur ibn Ardashir, and the kings of the Lakhmids followed him {cite:mubarakpuri-raheeq p.26}.
+- [[person/al-mundhir-ibn-ma-al-sama|al-Mundhir ibn Ma' al-Sama']]: Qubadh removed him for refusing the Mazdakite doctrine and appointed [[person/al-harith-ibn-amr-al-kindi|al-Harith ibn Amr al-Kindi]] in his place; then Anushirvan restored him {cite:mubarakpuri-raheeq p.26}.
+- The line of al-Mundhir continued to [[person/al-numan-ibn-al-mundhir|al-Nu'man ibn al-Mundhir]], with whom Khosrow became angry on the slander of [[person/zayd-ibn-adi-al-ibadi|Zayd ibn Adi al-Ibadi]], and he imprisoned him until he died {cite:mubarakpuri-raheeq p.26}.
+- After him came [[person/iyas-ibn-qabisa|Iyas ibn Qabisa al-Ta'i]]. In his days came [[event/battle-of-dhu-qar|the Battle of Dhu Qar]], and the Prophet was born eight months into his rule {cite:mubarakpuri-raheeq p.26}.
+- After Iyas came a Persian governor. Then in 632 CE the kingship returned to the house of Lakhm, and [[person/al-mundhir-al-marur|al-Mundhir, known as al-Marur]], took it. His rule did not exceed eight months before Khalid ibn al-Walid came to him with the armies of the Muslims {cite:mubarakpuri-raheeq p.27} {cite:muhadarat-tarikh-al-umam-al-islamiyya 1/29-32}.
 
-## ketergantungan suku
-Suku-suku di dekat Al-Hirah berada di bawah raja Arab Al-Hirah, tetapi afiliasi ini bersifat nominal, bukan kenyataan. {cite:mubarakpuri-raheeq p.32}. Dan beberapa raja kebingungan memeluk agama Kristen {cite:mubarakpuri-raheeq p.41}.
+## The tribes' allegiance
+The tribes near al-Hira were subject to the king of the Arabs at al-Hira, but this allegiance was nominal rather than real {cite:mubarakpuri-raheeq p.32}. Some of the kings of al-Hira adopted Christianity {cite:mubarakpuri-raheeq p.41}.
 
-## Untuk pengunjung muda
-Al-Hirah adalah kerajaan Arab dekat Kufa. Raja-rajanya dari Beit Lakhm melayani raja-raja Persia dan menjaga perbatasan mereka.
+## For young visitors
+al-Hira was an Arab kingdom near Kufa. Its kings, of the house of Lakhm, served the kings of Persia and guarded their borders.

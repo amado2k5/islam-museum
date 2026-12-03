@@ -2,11 +2,10 @@
 id: concept/potential-heat-and-cold-in-things-taken
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/potential-heat-and-cold-in-things-taken.md}
+translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
 ---
-## Ringkasan
-Ibn Sina menjelaskan bahwa ketika kita mengatakan sesuatu diambil atau diaplikasikan panas atau dingin, maksudnya itu dalam efek, bukan dalam tindakan: mungkin lebih panas atau lebih dingin daripada tubuh kita {cite:canon-ibn-sina-print-v1 p.132}.
+## Summary
+Ibn Sina explains that when we say a thing taken or applied is hot or cold, we mean it is so in potency and not in act: it is potentially hotter or colder than our bodies {cite:canon-ibn-sina-print-v1 p.132}.
 
-## Indra Kekuatan
-Ia memberikan beberapa makna pada kekuatan ini: kekuatan yang dihitung pada saat panas tubuh kita mempengaruhinya; kekuatan berarti kesiapan yang baik, seperti ketika kita mengatakan belerang panas dalam kekuatannya; hanya merujuk pada apa yang mendominasi sifatnya di antara unsur-unsur pertama, tanpa memandang pengaruh tubuh kita terhadapnya; dan kekuatan berarti kemampuan yang diperoleh, seperti kemampuan seorang penulis yang berhenti menulis, seperti ketika kita mengatakan bahwa akonit merusak kekuatannya {cite:canon-ibn-sina-print-v1 pp.132-133}.
+## Senses of potency
+He gives several senses of this potency: a potency reckoned at the time our body's heat acts on it; a potency meaning good readiness, as when we say sulphur is hot in potency; a mere reference to what predominates in its temperament among the first elements, without regard to our body's action on it; and a potency in the sense of an acquired capacity, like that of a scribe who has stopped writing, as when we say aconite is corrupting in potency {cite:canon-ibn-sina-print-v1 pp.132-133}.

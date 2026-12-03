@@ -2,23 +2,22 @@
 id: person/mohammed-v-of-morocco
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/mohammed-v-of-morocco.md}
+translators: []
 ---
-## Ringkasan
-Mohammed V bin Yusuf bin Al-Hassan bin Muhammad bin Abdul Rahman bin Hisham bin Muhammad bin Abdullah bin Ismail bin Sharif bin Ali Al-Alawi, penguasa Maroko dari tahun 1927 hingga 1961, Sultan dan kemudian raja pertama Maroko merdeka. Ia lahir pada (1327 AH / 10 Agustus 1909) di Istana Sultan di kota Fez. Ia adalah putra ketiga dan bungsu Sultan Yusuf. Ia naik takhta setelah kematian ayahnya pada tahun 1927 dan meninggal di Rabat pada 26 Februari 1961, digantikan oleh putra sulungnya, Hassan II. {cite:wikipedia-mohammed-v-of-morocco-ar} {cite:wikipedia-mohammed-v-of-morocco-en}
+## Summary
+Muhammad V (Mohammed V) was the ruler of Morocco from 1927 to 1961, reigning as sultan until 1957 and then as the first king of Morocco. A member of the Alawi dynasty, he was born on 10 August 1909 at Fes, the third and youngest son of Sultan Yusef, and was enthroned as sultan on his father's death in 1927. He played an instrumental role in restoring Morocco's independence from the French and Spanish protectorates, and died on 26 February 1961 at Rabat, succeeded by his eldest son Hassan II. {cite:wikipedia-mohammed-v-of-morocco-en} {cite:wikipedia-mohammed-v-of-morocco-ar}
 
-## Perjanjian di Bawah Perlindungan
-Dukungan awalnya terhadap Berber Dahir memicu reaksi luas dan berkontribusi pada bangkitnya gerakan nasional Maroko serta penolakan terhadap kelanjutan pemerintahan Prancis. Selama Perang Dunia II, ia mendukung Sekutu dan berpartisipasi dalam Konferensi Anfa di Casablanca pada tahun 1943, yang secara luas dianggap melindungi orang Yahudi Maroko. Ia menolak upaya pemerintah Vichy untuk memberlakukan tindakan anti-Yahudi dan mendeportasi mereka, menegaskan bahwa semua orang Yahudi Maroko berada di bawah perlindungannya sebagai subjek Kerajaan. {cite:wikipedia-mohammed-v-of-morocco-en}
+## Reign under the protectorate
+Early in his reign, his approval of the Berber Dahir drew widespread backlash and spurred an upsurge of Moroccan nationalism and opposition to continued French rule. Initially more amenable to the colonial authorities, Muhammad grew increasingly supportive of the nationalist movement. During the Second World War he supported the Allies, took part in the 1943 Casablanca (Anfa) Conference, and has been widely credited with protecting Morocco's Jewish population, resisting Vichy efforts to impose anti-Jewish measures and emphasising that all Moroccan Jews were under his protection as subjects of the crown. {cite:wikipedia-mohammed-v-of-morocco-en}
 
-## Pengasingan dan kemerdekaan
-Pada tahun 1947, ia menyampaikan pidato bersejarah di Tangier secara terbuka menuntut kemerdekaan Maroko dan menegaskan hubungan negaranya dengan dunia Arab lainnya. Pada tahun 1953, otoritas Prancis menggulingkannya dan mengasingkannya ke Korsika, kemudian ke Madagaskar, serta mengangkat kerabatnya Muhammad bin Arafa sebagai sultan. Di tengah meningkatnya oposisi dan kekerasan, pemerintah Prancis mengizinkan kepulangannya pada tahun 1955, dan pada tahun 1956 ia merundingkan kemerdekaan Maroko dengan Prancis dan Spanyol, dan tahun berikutnya ia mengambil gelar raja. {cite:wikipedia-mohammed-v-of-morocco-en}
+## Exile and independence
+In 1947 he delivered the historic Tangier Speech, an open appeal for Moroccan independence that emphasised the country's ties with the rest of the Arab world. In 1953 the French authorities deposed him, exiled him to Corsica and later Madagascar, and installed his cousin Mohammed Ben Aarafa as sultan. Faced with rising opposition and violence, the French government allowed his return in 1955. In 1956 he negotiated Moroccan independence with France and Spain, and in the following year he assumed the title of king. {cite:wikipedia-mohammed-v-of-morocco-en}
 
-Ia meninggal pada tahun 1961 pada usia lima puluh satu tahun dan dimakamkan di Makam Kerajaan di Rabat, dengan doa pemakaman diadakan untuknya. Sejarawan sering menggambarkannya sebagai sosok moderat dan pemersatu, ditandai dengan gaya kepemimpinannya yang ditandai dengan pengendalian diri, kelembutan, dan rekonsiliasi. {cite:wikipedia-mohammed-v-of-morocco-en}
+Muhammad died in 1961 at the age of 51 and was buried in the Royal Mausoleum at Rabat; an Islamic funeral prayer was held for him. Historians often describe him as a moderate and unifying figure whose leadership was marked by restraint and a gentle, conciliatory approach. {cite:wikipedia-mohammed-v-of-morocco-en}
 
 ## Faith
-Dua sumber independen tidak menyebutkan aliran pemikiran untuk Muhammad V. Satu-satunya sertifikat sekolah di mana pun adalah infobox dalam artikel bahasa Inggris yang menyebutkan 'Sunni Islam' — satu infobox; artikel Arab tidak memuat bidang agama, juga tidak ada teks dalam edisi mana pun yang menyebutkan doktrin untuknya, dan hanya menyediakan Wikipedia Islam umum. Garis keturunan Alawite yang mulia, gelarnya sebagai Komandan Orang Beriman, dan kepresidenannya sebagai mahkota adalah garis keturunan dan posisi, bukan kesaksian sekte pribadi, sehingga catatan doktrin tidak diketahui. {cite:wikipedia-mohammed-v-of-morocco-en} {cite:wikipedia-mohammed-v-of-morocco-ar} {cite:wikidata-mohammed-v-of-morocco}
+No two sources name a school for Mohammed V. The only school attestation anywhere is the English article's infobox, which gives Sunni Islam; the Arabic article carries no religion field, and Wikidata gives only Islam in general. His Alawi sharifian descent, his title Amir al-Mu'minin and his headship of the crown are matters of descent and office, not attestations of a personal school, so his faith is recorded as unknown. {cite:wikipedia-mohammed-v-of-morocco-en} {cite:wikipedia-mohammed-v-of-morocco-ar} {cite:wikidata-mohammed-v-of-morocco}
 
 ## Sources
-- Entitas dari sumber yang didefinisikan di atas, terdaftar di `data/source/`.
-- Revisi artikel ini harus diberi tanggal dan menyebutkan sumber yang mengubah setiap insiden.
+- The defined source entities cited above, recorded in `data/source/`.
+- Revisions of this article must be dated, and must name the source that changed each fact.

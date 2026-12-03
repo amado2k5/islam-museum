@@ -2,37 +2,32 @@
 id: person/khaled-al-bakar
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/khaled-al-bakar.md}
+translators: []
 ---
-## Ringkasan
-Khaled Al-Bakkar adalah seorang sheikh dan penulis yang tinggal di Kanada. Ia memperoleh gelar dalam Al-Qur'an, Hadis, hukum, dan biografi dari para ulama Tripoli di Lebanon. Ia kemudian bermigrasi ke Kanada, di mana ia mendedikasikan dirinya untuk berkhotbah dan mengajar, mengajar di Masjid Al-I'tisam di kota Laval, Quebec. {cite:muslim500-khaled-al-bakar}
+## Summary
+Khaled al-Bakar is a Canada-based sheikh and author who took ijazas in Qur'an, hadith, fiqh and sirah from scholars of Tripoli, Lebanon, then immigrated to Canada and devoted himself full-time to preaching and teaching at al-I'tissam Mosque in Laval, Quebec. {cite:muslim500-khaled-al-bakar}
 
-## Pelatihan Akademik
-Berkasnya dalam Kitab Lima Ratus Muslim menyatakan bahwa ia memperoleh lisensi dalam Al-Quran, Hadis, firisprudensi, dan biografi Nabi dari para sheikh terkemuka di Tripoli, Lebanon, sebuah kota yang terkenal dengan pendidikan agama Sunni, sebelum bermigrasi ke Kanada, di mana ia menjadikan khotbah dan pengajaran sebagai profesi penuhnya. {cite:muslim500-khaled-al-bakar}
+## Scholarly formation
+His Muslim 500 profile records ijazas in Qur'an, hadith, fiqh and the Prophet's biography from prominent scholars in Tripoli — a city long established in Sunni religious teaching — before he migrated to Canada and made preaching and instruction his full-time calling. {cite:muslim500-khaled-al-bakar}
 
-## Cuti dan Sertifikat
-Lisensi yang diperolehnya di Tripoli membuatnya masuk ke rantai tradisional isnad: dia belajar di bawah para sheikh kota dalam bidang membaca, hadis, fisur, dan biografi sampai diizinkan untuk bercerita dan mengajar, yang menjadi modal ilmiahnya yang dibawanya dari Lebanon ke Kanada. {cite:muslim500-khaled-al-bakar}
+## Ijaza and chain
+The ijazas he took in Tripoli mean entry into the traditional chain of transmission: he studied recitation, hadith, fiqh and sirah with the city's sheikhs until they licensed him to transmit and teach — the scholarly capital he carried from Lebanon to Canada. {cite:muslim500-khaled-al-bakar}
 
-## Pendidikan di Laval
-Saat ini, ia mengajar di Masjid Al-I'tisam di kota Laval, memfokuskan pelajarannya pada tiga bidang: biografi Kenabian, tafsir, dan Nama-nama Allah. Menurut profilnya, diskursusnya bertujuan membimbing generasi menuju praktik keagamaan yang seimbang dan moderat dalam konteks Barat. {cite:muslim500-khaled-al-bakar}
+## Teaching in Laval
+He now teaches at al-I'tissam Mosque in Laval, and his lessons centre on three fields: the Prophet's biography, tafsir, and the divine names. His stated aim per the profile is to guide generations towards a balanced, moderate religious practice in the Western context. {cite:muslim500-khaled-al-bakar}
 
-## Moderasi di Barat
-Berkasnya menggambarkan pendekatannya sebagai bertujuan untuk "praktik keagamaan yang seimbang dan moderat dalam konteks Barat," sebuah formula yang menggabungkan warisan Levant dengan kebutuhan komunitas yang hidup dalam masyarakat sekuler: pelajaran tentang biografi, interpretasi, nama, dan wacana yang membimbing kaum muda untuk mematuhi agama dalam kehidupan sehari-hari. {cite:muslim500-khaled-al-bakar}
+## Moderation in the West
+His profile describes his aim as a "balanced and moderate religious practice in the Western context": a formula joining Levantine heritage to the needs of a congregation living in a secular society — lessons in sirah, tafsir and the divine names, and a discourse steering youth to hold their faith within daily life. {cite:muslim500-khaled-al-bakar}
 
-## Publikasi
-Ia menjadi terkenal karena menulis seri empat jilid tentang biografi Nabi, yang digambarkan dalam arsipnya sebagai salah satu karya paling menonjol, bersama dengan pelajaran rekaman dan khotbah masjid yang melayani komunitas Arab yang berkembang di Quebec. {cite:muslim500-khaled-al-bakar}
+## Works
+He is best known for an acclaimed four-volume series on the Prophet's life, alongside recorded lessons and mosque sermons serving Quebec's growing Arabic-speaking congregation. {cite:muslim500-khaled-al-bakar}
 
 ## Legacy
-Ia membaca jalannya dengan gaya pengkhotbah migran: pelatihan tradisional di kota Levant, lalu dipindahkan ke kelompok ekspatriat di Barat, di mana pelajaran masjid dan karya biografi menjadi referensi bagi komunitas. Ia diklasifikasikan oleh lima ratus Muslim sebagai "pengkhotbah dan pembimbing spiritual" di Kanada. {cite:muslim500-khaled-al-bakar}
-## Tripoli, Ibu Kota Ilmu Pengetahuan
-Tripoli, Lebanon, adalah salah satu kota tertua dalam pendidikan Syariah Sunni. Kota ini berdekatan dengan Sekolah Al-Azhar di mana para ulama dan mufti lulusan dari Timur Arab dan diaspora. Di sana, Al-Bakkar menerima ajaran dalam Al-Quran, Hadis, firisprudensi, dan biografi dari para sheikh terkenalnya. {cite:muslim500-khaled-al-bakar}
+His path reads in the pattern of the emigrant preacher: classical formation in a Levantine city carried to an expatriate congregation in the West, where mosque lessons and sirah volumes become the community's reference. The Muslim 500 files him among Preachers & Spiritual Guides in Canada. {cite:muslim500-khaled-al-bakar}
+## Tripoli, a city of learning
+Lebanon's Tripoli is among the old capitals of Sunni religious teaching, standing beside al-Azhar in graduating scholars and muftis for the Arab East and the diaspora, and it was there that al-Bakar received his ijazas in Qur'an, hadith, fiqh and sirah from its known sheikhs. {cite:muslim500-khaled-al-bakar}
 
-## Komunitas Arab di Quebec
-Komunitas Arab dan Muslim yang besar sedang berkembang di provinsi Quebec, yang berbasis di Laval dan Montreal. Al-Bakkar melayani Masjid Al-I'tisam sebagai guru dan pengkhotbah, menjadikan pelajaran biografi, interpretasi, dan nama-nama Tuhan sebagai referensi mingguan bagi keluarga komunitas di saat generasi berpindah antara identitas dan bahasa. {cite:muslim500-khaled-al-bakar}
-## Biografi sebagai proyek
-Al-Bakkar menempatkan biografi Nabi sebagai inti dari proyek pendidikannya: ia mengkhususkan diri di bidang ini sejak studinya di Tripoli, menulis serangkaian empat jilid, menjadikannya fokus pelajarannya di masjid, mempertimbangkan — dalam wacananya — sebagai gerbang dasar untuk memahami Islam di Barat. {cite:muslim500-khaled-al-bakar}
-## Pencebar masjid
-Selain tulisannya, pekerjaan hariannya tetap pada khotbah Jumat dan pelajaran masjid di Laval: khotbah mingguan dalam bahasa Arab untuk komunitas yang generasinya bermigrasi antara dua bahasa, serta pelajaran tentang biografi, interpretasi, dan nama yang digambarkan dalam arsipnya sebagai panduan generasi menuju moderasi dalam praktik keagamaan dalam konteks Barat. {cite:muslim500-khaled-al-bakar}
-## antara dua negara
-Rekornya tersebar antara dua kota: Tripoli, yang memberinya pelatihan dan lisensi, dan Laval, yang memberinya mimbar dan audiens. Ia mewakili gaya cendekiawan keliling yang membawa rantainya dari timur ke barat dan menetap sebagai guru di masjid komunitas ekspatriat. {cite:muslim500-khaled-al-bakar}
+## An Arab congregation in Quebec
+Quebec hosts a large and growing Arab Muslim community centred on Laval and Montreal, which al-Bakar serves at al-I'tissam Mosque as teacher and preacher; his weekly lessons in sirah, tafsir and the divine names have become a reference for families of the congregation at a time when generations move between identity and language. {cite:muslim500-khaled-al-bakar}
+## A preacher's archive
+Beyond the four-volume sirah series, his recorded lessons and Friday sermons circulate online, extending the reach of al-I'tissam's teaching beyond Laval to Arabic-speaking Muslims across Canada and the diaspora, so that a single mosque's lessons become a portable curriculum. {cite:muslim500-khaled-al-bakar}

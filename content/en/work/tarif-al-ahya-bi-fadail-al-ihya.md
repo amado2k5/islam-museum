@@ -2,39 +2,44 @@
 id: work/tarif-al-ahya-bi-fadail-al-ihya
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/tarif-al-ahya-bi-fadail-al-ihya.md}
+translators: ["Claude Code (OCR-harvest worker G), translation from the Arabic"]
+status:
+  review: published
+provenance:
+  generated_by: "Claude Code (OCR-harvest worker G)"
+  model: claude-opus-5-5
+  run: ocr-harvest-2026-11-04
+  source: "source/ihya-kitab-al-shab-pts13-16 pp. 776-790; source/ihya-dar-al-marifa-1982-v3 p. 5"
 ---
-## Ringkasan
-"Memperkenalkan yang Hidup pada Kebajikan Kebangkitan" adalah surat kepada [[person/abd-al-qadir-ibn-shaykh-aydarus|Abdul Qadir bin Sheikh bin Abdullah Al-Aidarous Ba'alawi]] Mendukung [[work/ihya-ulum-al-din|Menghidupkan Kembali Ilmu Agama]], dan tercantum pada edisi Al-Ihya: terdapat dalam edisi terakhir Dar Al-Ma'rifa di Beirut, dan dalam jilid keenam belas edisi Kitab Al-Sha'ab. {cite:ihya-dar-al-marifa-1982-v3 p. 5} {cite:ihya-kitab-al-shab-pts13-16 p. 776}
+## Summary
+Ta'rif al-Ahya' bi-Fada'il al-Ihya' ("Acquainting the living with the merits of the Ihya'") is a treatise by [[person/abd-al-qadir-ibn-shaykh-aydarus|Abd al-Qadir ibn Shaykh ibn Abd Allah al-Aydarus Ba Alawi]] on the merit of [[work/ihya-ulum-al-din|Ihya' 'Ulum al-Din]]. It is appended to editions of the Ihya': it stands at the end of the Dar al-Ma'rifa edition, Beirut, and in part 16 of the Kitab al-Sha'b edition. {cite:ihya-dar-al-marifa-1982-v3 p. 5} {cite:ihya-kitab-al-shab-pts13-16 p. 776}
 
-## Motivasi dan Konstruksi
-Al-Aidarous mengatakan bahwa sejak kebangkitan, karena "berdampak yang mendalam dan sangat bermanfaat," tidak ada tandingannya di bidangnya, ia memutuskan untuk menempatkan pesan "seperti gelar dan tanda" tentang sesuatu yang berharga dirinya dan penulisnya. {cite:ihya-kitab-al-shab-pts13-16 p. 776} Ia mengaturnya sebagai berikut: {cite:ihya-kitab-al-shab-pts13-16 p. 776}
+## Motive and structure
+Al-Aydarus says that since the Ihya' was "of great weight and much benefit", without equal in its field, he decided to write a treatise serving "as a title and pointer" to something of its merit and its author's. {cite:ihya-kitab-al-shab-pts13-16 p. 776} He arranged it as: {cite:ihya-kitab-al-shab-pts13-16 p. 776}
 
-- **Pendahuluan** dalam judul buku, di mana ia menjelaskan pembagian ilmu transaksi menjadi fenomenal dan tersembunyi, serta mengutip dari khotbah Al-Ghazali nama-nama empat puluh buku dan metodologi setiap kuartal. {cite:ihya-kitab-al-shab-pts13-16 p. 777} {cite:ihya-kitab-al-shab-pts13-16 p. 778}
-- **Maqsad** tentang kebajikan buku ini, pujian para sarjana besar atasnya, dan tanggapan terhadap apa yang dipertanyakan dan ditantang olehnya. {cite:ihya-kitab-al-shab-pts13-16 p. 778}
-- **Kesimpulan** dalam terjemahan [[person/al-ghazali-abu-hamid|Al, Ghazali]] Alasan kembalinya ia ke jalan Sufi. {cite:ihya-kitab-al-shab-pts13-16 p. 788}
+- **An introduction** on the book's title, explaining the division of the sciences of conduct into outward and inward, and quoting from al-Ghazali's preface the names of the forty books and the method of each quarter. {cite:ihya-kitab-al-shab-pts13-16 p. 777} {cite:ihya-kitab-al-shab-pts13-16 p. 778}
+- **A main part** on the book's merits, the praise of great scholars for it, and answers to what was found difficult in it or attacked. {cite:ihya-kitab-al-shab-pts13-16 p. 778}
+- **A conclusion** on the life of [[person/al-ghazali-abu-hamid|al-Ghazali]] and the reason for his turn to the Sufi way. {cite:ihya-kitab-al-shab-pts13-16 p. 788}
 
-## Pujian atas kebangkitan
-Al-Aidarous mengumpulkan pernyataan yang memuji buku ini dan penulisnya, termasuk: {cite:ihya-kitab-al-shab-pts13-16 p. 779} {cite:ihya-kitab-al-shab-pts13-16 p. 782}
+## Praise of the Ihya'
+Al-Aydarus gathers sayings in praise of the book and its author, among them: {cite:ihya-kitab-al-shab-pts13-16 p. 779} {cite:ihya-kitab-al-shab-pts13-16 p. 782}
 
-- Apa yang dia sebutkan [[person/abdullah-al-yafii|Alyafei]] bahwa [[person/ismail-al-hadrami|Ismail bin Muhammad Al-Hadrami]] Ia ditanya tentang karya-karya Al-Ghazali, dan ia menghitung tiga: Muhammad ibn Abdullah, guru para nabi; Muhammad ibn Idris, guru para imam; dan Muhammad ibn Muhammad al-Ghazali, guru para penulis. {cite:ihya-kitab-al-shab-pts13-16 p. 779}
-- Kisah ahli hukum Maroko [[person/ali-ibn-hirzihim|Ibn Harzhum]] Mereka membakar kebangkitan itu lalu kembali setelah mendapat penglihatan. {cite:ihya-kitab-al-shab-pts13-16 p. 779} {cite:ihya-kitab-al-shab-pts13-16 p. 780}
-- Sebuah mimpi yang diceritakan oleh Ibn Asakir dari Abu al-Fath al-Shawi di Mekah, di mana ia membaca buku Qawa'id al-Aqa'id min al-Ihya. {cite:ihya-kitab-al-shab-pts13-16 p. 780} {cite:ihya-kitab-al-shab-pts13-16 p. 781}
-- Katakan [[person/abd-al-ghafir-al-farisi|Abd al-Ghafir al-Farsi]] Kebangkitan adalah salah satu karyanya yang belum pernah diterbitkan sebelumnya, dan pepatah [[person/al-nawawi|Nuklir]]: "Kebangkitan hampir menjadi Al-Qur'an," dan Abu Muhammad al-Kazruni berkata bahwa jika ilmu pengetahuan dihapus, mereka akan diekstrak darinya. {cite:ihya-kitab-al-shab-pts13-16 p. 782}
-- bahwa [[person/abdallah-al-aydarus|Sheikh Abdullah Al-Aidarous]] Dia 'hampir menghafalnya lewat transmisi,' dan dia mengatakan bahwa dia menghabiskan bertahun-tahun membacanya dan setiap hari muncul baginya apa yang belum pernah muncul sebelumnya. {cite:ihya-kitab-al-shab-pts13-16 p. 782}
-- Sheikh Aliya mewajibkan putranya Abdul Rahman untuk membacakannya seumur hidup, dan ia menyegelnya sebanyak dua puluh lima kali. {cite:ihya-kitab-al-shab-pts13-16 p. 784}
+- [[person/abdullah-al-yafii|Al-Yafi'i]]'s report that [[person/ismail-al-hadrami|Isma'il ibn Muhammad al-Hadrami]], asked about al-Ghazali's works, named three: Muhammad ibn Abd Allah, master of the prophets; Muhammad ibn Idris (al-Shafi'i), master of the imams; and Muhammad ibn Muhammad al-Ghazali, master of authors. {cite:ihya-kitab-al-shab-pts13-16 p. 779}
+- The story of the Maghribi jurist [[person/ali-ibn-hirzihim|Ibn Hirzihim]], who meant to burn the Ihya' and turned back after a dream. {cite:ihya-kitab-al-shab-pts13-16 p. 779} {cite:ihya-kitab-al-shab-pts13-16 p. 780}
+- A dream related by Ibn Asakir from Abu al-Fath al-Shawi in Mecca, in which he read the Ihya's Book of the Foundations of the Creed. {cite:ihya-kitab-al-shab-pts13-16 p. 780} {cite:ihya-kitab-al-shab-pts13-16 p. 781}
+- [[person/abd-al-ghafir-al-farisi|Abd al-Ghafir al-Farisi]]'s statement that the Ihya' is among his works without precedent; [[person/al-nawawi|al-Nawawi]]'s "the Ihya' was almost a Qur'an"; and Abu Muhammad al-Kazaruni's saying that if the sciences were erased they could be recovered from it. {cite:ihya-kitab-al-shab-pts13-16 p. 782}
+- That [[person/abdallah-al-aydarus|Shaykh Abd Allah al-Aydarus]] "almost knew it by heart", and said he spent years reading it and each day found in it what he had not seen before. {cite:ihya-kitab-al-shab-pts13-16 p. 782}
+- That Shaykh Ali made his son Abd al-Rahman read it to him throughout his life, so that he completed it with him twenty-five times. {cite:ihya-kitab-al-shab-pts13-16 p. 784}
 
-## Jawaban atas keberatan
-Al-Aidarous membagi apa yang dikritik oleh Al-Ihya menjadi dua kategori: posisi 'masalah yang tampak,' dan dalam jawabannya ia merujuk pada jawaban Al-Ghazali sendiri dalam [[work/al-imla-ala-mushkil-al-ihya|"Ejaan"]] Awal diteruskan; dan laporan serta laporan dibahas dalam rantai transmisi mereka. {cite:ihya-kitab-al-shab-pts13-16 p. 787} Pada yang kedua, ini didasarkan pada [[person/abd-al-rahim-al-iraqi|Al-Hafiz al-Iraqi]] Bahwa sebagian besar isi Ihya' bukanlah rekayasa, bahwa yang lemah dimanfaatkan dengan kebajikan dan kehalusan, dan bahwa buku-buku para imam para hafal dan fiqhologi awal mencakup yang lemah sampai al-Nawawi menunjukkannya. {cite:ihya-kitab-al-shab-pts13-16 p. 787} {cite:ihya-kitab-al-shab-pts13-16 p. 788} Dan berikut adalah laporannya [[event/burning-of-ghazali-books-maghrib|Pembakaran buku-buku Al-Ghazali di Maroko]] Atas perintah Sultan Ali bin Yusuf. {cite:ihya-kitab-al-shab-pts13-16 p. 788}
+## Answering the objections
+Al-Aydarus divides the objections to the Ihya' into two kinds: passages "difficult on the surface", for which he refers to al-Ghazali's own answer in [[work/al-imla-ala-mushkil-al-ihya|al-Imla']] and quotes its opening; and reports whose chains were criticised. {cite:ihya-kitab-al-shab-pts13-16 p. 787} For the second he relies on [[person/abd-al-rahim-al-iraqi|the hadith master al-Iraqi]]: most of the Ihya's reports are not fabricated, weak hadith may be acted on in matters of merit and heart-softening, and the books of the great hadith masters and of the early jurists also contained weak hadith until al-Nawawi drew attention to them. {cite:ihya-kitab-al-shab-pts13-16 p. 787} {cite:ihya-kitab-al-shab-pts13-16 p. 788} Here he gives the account of [[event/burning-of-ghazali-books-maghrib|the burning of al-Ghazali's books in the Maghrib]] on the order of the sultan Ali ibn Yusuf. {cite:ihya-kitab-al-shab-pts13-16 p. 788}
 
-## Terjemahan Al-Ghazali dalam kesimpulan
-Al-Aidarus melaporkan dari Ibn Asakir, Al-Yafi'i, dan Al-Isnawi bahwa Al-Ghazali lahir di Tus pada tahun 450 H, belajar hukum di sana, lalu datang ke Nishapur dan tetap tinggal di [[person/imam-al-haramayn-al-juwayni|Imam Dua Masjid Suci]] hingga ia menjadi 'orang-orang zamannya,' lalu menghadiri sebuah dewan [[person/nizam-al-mulk|Nizam al-Mulk]] Ia diangkat untuk mengajar di Sekolah Nizamiyya di Baghdad. {cite:ihya-kitab-al-shab-pts13-16 p. 788} {cite:ihya-kitab-al-shab-pts13-16 p. 789} Ia kemudian meninggalkan Baghdad dan prestisenya, mulai mengerjakan karya-karyanya, termasuk kebangkitan, dan berangkat ke Yerusalem untuk melawan diri sendiri. Ia kemudian kembali ke Tus untuk tinggal di rumah, di mana sebagian besar ajarannya adalah tafsir Al-Qur'an, hadis, dan sufisme hingga ia wafat pada hari Senin, tanggal keempat belas Jumada al-Awwal, 505 H. {cite:ihya-kitab-al-shab-pts13-16 p. 789} Ia juga mempresentasikan penglihatan tentang kebajikannya, termasuk satu yang dikaitkan dengan Abu al-Hasan al-Shadhili, dan pernyataan beberapa di antaranya Ibn Asakir bahwa al-Ghazali adalah pembaharu abad kelima. {cite:ihya-kitab-al-shab-pts13-16 p. 790}
+## Al-Ghazali's life in the conclusion
+Quoting Ibn Asakir, al-Yafi'i and al-Isnawi, al-Aydarus says al-Ghazali was born at Tus in 450, studied law there, then came to Nishapur and stayed with [[person/imam-al-haramayn-al-juwayni|Imam al-Haramayn]] until he became "the keenest debater of his time"; he then attended the court of [[person/nizam-al-mulk|Nizam al-Mulk]], who appointed him to teach at the Nizamiyya college in Baghdad. {cite:ihya-kitab-al-shab-pts13-16 p. 788} {cite:ihya-kitab-al-shab-pts13-16 p. 789} He later left Baghdad and the standing he had there, turned to writing, including the Ihya', went to Jerusalem devoted to disciplining the soul, then returned to Tus and kept to his house, teaching mostly Qur'anic exegesis, hadith and Sufism, until he died on Monday 14 Jumada al-Ula 505. {cite:ihya-kitab-al-shab-pts13-16 p. 789} He cites dreams in his favour, including one attributed to Abu al-Hasan al-Shadhili, and the view of a group of scholars, Ibn Asakir among them, that al-Ghazali was the renewer of the fifth century. {cite:ihya-kitab-al-shab-pts13-16 p. 790}
 
-## Untuk pengunjung muda
-Ini adalah surat yang ditulis oleh seorang ulama dari keluarga Al-Aidarus untuk menjelaskan mengapa banyak ulama menyukai buku "Al-Ihyaa," di mana ia mengumpulkan kata-kata dan kisah mereka serta menceritakan kisah kehidupan Al-Ghazali.
+## For young visitors
+This is a treatise by a scholar of the Aydarus family explaining why many scholars loved the book Ihya'. He collected what they said and told about it, and told the story of al-Ghazali's life.
 
-## Catatan untuk Peneliti
-- Numbers adalah halaman survei dalam edisi People's Book (cetak = survei + sekitar 2312).
-- Penglihatan dan mukjizat yang disampaikan dalam risalah ini dikaitkan dengan naratornya, dan museum tidak menghakiminya.
+## Notes for researchers
+- Page numbers are scan pages of the Kitab al-Sha'b edition (printed page = scan page + about 2312).
+- The dreams and wonders reported in the treatise are attributed to their narrators; the museum makes no judgement on them.

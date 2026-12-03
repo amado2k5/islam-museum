@@ -1,19 +1,17 @@
 ---
 id: concept/akhi-baba
 lang: en
-source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/akhi-baba.md}
+source_lang: en
+translators: ["Claude Code (claude-haiku-5-5)"]
 ---
-
 ## Overview
-Akhi Baba (umumnya ditulis sebagai 'Ahi Baba') adalah gelar Sheikh dari Akhi Uran Tekkiyeh dalam Qurşehir, dan juga diberikan kepada wakil-wakilnya dalam sekte Turki serta kepada para pemimpin sekte tersebut. {cite:encyclopaedia-of-islam-2 vol. 1 p. 345}
+Akhi Baba (also written Ahi Baba in popular speech) was the title of the shaykh of the tekke of Akhi Evran at Kirshehir. It was also given to his delegates in the Turkish guilds, and to the heads of those guilds. {cite:encyclopaedia-of-islam-2 vol. 1 p. 345}
 
-## Fungsi dalam sekte
-Saudara saya Baba, atau wakilnya atau perwakilan lokalnya, bertanggung jawab untuk menerima pangkat ke dalam sekte melalui upacara 'kushak, yang berarti mengencangkan ikat pinggang,' dan membayar biaya untuk itu. Gelar ini khususnya diberikan kepada kepala penyamak kulit dan orang kulit lainnya (sacrogelist dan tukang sepatu) di Anatolia, Rumelia, dan Bosnia. Saudara saya Baba secara bertahap memperluas kewenangannya atas sekte lain dan sekte-sekte mereka, hingga mereka menguasai sebagian besar organisasi kerajinan Turki di Anatolia dan provinsi Eropa, kecuali provinsi dengan populasi Arab. Dengan demikian, tekkeh di Karaşehir mengumpulkan kekayaan besar. Beberapa sekte bertahan dari pemerintahannya, termasuk yang di Ankara, yang sebelumnya merupakan benteng persaudaraan. {cite:encyclopaedia-of-islam-2 vol. 1 p. 345-346}
+## The office in the guilds
+The Akhi Baba, or his delegate or local representative, carried out the initiation of apprentices into the guilds through the ceremony of girding (kushak, or "putting on the belt"), for which fees were charged. The title was given above all to the heads of the tanners and other leather workers (saddlers and shoemakers) in Anatolia, Rumelia and Bosnia. The Akhi Babas gradually extended their control over other guilds and their girding, so that they came to control almost the whole Turkish guild organization in Anatolia and the European provinces, though not the provinces with an Arab population. This brought the tekke of Kirshehir great wealth. Some guilds escaped their control, among them those of Ankara, which had once been the stronghold of akhism. {cite:encyclopaedia-of-islam-2 vol. 1 p. 345-346}
 
-## Pengangkatan dan Tuduhan
-Saudara saya Baba mengklaim garis keturunan dari saudara saya Uran. Perwakilan lokal dipilih dari anggota komunitas, tetapi mereka tidak diwajibkan berasal dari komunitas tersebut, dan siapa pun yang penting dapat dipilih. Mereka membutuhkan izin (Ijazat Nama) dari saudara saya Baba Qarşehir dan sertifikat (Birat) yang membuktikan pengangkatan dari pemerintah. Saudara saya Baba si penyamak kulit adalah kepala seluruh organisasi kerajinan di kotanya, dan dia masih bisa diberhentikan. {cite:encyclopaedia-of-islam-2 vol. 1 p. 346}
+## Appointment and claims
+The Akhi Babas claimed descent from Akhi Evran. Local representatives were elected by the members of the guild, but did not have to belong to it; any notable person could be chosen. They needed a licence (idjazetname) from the Akhi Baba of Kirshehir and a diploma (berat) confirming the appointment from the government. The Akhi Baba of the tanners was also head of the whole guild organization in his town, though he could be deposed. {cite:encyclopaedia-of-islam-2 vol. 1 p. 346}
 
-## Pengaruh dan Penyelesaian
-Pengaruh saudara saya Baba Crimea mencapai puncaknya, karena komunitas para penyamak kulit juga memimpin perayaan sektarian. Pengiriman utusan menurun seiring dengan menurunnya sekte Turki menghadapi penetrasi ekonomi Barat, dan terakhir kali delegasi mencapai Bosnia adalah pada tahun 1886–1887. Di provinsi Ottoman, praktik ini tidak berhenti ketika sekte-sekte lama dihapuskan pada tahun 1908. {cite:encyclopaedia-of-islam-2 vol. 1 p. 346}
+## Influence and end
+The influence of the Akhi Babas reached as far as the Crimea, where the tanners' guild also took precedence in the guilds' celebrations. The practice of sending delegates declined with the decline of the Turkish guilds under Western economic penetration; a delegate came to Bosnia for the last time in 1886–87. In the Ottoman provinces it ended only with the abolition of the old guilds in 1908. {cite:encyclopaedia-of-islam-2 vol. 1 p. 346}

@@ -2,18 +2,17 @@
 id: concept/wadi-muhassir-fiqh
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/wadi-muhassir-fiqh.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Wadi Al-Mahsir adalah lembah antara Mina dan Mozdelifa dan tidak termasuk dalam keduanya; lembah ini dinamai menurut gajah Ibraha, yang telah menurun di sana. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16598}
+## Summary
+Wadi Muhassir is the valley between Mina and Muzdalifa that belongs to neither; it is named for Abraha's elephant, which was exhausted there. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16598}
 
-## Cepat coba
-Para peziarah disarankan untuk melaju sangat dekat setelah tiba setelah meninggalkan Muzdalifah, mengikuti Nabi yang dengan lembut menggerakkan unta di tempat tidurnya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16598} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16599}
+## Hastening through it
+Pilgrims are recommended to hasten for about a stone's throw when they reach it after leaving Muzdalifa, following the Prophet, who moved his camel gently at its bed. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16598} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16599}
 
-## Doa saat melewatinya
-Saat lewat, orang yang lewat disarankan untuk mengatakan apa yang biasa dikatakan Umar ibn al-Khattab. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16599}
+## Prayer on passing it
+On passing it, the passer-by is recommended to say what Umar ibn al-Khattab used to say. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16599}
 
-## berdiri di sana
-Sebagian besar ahli hukum percaya bahwa Wadi al-Muhassir bukanlah pelabuhan maupun Muzdalifah, dan bahwa berdiri di sana tidak cukup, seperti kata-kata tertulis: 'Setiap Muzdalifah adalah tempat berdiri; tinggalkan tempat tidur Muhsar.' {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16599} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16600}
-Beberapa Shafi'i menganggapnya bagian dari pelabuhan, mengutip laporan Al-Fadl ibn Abbas. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16600}
+## Standing there
+Most jurists hold that Wadi Muhassir is neither Mina nor Muzdalifa, and that standing there does not suffice, on the words: 'the whole of Muzdalifa is a place of standing; leave the bed of Muhassir'. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16599} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16600}
+Some Shafi'is hold it part of Mina, citing the report of al-Fadl ibn Abbas. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16600}

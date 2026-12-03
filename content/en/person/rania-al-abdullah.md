@@ -2,37 +2,36 @@
 id: person/rania-al-abdullah
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/rania-al-abdullah.md}
+translators: []
 ---
-## Ringkasan
-Rania Al Abdullah (lahir dengan nama Rania Eliasin pada 31 Agustus 1970) adalah Ratu Yordania dan istri Raja Abdullah II. {cite:wikipedia-rania-al-abdullah-ar}
+## Summary
+Rania Al-Abdullah (born Rania Al-Yassin, 31 August 1970) is Queen of Jordan as the wife of King Abdullah II. {cite:wikipedia-rania-al-abdullah-en}
 
-Kegiatan internalnya meliputi inisiatif di bidang pendidikan, pemuda, lingkungan, dan kesehatan. Ia telah menjadi pelopor global dalam pendidikan dan komunikasi antarbudaya, serta menulis tiga buku anak-anak: "Sandwich Swap," "The King's Gift," dan "Eternal Beauty." {cite:wikipedia-rania-al-abdullah-en}
+Her domestic activities include education, youth, environmental and health initiatives. Globally, she has campaigned for education and cross-cultural dialogue, and she has authored three children's books: The Sandwich Swap, The King's Gift and Eternal Beauty. {cite:wikipedia-rania-al-abdullah-en}
 
-## Kehidupan Awal dan Pendidikan
-Rania Al-Yassin lahir pada 31 Agustus 1970 di Kuwait dari orang tua Yordania keturunan Palestina; ayahnya Faisal Sidqi Al-Yassin berasal dari Tulkarm dan ibunya adalah Ilham Rasikh dari Nablus. Keluarga tersebut pindah ke Kuwait setelah perang 1967, di mana ayahnya bekerja sebagai dokter anak. {cite:wikipedia-rania-al-abdullah-en} {cite:wikipedia-rania-al-abdullah-ar}
+## Early life and education
+Rania Al-Yassin was born on 31 August 1970 in Kuwait to Jordanian parents of Palestinian origin. Her father, Faisal Sidqi Al-Yassin, was from Tulkarm and her mother, Ilham Rasekh, from Nablus; the family had relocated to Kuwait after the 1967 war, and her father worked there as a children's doctor. {cite:wikipedia-rania-al-abdullah-en} {cite:wikipedia-rania-al-abdullah-ar}
 
-Ia lulus dari New English School di Kuwait pada tahun 1991 dan meraih gelar administrasi bisnis dari American University di Kairo. Ia kemudian bekerja sebentar di bidang pemasaran di Citibank dan kemudian di Apple di Amman; keluarganya pindah ke Yordania setelah invasi Irak ke Kuwait pada tahun 1990. {cite:wikipedia-rania-al-abdullah-en}
+She graduated from the New English School in Kuwait in 1991 and earned a degree in business administration from the American University in Cairo. She then worked briefly in marketing for Citibank, followed by a job with Apple Inc. in Amman. The family had relocated to Jordan following the Iraqi invasion of Kuwait in 1990. {cite:wikipedia-rania-al-abdullah-en}
 
-## Pernikahan dan properti
-Dia menikah dengan Abdullah, yang saat itu seorang emir, pada 10 Juni 1993; ketika Abdullah naik tahta pada 7 Februari 1999, dia menjadi ratu dan secara resmi dinyatakan sebagai ratu pada 22 Maret 1999. {cite:wikipedia-rania-al-abdullah-en} {cite:wikidata-rania-al-abdullah}
+## Marriage and queenship
+She married Abdullah, then a prince, on 10 June 1993. When he acceded to the throne on 7 February 1999 she became queen; her proclamation as queen followed on 22 March 1999. {cite:wikipedia-rania-al-abdullah-en} {cite:wikidata-rania-al-abdullah}
 
-## Karya
-Rania mendirikan Jordan River Foundation pada tahun 1995, sebelum suaminya naik tahta; Jordan River Children Program menempatkan keselamatan anak di atas pertimbangan politik dan tabu budaya, dan pada tahun 1998 menghasilkan Program Perlindungan Anak untuk memenuhi kebutuhan anak-anak yang berisiko mengalami pelecehan dan meningkatkan kesadaran tentang kekerasan terhadap anak; setelah kematian dua anak akibat pelecehan pada awal 2009, ia menyerukan pertemuan darurat antara badan pemerintah dan non-pemerintah untuk membahas kekurangan sistem tersebut. {cite:wikipedia-rania-al-abdullah-en}
+## Work
+Rania founded the Jordan River Foundation in 1995, before her husband's accession. Its Jordan River Children Program placed children's welfare above political agendas and cultural taboos and led in 1998 to a Child Safety Program addressing children at risk of abuse and campaigning to raise public awareness of violence against children. After the deaths of two children from abuse in early 2009, she called an emergency meeting of government and non-government stakeholders to discuss where the system was failing. {cite:wikipedia-rania-al-abdullah-en}
 
-Karyanya di Yordania berfokus pada pendidikan, pemuda, lingkungan, dan kesehatan, dan ia adalah salah satu tokoh perempuan paling menonjol di dunia Arab yang memiliki minat pada hak anak dan perempuan. {cite:wikipedia-rania-al-abdullah-ar} {cite:wikipedia-rania-al-abdullah-en}
+Her work in Jordan centres on education, youth, environment and health initiatives, and she is among the Arab world's most prominent advocates of children's and women's rights. {cite:wikipedia-rania-al-abdullah-en} {cite:wikipedia-rania-al-abdullah-ar}
 
-Secara global, ia memperjuangkan pendidikan untuk semua dan komunikasi antarbudaya; dalam wawancara tahun 2016, ia menggambarkan Islam sebagai agama perdamaian, toleransi, belas kasih, dan sumber kenyamanan serta kekuatan bagi lebih dari 1,6 miliar Muslim. {cite:wikipedia-rania-al-abdullah-en}
+Globally, she has campaigned for education for all and for cross-cultural dialogue. Describing Islam in a 2016 interview, she stated that it is a religion of peace, tolerance and mercy, and a source of comfort and strength for more than 1.6 billion Muslims. {cite:wikipedia-rania-al-abdullah-en}
 
-Pada tahun 2008, ia meluncurkan saluran YouTube yang mengundang penonton untuk mengirimkan stereotip tentang Arab dan Muslim, dan selama lima bulan menerbitkan klip yang membahas kejahatan kehormatan, terorisme, dan hak-hak perempuan Arab; sebelumnya ia pernah membahas kesalahpahaman tentang Islam, terutama perempuan dalam Islam, di acara Oprah Winfrey tahun 2006. {cite:wikipedia-rania-al-abdullah-en}
+In 2008 she launched a YouTube channel inviting viewers to send their stereotypes of Arabs and Muslims, and over five months posted videos on subjects including honour killings, terrorism and the rights of Arab women; she had earlier discussed misconceptions about Islam, especially women in Islam, on The Oprah Winfrey Show in 2006. {cite:wikipedia-rania-al-abdullah-en}
 
-## Publikasi
-Ia menulis tiga buku anak-anak: "Sandwich Exchange," "The King's Gift," dan "Eternal Beauty." {cite:wikipedia-rania-al-abdullah-en}
+## Books
+She has authored three children's books: The Sandwich Swap, The King's Gift and Eternal Beauty. {cite:wikipedia-rania-al-abdullah-en}
 
 ## Personal life
-Dia dan Raja Abdullah memiliki empat putra, yang tertua adalah Putra Mahkota Hussein. {cite:wikipedia-rania-al-abdullah-ar} {cite:wikipedia-rania-al-abdullah-en}
+She and King Abdullah have four children; the eldest is Crown Prince Hussein. {cite:wikipedia-rania-al-abdullah-ar} {cite:wikipedia-rania-al-abdullah-en}
 
-## Referensi
-- Entitas dari sumber yang didefinisikan di atas, terdaftar di `data/source/`.
-- Revisi artikel ini harus diberi tanggal dan menyebutkan sumber yang mengubah setiap insiden.
+## Sources
+- The defined source entities cited above, recorded in `data/source/`.
+- Revisions of this article must be dated, and must name the source that changed each fact.

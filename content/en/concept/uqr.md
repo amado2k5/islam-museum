@@ -2,20 +2,19 @@
 id: concept/uqr
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/uqr.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Dalam kamus, 'al-'aq' adalah mas kawin, terutama mas kawin yang diberikan kepada wanita yang dipaksa atau diambil sebagai budak, serta mas kawin wanita yang mendapatkannya secara keliru {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11769}.
+## Summary
+In the lexicon, uqr is the dower, especially the dower given to a woman forced or taken as a slave-woman, and also the dower of a woman had by mistake {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11769}.
 
-## Jumlah
-Adapun wanita merdeka, itu adalah mas kawin biasa; untuk budak, itu sepersepuluh dari nilainya jika dia masih perawan dan setengahnya jika dia bukan perawan {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11769} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11770}.
+## Its amount
+For a free woman it is the customary dower; for a slave-woman it is a tenth of her value if she was a virgin and half of that if she was not {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11769} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11770}.
 
-## AJR و uqr
-AJR lebih luas dan mencakup biaya manfaat secara umum, sedangkan UQR hanya digunakan untuk kepentingan tubuh perempuan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11770}.
+## Ajr and uqr
+Ajr is wider and covers the price of benefits generally, while uqr is used only of benefit from the woman's body {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11770}.
 
-## Kapan waktu tunggu
-Mas kawin harus dibayar dalam pernikahan yang sah sesuai kontrak dan penyelesaian, dan dalam pernikahan batal setelah selesai; mahar juga harus dibayar untuk hubungan seksual yang salah. Para ahli hukum berbeda pendapat apakah mas kawin tetap atau mas kawin tradisional yang harus dibayar {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11770}.
+## When it is due
+The dower is due in a valid marriage on the contract and consummation, and in a void marriage on consummation; it is also due for intercourse under a mistake. The jurists differ on whether the stipulated dower or the customary dower is due {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11770}.
 
-## Lokasi Pencarian
-Aturan mahar diatur dengan 'Muhrr', dan kesalahan diatur dengan 'shubha' {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11770}.
+## Where to look further
+The rules of dower are treated under «mahr», and mistake under «shubha» {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11770}.

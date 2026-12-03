@@ -2,14 +2,13 @@
 id: place/ayn-al-sayd
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/ayn-al-sayd.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Ain al-Sayyid: sebuah mata air di antara mata air al-Taff.
+Ayn al-Sayd: a spring among the springs of al-Tuff.
 
-## Nama dan kisahnya
-Al-Baldhuri menceritakan bahwa pulau ini dinamai demikian karena ikan dulu berkumpul di sana. Pulau itu dulu disegel, dan kaki seekor kuda Muslim ditanam di dalamnya, sehingga ia menggali dan air itu muncul kepadanya. Ia mengumpulkan sekelompok orang untuk membantunya membuka dan membersihkannya hingga akhirnya dipulihkan. {cite:futuh-buldan-maarif-1407 p.419}
+## Its name and its story
+al-Baladhuri reports that it was so named because fish gathered in it. It used to be blocked up, and the legs of a Muslim man's horse sank into it, so he dug and water appeared to him. He gathered a group of people who helped him uncover and clean it until it was restored. {cite:futuh-buldan-maarif-1407 p.419}
 
-## Kepemilikan Beliau
-Mata air ini diwariskan kepada Isa ibn Ali, yang membelinya dari keturunan Hasan ibn al-Hasan ibn Ali ibn Abi Talib. Di tangan al-Hasan ibn al-Hasan adalah um Kulthum, putri al-Hasan ibn al-Hasan. Al-Baldhuri menyebutkan bahwa Muawiya memberikan 'Ayn al-Sayyid ini kepada Hasan ibn Ali, antara lain, sebagai imbalan atas kekhalifahan. {cite:futuh-buldan-maarif-1407 p.420}
+## Its ownership
+The spring passed to Isa ibn Ali, who had bought it from the descendants of al-Hasan ibn al-Hasan ibn Ali ibn Abi Talib. It was in the hands of al-Hasan ibn al-Hasan, Umm Kulthum daughter of al-Hasan ibn al-Hasan. al-Baladhuri reports that Mu'awiya granted al-Hasan ibn Ali this Ayn al-Sayd, together with other things, in exchange for the caliphate. {cite:futuh-buldan-maarif-1407 p.420}

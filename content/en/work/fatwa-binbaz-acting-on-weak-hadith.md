@@ -2,22 +2,21 @@
 id: work/fatwa-binbaz-acting-on-weak-hadith
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/fatwa-binbaz-acting-on-weak-hadith.md}
+translators: []
 ---
 
-## Ringkasan
+## Summary
 
-Pertanyaan singkat tentang bertindak berdasarkan hadits lemah, di mana [[person/ibn-baz-abd-al-aziz|Ibn Baz]] Dia menjawab bahwa "lemah" mencakup nilai yang memiliki aturan berbeda. {cite:binbaz fatwa 1014}
+A short question on acting upon a weak hadith, in which [[person/abd-al-aziz-ibn-baz|Ibn Baz]] answered that "weak" covers grades with different rulings. {cite:binbaz fatwa 1014}
 
 ## The question
 
-Penanya bertanya apakah mungkin bertindak berdasarkan hadits yang lemah. {cite:binbaz fatwa 1014}
+The questioner asked whether a weak hadith may be acted upon. {cite:binbaz fatwa 1014}
 
 ## The answer
 
-Ibn Baz membagi laporan yang digambarkan lemah menjadi beberapa jenis. {cite:binbaz fatwa 1014} Menurut pendapatnya, laporan yang baik dengan rantai yang baik sedang dilaksanakan. {cite:binbaz fatwa 1014} Laporan yang sangat lemah tidak ditindaklanjuti. {cite:binbaz fatwa 1014} Sebagai contoh kelemahan parah, pembohong dalam rantai, narator dengan ingatan yang sangat buruk, atau putus dalam rantai. {cite:binbaz fatwa 1014}
+Ibn Baz divided reports described as weak into several kinds. {cite:binbaz fatwa 1014} A report that is hasan with a good chain is, in his view, acted upon. {cite:binbaz fatwa 1014} A severely weak report is not acted upon. {cite:binbaz fatwa 1014} As examples of severe weakness he gave a liar in the chain, a narrator of very poor memory, or a break in the chain. {cite:binbaz fatwa 1014}
 
 ## About this record
 
-Jawabannya dipublikasikan di binbaz.org.sa, situs resmi warisan Ibn Baz, sebagai Fatwa 1014 dalam seri Al-Jami' Al-Kabir. {cite:binbaz fatwa 1014} Museum mencatat jawaban ini sebagai teks sejarah yang dikaitkan dengan penulisnya; tidak ada putusan khusus yang dikeluarkan mengenainya.
+The answer is published on binbaz.org.sa, the official site of Ibn Baz's legacy, as fatwa 1014 in the al-Jami al-Kabir series. {cite:binbaz fatwa 1014} The museum records this answer as a historical text attributed to its author; it issues no ruling of its own.

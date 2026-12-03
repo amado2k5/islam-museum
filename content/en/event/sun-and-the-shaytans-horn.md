@@ -2,15 +2,14 @@
 id: event/sun-and-the-shaytans-horn
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/sun-and-the-shaytans-horn.md}
+translators: ["Devin (SWE-2 High), draft translation"]
 ---
 
 ## The story
-Al-Muwattah menceritakan dari Zaid bin Aslam dari Ata bin Yasar dari Abdullah Al-Sunbihi bahwa Nabi berkata matahari terbit dengan tanduk Setan: ketika terbit, ia menjauh darinya; ketika berdiri, ia menyatu; ketika jatuh, ia terpisah; ketika mendekati matahari terbenam, ia menyatunya; ketika terbenam, ia terpisah — dan doa dilarang pada jam-jam tersebut {cite:muwatta-maruf-1997} [[passage/muwatta-1-584|Moata 584]].
+Al-Muwatta relates from Zayd ibn Aslam from Ata ibn Yasar from Abdullah al-Sunabihi that the Prophet reported the sun rises with the shaytan's horn: when it climbs he parts from it, when it stands he joins it, when it declines he parts, when it nears sunset he joins it, when it sets he parts — and he forbade prayer in those hours {cite:muwatta-maruf-1997} [[passage/muwatta-1-584|Muwatta 584]].
 
-## Makna
-Hadis ini adalah salah satu dasar larangan salat pada waktu yang tidak menyenangkan; tanduk Setan mengiringi matahari pada jam-jam tertentu {cite:muwatta-maruf-1997}.
+## The meaning
+This hadith is among the foundations of the prohibition of prayer in disliked times; the shaytan's horn accompanies the sun in certain hours {cite:muwatta-maruf-1997}.
 
 ## Notes
-Sebuah pendamping dari laporan Omar tentang Tanduk Setan saat matahari terbit dan terbenam; browser ini menampilkan hal itu di bagian iblis. {cite:muwatta-maruf-1997}.
+Companion to Umar's report on the shaytan's horn at sunrise and sunset; this browser shows it in the devils section {cite:muwatta-maruf-1997}.

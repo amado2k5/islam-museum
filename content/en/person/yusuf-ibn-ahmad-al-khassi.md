@@ -2,8 +2,7 @@
 id: person/yusuf-ibn-ahmad-al-khassi
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/yusuf-ibn-ahmad-al-khassi.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Yusuf ibn Ahmad ibn Abi Bakr, Najm al-Din al-Khasi, dinamai menurut al-Khass di sebuah desa Khwarazm, seorang ahli hukum Hanafi, adalah seorang imam yang berbudi luhur. Ia mempelajari hukum di bawah bimbingan Abu Bakr Muhammad ibn Abdullah, al-Sadr al-Shahid Hussam al-Din Umar, dan al-Hasan Qadikhan. Ia menulis buku al-Fatawa wa Mukhtasar al-Fusul. (634-?H). {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13353}
+## Summary
+Yusuf ibn Ahmad ibn Abi Bakr, Najm al-Din al-Khassi, from the village of al-Khass in Khwarazm. A Hanafi jurist and a distinguished imam, he studied with Abu Bakr Muhammad ibn Abd Allah and with al-Sadr al-Shahid Husam al-Din Umar and al-Hasan Qadikhan. His works include al-Fatawa and Mukhtasar al-Fusul. Birth 634 H as printed; death not given. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13353}

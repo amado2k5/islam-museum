@@ -2,29 +2,29 @@
 id: work/surat-al-ard-ibn-hawqal
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/surat-al-ard-ibn-hawqal.md}
+translators: ["Claude Code (OCR-harvest worker K), claude-opus-5-5, translation from the Arabic, run ocr-harvest-2026-11-04"]
+status: { review: published }
+provenance: { generated_by: "Claude Code (OCR-harvest worker K)", model: claude-opus-5-5, run: ocr-harvest-2026-11-04, source: "Surat al-Ard, Dar Maktabat al-Hayat, Beirut 1992: PDF pp. 1–12, 437–438" }
 ---
-## Ringkasan
-Buku "Gambar Bumi" [[person/ibn-hawqal|Abu al-Qasim ibn Hawqal al-Nasibi]] Tentang Geografi Tanah Islam. Dalam beberapa salinannya, judulnya tertulis: "Rute, Kerajaan, Tanah, dan Kehancuran, menyebutkan wilayah dan negara sepanjang zaman, sifat rakyat mereka dan karakteristik tanah di dalam diri mereka sendiri, serta menyebutkan pajak, pajak, dan eksploitasi mereka." {cite:surat-al-ard-ibn-hawqal-dar-maktabat-al-hayat-1992 p. 6}
+## Summary
+*Surat al-Ard* ("The Image of the Earth") is [[person/ibn-hawqal|Abu al-Qasim Ibn Hawqal al-Nasibi]]'s geography of the lands of Islam. Some copies carry the title "Routes and Realms, Deserts and Perils, and an account of the provinces and lands through the ages, the nature of their people and the properties of the lands themselves, their revenues, land tax and yields". {cite:surat-al-ard-ibn-hawqal-dar-maktabat-al-hayat-1992 p. 6}
 
-## Tujuan dan metodologinya
-- Ibn Hawqal mengatakan bahwa ia menulis bukunya yang menggambarkan bentuk-bentuk bumi dan ukurannya dalam panjang dan lebar, wilayah tanah, lokasi Ghamir di antaranya, dan dua kota "dari seluruh negeri Islam," merinci kota dan perbuatan mereka. {cite:surat-al-ard-ibn-hawqal-dar-maktabat-al-hayat-1992 p. 9}
-- Ia mengatakan bahwa ia tidak berniat membagi tanah di antara tujuh provinsi, karena "gambaran Indian," meskipun benar, sering kali campur aduk. Ia memberikan setiap bagian "gambaran dan bentuk" unik yang menceritakan lokasi wilayah tersebut, lalu menyebutkan kota-kota sekitar, sungai, laut, kekayaan, pajak, pajak, pajak, jarak, dan perdagangan. {cite:surat-al-ard-ibn-hawqal-dar-maktabat-al-hayat-1992 p. 9}
-- Disebutkan bahwa yang menginspirasinya menulis adalah hasratnya sejak kecil membaca buku-buku tentang jalur-jalur tersebut, dan ia tidak menemukan buku yang meyakinkan di dalamnya. Ia didukung oleh perjalanan yang terus-menerus dan ketidaknyamanannya dengan tanah airnya, mencari nafkah, tirani penguasa, dan kesulitan yang terus berlangsung bagi rakyat Timur. {cite:surat-al-ard-ibn-hawqal-dar-maktabat-al-hayat-1992 p. 9}
-- Ia mengatakan tujuannya adalah "menggambarkan wilayah-wilayah yang tidak pernah disebutkan oleh siapa pun dari mereka yang melihatnya," dan ia meninggalkan penyelidikan kisah manusia dan raja karena kebencian akan panjang cerita. {cite:surat-al-ard-ibn-hawqal-dar-maktabat-al-hayat-1992 p. 10}
+## Aim and method
+- Ibn Hawqal says he wrote the book on the shape of the earth and its extent in length and breadth, and on the provinces and their waste and cultivated land, "of all the lands of Islam", detailing their cities and districts. {cite:surat-al-ard-ibn-hawqal-dar-maktabat-al-hayat-1992 p. 9}
+- He did not follow the division of the earth into seven climes, because "the Indian image", though correct, is very confused. Instead he made "a drawing and shape" for each region showing its position, then described its surroundings and its cities, rivers, seas, wealth, revenues, tithes, land tax, distances and trade. {cite:surat-al-ard-ibn-hawqal-dar-maktabat-al-hayat-1992 p. 9}
+- He says that what moved him to write was his love, since boyhood, of reading books of routes, in none of which he found a satisfying work. Continuous travel helped him, and so did his uprooting from his homeland in search of a living, through the injustice of rulers and the hardships besetting the people of the east. {cite:surat-al-ard-ibn-hawqal-dar-maktabat-al-hayat-1992 p. 9}
+- His aim, he says, is "to portray these regions, which no one I know of who saw them has described". He left out fuller accounts of notable men and rulers to avoid tedium. {cite:surat-al-ard-ibn-hawqal-dar-maktabat-al-hayat-1992 p. 10}
 
-## Awal Perjalanan Hidupnya
-Disebutkan bahwa ia memulai perjalanannya dari Baghdad, "Kota Damai," pada hari Kamis, 7 Ramadan, 331 H. Hari itu adalah hari di mana Abu Muhammad al-Hasan ibn Abdullah ibn Hamdan, yang dijuluki [[person/nasir-al-dawla|Nasser al-Dawla]], dari situ ia dikalahkan ke tanah Rabi'ah. Pada saat itu, Ibn Hawqal masih muda. {cite:surat-al-ard-ibn-hawqal-dar-maktabat-al-hayat-1992 p. 9-10}
+## The start of his journey
+He set out from Baghdad, "the City of Peace", on Thursday 7 Ramadan 331 AH. That was the day Abu Muhammad al-Hasan ibn 'Abd Allah ibn Hamdan, titled [[person/nasir-al-dawla|Nasir al-Dawla]], fled the city in defeat for Diyar Rabi'a. Ibn Hawqal was then still young. {cite:surat-al-ard-ibn-hawqal-dar-maktabat-al-hayat-1992 p. 9-10}
 
-## Wilayahnya
-Buku dalam buletin ini dibagi menjadi dua bagian: {cite:surat-al-ard-ibn-hawqal-dar-maktabat-al-hayat-1992 p. 437-438}
-- **Bagian Satu**: Deskripsi daratan, tanah Arab, Laut Persia, Maghreb, Andalusia, Sisilia, Mesir, Levant, Laut Romawi, Semenanjung Arab, dan Irak.
-- **Bagian Dua**: Khuzestan, Fars, Kerman, Sindh, Armenia, Azerbaijan, Ran, pegunungan, Daylam dan Tabaristan, Laut Kaspia, fase Khorasan dan Persia, Sijistan, Khorasan, dan Transoxiana, lalu kesimpulan dari buku.
+## Its regions
+In this edition the book runs in two parts: {cite:surat-al-ard-ibn-hawqal-dar-maktabat-al-hayat-1992 p. 437-438}
+- **Part one**: the image of the earth, Arabia, the Persian Sea, the Maghrib, al-Andalus, Sicily, Egypt, Syria, the Mediterranean, the Jazira and Iraq.
+- **Part two**: Khuzistan, Fars, Kirman, Sind, Armenia, Azerbaijan and Arran, the Jibal, Daylam and Tabaristan, the Caspian, the desert of Khurasan and Fars, Sijistan, Khurasan, Transoxiana, and the conclusion.
 
-## Keterkaitannya dengan buku Al-Istakhri
-Pendahuluan penerbit menyatakan bahwa Ibn Hawqal mengulas 'Al-Masalik wa al-Mamalik' karya Abu Ishaq al-Istakhri ([[person/al-istakhri-ibrahim-ibn-muhammad|Al-Istakhri]]) jadi ia menulis ulang buku itu sambil mempertahankan judul dan atribusi kepada dirinya sendiri. Ia mengatakan bahwa lebih dari satu orang mendapat manfaat dari bukunya, terutama [[person/yaqut-al-hamawi|Ruby]] Dalam 'Mu'jam al-Buldan'. Ini adalah putusan penerbit. {cite:surat-al-ard-ibn-hawqal-dar-maktabat-al-hayat-1992 p. 5}
+## Its relation to al-Istakhri's book
+The publisher's preface says Ibn Hawqal took the al-Masalik wa-al-Mamalik of Abu Ishaq [[person/al-istakhri-ibrahim-ibn-muhammad|al-Istakhri]], rewrote it keeping its title, and ascribed it to himself. It adds that several later authors drew on his book, especially [[person/yaqut-al-hamawi|Yaqut]] in Mu'jam al-Buldan. This is the publisher's judgement. {cite:surat-al-ard-ibn-hawqal-dar-maktabat-al-hayat-1992 p. 5}
 
-## Buletin Ini
-Buku ini diterbitkan oleh Dar Maktabat Al-Hayat di Beirut pada tahun 1992 dalam dua volume. Penerbit menyebutkan bahwa buku ini dicetak dua kali di Leiden: pertama dengan judul "Paths, Kingdoms, Failures, and Destruction," dan kemudian dalam edisi yang diperbaiki berjudul "The Image of the Earth." {cite:surat-al-ard-ibn-hawqal-dar-maktabat-al-hayat-1992 p. 3} {cite:surat-al-ard-ibn-hawqal-dar-maktabat-al-hayat-1992 p. 5}
+## This edition
+Published by Dar Maktabat al-Hayat in Beirut in 1992, in two parts. The publisher notes that the book was printed twice at Leiden: first as al-Masalik wa-al-Mamalik wa-al-Mafawiz wa-al-Mahalik, then in an improved edition as Surat al-Ard. {cite:surat-al-ard-ibn-hawqal-dar-maktabat-al-hayat-1992 p. 3} {cite:surat-al-ard-ibn-hawqal-dar-maktabat-al-hayat-1992 p. 5}

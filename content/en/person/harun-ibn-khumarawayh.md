@@ -2,13 +2,13 @@
 id: person/harun-ibn-khumarawayh
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/harun-ibn-khumarawayh.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Harun ibn Khumarawayh, saudara dari pasukan Bin Khumarawayh. Al-Mas'udi menyebutkan bahwa ia ditugaskan ke Mesir pada tahun 283 H, ketika ia menangkap sebuah pasukan setelah kerusuhan yang menyebabkan Ali ibn Ahmad al-Mardani tewas. Para tentara membenci pasukan yang membawa pelayannya Najah, yang dikenal sebagai Tulunun. {cite:muruj-al-dhahab p.620}
 
-## Di Ibn al-Jawzi
-Ibn al-Jawzi menyebutkan bahwa mereka memaksanya duduk setelah saudaranya membunuh pasukan pada tahun 282 H, dan diputuskan bahwa ia akan dibawa ke kas al-Mu'tady setiap tahun seribu lima ratus ribu dinar. Ketika al-Muktafi menjabat, ia digulingkan dan diangkat menjadi Ahmad ibn Sulayman al-Wathiqi, mengambil kekayaan keluarga Tulun, yang merupakan pilihan terakhir mereka. {cite:muntazam-ibn-al-jawzi p.155}
+## Overview
+Harun ibn Khumarawayh, brother of Jaysh ibn Khumarawayh. Al-Mas'udi reports that he was set up in place of his brother over Egypt in 283 AH, when Jaysh was arrested after a riot in which Ali ibn Ahmad al-Mardani was killed. The soldiers had resented Jaysh's promotion of his servant Najah, known as al-Tulunī. {cite:muruj-al-dhahab p.620}
 
-Ada perbedaan antara kedua sumber tersebut mengenai tahun (282 H dan 283 H) dan metode mendeskripsikan peristiwa-peristiwa tersebut, dan keduanya tidak dipisahkan di sini.
+## In Ibn al-Jawzi
+Ibn al-Jawzi reports that after his brother Jaysh was killed in 282 AH, they had him seated, and it was settled that one million five hundred thousand dinars would be carried to the treasury of al-Mu'tadid each year. When al-Muktafi came to power, he removed him and appointed Ahmad ibn Sulayman al-Wathiqi, who took the wealth of the house of Tulun, and that was the end of their affairs. {cite:muntazam-ibn-al-jawzi p.155}
+
+The two sources differ on the year (282 AH and 283 AH) and on how they describe the events; they are not reconciled here.

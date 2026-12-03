@@ -2,17 +2,16 @@
 id: person/waad-al-kateab
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/waad-al-kateab.md}
+translators: []
 ---
 
 ## Summary
 
-Waad Al-Khatib (lahir sekitar tahun 1991) adalah nama pena seorang jurnalis, sutradara, dan aktivis asal Suriah. Film dokumenternya "For Sama" (2019) memenangkan BAFTA Award untuk Dokumenter Terbaik dan dinominasikan untuk Academy Award kategori Dokumenter Fitur Terbaik {cite:wikipedia-waad-al-kateab-en} {cite:wikipedia-waad-al-kateab-ar}. Majalah Time memasukkannya dalam daftar 100 orang paling berpengaruh pada tahun 2020 {cite:wikipedia-waad-al-kateab-en}.
+Waad Al-Kateab (born c. 1991) is the pseudonym of a Syrian journalist, filmmaker and activist whose documentary For Sama (2019) won the BAFTA for Best Documentary and was nominated for the Academy Award for Best Documentary Feature {cite:wikipedia-waad-al-kateab-en} {cite:wikipedia-waad-al-kateab-ar}. She was included in Time's 100 Most Influential People in 2020 {cite:wikipedia-waad-al-kateab-en}.
 
-## Kehidupan dan karyanya
+## Life and work
 
-Al-Khatib pindah ke Aleppo pada tahun 2009 pada usia delapan belas tahun untuk belajar di Universitas Aleppo. Dengan pecahnya perang saudara Suriah pada tahun 2011, ia mulai bekerja sebagai jurnalis warga untuk Channel 4 Inggris {cite:wikipedia-waad-al-kateab-en} {cite:wikipedia-waad-al-kateab-ar}. Selama pengepungan Aleppo, ia mendokumentasikan hidupnya selama lima tahun, menikah dengan Hamza sang dokter, melahirkan putrinya Sama, dan menerima Penghargaan Emmy internasional atas liputannya, menjadikannya orang Suriah pertama yang menerimanya {cite:wikipedia-waad-al-kateab-en}. "For Sama," yang ia sutradarai bersama Edward Watts, memenangkan Golden Eye di Cannes tahun 2019 dan menjadi film dokumenter dengan nominasi terbanyak dalam sejarah BAFTA dengan empat nominasi {cite:wikipedia-waad-al-kateab-en} {cite:wikipedia-waad-al-kateab-ar}. Setelah melarikan diri dari Aleppo pada Desember 2016, ia menetap di Inggris bersama suami dan dua putrinya {cite:wikipedia-waad-al-kateab-en}. Tidak ada teks yang dibaca dari register ini yang menyebutkan pengkhotbah itu sendiri, sehingga catatan agamanya tidak diketahui {cite:wikipedia-waad-al-kateab-en} {cite:wikipedia-waad-al-kateab-ar} {cite:wikidata-waad-al-kateab}.
+Al-Kateab moved to Aleppo in 2009, aged eighteen, to study at the University of Aleppo, and when the Syrian Civil War broke out in 2011 she began reporting as a citizen journalist for Channel 4 News in the United Kingdom {cite:wikipedia-waad-al-kateab-en} {cite:wikipedia-waad-al-kateab-ar}. She stayed through the siege of Aleppo, documenting her life over five years as she married Hamza, a doctor, and gave birth to their daughter Sama; her coverage won an International Emmy, the first for a Syrian {cite:wikipedia-waad-al-kateab-en}. For Sama, co-directed with Edward Watts, won the Prix L'Oeil d'or at Cannes in 2019 and became the most nominated documentary in BAFTA history with four nominations {cite:wikipedia-waad-al-kateab-en} {cite:wikipedia-waad-al-kateab-ar}. After fleeing Aleppo in December 2016 she settled in the United Kingdom with her husband and daughters {cite:wikipedia-waad-al-kateab-en}. No text read for this record names a faith for Al-Kateab herself, so her faith is recorded as unknown {cite:wikipedia-waad-al-kateab-en} {cite:wikipedia-waad-al-kateab-ar} {cite:wikidata-waad-al-kateab}.
 
 ## Sources
 

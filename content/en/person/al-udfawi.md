@@ -2,10 +2,9 @@
 id: person/al-udfawi
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-udfawi.md}
+translators: ["Devin (SWE-2 Medium), draft translation"]
 ---
-## Ringkasan
-Ja'far ibn Tha'lab ibn Ja'far al-Adfawi, Abu al-Fadl Kamal al-Din: Seorang sejarawan, berpengetahuan dalam sastra, firisprudensi, hukum warisan, dan musik. Ia lahir di Adfu, Mesir Hulu, belajar di Qus dan Kairo, dan meninggal di Kairo pada tahun 748 H (1347 M) setelah kembali dari Haji. {cite:al-aalam v.2 p.122}
+## Overview
+Ja'far ibn Tha'lab ibn Ja'far al-Udfawi, Abu al-Fadl Kamal al-Din, was a historian versed in letters, fiqh, the law of inheritance and music. Born at Edfu in Upper Egypt, he studied at Qus and Cairo and died at Cairo in 748 AH (1347 CE) after returning from the pilgrimage. {cite:al-aalam v.2 p.122}
 
-Ia menulis "Al-Tali' Al-Sa'id Al-Jami' li Asma' Nojaba' Al-Sa'id," di mana ia menulis biografi para pria pada zamannya, dan "Al-Badr Al-Safir wa Tuhfat Al-Musafir" dalam dua jilid yang ditulis pada tahun 790 H, di mana ia menulis biografi beberapa pria abad ketujuh H, serta "Al-Imta' bi Ahkam al-Sama'" dan "Fara'id al-Fawa'id" dalam ilmu warisan. Ia juga menulis puisi dan prosa. {cite:al-aalam v.2 p.122}
+His works include al-Tali' al-Sa'id al-Jami' li-Asma' Nujaba' al-Sa'id, biographies of the men of his time; al-Badr al-Safir wa-Tuhfat al-Musafir in two volumes written in 790 AH on men of the seventh Hijri century; al-Imta' bi-Ahkam al-Sama'; and Fara'id al-Fawa'id on inheritance, besides verse and prose. {cite:al-aalam v.2 p.122}

@@ -2,11 +2,10 @@
 id: person/al-muwaffaq-al-iskafi
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-muwaffaq-al-iskafi.md}
+translators: []
 ---
 ## Overview
-Al-Hasan ibn Muhammad ibn Ismail, Abu Ali al-Iskafi, dijuluki Mukhli; maju di istana Baha' al-Dawla ibn Nasir, memerintah Baghdad—menyita orang Yahudi dan mengambil dinar dari mereka—lalu melarikan diri ke rawa Al-Batiha di mana ia tinggal selama dua tahun, kemudian muncul dan menjadi wazir Baha' al-Dawla; berani dalam perang dan menang — serta merebut tanah Persia dari mereka yang menguasainya. {cite:muntazam-ibn-al-jawzi j.7 p.228-229}
+Al-Hasan b. Muhammad b. Isma'il, Abu 'Ali al-Iskafi, surnamed al-Muwaffaq; advanced at the court of Baha' al-Dawla b. Nasir, he governed Baghdad — seizing the Jews and taking dinars from them — then fled to the Batihah marsh where he dwelt two years, came out and became Baha' al-Dawla's vizier; lion-hearted in wars and victorious — he took the land of Fars from those who held it. {cite:muntazam-ibn-al-jawzi j.7 p.228-229}
 
-## Akhir Hidupnya
-Bintangnya terbit begitu tinggi sehingga salah satu dari mereka berkata kepada Baha' al-Dawla: "Semoga Allah menghiasi kamu, Tuhan kami, di mata rekonsiliasi" — ia lama dihukum dan kemudian dibunuh pada tahun 394 pada usia empat puluh sembilan tahun. {cite:muntazam-ibn-al-jawzi j.7 p.228-229}
+## His end
+His star rose so high that someone said to Baha' al-Dawla: "May God adorn you, our lord, in the eye of al-Muwaffaq" — he was punished at length, then killed in 394 at forty-nine. {cite:muntazam-ibn-al-jawzi j.7 p.228-229}

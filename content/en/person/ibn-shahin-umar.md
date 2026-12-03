@@ -2,14 +2,13 @@
 id: person/ibn-shahin-umar
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibn-shahin-umar.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Umar ibn Uthman Abu Hafs al-Wa'iyy, dikenal sebagai Ibn Shahin (297–385 H), seorang ulama hadis Baghdad di wilayah timur, penulis tiga puluh tiga karya. {cite:muntazam-ibn-al-jawzi j.7 p.186-187}
+## Summary
+Umar ibn Uthman, Abu Hafs al-Waʿiz, known as Ibn Shahin (297–385 AH), hadith scholar of Baghdad's eastern side and author of thirty-three works. {cite:muntazam-ibn-al-jawzi j.7 p.186-187}
 
-## Sebelas tahun
-Ibn Shaheen berkata: Pertama kali saya menulis hadis adalah di tangan saya sendiri pada tahun 308, ketika saya berusia sebelas tahun. Demikian pula, tiga guru saya menulis pada usia ini, dan saya diberkati oleh mereka: Abu al-Qasim al-Baghawi, Abu Bakr ibn Sa'id, dan Abu Bakr ibn Abi Dawud. {cite:muntazam-ibn-al-jawzi j.7 p.186}
+## Eleven years old
+Ibn Shahin said: "The first time I wrote hadith with my own hand was in the year 308 AH, when I was eleven years old. Three of my shaykhs had likewise written at that age, and I took blessing from them: Abu al-Qasim al-Baghawi, Abu Bakr ibn Ṣāʿid and Abu Bakr ibn Abi Dawud." {cite:muntazam-ibn-al-jawzi j.7 p.186}
 
-## Tiga puluh tiga diklasifikasikan
-Ia berkata: Saya menulis tiga puluh tiga karya, salah satunya adalah Al-Tafsir Al-Kabir dalam seribu jilid, Musnad seribu lima ratus jilid, Al-Tarikh seratus lima puluh jilid, dan Al-Zuhd seratus jilid. Ia menghitung jumlah tinta yang dibelinya hingga saat itu dan jumlahnya tujuh ratus dirham. Ia meninggal pada tanggal dua puluh satu Dhu al-Hijjah tahun tiga ratus delapan puluh lima dan dimakamkan di pemakaman Bab Harb. {cite:muntazam-ibn-al-jawzi j.7 p.186-187}
+## Thirty-three works
+He said: "I composed thirty-three works: the great commentary (al-Tafsir al-Kabir) in a thousand parts, the Musnad in one thousand five hundred parts, the History in a hundred and fifty parts, and the book on asceticism in a hundred parts." He once reckoned up what he had bought of ink up to that time, and it came to seven hundred dirhams. He died on the twenty-first of Dhu al-Hijja in the year 385 AH and was buried in the cemetery of Bab Harb. {cite:muntazam-ibn-al-jawzi j.7 p.186-187}

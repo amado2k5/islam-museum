@@ -2,14 +2,13 @@
 id: concept/ibn-makhad
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/ibn-makhad.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Ibn Mukhd adalah unta betina muda yang telah memasuki tahun keduanya. Namanya demikian karena ibunya bergabung dengan wanita hamil (Mukhadd), meskipun dia tidak hamil. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1466}
+## Summary
+Ibn makhad is the young of a she-camel that has entered its second year. It is so named because its mother has joined the pregnant (makhad), even if she is not pregnant. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1466}
 
 ## Zakat
-Aturan dasarnya adalah itu tidak cukup. Hanafi mengizinkan mengambilnya pada nilai anak perempuan makhd, karena menurut mereka, nilai itu cukup untuk setiap jenis zakat. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1466}
+The basic rule is that it does not suffice. The Hanafis allow taking it at the value of a bint makhad, since in their view value suffices for every kind of zakat. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1466}
 
-## uang darah
-Mereka dapat dianggap sebagai kategori uang darah ringan menurut pandangan Hanafi, Hanbali, dan satu pandangan Shafi'i. Maliki dan pendapat Shafi'i yang diterima menyangkal hal ini. Para ahli hukum setuju bahwa ini bukan termasuk kategori uang darah berat. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1466} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1467}
+## Blood money
+It may be counted among the categories of the light diya according to the Hanafis, the Hanbalis and one Shafi'i view. The Malikis, and the accepted Shafi'i view, deny this. The jurists agree that it is not one of the categories of the heavy diya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1466} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1467}

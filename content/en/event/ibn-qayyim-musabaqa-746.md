@@ -2,9 +2,8 @@
 id: event/ibn-qayyim-musabaqa-746
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/ibn-qayyim-musabaqa-746.md}
+translators: ["Devin (SWE-2 Medium), draft translation"]
 ---
 
-## Ringkasan
-Dalam Muharram tahun 746 H / Mei-Juni 1345 M, Ibn Qayyim al-Jawziyyah tidak setuju dengan Hakim Agung Shafi'i Taqi al-Din al-Subki mengenai masalah kompetisi: Apakah diperbolehkan dua orang bersaing dan masing-masing menempatkan pengganti tanpa partisipasi seorang ketiga (muhallal), yang masuk tanpa kompensasi, sehingga menghilangkan tindakan tersebut dari perjudian? Ibn Qayyim, mengikuti pandangan Ibn Taymiyyah, memutuskan bahwa muhalal tidak diperlukan, sehingga hakim utama al-Shafi'i memanggilnya, dan masalah ini berakhir sampai dia mencabut fatwa sebelumnya {cite:encyclopaedia-of-islam-2 vol. 3 p. 854}; Ibn Hajar menyebutkan bahwa ini terjadi di Rabi' al-Awwal dan bahwa al-Subki keberatan fatwa-nya yang mengizinkan kompetisi tanpa izin {cite:durar-kamina-jil-1993 3/402-403}.
+## Overview
+In Muharram 746/May-June 1345 Ibn Qayyim clashed with the Shafi'i chief qadi Taqi al-Din al-Subki over whether a race or shooting contest is lawful when each of the two competitors puts down a stake without a third party (the muhallil) who enters stakeless and so legitimizes the contest; following Ibn Taymiyya's doctrine, Ibn Qayyim held the muhallil unnecessary, and, summoned before the Shafi'i qadi al-qudat, he had to submit to the qadi's opinion {cite:encyclopaedia-of-islam-2 vol. 3 p. 854}. Ibn Hajar places the dispute in Rabi' I and records al-Subki's objection to his fatwa permitting a contest without a muhallil {cite:durar-kamina-jil-1993 3/402-403}.

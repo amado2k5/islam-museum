@@ -2,70 +2,69 @@
 id: person/anousheh-ansari
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/anousheh-ansari.md}
+translators: []
 ---
-## Ringkasan
-Anousheh Ansari (lahir dengan nama Anousheh Raisian pada 12 September 1966 di Mashhad, Iran) adalah seorang insinyur dan pengusaha Iran-Amerika. Dia adalah CEO dari X-Prize Foundation. Pada tahun 2006, dia menjadi turis luar angkasa mandiri keempat yang mendanai dirinya sendiri dan wanita mandiri pertama yang terbang ke Stasiun Luar Angkasa Internasional. {cite:wikipedia-anousheh-ansari-en}
+## Summary
+Anousheh Ansari (born Anousheh Raissyan on 12 September 1966 in Mashhad, Iran) is an Iranian-American engineer and entrepreneur, CEO of the XPRIZE Foundation, who in 2006 became the fourth self-funded space tourist and the first self-funded woman to fly to the International Space Station. {cite:wikipedia-anousheh-ansari-en}
 
-Artikel berbahasa Arab menggambarkannya sebagai wanita Muslim pertama dan wanita Iran pertama yang mencapai luar angkasa, sebuah deskripsi yang ditampilkan museum yang dapat dikaitkan dengan sumbernya. {cite:wikipedia-anousheh-ansari-ar}
+The Arabic article describes her as the first Muslim woman and the first Iranian to reach space, a description the museum presents attributed to its source. {cite:wikipedia-anousheh-ansari-ar}
 
-## Kehidupan Awal dan Pendidikan
-Ansari lahir di Mashhad dan pindah bersama orang tuanya ke Teheran tak lama setelah ia lahir. Orang tuanya berpisah saat ia berusia enam tahun, dan ia memiliki seorang saudara perempuan yang lima tahun lebih muda darinya, Atousa Raisin; artikel berbahasa Inggris menyebutkan bahwa ia dulu tidur di balkon rumah kakek-neneknya saat kecil, menatap langit malam dengan rasa ingin tahu yang besar. {cite:wikipedia-anousheh-ansari-en}
+## Early life and education
+Ansari was born in Mashhad and moved with her parents to Tehran shortly afterward; her parents divorced when she was six, and she has a sister, Atousa Raissyan, five years younger; the English article recounts that as a child she would sleep overnight on her grandparents' balcony, gazing at the night sky, very curious about space. {cite:wikipedia-anousheh-ansari-en}
 
-Pada usia tujuh tahun, ia mendaftar di Sekolah Katolik Prancis Joan of Arc di Teheran, di mana setengah hari sekolah dihabiskan dalam bahasa Persia dan setengah lagi dalam bahasa Prancis. Ia menyaksikan Revolusi Iran pada tahun 1979, dan selama perang Iran-Irak, ia berlindung di ruang bawah tanah gedungnya, menceritakan kisah kepada anak-anak yang menghilang bersamanya—ia adalah yang tertua—untuk mengalihkan perhatian mereka dari suara bom di luar. {cite:wikipedia-anousheh-ansari-en}
+At seven she attended the Jeanne d'Arc French Catholic school in Tehran, where half the day was taught in Farsi and half in French; she witnessed the Iranian Revolution in 1979, and during the Iran–Iraq War she sheltered in the basement of her apartment building, where, as the eldest of the sheltering children, she narrated stories to comfort them and distract them from the bombs falling outside. {cite:wikipedia-anousheh-ansari-en}
 
-Ia berimigrasi ke Amerika Serikat pada tahun 1984 saat remaja dan bersekolah di Lake Braddock High School di Virginia Utara. Ia fasih berbahasa Persia, Inggris, dan Prancis, serta memperoleh pengetahuan praktis bahasa Rusia sebagai persiapan untuk perjalanan luar angkasanya. {cite:wikipedia-anousheh-ansari-en} {cite:wikipedia-anousheh-ansari-ar}
+She immigrated to the United States in 1984 as a teenager and attended Lake Braddock high school in Northern Virginia; besides her native Persian she is fluent in English and French, and acquired a working knowledge of Russian for her spaceflight. {cite:wikipedia-anousheh-ansari-en} {cite:wikipedia-anousheh-ansari-ar}
 
-Ia meraih gelar sarjana teknik elektro dan ilmu komputer dari George Mason University di Fairfax, Virginia, dan gelar master dari George Washington University di Washington, D.C. {cite:wikipedia-anousheh-ansari-en} {cite:wikipedia-anousheh-ansari-ar}
+She received her bachelor's degree in electrical engineering and computer science from George Mason University in Fairfax, Virginia, and her master's degree from George Washington University in Washington, D.C. {cite:wikipedia-anousheh-ansari-en} {cite:wikipedia-anousheh-ansari-ar}
 
-## Karier
-Setelah lulus, Ansari mulai bekerja di MCI Telecommunications, di mana ia bertemu dengan calon suaminya, Hamid Ansari, dan mereka menikah pada tahun 1991. {cite:wikipedia-anousheh-ansari-en} {cite:wikipedia-anousheh-ansari-ar}
+## Career
+After graduation Ansari began work at MCI, where she met her future husband, Hamid Ansari; they married in 1991. {cite:wikipedia-anousheh-ansari-en} {cite:wikipedia-anousheh-ansari-ar}
 
-Pada tahun 1993, ia meyakinkan suami dan saudaranya Amir Ansari untuk bergabung dengannya mendirikan Telecom Technologies, menggunakan tabungan dan rekening pensiun mereka selama liberalisasi sektor telekomunikasi Amerika; perusahaan yang berbasis di Richardson, Texas, adalah pemasok teknologi switching perangkat lunak (Soft Switch) yang memungkinkan integrasi jaringan yang sudah ada dengan jaringan generasi berikutnya. {cite:wikipedia-anousheh-ansari-en} {cite:wikipedia-anousheh-ansari-ar}
+In 1993 she persuaded her husband and her brother-in-law Amir Ansari to co-found Telecom Technologies Inc. with her, using their savings and corporate retirement accounts as deregulation happened in the US telecommunications industry; the Richardson, Texas company supplied softswitch technology integrating existing telecom networks with next-generation networks. {cite:wikipedia-anousheh-ansari-en} {cite:wikipedia-anousheh-ansari-ar}
 
-Sonos Networks mengakuisisi Telecom Technologies pada tahun 2001 melalui pertukaran saham senilai sekitar $440 juta, menjadikan Ansari sebagai Wakil Presiden Sonos dan Manajer Umum divisi barunya. {cite:wikipedia-anousheh-ansari-en}
+Telecom Technologies was acquired by Sonus Networks in 2001 in a stock-for-stock transaction valued at approximately $440 million, and Ansari became a vice president of Sonus and general manager of its new INtelligentIP division. {cite:wikipedia-anousheh-ansari-en}
 
-Pada tahun 2006, ia ikut mendirikan Broadia Systems Technology and Service Management Company, menjadi presiden dan CEO sebelum menjabat sebagai CEO X Prize Foundation. {cite:wikipedia-anousheh-ansari-en} {cite:wikipedia-anousheh-ansari-ar}
+In 2006 she co-founded Prodea Systems, a technology and services management company, becoming its chairwoman and CEO, before becoming CEO of the XPRIZE Foundation. {cite:wikipedia-anousheh-ansari-en} {cite:wikipedia-anousheh-ansari-ar}
 
-## Hadiah X
-Ansari adalah anggota Dewan Pengawas X Prize Foundation dan dewan penasihatnya. Pada 5 Mei 2004—peringatan empat puluh tiga misi suborbital Alan Shepard—ia menyumbangkan jutaan dolar kepada yayasan tersebut, mengganti nama hadiah pertamanya yang bernilai sepuluh juta dolar menjadi 'Ansari X Prize Prize' untuk menghormati keluarganya. {cite:wikipedia-anousheh-ansari-en}
+## The X Prize
+Ansari is a member of the XPRIZE Foundation's Board of Trustees and Vision Circle, and on 5 May 2004 — the 43rd anniversary of Alan Shepard's sub-orbital spaceflight — she and Amir Ansari made a multimillion-dollar contribution to the foundation, whose first prize, worth $10 million, was officially renamed the Ansari X Prize in their family's honour. {cite:wikipedia-anousheh-ansari-en}
 
-Dia berbicara untuk 'privatisasi luar angkasa,' yang berarti memungkinkan perusahaan komersial mengirim peralatan dan orang ke luar angkasa secara independen dari pemerintah, dan keluarganya juga telah berinvestasi dalam kemitraan dengan Space Adventures dan Badan Antariksa Federal Rusia untuk membangun armada wahana antariksa suborbital untuk penggunaan komersial global. {cite:wikipedia-anousheh-ansari-en}
+She is a spokesperson for the "privatization of space", enabling commercially viable companies to send equipment and people into space independently of governments, and her family also invested in a partnership with Space Adventures and the Federal Space Agency of the Russian Federation to create a fleet of suborbital spaceflight vehicles for global commercial use. {cite:wikipedia-anousheh-ansari-en}
 
-## Perjalanan luar angkasanya
-Ansari berlatih melalui Space Adventures, sebagai cadangan bagi jutawan Jepang Daisuke Enomoto dalam misi Soyuz ke Stasiun Luar Angkasa Internasional. Ketika Enomoto didiskualifikasi secara medis pada 21 Agustus 2006, ia dipromosikan menjadi kru utama keesokan harinya. {cite:wikipedia-anousheh-ansari-en} {cite:wikipedia-anousheh-ansari-ar}
+## Her spaceflight
+Through Space Adventures, Ansari trained as a backup for Daisuke Enomoto for a Soyuz flight to the International Space Station; when Enomoto was medically disqualified on 21 August 2006, she was elevated to the prime crew the next day. {cite:wikipedia-anousheh-ansari-en} {cite:wikipedia-anousheh-ansari-ar}
 
-Sebelum meluncurkan, ia mengatakan berharap dapat menginspirasi semua orang—terutama kaum muda, perempuan, dan anak perempuan di seluruh dunia serta di negara-negara Timur Tengah yang tidak memberikan kesempatan yang sama bagi perempuan—agar tidak menyerah pada impian mereka dan menciptakan peluang bagi mereka. {cite:wikipedia-anousheh-ansari-en}
+She said before her departure that she hoped to inspire everyone — especially young people, women, and young girls all over the world and in Middle Eastern countries that do not provide women the same opportunities as men — not to give up their dreams and to make the opportunities for them happen. {cite:wikipedia-anousheh-ansari-en}
 
-Ia diluncurkan dengan Soyuz TMA-9 pada 18 September 2006 dari Pangkalan Udara Baikonur di Kazakhstan, bersama komandan Rusia Mikhail Tyurin dan insinyur aeronautika Amerika Michael Lopez-Alegría. Pesawat tersebut berlabuh di Stasiun Luar Angkasa Internasional pada 20 September, menjadi turis luar angkasa keempat dalam sejarah dan wanita pertama yang mendanai diri sendiri yang mencapai stasiun tersebut; artikel berbahasa Arab menyatakan bahwa biaya penerbangannya mencapai dua puluh juta dolar, sementara artikel Inggris mencatat bahwa kontraknya tidak memungkinkan jumlah tersebut diungkapkan dan turis sebelumnya membayar lebih dari dua puluh juta. {cite:wikipedia-anousheh-ansari-en} {cite:wikipedia-anousheh-ansari-ar}
+She lifted off aboard Soyuz TMA-9 on 18 September 2006 from Baikonur, Kazakhstan, with commander Mikhail Tyurin and flight engineer Michael López-Alegría; the spacecraft docked with the International Space Station on 20 September, making her the fourth space tourist in history and the first self-funded woman to reach the station; the Arabic article gives the cost of her flight as $20 million, while the English article notes that her contract did not allow disclosure of the amount and that previous tourists had paid more than $20 million. {cite:wikipedia-anousheh-ansari-en} {cite:wikipedia-anousheh-ansari-ar}
 
-Ia menghabiskan sembilan hari di stasiun tersebut di mana ia melakukan empat eksperimen untuk Badan Antariksa Eropa, termasuk mempelajari mekanisme anemia, efek perubahan otot terhadap nyeri punggung bawah, serta efek radiasi luar angkasa pada kru dan jenis mikroba yang menjadikan stasiun itu sebagai rumah mereka. {cite:wikipedia-anousheh-ansari-en}
+During her nine-day stay aboard the station she performed four experiments on behalf of the European Space Agency, including researching the mechanisms behind anaemia, how changes in muscles influence lower back pain, and the consequences of space radiation on crew members and on the species of microbes that have made a home on the station. {cite:wikipedia-anousheh-ansari-en}
 
-Ia mendarat dengan selamat di pesawat Soyuz TMA-8 pada 29 September 2006, di stepa Kazakhstan utara Arkalyk, ditemani kosmonot Jeffrey Williams dan Pavel Vinogradov. Ia disambut dengan mawar merah dan ciuman dari suaminya Hamid, dan kru diterbangkan dengan helikopter ke Kostanay untuk upacara penyambutan. {cite:wikipedia-anousheh-ansari-en} {cite:wikipedia-anousheh-ansari-ar}
+She landed safely aboard Soyuz TMA-8 on 29 September 2006 on the steppes of Kazakhstan north of Arkalyk, with astronauts Jeffrey Williams and Pavel Vinogradov, was given red roses and a kiss from her husband Hamid, and the crew were flown by helicopter to Kustanai for the welcome ceremony. {cite:wikipedia-anousheh-ansari-en} {cite:wikipedia-anousheh-ansari-ar}
 
-## Posisi dan Kritik
-Bagian ini harus dibaca sebagai penyajian posisi yang dikutip dari sumber, bukan sebagai penilaian dari museum.
+## Positions and criticism
+This section should be read as a presentation of positions reported by the sources, not as the museum's verdict on them.
 
-Ansari menggambarkan dirinya sebagai "peserta misi luar angkasa" daripada "turis luar angkasa," dan menurut artikel Arab, pejabat luar angkasa Rusia menolak gelar turis yang melekat padanya, merujuk pada program ilmiah yang ia lakukan selama tinggal di stasiun tersebut. {cite:wikipedia-anousheh-ansari-en} {cite:wikipedia-anousheh-ansari-ar}
+Ansari describes herself as a "spaceflight participant" rather than a "space tourist", and Russian space officials, according to the Arabic article, rejected the tourist label attached to her, pointing to the scientific programme she carried out during her stay on the station. {cite:wikipedia-anousheh-ansari-en} {cite:wikipedia-anousheh-ansari-ar}
 
-Ia ingin mengenakan bendera AS di jasnya bersama versi netral politik dari bendera tricolor Iran tanpa lambang pemerintah, sebagai penghormatan kepada dua negara yang berkontribusi dalam hidupnya, namun NASA dan pejabat Rusia bersikeras, sehingga ia membawa warna bendera Iran alih-alih bendera itu sendiri dan tetap menggunakan bendera tersebut pada lambang penerbangan resminya. Pasangan itu mengatakan mereka tidak bermaksud membawa pesan politik. {cite:wikipedia-anousheh-ansari-en}
+She had intended to wear the United States flag on her spacesuit alongside a politically neutral version of the Iranian flag — the simple three-colour flag with no government-specific emblem — to honour the two countries that had contributed to her life; at the insistence of NASA and Russian officials she did not wear the Iranian flag officially but wore its colours instead and kept the flag on her official flight patch, and she and her husband said no political message was intended. {cite:wikipedia-anousheh-ansari-en}
 
-Rekan penerbangannya, Michael Lopez-Alegria, mengungkapkan keraguannya sebelum perjalanan tentang menerima 'turis' di stasiun yang masih dalam tahap pembangunan, lalu kemudian mengatakan bahwa turis pribadi telah menjadi hal penting bagi kelangsungan program luar angkasa Rusia yang penting, yang pada gilirannya juga penting bagi program Amerika. Komandan penerbangannya, Mikhail Turin, menggambarkan profesionalismenya sebagai kerja sama selama satu dekade. {cite:wikipedia-anousheh-ansari-en}
+Her crewmate Michael López-Alegría expressed doubts before the flight about receiving "tourists" on a station still under construction, then later said private tourists had become essential to the survival of the Russian space programme, itself important to the US programme, while her commander Mikhail Tyurin described her as "very professional", saying it felt as if they had worked together for a decade. {cite:wikipedia-anousheh-ansari-en}
 
-Perjalanan ini mendapat liputan luas di Iran: televisi resmi menyiarkan wawancara langsung selama satu jam dengannya di program "Night Sky," dan ia tampil di program yang sama menjelang peluncurannya. Surat kabar Iran menulis kolom harian tentang perjalanannya, dan majalah astronomi "Nojoom" mengorganisir pertemuan saat stasiun melintasi kota-kota Iran. {cite:wikipedia-anousheh-ansari-en}
+The flight received wide coverage in Iran: state television broadcast an hour-long live interview with her on the show Night Sky (Asemane Shab), on which she had also appeared the day before her departure; Iranian newspapers published daily columns about her journey, and the astronomy magazine NOJUM organised gatherings when the station passed over Iran's cities. {cite:wikipedia-anousheh-ansari-en}
 
-## Karya-karyanya
-Ansari ikut menulis memoarnya "My Dream of Stars," yang diterbitkan oleh Al-Gharif Macmillan pada tahun 2010, di mana ia menceritakan perjalanannya dari Mashhad dan Teheran menuju Stasiun Luar Angkasa Internasional. {cite:wikipedia-anousheh-ansari-en}
+## Works
+With the American engineer Homer Hickam, Ansari co-wrote her memoir My Dream of Stars, published by Palgrave Macmillan in 2010, recounting her journey from Mashhad and Tehran to the International Space Station. {cite:wikipedia-anousheh-ansari-en}
 
-Pada Oscar 2017, dia dan Firouz Naderi menerima penghargaan Film Berbahasa Asing Terbaik atas nama sutradara Iran Asghar Farhadi untuk filmnya "The Salesman," setelah Farhadi memboikot upacara tersebut sebagai protes terhadap pembatasan perjalanan AS. {cite:wikipedia-anousheh-ansari-en}
+At the 2017 Academy Awards she accepted, with Firouz Naderi, the Best Foreign Language Film Oscar on behalf of the Iranian director Asghar Farhadi for The Salesman, after Farhadi boycotted the ceremony in protest at United States travel restrictions. {cite:wikipedia-anousheh-ansari-en}
 
-## Penghargaan dan Pengakuan
-Penghargaannya meliputi: Penghargaan Keunggulan Kewirausahaan dari George Mason University, Penghargaan Alumni Terhormat dari George Washington University, Penghargaan Pengusaha Tahun Ini Ernst & Young untuk wilayah Barat Daya, Penghargaan Horatio Alger, keterlibatannya dalam daftar "40 Under Forty" majalah Fortune pada tahun 2001, memenangkan Penghargaan Keunggulan Kewirausahaan Nasional dari majalah Working Women pada tahun 2000, dan pada tahun 2009 ia menerima Penghargaan Simmons pertama untuk Inovator dari National Center for Women and Information Technology. Selama masa jabatannya, perusahaannya Telecom Technologies masuk dalam daftar Ink 500 perusahaan dengan pertumbuhan tercepat dan daftar teknologi Deloitte Fast 500. {cite:wikipedia-anousheh-ansari-en}
+## Awards and honours
+Her honours include the George Mason University Entrepreneurial Excellence Award, the George Washington University Distinguished Alumni Achievement Award, the Ernst & Young Entrepreneur of the Year Award for the Southwest Region, and the Horatio Alger Award; she was listed in Fortune magazine's 40 under 40 in 2001, won Working Woman's National Entrepreneurial Excellence award in 2000, and in 2009 received the first NCWIT Symons Innovator Award; under her leadership Telecom Technologies earned recognition in Inc. magazine's 500 fastest-growing companies and Deloitte & Touche's Fast 500 technology companies. {cite:wikipedia-anousheh-ansari-en}
 
 ## Personal life
-Ansari menikah dengan Hamid Ansari pada tahun 1991 setelah bertemu dengannya di MCI, dan saat ini tinggal di Plano, Texas. {cite:wikipedia-anousheh-ansari-en} {cite:wikipedia-anousheh-ansari-ar}
+Ansari married Hamid Ansari in 1991 after meeting him at MCI, and now lives in Plano, Texas. {cite:wikipedia-anousheh-ansari-en} {cite:wikipedia-anousheh-ansari-ar}
 
-## Referensi
-- Sumber-sumber yang disebutkan di atas, yang tercatat dalam `data/source/`.
-- Terjemahan dan penyuntingan selanjutnya dari artikel memerlukan tinjauan berkala dengan tanggal pembaruan yang jelas.
+## References
+- The defined sources cited above, registered in `data/source/`.
+- Later translations and edits of this article require periodic review with clear update dates.

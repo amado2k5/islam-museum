@@ -1,13 +1,12 @@
 ---
 id: concept/afyun
 lang: en
-source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/afyun.md}
+source_lang: en
+translators: ["Claude Code (claude-haiku-5-5)"]
 ---
 
 ## Summary
-Opium, dari bahasa Yunani opion, adalah ekstrak kapsul poppy yang belum matang (Papaver somniferum) setelah dikeringkan, dan dokter Muslim menggunakannya sebagai pengobatan dan anestesi.
+Afyun, from the Greek opion, is opium: the dried juice of the unripe capsules of the poppy (Papaver somniferum). Muslim physicians used it as a remedy and a narcotic.
 
 ## Encyclopaedia of Islam account
-Ensiklopedia Islam (edisi kedua, ditandatangani oleh C. E. Dubler) menyebutkan bahwa opium adalah jus kering berresina dari kapsul poppy yang belum matang, yang dijelaskan oleh Dioscorides. Opium digunakan dalam bidang kedokteran dan anestesi, dan sebagian digunakan oleh para dervish. Poppy dibudidayakan di Mesir Hulu, dan opium terbaik diproduksi pada abad ketujuh H (abad ketiga belas M) di Abu Tig, selatan Asyut. Pertanian dan perdagangan berkembang hingga awal abad kesembilan belas. Poppy menyebar di Anatolia setelah Perang Salib dan beradaptasi di dekat Khorhisar, yang menjadi pusat budidaya dan ekspornya hingga abad kesembilan belas. Opium di Iran dan Turki disebut 'lyriak,' yang berarti penawar, dan Abbas II memberlakukan pajak atas perdagangannya alih-alih melarangnya. Laufer percaya bahwa orang Tiongkok belajar menyiapkannya dari India pada Abad Pertengahan, bukan dari Muslim. {cite:encyclopaedia-of-islam-2 vol. 1 p. 265}
+The Encyclopaedia of Islam (2nd ed.), signed C. E. Dubler, says that opium is the dried resinous juice of unripe poppy capsules, a preparation already described by Dioscorides. In Islamic times it was used officinally and as a narcotic, including by dervishes. The poppy was grown in Upper Egypt, and in the 7th/13th century the best opium was made at Abu Tig, south of Asyut; the trade flourished until the early 19th century. In Asia Minor the poppy spread after the Crusades and was acclimatised near Kara Hisar, which became the centre of opium cultivation and export into the 19th century. Opium was also called liryak in Persia and Turkey, and under 'Abbas II the trade was taxed in place of the prohibition on it. The Chinese learned the preparation from medieval India rather than from Muslims, according to Laufer. {cite:encyclopaedia-of-islam-2 vol. 1 p. 265}

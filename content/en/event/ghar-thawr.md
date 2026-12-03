@@ -2,22 +2,20 @@
 id: event/ghar-thawr
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/ghar-thawr.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
-## Ringkasan
-Nabi itu menyembunyikan dan [[person/abu-bakr|Abu Bakr]] dalam [[place/ghar-thawr|Gua Thor]] Tiga malam — Jumat, Sabtu, dan Minggu — dan Quraisy mencari di seluruh negeri dan menawarkan hadiah seratus unta betina untuk masing-masing {cite:mubarakpuri-raheeq pp.165-166}.
+## Summary
+The Prophet and [[person/abu-bakr|Abu Bakr]] hid in the [[place/ghar-thawr|Cave of Thawr]] for three nights, Friday, Saturday and Sunday, while Quraysh searched the land and offered a reward of a hundred camels for each of them. {cite:mubarakpuri-raheeq pp.165-166}
 
-## Di dalam daun laurel
-Abu Bakr bersikeras masuk ke gua sebelum Nabi agar tidak terjadi apa-apa; ia menyapu gua itu dan menutupi lubangnya dengan pakaiannya, lalu menggigit kakinya dan tidak bergerak, takut membangunkan Nabi {cite:mubarakpuri-raheeq p.164}.
+## In the cave
+Abu Bakr insisted on entering the cave before the Prophet, so that if anything in it might harm him, it would harm Abu Bakr first. He cleared it out and blocked its hole with his waist-wrapper. Then he was stung in the foot and did not move, lest he wake the Prophet. {cite:mubarakpuri-raheeq p.164}
 
-Dan memang dia [[person/abdullah-ibn-abi-bakr|Abdullah bin Abi Bakr]] Dia akan menghabiskan malam bersama mereka dan mengambil mantra lalu menginap bersama Quraysh di malam yang sulit. Setiap kali dia mendengar sesuatu yang mereka perjuangkan, dia tidak menyadarinya dan membawanya kepada mereka di malam hari; dan dia akan melakukannya [[person/amir-ibn-fuhayra|Amer bin Fuhaira]] Ia merumput domba-domba di atas mereka, dan di dua rumah dengan domba-dombanya, serta mengikuti jejak Abdullah dengan domba-dombanya untuk memaafkannya {cite:mubarakpuri-raheeq p.165}.
+[[person/abdullah-ibn-abi-bakr|Abdullah ibn Abi Bakr]] would spend the night with them and set out before dawn, so that in the morning he was with Quraysh as one who had slept among them. Whatever he heard of plots against the two of them, he memorised and brought to them at night. [[person/amir-ibn-fuhayra|Amir ibn Fuhayra]] would graze a milch flock for them, and the two would pass the night on its milk. He would drive his flock over Abdullah's tracks to obliterate them. {cite:mubarakpuri-raheeq p.165}
 
-## Pesanan
-Quraisy memukul Ali, menyeretnya ke Ka'bah, memenjarakannya selama satu jam, dan menampar [[person/asma-bint-abi-bakr|Nama-nama]] Di pipinya sampai antingnya terbang pergi ketika dia menyangkal mengetahui tempat ayahnya; dan dia melihat seratus unta untuk siapa pun yang membawa kembali salah satu dari dua pria itu, hidup atau mati. {cite:mubarakpuri-raheeq p.165}. Para pengejar sampai di gerbang gua, dan Abu Bakr berkata: Wahai Nabi Allah, jika hanya satu dari mereka menundukkan pandangan, ia akan melihat mereka; ia berkata: "Apa pendapatmu, Abu Bakr, tentang dua pertiga Tuhan?" {cite:mubarakpuri-raheeq p.166} {cite:sahih-al-bukhari}. Kemudian semangat permintaan itu mereda setelah tiga hari, jadi dia bersiap untuk pergi {cite:mubarakpuri-raheeq p.166}.
+## The hunt
+Quraysh struck Ali, dragged him to the Ka'ba and held him for an hour. They also struck [[person/asma-bint-abi-bakr|Asma]] on the cheek, so that her earring flew off, when she denied knowing where her father was. They posted a reward of a hundred camels for whoever returned either of the two men, alive or dead. {cite:mubarakpuri-raheeq p.165} The pursuers reached the mouth of the cave, and Abu Bakr said: "Messenger of God, if one of them were to lower his gaze, he would see us." The Prophet said: "What do you think of two whose third is God?" {cite:mubarakpuri-raheeq p.166} {cite:sahih-al-bukhari} Then the pursuit calmed down after three days, and they got ready to leave. {cite:mubarakpuri-raheeq p.166}
 
 
-
-## Tentang Migrasi (The Sealed Nectar, hlm. 164–166)
-Nabi dan Abu Bakr menginap di sana selama tiga malam setelah meninggalkan Mekah pada malam tanggal dua puluh tujuh Safar, hingga tuntutan Quraisy mereda ([[event/hijra-night-escape|Kepergian Nabi dari rumahnya dan bersembunyi di gua]]) {cite:mubarakpuri-raheeq p.164} {cite:mubarakpuri-raheeq p.166}.
+## On the Hijra (The Sealed Nectar pp.164–166)
+The Prophet and Abu Bakr stayed there three nights after leaving Mecca on the night of 27 Safar, until Quraysh's pursuit subsided ([[event/hijra-night-escape|the Prophet's departure from his house and his hiding in the cave]]). {cite:mubarakpuri-raheeq p.164} {cite:mubarakpuri-raheeq p.166}

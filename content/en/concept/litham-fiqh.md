@@ -2,17 +2,14 @@
 id: concept/litham-fiqh
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/litham-fiqh.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Dalam bahasa, 'litham' merujuk pada niqab di atas mulut atau bibir, jamak 'latham', 'tiltam' berarti mengencangkan tirai, dan 'al-multam' adalah tempatnya, yaitu hidung dan sekitarnya; penggunaan oleh para ahli hukum tidak menyimpang dari itu {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13573}. Topeng adalah apa yang dikenakan wanita untuk menutupi kepala dan para dermawan, sedangkan khimar adalah apa yang digunakan wanita untuk menutupi kepalanya {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13573}.
+## Summary
+Litham, in lexicon, is the veil over the mouth or lip; its plural is lutham, tatallum is wearing it, and malatam is its place, the nose and what surrounds it {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13573}. Qinaʿ is a garment with which a woman covers her head and most of her face, and khimar is what a woman covers her head with {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13573}.
 
-## Masker penyembah
-Tidak ada perbedaan pendapat di antara ahli hukum mengenai ketidaksukaan menutup hidung dan mulut saat berdoa; Ibn al-Mundhir mengatakan bahwa siapa pun yang melestarikan dari para ulama tidak menyukainya kecuali Al-Hasan, yang tidak menyukainya dan mengizinkan menutup mulut, dan Ibn Umar, Sa'id, Al-Hasan Al-Basri, Al-Awza'i, Malik, Ahmad, dan Ishaq tidak menyukainya {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13573}.
+## Covering the mouth in prayer
+The jurists agree that covering the nose and mouth during prayer is disliked. Ibn al-Mundhir says every scholar he knew disliked it except al-Hasan, who allowed covering the mouth; Ibn Umar, Sa'id, al-Hasan al-Basri, al-Awza'i, Malik, Ahmad and Ishaq disliked it {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13573}.
 
-## Wanita terlarang berjilbab
-Para ahli hukum berpendapat bahwa ihram wanita berada di wajahnya, sehingga tidak diperbolehkan menutupinya; jika perlu menutupi untuk menutup mata orang asing, dia mengenakan pakaian di wajahnya untuk menghindari kulitnya, seperti yang diceritakan Aisha bahwa para penunggang kuda biasa melewati mereka saat berada di ihram, sehingga mereka menutupi wajah jilbab dan membuka jika mereka melintasi {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13573} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13574}. Diceritakan bahwa seorang wanita dalam ihram boleh mengenakan pakaian apa pun yang diinginkannya kecuali yang tersentuh lumpur atau saffron, dan dia tidak boleh mengenakan burqa atau kerudung, dan boleh menarik pakaian itu menutupi wajahnya jika dia menginginkan {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13574}. Dan detailnya ada di artikel Ihram {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13574}.
+## A woman in ihram covering the face
+The jurists hold that a woman's ihram is in her face, so she may not cover it. If she needs to cover it to block the sight of strangers, she lets a cloth fall over her face, away from the skin, as Aisha reported that riders passed them while they were in ihram and they drew their cloaks over their faces and uncovered them when the riders had passed {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13573} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13574}. A report says that a woman in ihram may wear any clothing except that touched by saffron or wars, and may not wear a veil or a face cover, but may let a cloth fall over her face if she wishes {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13574}. The detail is in the entry on ihram {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13574}.
 
-## In the Encyclopedia of Islamic Content
-Tag mendefinisikan kerudung sebagai apa yang menutupi mulut atau hidung, seperti pakaian, niqab, atau pakaian serupa, dan menjelaskan bahwa itu menutupi mulut dan hidung dengan pakaian atau pakaian serupa seperti masker. Label ini menyatakan bahwa wanita dalam ihram tidak boleh mengenakan kerudung karena ihramnya menutupi wajahnya, dan jika pria melewatinya, mereka menutupi wajahnya dengan apa yang menutupi itu. Pria dalam ihram dilarang melakukannya kecuali karena kebutuhan. Dalam bahasa disebutkan bahwa itu adalah yang menutupi hidung dan sekitarnya. {cite:islamenc 105/1684}.

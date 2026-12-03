@@ -2,25 +2,24 @@
 id: person/barham-salih
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/barham-salih.md}
+translators: []
 ---
 # Barham Salih
 
-Barham Ahmed Salih (lahir 8 September 1960) adalah seorang politikus Kurdi Irak, Presiden Republik Irak dari 2 Oktober 2018 hingga 17 Oktober 2022, menjadi presiden non-Arab ketiga yang memegang posisi tersebut, menggantikan Fuad Masum. Sejak 1 Januari 2026, ia menjabat sebagai Komisaris Tinggi PBB untuk Pengungsi, setelah terpilih pada 18 Desember 2025. {cite:wikipedia-barham-salih-ar} {cite:wikipedia-barham-salih-en}
+Barham Ahmed Salih (born 8 September 1960) is an Iraqi Kurdish politician who served as president of Iraq from 2 October 2018 to 17 October 2022, the third non-Arab to hold the office, in succession to Fuad Masum. Since 1 January 2026 he has been the United Nations High Commissioner for Refugees, elected to the post on 18 December 2025. {cite:wikipedia-barham-salih-en} {cite:wikipedia-barham-salih-ar}
 
-## Masa kecil dan pendidikannya
-Saleh lahir di Sulaymaniyah pada tahun 1960. Ia dua kali ditangkap oleh otoritas Baathis pada tahun 1979. Ia adalah seorang pemuda yang aktif dalam gerakan nasional Kurdi dan menghabiskan 43 hari ditahan di Kirkuk, di mana ia disiksa; setelah dibebaskan, ia menyelesaikan pendidikan menengahnya dan meninggalkan Irak menuju Inggris. Ia meraih gelar sarjana teknik sipil dan konstruksi dari Universitas Cardiff pada tahun 1983, serta gelar doktor dalam bidang statistik dan aplikasi komputer di bidang teknik dari Universitas Liverpool pada tahun 1987. {cite:wikipedia-barham-salih-en}
+## Early life and education
+Salih was born in Sulaymaniyah in 1960. As a young member of the Kurdish national movement he was arrested twice by the Ba'athist regime in 1979 and spent 43 days in detention in Kirkuk, where he was tortured; on his release he finished high school and left Iraq for the United Kingdom. He took a bachelor's degree in civil engineering and construction from Cardiff University in 1983 and a doctorate in statistics and computer applications in engineering from the University of Liverpool in 1987. {cite:wikipedia-barham-salih-en}
 
-## Karier politiknya
-Saleh bergabung dengan Uni Patriotik Kurdistan pada akhir 1976, mengelola departemen Eropa dan hubungan luar negeri di London, kemudian kantor Uni di Amerika Serikat setelah 1991. Setelah 2003, ia menjadi Wakil Perdana Menteri dalam pemerintahan transisi, kemudian Menteri Perencanaan pada 2005, dan kemudian Wakil Perdana Menteri yang bertanggung jawab atas arsip ekonomi dalam pemerintahan Nouri al-Maliki, di mana ia meluncurkan 'International Compact with Iraq.' Ia menjabat sebagai Perdana Menteri Wilayah Kurdistan dari Oktober 2009 hingga April 2012 setelah memimpin Daftar Kurdistan dalam pemilihan 2009. Pada September 2017, ia meninggalkan Uni dan mendirikan 'Koalisi untuk Demokrasi dan Keadilan,' lalu kembali ke Uni pada September 2018 dan mencalonkan diri sebagai presiden. Pada 2 April 2002, ia selamat dari upaya pembunuhan yang dilakukan oleh Ansar al-Islam yang menewaskan kepala staf dan empat pengawalnya. {cite:wikipedia-barham-salih-en} {cite:wikipedia-barham-salih-ar}
+## Career in Kurdish and Iraqi politics
+Salih joined the Patriotic Union of Kurdistan (PUK) in late 1976, ran its European department and its London foreign relations, and after 1991 headed the PUK office in the United States. After 2003 he was deputy prime minister of the interim Iraqi government, minister of planning in 2005, and deputy prime minister in charge of the economic portfolio in Nouri al-Maliki's government, where he launched the International Compact with Iraq. He was prime minister of the Kurdistan Region from October 2009 to April 2012, having led the Kurdistani List in the 2009 election. In September 2017 he left the PUK to found the Coalition for Democracy and Justice, then returned to the PUK in September 2018, which nominated him for the presidency. On 2 April 2002 he survived an assassination attempt by Ansar al-Islam that killed the head of his private office and four bodyguards. {cite:wikipedia-barham-salih-en} {cite:wikipedia-barham-salih-ar}
 
-## Kepresidenan
-Ia terpilih sebagai presiden pada 2 Oktober 2018, dengan 219 suara dibandingkan 22 suara untuk Fouad Hussein, menggantikan Fouad Masoum. Pada Maret 2019, ia mengajukan Undang-Undang Penyintas Yazidi ke parlemen, yang disahkan pada 1 Maret 2021. Pada Desember 2019, ia mengajukan pengunduran diri, menolak mengangkat Asaad Al-Aidani sebagai Perdana Menteri bertentangan dengan kehendak gerakan protes. Pada Oktober 2022, ia kalah dalam pemilihan ulang dari Abdul Latif Rashid. {cite:wikipedia-barham-salih-en}
+## Presidency
+Salih was elected president on 2 October 2018 with 219 votes against 22 for Fuad Hussein, succeeding Fuad Masum. In March 2019 he submitted the Yazidi Female Survivors Law to parliament, which was enacted on 1 March 2021. In December 2019 he offered his resignation rather than appoint Asaad al-Eidani as prime minister against the wishes of the protest movement. In October 2022 he lost his re-election bid to Abdul Latif Rashid. {cite:wikipedia-barham-salih-en}
 
 ## Religion
-Agamanya tercatat sebagai tidak diketahui. Tidak ada teks artikel yang disebut sebagai sektenya, dan tidak ada kotak info yang memuat bidang agama untuknya; Wikidata memiliki satu nilai: Islam Sunni, dan baik artikel Arab maupun Urdu mengklasifikasikannya sebagai Muslim Sunni, yang merupakan kategori file, bukan sertifikat. Membaca Sunni adalah keluarga sumber tunggal tanpa sumber yang diperlukan. {cite:wikipedia-barham-salih-en} {cite:wikipedia-barham-salih-ar} {cite:wikidata-barham-salih}
+His faith is recorded as unknown. No article text names his school and no infobox carries a religion field for him; Wikidata gives a single value, Sunni Islam, and the Arabic and Urdu articles file him under Sunni Muslim categories, which are filings, not attestations. The Sunni reading is one source family short of the museum's two-source bar. {cite:wikipedia-barham-salih-en} {cite:wikipedia-barham-salih-ar} {cite:wikidata-barham-salih}
 
-## Referensi
-- Sumber-sumber yang disebutkan di atas, yang tercatat dalam `data/source/`.
-- Terjemahan dan penyuntingan selanjutnya dari artikel memerlukan tinjauan berkala dengan tanggal pembaruan yang jelas.
+## Sources
+- The defined source entities cited above, recorded in `data/source/`.
+- Revisions of this article must be dated, and must name the source that changed each fact.

@@ -2,14 +2,13 @@
 id: person/muayyid-al-din-ibn-al-qassab
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/muayyid-al-din-ibn-al-qassab.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
 ## Overview
-Mu'id al-Din Abu Abdullah Muhammad ibn Ali, yang dikenal sebagai Ibn al-Qasab, adalah wakil menteri Khalifah al-Nasir al-Din Allah. Khalifah menganugerahkan jubah wazir kehormatan kepadanya pada Sha'ban 590 H. {cite:kamil-ibn-al-athir p.233-234}
+Mu'ayyid al-Din Abu Abdallah Muhammad ibn Ali, known as Ibn al-Qassab, deputy vizier of the caliph al-Nasir li-Din Allah. The caliph bestowed on him the vizier's robes of honour in Sha'ban 590 AH. {cite:kamil-ibn-al-athir p.233-234}
 
-## Penaklukan Khuzestan
-Sebelumnya ia pernah memegang posisi di Khuzestan dan mengetahui hal ini. Ia menyarankan khalifah untuk mengirim pasukan merebutnya. Ia tiba di sana pada tahun 591 H, dan di Muharram ia merebut kota Tastar, kemudian benteng Al-Nadhir, benteng Kakard, benteng Al-Amouj, dan lainnya. {cite:kamil-ibn-al-athir p.233-234}
+## The conquest of Khuzestan
+He had earlier held offices in Khuzestan and knew it. He advised the caliph to send him with an army to take it. He reached it in 591 AH, and in Muharram took the city of Tustar, then the fortress of al-Nazir, the fortress of Kakurd, the fortress of al-Amuj and others. {cite:kamil-ibn-al-athir p.233-234}
 
-Ia berkomunikasi dengan beberapa orang utara ketika mereka tidak sepakat setelah kematian ayah mereka, dan ia mengirim mereka ke Baghdad setelah ia mengambil alih kekuasaan. {cite:kamil-ibn-al-athir p.233-234}
+He had corresponded with some of the Banu Shamla when they disagreed after the death of their father, and sent them to Baghdad after taking power. {cite:kamil-ibn-al-athir p.233-234}

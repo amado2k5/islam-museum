@@ -2,14 +2,13 @@
 id: event/conquest-of-cyprus-979
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/conquest-of-cyprus-979.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Al-Sallabi menyebutkan bahwa Ottoman tumbang [[place/qubrus|Siprus]] Dengan kekuatan yang luar biasa, mereka mencapai pulau tanpa kesulitan, dan Famagusta yang diperkuat melawan mereka hingga menyerah pada Rabi' al-Thani 979 AH (Agustus 1571 M). {cite:dawlat-uthmaniyya-salabi p. 279-280}
+## Overview
+al-Sallabi says that the Ottomans landed on [[place/qubrus|Cyprus]] with an overwhelming force and advanced into the island without difficulty. The fortified Famagusta resisted them until it surrendered in Rabi' al-Akhir 979 AH (August 1571 CE). {cite:dawlat-uthmaniyya-salabi p. 279-280}
 
 ## The siege
-Pasukan Ottoman mencapai seratus ribu pejuang dan menggunakan metode pengepungan yang sudah dikenal seperti farkar dan penanaman ranjau, namun hal ini tidak memengaruhi garnisun. Al-Sallabi percaya bahwa kelaparan adalah penentu masalah ini. {cite:dawlat-uthmaniyya-salabi p. 279-280}
+The Ottoman force reached a hundred thousand fighters, and they used the known means of siege, from sapping to laying mines, and these had no effect on the garrison. al-Sallabi holds that hunger was what settled the matter. {cite:dawlat-uthmaniyya-salabi p. 279-280}
 
 ## After the conquest
-Negara Ottoman memindahkan sejumlah besar penduduk Anatolia ke pulau tersebut, dan keturunan mereka masih tinggal di sana. Al-Salabi menyebutkan bahwa orang Ortodoks Siprus menyambut kekuasaan Ottoman, yang menurut deskripsinya, menyelamatkan mereka dari penganiayaan Katolik yang dilakukan oleh Venesia. {cite:dawlat-uthmaniyya-salabi p. 279-280}
+The Ottoman state moved a large number of the people of Anatolia to the island, and their descendants are still there. al-Sallabi says that the Orthodox Cypriots welcomed the Ottoman rule, which, in his description, saved them from the Catholic persecution practised by Venice. {cite:dawlat-uthmaniyya-salabi p. 279-280}

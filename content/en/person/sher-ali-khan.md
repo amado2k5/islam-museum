@@ -2,40 +2,39 @@
 id: person/sher-ali-khan
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/sher-ali-khan.md}
+translators: []
 ---
-## Ringkasan
-Sher Ali Khan Barakzai (sekitar 1825 – 21 Februari 1879) adalah Emir Afghanistan setelah kematian ayahnya Dost Muhammad Khan pada 9 Juni 1863, hingga digulingkan pada tahun 1866, kemudian merebut kembali tahta pada 8 September 1868, dan memerintah hingga kematiannya pada 21 Februari 1879. {cite:wikipedia-sher-ali-khan-en} {cite:wikipedia-sher-ali-khan-ar}
+## Summary
+Sher Ali Khan Barakzai (c. 1825 – 21 February 1879) was Emir of Afghanistan after the death of his father Dost Mohammad Khan on 9 June 1863, until his overthrow in 1866, and was restored to the throne on 8 September 1868, ruling until his death on 21 February 1879. {cite:wikipedia-sher-ali-khan-en}
 
-Era ini mengingatkan pada upaya reformasi rezim Barakzai, dan Perang Anglo-Afghanistan Kedua, yang mengakhiri upayanya mempertahankan netralitas Afghanistan antara kekaisaran Inggris dan Rusia. {cite:wikipedia-sher-ali-khan-en}
+His reign is remembered for attempts at reforming Barakzai rule, and for the Second Anglo-Afghan War, which ended his attempt to keep Afghanistan neutral between the British and Russian empires. {cite:wikipedia-sher-ali-khan-en}
 
-## Masa kecil dan pemerintahannya
-Sher Ali Khan lahir di Kabul sekitar tahun 1825 dari Dost Muhammad Khan, pendiri Barakzai Pashtun dinasti Barakzai, dan dari Bibi Khadija Begum, seorang wanita sadozai dari klan Bhopalzai; kelahirannya hanya tercatat sebagai Sunni, dan Wikidata memiliki nilai kedua yang hilang sebagai tahun 1823, yang tercatat dalam catatan kaki data dan tidak tercatat. {cite:wikipedia-sher-ali-khan-en} {cite:wikidata-sher-ali-khan}
+## Early life and accession
+Sher Ali Khan was born at Kabul about 1825 to Dost Mohammad Khan, a Barakzai Pashtun and founder of the Barakzai dynasty, and to Bibi Khadija Begum, a Sadozai lady of the Popalzai clan; only the year of his birth is documented, and Wikidata carries a second, stray year value of 1823, recorded in the data note and not followed. {cite:wikipedia-sher-ali-khan-en} {cite:wikidata-sher-ali-khan}
 
-Pada saat ayahnya wafat, ia diakui sebagai putra mahkota, karena ayahnya mengangkatnya setelah kematian para pendahulunya, dan Dost Muhammad mengenakan sorban di kepalanya tak lama sebelum kematiannya. {cite:wikipedia-sher-ali-khan-en}
+At his father's death he was recognised as heir-apparent, his father having appointed him after the earlier heirs-designate had died, and Dost Mohammad placed the turban of rulership on his head shortly before dying. {cite:wikipedia-sher-ali-khan-en}
 
-## Masa jabatan pertamanya dan Perang Saudara
-Ia kemudian digulingkan oleh kakak tirinya, Muhammad Afzal Khan, dalam persaingan keluarga yang dipicu oleh krisis suksesi, karena ayah mereka memilih putra bungsunya daripada yang tertua; ini diikuti oleh perang saudara Afghanistan, yang berakhir setelah Sher Ali mengalahkan saudaranya dan merebut kembali gelar Emir pada tahun 1868. {cite:wikipedia-sher-ali-khan-en}
+## First reign and civil war
+He was later ousted by his older half-brother Mohammad Afzal Khan, in an inter-family rivalry driven by a succession crisis, since their father had chosen his younger son over the older; the Afghan Civil War followed, and ended after Sher Ali defeated his half-brother and regained the title of Emir in 1868. {cite:wikipedia-sher-ali-khan-en}
 
-Persaingan ini kembali terjadi ketika Sher Ali mengangkat putra bungsunya, Abdullah, sebagai putra mahkota pada usia tujuh tahun pada tahun 1873, mengalahkan kakak tirinya yang lebih tua, Muhammad Yaqub Khan; Abdullah meninggal karena sakit pada usia dua belas tahun pada tahun 1878, setahun sebelum kematian ayahnya. {cite:wikipedia-sher-ali-khan-en}
+The rivalry played out again when Sher Ali made his youngest son Abdullah heir-apparent at the age of seven in 1873, over his adult half-brother Mohammad Yaqub Khan; Abdullah died of illness at twelve in 1878, a year before his father's death. {cite:wikipedia-sher-ali-khan-en}
 
-## Reformasinya
-Sher Ali berusaha membatasi pengaruh Sardar Barakzai dengan mengangkat gubernur yang setia kepadanya daripada membiarkan putra-putranya mengelola provinsi, dan ia membentuk dewan yang terdiri dari dua belas anggota dan jabatan menteri termasuk perdana menteri, keuangan, dalam negeri, perang, urusan luar negeri, dan keuangan. Selama masa pemerintahannya, Afghanistan dibagi menjadi lima provinsi: Kabul, Heratah, Turkestan Afghanistan, Kandahar, dan Farah. {cite:wikipedia-sher-ali-khan-en}
+## Reforms
+Sher Ali tried to limit the power of the Barakzai sardars, appointing governors loyal to himself rather than letting his sons administer provinces, and created a council of twelve members and ministerial offices including prime minister, finance, interior, war, foreign affairs and treasury. Under his reign Afghanistan was divided into five provinces: Kabul, Herat, Afghan Turkestan, Kandahar and Farah. {cite:wikipedia-sher-ali-khan-en}
 
-Perubahannya termasuk memperkenalkan layanan pos pertama di Afghanistan, membuka sekolah pertama, dan upaya pertama oleh pemimpin Afghanistan untuk mempromosikan bahasa Pashto. Angkatan bersenjatanya juga menjadi seragam dan perlengkapan, dan segera para pengrajin dari gudang senjata Pala Hisar memproduksi empat hingga lima senapan modern muat belakang setiap bulan, meskipun disiplin yang buruk dan kekurangan perwira yang kompeten dengan cepat menyebabkan meriam baru jatuh ke tangan Inggris selama Perang Anglo-Afgan Kedua. {cite:wikipedia-sher-ali-khan-en}
+His changes included the introduction of the first postal service in Afghanistan and the opening of the first school, and the first attempts by an Afghan leader at promoting the Pashto language. He also modernised his armed forces, standardising uniforms and equipment, and his craftsmen at the Bala Hissar Arsenal soon produced four to five modern breechloaders each month, though poor discipline and a lack of competent officers meant the new cannon were quickly captured by the British in the Second Anglo-Afghan War. {cite:wikipedia-sher-ali-khan-en}
 
-## Hari-hari Terakhirnya dan Kematiannya
-Pemerintahannya terhambat oleh tekanan dari kekaisaran Inggris dan Rusia, meskipun ia berusaha mempertahankan netralitas Afghanistan; pada tahun 1878, ia menolak tuntutan Inggris untuk menerima utusan permanen di Kabul, tetapi Inggris memperkuat pasukan mereka dan maju ke Kabul, meninggalkan ibu kota mencari dukungan politik dan militer dari Kekaisaran Rusia. {cite:wikipedia-sher-ali-khan-en} {cite:wikipedia-sher-ali-khan-ar}
+## Final days and death
+Sher Ali's rule was hindered by pressure from both the British and Russian empires, though he attempted to keep Afghanistan neutral; in 1878 he resisted British demands to accept a permanent envoy in Kabul, the British gathered their forces and marched on Kabul, and he left the capital to seek political and military aid from the Russian Empire. {cite:wikipedia-sher-ali-khan-en}
 
-Ia meninggal di Mazar-i-Sharif pada 21 Februari 1879, saat mencoba mencapai perbatasan Rusia, meninggalkan takhta kepada putranya Muhammad Yaqub Khan, dan dimakamkan di Masjid Biru di Mazar-i-Sharif. Wikidata memberikan tempat kematiannya kepada Kabul; museum ini mengikuti cerita artikel tersebut dan mencatat perbedaan dalam catatan kaki. {cite:wikipedia-sher-ali-khan-en} {cite:wikidata-sher-ali-khan}
+He died at Mazar-e Sharif on 21 February 1879, trying to reach the Russian border, leaving the throne to his son Mohammad Yaqub Khan, and was buried at the Blue Mosque in Mazar-i-Sharif. Wikidata gives his place of death as Kabul; this museum follows the article's narrative and records the conflict in the data note. {cite:wikipedia-sher-ali-khan-en} {cite:wikidata-sher-ali-khan}
 
-## Kehidupan Keluarganya
-Artikel tersebut menyebutkan sembilan istri, enam putra, dan enam putri; di antara putranya terdapat Muhammad Yaqub Khan dan Muhammad Ayyub Khan, keduanya memiliki peran penting dalam perang pada zamannya. Museum ini hanya mencatat apa yang diperlukan untuk memahami zamannya. {cite:wikipedia-sher-ali-khan-en}
+## Personal life
+The article lists nine wives and six sons and six daughters; among his sons were Mohammad Yaqub Khan and Mohammad Ayub Khan, who both figure in the wars of his reign. This museum records the family only so far as understanding his reign requires. {cite:wikipedia-sher-ali-khan-en}
 
-## Register Keyakinan
-Tidak ada teks yang dinamai sebagai aliran pemikirannya. Kotak info artikel berbahasa Inggris mencantumkan agamanya sebagai "Islam Sunni"; kolom agama di kotak artikel Arab kosong, dan Wikidata tidak memiliki nilai untuk agama. Oleh karena itu, catatan tetap "tidak diketahui" menurut basis data sumber museum, dengan satu-satunya sertifikat struktural disimpan dalam file data. {cite:wikipedia-sher-ali-khan-en} {cite:wikipedia-sher-ali-khan-ar} {cite:wikidata-sher-ali-khan}
+## Faith record
+No article text names a school for him. The English article's infobox gives his religion as Sunni Islam; the Arabic article's infobox religion field is empty, and Wikidata carries no religion value. Under the museum's two-source rule the record therefore stays unknown, with the single structured attestation preserved in the data file. {cite:wikipedia-sher-ali-khan-en} {cite:wikipedia-sher-ali-khan-ar} {cite:wikidata-sher-ali-khan}
 
-## Referensi
-- Entitas sumber yang disebutkan di atas, terdaftar di `data/source/`.
-- Revisi artikel ini harus diberi tanggal dan menyebutkan sumber yang mengubah setiap insiden.
+## Sources
+- The defined source entities cited above, recorded in `data/source/`.
+- Revisions of this article must be dated, and must name the source that changed each fact.

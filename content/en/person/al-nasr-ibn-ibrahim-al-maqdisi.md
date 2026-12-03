@@ -2,14 +2,13 @@
 id: person/al-nasr-ibn-ibrahim-al-maqdisi
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-nasr-ibn-ibrahim-al-maqdisi.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Abu al-Fath Nasr ibn Ibrahim al-Maqdisi adalah seorang ahli hukum dan pertapa Syafi'i yang menetap di Damaskus. Ia menulis buku "Al-Hujjah 'ala Tariq al-Muhja," yang memuat prinsip-prinsip agama mengenai prinsip-prinsip cabang-cabang hadits dan Sunnah. {cite:ibn-rajab-jami-ulum-hikam p. 824}
+Abu al-Fath Nasr ibn Ibrahim al-Maqdisi, a Shafi'i jurist and ascetic who settled in Damascus. He wrote the book "al-Hujja ala Tarik al-Mahajja", which contains the principles of religion on the rules of the people of hadith and the Sunna. {cite:ibn-rajab-jami-ulum-hikam p. 824}
 
-## Hubungannya dengan senjata nuklir
-Ibn Rajab, dalam riwayatnya dari hadis keempat puluh satu, menceritakan bahwa [[person/al-nawawi|Al-Nawawi]] Ia berkata: "Kami telah menceritakan itu dalam Kitab Bukti, dalam urutan audio." Inilah syekh yang disebutkan dalam Kitab Pembuktian. Buku itu merujuk pada "Siyar A'lam al-Nubalah" 19/136. {cite:ibn-rajab-jami-ulum-hikam p. 824}
+## His link with al-Nawawi
+Ibn Rajab, in his takhrij of the forty-first hadith, relates that [[person/al-nawawi|al-Nawawi]] said: "We have related it in the book of "al-Hujja" with a sound chain." This shaykh is the one meant by the book "al-Hujja". The book refers to "Siyar A'lam al-Nubala'" 19/136. {cite:ibn-rajab-jami-ulum-hikam p. 824}
 
-## Catatan untuk Peneliti
-- Data tidak menyebutkan tahun lahir atau kematian, yang memerlukan sumber tambahan.
+## Notes for researchers
+- The data give no year of birth or death, which needs an additional source.

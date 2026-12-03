@@ -2,13 +2,12 @@
 id: event/conquest-of-rhodes
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/conquest-of-rhodes.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Al-Baldhouri menceritakan bahwa [[person/muawiya-ibn-abi-sufyan|Muawiya]] Kirim [[person/janada-ibn-abi-umayya|Janada ibn Abi Umayyah al-Azdi]] Ke [[place/rudis|Rhodes]], dan merebutnya dengan paksa, dan umat Muslim menetap di sana. Itu terjadi pada tahun 53 H. {cite:futuh-buldan-maarif-1407 p.330}
+al-Baladhuri relates that [[person/muawiya-ibn-abi-sufyan|Mu'awiya]] sent [[person/janada-ibn-abi-umayya|Junada ibn Abi Umayya al-Azdi]] to [[place/rudis|Rhodes]], and he took it by force, and settled Muslims there. This was in 53 AH. {cite:futuh-buldan-maarif-1407 p.330}
 
-## Permukiman dan Pembongkaran
-Al-Baldhuri menggambarkan pulau itu sebagai salah satu pulau paling subur, sekitar enam puluh mil jauhnya, dengan zaitun, kebun anggur, dan buah-buahan. Atas perintah al-Uqaydi, umat Muslim tinggal di sana selama tujuh tahun di sebuah benteng yang mereka bangun sendiri. Ketika Muawiya wafat, [[person/yazid-ibn-muawiya|Yazid]] Ia menulis surat kepada Junada memerintahkannya untuk menghancurkan benteng dan mundur. {cite:futuh-buldan-maarif-1407 p.330}
+## Settlement and demolition
+al-Baladhuri describes the island as one of the most fertile islands, about sixty miles around, with olives, vines and fruit. On the authority of al-Waqidi, the Muslims stayed there for seven years in a fort they had built for themselves. When Mu'awiya died, [[person/yazid-ibn-muawiya|Yazid]] wrote to Junada ordering him to demolish the fort and withdraw. {cite:futuh-buldan-maarif-1407 p.330}
 
-[[person/mujahid-ibn-jabr|Mujahid bin Jabr]] Ia tinggal di sana, mengajarkan Al-Qur'an kepada rakyat.
+[[person/mujahid-ibn-jabr|Mujahid ibn Jabr]] was living there, teaching the Qur'an to the people.

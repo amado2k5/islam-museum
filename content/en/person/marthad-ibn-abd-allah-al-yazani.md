@@ -2,11 +2,10 @@
 id: person/marthad-ibn-abd-allah-al-yazani
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/marthad-ibn-abd-allah-al-yazani.md}
+translators: []
 ---
 ## Overview
-Mirthad ibn Abdullah, Imam Abu al-Khayr al-Yazani di Mesir, ulama dan al-Mufti di tanah Mesir — dan Yazan berasal dari klan Al-Himyar. Ia menceritakan dari Abu Ayyub al-Ansari, Zayd ibn Thabit, Abu Basra al-Ghifari, Uqbah ibn Amir, Amr ibn al-As dan putranya, lalu bergabung dengan Uqbah untuk sementara waktu dan mempelajari fiksi darinya untuk sementara waktu. {cite:siyar-alam-nubala-ideas-house p.3812}
+Marthad ibn 'Abdallah, the imam Abu al-Khayr al-Yazani of Egypt, the scholar and mufti of the Egyptian lands — Yazan being a clan of Himyar. He narrated from Abu Ayyub al-Ansari, Zayd ibn Thabit, Abu Basra al-Ghifari, 'Uqba ibn 'Amir, 'Amr ibn al-'As and his son, and attached himself to 'Uqba for a time, learning fiqh from him. {cite:siyar-alam-nubala-ideas-house p.3812}
 
-## Status di Mesir
-Abu Sa'id ibn Yunus mengatakan bahwa ia adalah mufti rakyat Mesir pada masanya, dan bahwa Abd al-Aziz ibn Marwan, penguasa Mesir, sering membawanya ke dewan untuk fatwa. Ibn Awn memperkirakan kematiannya pada tahun 90 H. {cite:siyar-alam-nubala-ideas-house p.3812}
+## Standing in Egypt
+Abu Sa'id ibn Yunus says he was the mufti of the people of Egypt in his day, and 'Abd al-'Aziz ibn Marwan, the governor of Egypt, would bring him into his council for fatwa. Ibn 'Awn dates his death to 90 AH. {cite:siyar-alam-nubala-ideas-house p.3812}

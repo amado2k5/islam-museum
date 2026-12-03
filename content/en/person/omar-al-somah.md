@@ -2,20 +2,19 @@
 id: person/omar-al-somah
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/omar-al-somah.md}
+translators: []
 ---
 
 # Omar Al Somah
 
-## Ringkasan
+## Summary
 
-Omar Jihad Al-Soma adalah penyerang Suriah yang lahir di Deir ez-Zor pada 23 Maret 1989, dijuluki 'Al-Akeed'. Ia memimpin pencetak gol terbanyak liga Saudi selama tiga tahun berturut-turut (2015, 2016, dan 2017) bersama Al-Ahli, memenangkan gelar liga bersama mereka pada tahun 2016. Ia bermain 47 pertandingan internasional bersama Suriah, mencetak 23 gol. {cite:wikipedia-omar-al-somah-en} {cite:wikipedia-omar-al-somah-ar} {cite:wikidata-omar-al-somah}
+Omar Jehad Al Somah is a Syrian striker born in Deir ez-Zor on 23 March 1989, nicknamed Al ʿAggied (العكيد, "the Colonel"). He finished as the Saudi Pro League's top scorer in three straight seasons (2015, 2016 and 2017) with Al-Ahli, winning the 2016 league title, and has won 47 caps for Syria, scoring 23 goals. {cite:wikipedia-omar-al-somah-en} {cite:wikipedia-omar-al-somah-ar} {cite:wikidata-omar-al-somah}
 
 ## Career
 
-Ia memulai karier di Suriah bersama Al-Futuwa, lalu pindah ke Al-Qadsia di Kuwait, dan pada tahun 2014 bergabung dengan Al-Ahli Jeddah, di mana insting mencetak golnya menjadikannya salah satu penyerang terbaik di liga Saudi. Ia kemudian bermain untuk Al-Arabi dari Qatar, Al-Hazm, dan NEOM di Arab Saudi. Pada tahun 2026, ia kembali ke Suriah bersama Al-Wehda dari Damaskus, dan Damaskus adalah kota yang disebutkan dalam artikel Arab sebagai tempat tinggalnya. Ia telah menikah sejak tahun 2015. {cite:wikipedia-omar-al-somah-en} {cite:wikipedia-omar-al-somah-ar} {cite:wikidata-omar-al-somah}
+He began in Syria with Al-Fotuwa, moved to Al-Qadsia in Kuwait, and in 2014 joined Al-Ahli of Jeddah, where his scoring made him one of the Saudi league's defining forwards; he later played for Al-Arabi in Qatar, Al-Hazem and Neom in Saudi Arabia, and in 2026 returned to Syria with Al-Wahda of Damascus, the city the Arabic article records as his residence. He has been married since 2015. {cite:wikipedia-omar-al-somah-en} {cite:wikipedia-omar-al-somah-ar} {cite:wikidata-omar-al-somah}
 
-## Di Daftar
+## On the record
 
-Mengenai afiliasi agamanya, catatan tersebut secara khusus diam: artikel berbahasa Inggris tidak menyertakan penyebutan agama dalam seluruh teksnya — dan pencarian istilah agama tidak menghasilkan apa-apa — tidak ada artikel yang mengklasifikasikannya dalam kategori agama manapun, dan elemen Wikidata-nya sama sekali tidak memiliki nilai agama. Karena tidak ada sumber yang menyebutkan afiliasi pribadinya, ia mencatat afiliasinya secara anonim. {cite:wikipedia-omar-al-somah-en} {cite:wikipedia-omar-al-somah-ar} {cite:wikidata-omar-al-somah}
+For his religious affiliation the record is silent in a specific way: the English article contains no statement of religion anywhere in its text — a search for religion terms returns nothing — neither article files him under any religion category, and his Wikidata item carries no religion value at all. With no source naming an affiliation for him personally, his affiliation is entered as unknown. {cite:wikipedia-omar-al-somah-en} {cite:wikipedia-omar-al-somah-ar} {cite:wikidata-omar-al-somah}

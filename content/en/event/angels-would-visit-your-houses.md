@@ -2,15 +2,14 @@
 id: event/angels-would-visit-your-houses
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/angels-would-visit-your-houses.md}
+translators: ["Devin (SWE-2 High), draft translation"]
 ---
 
 ## The story
-Al-Tirmidhi menceritakan, yang diangkat dari Abu Huraira, bahwa Nabi berkata: Allah berfirman: Doa orang tertindas dijawab, dan dengan kekuatan Aku akan menolongmu sebentar lagi; jika kamu tetap dalam keadaan saat meninggalkanku, malaikat akan mengunjungi kamu di rumah; dan jika kamu tidak berdosa, Allah akan melahirkan makhluk baru untuk mengampuni mereka {cite:jami-al-tirmidhi} [[passage/tirmidhi-2526|Tarmidi 2526]].
+Al-Tirmidhi relates marfu' from Abu Hurayra that the Prophet told that God said: the prayer of the wronged is answered, and by My might I will surely aid you even after a while; and had you remained in that state of yours when you left Me, the angels would have visited you in your houses; and had you not sinned Allah would have brought a new creation to sin so that He could forgive them {cite:jami-al-tirmidhi} [[passage/tirmidhi-2526|Tirmidhi 2526]].
 
-## Makna
-Dalam hadits ini, adalah suci bahwa malaikat mengunjungi rumah-rumah yang penduduknya taat, dan dosa hamba mencegah mereka turun {cite:jami-al-tirmidhi}.
+## The meaning
+In this hadith qudsi the angels visit houses whose people are upon obedience, and the servant's sins turn them away from descending {cite:jami-al-tirmidhi}.
 
 ## Notes
-Dari Hadis Yerusalem di Masjid Tirmidhi; para ninja jin dan iblis akan melihat ini di bagian tentang malaikat. {cite:jami-al-tirmidhi}.
+From the hadith qudsi in Jami' al-Tirmidhi; the Jinn & Devils Browser shows it in the angels section {cite:jami-al-tirmidhi}.

@@ -2,28 +2,27 @@
 id: person/hafez-al-assad
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/hafez-al-assad.md}
+translators: []
 ---
 # Hafez al-Assad
 
-Hafez al-Assad (6 Oktober 1930 – 10 Juni 2000) adalah seorang perwira dan politisi Suriah, Presiden Suriah dari tahun 1971 hingga wafatnya, dan sebelumnya menjabat sebagai Perdana Menteri (1970–1971), Menteri Pertahanan, dan Komandan Angkatan Udara Suriah. Ia memimpin kepemimpinan regional Partai Baath di Suriah sejak tahun 1970 dan tetap menjadi penguasa Suriah selama pemerintahan keluarganya hingga jatuhnya pada Desember 2024 di bawah pemerintahan putranya Bashar al-Assad. {cite:wikipedia-hafez-al-assad-ar} {cite:wikipedia-hafez-al-assad-en}
+Hafez al-Assad (6 October 1930 – 10 June 2000) was a Syrian military officer and politician who served as president of Syria from 1971 until his death, having previously been prime minister (1970–1971), defence minister, and commander of the Syrian Air Force. He led the Ba'ath Party's Syrian regional command from 1970, and the party ruled Syria under his family until its overthrow in December 2024, under his son Bashar al-Assad. {cite:wikipedia-hafez-al-assad-en} {cite:wikipedia-hafez-al-assad-ar}
 
-## Asal Usul
-Ia lahir di Qardaha, di pegunungan pesisir barat laut Suriah, dari keluarga petani Alawit miskin dari suku Kalbiya. Ia adalah yang pertama di keluarganya yang melanjutkan pendidikan menengah di Latakia, di mana ia menghadapi bias terhadap Alawi, bergabung dengan Partai Baath sebagai penyelenggara mahasiswa sebelum masuk akademi militer di Homs dan menjadi pilot tempur. {cite:wikipedia-hafez-al-assad-ar} {cite:wikipedia-hafez-al-assad-en}
+## Early life
+He was born in Qardaha, in the coastal mountains of north-west Syria, into a poor Alawite peasant family belonging to the Kalbiyya tribe. He was the first of his family to attend high school, in Latakia, where he faced anti-Alawite prejudice, and he joined the Ba'ath Party as a student organiser before entering the military academy at Homs and becoming a fighter pilot. {cite:wikipedia-hafez-al-assad-en} {cite:wikipedia-hafez-al-assad-ar}
 
-## naik ke tampuk kekuasaan
-Assad ikut serta dalam kudeta tahun 1963 yang membawa Baath Suriah berkuasa dan diangkat sebagai komandan angkatan udara. Dalam kudeta Februari 1966, ia menjadi Menteri Pertahanan. Pada 13 November 1970, ia melakukan kudeta yang disebut Baath sebagai 'Gerakan Korektif,' menggulingkan rezim Salah Jadid dan Nur al-Din al-Atassi; ia menjabat sebagai perdana menteri dan kemudian presiden sejak Maret 1971, menjadikannya presiden Baath Alawit pertama dalam sejarah Suriah. {cite:wikipedia-hafez-al-assad-ar} {cite:wikipedia-hafez-al-assad-en}
+## Rise to power
+Assad took part in the 1963 coup that brought the Syrian Ba'ath to power and was appointed commander of the air force. In the further coup of February 1966 he became defence minister. On 13 November 1970 he carried out the coup the Ba'ath called the "Corrective Movement", ousting the regime of Salah Jadid and Nureddin al-Atassi; he served as prime minister and then, from March 1971, as president, the first Alawite Ba'athist president in Syrian history, as the Arabic article puts it. {cite:wikipedia-hafez-al-assad-en} {cite:wikipedia-hafez-al-assad-ar}
 
-## Putusan
-Saat berkuasa, Assad meninggalkan kebijakan baru untuk mengekspor revolusi, membangun aliansi dengan Uni Soviet dan Blok Timur selama Perang Dingin, menjaga hubungan kerja dengan beberapa negara Eropa Barat dan Teluk, menampilkan Suriah sebagai pembela Palestina, sementara dukungan praktisnya untuk Organisasi Pembebasan Palestina di Lebanon tetap terbatas. Secara internal, badan keamanan dan intelijen hampir sepenuhnya dikendalikan oleh Alawi, yang dijalankan oleh kerabat dan loyalis, sementara perwira Sunni memegang posisi tinggi tanpa otoritas independen — struktur yang didokumentasikan oleh artikel Inggris dari studi Batatto dan Henbush. Pada Februari 1982, pasukannya menumpas pemberontakan Ikhwanul Muslimin di Hama, menghancurkan sebagian besar kota. {cite:wikipedia-hafez-al-assad-en}
+## Rule
+In power, Assad abandoned Jadid's policy of exporting revolution, built alliances with the Soviet Union and the Eastern Bloc during the Cold War, kept working ties with some Western European and Gulf states, and presented Syria as the defender of the Palestinians while his practical support for the PLO in Lebanon remained limited. Domestically, the security and intelligence sectors passed under near-monopoly Alawite control around his person, staffed by kinsmen and clients, while Sunni officers held senior posts without independent power — a structure the English article documents from the scholarship of Batatu and Hinnebusch. In February 1982 his forces crushed the Muslim Brotherhood uprising in Hama, destroying much of the city. {cite:wikipedia-hafez-al-assad-en}
 
-## Kematian dan Pemakaman
-Assad meninggal karena diabetes dan mengalami serangan jantung pada tahun 1983, serta mengalami serangan jantung di Damaskus pada 10 Juni 2000, saat berbicara melalui telepon dengan Perdana Menteri Lebanon Salim Hoss. Setelah Abdul Halim Khaddam menjadi presiden sementara, ia digantikan oleh putranya Bashar al-Assad sebagai presiden. Hafez dimakamkan di samping putra sulungnya Basel (yang meninggal pada tahun 1994) di makam keluarga di Qardaha. Pada Desember 2024, setelah jatuhnya rezim putranya, para pemberontak membakar makam tersebut; pada tahun 2025, jenazahnya digali dan dipindahkan, dan lokasi mereka saat ini tidak diketahui. {cite:wikipedia-hafez-al-assad-ar} {cite:wikipedia-hafez-al-assad-en} {cite:wikidata-hafez-al-assad}
+## Death and burial
+Assad, a diabetic who had suffered a heart attack in 1983, died of a heart attack in Damascus on 10 June 2000, while on the telephone with the Lebanese prime minister, Salim al-Huss. After an acting presidency of Abdul Halim Khaddam, his son Bashar al-Assad succeeded him as president. Hafez was buried beside his elder son Bassel (who had died in 1994) in the family mausoleum at Qardaha. In December 2024, after the fall of his son's regime, rebels burned the tomb; in 2025 his remains were exhumed and taken away, and their resting place is unknown. {cite:wikipedia-hafez-al-assad-en} {cite:wikidata-hafez-al-assad}
 
-## Agama
-Afiliasi singa Alawit ini sepenuhnya terdokumentasi dalam sumber: artikel berbahasa Inggris menyebutkan kelahirannya dari keluarga Alawit dari suku Kalbiya dan memperlakukan kepemimpinannya di semua tempat sebagai penguasa Alawi; artikel Arab menggambarkannya sebagai pemimpin Baathis Alawit pertama dalam sejarah Suriah; nilai agama di Wikidata adalah unsur Alawite itu sendiri, sementara Infobox Arab umumnya mengaitkan Islam dengan Islam. Dalam kosakata museum, agama tidak memiliki nilai 'Alawi', dan tidak ada tradisi terkemuka yang dinamai dengan tradisi lain, sehingga agamanya dicatat tanpa nilai yang diketahui (tidak diketahui), dengan sertifikat ini disimpan sepenuhnya dalam file datanya, dan masalah ini dirujuk kepada pendiri museum untuk diputuskan. {cite:wikipedia-hafez-al-assad-ar} {cite:wikipedia-hafez-al-assad-en} {cite:wikidata-hafez-al-assad}
+## Religion
+Assad's Alawite affiliation is attested in full by the sources: the English article records his birth into an Alawite family of the Kalbiyya tribe and treats his presidency throughout as that of an Alawite ruler; the Arabic article calls him the first Alawite Ba'athist president in Syrian history; Wikidata's religion value is the Alawites item itself, and the Arabic infobox gives Islam in general. The museum's faith vocabulary has no Alawite value, and a distinct named tradition is not relabelled with another tradition's value, so his faith is recorded as unknown with this attestation preserved entire in his data record, and the question flagged for the museum's founder. {cite:wikipedia-hafez-al-assad-en} {cite:wikipedia-hafez-al-assad-ar} {cite:wikidata-hafez-al-assad}
 
-## Referensi
-- Sumber-sumber yang disebutkan di atas, yang tercatat dalam `data/source/`.
-- Terjemahan dan penyuntingan selanjutnya dari artikel memerlukan tinjauan berkala dengan tanggal pembaruan yang jelas.
+## Sources
+- The defined source entities cited above, recorded in `data/source/`.
+- Revisions of this article must be dated, and must name the source that changed each fact.

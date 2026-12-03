@@ -2,16 +2,15 @@
 id: place/sahilan
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/sahilan.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Pulau Suhilan adalah pulau berpasir besar tanpa vegetasi atau kesuburan, terletak di Laut Kaspia (Laut Tabaristan), di utara Pulau Hudhu al-Kar. Pulau ini menjadi rumah bagi banyak burung hitam yang mirip dengan gagak tetapi lebih murni dari mereka, dan jenis burung ini hanya ditemukan di pulau ini. {cite:nuzhat-al-mushtaq-2002 p. 832} {cite:nuzhat-al-mushtaq-2002 p. 833}
+## Overview
+The island of Sahilan is a large sandy island, with no plants and no fertility, in the sea of the Khazars (the sea of Tabaristan, the Caspian), north of the island of Hadhu al-Kur. A great many black birds gather there, coloured like the crow but cleaner, and this kind of bird is found only on this island. {cite:nuzhat-al-mushtaq-2002 p. 832} {cite:nuzhat-al-mushtaq-2002 p. 833}
 
-## Laut
-Al-Idrisi menggambarkan Laut Kaspia sebagai laut asin tanpa pasang surut atau pasang surut, gelap di dasar karena dasarnya berlumpur. Pulau ini terdiri dari empat pulau tak berpenghuni, termasuk dua pulau dengan air dan pepohonan namun tidak berpenghuni. {cite:nuzhat-al-mushtaq-2002 p. 832}
+## The sea
+Al-Idrisi describes the sea of the Khazars as a salt sea without tide or ebb, dark in its depths because the soil of its bed is hot mud. It holds four uninhabited islands, two of which have water and trees but no inhabitants. {cite:nuzhat-al-mushtaq-2002 p. 832}
 
-## Pulau-pulau tetangga
-Salah satunya adalah Siah Koh, di seberang Abskun, yang besar dan berisi mata air, pohon, binatang liar, dan satwa liar. Selanjutnya adalah pulau Hadhu al-Kar, sebuah pulau besar dengan lembah, pohon, dan air dari mana fowah berasal. Mereka yang mencari burung keluar dari pinggiran Bardha'a, dan hewan-hewan dibawa ke sana untuk berkeliaran mencari ghee. {cite:nuzhat-al-mushtaq-2002 p. 832}
+## Neighbouring islands
+One is Siyah Kuh, facing Abaskun, the large one, with springs, trees, thickets, animals and wild beasts. Next to it is Hadhu al-Kur, a large island with thickets, trees and water, which yields madder; people who seek madder go out to it from the district of Barda'a, and animals are brought and let loose there to fatten. {cite:nuzhat-al-mushtaq-2002 p. 832}
 
-Ringkasan lama menyatakan bahwa orang berburu burung di pulau tersebut, dan halaman tersebut mengatakan burung hanya berlindung di sana, dan ringkasan tersebut telah diperbaiki.
+The earlier data summary said people catch the birds on the island; the page says only that the birds gather there, and the summary has been corrected.

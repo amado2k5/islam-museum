@@ -2,14 +2,13 @@
 id: polity/seljuk-kirman
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/polity/seljuk-kirman.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Seljuk di Kerman, cabang dari Wangsa Seljuk, didirikan oleh Qurt Bey, Imad al-Din Qara Arslan, pada tahun 433 H (1041 M). Emirat mereka di Kerman bertahan hingga punah pada akhir abad keenam M. {cite:tarikh-islam-hasan-ibrahim p.90-91}
+The Seljuks of Kerman, a branch of the Seljuk house, founded by Qawurt Bek, Imad al-Din Qara Arslan, in 433 AH (1041 CE). Their emirate in Kerman lasted until it died out at the end of the sixth century AH. {cite:tarikh-islam-hasan-ibrahim p.90-91}
 
-## pangeran
-Setelah pendiri, ia digantikan oleh beberapa pangeran. Sumber menyebutkan mereka sebagai berikut: Kermanshah pada tahun 465 H, kemudian Hasan, Qizil Arslan, orang Uzbek, Sultan Shah Rukn al-Din, Turan Shah pada tahun 477 H, Shah Emiran pada tahun 490 H, Shah Arslan pada tahun 494 H, dan Muhammad I Mughith al-Din pada tahun 536 H. {cite:tarikh-islam-hasan-ibrahim p.90-91}
+## The emirs
+After the founder a number of emirs succeeded him. The source names them as follows: Kermanshah in 465 AH, then Hasan, Qizil Arslan, Uzbek, Sultan Shah Rukn al-Din, Turan Shah in 477 AH, Imiran Shah in 490 AH, Arslan Shah in 494 AH, and Muhammad I Mughith al-Din in 536 AH. {cite:tarikh-islam-hasan-ibrahim p.90-91}
 
-## Apa yang tidak disebutkan di sini
-Sumber kedua diperlukan: sumber kedua untuk tanggal, dan tanggal pasti akhirnya. Lihat juga [[polity/seljuk-empire|Negara Seljuk]].
+## Not covered here
+A second source is needed: a second source for the dates, and the exact date of the end. See also [[polity/seljuk-empire|the Seljuk state]].

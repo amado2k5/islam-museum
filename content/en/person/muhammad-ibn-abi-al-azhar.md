@@ -2,15 +2,14 @@
 id: person/muhammad-ibn-abi-al-azhar
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/muhammad-ibn-abi-al-azhar.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
 ## Overview
-Tokoh sastra yang menyampaikan dua sesi tentang puisi Abu Tammam.
+A man of letters who transmitted two sessions about the poetry of Abu Tammam.
 
-## Sesi Pertama
-Dengan Ibrahim ibn al-Mudbir, yang memiliki pandangan buruk terhadap Abu Tammam dan bersumpah tidak melakukan hal baik. Muhammad membacakan beberapa ayat kepadanya tanpa menyebut nama penulisnya; Ibn al-Mudbir memujinya sampai saya memberitahunya siapa yang menulisnya, lalu dia berbalik melawannya dan menghina dia. {cite:muruj-al-dhahab p.461-463}
+## The first session
+With Ibrahim ibn al-Mudabbir, who held a poor opinion of Abu Tammam and would swear he did nothing well. Muhammad read him some verses without naming their author; Ibn al-Mudabbir praised them until he was told who had written them, and then turned against him and reviled him. {cite:muruj-al-dhahab p.461-463}
 
-## Sesi kedua
-Dari Abu Amr ibn al-Hasan al-Tusi: Ayahnya mengirimnya kepada Ibn al-'Arabi untuk membacakan puisi al-Hudayl kepadanya, dan mereka membacakan sebuah puisi panjang karya Abu Tammam untuknya. Ibn al-'Arabi meminta untuk menulisnya, dan ketika dia mengetahui puisi itu dari Abu Tammam, dia mengubah penilaiannya. {cite:muruj-al-dhahab p.461-463}
+## The second session
+From Abu Amr ibn al-Hasan al-Tusi: his father sent him to Ibn al-A'rabi to read to him the poetry of Hudhayl, and he recited to him a long poem by Abu Tammam. Ibn al-A'rabi asked to have it written down, and when he learned it was by Abu Tammam he changed his judgement of it. {cite:muruj-al-dhahab p.461-463}

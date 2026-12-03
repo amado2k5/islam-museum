@@ -2,11 +2,10 @@
 id: concept/fudul
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/fudul.md}
+translators: ["Claude Sonnet, draft translation"]
 ---
-## Ringkasan
-Sheikh Omar Abdul Kafi percaya bahwa rasa ingin tahu, yaitu mengikuti dan bertanya tentang hal-hal yang bukan urusan pribadi, adalah wabah yang menimpa orang-orang. {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep04 00:58:30} Dia memberi contoh seseorang yang bersikeras menanyakan tentang jam tangan di tangan orang lain sehingga akhirnya berbohong, {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep04 00:58:30} Ia menyerukan agar anak-anak mengajarkan agar meninggalkannya sejak usia dini. {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep04 00:59:00}
+## Summary
+Sheikh Omar Abdelkafy holds that fudul, following and asking about what does not concern a person in other people's affairs, is a plague among people. {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep04 00:58:30} He gives the example of someone who keeps asking about a watch on another's wrist until he leads him into lying, {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep04 00:58:30} and he calls for teaching children from a young age to leave it. {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep04 00:59:00}
 
-## Dari pelajaran Sheikh Omar Abdul Kafi: Penafsiran Al-Qur'an (Episode 4)
-Sang Sheikh percaya bahwa rasa ingin tahu "membunuh kita," dan beberapa orang bersikeras bertanya sampai narator mereka berbohong, memberikan contoh seseorang yang memuji seseorang sesaat di tangan orang lain lalu berulang kali bertanya: Apakah itu hadiah? Siapa yang memberikannya kepada Anda, sehingga pemiliknya malu? {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep04 00:58:30}. Ia menyerukan agar anak-anak diajarkan untuk meninggalkan rasa ingin tahu sejak kecil, dan ia teringat seorang anak laki-laki yang ibunya bertanya di mana ia berada, dan ia menjawab bahwa ia sedang terlibat dalam urusan Nabi, tanpa mengungkapkan rahasianya (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep04 00:59:00}.
+## From Sheikh Omar Abdelkafy's Tafsir lectures (episode 4)
+The Sheikh holds that curiosity about others has "killed us", and that some people keep pressing with questions until they lead the person they talk to into lying; he gives the example of someone who praises a watch on another's wrist and then keeps asking about it, whether it was a gift, who gave it to you, until he puts its owner in an awkward position {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep04 00:58:30}. He calls for teaching children from a young age to leave off such curiosity, and mentions a small boy whose mother asked where he had been and who answered that he had been on an errand for the Messenger, without disclosing his secret (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep04 00:59:00}.

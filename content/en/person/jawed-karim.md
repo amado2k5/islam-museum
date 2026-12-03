@@ -2,20 +2,19 @@
 id: person/jawed-karim
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/jawed-karim.md}
+translators: []
 ---
-# Karim Berrahang
+# Jawed Karim
 
-Jawad Karim (lahir 28 Oktober 1979) adalah seorang insinyur perangkat lunak dan pengusaha Jerman-Amerika keturunan Bangladesh. Ia ikut mendirikan YouTube pada tahun 2005 dan menjadi orang pertama yang mengunggah video tentang YouTube tersebut. Ia lahir di Mirseburg, Jerman Timur dari ayah peneliti Bangladesh dan ibu biokimia Jerman, dan ia tumbuh di antara Jerman dan Amerika Serikat. {cite:wikipedia-jawed-karim-en} {cite:wikipedia-jawed-karim-ar} {cite:wikidata-jawed-karim}
+Jawed Karim (born 28 October 1979) is a German and American software engineer and internet entrepreneur of Bangladeshi descent, a co-founder of YouTube in 2005 and the first person to upload a video to it. He was born in Merseburg, East Germany, to a Bangladeshi father, a researcher, and a German mother, a biochemistry scientist, and was raised between Germany and the United States. {cite:wikipedia-jawed-karim-en} {cite:wikipedia-jawed-karim-ar} {cite:wikidata-jawed-karim}
 
 ## YouTube
 
-Careem bekerja di PayPal, di mana ia merancang komponen kunci termasuk sistem penipuan otomatisnya, di mana ia bertemu dengan rekan-rekannya yang kemudian bernama Steve Chen dan Chad Hurley. Pada tahun 2005, ia ikut mendirikan YouTube, dan pada 23 April 2005, ia mengunggah video pertamanya di platform tersebut berjudul "Me at the Zoo," yang telah melampaui ratusan juta penonton. Ia belajar ilmu komputer di University of Illinois dan kemudian meraih gelar master dari Stanford. {cite:wikipedia-jawed-karim-en} {cite:wikipedia-jawed-karim-ur}
+Karim worked at PayPal, where he designed core components including its real-time anti-fraud system, and there met his later co-founders Steve Chen and Chad Hurley. In 2005 he co-founded YouTube, and on 23 April 2005 he uploaded the platform's first video, "Me at the zoo", which has since been viewed hundreds of millions of times. He studied computer science at the University of Illinois and took a master's degree at Stanford. {cite:wikipedia-jawed-karim-en} {cite:wikipedia-jawed-karim-ur}
 
-## Agama
+## Religion
 
-Imannya tercatat sebagai 'tidak diketahui' karena ketidakhadirannya: baik teks artikel dalam edisi Inggris, Arab, maupun Urdu tidak menyebutnya sebagai agama atau afiliasi, juga tidak ada kolom untuk agama di kotak informasinya, dan elemen Wikidata-nya sama sekali tidak memiliki nilai bagi agama. Asal dan nama keluarga ayahnya dari Bangladesh adalah latar belakang keluarga yang tidak dihitung sebagai sertifikat, sehingga tidak ada nilai yang tercatat. {cite:wikipedia-jawed-karim-en} {cite:wikipedia-jawed-karim-ar} {cite:wikipedia-jawed-karim-ur} {cite:wikidata-jawed-karim}
+His faith is recorded as unknown, in the absence configuration: no article text in the English, Arabic or Urdu edition names any religion or affiliation for him, no infobox carries a religion field, and his Wikidata item carries no religion claim at all. His father's Bangladeshi origin and his family name are family background, never attestations, so no value is recorded. {cite:wikipedia-jawed-karim-en} {cite:wikipedia-jawed-karim-ar} {cite:wikipedia-jawed-karim-ur} {cite:wikidata-jawed-karim}
 
 ## Sources
 - The defined source entities cited above, recorded in `data/source/`.

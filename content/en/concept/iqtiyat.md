@@ -2,19 +2,17 @@
 id: concept/iqtiyat
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/iqtiyat.md}
+translators: []
+status: draft
 ---
-## Definisi
-Bahasa nutrisi adalah makanan makan, dan makanan adalah apa yang dimakan untuk mendukung ternak, seperti gandum dan beras. Hal-hal yang bertahan adalah yang layak untuk dinutrisi tubuh setiap saat, berbeda dengan apa yang menjadi makanan tubuh, tidak selalu. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3183}
+## Definition
+Iqtiyat means eating the staple food (qut), the food that keeps a person alive, such as wheat or rice. Staple foods are those fit to sustain bodies on a regular basis, unlike things that sustain them only occasionally. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3183}
 
-Para ahli hukum menggunakan 'al-iqtiyat' dalam arti linguistiknya, seperti yang didefinisikan al-Dusuqi sebagai apa yang digunakan struktur agar tidak rusak jika dibatasi hanya sebatas itu. Makanan lebih luas daripada sekadar kebutuhan hidup. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3183}
+Jurists use the word in its lexical sense. Al-Dusuqi defines a staple as what sustains the body so that it does not decay when one is limited to it. Foods in general are a wider category. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3183}
 
-## Lokasi Pencarian
-Para ahli hukum membahas kehidupan di tiga tempat:
+## Where the jurists treat it
+- Zakat: there is no disagreement that zakat is due on crops and fruit that are staple and storable. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3183}
+- Sale of ribawi goods: most jurists do not count being a staple as the cause of riba; the Malikis count staple and storable food together as the cause. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3183}
+- Hoarding: the jurists agree that hoarding staples is forbidden, most of them holding it unlawful, and most hold that hoarding applies only to staples. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3183}
 
-- Zakat: Tidak ada perbedaan pendapat mengenai kewajibannya atas tanaman dan buah jika berasal dari makanan dan disimpan untuk makanan. Adapun non-makanan, beberapa jenis makanan dianggap sebagai zakat menurut beberapa ahli hukum tetapi tidak yang lain. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3183}
-- Penjualan riba: Mayoritas ahli hukum tidak menganggap riba sebagai alasan riba, sedangkan aliran Maliki menganggap tindakan riba sebagai praktik riba dan menabung. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3183}
-- Monopoli: Para ahli hukum sepakat melarang memonopoli makanan, sementara sebagian besar dilarang, sementara kebanyakan percaya monopoli hanya berlaku untuk makanan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3183}
-
-Monopoli tersebut sudah dijelaskan secara rinci di tempatnya, dan lihat (Monopoly). {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3183}
+The detail on hoarding is in the entry on it. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3183}

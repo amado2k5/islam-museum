@@ -2,61 +2,50 @@
 id: person/raffi-ahmad
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/raffi-ahmad.md}
+translators: []
 ---
-## Ikhtisar
-Rafi Ahmed adalah seorang aktor, presenter, dan pengusaha media asal Indonesia yang lahir di Bandung pada tahun 1987. Ia adalah salah satu tokoh paling menonjol di televisi Indonesia; umat Muslim menganggapnya sebagai salah satu dari lima ratus influencer media. {cite:muslim500-raffi-ahmad} {cite:wikipedia-raffi-ahmad}
+## Summary
+Raffi Ahmad is an Indonesian actor, presenter and media entrepreneur born in Bandung in 1987, one of Indonesia's most ubiquitous television personalities; The Muslim 500 lists him among influential media figures. {cite:muslim500-raffi-ahmad} {cite:wikipedia-raffi-ahmad}
 
 ## Career
-Ia mulai terkenal sebagai aktor remaja pada awal 2000-an, kemudian menjadi sosok tetap di acara varietas dan talk show Indonesia — membawakan program seperti Dahsyat dan Ini Talkshow — serta membangun audiens luas melalui televisi dan media sosial. {cite:wikipedia-raffi-ahmad}
+He rose to fame as a teenage actor in the early 2000s, then became a fixture of Indonesian variety and talk-show television — hosting programmes including Dahsyat and Ini Talkshow — while building a massive audience across television and social media. {cite:wikipedia-raffi-ahmad}
 
-## Rance Entertainment
-Ia mendirikan Rance Entertainment bersama istrinya, aktris Nageta Slavina, pada tahun 2015, berkembang dari saluran YouTube Furge — salah satu yang paling banyak berlangganan di Asia Tenggara — menjadi konglomerat yang mencakup bisnis produksi, musik, olahraga, makanan, dan gaya hidup. {cite:wikipedia-raffi-ahmad}
+## RANS Entertainment
+With his wife, actress Nagita Slavina, he founded RANS Entertainment in 2015, growing it from a YouTube vlog channel — among the most subscribed in Southeast Asia — into a conglomerate spanning production, music, sport, food and lifestyle ventures. {cite:wikipedia-raffi-ahmad}
 
-## Kehadiran Publik
-Kehidupan keluarga pasangan ini sendiri merupakan bagian utama dari budaya populer Indonesia; Ahmed juga diangkat sebagai utusan khusus presiden untuk pengembangan pemuda dan ekonomi kreatif. {cite:wikipedia-raffi-ahmad}
+## Public profile
+The couple's family life is itself prime content in Indonesian popular culture; Ahmad has also been named a special presidential envoy for youth development and the creative economy. {cite:wikipedia-raffi-ahmad}
 
-## Apresiasi
-Ia diakui sebagai pelopor model Indonesia 'dari kerajaan terkenal hingga konten'; pengawasan museum terhadap interaksi komersial dan politiknya dikaitkan dengannya tanpa penilaian. {cite:wikipedia-raffi-ahmad} {cite:muslim500-raffi-ahmad}
-
-
-## Karier Televisi
-Kreditnya mencakup acara musik, kompetisi dangdot, hingga format hiburan utama melalui SCTV, NTV, dan Trans TV — lebih dari dua dekade kehadiran yang terus-menerus menjadikannya sosok andalan televisi Indonesia. {cite:wikipedia-raffi-ahmad}
-
-## Rance Entertainment
-Perusahaan yang ia jalankan bersama Najita Slavina — RANS Entertainment — berkembang dari YouTube menjadi grup bisnis media yang mencakup olahraga, makanan, dan ritel, yang digambarkan dalam liputan pers sebagai model kasus Indonesia dari pencipta hingga konglomerat. {cite:wikipedia-raffi-ahmad}
-
-## Ukuran
-Pengikut media sosialnya — Instagram, YouTube, dan TikTok — merupakan aset terbesar selebriti Indonesia, menawarkan usaha bisnis dan sikap publiknya bahkan di luar siaran. {cite:wikipedia-raffi-ahmad} {cite:muslim500-raffi-ahmad}
-
-## Aset
-Rafi Frieds Ahmed lahir di Bandung pada tahun 1987 dan memulai kariernya sebagai aktor dan penyanyi remaja sebelum beralih ke dunia presenter — sebuah titik balik yang menjadikannya andalan televisi hiburan Indonesia selama lebih dari dua dekade. {cite:wikipedia-raffi-ahmad}
-
-## Tahun uang muka
-Membawakan acara musik, kompetisi dangdot, dan format hiburan utama di SCTV, ATV, dan Trans TV menjadikannya salah satu wajah yang paling banyak ditonton di televisi Indonesia sepanjang tahun 2000-an dan 2010-an. {cite:wikipedia-raffi-ahmad}
-
-## Rance Katkatl
-Di bawah kepemimpinannya dan Najita Slavina, RANS berkembang dari YouTube ke olahraga, makanan, dan ritel — jalur yang ia tangani sebagai model Indonesia untuk mengubah tindak lanjut kreatif menjadi karya media yang beragam. {cite:wikipedia-raffi-ahmad} {cite:muslim500-raffi-ahmad}
-
-## Fenomena Forerunner
-Karier Rafi Ahmed mencakup lebih dari dua dekade di televisi hiburan Indonesia: acara musik, kompetisi dangdot, dan format utama di SCTV, NTV, dan Trans TV menjadikannya salah satu wajah yang paling banyak ditonton di televisi Indonesia. Ekspansinya di RANS Entertainment — perusahaan yang ia kelola bersama Najita Slavina yang mencakup produksi, olahraga, makanan, dan ritel — menjadikannya model dalam mengubah kegiatan kreatif menjadi berbagai usaha media, dan jalur liputan medianya telah menjadi model kepemimpinan kreatif Indonesia. {cite:wikipedia-raffi-ahmad}
-
-## Daftar Muslim 500
-Muslim 500 menempatkannya di antara Muslim paling berpengaruh di bidang seni dan hiburan, dengan menyebutkan posisinya sebagai kreator paling terlibat di Indonesia dan perannya dalam membangun klaster kewirausahaan terkemuka dalam ekonomi kreatif negara tersebut. {cite:muslim500-raffi-ahmad}
+## Assessment
+He is credited with pioneering the Indonesian celebrity-to-content-empire model; scrutiny of his commercial and political entanglements is reported by the museum attributed, without verdict. {cite:wikipedia-raffi-ahmad} {cite:muslim500-raffi-ahmad}
 
 
+## Television career
+His presenting credits span music shows, dangdut competitions and prime-time variety formats across SCTV, ANTV and Trans TV — more than two decades of continuous presence that made him a fixture of Indonesian television. {cite:wikipedia-raffi-ahmad}
 
-## Status di bidang
+## RANS Entertainment
+The company he runs with Nagita Slavina — RANS Entertainment — grew from YouTube into a media-and-business group spanning sports, food and retail, cited in press coverage as Indonesia's model creator-to-conglomerate case. {cite:wikipedia-raffi-ahmad}
 
-Rafi Ahmed berdiri di antara hiburan Indonesia, salah satu kreator paling terlibat di Indonesia dan ketua Rance Media Group—posisi yang menjelaskan tingkat perhatian publik yang didapat kariernya. Inklusi Muslim 500 menempatkan Rafi Ahmed di antara Muslim paling berpengaruh di generasi saat ini di bidang ini, mencerminkan besarnya audiens yang dijangkau karya ini dan sejauh mana karakter tersebut menjadi representasi di luar lingkaran khusus. {cite:muslim500-raffi-ahmad}
+## Scale
+His combined social following — Instagram, YouTube and TikTok — is among the largest of any Indonesian celebrity, giving his commercial ventures and public stances reach well beyond broadcast. {cite:wikipedia-raffi-ahmad} {cite:muslim500-raffi-ahmad}
+
+## Origins
+Born Raffi Faridz Ahmad in Bandung in 1987, he began as a teenage actor and singer before moving into presenting — a pivot that made him a fixture of Indonesian variety television for more than two decades. {cite:wikipedia-raffi-ahmad}
+
+## The presenter years
+His hosting of music shows, dangdut competitions and prime-time variety formats across SCTV, ANTV and Trans TV made him one of the most-watched faces on Indonesian television through the 2000s and 2010s. {cite:wikipedia-raffi-ahmad}
+
+## RANS as conglomerate
+Under his and Nagita Slavina's leadership RANS expanded from YouTube into sports, food and retail — a trajectory press coverage treats as the Indonesian model of turning a creator following into a diversified media business. {cite:wikipedia-raffi-ahmad} {cite:muslim500-raffi-ahmad}
+
+## The presenter phenomenon
+Raffi Ahmad's career spans more than two decades of Indonesian variety television: music shows, dangdut competitions and prime-time formats across SCTV, ANTV and Trans TV that made him one of the most-watched faces on Indonesian television. His expansion into RANS Entertainment — the company he runs with Nagita Slavina spanning production, sports, food and retail — made him a model of turning a creator following into a diversified media business, a trajectory press coverage treats as the Indonesian model of creator entrepreneurship. {cite:wikipedia-raffi-ahmad}
+
+## The Muslim 500 listing
+The Muslim 500 lists him among the most influential Muslims in arts and entertainment, citing his position as Indonesia's most-subscribed creator and his role in building the country's leading creator-economy conglomerate. {cite:muslim500-raffi-ahmad}
 
 
-## Warisan dan Dampak
 
-Saat ini, nama Rafi Ahmed tercatat di antara tokoh Muslim yang membentuk ciri hiburan Indonesia dalam beberapa dekade terakhir; karya dan visibilitasnya telah bertambah hingga ia menjadi referensi yang banyak digunakan oleh masyarakat umum, bukan hanya di kalangan spesialis. Pemilihannya oleh Muslim 500 dalam daftar Muslim paling berpengaruh mencerminkan situs ini, karena daftar tersebut didasarkan pada pengaruh keseluruhan kepribadian di bidangnya, bukan pada satu kriteria tunggal. {cite:muslim500-raffi-ahmad}
+## Standing in the field
 
-
-## Gema di audiens yang lebih luas
-
-Yang mencolok dari karier Rafi Ahmed adalah dampaknya telah melampaui audiens hiburan khusus Indonesia ke lingkaran yang lebih luas; namanya sering disebut dalam liputan media publik setiap kali bidang ini berkembang dan berkembang. Hal ini membuat pencantuman dirinya sebagai salah satu tokoh paling berpengaruh di Muslim 500 konsisten dengan angka dan kehadiran yang tercatat. {cite:muslim500-raffi-ahmad}
+Within Indonesian entertainment, Raffi Ahmad stands as Indonesia’s most-subscribed creator and head of the RANS media group — a position that explains the scale of public attention the career has attracted. The Muslim 500's listing places Raffi Ahmad among the most influential Muslims of the present generation in this field, reflecting both the size of the audience the work reaches and the extent to which the figure has come to represent it beyond specialist circles. {cite:muslim500-raffi-ahmad}

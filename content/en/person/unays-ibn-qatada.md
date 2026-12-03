@@ -2,19 +2,19 @@
 id: person/unays-ibn-qatada
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/unays-ibn-qatada.md}
+translators:
+- "Devin (SWE-2 Medium)"
 ---
 
-## Ringkasan
-Anis ibn Qatada ibn Rabi'ah ibn Khalid ibn al-Harith ibn Ubayd ibn Zayd ibn Malik ibn Awf ibn Amr ibn Awf, al-Ansari al-Awsi, seorang sahabat Badr, gugur pada hari Uhud. {cite:ibn-hajar-isaba p.105}.
+## Summary
+Unays ibn Qatada ibn Rabi'a ibn Khalid ibn al-Harith ibn Ubayd ibn Zayd ibn Malik ibn Awf ibn Amr ibn Awf, al-Ansari al-Awsi, a Companion who was present at Badr and was killed as a martyr at Uhud {cite:ibn-hajar-isaba p.105}.
 
-## Terjemahannya dalam Al-Isabah
-Ibn Hajar menyebutkan bahwa Anis ibn Qatadah al-Ansari al-Ausi menyaksikan Badr dan menjadi martir dalam Uhud {cite:ibn-hajar-isaba p.105}. Al-Waqidi menceritakan dengan rantai transmisinya kepada Majma' ibn Jariyah al-Ansari bahwa Khansa bint Khidham berada di bawah Anis ibn Qatada dan dibunuh atas namanya pada hari Uhud. Ayahnya menikahkannya dengan seorang pria dari Muzayna, yang menolaknya, sehingga dia datang kepada Nabi dan mendamaikan pernikahannya. Abu Lubaba menikahinya, dan dia membawa Sa'ib ibn Abi Lubabah kepadanya. Laporan ini diceritakan oleh al-Bukhari dan lainnya melalui Malik. {cite:ibn-hajar-isaba p.105}. Ibn Sa'd berkata dia datang kepada Nabi, sehingga ia mempercayakan urusan itu kepadanya, dan Ibn Hajar merujuk pada biografi Khansa bint Khidham untuk sumber pelaporan lebih lanjut. {cite:ibn-hajar-isaba p.106}.
+## His entry in al-Isaba
+Ibn Hajar records that Unays ibn Qatada al-Ansari al-Awsi witnessed Badr and was martyred at Uhud {cite:ibn-hajar-isaba p.105}. Al-Waqidi reports through his chain to Mujammi' ibn Jariya al-Ansari that Khansa' bint Khidham had been the wife of Unays ibn Qatada, who was killed defending her at Uhud; her father then married her to a man of Muzayna whom she disliked, so she went to the Prophet, who annulled that marriage, and Abu Lubaba married her and she bore him al-Sa'ib ibn Abi Lubaba; al-Bukhari and others transmitted this report through Malik {cite:ibn-hajar-isaba p.105}. Ibn Sa'd says she came to the Prophet and he left her affair to her own decision; Ibn Hajar refers the reader to the entry of Khansa' bint Khidham for further chains of the report {cite:ibn-hajar-isaba p.106}.
 
-## Untuk pengunjung muda
-Anis ibn Qatadah adalah sahabat dari Ansar yang menyaksikan Badr dan gugur pada hari Uhud. Biografi menceritakan kisah istrinya Khansa, yang dinikahi lagi oleh Nabi ketika ayahnya menikahkannya tanpa persetujuannya.
+## For younger visitors
+Unays ibn Qatada was a Companion of the Ansar who fought at Badr and was killed at Uhud; the sira books tell the story of his wife Khansa', whose marriage her father arranged against her will until the Prophet dissolved it.
 
-## Catatan untuk Peneliti
-- Biografinya ditemukan dalam Al-Isabah No. 447 (Survei Perpustakaan Modern, hlm. 105–106); Ibn Hajar membedakannya dari Anis ibn Qatada Al-Bahili Al-Basri (No. 448), yang tidak memiliki pendamping.
-- Namanya muncul di tempat 'Anis' dan 'Anas'; yang pertama lebih otentik menurut Ibn Abd al-Barr dalam rekannya al-Bahili.
+## Notes for researchers
+- His al-Isaba entry is no. 447 (al-Maktaba al-Asriyya scan, pp. 105–106); Ibn Hajar distinguishes him from Unays ibn Qatada al-Bahili al-Basri (no. 448), who has no companionship.
+- The name occurs spelled "Unays" and "Anas"; the first is the sounder reading in the parallel case of the Basri namesake.

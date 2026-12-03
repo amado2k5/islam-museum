@@ -2,18 +2,17 @@
 id: person/m-c-chagla
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/m-c-chagla.md}
+translators: []
 ---
 ## Summary
-Muhammad Ali Karim Chaghla (30 September 1900 – 9 Februari 1981), dikenal sebagai 'M. C. Chaghla' adalah seorang hakim, diplomat, dan menteri India. Ia menjabat sebagai Ketua Hakim Pengadilan Tinggi Bombay dari tahun 1947 hingga 1958, kemudian mewakili India di Washington dan London sebelum masuk pemerintahan pusat. Biografinya 'Roses in December' (1973) menjadikannya salah satu hakim India paling terkenal pada abadnya. {cite:wikipedia-m-c-chagla-en} {cite:wikidata-m-c-chagla}
+Mahommedali Currim Chagla (30 September 1900 – 9 February 1981), known as M. C. Chagla, was an Indian jurist, diplomat and cabinet minister. Chief justice of the Bombay High Court from 1947 to 1958, he went on to represent India in Washington and London before joining the Union cabinet, and his autobiography Roses in December (1973) made him one of the best-known Indian judges of his century. {cite:wikipedia-m-c-chagla-en} {cite:wikidata-m-c-chagla}
 
-## Ketua Mahkamah Agung Bombay
-Chagle lahir di Bombay dari keluarga Ismaili Khoja Gujarati yang kaya, dan belajar di St. Xavier's and Lincoln College, Oxford, di mana ia mempelajari sejarah modern. Ia lulus sebagai pengacara di Bombay pada tahun 1922, bekerja bersama Jamshedji Kanga dan Muhammad Ali Jinnah, serta belajar hukum di Government Law School bersama B. R. Ambedkar. Ia menjadi hakim Pengadilan Tinggi Bombay pada tahun 1941 dan Ketua Mahkamah Agung pada tahun 1947—orang India pertama yang menjabat setelah kemerdekaan—hingga tahun 1958, dan menjabat sebagai gubernur sementara Bombay pada tahun 1956. Sebagai satu-satunya komisi penyelidikan atas skandal Mundhera, temuan tersebut memaksa Menteri Keuangan T. T. Krishnamachari untuk mengundurkan diri. {cite:wikipedia-m-c-chagla-en}
+## Chief justice of Bombay
+Chagla was born in Bombay to a well-off Gujarati Ismaili Khoja family and educated at St Xavier's and at Lincoln College, Oxford, where he read modern history. Called to the Bombay bar in 1922, he worked alongside Jamshedji Kanga and Muhammad Ali Jinnah and taught law at the Government Law College with B. R. Ambedkar. He became a judge of the Bombay High Court in 1941 and its chief justice in 1947 — the first Indian to hold that office after independence — serving until 1958, and also acted as governor of Bombay state in 1956. As the one-man commission on the Mundhra scandal his findings forced the resignation of Finance Minister T. T. Krishnamachari. {cite:wikipedia-m-c-chagla-en}
 
-## Duta Besar, Menteri, dan Tahun-Tahun Akhir Hidupnya
-Setelah masa jabatan sebagai hakim khusus di Mahkamah Internasional, Chaghla menjadi duta besar negaranya untuk Amerika Serikat (1958–1961) dan Komisaris Tinggi untuk Inggris (1962–1963). Setelah kembali, ia bergabung dengan pemerintah pusat sebagai Menteri Pendidikan (1963–1966), kemudian Menteri Luar Negeri (1966–1967), dan kemudian kembali ke bidang hukum dan penulisan. Ia dengan tegas memprotes keadaan darurat (1975–1977). Ia meninggal karena serangan jantung di klubnya di Bombay pada 9 Februari 1981; menurut surat wasiatnya, jenazahnya dikremasi sebagai pengganti pemakaman Islam tradisional, dan Pengadilan Tinggi Bombay menutupnya untuk menghormatinya. Asal-usulnya adalah Khoja Ismaili, latar belakang keluarganya tercatat dalam arsipnya; tidak ada sumber yang menyebutkan sekte pribadi pria itu, sehingga tidak ada sekte yang tercatat untuknya. {cite:wikipedia-m-c-chagla-en} {cite:wikidata-m-c-chagla}
+## Ambassador, minister and last years
+After a term as an ad hoc judge of the International Court of Justice, Chagla served as ambassador to the United States (1958–1961) and high commissioner to the United Kingdom (1962–1963). On his return he joined the Union cabinet as minister of education (1963–1966) and then minister of external affairs (1966–1967), after which he returned to legal practice and writing. He protested vehemently against the Emergency of 1975–1977. He died of heart failure at his club in Bombay on 9 February 1981; by his own wish he was cremated instead of receiving a traditional Muslim burial, and the Bombay High Court closed in his honour. His Ismaili Khoja origin is his family's background, recorded in his data note; no source read names a personal school for the man himself, and none is recorded. {cite:wikipedia-m-c-chagla-en} {cite:wikidata-m-c-chagla}
 
 ## Sources
-- Entitas sumber yang disebutkan di atas, terdaftar di `data/source/`.
-- Ulasan artikel ini harus diberi tanggal dan disebutkan sumber yang mengubah setiap insiden.
+- The defined source entities cited above, recorded in `data/source/`.
+- Revisions of this article must be dated, and must name the source that changed each fact.

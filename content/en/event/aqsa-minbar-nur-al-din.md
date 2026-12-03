@@ -2,11 +2,10 @@
 id: event/aqsa-minbar-nur-al-din
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/aqsa-minbar-nur-al-din.md}
+translators: ["Devin (SWE-2 Medium), draft translation"]
 ---
 ## Overview
-[[person/nur-al-din-mahmud-ibn-zangi|Nour al-Din Mahmoud bin Zanqi]] Ia memerintahkan minbar untuk Kota Suci pada tahun 1169; [[person/salah-al-din-yusuf-ibn-ayyub|Salah al-Din]] Membawanya ke [[building/al-aqsa-mosque|Al-Aqsa]] Pada tahun 1187, bangunan ini tetap ada hingga dihancurkan oleh serangan api yang disengaja pada tahun 1969. {cite:encyclopaedia-of-islam-2 vol. 6 p. 735}
+[[person/nur-al-din-mahmud-ibn-zangi|Nur al-Din Mahmud ibn Zangi]] ordered a minbar for the Holy City in 1169; [[person/salah-al-din-yusuf-ibn-ayyub|Saladin]] brought it into [[building/al-aqsa-mosque|al-Aqsa]] in 1187, where it stood until an arson attack destroyed it in 1969. {cite:encyclopaedia-of-islam-2 vol. 6 p. 735}
 
 ## What happened
-Minbar ini adalah mahakarya yang terbuat dari kayu Suriah, dipesan oleh Nur ad-Din untuk Yerusalem, dan ia berharap dapat memulihkannya dari para Salib. Ketika Saladin merebut kota pada tahun 1187, ia mendedikasikan kembali masjid, mendekorasi seluruh dinding qibla termasuk mihrab, dan memasang minbar ini. Minbar itu tetap berada di masjid selama delapan abad hingga hancur akibat kebakaran sengaja pada tahun 1969, sebelum akhirnya benar-benar dipelajari. {cite:encyclopaedia-of-islam-2 vol. 6 p. 735}
+The minbar was a masterpiece of Syrian woodwork, made by Nur al-Din's order for Jerusalem, which he hoped to regain from the Crusaders. When Saladin took the city in 1187 he reconsecrated the mosque, renewed the decoration of the whole qibla wall including the mihrab, and installed this minbar. It stood in the mosque for eight centuries until a deliberately set fire destroyed it in 1969, before it had been fully studied. {cite:encyclopaedia-of-islam-2 vol. 6 p. 735}

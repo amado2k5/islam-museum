@@ -2,22 +2,21 @@
 id: person/chokri-el-ouaer
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/chokri-el-ouaer.md}
+translators: []
 ---
 
-# Shukri Al-Waer
+# Chokri El Ouaer
 
-## Ringkasan
+## Summary
 
-Chokri El Waer adalah mantan penjaga gawang dan wasit sepak bola Tunisia, lahir di Tunis pada 15 Agustus 1966—sementara infobox artikel Arab mencantumkan 15 Juni, dan sejarah masih diperdebatkan. Ia dianggap sebagai salah satu pemain paling banyak berprestasi dalam sejarah sepak bola Tunisia, setelah menghabiskan hampir seluruh karier sepak bolanya di Espérance Sportive de Tunis sebelum kembali sebagai wasit di sana. {cite:wikipedia-chokri-el-ouaer-en} {cite:wikipedia-chokri-el-ouaer-ar} {cite:wikipedia-chokri-el-ouaer-fr} {cite:wikidata-chokri-el-ouaer}
+Chokri El Ouaer is a Tunisian former footballer and football administrator, born in Tunis on 15 August 1966 — the Arabic article's infobox gives 15 June instead, and the date is recorded as debated. A goalkeeper regarded as one of the most decorated players in the history of Tunisian football, he spent nearly his entire playing career at Espérance de Tunis and later returned to the club as an administrator. {cite:wikipedia-chokri-el-ouaer-en} {cite:wikipedia-chokri-el-ouaer-ar} {cite:wikipedia-chokri-el-ouaer-fr} {cite:wikidata-chokri-el-ouaer}
 
 ## Career
 
-Al-Waer mulai bermain untuk Esperance pada tahun 1983 dan bertahan di sana hingga 2002, kecuali selama enam bulan singkat bersama klub Italia Genoa pada akhir kariernya pada 2001. Selama karier panjangnya, ia memenangkan banyak gelar domestik dan kontinental, termasuk empat piala kontinental (Liga Champions CAF) dan Piala Afro-Asia, serta terpilih untuk skuad turnamen tersebut di Piala Afrika 1996, di mana Tunisia finis sebagai runner-up. Ia pensiun tak lama sebelum Piala Dunia 2002 karena masalah punggung, setelah dua kali mengumumkan pensiun dan diyakinkan untuk melanjutkan di kedua turnamen tersebut. {cite:wikipedia-chokri-el-ouaer-en} {cite:wikipedia-chokri-el-ouaer-ar}
+El Ouaer began playing for Espérance in 1983 and remained there until 2002, apart from a six-month spell with Genoa in Italy in 2001, near the end of his career. During his long tenure he accumulated numerous national and continental honours, among them four CAF Champions League titles and the Afro-Asian Cup, and he was named in the team of the tournament at the 1996 Africa Cup of Nations, where Tunisia finished as runners-up. He retired shortly before the 2002 World Cup because of back problems, having announced his retirement on two previous occasions and been persuaded to continue each time. {cite:wikipedia-chokri-el-ouaer-en}
 
-Ia mewakili tim nasional Tunisia dari tahun 1990 hingga 2002 dan bermain di Piala Dunia 1998 di Prancis. Artikel berbahasa Inggris menyebutkan bahwa ia dikreditkan dengan sekitar 100 pertandingan internasional, jumlah yang tidak disetujui oleh FIFA maupun pemain Tunisia lain dari generasinya. Setelah pensiun, ia kembali ke Espérance sebagai direktur olahraga pada musim 2007–2008, dan pada Mei 2026, klub menunjuknya sebagai wakil presiden yang bertanggung jawab atas departemen sepak bola. {cite:wikipedia-chokri-el-ouaer-en} {cite:wikipedia-chokri-el-ouaer-ar}
+For Tunisia he played from 1990 to 2002 and appeared at the 1998 World Cup in France. The English article notes that he allegedly amassed near 100 caps, a figure FIFA has not ratified, as with other Tunisian players of his generation. After retiring he returned to Espérance as the club's sporting director for the 2007–08 season, and in May 2026 the club appointed him vice-president in charge of the football section. {cite:wikipedia-chokri-el-ouaer-en} {cite:wikipedia-chokri-el-ouaer-ar}
 
-## Di Daftar
+## On the record
 
-Tidak ada artikel dalam bahasa Inggris, Arab, atau Prancis yang menyebutkan agama Al-Waer: tidak ada bidang untuk agama di infobox atau pernyataan apa pun dalam teks manapun, dan Wikidata tidak memiliki nilai untuk agama tentang dirinya. Catatan tersebut sama sekali tidak ada. {cite:wikipedia-chokri-el-ouaer-en} {cite:wikipedia-chokri-el-ouaer-ar} {cite:wikipedia-chokri-el-ouaer-fr} {cite:wikidata-chokri-el-ouaer}
+None of the English, Arabic or French articles says anything about El Ouaer's religion: there is no religion field in any infobox, no statement in any text, and Wikidata carries no religion value for him. The record is complete absence. {cite:wikipedia-chokri-el-ouaer-en} {cite:wikipedia-chokri-el-ouaer-ar} {cite:wikipedia-chokri-el-ouaer-fr} {cite:wikidata-chokri-el-ouaer}

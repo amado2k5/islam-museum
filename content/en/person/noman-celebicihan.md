@@ -2,19 +2,18 @@
 id: person/noman-celebicihan
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/noman-celebicihan.md}
+translators: []
 ---
-## Ringkasan
+## Summary
 
-# Nouman Çelibejihan
+# Noman Çelebicihan
 
-Numan Çelibejihan (1885 – 23 Februari 1918) adalah seorang politikus, penulis, dan penyair dari Tatar Krimea, serta Perdana Menteri pertama Republik Rakyat Krimea. Ia lahir pada tahun 1885 di desa Büyük Sonak dekat Jankoy di Krimea; Catatan Rusia dan Ukraina mencatat bahwa ayahnya, Ibrahim Çelebi, adalah imam masjid desa tersebut. Ia menempuh pendidikan di sekolah desa dan sekolah agama di Krimea, dan sejak tahun 1908 di Istanbul, di mana ia belajar di Sekolah Menengah Viva serta mempelajari hukum dan teologi di Universitas Istanbul.{cite:wikipedia-noman-celebicihan-ru}{cite:wikipedia-noman-celebicihan-uk}
+Noman Çelebicihan (1885 – 23 February 1918) was a Crimean Tatar politician, writer and poet, the first head of government of the Crimean People's Republic. He was born in 1885 at Büyük Sonaq village near Dzhankoy in Crimea; the Russian and Ukrainian accounts record that his father, İbrahim Çelebi, was the imam of the village mosque. He was educated at village and madrasa schools in Crimea, then from 1908 in Istanbul, where he studied at the Vefa high school and read law and theology at Istanbul University.{cite:wikipedia-noman-celebicihan-ru}{cite:wikipedia-noman-celebicihan-uk}
 
-Di Istanbul, ia berpartisipasi dalam pendirian Fatan Society pada tahun 1909 dan membantu mengorganisir Buku Tatar Muda, kemudian kembali ke Krimea pada tahun 1912, dan belajar hukum di Saint Petersburg pada tahun 1913. Setelah Revolusi Februari, ia terpilih pada Maret 1917 sebagai ketua Komite Eksekutif Sementara Muslim Krimea dan mufti sementara untuk Muslim Krimea, Lithuania, Polandia, dan Belarus; narasi Ukraina merujuk pada seruan reformasi yang ia buat di jabatan tersebut, termasuk isu terkait pakaian wanita dan ibadah komunal.{cite:wikipedia-noman-celebicihan-ru}{cite:wikipedia-noman-celebicihan-uk}
+In Istanbul he co-founded the Vatan society in 1909 and helped organise the Young Tatar writers, returned to Crimea in 1912, and went on to study law in St Petersburg in 1913. After the February Revolution he was elected, in March 1917, chairman of the Provisional Crimean Muslim Executive Committee and temporary mufti of the Muslims of Crimea, Lithuania, Poland and Belarus; the Ukrainian account notes reform calls he issued in that office, including on women's dress and joint worship.{cite:wikipedia-noman-celebicihan-ru}{cite:wikipedia-noman-celebicihan-uk}
 
-Ia mengorganisir Karaultai Tatar Krimea pertama, dan pada 13 Desember 1917, direktur Republik Rakyat Krimea yang baru diumumkan memilihnya sebagai presiden dan kepala Departemen Kehakiman. Puisi terkenalnya, "Inter Etkinmen" ("Aku Bersumpah"), menjadi lagu kebangsaan Tatar Krimea.{cite:wikipedia-noman-celebicihan-en}{cite:wikipedia-noman-celebicihan-uk}
+He organised the first Crimean Tatar Qurultay, and on 13 December 1917 the Directory of the newly proclaimed Crimean People's Republic elected him its chairman and head of its justice administration. His best-known poem, "Ant etkenmen" ("I Swear"), became the Crimean Tatar national anthem.{cite:wikipedia-noman-celebicihan-en}{cite:wikipedia-noman-celebicihan-uk}
 
-Ketika Bolshevik merebut Krimea pada Januari 1918, ia ditangkap dan ditahan di penjara Sevastopol, dan pada 23 Februari 1918, ia ditembak oleh pelaut Armada Laut Hitam; tubuhnya dibuang ke Laut Hitam.{cite:wikipedia-noman-celebicihan-en}{cite:wikidata-noman-celebicihan}
+When the Bolsheviks took Crimea in January 1918 he was arrested, held in the Sevastopol city prison, and on 23 February 1918 shot by Black Sea Fleet sailors; his body was thrown into the Black Sea.{cite:wikipedia-noman-celebicihan-en}{cite:wikidata-noman-celebicihan}
 
-Keempat catatan linguistik tersebut sepakat dalam skema luar ini. Tidak ada yang menyebutkan sekolah pribadi Çelebecihan: mufti-nya adalah jabatan terpilih, imam ayahnya berasal dari latar belakang keluarga, dan studi teologinya adalah pendidikan, sementara satu-satunya nilai keagamaan dalam artikel Wikidata-nya, Sunni Islam, adalah nilai dari satu pernyataan terorganisir yang tidak sesuai dengan teks. Oleh karena itu, imannya tercatat sebagai tidak diketahui.
+The four language accounts agree on this outline. None of them names a school for Çelebicihan personally: his muftiate was an elected office, his father's imamate is family background, and his theological studies are schooling, while the single religion value in his Wikidata item, Sunni Islam, is a lone structured-data value matched by no text. His faith is therefore recorded as unknown.

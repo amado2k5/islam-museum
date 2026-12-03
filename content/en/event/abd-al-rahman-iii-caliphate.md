@@ -2,13 +2,12 @@
 id: event/abd-al-rahman-iii-caliphate
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/abd-al-rahman-iii-caliphate.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Al-Suyuti menyebutkan bahwa Abdul Rahman bin Muhammad Al-Umawi, sang penguasa [[place/al-andalus|Al-Andalus]], dan mengambil gelar Panglima Orang Beriman, Al-Nasir li-Din Allah. Ini terjadi pada masa ketika negara Abbasiyah melemah. {cite:tarikh-khulafa-minhaj-1434 p. 605}
+al-Suyuti reports that Abd al-Rahman ibn Muhammad al-Umawi, ruler of [[place/al-andalus|al-Andalus]], took the title Amir al-Mu'minin, al-Nasir li-Din Allah. This was at a time when the Abbasid state had grown weak. {cite:tarikh-khulafa-minhaj-1434 p. 605}
 
 ## The account
-Al-Suyuti mengatakan bahwa [[person/abd-al-rahman-iii-al-nasir|Abd al-Rahman]] Ia menyatakan bahwa ia adalah yang paling layak untuk kekhalifahan dan telah menguasai sebagian besar Andalusia. Ia menggambarkannya sebagai orang yang mulia, jihadis, dan sopan yang layak dipuji, serta mengatakan ia menaklukkan tujuh puluh benteng. Ia menambahkan bahwa mereka yang mengaku sebagai Komandan Orang Beriman menjadi tiga: Abbasiyah di Baghdad, yang satu di Andalusia, dan Mahdi di Kairouan. {cite:tarikh-khulafa-minhaj-1434 p. 605}
+al-Suyuti says that [[person/abd-al-rahman-iii-al-nasir|Abd al-Rahman]] declared that he was the most entitled of people to the caliphate, and he seized most of al-Andalus. He describes him as a man of dignity, of jihad and of praiseworthy conduct, and says that he conquered seventy forts. He adds that those called Amir al-Mu'minin had become three: the Abbasid in Baghdad, this one in al-Andalus, and al-Mahdi in Qayrawan. {cite:tarikh-khulafa-minhaj-1434 p. 605}
 
-Perlu sumber tambahan: Cioti menempatkan akun di bawah tahun 325 tanpa menyebutkan tahun kepemilikan, sehingga tanggal yang dicatat bersifat perkiraan dan turunan.
+Needs an additional source: al-Suyuti places the account under the year 325 without specifying the year of the title, so the recorded date is approximate and derived.

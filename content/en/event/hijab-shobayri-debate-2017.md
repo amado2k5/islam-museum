@@ -2,18 +2,17 @@
 id: event/hijab-shobayri-debate-2017
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/hijab-shobayri-debate-2017.md}
+translators: ["Devin (SWE-2), draft translation"]
 ---
-## Ringkasan
-Debat panjang tahun 2017 antara Muhammad Hijab dan Ali Al-Shoubairi: Menghafal Al-Quran, Para Sahabat, dan Imamat. {cite:youtube-hijab-shobayri}
+## Summary
+The long 2017 debate between Muhammad Hijab and Ali al-Shobayri: Qur'anic preservation, the Companions and the Imamate. {cite:youtube-hijab-shobayri}
 
-## Garis Debat
-Tiga poros dibatasi oleh terjemahan digital yang umum dan diskusi di antara audiens bahasa Inggris.
+## The line of the debate
+Three disciplined axes, with moderated exchange and a circulating digital transcript for the English-speaking audience.
 
 ## The exchange — what each side said
-- **Hijab**: Ia membawa tiga isu tersebut secara hierarkis — hafalan Al-Qur'an (mutawatir praktis dan ortografi), keadilan Para Sahabat (prinsip transmisi daripada memuji individu), dan Imamate (penunjukan kebajikan, bukan eksplisit) — menuntut teks yang setara kepada lawannya.
-- **Al-Shubairi**: Ia membela Imamat melalui teks-teks Ahl al-Bayt, dan sikap Syiah terhadap Para Sahabat dengan kriteria keadilan dan kritik, serta menyampaikan keberatannya untuk menghafal teks dalam pembacaan.
-- **Hijab (Refut)**: Rekonstruksi konsensus: apa yang membuktikan kebajikan Ahl al-Bayt diterima oleh Sunnah, dan perselisihan adalah tentang pangkat doktrinal Imamat; dan memisahkan pertanyaan distorsi dari pertanyaan pembacaan mutawatir.
-- **Al-Shubairi (Tanggapan)**: Ia menegaskan bahwa posisi historis mengalahkan keadilan mutlak, dan bahwa Imamate adalah prinsip yang ditetapkan.
-- **Bab**: Debat penutur bahasa Inggris yang paling banyak ditonton dalam berkas ini, referensinya tersedia untuk kedua pihak di tiga bagian. {cite:youtube-hijab-shobayri}
+- **Hijab**: took the three questions in order — Qur'anic preservation (practical mass transmission and the rasm), Companion uprightness (a rule of transmission, not personal praise), and imamate (merit-texts do not designate office) — demanding the equivalent designation text.
+- **Al-Shobayri**: defended the imamate with the Ahl al-Bayt texts, and the Shia stance on the Companions through the rules of accreditation and discreditation, and put his objections to textual preservation via the readings.
+- **Hijab (rebuttal)**: rebuilt the common ground: what is established of the Ahl al-Bayt's merit is accepted in Sunni Islam — the dispute is the doctrinal grade of imamate; and he separated the corruption question from the canonical readings.
+- **Al-Shobayri (rebuttal)**: held that recorded history removes absolute uprightness, and that imamate is a designated root.
+- **The verdict**: the most-watched English-language encounter on the file — its transcripts each side's reference on the three sections. {cite:youtube-hijab-shobayri}

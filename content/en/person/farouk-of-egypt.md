@@ -2,47 +2,46 @@
 id: person/farouk-of-egypt
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/farouk-of-egypt.md}
+translators: []
 ---
-## Ringkasan
-Farouk I (11 Februari 1920 – 18 Maret 1965) adalah penguasa kesepuluh Mesir dari keluarga Muhammad Ali dan Raja Mesir serta Sudan dari tahun 1936 hingga ia digulingkan oleh kudeta militer pada tahun 1952. Ia memasuki rumah-rumah Mesir dengan suara dan citranya: Ia adalah raja Mesir pertama yang berbicara di radio kepada bangsa, dan berita tentang istana, malam, serta perjalanannya menyebar di media dan radio, sehingga namanya menjadi dikaitkan dalam ingatan publik dengan era terakhir monarki, baik kemegahan maupun korupsinya. {cite:wikipedia-farouk-of-egypt-en} {cite:wikipedia-farouk-of-egypt-ar}
+## Overview
+Farouk I (11 February 1920 – 18 March 1965) was the tenth ruler of Egypt from the Muhammad Ali dynasty and King of Egypt and the Sudan from 1936 until his overthrow in a military coup in 1952. He entered Egyptians' homes by voice and image: he was the first Egyptian sovereign to address the nation by radio, and news of his palaces, parties and travels filled the press and the airwaves until his name became fixed in public memory with the monarchy's splendour and corruption alike. {cite:wikipedia-farouk-of-egypt-en} {cite:wikipedia-farouk-of-egypt-ar}
 
-Ia memulai pemerintahannya sebagai orang yang dicintai dan dijuluki 'raja tercinta.' Reputasinya menurun akibat korupsi dan ketidakmampuan pemerintah serta kekalahan Perang Palestina 1948, hingga para Perwira Bebas memaksanya menyerahkan putranya yang masih bayi pada tahun 1952, dan ia meninggal dalam pengasingan di Italia pada tahun 1965. {cite:wikipedia-farouk-of-egypt-en}
+He began his reign widely popular — "the beloved king" — but his reputation eroded with the corruption and incompetence of his governments and the defeat of the 1948 Palestine war, until the Free Officers forced him to abdicate in favour of his infant son in 1952. He died in exile in Italy in 1965. {cite:wikipedia-farouk-of-egypt-en}
 
-## Kehidupan Awal dan Pendidikan
-Farouk lahir di Istana Abdeen di Kairo, putra sulung Sultan Fuad I (kemudian Raja Fuad I) dan istri keduanya, Ratu Nazli Sabri. Ia dibesarkan bersama saudara perempuannya di dalam istana kerajaan dalam didikan yang ketat sehingga mengurangi kontaknya dengan dunia luar. Bahasa adalah aspek terkuat dalam pendidikannya: ia berbicara bahasa Arab Mesir, Turki, dan Prancis, kemudian belajar bahasa Inggris dan Italia, serta menguasai bahasa Arab klasik yang kemudian ia gunakan dalam pidato publiknya, sementara guru-gurunya mengkritik kelemahannya dalam mata pelajaran lain. {cite:wikipedia-farouk-of-egypt-en}
+## Early life and education
+Farouk was born at Abdeen Palace in Cairo, the eldest child of Sultan Fuad I — later King Fuad I — and his second wife Queen Nazli Sabri, and grew up with his sisters inside the royal palaces under a tightly controlled upbringing that restricted his contact with outsiders. Languages were the strongest part of his education: he spoke Egyptian Arabic, Turkish and French, later learned English and Italian, and became fluent in classical Arabic, which he used in public speeches, while tutors criticised his performance in other subjects. {cite:wikipedia-farouk-of-egypt-en}
 
-Setelah gagal dalam ujian masuk di Eton College, ia mendaftar di Royal Military Academy di Woolwich, Inggris, sebagai mahasiswa luar negeri, dan pada tahun 1935 pindah untuk tinggal di Surrey pada usia lima belas tahun. Pada Januari 1936, ia mewakili Mesir di pemakaman Raja George V di London. {cite:wikipedia-farouk-of-egypt-en}
+After failing the entrance examinations for Eton College, he attended the Royal Military Academy, Woolwich, in England as an extramural student, moving to Surrey in 1935 at the age of fifteen; in January 1936 he represented Egypt at the funeral of King George V in London. {cite:wikipedia-farouk-of-egypt-en}
 
-## Naik takhta dan penobatan
-Raja Fuad I wafat pada 28 April 1936, dan kemudian, Farouk yang berusia enam belas tahun kembali ke Mesir sebagai raja. Ia disambut di Alexandria pada 6 Mei 1936 oleh kerumunan yang memanggilnya, dan mewarisi bersama tahta sebuah kekayaan besar yang diperkirakan sekitar seratus juta dolar, termasuk tanah luas di Lembah Nil, lima istana, dua ratus mobil, dan dua kapal pesiar. Ia berbicara kepada bangsa melalui radio, menjadi raja Mesir pertama yang berbicara langsung kepada rakyatnya dengan cara ini. Penobatannya diadakan di Kairo pada 29 Juli 1937, dengan pertunjukan perayaan yang luas. {cite:wikipedia-farouk-of-egypt-en}
+## Accession and coronation
+King Fuad I died on 28 April 1936, and the sixteen-year-old Farouk returned to Egypt as king, greeted in Alexandria on 6 May 1936 by large crowds; with the throne he inherited a fortune the article estimates at about US$100 million, including vast Nile-valley land, five palaces, 200 automobiles and two yachts. He addressed the nation by radio — the first Egyptian sovereign to speak directly to his people — and his coronation was held in Cairo on 29 July 1937 with extensive celebrations. {cite:wikipedia-farouk-of-egypt-en}
 
-## The March: Perang dan Insiden Istana
-Pada 4 Februari 1942, pasukan Inggris mengepung Istana Abdeen, dan duta besar Inggris mengeluarkan peringatan kepada Farouk yang memaksanya menunjuk Mustafa El-Nahhas sebagai Perdana Menteri. Insiden ini menjadi pukulan permanen bagi prestise raja di hadapan Mesir. {cite:wikipedia-farouk-of-egypt-en}
+## Career: war and the palace incident
+On 4 February 1942 British forces surrounded Abdeen Palace and the British ambassador presented Farouk with an ultimatum that forced him to appoint Mustafa el-Nahas as prime minister, an incident that permanently damaged the king's prestige before Egyptians. {cite:wikipedia-farouk-of-egypt-en}
 
-Selama masa pemerintahannya, Mesir memasuki Perang Palestina 1948 dan berakhir dengan kekalahan. Nama raja menjadi dikaitkan dengan skandal senjata korup dan kondisi negara yang memburuk, serta pemerintahan yang berumur pendek secara berturut-turut di tengah tuduhan korupsi dan nepotisme. {cite:wikipedia-farouk-of-egypt-en} {cite:wikipedia-farouk-of-egypt-ar}
+Under Farouk, Egypt entered the 1948 Palestine war and was defeated; the king's name became linked to the defective-weapons scandals and the country's deterioration, while short-lived governments followed one another amid accusations of corruption and favouritism. {cite:wikipedia-farouk-of-egypt-en} {cite:wikipedia-farouk-of-egypt-ar}
 
-Pada 26 Januari 1952, Kebakaran Kairo yang dikenal sebagai 'Sabat Hitam,' meletus, menewaskan 26 orang dan membakar lebih dari empat ratus bioskop, klub malam, dan toko di pusat kota Kairo. Farouk El-Nahhas diberhentikan keesokan harinya, tetapi kemunduran tidak berhenti. {cite:wikipedia-farouk-of-egypt-en}
+On 26 January 1952 the Cairo fire known as "Black Saturday" broke out: 26 people were killed and more than 400 cinemas, cabarets, bars, restaurants and shops in downtown Cairo were burned. Farouk dismissed Nahas the next day, but the deterioration did not stop. {cite:wikipedia-farouk-of-egypt-en}
 
-## Penggulingan, Pengasingan, dan Kematian
-Pada 23 Juli 1952, Perwira Bebas melakukan kudeta dan memaksa Farouk turun tahta demi putranya yang berusia enam bulan, Ahmed Fouad, yang menjadi raja terakhir Mesir dan Sudan hingga monarki dihapuskan pada Juni 1953. Farouk berlayar ke Italia, tiba di Napoli pada 29 Juli 1952, menetap pertama di Napoli lalu di Roma, berpindah antara Italia, Monako, Swiss, dan Prancis, hingga ia meninggal di Roma pada 18 Maret 1965. {cite:wikipedia-farouk-of-egypt-en} {cite:wikipedia-farouk-of-egypt-ar}
+## Overthrow, exile and death
+On 23 July 1952 the Free Officers carried out their coup, and Farouk was forced to abdicate in favour of his six-month-old son Ahmed Fuad, who became Fuad II, the last King of Egypt and the Sudan until the monarchy was abolished in June 1953. Farouk sailed to Italy, arriving in Naples on 29 July 1952, settled first in Naples and later in Rome, and moved between Italy, Monaco, Switzerland and France until he died in Rome on 18 March 1965. {cite:wikipedia-farouk-of-egypt-en} {cite:wikipedia-farouk-of-egypt-ar}
 
-Ia dikenal di pengasingan, maupun di kerajaannya, karena gaya hidup mewah yang digambarkan dalam artikel sebagai "lah boy" yang suka begadang larut, berjudi, dan berbelanja, dan beritanya menjadi topik konstan bagi pers Eropa dan Mesir. {cite:wikipedia-farouk-of-egypt-en}
+In exile as on the throne he was known for an extravagant lifestyle the article describes as that of a playboy fond of nightlife, gambling and collecting, and his doings were constant material for the European and Egyptian press alike. {cite:wikipedia-farouk-of-egypt-en}
 
-## Posisi dan Kritik
-Bagian ini harus dibaca sebagai presentasi berbagai posisi yang dikutip dari sumber, bukan sebagai penilaian oleh museum.
+## Positions and criticism
+This section presents differing views as reported in the sources; it is not the museum's verdict.
 
-**Yang mendukungnya:** Farouk memulai pemerintahannya dengan popularitas luas dan gelar 'Raja Tercinta.' Banyak orang Mesir melihatnya di masa muda sebagai raja muda yang dekat dengan para petani. Dalam pidato penobatannya, ia menyapa mereka dengan mengatakan bahwa orang miskin tidak bertanggung jawab atas kemiskinan mereka sendiri, melainkan atas orang kaya. {cite:wikipedia-farouk-of-egypt-en}
+**His supporters** point to the wide popularity of his early reign — he was called "the beloved king" — and to the young king who presented himself as a friend of the peasants, declaring in his coronation speech that "the poor are not responsible for their poverty but rather the wealthy". {cite:wikipedia-farouk-of-egypt-en}
 
-**Mereka yang mengkritiknya:** Para pengkritiknya menyalahkannya atas korupsi dan ketidakefisienan pemerintahan berturut-turut, penghinaan insiden Istana Abdeen 1942, kekalahan 1948 dan skandal terkait, serta kemewahan istana di negara di mana sebagian besar tanahnya digarap oleh elit kecil kaya. {cite:wikipedia-farouk-of-egypt-en}
+**His critics** held him responsible for the corruption and incompetence of successive governments, the humiliation of the 1942 Abdeen Palace incident, the 1948 defeat and its scandals, and the palace's extravagance in a country whose cultivated land was largely held by a small landowning elite. {cite:wikipedia-farouk-of-egypt-en}
 
 ## Personal life
-Farouk menikahi Sfinaz Zulfikar, yang ia beri nama 'Farida,' dalam sebuah upacara publik di Kairo pada 20 Januari 1938. Museum ini tidak mempublikasikan rincian keluarga selain yang diperlukan untuk memahami karier publiknya. {cite:wikipedia-farouk-of-egypt-en}
+Farouk married Safinaz Zulficar — renamed "Farida" — in an elaborate public celebration in Cairo on 20 January 1938. The museum publishes no family detail beyond what understanding his public career needs. {cite:wikipedia-farouk-of-egypt-en}
 
-## Dampak dan Audiens
-Farouk adalah penguasa de facto terakhir Mesir, dan dengan kejatuhannya, dinasti Muhammad Ali berakhir setelah satu setengah abad pemerintahan. Kehadirannya di media dan ingatan publik tetap kuat: dari pidato radio dan upacara penobatan yang disiarkan televisi hingga laporan berita tentang pengasingannya, kemudian banyak buku dan seri yang meliput biografinya. Setelah kematiannya, jenazahnya dipindahkan ke Mesir dan dimakamkan di sana. {cite:wikipedia-farouk-of-egypt-en} {cite:wikipedia-farouk-of-egypt-ar}
+## Impact and audience
+Farouk was the last king of Egypt to actually rule, and with his fall the Muhammad Ali dynasty ended after a century and a half. His presence in the media and in popular memory remained strong — from his radio speeches and coronation festivities to the news of his exile, and the many books and series that later treated his life. On his death his body was returned to Egypt and buried there. {cite:wikipedia-farouk-of-egypt-en} {cite:wikipedia-farouk-of-egypt-ar}
 
-## Referensi
-- Sumber-sumber yang disebutkan di atas, yang tercatat dalam `data/source/`.
-- Terjemahan dan penyuntingan selanjutnya dari artikel memerlukan tinjauan berkala dengan tanggal pembaruan yang jelas.
+## References
+- The defined sources cited above, registered in `data/source/`.
+- Later translations and edits of this article require periodic review with clear update dates.

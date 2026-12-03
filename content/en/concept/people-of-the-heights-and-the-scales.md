@@ -2,17 +2,16 @@
 id: concept/people-of-the-heights-and-the-scales
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/people-of-the-heights-and-the-scales.md}
+translators: ["Claude (Haiku 5.5), draft translation"]
 ---
-## Ringkasan
-Al-Sha'rawi menyajikan perhitungan dengan timbangan seperti yang tercantum dalam adat. Siapa pun yang memiliki sisik berat dan subur, dan yang sisiknya ringan, telah kehilangan dirinya sendiri {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1233}.
+## Summary
+Sha'rawi presents the reckoning by the scales as it appears in al-A'raf. Whoever's scales are heavy prospers, and whoever's scales are light has lost himself {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1233}.
 
-## Lembah Dataran Tinggi
-Ia percaya bahwa orang-orang dataran tinggi adalah mereka yang perbuatan baik dan buruknya setara. Al-Qur'an tidak menyatakan ini secara eksplisit, tetapi pengampunan Allah mendahului kemarahan-Nya, sehingga Ia menyampaikan pengampunan kepada mereka {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1233}.
+## The people of the heights
+He holds that the people of the heights are those whose good and bad deeds are equal. The Qur'an does not say this outright, but God's forgiveness comes before His wrath, so he reports forgiveness for them {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1233}.
 
-## Akuntansi berdasarkan catatan
-Ia percaya bahwa perhitungan Allah bukan hanya pengetahuan tetapi juga catatan yang jelas, dan setiap orang membaca kitab mereka sendiri, mengutip ayat Israel {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1232} {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1233}.
+## Accounting by record
+He holds that God's reckoning is not by knowledge alone but by a clear record, and that each person reads his own book, citing the Isra verse {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1232} {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1233}.
 
 ## Not yet checked
-Pembacaan orang Highland ini adalah bacaan Sha'ari dan belum dibandingkan dengan buku komentar. Pendapat akademis dan tidak ada sudut pandang non-Sunni yang telah diverifikasi.
+This reading of the people of the heights is Sha'rawi's and has not been checked against the tafsir books. The academic view and any non-Sunni view have not been checked.

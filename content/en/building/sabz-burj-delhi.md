@@ -2,15 +2,20 @@
 id: building/sabz-burj-delhi
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/building/sabz-burj-delhi.md}
+translators: ["Claude Code (OCR-harvest worker H), translation"]
+status:
+  review: published
+provenance:
+  generated_by: "Claude Code (OCR-harvest worker H)"
+  model: claude-opus-5-5
+  run: ocr-harvest-2026-11-04
+  source: "source/nath-history-of-mughal-architecture-1-1982, printed pp. 198-201, 210"
 ---
 ## Overview
-Sabz Burj ('Menara Hijau') adalah sebuah tempat suci di persimpangan Jalan Muthara dan Jalan Lodhi di Delhi, di sebelah timurnya. [[building/humayun-tomb|Makam Humayun]] Dan di bagian barat dayanya [[building/dargah-nizamuddin|Gedung pengadilan Nizam al-Din Awliya]]. {cite:nath-history-of-mughal-architecture-1-1982 p. 198} Proyeksinya adalah 'persegi oktagonal' (persegi yang sudutnya melayang hingga sisi sudutnya lebih dari setengah sisi yang lebih besar), semua wajahnya terbuka, dengan tiga sudut adalah soket semi-oktagonal dan ceruk persegi panjang di sudut keempat, tanpa mihrab. {cite:nath-history-of-mughal-architecture-1-1982 p. 198} {cite:nath-history-of-mughal-architecture-1-1982 p. 199} {cite:nath-history-of-mughal-architecture-1-1982 p. 201}
+The Sabz Burj ("Green Tower") is a tomb at the crossing of the Mathura Road and the Lodi Road in Delhi, with [[building/humayun-tomb|Humayun's tomb]] to its east and the [[building/dargah-nizamuddin|dargah of Nizam al-Din Awliya]] to its south-west. {cite:nath-history-of-mughal-architecture-1-1982 p. 198} Its plan is an "octagonalised square" — a square whose angles are chamfered until each angle side exceeds half the larger side — all its sides are open, three corner alcoves are semi-octagonal and the fourth rectangular, and there is no mihrab. {cite:nath-history-of-mughal-architecture-1-1982 p. 198} {cite:nath-history-of-mughal-architecture-1-1982 p. 199} {cite:nath-history-of-mughal-architecture-1-1982 p. 201}
 
-## Dihias dan saat ini
-Di bagian kubah al-Koi, plester diukir dengan bentuk geometris berwarna merah tua dan putih, dihiasi dengan batu tulis hitam, dan Nath mengatakan inlay plester adalah fenomena yang belum pernah terjadi sebelumnya. {cite:nath-history-of-mughal-architecture-1-1982 p. 199} Kubah bola ganda yang tinggi membawa ceruk di sudut-sudutnya, dan yang tampak seperti leher silinder tinggi sebenarnya adalah bagian bawah kubah itu sendiri, yaitu ruang antara cangkang dalam dan cangkang luar, yang dibangun di delapan sisi. {cite:nath-history-of-mughal-architecture-1-1982 p. 199} Seluruh kubah ditutupi ubin biru dan hijau, yang menjadi asal nama kubahnya. {cite:nath-history-of-mughal-architecture-1-1982 p. 199} {cite:nath-history-of-mughal-architecture-1-1982 p. 200}
+## Ornament and dome
+The semi-vaults of the alcoves carry incised stucco in geometric designs in deep red and white inlaid with black slate, which Nath calls an unprecedented inlay in stucco. {cite:nath-history-of-mughal-architecture-1-1982 p. 199} Squinches carry the high bulbous double dome; what looks like a tall cylindrical drum is in fact the lower part of the dome itself, hollow between the inner shell and an outer shell built on eight ribs. {cite:nath-history-of-mughal-architecture-1-1982 p. 199} The dome is entirely covered with blue and green tiles, which gave the building its name. {cite:nath-history-of-mughal-architecture-1-1982 p. 199} {cite:nath-history-of-mughal-architecture-1-1982 p. 200}
 
-## Posisinya dalam evolusi gaya ini
-Nath menganggap kuil ini sebagai contoh lengkap pertama dalam sejarah seni abad pertengahan India berupa muqata persegi oktagonal dan tutup umbi tinggi bersama-sama, serta bahwa sebuah makam serupa milik Nawab Amir Khalil Khan di Thatha, Sindh, sekitar tahun 1575, mengikutinya. {cite:nath-history-of-mughal-architecture-1-1982 p. 200} {cite:nath-history-of-mughal-architecture-1-1982 p. 201} Kubah bawang ganda ini mengambil inspirasi dari inspirasi Persia yang muncul setelah kembalinya Humayun pada tahun 1555, karena belum ada preseden di Delhi sebelumnya, dan ia membandingkan kubahnya dengan kubah Gur Amir di Samarkand. {cite:nath-history-of-mughal-architecture-1-1982 p. 210}
+## Its place in the evolution of the style
+Nath holds that this is the first fully developed example in medieval Indian art both of the octagonalised-square plan and of the high bulbous dome, and that the similar tomb of Nawab Amir Khalil Khan at Thatta in Sind, about 1575, followed it closely. {cite:nath-history-of-mughal-architecture-1-1982 p. 200} {cite:nath-history-of-mughal-architecture-1-1982 p. 201} He ascribes the bulbous double dome to Persian inspiration arriving after Humayun's return in 1555 — there is no earlier example at Delhi — and compares its dome with that of the Gur-i Amir at Samarqand. {cite:nath-history-of-mughal-architecture-1-1982 p. 210}

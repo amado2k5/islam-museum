@@ -2,18 +2,17 @@
 id: event/captives-of-samalu
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/captives-of-samalu.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Al-Baldhouri menceritakan bahwa [[person/al-mahdi|Mahdi]] Kirim anaknya [[person/harun-al-rashid|Harun al-Rashid]] Dalam kampanye tahun 163 H, ia mengepung rakyat Samalo. {cite:futuh-buldan-maarif-1407 p.234}
+al-Baladhuri relates that [[person/al-mahdi|al-Mahdi]] sent his son [[person/harun-al-rashid|Harun al-Rashid]] on a campaign in 163 AH, and he besieged the people of Samalu. {cite:futuh-buldan-maarif-1407 p.234}
 
-## Pengiriman Aman
-Suku Samalo, yang biasa disebut Samalo, meminta akses aman ke sepuluh rumah, termasuk keluarga Qomiya. Al-Rashid setuju dengan syarat mereka tidak akan dipisahkan. Mereka menetap di Baghdad di gerbang matahari, dan tempat mereka dinamai Samalo. {cite:futuh-buldan-maarif-1407 p.234}
+## Safe-conduct
+The people of Samalu, whom the common folk call Samalu, asked for safe-conduct for ten households, among them the Qumis. al-Rashid agreed, on condition that they not be separated. They were settled in Baghdad at the Gate of al-Shammasiyya, and their place was named Samalu. {cite:futuh-buldan-maarif-1407 p.234}
 
-Dalam laporan lain yang disampaikan oleh Al-Baldhouri, wilayah ini berada di bawah pemerintahan Mahdi, yang mengampuni nyawa mereka dan mengumpulkan mereka di tempat itu. {cite:futuh-buldan-maarif-1407 p.234}
+In another report that al-Baladhuri gives, they came down under the judgement of al-Mahdi, who spared their lives and gathered them in that place. {cite:futuh-buldan-maarif-1407 p.234}
 
-## Mereka yang tetap tinggal di benteng
-Al-Baldhuri mengatakan bahwa al-Rashid memerintahkan panggilan kepada mereka yang masih tinggal di benteng, sehingga mereka dijual. Seorang Abyssinian curiga kepada al-Rashid dan Muslim ditangkap dan mencapai salah satu menaranya. {cite:futuh-buldan-maarif-1407 p.234}
+## Those left in the fort
+al-Baladhuri says that al-Rashid ordered a call made for those who remained in the fort, and they were sold. An Abyssinian who used to revile al-Rashid and the Muslims was taken and crucified on one of its towers. {cite:futuh-buldan-maarif-1407 p.234}
 
-Lihat juga [[place/baghdad|Baghdad]].
+See also [[place/baghdad|Baghdad]].

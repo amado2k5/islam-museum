@@ -2,17 +2,16 @@
 id: concept/istighna-billah
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/istighna-billah.md}
+translators: []
 ---
-## Ringkasan
-Sheikh membedakan antara kemandirian dalam Tuhan dan pembebasan dari sesuatu. Yang pertama, seperti yang dia katakan, adalah kemandirian sejati dan iman sejati, sedangkan yang kedua adalah asketisme terhadap hal itu. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep05 01:23:30}
+## Summary
+The Sheikh distinguishes between being self-sufficient in God and being free of a thing. The first, he says, is true self-sufficiency and true faith, while the second is asceticism regarding that thing. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep05 01:23:30}
 
-## Ketika orang mandiri dalam urusan duniawi
-Sheikh berkata bahwa ketika orang sibuk dengan dunia, konstruksi, pangkat, atau status sosial, orang beriman harus sibuk dengan Tuhan, dan ketika manusia mandiri di dunia, seseorang harus mandiri dalam Tuhan. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep05 01:23:00} {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep05 01:24:00}
+## When people are self-sufficient in worldly things
+The Sheikh says that when people are occupied with the world, with building, rank or social standing, the believer should be occupied with God, and when people are self-sufficient in the world, one should be self-sufficient in God. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep05 01:23:00} {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep05 01:24:00}
 
-## Tanda pertama: Hanya takut kepada Allah
-Sheikh mengatakan bahwa tanda pertama kemandirian dalam Tuhan adalah bahwa seseorang hanya takut kepada Tuhan, dan ketakutan terhadap makhluk ciptaan menunjukkan bahwa kemandirian dalam Tuhan belum tercapai. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep05 01:24:30} {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep05 01:26:00}
+## The first sign: fearing God alone
+The Sheikh says that the first sign of self-sufficiency in God is that a person fears none but God, and that fear of a creature shows that self-sufficiency in God has not been reached. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep05 01:24:30} {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep05 01:26:00}
 
-## Tanda kedua: Apa yang ada di tangan Tuhan
-Sheikh mengatakan tanda kedua bergantung pada apa yang ada di tangan Tuhan, bukan pada apa yang ada di tangan orang tersebut. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep05 01:28:00}
+## The second sign: what is in God's hand
+The Sheikh says that the second sign is depending on what is in God's hand rather than on what is in one's own hand. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep05 01:28:00}

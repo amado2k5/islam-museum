@@ -2,11 +2,10 @@
 id: place/semarang
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/semarang.md}
+translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
 ---
 ## Overview
-Semarang adalah sebuah kota yang terletak di pulau Jawa, Indonesia, dan telah terdaftar sebagai tempat berpenduduk oleh Institut Arkeologi Jerman. {cite:idai-gazetteer 2769270}
+Semarang is a city on the island of Java in Indonesia, recorded by the German Archaeological Institute as a populated place. {cite:idai-gazetteer 2769270}
 
 ## In the iDAI.gazetteer
-Situs web iDAI.gazetteer, yang berafiliasi dengan Institut Arkeologi Jerman, mencantumkan tempat ini di bawah nomor 2769270 dengan nama pilihan 'Semarang' (dalam bahasa Inggris), dan diklasifikasikan sebagai tempat berpenduduk; pulau asli dalam hierarki adalah Jawa. Di antara nama-nama yang tercatat adalah 'Семаранг' (dalam bahasa Ukraina), 'Σεμαράνγκ' (dalam bahasa Yunani), 'スマラン' (dalam bahasa Jepang), dan 'Semarang' (dalam bahasa Persia). Situs ini terhubung ke nomor GeoNames 1627896. {cite:idai-gazetteer 2769270}
+The iDAI.gazetteer of the German Archaeological Institute lists this place under no. 2769270 with the preferred name «Semarang» (English), classed as a populated place; its parent in the hierarchy is the island of Java. Among the names it records are «Семаранг» (Ukrainian), «Σεμαράνγκ» (Greek), «スマラン» (Japanese) and «سمارانگ» (Persian). It links the place to GeoNames no. 1627896. {cite:idai-gazetteer 2769270}

@@ -2,11 +2,10 @@
 id: person/sukman-al-qutbi
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/sukman-al-qutbi.md}
+translators: ["Devin (SWE-2 Medium), prose-fill-persons batch 11"]
 ---
-## Ringkasan
-Sikman al-Qutbi, pendiri Mixed Country, dari [[polity/shah-arman-akhlat|Shah Armenia]], pada tahun 493 H (1100 M). Emiratnya, yang terletak di barat daya Armenia, adalah yang terkuat dari kepangeranan yang didirikan di sana selama masa pemerintahan Seljuk, meskipun mayoritasnya adalah orang Armenia dan hanya mewakili sekitar lima wilayah Armenia. {cite:tarikh-islam-hasan-ibrahim v.4 p.89}
+## Overview
+Sukman al-Qutbi founded the state of Akhlat (Khilat), one of the [[polity/shah-arman-akhlat|Shah-i Arman]] principalities, in 493 AH (1100 CE). His amirate, in the south-west of Armenia, was the strongest of the small dynasties that arose there under Seljuk rule, even though most of its population was Armenian and it covered only about a fifth of Armenia. {cite:tarikh-islam-hasan-ibrahim v.4 p.89}
 
-## Pasca keluarga
-Ketika dinasti Banu Sakman punah pada tahun 581 H (1185 M), kekuasaan berpindah ke Mamluk Bey Timur (1185-1197 M), kemudian Ayyubiyah merebut tanah ini pada 604 H. Sultan al-Malik al-Adil mengangkat putranya sebagai Amir Khalat, diikuti oleh saudaranya al-Ashraf, yang merdeka setelah kematian al-Adil dan memperluas wilayahnya ke wilayah Kurdi. Pada tahun 642 H (1244 M), Kerajaan Khalat jatuh ke tangan Hulagu dan diperintah oleh al-Muzaffar Ghazi, raja Ayyubiyah terakhir. {cite:tarikh-islam-hasan-ibrahim v.4 p.89}
+## After the dynasty
+When the Banu Sukman line died out in 581 AH (1185 CE), rule passed to the mamluk Bak Timur (1185–1197 CE), and then the Ayyubids took the country in 604 AH; the sultan al-Malik al-Adil installed his son as amir of Khilat, succeeded by his brother al-Ashraf, who ruled independently after al-Adil's death and extended his territory into the Kurdish lands. In 642 AH (1244 CE) the kingdom of Khilat fell to Hulagu; its last Ayyubid king was al-Muzaffar Ghazi. {cite:tarikh-islam-hasan-ibrahim v.4 p.89}

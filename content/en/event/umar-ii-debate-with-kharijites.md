@@ -2,28 +2,27 @@
 id: event/umar-ii-debate-with-kharijites
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/umar-ii-debate-with-kharijites.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Secara berturut-turut [[person/umar-ibn-abd-al-aziz|Omar bin Abdulaziz]] Shudhab si Kharijite pergi ke pulau bersama sekelompok dari istana. Umar mengirim dua orang dengan surat, dan debat diadakan di dewannya di Khanasira. {cite:bakr-umayyad-state-1134715 p.267-268}
+## Overview
+In the caliphate of [[person/umar-ibn-abd-al-aziz|Umar ibn Abd al-Aziz]], Shawdhab the Kharijite rose in al-Jazira with a group of the Muhakkima. Umar sent two men to them with a letter, and a debate took place in his session at Khunasira. {cite:bakr-umayyad-state-1134715 p.267-268}
 
-## Al-Wafd
-Kharijit mengirim dua pria bersama mereka, satu dari Banu Shayban, dan menggambarkan yang lain berisi wanita Ethiopia. Umar memeriksa mereka di hadapan dewan untuk memastikan mereka tidak membawa besi. {cite:bakr-umayyad-state-1134715 p.268}
+## The delegation
+The Kharijites sent two men with them, one of the Banu Shayban, and the book describes the other as having an Abyssinian in him. Umar searched them before the session, lest they had iron with them. {cite:bakr-umayyad-state-1134715 p.268}
 
-## Hajja Omar
-Menurut kitab itu, ia mengingatkan mereka bahwa Abu Bakr dan Umar, yang dipimpin oleh Kharijit, menyetujui pertempuran melawan murtad dan menangkap keturunannya. Dan bahwa orang-orang Nahrawan, Kufa, dan Basra saling berperang. Kemudian ia bertanya apakah diperbolehkan mengutuk para pendosa, dan apakah diperbolehkan bagi mereka untuk mengutuk keluarganya dan mengusir mereka. {cite:bakr-umayyad-state-1134715 p.268-270}
+## Umar's argument
+According to the book, he reminded them that Abu Bakr and Umar, whom the Kharijites follow, had approved the fighting of the apostates and the taking of their children captive; and that the people of Nahrawan, Kufa and Basra had fought one another. Then he asked them whether it is lawful to curse the people of sin, and whether they could bear to curse the people of his house and disavow them. {cite:bakr-umayyad-state-1134715 p.268-270}
 
-## Hasil
-Menurut kitab itu, al-Habashi mengatakan ia bersaksi bahwa Umar benar. Al-Shaybani mengatakan bahwa ia tidak memberi perintah kepada umat Muslim tanpa menyampaikan kata-katanya kepada mereka. Al-Habashi tetap tinggal, dan Umar memberinya hadiahnya, dan ia meninggal lima belas hari kemudian. Al-Shaybani bergabung dengan para sahabatnya dan dibunuh bersama mereka setelah kematian Umar. {cite:bakr-umayyad-state-1134715 p.270}
+## The outcome
+The Abyssinian said, according to the book, that he testified that Umar was upon the truth. The Shaybani said that he would not act against the Muslims by an affair without putting his word before them. The Abyssinian remained, and Umar gave him his stipend, and he died fifteen days later. The Shaybani rejoined his companions and was killed with them after Umar's death. {cite:bakr-umayyad-state-1134715 p.270}
 
-Narasi adalah narasi dari buku dan tidak disesuaikan dengan sumber lain. Buku ini tidak menyebutkan tahun perdebatan, yaitu dalam 99–101 H.
+The account is the book's own and has not been compared with another source. The book does not give the year of the debate, which falls within 99–101 AH.
 
 
 
 ## The exchange — what each side said
-- **Al-Shaybani dan Al-Habashi (delegasi Khawarij)**: Mereka datang ke dewan Umar di Khanasira membawa keberatan dari teman-teman mereka, dan Umar menggeledah mereka sebelum sidang agar tidak membawa apa pun — untuk melindungi dewan sebelum pertengkaran.
-- **Umar (tiga buktinya)**: Dia menyebutkan bahwa Abu Bakr dan Umar — yang termasuk di antara yang diangkat oleh Kharijit — membunuh para murtad dan menangkap keturunannya. Jadi bagaimana seseorang yang mengikuti jalannya bisa dinyatakan sebagai kafir? Dan bahwa orang-orang Nahrawan, Kufa, dan Basra saling berperang, sehingga deklarasi kafir bersama menyebabkan tidak ada lagi Muslim yang tersisa. Kemudian dia bertanya kepada mereka: Apakah diperbolehkan mengutuk orang berdosa? Dan bisakah kalian berdua mengutuk orang-orang di rumah tanggaku dan mengusir mereka?
-- **Al-Shaybani**: Ia tidak membantah teks tersebut; ia mengatakan ia tidak membantah masalah terhadap umat Muslim tanpa menyampaikan pernyataannya kepada mereka — yaitu, ia merujuk argumen itu kepada para sahabatnya sebelum menjawab.
-- **Al-Habashi**: Ia bersaksi di dewan yang sama bahwa Umar benar — vonis ada di tempat protes, bukan setelah kembali.
-- **Bab**: Al-Habashi tinggal bersama Umar, memberinya hadiah, dan meninggal setelah lima belas hari; Al-Shaybani bergabung dengan teman-temannya dan dibunuh bersama mereka setelah kematian Umar. {cite:bakr-umayyad-state-1134715 p.267-270}
+- **The Shabani and the Habashi (the Kharijite envoys)**: came to Umar's council at Khansara carrying their companions' objection; Umar had them searched before the session so they carried no iron — securing the council before the argument.
+- **Umar (his three proofs)**: reminded them that Abu Bakr and Umar — whom the Kharijites themselves took as patrons — fought the apostates and took the families captive, so how can one who walked their path be declared an unbeliever? That the people of Nahrawan, Kufa and Basra fought one another, so mutual excommunication leaves no Muslim standing. Then he asked: is cursing sinners lawful? And can you curse my own household and disown them?
+- **The Shabani**: did not argue the text; he said he would not act for the Muslims on a matter without laying it before them — taking the proof back to his companions before answering.
+- **The Habashi**: testified in the council itself that Umar was upon the truth — conviction at the place of argument, not after return.
+- **The outcome**: the Habashi stayed with Umar, received his stipend and died fifteen days later; the Shabani rejoined his companions and was killed with them after Umar's death. {cite:bakr-umayyad-state-1134715 p.267-270}

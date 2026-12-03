@@ -2,17 +2,16 @@
 id: building/al-madrasa-al-bayhaqiyya
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/building/al-madrasa-al-bayhaqiyya.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Sekolah dengan hak dalam [[place/nishapur|Nishapur]] Menurut Al-Maqrizi, ini adalah sekolah agama pertama yang didirikan dalam Islam. {cite:duha-islam p.67-68}
+The Bayhaqiyya madrasa in [[place/nishapur|Nishapur]] is, according to al-Maqrizi, the first madrasa whose founding is recorded in Islam. {cite:duha-islam p.67-68}
 
-## Pernyataan Al-Maqrizi
-Al-Maqrizi mengatakan bahwa masyarakat Nishapur adalah yang pertama mencatat bahwa mereka membangun sekolah demi sekolah, dan Bayhaqiya dibangun di sana. {cite:duha-islam p.67-68}
+## Al-Maqrizi's statement
+Al-Maqrizi says that the people of Nishapur are the first in whom it is recorded that they built a madrasa, and that the Bayhaqiyya was built there. {cite:duha-islam p.67-68}
 
-## Tanggapan terhadap Al-Dhahabi
-Al-Subki dan Al-Suyuti menggunakannya untuk menanggapi klaim Al-Dhahabi bahwa [[person/nizam-al-mulk|Nizam al-Mulk]] Ia adalah yang pertama mendirikan sekolah agama (sekolah agama). Argumen mereka adalah bahwa sekolah ini sudah ada sebelum kelahiran Nizam al-Mulk. {cite:duha-islam p.67-68}
+## The reply to al-Dhahabi
+Al-Subki and al-Suyuti used it to answer al-Dhahabi's claim that [[person/nizam-al-mulk|Nizam al-Mulk]] was the first to establish madrasas. Their argument is that it existed before Nizam al-Mulk was born. {cite:duha-islam p.67-68}
 
-## Albania
-Penduduk kota, atau sebagian dari mereka, membangunnya untuk menghormati Bayhaq ibn Abi Bayhaq, gubernur yang pernah menjabat di sana. {cite:duha-islam p.67-68}
+## The builder
+It was built by the people of the city, or some of them, in honour of Bayhaq ibn Abi Bayhaq, the governor who held standing there. {cite:duha-islam p.67-68}

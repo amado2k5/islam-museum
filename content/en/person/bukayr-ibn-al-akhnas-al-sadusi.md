@@ -2,22 +2,22 @@
 id: person/bukayr-ibn-al-akhnas-al-sadusi
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/bukayr-ibn-al-akhnas-al-sadusi.md}
+translators:
+- "Devin (SWE-2 Medium)"
 ---
 
-## Ringkasan
-Bukayr ibn al-Akhnas ibn Khalifah al-Sudusi, juga dikatakan al-Laythi, seorang Kufi, seorang Tabi'i yang dapat dipercaya, dikatakan telah mendengar dari Anas ibn Malik, yang menceritakan dari Mas'ar ibn Kudam jika ia mendengar darinya; dan Ibn Hibban, Ibn Hajar, serta al-Dhahabi dapat dipercaya {cite:thiqat-ibn-hibban p.279} {cite:taqrib-al-tahdhib}.
+## Summary
+Bukayr ibn al-Akhnas ibn Khalifa al-Sadusi — also read al-Laythi — of Kufa, a trustworthy Successor said to have heard Anas ibn Malik; Mus'ar ibn Kidam narrated from him if he indeed heard him. Ibn Hibban, Ibn Hajar and al-Dhahabi all declared him trustworthy {cite:thiqat-ibn-hibban p.279} {cite:taqrib-al-tahdhib}.
 
-## Dalam kepercayaan Ibn Hibban
-Ibn Hibban menyebutkannya dalam 'Al-Thiqat' mengenai Pengikut Pengikut, lalu mengulanginya di antara para pengikut: "Bukayr ibn al-Akhnas, diceritakan dari Anas ibn Malik, Mas'ar ibn Kadam menceritakan darinya jika dia mendengar kabarnya." {cite:thiqat-ibn-hibban v.4 p.76}. Ketepatan tepatnya dalam Al-Tahdhib berbeda-beda; dikatakan Al-Sudusi dan Al-Laythi Al-Kufi, dan yang lain mengatakan ia mendengar dari Anas ibn Malik, yang merupakan Ibn Al-Akhnas yang mendahului pendapat Al-Bukhari. {cite:thiqat-ibn-hibban p.279}.
+## In Ibn Hibban's al-Thiqat
+Ibn Hibban listed him in al-Thiqat among the Successors and again among their followers: "Bukayr ibn al-Akhnas narrates from Anas ibn Malik; Mus'ar ibn Kidam narrates from him if he heard him" {cite:thiqat-ibn-hibban v.4 p.76}. The Tahdhib shows the name read variously as al-Sadusi and al-Laythi al-Kufi, records that he is said to have heard Anas ibn Malik, and identifies him — on al-Bukhari's view — as the son of the al-Akhnas already mentioned {cite:thiqat-ibn-hibban p.279}.
 
-## Dokumentasi
-Ibn Hajar berkata dalam "Al-Taqrib": Terpercaya, wafat 847. Al-Dhahabi berkata dalam "Al-Kashif": Terpercaya, wafat 640 {cite:thiqat-ibn-hibban p.279}. Ayahnya, Al-Akhnas ibn Khalifa Al-Dhabi, juga disebut sebagai salah satu individu terpercaya. Cerita ini diceritakan dari Ibn Mas'ud, yang kekuatannya adalah Abu Hatim Al-Razi. {cite:thiqat-ibn-hibban v.4 p.60}.
+## Accreditation
+Ibn Hajar in al-Taqrib: trustworthy, entry 847; al-Dhahabi in al-Kashif: trustworthy, entry 640 {cite:thiqat-ibn-hibban p.279}. His father al-Akhnas ibn Khalifa al-Dabbi al-Sadusi also appears in al-Thiqat, narrating from Ibn Mas'ud; Abu Hatim al-Razi strengthened him {cite:thiqat-ibn-hibban v.4 p.60}.
 
-## Untuk pengunjung muda
-Bukayr ibn al-Akhnas adalah seorang narator dari Kufa di antara Tabi'in, dan ia dipercaya oleh para sarjana kritik dan otentikasi. Ayahnya, al-Akhnas ibn Khalifa, juga mendengar dari Ibn Mas'ud.
+## For younger visitors
+Bukayr ibn al-Akhnas was a Kufan narrator among the Successors whom the critics of al-jarh wa-l-ta'dil declared trustworthy, and his father al-Akhnas ibn Khalifa was likewise a narrator who heard Ibn Mas'ud.
 
-## Catatan untuk Peneliti
-- Biografinya dalam Al-Thiqat, vol. 4, hlm. 76 (Survei Ensiklopedia Ottoman), dan ringkasan Muhaqqiq al-Tahdhib di biografi, 2067, hlm. 279.
-- Al-Tahdhib menyebutnya dengan julukan yang belum diverifikasi 'Al-Sudusi, dan disebut Al-Laythi'; gelar 'Bukir Al-Ghazam' sebenarnya untuk Bukayr ibn Abdullah Al-Ta'i Al-Ta'il Al-Tawil, jadi keduanya tidak boleh disamakan sama sekali.
+## Notes for researchers
+- Entry in al-Thiqat vol. 4 p. 76 (Da'irat al-Ma'arif scan); editor's digest at Tahdhib entry 2067, scan p. 279.
+- The Tahdhib records his nisba variously as "al-Sadusi" and "al-Laythi"; the epithet "Bukayr al-Dakhm" belongs to a different man, Bukayr ibn Abd Allah al-Ta'i, and must not be conflated.

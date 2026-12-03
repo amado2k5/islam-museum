@@ -2,13 +2,12 @@
 id: event/harun-ransoms-and-conquests
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/harun-ransoms-and-conquests.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Al-Siuti menyebutkan bahwa [[person/harun-al-rashid|Al-Rasheed]] Orang Romawi menebus pada tahun 189 H, sehingga tidak ada tahanan Muslim yang tersisa di tanah mereka. {cite:tarikh-khulafa-minhaj-1434 p.463}
+Al-Suyuti reports that [[person/harun-al-rashid|al-Rashid]] ransomed the Romans in 189 AH, until no Muslim captive remained in their lands. {cite:tarikh-khulafa-minhaj-1434 p.463}
 
-## Penaklukan tahun 190 AH
-Pada tahun 190 H, ia merebut Heraclia dan mengirim pasukannya ke wilayah Romawi. Sharhail ibn Ma'in ibn Zaida merebut benteng Slavia, dan Yazid ibn Mikhlad merebut Melkonia. [[person/humayd-ibn-mayuq|Hamoud bin Miwaq]] Ia berbaris ke Siprus, menghancurkan dan membakarnya, serta membawa enam belas ribu penduduknya. {cite:tarikh-khulafa-minhaj-1434 p.463}
+## Conquests of 190 AH
+In 190 AH he took Heraclea and sent his armies into the land of the Romans. Sharahil ibn Ma'n ibn Za'ida took the fortress of the Slavs, and Yazid ibn Mukhallad took Malqunniya. [[person/humayd-ibn-mayuq|Humayd ibn Mayuq]] marched to Cyprus, destroyed and burned it, and took sixteen thousand of its people captive. {cite:tarikh-khulafa-minhaj-1434 p.463}
 
-Sumber tambahan diperlukan: novel ini didasarkan pada satu sumber, dan konversi Gregorian diturunkan.
+An additional source is needed: the account rests on one source, and the Gregorian conversion is derived.

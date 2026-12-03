@@ -2,23 +2,27 @@
 id: event/jerusalem-cession-626
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/jerusalem-cession-626.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+provenance:
+  generated_by: "Claude Code (OCR-harvest worker J)"
+  model: claude-opus-5-5
+  run: ocr-harvest-2026-11-04
+  source: "source/mirat-al-zaman-risala-2013-v22 pp. 296-300"
 ---
-## Ringkasan
-Pada tahun 626 H, Raja Al-Kamil menyerahkan Yerusalem kepada kaisar Franka, menurut Ibn al-Imad, dan menurut Ibn al-Athir, perjanjian Rabi' al-Thani pertama dibuat. {cite:shadharat-dhahab p.126} {cite:kamil-ibn-al-athir p.481}
+## Overview
+In 626 AH al-Malik al-Kamil handed Jerusalem to the emperor, king of the Franks, according to Ibn al-Imad; according to Ibn al-Athir, by a treaty concluded at the beginning of Rabi al-Akhir. {cite:shadharat-dhahab p.126} {cite:kamil-ibn-al-athir p.481}
 
-## Narasi Ibn al-Imad
-Perlu disebutkan bahwa Kaisar Rassel al-Kamil mencari Yerusalem untuk meningkatkan statusnya di antara para raja, berkomitmen untuk membawa pendapatannya kepadanya. Al-Kamil menjawab. Setelah itu terjadi pengepungan Damaskus, dan perjanjian damai ditandatangani di Sha'ban. {cite:shadharat-dhahab p.126}
+## Ibn al-Imad's account
+He says that the emperor corresponded with al-Kamil asking for Jerusalem, so as to raise his standing among the kings, binding himself to send him its revenues. Al-Kamil answered him. Then the siege of Damascus followed, and the peace was concluded in Sha'ban. {cite:shadharat-dhahab p.126}
 
-## Narasi Ibn al-Athir
-Perlu disebutkan bahwa kesepakatan antara Al-Kamil, Al-Ashraf, dan kaisar menetapkan bahwa Yerusalem dan beberapa tempat akan diserahkan, dengan Hebron, Nablus, Lembah Yordan, dan Tiberias tetap berada di tangan Muslim. Ia mengatakan bahwa tembok Yerusalem telah hancur, dan umat Muslim sangat menghargai apa yang telah terjadi. {cite:kamil-ibn-al-athir p.481} {cite:kamil-ibn-al-athir p.482}
+## Ibn al-Athir's account
+He says that the agreement between al-Kamil, al-Ashraf and the emperor decided on the handover of Jerusalem and a few other places, on condition that Hebron, Nablus, the Ghawr and Tiberias remained in Muslim hands. He says the wall of Jerusalem was in ruins, and that the Muslims were appalled by what had happened. {cite:kamil-ibn-al-athir p.481} {cite:kamil-ibn-al-athir p.482}
 
-Kedua narasi ini berbeda dalam beberapa detail, dan kita menyajikannya tanpa bobot.
+The two accounts differ in some details, and we present both without preferring one.
 
-## Narasi Sibt Ibn al-Jawzi
-dia mengairi [[person/sibt-ibn-al-jawzi|Sibt Ibn al-Jawzi]] Dalam peristiwa tahun 626 H [[work/mirat-al-zaman|Cermin Waktu]] bahwa [[person/al-malik-al-kamil|Selesai]] Ia memberikan Yerusalem kepada Al-Anburur, dan Al-Ashraf pergi kepada Al-Kamil dan mendapati filmnya telah diserahkan kepadanya. Al-Kamil berkata: "Saya hanya membutuhkan ini Al-Mu'azzam," mencatat bahwa Al-Mu'azzam memberikan Al-Inburur dari Yordania ke laut, dan Al-Kamil memberinya Al-Wasiya' dari Bab al-Quds ke Jaffa. {cite:mirat-al-zaman-risala-2013-v22 p.296} Ia berkata: "Berita sampai ke penyerahan Yerusalem kepada bangsa Franka, dan kebangkitan terjadi di tanah Islam... dan pemakaman pun diadakan." {cite:mirat-al-zaman-risala-2013-v22 p.296}
+## Sibt ibn al-Jawzi's account
+[[person/sibt-ibn-al-jawzi|Sibt ibn al-Jawzi]], among the events of 626 AH in [[work/mirat-al-zaman|Mir'at al-zaman]], relates that [[person/al-malik-al-kamil|al-Kamil]] gave Jerusalem to the emperor (al-Inbiratur), and that al-Ashraf went to al-Kamil, found he had already handed it over, and reproached him; al-Kamil answered: "nothing drove me to this but al-Mu'azzam", meaning that al-Mu'azzam had given the emperor the land from the Jordan to the sea, while al-Kamil gave him the estates from the gate of Jerusalem to Jaffa. {cite:mirat-al-zaman-risala-2013-v22 p.296} He writes: "news came of the surrender of Jerusalem to the Franks, and the lands of Islam were in uproar... and mourning ceremonies were held". {cite:mirat-al-zaman-risala-2013-v22 p.296}
 
-Diceritakan bahwa Al-Nasir Dawood menyarankan dia duduk di masjid Damaskus dan mengenang apa yang terjadi pada Rumah Suci. Al-Nasir Dawood duduk dan menghadiri gerbang Mashhad Ali. Hari itu adalah hari yang tak terlupakan, dan di antara kata-katanya adalah: "Kunjungan para pengunjung dari Yerusalem telah berhenti, oh kesepian tetangga... Semoga Allah menghibur umat Muslim, wahai raja Muslim yang memalukan," dan dia membacakan ayat-ayat yang disusun oleh beberapa temannya. {cite:mirat-al-zaman-risala-2013-v22 p.296} {cite:mirat-al-zaman-risala-2013-v22 p.297}
+He tells that al-Nasir Dawud asked him to preach in the Damascus mosque on what had befallen the Holy House; he did so, al-Nasir Dawud attending at the gate of the shrine of Ali, on a memorable day; among his words: "the delegations of visitors to the Holy House are cut off; alas for the loneliness of those who dwell by it... may God console the Muslims; what shame for the kings of the Muslims", and he recited verses composed by a friend. {cite:mirat-al-zaman-risala-2013-v22 p.296} {cite:mirat-al-zaman-risala-2013-v22 p.297}
 
-Dan ia menceritakan dari sebuah bangsa yang tidak ia sebutkan ('mereka bilang') berita tentang pendirian [[person/frederick-ii|Inbrour]] Di Yerusalem: bahwa mereka yang bersamanya—para imam, pemuda, dan guru Sisilia yang mengajarkan logika kepadanya—berdiri dan berdoa pada saat panggilan salat siang, dan mereka adalah Muslim; dan bahwa al-Kamil memerintahkan hakim Nablus, Shams al-Din, untuk tidak mengizinkan muezzin naik ke mimbar selama orang yang bernama itu masih di Yerusalem. Ketika orang yang tidak bernama itu melakukannya, dia berkata kepadanya: "Engkau telah salah, wahai hakim; engkau mengubah slogan, hukummu, dan agamamu demi aku!" Ia membagikan sepuluh dinar masing-masing kepada qaman, muezzin, dan tetangga, dan ia hanya tinggal di Yerusalem selama dua malam, lalu kembali ke Jaffa karena takut pada Dawiyya. {cite:mirat-al-zaman-risala-2013-v22 p.300} Mereka dikaitkan dengan mengatakan bahwa dari kata-katanya tampaknya ia "adalah penjaga waktu, tetapi sebenarnya memanipulasi Kekristenan." {cite:mirat-al-zaman-risala-2013-v22 p.300} Pada tahun yang sama, disebutkan bahwa Al-Kamil dan Al-Ashraf mengepung Damaskus selama empat bulan hingga Al-Nasir Dawood menyerahkannya pada tanggal pertama Sha'ban, dan merebut Karak, Ajloun, Al-Salt, Nablus, Yerusalem, dan Hebron. {cite:mirat-al-zaman-risala-2013-v22 p.300}
+He reports from unnamed informants ("they said") stories of [[person/frederick-ii|the emperor]]'s stay in Jerusalem: when the noon call sounded, his servants, pages and his Sicilian tutor in logic stood and prayed, being Muslims; al-Kamil had ordered Shams al-Din, judge of Nablus, that the muezzins not climb the minarets while the emperor was in Jerusalem, and when the emperor learned of it he told the judge: "you have done wrong, judge; you change your rites, your law and your religion for my sake!", gave ten dinars each to the mosque staff, muezzins and residents, stayed only two nights, and went back to Jaffa for fear of the Templars. {cite:mirat-al-zaman-risala-2013-v22 p.300} He attributes to them the judgement that from his words he seemed "a materialist, merely playing with Christianity". {cite:mirat-al-zaman-risala-2013-v22 p.300} In the same year he records al-Kamil and al-Ashraf's four-month siege of Damascus until al-Nasir Dawud surrendered it on 1 Sha'ban, receiving al-Karak, Ajlun, al-Salt, Nablus, Jerusalem and Hebron. {cite:mirat-al-zaman-risala-2013-v22 p.300}

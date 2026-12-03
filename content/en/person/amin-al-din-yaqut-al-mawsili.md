@@ -2,19 +2,18 @@
 id: person/amin-al-din-yaqut-al-mawsili
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/amin-al-din-yaqut-al-mawsili.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Amin al-Din Yaqub, juru tulis Mosul, teman Ibn al-Athir, dan kaligrafer pada masanya. {cite:kamil-ibn-al-athir p.426}
+Amin al-Din Yaqut, the Mosul scribe, friend of Ibn al-Athir and the calligrapher of his age. {cite:kamil-ibn-al-athir p.426}
 
-## Majid Ibn Al-Athir
-Ibn al-Athir mengatakan bahwa pada zamannya, tidak ada yang menulis sesuatu yang mendekati dirinya, dan tidak ada yang mengulangi metode Ibn al-Bawwab seperti yang ia lakukan. {cite:kamil-ibn-al-athir p.426}
+## Ibn al-Athir's praise
+Ibn al-Athir says that in his time no one wrote anything close to him, and no one reproduced the method of Ibn al-Bawwab as he did. {cite:kamil-ibn-al-athir p.426}
 
-Ia menggambarkan dirinya memiliki banyak keistimewaan sastra dan ilmiah lainnya, kebaikan yang melimpah, dan dikenal di seluruh dunia, sehingga orang-orang setuju untuk memujinya. {cite:kamil-ibn-al-athir p.426}
+He describes him as possessing many excellences of literature and other learning, abundant in goodness, well known in the world, and that people agree in praising him. {cite:kamil-ibn-al-athir p.426}
 
-## Kematiannya
-Ia meninggal pada tahun 618 H (sekitar 1221 M). {cite:kamil-ibn-al-athir p.426}
+## His death
+He died in 618 AH (about 1221 CE). {cite:kamil-ibn-al-athir p.426}
 
-## Catatan untuk Peneliti
-- Informasi dari Ibn al-Athir saja, yang merupakan temannya, dan memerlukan sumber tambahan.
+## Notes for researchers
+- The information is from Ibn al-Athir alone, who was his friend, and needs an additional source.

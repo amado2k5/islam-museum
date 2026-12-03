@@ -2,27 +2,26 @@
 id: person/thom-defilet
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/thom-defilet.md}
+translators: []
 ---
 
-## Ringkasan
+## Overview
 
-Tom Jay Deville, seorang pengusaha yang memeluk Islam, memperkenalkan dirinya dalam teks pengantar saluran YouTube-nya, mengatakan: "Saya adalah seorang pengusaha Muslim (mualaf) pada usia dua puluh lima tahun, jujur membagikan ide dan strategi untuk bisnis online halal, demi Allah."{cite:source/youtube-thom-defilet}. Mereknya memimpin konten di YouTube, Instagram, dan program tutorial termasuk 'PoolArturage,' menurut situs webnya sendiri{cite:source/defilet-careers-thom-defilet}. Situs web papan namanya menyebutkan nama Muslimnya: Rayan{cite:source/defilet-careers-thom-defilet}.
+Thom J. Défilet is an entrepreneur and convert to Islam who introduces himself in his YouTube channel's About text in these words: "I'm a 25 y/o Muslim (Revert) Entrepreneur, sharing raw 'Halal Online Business Ideas & Strategies' in an honest way for the sake of Allah"{cite:source/youtube-thom-defilet}. His brand's own site says the brand is led by him, with content spanning YouTube, Instagram and mentorship programmes including Barakah Arbitrage{cite:source/defilet-careers-thom-defilet}. His brand site also gives his Muslim name as Rayyan{cite:source/defilet-careers-thom-defilet}.
 
-## Karier dan Karya
+## Career and work
 
-Channel-nya (@ThomDefiletHalalBusiness) membangun kontennya dengan memulai bisnis online dari nol untuk umat Muslim: 'Bisnis halal terbaik untuk dimulai sebagai pemula,' rutinitas 'CEO Muslim,' dan klaim pendapatan yang ia tampilkan dalam judul-judul seperti menandatangani 32 klien bernilai tinggi dalam satu bulan{cite:source/youtube-thom-defilet}. Dalam judul lain, ia menceritakan kisah pribadinya: "Bagaimana Konversi Saya ke Islam Berlipat Ganda" dan "Saya Meninggalkan Eropa untuk Hidup sebagai Muslim," dan video terbarunya menunjukkan kehidupan sehari-harinya sebagai pengusaha yang tinggal di Dubai{cite:source/youtube-thom-defilet}. Jumlah pelanggan saluran mencapai sekitar 255.000 menurut statistik Manassat pada Oktober 2026, dan angka platform terus berubah.{cite:source/youtube-thom-defilet}.
+His channel (@ThomDefiletHalalBusiness) builds its content around starting online businesses from zero as a Muslim: "Best Halal Business To Start As A Muslim BEGINNER", the routine of a young "Muslim CEO", and revenue claims carried in his titles, such as signing 32 high-ticket clients in one month{cite:source/youtube-thom-defilet}. Other titles tell his personal story — "How Reverting To Islam 10X My Business" and "I Gave Up Europe To Live As A Muslim" — and his recent videos show his day-to-day life as a business owner based in Dubai{cite:source/youtube-thom-defilet}. The channel had about 255,000 subscribers in a platform count taken in October 2026; platform figures change constantly{cite:source/youtube-thom-defilet}.
 
-Selain saluran tersebut, mereka menjalankan program pendampingan untuk pengusaha Muslim, termasuk 'Barakat Arbitraj,' dan mempekerjakan tim untuk mendukung mereknya melalui lokasi kerja sendiri{cite:source/defilet-careers-thom-defilet}. Alamata menggambarkan misinya sebagai memberdayakan Muslim untuk membangun kekayaan halal dan bisnis yang bermakna{cite:source/defilet-careers-thom-defilet}.
+Alongside the channel he runs mentorship programmes for Muslim business owners, among them Barakah Arbitrage, and hires a team to support his brand through its own careers site{cite:source/defilet-careers-thom-defilet}. His brand site describes its mission as empowering Muslims to build halal wealth and meaningful businesses{cite:source/defilet-careers-thom-defilet}.
 
-## Posisi dan Kritik
+## Positions and criticism
 
-*Bagian ini menyajikan posisi yang dikaitkan dengan penulis biografi dan posisi orang lain darinya, yang didokumentasikan oleh sumber mereka; ini bukan keputusan museum.*
+*This section records the positions attributed to the subject and others' positions on him, each cited to its source; they are not the museum's verdict.*
 
-Devilleh menampilkan dirinya sebagai mualaf Islam, menjadikan pertobatannya sebagai titik balik dalam pekerjaan dan kehidupannya, mengaitkan kesuksesan komersialnya yang dinyatakan dengan komitmen agamanya{cite:source/youtube-thom-defilet}. Segala sesuatu yang tersedia tentangnya berasal dari sumber yang diterbitkan oleh saluran dan labelnya sendiri, dan tidak ada sumber independen yang mengaitkan doktrin padanya, karena doktrinnya tidak tercatat dalam catatan ini.{cite:source/youtube-thom-defilet}{cite:source/defilet-careers-thom-defilet}.
+Défilet presents himself as a convert to Islam who made his conversion the turning point of his work and life, and he links the business success he announces to his religious commitment{cite:source/youtube-thom-defilet}. Everything available about him comes from his own channel and brand; no independent source attributes a school to him, so no school is recorded for him in this record{cite:source/youtube-thom-defilet}{cite:source/defilet-careers-thom-defilet}.
 
-## Referensi
+## References
 
-- Channel YouTube-nya (@ThomDefiletHalalBusiness){cite:source/youtube-thom-defilet}
-- Situs pekerjaan ditandai (careers.defilet.co){cite:source/defilet-careers-thom-defilet}
+- His YouTube channel (@ThomDefiletHalalBusiness){cite:source/youtube-thom-defilet}
+- His brand's careers site (careers.defilet.co){cite:source/defilet-careers-thom-defilet}

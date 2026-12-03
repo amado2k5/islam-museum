@@ -2,33 +2,32 @@
 id: person/muslim-rapper
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/muslim-rapper.md}
+translators: []
 ---
-## Ringkasan
-Mohamed El Hadi El Mezouri, yang dikenal dengan nama panggungnya 'Muslim,' adalah seorang rapper Maroko yang lahir pada 10 Desember 1981 di kota Tangier. Ia mulai bernyanyi sebagai amatir pada tahun 1998 dan mendirikan band 'Al-Zanqa Flow' pada tahun yang sama. Ia kemudian merilis album solo pertamanya, 'Al-Tamarod' pada tahun 2010, memenangkan penghargaan Best Rapper in Morocco pada tahun 2014, dan dianugerahi National Award of the Knight Rank pada tahun 2015. {cite:wikipedia-muslim-rapper-ar}
+## Summary
+Mohamed El Hadi Al-Mazouri, known by his stage name Muslim, is a Moroccan rapper born on 10 December 1981 in Tangier. He began singing as an amateur in 1998 and founded the group Zanka Flow the same year; he released his first solo album, "Al-Tamarrud" (Rebellion), in 2010, won the award for best rapper in Morocco in 2014, and was decorated with the Order of the National Reward, knight grade, in 2015. {cite:wikipedia-muslim-rapper-ar}
 
-## Asal Usul dan Awal Mula
-Muslim lahir di kota Tangier, bahasa ibunya adalah Amazigh, dan ia berbicara baik dalam bahasa Arab maupun Amazigh. Dalam lagu-lagunya, seperti yang dijelaskan dalam artikel, ia mengungkapkan perasaan dan pengalaman hidup yang berat. Ia memulai karier menyanyinya sebagai amatir pada tahun 1998, mendirikan band "Al-Zanqa Flow" (Arus Zanqa) pada tahun yang sama bersama rekannya Al-Arabi. Ia berpartisipasi bersama grupnya dalam banyak konser publik dan festival lokal yang mendapat interaksi dan kehadiran anak muda yang luas. {cite:wikipedia-muslim-rapper-ar}
+## Early life and beginnings
+Muslim was born in Tangier. His mother tongue is Amazigh (Berber), and he speaks Arabic and Amazigh. In his songs, as the article describes it, he expresses his feelings and his harsh experience of life. He began his singing career as an amateur in 1998, and founded the group Zanka Flow ("Flow of the Alley") the same year together with his colleague al-Arabi; with his group he performed at many public concerts and local festivals that drew large, enthusiastic youth audiences. {cite:wikipedia-muslim-rapper-ar}
 
-## Karier dan Karya
-Di antara lagu-lagu awalnya adalah lagu-lagu populer yang diulang oleh penonton, termasuk "Al-Ghorba," "Ana Muslim," "Qalb Majrooh," dan "Tayer Hurr." Bersama band Al-Zanqa, ia merilis album kolektif seperti "Tangawa Daba" (2001), "Al-Jabha" (2003), dan "Al-Dam wal-Damu' (2006). Ia juga berpartisipasi bersama Al-Qashila dalam album 'Jeeb Al-Ezz Wala Ikhz' (2006). {cite:wikipedia-muslim-rapper-ar}
+## Career and works
+Among his early songs that audiences took up and repeated are "Al-Ghurba" (Exile), "Ana Muslim" (I Am Muslim), "Qalb Majruh" (A Wounded Heart) and "Tayer Hurr" (A Free Bird). With Zanka Flow he released group albums including "Tanjawa Daba" (2001), "Al-Jabha" (2003) and "Al-Dam wal-Dumu'" (Blood and Tears, 2006), and he shared the album "Jib al-'Izz wala Ikhaz" (2006) with the group al-Qashla. {cite:wikipedia-muslim-rapper-ar}
 
-Pada tahun 2010, ia merilis album solo pertamanya berjudul "Al-Tamarod," yang meraih kesuksesan di komunitas seni, terutama di genre rap Maghreb. Karya solonya terus berlanjut, termasuk lagu-lagu seperti: "Al-Tarra" (2005), "Ana Kreminil" (2006), "More Wall" (2008), "Love of the Homeland" (2010), "If Reality Were a Painting" (2011), "The Message" (2014), "The Late" (2014), "Tears of the Neighborhood" (2016), "Al-Ghoul" (2016), "Al-Zanqa" (2017), "Mama" (2018), "Caballero" (2019), "My Lady" (2020), "Serk," dan "Joop" (2022). {cite:wikipedia-muslim-rapper-ar}
+In 2010 he released his first solo album, "Al-Tamarrud" (Rebellion), which met with success in artistic circles, especially in Maghreb rap. His solo work continued; among his songs are "Al-Qatra" (2005), "Ana Criminal" (2006), "Mur al-Sur" (2008), "Hubb al-Watan" (Love of Homeland, 2010), "Law Kan al-Waqi' Lawha" (2011), "Al-Risala" (The Message, 2014), "Al-Marhum" (The Late One, 2014), "Dumu' al-Hawma" (Tears of the Neighbourhood, 2016), "Al-Ghul" (2016), "Al-Zanqa" (The Alley, 2017), "Mama" (2018), "Caballero" (2019), "My Lady" (2020), and "Sirrak" and "Job" (2022). {cite:wikipedia-muslim-rapper-ar}
 
-Musallam memenangkan Morocco Music Awards pada tahun 2014 dalam kategori rap untuk lagu "The Late," menjadikannya rapper terbaik di Maroko tahun itu, dan ia menjadi juri program penemuan bakat BIG UP di Madi 1 TV pada edisi pertamanya pada tahun 2014. Pada tahun 2015, dalam rangka peringatan 52 tahun kelahiran Raja Mohammed VI dari Maroko, ia dianugerahi National Order of Merit, Knight, di Istana Marshan di Tangier. {cite:wikipedia-muslim-rapper-ar}
+Muslim won the Morocco Music Awards prize in the rap category in 2014 for the song "Al-Marhum", making him Morocco's best rapper of that year, and he sat on the jury of the talent show BIG UP on Medi 1 TV in 2014, its first edition. In 2015 he was decorated, on the occasion of the fifty-second birthday of King Mohammed VI of Morocco at the Marchane Palace in Tangier, with the Order of the National Reward of the grade of Knight. {cite:wikipedia-muslim-rapper-ar}
 
-## Posisi dan Kritik
-Bagian ini harus dibaca sebagai penyajian posisi yang dikutip dari sumber, bukan sebagai penilaian dari museum.
+## Positions and criticism
+This section sets out positions as reported in the sources. It is not a verdict by the museum.
 
-Pada tahun 2018, dalam rangka boikot produk Maroko karena harganya yang tinggi (sejenis air mineral, susu, dan perusahaan distribusi bahan bakar), dan setelah para penggemarnya menuntut sikap tegas menentang boikot, Muslim menyatakan bahwa ia "terlalu tua untuk memboikot susu dan air" dan bahwa ia adalah "pria dengan tugas sulit," yang mendapat kritik luas dari para pengikutnya yang menganggap hal ini bertentangan dengan isi lagunya dan kesombongan terhadap para penggemar dan pengkritiknya. {cite:wikipedia-muslim-rapper-ar}
+In 2018, during a Moroccan boycott of products over their high prices (a brand of mineral water, a brand of milk and a fuel distribution company), and after his fans demanded that he state a clear position on the boycott, Muslim declared that he was "bigger than boycotting milk and water" and that he was "a man for difficult missions". This drew wide criticism from his followers, who considered it a contradiction of the content of his songs and an arrogance toward his fans and critics. {cite:wikipedia-muslim-rapper-ar}
 
 ## Personal life
-Muslim memiliki dua putra, Hidaya dan Moataz, dari istri pertamanya, dan artikel tersebut menyebutkan pernikahannya dengan Amal Saqr sejak 2019. Museum hanya menerbitkan detail keluarga yang diperlukan untuk memahami karyanya. {cite:wikipedia-muslim-rapper-ar}
+Muslim has two children, Hidaya and Moataz, from his first wife, and the article records his marriage to Amal Saqr from 2019. The museum does not publish family details beyond what is needed to understand his work. {cite:wikipedia-muslim-rapper-ar}
 
-## Dampak dan Audiens
-Karya Muslim mencakup dari tahun 1998 hingga saat ini, dan merupakan salah satu karier rap Maroko yang paling lama berjalan. Lagu-lagunya telah menjangkau audiens muda yang luas di konser, festival, dan platform digital. Ia juga memiliki kegiatan donasi amal, seperti yang disebutkan dalam artikel. Adapun angka di platformnya, jumlahnya bervariasi dan hanya dikonfirmasi oleh museum dengan tanggal tertentu. {cite:wikipedia-muslim-rapper-ar}
+## Reach
+Muslim's work runs from 1998 to the present, one of the longest continuous careers in Moroccan rap, and his songs have reached a wide youth audience at concerts and festivals and on digital platforms. The article also records charitable activity by donation. Platform figures change constantly, so the museum records them only with a date. {cite:wikipedia-muslim-rapper-ar}
 
-## Referensi
-- Sumber-sumber yang disebutkan di atas, yang tercatat dalam `data/source/`.
-- Terjemahan dan penyuntingan selanjutnya dari artikel memerlukan tinjauan berkala dengan tanggal pembaruan yang jelas.
+## Sources
+- The defined source entities cited above, recorded in `data/source/`.
+- Revisions of this article must be dated, and must name the source that changed each fact.

@@ -2,21 +2,21 @@
 id: person/al-qasim-ibn-uthman-al-jui
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-status: {review: draft}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-qasim-ibn-uthman-al-jui.md}
+translators: ["Claude Code, claude-fable-5-2, translation"]
+status: { review: draft }
+provenance: { generated_by: "Claude Code", model: claude-fable-5-2, run: microsd-books-b16, source: "حلية الأولياء (دار الكتب العلمية 1988) 9/322-325" }
 ---
-## Ringkasan
-Al-Qasim bin Othman Al-Jou'i adalah salah satu pertapa yang biografinya diberikan. [[person/abu-nuaym-al-asbahani-ahmad|Abu Naeem]] Pada bagian kesembilan dari "[[work/hilyat-al-awliya|Ornamen para santo]]" (Terjemahan 453). Dan dia menyebutnya [[person/ahmad-ibn-abi-al-hawari|Ahmad ibn Abi al-Hawari]], dan dia adalah narator dari kata-katanya, "Qasim yang sangat lapar." Tidak ada negara atau sejarah dalam terjemahan itu. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 9/322-323}
+## Summary
+Al-Qasim ibn Uthman al-Ju'i is one of the ascetics treated by [[person/abu-nuaym-al-asbahani-ahmad|Abu Nu'aym]] in the ninth volume of [[work/hilyat-al-awliya|Hilyat al-Awliya]] (notice 453). [[person/ahmad-ibn-abi-al-hawari|Ahmad ibn Abi al-Hawari]], who relates his sayings, calls him "al-Qasim al-Ju'i the Elder". The notice gives no town and no date. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 9/322-323}
 
-## Mengapa dia disebut yang lapar
-Al-Qasim mengatakan bahwa para wali puas dengan kasih daripada kelaparan, sehingga mereka kehilangan kesenangan makan dan minum karena menikmati kesenangan yang memutuskan mereka dari semua kesenangan. Kemudian ia menjelaskan gelarnya bahwa jika dibiarkan tanpa makanan, ia tidak akan peduli, dan bahwa ia puas dengan dirinya sendiri; bahkan jika ia pergi sebulan tanpa makan atau minum, ia tidak akan peduli. Ia menutup dengan mengaitkan hal ini dengan kasih karunia Tuhan atas dirinya. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 9/323}
+## Why he was called al-Ju'i
+Al-Qasim says that the friends of God are filled by love in place of food, so they have lost the pleasure of eating and drinking, having tasted a pleasure that cut them off from every other. He then explains his nickname: if he were left without food he would not mind, and he had trained his self until, left a month without eating or drinking, it would not mind. He ends by ascribing this to God's favour to him. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 9/323}
 
-## Asal-usulnya dalam Perilaku
-Ia biasa mengatakan bahwa dasar cinta adalah pengetahuan, dasar ketaatan adalah kepercayaan, asal mula ketakutan adalah kewaspadaan, asal dosa adalah harapan panjang, dan cinta akan kepemimpinan adalah akar dari setiap penderitaan. Ia berkata bahwa sedikit usaha dengan pengetahuan lebih baik daripada banyak tanpa pengetahuan. Ia menjadikan puncak perbuatan sebagai kepuasan dengan Tuhan, kesalehan sebagai tiang agama, kelaparan adalah otak ibadah, dan mengendalikan lidah sebagai benteng. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 9/323}
+## His principles
+He used to say that the root of love is knowledge of God, the root of obedience is belief, the root of fear is watchfulness, the root of sins is long hope, and love of leadership is the root of every calamity. He said that a little action with knowledge of God is better than much action without it. He made contentment with God the head of all works, scruple the pillar of religion, hunger the marrow of worship, and control of the tongue the fortress. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 9/323}
 
-## Pada skala properti
-Ia menceritakan bahwa ia turun ke tangga para elit, yang membawakan semangka dan setengah roti, dan menyebutkan bahwa saudaranya juga datang padanya, berkata: Lawful tidak mentolerir kemewahan, dan siapa pun yang tahu dari mana ia mendapatkannya tahu cara menghabiskannya. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 9/323}
+## With Salm al-Khawwas
+He told that he stayed with Salm al-Khawwas, who set before him a melon and half a loaf and mentioned that a brother of his had once offered him the same and said: what is lawful does not allow for excess, and whoever knows where his earnings come from knows how to spend. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 9/323}
 
-## Narasinya
-Abu Nu'aym menceritakan hadits melalui rantai yang diceritakan oleh al-Qasim dari Abdullah ibn Nafi' dari Malik, dan dari [[person/sufyan-ibn-uyayna|Sofiane Ben Uyayna]], dan dari Muhammad ibn Yusuf al-Firyabi. Ia juga merupakan narator tentang kesepakatan sekelompok pertapa, di antaranya [[person/mada-ibn-isa|Madaa bin Issa]], asalkan meninggalkan sepotong lebih baik daripada berdoa untuk satu malam. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 9/324-325}
+## Transmission
+Abu Nu'aym transmits through him hadiths that al-Qasim relates from Abd Allah ibn Nafi' from Malik, from [[person/sufyan-ibn-uyayna|Sufyan ibn Uyayna]], and from Muhammad ibn Yusuf al-Firyabi. He is also the transmitter of the agreement of a group of ascetics, among them [[person/mada-ibn-isa|Mada' ibn Isa]], that giving up one mouthful is better than standing a night in prayer. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 9/324-325}

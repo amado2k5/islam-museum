@@ -2,15 +2,14 @@
 id: person/khalid-ibn-yazid-ibn-muawiya
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/khalid-ibn-yazid-ibn-muawiya.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
 ## Overview
-Khalid ibn Yazid ibn Muawiyah ibn Abi Sufyan. Ibn al-Nadim mengatakan bahwa ia sangat ingin menerbitkan buku-buku lama tentang kerajinan ini dan bahwa ia adalah orator puisi yang fasih. {cite:fihrist-ibn-al-nadim p. 497-498}
+Khalid ibn Yazid ibn Mu'awiya ibn Abi Sufyan. Ibn al-Nadim says that he took care to bring out the ancient books on the craft, and that he was an eloquent poetic orator. {cite:fihrist-ibn-al-nadim p. 497-498}
 
-## Kerajinan
-Ibn al-Nadim mengatakan bahwa ia adalah yang pertama memiliki biografi buku tentang kedokteran, astronomi, dan alkimia. Dikatakan juga bahwa ia menginginkan kekhalifahan, tetapi Ibn menolaknya, sehingga ia mencari profesi untuk membuat teman dan keluarganya merdeka dari Bab al-Sultan. {cite:fihrist-ibn-al-nadim p. 497-498}
+## The craft
+Ibn al-Nadim says that he was the first for whom books of medicine, the stars and alchemy were translated. He is also reported to have said that he had desired the caliphate, but it was turned away from him, so he sought the craft so as to make his companions and family independent of the sultan's door. {cite:fihrist-ibn-al-nadim p. 497-498}
 
-## Buku
-Ibn al-Nadim melihat sekitar lima ratus halaman buku dan puisinya. Di antara bukunya adalah *Kitab al-Harara*, *Al-Sahifa al-Kabir*, *Al-Sahifa al-Saghir* (halaman kecil), dan bukunya 'Nasihat untuk Putranya dalam Kerajinan.' {cite:fihrist-ibn-al-nadim p. 497-498}
+## His books
+Ibn al-Nadim saw some five hundred leaves of his books and poems. Among his books are *Kitab al-Haraharat* (The Book of Heats), *al-Sahifa al-Kabir* (The Great Page), *al-Sahifa al-Saghir* (The Little Page), and his book of counsel to his son on the craft. {cite:fihrist-ibn-al-nadim p. 497-498}

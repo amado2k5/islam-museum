@@ -2,40 +2,39 @@
 id: group/banu-sahm
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/group/banu-sahm.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Ibn Ishaq mencantumkan suku ini dalam daftar para emigran Abyssinia berdasarkan garis keturunan: 'Sahm ibn Amr ibn Husays ibn Ka'b.' {cite:ibn-hisham-saqqa 4/5} {cite:ibn-hisham-saqqa 4/8}
 
-## Dari perut ini dalam bab imigran Abyssinia
-**Yang membawa kedua kapal itu:**
-- [[person/mahmiyya-ibn-al-jaz|Cadangan Jazz Ben Al]] {cite:ibn-hisham-saqqa 4/5}
+## Summary
+Ibn Ishaq gives this clan in the lists of the Abyssinian emigrants by its lineage: "Sahm ibn Amr ibn Husays ibn Ka'b". {cite:ibn-hisham-saqqa 4/5} {cite:ibn-hisham-saqqa 4/8}
 
-**Dari semua emigran Abyssinia:**
-- [[person/abdullah-ibn-al-harith-sahmi|Abdullah bin Al-Harith Al-Shaer]] {cite:ibn-hisham-saqqa 4/8}
-- [[person/qays-ibn-hudhafa|Qais ibn Hudhafah]] {cite:ibn-hisham-saqqa 4/8}
+## Of this clan in the Abyssinian emigrants chapter
+**Carried in the two ships:**
+- [[person/mahmiyya-ibn-al-jaz|Mahmiyya ibn al-Jaz']] {cite:ibn-hisham-saqqa 4/5}
+
+**From the rest of the Abyssinian emigrants:**
+- [[person/abdullah-ibn-al-harith-sahmi|Abdullah ibn al-Harith the poet]] {cite:ibn-hisham-saqqa 4/8}
+- [[person/qays-ibn-hudhafa|Qays ibn Hudhafa]] {cite:ibn-hisham-saqqa 4/8}
 - [[person/abu-qays-ibn-al-harith|Abu Qays ibn al-Harith]] {cite:ibn-hisham-saqqa 4/8}
-- [[person/abdullah-ibn-hudhafa-al-sahmi|Abdullah bin Hudhafa Al-Sahmi]] {cite:ibn-hisham-saqqa 4/8}
-- [[person/al-harith-ibn-al-harith-sahmi|Al-Harith bin Al-Harith Al-Sahmi]] {cite:ibn-hisham-saqqa 4/8}
-- [[person/mamar-ibn-al-harith-sahmi|Muammar bin Al-Harith Al-Sahmi]] {cite:ibn-hisham-saqqa 4/8}
-- [[person/bishr-ibn-al-harith-sahmi|Bishr bin al-Harith al-Sahmi]] {cite:ibn-hisham-saqqa 4/8}
-- [[person/said-ibn-al-harith-sahmi|Saeed bin Al-Harith Al-Sahmi]] {cite:ibn-hisham-saqqa 4/8}
-- [[person/al-saib-ibn-al-harith|Al-Sa'ib ibn al-Harith]] {cite:ibn-hisham-saqqa 4/8}
-- [[person/umayr-ibn-riab|Umair bin Riab]] {cite:ibn-hisham-saqqa 4/8}
+- [[person/abdullah-ibn-hudhafa-al-sahmi|Abdullah ibn Hudhafa al-Sahmi]] {cite:ibn-hisham-saqqa 4/8}
+- [[person/al-harith-ibn-al-harith-sahmi|al-Harith ibn al-Harith al-Sahmi]] {cite:ibn-hisham-saqqa 4/8}
+- [[person/mamar-ibn-al-harith-sahmi|Ma'mar ibn al-Harith al-Sahmi]] {cite:ibn-hisham-saqqa 4/8}
+- [[person/bishr-ibn-al-harith-sahmi|Bishr ibn al-Harith al-Sahmi]] {cite:ibn-hisham-saqqa 4/8}
+- [[person/said-ibn-al-harith-sahmi|Sa'id ibn al-Harith al-Sahmi]] {cite:ibn-hisham-saqqa 4/8}
+- [[person/al-saib-ibn-al-harith|al-Sa'ib ibn al-Harith]] {cite:ibn-hisham-saqqa 4/8}
+- [[person/umayr-ibn-riab|Umayr ibn Ri'ab]] {cite:ibn-hisham-saqqa 4/8}
 
-**Migran Abyssinia:**
+**Abyssinian emigrant women:**
 - [[person/ramla-bint-abi-awf|Ramla bint Abi Awf]] {cite:ibn-hisham-saqqa 4/7}
 
-
-## Tentang Perjanjian Hari-hari Terpilih (Al-Raheeq Al-Mukhtum, hlm. 60)
-Nektar yang tersegel ini dianggap sebagai salah satu 'aliansi' yang menjadi musuhan oleh Zubaidi yang tertindas ketika ia dipenjara [[person/al-as-ibn-wail|Al-As bin Wael]] dan mereka adalah Abd al-Dar, Makhzum, Juhm, Sahm Uday, dan mereka tidak peduli padanya, jadi itulah alasannya [[event/hilf-al-fudul|Hilf al-Fudul]] Yang dipegang oleh Banu Hashim, Banu Al-Muttalib, Asad, Zahra, dan Taym {cite:mubarakpuri-raheeq p.60} {cite:mukhtasar-sirat-al-rasul-al-najdi p.30-31}.
+## Among the allies at Hilf al-Fudul (al-Raheeq al-Makhtum, p. 60)
+Al-Raheeq al-Makhtum counts this clan among the "allies" against whom a man of Zubayd (al-Zubaydi) sought redress when [[person/al-as-ibn-wail|al-As ibn Wa'il]] withheld his right. They were Abd al-Dar, Makhzum, Jumah, Sahm and Adi, and they paid him no heed. That was the cause of [[event/hilf-al-fudul|the Pact of al-Fudul]], which Banu Hashim, Banu al-Muttalib, Asad, Zuhra and Taym formed {cite:mubarakpuri-raheeq p.60} {cite:mukhtasar-sirat-al-rasul-al-najdi p.30-31}.
 
 ## For Sprouts
-Banu Sahm adalah cabang dari Quraisy yang garis keturunannya adalah 'Sahm ibn Amr ibn Husays ibn Ka'b'; dari beliau selama migrasi ke Abyssinia, Abdullah ibn Hudhafah al-Sahmi, utusan Nabi kepada Khosrow.
+Banu Sahm is a Quraysh clan descended from Sahm ibn Amr ibn Husays ibn Ka'b; among its Abyssinia emigrants was Abdullah ibn Hudhafa al-Sahmi, the Prophet's envoy to Khusraw.
 
 ## For Explorers
-Banu Sahm ibn Amr ibn Husays ibn Ka'b adalah cabang Quraisy yang dipimpin oleh Ibn Ishaq dalam daftar para emigran Abyssinia. Di antara mereka yang membawa benteng Ibn al-Juz' dengan dua kapal; dan di antara para emigran lainnya: Abdullah ibn al-Harith sang penyair, Qays ibn Hudhafah, Abu Qays ibn al-Harith, Abdullah ibn Hudhafah al-Sahmi, al-Harith ibn al-Harith al-Sahmi, dan Muammar ibn al-Harith al-Sahmi — di antaranya adalah Abdullah ibn Hudhafah, yang dikirim Nabi beserta suratnya kepada Khosrow dari Persia.
+Banu Sahm ibn Amr ibn Husays ibn Ka'b, a Quraysh clan Ibn Ishaq lists in the Abyssinia emigration rolls. Carried on the two ships: Mahmiyya ibn al-Jaz; and among the rest of the emigrants: Abdullah ibn al-Harith the poet, Qays ibn Hudhafa, Abu Qays ibn al-Harith, Abdullah ibn Hudhafa al-Sahmi, al-Harith ibn al-Harith al-Sahmi and Ma'mar ibn al-Harith al-Sahmi — among them Abdullah ibn Hudhafa, whom the Prophet sent with his letter to Khusraw of Persia.
 
 ## For Scholars
-Banu Sahm ibn Amr ibn Husays ibn Ka'b adalah cabang Quraisy yang menurut Ibn Ishaq dalam daftar imigran Abyssinia berdasarkan garis keturunan: 'Sahm ibn Amr ibn Husays ibn Ka'b'. Di antara mereka yang membawa kedua kapal tersebut adalah Muhamiyah ibn al-Jazz'. Di antara migran lain ke Abyssinia: Abdullah ibn al-Harith sang penyair, Qays ibn Hudhafah, Abu Qays ibn al-Harith, Abdullah ibn Hudhafah al-Sahmi, al-Harith ibn al-Harith al-Sahmi, dan Mu'ammar ibn al-Harith al-Sahmi — dari klan ini adalah Abdullah ibn Hudhafah, yang dikirim Nabi beserta suratnya kepada Khosrow dari Persia.
+Banu Sahm ibn Amr ibn Husays ibn Ka'b, a Quraysh clan Ibn Ishaq lists in the Abyssinia emigration rolls by its line 'Sahm ibn Amr ibn Husays ibn Ka'b'. Carried on the two ships: Mahmiyya ibn al-Jaz. Among the rest of the Abyssinia emigrants: Abdullah ibn al-Harith the poet, Qays ibn Hudhafa, Abu Qays ibn al-Harith, Abdullah ibn Hudhafa al-Sahmi, al-Harith ibn al-Harith al-Sahmi and Ma'mar ibn al-Harith al-Sahmi — and of this clan is Abdullah ibn Hudhafa, whom the Prophet sent with his letter to Khusraw of Persia.

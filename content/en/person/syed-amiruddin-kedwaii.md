@@ -2,31 +2,30 @@
 id: person/syed-amiruddin-kedwaii
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/syed-amiruddin-kedwaii.md}
+translators: []
 ---
-# Sayed Amireddine Qaddouai
+# Syed Amir-uddin Kedwaii
 
-## Ringkasan
-Syed Amiruddin Qadwai (sekitar 1901 – 21 Agustus 1973) adalah seorang pengacara dan aktivis Pakistan dari Gerakan Pakistan, yang dikenal karena merancang bendera nasional Pakistan. Ia memulai aktivitas politiknya di Gerakan Khilafa dan ikut serta dalam penyusunan 'Rencana Pakistan' di Alikara, kemudian pindah ke Lahore pada tahun 1947, di mana ia berpraktik hukum dan belajar hukum. Ia adalah salah satu pendiri Asosiasi Ulama Pakistan. {cite:wikipedia-syed-amiruddin-kedwaii-en} {cite:wikipedia-syed-amiruddin-kedwaii-ar}
+## Summary
+Syed Amir-uddin Kedwaii (c. 1901 – 21 August 1973) was a Pakistani barrister, politician and independence activist, known for designing the national flag of Pakistan. He began his political career in the Khilafat movement, helped draft the "Pakistan Scheme" at Aligarh, migrated to Lahore in 1947, practised law and taught at the University of the Punjab's law college, and was a founding member of Jamiat Ulema-e-Pakistan. {cite:wikipedia-syed-amiruddin-kedwaii-en} {cite:wikipedia-syed-amiruddin-kedwaii-ar}
 
-## Kehidupan Awal dan Pendidikan
-Ia lahir pada tahun 1901 di Barabanki, provinsi barat laut India Britania, dan meraih gelar sarjana hukum dari Universitas Aligarh. {cite:wikipedia-syed-amiruddin-kedwaii-en} {cite:wikipedia-syed-amiruddin-kedwaii-ur}
+## Early life and education
+He was born in 1901 in Barabanki, in the North-Western Provinces of British India, and completed his LL.B. at Aligarh University. {cite:wikipedia-syed-amiruddin-kedwaii-en} {cite:wikipedia-syed-amiruddin-kedwaii-ur}
 
-## Awal mula dan karier politik
-Ia memulai karier politiknya sebagai aktivis dalam Gerakan Khilafa, menjadi anggota komitenya, dan kemudian menjadi salah satu pemimpin utamanya. Maulana Shaukat Ali menjulukinya 'Letnan Saya.' Setelah berakhirnya Gerakan Khilafah, Shaukat Ali mendirikan Servants of the Kaaba Society dan menunjuk Qudwai sebagai cabangnya di United Provinces. Pada tahun 1922, di bawah kepemimpinan Allama Raghib Ahsan, ia mendirikan All India Muslim Youth League, di mana ia menjadi sekretaris jenderalnya. Ia kemudian menjadi anggota All India Muslim Conference dan kemudian sekretarisnya. Ia bergabung dengan Muslim League pada tahun 1936 dan menjadi anggota dewannya pada tahun 1938. Ia berpartisipasi bersama rekan-rekannya di Alikara dalam merancang 'Rencana Pakistan,' yang menjadi dasar 'Keputusan Lahore' pada tahun 1940. {cite:wikipedia-syed-amiruddin-kedwaii-en}
+## Political beginnings
+He started his political career as an activist of the Khilafat movement: he was a member of the Khilafat Committee and was later made one of its chief leaders, and Maulana Shaukat Ali used to call him "My Lieutenant". After the Khilafat movement ended, Shaukat Ali founded the Khuddam-e-Ka'aba Association, of which Kedwaii was appointed president of the United Provinces branch. In 1922, under the leadership of Allama Raghib Ahsan, he created the All India Muslim Youth League, of which he was secretary-general. He then became a member of the All India Muslim Conference, and later its secretary. He joined the All-India Muslim League in 1936 and became a member of its council in 1938, and with his companions at Aligarh he drafted the "Pakistan Scheme" on the basis of which the League developed the Lahore Resolution in 1940. {cite:wikipedia-syed-amiruddin-kedwaii-en}
 
-## Desain bendera
-Qadwai diakui sebagai perancang bendera nasional Pakistan, sebuah karya yang mengabadikan namanya dalam ingatan nasional Pakistan. {cite:wikipedia-syed-amiruddin-kedwaii-en} {cite:wikipedia-syed-amiruddin-kedwaii-ar} {cite:wikipedia-syed-amiruddin-kedwaii-ur}
+## The flag
+Kedwaii is credited with designing the national flag of Pakistan, the work for which he is remembered in the country's national memory. {cite:wikipedia-syed-amiruddin-kedwaii-en} {cite:wikipedia-syed-amiruddin-kedwaii-ar} {cite:wikipedia-syed-amiruddin-kedwaii-ur}
 
-## Di Pakistan
-Qudwai bermigrasi ke Pakistan saat didirikan pada tahun 1947 dan menetap di Lahore, di mana ia menjadi anggota fakultas Fakultas Hukum Universitas Punjab dan berpraktik hukum sebagai mantan pengacara. Ia adalah salah satu anggota pendiri Pakistan Scholars Association dan berpartisipasi dalam pertemuannya sebagai wakil presiden. Artikel dalam bahasa Urdu menyebutkan bahwa sebuah perguruan tinggi kedokteran di Lahore dinamai dengan namanya, 'Amiruddin Medical College.' {cite:wikipedia-syed-amiruddin-kedwaii-en} {cite:wikipedia-syed-amiruddin-kedwaii-ur}
+## In Pakistan
+Kedwaii migrated to the Dominion of Pakistan in 1947 and settled in Lahore. He was a faculty member of the University of the Punjab's law college and practised law as a senior advocate. He was one of the founding members of Jamiat Ulema-e-Pakistan and took part in its meetings as its vice-president. The Urdu article adds that a medical college in Lahore, Amiruddin Medical College, is named after him. {cite:wikipedia-syed-amiruddin-kedwaii-en} {cite:wikipedia-syed-amiruddin-kedwaii-ur}
 
-Artikel berbahasa Inggris menceritakan bahwa hubungan spiritual awalnya menyatukan Ali Hajwiri di Lahore, dan hubungan inilah alasan ia tetap tinggal di Lahore hingga wafat; ini adalah detail religiusitas pribadi, bukan afiliasi terdaftar dengan sekolah. {cite:wikipedia-syed-amiruddin-kedwaii-en}
+The English article reports that he had a strong spiritual attachment to Data Ali Hajveri of Lahore, and that because of this attachment he remained in Lahore until his death; this is a detail of personal devotion, not a recorded school affiliation. {cite:wikipedia-syed-amiruddin-kedwaii-en}
 
-## Kematian dan Penghargaan
-Qadwai meninggal dunia di Lahore pada 21 Agustus 1973. Setelah kematiannya, pemerintah Pakistan menganugerahkan 'Medali Emas Gerakan Pakistan' kepadanya pada tahun 1991 sebagai pengakuan atas usahanya dalam Gerakan Pakistan. {cite:wikipedia-syed-amiruddin-kedwaii-en} {cite:wikipedia-syed-amiruddin-kedwaii-ar}
+## Death and honour
+He died in Lahore on 21 August 1973. In honour of his services in the Pakistan Movement, the Government of Pakistan posthumously awarded him the Pakistan Movement Gold Medal in 1991. {cite:wikipedia-syed-amiruddin-kedwaii-en} {cite:wikipedia-syed-amiruddin-kedwaii-ar}
 
-## Referensi
-- Entitas dari sumber yang didefinisikan di atas, terdaftar di `data/source/`.
-- Ulasan artikel ini harus diberi tanggal dan disebutkan sumber yang mengubah setiap insiden.
+## Sources
+- The defined source entities cited above, recorded in `data/source/`.
+- Revisions of this article must be dated, and must name the source that changed each fact.

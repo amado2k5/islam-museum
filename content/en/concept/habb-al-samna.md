@@ -2,19 +2,18 @@
 id: concept/habb-al-samna
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/habb-al-samna.md}
+translators: [ai]
 ---
 
 ## Nature
-Semak gurun setinggi sekitar satu lengan, dengan daun pucat, tidak terlalu putih, buahnya seperti lada, berlemak, dan berwarna susu. {cite:canon-ibn-sina-print-v1 p.490}
-Beberapa mengatakan itu adalah benih tanaman lain yang disebut dalam bahasa Yunani, tetapi itu tetap ditinggalkan di sini. Catatan editor menyebutnya sebagai cardamana. {cite:canon-ibn-sina-print-v1 p.490}
+A desert shrub about a cubit high, with pale leaves, not very white, whose fruit is like pepper, oily and milky. {cite:canon-ibn-sina-print-v1 p.490}
+Some say it is the seed of another plant the book names in Greek, left out here. The editor's note identifies it as kardamana. {cite:canon-ibn-sina-print-v1 p.490}
 
 ## Temperament
-Panas, dengan sedikit kelembapan. {cite:canon-ibn-sina-print-v1 p.490}
+Hot, with a little moisture. {cite:canon-ibn-sina-print-v1 p.490}
 
 ## Uses by organ
-Dekorasi: pemanasan dan percantik. {cite:canon-ibn-sina-print-v1 p.490}
-Organ pencernaan: lambat di lambung, tetapi saat dicerna, memberikan banyak nutrisi. {cite:canon-ibn-sina-print-v1 p.490}
-Sisipan berlabel, didedikasikan untuk penilaian pendiri: Excrete: meningkatkan sperma dan membangkitkan hasrat. {cite:canon-ibn-sina-print-v1 p.490}
+Adornment: it fattens and beautifies. {cite:canon-ibn-sina-print-v1 p.490}
+Organs of digestion: it is slow in the stomach, but when digested it gives much nourishment. {cite:canon-ibn-sina-print-v1 p.490}
+Labelled listing, set aside for the founder's ruling: excretory organs: it increases semen and stirs desire. {cite:canon-ibn-sina-print-v1 p.490}
 

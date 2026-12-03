@@ -2,11 +2,10 @@
 id: place/asia-minor
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/asia-minor.md}
+translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
 ---
 ## Overview
-Asia Kecil adalah bagian Asia dari Turki, yaitu Anatolia; museum mencatat titik representatifnya sekitar 39 derajat utara dan 34 derajat timur. {cite:wikidata} Halaman ini belum memuat deskripsi area yang sama dari sumber yang membaca putaran ini.
+Asia Minor is the Asian part of Turkey, that is Anatolia; the museum records a representative point for it at about 39 degrees north and 34 degrees east. {cite:wikidata} This page does not yet carry an account of the region itself from a source read for this run.
 
 ## In Nomisma
-Kosakata uang Numisma menghubungkan entri ini dengan konsep 'asia_minor, dan titik akhirnya mencatat 81 koin atau jenis mata uang yang Anda sebutkan sebagai wilayahnya, yaitu wilayah penerbitan dan bukan pembuat uang atau otoritas penerbit; 7 konsep Numisma lainnya menyebutnya sebagai istilah yang lebih luas. {cite:nomisma asia_minor}
+The Nomisma numismatic vocabulary links this entry to the concept «asia_minor», and its endpoint records 81 coins or coin types that name it as their region, that is, an area of issue and not a mint or issuing authority; 7 other Nomisma concepts name it as their broader term. {cite:nomisma asia_minor}

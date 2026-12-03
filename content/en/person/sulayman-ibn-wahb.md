@@ -2,14 +2,13 @@
 id: person/sulayman-ibn-wahb
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/sulayman-ibn-wahb.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Suleiman ibn Wahb, sekretaris dan menteri selama periode Abbasiyah, disebutkan oleh al-Mas'udi dalam Muruj al-Dhahab {cite:muruj-al-dhahab p.560}.
+Sulayman ibn Wahb, a secretary and vizier in the Abbasid period, mentioned by al-Mas'udi in Muruj al-Dhahab {cite:muruj-al-dhahab p.560}.
 
-## Dengan Turki dan Mahdi
-Ia berdiri di antara orang Turki ketika mereka tunduk pada lawan bicara setelah peringatannya. Ia mengatakan ini adalah pendapat buruk dari pihak mereka, bahwa lawan bicara telah memberikan mereka dengan lidahnya sementara niatnya berbeda, dan bahwa ia akan menyerang mereka semua serta membubarkan kumpulan mereka. Mereka meminta maaf dan datang kepada lawan bicara dengan belati tajam {cite:muruj-al-dhahab p.560}.
+## With the Turks and al-Muhtadi
+He stood up among the Turks when they submitted to al-Muhtadi after his admonitions. He said that this was a bad opinion on their part, that al-Muhtadi gave them with his tongue while his intention toward them was otherwise, and that he would come upon all of them and disperse their gathering. They sought forgiveness and came to al-Muhtadi with daggers {cite:muruj-al-dhahab p.560}.
 
-## Kematiannya
-Menurut al-Mas'udi, ia meninggal pada tahun 270 AH dan merupakan wazir terakhir para penyerbu sebelum Sa'id {cite:muruj-al-dhahab p.579}.
+## His death
+According to al-Mas'udi he died in the year 270 AH, and he was the last vizier of al-Mu'tamid before Sa'id {cite:muruj-al-dhahab p.579}.

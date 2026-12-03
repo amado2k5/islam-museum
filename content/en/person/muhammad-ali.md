@@ -2,66 +2,65 @@
 id: person/muhammad-ali
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/muhammad-ali.md}
+translators: []
 ---
-## Ringkasan
-Muhammad Ali (17 Januari 1942 – 3 Juni 2016) adalah seorang petinju dan aktivis Amerika, lahir dengan nama Cassius Marcellus Clay Jr. di Louisville, Kentucky, dan meninggal di Scottsdale, Arizona. Dijuluki "Yang Terbesar," ia secara luas dianggap sebagai petinju berat terbesar dalam sejarah dan salah satu ikon budaya global paling terkenal di abad kedua puluh. {cite:wikipedia-muhammad-ali-en}
+## Summary
+Muhammad Ali (17 January 1942 – 3 June 2016) was an American boxer and activist, born Cassius Marcellus Clay Jr. in Louisville, Kentucky, who died in Scottsdale, Arizona. Known as "the Greatest", he is widely regarded as the greatest heavyweight boxer of all time and one of the most celebrated cultural figures of the twentieth century. {cite:wikipedia-muhammad-ali-en}
 
-Ia memenangkan Kejuaraan Dunia Kelas Berat sebanyak tiga kali, pada tahun 1964, 1974, dan 1978, menjadi petinju pertama yang merebut kembali gelar linear tiga kali. Ia mengakhiri karier profesionalnya dengan rekor 61 pertarungan, meraih 56 kemenangan, termasuk 37 dengan knockout dan lima kekalahan. Pada tahun 1999, ia dinobatkan sebagai 'Sportsman of the Century' oleh majalah Sports Illustrated dan 'Sports Personality of the Century' oleh BBC. {cite:wikipedia-muhammad-ali-en} {cite:wikipedia-muhammad-ali-ar}
+He won the world heavyweight championship three times, in 1964, 1974 and 1978 — the first boxer to regain the lineal title three times — and finished his professional career with 56 wins, 37 of them by knockout, against five losses in 61 fights. In 1999 he was named Sportsman of the Century by Sports Illustrated and Sports Personality of the Century by the BBC. {cite:wikipedia-muhammad-ali-en} {cite:wikipedia-muhammad-ali-ar}
 
-Ia memeluk Islam pada awal 1960-an dengan bergabung dengan kelompok 'Nation of Islam,' lalu berpindah ke Islam Sunni pada pertengahan 1970-an. Ia menolak mendaftar dalam Perang Vietnam pada tahun 1967 karena alasan agama dan moral, dinyatakan bersalah, dicabut gelarnya, dan absen dari arena selama sekitar empat tahun di puncak kariernya, hingga Mahkamah Agung AS membatalkan vonisnya pada tahun 1971. {cite:wikipedia-muhammad-ali-en}
+He converted to Islam in the early 1960s, joining the Nation of Islam, and later moved to Sunni Islam in the mid-1970s. In 1967 he refused the draft for the Vietnam War on religious and ethical grounds, was convicted and stripped of his titles, and lost nearly four years at his athletic peak before the US Supreme Court overturned his conviction in 1971. {cite:wikipedia-muhammad-ali-en}
 
-## Kehidupan Awal dan Pendidikan
-Ia lahir dari pasangan Odessa Grady Clay dan Cassius Marcellus Clay Sr., yang merupakan pelukis papan nama dan papan iklan, sementara ibunya bekerja sebagai pekerja rumah tangga. Ayahnya adalah seorang Metodis, tetapi ibunya membesarkan Muhammad dan adik laki-lakinya Rudolf — yang kemudian dikenal sebagai Rahman Ali — dalam denominasi Baptis. {cite:wikipedia-muhammad-ali-en}
+## Early life and education
+He was born to Odessa Grady Clay and Cassius Marcellus Clay Sr., a sign and billboard painter, while his mother worked as a domestic helper. His father was a Methodist, but his mother brought up Muhammad and his younger brother Rudolph — later known as Rahaman Ali — as Baptists. {cite:wikipedia-muhammad-ali-en}
 
-Ia bersekolah di Central High School di Louisville dan menderita disleksia, yang membuat membaca dan menulis menjadi sulit. Ia tumbuh di tengah segregasi, dan ibunya mengenang bahwa ia pernah dilarang minum air di sebuah toko karena warna kulitnya, yang sangat memengaruhinya, begitu juga dengan pembunuhan anak laki-laki Emmett Till pada tahun 1955. {cite:wikipedia-muhammad-ali-en}
+He attended Central High School in Louisville and was dyslexic, which made reading and writing difficult. He grew up under racial segregation; his mother recalled that being refused a drink of water at a store because of his race affected him deeply, as did the 1955 murder of Emmett Till. {cite:wikipedia-muhammad-ali-en}
 
-## Awal mula dalam tinju
-Ia masuk tinju secara kebetulan pada usia dua belas tahun: motornya dicuri, sehingga ia mengeluh kepada polisi dan pelatih tinju Joe E. Martin, yang menyarankan agar ia belajar tinju terlebih dahulu, kemudian berlatih di bawah bimbingan Fred Stoner, yang mengasah gaya, kekuatan, dan daya tahannya. {cite:wikipedia-muhammad-ali-en} {cite:wikipedia-muhammad-ali-ar}
+## Beginnings in boxing
+He came to boxing by chance at the age of twelve: after his bicycle was stolen, Louisville police officer and boxing coach Joe E. Martin told the furious boy he had better learn to box first, and he went on to train under Fred Stoner, whom he credited with moulding his style, stamina and system. {cite:wikipedia-muhammad-ali-en} {cite:wikipedia-muhammad-ali-ar}
 
-Pada usia delapan belas tahun, ia memenangkan enam gelar Kentucky Gold Gloves, dua Gold Gloves nasional, dan dua National Amateur Athletes Association, kemudian meraih medali emas di kategori kelas berat ringan di Olimpiade Musim Panas Roma tahun 1960, dengan rekor 100 kemenangan dan delapan kekalahan di kategori amatir. {cite:wikipedia-muhammad-ali-en} {cite:wikipedia-muhammad-ali-ar}
+Before he turned eighteen he had won six Kentucky Golden Gloves titles, two national Golden Gloves titles and two Amateur Athletic Union national titles, and he took the light-heavyweight gold medal at the 1960 Rome Olympics, ending his amateur career with a record of 100 wins and eight losses. {cite:wikipedia-muhammad-ali-en} {cite:wikipedia-muhammad-ali-ar}
 
-## Karier profesional dan gelar
-Ia menjadi profesional pada Oktober 1960, memenangkan pertandingan pertamanya pada 29 Oktober melawan Tony Hunseker, lalu pada akhir 1963, ia mencatat 19 kemenangan tanpa kalah, termasuk 15 kemenangan dengan knockout. Sejak 1960, ia dilatih oleh Angelo Dunde. {cite:wikipedia-muhammad-ali-en}
+## Professional career and titles
+He turned professional in October 1960, winning his debut on 29 October against Tunney Hunsaker, and by the end of 1963 he stood at 19 wins without a loss, 15 of them by knockout; from 1960 his trainer was Angelo Dundee. {cite:wikipedia-muhammad-ali-en}
 
-Pada 25 Februari 1964, ia membuat kejutan besar dengan mengalahkan juara dunia Sonny Liston — kandidat terlemah dengan selisih 8 banding 1 — dan dinobatkan sebagai juara dunia kelas berat pada usia dua puluh dua tahun. Pada tahun itu, ia meninggalkan nama lahirnya, menggambarkannya sebagai "nama budak," dan secara resmi mengambil nama Muhammad Ali. Dalam pertandingan ulang tahun 1965, ia mengalahkan Liston dengan KO di ronde pertama dengan pukulan yang dikenal sebagai "fake punch." {cite:wikipedia-muhammad-ali-en} {cite:wikipedia-muhammad-ali-ar}
+On 25 February 1964, an 8-to-1 underdog, he defeated the champion Sonny Liston in a major upset and became world heavyweight champion at twenty-two. That year he denounced his birth name as a "slave name" and formally took the name Muhammad Ali; in the 1965 rematch he knocked Liston out in the first round with the famous "phantom punch". {cite:wikipedia-muhammad-ali-en} {cite:wikipedia-muhammad-ali-ar}
 
-## Penolakan untuk mendaftar dan ketidakhadiran di arena
-Pada tahun 1967, ia menolak mendaftar di militer, dengan alasan keyakinan agama dan keberatan moralnya terhadap Perang Vietnam. Ia dinyatakan bersalah karena penghindaran wajib militer dan dicabut gelar serta lisensinya, tetapi tetap berada di luar penjara selama banding hingga Mahkamah Agung membatalkan vonisnya pada tahun 1971. Ia absen bertinju selama sekitar empat tahun, di mana ia kehilangan puncak performa atletiknya, dan sikapnya menjadikannya simbol generasi kontra budaya tahun 1960-an serta tokoh penting dalam kebanggaan rasial Afrika-Amerika selama gerakan hak sipil. {cite:wikipedia-muhammad-ali-en}
+## Refusing the draft, and the lost years
+In 1967 Ali refused to be drafted into the military, citing his religious beliefs and ethical opposition to the Vietnam War. He was found guilty of draft evasion and stripped of his boxing titles and licence, but stayed out of prison while he appealed, until the Supreme Court overturned his conviction in 1971. He did not fight for nearly four years and lost a period of peak performance. His stance made him an icon of the 1960s counterculture and a high-profile figure of racial pride for African Americans during the civil rights movement. {cite:wikipedia-muhammad-ali-en}
 
-## Kembali dan pertarungan paling terkenal
-Ia kembali ke ring, dan pada Maret 1971 bertarung melawan Joe Frazier dalam 'Fight of the Century'—acara tinju terbesar hingga saat itu—namun kalah, menandai kekalahan pertama dalam kariernya. Pada tahun 1974, ia merebut kembali gelar dunia dengan mengalahkan George Foreman dalam pertandingan terkenal yang dikenal sebagai 'The Rumble in the Jungle,' tetap menjadi juara tak terbantahkan dari 1974 hingga 1978, dan bertemu Frazier untuk ketiga kalinya dalam pertandingan 'Thrilla in Manila'. {cite:wikipedia-muhammad-ali-en}
+## The comeback and the famous fights
+Returning to the ring, he lost the "Fight of the Century" to Joe Frazier in March 1971 — then the biggest boxing event ever staged, and his first defeat. In 1974 he regained the world title by defeating George Foreman in "The Rumble in the Jungle", held the undisputed championship from 1974 to 1978, and met Frazier a third time in the "Thrilla in Manila". {cite:wikipedia-muhammad-ali-en}
 
-Pada September 1976, ia menang dengan keputusan kontroversial atas Ken Norton di Yankee Stadium, setelah itu ia mengumumkan pensiun dari tinju untuk mendedikasikan diri pada praktik agamanya, setelah tahun sebelumnya telah memeluk Islam Sunni akibat perselisihan dengan 'Nation of Islam.' Pada tahun 1978, ia kehilangan gelar tersebut kepada Leon Spinks dan merebutnya kembali di tahun yang sama, menjadi petinju pertama yang memenangkan Kejuaraan Dunia Kelas Berat sebanyak tiga kali. Ia kemudian keluar dari masa pensiun, pensiun pada tahun 1980 dan 1981, kalah, dan pensiun secara permanen pada tahun 1981 pada usia tiga puluh sembilan tahun. {cite:wikipedia-muhammad-ali-en} {cite:wikipedia-muhammad-ali-ar}
+In September 1976 he beat Ken Norton by a controversial decision at Yankee Stadium and announced his retirement to practise his faith, having converted to Sunni Islam the previous year after falling out with the Nation of Islam. In 1978 he lost the title to Leon Spinks and regained it from him later the same year, becoming the first man to win the heavyweight championship three times. Comebacks in 1980 and 1981 ended in defeat, and he retired for good in 1981, aged thirty-nine. {cite:wikipedia-muhammad-ali-en} {cite:wikipedia-muhammad-ali-ar}
 
-## Iman
-Muhammad Ali bergabung dengan 'Nation of Islam' yang dipimpin oleh Elijah Muhammad pada awal 1960-an, dan namanya saat itu dikaitkan dengan Malcolm X, yang merupakan salah satu pengaruh terdekatnya sebelum perpisahan mereka. Setelah Elijah Muhammad meninggal pada tahun 1975, putranya Warituddin Muhammad mengambil alih kepemimpinan kelompok tersebut dan memimpin para pengikutnya ke Islam Sunni. Dalam otobiografinya yang kemudian, Ali mengaitkan konversinya ke Islam Sunni arus utama pada kepemimpinan Warith al-Din. Situs web Islamic City menyebutkan bahwa ia meninggalkan 'Umma al-Islam' pada tahun 1975 dan menjadi bagian dari Islam Sunni, melaksanakan ibadah Haji pada tahun 1989. {cite:wikipedia-muhammad-ali-en} {cite:islamicity-muhammad-ali}
+## Faith
+Ali joined Elijah Muhammad's Nation of Islam in the early 1960s; in that period Malcolm X was among his closest influences before the two parted. After Elijah Muhammad's death in 1975, his son Warith Deen Muhammad led the movement's followers into Sunni Islam, and in his later autobiography Ali attributed his own conversion to mainstream Sunni Islam to Warith Deen's leadership. IslamiCity likewise records that he left the Nation of Islam in 1975 and became part of Sunni Islam, and that he performed the Hajj in 1989. {cite:wikipedia-muhammad-ali-en} {cite:islamicity-muhammad-ali}
 
-Di tahun-tahun terakhirnya, ia mulai tertarik pada Sufisme dan menyebutkannya dalam otobiografinya 'The Soul of a Butterfly,' yang ditulis bersama oleh putrinya, Hanaa Yasmin Ali, dan menyatakan bahwa ia tertarik pada Sufisme setelah membaca kitab-kitab Sufi karya Inaya Khan. {cite:wikipedia-muhammad-ali-en}
+In later life he developed an interest in Sufism, referenced in his autobiography The Soul of a Butterfly, co-authored with his daughter Hana Yasmeen Ali, who said he was attracted to Sufism after reading the books of Inayat Khan. {cite:wikipedia-muhammad-ali-en}
 
-## Hubungan
-Adik laki-lakinya, Rudolph Clay, yang dikenal sebagai Rahman Ali, juga merupakan petinju dan teman setia. Ia berlatih di awal kariernya di bawah petinju veteran Archie Moore dan kemudian mengalahkannya dalam pertandingan pada tahun 1962 setelah Angelo Dundee menjadi pelatih utamanya. Hubungannya dengan Malcolm X dan gerakan hak-hak sipil merupakan salah satu hubungan masyarakat paling menonjolnya pada tahun 1960-an. Hingga kini belum ada catatan independen tentang semua tokoh ini di museum, namun mereka disebutkan di sini dalam teks tanpa tautan. {cite:wikipedia-muhammad-ali-en}
+## Relationships
+His younger brother Rudolph Clay, known as Rahaman Ali, was himself a boxer and a constant companion. As a young professional he was trained by the veteran Archie Moore, whom he then defeated in a 1962 bout after Angelo Dundee had become his trainer. His association with Malcolm X and the civil rights movement were among his defining public relationships of the 1960s. The museum does not yet hold separate records for all of these people, so they are named here in the text without links. {cite:wikipedia-muhammad-ali-en}
 
-## Posisi dan Kritik
-Bagian ini harus dibaca sebagai presentasi berbagai posisi yang dikutip dari sumber, bukan sebagai penilaian oleh museum.
+## Positions and criticism
+This section sets out different positions as reported in the sources. It is not a verdict by the museum.
 
-Pada tahun-tahun awalnya, Muhammad Ali adalah sosok yang kontroversial dan memecah belah: ia dihukum dan difitnah secara terbuka karena menolak untuk mendaftar militer, dan para pendukungnya menganggapnya sebagai simbol hati nurani dan martabat, sementara para pengkritiknya melihat penolakannya untuk bertugas sebagai pelanggaran kewajiban, dan seiring waktu ia menjadi ikon budaya global yang sangat dihormati. {cite:wikipedia-muhammad-ali-en}
+Ali was a controversial and polarising figure in his early career: he was arrested and publicly vilified for refusing conscription, and supporters saw him as a symbol of conscience and dignity while critics held that he had failed a civic duty. Over time he became a globally respected cultural icon. {cite:wikipedia-muhammad-ali-en}
 
-Di antara cerita yang kami sebarkan meliputi: otobiografinya (1975) di mana ia melemparkan medali emas Olimpiadenya ke Sungai Ohio setelah ditolak melayani di restoran "khusus kulit putih". Kemudian, beberapa temannya meragukannya. Biografernya menyebutkan bahwa ia kehilangan medali itu setahun setelah memenangkannya, dan ia menerima medali pengganti di Olimpiade Atlanta tahun 1996, di mana ia menyalakan api Olimpiade. {cite:wikipedia-muhammad-ali-en}
+One of his best-known stories is also disputed: in his 1975 autobiography he recalled throwing his Olympic gold medal into the Ohio River after being refused service at a whites-only restaurant, but several of his friends denied the story, and his biographer Thomas Hauser concluded that he lost the medal a year after winning it. He received a replacement medal at the 1996 Atlanta Olympics, where he lit the flame to open the Games. {cite:wikipedia-muhammad-ali-en}
 
-## Publikasi dan Karya Lain
-Ia bekerja sebagai artis pertunjukan dan merilis dua album: "I Am the Greatest!" (1963) dan "The Adventures of Ali and His Gang Against Mr. Tooth Decay" (1976), keduanya dinominasikan untuk Grammy Awards, dan ia juga menerbitkan dua autobiografi, salah satunya adalah "Butterfly Spirit," serta tampil sebagai aktor dan penulis. {cite:wikipedia-muhammad-ali-en}
+## Other works
+He performed as a spoken-word artist and released two studio albums, I Am the Greatest! (1963) and The Adventures of Ali and His Gang vs. Mr. Tooth Decay (1976), both Grammy-nominated, and he published two autobiographies, among them The Soul of a Butterfly, and worked as an actor and writer. {cite:wikipedia-muhammad-ali-en}
 
 ## Personal life
-Muhammad Ali menikah empat kali dan memiliki sembilan anak, termasuk petinju Layla Ali. Museum tidak akan menerbitkan rincian keluarga selain yang diperlukan untuk memahami karyanya. {cite:wikipedia-muhammad-ali-en}
+Ali was married four times and had nine children, among them the boxer Laila Ali. This museum does not publish family details beyond what is needed to understand his work. {cite:wikipedia-muhammad-ali-en}
 
-## Dampak dan Penghargaan
-Ia diangkat sebagai Utusan Perdamaian di Perserikatan Bangsa-Bangsa, menerima Medali Kebebasan Presiden pada tahun 2005, dilantik ke dalam hall of fame tinju, dan fasilitas seperti Muhammad Ali Center, Muhammad Ali Street, dan Bandara Internasional Louisville dinamai menurut namanya. {cite:wikipedia-muhammad-ali-en}
+## Legacy and honours
+He travelled widely as a United Nations Messenger of Peace, received the Presidential Medal of Freedom in 2005, and was inducted into boxing halls of fame; the Muhammad Ali Center, Muhammad Ali Boulevard and Louisville's Muhammad Ali International Airport bear his name. {cite:wikipedia-muhammad-ali-en}
 
 ## Death
-Pada tahun 1984, Muhammad Ali mengumumkan diagnosis sindrom Parkinson, dan dokter berbeda pendapat mengenai proporsi sindrom itu terhadap cedera tinju. Pada 2 Juni 2016, ia dipindahkan ke rumah sakit di Scottsdale karena mengalami penyakit pernapasan yang memburuk dan ia meninggal keesokan harinya pada usia 74 tahun akibat syok septik. Ia dimakamkan di Pemakaman Cave Hill di Louisville. {cite:wikipedia-muhammad-ali-en} {cite:wikipedia-muhammad-ali-ar}
+In 1984 Ali made public his diagnosis of Parkinson's syndrome, which some reports attributed to boxing injuries, though he and his physicians disputed the link. He was hospitalised in Scottsdale, Arizona, on 2 June 2016 with a respiratory illness; his condition worsened and he died the following day, aged seventy-four, of septic shock. He was buried at Cave Hill Cemetery in Louisville. {cite:wikipedia-muhammad-ali-en} {cite:wikipedia-muhammad-ali-ar}
 
-## Referensi
-- Sumber-sumber yang disebutkan di atas, yang tercatat dalam `data/source/`.
-- Terjemahan dan penyuntingan selanjutnya dari artikel memerlukan tinjauan berkala dengan tanggal pembaruan yang jelas.
+## Sources
+- The defined source entities cited above, recorded in `data/source/`.
+- Revisions of this article must be dated, and must name the source that changed each fact.

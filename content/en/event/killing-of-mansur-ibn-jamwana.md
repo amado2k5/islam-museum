@@ -2,16 +2,15 @@
 id: event/killing-of-mansur-ibn-jamwana
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/killing-of-mansur-ibn-jamwana.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Al-Baldhuri menceritakan bahwa Khalifah [[person/al-mansur|Al, Mansur]] Pembunuhan [[person/mansur-ibn-jamwana|Mansour bin Juwana]] Di [[place/raqqa|Raqqa]] Pada tahun 141 H, Kastil Mansur dinamai menurut namanya. {cite:futuh-buldan-maarif-1407}
+Al-Baladhuri relates that the caliph [[person/al-mansur|al-Mansur]] killed [[person/mansur-ibn-jamwana|Mansur ibn Jamwana]] at [[place/raqqa|Raqqa]] in 141 AH, and the fortress of Mansur is named after him. {cite:futuh-buldan-maarif-1407}
 
-## Mansour bin Juwana
-Ia berasal dari suku Qais dan bertanggung jawab membangun serta memelihara benteng, tinggal di sana selama era Marwan dengan pasukan besar. Ia berada di atas rakyat Edessa ketika mereka menolak pada awal dinasti, dan Al-Mansur mengepung mereka; ia melarikan diri dan diberikan jalan aman. Ketika Abdullah ibn Ali Al-Mansur digulingkan, ia mengangkatnya sebagai kepala polisi. {cite:futuh-buldan-maarif-1407}
+## Mansur ibn Jamwana
+He was of the Qays, and was in charge of building and maintaining the fortress, and he stayed in it in the days of Marwan with a large force. He was over the people of Edessa when they refused at the start of the dynasty, and al-Mansur besieged them; he fled, and was then granted safe conduct. When Abd Allah ibn Ali deposed al-Mansur, he appointed him over his police. {cite:futuh-buldan-maarif-1407}
 
-## Pembunuhan
-Setelah Abdullah melarikan diri ke Basra, Mansur menghilang; ia kemudian ditemukan dan dibawa ke Al-Mansur, yang membunuhnya di Raqqa. Dalam catatan lain, surat-surat ditemukan kepada orang Bizantium bersamanya, dan Al-Mansur memukul lehernya. {cite:futuh-buldan-maarif-1407}
+## The killing
+After Abd Allah fled to Basra, Mansur went into hiding; then he was found and brought to al-Mansur, who killed him at Raqqa. In another account letters to the Byzantines were found with him, and al-Mansur struck his neck. {cite:futuh-buldan-maarif-1407}
 
-Menurut al-Balduri, al-Rashid membangun dan merangkul benteng Mansur selama masa kekhalifahan al-Mahdi. {cite:futuh-buldan-maarif-1407}
+According to al-Baladhuri, al-Rashid built the fortress of Mansur and garrisoned it in the caliphate of al-Mahdi. {cite:futuh-buldan-maarif-1407}

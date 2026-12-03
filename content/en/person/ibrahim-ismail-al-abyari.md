@@ -2,11 +2,10 @@
 id: person/ibrahim-ismail-al-abyari
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibrahim-ismail-al-abyari.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
-## Ringkasan
-Ibrahim Ismail Al-Abiyari (1320–1414 H / 1902–1994 M) adalah seorang editor dan penulis Mesir, lahir di Tanta. Ia bekerja dalam penyuntingan buku-buku tentang sastra dan warisan. {cite:mawsuat-a3lam-ulama-adaba p.225-227}
+## Overview
+Ibrahim Isma'il al-Abyari (1320–1414 AH / 1902–1994 CE), an Egyptian editor and author, born in Tanta. He worked on editing books of literature and the heritage. {cite:mawsuat-a3lam-ulama-adaba p.225-227}
 
-Judul buku yang ia dapatkan belum tercatat dalam data. Sumber tambahan diperlukan.
+The titles of the books he edited are not yet recorded in the data. It needs an additional source.

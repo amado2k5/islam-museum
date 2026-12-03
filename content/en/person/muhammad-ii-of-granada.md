@@ -2,18 +2,17 @@
 id: person/muhammad-ii-of-granada
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/muhammad-ii-of-granada.md}
+translators: []
 ---
 
 ## Summary
 
-Muhammad II Sang Ahli Hukum (sekitar 1235 – 8 April 1302) adalah pangeran Nasrid kedua di Granada, putra dari pendiri negara, Muhammad I, dan penerusnya. {cite:wikipedia-muhammad-ii-of-granada-en} {cite:wikipedia-muhammad-ii-of-granada-ar} Selama pemerintahannya, dari tahun 1273 hingga 1302, perbatasan Emirat Nasrid ditetapkan di bawah tekanan dari Kastilia dan Maroko Marinid, sehingga kedua pihak bersesambungan dan membentuk aliansi dengan mereka secara bergantian. {cite:wikipedia-muhammad-ii-of-granada-en}
+Muhammad II al-Faqih (c. 1235 - 8 April 1302) was the second Nasrid emir of Granada, the son and successor of the dynasty's founder, Muhammad I. {cite:wikipedia-muhammad-ii-of-granada-en} {cite:wikipedia-muhammad-ii-of-granada-ar} His reign, from 1273 to 1302, fixed the frontiers of the Nasrid emirate under pressure from Castile and from Marinid Morocco, between which he alternated war and alliance. {cite:wikipedia-muhammad-ii-of-granada-en}
 
-## Gelar ahli hukum
+## The epithet al-Faqih
 
-Artikel berbahasa Arab mengatakan ia dijuluki 'sang ahli hukum' karena kesalehan dan kesalehannya, sementara artikel berbahasa Inggris membenarkan gelarnya dengan ketenarannya sebagai sarjana hukum Islam, ajarannya, dan hubungannya dengan iman, keadilan, dan aturan agama. {cite:wikipedia-muhammad-ii-of-granada-ar} {cite:wikipedia-muhammad-ii-of-granada-en} Kedua teks tidak menyebutkan aliran yurisprudensi sang pangeran sendiri, dan Malikis dari peradilan Nasrid Granada tidak merujuk pada konteks negaranya, bukan sebagai kesaksian melawan pria tersebut; oleh karena itu, catatan agamanya tidak diketahui, meskipun konteks itu sepenuhnya terbukti. {cite:wikipedia-muhammad-ii-of-granada-en} {cite:wikipedia-muhammad-ii-of-granada-ar}
+The Arabic article says he was surnamed al-Faqih, 'the jurist', for his piety and religiosity, while the English article explains the epithet by his reputation as a canon lawyer, by his education, and by his association with religious faith, justice and legal norms. {cite:wikipedia-muhammad-ii-of-granada-ar} {cite:wikipedia-muhammad-ii-of-granada-en} Neither text names a legal school for the emir himself, and the Maliki character of Nasrid Granada's courts is the context of his state, not an attestation for the man; his faith is therefore recorded as unknown, with that context stated in full. {cite:wikipedia-muhammad-ii-of-granada-en} {cite:wikipedia-muhammad-ii-of-granada-ar}
 
 ## Birth and death
 
-Kedua artikel tersebut mencatat tanggal kelahirannya pada tahun 633 H, satu tahun antara 1235 dan 1236: artikel Inggris mencatat sekitar 1235 dan Arab mencatat 1236, dan Arab menempatkan kelahirannya di wilayah Granada. {cite:wikipedia-muhammad-ii-of-granada-en} {cite:wikipedia-muhammad-ii-of-granada-ar} Ia meninggal pada 8 April 1302 H, yang menurut artikel Inggris setara dengan 8 Sha'ban 701 H; namun, kabar bahwa putra dan penerusnya Muhammad III menunjuknya tetap menjadi tuduhan yang belum dibuktikan oleh teks-teks tersebut. {cite:wikipedia-muhammad-ii-of-granada-en} {cite:wikidata-muhammad-ii-of-granada}
+Both articles date his birth to 633 AH, which fell across 1235 and 1236: the English lead gives c. 1235, the Arabic article 1236, and the Arabic article places his birth in the Granada region. {cite:wikipedia-muhammad-ii-of-granada-en} {cite:wikipedia-muhammad-ii-of-granada-ar} He died on 8 April 1302, which the English article equates with 8 Shaban 701 AH; the report that his son and successor Muhammad III poisoned him is recorded as an allegation the texts do not confirm. {cite:wikipedia-muhammad-ii-of-granada-en} {cite:wikidata-muhammad-ii-of-granada}

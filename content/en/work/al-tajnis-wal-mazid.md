@@ -2,17 +2,17 @@
 id: work/al-tajnis-wal-mazid
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/al-tajnis-wal-mazid.md}
+translators: []
+provenance: { generated_by: "Claude Code (OCR-harvest worker D)", model: claude-opus-5-5, run: ocr-harvest-2026-11-04, source: "hidaya-bakdash-v1 p. 26; translated from the Arabic page" }
 ---
-## Ringkasan
+## Summary
 
-"Naturalisasi dan lainnya, dan ini untuk orang-orang fatwa bukan keras kepala" - Buku Fatwa tentang [[group/hanafi-madhhab|Sekolah Hanafi]] Ke [[person/burhan-al-din-al-marghinani|Al-Marghinani]], khususnya untuk isu-isu di mana para ahli hukum Hanafi kemudian menyatakan pendapat mereka dan mengambil putusan, yang tidak secara eksplisit dinyatakan oleh para sarjana sebelumnya. {cite:hidaya-bakdash-v1 p.26} Penulis mengatakan dalam pengantarnya bahwa buku ini "bertujuan untuk memperjelas apa yang disimpulkan oleh para sarjana kemudian, dan yang tidak secara eksplisit dinyatakan oleh para sarjana sebelumnya, kecuali apa yang menyimpang dari mereka dalam narasi." {cite:hidaya-bakdash-v1 p.26}
+Al-Tajnis wa-l-Mazid ("and it is no stubborn book for those who give fatwa") is a fatwa book of the [[group/hanafi-madhhab|Hanafi school]] by [[person/burhan-al-din-al-marghinani|al-Marghinani]], devoted to questions on which the later Hanafi jurists gave their views and derived rulings that the early masters had not stated. {cite:hidaya-bakdash-v1 p.26} The author says in its preface that the book is "to set out what the later jurists derived and the early ones did not state, except what was missed from them in transmission". {cite:hidaya-bakdash-v1 p.26}
 
-## Hubungannya dengan peti martir
+## Its link with al-Sadr al-Shahid
 
-Peneliti bimbingan menyebutkan bahwa pekerjaan Al-Marghinani menyelesaikan apa yang telah dimulai oleh sheikh-nya [[person/umar-ibn-abd-al-aziz-sadr-al-shahid|Syuhada Sadr Omar bin Abdulaziz]] (wafat 536 H), yang mulai mengumpulkan edisi-edisi ini dari buku-buku para sarjana kemudian dan meninggal sebelum menyelesaikannya, seperti dalam pengantar Tarnas, dan Al-Marghinani menyebutkan sumber-sumbernya dalam pengantarnya. {cite:hidaya-bakdash-v1 p.26}
+Al-Hidaya's editor notes that al-Marghinani's work in it completes what his teacher [[person/umar-ibn-abd-al-aziz-sadr-al-shahid|al-Sadr al-Shahid Umar ibn Abd al-Aziz]] (d. 536 AH) began, collecting these questions from the later jurists' books before he died, as the preface of al-Tajnis says, and that al-Marghinani lists his sources in the preface. {cite:hidaya-bakdash-v1 p.26}
 
-## Investigasi
+## Edition
 
-Editor menyebutkan di tempat lain bahwa Dr. Muhammad Amin Makki mengedit sebagian dari buku tersebut, dari awal hingga akhir buku tentang Haji, dalam tesis master yang dicetak dalam dua volume. {cite:hidaya-bakdash-v1 p.15}
+The editor notes elsewhere that Dr Muhammad Amin Makki edited a portion of it, from the beginning to the end of the Book of Pilgrimage, as a master's thesis printed in two volumes. {cite:hidaya-bakdash-v1 p.15}

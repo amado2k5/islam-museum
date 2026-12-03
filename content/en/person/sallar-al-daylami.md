@@ -2,10 +2,9 @@
 id: person/sallar-al-daylami
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/sallar-al-daylami.md}
+translators: ["Devin (SWE-2 Medium), draft translation"]
 ---
-## Ringkasan
-Hamza ibn Abdul Aziz al-Daylami al-Tabaristani, Abu Ya'la, dijuluki Salar atau Salar: seorang ahli hukum Imami yang tinggal di Baghdad dan meninggal di desa Khosrowshah, salah satu desa di Tabriz, pada tahun 463 H (1071 M). {cite:al-aalam v.2 p.277}
+## Overview
+Hamza ibn Abd al-Aziz al-Daylami al-Tabaristani, Abu Ya'la, nicknamed Sallar or Salar, was an Imami jurist who lived at Baghdad and died at the village of Khosrowshah near Tabriz in 463 AH (1071 CE). {cite:al-aalam v.2 p.277}
 
-Ia menulis 'Al-Abwab wa al-Fusul' dalam bidang hukum, dan 'Al-Maratha al-Alawi fi al-Ahkam al-Nabawiyyah.' {cite:al-aalam v.2 p.277}
+He wrote al-Abwab wa-l-Fusul on fiqh and al-Marasim al-'Alawiyya fi-l-Ahkam al-Nabawiyya. {cite:al-aalam v.2 p.277}

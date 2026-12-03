@@ -2,13 +2,12 @@
 id: person/henry-ford
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/henry-ford.md}
+translators: ["Devin (SWE-2 High)"]
 ---
-## Ringkasan
-Tariq Al-Suwaidan memperkenalkan Henry Ford sebagai pelopor revolusi lini perakitan pada tahun 1908, berdasarkan prinsip tersebut [[concept/taqsim-al-amal|Pembagian Pekerjaan]], sehingga memicu revolusi besar di dunia industri {cite:assabile-tareq-al-suwaidan administrative-processus-abilities/ep01 00:25:00}.
+## Summary
+Tareq al-Suwaidan presents Henry Ford as the man behind the 1908 assembly-line revolution, built on the principle of [[concept/taqsim-al-amal|division of labour]], which produced a great revolution in industry {cite:assabile-tareq-al-suwaidan administrative-processus-abilities/ep01 00:25:00}.
 
-## Jalur perakitan
-Al-Suwaidan menceritakan bahwa mobil sedang dipasang sementara pekerja bergerak mengelilingi rangka tetap, sehingga Ford menciptakan garis bergerak di mana rangka bergerak, dengan pekerja di kedua sisi menambahkan bagian hingga mobil selesai {cite:assabile-tareq-al-suwaidan administrative-processus-abilities/ep01 00:25:30}.
-Ia mengatakan jalur ini memakan waktu sekitar dua hari untuk menyelesaikan mobil, dan sekitar delapan belas ribu orang berpartisipasi dalam pembuatan satu mobil ⁦(needs_source: رقمان من حديث المحاضر، لم يُتحقق منهما)⁩ {cite:assabile-tareq-al-suwaidan administrative-processus-abilities/ep01 00:27:00}.
-Perlu disebutkan bahwa 60 hingga 70 persen produksi mobil saat ini dilakukan oleh robot, bukan manusia. (needs_source) {cite:assabile-tareq-al-suwaidan administrative-processus-abilities/ep01 00:26:30}.
+## The assembly line
+Al-Suwaidan recounts that cars used to be assembled by workers moving around a fixed chassis; Ford invented a moving line on which the chassis travels while workers on either side each add a part until the car is complete {cite:assabile-tareq-al-suwaidan administrative-processus-abilities/ep01 00:25:30}.
+He says the line takes about two days to complete a car, and that some eighteen thousand people take part in making a single car (needs_source: the figures are the speaker's, unchecked) {cite:assabile-tareq-al-suwaidan administrative-processus-abilities/ep01 00:27:00}.
+He adds that 60 to 70 per cent of car manufacturing is now done by robots rather than people (needs_source) {cite:assabile-tareq-al-suwaidan administrative-processus-abilities/ep01 00:26:30}.

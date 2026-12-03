@@ -2,11 +2,10 @@
 id: concept/zij-sabi-parallax-split-into-longitude-and-latitude
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/zij-sabi-parallax-split-into-longitude-and-latitude.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Liner membagi paralaks dalam lingkaran elevasi menjadi dua sudut: sudut bujur dan sudut lintang. Ia mengambil tali masing-masing, mengalikannya dengan perbedaan teoretis, dan membaginya dengan enam puluh, memberikan penampang yang menunjukkan pandangan berdasarkan bujur dan selisih lintang. {cite:zij-sabi-nallino-byblion p.119}.
+## Summary
+Al-Battani divides the parallax in the altitude circle into two angles, the angle of longitude and the angle of latitude. He takes the chord of each, multiplies it by the parallax and divides by sixty, which gives the parallax in longitude and the parallax in latitude. {cite:zij-sabi-nallino-byblion p.119}.
 
-## Setiap perbedaan pendapat diterapkan
-Ia mengatakan bahwa perbedaan panjang ditambahkan atau diambil dari posisi bulan tergantung apakah jarak dari ascendant kurang atau lebih dari sembilan puluh derajat; di lintang, posisi bulan relatif terhadap titik puncak menentukan arah. {cite:zij-sabi-nallino-byblion p.121}.
+## Which parallax is applied
+He says the parallax in longitude is added to or taken from the Moon's place depending on whether its distance from the ascendant is less or more than ninety degrees; in latitude the Moon's position relative to the zenith point decides the direction. {cite:zij-sabi-nallino-byblion p.121}.

@@ -2,25 +2,24 @@
 id: person/mahmoud-ahmadinejad
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/mahmoud-ahmadinejad.md}
+translators: []
 ---
 # Mahmoud Ahmadinejad
 
-Mahmoud Ahmadinejad (lahir 28 Oktober 1956, lahir dengan nama Mahmoud Sabbaghian) adalah seorang politikus dan insinyur Iran, Presiden Iran dari 3 Agustus 2005 hingga 3 Agustus 2013, menggantikan Mohammad Khatami, dan sebelumnya menjabat sebagai walikota Teheran (2003–2005). Kotak artikel ini mencantumkan agamanya sebagai "Islam (Syiah Dua Belas)" dan medan kematian kosong. {cite:wikipedia-ahmadinejad-ar} {cite:wikipedia-ahmadinejad-en}
+Mahmoud Ahmadinejad (born 28 October 1956) is an Iranian politician and engineer who served as president of Iran from 3 August 2005 to 3 August 2013, succeeding Mohammad Khatami. Born Mahmoud Sabbaghian at Aradan, he was mayor of Tehran from 2003 to 2005 before his two presidential terms. {cite:wikipedia-ahmadinejad-en} {cite:wikipedia-ahmadinejad-fa}
 
-## Kehidupan dan Karier Awal
+## Early life and career
 
-Ia lahir di Aradan, Provinsi Semnan, dari keluarga sederhana, belajar teknik sipil, dan naik jabatan di provinsi hingga menjadi dekan di Teheran, dari mana kampanye presiden populisnya dimulai pada tahun 2005 dan 2009. Dana Inggris dan Persia sepakat bahwa Khatami adalah pendahulunya dan Hassan Rouhani sebagai penerus. {cite:wikipedia-ahmadinejad-en} {cite:wikipedia-ahmadinejad-fa}
+The son of a grocer and barber in the village of Aradan, he studied civil engineering at the Iran University of Science and Technology, served in the war years, and rose through provincial governorships to the Tehran mayoralty, from which his populist presidential campaigns of 2005 and 2009 were launched. The English and Persian infoboxes both name Khatami as his predecessor and Hassan Rouhani as his successor. {cite:wikipedia-ahmadinejad-en} {cite:wikipedia-ahmadinejad-fa}
 
-## Laporan pembunuhannya pada tahun 2026
+## The 2026 reports of his death
 
-Pada hari pertama perang Iran-Irak 2026, rumahnya di lingkungan Narmak, Teheran, diserang dan tiga pengawalnya tewas. Awalnya, beredar rumor bahwa ia tewas dalam serangan udara, namun laporan kemudian membantah hal itu dan artikel berbahasa Inggris memperlakukannya masih hidup. Adapun artikel Urdu, yang dibekukan setelah ditinjau pada 1 Maret 2026, masih menempati tanggal 28 Februari 2026—yang merupakan laporan salah awal yang belum diperbaiki dalam versi tersebut—sementara kotak Arab meninggalkan dua lapangan kematian kosong dan tidak membawa nilai kematian Wikidata. Oleh karena itu, kotak tersebut direkam hidup dan mendokumentasikan laporan palsu tersebut, bukan dibuang secara diam-diam. {cite:wikipedia-ahmadinejad-en} {cite:wikipedia-ahmadinejad-ur} {cite:wikipedia-ahmadinejad-ar} {cite:wikidata-ahmadinejad}
+On the first day of the 2026 Iran war his house in Narmak, Tehran, was struck and three of his bodyguards were killed; he was originally reported killed in the strikes, but later reports contradicted this, and the English article treats him as living. The Urdu article, frozen at its revision of 1 March 2026, still dates him to 28 February 2026 — the early erroneous report, uncorrected in that edition — while the Arabic infobox leaves his death fields blank and Wikidata carries no death value. He is therefore recorded as living, and the false report is documented rather than silently dropped. {cite:wikipedia-ahmadinejad-en} {cite:wikipedia-ahmadinejad-ur} {cite:wikipedia-ahmadinejad-ar} {cite:wikidata-ahmadinejad}
 
 ## Religion
 
-Agamanya tercatat sebagai tidak diketahui: tidak ada teks dalam salinan mana pun yang menyebutnya sebagai milik pribadi; teks bahasa Inggris menggambarkan ayahnya Ahmad sebagai "Muslim Syiah yang taat" — latar belakang keluarga yang tidak pernah menunjukkan putranya. Kotak Arab mencantumkan "Islam (Dua Belas Syiah)," dan Wikidata secara umum menganggap Syiah: sebuah keluarga terorganisir tunggal yang tidak terdiri dari dua teks independen. Pembicaraan publiknya tentang Mahdi adalah wacana politik, bukan ijazah sekolah, sehingga bukti di sini disimpan tanpa nilai yang tercatat. {cite:wikipedia-ahmadinejad-en} {cite:wikipedia-ahmadinejad-ar} {cite:wikidata-ahmadinejad}
+His faith is recorded as unknown. No text in any edition names an affiliation for him personally: the English article's text calls his father "a religious Shia Muslim" — family background, which never attests the son. The Arabic infobox gives his religion as Islam (Twelver Shia) and Wikidata carries Shia Islam in general: one structured family, which does not meet the bar of two independent texts. His public advocacy of the Mahdi is political speech, not a school attestation, and the evidence is preserved here without a recorded value. {cite:wikipedia-ahmadinejad-en} {cite:wikipedia-ahmadinejad-ar} {cite:wikidata-ahmadinejad}
 
-## Referensi
-- Sumber-sumber yang disebutkan di atas, yang tercatat dalam `data/source/`.
-- Terjemahan dan penyuntingan selanjutnya dari artikel memerlukan tinjauan berkala dengan tanggal pembaruan yang jelas.
+## Sources
+- The defined source entities cited above, recorded in `data/source/`.
+- Revisions of this article must be dated, and must name the source that changed each fact.

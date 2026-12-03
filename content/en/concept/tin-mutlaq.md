@@ -2,24 +2,23 @@
 id: concept/tin-mutlaq
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/tin-mutlaq.md}
+translators: [ai]
 ---
 
 ## Nature
-Ini adalah tanah di antara semua tempat. {cite:canon-ibn-sina-print-v1 p.503}
+This is the earth of all places. {cite:canon-ibn-sina-print-v1 p.503}
 
 ## Temperament
-Semua itu menjadi lebih tenang. {cite:canon-ibn-sina-print-v1 p.503}
+All of it is cooling. {cite:canon-ibn-sina-print-v1 p.503}
 
 ## Properties
-Ia mengering dan memurnikan. Tanah panas mengeringkan benda yang tersebar tanpa membakarnya, ketika tidak bercampur dengan jenis yang terbakar, seperti pada pecahan tembikar dan dinding yang dipanggang di bawah sinar matahari; ia memiliki daya leleh. Ketika dicuci kembali, menjadi lebih kering sedang, sedang dalam panas dan dingin. {cite:canon-ibn-sina-print-v1 p.503}
+It dries and cleanses. The hot earth of sunny ground dries loose bodies without burning them, when it is not mixed with the burnt kind, as in potsherds and walls baked in the sun; it has a dissolving power. Washed again, it becomes a moderate drier, mild in heat and cold. {cite:canon-ibn-sina-print-v1 p.503}
 
-## Dekorasi
-Kencangkan daging yang lepas. {cite:canon-ibn-sina-print-v1 p.503}
+## Adornment
+It firms loose flesh. {cite:canon-ibn-sina-print-v1 p.503}
 
 ## Swellings and pustules
-Dengan gipsum, untuk pembengkakan keras dan babi. {cite:canon-ibn-sina-print-v1 p.503}
+With a plaster, for swine-like and hard swellings. {cite:canon-ibn-sina-print-v1 p.503}
 
-## organ pencernaan
-Obat ini bermanfaat bagi mereka yang menderita prolaps, mereka yang memiliki masalah limpa, dan mereka yang jelas ternoda tanah yang cerah, serta sangat menyembuhkan pertumbuhan daging. {cite:canon-ibn-sina-print-v1 p.503}
+## Organs of digestion
+Those with dropsy and those with spleen trouble who are smeared with the earth of sunny ground benefit clearly, and it heals fleshy growths greatly. {cite:canon-ibn-sina-print-v1 p.503}

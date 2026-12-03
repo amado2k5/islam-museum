@@ -2,26 +2,25 @@
 id: person/moncef-marzouki
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/moncef-marzouki.md}
+translators: []
 ---
 # Moncef Marzouki
 
-## Ringkasan
-Mohamed Moncef Marzouki (lahir 7 Juli 1945) adalah seorang dokter, aktivis hak asasi manusia, dan politisi asal Tunisia yang menjabat sebagai presiden sementara Tunisia dari 13 Desember 2011 hingga 31 Desember 2014. {cite:wikipedia-moncef-marzouki-en} {cite:wikipedia-moncef-marzouki-ar}
+## Summary
+Mohamed Moncef Marzouki (born 7 July 1945) is a Tunisian physician, human-rights activist and politician who served as interim president of Tunisia from 13 December 2011 to 31 December 2014. {cite:wikipedia-moncef-marzouki-en} {cite:wikipedia-moncef-marzouki-ar}
 
-## Asal Usul dan Kedokteran
-Ia lahir di Krumbalya pada 7 Juli 1945. Di masa mudanya, ia melakukan perjalanan ke India untuk mempelajari perlawanan non-kekerasan Gandhi, kemudian ke Afrika Selatan untuk mempelajari transisinya dari apartheid. Ia belajar kedokteran di Universitas Strasbourg di Prancis dan berpraktik sebagai dokter. {cite:wikipedia-moncef-marzouki-en}
+## Early life and medicine
+He was born in Grombalia on 7 July 1945. In his youth he travelled to India to study Mahatma Gandhi's non-violent resistance, and later to South Africa to study its transition from apartheid. He studied medicine at the University of Strasbourg in France and practised as a physician. {cite:wikipedia-moncef-marzouki-en}
 
-## Pekerjaan hak asasi manusia dan oposisi
-Ia memimpin Liga Tunisia untuk Pembelaan Hak Asasi Manusia dari tahun 1989 hingga 1994 dan merupakan salah satu tokoh paling menonjol di Komite Hak Asasi Manusia Arab. Ketika pemerintah menekan Gerakan Islam Ennahda pada tahun 1991, Presiden Ben Ali menghadapinya, menuntut penghormatan terhadap hukum. Pada tahun 1993, ia ikut serta dalam pendirian Komite Nasional untuk Pembelaan Tahanan Hati Nurani dan beberapa kali ditangkap atas tuduhan termasuk menyebarkan berita palsu dan bekerja sama dengan kelompok Islam yang dilarang. Pada tahun 2001, ia mendirikan partai Kongres untuk Republik, yang dilarang pada tahun 2002 dan dikelola dari pengasingan di Prancis. {cite:wikipedia-moncef-marzouki-en}
+## Human-rights work and opposition
+He was president of the Tunisian Human Rights League from 1989 to 1994 and a leading figure of the Arab Commission for Human Rights. When the government cracked down on the Islamist Ennahda movement in 1991, he confronted President Ben Ali, calling on him to adhere to the law. He was a founding member of the National Committee for the Defense of Prisoners of Conscience in 1993 and was arrested on several occasions on charges relating to the propagation of false news and working with banned Islamist groups. In 2001 he founded the Congress for the Republic; the party was banned in 2002, and he ran it from exile in France. {cite:wikipedia-moncef-marzouki-en}
 
-## Presiden Sementara
-Setelah kepergian Ben Ali pasca revolusi Tunisia, Majelis Konstituante Nasional memilihnya sebagai presiden sementara pada 12 Desember 2011, dan menjabat keesokan harinya, menggantikan presiden interim Fouad Mebaaaa. Kepresidenannya menyaksikan penyusunan dan penerbitan konstitusi 2014. Ia mencalonkan diri dalam pemilihan presiden 2014 tetapi kalah dari Beji Caid Essebsi, dan meninggalkan posisi tersebut pada 31 Desember 2014. {cite:wikipedia-moncef-marzouki-en} {cite:wikipedia-moncef-marzouki-ar}
+## Interim president
+After Ben Ali's departure in the Tunisian revolution, the Constituent Assembly elected him interim president on 12 December 2011, and he took office the following day, succeeding the acting president Fouad Mebazaa. His presidency saw the drafting and promulgation of the 2014 constitution. He stood in the 2014 presidential election and lost to Beji Caid Essebsi, leaving office on 31 December 2014. {cite:wikipedia-moncef-marzouki-en} {cite:wikipedia-moncef-marzouki-ar}
 
-## Sikapnya tentang agama dan negara
-Artikel berbahasa Arab menggambarkan orientasinya sebagai seorang sekularis modernis moderat dan menyampaikan seruannya, seperti liberal lainnya, untuk memisahkan agama dari negara guna menjaga kemurnian agama dan kemurniannya agar tidak terseret ke dalam konflik politik, serta pernyataannya bahwa pendapat ini bukanlah ketidakpercayaan atau ateisme. Ini adalah posisi politik; tidak ada artikel yang menyebutkan sekte atau afiliasi dengannya, dan kategori agama dalam artikel Arab terbatas pada "Islam" secara umum, sementara Wikidata membawa nilai "Islam Sunni," yang tidak dikonfirmasi oleh teks apa pun. {cite:wikipedia-moncef-marzouki-ar} {cite:wikidata-moncef-marzouki}
+## Views on religion and the state
+The Arabic article describes his orientation as secular and modernist, and reports his position that religion should be separated from the state so as to preserve religion's purity from opportunistic political conflict, together with his statement that this view of his is not unbelief or atheism. These are political positions; no article names a school or affiliation for him, and his record rests on the Arabic infobox's Islam in general, against which Wikidata carries a Sunni value that no text corroborates. {cite:wikipedia-moncef-marzouki-ar} {cite:wikidata-moncef-marzouki}
 
-## Referensi
-- Sumber-sumber yang disebutkan di atas, yang tercatat dalam `data/source/`.
-- Terjemahan dan penyuntingan selanjutnya dari artikel memerlukan tinjauan berkala dengan tanggal pembaruan yang jelas.
+## Sources
+- The defined source entities cited above, recorded in `data/source/`.
+- Revisions of this article must be dated, and must name the source that changed each fact.

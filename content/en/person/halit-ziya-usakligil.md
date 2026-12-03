@@ -2,23 +2,22 @@
 id: person/halit-ziya-usakligil
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/halit-ziya-usakligil.md}
+translators: []
 ---
 
-## Ringkasan
-Khalid Diyaya Öşakli Kilıl (1866 – 27 Maret 1945) adalah seorang novelis dan penulis Turki, lahir dan meninggal di Istanbul. {cite:wikipedia-halit-ziya-usakligil-en} {cite:wikipedia-halit-ziya-usakligil-tr} Wikidata memiliki tiga nilai kelahiran (12 Februari 1865, 1 Januari 1867, dan 1866); catatan ini diikuti oleh tiga artikel yang sesuai dengan tahun 1866. {cite:wikidata-halit-ziya-usakligil} Ia adalah salah satu novelis paling menonjol dari gerakan 'Adabiyat Jadideh' dan majalahnya 'Tharwat Funoon.' Karya-karya terkenalnya antara lain 'May and Sayah' (1897), 'Forbidden Love' (1900), dan 'The Qiriq Hayat Ler' (1923). {cite:wikipedia-halit-ziya-usakligil-en}
+## Summary
+Halit Ziya Uşaklıgil (1866 – 27 March 1945) was a Turkish novelist and writer, born at Istanbul and died there. {cite:wikipedia-halit-ziya-usakligil-en} {cite:wikipedia-halit-ziya-usakligil-tr} Wikidata carries three birth values for him (12 February 1865, 1 January 1867, and the year 1866); this entry follows the three articles, which agree on the year 1866. {cite:wikidata-halit-ziya-usakligil} He was the leading novelist of the Edebiyat-ı Cedide (New Literature) movement and its journal Servet-i Fünun; his best-known works are Mai ve Siyah (1897), Aşk-ı Memnu (1900) and Kırık Hayatlar (1923). {cite:wikipedia-halit-ziya-usakligil-en}
 
-## Career
-Khaled Diya lahir di Istanbul pada tahun 1866 dari keluarga pedagang yang berasal dari Uşak. Keluarganya pindah ke Izmir pada tahun 1879 setelah bisnis ayahnya bangkrut. Ia belajar di sana dan belajar bahasa Prancis di sekolah Katolik Armenia. {cite:wikipedia-halit-ziya-usakligil-en} {cite:wikipedia-halit-ziya-usakligil-ar} Ia menerbitkan beberapa tulisan awalnya di 'Khazinah Arawaq' dengan nama samaran 'Muhammad Khalid,' dan mendirikan surat kabar 'Hizmat' di Izmir pada tahun 1886. {cite:wikipedia-halit-ziya-usakligil-tr} {cite:wikipedia-halit-ziya-usakligil-en} Ia menulis dalam 'Tharwat Funoon' mulai tahun 1896 M sebagai tempat sentral dalam sastra pembaruan, dan novelnya 'Qiriq Hayatler' disensor oleh Abdul Hamid II pada tahun 1901 M namun baru diterbitkan secara penuh pada tahun 1923 M. Ia termasuk di antara kritikus jujur atas penilaiannya. {cite:wikipedia-halit-ziya-usakligil-en} Ia menghabiskan tahun-tahun terakhir di San Stefano (Yeşelköy) — yang mengusulkan nama barunya pada tahun 1926 — dan meninggal di Istanbul pada 27 Maret 1945. {cite:wikipedia-halit-ziya-usakligil-en}
+## Life and career
+Halit Ziya was born at Istanbul in 1866 to a merchant family originally from Uşak; when his father's business failed, the family moved to İzmir in 1879, where he was educated and learned French at an Armenian Catholic school. {cite:wikipedia-halit-ziya-usakligil-en} {cite:wikipedia-halit-ziya-usakligil-ar} He published early pieces in Hazine-i Evrak under the pen name Mehmet Halid and founded the newspaper Hizmet at İzmir in 1886. {cite:wikipedia-halit-ziya-usakligil-tr} {cite:wikipedia-halit-ziya-usakligil-en} From 1896 he wrote for Servet-i Fünun at the centre of the renewal movement; his Kırık Hayatlar was censored under Abdülhamid II in 1901 and published in full only in 1923, and he was an outspoken critic of that reign. {cite:wikipedia-halit-ziya-usakligil-en} He spent his last years at San Stefano — whose new name, Yeşilköy, he himself proposed in 1926 — and died at Istanbul on 27 March 1945. {cite:wikipedia-halit-ziya-usakligil-en}
 
-## Karya
-Di antara novel-novelnya adalah "Nemida" (1889), "Bir Olonon Daftari" (1889), "Ferdi and Sharkasi" (1894), "May and Siah" (1897), "Forbidden Love" (1900), dan "The Qiriq of Life" (1923). {cite:wikipedia-halit-ziya-usakligil-en} "Forbidden Love" telah menjadi serial televisi yang beredar luas di era kita dan membuat nama penciptanya dikenal di luar Turki. {cite:wikipedia-halit-ziya-usakligil-en}
+## Works
+His novels include Nemide (1889), Bir Ölünün Defteri (1889), Ferdi ve Şürekâsı (1894), Mai ve Siyah (1897), Aşk-ı Memnu (1900) and Kırık Hayatlar (1923). {cite:wikipedia-halit-ziya-usakligil-en} Aşk-ı Memnu was adapted in our time into a widely exported television series that carried its author's name far beyond Turkey. {cite:wikipedia-halit-ziya-usakligil-en}
 
-## Posisi dan Kritik
-Bagian ini dibaca sebagai penyajian posisi yang dikutip dari sumber, bukan sebagai penilaian dari museum.
+## Positions and criticism
+This section is read as a presentation of positions reported from the sources, not as a verdict of the museum.
 
-Sumber menggambarkannya sebagai kritikus vokal terhadap pemerintahan Abdul Hamid II, dan bahwa karyanya pernah disensor; ini adalah sikap politik dan sastra yang didokumentasikan dalam biografinya. {cite:wikipedia-halit-ziya-usakligil-en} Tidak ada sumber yang menyebutkan sekte agamanya sendiri: keempat artikel tersebut tidak memiliki bagian agama dan tidak membahas agama pribadinya, dan Wikipedia terbatas pada entri umum yang disebut "Islam," sehingga doktrinnya tetap tidak disebutkan dalam catatan ini. {cite:wikidata-halit-ziya-usakligil}
+The sources describe him as an outspoken critic of Abdülhamid II whose works met that sultan's censorship — documented political and literary positions. {cite:wikipedia-halit-ziya-usakligil-en} No source names a religious school for the man himself: none of the four articles carries a religion field or discusses his personal religion, and Wikidata gives only the generic value Islam, so his school is left unnamed in this entry. {cite:wikidata-halit-ziya-usakligil}
 
-## Referensi
-- Artikel Wikipedia dalam bahasa Inggris, Turki, Arab, dan Urdu tentang Khalid Diya Oshaqli Kil, serta elemen Wikidata Q1366693. {cite:wikipedia-halit-ziya-usakligil-en} {cite:wikipedia-halit-ziya-usakligil-tr} {cite:wikipedia-halit-ziya-usakligil-ar} {cite:wikipedia-halit-ziya-usakligil-ur} {cite:wikidata-halit-ziya-usakligil}
+## References
+- The English, Turkish, Arabic and Urdu Wikipedia articles on Halit Ziya Uşaklıgil, and Wikidata item Q1366693. {cite:wikipedia-halit-ziya-usakligil-en} {cite:wikipedia-halit-ziya-usakligil-tr} {cite:wikipedia-halit-ziya-usakligil-ar} {cite:wikipedia-halit-ziya-usakligil-ur} {cite:wikidata-halit-ziya-usakligil}

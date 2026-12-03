@@ -2,10 +2,9 @@
 id: person/shaydhala
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/shaydhala.md}
+translators: ["Devin (SWE-2 Medium), draft translation"]
 ---
-## Ringkasan
-Azizi ibn Abd al-Malik ibn Mansur al-Jabali, Abu al-Ma'ali, dikenal sebagai Shaydhala: seorang pengkhotbah, ahli hukum Shafi'i, yang terlibat dalam sastra, dari Jilan. Ia diangkat menjadi hakim di Baghdad dan meninggal di sana pada tahun 494 H (1100 M). {cite:al-aalam v.4 p.232}
+## Overview
+'Azizi ibn Abd al-Malik ibn Mansur al-Jabali, Abu al-Ma'ali, known as Shaydhala, was a preacher of the Shafi'i jurists with a bent for letters, of Gilan. He held the judgeship at Baghdad and died there in 494 AH (1100 CE). {cite:al-aalam v.4 p.232}
 
-Ibn Khallikan mengatakan bahwa ia menulis karya tentang hukum, dasar-dasar agama, dan khotbah, serta memasukkan banyak puisi Arab. Di antara bukunya adalah "Al-Burhan fi Mushkilat al-Qur'an," "Diwan al-Uns" (Hadis dan Peringatan), dan "Lawami' Anwar al-Qulub fi Jawami' Asrar al-Muhibb wal-Mahboob" tentang Sufisme. {cite:al-aalam v.4 p.232}
+Ibn Khallikan says he composed works on fiqh, the principles of religion and preaching, and versified much of the Arabs' poetry. His books include al-Burhan fi Mushkilat al-Qur'an; Diwan al-Uns of hadith and sermons; and Lawami' Anwar al-Qulub on the secrets of lover and beloved, a Sufi work. {cite:al-aalam v.4 p.232}

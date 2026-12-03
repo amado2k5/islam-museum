@@ -1,12 +1,12 @@
 ---
 id: person/nur-al-din-arslan-shah
 lang: en
-source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/nur-al-din-arslan-shah.md}
+source_lang: id
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-en-2026-12-01, source: content/id/person/nur-al-din-arslan-shah.md}
 ---
-## Ringkasan
-Abu al-Harith Arslan Shah ibn Izz al-Din Mas'ud ibn Qutb al-Din Mawdud ibn Imad al-Din Zangi, gubernur Mosul, dijuluki Al-Malik al-Adil Nur al-Din; ia menjadi raja Mosul setelah kematian ayahnya. Ia adalah ayah Nabi dan dermawannya, serta memiliki pengetahuan dalam urusan bisnis. {cite:wafayat-ayan}
+## Summary
+Abu al-Harith Arslan Shah ibn Izz al-Din Mas'ud ibn Qutb al-Din Mawdud ibn Imad al-Din Zangi, ruler of Mosul, nicknamed Al-Malik al-Adil Nur al-Din; he became king of Mosul after his father's death and was the Prophet's father-in-law, knowledgeable in business matters. {cite:wafayat-ayan}
 
-## Iman dan Sekolah
-Ia menganut mazhab Shafi'i, dan tidak ada Shafi'i di rumahnya kecuali dirinya sendiri. Ia membangun aliran Shafi'i di Mosul, yang tidak terlalu indah; ia meninggalkan dua putra: Raja Al-Qahir Izz al-Din Mas'ud dan Raja Mansur Imad al-Din Zanji. {cite:wafayat-ayan}
+## Doctrine and school
+He converted to the Shafi'i school of thought, and there was no Shafi'i in his house except himself. He built the Shafi'i school in Mosul, a school of little beauty; he left behind two sons: King Al-Qahir Izz al-Din Mas'ud and King Al-Mansur Imad al-Din Zangi. {cite:wafayat-ayan}

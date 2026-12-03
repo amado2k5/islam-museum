@@ -2,24 +2,23 @@
 id: person/umm-atiyya
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/umm-atiyya.md}
+translators: ["Devin (SWE-2), draft translation"]
 ---
 
-## Ringkasan
-[[person/umm-atiyya|um Atiyah]] Al-Ansariyyah, namanya Nusaybah (dengan anak yang samar, dosa, dan diminutif 'b' yang bersatu), dan juga dikatakan: dengan fatha pada siang hari dan kasra pada 'dosa', dikenal dengan nama dan kunya. {cite:ibn-hajar-isaba p.2019}. Dia adalah putri Al-Harith, dan juga dikatakan: putri Ka'b. Abu Umar menyangkal hal ini karena Nusaybah bint Ka'b adalah ibu dari 'Amara {cite:ibn-hajar-isaba p.2020}.
+## Summary
+[[person/umm-atiyya|Umm Atiyya]] al-Ansariyya; her name is Nusayba (with plain s and single b, diminutive) — or it is said with fatha on the n and kasra on the s — known by name and kunya {cite:ibn-hajar-isaba p. 2019}. She is bint al-Harith, or it is said bint Ka'b; Abu Umar denied that, for Nusayba bint Ka'b is Umm Umara {cite:ibn-hajar-isaba p. 2020}.
 
-## The Novel
-Ia menceritakan dari Nabi dan dari Umar, serta Anas, Muhammad, dan Hafsa, putra Sirin, Ismail ibn Abd al-Rahman ibn Atiyyah, dan Abd al-Malik ibn Umair yang menceritakan darinya. {cite:ibn-hajar-isaba p.2020}. Ibn Hajar menyebutkan bahwa hadits tentang mencuci 'wadah' Nabi sudah terkenal dalam Sahih, seperti dalam edisi, dan mungkin itu adalah penyimpangan tentang mencuci putrinya; ia mengatakan bahwa sekelompok ulama Tabi'in biasa mengambil aturan ini darinya, dan Ibn Sirin juga mengambil cucian dari um Atiyyah sampai ia mencuci almarhum {cite:ibn-hajar-isaba p.2020}.
+## Narration
+She related from the Prophet and from Umar; from her related Anas, Muhammad and Hafsa — sons of Sirin — Isma'il ibn Abd al-Rahman ibn Atiyya and Abd al-Malik ibn Umayr {cite:ibn-hajar-isaba p. 2020}. Ibn Hajar mentions that her hadith on washing the Prophet's "aniyya" is famous in the Sahih — so in the printed text; perhaps a misprint for washing his daughter. He says a group of the Tabi'in scholars took that ruling from her, and Ibn Sirin took the washing rules from Umm Atiyya until he washed the dead himself {cite:ibn-hajar-isaba p. 2020}.
 
-## Hadis-haditnya dalam dua Sahih
-Di antara haditsnya: "Rasulullah memerintahkan agar para pelayat dan yang mengantuk keluar pada dua Idul Fitri," hadits tersebut: "Nabi mengambil atas kami atas sumpah untuk tidak berduka," hadits: "Kami sama sekali tidak menghitung keruh dan kuning setelah penyucian," dan hadis: "Kami dilarang mengikuti pemakaman tetapi tidak ditentukan kepada kami." {cite:ibn-hajar-isaba p.2020}. Dan hadits Nabi masuk ke Aisha dan bertanya: "Apakah kamu punya sesuatu?" Dia berkata: Tidak, kecuali sesuatu yang dikirim Nusaybah dari domba-domba yang dia kirim sebagai sedekah. Dia berkata: "Itu sudah sampai tujuannya." {cite:ibn-hajar-isaba p.2020}.
+## Her hadiths in the two Sahihs
+Among her hadiths: "the Messenger of God commanded that the young women and the screened ones come out on the two Eids"; "the Prophet took our pledge that we not wail"; "we used not to count the brownish and yellowish after purity as anything"; "we were forbidden to follow funerals, but it was not made binding on us" {cite:ibn-hajar-isaba p. 2020}. And the hadith of the Prophet entering on A'isha asking "do you have anything?" — she said: nothing but something Nusayba sent us from the ewe sent to her of the charity — he said: "it has reached its place" {cite:ibn-hajar-isaba p. 2020}.
 
-## Invasi
-Dalam Sahih Muslim darinya: "Aku telah bertempur tujuh kali melawan Rasulullah, dan akulah yang meninggalkan mereka dalam perjalanan mereka." {cite:ibn-hajar-isaba p.2020}.
+## Campaigning
+In Sahih Muslim, from her: "I campaigned with the Messenger of God in seven campaigns, staying behind with their baggage" {cite:ibn-hajar-isaba p. 2020}.
 
-## Menurut nabi
-Dalam narasi otentik dari Hafsa bint Sirin bahwa um Atiyah datang ke Basra dan tinggal di istana Banu Khalaf {cite:ibn-hajar-isaba p.2020}. Ibn Sa'd menceritakan dari um Sharahil, mantan wanita Abu Atiyyah: "Ali ibn Abi Talib dulu adalah seorang pemetik di um Atiyyah, dan aku biasa mencabut ketiaknya dari tongkatnya." {cite:ibn-hajar-isaba p.2020}.
+## After the Prophet
+In the Sahih, from Hafsa bint Sirin: Umm Atiyya came to Basra and lodged at the palace of Banu Khalaf {cite:ibn-hajar-isaba p. 2020}. Ibn Sa'd said of Umm Sharahil, freedwoman of Abu Atiyya: "Ali ibn Abi Talib used to nap at Umm Atiyya's, and I would pluck his armpit hair with her" {cite:ibn-hajar-isaba p. 2020}.
 
-## Membedakan antara mereka dan yang lain
-Ibn Hajar membedakannya dari 'um Atiyyah al-Ansariyyah al-Khafidah,' yang disorot oleh Ibn Manda dan al-Mustaghfari, dengan menyebutkan bahwa Abu Musa Jawz adalah yang mendahuluinya. {cite:ibn-hajar-isaba p.2020}.
+## Distinguishing her from another
+Ibn Hajar distinguishes her from "Umm Atiyya al-Ansariyya al-Khafida", whom Ibn Manda and al-Mustaghfiri give their own entry; he mentions that Abu Musa allowed that she is the same one {cite:ibn-hajar-isaba p. 2020}.

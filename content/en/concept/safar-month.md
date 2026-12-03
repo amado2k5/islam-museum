@@ -1,15 +1,15 @@
 ---
 id: concept/safar-month
 lang: en
-source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/safar-month.md}
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/concept/safar-month.md}
 ---
-## Nama dan Definisi
-Al-Saffar adalah bulan kedua tahun lunar; dikatakan dinamai karena Mekah biasa mengosongkan penduduknya selama perjalanan, atau menurut catatan lain, karena musim yang menguning. {cite:athar-baqiya-thaqafa-2008}
+## Name and definition
+Safar is the second month of the lunar year; it is said to have been named because Mecca emptied of its inhabitants as they traveled, or, according to another account, due to the yellowing of the season. {cite:athar-baqiya-thaqafa-2008}
 
-## Mitos ketidaktahuan
-Orang Arab pra-Islam menganggap perjalanan itu tidak menguntungkan: mereka tidak menikah maupun bekerja di sana. Nabi menghapus ini dengan perkataan-Nya: Tidak ada infeksi, tidak ada kuning, dan tidak ada burung hantu. {cite:fiqh-mawsua-kuwaitiyya-noor-v3}
+## The Jahiliyya superstition
+The Jahiliyya Arabs considered Safar unlucky: they would neither marry nor do business there. The Prophet abolished this in the saying: there is neither contagion, nor Safar, nor owl. {cite:fiqh-mawsua-kuwaitiyya-noor-v3}
 
-## Apa yang terjadi di dalam
-Biografi ini menceritakan perjalanan dan peristiwa Safar, dan hukum tidak memberikan penyembahan khusus kepadanya, juga tidak melarang pekerjaan di sana. {cite:mubarakpuri-raheeq}
+## What happened inside
+The seerah recounts expeditions and events in Safar, and the law attributes no special cult to it nor forbids any work there. {cite:mubarakpuri-raheeq}

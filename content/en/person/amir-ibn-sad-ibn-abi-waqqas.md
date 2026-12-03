@@ -2,23 +2,23 @@
 id: person/amir-ibn-sad-ibn-abi-waqqas
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/amir-ibn-sad-ibn-abi-waqqas.md}
+translators:
+- "Devin (SWE-2 Medium)"
 ---
 
-## Ringkasan
-Amir ibn Sa'd ibn Abi Waqqas al-Zuhri al-Madani; seorang Tabi'i terpercaya dari generasi ketiga, diceritakan dari ayahnya, Uthman, dan Aisha. Ia meninggal pada tahun 104, dan beberapa orang mengatakan sebelumnya. {cite:taqrib-al-tahdhib p.297}.
+## Summary
+Amir ibn Sa'd ibn Abi Waqqas al-Zuhri of Medina; a trustworthy Successor of the third layer, transmitting from his father, Uthman and Aisha, and he died in 104 AH or a year earlier {cite:taqrib-al-tahdhib p.297}.
 
-## Biografinya di Taqrib al-Tahdhib
-Ibn Hajar berkata dalam Al-Taqrib: Amir ibn Sa'd ibn Abi Waqqas al-Zuhri, al-Madani: dapat dipercaya, sejak tahun ketiga, wafat pada tahun 104 H; mayoritas menceritakan untuknya {cite:taqrib-al-tahdhib p.297}. Dalam edisi Kashif al-Dhahabi disertakan: dari ayahnya, Uthman, Aisha, dan dari ayahnya Dawud, Ibn Shihab, serta kelompok yang dapat dipercaya, meninggal pada tahun 103 H, dan beberapa mengatakan 104 H. {cite:taqrib-al-tahdhib p.297}.
+## His entry in Taqrib al-Tahdhib
+Ibn Hajar writes in al-Taqrib: Amir ibn Sa'd ibn Abi Waqqas al-Zuhri, of Medina — trustworthy, of the third layer, died in the year one hundred and four; the major collections narrate from him {cite:taqrib-al-tahdhib p.297}. The Kashif al-Dhahabi material embedded in this edition adds: from his father, Uthman and Aisha, and from him his son Dawud, Ibn Shihab and a group — trustworthy; he died in 103, it is also said 104 {cite:taqrib-al-tahdhib p.297}.
 
-## Statusnya di antara warga sipil
-Ayahnya, Sa'd ibn Abi Waqqas, adalah salah satu dari sepuluh orang yang dikenal sebagai Surga dan penakluk Irak. Amir tumbuh dalam keluarga yang berpengetahuan dan berstatus di Madinah, yang diceritakan dari sahabat-sahabat besar yang tinggal bersamanya, serta dari putranya Dawud ibn Amir, Ibn Shihab al-Zuhri, dan sekelompok teman sekelasnya {cite:taqrib-al-tahdhib p.297}.
+## His place among the Medinans
+His father Sa'd ibn Abi Waqqas was one of the Ten promised Paradise and the conqueror of Iraq, so Amir grew up in a house of learning and standing in Medina; he transmitted from the senior Companions he lived among, and his son Dawud ibn Amir, Ibn Shihab al-Zuhri and a circle of his contemporaries transmitted from him {cite:taqrib-al-tahdhib p.297}.
 
-## Untuk pengunjung muda
-Amir ibn Sa'd ibn Abi Waqqas, putra sahabat mulia Sa'd ibn Abi Waqqas, termasuk di antara ulama di Madinah, yang menceritakan hadits dari ayahnya dan para sahabat utama. Ia wafat sekitar tahun 104 H.
+## For younger visitors
+Amir ibn Sa'd ibn Abi Waqqas was the son of the great Companion Sa'd ibn Abi Waqqas; he was one of Medina's men of learning, narrating hadith from his father and senior Companions, and he died about the year 104 of the Hijra.
 
-## Catatan untuk Peneliti
-- Taqrib al-Tahdhib, biografi 3089 (Survei Koleksi Buku, hlm. 297); diikuti oleh biografi 'Amir ibn Saad al-Bajali,' no. 3090, yang merupakan orang lain.
-- Tentang kematiannya: "Ia meninggal pada tahun seratus empat H" dalam teks, dan Kashif al-Dhahabi menempatkannya sebagai 103, dan beberapa mengatakan 104; perbedaan pendapat itu jelas.
-- "Dari yang ketiga" adalah kategori pendekatan, yang berarti pengikut yang lebih muda.
+## Notes for researchers
+- Taqrib al-Tahdhib, entry 3089 (Majmu'at al-kutub scan, p. 297); the following entry, "Amir ibn Sa'd al-Bajali" (3090), is a different man.
+- On his death: "year one hundred and four" in the entry text; Kashif al-Dhahabi gives 103, also said 104 — the divergence is stated.
+- "Of the third layer" is al-Taqrib's term for the younger Successors.

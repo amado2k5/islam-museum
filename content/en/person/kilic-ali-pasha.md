@@ -2,14 +2,13 @@
 id: person/kilic-ali-pasha
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/kilic-ali-pasha.md}
+translators: ["Devin (SWE-2 Medium), draft translation"]
 ---
-## Ringkasan
-Qabudan (Amir) dari Laut Ottoman; juara dalam misi untuk menganeksasi Maroko dan kemudian yang terakhir dari Baylerbekiyas {cite:dawlat-uthmaniyya-salabi p. 270-273}.
+## Summary
+Ottoman kapudan pasha; the man sent to annex Morocco, and the last of the beylerbeys {cite:dawlat-uthmaniyya-salabi p. 270-273}.
 
-## Pencarian Maroko
-Setelah negara di Tunisia stabil, mata Kilij Ali beralih ke Maroko untuk menggabungkannya ke dalam Kekaisaran Ottoman. Perintah diberikan kepadanya untuk pergi ke sana, dan ia tiba di Aljazair di Jumada al-Akhirah 989 H / Juni 1581 M; namun, [[person/ahmad-al-mansur-al-sadi|Ahmed Al-Mansour]] Ia terhubung di Sungai Tensift, memblokir pintu masuk ke kerajaannya, memperkuat perbatasan, dan mengirim utusan ke Istanbul setelah perjanjian semi-militer dengan Spanyol sebagai imbalan Larache. Sultan menerima situasi de facto dan memerintahkan wakilnya Jaafar Pasha untuk meninggalkan Maroko dan bergerak ke timur, karena urusan Hijaz menjadi tidak stabil — sehingga ia meninggalkan tujuannya merebut kembali al-Andalus. {cite:dawlat-uthmaniyya-salabi p. 270-271}.
+## The Morocco bid
+Once the state was settled in Tunis, Uluj Ali set his sights on annexing Morocco and was ordered to march, reaching Algiers in Jumada II 989/June 1581. But [[person/ahmad-al-mansur-al-sadi|Ahmad al-Mansur]] camped at the Tensift, sealed his passes, fortified the shores and sent an embassy to Istanbul after a near-agreement with Spain trading Larache — so the sultan accepted the fait accompli and ordered him and his deputy Jafar Pasha to abandon Morocco for the east, where the Hejaz had grown troubled. He gave up his ambition of recovering al-Andalus {cite:dawlat-uthmaniyya-salabi p. 270-271}.
 
-## Akhir dan Dampaknya
-Ia meninggal pada tahun 995 AH / 1587 M, dan dengan kematiannya, rezim Baylarbek berakhir di Aljazair, yang menjadikan para penguasanya raja dengan otoritas besar, digantikan oleh Pashawiyya, dan digantikan oleh para gubernur laut [[person/hasan-veneziano|Hassan Venziano]] {cite:dawlat-uthmaniyya-salabi p. 272}.
+## Death and aftermath
+He died in 995/1587; with him ended Algiers' beylerbey system — which had made her governors near-sovereigns — replaced by the pasha system, and [[person/hasan-veneziano|Hasan Veneziano]] succeeded him as kapudan of the sea {cite:dawlat-uthmaniyya-salabi p. 272}.

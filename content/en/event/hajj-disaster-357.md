@@ -2,11 +2,10 @@
 id: event/hajj-disaster-357
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/hajj-disaster-357.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Berita tentang para peziarah tiba pada tahun 357: sebagian besar Khurasani telah meninggal, dan unta mereka mati karena haus. Mereka yang selamat, dan yang sedikit, tidak mencapai Hari Arafah, sehingga ziarah mereka tidak selesai. {cite:muntazam-ibn-al-jawzi j.7 p.43}
+## Summary
+News came in the year 357 about the pilgrims: most of the Khurasanis had perished, and their camels had died of thirst. Those who survived, who were few, did not reach the day of Arafa, so their pilgrimage was not completed. {cite:muntazam-ibn-al-jawzi j.7 p.43}
 
-## Siapa yang melaksanakan Haji
-Hanya Imam yang datang dari Mesir, ditemani oleh sekelompok kecil, dan tidak ada seorang pun dari Suriah yang melakukan ziarah. Laporan tersebut mengungkapkan kondisi jalan-jalan menuju Dua Masjid Suci pada saat negara terbagi: antara serangan Bizantium di perbatasan, serangan Qarmatian terhadap karavan, dan kekuatan mereka yang merebut kekuasaan, mencapai Mekah sendiri mungkin menjadi penyebab kematian. {cite:muntazam-ibn-al-jawzi j.7 p.43}
+## Who made the pilgrimage
+Only the imam from Egypt came, with a small group with him, and no one from Syria made the pilgrimage. The report reveals the state of the roads to the two sanctuaries at a time when the state had fractured: between Byzantine raids on the frontiers, Qarmatian attacks on caravans and the might of those who had seized power, reaching Mecca itself was a likely cause of death. {cite:muntazam-ibn-al-jawzi j.7 p.43}

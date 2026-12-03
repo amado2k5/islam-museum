@@ -2,48 +2,47 @@
 id: person/rana-dajani
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/rana-dajani.md}
+translators: []
 ---
-## Ringkasan
-Rana Basem Mohammad Rabhi Al-Dajani adalah seorang ahli biologi molekuler Yordania dan profesor di Universitas Hashemite. Ia lahir dari ayah Palestina dan ibu Suriah, dan menggambarkan dirinya sebagai "setengah Palestina dan setengah Suriah dengan paspor Yordania." {cite:wikipedia-rana-dajani-en} {cite:wikipedia-rana-dajani-ar}
+## Summary
+Rana Dajani is a Jordanian molecular biologist and professor at the Hashemite University, born to a Palestinian father and a Syrian mother; she describes herself as "half Palestinian and half Syrian with a Jordanian passport". {cite:wikipedia-rana-dajani-en} {cite:wikipedia-rana-dajani-ar}
 
-Ia menjadi terkenal karena dua karya: penelitiannya tentang genetika Circassian dan Chechnya di Yordania, studi korelasi genom secara menyeluruh, dan kepemimpinannya dalam legislasi Yordania tentang etika penelitian sel punca. Ia mendirikan program "We Love Reading", yang melatih ribuan perempuan dalam membaca dengan suara keras untuk anak-anak, mendirikan perpustakaan lingkungan di puluhan negara, dan memenangkan Penghargaan UNESCO King Sejong untuk Literasi pada tahun 2017. {cite:wikipedia-rana-dajani-en} {cite:unesco-we-love-reading}
+She is known for two bodies of work: her research on the genetics of Circassian and Chechen populations in Jordan and genome-wide association studies, and the stem-cell research ethics legislation it prompted in Jordan; and her founding of We Love Reading, which trains women to read aloud to children and builds neighbourhood libraries in dozens of countries, and which won the UNESCO King Sejong Literacy Prize in 2017. {cite:wikipedia-rana-dajani-en} {cite:unesco-we-love-reading}
 
-## Kehidupan Awal dan Pendidikan
-Biografi yang diterbitkannya mencantumkan tempat kelahirannya: Dhahran, Kerajaan Arab Saudi, yang sesuai dengan Wikidata; sedangkan untuk tahun kelahirannya (1964), baik artikel maupun biografinya tidak menyebutkan dirinya, dan nilai tanggal lahir di Wikidata tidak dapat digunakan, karena tahun tersebut disebutkan di sini sebagai bagian dari daftar pendiri yang tercatat dalam catatan orang tersebut. {cite:rana-dajani-cv} {cite:wikidata-rana-dajani}
+## Early life and education
+Her published curriculum vitae gives her place of birth as Dhahran, Saudi Arabia, which agrees with Wikidata. Her birth year (1964) is stated in neither article nor in her CV, and the Wikidata date-of-birth value is unusable; the year is recorded in her person record as the one given in the founder's century list, with that caveat attached. {cite:rana-dajani-cv} {cite:wikidata-rana-dajani}
 
-Ia meraih gelar budaya umum dari University of London pada tahun 1985, kemudian gelar sarjana biologi dari University of Jordan, dan gelar master biologi dari universitas yang sama pada tahun 1992. Ia menerima penghargaan kehormatan pertama untuk kedua gelar tersebut; kemudian PhD di bidang biologi molekuler dari University of Iowa pada tahun 2005; artikel berbahasa Arab menyebutkan kelulusannya dari Fakultas Sains di University of Jordan pada tahun 1989. {cite:wikipedia-rana-dajani-en} {cite:wikipedia-rana-dajani-ar}
+She took a General Certificate of Education from the University of London in 1985, then a BSc in biology and an MSc in biology (1992) at the University of Jordan, winning the First Honors Award for both degrees; the Arabic article dates her graduation from the university's Faculty of Science to 1989. She earned her PhD in molecular biology at the University of Iowa in 2005. {cite:wikipedia-rana-dajani-en} {cite:wikipedia-rana-dajani-ar}
 
 ## Career
-Ia mulai mengajar di Universitas Philadelphia di Yordania setelah meraih gelar master, mengajar selama lima tahun di Amman Academy, kemudian menjadi asisten profesor di Universitas Hashemite sekitar tahun 2005 dan profesor tetap di bidang biologi dan bioteknologi; ia mengelola Service Learning Center (2009–2010) dan Studies Center (2011–2012) di universitas tersebut. {cite:wikipedia-rana-dajani-en} {cite:wikipedia-rana-dajani-ar}
+After her master's she lectured at Philadelphia University in Jordan and taught for five years at Amman Academy. She became an assistant professor at the Hashemite University around 2005 and is a tenured professor of biology and biotechnology there; she directed its Center for Service Learning (2009–10) and its Center for Studies (2011–12). {cite:wikipedia-rana-dajani-en} {cite:wikipedia-rana-dajani-ar}
 
-Ia pernah menjadi profesor tamu di Yale Stem Cell Center (September 2012, Fulbright Research Fellowship 2012–2013), fellow di Radcliffe Institute for Advanced Study (terpilih pada Oktober 2017), peneliti tamu di Cambridge dan Stem Cell Therapy Center di Yordania, peneliti tamu dengan Zuzana Simonyova Fellowship di Gibson School University of Richmond (2019–2021), mentor di Amends Program di Stanford sejak 2012, anggota dewan penasihat Fitzgerald Institute, dan anggota dewan Mustafa Prize Foundation sejak Maret 2019. {cite:wikipedia-rana-dajani-en}
+She was a visiting assistant professor at the Yale Stem Cell Center (September 2012, on a Fulbright research scholarship, 2012–13), a fellow of the Radcliffe Institute for Advanced Study (selected October 2017), a visiting scholar at Cambridge and at the Stem Cell Therapy Center in Jordan, the Zuzana Simoniova Cmelikova Visiting Scholar at the Jepson School of Leadership Studies, University of Richmond (2019–21), a mentor in Stanford's AMENDS programme since 2012, a member of the Fetzer Institute's advisory council, and a member of the Mustafa Prize Foundation's advisory board from March 2019. {cite:wikipedia-rana-dajani-en}
 
-Ia adalah presiden Association for the Advancement of Science and Technology in the Arab World (SASTA), ikut mendirikan International Islamic Academy of Young Scientists (ICESCO), anggota dewan penasihat UN Women di Yordania sejak 2013, menjadi jurnalis lepas sejak 2011, serta editor majalah Frontiers in Immunology dan situs web Muslim-Science. {cite:wikipedia-rana-dajani-en}
+She is president of the Society for the Advancement of Science and Technology in the Arab World (SASTA), co-founded the Islamic World Academy for Young Scientists (ISESCO), has been a member of the UN Women Jordan Advisory Council since 2013, has written as a freelance journalist since 2011, and edits at Frontiers in Immunology and Muslim-Science.com. {cite:wikipedia-rana-dajani-en}
 
-## Penelitiannya
-Penelitiannya berfokus pada sinyal sel, genetika kelompok Circassian dan Chechnya di Yordania, studi korelasi skala genom pada diabetes dan kanker, serta sel punca; karyanya menghasilkan penerbitan Undang-Undang Etika Riset Sel Punca di Yordania dan regulasinya. {cite:wikipedia-rana-dajani-en} {cite:wikipedia-rana-dajani-ar}
+## Research
+Her research covers cell signalling, the genetics of Circassian and Chechen populations in Jordan, genome-wide association studies on diabetes and cancer, and stem cells; her work initiated Jordan's Stem Cell Research Ethics Law and its regulations. {cite:wikipedia-rana-dajani-en} {cite:wikipedia-rana-dajani-ar}
 
-## "Kami suka membaca"
-Ketika Al-Dajani kembali ke Yordania, ia mendapati tidak ada perpustakaan umum (dibandingkan dengan sekitar 9.000 perpustakaan di Amerika Serikat), sehingga ia memulai sesi membaca dengan suara keras untuk anak-anak, pertama di masjid, lalu membangun program 'We Love Reading' — yang dijalankan oleh organisasi 'Change' — untuk melatih perempuan sebagai duta membaca dengan suara keras dan mendirikan perpustakaan di lingkungan. {cite:wikipedia-rana-dajani-en}
+## We Love Reading
+Returning to Jordan, Dajani found that there were no public libraries (against some 9,000 in the United States). She began read-aloud sessions for children — the first were held in a mosque — and built We Love Reading, run by the NGO Taghyeer, on training women as read-aloud ambassadors and founding libraries in their neighbourhoods. {cite:wikipedia-rana-dajani-en}
 
-Sumber berbeda berdasarkan tahun awal: artikel UNESCO mengatakan program ini dimulai pada 2006, sementara narasi artikel bahasa Inggris menyatakan pendirian organisasi pada 2009 dan mengatakan "sejak didirikan pada 2010"; tanggal-tanggal tersebut dicatat sebagaimana adanya tanpa kesimpulan pasti. Angka-angka selalu diceritakan dengan caranya sendiri: program ini melatih lebih dari 7.000 perempuan di Yordania, Lebanon, dan Suriah serta mendirikan sekitar 1.500 perpustakaan di Yordania menurut artikel berbahasa Inggris tersebut. Pada 2024, perpustakaannya telah melebihi 4.000 di 60 negara, termasuk kamp pengungsi; artikel UNESCO menyebutkan 1.000 perpustakaan di dua belas gubernur Yordania dan satu program di kamp Zaatari, dengan sekitar 20.000 pelajar pada 2016, 60% di antaranya adalah perempuan. {cite:wikipedia-rana-dajani-en} {cite:unesco-we-love-reading}
+The sources differ on the starting date: UNESCO's article says she started the programme in 2006, while the English article's narrative places the founding of the NGO in 2009 and says "since its founding in 2010"; the dates are recorded as they stand. The figures are always dated: the programme had trained over 7,000 women across Jordan, Lebanon and Syria and established some 1,500 libraries in Jordan according to the English article; by 2024 it counted over 4,000 libraries in 60 countries, including refugee camps. UNESCO's article gives 1,000 libraries across Jordan's twelve governorates, a programme in the Zaatari refugee camp, and about 20,000 learners in 2016, 60 percent of them women. {cite:wikipedia-rana-dajani-en} {cite:unesco-we-love-reading}
 
-## Ditulis olehnya
-Ia menulis buku "Five Scarves: Doing the Impossible — If We Can Reverse the Fate of the Cell, Why Not Redefine Success?" (2018), dan buku "We Love Reading — Introduction" (2019). {cite:wikipedia-rana-dajani-en}
+## Books
+She is the author of Five Scarves: Doing the Impossible — If We Can Reverse Cell Fate, Why Can't We Redefine Success? (2018) and of We Love Reading — An Introduction (2019). {cite:wikipedia-rana-dajani-en}
 
-## Posisi dan Kritik
-Bagian ini harus dibaca sebagai penyajian posisi yang dikutip dari sumber, bukan sebagai penilaian dari museum.
+## Perspectives and criticism
+This section reports positions carried by the sources; they are not the museum's verdict.
 
-Al-Dajani digambarkan dalam sumber sebagai pendukung kuat teori evolusi biologis dalam kaitannya dengan Islam, dan aktivis dalam pendidikan dan pemberdayaan perempuan; dalam bukunya "Lima Syal" dan kuliahnya, ia memaparkan visi untuk mendefinisikan ulang kesuksesan melampaui indikator keuangan semata. Museum menampilkan posisi-posisi yang dikaitkan dengannya dan tidak mengadopsi penilaian terhadapnya. {cite:wikipedia-rana-dajani-en}
+The sources describe Dajani as a strong advocate for the theory of biological evolution in relation to the religion of Islam, and for women's education and empowerment; in Five Scarves and her lectures she argues for redefining success beyond financial measures alone. The museum reports these positions as hers and takes no view on them. {cite:wikipedia-rana-dajani-en}
 
-## Penghargaan dan Pengakuan
-Penghargaannya meliputi: King Sejong UNESCO Literacy Prize (2017), Library of Congress Literacy Award for Best Practices (2013), Synergos Award for Social Innovator in the Arab World (2009), WISE Prize (2014), Stars Impact Award, King Hussein Medal of Excellence Second Class (2014), King Hussein Medal of Honor (2014), dan pengangkatannya ke Women in Science Hall of Honor di Amerika Serikat S. Embassy di Amman (2015), Nansen Refugee Award dari UNHCR untuk Timur Tengah dan Afrika Utara (2020), Jacob Klaus Award for Social Entrepreneurship (2018), serta Fulbright and Eisenhower Fellowships. Ia dinobatkan oleh majalah Inggris Muslim Science sebagai salah satu ilmuwan paling berpengaruh di dunia Islam, menempati peringkat ketiga belas dalam daftar "100 Perempuan Arab Paling Berpengaruh di Dunia" menurut Arabian Business. {cite:wikipedia-rana-dajani-en} {cite:unesco-we-love-reading}
+## Awards and recognition
+Her awards include the UNESCO King Sejong Literacy Prize (2017), the Library of Congress Literacy Award for Best Practices (2013), the Synergos Arab World Social Innovator award (2009), the WISE Award (2014), a Stars Impact Award, the Order of Al Hussein for Distinguished Contributions, Second Class (2014), the King Hussein Medal of Honor (2014), induction into the US Embassy in Amman's Women in Science Hall of Fame (2015), the UNHCR Nansen Award for the Middle East and North Africa region (2020), the Jacob Klaus Social Entrepreneurship Award (2018), two Fulbright awards and an Eisenhower Fellowship. The UK-based Muslim Science Magazine named her among the most influential women scientists in the Islamic world, and Arabian Business ranked her 13th on its "World's 100 Most Powerful Arab Women" list. {cite:wikipedia-rana-dajani-en} {cite:unesco-we-love-reading}
 
 ## Personal life
-Al-Dajani adalah ibu dari empat anak. {cite:wikipedia-rana-dajani-en}
+Dajani is a mother of four. {cite:wikipedia-rana-dajani-en}
 
-## Referensi
-- Sumber-sumber yang disebutkan di atas, yang tercatat dalam `data/source/`.
-- Terjemahan dan penyuntingan selanjutnya dari artikel memerlukan tinjauan berkala dengan tanggal pembaruan yang jelas.
+## Sources
+- The defined sources cited above, registered in `data/source/`.
+- Later translations and edits of this article need periodic review with clear update dates.
