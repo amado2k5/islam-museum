@@ -2,17 +2,17 @@
 id: person/abu-l-baz-al-uqab
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/abu-l-baz-al-uqab.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/abu-l-baz-al-uqab.md}
 ---
-## Özet
-Abu al-Baz al-'Uqab, al-Mas'udi tarafından Bağdat Tawabi'si tarafından yorgun düşmüş biri olarak tanımlanan aldatıcı bir şeyhtir. {cite:muruj-al-dhahab p. 618-619}
+## Genel Bakış
+Bağdat'ın kötülerini kandıran kişi olarak tanımladığı kurnaz bir dolandırıcıdır ve el-Mes'udi. {cite:muruj-al-dhahab p. 618-619}
 
-## Onun numarası adaletle
-Bir noterin kapısına balta, sepet ve bir kavanozla geldi, dükkanlarını yıktı ve ev sahibinin bunu emrettiğini iddia etti. Sonra kıyafetlerinin kavanozdan çalındığını, bu yüzden adalet ve komşuların onu örttüğünü iddia etti. {cite:muruj-al-dhahab p. 618-619}
+## Onu noter önünde kandırdım
+Bir noterin kapısına balta, sepet ve kavanozla geldi. Dükkanları yıktı ve ev sahibinin sipariş verdiğini iddia etti. Sonra kıyafetlerinin kavanozdan çalındığını ve noter ile komşuların onu giydirdiğini iddia etti. {cite:muruj-al-dhahab p. 618-619}
 
-## Bakhtisho ile yaptığı numara
-Doktor Bakhtishu'yu eyerlerinden aldığı mum ve muhafızlarının verdiği yiyeceklerdeki anesteziklerle kandırdı. Sonra bir kutuya koydu ve [[person/al-mutawakkil|üç gecede bildiklerini evinden çalacağına bahse]] girerek Al-Mutawakkil'e götürdü. {cite:muruj-al-dhahab p. 618-619}
+## Bakhtisho'da onu kandırdım
+Doktor, Bakhtisho'yu yaktığı bir mumla kandırdı ve muhafızlarının yediği yemeğe koydu. Sonra mumu bir kutuya koydu ve yanına taşıdı. [[person/al-mutawakkil|Al-Mutawakkil]], üç gece içinde doktorun evinden bildiklerini çalacağına bahse girerdi. {cite:muruj-al-dhahab p. 618-619}
 
-## Kaynağa ihtiyaç duyulan
-Gerçek adı ve yaşam öyküsü ek kaynaklara ihtiyaç duyuyor.
+## Araştırmacılar İçin Notlar
+- Gerçek adı ve yaşam yolu ek kaynaklara ihtiyaç duyuyor.

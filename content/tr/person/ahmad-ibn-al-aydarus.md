@@ -2,11 +2,13 @@
 id: person/ahmad-ibn-al-aydarus
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-02, source: content/ar/person/ahmad-ibn-al-aydarus.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/ahmad-ibn-al-aydarus.md}
 ---
 ## Genel Bakış
-Ahmed bin Şeyh Hüseyin bin Şeyh Abdullah Al-Aydar, Allah'ın kutup ve alimi olarak tanımlandı; ışık onu yolun ustaları arasına yerleştirdi; ahlaki ve fiziksel mükemmellik, geniş bilgi, sağlıklı niyet ve ilişkilerinde dürüstlükle donatılmış gerçeğin ışığı oldu; birçok erdem ve ünlü olayla donatıldı. {cite:shadharat-dhahab p. 352}
+
+Ahmed bin Şeyh Hüseyin bin Şeyh Abdullah Al-Aidrus, İbn al-Imad tarafından "Yüce Allah'ı bilen kutup" olarak adlandırılır ve onu 968 Hicri yılında ölen biri olarak anar. {cite:shadharat-dhahab vol. 10 p. 513} 'Al-Nur' adlı kitaptan, onun Sufi tarikatının ustaları arasında olduğu, mükemmel karakter ve karakter, geniş bilgi, samimiyet ve samimi ilişkileri birleştiren hakikatın ışıklarını ortaya koyduğu anlatılır. Erdemleri çok sayılıydı ve koşulları iyi biliniyordu. {cite:shadharat-dhahab vol. 10 p. 513}
 
 ## Ölümü
-7 Cuma I'de Tarim'de öldü; anlatıcı, babasının onu büyük bir şiirle yas tuttuğunu söyler; şiir şöyle başlar: "Zorlama kaderdir ve yolunda devam et; berrak sudan sonra bulanık su gelir." {cite:shadharat-dhahab p. 352}
+
+Yedinci Cuma el-Avvel'de Tarim'de vefat etti. {cite:shadharat-dhahab vol. 10 p. 514} İbn al-İmad, babasının onu "O buyurur, kader onun yargısını verir — ve temiz olanlar onu takip eder" diye başlayan büyük bir ağıtla söylediğini söyler. {cite:shadharat-dhahab vol. 10 p. 514}

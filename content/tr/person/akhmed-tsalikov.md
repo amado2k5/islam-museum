@@ -2,17 +2,17 @@
 id: person/akhmed-tsalikov
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/akhmed-tsalikov.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/akhmed-tsalikov.md}
 ---
 ## Özet
 
 # Ahmed Tsalikoff
 
-Ahmad Tambulatovich Tsalikoff (Ahmad Tsalikati; 1882 – 2 Eylül 1928), yazar, önde gelen Oset figürü, Menşevik lider ve Rus devrimci Sünnileri arasında en önde gelen Müslüman siyasetçilerden biriydi. Terek bölgesindeki Noggau köyünde Müslüman bir Oset ailesinde doğdu, Stavropol Lisesi'nde okudu ve 1899'dan itibaren Moskova Üniversitesi Hukuk Fakültesi'nde eğitim aldı. Rus Sosyal Demokrat İşçi Partisi'ndeki Menşevik fraksiyonunun liderlerinden biri oldu. {cite:wikipedia-akhmed-tsalikov-ru}
+Ahmad Tembulatovich Tsalikkov (Ahmad Tsalikati; 1882 – 2 Eylül 1928), Osetyalı bir yazar ve kamu figürü, Menşevik lider ve Rus Devrimi'nin en önde gelen Müslüman politikacılarından biriydi. Tiryk bölgesindeki Ol-Nogkau'da, Oset Müslüman bir ailede doğdu ve Stavropol Lisesi'nde, 1899'dan itibaren Moskova Üniversitesi Hukuk Fakültesi'nde eğitim gördü. Rus Sosyal Demokrat İşçi Partisi'nde Menşevik fraksiyonunun lideri oldu.{cite:wikipedia-akhmed-tsalikov-ru}
 
-'Severny Caucasus', 'Otlikki Caucasus' ve Tatar gazetesi 'Suz' için yazdı. Mayıs 1917'de Moskova'daki Tüm Rusya Müslüman Konferansı'nın organizasyon komitesinde yer aldı ve Rus Müslümanlarının kültürel bağımsızlığı çağrısında bulundu. O yaz, Tüm Rusya İslam Konseyi onu Müslüman işlerinden sorumlu portföysuz bakan olarak Geçici Hükümet'e aday gösterdi ve İslami Danışma Meclisi listesinden Kurucu Meclis'e seçildi. 1918'de Tiflis'teki Kafkasya Dağlık Halkları Konseyi'ne başkanlık etti ve 1919'da Denikin'e karşı Kuzey Kafkasya ve Dağıstan Savunma Konseyi'nde görev yaptı. {cite:wikipedia-akhmed-tsalikov-ru}
+Severny Cafkass, Otlikki Kavkaz ve Tatar Suz gazetesi için yazdı ve Mayıs 1917'de Moskova'daki Rus İslam Kongresi'nin organizasyon komitesinde yer aldı; burada Rusya'daki Müslümanların kültürel özerkliği hakkında konuştu. O yaz, Rus İslam Konseyi ona geçici hükümette İslami işler bakanı olarak bir koltuk teklif etti ve Müslüman Şura listesinden Kurucu Meclis üyesi olarak seçildi. 1918'de Tiflis'teki Kafkasya Yaylaları Konseyi'ne başkanlık etti ve 1919'da Dinkin'e karşı Kuzey Kafkasya ve Dağıstan Savunma Konseyi'nde görev yaptı.{cite:wikipedia-akhmed-tsalikov-ru}
 
-Sovyetler Birliği'nin iktidara gelmesinden sonra önce Çekoslovakya'ya göç etti, burada "Kafkas Göretz" dergisini editörlüğünü yaptı ve 1926'da Prag'da "Kardeşe Kardeşe" adlı romanını yayımladı, ardından Polonya'ya gitti. 2 Eylül 1928'de Varşova'nın Braga kentinde hayatını kaybetti; 2003'te Vladikavkaz'da onun için bir anıt plaketi dikildi. {cite:wikipedia-akhmed-tsalikov-ru} {cite:wikidata-akhmed-tsalikov}
+Sovyetler Birliği'nin iktidara gelmesinden sonra önce Çekoslovakya'ya göç etti, burada Kafkaszski Goretz dergisini düzenledi ve 1926'da Prag'da "Kardeşe Karşı Kardeş" adlı romanını yayımladı, ardından Polonya'ya gitti. 2 Eylül 1928'de Varşova'nın Braga kentinde hayatını kaybetti; 2003'te Vladikavkaz'da bir anıt plaketi dikildi.{cite:wikipedia-akhmed-tsalikov-ru}{cite:wikidata-akhmed-tsalikov}
 
-Tsalikoff için İngilizce makale yok: Rusça makale tam anlatımı içeriyor ve Wikidata her iki yılda da aynı fikirde. Makalenin bilgi kutusu dinini "İslam" olarak veriyor ve Wikidata aynı genel değeri veriyor — tarikat dememiş tek bir organize aile — ve sadece ailesinin geçmişini veriyor, bu yüzden dini kaydı anonim.
+Tsalikoff'un İngilizce bir makalesi yoktur: Rusça makale tam anlatıdır ve Wikidata da yılları konusunda onunla aynı fikirdedir. Makalenin bilgi kutusunda dinini İslam olarak belirtir. Wikidata aynı genel değeri verir — okulun adı değil, organize bir aile — ve makale metni sadece aile geçmişini verir, bu yüzden inancı bilinmeyen olarak kaydedilir.

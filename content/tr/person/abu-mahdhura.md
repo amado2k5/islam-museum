@@ -2,23 +2,19 @@
 id: person/abu-mahdhura
 lang: tr
 source_lang: ar
-translators: ['Claude Code subagent (claude-haiku-5-5), machine translation, not read by a human']
-status:
-  review: published
-provenance:
-  generated_by: "Claude Code subagent (prose-gaps translation)"
-  model: claude-haiku-5-5
-  run: prose-gaps-translate-claude-person-9
-  source: "content/ar/person/abu-mahdhura.md"
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/abu-mahdhura.md}
 ---
-
 ## Özet
-Mekkeli bir sahâbî ve müezzindi. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5143}
+Mekke'den bir yoldaştı ve müezzindi. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5143}
 
-## Rivayet ve ezan
-Peygamber'den rivayet etti; ondan oğlu Abdülmelik, oğlunun oğlu Abdülaziz, Abdullah ibn Ubeydullah ibn Ebî Muleyke ve başkaları rivayet etti. Peygamber, Fetih günü ona Mekke'de ezan okuma görevini verdi. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5143}
+## Roman ve Azan
+Peygamber'den rivayet etti, oğlu Abdülmelik, torunu Abdülaziz, Abdullah bin Übeydullah ibn Ebi Muleykah ve diğerleri ondan rivayet etti. Peygamber, fetih gününde Mekke'de ezan etmesi için onu görevlendirdi. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5143}
 
-## el-A'lâm'daki biyografisi
-Zirikli, lakabıyla bilinen Evs ibn Ma'yr el-Cumahî'nin, yani Ebû Mahzûre'nin biyografisini verir; vefatını 59 H. (679 M.) olarak tarihlendirir ve onu İslâm'ın ilk müezzini olarak anar. Kureyşlidir, annesi Huzâa'dandır; adının ve babasının adının konusunda âlimlerin ihtilaf ettiğini belirtir. {cite:al-aalam vol. 2 p. 31} İslâm'a Hünayn'dan sonra girdiğini; ezanın bundan önce insanları namaza çağırmak için kuralsız bir çağrı olduğunu anlatır. Cî'râne'de işitilen, alay olsun diye taklit edilen uyumsuz bir sesle ilgili bir haber aktarır: Resûlullah Ebû Mahzûre'nin sesini beğendi, onu İslâm'a çağırdı ve o Müslüman oldu. {cite:al-aalam vol. 2 p. 31}
+## Medyadaki çevirisi
+Al-Zarkali, kunya Abu Mahdhura'sı olarak bilinen Aws ibn Mu'ayr al-Jumahi'yi çevirir ve ölümünü 59 Hicri (679 M.S.) olarak tarihlendirerek İslam'daki ilk müezzin olarak adlandırır. O, Huza'a'dan annesi Qureyşi idi ve alimlerin adı ile babasının adı konusunda farklı görüşler yaşadığı belirtilir. {cite:al-aalam vol. 2 p. 31} Hunayn'dan sonra İslam'ı benimsediğini ve öncesinde ezan çağrısının, uygun bir temel olmadan insanlara namaz kılmaya davet olduğunu söylüyor. Ayrıca El-Ceranah'ta kendisiyle alay eden uyumsuz bir ses duyulduğunu ve bu yüzden Allah'ın Resulinin Ebu Mahdhura'nın sesini beğendiğini ve onu İslam'a davet ettiğini, böylece İslam'ı benimsediğini anlatıyor. {cite:al-aalam vol. 2 p. 31}
 
-Ezanı öğrendikten sonra Peygamber'in özel müezzini yaptığını; Mekke müezzinliğini istediğini ve bunun gerçekleştiğini; ezan görevinin bir süre oğullarında ve kardeşinin oğullarında kaldığını; ondan hadisler rivayet edildiğini anlatır. {cite:al-aalam vol. 2 p. 31}
+Namaz çağrısını öğrendiğinde Peygamber'in onu özel müezzini olarak atadığı ve Mekke'nin müezzini olmak istediği, bunu yaptığı belirtilir. Ezan bir süre oğulları ve kardeşinin oğullarıyla kaldı ve ondan hadisler rivayet edildi. {cite:al-aalam vol. 2 p. 31}
+
+## İslami İçerik Ansiklopedisi'nde
+Kartta, adı ile babasının adı farklı olduğu ve Banu Cuma kökenli bir Qureyş olduğu belirtilmektedir. Hunayn Savaşı'ndan sonra Allah'ın elçisi sesini takdir edip İslam'a davet ettiğinde İslam'a geçti. Ezan çağrısını doğrudan ondan öğrendi ve böylece Mekke'deki müezzini oldu. Kendisinden hadisler rivayet edilmiştir ve 59 Hicri'de öldü {cite:islamenc 108/10140}.

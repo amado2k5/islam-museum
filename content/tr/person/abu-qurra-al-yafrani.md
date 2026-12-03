@@ -2,16 +2,16 @@
 id: person/abu-qurra-al-yafrani
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/abu-qurra-al-yafrani.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/abu-qurra-al-yafrani.md}
 ---
-## Özet
-Ebu Kurra el-Yafrani el-Zanati [[group/banu-yafran|, Abbasi hanedanının başında Tlemcen civarında]] Banu Yafran'ın liderlerinden biriydi. {cite:tarikh-ibn-khaldun-ibar}
+## Genel Bakış
+Liderlerden biri olan Abu Qura al-Yafrani al-Zanati [[group/banu-yafran|Bani Yafran]] Tlemcen bölgesinde, Abbasi devletinin başında. {cite:tarikh-ibn-khaldun-ibar}
 
-## İbn Haldun ile biyografisi
-İbn Haldun, halkını o bölgede yönettiğini ve Tebna'daki Emevi valisi Ömer bin Hafs'ı kuşattığını, ancak onu İfrikiye'ye geri dönmeye zorladığını belirtir. {cite:tarikh-ibn-khaldun-ibar}
+## İbn Haldun'daki anlatımı
+İbn Haldun, o bölgede halkının kralı olduğunu ve Emevi hükümdarı Ömer bin Hafs'ı Tabna'da kuşattığını, ancak onu Afrika'ya geri dönmeye zorladığını söyler. {cite:tarikh-ibn-khaldun-ibar}
 
-Muhammed bin Salah ve oğlu Ya'la tarafından Bani Yafran'ın liderliği kurulmadan önce, merkezi Mağrip'teki Zenata'nın önde gelen figürlerinden biri olarak kabul edilir. {cite:tarikh-ibn-khaldun-ibar}
+İbn Haldun, onu Fas'ın orta döneminde en önde gelen Znatalardan biri olarak görür; liderler daha sonra Muhammed ibn Salih ve oğlu Ya'la'da Banu Yafrane ile yerleşmeden önce. {cite:tarikh-ibn-khaldun-ibar}
 
-## Not
-Veriler sayfa numarasını veya ölüm yılını belirtmez; ek bir kaynak gereklidir.
+## Araştırmacılar İçin Notlar
+- Veriler sayfa numarasını veya ölüm yılını kaydetmez, bu da ek bir kaynak gerektirir.

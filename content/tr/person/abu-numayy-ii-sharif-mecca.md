@@ -2,18 +2,18 @@
 id: person/abu-numayy-ii-sharif-mecca
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/abu-numayy-ii-sharif-mecca.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/abu-numayy-ii-sharif-mecca.md}
 ---
 
 ## Özet
 
-Prens Ebu Nami Muhammed bin Barakat II ibn Muhammed ibn Barakat ibn Hasan ibn Ajlan al-Hasani, Mekke Emiri; 910 Hicri yılında doğdu ve uzun yıllar Mekke'nin valisi olarak kaldı. Ölümünden önce Mekke Emiri olarak görev yaptı ve daha sonra bağımsız oldu {cite:shadharat-dhahab p. 424-425}.
+Prens Ebu Nu'ma Muhammed bin Barakat II ibn Muhammed ibn Barakat ibn Hasan ibn Ajlan al-Hasani, Mekke Emiri. 910 Hicri yılında doğdu ve uzun yıllar Mekke Emiri olarak kaldı. Babası ölmeden önce iktidarı paylaştı ve daha sonra tek başına hüküm sürdü. {cite:shadharat-dhahab p. 424-425}.
 
-## Liderlik ve Görevden Alma
+## Sürüş ve kaldırma
 
-Bir yıl sonra Süleym Sultanlığı'ndan tahttan indirildi ve kuzeni İdris ona katıldı, ardından Aşura günü {cite:shadharat-dhahab p. 425} ölene kadar Mekke Emirliği'ne geri döndü.
+Salim'in yönetimi başladıktan bir yıl sonra görevinden alındı. Kuzeni İdris onunla iktidarı paylaştı, ardından Asura günü ölene kadar Mekke emirliğine döndü. {cite:shadharat-dhahab p. 425}.
 
-## Açık bir şekilde tasviri
+## Büyükelçi Aydınlığında Tasviri
 
-Al-Nur Al-Safar'in yazarı şöyle demiştir: Mekke'de daha etkileyici bir prens görmedim, daha yetenekli, daha etkili, daha merhametli ya da daha az tanınan. Birçok erdemiyle öne çıkıyordu {cite:shadharat-dhahab p. 425}.
+Al-Nur Al-Safir'in yazarı şöyle dedi: "Mekke'de hiç bu kadar etkileyici bir prens görmedim; ne daha yetenekli, ne daha etkileyici, ne daha güzel şiir yazıyor, ne bu kadar uzun süreli, ne bu kadar şefkatli ne de daha az saygın biri." Birçok iyi özelliğiyle ayırt ediliyordu. {cite:shadharat-dhahab p. 425}.

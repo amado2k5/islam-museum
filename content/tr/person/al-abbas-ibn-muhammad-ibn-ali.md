@@ -2,16 +2,15 @@
 id: person/al-abbas-ibn-muhammad-ibn-ali
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/al-abbas-ibn-muhammad-ibn-ali.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/al-abbas-ibn-muhammad-ibn-ali.md}
 ---
-
-## Özet
-Al-Abbas bin Muhammed bin Ali bin Abdullah bin Al-Abbas, iki halife Al-Saffah ve Al-Mansur'un amcasıdır. {cite:futuh-buldan-maarif-1407 p.260}
+## Genel Bakış
+Al-Abbas bin Muhammed bin Ali bin Abdullah bin Al-Abbas, iki halife Al-Saffah ve Al-Mansur'un amcası. {cite:futuh-buldan-maarif-1407 p.260}
 
 ## Kamkh Kuşatması
-Al-Baladhuri, Al-Mansur'un 149 Hicri yılında Musul Hadislerinden onu işgalcilere atadığını ve onlarla birlikte Kamkh'a baskın yapmasını emrettiğini anlatır. Al-Hasan ibn Qahtaba ile birlikte Malatya'ya kadar yürüdü, oradan Mira'yı taşıdılar ve ardından Kamkh'ta kamp kurdu. {cite:futuh-buldan-maarif-1407 p.260}
+Al-Baldhuri, Al-Mansur'un 149 Hicri yılında El-Musail Hadislerinden onu işgalcilerin komutanı olarak atadığını ve Kamkh'a onlarla birlikte saldırmasını emrettiğini anlatır. Al-Hasan bin Kahtabah ile birlikte Milatayn'a gitti, oradan erzak aldı ve ardından Kamkh'ta kamp kurdu. {cite:futuh-buldan-maarif-1407 p.260}
 
-Mancınıklar kuruldu ve Romalılar iki yüz Müslümanı taşlarla öldürdü, bu yüzden Müslümanlar tanklarla kaleyi ele geçirene kadar aldı. Bu baskınlar sırasında Warraq yağmuru ona eşlik etti. {cite:futuh-buldan-maarif-1407 p.260}
+Atıcı tuzağa düşürüldü ve Bizanslılar iki yüz Müslümanı taşlarla öldürdü. Müslümanlar kaleyi ele geçirene kadar sığınaklar inşa ettiler. Matar-Warraq bu baskında onunla birlikteydi. {cite:futuh-buldan-maarif-1407 p.260}
 
-Detaylar için: [[event/conquest-of-kamkh|Beyin gibi açık]].
+Detaylar için bakınız [[event/conquest-of-kamkh|Kamkh İstilası]].
