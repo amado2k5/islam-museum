@@ -2,12 +2,13 @@
 id: group/saba
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/group/saba.md}
 ---
 ## Overview
-Saba, the sons of Saba, on whom God sent the flood of al-Arim, according to al-Mas'udi. {cite:muruj-al-dhahab p.489-491}
+Saba, anak-anak Saba, yang Allah mengirimkan banjir-Nya yang menyenangkan, menurut Al-Mas'udi. {cite:muruj-al-dhahab p.489-491}
 
-## Their land
-Al-Mas'udi describes their land as among the most fertile land of Yemen and the richest in gardens and meadows. A rider would pass through their gardens with the sun never reaching him, because the land was covered with trees. They lived in the finest of life, and no king opposed them without their breaking him. {cite:muruj-al-dhahab p.489-491}
+## Tanah mereka
+Al-Mas'udi menggambarkan tanah mereka sebagai salah satu yang paling subur di Yaman dan terkaya akan taman serta padang rumput. Ksatria akan melewati taman mereka tanpa sinar matahari menyentuh mereka karena tanah itu dipenuhi pepohonan. Mereka hidup dengan kualitas hidup tertinggi, dan tidak ada raja yang menentang mereka kecuali untuk menghancurkannya. {cite:muruj-al-dhahab p.489-491}
 
-He then mentions, in the words of Khalid ibn Safwan, that a mouse damaged the dam, that a woman ruled them, and that a hoopoe guided them to Solomon. {cite:muruj-al-dhahab p.489-491}
+Ia kemudian menyebutkan, dalam kata-kata Khalid ibn Safwan, bahwa seekor tikus merusak bendungan, bahwa seorang wanita telah mengetahui mereka, dan bahwa Tawil membimbing mereka ke Salomo. {cite:muruj-al-dhahab p.489-491}

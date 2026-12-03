@@ -2,26 +2,27 @@
 id: group/builders-of-masjid-al-dirar
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/group/builders-of-masjid-al-dirar.md}
 ---
-## Summary
-Twelve men whom Ibn Ishaq names as builders of the mosque the Prophet ordered demolished; they are of Medina's people and its quarters. {cite:ibn-hisham-saqqa 4/174}
+## Ringkasan
+Dua belas orang yang disebut Ibn Ishaq sebagai pembangun masjid yang diperintahkan Nabi untuk dihancurkan, dan mereka berasal dari masyarakat Madinah dan sekitarnya. {cite:ibn-hisham-saqqa 4/174}
 
-## The members
-Khidham ibn Khalid, Tha'laba ibn Hatib, Mu'attib ibn Qushayr, Abu Habiba ibn al-Az'ar, Abbad ibn Hunayf, Jariya ibn Amir and his two sons Mujammi' and Zayd, Nabtal ibn al-Harith, Bahzaj, Bijad ibn Uthman, and Wadi'a ibn Thabit. {cite:ibn-hisham-saqqa 4/174} The table is in the [[dataset/builders-of-masjid-al-dirar|dataset]].
+## Anggota
+Khidham ibn Khalid, Tha'laba ibn Hatib, Mu'tab ibn Qushayr, Abu Habiba ibn al-Az'ar, 'Abbad ibn Hunayf, Jariyah ibn 'Amir dan putra-putranya Majma' dan Zayd, Nabatal ibn al-Harith, Bahzaj, Bajad ibn Uthman, dan Wadi'ah ibn Thabit. {cite:ibn-hisham-saqqa 4/174} Dan meja sudah masuk [[dataset/builders-of-masjid-al-dirar|dataset]].
 
-## The group's description
-Ibn Ishaq describes the mosque — on the Prophet's tongue — as "the mosque whose people do harm", and mentions that a verse descended concerning them; the judgement on their intentions in the book is reported from the account, not the museum's own word. {cite:ibn-hisham-saqqa 4/174}
+## Deskripsi kelompok
+Ibn Ishaq menggambarkan masjid sebagai "masjid yang umatnya tidak adil," menurut kata-kata Nabi, dan ia menyebutkan bahwa sebuah ayat telah diwahyukan tentang mereka; penilaian tentang niat mereka dalam kitab didasarkan pada riwayat, bukan dari pernyataan museum. {cite:ibn-hisham-saqqa 4/174}
 
 ## Source notes and markers of doubt
-- Ibn Ishaq's phrase "its builders" enumerates twelve men (p. 174); the name count matches if Jariya and his two sons are counted as three.
-- Wadi'a ibn Thabit: "of Banu Umayya [ibn Zayd]" — the bracketed addition is from manuscript (a) per the editors.
+- Kata 'Banuh' menurut Ibn Ishaq menghitung dua belas pria (hlm. 174), dan jumlah nama yang dijumlahkan sesuai dengan jumlah yang ia lakukan ketika menghitung seorang gadis budak dan tiga putranya.
+- Wadi'ah ibn Thabit: "dari Banu Umayyah [ibn Zayd]," dan tambahan dalam tanda kurung dari naskah (A) menurut editor.
 
 ## For Sprouts
-Twelve men of Medina's people, named by Ibn Ishaq as the builders of the mosque the Prophet ordered razed — 'the mosque whose people wronged' on the Prophet's tongue.
+Dua belas orang dari masyarakat Madinah yang dinamai Ibn Ishaq sesuai dengan para pembangun masjid yang diperintahkan Nabi untuk dihancurkan—masjid yang menurut Nabi dianggap tidak adil.
 
 ## For Explorers
-Twelve men Ibn Ishaq names as the builders of the mosque the Prophet ordered razed, of Medina's people and quarters: Khudham ibn Khalid, Tha'laba ibn Hatib, Mu'attib ibn Qushayr, Abu Habiba ibn al-Az'ar, Abbad ibn Hunayf, Jariya ibn Amir and his sons Mujammi' and Zayd, Nabtal ibn al-Harith, Bahzaj, Bijad ibn Uthman and Wadi'a ibn Thabit. Ibn Ishaq describes the mosque as 'the mosque whose people wronged' on the Prophet's tongue and records that a verse came down about them; the judgement on their intentions is quoted from the account, not the museum's word.
+Dua belas orang yang dinamai Ibn Ishaq sebagai pembangun masjid yang diperintahkan Nabi untuk dihancurkan. Mereka berasal dari masyarakat dan lingkungan Madinah: Khidham ibn Khalid, Thalaba ibn Hatib, Mu'tab ibn Qushayr, Abu Habiba ibn al-Az'ar, Abbad ibn Hunayf, Jariyah ibn 'Amir dan putra-putranya Majma' dan Zayd, Nabatal ibn al-Harith, Bahzaj, Bajad ibn Uthman, dan Wadi'ah ibn Thabit. Ibn Ishaq menggambarkan masjid itu sebagai 'masjid yang kaumnya tidak adil' dan menyebutkan bahwa sebuah ayat telah diwahyukan tentang mereka; penilaian tentang niat mereka didasarkan pada riwayat, bukan dari kata-kata Museum.
 
 ## For Scholars
-Twelve men Ibn Ishaq names as the builders of the mosque the Prophet ordered razed, of Medina's people and quarters: Khudham ibn Khalid, Tha'laba ibn Hatib, Mu'attib ibn Qushayr, Abu Habiba ibn al-Az'ar, Abbad ibn Hunayf, Jariya ibn Amir and his sons Mujammi' and Zayd, Nabtal ibn al-Harith, Bahzaj, Bijad ibn Uthman and Wadi'a ibn Thabit. Ibn Ishaq describes the mosque as 'the mosque whose people wronged' on the Prophet's tongue, and records that a verse came down about them; the judgement on their intentions in the book is quoted from the account, not the museum's word.
+Dua belas orang yang disebut Ibn Ishaq sebagai pembangun masjid yang diperintahkan Nabi untuk dihancurkan, dan mereka berasal dari masyarakat serta lingkungan Madinah. Mereka adalah: Khidham ibn Khalid, Thalaba ibn Hatib, Mu'tab ibn Qushayr, Abu Habiba ibn al-Az'ar, Abbad ibn Hunayf, Jariyah ibn 'Amir dan dua putranya Majma' dan Zayd, Nabatal ibn al-Harith, Bahzaj, Bajad ibn Uthman, dan Wadi'ah ibn Thabit. Ibn Ishaq menggambarkan masjid sebagai 'masjid yang umatnya tidak adil,' menurut kata-kata Nabi, dan menyebutkan bahwa sebuah ayat telah diwahyukan tentang mereka; penilaian tentang niat mereka dalam kitab didasarkan pada riwayat, bukan dari kata-kata Museum.

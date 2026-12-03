@@ -2,12 +2,13 @@
 id: group/masmuda
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/group/masmuda.md}
 ---
 ## Overview
-Masmuda are among the greatest Berber tribes, and among the branches of the Barnas according to the genealogists. Their homelands are the Dern mountains and their plains in the far Maghrib. {cite:tarikh-ibn-khaldun-ibar}
+Masmuda dianggap sebagai salah satu suku Berber terbesar dan cabang dari Barna menurut para ahli silsilah. Tanah kelahiran mereka adalah Pegunungan Dirne dan dataran mereka di Maghreb yang jauh. {cite:tarikh-ibn-khaldun-ibar}
 
-## In Ibn Khaldun
-Ibn Khaldun says that among their branches were Hintata, Barghawata, Bana and Hinta, and that the state of the Mahdi ibn Tumart and the Almohads arose among them. He says that at the beginning of Islam they followed the Safriyya of the Kharijites, until the caliphs and their worshippers turned them back from it. {cite:tarikh-ibn-khaldun-ibar}
+## Dalam Ibn Khaldun
+Ibn Khaldun mengatakan bahwa di antara cabang-cabang mereka adalah Hanta, Barghuta, Bana, dan Hanta, serta bahwa negara al-Mahdi ibn Tumart dan Almohad muncul di antara mereka. Ia mengatakan bahwa pada awal Islam, mereka mengikuti Safari Kharijit, hingga para khalifah dan para pelayan mereka menjauhkan mereka darinya. {cite:tarikh-ibn-khaldun-ibar}
 
-See also [[group/muwahhidun|the Almohads]], and [[group/berbers|the Berbers]].
+Lihat juga [[group/muwahhidun|Almohad]]، و [[group/berbers|Amazigh]].

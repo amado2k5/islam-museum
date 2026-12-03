@@ -2,29 +2,22 @@
 id: work/wafa-al-wafa
 lang: en
 source_lang: ar
-translators: []
-status:
-  review: published
-provenance:
-  generated_by: "Claude Code (OCR-harvest worker J)"
-  model: claude-opus-5-5
-  run: ocr-harvest-2026-11-04
-  source: "source/samhudi-wafa-al-wafa scan pp. 1-11, 151-156"
-  translator_of: content/ar/work/wafa-al-wafa.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/wafa-al-wafa.md}
 ---
-## Summary
-*Wafa' al-Wafa bi-akhbar dar al-Mustafa* is a history of [[place/medina|Medina]] by Nur al-Din Ali ibn Ahmad [[person/al-samhudi|al-Samhudi]], who died in 911 AH. {cite:samhudi-wafa-al-wafa p.5} Its editor Muhammad Muhyi al-Din Abd al-Hamid says it is the second of three books al-Samhudi, a resident of Medina, wrote on the same subject. {cite:samhudi-wafa-al-wafa p.6}
+## Ringkasan
+"Wafa al-Wafa bi Akhbar Dar al-Mustafa" adalah sebuah buku tentang sejarah [[place/medina|Madinah]] Untuk Nour al-Din Ali bin Ahmed [[person/al-samhudi|Al-Samhudi]] Ia meninggal pada tahun 911 H. {cite:samhudi-wafa-al-wafa p.5} Editornya, Muhammad Muhyiddin Abdul Hamid, mengatakan bahwa ini adalah buku kedua dari tiga buku yang ditulis oleh al-Samhudi, seorang penduduk Madinah, dan subjeknya sama. {cite:samhudi-wafa-al-wafa p.6}
 
-## The three books
-The first was a detailed book gathering every history of Medina he could find and what he had seen himself, which he names at the start of the second book [[work/iqtifa-al-wafa|"Iqtifa' al-Wafa"]]; it was never finished, because he left it in the Prophet's Mosque when he travelled to Mecca and it burned with the parts of the mosque that caught fire. {cite:samhudi-wafa-al-wafa p.6} The second is this book, a middle-sized work written at the request of one "whom it is a gain to obey and a loss to oppose", abridging the first "with moderation, not excess", with additions on the Noble Chamber, which he knew well from the building work in his day and from serving in its reconstruction. {cite:samhudi-wafa-al-wafa p.6} {cite:samhudi-wafa-al-wafa p.7} The third is an abridgement of about half its length, [[work/khulasat-al-wafa|"Khulasat al-Wafa"]]. {cite:samhudi-wafa-al-wafa p.7}
+## Tiga Buku
+Yang pertama adalah buku rinci di mana ia mengumpulkan apa yang dapat ia temukan tentang tanggal kota dan apa yang ia amati secara pribadi, yang ia beri nama di awal buku kedua [[work/iqtifa-al-wafa|"Melacak Kesetiaan"]], dan tidak selesai, karena penulis meninggalkannya di Masjid Nabi dan pergi ke Mekah, di mana lukisan itu dibakar di bagian-bagian masjid. {cite:samhudi-wafa-al-wafa p.6} Kedua, buku ini ditempatkan sebagai mediator sebagai tanggapan atas permintaan dari mereka yang 'mematuhinya sebagai domba dan membangkangnya didenda,' merangkum buku pertamanya 'dengan moderat,' dengan tambahan terkait berita dan landmark dari kamar bangsawan, mengingat apa yang ia saksikan dalam pembangunannya pada masanya dan kehormatannya dalam merekonstruksinya. {cite:samhudi-wafa-al-wafa p.6} {cite:samhudi-wafa-al-wafa p.7} Yang ketiga adalah ringkasan tentang setengah dari "Wafa al-Wafa" (Kesetiaan dan Kesetiaan). [[work/khulasat-al-wafa|"Ringkasan Kesetiaan"]]. {cite:samhudi-wafa-al-wafa p.7}
 
-## The chapters of volume one
-- **Chapter 1** on the names of the city. {cite:samhudi-wafa-al-wafa p.10}
-- **Chapter 2** on its merits, beginnings and end, in sixteen sections: its preference over other places, the call to live there and bear its hardships, honouring its people, the Prophet's prayers for it and the removal of its fever, its protection from the Dajjal and plague, healing by its soil and dates, its peculiarities, its sanctuary and its two hills Ayr and Thawr, the rulings of its sanctuary in eight questions, then its beginnings and end, its people's departure and [[event/waqat-al-harra|the event of al-Harra]], and [[event/nar-al-hijaz-654|the appearance of the fire of the Hijaz]]. {cite:samhudi-wafa-al-wafa p.10} {cite:samhudi-wafa-al-wafa p.11}
-- **Chapter 3** on its inhabitants in past times, the Prophet's arrival and his affairs there in the years of the hijra, in twelve sections, among them its inhabitants after the Flood and why the Jews settled there, why the Ansar came, their genealogy, their supremacy over the Jews and their encounter with Tubba', the quarters and forts of the Ansar's clans, and their wars. {cite:samhudi-wafa-al-wafa p.11}
+## Bab-bab Bagian Satu
+- **Bab Satu** tentang Nama-nama Kota Bangsawan. {cite:samhudi-wafa-al-wafa p.10}
+- **Bab Dua** tentang kebajikan, awal statusnya, dan apa yang akan membawa urusannya, dalam enam belas bab: memilihnya daripada yang lain, mendorong tinggal di dalamnya, kesabaran dengan tempat berlindungnya, menghormati umatnya, doa Nabi untuknya, penularan wabah darinya, perlindungannya dari Dajjal dan wabah, penyembuhan tanah dan kurmanya, karakteristiknya, larangan dan gunungnya, unta dan sapinya, aturan larangan dalam delapan hal, lalu awal status dan nasibnya, kemunculan rakyatnya, dan [[event/waqat-al-harra|Insiden Al-Hurra]]، و [[event/nar-al-hijaz-654|Kebangkitan Api Hejaz]]. {cite:samhudi-wafa-al-wafa p.10} {cite:samhudi-wafa-al-wafa p.11}
+- **Bab Tiga** membahas kisah para penduduknya di zaman kuno, kedatangan Nabi di sana, dan apa yang ia perintahkan selama tahun-tahun migrasi, dalam dua belas bab, termasuk penduduknya setelah banjir, alasan pemukiman orang Yahudi, alasan kediaman dan garis keturunan Ansar, penampilan mereka melawan orang Yahudi dan apa yang terjadi pada mereka dengan Tubba, pemukiman dan pemukiman suku Ansar, serta perang mereka. {cite:samhudi-wafa-al-wafa p.11}
 
-## His method
-In each section al-Samhudi gathers hadith and reports with their chains and sources, citing the hadith critics' judgements on them by name, as when he quotes al-Haythami on the narrators of a hadith about the fire of the Hijaz; then he discusses scholars' views, as when he answers al-Nawawi's statement that Medina is Hijazi, not Yemeni, with what he quotes from al-Shafi'i. {cite:samhudi-wafa-al-wafa p.153} {cite:samhudi-wafa-al-wafa p.154} For events in Medina he quotes witnesses, such as the letter of al-Qadi Sinan, judge of Medina, on the earthquake of 654 AH. {cite:samhudi-wafa-al-wafa p.155}
+## Metodenya
+Dalam setiap bab, Al-Samhudi mengumpulkan hadis dan tradisi beserta sumbernya, serta menyampaikan putusan para ulama hadis yang dikaitkan dengan penulisnya, seperti mengutip pernyataan Al-Haythami tentang 'Hadith Rijal' dari narasi Api Hijaz, lalu membahas pendapat para ulama, seperti pembahasan beliau tentang pernyataan Al-Nawawi bahwa Madinah adalah Hijazi, bukan Yaman, seperti yang ia kutip dari Al-Shafi'i. {cite:samhudi-wafa-al-wafa p.153} {cite:samhudi-wafa-al-wafa p.154} Dalam berita tentang apa yang terjadi di Madinah, ia mengutip saksi-saksi, seperti mengutip surat Hakim Sinan, hakim Madinah, tentang gempa bumi pada tahun 654 H. {cite:samhudi-wafa-al-wafa p.155}
 
-## The edition read
-Volume one of Muhammad Muhyi al-Din Abd al-Hamid's edition was read; he vocalized its rare words, added modern punctuation, short marginal headings and brief notes, and signed his preface at the end of Jumada al-Ula 1374 AH, 23 January 1955, at the request of Shaykh Muhammad "al-Mankani" (as the copy read has it), a resident of Medina; the copy read is published by Dar al-Kutub al-Ilmiyya, Beirut. {cite:samhudi-wafa-al-wafa p.1} {cite:samhudi-wafa-al-wafa p.7}
+## Edisi cetak
+Bagian pertama edisi Muhammad Muhyiddin Abdul Hamid dibacakan, yang ditandai dengan keanehan, tanda baca, judul singkat di pinggir, dan komentar singkat. Pendahuluannya ditandatangani dalam Salkh Jumada al-Awwal 1374 H, sesuai dengan 23 Januari 1955 M, atas permintaan Sheikh Muhammad 'Al-Mankani' (seperti dalam edisi cetak), yang tinggal di Madinah; edisi cetak diterbitkan oleh Perpustakaan Ilmiah di Beirut. {cite:samhudi-wafa-al-wafa p.1} {cite:samhudi-wafa-al-wafa p.7}

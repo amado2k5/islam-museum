@@ -2,12 +2,13 @@
 id: group/riyah-arabs
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/group/riyah-arabs.md}
 ---
 ## Overview
-Riyah ibn Hilal is a branch of [[group/banu-hilal|Banu Hilal]] ibn Amir. Ibn Khaldun describes them as among the most numerous Arab peoples in the Maghrib. {cite:tarikh-ibn-khaldun-ibar p.478}
+Riyah bin Hilal adalah cabang dari [[group/banu-hilal|Bani Hilal]] Ibn Amir. Ibn Khaldun menggambarkan mereka sebagai salah satu bangsa Arab paling banyak di Maroko. {cite:tarikh-ibn-khaldun-ibar p.478}
 
-## Their homelands
-Their lands were in the regions of Constantine, al-Salam and al-Zab. Among them were Utba in the regions of Bejaia, and a great many in the far Maghrib. Among them were the Banu Ali, emirs of Gabes. {cite:tarikh-ibn-khaldun-ibar p.478}
+## Tanah kelahiran mereka
+Tanah mereka berada di wilayah Konstantinus, Salam, dan Zeb. Di antaranya adalah Atbah di wilayah Bajaa, dan banyak di Maghreb Jauh. Di antara mereka adalah Banu Ali, pangeran Jabes. {cite:tarikh-ibn-khaldun-ibar p.478}
 
-Ibn Khaldun quotes Ibn Hazm's view of them: that they were among the branches of Banu Hilal "who corrupted Ifriqiya". This is Ibn Hazm's judgement as Ibn Khaldun relays it. {cite:tarikh-ibn-khaldun-ibar p.478}
+Ibn Khaldun mengutip pandangan Ibn Hazim tentang mereka: bahwa mereka adalah keturunan Banu Hilal "yang merusak Afrika." Ini adalah putusan Ibn Hazim yang diceritakan oleh Ibn Khaldun. {cite:tarikh-ibn-khaldun-ibar p.478}

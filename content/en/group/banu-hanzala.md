@@ -2,15 +2,16 @@
 id: group/banu-hanzala
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/group/banu-hanzala.md}
 ---
 ## Overview
-A branch of [[group/banu-tamim|Tamim]]: Banu Hanzala ibn Malik ibn Zayd Manat ibn Tamim. {cite:futuh-buldan-maarif-1407}
+Cabang dari [[group/banu-tamim|Tamim]]: Banu Hanzala bin Malik bin Zayd Manat bin Tamim. {cite:futuh-buldan-maarif-1407}
 
-## With Malik ibn Nuwayra
-The Prophet appointed Malik ibn Nuwayra to collect their alms. When he died, Malik released what he held of the obligatory dues and said to them: "Your wealth is your own affair, Banu Hanzala." {cite:futuh-buldan-maarif-1407}
+## Bersama Malik bin Nuwaira
+Nabi menunjuk Malik ibn Nuwayrah untuk mengumpulkan sedekah mereka. Ketika ia wafat, Malik membebaskan Malik dari tugas-tugas yang diembannya dan berkata kepada mereka: "Kekayaan kalian berasal dari urusan kalian, wahai putra Hanzala." {cite:futuh-buldan-maarif-1407}
 
-Abu Qatada al-Ansari testified, in the account of Malik's killing, that they had laid down their weapons and given the call to prayer. {cite:futuh-buldan-maarif-1407}
+Abu Qatada al-Ansari bersaksi dalam narasi pembunuhan Malik bahwa mereka meletakkan senjata dan menjadi panggilan untuk shalat. {cite:futuh-buldan-maarif-1407}
 
 ## Sajah
-Among them was Sajah bint Aws, or it is said bint al-Harith, who claimed prophethood during the events of the apostasy. {cite:futuh-buldan-maarif-1407}
+Di antara mereka adalah Al-Sajah bint Aws, atau disebut bint Al-Harith, yang mengklaim sebagai nabi selama peristiwa murtad. {cite:futuh-buldan-maarif-1407}

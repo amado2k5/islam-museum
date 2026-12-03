@@ -2,17 +2,18 @@
 id: group/banu-amr-ibn-awf
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/group/banu-amr-ibn-awf.md}
 ---
 
-## Summary
-A clan of the people of Medina, from which Ibn Ishaq names Murara ibn al-Rabi', Abbad ibn Hunayf and Khidham ibn Khalid (of the branch Banu Ubayd ibn Zayd) {cite:ibn-hisham-saqqa 4/174, 178}.
+## Ringkasan
+Sebuah klan dari masyarakat Madinah, termasuk nama Ibn Ishaq Mararah bin Al-Rabi', 'Abbad bin Hana'if, dan Khidr bin Khalid (dari cabang Banu Ubaid bin Zaid) {cite:ibn-hisham-saqqa 4/174, 178}.
 
-## In this batch
-Ibn Ishaq attributes to it [[person/khidham-ibn-khalid|Khidham ibn Khalid]], of the branch [[group/banu-ubayd-ibn-zayd|Banu Ubayd ibn Zayd]], [[person/abbad-ibn-hunayf|Abbad ibn Hunayf]], and [[person/murara-ibn-al-rabi|Murara ibn al-Rabi']] {cite:ibn-hisham-saqqa 4/174, 178}.
+## Dalam batch ini
+Ibn Ishaq dikaitkan dengan beliau [[person/khidham-ibn-khalid|Khadrim bin Khalid]], dari cabang [[group/banu-ubayd-ibn-zayd|Bani Ubaid bin Zaid]], [[person/abbad-ibn-hunayf|Abbad bin Hanayef]]، و [[person/murara-ibn-al-rabi|Marara bin Al-Rabie]] {cite:ibn-hisham-saqqa 4/174, 178}.
 
 ## Source notes and markers of doubt
-- The text on these pages does not name all of its members. The list is partial, drawn from the names that are mentioned.
+- Teks di halaman-halaman ini tidak menyebutkan nama semua anggotanya. Daftar tersebut bersifat parsial, diambil dari nama-nama yang disebutkan.
 
-## Abu Afak and Salim ibn Umayr
-Also from them, and from Banu Ubayda, is [[person/abu-afak|Abu Afak]]. Ibn Ishaq says his hypocrisy came to light, and that he composed verses disparaging the Prophet. Also from them is his killer, [[person/salim-ibn-umayr|Salim ibn Umayr]], one of the "weepers". See [[event/killing-of-abu-afak|the account]] {cite:ibn-hisham-saqqa 4/284} {cite:ibn-hisham-saqqa 4/285}.
+## Abu Afaq dan Salim bin Umair
+Dan juga dari mereka, dan dari Banu Ubaydah, [[person/abu-afak|Abu Afaq]]. Ibn Ishaq berkata bahwa kemunafikannya telah terbongkar, dan bahwa ia telah menulis ayat-ayat yang menghina Nabi. Di antaranya juga ada pembunuhnya, [[person/salim-ibn-umayr|Salim bin Umair]], salah satu dari "menangis." Lihat [[event/killing-of-abu-afak|Akun]] {cite:ibn-hisham-saqqa 4/284} {cite:ibn-hisham-saqqa 4/285}.

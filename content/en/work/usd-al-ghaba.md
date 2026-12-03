@@ -2,9 +2,10 @@
 id: work/usd-al-ghaba
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/usd-al-ghaba.md}
 ---
-## Overview
-"Usd al-Ghaba fi Marifat al-Sahaba" (The Lions of the Thicket: Knowing the Companions), a book on the names of the Companions by Ibn al-Athir al-Jazari. The author of "Al-Tajrid" described it as precious and comprehensive. {cite:kashf-zunun-furqan p. 398}
+## Ringkasan
+"Asad al-Ghabah fi Ma'rifat al-Sahabah" adalah buku Ibn al-Athir al-Jazari tentang nama-nama Para Sahabat. Penulis "At-Tajreed" menggambarkannya sebagai buku yang berharga dan diteliti secara mendalam. {cite:kashf-zunun-furqan p. 398}
 
-It gathers the Companions named in four books: the book of Ibn Manda, the book of Abu Nu'aym, the book of Abu Musa al-Isfahani, which is a supplement to Ibn Manda, and the book of Ibn Abd al-Barr, with the author's own additions. He gave the mark (d) to Ibn Manda, (a) to Abu Nu'aym, (b) to Ibn Abd al-Barr, and (s) to Abu Musa. {cite:kashf-zunun-furqan p. 398}
+Di dalamnya, para sahabat yang disebutkan dikumpulkan dalam empat buku: kitab Ibn Mandah, kitab Abu Nu'aym, kitab Abu Musa al-Isfahani yang merupakan suplemen untuk Ibn Mandah, dan kitab Ibn Abd al-Barr, beserta tambahan dari penulis. Ia memberikan tanda (D) kepada Ibn Mandah, (A) kepada Abu Nu'aym, (B) kepada Ibn Abd al-Barr, dan (S) kepada Abu Musa. {cite:kashf-zunun-furqan p. 398}
