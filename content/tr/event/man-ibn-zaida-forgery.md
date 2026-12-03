@@ -2,16 +2,16 @@
 id: event/man-ibn-zaida-forgery
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/event/man-ibn-zaida-forgery.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/event/man-ibn-zaida-forgery.md}
 ---
-## Özet
-[[person/man-ibn-zaida|, Ma'n ibn Za'idah'ın]] [[person/umar-ibn-al-khattab|Ömer]] döneminde halifelik yüzüğüne kazıma yaptığını ve böylece Kufa'nın vergi gelirlerinden para elde ettiğini anlatır. {cite:futuh-buldan-maarif-1407}
+## Genel Bakış
+Al-Balduri şöyle anlatıyor [[person/man-ibn-zaida|Bin Zada tarafından]] Halife'nin mührünün yazıtı [[person/umar-ibn-al-khattab|yaş]], böylece Kufe'nin arazi vergisinden gelir elde eder. {cite:futuh-buldan-maarif-1407}
 
-## Hapis ve kaçış
-[[person/al-mughira-ibn-shuba|el-Muğira ibn Şuba'ya emrini yerine getirmesi için bir mektup]] yazdı ve böylece Ma'n hapsedildi. Ma'n, devesini ve cariyesini ailesine göndererek kaçmak için bir plan yaptı ve geceleyin Ömer'in sarayına, Ömer'in gece namazını kılanları sabah namazı için uyandırdığı sırada ulaştı. Ona tövbe ederek geldiğini söyledi. {cite:futuh-buldan-maarif-1407}
+## Hapishane ve Kaçış
+Omar şöyle yazdı [[person/al-mughira-ibn-shuba|El-Muhira bin el-Şube]] emrini yerine getirmek için Ma'an'ı hapse attı. Gitmeyi planladı: Ailesine devesini ve hizmetçisini getirmelerini gönderdi ve gece Umar'a ulaşana kadar ayrıldı; Umar, gece şafak namazı için dua edenleri uyandırırdı. Ona pişmanlıkla geldiğini söyledi. {cite:futuh-buldan-maarif-1407}
 
-## Ömer'in yönettiği şey
-Ömer halka danıştı. Biri, "Elini kesin," dedi; diğeri, "Çarmıha gerin," dedi. [[person/ali-ibn-abi-talib|Ali]], "Yalan söyleyen adam, kendi derisiyle cezalandırılmayı hak eder," dedi. Bunun üzerine Ömer onu dövdürdü ve hapse attırdı. Sonra bir süre sonra onu fark etti, ganimetleri onunla paylaştı ve serbest bıraktı. {cite:futuh-buldan-maarif-1407}
+## Omar'ın kararı
+Ömer halkla danıştı. Birisi dedi ki: Elini kesin; diğeri dedi ki: Çarmıha gerin. [[person/ali-ibn-abi-talib|Ali]] Yalan söyleyen adamın kendi sevincinde cezalandırıldığını söyledi. Omar onu dövdü ve hapse attı, sonra bir süre sonra fikrini değiştirdi, parayı onunla paylaştı ve serbest bırakıldı. {cite:futuh-buldan-maarif-1407}
 
-Etkinlik verilerindeki konum: [[place/kufa|Kufa]].
+Olay verisindeki yer şudur: [[place/kufa|Kufa]].

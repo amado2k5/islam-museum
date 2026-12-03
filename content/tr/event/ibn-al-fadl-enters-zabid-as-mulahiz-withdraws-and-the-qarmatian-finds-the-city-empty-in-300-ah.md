@@ -2,12 +2,12 @@
 id: event/ibn-al-fadl-enters-zabid-as-mulahiz-withdraws-and-the-qarmatian-finds-the-city-empty-in-300-ah
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/ibn-al-fadl-enters-zabid-as-mulahiz-withdraws-and-the-qarmatian-finds-the-city-empty-in-300-ah.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/event/ibn-al-fadl-enters-zabid-as-mulahiz-withdraws-and-the-qarmatian-finds-the-city-empty-in-300-ah.md}
 ---
 
-## Özet
-İbn el-Fadl, gözlemci olarak Zabid'den ayrıldıktan sonra girer ve şehri 300 Hicri yılında para ve insansız bulur.
+## Genel Bakış
+İbn el-Fadl, Al-Malalhaz'dan ayrıldıktan sonra Zabid'e girer ve 300 Hicri'de şehri para ve insan olarak görmez.
 
 ## Detaylar
-İbn Fadl, Zabid'de bir gözlemci aramaya çıktı. Jarrah, İbn Fadl ile yazışmış ve mektubun ifadesine inanmadığını belirtti. İbn Fadl ona güvenle çıkmasını istedi, böylece Jarrah Tihama dağlarına kadar dışarı çıktı, İbn Fadl ise Zabid'e gitti. Mu'taḥab, yoldaşları ve kasaba halkıyla birlikte dışarı çıktı, böylece Tihama'ya dağıldılar ve Muş'sat baskına gitti. Karmati Zabid'e girdi ama ne servet ne de kimse buldu.
+İbn el-Fadl, Zabad'da Malahiz'e karşı yola çıkar. İbn el-Fadl ile temas halinde olan ve kitapta inançsızlığına katıldığını belirten Jarrah'tan, güvenlik sözü altında çıkmasını ve bunu Tihama'daki Mawar'a bile yapmasını ister. İbn el-Fadl Zabad'a varır; Malahiz adamları ve şehir sakinleriyle birlikte ayrılır, Tihama boyunca yayılırlar ve Al-Milh Al-Muhajcam'a gider. Kitap daha sonra Karmatinin Zabid'e girdiğini ve ne para ne de kimseyi bulduğunu söyler; hükümde kimin ilgili olduğu belirtilmez ve bağlam İbn al-Fadl'a atıfta bulunur. Hüküm bir gün belirtmez, bu yüzden sadece Sünnet'ten bahseder.

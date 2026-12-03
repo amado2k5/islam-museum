@@ -2,11 +2,11 @@
 id: event/jahiz-final-years-basra
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/jahiz-final-years-basra.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/event/jahiz-final-years-basra.md}
 ---
-## Özet
-İlerleyen yıllarında Al-Jahiz felç geçirdi. Sağ yarısını aşırı sıcaklık nedeniyle sandalet ve kafurla boyardı, sol yarısı ise çakıl taşlarıyla uygulandığında uyuşma ve şiddetli soğuk algınlığına neden olurdu. Hastalığı sırasında şöyle derdi: "Vücudum zıtlıklarla doluydu {cite:wafayat-ayan p. 405} {cite:muruj-al-dhahab p. 568-569}.
+## Genel Bakış
+İlerleyen yıllarında, önceden yapılmış adam hemipleji hastalığı yaşadı: sağ tarafı ısı için sandal ağacı ve kafurla boyanmıştı, sol tarafı ise makasla kesilse bile hissedilmiyordu. O kadar uyuşuk ve soğuktu ki uyuşmuştu; hastalığı sırasında vücudundaki organları uzlaştırdığını söyledi {cite:wafayat-ayan p. 405} {cite:muruj-al-dhahab p. 568-569}.
 
 ## Bağdat'tan ziyaretçi
-İbn Hallikan bazı Barmakilerden şöyle anlatır: Deniz yoluyla yelken açtı ve Basra'ya indi; burada El-Cahiz'in felç geçirdiği bildirildi. Ölümünden önce onu görmek istedi, bu yüzden içeri girip selamladı ve nazikçe geri dönerek kendisine bir türbe almasını istedi. Haberini gizlemesine rağmen şaşırarak ayrıldı {cite:wafayat-ayan p. 405}.
+İbn Khalkan, bir Baramikah'tan anlatır ki, Basra'ya yelken açmış, hazır adamın orada felçli olduğunu duymuş ve ölmeden önce onu görmek istemiştir; hazır adam selamlaşarak geri dönmüş ve ona bir meropalan almasını istemiştir—bu da ziyaretçiyi şaşırtmıştır; yaşlı adam tereddütlerine rağmen görevini tahmin etmiş {cite:wafayat-ayan p. 405}.

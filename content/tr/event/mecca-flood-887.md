@@ -2,14 +2,14 @@
 id: event/mecca-flood-887
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/mecca-flood-887.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/event/mecca-flood-887.md}
 ---
-## Özet
-887 Hicri yılında, Zulü Kı'de'de, 'Şadharat al-Dhahab' tarafından daha önce duyulmamış kadar büyük bir sel Mekke'de bir sel geldi. Mekke'nin evlerinin yaklaşık dörtte birinin yıkıldığı, Mükm-Camii'de Kabe'nin kapısının tıraş edilmesine izin verildiği ve orada ölenlerin sadece Allah tarafından sayıldığı belirtilmiştir. {cite:shadharat-dhahab p. 346}
+## Genel Bakış
+Zulü-Kida 887 H.'de, Mekke'ye eşi benzeri görülmemiş bir sel geldi ve "Şadhara al-Dhahab" (Altın Çeşmesi) olarak tanımlandı. Mekke'nin evlerinin yaklaşık dörtte birini yıktığı, Kutsal Camii'den geçtiği, Kabe'nin kapısına ulaştığı ve orada ölenleri Allah'tan başka kimsenin sayamadığı söylenir. {cite:shadharat-dhahab p. 346}
 
 ## Kaynağın söyledikleri
-Bu açıklamalar doğrudan kaynaktan alınmakta olup, istatistik değil, tahmindir. Verilerde mağdur sayısı veya etkilenen mahallelerin sıralaması yoktur, bu da ek bir kaynak gerektirir.
+Bu tanımlar kaynağın kendisinin ifadesidir ve tahminlerdir, başka bir şey değildir. Veriler, ek kaynak gerektiren mağdurlar veya etkilenen bölgeler için rakamlar sunmamaktadır.
 
 ## Tarihçe
-Dhu al-Qi'dah 887 Hicr ve Gregoryen karşılığı (yaklaşık 1482 MS) türemiş bir dönüşümdür. {cite:shadharat-dhahab p. 346}
+Dhu al-Qi'dah 887 Hicri, Gregoryen karşılığı (yaklaşık 1482) ondan türemiştir. {cite:shadharat-dhahab p. 346}
