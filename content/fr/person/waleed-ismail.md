@@ -2,27 +2,27 @@
 id: person/waleed-ismail
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/waleed-ismail.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/waleed-ismail.md}
 ---
 
 ## Résumé
 
-Walid Ismail Muhammad Ismail (né en 1975) — kunya Abu Aisha, surnommé Al-Dafi' (« le Défenseur ») — est un prédicateur salafiste égyptien né à al-Hanoville, dans le district d'al-Ajami à Alexandrie, diplômé de l'Institut de préparation des prédicateurs, connu pour ses débats télévisés et diffusés en direct en défense des Compagnons et de la maison du Prophète. {cite:wikipedia-waleed-ismail-ar} Il est membre et porte-parole de la Coalition du Courant islamique pour la défense des Compagnons et d'Ahl al-Bayt, et sa chaîne officielle YouTube (@waleedismail1) diffuse ses débats et émissions diffusées. {cite:wikipedia-waleed-ismail-ar} {cite:youtube-waleedismail1} L'article Wikipédia en anglais « Walid Ismail » est un homme différent, un footballeur libanais, et n'a pas été utilisé. {cite:wikipedia-waleed-ismail-ar}
+Walid Ismail Muhammad Ismail (né en 1975), surnommé Abu Aisha et surnommé « Al-Da'if », est un prédicateur salafiste égyptien né dans le quartier de Hanoville à Alexandrie. Il est diplômé de l'Institut de Préparation aux Prédicateurs et est connu pour ses débats télévisés et son plaidoyer en direct des Compagnons et d'Ahl al-Bayt. {cite:wikipedia-waleed-ismail-ar} Il est membre de la Coalition du Courant Islamique pour la Défense des Compagnons et de la Famille et en est le porte-parole. Il possède une chaîne YouTube officielle (@waleedismail1) qui publie ses débats et ses émissions de diffusion. {cite:wikipedia-waleed-ismail-ar} {cite:youtube-waleedismail1}
 
 ## Carrière
 
-Ismail a grandi à Alexandrie et s'est formé à l'Institut de Préparation des Prédicateurs, puis s'est fait connaître lors de débats religieux télévisés et de diffusions en direct sur les plateformes sociales, se spécialisant dans les réponses aux interlocuteurs chiites sur les questions concernant les Compagnons et la famille du Prophète. {cite:wikipedia-waleed-ismail-ar} Il a rejoint la Coalition du Courant islamique pour la défense des Compagnons et d'Ahl al-Bayt et en est devenu le porte-parole ; l'article, citant le journal Al-Watan, rapporte que la coalition a lancé la chaîne « Fatima ». {cite:wikipedia-waleed-ismail-ar} Sa chaîne officielle diffuse en direct ses débats et ses cours, et sa description fait référence à ses propres comptes de soutien et de contact. {cite:youtube-waleedismail1}
+Walid Ismail a grandi à Alexandrie et a été diplômé de l'Institut de préparation des prédicateurs, puis s'est distingué lors de débats religieux télévisés et de diffusions en direct sur les réseaux sociaux, se spécialisant dans la réponse aux interlocuteurs chiites sur des questions liées aux Compagnons et à Ahl al-Bayt. {cite:wikipedia-waleed-ismail-ar} Il a rejoint la Coalition de la Courante islamique pour défendre les amis et la famille et en est devenu le porte-parole. Le journal Al-Watan — comme rapporté dans l'article — a rapporté que la coalition avait lancé la chaîne « Fatima ». {cite:wikipedia-waleed-ismail-ar} Il diffuse ses débats et leçons en direct sur sa chaîne officielle, et transmet ses descriptions de chaînes aux comptes officiels de support et de communication. {cite:youtube-waleedismail1}
 
 ## Œuvres
 
-Ses émissions sont le débat et la diffusion plutôt que le livre imprimé ; sa chaîne officielle regroupe ses séries de débats et de réponse, et l'article en arabe cite des extraits de la chaîne lors de ses déclarations de 2025. {cite:wikipedia-waleed-ismail-ar} {cite:youtube-waleedismail1}
+Son travail repose davantage sur le débat et la diffusion que sur l'écriture imprimée ; sa chaîne officielle regroupe une série de débats et de réponses, et des articles en arabe citent des extraits de sa chaîne pour documenter ses déclarations en 2025. {cite:wikipedia-waleed-ismail-ar} {cite:youtube-waleedismail1}
 
-## Opinions et critiques
+## Position et critiques
 
-Cette section rapporte ce que les sources attribuent à lui et au camp adverse, et le musée n'adopte aucun verdict. L'article arabe décrit Ismail comme un prédicateur salafiste connu pour affronter les missionnaires chiites lors des débats, et présente ses positions en défense des Compagnons et de la maison du Prophète dans ses propres mots et ceux de sa coalition. {cite:wikipedia-waleed-ismail-ar} Ses opposants au débat répondent selon le point de vue opposé ; l'article unique disponible ne présente pas en profondeur les deux camps, si bien que le musée consigne l'activité et l'affiliation à la coalition telles qu'elles sont données. {cite:wikipedia-waleed-ismail-ar}
+Cette section présente des sources attribuées au biographe et à ses collègues, sans que le musée ne porte de jugement à son sujet. L'article arabe décrit Walid Ismail comme un prédicateur salafiste connu pour avoir fréquemment affronté les missionnaires chiites lors de débats, et exprimé sa position de défense des Compagnons et d'Ahl al-Bayt à travers ses propres mots et le langage de la coalition. {cite:wikipedia-waleed-ismail-ar} Ses débatteurs ont répondu sous des perspectives opposées, et l'article disponible est une source unique qui ne présente pas en profondeur ces deux points de vue, donc le musée ici ne présente que les activités de coalition et d'affiliation comme mentionné. {cite:wikipedia-waleed-ismail-ar}
 
 ## Références
 
-- Article de Wikipédia arabe « Walid Ismail (Prédicateur) », révision 72434791.
-- La chaîne YouTube officielle de Waleed Ismail (@waleedismail1).
+- Article de Wikipédia arabe « Walid Ismail (prédicateur) », recensé 72434791.
+- La chaîne YouTube officielle de Walid Ismail (@waleedismail1).

@@ -2,16 +2,16 @@
 id: person/waki-ibn-al-dawraqiyya
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/waki-ibn-al-dawraqiyya.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/waki-ibn-al-dawraqiyya.md}
 ---
 ## Vue d'ensemble
-Waki' ibn al-Dawraqiyya al-Qurai', Abu Rabi'a, dont le père s'appelait Umayra. Il est attribué à sa mère, qui faisait partie des captifs de Dawraq {cite:futuh-buldan-maarif-1407}.
+et Ki ibn al-Duraqiya al-Qurai, Abu Rabi'ah, dont le père s'appelait Amira. Il est associé à sa mère, qui fut l'une des captives d'al-Duwraq. {cite:futuh-buldan-maarif-1407}.
 
-## Avec Ibn Khazim
-al-Baladhuri rapporte qu'il poignarda Ibn Khazim avec Bujayr ibn Warqa', et s'assit sur sa poitrine en vengeance pour son frère maternel Duwayla. Ibn Khazim lui répondit par des mots durs {cite:futuh-buldan-maarif-1407}.
+## Bersama Ibn Khazem
+Al-Baldhuri raconta qu'il avait poignardé Ibn Khazim avec Bujir ibn Warqa, et s'était assis sur sa poitrine en guise de vengeance pour son frère de la part de la mère de Duwaila. Ibn Khazim répondit par des paroles dures {cite:futuh-buldan-maarif-1407}.
 
 ## Description
-al-Baladhuri le décrit comme grossier et de grande stature. Il rapporte qu'il a mangé une plante en priant, qu'il a bu du vin et a défendu cela en vers {cite:futuh-buldan-maarif-1407}.
+Al-Baldhuri le décrivit comme rude et corpulent. Il mentionna qu'il mangeait des plantes en priant, buvait du vin et les défendait par sa poésie {cite:futuh-buldan-maarif-1407}.
 
-Ce sont des rapports qu'al-Baladhuri transmet, et ils ont besoin d'une source supplémentaire.
+Ces rapports sont rapportés par Beldouri et nécessitent des sources supplémentaires.

@@ -2,25 +2,26 @@
 id: person/umm-sharik-al-dawsiyya
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/umm-sharik-al-dawsiyya.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/umm-sharik-al-dawsiyya.md}
 ---
-## Vue d'ensemble
-[[person/umm-sharik-al-dawsiyya|um Sharik al-Dawsiyya]], l'une des femmes émigrantes. Elle était issue des femmes de Quraysh puis des Banu Amir ibn Lu'ayy, et était mariée à Abu al-Akrar al-Dawsi {cite:marifat-sahaba-abu-nuaym p.3552}.
 
-## Son islam et son appel à La Mecque
-Abu Nu'aym rapporte, d'après Ibn Abbas, que « l'islam entra au cœur d'um Sharik, et elle l'embrassa alors qu'elle était à La Mecque », et qu'elle avait l'habitude d'entrer secrètement auprès des femmes de Quraysh, les appelant à l'islam et les encourageant à y participer, jusqu'à ce que sa liaison soit connue du peuple de La Mecque, et qu'ils la s'emparent {cite:marifat-sahaba-abu-nuaym p.3552}.
+## Résumé
+[[person/umm-sharik-al-dawsiyya|Um Shrek Al-Dosiya]], de Muhajirat, qui était une femme Quraysh, puis plus tard de la femme de Banu Amir ibn Lu'ayy, ainsi que sous Abu al-Akra al-Dawsi {cite:marifat-sahaba-abu-nuaym ص3552}.
 
-## Sa captivité et son transport
-Le rapport indique qu'ils lui ont dit : « Sans votre peuple, nous vous aurions fait ce que nous avons fait, mais nous vous renverrons auprès d'eux. » Ils la mirent sur un chameau sans rien de doux sous elle, et la laissèrent pendant trois nuits sans la nourrir ni lui donner à boire {cite:marifat-sahaba-abu-nuaym p.3552}.
+## L'islam et son appel à La Mecque
+Abu Nu'aym raconta d'Ibn Abbas que « cela tomba au cœur de la mère d'une compagne musulmane, qui embrassa l'islam alors qu'elle était à La Mecque », et qu'elle avait l'habitude d'entrer secrètement avec les femmes Quraysh, de les inviter à l'islam et de les encourager à l'accepter, jusqu'à ce que la situation soit connue du peuple de La Mecque, qui l'emmena alors {cite:marifat-sahaba-abu-nuaym ص3552}.
 
-## L'histoire des lézards
-Sa'id ibn al-Musayyab rapporte, d'un Sharik, que le Prophète lui ordonna de tuer les lézards {cite:marifat-sahaba-abu-nuaym p.3552}.
+## Éblouissant et en pleine effervescence
+Les rapports mentionnent qu'ils lui ont dit : Si ce n'était pas pour ton peuple, nous t'aurions fait du mal, mais nous t'aurions rendu auprès d'eux. Ils l'ont donc chargé sur un chameau sans rien en dessous et l'ont laissé trois jours, sans nourrir ni boire {cite:marifat-sahaba-abu-nuaym ص3552}.
 
-## Notes pour les chercheurs
-- Abu Nu'aym affirme que des auteurs ultérieurs l'ont mentionnée et l'ont séparée d'« al-Amiriyya », et il soutient que cette dernière est la première ; on a dit qu'elle était la fille de Jabir. Nous n'avons pas encore établi l'identité ici.
-- Le reste du rapport sur sa captivité après les trois nuits n'est pas lu sur cette page. Il sera ajouté une fois que le passage suivant aura été extrait.
-- Les numéros de page ici correspondent à ceux du scan local du fichier, et ils seront correspondus à la numérotation imprimée lors de l'adoption de l'édition.
+## La conversation des dragons
+Saeed ibn al-Musayyib raconta d'un Sharik que le Prophète lui ordonna de tuer Dazagh {cite:marifat-sahaba-abu-nuaym ص3552}.
+
+## Note aux chercheurs
+- Abu Nu'aym a dit que des érudits l'ont ensuite appelée et associée à « Al-Amiriyah », mais selon lui, elle était la première, et on disait qu'elle était la fille de Jabir ; nous n'avons pas encore déterminé son identité ici.
+- Le reste des nouvelles concernant sa détention après trois nuits ne se lit pas sur cette page ; ajouté en prenant ce qui suit.
+- La numérotation des pages ici est la numérotation locale des fichiers pour le numérisage, et correspondra à la numérotation d'impression lorsque l'édition sera approuvée.
 
 ## Extrait de l'émission Bustan al-Amal d'Omar Abdelkafy
-Le cheikh raconte que le mari d'um Sharik Ghaziyya bint Jabir al-Dawsiyya embrassa l'islam, émigra à Médine avec [[person/abu-hurayra|Abu Hurayra]] et mourut ; sa famille la menaça, et lorsqu'elle resta ferme, ils lui donnaient du pain et du miel en été, lui retenaient l'eau et la laissaient au soleil pendant trois jours tandis qu'elle pointait son index vers le ciel ; lorsqu'elle s'évanouit, un seau lui tomba du ciel, elle but et versa le reste sur elle-même ; ils l'accusèrent d'avoir volé leur eau mais trouvèrent leurs gourdes fermées, et ils embrassèrent l'islam, avec son mari, puis émigrèrent (needs_source: the details of the report, including the husband joining them though he had died earlier in the telling, as the Sheikh tells it). {cite:assabile-omar-abdelkafy bustan-el-amal/ep26 00:06:00} {cite:assabile-omar-abdelkafy bustan-el-amal/ep26 00:06:30} {cite:assabile-omar-abdelkafy bustan-el-amal/ep26 00:07:00} {cite:assabile-omar-abdelkafy bustan-el-amal/ep26 00:07:30} {cite:assabile-omar-abdelkafy bustan-el-amal/ep26 00:08:00}
+Sheikh a raconté que la mère de Sharik, Ghazia bint Jaber Al-Dawsiyah, avait embrassé l'islam et avait migré ensemble [[person/abu-hurayra|Abu Huraira]] à Médine et mourut. La famille de son mari la menaça. Quand elle fut stable, ils lui donnaient du pain et du miel en été, lui retenaient l'eau et la laissaient sous le soleil pendant trois jours en pointant son index vers le ciel. Lorsqu'elle s'évanouit, un seau venu du ciel descendit vers elle, et elle le but et le versa sur son corps. Ils l'accusèrent de voler leur eau et constatèrent que leur proximité était fermée. Elle et son mari adoptèrent donc l'islam et migrèrent ⁦(needs_source: تفاصيل الخبر، ومنها أن زوجها أسلم معهم بعد موته في الرواية، كما رواها الشيخ)⁩. {cite:assabile-omar-abdelkafy bustan-el-amal/ep26 00:06:00} {cite:assabile-omar-abdelkafy bustan-el-amal/ep26 00:06:30} {cite:assabile-omar-abdelkafy bustan-el-amal/ep26 00:07:00} {cite:assabile-omar-abdelkafy bustan-el-amal/ep26 00:07:30} {cite:assabile-omar-abdelkafy bustan-el-amal/ep26 00:08:00}

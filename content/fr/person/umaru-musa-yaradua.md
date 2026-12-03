@@ -2,29 +2,29 @@
 id: person/umaru-musa-yaradua
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/umaru-musa-yaradua.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/umaru-musa-yaradua.md}
 ---
 
-# Umaru Musa Yar'Adua
+# Omar Musa Yaradawa
 
-Umaru Musa Yar'Adua (16 août 1951 – 5 mai 2010) était un homme politique nigérian originaire de Katsina qui a gouverné l'État de Katsina pendant huit ans et est devenu treizième président du Nigeria le 29 mai 2007, décédé en fonction trois ans plus tard. {cite:wikipedia-umaru-musa-yaradua-en} {cite:wikidata-umaru-musa-yaradua}
+Omar Musa Yar'Adua (16 août 1951 – 5 mai 2010) était un homme politique nigérian originaire de Katsina. Il gouverna l'État de Katsina pendant huit ans et devint ensuite le treizième président du Nigeria le 29 mai 2007. Il mourut alors qu'il était en fonction trois ans plus tard. {cite:wikipedia-umaru-musa-yaradua-en} {cite:wikidata-umaru-musa-yaradua}
 
-## Jeunesse, éducation et travail
+## Petite enfance, éducation et profession
 
-Yar'Adua est né dans la ville de Katsina, dans le nord du Nigeria, le 16 août 1951. {cite:wikipedia-umaru-musa-yaradua-en} Il a fréquenté l'Université Ahmadu Bello à Zaria de 1972 à 1975, où il a obtenu une licence en éducation et chimie, puis est revenu en 1978 pour un master en chimie analytique. {cite:wikipedia-umaru-musa-yaradua-en} Il a ensuite travaillé comme enseignant et chargé de cours dans des collèges de Katsina et Zaria à la fin des années 1970 jusqu'en 1983, avant de se lancer dans le monde des affaires, de diriger Sambo Farms Ltd et de siéger aux conseils d'administration de plusieurs entreprises et d'une banque. {cite:wikipedia-umaru-musa-yaradua-ar}
+Yar'Adua est né à Katsina, dans le nord du Nigeria, le 16 août 1951. {cite:wikipedia-umaru-musa-yaradua-en} Il a étudié à l'Université Ahmedou Belo à Zarya de 1972 à 1975, obtenant une licence en éducation et chimie, puis est revenu en 1978 pour poursuivre un master en chimie analytique. {cite:wikipedia-umaru-musa-yaradua-en} Il a ensuite travaillé comme enseignant et chargé de cours dans une université de Katsina de la fin des années 1970 jusqu'en 1983, avant de passer au secteur privé, gérant Sambo Farms Limited et participant aux conseils d'administration de plusieurs entreprises et banques. {cite:wikipedia-umaru-musa-yaradua-ar}
 
 ## Gouverneur de Katsina
 
-Yar'Adua fut élu gouverneur de l'État de Katsina pour le Parti démocratique populaire en 1999 et réélu en 2003, restant en fonction jusqu'en 2007. {cite:wikipedia-umaru-musa-yaradua-en} En août 2000, Katsina rejoignit les États du nord du Nigeria adoptant la charia, après une forte pression publique de groupes musulmans dans l'État, Yar'Adua lui-même étant accusé d'entraver sa mise en œuvre ; son gouvernement prit également des mesures pour accommoder la population non musulmane, admettant des étudiants chrétiens à l'Université Al-Qalam et parrainant les pèlerins chrétiens comme il le faisait avec les pèlerins musulmans. {cite:wikipedia-umaru-musa-yaradua-en}
+Yar'Adua a été élu gouverneur de l'État de Katsina au nom du Parti démocratique populaire en 1999 et réélu en 2003, poste qu'il a occupé jusqu'en 2007. {cite:wikipedia-umaru-musa-yaradua-en} En août 2000, Katsina a rejoint l'État du nord du Nigeria qui a adopté la charia après une forte pression publique de groupes musulmans de l'État, qu'elle accusait d'entraver sa mise en œuvre ; en réponse, son gouvernement a pris des mesures pour accueillir les populations non musulmanes, notamment en acceptant des étudiants chrétiens à l'Université Al-Qalam, en parrainant des pèlerins chrétiens et en parrainant des pèlerins musulmans. {cite:wikipedia-umaru-musa-yaradua-en}
 
 ## Présidence et décès
 
-Yar'Adua a remporté l'élection du 21 avril 2007 et a prêté serment comme président le 29 mai 2007, avec Goodluck Jonathan comme vice-président. {cite:wikipedia-umaru-musa-yaradua-en} Il a été malade pendant sa présidence et a voyagé à plusieurs reprises à l'étranger pour recevoir des soins ; il est décédé à la résidence présidentielle, Aso Villa, à Abuja, le 5 mai 2010, et Jonathan lui a succédé. {cite:wikipedia-umaru-musa-yaradua-en} {cite:wikidata-umaru-musa-yaradua} Une sépulture islamique a eu lieu dans sa ville natale de Katsina le 6 mai 2010. {cite:wikipedia-umaru-musa-yaradua-en}
+Yar'Adua a remporté l'élection du 21 avril 2007 et a été investi président le 29 mai 2007, aux côtés de son vice-président Goodluck Jonathan. {cite:wikipedia-umaru-musa-yaradua-en} Il a souffert de maladie pendant sa présidence et a voyagé plusieurs fois à l'étranger pour se soigner, décédant au quartier général présidentiel (Abufila) à Abuja le 5 mai 2010, et a été remplacé par Jonathan. {cite:wikipedia-umaru-musa-yaradua-en} {cite:wikidata-umaru-musa-yaradua} Il a eu droit à des funérailles islamiques et a été enterré dans sa ville natale de Katsina le 6 mai 2010. {cite:wikipedia-umaru-musa-yaradua-en}
 
-## Une note sur la religion dans les sources
+## Notes sur la religion dans les sources
 
-Les sources utilisées ici ne mentionnent aucune école pour Yar'Adua : l'article anglais ne le qualifie pas personnellement de musulman, et son contenu religieux est l'adoption de la charia par son État en 2000 et son enterrement islamique ; l'article arabe le classe sous la catégorie « Musulmans nigérians », et Wikidata ne donne qu'une seule valeur, l'islam. Sa valeur de foi est donc laissée non classifiée (inconnue) dans son dossier. {cite:wikipedia-umaru-musa-yaradua-en} {cite:wikipedia-umaru-musa-yaradua-ar} {cite:wikidata-umaru-musa-yaradua}
+Les sources utilisées ici ne mentionnent pas Yarawa comme une secte Yarawa ; l'article anglais ne le décrit pas personnellement comme musulman, et le contenu de sa religion est sa décision d'adopter la charia en 2000 et de l'enterrer dans l'islam. L'article arabe le classe comme « musulman nigérian » et attribue à Wikidata une seule valeur : « l'islam ». Par conséquent, ses valeurs religieuses dans ses archives sont non classifiées (inconnues). {cite:wikipedia-umaru-musa-yaradua-en} {cite:wikipedia-umaru-musa-yaradua-ar} {cite:wikidata-umaru-musa-yaradua}
 
-## Sources
+## Références
 - Les entités sources définies citées ci-dessus, enregistrées dans `data/source/`.

@@ -2,25 +2,25 @@
 id: person/uqba-ibn-nafi
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/uqba-ibn-nafi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/uqba-ibn-nafi.md}
 ---
-## Vue d'ensemble
-Uqba ibn Nafi al-Fihri, de Quraysh, qu'Amr ibn al-As nomma à la tête du Maghrib. al-Baladhuri affirme qu'il fonda Qayrawan {cite:futuh-buldan-maarif-1407}.
+## Résumé
+Uqbah ibn Nafi' al-Fihri, originaire de Quraysh, fut nommé gouverneur du Maghreb par Amr ibn al-As. Il était le souverain de Kairouan selon al-Baladhuri. {cite:futuh-buldan-maarif-1407}
 
-## Le gouvernorat du Maghrib
-Il atteignit Zuwayla, et les habitants entre celle-ci et Barqa étaient bien disposés dans leur obéissance. Leurs musulmans versaient l'aumône, et leurs covenanters confirmèrent la taxe de capitation {cite:futuh-buldan-maarif-1407}.
+## Province du Maroc
+Il arriva à Zuwaylah et leur remit ce qui se trouvait entre Zuwaylah et la Cyrénaïque en signe de bonne obéissance. Le musulman paya donc les actes et accepta leur accord de jizya. {cite:futuh-buldan-maarif-1407}
 
-## Ifriqiya et Qayrawan
-Il attaqua l'Ifriqiya avec dix mille hommes, la conquit et traça son Qayrawan. al-Baladhuri rapporte que son site était un fourré, dangereux pour le franchissage, rempli de bêtes de proie et de serpents. Il fit construire sa mosquée de la congrégation à l'endroit où le muezzin lui avait été montré en rêve {cite:futuh-buldan-maarif-1407}.
+## Ifriqiya et Kairouan
+Il attaqua l'Ifriqiya avec dix mille hommes, la conquit et conquit Kairouan. Al-Baladhuri raconta que l'endroit était un lieu rempli d'animaux et de serpents. Il fit construire sa mosquée, c'est-à-dire la congrégation, à l'endroit où le muezzin apparut dans son rêve. {cite:futuh-buldan-maarif-1407}
 
-Yazid ibn Mu'awiya le ramena à son poste et il prit des raids sur le Bas-Sus {cite:futuh-buldan-maarif-1407}. Voir [[event/uqba-zawila-appointment|sa nomination au Maghrib]] et [[event/founding-of-qayrawan|la fondation de Qayrawan]].
+Yazid ibn Muawiya résista à ses actions et attaqua Sous. {cite:futuh-buldan-maarif-1407} Les deux événements comportent deux pages : [[event/uqba-zawila-appointment|J'ai pris le contrôle du Maroc]] و [[event/founding-of-qayrawan|La fondation de Kairouan]].
 
-## Nafi, frère d'Amr
-Nafi était le frère maternel d'Amr ibn al-As. Après la conquête de l'Égypte, Amr l'envoya dans les villages environnants, et leurs chevaux entrèrent sur le territoire de Nubie. Les musulmans rencontrèrent de féroces combats jusqu'à ce qu'on leur arrache les yeux, et c'est pourquoi on les appela « les saigneurs d'yeux » {cite:futuh-buldan-maarif-1407}.
+## Nafea, frère d'Amr
+Nafi était le frère d'Amr ibn al-As issu de sa mère. Après avoir conquis l'Égypte, Amr l'envoya dans les villages environnants, et leurs chevaux entrèrent en terre nubienne, et les musulmans combattirent férocement jusqu'à ce que leurs yeux se percièrent, ce qui leur valut le surnom de « Damat al-Dadiq ». {cite:futuh-buldan-maarif-1407}
 
-## Notes pour les chercheurs
-- Les numéros de page des livres ne figurent pas dans les données. Les autres sources enregistrées (l'État omeyyade et al-Khadri) n'ont pas encore eu de passages extraits d'elles.
+## Note aux chercheurs
+Les pages du livre ne sont pas mentionnées dans les données ; des sources supplémentaires sont nécessaires. D'autres sources enregistrées (États omeyyades et Khudri) n'ont pas pris le paragraphe.
 
 ## In Ibn Abd al-Hakam
-Ibn Abd al-Hakam rapporte qu'Uqba partit pour le Maghrib en l'an 46, quitta son armée et chevaucha avec quatre cents cavaliers jusqu'à Waddan, qu'il emmena, puis à Jarma, la ville principale de Fazzan, dont les habitants devinrent musulmans, puis prit les forteresses de Fazzan et Kawar. {cite:futuh-misr-amir-1999 p. 262} {cite:futuh-misr-amir-1999 p. 263} {cite:futuh-misr-amir-1999 p. 264} Il rapporte qu'ils s'arrêtèrent dans un endroit sans eau, et que le cheval d'Uqba patteilla le sol jusqu'à découvrir de l'eau, si bien que l'endroit fut nommé Ma' Faras, « l'Eau du Cheval ». {cite:futuh-misr-amir-1999 p. 264} Il retourna à son armée après cinq mois puis s'installa sur le site d' [[event/founding-of-qayrawan|al-Qayrawan]]. {cite:futuh-misr-amir-1999 p. 264} {cite:futuh-misr-amir-1999 p. 265} Sa carrière prit fin à [[event/battle-of-tahudha|la bataille de Tahudha]] en l'an 63. {cite:futuh-misr-amir-1999 p. 268}
+Ibn Abd al-Hakam raconte qu'Uqbah se rendit au Maroc en 46, quitta son armée et marcha avec quatre cents cavaliers jusqu'à Wudan et la conquit, puis jusqu'à Jurmah, le quartier général de Fezzan, où son peuple s'embrassa, puis captura les palais de Fezzan et Kuwar. {cite:futuh-misr-amir-1999 p. 262} {cite:futuh-misr-amir-1999 p. 263} {cite:futuh-misr-amir-1999 p. 264} On raconte qu'ils se sont installés dans un endroit sans eau, alors le cheval d'Uqbah a cherché de ses mains jusqu'à trouver de l'eau, appelée eau de cheval. {cite:futuh-misr-amir-1999 p. 264} Il retourna auprès de ses troupes après cinq mois, puis s'installa quelque part [[event/founding-of-qayrawan|Kairouan]]. {cite:futuh-misr-amir-1999 p. 264} {cite:futuh-misr-amir-1999 p. 265} Et le problème se termine par [[event/battle-of-tahudha|Incidents magiques]] En l'an soixante-trois. {cite:futuh-misr-amir-1999 p. 268}

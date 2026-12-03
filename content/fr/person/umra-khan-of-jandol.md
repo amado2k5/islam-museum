@@ -2,22 +2,22 @@
 id: person/umra-khan-of-jandol
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/umra-khan-of-jandol.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/umra-khan-of-jandol.md}
 ---
 
-## Khan de Jandol et Nawab de Dir
+## Khan Jandol et Deir Adjoint
 
-Umra Khan (v. 1860 – 1904) était un chef pachtoune de la maison régnante Tarkalani Mast Khel de Jandol, à la frontière nord-ouest de l'Inde britannique. {cite:wikipedia-umra-khan-en} Il était le fils cadet du Khan de Jandol ; il tua son frère aîné, s'empara du trône et se fit une puissance à la frontière. {cite:wikipedia-umra-khan-en} Depuis Jandol, il captura l'État de Dir et régna comme Nawab de 1890 à 1895, et en 1894 il exerçait une autorité incontestée sur presque toute la région de Bajaur. {cite:wikipedia-umra-khan-en}
+Umra Khan (vers 1860–1904) était un chef pachtoune de la dynastie Must-Khail Turkalani à Gondol, à la frontière nord-ouest de l'Inde britannique.{cite:wikipedia-umra-khan-en} Il était le plus jeune fils du khan Gondoul, il tua donc son frère aîné, s'empara du trône et s'imposa comme une puissance frontalière.{cite:wikipedia-umra-khan-en} Il conquit l'État mongol et le gouverna en tant que député de 1890 à 1895, et en 1894 il avait une influence absolue sur presque tout Baghor.{cite:wikipedia-umra-khan-en}
 
-## Chitral et exil
+## Chitral et isolement
 
-En 1894, son ambition l'entraîna dans les affaires internes de Chitral : il incita Afzal ul-Mulk, fils du Mehtar Aman ul-Mulk, à assassiner son frère Nizam ul-Mulk, puis renversa le fratricide et soutint les prétentions de leur oncle Sher Afzul au trône. {cite:wikipedia-umra-khan-en} Le gouvernement de l'Inde britannique lui ordonna de quitter Chitral ; lorsqu'il refusa, l'expédition de Chitral de 1895 fut envoyée contre lui, et Umra Khan fut contraint à l'exil en Afghanistan. {cite:wikipedia-umra-khan-en} Winston Churchill, qui servit dans la Force de campagne de Malakand et écrivit son histoire, le qualifia de « l'homme le plus important entre Chitral et Peshawar » et « le Napoléon afghan » — un épithète d'officier britannique contemporain, ici mentionné comme le sien, et non comme celui du musée. {cite:wikipedia-umra-khan-en}
+En 1894, son ambition le conduisit à l'intérieur de la ville de Chitral : Afzal al-Mulk, fils de Mahtar Aman al-Mulk, incita à l'assassinat de son frère Nizam al-Mulk, puis se retourna contre l'assassin et soutint la revendication de leur oncle Shir Afzal au trône.{cite:wikipedia-umra-khan-en} Le gouvernement britannique de l'Inde lui ordonna de quitter Chitral, et lorsqu'il refusa, une campagne fut lancée contre lui en 1895, et Umra Khan fut exilé en Afghanistan.{cite:wikipedia-umra-khan-en} Winston Churchill, qui accompagna les troupes de Malawak et écrivit son histoire, le décrivit comme « la personne la plus importante entre Chitral et Peshawar » et comme « Napoléon d'Afghanistan » — un titre d'officier britannique contemporain, ici associé à l'auteur, et non à celui d'un juge de musée.{cite:wikipedia-umra-khan-en}
 
-## Décès et dates
+## Décès et date
 
-Il mourut en exil à Kaboul. {cite:wikipedia-umra-khan-en} L'article, suivant l'Encyclopaedia Britannica de 1911, date sa mort au 11 septembre 1904, tandis que Wikidata ne donne que l'année 1903 ; sa naissance est indiquée vers 1860. {cite:wikipedia-umra-khan-en} {cite:wikidata-umra-khan} Les deux dates sont donc rapportées comme débattues dans son dossier, la valeur datée de l'article étant préférée pour le décès.
+Il mourut en exil à Kaboul.{cite:wikipedia-umra-khan-en} L'article, qui fait suite à l'Encyclopédie Britannica de 1911, mentionne sa mort le 11 septembre 1904, tandis que Wikidata n'est mentionnée qu'en 1903 ; sa naissance est enregistrée vers 1860.{cite:wikipedia-umra-khan-en}{cite:wikidata-umra-khan} Il nota donc dans ses notes les deux dates comme contestées, préférant la date explicite de décès de l'article.
 
-## Identité et foi
+## Identité et doctrine
 
-Aucune source ne cite une religion ou une école pour lui : l'article n'a pas de champ religieux et ne soulève jamais le sujet, et Wikidata n'a aucune valeur religieuse. {cite:wikipedia-umra-khan-en} {cite:wikidata-umra-khan} Son titre honorifique Ghazi et son statut de chef pachtoun sont un titre et une fonction, non des attestations, si bien que sa foi est enregistrée comme inconnue en cas d'absence, et rien n'est déduit de ses guerres contre les Britanniques.
+Aucune source lue ne mentionne jamais la religion ni son école de pensée : cet article ne couvre pas le domaine religieux, ne soulève pas du tout le sujet et ne contient pas de données Wikidonnées utiles sur la religion.{cite:wikipedia-umra-khan-en}{cite:wikidata-umra-khan} Son titre de « Ghazi » et son statut de chef pachtoun n'étaient que des titres et des fonctions, pas des certificats d'affiliation, si bien qu'il portait la doctrine de « l'inconnu » par contumace et ne retirait rien de sa guerre contre les Britanniques.

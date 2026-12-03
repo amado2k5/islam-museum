@@ -2,14 +2,14 @@
 id: person/urwa-ibn-udhayna-al-tamimi
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/urwa-ibn-udhayna-al-tamimi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/urwa-ibn-udhayna-al-tamimi.md}
 ---
 ## Vue d'ensemble
-Urwa ibn Udhayna al-Tamimi, frère de Bilal le Kharijite. al-Mas'udi rapporte qu'il fut le premier à dire « Il n'y a pas de jugement autre que celui de Dieu » lorsque al-Ash'ath passa près de lui, alors qu'il lisait avec joie le document d'arbitrage aux Banu Tamim {cite:muruj-al-dhahab p.683-684}.
+Urwah ibn 'Udhaynah al-Tamimi, frère de Bilal al-Khurij. Al-Mas'udi raconta qu'il fut le premier à dire : « Il n'y a de punition que de la part d'Allah » lorsque al-Ash'ath passa devant lui en lisant avec joie le document d'arbitrage de Bani Tamim {cite:muruj-al-dhahab p.683-684}.
 
 ## Sa position sur le document
-Urwa dit à al-Ash'ath : « Fais-tu des hommes des juges dans la religion de Dieu ? » Puis il le chargea avec son épée. Le coup tomba sur la fesses de son cheval, et al-Ash'ath s'échappa {cite:muruj-al-dhahab p.683-684}.
+Urwah dit à Al-Ash'ath : « Ferais-tu d'un homme le souverain dans la religion d'Allah ? » Puis il l'attaqua avec son épée. Le coup frappa l'arrière de son cheval, et Al-Ashath prit la fuite. {cite:muruj-al-dhahab p.683-684}.
 
-## Qui a été le premier à arbitrer ?
-al-Mas'udi rapporte ailleurs qu'on disait qu'Urwa fut le premier à arbitrer à Siffin, et qu'on disait Yazid ibn Asim al-Muharibi, et qu'il s'agissait d'un homme des Banu Sa'd ibn Zayd Manat. La question est donc contestée selon lui {cite:muruj-al-dhahab p.129}.
+## Qui a été le premier à régner ?
+Al-Mas'udi mentionne ailleurs qu'Urwah fut le premier à régner à Siffin, et on dit que Yazid ibn Asim al-Muharrabi était membre de Banu Sa'd ibn Zayd Manat. Par conséquent, cette question fait l'objet de controverses selon son avis {cite:muruj-al-dhahab p.129}.

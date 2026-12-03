@@ -2,15 +2,15 @@
 id: person/ubayd-ibn-shariya
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/ubayd-ibn-shariya.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/ubayd-ibn-shariya.md}
 ---
 ## Vue d'ensemble
-Ubayd ibn Shariya al-Jurhumi, narrateur de récits, qui vint en tant que délégué à Mu'awiya. Il faisait partie des personnes connaissant les récits du passé et les histoires des anciens Arabes {cite:muruj-al-dhahab p.549-550}.
+Ubayd ibn al-Shari'ah al-Jarhumi, narrateur du récit, vint comme délégué à Muawiyah. Il connaissait les récits du passé et l'histoire du peuple arabe ancien {cite:muruj-al-dhahab p.549-550}.
 
-al-Mas'udi rapporte que son livre circulait à son époque, et qu'un groupe de personnes de savoir affirma que ses rapports étaient fabriqués à partir de fables inventées {cite:muruj-al-dhahab p.549-550}.
+Al-Mas'udi a mentionné que son livre circulait à son époque, et un groupe de chercheurs a affirmé que son rapport avait été fabriqué à partir d'histoires inventées {cite:muruj-al-dhahab p.549-550}.
 
-## Dans Muhammad Qabbani, L'État omeyyade de la naissance à la chute (Damas : Dar Wahy al-Qalam, 2006)
-Mu'awiya ibn Abi Sufyan ordonna que ce qu'Ubayd ibn Sharya lui narrait dans son assemblée, à savoir les histoires des anciens rois du Yémen et d'autres, soit consigné {cite:umayyad-birth-to-fall-2006 p.168}.
+## Dans Muhammad al-Qabbani, L'État omeyyade de la naissance à la chute (Damas : Dar Wahy al-Qalam, 2006)
+Il ordonna à Muawiyah ibn Abi Sufyan d'écrire ce qu'Ubayd ibn al-Shari'ah lui avait dit lors de sa réunion, sur l'histoire des anciens rois du Yémen et d'autres, {cite:umayyad-birth-to-fall-2006 p.168}.
 
-Le livre rapporte que Mu'awiya était désireux de connaître les histoires des nations antérieures, dans le contexte des débuts de la codification {cite:umayyad-birth-to-fall-2006 p.168}.
+Le livre mentionne que Muawiya était très désireux d'étudier l'histoire des nations précédentes dans le contexte de la documentation ancienne {cite:umayyad-birth-to-fall-2006 p.168}.

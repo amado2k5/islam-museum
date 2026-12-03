@@ -2,32 +2,32 @@
 id: person/ubaid-raza-attari
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/ubaid-raza-attari.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/ubaid-raza-attari.md}
 ---
 ## Résumé
-Ubaid Raza Attari — Maulana Ubaid Raza Attari Madani — est un prédicateur pakistanais de Dawat-e-Islami. {cite:dawateislami-ubaid-europe} Il est le fils aîné du fondateur du mouvement, Muhammad Ilyas Qadri, et son successeur désigné. {cite:dawateislami-ilyas-qadri-founder}
+Ubaid Raza Attari — Maulana Ubaid Raza Attari Madani — un prédicateur pakistanais issu de la mission islamique. {cite:dawateislami-ubaid-europe} Il était le fils aîné du fondateur du mouvement, Muhammad Ilyas Qadri, et son successeur désigné. {cite:dawateislami-ilyas-qadri-founder}
 
-Sa chaîne YouTube, @maulanaubaidrazaattari, comptait 167 000 abonnés dans la mise à jour de vidIQ du 5 novembre 2026 — un chiffre dépassé de la plateforme, non un fait vérifié par un musée. {cite:vidiq-ubaid-raza-attari}
+Sa chaîne YouTube (@maulanaubaidrazaattari) a atteint 167 000 abonnés dans la mise à jour vidIQ du 5 novembre 2026 — un chiffre historique de la plateforme, un fait non confirmé par le musée. {cite:vidiq-ubaid-raza-attari}
 
-## Famille et désignation
-La page fondatrice de Dawat-e-Islami déclare, dans sa section Famille : « Il a deux fils et une fille. Son fils aîné est Ubayd Raza al-Madani, qui a été nommé successeur du cheikh et représentant spirituel. » {cite:dawateislami-ilyas-qadri-founder} Le mouvement le désigne Khalifa-e-Ameer-e-Ahl-e-Sunnat — successeur d'Ameer-e-Ahl-e-Sunnat, le titre de son père au sein du mouvement — et son annonce d'avril 2026 de son discours à Rotterdam indique qu'il suit « les traces de son père respecté ». {cite:dawateislami-ubaid-holland} Cette désignation dépend de la nomination de son père au sein du mouvement, et elle est ici formulée en prose, comme l'indiquent les sources. La description officielle de sa chaîne date cette nomination : « Le 11 Rabi-ul-Akhir 1437 H (22 janvier 2016), il a été officiellement nommé successeur par son honorable père. » {cite:dawateislami-ubaid-channel-description}
+## Famille et département
+La page officielle du fondateur de la Da'wah Islam, dans la section familiale, indique : « Il avait deux fils et une fille. Son fils aîné fut Obaid Reda al-Madani, qui fut nommé successeur et représentant spirituel du cheikh. » {cite:dawateislami-ilyas-qadri-founder} Le mouvement l'appelle le « Khalifa Emir Ahl al-Sunnah » — c'est-à-dire le Khalifah « Amir Ahl al-Sunnah », qui est le titre de son père dans le mouvement — et son annonce de son sermon à Rotterdam en avril 2026 indique qu'il suit « les traces de son respecté père ». {cite:dawateislami-ubaid-holland} Cette nomination était une nomination de son père au sein du mouvement, et est mentionnée ici en prose telle que mentionnée dans la source. La description officielle de son canal marque cette nomination : « Le 11 Rabi' al-Thani 1437 H (22 janvier 2016), il fut officiellement nommé successeur de son honorable père. » {cite:dawateislami-ubaid-channel-description}
 
 ## Prédication
-Son travail public consiste à prêcher lors des rassemblements inspirés par la sunnah du mouvement, au Pakistan et en tournée. {cite:dawateislami-ubaid-holland} Du 19 avril au 11 mai 2018, il a tourné en Allemagne, Norvège, Grèce, Italie, Espagne, France et Hollande, inaugurant une nouvelle Faizan-e-Madinah à Offenbach et prononçant des discours inspirés de la sunna, dont un résumé d'un compagnon de voyage a conservé dans le magazine du mouvement. {cite:dawateislami-ubaid-europe} L'annonce du mouvement en avril 2026 relate une nouvelle tournée de prédication européenne cette année-là. {cite:dawateislami-ubaid-holland}
+Son travail courant consiste à prêcher lors de réunions du mouvement sunnite, au Pakistan, et lors de tournées. {cite:dawateislami-ubaid-holland} Du 19 avril au 11 mai 2018, il a tourné en Allemagne, en Norvège, en Grèce, en Italie, en Espagne, en France et aux Pays-Bas, a inauguré le nouveau centre d'inondation à Offenbach et a prononcé des sermons sunnites. Le magazine du mouvement mémorisait les résumés de ses compagnons de voyage là-bas. {cite:dawateislami-ubaid-europe} L'annonce de ce mouvement en avril 2026 a marqué une nouvelle tournée européenne de prédication cette année-là. {cite:dawateislami-ubaid-holland}
 
-Sa chaîne diffuse ses bayans (discours) : ses vidéos les plus visionnées incluent son bayan spécial lors du grand rassemblement de Nishtar Park en 2026 et un podcast de questions-réponses en 2025. {cite:vidiq-ubaid-raza-attari}
+Sa chaîne propose également ses sermons : parmi les extraits les plus regardés figurent son discours personnel lors de la réunion de Grand Nestar Park 2026 et le podcast Q&A 2025. {cite:vidiq-ubaid-raza-attari}
 
 ## Positions et foi
-Cette section présente ce que donnent les sources, et non un verdict sur le musée.
+Cette section présente ce que fournissent les sources, pas toujours provenant du musée.
 
-Les sources de son dossier sont les pages de son propre mouvement, qui le présentent à travers son bureau et sa prédication, et non par une déclaration personnelle de l'école. {cite:dawateislami-ilyas-qadri-founder} {cite:dawateislami-ubaid-europe} Le milieu de mouvement de son père et l'affiliation documentée de celui-ci sont des origines et un milieu familiaux, qui ne comptent jamais comme attestation pour le fils ; une seule description d'un canal géré par le mouvement l'appelant disciple dans la silsila de la Qadiriyyah est conservée dans la note de foi de son archive, et selon la règle des deux sources du musée, aucune valeur de foi n'est enregistrée pour lui. {cite:dawateislami-ubaid-channel-description}
+Les sources le mentionnent sur sa propre page de mouvement, qui se présente à travers ses positions et ses sermons, et non par des déclarations personnelles à l'école. {cite:dawateislami-ilyas-qadri-founder} {cite:dawateislami-ubaid-europe} L'environnement de mouvement de son père et son affiliation paternelle documentée sont des origines familiales et des environnements qui n'ont jamais été considérés comme un témoignage pour son fils ; une description dans la chaîne gérée par le mouvement le qualifie de disciple de la chaîne Qadiriya, maintenant une observation de foi dans ses archives de données, et selon la base de données du musée, il n'a aucune valeur enregistrée pour la foi. {cite:dawateislami-ubaid-channel-description}
 
-## Portée
-Son ancrage de portée est sa chaîne personnelle : @maulanaubaidrazaattari comptait 167 000 abonnés, 6 415 644 vues totales et 1 925 vidéos dans la mise à jour de vidIQ du 5 novembre 2026, sur une chaîne créée le 27 octobre 2018 avec un pays fixé au Pakistan. {cite:vidiq-ubaid-raza-attari}
+## Répartition
+Sa principale distribution est sa chaîne privée : @maulanaubaidrazaattari atteint 167 000 abonnés, soit un total de 6 415 644 vues, et 1 925 clips dans la mise à jour vidIQ datée du 5 novembre 2026. La chaîne a été fondée le 27 octobre 2018, et le pays enregistré est le Pakistan. {cite:vidiq-ubaid-raza-attari}
 
 ## Références
-- Dawat-e-Islami, page « Fondateur » (dawateislami.org), telle que lue le 5 novembre 2026. {cite:dawateislami-ilyas-qadri-founder}
-- Dawat-e-Islami, « Successeur de l'Ameer-e-Ahl-e-Sunnat visita l'Europe », 14 juin 2018, tel qu'il a été lu le 5 novembre 2026. {cite:dawateislami-ubaid-europe}
-- Dawat-e-Islami, « Ijtima inspiré par la sunnah en Hollande », 22 avril 2026, tel que lu le 5 novembre 2026. {cite:dawateislami-ubaid-holland}
-- vidIQ, « Maulana Ubaid Raza Attari YouTube Stats », mis à jour le 5 novembre 2026. {cite:vidiq-ubaid-raza-attari}
+- Invitation islamique, page « Fondateur » (dawateislami.org), lu le 5 novembre 2026. {cite:dawateislami-ilyas-qadri-founder}
+- Invitation islamique, « Le calife leader d'Ahl al-Sunnah visite l'Europe », 14 juin 2018, lu le 5 novembre 2026. {cite:dawateislami-ubaid-europe}
+- Invitation islamique, « Réunion sunnite aux Pays-Bas », 22 avril 2026, lu le 5 novembre 2026. {cite:dawateislami-ubaid-holland}
+- vidIQ, « YouTube Statistics of Mawlana Ubaid Reda Attari », mis à jour le 5 novembre 2026. {cite:vidiq-ubaid-raza-attari}

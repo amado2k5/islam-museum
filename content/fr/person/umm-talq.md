@@ -2,14 +2,14 @@
 id: person/umm-talq
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/umm-talq.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/umm-talq.md}
 ---
 ## Résumé
-um Talq était une femme dévote de [[place/basra|Bassorah]] consignée par Ibn al-Jawzi à [[work/sifat-al-safwa|Sifat al-Safwa]]. {cite:sifat-al-safwa-tartusi-2012 p.713}
+Um Talek était une femme religieuse originaire [[place/basra|Bassorah]] Enregistré par Ibn al-Jawzi l'année même [[work/sifat-al-safwa|Caractéristique d'élite]]. {cite:sifat-al-safwa-tartusi-2012 p.713}
 
-## Son culte et ses paroles
-Il raconte de Shu'ba ibn Dukhan qu'elle priait quatre cents rak'as jour et nuit et récitait autant du Coran que Dieu le voulait, et d'Asim al-Jahdari ses paroles : « Je n'ai pas donné à mon âme ce qu'elle désire depuis que Dieu m'a donné autorité sur elle », et « L'âme est roi si tu la suivs, et esclave si tu la fatigues. » {cite:sifat-al-safwa-tartusi-2012 p.713} De Sufyan ibn Uyayna, elle dit à son fils Talq : « Comme ta voix dans le Coran est belle — qu'elle ne soit pas un fardeau pour toi le jour de la Résurrection », et il pleura jusqu'à s'évanouir. {cite:sifat-al-safwa-tartusi-2012 p.713}
+## Le culte et sa tendresse
+D'après Shuaiba bin Dukhan, il raconte qu'il priait quatre cents rak'ahs jour et nuit, récitant le Coran selon la volonté d'Allah. D'après Asim Al-Jahdari, il a dit : « Je ne me suis pas donné ce que je désire depuis qu'Allah m'a donné autorité sur cela », et « L'âme est roi si je la suis, et devient serviteur quand je la console. » {cite:sifat-al-safwa-tartusi-2012 p.713} De Sufyan ibn 'Ayna, il dit à son fils 'Tala' : 'Comme ta voix est belle dans le Coran—elle ne te pèsera pas le Jour du Jugement.' Il pleura jusqu'à s'évanouir. {cite:sifat-al-safwa-tartusi-2012 p.713}
 
 ## Pour les jeunes visiteurs
-Une femme dévote de Bassorah qui priait beaucoup et disait que le soi devient ton maître si tu lui obéis dans tout ce qu'il veut.
+Une femme religieuse de Bassorah priait et disait que tu deviens maître si tu lui obéis dans ce que tu veux.

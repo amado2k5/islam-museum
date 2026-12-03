@@ -2,15 +2,18 @@
 id: person/uthman-ibn-hunayf
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/uthman-ibn-hunayf.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/uthman-ibn-hunayf.md}
 ---
 
 ## Résumé
-[[person/uthman-ibn-hunayf|Uthman ibn Hunayf]] al-Ansari ; pour sa lignée, Ibn Hajar fait référence à l'entrée {cite:ibn-hajar-isaba p. 1005} de son frère Sahl. Al-Tirmidhi seul a déclaré avoir assisté à Badr ; la majorité a dit que sa première bataille fut Uhud {cite:ibn-hajar-isaba p. 1005}.
+[[person/uthman-ibn-hunayf|Othman bin Hunayf]] Al-Ansari et Ibn Hajar font référence à sa lignée dans la biographie de son frère Sahl {cite:ibn-hajar-isaba p.1005}. Al-Tirmidhi lui-même déclara : Il a été témoin de Badr, et la majorité a répondu : Sa première apparition fut Uhud {cite:ibn-hajar-isaba p.1005}.
 
-## Mesurer la terre
-Ibn Abi Shayba raconte d'après Abu Mijlaz : Umar envoya Uthman ibn Hunayf sur le relevé des terres — après la [[place/kufa|conquête de Koufa]] — et dans Boukhari, Umar lui dit, ainsi qu'Ammar : « craignez-vous d'avoir chargé la terre de plus qu'elle ne peut supporter ? » {cite:ibn-hajar-isaba p. 1006}.
+## superficie terrestre
+Ibn Abi Shaybah raconta, d'après Abu Majliz, : Umar envoya Uthman ibn Hunayf sur cette terre après son ouverture [[place/kufa|Kufa]], et dans Al-Bukhari, Umar lui dit, ainsi qu'Ammar : « Avez-vous peur d'avoir apporté à la terre ce qu'elle ne peut supporter ? » {cite:ibn-hajar-isaba p.1006}.
 
-## Le gouvernorat de Bassorah
-[[person/ali-ibn-abi-talib|Ali]] l'avait désigné au commandement [[place/basra|de Bassorah]] avant qu'il n'y arrive ; [[person/talha-ibn-ubaydullah|Talha]] et [[person/zubayr-ibn-al-awwam|al-Zubayr]] le dominèrent là-bas — « et il y eut la célèbre affaire de la bataille du Cameau », comme le dit Ibn Hajar {cite:ibn-hajar-isaba p. 1006}. Son neveu Abu Umama ibn Sahl et plusieurs apparentés de lui ; ils disent qu'il s'installa à Koufa et mourut dans le califat {cite:ibn-hajar-isaba p. 1006} de Mu'awiya.
+## Province de Bassorah
+À l'époque [[person/ali-ibn-abi-talib|Ali]] Il peut l'utiliser sur [[place/basra|Bassorah]] avant qu'il ne vienne vers lui, et qu'il réussisse à le vaincre. [[person/talha-ibn-ubaydullah|Talha]] و [[person/zubayr-ibn-al-awwam|Al Zubair]] « Donc, la célèbre histoire porte sur la bataille du chameau », déclara Ibn Hajar. {cite:ibn-hajar-isaba p.1006}. Son neveu Abu Umamah ibn Sahl et un groupe de personnes racontèrent des histoires à son sujet, et ils racontèrent qu'il s'était installé à Koufa et était mort durant le califat de Muawiyah {cite:ibn-hajar-isaba p.1006}.
+
+## Sa période de leadership à Bassorah (tiré du Livre d'Al-Sallabi)
+Le livre le mentionne dans la liste du gouverneur Ali comme gouverneur de Bassorah {cite:sallabi-ali-vol1 p. 358}. Ce livre réfute ceux qui affirment qu'Ali a limogé les ouvriers avant que la promesse d'allégeance aux provinces ne lui parvienne, affirmant que la nomination de l'imam des ouvriers ne dépendait pas de l'arrivée de la promesse du peuple provincial, et qu'Abu Bakr, Umar et Uthman ont agi avant cette promesse {cite:sallabi-ali-vol1 p. 356}.
