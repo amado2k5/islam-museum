@@ -2,24 +2,22 @@
 id: person/al-harith-ibn-abd-al-uzza
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-person-04
-  source: content/en/person/al-harith-ibn-abd-al-uzza.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/al-harith-ibn-abd-al-uzza.md}
 ---
-## Présentation
-[[person/al-harith-ibn-abd-al-uzza|Al-Harith ibn Abd al-Uzza]] al-Sa’di de Hawazin, époux de [[person/halima-al-sadiyya|Halima]], nourrice du Prophète. Ibn Sa’d dit qu’il était appelé Abu Dhu’ayb. {cite:ibn-hajar-isaba p.261} Parmi ses enfants figurait [[person/al-shayma-bint-al-harith|al-Shayma]]. {cite:ibn-hajar-isaba p.261}
 
-## Sa conversion
-Ibn Ishaq rapporte d’hommes des Banu Sa’d ibn Bakr qu’al-Harith vint à La Mecque et que les Quraysh lui dirent : « N’entends-tu pas ce que dit ton fils ? Les gens seront ressuscités après la mort. » Il interrogea le Prophète à ce sujet ; celui-ci répondit « Oui » et lui dit que, si ce jour était arrivé, il lui prendrait la main et lui ferait connaître son sort ce jour-là. Al-Harith embrassa alors l’islam et sa pratique de l’islam fut bonne. {cite:ibn-hajar-isaba p.261}
+## Résumé
+[[person/al-harith-ibn-abd-al-uzza|Al-Harith bin Abdul Uzza]] Al-Saadi de Hawazin, mari [[person/halima-al-sadiyya|Halima]] La mère allaitante du Prophète {cite:ibn-hajar-isaba p.261}. Ibn Sa'd déclara : Il est connu sous le nom d'Abu Dhu'ayb {cite:ibn-hajar-isaba p.261}. Et de ses enfants [[person/al-shayma-bint-al-harith|Al-Shaimaa]] {cite:ibn-hajar-isaba p.261}.
 
-## Une note
-L’Isaba donne plusieurs avis sur cette question. Ils sont exposés dans l’ordre dans la liste des avis en haut de la page.
+## Nouvelle de sa conversion
+Ibn Ishaq raconta par des hommes de Banu Sa'd ibn Bakr qu'Al-Harith était venu à La Mecque, et Quraysh lui dit : N'entends-tu pas ce que dit ton fils ? Les gens ressuscitent après la mort. Le Prophète posa la question à ce sujet, et il répondit : « Oui. » Il lui dit que si c'était ce jour-là, il l'aurait pris par la main pour reconnaître son hadith. Al-Harith embrassa alors l'islam et sa conversion fut bonne. {cite:ibn-hajar-isaba p.261}.
 
-## Dans « Al-Rahiq al-Makhtum » (p. 55)
-Al-Rahiq al-Makhtum dit qu’[[person/abd-al-muttalib|Abd al-Muttalib]] confia l’allaitement du Prophète à Halima, fille d’Abu Dhu’ayb, des [[group/banu-sad-ibn-bakr|Banu Sa’d ibn Bakr]], et que son époux al-Harith ibn Abd al-Uzza appartenait à la même tribu ; le livre l’appelle Abu Kabsha. {cite:mubarakpuri-raheeq p.55} {cite:zad-al-maad 1/19} Il compte parmi les frères et sœurs de lait du Prophète les enfants d’al-Harith : Abd Allah ibn al-Harith, Unaysa, fille d’al-Harith, et Hudhafa ou Judhama, fille d’al-Harith, qui est [[person/al-shayma-bint-al-harith|al-Shayma]]. {cite:mubarakpuri-raheeq p.55}
+## Qu'est-ce qui le met en garde
+Il existe de nombreuses opinions sur cette question concernant cette occurrence ; nous les présentons dans la section des opinions en haut de la page.
+
+
+## Dans le nectar scellé (p.55)
+Notes de nectar scellé que [[person/abd-al-muttalib|Abdul Muttalib]] Cherche refuge auprès du prophète Halima bint Abi Dhu'ayb de [[group/banu-sad-ibn-bakr|Bani Saad bin Bakr]], et que son mari, Al-Harith ibn Abd al-Uzza, appartenait à la même tribu, et que le livre lui donne le surnom d'Abu Kabsha {cite:mubarakpuri-raheeq p.55} {cite:zad-al-maad 1/19}. Les frères du Prophète issus de l'allaitement sont Abdullah ibn al-Harith, Anisa bint al-Harith, et Hudhafah ou Judhamah bint al-Harith, qui est [[person/al-shayma-bint-al-harith|Al-Shaimaa]] {cite:mubarakpuri-raheeq p.55}.
 
 ## Notes pour les chercheurs
-- Sur la kunya : l’Isaba l’appelle Abu Dhu’ayb, kunya du père de Halima dans le livre, tandis qu’al-Rahiq l’appelle Abu Kabsha. Le musée consigne les deux avis sans en privilégier un.
+- Kunya : Al-Isabah est surnommé Abu Dhu'ayb (qui est le kunya d'Abu Halima dans le livre), et nectar est surnommé Abu Kabsha ; le musée soutient ces deux opinions mais ne les favorise pas.

@@ -2,15 +2,12 @@
 id: person/al-farrar-al-jar
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-person-04
-  source: content/en/person/al-farrar-al-jar.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/al-farrar-al-jar.md}
 ---
 ## Résumé
-Al-Farrar al-Jar est une épithète signifiant l’errant et le voisin qui ne s’établit jamais ; la notice ne donne pas son nom. [[person/abu-nuaym-al-asbahani-ahmad|Abu Nu’aym]] lui consacre une notice dans le dixième volume de [[work/hilyat-al-awliya|Hilyat al-Awliya]], numéro imprimé 518, séquence 519, à la page 153. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/153}
+La fuite du voisin, un titre destiné à ceux dont le nom n'est pas mentionné. Traduit comme [[person/abu-nuaym-al-asbahani-ahmad|Abu Naeem]] Dans la dixième partie de "[[work/hilyat-al-awliya|L'ornement des saints]]» (Biographie imprimée 518) à la page 153, séquence 519. Le rapport est un titre sans nom, il n'y est donc pas attribué dans ce registre. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/153}
 
-## Ne jamais s’établir
-Amr ibn Uthman al-Makki rapporte avoir rencontré un homme errant dans les villages d’Égypte et lui avoir demandé : pourquoi te vois-je ne jamais t’établir au même endroit ? Il répondit : comment celui qui est recherché pourrait-il s’établir quelque part ? Je dis : n’es-tu pas partout sous Son emprise ? Il dit : oui, mais je crains de faire des pays mon foyer, de peur qu’Il ne me saisisse à l’improviste dans la sécurité de l’installation, parmi les dupes. Un mot décrivant la crainte est peu clair dans la numérisation et n’est pas donné ici. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/153}
+## Aucune décision n'est approuvée pour lui
+Amr ibn Uthman al-Makki raconte qu'il a rencontré un homme errant parmi les villages d'Égypte, et qu'il lui a dit : Pourquoi ne te vois-je pas acquérir en un seul endroit ? Il a dit : Comment quelqu'un peut-il être recherché en un seul endroit ? J'ai dit : Suis-je pas dans son emprise partout ? Il a répondu : Oui, mais j'ai peur de m'installer dans mes terres natales, et il me saisira à l'aube de la colonisation avec les arrogants. Il y a un mot dans le rapport qui n'est pas clair dans le scannage et qui n'est pas confirmé ici. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/153}

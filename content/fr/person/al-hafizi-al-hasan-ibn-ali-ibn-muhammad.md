@@ -2,16 +2,12 @@
 id: person/al-hafizi-al-hasan-ibn-ali-ibn-muhammad
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-person-04
-  source: content/en/person/al-hafizi-al-hasan-ibn-ali-ibn-muhammad.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/al-hafizi-al-hasan-ibn-ali-ibn-muhammad.md}
 ---
-## Présentation
-Al-Hasan ibn Ali ibn Muhammad al-Hafizi, de la famille Hafizi des notables de Rijal Alma en Asir. Il naquit en 1345 H (1926 ap. J.-C.) et mourut en 1406 H (1986 ap. J.-C.). {cite:mawsuat-a3lam-ulama-adaba p.77}
+## Résumé
+Al-Hasan bin Ali bin Muhammad Al-Hafzi, issu de la famille Al-Hafizi parmi les hommes d'Alma' à Asir. Il est né en 1345 H (1926 AD) et est décédé en 1406 H (1986 AD). {cite:mawsuat-a3lam-ulama-adaba p.77}
 
-L’encyclopédie des savants et hommes de lettres notables le classe parmi les savants et lui donne une longue ascendance remontant à Abd al-Qadir al-Hafizi. {cite:mawsuat-a3lam-ulama-adaba}
+Le livre « Encyclopédie des érudits et écrivains notables » le mentionne parmi les érudits. Il retrace une longue lignée jusqu'à Abd al-Qadir al-Hafzi. {cite:mawsuat-a3lam-ulama-adaba}
 
-Ses études, maîtres et œuvres ne sont pas exposés ici et nécessitent une source supplémentaire.
+Ce qui n'est pas mentionné ici : des détails sur ses études, ses professeurs et ses écrits, ainsi que des sources supplémentaires, sont nécessaires.

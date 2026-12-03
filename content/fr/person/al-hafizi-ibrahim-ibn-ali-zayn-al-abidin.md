@@ -2,16 +2,12 @@
 id: person/al-hafizi-ibrahim-ibn-ali-zayn-al-abidin
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-person-04
-  source: content/en/person/al-hafizi-ibrahim-ibn-ali-zayn-al-abidin.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/al-hafizi-ibrahim-ibn-ali-zayn-al-abidin.md}
 ---
-## Présentation
-Ibrahim ibn Ali Zayn al-Abidin al-Hafizi, de la famille des Al Bakri al-Ujayli parmi les notables de Rijal Alma en Asir. Il naquit en 1305 H (1888 ap. J.-C.) et mourut en 1372 H (1952 ap. J.-C.). {cite:mawsuat-a3lam-ulama-adaba p.76}
+## Résumé
+Ibrahim bin Ali Zain al-Abidin al-Hafzi, issu de la famille Al-Bakri Al-Ajiliyyin à Rijal Alma' à Asir. Il naquit en 1305 H (1888 AD) et mourut en 1372 H (1952 AD). {cite:mawsuat-a3lam-ulama-adaba p.76}
 
-L’encyclopédie le classe parmi les savants. {cite:mawsuat-a3lam-ulama-adaba}
+Le livre « Encyclopédie des notables des érudits et écrivains » le mentionne parmi les chercheurs. {cite:mawsuat-a3lam-ulama-adaba}
 
-Ses études, maîtres et œuvres ne sont pas exposés ici et nécessitent une source supplémentaire.
+Ce qui n'est pas mentionné ici : des détails sur ses études, ses professeurs et ses écrits, ainsi que des sources supplémentaires, sont nécessaires.
