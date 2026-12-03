@@ -2,14 +2,14 @@
 id: event/iltutmish-multan-625
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/iltutmish-multan-625.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/iltutmish-multan-625.md}
 ---
 ## Vue d'ensemble
-En 625/1228, le sultan Shams al-Din Iltutmish de Delhi vainquit Nasir al-Din Qabacha, et Multan devint une partie intégrante du sultanat de Delhi {cite:encyclopaedia-of-islam-2 vol. 7 p. 603}.
+En 625/1228, le sultan Shams-ud-din Tumtumsh de Delhi vainquit Nasir al-Din Qabasha, et Multan devint une partie intégrante du sultanat de Delhi {cite:encyclopaedia-of-islam-2 vol. 7 p. 603}.
 
-## La fin de l’État de Qabacha
-Qabacha avait régné sur un État indépendant dans la région depuis l’assassinat de son maître, mais il sortit affaibli de son affrontement avec Jalal al-Din Khwarazm-Shah en 621 ; Iltutmish le vainquit ensuite de manière décisive {cite:encyclopaedia-of-islam-2 vol. 7 p. 603}.
+## La fin de l'État de Qabasha
+Qabasha dirigeait un État indépendant dans la région depuis l'assassinat de son maître, mais il sortit de sa confrontation avec Jalal al-Din Khwarazm Shah en 621 alors qu'il était encore faible ; puis il vainquit de manière décisive Iltam {cite:encyclopaedia-of-islam-2 vol. 7 p. 603}.
 
-## Ce que signifiait l’annexion
-L’intégration de Multan au sultanat de Delhi mit fin à la rivalité entre les mamelouks ghurides pour le contrôle du Sind et du Pendjab ; la ville devint une province de Delhi, avec des gouverneurs qui se succédaient, tandis que des raids et des rébellions ravageaient ses frontières {cite:encyclopaedia-of-islam-2 vol. 7 p. 603}.
+## Que signifie l'annexion ?
+L'entrée de Multan dans le sultanat de Delhi mit fin au conflit entre les Mamelouks Ghurides au sujet du Sindh et du Pendjab ; la ville devint la province de Delhi, ses souverains se déplaçant alternativement au milieu d'attaques et de rébellions {cite:encyclopaedia-of-islam-2 vol. 7 p. 603}.

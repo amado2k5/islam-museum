@@ -2,16 +2,16 @@
 id: event/ibn-amir-jayhun-crossing
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/ibn-amir-jayhun-crossing.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/ibn-amir-jayhun-crossing.md}
 ---
 ## Vue d'ensemble
-Al-Baladhuri rapporte, d’après Abu Ubayda, le récit concernant [[person/abd-allah-ibn-amir|Ibn Amir]] et les terres au-delà du fleuve, ainsi que son entrée en état de *ihram* par gratitude envers Dieu. {cite:futuh-buldan-maarif-1407}
+Al-Baldhuri narre un roman tiré d'Abu Ubaidah [[person/abd-allah-ibn-amir|Le fils d'un prince]] Et la terre derrière la rivière, et la placer dans l'état d'ihram, sois reconnaissante. {cite:futuh-buldan-maarif-1407}
 
 ## Le récit
-Ibn Amir conquit les terres de ce côté du fleuve. Lorsque la nouvelle de ses exploits parvint aux terres de l’autre côté, ils lui demandèrent de conclure la paix avec eux, ce qu’il fit. On raconte qu’il traversa le fleuve jusqu’à atteindre un certain endroit ; d’autres affirment qu’ils vinrent à sa rencontre et qu’il y conclut la paix. Il envoya alors des hommes pour collecter les biens convenus, et des animaux, des esclaves, de la soie et des vêtements lui furent apportés. {cite:futuh-buldan-maarif-1407}
+Le fils d'un prince s'empara de terres de ce côté de la rivière. Lorsque la nouvelle de lui parvint à l'intérieur, ils lui demandèrent de faire la paix avec eux, ce qu'il fit. On raconte qu'il traversa la rivière jusqu'à atteindre un endroit ; on dit aussi qu'ils y vinrent et firent la paix. Il envoya des gens rassembler ce qui avait été convenu, et des animaux, des esclaves, de la soie et des vêtements vinrent à lui. {cite:futuh-buldan-maarif-1407}
 
-## L’*ihram*
-Il entra ensuite en état d’*ihram* par gratitude envers Dieu, accomplit l’*oumra*, puis se rendit auprès d’Uthman. {cite:futuh-buldan-maarif-1407}
+## Al-Ahram
+Puis il porte la pyramide en signe de gratitude envers Dieu, accomplit l'Umrah, puis vient voir Uthman. {cite:futuh-buldan-maarif-1407}
 
-Al-Baladhuri note qu’en dehors d’Abu Ubayda, personne n’a mentionné sa traversée du fleuve ni la conclusion d’un accord de paix avec les habitants de l’autre rive. {cite:futuh-buldan-maarif-1407}
+Al-Baldhuri souligne que, à l'exception d'Abu Ubaida, personne ne mentionne avoir traversé une rivière ou fait la paix avec les gens sur la rive lointaine. {cite:futuh-buldan-maarif-1407}

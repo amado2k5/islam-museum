@@ -2,14 +2,14 @@
 id: event/khurasan-ali-era
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/khurasan-ali-era.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/khurasan-ali-era.md}
 ---
 ## Vue d'ensemble
-Al-Baladhuri rapporte que [[person/mahwiya|Mahwiya]], le marzban de Merv, vint trouver Ali à Kufa, et Ali lui écrivit de demander aux propriétaires terriens, aux cavaliers et aux dihqans de payer la capitation. Ensuite, le Khorasan se souleva contre eux. {cite:futuh-buldan-maarif-1407}
+Al-Balduri a raconté que [[person/mahwiya|Se sentir satisfait]] Marziban Marw vint voir Ali à Koufa et écrivit à Ali que les propriétaires terriens, la cavalerie et le daiqan lui avaient payé une taxe de vote. Puis le Khorasan se révolta contre eux. {cite:futuh-buldan-maarif-1407}
 
-## L’envoyé
-Ali envoya [[person/jada-ibn-hubayra|Ja’da ibn Hubayra al-Makhzumi]] et sa mère, Umm Hani, fille d’Abu Talib. Il ne parvint pas à le conquérir, et le Khorasan ne connut pas la paix tant qu’Ali fut vivant. {cite:futuh-buldan-maarif-1407}
+## Messager
+Ali a envoyé [[person/jada-ibn-hubayra|Jaada bin Hubayrah Al-Makhzoumi]] Sa mère était um Hani, fille d'Abu Talib. Elle n'attaqua pas la ville, ni ne vit le Khourasan en paix jusqu'à ce qu'Ali soit tué. {cite:futuh-buldan-maarif-1407}
 
-## Les gouverneurs
-Abu Ubayda mentionne que le premier des gouverneurs du Khorasan désignés par Ali fut [[person/abd-al-rahman-ibn-abra|Abd al-Rahman ibn Abra]], un client de Khuza’a, suivi par Ja’da. {cite:futuh-buldan-maarif-1407}
+## Les souverains
+Abu Ubaidah mentionna que le premier souverain d'Ali sur le Khorasan était [[person/abd-al-rahman-ibn-abra|Abdulrahman bin Abra]], Zaboun Khuza'a, suivi de Ja'da. {cite:futuh-buldan-maarif-1407}

@@ -2,12 +2,12 @@
 id: event/ibn-dhi-al-tawq-and-isa-al-yafii-rout-jarrah-and-ibn-kayyala-at-mujayyib-in-294-ah
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/ibn-dhi-al-tawq-and-isa-al-yafii-rout-jarrah-and-ibn-kayyala-at-mujayyib-in-294-ah.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/ibn-dhi-al-tawq-and-isa-al-yafii-rout-jarrah-and-ibn-kayyala-at-mujayyib-in-294-ah.md}
 ---
 
 ## Vue d'ensemble
-Ibn Dhi al-Tawq et Isa al-Yafi’i se rendent au Maghreb et établissent leur camp à Mujayyib et Musayyib. Jarrah et Ibn Kayyala marchent à leur rencontre avec les hommes de Sanaa et sont mis en déroute, avec environ quatre cents morts parmi les hommes de Sanaa et d’autres.
+Ibn Dhi al-Tawuq et Isa al-Yafi se rendirent au Maroc et campèrent à Mujiyib et Musayb. Jarrah et Ibn Kayali marchèrent contre eux aux côtés des forces de Sana'a et furent vaincus, tuant environ quatre cents personnes de Sana'a et d'autres.
 
-## Détail
-Le texte indique qu’Ibn Dhi al-Tawq et Isa al-Yafi’i se déplacent vers le Maghreb et établissent leur camp à Mujayyib et Musayyib. Jarrah et Ibn Kayyala marchent à leur rencontre avec les hommes de Sanaa et leurs forces. Le texte précise qu’ils se sont affrontés et que Jarrah et ses hommes ont été mis en déroute, environ quatre cents hommes de Sanaa et d’autres ayant été tués. C’est donc le camp de Jarrah qui a été mis en déroute, puisque les morts sont désignés comme étant des hommes de Sanaa et d’autres.
+## Détails
+Le livre mentionne qu'Ibn Dhi al-Tawuq et Isa al-Yafi se déplacèrent au Maroc et campèrent à Mujib et Musib. Jarrah et Ibn Kayali les combattirent avec les habitants de Sana'a et leur armée. Le texte mentionne qu'ils combattirent et perdirent, et environ quatre cents personnes moururent à Sana'a et d'autres lieux. Le camp perdant était le camp de Jarrah, où les morts étaient désignés comme les habitants de Sana'a et d'autres.

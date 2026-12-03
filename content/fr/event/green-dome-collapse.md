@@ -2,13 +2,13 @@
 id: event/green-dome-collapse
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/green-dome-collapse.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/green-dome-collapse.md}
 ---
 ## Vue d'ensemble
-Al-Suyuti, dans son ouvrage intitulé « Histoire des califes », rapporte qu’à l’époque d’al-Muttaqi, le Dôme vert, situé dans la ville d’al-Mansur à Bagdad, s’est effondré. Il avait été construit par al-Mansur, et les sources le décrivent comme la couronne de Bagdad et la gloire des Abbassides. {cite:tarikh-khulafa-minhaj-1434 p.608}
+Al-Suyuti mentionne dans « Tarikh al-Khulafa » qu'à l'époque d'al-Muttaqqi, le Dôme Vert de la ville d'al-Mansur à Bagdad tomba. Ce dôme fut construit par al-Mansur, et les sources le désignent comme la couronne de Bagdad et la gloire des Abbassides. {cite:tarikh-khulafa-minhaj-1434 p.608}
 
-## Sa description
-Il s’élevait à soixante-dix coudées de hauteur, et en dessous se trouvait un vestibule de vingt coudées sur vingt. Au sommet se dressait une statue représentant un cavalier tenant une lance à la main, et on disait que si la statue était orientée dans une certaine direction, une personne venant de l’extérieur y ferait son apparition. {cite:tarikh-khulafa-minhaj-1434 p.608}
+## Description
+Elle mesurait quatre-vingts coudées de haut, et en dessous se trouvait une salle mesurant vingt coudées sur vingt. Au sommet se trouvait une statue d'un chevalier tenant une lance, et si elle tournait dans une certaine direction, on savait que quelqu'un de l'extérieur en émergerait. {cite:tarikh-khulafa-minhaj-1434 p.608}
 
-Son sommet s’est effondré lors d’une nuit de pluie et d’orage. {cite:tarikh-khulafa-minhaj-1434 p.608}
+Le sommet tombe lors d'une nuit pluvieuse et tonitruante. {cite:tarikh-khulafa-minhaj-1434 p.608}

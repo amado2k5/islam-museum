@@ -2,11 +2,11 @@
 id: event/ibn-al-nafis-theologus-670
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/ibn-al-nafis-theologus-670.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/ibn-al-nafis-theologus-670.md}
 ---
 ## Résumé
-Au Caire, Ibn al-Nafis composa *al-Risala al-Kamiliyya fi al-sira al-nabawiyya* — le *Theologus Autodidactus* — un tour de force intellectuel dans lequel un homme solitaire nommé Kamil, échoué sur une île déserte, parvient, par le biais d’un raisonnement abstrait, à la conclusion que les événements de la vie du Prophète et l’histoire de la communauté auraient pu être, dans leur ensemble, les plus favorables qui soient {cite:encyclopaedia-of-islam-2 vol. 3 p. 898}.
+Au Caire, Ibn al-Nafis a écrit le livre « Al-Risalah al-Kamiliyya fi al-Sirah al-Nabawiyya » — une remarquable présentation intellectuelle dans laquelle un homme unique nommé Kamil, sur une île isolée, conclut par une immersion pure en affirmant que les événements de la vie du Prophète et de l'histoire de la société sont les meilleurs possibles {cite:encyclopaedia-of-islam-2 vol. 3 p. 898}.
 
-## Dans le texte
-Le traité aborde les incursions mongoles qui ont marqué l’époque de l’auteur, ainsi que l’apparence physique du souverain musulman — vraisemblablement le sultan Baybars — et se termine par une description naturaliste des Derniers Temps ; étant donné qu’il dépeint le sultan Baybars vivant (658–676 H), on peut estimer qu’il a été écrit pendant son règne {cite:encyclopaedia-of-islam-2 vol. 3 p. 898}.
+## dans le texte
+Ce traité traite de l'invasion mongole du vivant de l'auteur et de l'apparence physique du souverain musulman—sans aucun doute le sultan Baibars—et se termine par un récit naturel des derniers événements ; et parce qu'il représente le Baibar vivant (658–676 H), on estime qu'il date de son règne {cite:encyclopaedia-of-islam-2 vol. 3 p. 898}.

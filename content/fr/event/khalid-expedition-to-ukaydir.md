@@ -2,25 +2,25 @@
 id: event/khalid-expedition-to-ukaydir
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/event/khalid-expedition-to-ukaydir.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/khalid-expedition-to-ukaydir.md}
 ---
 ## Résumé
-Le Prophète appela Khalid ibn al-Walid et l'envoya auprès d'Ukaydir ibn Abd al-Malik al-Kindi, roi chrétien de Douma, lui disant qu'il le trouverait en train de chasser du bétail sauvage. Khalid partit ; par une nuit de pleine lune, Ukaydir sortit au moment où les cornes du bétail raclaient la porte de son palais. La cavalerie du Prophète l'intercepta, le captura, tua son frère Hassan, et Khalid le dépouilla d'une robe de brocart tissée d'or qu'il envoya au Prophète. {cite:ibn-hisham-saqqa 4/169-170}
+Le Prophète appela Khalid ibn al-Walid et l'envoya auprès d'Akidir ibn Abd al-Malik al-Kindi, le roi chrétien de Douma, lui disant qu'il le trouverait en train de chasser le bétail. Khalid sortit, et par une nuit de clair de lune, Akidir sortit alors que les vaches klaxonnaient aux portes de son palais. Les chevaux du Prophète le capturèrent, le capturèrent et tuèrent son frère Hasan. Khalid retira son brocart plaqué or et l'envoya au Prophète. {cite:ibn-hisham-saqqa 4/169-170}
 
-## Le compte
-Le Prophète appela Khalid ibn al-Walid et l'envoya auprès d'Ukaydir de Duma — Ukaydir ibn Abd al-Malik, un homme de Kinda qui en était le roi et un chrétien. {cite:ibn-hisham-saqqa 4/169}
+## Le roman
+Le Prophète convoqua Khalid ibn al-Walid et l'envoya à la Douma Akidir, à savoir Akidir ibn Abd al-Malik, un homme originaire de Kinda qui régnait et était chrétien. {cite:ibn-hisham-saqqa 4/169}
 
-Le Prophète dit à Khalid : tu le trouveras en train de chasser du bétail sauvage. {cite:ibn-hisham-saqqa 4/169-170}
+Le Prophète dit à Khalid : Tu le trouveras chassant le bétail. {cite:ibn-hisham-saqqa 4/169-170}
 
-Khalid sortit jusqu'à ce qu'il soit en vue de sa forteresse par une belle nuit d'été éclairée par la lune ; Ukaydir était sur son toit avec sa femme lorsque le bétail commença à gratter la porte du palais avec ses cornes. {cite:ibn-hisham-saqqa 4/170}
+Khalid sortit alors qu'il était déjà dans sa forteresse juste devant ses yeux, et par une nuit d'été au clair de lune, alors qu'il était sur le toit avec sa femme, les vaches commencèrent à gratter la porte du palais avec leurs cornes. {cite:ibn-hisham-saqqa 4/170}
 
-Sa femme lui dit : As-tu déjà vu quelque chose de pareil ? Il répondit : Non, par Dieu ! Elle dit : Qui abandonnerait cela ? Il répondit : Personne. Il descendit, fit seller son cheval et partit avec un groupe de membres de sa famille — parmi eux, un de ses frères nommé Hassan — emportant leur équipement de chasse. {cite:ibn-hisham-saqqa 4/170}
+Sa femme lui dit : « As-tu déjà vu quelque chose de pareil ? » Il répondit : « Non, par Dieu. » Il dit : « Alors qui laissera ça ? » Il répondit : « Aucun. » Alors il descendit à cheval, ordonna que son cheval soit préparé, et un groupe de sa famille monta avec lui, dont un frère nommé Hassan lui-même, et ils partirent à sa poursuite. {cite:ibn-hisham-saqqa 4/170}
 
-À leur sortie, la cavalerie du Prophète les rencontra, s'empara de lui et tua son frère ; celui-ci portait une robe de brocart tissée d'or, que Khalid lui arracha et envoya en avant au Prophète avant de lui amener Ukaydir. {cite:ibn-hisham-saqqa 4/170}
+Lorsqu'ils partirent, les chevaux du Prophète les attrapèrent, le capturèrent et tuèrent son frère ; il portait une robe de brocart ornée d'or, que Khalid confisqua et envoya au Prophète avant qu'il ne vienne avec lui. {cite:ibn-hisham-saqqa 4/170}
 
-Ibn Ishaq rapporte d'après Asim ibn Umar ibn Qatada, qui tient d'après Anas ibn Malik, qu'il a vu la robe d'Ukaydir lorsqu'elle fut apportée au Prophète. Les musulmans la touchèrent et s'en émerveillèrent, et le Prophète dit : « Vous vous émerveillez de cela ? Par Celui qui tient mon âme entre Ses mains, les mouchoirs de Sa'd ibn Mu'adh au Paradis sont plus beaux que cela. » {cite:ibn-hisham-saqqa 4/170}
+Ibn Ishaq raconta d'Asim ibn Umar ibn Qatada d'Anas ibn Malik qu'il avait vu Quba Akidir lorsqu'il l'avait apporté au Prophète, et que les musulmans commencèrent à le toucher et à s'émerveiller de lui. Le Prophète dit : Êtes-vous étonné par cela ? Par Celui dans la main duquel se trouve Mon âme, le mouchoir de Sa'd ibn Mu'adh au Paradis est meilleur que cela. {cite:ibn-hisham-saqqa 4/170}
 
-## Signes de faiblesse et de doute
-- Le meurtre de Hassan, le frère d'Ukaydir, a eu lieu lorsque la cavalerie du Prophète a rencontré Ukaydir et sa famille ; le texte dit seulement « ils l'ont pris et ont tué son frère » sans plus de détails (p. 170).
-- Les paroles du Prophète à Khalid « tu le trouveras en train de chasser le bétail » et l'histoire du bétail sont des récits dans le contexte des preuves de la prophétie chez Ibn Ishaq ; il les fait suivre de versets d'un homme de Tayy (p. 170).
+## Marqueurs de faiblesse et de doute
+- Le meurtre de Hassan, mon frère Akidir, eut lieu lorsque les chevaux du prophète Akidir et de sa famille l'accueillirent ; le texte est révélé avec le verset : « Ainsi ils l'ont capturé et tué son frère » sans explication supplémentaire (p. 170).
+- La déclaration du Prophète à Khalid : « Tu le trouveras chassant le bétail », et l'histoire du bétail sont deux récits dans le contexte des signes prophétiques selon Ibn Ishaq ; il cite des versets d'un homme de Tayyy (p. 170).

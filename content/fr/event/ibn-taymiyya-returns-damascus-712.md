@@ -2,9 +2,9 @@
 id: event/ibn-taymiyya-returns-damascus-712
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/ibn-taymiyya-returns-damascus-712.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/ibn-taymiyya-returns-damascus-712.md}
 ---
 
-## Vue d'ensemble
-Après trois années passées au Caire — où il fut consulté par al-Nasir sur les affaires syriennes et où il commença à rédiger son traité intitulé al-Siyasa al-shar’iyya — une nouvelle menace mongole, rapidement écartée, renvoya Ibn Taymiyya à Damas, où il entra par Jérusalem le 1 Dhu al-Qa’da 712/28 février 1313, sous le nouveau gouverneur, Tankiz (d. 740/1340). Il y passa les quinze dernières années de sa vie, en tant que professeur considéré par ses partisans comme un mujtahid indépendant, avec Ibn Qayyim al-Jawziyya (d. 751/1350) comme son principal disciple, diffusant ses idées et partageant une partie de ses persécutions {cite:encyclopaedia-of-islam-2 vol. 3 p. 984}.
+## Résumé
+Après trois ans au Caire — où al-Nasir le consulta sur les affaires du Levant et commença à écrire son livre « Siyasat al-Sharia » — il fut menacé par un Mongol qui retourna rapidement à Damas, où il entra le 1er Dhu al-Qi'dah 712 H / 28 février 1313 apr. J.-C., en passant par Jérusalem, sous le règne du nouveau député Tankiz (740 H/1340 AD). Là, il passa les quinze dernières années de sa vie comme enseignant considéré par ses partisans comme un mujtahide indépendant, et son élève le plus célèbre fut Ibn Qayyim al-Jawziyya, qui diffusa sa doctrine et partagea avec lui certaines de ses persécutions {cite:encyclopaedia-of-islam-2 vol. 3 p. 984}.

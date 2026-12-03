@@ -2,9 +2,9 @@
 id: event/ibn-al-abbar-secretary-valencia-630
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/ibn-al-abbar-secretary-valencia-630.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/ibn-al-abbar-secretary-valencia-630.md}
 ---
 
-## Vue d'ensemble
-Après plusieurs voyages dans la péninsule ibérique à la recherche du savoir, Ibn al-Abbar a occupé le poste de secrétaire auprès des gouverneurs mu'minides (de Ibn Mardanish) de Valence, durant les dernières années de la domination locale des Banu Quda'i, avant que leur gouvernement ne s’effondre avec la chute de la ville en 636/1238 {cite:encyclopaedia-of-islam-2 vol. 3 p. 705}.
+## Résumé
+Ibn al-Abar se rendit sur l'île d'al-Andalus pour chercher le savoir, puis travailla comme scribe auprès des gouverneurs de Valence depuis les Banu Mu'min (la famille d'Ibn Mardanish) à la fin du règne de Quda'a al-Mahalla, avant que leur pouvoir ne s'effondre avec la chute de Medina en 636 H {cite:encyclopaedia-of-islam-2 vol. 3 p. 705}.

@@ -2,10 +2,10 @@
 id: event/ibn-kathir-bidaya-738
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/ibn-kathir-bidaya-738.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/ibn-kathir-bidaya-738.md}
 ---
 ## Résumé
-Ibn Kathir a compilé le *Tafsir*, l’histoire et les *Tabaqat al-Shafi’iyya*; il a commencé un vaste ouvrage sur les *ahkam* qu’il n’a pas terminé, ainsi qu’un commentaire sur al-Bukhari; il a critiqué les hadiths d’*Adillat al-Tanbih* et le *Mukhtasar* d’Ibn al-Hajib; et il a abrégé les *’ulum al-hadith* d’Ibn al-Salah, en y ajoutant ses propres éléments {cite:durar-kamina-jil-1993 1/374}.
-## *Al-Bidaya wa’l-Nihaya* et le reste
-*Al-Bidaya wa’l-Nihaya* est une histoire, conçue sur le modèle de *al-Kamil* d’Ibn al-Athir, qu’il a achevée avec les événements de 738 ; parmi ses autres ouvrages figurent *Jami’ al-Masanid*, en huit volumes, *al-Ijtihad fi talab al-jihad*, ainsi que *Takmil*, en cinq volumes, sur les *rijal* ; ses œuvres ont été largement diffusées de son vivant {cite:al-aalam 1/112-113} {cite:durar-kamina-jil-1993 1/374}.
+Ibn Kathir rassembla des cours de tafsir, d'histoire et de shafi'i ; il commença un ouvrage volumineux incomplet sur les décisions et commentaires sur al-Boukhari ; il critiqua également le hadith d'Adilat al-Tanbih et le résumé d'Ibn al-Hajib ; et il résuma les hadiths d'Ibn Salah comme des hadiths érudits avec des ajouts tirés des siens {cite:durar-kamina-jil-1993 1/374}.
+## Primitif, pessimiste, et autres
+Al-Badaya wa al-Nahya est une histoire calquée sur Ibn al-Athir, avec qui il a complété les événements de 738 ; ses livres incluent Jami' al-Masanid, qui comprend huit volumes, Ijtihad fi Talab al-Jihad, et cinq volumes de Takmil al-Rajal — dont les œuvres parcoururent le pays de son vivant {cite:al-aalam 1/112-113} {cite:durar-kamina-jil-1993 1/374}.

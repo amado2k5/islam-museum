@@ -2,9 +2,9 @@
 id: event/ibn-rajab-ijaza-nawawi-790
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma:27b, run locally with Ollama), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: 'translategemma:27b', run: local-mt-fr-2026-11-18, source: content/en/event/ibn-rajab-ijaza-nawawi-790.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/ibn-rajab-ijaza-nawawi-790.md}
 ---
 
-## Vue d'ensemble
-Le traditionaliste hanbalite Sa’d al-Din al-Nawawi (729-805) a accordé une ijaza à Ibn Rajab, ce qui doit avoir eu lieu avant la mort d’al-Nawawi en 805; il s’agit de l’une des ijazas mentionnées dans son article de l’EI2. {cite:encyclopaedia-of-islam-2 vol. 3 p. 933}
+## Résumé
+Il accorda la permission à Ibn Rajab, le spécialiste des hadiths hanbali Sa'd al-Din al-Nawawi (729–805 H), avant sa mort en 805 H ; cela est inclus dans les autorisations mentionnées dans sa biographie dans l'Encyclopédie de l'Islam. {cite:encyclopaedia-of-islam-2 vol. 3 p. 933}

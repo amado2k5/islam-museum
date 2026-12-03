@@ -2,14 +2,14 @@
 id: event/jundishapur-aman
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/jundishapur-aman.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/jundishapur-aman.md}
 ---
 ## Vue d'ensemble
-Al-Baladhuri rapporte que [[person/abu-musa-al-ashari|Abu Musa al-Ash’ari]] conclut un traité de paix avec les habitants de Jundaysabur, leur accordant la garantie de la sécurité. {cite:futuh-buldan-maarif-1407}
+Al-Balduri a raconté que [[person/abu-musa-al-ashari|Abu Musa Al-Asharari]] La paix a été conclue avec le peuple de Gundaisapur à condition d'un voyage sûr. {cite:futuh-buldan-maarif-1407}
 
-## La paix
-Abu Musa se rendit à Jundaysabur, et ses habitants, inquiets, demandèrent une garantie de sécurité. Il conclut un traité de paix avec eux, à condition qu’il ne tuerait personne, ne prendrait personne en captivité et ne toucherait à leurs biens, à l’exception des armes. {cite:futuh-buldan-maarif-1407}
+## Paix
+Abu Musa se rendit à Gondaisapur, où son peuple panika et demanda un passage sûr. Il fit la paix avec eux à condition que personne ne soit tué, qu'aucun prisonnier ne soit pris et que seules les armes soient touchées sur leurs biens. {cite:futuh-buldan-maarif-1407}
 
-## Kalbaniyya
-Un groupe d’entre eux se rendit à Kalbaniyya, et Abu Musa envoya [[person/al-rabi-ibn-ziyad-al-harithi|al-Rabi ibn Ziyad]] à leur encontre ; il les vainquit et conquit la ville. La cavalerie demanda une garantie de sécurité, il l’accorda, et ils se convertirent à l’islam. {cite:futuh-buldan-maarif-1407}
+## Kalbaniyah
+Un groupe d'entre eux se rendit à Kalbaniyah, et Abu Musa envoya [[person/al-rabi-ibn-ziyad-al-harithi|Al-Rabi' bin Ziyad]] combattre contre eux ; il les tue et les attaque. La cavalerie cherche un passage sûr, lui donne la permission, et ils deviennent musulmans. {cite:futuh-buldan-maarif-1407}

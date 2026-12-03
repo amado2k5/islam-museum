@@ -2,11 +2,11 @@
 id: event/jahiz-zayyat-fall-233
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/jahiz-zayyat-fall-233.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/jahiz-zayyat-fall-233.md}
 ---
 ## Vue d'ensemble
-À Bagdad, al-Jahiz se rapprocha du vizir Muhammad ibn Abd al-Malik al-Zayyat ; lorsque al-Zayyat tomba en disgrâce en 233/847, cet événement aurait presque eu des conséquences fatales pour les deux hommes {cite:encyclopaedia-of-islam-2 vol. 2 p. 385}.
+À Bagdad, al-Khuziyad s'adressa au vizir Muhammad ibn Abd al-Malik al-Ziyada ; lorsque al-Zayada tomba de son poste en 233/847, on raconte que cet événement fut presque fatal pour les deux hommes {cite:encyclopaedia-of-islam-2 vol. 2 p. 385}.
 
-## Ses mécènes après al-Zayyat
-Après la disgrâce d’al-Zayyat, al-Jahiz se mit successivement sous la protection du qadi en chef, Ahmad ibn Abi Du’ad (décédé en 240/854), et de son fils, Muhammad (décédé en 239/853), avant de se rattacher à al-Fath ibn Khakan (décédé en 247/861), tout en conservant une grande indépendance ; il ne fut jamais un courtisan {cite:encyclopaedia-of-islam-2 vol. 2 p. 385}.
+## Parrainage après promotion
+Après le scandale de l'accession, al-Khadhaz se plaça sous la protection du juge en chef Ahmad ibn Abi 'Ad (mort en 240/854) et de son fils Muhammad (mort en 239/853), avant de se joindre à la conquête d'ibn Khakan (mort en 247/861), tout en conservant sa grande indépendance ; il ne fit jamais partie de la cour {cite:encyclopaedia-of-islam-2 vol. 2 p. 385}.

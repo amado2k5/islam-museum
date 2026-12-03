@@ -2,12 +2,12 @@
 id: event/ibn-al-fadl-returns-to-al-mudhaykhira-in-safar-301-ah-after-the-village-is-plundered
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/ibn-al-fadl-returns-to-al-mudhaykhira-in-safar-301-ah-after-the-village-is-plundered.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/ibn-al-fadl-returns-to-al-mudhaykhira-in-safar-301-ah-after-the-village-is-plundered.md}
 ---
 
 ## Vue d'ensemble
-Ibn al-Fadl retourne à al-Mudhaykhira en Safar 301 H, après que le village ait été pillé et qu’il ne lui soit plus resté que cinq hommes.
+Ibn al-Fadl retourna à Al-Mutadhayhira en Safar 301 H, après que le village fut pillé et que seules cinq personnes ne restèrent plus que là.
 
 ## Détails
-Ibn al-Fadl quitte al-Mudhaykhira le jeudi, six jours avant la fin de Shawwal 300 H, se rend à Jaysh’an, qu’il utilise comme prétexte pour combattre les Madhhij, puis à al-Sirw et à une forteresse appelée Sana’. Ramzam al-Madhhaji se bat contre lui, et une trêve s’ensuit, à la condition qu’il n’entre pas sur leurs terres. À la fin de Safar 301 H, il apprend que Mulahiz a envoyé des forces contre al-Mudhaykhira, quitte al-Sirw secrètement, de nuit, et trouve le village pillé et les habitants dispersés ; il ne trouve que cinq hommes et reste à al-Mudhaykhira, ce que l’auteur attribue à son manque de foi et à son apostasie.
+Ibn al-Fadl quitta Al-Mudahira jeudi, six jours avant la fin de Shawwal 300 H, se dirigeant vers deux armées, qu'il utilisa comme prétexte pour combattre Al-Madhij, puis vers Al-Sarw et une forteresse appelée Sana'a. Le Ramadan Al-Madaji s'opposa à lui, suivi d'un cessez-le-feu à condition qu'il n'entre pas sur leurs terres. À la fin de Safar 301 H, on sait qu'Al-Mallahz envoya des troupes contre Al-Mutadhhira, quittant secrètement Al-Siru la nuit, trouvant le village inondé et divorcé ; il ne trouva que cinq personnes et resta à Al-Mutadhhira, ce que l'auteur affirme être dû à son incrédulité et à ses répétitions.

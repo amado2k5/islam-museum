@@ -2,17 +2,17 @@
 id: event/ibn-ubayy-separate-camp-and-withdrawal
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/ibn-ubayy-separate-camp-and-withdrawal.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/ibn-ubayy-separate-camp-and-withdrawal.md}
 ---
 ## Résumé
-Abdullah ibn Ubayy installa son propre campement séparément, en contrebas du camp du Prophète, en direction de Dhubab — selon leurs dires, il n’était pas plus petit que l’autre ; lorsque le Prophète avança, Ibn Ubayy resta en arrière, parmi « les hypocrites et les gens du doute », qui étaient restés. {cite:ibn-hisham-saqqa 4/162}
+Abdallah ibn Abi attaqua ses troupes vivement sous l'armée du Prophète comme des mouches, et selon leurs affirmations, il n'était pas le plus petit des soldats ; lorsque le Prophète partit, Ibn Ubayy le suivit parmi ceux qui restaient parmi les « hypocrites et les sceptiques ». {cite:ibn-hisham-saqqa 4/162}
 
-## Le récit
-Abdullah ibn Ubayy installa son campement séparément, en contrebas du camp du Prophète, en direction de Dhubab — selon leurs dires, il n’était pas plus petit que l’autre. {cite:ibn-hisham-saqqa 4/162}
+## Le roman
+Abdallah ibn Ubayy attaqua ses troupes une par une, comme des mouches, et ils affirmèrent qu'il n'était pas le plus petit des deux soldats. {cite:ibn-hisham-saqqa 4/162}
 
-Lorsque le Prophète avança, Abdullah ibn Ubayy resta en arrière, parmi les hypocrites et les gens du doute qui étaient restés, selon la description d’Ibn Ishaq. {cite:ibn-hisham-saqqa 4/162}
+Lorsque le Prophète partit, Abdallah ibn Ubayy le suivit parmi les hypocrites et les sceptiques, selon la description d'Ibn Ishaq. {cite:ibn-hisham-saqqa 4/162}
 
-## Des signes de faiblesse et de doute
-- Ibn Ishaq affirme qu’il s’agit de ce que les intéressés ont affirmé concernant la taille du campement d’Ibn Ubayy — ce qui constitue un indice de transmission faible (p. 162).
-- La description de ceux qui sont restés comme étant « les hypocrites et les gens du doute » est celle utilisée par Ibn Ishaq ; c’est à lui qu’elle est attribuée.
+## Marqueurs de faiblesse et de doute
+- Ibn Ishaq dit : « Dans ce qu'ils revendiquent » dans le volume des troupes d'Ibn Abi ; une expression d'infirmière (p. 162).
+- La description des personnes arriérées comme « hypocrites et sceptiques » est attribuée à Ibn Ishaq ; elle lui est attribuée.

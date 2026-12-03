@@ -2,15 +2,15 @@
 id: event/ibn-umar-paradise-silk-dream
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/ibn-umar-paradise-silk-dream.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/ibn-umar-paradise-silk-dream.md}
 ---
 
-## L’histoire
-Abdullah ibn Umar fit un rêve dans lequel il tenait à la main un morceau de brocart de soie ; où qu’il le souhaitât au Paradis, il s’y rendait. Il en fit part à Hafsa, qui en informa le Prophète, qui dit : « Abdullah est un homme vertueux ; puisse-t-il davantage prier la nuit. » {cite:sahih-muslim} [[passage/muslim-2479|Muslim 2479]].
+## L'histoire
+Abdallah ibn Umar vit en rêve un morceau de brocart de soie dans sa main ; où qu'il le souhaite au Paradis, il volerait vers lui. Il dit à Hafsa, qui s'adressa au Prophète, en disant : « Abdallah est une personne sincère ; J'espère qu'il prie la nuit. » {cite:sahih-muslim} [[passage/muslim-2479|Muslim 2479]].
 
-## Sa signification
-Dans ce hadith, le bon rêve est une bonne nouvelle, et le Prophète l’interpréta comme un signe de la bonté d’Ibn Umar, l’encourageant à persévérer dans la prière nocturne {cite:sahih-muslim}. Il fait partie des textes relatifs aux bons rêves présents dans les Sahih {cite:sahih-muslim}.
+## Signification
+Dans ce hadith, un rêve heureux est une bonne nouvelle, et le Prophète l'interpréta comme un signe de la bonté d'Ibn Umar et lui conseilla de poursuivre la prière nocturne {cite:sahih-muslim}. C'est l'un des plus beaux textes de rêve dans Sahih {cite:sahih-muslim}.
 
 ## Notes
-Cet épisode est l’un des exemples les plus clairs de bon rêve que l’on trouve dans les Sahih ; il est présenté dans la section consacrée aux rêves, aux côtés des autres textes relatifs aux rêves {cite:sahih-muslim}.
+Cet épisode est l'un des exemples les plus clairs de vrais rêves dans Authentic ; ce navigateur les affiche dans la section des rêves ainsi que d'autres textes de rêve. {cite:sahih-muslim}.

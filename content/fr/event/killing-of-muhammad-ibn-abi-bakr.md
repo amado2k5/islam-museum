@@ -2,16 +2,19 @@
 id: event/killing-of-muhammad-ibn-abi-bakr
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/killing-of-muhammad-ibn-abi-bakr.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/killing-of-muhammad-ibn-abi-bakr.md}
 ---
-## Vue d'ensemble
-Al-Baladhuri rapporte que [[person/muhammad-ibn-abi-bakr|Muhammad ibn Abi Bakr]] fut nommé gouverneur d’Égypte à deux reprises sous le califat d’Ali, puis qu’il fut tué et brûlé par [[person/muawiya-ibn-khudayj|Muawiya ibn Hudayj]]. {cite:futuh-buldan-maarif-1407}
+## Résumé
+Al-Baladhuri a raconté que [[person/muhammad-ibn-abi-bakr|Muhammad ibn Abi Bakr]] Il régna sur l'Égypte à deux reprises sous le califat d'Ali, puis la tua [[person/muawiya-ibn-khudayj|Muawiyah bin Hadij]] Et brûlez-le. {cite:futuh-buldan-maarif-1407}
 
-## L’Égypte après l’assassinat d’Uthman
-Al-Baladhuri affirme que [[person/muhammad-ibn-abi-hudhayfa|Muhammad ibn Abi Hudhayfa]] prit le contrôle de l’Égypte après l’assassinat d’Uthman. Par la suite, Ali nomma Qays ibn Sa’d à ce poste, puis le releva de ses fonctions. Il nomma ensuite Muhammad ibn Abi Bakr, puis le releva à nouveau et nomma Malik al-Ashtar, qui tomba malade à al-Qulzum. Il finit par confier à nouveau ce poste à Muhammad, pour la deuxième fois. {cite:futuh-buldan-maarif-1407}
+## L'Égypte après l'assassinat d'Othman
+Al-Baladhuri mentionne que [[person/muhammad-ibn-abi-hudhayfa|Muhammad ibn Abi Hudhayfah]] Il prit le contrôle de l'Égypte après l'assassinat d'Uthman. Puis Ali nomma Qays ibn Sa'd comme chef, le destitua, nomma Muhammad ibn Abi Bakr, le destitua, et nomma Malik al-Ashtar, qui avait dirigé al-Qilzam. Puis Muhammad y retourna. {cite:futuh-buldan-maarif-1407}
 
-## L’assassinat
-Selon al-Baladhuri, Muawiya ibn Hudayj l’a tué et l’a fait brûler à l’intérieur du corps d’un âne. {cite:futuh-buldan-maarif-1407}
+## Meurtre
+Muawiyah ibn Hudayj l'a tué et l'a brûlé dans un âne, selon Al-Baladhuri. {cite:futuh-buldan-maarif-1407}
 
-Le lieu où l’événement s’est produit, selon les données du musée, est [[place/al-fustat|Fustat]], et la date du calendrier grégorien est dérivée.
+Localisation dans les données du musée [[place/al-fustat|Fustat]], et la date grégorienne fut abaissée.
+
+## Roman de livre (tiré du livre d'Al-Sallabi)
+Al-Sallabi mentionna que le meurtre de Muawiyah ibn Khadij par Muhammad ibn Abi Bakr avait été prouvé authentiquement par des chaînes authentiques d'Abu Awanah par Abd al-Rahman ibn Shamasa, et qu'Aïcha interrogea le narrateur au sujet d'Ibn Khadij, qui répondit qu'il était le meilleur leader. Il répondit : « Mon frère ne m'a-t-il pas empêché de raconter ce que j'avais entendu ? » {cite:sallabi-ali-vol1 p. 336}{cite:sallabi-ali-vol1 p. 337}. Ce livre présente le roman « Burning in the Inside of a Donkey » comme un transmetteur {cite:sallabi-ali-vol1 p. 339}, et il nia l'accusation d'avoir tué Uthman {cite:sallabi-ali-vol1 p. 338}.

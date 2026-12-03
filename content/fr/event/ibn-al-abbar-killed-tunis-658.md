@@ -2,9 +2,9 @@
 id: event/ibn-al-abbar-killed-tunis-658
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/ibn-al-abbar-killed-tunis-658.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/ibn-al-abbar-killed-tunis-658.md}
 ---
 
-## Vue d'ensemble
-À la mort d’Abu Zakariyya’, son successeur, al-Mustansir, garda Ibn al-Abbar près de lui, mais son comportement irrita tellement le souverain et sa cour qu’il fut condamné à être torturé ; ses écrits furent confisqués et une satire à l’encontre de l’émir y fut découverte, ce qui ne fit qu’accroître sa colère ; il ordonna alors qu’Ibn al-Abbar soit tué à coups de lance le matin du 20 Muharram 658 (6 janvier 1260), et le jour suivant, son corps fut brûlé avec ses livres, ses poèmes et ses diplômes {cite:encyclopaedia-of-islam-2 vol. 3 p. 705}. Ibn al-Imad rapporte que le souverain de Tunis le fit tuer injustement le 20 Muharram, alors qu’il avait soixante-trois ans {cite:shadharat-dhahab p. 303}.
+## Résumé
+À la mort d'Abu Zakariya, Al-Mustansir Ibn al-Abbar le quitta, mais son comportement et celui de ses partisans le mit en colère au point qu'il ordonna la torture et la confiscation de ses écrits, contenant une pique contre l'émir de Zadah par colère. Il ordonna que Zadah soit poignardée avec une lance jusqu'à sa mort le matin du vingtième jour de Muharram 658 H (6 janvier 1260 ap. J.-C.). Dès le lendemain, son corps, ainsi que tous ses livres, diwan et lettres, furent brûlés {cite:encyclopaedia-of-islam-2 vol. 3 p. 705}; Ibn al-Imad déclara : Le souverain de Tunis le tua injustement le vingtième de Muharram à l'âge de soixante-trois ans {cite:shadharat-dhahab p. 303}.

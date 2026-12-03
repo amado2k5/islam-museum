@@ -2,18 +2,18 @@
 id: event/hijab-wood-debate-2020
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/event/hijab-wood-debate-2020.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/hijab-wood-debate-2020.md}
 ---
 ## Résumé
-Le long débat de 2020 entre Muhammad Hijab et David Wood sur la fiabilité du Coran et des Évangiles. {cite:answering-islam-debates-index}
+Le long débat en 2020 entre Mohamed Hijab et David Wood sur l'authenticité du Coran et de l'Évangile. {cite:answering-islam-debates-index}
 
-## Le fil conducteur du débat
-Critique historique mutuelle de la transmission, des manuscrits et du récit, dans un format numérique à longueur libre.
+## Débat Lines
+Une critique historique partagée de la transmission, des manuscrits et des récits, en format numérique ouvert.
 
 ## L'échange — ce que chaque partie a dit
-- **Hijab** : le Coran est historiquement fiable grâce à sa transmission communautaire continue — sa question centrale : quelle chaîne de transmission satisferait le critique ? — et il a attaqué l’instabilité du texte de l’Évangile parmi ses premiers témoins.
-- **Wood** : a défendu la fiabilité historique des Évangiles — l'ancienneté des manuscrits et le témoignage patristique — et a soutenu que le texte coranique lui-même est ouvert à la critique de la composition et de la transmission.
-- **Hijab (réfutation)** : a exploité les limites de la méthode historique : aucun observateur extérieur ne peut attester la révélation elle-même, la question est donc celle de l'acceptation de la transmission ; il a avancé l'argument de la mémorisation pratique pour le Coran.
-- **Wood (réfutation)** : a répondu à la méthode par la méthode — a appliqué des critères historiques aux matériaux coraniques postérieurs et a argumenté la cohérence de ses récits.
-- **Le verdict** : le débat de longue haleine de la génération numérique – disséqué extrait par extrait en ligne – est devenu la référence en matière d’argumentation historico-textuelle sur Internet. {cite:answering-islam-debates-index}
+- **Hijab** : On a historiquement considéré que le Coran se faisait par transmission collective continue — la question principale : quelle chaîne de transmission de texte est acceptée par les critiques ? Il remet en cause la stabilité du texte évangélique et les nombreuses lectures parmi ses premiers témoins.
+- **Wood** : Il défend la fiabilité de la bonne nouvelle historique — y compris les manuscrits et témoignages des ancêtres, et affirme que le texte coranique lui-même peut être critiqué pour sa formation et sa chaîne de transmission.
+- **Hijab (Réponse)** : Il se concentre sur les limites des méthodes historiques : il n'y a pas de témoin extérieur indépendant de la révélation elle-même, car la question est l'acceptation de la transmission ; il présente des arguments pratiques sur la mémorisation du Coran.
+- **Wood (Réponse)** : La méthodologie rencontre la méthodologie : Il applique des normes historiques aux documents coraniques plus récents et plaide pour la cohérence narrative.
+- **Chapitre** : Le long débat de la génération numérique — Les activistes l'analysent segment par segment et servent de référence pour les débats historiques et textuels en ligne. {cite:answering-islam-debates-index}

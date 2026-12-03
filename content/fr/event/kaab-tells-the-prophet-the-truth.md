@@ -2,28 +2,28 @@
 id: event/kaab-tells-the-prophet-the-truth
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/event/kaab-tells-the-prophet-the-truth.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/kaab-tells-the-prophet-the-truth.md}
 ---
 ## Résumé
-Ka'b a dit au Prophète en toute vérité qu'il n'avait aucune excuse pour Tabuk, et le Prophète lui a dit : « Quant à celui-ci, il a dit la vérité ; lève-toi jusqu'à ce que Dieu tranche ton cas. » {cite:ibn-hisham-saqqa 4/177}
+Ka'b a honnêtement dit au Prophète qu'il n'avait aucune excuse à Tabuk, alors le Prophète lui a dit : « À ce sujet, tu as dit la vérité à ce sujet, alors tiens-toi debout jusqu'à ce qu'Allah te l'ordonne. » {cite:ibn-hisham-saqqa 4/177}
 
 ## Avant la réunion
-Ka'b dit : Quand j'appris que le Prophète était parti pour sa patrie, mon angoisse grandit ; je me mis à répéter des mensonges – comment échapperais-je à sa colère demain ? Mais quand on me dit qu'il était presque arrivé, le mensonge me quitta et je sus que seule la vérité me sauverait, alors je résolus de lui dire la vérité. {cite:ibn-hisham-saqqa 4/177}
+Ka'b a dit : Quand j'ai appris que le Prophète était parti avec une caravane, mon inquiétude a pris le dessus, alors j'ai commencé à me souvenir d'avoir menti et à dire : « Comment pourrais-je échapper à sa colère demain ? » Quand on a dit qu'il viendrait toujours, le mensonge a été effacé de moi, et j'ai compris que je ne serais sauvé que par l'honnêteté, alors j'ai accepté d'y croire. {cite:ibn-hisham-saqqa 4/177}
 
-## La réunion
-Il vint le saluer ; le Prophète lui adressa un sourire « d’un homme mécontent », puis lui dit : « Viens. » Il s’assit en face de lui et lui demanda : « Qu’est-ce qui te retenait ? N’avais-tu pas encore acheté ta monture ? » Ka’b répondit que s’il s’était assis devant n’importe qui d’autre que le Prophète, il aurait songé à échapper à son mécontentement par une excuse – il avait reçu le don de la dispute – mais il savait que s’il lui mentait et que le Prophète l’acceptait, Dieu ne tarderait pas à le mécontenter ; et que s’il lui disait la vérité, il lui trouverait à redire, mais il pouvait espérer une fin heureuse de la part de Dieu – et qu’il n’avait aucune excuse. {cite:ibn-hisham-saqqa 4/177}
+## Réunion
+Il vint le saluer, et le Prophète sourit : « Le fâché sourit », puis lui dit : Viens ; puis il s'assit devant lui et demanda : Qu'y a-t-il derrière toi ? N'es-tu pas attaché derrière ton dos ? Ka'b dit que s'il s'asseyait avec quelqu'un d'autre que le Prophète parmi les peuples du monde, il ferait en sorte qu'il fuirait sa colère pour les motifs invoqués comme un différend, mais il savait que s'il mentait, il serait satisfait de lui et que Dieu serait immédiatement mécontent, et s'il croyait, il chercherait à lui reprocher, mais il espérait des conséquences de la part de Dieu ; et il n'avait aucune raison. {cite:ibn-hisham-saqqa 4/177}
 
-## La décision
-Le Prophète a dit : « Quant à celui-ci, il a dit la vérité ; lève-toi jusqu’à ce que Dieu tranche ton cas. » {cite:ibn-hisham-saqqa 4/177}
+## Verdict
+Le Prophète a dit : « À ce sujet, vous avez dit la vérité à ce sujet, alors tenez-vous debout jusqu'à ce qu'Allah décide de vous. » {cite:ibn-hisham-saqqa 4/177}
 
-## Le reproche de Banu Salama
-Ka'b se leva et les hommes de Banu Salama s'agitèrent et le suivirent, disant : « Nous ne t'avons jamais vu pécher auparavant ; ton péché aurait été pardonné par le Prophète qui aurait demandé pardon pour toi si tu t'étais excusé comme l'ont fait ceux qui étaient restés. » Ils insistèrent jusqu'à ce qu'il soit sur le point de rebrousser chemin. {cite:ibn-hisham-saqqa 4/177-178}
+## Blâme le Salaman
+Ka'b se leva et se rebella avec lui par le peuple de Banu Salamah, qui le suivirent et lui dirent : Nous ne savons pas que tu as déjà péché, et ton péché suffit à te faire présenter des excuses au Prophète si tu t'excuses en tant que celui qui reste ; ils persistèrent donc jusqu'au retour du Prophète et se renièrent lui-même. {cite:ibn-hisham-saqqa 4/177-178}
 
-## Les deux autres hommes
-Il demanda alors : « Quelqu’un d’autre que moi a-t-il rencontré cela ? » Ils répondirent : « Oui, deux hommes ont dit ce que tu as dit et ont entendu ce qu’on t’a dit : [[person/murara-ibn-al-rabi|Marara ibn al-Rabi’ al-Amri]] de Banu Amr ibn Awf et Hilal ibn Umayya al-Waqifi. Ils lui ont cité deux hommes pieux dont il a été un exemple, et il est resté silencieux. » {cite:ibn-hisham-saqqa 4/178}
+## Deux autres hommes
+Puis il a demandé : Quelqu'un d'autre a-t-il déjà rencontré cela à part moi ? Ils ont répondu : Oui, deux personnes ont dit ce que vous avez dit et on leur a dit la même chose que ce qui vous a été dit : [[person/murara-ibn-al-rabi|Mararah bin Al-Rabi' Al-Omari]] De Banu Amr ibn Awf, et [[person/hilal-ibn-umayya| Hilal ibn [Abi] Umayya al-Waqifi ; ils citèrent deux personnes véritables comme exemples pour lui, et il resta silencieux. {cite:ibn-hisham-saqqa 4/178}
 
-## Notes de sources et marqueurs de doute
-- "Hilal ibn [Abi] Umayya" : le mot "Abi" est un ajout entre parenthèses du manuscrit (a), selon les éditeurs ; ailleurs, il s'agit de "Hilal ibn Umayya".
-- Le texte d'Al-Zurqani ajoute, selon la note des éditeurs : « ils avaient été témoins de Badr — en eux se trouve un exemple pour moi » (p. 178 n. 2).
-- Le musée a vérifié sur l'image de la page les formes « al-Amri » pour Marara et « al-Waqifi » pour Hilal.
+## Notes de source et marqueurs de doute
+- « Hilal ibn [Abi] Umayyah » : le mot « Abi » est ajouté entre parenthèses à partir du manuscrit (A) selon l'éditeur ; ailleurs, « Hilal ibn Umayyah. »
+- Le manuscrit Al-Zurqani ajoute, selon les notes marginales de l'éditeur : « Ils ont été témoins de Badr ; J'y ai des exemples » (p. 178, note 2).
+- Le musée a vérifié les images des pages d'« Al-Omari » pour Marara et « Al-Waqfi » pour Hilal.

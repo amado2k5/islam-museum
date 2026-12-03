@@ -2,16 +2,16 @@
 id: event/killing-of-al-walid-ii
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/killing-of-al-walid-ii.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/killing-of-al-walid-ii.md}
 ---
-## Vue d'ensemble
-Al-Suyuti rapporte que [[person/yazid-ibn-al-walid|Yazid ibn al-Walid]] (le « déficient ») s’est rebellé contre son cousin [[person/al-walid-ibn-yazid|al-Walid ibn Yazid]], l’a tué et a pris le califat, vers 126 H. {cite:tarikh-khulafa-minhaj-1434 p.408}
+## Résumé
+Al-Suyuti a mentionné que [[person/yazid-ibn-al-walid|Yazid ibn al-Walid]] (L'Incomplet) se rebella contre son cousin [[person/al-walid-ibn-yazid|Al-Waleed ibn Yazid]] Il le tua et prit le contrôle du califat vers 126 H. {cite:tarikh-khulafa-minhaj-1434 p.408}
 
-## Le sermon
-Yazid s’est levé pour prêcher et, selon al-Suyuti, il a déclaré qu’il n’était pas parti à la conquête par méchanceté, par arrogance ou par soif de pouvoir, mais par colère envers Dieu et Sa religion, appelant à Son Livre et à la Sunna de Son Prophète, alors que les signes de la guidance avaient disparu. C’est ainsi qu’al-Suyuti rapporte la justification de Yazid pour sa prise de pouvoir. {cite:tarikh-khulafa-minhaj-1434 p.408}
+## Sermon
+Yazid se tenait comme un prédicateur et déclara, selon Al-Suyuti, qu'il n'était pas né par rancune, ni par arrogance, ni par avidité de pouvoir, mais par colère contre Allah et Sa religion, appelant Son Livre et la Sunna de Son Prophète lorsque les signes de guidance étaient étudiés. Voici la déclaration de Yazid confirmant son départ, telle que rapportée par Al-Suyuti. {cite:tarikh-khulafa-minhaj-1434 p.408}
 
-Les détails de la bataille et le point de vue d’autres sources sur cet événement ne sont pas abordés ici. Une source supplémentaire est nécessaire.
+Sauf indication contraire ici : des détails sur la bataille et la position d'autres sources concernant cet incident sont exigés.
 
-## Dans l’œuvre de Khalifa ibn Khayyat
-[[person/khalifa-ibn-khayyat|Khalifa ibn Khayyat]] rapporte qu’al-Walid ibn Yazid a été tué à al-Bakhra’ le jeudi, deux jours avant la fin de Jumada al-Akhira, en 126. {cite:tarikh-khalifa-umari-1985 p. 363}
+## Dans Khalifa ibn Khayyat
+Prononciation [[person/khalifa-ibn-khayyat|Khalifa bin Khayyat]] Que al-Walid ibn Yazid a été tué à al-Boukhara jeudi, deux nuits après Jumada al-Akhirah en l'an cent vingt-six. {cite:tarikh-khalifa-umari-1985 p. 363}
