@@ -2,20 +2,15 @@
 id: building/darasbari-mosque
 lang: ur
 source_lang: ar
-translators: ["Claude Code (OCR-harvest worker H), translation"]
-status:
-  review: published
-provenance:
-  generated_by: "Claude Code (OCR-harvest worker H)"
-  model: claude-opus-5-5
-  run: ocr-harvest-2026-11-04
-  source: "source/hasan-mosque-architecture-pre-mughal-bengal-1979, printed pp. 155-158"
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/building/darasbari-mosque.md}
 ---
 ## جائزہ
-درس باڑی مسجد اور مدرسہ گوڑ میں کوتوالی دروازے سے آدھا میل جنوب مغرب میں عمر پور میں، مہدی پور اور فیروز پور کے بیچ ہیں۔ {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 155} «درس باڑی» کا مطلب درس کا گھر یعنی مدرسہ ہے؛ ملحقہ مدرسہ مدت ہوئی مٹ گیا اور اب کھدائی سے نکالا گیا ہے، اور مصنف اس جوڑی کا موازنہ سمرقند میں بی بی خانم کی مسجد و مدرسہ اور مشہد میں گوہر شاد کے مجموعے سے کرتے ہیں۔ {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 155} ان کے نزدیک 841ھ/1437ء میں محمود شاہ کے ہاتھوں الیاس شاہیوں کی بحالی نے بنگال میں فارسی ثقافت کے احیا کا دور کھولا۔ {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 155}
+درسبری مسجد اور اس کا مدرسہ باب الکوتوالی سے آدھا میل جنوب مغرب میں، عمر پور میں، مہدی پور اور فیروزپور کے درمیان غور میں واقع ہیں۔ {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 155} "دارس باری" کا مطلب ہے سبقوں کا گھر، جس کا مطلب ہے اسکول۔ پڑوسی اسکول غائب ہو گیا اور بعد میں کھدائی کے دوران دریافت ہوا۔ مصنف مسجد اور اسکول کو بی بی خانم مسجد اور ان کے سمرقند کے اسکول اور مشهد کے گوہرشاد کمپلیکس سے جوڑتا ہے۔ {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 155} ان کا ماننا ہے کہ محمود شاہ کے تحت الیاساہیدوں کی واپسی 841 ہجری / 1437 ہجری میں بنگال میں فارسی ثقافت کی بحالی کا آغاز تھی۔ {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 155}
 
 ## عمارت
-یہ باہر سے 98 × 57 فٹ کی مستطیل عمارت ہے، باگیرہاٹ کی ساٹھ گنبد سے شروع ہونے والی خم دار چھت والی قسم کی: 51 فٹ × 25 فٹ 6 انچ کا مرکزی ایوان مرکزی محراب تک جاتا ہے، دونوں طرف مربع ہال ہیں جن میں تین تین عرضی صفیں ہیں۔ {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 155} {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 156} مرکزی ایوان کی چھت میں اختلاف ہے؛ مصنف، دانی کی پیروی میں، کہتے ہیں کہ اس پر تین متوازی چار رخی بنگالی «چو چالا» چھتیں تھیں، جو گوڑ میں اس کی پہلی معلوم مثال ہے۔ {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 156} شمال مغربی کونے میں 18 × 11 فٹ کی زنانہ گیلری تھی، اور سامنے سات محرابوں والی ڈیوڑھی جس کے وسط میں چو چالا چھت اور ہر طرف تین گنبد تھے۔ {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 156} {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 157}
+ایک مستطیل عمارت جس کی بیرونی بلندی 98 × 57 فٹ ہے، جو بگرہات میں ساٹھ گنبدوں سے شروع ہونے والی خم دار چھت کے انداز کی پیروی کرتی ہے۔ اس کا مرکزی پورٹیکو مرکزی محراب کی طرف جاتا ہے، جس کی لمبائی 51 فٹ × 25 فٹ 6 انچ ہے، جس کے دونوں طرف دو مربع ہالز ہیں، ہر ایک میں تین عرضی محرابیں ہیں۔ {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 155} {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 156} مرکزی پورٹیکو کی چھت پر اختلاف ہے، اور مصنف نے ڈینی کی پیروی کرتے ہوئے ماننا ہے کہ یہ تین متوازی بنگالی چھتوں کے نیچے تھی جن کے چار اطراف تھے ⁦(جو جالا)⁩، جو غور کی سب سے قدیم معلوم مثال ہے۔ {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 156} شمال مغربی کونے میں خواتین کا ونگ تھا جس کی لمبائی 18 × 11 فٹ تھی، اور مقدس مقام کے سامنے ایک راہداری تھی جو سات محرابوں میں داخل ہوتی تھی، درمیان میں جو جالا کی چھت اور ہر طرف تین گنبد تھے۔ {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 156} {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 157}
 
-## کتبہ
-اس کا 11 فٹ 3 انچ لمبا طغرائی کتبہ مسجدوں کی آیت اور حدیث سے شروع ہو کر بتاتا ہے کہ عادل سلطان شمس الدنیا والدین ابو المظفر یوسف شاہ بن باربک شاہ بن محمود شاہ نے یہ جامع مسجد 884ھ میں بنوائی؛ یہ اب کلکتہ کے عجائب گھر میں ہے۔ {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 158} مصنف اسے ان مسجدوں میں گچ کاری کا اعلیٰ ترین نمونہ مانتے ہیں، سطحی آرائش میں چمکٹی اور تانتی پاڑا کے قریب۔ {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 158}
+## نقشہ
+تغرہ میں 11 فٹ 3 انچ لمبا کتبہ مساجد اور احادیث کی آیات سے شروع ہوتا ہے، اور اس میں درج ہے کہ عادل سلطان، دنیا کا سورج، ابو المظفر یوسف شاہ، جو بربک شاہ کے بیٹے محمود شاہ تھے، نے یہ جماعت کی مسجد 884 ہجری میں تعمیر کی، اور یہ اب کلکتہ میوزیم میں ہے۔ {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 158} مصنف اسے ان مساجد میں پلاسٹر کی بہترین فن سمجھتا ہے، جو سجاوٹ میں جمکتی اور تانتی پارہ کے قریب ہے۔ {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 158}
