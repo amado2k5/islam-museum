@@ -2,11 +2,11 @@
 id: event/battle-of-dayr-al-jamajim
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/battle-of-dayr-al-jamajim.md}
 ---
+## جائزہ
+دیر الجماعة کی جنگ الحجاج اور عبدالرحمن بن محمد بن الاشعث کے درمیان ہوئی۔ الطبری نے اسے سال 82 ہجری قرار دیا ہے، جبکہ بعض کہتے ہیں کہ یہ 83 ہجری کی ہے۔ {cite:tabari-tarikh-abu-al-fadl j.6 p.346} یہ اس دن کی جنگی لائنوں کی ترتیب بیان کرتا ہے۔ {cite:tabari-tarikh-abu-al-fadl j.6 p.349}
 
-## خلاصہ
-دیر الجماجم کی جنگ حجاج اور عبد الرحمن بن محمد بن اشعث کے درمیان ہوئی۔ طبری نے اسے 82ھ کے واقعات میں ذکر کیا ہے، اور بیان کیا ہے کہ بعض نے اسے 83ھ میں رکھا۔ {cite:tabari-tarikh-abu-al-fadl j.6 p.346} اس دن صفوں کی ترتیب کا ذکر بھی طبری نے کیا ہے۔ {cite:tabari-tarikh-abu-al-fadl j.6 p.349}
-
-## مسعودی کی روایت
-مسعودی بیان کرتے ہیں کہ حجاج اور ابن اشعث دیر الجماجم میں ملے، اور ان کے درمیان اسی سے زیادہ جھڑپیں ہوئیں جن میں بڑی تعداد میں لوگ ہلاک ہوئے، یہ 82ھ کا واقعہ ہے۔ فتح ابن اشعث کے خلاف رہی، وہ چلتے چلتے ہند کے بادشاہوں تک پہنچ گئے، اور حجاج ان کے قتل کی تدبیریں کرتا رہا یہاں تک کہ وہ قتل ہوئے اور ان کا سر لایا گیا۔ {cite:muruj-al-dhahab p.123}
+## المسعودی ناول
+المسعودی کہتے ہیں کہ الحجاج اور ابن العاشث دیر الجماعة میں ملے۔ ان کے درمیان تقریبا اسی لڑائیاں ہوئیں، جن میں بہت سے مارے گئے، سال 82 ہجری میں۔ یہ فائدہ ابن العشات کو ملا، اور وہ ہندوستان کے بادشاہوں تک پہنچتے رہے۔ الحجاج نے اسے قتل کرنے کی منصوبہ بندی جاری رکھی یہاں تک کہ وہ مارا گیا، اور اس نے اپنا سر الحجاج کے پاس لے آیا۔ {cite:muruj-al-dhahab p.123}

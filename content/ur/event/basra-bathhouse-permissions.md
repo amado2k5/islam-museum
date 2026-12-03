@@ -2,12 +2,13 @@
 id: event/basra-bathhouse-permissions
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/basra-bathhouse-permissions.md}
 ---
-## خلاصہ
-بلاذری بیان کرتے ہیں کہ [[person/muslim-ibn-abi-bakra|مسلم بن ابی بکرہ]] کو اپنے حمام سے ہر روز ایک ہزار درہم اور کافی کھانا حاصل ہوتا تھا۔ جب وہ بیمار ہوئے تو انہوں نے اپنے بھائی [[person/abd-al-rahman-ibn-abi-bakra|عبد الرحمن]] کو وصیت کی اور انہیں حمام کی آمدنی کے بارے میں بتایا۔ {cite:futuh-buldan-maarif-1407}
+## جائزہ
+البلدوری بیان کرتے ہیں کہ [[person/muslim-ibn-abi-bakra|مسلم ابن ابی بکرا]] وہ روزانہ اپنے غسل خانے سے ہزار درہم اور بڑی مقدار میں کھانا لیتا تھا۔ جب وہ بیمار ہوا تو اسے اپنے بھائی کے سپرد کر دیا گیا [[person/abd-al-rahman-ibn-abi-bakra|عبدالرحمن]] کبوتر اور ان کی آمدنی۔ {cite:futuh-buldan-maarif-1407}
 
-## آمدنی کا افشا
-عبد الرحمن نے یہ خبر پھیلا دی اور سلطان سے حمام بنانے کی اجازت مانگی، تو اس نے اجازت دے دی۔ [[place/basra|بصرہ]] میں حمام والیوں کی اجازت کے بغیر نہیں بنائے جاتے تھے۔ اس کے بعد دوسروں نے بھی اجازت مانگی، جن میں عبید اللہ بن ابی بکرہ اور حکم بن ابی العاص شامل تھے، تو انہیں بھی اجازت دے دی گئی۔ {cite:futuh-buldan-maarif-1407}
+## آمدنی کا انکشاف
+عبدالرحمن نے یہ خبر پھیلائی اور سلطان سے غسل خانہ بنانے کی اجازت طلب کی، جو انہوں نے منظور کر لی۔ وہاں غسل خانے بنانا ممکن نہیں تھا [[place/basra|بصرہ]] سوائے حکمرانوں کی اجازت کے۔ پھر دیگر نمایاں شخصیات، جن میں عبید اللہ ابن ابی بکرا اور الحکم ابن ابی العاص شامل تھے، نے عطا کی درخواست کی۔ {cite:futuh-buldan-maarif-1407}
 
-مسلم بیماری سے اٹھے تو ان کے حمام کی آمدنی ختم ہو چکی تھی، اور وہ اپنے بھائی کو ملامت کرنے لگے۔ {cite:futuh-buldan-maarif-1407}
+مسلم اپنی بیماری سے صحت یاب ہوئے لیکن معلوم ہوا کہ ان کے غسل خانے کی آمدنی متاثر ہو چکی ہے، اور انہوں نے اپنے بھائی کو الزام دینا شروع کر دیا۔ {cite:futuh-buldan-maarif-1407}

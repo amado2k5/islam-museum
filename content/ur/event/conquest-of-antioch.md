@@ -2,16 +2,17 @@
 id: event/conquest-of-antioch
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/conquest-of-antioch.md}
 ---
 ## خلاصہ
-بلاذری کے مطابق [[person/abu-ubayda-ibn-al-jarrah|ابو عبیدہ]] حلب سے [[place/antakiya|انطاکیہ]] کی طرف روانہ ہوئے، ہربوہہ میں ان کا سامنا کرنے والے لشکر کو شکست دی، شہر کے تمام دروازوں سے اس کا محاصرہ کیا، پھر اہلِ شہر نے جزیہ اور جلاوطنی پر صلح کر لی۔ یہ [[event/conquest-of-syria|فتح شام]] کا حصہ ہے۔ {cite:futuh-buldan-maarif-1407}
+وہ البلادھوری گئے [[person/abu-ubayda-ibn-al-jarrah|ابو عبیدہ]] حلب سے لے کر [[place/antakiya|انطاکیہ]]، اس نے ایک گروہ کو شکست دی جس سے وہ فرار ہو گیا اور اس کے لوگوں کو اس کے تمام دروازوں سے گھیر لیا، پھر انہوں نے اسے خراج اور انخلا کے لیے صلح کر لی۔ یہ حصہ ہے [[event/conquest-of-syria|فتح الشام]]. {cite:futuh-buldan-maarif-1407}
 
-## محاصرہ اور صلح
-شہر سے تقریباً دو فرسخ کے فاصلے پر ہربوہہ میں دشمن کا ایک گروہ ان کے سامنے آیا، انہوں نے اسے منتشر کر کے شہر کی طرف دھکیل دیا۔ زیادہ تر لشکر فارس کے دروازے اور بحر کے دروازے پر تھا۔ اہلِ شہر میں سے کچھ جلا وطن ہوئے اور کچھ رہے، تو ہر بالغ پر ایک دینار اور ایک جریب [[concept/jizya|جزیہ]] مقرر ہوا۔ {cite:futuh-buldan-maarif-1407}
+## محاصرہ اور مفاہمت
+اس نے شہر سے تقریبا دو لیگ دور فرار میں اس کا سامنا کیا، دشمن کو جمع کیا، منتشر کیا اور شہر لے گیا۔ زیادہ تر فوج فارس کے دروازے اور سمندری دروازے پر تھی۔ اس نے کچھ لوگوں کو نکال دیا اور کچھ کو آباد کیا، اس لیے اس نے ہر خواب دیکھنے والے پر ایک دینار اور ایک پرس رکھا ⁦([[concept/jizya|جزیہ]])⁩. {cite:futuh-buldan-maarif-1407}
 
-## عہد کا ٹوٹنا
-اہلِ شہر نے عہد توڑ دیا، تو ابو عبیدہ نے [[person/iyyad-ibn-ghanm|ایاد بن غنم]] اور [[person/habib-ibn-maslama|حبیب بن مسلمہ]] کو بھیجا، انہوں نے پہلی صلح کی شرائط پر شہر فتح کیا۔ کہا جاتا ہے کہ وہ ابو عبیدہ کے فلسطین واپس جانے کے بعد عہد توڑ بیٹھے، تو عمرو بن العاص نے ایلیاء سے لشکر بھیج کر اسے فتح کیا۔ {cite:futuh-buldan-maarif-1407}
+## معاہدے کی خلاف ورزی
+اس کے لوگوں نے عہد توڑا، اس لیے ابو عبیدہ نے [[person/iyyad-ibn-ghanm|ایاد بن غنام]] و [[person/habib-ibn-maslama|حبیب بن مسلمہ]] چنانچہ انہوں نے پہلی جنگ بندی پر اسے فتح کر لیا۔ کہا جاتا ہے کہ انہوں نے فلسطین واپسی کے بعد اسے توڑ دیا، تو عمرو ابن العاص نے ایلیاہ کو بھیجا اور اسے فتح کر لیا۔ {cite:futuh-buldan-maarif-1407}
 
 ## فتح کے بعد
-عمر نے ابو عبیدہ کو لکھا کہ وہاں اہلِ نیت کی ایک جماعت کو مرابطہ کے لیے مقرر کریں۔ [[person/muawiya-ibn-abi-sufyan|معاویہ]] نے سنہ 42 ہجری میں وہاں فارس کے کچھ لوگ اور بعلبک و حمص کے لوگ منتقل کیے۔ {cite:futuh-buldan-maarif-1407}
+عمر نے ابو عبیدہ کو خط لکھا تاکہ وہاں نیک نیتی رکھنے والے لوگوں کا ایک گروہ تعینات کیا جا سکے۔ اور یہ اطلاع دی گئی [[person/muawiya-ibn-abi-sufyan|معاویہ]] سن 42 ہجری میں، فارسیوں کا ایک گروہ اور بعلبک و حمص کے لوگ وہاں پہنچے۔ {cite:futuh-buldan-maarif-1407}

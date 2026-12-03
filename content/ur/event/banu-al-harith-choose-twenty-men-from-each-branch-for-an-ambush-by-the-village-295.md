@@ -2,11 +2,12 @@
 id: event/banu-al-harith-choose-twenty-men-from-each-branch-for-an-ambush-by-the-village-295
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/banu-al-harith-choose-twenty-men-from-each-branch-for-an-ambush-by-the-village-295.md}
 ---
 
-## خلاصہ
-جمعہ کی رات بنو حارث اپنی چھاؤنی میں جمع ہوئے، مشورہ کیا اور طے پایا کہ ہر شاخ سے بیس آدمی نکال کر گاؤں کے ایک پہلو میں گھات میں بٹھائے جائیں، تو انہوں نے ایسا ہی کیا۔
+## جائزہ
+جمعہ کی رات، بنو الحارث اپنے کیمپ میں جمع ہوئے اور مشورہ کیا۔ انہوں نے اتفاق کیا کہ ہر شاخ سے بیس آدمی بھیجیں گے تاکہ گاؤں کے ایک طرف گھات لگا کر حملہ کریں، اور انہوں نے ایسا کیا۔
 
 ## تفصیل
-جمعہ کی رات بنو حارث اپنی چھاؤنی میں جمع ہوئے، مشورہ کیا، اور ان کی رائے یہ ٹھہری کہ ہر شاخ سے بیس آدمی نکال کر گاؤں کے ایک پہلو میں گھات میں بٹھائے جائیں؛ انہوں نے ایسا ہی کیا۔ یہ ریکارڈ صفحہ 369 کے آخر پر ختم ہوتا ہے، اور بیان صفحہ 370 پر عاقل بن عبداللہ کی ابو جعفر کو خبردار کرنے کی بات کے ساتھ جاری رہتا ہے، جو اگلے پیکٹ میں آئے گا.
+جمعہ کی رات، بنو الحارث اپنے کیمپ میں جمع ہوئے اور مشورہ کیا، اور ان کا فیصلہ یہ تھا کہ ہر شاخ سے بیس آدمی بھیجیں تاکہ گاؤں کے ایک طرف گھات لگائی جا سکے؛ انہوں نے ایسا کیا۔ ریکارڈ یہاں صفحہ 369 کے آخر میں ختم ہوتا ہے، جہاں روایت صفحہ 370 پر عقیل بن عبداللہ کی طرف سے ابو جعفر کو خبردار کرنے کے ساتھ جاری رہتی ہے، جو اگلے بنڈل سے تعلق رکھتا ہے۔

@@ -2,16 +2,17 @@
 id: event/al-sila-canal
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/al-sila-canal.md}
 ---
-## خلاصہ
-بلاذری روایت کرتے ہیں کہ [[person/al-mahdi|مہدی]] نے نہر [[place/nahr-al-sila|الصلۃ]] کھودنے کا حکم دیا، اور اس کی آمدنی حرمین کے باشندوں کے وظائف کے لیے مقرر کی۔ {cite:futuh-buldan-maarif-1407 p. 409}
+## جائزہ
+البلدوری ذکر کرتے ہیں کہ [[person/al-mahdi|مہدی]] کھدائی کا حکم دیا گیا [[place/nahr-al-sila|سالے دریا]] اس کی آمدنی مقدس خانقاہ کے رہائشیوں کی تنخواہوں کے لیے مختص کی جاتی تھی۔ {cite:futuh-buldan-maarif-1407 p. 409}
 
-## کھدائی
-امیر المؤمنین مہدی نے نہر کھودنے کا حکم دیا، تو انہوں نے اسے کھودا اور اس کے کناروں کی زمینیں آباد کیں۔ اور اس کی آمدنی حرمین کے باشندوں کے وظائف اور وہاں کے خرچ کے لیے مقرر کی گئی۔ {cite:futuh-buldan-maarif-1407 p. 409}
+## ڈرلنگ
+مومنین کے کمانڈر، مہدی، نے نہر کھودنے کا حکم دیا۔ انہوں نے نہر کھودی اور آس پاس کی زمینوں کو دوبارہ زندہ کیا۔ اس کی آمدنی دو الحرمین کے رہائشیوں کی تنخواہوں اور وہاں کے اخراجات کے لیے مختص کی گئی۔ {cite:futuh-buldan-maarif-1407 p. 409}
 
-## کاشتکاروں کی شرط
-جو کاشتکار وہاں جمع ہوئے ان کے لیے پچاس سال کی شرط رکھی گئی، کہ پچاس سال گزرنے کے بعد وہ آدھی پیداوار تقسیم کریں گے۔ مصدر کہتا ہے کہ ان کے زمانے میں وہ اسی شرط پر تھے۔ اس کا تعلق [[concept/kharaj|خراج]] سے ہے۔ {cite:futuh-buldan-maarif-1407 p. 409}
+## کسانوں کی صورتحال
+وہاں جمع ہونے والے کسانوں کو پچاس سال کی مدت دی گئی، جس کے بعد انہوں نے فصل کو آدھا تقسیم کیا۔ ذرائع کے مطابق انہوں نے ان کے دور میں اس شرط پر عمل کیا۔ موضوع سے متعلق ہے [[concept/kharaj|پھوڑا]]. {cite:futuh-buldan-maarif-1407 p. 409}
 
-## ملاحظات
-بیانات اس واقعے کی کوئی تاریخ نہیں دیتے؛ مزید ماخذ درکار ہے۔
+## نوٹس
+ڈیٹا ایونٹ کی تاریخ فراہم نہیں کرتا؛ آپ کو ایک اضافی ماخذ کی ضرورت ہے۔

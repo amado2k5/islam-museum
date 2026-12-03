@@ -2,8 +2,8 @@
 id: event/dahhak-takes-kufa-127
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/dahhak-takes-kufa-127.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/dahhak-takes-kufa-127.md}
 ---
 ## جائزہ
 ناول "دی سسٹرز" میں، جب شام آباد ہوا [[person/marwan-ibn-muhammad|مروان بن محمد]]، ابن حبیرہ کو عراق کا گورنر مقرر کیا۔ [[person/abdallah-ibn-umar-ibn-abd-al-aziz|عبداللہ بن عمر بن عبدالعزیز]]، کوفہ کے گورنر نے امن قائم کیا [[person/al-dahhak-ibn-qays-al-shaybani|الذحک بن قیس الشیبانی]]، خوارجیوں کے امیر کے طور پر، اس شرط پر کہ دہک کو وہ سب ملے جو اس نے کوفہ اور اس کے آس پاس کی زمینوں سے قبضہ کیا تھا، اور ابن عمر واسط، میسان، ستار، اہواز اور فارس حاصل کرے۔ {cite:tabari-khayyat-part2 p.641}

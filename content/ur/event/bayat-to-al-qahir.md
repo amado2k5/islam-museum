@@ -2,13 +2,14 @@
 id: event/bayat-to-al-qahir
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/bayat-to-al-qahir.md}
 ---
-## موجز
-سنہ 320ھ میں شوال کی دو راتیں باقی رہتے جمعرات کے دن محمد القاہر باللہ کی خلافت پر بیعت ہوئی۔ {cite:tabari-tarikh-abu-al-fadl j.11 p.154}
+## جائزہ
+320 ہجری میں، محمد قاہر باللہ نے جمعرات کو خلافت کا حلف اٹھایا، جو شوال کے اختتام سے دو رات پہلے تھا۔ {cite:tabari-tarikh-abu-al-fadl j.11 p.154}
 
-## طبری کی روایت
-انھیں عبد اللہ بن طاہر کے گھر سے دارالخلافہ منتقل کیا گیا، اور ان کی بیعت ہوئی اور انھیں القاہر باللہ کا لقب دیا گیا۔ {cite:tabari-tarikh-abu-al-fadl j.11 p.154} {cite:tabari-tarikh-abu-al-fadl j.11 p.161}
+## الطبری کی روایت
+القاہر کو عبداللہ ابن طاہر کے گھرانے سے خلافت کے محل منتقل کر دیا گیا، جہاں انہیں حلف اٹھایا گیا اور القاہر باللہ کا خطاب دیا گیا۔ {cite:tabari-tarikh-abu-al-fadl j.11 p.154} {cite:tabari-tarikh-abu-al-fadl j.11 p.161}
 
-## سیوطی کی روایت
-سیوطی ذکر کرتے ہیں کہ انھیں یہ لقب پہلی بار سنہ 317ھ میں ملا، جب مونس اور امرا نے المقتدر کی معزولی کے بعد ان کی بیعت کی، تو وہ اتوار کے دن بیٹھے، پھر تیسرے دن المقتدر کو واپس لایا گیا۔ اور دوسری بار ان کی بیعت اس وقت ہوئی جب سنہ 320ھ میں المقتدر قتل ہوا، بعد اس کے کہ ابن المکتفی نے انکار کیا اور کہا کہ خلافت کا زیادہ حق دار ان کا چچا ہے۔ {cite:tarikh-khulafa-minhaj-1434 p.591,597}
+## ال-سیوتی کا ناول
+السیوطی کہتے ہیں کہ انہیں یہ لقب پہلی بار 317 ہجری میں دیا گیا، جب مونیس اور امیر نے مقتدر کے معزول ہونے کے بعد اسے تقسیم کیا۔ وہ اتوار کو بیٹھے تھے، لیکن تیسرے دن مقتدر کو دوبارہ بحال کر دیا گیا۔ انہوں نے دوسری بار حلف اٹھایا جب المقتدر کو 320 ہجری میں قتل کیا گیا، جب ابن المقتفی نے انکار کیا اور کہا کہ ان کے چچا کو اس پر زیادہ حق حاصل ہے۔ {cite:tarikh-khulafa-minhaj-1434 p.591,597}

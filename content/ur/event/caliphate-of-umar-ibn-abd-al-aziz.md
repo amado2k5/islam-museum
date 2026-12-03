@@ -2,14 +2,15 @@
 id: event/caliphate-of-umar-ibn-abd-al-aziz
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/caliphate-of-umar-ibn-abd-al-aziz.md}
 ---
-## خلاصہ
-سنہ 99ھ میں دابق میں عمر بن عبدالعزیز کو خلیفہ بنایا گیا، کیونکہ سلیمان بن عبدالملک نے ان کے نام عہد لکھ دیا تھا۔ {cite:tabari-tarikh-abu-al-fadl j.6 p.550} {cite:tabari-tarikh-abu-al-fadl j.6 p.551}
+## جائزہ
+99 ہجری میں، عمر بن عبدالعزیز کو دابق میں خلیفہ مقرر کیا گیا، جب سلیمان بن عبدالملک نے اپنی وصیت لکھی اور ان کا نام ان کے نام پر رکھا۔ {cite:tabari-tarikh-abu-al-fadl j.6 p.550} {cite:tabari-tarikh-abu-al-fadl j.6 p.551}
 
-## سیوطی کی روایت میں
-سلیمان نے رجاء بن حیوہ سے مشورہ کیا تو انہوں نے عمر کا نام تجویز کیا، اور ان کے بعد یزید کا۔ سلیمان نے عہد مہر بند کر کے لکھا اور لوگوں کو حکم دیا کہ جس کے نام وہ عہد ہے اس کی بیعت کریں۔ بنی عبدالملک کے چہرے بدل گئے جب انہوں نے سنا کہ ان کے بعد یزید ہوں گے، تو انہوں نے رجوع کیا۔ {cite:tarikh-khulafa-minhaj-1434 p.371-377}
+## ال-سیوتی کا ناول
+سلیمان نے راجہ ابن حیوا سے مشورہ کیا، جنہوں نے انہیں مشورہ دیا کہ عمر کا نام اور یزید کا نام رکھیں۔ انہوں نے وصیت لکھی، مہر بند کی، اور لوگوں کو حکم دیا کہ جس کا نام وہ بتائیں۔ عبدالملک کے بیٹوں کے چہرے بدل گئے یہاں تک کہ انہوں نے سنا کہ یزید ان کے پیچھے آئے گا، پھر وہ واپس آ گئے۔ {cite:tarikh-khulafa-minhaj-1434 p.371-377}
 
-جب عمر کے نام کا خط پڑھا گیا تو انہیں منبر کے قریب لا کر اوپر چڑھایا گیا۔ سیوطی ان کا قول نقل کرتے ہیں کہ وہ قاضی نہیں بلکہ نافذ کرنے والے ہیں، بدعتی نہیں بلکہ پیروی کرنے والے ہیں۔ انہوں نے خلیفہ کی سواری پر سوار ہونے سے انکار کیا اور اپنے خچر پر سوار ہوئے۔ {cite:tarikh-khulafa-minhaj-1434 p.371-377}
+جب میں نے عمر کے نام پر خط پڑھا تو اسے منبر پر لایا گیا اور وہ اس پر چڑھ گیا۔ السیوطی نے ان کا حوالہ دیا کہ وہ جج نہیں بلکہ ایک ایگزیکیوٹر تھے، موجد نہیں بلکہ پیروکار تھے۔ انہوں نے خلیفہ کے گھوڑے پر سوار ہونے سے انکار کیا اور اپنے جانور پر سوار ہوئے۔ {cite:tarikh-khulafa-minhaj-1434 p.371-377}
 
-طبری نے ان کی وفات سنہ 101ھ میں ذکر کی ہے۔ {cite:tabari-tarikh-abu-al-fadl j.6 p.565}
+الطبری نے اپنی وفات کا اعلان سن 101 ہجری میں کیا۔ {cite:tabari-tarikh-abu-al-fadl j.6 p.565}

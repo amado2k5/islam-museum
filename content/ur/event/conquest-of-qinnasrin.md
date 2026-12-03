@@ -2,12 +2,13 @@
 id: event/conquest-of-qinnasrin
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/conquest-of-qinnasrin.md}
 ---
-## خلاصہ
-بلاذری بیان کرتے ہیں کہ [[person/abu-ubayda-ibn-al-jarrah|ابو عبیدہ]] یرموک کے بعد حمص کی طرف گئے، پھر [[place/qinnasrin|قنسرین]] کی طرف، اور ان کے ہراول پر [[person/khalid-ibn-al-walid|خالد بن الولید]] تھے۔ اہلِ قنسرین ان سے لڑے، پھر اپنے قلعے میں پناہ لی اور صلح کی درخواست کی، تو انہوں نے حمص جیسی صلح پر ان سے معاہدہ کیا۔ {cite:futuh-buldan-maarif-1407 p.197}
+## جائزہ
+البلدری بیان کرتا ہے کہ جب وہ تمہیں پھینکتے ہیں [[person/abu-ubayda-ibn-al-jarrah|ابو عبیدہ]] وہ حمص گیا اور پھر [[place/qinnasrin|قناسرین]], کے ساتھ [[person/khalid-ibn-al-walid|خالد ابن الولید]] اپنے اگلے دستے کی قیادت میں۔ اس کے لوگوں نے اس سے لڑائی کی، پھر اس نے ان کے قلعے میں پناہ لی اور امن کی درخواست کی، تو اس نے حمص کی طرح حالات میں امن قائم کیا۔ {cite:futuh-buldan-maarif-1407 p.197}
 
-## صلح کا ٹوٹنا
-قنسرین کا حاضر قبیلہ تنوخ کا تھا۔ ابو عبیدہ نے انہیں اسلام کی دعوت دی تو ان میں سے کچھ مسلمان ہو گئے، اور قضاعہ کے بنو صالح بن حلوان نصرانیت پر قائم رہے۔ پھر ان تک خبر پہنچی کہ اہلِ قنسرین نے عہد توڑ دیا ہے، تو انہوں نے [[person/al-simt-ibn-al-aswad|سمط بن اسود کندی]] کو بھیجا، جنہوں نے انہیں محاصرے میں لے کر شہر فتح کیا۔ {cite:futuh-buldan-maarif-1407 p.197}
+## معاہدے کی خلاف ورزی
+قنصرین کا سردار تنوخ سے تھا۔ ابو عبیدہ نے انہیں اسلام کی دعوت دی، اور کچھ نے اسے قبول کیا، جبکہ القاعدہ کے بنو صالح ابن حلوان مسیحی رہے۔ پھر اسے خبر ملی کہ قنصرین کے لوگوں نے معاہدے کی خلاف ورزی کی ہے، اس لیے اس نے ان کے خلاف بھیجا [[person/al-simt-ibn-al-aswad|السامت بن الاسود الکندی]]، جنہوں نے انہیں محاصرہ کیا اور قید کر لیا۔ {cite:futuh-buldan-maarif-1407 p.197}
 
-ابو عبیدہ نے حلب کے حاضر کے لوگوں سے [[concept/jizya|جزیہ]] پر صلح کی، پھر وہ اس کے بعد مسلمان ہو گئے۔ یہ فتح [[event/conquest-of-syria|فتح شام]] کا حصہ ہے۔ تاریخ تقریبی اور اخذ شدہ ہے۔
+ابو عبیدہ نے ان لوگوں سے صلح کی جو حلب آئے تھے [[concept/jizya|جزیہ]]، اور بعد میں مسلمان بن گئے۔ الفتح [[event/conquest-of-syria|شام پر حملہ]]. تاریخ تقریبا اور مشتق ہے۔
