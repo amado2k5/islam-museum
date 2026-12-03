@@ -15,6 +15,37 @@ open a new block on top with the new version and today's date.
 
 ## v3.2.0 — 2026-12-03
 ### Added
+- Object packet 30 — 20 objects drafted from museum records: a large Iznik
+    dish with artichokes, Turkey, Ottoman period, c. 1535–40 (Cleveland
+    1995.17), a blue stamped glass coin weight of one dirham from the
+    reign of the Fatimid caliph al-Mustansir, Egypt (Cairo), 1036-1094
+    (V&A O74022), "The Emperor's Carpet", a vast Safavid silk-and-wool
+    rug from Iran, second half 16th century (Met 43.121.1), a tughra of
+    Shah Muhammad bin Ibrahim Khan in the reign of Sultan Mehmed IV,
+    Turkey, 1648–87 (Cleveland 1944.525), the tughra (insignia) of
+    Sultan Süleiman the Magnificent, Istanbul, ca. 1555–60 (Met
+    38.149.1), a "Star Ushak" wool carpet of western Turkey, probably
+    17th century (Met 22.100.110), a brass astrolabe made in Isfahan in
+    1667 and signed by Khalil son of Husayn 'Ali (V&A O69976), a small
+    gilded pierced metal disk patterned with stars and circles,
+    attributed to India, before 1916 (Cleveland 1916.1969), an Ottoman
+    drawing "Dragon Wrapped around Saz Leaves", Istanbul, ca. 1550–70
+    (Met 2000.424), a carpet with triple-arch design, probably
+    Istanbul, ca. 1575–90 (Met 22.100.51), a silk Kashan carpet,
+    probably Kashan, Iran, 16th century (Met 58.46), a Salor main carpet
+    of southern Turkmenistan, late 18th–early 19th century (Met
+    1974.149.46), a brass astrolabe from Isfahan signed by 'Abd
+    al-Aimmah', 1715 (V&A O81928), a carpet with palm trees, ibexes
+    and birds from Lahore, late 16th–early 17th century (Met
+    17.190.858), a painting of the Great Indian Fruit Bat, Calcutta,
+    ca. 1777–82 (Met 2008.312), a Mamluk carpet, probably Cairo,
+    probably Egypt, early 16th century (Met 22.100.52), a carpet with
+    scrolling vines and blossoms of pashmina wool, Kashmir or Lahore,
+    ca. 1650 (Met 14.40.725), an engraved brass disc from an astrolabe,
+    Iran, 17th century (V&A O76195), a Confronted Animal Rug of
+    Turkey, 14th century (Met 1990.61), and a wooden casket faced with
+    ivory panels from Sicily or southern Italy, ca. 1200–1250 on a
+    reused Fatimid-period Egyptian base (V&A O86577).
 - **A graph query service beside the static site (merged; not deployed: nothing is live until the founder deploys it).** On the founder's decision of 3 December 2026 (ADR 0003, `docs/delegation/neo4j-graph-api-proposal.md`), the repository gains what a static file cannot answer: how any two of the museum's records are connected, and what lies within a few hops of a record along chosen relations and centuries. Three parts. **A Neo4j projection of the graph in git** (`scripts/graph/`, `npm run neo4j:sync`): every record and wanted stub as a node with its names and summaries in the languages it has, its years (Hijri from the record where it has one, converted and marked where not), its place and the ids of its sources; every relation once, under its registered predicate, with its own sources; every position of a `perspectives` block with the people named as holding it. The sync is idempotent (a second run writes nothing), incremental (hashes say what changed), refuses to delete more than 2% of a database in one run, stamps each database with its environment and refuses the other's credentials, and checks the graph against the database tier on every run: on 3 December 2026, 93,517 nodes and 130,565 relationships, 46.8% and 32.6% of AuraDB Free's limits, with a loud alert from 90% and a priority subgraph past 100%. **A read-only Worker** (`workers/graph-api`, for `api.islam.museum/v1/graph/*`): search by name in seven languages, neighbourhood (1 to 3 hops, filters by relation, class and Hijri years, a count by century), path (shortest, all shortest, or a scholarly chain that is possible in time), lineage (teachers and students), lexicon bridge (a term and the texts, schools and scholars around it), viewpoints (every recorded position, attributed and cited, no verdict), and export as JSON-LD, GraphML, CSV or BibTeX. Every answer names the sources of each record and relation and resolves them as citations, says which language a name fell back to, and is CC0. It takes no query language from a caller; every statement is fixed and parameterised; its one write is a daily keep-alive. **The same questions as Model Context Protocol tools** (`POST /v1/graph/mcp`, protocol 2026-07-28 and the 2025 handshake revisions), so an agent gets the records and citations a browser gets. Two environments from the start, production and UAT, each with its own AuraDB instance, Worker, secrets and founder-started workflows (`neo4j-sync.yml`, `deploy-graph-api.yml`, `deploy-uat-graph-api.yml`); the founder created both instances and each now holds the whole graph. The museum's pages are untouched and need none of this: no page is generated on request, and no model runs at runtime. Runbook: `docs/engineering/93-neo4j-graph-api.md`.
 ### Changed
 - **The static rule has one dated exception, written where the rule is.** `AGENTS.md`, ADR 0002 and `docs/plan/03-architecture.md` §13 now say that a graph query service (`/v1/graph/*` on the API host) may use a Worker and a database (founder, 3 December 2026, ADR 0003), and that everything else stands: git is the source of truth, pages are static, no runtime AI, deploys are the founder's. The claims register (`docs/outreach/unesco-nomination-dossier.md` A.5) and the DPGA evidence map carry a dated note: the sentence "no servers, no databases" stays true until the service is deployed and is to be reworded at that deploy, not before.
