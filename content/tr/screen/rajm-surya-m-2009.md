@@ -2,12 +2,11 @@
 id: screen/rajm-surya-m-2009
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/screen/rajm-surya-m-2009.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/screen/rajm-surya-m-2009.md}
 ---
-
-## Özet
-"Thuraya M'yi Taşlamak", 2009 yılında Amerika Birleşik Devletleri ve İran tarafından yapımcılığı üstlenen, [[person/cyrus-nowrasteh|Sirous Norsteh'in yönettiği Müslümanların çağdaş yaşamını konu alan bir]] filmdir. En öne çıkan oyuncuları [[person/shohreh-aghdashloo|Mehrah Aghdashloo]], [[person/mozhan-marno|Mozan Marni]], [[person/jim-caviezel|Jim Kavizel]], [[person/parviz-sayyad|Hiçbiri]] ve [[person/vida-ghahremani|Hiçbiri]]. Thuraya Monjoughari'nin haksız yere zina ile suçlanıp bir İran köyünde taşlanarak öldürülmesini konu alan Amerikan-İran yapımı bir film; gazeteci Fereydoun Sahib Jam'in kitabından uyarlanmıştır. {cite:wikidata} {cite:imdb}
+## Genel Bakış
+"Suraya M'nin Taşlanması." 2009 yılında vizyona giren, Amerika Birleşik Devletleri ve İran'da üretilen ve yönetimini yapan çağdaş İslam yaşamı üzerine bir filmdir [[person/cyrus-nowrasteh|Cyrus Noraste]]. En önde gelen sanatçılardan biri [[person/shohreh-aghdashloo|Aghdashlu'nun ünü]], [[person/mozhan-marno|Mozhan Marno]], [[person/jim-caviezel|Jim Cavezel]], [[person/parviz-sayyad|Hiçbir şey]] و [[person/vida-ghahremani|Hiçbir şey]]. Soraya Manoushehri'nin haksız yere zina ile suçlanıp bir İran köyünde taşlanmasıyla suçlandığı Amerikan-İran filmi, gazeteci Fereydoun Sahebjam'ın kitabına dayanmaktadır. {cite:wikidata} {cite:imdb}
 
 ## Bağlam ve tepki
-Kayıtlı ödülleri ve onurlar arasında: En İyi Kadın Oyuncu – Sinema Film Satellite Ödülü bulunmaktadır. {cite:wikidata}
+Kendisi için kaydedilen ödüller ve onurlar arasında: En İyi Kadın Oyuncu – Film dalında Satellite Ödülü bulunmaktadır. {cite:wikidata}

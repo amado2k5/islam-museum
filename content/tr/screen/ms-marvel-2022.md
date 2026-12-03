@@ -2,12 +2,11 @@
 id: screen/ms-marvel-2022
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/screen/ms-marvel-2022.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/screen/ms-marvel-2022.md}
 ---
-
-## Özet
-"Mrs. Marvel", 2022 yılında yayınlanan, Amerika Birleşik Devletleri'nde üretilen ve [[person/adil-el-arbi|Adel El-Arabi]], [[person/bilall-fallah|Bilal Falah]] ve [[person/meera-menon|Mira Menon tarafından yönetilen çağdaş Müslüman yaşamını konu alan kısa bir]] dizidir. En önde gelen oyuncuları arasında [[person/iman-vellani|Iman]] Filani, [[person/matt-lintz|Matt Lintz]], [[person/yasmeen-fletcher|None]], [[person/aramis-knight|Aramis Knight]] ve [[person/travina-springer|None]] bulunmaktadır.. Marvel dizisi, Jersey City'de doğaüstü yetenekler kazanan Pakistan-Amerikalı Müslüman genç Kamala Khan; Marvel evrenindeki ilk Müslüman başrol, camiyi, dua ve dini kültürü temsil ediyor. {cite:wikidata} {cite:imdb}
+## Genel Bakış
+"Mrs. Marvel", 2022 yılında yayımlanan, Amerika Birleşik Devletleri'nde üretilen ve yönetimini üstlenen, çağdaş İslam yaşamı hakkında kısa bir dizidir [[person/adil-el-arbi|Adel Al-Arbi]], [[person/bilall-fallah|Bilal Falah]] و [[person/meera-menon|Meera Menon]]. En önde gelen sanatçılardan biri [[person/iman-vellani|Iman Filani]], [[person/matt-lintz|Matt Lintz]], [[person/yasmeen-fletcher|Hiçbir şey]], [[person/aramis-knight|Aramis Şövalyesi]] و [[person/travina-springer|Hiçbir şey]]. Marvel dizisi, Jersey City'de süper güçler kazanan Pakistanlı-Amerikalı Müslüman genç Kamala Khan'ı konu alıyor; Marvel evrenindeki ilk Müslüman kahraman olan ve camileri, duaları ve dini kültürü tasvir ediyor. {cite:wikidata} {cite:imdb}
 
 ## Bağlam ve tepki
-Eser, verileri ve dış bağlantılarıyla birlikte sergi salonu dizininde kayıtlıdır.
+Çalışma, verileri ve dış bağlantılarıyla birlikte sınav odası dizininde listelenmiştir.

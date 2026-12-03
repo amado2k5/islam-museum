@@ -2,12 +2,11 @@
 id: screen/muhammad-rasul-allah-2015
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/screen/muhammad-rasul-allah-2015.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/screen/muhammad-rasul-allah-2015.md}
 ---
-
-## Özet
-"Muhammed: Allah'ın Elçisi", İran yapımcılığında 2015 yılında yayımlanan tarihi bir drama filmidir ve yönetmenliğini Majid [[person/majid-majidi|Majidi]] üstlenmiştir. En öne çıkan oyuncuları [[person/alireza-shoja-nouri|arasında Ali Reza Shoja Nouri]], [[person/sareh-bayat|Sarah]] Bayat, [[person/mahdi-pakdel|Mehdi Bakdel]], None [[person/mina-sadati|]] ve [[person/mohsen-tanabandeh|Mohsen Tanabandeh]] bulunmaktadır. Majid Majidi'nin Peygamber'in Mekke'deki çocukluğunu konu alan İran destansı filmi; karakteri arkadan ve ellerinden yüz hatları olmadan görünür ve başlangıçta bir üçlemenin ilk bölümü olarak planlanmıştı. {cite:wikidata} {cite:imdb}
+## Genel Bakış
+"Muhammed: Allah'ın Elçisi" 2015 yılında yayınlanan, İran'da yapımcılığını ve yönetmenliğini üstlenen tarihi bir drama filmidir [[person/majid-majidi|Majid Majdi]]. En önde gelen sanatçılardan biri [[person/alireza-shoja-nouri|Ali Reza Shuja Nouri]], [[person/sareh-bayat|Sarah Bayat]], [[person/mahdi-pakdel|Mahdi Bakadel]], [[person/mina-sadati|Hiçbir şey]] و [[person/mohsen-tanabandeh|Mohsen Tanabandeh]]. Majid Majidi'nin yönettiği İran epik filmi, Peygamber'in Mekke'deki çocukluğunu konu alıyor; karakteri ellerinin arkasından ve ellerinden gösteriyor, yüz hatları olmadan, ve üçlemenin ilk bölümü olması planlanıyordu. {cite:wikidata} {cite:imdb}
 
 ## Bağlam ve tepki
-Eser, [[person/muhammad|Muhammed]], [[period/pre-islamic-arabia|İslam öncesi Arap Yarımadası]] ve [[place/mecca|Mekke ile]] ilgilidir. Peygamber yüz hatları olmadan görünür. Ezher ve Suudi alimleri buna itiraz etti, bu da basın haberlerinde bildirildi. {cite:wikidata}
+Bu çalışma ele alınmaktadır [[person/muhammad|Muhammed]], [[period/pre-islamic-arabia|İslam öncesi Arap Yarımadası]]، و [[place/mecca|Mekke]]. Peygamber, yüz hatları olmadan bu eserde yer alıyor. Basın haberlerinde bildirildiğine göre, El-Ezher ve Suudi alimlerden itirazlar oldu. {cite:wikidata}

@@ -2,8 +2,8 @@
 id: practice/zakat
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-23, source: content/ar/practice/zakat.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/practice/zakat.md}
 ---
 ## Genel Bakış
 Zekat, Müslümanların belirli türde paralardan yoksullara ve diğer belirlenmiş kategorilere ödediği zorunlu bir ödemedir. Bu terim aynı zamanda ödenen miktar için de kullanılır. İslam Ansiklopedisi makalesi, bunu İslam'ın bir temel direği olarak sunar; zorunluluğu reddetmenin inançsızlık olarak kabul edildiğini ve gerçekleştiğinde yerine getirmemenin büyük bir günah olduğunu belirtir. Hak edenler tarafından kolektif bir görev olarak kabul edilmesini anlatır. {cite:encyclopaedia-of-islam-2 vol. 11 p. 420} Makale, zekatın hukukunu ibadet ve gelir toplamanın bir karışımı olarak tanımlar ve okullar arasındaki farkları sunar. Bu sayfa, bu görüşleri yan yana sunar ancak hiçbirine karar vermemektedir. {cite:encyclopaedia-of-islam-2 vol. 11 p. 423}
@@ -95,3 +95,6 @@ El-Taberi genel anlamı tercih eder: Onların servetlerinde gerekli olan her şe
 
 ## Oxford İslam Sözlüğü'nde
 Sütunlar Üzerine Kısa Sözlük'e yapılan madde, zekatı üçüncü sütunu, genellikle bir dini yetkiliyere, İslam Devleti temsilcisine veya yerel bir cami temsilcisine ödenen bir hayır vergisi olarak tanımlar. Geleneksel tutarın, likit varlıkların ve gelir getiren mülklerin değerinin kırkda biri, yani yüzde iki buçuk olduğu belirtilir; bu, yukarıda bahsedilen okullara göre ayrıntılı tutarların yanında bir basitleştirmedir. Harcamaları arasında yoksulları beslemek, esirleri serbest bırakmak, yolculara yardım etmek, borçluları serbest bırakmak ve Allah'ın işine adanmışları desteklemek yer alır; bu da topluma karşı sosyal sorumluluğun hatırlatıcısıdır. {cite:oxford-dictionary-of-islam e1859}
+
+## İslami İçerik Ansiklopedisi'nde
+Zekat kartı dilsel olarak büyüme ve artış olarak tanımlanır ve İslam hukukunda belirli bir grubun fonlarında zorunlu bir haktır. İslam'ın üçüncü ayağı ve Kur'an'da seksen iki yerde namaz bağlamı olarak anılır. Yükümlülüğü için birkaç koşul içerir: özgürlük, İslam, nisab sahipliği ve tam mülkiyet. Halkını sekiz kategoriye ayırır: önce yoksullar, sonra muhtaçlar. {cite:islamenc 114/20791} {cite:islamenc 114/20792} {cite:islamenc 114/20794} {cite:islamenc 114/20795}

@@ -2,12 +2,11 @@
 id: screen/tisaa-wa-tisun-nur-2013
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/screen/tisaa-wa-tisun-nur-2013.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/screen/tisaa-wa-tisun-nur-2013.md}
 ---
-
-## Özet
-"Avrupa Gökyüzünde 99 Işık", [[person/guntur-soeharjanto|None'ın yönettiği, çağdaş Müslüman yaşamını konu alan 2013 yapımı bir Endonezya filmidir]]. Oyuncu kadrosunda [[person/acha-septriasa|None]], [[person/abimana-aryasatya|Abimna Aryastya]], Nino [[person/nino-fernandez|Fernandes]] ve [[person/dewi-sandra|Dewi Sandra yer almaktadır. Film, Viyana'da yaşayan ve İslamofobiyle mücadele ederken Avrupa'daki İslam medeniyetinin etkisini keşfeden Endonezyalı]] [[person/raline-shah|bir]] Müslüman çiftin hikayesini anlatmaktadır. Arap dünyasında en başarılı Endonezya filmlerinden biridir. {cite:wikidata} {cite:imdb}
+## Genel Bakış
+"99 Kahia de Langit Iruba", 2013 yılında yayınlanan, Endonezya'da üretilen ve yönetilen çağdaş İslam yaşamı üzerine bir filmdir [[person/guntur-soeharjanto|Hiçbir şey]]. En önde gelen sanatçılardan biri [[person/acha-septriasa|Hiçbir şey]], [[person/abimana-aryasatya|Abhimana Aryasatia]], [[person/raline-shah|Hiçbir şey]], [[person/nino-fernandez|Nino Fernandez]] و [[person/dewi-sandra|Tanrıça Sandra]]. Viyana'da İslamofobiyle yüzleşirken Avrupa'da İslam medeniyetinin izlerini keşfeden Endonezyalı bir Müslüman çifti konu alan bir film; Arap dünyasındaki en başarılı Endonezya filmlerinden biri. {cite:wikidata} {cite:imdb}
 
 ## Bağlam ve tepki
-Eser, sergi salonu kataloğunda verileri ve harici bağlantılarıyla birlikte kayıtlıdır.
+Çalışma, verileri ve dış bağlantılarıyla birlikte sınav odası dizininde listelenmiştir.
