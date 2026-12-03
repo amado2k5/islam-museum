@@ -545,3 +545,5 @@ devin-place-7 (train 12, PR 8864)
 - 2026-12-02 packet devin-place-10: 18 entities, 7 languages, verified (verifier c00b9976 FAIL->fixed) — landing.
 - 2026-12-02 packets devin-building-12-sources + devin-building-12-sources-b: 28 source records (split for 25-entity limit) for packet devin-building-12; verified (verifier e408e406 PASS-WITH-FIXES) — landing.
 - devin-object-11-sources: landed (22 source records; PR pending)
+- - 2026-12-02 packet devin-place-11: 20 entities, languages ar,en (drafted ar/en; five-language machine translation pending).
+- - 2026-12-02 packet devin-building-12: 15 entities, languages ar,en (drafted ar/en; five-language machine translation pending).

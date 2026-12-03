@@ -2,11 +2,20 @@
 id: place/al-buhayra
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 9)", model: "claude-sonnet-5-5", run: "spanish-w9-2026-11-18", source: "content/en/place/al-buhayra.md" }
+translators: ["Devin subagent (SWE-2), machine translation, not read by a human"]
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps place-11)", model: "SWE-2", run: devin-place-11-mt, source: "content/en/place/al-buhayra.md", translation: "machine (unreviewed)" }
 ---
-## Visión general
-Al-Buhayra: una ciudad de Jurjan, según al-Baladhuri. El turco Sul permaneció en ella. {cite:futuh-buldan-maarif-1407}
 
-## El asedio
-[[person/yazid-ibn-al-muhallab|Yazid ibn al-Muhallab]] lo sitió en ella durante seis meses y lo combatió muchas veces. Después hizo la paz con él: salvoconducto para su persona, sus bienes y trescientos de los suyos, y la entrega de al-Buhayra con todo lo que había en ella. {cite:futuh-buldan-maarif-1407}
+## Resumen
+Al-Buhayra es una ciudad de Jurjan donde Sul al-Turki había acampado; Yazid ibn al-Muhallab lo sitió allí durante seis meses y lo combatió repetidamente, hasta que Sul pidió un salvoconducto para sí mismo, sus bienes y trescientos de su casa a cambio de entregar al-Buhayra y todo lo que había en ella.
+
+## Ubicación y contexto
+Al-Buhayra figura en el Futuh al-Buldan de al-Baladhuri dentro del relato de las campañas de Yazid ibn al-Muhallab en Jurjan y sus dependencias, después de la noticia de las guerras orientales de Qutayba ibn Muslim {cite:futuh-buldan-maarif-1407 p. 470}. La ficha le da coordenadas aproximadas en la región de Jurjan.
+
+## En los textos
+Al-Baladhuri escribe que Sul al-Turki « se encontró con Sul en su camino a Jurasán, escribió a Sulayman pidiendo permiso para incursionar, y cuando se le concedió incursionó por Yilán y sus dependencias, luego llegó a Dihistán donde estaba Sul, y lo sitió con un gran ejército » {cite:futuh-buldan-maarif-1407 p. 469}. Luego « cuando llegó a Jurjan encontró que Sul se había acampado en al-Buhayra; lo sitió allí durante seis meses y lo combatió una y otra vez, y Sul pidió condiciones — un salvoconducto para sí mismo, sus bienes y trescientos de su casa, a cambio de entregar al-Buhayra y todo lo que había en ella — y hicieron la paz en esos términos » {cite:futuh-buldan-maarif-1407 p. 470}.
+
+## Notas para los verificadores
+- Fuente leída: Futuh al-Buldan, edición Mu'assasat al-Ma'arif 1407, texto OCR del escaneo; números de página impresos.
+- El nombre en el texto es «al-Buhayra»; la ubicación de la ciudad en Jurjan necesita verificación geográfica.

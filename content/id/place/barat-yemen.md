@@ -2,8 +2,20 @@
 id: place/barat-yemen
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/place/barat-yemen.md}
+translators: ["Devin subagent (SWE-2), machine translation, not read by a human"]
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps place-11)", model: "SWE-2", run: devin-place-11-mt, source: "content/ar/place/barat-yemen.md", translation: "machine (unreviewed)" }
 ---
+
 ## Ringkasan
-Barat adalah gunung besar dan terjal di [[group/shakir-hamdan-tribe|wilayah Shakir]] Hamadan, yang tidak pernah dimasuki oleh seorang Sultan dan hanya memiliki tiga jalur untuk didaki. Penduduknya adalah suku dari Hamdan yang disebut 'Dahmah'; dalam catatan kaki editor, terdapat referensi pada 'Sifat Jazira al-Arab' {cite:sira-hadi-ila-al-haqq p.82} {cite:sira-hadi-ila-al-haqq p.83}. [[person/al-hadi-yahya-al-rassi|Al-Hadi]] menetap sebelum dia di tempat 'Al-Hajar', lalu 'Adhla' di kaki gunung, dan dia naik dan melawan kaumnya di Safar 285 H, kemudian mengamankan mereka dan mengangkat Abdul Aziz bin Marwan {cite:sira-hadi-ila-al-haqq p.83} {cite:sira-hadi-ila-al-haqq p.84} {cite:sira-hadi-ila-al-haqq p.85}. Tidak ada koordinat dalam teks ini, yang belum kami berikan. Lihat [[event/al-hadi-expedition-to-barat-285]].
+Barat adalah gunung yang besar dan terjal di negeri Syâkir dari Himdan Yaman, yang tidak pernah dimasuki sultan mana pun; penduduknya adalah kaum Himdan dari Syâkir yang disebut Duhmah; al-Hâdî berjalan ke sana pada Safar 285 H sehingga penduduknya memeranginya, lalu mereka meminta amn dan bai'at; al-Hâdî menerimanya, memberi mereka amn, membebaskan tawanan, dan mengembalikan rampasan.
+
+## Lokasi dan latar
+Barat berada di negeri Syâkir dari Himdan Yaman, dalam medan perang al-Hâdî; catatan ini memberinya koordinat perkiraan di pegunungan Sa'dah.
+
+## Dalam teks
+Penulis sîrat mengatakan: "Kemudian pada hari itu ia berjalan ke Barat, yaitu gunung yang besar dan terjal yang tidak pernah dimasuki sultan mana pun" {cite:sira-hadi-ila-al-haqq p. 83}. "Penduduknya adalah kaum yang banyak, yaitu kaum dari Himdan Syâkir yang disebut Duhmah" {cite:sira-hadi-ila-al-haqq p. 83}. Setelah pertempuran "mereka meminta amn dan bai'at kepada al-Hâdî; ia menerimanya dari mereka dan memberi mereka amn" {cite:sira-hadi-ila-al-haqq p. 84}. Dan "al-Hâdî sampai ke ash-Shamdah pada hari Ahad, hari terakhir bulan Safar tahun 285 H" {cite:sira-hadi-ila-al-haqq p. 85}.
+
+## Catatan untuk verifier
+- Sumber yang dibaca: "Sîrat al-Hâdî ilâ al-Haqq", tahqiq Suhail Zakkâr, Beirut: Dâr al-Fikr, halaman cetak 83-85.
+- Nama dalam sîrat adalah "Barat"; posisi tepatnya (gunung mana dari gunung-gunung Syâkir) memerlukan verifikasi lapangan.

@@ -2,8 +2,20 @@
 id: place/al-ghubayyib-yemen
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 10)", model: "claude-sonnet-5-5", run: "spanish-w10-2026-11-18", source: "content/en/place/al-ghubayyib-yemen.md" }
+translators: ["Devin subagent (SWE-2), machine translation, not read by a human"]
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps place-11)", model: "SWE-2", run: devin-place-11-mt, source: "content/en/place/al-ghubayyib-yemen.md", translation: "machine (unreviewed)" }
 ---
-## Visión general
-Al-Ghubayyib es un lugar «llamado al-Ghubayyib» al que [[person/al-hadi-yahya-al-rassi|al-Hadi]] dijo a la gente que fuera por el camino, en sus unidades, después de que llegara el mensajero del grupo, {cite:sira-hadi-ila-al-haqq p.136} y, por el curso del relato, el lugar donde se encontró con los [[group/banu-mamar-hamdan|Banu Ma'mar]] y los perdonó en [[event/al-hadi-pardons-banu-mamar-at-al-ghubayyib-and-returns-to-khiwan-286]]. La nota del editor dice: «Véase Sifat al-Jazira, p. 139». {cite:sira-hadi-ila-al-haqq p.136} El índice del libro recoge «al-Ghubayb» en la p. 145 y no en la p. 136, por lo que no se afirma que se trate del mismo lugar. El libro no da coordenadas.
+
+## Resumen
+Al-Ghubayyib es un lugar nombrado una sola vez en la vida de al-Hadi: cuando al-Hadi salió más allá de Hawth y reunió al pueblo contra las tribus resistentes, les ordenó tomar el camino a lomos de sus monturas hasta un lugar llamado al-Ghubayyib.
+
+## Ubicación y contexto
+La mención se sitúa en el contexto de la reunión de al-Hadi antes del encuentro con al-Da'am en Athafit en 286 H; la ficha sugiere que podría ser una forma lingüística de un lugar cercano a Hawth, y el narrador remite al lector a Sifat Jazirat al-Arab, p. 139 {cite:sira-hadi-ila-al-haqq p. 136}.
+
+## En los textos
+El narrador de la sira escribe: « Luego marchó hasta aparecer desde Hawth, y miró al pueblo cercano en una poza llamada al-Damriyya; cuando lo vio ordenó al pueblo prepararse para la guerra » {cite:sira-hadi-ila-al-haqq p. 136}. Luego escribe: « luego les ordenó tomar sus posiciones sobre sus monturas » {cite:sira-hadi-ila-al-haqq p. 136}, y continúa: « y ordenó al pueblo tomar el camino a lomos de sus monturas hacia un lugar llamado al-Ghubayyib » {cite:sira-hadi-ila-al-haqq p. 136}. En una nota al pie sobre el lugar: « ver Sifat al-Jazira p. 139 » {cite:sira-hadi-ila-al-haqq p. 136}.
+
+## Notas para los verificadores
+- Fuente leída: Sirat al-Hadi ila al-Haqq, ed. Suhayl Zakkar, Dar al-Fikr, p. 136 impresa.
+- Fuente escasa: un solo nombre en un solo pasaje; su ubicación e identidad necesitan una verificación adicional — podría ser una variante de escriba de otro nombre.
