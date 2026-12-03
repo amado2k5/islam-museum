@@ -2,8 +2,15 @@
 id: person/al-aziz-yusuf-ibn-barsbay
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/al-aziz-yusuf-ibn-barsbay.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/al-aziz-yusuf-ibn-barsbay.md}
 ---
 ## Ringkasan
-Raja Yusuf bin Al-Ashraf Barsbay yang terkasih telah bersumpah setia kepada Kesultanan setelah kematian ayahnya pada tahun 840 H, digulingkan setelah sekitar tiga bulan, dan tetap dipenjara di Alexandria. Pada bulan Muharram tahun 868 H, ia meninggal di sana pada usia sekitar empat puluh tahun. Saudaranya Al-Shihab Ahmed bin Barsbay meninggal pada tahun yang sama pada usia sekitar dua puluh tujuh tahun, dan orang tuanya tidak tinggal bersama semalam. {cite:shadharat-dhahab p. 305}
+الملك العزيز يوسف بن الأشرف برسباي؛ بويع بالسلطنة بعد وفاة أبيه سنة إحدى وأربعين وثمانمائة وخلع بعد ثلاثة أشهر تقريباً وبقي مسجوناً بالإسكندرية، وفي شهر المحرم سنة ثمان وستين وثمانمائة توفي هناك وعمره نحو أربعين سنة؛ وتوفي أخوه الشهاب أحمد بن برسباي في تلك السنة نفسها وعمره نحو سبع وعشرين سنة ولم يكن بين وفاتيهما ثلاثة أشهر. {cite:shadharat-dhahab p. 305}
+
+## عند الزركلي وابن العماد
+يترجم الزركلي له باسم يوسف ⁦(العزيز)⁩ بن برسباي ⁦(الأشرف)⁩ الدقماقي الظاهري، أبو المحاسن، جمال الدين، من ملوك دولة الجراكسة بمصر والشام، ويجعل حياته بين 827 و868هـ ⁦(1424 و1463م)⁩، ويقول إنه ولد بالقاهرة. {cite:al-aalam vol. 8 p. 221} ويذكر أنه نودي به سلطاناً بعد وفاة أبيه سنة 841هـ بعهد منه، فولى الأتابكي جقمق العلائي تدبير مملكته، فاستولى هذا على أمور الدولة صغيرها وكبيرها، ثم خلع مماليك جقمق العزيز سنة 842هـ ونادوا بجقمق ملكاً، فأدخله دور الحرم، فكانت مدة سلطنته ثلاثة أشهر وخمسة أيام. {cite:al-aalam vol. 8 p. 221} وخرج من دور الحرم متخفياً يريد استنفار مماليكه ومماليك أبيه، فقبض عليه وأرسل إلى برج الإسكندرية معتقلاً، فبقي إلى دولة الظاهر خشقدم سنة 865هـ، فأفرج عنه وسمح له بالسكنى في الإسكندرية حيث شاء على ألا يخرج منها، فسكنها حتى مات. {cite:al-aalam vol. 8 p. 221}
+
+وفي حواشي الزركلي أن ابن إياس يذكر أن الذي أفرج عنه وألزمه الإقامة بالإسكندرية هو الأشرف أينال سنة 857هـ، وأن «نظم العقيان» يجعل مولده سنة 807هـ مع علامة استفهام. {cite:al-aalam vol. 8 pp. 221-222}
+
+ويذكر ابن العماد في وفيات سنة 841هـ أن برسباي توفي قبيل عصر يوم السبت ثالث عشر ذي الحجة، وأن ابنه العزيز يوسف تسلطن بعده بعهد منه. {cite:shadharat-dhahab vol. 9 p. 349} ويقول في وفيات سنة 868هـ إنه توفي بالإسكندرية في المحرم عن أربعين سنة، وإن أخاه الشهابي أحمد توفي بعده عن نحو سبع وعشرين سنة في السنة نفسها، ولم يكن بين الوفاتين ثلاثة أشهر. {cite:shadharat-dhahab vol. 9 p. 456}

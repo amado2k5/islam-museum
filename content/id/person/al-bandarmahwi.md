@@ -2,10 +2,13 @@
 id: person/al-bandarmahwi
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/al-bandarmahwi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/al-bandarmahwi.md}
 ---
 ## Ringkasan
-Hamid ibn Yusuf ibn Hamid, Diya' al-Din al-Askdari al-Bandirmawi: seorang ahli hukum dari aliran Hanafi, Naqshbandi, Rumi, yang hidup antara tahun 1111 H dan 1172 H (1700–1758 M). Ia lahir dan dididik di Istanbul, melakukan perjalanan ke Suriah dan Mesir, belajar di bawah para cendekiawan mereka, dan sempat tinggal di Madinah. Ia kembali dan menetap di Anderma dan meninggal di sana. {cite:al-aalam v.2 p.162}
+حامد بن يوسف بن حامد، ضياء الدين الأسكداري الباندرموي: فقيه من علماء الحنفية، نقشبندي، رومي، عاش بين ١١١١هـ و١١٧٢هـ ⁦(١٧٠٠–١٧٥٨م)⁩. ولد وتعلم بالآستانة، وقام برحلة إلى سورية ومصر وأخذ عن علمائهما وجاور مدة بالمدينة المنورة، وعاد فسكن باندرمة وتوفي بها. {cite:al-aalam vol. 2 p. 163}
 
-Di antara buku-bukunya tentang prinsip, hadis, dan kredo adalah "Jami' al-Faharis" dalam sebuah volume besar — Al-Baghdadi mengatakan dalam Al-Hadiyah bahwa ia memilikinya sendiri — dan "Takhrij Ahadith Shar'at al-Islam," "Ta'rifat al-Fuhul fi al-Usul," "Shuhud al-Fara'id," "Sisa-sisa Para Bijak Yunani dalam Mengetahui Keseimbangan," "Misi, dan Al-Kafi fi al-'Aprod wa al-Qawafi," serta "Shuhud Kitab fi Hudud 'Ilm al-Adab," yang memiliki salinan bagus di Universitas Riyadh. {cite:al-aalam v.2 p.162}
+من كتبه في الأصول والحديث والعقائد «جامع الفهارس» في مجلد كبير — قال البغدادي في الهدية إنه ملكه بخطه — و«تخريج أحاديث شرعة الإسلام»، و«تعريفات الفحول في الأصول»، و«شهود الفرائض»، و«مخلفات حكماء اليونان في معرفة الميزان» في المنطق، و«مهمات الكافي في العروض والقوافي»، و«شهود كتاب في حدود علم الآداب» وله نسخة جيدة بجامعة الرياض. {cite:al-aalam vol. 2 pp. 163-164}
+
+## مؤلفات أخرى
+يذكر الزركلي أن من كتبه «شهود كتاب في حدود علم الآداب»، وله نسخة جيدة في جامعة الرياض ⁦(الفيلم 80)⁩ مصورة عن مكتبة عارف حكمت ⁦(مجاميع 154)⁩ بخطه، وأن «عقود الدرر في حدود علم الأثر» في المجموعة نفسها، والكتابان في فيلم واحد، وأن «عقود الفرائض في حدود العقائد» مخطوط أيضاً في الرياض ⁦(الفيلم 79)⁩. {cite:al-aalam vol. 2 p. 164}

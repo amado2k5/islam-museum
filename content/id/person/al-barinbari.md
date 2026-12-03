@@ -2,10 +2,13 @@
 id: person/al-barinbari
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/al-barinbari.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/al-barinbari.md}
 ---
 
-## Nasir al-Din al-Barnabari
+## ناصر الدين البارنباري
 
-Nasir al-Din al-Barnabari, ahli tata bahasa Shafi'i, dinamai menurut Barnbar, sebuah desa dekat Damietta; Al-Suyuti mengatakan ia lahir sekitar tujuh ratus tujuh puluh tahun, datang ke Kairo, di mana ia menjadi terkenal dan terkenal dalam bidang hukum, Arab, aritmatika, prosodi, dan lainnya. Ia adalah ulama terkemuka di Masjid Al-Azhar sebagai dermawan, mengajar, mengeluarkan fatwa untuk sementara waktu, membaca dan berkhotbah, serta menjadi deputi di al-Jamaliya untuk cucu Sheikh Wali al-Din al-Iraqi. Kemudian Sheikh Shams al-Din al-Barmawi mengambil fatwa itu darinya, dan ia mengalami stroke yang membatalkan setengah dari fatwa, dan ia tetap dalam kondisi rusak hingga meninggal pada malam Minggu, tanggal sebelas Rabi' al-Awwal, delapan ratus tiga puluh dua {cite:shadharat-dhahab p. 200}.
+ناصر الدين البارنباري الشافعي النحوي نسبة إلى بارنبار قرية قرب دمياط؛ قال السيوطي ولد قبيل سبعين وسبعمائة وقدم القاهرة فاشتهر ومهر في الفقه والعربية والحساب والعروض وغير ذلك وتصدر بالجامع الأزهر تبرعاً ودرس وأفتى مدة وأقرأ وخطب وناب في الجمالية عن حفيد الشيخ ولي الدين العراقي ثم انتزعها منه الشيخ شمس الدين البرماوي وأصابه فالج أبطل نصفه واستمر موعكاً إلى أن مات ليلة الأحد حادي عشر ربيع الأول سنة اثنتين وثلاثين وثمانمائة {cite:shadharat-dhahab p. 200}.
+
+## اسمه عند ابن العماد
+يذكر ابن العماد في وفيات سنة 832هـ ناصر الدين محمد بن عبد الوهاب بن محمد البارنباري الشافعي النحوي، ويضبط النسبة بالموحدة وبعد الألف راء ثم نون ثم موحدة، نسبة إلى بارنبار قرية قرب دمياط. {cite:shadharat-dhahab vol. 9 p. 290} ثم ينقل عن السيوطي ما رويناه أعلاه، وهو في الصفحة التالية من الطبعة. {cite:shadharat-dhahab vol. 9 p. 291}
