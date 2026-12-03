@@ -2,19 +2,19 @@
 id: person/tulayha-ibn-khuwaylid
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/tulayha-ibn-khuwaylid.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/tulayha-ibn-khuwaylid.md}
 ---
 
 ## Vue d'ensemble
-Tulayha ibn Khuwaylid, chef de guerre des Banu Asad qui revendiqua la prophétie à la mort du Prophète ; [[person/khalid-ibn-al-walid|Khalid]] le brisa à Buzakha et il s'enfuit en Syrie — puis revint musulman et combattit lors des conquêtes.
+Tulayha ibn al-Khuwaylid, le chef de la guerre des Banu Asad qui prétendait être prophète après la mort du Prophète ; [[person/khalid-ibn-al-walid|Khalid]] Il le vainquit à Bozakha et s'enfuit en Syrie — puis revint musulman et combattit lors de la conquête.
 
 ## Vie
-À la mort du Prophète, Tulayha se leva parmi les Banu Asad en réclamant révélation ; les clans de Ghatafan et Tayy' se rassemblèrent autour de lui, et c'était le trouble de Ridda le plus proche de Medina {cite:tabari-donner-1993}.
+Lorsque le Prophète mourut, Al-Liha se tint parmi les Banu Asad en réclamant une révélation de sa part ; les tribus d'Al-Ghatafan et d'Al-Tayy se rassemblèrent autour de lui, et le problème fut le différend entre les plus proches de Médine. {cite:tabari-donner-1993}.
 
-Khalid ibn al-Walid marcha sur lui et le brisa à [[event/battle-of-buzakha|Buzakha]] en 632 ap. J.-C., et Tulayha s'enfuit en Syrie, hors de portée du califat {cite:tabari-donner-1993}.
+Khalid ibn al-Walid s'approcha et lui fit perdre connaissance [[event/battle-of-buzakha|Bozakha]] En 632 apr. J.-C., Tulaiha s'enfuit en Syrie, hors de portée du califat {cite:tabari-donner-1993}.
 
-Puis il revint musulman ; la tradition raconte qu'il assista aux combats en Irak parmi les soldats musulmans et mourut dans le califat d'Umar {cite:ibn-sad-tabaqat-bewley}.
+Il revint plus tard musulman ; la tradition raconte qu'il fut témoin d'affrontements en Irak entre soldats musulmans et mourut durant le califat d'Umar {cite:ibn-sad-tabaqat-bewley}.
 
 ## Pour les jeunes visiteurs
-Tulayha revendiqua la prophétie, fut vaincu et s'enfuit — puis revint musulman et combattit dans les rangs du camp qui l'avait vaincu.
+Il revendiqua l'autorité de la Prophétie, fut vaincu et s'enfuit — puis revint musulman et combattit parmi ceux qui le vainquirent.

@@ -2,16 +2,16 @@
 id: person/wahb-ibn-munabbih
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/wahb-ibn-munabbih.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/wahb-ibn-munabbih.md}
 ---
 ## Vue d'ensemble
-Wahb ibn Munabbih, Abu Abd Allah, des fils (abna'). al-Mas'udi et Ibn Khaldun le mentionnent {cite:muruj-al-dhahab p.191}.
+Wahb ibn Munabbi Abu Abdullah faisait partie des fils (d'Ibna). Mentionné par Al-Mas'udi et Ibn Khaldun {cite:muruj-al-dhahab p.191}.
 
 ## Décès
-Il mourut à Sana'a à l'âge de quatre-vingt-dix ans, en l'an 104 H, et on dit que c'était en 110 H. al-Mas'udi indique que les auteurs des histoires étaient différents à sa mort {cite:muruj-al-dhahab p.191}.
+Il mourut à Sanaa à l'âge de quatre-vingt-dix ans, en 104 H, et on dit qu'il fut en 110 H. Al-Mas'udi souligne que les historiens divergent sur le moment de sa mort {cite:muruj-al-dhahab p.191}.
 
 ## Chez Ibn Khaldun
-Ibn Khaldun le compte parmi ceux qui ont introduit dans l'exégèse les faux rapports des Enfants d'Israël, contre lesquels le Messager avait mis en garde dans un hadith qu'Ibn Khaldun transmet {cite:muqaddima-ibn-khaldun p.27}.
+Ibn Khaldun le considérait comme l'un de ceux qui apportèrent l'interprétation de la fausse histoire concernant les Enfants d'Israël, dont le Prophète avait mis en garde dans un hadith narré par Ibn Khaldun {cite:muqaddima-ibn-khaldun p.27}.
 
-C'est le jugement d'Ibn Khaldun. Les évaluations d'autres érudits à son sujet nécessitent une source supplémentaire.
+C'est l'évaluation d'Ibn Khaldun. Les évaluations d'autres érudits à son égard nécessitent des sources supplémentaires.

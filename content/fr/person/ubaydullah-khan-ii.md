@@ -2,22 +2,22 @@
 id: person/ubaydullah-khan-ii
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/ubaydullah-khan-ii.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/ubaydullah-khan-ii.md}
 ---
 
 ## Résumé
 
-Ubaydullah Khan II (1675-1711) fut le septième khan de Boukhara de la dynastie ashtarkhanide ; il monta sur le trône en 1702 en tant que fils et successeur de Subhan Quli Khan et régna jusqu'à sa mort. {cite:wikipedia-ubaydullah-khan-ii-ru} L'article russe explique que les historiens modernes l'appellent « Ubaydullah II » pour éviter toute confusion avec le Shaybanide Ubaydullah Khan (r. 1533-1540), et que les deux hommes ne doivent pas être confondus. {cite:wikipedia-ubaydullah-khan-ii-ru}
+Ubaydullah Khan II (1675–1711) fut le septième khan de Boukhara issu de la dynastie ashtarkhanide. Il monta sur le trône en 1702 en tant que successeur de son père Subhan Quli Khan et régna jusqu'à sa mort.{cite:wikipedia-ubaydullah-khan-ii-ru} L'article russe explique que les historiens contemporains l'appellent « Ubaydullah II » pour le distinguer d'Ubaydullah Khan al-Shaybani (régna de 1533 à 1540), afin qu'il ne confonde pas les deux hommes.{cite:wikipedia-ubaydullah-khan-ii-ru}
 
-## La lutte avec les chefs tribaux
+## Conflit avec la direction tribale
 
-Son règne fut marqué par une lutte féroce entre les grandes tribus ouzbèkes et les khans pour le pouvoir à Boukhara : il aspira à l'absolutisme et tenta de chasser la noblesse tribale du gouvernement pour la concentrer entre les mains d'hommes de basse extraction nommés par lui et dépendants de lui, et son élévation de Turaquli-biy au rang de qushbegi suprême provoqua un mécontentement particulier ; tout son règne se déroula dans des guerres continues contre des vassaux rebelles. {cite:wikipedia-ubaydullah-khan-ii-ru} À Balkh, Muhammad Muqim se déclara indépendant de Boukhara avant que son ataliq Mahmud-biy ne le tue en 1706 et ne se proclame khan ; un khanat indépendant de Samarcande et un domaine indépendant de Shahrisabz émergèrent également durant ces années, et à Fergana la dynastie Ming fonda le khanat de Kokand en 1710. {cite:wikipedia-ubaydullah-khan-ii-ru}
+Son règne fut marqué par de violents conflits entre les principales tribus d'Ouzbékistan et du khanat pour le pouvoir à Boukhara ; il désirait un pouvoir absolu et chercha à exclure les nobles tribaux de l'administration, les limitant uniquement aux gens ordinaires qui le nommaient et dépendaient de lui. Sa nomination suscita une haine généralisée et fit que tout son gouvernement fut constamment en guerre contre les gouverneurs rebelles.{cite:wikipedia-ubaydullah-khan-ii-ru} À Balkh, Muhammad Muqeem déclara son indépendance de Boukhara, puis son talisman Mahmud Bey fut tué en 1706 et se proclama Khan. Durant son règne, le Khanat indépendant de Samarcande et l'émirat indépendant de Shahr-e Sabz émergèrent également. En 1710, la dynastie Ming fonda le Khanat de Qokand.{cite:wikipedia-ubaydullah-khan-ii-ru}
 
-## La réforme monétaire et son jardin
+## Réforme monétaire et développement urbain
 
-La crise économique, un trésor vide et le déclin du commerce forcèrent le khan à une réforme monétaire en 1708, mais celle-ci fut menée sans réaction et sans réflexion : de nouvelles pièces ne contenant pas plus de 9 % d'argent, plusieurs fois moins qu'avant la réforme, et un taux de change forcé fut imposé, provoquant une crise monétaire et un mécontentement populaire. {cite:wikipedia-ubaydullah-khan-ii-ru} Environ deux ans avant sa mort, il aménagea un grand jardin de charbagh à l'ouest de Boukhara, près de la porte Talipach, appelé Khanabad, avec un palais, des arbres fruitiers, ornements, des fleurs et un haut mur ; c'était là qu'il aimait le plus passer son temps. {cite:wikipedia-ubaydullah-khan-ii-ru} Les historiens connus de son règne furent Abdurrahman-i Tali et Mir Muhammad Amin-i Bukhari. {cite:wikipedia-ubaydullah-khan-ii-ru}
+La crise économique, les pénuries de liquidités et la détérioration du commerce forcèrent Khan à mettre en œuvre des réformes monétaires en 1708, mais cela fut fait à la hâte et sans préparation : de nouvelles pièces d'argent ne dépassant pas 9 % d'argent furent frappées et des prix obligatoires furent imposés, entraînant une crise monétaire et un mécontentement public.{cite:wikipedia-ubaydullah-khan-ii-ru} Environ deux ans avant sa mort, il établit un grand jardin (Charbagh) près de Bab Talibash, dans l'ouest de Boukhara, qu'il nomma Khan Abad. Il y fit construire un palais, le planta de magnifiques arbres fruitiers, l'entoura de hauts murs et devint son lieu de vie préféré.{cite:wikipedia-ubaydullah-khan-ii-ru} Parmi les historiens de son époque figuraient Abd al-Rahman Tal' et Mir Muhammad Amin Bukhari.{cite:wikipedia-ubaydullah-khan-ii-ru}
 
-## Meurtre et succession
+## Assassinat et calife
 
-Sa tentative de limiter les terres des organisations religieuses et de taxer les puissants khojas juybari donna lieu à un complot contre lui, auquel participa le chef de sa garde, Javshan ; il fut tué en 1711 et son palais fut pillé. {cite:wikipedia-ubaydullah-khan-ii-ru} Son corps fut enterré dans le mazar de Sheikh Bahauddin Naqshband, aux côtés de son père Subhan Quli Khan, et son frère Abu'l-Fayz Khan (r. 1711-1747) fut élevé au trône. {cite:wikipedia-ubaydullah-khan-ii-ru}
+Ses efforts pour restreindre le territoire des organisations religieuses et taxer Khwaja pour qu'il gouverne Juybar déclenchèrent un complot contre lui impliquant son principal garde, Gushan ; il fut assassiné en 1711 et son palais fut pillé.{cite:wikipedia-ubaydullah-khan-ii-ru} Son corps fut enterré dans la tombe du cheikh Baha' al-Din Naqshband, à côté de son père Subhan Quli Khan, et son frère Abu al-Faiz Khan (régna de 1711 à 1747) monta sur le trône après lui.{cite:wikipedia-ubaydullah-khan-ii-ru}

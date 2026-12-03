@@ -2,15 +2,15 @@
 id: person/ubaydullah-ibn-jahsh
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/ubaydullah-ibn-jahsh.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/ubaydullah-ibn-jahsh.md}
 ---
 ## Résumé
-De Banu Asad ibn Khuzayma, allié de Banu Umayya ; il émigra en Abyssinie avec son épouse um Habiba. Ibn Ishaq mentionne qu'il devint chrétien là-bas, quitta l'islam et mourut chrétien — et que le Prophète épousa um Habiba après lui. {cite:ibn-hisham-saqqa 4/6}
+De Banu Asad ibn Khuzaymah, allié des Banu Omeyyades, il émigra en Abyssinie avec sa femme um Habiba ; Ibn Ishaq mentionne qu'il y embrassa le christianisme, quitta l'islam et mourut chrétien, si bien que le Prophète épousa plus tard um Habiba. {cite:ibn-hisham-saqqa 4/6}
 
 ## Dans le chapitre des émigrants abyssiniens
-Ibn Ishaq le nomme en premier parmi « le reste des émigrants abyssiniens » sous Banu Umayya ibn Abd Shams, le retraçant jusqu'à Jahsh ibn Ri'ab al-Asadi, d'Asad Khuzayma, allié de Banu Umayya. {cite:ibn-hisham-saqqa 4/6} Il dit que sa femme um Habiba bint Abi Sufyan et sa fille Habiba — dont um Habiba a été nommée — étaient avec lui, et que le nom d'um Habiba était Ramla. {cite:ibn-hisham-saqqa 4/6} Ibn Ishaq rapporte de Muhammad ibn Ja'far ibn al-Zubayr d'Urwa qu'il sortit musulman avec les musulmans, et qu'il atteignit le pays d'Abyssinie devint chrétien. {cite:ibn-hisham-saqqa 4/6} Ibn Ishaq dit qu'il devint chrétien, quitta l'islam et y mourut chrétien, puis que le Prophète épousa sa femme um Habiba après lui. {cite:ibn-hisham-saqqa 4/6} Ibn Ishaq transmet de lui, lorsqu'il passa devant les musulmans, un dicton qui se compare à celui qui voit et à ceux qui ne voient pas encore. {cite:ibn-hisham-saqqa 4/6}
+Ibn Ishaq l'appela « Chef des émigrants abyssiniens » parmi les Omeyyades ibn Abd Shams, et lia sa lignée à Jahsh ibn Ri'ab al-Asadi, issu d'Asad Khuzaymah, un allié des Omeyyades. {cite:ibn-hisham-saqqa 4/6} Il a dit qu'avec lui se trouvaient sa femme um Habiba bint Abi Sufyan et sa fille Habibah, qu'il appelait un Habibah, et dont le nom était um Habiba était Ramla. {cite:ibn-hisham-saqqa 4/6} Ibn Ishaq raconta de Muhammad ibn Ja'far ibn al-Zubayr depuis Urwah qu'il était allé avec les musulmans en tant que musulman, et qu'à son arrivée en Abyssinie, il embrassa le christianisme. {cite:ibn-hisham-saqqa 4/6} Ibn Ishaq déclara qu'il embrassa le christianisme, quitta l'islam et y mourut chrétien. Puis, le Prophète épousa sa femme, um Habiba. {cite:ibn-hisham-saqqa 4/6} Ibn Ishaq raconta, en passant par les musulmans, une déclaration dans laquelle il se comparait à une vision, mais ce n'était qu'une illusion de ceux qui n'avaient pas encore vu. {cite:ibn-hisham-saqqa 4/6}
 
 ## Notes de source et marqueurs de doute
-- La chaîne d'Ibn Ishaq pour le rapport est « Muhammad ibn Ja'far ibn al-Zubayr d'Urwa » (p. 6).
-- Le jugement « devint chrétien et quitta l'islam » est la formulation même d'Ibn Ishaq ; le musée lui attribue cet jugement et ne rend aucune décision propre.
+- Ibn Ishaq a relié ce rapport à « Muhammad ibn Ja'far ibn al-Zubayr d'Urwah » (p. 6).
+- La décision de « se convertir à l'islam et quitter l'islam » est une déclaration d'Ibn Ishaq lui-même ; le musée lui attribue cette décision mais ne prend pas de décision.

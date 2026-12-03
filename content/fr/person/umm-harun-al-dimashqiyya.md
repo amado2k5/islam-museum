@@ -2,17 +2,17 @@
 id: person/umm-harun-al-dimashqiyya
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/umm-harun-al-dimashqiyya.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/umm-harun-al-dimashqiyya.md}
 ---
 ## Résumé
-Um Harun fait partie des ascètes syriennes dans [[work/sifat-al-safwa|Sifat al-Safwa]] (n° 824) ; Abd al-Aziz ibn Umayr la décrit comme l'une des craintives et des dévotes. {cite:sifat-al-safwa-tartusi-2012 p.860} [[person/abu-sulayman-al-darani|Abu Sulayman al-Darani]] a dit : « Quiconque veut voir un véritable évanouissement d'admiration, qu'il regarde Umm Harun », et : « Je ne pensais pas qu'il puisse y avoir quelqu'un comme elle en Syrie. » {cite:sifat-al-safwa-tartusi-2012 p.860}
+Um Aaron était l'un des adorateurs de Damas à [[work/sifat-al-safwa|Caractéristique d'élite]] (Traduction 824), décrit par Abdul Aziz ibn Umair comme l'un des adorateurs craintifs. {cite:sifat-al-safwa-tartusi-2012 p.860} Il a dit [[person/abu-sulayman-al-darani|Abu Suleiman al-Darani]]: Quiconque veut voir Sahih doit regarder Um Harun et dire : Je n'ai jamais vu quelqu'un comme lui en Syrie. {cite:sifat-al-safwa-tartusi-2012 p.860}
 
-## La nuit
-Elle disait souvent : « J'ai remis le monde à sa juste place », et mangeait du pain seule ; elle disait que le jour pesait sur elle jusqu'à la nuit, quand elle se levait au début, et à l'heure précédant l'aube, le soulagement entra dans son cœur. {cite:sifat-al-safwa-tartusi-2012 p.860} [[person/rabia-bint-ismail|Rabi'a bint Isma']] il dit à son mari qu'um Harun n'avait pas huilé ses cheveux depuis vingt ans, et pourtant, lorsqu'ils découvrirent leur tête, ses cheveux étaient plus fins que les leurs. {cite:sifat-al-safwa-tartusi-2012 p.860}
+## Nuit
+Il disait souvent : Le monde a baissé son statut, et il mangeait du pain seul, disant qu'il serait submergé pendant la journée jusqu'à la nuit. Quand cela arrivait, il se levait au début, et quand la magie arrivait, l'âme entrait dans son cœur. {cite:sifat-al-safwa-tartusi-2012 p.860} Il a dit [[person/rabia-bint-ismail|Rabaa bint Ismail]] Son mari disait que la mère de Haroun ne lui avait pas teint les cheveux depuis vingt ans, mais que ses cheveux étaient meilleurs que les leurs. {cite:sifat-al-safwa-tartusi-2012 p.860}
 
 ## La route vers Jérusalem
-D'al-Qasim al-Ju'i : elle marchait de [[place/damascus|Damas]] à [[place/jerusalem|Jérusalem]] une fois par mois, et elle lui raconta qu'un jour, en marchant à [[place/baysan|Baysan]], un lion vint vers elle ; elle lui dit : « Si tu as des provisions ici, mange », et celui-ci se redressa sur ses hanches et se détourna. {cite:sifat-al-safwa-tartusi-2012 p.860} Il raconte aussi qu'il lui rendit visite lorsqu'elle était malade, et lorsqu'il demanda s'il y avait des dévots dont la peur du Feu distrayait le désir du jardin, elle cria et tomba de la marche en s'évanouissant. {cite:sifat-al-safwa-tartusi-2012 p.860}
+On raconte qu'Al-Qasim Al-Ju'i avait l'habitude de venir [[place/jerusalem|Jérusalem]] Qui est-ce ? [[place/damascus|Damas]] Debout une fois par mois, et il disait qu'il marchait avec [[place/baysan|Belle-mère]] Asad le lui a donné, et il a dit : Si tu as des provisions, mange-les. Puis il est tombé, puis est revenu. {cite:sifat-al-safwa-tartusi-2012 p.860} On raconte qu'il revint vers lui lorsqu'il était malade avec un ami et demanda : Y a-t-il quelqu'un parmi les serviteurs rempli de peur du feu à cause du désir du paradis ? Il cria et tomba dans l'escalier, inconscient. {cite:sifat-al-safwa-tartusi-2012 p.860}
 
 ## Pour les jeunes visiteurs
-Um Harun était une femme de Damas qui marchait chaque mois jusqu'à al-Aqsa à Jérusalem ; une fois sur la route, elle rencontra un lion, ne paniqua pas, et celui-ci se détourna.
+Um Harun était une femme de Damas qui avait l'habitude de marcher chaque mois jusqu'à la mosquée Al-Aqsa, et en chemin, elle rencontra un lion et n'en eut pas peur, jusqu'à ce que le lion se détourne d'elle.

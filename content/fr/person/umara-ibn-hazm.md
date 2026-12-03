@@ -2,17 +2,17 @@
 id: person/umara-ibn-hazm
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/umara-ibn-hazm.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/umara-ibn-hazm.md}
 ---
 ## Résumé
-Un homme d'Aqaba et Badri qui était avec le Prophète lorsque sa chameau femelle s'égara ; il chassa Zayd ibn al-Lusayt de sa selle de chameau lorsqu'il apprit sa remarque. {cite:ibn-hisham-saqqa 4/166}
+Un homme d'Aqaba et de Badri était avec le Prophète lorsque son chameau se perdit ; Zayd ibn al-Lawiti fut retiré de la selle après avoir appris cela. {cite:ibn-hisham-saqqa 4/166}
 
 ## Lors de l'expédition de Tabuk
-Ibn Ishaq le nomme « Umara ibn Hazm », le décrivant comme un Aqabi Badri et l'oncle de Banu Amr ibn Hazm. {cite:ibn-hisham-saqqa 4/166} Il dit qu'Umara était avec le Prophète lorsque sa chameau femelle s'égara et que lorsqu'il apprit la remarque de Zayd ibn al-Lusayt, il se retourna contre lui et lui ordonna de descendre de sa monture. {cite:ibn-hisham-saqqa 4/166-167}
+Ibn Ishaq l'appela « Amara ibn Hazim », le décrivant comme un descendant de Badri et l'oncle de Banu Amr ibn Hazim. {cite:ibn-hisham-saqqa 4/166} Il dit qu'Amara était avec le Prophète lorsque toutes ses punitions furent échouées, et lorsqu'il apprit la déclaration de Zayd ibn al-Layt, il se retourna contre lui et lui ordonna de descendre de sa montagne. {cite:ibn-hisham-saqqa 4/166-167}
 
 ## Tribu
-La lignée d'Ibn Ishaq pour lui : oncle de Banu Amr ibn Hazm. {cite:ibn-hisham-saqqa 4/166}
+Ibn Ishaq est associé à lui : l'oncle de Banu Amr ibn Hazim. {cite:ibn-hisham-saqqa 4/166}
 
 ## Notes de source et marqueurs de doute
-- Ibn Ishaq le décrit comme « un Aqabi Badri » ; le musée lui attribue cette description.
+- Ibn Ishaq l'a décrit comme « l'aigle précoce » ; le musée associe cette description à l'oiseau.

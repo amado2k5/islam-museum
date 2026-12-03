@@ -2,23 +2,23 @@
 id: person/ubaydallah-ibn-umar
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/ubaydallah-ibn-umar.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/ubaydallah-ibn-umar.md}
 ---
-## Vue d'ensemble
-Ubayd Allah ibn Umar ibn [[person/umar-ibn-al-khattab|al-Khattab]]. Après la mort de son père, Hurmuzan fut accusé d'avoir siégé avec Abu Lu'lu'a pour planifier la mort d'Umar. Ubayd Allah lui dit : « Viens, allons voir un de mes chevaux », et le frappa avec l'épée alors qu'il n'en était pas au courant, et le tua {cite:futuh-buldan-maarif-1407}.
+## Résumé
+Ubaidullah bin Omar bin [[person/umar-ibn-al-khattab|Discours]]. Après la mort de son père, Hormozan fut accusé d'avoir été assis avec Abu Lulu'ah pour le meurtre d'Umar. Ubayd Allah lui dit : Regardons mon cheval. Il le frappa avec une épée alors qu'il était inconscient, le tuant. {cite:futuh-buldan-maarif-1407}
 
-Il était à Siffin dans la lignée de Mu'awiya. al-Mas'udi rapporte plusieurs proverbes sur sa mort : il fut tué par Hurayth ibn Jabir al-Ju'fi, dit par al-Ashtar, et c'est dit par Ali lui-même {cite:muruj-al-dhahab p.676-677}.
+Il était à Siffin du côté de Muawiyah. Al-Mas'udi a raconté des déclarations concernant sa mort : il a été tué par Harith ibn Jabir al-Ju'fi, certains disent al-Ashtar, d'autres contre lui-même. {cite:muruj-al-dhahab p.676-677}
 
-## Son entrée à al-Isaba
-Il est Ubayd Allah ibn Umar ibn al-Khattab, Qurashi Adawi ; sa mère était um Kulthum bint Jarwal al-Khuza'iyya, et il était le frère maternel du célèbre Compagnon Haritha ibn Wahb ; il naquit de son vivant {cite:ibn-hajar-isaba p.988}. Après l'assassinat de son père, il alla voir Jufayna, qui était chrétienne, et le tua, puis alla voir la petite fille d'Abu Lu'lu'a et la tua, et Médine s'assombra sur son peuple pendant trois jours, jusqu'à ce qu'Uthman ibn Affan le saisit par la frête et que le peuple les écarte {cite:ibn-hajar-isaba p.989}.
+## Sa traduction dans Al-Isabah
+Il est Ubayd Allah ibn Umar ibn al-Khattab al-Qurashi al-Adawi ; sa mère est um Kulthum bint Jarul al-Khuza'iyyah, et elle est le frère maternel de Haritha ibn Wahb al-Sahabi, et il est né à l'époque du Prophète {cite:ibn-hajar-isaba p.988}. Après la mort de son père, il alla voir Jufaynah, une chrétienne, et la tua. Puis il alla voir la fille d'Abi, une jeune esclave, et la tua. Ce jour-là, la ville fut assombrie par ses habitants à trois reprises, jusqu'à ce qu'Uthman ibn Affan lui prenne l'avant-bras et que des gens se dressent entre eux {cite:ibn-hajar-isaba p.989}.
 
-## L'histoire des qirad
-Malik raconte dans al-Muwatta de Zayd ibn Aslam de son père qu'Abd Allah et Ubayd Allah, fils d'Umar, partirent en armée pour l'Irak ; Abu Musa al-Ash'ari leur avança de l'argent pour commercer et en tirer profit, et écrivit à Umar à ce sujet. Lorsqu'ils se présentèrent devant Umar, il leur ordonna de rembourser l'argent et le bénéfice ; Ubayd Allah se disputa avec lui jusqu'à ce qu'Umar en fasse un partenariat qirad, alors ils praient la moitié du bénéfice — sa chaîne est solide selon le jugement d'Ibn Hajar {cite:ibn-hajar-isaba p.988}.
+## Histoire du prêt
+Malik raconta dans Al-Muwatta de Zayd ibn Aslam de son père qu'Abdallah et Ubaydullah, le fils d'Umar, étaient partis avec l'armée en Irak. Abu Musa al-Ash'ari donna de l'argent qu'ils ne pouvaient acheter ni tirer profit, et écrivit à Umar à ce sujet. Quand ils vinrent le voir pour payer et profiter de l'argent, Ubayd Allah s'approcha de lui jusqu'à ce qu'Umar le prête et prenne la moitié du bénéfice. La chaîne était authentique selon Ibn Hajar {cite:ibn-hajar-isaba p.988}.
 
-## Pour les visiteurs plus jeunes
-Ubayd Allah ibn Umar était le fils du calife Umar ibn al-Khattab, né à l'époque du Prophète. Après la mort de son père, il tua Jufayna et la fille d'Abu Lu'lu'a, jusqu'à ce qu'Uthman l'en empêche ; plus tard, il se trouva à Siffin {cite:ibn-hajar-isaba p.988-989}.
+## Pour les jeunes visiteurs
+Ubayd Allah ibn Umar, fils du calife Umar ibn al-Khattab, naquit à l'époque du Prophète ; il est célèbre pour avoir été tué après que son père Jufayna et sa fille Abu Lulu'ah furent tués, ce qui conduisit à l'arrestation d'Uthman. Il s'installa ensuite à Siffin. {cite:ibn-hajar-isaba p.988-989}.
 
-## Notes pour les chercheurs
-- al-Isaba fi Tamyiz al-Sahaba, entrée 5804 (al-Maktaba al-Asriyya scan, pp. 988-989).
-- À sa mort : plusieurs rapports dans al-Mas'udi (Hurayth ibn Jabir, al-Ashtar, Ali) ; l'entrée d'Isaba ne le règle pas.
+## Note aux chercheurs
+- Al-Isabah fi Tamyiz al-Sahabah, biographie 5804 (Modern Library Survey, pp. 988-989).
+- À sa mort : Paroles d'al-Mas'udi (Harith ibn Jabir, al-Ashtar, Ali) ; la biographie à al-Isabah n'a pas été tranchée.

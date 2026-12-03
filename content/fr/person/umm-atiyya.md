@@ -2,24 +2,24 @@
 id: person/umm-atiyya
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/umm-atiyya.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/umm-atiyya.md}
 ---
 
 ## Résumé
-[[person/umm-atiyya|um Atiyya]] al-Ansariyya ; son nom est Nusayba (avec un s simple et un seul b, diminutif) — ou on le dit avec fatha sur le n et kasra sur le s — connue sous le nom et kunya {cite:ibn-hajar-isaba p. 2019}. Elle est bint al-Harith, ou dit-on bint Ka'b ; Abu Umar a nié cela, car Nusayba bint Ka'b est um Umara {cite:ibn-hajar-isaba p. 2020}.
+[[person/umm-atiyya|um Atiyah]] Al-Ansariyyah, nommé Nusaybah (avec un fils faible, un sin, et un diminutif unifié 'b''), et qui disait aussi : avec fatha pendant la journée et kasra dans 'sin', connu par son nom et par kunya. {cite:ibn-hajar-isaba p.2019}. Elle était la fille d'Al-Harith, et on dit aussi : la fille de Ka'b. Abu Umar nia cela car Nusaybah bint Ka'b était la mère d''Amara {cite:ibn-hajar-isaba p.2020}.
 
-## Narration
-Elle raconte à partir du Prophète et d'Umar ; de ses proches Anas, Muhammad et Hafsa — fils de Sirin — Isma'il ibn Abd al-Rahman ibn Atiyya et Abd al-Malik ibn Umayr {cite:ibn-hajar-isaba p. 2020}. Ibn Hajar mentionne que son hadith sur le lavage de l'« aniyya » du Prophète est célèbre dans le Sahih — donc dans le texte imprimé ; peut-être une erreur d'impression pour avoir lavé sa fille. Il dit qu'un groupe de savants Tabi'in a pris cette décision d'elle, et qu'Ibn Sirin a pris les règles de lavage d'um Atiyya jusqu'à ce qu'il lave lui-même les morts {cite:ibn-hajar-isaba p. 2020}.
+## Le roman
+Il narra du Prophète et d'Umar, ainsi que d'Anas, Muhammad et Hafsa, fils de Sirin, d'Ismail ibn Abd al-Rahman ibn Atiyyah, et d'Abd al-Malik ibn Umair qui se traduisaient de lui. {cite:ibn-hajar-isaba p.2020}. Ibn Hajar mentionne que le hadith sur le lavage du « contenant » du Prophète est déjà bien connu en Sahih, comme dans l'édition, et que peut-être s'agit-il d'une déviation concernant le lavage de sa fille ; il a dit qu'un groupe d'érudits tabi'in lui avait l'habitude de prendre cette règle, et qu'Ibn Sirin prenait aussi le lavage d'um Atiyyah jusqu'à ce qu'il lave le défunt {cite:ibn-hajar-isaba p.2020}.
 
-## Ses hadiths dans les deux Sahihs
-Parmi ses hadiths : « le Messager de Dieu ordonna que les jeunes femmes et celles protégées sortent lors des deux Aïds » ; « le Prophète prit notre serment de ne pas pleurer » ; « nous ne comptions pas les brunâtres et les jaunâtres après la pureté comme quoi que ce soit » ; « il nous était interdit d'assister aux funérailles, mais cela ne nous fut pas contraignant » {cite:ibn-hajar-isaba p. 2020}. Et le hadith du Prophète entrant sur A'isha demandant « as-tu quelque chose ? » — elle répondit : rien d'autre que quelque chose que Nusayba nous avait envoyé de la brebis envoyée à elle de la charité — il répondit : « il a atteint sa place » {cite:ibn-hajar-isaba p. 2020}.
+## Ses hadiths sont dans deux domaines authentiques
+Parmi les hadiths : « Le Prophète ordonna aux endeuillés et aux endormis de sortir lors des deux jours de l'Aïd al-Fitr », le hadith : « Le Prophète a prêté serment de ne pas pleurer », le hadith : « Nous ne comptabilisons pas la nuée et le jaune après la purification », et le hadith : « Il nous est interdit d'assister aux funérailles mais cela ne nous est pas prescrit. » {cite:ibn-hajar-isaba p.2020}. Et le hadith du Prophète entra dans Aïcha et demanda : « As-tu quelque chose ? » Elle répondit : Non, sauf quelque chose envoyé par Nusaybah depuis les brebis qu'elle avait envoyées en guise de charité. Elle répondit : « Cela a atteint son but. » {cite:ibn-hajar-isaba p.2020}.
 
-## Campagne
-Dans Sahih Muslim, d'elle : « J'ai mené campagne avec le Messager de Dieu lors de sept campagnes, restant derrière avec leurs bagages » {cite:ibn-hajar-isaba p. 2020}.
+## Invasion
+Dans Sahih Muslim de sa part : « J'ai combattu sept fois contre le Messager d'Allah, et c'est moi qui les ai quittés en cours de route. » {cite:ibn-hajar-isaba p.2020}.
 
-## Après le Prophète
-Dans le Sahih, de Hafsa bint Sirin : um Atiyya vint à Bassorah et logea au palais de Banu Khalaf {cite:ibn-hajar-isaba p. 2020}. Ibn Sa'd dit à propos d'um Sharahil, affranchie d'Abu Atiyya : « Ali ibn Abi Talib faisait la sieste chez um Atiyya, et je lui arrachais les poils des aisselles avec elle » {cite:ibn-hajar-isaba p. 2020}.
+## Selon le Prophète
+Selon le récit authentique de Hafsa bint Sirin, um Atiyah vint à Bassorah et séjourna au palais de Banu Khalaf {cite:ibn-hajar-isaba p.2020}. Ibn Sa'd raconta, extrait d'um Sharahil, l'ancienne épouse d'Abu Atiyyah : « Ali ibn Abi Talib était autrefois un cueillier à um Atiyyah, et j'avais l'habitude de lui arracher son aisselle de son bâton. » {cite:ibn-hajar-isaba p.2020}.
 
-## La distinguant d'une autre
-Ibn Hajar la distingue de « um Atiyya al-Ansariyya al-Khafida », à qui Ibn Manda et al-Mustaghfiri donnent leur propre entrée ; il mentionne qu'Abu Musa a admis qu'elle était la même {cite:ibn-hajar-isaba p. 2020}.
+## Distinguer entre eux et les autres
+Ibn Hajar le distingue de « um Atiyyah al-Ansariyyah al-Khafidah », mis en avant par Ibn Manda et al-Mustaghfari, en mentionnant qu'Abu Musa Jawz l'a précédé. {cite:ibn-hajar-isaba p.2020}.

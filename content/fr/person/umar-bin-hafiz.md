@@ -2,27 +2,27 @@
 id: person/umar-bin-hafiz
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/umar-bin-hafiz.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/umar-bin-hafiz.md}
 ---
 
-# Umar bin Hafiz
+# Omar ben Hafeez
 
 ## Résumé
 
-Umar bin Hafiz (né le 27 mai 1963) est un enseignant yéménite de Tarim à Hadhramaut et le fondateur de Dar al-Mustafa, un séminaire qui attire des étudiants de tout le monde musulman. {cite:wikipedia-umar-bin-hafiz-en} Le Muslim 500 l'a classé premier lors de son édition 2024 et deuxième dans son édition 2025. {cite:wikipedia-umar-bin-hafiz-en}
+Omar bin Mohammed bin Salem bin Hafeez (né le 27 mai 1963, correspondant au 4 Muharram 1383 H) était un enseignant yéménite originaire de Tarim, Hadhramaut, et le fondateur de Dar Al-Mustafa, qui attira des étudiants de tout le monde islamique.{cite:wikipedia-umar-bin-hafiz-ar} Il s'est classé en tête des 500 musulmans lors de l'édition 2024 et a terminé deuxième lors de l'édition 2025.{cite:wikipedia-umar-bin-hafiz-en}
 
-## Famille et enseignants
+## Famille et aînés
 
-Il est né à Tarim dans la famille Ba 'Alawi de sayyids ; son père, Muhammad ben Salim ben Hafiz, était mufti de Tarim et a disparu sous le régime du Yémen du Sud dans les années 1970, présumé mort. {cite:wikipedia-umar-bin-hafiz-en} Il a étudié avec son père puis avec Muhammad ben Abd-Allah al-Haddar à Ribat al-Bayda, avec Zain bin Sumait, avec Ibrahim ben Aqil bin Yahya, mufti de Taiz, avec Abdul Qadir bin Ahmad al-Saqqaf et Ahmed Mashur al-Haddad, ainsi qu'avec des enseignants du Hedjaz, dont Attas al-Habashi. {cite:wikipedia-umar-bin-hafiz-en} {cite:wikipedia-umar-bin-hafiz-ar} Il a commencé à enseigner à l'âge de quinze ans. {cite:wikipedia-umar-bin-hafiz-en}
+Il est né à Tarim dans une famille baalaouite de la tribu Sayyid ; son père, Muhammad ben Salem ben Hafiz, était le mufti de Tarim et a disparu sous le régime du Yéménite du Sud dans les années 1970, et on pense qu'il a été tué.{cite:wikipedia-umar-bin-hafiz-en} Il étudia auprès de son père, puis de Muhammad ibn Abdullah al-Haddar in ribat al-Bayda, et de Zain ibn Sumayt, Ibrahim ibn Aqil ibn Yahya, Mufti Taiz, Abd al-Qadir ibn Ahmad al-Saqqaf, Ahmad Mashhoor al-Haddad, et auprès de cheikhs du Hijaz, dont al-Atas al-Habashi.{cite:wikipedia-umar-bin-hafiz-ar}{cite:wikipedia-umar-bin-hafiz-en} Il commença à enseigner à l'âge de quinze ans.{cite:wikipedia-umar-bin-hafiz-en}
 
 ## Dar al-Mustafa
 
-Il a fondé Dar al-Mustafa à Tarim — l'article anglais date la fondation de 1993, l'article arabe de 1414 H, correspondant à 1994 — et en assure la direction en tant que doyen. {cite:wikipedia-umar-bin-hafiz-en} {cite:wikipedia-umar-bin-hafiz-ar}
+Il a fondé Dar Al-Mustafa à Tarim — l'article en anglais mentionne sa fondation en 1993 et l'article arabe date 1414 H, ce qui correspond à 1994 — et en a été le doyen.{cite:wikipedia-umar-bin-hafiz-en}{cite:wikipedia-umar-bin-hafiz-ar}
 
-## École et tradition
+## Doctrine et méthode
 
-Le Muslim 500, cité dans l'article en anglais, l'associe à l'islam sunnite, à l'école de droit shafi'i, au credo Ash'ari et à la tradition soufie Ba 'Alawiyya, et la boîte d'information arabe indique indépendamment la même école et la même croyance. {cite:wikipedia-umar-bin-hafiz-en} {cite:wikipedia-umar-bin-hafiz-ar} L'introduction de l'article arabe le place parmi les premiers en science de la voie spirituelle, en particulier sur la voie Ba 'Alawi. {cite:wikipedia-umar-bin-hafiz-ar}
+La liste des cinq cents musulmans qui forment la base de cet article en anglais les relie à l'islam sunnite, à l'école shafi'i, au credo ash'ari et à l'ordre soufi ba'alaoui, et fournit une boîte d'articles en arabe pour la liberté tant vis-à-vis des sectes que des croyances.{cite:wikipedia-umar-bin-hafiz-en}{cite:wikipedia-umar-bin-hafiz-ar} La préface de l'article arabe le place comme l'une des figures les plus éminentes des sciences comportementales, notamment dans la méthode ba'alaouie.{cite:wikipedia-umar-bin-hafiz-ar}
 
 ## Références
 
