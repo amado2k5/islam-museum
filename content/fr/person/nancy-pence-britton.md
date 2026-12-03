@@ -2,13 +2,13 @@
 id: person/nancy-pence-britton
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
 status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/nancy-pence-britton.md}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/nancy-pence-britton.md}
 ---
 ## Résumé
-Nancy Pence Britton est décrite sur la page de titre de son livre comme ancienne assistante au département des textiles du Musée des beaux-arts de Boston ; elle a écrit *Une étude sur certains textiles islamiques anciens* (1938). {cite:britton-early-islamic-textiles-mfa-boston-1938 p. 1} Dans sa préface, elle remercie Gertrude Townsend pour son aide dans la préparation du manuscrit. {cite:britton-early-islamic-textiles-mfa-boston-1938 p. 15}
+Selon la page de titre du livre, Nancy Pence Britton était une ancienne assistante au département textile du Musée des Beaux-Arts de Boston, qui a écrit « Une étude sur certains textiles islamiques anciens » (1938). {cite:britton-early-islamic-textiles-mfa-boston-1938 p. 1} Dans son introduction, il remercia Gertrude Townsend pour son aide dans la préparation du manuscrit. {cite:britton-early-islamic-textiles-mfa-boston-1938 p. 15}
 
-## Ses opinions
-- Elle trouve les inscriptions textiles anciennes (du huitième au onzième siècle) plus simples et précises, et les inscriptions ultérieures (du onzième siècle) plus élaborées et dégradées, et note que *naskh* est rare sur les textiles d'avant le XIIe siècle. {cite:britton-early-islamic-textiles-mfa-boston-1938 p. 20}
-- Elle explique le changement de tiraz après le règne du calife fatimide al-Mustansir (1036–1094) par la diminution de l'importance du calife : le tiraz devint une formule courte et pieuse, répétée sans fin en écriture dégradée parmi des bandes à rouleau, qu'elle considère comme anticipant la sculpture sur bois et la métallurgie mamelouks tardifs. {cite:britton-early-islamic-textiles-mfa-boston-1938 p. 23}
+## D'après son avis
+- Il observa que l'écriture textile ancienne (du VIIIe au XIe siècle) était plus simple et plus précise, que l'écriture tardive (à partir du XIe siècle) était plus complexe et avait une écriture plus faible, et que la copie n'était pas largement présente dans les textiles avant le XIIe siècle. {cite:britton-early-islamic-textiles-mfa-boston-1938 p. 20}
+- Les changements stylistiques après le règne d'Al-Mustansir al-Fatimid (1036–1094 apr. J.-C.) s'expliquent par l'affaiblissement du statut du calife, car ce style devint une courte phrase de propagande répétée en lignes détériorées avec des tresses entrelacées, et fut considéré comme la base des styles de sculpture en bois et en métal à la fin de l'ère mamelouk. {cite:britton-early-islamic-textiles-mfa-boston-1938 p. 23}

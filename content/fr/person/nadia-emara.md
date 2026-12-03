@@ -2,32 +2,32 @@
 id: person/nadia-emara
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/nadia-emara.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/nadia-emara.md}
 ---
-## Vue d'ensemble
-Nadia Emara est une prédicatrice islamique égyptienne, experte du fiqh féminin et présentatrice de télévision qui a étudié à la Faculté des arts de l'Université d'Alexandrie, dans la division des études islamiques du département d'arabe. {cite:wikipedia-nadia-emara-ar} Aucune source fiable ne publie de date de naissance pour elle, donc ce document n'en donne aucune ; l'affirmation de l'édition Wikipédia en arabe égyptien (arz) du 1er janvier 2000 est impossible pour une femme diplômée en 1998 et n'est pas utilisée. {cite:wikipedia-nadia-emara-ar} {cite:mawdoo3-nadia-emara}
+## Résumé
+Nadia Amara est une prédicatrice islamique égyptienne, experte en jurisprudence féminine et animatrice d'émissions de télévision. Elle a étudié à la Faculté des arts de l'Université d'Alexandrie, Département de langue arabe, Département d'études islamiques. {cite:wikipedia-nadia-emara-ar} Aucune source fiable ne publie sa date de naissance, donc aucune date de naissance n'est enregistrée ici ; les affirmations dans la version quotidienne de Wikipédia égyptienne (1er janvier 2000) ne peuvent pas être formulées par les diplômés de 1998 et ne sont pas acceptées. {cite:wikipedia-nadia-emara-ar} {cite:mawdoo3-nadia-emara}
 
 ## Éducation et carrière
-Elle a obtenu sa licence en arabe avec études islamiques, obtenant son diplôme à l'Université d'Alexandrie en 1998, puis a poursuivi un master et un doctorat spécialisés en exégèse coranique (tafsir). {cite:mawdoo3-nadia-emara}
+Il a obtenu une licence en arabe avec une spécialisation en études islamiques, a été diplômé de l'Université d'Alexandrie en 1998, puis a obtenu des masters et des doctorats en interprétation coranique. {cite:mawdoo3-nadia-emara}
 
-Après avoir obtenu son diplôme, elle a travaillé à l'Université d'Alexandrie, enseignant l'arabe aux non-natifs et enseignant le tafsir et le tajwid aux non-arabophones. {cite:mawdoo3-nadia-emara}
+Après avoir obtenu son diplôme, il a travaillé à l'Université d'Alexandrie, où il enseignait l'arabe aux non-natifs ainsi que le tajïed aux non-natifs arabes. {cite:mawdoo3-nadia-emara}
 
-Elle a étudié auprès de Muhammad Metwalli al-Sha'rawi — dont elle assistait aux sessions hebdomadaires à Alexandrie lors de sa troisième année universitaire, où elle étudia brièvement avant sa mort — et auprès de Yasin Rushdi à la mosquée Al-Muwasat à Alexandrie. {cite:wikipedia-nadia-emara-ar} {cite:mawdoo3-nadia-emara}
+Il a étudié auprès de Mohamed Metwally Al-Shaarawi, qu'il a assisté à des réunions hebdomadaires à Alexandrie durant sa troisième année d'université et qu'il a étudié sous sa direction pendant une courte période avant sa mort, ainsi que sous la direction de Yassin Rushdi à la mosquée Al-Mouwasat d'Alexandrie. {cite:wikipedia-nadia-emara-ar} {cite:mawdoo3-nadia-emara}
 
-## Travail télévisuel
-Elle a travaillé pour ART Teenz, présentant Anwar Ramadan (Lumières du Ramadan), adressé aux jeunes et aux enfants, puis est passée à la chaîne satellite Iqraa, où elle a présenté le Fiqh al-Nisa' (Fiqh féminin), qui traitait des questions de fiqh propres aux femmes. {cite:wikipedia-nadia-emara-ar}
+## Karya Televisi
+Elle a travaillé chez ART Teens et animé l'émission « Anwar Ramadan » destinée aux adolescents et aux enfants, puis est passée à la chaîne satellite Iqra où elle a animé l'émission « Fiqh al-Nisa » qui traite des questions de jurisprudence liées aux femmes. {cite:wikipedia-nadia-emara-ar}
 
-Sa renommée a commencé avec sa présentation de Qulub 'Amira (Cœurs pleins) sur la chaîne télévisée Al-Hayah, une émission religieuse consacrée aux femmes dans l'islam et au fiqh féminin, diffusée plus tard sur la chaîne ON. {cite:wikipedia-nadia-emara-ar}
+Sa renommée a commencé comme animatrice de l'émission « Hearts Full » sur la chaîne de télévision Al-Hayat, une émission religieuse axée sur des sujets liés aux femmes dans l'islam et à la jurisprudence féminine. Sa diffusion a ensuite été transférée sur la chaîne ON. {cite:wikipedia-nadia-emara-ar}
 
-## Œuvres
-Sa page d'auteure sur Goodreads liste deux livres sous son nom : al-Qasas al-Qur'ani fi Tafsir al-Shaykh al-Sha'rawi (Les histoires coraniques dans l'Exégèse d'al-Sha'rawi, 2017) et Tafsir Surat al-Anbiya' (Exégèse de la sourate al-Anbiya). {cite:goodreads-nadia-emara}
+## Publications
+La page de l'auteur liste deux livres portant son nom dans l'index Goodreads : « Qur'anic Stories in the Interpretation of Sheikh Al-Shaarawi » (2017) et « Tafsir of Surah Al-Anbiya ». {cite:goodreads-nadia-emara}
 
-## Positions et critiques
-Cette section rapporte ce que les sources lui attribuent ; le musée n'adopte aucun verdict.
+## Position et critiques
+Cette section présente des sources qui attribuent cela ; il n'existe aucune évaluation du musée à ce sujet.
 
-Les sources décrivent sa spécialité comme le fiqh féminin et le traitement des questions féminines dans l'islam dans ses programmes ; ce passage n'a révélé aucune position contestée publiée dans les sources consultées, et rien au-delà de celles-ci n'est revendiqué. {cite:wikipedia-nadia-emara-ar} {cite:mawdoo3-nadia-emara}
+Les sources décrivent leur spécialisation en jurisprudence féminine et abordent les questions féminines dans l'islam dans leurs programmes. Cette recherche ne trouve aucune position débattue publiée à leur sujet dans des sources consultatives, il n'y a donc aucune affirmation à ce sujet. {cite:wikipedia-nadia-emara-ar} {cite:mawdoo3-nadia-emara}
 
 ## Références
-- Les sources définies citées ci-dessus, enregistrées à `data/source/`.
-- Les traductions et corrections ultérieures de cet article nécessitent un examen périodique avec des dates de mise à jour claires.
+- Les sources mentionnées ci-dessus, qui sont enregistrées dans `data/source/`.
+- Les traductions et corrections ultérieures des articles nécessitent une révision périodique avec des dates de mise à jour claires.

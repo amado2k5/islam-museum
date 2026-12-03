@@ -2,12 +2,12 @@
 id: person/mustafa-al-ghalayini
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/mustafa-al-ghalayini.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/mustafa-al-ghalayini.md}
 ---
-## Vue d'ensemble
-Mustafa ibn Muhammad Salim al-Ghalayini était poète et l'un des littérateurs prêcheurs, membre de l'Académie arabe de Damas, né et mort à Beyrouth en 1364 H (1944 apr. J.-C.). Il étudia là-bas et en Égypte, et en 1320 H devint élève du Shaykh Muhammad 'Abduh. {cite:al-aalam v.7 p.244}
+## Résumé
+Mustafa bin Muhammad Salim Al-Ghalayini : poète, l'un des orateurs et membre de l'Académie scientifique arabe. Il naquit et mourut à Beyrouth en 1364 H (1944 AD). Il étudia là-bas et en Égypte, puis sous la direction du cheikh Muhammad Abduh en 1320 H. {cite:al-aalam v.7 p.244}
 
-Sous la constitution ottomane, il publia le magazine al-Nibras à Beyrouth pendant deux ans, enseigna l'arabe à l'école Sultaniyya pendant quatre ans, et fut nommé prédicateur de la Quatrième armée ottomane pendant la Première Guerre mondiale, marchant avec elle de Damas à travers le désert jusqu'au canal de Suez par Ismaïliyya et assistant à la bataille et à la déroute. Après la guerre, il se porta volontaire dans l'armée arabe à Damas ; arrêté pour complicité dans le meurtre d'As'ad Bey, le directeur de l'intérieur, en 1922, il fut libéré et partit en Transjordanie, où son émir Sharif Abd Allah lui confia la mission d'enseigner à ses deux fils. Il retourna ensuite à Beyrouth, fut nommé chef du conseil islamique et juge de la charia jusqu'à sa mort. {cite:al-aalam v.7 p.244}
+Il publia le magazine « Al-Nibras » à Beyrouth pendant deux ans, lorsque la constitution ottomane fut établie, travailla comme professeur d'arabe à l'école du sultanat pendant quatre ans, et fut nommé orateur de la Quatrième armée ottomane pendant la Première Guerre générale, l'accompagnant de Damas au canal de Suez et assistant aux batailles. Après la guerre, il se porta volontaire pour l'armée arabe de Damas et fut arrêté pour implication dans l'assassinat d'As'ad Bey, directeur de l'Intérieur, en 1922. Il fut libéré puis transféré en Jordanie orientale, où son prince, Sharif Abdallah, lui confia l'éducation de ses deux fils. Il retourna ensuite à Beyrouth, où il fut nommé président du Conseil islamique et juge de la charia jusqu'à sa mort. {cite:al-aalam v.7 p.244}
 
-Ses livres incluent Nazarat fi-l-Lugha wa-l-Adab ; 'Idhat al-Nashi'in ; Lubab al-Khiyar fi Sirat al-Nabi al-Mukhtar, abrégé de son Khiyar al-Maqul fi Sirat al-Rasul ; et al-Islam Ruh al-Madaniyya répondant Cromer. {cite:al-aalam v.7 p.244}
+Di antara bukunya adalah « Opinions sur la langue et la littérature », « Sermon pour les jeunes », dan « L'essence du choix dans la biographie du prophète choisi », yang ia ringkas dari bukunya « Le choix du discours dans la biographie du prophète », et « Islam : L'esprit de méditation », sebagai tanggapan kepada Cromer. {cite:al-aalam v.7 p.244}

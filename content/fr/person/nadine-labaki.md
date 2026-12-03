@@ -2,30 +2,30 @@
 id: person/nadine-labaki
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/nadine-labaki.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/nadine-labaki.md}
 ---
 ## Résumé
-Nadine Labaki (née le 18 février 1974) est une actrice, réalisatrice et militante libanaise. {cite:wikipedia-nadine-labaki-en} Son troisième long-métrage, Capernaum (2018), a remporté le Prix du jury à Cannes et a fait d'elle la première réalisatrice arabe nominée aux Oscars du meilleur film en langue étrangère. {cite:wikipedia-nadine-labaki-en}
+Nadine Labaki (née le 18 février 1974) est une actrice, réalisatrice et militante libanaise. {cite:wikipedia-nadine-labaki-en} Son troisième long métrage, « Capernaüm » (2018), a remporté le Prix du jury à Cannes, faisant d'elle la première réalisatrice arabe nominée aux Oscars du meilleur film en langue étrangère. {cite:wikipedia-nadine-labaki-en}
 
-## Jeunesse
-Elle est née à Baabdat, gouvernorat du Mont-Liban, de parents maronites, Antoine et Antoinette Labaki ; son père est ingénieur et sa mère femme au foyer. {cite:wikipedia-nadine-labaki-en} Le christianisme maronite de ses parents est leur origine attestée, et non une attestation d'une religion pour Labaki elle-même : l'article ne mentionne aucune religion pour elle personnellement, et ce musée mentionne sa foi comme inconnue. {cite:wikipedia-nadine-labaki-en} Elle a passé ses dix-sept premières années au Liban en temps de guerre, a appris à raconter des histoires auprès de son oncle, le hakawati familial, et a commencé sa carrière en 1990 avec le talent show Studio El Fan, remportant un prix pour la réalisation de clips musicaux. {cite:wikipedia-nadine-labaki-en} Fuyant la guerre en 1989, elle a passé trois ans à Montréal et a obtenu la citoyenneté canadienne. {cite:wikipedia-nadine-labaki-en}
+## Origine
+Il est né à Baabdat, au Mont Liban, de parents maronites, Antoine et Antoinette Labaki ; son père était ingénieur et sa mère femme au foyer. {cite:wikipedia-nadine-labaki-en} Le passé chrétien maronite de ses parents est documenté, mais non la preuve de la religion de Lebaki : l'article ne mentionne pas sa religion personnelle, et le musée la décrit comme « inconnue ». {cite:wikipedia-nadine-labaki-en} Il a passé ses dix-sept premières années au Liban pendant la guerre, apprenant des histoires sur son oncle, le conteur familial. Il a commencé sa carrière en 1990 dans l'émission de talents « Studio Al-Fan », où il a remporté un prix pour la réalisation de clips musicaux. {cite:wikipedia-nadine-labaki-en} Fuyant la guerre en 1989, il a passé trois ans à Montréal et a obtenu la citoyenneté canadienne. {cite:wikipedia-nadine-labaki-en}
 
-## Formation
-Elle a obtenu un diplôme en études audiovisuelles à l'Université Saint Joseph de Beyrouth ; son film de fin d'études de 1997, 11 Rue Pasteur, a remporté le prix du meilleur court métrage à la Biennale du cinéma arabe à Paris. {cite:wikipedia-nadine-labaki-en} Elle est inhabituelle parmi les cinéastes libanais et arabes car elle n'a pas été formée ou formée à l'étranger. {cite:wikipedia-nadine-labaki-en} Elle a ensuite réalisé des publicités publicitaires et des clips musicaux acclamés pour des chanteurs du Moyen-Orient, dont Nancy Ajram. {cite:wikipedia-nadine-labaki-en}
+## Composition
+Il a obtenu un diplôme en études audiovisuelles à l'Université Saint-Joseph de Beyrouth ; son film de fin d'études, « 11 Pasteur Street » (1997), a remporté le prix du Meilleur court métrage à la Biennale du cinéma arabe à Paris. {cite:wikipedia-nadine-labaki-en} Il est rare chez les réalisateurs libanais et arabes qu'ils n'aient pas reçu d'éducation ou de formation à l'étranger. {cite:wikipedia-nadine-labaki-en} Il a ensuite réalisé des publicités et des clips musicaux qui ont valu la reconnaissance de chanteurs moyen-orientals, dont Nancy Ajram. {cite:wikipedia-nadine-labaki-en}
 
-## Caramel
-Écrit lors d'une résidence de six mois au Festival de Cannes en 2005, Caramel (2006–2007), dans lequel elle a également tenu un rôle principal, suit cinq femmes libanaises qui se réunissent dans un salon de beauté à Beyrouth et abordent l'amour, la sexualité, la tradition et la déception. {cite:wikipedia-nadine-labaki-en} Il a été présenté en avant-première à la Quinzaine des réalisateurs à Cannes en 2007, a été un succès commercial et l'a inscrite sur la liste des 10 réalisateurs à suivre de Variety. {cite:wikipedia-nadine-labaki-en}
+## Sugar girls
+Elle a écrit « Girls' Sugar » (2006–2007) sur six mois au Festival de Cannes, où elle a tenu le rôle principal ; le film suit cinq femmes libanaises qui se rencontrent dans un salon de beauté à Beyrouth et affrontent l'amour, le sexe, la tradition et la déception. {cite:wikipedia-nadine-labaki-en} Le film a été présenté en avant-première à Directors' Weekly à Cannes en 2007, a connu un succès commercial et a figuré sur la liste des dix meilleurs réalisateurs à noter chez Variety. {cite:wikipedia-nadine-labaki-en}
 
-## Où allons-nous maintenant ?
-Son deuxième long métrage (2011) traite, avec humour, un village ravagé par la guerre où des femmes musulmanes et chrétiennes tentent d'empêcher leurs hommes de déclencher une guerre religieuse — une idée qui lui est venue alors qu'elle était enceinte en 2008, alors que le Liban était au bord de la tourmente violente. {cite:wikipedia-nadine-labaki-en} Le sujet religieux du film en est le sujet, et non une preuve de la foi propre de son réalisateur. {cite:wikipedia-nadine-labaki-en} Il a été présenté en avant-première dans Un Certain Regard à Cannes et a remporté le prix du public à Toronto. {cite:wikipedia-nadine-labaki-en}
+## Et maintenant, où ?
+Son deuxième film (2011) dépeint avec humour un village ravagé par la guerre où des femmes musulmanes et chrétiennes tentent d'empêcher leurs hommes de déclencher des guerres religieuses — une idée qu'elle a eue alors qu'elle était enceinte en 2008, alors que le Liban était au bord du chaos violent. {cite:wikipedia-nadine-labaki-en} Le thème religieux du film est important, sans aucune preuve de la religion du réalisateur. {cite:wikipedia-nadine-labaki-en} Le film a été présenté en avant-première à « A Certain Look » à Cannes et a remporté le Prix du Public à Toronto. {cite:wikipedia-nadine-labaki-en}
 
 ## Capharnaüm
-Capernaum (2018) raconte l'histoire d'un garçon de 12 ans dans les bidonvilles de Beyrouth qui poursuit ses parents pour l'avoir plongé dans un monde de souffrance ; Labaki a étudié les enfants de la ville pendant des années et a choisi principalement des acteurs non professionnels, dont l'enfant réfugié syrien Zain Al Rafeea. {cite:wikipedia-nadine-labaki-en} Le film a remporté le Prix du jury à Cannes et a été nommé pour l'Oscar en langue étrangère, une première pour une réalisatrice. {cite:wikipedia-nadine-labaki-en}
+« Capernaüm » (2018) raconte l'histoire d'un garçon de douze ans dans un quartier pauvre de Beyrouth qui poursuit ses parents pour l'avoir mis au monde au monde plein de souffrance ; Labaki étudie les enfants de la ville depuis des années, et dans ses films, la plupart sont interprétés par des non-professionnels, dont le réfugié syrien Zain Al-Rifai. {cite:wikipedia-nadine-labaki-en} Le film a remporté le prix du jury à Cannes et a été nommé pour un Oscar en langue étrangère, établissant un précédent pour les réalisatrices. {cite:wikipedia-nadine-labaki-en}
 
-## Vie personnelle et rôle public
-Elle parle couramment l'arabe, le français, l'anglais et l'italien, a épousé le musicien et compositeur Khaled Mouzanar en 2007, et a deux enfants. {cite:wikipedia-nadine-labaki-en} En 2016, elle a reçu un doctorat honorifique de l'Université américaine de Beyrouth et s'est présentée comme candidate du mouvement Beyrouth Madinati aux élections locales de la capitale, qui ont obtenu environ 40 % des voix mais aucun siège. {cite:wikipedia-nadine-labaki-en}
+## Sa vie et son rôle public
+Elle parle couramment l'arabe, le français, l'anglais et l'italien. Elle a épousé le musicien et compositeur Khaled Mezner en 2007, et ils ont deux enfants. {cite:wikipedia-nadine-labaki-en} En 2016, il a reçu un certificat honorifique de l'Université américaine de Beyrouth et s'est présenté sur la liste du mouvement « Beyrouth My City » lors des élections locales de la capitale, qui a obtenu environ 40 % des voix sans siège. {cite:wikipedia-nadine-labaki-en}
 
 ## Sources
-- Les entités sources définies citées ci-dessus, enregistrées dans `data/source/`.
-- Les révisions de cet article doivent être datées et doivent indiquer la source qui a modifié chaque fait.
+- Les entités sources mentionnées ci-dessus sont listées dans `data/source/`.
+- Cette révision de l'article doit être datée et citer la source qui a modifié chaque incident.

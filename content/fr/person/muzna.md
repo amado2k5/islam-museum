@@ -2,16 +2,16 @@
 id: person/muzna
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/muzna.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/muzna.md}
 ---
 
 ## Vue d'ensemble
-Muzna, l'épouse de Marwan ibn Muhammad, le dernier des califes omeyyades. Elle entra sur al-Khayzuran vêtue de vêtements en lambeaux, et demeura au palais d'al-Mahdi et après lui. {cite:muruj-al-dhahab p.303-305}
+Muzna, épouse de Marwan ibn Muhammad, le dernier calife omeyyade. Elle entra dans Al-Khayzuran vêtue de vêtements déchirés et séjourna au palais d'al-Mahdi puis par la suite. {cite:muruj-al-dhahab p.303-305}
 
-## Avec al-Khayzuran
-Elle a dit qu'elle était « une emprunteuse ». Zaynab bint Sulayman ibn Ali lui rappela qu'elle était entrée sur elle à Harran, sur ce même tapis, lorsqu'elle lui avait parlé du corps d'Ibrahim l'Imam, et elle l'avait réprimandée. {cite:muruj-al-dhahab p.303-305}
+## Avec Khizuran
+Il a dit qu'il « empruntait ». Zainab bint Sulayman bin Ali lui rappela qu'elle était entrée à Harran, sur le même tapis, lorsqu'elle avait parlé du corps d'Ibrahim l'Imam, et qu'elle l'avait réprimandé. {cite:muruj-al-dhahab p.303-305}
 
-Quand al-Khayzuran raconta parler à al-Mahdi, il pleura. Il déclara, selon al-Mas'udi, qu'elle était la plus grande de leurs femmes. Il lui accorda un domaine et lui donna des serviteurs. {cite:muruj-al-dhahab p.303-305}
+Quand il parla à Al-Khizuran du Mahdi, il pleura. Il a dit que, selon Al-Mas'udi, elle était leur plus grande femme. Il lui donna des richesses et lui donna des serviteurs. {cite:muruj-al-dhahab p.303-305}
 
-Elle demeura dans son palais à l'époque d'al-Mahdi et d'al-Hadi et une partie de ceux d'al-Rashid, jusqu'à sa mort. {cite:muruj-al-dhahab p.303-305}
+Il vécut dans le palais de Rashid durant les règnes d'Al-Mahdi et d'Al-Hadi ainsi qu'une partie du règne d'Al-Rashid, jusqu'à sa mort. {cite:muruj-al-dhahab p.303-305}

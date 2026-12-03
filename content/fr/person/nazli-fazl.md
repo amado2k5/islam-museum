@@ -2,66 +2,66 @@
 id: person/nazli-fazl
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/nazli-fazl.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/nazli-fazl.md}
 ---
-## Vue d'ensemble
-Nazli Zainab Hanim (1853–1913) était une princesse égyptienne de la dynastie de Muhammad Ali et la fille du prince Mustafa Fazl Pacha, et l'une des premières femmes à raviver la tradition du salon littéraire dans le monde arabe, tenant le sien dans son palais du Caire des années 1880 jusqu'à sa mort. {cite:wikipedia-nazli-fazl-en} {cite:wikipedia-nazli-fazl-fr}
+## Résumé
+Nazli Zeinab Hanem (1853-1913) était une princesse égyptienne issue d'une famille alaouite, fille du prince Mustafa Fadil Pacha, et l'une des premières femmes à raviver la tradition des salons littéraires dans le monde arabe, après avoir établi un salon dans son palais au Caire des années 1880 jusqu'à sa mort. {cite:wikipedia-nazli-fazl-en} {cite:wikipedia-nazli-fazl-fr}
 
-Son salon rassemblait l'élite intellectuelle et politique de son époque, égyptienne et étrangère ; parmi ses habitués figuraient Muhammad Abduh, Saad Zaghloul et Qasim Amin, et son influence documentée a marqué le parcours de deux des plus célèbres d'entre eux, Abduh et son élève Qasim Amin. {cite:wikipedia-nazli-fazl-en} {cite:wikipedia-nazli-fazl-ar}
+Le salon réunissait des groupes intellectuels d'élite et des politiciens de leur époque, tant d'Égypte qu'étrangers. Ses mécènes comprenaient Muhammad Abdu, Saad Zaghloul, Qasim Amin, Lord Cromer et Lord Kitchener, et eut un impact documenté sur les voyages de deux des plus célèbres : Abdu et son élève Qasim Amin. {cite:wikipedia-nazli-fazl-en} {cite:wikipedia-nazli-fazl-ar}
 
-## Jeunesse et formation
-Nazli naquit en 1853, fils aîné du prince Mustafa Fazl Pacha — fils d'Ibrahim Pacha et frère du futur khédive Ismaïl — et de son épouse anatolienne Dilazad Hanim ; les sources divergent sur le lieu : l'article français et Wikidata indiquent Constantinople, tandis que l'article anglais indique qu'elle est née au Caire. {cite:wikipedia-nazli-fazl-en} {cite:wikipedia-nazli-fazl-fr} {cite:wikidata-nazli-fazl}
+## Jeunesse et éducation
+Nazli est né en 1853 et était le fils aîné du prince Mustafa Fadil Pacha, fils d'Ibrahim Pacha et plus tard neveu du khédive Ismail, issu de son épouse Dil Azad Hanim d'Anatolie ; différentes sources concernant son lieu de naissance : les articles français et Wikidata mentionnent Constantinople, tandis que les articles anglais indiquent qu'il est né au Caire. {cite:wikipedia-nazli-fazl-en} {cite:wikipedia-nazli-fazl-fr} {cite:wikidata-nazli-fazl}
 
-En 1866, à treize ans, elle quitta l'Égypte pour Constantinople après la rupture de son père avec son frère, le khédive, au sujet de la succession, et y reçut une éducation exceptionnelle pour l'époque, recevant des visiteurs étrangers et les recevant dans leurs propres langues. {cite:wikipedia-nazli-fazl-en} {cite:wikipedia-nazli-fazl-fr}
+En 1866, à l'âge de treize ans, il quitta l'Égypte pour Constantinople après un différend entre son père et son frère, le khédiv Ismail, au sujet du prince héritier. Là, il reçut une éducation approfondie, différente des conditions habituelles de son époque, recevant des invités étrangers et leur parlant dans leur propre langue. {cite:wikipedia-nazli-fazl-en} {cite:wikipedia-nazli-fazl-fr}
 
-Elle parlait turc, arabe, français et anglais, et les articles arabes et français ajoutent l'italien et l'allemand à ses langues. {cite:wikipedia-nazli-fazl-en} {cite:wikipedia-nazli-fazl-ar} {cite:wikipedia-nazli-fazl-fr}
+Il parle couramment turc, arabe, français et anglais, et a ajouté l'arabe, le français, l'italien et l'allemand à sa langue. {cite:wikipedia-nazli-fazl-en} {cite:wikipedia-nazli-fazl-ar} {cite:wikipedia-nazli-fazl-fr}
 
-## Premier mariage et années de voyage
-En octobre 1872, elle épousa Khalil Sherif Pacha, l'un des cousins de son père et ambassadeur ottoman, et déménagea avec lui au Caire en 1875 ; lorsqu'il devint ambassadeur de la Porte en France, elle partagea ses affectations dans plusieurs capitales européennes, et sa formation politique et sociale bénéficia de son expérience diplomatique. {cite:wikipedia-nazli-fazl-en}
+## Son premier mariage et une vie pleine d'agilité
+En octobre 1872, elle épousa Khalil Sharif Pacha, un parent de son père et ambassadeur ottoman, puis déménagea avec lui au Caire en 1875. Lorsqu'elle devint ambassadrice à la Sublime Porte en France, elle l'accompagna lors de voyages dans plusieurs capitales européennes, s'appuyant sur l'expérience diplomatique de son père dans son milieu politique et social. {cite:wikipedia-nazli-fazl-en}
 
-Ce ne fut pas un mariage heureux, et leur fille, Hayya Hanim, mourut en bas âge ; à la mort de Khalil en 1879, Nazli retourna au Caire et s'installa dans un palais près du palais royal Abdeen, nommé « Villa Henry », avec sa belle-fille Leila, l'enfant du premier mariage de son mari. {cite:wikipedia-nazli-fazl-en} {cite:wikipedia-nazli-fazl-fr}
+Le mariage fut malheureux, et leur unique fille, Haya Hanem, mourut en bas âge. Lorsque Khalil mourut en 1879, Nazli retourna au Caire et s'installa dans un palais près du palais royal d'Abdeen, connu sous le nom de « Villa Henry », avec sa fille issue de son premier mariage, Layla. {cite:wikipedia-nazli-fazl-en} {cite:wikipedia-nazli-fazl-fr}
 
-Tout au long de sa veuvage à partir de 1879, elle refusa plusieurs demandes en mariage — l'une d'un ministre du gouvernement, l'autre d'un prince — préférant, selon le récit anglais, la liberté de la veuvage aux contraintes du mariage. {cite:wikipedia-nazli-fazl-en}
+Tout au long de sa veuvage depuis 1879, elle refusa plusieurs demandes en mariage — dont une d'un prêtre et une d'un prince — préférant la liberté d'être veuve aux restrictions matrimoniales, comme le raconte un article anglais. {cite:wikipedia-nazli-fazl-en}
 
-## Le salon du Caire
-Au début des années 1880, elle fonda le premier salon culturel dirigé par une femme en Égypte, à la Villa Henry derrière le palais Abdeen — un palais nommé, selon l'article arabe, en l'honneur de Sir Henry Layard, l'archéologue et ambassadeur britannique qu'elle avait rencontré à Istanbul. {cite:wikipedia-nazli-fazl-ar}
+## Salons culturels au Caire
+Au début des années 1880, la princesse fonda le premier salon culturel dirigé par une femme en Égypte, à la « Villa Henry » située derrière le palais Abdeen. Le palais fut nommé d'après Sir Henry Layard, archéologue et ambassadeur britannique qu'il rencontra à Istanbul. {cite:wikipedia-nazli-fazl-ar}
 
-Elle fut ainsi parmi les premières à relancer le salon littéraire dans le monde arabe moderne, accueillant des invités masculins dévoilés, en violation des strictes conventions de genre de l'époque, tandis que la compagnie débattait de questions politiques et sociales, notamment « la question de la femme ». {cite:wikipedia-nazli-fazl-en} {cite:wikipedia-nazli-fazl-fr}
+Ainsi, elle fut parmi les premières à raviver la tradition du salon littéraire dans le monde arabe moderne, se mêlant dans son salon à des hommes sans hijab, contrairement aux strictes pratiques de ségrégation des genres de son époque. Ses mécènes abordaient des questions politiques et sociales, notamment les « questions féminines ». {cite:wikipedia-nazli-fazl-en} {cite:wikipedia-nazli-fazl-fr}
 
-Les habitués du salon comprenaient Muhammad Abduh, Saad Zaghloul, Qasim Amin et Abd al-Rahman al-Kawakibi, ainsi que parmi les étrangers Lord Cromer, le souverain effectif de l'Égypte, et Lord Kitchener ; Huda Sha'arawi fit partie de son cercle à une époque ultérieure. {cite:wikipedia-nazli-fazl-en} {cite:wikipedia-nazli-fazl-ar}
+Parmi les visiteurs réguliers du salon figuraient Mohamed Abdu, Saad Zaghloul, Qasim Amin et Abdul Rahman Al-Kawakibi. Parmi les étrangers figuraient Lord Cromer, le souverain de facto de l'Égypte, et Lord Kitchener ; plus tard, Huda Shaarawi rejoignit son cercle. {cite:wikipedia-nazli-fazl-en} {cite:wikipedia-nazli-fazl-ar}
 
-C'est à son insistance que Lord Cromer coordonna le retour d'Abduh de l'exil en 1888 — l'article arabe ajoute qu'elle a elle-même demandé le pardon du khédive Tawfiq. {cite:wikipedia-nazli-fazl-en} {cite:wikipedia-nazli-fazl-ar}
+À l'insistance de Shobi, Lord Cromer le persuada d'organiser le retour de Muhammad Abdu de l'exil en 1888, et il demanda lui-même au khédive Tawfiq de lui accorder sa pardon, selon l'article arabe. {cite:wikipedia-nazli-fazl-en} {cite:wikipedia-nazli-fazl-ar}
 
-Abduh lui présenta deux de ses élèves, et sa marque sur les deux fut profonde : elle prit Saad Zaghloul comme conseiller juridique, l'encouragea à apprendre le français et proposa son mariage à Safiya, fille du Premier ministre Mustafa Fahmi Pacha — et son portrait est toujours accroché dans sa chambre au musée de la Maison de la Nation, indique l'article arabe. {cite:wikipedia-nazli-fazl-en} {cite:wikipedia-nazli-fazl-ar}
+Abdo la présenta à ses élèves Saad Zaghloul et Qasim Amin : Zaghloul nomma son avocat, l'encouragea à apprendre le français et lui demanda en mariage Safiya Hanem, fille du Premier ministre Mustafa Fahmi Pacha. Sa photo est encore accrochée à ce jour dans la chambre d'Abdo à la Maison de la Nation, selon l'article en arabe. {cite:wikipedia-nazli-fazl-en} {cite:wikipedia-nazli-fazl-ar}
 
-L'impact de celle-ci sur Qasim Amin fut un tournant de pensée : en 1894, il avait publié son livre français « Les Égyptiens », une réponse au duc d'Harcourt défendant le voile et la séparation des sexes ; Nazli — alors presque la seule femme égyptienne à recevoir des hommes dans un salon — prit le livre comme destiné à elle et fut furieuse, et après qu'Abduh et Zaghloul l'eurent amené s'excuser dans son salon, il changea de position et écrivit « Tahrir al-Mar'a » (La libération des femmes), imprimée à ses frais et sous son patronage. {cite:wikipedia-nazli-fazl-ar}
+Quant à Qasim Amin, son influence devint un tournant intellectuel : en 1894, il publia son livre français « Les Égyptiens » en réponse au duc de Darcourt, défendant le hijab et l'interdiction du mélange. La princesse — presque la seule femme égyptienne assise avec un homme dans son salon — pensa qu'il faisait référence à elle, se mit en colère et lui présenta ses excuses dans le salon grâce à la médiation d'Abdo et de Zaghloul. Puis elle changea de position et écrivit « La libération des femmes », imprimée à ses frais et sous son patronage. {cite:wikipedia-nazli-fazl-ar}
 
-## Tunis et le second mariage
-Nazli se rendit pour la première fois à Tunis en 1896 pour rendre visite à sa sœur, la princesse Ruqayya, épouse du notable tunisien Tahir ibn Ayyad, puis de nouveau au début de 1899 ; les autorités françaises soupçonnèrent que ses voyages étaient une couverture pour un travail au profit du sultan Abdul Hamid II, et la police française suivit ses déplacements de près de près. {cite:wikipedia-nazli-fazl-en} {cite:wikipedia-nazli-fazl-ar}
+## La Tunisie et le Second Mariage
+Nazli commença à voyager en Tunisie en 1896 pour rendre visite à sa sœur, la princesse Ruqayya, épouse du dirigeant tunisien Tahir Ben Ayad, et poursuivit le voyage début 1899 ; Les autorités françaises considéraient que son voyage était une couverture pour l'œuvre du sultan Abdul Hamid II, si bien que la police française surveilla de près ses déplacements. {cite:wikipedia-nazli-fazl-en} {cite:wikipedia-nazli-fazl-ar}
 
-À Tunis, elle se mêla aux réformateurs tunisiens et participa à leurs activités, fut nommée présidente honoraire de l'association culturelle Khalduniyya et, ajoute l'article français, occupa la présidence honoraire de la Société Sportive Musulmane de Tunisie de 1906 à 1913. {cite:wikipedia-nazli-fazl-ar} {cite:wikipedia-nazli-fazl-fr}
+En Tunisie, il fréquenta les réformistes tunisiens et participa à leurs activités. Il fut nommé président honoraire de l'Association culturelle Khaldounia, puis fut président honoraire de l'Association sportive musulmane en Tunisie de 1906 à 1913, selon l'article français. {cite:wikipedia-nazli-fazl-ar} {cite:wikipedia-nazli-fazl-fr}
 
-Lors de son second voyage en Tunisie, elle rencontra le jeune fonctionnaire Khelil Bouhageb, fils du juge et réformateur Salem Bouhageb et futur Premier ministre de Tunisie, vingt ans plus jeune qu'elle, et décida de l'épouser : l'article anglais date le mariage du 22 avril 1900, enregistré au consulat français au Caire, tandis que l'article français indique 1898 ; avec l'autorisation française, le couple s'installa à Tunis. {cite:wikipedia-nazli-fazl-en} {cite:wikipedia-nazli-fazl-fr}
+Lors de son second voyage, il rencontra le jeune Khalil Bouhajeb, fils du juge et réformateur Salem Bouhajeb, qui devint plus tard Premier ministre de Tunisie, et qui avait vingt ans de moins que lui. Il l'épousa — l'article britannique marque le mariage le 22 avril 1900, et l'enregistra au consulat français au Caire, tandis que l'article français mentionne 1898 — et s'installa avec elle en Tunisie avec l'autorisation des autorités françaises. {cite:wikipedia-nazli-fazl-en} {cite:wikipedia-nazli-fazl-fr}
 
-Elle fit de sa maison à La Marsa, la Villa Ramsés, un centre culturel pour l'intelligentsia tunisienne et le pivot des relations entre Tunis et Le Caire : c'est là que Muhammad Abduh rencontra l'élite tunisienne et, par son intermédiaire, des Égyptiens influents prirent contact avec les Jeunes Tunisiens. {cite:wikipedia-nazli-fazl-en}
+Il s'installa à La Marsa, « Villa Ramsés », un centre culturel rassemblant les élites tunisiennes et centre de relations entre la Tunisie et le Caire : c'est là que Mohamed Abdo rencontra l'élite tunisienne et, à travers elle, des figures égyptiennes éminentes liées au Mouvement de la jeunesse tunisienne. {cite:wikipedia-nazli-fazl-en}
 
-## Perspectives et critiques
-Cette section expose les positions de ses contemporains telles que les sources les rapportent ; ce n'est pas un verdict du musée.
+## Position et critiques
+Cette section présente la position de ses collègues telle qu'elle l'a racontée la source et ne constitue pas l'évaluation du musée.
 
-Ses admirateurs voyaient le salon comme un phare de la Nahda et de l'illumination dont l'esprit se transmettait à ses invités ; l'article arabe lui attribue une influence sur le développement intellectuel d'Abduh, Zaghloul et Qasim Amin, hommes eux-mêmes d'un grand poids culturel. {cite:wikipedia-nazli-fazl-ar}
+Ses partisans considéraient le salon comme un phare d'éveil et d'illumination qui transmettait l'esprit de l'époque à ses pionniers. L'article arabe attribue son influence au développement intellectuel d'Abdu, Zaghloul et Qasim Amin dans leur influence culturelle. {cite:wikipedia-nazli-fazl-ar}
 
-Contre elle, certains contemporains accusèrent le célèbre salon de propager des appels à l'occidentalisation et à l'assouplissement des contraintes féminines, et les mémoires de Muhammad Farid la décrivent comme une partisan des Anglais — une accusation qui s'accorde aux soupçons des autorités françaises concernant ses voyages tunisiens. {cite:wikipedia-nazli-fazl-ar} {cite:wikipedia-nazli-fazl-en}
+D'un autre côté, certains de ses contemporains l'accusèrent d'exploiter son salon pour répandre des appels à l'occidentalisation et à la dégradation des femmes, et Mohamed Farid la décrivit dans ses mémoires comme une partisan des Britanniques, ce qui contredisait les soupçons des autorités françaises quant aux motivations de son voyage en Tunisie. {cite:wikipedia-nazli-fazl-ar} {cite:wikipedia-nazli-fazl-en}
 
-D'après les mémoires de ses connaissances, l'article anglais rapporte qu'elle avait un esprit vif et adorait les photographies, le champagne, les cigarettes et son pianola. {cite:wikipedia-nazli-fazl-en}
+Parmi les souvenirs de sa connaissance mentionnés dans l'article en anglais, on trouve qu'il était intelligent et aimait les photos, le champagne, les cigarettes et la pianola. {cite:wikipedia-nazli-fazl-en}
 
-## Décès et distinctions
-Le 13 octobre 1913, elle tomba en marchant, et les conséquences furent fatales : après avoir été transportée au Caire, elle y mourut le 28 décembre 1913 — l'article français indique l'arrêt cardiaque et la date du 12 décembre, et l'article arabe date sa mort le 28 janvier 1914 — et elle fut enterrée au mausolée de Fazil, près de la mosquée Imam al-Shafi'i, au Caire. {cite:wikipedia-nazli-fazl-en} {cite:wikipedia-nazli-fazl-fr} {cite:wikipedia-nazli-fazl-ar} {cite:wikidata-nazli-fazl}
+## Sa mort
+Le 13 octobre 1913, il tomba en marchant, et les conséquences de sa chute furent très fatales : après avoir été transféré au Caire, il mourut le 28 décembre 1913 — les articles français mentionnent qu'il mourut d'une crise cardiaque le 12 décembre, tandis que des articles arabes rapportent sa mort le 28 janvier 1914 — et il fut enterré au cimetière Al-Fadil près de la mosquée Imam Al-Shafi'i au Caire. {cite:wikipedia-nazli-fazl-en} {cite:wikipedia-nazli-fazl-fr} {cite:wikipedia-nazli-fazl-ar} {cite:wikidata-nazli-fazl}
 
-Elle avait reçu l'Ordre de la Compassion (Shafqat), première classe, des mains du sultan Abdul Hamid II, et était présidente honoraire de l'Alliance des femmes de l'Est et de l'Ouest ainsi que membre honoraire du New England Conservatory of Music, selon l'article en anglais. {cite:wikipedia-nazli-fazl-ar} {cite:wikipedia-nazli-fazl-en}
+Elle a reçu l'Ordre de la Miséricorde, première classe, du sultan Abdulhamid II, et est présidente honoraire de l'East-West Women's Alliance, ainsi que membre honoraire du New England Conservatory of Music, selon l'article en anglais. {cite:wikipedia-nazli-fazl-ar} {cite:wikipedia-nazli-fazl-en}
 
-La télévision égyptienne l'a incarnée dans les séries « Qasim Amin » (2002), « Imam Muhammad Abduh » (2005) et « Saraya Abdeen » (2014), selon l'article arabe. {cite:wikipedia-nazli-fazl-ar}
+Son personnage dans les drames égyptiens a été interprété par des actrices dans les séries « Qasim Amin » (2002), « Imam Muhammad Abduh » (2005) et « Saraya Abdeen » (2014), selon des articles arabes. {cite:wikipedia-nazli-fazl-ar}
 
 ## Références
-- Article Wikipédia anglais sur Nazli Fazil (révision 1380998170) ; Article Wikipédia arabe « نازلي فاضل » (révision 74032311) ; Article Wikipédia français « Nazli Fazıl » (révision 238028955) ; Article Wikidata Q7244764.
-- Conflits enregistrés : lieu de naissance (Constantinople dans l'article français et Wikidata ; Le Caire dans l'article anglais) ; date de décès (28 décembre 1913 dans l'article anglais et Wikidata ; 12 décembre 1913 en français ; 28 janvier 1914 en arabe) ; année de son second mariage (1898 dans l'article français ; 22 avril 1900 en anglais).
+- Article Wikipédia en anglais sur Nazli Fadel (critique 1380998170) ; Article Wikipédia arabe « Nazli Fadel » (critique 74032311) ; Article Wikipédia français (critique 238028955) ; Élément Wikidata Q7244764.
+- Controverses enregistrées : lieu de naissance (Constantinople en français et articles Wikidata, Le Caire en anglais) ; date de décès (28 décembre 1913 en anglais et articles Wikidata, 12 décembre 1913 en français, 28 janvier 1914 en arabe) ; années de leur second mariage (1898 en français, 22 avril 1900 en anglais).
