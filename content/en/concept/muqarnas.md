@@ -2,10 +2,11 @@
 id: concept/muqarnas
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/muqarnas.md}
 ---
 ## Overview
-An Islamic architectural element of cellular muqarnas, resembling stalactites, through which corners, domes and mihrabs transition. It is one of the most distinctive features of Islamic architecture. {cite:wikidata}
+Elemen arsitektur Islam yang menyerupai bentuk orbit, tempat zawiya, kubah, dan mihrab lewat. Ini adalah salah satu ciri khas paling menonjol dari arsitektur Islam. {cite:wikidata}
 
 ## In The Oxford Dictionary of Islam
-The Oxford Dictionary of Islam describes muqarnas as a three-dimensional form of architectural ornament, found from Spain to India, built from tiers of small geometric niches laid one above another and often combined with pendant elements. It began as a structural device, used in niches and in the squinches beneath domes, and later grew into a highly characteristic kind of architectural decoration throughout the Islamic world. {cite:oxford-dictionary-of-islam e1617}
+Oxford Dictionary of Islam menggambarkan muqarna sebagai bentuk dekorasi arsitektur tiga dimensi, ditemukan dari Spanyol hingga India, dibangun dari lapisan rongga geometris kecil yang ditumpuk satu sama lain dan sering digabungkan dengan elemen yang tergantung. Muqarna awalnya digunakan di rongga dan bukit di bawah kubah, dan kemudian berkembang menjadi jenis dekorasi arsitektur yang khas di seluruh dunia Islam. {cite:oxford-dictionary-of-islam e1617}

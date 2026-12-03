@@ -2,30 +2,31 @@
 id: concept/nifaq
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/nifaq.md}
 ---
-## Overview
-Ibn Rajab defines hypocrisy (*nifaq*), in the forty-eighth hadith of his additions to the Forty, by its practical signs: "Four things, whoever has them is a hypocrite, and whoever has one of them has a trait of hypocrisy until he leaves it." These are lying in speech, breaking a promise, treachery in disputes, and betrayal of a covenant. {cite:ibn-rajab-jami-ulum-hikam p.901}
+## Ringkasan
+Ibn Rajab mendefinisikan kemunafikan dalam hadis keempat puluh delapan sebagai salah satu tambahan yang ia tambahkan pada hadis empat puluh berdasarkan tanda-tanda praktisnya: "Empat: Siapa pun yang ada di dalamnya adalah munafik, dan jika ada sifat di antara mereka, ia tetap memiliki sifat kemunafikan sampai ia meninggalkannya," yang berarti berbohong dalam hadits, melanggar janji, kejahatan dalam perselisihan, dan pengkhianatan dalam perjanjian. {cite:ibn-rajab-jami-ulum-hikam p.901}
 
-## Full hypocrisy and a single trait of it
-The commentary explains that the gathering of the four traits is full hypocrisy, while the presence of one of them is a trait of hypocrisy that does not by itself amount to unbelief. In the version of Abu Hurayra: "even if he fasts and prays and claims that he is a Muslim." {cite:ibn-rajab-jami-ulum-hikam p.901}
+## Kesempurnaan kemunafikan dan sifatnya
+Penjelasan ini memperjelas bahwa kombinasi keempat kualitas ini adalah kesempurnaan kemunafikan, dan kehadiran salah satunya adalah sifat kemunafikan yang bukan hanya ketidakpercayaan. Dalam kata-kata Abu Huraira: "Dan jika dia berpuasa, berdoa, dan mengaku sebagai Muslim." {cite:ibn-rajab-jami-ulum-hikam p.901}
 
-## Disputed interpretations
-Ibn Rajab mentions an interpretation by someone inclined to the doctrine of postponement (*irja'*), who took the hadith to refer only to the hypocrites of the Prophet's time, through a report from Muhammad al-Muharram from Ata' from Jabir. Ibn Rajab rejects it, saying that this report is false, and that al-Muharram is known for lying. {cite:ibn-rajab-jami-ulum-hikam p.901}
+## Perselisihan Interpretasi
+Ibn Rajab menyebutkan penafsiran dari kecenderungan untuk menunda, menafsirkan hadits secara khusus terhadap para munafik pada masa Nabi, berdasarkan riwayat Muhammad al-Muharram dari Ata dari Jabir. Ia membantah bahwa narasi ini salah, dan mengatakan bahwa Muharram dikenal suka berbohong. {cite:ibn-rajab-jami-ulum-hikam p.901}
 
-Within its chapter, it is part of [[concept/iman|faith]] in its relation to deeds.
+Dan dia adalah bagian dari itu [[concept/iman|Iman]] Terkait bisnis.
 
-## Sheikh Omar Abdelkafy's account
-He says hypocrisy in Medina was led by Abdullah ibn Ubayy ibn Salul, and that the Prophet did not order any of his Companions to kill him. {cite:assabile-omar-abdelkafy aadau-al-islam/ep01 00:04:30} {cite:assabile-omar-abdelkafy aadau-al-islam/ep01 00:05:00}
-He divides hypocrisy into three kinds: in belief, in worship, and in conduct. {cite:assabile-omar-abdelkafy aadau-al-islam/ep03 00:22:00}
-For him, hypocrisy in worship is showing fasting or deeds before people while not doing them in private. {cite:assabile-omar-abdelkafy aadau-al-islam/ep03 00:27:00} Hypocrisy in conduct is showing the face of Abu Bakr while the heart is that of Abu Jahl and Abu Lahab. {cite:assabile-omar-abdelkafy aadau-al-islam/ep03 00:27:30}
-He says the hypocrite does not show mercy to believers, and that a heart filled with mercy does not know the way of hypocrisy. {cite:assabile-omar-abdelkafy aadau-al-islam/ep03 00:22:00} {cite:assabile-omar-abdelkafy aadau-al-islam/ep03 00:50:00}
+## Bersama Sheikh Omar Abd El Kafi
+Sheikh mengatakan bahwa kemunafikan di Madinah berada di bawah kepemimpinan Abdullah ibn Abi ibn Salul, dan bahwa Nabi tidak memerintahkan sahabatnya untuk membunuhnya. {cite:assabile-omar-abdelkafy aadau-al-islam/ep01 00:04:30} {cite:assabile-omar-abdelkafy aadau-al-islam/ep01 00:05:00}
+Kemunafikan dibagi menjadi tiga jenis: kemunafikan dalam kepercayaan, kemunafikan dalam ibadah, dan kemunafikan dalam perilaku. {cite:assabile-omar-abdelkafy aadau-al-islam/ep03 00:22:00}
+Di antara kemunafikan ibadah menurutnya adalah seseorang menunjukkan puasa dan bekerja di depan orang lain tanpa melakukannya secara pribadi. {cite:assabile-omar-abdelkafy aadau-al-islam/ep03 00:27:00} Di antara kemunafikan perilaku adalah muncul di wajah Abu Bakr dan hatinya adalah hati Abu Jahl dan Abu Lahab. {cite:assabile-omar-abdelkafy aadau-al-islam/ep03 00:27:30}
+Ia mengatakan bahwa seorang munafik tidak menunjukkan belas kasihan kepada orang beriman, dan bahwa hati yang berbelas kasih tidak mengetahui jalan kemunafikan. {cite:assabile-omar-abdelkafy aadau-al-islam/ep03 00:22:00} {cite:assabile-omar-abdelkafy aadau-al-islam/ep03 00:50:00}
 
-## Hypocrisy of conduct in the lectures
-The speaker distinguishes a person who behaves one way at work and another way at home, and calls this hypocrisy of conduct {cite:assabile-omar-abdelkafy aadau-al-islam/ep03 00:51:00}.
+## Kemunafikan perilaku dalam episode 'hak'
+Sheikh membedakan antara seseorang yang memiliki status di tempat kerja dan status di rumah, dan ini dianggap sebagai kemunafikan dalam perilaku {cite:assabile-omar-abdelkafy aadau-al-islam/ep03 00:51:00}.
 
-## Hypocrisy in Sheikh Omar Abdelkafy's lessons (episode 3)
-The Sheikh says that the first level is for the disobedient monotheists who died with debts owed to people, and he holds that the punishment of the hypocrites is harsher than that of the Jews. This is a comparison between groups that he presents as his own view, which has not been checked against a source (needs_source, his view). {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep03 00:45:30}
+## Kemunafikan dalam Pelajaran Sheikh Omar Abdul Kafi (Episode Tiga)
+Sheikh menyebutkan bahwa hukuman Darka pertama adalah bagi Almohad yang meninggal dan membawa konsekuensi bagi rakyat, dan ia percaya bahwa hukuman terhadap munafik lebih berat daripada Yahudi. Ini adalah perbandingan antara kelompok yang disampaikan Sheikh sebagai pendapatnya sendiri, yang belum diverifikasi dari sumber ⁦(needs_source، رأي)⁩. {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep03 00:45:30}
 
-## In al-Tabari's commentary: the verses on the hypocrites in al-Baqara
-Al-Tabari reports the agreement of the exegetes that "and among the people are those who say: we believe in God and the Last Day, yet they are not believers" was revealed about a group of hypocrites, and gives Ibn Abbas that they were the hypocrites of the Aws and Khazraj and Mujahid that thirteen verses at the start of al-Baqara describe the hypocrites. {cite:tafsir-tabari-shakir-v01 p. 268} {cite:tafsir-tabari-shakir-v01 p. 269}
+## Dalam Tafsir karya Al-Tabari: Tanda-tanda Munafik di Awal Sapi
+Al-Tabari melaporkan kesepakatan para penafsir bahwa perkataannya, "Dan di antara umat adalah dia yang berkata, 'Kami percaya kepada Allah dan Hari Terakhir,' tetapi mereka bukan orang beriman," diwahyukan tentang sekelompok munafik. Dia menceritakan dari Ibn Abbas bahwa mereka adalah munafik Aws dan Khazraj, dan dari Mujahid bahwa tiga belas ayat dari awal Al-Baqarah menggambarkan para munafik. {cite:tafsir-tabari-shakir-v01 p. 268} {cite:tafsir-tabari-shakir-v01 p. 269}

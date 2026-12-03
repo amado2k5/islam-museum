@@ -2,30 +2,31 @@
 id: concept/niyya
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/niyya.md}
 ---
-## Overview
-*Niyya* (intention) is the purpose and will from which the deed arises. [[person/ibn-rajab|Ibn Rajab]] notes that in the words of the scholars it has two meanings. The first is distinguishing acts of worship from one another and from customs, which is the prevalent usage in the books of jurists. The second is distinguishing the aim of the deed: whether it is for God alone or for something else, which is prevalent in the speech of the early generations and is the companion of sincerity. {cite:ibn-rajab-jami-ulum-hikam p.29-69}
+## Ringkasan
+Niat, niat, dan kehendak dari mana tindakan itu terjadi. Disebutkan [[person/ibn-rajab|Ibn Rajab]] Makna ini memiliki dua makna menurut kata-kata para ulama. Yang pertama adalah membedakan tindakan ibadah dari orang lain dan adat, yang merupakan pandangan dominan dalam kitab-kitab para ahli hukum. Yang kedua adalah membedakan apa yang dimaksud dengan tindakan, apakah itu hanya untuk Allah atau untuk orang lain, yang merupakan pandangan dominan dalam kata-kata generasi awal dan sahabat ketulusan. {cite:ibn-rajab-jami-ulum-hikam p.29-69}
 
-## The hadith on intentions
-On the hadith "deeds are only by intentions," al-Shafi'i held that it is a third of knowledge, and that it enters into seventy chapters of jurisprudence. Al-Bukhari opened his *Sahih* with it. {cite:ibn-rajab-jami-ulum-hikam p.29-69}
+## Pembicaraan tentang Niat
+Dalam hadits 'Tindakan hanya berdasarkan niat,' Al-Shafi'i menganggapnya sepertiga dari pengetahuan, dan bahwa itu termasuk dalam tujuh puluh bab firih. Al-Bukhari membuka Sahihnya dengan itu. {cite:ibn-rajab-jami-ulum-hikam p.29-69}
 
-## A question: what is meant by "deeds"?
-The question is whether "deeds" in the hadith means all voluntary deeds, or the legal deeds that require intention. And is intention a condition of validity or a condition of perfection?
+## Pertanyaan: Apa yang dimaksud dengan perbuatan?
+Pertanyaan: Apakah 'perbuatan' dalam hadits semuanya merupakan tindakan sukarela, atau tindakan sah yang tidak memiliki niat? Dan apakah niat adalah syarat untuk keabsahan atau syarat untuk kesempurnaan?
 
-**The first position (Sunni, from the later scholars).** Ibn Rajab relates that many later scholars read the hadith as: deeds are valid, or considered, or accepted by intentions. Deeds that do not require intention are excepted from the generality of deeds, such as eating, drinking, dressing, and returning trusts and deposits. {cite:ibn-rajab-jami-ulum-hikam p.34-35}
+**Sikap pertama (Sunni, dari ulama berikutnya).** Ibn Rajab melaporkan bahwa banyak ulama kemudian menghargai hadits: tindakan itu benar, sah, atau diterima dengan niat. Ia menyebutkan di antara tindakan umum yang tidak kurang niat, seperti makan, minum, berpakaian, mengembalikan trust, dan deposit. {cite:ibn-rajab-jami-ulum-hikam p.34-35}
 
-**The second position (Sunni, from the earlier scholars).** Ibn Rajab notes that others kept deeds in their generality, and some related this from the majority. It occurs in the words of Ibn Jarir al-Tabari, Abu Talib al-Makki, and others, and it is the apparent sense of the words of [[person/ahmad-ibn-hanbal|Imam Ahmad]]. The hadith is then read as: deeds occur or are accomplished by intentions. The words "and every person has only what he intended" are a statement that the reward or punishment of the doer follows his intention. {cite:ibn-rajab-jami-ulum-hikam p.34-36}
+**Posisi kedua (Sunni, dari para ulama awal).** Ibn Rajab menyebutkan bahwa orang lain menyimpan karya-karya ini secara umum, dan beberapa melaporkan hal ini dari mayoritas. Hal ini tercatat dalam kata-kata Ibn Jarir al-Tabari, Abu Talib al-Makki, dan lainnya, dan terlihat jelas dalam ucapan mereka [[person/ahmad-ibn-hanbal|Imam Ahmed]]. Dengan demikian, hadis menyatakan: perbuatan diwujudkan atau dicapai melalui niat. Perkataannya, 'Dan bagi setiap orang hanyalah apa yang dimaksudkannya,' merupakan indikasi dari aturan Syariah bahwa ganjaran atau hukuman bagi pekerja sesuai dengan niatnya. {cite:ibn-rajab-jami-ulum-hikam p.34-36}
 
-## Sha'rawi on sincerity
-Sha'rawi says two people may do the same deed, one rewarded because he sought God's pleasure and the other not because he sought the world; if the act is not sincere for God, it is not accepted. He relies on the hadith that deeds are by intentions. {cite:tafsir-sharawi-khawatir-scan-pp-501-1000 p.586}
+## Kata Shaarawi tentang ketulusan
+Al-Shaarawi menyebutkan bahwa dua orang dapat melakukan perbuatan yang sama; satu diberi ganjaran karena ia menginginkan kersanan Allah, dan yang lain tidak diberi ganjaran karena ia menginginkan urusan duniawi. Jika perbuatan itu tidak tulus untuk Allah, maka tidak diterima. Ia mengutip hadits 'Perbuatan hanyalah karena niat.' {cite:tafsir-sharawi-khawatir-scan-pp-501-1000 p.586}
 
-## From Sheikh Omar Abdelkafy's Tafsir lectures (episode 9)
+## Dari pelajaran Sheikh Omar Abdul Kafi: Penafsiran Al-Qur'an (Episode 9)
 
-The Sheikh relays a saying of the scholars that one who is far from a sin but wishes for it in his heart is like one who was present at it, and that one who is present where a sin occurs but rejects it in his heart is like one who was not present {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep09 00:25:30}. He then returns to the verses of al-Nazi'at and says that the "Sabihat" ([[passage/quran-79-3|Qur'an 79:3]]) carry the souls of the believers swiftly along {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep09 00:25:30}.
+Sheikh menyampaikan pepatah dari para ulama bahwa siapa pun yang jauh dari dosa dan menginginkannya di hatinya adalah seperti orang yang menghadirinya, dan siapa pun yang berada di tempat dosa dan menyangkalnya di hatinya adalah seperti orang yang tidak menghadirinya {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep09 00:25:30}. Kemudian ia kembali ke bait-bait Nazi'at dan mengatakan bahwa para perenang [[passage/quran-79-3|Al-Nazi'at 3]] Ia berenang bersama jiwa para penganut {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep09 00:25:30}.
 
 ## From Omar Abdelkafy's series on the Hikam of Ibn Ata Allah
-Omar Abdelkafy urges renewing one's intention in every act, so that a man's spending on his family becomes worship, and recalls that the best dirham is the one a man spends on his family. {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep16 00:04:30} {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep16 00:05:00} {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep16 00:05:30}
+Omar Abd al-Kafi mendorong untuk memperbarui niat dalam setiap perbuatan, sehingga pengeluaran seseorang untuk keluarganya menjadi tindakan ibadah, dan ia menyebutkan bahwa dirham terbaik adalah yang dibelanjakan oleh seorang pria untuk keluarganya. {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep16 00:04:30} {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep16 00:05:00} {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep16 00:05:30}
 
-## From Omar Abdelkafy's programme al-Munjiyat
-Omar Abdelkafy tells of a prince who entered an orchard where a girl gave him pomegranate juice from a single fruit; he resolved to take the orchard from its owners, and when he asked for another cup she squeezed many pomegranates without filling it, and said the ruler's intention must have changed; he gave up his plan and the blessing returned. He tells it to show the effect of intention on blessing. {cite:assabile-omar-abdelkafy al-manjeyat/ep08 00:19:00} {cite:assabile-omar-abdelkafy al-manjeyat/ep08 00:19:30} {cite:assabile-omar-abdelkafy al-manjeyat/ep08 00:20:00} {cite:assabile-omar-abdelkafy al-manjeyat/ep08 00:20:30} {cite:assabile-omar-abdelkafy al-manjeyat/ep08 00:21:00}
+## Dari program Al-Manjiyat (Omar Abdelkafi)
+Omar Abd al-Kafi menceritakan bahwa seorang pangeran memasuki kebun buah dan seorang gadis menuangkan jus dari satu buah delima kepadanya. Ia berniat mengambil kebun buah itu dari keluarganya. Ketika ia meminta cangkir lain, banyak buah delima diperas namun tidak diisi. Sultan mengatakan niat sultan telah berubah, sehingga ia meninggalkan idenya, dan berkah itu kembali. Ia memimpin itu sebagai saksi atas pengaruh niat dalam berkat tersebut. {cite:assabile-omar-abdelkafy al-manjeyat/ep08 00:19:00} {cite:assabile-omar-abdelkafy al-manjeyat/ep08 00:19:30} {cite:assabile-omar-abdelkafy al-manjeyat/ep08 00:20:00} {cite:assabile-omar-abdelkafy al-manjeyat/ep08 00:20:30} {cite:assabile-omar-abdelkafy al-manjeyat/ep08 00:21:00}

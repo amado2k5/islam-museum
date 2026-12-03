@@ -2,14 +2,15 @@
 id: concept/prophet-biography-in-european-scholarship
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/prophet-biography-in-european-scholarship.md}
 ---
 ## Overview
-In the chapter "The Prophetic biography and the book *The Life of Muhammad*", Shakib Arslan offers a reading of the book by Emile Dermenghem, a French scholar, on the life of the Prophet. This is a description of the author's reading of another book, not a judgement on the Prophet's biography. {cite:stoddard-arslan-hadir-1923}
+Dalam bab "Biografi Nabi dan Kitab *Kehidupan Muhammad*," Shakib Arslan menyajikan pembacaan buku karya Émile Dirmenhem, peneliti Prancis, tentang kehidupan Nabi. Ini adalah deskripsi pembacaan penulis terhadap buku lain, bukan penilaian terhadap biografi Nabi. {cite:stoddard-arslan-hadir-1923}
 
-## Points covered
-The presentation covers the beginning of revelation, the Prophet's hadith and his narration of it, the question of the crucifixion of Christ and the comparison of the two beliefs about Jesus, and the collection of the Qur'an. {cite:stoddard-arslan-hadir-1923}
+## Poin-poin yang Tercakup
+Presentasi ini membahas awal wahyu, pidato dan riwayat nabi tentangnya, isu penyaliban Kristus, perbandingan umat beriman tentang Yesus, dan penyusunan Al-Qur'an. {cite:stoddard-arslan-hadir-1923}
 
-He quotes a European historian's classification of the biographers according to the degree of trust in them. Arslan holds that the author of the book is fair, though he disagrees with him on details. {cite:stoddard-arslan-hadir-1923}
+Ia mengutip klasifikasi biografi oleh seorang sejarawan Eropa berdasarkan tingkat kepercayaan terhadapnya. Arslan percaya penulis buku itu adil, meskipun ia tidak setuju dengan detailnya. {cite:stoddard-arslan-hadir-1923}
 
-A further source is needed: Dermenghem's book itself, and the identification of the European historian who made the classification.
+Sumber tambahan diperlukan: buku Dermingheim sendiri, yang mengidentifikasi nama sejarawan Eropa yang membuat klasifikasi tersebut.

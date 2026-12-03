@@ -2,16 +2,17 @@
 id: concept/ramadan-month
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/ramadan-month.md}
 ---
-## Definition
-Ramadan is the ninth month, named from al-ramad, burning heat, for it fell in high summer when the months were named. {cite:fiqh-mawsua-kuwaitiyya-noor-v3}
+## Definisi
+Ramadan adalah bulan kesembilan, dinamai menurut Ash, bulan yang membakar panas, karena dulu jatuh di udara musim panas saat bulan-bulan tersebut diberikan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3}
 
-## The fast imposed
-God imposed its fast in Sha'ban of the second hijri year in the verse: whoever of you witnesses the month let him fast it; the Prophet fasted nine Ramadans. {cite:fiqh-mawsua-kuwaitiyya-noor-v3}
+## Puasa wajib
+Allah mewajibkan puasa dalam Sha'ban, tahun kedua Hijrah, dalam ayat: Siapa pun yang menyaksikan bulan itu harus berpuasa; Nabi berpuasa pada tanggal sembilan Ramadan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3}
 
-## The Qur'an and the Night of Power
-In Ramadan the Qur'an was sent down, and in it is the Night of Power, better than a thousand months, sought in the last ten nights on the prevalent report. {cite:fiqh-mawsua-kuwaitiyya-noor-v3}
+## Al-Qur'an dan Malam Kekuatan
+Pada Ramadan, Al-Qur'an diwahyukan, dan di dalamnya adalah Malam Kekuasaan, lebih baik dari seribu bulan, yang diminta dalam sepuluh malam terakhir sesuai dengan narasi yang berlaku. {cite:fiqh-mawsua-kuwaitiyya-noor-v3}
 
-## The gates of good
-When Ramadan enters, the gates of paradise are opened, the gates of the fire shut and the devils chained; in it are the tarawih prayer, the retreat of the last ten days, and an 'umra equal to a hajj. {cite:fiqh-mawsua-kuwaitiyya-noor-v3}
+## Pintu Kebaikan
+Ketika Ramadan dimulai, gerbang surga dibuka, gerbang api neraka tertutup, dan para iblis dirantai; selama waktu ini, shalat Taraweeh, penghapusan sepuluh hari terakhir, dan Umrah setara dengan Haji. {cite:fiqh-mawsua-kuwaitiyya-noor-v3}

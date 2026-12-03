@@ -2,29 +2,30 @@
 id: concept/qaiqahan
 lang: en
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/qaiqahan.md}
 ---
 
 ## Nature
-A gum of unpleasant taste brought from the land of the Arabs; some claimed that it is sandarus, which is not established; it is also used as a fumigation with myrrh and maya {cite:canon-ibn-sina-print-v1 p.653}
+Permen karet dengan rasa yang tidak mengiritasi dibawa dari tanah Arab; beberapa mengklaim itu adalah Sandarus, tetapi tidak diketahui; juga digunakan sebagai sterilizer untuk mur dan maya {cite:canon-ibn-sina-print-v1 p.653}
 
-## Actions and properties
-It has a slight gluing power {cite:canon-ibn-sina-print-v1 p.653}
+## Kata kerja dan Properti
+Memiliki kekuatan rekat yang sedikit {cite:canon-ibn-sina-print-v1 p.653}
 
-## Cosmetics
-It cleanses the marks of ulcers quickly, and it has a wasting power when drunk with sakanjabin or water {cite:canon-ibn-sina-print-v1 p.653}
+## Ornamen
+Cepat membersihkan bekas tukak dan memiliki kemampuan untuk menurunkan berat badan saat diminum dengan Sakanjapine atau air {cite:canon-ibn-sina-print-v1 p.653}
 
-## Organs of the head
-Nothing equals it in removing toothache and the receding of the gums {cite:canon-ibn-sina-print-v1 p.653}
+## Organ kepala
+Tidak ada yang sebanding dengan menghilangkan sakit gigi dan resesi gusi {cite:canon-ibn-sina-print-v1 p.653}
 
-## Ocular organs
-It clears the sight {cite:canon-ibn-sina-print-v1 p.653}
+## Organ mata
+membersihkan suasana {cite:canon-ibn-sina-print-v1 p.653}
 
-## Respiratory organs
-It benefits asthma with honey water, and wrestlers use it {cite:canon-ibn-sina-print-v1 p.653}
+## Organ jiwa
+Asma bermanfaat dengan air madu dan digunakan oleh pegulat {cite:canon-ibn-sina-print-v1 p.653}
 
-## Digestion and the organs of nourishment
-Drunk with sakanjabin, it greatly wastes the spleen {cite:canon-ibn-sina-print-v1 p.653}
+## Organ makanan
+Mabuk Sakanjabin, karena ini sangat membuang-buang limpa {cite:canon-ibn-sina-print-v1 p.653}
 
 ## Womb, menses, foetus and desire (labelled book listing, held for the founder's ruling)
-The book lists that it brings on the menses with honey water {cite:canon-ibn-sina-print-v1 p.653}
+Buku tersebut menyebutkan bahwa air madu membawa menstruasi {cite:canon-ibn-sina-print-v1 p.653}

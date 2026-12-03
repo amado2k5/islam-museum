@@ -2,20 +2,21 @@
 id: concept/rabbaniyyun
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/rabbaniyyun.md}
 ---
 
-## Summary
-Sha'rawi explains the verse ([[passage/quran-3-79|Al Imran 79]]) which asks people to be rabbaniyyun by teaching and studying the scripture. He reads its corrective turn as answering those who would make people worship someone other than God after he has been given the scripture, wisdom and prophethood {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1563}.
+## Ringkasan
+Al-Shaarawi menjelaskan ayat tersebut ([[passage/quran-3-79|Al Imran 79]]) Memang, manusia harus ilahi dalam apa yang mereka gunakan untuk mengajarkan dan mempelajari Kitab itu, dan telah ditetapkan bahwa koreksi di dalamnya adalah jawaban kepada mereka yang ingin beribadah selain Allah setelah mereka diberikan Kitab, hikmah, dan kenabian. {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1563}.
 
-## The meaning of rabbani
-Sha'rawi says the root r-b-b carries the senses of upbringing, guardianship and care, as in the word for Lord and the word rabbani. Belonging to the Lord means that what a trainer takes from the scripture is ascribed to God and to no one else, so he is rabbani in what he receives {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1564}{cite:tafsir-sharawi-khawatir-scan-vol-2 p.1565}.
+## Makna dari yang ilahi
+Al-Shaarawi mengatakan bahwa akar kata 'r' dan 'ba' menunjukkan pengasuhan, perwalian, dan komitmen, termasuk 'rabb' dan 'rabbani'. Atribusi kepada 'rabb' berarti apa yang diterima pendidik dari kitab tersebut dikaitkan dengan Allah, bukan kepada orang lain, jadi itu adalah 'Rabbani' dalam diambilnya. {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1564}{cite:tafsir-sharawi-khawatir-scan-vol-2 p.1565}.
 
-## Teaching and study
-Sha'rawi distinguishes teaching, meaning receiving the text of the law, from study, meaning the intellectual understanding of the text through mutual exchange. He compares it to threshing wheat so that the useful grain separates from the chaff. Some texts are clear and some admit more than one meaning, so the rabbani needs both {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1565}{cite:tafsir-sharawi-khawatir-scan-vol-2 p.1566}.
+## Pendidikan dan Studi
+Al-Shaarawi membedakan antara pendidikan, yaitu penerimaan teks-teks secara sistematis, dan studi, yang merupakan pemahaman intelektual terhadap teks secara bergantian, sama seperti ia mempelajari gandum dengan tepung, memisahkan yang bermanfaat dari yang dibutuhkan. Beberapa teks sangat tepat, sementara yang lain dapat memiliki banyak makna, sehingga Al-Rabbani membutuhkan keduanya {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1565}{cite:tafsir-sharawi-khawatir-scan-vol-2 p.1566}.
 
-## Honouring the Prophet without worship
-Sha'rawi holds that the one whom God has given scripture, wisdom and prophethood would not tell people to worship him, nor order them to take angels and prophets as lords. He notes that some Muslims wanted to honour the Prophet by prostrating to him, and that the Prophet made clear that prostration is due to God alone; agreeing would have taken them out of Islam {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1566}.
+## Memuliakan Nabi tanpa penyembahan
+Al-Shaarawi menyatakan bahwa siapa pun yang Allah berikan Kitab, hikmah, dan kenabian tidak berkata kepada manusia, 'Sembahlah Aku,' juga tidak memerintahkan malaikat dan nabi untuk dianggap sebagai penguasa. Ia menyebutkan bahwa beberapa Muslim ingin memuliakan Nabi dengan sujud kepadanya, tetapi ia menjelaskan kepada mereka bahwa sujud hanya untuk Tuhan, dan jika ia setuju, itu akan mengusir mereka dari Islam {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1566}.
 
-## Note on this entry
-This is Sha'rawi's reading alone, taken from a scanned copy whose edition is not yet verified, and it is presented under his name. No academic study of veneration of the prophets in early Islam has been added (needs_source). See also [[concept/nabi-and-rasul|Prophet and messenger]] and [[concept/mithaq-al-nabiyyin|The covenant of the prophets]].
+## Catatan di pintu masuk
+Ini adalah bacaan Al-Shaarawi saja, dari fotokopi yang edisinya belum diverifikasi, dan disajikan secara atributif kepadanya. Belum ada penelitian akademis yang ditambahkan tentang sejarah penghormatan kepada para nabi dalam Islam awal. (needs_source). Lihat juga [[concept/nabi-and-rasul|Nabi dan Rasul]]، و [[concept/mithaq-al-nabiyyin|Perjanjian Para Nabi]].

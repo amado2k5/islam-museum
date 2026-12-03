@@ -1,14 +1,14 @@
 ---
 id: concept/natiha
 lang: en
-source_lang: fr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/concept/natiha.md}
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/natiha.md}
 ---
-## Summary
-Natiha is an animal embodied to death by the horns of others. He shares with strangled, beaten, and fallen animals the status of a legally unslaughtered dead carcass, and every gored animal is a carrion but not the other way around. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15761}
+## Ringkasan
+Kita sampai pada seekor hewan yang berinkarnasi hingga mati dengan tanduk orang lain. Dia berbagi dengan hewan yang tercekik, dipukuli, dan jatuh seperti mayat yang secara hukum belum disembelih, dan setiap hewan yang robek adalah mayat, tapi bukan sebaliknya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15761}
 
-## Ruling
-The gored animal is carrion, impure and forbidden to eat according to the verse of Surah Ma'ida. The exception is an animal with an established life and legally slaughtered by cutting the trachea and slaughtering it with a sharp instrument. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15762}
-The carrion is processed entirely under its own entry. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15762}
+## Putusan
+Hewan yang terluka adalah mayat yang tidak murni yang dilarang dimakan menurut ayat-ayat Surah Al-Ma'idah. Pengecualian adalah hewan dengan kehidupan stabil yang secara hukum disembelih dengan memotong trakea dan menyembelihnya menggunakan alat tajam. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15762}
+Bangkai tersebut diproses sepenuhnya di bawah asupannya sendiri. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15762}
 
