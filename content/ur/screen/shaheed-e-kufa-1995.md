@@ -2,10 +2,11 @@
 id: screen/shaheed-e-kufa-1995
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/screen/shaheed-e-kufa-1995.md}
 ---
-## خلاصہ
-«شہیدِ کوفہ» ایک تاریخی ڈرامائی سیریز ہے جو 1995ء میں ایران میں بنی، جسے [[person/davood-mir-bagheri|داؤد میرباقری]] نے ڈائریکٹ کیا۔ اس کے نمایاں اداکاروں میں [[person/dariush-arjmand|داریوش ارجمند]]، [[person/mehdi-fathi|None]]، [[person/behzad-farahani|بہزاد فراہانی]]، [[person/vishka-asayesh|ویشکا آسائش]] اور [[person/jamshid-mashayekhi|جمشید مشایخی]] شامل ہیں۔ داؤد میر باقری کی ایرانی سیریز جو علی بن ابی طالب کے بارے میں ہے، نبی کی طرف سے خلافت کی بیعت سے لے کر کوفہ کے محراب میں ان کی شہادت تک؛ امام کی زندگی پر ایران کی سب سے بڑی پروڈکشن، جو انہیں چہرے کے ساتھ دکھاتی ہے۔ {cite:wikidata} {cite:imdb}
+## جائزہ
+"کوفہ کا شہید" ایک تاریخی ڈرامہ سیریز ہے جو 1995 میں ریلیز ہوئی، ایران میں تیار کی گئی اور ہدایت کاری کی: [[person/davood-mir-bagheri|داوود میرباقری]]. اس میں سب سے نمایاں فنکاروں میں سے ایک [[person/dariush-arjmand|داریئس آرجیمونڈ]], [[person/mehdi-fathi|کچھ نہیں]], [[person/behzad-farahani|بہزاد فرہانی]], [[person/vishka-asayesh|وشکا آسیش]] و [[person/jamshid-mashayekhi|جمشید مشیخی]]. داؤد میرباقری کی ایرانی سیریز علی ابن ابی طالب کے بارے میں، نبی کے عہد خلافت سے لے کر کوفہ کے حرم میں شہادت تک؛ امام کی زندگی پر سب سے بڑا ایرانی تصنیف جو واضح طور پر پیش کی گئی ہے۔ {cite:wikidata} {cite:imdb}
 
 ## سیاق اور استقبال
-یہ کام [[person/ali-ibn-abi-talib|علی بن ابی طالب]]، [[place/medina|مدینہ منورہ]]، [[place/kufa|کوفہ]] اور [[period/rashidun|خلفائے راشدین کا دور]] کو پیش کرتا ہے۔ اور نبی خود کردار کے طور پر نہیں دکھائے گئے۔
+یہ کام اس بات کا موضوع ہے [[person/ali-ibn-abi-talib|علی ابن ابی طالب]], [[place/medina|شہر]], [[place/kufa|کوفہ]]، و [[period/rashidun|درست رہنمائی یافتہ خلیفوں کا دور]]. نبی ذاتی طور پر ظاہر نہیں ہوتا۔

@@ -2,10 +2,11 @@
 id: screen/umar-al-mukhtar-1981
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/screen/umar-al-mukhtar-1981.md}
 ---
-## خلاصہ
-«عمر المختار: صحرا کا شیر» ایک تاریخی ڈرامائی فلم ہے جو 1981ء میں امریکہ اور لیبیا کی پروڈکشن میں بنی، جسے [[person/moustapha-akkad|مصطفیٰ العقاد]] نے ڈائریکٹ کیا۔ اس کے نمایاں اداکاروں میں [[person/anthony-quinn|انتھونی کوئن]]، [[person/oliver-reed|اولیور ریڈ]]، [[person/rod-steiger|راڈ اسٹائیگر]]، [[person/raf-vallone|راف والون]] اور [[person/irene-papas|آئرین پاپاس]] شامل ہیں۔ مصطفیٰ العقاد کی فلم جس میں انتھونی کوئن نے لیبیا کے مجاہد عمر المختار کا کردار ادا کیا ہے، جو اطالوی استعمار کے خلاف ان کی مزاحمت پر ہے؛ اطالوی مہم کی وحشت دکھانے کی وجہ سے اٹلی میں کئی دہائیوں تک اس پر پابندی رہی۔ {cite:wikidata} {cite:imdb}
+## جائزہ
+"صحرا کا شیر" ایک تاریخی ڈرامہ فلم ہے جو 1981 میں ریلیز ہوئی، امریکہ اور لیبیا میں تیار کی گئی، اور اس کی ہدایت کاری [[person/moustapha-akkad|مصطفیٰ عقاد]]. اس میں سب سے نمایاں فنکاروں میں سے ایک [[person/anthony-quinn|انتھونی کوئن]], [[person/oliver-reed|اولیور ریڈ]], [[person/rod-steiger|راڈ اسٹائیگر]], [[person/raf-vallone|راف فالون]] و [[person/irene-papas|آئرین پاپاس]]. مصطفیٰ اکاد کی فلم جس میں انتھونی کوئن نے اداکاری کی، لیبیا کے جنگجو عمر مختار اور اطالوی نوآبادیات کے خلاف اس کی مزاحمت کے بارے میں ہے؛ یہ فلم اٹلی میں دہائیوں تک ممنوع رہی کیونکہ اس نے فاشسٹ مہم کی سفاکیت کو ظاہر کیا۔ {cite:wikidata} {cite:imdb}
 
 ## سیاق اور استقبال
-یہ کام [[person/umar-al-mukhtar|عمر المختار]]، [[place/libya|لیبیا]] اور [[period/colonial-era|نوآبادیاتی دور]] کو پیش کرتا ہے۔ اس کی نمائش اٹلی میں روک دی گئی۔ {cite:wikidata}
+یہ کام اس بات کا موضوع ہے [[person/umar-al-mukhtar|عمر المختار]], [[place/libya|لیبیا]]، و [[period/colonial-era|نوآبادیاتی دور]]. اسے اٹلی میں ممنوع قرار دیا گیا تھا۔ {cite:wikidata}
