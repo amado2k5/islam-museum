@@ -1,0 +1,133 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; }
+    #world-canvas { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; display: block; }
+  </style>
+  <div id="root" data-composition-id="world" data-width="1920" data-height="1080">
+    <canvas id="world-canvas" class="clip" data-start="0" data-duration="64.5" width="1920" height="1080" data-layout-ignore></canvas>
+  </div>
+  <script>
+    (function () {
+      // The ground of the film, and its one drawn idea: a table of rows (0 to 2.1 s) lets go of its grid and becomes a
+      // graph (2.1 s on); a road is traced through it (8.7 s); then the view pulls back and the graph is one of many
+      // (10.4 s on). It is an illustration of the sentence being spoken, not a picture of the museum's data: the
+      // museum's own graph is shown from 18 s on, from its real pages. From 18 s this layer is only the ground, and
+      // from 55.6 s it opens to ivory for the end card.
+      const W = 1920, H = 1080;
+      const cv = document.getElementById("world-canvas"), ctx = cv.getContext("2d");
+      let seed = 1447;
+      const rnd = () => { seed |= 0; seed = (seed + 0x6d2b79f5) | 0; let t = Math.imul(seed ^ (seed >>> 15), 1 | seed); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
+      const clamp = (x) => (x < 0 ? 0 : x > 1 ? 1 : x), io = (x) => (x < 0.5 ? 4 * x * x * x : 1 - (-2 * x + 2) ** 3 / 2), out = (x) => 1 - (1 - x) ** 3;
+
+      // The table: 8 rows of 14 cells on the right of the frame.
+      const ROWS = 8, COLS = 14, N = ROWS * COLS;
+      const gx = new Float32Array(N), gy = new Float32Array(N);
+      for (let i = 0; i < N; i++) { gx[i] = 812 + (i % COLS) * 72; gy[i] = 250 + Math.floor(i / COLS) * 84; }
+      // The graph the same dots become: seven hubs, every other dot tied to one of them, and the hubs tied to each other.
+      const HUBS = [[1010, 360], [1290, 250], [1560, 400], [1180, 560], [1480, 690], [900, 720], [1700, 800]];
+      const HUB_TIES = [[0, 1], [1, 2], [0, 3], [3, 4], [2, 4], [3, 5], [4, 6], [1, 3]];
+      const ROAD = [5, 3, 4, 6]; // the road that is traced: hub to hub
+      const px = new Float32Array(N), py = new Float32Array(N), hub = new Int16Array(N), dl = new Float32Array(N), ph = new Float32Array(N), sz = new Float32Array(N);
+      for (let i = 0; i < N; i++) {
+        const h = i % HUBS.length; hub[i] = h; dl[i] = rnd(); ph[i] = rnd() * 6.283;
+        if (i < HUBS.length) { px[i] = HUBS[h][0]; py[i] = HUBS[h][1]; sz[i] = 26; }
+        else { const a = rnd() * 6.283, r = 58 + rnd() * 128; px[i] = HUBS[h][0] + Math.cos(a) * r; py[i] = HUBS[h][1] + Math.sin(a) * r * 0.86; sz[i] = 9 + rnd() * 9; }
+      }
+      // The other graphs that come into view when the camera pulls back.
+      const FAR = [];
+      for (let c = 0; c < 64; c++) {
+        const a = rnd() * 6.283, d = 520 + rnd() * 2500, cx = 1300 + Math.cos(a) * d * 1.25, cy = 540 + Math.sin(a) * d * 0.8, n = 10 + Math.floor(rnd() * 22);
+        const pts = []; for (let k = 0; k < n; k++) { const b = rnd() * 6.283, r = 40 + rnd() * 150; pts.push([cx + Math.cos(b) * r, cy + Math.sin(b) * r * 0.86, rnd()]); }
+        FAR.push({ cx, cy, pts, gold: rnd() < 0.4 });
+      }
+
+      function ground() {
+        ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.globalAlpha = 1;
+        const g = ctx.createLinearGradient(0, 0, W * 0.36, H); g.addColorStop(0, "#0a2533"); g.addColorStop(1, "#113f4e");
+        ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+      }
+      function draw(t) {
+        ground();
+        if (t >= 55.6) { // the end card's ivory opens from the centre
+          const k = clamp((t - 55.6) / 0.2); ctx.fillStyle = "#f9f8f6";
+          if (k >= 1) ctx.fillRect(0, 0, W, H); else { ctx.beginPath(); ctx.arc(W / 2, H / 2, 1150 * k * k, 0, 6.283); ctx.fill(); }
+          return;
+        }
+        if (t >= 18) return;
+
+        const morph = io(clamp((t - 2.1) / 0.9));           // table to graph
+        const dim = 1 - 0.62 * clamp((t - 4.55) / 0.3);     // the graph steps back behind the type
+        const down = io(clamp((t - 4.55) / 0.5));           // and moves down, clear of the lines of type
+        const pull = io(clamp((t - 10.4) / 2.6));           // the camera pulls back
+        const k = 1 - 0.64 * pull, ox = (1300 - 340 * pull), oy = 540;
+        const X = (x) => (x - 1300) * k + ox + 40 * down * (1 - pull), Y = (y) => (y - 540) * k + oy + 110 * down * (1 - pull);
+
+        // the table's rules, while it is a table
+        if (morph < 1) {
+          ctx.strokeStyle = "#f9f8f6"; ctx.lineWidth = 2;
+          for (let r = 0; r <= ROWS; r++) {
+            const a = clamp((t - 0.05 - r * 0.05) / 0.14) * (1 - morph) * 0.16; if (a <= 0) continue;
+            ctx.globalAlpha = a; ctx.beginPath(); ctx.moveTo(776, 208 + r * 84); ctx.lineTo(1784, 208 + r * 84); ctx.stroke();
+          }
+          // one row at a time is read
+          const row = Math.floor(clamp((t - 0.6) / 1.5) * ROWS);
+          if (t > 0.6 && t < 2.1) { ctx.globalAlpha = 0.1 * (1 - morph); ctx.fillStyle = "#f9f8f6"; ctx.fillRect(776, 208 + Math.min(row, ROWS - 1) * 84, 1008, 84); }
+        }
+        // the far graphs
+        if (pull > 0) {
+          for (const f of FAR) {
+            const cx = X(f.cx), cy = Y(f.cy); if (cx < -200 || cx > W + 200 || cy < -200 || cy > H + 200) continue;
+            ctx.globalAlpha = 0.2 * pull; ctx.strokeStyle = "#e6d5b8"; ctx.lineWidth = 1;
+            ctx.beginPath(); for (const p of f.pts) { ctx.moveTo(cx, cy); ctx.lineTo(X(p[0]), Y(p[1])); } ctx.stroke();
+            ctx.fillStyle = f.gold ? "#c5a059" : "#7fb0c0";
+            for (const p of f.pts) { ctx.globalAlpha = (0.3 + 0.4 * p[2]) * pull; const s = (5 + p[2] * 7) * k * 1.6; ctx.fillRect(X(p[0]) - s / 2, Y(p[1]) - s / 2, s, s); }
+            ctx.globalAlpha = 0.75 * pull; const s = 16 * k * 1.6; ctx.fillRect(cx - s / 2, cy - s / 2, s, s);
+          }
+        }
+        // positions of the dots now
+        const x = new Float32Array(N), y = new Float32Array(N);
+        for (let i = 0; i < N; i++) {
+          const drift = morph * 5, wx = px[i] + Math.sin(t * 0.7 + ph[i]) * drift, wy = py[i] + Math.cos(t * 0.6 + ph[i] * 1.3) * drift;
+          x[i] = X(gx[i] + (wx - gx[i]) * morph); y[i] = Y(gy[i] + (wy - gy[i]) * morph);
+        }
+        // the relationships grow out of each dot towards its hub, then the hubs find each other
+        if (t > 2.3) {
+          ctx.strokeStyle = "#e6d5b8"; ctx.lineWidth = 1.6 * (0.6 + 0.4 * k);
+          for (let i = HUBS.length; i < N; i++) {
+            const e = out(clamp((t - 2.3 - dl[i] * 0.55) / 0.45)); if (e <= 0) continue;
+            const h = hub[i]; ctx.globalAlpha = 0.42 * dim; ctx.beginPath(); ctx.moveTo(x[i], y[i]); ctx.lineTo(x[i] + (x[h] - x[i]) * e, y[i] + (y[h] - y[i]) * e); ctx.stroke();
+          }
+          ctx.lineWidth = 3 * (0.6 + 0.4 * k);
+          HUB_TIES.forEach(([a, b], n) => { const e = out(clamp((t - 2.75 - n * 0.06) / 0.4)); if (e <= 0) return; ctx.globalAlpha = 0.6 * dim; ctx.beginPath(); ctx.moveTo(x[a], y[a]); ctx.lineTo(x[a] + (x[b] - x[a]) * e, y[a] + (y[b] - y[a]) * e); ctx.stroke(); });
+        }
+        // the road, traced hub by hub while "facts they can trace" is said
+        const onRoad = new Set();
+        if (t >= 8.68 && t < 10.2) {
+          ctx.strokeStyle = "#c5a059"; ctx.lineWidth = 7; ctx.globalAlpha = 0.95; ctx.lineCap = "round";
+          for (let n = 0; n < ROAD.length - 1; n++) {
+            const e = out(clamp((t - 8.68 - n * 0.24) / 0.24)); if (e <= 0) break;
+            const a = ROAD[n], b = ROAD[n + 1]; onRoad.add(a); if (e > 0.95) onRoad.add(b);
+            ctx.beginPath(); ctx.moveTo(x[a], y[a]); ctx.lineTo(x[a] + (x[b] - x[a]) * e, y[a] + (y[b] - y[a]) * e); ctx.stroke();
+          }
+          ctx.lineCap = "butt";
+        }
+        // the dots: cells of the table first, then records of the graph (hubs gold and larger)
+        for (let i = 0; i < N; i++) {
+          const r = Math.floor(i / COLS), born = clamp((t - 0.05 - r * 0.05 - (i % COLS) * 0.006) / 0.12); if (born <= 0) continue;
+          const isHub = i < HUBS.length, road = onRoad.has(i);
+          const s = ((isHub ? 12 + (sz[i] - 12) * morph : 12 + (sz[i] - 12) * morph) * (road ? 1.5 : 1)) * (0.55 + 0.45 * k);
+          ctx.globalAlpha = born * (road ? 1 : (isHub ? 0.95 : 0.72) * (morph < 1 ? 0.5 + 0.5 * morph : 1) * dim + (morph < 1 ? 0.25 * (1 - morph) : 0));
+          ctx.fillStyle = road || (isHub && morph > 0.5) ? "#c5a059" : i % 3 === 0 && morph > 0.5 ? "#7fb0c0" : "#f9f8f6";
+          ctx.fillRect(x[i] - s / 2, y[i] - s / 2, s, s);
+        }
+        ctx.globalAlpha = 1;
+      }
+      const state = { t: 0 };
+      const tl = gsap.timeline({ paused: true });
+      tl.to(state, { t: 64.5, duration: 64.5, ease: "none", onUpdate: () => draw(state.t) }, 0);
+      draw(0);
+      window.__timelines = window.__timelines || {};
+      window.__timelines["world"] = tl;
+    })();
+  </script>
+</template>

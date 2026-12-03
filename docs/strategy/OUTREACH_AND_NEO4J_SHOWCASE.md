@@ -166,39 +166,72 @@ in the film with its source. The finished file is not in git. As first rendered 
 from a local build of the same code against a local mirror of the same graph, and its end card says so; re-capture
 it from the live site before posting (`README.md` there gives the command).
 
+A second film, `marketing/neo4j-film/` (64.5 seconds, narrated, made with HyperFrames in the manner of the
+build-speed film), was added the same day at the founder's request: it opens on what Neo4j is and why a graph matters
+to people and to AI agents, then shows the views from their real pages, the 3D view first. It too was recorded from a
+local build and says so on its end card; its README lists every claim with its source. Its voice is a local synthetic
+one that was transcribed back, not listened to.
+
 ## 7. Drafts
 
 Drafts, not sent. Each is cut from section 2. Re-read every figure on the day.
 
 ### 7.1 LinkedIn post, to go with the film
 
+Rewritten on 3 December 2026 at the founder's request for a livelier post. **It says "live": it is for the day every
+line of section 1's gate that concerns the addresses is ticked, not before.** Read the two graph counts again from
+`/v1/graph/health` on that day; a sync will have raised them. The counts by kind are those of the graph as loaded on
+3 December (`/v1/graph/shape`: 12,253 people, 5,794 buildings, 5,671 events, 5,081 concepts, 4,004 places, 4,219
+works, 78 relation types in use), each rounded down.
+
 ```text
-Fourteen centuries of scholarship are online. Mostly as separate pages.
+Fourteen centuries of Islamic history are now one graph you can query.
 
-Who taught whom, who answered whom, which city a book was written in: the connections are in the sources, but you
-have to already know them to find them.
+islam.museum's knowledge graph is live on Neo4j as a public graph service: 93,517 nodes and 130,565 relationships. More than 12,000 people, 5,700 buildings, 5,600 events, 5,000 concepts, 4,000 places and 4,000 works, joined by 78 kinds of relationship.
 
-islam.museum is an open, free museum of Islam, published from a knowledge graph kept in git. This week that graph got
-a second door: The Living Archive.
+Free. Open source. No sign-up, no API key.
 
-• Pick two scholars and ask how they are connected. You get the road, step by step, with the source behind each record.
-• Slide through the Hijri centuries and watch the network change.
-• Where scholars disagreed, each position is shown with who held it and where it is written. The museum gives no verdict.
-• Seven interface languages; Arabic and Urdu read right to left.
-• AI agents can ask the same graph through six MCP tools, and get the sources back with the answer.
+The connections were always in the sources. You had to already know them to find them. Now you can ask:
 
-How it is built: git stays the single source of truth. A script projects the graph into Neo4j AuraDB (93,517 nodes,
-130,565 relationships, on the Free tier). A read-only Cloudflare Worker runs fixed queries against it. No AI model
-runs in the service, and every page of the museum still works without it.
+🔎 How are two scholars connected? You get the road, step by step, with the sources behind each record.
+🧭 What surrounds this person, this book, this city? Walk outward: teacher → book → city → dynasty.
+⚖️ Where did scholars disagree? Each position, who held it, where it is written. The museum gives no verdict.
+🌌 What does it look like? Turn a neighbourhood in 3D, lay a scholar's teachers and students along the Hijri centuries, or see the 1,000 best-connected records at once.
+🤖 Building an AI agent? Six MCP tools over plain HTTP. Every answer comes back with its sources.
 
-What it is not: finished, or an authority. The records were drafted by AI agents under my direction from sources each
-record names, and about three in four are drafts no human editor has read yet. The teacher-student network is thin
-(689 links so far). The site says all of this on the page.
+How it is built:
+• The graph lives in git as open data. Git is the single source of truth.
+• One script projects it into Neo4j AuraDB. It fits on the Free tier.
+• A read-only Cloudflare Worker runs fixed Cypher queries in front of it. No AI model runs anywhere in the service.
+• On top: a research workbench in seven languages, right to left in Arabic and Urdu.
 
-Data CC0, prose CC BY-SA 4.0, code MIT. Links in the comments.
+Build on it:
+• REST endpoints for search, neighbourhoods, paths, lineages and positions.
+• Export any view as GraphML, JSON-LD, CSV or BibTeX, or open it in Gephi Lite with one click.
+• Clone the repository and load the same graph into your own Neo4j with Docker.
+• Data CC0. Code MIT. Articles CC BY-SA 4.0.
+
+How it compares: the open graphs I found in this field go deep on one corpus, mostly hadith chains or the Qur'an with one commentary, and come as downloads, SPARQL forms or local installs. On chains of transmission they are far deeper than we are. What I did not find is one openly licensed graph that joins scholars to their books, cities, dynasties and debates, with a hosted API, MCP tools and a reader's interface in seven languages. That is what this is.
+
+What it is not: finished, or an authority. The records were drafted by AI agents under my direction, from sources each record names, and about three in four are drafts no human editor has read yet. Every page says so. The newest views are in Arabic and English so far.
+
+Explore it. Break it. Build on it. Links in the first comment.
+
+#Neo4j #KnowledgeGraph #GraphDatabase #MCP #OpenSource #OpenData #DigitalHumanities #IslamicHistory
 ```
 
-First comment: the workbench address, the repository, `docs/developers/MULTI_HOP_API_AND_MCP_GUIDE.md`.
+First comment:
+
+```text
+Workbench: https://islam.museum/en/graph/workbench/
+Views of the graph: https://islam.museum/en/graph/views/
+API: https://api.islam.museum/v1/graph/
+Code and data: https://github.com/amado2k5/islam-museum
+Developer guide: https://github.com/amado2k5/islam-museum/blob/main/docs/developers/MULTI_HOP_API_AND_MCP_GUIDE.md
+```
+
+It does not say "first" (an earlier project shipped MCP tools for Islamic sources) and gives no speed (none has been
+measured at the edge). "It fits on the Free tier" is 93,517 of 200,000 nodes and 130,565 of 400,000 relationships.
 
 ### 7.2 Post for the Neo4j community forum
 
