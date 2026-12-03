@@ -2,31 +2,31 @@
 id: concept/minor-sins-saghair
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/concept/minor-sins-saghair.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/minor-sins-saghair.md}
 ---
-## Définition et termes associés
-Dans les différentes définitions des érudits, un petit péché est celui qui ne se termine pas par une malédiction, une colère ou un feu ; un péché situé entre la limite terrestre et la limite surnaturelle ; un péché sans peine dans ce monde ni menace dans le prochain ; ou un péché que la loi déteste avec une interdiction moindre. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.10379}
-Un péché grave est ce qui est purement illégal et entraîne une punition pure par un texte décisif ; une autre opinion est qu'il est ce qui entraîne une sanction légale ou est menacé par le Feu, une malédiction ou une colère, ce qui est la meilleure interprétation. Le Lamam est une approche proche du péché ; certains disent que ce sont les péchés mineurs, ou le fait de commettre un péché mineur une fois sans le répéter. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.10380}
+## Définitions et termes associés
+Les péchés mineurs selon la définition des érudits : ceux qui ne sont pas scellés par des malédictions, de la colère, du feu, ou quoi que ce soit en dessous des limites de ce monde et de l'au-delà, ou ce qui n'a pas de limites dans ce monde et sans avertissement dans l'au-delà, ou ce que je déteste à cause de l'interdiction. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.10379}
+Le grand est quelque chose de totalement interdit, où la punition pure est établie dans un texte clair. On dit aussi que la punition contenant ou menacée de feu, de jurons ou de colère est la vision la plus courante. « Lamm » désigne le péché lui-même, et on dit aussi qu'il désigne un petit acte ou un petit acte une fois puis ne le répéte pas. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.10380}
 
-## Division des péchés
-La plupart des premiers érudits et juristes soutiennent que les péchés se divisent en graves et mineurs, et que les péchés mineurs sont pardonnés lorsque les graves sont évités. Ils citent le Coran, al-Nisa' (4:31), et la proverbe selon lequel les cinq prières et le vendredi du vendredi et du Ramadan au Ramadan sont des expiations de ce qui les sépare lorsque les péchés graves sont évités. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.10380}
-D'autres disent que tous les péchés sont graves, et seuls certains sont considérés mineurs par rapport aux plus grands : coucher avec une femme étrangère est grave comparé à un simple regard, et mineur comparé à la fornication. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.10380}
+## Répartition des péchés
+La plupart des érudits Salaf et la majorité des juristes considèrent que les péchés sont divisés en grands et mineurs, et que les petits péchés sont pardonnés en évitant les grands péchés. Ils citent les paroles d'Allah dans la sourate An-Nisa (31) et le hadith concernant les cinq prières quotidiennes et l'expiation des péchés tant que les grands péchés sont évités. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.10380}
+D'autres affirment que tous les péchés sont majeurs, et certains sont qualifiés de mineurs en plus des plus grands : par exemple, les relations sexuelles avec des femmes non-mahram sont significatives en termes de regard, et mineures en lien avec l'infidélité. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.10380}
 
-## Exemples de péchés mineurs
-Certains chercheurs citent parmi les petits péchés un regard interdit, un baiser, un geste de flirt, et le toucher d'une femme étrangère ; abandonner un musulman pendant plus de trois jours ; beaucoup de querelles à moins que les droits de la loi soient pris en compte ; inspecter les maisons des gens ; s'asseoir parmi les méchants pour leur tenir compagnie ; et parler de merveille, sauf envers les érudits et porteurs du Coran. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.10381}
+## Exemples de cas mineurs
+Certains chercheurs mentionnent des actions mineures telles que l'interdiction de fixer, d'embrasser, de clinner de l'œil, de toucher des non-mahram, de s'abstenir de voir les musulmans pendant plus de trois jours, et de disputer fréquemment si les droits de la charia ne sont pas respectés, de veiller sur les maisons des autres, de s'asseoir parmi des personnes immorales pour assurer la sécurité, et les insultes s'adressent à ceux qui ne sont pas les érudits et porteurs du Coran. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.10381}
 
-## Qu'est-ce qui rend un péché mineur grave
-Un petit péché devient grave par la persévérance et l'habitude, par le traitement du péché à la légère, ou par le bonheur d'en faire et le vanter, en considérant la capacité à le faire comme une bénédiction, et en oubliant qu'il est la cause de la misère. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.10381}
+## Ce que le petit honore
+Les jeunes enfants peuvent grandir et devenir grands en les forçant et en persévérant, ou en sous-estimant la culpabilité, ou en se réjouissant du petit et en se vantant, en considérant le fait de la maîtriser comme une bénédiction, et en ignorant que c'est la cause de la souffrance. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.10381}
 
-## Le point de vue de l'orateur : péchés majeurs et mineurs (Sharh Ketab al-Fawaed, épisode 1)
-Le cheikh divise les péchés en grands et mineurs, et nomme les grands péchés des yeux, du cœur, des parties intimes et du ventre (selon sa vision) {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep01 01:21:30}.
-Le cheikh dit qu'il ne faut pas regarder la petitesse d'un péché, mais la grandeur de Celui qui est désobéi (sa vision) {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep01 01:22:00} {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep01 01:22:30}.
-Il dit qu'aucun péché mineur ne reste mineur lorsqu'il est persévéré, et qu'aucun péché majeur n'échappe au pardon de Dieu lorsqu'il est suivi d'une recherche de pardon (selon lui) (needs_source: the wording in the transcript is garbled and needs checking against the recording) {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep01 01:29:30}.
+## L'opinion du cheikh Omar Abdul Kafi sur les péchés mineurs et majeurs (Explication du livre Fawa'id, volume 1)
+Le cheikh Al-Masi divise les péchés en deux catégories : les grands péchés et les petits péchés, mentionnant les grands péchés des yeux, les grands péchés du cœur, les grands péchés personnels et les grands péchés de l'estomac (selon lui) {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep01 01:21:30}.
+Le cheikh disait qu'une personne ne voit pas la petitesse des péchés, mais plutôt la grandeur de ceux qui désobéissent (leur opinion). {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep01 01:22:00} {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep01 01:22:30}.
+Le cheikh a dit que les petites choses ne resteront pas petites si elles persistent, et que les grandes choses n'empêchent pas le pardon lorsqu'on le cherche à lui (selon lui) ⁦(needs_source: الصياغة في النص مضطربة وتحتاج إلى مراجعة مع التسجيل)⁩ {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep01 01:29:30}.
 
 ## Extrait de la série de conférences du cheikh Omar Abdelkafy Al Dinu Al Qayem
 
-Le cheikh dit qu'un petit péché devient grand lorsqu'on persiste dans celui-ci {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep01 00:45:30}. Il dit que les érudits divisent les péchés en petits et majeurs, et que les petits défauts (lamam) sont plus légers que les grands péchés {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep13 00:05:00}. Il transmet un dicton selon lequel il n'y a pas de petit péché avec la persévérance {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep13 00:07:00}.
+Le cheikh a dit que les petits péchés deviennent grands avec la persévérance en eux {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep01 00:45:30}. Il a dit que les érudits divisent les petits péchés en grands péchés, et que le péché est inférieur aux grands péchés {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep13 00:05:00}. Il a cité le dicton selon lequel la persévérance n'est pas une mince affaire {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep13 00:07:00}.
 
-## Extrait du programme al-Munjiyat d'Omar Abdelkafy
-Omar Abdelkafy dit qu'un petit péché ne reste pas mineur lorsque le serviteur persiste dans celui-ci, {cite:assabile-omar-abdelkafy al-manjeyat/ep01 00:07:00} et illustre les péchés mineurs par une comparaison de ceux d'al-Ghazali : des gouttes d'eau tombant sur la pierre, dont aucune ne le marque seule, mais qui le marque par leur succession ; et il dit que les péchés, une fois rassemblés, voilent le cœur de son Seigneur. {cite:assabile-omar-abdelkafy al-manjeyat/ep02 00:05:30} {cite:assabile-omar-abdelkafy al-manjeyat/ep02 00:06:00} {cite:assabile-omar-abdelkafy al-manjeyat/ep02 00:06:30} {cite:assabile-omar-abdelkafy al-manjeyat/ep02 00:07:30}
+## Extrait du programme Al-Manjiyat (Omar Abdelkafi)
+Omar Abdul Kafi a déclaré que les petits ne resteront pas petits si l'esclave insiste, {cite:assabile-omar-abdelkafy al-manjeyat/ep01 00:07:00} Il comparait de petites gouttes d'eau à des pierres, donc rien n'a d'effet, mais cela a un effet, et lorsqu'il s'accumule, le péché bloque le cœur de son Seigneur. {cite:assabile-omar-abdelkafy al-manjeyat/ep02 00:05:30} {cite:assabile-omar-abdelkafy al-manjeyat/ep02 00:06:00} {cite:assabile-omar-abdelkafy al-manjeyat/ep02 00:06:30} {cite:assabile-omar-abdelkafy al-manjeyat/ep02 00:07:30}

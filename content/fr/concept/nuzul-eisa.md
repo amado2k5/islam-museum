@@ -2,8 +2,8 @@
 id: concept/nuzul-eisa
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/concept/nuzul-eisa.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/nuzul-eisa.md}
 ---
 ## Résumé
-La descente de Jésus, fils de Marie, dans les derniers jours, est un signe majeur prédit par le Prophète : il descend près du minaret blanc sur le côté est de Damas, brise la croix, tue le cochon, tue le Dajjal à la porte de Ludd, juge le peuple avec justice, et conduit ou suit le Mahdi dans la prière. Les rapports disent qu'il sort le peuple des épreuves du Dajjal ainsi que de Gog et de Magog.
+La descente de Jésus, fils de Marie, à la fin des temps Parmi les grands signes préditus par le Prophète : Il descendra à Safa, brisera la croix, tuera les cochons, tuera l'Antéchrist, jugera parmi les gens avec justice, et poussera certains à le suivre et à ceux qui ne le suivent pas, prier derrière lui ou le suivre, et vaincre Gog et Magog. Le Prophète a dit que Jésus serait un prophète pour le peuple de Dieu, le Mahdi qui L'appelle. Il est mentionné que la descente de Jésus se produirait en temps d'épreuve, faisant de lui l'un des plus grands à repousser le mal de l'Antéchrist et les épreuves qu'il a accomplies. {cite:sahih-muslim} {cite:sunan-abi-dawud} {cite:jami-al-tirmidhi}

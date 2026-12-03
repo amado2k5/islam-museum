@@ -2,15 +2,15 @@
 id: concept/mafhum
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
 status: draft
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/concept/mafhum.md}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/mafhum.md}
 ---
 ## Résumé
-Dans l'usage de la théorie juridique, le sens implicite (mafhum) est ce qu'une formulation indique sans être au lieu où elle est prononcée : une décision concernant quelque chose non mentionné, ou un état de celui-ci. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14843}
+En théorie juridique, le sens implicite (mafumum) est ce qui est entendu dans la formulation sans être au lieu où il est prononcé : une décision concernant quelque chose non mentionné, ou son état. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14843}
 
-## Accord (mafhum al-muwafaqa)
-C'est une implication qui concorde avec la décision orale, et qui est acceptée par consensus. On l'appelle une implication plus forte (fahwa al-khitab) lorsqu'elle s'applique plus fermement, et une implication égale (lahn al-khitab) lorsqu'elle s'applique de manière égale. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14843} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14844}
+## Convention (Comprendre la réconciliation)
+C'est un indice qui s'aligne avec le jugement prononcé et accepté à l'unanimité. On appelle cela le sens plus fort (substance du discours) lorsqu'il est appliqué plus fortement, et le même sens (pour eux) s'applique également. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14843} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14844}
 
-## Contrariété (mafhum al-mukhalafa)
-Cela donne le jugement inverse à ce qui n'est pas dit, et on l'appelle aussi l'indication du discours. La plupart des juristes l'acceptent, sauf pour l'implication d'un nom seul, ce que certains acceptent. La plupart des Hanafis la rejettent uniquement dans le discours du Législateur. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14844}
+## Opposition (concept de califat)
+Cela donne une décision contraire à ce qui n'est pas prononcé, et est également appelé une référence au discours. La plupart des juristes l'acceptent sauf en nom, ce qui est accepté par certains. La plupart des hanafites ne la rejettent que dans les mots de la charia. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14844}

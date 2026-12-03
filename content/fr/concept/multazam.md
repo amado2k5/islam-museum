@@ -2,18 +2,20 @@
 id: concept/multazam
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-status: draft
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/concept/multazam.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/multazam.md}
 ---
-## Résumé
-Al-Multazam est le tronçon entre le coin de la Pierre Noire et la porte de la Kaaba, d'environ quatre coudées de large, nommé d'après son entourage. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14995}
+## Définition
+Al-Mulatizam est le terme passif pour « tazmiz », qui signifie l'embrasser, situé entre le coin contenant la Pierre Noire et la porte de la Ka'bah à l'intérieur des murs de la Maison, large de quatre coudées. Ce nom fut pris parce que les gens l'ont adopté. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14995}
 
-## Décision
-Il est recommandé de l'adopter après la circumambulation d'adieu, suivant la pratique du Prophète. Les Hanafi et les Malikis considèrent qu'il est recommandé après la circumambulation d'arrivée ; les Shafi'is l'affirment généralement après la circumambulation. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14995}
+## Décisions obligatoires
+Il est recommandé que ceux qui pratiquent le Ta'if accomplissent le Ta'if Farewell suivent la pratique du Prophète. Les Hanafi et Maliki recommandent explicitement cela après l'arrivée du Tawaf, et les Shafi'i le recommandent généralement après le Tawaf. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14995}
 
-## Comment et quoi dire
-Le pèlerin presse sa poitrine, son visage et sa joue droite contre le mur, écarte les bras et les paumes, tient le rideau et fait une supplication humble, demandant le bien de ce monde et du prochain. S'il ne peut atteindre le rideau, il pose ses mains sur le mur. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14996}
+## Comment le faire et prier pour cela
+Une personne engagée presse sa poitrine et son visage contre le mur de la maison, pose sa joue droite dessus, ouvre ses mains et ses mains, et s'accroche humblement au rideau de la Ka'bah. Ils prient pour tout le bien qu'ils désirent dans ce monde et dans l'au-delà, et s'ils n'atteignent pas le rideau, ils posent leurs mains sur le mur. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14996}
 
-## Quand
-Les Malikis, les Hanbali et, dans une vision plus saine, les Hanafis recommandent de s'y rendre après les deux rak'as de la circumambulation et avant de partir vers Safa. Les Shafi'is le recommandent avant la prière, ce qui est aussi une seconde vision hanafite. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14996} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14997}
+## Son époque
+Selon Maliki, Hanbali et Hanafi, selon la vision la plus juste, il est recommandé de venir après deux unités de Tawaf avant de se rendre à Safa. Shafi'i a dit qu'il est recommandé de prier avant la prière, ce qui, selon Hanafi, est la seconde opinion. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14996} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14997}
+
+## Dans l'Encyclopédie du contenu islamique
+Cette carte définit « multazam » comme l'endroit entre le coin où se trouve la Pierre Noire et la porte de la Ka'bah, et sa largeur est estimée à quatre coudées de haut. Cette carte représente l'engagement comme quelqu'un qui presse sa poitrine et son visage contre le mur de la maison, pose sa joue droite dessus, ouvre ses mains et ses mains, et prie pour la vie mondaine et au-delà. Dans cette langue, il est mentionné que « al-muttazam » est un besoin inventé et nommé ainsi parce que les gens l'acceptent {cite:islamenc 105/1688}.

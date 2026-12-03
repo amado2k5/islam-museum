@@ -2,33 +2,33 @@
 id: concept/miri
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/concept/miri.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/miri.md}
 ---
 
 ## Tempérament
-Chaud et sec jusqu'au troisième degré. Ibn Masawayh a dit : le type du poisson est moins chaud et moins sec que le type de l'orge ; l'auteur ajoute qu'il ne le croit pas {cite:canon-ibn-sina-print-v1 p.573}.
+chaud et sec jusqu'au troisième degré. Ibn Maswih a dit : Ce type de poisson est moins chaud et moins sec que celui à l'orge ; l'auteur ajoute qu'il ne croit pas {cite:canon-ibn-sina-print-v1 p.573}.
 
-## Actions et propriétés
-Il purifie les humeurs épaisses, adoucit et sèche, et présente de l'astringence et un dégagement du mucus {cite:canon-ibn-sina-print-v1 p.573}.
+## Verbes et propriétés
+Cette huile nettoie les mélanges épais, ramollit et sèche, contient des astringents et des nettoyants pour le mucus {cite:canon-ibn-sina-print-v1 p.573}.
 
-## Usages cosmétiques
-Ça adoucit l'haleine {cite:canon-ibn-sina-print-v1 p.574}.
+## Ornements
+rendre l'âme plus douce {cite:canon-ibn-sina-print-v1 p.574}.
 
 ## Plaies et ulcères
-Bon pour les ulcères putrides ; le type fabriqué à base de poisson et de viandes salées, dit-on, empêche la propagation de l'ulcère malin {cite:canon-ibn-sina-print-v1 p.574}.
+Bénéfique pour les ulcères pourris ; des types fabriqués à base de poisson et de viande salée, réputés pour stopper la propagation des ulcères malins {cite:canon-ibn-sina-print-v1 p.574}.
 
 ## Articulations
-Utile pour la douleur de la hanche et pour la sciatique {cite:canon-ibn-sina-print-v1 p.574}.
+Utile pour les douleurs de hanche et la sciatique {cite:canon-ibn-sina-print-v1 p.574}.
 
-## Yeux
-Il est appliqué sous forme de kohl au début de la variole et empêche les pustules d'être éloignées de l'œil {cite:canon-ibn-sina-print-v1 p.574}.
+## Organes oculaires
+Appliquez-le comme eyeliner au début de la varicelle et empêchez l'acné d'atteindre les yeux. {cite:canon-ibn-sina-print-v1 p.574}.
 
-## Digestion et organes de nutrition
-Il aide à hydrater l'estomac et élimine l'humidité des viscères {cite:canon-ibn-sina-print-v1 p.574}.
+## Organes d'alimentation
+Aide à hydrater l'estomac et à éliminer l'humidité des intestins {cite:canon-ibn-sina-print-v1 p.574}.
 
 ## Organes excréteurs
-Il aide à traiter les coliques et entre dans ses remèdes ainsi que dans les lavements qui nettoient les ulcères d'abrasion en particulier {cite:canon-ibn-sina-print-v1 p.574}.
+Ce médicament aide à traiter les coliques et est inclus dans son traitement, et la rate anale nettoie spécifiquement les ulcères des égratignures {cite:canon-ibn-sina-print-v1 p.574}.
 
-## Poisons et morsures
-On dit qu'elle aide à la morsure d'un chien enragé {cite:canon-ibn-sina-print-v1 p.574}.
+## toxine
+On dit qu'elle aide à gérer les morsures de chien enragé. {cite:canon-ibn-sina-print-v1 p.574}.

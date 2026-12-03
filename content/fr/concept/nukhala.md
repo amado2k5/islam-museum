@@ -2,27 +2,27 @@
 id: concept/nukhala
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/concept/nukhala.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/nukhala.md}
 ---
 
 ## Tempérament
-Chaud et sec au premier degré {cite:canon-ibn-sina-print-v1 p.578}.
+Première classe chaud et sec {cite:canon-ibn-sina-print-v1 p.578}.
 
-## Actions et propriétés
-Il présente beaucoup de nettoyage, d'adoucissement et de purification, bien qu'il n'atteigne pas la vesce amère, et dissout les vents et le mucus {cite:canon-ibn-sina-print-v1 p.578}.
+## Verbes et propriétés
+Il présente beaucoup de purification, de tendresse et de purification, bien qu'il n'atteigne pas le fiquelet amer, et dissout le vent et le mucus. {cite:canon-ibn-sina-print-v1 p.578}.
 
 ## Gonflements et pustules
-Avec un vinaigre fort au début d'un gonflement chaud ; humidifié avec du vin, il constitue un cataplasme pour les gonflements chauds du sein, et il disperse les gonflements de mucus et de vent {cite:canon-ibn-sina-print-v1 p.578}.
+Avec un vinaigre fort au début du gonflement chaud ; humidifié avec du vin comme remède contre le gonflement thoracique, la dispersion du mucus, et le gonflement du vent {cite:canon-ibn-sina-print-v1 p.578}.
 
 ## Plaies et ulcères
-Avec du vinaigre fort sur l'ulcération de la croûte, appliqué sous forme de cataplasme tiède {cite:canon-ibn-sina-print-v1 p.578}.
+Appliquez un vinaigre fort sur les plaies de pellicules sous forme de compresse tiède {cite:canon-ibn-sina-print-v1 p.578}.
 
 ## Poitrine et respiration
-Elle ramollit la poitrine par son nettoyage, notamment en une bouillie d'eau avec du sucre et de l'huile d'amande, et humidifiée avec du vin, elle aide à l'enflure du sein {cite:canon-ibn-sina-print-v1 p.578}.
+Il adoucit la poitrine en la nettoyant, surtout lorsqu'elle est nichée avec de l'eau mêlée au sucre et à l'huile d'amande, et lorsqu'elle est humidifiée au vin, aide à réduire les ballonnements mammaires. {cite:canon-ibn-sina-print-v1 p.578}.
 
 ## Organes excréteurs
-Il agite les intestins pour expulser ce qu'il y a dedans, et sa bouillie, une fois sirotée, détend le ventre {cite:canon-ibn-sina-print-v1 p.578}.
+La bouillie déplace les intestins pour expulser le contenu gastrique, et lorsqu'elle est bue, elle détend l'estomac. {cite:canon-ibn-sina-print-v1 p.578}.
 
-## Poisons et morsures
-En tant que cataplasme, elle aide à soulager la piqûre du scorpion et de la vipère {cite:canon-ibn-sina-print-v1 p.578}.
+## toxine
+En tant que substance qui aide à réduire les piqûres de scorpion et de serpent {cite:canon-ibn-sina-print-v1 p.578}.

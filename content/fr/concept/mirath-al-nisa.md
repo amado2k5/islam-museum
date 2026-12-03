@@ -2,20 +2,20 @@
 id: concept/mirath-al-nisa
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/concept/mirath-al-nisa.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/mirath-al-nisa.md}
 ---
 ## Résumé
-Al-Sha'rawi dit que le verset « il n'est pas légal pour vous d'hériter des femmes contre leur volonté » met fin à la pratique préislamique de refuser l'héritage aux femmes et de l'hériter par la force. {cite:tafsir-sharawi-khawatir-scan-vol-2 p. 2077}
+Al-Shaarawi mentionne que le verset « Il n'est pas légal pour toi d'hériter d'une femme sans testament » invalide les coutumes préislamiques qui empêchaient les femmes d'hériter et d'en hériter sans contrainte. {cite:tafsir-sharawi-khawatir-scan-vol-2 p. 2077}
 
-## La coutume préislamique
-Il affirme que les Arabes ont refusé aux femmes l'héritage et l'ont refusé à quiconque n'avait pas participé à la défense de la tribu, et que l'islam a accordé à ce groupe faible son droit en parts fixes. {cite:tafsir-sharawi-khawatir-scan-vol-2 p. 2046} {cite:tafsir-sharawi-khawatir-scan-vol-2 p. 2047}
+## Habitudes de l'Âge de l'Ignorance
+Al-Shaarawi mentionne que, par le passé, les Arabes empêchaient les femmes d'hériter et empêchaient celles qui ne participaient pas à la défense de la tribu, si bien que l'islam accordait une part équitable à ce groupe vulnérable avec une certaine part. {cite:tafsir-sharawi-khawatir-scan-vol-2 p. 2046}{cite:tafsir-sharawi-khawatir-scan-vol-2 p. 2047}
 
-## Femmes libres et femmes esclaves
-Il soutient que « femmes » dans le verset désigne les femmes libres, parce que les femmes esclaves étaient traitées comme possédées, et que les femmes esclaves relèvent d'un jugement différent. {cite:tafsir-sharawi-khawatir-scan-vol-2 p. 2077} {cite:tafsir-sharawi-khawatir-scan-vol-2 p. 2078}
+## Filles et garçons
+Al-Shaarawi pense que le terme « femme » dans ce verset fait référence aux femmes libres, car les femmes esclaves sont considérées comme des propriétaires de la main droite, et les femmes esclaves sont incluses dans l'héritage selon des règles différentes. {cite:tafsir-sharawi-khawatir-scan-vol-2 p. 2077}{cite:tafsir-sharawi-khawatir-scan-vol-2 p. 2078}
 
-## Non vérifié ici
-Aucune lecture académique des coutumes d'héritage pré-islamiques n'est exposée dans ces pages ; une référence est nécessaire provenant d'une source nommée (needs_source).
+## Ce qui n'est pas montré ici
+Il n'existe pas d'avis académique sur les coutumes héritées antérieures à l'islam présentés sur cette page ; cela nécessite des références spécifiques (needs_source).
 
-## Dans les leçons de Yusuf al-Qaradawi Ta'ammulat Qur'aniyya
-[[person/yusuf-al-qaradawi|Yusuf al-Qaradawi]] dit qu'avant l'islam, une femme était héritée plutôt que héritière, et que parmi les Arabes l'héritage allait à ceux qui montaient à cheval et portaient des armes, jusqu'à ce que l'islam fixe une part pour les femmes ([[passage/quran-4-19|al-Nisa' 19]]). {cite:assabile-yusuf-al-qaradawi taamolat-qurania-1/ep03 00:05:00} {cite:assabile-yusuf-al-qaradawi taamolat-qurania-1/ep03 00:05:30} Il dit que le Coran détaille l'héritage en trois versets car c'est une question qui ne change pas avec le temps et le lieu ([[passage/quran-4-11|al-Nisa' 11]]). {cite:assabile-yusuf-al-qaradawi taamolat-qurania-1/ep03 00:06:00} {cite:assabile-yusuf-al-qaradawi taamolat-qurania-2/ep04 00:05:30} {cite:assabile-yusuf-al-qaradawi taamolat-qurania-2/ep04 00:06:00} Avec un exemple réalisé d'un domaine au Qatar, il soutient que la part plus importante d'un fils est compensée par la dot et les cadeaux qu'il paie et que reçoit sa sœur, donc il ne voit aucune faveur envers les hommes, et il rejette les appels à abolir cette règle au motif que la famille élargie a disparu. {cite:assabile-yusuf-al-qaradawi taamolat-qurania-2/ep04 00:16:00} {cite:assabile-yusuf-al-qaradawi taamolat-qurania-2/ep04 00:17:00} {cite:assabile-yusuf-al-qaradawi taamolat-qurania-2/ep04 00:19:30} Il considère le legs obligatoire pour les petits-enfants dans certaines lois arabes comme une part correcte de l'ijtihad. {cite:assabile-yusuf-al-qaradawi taamolat-qurania-2/ep04 00:13:00} {cite:assabile-yusuf-al-qaradawi taamolat-qurania-2/ep04 00:14:00}
+## Dans la leçon de Yusuf al-Qaradawi : « Réflexion sur le Coran »
+dis [[person/yusuf-al-qaradawi|Yusuf al-Qaradawi]] À l'époque préislamique, les femmes héritaient mais n'héritaient pas, et chez les Arabes, l'héritage était accordé à ceux qui montaient à cheval et portaient des armes, jusqu'à ce que l'islam établisse une part fixe pour les femmes ([[passage/quran-4-19|Femme 19 ans]]). {cite:assabile-yusuf-al-qaradawi taamolat-qurania-1/ep03 00:05:00} {cite:assabile-yusuf-al-qaradawi taamolat-qurania-1/ep03 00:05:30} Il a dit que le Coran divise l'héritage en trois versets parce qu'ils ne diffèrent pas selon le temps et le lieu ([[passage/quran-4-11|Femmes 11 ans]]). {cite:assabile-yusuf-al-qaradawi taamolat-qurania-1/ep03 00:06:00} {cite:assabile-yusuf-al-qaradawi taamolat-qurania-2/ep04 00:05:30} {cite:assabile-yusuf-al-qaradawi taamolat-qurania-2/ep04 00:06:00} Il a donné l'exemple d'un terrain au Qatar pour montrer que l'augmentation de la part du fils était ajustée à la dot et aux cadeaux reçus par sa sœur, il n'a donc pas vu cela comme du favoritisme à l'encontre de cet homme et a rejeté les appels à annuler la décision au motif de la perte de la famille élargie. {cite:assabile-yusuf-al-qaradawi taamolat-qurania-2/ep04 00:16:00} {cite:assabile-yusuf-al-qaradawi taamolat-qurania-2/ep04 00:17:00} {cite:assabile-yusuf-al-qaradawi taamolat-qurania-2/ep04 00:19:30} Il considérait que le testament requis pour les petits-enfants dans certaines lois arabes était une jurisprudence valide. {cite:assabile-yusuf-al-qaradawi taamolat-qurania-2/ep04 00:13:00} {cite:assabile-yusuf-al-qaradawi taamolat-qurania-2/ep04 00:14:00}

@@ -2,11 +2,11 @@
 id: concept/mabadi-ilaj-al-ikhtilaj
 lang: fr
 source_lang: en
-translators: ['Claude (claude-fable-5-2), draft translation']
-provenance: {generated_by: 'Claude Code subagent (spanish lane, records the document services could not return intact)', model: claude-fable-5-2, run: claude-fr-2026-11-19, source: content/en/concept/mabadi-ilaj-al-ikhtilaj.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/mabadi-ilaj-al-ikhtilaj.md}
 ---
-## Gradation du traitement
-L'ikhtilaj récurrent est fomenté avec des compresses chauffées ; s'il se dissipe, c'est bien ; sinon, on emploie des huiles résolutives, en commençant par la plus faible pour aller vers la plus forte ; s'il se dissipe, c'est bien ; sinon, on donne le laxatif, et ensuite on continue d'oindre l'organe avec des drogues réchauffantes ⁦(les noms des huiles et des drogues et leurs propriétés supposées ne sont pas repris)⁩ {cite:canon-ibn-sina-print-v2 p.160}
+## Gradient de traitement
+Le mélange répété est stimulé avec une compresse chaude ; si nettoyé, lisse ; si elle n'est pas retirée, de l'huile dissoute est utilisée, de la plus faible à la plus forte ; si filtrée, lisse ; si elle n'est pas nettoyée, un laxatif est appliqué ; puis l'organe est avalé avec un agent chauffant (ne mentionnez pas le nom de l'huile, du médicament ni les propriétés qui ont été calculées). {cite:canon-ibn-sina-print-v2 p.160}
 
-## Ce que l'on évite, et la clôture du fann
-Il ne prend pas d'eau glacée, ni beaucoup de vin, ni ce qui est flatulent et refroidissant ; son traitement se rapproche du traitement de ses sœurs, et par ces mots le livre clôt le discours sur les troubles de posture : quant aux tumeurs, aux solutions de continuité et au reste, ils sont renvoyés au Quatrième Livre ⁦(la clôture du Fann 2 par le livre lui-même)⁩ {cite:canon-ibn-sina-print-v2 p.160}
+## Des choses à éviter, et le ventilateur est proche
+Elle ne buvait pas d'eau glacée, ne buvait pas beaucoup de vin, ni n'utilisait de gaz ou de refroidisseurs ; son traitement était similaire à celui de ses sœurs. Par ces mots, le livre conclut le discours sur les troubles de la posture : quant à la tumeur, à la solution de continuité, et au reste, reporté au quatrième livre (conclusion du livre spécial Van 2) {cite:canon-ibn-sina-print-v2 p.160}

@@ -2,24 +2,27 @@
 id: concept/nabi-and-rasul
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/concept/nabi-and-rasul.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/nabi-and-rasul.md}
 ---
 
 ## Résumé
-Sha'rawi aborde la différence entre le prophète et le messager dans sa lecture du verset qui nie que Dieu donnerait à un humain l'Écriture, la sagesse et la prophétie puis dirait aux gens de devenir ses serviteurs au lieu de ceux de Dieu ([[passage/quran-3-79|Al Imran 79]]). Il soutient que les deux sont envoyés par Dieu, bien que leurs fonctions diffèrent {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1561}.
+Al-Shaarawi discute de la différence entre le Prophète et le Messager lorsqu'il interprète des versets niant qu'Allah a donné aux humains le Livre, la sagesse et la prophétie, puis a ordonné aux humains d'être Ses serviteurs ([[passage/quran-3-79|Al Imran 79]]). Il est établi que le Messager et le Prophète sont tous deux envoyés par Dieu, mais leurs rôles diffèrent {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1561}.
 
-## La fonction du messager
-Sha'rawi dit que le messager est à la fois un intermédiaire de la transmission et un modèle de conduite. Il reçoit la loi, l'applique à lui-même, puis la transmet, afin que les gens voient la loi appliquée et ne se contentent pas de l'entendre {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1561}{cite:tafsir-sharawi-khawatir-scan-vol-2 p.1562}.
+## Le rôle du messager
+Al-Shaarawi disait que le Prophète est à la fois un moyen de délivrance et un modèle de comportement ; il accepte la méthodologie, l'applique à lui-même, puis la transmet aux gens afin qu'ils n'entendent pas seulement la méthodologie comme des mots mais la voient comme une application {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1561}{cite:tafsir-sharawi-khawatir-scan-vol-2 p.1562}.
 
-## La fonction du prophète
-Le prophète, selon le récit de Sha'rawi, est un modèle de conduite et non un intermédiaire de la transmission. Il dit que le besoin d'un tel modèle apparaît à une époque où la loi est connue mais où l'âme n'est pas faite de la respecter, comme dans l'époque qu'il décrit {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1562}.
+## La fonction du Prophète
+Quant au Prophète, il était un modèle de comportement et non un moyen de délivrance. Il croyait que le besoin de lui-même était né à une époque où la méthodologie existait et où les gens la connaissaient, mais où la motivation personnelle n'existait pas, comme il l'a décrit à son époque {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1562}.
 
-## Sagesse et règle
-Sha'rawi note que les noms des versets s'appliquent à l'Écriture et à la prophétie, ce qui montre que la sagesse peut être donnée à quelqu'un qui n'est ni prophète ni messager. Le conseil de Luqman à son fils est son exemple. Une personne peut être convaincue par la loi, agir selon celle-ci et la transmettre sans prétendre être envoyée par Dieu {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1562}.
+## Sagesse et sagesse
+Al-Shaarawi pense que mentionner la sagesse après le Livre et la prophétie indique que la sagesse peut appartenir à quelqu'un d'autre que le Prophète et le Prophète, comme le conseil de Luqman à son fils. On peut se laisser convaincre par cette méthodologie, agir en conséquence et la transmettre sans prétendre avoir été envoyé par Dieu {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1562}.
 
-## Note sur cette entrée
-Il s'agit uniquement de la lecture de Sha'rawi, tirée d'un exemplaire scanné dont l'édition n'a pas encore été vérifiée, et présentée sous son nom. La distinction entre les deux mots est contestée dans les ouvrages de credo et d'exégèse, et aucune autre opinion n'a encore été vérifiée (needs_source). Voir aussi [[concept/mithaq-al-nabiyyin|L'alliance des prophètes]] et [[concept/rabbaniyyun|Le rabbaniyyun]].
+## Note d'entrée
+Ce n'est que la récitation d'Al-Shaarawi, tirée d'une photocopie dont l'édition n'a pas été vérifiée, et qui lui est présentée avec attribution. La différence entre ces deux termes est devenue un sujet de débat dans les livres de credo et de tafsir, et aucune autre opinion n'a été examinée (needs_source). Voir aussi [[concept/mithaq-al-nabiyyin|L'Alliance des Prophètes]]، و [[concept/rabbaniyyun|Pour le rabbin]].
 
 ## Dans le Oxford Dictionary of Islam
-Le Oxford Dictionary of Islam glose rasul comme messager de Dieu et le qualifie de l'un des deux termes coraniques pour Muhammad et les autres prophètes, le second étant nabi, généralement un prophète traduit. Il rapporte que certains érudits considèrent un rasul comme un nabi à qui on a donné une révélation écrite, une Écriture, et l'a transmise, bien que le Coran semble utiliser ces deux mots sans distinction. Dans son récit, le Coran présente une série reliée de prophètes et de messagers, chacun lié aux Écritures et envoyé par Dieu : Adam, Noé, Abraham, David (son Écriture est le Psaume), Salomon, Moïse (porteur de la Torah), Jésus (son Écriture est les Évangiles) et Muhammad (porteur du Coran). Il cite [[passage/quran-10-47|10:47]] pour affirmer que chaque communauté (ummah) a reçu un rasul, dit que tous les messagers invitent les gens au culte du Dieu unique et à la renonciation au mal, et dit que les musulmans sont appelés à croire en chacun d'eux. La profession de foi (shahada), ajoute-t-il, consiste à témoigner de l'unité de Dieu et de Muhammad comme messager de Dieu. {cite:oxford-dictionary-of-islam e1984}
+Le Oxford Dictionary of Islam décrit le Prophète comme le Messager d'Allah, le considérant comme l'un des deux termes coraniques utilisés pour désigner Muhammad et d'autres prophètes, et l'autre comme prophète, généralement traduit en anglais par prophète. Il est mentionné que certains chercheurs décrivent le Prophète comme un prophète qui livre une révélation écrite vivante, à savoir un livre, alors qu'il semble que le Coran utilise les deux termes de manière interchangeable. Il affirme que le Coran décrit une chaîne cohérente de prophètes et de messagers envoyés par Allah, ainsi que les livres qui leur sont associés : Adam, Noah, Abraham, David (et son livre des Psaumes), Salomon, Moïse (qui a apporté la Torah), Jésus (et son livre, l'Évangile) et Muhammad (qui a apporté le Coran). Il cite [[passage/quran-10-47|10:47]] Cependant, chaque nation reçoit un messager envoyé vers lui, et il a dit que tous les messagers appellent les gens à adorer un seul Allah et à abandonner le mal, et que les musulmans sont obligés de croire en tout. Il ajouta que le martyre signifie reconnaître l'unité d'Allah et que Muhammad est le Messager d'Allah. {cite:oxford-dictionary-of-islam e1984}
+
+## Dans l'Encyclopédie du contenu islamique
+La carte précise dans sa brève définition que les prophètes et messagers sont des créations d'élite choisies par Dieu pour guider les humains, et que tous les musulmans y croient et sont convaincus que leur message originel est un seul : appeler les gens à adorer Dieu seul. {cite:islamenc 115/35791}

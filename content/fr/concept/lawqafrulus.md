@@ -2,21 +2,21 @@
 id: concept/lawqafrulus
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/concept/lawqafrulus.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/lawqafrulus.md}
 ---
 
 ## Nature et sélection
-Une pierre égyptienne utilisée par les blanchisseurs pour blanchir les vêtements ; douce et rapidement dissoute dans l'eau. La note de l'éditeur, citant al-Mu'tamad, la qualifie de pierre africaine {cite:canon-ibn-sina-print-v1 p.543}.
+Pierre égyptienne utilisée par les machines à laver pour blanchir les vêtements ; douce et se dissout rapidement dans l'eau. Note de la rédaction, faisant référence à l'auteur, fait référence à la pierre africaine {cite:canon-ibn-sina-print-v1 p.543}.
 
-## Actions et propriétés
-À l'image d'un bole, il sèche sans piquer et est astringent, empêchant la matière de circuler vers un organe {cite:canon-ibn-sina-print-v1 p.543}.
+## Verbes et propriétés
+Cet arôme ressemble à de l'urine, sèche sans être expulsé, est astringent et empêche le flux des substances vers les organes {cite:canon-ibn-sina-print-v1 p.543}.
 
 ## Plaies et ulcères
-Utile pour les ulcères et les abcès, en particulier dans les organes mous {cite:canon-ibn-sina-print-v1 p.543}.
+Bénéfique pour les ulcères et abcès gastriques, en particulier les organes mous {cite:canon-ibn-sina-print-v1 p.543}.
 
-## Yeux
-Il aide contre la maladie oculaire appelée al-gharb et sert de remèdes pour les ulcères oculaires {cite:canon-ibn-sina-print-v1 p.543}.
+## Organes oculaires
+Ce médicament aide à traiter une maladie oculaire appelée « Al-Gharb » et est inclus dans le traitement des ulcères oculaires. {cite:canon-ibn-sina-print-v1 p.543}.
 
 ## Organes excréteurs
-Bon pour cracher du sang, utile pour la diarrhée chronique et les douleurs urinaires, et utilisé comme pessaire ou suppositoire pour arrêter les saignements {cite:canon-ibn-sina-print-v1 p.543}.
+Utile pour cracher du sang, utile pour la diarrhée chronique et les douleurs urinaires, et utilisé comme suppositoires pour arrêter le saignement {cite:canon-ibn-sina-print-v1 p.543}.

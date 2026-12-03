@@ -2,27 +2,34 @@
 id: concept/mawaqit
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-status: draft
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/concept/mawaqit.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/mawaqit.md}
 ---
-## Résumé
-Le Miqat dans le lexique est un temps ou un lieu fixe. L'entrée traite des temps de prière et des rites. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15202}
+## Définition
+En langage, « miqat » désigne un temps limité au temps ou au lieu, et « mawqat » signifie quelque chose de limité dans le temps ou le lieu. De cela, il est mentionné dans la sourate An-Nisa que la prière est obligatoire à certains moments. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15202}
 
-## Prière
-L'entrée dans le temps est une condition d'une prière valide, par consensus, et le hadith de Gabriel guidant le Prophète à travers les temps est cité. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15202} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15203}
+## Heure de la prière
+L'arrivée du temps est une condition pour la validité de la prière selon le consensus des savants, et le hadith de Gabriel concernant les miqawat à la maison a été rapporté. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15202} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15203}
 
-## Prières du vendredi et des fêtes
-La prière du vendredi commence après que le soleil a franchi son zénith, selon les hanafites, les malikis et les chafiis ; les hanbalis l'acceptent avant. La prière de la fête commence, selon la plupart, après le lever du soleil et le blanchiment. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15203} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15204}
+## Heure du vendredi et prière de l'Aïd al-Fitr
+Le vendredi, selon les écoles Hanafi, Maliki et Shafi'i, est après midi, et selon Hanbali, il est autorisé avant vendredi. Selon la majorité, le moment des deux prières de l'Aïd al-Fitr est après le lever du soleil et le blanchiment. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15203} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15204}
 
-## Heures interdites
-Il y a des heures pendant lesquelles le législateur a interdit la prière ; certaines sont acceptées et d'autres contestées. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15204}
+## Temps interdit pour prier
+Il y a des moments où le législateur interdit la prière ; certaines sont convenues, d'autres diffèrent, et sont détaillées en termes de temps de prière. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15204}
 
-## Aumônes festives et sacrifices
-L'aumône festive devient due par les Hanafites à l'aube de la fête de rompre le jeûne ; les Shafi'is et les Hanbalis disent au coucher du soleil le dernier jour du Ramadan. Le moment du sacrifice est le dixième jour de Dhu al-Hijja. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15204}
+## Le temps de Zakat al-Fitr et de l'Aïd al-Fitr
+Selon Hanafi, l'heure obligatoire pour Zakat al-Fitr est à l'aube de l'Aïd al-Fitr, tandis que selon les Shafi'i, aux écoles Azhar et Hanbali, elle est au coucher du soleil à la fin du Ramadan. Le moment du sacrifice est le dixième de Dhu al-Hijjah. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15204}
 
-## Les rites du pèlerinage
-Le pèlerinage est entamé par mois à l'instant, commençant par la nouvelle lune de Shawwal ; se tenant à Arafat s'étend du déclin du soleil le neuvième jusqu'avant l'aube du dixième ; Muzdalifa est un moment et un lieu pour la nuit ; la lapidation commence après le lever du soleil le dixième. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15204} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15205}
+## Heure du croissant de lune pour le Hajj, l'Arafah, Muzdalifah et le fait d'être lapidé
+Le croissant de lune est commémoré pendant le Hajj dans les mois les plus célèbres, à commencer par le croissant de lune de Shawwal. Le temps de debout à Arafah commence à midi le neuvième jour de Dhu al-Hijjah jusqu'avant l'aube du dixième ; Muzdalifah est la miqat temporelle et spatiale, ainsi que la lapidation du Jamrat al-Aqaba à partir du lever du soleil du dixième. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15204} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15205}
 
-## Lieux d'entrée dans l'État
-Les lieux fixes pour entrer dans l'état consacré sont trois : pour ceux venant de loin, pour ceux qui passent par une station, et pour les habitants de La Mecque. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15205}
+## Horaires de la salle de Hajj
+Il existe trois périodes spatiales de miqat pour l'Ihram : la miqat d'Afaqiyan, la seconde miqat et la miqat de La Mecque. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15205}
+
+## Dans l'Encyclopédie du contenu islamique
+Les cartes de miqat sont définies comme des lieux où toute personne souhaitant accomplir le Hajj ou l'Umrah est interdite, et ceux qui le souhaitent ne peuvent le dépasser que lorsqu'ils sont en état d'ihram. Ces cartes varient : Dhu al-Hulayfah pour le peuple de Médine, Dhu 'Irq pour le peuple d'Irak, Al-Juhfa pour le peuple de Sham, Qarn al-Manazil pour le peuple du Najd, et 'Yalamlam' pour le peuple du Yémen. On dit que le miqat est inférieur au lieu où ils vivent. Dans cette langue, on dit que la miqat est un moment ou un lieu spécifique pour de telles actions {cite:islamenc 105/1689}.
+
+Dans un autre onglet, le temps est défini de manière plus large : l'heure et le lieu de culte, des moments spécifiques comme les heures de prière, ou des lieux spécifiques comme l'heure de l'Ihram pour le Hajj et l'Umrah, pour des actes de culte spécifiques tels que la prière, le jeûne, le Hajj, et d'autres {cite:islamenc 105/1690}.
+
+## Dans l'Encyclopédie du contenu islamique : Une autre carte
+Une autre carte indique que le Miqat dans cette langue est Hudud et en charia c'est le lieu ou le moment du culte, et que les temps du Hajj sont Shawwal, Dhu al-Qi'dah et les dix premiers jours de Dhu al-Hijjah. {cite:islamenc 114/20807}

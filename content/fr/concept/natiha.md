@@ -2,13 +2,13 @@
 id: concept/natiha
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/concept/natiha.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/natiha.md}
 ---
 ## Résumé
-Natiha est un animal encarné à mort par les cornes d'autrui. Il partage avec les animaux étranglés, frappés et tombés le statut de carcasse morte sans abattre légal, et chaque animal encorné est une charogne mais pas l'inverse. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15761}
+On arrive à un animal incarné jusqu'à ce qu'il meure avec les cornes d'une autre personne. Il partage avec des animaux étranglés, battus et tombants comme des cadavres qui n'ont pas été légalement abattus, et chaque animal déchiré est un cadavre, mais pas l'inverse. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15761}
 
-## Décision
-L'animal encorné est une charogne, impure et interdit de manger selon le verset de la sourate Ma'ida. L'exception est un animal atteint avec une vie établie et abattu légalement en tranchant la trachée et l'égorge avec un instrument tranchant. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15762}
-La charogne est traitée intégralement sous sa propre entrée. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15762}
+## Verdict
+Les animaux blessés sont des cadavres impurs dont il est interdit de manger selon les versets de la sourate Al-Ma'idah. Les exceptions sont les animaux à vie stable qui sont légalement abattus en coupant la trachée puis en les abattant à l'aide d'outils tranchants. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15762}
+La carcasse était entièrement transformée sous sa propre consommation. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15762}
 
