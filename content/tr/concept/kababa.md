@@ -2,22 +2,22 @@
 id: concept/kababa
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/kababa.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/kababa.md}
 ---
 
 ## Doğa ve Mizaç
-Dayanıklılığı bir sobaya benzer, ancak daha hafiftir ve Çin'den getirilir. Isısıyla soğuttuğu söylenir, ancak gerçekte sıcak ve kurudur. {cite:canon-ibn-sina-print-v1 p.519} {cite:canon-ibn-sina-print-v1 p.520}
+Gücü foie gras'a benzer, ancak daha yumuşaktır; Çin'den gelir. Bazıları ısısına rağmen soğutucu gücü olduğunu söyler, ancak gerçekte ikinci derece sıcak ve kurudur. {cite:canon-ibn-sina-print-v1 p.519} {cite:canon-ibn-sina-print-v1 p.520}
 
 ## Fiiller ve Özellikler
-Öğrencilerin yerini almaya yetmeyen, o kadar nazik bir çakmak. {cite:canon-ibn-sina-print-v1 p.520}
+Nazikçe açın, ama tarçın yerine ayağa kalkacak kadar değil. {cite:canon-ibn-sina-print-v1 p.520}
 
 ## Yaralar, ülserler ve ağız
-Çok yumuşak organlardaki çürümüş yaralar için iyi, ağız bülbülleri için de iyi. {cite:canon-ibn-sina-print-v1 p.520}
+Yumuşak organlardaki septik ülserler için faydalıdır ve ağızdaki kirli ardıçlılar için iyidir. {cite:canon-ibn-sina-print-v1 p.520}
 
-## Göğüs ve Beslenme
-Ağızda tutulduğunda ses temizlenir. Karaciğeri hafifletme ve karaciğeri bloke etme konusunda güçlüdür. {cite:canon-ibn-sina-print-v1 p.520}
+## Göğüs ve sindirim
+Kitapta ağızda tutulduğu ve sesi filtrelediği yazıyor. Karaciğerdeki tıkanıklıkları açmada güçlüdür. {cite:canon-ibn-sina-print-v1 p.520}
 
 ## Shake üyeleri (başlıklı Transfer, Kurucu Kararnamesi Üzerine Yorum)
-İdrar yolunu temizler, kum üretir ve böbrek ile mesane taşlarını dışarı atar. Evli kadını tükürük çiğnemek çok mutlu eder. {cite:canon-ibn-sina-print-v1 p.520}
+Dışkı organları (kurucunun yargısı için saklanan kitap listesi başlıklı): İdrar yollarını temizler, taşları dışarı atarlar ve böbrekler ile mesanedeki taşları dışarı atarlar. Kitap, çiğneyen kişinin tükürüğünün cinsel partneri tatmin ettiğini söyler. {cite:canon-ibn-sina-print-v1 p.520}
 

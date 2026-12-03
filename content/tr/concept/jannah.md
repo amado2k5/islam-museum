@@ -2,8 +2,8 @@
 id: concept/jannah
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-23, source: content/ar/concept/jannah.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/jannah.md}
 ---
 
 ## Özet
@@ -139,3 +139,6 @@ içinde [[passage/quran-2-25|25. ayet]] Al-Tabari, bahçeleri bahçe olarak yoru
 ## Şeyh Ömer Abdul Kafi'nin dersinden: Faydalar Kitabı'nın Açıklaması (Bölüm 10)
 
 Şeyh, cennet halkı acı çekenleri gördüğünde, şöyle derler: O insanlar uzun zamandır kalmıştır. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep10 00:29:30}
+
+## İslami İçerik Ansiklopedisi'nde
+Kart, Cennet'i, hiçbir kasvetle lekelenmemiş, Tanrı'ya inanan, yalnızca O'na ibadet eden ve Elçilerini takip edenlerin yaşadığı mutluluk yuvası olarak tanımlar. Kart, en büyük nimetinin Tanrı'nın rizasını, vizyonunu ve ölüm, hastalık ya da keder olmadan sonsuzluğa ulaşmak olduğunu hatırlatır. {cite:islamenc 115/35864}

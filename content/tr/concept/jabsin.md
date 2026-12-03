@@ -2,17 +2,17 @@
 id: concept/jabsin
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/jabsin.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/jabsin.md}
 ---
 
 ## Doğa ve Seçim
-Alçıtaş, kürlenmiş kilden yapılmış beyaz bir levhadır ve yandığında daha hassas hale gelir {cite:canon-ibn-sina-print-v1 p.424}. Kenarında ise alçı {cite:canon-ibn-sina-print-v1 p.424} bulunur.
+Alçı gibi, beyaz, pul pul ve şeffaftır; yandığında yumuşaır {cite:canon-ibn-sina-print-v1 p.424}. Jeffsin çevresi buna böyle diyor. {cite:canon-ibn-sina-print-v1 p.424}.
 
 ## Mizaç ve Davranışlar
-Mizaç: Soğuk ve kuru {cite:canon-ibn-sina-print-v1 p.424}. Fiiller: Cazip: Sızma kenarlarına sıkılaştırılır ve viskozitesi vardır. Yanarsa naziktir ve daha da kurur {cite:canon-ibn-sina-print-v1 p.424}.
+Mizaç: Soğuk ve kuru {cite:canon-ibn-sina-print-v1 p.424}. Fiiller: Büzücüdür, kanayan bölgelere uygulanır; yapışkanlığı vardır ve yandığında yumuşaır ve daha fazla kurur {cite:canon-ibn-sina-print-v1 p.424}.
 
 ## Üyelerin Faydaları
-Baş organları: Burun kanamalarını önlemek için bununla kaplanır veya başta sarılır, özellikle Ermeni kili, mercimek, mersin suyu ve biraz sirke {cite:canon-ibn-sina-print-v1 p.424} ile.
-Göz organları: Sertleşmeyi önlemek için yumurta akı ile karıştırın ve {cite:canon-ibn-sina-print-v1 p.424} konjonktivitte uygulayın.
-Zehirler: Boğucu zehirler arasındadır ve bu açıdan son derece önemlidir {cite:canon-ibn-sina-print-v1 p.424}.
+Baş: Alnınıza yayarak veya başın etrafına sararak burun kanamasını önleyin, özellikle Ermeni kili, mercimek, mersin suyu ve biraz sirke kullanarak. {cite:canon-ibn-sina-print-v1 p.424}.
+Gözler: sertleşmeyi önlemek için yumurta akı ile karıştırılır ve kanlı gözlere uygulanır {cite:canon-ibn-sina-print-v1 p.424}.
+Zehirler: Boğucu zehirler arasında ve şiddetli zehirler {cite:canon-ibn-sina-print-v1 p.424}.
