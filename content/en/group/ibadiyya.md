@@ -2,16 +2,20 @@
 id: group/ibadiyya
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/group/ibadiyya.md}
 ---
-## Overview
-The Ibadiyya are followers of Abd Allah ibn Ibad, the Kharijite, who died in the time of Abd al-Malik ibn Marwan. According to Ahmad Amin, they are the only one of the [[group/khawarij|Kharijite]] groups that lived and spread, in North Africa, Oman, Hadramawt and Zanzibar, and has continued to the present day. {cite:duha-islam p.948}
+## Ringkasan
+Ibadi adalah pengikut Abdullah ibn Ibad al-Khariji, yang meninggal pada masa pemerintahan Abd al-Malik ibn Marwan. Menurut Ahmad Amin, mereka adalah satu-satunya sekte dari [[group/khawarij|Kharijit]] yang hidup dan menyebar di Afrika Utara, Oman, Hadramout, dan Zanzibar, dan terus berlanjut hingga hari ini. {cite:duha-islam p.948}
 
-## Their roots and jurisprudence
-Ahmad Amin says that they have theological roots strongly influenced by the Mu'tazila: the createdness of the Qur'an, that God is not seen in Paradise, and that He does not forgive grave sins. He says they have their own books of jurisprudence that differ from the People of the Sunna on some points, such as their view that marriage is valid only among themselves. {cite:duha-islam p.950}
+## Asal-usul dan Yurisprudensi mereka
+Ahmad Amin menyebutkan bahwa mereka memiliki prinsip teologis yang sangat dipengaruhi oleh mazhab Mu'tazilite: pandangan bahwa Al-Qur'an diciptakan, bahwa Allah tidak terlihat di Surga, dan bahwa Dia tidak mengampuni dosa-dosa besar. Dia juga memiliki buku yurisprudensi khusus yang berbeda dari Ahl al-Sunnah dalam beberapa cabang, seperti pernyataan mereka bahwa pernikahan hanya sah di antara mereka sendiri. {cite:duha-islam p.950}
 
-## In history
-The revolt of al-Julanda in Oman broke out among them in the year 134 AH. Their writings preserved in the Maghrib and Oman some of their literary traces from the early Abbasid period. {cite:duha-islam p.956}
+## Dalam sejarah
+Di antaranya, pemberontakan Jalandi di Oman memberontak pada tahun 134 H. Jabatan mereka di Maroko dan Oman melestarikan beberapa karya sastra mereka dari era Abbasiyah awal. {cite:duha-islam p.956}
 
-## The place
-The sources say that [[place/dawan|Dawan]] in Hadramawt was the seat of their imamate in the fourth century, according to al-Hamdani. {cite:sifat-jazirat-al-arab}
+## Lokasi
+Sumber-sumber menyebutkan bahwa [[place/dawan|Doan]] Di Hadramawt, kediaman mereka sebagai imamate adalah pada abad keempat H, di bawah al-Hamdani. {cite:sifat-jazirat-al-arab}
+
+## In the Encyclopedia of Islamic Content
+Kartu tersebut menyebutkan bahwa Ibadi adalah sekte yang berafiliasi dengan Abdullah ibn Ibad al-Tamimi, dan mereka menganggap mereka sebagai Khawarij. Kartu tersebut menyebutkan bahwa beberapa ulama Ibadi mengatakan istilah Ibadi muncul pada abad ketiga H, dan sebelumnya mereka menyebut diri mereka kelompok Muslim, orang-orang misi, atau orang yang benar, dan menolak nama Khawarij. Kartu tersebut bertentangan dengan mereka, menghitung mereka sebagai Khawarij, meskipun dikatakan mereka bukan ekstremis seperti Azariqa. Kartu ini juga menyebutkan bahwa istilah Ibadi muncul dalam yurisprudensi saat menjelaskan pendapat yurisprudensi mereka tentang kemurnian, doa, pernikahan, dan lainnya {cite:islamenc 109/10434}. Kartu ini mengatur kelompok ini berdasarkan keputusan yang dikeluarkan dari perspektif Salafi Sunni yang kritis; kartu ini dikaitkan dengan kartu tersebut dan tidak diadopsi oleh museum, dan tidak dilaporkan di sini. {cite:islamenc 109/10434}

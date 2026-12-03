@@ -2,20 +2,21 @@
 id: group/christians-of-najran
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/group/christians-of-najran.md}
 ---
 
-## Overview
-The Christians of [[place/najran|Najran]], the people who embraced Christianity at the hands of the ascetic [[person/faymiyun|Faymiyun]], and the people of [[event/massacre-of-najran|the trench]], whom [[person/dhu-nuwas|Dhu Nuwas]] burned, according to The Sealed Nectar. {cite:mubarakpuri-raheeq p.24} {cite:mubarakpuri-raheeq p.40} {cite:mubarakpuri-raheeq p.41}
+## Ringkasan
+Orang Kristen [[place/najran|Najran]] Orang-orangnya yang berpindah ke Kristen di tangan para pertapa [[person/faymiyun|femion]], dan para pemilik [[event/massacre-of-najran|alur]] Mereka yang dibakar [[person/dhu-nuwas|Dhu Nawas]] Dalam novel The Sealed Nectar {cite:mubarakpuri-raheeq p.24} {cite:mubarakpuri-raheeq p.40} {cite:mubarakpuri-raheeq p.41}.
 
-## Their conversion
-Near the time of the first Abyssinian occupation of Yemen, a man, an ascetic whose prayers were answered and who had miracles, called Faymiyun, came to Najran and invited them to the Christian faith. The people of Najran saw signs of his truthfulness and of the truth of his religion, and so they answered and embraced Christianity. {cite:mubarakpuri-raheeq p.40} {cite:mubarakpuri-raheeq p.41} {cite:ibn-hisham-sira 1/31-34}
+## Kekristenan
+Menjelang masa pendudukan pertama Ethiopia di Yaman, seorang pria asketik, menjawab doa, dan pria mukjizat bernama Famiyoun, masuk ke Najran dan mengundang mereka ke agama Kristen. Rakyat Najran melihat tanda-tanda ketulusan dan kebenaran agamanya, yang mereka tanggapi dan memeluk agama Kristen {cite:mubarakpuri-raheeq p.40} {cite:mubarakpuri-raheeq p.41} {cite:ibn-hisham-sira 1/31-34}.
 
-## The trench
-When Yusuf Dhu Nuwas ruled Yemen, he attacked the Christians of Najran and invited them to adopt Judaism. When they refused, he dug a trench for them and burned them in it. He did not spare man, woman, small children or old men. The number killed is said to have been between twenty thousand and forty thousand. It happened in October 523 CE. The Qur'an mentions part of this story in Surat al-Buruj ([[passage/quran-85-4|Al-Buruj 4]]). {cite:mubarakpuri-raheeq p.40} {cite:tafhim-al-quran 6/297-298}
+## alur
+Ketika Yusuf Dhu Nuwas menjadi gubernur Yaman, ia menyerang orang Kristen dari Najran dan memanggil mereka ke agama Yahudi. Ketika mereka menolak, ia mengambil parit mereka dan membakar mereka dengan api, tanpa membedakan antara pria dan wanita, anak kecil, atau orang tua. Dikatakan jumlah korban tewas berkisar antara dua puluh ribu hingga empat puluh ribu. Hal ini terjadi pada Oktober 523 M. Al-Qur'an menyebutkan sebagian kisah ini dalam Surah Al-Buruj ([[passage/quran-85-4|Zodiak 4]]) {cite:mubarakpuri-raheeq p.40} {cite:tafhim-al-quran 6/297-298}.
 
-## Not covered here
-The delegation of Najran to the Prophet, the mubahala, and the treaty of Najran are presented in their entries when one reaches the pages on the delegations.
+## Apa yang tidak disebutkan di sini
+Delegasi Najran kepada Nabi, Mubahala, dan Perdamaian Najran dipresentasikan di pintu masuknya setelah tiba di halaman delegasi.
 
-## For young visitors
-The people of Najran were Christians. The king of Yemen burned them in a trench of fire because they refused to leave their religion, and the Qur'an mentions their story.
+## Untuk pengunjung muda
+Orang-orang Najran adalah Kristen, tetapi raja Yaman membakar mereka di parit api karena menolak meninggalkan agama mereka, dan Al-Qur'an menyebutkan kisah mereka.

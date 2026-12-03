@@ -2,18 +2,19 @@
 id: group/muzayna
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/group/muzayna.md}
 ---
 
-## Summary
-Banu Muzayna — a Mudar tribe on the Tihama coast between the Hijaz and Wadi al-Qura, settled on the caravan road; among them the men of the Sariyya episodes in the maghazi {cite:tarikh-al-tabari} {cite:kamil-ibn-al-athir} {cite:mubarakpuri-raheeq p.16}.
+## Ringkasan
+Bani Muzayna — suku Madar yang terletak di pesisir Tihama antara Hijaz dan Wadi al-Qura, menetap di jalur karavan; di antara mereka terdapat pria-pria dari lingkaran Maghazi {cite:tarikh-al-tabari} {cite:kamil-ibn-al-athir} {cite:mubarakpuri-raheeq p.16}.
 
-## Lineage and home
-النسب والموطن: مزينة بن عمرو بن ربيعة بن حارثة في رواية، وقيل من كنانة؛ دارهم بساحل البحر الأحمر بين ينبع ووادي القرى {cite:tarikh-al-tabari} {cite:mubarakpuri-raheeq p.16}.
+## Garis Keturunan dan Asal Usul
+Garis keturunan dan tempat tinggal: Muzaynah ibn Amr ibn Rabi'ah ibn Haritha dalam sebuah narasi, dan dikatakan ia berasal dari Kinana; tempat tinggal mereka terletak di pesisir Laut Merah antara Yanbu dan Wadi al-Qura {cite:tarikh-al-tabari} {cite:mubarakpuri-raheeq p.16}.
 
-## In Islam and history
-بنو مزينة قبيلة على ساحل الحجاز؛ ذكرت في سرايا النبي وقصص الأعراب.
+## Dalam Islam dan Sejarah
+Banu Muzaynah adalah sebuah suku di pesisir Hejaz; mereka disebutkan dalam armada Nabi dan kisah bangsa Badui.
 
-## For younger visitors
-بنو مزینہ حجاز کے ساحل کی قبیلہ ہے۔
+## Untuk pengunjung muda
+Banu Muzaina adalah sebuah suku di pesisir Hijaz.
 

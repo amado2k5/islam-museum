@@ -2,12 +2,13 @@
 id: group/marqiyuniyya
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/group/marqiyuniyya.md}
 ---
 ## Overview
-The Marcionites, followers of Marcion, a group of Christians whom Ibn al-Nadim regards as closer to the Manichaeans and the Daysaniyya. {cite:fihrist-ibn-al-nadim p.474-475}
+Marcian, pengikut Marcian, adalah kelompok Kristen yang dianggap Ibn al-Nadim lebih dekat dengan Manikhean dan Desanianisme. {cite:fihrist-ibn-al-nadim p.474-475}
 
-## Their doctrine according to Ibn al-Nadim
-Ibn al-Nadim says that they spoke of two ancient principles, light and darkness, and of a third existence that mixed them and blended them. They differed about it: some made it life, which is Jesus, and some made Jesus a messenger for that third existence. They agreed that the world is created and that the craft in it is clear. {cite:fihrist-ibn-al-nadim p.474-475}
+## Kredo mereka menurut Ibn al-Nadim
+Ibn al-Nadim mengatakan mereka berbicara tentang dua prinsip kuno, terang dan gelap, dan tentang keberadaan ketiga yang mereka campur dan campur bersama. Mereka berbeda pendapat tentang hal ini: beberapa menciptakan hidup-Nya, yaitu Yesus, dan beberapa menjadikan Yesus utusan makhluk ketiga itu. Mereka sepakat bahwa dunia diciptakan dan bahwa kerajinan di dalamnya jelas. {cite:fihrist-ibn-al-nadim p.474-475}
 
-He mentions that they have a book of their own, and that Marcion had a gospel named after himself. He says that they conceal themselves behind Christianity, and that their number in Khurasan is large. {cite:fihrist-ibn-al-nadim p.474-475}
+Disebutkan bahwa mereka memiliki buku sendiri, dan bahwa Marcion memiliki sebuah injil yang bernama dengannya. Ia mengatakan mereka bersembunyi di balik Kekristenan, dan jumlah mereka di Khorasan sangat banyak. {cite:fihrist-ibn-al-nadim p.474-475}

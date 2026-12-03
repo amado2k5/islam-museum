@@ -2,14 +2,15 @@
 id: work/zabur
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/zabur.md}
 ---
 
 ## Overview
-The Zabur in Islamic conception is the book revealed to David; Ibn al-Nadim counts it among the books God sent down — a hundred and fifty psalms {cite:fihrist-ibn-al-nadim}.
+Mazmur dalam konsep Islam adalah kitab yang diungkapkan Daud; Ibn al-Nadim menganggapnya sebagai salah satu kitab yang diwahyukan oleh Allah — seratus lima puluh mazmur {cite:fihrist-ibn-al-nadim}.
 
 ## In the sources
-Al-Tha'labi names the Zabur with the Tawrat, Injil and Furqan among the books God sent down {cite:qisas-anbiya-thaalabi-edition}.
+Al-Thalabi menyebutkan Mazmur bersama dengan Taurat, Injil, dan Furqan di antara kitab-kitab yang diwahyukan oleh Tuhan {cite:qisas-anbiya-thaalabi-edition}.
 
 ## In The Oxford Dictionary of Islam
-The Oxford Dictionary of Islam gives zabur as the Arabic word for the Psalms. It says the Qur'an describes the Psalms of David as a revelation sent to David, who is considered a prophet, and cites [[passage/quran-4-163|4:163]], [[passage/quran-17-55|17:55]] and [[passage/quran-21-105|21:105]] for this. God, it adds, is regarded as the author of the psalms, and the verse [[passage/quran-21-105|21:105]] has a direct parallel in the biblical Psalm 37:29. {cite:oxford-dictionary-of-islam e1887}
+Oxford Dictionary of Islam menyebutkan kata Mazmur sebagai kata Arab untuk Mazmur. Dikatakan bahwa Al-Qur'an menggambarkan Mazmur Daud sebagai wahyu yang dikirim kepada Daud, yang dianggap sebagai nabi dan menjadi martir [[passage/quran-4-163|4:163]], [[passage/quran-17-55|17:55]] و [[passage/quran-21-105|21:105]] Karena alasan inilah. Tuhan menambahkan penulis Mazmur dan ayat [[passage/quran-21-105|21:105]] Ia memiliki kemiripan langsung dalam Mazmur Alkitab 29:37. {cite:oxford-dictionary-of-islam e1887}

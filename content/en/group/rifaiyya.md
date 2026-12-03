@@ -2,19 +2,20 @@
 id: group/rifaiyya
 lang: en
 source_lang: ar
-translators: ["Devin, draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/group/rifaiyya.md}
 ---
 
 ## Summary
-The Rifa'iyya is the Sufi order ascribed to Shaykh Ahmad al-Rifa'i of the Bata'ih marshes (d. 578); crowds of the poor attached themselves to him and thought well of him — they are the Rifa'i body, also called the Ahmadiyya and the Bata'ihiyya {cite:shadharat-dhahab p.740}.
+Tarekat Rifa'i adalah tarekat Sufi yang dikaitkan dengan Sheikh Ahmad al-Rifa'i al-Bata'ihi (wafat 578 H). Sekelompok orang miskin yang memiliki keyakinan baik kepadanya bergabung dengannya, termasuk sekte Rifa'i, yang juga disebut Ahmadiyya dan Ta'ihiyah. {cite:shadharat-dhahab p.740}.
 
-## As Ibn al-'Imad describes them
-In his notice of Ahmad al-Rifa'i, Ibn al-'Imad says he was a Shafi'i jurist, born in Muharram of year 500, trained by his uncle the ascetic shaykh Mansur; and he quotes Ibn Qadi Shuhba that the order's men had strange states — eating snakes alive, descending into lit ovens and furnaces, and riding lions in their own country {cite:shadharat-dhahab p.740}. He adds, quoting the shaykh himself: "I tried every path that leads, and found none nearer, easier or more wholesome than neediness, humility and brokenness" {cite:shadharat-dhahab p.740}. And from Sibt ibn al-Jawzi: he attended him on the night of mid-Sha'ban with nearly a hundred thousand people present, and found him humble, clean of heart and stripped of worldly goods {cite:shadharat-dhahab p.740}.
+## Seperti yang dijelaskan Ibn al-Imad
+Ibn al-Imad menyebutkan dalam biografi Ahmad al-Rifai bahwa ia adalah seorang ahli hukum Shafi'i dari mazhab Shafi'i, lahir di Muharram pada tahun 500 H, dan lulus bersama pamannya, pertapa Sheikh Mansour. Ia melaporkan dari Ibn Qadi Shahba bahwa ia memiliki kebiasaan aneh memakan ular hidup-hidup, turun ke oven yang menyala, masuk ke oven, dan di tanah mereka mereka menunggang singa. {cite:shadharat-dhahab p.740}. Ia menambahkan, "Dan dari Sheikh Ahmad, ia berkata: Saya telah mengambil semua jalan penghubung, tetapi saya belum melihat yang lebih dekat, lebih mudah, atau lebih cocok daripada kemiskinan, penghinaan, dan kekalahan." {cite:shadharat-dhahab p.740}. Diceritakan dari cucu Ibn al-Jawzi bahwa ia mendampinginya pada malam pertengahan Sha'ban, dan bahwa ia dikunjungi sekitar seratus ribu orang, serta ia rendah hati, berhati sehat, dan terlepas dari dunia. {cite:shadharat-dhahab p.740}.
 
 ## For young visitors
-The Rifa'is are an old Sufi order of Iraq founded by Shaykh Ahmad al-Rifa'i, famous for their great dhikr gatherings and for astonishing feats some members performed in public.
+Al-Rifa'i adalah sebuah tarekat Sufi kuno di Irak yang didirikan oleh Sheikh Ahmad Al-Rifai, dan terkenal dengan pertemuan besar para dzikir serta tindakan tidak biasa yang dilakukan beberapa pengikutnya di depan orang.
 
-## Research notes
-- Source read: Ibn al-'Imad, Shadharat al-Dhahab, harvested scan (shadharat-dhahab/AAlexandrina-223861), pp.739-740, notice of Ahmad al-Rifa'i under year 578.
-- The scan reads "al-Ta'ihiyya," meaning the Bata'ihiyya, after the Bata'ih marshes between Wasit and Basra where al-Rifa'i was from.
-- The snake-eating and lion-riding reports are quoted in the source from Ibn Qadi Shuhba, with Ibn al-'Imad's own caution about later "fraud" among the order's men after the Mongol entry into Iraq; the page keeps them attributed to their reporters.
+## Curatorial notes
+- Sumber bacaan: Shadharat al-Dhahab oleh Ibn al-Imad, Survei Panen (Shadharat-dhahab/AAlexandrina-223861), hlm. 739-740, diterjemahkan oleh Sheikh Ahmad al-Rifai tentang peristiwa tahun lima ratus tujuh puluh delapan.
+- Dalam survei, nama ini disebut sebagai 'Al-Ta'ihiyah'; arti Al-Bata'ihiyah dinamai menurut Bata'ih Irak, antara Wasit dan Basra, tempat kelahiran Al-Rifai.
+- Kondisi makan ular dan menunggang singa disampaikan dalam sumber dari Ibn Qadi Shuhba, dengan Ibn al-Imad memperingatkan tentang 'zaghl' yang diperbarui di antara teman-temannya setelah kedatangan Tatar; halaman tersebut tetap dikaitkan dengan pemancarnya.

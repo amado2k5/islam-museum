@@ -2,18 +2,12 @@
 id: work/tuhfat-al-tullab-fi-al-amal-bil-asturlab
 lang: en
 source_lang: ar
-translators: ["Claude Code (OCR-harvest worker I), claude-opus-5-5"]
-status:
-  review: published
-provenance:
-  generated_by: "Claude Code (OCR-harvest worker I)"
-  model: claude-opus-5-5
-  run: ocr-harvest-2026-11-04
-  source: "source/bibalex-azhar-astronomy-manuscripts-2006 scan pp. 14, 15"
-  translator_of: content/ar/work/tuhfat-al-tullab-fi-al-amal-bil-asturlab.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/tuhfat-al-tullab-fi-al-amal-bil-asturlab.md}
 ---
-## Summary
-*Tuhfat al-tullab fi al-amal bil-asturlab* ("The students' gift on using the astrolabe") is a treatise by Abu al-Qasim Ibn al-Saffar al-Andalusi. {cite:bibalex-azhar-astronomy-manuscripts-2006 p. 14} The Bibliotheca Alexandrina book says Plato of Tivoli translated it into Latin about 1134 and that it was translated into Hebrew in the last third of the thirteenth century, which shows its value. {cite:bibalex-azhar-astronomy-manuscripts-2006 p. 14}
+## Ringkasan
+"Tuhfat al-Tullab fi al-Amr bil-Astral" adalah sebuah risalah karya Abu al-Qasim ibn al-Saffar al-Andalusi. {cite:bibalex-azhar-astronomy-manuscripts-2006 p. 14} Bibliotha Alexandrina menyebutkan bahwa Plato dari Tipholi menerjemahkannya ke dalam bahasa Latin sekitar tahun 1134 M, dan bahwa buku ini diterjemahkan ke dalam bahasa Ibrani pada sepertiga terakhir abad ketiga belas, yang menjadi bukti nilainya. {cite:bibalex-azhar-astronomy-manuscripts-2006 p. 14}
 
-## The Azhar copy
-The copy is in *naskh* with catchwords, 28 folios within a composite volume (ff. 330–358), al-Azhar Library no. 12/4386. {cite:bibalex-azhar-astronomy-manuscripts-2006 p. 14} The book praises the treatise's clear style and ideas and attributes this to the author's having actually made many astrolabes and observational instruments, so that it reflects his practical experience. {cite:bibalex-azhar-astronomy-manuscripts-2006 p. 14}
+## Salinan Al-Azhar dan Fitur-Fiturnya
+Naskah ini ditulis dalam aksara Naskh dan memuat sistem anotasi. Naskah ini terdiri dari 28 folio dalam koleksi (Leaves 330–358), dan diberi nomor di Perpustakaan Al-Azhar 12/4386. {cite:bibalex-azhar-astronomy-manuscripts-2006 p. 14} Buku ini menggambarkan risalah tersebut dengan kefasihan dan kejelasan ide, mencatat bahwa penulisnya sebenarnya membuat banyak astrolab dan instrumen observasi, yang menerjemahkan pengalaman praktisnya. {cite:bibalex-azhar-astronomy-manuscripts-2006 p. 14}
