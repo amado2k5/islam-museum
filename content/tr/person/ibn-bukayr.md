@@ -2,11 +2,11 @@
 id: person/ibn-bukayr
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/ibn-bukayr.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/ibn-bukayr.md}
 ---
 ## Özet
-El-Hüseyin bin Ahmed bin Abdullah ibn Abdülrahman ibn Bukayr Ebu Abdullah el-Sirafi; 327 Hicri yılında doğdu, İsmail el-Saffar, Ebu Ömer, İbn el-Sammak, el-Nejad, el-Haldi ve Ebu Bekir el-Şafi'yi dinledi. İbn Şahin, el-Azhari, el-Tanukhi ve el-Daraqutni ondan rivayet etti. {cite:muntazam-ibn-al-jawzi}
+El-Hüseyin bin Ahmed bin Abdullah ibn Abdülrahman ibn Bukayr, Ebu Abdullah el-Sarraf; 327 doğumlu; İsmail'al-Saffar, Ebu Ömer, İbn el-Samak, el-Najad, el-Haldi ve Ebu Bekir el-Şafii'den; İbn Şahin, el-Ezheri ve el-Tanukhi ondan haber aldı, el-Derquni ondan haber aldı. {cite:muntazam-ibn-al-jawzi}
 
-## Kaydet
-El-Ezhari dedi ki: Elinde büyük ciltlerle ona gelirdim, o da derdi: Hanginiz size daha değerli? İstediğin bu hadislerin metnini söyle ki sana rivayet zincirini anlatayım, yoksa zincirini de anar mıyım ki metnini anlatayım? Ben ona metinleri anlatırdım, o da ezberlemesinden kaynaklanan aktarım zincirlerini anlatırdı; ve İbn Epil-Fawaris bundan bahsetti. {cite:muntazam-ibn-al-jawzi}
+## Hafıza
+El-Ezhari şöyle derdi: Onu büyük bir hayretle önüne getirirdim, o da derdi ki: Ey lütfen, bana aktarılan hadisleri hatırlat, sana onların bir rivayet zinciri olduğunu söyleyeyim, yoksa bir zinciri hatırlayıp sana öldüğünü mü söylüyorsun? Ona metinler derdim, o da ezberden rivayet zincirleri verirdi; İbn Ebi el-Favari ondan bahsederdi. {cite:muntazam-ibn-al-jawzi}

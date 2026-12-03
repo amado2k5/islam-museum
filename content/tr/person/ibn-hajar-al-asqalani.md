@@ -2,8 +2,8 @@
 id: person/ibn-hajar-al-asqalani
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-23, source: content/ar/person/ibn-hajar-al-asqalani.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/ibn-hajar-al-asqalani.md}
 ---
 
 ## Özet
@@ -52,6 +52,9 @@ Al-Suyuti, sultanlığa bağlılık yemini ettiği dönemde Halife Al-Musta'in'i
 
 ## Eserleri
 Hacı Halife'ye atfedilir: [[work/ilam-bi-man-wala-misr|Mısır'ın kim tarafından yönetildiği medyada]] و [[work/raf-al-isr-qudat-misr|Mısır yargıçlarına olan ısrarın kaldırılması]] و [[work/al-isaba-fi-tamyiz-al-sahaba|Yoldaşların Spesifikasyonunda Özgünlük]]. {cite:kashf-zunun-furqan}
+
+## İslami İçerik Ansiklopedisi'nde
+Kartta kendisi, 773 Hicri doğumlu ezberci, hadisâlim, hukukçu ve edebi figür Ebu el-Fadl Ahmed bin Ali el-Kinani el-Askelani olarak tanımlanır. Edebiyat ve şiire ilgi duymuş, bu alanda en üst seviyeye ulaşmış ve ardından hadise kendini adamıştır {cite:islamenc 108/10326}.
 
 ## Tomurcuklar için
 Hafız Şeyh al-İslam Ahmed ibn Ali ibn Hacar al-Asqalani, 'İnba' el-Ghamr' adlı eserin yazarıdır. Halife el-Musta'in'i öven ünlü şiirini yazdı ve el-Mustakfi II döneminde vefat etti.

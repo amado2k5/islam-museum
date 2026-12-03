@@ -2,17 +2,20 @@
 id: person/ibn-badran
 lang: tr
 source_lang: ar
-translators: ['Claude Code subagent (claude-haiku-5-5), machine translation, not read by a human']
-provenance: {generated_by: "Claude Code subagent (prose-gaps translation)", model: claude-haiku-5-5, run: prose-gaps-person-mt-b, source: "content/ar/person/ibn-badran.md"}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/ibn-badran.md}
 ---
 
 ## Özet
-Abdülkadir b. Mustafa b. Abdurrahim b. Muhammed, İbn Bedrân adıyla bilinir ve «el-Medhal ilâ mezhebi'l-İmâm Ahmed b. Hanbel» adlı kitabın yazarıdır. {cite:madkhal-ibn-badran-turki p.13} Kitabın taslağını 1338 hicri yılının cemaziyelevvel ayında Şam'da, Abdullah Paşa el-Azm medresesinde yazdı. {cite:madkhal-ibn-badran-turki p.13} 1346 hicri yılının rebiülahir ayında Şam'da vefat etti ve kitap ölümünden sonra basıldı. {cite:madkhal-ibn-badran-turki p.13}
+Abdul Kadir ibn Mustafa ibn Abd al-Rahim ibn Muhammed, İbn Badran olarak bilinir, "Al-Madkhal ila Madhhab al-İmam Ahmed ibn Hanbal" adlı kitabın yazarıdır {cite:madkhal-ibn-badran-turki p.13}. Kitabın taslağını 1338 Hicri Şam'da Abdullah Paşa el-Azm Okulu'nda Cumedül-Avvel adlı eserde yazdı {cite:madkhal-ibn-badran-turki p.13}. 1346 Hicri yılında, Rabi'al-Thani ayında Şam'da öldü ve kitap ölümünden sonra basıldı {cite:madkhal-ibn-badran-turki p.13}.
 
-## Zirikli'nin el-A'lâm'ında
-Zirikli onu Abdülkadir b. Ahmed b. Mustafa b. Abdurrahim b. Muhammed Bedrân olarak adlandırır ve vefatını 1346 hicri (1927 miladi) olarak verir. {cite:al-aalam vol. 4 p. 37} Onu Hanbelî bir fakih ve usulcü, edebiyat ve tarihi bilen, şiir de yazan biri olarak tanımlar; Dumâ'da, Şam yakınlarında doğmuş, Şam'da yaşayıp orada ölmüştür. {cite:al-aalam vol. 4 p. 37}
+## Al-Zarkali tarafından medyada
+Al-Zarkali ona Abdul Kadir bin Ahmed bin Mustafa bin Abdul Rahim bin Muhammad Badran adını vermiş ve ölümünü 1346 Hicri (1927) yılına tarihlendirmiştir. {cite:al-aalam vol. 4 p. 37} Onu, edebiyat ve tarih konusunda bilgili, şiir yazan, Şam yakınlarındaki Dumat'ta doğmuş, orada yaşamış ve orada ölmüş, ilkelere sahip bir Hanbali hukukçusu olarak tanımlar. {cite:al-aalam vol. 4 p. 37}
 
-Zirikli, İbn Bedrân'ın akideden selefi olduğunu, felsefi bir eğilimi bulunduğunu, sohbetinin güzel olduğunu, gösterişten hoşlanmadığını ve az ile yetindiğini söyler. {cite:al-aalam vol. 4 p. 37} Orta yaştan önce gözleri zayıfladı, son yıllarında felç geçirdi ve Hanbelilerin müftülüğüne getirildi. {cite:al-aalam vol. 4 p. 37} Bir süre Şam'ın eski binalarında kalan eserleri aramakla uğraştı; bazen bir ahşap merdiven ödünç alıp kendisi taşıyarak bir duvardaki yazıyı okumaya giderdi. {cite:al-aalam vol. 4 p. 37} Mağrib'i ziyaret etti ve doğunun manzaralarını üstün tutan bir hemzeli kaside yazdı. {cite:al-aalam vol. 4 p. 37}
+İnanç olarak Selefi olduğunu, felsefi eğilimleri olduğunu, terbiyeli olduğunu, görünüşünü sevmediğini ve geçimle yetindiğini söylüyor. {cite:al-aalam vol. 4 p. 37} Yaşlılıktan önce görme yetisi zayıfladı ve ilerleyen yıllarında felç geçirdi; Hanbali dini otoritesine atandı. {cite:al-aalam vol. 4 p. 37} Bir süre Şam'ın eski binalarında kalan antikaları aradı, bazen duvardaki yazıları okumak için elle taşımak üzere bir tahta merdiven ödünç aldı. {cite:al-aalam vol. 4 p. 37} Fas'ı ziyaret etti ve Doğu'nun görüşlerini övdüğü bir Hamziyya şiiri yazdı. {cite:al-aalam vol. 4 p. 37}
 
 ## Eserleri
-Zirikli, yazılarından basılmış olarak «el-Medhal ilâ Mezhebi'l-İmâm Ahmed b. Hanbel» ile iki cilt halinde İbn Kudâme'nin «Ravdatü'n-Nâzır» adlı usul kitabının şerhini sayar. {cite:al-aalam vol. 4 p. 37} Bunların arasında «Tehzîbü Târîhi İbn Asâkir» da vardır; on üç cüzün yedisi basılmış, geri kalanı yazmadır. {cite:al-aalam vol. 4 p. 37} Diğerleri ise tarihte «el-Âsâru'd-Dimaşkıyye ve'l-Me'âhidü'l-İlmiyye» ve Suriye'nin eski dini medreselerini anlatan «Mün'edemetü'l-Atlâl ve Müsâmeratü'l-Hayâl»dir. {cite:al-aalam vol. 4 p. 37}
+El-Zerkali, eserleri arasında "El-Medkhal ila Medhab el-İmam Ahmed bin Hanbal" ve "Sharh Rawdat al-Nazir by Ibn Qudamah" adlı eserini prensipler üzerine iki ciltte anmıştır. {cite:al-aalam vol. 4 p. 37} Bunlar arasında, on üç ciltlik yedi cilt basılan 'Tahdhib Tarikh Ibn Asakir' ve geri kalanlar el yazmasıdır. {cite:al-aalam vol. 4 p. 37} Bunlar arasında tarih alanında "Şam Antikaları ve Bilimsel Enstitüleri" ile Levant'ın eski dini enstitülerinde "Harabeleri Toplama ve Hayal Gücünü Oynama" yer alır. {cite:al-aalam vol. 4 p. 37}
+
+## İslami İçerik Ansiklopedisi'nde
+Kart, İbn Badran Abdul Kadir ibn Ahmed ibn Mustafa al-Dimashqi al-Dumi'yi prensipli bir Hanbali hukukçusu olarak tanımlar; onu felsefi eğilimli, edebiyat ve tarih bilgisine sahip bir Selefi ve şair olarak tanımlar. Ayrıca Şam'ın eski binalarında antikaları aramaya bir dönem adadığı ve ölümünü 1346 yılına tarihlendirdiği belirtilir {cite:islamenc 108/10418}.

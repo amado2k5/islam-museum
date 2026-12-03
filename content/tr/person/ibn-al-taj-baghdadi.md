@@ -2,11 +2,11 @@
 id: person/ibn-al-taj-baghdadi
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/ibn-al-taj-baghdadi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/ibn-al-taj-baghdadi.md}
 ---
 ## Özet
-Al-'Alaa ibn al-Tac al-Baghdadi al-Shafi'i, kendi döneminde Bağdat'ın imamı, hadis âlimi, usta anlatıcısı ve ileticisi; 793 Hicri yılında doğdu, el-Hasani ve el-Kasri'den, gençliğinde Ebu Hureyre ibn al-Dhahabi'den, Kahire ve Şam'daki bir gruptan da haber aldı. {cite:shadharat-dhahab}
+Al-Ala ibn Tac al-Bağdadi, Şafii İmamı, hadis âlim, kesin ve bol — zamanının Bağdat'ın güzel figürü; 793 hicri doğumlu, Al-Hasani ve Al-Qusri'nin öğrencisi, gençliğinde Ebu Huraira bin Al-Dhahabi'den, Kahire ve Şam'da ise bir gruptan eğitim aldı. {cite:shadharat-dhahab}
 
-## ilişkisi
-O, ahiret işlerinde doğru, iyi, etkili bir insandı; sık sık anlatan ve sadık bir ibadet eden biriydi. Okuma toplantılarına katıldı ve öğretmeye ve fetva vermeye büyük saygı duyuyordu. Birçok alanda bir gruba liderlik etti ve ona 'şivitçi' deniyordu. El-Dhahabi şöyle dedi: O soyluydu; 867 Hicri yılında öldü ve Bab Nasr mezarlığına defnedildi. {cite:shadharat-dhahab}
+## Statüsü
+Ahiret meselelerini tercih eden, aktarımda bol, ibadete kararlı, okuma oturumlarına bağlı, öğretme ve fetva vermesi konusunda büyük saygı gören ve birçok sanatta bir gruba liderlik eden doğru bir adamdı—ona el-Makari derlerdi; el-Dhahabi ünlü olduğunu söylerdi; 867'de öldü ve Bab Nasr mezarlığına defnedildi. {cite:shadharat-dhahab}

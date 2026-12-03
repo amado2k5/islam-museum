@@ -2,11 +2,11 @@
 id: person/ibn-hani-al-andalusi
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/ibn-hani-al-andalusi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/ibn-hani-al-andalusi.md}
 ---
 ## Özet
-Ünlü şair Ebu el-Kasım Muhammed bin Hani el-Ezdi el-Endülüs; Sevilla'da doğup büyüdü, Arapların şiirlerini ve haberlerini ezberledi ve Sevilla hükümdarıyla bağlantılıydı. Felsefi doktrinle suçlandı ve kral ona bu gizliliği tavsiye etti. Mağrip'e gitti, Cewhara el-Kaid ile tanıştı, onu övdü ve ardından Ali'nin oğulları Cafer ve Yahya'ya, M'sila'ya seyahat etti. {cite:wafayat-ayan}
+Ebu el-Kasım Muhammed bin Hani el-Ezdi el-Endülüs, ünlü şair; Sevilla'da doğup büyümüş, Arap şiiri ve efsanelerini ezberlemiş, Sevilla hükümdarıyla bağlantılıydı; kral onu filozof doktriniyle suçladı ve saklanmasını tavsiye etti—böylece Mağrip'e gitti, liderin özünüyle tanıştı, onu övdü ve ardından Ali'nin oğulları Jaafar ve Yahya'ya, M'sila'ya gitti. {cite:wafayat-ayan}
 
-## Al-Mu'izz'te
-Haberi Al-Mu'izz ibn Al-Mansur Al-Ubaidi'ye iletti, o da onun kutsamasını istedi ve ailesini kabul etmek üzere Mısır topraklarına gönderildi. Barqa'ya yerleşti ve orada öldürüldü; Al-Mu'izz hakkında birçok övgü ve güzel şiir yazdı. {cite:wafayat-ayan}
+## Keçilerin mahkemesinde
+Onun hakkında haber Al-Mu'izz ibn Al-Mansur Al-Ubeidi'ye ulaştı; onu çağırdı ve kayırdı; onunla birlikte Mısır'a gitti, sonra ailesinin yanına döndü, Cyrenaika'da durdu ve orada öldürüldü. Al-Mu'izz'e olan övgüsleri bol ve güzeldir. {cite:wafayat-ayan}
