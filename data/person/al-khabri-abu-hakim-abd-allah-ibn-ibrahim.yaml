@@ -23,7 +23,7 @@ periods: [period/buyid-seljuk-fatimid-era]
 regions: []
 story_roles:
   - { role: jurist, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
-sources: [source/mawsuat-a3lam-ulama-adaba]
+sources: [source/mawsuat-a3lam-ulama-adaba, source/al-aalam]
 status:
   review: published
   completeness: 3
@@ -35,3 +35,4 @@ provenance:
   run: prose-fill-persons-batch53
 relations:
   - { type: lived_in, target: place/khurasan, note: "Shafi'i scholar named after Khubr in the Nishapur district; region-level edge.", sources: [source/mawsuat-a3lam-ulama-adaba], confidence: low }
+  - { type: died_in, target: place/baghdad, note: "Al-Zirikli, al-A'lam, vol. 4 p. 63: he became well known and died in Baghdad.", sources: [source/al-aalam], confidence: medium }

@@ -7,6 +7,11 @@ label:
   fr: "al-Khatib al-Shirbini"
   ur: "الخطیب الشربینی"
 roles: [scholar]
+names:
+  - { kind: full, lang: ar, value: "شمس الدين محمد بن أحمد الشربيني الخطيب" }
+  - { kind: laqab, lang: ar, value: "شمس الدين" }
+  - { kind: nisba, lang: ar, value: "الشربيني" }
+  - { kind: nisba, lang: ar, value: "القاهري" }
 gender: male
 summary:
   ar: "محمد بن أحمد الشربيني، شمس الدين، فقيه شافعي ومفسر من أهل القاهرة، صاحب السراج المنير في تفسير القرآن ومغني المحتاج في شرح منهاج الطالبين؛ توفي سنة 977هـ الموافقة 1570م."
@@ -19,7 +24,7 @@ summary:
 wings: [people]
 regions: [egypt-nile]
 periods: [period/gunpowder-empires]
-sources: [source/al-aalam, source/wikidata, source/alam-zirikli-dar-al-ilm-2002, source/tdv-sirbini-hatib]
+sources: [source/al-aalam, source/wikidata, source/alam-zirikli-dar-al-ilm-2002, source/tdv-sirbini-hatib, source/shadharat-dhahab]
 external_ids:
   wikidata: Q12187052
   viaf: "27237410"

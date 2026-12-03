@@ -9,12 +9,12 @@ names:
   - { kind: nisba, lang: ar, value: "الزبيدي" }
   - { kind: nisba, lang: ar, value: "الأنصاري" }
 gender: male
-roles: [scholar, jurist]
+roles: [scholar, jurist, historian]
 traditions: [sunni]
 died: { edtf: "1410", hijri: "0812", calendar: julian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
 summary:
-  ar: "فقيه شافعي من زَبِيد، يُعرف بابن النقاش، توفي سنة 812هـ ⁦(1410م)⁩."
-  en: "Shafi'i jurist of Zabid, known as Ibn al-Naqqash; died 812 AH (1410 CE)."
+  ar: "مؤرخ من زَبِيد باليمن، وفقيه شافعي يُعرف بابن النقاش، توفي سنة 812هـ ⁦(1410م)⁩."
+  en: "Historian of Yemen from Zabid, and Shafi'i jurist known as Ibn al-Naqqash; died 812 AH (1410 CE)."
   es: "el jurista shafií de Zabid, conocido como Ibn al-Naqqash; murió en 812 d. H. (1410 d. C.)."
   fr: "le juriste shafi'ite de Zabid, connu sous le nom d'Ibn al-Naqqash; décédé en 812 AH (1410 CE)."
   ur: "زبید کے شافعی فقیہ، ابن النقاش کے نام سے مشہور؛ وفات 812ھ ⁦(1410ء)⁩۔"
@@ -27,7 +27,7 @@ regions: [arabia]
 story_roles:
   - { role: jurist, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
 external_ids: { wikidata: "Q16162366", viaf: "55558138" }
-sources: [source/mawsuat-a3lam-ulama-adaba, source/wikidata]
+sources: [source/mawsuat-a3lam-ulama-adaba, source/wikidata, source/al-aalam]
 status:
   review: published
   completeness: 3

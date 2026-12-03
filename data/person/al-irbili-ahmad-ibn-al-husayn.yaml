@@ -3,6 +3,8 @@ class: person
 label: { ar: "الإربلي أحمد بن الحسين", en: "Al-Irbili, Ahmad ibn al-Husayn", es: "Al-Irbili, Ahmad ibn al-Husayn", fr: "Al-Irbili, Ahmad ibn al-Husayn", ur: "العربیلی، احمد بن الحسین" }
 names:
   - { kind: full, lang: ar, value: "أحمد بن الحسين بن أحمد بن معالي الإربلي" }
+  - { kind: kunya, lang: ar, value: "أبو عبد الله" }
+  - { kind: laqab, lang: ar, value: "شمس الدين" }
 gender: male
 roles: [scholar]
 traditions: [sunni]
@@ -22,7 +24,7 @@ periods: [period/crusades-ayyubid-mamluk]
 regions: [levant-iraq]
 story_roles:
   - { role: scholar, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
-sources: [source/mawsuat-a3lam-ulama-adaba]
+sources: [source/mawsuat-a3lam-ulama-adaba, source/al-aalam]
 status:
   review: published
   completeness: 3
