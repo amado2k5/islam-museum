@@ -2,21 +2,21 @@
 id: concept/samm-abras
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/samm-abras.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/samm-abras.md}
 ---
 
 ## Doğa
-O gekodur ve yaratıcısına {cite:canon-ibn-sina-print-v1 p.600} denir.
+Bir duvar kertenkelesi, aynı zamanda yaratıcı olarak da adlandırılır {cite:canon-ibn-sina-print-v1 p.600}.
 
 ## Süslemeler
-Dikenleri, uyuz ve ezilmiş siğilleri çekmek için sarmak, siğil ve tırnakları çıkarmak için ise kullanılır. Ayrıca, kurutulduğunda yağ ile karıştırıldığında kabak üzerinde saç çıkmasına neden olur {cite:canon-ibn-sina-print-v1 p.600}.
+Ezilip dikenler ve parça parçaları üzerine konulduğunda, onları çıkarır ve siğiller ile odunsu siğillerin üzerinde çıkarır; kuru tipin, yağla karıştırıldığında yanıklarda tüy çıkardığı söylenir {cite:canon-ibn-sina-print-v1 p.600}.
 
 ## Fiiller ve Özellikler
-İdrarı ve kanı, erkek çocukların yemek pişirme sırasında oturduklarında fıtık nedeniyle büyük fayda sağlar {cite:canon-ibn-sina-print-v1 p.600}.
+İdrarının ve kanının, çocuklarda fıtıklarda kaynar suya konulduğunda çok faydalı olduğu söylenir {cite:canon-ibn-sina-print-v1 p.600}.
 
 ## Baş organları
-Karaciğerinin diş ağrısını hafiflettiği ve başı daşınıp dişlerin aşınmış bölgelerine konduğunda ağrının hemen geçtiği söylenir {cite:canon-ibn-sina-print-v1 p.600}.
+Karaciğerinin diş ağrısını yatıştırdığı ve çürük dişlerin üzerine vurularak başının hemen ağrıyı hafiflettiği söylenir {cite:canon-ibn-sina-print-v1 p.600}.
 
 ## toksinler
-Bölünür ve akrep sokmasına {cite:canon-ibn-sina-print-v1 p.601} yerleştirilir.
+Parçalanır ve akrep sokmasına yerleştirilir {cite:canon-ibn-sina-print-v1 p.601}.

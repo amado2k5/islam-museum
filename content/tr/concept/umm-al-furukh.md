@@ -2,12 +2,12 @@
 id: concept/umm-al-furukh
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/umm-al-furukh.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/umm-al-furukh.md}
 ---
 ## Tanım
-Um al-Farukh, bir koca, anne, iki kız kardeş veya baba ile annenin iki veya daha fazla çocuğunu içeren miras meselesi için kullanılan bir unvandır. Ailede bulunan birçok ok nedeniyle bu isim, yavrularıyla çevrili bir kuşa benzetildiği için verilmiştir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3402}
-Açıklığı nedeniyle Al-Baljaa, Hakim Şurayye döneminde gerçekleştiği için Al-Shurayhiyyah olarak adlandırılır. Her aile meselesi için bir unvan olduğu söylenir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3402}
+Yavru annesi, miras yoluyla bir koca, anne, tam tarafta iki kız kardeş ve iki veya daha fazla kardeş ile adlandırılan bir durumdur. Adını, yetiştirdiği birçok paydan alır; örneğin, bir kuşun yavrularıyla çevrili olması gibi. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3402}
+Ayrıca açıklığı nedeniyle 'balja' ve zamanında ortaya çıkan yargıç el-şilah'ın adını taşıyan 'al-sharayhiya' olarak da adlandırılır; bazıları bu ismin on davaya ulaşan her davaya ait olduğunu söyler. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3402}
 
-## Hisseler
-Koca yarısını alır, iki kız kardeş anne için üçte ikisini, anne altıda birini ve annenin çocukları üçte birini alır, toplamda on pay. Çoğunluk görüşüne göre orijinal altı kişidir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3403}
+## Hisse senetleri
+Koca yarısını alır, baba tarafındaki tam kız kardeşler üçte ikisini, anneye bir sadd, üvey kardeşler üçte birini alır; toplamda on ve çoğunluk görüşüne göre kural altıdır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3403}

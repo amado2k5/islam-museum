@@ -2,15 +2,15 @@
 id: concept/ushri
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/ushri.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/ushri.md}
 ---
-## Özet
-"Ash-Ashr", sakinlerinin vergi değil, ondalık ödediği toprakların tanımıdır. Vergiye karşılık [[concept/kharaj|gelir]]. {cite:futuh-buldan-maarif-1407 p.419}
+## Genel Bakış
+*Ushri* (ondalık diyarı), sakinlerinin toprak vergisi (*kharaj*) yerine ondalık (*'görevli*) ödediği toprakları tanımlar. Bu, bir karşılığıdır [[concept/kharaj|apse]]. {cite:futuh-buldan-maarif-1407 p.419}
 
 ## Ülkelerin fetihlerinde
-Al-Baladhuri, Al-Tuff kaynaklarının topraklarının Dhi Qar'dan sonra Araplar tarafından yerleşildiğini ve fetihin İşra olduğunu belirtir. Aynı şekilde, o kaynakların toprakları da kesildi ve halkı El-Kadisiye ve El-Medeyn'den sonra kaçtı. {cite:futuh-buldan-maarif-1407 p.419}
+Al-Baldhuri, Dhuqar ve fetihten sonra Arapların diktiği Al-Taf kaynaklarının topraklarının ondalık toprakları haline geldiğini belirtir. Aynı şekilde, bu kaynakların toprakları da El-Kadisiye ve El-Mada'in'den sonra halkı tarafından verilmiştir. {cite:futuh-buldan-maarif-1407 p.419}
 
-Ayrıca, Ṣāf pınarlarının İshaq ibn İbrahim ibn Mus'ab eyaletinde el-Mutawakkil tarafından Sawadiyah yapıldığı da belirtilir. {cite:futuh-buldan-maarif-1407 p.419}
+Ayrıca, El-Taf kaynaklarının İshaq ibn İbrahim ibn Mus'ab'ın el-Mutevakkil döneminde el-Safed topraklarına dönüştüğü de belirtilir. {cite:futuh-buldan-maarif-1407 p.419}
 
-Burada bahsedilmeyenler: hukukçulara göre ondalık vergilerinin ayrıntılı kararları. Ek bir kaynağa ihtiyaç var.
+Burada kaydedilmemişse: Hukukçular arasında ondalıklarla ilgili kararların detayları. Ek bir kaynağa ihtiyacınız var.

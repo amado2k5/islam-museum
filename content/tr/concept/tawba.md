@@ -2,8 +2,8 @@
 id: concept/tawba
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-23, source: content/ar/concept/tawba.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/tawba.md}
 ---
 ## Özet
 İbn İshak'a göre Ka'b'ın rivayetinde, 'Allah'ın tövbesi' üç kişi için kesintiden sonra duyurulur ve Ka'b, tövbesini zenginliği ve konuşmasının doğruluğuyla ilgili olarak sayar. {cite:ibn-hisham-saqqa 4/180-181}
@@ -131,3 +131,9 @@ El-Taberi, Tafsir'de bilinir [[passage/quran-2-37|37. Ayet]] Tövbe, Allah'a dö
 ## Şeyh Ömer Abdul Kafi'nin dersinden: Faydalar Kitabı'nın Açıklaması (Bölüm 10)
 
 Şeyh, günah işlediklerinde af dileyip Allah'ı hatırlayan, bu yüzden günahları için af dileyenlerin tanımını belirtir. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep10 00:32:30} ⁦(needs_source: صياغة التسجيل مضطربة)⁩
+
+## İslami İçerik Ansiklopedisi'nde
+Kartta, Allah'ın kullarına olan merhameti içinde onlar için tövbe emrettiği ve günahları ne kadar ağır olursa olsun tövbe edenlere merhamet ve af vaat ettiği belirtilir. Bu, peygamberlerin halklarına çağrısıdır ve Kur'an ile Sünnet'ten alınan delillerin her Müslüman üzerindeki yükümlülüğü ve bunu yapmak için inisiyatif alma gerekliliği konusunda birleştiği ve İslam imamlarının bu konuda oybirliğiyle hemfikir olduğu belirtilmektedir. {cite:islamenc 114/22425}
+
+## İslami İçerik Ansiklopedisi'nde: Başka Bir Kart
+Başka bir kart ise tövbeyi, geçmiş günahlar için pişmanlık, onları hemen terk etmek ve Tanrı korkusu, alçakgönüllülük ve O'nun merhametine umut ederek geri dönmemeye karar vermek olarak tanımlar. {cite:islamenc 114/22558}
