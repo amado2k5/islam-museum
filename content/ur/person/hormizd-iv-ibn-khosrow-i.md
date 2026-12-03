@@ -2,12 +2,14 @@
 id: person/hormizd-iv-ibn-khosrow-i
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/hormizd-iv-ibn-khosrow-i.md}
 ---
-## خلاصہ
-ہرمز بن کسریٰ انوشیروان ساسانی فارسی بادشاہوں میں سے ایک بادشاہ تھے۔ طبری نے انہیں «ذکر ملک ہرمز بن کسریٰ انوشیروان» کے عنوان کے تحت ذکر کیا ہے۔ {cite:tabari-tarikh-abu-al-fadl j.2 p.172}
 
-طبری اس مقام پر ان کے دورِ حکومت کے سالوں اور واقعات کے بارے میں جو کچھ کہا گیا، روایت کرتے ہیں۔ ان کے طرزِ حکمرانی کی تفصیلات کے لیے اضافی ماخذ درکار ہے۔
+## جائزہ
+ہرمزد ابن خسرو انوشیروان، ساسانی فارسیوں کے بادشاہ۔ الطبری نے انہیں "ہرمزد بن خسرو انوشیروان کی حکومت" کے عنوان سے ذکر کیا ہے۔ {cite:tabari-tarikh-abu-al-fadl j.2 p.172}
+
+اس مرحلے پر، الطبری اپنی حکمرانی اور امور کے سالوں کے بارے میں کہی گئی باتیں پیش کرتے ہیں۔ ان کی حکومت کی تفصیلات کے لیے اضافی ذرائع درکار ہیں۔
 
 ## دینوری کے ہاں
-[[person/abu-hanifa-al-dinawari|دینوری]] کہتے ہیں کہ ہرمز بن کسریٰ کی ماں ترکوں کے خاقان کی بیٹی تھی، اور اس کے باپ کی جانشینی کی وصیت لکھ کر موبذ کے پاس رکھی گئی تھی۔ {cite:akhbar-tiwal-amir p. 74} {cite:akhbar-tiwal-amir p. 75} اس کے عدل کی مثال میں وہ بتاتے ہیں کہ ہرمز نے اپنے بیٹے پرویز پر جرمانہ کیا کیونکہ اس کے گھوڑے نے ایک کھیت خراب کیا تھا۔ {cite:akhbar-tiwal-amir p. 77} {cite:akhbar-tiwal-amir p. 78} اس کے دور کے گیارہویں سال دشمنوں نے اسے گھیر لیا: ترکوں کا شاہ ہرات تک آ گیا اور رومی بادشاہ نصیبین کی طرف بڑھا۔ {cite:akhbar-tiwal-amir p. 78}
+[[person/abu-hanifa-al-dinawari|الدناواری]] وہ کہتے ہیں کہ خسرو کے بیٹے ہرمزد ترک خاقان کی بیٹی کے بیٹے تھے، اور ان کے والد کی تقرری لکھی گئی اور بڑے پادری کے سپرد کی گئی۔ {cite:akhbar-tiwal-amir p. 74} {cite:akhbar-tiwal-amir p. 75} ان کی عدالت کی مثال کے طور پر روایت ہے کہ ہرمزد نے اپنے بیٹے پرویز کو اس لیے جرمانہ کیا کیونکہ اس کے گھوڑے نے فصل کو نقصان پہنچایا۔ {cite:akhbar-tiwal-amir p. 77} {cite:akhbar-tiwal-amir p. 78} اپنی حکومت کے گیارہویں سال میں، اسے دشمنوں نے گھیر لیا: ترک شاہ ہرات پہنچا، اور رومی بادشاہ نسیبس کی طرف پیش قدمی کی۔ {cite:akhbar-tiwal-amir p. 78}

@@ -2,11 +2,12 @@
 id: person/harb-ibn-salm
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/harb-ibn-salm.md}
 ---
 
-## خلاصہ
-حرب بن سلم بن زیاد، اموی دور کے ایک شخص، جو [[person/sallam-ibn-ziyad|سلم بن زیاد]] کے بیٹے تھے۔ بلاذری «فتوح البلدان» میں روایت کرتے ہیں کہ ایک نہر ان کی طرف منسوب ہوئی، اور انہوں نے اس پر عبدالاعلیٰ بن عبداللہ بن عامر سے جھگڑا کیا {cite:futuh-buldan-maarif-1407}۔
+## جائزہ
+حرب ابن سلیم ابن زیاد، اموی دور سے، بیٹے [[person/sallam-ibn-ziyad|سالم بن زیاد]]. البلدوری نے "فتوحات العرادة" میں ذکر کیا کہ ایک دریا ان کے نام پر رکھا گیا تھا، اور اس پر عبدالعلاء ابن عبداللہ ابن امیر کے ساتھ تنازعہ ہوا۔ {cite:futuh-buldan-maarif-1407}
 
-## نہر کا واقعہ
-جب فیصلہ عبدالاعلیٰ کے حق میں ہونے لگا تو حرب ان کے پاس آئے اور کہا کہ انہیں جھگڑے پر افسوس ہے اور نہر ان کی ہے۔ عبدالاعلیٰ نے نہر انہیں واپس کر دی۔ پھر عبدالاعلیٰ کے آزاد کردہ غلاموں نے حرب سے کہا کہ وہ اس وقت آئے جب فیصلہ ان کے آقا کے حق میں جا چکا تھا۔ حرب نے جواب دیا کہ وہ جو چیز انہیں دے دی گئی ہے، اس سے کبھی پیچھے نہیں ہٹیں گے {cite:futuh-buldan-maarif-1407}۔
+## دریا کی داستان
+جب فیصلہ عبد العلاء کے حق میں آیا تو حرب اس کے پاس آئے اور کہا کہ وہ اس جھگڑے پر افسوس کرتے ہیں اور دریا ان کا ہے۔ عبد العلاء نے دریا واپس کر دیا۔ پھر عبد العلاء کے ساتھیوں نے حرب کو بتایا کہ وہ صرف اس وقت آئے جب ان کے مالک کے حق میں فیصلہ سنایا گیا تھا۔ حرب نے جواب دیا کہ وہ کبھی اس سے پیچھے نہیں ہٹے گا جو اس نے اسے دیا ہے۔ {cite:futuh-buldan-maarif-1407}
