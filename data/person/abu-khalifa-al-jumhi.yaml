@@ -17,11 +17,11 @@ provenance:
   generated_by: "Devin (SWE-2 Medium)"
   model: "SWE-2 Medium"
   run: prose-fill-persons-batch33
-sources: [source/muruj-al-dhahab]
+sources: [source/muruj-al-dhahab, source/al-aalam, source/shadharat-dhahab]
 status:
   review: published
   completeness: 3
-born: { edtf: "821", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Dhahabi, Siyar; al-Khatib al-Baghdadi, Tarikh" }
-died: { edtf: "918", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Dhahabi, Siyar; al-Khatib al-Baghdadi, Tarikh" }
+born: { edtf: "821", hijri: "0206", calendar: gregorian, precision: year, derived: true, note: "al-Zirikli, al-A'lam vol. 5 p. 148: 206-305 AH, equated by him with 821-917 CE. {cite:al-aalam vol. 5 p. 148}", sources: [source/al-aalam] }
+died: { edtf: "917", hijri: "0305", calendar: gregorian, precision: year, derived: true, note: "al-Zirikli, al-A'lam vol. 5 p. 148: died 305 AH, equated by him with 917 CE; Ibn al-Imad lists the death among the events of 305 AH, in Rabi' al-Akhir {cite:shadharat-dhahab vol. 4 p. 27}.", sources: [source/al-aalam, source/shadharat-dhahab] }
 relations:
   - { type: died_in, target: place/basra, note: "From text: توفي بالبصرة سنة خمس وثلثمائة {cite:", sources: [source/muruj-al-dhahab] }

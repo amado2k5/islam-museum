@@ -3,9 +3,8 @@ id: person/abu-ishaq-al-marwazi
 lang: ar
 source_lang: ar
 translators: []
-provenance: { generated_by: "localmodel (Ollama: extract qwen3.5:27b, draft qwen3.5:27b, judge qwen2.5:32b)", model: qwen3.5:27b, run: localmodel-person-3, source: "ابن خلكان، وفيات الأعيان" }
+provenance: { generated_by: "localmodel (Ollama: extract qwen3.5:27b, draft qwen3.5:27b, judge qwen2.5:32b)", model: qwen3.5:27b, run: localmodel-person-3; prose-gaps-vast-35, source: "ابن خلكان، وفيات الأعيان؛ ابن العماد، شذرات الذهب، ج4 ص217-218" }
 ---
-
 ## موجز
 
 هو أبو إسحاق إبراهيم بن أحمد بن إسحاق المروزي الفقيه الشافعي، إمام عصره في الفتوى والتدريس. {cite:wafayat-ayan vol. 1 p. 26-27} أخذ الفقه عن أبي العباس بن سريج وبرع فيه، وانتهت إليه الرياسة بالعراق بعد ابن سريج، وصنف كتبا كثيرة، وشرح مختصر المزني. {cite:wafayat-ayan vol. 1 p. 27}
@@ -21,3 +20,8 @@ provenance: { generated_by: "localmodel (Ollama: extract qwen3.5:27b, draft qwen
 ## نسبته
 
 المروزي نسبة إلى مرو الشاهجان، وهي إحدى كراسي خراسان أربع مدن: هذه ونيسابور وهراة وبلخ. {cite:wafayat-ayan vol. 1 p. 27}
+
+## عند ابن العماد: «شذرات الذهب»
+يذكره ابن العماد في وفيات سنة 340 هـ باسم أبي إسحاق المروزي إبراهيم بن أحمد، شيخ الشافعية وصاحب ابن سريج وذو التصانيف، ويقول إن رئاسة مذهب الشافعي ببغداد انتهت إليه، وإنه انتقل في آخر عمره إلى مصر فمات في رجب ودفن عند ضريح الشافعي. {cite:shadharat-dhahab vol. 4 p. 217}
+
+وينقل عن الإسنوي أنه كان إماماً جليلاً غواصاً على المعاني، ورعاً زاهداً، أخذ عن ابن سريج وانتهت إليه رياسة العلم ببغداد، وانتشر الفقه عن أصحابه في البلاد. {cite:shadharat-dhahab vol. 4 p. 218} وينقل عن العبادي أنه خرج من مجلسه إلى البلاد سبعون إماماً. {cite:shadharat-dhahab vol. 4 p. 218}

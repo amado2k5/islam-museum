@@ -32,7 +32,7 @@ status:
   review: published
   completeness: 1
 born: { edtf: "1030", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Dhahabi (Siyar)" }
-died: { edtf: "1122", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Dhahabi (Siyar) Agrees with Wikidata Q134545934 (P570, a statement without a reference), item revision 2445326446, read on 13 November 2026.", sources: [source/wikidata] }
+died: { edtf: "1123", hijri: "0516", calendar: gregorian, precision: year, derived: true, note: "Ibn al-Imad lists the death among the events of 516 AH, in Dhu al-Hijja, in his nineties {cite:shadharat-dhahab vol. 6 p. 81}; that month falls in early 1123 CE (derived). Wikidata Q134545934 (P570) read on 13 November 2026 gives 1122, the year in which 516 AH began.", sources: [source/shadharat-dhahab, source/wikidata] }
 relations:
   - { type: died_in, target: place/baghdad, note: "Wikidata Q1530 (P20); corroboration recommended.", sources: [source/wikidata], confidence: medium }
   - { type: lived_in, target: place/abbasid-caliphate, note: "Wikidata Q12536 (P27); corroboration recommended.", sources: [source/wikidata], confidence: medium }
