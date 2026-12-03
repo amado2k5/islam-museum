@@ -1,6 +1,9 @@
 id: person/ahmad-ibn-abdallah-al-barqi
 class: person
 label: { ar: "أحمد بن عبد الله البرقي", en: "Ahmad ibn Abdallah al-Barqi", fr: "Ahmad ibn Abdallah al-Barqi", es: "Ahmad ibn Abdallah al-Barqi", ur: "احمد بن عبداللہ البرقی" }
+names:
+  - { kind: full, lang: ar, value: "أحمد بن عبد الله بن عبد الرحيم بن سعية بن أبي زرعة الزهري المصري، أبو بكر بن البرقي" }
+  - { kind: kunya, lang: ar, value: "أبو بكر" }
 roles: [historian, scholar]
 gender: male
 died:
@@ -17,13 +20,14 @@ summary:
   id: "Abu Bakr al-Barqi, dari kaum Barqa, meriwayatkan hadits dan merupakan seorang yang terpercaya dan dapat diandalkan. Dikatakan bahwa saudaranya Muhammad telah menyusun sejarah tersebut tetapi tidak menyelesaikannya, sehingga ia menyelesaikannya dan meriwayatkannya, dan sanadnya hanya satu. Ia sedang berjalan di pasar hewan ketika seekor hewan menabraknya dan ia meninggal pada hari itu juga, dan itu terjadi pada bulan Ramadan tahun ini {cite:muntazam-ibn-al-jawzi p. 152}."
 wings: [people]
 periods: [period/abbasid-early]
-regions: [maghreb]
+regions: [maghreb, egypt-nile]
 provenance:
   layer: own-research
   source: "المنتظم لابن الجوزي ⁦(ط حيدرآباد 1357، ج5، سنة 270)⁩، قراءة آبل فيجن"
   generated_by: "Devin (SWE-2 Medium) from Apple Vision OCR"
   run: lib-muntazam-258-349-batch34
-sources: [source/muntazam-ibn-al-jawzi]
+sources: [source/muntazam-ibn-al-jawzi, source/shadharat-dhahab]
 status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 Medium)" }
 relations:
+  - { type: lived_in, target: place/misr, note: "المصري ⁦(شذرات الذهب ج3 ص297)⁩؛ نسبة، لا إقامة مثبتة.", sources: [source/shadharat-dhahab], confidence: low }
   - { type: lived_in, target: place/barqa, note: "Place association from the person's nisba/name ⁦(البرقي)⁩; denotes association, not proven residence.", sources: [source/muntazam-ibn-al-jawzi], confidence: low }

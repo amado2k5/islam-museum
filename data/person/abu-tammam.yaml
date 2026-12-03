@@ -15,14 +15,16 @@ summary:
   ur: "عظیم شاعر؛ اموریم کی فتح کے سال 223 کے لیے اس نے اپنی مشہور غزل لکھی، جس میں تلوار کو کتابوں سے زیادہ خبروں کا ذریعہ قرار دیا اور مذاق کے ساتھ متضاد بیان کیا، پھر رپورٹوں اور ستاروں پر سوالیہ نشان لگایا۔ نجومیوں نے ایک منحوس عروج و شکست کی پیشین گوئی کی تھی۔ 523}۔"
   tr: "Büyük şair, Hicri 23 yılında el-Mu'tasim'in Amorium'u fethini anlatan ünlü şiirinde şöyle buyurmuştur: \"Kılıç, haberlerinde kitaplardan daha doğrudur; ucu ciddiyet ile şaka arasındaki çizgidir.\" Astrologlar, el-Mu'tasim'e sefere hazırlanırken, burçların uğursuz olduğunu ve yenileceğini tahmin etmişlerdi, ancak zaferi inkar edilemezdi. {cite:tarikh-khulafa-minhaj-1434 p. 523}. El-Mas'udi ayrıca bazılarının \"Gizli Kitap\" olarak adlandırdığı \"El-Hamasa\" adlı kitabı yazmış ve Ebu Bekir el-Suli onun hayatı ve şiirleri hakkında bir kitap derlemiştir. {cite:muruj-al-dhahab p. 463}"
   id: "Penyair besar itu, dalam puisinya yang terkenal tentang penaklukan Amorium oleh al-Mu'tasim pada tahun 23 Hijriah, berkata: \"Pedang lebih benar dalam menyampaikan kabar daripada buku; ujungnya adalah garis pemisah antara keseriusan dan candaan.\" Para ahli astrologi telah meramalkan kepada al-Mu'tasim, ketika ia sedang mempersiapkan kampanye, bahwa horoskopnya tidak beruntung dan bahwa ia akan dikalahkan, namun kemenangannya tak terbantahkan. {cite:tarikh-khulafa-minhaj-1434 hlm. 523}. Al-Mas'udi juga menulis buku \"Al-Hamasa,\" yang oleh sebagian orang disebut \"Kitab yang Tersembunyi,\" dan Abu Bakr al-Suli menyusun sebuah buku tentang kehidupan dan puisinya. {cite:muruj-al-dhahab hlm. 463}"
+born: { edtf: "0804", hijri: "0188", calendar: julian, precision: year, status: tradition, derived: true, note: "188هـ ⁦(804م)⁩ عند الزركلي ⁦(الأعلام ج2 ص165)⁩؛ التحويل مشتق.", sources: [source/al-aalam] }
 gender: male
 wings: [people]
 periods: [period/abbasid-early]
 died: { edtf: "845", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: EI2; al-Dhahabi (Siyar) Confirmed on 13 November 2026 against Wikidata Q1750054 (P570, a statement with a reference), item revision 2557593690.", sources: [source/wikidata] }
 relations:
-  - { type: born_in, target: place/jasim, note: "Wikidata Q4116040 (P19); corroboration recommended.", sources: [source/wikidata], confidence: medium }
-  - { type: died_in, target: place/mosul, note: "Wikidata Q83317 (P20); corroboration recommended.", sources: [source/wikidata], confidence: medium }
-  - { type: died_in, target: place/baghdad, note: "Wikidata Q1530 (P20); corroboration recommended.", sources: [source/wikidata], confidence: medium }
+  - { type: born_in, target: place/jasim, note: "ولد في جاسم من قرى حوران بسورية عند الزركلي ⁦(الأعلام ج2 ص165)⁩؛ يوافق ويكيداتا Q4116040.", sources: [source/al-aalam, source/wikidata], confidence: high }
+  - { type: died_in, target: place/mosul, note: "ولي بريد الموصل وتوفي بها عند الزركلي ⁦(ج2 ص165)⁩ وابن العماد ⁦(ج3 ص143)⁩؛ يوافق ويكيداتا Q83317.", sources: [source/al-aalam, source/shadharat-dhahab, source/wikidata], confidence: high }
+  - { type: lived_in, target: place/baghdad, note: "استقدمه المعتصم إلى بغداد فأقام في العراق ⁦(الأعلام ج2 ص165)⁩؛ حُذف من قبل قيد died_in بغداد من ويكيداتا Q1530 لأن الزركلي وابن العماد يجعلان وفاته بالموصل.", sources: [source/al-aalam], confidence: medium }
+  - { type: traveled_to, target: place/misr, note: "رحل إلى مصر ⁦(الأعلام ج2 ص165)⁩.", sources: [source/al-aalam], confidence: medium }
   - { type: related_to, target: person/al-mutasim-abi-ishaq, sources: [source/tarikh-khulafa-minhaj-1434] }
   - { type: authored, target: work/hamasa-abu-tammam, sources: [source/wafayat-ayan] }
 provenance:
@@ -31,5 +33,5 @@ provenance:
   generated_by: "Devin (SWE-2 High) from Apple Vision OCR"
   run: lib-tarikh-khulafa-batch-26
 external_ids: { wikidata: "Q1750054", viaf: "62346122" }
-sources: [source/tarikh-khulafa-minhaj-1434, source/muruj-al-dhahab, source/wafayat-ayan, source/nihayat-al-arab-nuwayri-vol1-scan, source/wikidata]
+sources: [source/tarikh-khulafa-minhaj-1434, source/muruj-al-dhahab, source/wafayat-ayan, source/nihayat-al-arab-nuwayri-vol1-scan, source/wikidata, source/al-aalam, source/shadharat-dhahab]
 status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 High)" }

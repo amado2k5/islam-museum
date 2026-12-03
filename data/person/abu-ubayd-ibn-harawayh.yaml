@@ -5,7 +5,7 @@ names:
   - { kind: full, lang: ar, value: "القاضي أبو عبيد علي بن الحسين بن حرب ابن حربويه" }
   - { kind: full, lang: ar, value: "علي بن الحسين بن حرب" }
 gender: male
-roles: [jurist]
+roles: [jurist, judge]
 traditions: [sunni]
 died: { hijri: "0319", edtf: "0932~", calendar: julian, precision: year, status: tradition, derived: true, note: "الشيرازي: مات سنة تسع عشرة وثلاثمائة ⁦(PDF ص58)⁩. حاشية المحقق: السبكي يوافق الشيرازي، وفي الطبعة «سبع» وهو وهم من الناسخ ⁦(PDF ص58)⁩.", sources: [source/tabaqat-fuqaha-abbas-1981] }
 summary:
@@ -17,7 +17,7 @@ summary:
   tr: "Kadı Ebu Ubeyd İbn Harbaveyh, Hicri 319 yılında vefat etmiştir (kaynak: tabaqat-fuqaha-abbas-1981 s. 58). Kendisi çoğunlukla Ebu el-Abbas İbn Surayj'ın sahabelerindendir (kaynak: tabaqat-fuqaha-abbas-1981 s. 58)."
   id: "Hakim Abu Ubaid Ibn Harbawayh wafat pada tahun 319 H {cite:tabaqat-fuqaha-abbas-1981 hlm. 58}, dari golongan yang sebagian besar adalah sahabat Abu al-Abbas Ibn Surayj {cite:tabaqat-fuqaha-abbas-1981 hlm. 58}."
 wings: [people]
-sources: [source/tabaqat-fuqaha-abbas-1981]
+sources: [source/tabaqat-fuqaha-abbas-1981, source/shadharat-dhahab]
 provenance:
   layer: "own-research"
   source: "طبقات الفقهاء ⁦(تحقيق إحسان عباس)⁩ PDF ص54–58"
@@ -34,4 +34,5 @@ occupations:
     note: "bootstrap from roles, 1 Nov 2026 merge map; dates, places and kind to be read in the Phase 3 sweep"
     sources: [source/tabaqat-fuqaha-abbas-1981]
 relations:
+  - { type: lived_in, target: place/misr, note: "قاضي مصر عند ابن العماد ⁦(شذرات الذهب ج4 ص93)⁩.", sources: [source/shadharat-dhahab], confidence: medium }
   - { type: lived_in, target: place/baghdad, note: "Qadi of the tabaqa mostly composed of Abu al-Abbas ibn Surayj's companions; Ibn Surayj's teaching circle was Baghdad. Inferred.", sources: [source/tabaqat-fuqaha-abbas-1981], confidence: low }
