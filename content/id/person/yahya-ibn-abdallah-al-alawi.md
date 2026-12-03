@@ -2,8 +2,8 @@
 id: person/yahya-ibn-abdallah-al-alawi
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/person/yahya-ibn-abdallah-al-alawi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/yahya-ibn-abdallah-al-alawi.md}
 ---
 ## Ikhtisar
 Yahya ibn Abdullah ibn Hasan al-Alawi, salah satu dari dua ulama Hasan al-'Ilad. Al-Suyuti menyebutkan bahwa Abdullah ibn Mus'ab al-Zubayri mencemarkan reputasinya di hadapan al-Rashid, dengan alasan bahwa ia memanggilnya untuk bangkit. Yahya menantangnya di hadapan al-Rashid, dan al-Zubayri meninggal pada hari yang sama. Ia adalah pihak dalam [[event/yahya-zubayri-mubahala|Mubhala]] {cite:tarikh-khulafa-minhaj-1434 p.460-461}.

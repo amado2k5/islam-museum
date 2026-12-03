@@ -2,8 +2,8 @@
 id: person/zaynab-bint-sulayman
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/person/zaynab-bint-sulayman.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/zaynab-bint-sulayman.md}
 ---
 ## Ikhtisar
 Zaynab bint Sulayman ibn Ali. Al-Mas'udi menceritakan bahwa dia adalah wanita paling berpengetahuan di Banu Hashim dan merupakan bagian dari dewan Khayzuran. [[person/al-mahdi|Mahdi]] Dia memerintahkan mereka belajar dari sopan santunnya, karena dia adalah wanita tua yang mengenal yang tertua di antara mereka {cite:muruj-al-dhahab p. 303-305}.

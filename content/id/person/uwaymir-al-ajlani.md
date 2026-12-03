@@ -2,15 +2,15 @@
 id: person/uwaymir-al-ajlani
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/person/uwaymir-al-ajlani.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/uwaymir-al-ajlani.md}
 ---
 
 ## Ringkasan
-[[group/ansar|pendukung]] Ouimir Al-Ajlani, seorang sahabat dari cabang Bani Ajlan sukunya, setelah Nabi kembali dari Tabuk pada tahun kesembilan kalender Hijriah, {cite:mubarakpuri-raheeq ص439} Antara dia dan istrinya [[event/lian-between-uwaymir-and-his-wife|Dia mengucapkan sumpah kutukan.]].
+[[group/ansar|أنصار]] أويمير العجلاني، رفيق من فرع بني عجلان من قبيلته؛ بعد عودة النبي من تبوك في السنة التاسعة من التقويم الهجري، {cite:mubarakpuri-raheeq ص439} بينه وبين زوجته [[event/lian-between-uwaymir-and-his-wife|يقسم قسم اللعنة]].
 
-## Insiden penghinaan
-Suami mengusir istrinya dari rumah, dan akibatnya, mereka saling mengutuk di hadapan Nabi dengan nama yang disebutkan dalam Surah An-Nur dalam Al-Qur'an, sehingga Nabi memisahkan mereka {cite:mubarakpuri-raheeq ص439}.
+## حادثة الشتائم
+طرد الزوج زوجته من المنزل، ونتيجة لذلك لعنتا بعضهما البعض أمام النبي بأينام ذكرت في سورة النور في القرآن، ففصلهما النبي {cite:mubarakpuri-raheeq ص439}.
 
 ## Untuk pengunjung muda
-Oweimer menuduh istrinya di hadapan Nabi; sesuai dengan itu, Nabi menerapkan aturan kutukan bersama yang disebutkan dalam Al-Qur'an dan kemudian memisahkan mereka.
+اتهم عويمر زوجته أمام النبي؛ وبناء على ذلك، طبق النبي حكم اللعنة المتبادلة المذكور في القرآن ثم فصلهما.

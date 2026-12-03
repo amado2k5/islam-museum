@@ -2,14 +2,14 @@
 id: person/urwa-ibn-udhayna-al-tamimi
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/urwa-ibn-udhayna-al-tamimi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/urwa-ibn-udhayna-al-tamimi.md}
 ---
-## Ringkasan
-Urwah ibn Udhaynah al-Tamimi, saudara Bilal al-Khariji. Al-Mas'udi menyebutkan bahwa ia adalah yang pertama berkata, 'Tidak ada hukuman kecuali Allah,' ketika al-Ash'ath melewatinya saat ia membaca dokumen arbitrase atas Banu Tamim dengan sukacita {cite:muruj-al-dhahab p.683-684}.
+## Ikhtisar
+Urwah ibn 'Udhaynah al-Tamimi, saudara Bilal al-Khurij. Al-Mas'udi menceritakan bahwa ia adalah orang pertama yang berkata: "Tidak ada hukuman kecuali dari Allah" ketika al-Ash'ath melewatinya saat membaca dokumen arbitrase Bani Tamim dengan sukacita {cite:muruj-al-dhahab p.683-684}.
 
-## Posisi tentang Surat Kabar
-Urwah berkata kepada Al-Ash'ath: Apakah kalian memerintah agama Allah, manusia? Kemudian dia memukulnya dengan pedangnya, dan pukulan itu mengenai kelemahan kudanya, dan Al-Ash'ath {cite:muruj-al-dhahab p.683-684} selamat.
+## Posisinya terhadap dokumen
+Urwah berkata kepada Al-Ash'ath: "Apakah engkau akan menjadikan orang sebagai penguasa dalam agama Allah?" Kemudian ia menyerangnya dengan pedangnya. Pukulan itu mengenai bagian belakang kudanya, dan Al-Ashath melarikan diri. {cite:muruj-al-dhahab p.683-684}.
 
 ## Siapa yang pertama memerintah?
-Al-Mas'udi melaporkan di tempat lain bahwa dikatakan Urwah adalah yang pertama memerintah di Siffin, dan dikatakan Yazid ibn Asim al-Muharibi, serta dikatakan seorang pria dari Banu Sa'd ibn Zayd dari Manat. Masalah ini diperdebatkan menurut dia {cite:muruj-al-dhahab p.129}.
+Al-Mas'udi menyebutkan di tempat lain bahwa Urwah adalah yang pertama memerintah di Siffin, dan dikatakan bahwa Yazid ibn Asim al-Muharrabi, dan dikatakan bahwa ia adalah orang dari Banu Sa'd ibn Zayd Manat. Oleh karena itu, masalah ini menjadi bahan perselisihan menurut pendapatnya {cite:muruj-al-dhahab p.129}.
