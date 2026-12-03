@@ -2,8 +2,8 @@
 id: person/al-shafii
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-23, source: content/ar/person/al-shafii.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/al-shafii.md}
 ---
 ## Ringkasan
 Muhammad ibn Idris al-Shafi'i al-Muttalibi, Imam mazhab Shafi'i, meninggal pada masa al-Ma'mun. {cite:tarikh-khulafa-minhaj-1434 p.518}
@@ -110,3 +110,6 @@ Sheikh meminta para pendengar untuk menuliskan "delapan" yang disebutkan dan mem
 
 ## Dari program "Wanafs wa wa Othera" oleh Omar Abdelkafi
 Sheikh menceritakan bahwa Al-Shafi'i telah melewati tujuh puluh tahun dengan gigi putih yang kuat. Ketika ditanya, ia berkata bahwa ini adalah amanah yang Allah jaga sejak kecil, sehingga Ia melewatinya di usia tua. Sheikh menjelaskan hal ini dengan mengatakan bahwa ia melindungi mereka dari mengonsumsi benda terlarang, dari menghina kehormatan orang, dan mencemarkan nama baik mereka ⁦(needs_source: القصة من رواية الشيخ)⁩. {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep08 00:07:30} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep08 00:08:00} Lihat: [[concept/iftira|Fitnah terhadap penciptaan]].
+
+## Dalam Ensiklopedia Konten Islam
+Kartu tersebut mengidentifikasi Imam al-Shafi'i Muhammad ibn Idris ibn al-Abbas al-Qurashi al-Muttalibi sebagai lahir di Gaza pada tahun 150 H. Ayahnya meninggal muda, sehingga ia tumbuh sebagai yatim piatu dalam asuhan ibunya, yang kembali bersamanya ke Mekah pada usia dua tahun. Disebutkan bahwa ia beralih ke dunia panahan hingga melampaui teman-temannya, kemudian dalam bahasa Arab dan kemudian dalam ilmu Syariah. Abu Ubaid dikutip mengatakan bahwa ia tidak pernah melihat orang yang lebih rasional daripada al-Shafi'i. Kematiannya diperkirakan pada tahun 204 H {cite:islamenc 108/10374}.

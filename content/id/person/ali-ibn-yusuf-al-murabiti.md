@@ -2,23 +2,26 @@
 id: person/ali-ibn-yusuf-al-murabiti
 lang: id
 source_lang: ar
-translators: ['Claude Code subagent (claude-haiku-5-5), machine translation, not read by a human']
-provenance: {generated_by: "Claude Code subagent (prose-gaps translation)", model: claude-haiku-5-5, run: prose-gaps-person-4-mt, source: "content/ar/person/ali-ibn-yusuf-al-murabiti.md"}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/ali-ibn-yusuf-al-murabiti.md}
 ---
 ## Ringkasan
-Ali bin Yusuf bin Tasyfin, amir Murabithun setelah ayahnya, Yusuf bin Tasyfin. {cite:tarikh-ibn-khaldun-ibar p.1669}
+Ali ibn Yusuf ibn Tashfin, komandan Almoravid setelah ayahnya Yusuf ibn Tashfin. {cite:tarikh-ibn-khaldun-ibar p.1669}
 
-## Pertemuannya dengan Ibnu Tumart
-Ibnu Tumart menemuinya di masjid Marrakesh pada hari Jumat, menasihatinya dan berbicara kepadanya dengan keras. Malik bin Wuhayb al-Jazza', seorang ahli nujum, telah memberinya kabar gembira tentang kedatangan "pemilik konjungsi", dan Ibnu Tumart mencarinya tetapi tidak menemukannya. {cite:tarikh-ibn-khaldun-ibar p.1669}
+## Pertemuannya dengan Ibn Tomart
+Ibn Tumart menemuinya di masjid Marrakech pada hari Jumat, menegurnya, dan berbicara dengan keras. Malik ibn Wahib al-Jaza', yang merupakan setara bintang-bintang, telah memberinya kabar gembira tentang penulis Al-Qur'an, sehingga Ibn Tumart mencarinya, tetapi ia melewatkannya. {cite:tarikh-ibn-khaldun-ibar p.1669}
 
-## Catatan untuk peneliti
-- Informasi ini hanya berasal dari Ibnu Khaldun; memerlukan sumber tambahan.
+## Catatan untuk Peneliti
+- Informasi dari Ibn Khaldun saja; sumber tambahan diperlukan.
 
-## Entri dalam al-Zirikli
-Entri al-Zirikli untuk Ali bin Yusuf bin Tasyfin al-Lamtuni, Abu al-Hasan, menyebutnya Amir al-Muslimin di Marrakesh dan penguasa kedua negara Murabithun, serta menempatkan hidupnya antara 477 dan 537 H (1084-1143 M). {cite:al-aalam vol. 5 p. 33} Ia menyebutkan bahwa Ali lahir di Ceuta dan dibaiat di Marrakesh setelah wafatnya ayahnya pada tahun 500 H, sesuai wasiat ayahnya. {cite:al-aalam vol. 5 p. 33} Ia mengutip al-Salawi bahwa Ali menguasai wilayah yang belum pernah dikuasai ayahnya dan mengikuti cara ayahnya dalam segala urusannya, serta mengutip Ibnu Khallikan bahwa ia penyabar, berwibawa, saleh dan adil. {cite:al-aalam vol. 5 p. 33}
+## Terjemahannya di media
+Al-Zarkali menerjemahkan Ali ibn Yusuf ibn Tashfin al-Lamtuni, Abu al-Hasan, menggambarkannya sebagai pangeran Muslim di Marrakesh dan raja kedua dinasti Almoravid. Ia mencatat umur antara tahun 477 dan 537 H, yaitu 1084 dan 1143 M. {cite:al-aalam vol. 5 p. 33} Ia mengatakan bahwa ia lahir di Ceuta dan telah bersumpah setia setelah kematian ayahnya pada tahun 500 H, berdasarkan perjanjiannya sendiri di Marrakesh. {cite:al-aalam vol. 5 p. 33} Dilaporkan dari Al-Salawi bahwa ia memerintah tanah yang tidak dimiliki ayahnya dan mengikuti jejak ayahnya dalam urusannya, dan dari Ibn Khallikan ia mengatakan bahwa ia bersikap pemurah, bermartabat, benar, dan adil. {cite:al-aalam vol. 5 p. 33}
 
-## Ekspedisi di al-Andalus dan akhir kekuasaannya
-Al-Zirikli menyebutkan bahwa ia menyeberang ke al-Andalus untuk jihad pada tahun 503 H, berlayar dari Ceuta dengan pasukan lebih dari seratus ribu penunggang kuda hingga Cordoba, lalu merebut kota Talamut, Majrit, Wadi al-Hijara dan 27 benteng di wilayah Toledo, kemudian kembali. {cite:al-aalam vol. 5 p. 33} Pada masanya muncul Muhammad bin Abd Allah yang bergelar al-Mahdi, yaitu Ibnu Tumart; ia tidak mampu memadamkan fitnahnya, urusannya menjadi kacau, dan ia wafat karena duka di Marrakesh, meski kabar kematiannya tidak diumumkan selama tiga bulan. {cite:al-aalam vol. 5 p. 33} Al-Zirikli menyebutkan masa kekhalifahannya 36 tahun tujuh bulan. {cite:al-aalam vol. 5 p. 33}
+## Jihadnya di Andalusia dan Akhir Hubungannya
+Al-Zarkali menyebutkan bahwa ia pergi ke al-Andalus sebagai pejuang pada tahun 503 H, menyeberangi laut dari Ceuta dengan pasukan lebih dari seratus ribu penunggang kuda, mencapai Cordoba, kemudian menaklukkan kota Talmud, Misrat, Lembah Batu, dan 27 benteng dari distrik Toledo, lalu kembali. {cite:al-aalam vol. 5 p. 33} Pada masa kehidupannya, Muhammad ibn Abdullah, yang dijuluki Al-Mahdi, yang berarti Ibn Tumart, muncul, tetapi ia tidak mampu menahan godaan dan urusannya menjadi tidak stabil. Ia meninggal dalam kesedihan di Marrakesh, dan berita kematiannya baru dipublikasikan tiga bulan kemudian. {cite:al-aalam vol. 5 p. 33} Masa suksesinya adalah 36 tahun tujuh bulan. {cite:al-aalam vol. 5 p. 33}
 
-## Dalam Shadharat al-Dhahab
-Ibnu al-Imad mencatatnya di antara peristiwa tahun 537 H, tahun ketika al-Zirikli juga menetapkan wafatnya; ia menyebutnya Amir al-Muslimin dan penguasa Maghrib, yang kembali kepada keadilan, agama, ibadah dan niat baik, serta sangat mengutamakan orang-orang yang tekun beribadah. {cite:shadharat-dhahab vol. 6 p. 188-189} Ia menyebutkan, dengan mengutip *al-'Ibar*, bahwa Ibnu Tumart memberontak terhadapnya, kemudian sahabatnya Abd al-Mu'min juga, dan bahwa ia wafat pada bulan Rajab dalam usia enam puluh satu tahun dan digantikan oleh putranya Tasyfin. {cite:shadharat-dhahab vol. 6 p. 189} Ia mengutip Ibnu al-Ahdal bahwa ia termasuk pemimpin petunjuk dalam ilmu dan amal. {cite:shadharat-dhahab vol. 6 p. 189}
+## Dalam pecahan emas
+Ibn al-Imad menyebutkannya dalam peristiwa tahun 537 H, tahun di mana al-Zarkali menandai kematiannya, menggambarkannya sebagai Panglima Muslim, penguasa Maghreb, yang dikenal karena keadilan, kesalehan, pengabdian, pengabdian yang baik, dan pengorbanan besar terhadap para jamaah. {cite:shadharat-dhahab vol. 6 p. 188-189} Ia mengatakan, mengutip 'Al-Ibar,' bahwa Ibn Tumart melompat ke arahnya, lalu sahabatnya Abd al-Mu'min, dan ia meninggal di Rajab pada usia enam puluh satu tahun, dan setelahnya, putranya Tashfin mengambil alih. {cite:shadharat-dhahab vol. 6 p. 189} Diceritakan dari Ibn al-Ahdal bahwa ia termasuk di antara pemimpin terkemuka dalam pengetahuan dan praktik. {cite:shadharat-dhahab vol. 6 p. 189}
+
+## Dalam Ensiklopedia Konten Islam
+Kartu tersebut mengidentifikasi Abu al-Hasan Ali ibn Yusuf ibn Tashfin sebagai sultan Berber, raja Almoravid, dan penguasa Maghreb. Kartu tersebut menyatakan bahwa ia lahir pada tahun 477 dan menggantikan ayahnya pada tahun 500 H. Kartu tersebut menggambarkannya sebagai pemberani, tekun, adil, serta menghormati dan berkonsultasi dengan para cendekiawan, dan mencatat kematiannya pada tahun 537 {cite:islamenc 108/10337}.

@@ -2,8 +2,8 @@
 id: person/al-saih-al-alawi
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/person/al-saih-al-alawi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/al-saih-al-alawi.md}
 ---
 ## Ikhtisar
 Al-Sa'ih Al-Alawi Abu Bakr Ali bin Muhammad Al-Khurasani adalah keturunan Sufi Al-Hasan bin Ali. Ibn Al-Nadim mengatakan bahwa seni kimia berhasil baginya, menurut pendapat orang-orang dalam kerajinan ini. {cite:fihrist-ibn-al-nadim p.506}
