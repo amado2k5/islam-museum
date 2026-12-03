@@ -2,15 +2,12 @@
 id: person/afrasiyab
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-person-03
-  source: content/en/person/afrasiyab.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/afrasiyab.md}
 ---
+
 ## Résumé
-Afrasiyab est le roi légendaire des Touraniens dans la tradition iranienne, ennemi de Kay Khusraw, qui le tua. Les auteurs musulmans en firent un Turc, et des dynasties turques revendiquèrent sa descendance.
+Afrasiab, le roi légendaire des Tawarides selon la tradition iranienne, était un ennemi de Kay Khosrow qui l'a tué. Les historiens musulmans lui ont promis à la Turquie, et des familles turciques ont revendiqué sa lignée.
 
 ## Récit de l'Encyclopédie de l'Islam
-L'Encyclopédie de l'Islam (2e édition), dans un article signé H. A. R. Gibb, présente Afrasiyab comme le roi légendaire des Touraniens selon la tradition iranienne. Dans l'Avesta, surtout les Yashts, il est l'adversaire de Kavi Haosrava (Kay Khusraw), dont il assassina traîtreusement le père, Syavarshan (Siyawush). Il aurait pu être à l'origine un chef historique de tribus touraniennes, probablement elles-mêmes de souche iranienne. Dans le Shahnama et chez les auteurs musulmans, qui puisaient dans le Khwadaynamak, il combattit Manushchihr ; après le meurtre de Siyawush, Kay Khusraw lui livra une longue guerre. Afrasiyab s'enfuit en Azerbaïdjan, fut capturé et tué de la propre main de Kay Khusraw. Les Touraniens furent identifiés aux Turcs, et des dynasties turques comme les Qarakhanides et les Seldjoukides revendiquèrent sa descendance. {cite:encyclopaedia-of-islam-2 vol. 1 p. 258}
+L'Encyclopédie islamique (deuxième édition, signée H. A. R. Gibb) décrit Afrasiab comme le roi légendaire des Tawarinides dans la tradition iranienne, et dans l'Avesta (surtout Yashtat), l'ennemi de Kawi Hausrava, c'est-à-dire Kay Khosrow, fut perhisonnément tué. Il pourrait avoir été à l'origine un chef historique des tribus turaniennes, très probablement d'origine iranienne. Dans le Shahnameh et selon les historiens musulmans citant Khodaynamek, Manushehir combattit, et après la mort de Siavash, Kaikhosrow le combattit pendant une longue guerre. Afrasiab s'enfuit en Azerbaïdjan, captura et tua Keykhosrow de ses propres mains. Il réconcilia l'histoire entre les Tawarinides et les Turcs, avec des familles turques telles que les Karakhanides et les Seldjoukides revendiquant sa lignée. {cite:encyclopaedia-of-islam-2 vol. 1 p. 258}

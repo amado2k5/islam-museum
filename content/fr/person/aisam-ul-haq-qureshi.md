@@ -2,42 +2,44 @@
 id: person/aisam-ul-haq-qureshi
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/aisam-ul-haq-qureshi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/aisam-ul-haq-qureshi.md}
 ---
 ## Résumé
-Aisam-ul-Haq Qureshi est un ancien joueur de tennis professionnel pakistanais spécialisé en double, né à Lahore le 17 mars 1980. Il est le seul Pakistanais à avoir atteint une finale de Grand Chelem, ce qu'il a fait deux fois à l'US Open 2010 — en double masculin avec l'Indien Rohan Bopanna et en double mixte avec Květa Peschke. {cite:wikipedia-aisam-ul-haq-qureshi-en} {cite:wikipedia-aisam-ul-haq-qureshi-ar}
+Issam-ul-Haq Qureshi est un ancien joueur de tennis pakistanais spécialisé en double. Il est né à Lahore le 17 mars 1980. Il est le seul Pakistanais à avoir atteint la finale d'un tournoi du Grand Chelem, ayant atteint la finale du double masculin à l'US Open 2010 avec l'Indien Rohan Bobanna, et atteint la finale du double mixte du même tournoi avec la joueuse tchèque Kvita Bešek. {cite:wikipedia-aisam-ul-haq-qureshi-en} {cite:wikipedia-aisam-ul-haq-qureshi-ar}
 
-Il a atteint son meilleur classement en double en juin 2011, le 8e mondial, remporté 18 titres ATP Tour, est le joueur pakistanais de coupe Davis le plus titré et capitaine de l'équipe depuis 2022, préside la Fédération pakistanaise de tennis depuis février 2024, et a pris sa retraite des tournois ATP Tour en novembre 2025. {cite:wikipedia-aisam-ul-haq-qureshi-en}
+Il a atteint son meilleur classement en double en juin 2011, remporté dix-huit titres ATP, est le joueur le plus titré de l'histoire de la Coupe Davis du Pakistan et est capitaine de l'équipe depuis 2022. Il préside la Fédération pakistanaise de tennis depuis février 2024 et a pris sa retraite des tournois de ligue en novembre 2025. {cite:wikipedia-aisam-ul-haq-qureshi-en}
 
-En dehors du terrain, il est connu pour la campagne « Stop War Start Tennis » qu'il a menée avec Bopanna, pour avoir partagé avec lui le prix humanitaire Arthur Ashe 2010, et pour avoir servi comme ambassadeur de bonne volonté du PNUD. {cite:wikipedia-aisam-ul-haq-qureshi-en}
+En dehors du terrain, il s'est fait connaître comme sa partenaire Bobana dans la campagne « Stop the War and Start Tennis », et ensemble il a remporté le prix humanitaire Arthur Ashe en 2010, et a été nommé ambassadeur de bonne volonté pour le Programme des Nations Unies pour le développement. {cite:wikipedia-aisam-ul-haq-qureshi-en}
 
 ## Carrière
-Qureshi est né et a grandi à Lahore dans une famille pendjabi, a fréquenté la Crescent Model Higher Secondary School et n'a commencé le tennis qu'à 14 ans, entraîné par son grand-père maternel Khawaja Iftikhar Ahmed, dix fois champion national et champion de toute l'Inde avant la Partition ; sa mère Nosheen Ihtsham était également une ancienne championne nationale féminine. Il a été éduqué à l'Université du Pendjab. {cite:wikipedia-aisam-ul-haq-qureshi-en}
+Qureshi est né à Lahore et a grandi dans une famille pendjabi. Il a étudié à la Crescent Model School et a commencé à jouer au tennis tard à l'âge de quatorze ans sous la direction de son grand-père maternel et premier entraîneur, Khawaja Iftikhar Ahmed, qui avait été dix fois champion national et champion de l'Inde avant l'indépendance du Pakistan. Sa mère, Noshin Ehtesham, était également une ancienne championne nationale de tennis féminin. Il a fait ses études universitaires à l'Université du Pendjab. {cite:wikipedia-aisam-ul-haq-qureshi-en}
 
-En tant que junior, il a atteint la 7e place mondiale en 1998, le meilleur classement junior jamais détenu par un Pakistanais, est devenu professionnel cette année-là et a fait ses débuts en Coupe Davis ; au cours de sa carrière, il est devenu le joueur pakistanais de coupe Davis le plus titré, a mené l'équipe aux play-offs du Groupe mondial en 2005, et a été nommé capitaine de l'équipe en 2022. {cite:wikipedia-aisam-ul-haq-qureshi-en} {cite:wikipedia-aisam-ul-haq-qureshi-ar}
+Il s'est illustré en tant que junior, atteignant la septième place mondiale au classement junior en 1998, le plus haut rang atteint par un junior pakistanais. Il est devenu professionnel la même année et a disputé son premier match de Coupe Davis, devenant le joueur le plus titré de l'histoire du Pakistan lors du tournoi et le plus grand nombre de victoires. Il a mené l'équipe aux qualifications du Groupe mondial en 2005 et a été nommé capitaine en 2022. {cite:wikipedia-aisam-ul-haq-qureshi-en} {cite:wikipedia-aisam-ul-haq-qureshi-ar}
 
-En simple, il a atteint la 125e place mondiale en décembre 2007, et son meilleur résultat en Grand Chelem a été le deuxième tour de Wimbledon cette année-là. {cite:wikipedia-aisam-ul-haq-qureshi-en}
+En simple, son meilleur classement était la 125e place mondiale en décembre 2007, et il a atteint le deuxième tour à Wimbledon la même année, marquant son meilleur résultat en simple aux Grand Chelems. {cite:wikipedia-aisam-ul-haq-qureshi-en}
 
-Son apogée en double a eu lieu en 2010, lorsqu'il a atteint à la fois la finale du double masculin avec Bopanna et la finale du double mixte avec Peschke à l'US Open ; il a atteint sept autres demi-finales majeures et s'est qualifié trois fois pour les finales ATP en double. Il a remporté le Masters de Paris en 2011 avec Bopanna et l'Open de Miami en 2013 avec Jean-Julien Rojer, parmi ses 18 titres du circuit. {cite:wikipedia-aisam-ul-haq-qureshi-en}
+En double, son apogée a été en 2010 lorsque, avec Rohan Bobana, il a atteint la finale du double masculin à l'US Open, la finale du double mixte avec Kvita Biškeh, atteint sept autres demi-finales dans des tournois majeurs et s'est qualifié trois fois pour le tournoi de fin de saison en double. Il a atteint sa 8e place mondiale en juin 2011, a remporté le titre du Paris Masters en 2011 avec Bobana, et le titre du Miami Open en 2013 avec Jean-Julien Roger. {cite:wikipedia-aisam-ul-haq-qureshi-en}
 
-Aux Jeux de solidarité islamiques de 2005 à La Mecque, il a représenté le Pakistan et remporté trois médailles d'or, en simple, en double et en épreuve par équipes. {cite:wikipedia-aisam-ul-haq-qureshi-en}
+En 2005, il a représenté le Pakistan aux Jeux de solidarité islamique à La Mecque et a remporté trois médailles d'or en simple, en double et par équipes. {cite:wikipedia-aisam-ul-haq-qureshi-en}
 
-Il est devenu président de la Fédération pakistanaise de tennis en février 2024, a lancé un programme de recherche de talents pour les joueurs pakistanais et a pris sa retraite des tournois ATP Tour en novembre 2025 tout en restant membre de l'équipe de Coupe Davis. {cite:wikipedia-aisam-ul-haq-qureshi-en}
+Il a assumé la présidence de la Fédération pakistanaise de tennis en février 2024, lancé un programme de découverte de talents au Pakistan, et pris sa retraite des tournois de la Ligue professionnelle en novembre 2025 tout en restant membre de l'équipe de la Coupe Davis. {cite:wikipedia-aisam-ul-haq-qureshi-en}
 
 ## Œuvres
-Ses 18 titres ATP en double sont menés par le Paris Masters 2011 et le Miami Open 2013, et ses deux finales de Grand Chelem ont toutes deux eu lieu à l'US Open 2010. {cite:wikipedia-aisam-ul-haq-qureshi-en}
+Qureshi a remporté dix-huit titres lors des tournois de double de la ligue, notamment le Masters de Paris en 2011 et le Miami Open en 2013, et a atteint deux finales du Grand Chelem, toutes deux à l'US Open 2010. {cite:wikipedia-aisam-ul-haq-qureshi-en}
 
-Ses records nationaux — le seul Pakistanais à avoir atteint une finale du Grand Chelem, et le joueur pakistanais de la Coupe Davis le plus titré — se tirent aux côtés de distinctions nationales telles que la Pride of Performance (2004) et le Sitara-e-Imtiaz (2010). {cite:wikipedia-aisam-ul-haq-qureshi-en}
+Il détient deux records pakistanais : il est le seul Pakistanais à avoir atteint une finale du Grand Chelem et le joueur le plus titré de l'histoire de son pays en matchs de Coupe Davis, remportant plus de matchs que tout autre joueur pakistanais. {cite:wikipedia-aisam-ul-haq-qureshi-en}
+
+Il a reçu des médailles nationales telles que la Médaille de la Fierté de la Performance en 2004, la Médaille du Rideau d'Excellence en 2010, le Prix de la Performance du Président en 2002, et le Prix de la Paix de la Jeunesse du Pakistan en 2007. {cite:wikipedia-aisam-ul-haq-qureshi-en}
 
 ## Positions et critiques
-Cette section présente les positions rapportées par les sources ; elle n'est pas le verdict du musée sur aucune d'entre elles.
+Cette section doit être lue comme une présentation de diverses positions citées dans des sources, et non comme un jugement du musée.
 
-Son partenariat en double en 2002 avec le joueur israélien Amir Hadad à Wimbledon et à l'US Open a suscité une controverse chez lui : la Fédération pakistanaise de tennis l'a menacé d'expulsion de la Coupe Davis, et l'ITF est intervenue pour contraindre la fédération à retirer cette menace. Qureshi a déclaré à l'époque, comme le cite l'article : « Je n'aime pas que la religion ou la politique interfèrent avec le sport. » {cite:wikipedia-aisam-ul-haq-qureshi-en}
+Qureshi a suscité la controverse en 2002 lorsqu'il a participé à Wimbledon et à l'US Open en double avec le joueur israélien Amir Haddad. La Fédération pakistanaise de tennis a menacé de l'expulser de l'équipe de la Coupe Davis, jusqu'à ce que la Fédération internationale de tennis intervienne et la force à retirer sa menace. À l'époque, comme rapporté dans l'article, Qureshi a déclaré : « Je n'aime pas que la religion ou la politique interfèrent dans le sport. » {cite:wikipedia-aisam-ul-haq-qureshi-en}
 
-Avec son partenaire indien Rohan Bopanna, il a construit un message de paix à travers le tennis : tous deux ont fondé la campagne « Stop War Start Tennis », visant à jouer un match à la frontière entre l'Inde et le Pakistan, ont partagé le prix humanitaire Arthur Ashe 2010 et le prix de l'image de l'année pour la paix et le sport, et Qureshi a rejoint le club Champions for Peace et a été nommé ambassadeur de bonne volonté du PNUD en novembre 2010. {cite:wikipedia-aisam-ul-haq-qureshi-en}
+Avec son partenaire indien Rohan Bobanna, il a construit un message de paix à travers le tennis, fondant la campagne « Stop the War and Start Tennis » visant à organiser un match à la frontière entre l'Inde et le Pakistan. Ensemble, ils ont remporté le prix humanitaire Arthur Ashe en 2010 et le prix « Image de l'année » décerné par Peace and Sport. Qureshi a rejoint le club « Champions for Peace » et a été nommé ambassadeur de bonne volonté du Programme des Nations Unies pour le développement en novembre 2010. {cite:wikipedia-aisam-ul-haq-qureshi-en}
 
-Les sources utilisées ici ne mentionnent aucune école pour Qureshi : les articles ne mentionnent aucune religion pour lui, et l'énoncé religieux de Wikidata donne l'islam de façon générique — une valeur de données structurées unique ne nommant aucune école — donc le musée ne mentionne aucune école. {cite:wikipedia-aisam-ul-haq-qureshi-en} {cite:wikidata-aisam-ul-haq-qureshi}
+Les sources invoquées ici ne mentionnent pas de doctrine Qurayshi : les articles en anglais, en arabe et en ourdou ne mentionnent aucune religion pour lui, et Wikidata mentionne « l'islam » sous une forme générale dans l'énoncé religieux, qui est la valeur d'une seule déclaration qui ne nomme pas de doctrine ; par la suite, le musée ne prouve pas sa doctrine. {cite:wikipedia-aisam-ul-haq-qureshi-en} {cite:wikidata-aisam-ul-haq-qureshi}
 
-## Sources
-- Les entités sources définies citées ci-dessus, enregistrées dans `data/source/`.
+## Références
+- Les sources citées ci-dessus, qui sont enregistrées dans `data/source/`.

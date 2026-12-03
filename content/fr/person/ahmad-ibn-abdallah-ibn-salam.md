@@ -2,17 +2,13 @@
 id: person/ahmad-ibn-abdallah-ibn-salam
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-person-03
-  source: content/en/person/ahmad-ibn-abdallah-ibn-salam.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/ahmad-ibn-abdallah-ibn-salam.md}
 ---
-## Présentation
-Ahmad ibn Abd Allah ibn Salam, client du calife [[person/harun-al-rashid|Harun al-Rashid]], est mentionné comme traducteur par Ibn al-Nadim dans le « Fihrist ». {cite:fihrist-ibn-al-nadim p. 51-53}
+## Vue d'ensemble
+Ahmad bin Abdallah bin Salam, l'un des agents du calife [[person/harun-al-rashid|Harun al-Rashid]]. Ibn al-Nadim le mentionne dans « Al-Furist » comme traducteur. {cite:fihrist-ibn-al-nadim p. 51-53}
 
-## Les traductions
-Ibn al-Nadim dit qu'il traduisit le « Livre des Hanifs » des Sabéens d'Ibrahim, son ouverture, les feuillets, la Torah, l'Évangile et les livres des prophètes et des disciples, de l'hébreu, du grec et du sabéen vers l'arabe. Il décrit sa traduction comme mot à mot, sans polissage ni embellissement, par crainte d'altération. {cite:fihrist-ibn-al-nadim p. 51-53}
+## Traductions
+Ibn al-Nadim dit qu'il traduisit le « Livre des Rectifiés » des Sabiens d'Abraham, traduisant son ouverture, ses rouleaux, la Torah, l'Évangile et les livres des prophètes et disciples de l'hébreu, du grec et du sabien en arabe. Il décrit sa traduction mot pour mot, sans aucun polissage ni embelliment, par crainte de déformation. {cite:fihrist-ibn-al-nadim p. 51-53}
 
-Les années de sa naissance et de sa mort ne sont pas établies ici et nécessitent une source supplémentaire.
+Ses années de naissance et de décès ne sont pas précisées ici et nécessitent des sources supplémentaires.
