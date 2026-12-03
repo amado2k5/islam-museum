@@ -2,18 +2,15 @@
 id: person/al-ala-ibn-jariya
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-person-04
-  source: content/en/person/al-ala-ibn-jariya.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/al-ala-ibn-jariya.md}
 ---
-## Résumé
-Chef de [[group/thaqif|Thaqif]] et allié des Banu Zuhra ibn Kilab ; il devint musulman après la conquête de La Mecque, et le Prophète lui donna cent chameaux à [[place/al-jirana|al-Ji’rana]], sur la part de [[concept/al-muallafa-qulubuhum|ceux dont les cœurs sont ralliés]], pour se concilier son peuple et ses alliés {cite:ibn-hisham-saqqa 4/136}.
 
-## Dans la Sira d’Ibn Hisham
-Al-Ala’ était l’allié des Banu Zuhra dans la jahiliyya et dans l’islam ; il avait de l’influence et son avis était suivi parmi Thaqif et les tribus alliées. Le Prophète lui donna cent chameaux du butin de Hunayn pour apaiser les cœurs de son peuple et établir la paix à al-Ta’if et aux alentours {cite:ibn-hisham-saqqa 4/136}.
+## Résumé
+Président [[group/thaqif|Al, Saqif]] et allié de Banu Zuhrah ibn Kalb ; il devint musulman après la conquête de La Mecque, et le Prophète lui donna cent chameaux en [[place/al-jirana|Voisins]] Dans une partie [[concept/al-muallafa-qulubuhum|Ceux dont le cœur a été gagné]], pour réconcilier son peuple et ses alliés {cite:ibn-hisham-saqqa 4/136}.
+
+## Dans la biographie d'Ibn Hisham
+Al-Alaa était un allié de Banu Zuhrah tant à l'époque pré-islamique que dans l'islam, et il jouissait d'une influence et d'une opinion loyale parmi les Thaqif et les tribus alliées ; le Prophète lui donna cent chameaux issus du butin d'Al-Hunayn pour apaiser le cœur de son peuple et établir la paix à Taïf et dans ses environs {cite:ibn-hisham-saqqa 4/136}.
 
 ## Pour les jeunes visiteurs
-Chef de Thaqif, allié des Banu Zuhra ; le Prophète l’honora d’un don à al-Ji’rana pour encourager son peuple à entrer dans l’islam et à abandonner les guerres.
+Le chef des Thaqif, allié des Banu Zahra, fut honoré par le Prophète d'un cadeau à Al-Jajranah pour encourager son peuple à embrasser l'islam et à abandonner les guerres.

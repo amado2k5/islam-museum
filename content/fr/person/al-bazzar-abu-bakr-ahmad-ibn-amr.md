@@ -2,24 +2,24 @@
 id: person/al-bazzar-abu-bakr-ahmad-ibn-amr
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-person-04
-  source: content/en/person/al-bazzar-abu-bakr-ahmad-ibn-amr.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/al-bazzar-abu-bakr-ahmad-ibn-amr.md}
 ---
-## Présentation
-Abu Bakr Ahmad ibn Amr ibn Abd al-Khaliq al-Basri al-Bazzar, mémorisateur et savant du hadith renommé. Il était connu comme al-Bazzar parce qu’il travaillait dans l’huile de lin. Dans sa vieillesse, il diffusa ses hadiths à Ispahan, Bagdad, en Égypte, à La Mecque et Ramla. Il naquit en 210 H (825 ap. J.-C.) et mourut en 292 H (905 ap. J.-C.). {cite:mawsuat-a3lam-ulama-adaba}
+## Résumé
+Abu Bakr Ahmad ibn Amr ibn Abd al-Khaliq al-Basri al-Bazzar était un érudit des hadiths bien connu. Il était connu sous le nom d'al-Bazzar pour son travail avec l'huile de lin. Il publia ses hadiths à Ispahan, Bagdad, en Égypte, à La Mecque et à Ramla dans sa vieillesse. Il est né en 210 H (825 AD) et est décédé en 292 H (905 AD). {cite:mawsuat-a3lam-ulama-adaba}
 
-## Lignée et enfance
-Il était Abu Bakr Ahmad ibn Amr ibn Abd al-Khaliq ibn Khallad ibn Ubayd Allah al-Ataki al-Azdi de Bassora, connu comme al-Bazzar. {cite:musnad-bazzar-anas-thesis-1413 p.15} Les sources ne donnent pas de date exacte de naissance ; al-Dhahabi dit qu’il naquit dans les années 210 H à Bassora, où il grandit dans une famille vouée au hadith : son père et son oncle maternel Muhammad ibn al-Farz étaient narrateurs, et il rapporte des deux dans son Musnad. {cite:musnad-bazzar-anas-thesis-1413 p.15} Il entendit le hadith avant dix ans auprès de Musa ibn Isma’il al-Minqari (mort en 223 H), rapporta d’[[person/al-bukhari|al-Bukhari]] et de Muhammad ibn al-Muthanna et se tourna vers l’écriture dans sa jeunesse. {cite:musnad-bazzar-anas-thesis-1413 p.16}
+## Sa lignée et son éducation
 
-## Voyages
-Les sources ne disent pas qu’il voyagea pour rechercher le hadith ; il semble s’être appuyé sur les savants de [[place/basra|Bassora]] et ceux qui y venaient. Dans sa vieillesse, il voyagea pour diffuser ses hadiths : à Bagdad, dit [[person/abu-al-shaykh-al-isfahani|Abu al-Shaykh]], ses mémorisateurs se rassemblèrent et s’agenouillèrent devant lui pour écrire ; en Égypte, il rapporta son Grand Musnad de mémoire ; il alla deux fois à [[place/isfahan|Ispahan]], la seconde en 286 H, y rapportant son Petit Musnad. {cite:musnad-bazzar-anas-thesis-1413 p.17}
+Il s'agit d'Abu Bakr Ahmad ibn Amr ibn Abd al-Khaliq ibn Khalad ibn Ubayd Allah al-Ataki al-Azdi al-Basri, connu sous le nom d'al-Bazzar. {cite:musnad-bazzar-anas-thesis-1413 p.15} Les sources ne mentionnent pas de date exacte de sa naissance ; au contraire, al-Dhahabi mentionne qu'il est né en l'an 200 H à Bassorah et a grandi dans une famille dédiée aux hadiths (enseignement des hadiths). Son père et son oncle Muhammad ibn al-Farz comptaient parmi ses narrateurs, et il en racontait dans son Musnad. {cite:musnad-bazzar-anas-thesis-1413 p.15} Jeune homme, il entendit Musa ibn Isma'il al-Manqari (m. 223 H), et il narra depuis [[person/al-bukhari|Al-Bukhari]] et Muhammad ibn al-Muthanna, et dans sa jeunesse, il se consacra à l'écriture. {cite:musnad-bazzar-anas-thesis-1413 p.16}
 
-## Rang
-La thèse cite les éloges de ses contemporains et de savants ultérieurs : Ibn Abi Khaythama le qualifia de pilier de l’islam, comparable à Ibn Hanbal pour son ascétisme et sa scrupulosité ; Abu al-Shaykh l’appela l’un des mémorisateurs du monde ; et [[person/al-khatib-al-baghdadi-ahmad|al-Khatib al-Baghdadi]] le dit digne de confiance, mémorisateur qui écrivit le Musnad, discuta ses hadiths et en montra les défauts. {cite:musnad-bazzar-anas-thesis-1413 p.28} Il existe aussi des critiques : [[person/al-daraqutni|al-Daraqutni]] rapporta qu’il se trompait dans les chaînes et les textes, ayant rapporté le Musnad en Égypte de mémoire et s’étant trompé dans de nombreux hadiths, et qu’[[person/al-nasai|al-Nasa’i]] le critiqua ; voir [[question/was-al-bazzar-reliable|Al-Bazzar était-il fiable ?]]. {cite:musnad-bazzar-anas-thesis-1413 p.29}
+## Ses voyages
 
-## Œuvres et mort
-De ses œuvres, seuls [[work/musnad-al-bazzar|le Grand Musnad]] et un livre sur l’invocation de bénédictions sur le Prophète, manuscrit à la bibliothèque Hüseyin Çelebi de Bursa, nous sont parvenus ; les biographes nomment aussi un Petit Musnad, des Sunan, des dictées (Amali), un livre sur les boissons et l’interdiction des intoxicants, et une partie sur ceux dont il faut laisser ou accepter le hadith. {cite:musnad-bazzar-anas-thesis-1413 p.31} {cite:musnad-bazzar-anas-thesis-1413 p.32} Il mourut à [[place/ramla|al-Ramla]], en Palestine, en rabi’ al-awwal 292 H selon l’opinion majoritaire ; Ibn Qani’ rapporta de son fils qu’il mourut en 290 H. Son fils Abu al-Abbas Muhammad, narrateur digne de confiance qu’al-Daraqutni entendit, mourut en 339 H. {cite:musnad-bazzar-anas-thesis-1413 p.33}
+Les sources ne mentionnent pas qu'il soit parti à la poursuite des hadiths, et il semble qu'il se soit limité aux érudits [[place/basra|Bassorah]] et ceux qui y vinrent ; puis, dans sa vieillesse, il voyagea pour répandre son hadith, alors il parla à Bagdad, et ses mémoriseurs se rassemblèrent autour de lui et écrivirent à son sujet comme il le dit [[person/abu-al-shaykh-al-isfahani|Abu al-Sheikh]], et il narra en Égypte avec son grand Musnad tiré de sa mémorisation, et voyagea vers [[place/isfahan|Ispahan]] Deux fois, la seconde en 286 H, durant laquelle il narra avec son petit Musnad. {cite:musnad-bazzar-anas-thesis-1413 p.17}
+
+## Son statut
+
+Les louanges à son égard sont transmises par ses contemporains et ceux qui ont suivi : la déclaration d'Ibn Abi Khaythamah selon laquelle il était un pilier de l'islam et ressemblait à Ibn Hanbal par son ascétisme et sa piété ; la déclaration d'Abu Sheikh selon laquelle il était l'un des gardiens du monde ; et le dicton [[person/al-khatib-al-baghdadi-ahmad|Al-Khatib al-Baghdadi]] Il est digne de confiance ; il a hadith, classé le Musnad, discuté des hadiths et expliqué leurs défauts. {cite:musnad-bazzar-anas-thesis-1413 p.28} Et il y a un dicton : il a été transmis [[person/al-daraqutni|Al-Daraqutni]] qu'il se trompe dans la chaîne de transmission et dans le texte ; il a raconté à partir du Musnad en Égypte pour mémoriser et s'est trompé dans de nombreux hadiths, et que [[person/al-nasai|Femmes]] Blessure ; voir [[question/was-al-bazzar-reliable|Bazzar était-il digne de confiance ?]]. {cite:musnad-bazzar-anas-thesis-1413 p.29}
+
+## Ses œuvres et sa mort
+
+Il ne reçut rien de ses œuvres sauf [[work/musnad-al-bazzar|Le Grand Musnad]] Et le livre manuscrit « Prière sur le Prophète » conservé à la bibliothèque de Hussein Halabi à Brusas. Ses œuvres biographiques incluent « Al-Musnad al-Saghir », « Al-Sonan », « Al-Amali », « Al-Ashriba wa Tahrim al-Maskarim », ainsi qu'une section sur « Savoir qui doit abandonner ou accepter son hadith ». {cite:musnad-bazzar-anas-thesis-1413 p.31} {cite:musnad-bazzar-anas-thesis-1413 p.32} Il mourut en ville [[place/ramla|Ramla]] en Palestine, à Rabi' al-Awwal en l'an 292 H, ce qui est l'avis de la majorité. Ibn Qani' rapporta de son fils qu'il mourut en 290 H ; il avait un fils nommé Abu al-Abbas Muhammad, digne de confiance dont al-Daraqutni avait entendu parler et mourut en 339 H. {cite:musnad-bazzar-anas-thesis-1413 p.33}
