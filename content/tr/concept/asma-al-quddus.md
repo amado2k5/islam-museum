@@ -2,8 +2,8 @@
 id: concept/asma-al-quddus
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-02, source: content/ar/concept/asma-al-quddus.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/asma-al-quddus.md}
 ---
 
 ## Özet
@@ -14,3 +14,8 @@ Bu isim aşağıdaki dizelerde geçer: [[passage/quran-59-23|59:23]], [[passage/
 
 ## Yıllık
 Ebu Harira'nın hadislerinde rivayet ettiler: "Allah'ın doksan dokuz adı vardır, biri hariç yüz; ve onları hatırlayan cennete girer." {cite:sahih-muslim}.
+
+## İslami İçerik Ansiklopedisi'nde
+Kart, "El-Kudos" adını Yüce Olan, eksikliklerden ve O'na benzeyen herhangi bir yaratılıştan arınmış olarak tanımlar. Kart, Hattabi, İbn Teymiyye, İbn Ekayim ve El-Seydi'den alıntı yapar ve Yüce Tanrı'nın yerleşik isimleri arasında yer aldığı belirtilir, oysa En Güzel İsimler hakkında yazanların çoğu bunu anmıştır {cite:islamenc 104/1591}.
+
+Kur'an'da adı geçen yerler arasında şu şekilde anılmaktadır: [[passage/quran-59-23|59:23]]، [[passage/quran-62-1|62:1]] {cite:islamenc 104/1591}.

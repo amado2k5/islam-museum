@@ -2,14 +2,14 @@
 id: concept/canon-clotty-sediment
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/canon-clotty-sediment.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/canon-clotty-sediment.md}
 ---
 ## Özet
-İbn Sina, şiddetli karışık süspansiyonun karaciğer zayıflığını gösterdiğini ve bunun olmadığı için idrar yolu, özellikle mesane ve penis ameliyatı yapıldığını belirtir; detaylar idrar yoluna atıfta bulunur. {cite:canon-ibn-sina-print-v1 p.195}.
+İbn Sina, yakın karışık pıhtı birikintilerinin karaciğer zayıflığı gösterdiğini, daha az karışık birikintinin idrar yollarındaki yaraları gösterdiğini ve ayrı pıhtıların çoğunlukla mesane ve penisten geldiğini belirtir; detayları ise yaprak döken idrar bölümüne bırakır. {cite:canon-ibn-sina-print-v1 p.195}.
 
-## Önemi
-Karaciğerle çok karışmışsa, karaciğer zayıflığını gösterir ya da daha az, idrar yollarında ameliyat ve kopuk bağlantı olduğunu gösterir; eğer farklıysa, çoğu mesane ve peniste gelir ve kan idrarında incelenir. {cite:canon-ibn-sina-print-v1 p.195}.
+## Gösterdikleri
+Eğer çok karışmışsa karaciğer zayıflığı ortaya çıkar; daha az etkilenmişse idrar yollarının devamlılığında yara ve yırtık oluşur; ayrıysa, genellikle mesane ve penis ayrıysa, tamamen kanlı idrar bölümünde tedavi edilmelidir. {cite:canon-ibn-sina-print-v1 p.195}.
 
-## Kırmızı yorum ve mesane bozuklukları
-İdrar kırmızı bir sülük gibi ve hasta dalak ise, dalak solmuştur. Mesane hastalıklarında çok fazla kan üretilmez çünkü damarları karışık ve daralmış kütlelidir. {cite:canon-ibn-sina-print-v1 p.195}.
+## Kırmızı Pıhtılar ve Mesane Hastalıkları
+İdrarda sülüklere benzeyen kırmızı pıhtılar kaldığında ve hastada dalak varsa, dalak kırışık olur. Mesane hastalıklarında çok fazla kan üretilmez çünkü kan damarları dar, az ve maddelerinin içinde gömülüydü. {cite:canon-ibn-sina-print-v1 p.195}.

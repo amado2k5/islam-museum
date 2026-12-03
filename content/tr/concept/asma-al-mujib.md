@@ -2,12 +2,17 @@
 id: concept/asma-al-mujib
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/asma-al-mujib.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/asma-al-mujib.md}
 ---
 
 ## Özet
-El-Mücib: O'nu çağırdığında kullarının dualarına cevap veren kişidir. Bu, Ebu Hureyre'nin hadislerinde {cite:jami-al-tirmidhi} Ebu Hureyre'nin hadislerinde bahsedilen Allah'ın En Güzel İsimleri listesinde 44. isimdir; İbn Kayyim el-Cevziyye, bu isimleri açıklamak için Jala al-Afham {cite:jala-afham-ibn-qayyim} adlı kitabında bir bölüm ayırmıştır.
+المجيب: المجيب لدعاء عباده إذا دعوه. وهو الاسم رقم 44 في تعداد أسماء الله الحسنى الوارد في حديث أبي هريرة عند الترمذي {cite:jami-al-tirmidhi}؛ وقد أفرد ابن قيم الجوزية بابًا لشرح هذه الأسماء في جلاء الأفهام {cite:jala-afham-ibn-qayyim}.
 
 ## Yıllık
-Ebu Hureyre'nin hadisinde rivayet edilir: "Gerçekten Allah'ın doksan dokuz adı vardır, biri hariç yüzler; kim sayarsa cennete girer" {cite:sahih-muslim}.
+جاء في حديث أبي هريرة: «إن لله تسعة وتسعين اسمًا مائة إلا واحدًا من أحصاها دخل الجنة» {cite:sahih-muslim}.
+
+## İslami İçerik Ansiklopedisi'nde
+تعرّف البطاقة اسم «المجيب» بأنه الذي يقابل مسألة السائلين ودعاء الداعين بالإجابة والقبول، وتنقل في معناه أقوالًا عن الخطابي، ابن تيمية والسعدي، وتقول إن جمعًا من العلماء عدّوه في الأسماء الحسنى، وتسمّي منهم الحليمي، البيهقي، ابن حزم، القرطبي، ابن القيم، العثيمين، الشرباصي ونور الحسن خان {cite:islamenc 104/1615}.
+
+وتذكر من مواضع الاسم في القرآن: [[passage/quran-2-186|2:186]] {cite:islamenc 104/1615}.

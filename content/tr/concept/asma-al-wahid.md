@@ -2,8 +2,8 @@
 id: concept/asma-al-wahid
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-02, source: content/ar/concept/asma-al-wahid.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/asma-al-wahid.md}
 ---
 
 ## Özet
@@ -14,3 +14,10 @@ Bu isim aşağıdaki dizelerde geçer: [[passage/quran-12-39|12:39]], [[passage/
 
 ## Yıllık
 Ebu Harira'nın hadislerinde rivayet ettiler: "Allah'ın doksan dokuz adı vardır, biri hariç yüz; ve onları hatırlayan cennete girer." {cite:sahih-muslim}.
+
+## İslami İçerik Ansiklopedisi'nde
+Kart, "El-Vahid - El-Ahad" adını, Yüceliği, ilahiliği, isimleri ve niteliklerinde tüm mükemmelliklere eşsiz sahip olan Kişi olarak tanımlar; bu yüzden O bunlara ortak değildir. Anlamıyla ilgili olarak İbn Teymiyye, İbn el-Kayyim ve Sa'di'den alıntı yaparak, Yüce Allah'ın sabit isimleri arasında olduğunu belirtir, oysa Güzel İsimler hakkında yazanların çoğu bunu anmıştır {cite:islamenc 104/1554}.
+
+Kur'an'da adı geçen yerler arasında şu şekilde anılmaktadır: [[passage/quran-40-16|40:16]]، [[passage/quran-14-48|14:48]] {cite:islamenc 104/1554}.
+
+Kart, "El-Vahid" adını, özünde, niteliklerinde ve eylemlerinde tüm mükemmelliklere eşsiz sahip olan, hiçbirinde ortağı olmayan Kişi olarak tanımlar. Ayrıca İbn Teymiyye, İbn el-Kayyim ve el-Seydi'den de sözler taşır {cite:islamenc 104/36282}.
