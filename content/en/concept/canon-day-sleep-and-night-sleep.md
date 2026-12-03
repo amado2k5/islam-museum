@@ -2,13 +2,14 @@
 id: concept/canon-day-sleep-and-night-sleep
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/canon-day-sleep-and-night-sleep.md}
 ---
 ## Summary
-Ibn Sina holds day sleep poor, since it brings moist diseases and catarrhs, spoils the colour, brings spleen trouble, slackens the nerve, makes sluggish, weakens appetite and brings tumours, and prefers night sleep as complete, continuous and deep, while one used to day sleep is not to give it up all at once {cite:canon-ibn-sina-print-v1 p.241}.
+Ibn Sina considers daytime sleep weak because it brings damp diseases and lentil sweat, ruins color, causes problems in the spleen, relaxes the nerves, slows down, weakens appetite, and brings tumors. He prefers nighttime sleep as complete, continuous, and deep sleep, while those accustomed to daytime sleep should not abandon it all at once {cite:canon-ibn-sina-print-v1 p.241}.
 
-## Day sleep
-Day sleep is poor: it brings moist diseases and catarrhs, spoils the colour, brings trouble of the spleen, slackens the nerve, makes sluggish, weakens appetite and brings tumours. Among the causes of its ills is that it breaks off quickly and nature is dulled in what it was doing {cite:canon-ibn-sina-print-v1 p.241}.
+## daytime sleep
+Daytime sleep is poor: it brings damp diseases and lentil sweat, discoloration, causes problems in the spleen, relaxes the nerves, slows down sensation, weakens appetite, and brings tumors. One cause of his illnesses is that he breaks down quickly and nature becomes dull, as it used to do. {cite:canon-ibn-sina-print-v1 p.241}.
 
-## Night sleep
-Among the merits of night sleep is that it is complete, continuous and deep; yet one used to sleeping by day should not give it up at once, without gradual steps {cite:canon-ibn-sina-print-v1 p.241}.
+## sleep at night
+One of the advantages of nighttime sleep is that it is complete, continuous, and deep; however, those used to daytime sleep should not give it up immediately without gradual steps {cite:canon-ibn-sina-print-v1 p.241}.

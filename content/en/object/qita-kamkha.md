@@ -2,21 +2,21 @@
 id: object/qita-kamkha
 lang: en
 source_lang: ar
-translators: ["Devin subagent (prose-gaps object-31), draft translation"]
-status: { review: draft }
-provenance: { generated_by: "Devin subagent (prose-gaps object-31)", model: "Devin", run: devin-object-31, source: "Textile Fragment, probably Istanbul, mid-16th century, silk lampas (kemha); Metropolitan Museum of Art 52.20.22; Met Open Access API" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/object/qita-kamkha.md}
 ---
 ## Overview
-A textile fragment titled "Textile Fragment", of silk lampas (kemha) weave with metal-wrapped thread, probably from Istanbul, Turkey, dated "mid-16th century", held in the Metropolitan Museum of Art under accession 52.20.22 {cite:met-open-access}.
+A textile piece titled "Textile Fragment," made of silk made of lampas called "kemha" (kemkha) with twisted metal threads, probably from Istanbul in Turkey, dated to the mid-16th century, preserved in the Metropolitan Museum of Art under preservation number 52.20.22 {cite:met-open-access}.
 
 ## Description
-The Met record titles the piece "Textile Fragment", names it "Textile fragment", types its department "Islamic Art", its classification "Textiles-Woven", its date "mid-16th century", and accession "52.20.22" (accession year 1952) {cite:met-open-access}.
+The Metropolitan Register records the piece under the title "Textile Fragment," named "Textile fragment," its section "Islamic Art," its classification "Textiles-Woven," its date "mid-16th century," and the preservation number "52.20.22" (year of preservation 1952) {cite:met-open-access}.
 
-The geography fields record city "probably Istanbul", country "Turkey"; the medium is "Silk, metal wrapped thread; lampas (kemha)"; and the dimensions begin "Textile: H. 24 in (61 cm)" {cite:met-open-access}.
+The geography fields of the city are probably Istanbul, the country Turkey (Turkey), and the material is Silk, metal wrapped thread; lampas (kemha) (silk and thread wrapped in metal; lampas (kemha)), and measurements begin with Textile: H. 24 in (61 cm) (fabric: height 24 in (61 cm)) {cite:met-open-access}.
 
 ## Background
-The credit line reads "Purchase, Joseph Pulitzer Bequest, 1952"; the record is flagged isHighlight, its tags are "Palmettes, Tulips", and it is in the public domain {cite:met-open-access}.
+The credit line mentions "Purchase, Joseph Pulitzer Bequest, 1952" (purchased, Joseph Pulitzer's will, 1952); the piece is a museum highlight (isHighlight), labeled "Palmettes, Tulips," and is publicly owned (isPublicDomain) {cite:met-open-access}.
 
 ## Curatorial notes
-- Source read: the Met open-access record for object 451102 via its API.
-- The museum date "mid-16th century" agrees with the repository's "1550~"; the "probably Istanbul" attribution is kept as the museum's stated possibility.
+- Readable source: Metropolitan Open Record of the Block 451102 via API.
+- The museum's date, 'mid-16th century,' corresponds to the data record of '1550~' (around 1550); the production attribute to 'probably Istanbul' is preserved as a probability as recorded by the museum.

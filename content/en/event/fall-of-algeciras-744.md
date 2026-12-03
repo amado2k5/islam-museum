@@ -2,10 +2,11 @@
 id: event/fall-of-algeciras-744
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/fall-of-algeciras-744.md}
 ---
 ## Overview
-Al-Maqqari reports that the sultan [[person/abu-al-hasan-al-marini|Abu al-Hasan al-Marini]] equipped many fleets for the holy war in al-Andalus, and the Franks seized al-Jazira al-Khadra and many of those ships. {cite:nafh-tib-maqqari p. 389-390}
+Al-Maqri's report mentions that the Sultan [[person/abu-al-hasan-al-marini|Abu al-Hasan al-Marini]] They prepared many fleets for the Holy War in al-Andalus, and the Franks captured the island of Al-Khadra and many of those ships. {cite:nafh-tib-maqqari p. 389-390}
 
 ## The account
-Al-Maqqari says that the Franks gathered large hosts to seize what remained of the Muslims' land. The people of al-Andalus called on Sultan Abu al-Hasan, who came himself to Ceuta. The Franks had come with uncountable ships, and they stopped him from crossing and from helping the people of al-Andalus, until they took al-Jazira al-Khadra and broke him in his ships. A letter he sent to the sultans of Egypt, Syria and the Hijaz makes this plain. {cite:nafh-tib-maqqari p. 389-390}
+Al-Maqri says the Franks gathered large armies to seize what remained of Muslim land. The people of al-Andalus summoned Sultan Abu al-Hasan, who himself came to Ceuta. The Franks came with countless ships, stopped him from crossing, and helped the people of al-Andalus, until they seized Algiers and destroyed him in his ships. A letter he sent to the sultans of Egypt, Syria, and the Hejaz clearly illustrates this. {cite:nafh-tib-maqqari p. 389-390}

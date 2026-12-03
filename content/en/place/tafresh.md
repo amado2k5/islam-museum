@@ -2,10 +2,11 @@
 id: place/tafresh
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/tafresh.md}
 ---
 ## Overview
-Tafresh is a city in Markazi Province in Iran, recorded by the German Archaeological Institute as a populated place and an administrative unit. {cite:idai-gazetteer 2768410}
+Tafarsh is a city in Markazi Province in Iran, and it was registered by the German Institute of Archaeology as a populated place and administrative unit. {cite:idai-gazetteer 2768410}
 
 ## In the iDAI.gazetteer
-The iDAI.gazetteer of the German Archaeological Institute lists this place under no. 2768410 with the preferred name «Tafresh», classed as an administrative unit and a populated place; its parent in the hierarchy is the administrative unit Markazi Province. Among the names it records are «تفرش» (Persian) and «Тафреш» (Russian). It links the place to GeoNames no. 113636. {cite:idai-gazetteer 2768410}
+iDAI.gazetteer, affiliated with the German Institute of Archaeology, lists this place under 2768410 under the preferred name 'Tafrish,' and it is classified as an administrative unit and a populated place; the parent unit in the hierarchy is the administrative unit of the Merkazi Governorate. Among the names recorded are 'Tafrash' (in Persian) and 'Tafrash' (in Russian). The place is linked to geographical names number 113636. {cite:idai-gazetteer 2768410}

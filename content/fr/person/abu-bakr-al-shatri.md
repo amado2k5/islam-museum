@@ -2,43 +2,39 @@
 id: person/abu-bakr-al-shatri
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-person-02-b13
-  source: content/en/person/abu-bakr-al-shatri.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/abu-bakr-al-shatri.md}
 ---
 ## Résumé
-Abu Bakr ibn Muhammad al-Shatri est un récitateur du Coran (qari) et imam saoudien d'origine yéménite, né à Djeddah le 1er janvier 1970 ; sa kunya est Abu Abd al-Rahman. Il est connu pour sa voix douce et la précision de sa récitation, et il est l'imam de la mosquée al-Furqan dans le quartier Hay al-Nasim de Djeddah. {cite:wikipedia-abu-bakr-al-shatri-en} {cite:wikipedia-abu-bakr-al-shatri-ar}
+Abu Bakr bin Muhammad Al-Shatri était un récitateur du Coran et imam saoudien d'origine yéménite, né à Djeddah le 1er janvier 1970, et son kunya était Abu Abdul Rahman. Il était célèbre pour sa voix mélodieuse et sa récitation précise, et il était l'imam de la mosquée Al-Furqan dans le quartier Al-Naseem de Djeddah. {cite:wikipedia-abu-bakr-al-shatri-en} {cite:wikipedia-abu-bakr-al-shatri-ar}
 
-## Jeunesse et formation
-Il est né et a grandi à Djeddah, est d'origine yéménite, et possède les nationalités saoudienne et yéménite. {cite:wikipedia-abu-bakr-al-shatri-en} {cite:wikidata-abu-bakr-al-shatri}
+## Jeunesse et éducation
+Il est né et a grandi à Djeddah, est d'origine yéménite et possède à la fois la nationalité saoudienne et yéménite. {cite:wikipedia-abu-bakr-al-shatri-en} {cite:wikidata-abu-bakr-al-shatri}
 
-Il commença à apprendre à lire le Coran en cinquième année de primaire, en suivant des cours d'été. Il étudia auprès du shaykh Ayman Rushdi Suweid, reçut de lui une ijaza dans la lecture de Hafs d'après Asim, et obtint son diplôme en études coraniques en 1416 H (vers 1996). {cite:wikipedia-abu-bakr-al-shatri-en} {cite:wikipedia-abu-bakr-al-shatri-ar}
+Il a commencé à apprendre à lire le Coran en cinquième année de l'école primaire lorsqu'il a suivi des cours d'été et étudié auprès du cheikh Ayman Rushdi Sweid, obtenant une licence en narration de Hafs à Asim et obtenant son diplôme en études coraniques en 1416 H (vers 1996). {cite:wikipedia-abu-bakr-al-shatri-en} {cite:wikipedia-abu-bakr-al-shatri-ar}
 
-Quatre ans plus tard, il obtint un master en comptabilité ; l'article arabe le date de 1420 H. {cite:wikipedia-abu-bakr-al-shatri-en} {cite:wikipedia-abu-bakr-al-shatri-ar}
+Quatre ans plus tard, il obtint une maîtrise en comptabilité, et l'article arabe mentionne que c'était en 1420 H. {cite:wikipedia-abu-bakr-al-shatri-en} {cite:wikipedia-abu-bakr-al-shatri-ar}
 
-## Récitation et imamat
-Al-Shatri enregistra deux fois le Coran entier : le premier enregistrement en 1988 (1409 H) et le second en 2006 (1428 H), et ses enregistrements se répandirent sur les stations de radio, les chaînes et les plateformes audio coraniques. {cite:wikipedia-abu-bakr-al-shatri-en} {cite:wikipedia-abu-bakr-al-shatri-ar}
+## Le voyage dans la récitation et l'imamat
+Al-Shatri a enregistré le Coran complet deux fois : d'abord en 1988 (1409 H), puis la seconde en 2006 (1428 H), et ses enregistrements ont été diffusés sur des stations de radio, des chaînes et des plateformes de récitation. {cite:wikipedia-abu-bakr-al-shatri-en} {cite:wikipedia-abu-bakr-al-shatri-ar}
 
-Il dirigea la prière et prononça des sermons dans de nombreuses mosquées en Arabie saoudite et au-delà, parmi lesquelles la mosquée al-Rajhi, la mosquée Sa'id ibn Jubayr à Kandara, la mosquée Abdullatif Jamil, la mosquée al-Taqwa à al-Rawda, la mosquée al-Shu'aybi à al-Salama, la mosquée al-Faruq à Dubaï et la mosquée Jaber Al-Ali au Koweït. L'article anglais rapporte qu'il fut imam à la Mosquée sacrée. Il est actuellement l'imam de la mosquée al-Furqan à Hay al-Nasim, Djeddah. {cite:wikipedia-abu-bakr-al-shatri-en} {cite:wikipedia-abu-bakr-al-shatri-ar}
+Il a dirigé les prières et prononcé des sermons dans de nombreuses mosquées en Arabie Saoudite et ailleurs, notamment : la mosquée Al-Rajhi, la mosquée Saeed bin Jubair à Kandarah, la mosquée Abdul Latif Jameel, la mosquée Al-Taqwa à Al-Rawdah, la mosquée Al-Shuaibi dans le quartier d'Al-Salama, la mosquée Al-Farouq à Dubaï et la mosquée Jaber Al-Ali au Koweït. L'article anglais mentionne qu'il était imam à la Grande Mosquée. Il est actuellement imam de la mosquée Al-Furqan dans le quartier Al-Naseem à Djeddah. {cite:wikipedia-abu-bakr-al-shatri-en} {cite:wikipedia-abu-bakr-al-shatri-ar}
 
-Il a pris part à des conférences et manifestations coraniques dans plusieurs pays, dont Bahreïn, le Maroc, l'Égypte, l'Afrique du Sud et le Koweït. En 2013, il présida le jury du 14e Concours international de récitation du Coran à la grande mosquée de Moscou. {cite:wikipedia-abu-bakr-al-shatri-en}
+Il a participé à des conférences et événements coraniques dans plusieurs pays, notamment à Bahreïn, au Maroc, en Égypte, en Afrique du Sud et au Koweït. En 2013, il a présidé le jury du 14e Concours international de récitation du Coran à la Grande Mosquée de Moscou. {cite:wikipedia-abu-bakr-al-shatri-en}
 
-En mars 2020, il contracta le COVID-19 et en guérit ; les médias arabes rapportèrent son infection et sa guérison. {cite:wikipedia-abu-bakr-al-shatri-en}
+En mars 2020, il a contracté le coronavirus puis s'est rétabli, et les médias arabes ont rapporté l'information de son infection et de sa guérison. {cite:wikipedia-abu-bakr-al-shatri-en}
 
 ## Positions et critiques
-Cette section expose des positions telles que les sources les rapportent. Ce n'est pas un verdict du musée. Les sources utilisées pour cette fiche ne signalent aucune controverse publique majeure autour d'al-Shatri ; sa présence publique se limite largement à la récitation, à l'imamat, et aux concours et conférences coraniques. {cite:wikipedia-abu-bakr-al-shatri-en} {cite:wikipedia-abu-bakr-al-shatri-ar}
+Cette section doit être lue comme une présentation des positions citées à partir de sources, et non comme un jugement du musée. Les sources utilisées dans ce document ne font pas état de grande controverse générale concernant Al-Shatri ; sa présence publique se limite principalement à la récitation, à la conduite de prières et à la participation à des concours et conférences coraniques. {cite:wikipedia-abu-bakr-al-shatri-en} {cite:wikipedia-abu-bakr-al-shatri-ar}
 
-Les sources consignent bien sa croyance : l'infobox de l'article anglais donne sa religion comme l'islam sunnite, l'infobox de l'article arabe donne sa croyance comme Ahl al-Sunna wa'l-Jama'a, et Wikidata concorde. {cite:wikipedia-abu-bakr-al-shatri-en} {cite:wikipedia-abu-bakr-al-shatri-ar} {cite:wikidata-abu-bakr-al-shatri}
+Les sources confirment son credo : l'article anglais dans sa boîte d'information indique que sa religion est « l'islam sunnite », et l'article arabe mentionne que son credo est « Ahl al-Sunnah wa al-Jama'ah », ce qui les rend d'accord avec Wikidata. {cite:wikipedia-abu-bakr-al-shatri-en} {cite:wikipedia-abu-bakr-al-shatri-ar} {cite:wikidata-abu-bakr-al-shatri}
 
 ## Vie personnelle
-Il est marié et a quatre enfants ; le musée ne publie pas de détails familiaux au-delà de ce qui est nécessaire pour comprendre son œuvre. {cite:wikipedia-abu-bakr-al-shatri-en}
+Il est marié et a quatre enfants, et le musée ne publie pas de détails familiaux au-delà de ce qui est nécessaire pour comprendre son œuvre. {cite:wikipedia-abu-bakr-al-shatri-en}
 
-## Rayonnement
-Les récitations d'al-Shatri sont parmi les plus diffusées du monde musulman ; ses enregistrements passent à la radio, à la télévision et sur les plateformes audio coraniques, et il a représenté sa récitation dans les jurys de concours internationaux. {cite:wikipedia-abu-bakr-al-shatri-en}
+## Impact et public
+Les récitations d'Al-Shatri comptent parmi les plus largement diffusées dans le monde islamique, et ses enregistrements sont diffusés sur des radios, des chaînes et des plateformes audio du Coran. Ses récitations ont été représentées par des jurés lors de concours internationaux. {cite:wikipedia-abu-bakr-al-shatri-en}
 
-## Sources
-- Les entités sources définies citées ci-dessus, enregistrées dans `data/source/`.
-- Les révisions de cet article doivent être datées et nommer la source qui a modifié chaque fait.
+## Références
+- Les sources citées ci-dessus, qui sont enregistrées dans `data/source/`.
+- Les traductions et corrections ultérieures de l'article nécessitent une révision périodique avec des dates de mise à jour claires.

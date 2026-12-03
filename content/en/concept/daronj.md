@@ -2,17 +2,18 @@
 id: concept/daronj
 lang: en
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/daronj.md}
 ---
 
 ## Nature and selection
-Woody root pieces about the size of a knot or smaller, white inside and grey outside, hard and dense {cite:canon-ibn-sina-print-v1 p.433}. The editor's footnote gives a Latin name, which is not used here.
+Wooden root pieces the size of a knot or smaller, white inside and gray outside, solid and dense {cite:canon-ibn-sina-print-v1 p.433}. The footnote gives the editor a Latin name, which is not used here.
 
 ## Temperament and actions
-Temperament: hot and dry in the third degree {cite:canon-ibn-sina-print-v1 p.433}. Actions: it disperses winds {cite:canon-ibn-sina-print-v1 p.433}.
+Temperament: Hot and dry grade three {cite:canon-ibn-sina-print-v1 p.433}. Procedures: Wind scattering {cite:canon-ibn-sina-print-v1 p.433}.
 
 ## Uses by organ
-Chest: it strengthens the heart and helps palpitation very much {cite:canon-ibn-sina-print-v1 p.433}.
-Excretory organs: it disperses womb winds {cite:canon-ibn-sina-print-v1 p.433}; a labelled book listing.
-Poisons: it helps poisons and the stings of scorpions and tarantulas, drunk or as a poultice with fig {cite:canon-ibn-sina-print-v1 p.433}.
-Substitutes: zarnabad, and cloves in two-thirds of its place {cite:canon-ibn-sina-print-v1 p.433}.
+Chest: strengthens the heart and greatly helps with palpitations {cite:canon-ibn-sina-print-v1 p.433}.
+Excretory organs: Uterine winds diffuse {cite:canon-ibn-sina-print-v1 p.433}; A list of books with meaning.
+Poisons: They help with poisons and stings of scorpions and spiders, whether alcoholic or as compresses with figs {cite:canon-ibn-sina-print-v1 p.433}.
+Alternatives: Zarnabad and clove in two-thirds of its place {cite:canon-ibn-sina-print-v1 p.433}.

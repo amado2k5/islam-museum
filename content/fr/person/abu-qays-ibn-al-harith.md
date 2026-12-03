@@ -2,24 +2,20 @@
 id: person/abu-qays-ibn-al-harith
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-person-02-b22
-  source: content/en/person/abu-qays-ibn-al-harith.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/abu-qays-ibn-al-harith.md}
 ---
-## Vue d'ensemble
-Des Banu Sahm ; il émigra en Abyssinie et fut tué à al-Yamama sous le califat d'Abu Bakr. {cite:ibn-hisham-saqqa 4/8}
+## Résumé
+De Banu Sahm, il émigra en Abyssinie et fut tué le jour de Yamama durant le califat d'Abu Bakr. {cite:ibn-hisham-saqqa 4/8}
 
-## Dans le chapitre des émigrés d'Abyssinie
-Ibn Ishaq le nomme parmi les Banu Sahm dans « le reste des émigrés en Abyssinie », disant qu'il fut tué à al-Yamama sous le califat d'Abu Bakr. {cite:ibn-hisham-saqqa 4/8}
+## Dans le chapitre des émigrants abyssiniens
+Ibn Ishaq le mentionna parmi les Banu Sahm parmi les « autres émigrants abyssiniens » et déclara qu'il fut tué le jour de Yamama durant le califat d'Abu Bakr. {cite:ibn-hisham-saqqa 4/8}
 
-## Dans al-Isaba
-Ibn Hajar lui consacre une notice propre dans al-Isaba, n° 10476 : « Abu Qays ibn al-Harith ibn Qays ibn Adi ibn Sa'd ibn Sahm, le Qurayshite : il fut parmi les premiers à l'islam et parmi les émigrés en Abyssinie ; il fut présent à Uhud et à ce qui suivit ; il est le frère d'Abd Allah ibn al-Harith. Tout cela est consigné par Muhammad ibn Ishaq, et Abu Umar transmet de Muhammad ibn Ishaq que son nom était Abd Allah ibn al-Harith. » {cite:ibn-hajar-isaba p.1750}
+## À al-Isaba
+Ibn Hajar écrivit une biographie de lui dans « Al-Isabel » numérotée 10476 : « Abu Qays ibn al-Harith ibn Qays ibn 'Adi ibn Sa'd ibn Sahm al-Qurashi : Il fut parmi les premiers convertis à l'islam et, lors de la migration vers l'Abyssinie, fut témoin d'Uhud et de ceux qui suivirent, et il était le frère d'Abdullah ibn al-Harith ; tout cela fut mentionné par Muhammad ibn Ishaq, et Abu Umar raconta de Muhammad ibn Ishaq que son nom était Abdullah ibn al-Harith. » {cite:ibn-hajar-isaba p.1750}
 
-## Notes sur les sources et marques de doute
-- Le nom « Abu Qays » est instable dans la transmission : les copies des maghazi d'Ibn Ishaq s'accordent pour dire qu'Abd Allah était son frère et que le nom consigné est en fait une kunya ; Ibn Hajar rapporte ensuite la controverse sur l'homme de ce nom dans l'histoire du verset 4:22, sur le mariage avec les épouses des pères, où appeler le locuteur al-Aslat fut dit une erreur. Le désaccord est conservé tel qu'il est rapporté.
+## Notes de source et marqueurs de doute
+- Le nom « Abu Qays » est instable dans sa transmission : Ibn Ishaq mentionna à l'unanimité des manuscrits du Maghazi affirmant à l'unanimité qu'Abdallah était son frère et que son nom était son kunya ; Ibn Hajar poursuit en citant le différend concernant un homme portant ce nom dans le récit de la révélation du verset (Et ne marie pas ce que tes pères marièrent avec des femmes) [An-Nisa : 22], et il est dit que la description de l'auteur comme « al-islat » est une illusion. Le désaccord demeure tel qu'il est rapporté.
 
 ## Tribu
-Il appartient, selon Ibn Ishaq, aux [[group/banu-sahm|Banu Sahm]] {cite:ibn-hisham-saqqa 4/8}
+Selon Ibn Ishaq, il est attribué à [[group/banu-sahm|Bani Sahm]] {cite:ibn-hisham-saqqa 4/8}

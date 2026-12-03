@@ -2,22 +2,22 @@
 id: object/ulba-suriyya
 lang: en
 source_lang: ar
-translators: ["Devin subagent (prose-gaps object-28), draft translation"]
-status: { review: draft }
-provenance: { generated_by: "Devin subagent (prose-gaps object-28)", model: "Devin", run: devin-object-28, source: "Pyxis (Cylindrical Container), Syria, late 11th–early 12th century; Metropolitan Museum of Art 1998.298a, b; Met Open Access API" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/object/ulba-suriyya.md}
 ---
 ## Overview
-A pyxis (cylindrical container) from Syria, in the Metropolitan Museum of Art's Islamic Art department in New York, accession 1998.298a, b, dated "late 11th–early 12th century" {cite:met-open-access}.
+A cylindrical case (pyxis) from Syria, from the Islamic Art Department at the Metropolitan Museum of Art in New York, preservation number 1998.298a, b, dated "Late 11th–early 12th century" (late eleventh to early twelfth century AD) {cite:met-open-access}.
 
 ## Description
-The museum record titles the piece "Pyxis (Cylindrical Container)", names the object "Pyxis", classes it "Ceramics", dates it "late 11th–early 12th century", and records the geography under country "Syria" {cite:met-open-access}.
+The museum records the piece as 'Pyxis (Cylindrical Container)' (cylindrical container), named 'Pyxis,' classified as 'Ceramics' (ceramics), dated 'late 11th–early 12th century,' and records the geography in the field of the country 'Syria' (Syria) {cite:met-open-access}.
 
-The medium is recorded as "Stonepaste; luster-painted on incised, opaque white glaze" {cite:met-open-access}. Dimensions begin "Bowl: H. 8 in. (20.3 cm)" {cite:met-open-access}.
+The material is titled 'Stonepaste; luster-painted on incised, opaque white glaze' (stone paste; glossed over engraved opaque white glass) {cite:met-open-access}. Measurements start with "Bowl: H. 8 in. (20.3 cm)" (Bowl: height 8 inches (20.3 cm)) {cite:met-open-access}.
 
 ## Background
-The credit line reads "Purchase, Lila Acheson Wallace Gift, Harvey and Elizabeth Plotnick Gift, and Louis E. and Theresa S. Seley Purchase Fund for Islamic Art, 1998". The piece is tagged "Arabic", flagged as a highlight, and marked public domain {cite:met-open-access}.
+The credit line mentions "Purchase, Lila Acheson Wallace Gift, Harvey and Elizabeth Plotnick Gift, and Louis E. and Theresa S. Seley Purchase Fund for Islamic Art, 1998" (purchase, gift by Lila Acheson Wallace, gift of Harvey and Elizabeth Plotnick, and the Louis E. and Theresa S. Seley Purchase Fund for Islamic Art, 1998), and the piece is labeled "Arabic," a distinctive piece in the museum (isHighlight) and public domain (isPublicDomain). {cite:met-open-access}.
 
 ## Curatorial notes
-- Source read: the museum's open-access record for object 453576 via its API.
-- The museum date "late 11th–early 12th century" straddles the eleventh–twelfth-century boundary; the data record's made.edtf "1100~" is retained, and the museum wording is kept as quoted.
-- The quoted measurement is the first entry in the museum's dimensions string, not the complete set of measurements.
+- Readable source: Open Museum record of the piece 453576 via API.
+- The museum record gives the date as "late 11th–early 12th century" (late eleventh to early twelfth century), while the data record records "1100~" (eleventh century); keep the museum's history as it is.
+- Quoted measurements are the first field in the measurement series as recorded in the museum record, not the full size.

@@ -1,12 +1,13 @@
 ---
-id: "event/fighting-at-musur-with-the-qudmiyyin-ends-with-the-qarmatians-back-at-jabal-musur-in-rabi-i-304-ah"
+id: event/fighting-at-musur-with-the-qudmiyyin-ends-with-the-qarmatians-back-at-jabal-musur-in-rabi-i-304-ah
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/fighting-at-musur-with-the-qudmiyyin-ends-with-the-qarmatians-back-at-jabal-musur-in-rabi-i-304-ah.md}
 ---
 
 ## Overview
-Fighting breaks out between the people of Musur and the Qudmiyyin, and the Qarmatians return to Jabal Musur in Rabi I 304 AH after Ahmad ibn Yahya's commander pushes them back.
+Fighting broke out between the people of Al-Musawwar and the Qaddamis, and the Qarmatians returned to Mount Maswar in Rabi' al-Awwal 304 AH after the commander Ahmad ibn Yahya pushed them back.
 
 ## Detail
-A fierce fight breaks out between the people of Musur and the Qudmiyyin; the Kalabih quarter is entered, burned and plundered. The people of Musur call on Ahmad ibn Yahya, who sends them a commander with an army. They press the enemy at Bari, the Qarmatians draw off and are defeated, and they return to Jabal Musur in Rabi I of the same year (304 AH).
+A fierce battle broke out between the people of Al-Musawwar and the Qadamids; the Al-Kilabiyyah neighborhood was entered, burned, and looted. The people of Muswar summoned Ahmad ibn Yahya, who sent them an army commander. They pressed the enemy in Bari, but the Qarmatians retreated and were defeated, then returned to Mount Maswar in Rabi' al-Awwal of the same year (304 AH).

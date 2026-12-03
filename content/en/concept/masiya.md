@@ -2,20 +2,26 @@
 id: concept/masiya
 lang: en
 source_lang: ar
-translators: []
-status: { review: draft }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/masiya.md}
 ---
 ## Summary
-Lexically disobedience is leaving obedience and defying a command; technically it is a forbidden act intended in itself. A slip (zalla) differs because it is not intended in itself. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14768}
+In linguistics, sin is deviating from obedience and disobeying a command, and in terminology, it is a forbidden act specifically intended, and it is a slip that is an unintentional act in itself, but rather connected to the doer by a permissible act intended by him. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14768}
 
-## Classifications
-Most scholars divide sins into minor and grave, a view a group of scholars rejected, holding that every sin is grave and only relatively smaller. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14768} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14769} Al-Halimi used three categories, minor, grave and gross. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14769} Al-Mawardi divided them by the soul's inclination, those it craves and those it shuns. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14770}
+## Division of sins
+The majority of scholars divided sins into minor and major sins, and they cited verses and hadiths that mention major sins. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14768} A group of scholars denied the existence of minor sins and considered every sin to be major, and some are described as minor in addition to something even greater. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14769} Al-Halimi divided sins into minor, major, and obscene. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14769} Al-Mawardi classified sins based on the inclination of the soul toward them: those which the soul calls to and are forbidden by punishment and warning, and those that are repelled by warning alone. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14769} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14770}
 
-## Consequences
-Sins carry worldly penalties (fixed hudud for adultery, theft and drinking, and discretionary ta'zir) and spiritual deprivations such as lost knowledge and provision, shortened life, and weakened will to repent. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14770} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14773}
+## Effects of sin
+Sin has worldly and otherworldly punishments. As for the physical worldly one, it is like hudud punishments in adultery, theft, drinking alcohol, and ta'zir for things for which punishment is not prescribed. As for the spiritual aspect, it includes deprivation of knowledge and livelihood, loneliness in the heart, difficulty in affairs, shortened lifespan, succession of sins, weak will to repent, and humiliation of the servant before his Lord. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14770} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14771} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14772} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14773}
 
-## Repentance, persistence and concealment
-Repentance is obligatory at once. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14774} Persistence turns a minor sin into a grave one, and the Shafi'is recommend giving alms after each sin. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14775} Concealment is recommended where a hadd is involved; public confession is not sinful in the Hanafi view, while boasting of sin is forbidden. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14775} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14776}
+## Repentance, persistence, and takfir
+Repentance from sin is obligatory immediately, whether small or large. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14774} Persistence means persistence in sin, and small sins become major. According to the Shafi'is, it is recommended to give charity after every sin. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14775}
 
-## Legal effects
-Sin does not create a concession: an offender on a sinful journey does not shorten the prayer or break the fast, while sin that happens alongside a valid cause does not bar the concession. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14777} Zakat is not given to a traveller on a sinful journey, nor to a debtor in sin before repentance, according to the majority. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14777} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14778} Endowments, bequests, vows and hiring for sin are invalid. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14778} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14779}
+## Concealment and public disclosure
+According to the majority of jurists, it is recommended that a Muslim cover himself if he commits a punishment for Allah, and if he does so openly, he is not sinful according to the Hanafis. Showing it to limit the difference between what is recommended according to the Shafi'is is prohibited, and speaking about it is forbidden. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14775} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14776} Openly committing sins is prohibited. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14776}
+
+## Resulting Provisions
+Sin is not a reason for a concession; the sinner's journey is not shortened or broken by breaking the fast, but comparing it to the reasons for concessions is not prohibited. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14777} Zakat is not given to a traveler who has committed a sin, nor to a debtor who indebted a sin before repenting before the majority. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14777} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14778} It is not valid to endow a sinful entity, nor to make a will for it, nor to vow a sin, nor to lease it as a lease. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14778} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14779} And there is no obedience to any creature in disobedience to God. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14779}
+
+## Search Locations
+The rulings of repentance are reversed in 'Tawbah,' covering in 'covering,' travel in 'travel,' zakat in 'zakat,' endowment in 'endowment,' and vows in 'vows.' {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14777} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14779}

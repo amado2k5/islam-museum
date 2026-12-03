@@ -2,10 +2,11 @@
 id: person/ibn-al-dabithi
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibn-al-dabithi.md}
 ---
 ## Summary
-Ibn al-Dabithi, the hafiz, historian and muqri', named for Dabitha a village of Wasit; he heard from Abu Talib al-Kinani, Ibn Shatil, 'Abd al-Mun'im b. al-Farawi and their tier, studied fiqh under Abu'l-Hasan Ibn al-Buqi, mastered Arabic, rose and led; he excerpted usul and khilaf, devoted himself to hadith and its men, and composed a history of Wasit and a dhayl on Ibn al-Sam'ani's, dictating both. {cite:shadharat-dhahab p. 185-186}
+Ibn al-Dubaithi was a memorizer, historian, and reciter, named after Dubaytha, a village in the central region; he heard from Abu Talib al-Kinani, Ibn Shatil, and Abd al-Mun'im ibn al-Farawi and studied with them. He studied jurisprudence under Abu al-Hasan ibn al-Buqi, mastered Arabic, and led the book quoting from the original and the caliph, devoted himself to hadith and its narrators, authored the history of al-Wasit, and transcribed it from Ibn al-Sam'ani, and wrote both. {cite:shadharat-dhahab p. 185-186}
 
-## Diya' al-Din on him
-The hafiz Diya' al-Din al-Maqdisi said: 'He is my shaykh and the last of the abundant hafizes; my eyes never saw his like in memorising the histories, the siras and the days of men.' He was stricken late in life. {cite:shadharat-dhahab p. 185-186}
+## The loss of religion on him
+Hafiz Ziah al-Din Al-Muqaddas said: "He is my sheikhi and the last of the abundant memorizers; I have never seen anyone like him in preserving history, biographies, and human days." He was injured in the later years of his life. {cite:shadharat-dhahab p. 185-186}

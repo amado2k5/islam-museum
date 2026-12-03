@@ -2,7 +2,8 @@
 id: person/lala-shahin
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/lala-shahin.md}
 ---
 ## Summary
-Lala Şahin Pasha, Murad I's commander — in al-Sallabi's telling he led the Ottoman force at the Maritsa, striking the Balkan coalition's camp in the dark before dawn with a small body of men and destroying an army of near a hundred thousand, opening the Balkan road {cite:dawlat-uthmaniyya-salabi p. 58-59}.
+Lala Şahin was the Ottoman commander during the reign of Sultan Murad I. Al-Sallabi mentions that he was at the head of the Ottoman army in the Battle of the Maritsa River against the Balkan Pact, attacking the Christian camp at night before dawn when they were few in number, annihilating them completely, and many drowned in the river. This victory opened the Balkan route for the Ottomans {cite:dawlat-uthmaniyya-salabi p. 58-59}.

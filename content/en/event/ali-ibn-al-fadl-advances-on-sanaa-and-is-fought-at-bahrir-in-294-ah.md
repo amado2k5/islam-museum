@@ -1,12 +1,13 @@
 ---
-id: "event/ali-ibn-al-fadl-advances-on-sanaa-and-is-fought-at-bahrir-in-294-ah"
+id: event/ali-ibn-al-fadl-advances-on-sanaa-and-is-fought-at-bahrir-in-294-ah
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/ali-ibn-al-fadl-advances-on-sanaa-and-is-fought-at-bahrir-in-294-ah.md}
 ---
 
 ## Overview
-Ali ibn al-Fadl sets out from al-Mudhaykhira at the end of Jumada for Sanaa, reaches Bahrir, and is fought by Asad and his men, who kill about sixty of his men. Jarrah and his men then press back against him toward Sanaa.
+Ali ibn al-Fadl set out from Al-Mutadhayrah at the end of Jumada to Sana'a, reached Bahrir, and was fought by Asad and his men, who killed about sixty of his men. Then Jarrah and his men pressed against him towards Sana'a.
 
 ## Detail
-The book says Ali ibn al-Fadl set out from al-Mudhaykhira at the end of Jumada and reached Bahrir. Asad and his men went out to him, fought him and killed about sixty of his men. Jarrah and his men then drove him back toward Sanaa. The book does not say which Jumada is meant. The place name is read here as Bahrir, and the verb for the push-back is terse.
+The book says that Ali ibn al-Fadl set out from Al-Madhiyya at the end of Jumada and reached Bahrir. Asad and his men went out to him, fought him, and killed about sixty of his men. Then Jarrah and his men pushed him to Sana'a. The book does not mention any intentional inanimate object. Here, the name of the place is read as Bahir, and the verb to respond is abbreviated.

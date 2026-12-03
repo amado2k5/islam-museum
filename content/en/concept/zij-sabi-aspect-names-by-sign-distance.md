@@ -2,10 +2,11 @@
 id: concept/zij-sabi-aspect-names-by-sign-distance
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/zij-sabi-aspect-names-by-sign-distance.md}
 ---
-## Opposition, square, trine and sextile
-The zodiac is divided into twelve signs, and the measures used for aspects are four forms besides conjunction. Opposition spans six signs and two right angles, a hundred and eighty degrees, and it is named the strongest cause. The square is half of the opposition, spanning three signs and a right angle, ninety degrees. The trine spans four signs and a right angle and a third of an angle, a hundred and twenty degrees. The sextile is half of the trine, spanning two signs and two-thirds of a right angle, sixty degrees. {cite:zij-sabi-nallino-byblion p.198}
+## Opposition, square, triple, and hexagonal
+The zodiac is divided into twelve zodiac signs, and the measures used for the sides are four non-conjugated shapes. The opposition extends over six signs and two right angles, one hundred eighty degrees, and is called the strongest reason. The square is the half of the opposition, extending through three signs and a right angle of ninety degrees. The triad extends over four signs, a right angle, and one-third of an angle, one hundred and twenty degrees. The hexagon is a half-trident, extending through two signs and two-thirds of a right angle, sixty degrees. {cite:zij-sabi-nallino-byblion p.198}
 
-## Conjunction and its meaning
-Conjunction is not a shape in the sense of the four others and is treated separately. {cite:zij-sabi-nallino-byblion p.198}
+## Pairing and its meaning
+Pairing is not a form in the sense of the other four and is handled separately. {cite:zij-sabi-nallino-byblion p.198}

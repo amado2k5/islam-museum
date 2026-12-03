@@ -2,10 +2,11 @@
 id: place/aghathublis
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/aghathublis.md}
 ---
 ## Summary
-Aghathublis was a coastal city in the Byzantine lands, listed by al-Idrisi in the chain of seaboard towns between Aimidia and Basilico. {cite:nuzhat-al-mushtaq-2002 p.896}
+Agathhoples is a city on the seaside in Roman land, mentioned by al-Idrisi as part of the chain of coastal cities between Amedia and Basilico. {cite:nuzhat-al-mushtaq-2002 p.896}
 
 ## Details
-Al-Idrisi orders the distances along this coast: from Ailughis to the city of Aimidia twenty-five miles, a fine, populous town near the sea; thence to Aghathublis twenty-five miles; thence to Basilico on the seashore twenty-five miles {cite:nuzhat-al-mushtaq-2002 p.896}. He repeats the same table elsewhere, confirming twenty-five miles from Aimidia to Aghathublis and twenty-five from Aghathublis to Basilico {cite:nuzhat-al-mushtaq-2002 p.908}. In his geography it stands as an intermediate coastal station between two named cities of that shore.
+Al-Idrisi arranges the distances along the coast of this sea, saying: From Ailogis to the city of Amidia is twenty-five miles, which is a fine and prosperous city near the sea; from there to the city of Agathobles twenty-five miles; and from there to Basilico, on the seashore, twenty-five miles {cite:nuzhat-al-mushtaq-2002 p.896}. The same table repeats elsewhere in the book, confirming that from Amediaa to Agathhoples is twenty-five miles, and from Agathobles to Basilico twenty-five miles {cite:nuzhat-al-mushtaq-2002 p.908}. For him, it is a medium coastal station between two cities on that coast. Al-Idrisi did not add more distance to this arrangement, as he considers it one of the cities on that coast whose names and quantities are fixed between two known stations.

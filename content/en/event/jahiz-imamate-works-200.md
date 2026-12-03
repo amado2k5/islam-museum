@@ -2,10 +2,11 @@
 id: event/jahiz-imamate-works-200
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/jahiz-imamate-works-200.md}
 ---
 ## Overview
-About 200/815-6 comes the first proof of al-Jahiz's literary activity: several works of his on the imamate — a very characteristic subject of the age — won the compliments of al-Ma'mun and opened the door of the caliphal capital to him {cite:encyclopaedia-of-islam-2 vol. 2 p. 385}.
+Around 200/815-6, the first evidence of al-Jahaz's literary activity came: several of his works on the Imamate — a very distinctive subject of that era — received praise from al-Ma'mun and opened the door to the controversial capital {cite:encyclopaedia-of-islam-2 vol. 2 p. 385}.
 
-## From Basra to Baghdad and Samarra
-From then on, without abandoning Basra, al-Jahiz stayed for long periods in Baghdad and later Samarra, devoting himself to literary work of which an appreciable part has survived. In Baghdad he discharged the functions of scribe for three days and was very briefly assistant to Ibrahim ibn al-Abbas al-Suli at the Chancellery {cite:encyclopaedia-of-islam-2 vol. 2 p. 385}.
+## From Basra to Baghdad and Samra
+Since then, without abandoning Basra, Al-Khaddah remained for long periods in Baghdad and later in Samarra, dedicating himself to literary works, much of which remained. In Baghdad, he served as a writer for three days and briefly served as assistant to Ibrahim ibn al-Abbas al-Sali in the advisory council {cite:encyclopaedia-of-islam-2 vol. 2 p. 385}.

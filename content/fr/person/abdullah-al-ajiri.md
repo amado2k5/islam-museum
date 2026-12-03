@@ -2,28 +2,24 @@
 id: person/abdullah-al-ajiri
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-person-01
-  source: content/en/person/abdullah-al-ajiri.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/abdullah-al-ajiri.md}
 ---
 
-# Abdullah al-Ajiri
+# Abdullah Al-Ajiri
 
 ## Résumé
 
-Abdullah ibn Salih al-Ajiri (né en 1976) est un chercheur, penseur et ingénieur saoudien. Il dirige le centre Takween d'études et de recherches, et s'est fait connaître par sa critique de l'athéisme et de la théorie de l'évolution et par son étude approfondie de l'héritage d'Ibn Taymiyya ; il a publié plusieurs livres de pensée et de prédication. {cite:wikipedia-abdullah-al-ajiri-ar} {cite:wikidata-abdullah-al-ajiri}
+Abdullah bin Saleh Al-Ajiri (né en 1976) est un chercheur, penseur et ingénieur saoudien. Il dirige le Centre Takween pour les études et la recherche. Il est connu pour sa critique de l'athéisme et de la théorie de l'évolution, ainsi que pour sa vérification et étude de l'héritage d'Ibn Taymiyyah. Il a écrit plusieurs ouvrages imprimés sur la pensée et la prédication. {cite:wikipedia-abdullah-al-ajiri-ar} {cite:wikidata-abdullah-al-ajiri}
 
-## Jeunesse et formation
+## Jeunesse et éducation
 
-Al-Ajiri naquit dans la ville d'al-Khobar, dans la Province orientale de l'Arabie saoudite, en 1396 de l'hégire / 1976 ap. J.-C., et vit au Royaume-Uni. Sa formation associa savoir religieux et ingénierie : une licence en usul al-din de l'université islamique Imam Muhammad ibn Saud, une licence en génie informatique de l'université du pétrole et des minéraux du roi Fahd, et un master de l'université du roi Faysal avec un mémoire intitulé Burhan al-Itqan 'ala Wujud Allah (« La preuve de la perfection pour l'existence de Dieu, et la réfutation des doutes de ses opposants »). {cite:wikipedia-abdullah-al-ajiri-ar}
+Abdullah Al-Ajiri est né dans la ville d'Al Khobar, dans la province orientale, en 1396 H, correspondant à 1976 apr. J.-C., et réside au Royaume-Uni. Il a combiné science islamique et ingénierie dans ses études : il a obtenu une licence en fondamentaux de la religion à l'Université islamique Imam Muhammad bin Saud, une licence en génie informatique à l'Université roi Fahd du pétrole et des minéraux, puis a obtenu une maîtrise à l'Université King Faisal avec une thèse intitulée « Preuve de maîtrise de l'existence de Dieu et réfutation des doutes des adversaires à son égard ». {cite:wikipedia-abdullah-al-ajiri-ar}
 
-## Travail intellectuel
+## Son activité intellectuelle
 
-Al-Ajiri est directeur du centre Takween d'études et de recherches. Il s'est spécialisé dans la méthodologie du droit islamique et l'étude des écoles doctrinales et intellectuelles, et il est connu pour sa critique de l'athéisme et de la théorie de l'évolution et pour sa maîtrise de l'héritage d'Ibn Taymiyya, en particulier du Dar' Ta'arud al-'Aql wa'l-Naql, ainsi que pour des articles et études publiés dans des revues et des plateformes intellectuelles. {cite:wikipedia-abdullah-al-ajiri-ar} {cite:wikipedia-abdullah-al-ajiri-ur}
+Al-Ajiri travaille comme directeur du Centre Takween pour les études et la recherche. Il s'intéressait à la méthodologie de la jurisprudence islamique et à l'étude des écoles doctrinales et intellectuelles, et était connu pour sa critique de l'athéisme et de la théorie de l'évolution, ainsi que pour sa connaissance de l'héritage d'Ibn Taymiyyah, en particulier pour son livre « Écarter la contradiction de la raison et de la tradition ». Il a publié des articles et des recherches dans des revues et des plateformes intellectuelles. {cite:wikipedia-abdullah-al-ajiri-ar} {cite:wikipedia-abdullah-al-ajiri-ur}
 
-## Livres
+## Ses œuvres
 
-Parmi ses livres imprimés figurent 'Abath al-Riwaya, Khurafat al-Sirr, Ma'alim wa Manarat (sur l'application des textes relatifs aux épreuves et aux signes de l'Heure aux événements), Yanbu' al-Ghiwaya al-Fikriyya, Milishiya al-Ilhad (« La milice de l'athéisme »), Shumu' al-Nahar, al-Munshaqqun et Zakhraf al-Qawl, ce dernier coécrit avec Fahd ibn Salih al-Ajlan. Il a aussi traduit en arabe Hiroshima de John Hersey. {cite:wikipedia-abdullah-al-ajiri-ar}
+Parmi ses ouvrages publiés figurent : « L'absurdité du roman », « Le mythe secret », « Landmarks and Beacons : On Translating the Texts of Tribulations, Epics, and Signs of the Hour on Facts and Events », « The Fountain of Intellectual Temptation », « The Atheist Militia », « Candles of the Day », « The Dissidents » et « The Decoration of Speech » en collaboration avec Fahd bin Saleh Al-Ajlan. Le livre de John Hersey « Hiroshima : The Story of Six Atomic Bomb Survivors » a été traduit en arabe par John Hirsey. {cite:wikipedia-abdullah-al-ajiri-ar}

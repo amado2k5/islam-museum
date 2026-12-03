@@ -2,17 +2,18 @@
 id: concept/zarnab
 lang: en
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/zarnab.md}
 ---
 
 ## Nature and selection
-Nature: fine round stems, between the thickness of a needle and of a pen, black to yellowish, with little taste and little smell; the little smell it has is citron-like and fragrant. Its power is that of jawzabwa, but a little finer, and it is said to stand in for cinnamon. {cite:canon-ibn-sina-print-v1 p.462}
-Temperament: hot and dry in the second degree. {cite:canon-ibn-sina-print-v1 p.462}
+Nature: Finely rounded stems, between needle and pen thickness, black to yellow, with little taste and slight aroma; the slight aroma resembles citrons and is fragrant. Its strength is like that of a josebo, but slightly softer, and it is said to represent cinnamon. {cite:canon-ibn-sina-print-v1 p.462}
+Temperament: Hot and dry in the second degree. {cite:canon-ibn-sina-print-v1 p.462}
 
-## Actions
-Actions: it has astringency and dissolves winds. {cite:canon-ibn-sina-print-v1 p.462}
+## Verbs and Properties
+Verbs: It has a gripper and dissolves wind. {cite:canon-ibn-sina-print-v1 p.462}
 
 ## Uses by organ
-Head organs: snuffed with water, and with rose oil for cold headache. {cite:canon-ibn-sina-print-v1 p.462}
-Digestion organs: it helps the cold liver and stomach, a very clear benefit. {cite:canon-ibn-sina-print-v1 p.462}
-Excretory organs: it binds the belly, as is said. {cite:canon-ibn-sina-print-v1 p.462}
+Head organs: It is quenched with water and rose oil to treat cold headaches. {cite:canon-ibn-sina-print-v1 p.462}
+Digestive organs: Cold helps the liver and stomach, which is a very clear benefit. {cite:canon-ibn-sina-print-v1 p.462}
+Excrete: The abdomen is connected, as has been said. {cite:canon-ibn-sina-print-v1 p.462}

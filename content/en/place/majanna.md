@@ -2,19 +2,24 @@
 id: place/majanna
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/majanna.md}
 ---
-## Overview
-Majanna was one of the famous markets of the Arabs. It was held in the sacred months, together with [[place/ukaz|Ukaz]], [[place/dhu-al-majaz|Dhu al-Majaz]] and others, since the security that trade needed was absent in the peninsula except in these months. {cite:mubarakpuri-raheeq p.46} See [[concept/economic-condition-jahiliyya|Economic conditions]].
 
-## Not covered here
-The site of the market at Marr al-Zahran and the accounts of it held by the historians have not yet been added.
+## Summary
+A festival of famous Arab markets that used to be held during the sacred months with [[place/ukaz|Okaz]] و [[place/dhu-al-majaz|Dhi al-Majaz]] and others, as the necessary security for trade was absent on the island except during these months {cite:mubarakpuri-raheeq p.46}. see [[concept/economic-condition-jahiliyya|Economic Situation]].
+
+## What is not mentioned here
+The location of the market in Marr Dhahran and its news according to the news have not yet been added.
 
 ## For young visitors
-Majanna was an old market near Mecca, where Arabs gathered in the season of the Hajj.
+Majna is an old market near Mecca where Arabs gather during the Hajj season.
 
 ## In Yaqut's Mu'jam al-buldan
-Yaqut vowels the name Majanna with a fatha and a doubled nun, and makes it the name of an Arab market of the Jahiliyya, counting 'Ukaz, Majanna and Dhu al-Majaz as the markets of that time. From al-Asma'i he says Majanna was at Marr al-Zahran near a mountain called al-Asfar, below Mecca at a barid's distance, and that it was held for ten days at the end of Dhu al-Qa'da, with the 'Ukaz market twenty days before it and the Dhu al-Majaz market eight days of Dhu al-Hijja after it, then the people moved to 'Arafa on the ninth, the day of al-Tarwiya. From al-Dawudi he says it is at 'Arafa; it is also said to be a place some miles from Mecca belonging to Banu al-Di'l, and al-Asma'i also makes it a mountain of Banu al-Di'l in Tihama beside Tufayl. {cite:mujam-al-buldan-sader-1995 5 p.58-59}
+Yaqut pronounced the name 'Majna' with a fatha and a shadda on the 'nun,' making it the name of a market for the Arabs in the pre-Islamic era. Ukaz, Majna, and Dhu al-Majaz were considered markets in the pre-Islamic era. Al-Asma'i narrates that Majna was located near the passage of Dhahran near a mountain called Al-Asfar, located at the foot of Mecca, about a certain distance from Barid. It used to stand for ten days from the end of Dhu al-Qi'dah, before which the market of Ukaz lasted twenty days, followed by the market of Dhu al-Majaz for eight days from Dhu al-Hijjah. Then, on the ninth, it is known as the Day of Tarwiyah, which is the Day of Tarwiyah. According to al-Dawudi, it is near Arafah, and it is said to be a town miles from Mecca specifically for Banu al-Dayel. Al-Asma'i also reported that it is a mountain for Banu al-Dayil in Tihamah, near Tufail. {cite:mujam-al-buldan-sader-1995 5 p.58-59}
 
 ## The museum's identification
-The record makes Majanna one of the Arab markets held in the sacred months with 'Ukaz and Dhu al-Majaz, and its "not yet included" note says the market's site at Marr al-Zahran had not yet been added; Yaqut's entry (vol 5 p.58-59) confirms Marr al-Zahran from al-Asma'i and adds the order and lengths of the three markets and the disagreement over the site. The record's point (35.845, 8.536), however, lies in North Africa, 3,427.7 km from the museum's Mecca point, and matches none of the places the entry names; this is a remark on the coordinates, not on the text, and this packet does not change them. See [[place/mecca|Mecca]] and [[place/ukaz|'Ukaz]].
+The card is made a paradise among the Arab markets held during the sacred months with Okaz and Dhi al-Majaz, and it acknowledges in its chapter "unless mentioned here" that the location of the market at the Dhahran cross has not yet been added; and the Yaqut entry (vol. 5, pp. 58-59) confirms the date of Dhahran from Al-Asma'i and adds the dates of the three markets and the different locations. However, the card point (35.845, 8.536) is located in the Maghreb, 3,427.7 km from the Mecca Museum point, so it does not match any of the locations mentioned by the entrance; this is a note on the coordinates, not the text, and this appendix does not change it. See [[place/mecca|Mecca]] و [[place/ukaz|Okaz]].
+
+## In the Encyclopedia of Islamic Content
+The Majna card is known as the name of an old market north of Al-Jumum in Mecca. It is mentioned that it was one of the three major markets of the pre-Islamic era where Arabs gathered during the Hajj season. It was from the twentieth of Dhu al-Qi'dah to the first of Dhu al-Hijjah, after the Ukaz market and before the Dhu al-Majaz market. The Prophet used to visit it for the call of the tribes, and its location is in the desert of Dhahran, east of the village of Abu Urwah. {cite:islamenc 103/5378}.

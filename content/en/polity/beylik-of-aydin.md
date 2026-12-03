@@ -1,15 +1,16 @@
 ---
 id: polity/beylik-of-aydin
 lang: en
-source_lang: en
-translators: ["Claude Code (claude-haiku-5-5)"]
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/polity/beylik-of-aydin.md}
 ---
 
-## Founding under Mehmed Beg
-The Aydın-oghlu were a Turkoman dynasty that reigned from 708 to 829 AH (1308 to 1425) over the emirate of the same name. Mehmed Beg (708-734 AH, 1308-1334), a subashi of the emir of Menteshe, separated from him in the early years of the eighth century AH and began to make war on his own account, in alliance with Sasa Beg, son-in-law of the emir of Menteshe. After conquering Birgi, Ayasoluk and Keles, Sasa turned against his former ally and was defeated and put to death by him in 708/1308. Mehmed Beg added the acropolis of İzmir, Tire, Sultanhisar and Bodemya to his conquests. {cite:encyclopaedia-of-islam-2 vol. 1 p. 832}
+## Founded by Muhammad Bey
+Aydınıoğlu was a Turkmen dynasty that ruled the emirate that bears its name from 708 AH to 829 AH (1308-1425 AD). Mehmed Bey (708-734 AH, 1308-1334 AD), was one of the army commanders (Subaşı) under the Emir of Muntasha, from him in the early years of the eighth century AH, and began waging wars on his behalf, allying with Sasa Bey, the brother-in-law of the Emir of Muntasha. After conquering Berci, Aya Solok, and Kiles, Sasa turned against his former ally, defeating Muhammad and killing him in 708 AH / 1308 AD. Mehmed added to his conquests the fortresses of Izmir, Tara, Sultan Hisar, and Budmia. {cite:encyclopaedia-of-islam-2 vol. 1 p. 832}
 
-## Umur Beg and the Latin wars
-His son [[person/umur-beg|Umur Beg]] made the emirate known through its sea power. The fleet, the raids on the Aegean islands and Greece, and the alliance with John VI Cantacuzenus are described in his article. The Latin crusade of 1344 took the fortress of the port of İzmir, and Umur died trying to retake it in 1348. {cite:encyclopaedia-of-islam-2 vol. 1 p. 832}
+## Omar Bey and the Latin Wars
+He introduced his son [[person/umur-beg|Omar Bey]] The principality with its naval power, and its article describes his fleet and raids on the Aegean islands and Greece, as well as his alliance with John VI Kantakouzenos. The Izmir port fortress fell during the Latin Crusade in 1344 AD, and Omar died in 1348 while trying to retake it. {cite:encyclopaedia-of-islam-2 vol. 1 p. 832}
 
-## Decline and annexation
-After 1348 the emirate lost its importance under Umur's brothers Khidr (748-760 AH, 1348-1360) and Isa (760-791 AH, 1360-1390). Bayezid I annexed it, and in 1390 he ratified the treaty of commerce of 1348, to the advantage of the Venetians. After the battle of Ankara in 1402, Timur restored the principality to Isa's sons Musa and Umur II. Power then passed to [[person/junayd-of-aydin|Junayd]] (808-828 AH, 1405-1425), who was defeated by [[person/murad-ii-uthmani|Murad II]] and executed with his family in 829/1425-6. The Aydın-oghlu line ended then, and the emirate was annexed by the Ottomans. {cite:encyclopaedia-of-islam-2 vol. 1 p. 832}
+## Regression and annexation
+After 1348 AD, the emirate lost its status during the reign of Omar's brothers, Khidr (748-760 AH, 1348-1360 AD) and Isa (760-791 AH, 1360-1390 AD). Bayezid I annexed it, and in 1390 AD, he ratified the trade treaty of 1348 AD in favor of Venice. After the Battle of Ankara in 1402 AD, Timur returned the emirate to the sons of Isa, Musa and Umar II. Then authority passed to [[person/junayd-of-aydin|Junaid]] (808-828 AH, 1405-1425 AD), who defeated him [[person/murad-ii-uthmani|Murad II]] He executed him and his family in 829 AH / 1425-1426 AD, ending the Aydınoğlu dynasty and annexing the emirate by the Ottomans. {cite:encyclopaedia-of-islam-2 vol. 1 p. 832}

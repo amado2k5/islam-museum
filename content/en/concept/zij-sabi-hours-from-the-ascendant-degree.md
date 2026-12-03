@@ -2,10 +2,11 @@
 id: concept/zij-sabi-hours-from-the-ascendant-degree
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/zij-sabi-hours-from-the-ascendant-degree.md}
 ---
 ## Summary
-To find the hours from a given ascendant, look at it: if it lies between the Sun's degree and its opposite going in the order of the signs, the time is day; if it lies between the opposite and the Sun's degree, the time is night. {cite:zij-sabi-nallino-byblion p.111}.
+To find the hours from a certain ascension direction, look at it: if it falls between the degree of the sun and its opposite in the order of the flags, the time is daytime; if it is located opposite to the sun's degree, the time is night. {cite:zij-sabi-nallino-byblion p.111}.
 
-## Working out the hours
-If it is day, the risings of the Sun's degree are subtracted from the risings of the ascendant's degree in the clime; what remains is the arc turned since sunrise, which is divided by the daytime hour-lengths. If it is night, the risings of the Sun's opposite are subtracted and the result divided by the night hour-lengths. {cite:zij-sabi-nallino-byblion p.111}.
+## Hour Count
+If it is daytime, sunrise is subtracted from the rising degree in climate; what remains is the arc rotated since sunrise, divided by the hours of the day. If it is night, the opposite sunrise is subtracted, and the result is divided by the hours of the night. {cite:zij-sabi-nallino-byblion p.111}.

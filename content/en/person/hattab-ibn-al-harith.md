@@ -2,16 +2,17 @@
 id: person/hattab-ibn-al-harith
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/hattab-ibn-al-harith.md}
 ---
 ## Summary
-Of Banu Jumah, brother of Hatib ibn al-Harith; he emigrated to Abyssinia with his wife Fakiha bint Yasar and died there a Muslim. {cite:ibn-hisham-saqqa 4/8}
+From Banu Juma'ah, brother of Hatib ibn al-Harith; he emigrated to Abyssinia with his wife Fuqayha bint Yasar and died there as a Muslim. {cite:ibn-hisham-saqqa 4/8}
 
 ## In the Abyssinian emigrants chapter
-Ibn Ishaq names him as the brother of Hatib ibn al-Harith, with his wife Fakiha bint Yasar, and says he died there a Muslim while his wife came in one of the two ships. {cite:ibn-hisham-saqqa 4/7} {cite:ibn-hisham-saqqa 4/8} He lists him again among those who died in Abyssinia. {cite:ibn-hisham-saqqa 4/10}
+Ibn Ishaq calls him the brother of Latif ibn al-Harith and his wife Faqiha bint Yasar, and says he died there as a Muslim while his wife arrived on one of the two ships. {cite:ibn-hisham-saqqa 4/7} {cite:ibn-hisham-saqqa 4/8} He is mentioned again among those who died in Abyssinia. {cite:ibn-hisham-saqqa 4/10}
 
 ## In al-Isaba
-Ibn Hajar gives him his own entry in al-Isaba, no. 1926: "Hattab ibn al-Harith ibn Mu'ammar ibn Habib ibn Wahb ibn Hudhafa ibn Jumah, the Qurashi of Jumah"; he records that Musa ibn Uqba listed him among the emigrants to Abyssinia, as did Ibn Ishaq and al-Tabari in the appendix. {cite:ibn-hajar-isaba p.329}
+Ibn Hajar mentions him in the book Al-Isbaat, no. 1926: "Hattab ibn al-Harith ibn Muammar ibn Habib ibn Wahb ibn al-Dhuhafah ibn Juma'ah, a Qurayshi Juma'ah"; It is mentioned that Musa ibn Uqbah included him among the emigrants to Abyssinia, as well as Ibn Ishaq and al-Tabarri in the supplement. {cite:ibn-hajar-isaba p.329}
 
 ## Tribe
-He belongs, per Ibn Ishaq, to [[group/banu-jumah|Banu Jumah]] {cite:ibn-hisham-saqqa 4/8}
+According to Ibn Ishaq, he belongs to [[group/banu-jumah|Bani Jumaa]] {cite:ibn-hisham-saqqa 4/8}

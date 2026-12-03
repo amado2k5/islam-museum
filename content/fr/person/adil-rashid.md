@@ -2,34 +2,30 @@
 id: person/adil-rashid
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-person-03
-  source: content/en/person/adil-rashid.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/adil-rashid.md}
 ---
 ## Résumé
-Adil Usman Rashid MBE est un joueur de cricket anglais, né à Bradford dans le Yorkshire de l'Ouest le 17 février 1988, qui représente l'Angleterre en One Day International et Twenty20 International, après avoir aussi joué dans l'équipe de Test. {cite:wikipedia-adil-rashid-en} {cite:wikipedia-adil-rashid-ar} {cite:wikipedia-adil-rashid-ur} {cite:wikidata-adil-rashid}
+Adel Usman Rashid est un joueur de cricket anglais, né à Bradford, dans le West Yorkshire, le 17 février 1988. Il joue pour l'Angleterre lors du cricket d'un jour de 1921 et a joué en Test entre 2015 et 2019. {cite:wikipedia-adil-rashid-en} {cite:wikipedia-adil-rashid-ar} {cite:wikipedia-adil-rashid-ur} {cite:wikidata-adil-rashid}
 
-Lanceur droitier pratiquant le leg break, il est le meilleur preneur de guichets anglais parmi les lanceurs à effets en ODI comme en T20I et, selon l'article, le meilleur preneur de guichets anglais en T20I toutes catégories confondues ; il fit partie des équipes d'Angleterre victorieuses des Coupes du monde de cricket 2019 et de T20 2022. {cite:wikipedia-adil-rashid-en}
+Il joue comme lanceur de spin gaucher, bras droit et gauche, et il est le plus grand preneur de wickets pour l'Angleterre lors des 21e et 20e jours de matchs réunis, ainsi que le plus grand nombre de wickets pour l'Angleterre dans les années 1920 au total, selon l'article. Il faisait partie des équipes d'Angleterre qui ont remporté la Coupe du monde 2019 et la Coupe du monde 2022. {cite:wikipedia-adil-rashid-en}
 
-## Origines et débuts
-Rashid naquit à Bradford et est d'ascendance pakistanaise ; comme son coéquipier anglais Moeen Ali, il appartient à la communauté mirpuri, sa famille ayant émigré en Angleterre en 1967 depuis Mirpur, au Cachemire. Ses frères Haroon et Amar sont aussi joueurs de cricket. Terry Jenner le repéra à quatorze ans ; en 2005, il réalisa 6–13 pour l'académie du Yorkshire et, lors de ses débuts en première classe en 2006 contre le Warwickshire, prit 6/67 dans la seconde manche, donnant la victoire au Yorkshire. En 2007, il reçut les prix de jeune joueur de l'année du Cricket Writers' Club et de la PCA. {cite:wikipedia-adil-rashid-en}
+## Contexte et débuts
+Rashid est né à Bradford et est d'origine pakistanaise. Comme son coéquipier Moeen Ali, il appartient à la communauté de Mirpur. Sa famille a émigré en Angleterre en 1967 depuis Mirpur, au Cachemire, et ses frères Haroon et Ammar étaient également joueurs de cricket. L'entraîneur Terry Jenner l'a remarqué à quatorze ans, prenant 6 pour 13 pour l'équipe de l'Académie du Yorkshire en 2005, et a fait sa première apparition en First Division en 2006 contre Warwickshire, prenant 6 pour 67 lors de la deuxième manche et remportant le match pour le Yorkshire. En 2007, il a remporté les prix de Journaliste de cricket et celui de Jeune Joueur de la Ligue Professionnelle. {cite:wikipedia-adil-rashid-en}
 
 ## Carrière internationale
-Il débuta en ODI et T20I en 2009, resta plusieurs années à l'écart de l'équipe nationale, puis revint avec succès après six ans d'absence et s'imposa dans les équipes à nombre limité de séries ; il joua en Test de 2015 à 2019 (19 matchs, 60 guichets). Le tableau de carrière de l'article lui attribue 164 ODI et 243 guichets, ainsi que 153 T20I et 171 guichets. Avec Jos Buttler, il détient le record mondial du partenariat pour le septième guichet en ODI, 177 contre la Nouvelle-Zélande en 2015 ; son meilleur résultat en T20I, 4/2, fut réalisé contre les Antilles à la Coupe du monde T20 2021. {cite:wikipedia-adil-rashid-en}
+Il est apparu le 21e jour en 2009, a quitté les rangs de l'équipe nationale pendant des années, puis est revenu avec succès après une absence de six ans et est devenu un joueur clé dans les équipes limitées de cricket, disputant des matchs Test de 2015 à 2019 (19 matchs et 60 wickets). Sur son bilan sur la photo rapportée par l'article, il détient 164 matchs d'un jour, 243 wickets, 153 matchs T20 et 171 wickets. Avec Jos Buttler, il détient le record du monde du plus haut partenariat de wickets en match d'un jour en septième jour : 177 contre la Nouvelle-Zélande en 2015, et ses meilleurs 20 wickets étaient 4 à 2 contre les Antilles lors de la Coupe du monde T20 2021. {cite:wikipedia-adil-rashid-en}
 
-Dans les compétitions nationales, il joue pour le Yorkshire depuis 2006, remportant deux County Championships consécutifs en 2014 et 2015 ; il a aussi participé aux ligues de Twenty20 en Australie, au Bangladesh, en Inde, en Afrique du Sud et aux Émirats. {cite:wikipedia-adil-rashid-en}
+Il a joué localement pour le Yorkshire depuis 2006 et a remporté le championnat provincial deux fois de suite (2014 et 2015), et a joué dans plusieurs championnats de vingt ans en Australie, au Bangladesh, en Inde, en Afrique du Sud et aux Émirats arabes unis. {cite:wikipedia-adil-rashid-en}
 
-## Le hajj selon les sources
-Les sources rapportent la pratique de l'islam de Rashid sans lui attribuer d'école. En juin 2022, un reportage d'ESPNcricinfo largement repris le décrivait comme musulman pratiquant, autorisé par l'ECB et le Yorkshire à manquer la série à balle blanche contre l'Inde pour accomplir le hajj avec son épouse. Il y disait que le hajj est l'une des choses les plus importantes pour l'islam et le fait d'être musulman, une grande étape pour sa foi et pour lui-même, et un engagement qu'il souhaitait tenir encore jeune, fort et en bonne santé. {cite:wikipedia-adil-rashid-en}
+## Le Hajj rapporté par des sources
+Des sources rapportent que Rashid pratique l'islam sans le nommer comme une secte. En juin 2022, des rapports largement diffusés par ESPN Cricinfo affirmaient qu'il était un musulman pratiquant qui avait obtenu une permission du Conseil anglais de cricket et du Yorkshire pour être absent de la série White India et accomplir le Hajj avec sa femme. Ils l'ont cité disant que le Hajj est l'un des plus grands aspects de l'islam et que le fait d'être musulman est une grande question pour la foi et pour soi-même, et qu'il s'est engagé à le pratiquer en tant que jeune homme fort et fidèle. {cite:wikipedia-adil-rashid-en}
 
 ## Distinctions
-Il fut nommé membre de l'ordre de l'Empire britannique (MBE) dans la liste des distinctions de l'anniversaire du roi en 2023 pour services rendus au cricket. {cite:wikipedia-adil-rashid-en}
+Il a reçu l'Ordre de l'Empire britannique avec le rang de membre (MBE) dans la liste des distinctions honorifiques de l'anniversaire du roi en 2023 pour ses services rendus au cricket. {cite:wikipedia-adil-rashid-en}
 
-## Rayonnement
-Son importance publique tient à sa place, selon les chiffres de l'article, de lanceur à effets anglais le plus performant dans le cricket à nombre limité de séries, double vainqueur de Coupe du monde, et de joueur né à Bradford d'ascendance mirpuri ayant atteint le sommet de son art tout en restant fidèle à un seul club de comté pendant sa carrière nationale. {cite:wikipedia-adil-rashid-en}
+## Impact et public
+Son importance globale réside dans le fait d'être le lanceur le plus performant de l'histoire limitée du cricket anglais selon les chiffres de l'article, deux fois vainqueur de la Coupe du monde, et joueur d'origine Mirbury originaire de Bradford qui a atteint le sommet de son jeu tout en restant dans son seul club de comté pendant toute sa carrière nationale. {cite:wikipedia-adil-rashid-en}
 
-## Sources
-- Les entités sources définies et citées ci-dessus, enregistrées dans `data/source/`.
+## Références
+- Les sources citées ci-dessus, qui sont enregistrées dans `data/source/`.

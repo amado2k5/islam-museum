@@ -2,15 +2,10 @@
 id: person/abd-al-aziz-ibn-hatim-al-bahili
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-person-01
-  source: content/en/person/abd-al-aziz-ibn-hatim-al-bahili.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/abd-al-aziz-ibn-hatim-al-bahili.md}
 ---
+## Résumé
+Abdul Aziz ibn Hatim ibn al-Nu'man ibn Amr al-Bahili fut gouverneur d'Arménie après son frère Abdallah ibn Hatim, qui mourut là-bas en tant que gouverneur de Muawiya. Selon al-Baladhuri, il construisit la ville de Dubil, la fortifia, agrandit sa mosquée, fit construire al-Nashwa et la reconstruisit à Bardha'ah (et on dit qu'il la reconstruisit), et renouvela les Bilqan, qui étaient désordonnés. {cite:futuh-buldan-maarif-1407 p.288}
 
-## Vue d'ensemble
-Abd al-Aziz ibn Hatim ibn al-Nu'man ibn Amr al-Bahili fut gouverneur de l'Arménie après son frère Abdallah ibn Hatim, qui y mourut alors qu'il la gouvernait pour Mu'awiya. Selon al-Baladhuri, il bâtit la ville de Dabil, la fortifia et agrandit sa mosquée ; il bâtit al-Nashwa, restaura Barda'a (on dit aussi qu'il en renouvela la construction), et renouvela al-Bilqan. Ces villes étaient tombées en ruine. {cite:futuh-buldan-maarif-1407 p.288}
-
-Al-Waqidi dit qu'Abd al-Malik bâtit Barda'a par la main de Hatim ibn al-Nu'man al-Bahili ou de son fils. Son récit est lié à la [[event/reconquest-of-armenia|reconquête de l'Arménie]]. {cite:futuh-buldan-maarif-1407 p.288}
+Al-Waqidi a dit qu'Abd al-Malik a construit Bardha'a par Hatim ibn al-Nu'man al-Bahili ou son fils. Son histoire est liée à [[event/reconquest-of-armenia|Réouverture arménienne]]. {cite:futuh-buldan-maarif-1407 p.288}

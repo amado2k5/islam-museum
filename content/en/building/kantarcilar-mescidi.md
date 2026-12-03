@@ -2,11 +2,12 @@
 id: building/kantarcilar-mescidi
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/building/kantarcilar-mescidi.md}
 ---
 
 ## Overview
-Kantarcılar Mescidi, the "Small Mosque of the Scale-Makers", is the first of three Fatih-era mosques along the market street by the Golden Horn; it and its street are named for the scale-makers who have had their shops here since at least 1636, when Evliya Çelebi described them marching in the great procession of the guilds {cite:freely-ottoman-architecture-2011 p.133}.
+Kantarcilar Masjidi, the "small mosque of the scale makers," is the first of three mosques from the Fatih era along the market street next to the Golden Horn; it and its street are named after the maqshu makers who have had their shops here since at least 1636, when Uliya Çelebi described them marching in a large procession of guilds {cite:freely-ottoman-architecture-2011 p.133}.
 
 ## History
-The mosque was founded during Mehmet the Conqueror's reign by one Sarı Demirci Mevlana Mehmet Muhittin — "the Yellow Ironworker", the name of a guild of ironworkers that Evliya says had their workshops here in his day; it has been restored several times and is, in Freely's judgement, of little interest except for its great age {cite:freely-ottoman-architecture-2011 pp.133-134}.
+The mosque was founded during the reign of Mehmed the Conqueror by Sari Demirci, our master Muhammad Muhtin — "the Yellow Iron Worker," the name of a union of ironworkers who initially said they used to set up their workshops here in his time; it has been restored several times, and Freli is considered of little importance except for its large footprint {cite:freely-ottoman-architecture-2011 pp.133-134}.

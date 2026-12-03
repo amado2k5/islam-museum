@@ -2,10 +2,11 @@
 id: place/euboea
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/euboea.md}
 ---
 ## Overview
-Euboea is a Greek island; the museum records a representative point for it at about 38.5 degrees north and 24 degrees east and files it under its Europe region. {cite:wikidata} {cite:geonames-gazetteer} This page does not yet carry an account of the island itself from a source read for this run.
+Eupoya is a Greek island; the museum records its representative point at about 38.5 degrees north and 24 degrees east and classifies it within the European region. {cite:wikidata} {cite:geonames-gazetteer} This page does not yet contain a description of the island itself from a source who read this tour.
 
 ## In Nomisma
-The Nomisma numismatic vocabulary links this entry to the concept «euboea», and its endpoint records 108 coins or coin types that name it as their region, that is, an area of issue and not a mint or issuing authority; 6 other Nomisma concepts name it as their broader term. {cite:nomisma euboea}
+Numisma's monetary vocabulary links this entry to the concept of 'Eupoya,' and its endpoint records 108 coins or types of coins it names as their region, i.e., an issuing area rather than a mint or issuing authority; 6 other Numisma concepts refer to it as a broader term. {cite:nomisma euboea}

@@ -2,24 +2,20 @@
 id: person/abd-al-qadir-al-arnaut
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-person-01
-  source: content/en/person/abd-al-qadir-al-arnaut.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/abd-al-qadir-al-arnaut.md}
 ---
-
 ## Résumé
-Le cheikh 'Abd al-Qadir al-Arna'ut était un spécialiste moderne du hadith, surtout connu pour son édition du [[work/jami-al-usul|Jami' al-Usul]] d'Ibn al-Athir, publiée pour la première fois en 1389 H/1969 ap. J.-C. {cite:jami-al-usul-arnaut-2016 p. 5} Ses assistants disent qu'il consacra sa vie au service de la Sunna du Prophète. {cite:jami-al-usul-arnaut-2016 p. 5}
+Cheikh Abdul Qadir Al-Arna'ut est un érudit contemporain des hadiths, célèbre pour sa vérification [[work/jami-al-usul|Collecteur de principes]] par Ibn al-Athir, dont la première édition fut publiée en 1389 H / 1969 AD. {cite:jami-al-usul-arnaut-2016 p. 5} Ses collaborateurs disent qu'il consacra sa vie au service de la Sunnah prophétique. {cite:jami-al-usul-arnaut-2016 p. 5}
 
-## Son travail sur le Jami' al-Usul
-Il rédigea la préface de la première édition le jeudi 14 safar 1389 H, expliquant qu'il avait utilisé des manuscrits de la bibliothèque Zahiriyya de Damas — dont un volume de la main de l'auteur — et avait discuté l'authenticité ou la faiblesse de chaque hadith, ce que l'auteur n'avait pas fait. {cite:jami-al-usul-arnaut-2016 p. 12-16} Il mentionne la publication du livre en volumes successifs à prix abordable, en collaboration avec les éditeurs Husayn Nazim al-Halwani, 'Abd Allah al-Mallah et Bashir 'Uyun. {cite:jami-al-usul-arnaut-2016 p. 12}
+## Son travail à l'Université des Origines
+Il rédigea l'introduction de la première édition le jeudi 14 Safar 1389 H, expliquant qu'il s'appuyait sur des exemplaires de la Bibliothèque nationale Zahiriya à Damas, y compris un volume écrit de la main de l'auteur, et qu'il discutait de chaque hadith en termes d'authenticité et de faiblesse car l'auteur n'y répondait pas. {cite:jami-al-usul-arnaut-2016 p. 12-16} Il convient de mentionner qu'il a collaboré à la publication de volumes consécutifs à un prix abordable avec les éditeurs Hussein Nazem Al-Helwani, Abdullah Al-Mallah et Bashir Oyoun. {cite:jami-al-usul-arnaut-2016 p. 12}
 
-Après la première édition, il continua de corriger et de réviser le livre, rectifiant les erreurs et les références fautives, et le consignant sur son exemplaire personnel. {cite:jami-al-usul-arnaut-2016 p. 5-6} Lorsque 'Ali Mustu, de Dar Ibn Kathir, proposa une nouvelle édition, il choisit 'Adnan 'Abd Rabbih, Muhammad Adib al-Jadir et Ma'mun al-Saghirji pour l'assister ; ils collationnèrent un manuscrit nouvellement découvert et ajoutèrent des références, tandis qu'il se réservait la révision des jugements sur les hadiths, examinant chaque volume après sa correction finale et l'approuvant pour l'impression. {cite:jami-al-usul-arnaut-2016 p. 6}
+Après la première édition, il continua à corriger et à examiner le livre et à identifier toute erreur ou conclusion erronée, ce qu'il confirma dans son propre exemplaire. {cite:jami-al-usul-arnaut-2016 p. 5-6} Lorsque Dar Ibn Kathir proposa à Ali la réédition du livre, il choisit Adnan Abd Rabbuh, Muhammad Adeeb Al-Jadir et Ma'moun Al-Saghraji pour l'assister. Ils examinèrent le livre sur un nouveau exemplaire Khaza'inah, augmentèrent l'authentification et laissèrent à lui-même le soin de reconsidérer le jugement sur les hadiths, en examinant chaque partie après sa correction finale et en approuvant son impression. {cite:jami-al-usul-arnaut-2016 p. 6}
 
-## Son caractère, selon ses assistants
-Ses assistants le décrivent comme accessible, d'un naturel facile et généreux, connu pour son humilité et pour mettre à l'aise ceux qui siégeaient avec lui ; sa maison ou son bureau était un refuge pour les étudiants et les nécessiteux, et l'enseignement, ceux qui venaient demander des fatwas et la maladie l'empêchèrent parfois d'achever le travail. {cite:jami-al-usul-arnaut-2016 p. 6}
+## Sa personnalité telle que décrite par ses assistants
+Ses assistants le décrivaient comme un gentleman, décontracté, généreux de nature, connu pour son humilité et sa camaraderie avec ses compagnons. Son domicile ou son bureau était un refuge pour les étudiants en savoir et les personnes dans le besoin, et l'enseignement, les rencontres avec des érudits religieux et la maladie l'empêchaient parfois d'achever son travail. {cite:jami-al-usul-arnaut-2016 p. 6}
 
-## Mort
-Il mourut le vendredi 13 shawwal 1425 H, 26 novembre 2004, et fut inhumé au cimetière d'al-Haqla dans le haut quartier de Midan, avant que la deuxième édition ne soit achevée ; ses assistants l'achevèrent et en signèrent la préface à Damas le 13 shawwal 1429 H/13 octobre 2008. {cite:jami-al-usul-arnaut-2016 p. 5} {cite:jami-al-usul-arnaut-2016 p. 8}
+## Sa mort
+Il est décédé le vendredi 13 Shawwal 1425 H, correspondant au 26 novembre 2004 apr. J.-C., et a été enterré sur le sol d'Al-Haqla dans le quartier Al-Midan Al-Fawqani avant l'achèvement de la deuxième édition. Ses assistants l'ont achevée et rédigé son introduction à Damas le 13 Shawwal 1429 H / 13 octobre 2008 après J.-C. {cite:jami-al-usul-arnaut-2016 p. 5} {cite:jami-al-usul-arnaut-2016 p. 8}

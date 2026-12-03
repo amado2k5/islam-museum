@@ -2,10 +2,11 @@
 id: place/sardarapat
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/sardarapat.md}
 ---
 ## Overview
-Sardarapat is a village in Armavir Province in Armenia, recorded by Pleiades as a findspot and archaeological site. The first two volumes of Yaqut's Mu'jam al-buldan hold no entry for it. {cite:pleiades 308320790}
+Serdarbat is a village in the Aramphir Province of Armenia, and it was recorded in the Pleiades as a discovery and archaeological site. The first two volumes of the book "Mu'jam al-Buldan" do not contain any introduction to it. {cite:pleiades 308320790}
 
 ## In the Pleiades gazetteer
-Pleiades, the open gazetteer of ancient places, lists this place under the title «Sardarapat» (Pleiades no. 308320790), classed as a findspot and an archaeological site, with its recorded location dated from 1700 to 2100 CE, an open range for the modern period. It records one name, «Sardarapat», attested in the modern period. Its description says that this is the find place of a cuneiform inscription. {cite:pleiades 308320790}
+The Pleiades, the open record of ancient sites, lists this place under the title 'Sardarabat' (Pleiades No. 308320790), classified as a discovery and archaeological site, with its recorded location dating from 1700 to 2100 AD, and it is an open domain for the modern period. It records a single name, 'Sardarabat,' documented in the modern period. Its description states that this is the place where a cuneiform inscription was found. {cite:pleiades 308320790}

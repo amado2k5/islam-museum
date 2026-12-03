@@ -2,10 +2,11 @@
 id: concept/zij-sabi-parallax-split-into-longitude-and-latitude
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/zij-sabi-parallax-split-into-longitude-and-latitude.md}
 ---
 ## Summary
-Al-Battani divides the parallax in the altitude circle into two angles, the angle of longitude and the angle of latitude. He takes the chord of each, multiplies it by the parallax and divides by sixty, which gives the parallax in longitude and the parallax in latitude. {cite:zij-sabi-nallino-byblion p.119}.
+The liner divides the parallax in the circle of elevation into two angles: the longitude angle and the latitude angle. He takes the chord of each, multiplies it by the theoretical difference, and divides it by sixty, giving the cross-section the view by longitude and the difference in latitude. {cite:zij-sabi-nallino-byblion p.119}.
 
-## Which parallax is applied
-He says the parallax in longitude is added to or taken from the Moon's place depending on whether its distance from the ascendant is less or more than ninety degrees; in latitude the Moon's position relative to the zenith point decides the direction. {cite:zij-sabi-nallino-byblion p.121}.
+## Any difference of opinion applied
+He says that the difference in length is added to or taken from the position of the moon depending on whether the distance from the ascendant is less or more than ninety degrees; at latitude, the moon's position relative to the peak point determines the direction. {cite:zij-sabi-nallino-byblion p.121}.

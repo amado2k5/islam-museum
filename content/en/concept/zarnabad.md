@@ -2,20 +2,21 @@
 id: concept/zarnabad
 lang: en
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/zarnabad.md}
 ---
 
 ## Nature and selection
-Nature: roots of a plant resembling sa'd, but larger and less fragrant, grey in colour, brought from China. {cite:canon-ibn-sina-print-v1 p.457}
-Temperament: hot and dry in the third degree. {cite:canon-ibn-sina-print-v1 p.457}
+Nature: Roots of a plant resembling a sap but larger and less fragrant, gray in color, brought from China. {cite:canon-ibn-sina-print-v1 p.457}
+Temperament: Hot and dry of the third degree. {cite:canon-ibn-sina-print-v1 p.457}
 
-## Actions
-Actions: it dissolves winds. {cite:canon-ibn-sina-print-v1 p.457}
+## Verbs and Properties
+Verbs: to dissolve the wind. {cite:canon-ibn-sina-print-v1 p.457}
 
 ## Uses by organ
-Adornment: it fattens and removes the smell of wine, garlic and onion. {cite:canon-ibn-sina-print-v1 p.457}
-Chest organs: it gladdens the heart. {cite:canon-ibn-sina-print-v1 p.457}
-Digestion organs: it stops vomiting. {cite:canon-ibn-sina-print-v1 p.457}
-Excretory organs: it binds the belly and helps the winds of the wombs. {cite:canon-ibn-sina-print-v1 p.457}
-Poisons: it helps vermin bites greatly, nearly as much as jadhwar. {cite:canon-ibn-sina-print-v1 p.457}
-Substitutes: for vermin bites a like amount of the same is used, with durunj, wild tarkhashqauq and citron seed named alongside; the proportions are left out as measured quantities. {cite:canon-ibn-sina-print-v1 p.457}
+Garnish: Thickens and removes the aroma of wine, garlic, and onions. {cite:canon-ibn-sina-print-v1 p.457}
+Chest organs: Bring joy to the heart. {cite:canon-ibn-sina-print-v1 p.457}
+Digestive organs: stops vomiting. {cite:canon-ibn-sina-print-v1 p.457}
+Excretory organs: They connect the abdomen and help move uterine wind. {cite:canon-ibn-sina-print-v1 p.457}
+Poisons: They greatly assist in rodent bites, almost as much as rodents. {cite:canon-ibn-sina-print-v1 p.457}
+Alternatives: Rodent bites use a similar amount of the same amount, mentioning Durong, wild Tarakhoq, and lemon seeds alongside them; the ratios are left as measured quantities. {cite:canon-ibn-sina-print-v1 p.457}

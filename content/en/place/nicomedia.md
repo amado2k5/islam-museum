@@ -2,10 +2,11 @@
 id: place/nicomedia
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/nicomedia.md}
 ---
 ## Overview
-Pleiades says Nicomedia was founded in 712/711 BCE as a Megarian colony named Astacus, was rebuilt by Nicomedes I of Bithynia in 264 BCE, and served as an important administrative centre of the Roman Empire. {cite:pleiades 511337}
+The Pleiades states that Nicomedia was founded in 712/711 BC as a Megarian colony called Astacus, and Nicomedes I, king of Bithynia, rebuilt it in 264 BC, and it was an important administrative center of the Roman Empire. {cite:pleiades 511337}
 
 ## In the Pleiades gazetteer
-Pleiades, the open gazetteer of ancient places, it lists this place under the title «Nicomedia» (Pleiades no. 511337), classed as a settlement, with activity attested from 330 BCE to 640 CE. Names recorded there include «Nikomēdeia, Nikomedeia, Nikomedia» (1200 BCE to 1918 CE) and «Kocaeli, Kodjaeli, Kodja-Eli, Koja-Eli» (1918 to 2000 CE). {cite:pleiades 511337}
+The Pleiades, the open register of ancient sites, lists this site under the title 'Nicomedia' (Pleiades No. 511337), classified as a settlement, documenting activity from 330 BC to 640 AD. The names recorded there include 'Nicomedia, Nicomedia, Nicomedia' (1200 BC to 1918 AD) and 'Kocaeli, Kodjeli, Kodja-Ili, Koja-Ili' (1918 to 2000 AD). {cite:pleiades 511337}

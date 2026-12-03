@@ -2,16 +2,23 @@
 id: group/imamiyya
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/group/imamiyya.md}
 ---
-## Overview
-The Imamiyya are one of the two great branches of Shi'ism that survive to this day, alongside the [[group/zaydiyya|Zaydiyya]], according to Ahmad Amin. {cite:duha-islam p.848} See also [[group/shia|the Shi'a]].
+## Summary
+The Imamiyyah is one of the two major Shiite sects that remain to this day with [[group/zaydiyya|Zaydi]], as Ahmed Amin says. {cite:duha-islam p.848} See also [[group/shia|Shiites]].
 
-## The Twelvers
-The most important of their sects are the Twelvers, named for their belief in twelve imams. In Ahmad Amin's time this was the official creed of the state in Iran. He estimates their number at about seven million in Persia, a million and a half in Iraq and five million in India. {cite:duha-islam p.849}
+## Twelve
+The most important of their twelve sects were called the Twelve Imams because of their belief. They were the official sect of the state in Iran during the era of Ahmad Amin. Their number is estimated at about seven million in Persia, one and a half million in Iraq, and five million in India. {cite:duha-islam p.849}
 
-## The Ismailis
-Ahmad Amin reports that some among the Imamiyya said that the imamate passed after Ja'far al-Sadiq to his son Isma'il, not to Musa al-Kazim, and so they were called the Ismailis. They said that hidden imams came after Isma'il, because the imam may go into hiding when he has no power. They continued so until Ubayd Allah al-Mahdi, the head of the Fatimid state, made the call openly. He adds that they were called the Batiniyya, because they said that every outward meaning has an inner meaning and every revelation an interpretation. {cite:duha-islam p.850}
+## Ismailia
+Ahmad Amin narrates that among the Imamiyyah, some said that the Imamate after Ja'far al-Sadiq passed to his son Ismail, not to Musa al-Kadhim, so they called it Ismailism. They said that hidden imams came after Ismail, because the Imam was allowed to hide if he had no authority. They remained so until Ubayd Allah al-Mahdi, the head of the Fatimid state, revealed the call. He adds that they were called the Batiniyyah because they said that every apparent has a hidden and every revelation has an interpretation. {cite:duha-islam p.850}
 
 ## In jurisprudence
-Ahmad Amin sets out the points on which the Shi'a differ from the People of the Sunna. They reject the increase of the shares in inheritance ('awl), and follow the view of Ibn Abbas in giving some heirs precedence over others. They give precedence to kinship over the male agnates, and they transmit from al-Sadiq: "Property goes to the nearest, and the agnate gets dust." They do not give women inheritance from land and estates. They say that prophets are inherited from, while the People of the Sunna rely on the hadith "We, the company of prophets, do not leave inheritance." They also differ in the wording of the call to prayer, such as adding "Hasten to the best of deeds". {cite:duha-islam p.885}
+Ahmad Amin presents issues of disagreement between the Shiites and the Sunnis. They deny the principle of inheritance and follow Ibn Abbas's view of giving some heirs over others. They prioritize kinship over kinship, and narrate from al-Sadiq: "The wealth belongs to the closest relatives, and the kinship is in the soil." They do not inherit women from land or property. They say that prophets inherit, while the Sunnis relate to the hadith "We, the companions of the prophets, do not inherit." They have disagreements regarding the wording of the call to prayer, such as the addition of "Hayya 'ala khair al-'amal." {cite:duha-islam p.885}
+
+## In the Encyclopedia of Islamic Content
+The Imami card is defined as the Twelver Shi'a, who clearly affirm Ali's Imamate and that he is the most deserving of the caliphate. It is mentioned that they made the Imamate their main cause, so they called it the Imamiyyah, and the Twelver because they called them twelve infallible Imams, and that the twelfth Imam was absent according to their claims. Among their beliefs are divine knowledge of the Imams, minor and major occultation, return (raj'a), and taqiyya (taqiyya). {cite:islamenc 109/10447}. The card rules this group based on rulings issued from a critical Sunni Salafi perspective; it is attributed to the card and not adopted by the museum, and is not reported here. {cite:islamenc 109/10447}
+
+## In the Islamic Content Encyclopedia: Another Card
+In another card, the encyclopedia defines the Twelver as a sect among the Shiites who believe in the Imamate of twelve men from the Ahl al-Bayt, the first of whom is Ali and the last of them is Muhammad ibn al-Hasan al-Askari who is absent. It mentions that its followers say their Imamate was established by a text from the Prophet, that each Imam recommends it to the next one, and that they await the emergence of the twelfth Imam. It mentions that among its names are the Imami and Ja'fari and that some sects branched from it. The card also mentions doctrinal rulings and doctrinal attributions to this group that the museum neither conveys nor adopts. This is a presentation of what the Islamic Content Encyclopedia says with its doctrinal and da'wah voice, not the museum's statement, and the museum has not yet added an independent presentation on the subject from an academic source. {cite:islamenc 109/10445}

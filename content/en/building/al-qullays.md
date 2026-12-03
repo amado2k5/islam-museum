@@ -2,13 +2,14 @@
 id: building/al-qullays
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/building/al-qullays.md}
 ---
 ## Overview
-Al-Qullays: the church Abraha built in Yemen and called the Yemeni Ka'ba, to divert the Arabs' pilgrimage to it — the preface to the Elephant campaign.
+Al-Qalis: The church built by Abraha in Yemen and named the Yemeni Kaaba to divert the pilgrimage of the Arabs to it — it is the forerunner of the Elephant Campaign.
 
 ## The story
-Once Abraha held Yemen's government, he began spreading the Christian religion with the fullest energy and widest scope, to the point that he built a church in Yemen called the Yemeni Ka'ba, intending to divert the Arabs' pilgrimage to it and to demolish God's House at Mecca {cite:mubarakpuri-raheeq}.
+After Abraha assumed the rule of Yemen, he began spreading Christianity with full energy and breadth, even building a church in Yemen called the Yemeni Kaaba, aiming to convert the Arabs' pilgrimage to it and to demolish the House of God in Mecca {cite:mubarakpuri-raheeq}.
 
 ## For young visitors
-Al-Qullays is a great church Abraha built to rival the Ka'ba at Mecca; his plan failed as the Qur'an recounted in Surat al-Fil.
+Al-Quliz is a great church built by Abraha to compete with the Kaaba in Mecca; but his plan failed, as mentioned in the Qur'an in Surah Al-Fil.

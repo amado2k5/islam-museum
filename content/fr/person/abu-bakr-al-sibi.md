@@ -2,20 +2,16 @@
 id: person/abu-bakr-al-sibi
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-person-02-b13
-  source: content/en/person/abu-bakr-al-sibi.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/abu-bakr-al-sibi.md}
 ---
 ## Vue d'ensemble
-Abu Bakr Ahmad ibn Muhammad ibn Ali ibn al-Husayn ibn Yahya al-Sibi, juriste. Il naquit au château d'Ibn Hubayra en 296 H, et mourut au début de Rajab 372 H, selon al-Shirazi. {cite:tabaqat-fuqaha-abbas-1981 p.61}
+Abu Bakr Ahmad ibn Muhammad ibn Ali ibn al-Husayn ibn Yahya al-Sibi, un juriste. Il naquit dans le palais d'Ibn Hubayrah en 296 H et mourut au début de Rajab 372 H, selon al-Shirazi. {cite:tabaqat-fuqaha-abbas-1981 p.61}
 
 ## Sa vie
-Il entra à Bagdad après que le Qarmate eut incendié le château d'Ibn Hubayra en 314 H. Il étudia avec [[person/abu-ishaq-ibrahim-al-marwazi|Abu Ishaq al-Marwazi]], puis revint dans son château et y répandit l'école shafi'ite. {cite:tabaqat-fuqaha-abbas-1981 p.61}
+Il entra à Bagdad après que les Qarmati eurent incendié le palais d'Ibn Hubayrah en 314 H. Il étudia avec [[person/abu-ishaq-ibrahim-al-marwazi|Abu Ishaq al-Marwazi]] Il retourna ensuite à son palais et y fit fonder l'école Shafi'i. {cite:tabaqat-fuqaha-abbas-1981 p.61}
 
-## Sa généalogie
-La note de l'éditeur dit que sa généalogie apparaît dans certaines sources sous les formes « al-Hasan » et « al-Sunni ». La nisba « al-Sibi » renvoie à al-Sayb, dans les districts du château d'Ibn Hubayra. {cite:tabaqat-fuqaha-abbas-1981 p.61}
+## Pourcentage
+La note de la rédaction indique que sa lignée apparaît dans certaines sources sous les noms « Al-Hasan » et « Al-Sunnie ». La lignée « Al-Sibi » remonte à Al-Seeb, dans les environs de Qasr Ibn Hubayra. {cite:tabaqat-fuqaha-abbas-1981 p.61}
 
-La date de sa mort demande une source supplémentaire.
+La date de sa mort nécessite des sources supplémentaires.

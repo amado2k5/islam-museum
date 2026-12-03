@@ -2,10 +2,11 @@
 id: concept/umm-al-armal
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/umm-al-armal.md}
 ---
 ## Definition
-Umm al-armal is one of the named cases among the scholars of shares. Its heirs are two grandmothers, three wives, four uterine sisters, and eight full or paternal sisters. It is called the seventeen case, after its shares, and also the case of the feminine, since all the heirs are women. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3401}
+The widower's mother is one of the cases mentioned among the astrologers. Her heirs are two grandmothers, three wives, four maternal sisters, and eight full sisters or on the father's side. It is called the seventeenth case, named after her share, and also the female case, because all heirs are women. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3401}
 
-## Shares
-The base is twelve, rising to seventeen: two grandmothers take a sixth, two shares; three wives take an eighth of the quarter, three shares; four uterine sisters take a third, four shares; and eight sisters take two thirds, eight shares. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3401}
+## Stocks
+The basis is twelve, rising to seventeen: two grandmothers take the sixth and two shares; three wives take one-eighth of a quarter, three shares; four sisters from the womb take two-thirds, four shares; and eight sisters take two-thirds, eight shares. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3401}

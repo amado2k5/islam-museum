@@ -2,19 +2,17 @@
 id: person/abdallah-ibn-kathir
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-person-01
-  source: content/en/person/abdallah-ibn-kathir.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/abdallah-ibn-kathir.md}
 ---
+## Résumé
+Abdullah ibn Kathir, connu sous le nom d'Abu Saeed et également appelé Abu Bakr, fut l'un des récitateurs de La Mecque durant la deuxième génération {cite:fihrist-ibn-al-nadim p.73}.
 
-## Vue d'ensemble
-Abd Allah ibn Kathir, de kunya Abu Sa'id, ou dit-on Abu Bakr, l'un des lecteurs de La Mecque de la deuxième génération. {cite:fihrist-ibn-al-nadim p.73}
+Il était l'affranchi d'Amr ibn Alqama al-Kinani. Il était appelé « Al-Darani » parce qu'il était herboriste, et « al-Attar » est appelé « Al-Darani » dans le Hijaz, et on dit aussi « Al-Dari Al-Lakhmi » parce que les Banu Al-Dari retracent leur lignée jusqu'à Hani ibn Lakhm, y compris Tamim Al-Dari. On dit aussi qu'il faisait partie des fils de Perse que Khosrow envoya au Yémen. Il mourut en 120 H à La Mecque et y fut enterré, et la direction lui revint {cite:fihrist-ibn-al-nadim p.73}.
 
-Il était client d'Amr ibn Alqama al-Kinani. On l'appelait « al-Darani » parce qu'il était parfumeur, et au Hedjaz on appelle les parfumeurs al-Darani ; on dit aussi « al-Dari al-Lakhmi », parce que les Banu al-Dari se rattachent à Hani ibn Lakhm, parmi lesquels Tamim al-Dari. On dit qu'il était de ces Perses que Khosrô envoya au Yémen. Il mourut à La Mecque en 120 H et y fut inhumé, et la direction des lecteurs lui revint. {cite:fihrist-ibn-al-nadim p.73}
+## Sa chaîne de transmission et sa lecture par Ibn al-Jazari
 
-## Chaîne et lecture dans al-Nashr d'Ibn al-Jazari
+Il s'agit d'Abu Mu'bad Abdullah ibn Kathir ibn Amr ibn Abdullah ibn Zadhan ibn Fayruzan ibn Hormuz al-Dari al-Makki, cheikh de La Mecque et son imam en récitation. Il étudia sous la direction d'Abu al-Sa'ib [[person/abd-allah-ibn-al-saib|Abdullah bin Al-Saib]] Al-Makhzumi, et Mujahid ibn Jabr, et Darbas, l'affranchi d'Ibn Abbas ; Ibn al-Sa'ib lut à Ubayy ibn Ka'b et Umar, Mujahid à Ibn Abbas et Ibn al-Sa'ib, et Ibn Abbas lisait à Abu Zayd, puis la chaîne de transmission parvient au Prophète. {cite:nashr-dahman-damascus-1345-v1 p. 130} Ibn al-Jazari affirme qu'il mourut en 120 H sans aucun doute, qu'il est né en 45 H, et que personne ne le contesta pour le titre d'imamat de La Mecque. Ibn Mujahid rapporte qu'il resta imam jusqu'à sa mort. Al-Asma'i rapporta qu'Abu Amr ibn al-Ala' affirma avoir scellé le sceau sur Ibn Kathir après qu'il l'ait scellé sur Moudjahid, et qu'il était plus savant en arabe que moudjahide et éloquent. Il est mentionné qu'il rencontra parmi ses compagnons Abdullah ibn al-Zubayr, Abu Ayyub al-Ansari et Anas ibn Malik. {cite:nashr-dahman-damascus-1345-v1 p. 130} Et sa vision [[person/al-bazzi|Al-Ibzi]] و [[person/qunbul|Bombe]], et Ibn al-Jazari compta soixante-treize façons de le lire. {cite:nashr-dahman-damascus-1345-v1 p. 130}
 
-Il est Abu Ma'bad 'Abd Allah ibn Kathir ibn 'Amr ibn 'Abd Allah ibn Zadhan ibn Firuzan ibn Hurmuz al-Dari al-Makki, le cheikh et l'imam de La Mecque dans la lecture. Il lut auprès d'Abu al-Sa'ib [[person/abd-allah-ibn-al-saib|'Abd Allah ibn al-Sa'ib]] al-Makhzumi, de Mujahid ibn Jabr et de Dirbas, client d'Ibn 'Abbas ; Ibn al-Sa'ib lut auprès d'Ubayy ibn Ka'b et d''Umar, Mujahid auprès d'Ibn 'Abbas et d'Ibn al-Sa'ib, et Ibn 'Abbas auprès d'Ubayy et de Zayd, et la chaîne atteint ensuite le Prophète. {cite:nashr-dahman-damascus-1345-v1 p. 130} Ibn al-Jazari dit qu'il mourut en 120 H sans aucun doute, qu'il naquit en 45, et qu'il n'eut pas de rival pour la direction de la lecture à La Mecque ; il cite Ibn Mujahid selon qui il resta l'imam reconnu de tous jusqu'à sa mort, et le récit d'al-Asma'i selon lequel Abu 'Amr ibn al-'Ala' dit avoir achevé une lecture avec Ibn Kathir après en avoir achevé une avec Mujahid, et qu'Ibn Kathir connaissait mieux l'arabe que Mujahid et s'exprimait avec aisance et éloquence. Parmi les Compagnons qu'il rencontra figurent 'Abd Allah ibn al-Zubayr, Abu Ayyub al-Ansari et Anas ibn Malik. {cite:nashr-dahman-damascus-1345-v1 p. 130} Ses deux transmetteurs sont [[person/al-bazzi|al-Bazzi]] et [[person/qunbul|Qunbul]], et Ibn al-Jazari dénombre soixante-treize lignes de transmission pour sa lecture. {cite:nashr-dahman-damascus-1345-v1 p. 130}
+## Dans l'Encyclopédie du contenu islamique
+La carte identifie Abdullah bin Kathir al-Makki al-Dari comme un Tabi'i, l'un des sept récitateurs, et l'imam du peuple de La Mecque en récitation. Il est né en l'an 45 H, était prédicateur et un homme dévot, et sa mort est datée de l'an 120 {cite:islamenc 108/10359}.

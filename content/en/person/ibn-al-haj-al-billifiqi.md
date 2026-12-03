@@ -2,9 +2,14 @@
 id: person/ibn-al-haj-al-billifiqi
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibn-al-haj-al-billifiqi.md}
 ---
-## Overview
-Muhammad ibn Muhammad ibn Ibrahim ibn al-Hajj al-Sulami al-Ballifiqi, Abu al-Barakat, of the progeny of 'Abbas ibn Mirdas al-Sulami, was a judge and historian, one of the notables of al-Andalus in hadith and letters. Of Ballafiq in the district of Almeria, he studied there and at Bougie and Marrakesh and settled at Ceuta, then held the judgeship of Malaga in 735 AH, the judgeship and khitaba of Almeria, then Granada, then Almeria again, and was employed as envoy between kings. He died in 771 AH (1370 CE). {cite:al-aalam v.7 p.38}
+## Summary
+Muhammad ibn Muhammad ibn Ibrahim ibn al-Hajj al-Sulami al-Balfiqi, Abu al-Barakat, descended from Abbas ibn Mirdas al-Sulami, lived between the years 680 and 771 AH (1281 - 1370 CE). He was a judge and historian, one of the prominent figures in al-Andalus in hadith and literature. {cite:al-aalam vol. 7 p. 39}
 
-His books include Asma' al-Kutub wa-l-Ta'rif bi-Mu'allifiha arranged alphabetically; al-Afsah on those famed for piety in al-Andalus; Mushtabihat Mustalahat al-'Ulum; al-Mu'taman, biographies of his contemporaries; al-'Adhb al-Ajaj, his diwan; Tarikh al-Mariyya, left unfinished; al-'Ulan fi Anba' Abna' al-Zaman; Salwat al-Khatir; and Shi'r Man La Shi'r Lahu on poets unknown for verse, among others. {cite:al-aalam v.7 p.38}
+## His Education and Mandates
+He was from Belfiq in the works of Almeria, studied there, in Bejaia, and Marrakesh, and settled in Ceuta. He then served as judge in Malaga in 735 AH, where he served as judge and preacher in Almeria, then in Granada, then again in Almeria, and was employed in the embassy among kings. {cite:al-aalam vol. 7 p. 39}
+
+## His Works
+Among his books are "Names of Books and Introduction to Their Authors" alphabetically, "Al-Ifsah fi man 'A'raf al-Andalus bi al-Salah," "Ambiguous Terms of Sciences," "Al-Mu'tamin fi Anba' Man Lamithu min Abna' al-Zaman," which is biographies and biographies, "Al-Adhab al-Ajaj," his poetry collection, "The Jawad May Fall in the Mistake of Forty Critics," "The History of Al-Meriya" which is not completed, "Al-Alam fi Anba'a Abna' al-Zaman," "The Peace of the Mind," "The Poetry of Those Who Have No Poetry," meaning those who are not famous for poetry, and others. {cite:al-aalam vol. 7 p. 39}

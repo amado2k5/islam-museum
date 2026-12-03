@@ -2,10 +2,11 @@
 id: concept/zij-sabi-sun-mean-place-by-the-table-of-roman-years
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/zij-sabi-sun-mean-place-by-the-table-of-roman-years.md}
 ---
 ## Summary
-Al-Battani explains how to find the Sun's mean place on the zodiac from a Roman date: the completed years are counted from the Dhu al-Qarnayn era and looked up in the table of Roman years arranged in steps of twenty; the months and days are then added, and the Sun's place from the first point of Aries comes out. {cite:zij-sabi-nallino-byblion p.106}.
+Al-Batani explains how to find the average position of the sun on the zodiac signs from Roman history: the completed years of the Dhu al-Qarnayn era are calculated and looked up in the Roman calendar of years in steps; then months and days are added, and the sun's position appears from the first point of the pregnancy. {cite:zij-sabi-nallino-byblion p.106}.
 
-## The arithmetic order
-He adds the degrees, minutes and seconds from the years, the months and the days, carrying each sixty seconds into a minute and each sixty minutes into a degree; he then removes full circuits from the total degrees, and what remains under a full circuit is the place. {cite:zij-sabi-nallino-byblion p.106}.
+## arithmetic order
+It sums degrees, minutes, and seconds from years, months, and days, and holds every sixty seconds to a minute and every sixty minutes to a degree; then removes the complete circles from the total scores, and what remains under a full circle is the place. {cite:zij-sabi-nallino-byblion p.106}.

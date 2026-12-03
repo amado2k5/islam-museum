@@ -2,16 +2,17 @@
 id: question/what-is-dhikr
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/question/what-is-dhikr.md}
 ---
 
-## Short answer
-Dhikr is remembrance of God with the heart and the tongue. It is one of the acts of worship that a Muslim engages in often, and scholars have written many books on it.
+## The short answer
+Dhikr is the remembrance of Allah in the heart and tongue. It is one of the acts of worship that Muslims perform frequently, and scholars have written many books about it.
 
 ## Detailed answer
-In Islam, dhikr is remembrance of God with the heart and the tongue. It is one of the acts of worship. The entry on [[concept/dhikr|dhikr]] presents its meaning and its forms.
-Dhikr is linked to prayer, and includes what is said in it and after it. The entry on [[practice/salah|prayer]] presents its times and its pillars.
-Methods and litanies of dhikr differ among people, schools and orders, so this entry presents the general principle without detailing the litanies.
+In Islam, remembrance is the remembrance of God with the heart and tongue. It is one of the acts of worship. Introduction to [[concept/dhikr|Al-Dhikr]] It presents its meaning and forms.
+Dhikr is linked to prayer and includes what is said during and after it. Introduction to [[practice/salah|Prayer]] He presents his era and focus.
+The methods and traditions of remembrance differ among people, schools, and monks, so this introduction presents the general principle without detailing liturgies.
 
-## Not covered here
-The details and the disagreements are added in their related entries.
+## What is not mentioned here
+Details and discrepancies are added in the relevant entries.

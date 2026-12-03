@@ -2,16 +2,17 @@
 id: question/what-is-the-afterlife
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/question/what-is-the-afterlife.md}
 ---
 
-## Short answer
-The afterlife is the belief in life after death, which includes resurrection, judgement, Paradise and Hell. It is one of the articles of belief set out in the works of theology and hadith.
+## The short answer
+Life after death is the belief in life after death, which includes resurrection, judgment, paradise, and hell. It is one of the beliefs found in theological works and hadith.
 
 ## Detailed answer
-In Islam, the afterlife is life after death. It includes the punishment of the grave, resurrection, judgement, the bridge (al-sirat), the scales, Paradise and Hell, as the articles of belief in Al-Tahawi's creed set out in the entry [[concept/akhira|The afterlife]].
-The afterlife is part of faith, since it is one of its pillars, as the entry [[concept/iman|Iman]] sets out.
-Accounts of the afterlife differ among the transmitted reports and commentaries. The entry [[concept/akhira|The afterlife]] presents the basic principles without detailing the disagreements.
+In Islam, life after death is life after death. The punishment includes the grave, resurrection, judgment, bridge (sirat), scale, paradise, and al-janim, as explained in the beliefs in the doctrine of the Tahawi in the introduction [[concept/akhira|Life after death]].
+Life after death is part of faith, because it is one of the pillars of faith, as an entry point [[concept/iman|faith]] It goes.
+Accounts of life after death vary between reports and transmitted commentary. Introduction [[concept/akhira|Life after death]] It presents the basic principles without detailing the controversies.
 
-## Not covered here
-Details and disagreements are added in the related entries.
+## What is not mentioned here
+Details and discrepancies are added in the relevant entries.

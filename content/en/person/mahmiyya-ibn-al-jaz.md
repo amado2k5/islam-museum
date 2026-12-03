@@ -2,16 +2,17 @@
 id: person/mahmiyya-ibn-al-jaz
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/mahmiyya-ibn-al-jaz.md}
 ---
 ## Summary
-A Companion of Zubayd, an ally of Banu Sahm; he emigrated to Abyssinia, came in the two ships, and the Prophet set him over the Muslims' fifth. {cite:ibn-hisham-saqqa 4/5}
+The companion of Zabid, an ally of Banu Sahm; he migrated to Abyssinia, arrived with two ships, and the Prophet placed him on the fifth for the Muslims. {cite:ibn-hisham-saqqa 4/5}
 
 ## In the Abyssinian emigrants chapter
-Ibn Ishaq names him of Banu Sahm, describing him as "an ally of theirs from Banu Zubayd", and says the Prophet set him over the Muslims' fifth. {cite:ibn-hisham-saqqa 4/5} The editors' note remarks that his father's name is related with a doubled zay without hamza, and the correct form has the hamza, as al-Daraqutni fixed it (p. 5).
+Ibn Ishaq calls him from Banu Sahm, describing him as "an ally of theirs from Banu Zabid," and says that the Prophet placed him on the fifth for the Muslims. {cite:ibn-hisham-saqqa 4/5} Editors' notes indicate that his father's name is linked to the double word 'Zi' without Hamza, and the correct form contains Hamza, as defined by Al-Daraqatni (p. 5).
 
 ## Tribe
-He belongs, per Ibn Ishaq, to [[group/banu-sahm|Banu Sahm]] {cite:ibn-hisham-saqqa 4/5}
+According to Ibn Ishaq, he belongs to [[group/banu-sahm|Banu Sahm]] {cite:ibn-hisham-saqqa 4/5}
 
 ## Source notes and markers of doubt
-- The reading of "al-Jaz'": related with doubled zay without hamza; the correct form has hamza per al-Daraqutni (editors' note p. 5).
+- Reading "penalty": linked to the double plural without Hamza; the correct form is Hamza Ali al-Darqatni (editors' note, p. 5).

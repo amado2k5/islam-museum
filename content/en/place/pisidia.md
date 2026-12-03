@@ -2,10 +2,11 @@
 id: place/pisidia
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/pisidia.md}
 ---
 ## Overview
-Pisidia is a historical region of Asia Minor; the museum records a representative point for it at about 38.3 degrees north and 31.02 degrees east. {cite:wikidata} This page does not yet carry an account of the region itself from a source read for this run.
+Bisidia is a historical region in Asia Minor; the museum records its representative point at approximately 38.3 degrees north and 31.02 degrees east. {cite:wikidata} This page does not yet contain a description of the same area from a source who read this round.
 
 ## In Nomisma
-The Nomisma numismatic vocabulary links this entry to the concept «pisidia», and its endpoint records 141 coins or coin types that name it as their region, that is, an area of issue and not a mint or issuing authority; 38 other Nomisma concepts name it as their broader term. The dated types run from 500 BC to 25 BC. {cite:nomisma pisidia}
+Numisma's monetary vocabulary connects this entry to the concept of 'bicydia,' and its endpoint records 141 coins or types of currency that they call their region, i.e., an issuing area rather than mint or issuing authority; 38 other Numisma concepts refer to it as a broader term. Types dated from 500 BC to 25 BC. {cite:nomisma pisidia}

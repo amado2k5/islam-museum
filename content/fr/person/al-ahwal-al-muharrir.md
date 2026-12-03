@@ -2,19 +2,15 @@
 id: person/al-ahwal-al-muharrir
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-person-04
-  source: content/en/person/al-ahwal-al-muharrir.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/al-ahwal-al-muharrir.md}
 ---
-## Présentation
-Homme parmi les clients des Barmécides, qui apparut à leur époque et connaissait les significations et les formes de l’écriture. {cite:fihrist-ibn-al-nadim p. 21}
+## Vue d'ensemble
+Un homme qui fut un agent de la famille Barmakid, apparu à leur époque et connaît les significations et formes de la calligraphie. {cite:fihrist-ibn-al-nadim p. 21}
 
-## Ce qui est dit de lui
-Il traita des conventions et des règles de l’écriture, la divisa en catégories et rédigeait sur de longs rouleaux les lettres à caractère contraignant du sultan aux rois des frontières. {cite:fihrist-ibn-al-nadim p. 21}
+## Ce qu'on dit de lui
+Il parlait des coutumes et de la rédaction de règles, de leur division en types, et rédigea des lettres contraignantes du sultan aux rois des frontières sur de longs parchemins. {cite:fihrist-ibn-al-nadim p. 21}
 
-Ibn al-Nadim le décrit comme ayant atteint le sommet de son art et de la saleté, tout en étant généreux et jamais avare de quoi que ce soit. {cite:fihrist-ibn-al-nadim p. 21}
+Ibn al-Nadim le décrit comme ayant atteint le sommet de l'artisanat et de la saleté, mais il est généreux et ne s'incline en rien vers cette salle. {cite:fihrist-ibn-al-nadim p. 21}
 
-Les données du musée ne consignent ni son nom ni l’année de sa mort, qui nécessitent une source supplémentaire.
+Les données du musée ne mentionnent ni son nom ni son année de décès, ce qui nécessite une source supplémentaire.

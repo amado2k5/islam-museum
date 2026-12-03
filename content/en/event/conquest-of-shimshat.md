@@ -2,12 +2,13 @@
 id: event/conquest-of-shimshat
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/conquest-of-shimshat.md}
 ---
 ## Overview
-al-Baladhuri relates that when [[person/uthman-ibn-affan|Uthman ibn Affan]] became caliph, he gathered for [[person/muawiya-ibn-abi-sufyan|Mu'awiya]] Syria, al-Jazira and their frontiers, and ordered him to raid Shimshat, which is the fourth Armenia. {cite:futuh-buldan-maarif-1407 p.259}
+Al-Baldhouri recounts that when [[person/uthman-ibn-affan|Othman bin Affan]] He became a caliph, as he gathered for [[person/muawiya-ibn-abi-sufyan|Muawiya]] Syria, the island and its borders, and ordered him to attack Shamchat, which is Armenia IV. {cite:futuh-buldan-maarif-1407 p.259}
 
 ## The conquest
-He sent against it [[person/habib-ibn-maslama|Habib ibn Maslama]] and [[person/safwan-ibn-al-muattal|Safwan ibn al-Mu'attal]], and they took it after some days on terms like those of Edessa. Safwan remained there and died there at the end of Mu'awiya's caliphate. It is said that Mu'awiya himself raided it, with them in his company. {cite:futuh-buldan-maarif-1407 p.259}
+Sent against him [[person/habib-ibn-maslama|Habib bin Maslama]] و [[person/safwan-ibn-al-muattal|Safwan bin Al-Mu'tal]], and they seized it a few days later under conditions similar to those in Edessa. Safwan stayed there and died there at the end of Muawiya's caliphate. It is said that Muawiya himself attacked it along with him. {cite:futuh-buldan-maarif-1407 p.259}
 
-al-Baladhuri mentions that Constantine encamped against it in 133 AH and could not take it. It remained a kharaj land until al-Mutawakkil made it tithed land. It is part of the [[event/conquest-of-jazira|conquest of al-Jazira]], and its place is [[place/shimshat|Shimshat]]. {cite:futuh-buldan-maarif-1407 p.259}
+Baldhuri mentions that Constantine established a camp against it in 133 AH but was unable to seize it. It remained a kharaj land until al-Mutawakkil made it an annexed land. It is part of [[event/conquest-of-jazira|Fath Al Jazeera]], and its place is [[place/shimshat|Shimshat]]. {cite:futuh-buldan-maarif-1407 p.259}

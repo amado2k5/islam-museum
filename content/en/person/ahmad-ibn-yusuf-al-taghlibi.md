@@ -2,13 +2,14 @@
 id: person/ahmad-ibn-yusuf-al-taghlibi
 lang: en
 source_lang: ar
-translators: ["Claude Code (OCR-harvest worker B), claude-opus-5-5"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ahmad-ibn-yusuf-al-taghlibi.md}
 ---
 ## Summary
-Abu Abd Allah Ahmad ibn Yusuf al-Taghlibi of Baghdad was one of the great reciters of his time. {cite:qiraat-inda-al-tabari-thesis-umm-al-qura p.28} He studied with [[person/abu-ubayd-al-qasim-ibn-sallam|Abu Ubayd al-Qasim ibn Sallam]] and with Musa ibn Hizam al-Tirmidhi (d. 251 AH). {cite:qiraat-inda-al-tabari-thesis-umm-al-qura p.28} Ibn al-Jazari lists him in Ghayat al-Nihaya without a death date, as does Abd al-Ghani Abd al-Khaliq in al-Tabari al-Faqih, according to Ahmad Khalid Babakr. {cite:qiraat-inda-al-tabari-thesis-umm-al-qura p.28}
+Abu Abdullah Ahmad ibn Yusuf al-Taghlibi from Baghdad was one of the leading reciters of his era. {cite:qiraat-inda-al-tabari-thesis-umm-al-qura p.28} Lesson with [[person/abu-ubayd-al-qasim-ibn-sallam|Abu Ubaid al-Qasim ibn Salam]] And with Musa ibn Hizam al-Tirmidhi (died 251 AH). {cite:qiraat-inda-al-tabari-thesis-umm-al-qura p.28} Ibn al-Jazari mentions him in Ghayat al-Nahya without a date of death, and he also mentions Abd al-Ghani Abd al-Khaliq in al-Tabari al-Faqih, according to Ahmad Khalid Babiker. {cite:qiraat-inda-al-tabari-thesis-umm-al-qura p.28}
 
-## With al-Tabari
-When [[person/al-tabari|al-Tabari]] moved from Kufa to Baghdad he met a number of scholars there, among them Ahmad ibn Yusuf al-Taghlibi, from whom he learned the readings. {cite:qiraat-inda-al-tabari-thesis-umm-al-qura p.28}
+## With Al-Tabari
+When [[person/al-tabari|al-Tabari]] He moved from Kufa to Baghdad and met there with a number of scholars, including Ahmad ibn Yusuf al-Taghlibi, from whom he learned the Quranic readings. {cite:qiraat-inda-al-tabari-thesis-umm-al-qura p.28}
 
-## Notes for researchers
-- The thesis's footnote gives Abu Ubayd's death as read by the OCR as "214 AH", most likely a misreading; it is not carried over.
+## Notes for Researchers
+- The footnote of the thesis refers to the death of Abu Ubaid as read by the Human Rights Office as "214 AH," which is probably a misreading but not transmitted.

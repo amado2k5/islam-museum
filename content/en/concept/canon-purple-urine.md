@@ -2,10 +2,11 @@
 id: concept/canon-purple-urine
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/canon-purple-urine.md}
 ---
 ## Summary
-Ibn Sina says purple urine is bad and deadly because it shows the burning of both biles, and that red running into black shows compound fevers and fevers from thick humours, and pleurisy if it is clearer and the black lies nearer its top {cite:canon-ibn-sina-print-v1 pp.188-189}.
+Ibn Sina says that violet urine is bad and deadly because it shows bile burning, and that the transition from red to black indicates compound fever and fever from dense humors, and the junba if it is clearer and black is closer to its peak {cite:canon-ibn-sina-print-v1 pp.188-189}.
 
-## Purple and red running to black
-Among the colours is the purple, which is bad and deadly because it shows the burning of both biles. There may also be a red with black running through it, which shows compound fevers and fevers from thick humours; if it is clearer and the black is nearer its top, it shows pleurisy {cite:canon-ibn-sina-print-v1 pp.188-189}.
+## Purple and red are turning to black
+Among the colors is purple, which is bad and deadly because it shows the burning of both biles. There may also be a red color with blackness passing through it, indicating compound fever and fever from thick humors; if it is lighter and black is closer to the top, pleurisitis appears. {cite:canon-ibn-sina-print-v1 pp.188-189}.

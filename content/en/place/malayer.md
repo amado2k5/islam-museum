@@ -2,10 +2,11 @@
 id: place/malayer
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/malayer.md}
 ---
 ## Overview
-Malayer is a city in Hamadan Province, Iran. It did not turn up in the first two volumes of Yaqut's Mu'jam al-buldan, so this page keeps to what the German gazetteer records.
+Malayer is a city in Hamadan Province, Iran. Liaquat did not appear in the first two volumes of the book "Jami' al-Buldan," so this page retains what was recorded in the German directory.
 
 ## In the iDAI.gazetteer
-The iDAI.gazetteer lists this place under no. 2762240 with the preferred name «Malayer», classed both as an administrative unit and as a populated place; its parent in the hierarchy is the populated place «Hamadan». It records the Persian name in Latin transliteration («Malāyer») and in Persian script («ملایر»), and it links the place to GeoNames no. 125185. {cite:idai-gazetteer 2762240}
+iDAI.gazetteer lists this place under the number 2762240 with the preferred name 'Malair,' classified as an administrative unit and inhabited place; its parent in the hierarchy is the inhabited place 'Hamadan'. The Persian name is recorded in Latin translation («Malāyer») and in Persian script («Malāyer»), and the place is linked to geographical names number 125185. {cite:idai-gazetteer 2762240}

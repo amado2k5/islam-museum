@@ -2,19 +2,23 @@
 id: place/riha
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ["Devin subagent (prose-gaps place-38), draft translation"]
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps place-38)", model: "Devin", run: devin-place-38, source: "al-Idrisi, Nuzhat al-Mushtaq (Cairo 2002 ed.), OCR text of the scan, scan pp. 355-356; Yaqut al-Hamawi, Mujam al-Buldan (Sader 1995 ed.), vol. 1; Ibn Battuta, Rihlat Ibn Battuta (1958 ed.), scan p. 61" }
 ---
-## Overview
-Riha is one of the most beautiful places of the Ghawr, together with 'Amta and Baysan, and most of the Ghawr's produce is indigo, according to al-Idrisi. {cite:nuzhat-al-mushtaq-2002 p. 356}
 
-On the lake of Zughar there are small boats that carry grain and kinds of dates from Zughar and al-Darra to Riha and the other districts of the Ghawr. {cite:nuzhat-al-mushtaq-2002 p. 355}
+## Summary
+Riha is one of the finest places of the Ghawr together with 'Amta and Baysan; most of the Ghawr's produce there is indigo and its people are nearer to swarthy colour. It lies two days from Zaghir and one stage from Jerusalem; Yaqut describes it as the city of the tyrants in the Ghawr of the land of Jordan in Syria.
 
-From Riha to Zughar is two days, and from Riha to [[place/jerusalem|Bayt al-Maqdis]] is one stage. {cite:nuzhat-al-mushtaq-2002 p. 355}
+## Location and context
+Riha appears in Nuzhat al-Mushtaq in the description of the Ghawr lands and their tilth, is named by Yaqut in the Mujam al-Buldan as a city in the Ghawr of the land of Jordan in Syria, a day's ride for a horse from Jerusalem, and near it — as Ibn Battuta records — lies the spot called al-Kathib al-Ahmar which the Jews venerate.
 
-Riha lies three miles from the Jordan valley. The road from Bayt al-Maqdis to the valley takes one day, and it passes Riha before reaching the valley. {cite:nuzhat-al-mushtaq-2002 p. 361}
+## In the texts
+Al-Idrisi writes: "from Riha to Zaghir is two days" {cite:nuzhat-al-mushtaq-2002 p. 355}, "and from Riha to Jerusalem is one stage" {cite:nuzhat-al-mushtaq-2002 p. 355}, and "the said Rayja is among the finest places of the Ghawr, and 'Amta and Baysan, and most of the produce of the lands of the Ghawr is indigo, and its people are swarthy, rather nearer to black" {cite:nuzhat-al-mushtaq-2002 p. 356}.
+And Yaqut writes: "it is the city of the tyrants in the Ghawr of the land of Jordan" {cite:mujam-al-buldan-sader-1995 vol. 1 p. 164}.
+And Ibn Battuta writes: "and near Jerusalem is Ariha, a place known as al-Kathib al-Ahmar which the Jews venerate" {cite:rihla-ibn-battuta-1958 p. 61}.
 
-Al-Idrisi lists the districts of the Jordan province, whose greatest city is Tiberias. Among its districts he names the district of Samaria, which is Nablus, together with Baysan, Riha and Zughar. {cite:nuzhat-al-mushtaq-2002 p. 377}
-
-Yaqut al-Hamawi describes Arihā as the city of the giants in the Ghawr of the Jordan land in Syria, a day's journey from Bayt al-Maqdis. {cite:mujam-al-buldan-yaqut p. 214}
-
-Yaqut also says that the lake of Zughar, which he calls the foul lake, lies west of the Jordan near Arihā. He describes it as a lake from which nothing benefits and in which no living creature arises. {cite:mujam-al-buldan-yaqut p. 485}
+## Curatorial notes
+- Sources read: Nuzhat al-Mushtaq, Cairo 2002 edition, scan OCR text; Mujam al-Buldan, Sader 1995 edition, with internal page indices; Ibn Battuta's Rihla, 1958 edition, scan text.
+- The museum record geocodes Riha to Ariha in the West Bank (31.856, 35.463); the geocoding agrees with Yaqut's description of it as being in the Ghawr of the land of Jordan, and its name appears explicitly in Ibn Battuta's description.
+- The scan spellings "rayja", "al-nilaj" and "al-kathib al-ahmar" are preserved as they appear in the quotations.

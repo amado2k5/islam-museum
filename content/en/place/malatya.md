@@ -2,16 +2,21 @@
 id: place/malatya
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/malatya.md}
 ---
-## Overview
-Malatya is one of the frontier posts of [[place/jazira|al-Jazira]] and a stop on the route of the summer campaigns (al-sawa'if). This is what al-Baladhuri relates in Futuh al-Buldan. {cite:futuh-buldan-maarif-1407 pp.261-265}
+## Summary
+Maltiya is one of the island's frontiers and the Suwaif road, and it is part of [[place/jazira|Al Jazeera]]. This is what Al-Baladhuri narrates in the Conquests of Countries. {cite:futuh-buldan-maarif-1407 pp.261-265}
 
-## Conquest and building
-It is reported that Habib ibn Maslama conquered it by force in the days of Mu'awiya, and established a garrison there. Mu'awiya sent to it a group of people from al-Sham and al-Jazira. Later, Umar ibn Abd al-Aziz resettled the people of Tarandha in it, and appointed Jammuna ibn al-Harith as its governor. {cite:futuh-buldan-maarif-1407 pp.261-265}
+## Conquest and Architecture
+It is mentioned that Habib ibn Maslama forcibly conquered it during Muawiya's reign, established a league there, and Muawiyah led it with a group from the people of the Levant and the Arabian Peninsula. Then Umar ibn Abd al-Aziz displaced the people of Taranda to it and appointed it as governor of Jumuna ibn al-Harith. {cite:futuh-buldan-maarif-1407 pp.261-265}
 
-## Siege and fall
-It withstood a siege by twenty thousand men in the year 123 AH, when its women fought on the walls. It fell to Constantine in the year 133 AH under a truce of evacuation, and was destroyed. See [[event/fall-of-malatya|The fall of Malatya]]. {cite:futuh-buldan-maarif-1407 pp.261-265}
+## The siege and the fall
+It withstood the siege of twenty thousand in 123 AH, during which its women fought on the wall. It fell to Constantine in 133 AH during the Truce of the Evacuation and was demolished. See [[event/fall-of-malatya|The Fall of Malatya]]. {cite:futuh-buldan-maarif-1407 pp.261-265}
 
-## Rebuilding
-Al-Mansur rebuilt it in the year 140 AH, in six months, through Abd al-Wahhab ibn Ibrahim and al-Hasan ibn Qahtaba. He settled in it four thousand fighters from al-Jazira, with an increase in their stipends. He built for it two watchposts and the fortress of Qaluwdhiyya, and in the year 141 AH the rest of its people returned to it under the garrison of Muhammad ibn Ibrahim. See [[event/rebuilding-of-malatya|The rebuilding of Malatya]]. {cite:futuh-buldan-maarif-1407 pp.261-265}
+## Reconstruction
+It was built in 140 AH in six months by Abd al-Wahhab ibn Ibrahim and al-Hasan ibn Qahtaba. Four thousand fighters from the Jazira settled there with an increase in donations, built two armed groups and a fortress in Qalwudiyah, and returned the rest of its inhabitants in 141 AH through the association of Muhammad ibn Ibrahim. See [[event/rebuilding-of-malatya|Rebuilding Malathia]]. {cite:futuh-buldan-maarif-1407 pp.261-265}
+
+Julius mentions that Malatya was born in Malaty, the physician and historian Gregory Abu al-Faraj, author of 'History of States,' and that the commentator quoted from his book 'Al-Akhbar' about it. {cite:farghani-elements-astronomy p. 509}
+
+It is mentioned that al-Mansur retook it from the Byzambins in 136 AH, that the Byzantines seized it in 322 AH, and that Bayazid al-Sa'iqa took it in 800 AH according to the text, and this date needs to be reviewed. {cite:farghani-elements-astronomy p. 506} {cite:farghani-elements-astronomy p. 510}

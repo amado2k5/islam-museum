@@ -2,14 +2,15 @@
 id: event/angels-boast-of-the-worshippers
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 High), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/angels-boast-of-the-worshippers.md}
 ---
 
 ## The story
-Ibn Majah relates marfu' that the Prophet told that God said: receive glad tidings — your Lord has opened a door of heaven and boasts of you to the angels, saying: look at My servants who have performed an obligation and are awaiting another {cite:sunan-ibn-majah} [[passage/ibnmajah-0801|Ibn Majah 801]].
+Ibn Majah narrates from the raised Prophet, who said: Allah said: Receive mankind—your Lord opened the gate of heaven and boasts about you to the angels, saying: Look at My servants who have fulfilled their duty and are waiting for another. {cite:sunan-ibn-majah} [[passage/ibnmajah-0801|Ibn Majah 801]].
 
-## The meaning
-In this hadith qudsi God boasts of His praying servants before the angels — the prayer reaches the highest angels as testimony for the servant {cite:sunan-ibn-majah}.
+## Meaning
+In this hadith, God boasts about His servants praying before the angels — prayer reaches the highest of the angels as a testimony for the servant {cite:sunan-ibn-majah}.
 
 ## Notes
-From the hadith qudsi in Sunan Ibn Majah; the Jinn & Devils Browser shows it in the angels section {cite:sunan-ibn-majah}.
+From a Qudsi hadith in the book Sunan Ibn Majah; the jinn and devils browser shows this in the section on angels {cite:sunan-ibn-majah}.

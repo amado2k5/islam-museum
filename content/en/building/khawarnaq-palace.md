@@ -2,11 +2,12 @@
 id: building/khawarnaq-palace
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/building/khawarnaq-palace.md}
 ---
 
 ## Overview
-The palace of al-Khawarnaq was among the famed palaces of al-Hira that the Arabs took as bywords; the transmitters differ over its builder — al-Haytham ibn Adi says it was ordered by al-Nu'man ibn Imri' al-Qays, who reigned eighty years and built it in sixty, its architect a Byzantine named Sinmar {cite:mujam-al-buldan v4}.
+Al-Khawanaq Palace was among the famous palaces in Al-Hirah, which the Arabs considered as accompanying words; transmitters differ about its construction — Al-Haytham ibn Adi says it was ordered by al-Nu'man ibn Imri al-Qais, who ruled for eighty years and built it in sixty years, and its architect was a Byzantine named Sinmar {cite:mujam-al-buldan v4}.
 
 ## In the sources
-Yaqut also records other senses of the name: a country in the Maghrib, a village half a farsakh from Balkh called Khabnak, and a place at Kufa which Abu Mansur called a river; but the Khawarnaq of Arabic verse and proverb is, in the view of the traditionists, the palace on the outskirts of al-Hira {cite:mujam-al-buldan v4}.
+Yaqut also records other meanings for the name: a town in the west, a village half a farsakh from Balkh called Khabangak, and a place in Kufa that Abu Mansur named the river; but Khawarnaq in Arabic poetry and proverb is, in the view of traditionalists, the palace on the outskirts of al-Hirah {cite:mujam-al-buldan v4}.

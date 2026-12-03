@@ -1,16 +1,21 @@
 ---
 id: concept/asma-al-halim
 lang: en
-source_lang: id
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-en-2026-12-01, source: content/id/concept/asma-al-halim.md}
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/asma-al-halim.md}
 ---
 
 ## Summary
-The Narrator: He who does not hasten punishment for sinners but grants mercy to them. This is the 32nd name in the list of the Most Beautiful Names of Allah mentioned in the hadith of Abu Huraira in Al-Tirmidhi {cite:jami-al-tirmidhi}; Ibn Qayyim al-Jawziyyah dedicates a chapter to explaining these names in clarifying understanding {cite:jala-afham-ibn-qayyim}.
+Narrator: He who does not hasten to punish sinners but shows them mercy. This is the thirty-second name in the list of the most beautiful names of Allah mentioned in the hadith of Abu Huraira in Al-Tirmidhi. {cite:jami-al-tirmidhi}; Ibn Qayyim al-Jawziyyah dedicates a chapter to explain these names in order to clarify understanding. {cite:jala-afham-ibn-qayyim}.
 
 ## In the Qur'an
 This name appears in verses, including: [[passage/quran-11-87|11:87]].
 
 ## Per year
-He is narrated in the hadith of Abu Huraira: "Indeed, Allah has ninety-nine names, one hundred except one; whoever mentions them will enter Paradise." {cite:sahih-muslim}.
+They narrated in the hadith of Abu Harira: "Allah has ninety-nine names, one hundred except one; and whoever remembers them will enter Paradise." {cite:sahih-muslim}.
+
+## In the Encyclopedia of Islamic Content
+The card defines the name "Al-Halim" as the patient who does not hasten to punish His servants for their sins. It conveys statements about it from Al-Khattabi, Al-Bayhaqi, Ibn Taymiyyah, Ibn Al-Qayyim, and Sa'di, and says that he is among the established names of Allah Almighty, although most of those who wrote about the Most Beautiful Names mentioned him {cite:islamenc 104/1597}.
+
+It is mentioned among the places of the name in the Qur'an: [[passage/quran-2-235|2:235]]، [[passage/quran-2-263|2:263]]، [[passage/quran-33-51|33:51]] {cite:islamenc 104/1597}.

@@ -2,17 +2,21 @@
 id: person/uthman-ibn-mazun
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/uthman-ibn-mazun.md}
 ---
 
 ## Summary
-Uthman ibn Maz'un al-Jumahi al-Qurashi, one of the early Muslims during the [[event/al-dawa-al-sirriyya|secret call]] in Mecca, according to the count in *The Sealed Nectar*. He became Muslim together with his two brothers, Qudama and Abdullah. {cite:mubarakpuri-raheeq p.76} {cite:ibn-hisham-sira 1/245-262}.
+Uthman bin Mazun al-Juma'i al-Qurashi, one of the earliest Muslims during [[event/al-dawa-al-sirriyya|Secret call]] And in Mecca, according to the count in *The Sealed Nectar*. He became Muslim with his two brothers, Qudrata and Abdullah. {cite:mubarakpuri-raheeq p.76} {cite:ibn-hisham-sira 1/245-262}.
 
-## In The Sealed Nectar
-The book mentions him among those who followed the first vanguard: Uthman ibn Maz'un and his two brothers [[person/qudama-ibn-mazun|Qudama]] and [[person/abdullah-ibn-mazun|Abdullah]]. {cite:mubarakpuri-raheeq p.76} {cite:ibn-hisham-sira 1/245-262}. He was from the [[group/banu-jumah|Banu Jumah]]. {cite:mubarakpuri-raheeq p.76}.
+## In sealed nectar
+The book mentions him among those who followed the first vanguard: Uthman ibn Mazun and his two brothers [[person/qudama-ibn-mazun|In front of]] و [[person/abdullah-ibn-mazun|Abdullah]]. {cite:mubarakpuri-raheeq p.76} {cite:ibn-hisham-sira 1/245-262}. It was from [[group/banu-jumah|Bani Jumaa]]. {cite:mubarakpuri-raheeq p.76}.
 
-## Not covered here
-This chapter of the book mentions only his early Islam. The rest of his story is found in its proper places in the book and in other sources.
+## What is not mentioned here
+This chapter of the book only mentions his early conversion to Islam. The rest of his story is found in its proper places in the book and other sources.
 
 ## For young visitors
-Uthman ibn Maz'un became Muslim at the very beginning of Islam, together with his two brothers, when the Muslims were few and hid their faith.
+Uthman ibn Maz'un became a Muslim at the beginning of Islam along with his two brothers, when Muslims were few and had concealed their faith.
+
+## In the Encyclopedia of Islamic Content
+The card mentions that he was a wild man, and it is narrated from Ibn Ishaq that he embraced Islam after thirteen men, and that he migrated to Abyssinia with his son Al-Sa'ib during the first migration. It also narrates from Sa'd ibn Abi Waqqas that the Prophet replied to him by al-Tabattal {cite:islamenc 108/10256}.

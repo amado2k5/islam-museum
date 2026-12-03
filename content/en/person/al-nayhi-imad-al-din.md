@@ -2,10 +2,11 @@
 id: person/al-nayhi-imad-al-din
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-nayhi-imad-al-din.md}
 ---
 ## Overview
-'Imad al-Din Abu Muhammad 'Abd al-Rahman b. 'Abdallah al-Nayhi the Shafi'i — of Nayh, a small town between Sijistan and Isfarayin; Ibn al-Sam'ani says in al-Ansab he was "a virtuous imam, learned and working, a memoriser of gold, eager for hadith and its spread, devout, blessed, much praying and worshipping, of fine character." {cite:shadharat-dhahab p. 628-629}
+Imad al-Din Abu Muhammad Abd al-Rahman ibn Abdullah al-Nihy al-Shafi'i — from Nayeh, a small town between Sijistan and Isfarayen; Ibn al-Sam'ani in his genealogies says he was "either virtuous, learned and hardworking, memorized gold, eager for hadith and its spread, religious, blessed, frequent in prayer and worship, and possessed a noble personality." {cite:shadharat-dhahab p. 628-629}
 
-## His madhhab
-He read fiqh under al-Baghawi and a great company of scholars was formed on him; Ibn al-Sam'ani attended his dictation sessions at Marw. Shaykh of the Shafi'is of that land, he has a book in the madhhab which Ibn al-Salah inspected and excerpted for rarities. He died in Sha'ban 548. {cite:shadharat-dhahab p. 628-629}
+## sect
+He studied jurisprudence under the supervision of al-Baghawi, and a large group of scholars formed under him; Ibn al-Sam'ani attended dictation sessions in Marw. The Shafi'i scholar in that land, he had a book on the school which Ibn Salah examined, along with rare citations. He died in Sha'ban 548 AH. {cite:shadharat-dhahab p. 628-629}

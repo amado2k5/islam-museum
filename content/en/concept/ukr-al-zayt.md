@@ -2,23 +2,24 @@
 id: concept/ukr-al-zayt
 lang: en
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/ukr-al-zayt.md}
 ---
 
 ## Nature
-The lees of oil, when cooked in a vessel of Cyprian copper until it thickens and becomes like honey, is fit for what hudud is fit for and excels hudud {cite:canon-ibn-sina-print-v1 p.623}
+When oil heads are cooked in a kebrian copper pot until thick and like honey, they are suitable for what suits borders and surpass borders {cite:canon-ibn-sina-print-v1 p.623}
 
-## Organs of the head
-Cooked with verjuice until it thickens and smeared on decaying teeth, it removes them {cite:canon-ibn-sina-print-v1 p.623}
+## Head organs
+Cook with the fergus until thickened and stunned on decaying teeth, then remove them {cite:canon-ibn-sina-print-v1 p.623}
 
-## Ocular organs
-It sometimes enters the mixtures of drugs for the eye {cite:canon-ibn-sina-print-v1 p.624}
+## Eye organs
+Sometimes it gets into mixtures of eye medications {cite:canon-ibn-sina-print-v1 p.624}
 
 ## Excretory organs
-When aged it is better, and an enema useful for the stomach is prepared from it {cite:canon-ibn-sina-print-v1 p.624}
+When aging, it becomes better, and a beneficial enema is prepared for the stomach {cite:canon-ibn-sina-print-v1 p.624}
 
 ## Joints
-The fresh that has not been cooked, if pounded and poured on those with gout and those with pain in the joints, benefits them {cite:canon-ibn-sina-print-v1 p.624}
+fresh that has not yet been cooked, if poured and pressed on gout patients suffering from joint pain, benefits them {cite:canon-ibn-sina-print-v1 p.624}
 
 ## Womb, menses and desire (labelled book listing, held for the founder's ruling)
-The book lists the enema made from the aged lees as useful for ulcers of the womb {cite:canon-ibn-sina-print-v1 p.624}
+The book mentions the enema made from aged gum as beneficial for uterine ulcers {cite:canon-ibn-sina-print-v1 p.624}

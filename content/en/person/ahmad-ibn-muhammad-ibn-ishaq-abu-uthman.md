@@ -2,15 +2,15 @@
 id: person/ahmad-ibn-muhammad-ibn-ishaq-abu-uthman
 lang: en
 source_lang: ar
-translators: ["Claude Code, claude-fable-5-2, translation"]
-status: { review: draft }
-provenance: { generated_by: "Claude Code", model: claude-fable-5-2, run: microsd-books-b99, source: "حلية الأولياء (دار الكتب العلمية 1988) 10/396" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ahmad-ibn-muhammad-ibn-ishaq-abu-uthman.md}
 ---
 ## Summary
-Abu Uthman Ahmad ibn Muhammad ibn Ishaq ibn Yazid ibn Ajlan, whose worship and asceticism were joined to generosity and giving; he was the son-in-law of Ibn Raja' ibn Suhayb. [[person/abu-nuaym-al-asbahani-ahmad|Abu Nu'aym]] gives him a notice in the tenth volume of [[work/hilyat-al-awliya|Hilyat al-Awliya]], printed number 677, sequence 678, on page 396. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/396}
+Abu Uthman Ahmad ibn Muhammad ibn Ishaq ibn Yazid ibn Ajlan, al-Muqrun, worshipped and austere with generosity and generosity, circumcised by Ibn Raja' ibn Suhayb. Biography of him [[person/abu-nuaym-al-asbahani-ahmad|Abu Naeem]] In the tenth part of "[[work/hilyat-al-awliya|The ornament of the saints]]» (Printed translation 677) on page 396, sequenced 678. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/396}
 
-## His worship and generosity
-His worship was well known, his generosity was reported, and he transmitted much hadith. The notice names him as son-in-law of Raja' ibn Suhayb; the scan prints the father's name as "Sabib" in the body, and the reading "Suhayb" as in Raja's own notice is preferred here, flagged as not confirmed. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/396}
+## His Worship and Generosity
+His worship was well known, his generosity was well known and mentioned, and he was a frequent narrator. Abu Nu'aym mentioned that he circumcised Raja' ibn Suhayb, and his father's name appears in the text as 'Subayb', and most likely as 'Suhaib' as in Raja's biography. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/396}
 
-## A report on a house of hunger
-Muhammad ibn Ahmad ibn Yazid al-Zuhri relates from Abu Isa al-Asmai, from Abu Talha, from Abu al-Rijal, from Amra, from Aisha, a report from the Prophet about a house whose people are hungry; the wording is not given here. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/396}
+## A Hadith on Supplication at Home
+Muhammad ibn Ahmad ibn Yazid al-Zuhri narrates, from Abu Isa al-Asma'i, from Abu Talha, from Abu al-Rijal, from 'Umrah, from Aisha, a hadith from the Prophet in a house without a broken heart, whose people are hungry, and the wording of the hadith was not transmitted here. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/396}

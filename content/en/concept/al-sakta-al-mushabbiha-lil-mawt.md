@@ -2,14 +2,15 @@
 id: concept/al-sakta-al-mushabbiha-lil-mawt
 lang: en
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/al-sakta-al-mushabbiha-lil-mawt.md}
 ---
 
-## The state
-There are organs — it happens that a person is struck dumb so that he cannot be told from the dead, no breath or anything appears from him, and then he lives and is safe; Ibn Sina saw many people in this state, in whom the breath does not appear and the pulse falls completely {cite:canon-ibn-sina-print-v2 p.131}
+## The State
+There are organs — sometimes a person becomes silent until they cannot be distinguished from death, and no breath or anything appears from them, then they live and be safe; Ibn Sina saw many people in this state whose breaths do not appear and whose pulse drops completely {cite:canon-ibn-sina-print-v2 p.131}
 
-## Its reason
-It is likely that the innate heat in them is not in great need of ventilation, and the smoky vapour of it leads to abundant breath for the cold that has come over them {cite:canon-ibn-sina-print-v2 p.131}
+## The Reason
+It is likely that its innate heat is not in urgent need of ventilation, and its smoky vapor leads to ample breathing of the cold that has swept through it {cite:canon-ibn-sina-print-v2 p.131}
 
 ## Delaying burial
-For this reason he recommends delaying the burial of the ambiguous dead until their state is clear — no less than seventy-two hours {cite:canon-ibn-sina-print-v2 p.131}
+For this reason, he recommends postponing the burial of the mysterious dead until their condition improves—no less than seventy-two hours. {cite:canon-ibn-sina-print-v2 p.131}

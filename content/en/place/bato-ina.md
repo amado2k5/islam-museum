@@ -2,10 +2,11 @@
 id: place/bato-ina
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/bato-ina.md}
 ---
 ## Overview
-Batočina is an ancient settlement in Serbia, attested in Pleiades from the Roman and late antique periods and cited there from the Barrington Atlas. {cite:pleiades 206961}
+Patushina is an ancient settlement in Serbia, documented in the Pleiades from the Roman and Late Antiquity periods, and mentioned there in the Barrington Atlas. {cite:pleiades 206961}
 
 ## In the Pleiades gazetteer
-Pleiades, the open gazetteer of ancient places, lists this place under the title «Batočina» (Pleiades no. 206961), classed as a settlement, with a time span from 30 BCE to 640 CE, covering the Roman and late antique periods. It records no separate names for it. It describes the place as an ancient place, citing the Barrington Atlas of the Greek and Roman World, map 21, grid D5. {cite:pleiades 206961}
+The Pleiades, the open register of ancient sites, lists this place under the title 'Pattuchina' (Pleiades number 206961), classified as a settlement, with a period from 30 BC to 640 AD, covering both the Roman and Late Antiquity periods. No separate names are recorded for it. The place is described as an ancient place, citing Barrington's Atlas of the Greek and Roman Worlds, Map 21, grid D5. {cite:pleiades 206961}

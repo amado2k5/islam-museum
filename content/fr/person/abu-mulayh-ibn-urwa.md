@@ -2,18 +2,14 @@
 id: person/abu-mulayh-ibn-urwa
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-person-02-b21
-  source: content/en/person/abu-mulayh-ibn-urwa.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/abu-mulayh-ibn-urwa.md}
 ---
 ## Vue d'ensemble
-Abu Mulayh, fils d'[[person/urwa-ibn-masud|Urwa ibn Mas'ud]], des [[group/thaqif|Thaqif]]. Il vint avec [[person/qarib-ibn-al-aswad|Qarib ibn al-Aswad]] avant la délégation des Thaqif, voulant se séparer des leurs, et tous deux embrassèrent l'islam. Le Prophète leur dit : « Prenez pour alliés qui vous voulez. » Ils dirent : « Nous prenons pour alliés Dieu et Son Messager. » {cite:ibn-hisham-saqqa 4/186}
+Abu Malai bin [[person/urwa-ibn-masud|Urwah ibn Mas'ud]] Qui est-ce ? [[group/thaqif|Al, Saqif]]. Il est venu avec moi [[person/qarib-ibn-al-aswad|Qarib bin Al-Aswad]] Devant la délégation d'Al-Saqif, désireux de se séparer de leur peuple, ils embrassèrent l'islam. Le Prophète leur dit : « Prenez qui vous voulez comme beau. » Ils répondirent : « Nous prenons Allah et Son Messager comme deux unions. » {cite:ibn-hisham-saqqa 4/186}
 
-## La dette de son père
-Quand le Prophète ordonna à [[person/abu-sufyan-ibn-harb|Abu Sufyan]] de démolir [[place/taif|al-Lat]], Abu Mulayh demanda qu'une dette de son père Urwa soit payée sur les biens de l'idole. Le Prophète dit oui, et Abu Sufyan la paya. {cite:ibn-hisham-saqqa 4/187}
+## La religion de son père
+Quand le prophète ordonna [[person/abu-sufyan-ibn-harb|Abu Sufyan]] pour démolition [[place/taif|Latt]] Abu Mawlayh demanda à son père Urwah de rembourser la dette de son père sur la propriété de la statue. Le Prophète répondit oui, et Abu Sufyan la paya. {cite:ibn-hisham-saqqa 4/187}
 
 ## Notes pour les chercheurs
-- Rien d'autre à son sujet n'apparaît dans le texte d'Ibn Ishaq que nous avons lu ; cela demande une seconde source.
+- Il n'y a rien d'autre à ce sujet dans le texte d'Ibn Ishaq que nous lisons ; cela nécessite une seconde source.

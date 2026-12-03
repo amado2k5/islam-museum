@@ -2,10 +2,11 @@
 id: concept/knee-joint
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/knee-joint.md}
 ---
 ## Summary
-The knee joint arises from the entry of the two processes at the end of the thigh bone. They are secured by a winding ligament, a binding ligament in the depth and two strong ligaments at the sides, and the front is fitted by the patella, the eye of the knee {cite:canon-ibn-sina-print-v1 p.59}.
+The knee joint arises from the entry of the two plants at the end of the femur. They are secured by a wrapped ligament, a deep tied ligament, and two strong ligaments on the sides, and the front is secured by the patella and the kneecap {cite:canon-ibn-sina-print-v1 p.59}.
 
-## The patella
-The patella is a bone close to round. Its use is to resist what is feared in kneeling and squatting, tearing and dislocation, and to support the joint burdened by moving the body. It was set in front because most of the violent bending that reaches the knee comes forward, in rising, kneeling and the like {cite:canon-ibn-sina-print-v1 p.59}.
+## patella
+The patella is a bone close to the circle. Its use is to resist what is feared in kneeling, squats, tearing and dislocation, and to support the joint that supports body movement. It is placed forward because most of the violent bending that reaches the knee comes forward, in climbing, kneeling, and similar {cite:canon-ibn-sina-print-v1 p.59}.

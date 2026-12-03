@@ -2,15 +2,12 @@
 id: person/abu-jafar-al-mahwali
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-person-02-b18
-  source: content/en/person/abu-jafar-al-mahwali.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/abu-jafar-al-mahwali.md}
 ---
 ## Résumé
-Abu Ja'far al-Mahwali pleurait et se plaignait à Dieu. Il fut l'un des premiers connaisseurs de Dieu de Bagdad, vécut à Bab al-Hawl et en tira sa nisba. [[person/abu-nuaym-al-asbahani-ahmad|Abu Nu'aym]] lui consacre une notice dans le dixième volume de la [[work/hilyat-al-awliya|Hilyat al-Awliya]], numéro imprimé 506, rang 507, à la page 144. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/144}
+Abu Ja'far al-Muhawli pleura et se plaignit auprès de Dieu. Il fut parmi les premiers érudits de Dieu venus de Bagdad, vécut à Bab al-Hol et reçut sa prière de sa part. [[person/abu-nuaym-al-asbahani-ahmad|Abu Oui]] Il lui donne un préavis dans le tome dix de [[work/hilyat-al-awliya|Al-Awliyah Halliyat]], Impression n° 506, Série 507, page 144. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/144}
 
 ## Une plainte à Dieu
-Ali ibn Abi Maryam rapporte d'Abd Allah ibn Abi Habib : j'ai entendu Abu Ja'far al-Mahwali dire : c'est à Toi que je me plains d'un corps que Tu as nourri de Ton bienfait et qui s'est ensuite jeté dans Ta désobéissance. Certains noms de la chaîne sont peu lisibles dans la numérisation et ne sont pas donnés ici. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/144}
+Ali ibn Abi Maryam raconte d'Abdullah ibn Abi Habib : J'ai entendu Abu Ja'far al-Muhawli dire : Je me plains auprès de vous d'un corps dont vous avez nourri la bénédiction puis vous avez sauté sur votre désobéissance. Certains noms dans la chaîne ne sont pas clairs dans le dessin et ne sont pas mentionnés ici. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/144}

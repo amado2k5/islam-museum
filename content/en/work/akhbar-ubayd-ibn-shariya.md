@@ -2,10 +2,11 @@
 id: work/akhbar-ubayd-ibn-shariya
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/akhbar-ubayd-ibn-shariya.md}
 ---
 ## Overview
-The book by [[person/ubayd-ibn-shariya|Ubayd ibn Shariya al-Jurhumi]] on the reports of the past and the branching of genealogies. Al-Mas'udi says it was widely circulated and well known in his time. {cite:muruj-al-dhahab p.549-550}
+The book is written by [[person/ubayd-ibn-shariya|Ubaid bin Al-Shari'ah Al-Jarhumi]] About past reports and genealogical branches. Al-Mas'udi says he was widely circulated and well known in his era. {cite:muruj-al-dhahab p.549-550}
 
-## The verdict of scholars
-Al-Mas'udi reports that many people with knowledge of reports judged these accounts to be fabricated, inventions made up by those who sought the favour of kings by narrating them, and that they belong with books translated from Persian, Indian and Greek. This judgement is attributed to them in "Muruj al-Dhahab"; it is not the museum's view. {cite:muruj-al-dhahab p.549-550}
+## The Ruling of Scholars
+Al-Mas'udi recounts that many people familiar with the reports considered these stories fabricated, inventions invented by those seeking to please kings by narrating them, and that they belong to books translated from Persian, Hindi, and Greek. This judgment is attributed to them in "Muruj al-Dhahab"; but this is not the museum's opinion. {cite:muruj-al-dhahab p.549-550}

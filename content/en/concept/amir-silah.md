@@ -1,14 +1,15 @@
 ---
 id: concept/amir-silah
 lang: en
-source_lang: en
-translators: ["Claude Code (claude-haiku-5-5)"]
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/amir-silah.md}
 ---
 ## Overview
-Amir silah, 'grand master of the armour', was an office of the Mamluk kingdom. {cite:encyclopaedia-of-islam-2 vol. 1 p. 467}
+Amir Salah, the 'Grand Master of Armor,' held a position in the Mamluk kingdom. {cite:encyclopaedia-of-islam-2 vol. 1 p. 467}
 
-## Duties
-The holder was in charge of the armour-bearers (silahdariyya) and supervised the arsenal (silahkhana). It was his duty to bear the sultan's arms in public ceremonies and to convey them to him in battle and on other occasions. {cite:encyclopaedia-of-islam-2 vol. 1 p. 467}
+## Tasks
+The weapon bearer was responsible for the armor bearers (Salahdariyya) and supervised the arsenal (Khana Weapon). It was his duty to carry the Sultan's weapons in public ceremonies and to carry them to him in battle and other occasions. {cite:encyclopaedia-of-islam-2 vol. 1 p. 467}
 
 ## Rank
-In the early Mamluk period the office was not very high; compare the amir majlis. Under the Circassians it was the second office among the highest amirs of the kingdom, and the amir silah had the right of sitting as ra's al-maysara in the sultan's presence. {cite:encyclopaedia-of-islam-2 vol. 1 p. 467-468}
+In the early Mamluk period, the position was not very high; compare the emir of the council. During the Circassian era, this was the second highest position among the kingdom's princes, and Prince Salah had the right to sit as the head of the council in the presence of the sultan. {cite:encyclopaedia-of-islam-2 vol. 1 p. 467-468}

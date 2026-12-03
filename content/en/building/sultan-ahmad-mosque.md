@@ -2,10 +2,11 @@
 id: building/sultan-ahmad-mosque
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/building/sultan-ahmad-mosque.md}
 ---
-## Overview
-The Blue Mosque in [[place/istanbul|Istanbul]] (1616), with six minarets and twenty thousand İznik tiles covering its walls in blue; Sedefkar Mehmed Agha built it for Sultan Ahmed I opposite Hagia Sophia. {cite:wikidata}
+## Summary
+The Blue Mosque in [[place/istanbul|Istanbul]] (1616 AD) with six minarets and twenty thousand pedestal tiles covering its walls in blue; it was built by Sadafkar Muhammad Agha for Sultan Ahmed I in front of Hagia Sophia. {cite:wikidata}
 
-## Legacy
-When it was built it was the only Ottoman mosque with six minarets, which caused controversy for rivalling the Haram in Mecca; today it is the most famous Islamic tourist landmark in Turkey. {cite:wikidata}
+## Impact
+It was an Ottoman mosque with six minarets when it was built, sparking controversy over its equality with the sanctuary; today it has become the most famous Islamic tourist landmark in Turkey. {cite:wikidata}

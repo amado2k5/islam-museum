@@ -1,12 +1,13 @@
 ---
-id: "event/isa-ibn-ahmad-ibn-al-dahhak-dies-on-sunday-4-shaban-327-ah"
+id: event/isa-ibn-ahmad-ibn-al-dahhak-dies-on-sunday-4-shaban-327-ah
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/isa-ibn-ahmad-ibn-al-dahhak-dies-on-sunday-4-shaban-327-ah.md}
 ---
 
 ## Overview
-Isa ibn Ahmad ibn al-Dahhak dies at Rayda on Sunday, 4 Sha'ban 327 AH. His father had made him his deputy there, and he is buried there. The father leaves Saada on Saturday, 10 of the month, when the news reaches him.
+Isa ibn Ahmad ibn al-Dahak died in Al-Raydah on Sunday, 4 Sha'ban 327 AH. His father appointed him as his deputy there, and he was buried there. The father left Sa'dah on Saturday, the 10th of the month, when news reached him.
 
 ## Detail
-The book says Isa ibn Ahmad ibn al-Dahhak fell ill at Rayda, where his father had made him his deputy. He died on Sunday, 4 Sha'ban of the same year and was buried there. The news reached his father, who left Saada on Saturday, 10 of this month. The place name is printed 'bi-Rayda' (the scan text reads as the town of Rayda, which the book spells Rayda elsewhere on the page); the father had been at Saada and left it on hearing the news.
+The book says that Isa ibn Ahmad ibn al-Dahhak fell ill in Raydah, so his father appointed him as his deputy. He died on Sunday, 4 Sha'ban of the same year, and was buried there. The news reached his father, who left Sa'dah on Saturday, the 10th of this month. The name of the place is printed as 'Bi-Raidah' (the text of the survey writes 'Madinat Raydah', which the book writes 'Raydah' elsewhere on the page); the father was in Sa'dah and left the place after hearing the news.

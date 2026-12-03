@@ -2,9 +2,16 @@
 id: person/maytham-al-bahrani
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/maytham-al-bahrani.md}
 ---
-## Overview
-Maytham ibn Ali ibn Maytham, Kamal al-Din, known as Maytham al-Bahrani, was a scholar of letters and kalam, of the Imami jurists, of Bahrayn. He visited Iraq and died in his country after 681 AH (1282 CE). {cite:al-aalam v.7 p.335}
+## Summary
+Maytham ibn Ali, Kamal al-Din, known as Maytham al-Bahrani: a scholar of literature and theology, and al-Zarkali considers him among the jurists of the Imamiyyah, i.e., the Shia. From the people of Bahrain, he visited [[place/iraq|Iraq]] He died in his hometown. The biography mentions his death after 681 AH (1282 AD), and the extracted text omits his grandfather's name. {cite:al-aalam vol. 7 p. 336}
 
-His works include an abridged commentary on Nahj al-Balagha; a commentary on the Hundred Words; al-Qawa'id on kalam; Istiqsa' al-Nazar on the imamate of the twelve imams; a treatise on the etiquette of debate; and Tajrid al-Balagha on the ma'ani and bayan, also called Usul al-Balagha. {cite:al-aalam v.7 p.335}
+## His Works
+- "Sharh Nahj al-Balagha," printed, and it is abridged. {cite:al-aalam vol. 7 p. 336}
+- "Explanation of One Hundred Words." {cite:al-aalam vol. 7 p. 336}
+- "Al-Qawa'id" in the Science of Kalam, manuscript. {cite:al-aalam vol. 7 p. 336}
+- "Investigation into the Imamate of the Twelve Imams." {cite:al-aalam vol. 7 p. 336}
+- A thesis in 'Research Etiquette'. {cite:al-aalam vol. 7 p. 336}
+- "Tajrid al-Balagha" in Meanings and Eloquence, manuscript, also called "Fundamentals of Rhetoric." {cite:al-aalam vol. 7 p. 336}

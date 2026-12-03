@@ -2,15 +2,11 @@
 id: person/al-badrai
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-person-04
-  source: content/en/person/al-badrai.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/al-badrai.md}
 ---
-## Présentation
-Al-Badra’i, savant spécialiste des parts successorales ; il enseigna à la Nizamiyya, mena à plusieurs reprises la correspondance de chancellerie et transmit à Alep, Damas, en Égypte et à Bagdad. Il construisit à Damas la grande madrasa qui porte son nom, la Badra’iyya. {cite:shadharat-dhahab p. 277}
+## Vue d'ensemble
+Al-Badra'i, le savant de Fara'i ; il étudia à la Nizamiyya, étiqua plusieurs fois avec le Diwan, et fut transféré à Alep, Damas, Égypte et Bagdad ; il fit construire la grande école qui porte son nom à Damas, Al-Badriyyah. {cite:shadharat-dhahab p. 277}
 
-## Éloges
-Al-Dhahabi dit qu’il était « un savant juriste, pieux, un dignitaire réservé, d’une noble valeur et d’une grande sainteté, humble, doux de caractère et accessible » ; il accepta à contrecœur la judicature de Bagdad et mourut quinze jours plus tard en dhu al-qi’da — Dieu lui épargna la calamité des Tatars. Al-Suyuti le dit originaire de Badraya, village du territoire de Wasit. {cite:shadharat-dhahab p. 277}
+## Louange
+Al-Dhahabi déclara qu'il était « un juriste-érudit, pieux, une personnalité respectable, réservée, de noble valeur et d'une sainteté abondante, humble, doux par nature, et proche d'elle » ; il prit à contrecœur le pouvoir de Bagdad et mourut quinze jours plus tard à Dhu al-Qi'dah — car Dieu le sauva des calamités des Tatars. Al-Suyuti : De Badriya, un village situé sur les terres d'Al-Wasit. {cite:shadharat-dhahab p. 277}

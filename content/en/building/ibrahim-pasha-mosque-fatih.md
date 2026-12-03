@@ -2,11 +2,12 @@
 id: building/ibrahim-pasha-mosque-fatih
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/building/ibrahim-pasha-mosque-fatih.md}
 ---
 
 ## Overview
-Ibrahim Pasha Camii stands on the slope of the Third Hill leading down to the Golden Horn in Istanbul; according to the Hadikat-ül Cevami, a survey of the city's mosques around 1780, it was founded in AH 883 (1478) by Çandarlı Ibrahim Pasha, grand vezir under Bayezit II {cite:freely-ottoman-architecture-2011 p.136}.
+Ibrahim Pasha Kami is located on the slope of the third hill leading to the Golden Horn in Istanbul; according to the Hadith of the Jifami, a survey of the city's mosques around 1780, it was founded in 883 AH (1478) by Çandarlı İbrahim Pasha, the grand vizier during the reign of Bayezit II {cite:freely-ottoman-architecture-2011 p.136}.
 
 ## History
-The complex originally included a medrese, a mektep, a hamam and a fountain, none of which have survived; the mosque itself lay in ruins for many years and was restored in the 1960s — a restoration Freely faults for destroying all that was original in the structure {cite:freely-ottoman-architecture-2011 p.136}.
+The complex originally housed a school, an office, a bathhouse, and a fountain, none of which remain; the mosque itself was in a state of ruin for many years and was restored in the 1960s — a restoration that had flaws in destroying everything original in the structure {cite:freely-ottoman-architecture-2011 p.136}.

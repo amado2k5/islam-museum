@@ -2,29 +2,32 @@
 id: concept/mawatin-al-ijaba
 lang: en
 source_lang: ar
-translators: []
-status: draft
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/mawatin-al-ijaba.md}
 ---
-## Summary
-The places and times of answered prayer are those where a supplication is more likely to be granted. Seeking them out is recommended. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15188}
+## Definition
+The plural of 'muwtan' is 'muwtan' (the place), 'muwtan' is the noun of the place, and 'muwtan' is the situation and scenes. Here, what is meant are the places of response, which are the sources where it is most likely that the one who supplicated in them was answered. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15188}
 
-## Recommendation
-Seeking them out is recommended in the Qur'an and the Sunna. The likelihood of an answer is not a certainty for every prayer. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15188} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15189}
+## Ruling on investigating it
+Seeking to make supplications in times of acceptance is recommended, and this is understood from the phrases found in the Qur'an and Sunnah, and from the hadith that the closest the Lord is to the servant is in the depths of the night. This does not mean that the desired outcome is achieved in every case; rather, it is more hopeful than others. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15188} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15189}
 
-## Kinds
-They are times, places where the supplicant is already engaged in worship, and states in which an answer is hoped for, such as the lines meeting in battle, the falling of rain and the prescribed prayers. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15190}
+## Types of answer positions
+There are three types: noble times, honorable places where the supplicant is engaged in another act of worship, and specific conditions where supplication is expected to be accepted, such as supplication when the rows are advancing, rain falls, and the establishment of prescribed prayers. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15190}
 
-## Times
-The last third of the night, on the report of the descent of God to the lowest heaven. The hour of Friday is a moment when no Muslim who asks God for something is refused, the jurists giving many views of which hour it is. The Night of Power has a supplication that is granted. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15191} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15192} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15193} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15194}
+## Time: the last third of the night, the afternoon, Friday, and Ramadan
+The other third of the night is one of the places where the divine revelation is answered. It is recommended to increase remembrance after noon. On Friday, there is an hour that does not coincide with a Muslim asking God for something except that He gives it, and there is disagreement about its designation according to many opinions. In Ramadan, the fasting person should break his fast, and on Laylat al-Qadr, it is recommended to supplicate according to what was narrated from Aisha. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15191} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15192} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15193} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15194}
 
-## Places
-Al-Multazam, where a supplicant who asks is granted, according to Ibn 'Abbas; and Arafat, where the Prophet urged supplication. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15194} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15195}
+## Spatiality: Al-Mutaltaz and Arafa
+The one who commits between the corner where the Black Stone is and the door of the Kaaba. It was narrated from Ibn Abbas that whoever supplicates in it is given. The Prophet warned against seizing supplication at Arafah. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15194} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15195}
 
-## States
-Supplication between the call and the iqama is not refused. Prostration is the place of the answer, as the Prophet bade the supplicant to be earnest in it. Supplication after the prescribed prayer is a time of answer, by the majority. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15195} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15196} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15197}
+## Conditions: Adhan, Iqamah, prostration, and supplication after prayer
+Supplication between the call to prayer and the iqamah is not rejected, especially when attending prayer or in the classroom in the way of Allah. Prostration is a presumed form of acceptance because it involves complete humility, and from this is the command to increase supplication during it. What comes after the written prayer is considered a place of acceptance according to the majority of jurists. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15195} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15196} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15197}
 
-## Other states
-The fasting person at iftar, the traveller, the wronged, the parent against the child, the warrior, the one in gatherings of remembrance, and one who prays for an absent brother are all states of answer. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15197} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15198} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15199} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15200}
+## Conditions: Fasting, travel, fighting, the oppressed and the distressed
+The fasting person when breaking his fast is one of the places of acceptance, as well as the supplication of a traveler, the supplication of the oppressed, and the supplication of a father over his child. And the one who strives in the way of Allah, and all other cases mentioned in the hadiths. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15197} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15198} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15199} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15200}
 
-## The greatest name
-A prayer that uses God's greatest name is answered, supported by the reports of Buraydah and Anas. The answer may be delayed for the good of the supplicant. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15201} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15202}
+## Conditions: Gatherings of remembrance and the brother's supplication in the back of the absent
+The gathering of Muslims in gatherings of remembrance is a place for answering, as well as a Muslim's supplication for his brother in the absent, and the supplication of a father for his child. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15198} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15199}
+
+## The Greatest Name of God and the Response
+A supplication that aligns with the Greatest Name of Allah is answered, as evidenced by the hadith of Buraidah and Anas. The response may be delayed for the sake of the supplicant, as in the hadith of Abu Sa'id al-Khudri. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15201} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15202}

@@ -2,32 +2,37 @@
 id: person/khaled-al-bakar
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/khaled-al-bakar.md}
 ---
 ## Summary
-Khaled al-Bakar is a Canada-based sheikh and author who took ijazas in Qur'an, hadith, fiqh and sirah from scholars of Tripoli, Lebanon, then immigrated to Canada and devoted himself full-time to preaching and teaching at al-I'tissam Mosque in Laval, Quebec. {cite:muslim500-khaled-al-bakar}
+Khaled Al-Bakkar is a sheikh and author residing in Canada. He obtained degrees in the Quran, Hadith, jurisprudence, and biography from the scholars of Tripoli in Lebanon. He then emigrated to Canada, where he devoted himself to preaching and teaching, teaching at the Al-I'tisam Mosque in the city of Laval, Quebec. {cite:muslim500-khaled-al-bakar}
 
-## Scholarly formation
-His Muslim 500 profile records ijazas in Qur'an, hadith, fiqh and the Prophet's biography from prominent scholars in Tripoli — a city long established in Sunni religious teaching — before he migrated to Canada and made preaching and instruction his full-time calling. {cite:muslim500-khaled-al-bakar}
+## Academic Training
+His file in the Book of the Five Hundred Muslims states that he obtained licenses in the Quran, Hadith, jurisprudence, and the Prophet's biography from prominent sheikhs in Tripoli, Lebanon, a city renowned for Sunni religious education, before emigrating to Canada, where he made preaching and teaching his full profession. {cite:muslim500-khaled-al-bakar}
 
-## Ijaza and chain
-The ijazas he took in Tripoli mean entry into the traditional chain of transmission: he studied recitation, hadith, fiqh and sirah with the city's sheikhs until they licensed him to transmit and teach — the scholarly capital he carried from Lebanon to Canada. {cite:muslim500-khaled-al-bakar}
+## Leave and Certificate
+The licenses he obtained in Tripoli mean he entered the traditional chain of isnad: he studied under the city's sheikhs in reading, hadith, jurisprudence, and biography until he was permitted to narrate and teach, which was his scholarly capital that he carried from Lebanon to Canada. {cite:muslim500-khaled-al-bakar}
 
-## Teaching in Laval
-He now teaches at al-I'tissam Mosque in Laval, and his lessons centre on three fields: the Prophet's biography, tafsir, and the divine names. His stated aim per the profile is to guide generations towards a balanced, moderate religious practice in the Western context. {cite:muslim500-khaled-al-bakar}
+## Education in Laval
+Today, he teaches at the Al-I'tisam Mosque in the city of Laval, focusing his lessons on three fields: the Prophetic biography, exegesis, and the Names of God. According to his profile, his discourse aims to guide generations toward balanced and moderate religious practice in the Western context. {cite:muslim500-khaled-al-bakar}
 
 ## Moderation in the West
-His profile describes his aim as a "balanced and moderate religious practice in the Western context": a formula joining Levantine heritage to the needs of a congregation living in a secular society — lessons in sirah, tafsir and the divine names, and a discourse steering youth to hold their faith within daily life. {cite:muslim500-khaled-al-bakar}
+His file describes his approach as aiming for a "balanced and moderate religious practice in the Western context," a formula that combines Levantine heritage with the needs of a community living in a secular society: lessons in biography, interpretation, names, and a discourse that guides youth to adhere to religion in daily life. {cite:muslim500-khaled-al-bakar}
 
-## Works
-He is best known for an acclaimed four-volume series on the Prophet's life, alongside recorded lessons and mosque sermons serving Quebec's growing Arabic-speaking congregation. {cite:muslim500-khaled-al-bakar}
+## Publications
+He became famous for authoring a four-volume series on the Prophet's biography, which his file describes as one of his most prominent works, alongside his recorded lessons and mosque sermons that serve a growing Arab community in Quebec. {cite:muslim500-khaled-al-bakar}
 
 ## Legacy
-His path reads in the pattern of the emigrant preacher: classical formation in a Levantine city carried to an expatriate congregation in the West, where mosque lessons and sirah volumes become the community's reference. The Muslim 500 files him among Preachers & Spiritual Guides in Canada. {cite:muslim500-khaled-al-bakar}
-## Tripoli, a city of learning
-Lebanon's Tripoli is among the old capitals of Sunni religious teaching, standing beside al-Azhar in graduating scholars and muftis for the Arab East and the diaspora, and it was there that al-Bakar received his ijazas in Qur'an, hadith, fiqh and sirah from its known sheikhs. {cite:muslim500-khaled-al-bakar}
+He reads his path in the style of the migrant preacher: a traditional training in a Levantine city, then transferred to an expatriate group in the West, where mosque lessons and biographical works become the reference for the community. He is classified by the five hundred Muslims among the "preachers and spiritual guides" in Canada. {cite:muslim500-khaled-al-bakar}
+## Tripoli, the Capital of Science
+Tripoli, Lebanon, is one of the oldest cities in Sunni Sharia education. It is adjacent to Al-Azhar School in graduating scholars and muftis from the Arab East and the diaspora. There, Al-Bakkar received his ijazahs in the Quran, Hadith, jurisprudence, and biography from its well-known sheikhs. {cite:muslim500-khaled-al-bakar}
 
-## An Arab congregation in Quebec
-Quebec hosts a large and growing Arab Muslim community centred on Laval and Montreal, which al-Bakar serves at al-I'tissam Mosque as teacher and preacher; his weekly lessons in sirah, tafsir and the divine names have become a reference for families of the congregation at a time when generations move between identity and language. {cite:muslim500-khaled-al-bakar}
-## A preacher's archive
-Beyond the four-volume sirah series, his recorded lessons and Friday sermons circulate online, extending the reach of al-I'tissam's teaching beyond Laval to Arabic-speaking Muslims across Canada and the diaspora, so that a single mosque's lessons become a portable curriculum. {cite:muslim500-khaled-al-bakar}
+## Arab community in Quebec
+A large Arab and Muslim community is growing in the province of Quebec, based in Laval and Montreal. Al-Bakkar serves the Al-I'tisam Mosque as a teacher and preacher, making his lessons in biography, interpretation, and the names of God a weekly reference for community families at a time when generations are migrating between identity and language. {cite:muslim500-khaled-al-bakar}
+## Biography as a project
+Al-Bakkar places the Prophetic biography at the heart of his educational project: he specialized in it since his studies in Tripoli, authored a series of four volumes, making it the focus of his lessons in the mosque, considering — in his discourse — the foundational gateway to understanding Islam in the West. {cite:muslim500-khaled-al-bakar}
+## Mosque preacher
+Alongside his writing, his daily work remains Friday sermon and mosque lesson in Laval: a weekly sermon in Arabic for a community whose generations migrate between two languages, and lessons on biography, interpretation, and names his file describes as guiding generations toward moderation in religious practice in the Western context. {cite:muslim500-khaled-al-bakar}
+## between two countries
+His record stands between two cities: Tripoli, which granted him training and license, and Laval, which granted him the pulpit and the audience. He represents the style of the traveling scholar who carries his chain from east to west and settles as a teacher in a mosque of an expatriate community. {cite:muslim500-khaled-al-bakar}

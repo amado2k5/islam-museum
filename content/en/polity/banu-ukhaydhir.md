@@ -2,15 +2,16 @@
 id: polity/banu-ukhaydhir
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/polity/banu-ukhaydhir.md}
 ---
-## Overview
-The emirate of Banu al-Ukhaydhir in al-Yamama, of the Banu al-Hasan, descended from Musa al-Jawn ibn Abd Allah ibn al-Hasan al-Muthanna. Ibn Khaldun says that their rule was established in al-Yamama until the Qaramita overcame them and their affair came to an end. {cite:tarikh-ibn-khaldun-ibar}
+## Summary
+The emirate of Banu Al-Ukhaydir in Al-Yamama, from Banu Al-Hasan, descendants of Musa Al-Jawn bin Abdullah bin Al-Hasan Al-Muthanna. Ibn Khaldun mentions that their rule settled in Al-Yamama until the Qarmatians prevailed and their power became extinct. {cite:tarikh-ibn-khaldun-ibar}
 
-## Isma'il in the Hijaz
-Isma'il and Muhammad al-Ukhaydhir were the sons of Yusuf ibn Ibrahim ibn Musa. Isma'il, called al-Saffak, went out among the Bedouins of the Hijaz in 251 AH (865 CE) and made for Mecca. {cite:tarikh-ibn-khaldun-ibar}
+## Ismail in the Hijaz
+Ismail and Muhammad al-Ukhaidir were sons of Yusuf ibn Ibrahim ibn Musa. Ismail, nicknamed Al-Safak, set out in the Hejaz Bedouins in the year 251 AH (865 AD) and headed to Mecca. {cite:tarikh-ibn-khaldun-ibar}
 
-Ibn Khaldun reports that the governor of Mecca fled, and that Isma'il plundered the homes of the men of authority and took the covering of the Ka'ba, and stayed in plunder for fifty days. He then besieged Medina until its people died of hunger, and it was not prayed in its mosque. He wandered in the Hijaz for twenty-two years. {cite:tarikh-ibn-khaldun-ibar}
+Ibn Khaldun narrates that the governor of Mecca fled, and that Ismail looted the homes of the rulers, took the Kiswa of the Kaaba, and spent fifty days looting it. Then he besieged Medina until its people died of hunger and did not pray in its mosque. He traveled in the Hijaz for twenty-two years. {cite:tarikh-ibn-khaldun-ibar}
 
-## Al-Ukhaydhir in al-Yamama
-His brother Muhammad al-Ukhaydhir succeeded him, and their rule settled in al-Yamama. {cite:tarikh-ibn-khaldun-ibar}
+## Al-Akhedir in Al-Yamama
+He was succeeded by his brother Muhammad al-Akhaidir, and their rule settled in Al-Yamama. {cite:tarikh-ibn-khaldun-ibar}

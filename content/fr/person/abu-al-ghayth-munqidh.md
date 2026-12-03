@@ -2,12 +2,8 @@
 id: person/abu-al-ghayth-munqidh
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-person-02-b06
-  source: content/en/person/abu-al-ghayth-munqidh.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/abu-al-ghayth-munqidh.md}
 ---
 ## Vue d'ensemble
-Abu'l-Ghayth Munqidh b. Nasr b. Munqidh al-Kinani (mort en 539) — des Banu Munqidh, seigneurs de Shayzar, frère d'Abu'l-Mutawwaj Muqallad Mukhlis al-Dawla, père de Sadiq al-Dawla 'Ali, seigneur de la citadelle ; à sa mort, le shaykh et homme de lettres Abu Muhammad 'Abd Allah b. Muhammad Ibn al-Qaysarani al-Khafaji d'Alep, le poète du diwan, le pleura {cite:wafayat-ayan}.
+Abu al-Ghaith Munqidh ibn Nasr ibn Munqidh al-Kinani (m. 539 H) ; issus de la famille Munqidh, compagnons de Shizar, frère d'Abu al-Mutawaj Muqallid al-Dawla, père de Siddiq al-Dawla Ali, propriétaire de la citadelle ; et à sa mort, le cheikh littéraire Abu Muhammad Abdullah ibn Muhammad ibn Muhammad ibn al-Qaysarani al-Khafaji al-Halabi, poète et auteur du Diwan, le pleura. {cite:wafayat-ayan}.

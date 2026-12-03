@@ -2,14 +2,15 @@
 id: concept/aghlajun
 lang: en
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/aghlajun.md}
 ---
 
 ## Nature and selection
-Wood brought from India and from the western lands. It is hard, speckled and pleasant-smelling, with a bark like skin marked in varied colours {cite:canon-ibn-sina-print-v1 p.356}.
+Wood brought from India and Western lands. Hard, spotted, and pleasantly scented, with a skin-like bark characterized by various colors {cite:canon-ibn-sina-print-v1 p.356}.
 
 ## Temperament and actions
-The passage gives no temperament for it at this point {cite:canon-ibn-sina-print-v1 p.356}.
+The clip doesn't give any character to that at this stage. {cite:canon-ibn-sina-print-v1 p.356}.
 
 ## Uses by organ
-Ornament: chewed, or used as a mouthwash in decoction, it sweetens the breath; it can be made into a powder dusted on the body to scent it, and used in incense in place of frankincense {cite:canon-ibn-sina-print-v1 p.356}. Stomach: a measured dose of the root, drunk, prevents stickiness of the stomach and helps liver pain {cite:canon-ibn-sina-print-v1 p.356}. Excretory organs: drinking it helps ulcers of the intestines and gripes; the book says Dioscorides testifies to this {cite:canon-ibn-sina-print-v1 p.356}.
+Decoration: Chewed or used as a mouthwash in boiling and breath sweetener; it can be turned into powder sprayed on the body for its fragrance, and used in incense instead of frankincense {cite:canon-ibn-sina-print-v1 p.356}. Stomach: a calculated dose from the roots, prevents stomach viscosity and helps with liver pain {cite:canon-ibn-sina-print-v1 p.356}. Excrete organs: drinking it helps with intestinal ulcers and complaints; the book says Dioscorides attests to this {cite:canon-ibn-sina-print-v1 p.356}.

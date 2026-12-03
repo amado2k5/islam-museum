@@ -2,18 +2,14 @@
 id: person/abu-ghalib-al-zurari
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-person-02-b15
-  source: content/en/person/abu-ghalib-al-zurari.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/abu-ghalib-al-zurari.md}
 ---
 ## Vue d'ensemble
-Ahmad ibn Muhammad ibn Sulayman, Abu Ghalib al-Sunsuni al-Zurari. Al-Zirikli le décrit comme le shaykh des Imamiyya de son temps ; les Imamiyya sont un groupe chiite, et c'est une étiquette d'appartenance que rapporte al-Zirikli, non une que le musée adopte {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 209}. Il était des gens de Koufa et s'établit à Bagdad {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 209}. Al-Zirikli donne sa naissance en 285 H, 898 ap. J.-C., et sa mort en 368 H, 978 ap. J.-C. {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 209}
+Ahmad ibn Muhammad ibn Sulayman, Abu Ghalib al-Sanni al-Zurari. Al-Zarkali le décrit comme le cheikh de l'Imamiyyah à son époque, et les Imamiyyah sont un groupe chiite. Il s'agit d'une description de l'affiliation attribuée à al-Zarkali et ce n'est pas un nom adopté par le musée. Il était originaire de Koufa et s'est installé à Bagdad. Al-Zarkali mentionne sa naissance en 285 H, correspondant à 898 AD, et sa mort en 368 H, correspondant à 978 AD. {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 209}
 
-## Sa nisba
-Sa nisba renvoie à Zurara ibn A'yan al-Shaybani ; al-Zirikli dit que l'un de ses ancêtres était parmi les clients de cette famille {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 pp. 209-210}.
+## Son ratio
+Sa lignée remonte à Zurara ibn A'yan al-Shaybani, et al-Zarkali affirme qu'un de ses ancêtres faisait partie de leurs affranchis. {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 pp. 209-210}
 
-## Son livre
-Parmi ses livres figure une Histoire (al-Ta'rikh) qu'il n'acheva pas ; al-Zirikli dit qu'il en écrivit environ mille feuillets {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 210}.
+## Son écriture
+Il écrivit « Al-Tarikh » mais ne le termina pas. Al-Zarkali mentionne qu'il en a écrit environ mille pages. {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 210}

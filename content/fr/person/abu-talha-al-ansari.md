@@ -2,24 +2,24 @@
 id: person/abu-talha-al-ansari
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-person-03
-  source: content/en/person/abu-talha-al-ansari.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/abu-talha-al-ansari.md}
 ---
-## Vue d'ensemble
-[[person/abu-talha-al-ansari|Abu Talha al-Ansari]], Zayd ibn Sahl ibn al-Aswad ibn Haram al-Najjari al-Khazraji, est décrit comme « célèbre par sa kunya ». Ibn Hajar corrige ceux qui le nomment Sahl ibn Zayd, opinion d'Ibn Lahi'a lorsqu'il énumère les témoins du serment d'al-Aqaba. {cite:ibn-hajar-isaba p.516} Ibn Sa'd rapporte d'un de ses petits-fils que son nom était Zayd. {cite:ibn-hajar-isaba p.516} Il disait : « Je suis Abu Talha et mon nom est Zayd. » {cite:ibn-hajar-isaba p.516} Il comptait parmi les Compagnons éminents et était l'époux d'[[person/umm-sulaym|Umm Sulaym]]. {cite:ibn-hajar-isaba p.516}
 
-## Islam et mariage
-Al-Nasa'i rapporte d'Anas qu'Abu Talha demanda Umm Sulaym en mariage. Elle dit qu'un homme comme lui ne devait pas être refusé, mais qu'il était incroyant et elle musulmane, et qu'elle ne pouvait licitement l'épouser : « Si tu embrasses l'islam, ce sera ma dot. » Il embrassa l'islam, et ce fut sa dot. {cite:ibn-hajar-isaba p.516} Dans le récit d'Ibn Sa'd, il était « meilleur que mille hommes ». {cite:ibn-hajar-isaba p.517}
+## Résumé
+[[person/abu-talha-al-ansari|Abu Talha Al-Ansari]] Zayd ibn Sahl ibn al-Aswad ibn Haram al-Najjari al-Khazraji, « célèbre par sa kunyah » {cite:ibn-hajar-isaba p.516}. Ibn Hajar l'a à tort appelé Sahl ibn Zayd, ce qui est la déclaration d'Ibn Lahi'ah concernant la désignation de ceux qui ont assisté à l'Aqaba {cite:ibn-hajar-isaba p.516}. Ibn Sa avait raconté par l'un de ses petits-fils que son nom était Zayd {cite:ibn-hajar-isaba p.516}. Il a déclaré : « Je suis Abu Talha et je m'appelle Zaid. » {cite:ibn-hajar-isaba p.516}. Il faisait partie des compagnons distingués, et il était l'époux de [[person/umm-sulaym|Euh Salim]] {cite:ibn-hajar-isaba p.516}.
 
-## Uhud
-Anas rapporte qu'il tirait des flèches devant le Prophète à [[event/battle-of-uhud|Uhud]] ; chaque fois que le Prophète levait la tête pour regarder, Abu Talha dressait sa poitrine et disait : « Ma poitrine protège la tienne. » {cite:ibn-hajar-isaba p.517} Dans un récit mursal chez Ahmad, le Prophète dit que sa voix dans l'armée valait mieux qu'une compagnie. {cite:ibn-hajar-isaba p.517}
+## Son islam et son mariage
+Al-Nasa'i raconta d'Anas qu'Abu Talha avait demandé Um Sulaym en mariage, qui lui répondit qu'un tel type n'était pas rejeté, mais qu'il était un mécréant, et qu'elle était musulmane qui n'était pas légale pour lui. « Si elle se convertit, c'est ma dot. » Il accepta l'islam, et c'était sa dot. {cite:ibn-hajar-isaba p.516}. Dans le récit d'Ibn Sa'd, il est dit que « plus que mille hommes » {cite:ibn-hajar-isaba p.517}.
 
-## Participation
-Urwa et Musa ibn Uqba étaient certains qu'il avait assisté à al-Aqaba ; tous le comptaient parmi les participants à [[event/battle-of-badr|Badr]]. Ibn Hajar estime que le récit d'Uhud peut contredire l'opinion selon laquelle il avait assisté à al-Aqaba. {cite:ibn-hajar-isaba p.517}
+## Dimanche
+À propos d'Anas qu'il avait l'habitude de confier au Prophète ce jour-là [[event/battle-of-uhud|Dimanche]] Lorsque le Prophète leva la tête pour regarder, Abu Talha leva sa poitrine et dit : « Nous nous rasons sans le raser. » {cite:ibn-hajar-isaba p.517}. Le Prophète a dit, dans un message envoyé à Ahmad, que sa voix dans l'armée est meilleure que celle de {cite:ibn-hajar-isaba p.517}.
 
-## Mort
-Les avis sur sa mort divergent dans l'Isaba. Ils figurent dans la liste des opinions en haut de la page.
+## Témoignage
+Urwah et Musa ibn Uqbah confirmèrent son témoignage à Uqaba, et tous le mentionnèrent parmi ceux qui témoignèrent [[event/battle-of-badr|Badra]] Ibn Hajar estime que le hadith d'Uhud peut contredire l'opinion de ceux qui disent « en étant témoin de l'Aqaba » {cite:ibn-hajar-isaba p.517}.
+
+## Sa mort
+Il existe de nombreuses opinions sur cette question concernant cette occurrence ; nous les présentons dans la section des opinions en haut de la page.
+
+## Dans l'Encyclopédie du contenu islamique
+La carte l'identifie comme Zaid bin Sahl bin Al-Aswad Al-Najari et le décrit comme l'un des archers les plus courageux comptés à l'époque préislamique et à l'islam, et qu'il est né à Médine. Il est indiqué qu'il a été témoin d'Aqaba, de Badr, d'Uhud, de la Tranchée et d'autres scènes {cite:islamenc 108/10179}.

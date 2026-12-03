@@ -2,59 +2,60 @@
 id: person/necmettin-erbakan
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/necmettin-erbakan.md}
 ---
 ## Summary
-Necmettin Erbakan (29 October 1926 – 27 February 2011) was a Turkish engineer and politician who served as the 23rd prime minister of Turkey from 1996 to 1997. He was pressured by the military to step down as prime minister and was later banned from politics by the Constitutional Court of Turkey for purportedly violating the separation of religion and state mandated by the constitution. {cite:wikipedia-necmettin-erbakan-en} {cite:wikipedia-necmettin-erbakan-ar}
+Necmettin Erbakan (October 29, 1926 – February 27, 2011) was a Turkish engineer and politician who served as Prime Minister of Turkey from 1996 to 1997 as the twenty-third Prime Minister. He was pressured by the military to step down, and was later banned by the Turkish Constitutional Court from practicing politics on the grounds of violating the separation of religion and state as stipulated in the constitution. {cite:wikipedia-necmettin-erbakan-en} {cite:wikipedia-necmettin-erbakan-ar}
 
-Erbakan founded the Millî Görüş (National Outlook) movement, whose ideology argues that Turkey can develop with its own power by protecting its religious values and moving forward faster by rivaling Western countries in favour of closer relations with Muslim countries. With that ideology he was the founder and leader of a series of prominent Islamic political parties in Turkey from the 1970s to the 2010s: the National Order Party, the National Salvation Party, the Welfare Party, the Virtue Party and the Felicity Party. {cite:wikipedia-necmettin-erbakan-en}
+Erbakan founded the 'Milli Kürüş' movement (National Vision), an ideology that believes Turkey can develop on its own while protecting its religious values, and advance faster in competing with Western countries and strengthening its relations with Muslim countries. With the ideology of this movement, he was the founder and leader of a series of Islamic political parties in Turkey from the 1970s until 2010, including the National Order Party, the National Safety Party, the Welfare Party, the Virtue Party, and the Happiness Party. {cite:wikipedia-necmettin-erbakan-en}
 
-## Early life and education
-Erbakan was born in Sinop, on the Black Sea coast in northern Turkey. His father, Mehmet Sabri, was a judge from the prominent Kozanoğlu family of Cilicia, and his mother Kamer was a Circassian from a known family in Sinop and Mehmet Sabri's second wife. {cite:wikipedia-necmettin-erbakan-en} {cite:wikipedia-necmettin-erbakan-ar}
+## Early Life and Education
+Erbakan was born in Sinop on the Black Sea coast in northern Turkey. His father, Mehmet Sabri, was a judge from the prominent Kuzanoglu family in Cilicia. His mother, Kamir, was a Circassian from a well-known Sinop family and was his father's second wife. {cite:wikipedia-necmettin-erbakan-en} {cite:wikipedia-necmettin-erbakan-ar}
 
-After high school at Istanbul High School, he graduated from the Mechanical Engineering Faculty of Istanbul Technical University in 1948 and received a PhD in engine engineering from RWTH Aachen University. While continuing his academic career in Germany, he worked in the research and development department at the Deutz AG factories and participated in a study on the engines of the Leopard tanks made for the German Army. {cite:wikipedia-necmettin-erbakan-en}
+After his secondary education at Istanbul High School, he graduated from the Faculty of Mechanical Engineering at Istanbul Technical University in 1948 and earned a PhD in engine engineering from Aachen University in Germany. During his academic career in Germany, he worked in the research and development department at Deutz factories and participated in a study on Leopard tank engines manufactured for the German army. {cite:wikipedia-necmettin-erbakan-en}
 
-After returning to Turkey, Erbakan became a lecturer at the Technical University and was appointed professor at the same university in 1965. After working in leading positions in industry, he switched to politics. He was a member of the Community of İskenderpaşa, a Turkish Sufi community of the Naqshbandi order. {cite:wikipedia-necmettin-erbakan-en} The Arabic article adds that he founded, with some three hundred colleagues, the "Silver Engine" factory specialising in diesel engines, whose production began in 1960. {cite:wikipedia-necmettin-erbakan-ar}
+He returned to Turkey and became a lecturer at the Technical University, was appointed a professor at the same university in 1965, and held leadership positions in industry for a while before turning to politics. He was a member of the Iskendar Pasha group, a Turkish Sufi order of the Naqshbandi order. {cite:wikipedia-necmettin-erbakan-en} The Arabic article mentions that he, along with about three hundred colleagues, founded the "Silver Engine" factory specialized in diesel engines, which began actual production in 1960. {cite:wikipedia-necmettin-erbakan-ar}
 
-## Beginnings and career
-Erbakan was elected deputy of Konya in 1969 and founded the National Order Party in 1970 with the support of an alliance of his community with the Nur movement; the Arabic article describes his party as the first political organisation with an Islamic identity in the modern Turkish state since the abolition of the caliphate in 1924. The party survived only nine months before being dissolved by a Constitutional Court decision. {cite:wikipedia-necmettin-erbakan-en} {cite:wikipedia-necmettin-erbakan-ar}
+## Beginnings and Career
+Erbakan was elected as a deputy for Konya in 1969 and founded the National Order Party in 1970 with the support of his party's alliance with the Nursian movement. His party is considered the first political organization with an Islamic identity in the modern Turkish state since the end of the caliphate in 1924. The party lasted only nine months before being dissolved by a judicial decision from the Constitutional Court. {cite:wikipedia-necmettin-erbakan-en} {cite:wikipedia-necmettin-erbakan-ar}
 
-He then founded the National Salvation Party in 1972. At its peak the party served in coalition government with the Republican People's Party of Prime Minister Bülent Ecevit, and Erbakan was deputy prime minister and took part in the decision to intervene in Cyprus in 1974. {cite:wikipedia-necmettin-erbakan-ar} {cite:wikipedia-necmettin-erbakan-en}
+He later founded the National Safety Party in 1972, and at the beginning of 1974, the party participated in a coalition government with the Republican People's Party led by Bülent Ecevit. Erbakan became Deputy Prime Minister and participated in the decision to intervene in Cyprus that same year. {cite:wikipedia-necmettin-erbakan-ar} {cite:wikipedia-necmettin-erbakan-en}
 
-In the wake of the 1980 military coup, Erbakan and his party were banned from politics. He re-emerged following a referendum to lift the ban in 1987 and became leader of the Welfare Party. His party benefited in the 1990s from the acrimony between the leaders of Turkey's two most prominent conservative parties, Mesut Yılmaz and Tansu Çiller, and he led it to a surprise success in the general elections of 1995. {cite:wikipedia-necmettin-erbakan-en}
+Following the 1980 military coup, Erbakan and his party were banned from politics, then reemerged after the ban was lifted in 1987, becoming leader of the Welfare Party. In the 1990s, his party benefited from the dispute between the leaders of Turkey's two most prominent conservative parties, Mesut Yilmaz and Tansu Çiler, leading his party to a surprising victory in the 1995 general elections. {cite:wikipedia-necmettin-erbakan-en}
 
-## Premiership
-After the short premiership of Mesut Yılmaz following the 1995 elections collapsed in 1996, Erbakan became prime minister in coalition with Çiller's True Path Party. As prime minister he attempted to further Turkey's relations with the Arab nations, to follow an economic welfare programme, and to implement a multi-dimensional approach to relations with neighbouring countries. {cite:wikipedia-necmettin-erbakan-en}
+## Prime Ministry
+After the collapse of Mesut Yilmaz's short-lived government in 1996, Erbakan became prime minister in a coalition with the Straight Path Party led by Çiler, and in his position he sought to strengthen Turkey's relations with Arab countries and implement an economic welfare program and a multidimensional approach to relations with neighboring countries. {cite:wikipedia-necmettin-erbakan-en}
 
-His coalition government received criticism for his foreign policy: when he went on an African tour visiting Egypt, Nigeria and Libya, his passiveness toward Libyan leader Muammar Gaddafi's reprimands angered even his own constituents at home. Erbakan suggested an Islamic security organisation to rival NATO and an Islamic currency called the dinar, and the alarmed military established an initiative called the "Western Working Group" tasked with monitoring his party's activities. {cite:wikipedia-necmettin-erbakan-en}
+His coalition government faced criticism for his foreign policy; when he made an African tour that included Egypt, Nigeria, and Libya, his behavior angered Libyan leader Muammar Gaddafi's rebuke of Turkey, even some of his supporters at home. Erbakan proposed an Islamic security organization to compete with NATO and an Islamic currency called the dinar, so the army established the 'Western Working Group' initiative to monitor his party's activities. {cite:wikipedia-necmettin-erbakan-en}
 
-The Turkish military gradually raised tensions and issued many public warnings to his government, eventually prompting Erbakan to step down in 1997. Under a rotation deal he was to hand over to Çiller, but when he stepped down President Süleyman Demirel instead asked Mesut Yılmaz, leader of the second-largest party, to form a new government. {cite:wikipedia-necmettin-erbakan-en}
+Tensions between the army and its government gradually escalated, and the army issued many public warnings that eventually forced Erbakan to resign in 1997. When he stepped down, President Süleyman Demirel asked Mesut Yılmaz, leader of the second-largest party in parliament, to form a new government to replace Çilır, who had been his partner in the rotation agreement for the prime ministership. {cite:wikipedia-necmettin-erbakan-en}
 
-## After the premiership
-Erbakan's ruling Welfare Party was subsequently banned by the courts, which held that the party had an agenda to promote Islamic fundamentalism in the state, and Erbakan was barred once again from active politics. He had argued that a truly democratic country should not shut down a political party for its beliefs. He was tried and sentenced to two years and four months' imprisonment in the "Lost Trillion Case", involving forged documents used to prevent the return of Treasury grants after the party's ban. {cite:wikipedia-necmettin-erbakan-en}
+## Post-Prime Ministership
+The courts later banned the ruling Welfare Party, arguing that the party had an agenda to promote Islamic fundamentalism in the state, and Erbakan was again banned from political activity, stating that a truly democratic country should not shut down a political party because of its beliefs. He was convicted in the case known as the "Lost Trillion" and sentenced to two years and four months in prison. {cite:wikipedia-necmettin-erbakan-en}
 
-Despite often being under a political ban, Erbakan acted as a mentor and informal adviser to former Welfare Party members who founded the Virtue Party in 1997, among them the future Turkish president Recep Tayyip Erdoğan. The Virtue Party was itself banned in 2001; by then Erbakan's ban had ended, and he founded the Felicity Party, which he led in 2003–2004 and again from 2010 until his death. {cite:wikipedia-necmettin-erbakan-en}
+Despite his repeated political ban, Erbakan remained an unofficial mentor and advisor to former members of the Welfare Party who founded the Virtue Party in 1997, including the future President of Turkey, Recep Tayyip Erdoğan. When the Virtue Party was dissolved in 2001, Erbakan's ban had ended, so he founded and led the Happiness Party in 2003–2004 and again from 2010 until his death. {cite:wikipedia-necmettin-erbakan-en}
 
-## Positions and criticism
-This section should be read as a presentation of differing positions reported in the sources, not as the museum's verdict on them.
+## Positions and Criticism
+This section should be read as a presentation of various positions quoted from sources, not as a judgment by the museum.
 
-**His supporters:** His movement's supporters saw in Millî Görüş a path for Turkey to develop by its religious values and by closer relations with the Muslim world. According to The Economist, at his death Erbakan was acknowledged as a moderating force on Turkey's Islamists, and made Turkey a possible model for the Arab world. {cite:wikipedia-necmettin-erbakan-en}
+**Who supported him:** Erbakan's supporters saw his movement as a way to develop Turkey with its religious values and closer ties with the Islamic world. At the time of his death, The Economist magazine noted that he was a moderate force against Islamists in Turkey and made Turkey a potential model for the Arab world. {cite:wikipedia-necmettin-erbakan-en}
 
-**His critics:** Turkey's secular authorities and Constitutional Court treated his activity as a violation of the constitutional separation of religion and state, dissolving his parties one after another and banning him from politics. His foreign policy on the African tour was criticised, and his image was damaged by a speech making fun of the nightly demonstrations against the Susurluk scandal, for which he was widely blamed for indifference at the time. {cite:wikipedia-necmettin-erbakan-en}
+**Who criticized him:** The secular Turkish authorities and the Constitutional Court saw his activities as a violation of the constitutional separation between religion and state, so his parties were subsequently dissolved and he was banned from politics. His foreign policy was criticized during his African tour, and his image was damaged by his speech mocking the nightly demonstrations against the Susurluk scandal, and he was accused of indifference. {cite:wikipedia-necmettin-erbakan-en}
 
-As the article sets out his views, his foreign policy had two main pillars: Pan-Islamism and struggle against Zionism. He created the "Developing Eight" (D-8) to achieve economic and political unity among Muslim countries; its eight members are Turkey, Iran, Malaysia, Indonesia, Egypt, Bangladesh, Pakistan and Nigeria. {cite:wikipedia-necmettin-erbakan-en}
+As the article presents, his foreign policy is based on two pillars: Islamic unity and anti-Zionism. He established the Group of Eight Developing Countries (D-8) to achieve economic and political unity among Muslim countries, including Turkey, Iran, Malaysia, Indonesia, Egypt, Bangladesh, Pakistan, and Nigeria. {cite:wikipedia-necmettin-erbakan-en}
 
-## Writings
-In 1969 Erbakan published the manifesto entitled Millî Görüş (National View), which sets forth his political ideology. {cite:wikipedia-necmettin-erbakan-en}
+## Publications
+In 1969, Erbakan published his movement's manifesto titled "Milli Kürüş" (The National Vision), in which he presented his political ideology. {cite:wikipedia-necmettin-erbakan-en}
 
 ## Personal life
-Erbakan died on 27 February 2011 at 11:40 local time of heart failure at Güven Hospital in Çankaya, Ankara. His body was transferred to Istanbul, and following the funeral service at the Fatih Mosque the crowd accompanied his coffin some 4 km to the Merkezefendi Cemetery, where he was laid to rest beside his wife Nermin. He did not wish for a state funeral, however his funeral was attended by the highest state and government officials. {cite:wikipedia-necmettin-erbakan-en} {cite:wikidata-necmettin-erbakan}
+Erbakan died on February 27, 2011, at 11:40 local time from heart failure at Güven Hospital in Çankaya, Ankara. His body was transferred to Istanbul. After the funeral prayer at Fatih Mosque, attendees accompanied his coffin about four kilometers to the Efendi Center Cemetery, where he was buried next to his wife Nermin. He did not wish for an official funeral, but his funeral was attended by senior state and government officials. {cite:wikipedia-necmettin-erbakan-en} {cite:wikidata-necmettin-erbakan}
 
-His son Fatih Erbakan is also a political party leader who follows Millî Görüş, at the head of the New Welfare Party. {cite:wikipedia-necmettin-erbakan-en}
+His son, Fatih Erbakan, is the leader of a political party following in the footsteps of Milli Cyrus, the New Welfare Party. {cite:wikipedia-necmettin-erbakan-en}
 
-## Influence and audience
-Erbakan led Turkey's Islamic political movement for four decades. The parties he founded or inspired repeatedly reshaped Turkish party politics despite their repeated bans, and a generation of politicians who later reached the state's highest offices emerged from his movement's ranks. {cite:wikipedia-necmettin-erbakan-en}
+## Impact and Audience
+Erbakan's leadership of the Islamic political movement in Turkey lasted four decades, and the parties he founded or inspired reshaped Turkish party life repeatedly despite repeated bans. A generation of politicians emerged from his movement who later reached the highest state positions. {cite:wikipedia-necmettin-erbakan-en}
 
 ## References
-- The defined sources cited above, recorded in `data/source/`.
-- Later translations and edits of this article require periodic review with clear update dates.
+- The sources cited above, which are recorded in `data/source/`.
+- Subsequent translations and edits of the article require periodic review with clear update dates.

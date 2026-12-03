@@ -2,18 +2,14 @@
 id: person/al-dahhak-dhu-al-afwah
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-person-04
-  source: content/en/person/al-dahhak-dhu-al-afwah.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/al-dahhak-dhu-al-afwah.md}
 ---
-## Présentation
-Al-Dahhak Dhu al-Afwah, figure qu’al-Mas’udi mentionne dans les récits des Perses. Les Perses et les Arabes divergeaient sur son origine. {cite:muruj-al-dhahab p.439-440}
+## Vue d'ensemble
+Al-Dahhak Dhu al-Afwah, une figure mentionnée par Al-Mas'udi dans les récits perses. Les Perses et les Arabes divergent quant à son origine. {cite:muruj-al-dhahab p.439-440}
 
 ## Le récit
-Al-Mas’udi rapporte que deux serpents sortirent de ses épaules et ne pouvaient se nourrir que de cervelles humaines ; son vizir tuait chaque jour un bélier et un homme et leur en donnait les cervelles. Il dit que ceux qui échappaient fuyaient dans les montagnes et que, selon certains, les Kurdes en seraient issus. Puis Afridun le combattit et l’enchaîna au mont Dunbawand. {cite:muruj-al-dhahab p.439-440}
+Al-Mas'udi raconte que deux serpents sont sortis de ses épaules et qu'on ne pouvait nourrir que du cerveau humain, et que son ministre tua chaque jour un bélier et un homme et leur donnait leur cerveau. Il raconte que ceux qui s'échappèrent fuirent vers les montagnes, et certains disent que les Kurdes partirent d'entre eux. Puis Afridun le tua et le liga sur le mont Dunbavand. {cite:muruj-al-dhahab p.439-440}
 
-## Le récit dans le Fihrist
-Ibn al-Nadim rapporte d’Abu Sahl ibn Nawbakht qu’il construisit une ville où il rassembla le savoir et les savants et y bâtit douze palais, au nombre des signes du zodiaque. {cite:fihrist-ibn-al-nadim p.332}
+## Le récit dans la Bible
+Ibn al-Nadim raconte d'Abu Sahl ibn Nawbakht qu'il fit construire une ville où se rassemblaient érudits et érudits, et érigea douze palais selon le nombre de tours. {cite:fihrist-ibn-al-nadim p.332}

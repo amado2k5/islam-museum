@@ -1,16 +1,19 @@
 ---
 id: concept/asma-al-samad
 lang: en
-source_lang: id
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-en-2026-12-02, source: content/id/concept/asma-al-samad.md}
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/asma-al-samad.md}
 ---
 
 ## Summary
-As-Samad: which is meant in the completeness of His attributes. This is the number 68 in the list of the Most Beautiful Names of Allah, as mentioned in the hadith of Abu Huraira by Al-Tirmidhi {cite:jami-al-tirmidhi}; Ibn Qayyim al-Jawziyyah dedicates a chapter to explaining these names in Jala al-Afham {cite:jala-afham-ibn-qayyim}.
+As-Samad: The one who refers to the perfection of His attributes. This is the number 68 in the list of the most beautiful names of Allah, as mentioned in the hadith of Abu Huraira from Al-Tirmidhi {cite:jami-al-tirmidhi}; Ibn Qayyim al-Jawziyyah dedicates a chapter to explaining these names in Jalal al-Afham {cite:jala-afham-ibn-qayyim}.
 
 ## In the Qur'an
 This name appears in verses, including: [[passage/quran-112-2|2:112]].
 
 ## Per year
-He is narrated in the hadith of Abu Huraira: "Indeed, Allah has ninety-nine names, one hundred except one; whoever mentions them will enter Paradise." {cite:sahih-muslim}.
+They narrated in the hadith of Abu Harira: "Allah has ninety-nine names, one hundred except one; and whoever remembers them will enter Paradise." {cite:sahih-muslim}.
+
+## In the Encyclopedia of Islamic Content
+The card defines the name 'As-Samad' as the Perfect and Great Master, whom all creatures turn to in every need out of desire and awe. It quotes Ibn Taymiyyah, Ibn al-Qayyim, and Sa'di about his meaning, stating that he is among the established names of Allah Almighty, although most of those who wrote about the Most Beautiful Names mentioned him {cite:islamenc 104/1555}.

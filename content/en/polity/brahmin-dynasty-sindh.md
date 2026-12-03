@@ -2,17 +2,18 @@
 id: polity/brahmin-dynasty-sindh
 lang: en
 source_lang: ar
-translators: ["Devin, draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/polity/brahmin-dynasty-sindh.md}
 ---
 
 ## Summary
-Sindh before the Arab conquest was headed by a king al-Balādhurī calls Dāhir, seated at al-Rūr on the Mihrān river; his state ended with the conquests of Muḥammad b. al-Qāsim al-Thaqafī, al-Ḥajjāj's governor {cite:futuh-buldan-maarif-1407 p.624}. Al-Balādhurī portrays Dāhir as a king who prepared for war and was resisted in many places until he was killed and his realms thrown into disorder {cite:futuh-buldan-maarif-1407 p.626}.
+At the head of the Sindh before the Arab conquest was a king known by al-Baladhuri as Dahir, based in the Rur on the Mehran River; his state ended with the conquests of Muhammad ibn al-Qasim al-Thaqafi, the governor of al-Hajjaj. {cite:futuh-buldan-maarif-1407 p.624}. Al-Baladhuri portrays Dahir as a king ready for war, descending upon the Muslims in many places until he was killed and his kingdoms paralyzed. {cite:futuh-buldan-maarif-1407 p.626}.
 
-## From Dahir's death to his sons' remnant
-Al-Balādhurī reports that Muḥammad b. al-Qāsim "won our vengeance and gained sixty million dirhams and the head of Dāhir" after the battle of al-Rūr {cite:futuh-buldan-maarif-1407 p.628}. He then says the kings returned to their realms after the conquest and that "Jashsha b. Dāhir" went back to Qīqān; and the later news names Ḥabīb, who camped on the bank of Mihrān and received the submission of the people of al-Rūr {cite:futuh-buldan-maarif-1407 p.630}. The record closes with Dāhir's sons in the book's index, a witness that his line stayed in the memory of the conquest books {cite:futuh-buldan-maarif-1407 p.699}.
+## From the killing of Daher to the rest of his daughters
+Al-Baladhuri narrates that Muhammad ibn al-Qasim 'captured our revenge and gained sixty thousand dirhams and a dahir's head' after the Battle of Al-Rur {cite:futuh-buldan-maarif-1407 p.628}. It is then mentioned that the kings returned to their kingdoms after the conquest and that 'Jasha ibn Dahir' returned to Qayqan; and he recalled the news of the rule after him, Habiba, who landed on the shore of Mehran and was granted obedience by the people of Rur {cite:futuh-buldan-maarif-1407 p.630}. The reports of Dahir's sons stand in the catalog of the book, as evidence that his lineage remained in the memory of the books of conquests {cite:futuh-buldan-maarif-1407 p.699}.
 
 ## For young visitors
-Before the Muslims opened the land of Sindh it was ruled by a king named Dāhir in the city of al-Rūr; his state ended in a great battle on the river bank.
+Before the Muslims conquered Sindh, it was ruled by a king named Dahir in the city of the Rur; his state ended with a major battle on the riverbank.
 
-## Research notes
-- Text from the harvested Futūḥ al-Buldān (Maʿārif 1407): the Sindh conquests pp. 624–633. Al-Balādhurī names the king "Dāhir" without spelling out his descent from Chach b. Silāʾij in this chapter; the "Brahmin" line's link to the house of Chach is known from the Chachnāma and other works and was left out of the page text for want of it in the source read. The report of Jashsha b. Dāhir is at p. 630.
+## Notes for Researchers
+- The text is from the harvest of Futuh al-Buldan (Ma'arif Foundation edition 1407 AH): Futuh al-Sanad pp. 624–633. Al-Baladhuri names the king 'Dahir' without specifying his lineage to Jash ibn Sulayk in this chapter; the connection of the 'Ibrahimi' lineage to Banu Jash is known from Fath al-Sanad and other sources, and was left out of the page text due to its absence in the readable source. The report of Jasha ibn Dahir on p. 630.

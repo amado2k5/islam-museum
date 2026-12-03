@@ -2,27 +2,28 @@
 id: person/fatma-nsoumer
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/fatma-nsoumer.md}
 ---
 
-# Lalla Fatma N'Soumer
+# Lalla Fatima Nasomer
 
 ## Summary
 
-Lalla Fatma N'Soumer (c. 1830 – September 1863), born Fadhma Si Ahmed Ou Méziane, was a Kabyle leader of the Algerian resistance to the French conquest, remembered as the heroine of the Djurdjura.{cite:wikipedia-fatma-nsoumer-en}
+Lalla Fatima N'Soumer (circa 1830 – September 1863), born Dhamma Si Ahmed or Meziane, was a Kabyle resistance leader against the French invasion of Algeria and a heroine of Djurdjura.{cite:wikipedia-fatma-nsoumer-ar}
 
-## Early life
+## Her Early Life
 
-She was born about 1830 at Ouerdja, near Aïn El Hammam in Kabylie, into a maraboutic family; her father headed a Qur'anic school attached to a zawiya of the Rahmaniyya order, and she received the schooling usually reserved for boys.{cite:wikipedia-fatma-nsoumer-fr} She refused the marriage arranged for her and devoted herself to prayer, teaching and the care of the poor.{cite:wikipedia-fatma-nsoumer-fr}
+She was born around 1830 in Warja near Ain al-Hammam in the Kabylie family; her father ran a Quranic school affiliated with a zawiya of the Rahmaniyya order, and her religious and social upbringing followed the Rahmaniyya order, so she received education that was usually limited to children. She refused the marriage imposed on her and devoted her life to worship, education, and helping the poor.{cite:wikipedia-fatma-nsoumer-ar}
 
-## The resistance
+## Resistance
 
-In the Dahra she met Sherif Boubaghla, who from 1850 led a rising in the Babor Mountains, and she became his ally in the resistance in Kabylie.{cite:wikipedia-fatma-nsoumer-en} After Boubaghla's death she continued the struggle in the Djurdjura, organising supplies and leading the tribes in battle against the French columns of Marshal Randon.{cite:wikipedia-fatma-nsoumer-fr}
+She met Sharif Boubaghla, who led a revolution in the Babur Mountains since 1850, and became his ally in the Kabylie resistance. After his martyrdom, she continued to lead the resistance in Djurdjura, organizing supplies and advancing fighters against the French Marshal Randon's forces.{cite:wikipedia-fatma-nsoumer-en}
 
-## Capture and death
+## Her captivity and death
 
-On 11 July 1857 she was captured and imprisoned in the zawiya of El-Aissaouia at Beni Slimane, then held under house arrest; she died there in September 1863, aged about 33.{cite:wikipedia-fatma-nsoumer-ar} In 1995 her remains were transferred to the El Alia Cemetery in Algiers.{cite:wikipedia-fatma-nsoumer-ar}
+She was captured on July 11, 1857, and imprisoned in the Al-Issawiya Zawiya in Beni Slimane, then placed under house arrest, where she died in September 1863 at the age of about 33. She was first buried near Beni Slimane, then her remains were transferred in 1995 to the Alia Cemetery in Algiers.{cite:wikipedia-fatma-nsoumer-ar}
 
 ## References
 
-{{cite:wikipedia-fatma-nsoumer-en}} {{cite:wikipedia-fatma-nsoumer-fr}} {{cite:wikipedia-fatma-nsoumer-ar}}
+{{cite:wikipedia-fatma-nsoumer-ar}} {{cite:wikipedia-fatma-nsoumer-en}} {{cite:wikipedia-fatma-nsoumer-fr}}

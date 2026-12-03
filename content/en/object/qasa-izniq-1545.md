@@ -2,23 +2,23 @@
 id: object/qasa-izniq-1545
 lang: en
 source_lang: ar
-translators: ["Devin subagent (prose-gaps object-24), draft translation"]
-status: { review: draft }
-provenance: { generated_by: "Devin subagent (prose-gaps object-24)", model: "Devin", run: devin-object-24, source: "Bowl, Iznik, ca. 1545–1550; Victoria and Albert Museum C.1979-1910; V&A Collections API" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/object/qasa-izniq-1545.md}
 ---
 ## Overview
-A large hemispherical basin of fritware from Iznik in Ottoman Turkey, dated ca. 1545–1550; held in the Victoria and Albert Museum, London, under accession C.1979-1910 {cite:vam-collection}.
+A deep basin fritware from Iznik in Ottoman Turkey, dated around 1545–1550; preserved in the Victoria and Albert Museum in London under preservation number C.1979-1910 {cite:vam-collection}.
 
 ## Description
-The V&A record types the object "Bowl", dates its production "ca. 1545-1550", gives its place of origin "Iznik", styles "Iznik" and "Ottoman", and categories "Islam" and "Ceramics" {cite:vam-collection}.
+The Victoria and Albert Museum records the piece in its type as a 'Bowl' (pot), its manufacturing date (ca. 1545–1550) (circa 1545–1550), its place of origin as 'Iznik' (Iznik), its styles as 'Iznik' and 'Ottoman' (Ottoman), and its classifications as 'Islam' and 'Ceramics' (ceramics). {cite:vam-collection}.
 
-Materials and techniques read "Fritware, underglaze polychrome painted in green and blue, glazed" {cite:vam-collection}. The physical description reads: "Footed bowl, fritware, decorated with polychrome underglaze painting, with patterns based on the standard Iznik repertoire of four flowers (tulips, carnations, roses and hyacinths). The use of purple but not red fixes the date of this piece to the 1540s." {cite:vam-collection}
+The materials and techniques are recorded as 'Fritware, underglaze polychrome painted in green and blue, glazed' (Fritware, painted under glaze in multiple green and blue colors, glazed). {cite:vam-collection}. The physical field describes the piece as "Footed bowl, fritware, decorated with polychrome underglaze painting, with patterns based on the standard Iznik repertoire of four flowers (tulips, carnations, roses and hyacinths). The use of purple but not red fixes the date of this piece to the 1540s." (A vessel with a clove, frittware, decorated with a multicolored glaze painting, with designs on the standard Iznik collection of four flowers (tulip, carnation, rose, and jasmine); the use of infrared violet proves the date of the piece in the 1650s) {cite:vam-collection}.
 
-Dimensions are recorded as height 27 cm and diameter 43.2 cm {cite:vam-collection}.
+The dimensions are recorded as height 27 cm and diameter as 43.2 cm {cite:vam-collection}.
 
 ## Background
-The summary description states that large hemispherical basins from Iznik are among the finest examples of Islamic pottery, and recounts that in the mid-15th century potters at Iznik specialised in earthenware imitations of Chinese blue-and-white porcelain before turning to fritware under Sultan Mehmet the Conqueror; the historical context notes that the piece pre-dates the introduction of relief red to the Iznik palette {cite:vam-collection}. The brief description reads "Basin, fritware, with floral decoration, Turkey, Iznik, ca. 1545-1550." {cite:vam-collection}. The credit line is the Salting Bequest {cite:vam-collection}.
+The descriptive summary mentions that the large hemispherical vessels from Iznik are among the finest examples of Islamic pottery, and it recounts that Iznik's traps specialized in the mid-15th century in imitating blue and white Chinese porcelain on floors before being converted to freeweather during the reign of Sultan Mehmed the Conqueror; the historical context records that the piece predates the introduction of relief red to the Iznik painting {cite:vam-collection}. And to read the brief description "Basin, fritware, with floral decoration, Turkey, Iznik, ca. 1545–1550." (Deep vessel, fritware, with floral decorations, Turkey, Iznik, circa 1545–1550) {cite:vam-collection}. The dedication inscription "Salting Bequest" (Gift of the Inheritance Salting) {cite:vam-collection}.
 
 ## Curatorial notes
-- Source read: the museum's open-access record for object O86668 (accession C.1979-1910) via its API.
-- The museum's claim that purple-without-red fixes the date in the 1540s is presented as the museum's dating rationale, not as an independent judgement.
+- Readable source: Open Museum record of plot C.1979-1910 (reference O86668) via API.
+- The museum's description says that the infrared violet confirms the date in the 1950s; the text conveys this appreciation as a museum observation, not as a definitive judgment.
