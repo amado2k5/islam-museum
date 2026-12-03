@@ -2,21 +2,14 @@
 id: person/al-mustasim-zakariya-cairo
 lang: fr
 source_lang: en
-translation_of: ar@0c188f578a2983fc3ca953690ee9646530102004
-translators:
-- Devin (OPUS-MT), draft translation
-provenance:
-  generated_by: Devin
-  model: Helsinki-NLP/opus-mt-tc-big-en-fr@6e06286
-  run: fr-corpus-person-05-06
-  source: content/en/person/al-mustasim-zakariya-cairo.md and localized fields from
-    data/person/al-mustasim-zakariya-cairo.yaml
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/al-mustasim-zakariya-cairo.md}
 ---
-## Présentation
-Zakariya ibn Ibrahim ibn al-Mustamsik ibn al-Hakim, intitulé al-Mustasim billah, un calife abbasside au Caire qui a occupé le poste à deux reprises et a pris fin destitué. {cite:tarikh-khulafa-minhaj-1434 p. 759-761}
+## Vue d'ensemble
+Zakariya ibn Ibrahim ibn al-Mustamsk ibn al-Hakim, surnommé al-Mustasim Billah, était un calife abbasside au Caire qui servit deux fois et finit par se retrouver à Maaloula. {cite:tarikh-khulafa-minhaj-1434 p. 759-761}
 
-## Ses deux califats
-Al-Suyuti dit que l'atabeg Aynbak al-Badri l'a établi comme calife en 779 de l’hégire, sans allégeance ni consensus, de sorte que son premier califat a duré quinze jours jusqu'à [[person/al-mutawakkil-ala-llah|al-Mutawakkil]] est revenu. {cite:tarikh-khulafa-minhaj-1434 p. 759-761} Alors Barquq lui a donné l'allégeance après la mort de son frère al-Wathiq Umar, et il a continué jusqu'en 791 de l’hégire. En cette année Barquq regretté, restauré al-Mutawakkil et déposé Zakariya. {cite:tarikh-khulafa-minhaj-1434 p. 759-761}
+## Deux successions
+Al-Suyuti a déclaré qu'Al-Atabek Aynbak Al-Badri l'avait nommé calife en 779 H sans loyauté ni accord, si bien que son premier califat dura quinze jours jusqu'à ce [[person/al-mutawakkil-ala-llah|Al-Mutawakkil]] Habitude. {cite:tarikh-khulafa-minhaj-1434 p. 759-761} Puis Barquq lui accorda allégeance après la mort de son frère al-Wathiq Umar, une pratique qui dura jusqu'en 791 H. Cette année-là, Barquq le regretta, rétablit al-Mutawakkil et renversa Zakariya. {cite:tarikh-khulafa-minhaj-1434 p. 759-761}
 
-## Ses dernières années
-Il est resté dans sa maison jusqu'à sa mort en dépôt. {cite:tarikh-khulafa-minhaj-1434 p. 759-761}
+## Les dernières années de sa vie
+Il resta à la maison jusqu'à sa mort au moment de la révélation. {cite:tarikh-khulafa-minhaj-1434 p. 759-761}

@@ -2,19 +2,13 @@
 id: person/al-muhalhil
 lang: fr
 source_lang: en
-translation_of: ar@a3909c10af2ad369e426e935deae820af98976d2
-translators:
-- Devin (OPUS-MT), draft translation
-provenance:
-  generated_by: Devin
-  model: Helsinki-NLP/opus-mt-tc-big-en-fr@6e06286
-  run: fr-corpus-person-05-03
-  source: content/en/person/al-muhalhil.md and localized fields from data/person/al-muhalhil.yaml
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/al-muhalhil.md}
 ---
-## Présentation
-Al-Muhalhil Adi ibn Rabi'a al-Taghlibi, connu sous le nom de kunya Abu Layla et le titre "Zir Salim", poète du [[group/banu-taghlib|Banu Taghlib]] et frère de [[person/kulayb-ibn-rabia|Kulayb ibn Rabi'a]]. Ibn al-Athir dit qu'il était le père de Layla, la mère d'Amr ibn Kulthum. {cite:kamil-ibn-al-athir p.392}
+## Vue d'ensemble
+Le poète Uday ben Rabi'ah al-Taghlibi, connu sous le nom de cosmologue Abu Layla et surnommé « Sir Salim », était un poète. [[group/banu-taghlib|Bani Taghlib]] et frère [[person/kulayb-ibn-rabia|Kulayb ben Rabiah]]. Ibn al-Athir déclara qu'il était le père de Layla, la mère d'Amr ibn Kulthum. {cite:kamil-ibn-al-athir p.392}
 
-## Vengeance pour Kulayb
-Lorsque [[person/jasas-ibn-murra|Jassas ibn Murra]] a tué son frère Kulayb, al-Muhalhil a cherché vengeance. La guerre d'al-Basus a éclaté entre lui et Bakr, et Ibn al-Athir dit qu'elle a duré quarante ans. Il fait de lui un proverbe parmi les Arabes pour la durée de la guerre et la patience de la vengeance. {cite:kamil-ibn-al-athir p.392}
+## Vengeance du clip
+Quand [[person/jasas-ibn-murra|Jasas bin Murrah]] Il tua son frère Kulayb, alors Al-Muhal chercha à se venger. La guerre de Basus éclata entre lui et Al-Bakr, et Ibn al-Athir déclara que la guerre dura quarante ans. Il en fit un proverbe parmi les Arabes en raison de la durée de la guerre et de la patience de la vengeance. {cite:kamil-ibn-al-athir p.392}
 
-Ses dates de naissance et de décès ont besoin d’une source supplémentaire.
+Les dates de naissance et de décès nécessitent des sources supplémentaires.

@@ -2,23 +2,17 @@
 id: person/al-qasim-ibn-hammud
 lang: fr
 source_lang: en
-translation_of: ar@e3198c3731616d2d7eb948d89532b2debcdf51eb
-translators:
-- Devin (OPUS-MT), draft translation
-provenance:
-  generated_by: Devin
-  model: Helsinki-NLP/opus-mt-tc-big-en-fr@6e06286
-  run: fr-corpus-person-05-11
-  source: content/en/person/al-qasim-ibn-hammud.md and localized fields from data/person/al-qasim-ibn-hammud.yaml
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/al-qasim-ibn-hammud.md}
 ---
-## Présentation
-Al-Qasim ibn Hammud ibn Maymun al-Idrisi, frère d’Ali ibn Hammud al-Nasir, du [[group/banu-hammud|Banu Hammud]]. {cite:tarikh-ibn-khaldun-ibar}
+## Vue d'ensemble
+Al-Qasim bin Hamoud bin Maymun Al-Idrisi, saudara Ali bin Hamoud Al-Nasser, dari [[group/banu-hammud|Bani Hamoud]]. {cite:tarikh-ibn-khaldun-ibar}
 
-## En al-Andalus
-Ibn Khaldoun dit qu'al-Qasim et son frère étaient proches de Sulayman ibn al-Hakam al-Musta'in lorsque les Berbères l'ont établi comme calife dans al-Andalus, et ils lui ont bien servi dans son règne, alors il les a nommés sur Algésiras. {cite:tarikh-ibn-khaldun-ibar}
+## Par Al-Andalus
+Ibn Khaldun raconta qu'al-Qasim et son frère étaient proches de Sulayman ibn al-Hakam al-Musta'teen lorsqu'il le nomma calife berbère à al-Andalus, et qu'ils le servirent bien durant son règne, si bien qu'il les nomma chefs d'Algeciras. {cite:tarikh-ibn-khaldun-ibar}
 
-## Le califat
-Quand son frère Ali est mort, al-Qasim a pris le califat après lui et a reçu le titre "al-Ma'mun". Son neveu Yahya ibn Ali a contesté l'affaire avec lui après que son père, et Yahya a prévalu. Ibn Khaldoun le compte parmi les derniers califes du Banu Hammud à Cordoue. {cite:tarikh-ibn-khaldun-ibar}
+## Khalifah
+À la mort de son frère Ali, al-Qasim prit le contrôle du califat et reçut le titre d'« al-Ma'mun ». Son neveu, Yahya ibn Ali, rompit les liens avec lui après son père, et Yahya lui succéda. Ibn Khaldun le considérait comme l'un des derniers califes des Banu Hamud à Cordoue. {cite:tarikh-ibn-khaldun-ibar}
 
-## Notes pour les chercheurs
-- Les dates de son mandat et de sa mort ne sont pas dans les données et ont besoin d'une source supplémentaire.
+## Note aux chercheurs
+- Les dates de la nomination et du décès du gouverneur ne figurent pas dans les données et nécessitent des sources supplémentaires.

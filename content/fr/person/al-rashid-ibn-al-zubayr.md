@@ -2,17 +2,11 @@
 id: person/al-rashid-ibn-al-zubayr
 lang: fr
 source_lang: en
-translation_of: ar@5cbdaf819ae2a5d61a33cab230c752ddbd5771e2
-translators:
-- Devin (OPUS-MT), draft translation
-provenance:
-  generated_by: Devin
-  model: Helsinki-NLP/opus-mt-tc-big-en-fr@6e06286
-  run: fr-corpus-person-05-13
-  source: content/en/person/al-rashid-ibn-al-zubayr.md and localized fields from data/person/al-rashid-ibn-al-zubayr.yaml
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/al-rashid-ibn-al-zubayr.md}
 ---
-## Présentation
-Al-Qadi al-Rashid Abu Ishaq Ibrahim b. Ahmad b. al-Husayn Ibn al-Zubayr al-Ghassani al-Aswani ; Il a écrit le Kitab al-jinan nommant une compagnie d'hommes célèbres excellents, et a le Kitab al-'aja'ib, al-turaf, al-hadaya et al-tuhaf, et un diwan. {cite:wafayat-ayan}
+## Vue d'ensemble
+Le sage juge Abu Ishaq Ibrahim ibn Ahmad ibn al-Husayn ibn al-Zubayr al-Ghassani al-Aswani ; l'une des figures respectées, génie et leader — écrivit le livre Al-Jinan, dans lequel il mentionna un groupe de figures éminentes. Il écrivit également des livres tels qu'Al-Aja'ib, Al-Taraf, Al-Hadiyya, Al-Tuhaf, ainsi qu'une collection de livres. {cite:wafayat-ayan}
 
-## Bureau et fin
-Il a tenu l'inspection à la frontière d'Alexandrie dans les diwans sultans - pas par son choix - en 559, puis a été tué injustement ; Ibn Khallikan a dit : al-Rashid était unique en son temps en géométrie, mathématiques, sciences religieuses et adab poétique. {cite:wafayat-ayan}
+## Position et fin
+Il servit comme inspecteur frontalier d'Alexandrie à la cour royale — non par choix — en 559, puis fut injustement exécuté ; Ibn Khalikan déclara : Al-Rashid fut unique à son époque en ingénierie, mathématiques, études religieuses et littérature poétique. {cite:wafayat-ayan}

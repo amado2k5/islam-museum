@@ -2,20 +2,13 @@
 id: person/al-muhajir-ibn-abi-umayya
 lang: fr
 source_lang: en
-translation_of: ar@218973e17d45edb9c2598850fcea9b5f2ba8a5e9
-translators:
-- Devin (OPUS-MT), draft translation
-provenance:
-  generated_by: Devin
-  model: Helsinki-NLP/opus-mt-tc-big-en-fr@6e06286
-  run: fr-corpus-person-05-03
-  source: content/en/person/al-muhajir-ibn-abi-umayya.md and localized fields from
-    data/person/al-muhajir-ibn-abi-umayya.yaml
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/al-muhajir-ibn-abi-umayya.md}
 ---
-## Présentation
-Al-Muhajir ibn Abi Umayya ibn al-Mughira al-Makhzumi, Compagnon et l'un des gouverneurs du Prophète au Yémen, comme le mentionne al-Baladhuri. Les rapports diffèrent sur son gouvernement. Certains disent que le Prophète l'a nommé sur Sana'a et il est mort en le gouvernant. D’autres disent qu’Abou Bakr l’a nommé. Hisham ibn al-Kalbi et al-Haytham ibn Adi disent que le Prophète l'a nommé sur Kinda et al-Sadaf. {cite:futuh-buldan-maarif-1407}
+## Vue d'ensemble
+Al-Muhajir ibn Abi Umayyah ibn al-Mughira al-Makhzumi, l'un des compagnons du Prophète et l'un des souverains du Yémen, comme le mentionne al-Balduri. Les rapports sur son règne varient. Certains disent que le Prophète l'a nommé successeur de Sana'a et est mort durant son règne. D'autres affirment qu'Abu Bakr l'a nommé. Hisham ibn al-Kalbi et al-Haytham ibn 'Adi affirment que le Prophète l'a nommé à Kinda et al-Duff. {cite:futuh-buldan-maarif-1407}
 
-## Dans les guerres de Ridda
-Son nom apparaît dans la lettre d'Abou Bakr parmi les commandants des guerres de Ridda au Yémen. {cite:futuh-buldan-maarif-1407} Les données enregistrent son rôle de gouverneur de Sana'a quand al-Aswad al-Ansi s'est élevé contre lui, dans [[event/dispatch-of-sadaqa-collectors|l'envoi des collecteurs de l'aumône]]. {cite:ibn-hisham-saqqa}
+## Dans une guerre de gratitude
+Son nom apparaît dans la sourate Abu Bakr parmi les dirigeants de la guerre de Reza au Yémen. {cite:futuh-buldan-maarif-1407} Les données relatent son rôle de gouverneur de Sanaa lorsque le Lion d'Al-Ansi s'est rebellé contre lui, en [[event/dispatch-of-sadaqa-collectors|Envoi d'un collecteur caritatif]]. {cite:ibn-hisham-saqqa}
 
-La date de sa mort n'est pas précisée ici et nécessite une source supplémentaire.
+La date de son décès n'est pas mentionnée ici et nécessite des références supplémentaires.

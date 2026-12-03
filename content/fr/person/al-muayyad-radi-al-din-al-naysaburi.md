@@ -2,18 +2,11 @@
 id: person/al-muayyad-radi-al-din-al-naysaburi
 lang: fr
 source_lang: en
-translation_of: ar@2073a1ec2874a218494cf686bd1570b69aa053d8
-translators:
-- Devin (OPUS-MT), draft translation
-provenance:
-  generated_by: Devin
-  model: Helsinki-NLP/opus-mt-tc-big-en-fr@6e06286
-  run: fr-corpus-person-05-02
-  source: content/en/person/al-muayyad-radi-al-din-al-naysaburi.md and localized fields
-    from data/person/al-muayyad-radi-al-din-al-naysaburi.yaml
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/al-muayyad-radi-al-din-al-naysaburi.md}
 ---
-## Présentation
-Abu'l-Hasan al-Mu'ayyad b. Muhammad b. 'Ali – de Tus par origine, de Nichapour par la maison - surnommé Radi al-Din ; un muhaddith du plus haut isnad parmi les hommes plus tard, il a rencontré une compagnie de notables et a pris d'eux. {cite:wafayat-ayan}
+## Vue d'ensemble
+Abu al-Hasan al-Mu'ayyad ibn Muhammad ibn Ali — originaire de Tus, de Nishapur, de sa terre natale — portait le surnom de Baradi al-Din ; Il fut l'un des plus grands transmetteurs de hadiths parmi les peuples suivants, qui rencontrèrent un groupe de figures éminentes et étudièrent parmi eux. {cite:wafayat-ayan}
 
-## Son audition
-Il a entendu Sahih Muslim du juriste Ibn al-Fadl al-Farawi – dernier survivant de ses compagnons – le Muwatta dans le riwaya d’Abou Moussab de Hibatallah b. Souwayd al-Sindi, et le Coran tafsir d'Abu Ishaq al-Tha'labi de 'Abbasa ; il a transmis beaucoup et les hommes se sont rendus à lui des quartiers ; Ibn Khallikan tient un ijaza de lui hors du Khurasan, recherché par son père en 610. {cite:wafayat-ayan}
+## Réputation
+Sahih Muslim entendit du juriste Ibn al-Fadl al-Farawi — le dernier compagnon survivant — Muwatta fi Raya Abu Mus'ab de Hibat Allah ibn Suwaid al-Sindi, et du tafsir d'Abu Ishaq al-Thalabi d'al-Abbasa ; beaucoup lui firent un léguet, et des gens d'Ahwam vinrent ; Ibn Khallikan obtint de lui la permission de Khursan, que son père avait demandée en 610. {cite:wafayat-ayan}

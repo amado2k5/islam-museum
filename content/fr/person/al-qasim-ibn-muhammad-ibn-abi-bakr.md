@@ -2,18 +2,11 @@
 id: person/al-qasim-ibn-muhammad-ibn-abi-bakr
 lang: fr
 source_lang: en
-translation_of: ar@68fc7cab6c639dafb1c3c35a3a9f198019b46c43
-translators:
-- Devin (OPUS-MT), draft translation
-provenance:
-  generated_by: Devin
-  model: Helsinki-NLP/opus-mt-tc-big-en-fr@6e06286
-  run: fr-corpus-person-05-11
-  source: content/en/person/al-qasim-ibn-muhammad-ibn-abi-bakr.md and localized fields
-    from data/person/al-qasim-ibn-muhammad-ibn-abi-bakr.yaml
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/al-qasim-ibn-muhammad-ibn-abi-bakr.md}
 ---
-## Présentation
-Al-Qasim ibn Muhammad ibn Abi Bakr al-Siddiq, juriste de Médine et parmi les meilleurs hommes de son âge ; Il se tenait près de sa tante 'A'isha dans la fatwa et s'asseyait avec Ibn 'Abbas, Abou Hourayra et Ibn 'Umar. Ibn Shawdhab a rapporté Yahya ibn Sa'id disant : nous ne connaissions personne à Médine que nous préférerions à al-Qasim. {cite:siyar-alam-nubala-ideas-house p.3072}
+## Vue d'ensemble
+Al-Qasim ibn Muhammad ibn Abi Bakr al-Siddiq, juriste de Médine et l'une des meilleures figures de son temps ; il était proche de sa tante Aïcha dans la délivrance de fatwas et s'asseyait avec Ibn Abbas, Abu Huraira et Ibn Umar. Ibn Shudab mentionna Yahya ibn Sa'id, disant : Nous ne connaissons personne à Médine qu'il préfère à al-Qasim. {cite:siyar-alam-nubala-ideas-house p.3072}
 
-## Permanent
-Les contemporains le tenaient pour le plus savant des hommes de la Sunna, tant et si bien qu'on disait qu'un homme ne pouvait être compté comme un homme avant de connaître la Sunna. Ibn 'Uyayna a nommé les trois plus savants dans le hadith de 'A'isha comme al-Qasim, 'Urwa et 'Umra. Il était parmi ceux qui ont transmis le hadith lettre pour lettre, avec Ibn Sirin et Raja' ibn Haywa. Il est mort vers 110 de l’hégire laissant cent mille, la richesse légale, comme Ayyub a noté. {cite:siyar-alam-nubala-ideas-house p.3072}
+## Situation
+Ses contemporains le considéraient comme le plus érudit de la Sunnah, au point qu'on disait qu'une personne n'est pas considérée comme humaine tant qu'elle ne connaît pas la Sunnah ; Ibn al-Uyaynah mentionne les trois personnes les plus érudites dans le hadith d'Aïşa : Al-Qasim, Al-'Urwah et Al-'Umrah. Parmi eux qui transmettaient hadith chapitre après chapitre, aux côtés d'Ibn Sirin et du roi ibn Haywa. Il mourut vers 110 H, laissant derrière lui cent mille richesses légitimes, comme l'indique Ayyub. {cite:siyar-alam-nubala-ideas-house p.3072}
