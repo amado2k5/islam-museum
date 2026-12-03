@@ -2,8 +2,8 @@
 id: concept/rikaz-fiqh
 lang: ur
 source_lang: ar
-translators: []
-status: draft
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/rikaz-fiqh.md}
 ---
 ## خلاصہ
-رکاز زمین میں دفن جاہلیت کا خزانہ ہے، جس میں پانچواں حصہ واجب ہے، اور بعض فقہاء کے نزدیک یہ حکم کم و زیادہ سب پر ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8944} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8949} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8954}
+لفظ 'رکاز' اس وقت 'زمین میں دفن' ہے جب اسے چھپایا جائے، اور تکنیکی طور پر زیادہ تر فقہاء کے مطابق، یہ قبل از اسلام دور کے لوگوں کی دفن کردہ ہر چیز کے لیے استعمال ہوتا ہے۔ یہ کسی بھی دولت کی طرف اشارہ کرتا ہے، اور شافعی خاص طور پر اسے سونے اور چاندی پر لاگو کرتے ہیں۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8944} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8945} اکثریت کے مطابق لفظ 'من' 'رکاز' نہیں ہے، جبکہ حنفی 'رکاز' کو 'من' یا 'خزانے' کے لیے استعمال کرتے ہیں۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8945} پانچ واجب نمازیں متفقہ طور پر واجب ہیں، جیسا کہ انہوں نے فرمایا: 'اور ستونوں میں خمس' واجب ہے، اور یہ چند اور اکثریت کے مطابق کئی میں واجب ہے۔ اکثریتی فقہاء کے مطابق نصب یا حول ⁦(حل)⁩ واجب نہیں، اور شافعیوں نے اسے مکتب فکر کے مطابق مقرر کیا ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8949} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8950} خمس مسلمانوں، ذمیوں، نابالغوں اور پاگل افراد پر واجب ہے، جیسا کہ مکاتب فکر کے مطابق ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8950} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8951} اگر پتھر ویران زمین میں یا بغیر ملکیت کے ملے تو وہ اپنے مالک کی ملکیت ہے، اگر ملکیت میں ملے تو وہ زمین کے مالک کی ہے جیسا کہ اکثریت کے مطابق ہے۔ احمد اور ابو یوسف نے تلاش کرنے والے سے کہا۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8951} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8952} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8953} حنفیوں، مالکیوں اور حنبلیوں کے مطابق خمس، مال غنیمت کا استعمال ہے، جبکہ شافعیوں کے مطابق زکوات زکوٰۃ کا استعمال ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8954} دارالحرب میں رکاز کے حکمرانی کے حوالے سے مختلف نظریات موجود ہیں۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8953}
