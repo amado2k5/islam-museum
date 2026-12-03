@@ -17,12 +17,12 @@ wings: [people]
 periods: [period/abbasid-early]
 regions: [levant-iraq]
 traditions: [sunni]
-died: { edtf: "825", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Zirikli (al-A'lam) Agrees with Wikidata Q12198436 (P570, a statement without a reference), item revision 2541708421, read on 13 November 2026.", sources: [source/wikidata] }
+died: { edtf: "0825/0826", hijri: "0210", calendar: julian, precision: year, status: tradition, derived: true, note: "ومات ببغداد سنة 210هـ {cite:al-aalam vol. 2 p. 55}؛ وتوافق ذلك مع ويكيداتا Q12198436 ⁦(P570)⁩ بسنة 825؛ ولم يذكر الزركلي سنة ولادته؛ المقابل الميلادي مشتق", sources: [source/al-aalam, source/wikidata] }
 relations:
-  - { type: born_in, target: place/baghdad, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
-  - { type: died_in, target: place/baghdad, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
+  - { type: lived_in, target: place/kufa, confidence: medium, note: "Called one of the people of Kufa (al-A'lam vol. 2 p. 55); the earlier born-in-Baghdad link from Wikidata has no second source and al-Zirikli names Kufa", sources: [source/al-aalam] }
+  - { type: died_in, target: place/baghdad, note: "Died in Baghdad (al-A'lam vol. 2 p. 55)", sources: [source/al-aalam, source/wikidata] }
 external_ids: { wikidata: "Q12198436", viaf: "97075550" }
-sources: [source/duha-islam, source/wikidata]
+sources: [source/duha-islam, source/wikidata, source/al-aalam]
 provenance:
   layer: own-research
   source: "ضحى الإسلام لأحمد أمين ص 760-761"

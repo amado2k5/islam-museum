@@ -18,11 +18,13 @@ provenance:
   source: "فتوح البلدان ⁦(ط مؤسسة المعارف 1407هـ/1987م)⁩ ص 425"
   generated_by: "Devin (SWE-2 High) from Apple Vision OCR"
   run: lib-futuh-buldan-batch-41
-sources: [source/futuh-buldan-maarif-1407, source/muruj-al-dhahab, source/kamil-ibn-al-athir]
+sources: [source/futuh-buldan-maarif-1407, source/muruj-al-dhahab, source/kamil-ibn-al-athir, source/usd-ghaba]
 status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 High)" }
-died: { edtf: "641", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Isaba Confirmed on 13 November 2026 against Wikidata Q3299880 (P570, a statement with a reference), item revision 2567442188.", sources: [source/wikidata] }
+died: { edtf: "0641/0642", hijri: "0021", calendar: julian, precision: year, status: tradition, derived: true, note: "Killed on a Friday at the battle of Nihawand, which Ibn al-Athir dates to 21 AH (Usd al-ghaba vol. 4 p. 567); the earlier year 641 came from Wikidata (Q3299880), and 21 AH runs from December 641 to December 642, so the range replaces the single year", sources: [source/usd-ghaba, source/wikidata] }
 relations:
-  - { type: lived_in, target: place/taif, note: "Place association from the person's nisba/name ⁦(الثقفي)⁩; denotes association, not proven residence.", sources: [source/futuh-buldan-maarif-1407, source/muruj-al-dhahab], confidence: low }
+  - { type: lived_in, target: place/basra, note: "Settled at Basra, then moved to Kufa (Usd al-ghaba vol. 4 p. 566)", sources: [source/usd-ghaba] }
+  - { type: lived_in, target: place/kufa, note: "Moved from Basra to Kufa (Usd al-ghaba vol. 4 p. 566)", sources: [source/usd-ghaba] }
+  - { type: died_in, target: place/nihawand, note: "Killed at the battle of Nihawand in 21 AH, on a Friday (Usd al-ghaba vol. 4 p. 567)", sources: [source/usd-ghaba] }
   - {confidence: low, note: Only the record-level region (arabia) is attested; broad-region edge flagged for review., sources: [source/kamil-ibn-al-athir], target: place/jazirat-al-arab, type: lived_in}
 external_ids: {wikidata: Q3299880}
 names:

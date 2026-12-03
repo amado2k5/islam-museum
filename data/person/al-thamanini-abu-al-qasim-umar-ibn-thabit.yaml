@@ -8,7 +8,7 @@ names:
 gender: male
 roles: [scholar, writer]
 traditions: [sunni]
-died: { edtf: "1051", hijri: "0442", calendar: julian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
+died: { edtf: "1051-03~", hijri: "0442-11", calendar: julian, precision: month, status: tradition, derived: true, note: "توفي في ذي القعدة سنة 442 {cite:wafayat-ayan vol. 3 p. 444}؛ المقابل الميلادي مشتق", sources: [source/wafayat-ayan, source/mawsuat-a3lam-ulama-adaba] }
 summary:
   ar: "نحوي وأديب ضرير من أهل ثمانين، بلدة في جزيرة ابن عمر بأرض الموصل، وتوفي سنة 442هـ ⁦(1051م)⁩."
   en: "Blind grammarian and man of letters from Thamanin, a small town in the Jazirat Ibn Umar area near Mosul; died 442 AH (1051 CE)."
@@ -24,8 +24,9 @@ regions: [levant-iraq]
 story_roles:
   - { role: scholar, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
 relations:
+  - { type: lived_in, target: place/baghdad, note: "Taught grammar at al-Karkh in Baghdad, a rival of Abu al-Qasim ibn Burhan (Wafayat al-A'yan vol. 3 pp. 443-444)", sources: [source/wafayat-ayan] }
   - { type: lived_in, target: place/jazirat-ibn-umar, note: "From Thamanin in the Jazirat Ibn Umar area near Mosul per the record.", sources: [source/mawsuat-a3lam-ulama-adaba], confidence: low }
-sources: [source/mawsuat-a3lam-ulama-adaba]
+sources: [source/mawsuat-a3lam-ulama-adaba, source/wafayat-ayan]
 status:
   review: published
   completeness: 3
