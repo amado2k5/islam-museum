@@ -2,7 +2,8 @@
 id: person/muhammad-abu-al-suud-al-hanafi
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/muhammad-abu-al-suud-al-hanafi.md}
 ---
-## Summary
-Muhammad Abu al-Su'ud ibn al-Sayyid Ali, a Hanafi jurist. His works include Fath Allah al-Mu'in, a commentary on the Kanz al-Daqa'iq of Mulla Miskin, a treatise on the marvels of saints, and a gloss on Mulla Miskin's commentary. The book says he was alive in 1155 H. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13366}
+## Ringkasan
+Muhammad Abu al-Saud ibn al-Sayyid Ali, seorang ahli hukum Hanafi. Di antara karyanya adalah Fathallah al-Mu'in tentang penjelasan Kanz al-Daqa'iq oleh ulama Manla Miskin, sebuah risalah tentang mukjizat para santo, dan catatan pinggirnya tentang komentar Manla Miskin. (Ia masih hidup pada tahun 1155 H). {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13366}

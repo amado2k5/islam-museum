@@ -2,17 +2,18 @@
 id: person/muhammad-i-andalusi
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/muhammad-i-andalusi.md}
 ---
 
 ## Overview
-Muhammad I, the sixth of the Umayyad amirs in Córdoba, who ruled from 238 to 273 AH. He was born around 207 AH and died in Safar 273 AH, after thirty-five years of his amirate. {cite:nafh-tib-maqqari p.386-388}
+Muhammad I adalah pangeran Umayyah keenam di Córdoba, yang memerintah dari tahun 238 hingga 273 H. Ia lahir sekitar tahun 207 H dan meninggal di Safar 273 H, tiga puluh lima tahun setelah pemerintahannya. {cite:nafh-tib-maqqari p.386-388}
 
-## Campaigns
-The rebellious people of Toledo sought help from the kings of Galicia and the Basques, and he met them at the valley of Saliṭa, where he had laid an ambush for them, and defeated them. The number of the dead reached twenty thousand, of the people of Toledo and their allies. {cite:nafh-tib-maqqari p.386}
+## Kampanye
+Orang-orang pemberontak Toledo mencari bantuan dari raja-raja Galicia dan Tanah Basque, bertemu mereka di Lembah Satala, di mana mereka memasang penyergapan dan mengalahkan mereka. Jumlah korban mencapai dua puluh ribu, di antara rakyat Toledo dan sekutunya. {cite:nafh-tib-maqqari p.386}
 
-In 245 AH Magian ships appeared, and his ships met them, fought them and took two of them as booty. {cite:nafh-tib-maqqari p.387}
+Pada tahun 245 H, kapal-kapal Majus muncul, bertemu dengan kapal-kapalnya, bertempur melawan mereka, dan mengambil dua kapal sebagai rampasan. {cite:nafh-tib-maqqari p.387}
 
-In 247 AH he sent a raid to the regions of Pamplona, and took captive Fortun, son of its lord, who remained a captive in Córdoba for twenty years. In his days Merida was laid waste and demolished. {cite:nafh-tib-maqqari p.387}
+Pada tahun 247 H, ia mengirim serangan ke wilayah Pamplona dan menangkap Fortun, putra tuannya, yang tetap menjadi tawanan di Córdoba selama dua puluh tahun. Selama masa kehidupannya, Mérida dihancurkan dan dihancurkan. {cite:nafh-tib-maqqari p.387}
 
-The Gregorian dates in the data are derived approximately from the Hijri dates.
+Tanggal Gregorian dalam data secara kasar berasal dari tanggal Hijriah.

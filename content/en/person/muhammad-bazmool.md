@@ -2,32 +2,33 @@
 id: person/muhammad-bazmool
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/muhammad-bazmool.md}
 ---
-## Summary
-Muhammad ibn Umar ibn Salim Bazmool is a Saudi scholar born in Makkah. He is a professor in the Department of the Book and the Sunna at the College of Da'wa and Usul al-Din, Umm al-Qura University, and his specialisation is the sciences of the Qur'an and of Hadith. {cite:shamela-muhammad-bazmool} {cite:almrj3-muhammad-bazmool}
+## Ringkasan
+Muhammad bin Omar bin Salim Bazmoul adalah seorang ulama Saudi yang lahir di Mekah. Ia adalah profesor di Departemen Al-Qur'an dan Sunnah di College of Da'wah dan Dasar-dasar Agama di Universitas um Al-Qura, dengan spesialisasi dalam ilmu Al-Qur'an dan Hadis serta ilmu-ilmunya. {cite:shamela-muhammad-bazmool} {cite:almrj3-muhammad-bazmool}
 
-No source consulted publishes a birth date for him; the Al-Mrj3 biography states that his birth date is unspecified and that he is in his sixties, so no birth date is recorded here. {cite:almrj3-muhammad-bazmool}
+Sumber yang tersedia tidak mempublikasikan tanggal lahirnya; terjemahannya di situs referensi menyatakan bahwa tanggal lahirnya tidak disebutkan dan ia berusia enam puluhan, sehingga tidak ada tanggal lahir yang tercatat di sini. {cite:almrj3-muhammad-bazmool}
 
 ## Career
-Bazmool took his undergraduate and postgraduate degrees at Umm al-Qura University; his master's thesis treated the mudtarib hadith, and his doctorate was a takhrij (source-tracing) of the hadiths in al-Tabarani's Al-Mu'jam al-Awsat. {cite:shamela-muhammad-bazmool} {cite:almrj3-muhammad-bazmool}
+Bazmoul memperoleh gelar universitas dan pascasarjana dari Universitas um Al-Qura, dan tesis magisternya adalah Hadis Terganggu, serta tesis doktoralnya tentang pengesahan hadis Al-Mu'jam Al-Awsat oleh Al-Tabarani. {cite:shamela-muhammad-bazmool} {cite:almrj3-muhammad-bazmool}
 
-At Umm al-Qura he held academic and administrative posts: acting head of the Department of Qira'at, acting vice-dean of the College of Da'wa and Usul al-Din for academic affairs, and director of the Centre for the Revival of Islamic Heritage, before settling as professor in the Department of the Book and the Sunna. {cite:shamela-muhammad-bazmool}
+Ia memegang posisi akademik dan administratif di Universitas um Al-Qura: ia menjabat sebagai Wakil Dekan Departemen Pembacaan Al-Qur'an, Wakil Dekan Fakultas Da'wah dan Dasar-dasar Agama untuk Urusan Pendidikan, serta Direktur Pusat Kebangkitan Warisan Islam, sebelum menetap sebagai profesor di Departemen Al-Qur'an dan Sunnah. {cite:shamela-muhammad-bazmool}
 
-He travels outside the Kingdom on dawah tours, giving lessons and lectures in centres and mosques. {cite:almrj3-muhammad-bazmool}
+Ia melakukan perjalanan misi ke luar Kerajaan, memberikan pelajaran dan kuliah di pusat-pusat dan masjid. {cite:almrj3-muhammad-bazmool}
 
-In the Hajj season of 1443 AH (2022) the Grand Mufti of the Kingdom commissioned him, among a number of scholars, to answer pilgrims' questions, in his capacity as ifta commissioner for the Makkah Region. {cite:sanews-muhammad-bazmool}
+Selama musim Haji tahun 1443 H (2022 M), Mufti Agung Kerajaan bersama beberapa sheikh menugaskannya untuk menanggapi pertanyaan para peziarah, dalam kapasitasnya sebagai Komisaris Fatwa di wilayah Makkah. {cite:sanews-muhammad-bazmool}
 
-## Works
-His books published and listed on his author page at Al-Daleel Online include "Akhlaq al-Tabib al-Muslim" (The Ethics of the Muslim Physician), "Ithaf al-Anam bi-Sharh al-Sunna wa-Ahkamiha Tamaman", "Is'af al-Hayran bi-Fihris Ma'ani al-Qur'an", "Laysa min Usul al-Fiqh", "Laysa min Manhaj al-Salaf", "Al-Amn Mas'uliyyat al-Jami'" and "Al-Yusr wa'l-Samaha fi'l-Islam". {cite:aldaleelonline-muhammad-bazmool}
+## Karya
+Di antara karya-karyanya yang diterbitkan dan terdaftar di halaman penulisnya di situs web Al-Daleel Online adalah: "Etika Dokter Muslim," "Ithaf al-Anam bi Sharh al-Sunnah wa Ahkamha al-Katmal," "Is'af al-Confeir bi Fihris Ma'ani al-Qur'an," "Ini Bukan Berasal dari Prinsip Firisprudensi," "Bukan dari Metodologi Salaf," "Keamanan adalah Tanggung Jawab Semua Orang," dan "Kemudahan dan Toleransi dalam Islam." {cite:aldaleelonline-muhammad-bazmool}
 
-His lessons and lectures circulate in audio and video on dawah channels and platforms, and his Twitter account, which he joined in December 2012, had more than 37,000 followers according to the Al-Mrj3 biography published in January 2025 — platform figures recorded with their date. {cite:almrj3-muhammad-bazmool}
+Pelajaran serta kuliah audio dan videonya dipublikasikan di saluran dan platform Da'wah. Ia memiliki akun Twitter yang ia gabungkan pada Desember 2012, dan pengikutnya telah melebihi 37.000 menurut terjemahan referensi yang diterbitkan pada Januari 2025, yang merupakan nomor platform dengan tanggal tertentu. {cite:almrj3-muhammad-bazmool}
 
-## Positions and criticism
-This section sets out what the sources report; it is not a verdict by the museum.
+## Posisi dan Kritik
+Bagian ini sebaiknya dibaca sebagai presentasi tentang apa yang disampaikan sumber-sumber, bukan sebagai penilaian dari museum.
 
-The Arabic sources present him as a scholar of Qur'an and Hadith sciences occupied with university teaching, ifta and dawah, and his books and articles turn on the Sunna and its rulings, legal theory and professional ethics. {cite:aldaleelonline-muhammad-bazmool} {cite:almrj3-muhammad-bazmool} No independent critical coverage of him was found in the sources consulted, and the museum records only what the registered sources establish. {cite:almrj3-muhammad-bazmool}
+Sumber Arab menggambarkan dia sebagai ulama ilmu Al-Qur'an dan Hadis yang terlibat dalam pengajaran universitas, mengeluarkan fatwa, dan mengajarkan studi agama. Buku dan artikelnya berputar pada Sunnah dan keputusannya, prinsip firisprudensi, serta etiket profesi. {cite:aldaleelonline-muhammad-bazmool} {cite:almrj3-muhammad-bazmool} Sumber konsultasi tidak dapat menemukan liputan kritis independen tentang hal ini, sehingga museum membatasi diri pada penyajian apa yang dikonfirmasi oleh sumber yang direkam. {cite:almrj3-muhammad-bazmool}
 
-## References
-- His CV on his author page at Al-Maktaba al-Shamela; his biography at Al-Mrj3 (January 2025); his author page at Al-Daleel Online; and the Saudi News report on the Hajj 1443 AH ifta commissions (30 June 2022); all checked 25 October 2026.
-- The sources are defined in `data/source/`.
+## Referensi
+- CV-nya di halaman penulis di Perpustakaan Komprehensif, biografinya di situs Marja' (Januari 2025), halaman penulis di Al-Daleel Online, dan berita dari 'Saudi News' tentang kewajiban fatwa untuk Haji 1443 AH (30 Juni 2022); semuanya diperiksa pada 25 Oktober 2026.
+- Sumber didefinisikan dalam `data/source/`.

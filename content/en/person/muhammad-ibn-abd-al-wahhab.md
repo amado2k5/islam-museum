@@ -2,21 +2,24 @@
 id: person/muhammad-ibn-abd-al-wahhab
 lang: en
 source_lang: ar
-translators: ["Claude Code (OCR-harvest worker K), claude-opus-5-5, translation from the Arabic, run ocr-harvest-2026-11-04"]
-status: { review: published }
-provenance: { generated_by: "Claude Code (OCR-harvest worker K)", model: claude-opus-5-5, run: ocr-harvest-2026-11-04, source: "Kitab al-Tawhid, Imam Muhammad ibn Saud Islamic University edition: title page; printed pp. 5–9, 51–52, 153–157" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/muhammad-ibn-abd-al-wahhab.md}
 ---
-## Summary
-Muhammad ibn 'Abd al-Wahhab ibn Sulayman al-Tamimi was a scholar of the twelfth Islamic century; the title page of the Imam Muhammad ibn Saud Islamic University edition of his book dates him 1115–1206 AH. {cite:kitab-al-tawhid-ibn-abd-al-wahhab-imam-university} His best-known book is [[work/kitab-al-tawhid-ibn-abd-al-wahhab|Kitab al-Tawhid alladhi huwa Haqq Allah 'ala al-'Abid]], on the oneness of worship and what contradicts it, [[concept/shirk|shirk]] greater and lesser. {cite:kitab-al-tawhid-ibn-abd-al-wahhab-imam-university p. 7-9} {cite:kitab-al-tawhid-ibn-abd-al-wahhab-imam-university p. 153-157}
+## Ringkasan
+Muhammad bin Abdul Wahhab bin Suleiman Al-Tamimi, seorang ulama dari abad kedua belas H, bertanggal pada halaman judul buletin Imam Muhammad bin Saud Islamic University dari bukunya antara tahun 1115 dan 1206 H. {cite:kitab-al-tawhid-ibn-abd-al-wahhab-imam-university} Buku-buku terkenalnya [[work/kitab-al-tawhid-ibn-abd-al-wahhab|"Kitab Monoteisme, yang merupakan hak Allah atas hamba-hamba-Nya."]], dalam monoteisme ibadah dan apa yang bertentangan dengannya [[concept/shirk|Kemitraan]] Yang terbesar dan yang terkecil. {cite:kitab-al-tawhid-ibn-abd-al-wahhab-imam-university p. 7-9} {cite:kitab-al-tawhid-ibn-abd-al-wahhab-imam-university p. 153-157}
 
-## His book on tawhid
-In sixty-six chapters he brings verses, reports and sayings of the early generations without chains and draws numbered points from them. The topics are amulets and incantations, seeking blessing, sacrifice, vows and calling for help on other than God, intercession, excess regarding the righteous and their graves, sorcery, soothsaying, omens and astrology, ostentation, forms of speech, decree, image-making and oaths. {cite:kitab-al-tawhid-ibn-abd-al-wahhab-imam-university p. 153-157} In it he quotes [[person/ibn-taymiyya|Ibn Taymiyya]], calling him by his kunya "Abu al-'Abbas". {cite:kitab-al-tawhid-ibn-abd-al-wahhab-imam-university p. 51-52}
+## Bukunya tentang Monoteisme
+Ia menyajikan ayat, hadis, dan laporan tanpa rantai transmisi dalam enam puluh enam bab, mengambil edisi bernomor dari mereka. Ia membahas jimat, ruqyah, berkat, pengorbanan, janji, mencari pertolongan dari orang lain selain Allah, perantaraan, ekstremisme di orang benar dan kubur mereka, sihir, ramalan, takhayul, astrologi, kemunafikan, kata-kata, takdir, gambaran, dan sumpah. {cite:kitab-al-tawhid-ibn-abd-al-wahhab-imam-university p. 153-157} Dan dikutip dari [[person/ibn-taymiyya|Ibn Taymiyyah]], dan ia memanggilnya dengan kunya 'Abu al-Abbas'. {cite:kitab-al-tawhid-ibn-abd-al-wahhab-imam-university p. 51-52}
 
-## How the edition of his works presents him
-The title page calls him "Shaykh al-Islam", and the foreword by the university's director, 'Abd Allah ibn 'Abd al-Muhsin al-Turki, calls him "Shaykh al-Islam and renewer of the call". {cite:kitab-al-tawhid-ibn-abd-al-wahhab-imam-university} {cite:kitab-al-tawhid-ibn-abd-al-wahhab-imam-university p. 6} The foreword says the university held a large symposium on his call. It gathered his printed and manuscript works and letters from libraries and from members of his family, formed a committee to revise them, and then re-edited and reprinted them at the expense of Prince Sultan ibn 'Abd al-'Aziz. {cite:kitab-al-tawhid-ibn-abd-al-wahhab-imam-university p. 5-6} These are the publisher's descriptions, not the museum's judgement.
+## Bagaimana publikasinya menampilkan dirinya
+Halaman judul menggambarkannya sebagai "Sheikh al-Islam," dan pengantar oleh presiden universitas, Abdullah bin Abdulmohsen Al-Turki, menggambarkannya sebagai "Sheikh Islam dan pembaharu seruan." {cite:kitab-al-tawhid-ibn-abd-al-wahhab-imam-university} {cite:kitab-al-tawhid-ibn-abd-al-wahhab-imam-university p. 6} Pendahuluan menyebutkan bahwa universitas mengadakan seminar ilmiah yang luas tentang panggilannya, mengumpulkan karya cetak dan manuskrip serta surat-surat dari perpustakaan dan anggota keluarga, membentuk komite untuk meninjaunya, lalu menyunting ulang dan mencetaknya dengan biaya Pangeran Sultan bin Abdulaziz. {cite:kitab-al-tawhid-ibn-abd-al-wahhab-imam-university p. 5-6} Ini adalah deskripsi penerbit, bukan putusan museum.
 
-## Not yet written here
-His notices in the biographical and historical literature have not yet been read on the page. His birthplace, upbringing, travels and teachers, his ties with the rulers of his time, and what has been written for and against his call all need sources, which will be given here with each view attributed to its holders.
+## Apa yang belum ditulis di sini
+Biografinya belum pernah dibaca di halaman buku biografi dan sejarah; kelahiran, masa kecil, perjalanan, dan gurunya, hubungannya dengan para pangeran pada zamannya, serta dukungan dan kritik yang ditulis tentang panggilannya memerlukan sumber di sini untuk menyebutkan pernyataan yang dikaitkan dengan penulisnya.
 
 ## Works in the OpenITI corpus
-The OpenITI corpus holds 39 works under the author identifier 1206IbnCabdWahhab, among them: Adab Mashy Ila Salat; Ahadith Fi Fitan. {cite:openiti-corpus 1206IbnCabdWahhab}
+Blog OpenITI dari penulis ini di bawah ID 1206IbnCabdWahhab menyimpan 39 karya, termasuk: Etiket Berjalan menuju Doa, Hadis tentang Kesusahan dan Insiden. {cite:openiti-corpus 1206IbnCabdWahhab}
+
+## In the Encyclopedia of Islamic Content
+Kartu tersebut menyebutkan bahwa ia adalah Muhammad bin Abdul Wahhab al-Tamimi al-Najdi, lahir pada tahun 1115 H, dan menggambarkannya sebagai pemimpin kebangkitan agama reformis modern di Semenanjung Arab. Ia tumbuh besar di Al-Uyaynah, melakukan perjalanan ke Hijaz, tinggal di Madinah, mengunjungi Levant, memasuki Basra, dan dirugikan di sana. Kemudian ia pergi ke Diriyah pada tahun 1157 H, di mana penguasanya Muhammad bin Saud menyambutnya, menerima undangannya, dan mendukungnya. Ini adalah deskripsi kartu tersebut, bukan putusan museum. {cite:islamenc 108/10393}.

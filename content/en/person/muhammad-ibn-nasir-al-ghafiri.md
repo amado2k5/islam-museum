@@ -2,13 +2,14 @@
 id: person/muhammad-ibn-nasir-al-ghafiri
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/muhammad-ibn-nasir-al-ghafiri.md}
 ---
 ## Overview
-Muhammad ibn Nasir ibn Amir ibn Ramtha ibn Khamis al-Ghafiri was one of the imams of Oman. Al-Zirikli describes him as brave, of strong tribal following, and obeyed by his people both before and after his imamate. He gives his death as 1140 AH, 1727 CE, and no year of birth {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 121}.
+Muhammad bin Nasser bin Amir bin Ramtha bin Khamis Al-Ghafuri adalah salah satu Imam Oman. Al-Zarkali menggambarkannya sebagai seorang yang berani, memiliki pengikut suku yang kuat, dan taat kepada rakyatnya sebelum dan sesudah imamnya. Ia menyebutkan kematiannya pada tahun 1140 H, 1727 M, tanpa mengetahui tahun kelahirannya {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 121}.
 
 ## Life
-He fought many engagements in the days of the imamate of Ya'rub ibn Bil'arab and others. Agreement on his own imamate was reached at Nizwa in 1137 AH; he then threw himself into the task and fought rebels and opponents, nomad and settled alike, and came close to securing the whole Omani realm {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 121}.
+Ia bertempur dalam banyak pertempuran pada masa Ya'rub ibn Balarbi dan lainnya. Kesepakatan dicapai mengenai imamate pada tahun 1137 H. Ia kemudian tenggelam dalam misi dan melawan pemberontak serta lawan, baik nomaden maupun pemukim, dan hampir mengamankan seluruh kerajaan Oman {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 121}.
 
 ## Death
-Al-Zirikli says that a bullet struck him in one of the battles at Sohar and that he died of it {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 121}.
+Al-Zarqali mengatakan bahwa sebuah peluru mengenai salah satu pertempuran di Sohar dan ia tewas di dalamnya {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 121}.

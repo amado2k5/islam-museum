@@ -2,12 +2,15 @@
 id: person/muhammad-ibn-salih-al-uthaymin
 lang: en
 source_lang: ar
-translators: ["Claude Code (OCR-harvest worker K), claude-opus-5-5, translation from the Arabic, run ocr-harvest-2026-11-04"]
-status: { review: published }
-provenance: { generated_by: "Claude Code (OCR-harvest worker K)", model: claude-opus-5-5, run: ocr-harvest-2026-11-04, source: "al-Diya' al-Lami', Dar al-Thurayya 2019, part 1 printed pp. 5, 8; earlier card from Sharh Riyad al-Salihin vol. 5 cover" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/muhammad-ibn-salih-al-uthaymin.md}
 ---
-## Summary
-Shaykh Muhammad ibn Salih al-'Uthaymin was a Saudi scholar whose works include [[work/sharh-riyad-al-salihin-uthaymin|Sharh Riyad al-Salihin]]; the charitable Foundation that bears his name is based in 'Unayza. {cite:uthaymin-sharh-riyad-vol5 p. 1} Among his books is [[work/al-diya-al-lami|al-Diya' al-Lami' min al-Khutab al-Jawami']], his Friday, festival and rain-prayer sermons. {cite:al-diya-al-lami-uthaymin-thurayya-2019 p. 5}
+## Ringkasan
+Sheikh Mohammed bin Saleh Al-Uthaymeen adalah seorang cendekiawan Saudi yang karya-karyanya meliputi [[work/sharh-riyad-al-salihin-uthaymin|Bulan Riyadh bagi orang-orang benar]]; Yayasan amal yang menggunakan namanya berkantor pusat di 'Anida'. {cite:uthaymin-sharh-riyad-vol5 p. 1} Di antara bukunya: [[work/al-diya-al-lami|Cahaya Lamitik dari Kebaikan Guam]], khotbah Jumatnya, festival, dan doa hujan. {cite:al-diya-al-lami-uthaymin-thurayya-2019 p. 5}
 
-## Preacher of the mosque of 'Unayza
-In the preface to [[work/al-diya-al-lami|al-Diya' al-Lami' min al-Khutab al-Jawami']] he says that his teacher [[person/abd-al-rahman-ibn-nasir-al-sadi|'Abd al-Rahman ibn Nasir al-Sa'di]] was preacher in the Great Mosque of 'Unayza until his death in Jumada al-Akhira 1376 AH, and that he succeeded him in that office. {cite:al-diya-al-lami-uthaymin-thurayya-2019 p. 8} His Foundation states that he preached there from 1376 to 1421 AH and that he published a number of his sermons in this book in 1392 AH. {cite:al-diya-al-lami-uthaymin-thurayya-2019 p. 5}
+## Pengkhotbah Masjid Al-Aina
+Dalam pengantar [[work/al-diya-al-lami|Cahaya Lamitik dari Kebaikan Guam]] Dia bilang gurunya [[person/abd-al-rahman-ibn-nasir-al-sadi|Abdulrahman bin Nasser Al-Saadi]] Ia menjadi pengkhotbah di Masjid Agung di Al-'Aina hingga wafat pada Jumat terakhir tahun 1376 H, menggantikannya dalam posisi ini. {cite:al-diya-al-lami-uthaymin-thurayya-2019 p. 8} Institusinya menyebutkan bahwa ia berkhotbah di sana dari tahun 1376 hingga 1421 H dan menerbitkan beberapa khotbahnya dalam buku ini pada tahun 1392 H. {cite:al-diya-al-lami-uthaymin-thurayya-2019 p. 5}
+
+## In the Encyclopedia of Islamic Content
+Kartu tersebut mengidentifikasinya sebagai Muhammad bin Salih al-Uthaymeen al-Wuhaibi al-Tamimi, lahir pada tahun 1347 H, seorang ahli hukum, ahli tafsir, anggota Dewan Ulama Senior, kepala Departemen Kredo di cabang universitas di Qassim, dan dosen di Dua Masjid Suci. Di antara karya-karyanya adalah Al-Sharh al-Mumti' 'ala Zad al-Mustaqni', Fath Dhu al-Jalal, Al-Ikram bi Sharh Bulugh al-Maram, dan Sharh Riyadh al-Salihin. {cite:islamenc 108/10426}.

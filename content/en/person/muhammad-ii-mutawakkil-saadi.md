@@ -2,13 +2,14 @@
 id: person/muhammad-ii-mutawakkil-saadi
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/muhammad-ii-mutawakkil-saadi.md}
 ---
-## Summary
-Son of Abdallah al-Ghalib; the last challenger of his uncle Abd al-Malik for the throne {cite:dawlat-uthmaniyya-salabi p. 258-265}.
+## Ringkasan
+Ibn Abdullah al-Ghalib; saingan terakhir pamannya Abd al-Malik untuk tahta {cite:dawlat-uthmaniyya-salabi p. 258-265}.
 
-## The Christian dependence
-Continuing his father's pro-Christian policy he signed a trade treaty with England, then pledged Morocco's entire coast to [[person/sebastian-i-portugal|Sebastian]] for his uncle's expulsion; he stayed four months in Ceuta and joined the invasion with a few hundred men {cite:dawlat-uthmaniyya-salabi p. 258-260}.
+## Ketergantungan Kristen
+Melanjutkan kebijakan pro-Kristen ayahnya, ia menandatangani perjanjian dagang dengan Inggris, lalu mengjanjikan seluruh pantai Maroko [[person/sebastian-i-portugal|Sebastian]] Untuk mengusir pamannya, ia tinggal empat bulan di Ceuta dan bergabung dalam invasi bersama beberapa ratus orang {cite:dawlat-uthmaniyya-salabi p. 258-260}.
 
-## The ulema's answer and the end
-He wrote rallying Morocco's people to the Christians; the ulema's reply exposed his enlisting infidels against Muslims. He drowned in the Wadi al-Makhazin river on the day of battle {cite:dawlat-uthmaniyya-salabi p. 261-265}.
+## Jawaban Para Sarjana dan Akhir
+Ia menulis bahwa rakyat Maroko menggalang kembali ke Kristen; tanggapan para sarjana mengungkapkan bahwa ia merekrut kafir melawan Muslim. Tenggelam di Sungai Wadi Al-Makhazin pada hari pertempuran {cite:dawlat-uthmaniyya-salabi p. 261-265}.

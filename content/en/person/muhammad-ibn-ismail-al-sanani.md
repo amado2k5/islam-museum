@@ -2,25 +2,29 @@
 id: person/muhammad-ibn-ismail-al-sanani
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/muhammad-ibn-ismail-al-sanani.md}
 ---
-## Overview
-Muhammad ibn Ismail ibn Salah al-Kahlani then al-San'ani, Abu Ibrahim, known as al-Amir, a mujtahid titled al-Mu'ayyad billah. He studied with Zayd ibn Muhammad ibn al-Hasan, Salah ibn al-Husayn al-Akhfash, Abd Allah ibn Ali al-Wazir and others, and wrote Subul al-Salam, a commentary on Bulugh al-Maram. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3134}
+## Ringkasan
+Muhammad ibn Ismail ibn Salah al-Kahlani, yang saat itu al-San'ani, Abu Ibrahim, dikenal sebagai Pangeran, adalah seorang mujtahid yang dikenal sebagai 'Al-Mu'ayyad Billah.' Ia belajar di bawah bimbingan Zayd ibn Muhammad ibn al-Hasan, Salah ibn al-Husayn al-Akhfash, Abdullah ibn Ali al-Wazir, dan lainnya, serta menulis 'Sabil al-Salam' sebagai komentar atas 'Bulugh al-Maram'. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3134}
 
-## Dates
-The entry heading gives 1182 AH as the death year and 1099 AH as the birth year, as printed; these are not yet checked against a second source. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3134}
+## Sejarah
+Judul biografi dalam buku ini menyebutkan tahun kematian 1182 AH dan tahun kelahiran 1099 AH, dan ditulis sesuai dengan yang tercantum dalam buku dan belum pernah diulas. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3134}
 
-## From the biography by the editor of Subul al-Salam
-Muhammad Subhi Hallaq gives a life of al-San'ani in his introduction to [[work/subul-al-salam|Subul al-Salam]]: {cite:subul-salam-hallaq-ibn-al-jawzi-v1 p. 21}
-- **Lineage and birth:** he traces his descent to al-Hasan b. 'Ali b. Abi Talib and says the family is known as the Amir family. He was born at Kahlan — hence "al-Kahlani" — on the eve of Friday in mid-Jumada al-Akhira 1099 AH. {cite:subul-salam-hallaq-ibn-al-jawzi-v1 p. 21-22}
-- **Upbringing:** he quotes al-Shawkani that his father moved the family to [[place/sanaa|San'a]] in 1107 AH, when he was eight, and he grew up there. {cite:subul-salam-hallaq-ibn-al-jawzi-v1 p. 22}
-- **Teachers:** al-Shawkani names four in San'a — Zayd b. Muhammad b. al-Hasan, Salah b. al-Husayn al-Akhfash, 'Abd Allah b. 'Ali al-Wazir and the judge 'Ali b. Muhammad al-'Ansi; others add Hashim b. Yahya al-Shami and 'Abd al-Khaliq b. al-Zayn al-Zajaji, the Hanafi of Zabid; he travelled to Mecca and Medina and met 'Abd al-Rahman b. Abi al-Ghayth, preacher of the Prophet's Mosque, Tahir b. Ibrahim al-Kurdi and Muhammad b. 'Abd al-Hadi al-Sindi, and among his teachers in the two sanctuaries was Salim b. 'Abd Allah al-Basri. {cite:subul-salam-hallaq-ibn-al-jawzi-v1 p. 22-23}
-- **Students:** among them 'Abd al-Qadir b. Ahmad, the judge Ahmad b. Muhammad Qatin, Ahmad b. Salih b. Abi al-Rijal, and his sons Ibrahim, 'Abd Allah and al-Qasim. {cite:subul-salam-hallaq-ibn-al-jawzi-v1 p. 23-25}
-- **Al-Shawkani's praise:** "the great imam, the absolute mujtahid, author of the works"; he excelled in all the sciences, held sole leadership in learning in San'a, openly practised ijtihad, acted on the evidence and turned people away from taqlid — "one of the imams who renewed the landmarks of the religion". {cite:subul-salam-hallaq-ibn-al-jawzi-v1 p. 25-26}
-- **Death:** he died in San'a on Tuesday 3 Sha'ban 1182 AH and was buried west of the minaret of the Madrasa mosque in upper San'a, aged eighty-three. {cite:subul-salam-hallaq-ibn-al-jawzi-v1 p. 26}
+## Dari terjemahan editor 'Sabil al-Salam'
+Mohammed Subhi Hallak menerjemahkan untuk Sanaani dalam pengantar [[work/subul-al-salam|Jalan Perdamaian]]: {cite:subul-salam-hallaq-ibn-al-jawzi-v1 p. 21}
+- **Garis Keturunan dan Kelahiran:** Ia menelusuri garis keturunannya hingga al-Hasan ibn Ali ibn Abi Talib, dan disebutkan bahwa keluarganya disebut keluarga Al-Amir. Ia lahir di Kahlan, yang dikaitkan dengan al-Kahlani, pada malam Jumat, pertengahan Jumada al-Akhirah, tahun 1099 H. {cite:subul-salam-hallaq-ibn-al-jawzi-v1 p. 21-22}
+- **Awal:** Diceritakan dari Al-Shawkani bahwa ayahnya pindah bersama keluarganya ke [[place/sanaa|Sana'a]] Pada tahun 1107 H, pada usia delapan tahun, ia tumbuh besar di sana. {cite:subul-salam-hallaq-ibn-al-jawzi-v1 p. 22}
+- **Guru-gurunya:** Al-Shawkani menyebutkan empat di antara mereka di Sana'a: Zayd ibn Muhammad ibn al-Hasan, Salah ibn al-Husayn al-Akhfash, Abdullah ibn Ali al-Wazir, dan Hakim Ali ibn Muhammad al-Ansi. Yang lain menyebutkan bahwa ia belajar di bawah bimbingan Hashim ibn Yahya al-Shami dan Abd al-Khaliq ibn al-Zayn al-Zajjaji al-Hanafi al-Zubaidi. Ia melakukan perjalanan ke Mekah dan Madinah dan bertemu Abd al-Rahman ibn Abi al-Ghaith, pengkhotbah Masjid Nabi, Tahir ibn Ibrahim al-Kurdi, Muhammad ibn Abd al-Hadi al-Sindi, dan di antara gurunya di Dua Masjid Suci adalah Salim ibn Abdullah al-Basri. {cite:subul-salam-hallaq-ibn-al-jawzi-v1 p. 22-23}
+- **Murid-muridnya:** Di antara mereka adalah Abdul Qadir bin Ahmad, Hakim Ahmad bin Muhammad Qatin, Ahmad bin Salih bin Abi Al-Rijal, dan putra-putranya Ibrahim, Abdullah, dan Al-Qasim. {cite:subul-salam-hallaq-ibn-al-jawzi-v1 p. 23-25}
+- **Thana' Al-Shawkani:** Ia menggambarkannya sebagai 'imam agung, mujtahid mutlak, penulis karya,' dan bahwa ia unggul dalam semua ilmu, memimpin bidang pengetahuan di Sana'a, dikenal dengan ijtihad-nya, bertindak dengan bukti, menolak peniruan, dan dianggap 'salah satu imam yang memperbarui tonggak agama.' {cite:subul-salam-hallaq-ibn-al-jawzi-v1 p. 25-26}
+- **Kematian:** Ia meninggal di Sana'a pada hari Selasa, tanggal tiga Sha'ban, 1182 H, dan dimakamkan di sebelah barat menara masjid Madrasa di Sana'a Atas pada usia delapan puluh tiga tahun. {cite:subul-salam-hallaq-ibn-al-jawzi-v1 p. 26}
 
-## His stance on taqlid (his opinion)
-- **Al-San'ani's view (opinion):** in verses the editor quotes, al-San'ani complains that one who follows the evidence is attacked from both sides — accused of nasb by the Rafida and of rafd by the Nawasib — his only fault being that he follows God's word and the Prophet's; he says the four imams are beyond doubt in merit, but their words are not evidence, and they themselves said their views should be rejected when they contradict the text. {cite:subul-salam-hallaq-ibn-al-jawzi-v1 p. 28-29}
-- **Al-San'ani's view (opinion):** in *Minhat al-Ghaffar* he holds that adherence to a school is the origin of division among Muslims — the cause of separate prayers in the Sacred Mosque, of bloodshed and of Muslims declaring one another unbelievers — and that God made obedience in everything due to no specific person but His Messenger. {cite:subul-salam-hallaq-ibn-al-jawzi-v1 p. 29}
+## Posisinya tentang Imitasi (Pendapatnya)
+- **Opini (Opini) Al-San'ani:** Dalam ayat-ayat yang disampaikan oleh penyelidikan, Al-San'ani mengeluh bahwa siapa pun yang mengikuti bukti dituduh oleh kedua belah pihak: orang yang menolak menuduhnya menuduh dia menuduh secara menuduh, dan orang yang menuduh menuduhnya menolak. Dia hanya bersalah karena mengikuti firman Allah dan Nabi; dia mengatakan bahwa keempat Imam itu jelas berbudi luhur, tetapi kata-kata mereka bukanlah bukti, dan mereka secara eksplisit menyatakan bahwa pernyataan mereka harus ditolak jika bertentangan dengan teks. {cite:subul-salam-hallaq-ibn-al-jawzi-v1 p. 28-29}
+- **Opini (Opini) Al-San'ani:** Dalam 'Manhat al-Ghaffar,' ia percaya bahwa sektarianisme adalah asal mula perpecahan Muslim, dan menyebabkan perpecahan dalam shalat di Masjidil Suci, pertumpahan darah, serta Muslim yang saling menyatakan kafir, dan bahwa Allah tidak menuntut ketaatan kepada siapa pun dalam segala perintah-Nya kecuali Rasul-Nya. {cite:subul-salam-hallaq-ibn-al-jawzi-v1 p. 29}
 
-The editor gives a numbered list of his works, among them *Irshad al-Nuqqad ila Taysir al-Ijtihad*, *Isbal al-Matar bi-Sharh Nazm Nukhbat al-Fikar*, *Iqamat al-Dalil 'ala Da'f Adillat al-Takfir bi-al-Ta'wil*, *al-Insaf fi Haqiqat al-Awliya'* and *Iqaz al-Fikra li-Muraja'at al-Fitra*, which his son says was his first work. {cite:subul-salam-hallaq-ibn-al-jawzi-v1 p. 31-32}
+Editor tersebut mencantumkan karya-karyanya dalam bentuk angka, termasuk 'Irshad al-Naqqad ila Taysir al-Ijtihad,' 'Isbal al-Matar bi Sharh Nazm Nukhbat al-Fikr,' 'Establishing the Evidence for the Weakness of the Evidence for Takfir by Interpretation,' 'Al-Insaf fi Haqiqat al-Awliya,' dan 'Iwaq al-Fikr li Mara'at al-Fitra,' yang menurut putranya adalah karya pertamanya. {cite:subul-salam-hallaq-ibn-al-jawzi-v1 p. 31-32}
+
+## In the Encyclopedia of Islamic Content
+Kartu tersebut mengidentifikasinya sebagai Muhammad ibn Ismail ibn Salah ibn Muhammad, dikenal sebagai Ibn al-Amir al-San'ani, seorang ulama dan penulis dari Yaman. Ia lahir pada tahun 1099 dan meninggal pada tahun 1182. Ia menggabungkan ilmu rasional dan ilmu transmisi serta terlibat dalam pengajaran dan pengajaran. Karya-karyanya diperkirakan sekitar tiga ratus, di antaranya yang paling terkenal adalah 'Sabil al-Salam' Sharh Bulugh al-Maram. {cite:islamenc 108/10429}

@@ -2,27 +2,28 @@
 id: person/muhammad-ali-bogra
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/muhammad-ali-bogra.md}
 ---
 
-# Mohammad Ali Bogra
+# Mohamed Ali Bughra
 
-## Summary
+## Ringkasan
 
-Mohammad Ali Bogra (19 October 1909 – 23 January 1963) was a Pakistani politician and diplomat who served as the third prime minister of Pakistan from 1953 to 1955.{cite:wikipedia-muhammad-ali-bogra-en} Recalled from Washington to succeed Khawaja Nazimuddin, he is remembered for the Bogra formula, his constitutional proposal for sharing power between Pakistan's two wings, and for the One Unit policy that merged the western provinces.{cite:wikipedia-muhammad-ali-bogra-en}
+Muhammad Ali Bogra (19 Oktober 1909 – 23 Januari 1963) adalah seorang politikus dan diplomat Pakistan, Perdana Menteri ketiga Pakistan dari tahun 1953 hingga 1955.{cite:wikipedia-muhammad-ali-bogra-ar} Ia dipanggil dari Washington untuk menggantikan Khwaja Nazimuddin dan menjadi terkenal karena konstitusi "Formula Bogra" serta kebijakan terpadu yang menggabungkan wilayah sayap barat.{cite:wikipedia-muhammad-ali-bogra-en}
 
-## Early life and education
+## Masa kecil dan pendidikannya
 
-He was born on 19 October 1909 at Backergunge, now Barisal, into the aristocratic family known as the Nawabs of Dhanbari; his father Altaf Ali Chowdhury was a vice-president of the Muslim League's East Bengal faction, and his grandfather Nawab Ali Chowdhury was the first Bengali Muslim appointed a minister.{cite:wikipedia-muhammad-ali-bogra-en} He was educated at Presidency College of the University of Calcutta and entered politics on the Muslim League's platform, sitting in the Bengal cabinet of H. S. Suhrawardy in the 1940s.{cite:wikipedia-muhammad-ali-bogra-en}
+Ia lahir pada 19 Oktober 1909 di Bhakgang, yang kini menjadi Parisal, dalam keluarga aristokrat Nawab Dhanbari; ayahnya Altaf Ali Chowdhury adalah wakil kepala cabang Liga Muslim di Bengal Timur, dan kakeknya, Nawab Ali Chaudhary, adalah Muslim Bengali pertama yang diangkat sebagai menteri.{cite:wikipedia-muhammad-ali-bogra-en} Ia belajar di Presidency College di Universitas Calcutta dan terjun ke dunia politik dari platform Liga Muslim, melayani di bawah pemerintahan Hussain Shaheed Suhrawardy di Bengal pada tahun 1940-an.{cite:wikipedia-muhammad-ali-bogra-en}
 
-## Diplomatic and political career
+## Karier diplomatik dan politiknya
 
-After the independence of Pakistan in 1947 he joined the foreign service, serving as ambassador to Burma (1948), high commissioner to Canada (1949–1952) and twice as ambassador to the United States.{cite:wikipedia-muhammad-ali-bogra-en} In April 1953 Governor-General Ghulam Muhammad appointed him prime minister in place of Khawaja Nazimuddin, and he also became president of the Muslim League; his government was dismissed in 1955 and he stepped down in favour of his finance minister Chaudhry Muhammad Ali.{cite:wikipedia-muhammad-ali-bogra-en} He later served as ambassador to Japan (1959–1962) and as foreign minister in 1962–63.{cite:wikipedia-muhammad-ali-bogra-en} On his religion the sources are thin: the Urdu article's infobox gives Shia Islam, but no article text in any language names a school for him, and Wikidata gives Islam only.{cite:wikipedia-muhammad-ali-bogra-ur}{cite:wikidata-muhammad-ali-bogra}
+Setelah kemerdekaan Pakistan pada tahun 1947, ia bergabung dengan korps diplomatik dan menjabat sebagai duta besar untuk Burma (1948), komisaris tinggi untuk Kanada (1949–1952), dan duta besar untuk Amerika Serikat dua kali.{cite:wikipedia-muhammad-ali-bogra-en} Pada April 1953, Gubernur Jenderal Ghulam Muhammad mengangkatnya sebagai Perdana Menteri, menggantikan Khawaja Nazimuddin, dan ia juga menjadi kepala Liga Muslim; pemerintahannya diberhentikan pada tahun 1955, dan ia mengundurkan diri demi menteri keuangannya, Chaudhry Muhammad Ali.{cite:wikipedia-muhammad-ali-bogra-en} Kemudian ia menjabat sebagai duta besar untuk Jepang (1959–1962) dan sebagai menteri luar negeri dari 1962 hingga 1963.{cite:wikipedia-muhammad-ali-bogra-en} Adapun agamanya, sumbernya sangat terbatas: kotak info artikel Urdu menyebutkan "Syiah Islam," tetapi tidak menyebutkan teks dalam bahasa apa pun sebagai doktrinnya, dan Wikidata hanya menyediakan Islam.{cite:wikipedia-muhammad-ali-bogra-ur}{cite:wikidata-muhammad-ali-bogra}
 
-## Death
+## Kematiannya
 
-He died on 23 January 1963 at Dacca and was buried at the Nawab Palace in Bogra.{cite:wikipedia-muhammad-ali-bogra-en}{cite:wikidata-muhammad-ali-bogra}
+Ia meninggal pada 23 Januari 1963 di Dhaka dan dimakamkan di Istana Nawab di Bogra.{cite:wikipedia-muhammad-ali-bogra-en}{cite:wikidata-muhammad-ali-bogra}
 
-## References
+## Referensi
 
-{{cite:wikipedia-muhammad-ali-bogra-en}} {{cite:wikipedia-muhammad-ali-bogra-ur}} {{cite:wikipedia-muhammad-ali-bogra-ar}} {{cite:wikidata-muhammad-ali-bogra}}
+{{cite:wikipedia-muhammad-ali-bogra-ar}} {{cite:wikipedia-muhammad-ali-bogra-en}} {{cite:wikipedia-muhammad-ali-bogra-ur}} {{cite:wikidata-muhammad-ali-bogra}}
