@@ -19,9 +19,9 @@ summary:
 wings: [people]
 regions: [persia-central-asia]
 periods: [period/buyid-seljuk-fatimid-era]
-born: { edtf: "1045", precision: year, status: tradition, derived: true }
-died: { edtf: "1094", precision: year, status: tradition, derived: true }
-sources: [source/al-aalam, source/wikidata, source/alam-zirikli-dar-al-ilm-2002]
+born: { edtf: "1045", hijri: "0437", calendar: gregorian, precision: year, status: tradition, derived: true, note: "Ibn Khallikan: born in 437 AH {cite:wafayat-ayan vol. 5 p. 135}.", sources: [source/wafayat-ayan] }
+died: { edtf: "1095", hijri: "0488", calendar: gregorian, precision: year, status: tradition, derived: true, note: "al-Zirikli, al-A'lam vol. 6 pp. 100-101: died 488 AH, equated by him with 1095 CE; Ibn Khallikan: died in mid-Jumada al-Akhira 488 AH and was buried in al-Baqi' {cite:wafayat-ayan vol. 5 p. 135}. The earlier year 1094 is corrected.", sources: [source/wafayat-ayan, source/alam-zirikli-dar-al-ilm-2002] }
+sources: [source/al-aalam, source/wikidata, source/alam-zirikli-dar-al-ilm-2002, source/wafayat-ayan]
 external_ids:
   wikidata: Q16159658
   viaf: "16349643"

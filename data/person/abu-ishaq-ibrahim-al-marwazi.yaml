@@ -21,9 +21,10 @@ wings: [people]
 relations:
   - { type: traveled_to, target: place/misr, note: "From text: went to Egypt", sources: [source/tabaqat-fuqaha-abbas-1981] }
   - { type: student_of, target: person/ahmad-ibn-umar-ibn-surayj, role: "صاحب أبي العباس ابن سريج ⁦(PDF ص59)⁩", sources: [source/tabaqat-fuqaha-abbas-1981] }
+  - { type: lived_in, target: place/baghdad, note: "Ibn Khallikan, Wafayat al-A'yan vol. 1 p. 27: stayed a long time in Baghdad teaching and giving opinions.", sources: [source/wafayat-ayan], confidence: high }
   - { type: died_in, target: place/misr, note: "Ibn Khallikan, Wafayat al-A'yan vol. 1 p. 27: he went to Egypt late in life and died there, buried near the tomb of al-Shafi'i.", sources: [source/wafayat-ayan] }
   - { type: lived_in, target: place/merv, note: "Place association from the person's nisba (al-Marwazi); denotes association, not proven residence.", sources: [source/al-aalam], confidence: low }
-sources: [source/tabaqat-fuqaha-abbas-1981, source/al-aalam, source/wafayat-ayan, source/wikidata]
+sources: [source/tabaqat-fuqaha-abbas-1981, source/al-aalam, source/wafayat-ayan, source/shadharat-dhahab, source/wikidata]
 regions: [persia-central-asia]
 periods: [period/abbasid-fragmentation]
 external_ids:

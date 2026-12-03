@@ -19,8 +19,7 @@ summary:
 wings: [people]
 regions: [persia-central-asia]
 periods: [period/crusades-ayyubid-mamluk]
-born: { edtf: "1067", precision: year, status: tradition, derived: true }
-died: { edtf: "1139", precision: year, status: tradition, derived: true }
+died: { edtf: "1139", hijri: "0534", calendar: gregorian, precision: year, status: tradition, derived: true, note: "al-Zirikli, al-A'lam vol. 1 p. 32: died 534 AH, equated by him with 1139 CE; he gives no year of birth. {cite:al-aalam vol. 1 p. 32}", sources: [source/al-aalam] }
 sources: [source/al-aalam, source/wikidata, source/alam-zirikli-dar-al-ilm-2002]
 external_ids:
   wikidata: Q62630871

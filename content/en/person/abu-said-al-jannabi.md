@@ -30,3 +30,6 @@ Ibn al-Jawzi relates that a Qarmatian known as Abu Said appeared in Jumada al-Ak
 
 ### Notes for researchers
 - The two sources differ on the year of his appearance (286 in al-Suyuti and 287 in Ibn al-Jawzi). The difference is not settled here and needs an additional source.
+
+## In Ibn al-Imad: Shadharat al-Dhahab
+Ibn al-Imad lists, among the events of 301 AH, al-Hasan ibn Bahram Abu Sa'id al-Jannabi al-Qarmati, lord of Hajar, and says that a Slav servant of his made advances to him in the bath, went out, called one of the leading men close to al-Jannabi, told him that the master was asking for him, and killed him when he went in. {cite:shadharat-dhahab vol. 4 p. 9} He adds that the servant called another in the same way until he had killed four, after which the women shouted, crowded on the servant and killed him; and that Abu Sa'id had made himself strong and defeated armies before the caliph made a truce with him. {cite:shadharat-dhahab vol. 4 p. 10}
