@@ -2,11 +2,20 @@
 id: place/alsh-elche
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/place/alsh-elche.md}
+translators: ["Devin subagent (SWE-2), machine translation, not read by a human"]
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps place-10)", model: "SWE-2", run: devin-place-10-mt, source: "content/ar/place/alsh-elche.md", translation: "machine (unreviewed)" }
 ---
-## Genel Bakış
-Alche, günümüzde Elche olarak bilinen, doğu İspanya'da, Alicante'nin yaklaşık on iki mil güneybatısında küçük bir kasabadır. {cite:encyclopaedia-of-islam-2 vol. 1 p. 444}
 
-## Palmiye korulukları
-Kasaba, hâlâ ayakta olan palmiye bahçeleriyle ünlüydü; bu alanlar İbn Said ve El-Kazwini gibi Müslüman tarihçiler tarafından tanımlanmıştır. {cite:encyclopaedia-of-islam-2 vol. 1 p. 444}
+## Özet
+El-Ş, bugün Elche (İlçi) olan yer, doğu İspanya'da (Doğu Endülüs'te) küçük bir kasabadır; Alicante'nin güneybatısında on iki mil mesafede, hâlâ ayakta olan palmiye koruluklarıyla ünlüdür ve İbn Said ile Kazvînî gibi Müslüman müellifler tarafından tasvir edilmiştir.
+
+## Konum ve bağlam
+İkinci Encyclopaedia of Islam, cilt 1'de "El-Ş" altında bir madde; imza Lévi Provençal'e aittir.
+
+## Metinlerde
+Ansiklopedi şöyle der: "El-Ş, yani bugünkü Elche, doğu Endülüs'te Alicante'nin güneybatısında on iki mil mesafede küçük bir kasabadır; hâlâ ayakta olan palmiye koruluklarıyla ünlüdür" {cite:encyclopaedia-of-islam-2 vol. 1 p. 444}. Ve bu korulukların "İbn Said ve Kazvînî gibi Müslüman müellifler tarafından tasvir edildiğini" ekler {cite:encyclopaedia-of-islam-2 vol. 1 p. 444}.
+
+## Doğrulayıcı notları
+- Okunan kaynak: İkinci Encyclopaedia of Islam, cilt 1; archive.org'dan alınan sayısal kopya OCR ile okundu; atıflar PDF dosyasının sayfa numaralarıdır.
+- Kaydın koordinatları Alicante bölgesindeki modern Elche kasabasıyla örtüşür; Arapçadaki adı El-Ş'tir.

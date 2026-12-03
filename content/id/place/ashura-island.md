@@ -2,8 +2,20 @@
 id: place/ashura-island
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/place/ashura-island.md}
+translators: ["Devin subagent (SWE-2), machine translation, not read by a human"]
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps place-10)", model: "SWE-2", run: devin-place-10-mt, source: "content/ar/place/ashura-island.md", translation: "machine (unreviewed)" }
 ---
+
 ## Ringkasan
-Pulau Ashura jarang dibangun; tanahnya lebat berhutan dan kaya pepohonan, menurut Al-Idrisi. Wilayah ini berjarak empat hari dari Pulau Shamil, dan dari sana ke Pulau Melayu hanya sehari terang. {cite:nuzhat-al-mushtaq-2002 p.85}
+Pulau 'Âsyûrâ berada di Laut Shinf; berjarak empat hari dari pulau Shâmil; ia adalah pulau yang jarang berpenghuni, tanahnya liar dengan banyak kelinci dan ular, dan pegunungannya bersambung-sambung.
+
+## Lokasi dan latar
+Al-Idrisi menyebutnya dalam Nuzhat al-Mushtaq di antara pulau-pulau Laut Shinf di Samudra Hindia, dalam jalur dari Sind ke kepulauan Melayu.
+
+## Dalam teks
+Ia berkata: "Dan dari pulau Shâmil ke pulau 'Âsyûrâ empat hari; ia pulau yang jarang berpenghuni dan tanahnya liar dengan banyak kelinci dan ular, dan pegunungannya bersambung-sambung" {cite:nuzhat-al-mushtaq-2002 scan p. 85}.
+
+## Catatan untuk verifier
+- Sumber yang dibaca: Nuzhat al-Mushtaq karya al-Idrisi, cetakan Kairo 2002, teks OCR pemindaian; nomor halaman adalah halaman pindaian.
+- Identifikasi modern (pulau 'Âsyûrâde di Teluk Gorgân, Iran) perlu diverifikasi terhadap koordinat rekaman.

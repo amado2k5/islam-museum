@@ -2,11 +2,20 @@
 id: place/alsh-elche
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/place/alsh-elche.md}
+translators: ["Devin subagent (SWE-2), machine translation, not read by a human"]
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps place-10)", model: "SWE-2", run: "devin-place-10-mt", source: "content/en/place/alsh-elche.md" }
 ---
-## Vue d'ensemble
-Alsh, aujourd'hui Elche, est une petite ville du Levant espagnol, à environ douze miles au sud-ouest d'Alicante. {cite:encyclopaedia-of-islam-2 vol. 1 p. 444}
 
-## palmeraies
-La ville est réputée pour ses palmeraies, qui existent encore aujourd'hui, et que des auteurs musulmans tels qu'Ibn Sa'id et al-Qazwini ont décrites. {cite:encyclopaedia-of-islam-2 vol. 1 p. 444}
+## Résumé
+Alsh, aujourd'hui Elche, est une petite ville du Levant espagnol (Sharq al-Andalus), à douze milles au sud-ouest d'Alicante, remarquable pour ses palmeraies qui subsistent encore, décrites par des auteurs musulmans tels qu'Ibn Sa'id et al-Qazwini.
+
+## Localisation et contexte
+Une entrée de l'Encyclopaedia of Islam, deuxième édition, volume 1, sous « Alsh », signée E. Levi-Provencal.
+
+## Dans les textes
+L'encyclopédie dit : « Alsh, aujourd'hui Eloche, une petite ville du Levant espagnol (Sharq al-Andalus) à douze milles au sud-ouest d'Alicante, remarquable pour ses palmeraies, qui existent encore aujourd'hui » {cite:encyclopaedia-of-islam-2 vol. 1 p. 444}. Elle ajoute que ces palmeraies « furent décrites par des auteurs musulmans tels qu'Ibn Sa'id et al-Qazwini » {cite:encyclopaedia-of-islam-2 vol. 1 p. 444}.
+
+## Notes pour les vérificateurs
+- Source lue : Encyclopaedia of Islam, 2e éd., vol. 1, copie numérisée sur archive.org lue par OCR ; les citations donnent les numéros de page PDF.
+- Les coordonnées de la fiche correspondent à la ville moderne d'Elche dans la province d'Alicante ; son nom arabe aujourd'hui est alsh.

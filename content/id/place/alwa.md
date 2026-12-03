@@ -2,8 +2,20 @@
 id: place/alwa
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/place/alwa.md}
+translators: ["Devin subagent (SWE-2), machine translation, not read by a human"]
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps place-10)", model: "SWE-2", run: devin-place-10-mt, source: "content/ar/place/alwa.md", translation: "machine (unreviewed)" }
 ---
+
 ## Ringkasan
-Sebuah kota di tanah Nubia di tepi Sungai Nil, terletak di bawah Dongla dalam jarak perjalanan lima hari. Penduduknya hidup melalui pertanian, perikanan, dan perdagangan. {cite:nuzhat-al-mushtaq-2002 p. 38}
+Alwa adalah sebuah kota di negeri Nubia di tepi Sungai Nil, terletak di bawah kota Dunqulah sejauh lima hari perjalanan menyusuri Nil; airnya berasal dari Nil yang dengannya gandum jelai, jagung, dan segala sayuran ditanam; keadaannya dalam bentuk bangunan, hierarki penduduknya, dan perdagangan-perdagangannya seperti keadaan Dunqulah, dan penduduknya bepergian ke negeri Mesir.
+
+## Lokasi dan latar
+Al-Idrisi menyebutnya dalam Nuzhat al-Mushtaq di antara berita negeri Nubia di pesisir Nil, antara kota-kotanya dan dua kota Dunqulah dan Balag.
+
+## Dalam teks
+Ia berkata: "Dan dari negeri Nubia ada kota Alwa, yang berada di tepi Sungai Nil di bawah kota Dunqulah, dan antara keduanya perjalanan lima hari di Nil" {cite:nuzhat-al-mushtaq-2002 scan p. 38}. Dan airnya dari Nil, ia minum darinya dan menanam dengannya gandum jelai, jagung, dan segala sayuran mereka: bit, bawang, lobak, mentimun, dan semangka {cite:nuzhat-al-mushtaq-2002 scan p. 38}. Dan ia menggambarkan keadaannya dalam bentuk, bangunan, hierarki penduduk, dan perdagangan-perdagangannya sebagai seperti keadaan kota Dunqulah, serta bahwa penduduknya bepergian ke negeri Mesir, dan antara Alwa dengan Balag sepuluh hari di darat dan lebih singkat dari itu bila menuruni Nil {cite:nuzhat-al-mushtaq-2002 scan p. 38}.
+
+## Catatan untuk verifier
+- Sumber yang dibaca: Nuzhat al-Mushtaq karya al-Idrisi, cetakan Kairo 2002, teks OCR pemindaian; nomor halaman adalah halaman pindaian.
+- Koordinat rekaman menunjuk ke Kerajaan Alwa (Alawiyya) di dekat Dunqulah di Sudan; identifikasi modern perlu diverifikasi.
