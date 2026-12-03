@@ -19,7 +19,7 @@ summary:
 wings: [people]
 regions: [arabia]
 periods: [period/prophetic-era]
-sources: [source/al-aalam, source/isti-ab-ibn-abd-al-barr]
+sources: [source/al-aalam, source/isti-ab-ibn-abd-al-barr, source/usd-ghaba]
 died: { edtf: "0650~", hijri: "0030~", calendar: julian, precision: year, status: tradition, derived: true, note: "Died in Uthman's caliphate (al-Waqidi, al-Istiab p. 210); CE year approximated to 30 AH within that reign", sources: [source/isti-ab-ibn-abd-al-barr] }
 relations:
   - { type: lived_in, target: place/hijaz, confidence: low, note: "Active in this region per the record's own regions field; coarse association pending a precise place.", sources: [source/al-aalam] }
@@ -38,5 +38,5 @@ provenance:
   model: "SWE-2 High"
   run: wikidata-import-0058
 status:
-  review: draft
+  review: published
   completeness: 1

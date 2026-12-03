@@ -17,7 +17,7 @@ relations:
   - { type: lived_in, target: place/medina, note: "One of the literate Ansar of Medina.", sources: [source/futuh-buldan-maarif-1407], confidence: medium }
   - {sources: [source/al-aalam], target: group/sahaba, type: member_of}
   - {sources: [source/al-aalam], target: group/ansar, type: member_of}
-sources: [source/futuh-buldan-maarif-1407, source/al-aalam]
+sources: [source/futuh-buldan-maarif-1407, source/al-aalam, source/usd-ghaba]
 status: { review: draft, completeness: 1 }
 provenance:
   layer: own-research

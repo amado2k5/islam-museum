@@ -2,8 +2,17 @@
 id: person/abd-al-malik-ibn-siraj
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/abd-al-malik-ibn-siraj.md}
+translators: ['Claude Haiku 5.5 (claude-haiku-5-5), machine translation, not read by a human']
+provenance: {generated_by: 'translator subagent', model: claude-haiku-5-5, run: claude-vast-3-translate, source: 'content/ar/person/abd-al-malik-ibn-siraj.md'}
+status: {review: published}
 ---
 ## Özet
-Abd al-Malik ibn Siraj Abu Marwan al-Umayyah, onların özgür bırakılmış el-Kurtubi; Endülüs'ten tartışmasız bir dilbilimci, Yunus ibn Mughith, Makki ibn Ebi Talib ve bir grup alimden anlatımlar yapılmıştır. Bilgi kaynaklarından biriydi. Dört yüz seksen dokuz yaşında Dhu al-Hijjah'da öldü. {cite:shadharat-dhahab p. 392-393}
+Abdülmelik b. Siraç, Ebû Mervân el-Emevî, Emevîlerin mevlâsı, Kurtubalı; Endülüs'ün tartışmasız dilcisi. Yûnus b. Muğîs, Mekkî b. Ebî Tâlib ve bir topluluktan rivayette bulundu, ilmin kaplarından biriydi; h. 489 Zilhicce ayında doksan yaşında vefat etti. {cite:shadharat-dhahab p. 392-393}
+
+## Zirikli'de: nesebi ve konumu
+Ez-Zirikli, «el-A'lâm»da adını Abdülmelik b. Siraç b. Abdullah b. Muhammed b. Siraç, Emevîlerin mevlâsı, Ebû Mervân olarak verir; hayatını h. 400-489 (M. 1009-1096) olarak gösterir ve onu Kurtuba'da ilim ve vakar sahibi bir ailenin edebiyatçı bir vezîri olarak niteler. {cite:al-aalam vol. 4 p. 159}
+
+Ona göre İbnü Beşkuvâl, onu çok övmüş, dil ilimlerindeki üstünlüğüne işaret etmiş; cahil râvilerin neredeyse yok edeceği birçok kitabı ihya ettiğini, müelliflerin kendi vehimlerinden bazılarını düzelttiğini söylemiştir; bunlar arasında el-Kâlî'nin «el-Bârî»si, Hattâbî'nin «Şerhu Garîbi'l-Hadîs»i, Kutaybî'nin «Ebyâtü'l-me'ânî»si ve Ebû Hanîfe'nin «en-Nebât»ı yer alır. {cite:al-aalam vol. 4 p. 159-160} İbnü Beşkuvâl ayrıca, çağının büyük şairlerinin onun için söylediği marsiyelerden bir derlemeyi de zikretmiştir. {cite:al-aalam vol. 4 p. 159-160}
+
+## Zirikli'de: mevlâ mı, Arap mı?
+Ez-Zirikli dipnotta İbn Beşkuvâl'ın «es-Sıla» (s. 357) adlı eserine işaret eder: dedesi Siraç, nesep ilminin anlattığı gibi Emevîlerin mevlâlarından biriydi; ama Ebû Mervân, İbn Beşkuvâl'a birkaç kez ailesinin, esir düşmüş, Vebre oğlu Kelb'den Araplar olduğunu söylemiştir. {cite:al-aalam vol. 4 p. 159-160}
