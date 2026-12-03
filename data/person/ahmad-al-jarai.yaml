@@ -6,7 +6,7 @@ names:
 gender: male
 roles: [poet, scholar]
 traditions: [sunni]
-died: { edtf: "1212", hijri: "0609", calendar: julian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
+died: { edtf: "1212", hijri: "0609", calendar: julian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba, source/al-aalam] }
 summary:
   ar: "من أهل جراوة بالمغرب، اشتهر بالشعر والعلم."
   en: "From Jarawa in the Maghrib, known for poetry and learning."
@@ -21,7 +21,7 @@ periods: [period/crusades-ayyubid-mamluk]
 regions: [maghreb]
 story_roles:
   - { role: poet, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
-sources: [source/mawsuat-a3lam-ulama-adaba]
+sources: [source/mawsuat-a3lam-ulama-adaba, source/al-aalam]
 status:
   review: published
   completeness: 3
@@ -32,4 +32,6 @@ provenance:
   model: "SWE-2 Medium"
   run: prose-fill-persons-batch48
 relations:
+  - { type: lived_in, target: place/marrakesh, note: "سكن مراكش ⁦(الأعلام ج1 ص150)⁩.", sources: [source/al-aalam], confidence: high }
+  - { type: died_in, target: place/seville, note: "توفي بإشبيلية عن سن عالية ⁦(الأعلام ج1 ص150)⁩.", sources: [source/al-aalam], confidence: high }
   - { type: lived_in, target: place/jarawa, note: "From text: من أهل جراوة بالمغرب", sources: [source/mawsuat-a3lam-ulama-adaba], confidence: low }

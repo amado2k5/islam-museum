@@ -46,7 +46,7 @@ faith:
 - value: sunni
   basis: tradition
   note: ذُكر في كتب الصحابة؛ يُسجَّل ضمن الإطار السني للمتحف (docs/scope.md).
-died: { edtf: "694~", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Siyar" }
+died: { edtf: "694~", hijri: "0075", calendar: julian, precision: year, status: tradition, derived: true, note: "Date-enrichment pass; source: Siyar. ويذكره ابن العماد في وفيات سنة 75هـ ⁦(شذرات الذهب ج1 ص313)⁩؛ التحويل مشتق.", sources: [source/shadharat-dhahab] }
 relations:
 - type: lived_in
   target: place/al-sham
@@ -64,6 +64,7 @@ provenance:
   run: prose-fill-persons-batch41
 sources:
 - source/ibn-hajar-isaba
+- source/shadharat-dhahab
 status:
   review: published
   completeness: 3

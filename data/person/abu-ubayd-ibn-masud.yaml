@@ -9,6 +9,9 @@ summary:
   ur: "ابو المختار ابن ابی عبید ابن مسعود، ثقیف؛ ایک ہزار آدمیوں میں عمر کا عراق کا پہلا مقرر - المذائب میں جاپان اور دورنا کو کسکر تک پہنچایا، بروسما کے مقام پر جالینس کو چار درہم فی سر پر تسلی دی، پھر اس پل کو عبور کیا جس کی مرمت اس نے ذو الحجیب مردان شاہ کے ہزاروں میلوں اور ہاتھیوں کے خلاف کی تھی، یہاں تک کہ جنگجو مارا گیا۔"
   tr: "Ebu el-Muhtar ibn Ebu Ubeyd ibn Mes'ud ibn Amr ibn Umeyr ibn Avf ibn Ukde ibn Gayre ibn Avf ibn Sakif; Ömer'in halifeliği döneminde bin adamla Irak'a gönderdiği ilk kişidir. El-Mudhib'de Cebân el-Acemi ile karşılaştı ve onu yendi. Daha sonra Darni'ye saldırdı ve ordularını dağıttı. Barusma'da Celinus ile kişi başı dört dirhem karşılığında barış yaptı. Ardından tamir ettirdiği köprüden geçerek, tam teçhizatlı dört bin adam ve bir fil ile Zül-Hacib Mardanşah ile karşılaştı. Ölene kadar savaştı ve filin onun üzerine diz çöktüğü rivayet edilir. İbn el-Athir'e göre, Namarik'e önderlik etti ve Cebân'ı yendi; Cebân, Matar ibn Fade tarafından esir alındı. Daha sonra ona güvenli geçiş sözü vererek kandırdı, ancak Ebu Ubeyd, Müslümanların tek bir beden gibi olduğunu söyleyerek onu öldürmeyi reddetti. El-Saqatiyyah'da Narsi'yi kırdı ve Narsiyyan'ı çiftçilere yedirdi, beşte birini de Ömer'e gönderdi. Sonra el-Muthanna'yı Barusma'ya, Waliq'i el-Zawabi'ye ve Asim'i de Jubar Nehri'ne gönderdi. {cite:kamil-ibn-al-athir s. 274-276}"
   id: "Abu al-Mukhtar ibn Abi Ubayd ibn Mas'ud ibn Amr ibn Umayr ibn Awf ibn Uqdah ibn Ghayrah ibn Awf ibn Thaqif; orang pertama yang diutus Umar ke Irak selama kekhalifahannya dengan seribu orang. Ia bertemu Jaban al-Ajami di al-Mudhib dan mengalahkannya. Kemudian ia menyerang Darni dan menghancurkan pasukannya. Ia berdamai dengan Jalinus di Barusma dengan imbalan empat dirham per orang. Kemudian ia menyeberangi jembatan yang telah diperbaikinya dan bertemu Dhu al-Hajib Mardanshah dengan empat ribu orang bersenjata lengkap dan seekor gajah. Ia bertempur hingga gugur, dan konon gajah itu berlutut di atasnya. Menurut Ibn al-Athir, ia memimpin Namariq dan mengalahkan Jaban, yang ditangkap oleh Matar ibn Fadah. Kemudian ia menipunya dengan janji perjalanan yang aman, tetapi Abu Ubayd menolak untuk membunuhnya, dengan mengatakan bahwa kaum Muslimin seperti satu tubuh. Dia mematahkan Narsi di al-Saqatiyyah dan memberikan Narsiyyan kepada para petani dan mengirim seperlima darinya kepada Umar. Kemudian dia mengirim al-Muthanna kepada Barusma, Waliq kepada al-Zawabi, dan Asim ke Sungai Jubar. {cite:kamil-ibn-al-athir p. 274-276}"
+names:
+  - { kind: full, lang: ar, value: "أبو عبيد بن مسعود الثقفي" }
+roles: [general]
 wings: [people]
 periods: [period/rashidun]
 regions: [levant-iraq]
@@ -16,13 +19,14 @@ died:
   hijri: "0013-09~"
   precision: month
   status: tradition
-  note: "يوم الجسر آخر رمضان سنة 13 ⁦(البلاذري ص 351–352)⁩"
+  note: "يوم الجسر آخر رمضان سنة 13 ⁦(البلاذري ص 351–352)⁩؛ ويذكر الزركلي وفاته سنة 13هـ ⁦(634م)⁩ ⁦(الأعلام ج4 ص190)⁩"
+  sources: [source/futuh-buldan-maarif-1407, source/al-aalam]
 provenance:
   layer: own-research
   source: "فتوح البلدان ⁦(ط مؤسسة المعارف 1407هـ/1987م)⁩ ص 350–352"
   generated_by: "Devin (SWE-2 High) from Apple Vision OCR"
   run: lib-futuh-buldan-batch-29
-sources: [source/futuh-buldan-maarif-1407]
+sources: [source/futuh-buldan-maarif-1407, source/al-aalam]
 status: { review: draft, completeness: 2, generated_by: "Devin (SWE-2 High)" }
 relations:
   - { type: lived_in, target: place/taif, note: "Place association from the person's nisba/name ⁦(الثقفي)⁩; denotes association, not proven residence.", sources: [source/futuh-buldan-maarif-1407], confidence: low }

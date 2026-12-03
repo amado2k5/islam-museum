@@ -16,7 +16,7 @@ summary:
   ur: "احمد بن محمد بن عمر، ابو العباس النطفی الطبری، رے سے تعلق رکھنے والے ایک حنفی فقیہ، جس کا نام نطف ⁦(ایک میٹھا)⁩ بنانے یا بیچنے کے لیے رکھا گیا ہے۔ امیر کاتب نے انہیں عراق کے عظیم علماء میں سے ایک اور ابو عبد اللہ الجرجانی کا شاگرد کہا۔ ان کی تصانیف، تمام حنفی فقہ پر ہیں، ان میں الواقعات، الاجناس و الفروق، الہدایہ اور الاحکام شامل ہیں۔ ان کی وفات 446ھ میں ہوئی۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3495}"
   tr: "Ahmed ibn Muhammed ibn Ömer, Ebu el-Abbas el-Natif el-Taberi, Rayy'lı bir Hanefi fıkıhçısıydı; adı \"nātif\" (bir tür tatlı) veya onun satışı anlamına gelen kelimeden türemiştir. Amir Katib şöyle demiştir: O, büyük Iraklı âlimlerimizden biriydi, Ebu Abdullah el-Curcani'nin öğrencisiydi. Eserleri arasında \"el-Vakât\" (Olaylar), \"el-Ajnâs ve el-Furuk\" (Kategoriler ve Ayrımlar), \"el-Hidâye\" (Hidayet) ve \"el-Ahkâm\" (Hükümler) bulunmaktadır; bunların hepsi Hanefi fıkıhının dallarıyla ilgilidir. 446 Hicri yılında vefat etmiştir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 s.3495}"
   id: "Ahmad ibn Muhammad ibn Umar, Abu al-Abbas al-Natif al-Tabari, seorang ahli hukum Hanafi dari Rayy, namanya berasal dari kata \"nātif\" (sejenis makanan manis) atau penjualannya. Amir Katib berkata: Beliau adalah salah satu ulama besar Irak kita, murid Abu Abdullah al-Jurjani. Di antara karyanya adalah \"al-Waqā'at\" (Peristiwa-peristiwa), \"al-Ajnās wa al-Furuq\" (Kategori dan Perbedaan), \"al-Hidāyah\" (Petunjuk), dan \"al-Ahkām\" (Hukum-hukum), yang semuanya membahas cabang-cabang yurisprudensi Hanafi. Beliau wafat pada tahun 446 H. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3495}"
-sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3]
+sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3, source/al-aalam]
 provenance:
   layer: own-research
   source: "Mawsu'a al-fiqhiyya al-Kuwaitiyya (Noor copy), appendix of jurist biographies, pp.3495"
@@ -32,6 +32,6 @@ occupations:
     status: historical
     note: "bootstrap from roles, 1 Nov 2026 merge map; dates, places and kind to be read in the Phase 3 sweep"
     sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3]
-died: { edtf: "1054", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Qurashi (al-Jawahir)" }
+died: { edtf: "1054", hijri: "0446", calendar: julian, precision: year, status: tradition, derived: true, note: "446هـ ⁦(1054م)⁩ عند الزركلي ⁦(الأعلام ج1 ص213)⁩؛ التحويل مشتق. Date-enrichment pass: al-Qurashi (al-Jawahir).", sources: [source/al-aalam] }
 relations:
-  - { type: lived_in, target: place/jurjan, note: "Place association from the person's nisba/name ⁦(الجرجاني)⁩; denotes association, not proven residence.", sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3], confidence: low }
+  - { type: lived_in, target: place/rayy, note: "فقيه حنفي من أهل الري ⁦(الأعلام ج1 ص213)⁩. حُذف قيد جرجان السابق لأنه نسبة شيخه أبي عبد الله الجرجاني لا نسبته هو.", sources: [source/al-aalam], confidence: medium }

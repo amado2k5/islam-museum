@@ -2,17 +2,18 @@ id: person/ahmad-ibn-imad-al-aqfahsi
 class: person
 label: { ar: "أحمد بن عماد الأقفهسي", en: "Ahmad ibn Imad al-Aqfahsi", fr: "Ahmad ibn Imad al-Aqfahsi", es: "Ahmad ibn Imad al-Aqfahsi", ur: "احمد بن عماد الاخفہسی" }
 names:
-  - { kind: full, lang: ar, value: "أحمد بن عماد" }
+  - { kind: full, lang: ar, value: "أحمد بن عماد بن يوسف بن عبد النبي" }
   - { kind: kunya, lang: ar, value: "أبو العباس" }
   - { kind: laqab, lang: ar, value: "شهاب الدين" }
   - { kind: nisba, lang: ar, value: "الأقفهسي القاهري الشافعي" }
+born: { edtf: "1349", hijri: "0750", calendar: julian, precision: year, status: tradition, derived: true, note: "750هـ ⁦(1349م)⁩ عند الزركلي ⁦(الأعلام ج1 ص184)⁩؛ التحويل مشتق.", sources: [source/al-aalam] }
 gender: male
 roles: [jurist, scholar]
 traditions: [sunni]
 died: { edtf: "1405", hijri: "0808", calendar: julian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
 summary:
-  ar: "الفقيه الشافعي أحمد بن عماد الأقفهسي، المعروف بالعماد، من أهل القاهرة، ولم تحفظ المصادر تاريخ ولادته بدقة."
-  en: "The Shafi'i jurist Ahmad ibn Imad al-Aqfahsi, known as al-Imad, of Cairo; the sources do not record his date of birth precisely."
+  ar: "الفقيه الشافعي أحمد بن عماد الأقفهسي، المعروف بالعماد، من أهل القاهرة، ولد سنة 750هـ وتوفي سنة 808هـ، وله «التعقبات على المهمات» و«شرح المنهاج» ⁦(الزركلي، الأعلام ج1 ص184)⁩."
+  en: "The Shafi'i jurist Ahmad ibn Imad al-Aqfahsi, known as al-Imad, of Cairo, born in 750 AH and died in 808 AH; his works include al-Ta'aqqubat ala al-Muhimmat and a commentary on al-Minhaj (al-Zirikli, al-A'lam, vol. 1 p. 184)."
   fr: "Le juriste chaféite Ahmad ibn Imad al-Aqfahsi, connu comme al-Imad, du Caire ; les sources ne précisent pas sa date de naissance."
   es: "El jurista shafi'í Ahmad ibn Imad al-Aqfahsi, conocido como al-Imad, de El Cairo; las fuentes no registran con precisión su fecha de nacimiento."
   ur: "قاہرہ کے شافعی فقیہ احمد بن عماد العقفہسی، جسے العماد کہا جاتا ہے؛ ذرائع اس کی تاریخ پیدائش کو قطعی طور پر درج نہیں کرتے ہیں۔"
@@ -25,7 +26,7 @@ regions: [egypt-nile]
 story_roles:
   - { role: jurist, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
 external_ids: { wikidata: "Q6537116", viaf: "90043858" }
-sources: [source/mawsuat-a3lam-ulama-adaba, source/wikidata]
+sources: [source/mawsuat-a3lam-ulama-adaba, source/wikidata, source/al-aalam]
 status:
   review: published
   completeness: 3

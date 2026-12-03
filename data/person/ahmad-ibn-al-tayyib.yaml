@@ -9,7 +9,10 @@ summary:
   ur: "احمد بن الطیب، جسے مسعودی نے اسلام کے بعد کے ماہرین فلکیات میں شمار کیا ہے۔ 519}۔"
   tr: "El-Mas'udi'nin, İslam'ın ortaya çıkışından sonra astronomi bilimleriyle ilgilenenler arasında saydığı Ahmed ibn el-Tayyib, el-Kindi, İbn el-Munajjim ve Ebu Ma'şer ile birlikte bu isimler arasında yer almaktadır. {cite:muruj-al-dhahab p. 519}"
   id: "Ahmad ibn al-Tayyib, yang oleh al-Mas’udi disebut sebagai salah satu tokoh yang muncul setelah kedatangan Islam dan berkecimpung dalam ilmu astronomi, bersama dengan al-Kindi, Ibn al-Munajjim, dan Abu Ma’shar {cite:muruj-al-dhahab p. 519}."
+names:
+  - { kind: full, lang: ar, value: "أحمد بن محمد بن مروان بن الطيب السرخسي، أبو العباس" }
 gender: male
+roles: [philosopher]
 wings: [people]
 periods: [period/abbasid-early]
 provenance:
@@ -18,10 +21,11 @@ provenance:
   generated_by: "Devin (SWE-2 Medium)"
   model: "SWE-2 Medium"
   run: prose-fill-persons-batch34
-sources: [source/muruj-al-dhahab]
+sources: [source/muruj-al-dhahab, source/al-aalam]
 status:
   review: published
   completeness: 3
 died: { edtf: "899", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Siyar" }
 relations:
+  - { type: born_in, target: place/sarakhs, note: "وُلد في سرخس ⁦(الأعلام ج1 ص205)⁩؛ على تعريف المتحف بأنه السرخسي.", sources: [source/al-aalam], confidence: medium }
   - { type: lived_in, target: place/baghdad, note: "Counted by al-Mas'udi among the post-Islamic astronomers alongside al-Kindi and Abu Ma'shar, whose milieu was Baghdad. Inferred.", sources: [source/muruj-al-dhahab], confidence: low }

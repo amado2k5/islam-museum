@@ -19,7 +19,7 @@ provenance:
   source: "المنتظم لابن الجوزي ⁦(ط حيدرآباد 1357، ج5، سنة 324)⁩، قراءة آبل فيجن"
   generated_by: "Devin (SWE-2 Medium) from Apple Vision OCR"
   run: lib-muntazam-258-349-batch38
-sources: [source/muntazam-ibn-al-jawzi]
+sources: [source/muntazam-ibn-al-jawzi, source/al-aalam]
 status:
   review: published
   completeness: 3
@@ -30,6 +30,8 @@ occupations:
     status: historical
     note: "bootstrap from roles, 1 Nov 2026 merge map; dates, places and kind to be read in the Phase 3 sweep"
     sources: [source/muntazam-ibn-al-jawzi]
-died: { edtf: "936~", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Dibaj (Ibn Farhun)" }
+born: { edtf: "0874", hijri: "0260", calendar: julian, precision: year, status: tradition, derived: true, note: "260هـ ⁦(874م)⁩ عند الزركلي ⁦(الأعلام ج1 ص104)⁩؛ التحويل مشتق.", sources: [source/al-aalam] }
+died: { edtf: "0936", hijri: "0324", calendar: julian, precision: year, status: tradition, derived: true, note: "324هـ ⁦(936م)⁩ عند الزركلي ⁦(الأعلام ج1 ص104)⁩، وفي المنتظم أنه توفي في الأندلس في السنة التي ذُكر فيها وفاة ابن مجاهد ⁦(324هـ)⁩؛ التحويل مشتق. Date-enrichment pass: al-Dibaj (Ibn Farhun).", sources: [source/al-aalam, source/muntazam-ibn-al-jawzi] }
 relations:
+  - { type: lived_in, target: place/cordoba, note: "ولي قضاء قرطبة سنة 314هـ ⁦(الأعلام ج1 ص104)⁩.", sources: [source/al-aalam], confidence: high }
   - { type: lived_in, target: place/al-andalus, note: "Chief qadi of al-Andalus, where he transmitted and died (qadi al-qudat bi'l-Andalus, haddatha wa-tawuffa biha).", sources: [source/muntazam-ibn-al-jawzi], confidence: high }

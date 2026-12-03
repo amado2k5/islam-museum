@@ -19,7 +19,7 @@ summary:
 wings: [people]
 regions: [levant-iraq]
 periods: [period/abbasid-early]
-sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3]
+sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3, source/shadharat-dhahab]
 provenance:
  layer: own-research
  source: "الموسوعة الفقهية الكويتية، نسخة نور بوك، ملحق تراجم الفقهاء، ص 13742 من المسح"
@@ -34,3 +34,5 @@ born: { edtf: "750~", calendar: gregorian, precision: year, derived: true, note:
 died: { edtf: "835", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Dhahabi (Siyar); al-Zirikli" }
 relations:
   - { type: traveled_to, target: place/kufa, note: "From text: travelled to Kufa", sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3] }
+  - { type: lived_in, target: place/ascalon, note: "نزيل عسقلان ⁦(شذرات الذهب ج3 ص95)⁩؛ واستوطنها حتى مات بها ⁦(الموسوعة الفقهية الكويتية)⁩.", sources: [source/shadharat-dhahab, source/fiqh-mawsua-kuwaitiyya-noor-v3], confidence: high }
+  - { type: lived_in, target: place/baghdad, note: "الخراساني ثم البغدادي ⁦(شذرات الذهب ج3 ص95)⁩.", sources: [source/shadharat-dhahab], confidence: medium }

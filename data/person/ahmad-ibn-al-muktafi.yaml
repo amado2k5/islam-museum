@@ -19,7 +19,6 @@ provenance:
   run: lib-kamil-batch-9
 sources: [source/kamil-ibn-al-athir]
 status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 High)" }
-born: { edtf: "920~", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Muruj al-Dhahab" }
-died: { edtf: "950~", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Muruj al-Dhahab" }
+died: { edtf: "0933~", hijri: "0321~", calendar: julian, precision: year, status: tradition, derived: true, note: "بُني عليه حائط وهو حي بعد القبض على مؤنس سنة 321هـ حتى مات ⁦(الكامل لابن الأثير ص 194)⁩؛ فالسنة تقريبية. وكان التاريخ السابق ⁦(نحو 950م)⁩ يوافق وفاة الخليفة المستكفي بالله عبد الله بن المكتفي سنة 338هـ، وهو رجل آخر.", sources: [source/kamil-ibn-al-athir] }
 relations:
   - { type: died_in, target: place/baghdad, note: "Son of caliph al-Muktafi; hunted down under al-Qahir and walled up alive in Baghdad in 321.", sources: [source/kamil-ibn-al-athir], confidence: medium }

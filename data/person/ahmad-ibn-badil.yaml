@@ -23,7 +23,7 @@ provenance:
   source: "المنتظم لابن الجوزي ⁦(ط حيدرآباد 1357، ج5، سنة 258)⁩، قراءة آبل فيجن"
   generated_by: "Devin (SWE-2 Medium) from Apple Vision OCR"
   run: lib-muntazam-258-349-batch31
-sources: [source/muntazam-ibn-al-jawzi]
+sources: [source/muntazam-ibn-al-jawzi, source/shadharat-dhahab]
 status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 Medium)" }
 occupations:
   - job: job/qadi
@@ -32,4 +32,5 @@ occupations:
     note: "bootstrap from roles, 1 Nov 2026 merge map; dates, places and kind to be read in the Phase 3 sweep"
     sources: [source/muntazam-ibn-al-jawzi]
 relations:
-  - { type: lived_in, target: place/kufa, note: "From text: judge of Kufa", sources: [source/muntazam-ibn-al-jawzi] }
+  - { type: lived_in, target: place/kufa, note: "From text: judge of Kufa", sources: [source/muntazam-ibn-al-jawzi, source/shadharat-dhahab] }
+  - { type: lived_in, target: place/hamadan, note: "قاضي همذان ⁦(شذرات الذهب ج3 ص258)⁩.", sources: [source/shadharat-dhahab], confidence: medium }

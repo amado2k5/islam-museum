@@ -20,7 +20,7 @@ roles: [ruler]
 wings: [people]
 periods: [period/crusades-ayyubid-mamluk]
 regions: [maghreb]
-died: { edtf: "1337", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Kitab al-Ibar Confirmed on 13 November 2026 against Wikidata Q335416 (P570, a statement with a reference), item revision 2556934053.", sources: [source/wikidata] }
+died: { edtf: "1337", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Kitab al-Ibar Confirmed on 13 November 2026 against Wikidata Q335416 (P570, a statement with a reference), item revision 2556934053. قُتل على جواده في رمضان سنة 737هـ عند ابن العماد ⁦(شذرات الذهب ج8 ص202)⁩.", sources: [source/wikidata, source/shadharat-dhahab] }
 relations:
 - { type: ruler_of, target: place/tlemcen, note: "From text: sultan of Tlemcen", sources: [source/tarikh-ibn-khaldun-ibar, source/encyclopaedia-of-islam-2] }
 - { type: "ruler_of", target: "polity/zayyanid-tlemcen", note: "خامس ملوك بني عبد الواد", sources: [source/tarikh-ibn-khaldun-ibar] }
@@ -28,6 +28,7 @@ relations:
 sources:
 - source/tarikh-ibn-khaldun-ibar
 - source/encyclopaedia-of-islam-2
+- source/shadharat-dhahab
 provenance:
   layer: own-research
   source: ابن خلدون، العبر — مقتل السلطان أبي حمو وولاية ابنه أبي تاشفين، ص1863-1865 ⁦(طبعة هيليوبوليس)⁩
@@ -42,3 +43,4 @@ external_ids: {wikidata: Q335416}
 names:
   - {kind: alternate, value: أبو تاشفين الأول}
   - {kind: alternate, value: Abu Tashfin I}
+  - {kind: full, lang: ar, value: أبو تاشفين عبد الرحمن بن موسى بن عثمان بن الملك عمر بن عبد الواحد الزناتي البربري}
