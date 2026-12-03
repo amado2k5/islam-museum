@@ -1,5 +1,9 @@
 id: person/al-abbas-ibn-muhammad
+aliases: [person/al-abbas-ibn-muhammad-ibn-ali]   # the same Abbasid prince (d. 186 AH) filed twice; merged 3 Dec 2026, the old id still resolves
 class: person
+names:
+  - { value: "العباس بن محمد بن علي", kind: alternate }
+  - { value: "al-Abbas ibn Muhammad ibn Ali", kind: alternate }
 label: { ar: "العباس بن محمد بن علي بن عبد الله", en: "al-'Abbas ibn Muhammad ibn 'Ali ibn 'Abd Allah", fr: "Al-Abbas ibn Muhammad ibn Ali ibn Abd Allah", ur: "عباس بن محمد بن علی بن عبد اللہ", es: "al-'Abbas ibn Muhammad ibn 'Ali ibn 'Abd Allah" }
 summary:
   ar: "عم الخليفتين أبي العباس السفاح وأبي جعفر المنصور، وأحد قادة الدولة العباسية؛ أعاد فتح ملطية سنة 139هـ، وولّاه المنصور الجزيرة وثغورها سنة 142هـ تقريباً، وقاتل الروم، وتوفي سنة 186هـ. {cite:encyclopaedia-of-islam-2 vol. 1 pp. 31–32}"
@@ -21,7 +25,7 @@ died:
   status: historical
   derived: false
   note: "EI gives 186/802."
-sources: [source/encyclopaedia-of-islam-2, source/al-aalam]
+sources: [source/encyclopaedia-of-islam-2, source/al-aalam, source/futuh-buldan-maarif-1407]
 provenance:
   layer: own-research
   source: "Encyclopaedia of Islam, 2nd ed. (Brill), vol. 1, PDF pp. 31–32; read from Apple Vision OCR, headword checked on the page image where marked"
@@ -30,3 +34,4 @@ provenance:
 status: { review: published, generated_by: "Claude Code (claude-haiku-5-5)" }
 relations:
   - { type: ruled_over, target: place/jazira, note: "Appointed by al-Mansur governor of al-Jazira and its frontier district c. 142.", sources: [source/encyclopaedia-of-islam-2], confidence: medium }
+  - { type: participated_in, target: event/conquest-of-kamkh, role: "أمير الحصار سنة 149", sources: [source/futuh-buldan-maarif-1407] }
