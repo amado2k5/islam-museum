@@ -2,8 +2,8 @@
 id: concept/asma-al-awwal
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-02, source: content/ar/concept/asma-al-awwal.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/asma-al-awwal.md}
 ---
 
 ## Özet
@@ -14,3 +14,6 @@ Bu isim aşağıdaki dizelerde geçer: [[passage/quran-50-15|50:15]], [[passage/
 
 ## Yıllık
 Ebu Harira'nın hadislerinde rivayet ettiler: "Allah'ın doksan dokuz adı vardır, biri hariç yüz; ve onları hatırlayan cennete girer." {cite:sahih-muslim}. Bu ismi taşıyan romanlar arasında: [[passage/muwatta-1-174|1.174]].
+
+## İslami İçerik Ansiklopedisi'nde
+Kart, 'İlk' ismini önünde hiçbir şey olmayan bir isim olarak tanımlar ve El-Kayyim'in oğlu İbn Teymiyye ile Sa'di'den alıntı yapar; bunun Allah'ın yerleşik isimleri arasında olduğunu belirtir, ancak Güzel İsimler hakkında yazanların çoğu bunu anmıştır {cite:islamenc 104/1581}.

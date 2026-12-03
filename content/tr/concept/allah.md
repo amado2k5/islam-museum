@@ -2,8 +2,8 @@
 id: concept/allah
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/allah.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/allah.md}
 ---
 
 ## Genel Bakış
@@ -92,3 +92,11 @@ El-Gazali'nin "Uyanışı", gelişmiş Aş'ari inancı, sevgi, Tanrı'ya güvenm
 Erken tasavvufların inancı, İbn Teymiye, Vahhabilik ve modern Selefizme kadar uzanan kronolojik bir sınıflandırmadan ziyade 'doğru seleflerin' inancıyla yakından örtüşüyordu. Ansari Sufi akımı, konuşma sofistiklerini ve Tanrı'nın özelliklerini yorumlama girişimlerini reddederken, kendini yalnızca 'En Güzel İsimleri'nin ötesinde ortaya çıkaran Yüce Tanrı'ya inandı. İnananın iç duruşu, ruhun Tanrı'ya, adil yargıç ve en yüksek yardımcıya tam ve kendinden emin bir teslimiyetidir. Makalenin sonuna göre, bir Müslümanın 'Allah' adını söylerken kalbinde taşıdığı şey budur. Her dönem teolojide yeni araştırmalar üretir ve modern felsefeler ışığında konuları yeniden değerlendiren yeni bir teoloji bilimi kurabilir, ancak yaşayan tek Tanrı'ya, Dünyaların Rabbi ve Kıyamet Günü'nün Efendisine canlı bir dönüşle birlikte. {cite:encyclopaedia-of-islam-2 vol. 1 p. 436}
 
 Bibliyografya, makalede atıfta bulunulan İslami eserlerden (El-Buhari, Müslüman, El-Eş'ari, İbn Sina, İbn Hazm, El-Cüveyni, El-Gazali, İbn Rüşd, El-Razi, İbn Teymiyye, El-Teftazani, El-Cürcani, El-Sanusi, El-Bicuri, Muhammed Abduh) ve Vincent, Horton, Baines, MacDonald, Gardy, Anati ve diğerleri gibi Batılı çalışmalardan bahsetmektedir. {cite:encyclopaedia-of-islam-2 vol. 1 p. 436}
+
+## İslami İçerik Ansiklopedisi'nde
+Kart, "Allah" ismini gerçekten ibadet edilen Tanrı olarak, sevgi, umut ve korkuyla tanımlar ve O'nun En Güzel İsimlerin tüm anlamlarını ve tüm özelliklerini kapsayan bir isim olduğunu belirtir. Kartta İbn Teymiyye, İbn el-Kayyim ve İbn Sa'di'den alıntı yapılır ve oybirliğiyle kabul edilen isimlerden biri olarak tanımlanır {cite:islamenc 104/1543}.
+
+Kur'an'da adı geçen yerler arasında şu şekilde anılmaktadır: [[passage/quran-3-2|3:2]]، [[passage/quran-20-8|20:8]]، [[passage/quran-112-1|112:1]] {cite:islamenc 104/1543}.
+
+## İslami İçerik Ansiklopedisi'nde: Başka Bir Kart
+Ansiklopedi, gayrimüslimlere yönelik başka bir kimlik kartında, Allah'ın Büyük Yaratıcı, Dünyaların Rab'bi olduğu, her şeyi yaratan ve düzenlediğini, tüm yaratılışın yalnızca inanması ve ibadet etmesi gereken gerçek Tanrı olduğunu, ortaksız, aşkınlığın her şeyden önce bir olan ve O'nu tanımanın dinin ve rehberliğin temeli olduğunu belirtir. Bu, ansiklopedinin kendi sesiyle yaptığı savunuculuk söyleminin bir parçasıdır, müzenin kendi açıklaması değildir ve müze henüz bu konuda akademik bir kaynaktan bağımsız bir sunum eklememiştir. {cite:islamenc 115/35780}

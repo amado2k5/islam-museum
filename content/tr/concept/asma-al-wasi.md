@@ -2,12 +2,15 @@
 id: concept/asma-al-wasi
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/asma-al-wasi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/asma-al-wasi.md}
 ---
 
 ## Özet
-El-Vesi': bilgi, merhamet ve her şey için imzak konusunda geniş bir isimdir. El-Tirmidi'nin {cite:jami-al-tirmidhi} Ebu Hureyre'nin hadislerinde bahsedildiği üzere, Allah'ın En Güzel İsimleri listesinde 45. isimdir; İbn Kayyim el-Cevziyyah bu isimleri açıklamak için Jala al-Afham {cite:jala-afham-ibn-qayyim} adlı kitabında bir bölüm ayırmıştır.
+El-Vesi': bilgisi, merhameti ve her şey için en iyi imkânı olan geniştir. El-Tirmidi'de Ebu Hureyre'nin hadislerinde bahsedilen Allah'ın En Güzel İsimleri listesinde 45. isimdir {cite:jami-al-tirmidhi}; İbn Qayyim al-Jawziyyah, bu isimleri anlayışların açıklığa kavuşturulmasında açıklamak için bir bölüm ayırdı {cite:jala-afham-ibn-qayyim}.
 
 ## Yıllık
-Ebu Hureyre'nin hadisinde rivayet edilir: "Gerçekten Allah'ın doksan dokuz adı vardır, biri hariç yüzler; kim sayarsa cennete girer" {cite:sahih-muslim}.
+Ebu Hureyre'nin hadisinde şöyle geçmektedir: "Gerçekten Allah'ın doksan dokuz adı vardır, biri hariç yüz; kim sayarsa cennete girer." {cite:sahih-muslim}.
+
+## İslami İçerik Ansiklopedisi'nde
+Kart, "El-Vasi" ismini, her tanımın en eksiksiz ve eksiksiz anlamına sahip kişi olarak tanımlar. El-Tabari, El-Hattabi ve İbn Teymiyye'den alıntılar yapar ve En Güzel İsimler'de bir grup alimin onun düşmanı olduğunu belirtir; bunlar arasında İbn Hazm, İbn Hajar, İbn El-Arabi, El-Kurtubi, El-Halimi, El-Bayhaki, İbn El-Vazir, İbn El-Kayyim, El-Seydi, El-Uthaymin, El-Hamud ve El-Şerbasi gibi isimler yer alır {cite:islamenc 104/1577}.

@@ -2,12 +2,12 @@
 id: concept/al-zill-yawm-al-qiyama
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/al-zill-yawm-al-qiyama.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/al-zill-yawm-al-qiyama.md}
 ---
 
-## Özet
-Diriliş Günü'ndeki gölge, Allah'ın kullarına olan onurudur: Gölge dışında bir gölge olmayacağı gün onları kendi gölgesinde {cite:sahih-al-bukhari} gölgeleyecektir.
+## Genel Bakış
+Bugünün gölgesi, Tanrı'nın hizmetkârlarına olan onurudur: Gölgesi olmayan bir günde onları kendi gölgesinde gölgeler. {cite:sahih-al-bukhari}.
 
 ## Hadislerde
-İki Şeyh, Peygamber'den Ebu Hureyre'den rivayet etti: Allah'ın gölgesi altında gölge bırakacağı yedi kişi, Kendi gölgesinden başka bir gölge olmadığı gün: adil lider, Allah'a ibadet eden genç bir adam, kalbi camiye bağlı bir adam, Allah uğruna seven iki adam, etrafında toplanıp yollarını ayıran, 'Allah'tan korkarım' diyen bir kadının davet ettiği bir adam, sadaka verip sol elinin sağ elinin ne harcadığını bilmemesi için sakladığı bir adam; ve Allah'ı boş hatırlayan, gözleri taşan bir adam {cite:sahih-al-bukhari} {cite:sahih-muslim}.
+Ebu Hureyre'den iki Sahih, Peygamber'in şöyle dediğini belirtir: 'Gölge Günü'nde Allah'ın gölgesinde yedi gölge vardır, sadece O'nunki hariç' — adil bir hükümdar; Allah'a ibadet ederek yetişmiş genç bir adam; kalbi camiye bağlı bir adam; Allah uğruna birbirini seven iki kişi, buluşup yollarını ayıran; boylu ve güzel bir kadının çağırdığı ve 'Allah'tan korkuyorum' diyen bir adam; sağ elinin ne harcadığını bilmeden gizlice sadaka veren bir adam; ve gözleri taşan Allah'ı yalnız hatırlayan bir adam. {cite:sahih-al-bukhari} {cite:sahih-muslim}.

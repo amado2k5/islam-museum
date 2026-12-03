@@ -2,12 +2,17 @@
 id: concept/asma-al-hasib
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/asma-al-hasib.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/asma-al-hasib.md}
 ---
 
 ## Özet
-El-Hasib: Yaptıklarını hesap verdiği yeterli hizmetkarlar. El-Tirmidi'nin {cite:jami-al-tirmidhi} Ebu Hureyre'nin hadislerinde bahsedilen Allah'ın En Güzel İsimleri listesinde 40. isimdir; İbn Kayyim el-Cevziyah bu isimleri açıklamak için Jala al-Afham {cite:jala-afham-ibn-qayyim} adlı eserinde bir bölüm ayırmıştır.
+El-Hasib: Yeter, yaptıklarından sorumlu olan kullarıdır. El-Tirmidi'nin Ebu Hurere hadislerinde bahsedildiği üzere, Allah'ın En Güzel İsimleri listesinde 40. isimdir {cite:jami-al-tirmidhi}; İbn Qayyim al-Jawziyyah, bu isimleri anlayışların açıklığa kavuşturulmasında açıklamak için bir bölüm ayırdı {cite:jala-afham-ibn-qayyim}.
 
 ## Yıllık
-Ebu Hureyre'nin hadisinde rivayet edilir: "Gerçekten Allah'ın doksan dokuz adı vardır, biri hariç yüzler; kim sayarsa cennete girer" {cite:sahih-muslim}.
+Ebu Hureyre'nin hadisinde şöyle geçmektedir: "Gerçekten Allah'ın doksan dokuz adı vardır, biri hariç yüz; kim sayarsa cennete girer." {cite:sahih-muslim}.
+
+## İslami İçerik Ansiklopedisi'nde
+Kart, "El-Haseeb" adını, O'na güvenen inanan kulları için Yeterli olarak tanımlar; O'nun kulularının yaptıklarını bilen ve onlardan sorumludurlar. Anlamıyla ilgili olarak El-Zececici ve El-Sâdi'den alıntılar yapar ve en güzel isimlerde bir grup âlimin onun düşmanı olduğunu, aralarında İbn Mandah, El-Halimi, El-Bayhaki, İbn El-Arabi, İbn Vezir, İbn Hacer, El-Seydi ve El-Uteymin gibi isimler yer alır {cite:islamenc 104/1606}.
+
+Kur'an'da adı geçen yerler arasında şu şekilde anılmaktadır: [[passage/quran-4-6|4:6]]، [[passage/quran-4-86|4:86]]، [[passage/quran-33-39|33:39]] {cite:islamenc 104/1606}.

@@ -2,12 +2,17 @@
 id: concept/asma-al-rauf
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/asma-al-rauf.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/asma-al-rauf.md}
 ---
 
 ## Özet
-En Merhametli: Kullarına En Merhametli. O, Ebu Hureyre'nin Tirmidi'deki hadislerinde {cite:jami-al-tirmidhi} bahsedilen Allah'ın En Güzel İsimleri listesinde 83. sırada yer alır; İbn Kayyim el-Cevziyyah bu isimleri açıklamak için Cela el-Afham'da {cite:jala-afham-ibn-qayyim} bir bölüm ayırmıştır.
+El-Ra'uf: Kullarına En Merhametli Olan. El-Tirmidi'nin Ebu Hureyre'nin hadislerinde bahsedildiği üzere, Allah'ın En Güzel İsimleri listesinde 83. sırada yer alan isimdir {cite:jami-al-tirmidhi}; İbn Qayyim al-Jawziyyah, bu isimleri anlayışların açıklığa kavuşturulmasında açıklamak için bir bölüm ayırdı {cite:jala-afham-ibn-qayyim}.
 
 ## Yıllık
-Ebu Hureyre'nin hadisinde rivayet edilir: "Gerçekten Allah'ın doksan dokuz adı vardır, biri hariç yüzler; kim sayarsa cennete girer" {cite:sahih-muslim}.
+Ebu Hureyre'nin hadisinde şöyle geçmektedir: "Gerçekten Allah'ın doksan dokuz adı vardır, biri hariç yüz; kim sayarsa cennete girer." {cite:sahih-muslim}.
+
+## İslami İçerik Ansiklopedisi'nde
+Kart, 'Al-Ra'uf' ismini kullarına karşı son derece merhametli ve merhametli olarak tanımlar, bu isimle ilgili El-Kayyim ve El-Seydi'nin oğlu İbn Teymiyye'den sözler aktarır ve Yüce Tanrı'nın yerleşik isimlerinden biri olduğunu belirtir, oysa En Güzel İsimler hakkında yazanların çoğu onu anmıştır {cite:islamenc 104/1605}.
+
+Kur'an'da adı geçen yerler arasında şu şekilde anılmaktadır: [[passage/quran-2-143|2:143]]، [[passage/quran-3-30|3:30]]، [[passage/quran-16-7|16:7]] {cite:islamenc 104/1605}.
