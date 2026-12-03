@@ -18,5 +18,5 @@ relations:
   - { type: mentions, target: person/muhammad, sources: [source/sahih-al-bukhari, source/hadith-api-fawazahmed0] }
 tags: [bunuwwa-browser]
 provenance: { layer: own-research, source: "fawazahmed0/hadith-api (Unlicense), edition ara-bukhari, hadith 5991 (book-section 78); full text as published", generated_by: "Devin (SWE-2 Medium)", model: "swe-2-medium", run: "bunuwwa-enrich-1" }
-sources: [source/sahih-al-bukhari, source/hadith-api-fawazahmed0]
+sources: [source/sahih-al-bukhari, source/hadith-api-fawazahmed0, source/islamenc]
 status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 Medium) from the hadith-api Arabic edition; label and summary are the museum's own words" }

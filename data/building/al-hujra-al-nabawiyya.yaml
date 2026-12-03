@@ -35,6 +35,6 @@ relations:
   - { type: related_to, target: person/al-walid-ibn-abd-al-malik, note: "أمر بهدم بيوت أزواج النبي وإدخالها", sources: [source/al-bidaya-wal-nihaya, source/subul-huda-salihi] }
   - { type: related_to, target: person/said-ibn-al-musayyab, note: "أنكر إدخال الحجرة", sources: [source/al-bidaya-wal-nihaya, source/subul-huda-salihi] }
   - { type: related_to, target: building/al-qubba-al-khadra, note: "القبة فوق الحجرة", sources: [source/al-bidaya-wal-nihaya] }
-sources: [source/al-bidaya-wal-nihaya, source/dalail-al-nubuwwa-bayhaqi, source/subul-huda-salihi, source/siyar-alam-nubala]
+sources: [source/al-bidaya-wal-nihaya, source/dalail-al-nubuwwa-bayhaqi, source/subul-huda-salihi, source/siyar-alam-nubala, source/islamenc]
 provenance: { layer: own-research, source: "البداية والنهاية ج3 ص300 وج5 ص87، ودلائل النبوة ص3389-3390، وسبل الهدى المجلد الرابع ص2005-2007، وسير أعلام النبلاء ص140-141؛ أرقام الصفحات أرقام صفحات المسح", generated_by: "Claude (claude-sonnet-5-5)", model: "claude-sonnet-5-5", run: "wasaya-browser-1" }
 status: { review: draft, completeness: 2, generated_by: "Claude (claude-sonnet-5-5); wasaya-browser-1" }

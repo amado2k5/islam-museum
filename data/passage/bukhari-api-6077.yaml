@@ -17,5 +17,5 @@ relations:
   - { type: part_of, target: passage/bukhari-kitab-78 }
   - { type: mentions, target: concept/halal-haram, sources: [source/sahih-al-bukhari, source/hadith-api-fawazahmed0] }
 provenance: { layer: own-research, source: "fawazahmed0/hadith-api (Unlicense), edition ara-bukhari, hadith 6077 (book 78 hadith 105); matn excerpt of at most 55 words, honorific formulas left out", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "halal-hadithapi-1" }
-sources: [source/sahih-al-bukhari, source/hadith-api-fawazahmed0]
+sources: [source/sahih-al-bukhari, source/hadith-api-fawazahmed0, source/islamenc]
 status: { review: draft, completeness: 1, generated_by: "Claude (claude-fable-5-2) from the hadith-api Arabic edition; label and summary are the museum's own words" }

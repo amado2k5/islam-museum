@@ -72,3 +72,6 @@ translators: []
 
 ## من برنامج المنجيات ⁦(عمر عبد الكافي)⁩
 يصف عمر عبد الكافي تواضع النبي، فيقول إنه كان يجلس بين أصحابه فلا يُميَّز منهم، وإن رجلًا ارتعد من هيبته فطمأنه، وإنه عاش بتواضعه واحدًا بين الجميع. {cite:assabile-omar-abdelkafy al-manjeyat/ep07 00:03:00} {cite:assabile-omar-abdelkafy al-manjeyat/ep07 00:03:30} {cite:assabile-omar-abdelkafy al-manjeyat/ep07 00:04:00} ويرى أن من رفعه الله منصبًا وجب أن يزداد قربًا من الناس وقضاءً لحوائجهم، وأن العلماء الصادقين كلما زادوا علمًا زادوا تواضعًا. {cite:assabile-omar-abdelkafy al-manjeyat/ep07 00:13:00} {cite:assabile-omar-abdelkafy al-manjeyat/ep07 00:15:00} {cite:assabile-omar-abdelkafy al-manjeyat/ep07 00:23:00}
+
+## في موسوعة المحتوى الإسلامي
+تعد البطاقة التواضع وترك الكبر من أجل ما أمر به الشرع ومن أهم شعب الإيمان، وتصفه بأنه خلق الصالحين جميعًا ومن أخلاق العقلاء، وتقول إن دين العبد لا يصلح مع الكبر. {cite:islamenc 114/22434}
