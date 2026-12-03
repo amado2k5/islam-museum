@@ -2,12 +2,12 @@
 id: person/al-hakam-ibn-aban
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
 status: {review: draft}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/al-hakam-ibn-aban.md}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/al-hakam-ibn-aban.md}
 ---
 ## Özet
-El-Hakam bin Aban, ustalığında titiz bir âlimdi ve dua boncuklarıyla yüzenler arasındaydı. [[person/abu-nuaym-al-asbahani-ahmad|Ebu Nu'aym, onun biyografisini ']] Hilyat al-Awliya [[work/hilyat-al-awliya|'nın onuncu cildinde (basılı biyografi 496) 140 ve 141. sayfalarda sunar ve biyografi 141. sayfanın sonunda taranmıştır. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/140} {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/141}]]
+El-Hakam bin Aban liderliğinde gayretliydi ve yüzücüler arasında Tanrı'ya bir yücelik vardı. [[person/abu-nuaym-al-asbahani-ahmad|Abu Evet]] Ona onuncu ciltte haber verir [[work/hilyat-al-awliya|Al-Awliyah Halliyat]], 496 numaralı ve seri 497, sayfa 140 ve 141'de basılmıştır. Bildirim taraması sayfa 141'in altında sona erer. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/140} {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/141}
 
 ## Denizde uyumak
-İshaq ibn al-Daif, Awf halkından bir şeyhten, Al-Hakam bin Aban'ın geceleri namaz kıldığını, uykuya daldığında denize atladığını ve 'Balinalarla birlikte Allah'ı övüyorum.' dediğini anlatır. Onu tanımlayan bir kelime taramada belirsizdir ve burada da kesinleşmemiştir. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/141}
+Awf'ın önde gelen alimlerinden İshaq ibn al-Daif, el-Hakam bin Aban'ın bütün gece namaz kıldığını ve uykuya daldığında kendini denize atarak şöyle dediğini anlatır: Allah'ı balıkla yüceltiyorum. Durumunu anlatan bir kelime taramada belirsizdir ve burada bahsedilmemiştir. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/141}

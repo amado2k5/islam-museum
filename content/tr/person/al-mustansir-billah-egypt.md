@@ -2,16 +2,16 @@
 id: person/al-mustansir-billah-egypt
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/al-mustansir-billah-egypt.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/al-mustansir-billah-egypt.md}
 ---
-## Özet
-El-Mustansir Billah II, Ahmed Ebu el-Kasim bin el-Zahir, Mısır'daki ilk Abbasi halifesiydi. {cite:tarikh-khulafa-minhaj-1434 p.723-724}
+## Genel Bakış
+El-Mustansir Billah II, Ebu el-Kasım Ahmed bin el-Zahir, Mısır'daki ilk Abbasi halifesi. {cite:tarikh-khulafa-minhaj-1434 p.723-724}
 
-## Kahire'deki Satış
-Bağdat'ta hapsedildi, ancak Tatarlar aldığında serbest bırakıldı ve Irak'taki Araplara kaçtı. Sonra Baybars'ı ziyaret etti ve halifelik üç buçuk yıl sona erdikten sonra, 659 Hicri yılının 13'ünde bağlılık yemini etti. {cite:tarikh-khulafa-minhaj-1434 p.723-724}
+## Kahire'de Sadakat
+Bağdat'ta hapsedilmiş ve Tatarlar burayı ele geçirince serbest bırakılmıştı. Irak Araplarına kaçtı. Sonra Baybars'a geldi ve halifelik üç buçuk yıl boş kaldıktan sonra, 659 H Recep'in on üçüncüsünde ona bağlılık verdi. {cite:tarikh-khulafa-minhaj-1434 p.723-724}
 
-## Irak'a yürüyüş
-Irak'a gitmeye karar verdi, bu yüzden Sultan ona bin altmış bin dinar ve altmış bin dirhem hazırladı. El-Hadisa ve Hit'i fethetti, ardından Tatarlarla karşılaştı. {cite:tarikh-khulafa-minhaj-1434 p.723-724}
+## Irak'a Yolculuk
+Irak'a gitmeye karar verdi ve Sultan bir milyon dinar ve altmış bin dirhem ile artırdı. Haditha ve Bahaba şehirlerini ele geçirdi, ardından Tatarlarla görüştü. {cite:tarikh-khulafa-minhaj-1434 p.723-724}
 
-660 Hicri yılında, Muharrem ayının üçüncü günündeki savaşta öldürüldü. Öldüğü söylenir, bazıları teslim olup kaçtığını söyler. {cite:tarikh-khulafa-minhaj-1434 p.723-724}
+660 Hicri Muharrem'in üçüncü Muharebesi'nde öldü. Öldüğü söylenir, bazıları ise hayatta kalıp kaçtığını söyler. {cite:tarikh-khulafa-minhaj-1434 p.723-724}

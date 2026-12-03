@@ -2,21 +2,24 @@
 id: person/al-kisai
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/person/al-kisai.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/al-kisai.md}
 ---
 ## Özet
-Kufa ve benzeri bölgelerde Kur'an tilavetinin üstadı ve el-Hadi, el-Amin ve el-Raşid'in hocası olan Ali ibn Hamza el-Kisa'i. Rayy'da defnedilmiştir. {cite:muruj-al-dhahab p. 331}
+Kufa ve benzeri yerlerin okunmasının ustası, rehber, güvenilir ve doğru öğretmen Ali ibn Hamza al-Kisai. Rayy'de defnedildi. {cite:muruj-al-dhahab p. 331}
 
-El-Mas'udi, onun El-Raşid ile birlikte Rayy'a seyahat ettikten sonra 189 Hicri yılında öldüğünü belirtir. {cite:muruj-al-dhahab p. 331}
+Al-Mas'udi, Al-Rashid ile birlikte Rayy'e seyahat ettikten sonra 189 Hicri yılında öldüğünü belirtir. {cite:muruj-al-dhahab p. 331}
 
-İbn el-Nadim, onun Kûfe'den yedi Kur'an okuyucusundan biri olduğunu, Arap olmayan bir soydan geldiğini ve çeşitli ülkelere seyahat ettiğini söylüyor. {cite:fihrist-ibn-al-nadim p. 76}
+İbn el-Nadim, onun Kufa'dan gelen yedi okuyucudan biri olduğunu, aslen Arap olmayan bir ülkeden olduğunu ve farklı topraklar arasında seyahat ettiğini söyler. {cite:fihrist-ibn-al-nadim p. 76}
 
-İbn el-Nadim, Sibawayh ile yaptığı tartışmayı anlatır; bu tartışmada, belagatli Bedevilerin görüşünü aradılar ve hakikat el-Kisa'i'den yanaydı. {cite:fihrist-ibn-al-nadim p. 143}
+İbn el-Nadim, Sibawayh ile tartıştığını ve bunun doğru görüşün el-Kisai ile olduğunu bildirir. {cite:fihrist-ibn-al-nadim p. 143}
 
-## Taberi'nin Cami' el-Bayan adlı eserine olan etkisi
-Araştırma, Ali ibn Hamza el-Kisa'i'yi (ö. 182 Hicri) [[person/al-tabari|el-Taberi'yi etkileyen dil ve gramer âlimleri arasında saymaktadır]]. Yaqut'un, el-Taberi'nin tefsirinde el-Kisa'i'nin yazılarından ve el-Farra', el-Akhfash ve Qutrub'un kitaplarından bir kelime ve anlam derlemesinden bahsettiğini, ancak isimlerini belirtmemiş olabileceğini söylediğini aktarmaktadır. {cite:qiraat-inda-al-tabari-thesis-umm-al-qura p.50} {cite:qiraat-inda-al-tabari-thesis-umm-al-qura p.51}
+## Al-Tabari'nin Al-Bayan Comprehensive Üzerindeki Etkisi
+Ali ibn Hamza al-Kisai (ö. 182 Hicri) araştırması, kendisini etkileyen dilbilimci ve dilbilimcilerden biri olarak kabul edilir. [[person/al-tabari|el-Tabari]], ve Yakut'tan bildirilir ki, el-Taberi, tafsirinde el-Kisai'nin sözlerinden ve el-Farra, el-Akhfaş ve Kutrub kitaplarından derlenen konuşma ve anlamlardan bahsetmiş, ancak belki de bunları isimlendirmemiştir. {cite:qiraat-inda-al-tabari-thesis-umm-al-qura p.50} {cite:qiraat-inda-al-tabari-thesis-umm-al-qura p.51}
 
-## İbn el-Cezari'ye göre rivayet ve okunuş zinciri
+## İletim zinciri ve İbn el-Cezeri tarafından okunması
 
-İbn el-Ceziri ona Ebu el-Hasan Ali ibn Hamza ibn Abdullah ibn Bahman ibn Fayruz el-Kisa'i el-Kufi adını verir. [[person/hamza-al-zayyat|Hamza'nın yanında eğitim gördü]] ve bilgisini ondan aldı. Ayrıca Muhammed ibn Abd el-Rahman ibn Abi Leyla ve [[person/isa-ibn-umar-al-hamdani|İsa ibn Ömer el-Hamdani'nin yanında da eğitim gördü]]. Kur'an'ın harflerini Ebu Bekir ibn Ayyaş, İsmail ibn Cafer ve Zeyde ibn Kudama'dan rivayet etti. {cite:nashr-dahman-damascus-1345-v1 p. 182} {cite:nashr-dahman-damascus-1345-v1 p. 183} En yaygın kabul gören rivayete göre, 189 Hicri yılında yetmiş yaşında vefat etti. Zamanının Kur'an tilaveti konusunda önde gelen otoritesi ve aralarındaki en bilgili kişiydi. İbn el-Enberi'nin onun dilbilgisinde en bilgili kişi, nadir sözcükler konusunda eşsiz ve Kur'an bilgisinde emsalsiz olduğunu söylediği rivayet edilir. İnsanlar ona o kadar çok akın ederdi ki, tilavet sayısını takip edemezdi. Böylece onları bir araya toplar, bir sandalyeye oturur ve Kur'an'ı baştan sona okurdu; onlar da onu dinler ve heceleri ve başlangıçlarını bile ezberlerlerdi. İbn Ma'in, daha doğru bir aksana sahip birini hiç görmediğini söylemiştir. {cite:nashr-dahman-damascus-1345-v1 p. 183} Rivayet edenleri [[person/abu-al-harith-al-layth|Ebu el-Harith]] ve [[person/abu-umar-al-duri|el-Duri'dir]] ve İbn el-Cezari, okunuşu için altmış dört isnad zinciri saymıştır. {cite:nashr-dahman-damascus-1345-v1 p. 182}
+İbn el-Cezeri ona Ebu el-Hasan Ali ibn Hamza ibn Abdullah ibn Bahman ibn Fairuz al-Kisai al-Kufi dedi. Eğitim aldı [[person/hamza-al-zayyat|Hamza]] ayrıca Muhammed ibn Abd al-Rahman ibn Ebi Leyla'nın yanında da eğitim aldı ve [[person/isa-ibn-umar-al-hamdani|İsa bin Ömer El-Hamdani]], ve Ebu Bekir bin Eyyash, İsmail ibn Ca'far ve Zeyde ibn Kudeme'den gelen mektupları anlattı. {cite:nashr-dahman-damascus-1345-v1 p. 182} {cite:nashr-dahman-damascus-1345-v1 p. 183} En ünlü görüşe göre 189 Hicri yılında, yetmiş yaşında vefat etti. Zamanının en önde gelen ve en bilgili şiir okuma kişisiydi. İbn el-Anbari'den rivayet edilir ki, dilbilgisi konusunda en bilgili, nadir kelimelerde en birleşik ve Kur'an'da en birleşik olandı. İnsanlar ona akın ederdi, ta ki o, okumayı ustalaşamayınca. Onları bir araya getirir, bir sandalyeye oturur ve Kur'an'ı baştan sona okur, ayetleri ve prensipleri bile dikkatle dinler ve titizlikle okuyordu. İbn Ma'in, ondan daha özgün bir lehçe bulmadığını söyler. {cite:nashr-dahman-damascus-1345-v1 p. 183} Ve vizyonu [[person/abu-al-harith-al-layth|Abu al-Harith]] و [[person/abu-umar-al-duri|Lig]], ve İbn el-Cezari okumak için altmış dört iletin zinciri saydı. {cite:nashr-dahman-damascus-1345-v1 p. 182}
+
+## İslami İçerik Ansiklopedisi'nde
+Kartta onun El-Kufi'nin özgürleştirilmiş kölesi Ebu el-Hasan Ali ibn Hamza el-Esadi olduğu belirtilir; lakabı el-Kisai, imrama girdiği pelerininden esinlenerek ve Arapça okuma ustası olarak adlandırılmıştır {cite:islamenc 108/10368}.

@@ -2,17 +2,17 @@
 id: person/al-muafa-al-nahrawani
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/al-muafa-al-nahrawani.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/al-muafa-al-nahrawani.md}
 ---
-## Özet
-Nahrawan halk {cite:fihrist-ibn-al-nadim p. 328-329} ından bir yargıç olan Abu al-Faraj al-Ma'afa ibn Zakeriya al-Nahrawani.
+## Genel Bakış
+Nahrawan'dan bir yargıç olan Abu al-Faraj al-Mu'fi ibn Zakeriya al-Nahrawani. {cite:fihrist-ibn-al-nadim p. 328-329}
 
-## İbn el-Nadeem'de
-İbn el-Nadim, Ebu Ca'far el-Taberi'nin okulunda döneminin birleştiricisi ve kitaplarını ezberleyen, birçok bilimde yetenekli, son derece zeki ve hızlı yanıt veren biri olduğunu söyler {cite:fihrist-ibn-al-nadim p. 328-329}. Hukuk, teoloji, dilbilgisi ve diğer alanlarda elliden fazla eser yazmıştır.
+## İbn el-Nadim'de
+İbn el-Nadim, onun Ebu Ca'fer el-Tabari okulunda kendi döneminde eşsiz bir figür olduğunu, kitaplarını ezberleyen, birçok bilimde bilgili, çok zeki ve hızlı yanıt veren biri olduğunu söyler. Yaklaşık elli adet fıkıh, teoloji, dilbilgisi ve diğer konularda eserleri vardı. {cite:fihrist-ibn-al-nadim p. 328-329}
 
 ## Kitaplar
-Kitapları arasında şunlar yer alır: El-Nehrir ve El-Neqr fi Usul el-Fiqh, El-Hudud ve El-Ükud, El-Murşid fi el-Fiqh, El-Muhadhar ve el-Sigirat, el-Tabari'nin Şerh al-Khafif adlı eseri, Davud bin Ali'nin Çürütmesi ve El-Celis ve el-Celis el-Anis {cite:fihrist-ibn-al-nadim p. 328-329}.
+Kitapları arasında "Al-Mahrir" ve "Al-Manqar" fıkıh ilkeleri üzerine çalışmak, "Al-Hudud wa al-'Aqd," "Al-Murshid" fıkıh üzerine çalışmak, "Al-Mahdir wa Al-Sigilah" (Al-Khafif Al-Tabari üzerine yorum) ve "Al-Jisas wa Al-Anis" bulunmaktadır. {cite:fihrist-ibn-al-nadim p. 328-329}
 
 ## Araştırmacılar İçin Notlar
-- İkinci kaynak (Gold Meadows) sayfasız olarak verilerde listelenmiştir; ek bir kaynak gerektirir. Sabit tarih yoktur.
+- İkinci kaynak (altın çayır) sayfasız olarak verilerde listelenmiştir; ek bir kaynak gerektirir. Tarih yok.

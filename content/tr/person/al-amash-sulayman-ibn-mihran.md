@@ -2,8 +2,8 @@
 id: person/al-amash-sulayman-ibn-mihran
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/al-amash-sulayman-ibn-mihran.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/al-amash-sulayman-ibn-mihran.md}
 ---
 ## Özet
 Ebu Muhammed Süleyman ibn Mihran el-A'mash, hadis âlim, şifmetçi ve tersâhmetçidir. Zayıf görme yetisi nedeniyle el-A'maş lakabını almıştır. {cite:mawsuat-a3lam-ulama-adaba}
@@ -20,3 +20,6 @@ El-Emeş, Ebu Muhammed Süleyman bin Mihran, Kufe'de yaşamış bir hadis âlimi
 
 ## Okuma ve Yakınlığı
 Onun okumaları, İbn Mes'ud ve babamın tarzını takip etti ve en bilinen okumalardan biri olarak kabul edilir. Ali'nin hayranıydı ve şair Seyyid el-Himyari'ye o halifeyi övmek için yazılmış övgüler materyalini sağladığı söylenir. {cite:encyclopaedia-of-islam-2 vol. 1 p. 453}
+
+## İslami İçerik Ansiklopedisi'nde
+Kartta kendisi Süleyman bin Mihran el-Kahili Ebu Muhammed el-Kufi, lakaplı El-A'maş olarak tanımlanır ve 61 Hicri doğumlu imam, hadis âlimi ve şivitçi Şeyh al-İslam olarak tanımlanır; Allah Kitabı'nı okuma, hadis ezberleme ve miras yasaları konusunda en bilgili kişilerden biri olarak tanımlanır. {cite:islamenc 108/10299}.
