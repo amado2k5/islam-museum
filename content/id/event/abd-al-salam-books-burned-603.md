@@ -2,8 +2,8 @@
 id: event/abd-al-salam-books-burned-603
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/event/abd-al-salam-books-burned-603.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/event/abd-al-salam-books-burned-603.md}
 ---
 ## Ringkasan
 Pada tahun 603 H, Khalifah Rukni Abd al-Salam ibn Sheikh Abd al-Qadir al-Jili ditangkap, buku-bukunya dibakar, dan korupsinya dikutuk. Ia sendiri bersekongkol melawan Ibn al-Jawzi hingga ia mengalami masalah.

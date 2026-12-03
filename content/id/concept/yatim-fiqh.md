@@ -2,9 +2,9 @@
 id: concept/yatim-fiqh
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
 status: draft
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/concept/yatim-fiqh.md}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/concept/yatim-fiqh.md}
 ---
 ## Ringkasan
 
@@ -12,7 +12,7 @@ Yatim Piatu
 
 Definisi: Dalam bahasa, yatim piatu adalah individu, dan segala sesuatu dihargai oleh yang setara. Yatim piatu adalah kesendirian atau kehilangan ayah. Ibn al-Sikkit berkata: Yatim piatu di antara manusia berasal dari pihak ayah, dan di antara hewan dari pihak ibu. Dalam istilah, seseorang yang ayahnya meninggal sebelum pubertas, menurut hadits 'tidak lengkap setelah mimpi basah.' {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17968}
 
-Istilah terkait: anak dari perselingkuhan (lihat anak dari perselingkuhan, hlm. 1), dan hubungan antara keduanya adalah keduanya tidak memiliki ayah, kecuali bahwa anak dari perselingkuhan tidak memiliki ayah secara hukum, dan anak yatim itu memiliki ayah. Dan anak li'an, dan kaitannya adalah bahwa anak yatim kehilangan ayahnya setelah ia lahir, dan anak dari li'an tidak memiliki ayah yang sah. Dan yang tidak sah, dan hubungannya adalah bahwa anak yang ditemukan mungkin muncul kepadanya, tetapi anak yatim itu kehilangan ayahnya setelah ia lahir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17968} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17969}
+Istilah terkait: anak dari perselingkuhan (lihat anak dari perselingkuhan, hlm. 1), dan hubungan antara keduanya adalah keduanya tidak memiliki ayah, kecuali bahwa anak dari perselingkuhan tidak memiliki ayah secara hukum, dan anak yatim itu memiliki ayah. Dan anak li'an, dan kaitannya adalah bahwa anak yatim kehilangan ayahnya setelah ia lahir, dan anak dari li'an tidak memiliki ayah yang sah. Dan yang tidak sah, dan hubungannya adalah bahwa anak yang ditemukan mungkin muncul kepadanya, tetapi anak yatim itu kehilangan ayahnya setelah ia lahir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17968}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17969}
 
 Kebaikan kepada anak yatim: Perlu merawat mereka, menunjukkan kebaikan, dan bersikap baik kepada mereka, seperti yang dikatakan Nabi, "Aku dan orang yang menopang anak yatim adalah seperti ini," dan Allah melarang penindasan, penghinaan, dan penindasan. Buktinya adalah firman Allah Yang Maha Kuasa dalam Surah Ad-Dua (ayat 9). {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17969}
 
@@ -32,7 +32,7 @@ Sewa yatim piatu dan properti yatim piatu: Masalah ini bercabang hingga pada tit
 
 Menggadaikan properti yatim piatu: Properti tersebut dapat menjadi hak milik anak di bawah umur atau eksekutor. Pendapat para ahli hukum mempertimbangkan hak asuh. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17971}
 
-Pemberian harta yatim piatu: Jika tanpa kompensasi, maka tidak diperbolehkan menurut konsensus para ahli hukum; jika harus dipertimbangkan, para ahli hukum berbeda pendapat tentang hal itu. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17971} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17972}
+Pemberian harta yatim piatu: Jika tanpa kompensasi, maka tidak diperbolehkan menurut konsensus para ahli hukum; jika harus dipertimbangkan, para ahli hukum berbeda pendapat tentang hal itu. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17971}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17972}
 
 Zakat tentang kekayaan yatim piatu: Para ahli hukum berbeda pendapat mengenai kewajiban zakat atas kekayaan yatim piatu, dan mempertimbangkan zakat. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17972}
 
@@ -46,3 +46,6 @@ Mengangkat penghalang dari seorang yatim piatu: Ia mengangkat penghalang itu dan
 
 Wasiat untuk anak yatim: Hanafi, Maliki, dan Shafi'i berpendapat bahwa wasiat kepada 'anak yatim putra si anu' diperbolehkan jika mereka dikurung, karena wasiat itu dibuat untuk mereka bersama barang-barang mereka, dan sah seolah-olah ia mewariskan kepada anak yatim di rumah ini. Bahkan jika mereka tidak dikurung, wasiat diperbolehkan dan diberikan kepada orang miskin menurut Hanafi dan Syafi'i, karena jika diberikan kepada orang kaya, wasiat itu akan dibatalkan akibat ketidaktahuan. Beberapa berpendapat bahwa menjadi muda dan terpisah dari ayah adalah penyebab kebutuhan terbesar. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17973}
 Orang kaya dan miskin dianggap setara menurut Hanafi, Hanbali, dan salah satu aliran Shafi'i, karena dalam bahasa, yatim piatu adalah orang yang ayahnya meninggal sebelum mencapai masa pubertas, dan maknanya tidak terkait dengan kekayaan atau kemiskinan. Hanbalis menganggap kehendak sah dan diterapkan sama rata pada orang miskin dan kaya, karena kehendak untuk orang kaya adalah cara mendekatkan diri kepada Tuhan. Syafi'i dan Hanbal menyatakan bahwa wasiat untuk anak yatim tidak mencakup anak yang berzina atau yang diasingkan oleh li'an, sedangkan menurut Shafi'i, wasiat tidak termasuk anak yang ditinggalkan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17973}
+
+## Dalam Ensiklopedia Konten Islam
+Kartu tersebut menyebutkan bahwa Syariah mendorong kepedulian terhadap hak-hak anak yatim dan menjadikannya sebagai salah satu perbuatan terbaik, mendefinisikan anak yatim sebagai anak yang belum mencapai pubertas dan kehilangan ayahnya. Tidak ada orang yang kehilangan ibu atau ayah setelah mencapai kedewasaan tidak termasuk. {cite:islamenc 114/22442}

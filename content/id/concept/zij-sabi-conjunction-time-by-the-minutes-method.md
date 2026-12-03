@@ -2,11 +2,11 @@
 id: concept/zij-sabi-conjunction-time-by-the-minutes-method
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/concept/zij-sabi-conjunction-time-by-the-minutes-method.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/concept/zij-sabi-conjunction-time-by-the-minutes-method.md}
 ---
 ## Ringkasan
-Al-Battani menggambarkan aliran pemikiran lain untuk menentukan waktu pertemuan dalam menit, yaitu mengalikan jam pertemuan sedang setelah tengah hari dengan dua setengah menit. Jika mencapai tiga puluh menit, pertemuan diadakan pada tengah malam; jika kurang, sebelum tengah malam; jika lebih lama, maka setelahnya. {cite:zij-sabi-nallino-byblion p.145}.
+Al-Battani menjelaskan metode lain untuk menemukan waktu kopling dalam menit: konjungsi ekuivalen di sore hari dikalikan dua setengah menit. Jika hasil kali tiga puluh menit, konjungsi terjadi pada tengah malam; jika kurang, itu sebelum tengah malam; jika lebih, maka lebih lambat. {cite:zij-sabi-nallino-byblion p.145}.
 
-## Konversi menit menjadi laci
-Notulen yang dihasilkan diperlakukan seolah-olah itu adalah langkah, dan detik sebagai menit. Kemudian waktu siang dan malam diketahui. Jika langkah-langkah tersebut kurang dari jam siang, pertemuan dianggap siang hari, dibagi dengan seperenam jam siang hari untuk mengurangi jam waktu setelah tengah hari. {cite:zij-sabi-nallino-byblion p.145}.
+## Konversi menit menjadi derajat
+Menit yang dihasilkan diperlakukan sebagai derajat dan detik sebagai menit; kemudian waktu siang dan malam ditentukan. Jika derajat kurang dari jam siang dikalikan jam, konjungsi sesuai dengan hari, dan hasilnya dibagi seperenam siang hari untuk memberikan jam siang musiman. {cite:zij-sabi-nallino-byblion p.145}.

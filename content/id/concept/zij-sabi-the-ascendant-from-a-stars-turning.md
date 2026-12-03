@@ -2,11 +2,11 @@
 id: concept/zij-sabi-the-ascendant-from-a-stars-turning
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/concept/zij-sabi-the-ascendant-from-a-stars-turning.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/concept/zij-sabi-the-ascendant-from-a-stars-turning.md}
 ---
 ## Ringkasan
-Al-Battani mendefinisikan kenaikan dengan menambahkan peristiwa astronomi sejak terbit planet ke waktu naik yang sesuai dengan bagian di mana bintang terbit di wilayah tersebut, sehingga dikenal sebagai keluaran naik dan pusat langit seperti yang ditunjukkan di atas. Di sisi lain, retrograde diambil untuk mengurangi waktu naik antara langit dan planet dalam astronomi murni jika planet berada di timur, dan meningkatkannya jika berada di barat. {cite:zij-sabi-nallino-byblion pp.55-56}.
+Selimut naik ditemukan dengan menambahkan bagian bola yang telah terbalik sejak bintang naik ke waktu naik versus bagian yang naik bersama bintang dalam iklim; akibatnya, langit naik dan tengah ditemukan dengan prosedur sebelumnya. Metode lain mengambil busur balik dan menguranginya dari waktu naik ke bagian yang mencapai bintang di bola kanan saat bintang berada di sisi timur, dan menambahkannya saat berada di barat. {cite:zij-sabi-nallino-byblion pp.55-56}.
 
-## Tujuan pengukuran
-Inilah tujuan awal bab ini: untuk mengekstrak terbit dan pusat langit dari pengukuran satu planet, tanpa mengukur matahari. {cite:zij-sabi-nallino-byblion p.56}.
+## Apa tujuan pengukuran?
+Ini melengkapi tujuan awal bab tersebut, yaitu untuk menurunkan titik tengah naik dan langit dari mengukur satu bintang tanpa mengukur matahari. {cite:zij-sabi-nallino-byblion p.56}.

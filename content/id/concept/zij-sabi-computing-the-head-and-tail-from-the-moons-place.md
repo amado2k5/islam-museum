@@ -2,11 +2,11 @@
 id: concept/zij-sabi-computing-the-head-and-tail-from-the-moons-place
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/concept/zij-sabi-computing-the-head-and-tail-from-the-moons-place.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/concept/zij-sabi-computing-the-head-and-tail-from-the-moons-place.md}
 ---
 ## Ringkasan
-Al-Battani mengambil posisi kepala utara, yang disebut kepala al-Jawzahr, dengan medium diekstraksi selama waktu yang diperlukan sesuai diagram yang disebutkan dalam ekstraksi media. Yang sampai ke medium tersebut dilemparkan keluar dari lingkaran, dan sisanya tetap sejak awal kehamilan; sedangkan ekor, ia terletak pada diameter orbitnya, yaitu bagian yang sesuai dengan bagian kepala langkah demi langkah. {cite:zij-sabi-nallino-byblion p.113}.
+Siku mencari lokasi node utara, yang disebut kepala naga, dari waktu rata-rata yang dibutuhkan, menggunakan metode means. Lingkaran lengkap dihilangkan, dan sisanya dihitung dari titik pertama beban. Ekor terletak pada diameter bola, titik yang berlawanan dengan kepala, derajat demi derajat. {cite:zij-sabi-nallino-byblion p.113}.
 
-## Kata-kata dan Posisi
-Al-Battani menyebutkan bahwa ujung utara, yang disebut Ras al-Jawzahr dan komet, adalah titik perpotongan rasi bintang miring dengan aspek zodiak, dan deskripsinya telah disebutkan sebelumnya dalam bab tentang bola bulan. {cite:zij-sabi-nallino-byblion p.113}.
+## Istilah dan tempat
+Perlu dicatat bahwa Node Utara, yang disebut Kepala Naga, dan ekor adalah dua tempat di mana bola miring bertemu dengan bola zodiak, seperti yang sudah dijelaskan dalam bab tentang bola bulan. {cite:zij-sabi-nallino-byblion p.113}.

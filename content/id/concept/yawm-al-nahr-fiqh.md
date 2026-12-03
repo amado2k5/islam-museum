@@ -2,9 +2,9 @@
 id: concept/yawm-al-nahr-fiqh
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
 status: draft
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/concept/yawm-al-nahr-fiqh.md}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/concept/yawm-al-nahr-fiqh.md}
 ---
 
 ## Ringkasan
@@ -46,3 +46,6 @@ Karena pada Hari Kurban, hari Idul Fitri, ada tindakan yang ditetapkan bagi non-
 Mengenai keadaan Ihram untuk Umrah pada hari pengorbanan: Maliki, Shafi'i, dan Hanbal berpendapat bahwa Umrah tidak dibenci, sementara Hanafi dan Ahmad dalam satu narasi mengatakan bahwa ia tidak disukai. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.18061}
 
 Mengenai penyembelihan korban pada Hari Kurban: Para ahli hukum telah sepakat tentang kelayakan penyembelihan hewan korban untuk Tamattu', Al-Qur'an, sumpah, janji, pengepungan, dan kejahatan selama hari pengorbanan, namun perbedaan pada kesempatan lain. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.18061}
+
+## Dalam Ensiklopedia Konten Islam
+Kartu ini mendefinisikan Hari Pengorbanan sebagai hari kesepuluh Dhu al-Hijjah, yang merupakan hari Idul Fitri terbesar. Kartu ini disebut demikian karena merupakan hari ketika hadiah dan pengorbanan disembelih, dan disebut festival karena kembali dan berulang, serta dikatakan karena membawa sukacita dan kebahagiaan. Kartu ini menambahkan bahwa para ulama sepakat bahwa pengorbanan tidak diperbolehkan disembelih sebelum fajar pada Hari Pengorbanan {cite:islamenc 105/1694}.

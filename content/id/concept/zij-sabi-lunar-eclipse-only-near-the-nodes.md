@@ -2,11 +2,11 @@
 id: concept/zij-sabi-lunar-eclipse-only-near-the-nodes
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/concept/zij-sabi-lunar-eclipse-only-near-the-nodes.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/concept/zij-sabi-lunar-eclipse-only-near-the-nodes.md}
 ---
 ## Ringkasan
-Al-Battani menyatakan di awal bab empat puluh tiga bahwa gerhana bulan terjadi pada resepsi jika gerakan pusat Bumi, yaitu bayangan Bumi, berada di antara batas ekliptika yang digambar pada halaman bulan pertemuan dan wawancara, maka jika bulan melebihi atau menurunkan batas tersebut, maka bulan tidak dapat digerhanakan. {cite:zij-sabi-nallino-byblion p.146}.
+Di awal bab empat puluh tiga, Al-Battani berargumen bahwa gerhana bulan hanya dapat terjadi secara berlawanan ketika posisi rata-rata Bumi, yaitu bayangan Bumi, berada dalam batas gerhana yang digambar dalam halaman bulan-bulan konjungsi dan oposisi. Jika bulan melebihi atau tidak mencapai batas tersebut, tidak akan terjadi gerhana. {cite:zij-sabi-nallino-byblion p.146}.
 
-## Dua simpul dan kedekatan mereka
-Al-Battani menjelaskan bahwa gerhana adalah sempurna jika bulan berada di titik utama atau puncak ekor; jika jaraknya dari salah satu dari mereka lebih dari tiga belas derajat di depan atau belakangnya, gerhana tidak mungkin terjadi, tetapi jika lebih kecil, gerhana sebanding dengan jarak dan kedekatannya. {cite:zij-sabi-nallino-byblion p.146}.
+## Kalung dan Kedekatannya
+Ia mengatakan gerhana selesai ketika bulan berada di puncak atau ekor node; jika jarak bulan dari node mana pun lebih dari sejumlah derajat tertentu di depan atau belakang, gerhana tidak bisa terjadi, dan jika lebih kecil, itu terjadi tergantung pada kedekatan. {cite:zij-sabi-nallino-byblion p.146}.

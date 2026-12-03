@@ -2,11 +2,11 @@
 id: concept/zij-sabi-moon-shines-by-the-suns-light-and-phases
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/concept/zij-sabi-moon-shines-by-the-suns-light-and-phases.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/concept/zij-sabi-moon-shines-by-the-suns-light-and-phases.md}
 ---
 ## Ringkasan
-Al-Battani menjelaskan bahwa bulan menerima cahaya dari matahari, dan belahan bumi yang menghadap matahari adalah yang bercahaya; jika setengah yang menghadap Bumi diterangi, bulan purnama muncul di tengah bulan, dan jika cahaya cahaya berada di sisi yang lebih jauh dari bumi, maka bulan itu menjadi terang. {cite:zij-sabi-nallino-byblion p.92}.
+Al-Batani menjelaskan bahwa bulan menerima cahaya dari matahari, dan setengah yang menghadap matahari adalah bagian terbuka. Ketika setengah yang menghadap Bumi adalah bagian terbuka, bulan tampak purnama di tengah bulan; dan ketika setengah yang menghadap Bumi berputar, bulan itu baru. {cite:zij-sabi-nallino-byblion p.92}.
 
-## Gambar yang ditampilkan
-Al-Battani menggambar lingkaran untuk orbit bulan bersama dengan lingkaran untuk matahari, memperkirakan titik bulan pada setiap jarak dari matahari, dan menunjukkan bagaimana potongan cahaya tampak meningkat atau mengecil tergantung pada jarak bulan dari matahari di permukaan lingkaran dan bola. {cite:zij-sabi-nallino-byblion p.92}.
+## Tangga lagu
+Ia menggambar lingkaran bola bulan dengan lingkaran matahari di sampingnya, menempatkan bulan pada setiap jarak dari matahari, menunjukkan bagaimana benda bercahaya itu tumbuh dan menyusut dengan jarak ini, pertama pada lingkaran datar lalu pada bola. {cite:zij-sabi-nallino-byblion p.92}.
