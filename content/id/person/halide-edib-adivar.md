@@ -2,8 +2,8 @@
 id: person/halide-edib-adivar
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/halide-edib-adivar.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/halide-edib-adivar.md}
 ---
 ## Ringkasan
 Khalida Adib Adevar (11 Juni 1884 – 9 Januari 1964) adalah seorang novelis, penulis, guru, nasionalis, dan pemikir feminis Turki, salah satu tokoh paling menonjol dalam sastra Turki modern dan gerakan nasional Turki. {cite:wikipedia-halide-edib-adivar-en} {cite:wikipedia-halide-edib-adivar-ar}
@@ -59,7 +59,7 @@ Carnegie Banyan, seorang penyintas genosida yang berusia enam tahun pada tahun 1
 
 Artikel tersebut mengutip Emil Joban, imam kepala St. Joseph's College di Antwera, yang mengatakan pada tahun 1947 bahwa anak yatim Armenia "berpindah ke Islam, disunat, dan diberi nama Arab atau Turki baru" yang mempertahankan inisial nama baptis mereka, serta mengutip laporan dari Palang Merah Amerika (1918) yang menyatakan bahwa setiap jejak asal-usul anak-anak Armenia atau Kurdi sengaja dihapus. {cite:wikipedia-halide-edib-adivar-en}
 
-Sebaliknya, pada 21 Oktober 1918, Khalida Adib menulis artikel di surat kabar 'Waqt' yang mengutuk pembantaian tersebut, mengatakan: 'Kami membantai penduduk Armenia yang tidak bersalah... Dan kami mencoba memusnahkan orang Armenia dengan metode yang berasal dari Abad Pertengahan.' Artikel tersebut mengutip sejarawan Jerman Helmar Kaiser yang mengatakan bahwa nasionalisme Turki tidak menjadikan pemiliknya pembunuh, dan bahwa Khalida Adib mendukung asimilasi orang Armenia tetapi sangat menentang segala bentuk pembunuhan. {cite:wikipedia-halide-edib-adivar-en}
+Sebaliknya, pada 21 Oktober 1918, Khalida Adib menulis artikel di surat kabar 'Waqt' yang mengutuk pembantaian tersebut, mengatakan: 'Kami membantai penduduk Armenia yang tidak bersalah,' 'dan mencoba memusnahkan orang Armenia dengan metode yang sudah ada sejak Abad Pertengahan.' Artikel tersebut mengutip sejarawan Jerman Helmar Kaiser yang mengatakan bahwa nasionalisme Turki tidak menjadikan pemiliknya pembunuh, dan bahwa Khalida Adib mendukung asimilasi orang Armenia tetapi sangat menentang segala bentuk pembunuhan. {cite:wikipedia-halide-edib-adivar-en}
 
 Peneliti lain yang dikutip dalam artikel tersebut, termasuk Selim Drengel dan Shushan Khachatrian, percaya bahwa kisah dirinya sendiri tentang pencarian itu dipertanyakan, dan bahwa Dringel menganggapnya secara pribadi terlibat dalam proyek Turkifikasi dan Islamisasi di Antora; sementara sejarawannya Hulia Adak percaya posisinya berkembang seiring waktu, mengadopsi pada tahun 1920-an "narasi republik defensif" dan membenarkan apa yang terjadi pada orang Armenia sebagai "pembunuhan bersama." {cite:wikipedia-halide-edib-adivar-en}
 

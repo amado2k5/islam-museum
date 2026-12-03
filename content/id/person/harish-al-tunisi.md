@@ -2,13 +2,14 @@
 id: person/harish-al-tunisi
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/harish-al-tunisi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/harish-al-tunisi.md}
 ---
-## Ringkasan
-Harish adalah seorang pria dari Jund al-Thaghr di Tunisia. Al-Baladhuri menceritakan dalam Futuh al-Buldan bahwa ia mengumpulkan sekelompok 'ala al-Aghlab ibn Salim, gubernur Musa al-Hadi, dan mengepungnya di Kairouan. {cite:futuh-buldan-maarif-1407}
+
+## Ikhtisar
+Harsh, seorang pria dari tentara perbatasan di Tunisia. Al-Baldhuri menyebutkan dalam "Penaklukan Tanah" bahwa ia mengumpulkan pasukan melawan Al-Aghlab ibn Sulaym, gubernur Musa al-Hadi, dan mengepungnya di Kairouan. {cite:futuh-buldan-maarif-1407}
 
 ## Akhir dari pengepungan
-Al-Aghlab terkena panah dan meninggal, menyebabkan Harish dan pasukannya dikalahkan. Orang-orang Al-Aghlab mengejar mereka selama tiga hari dan membunuh mereka, membunuh Harish di tempat yang dikenal sebagai Souq Al-Ahad (Pasar Minggu). Data museum menunjukkan bahwa aslinya juga muncul sebagai 'Nafid' dan 'Khuraysh', sehingga verifikasi nama tersebut memerlukan sumber tambahan. {cite:futuh-buldan-maarif-1407}
+Ghlab terkena panah dan tewas, dan Harish beserta pasukannya dikalahkan. Orang-orang Ghalab mengejar mereka selama tiga hari dan membunuh mereka, dan mereka membunuh Harish di tempat yang dikenal sebagai Pasar Minggu. Data museum menunjukkan bahwa salinan asli juga memuat "Nafid" dan "Khareesh," jadi nama yang benar perlu sumber tambahan. {cite:futuh-buldan-maarif-1407}
 
-Ia ikut serta dalam [[event/death-of-al-aghab|pembunuhan Al-Aghlab]] sebagai pengepung yang kalah.
+Berpartisipasi dalam [[event/death-of-al-aghab|Membunuh Penghuni]] Seperti pengepung yang kalah dan terbunuh.

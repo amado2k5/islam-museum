@@ -2,15 +2,15 @@
 id: person/hurqus-ibn-al-numan
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/hurqus-ibn-al-numan.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/hurqus-ibn-al-numan.md}
 ---
 
-## Ringkasan
-Harqus ibn al-Nu'man al-Bahrani dari Bahra' ibn Hilal dari Quda'ah. Ia berada di dekat air Suwa, yang merupakan air untuk seekor anjing, dalam kelompok minum dan bernyanyi, ketika [[person/khalid-ibn-al-walid|Khalid ibn al-Walid menyerang mereka]] dalam perjalanannya ke Levant dan membunuhnya. {cite:futuh-buldan-maarif-1407 p.153}
+## Ikhtisar
+Harqas ibn al-Nu'man al-Bahrani dari Bahra' ibn Hilal di Qadda. Ia berada di tepi air al-Sawa, yang merupakan air milik Kalb, di antara kelompok yang minum dan bernyanyi, ketika [[person/khalid-ibn-al-walid|Khalid ibn al-Walid]] Ia menyerang dan membunuhnya dalam perjalanan ke Suriah. {cite:futuh-buldan-maarif-1407 p.153}
 
-## Sebelum kematiannya
-Buku ini menceritakan bahwa sebelum dibunuh, ia biasa berkata: "Apakah kau menyalahkanku sebelum pasukan Abu Bakr?" Diceritakan bahwa darahnya mengalir ke dalam toples tempat minumannya berada, dan ditambahkan, "Dikatakan bahwa kepalanya juga jatuh di sana. {cite:futuh-buldan-maarif-1407 p.153}
+## Sebelum membunuhnya
+Buku itu menyebutkan bahwa sebelum ia dibunuh, ia biasa berkata: "Berikan aku minuman di depan pasukan Abu Bakr." Buku itu menyebutkan bahwa darahnya mengalir ke dalam wadah tempat minumannya berada, dan menambahkan bahwa "dikatakan kepalanya juga jatuh ke dalamnya." {cite:futuh-buldan-maarif-1407 p.153}
 
 ## Waktu Acara
-Data menempatkan kematiannya di Rabi' al-Thani pada tahun 13 H selama perjalanan Khalid, dan ia kembali ke [[event/khalid-march-to-syria|perjalanan Khalid ke Levant]]. Tanggal Gregorian berasal dan merupakan satu sumber, sehingga diperlukan sumber tambahan. {cite:futuh-buldan-maarif-1407 p.153}
+Data menempatkan pembunuhan menipu pada Rabi' al-Khair 13 AH dalam perjalanan Khalid, dan hal ini terkait dengan [[event/khalid-march-to-syria|Pawai Khaled ke Suriah]]. Sejarah Gregorian berasal dan bergantung pada satu sumber, sehingga diperlukan sumber tambahan. {cite:futuh-buldan-maarif-1407 p.153}

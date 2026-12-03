@@ -2,13 +2,14 @@
 id: person/hammad-al-rawiya
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/hammad-al-rawiya.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/hammad-al-rawiya.md}
 ---
-## Ringkasan
-Hammad sang narator adalah narator puisi. Al-Mas'udi menyebutkan narasinya tentang kisah Layla al-Akhiliyah dan pertobatan ibn al-Himyar {cite:muruj-al-dhahab p.131-132}.
 
-## Berita
-Diceritakan bahwa suami Layla bersumpah kepadanya untuk turun ke makam Tawbah, sehingga dia turun sambil menangis dan menyambutnya. Makam itu terbuka dari seekor burung seperti merpati putih, yang memukul dadanya dan membuatnya jatuh mati, lalu burung itu dikuburkan di samping makamnya {cite:muruj-al-dhahab p.131-132}.
+## Ikhtisar
+Hammad al-Rawiyya, seorang penyampai puisi. Al-Mas'udi menceritakan narasinya dari Layla al-Akhiliyah dan pertobatan Tubah ibn al-Humayyr. {cite:muruj-al-dhahab p.131-132}.
 
-Ini adalah laporan yang disampaikan dalam narasinya, dan Al-Mas'udi tidak memberikan laporan definitif bersamanya.
+## Akun
+Dikatakan bahwa suami Layla membuatnya bersumpah bahwa dia akan turun ke kubur pertobatan. Dia turun sambil menangis dan menyambutnya. Kemudian makam itu dibuka dan memperlihatkan seekor burung yang menyerupai merpati putih; burung itu memukul dadanya, jatuh mati, dan dikubur di samping makamnya. {cite:muruj-al-dhahab p.131-132}.
+
+Novel ini disajikan berdasarkan otoritas pengirimnya, dan Al-Mas'udi tidak menyajikannya sebagai laporan khusus.

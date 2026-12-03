@@ -2,8 +2,8 @@
 id: person/hakim-ibn-hizam
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-23, source: content/ar/person/hakim-ibn-hizam.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/hakim-ibn-hizam.md}
 ---
 
 ## Ringkasan
@@ -33,3 +33,6 @@ Dia tidak minum dari cekungan umat Islam dan tidak dibunuh. Setelah masuk Islam,
 
 ## Akta Tetangga
 Ibn Abd al-Hakam menceritakan dari Urwah ibn al-Zubayr bahwa Hakim ibn Hizam membeli dari Sukuk [[place/al-jar|Tetangga]] Seratus ribu dirham dan ia mendapat keuntungan dari itu. Umar mengatakan ia menjual sebelum menerimanya, dan bahwa penjualan itu tidak sah. Hakim mengatakan ia tidak bisa mengembalikannya karena telah dibagikan, tetapi modal dan keuntungannya adalah amal. {cite:futuh-misr-amir-1999 p. 223} {cite:futuh-misr-amir-1999 p. 224} Dalam narasi Malik dari Nafi', Umar menolak penjualan tersebut dan berkata: Jangan jual makanan yang kamu beli sebelum kamu memenuhinya. {cite:futuh-misr-amir-1999 p. 224}
+
+## Dalam Ensiklopedia Konten Islam
+Kartu tersebut mengaitkannya dengan Banu Asad, salah satu pemimpin Quraisy, dan menyebutkan bahwa ia adalah sahabat Nabi sebelum misi dan setelahnya, tetapi konversinya ke Islam tertunda hingga tahun penaklukan. Kartu tersebut menceritakan pertanyaannya tentang perbuatannya selama periode pra-Islam dan jawaban Nabi bahwa ia memeluk Islam demi kebaikan yang telah berlalu sebelumnya, dan mencatat kematiannya pada tahun 54 {cite:islamenc 108/10164}.
