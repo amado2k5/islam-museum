@@ -16,13 +16,14 @@ summary:
 wings: [people]
 periods: [period/abbasid-early]
 regions: [persia-central-asia, levant-iraq]
-born: { edtf: "849", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: EI2; al-Zirikli (al-A'lam) Confirmed on 13 November 2026 against Wikidata Q335516 (P569, a statement with a reference), item revision 2568098774.", sources: [source/wikidata] }
-died: { edtf: "934", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: EI2; al-Zirikli (al-A'lam) Confirmed on 13 November 2026 against Wikidata Q335516 (P570, a statement with a reference), item revision 2568098774.", sources: [source/wikidata] }
+born: { edtf: "849", hijri: "0235", calendar: gregorian, precision: year, derived: true, note: "235 AH = 849 CE in al-Zirikli (al-A'lam, vol. 1 p. 134). Confirmed on 13 November 2026 against Wikidata Q335516 (P569, a statement with a reference), item revision 2568098774.", sources: [source/al-aalam, source/wikidata] }
+died: { edtf: "934", hijri: "0322", calendar: gregorian, precision: year, derived: true, note: "322 AH = 934 CE in al-Zirikli (al-A'lam, vol. 1 p. 134). Confirmed on 13 November 2026 against Wikidata Q335516 (P570, a statement with a reference), item revision 2568098774.", sources: [source/al-aalam, source/wikidata] }
 relations:
   - { type: lived_in, target: place/balkh, note: "Place association from the person's nisba/name ⁦(البلخي)⁩; denotes association, not proven residence.", sources: [source/duha-islam, source/muqaddasi-ahsan-taqasim-bga-1877], confidence: low }
   - { type: student_of, target: person/al-kindi, sources: [source/duha-islam] }
+  - { type: died_in, target: place/balkh, note: "كان يعيش من الكتابة إلى أن مات في بلخ ⁦(الأعلام ج1 ص134)⁩.", sources: [source/al-aalam], confidence: high }
 external_ids: { wikidata: "Q335516" }
-sources: [source/duha-islam, source/muqaddasi-ahsan-taqasim-bga-1877]
+sources: [source/duha-islam, source/muqaddasi-ahsan-taqasim-bga-1877, source/al-aalam]
 status: { review: published, completeness: 1, generated_by: "Devin (SWE-2 High)" }
 provenance:
   layer: own-research

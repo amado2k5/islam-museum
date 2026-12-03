@@ -35,4 +35,5 @@ status:
 born: { edtf: "1678", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Muradi (Silk al-Durar); al-Zirikli Confirmed on 13 November 2026 against Wikidata Q105277177 (P569, a statement with a reference), item revision 2528265137.", sources: [source/wikidata] }
 died: { edtf: "1759", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Muradi (Silk al-Durar); al-Zirikli Confirmed on 13 November 2026 against Wikidata Q105277177 (P570, a statement with a reference), item revision 2528265137.", sources: [source/wikidata] }
 relations:
-  - { type: lived_in, target: place/anatolia, note: "From text: Ottoman (nationality adjective); broad association, flagged for review.", sources: [source/al-aalam], confidence: low }
+  - { type: lived_in, target: place/damascus, note: "Raised in Damascus and died there (al-Zirikli, vol. 1 p. 181); the earlier edge to Anatolia rested on a generic nationality adjective.", sources: [source/al-aalam], confidence: high }
+  - { type: died_in, target: place/damascus, sources: [source/al-aalam], confidence: high }

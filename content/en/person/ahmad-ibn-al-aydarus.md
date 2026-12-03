@@ -1,12 +1,14 @@
 ---
 id: person/ahmad-ibn-al-aydarus
 lang: en
-source_lang: fr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/person/ahmad-ibn-al-aydarus.md}
+source_lang: ar
+translators: []
+provenance: { generated_by: "Claude Code subagent (prose-gaps verifier)", model: claude-sonnet-5-5, run: prose-gaps-vast-38, source: "Ibn al-Imad, Shadharat al-Dhahab, vol. 10 pp. 513-514" }
 ---
 ## Overview
-Ahmad b. al-Shaykh Husayn b. al-Shaykh 'Abdallah al-'Aydarus is described as a qutb and knower of God; al-Nur places him among the masters of the sheikhs of the Way, revealed by the lights of the Real, endowed with moral and physical perfection, broad gnosis, upright intention and sincerity in his relationships, with many virtues and famous states. {cite:shadharat-dhahab p. 352}
+
+Ahmad ibn al-Shaykh Husayn ibn al-Shaykh Abd Allah al-Aydarus, whom Ibn al-Imad calls the gnostic qutb (al-qutb al-arif billah), is entered among the deaths of the year 968 AH. {cite:shadharat-dhahab vol. 10 p. 513} Quoting al-Nur, Ibn al-Imad says he was among the masters of the shaykhs of the way, unveiled by the lights of reality, and that he combined perfection of character and form, breadth of knowledge, soundness of intention and honesty in dealing; his virtues were many and his states well known. {cite:shadharat-dhahab vol. 10 p. 513}
 
 ## His death
-He died on 7 Jumada I in Tarim; the narrator says that his father mourned him in a great ode beginning with: "The fates consumed him and continued on their way; after the clear water comes the murky water. » {cite:shadharat-dhahab p. 352}
+
+He died on the seventh of Jumada I at Tarim. {cite:shadharat-dhahab vol. 10 p. 514} Ibn al-Imad says that his own father mourned him in a great elegy, whose opening line says that fate's decrees are passed and carried out, and that after clear water comes murk. {cite:shadharat-dhahab vol. 10 p. 514}

@@ -4,9 +4,9 @@ label: { ar: "عبد الله بن أيوب التيمي", en: "Abd Allah ibn Ay
 names:
   - { kind: full, lang: ar, value: "أبو محمد عبد الله بن أيوب التيمي" }
 gender: male
-roles: [muhaddith]
+roles: [muhaddith, poet]
 traditions: [sunni]
-died: { edtf: "0824", hijri: "0209", calendar: julian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
+died: { edtf: "0824", hijri: "0209", calendar: julian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba, source/al-aalam] }
 summary:
   ar: "محدّث بصري من مولى تيم الله بن ثعلبة."
   en: "A hadith scholar of Basra, a client of the Taym Allah clan."
@@ -21,7 +21,7 @@ periods: [period/abbasid-early]
 regions: [levant-iraq]
 story_roles:
   - { role: transmitter, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
-sources: [source/mawsuat-a3lam-ulama-adaba]
+sources: [source/mawsuat-a3lam-ulama-adaba, source/al-aalam]
 status:
   review: published
   completeness: 3

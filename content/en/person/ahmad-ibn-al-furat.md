@@ -3,6 +3,7 @@ id: person/ahmad-ibn-al-furat
 lang: en
 source_lang: ar
 translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+provenance: { generated_by: "Claude Code subagent (prose-gaps verifier)", model: claude-sonnet-5-5, run: prose-gaps-vast-38, source: "al-Zirikli, al-A'lam, vol. 1 p. 194; Ibn al-Imad, Shadharat al-Dhahab, vol. 3 p. 259" }
 ---
 ## Overview
 Ahmad ibn al-Furat ibn Khalid al-Dabbi al-Razi, Abu Mas'ud, is called by al-Dhahabi the shaykh, imam, the great memoriser and authority, hadith scholar of Isfahan and resident there {cite:siyar-alam-nubala-ideas-house ص879}. The sign printed with his entry shows that Abu Dawud recorded his hadith {cite:siyar-alam-nubala-ideas-house ص879}. He was born a little after 180 AH in the caliphate of Harun al-Rashid, began seeking knowledge young and was counted among the memorisers as a beardless youth {cite:siyar-alam-nubala-ideas-house ص879}.
@@ -15,3 +16,13 @@ Abu Dawud narrated from him in his Sunan, as did Abu Bakr ibn Abi Asim, Muhammad
 
 ## His death
 The heading of his entry gives his death as 258 AH {cite:siyar-alam-nubala-ideas-house ص879}.
+
+## In al-Zirikli
+
+Al-Zirikli enters him as Ahmad ibn al-Furat ibn Khalid al-Dabbi al-Razi, Abu Mas'ud, a scholar of hadith, and gives his death as 258 AH (872 CE) with no birth year. {cite:al-aalam vol. 1 p. 194} He says he heard hadith in Damascus and elsewhere, that Abu Dawud and others narrated from him, and that he compiled a Musnad and several other books. {cite:al-aalam vol. 1 p. 194}
+
+He adds that he made many journeys, to Basra, Kufa, Yemen, al-Sham, Egypt, the Jazira and Baghdad, that he was a contemporary of Imam Ibn Hanbal and held in precedence by him, and that he settled in Isfahan for forty-five years, teaching hadith there, and died there. {cite:al-aalam vol. 1 p. 194}
+
+## In Ibn al-Imad
+
+Ibn al-Imad records him among the events of 258 AH as Ahmad ibn al-Furat ibn Khalid, Abu Mas'ud al-Razi, the trustworthy, one of the luminaries; he says he died in Sha'ban at Isfahan, that he travelled through many regions and heard Abu Usama and his generation, that he was ranked beside Abu Zur'a al-Razi in memorisation, and that he compiled the Musnad and a Tafsir. {cite:shadharat-dhahab vol. 3 p. 259} He quotes him as saying that he had written one and a half million hadiths. {cite:shadharat-dhahab vol. 3 p. 259}

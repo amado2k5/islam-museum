@@ -2,7 +2,7 @@ id: person/al-abri-abu-al-hasan
 class: person
 label: { ar: "الآبري أبو الحسن", en: "al-Abri, Abu al-Hasan", fr: "Al-Abri, Abu al-Hasan", es: "al-Abri, Abu al-Hasan", ur: "العبری، ابو الحسن" }
 names:
-  - { kind: full, lang: ar, value: "أبو الحسن محمد بن الحسن بن إبراهيم بن عاصم الآبري السجستاني" }
+  - { kind: full, lang: ar, value: "أبو الحسن محمد بن الحسين بن إبراهيم بن عاصم الآبري السجستاني" }
 gender: male
 roles: [scholar, historian]
 traditions: [sunni]
@@ -22,7 +22,7 @@ regions: [persia-central-asia]
 story_roles:
   - { role: scholar, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
   - { role: historian, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
-sources: [source/mawsuat-a3lam-ulama-adaba]
+sources: [source/mawsuat-a3lam-ulama-adaba, source/shadharat-dhahab, source/al-aalam]
 status:
   review: published
   completeness: 3
