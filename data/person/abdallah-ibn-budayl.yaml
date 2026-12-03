@@ -18,13 +18,14 @@ provenance:
   source: "فتوح البلدان ⁦(ط مؤسسة المعارف 1407هـ/1987م)⁩ ص 434–439"
   generated_by: "Devin (SWE-2 High) from Apple Vision OCR"
   run: lib-futuh-buldan-batch-44
-sources: [source/futuh-buldan-maarif-1407, source/sallabi-ali-vol2]
+sources: [source/futuh-buldan-maarif-1407, source/sallabi-ali-vol2, source/al-aalam]
 status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 High)" }
-died: { edtf: "657", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Ibn Abd al-Barr (al-Isti'ab)" }
+died: { edtf: "657", hijri: "0037", calendar: gregorian, precision: year, derived: true, note: "al-Zirikli, al-A'lam vol. 4 p. 73: 000 - 37 AH = 000 - 657 CE; killed at Siffin. {cite:al-aalam vol. 4 p. 73}", sources: [source/al-aalam] }
 relations:
   - { type: lived_in, target: place/al-yahudiyya, note: "From text: أهل بلده فوفى وأخذ اليهودية و", sources: [source/futuh-buldan-maarif-1407], confidence: low }
   - {confidence: medium, note: Killed commanding Ali's right wing at Siffin on the second day., sources: [source/sallabi-ali-vol2], target: place/siffin, type: traveled_to}
   - {role: قائد الميمنة في اليوم الثاني، استُشهد, sources: [source/sallabi-ali-vol2], target: event/battle-of-siffin, type: participated_in}
+  - { type: member_of, target: group/sahaba, note: "al-Zirikli, al-A'lam vol. 4 p. 73 calls him a Companion who accepted Islam on the day of the conquest.", sources: [source/al-aalam], confidence: high }
 names:
   - {kind: alternate, value: عبد الله بن بديل الخزاعي}
   - {kind: alternate, value: Abd Allah ibn Budayl al-Khuza'i}

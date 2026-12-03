@@ -1,15 +1,18 @@
 ---
 id: person/abd-al-wahhab-ibn-sulayman
 lang: ar
-source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/abd-al-wahhab-ibn-sulayman.md}
+source_lang: ar
+translators: []
+provenance: { generated_by: "Claude Code subagent (prose-gaps person)", model: claude-sonnet-5-5, run: prose-gaps-vast-28, source: "الزركلي، الأعلام، ج4 ص182، النص المستخرج" }
 ---
 ## نظرة عامة
-عبد الوهاب بن سليمان بن علي بن مشرف التميمي النجدي كان فقها حنبليا، وقد ذكره الزركلي في عالم تحت عنوان ابن مشريف. يذكر وفاته عام 1153 ه 1740 م، ويطبع صفرا لسنة الميلاد، أي أنه غير معروف {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 182}.
 
-## الحياة
-جاء من العيينة في نجد وتولى منصبه القضاوي، ثم انتقل من هناك إلى حريملة {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 182}. يسميه الزرقلي والد محمد بن عبد الوهاب، الذي يسميه إمام حنبلي نجد {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 182}.
+عبد الوهاب بن سليمان بن علي بن مشرف التميمي النجدي فقيه حنبلي، أورده الزركلي في «الأعلام» في ترجمة تحت عنوان «ابن مشرف». ويذكر وفاته سنة 1153هـ الموافقة 1740م، ويطبع صفراً في موضع سنة الميلاد، أي إنها غير معروفة. {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 182}
 
-## الكتابات
-ترك كتابات حول بعض مسائل الفقه {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 182}.
+## سيرته
+
+هو من أهل العيينة في نجد وقد ولي قضاءها، ثم انتقل منها إلى حريملا. {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 182} ويسميه الزركلي والد محمد بن عبد الوهاب، ويصفه بأنه إمام حنابلة نجد. {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 182}
+
+## كتاباته
+
+ترك كتابات في بعض المسائل الفقهية. {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 182}

@@ -16,14 +16,17 @@ summary:
 wings: [people]
 regions: [maghreb]
 periods: [period/gunpowder-empires]
-born: { edtf: "1517", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Ifrani (Nuzhat al-Hadi)" }
-died: { edtf: "1574", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Ifrani (Nuzhat al-Hadi)" }
+born: { edtf: "1527", hijri: "0933", calendar: gregorian, precision: year, derived: true, note: "al-Zirikli, al-A'lam vol. 4 p. 128: 933-981 AH = 1527-1574 CE; an earlier date-enrichment pass (al-Ifrani) gave 1517, which does not agree with it. {cite:al-aalam vol. 4 p. 128}", sources: [source/al-aalam] }
+died: { edtf: "1574", hijri: "0981", calendar: gregorian, precision: year, derived: true, note: "al-Zirikli, al-A'lam vol. 4 p. 128: died at Marrakesh in 981 AH = 1574 CE; his footnote adds that Jadhwat al-Iqtibas has 980. {cite:al-aalam vol. 4 p. 128}", sources: [source/al-aalam] }
 relations:
-  - { type: ruler_of, target: place/tlemcen, note: "From text: ملك وأحمد المنصور إلى تلمسان ", sources: [source/dawlat-uthmaniyya-salabi], confidence: low }
+  - { type: ruler_of, target: place/fez, note: "al-Zirikli, al-A'lam vol. 4 p. 128: a Sa'did king at Fez and Marrakesh; given the oath at Fez at the end of 964 AH.", sources: [source/al-aalam], confidence: high }
+  - { type: ruler_of, target: place/marrakesh, note: "al-Zirikli, al-A'lam vol. 4 p. 128: Marrakesh gave its oath in early 965 AH; he died there.", sources: [source/al-aalam], confidence: high }
+  - { type: born_in, target: place/tarudant, note: "al-Zirikli, al-A'lam vol. 4 p. 128: born at Taroudant.", sources: [source/al-aalam], confidence: high }
+  - { type: died_in, target: place/marrakesh, note: "al-Zirikli, al-A'lam vol. 4 p. 128: died at Marrakesh.", sources: [source/al-aalam], confidence: high }
   - { type: child_of, target: person/muhammad-al-shaykh-al-sadi, sources: [source/dawlat-uthmaniyya-salabi] }
   - { type: opposed, target: person/hasan-ibn-khayr-al-din, sources: [source/dawlat-uthmaniyya-salabi] }
   - { type: allied_with, target: person/philip-ii-spain, sources: [source/dawlat-uthmaniyya-salabi] }
-sources: [source/dawlat-uthmaniyya-salabi]
+sources: [source/dawlat-uthmaniyya-salabi, source/al-aalam]
 provenance:
   layer: own-research
   source: "الدولة العثمانية لعلي محمد الصلابي ⁦(ط1 1421)⁩ ص 245-251"

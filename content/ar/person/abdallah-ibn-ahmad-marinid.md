@@ -1,12 +1,15 @@
 ---
 id: person/abdallah-ibn-ahmad-marinid
 lang: ar
-source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/abdallah-ibn-ahmad-marinid.md}
+source_lang: ar
+translators: []
+provenance: { generated_by: "Claude Code subagent (prose-gaps verifier)", model: claude-sonnet-5-5, run: prose-gaps-vast-29, source: "الزركلي، الأعلام، ج4 ص68؛ ابن العماد، شذرات الذهب، ج8 ص621، النص المستخرج" }
 ---
 ## نظرة عامة
-عبد الله بن أحمد بن إبراهيم، أبو أمير المريني، المعروف بالسلطان المستنصر بالله، كان أحد ملوك السلالة المرينية في المغرب. يذكره الزركيلي في عالم تحت عنوان المستنصر الميريني، ويذكر وفاته عام 800 ه، 1398 م، ولا يذكر سنة الميلاد {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 68}.
+أبو عامر عبد الله بن أحمد بن إبراهيم المريني، الملقب بالسلطان المستنصر بالله، من ملوك دولة بني مرين في المغرب. يذكره الزركلي تحت اسم «المستنصر المريني» ويجعل وفاته سنة 800هـ الموافقة 1398م، ولا يذكر سنة ولادته {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 68}.
 
 ## الحكم
-أعطي قسم الولاء بعد وفاة أخيه عبد العزيز في أوائل عام 799 ه، وكانت إدارة الأمور بيد الوزراء {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 68}. اجتاحه الموت وهو لا يزال صغيرا، واستمر حكمه سنة وخمسة أشهر أقل من بعض الأيام {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 68}.
+بويع بعد وفاة أخيه عبد العزيز في أوائل سنة 799هـ، وكان تصريف الأعمال في أيدي الوزراء. وعاجلته الوفاة في صباه، وكانت مدة دولته سنة وخمسة أشهر إلا أياماً {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 68}.
+
+## عند ابن العماد: «شذرات الذهب»
+يذكره ابن العماد في وفيات سنة ثمانمائة باسم أبو عامر عبد الله بن أحمد بن إبراهيم بن علي بن عثمان بن يعقوب بن عبد الحق المريني، صاحب فاس وبلاد المغرب، ويقول إنه توفي في جمادى الآخرة. {cite:shadharat-dhahab vol. 8 p. 621} ويضيف أن أخاه أبا سعيد عثمان استقر بعده، وأن أحمد بن علي القبائلي دبّر أمر المملكة على عادته في أيام أخيه. {cite:shadharat-dhahab vol. 8 p. 621}

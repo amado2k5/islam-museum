@@ -20,9 +20,12 @@ provenance:
   model: "SWE-2 Medium"
   run: prose-fill-persons-batch93
 external_ids: { wikidata: "Q25453555", viaf: "409382" }
-sources: [source/wafayat-ayan, source/wikidata]
+sources: [source/wafayat-ayan, source/wikidata, source/al-aalam, source/shadharat-dhahab]
 status:
   review: published
   completeness: 3
 relations:
-  - { type: lived_in, target: place/merv, note: "Place association from the person's nisba/name ⁦(المروزي)⁩; denotes association, not proven residence.", sources: [source/wafayat-ayan], confidence: low }
+  - { type: born_in, target: place/juwayn, note: "al-Zirikli, al-A'lam vol. 4 p. 146: born at Juwayn, in the district of Nishapur.", sources: [source/al-aalam], confidence: high }
+  - { type: lived_in, target: place/nishapur, note: "al-Zirikli, al-A'lam vol. 4 p. 146: he settled at Nishapur and died there.", sources: [source/al-aalam], confidence: high }
+  - { type: died_in, target: place/nishapur, note: "al-Zirikli, al-A'lam vol. 4 p. 146; Ibn al-Imad, Shadharat al-Dhahab vol. 5 p. 177: he died at Nishapur in Dhu al-Qa'da.", sources: [source/al-aalam, source/shadharat-dhahab], confidence: high }
+  - { type: traveled_to, target: place/marw, note: "Ibn al-Imad, Shadharat al-Dhahab vol. 5 p. 176: he travelled to Marw to study under al-Qaffal.", sources: [source/shadharat-dhahab], confidence: high }

@@ -35,6 +35,7 @@ died:
 relations:
   - { type: lived_in, target: place/gilan, note: "Place association from the person's nisba/name (jilani); denotes association, not proven residence.", sources: [source/shadharat-dhahab], confidence: low }
   - { type: child_of, target: person/abd-al-qadir-al-jilani, sources: [source/shadharat-dhahab] }
+  - { type: born_in, target: place/baghdad, confidence: high, note: "Born at Baghdad on Monday 18 Dhu al-Qa'da 528 AH (Ibn Rajab, quoted in Ibn al-Imad, Shadharat al-Dhahab vol. 7 p. 19).", sources: [source/shadharat-dhahab] }
 provenance:
   layer: own-research
   source: "شذرات الذهب لابن العماد — الجزء الخامس، ممسوح مكتبة الحصاد (AAlexandrina-001518)، قراءة آبل فيجن"

@@ -18,12 +18,14 @@ died: { edtf: "788", calendar: gregorian, precision: year, derived: true, note: 
 relations:
   - { type: lived_in, target: place/seville, note: "From text: أهل إشبيلية ثم عامل كورة رية ", sources: [source/nafh-tib-maqqari, source/tarikh-khulafa-minhaj-1434], confidence: low }
   - { type: participated_in, target: event/abd-al-rahman-enters-andalus, role: "الداخل", sources: [source/tarikh-khulafa-minhaj-1434] }
+  - { type: born_in, target: place/damascus, confidence: high, note: "al-Zirikli, al-A'lam, vol. 3 p. 338: he was born in Damascus.", sources: [source/al-aalam] }
+  - { type: died_in, target: place/cordoba, confidence: high, note: "al-Zirikli, al-A'lam, vol. 3 p. 338: he died at Cordoba and was buried in its palace.", sources: [source/al-aalam] }
 provenance:
   layer: own-research
   source: "تاريخ الخلفاء للسيوطي ⁦(ط المنهاج 1434هـ/2013م)⁩ ص 423–425"
   generated_by: "Devin (SWE-2 High) from Apple Vision OCR"
   run: lib-tarikh-khulafa-batch-15
 external_ids: { wikidata: Q29000 }
-sources: [source/nafh-tib-maqqari, source/tarikh-khulafa-minhaj-1434, source/wikidata-abd-al-rahman-al-dakhil]
+sources: [source/nafh-tib-maqqari, source/tarikh-khulafa-minhaj-1434, source/wikidata-abd-al-rahman-al-dakhil, source/al-aalam]
 importance: 2
 status: { review: draft, completeness: 2, generated_by: "Devin (SWE-2 High)" }

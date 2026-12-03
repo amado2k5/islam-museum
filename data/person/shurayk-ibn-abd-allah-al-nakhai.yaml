@@ -15,9 +15,9 @@ periods: [period/umayyad]
 born: { hijri: "0095", edtf: "0714~", calendar: julian, precision: year, status: tradition, derived: true, note: "الشيرازي: ولد ببخارى سنة خمس وتسعين ⁦(PDF ص46)⁩.", sources: [source/tabaqat-fuqaha-abbas-1981] }
 died: { hijri: "0177", edtf: "0793~", calendar: julian, precision: year, status: tradition, derived: true, note: "الشيرازي: مات بالكوفة سنة سبع وسبعين ومائة ⁦(PDF ص46)⁩.", sources: [source/tabaqat-fuqaha-abbas-1981] }
 relations:
-  - { type: born_in, target: place/bukhara, sources: [source/wikidata], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q5764)" }
-  - { type: died_in, target: place/kufa, sources: [source/wikidata], confidence: medium, note: "Wikidata P20 place of death (Wikidata Q186234)" }
-sources: [source/tabaqat-fuqaha-abbas-1981]
+  - { type: born_in, target: place/bukhara, sources: [source/wikidata, source/wafayat-ayan], confidence: high, note: "Wikidata P19 place of birth (Wikidata Q5764); Ibn Khallikan, Wafayat al-A'yan, vol. 2 p. 468: born at Bukhara in 95 AH." }
+  - { type: died_in, target: place/kufa, sources: [source/wikidata, source/wafayat-ayan], confidence: high, note: "Wikidata P20 place of death (Wikidata Q186234); Ibn Khallikan, Wafayat al-A'yan, vol. 2 p. 468: died at Kufa on the first of Dhu al-Qa'da 177 AH." }
+sources: [source/tabaqat-fuqaha-abbas-1981, source/wafayat-ayan]
 external_ids:
   wikidata: Q12218762
 provenance:

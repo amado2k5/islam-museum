@@ -9,22 +9,22 @@ label:
 roles: [faqih]
 gender: male
 summary:
-  ar: "بطاقة أولية لعبد الرحمن بن أبي ليلى، الفقيه التابعي وقاضي الكوفة؛ لم تُراجع ترجمته على الصفحة بعد."
-  en: "Draft card for Abd al-Rahman ibn Abi Layla, the Successor jurist and qadi of Kufa; his entry is not yet checked on the page."
-  fr: "Fiche provisoire d'Abd al-Rahman ibn Abi Layla, juriste de la génération des Suivants et cadi de Koufa ; sa notice n'a pas encore été vérifiée sur la page."
-  es: "Ficha preliminar para Abd al-Rahman ibn Abi Layla, jurista sucesor y cadí de Kufa; su entrada aún no ha sido verificada en la página."
-  ur: "کوفہ کے جانشین فقیہ اور قاضی عبدالرحمن ابن ابی لیلیٰ کے لیے ڈرافٹ کارڈ؛ اس کے اندراج کو ابھی تک صفحہ پر چیک نہیں کیا گیا ہے۔"
-  tr: "Kufa'nın Tabiin hukukçusu ve kadısı Abdülrahman ibn Abi Leyla'ya ait ön tanıtım kartı; biyografisi henüz bu sayfada incelenmemiştir."
-  id: "Kartu pendahuluan untuk Abd al-Rahman ibn Abi Layla, seorang ahli hukum Tabi'i dan hakim dari Kufa; biografinya belum ditinjau di halaman ini."
+  ar: "أبو عيسى عبد الرحمن بن أبي ليلى الأنصاري، من أكابر تابعيي الكوفة، سمع علي بن أبي طالب وعثمان بن عفان وأبا أيوب الأنصاري، وشهد وقعة الجمل، وتوفي سنة 81 أو 82 أو 83هـ على خلاف في مقتله. {cite:wafayat-ayan vol. 3 p. 126}"
+  en: "Abu Isa Abd al-Rahman ibn Abi Layla al-Ansari, one of the senior Successors of Kufa, who heard Ali ibn Abi Talib, Uthman ibn Affan and Abu Ayyub al-Ansari and was at the Battle of the Camel; he died in 81, 82 or 83 AH, with differing accounts of his death. {cite:wafayat-ayan vol. 3 p. 126}"
+  fr: "Fiche provisoire d'Abd al-Rahman ibn Abi Layla, juriste de Koufa de la génération des Suivants ; sa notice n'a pas encore été vérifiée sur la page."
+  es: "Ficha preliminar para Abd al-Rahman ibn Abi Layla, jurista sucesor de Kufa; su entrada aún no ha sido verificada en la página."
+  ur: "کوفہ کے جانشین فقیہ عبدالرحمن ابن ابی لیلیٰ کے لیے ڈرافٹ کارڈ؛ اس کے اندراج کو ابھی تک صفحہ پر چیک نہیں کیا گیا ہے۔"
+  tr: "Kufa'nın Tabiin hukukçusu Abdülrahman ibn Abi Leyla'ya ait ön tanıtım kartı; biyografisi henüz bu sayfada incelenmemiştir."
+  id: "Kartu pendahuluan untuk Abd al-Rahman ibn Abi Layla, seorang ahli hukum Tabi'i dari Kufa; biografinya belum ditinjau di halaman ini."
 wings: [people]
 regions: [levant-iraq]
 periods: [period/umayyad]
-sources: [source/al-aalam, source/taqrib-al-tahdhib]
+sources: [source/al-aalam, source/taqrib-al-tahdhib, source/wafayat-ayan]
 external_ids:
   wikidata: Q12222734
 provenance:
   layer: own-research
-  source: "Wikidata candidate; entry not yet read on the page in a book source"
+  source: "Wikidata candidate; entry read in Ibn Khallikan, Wafayat al-A'yan, vol. 3 p. 126 (extracted text), 3 December 2026"
   generated_by: "Devin (SWE-2 High)"
   model: "SWE-2 High"
   run: wikidata-import-wave2
@@ -40,4 +40,4 @@ occupations:
 born: { edtf: "638", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Tahdhib al-Kamal (al-Mizzi: 17–82 AH)" }
 died: { edtf: "701", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Tahdhib al-Kamal (al-Mizzi: 17–82 AH)" }
 relations:
-  - { type: lived_in, target: place/kufa, note: "From text: qadi of Kufa", sources: [source/al-aalam, source/taqrib-al-tahdhib] }
+  - { type: lived_in, target: place/kufa, confidence: medium, note: "Ibn Khallikan calls him one of the senior Successors of Kufa (Wafayat al-A'yan, vol. 3 p. 126); the earlier note 'qadi of Kufa' is not in that entry.", sources: [source/wafayat-ayan, source/al-aalam, source/taqrib-al-tahdhib] }

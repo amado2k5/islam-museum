@@ -19,7 +19,7 @@ provenance:
   source: "الكامل في التاريخ لابن الأثير ⁦(ط دار الكتب)⁩ ج٢ ص 503"
   generated_by: "Devin (SWE-2 High) from Apple Vision OCR"
   run: lib-kamil-v2-batch-1
-sources: [source/kamil-ibn-al-athir]
+sources: [source/kamil-ibn-al-athir, source/al-aalam]
 status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 High)" }
 occupations:
   - job: job/kazasker
@@ -29,3 +29,5 @@ occupations:
     sources: [source/tdv-kazasker]
 relations:
   - { type: lived_in, target: place/balanjar, note: "From text: أهل بلنجر جسده فجعلوه في تابو", sources: [source/kamil-ibn-al-athir], confidence: low }
+  - { type: ruler_of, target: place/bab-al-abwab, confidence: high, note: "Al-Zirikli, al-A'lam vol. 3 p. 306: appointed over al-Bab and the fighting against the Turks and the Khazars; Ibn al-Athir, al-Kamil vol. 2 p. 503, calls him commander at al-Bab under Uthman.", sources: [source/al-aalam, source/kamil-ibn-al-athir] }
+  - { type: died_in, target: place/balanjar, confidence: high, note: "Killed in a battle at Balanjar in 32 AH (al-Zirikli, al-A'lam vol. 3 p. 306; Ibn al-Athir, al-Kamil vol. 2 p. 503).", sources: [source/al-aalam, source/kamil-ibn-al-athir] }

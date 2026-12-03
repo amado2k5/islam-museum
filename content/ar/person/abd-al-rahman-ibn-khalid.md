@@ -1,15 +1,26 @@
 ---
 id: person/abd-al-rahman-ibn-khalid
 lang: ar
-source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/abd-al-rahman-ibn-khalid.md}
+source_lang: ar
+translators: []
+provenance: { generated_by: "Claude Code subagent (prose-gaps person)", model: claude-sonnet-5-5, run: prose-gaps-vast-28, source: "ابن العماد، شذرات الذهب، ج1 ص239، النص المستخرج؛ وبقي نص الصفحة السابق ⁦(الزركلي، الأعلام، ط1927)⁩" }
 ---
-## نظرة عامة
-وصف عبد الرحمن بن خالد بن الوليد المخزومي القرشي بأنه قائد شرس بين أتباع الكنيسة {cite:alam-zirikli-1927-v2 pdf p. 93}.
+## موجز
 
-## حياته
-شارك في فتوحات الشام واستقر هناك، وكان في صفين مع معاوية، وشن حملة ضد البيزنطيين في أيامه، وخاض معارك هناك؛ عاد إلى الشام، ونما مكانته، وانتقل إلى حمص {cite:alam-zirikli-1927-v2 pdf p. 93}.
+عبد الرحمن بن خالد بن الوليد المخزومي القرشي، يصفه الزركلي بأنه قائد شديد البأس من التابعين. {cite:alam-zirikli-1927-v2 pdf p. 93}
+
+## سيرته
+
+شارك في فتوح الشام واستقر بها، وشهد صفين مع معاوية، وغزا الروم في أيامه وخاض معارك هناك؛ ثم عاد إلى الشام وعلا شأنه وانتقل إلى حمص. {cite:alam-zirikli-1927-v2 pdf p. 93}
 
 ## وفاته
-يروي الزرقلي أن معاوية خافه وأمر ابن العثال طبيب أهل حمص بإدخال سم في مشروب له، فمات بسببه في حمص {cite:alam-zirikli-1927-v2 pdf p. 93}. هذه هي رواية العلام، مع مراجعها الخاصة؛ المتحف يعطيها كمرجع له ولا يؤكدها {cite:alam-zirikli-1927-v2 pdf p. 93}.
+
+يروي الزركلي أن معاوية خافه فأمر ابن أثال الطبيب، من أهل حمص، بأن يدسّ له سماً في شراب فمات منه في حمص. {cite:alam-zirikli-1927-v2 pdf p. 93} هذه رواية «الأعلام» وفق مراجعها، ويوردها المتحف عنه ولا يجزم بها. {cite:alam-zirikli-1927-v2 pdf p. 93}
+
+## عند ابن العماد: «شذرات الذهب»
+
+يذكر ابن العماد وفاة عبد الرحمن بن خالد بن الوليد في حوادث سنة ست وأربعين، ويقول إنه توفي مسموماً «على ما قيل»، ويعدّه من الأجواد. {cite:shadharat-dhahab vol. 1 p. 239}
+
+ويذكر أنه كان بيده لواء معاوية يوم صفين، وأن أخاه مهاجراً كان مع علي. {cite:shadharat-dhahab vol. 1 p. 239}
+
+وينقل قولاً بأن معاوية لما كبر وأسنّ استشار الناس فيمن يستخلف، وكان مراده أن يشيروا بيزيد، فأشاروا بعبد الرحمن بن خالد. ويضيف أن عبد الرحمن غزا الروم غير مرة. {cite:shadharat-dhahab vol. 1 p. 239}

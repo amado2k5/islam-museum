@@ -4,7 +4,7 @@ lang: ar
 source_lang: ar
 translators: []
 status: { review: published }
-provenance: { generated_by: "Claude Code (OCR-harvest worker A)", model: claude-opus-5-5, run: ocr-harvest-2026-11-04, source: "al-Tamhid, al-Furqan ed. 2017 vol. 1, editor's introduction p. 13" }
+provenance: { generated_by: "Claude Code subagent (prose-gaps person)", model: claude-sonnet-5-5, run: prose-gaps-vast-28, source: "ابن العماد، شذرات الذهب، ج4 ص504، النص المستخرج؛ وبقي نص الصفحة السابق ⁦(التمهيد، ط الفرقان)⁩" }
 ---
 ## موجز
 عبد الوارث بن سفيان بن جبرون بن سليمان القرطبي ⁦(317–395هـ)⁩ من شيوخ [[person/ibn-abd-al-barr|ابن عبد البر]] الذين أكثر عنهم، وعنه أخذ علم [[person/qasim-ibn-asbagh|قاسم بن أصبغ]]. {cite:tamhid-furqan-2017-v1 p. 13}
@@ -14,3 +14,7 @@ provenance: { generated_by: "Claude Code (OCR-harvest worker A)", model: claude-
 
 ## ما أخذه عنه ابن عبد البر
 قرأ عليه ابن عبد البر «مصنف» قاسم بن أصبغ في السنن، و«المعارف» لابن قتيبة و«شرح غريب الحديث» له، كما يذكر الحميدي. {cite:tamhid-furqan-2017-v1 p. 13}
+
+## عند ابن العماد: «شذرات الذهب»
+
+يذكر ابن العماد في حوادث سنة خمس وتسعين وثلاثمائة عبد الوارث بن سفيان، أبا القاسم القرطبي الحافظ، ويعرف بالحبيب. ويقول إنه أكثر عن القاسم بن أصبغ وكان من أوثق الناس فيه، وإنه توفي لخمس بقين من ذي الحجة، وإن أبا عمر بن عبد البر حمل عنه الكثير. {cite:shadharat-dhahab vol. 4 p. 504}

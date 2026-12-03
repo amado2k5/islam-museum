@@ -35,11 +35,12 @@ died:
 relations:
   - { type: lived_in, target: place/gilan, note: "Place association from the person's nisba/name ⁦(الجيلاني)⁩; denotes association, not proven residence.", sources: [source/shadharat-dhahab], confidence: low }
   - { type: child_of, target: person/abd-al-wahhab-ibn-abd-al-qadir, sources: [source/shadharat-dhahab] }
+  - { type: died_in, target: place/baghdad, confidence: high, note: "Al-Zirikli, al-A'lam vol. 4 p. 6: held some posts and died in Baghdad.", sources: [source/al-aalam] }
 provenance:
   layer: own-research
   source: "شذرات الذهب لابن العماد — الجزء الخامس، ممسوح مكتبة الحصاد (AAlexandrina-001518)، قراءة آبل فيجن"
   generated_by: "Devin (SWE-2 Flash High)"
   model: "SWE-2 Flash High"
   run: prose-fill-persons-batch45
-sources: [source/shadharat-dhahab]
+sources: [source/shadharat-dhahab, source/al-aalam]
 status: { review: published, completeness: 3 }
