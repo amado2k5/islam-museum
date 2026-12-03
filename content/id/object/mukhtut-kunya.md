@@ -2,9 +2,15 @@
 id: object/mukhtut-kunya
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/object/mukhtut-kunya.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/object/mukhtut-kunya.md}
 ---
+## Ikhtisar
+"Naskah Kosmik" adalah salinan tulisan tangan Ibn Arabi dari "Penaklukan Mekah" — "Wahyu Mekah" — yang ia tulis secara manual di Damaskus dan diselesaikan pada 24 Rabi' al-Awwal 636 AH / 4 November 1238 M, dua tahun sebelum kematiannya; saat ini buku ini berada di Museum Seni Turki Islam di Istanbul dengan nomor 1845-1881 {cite:tdv-el-futuhatul-mekkiyye}. Manuskrip ini berasal dari 'Konya Manuscripts' — salinan asli manuskrip kedua yang dulunya merupakan bagian dari dana Sadr al-Din al-Qunawi {cite:ibn-arabi-society-futuhat-editions}.
 
-## Ringkasan
-Salinan tulisan tangan Muhyiddin ibn al-Arabi sendiri dari bukunya Al-Futuhat al-Makkiyyah, yang disimpan di Konya; dokumen paling berharga dari Ibn Arabi sepanjang masa. {cite:wikidata}
+## Deskripsi
+Ibn Arabi menyelesaikan salinan pertama karya ini pada tahun 629 H/1231 M, memulai salinan kedua pada tahun 632 H/1234 M, dan menyelesaikannya pada tahun 636 H/1238 M; manuskrip asli salinan kedua, dalam 37 jilid, masih ada kecuali jilid kesembilan, yang merupakan pengganti yang cacat {cite:ibn-arabi-society-futuhat-editions}. Adapun manuskrip pertama Ibn Arabi—yang diselesaikan di Mekah pada Safar 629 H / Desember 1231 M, dan dikatakan dibiarkan tanpa hujan di atap Ka'bah selama setahun—manuskrip itu sudah tidak ada lagi {cite:tdv-el-futuhatul-mekkiyye}. Salinan kedua dalam tulisan tangan penulis sempat berada di makamnya di Damaskus, kemudian diwariskan kepada suami putrinya Sadr al-Din al-Qunawi dan disimpan dengan hati-hati hingga awal abad kedua puluh di perpustakaan zawiya miliknya di Konya {cite:tdv-el-futuhatul-mekkiyye}.
+
+## Latar Belakang
+Karya ini dibagi menjadi tiga puluh tujuh 'buku' (perjalanan) yang disebut oleh penulis sebagai bagian-bagian, dikelompokkan menjadi enam 'bab' dan 560 'bab'; penulis mencatat bahwa pengaturan ini tidak mengikuti aturan biasa penulis — ia membandingkan penempatan bab tentang perceraian, masa tunggu, dan pernikahan dengan ayat tentang menghafal doa dalam urutan Al-Qur'an, dengan mengatakan bahwa itu adalah urusan ilahi — para peneliti kontemporer menggambarkannya menyerupai logika Stoik daripada Aristotelian {cite:tdv-el-futuhatul-mekkiyye}. Sejak edisi ketiga (Cairo Standard), editor kontemporer berusaha menutup edisi sedekat mungkin dengan manuskrip asli ini. Edisi ketiga yang terkenal di Balq 1329 AH / 1911 M mereproduksi edisi kedua berkat penyelidikan Emir Abd al-Qadir al-Jazairi {cite:ibn-arabi-society-futuhat-editions}. Salinan berikutnya cenderung mengandung campuran kedua salinan tersebut karena para juru tulis sering tidak mengetahui keberadaan dua salinan tersebut {cite:ibn-arabi-society-futuhat-editions}. Naskah asli adalah salinan edisi kedua dengan tulisan tangan Ibn Arabi sendiri; pengecualian adalah volume kesembilan, yang tetap menjadi alternatif yang cacat {cite:ibn-arabi-society-futuhat-editions}. Salinan berikutnya sering mencampuradukkan kedua versi tersebut karena para juru tulis tidak mengetahui keberadaan dua salinan. {cite:ibn-arabi-society-futuhat-editions}.
