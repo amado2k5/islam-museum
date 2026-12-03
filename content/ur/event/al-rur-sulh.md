@@ -2,18 +2,19 @@
 id: event/al-rur-sulh
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/al-rur-sulh.md}
 ---
-## خلاصہ
-[[person/muhammad-ibn-al-qasim|محمد بن القاسم]] [[place/al-rur|الرور]] پہنچے، جو سندھ کے شہروں میں سے ہے، اور اس کا کئی مہینے محاصرہ کیا، پھر اسے صلح سے فتح کیا۔ {cite:futuh-buldan-maarif-1407}
+## جائزہ
+[[person/muhammad-ibn-al-qasim|محمد بن القاسم]] پہنچو [[place/al-rur|روہر]]، سندھ کے شہروں میں سے ایک۔ اس نے اسے مہینوں تک محاصرہ کیا، پھر معاہدے کے ذریعے قبضہ کر لیا۔ {cite:futuh-buldan-maarif-1407}
 
-## محاصرہ اور صلح
-الرور ایک پہاڑ پر تھا، تو انہوں نے ان کا کئی ماہ محاصرہ کیا۔ انہوں نے اسے اس شرط پر صلح سے فتح کیا کہ وہ انہیں قتل نہ کریں گے اور ان کے بد ⁦(بت خانوں)⁩ کو کچھ نہ کہیں گے۔ اور کہا کہ بد کچھ نہیں سوائے عیسائیوں اور یہودیوں کے گرجا اور مجوس کے آتش کدوں کی مانند۔ {cite:futuh-buldan-maarif-1407}
+## ناکہ بندی اور معاہدہ
+رور ایک پہاڑی پر تھا اور مہینوں تک اپنے لوگوں کا محاصرہ کرتا رہا۔ اس نے معاہدے کے ذریعے اسے قبضے میں لے لیا، اس شرط پر کہ وہ انہیں قتل نہ کرے یا ان کی کلی میں مداخلت نہ کرے۔ اس نے کہا کہ کلی صرف عیسائیوں اور یہودیوں کے گرجا گھروں اور مجوسیوں کے آگ کے مندر ہیں۔ {cite:futuh-buldan-maarif-1407}
 
-انہوں نے الرور والوں پر خراج لگایا اور وہاں ایک مسجد بنائی۔ {cite:futuh-buldan-maarif-1407}
+انہیں رور میں ٹیکس ادا کرنے پر مجبور کیا گیا اور وہاں ایک مسجد تعمیر کی۔ {cite:futuh-buldan-maarif-1407}
 
-## الرور کے بعد
-محمد السکہ کی طرف گئے، جو بیاس کے نیچے ایک شہر ہے، اور اسے فتح کیا۔ مصدر ذکر کرتا ہے کہ السکہ آج ویران ہے۔ {cite:futuh-buldan-maarif-1407}
+## رور کے بعد
+محمد نے پیاس کے پیچھے واقع شہر سیکا کی طرف مارچ کیا اور اسے فتح کر لیا۔ ذرائع کے مطابق ریلوے اب کھنڈرات میں تبدیل ہو چکی ہے۔ {cite:futuh-buldan-maarif-1407}
 
-## ملاحظات
-بیانات اس واقعے کی کوئی تاریخ نہیں دیتے؛ مزید ماخذ درکار ہے۔
+## نوٹس
+ڈیٹا ایونٹ کی تاریخ فراہم نہیں کرتا؛ آپ کو ایک اضافی ماخذ کی ضرورت ہے۔

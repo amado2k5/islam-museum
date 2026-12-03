@@ -2,13 +2,14 @@
 id: event/balkh-qara-khitai-594
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/balkh-qara-khitai-594.md}
 ---
-## خلاصہ
-ابنِ اثیر «الکامل» میں بیان کرتے ہیں کہ سنہ 594ھ میں بلخ کا حاکم فوت ہوا، جو ترک تھا اور جس کا نام ازیہ تھا، اور جو ہر سال خراج ختا کو پہنچاتا تھا۔ {cite:kamil-ibn-al-athir p. 252-253}
+## جائزہ
+ابن الاثیر "الکمیل" میں بیان کرتے ہیں کہ سید بلخ 594 ہجری میں وفات پا گئے۔ ایک ترک عزیز ہر سال جزیہ خیتائیوں کو دیتا تھا۔ {cite:kamil-ibn-al-athir p. 252-253}
 
-## غوریوں کا بلخ پر قبضہ
-[[person/baha-al-din-sam-bamiyani|بہاء الدین سام]]، باميان کے حاکم، بلخ کی طرف گئے، اس پر قبضہ کیا، ختا کو خراج کی ادائیگی بند کر دی اور غیاث الدین کے نام کا خطبہ پڑھوایا۔ {cite:kamil-ibn-al-athir p. 252-253}
+## غوریوں نے بلخ پر قبضہ کر لیا
+[[person/baha-al-din-sam-bamiyani|بہاء الدین سام]] بامیان کے مالک ان کے پاس گئے اور انہیں لے گئے۔ انہوں نے خیتائی کو خراج پیش کیا، اور خطبہ غیاث الدین کے نام پر دیا گیا۔ {cite:kamil-ibn-al-athir p. 252-253}
 
-## ردِ عمل
-خوارزم شاہ تکش نے غیاث الدین کے خلاف مدد کے لیے ختا کے بادشاہ کو لکھا۔ چنانچہ ختا کا بادشاہ ایک لشکر کے ساتھ، جس کا سپہ سالار طاینکوا تھا، جمادی الآخرہ میں سردیوں کے موسم میں جیحون عبور کر آیا، تو غیاث الدین کا لشکر اس سے ٹکرا کر شکست کھا گیا۔ {cite:kamil-ibn-al-athir p. 252-253}
+## ردعمل
+خوارزم شاہ نے تکیش کو خیتائی کے پاس بھیجا تاکہ غیاث الدین کے خلاف ان سے مدد طلب کی جا سکے۔ خیتائی بادشاہ نے جمادا کے آخری مہینے میں دریائے آکسس کو تائینکو کے اگلے دستے کی قیادت میں عبور کیا۔ انہیں غیاث الدین کی فوج نے شکست دی۔ {cite:kamil-ibn-al-athir p. 252-253}

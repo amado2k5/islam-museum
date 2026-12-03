@@ -2,12 +2,13 @@
 id: event/conquest-of-rayy-qumis
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/conquest-of-rayy-qumis.md}
 ---
-## خلاصہ
-بلاذری ابو مخنف سے روایت کرتے ہیں کہ نہاوند کی جنگ کے دو مہینے بعد [[person/umar-ibn-al-khattab|عمر]] نے کوفہ میں اپنے عامل [[person/ammar-ibn-yasir|عمار بن یاسر]] کو لکھا کہ [[person/urwa-ibn-zayd-al-khayl|عروہ بن زید الخیل الطائی]] کو آٹھ ہزار کے ساتھ [[place/rayy|ری]] اور دستبا کی طرف بھیجیں۔ {cite:futuh-buldan-maarif-1407 p.443}
+## جائزہ
+البلدری ابو مخنف کی روایت کی بنیاد پر بیان کرتے ہیں کہ [[person/umar-ibn-al-khattab|عمر]] لکھا گیا [[person/ammar-ibn-yasir|عمار بن یاسر]]، کوفہ پر اس کے گورنر نے، نہاوند کی جنگ کے دو ماہ بعد۔ اسے حکم دیا کہ وہ بھیجے [[person/urwa-ibn-zayd-al-khayl|اروہ بن زید، الخیال الطائی]] کے لیے [[place/rayy|رائے]] اور دستا پا آٹھ ہزار آدمیوں کے ساتھ۔ {cite:futuh-buldan-maarif-1407 p.443}
 
 ## لڑائی
-دیلم ان کے مقابلے کے لیے جمع ہوئے اور اہلِ ری نے انہیں مدد دی، پھر ان سے جنگ ہوئی۔ اللہ نے انہیں ان پر غالب کیا اور انہیں قتل کیا۔ پھر انہوں نے اپنے بھائی [[person/hanzala-ibn-zayd|حنظلہ بن زید]] کو اپنا جانشین بنایا اور عمار کے پاس آئے، اور ان سے درخواست کی کہ انہیں عمر کے پاس بھیجیں تاکہ وہ انہیں خوشخبری دیں۔ {cite:futuh-buldan-maarif-1407 p.443}
+الدیلام اس کے لیے جمع ہوا، اور رائے رکھنے والے لوگوں نے انہیں مضبوط کیا اور اس سے لڑا۔ اللہ نے اسے ان پر برتری دی اور انہیں مار ڈالا۔ پھر اس نے اپنے بھائی کو چھوڑ دیا [[person/hanzala-ibn-zayd|حنزالہ بن زید]] وہ عمار کے پاس گیا اور کہا کہ وہ اسے عمر کے پاس بھیج کر خوشخبری لے آئے۔ {cite:futuh-buldan-maarif-1407 p.443}
 
-جب عمر نے انہیں دیکھا تو کہا: «إنا لله وإنا إليه راجعون»۔ تو عروہ نے کہا: «بلکہ اللہ کی حمد کیجیے کہ اس نے ہماری مدد کی۔» تو عمر نے انہیں «البشیر» ⁦(خوشخبری دینے والا)⁩ کا لقب دیا۔ {cite:futuh-buldan-maarif-1407 p.443}
+جب عمر نے انہیں دیکھا تو انہوں نے کہا: "یقینا ہم اللہ کے ہیں اور ہم اس کے پاس واپس جائیں گے۔" عرووہ نے کہا: "بلکہ الحمد اللہ کا ہے، کیونکہ اس نے ہمیں فتح دی ہے۔" عمر نے انہیں "خوشخبری پہنچانے والا" قرار دیا۔ {cite:futuh-buldan-maarif-1407 p.443}

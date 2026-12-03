@@ -2,13 +2,14 @@
 id: event/conquest-of-hulwan
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/conquest-of-hulwan.md}
 ---
-## خلاصہ
-بلاذری بیان کرتے ہیں کہ جلولاء کی جنگ کے بعد ہاشم بن عتبہ نے [[person/jarir-ibn-abd-allah-al-bajali|جریر بن عبداللہ البجلی]] کو بڑا گھڑ سوار دستہ دیا تاکہ وہ مسلمانوں اور ان کے دشمن کے درمیان کھڑا رہے۔ پھر سعد نے انہیں تقریباً تین ہزار کے ساتھ [[place/hulwan|حلوان]] کی طرف روانہ کیا۔ {cite:futuh-buldan-maarif-1407 p.423}
+## جائزہ
+البالدری روایت کرتے ہیں کہ جلولا کی جنگ کے بعد ہاشم ابن عتبہ نے بھاری گھڑ سوار فوج شامل کی۔ [[person/jarir-ibn-abd-allah-al-bajali|جریر بن عبداللہ البجالی]] تاکہ مسلمانوں اور ان کے دشمن کے درمیان کھڑا ہو جائے۔ پھر سعد نے اسے تقریبا تین ہزار فوجیوں کے ساتھ حلوان کی طرف بڑھنے کا حکم دیا۔ {cite:futuh-buldan-maarif-1407 p.423}
 
 ## فتح
-جب جریر قریب پہنچے تو یزدگرد اصبہان کی طرف بھاگ گیا۔ جریر نے حلوان صلح سے فتح کیا، اور اہلِ شہر کو ان کی جانوں اور مالوں کی امان دی، اور جو بھاگنا چاہے اس کی طرف کوئی تعرض نہ کیا جائے۔ {cite:futuh-buldan-maarif-1407 p.423}
+جب گیریر قریب آیا تو یزدگرد اصفہان کی طرف بھاگ گیا۔ گیریر کو گرفتار کر لیا گیا [[place/hulwan|ہولوان]] معاہدے کے تحت، اس کے لوگوں کو ان کی جانوں اور املاک کے لیے تحفظ دیا گیا، اور جو لوگ فرار ہونا چاہتے تھے انہیں ہراسانی کا نشانہ نہیں بنایا جانا چاہیے۔ {cite:futuh-buldan-maarif-1407 p.423}
 
 ## فتح کے بعد
-جریر نے حلوان میں [[person/uzra-ibn-qays-al-bajali|عزرہ بن قیس البجلی]] کو چھوڑا اور دینور کی طرف گئے مگر اسے فتح نہ کر سکے۔ انہوں نے قرماسین حلوان جیسی صلح پر فتح کیا۔ پھر بلاذری کے مطابق عمر کے حکم سے سنہ 19 ہجری میں ابو موسیٰ اشعری کی طرف روانہ ہوئے۔ {cite:futuh-buldan-maarif-1407 p.423}
+جیریئر چلا گیا [[person/uzra-ibn-qays-al-bajali|عزرا بن قیس البجالی]] حلوان میں اور دانور کی طرف روانہ ہوا، لیکن اس نے معاملہ حل نہ کر سکا۔ اس نے قرمسین کو ہیلوان کی طرح حالات میں قبضے میں لیا۔ پھر، عمر کے حکم پر، وہ سن 19 ہجری میں ابو موسیٰ العشعرری کی طرف بڑھا، جیسا کہ البلدری نے بیان کیا۔ {cite:futuh-buldan-maarif-1407 p.423}

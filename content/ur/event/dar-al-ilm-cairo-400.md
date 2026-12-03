@@ -2,15 +2,16 @@
 id: event/dar-al-ilm-cairo-400
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/dar-al-ilm-cairo-400.md}
 ---
-## خلاصہ
-ابن العماد اپنی کتاب «شذرات الذہب» میں ذکر کرتے ہیں کہ [[person/al-hakim-bi-amr-allah|الحاکم بأمر اللہ]] نے سنہ 400ھ کے قریب عبادت اور دین کی طرف رجوع کیا، تو اس نے مصر میں دار العلم قائم کرنے کا حکم دیا۔ {cite:shadharat-dhahab p. 165-166}
+## جائزہ
+ابن عماد نے "شذرہ الظہب" میں کہا ہے کہ [[person/al-hakim-bi-amr-allah|الحکیم بی عمر اللہ]] انہوں نے تقریبا 400 ہجری میں عبادت اور مذہب اختیار کیا اور مصر میں ہاؤس آف نالج ⁦(دار العلم)⁩ کے قیام کا حکم دیا۔ {cite:shadharat-dhahab p. 165-166}
 
-## مصدر کا بیان
-- اس نے دار میں فقہاء اور محدثین کو جمع کیا، قاہرہ میں جامع الحاکمی کو آباد کیا، اور اس کے لیے دعا کثرت سے کی جانے لگی۔ {cite:shadharat-dhahab p. 165-166}
-- یہ حال تین سال تک رہا۔ {cite:shadharat-dhahab p. 165-166}
-- پھر اس نے اہلِ علم کو قتل کرنا شروع کیا، دار کو بند کر دیا، اور بہت سی بھلائیوں سے روک دیا۔ {cite:shadharat-dhahab p. 165-166}
+## جو ماخذ ذکر کرتا ہے
+- انہوں نے فقہاء اور روایتی افراد کو گھر میں لایا، قاہرہ میں مسجد الحکیمیا تعمیر کی، اور ان کے لیے دعائیں عام ہو گئیں۔ {cite:shadharat-dhahab p. 165-166}
+- یہ سلسلہ تین سال تک جاری رہا۔ {cite:shadharat-dhahab p. 165-166}
+- پھر اس نے علماء کو قتل کرنا شروع کیا، گھر بند کر دیا، اور بہت سے نیک کاموں کو روکا۔ {cite:shadharat-dhahab p. 165-166}
 
 ## تاریخ
-واقعے کی تاریخ مصدر کے مطابق سنہ 400ھ ہے، اور عیسوی سال ⁦(تقریباً 1009ء)⁩ تبدیلی کے ذریعے حساب کیا گیا ہے۔ یہاں کوئی دوسرا مصدر تاریخ کے لیے مذکور نہیں، اس لیے اضافی مصدر درکار ہے۔
+اس واقعے کی تاریخ 400 ہجری ہے جیسا کہ ماخذ میں ہے، اور گریگورین سال ⁦(تقریبا 1009 عیسوی)⁩ تبدیلی کے ذریعے اخذ کیا گیا ہے۔ یہاں اس تاریخ کا کوئی ثانوی ماخذ موجود نہیں، اس لیے ایک اضافی ماخذ کی ضرورت ہے۔

@@ -2,8 +2,8 @@
 id: event/conrad-montferrat-assassination-588
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/conrad-montferrat-assassination-588.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/conrad-montferrat-assassination-588.md}
 ---
 ## جائزہ
 13 ربیع الآخرر 588 ہجری پر، مارکیز آف دی فرینکس، ماسٹر آف ٹائر ⁦([[person/conrad-de-montferrat|کونراڈ آف مونٹفیرات]])⁩, اسے قتل کر دیا گیا۔ ابن الاثیر اسے فرانکوں کے عظیم ترین شیطانوں میں شمار کرتا ہے۔ {cite:kamil-ibn-al-athir p.213}

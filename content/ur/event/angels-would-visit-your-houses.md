@@ -2,14 +2,15 @@
 id: event/angels-would-visit-your-houses
 lang: ur
 source_lang: ar
-translators: ["Devin (SWE-2 High), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/angels-would-visit-your-houses.md}
 ---
 
 ## کہانی
-ترمذی نے ابو ہریرہ سے مرفوعاً روایت کیا کہ نبی نے بتایا کہ اللہ نے کہا: مظلوم کی دعا قبول ہوتی ہے، اور میری عزت کی قسم میں تمہاری مدد ضرور کروں گا چاہے دیر سے ہو؛ اور اگر تم یہ حالت برقرار رکھتے جب میں سے نکلتے تو ملائکہ تمہارے گھروں میں آتے؛ اور اگر تم گناہ نہ کرتے تو اللہ ایک نئی مخلوق لاتا جو گناہ کرے تاکہ وہ اسے بخش دے {cite:jami-al-tirmidhi} [[passage/tirmidhi-2526|ترمذی 2526]]۔
+الترمذی ابو ہریرہ سے اٹھائے گئے میں بیان کرتے ہیں کہ نبی فرمایا: اللہ تعالیٰ فرمایا: مظلوموں کی دعائیں قبول ہو جاتی ہیں، اور میں کچھ دیر بعد طاقت کے ساتھ تمہاری مدد کروں گا؛ اگر تم اپنی حالت میں رہتے جب تم مجھے چھوڑ کر گئے تو فرشتے تمہارے گھروں میں آتے؛ اور اگر تم نے گناہ نہ کیا ہوتا تو اللہ ایک نئی مخلوق پیدا کرتا جو انہیں معاف کرے {cite:jami-al-tirmidhi} [[passage/tirmidhi-2526|ٹارمیڈی 2526]].
 
-## مطلب
-اس حدیث قدسی میں ہے کہ ملائکہ ان گھروں کی زیارت کرتے ہیں جن کے لوگ عبادت پر ہوں، اور بندے کے گناہ ان کے آنے میں رکاوٹ بنتے ہیں {cite:jami-al-tirmidhi}۔
+## معنی
+اس حدیث میں یہ مقدس ہے کہ فرشتے ایسے گھروں کا دورہ کریں جہاں لوگ فرمانبردار ہوں، اور خادم کے گناہ انہیں اترنے سے روکتے ہیں {cite:jami-al-tirmidhi}.
 
 ## نوٹس
-جامع ترمذی کے احادیث قدسیہ میں سے؛ جِن و شیطان براؤزر اسے ملائکہ کے سیکشن میں دکھاتا ہے {cite:jami-al-tirmidhi}۔
+یروشلم کی حدیث مسجد ترمذی میں؛ جن اور شیطان کے ناظرین اسے فرشتوں کے سیکشن میں دیکھیں گے۔ {cite:jami-al-tirmidhi}.

@@ -2,10 +2,11 @@
 id: event/aqsa-north-porch-613
 lang: ur
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/aqsa-north-porch-613.md}
 ---
-## خلاصہ
-[[building/al-aqsa-mosque|مسجدِ اقصیٰ]] کا شمالی برآمدہ 1217ء میں مرمت ہوا اور اس کے مشرقی و مغربی محرابی حصے 1345ء اور 1350ء میں دوبارہ بنائے گئے۔ {cite:encyclopaedia-of-islam-2 vol. 6 p. 735}
+## جائزہ
+[[building/al-aqsa-mosque|الاقصیٰ]] شمالی پورٹیکو کو 1217 میں بحال کیا گیا، اور اس کے مشرقی اور مغربی گنبدوں کو 1345 اور 1350 میں دوبارہ ڈیزائن کیا گیا۔ {cite:encyclopaedia-of-islam-2 vol. 6 p. 735}
 
 ## کیا ہوا
-اسلامی حکومت کی واپسی کے بعد مسجد کی متواتر مرمت ہوتی رہی: شمالی برآمدہ ایوبی دور میں 1217ء میں ٹھیک ہوا، پھر مملوکی دور میں 1345ء اور 1350ء میں مشرقی و مغربی محرابی حصے از سرِ نو بنے۔ اس طرح عمارت اپنے جوہر میں فاطمی رہی جس کی جھلک، محرابیں اور ستون صلیبی، ایوبی اور مملوکی تفصیلات اٹھائے ہوئے ہیں — بعد میں غیر یکساں معیار کی عثمانی مرمتیں اور پھر 1937ء تا 1942ء کا بڑا نگرانی شدہ بحالی کا منصوبہ اس میں شامل ہوا۔ {cite:encyclopaedia-of-islam-2 vol. 6 p. 735}
+مسجد کے اسلام کی طرف واپسی کے بعد، اس میں کئی اصلاحات کی گئیں: شمالی بالکونی کو 1217 میں ایوبی دور میں بحال کیا گیا، پھر مشرقی اور مغربی گنبد مملوک دور میں 1345 اور 1350 میں دوبارہ تعمیر کیے گئے۔ یوں، عمارت بنیادی طور پر ایک فاطمی مسجد رہی، جس کے چہرے، گنبد اور ستونوں پر صلیبی، ایوبی، اور مملوک کے نقش تھے — بعد میں عثمانی دور کی غیر مساوی معیار کی مرمت کی گئی، جس کے بعد 1937 سے 1942 کے درمیان ایک بڑا بحالی پروگرام شروع کیا گیا۔ {cite:encyclopaedia-of-islam-2 vol. 6 p. 735}

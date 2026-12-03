@@ -2,12 +2,13 @@
 id: event/building-of-al-mughitha
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/building-of-al-mughitha.md}
 ---
-## خلاصہ
-بلاذری بیان کرتے ہیں کہ سلیمان بن علی نے [[place/basra|بصرہ]] کا پانی مغیثہ بنا کر درست کیا۔ {cite:futuh-buldan-maarif-1407}
+## جائزہ
+البلدھوری بیان کرتے ہیں کہ کس طرح سلیمان بن علی نے المغلثہ تعمیر کر کے بصرہ کے پانیوں کو بہتر بنایا۔ {cite:futuh-buldan-maarif-1407}
 
-## خبر
-بصرہ والوں کو جو پانی پہنچتا تھا وہ کم تھا، اور بطیحہ کا بیشتر پانی نہرِ الدیر میں چلا جاتا تھا۔ لوگ ابلہ سے میٹھا پانی لاتے تھے۔ {cite:futuh-buldan-maarif-1407}
+## اکاؤنٹ
+وہ پانی جو شعب تک پہنچا [[place/basra|بصرہ]] یہ نایاب تھا، اور زیادہ تر پانی البضہ سے دیر دریا سے گزرتا تھا۔ لوگ ابولا سے میٹھا پانی حاصل کرتے تھے۔ {cite:futuh-buldan-maarif-1407}
 
-جب [[person/sulayman-ibn-ali|سلیمان بن علی]] آئے تو انہوں نے مغیثہ بنایا اور بطیحہ میں اس کے مسنانیات تعمیر کیے۔ انہوں نے پانی نہرِ الدیر سے روک کر نہرِ ابن عمر کی طرف موڑا اور اس پر دس لاکھ درہم خرچ کیے۔ بصرہ والوں نے پانی کی کھاری پن اور سمندر کے پانی کے آنے کی شکایت کی، تو قندل بند کر دیا گیا اور ان کا پانی میٹھا ہو گیا۔ {cite:futuh-buldan-maarif-1407}
+جب [[person/sulayman-ibn-ali|سلیمان بن علی]] وہ آئے اور المغیثہ تعمیر کیا اور البیحہ پر اس کے راستے بنائے۔ انہوں نے دریائے دیر کا پانی برقرار رکھا اور اسے ابن عمر دریا میں تبدیل کر دیا، جس پر ایک ملین درہم خرچ کیے۔ بصرہ کے لوگوں نے پانی کی نمکینیت اور سمندری پانی کے بہاؤ پر شکایت کی، اس لیے ریتلی کنارے پر بند کر دیا گیا اور پانی دوبارہ تازہ ہو گیا۔ {cite:futuh-buldan-maarif-1407}
