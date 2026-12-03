@@ -8,22 +8,22 @@ gender: male
 roles: [astronomer]
 traditions: [sunni]
 born: { edtf: "1154", hijri: "0549", calendar: julian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
-died: { edtf: "1220", hijri: "0618", calendar: julian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
+died: { edtf: "1221", hijri: "0618", calendar: julian, precision: year, status: tradition, note: "Al-Zirikli gives 618 AH = 1221 CE with a query mark {cite:al-aalam vol. 7 p. 181}; 618 AH began in February 1221, so the earlier 1220 was a mis-conversion.", sources: [source/mawsuat-a3lam-ulama-adaba, source/al-aalam] }
 summary:
-  ar: "من أعلام التقدم العلمي في آسيا الصغرى ضمن الحضارة الإسلامية، ينسب إلى قرية جَغْمين، وتوفي سنة 618هـ ⁦(1220م)⁩."
-  en: "Among the scientific pioneers of Anatolia within Islamic civilisation, named after the village of Jaghmin; died 618 AH (1220 CE)."
-  es: "Entre los pioneros científicos de Anatolia dentro de la civilización islámica, recibió su nombre del pueblo de Jaghmin; murió en el año 618 de la Hégira (1220 d. C.)."
-  fr: "Parmi les pionniers scientifiques de l'Anatolie au sein de la civilisation islamique, nommé d'après le village de Jaghmin; mort en 618 AH (1220 CE)."
-  ur: "اسلامی تہذیب کے اندر اناطولیہ کے سائنسی علمبرداروں میں، جغمین گاؤں کے نام سے منسوب؛ وفات 618ھ ⁦(1220ء)⁩۔"
-  tr: "İslam uygarlığı içinde Anadolu'daki bilimsel ilerlemede önemli bir figürdü; Jaghmin köyüne atfedilen ve 618 Hicri (1220 M.S.) yılında öldü."
-  id: "Ia merupakan tokoh penting dalam kemajuan ilmiah di Asia Kecil dalam peradaban Islam, yang dikaitkan dengan desa Jaghmin, dan meninggal pada tahun 618 H (1220 M)."
+  ar: "فلكي وعالم بالحساب، ينسب إلى جغمين من أعمال خوارزم؛ من كتبه «الملخص» في علم الهيئة؛ توفي سنة 618هـ ⁦(1221م)⁩ على ما يذكر الزركلي مع علامة استفهام."
+  en: "Astronomer and arithmetician named after Jaghmin, in the districts of Khwarazm; author of al-Mulakhkhas on astronomy; died 618 AH (1221 CE), a date al-Zirikli gives with a query mark."
+  es: "Astrónomo y aritmético, nombrado por Jaghmin, en los distritos de Jorezm; autor de al-Mulakhkhas sobre astronomía; murió en 618 AH (1221 d. C.), fecha que al-Zirikli da con un signo de interrogación."
+  fr: "Astronome et arithméticien, nommé d'après Jaghmin, dans les districts du Khwarezm ; auteur d'al-Mulakhkhas sur l'astronomie ; mort en 618 AH (1221 CE), date qu'al-Zirikli donne avec un point d'interrogation."
+  ur: "ماہرِ فلکیات اور حساب کے عالم، جغمین ⁦(خوارزم کے علاقوں میں سے)⁩ کی نسبت سے معروف؛ علمِ ہیئت پر «الملخص» کے مصنف؛ وفات 618ھ ⁦(1221ء)⁩، جسے زرکلی نے سوالیہ نشان کے ساتھ ذکر کیا ہے۔"
+  tr: "Gökbilimci ve hesap bilgini; nisbesi Harezm bölgesindeki Cağmin'e dayanır; astronomi üzerine el-Mülehhas'ın yazarı; 618 H. (1221 M.) yılında öldü, Zirikli bu tarihi soru işaretiyle verir."
+  id: "Astronom dan ahli hitung, dinisbahkan kepada Jaghmin di wilayah Khwarazm; penulis al-Mulakhkhas tentang astronomi; wafat 618 H (1221 M), tanggal yang diberikan al-Zirikli dengan tanda tanya."
 wings: [people]
 themes: [astronomy-and-timekeeping]
 periods: [period/crusades-ayyubid-mamluk]
-regions: [anatolia-balkans]
+regions: [persia-central-asia]
 story_roles:
   - { role: scholar, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
-sources: [source/mawsuat-a3lam-ulama-adaba]
+sources: [source/mawsuat-a3lam-ulama-adaba, source/al-aalam]
 status:
   review: published
   completeness: 3
@@ -40,4 +40,4 @@ occupations:
     note: "bootstrap from roles, 1 Nov 2026 merge map; dates, places and kind to be read in the Phase 3 sweep"
     sources: [source/mawsuat-a3lam-ulama-adaba]
 relations:
-  - { type: lived_in, target: place/anatolia, note: "From text: of Anatolia", sources: [source/mawsuat-a3lam-ulama-adaba], confidence: low }
+  - { type: lived_in, target: place/khwarizm, note: "Place association from the person's nisba (al-Zirikli: Jaghmin, of the districts of Khwarazm); denotes association, not proven residence.", sources: [source/al-aalam], confidence: low }

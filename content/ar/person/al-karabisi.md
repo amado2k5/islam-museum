@@ -3,7 +3,7 @@ id: person/al-karabisi
 lang: ar
 source_lang: en
 translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/al-karabisi.md}
+provenance: { generated_by: "Claude Code subagent (prose-gaps verifier)", model: claude-sonnet-5-5, run: prose-gaps-vast-45, source: "Ibn Khallikan, Wafayat al-Ayan, vol. 2 pp. 132-133" }
 ---
 ## نظرة عامة
 أبو علي الحسين بن علي بن يزيد المهبي الكرابيسي. يصفه ابن النديم بأنه عارف الحديث والفقه، ويعتبره من الجبرية لأنه كان أقرب إلى الإجبار من الآخرين. {cite:fihrist-ibn-al-nadim p.256-257}
@@ -17,3 +17,8 @@ provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align l
 ## ملاحظات للباحثين
 - التصنيف بين الجبريين هو وصف ابن النديم، وهو حكم ينسب إليه وليس إلى المتحف.
 - تاريخ الوفاة محل نزاع؛ ومشتق التحول الغريغوري.
+
+## في «وفيات الأعيان»
+يذكره ابن خلكان باسم أبي علي الحسين بن علي بن يزيد الكرابيسي البغدادي، صاحب الإمام الشافعي، ويصفه بأنه أشهر أصحابه بانتياب مجلسه وأحفظهم لمذهبه. {cite:wafayat-ayan vol. 2 p. 132} وله تصانيف كثيرة في أصول الفقه وفروعه، وكان متكلماً عارفاً بالحديث، وصنف أيضاً في الجرح والتعديل وغيره، وأخذ عنه الفقه خلق كثير. {cite:wafayat-ayan vol. 2 p. 132}
+
+وفي وفاته يقول ابن خلكان إنه توفي سنة 245هـ، وقيل سنة 248هـ، ويرى أن الثانية أشبه بالصواب. {cite:wafayat-ayan vol. 2 p. 133} وأما نسبته فإلى الكرابيس، وهي الثياب الغليظة، واحدها كرباس، وهو لفظ فارسي معرب، وكان أبو علي يبيعها فنسب إليها. {cite:wafayat-ayan vol. 2 p. 133}

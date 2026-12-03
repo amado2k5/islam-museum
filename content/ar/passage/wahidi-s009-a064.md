@@ -12,3 +12,6 @@ translators: []
 
 ## موضعه في المتحف
 المصدر [[work/asbab-nuzul-wahidi|«أسباب نزول القرآن» للواحدي]]، سورة براءة الآية 64. الآية [[passage/quran-9-64|9-64]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/asbab-al-nuzul-wahidi|أسباب نزول القرآن ⁦(أسباب النزول)⁩]]، ومرجعه في سجلاته 9:64. {cite:asbab-nuzul-wahidi-shamela-11314 9:64} ويصنفه سجل المتحف بأنه مقطع من كتاب. {cite:asbab-nuzul-wahidi-shamela-11314 9:64}

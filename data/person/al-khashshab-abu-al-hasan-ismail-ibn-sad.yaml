@@ -5,11 +5,12 @@ names:
   - { kind: full, lang: ar, value: "أبو الحسن إسماعيل بن سعد بن إسماعيل الخشاب الشافعي المصري" }
   - { kind: kunya, lang: ar, value: "أبو الحسن" }
   - { kind: nisba, lang: ar, value: "الخشاب" }
+  - { kind: nisba, lang: ar, value: "الوهبي" }
   - { kind: nisba, lang: ar, value: "المصري" }
 gender: male
-roles: [scholar]
+roles: [scholar, poet, historian]
 traditions: [sunni]
-died: { edtf: "1815", hijri: "1230", calendar: julian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
+died: { edtf: "1815", hijri: "1230", calendar: julian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba, source/al-aalam] }
 summary:
   ar: "شافعي مصري، كان من أصدقاء المؤرخ عبد الرحمن الجبرتي، وتوفي سنة 1230هـ ⁦(1815م)⁩."
   en: "Shafi'i scholar of Egypt, a friend of the historian Abd al-Rahman al-Jabarti; died 1230 AH (1815 CE)."
@@ -24,7 +25,7 @@ periods: [period/colonial-era]
 regions: [egypt-nile]
 story_roles:
   - { role: scholar, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
-sources: [source/mawsuat-a3lam-ulama-adaba]
+sources: [source/mawsuat-a3lam-ulama-adaba, source/al-aalam]
 status:
   review: published
   completeness: 3
@@ -36,3 +37,5 @@ provenance:
   run: prose-fill-persons-batch53
 relations:
   - { type: lived_in, target: place/misr, note: "Place association from the person's nisba/name ⁦(المصري)⁩; denotes association, not proven residence.", sources: [source/mawsuat-a3lam-ulama-adaba], confidence: low }
+  - { type: born_in, target: place/cairo, note: "Al-Zirikli, al-A'lam, vol. 1 p. 314: born and died in Cairo.", sources: [source/al-aalam], confidence: medium }
+  - { type: died_in, target: place/cairo, sources: [source/al-aalam], confidence: medium }

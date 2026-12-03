@@ -12,3 +12,6 @@ translators: []
 
 ## موضعه في المتحف
 المصدر [[work/asbab-nuzul-wahidi|«أسباب نزول القرآن» للواحدي]]، سورة هود الآية 5. الآية [[passage/quran-11-5|11-5]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/asbab-al-nuzul-wahidi|أسباب نزول القرآن ⁦(أسباب النزول)⁩]]، ومرجعه في سجلاته 11:5. {cite:asbab-nuzul-wahidi-shamela-11314 11:5} ويصنفه سجل المتحف بأنه مقطع من كتاب. {cite:asbab-nuzul-wahidi-shamela-11314 11:5}

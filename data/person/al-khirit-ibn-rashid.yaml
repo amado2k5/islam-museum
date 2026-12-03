@@ -17,7 +17,7 @@ relations:
   - { type: member_of, target: group/khawarij, sources: [source/kamil-ibn-al-athir] }
   - {confidence: medium, note: Wikidata Q170366 (P20); corroboration recommended., sources: [source/wikidata], target: place/al-ahwaz, type: died_in}
   - {sources: [source/al-aalam], target: group/sahaba, type: member_of}
-  - {note: fought with Ali then left him when the arbitration was agreed; Ali sent Ma'qil al-Riyahi against his people (al-Isaba p. 390), sources: [source/ibn-hajar-isaba], target: event/arbitration-of-siffin, type: participated_in}
+  - {note: fought with Ali then left him when the arbitration was agreed; Ali sent Ma'qil al-Riyahi against his people (al-Isaba p. 390), sources: [source/ibn-hajar-isaba, source/al-aalam], target: event/arbitration-of-siffin, type: participated_in}
 wings: [people]
 periods: [period/rashidun]
 regions: [levant-iraq]

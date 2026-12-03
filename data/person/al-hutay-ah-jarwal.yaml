@@ -3,10 +3,11 @@ class: person
 label: { ar: "الحطيئة جرول", en: "Al-Hutay'a, Jarwal", es: "Al-Hutay'a, Jarwal", fr: "Al-Hutay'a, Jarwal", ur: "الحطائع، جروال" }
 names:
   - { kind: full, lang: ar, value: "جرول بن أوس بن مالك العبسي" }
+  - { kind: kunya, lang: ar, value: "أبو ملكية" }
 gender: male
 roles: [poet]
 traditions: [sunni]
-died: { edtf: "0665", hijri: "0045", calendar: julian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
+died: { edtf: "0665", hijri: "0045", calendar: julian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba, source/al-aalam] }
 summary:
   ar: "شاعر من عبس، اشتهر بالهجاء والمدح، وأدرك الإسلام."
   en: "A poet of the Abs tribe, known for satire and panegyric, who lived into the Islamic period."
@@ -21,7 +22,7 @@ periods: [period/umayyad]
 regions: [arabia]
 story_roles:
   - { role: poet, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
-sources: [source/mawsuat-a3lam-ulama-adaba, source/al-mustatraf-abshihi-scan-vol1]
+sources: [source/mawsuat-a3lam-ulama-adaba, source/al-mustatraf-abshihi-scan-vol1, source/al-aalam]
 status:
   review: published
   completeness: 3

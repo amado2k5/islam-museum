@@ -3,28 +3,33 @@ class: person
 label: { ar: "الخليل بن أحمد القاضي", en: "Al-Khalil ibn Ahmad the qadi", es: "Al-Khalil ibn Ahmad the qadi", fr: "Al-Khalil ibn Ahmad the qadi", ur: "الخلیل بن احمد قادی" }
 names:
   - { value: "الخليل بن أحمد القاضي", kind: full }
+  - { kind: full, lang: ar, value: "الخليل بن أحمد بن محمد بن الخليل أبو سعيد السجزي" }
+  - { kind: kunya, lang: ar, value: "أبو سعيد" }
+  - { kind: nisba, lang: ar, value: "السجزي" }
+  - { kind: alternate, lang: ar, value: "ابن جنك" }
+born: { edtf: "0902", hijri: "0289", calendar: julian, precision: year, status: tradition, sources: [source/al-aalam] }
 gender: male
-roles: [jurist, judge]
+roles: [jurist, judge, preacher, poet]
 summary:
-  ar: "الخليل بن أحمد القاضي ⁦(ت 378هـ)⁩، شيخ أهل الرأي في عصره؛ كان متقدماً في علم الفقه والوعظ، وسمع الحديث من محمد بن إسحاق بن خزيمة وأقرانه وسمع بالعراق البغوي وابن صاعد وأقرانهما، وتوفي في جمادى الآخرة سنة ثمان وسبعين وثلثمائة {cite:muntazam-ibn-al-jawzi j.7 p.146}."
-  en: "Al-Khalil b. Ahmad the qadi (d. 378), shaykh of the Hanafis in his time — foremost in fiqh and preaching; he heard hadith from Muhammad b. Ishaq b. Khuzayma and his peers and in Iraq from al-Baghawi and Ibn al-Sa'id and theirs; he died Jumada II 378 {cite:muntazam-ibn-al-jawzi j.7 p.146}."
-  es: "Al-Khalil b. Ahmad el cadí (m. 378), shaykh de los hanafíes en su tiempo, el más importante en fiqh y predicación; escuchó hadices de Muhammad b. Ishaq b. Khuzayma y sus compañeros y en Irak de al-Baghawi e Ibn al-Sa'id y los de ellos; murió en Jumada II 378 {cite:muntazam-ibn-al-jawzi j.7 p.146}."
-  fr: "Al-Khalil b. Ahmad le cadi (d. 378), cheikh des Hanafites de son temps — premier en fiqh et en prédication; il a entendu des hadiths de Muhammad b. Ishaq b. Khuzayma et de ses pairs et en Irak d'al-Baghawi et d'Ibn al-Sa'id et des leurs; il est mort Jumada II 378 {cite:muntazam-ibn-al-jawzi j.7 p.146}."
+  ar: "الخليل بن أحمد القاضي ⁦(ت 378هـ)⁩، شيخ أهل الرأي في عصره؛ كان متقدماً في علم الفقه والوعظ، وسمع الحديث من محمد بن إسحاق بن خزيمة وأقرانه وسمع بالعراق البغوي وابن صاعد وأقرانهما، وتوفي في جمادى الآخرة سنة ثمان وسبعين وثلثمائة {cite:muntazam-ibn-al-jawzi vol. 14 p. 330}."
+  en: "Al-Khalil b. Ahmad the qadi (d. 378), shaykh of the Hanafis in his time — foremost in fiqh and preaching; he heard hadith from Muhammad b. Ishaq b. Khuzayma and his peers and in Iraq from al-Baghawi and Ibn al-Sa'id and theirs; he died Jumada II 378 {cite:muntazam-ibn-al-jawzi vol. 14 p. 330}."
+  es: "Al-Khalil b. Ahmad el cadí (m. 378), shaykh de los hanafíes en su tiempo, el más importante en fiqh y predicación; escuchó hadices de Muhammad b. Ishaq b. Khuzayma y sus compañeros y en Irak de al-Baghawi e Ibn al-Sa'id y los de ellos; murió en Jumada II 378 {cite:muntazam-ibn-al-jawzi vol. 14 p. 330}."
+  fr: "Al-Khalil b. Ahmad le cadi (d. 378), cheikh des Hanafites de son temps — premier en fiqh et en prédication; il a entendu des hadiths de Muhammad b. Ishaq b. Khuzayma et de ses pairs et en Irak d'al-Baghawi et d'Ibn al-Sa'id et des leurs; il est mort Jumada II 378 {cite:muntazam-ibn-al-jawzi vol. 14 p. 330}."
   ur: "الخلیل ب۔ احمد قادی ⁦(متوفی 378)⁩، اپنے زمانے میں حنفیوں کے شیخ - فقہ اور تبلیغ میں سب سے آگے؛ اس نے محمد سے حدیث سنی۔ اسحاق بی۔ خزیمہ اور ان کے ہم عمر افراد اور عراق میں البغوی اور ابن السعید اور ان سے؛ ان کی وفات جمادی الثانی 378ء میں ہوئی۔"
-  tr: "Kendi döneminin önde gelen görüş âlimi El-Halil bin Ahmed el-Kadi (ö. 378 H) fıkıh ve vaaz konusunda ileri biriydi. Muhammed bin İshaq ibn Huzeymah ve onun meslektaşlarından, ayrıca el-Irak el-Baghavi, İbn Said ve onların akranlarından hadisler duydu. 378 Hicri yılında Cumada-el-Ahhirah'da öldü {cite:muntazam-ibn-al-jawzi j.7 p.146}."
+  tr: "Kendi döneminin önde gelen görüş âlimi El-Halil bin Ahmed el-Kadi (ö. 378 H) fıkıh ve vaaz konusunda ileri biriydi. Muhammed bin İshaq ibn Huzeymah ve onun meslektaşlarından, ayrıca el-Irak el-Baghavi, İbn Said ve onların akranlarından hadisler duydu. 378 Hicri yılında Cumada-el-Ahhirah'da öldü {cite:muntazam-ibn-al-jawzi vol. 14 p. 330}."
   id: "Al-Khalil ibn Ahmad al-Qadi (wafat 378 H), ulama terkemuka pada zamannya, maju dalam bidang hukum dan dakwah. Ia mendengar hadits dari Muhammad ibn Ishaq ibn Khuzaymah dan rekan-rekannya, serta dari al-Iraq al-Baghawi, Ibn Sa'id, dan rekan-rekan mereka. Ia meninggal di Jumada al-Akhirah pada tahun 378 H {cite:muntazam-ibn-al-jawzi j.7 hlm.146}."
 wings: [people]
 periods: [period/buyid-seljuk-fatimid-era]
 regions: [levant-iraq]
 themes: [law-and-courts]
 died:
-  { edtf: "0988-10~", hijri: "0378-06", calendar: julian, precision: month, status: tradition, derived: true, note: "توفي في جمادى الآخرة 378؛ التحويل مشتق {cite:muntazam-ibn-al-jawzi j.7 p.146}", sources: [source/muntazam-ibn-al-jawzi] }
+  { edtf: "0988-10~", hijri: "0378-06", calendar: julian, precision: month, status: tradition, derived: true, note: "توفي في جمادى الآخرة 378؛ التحويل مشتق {cite:muntazam-ibn-al-jawzi vol. 14 p. 330}", sources: [source/muntazam-ibn-al-jawzi] }
 provenance:
   layer: own-research
   source: "المنتظم لابن الجوزي ⁦(ط حيدرآباد 1357، ج7، وفيات سنة 378)⁩، قراءة آبل فيجن"
   generated_by: "Devin (SWE-2 High) from Apple Vision OCR"
   run: lib-muntazam-350-474-2
-sources: [source/muntazam-ibn-al-jawzi]
+sources: [source/muntazam-ibn-al-jawzi, source/al-aalam]
 status:
   review: published
   completeness: 3
@@ -42,3 +47,4 @@ occupations:
     sources: [source/muntazam-ibn-al-jawzi]
 relations:
   - { type: lived_in, target: place/iraq, note: "Only the record-level region (levant-iraq) is attested; broad-region edge flagged for review.", sources: [source/muntazam-ibn-al-jawzi], confidence: low }
+  - { type: died_in, target: place/samarqand, note: "Al-Zirikli, al-A'lam, vol. 2 p. 315: he died while judge at Samarkand.", sources: [source/al-aalam], confidence: medium }

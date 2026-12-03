@@ -26,7 +26,7 @@ regions: [persia-central-asia]
 story_roles:
   - { role: scholar, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
 tags: [tibb-browser, tibb-tibb]
-sources: [source/mawsuat-a3lam-ulama-adaba]
+sources: [source/mawsuat-a3lam-ulama-adaba, source/al-aalam]
 status:
   review: published
   completeness: 3
@@ -49,3 +49,4 @@ occupations:
     sources: [source/mawsuat-a3lam-ulama-adaba]
 relations:
   - { type: lived_in, target: place/fars, note: "Place association from the person's nisba/name ⁦(فارسي)⁩; denotes association, not proven residence.", sources: [source/mawsuat-a3lam-ulama-adaba], confidence: low }
+  - { type: died_in, target: place/cairo, note: "Al-Zirikli, al-A'lam, vol. 7 p. 123: he died at Cairo.", sources: [source/al-aalam], confidence: medium }
