@@ -2,13 +2,13 @@
 id: event/salm-ibn-ziyad-khurasan
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/salm-ibn-ziyad-khurasan.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/salm-ibn-ziyad-khurasan.md}
 ---
 ## Vue d'ensemble
-Al-Baladhuri rapporte que Yazid ibn Mu’awiya nomma [[person/sallam-ibn-ziyad|Sallam ibn Ziyad]] gouverneur du Khurasan, et que les habitants de Khwarazm conclurent avec lui un traité de paix moyennant quatre cent mille [unités monétaires]. {cite:futuh-buldan-maarif-1407}
+Al-Baldhuri raconta que Yazid ibn Muawiya Ayn [[person/sallam-ibn-ziyad|Salm ibn Ziyad]] sur le Khorasan, et le peuple de Khwarezm fit la paix avec lui en échange de quatre cent mille. {cite:futuh-buldan-maarif-1407}
 
-## Le gouvernement
-Sallam traversa le fleuve avec son épouse, [[person/umm-muhammad-bint-abdallah|Umm Muhammad bint Abd Allah]], qui fut la première femme arabe à le traverser avec lui. Il arriva à Samarqand, et ses habitants lui offrirent mille [unités monétaires] à titre de compensation. Il eut un fils qu’il nomma al-Sughdi. {cite:futuh-buldan-maarif-1407}
+## Souverains
+À travers la paix de la rivière avec sa femme [[person/umm-muhammad-bint-abdallah|Um Mohammed bint Abdullah]] Elle fut la première femme arabe à traverser avec lui. Elle vint à Samarcande et ses habitants lui donnèrent mille dollars en sang. Elle avait un fils nommé Sogdi. {cite:futuh-buldan-maarif-1407}
 
-Sallam envoya une armée à Khujanda, où se trouvait [[person/asha-hamdan|al-A’sha de Hamdan]]; ils furent vaincus. Ensuite, il lança une attaque à partir de Merv, traversa le fleuve et tua [[person/bandun|Bandun]], le Sogdien, qui avait rassemblé les Sogdiens contre lui. {cite:futuh-buldan-maarif-1407}
+Salam envoya des troupes à Khojanda, où [[person/asha-hamdan|Dîner de la part de Hamdan]]; Ils perdent. Puis il lance une attaque depuis Marf, traverse la rivière et les tue [[person/bandun|Bandon]] Sogdian, qui était Sogd. {cite:futuh-buldan-maarif-1407}

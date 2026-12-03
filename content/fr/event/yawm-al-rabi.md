@@ -2,8 +2,17 @@
 id: event/yawm-al-rabi
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/yawm-al-rabi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/yawm-al-rabi.md}
 ---
-## Résumé
-Le jour d’al-Rabi fut l’un des jours où s’affrontaient les tribus d’al-Aws et d’al-Khazraj, après le jour d’al-Jisr. Ils se rencontrèrent près d’un mur à al-Sifh et s’y battirent jusqu’à ce que certains d’entre eux aient failli anéantir les autres. Les Aws furent mis en déroute, et les Khazraj les poursuivirent jusqu’à leurs habitations, contrairement à l’usage qui régnait entre eux. Les Aws demandèrent la paix, mais les Banu al-Najjar refusèrent d’y répondre. Ils retranchèrent leurs femmes et leurs enfants dans des forteresses, et les Khazraj cessèrent alors de les attaquer. {cite:kamil-ibn-al-athir p. 504}
+## Vue d'ensemble
+Ibn al-Athir raconte que les Ansar se sont réunis à nouveau à al-Rabi', après le jour du pont, un jardin sur le côté d'al-Safh, et ont combattu acharnément jusqu'à presque s'entre-détruire. {cite:kamil-ibn-al-athir p. 500}
+
+## L'avis
+Les Aws furent battus et les Khazraj les suivirent jusqu'à ce qu'ils atteignent leurs maisons. {cite:kamil-ibn-al-athir p. 500} Jusqu'alors, lorsqu'un camp était battu et entrait dans ses maisons, l'autre cessait de le poursuivre ; maintenant que les Khazraj avaient suivi les Aws jusqu'à leurs maisons, les Aws demandèrent la paix, et les Banu al-Najjar du Khazraj refusèrent de l'accepter. {cite:kamil-ibn-al-athir p. 500} Les Aws ont placé leurs femmes et leurs enfants dans les bastions, puis les Khazraj se sont retenus. {cite:kamil-ibn-al-athir p. 500}
+
+## Vers
+Sakhr ibn Sulayman al-Bayadi a parlé des versets révélateurs [[person/suwayd-ibn-al-samit|Suwayd ibn al-Samit]] qu'ils avaient tué leurs nobles à al-Rabi', et Suwayd lui répondit en vers. {cite:kamil-ibn-al-athir p. 500}
+
+## À propos de ce record
+La carte du registre concorde avec la source en résumé. Dans l'édition imprimée, un mot dans la phrase sur le Khazraj suivant les Aws jusqu'à leurs maisons est marqué par l'éditeur comme probablement destiné à être « quand ». {cite:kamil-ibn-al-athir p. 500}

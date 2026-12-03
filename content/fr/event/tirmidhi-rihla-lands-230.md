@@ -2,11 +2,11 @@
 id: event/tirmidhi-rihla-lands-230
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/tirmidhi-rihla-lands-230.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/tirmidhi-rihla-lands-230.md}
 ---
 ## Vue d'ensemble
-Al-Tirmidhi parcourut les terres du Khurasan, de l’Irak et du Hedjaz au cours de son voyage d’étude, où il entendit et rassembla abondamment {cite:mawsuat-a3lam-ulama-adaba p. 450} de nombreux hadiths. Il voyagea à travers le Khurasan, l’Irak et le Hedjaz, toujours à la recherche de traditions {cite:encyclopaedia-of-islam-2 vol. 10 p. 579}.
+Al-Tirmidhi a voyagé à travers les régions du Khorasan, de l'Irak et du Hijaz, écoutant et rassemblant abondamment {cite:mawsuat-a3lam-ulama-adaba p. 450}. Il voyagea beaucoup pour rechercher des traditions à travers le Khorasan, l'Irak et le Hijaz {cite:encyclopaedia-of-islam-2 vol. 10 p. 579}.
 
-## Parmi ses professeurs,
-il fut l’élève d’al-Bukhari, de Muslim et d’Abu Dawud al-Sijistani, ainsi que de leurs contemporains, ses maîtres les plus importants étant issus de la génération des deux Shaykhs et des éminents savants qu’ils avaient eux-mêmes côtoyés {cite:mawsuat-a3lam-ulama-adaba p. 450-451}. Il partagea neuf shaykhs avec les cinq imams, parmi lesquels Muhammad ibn Bashshar Bundar (d. 252), Muhammad ibn al-Muthanna (d. 257), al-Abbas ibn Abd al-Azim al-Anbari (d. 246) et Nasr ibn Ali al-Jahdami (d. 250) {cite:mawsuat-a3lam-ulama-adaba p. 451}.
+## professeur
+Il s'est formé sous la direction d'al-Bukhari, al-Muslim, Abu Dawud al-Sijistani et de leurs collègues. Ses professeurs les plus importants faisaient partie des deux cheikhs et cheikhs qu'ils avaient rencontrés {cite:mawsuat-a3lam-ulama-adaba p. 450-451}. Neuf cheikhs participèrent ainsi que cinq imams, dont Muhammad ibn Bashar Bandar (mort en 252), Muhammad ibn al-Muthanna (mort en 257), al-Abbas ibn Abd al-Azim al-Anbari (mort en 246) et Nasr ibn Ali al-Jahdami (mort en 250) {cite:mawsuat-a3lam-ulama-adaba p. 451}.

@@ -2,13 +2,13 @@
 id: event/treaty-of-darabjird
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/treaty-of-darabjird.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/treaty-of-darabjird.md}
 ---
 ## Vue d'ensemble
-Un traité de paix fut conclu par [[person/uthman-ibn-abi-al-as|Uthman ibn Abi al-As]] avec les Hurbudh à [[place/darabjird|Darabjird]], qui était le centre de leur savoir et de leur religion. Les Hurbudh acceptèrent la paix moyennant une somme d’argent versée par lui, et à la condition que ses habitants soient traités comme les autres Perses dont les terres avaient été conquises. {cite:futuh-buldan-maarif-1407}
+Cessez-le-feu convenu par [[person/uthman-ibn-abi-al-as|Uthman ibn Abi al-As]] Avec Horbod à l'intérieur [[place/darabjird|Darabgird]], qui devint le centre de leur savoir et de leur religion. Horbudh fit la paix avec lui en échange de l'argent qu'il paya, à condition que son peuple soit traité comme d'autres Perses dont les terres avaient été conquises. {cite:futuh-buldan-maarif-1407}
 
-## Après la signature de cet accord de paix,
-une importante assemblée se forma dans la région de Jahrum ; Uthman la dispersa et prit possession de ses terres. Il se rendit ensuite à Fasa, et son chef y conclut un traité de paix avec lui, aux mêmes conditions que celles établies à Darabjird. Il est rapporté que les Hurbudh auraient également approuvé cet accord. {cite:futuh-buldan-maarif-1407}
+## Après la paix
+Un grand groupe se rassembla dans la région de Jahrum ; Uthman les dispersa et prit ses terres. Puis il arriva à Fasa, et son chef fit la paix avec lui aux mêmes conditions que Darabgird. On dit que Harbud fit également la paix avec lui. {cite:futuh-buldan-maarif-1407}
 
-La date et le montant ne sont pas précisés dans les données relatives à cette entité et nécessitent une source supplémentaire.
+Les dates et totaux ne sont pas mentionnés dans les données de cette entité et nécessitent des sources supplémentaires.

@@ -2,12 +2,12 @@
 id: event/tuhfa-ithna-ashariyya-refutation
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/event/tuhfa-ithna-ashariyya-refutation.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/tuhfa-ithna-ashariyya-refutation.md}
 ---
 ## L'échange — ce que chaque partie a dit
-- **Shah Abdul Aziz (l'auteur)** : le Tuhfa est une réponse ordonnée aux racines duodécimaines — l'imamat divinement désigné, l'infaillibilité des imams, la taqiyya, le statut des Compagnons dissidents — présentant dans chaque chapitre la thèse opposée dans ses propres termes, puis la démantelant de l'intérieur des principes sunnites (texte, consensus, raison).
-- **Les arguments chiites (tels que présentés dans le livre)** : les textes de Ghadir et de Thaqalayn, l’autorité désignée d’Ali et les positions historiques consignées dans les Sahihs et les chroniques.
-- **La réponse de l'auteur (chapitre par chapitre)** : s'appuie sur la distinction entre ce qui est solidement enchaîné et ce qui est fabriqué : ce qui est prouvé comme étant de mérite est accepté par consensus, tandis que la désignation explicite sur laquelle repose la doctrine est précisément ce qui est en question ; la conduite des Compagnons est régie par la règle de l'ijtihad.
-- **Al-Alusi (l'abrégé)** : a corrigé et affiné le Tuhfa en arabe — en élaguant et en renforçant l'argumentation — en faisant le manuel de réponse sunnite.
-- **La valeur** : une dispute écrite entre deux textes — la Tuhfa lit la doctrine de l’intérieur et y répond par sa propre méthode, et demeure la racine de l’école sunnite dans son domaine. {cite:al-islam-murajaat} {cite:mahajjah-al-murajaat-critique}
+- **Shah Abdul Aziz (auteur)** : Al-Tuhfa : Rejet systématique des principes des douze traditions — Nomination divine du sacerdoce, infaillibilité des imams, Taqiyya, et position des compagnons dissidents — dans chaque chapitre, il présente d'abord les arguments opposés dans sa formulation, puis les développe à partir des principes d'Ahl al-Sunnah (texte, consensus et raison).
+- **Argumentation chiite (telle que présentée dans le livre)** : Textes Ghadir et deux choses de gauche, la préservation d'Ali al-Mansousah, ainsi que les attitudes historiques consignées dans les documents authentiques et historiques.
+- **Auteur (rejet dans chaque chapitre)** : Il construit en distinguant entre les chaînes de transmission établies et leurs fabrications : ce qui est authentique en vertu accepté par consensus, et ce qui est fondé sur le chiite dans le texte devient clairement sujet à considération ; il discute de la position des Compagnons selon le principe de l'ijtihad.
+- **Al-Alusi (Al-Mukhtasar)** : Il corrigea et corrigea Al-Tuhfa en arabe — supprimant et renforçant les arguments — devenant ainsi un texte scolaire pour le rejet sunnite.
+- **Al-Qaymah** : Un débat biblique entre deux textes — Al-Tuhfa lit le courant de l'intérieur et répond avec sa méthodologie, le courant sunnite original restant toujours dans son champ. {cite:al-islam-murajaat} {cite:mahajjah-al-murajaat-critique}

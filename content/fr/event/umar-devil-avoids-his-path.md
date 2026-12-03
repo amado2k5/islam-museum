@@ -2,15 +2,15 @@
 id: event/umar-devil-avoids-his-path
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/umar-devil-avoids-his-path.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/umar-devil-avoids-his-path.md}
 ---
 
-## L’histoire
-Le Prophète dit à Umar ibn al-Khattab : « Par Celui en dont la main est mon âme, Satan n’a jamais rencontré quelqu’un qui emprunte un chemin sans prendre lui-même un autre chemin » [[passage/muslim-2396|Muslim 2396]].
+## L'histoire
+Le Prophète dit à Umar ibn al-Khattab : « Par Allah, qui est dans la main de mon âme, Satan ne te voit jamais marcher sur un seul chemin, sauf qu'Il en prend un autre de toi. » [[passage/muslim-2396|Muslim 2396]].
 
-## La signification
-Ce hadith fait l’éloge de l’intégrité et de la fermeté d’Umar dans la vérité ; Satan fuit le chemin de celui que Dieu a fermement établi dans la rectitude, comme Umar le fut parmi les gens de justice et de piété {cite:sahih-muslim}. On le retrouve dans les ouvrages d’ascétisme et d’éthique comme l’un des textes les plus clairs décrivant la fuite du shaytan devant le croyant qui reste ferme {cite:sahih-muslim}.
+## Signification
+Le hadith loue l'honnêteté d'Umar et sa constance dans la vérité ; Satan fuit du chemin qu'Allah a décrété avec la vérité, tout comme Umar est parmi les gens de justice et de droiture {cite:sahih-muslim}. Ce livre est lu dans les livres d'ascétisme et de littérature comme l'un des textes les plus clairs sur le diable fuyant le croyant inébranlable {cite:sahih-muslim}.
 
 ## Notes
-Le récit provient de Sahih Muslim et on retrouve des parallèles dans les Sunan, qui traitent de la fuite du shaytan devant le chemin du croyant ; ce navigateur le présente avec les autres récits concernant les djinns et les démons et leurs interactions avec les êtres humains {cite:sahih-muslim}.
+Ce récit provient de Sahih Muslim et présente des similitudes avec les livres de la Sunna sur le diable fuyant le chemin des croyants ; cet explorateur le présente aux côtés d'autres rapports sur des djinns et des démons traitant des humains. {cite:sahih-muslim}.

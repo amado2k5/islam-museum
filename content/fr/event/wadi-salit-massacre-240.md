@@ -2,13 +2,13 @@
 id: event/wadi-salit-massacre-240
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/wadi-salit-massacre-240.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/wadi-salit-massacre-240.md}
 ---
 ## Vue d'ensemble
-La bataille de Wadi Salit, qui eut lieu vers 240 H, et au cours de laquelle l’émir [[person/muhammad-i-andalusi|Muhammad ibn Abd al-Rahman]] affronta les habitants de [[place/tulaytula|Tolède]] ainsi que les deux rois de Galice et les Vascons qu’ils avaient appelés à l’aide. {cite:nafh-tib-maqqari p.386}
+La bataille de Wadi Salit, vers 240 H, à laquelle le prince participa [[person/muhammad-i-andalusi|Mohammed ben Abdulrahman]] Il rencontre des gens [[place/tulaytula|Toledo]] Les rois de Galice et de Vascón furent appelés à aider. {cite:nafh-tib-maqqari p.386}
 
-## Ce qui s’est passé
-Les habitants de Tolède s’étaient révoltés lorsque l’émir avait pris le commandement en 238 H, et ils avaient fait appel au seigneur de Galice en 240 H. {cite:nafh-tib-maqqari p.386 n.3}
+## Que s'est-il passé
+Le peuple de Tolède se révolta lorsque le prince prit le pouvoir en 238 H, et chercha l'aide du souverain de Galice en 240 H. {cite:nafh-tib-maqqari p.386 n.3}
 
-L’émir les rencontra à Wadi Salit, où il leur avait tendu une embuscade, et leur infligea une défaite. Selon al-Maqqari, le nombre de morts parmi les habitants de Tolède et leurs alliés atteignit vingt mille. {cite:nafh-tib-maqqari p.386}
+Le prince les rencontra dans la vallée de Salit, où il les tendit en embuscade et les vainquit. Le nombre de pertes parmi les habitants de Tolède et de leurs alliés atteignit vingt mille, selon les archives. {cite:nafh-tib-maqqari p.386}

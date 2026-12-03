@@ -2,11 +2,11 @@
 id: event/spider-web-at-ghar-thawr
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/spider-web-at-ghar-thawr.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/spider-web-at-ghar-thawr.md}
 ---
 ## Résumé
-Ibn Hajar, dans la biographie de Kurz ibn Alqama al-Khuza’i, rapporte qu’Urwa ibn al-Zubayr a dit que Kurz avait suivi les traces du Prophète et d’Abu Bakr jusqu’à la grotte de Thawr, où il avait vu une toile d’araignée recouvrant l’entrée, et qu’il avait alors déclaré : « Ici s’arrête la piste ; je ne sais pas s’ils ont pris le chemin de droite, celui de gauche, ou s’ils ont escaladé la montagne {cite:ibn-hajar-isaba p.304}. »
+Ibn Hajar, dans la biographie de Kurz ibn al-Qamah al-Khuza'i, mentionne qu'Urwah ibn al-Zubayr a dit que Kurz a suivi les traces du Prophète et d'Abu Bakr jusqu'à la Grotte du Taureau, où il a vu une toile d'araignée couvrant l'entrée, puis a dit : « Ici la route s'arrête ; Je ne sais pas s'ils ont pris le chemin de droite ou de gauche ou s'ils ont gravi la montagne {cite:ibn-hajar-isaba p.304}. »
 
 ## Contexte
-Il s’agit d’un récit transmis par des narrateurs ultérieurs ; le récit initial concernant les trois nuits passées dans la grotte se trouve dans l’événement/ghar-thawr.
+C'est une histoire racontée par le narrateur plus tard ; un récit ancien des trois nuits passées dans la grotte a été trouvé à Al-Hadath / Garthor.

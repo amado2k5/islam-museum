@@ -2,14 +2,14 @@
 id: event/sulh-of-fadak
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/sulh-of-fadak.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/sulh-of-fadak.md}
 ---
 ## Vue d'ensemble
-À son retour de Khaybar, le Prophète envoya [[person/muhayyisa-ibn-masud|Muhayyisa ibn Mas’ud al-Ansari]] auprès des habitants de [[place/fadak|Fadak]] pour les inviter à l’islam. Leur chef était Yusha’ ibn Nun, un Juif, et ils conclurent avec lui un accord de paix, lui laissant la moitié des terres et de leurs ressources, ce qu’il accepta. {cite:futuh-buldan-maarif-1407 p.41-42}
+Après son retour de Khaybar, le Prophète envoya [[person/muhayyisa-ibn-masud|Al-Muhaidha bin Masoud Al-Ansari]] pour le peuple [[place/fadak|Fadak]] les invitèrent à l'islam. Leur chef était Josué, fils de Non, un Juif, et ils firent la paix avec lui pour la moitié de ses terres et de ses terres, et il l'accepta. {cite:futuh-buldan-maarif-1407 p.41-42}
 
-## Une autre version
-Selon une autre version, un groupe de personnes issues de Khaybar se retrancha et demanda que leur vie soit épargnée et qu’on leur permette de partir. Les habitants de Fadak, ayant entendu cela, acceptèrent les mêmes conditions. {cite:futuh-buldan-maarif-1407 p.41-42}
+## Autres récits
+Dans un autre récit, les restes du peuple de Khaybar se renforcèrent et demandèrent la clémence pour leur sang et leur expulsion. Lorsque les habitants de Fadak apprent, ils acceptèrent les mêmes conditions. {cite:futuh-buldan-maarif-1407 p.41-42}
 
-## Le sort des terres
-La moitié de Fadak devint la propriété exclusive du Prophète, car elle n’avait pas été conquise à cheval ou à dos de chameau. Il utilisa les revenus qu’il en tirait pour aider les voyageurs. Cet événement est lié au chapitre consacré [[concept/fay|aux butins de guerre]]. La date est approximative, 7 H, et la conversion en découle. {cite:futuh-buldan-maarif-1407 p.41-42}
+## Le destin de la Terre
+La moitié de Fadak devint la propriété exclusive du Prophète car il n'a pas été amené à cheval ni à chameau, et il a dépensé ce qu'il avait gagné pour le voyage. Cet événement est lié aux saisons [[concept/fay|Rampasan]]. La date est d'environ 7 H, et la transformation a été révélée. {cite:futuh-buldan-maarif-1407 p.41-42}

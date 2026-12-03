@@ -2,16 +2,16 @@
 id: event/tabasayn-sulh
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/tabasayn-sulh.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/tabasayn-sulh.md}
 ---
 ## Vue d'ensemble
-Abu Musa al-Ash’ari envoya [[person/abdallah-ibn-budayl|Abd Allah ibn Budayl al-Khuza’i]] en mission de reconnaissance. Il arriva à Kirman et continua son chemin jusqu’à [[place/al-tabasayn|al-Tabasayn]]. Il s’agit de deux forteresses, l’une appelée Tabas et l’autre Qarin, qui sont entourées de palmiers et constituent la porte d’entrée du Khorasan. Ibn Budayl y fit du butin. {cite:futuh-buldan-maarif-1407}
+Abu Musa al-Ash'ari mengirim [[person/abdallah-ibn-budayl|Abdullah bin Badail Al-Khazai]] en tant qu'attaquant. Il est venu au Kerman et a continué jusqu'à ce qu'il atteigne [[place/al-tabasayn|Coupez]]. Ces deux forteresses, l'une appelée Tabat et l'autre Qaran, avaient des palmiers et constituaient la porte d'entrée vers le Khorasan. Ibn Badal y emporta le butin. {cite:futuh-buldan-maarif-1407}
 
-## La paix
-Certains habitants d’al-Tabasayn se rendirent chez Umar ibn al-Khattab et conclurent avec lui un traité de paix, moyennant soixante mille [unités monétaires], ou selon certaines sources, soixante-quinze mille [unités monétaires], et il leur rédigea une lettre. {cite:futuh-buldan-maarif-1407}
+## Paix
+Certains hommes d'Al-Tabasin vinrent voir Umar ibn Al-Khattab et firent la paix avec lui en échange de soixante mille, ou ladite soixante-quinze mille, puis leur écrivirent une lettre. {cite:futuh-buldan-maarif-1407}
 
-## Une autre version
-Al-Baladhuri affirme qu’Ibn Budayl aurait pu partir d’Isfahan de son propre chef. {cite:futuh-buldan-maarif-1407}
+## Autres récits
+Al-Baldhuri a déclaré qu'Ibn Badal aurait pu partir d'Ispahan de sa propre initiative. {cite:futuh-buldan-maarif-1407}
 
-Une deuxième source est nécessaire pour préciser la date.
+Une seconde source est nécessaire pour déterminer la date.

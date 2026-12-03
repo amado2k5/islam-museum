@@ -2,24 +2,24 @@
 id: event/uthman-iqta-grants
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/event/uthman-iqta-grants.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/uthman-iqta-grants.md}
 ---
-## Vue d'ensemble
-Al-Baladhuri rapporte de Musa ibn Talha que [[person/uthman-ibn-affan|Uthman ibn Affan]] fut le premier à accorder des terres en Irak comme fiefs, à partir des propriétés de Khosrow et des terres des exilés. {cite:futuh-buldan-maarif-1407 p.381-382}
+## Résumé
+Al-Baladhuri a raconté dans Musa ibn Talhah que [[person/uthman-ibn-affan|Othman bin Affan]] La première était de couper des terres en Irak, à partir des Sawwafi Kisra et des terres communautaires. {cite:futuh-buldan-maarif-1407 p.381-382}
 
-## Ceux qui ont été accordés
-- [[person/talha-ibn-ubaydullah|Talha]]: al-Nashastaj.
-- [[person/khabbab-ibn-al-aratt|Khabbab ibn al-Aratt]] : Isbina et Sabana lui furent également mentionnés.
-- [[person/jarir-ibn-abd-allah-al-bajali|Jarir ibn Abd Allah al-Bajali]]: terre sur la rive de l'Euphrate.
-- [[person/abdullah-ibn-masud|Abd Allah ibn Mas'ud]] : atterrissez à al-Nahrayn.
-- [[person/ammar-ibn-yasir|Ammar ibn Yasir]] : Isbina.
-- [[person/khalid-ibn-urfuta|Khalid ibn Urfuta]]: terre près du bain d'A'yan.
-- [[person/usama-ibn-zayd|Usama ibn Zayd]]: terre qu'il a vendue.
-- Le rapport nomme également Wa'il ibn Hujr, Adi ibn Hatim, al-Ash'ath ibn Qays et Sa'd. {cite:futuh-buldan-maarif-1407 p.381-382}
+## Qui coupe
+- [[person/talha-ibn-ubaydullah|Talha]]: La mort.
+- [[person/khabbab-ibn-al-aratt|Khabbab ibn Al-Art]]: Asbina, et il mentionna aussi Sa'nab.
+- [[person/jarir-ibn-abd-allah-al-bajali|Jarir bin Abdullah Al-Bajali]]: a débarqué sur les rives de l'Euphrate.
+- [[person/abdullah-ibn-masud|Abdullah bin Masoud]]: atterrissant sur deux rivières.
+- [[person/ammar-ibn-yasir|Ammar bin Yasser]]: Espina.
+- [[person/khalid-ibn-urfuta|Khalid ibn Arfata]]: Terre près de Hammam A'ain.
+- [[person/usama-ibn-zayd|Oussama ben Zaid]]: Le terrain qu'il a vendu.
+- Wa'il ibn Hajar, Uday ibn Hatim, al-Ash'ath ibn Qays et Sa'd sont également mentionnés. {cite:futuh-buldan-maarif-1407 p.381-382}
 
-Le récit mentionne Isbina pour Ammar et Khabbab, et al-Nashastaj est cité à plusieurs reprises pour Talha. Cette divergence entre les deux textes reste à trancher.
+Le roman mentionne le nom « Epina » pour Ammar et Khabbab, et « Nastastaj » est répété pour Talha. Cela est dû à des différences dans le roman et n'a pas encore été décidé ici.
 
-Ibn Mas'ud et Sa'd avaient coutume de donner leurs terres à cultiver pour un tiers et un quart. {cite:futuh-buldan-maarif-1407 p.381-382}
+Ibn Mas'ud et Sa'had donnaient leurs terres pour un tiers et un quart. {cite:futuh-buldan-maarif-1407 p.381-382}
 
-La date se situe dans le califat d'Uthman (24-35 H), et la conversion est dérivée.
+L'histoire durant le califat ouchman (24-35 H), et cette transformation a été révélée.

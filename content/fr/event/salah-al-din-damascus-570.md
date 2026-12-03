@@ -2,11 +2,11 @@
 id: event/salah-al-din-damascus-570
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/salah-al-din-damascus-570.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/salah-al-din-damascus-570.md}
 ---
 ## Résumé
-En 570 H, Salah al-Din arriva et prit Damas sans qu’il y ait eu le moindre combat ou le moindre affrontement. Al-Salih Isma’il ibn Nur al-Din, le martyr, se rendit à Alep avec son entourage {cite:shadharat-dhahab p. 716}.
+En 570 H, Salah al-Din vint et prit le contrôle de Damas sans coup ni coup de poignard. Salih Ismail ibn Nur al-Din, le martyr, se rendit à Alep avec ses compagnons {cite:shadharat-dhahab p. 716}.
 
-## La campagne en Syrie
-Salah al-Din marcha ensuite et assiégea Homs avec des machines de siège, puis Manbij. Il prit Hama en Jumada al-Akhira. Il assiégea Alep et géra mal les affaires de la famille de Nur al-Din. Il se retira ensuite, reprit Homs, se dirigea vers Baalbek et la conquit. Il rencontra Izz al-Din Mas’ud ibn Mawdud, souverain de Mossoul et frère de son souverain, et les habitants de Mossoul furent mis en déroute sur les pentes de Hama, subissant une terrible défaite. Il laissa son frère Saif al-Islam en charge de Damas, tandis que son frère al-Adil se trouvait en Égypte {cite:shadharat-dhahab p. 716-717}.
+## Campagne en Syrie
+Puis Salah al-Din marcha et assiégea Homs avec des engins de siège, puis Manbij. Il captura Hama sur la rivière Jumada en dernier. Il assiégea Alep et traita mal les affaires familiales de Nur al-Din. Il se retira ensuite et reconquit Homs, se dirigeant vers Baalbek et la capturant. Il rencontra Izz al-Din Mas'ud ibn Mawdud, gouverneur de Mossoul et frère de son souverain, et battit le peuple de Mossoul sur les pentes de Hama lors d'une terrible défaite. Il laissa son frère Sayf al-Islam responsable de Damas, tandis que son frère al-Adil était en Égypte {cite:shadharat-dhahab p. 716-717}.

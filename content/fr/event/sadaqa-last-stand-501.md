@@ -2,15 +2,15 @@
 id: event/sadaqa-last-stand-501
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/sadaqa-last-stand-501.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/sadaqa-last-stand-501.md}
 ---
 ## Vue d'ensemble
-Ibn Khaldoun rapporte que Sadaqa ibn Mansur al-Mazyadi a accordé sa protection à Sarkhab ibn Kaykhusraw et a refusé de le livrer. Le sultan Muhammad ibn Malik-Shah est parti de Bagdad à la fin du mois de Rajab 501 H, et Sadaqa l’a rencontré, avant d’être tué. {cite:tarikh-ibn-khaldun-ibar}
+Ibn Khaldun raconte que Sadaqah ibn Mansur al-Muzaydi protègea Sarakhab ibn Kaykhosrow et refusa de le livrer. Le sultan Muhammad ibn Malik Shah quitta Bagdad à la fin de Rajab 501 H, rencontra Sadaq et mourut. {cite:tarikh-ibn-khaldun-ibar}
 
 ## La bataille
-Ibn Khaldoun affirme qu’Ubada et Khafaja ont abandonné Sadaqa, et que les Kurdes ont préféré les promesses du sultan. Sadaqa a chargé les Turcs en criant qu’il était le roi des Arabes. Une flèche l’a touché, et un esclave turc nommé Barghash l’a fait tomber et l’a tué. {cite:tarikh-ibn-khaldun-ibar}
+Ibn Khaldun déclara qu'Ubada et Khafaja avaient abandonné la charité, tandis que les Kurdes préféraient la promesse du sultan. Il attaqua la charité turque, affirmant qu'il était le roi de la nation arabe. Il fut frappé par une flèche, alors un esclave turc nommé Barghash le tira et le tua. {cite:tarikh-ibn-khaldun-ibar}
 
-Sa tête a été rapportée au sultan, qui l’a envoyée à Bagdad. Trois mille de ses compagnons, voire plus, ont été tués, et son fils Dubays a été capturé. Le lieu mentionné dans les données est [[place/hilla|al-Hilla]]. {cite:tarikh-ibn-khaldun-ibar}
+Il apporta sa tête au sultan, qui l'envoya à Bagdad. Il tua trois mille compagnons ou plus et captura son fils Dubois. Les lieux mentionnés dans les données sont [[place/hilla|Hillah]]. {cite:tarikh-ibn-khaldun-ibar}
 
-Le rapport provient d’une seule source et nécessite une source supplémentaire.
+Ce rapport provient d'une seule source et nécessite des sources supplémentaires.

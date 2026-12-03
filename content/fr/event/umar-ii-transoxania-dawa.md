@@ -2,18 +2,18 @@
 id: event/umar-ii-transoxania-dawa
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/umar-ii-transoxania-dawa.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/umar-ii-transoxania-dawa.md}
 ---
 ## Vue d'ensemble
-Lorsque [[person/umar-ibn-abd-al-aziz|Umar ibn Abd al-Aziz]] devint calife, il écrivit aux rois de la Transoxiane, les invitant à se convertir à l’islam, et certains d’entre eux acceptèrent. {cite:futuh-buldan-maarif-1407}
+Quand [[person/umar-ibn-abd-al-aziz|Omar ben Abdulaziz]] Lorsqu'il devint calife, il écrivit des lettres aux rois hors d'Axusiana les invitant à s'inscrire dans l'islam, et certains les acceptèrent. {cite:futuh-buldan-maarif-1407}
 
-## Le gouverneur du Khorassan
-Son gouverneur du Khorassan était [[person/al-jarrah-ibn-abdallah-al-hakami|al-Jarrah ibn Abd Allah al-Hakami]]. Il fit emprisonner [[person/mukhallad-ibn-yazid|Mukhallad ibn Yazid]] ainsi que les agents de Yazid. {cite:futuh-buldan-maarif-1407}
+## Gouverneur du Khorasan
+Il en devint le gouverneur du Khorasan [[person/al-jarrah-ibn-abdallah-al-hakami|Jarrah bin Abdullah Al-Hakami]]. Prison [[person/mukhallad-ibn-yazid|Mikhlad ben Yazid]] Et la clientèle augmente également. {cite:futuh-buldan-maarif-1407}
 
-## Le raid d’Ibn Ma’mar
-Al-Jarrah envoya [[person/abdallah-ibn-mamar|Abd Allah ibn Ma’mar al-Yashkuri]] au-delà du fleuve. Il pénétra profondément dans les territoires ennemis et envisagea d’entrer en Chine. Les Turcs l’encerclèrent jusqu’à ce qu’il obtienne sa libération moyennant une rançon, puis il se rendit à al-Shash. {cite:futuh-buldan-maarif-1407}
+## Serangan Ibn Muammar
+Le chirurgien a envoyé [[person/abdallah-ibn-mamar|Abdullah bin Muammar Al-Yashquri]] Après la rivière. Il s'infiltra profondément en territoire ennemi et envisagea d'entrer en Chine. Les Turcs l'encerclèrent jusqu'à ce qu'il les pille, et il se dirigea vers la gaze. {cite:futuh-buldan-maarif-1407}
 
-Umar exonéra les nouveaux convertis du Khorassan de la taxe foncière. {cite:futuh-buldan-maarif-1407}
+Les taxes foncières furent prélevées à ceux du Khorasan qui se convertirent au christianisme. {cite:futuh-buldan-maarif-1407}
 
-La date n’est pas indiquée dans les données et nécessite une source supplémentaire.
+La date n'est pas mentionnée dans les données et nécessite des sources supplémentaires.

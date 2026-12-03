@@ -2,16 +2,16 @@
 id: event/sinan-makran
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/sinan-makran.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/sinan-makran.md}
 ---
 ## Vue d'ensemble
-Al-Baladhuri rapporte que Ziyad ibn Abi Sufyan nomma [[person/sinan-ibn-salama|Sinan ibn Salama al-Hudhali]] à l’époque de Mu’awiya, et qu’il conquit [[place/makran|Makran]] par la force. {cite:futuh-buldan-maarif-1407}
+Al-Baldhuri raconta que Ziyad ibn Abi Sufyan pointa du doigt [[person/sinan-ibn-salama|Sinan bin Salama Al-Hadali]] à l'époque de Muawiya, et il la conquit [[place/makran|Makran]] Par la force. {cite:futuh-buldan-maarif-1407}
 
 ## La conquête
-Al-Baladhuri décrit Sinan comme un homme vertueux et pieux, et le premier à faire jurer à ses troupes par le serment du divorce. Il arriva à la frontière, prit Makran par la force, y construisit une ville, s’y installa et prit le contrôle du pays. Un poète composa un vers à propos de son serment. {cite:futuh-buldan-maarif-1407}
+Al-Baldhuri décrivit Sinan comme un homme de noble caractère et de sophistication, et le premier à faire jurer le divorce aux soldats. Il arriva à la frontière, s'empara de Makran de force, y construisit une ville, s'y installa et prit le contrôle du territoire. Un poète écrivit un poème sur son serment. {cite:futuh-buldan-maarif-1407}
 
-## Un autre récit
-Al-Baladhuri rapporte, d’après Ibn al-Kalbi, que c’est [[person/hakim-ibn-jabala|Hakim ibn Jabala al-Abdi]] qui conquit Makran. Ensuite, Ziyad nomma [[person/rashid-ibn-amr|Rashid ibn Amr]] à la tête de la frontière, qui mena des raids contre al-Qiqan et remporta la victoire, puis mena un autre raid contre al-Mid, où il fut tué. Sinan prit alors le commandement, et Ziyad le nomma à la tête de la frontière, où il resta pendant deux ans. {cite:futuh-buldan-maarif-1407}
+## Autres récits
+Al-Baldhuri raconta d'Ibn al-Kalbi que la personne qui attaqua Makran était [[person/hakim-ibn-jabala|Hakim bin Jabala Al-Abdi]]. Puis il nomma Ziad [[person/rashid-ibn-amr|Rashid bin Amr]] Franchissant la frontière, attaquant Qayqan et remportant, puis attaquant et tuant le Mid. Sinan prit le commandement, transporta Ziyad de l'autre côté de la frontière et y resta deux ans. {cite:futuh-buldan-maarif-1407}
 
-Il faudrait une source supplémentaire pour préciser la date.
+L'histoire a besoin de sources supplémentaires.

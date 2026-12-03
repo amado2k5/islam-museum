@@ -2,19 +2,19 @@
 id: event/qatwan-battle-536
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/event/qatwan-battle-536.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/qatwan-battle-536.md}
 ---
-## Vue d'ensemble
-Il s'agissait d'une bataille entre le sultan Sanjar et l'armée des Khita (les Qarakhanides) le premier jour de Safar 536 AH. Ibn Khaldun rapporte que Sanjar et les musulmans furent mis en déroute et que les massacres se poursuivirent parmi eux. {cite:tarikh-ibn-khaldun-ibar}
+## Résumé
+Cette bataille eut lieu entre le sultan Sanjar et les forces de Khatta (Qarghilis) le 1er Safar de l'an 536 H. Ibn Khaldun rapporta que Sanjar et les musulmans y furent vaincus, et que les tueries continuèrent parmi eux. {cite:tarikh-ibn-khaldun-ibar}
 
-## Arrière-plan
-Ibn Khaldun rapporte que Kuchlug, roi des Khita, régnait sur la Transoxiane. Mahmud Khan ibn Arslan Khan se plaignit auprès de lui des Qarakhanides et sollicita l'aide du sultan Sanjar. Ce dernier marcha sur la Transoxiane, la traversa en Dhu al-Qa'da 535 H et écrivit au roi, l'appelant à l'islam et le menaçant. {cite:tarikh-ibn-khaldun-ibar}
+## Contexte
+Ibn Khaldun mentionna que Kuhan, roi de Khatta, était le roi de Transoxiane. Mahmud Khan ibn Arslan Khan de la tribu Qaraghili se plaignit auprès de lui et demanda de l'aide au sultan Sanjar. Sanjar traversa la rivière à Dhu al-Hijjah en 535 H et écrivit une lettre à leur roi l'invitant à entrer en islam et le menaçant. {cite:tarikh-ibn-khaldun-ibar}
 
-## La bataille et ses résultats
-Les Qarakhanides le rencontrèrent le premier jour de Safar 536 AH. Sanjar et les musulmans furent mis en déroute, et le seigneur du Sistan, l'émir Qamaj, et l'épouse du sultan, la fille d'Arslan Khan, furent faits prisonniers. {cite:tarikh-ibn-khaldun-ibar}
+## Incidents et leurs conséquences
+Il rencontra Qarghali le premier jour de Safar en 536 H. Sanjar et les musulmans furent vaincus, et le souverain du Sijistan, le prince Qamaj, ainsi que l'épouse du sultan, sa fille Arslan Khan, furent capturés. {cite:tarikh-ibn-khaldun-ibar}
 
-Ibn Khaldun affirme qu'aucune bataille n'avait été plus importante ni plus meurtrière dans l'histoire de l'Islam. Il ajoute que le pouvoir au-delà du fleuve fut partagé entre les Khita et les Turcs, et que l'État khanide musulman prit fin. {cite:tarikh-ibn-khaldun-ibar}
+Ibn Khaldun a déclaré qu'il n'y a pas d'événement plus grand ni plus meurtrier dans l'islam. Il est mentionné que l'État de Transoxiana a choisi de faire des erreurs et de négliger, et que l'État du Khanat musulman a péri. {cite:tarikh-ibn-khaldun-ibar}
 
-## Note
-Ce rapport provient d'une seule source et nécessite une source supplémentaire.
+## Avertissements
+Sources supplémentaires nécessaires : les nouvelles ici proviennent d'une seule source, et aucune autre source ni opinion académique n'a été ajoutée.

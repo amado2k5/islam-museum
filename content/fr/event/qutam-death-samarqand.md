@@ -2,16 +2,16 @@
 id: event/qutam-death-samarqand
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/event/qutam-death-samarqand.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/qutam-death-samarqand.md}
 ---
 ## Vue d'ensemble
-[[person/qutam-ibn-al-abbas|Qutham ibn al-Abbas]] était avec Sa'id ibn Uthman au Khorasan et mourut à Samarcande. Al-Baladhuri rapporte qu'il aurait été martyrisé là-bas. {cite:futuh-buldan-maarif-1407}
+[[person/qutam-ibn-al-abbas|Al-Qutb ibn al-Abbas]] Il était avec Sa'id ibn Uthman au Khorasan et mourut à Samarcande. Al-Baldhuri déclara qu'il y devint un martyr. {cite:futuh-buldan-maarif-1407}
 
 ## Ce que dit la source
-Qutham se rendit auprès de Sa'id ibn Uthman au Khorasan, et Sa'id lui offrit cinq parts du butin. Il répondit : « Non, donnez-moi une part pour moi et une pour mon cheval. » {cite:futuh-buldan-maarif-1407}
+Moon vint voir Sa'id ibn Uthman au Khorasan, et Sa'id lui offrit cinq parts du butin. Il dit : Non, il vaut mieux me donner une part pour moi et une part pour mon cheval. {cite:futuh-buldan-maarif-1407}
 
-Lorsque la nouvelle de sa mort parvint à Abd Allah ibn Abbas, il dit : « Que sa naissance et sa tombe sont éloignées ! » Puis il se mit à prier et récita le verset sur la recherche d'aide par la patience et la prière. {cite:futuh-buldan-maarif-1407}
+Lorsque la nouvelle de sa mort parvint à Abdallah ibn Abbas, il dit : « À quelle distance se trouvent sa naissance et sa tombe ? » Puis il commença à prier et à réciter des versets demandant de l'aide avec patience et supplication. {cite:futuh-buldan-maarif-1407}
 
-## Note
-Ce rapport provient d'une seule source et nécessite une source supplémentaire.
+## Notes
+Ce rapport provient d'une seule source et nécessite des sources supplémentaires.

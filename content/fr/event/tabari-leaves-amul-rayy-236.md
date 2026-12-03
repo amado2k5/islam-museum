@@ -2,11 +2,11 @@
 id: event/tabari-leaves-amul-rayy-236
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/tabari-leaves-amul-rayy-236.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/tabari-leaves-amul-rayy-236.md}
 ---
 ## Vue d'ensemble
-[[person/al-tabari|Al-Tabari]] quitta la maison de son père à Amul, à l’âge de douze ans, vers 236/850, afin de poursuivre ses études, et s’installa à Rayy, la métropole du nord de la Perse, où il étudia pendant environ cinq ans ; son maître le plus important fut Abd Allah ibn Humayd al-Razi, grâce auquel il eut accès aux matériaux des *Maghazi* d’Ibn Ishaq, transmis par Salama ibn al-Fadl {cite:encyclopaedia-of-islam-2 vol. 10 p. 21}.
+[[person/al-tabari|al-Tabari]] Il quitta la maison de son père à Amul pour chercher le savoir à l'âge de douze ans, vers 236/850, et s'installa à Ray, la capitale du nord de la Perse, où il étudia pendant environ cinq ans ; son maître le plus important là-bas fut Abdullah ibn Hamoud al-Razi, par l'intermédiaire duquel il reçut du matériel d'Ibn Ishaq al-Maghaziyyah et fut poursuivi par Salama ibn al-Fadl {cite:encyclopaedia-of-islam-2 vol. 10 p. 21}.
 
-## Un départ matinal
-Al-Tabari affirme qu’il avait mémorisé le Coran à l’âge de sept ans, qu’il dirigeait la prière à huit ans et qu’il étudiait les hadiths à neuf ans; son père, un propriétaire terrien relativement aisé, lui envoyait sa somme d’argent avec la caravane annuelle de pèlerins en provenance du Khurasan {cite:encyclopaedia-of-islam-2 vol. 10 p. 21}.
+## commencez plus tôt
+Al-Tabari raconta qu'il avait mémorisé le Coran à l'âge de sept ans, commencé à prier à huit ans et étudié les hadiths à neuf ans ; tandis que son père, un propriétaire terrien assez fortuné, envoyait de l'argent de poche avec la caravane annuelle du Hajj depuis le Khorasan {cite:encyclopaedia-of-islam-2 vol. 10 p. 21}.

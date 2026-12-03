@@ -2,15 +2,15 @@
 id: event/umar-ibn-hubayra-survey
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/umar-ibn-hubayra-survey.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/umar-ibn-hubayra-survey.md}
 ---
 ## Vue d'ensemble
-Yazid ibn Abd al-Malik écrivit à [[person/umar-ibn-hubayra|Umar ibn Hubayra]] que le chef des croyants n’avait aucun droit de « kharasa » sur les terres des Arabes, et lui ordonna de procéder à un inventaire des biens et d’en prélever les excédents. {cite:futuh-buldan-maarif-1407}
+Yazid ibn Abd al-Malik écrivit à [[person/umar-ibn-hubayra|Omar bin Hubayra]] Et que le chef de l'ummah n'avait aucun droit de « coloniser » les terres arabes, et qu'il lui ordonna de s'emparer de ces terres et d'en prendre le surplus. {cite:futuh-buldan-maarif-1407}
 
-## L’enquête
-Umar se rendit sur les terres, s’enquit de leur état, puis les fit évaluer. Lorsqu’un propriétaire lui demanda sur quelle base il agissait, il répondit qu’ils avaient hérité de leurs ancêtres et que leurs enfants hériteraient à leur tour. {cite:futuh-buldan-maarif-1407}
+## Enquête
+Umar se rendit sur la propriété, s'en renseigne, puis la nettoya. Lorsque le propriétaire demanda d'où venait ce droit, il répondit qu'ils l'avaient hérité de leur père biologique et que leurs enfants l'héritaraient. {cite:futuh-buldan-maarif-1407}
 
-Les habitants s’y opposèrent alors, et il y renonça. {cite:futuh-buldan-maarif-1407}
+Puis les gens se sont plaints de ça et ont arrêté. {cite:futuh-buldan-maarif-1407}
 
-L’événement se déroula à [[place/basra|Basra]], et il faudrait une source supplémentaire pour l’étayer.
+L'emplacement de l'événement dans les données est [[place/basra|Bassorah]], et nécessite des ressources supplémentaires.

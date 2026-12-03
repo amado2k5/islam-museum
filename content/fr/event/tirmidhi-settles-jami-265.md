@@ -2,11 +2,11 @@
 id: event/tirmidhi-settles-jami-265
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/tirmidhi-settles-jami-265.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/tirmidhi-settles-jami-265.md}
 ---
 ## Vue d'ensemble
-Al-Tirmidhi s’installa de nouveau dans sa ville après avoir achevé son voyage d’érudition et se consacra à l’écriture et à la révision {cite:mawsuat-a3lam-ulama-adaba p. 451}.
+Al-Tirmidhi s'installa dans sa ville après avoir terminé son parcours universitaire et se consacra à l'écriture et à la critique {cite:mawsuat-a3lam-ulama-adaba p. 451}.
 
-## Le *Jami'* et ses ouvrages
-Il composa le *Jami’*, connu sous le nom des *Sunan* d’al-Tirmidhi – l’un des Six Livres – qui contient 3 956 hadiths répartis en plus de cinquante chapitres bien structurés, auxquels il ajouta le *Kitab al-Ilal al-Saghir* afin d’exposer sa méthode pour évaluer les hadiths *sahih*, *hasan* et *gharib*. Cet ouvrage constitue une partie intégrante et une introduction essentielle au *Jami’* {cite:mawsuat-a3lam-ulama-adaba p. 451-452} {cite:encyclopaedia-of-islam-2 vol. 10 p. 579}. Il le présenta aux critiques du monde musulman oriental, qui l’approuvèrent, estimant que quiconque possédait cet ouvrage avait, en quelque sorte, un Prophète qui lui parlait chez lui {cite:mawsuat-a3lam-ulama-adaba p. 452}. Il rassembla également le *Kitab al-Shama’il al-Muhammadiyya*, consacré aux caractéristiques du Prophète {cite:encyclopaedia-of-islam-2 vol. 10 p. 579}.
+## La Mosquée et ses livres
+Jami', connu sous le nom de Sinan al-Tirmidhi — l'un des six livres — rassemble 3 956 récits récents en cinquante chapitres bien organisés, accompagnés du livre Al-Ilal al-Asghar comme illustration de sa méthode de classification des hadiths authentiques, bons et rares, qui constituent une partie intégrante et une porte d'entrée vers la mosquée {cite:mawsuat-a3lam-ulama-adaba p. 451-452} {cite:encyclopaedia-of-islam-2 vol. 10 p. 579}; Il laissa cela aux critiques islamiques orientaux qui étaient d'accord avec lui, estimant que celui qui possédait ce livre le possédait comme s'il était un prophète parlant chez lui {cite:mawsuat-a3lam-ulama-adaba p. 452}. Il a également compilé le livre Al-Shamal Al-Muhammadiyah sur les attributs du Prophète {cite:encyclopaedia-of-islam-2 vol. 10 p. 579}.

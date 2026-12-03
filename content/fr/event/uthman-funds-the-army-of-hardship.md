@@ -2,18 +2,18 @@
 id: event/uthman-funds-the-army-of-hardship
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/uthman-funds-the-army-of-hardship.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/uthman-funds-the-army-of-hardship.md}
 ---
 ## Résumé
-Le Prophète exhorta les riches à faire l’aumône et à fournir des montures pour la cause de Dieu ; certains d’entre eux fournirent des montures, et ‘Uthman ibn ‘Affan fit une grande dépense qu’aucun autre n’égala, selon Ibn Ishaq. Ibn Hisham ajoute, en citant « une personne en qui il avait confiance », qu’il s’agissait de mille dinars, et que le Prophète aurait dit : « Ô Dieu, sois satisfait d’‘Uthman, car je suis satisfait de lui. » {cite:ibn-hisham-saqqa 4/161}
+Le Prophète encouragea les riches à dépenser et à mettre des agneaux dans la voie d'Allah, alors il fit venir des gens parmi eux. Uthman ibn Affan dépensa une somme d'argent égalée par Ibn Ishaq ; Ibn Hisham ajouta, à propos de « Qui est digne de confiance », que c'était mille dinars et le Prophète dit : Ô Allah, s'il te plaît Uthman, car je l'aime. {cite:ibn-hisham-saqqa 4/161}
 
-## Le récit
-Le Prophète continua à préparer son voyage, ordonna aux gens de se préparer et de se rassembler, et exhorta les riches à faire l’aumône et à fournir des montures pour la cause de Dieu. {cite:ibn-hisham-saqqa 4/161}
+## Le roman
+Le Prophète était sérieux dans son parcours, ordonnant aux gens de se préparer et de se retirer, et exhortant les riches à financer les dépenses et à porter les fardeaux dans la voie d'Allah. {cite:ibn-hisham-saqqa 4/161}
 
-Certains des riches fournirent des montures dans l’espoir d’une récompense, et ‘Uthman ibn ‘Affan fit une grande dépense qu’aucun autre n’égala. {cite:ibn-hisham-saqqa 4/161}
+Les riches prirent donc l'initiative et en tinrent compte, et Uthman ibn Affan dépensa une somme d'argent énorme, inégalée par personne. {cite:ibn-hisham-saqqa 4/161}
 
-Ibn Hisham dit : « Une personne en qui j’ai confiance m’a dit qu’‘Uthman avait dépensé mille dinars pour l’armée de l’expédition difficile de Tabuk, et le Prophète fit la prière suivante à son sujet : ‘Ô Dieu, sois satisfait d’‘Uthman, car je suis satisfait de lui.’ » {cite:ibn-hisham-saqqa 4/161}
+Ibn Hisham dit : Quelqu'un en qui j'ai confiance a dit qu'Uthman dépensa mille dinars dans l'armée lors de la bataille de Tabuk. Le Prophète pria pour lui : Ô Allah, sois heureux d'Uthman, car je suis satisfait de lui. {cite:ibn-hisham-saqqa 4/161}
 
-## Indices de faiblesse et de doute
-- Ibn Hisham dit : « Une personne en qui j’ai confiance m’a dit » à propos des mille dinars et de la prière ; cet ajout est propre à Ibn Hisham et provient d’un narrateur anonyme, et ne fait pas partie du récit d’Ibn Ishaq (p. 161).
+## Marqueurs de faiblesse et de doute
+- Ibn Hisham déclara : « Quelqu'un en qui j'avais confiance m'a parlé » du montant de mille dinars et de la demande ; cet ajout vient d'Ibn Hisham, d'un narrateur non nommé, et non du récit d'Ibn Ishaq (p. 161).

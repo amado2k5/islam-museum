@@ -2,12 +2,12 @@
 id: event/raghib-circle-ibn-abbad-385
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/event/raghib-circle-ibn-abbad-385.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/raghib-circle-ibn-abbad-385.md}
 ---
 
-## Vue d'ensemble
-Dans ses anthologies littéraires, [[person/al-raghib-al-isfahani|al-Raghib al-Isfahani]] fait plusieurs allusions à des contemporains que l'on peut identifier comme membres du cercle du vizir bouyide [[person/sahib-ibn-abbad|al-Sahib Ibn Abbad]] (mort en 385/995), ce qui montre qu'il vécut à l'époque de ce salon qui attirait les hommes de lettres de Perse et d'Irak. Il n'existe aucun témoignage solide attestant qu'al-Raghib ait lui-même fréquenté le cercle de Rayy ou qu'il ait jamais quitté sa ville natale [[place/isfahan|d'Ispahan]] : il apparaît comme un lettré qui recevait les nouvelles et les ouvrages du salon, et non comme un de ses membres {cite:encyclopaedia-of-islam-2 vol. 8 pp. 389-390}.
+## Résumé
+Dans l'équipe nationale [[person/al-raghib-al-isfahani|Al-Ragheb Al-Isfahani]] Les éclairs littéraires font à plusieurs reprises référence à des contemporains que l'on peut identifier comme membres du Conseil des ministres al-Buyhi. [[person/sahib-ibn-abbad|Al-Sahib bin Abbad]] (mort en 385 H / 995 ap. J.-C.), ce qui indique qu'il vécut à l'époque de la rencontre des écrivains persans et irakiens. Il n'existe aucune preuve fiable qu'Al-Raghib lui-même ait assisté à la réunion à Rayy ou ait quitté sa terre natale [[place/isfahan|Ispahan]], il prit donc une photo d'une figure littéraire qui recevait des nouvelles concernant le concile et son livre, et non personne de sa session {cite:encyclopaedia-of-islam-2 vol. 8 pp. 389-390}.
 
-## Le cercle dans ses livres
-Le Muhadarat al-udaba' accorde une place de choix à la poésie d'al-Mutanabbi et d'al-Sharif al-Radi ainsi qu'à la prose et aux vers d'Ibn Abbad aux côtés des poètes et des prosateurs de tous les temps — un miroir du trésor littéraire qui émanait de la maison du vizir {cite:encyclopaedia-of-islam-2 vol. 8 pp. 389-390}.
+## L'influence du Conseil dans ses livres
+Dans la « Conférence des écrivains », les poèmes d'Al-Mutanbi'i, d'Al-Sharif Al-Radi, ainsi que la prose et les compositions de Sahib ibn Abbad se distinguent parmi les poètes de toutes les époques et sa poésie en prose, si bien que son livre est considéré comme le reflet des ressources littéraires issues de la maison du ministre {cite:encyclopaedia-of-islam-2 vol. 8 pp. 389-390}.
