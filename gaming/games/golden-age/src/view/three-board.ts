@@ -4,7 +4,7 @@
 // The materials and the post-processing chain follow the graphics lab's Three.js renderer (docs/gaming/adr/G-0002).
 // That renderer is left exactly as it was measured; this one is the game's and will grow away from it.
 import * as THREE from "three/webgpu";
-import { builtinAOContext, mix, mrt, normalMap, normalView, pass, positionWorld, screenUV, texture, uniform, vec2, vec3 } from "three/tsl";
+import { builtinAOContext, float, mix, mrt, normalMap, normalView, pass, positionWorld, screenUV, texture, uniform, vec2, vec3 } from "three/tsl";
 import { ao } from "three/addons/tsl/display/GTAONode.js";
 import { bloom } from "three/addons/tsl/display/BloomNode.js";
 import { Rng } from "@im/kernel/prng";
@@ -23,6 +23,8 @@ import { MODELS_AVAILABLE, disposeModel, loadModel, modelUrl } from "./models";
 import { clone as cloneSkeleton } from "three/addons/utils/SkeletonUtils.js";
 
 export type Quality = "low" | "high";
+/** How much of the screen-space occlusion reaches the light (High only); see the post-processing below. */
+const AO_STRENGTH = 0.3;
 export interface BoardRendererOptions {
   quality: Quality;
   seed: number;
@@ -441,7 +443,10 @@ export class BoardRenderer {
       aoPass.distanceExponent.value = 1.2;
       aoPass.samples.value = 12;
       const scenePass = pass(scene, this.camera, { samples: 4 });
-      scenePass.contextNode = builtinAOContext(aoPass.getTextureNode().sample(screenUV).r);
+      // The occlusion is blended 30% into the light, not applied whole: a roof in the shadow of a taller wing keeps its
+      // fill light, where the full term turned it black and speckled (the half-resolution, 12-sample pass is noisy
+      // where little light is left), flickering as the camera moved. The contact shading under eaves and walls stays.
+      scenePass.contextNode = builtinAOContext(mix(float(1), aoPass.getTextureNode().sample(screenUV).r, float(AO_STRENGTH)));
       const lit = scenePass.getTextureNode("output");
       pipeline.outputNode = lit.add(bloom(lit, 0.18, 0.6, 1.0));
       this.pipeline = pipeline;
