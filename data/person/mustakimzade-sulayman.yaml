@@ -19,8 +19,8 @@ summary:
 wings: [people]
 regions: [anatolia-balkans]
 periods: [period/gunpowder-empires]
-born: { edtf: "1719", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: TDV Islam Ansiklopedisi; al-A'lam Confirmed on 13 November 2026 against Wikidata Q6016435 (P569, a statement with a reference), item revision 2503066150.", sources: [source/wikidata] }
-died: { edtf: "1788", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: TDV Islam Ansiklopedisi; al-A'lam Confirmed on 13 November 2026 against Wikidata Q6016435 (P570, a statement with a reference), item revision 2503066150.", sources: [source/wikidata] }
+born: { edtf: "1719", hijri: "1131", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: TDV Islam Ansiklopedisi; al-A'lam Confirmed on 13 November 2026 against Wikidata Q6016435 (P569, a statement with a reference), item revision 2503066150. Al-Zirikli gives 1131 AH = 1719 CE. {cite:al-aalam vol. 3 p. 127}", sources: [source/wikidata, source/al-aalam] }
+died: { edtf: "1788", hijri: "1202", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: TDV Islam Ansiklopedisi; al-A'lam Confirmed on 13 November 2026 against Wikidata Q6016435 (P570, a statement with a reference), item revision 2503066150. Al-Zirikli gives 1202 AH = 1788 CE. {cite:al-aalam vol. 3 p. 127}", sources: [source/wikidata, source/al-aalam] }
 occupations:
   - job: job/faqih
     kind: primary
@@ -28,8 +28,8 @@ occupations:
     note: "merge-map link from role 'jurist', Job Browser linking wave 43"
     sources: [source/dawlat-uthmaniyya-salabi]
 relations:
-  - { type: born_in, target: place/istanbul, sources: [source/wikidata], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q406)" }
-sources: [source/dawlat-uthmaniyya-salabi]
+  - { type: born_in, target: place/istanbul, sources: [source/al-aalam, source/wikidata], confidence: medium, note: "Al-Zirikli calls him one of the people of Istanbul (vol. 3 p. 127), which does not state the birthplace; Wikidata P19 gives Istanbul (Q406)." }
+sources: [source/dawlat-uthmaniyya-salabi, source/al-aalam]
 external_ids:
   wikidata: Q6016435
 provenance:

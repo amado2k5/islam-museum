@@ -3,10 +3,11 @@ class: person
 label: { ar: "خطيب زاده الرومي", en: "Khatib-zada al-Rumi", es: "Khatib-zada al-Rumi", fr: "Khatib-zada al-Rumi", ur: "خطیب زادہ الرومی۔" }
 names:
   - { kind: full, lang: ar, value: "خطيب زاده الرومي القسطموني" }
+  - { kind: full, lang: ar, value: "محمد بن إبراهيم الرومي، محيي الدين أفندي" }
 gender: male
 roles: [scholar]
 traditions: [sunni]
-died: { edtf: "1496", hijri: "0901", calendar: julian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
+died: { edtf: "1496", hijri: "0901", calendar: julian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba, source/al-aalam] }
 summary:
   ar: "ولد في قسطموني، ويعرف بلقب خطيب زاده."
   en: "Born in Kastamonu, known by the title Khatib-zada."
@@ -23,7 +24,7 @@ story_roles:
   - { role: scholar, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
 relations:
   - { type: lived_in, target: place/kastamonu, confidence: low, note: "Associated with Kastamonu per the record's own summary text; relation type pending review.", sources: [source/mawsuat-a3lam-ulama-adaba] }
-sources: [source/mawsuat-a3lam-ulama-adaba]
+sources: [source/mawsuat-a3lam-ulama-adaba, source/al-aalam]
 status:
   review: published
   completeness: 3

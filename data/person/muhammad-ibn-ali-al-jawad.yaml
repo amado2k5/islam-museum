@@ -7,8 +7,8 @@ summary:
   es: "El hijo de Ali al-Rida — murió en Dhu'l-Hijja 219 a la edad de veinticinco años, enterrado por su abuelo Musa en las tumbas de los Quraysh, al-Wathiq orando sobre él {cite:muruj-al-dhahab p. 443}."
   fr: "Le fils d'Ali al-Rida — mort le 219 Dhu'l-Hijja à l'âge de vingt-cinq ans, enterré par son grand-père Musa dans les tombes des Quraysh, al-Wathiq priant sur lui {cite:muruj-al-dhahab p. 443}."
   ur: "علی الرضا کا بیٹا - وفات 219 ذی الحجہ 25 سال کی عمر میں، ان کے دادا موسیٰ نے قریش کی قبروں میں دفن کیا، الوثیق ان پر دعا کرتے ہوئے {cite:muruj-al-dhahab p. 443}۔"
-  tr: "Muhammed ibn Ali ibn Musa ibn Ja'far, Dhu al-Hijjah'tan beş yıl sonra, 200 Hicri yılında, yirmi beş yaşında vefat etti ve Bağdat'taki Qureyş mezarlığında, büyükbabası Musa ibn Ca'far'ın yanında defnedildi. El-Vetik, onun cenaze namazını onun üzerine kıldı. Ümmü el-Fadl bint al-Ma'mun'un onu Medine'den al-Mu'tasim'e getirilirken ismini verdiği söylenir. İmamatlık halkı, babasının ölüm anındaki yaşı konusunda farklı düşünmüştür {cite:muruj-al-dhahab p. 443}."
-  id: "Muhammad ibn Ali ibn Musa ibn Ja'far wafat lima tahun setelah Dhu al-Hijjah pada tahun 200 H pada usia dua puluh lima tahun dan dimakamkan di Baghdad di pemakaman Quraisy bersama kakeknya Musa ibn Ja'far. Al-Wathiq memimpin shalat pemakaman untuknya. Konon um al-Fadl bint al-Ma'mun menamainya ketika ia dibawa dari Madinah ke al-Mu'tasim. Orang-orang Imamate berbeda pendapat mengenai usianya saat ayahnya wafat {cite:muruj-al-dhahab p. 443}."
+  tr: "Muhammed ibn Ali ibn Musa ibn Cafer, Zilhicce'nin beşinci günü Mes'udî'ye göre 219 yılında yirmi beş yaşında vefat etti ve Bağdat'taki Kureyş mezarlığında dedesi Musa ibn Cafer'in yanına defnedildi; cenaze namazını Vâsık kıldırdı. Ümmü'l-Fadl bint el-Me'mûn'un, onu Medine'den el-Mu'tasım'a getirirken ona bu adı verdiği söylenir; İmamiye bu konuda babasının ölümü sırasındaki yaşı hakkında ihtilaf etmiştir {cite:muruj-al-dhahab p. 443}."
+  id: "Muhammad bin Ali bin Musa bin Ja'far wafat pada hari kelima Dzulhijjah tahun 219 H menurut al-Mas'udi pada usia dua puluh lima tahun dan dimakamkan di Baghdad di pemakaman Quraisy di samping kakeknya Musa bin Ja'far; al-Watsiq memimpin shalat jenazahnya. Dikatakan bahwa Ummu al-Fadl binti al-Ma'mun menamainya ketika membawanya dari Madinah kepada al-Mu'tasim; kalangan Imamiyah berbeda pendapat tentang usianya ketika ayahnya wafat {cite:muruj-al-dhahab p. 443}."
 gender: male
 wings: [people]
 provenance:
@@ -18,13 +18,13 @@ provenance:
   model: "SWE-2 Medium"
   run: prose-fill-persons-batch28
 external_ids: { wikidata: "Q25088", viaf: "54000252" }
-born: { edtf: "811", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: EI2; al-Kulayni (al-Kafi) Confirmed on 13 November 2026 against Wikidata Q25088 (P569, a statement with a reference), item revision 2553942035.", sources: [source/wikidata] }
-died: { edtf: "835", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: EI2; al-Kulayni (al-Kafi) Confirmed on 13 November 2026 against Wikidata Q25088 (P570, a statement with a reference), item revision 2553942035.", sources: [source/wikidata] }
+born: { edtf: "811", hijri: "0195", calendar: gregorian, precision: year, derived: true, note: "195 AH = 811 CE as al-Zirikli gives them; Ibn Khallikan has a Tuesday, the fifth of Ramadan (some say mid-month) of 195 AH. {cite:al-aalam vol. 6 p. 271} {cite:wafayat-ayan vol. 4 p. 175} Earlier note: date-enrichment pass; EI2; al-Kulayni (al-Kafi); Wikidata Q25088 (P569), item revision 2553942035.", sources: [source/wikidata, source/al-aalam, source/wafayat-ayan] }
+died: { edtf: "0835-11-30", hijri: "0220-12-05", calendar: julian, precision: day, status: tradition, derived: true, note: "Ibn Khallikan: died on Tuesday, the fifth of Dhu al-Hijja, 220 AH (some say 219), at Baghdad; the converted date falls on a Tuesday. {cite:wafayat-ayan vol. 4 p. 175} Al-Zirikli gives 220 AH = 835 CE. {cite:al-aalam vol. 6 p. 271} Earlier note: date-enrichment pass; EI2; al-Kulayni (al-Kafi); Wikidata Q25088 (P570), item revision 2553942035.", sources: [source/wafayat-ayan, source/al-aalam, source/wikidata] }
 relations:
   - { type: born_in, target: place/medina, sources: [source/wikidata], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q35484)" }
-  - { type: died_in, target: place/kadhimiya, sources: [source/wikidata], confidence: medium, note: "Wikidata P20 place of death (Wikidata Q311315)" }
+  - { type: died_in, target: place/baghdad, sources: [source/wafayat-ayan, source/al-aalam, source/wikidata], confidence: high, note: "Died at Baghdad (Ibn Khallikan vol. 4 p. 175; al-Zirikli vol. 6 p. 272); Wikidata gives al-Kadhimiya, the district of the Quraysh cemeteries where he is buried." }
   - { type: buried_in, target: building/al-kadhimiya-mosque, sources: [source/wikidata], confidence: medium, note: "Wikidata P119 place of burial (Wikidata Q154116)" }
-sources: [source/muruj-al-dhahab, source/wikidata]
+sources: [source/muruj-al-dhahab, source/wafayat-ayan, source/al-aalam, source/wikidata]
 status:
   review: published
   completeness: 3

@@ -35,7 +35,7 @@ def main():
         res = len(glob.glob(os.path.join(PG, "vast", "results", "*.json")))
         if res != n_res:
             n_res, last_result = res, time.time()
-        w = len(waiting())
+        w = len([f for f in waiting() if not os.path.basename(f).startswith("zzalt")])  # filler orders do not count as work
         added = 0
         if w < 40:
             have = {os.path.basename(f).split("__")[1] for f in glob.glob(os.path.join(BR, "to-vast", "work", "*__draft-*.json"))}

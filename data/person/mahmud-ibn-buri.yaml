@@ -25,7 +25,9 @@ died:
   derived: true
   note: "قتله مماليكه في شوال سنة ثلاث وثلاثين وخمسمائة {cite:shadharat-dhahab p. 583}؛ التحويل مشتق."
 relations:
-  - { type: lived_in, target: place/damascus, confidence: low, note: "Associated with دمشق per the record's own summary text; relation type pending review.", sources: [source/shadharat-dhahab] }
+  - { type: ruler_of, target: place/damascus, confidence: high, note: "Lord of Damascus, who came to power after the killing of his brother Shams al-Muluk Ismail. {cite:shadharat-dhahab vol. 6 p. 170}", sources: [source/shadharat-dhahab] }
+  - { type: sibling_of, target: person/shams-al-muluk-ismail-ibn-buri, confidence: high, note: "His brother, whose killing preceded his accession. {cite:shadharat-dhahab vol. 6 p. 170}", sources: [source/shadharat-dhahab] }
+  - { type: sibling_of, target: person/muhammad-ibn-buri, confidence: high, note: "His brother Muhammad, brought from Baalbek to rule after his death. {cite:shadharat-dhahab vol. 6 p. 170}", sources: [source/shadharat-dhahab] }
 provenance:
   layer: own-research
   source: "شذرات الذهب لابن العماد — الجزء الرابع، ممسوح مكتبة الحصاد (AAlexandrina-223861)، قراءة آبل فيجن"
