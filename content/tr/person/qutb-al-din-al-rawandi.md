@@ -2,19 +2,18 @@
 id: person/qutb-al-din-al-rawandi
 lang: tr
 source_lang: ar
-translators: ["Claude Haiku 5.5 (translator subagent), machine translation, not read by a human"]
-provenance: { generated_by: "translator subagent", model: claude-haiku-5-5, run: localmodel-person-1b-translate, source: "content/ar/person/qutb-al-din-al-rawandi.md" }
-status: { review: published }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/qutb-al-din-al-rawandi.md}
 ---
 
 ## Özet
 
-Adı Saîd bin Hibetullah bin el-Hasan er-Râvendî, künyesi Ebü'l-Hasan'dır; lakabı Kutbüddin'dir. {cite:al-aalam vol. 3 p. 104} Zirikli onu bir İmamî araştırmacı olarak tanımlar. {cite:al-aalam vol. 3 p. 104}
+Adı Saeed ibn Hibatullah ibn al-Hasan al-Rawandi, Ebu al-Hasan'dır ve unvanı Kutb al-Din'dir. {cite:al-aalam vol. 3 p. 104} Al-Zarkali onu bir İmam araştırmacı olarak tanımladı. {cite:al-aalam vol. 3 p. 104}
 
 ## Eserleri
 
-Basılmış olan «el-Harâyic ve'l-Carâyih» adlı eseri vardır; bu eser peygamber mucizeleri ile on iki imamın kerametlerini ve başka konuları ele alır. {cite:al-aalam vol. 3 p. 104} «Nehcü'l-Belâga»'ya «Minhâcü'l-Berâa» adlı bir şerhi vardır; bunun ikinci cüzü Chester Beatty kütüphanesinde 3059 numarada yazmadır. Ayrıca «Kasasü'l-Enbiyâ» adlı eseri vardır. {cite:al-aalam vol. 3 p. 104}
+'Al-Kharaij wa al-Jara'ih' gibi kitaplar yazdı ve bu kitapları peygamberlik mucizeleri, on iki imamın mucizeleri ve diğerleri üzerine yayımladı. {cite:al-aalam vol. 3 p. 104} Ayrıca Nahj al-Balagha üzerine 'Minhaj al-Bara'a'a' adlı bir yorum yazdı ve ikinci bölümü Chester Beatty'de 3059 numaralı bir el yazmasıdır. Ayrıca 'Peygamberlerin Hikayeleri'ni de yazdı. {cite:al-aalam vol. 3 p. 104}
 
-## Vefatı
+## Ölümü
 
-Kum şehrinde vefat etti ve kabri oradadır. {cite:al-aalam vol. 3 p. 104} Zirikli vefatını 573 Hicri olarak verir. {cite:al-aalam vol. 3 p. 104}
+Kum kasabasında öldü ve orada defnedildi. {cite:al-aalam vol. 3 p. 104} El-Zerkali onun 573 Hicri yılında öldüğünü belirtmiştir {cite:al-aalam vol. 3 p. 104}, bu 1177–1178 yıllarına karşılık gelir; ancak bayraklarda yanında basılan Gregoryen yılı 1187 Hicri yılına karşılık gelmez ve müze Hicri yılını benimsemiştir.

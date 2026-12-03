@@ -2,11 +2,11 @@
 id: person/nizar-ibn-al-mustansir
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/nizar-ibn-al-mustansir.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/nizar-ibn-al-mustansir.md}
 ---
-## Özet
-Nizar ibn al-Mustansir, Alamut Kalesi'ndeki Nizari çağrısının ona atfedildiği el-Musta'li Billah el-Ubaydi'nin kardeşi, kardeşinin günlerinde İskenderiye'ye kaçtı; burada güvenlik ona bağlılık yemini etti ve yargıç İbn Ammar ile bekçisi İftikin yardım etti. {cite:shadharat-dhahab p. 402}
+## Genel Bakış
+Nizar ibn al-Mustansir — Alamut'taki Nizari cemaatinin vaizlerinin bağlantılı olduğu el-Musta'li Billah el-Obaidi'nin kardeşi; kardeşinin günlerinde İskenderiye'ye kaçtı ve burada güvenlik şefi olarak yemin etti, Qazi İbn Ammar ve valisi Aftin'in desteğiyle göreve başladı. {cite:shadharat-dhahab p. 402}
 
 ## Onun Sonu
-Ordu komutanı Al-Afdal onlarla yüzleşti ve İftikin onun karşısına çıktı, onu yendi. Sonra tekrar yere indi, onları yendi ve İftikin ile Nizar ile birlikte Kahire'ye döndü. İftakin'i katletti, Nizar'ın etrafına bir duvar ördü ve öldü. Bu, yılın başında dört yüz doksan beşte gerçekleşti. {cite:shadharat-dhahab p. 402}
+Ordu komutanı Al-Afdal tarafından kuşatıldılar; Iftakin dışarı çıktı ve yenildi, ardından ikinci kuşatmada Al-Fazl zafer kazandı ve Iftakin ile Nizar ile birlikte Kahire'ye döndü — burada İftakin'in başını kesti ve Nizar'ın üzerine bir duvar ördü, ta ki 495 başında ölene kadar. {cite:shadharat-dhahab p. 402}

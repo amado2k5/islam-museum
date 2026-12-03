@@ -2,17 +2,17 @@
 id: person/muti-ibn-iyas
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/muti-ibn-iyas.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/muti-ibn-iyas.md}
 ---
 
-## Özet
-Muti' ibn Iyas, erken Abbasi döneminin Fars özgür egemenleri arasında bir şairdir. Ahmed Amin, kendisinin sapkınlıkla suçlananlar arasında olduğunu belirtir. {cite:duha-islam p.139}
+## Genel Bakış
+Erken Abbasi dönemi kollarından bir şair olan Muti' ibn Iyas. Ahmed Amin, onun sapkınlıkla suçlananlar arasında olduğunu söyler. {cite:duha-islam p.139}
 
 ## Sapkınlık suçlaması
-Ahmed Amin, Maniheist ve Disani düşünce okullarının destekçisi olduğunu ve üç Hammedi olan Beşar ibn Burd, İbn el-Muqaffa, İbn Ebi el-Avca ve Salih ibn Abd al-Quddus ile birlikte sapkın olarak anıldığını bildirir. {cite:duha-islam p.139} {cite:duha-islam p.149}
+Ahmed Amin, Maniheyci ve Disani doktrinlerini desteklediğini ve üç Hammed ile birlikte sapkınlıkla ünlendiğini anlatır: Bashar ibn Bard, İbn al-Mukafi', İbn Ebi el-Awja ve Salih ibn Abd al-Quddus. {cite:duha-islam p.139} {cite:duha-islam p.149}
 
-Bu kaynak kararıdır, müzenin kararı değil.
+Bu, müze için değil, kaynak hakkındaki karardır.
 
-## Nadir
-Ahmed Amin, şairlerin Mehdi'yi övdüğünü ve Muti'nin bitince, Peygamber'in Mehdi ile ilgili aktardığı bir aktarım zinciriyle bir rivayete başladığını anlatır. {cite:duha-islam p.304}
+## Kişisel hikaye
+Ahmed Amin, şairlerin Mehdi'yi övdüğünü ve Mati bitirdiğinde Peygamber'in Mehdi'yi aktarmasını sürekli bir konuşmaya başladığını anlatır. {cite:duha-islam p.304}

@@ -2,14 +2,15 @@
 id: person/rumaykiyya
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/rumaykiyya.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/rumaykiyya.md}
 ---
-## Özet
-El-Mu'tamid bin Abbad'ın Rumaikiya eşinin evlat edinilmesi ve çocuklarının annesi, el-Maqri'ye göre. Veriler onu 'el-Rumaikiye'deki şüpheli' olarak tanımlar, yani tanım henüz çözülmemiştir {cite:nafh-tib-maqqari p.211-212}.
+
+## Genel Bakış
+El-Makari'ye göre, el-Mu'tid bin Abbad'ın tapıcıları ve çocuklarının annesi olan İmad el-Ruməykiyya. Veriler bunu "el-Rümaykiyye olarak adlandırılan" olarak tanımlar, yani tanım belirsizdir {cite:nafh-tib-maqqari p.211-212}.
 
 ## Evliliğinin hikayesi
-Al-Maqri, Al-Mushab wa al-Maghrib'ten Al-Mu'tamid'in bakanı İbn Ammar ile nehirde yolculuk ettiğini ve rüzgarın suyu karıştırdığını bildirir. Şiiri okumak için İbn Ammar'dan izin istedi, ancak İbn Ammar gecikti ve çamaşır makinesinden bir kadın açtı. Al-Mu'tamid getirdiklerinden etkilendi, bu yüzden ona davet etti ve sonra onunla evlendi {cite:nafh-tib-maqqari p.211-212}.
+El-Maqri, El-Musahib vel-Magrip'ten saldırganın bakanı İbn Ammar ile nehirde yolculuk ettiğini ve rüzgarların suyu hareket ettirdiğini anlatır. İbn Ammar'dan yarım satırlık şiir tamamlamasını istedi, ancak İbn Ammar geç cevap verdiği için çamaşır makinesi cevap verdi. El-Mu'tamid onun ortaya koyduklarından etkilendi, sordu ve sonra onunla evlendi {cite:nafh-tib-maqqari p.211-212}.
 
 ## Esaret altında
-Al-Mu'tamid tahttan indirilip Aghmat'ta hapsedildiğinde, ona hitap ederek sıkıntılarını belirttiği belirtilir {cite:nafh-tib-maqqari p.211-212}.
+Al-Mu'tamid devrilip Aghmat'ta hapsedildiğinde, durumlarının ne kadar zor olduğunu gösteren sözlerle ona hitap ettiği söylenir {cite:nafh-tib-maqqari p.211-212}.

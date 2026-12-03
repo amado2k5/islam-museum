@@ -2,8 +2,8 @@
 id: person/rafi-ibn-khadij
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-23, source: content/ar/person/rafi-ibn-khadij.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/rafi-ibn-khadij.md}
 ---
 
 ## Özet
@@ -20,3 +20,6 @@ Peygamber'den ve amcası Zuhair ibn Rafi'den rivayet etti; ondan oğlu Abd al-Ra
 
 ## Ölümü
 yerleşmek [[place/medina|Şehir]] Ta ki ameliyatı 74 Hicri'nin ilk yılında iptal edilene ve El-Vaqidi'nin dediği gibi seksen altı yaşında ölene kadar {cite:ibn-hajar-isaba p.446}. İbn Hajar, İbn Ömer'in namazı kendisi üzerinde yaptığına ve İbn Ömer'in 74 Hicri yılının başında İbn Sübeyr'in öldürülmesinden sonra Mekke'de bulunduğuna inandığını belirtir. Belki Rafi', İbn Ömer Medine'ye gelene kadar gecikmiş ya da İbn Ömer Hac yapmadan önce 73 Hicri yılında ölmüştür. {cite:ibn-hajar-isaba p.446}. Yahya ibn Bukayr şöyle dedi: 73 Hicri'nin başlarında öldü. El-Buhari şöyle dedi: Muaviye zamanında öldü ve İbn Hacer'e göre güvenilir kaynaktır. İbn Kanî bunu 59 Hicri yılında kaydetmiştir {cite:ibn-hajar-isaba p.446}.
+
+## İslami İçerik Ansiklopedisi'nde
+Kartta onun Awsi'nin bir Ansarisi olduğu, Badr günü Peygamber'e sunulduğu ve Peygamber'in onu küçümsediği yazıyor; Uhud'da izin verildiği için bunu ve sonrasında olanları gördü. Bir anlatısı vardır ve ölümü 74 yılına tarihlenir {cite:islamenc 108/10170}.

@@ -2,15 +2,14 @@
 id: person/sawad-ibn-ghaziyya
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/person/sawad-ibn-ghaziyya.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/sawad-ibn-ghaziyya.md}
 ---
 
 ## Özet
-[[event/battle-of-badr|Bedir]] kavminin sahabelerinden, Kitapta {cite:mubarakpuri-raheeq p.215} anlatılan iman harikalarından "Kadeh" sahnesinin sahibi olan Sawad bin Ghaziya Al-Ansari.
+Şaab'ın yoldaşlarından Suwad bin Gaziyye el-Ensari [[event/battle-of-badr|Badr]], "Çubuk" sahnesinin kahramanı — kitapta anlatılan inanç mücevherleri arasında {cite:mubarakpuri-raheeq p. 215}.
 
-## Kupanın hikayesi
-Peygamber, savaştan önce safları düzeltirken elinde bir sopa, yani bir çubuk vardı. Safın önünde siyahi bir adam gördü ve "Düzelt ey siyahi adam!" dedi ve sopayla karnına sapladı. Bunun üzerine siyahi adam, "Bana zarar verdin, ey Allah'ın Resulü! Allah seni hak ve adaletle gönderdi, hakkımı ver bana!" dedi. {cite:mubarakpuri-raheeq p.215}
+## Çubuğun Hikayesi
+Peygamber, ordular buluşmadan önce saflarını dikleştirirken, elinde bir sopa tutarken, Sawad'ı hattın önünde gördü ve "Pozisyona geç, ey Sawad," dedi ve asa ile karnından bıçakladı. El-Sawad dedi ki: Ey Allah'ın Elçisi, bana zarar verdin, Allah seni hak ve adaletle gönderdi — bana cevap ver {cite:mubarakpuri-raheeq p. 215}.
 
-Peygamber karnını açtı ve "Al bunu" dedi. Bunun üzerine Suwad ona sarıldı ve karnını öptü. Peygamber, "Bunu neden yaptın?" diye sordu. Suwad, "Ey Allah'ın Resulü, gördüğün şey gerçekleşti ve seninle yapacağım son şeyin tenimin tenine değmesi olmasını istedim" dedi. {cite:mubarakpuri-raheeq p.215}
-
+Peygamber karnını açıp dedi ki: "İntikamını al"—El-Savat onu kucakladı ve karnını öptü. Sordu: Bunu yapmana ne sebep oldu? Dedi ki: Allah'ın Elçisi, bak ne oldu — Seninle son anımın tenimin tenine değmesi için olmasını istedim {cite:mubarakpuri-raheeq p. 215}.

@@ -2,14 +2,14 @@
 id: person/sebastian-i-portugal
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/sebastian-i-portugal.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/sebastian-i-portugal.md}
 ---
 ## Özet
-Portekiz kralı, Mağazalar Vadisi'nde {cite:dawlat-uthmaniyya-salabi p. 260-267} hayatını kaybetti.
+Mağazalar Vadisi'nde ölen Portekiz Kralı {cite:dawlat-uthmaniyya-salabi p. 260-267}.
 
-## kalabalık
-Amcasını sürmek karşılığında Fas kıyılarını bırakmayı teklif etmeden önce, al-Mutawakkil, on binlerce İspanyol, Portekizli, İtalyan ve Alman'ı bin teknede topladı — tahmini seksen ile yüz yirmi beş bin arasında tahmin edilen—ve al-Salabi'nin {cite:dawlat-uthmaniyya-salabi p. 260-261} tarif ettiği gibi, Avrupa kralları arasında itibarını yükseltecek kutsal bir savaş arzusuyordu.
+## Toplanma
+Al-Mutawakkil, amcasını kovmak ve İspanyollar, Portekizliler, İtalyanlar ve Almanlardan on binlerce—yüz ila yüz ila yirmi beş bin arasında tahmin edilen—binlerce gemiye bindirmek için Fas kıyılarını yargılamayı teklif etmeden önce, pasif tarafa göre, Avrupa kralları arasında adını yükseltmek için kutsal bir savaş başlatmak istiyordu {cite:dawlat-uthmaniyya-salabi p. 260-261}.
 
 ## Son
-Abd al-Malik'in meydan okuma mektubuna sabırlı davranarak, ordusunun kararlarının tavsiyelerine karşı gelerek yanıt verdi ve 30 Jumada al-Akhirah 986 Hicri / 4 Ağustos 1578 M.S. savaşında öldü; Portekiz yıldızı düştü, tarihçisi Luis Mare {cite:dawlat-uthmaniyya-salabi p. 262-267} yas tutar.
+Abd al-Malik'in alaycı mektubuna komutanlarının tavsiyesine rağmen geç yanıt verdi ve 30 Jumada II 986/4 Ağustos 1578'de sahada öldü; tarihçisi Luis de Menezes'in yakındığı üzgüyle Portekiz yıldızı boğuldu {cite:dawlat-uthmaniyya-salabi p. 262-267}.
