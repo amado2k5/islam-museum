@@ -2,14 +2,14 @@
 id: concept/canon-urine-resembling-an-organ-and-mixed-parts
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/concept/canon-urine-resembling-an-organ-and-mixed-parts.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/canon-urine-resembling-an-organ-and-mixed-parts.md}
 ---
 ## Résumé
-Ibn Sina termine le troisième chapitre en disant que l'urine ressemblant à la couleur d'un organe, si elle persiste, montre une maladie de cet organe, par le nuage ou la fumée dans sa partie inférieure, en différenciant la matière crue du pus par la puanteur, et par l'état de l'urine des parties mélangées {cite:canon-ibn-sina-print-v1 p.192}.
+Ibn Sina conclut le troisième chapitre en affirmant que l'urine, qui ressemble à la couleur d'un organe, bien qu'elle soit toujours en réalité, indique une maladie dans l'organe, soit due à des nuages, soit à la fumée au fond, distinguant les matières premières et le pus par l'odeur, ainsi que par l'état de l'urine mélangée {cite:canon-ibn-sina-print-v1 p.192}.
 
-## Organe et nuage
-L'urine qui prend la couleur d'un organe, si ce phénomène persiste, indique une affection de cet organe. Certains affirment que la présence d'une substance semblable à un nuage ou à de la fumée dans la partie inférieure de l'urine présage une maladie de longue durée, et que si cette substance persiste tout au long de la maladie, elle annonce la mort. L'odeur permet de distinguer les matières fécales du pus {cite:canon-ibn-sina-print-v1 p.192}.
+## Membres et Cloud
+Une urine ressemblant à la couleur d'un organe, si elle est présente, indique une maladie dans cet organe. Certaines personnes disent que lorsque des nuages ou de la fumée se trouvent au fond de l'urine, la maladie dure longtemps, et si elle dure longtemps, la maladie annonce la mort. Les matières premières signalent à la personne qui hurle l'odeur du parfum {cite:canon-ibn-sina-print-v1 p.192}.
 
-## Urine de parties mélangées
-Plus les parties importantes sont nombreuses dans l'urine de parties mélangées, plus cela montre que l'œuvre de la nature y est plus pénétrante, la nature plus capable et les pores plus ouverts {cite:canon-ibn-sina-print-v1 p.192}.
+## Mélange des parties urinaires
+Plus la portion urinaire est grande comparée au mélange, plus il semble que le travail naturel pénètre davantage, que la nature est plus capable et que les pores sont plus ouverts {cite:canon-ibn-sina-print-v1 p.192}.

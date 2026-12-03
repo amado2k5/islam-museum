@@ -2,38 +2,34 @@
 id: concept/ayat-al-insan
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-concept-03
-  source: content/en/concept/ayat-al-insan.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/ayat-al-insan.md}
 ---
 ## Résumé
-Le cheikh affirme que l’être humain fut créé debout et que chacun possède une empreinte digitale distincte de toute autre ; il y voit des signes de la précision de la création. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep12 00:22:00} {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep12 00:23:30}
-Il présente la respiration et l’harmonie de la forme humaine, puis aborde la perfection et le déclin du corps et de l’âme. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep12 00:09:30} {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:22:00}
+Cheikh Omar Abdul Kafi croyait que les humains avaient été créés correctement, et que chacun avait une marque différente des autres, ce qui est considéré comme l'un des signes du caractère parfait. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep12 00:22:00} {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep12 00:23:30}
+Sheikh met en valeur le souffle humain et l'harmonie de ses créations, puis parle de la perfection et des lacunes du corps et de l'âme. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep12 00:09:30} {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:22:00}
 
 ## Oxygène et respiration
-Il voit dans l’oxygène un bienfait dont on ne mesure la valeur qu’au moment de suffoquer ; il affirme qu’une légère variation de sa proportion dans l’air ferait périr ou suffoquer les humains et évoque le coût des appareils à oxygène dans les hôpitaux (needs_source: les chiffres sur la proportion d’oxygène et le coût du matériel ne sont pas sourcés). {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep12 00:09:30}
-Il décrit le rôle des petits poils du nez qui retiennent la poussière et celui du mucus qui piège les germes, y voyant la précision de la création (needs_source: description médicale non sourcée). {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep12 00:10:30}
-Il explique que l’air circule dans la trachée en spirale jusqu’à atteindre la température du corps, donnant les exemples de soixante degrés et de cinquante degrés sous zéro ; il y voit la miséricorde du Créateur (needs_source: températures non sourcées). {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep12 00:11:00}
+Cheikh considère l'oxygène comme une bénédiction dont la valeur n'est connue que dans les cas d'essoufflement. Il a mentionné que si le niveau d'oxygène varie légèrement, des gens mourront ou souffriront d'essoufflement, et il a souligné le coût des appareils à oxygène dans les hôpitaux ⁦(needs_source: الرقم عن نسبة الأكسجين وكلفة الأجهزة لم يُسندا إلى مصدر)⁩. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep12 00:09:30}
+Le cheikh a expliqué le rôle des capillaires nasaux dans le piégeage de la poussière et le rôle du mucus dans la capture des germes, ce qui est considéré comme un signe de la subtilité de la création ⁦(needs_source: الوصف الطبي دون مصدر)⁩. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep12 00:10:30}
+Le cheikh expliqua que l'air circule dans la trachée spirale jusqu'à ce que sa température corresponde à la température corporelle. Il donna l'exemple d'une température de soixante-cinq degrés sous zéro, considérée comme une bénédiction du Créateur ⁦(needs_source: الأرقام الحرارية دون مصدر)⁩. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep12 00:11:00}
 
-## Le point de vue de l’orateur : la station droite
-Il affirme que l’être humain, seul parmi les créatures, fut créé debout pour ne s’incliner que devant Dieu ; il présente l’idée d’interdire de s’incliner devant un être créé. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep12 00:22:00}
+## L'opinion du cheikh : une position ferme
+Le cheikh disait que les humains avaient été créés seuls parmi les créatures, et qu'ils ne devaient donc s'incliner devant Dieu qu'à Dieu, et il proposa l'idée d'empêcher la soumission à la création. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep12 00:22:00}
 
-## Empreintes digitales, proportions et lune
-Il indique que la population mondiale comptait environ six milliards de personnes à son époque, que chacune possède une empreinte digitale différente et que certaines banques utilisent désormais l’empreinte vocale ; il y voit la précision de la création (needs_source: chiffre démographique et affirmation sur les banques non sourcés). {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep12 00:23:30}
-Il évoque le rapport entre l’envergure des bras et la taille du corps, ainsi qu’entre la tête et le cœur, y voyant une précision inscrite dans la création qui confond la raison. Il cite le quatrième verset de la sourate al-Tin : [[passage/quran-95-4|Le quatrième verset de la sourate al-Tin]] (needs_source: rapports de proportion non sourcés). {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep12 00:26:00}
-Il raconte qu’un souverain ou un prince aurait dit à sa femme qu’elle serait répudiée à moins d’être plus belle que la lune ; un savant aurait répondu que l’être humain était la plus belle création de Dieu, et qu’elle n’était donc pas répudiée (needs_source: anecdote non sourcée et souverain non identifié). {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep12 00:26:30}
+## Empreinte digitale, coïncidence et mois
+Sheikh a mentionné que la population mondiale à cette époque était d'environ six milliards, que chacun avait une empreinte digitale différente des autres, et que certaines banques ont commencé à s'appuyer sur les empreintes vocales, y voyant une preuve de caractère subtil ⁦(needs_source: عدد السكان وبصمة الصوت المصرفية لم يُسندا)⁩. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep12 00:23:30}
+Le cheikh discute de la proportion entre la longueur de la main ouverte et la longueur du corps et du rapport entre la tête et le cœur, considérant ces éléments comme des expressions écrites précises dans la création qui embrouillent l'esprit. Il cite le verset quatre de la sourate At-Tin : [[passage/quran-95-4|Le quatrième couplet de la sourate At-Tin]] ⁦(needs_source: نسب التناسب دون مصدر)⁩. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep12 00:26:00}
+Le cheikh raconta l'histoire d'un prince ou souverain qui raconta à sa femme qu'il était divorcé, peut-être même plus beau que la lune. Un érudit répondit que les humains sont la chose la plus belle que Dieu ait créée, donc ils n'ont pas divorcé ⁦(needs_source: القصة دون مصدر، ولم يتضح من هو الأمير)⁩. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep12 00:26:30}
 
-## Harmonie des organes et unicité du Créateur
-Selon lui, l’harmonie entre les organes du corps et l’esprit humain montre que le Créateur est unique, sans associé ; il revient à la sourate et aux bienfaits qu’elle nomme. Il cite les premier et deuxième versets d’al-Tin : [[passage/quran-95-1|Le premier verset de la sourate al-Tin]] et [[passage/quran-95-2|Le deuxième verset de la sourate al-Tin]]. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep12 00:14:30}
+## L'harmonie des membres et l'unité du Créateur
+Le cheikh a dit que l'harmonie des organes du corps avec l'esprit humain est la preuve que le Créateur est l'Unique et l'Unique sans partenaire. Il a fait référence à la mention de la sourate et des bénédictions qu'elle contient, citant les premier et deuxième versets de la sourate At-Tin : [[passage/quran-95-1|Le premier couplet de la sourate At-Tin]] و [[passage/quran-95-2|Deuxième couplet de la sourate At-Tin]]. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep12 00:14:30}
 
-## Le point de vue de l’orateur : perfection et déclin
-Selon lui, al-Tin commence par la perfection de l’être humain puis décrit son abaissement, tandis qu’al-Asr commence par la perte et s’achève par l’accomplissement de ceux qui croient et agissent. Il cite le cinquième verset d’al-Tin : [[passage/quran-95-5|Le cinquième verset de la sourate al-Tin]]. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:22:00}
-Il estime qu’al-Tin parle du corps et al-Asr de l’âme et de l’esprit, que le Coran se complète lui-même et que l’humilité devant Dieu élève celui qui la pratique ; il cite une parole sur l’élévation des humbles sans nommer son narrateur. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:22:30}
-Il dit que le corps commence à décliner après un certain âge tandis que l’âme s’élève, que l’être humain naît ignorant puis apprend et progresse, et que la foi ne s’accomplit pas sans l’action (needs_source: âges approximatifs et non sourcés). {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:24:00}
+## L'opinion du cheikh : perfection et défauts
+Le cheikh expliqua que la sourate At-Teen commence par la perfection d'une personne puis mentionne sa descente vers le niveau le plus bas, allant du sommet au bas, tandis que la sourate Al-Asr commence par la réduction et se termine par la perfection pour ceux qui croient et agissent. Il cite le cinquième verset de la sourate At-Tin : [[passage/quran-95-5|Versets des cinq sourates d'At-tin]]. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:22:00}
+Le cheikh croyait que la sourate At-Tin, qui parle du corps, la sourate Al-Asr parle de l'âme et de l'esprit, que le Coran en complète certains, et que l'humilité devant Dieu exalte son maître, mentionnant les hadiths sans mentionner le narrateur. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:22:30}
+Le cheikh disait que le corps commence à décliner après un certain âge tandis que l'âme progresse, et qu'une personne devient folle, puis apprend et s'élève, et la foi est incomplète sans action ⁦(needs_source: السنون المذكورة تقريبية دون مصدر)⁩. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:24:00}
 
-## Le point de vue de l’orateur : l’âme saine et son traitement
-Il décrit l’âme saine comme celle qui suit, dans le cœur, la voie du succès manifeste ; il énumère les maux qui s’y opposent, tels que l’ostentation, l’orgueil, la colère et la consommation de l’illicite. Il compare les Compagnons aux musulmans d’aujourd’hui à l’aide de pourcentages qu’il avance (needs_source: pourcentages non sourcés). {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep07 00:43:30}
-Il estime qu’une personne présentant un trouble psychologique, tel que l’admiration de soi ou le refus de souhaiter du bien aux autres, a d’abord besoin d’un traitement psychologique, puis d’un guide en matière de foi. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep07 00:48:00}
+## L'opinion du cheikh : une âme saine et son traitement
+Le cheikh décrivait une âme saine comme celle qui suit un chemin clair de réussite dans le cœur, mentionnant des souffrances opposées telles que l'hypocrisie, l'arrogance, la colère et la consommation de choses interdites, et il compara ce que font aujourd'hui les Compagnons et les musulmans aux traits qu'il mentionnait ⁦(needs_source: النسب المذكورة دون مصدر)⁩. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep07 00:43:30}
+Cheikh croyait que toute personne souffrant de troubles psychologiques, tels que l'émerveillement et le manque d'amour envers les autres, a d'abord besoin d'un traitement psychologique, puis de quelqu'un qui la guide dans les questions de foi. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep07 00:48:00}

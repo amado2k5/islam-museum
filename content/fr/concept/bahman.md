@@ -2,21 +2,18 @@
 id: concept/bahman
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-concept-03
-  source: content/en/concept/bahman.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/bahman.md}
 ---
-## Nature et choix
-Morceaux ligneux de racine séchés, tordus et ridés, de deux sortes, blanche et rouge {cite:canon-ibn-sina-print-v1 p.387}. Le titre est abîmé dans la numérisation ; l’identification repose sur la note de l’éditeur, qui la compare à une grosse racine de radis coupée et séchée avant usage {cite:canon-ibn-sina-print-v1 p.388}.
+
+## Nature et sélection
+Boutures de racines sèches, torsadées et froissées de deux types, blanche et rouge {cite:canon-ibn-sina-print-v1 p.387}. L'adresse a été endommagée lors des scans, et le médicament a été identifié à partir de notes éditoriales ressemblant à de grosses racines de radis coupées et séchées avant usage {cite:canon-ibn-sina-print-v1 p.388}.
 
 ## Tempérament et actions
-Chaude et sèche au deuxième degré {cite:canon-ibn-sina-print-v1 p.387}. Elle est dite engraissante {cite:canon-ibn-sina-print-v1 p.387}.
+Classe deux chaud et sec {cite:canon-ibn-sina-print-v1 p.387}. Augmenter l'obésité {cite:canon-ibn-sina-print-v1 p.387}.
 
-## Usages par organe
-Poitrine : elle fortifierait fortement le cœur et aiderait contre les palpitations {cite:canon-ibn-sina-print-v1 p.387}. Organes excréteurs : le livre affirme qu’elle augmente nettement le sperme. Cette indication sur la vigueur sexuelle est rapportée comme l’énoncé du livre {cite:canon-ibn-sina-print-v1 p.387}.
+## Utilisations par l'orgue
+Thorax : Renforce considérablement le cœur et aide à surmonter les palpitations {cite:canon-ibn-sina-print-v1 p.387}. Excréte : Le livre indique clairement qu'il augmente le sperme. C'est une déclaration du livre sur le potentiel sexuel et elle est enregistrée telle qu'elle est écrite {cite:canon-ibn-sina-print-v1 p.387}.
 
-## Substituts
-Son substitut est de même sorte ; le livre en nomme un second, le todari. Les proportions ne sont pas données ici {cite:canon-ibn-sina-print-v1 p.387}.
+## Joueurs remplaçants
+L'alternative est similaire, car le livre mentionne la seconde alternative, Todari. La lignée n'est pas mentionnée ici {cite:canon-ibn-sina-print-v1 p.387}.

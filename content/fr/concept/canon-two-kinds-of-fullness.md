@@ -2,14 +2,14 @@
 id: concept/canon-two-kinds-of-fullness
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/concept/canon-two-kinds-of-fullness.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/canon-two-kinds-of-fullness.md}
 ---
 ## Résumé
-Dans le sixième chapitre, Ibn Sina divise la plénitude en plénitude en ce qui concerne les vaisseaux et en plénitude en ce qui concerne la faculté, et donne le danger de chacune et le remède {cite:canon-ibn-sina-print-v1 p.164}.
+Dans le sixième chapitre, Ibn divise l'année de la plénitude en plénitude concernant les vaisseaux sanguins et la perfection rénale, mentionnant les dangers de chacun et son traitement {cite:canon-ibn-sina-print-v1 p.164}.
 
-## En ce qui concerne les navires
-Ici, les humeurs et les esprits augmentent en quantité, mais non en qualité, jusqu'à remplir et distendre les vaisseaux. La personne court un danger lorsqu'elle bouge, car la plénitude peut rompre les vaisseaux et s'écouler vers les voies pharyngées, provoquant suffocation, convulsions et apoplexie ; le traitement consiste à procéder rapidement à une saignée {cite:canon-ibn-sina-print-v1 p.164}.
+## Pendant ce temps, pour les navires
+Ici, l'humour et l'esprit augmentent en nombre, bien que la qualité ne progresse pas, jusqu'à ce que les vaisseaux sanguins se remplissent et s'élargissent. La personne est exposée au risque lorsqu'elle bouge, car le patch peut déchirer les vaisseaux sanguins et s'écouler dans le passage de la gorge, provoquant étouffement, convulsions et AVC ; ce traitement vise à accélérer l'excision de la progéniture {cite:canon-ibn-sina-print-v1 p.164}.
 
-## En ce qui concerne la faculté
-Ici, le mal provient de la mauvaise qualité des humeurs et non de leur quantité seulement ; elles subissent l’influence de la faculté et ne cèdent pas à la digestion et à la préparation, et la personne est en danger de maladies putréfiantes {cite:canon-ibn-sina-print-v1 p.164}.
+## À propos des membres du corps enseignant
+Ici, les dégâts proviennent d'une mauvaise qualité du mélange, pas seulement de la quantité ; le mélange est trop fort et difficile à digérer ou à mélanger, exposant la personne au risque de maladies infectieuses {cite:canon-ibn-sina-print-v1 p.164}.

@@ -2,26 +2,22 @@
 id: concept/awqas
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-concept-03
-  source: content/en/concept/awqas.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/awqas.md}
 ---
 ## Définition
-Awqas est le pluriel de waqs, l’intervalle entre deux quantités prescrites de zakat sur les chameaux, les bovins et les ovins ; dans le lexique, waqs signifie aussi un cou court. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3686}
+Al-Awqas est la forme plurielle de « qas », et en droit islamique il se situe entre deux obligations obligatoires liées à la distribution du zakat pour les chameaux, vaches et moutons, ou spécifiquement pour les moutons et les bovins. En linguistique, le cou est raccourci. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3686}
 
-## Termes apparentés
-- Ashnaq : l’intervalle entre deux quantités prescrites ; certains juristes réservent shanaq aux chameaux et waqs aux bovins et aux ovins. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3687}
-- Afw : le même intervalle, nommé ainsi parce qu’il est exempté de zakat. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3687}
+## Termes connexes
+- Al-Ashnaq : pluriel de « shanq », qui se situe entre deux obligations obligatoires. Certains experts juridiques définissent « shanq » pour les chameaux et « waq » pour les vaches et les moutons. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3687}
+- Le pardon : entre deux actions obligatoires, appelé « afu » parce qu'il est pardonné. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3687}
 
-## Rangs des intervalles
-- Chameaux : cinq rangs, dont les quatre entre cinq et dix, les dix entre la bint makhad et la bint labun, et les neuf entre la bint labun et la hiqqa. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3687}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3688}
-- Bovins : deux décomptes, les neuf entre trente et quarante, et les dix-neuf entre quarante et soixante. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3688}
-- Ovins : trois rangs, commençant par quatre-vingts, puis soixante-dix-neuf et quatre-vingt-dix-neuf. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3688}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3691}
+## Rang d'Aqsa
+- Chameau : cinq rangs, dont quatre séparant la cinquième et la dixième année, dix séparant la fille de l'ouvrier et la fille de la laitière, et neuf séparant la laitière de la droite. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3687}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3688}
+- Al-Baqar : deux chiffres, neuf entre trente et quarante, et dix-neuf entre quarante et soixante. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3688}
+- Moutons : trois niveaux commençant par quatre-vingt, puis soixante-dix-neuf, puis quatre-vingt-dix-neuf. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3688}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3691}
 
-## Zakat sur les intervalles
-- Ovins : tous s’accordent à ne pas imposer de zakat sur les intervalles. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3690}
-- Chameaux : les hanafites Abu Hanifa et Abu Yusuf, l’ancien avis d’al-Shafi'i et un avis malikite l’excluent ; Muhammad, Zufar, l’avis malikite privilégié et un récit d’al-Shafi'i l’affirment. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3689}
-- Bovins entre quarante et soixante : la majorité estime qu’aucune zakat n’est due ; trois récits sont rapportés d’Abu Hanifa, dont un calcule proportionnellement l’excédent et un autre n’impose rien avant cinquante. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3689}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3690}
+## Zakat al-Awqas
+- Moutons : Il n'y a pas de zakat sur eux basé sur le consensus. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3690}
+- Chameaux : Hanafi, Abu Yusuf et Al-Shafi'i dans les anciens récits et Maliki disent que la zakat n'est pas donnée, et Muhammad, Zafar et Malikis, selon leur opinion qu'al-Rajih et Al-Shafi'i disent dans la narration d'Al-Buwayti à propos du zakat. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3689}
+- Al-Baqar (entre quarante et soixante) : La majorité affirme que la zakat n'est pas payée, et d'Abu Hanifa il y a un récit : certains disent que l'augmentation est calculée par calcul, d'autres disent qu'il n'y a rien jusqu'à cinquante. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3689}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3690}

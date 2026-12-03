@@ -2,24 +2,20 @@
 id: concept/banat-wardan
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-concept-03
-  source: content/en/concept/banat-wardan.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/banat-wardan.md}
 ---
-## Nature et choix
-Coléoptères et blattes {cite:canon-ibn-sina-print-v1 p.414}. La note de l’éditeur donne ce sens.
+## Nature et sélection
+Coléoptères et cafards {cite:canon-ibn-sina-print-v1 p.414}. Les notes de la rédaction donnent cette signification.
 
 ## Tempérament et actions
-Cette notice ne donne pas de tempérament distinct {cite:canon-ibn-sina-print-v1 p.414}.
+Ce guide ne donne aucune propriété distinctive {cite:canon-ibn-sina-print-v1 p.414}.
 
-## Usages par organe
-Organes excréteurs : le livre leur attribue un effet contre les douleurs de l’utérus et des reins après atténuation de leur action résolutive par huile, cire et jaune d’œuf ; ils favoriseraient urine et règles et expulseraient [le fœtus] {cite:canon-ibn-sina-print-v1 p.414}. Avec du qardumana, ils aideraient contre les hémorroïdes {cite:canon-ibn-sina-print-v1 p.414}.
+## Utilisations par l'orgue
+Excréments : Ce livre relie ses effets aux douleurs utérines et rénales après avoir réduit ses effets traités avec de l'huile, de la cire et du jaune d'œuf ; on dit qu'il améliore la miction, les menstruations et l'expulsion [du fœtus]. {cite:canon-ibn-sina-print-v1 p.414}. Avec le Gardomana, cela aidera à combattre les hémorroïdes {cite:canon-ibn-sina-print-v1 p.414}.
 
-Fièvres : ils aideraient contre les accès de frissons {cite:canon-ibn-sina-print-v1 p.414}.
+Fièvre : peut aider à contenir les frissons {cite:canon-ibn-sina-print-v1 p.414}.
 
-Poisons : ils aideraient contre les venins des petites bêtes {cite:canon-ibn-sina-print-v1 p.414}.
+Poison : Peut aider à combattre les toxines des petits animaux {cite:canon-ibn-sina-print-v1 p.414}.
 
-Substituts : le substitut est le qaysur {cite:canon-ibn-sina-print-v1 p.414}.
+Substitut : L'alternative est Césor {cite:canon-ibn-sina-print-v1 p.414}.

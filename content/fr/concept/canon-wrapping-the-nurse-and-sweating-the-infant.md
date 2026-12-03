@@ -2,11 +2,11 @@
 id: concept/canon-wrapping-the-nurse-and-sweating-the-infant
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/concept/canon-wrapping-the-nurse-and-sweating-the-infant.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/canon-wrapping-the-nurse-and-sweating-the-infant.md}
 ---
 ## Résumé
-Pour soigner une maladie, Ibn Sina recommande d'envelopper la nourrice et de donner à l'enfant de l'eau de grenade avec du sakanjabin ou du jus de concombre avec du camphre et du sucre, puis de le faire suer avec du jus de canne fraîche {cite:canon-ibn-sina-print-v1 p.216}. Le nom de la maladie étant illisible dans le texte numérisé, il n'est pas reproduit ici.
+En traitant l'une des maladies, Ibn Sina a déclaré que la meilleure option était d'envelopper le patient et de lui donner de l'eau de grenade avec de la sakanjapine ou du jus de concombre avec camphre et sucre, puis de le faire transpirer avec du jus frais de canne à sucre {cite:canon-ibn-sina-print-v1 p.216}. Le nom de la maladie est flou dans le texte scanné, il n'est donc pas mentionné ici.
 
-## La méthode
-La meilleure solution consiste à envelopper l'infirmière et à donner à l'enfant de l'eau de grenade avec du sakanjabin et du jus de concombre avec un peu de camphre et de sucre, puis à les faire transpirer en pressant de la canne fraîche et en mettant son jus sur le sommet de la tête et le pied, puis en les enveloppant, car cela les fait transpirer {cite:canon-ibn-sina-print-v1 p.216}.
+## Méthode
+La meilleure option est d'envelopper l'infirmière et de lui donner aussi de l'eau de grenade avec du sakanjabin et du jus de concombre avec un peu de camphre et de sucre, puis de les faire transpirer en pressant de la canne à sucre fraîche, en mettant le jus sur leur tête et leurs pieds et en les enveloppant, car cela les fait transpirer {cite:canon-ibn-sina-print-v1 p.216}.

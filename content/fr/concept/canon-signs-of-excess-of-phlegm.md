@@ -2,18 +2,14 @@
 id: concept/canon-signs-of-excess-of-phlegm
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-concept-03
-  source: content/en/concept/canon-signs-of-excess-of-phlegm.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/canon-signs-of-excess-of-phlegm.md}
 ---
 ## Résumé
-Ibn Sina énumère les signes de phlegme dominant selon couleur, toucher, salive, urine, sommeil, pouls et rêves {cite:canon-ibn-sina-print-v1 p.165}.
+Ibn Sina énumère les signes dominants du mucus, tels que la couleur, le toucher, la salive, l'urine, le sommeil, le pouls et les rêves {cite:canon-ibn-sina-print-v1 p.165}.
 
-## Signes
-Le livre cite blancheur excessive, bouffissure, toucher mou, froideur, salive abondante et collante, faible soif sauf phlegme salé, surtout chez les âgés ; faible digestion, éructations acides, urine blanche, sommeil abondant et paresse, relâchement nerveux, apathie, pouls mou tendant à lenteur et espacement irrégulier {cite:canon-ibn-sina-print-v1 p.165}.
+## Tag
+Pâle, gonflée, douce au toucher, froide, excessivement collante et légèrement assoiffée à l'exception du mucus salé, surtout à la vieillesse, mauvaise digestion, rotations acidulées, urine blanche, sommeil excessif et paresseux, nerfs affaissants, léthargie et un pouls faible qui tend à ralentir et à éloigner des distances irrégulières {cite:canon-ibn-sina-print-v1 p.165}.
 
-## Indications et rêves
-Âge, habitude, régime antérieur, métier, pays et rêves d’eaux, rivières, neige, pluie et froid avec frissons compteraient aussi {cite:canon-ibn-sina-print-v1 p.165}.
+## Indicateurs et rêves
+L'âge, les costumes, les règles anciennes, le commerce et la patrie influencent également, et les rêves où l'eau, les rivières, la neige, la pluie et le froid semblent accompagnés de vibrations {cite:canon-ibn-sina-print-v1 p.165}.

@@ -2,15 +2,17 @@
 id: concept/asma-al-shahid
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-concept-03
-  source: content/en/concept/asma-al-shahid.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/asma-al-shahid.md}
 ---
-## Vue d’ensemble
-ash-Shahid — Le Témoin. C’est le nom numéro 50 dans l’énumération des plus beaux noms de Dieu du hadith d’Abu Hurayra chez al-Tirmidhi {cite:jami-al-tirmidhi} ; Ibn Qayyim al-Jawziyya a consacré un chapitre de Jala' al-Afham à l’explication de ces noms {cite:jala-afham-ibn-qayyim}.
 
-## Dans la Sunna
-Abu Hurayra rapporte : « Dieu a quatre-vingt-dix-neuf noms — cent moins un ; celui qui les énumère entre au Paradis » {cite:sahih-muslim}.
+## Résumé
+Martyrs : témoins de Sa création, qui ne disparaît désormais plus de Lui. C'est le 50e nom figurant sur la liste des Très Belles Noms d'Allah mentionnés dans le hadith d'Abou Huraira à Al-Tirmidhi {cite:jami-al-tirmidhi}; Ibn Qayyim al-Jawziyyah consacre un chapitre à expliquer ces noms afin de clarifier la compréhension {cite:jala-afham-ibn-qayyim}.
+
+## Par an
+Il est mentionné dans le hadith d'Abu Huraira : « En effet, Allah a quatre-vingt-dix-neuf noms, cent sauf un ; quiconque les mentionnera entrera au Paradis. » {cite:sahih-muslim}.
+
+## Dans l'Encyclopédie du contenu islamique
+La carte définit le nom « Al-Shahid » comme une personne qui n'est jamais absente de quoi que ce soit ; il sait tout, l'observe et connaît les détails. Cette carte cite sa signification d'Al-Asfahani, Ibn Taymiyyah, Ibn Al-Qayyim et Al-Sa'di, et affirme qu'un groupe d'érudits sont ses ennemis dans les Noms Magnifiques, dont Ibn Taymiyyah, Ibn Al-Qayyim, Ibn Hajar, Al-Sa'di et Ibn Uthaymeen {cite:islamenc 104/1572}.
+
+Ce nom est mentionné parmi les lieux de prénom dans le Coran : [[passage/quran-5-117|5:117]]، [[passage/quran-6-19|6:19]]، [[passage/quran-17-96|17:96]] {cite:islamenc 104/1572}.

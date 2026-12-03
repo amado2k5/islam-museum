@@ -2,16 +2,12 @@
 id: concept/asnaf-al-nufus
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-concept-03
-  source: content/en/concept/asnaf-al-nufus.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/asnaf-al-nufus.md}
 ---
-## Vue d’ensemble
-Ibn Khaldun établit une hiérarchie des facultés de perception. Vient d’abord le sens externe avec ses instruments ; puis le sens commun, qui perçoit les choses sensibles dans un état unique ; puis l’imagination, qui représente une chose dépouillée de sa matière. Leur instrument est la première cavité du cerveau. Viennent ensuite la faculté estimative, qui perçoit les significations liées aux individus, et la mémoire, qui conserve ce qui a été perçu ; leur instrument est la cavité postérieure. Puis vient la faculté de pensée, dont l’instrument est la cavité médiane.
+## Vue d'ensemble
+Ibn Khaldun définit que la capacité à percevoir est ordonnée. D'abord, les sens externes avec leurs outils ; ensuite le sens du son, qui perçoit les objets sensoriels dans un état ; puis l'imagination, qui représente quelque chose d'abstrait par rapport à sa substance. L'outil est le premier espace dans le cerveau. Il y a ensuite la capacité discrétionnaire, qui perçoit les significations liées à l'individu, et la mémoire, qui stocke ce qui a été perçu ; l'outil est l'espace arrière. Puis vient la puissance de l'esprit, dont l'outil est l'espace intermédiaire.
 
-Les âmes humaines sont de trois sortes. La première est incapable d’atteindre la perception spirituelle ; elle est arrêtée par la perception sensible et imaginative, et c’est là que s’arrête généralement la perception des savants. La deuxième se tourne vers la perception spirituelle, qui n’a pas besoin d’instruments corporels ; elle parcourt l’espace de la contemplation intérieure. C’est la perception des savants, des saints et des gens de la connaissance divine, et c’est ce qu’atteignent après la mort les gens de la félicité dans le monde intermédiaire. La troisième est naturellement disposée à se dépouiller entièrement de l’humanité et à s’élever vers les anges de l’horizon le plus haut en un seul instant, de sorte qu’elle contemple l’assemblée céleste et entende la parole divine. Ce sont les prophètes. C’est l’état de la révélation, de la réception auprès de l’ange et du retour à la perception humaine, le tout en un seul instant, hors du temps ; c’est pourquoi on l’appelle *wahy*, car la révélation signifie dans la langue la rapidité. L’état où l’on entend un murmure est le rang des prophètes qui ne sont pas messagers, et celui où l’ange prend la forme d’un homme qui leur parle est le rang des messagers, et c’est le plus parfait. {cite:muqaddima-ibn-khaldun p.94-95}
+L'âme humaine est divisée en trois types. Le premier est incapable d'atteindre la perception spirituelle ; il est interrompu par la perception sensorielle et l'imagination, qui deviennent généralement les points finaux de la perception des scientifiques. Le second se dirige vers la perception spirituelle, qui ne nécessite pas d'outils physiques mais traverse l'espace du témoignage intérieur. C'est la perception des scientifiques, des saints et de ceux qui possèdent la connaissance divine, obtenue par ceux qui atteignent le bonheur après la mort dans le monde du milieu. Le troisième tend naturellement à abandonner complètement l'humanité et à monter vers les anges depuis l'horizon le plus élevé en un instant, pour assister à la rencontre ci-dessus et entendre le discours divin. Ce sont les prophètes. C'est l'état de révélation, recevoir des anges et revenir à la perception humaine, tout cela en un instant, et non en temps ; pour cette raison, on l'appelle *faible*, car la révélation dans le langage signifie vitesse. L'état de la voix chuchotante est celui d'un prophète qui n'est pas un messager, et l'état dans lequel les anges prennent forme humaine en leur parlant est la séquence du messager, la plus parfaite. {cite:muqaddima-ibn-khaldun p.94-95}
 
-Ce qui n’est pas consigné ici nécessite une source supplémentaire.
+À moins que ce ne soit enregistré ici, des sources supplémentaires sont nécessaires.

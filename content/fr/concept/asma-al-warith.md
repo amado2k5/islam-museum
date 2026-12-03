@@ -2,15 +2,20 @@
 id: concept/asma-al-warith
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-fr-2026-12-01, source: content/en/concept/asma-al-warith.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/asma-al-warith.md}
 ---
 
 ## Résumé
-Héritiers : ceux qui restent après l'extinction de la création et qui héritent de la terre et de tout ce qu'elle contient. C'est le 97e nom dans la liste des plus beaux noms d'Allah mentionnés dans le hadith d'Abou Huraira par Al-Tirmidhi {cite:jami-al-tirmidhi}; Ibn Qayyim al-Jawziyyah consacre un chapitre à l'explication de ces noms dans l'explication de la compréhension {cite:jala-afham-ibn-qayyim}.
+Héritiers : ceux qui subsistent après l'extinction de la création et héritent de la terre et de tout ce qu'elle trouve. C'est le quatre-vingt-dix-septième nom de la liste des plus beaux noms d'Allah mentionnés dans le hadith d'Abu Huraira par Tirmidhi {cite:jami-al-tirmidhi}; Ibn Qayyim al-Jawziyyah consacre un chapitre à l'explication de ces noms dans l'explication de la compréhension {cite:jala-afham-ibn-qayyim}.
 
 ## Dans le Coran
 Ce nom apparaît dans des versets, notamment : [[passage/quran-2-233|2:233]].
 
 ## Par an
-Il est narré dans le hadith d'Abu Huraira : « En effet, Allah a quatre-vingt-dix-neuf noms, cent sauf un ; quiconque les mentionnera entrera au Paradis. » {cite:sahih-muslim}.
+Ils narraient dans le hadith d'Abu Harira : « Allah a quatre-vingt-dix-neuf noms, cent sauf un ; et quiconque se souviendra d'eux entrera au Paradis. » {cite:sahih-muslim}.
+
+## Dans l'Encyclopédie du contenu islamique
+Cette carte définit le nom « Al-Warith » comme la personne qui reste après la mort de la création, qui hérite de la terre et de tout ce qui s'y trouve. Cette carte transmet le proverbe d'Al-Zajjaj et d'Al-Khattabi, affirmant qu'un groupe de savants est son ennemi dans les Très Belles Noms, dont Ja'far Al-Sadiq, Sufyan bin Uyaynah, Al-Khattabi, Al-Halimi, Al-Bayhaqi, Ibn Al-Arabi, Ibn Al-Wazir, Ibn Hajar, Al-Uthaymeen, Al-Hamoud, Al-Sharbasi et Noor Al-Hasan Khan {cite:islamenc 104/1617}.
+
+Ce nom est mentionné parmi les lieux de prénom dans le Coran : [[passage/quran-15-23|15:23]]، [[passage/quran-21-89|21:89]]، [[passage/quran-28-58|28:58]] {cite:islamenc 104/1617}.

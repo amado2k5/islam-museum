@@ -2,18 +2,14 @@
 id: concept/canon-foam-of-urine
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-concept-03
-  source: content/en/concept/canon-foam-of-urine.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/canon-foam-of-urine.md}
 ---
 ## Résumé
-Au chapitre 5, Ibn Sina examine l’écume urinaire, née de vents dans le liquide, et ses indices de couleur, volume, quantité et persistance. {cite:canon-ibn-sina-print-v1 p.192}.
+Ibn Sina ouvre le cinquième chapitre sur les signes dérivés de la mousse urinaire : son origine dans l'air du liquide, et ce que révèlent sa couleur, sa taille, sa quantité et sa longévité. {cite:canon-ibn-sina-print-v1 p.192}.
 
-## Formation
-Les vents poussés dans l’eau formeraient l’écume ; force du jet et vents accompagnant l’urine y aideraient, surtout en eau chargée de vents, comme chez les personnes distendues par forte flatulence. {cite:canon-ibn-sina-print-v1 p.192}.
+## Comment la mousse se forme
+La mousse se forme dans le liquide due au vent qui pousse dans l'eau ; cette mousse est aidée par la force des éclatements des voies urinaires et par le vent circulant dans l'urine, surtout lorsque le vent souffle dans l'eau, comme dans l'urine d'une personne souffrant de ballonnements causés par de gros gaz. {cite:canon-ibn-sina-print-v1 p.192}.
 
-## Signes
-Noir et jaune indiqueraient jaunisse ; grosses bulles, viscosité ; abondance, viscosité et beaucoup de vents ; lente disparition, viscosité et vents persistants dans les maladies rénales et maladie longue. {cite:canon-ibn-sina-print-v1 p.192}.
+## Ce qui est montré
+La mousse apparaît par sa couleur, là où l'obscurité et le jaunissement indiquent la jaunisse ; à travers de grands volumes indiquant la viscosité ; par l'abondance indiquant la viscosité et le vent abondant ; et par la disparition lente, indiquant la viscosité et le vent résiduel dans les maladies rénales et chroniques. {cite:canon-ibn-sina-print-v1 p.192}.
