@@ -23,9 +23,8 @@ wings: [people]
 relations:
   - { type: lived_in, target: place/baghdad, note: "Place association from the person's nisba/name ⁦(البغدادي)⁩; denotes association, not proven residence.", sources: [source/tabaqat-fuqaha-abbas-1981], confidence: low }
   - { type: student_of, target: person/al-shafii, role: "من أصحاب الشافعي البغداديين ⁦(PDF ص53)⁩", sources: [source/tabaqat-fuqaha-abbas-1981] }
-  - {note: 'From text: درّس فيه الشيرازي', sources: [source/tabaqat-shafiiyya-subki], target: place/shiraz, type: lived_in}
 external_ids: { wikidata: "Q22685179" }
-sources: [source/tabaqat-fuqaha-abbas-1981, source/tabaqat-shafiiyya-subki]
+sources: [source/tabaqat-fuqaha-abbas-1981, source/tabaqat-shafiiyya-subki, source/wafayat-ayan, source/al-aalam]
 provenance:
   layer: "own-research"
   source: "طبقات الفقهاء ⁦(تحقيق إحسان عباس)⁩ PDF ص48–53"

@@ -17,10 +17,11 @@ provenance:
   generated_by: "Devin (SWE-2 Medium)"
   model: "SWE-2 Medium"
   run: prose-fill-persons-batch34
-sources: [source/muruj-al-dhahab, source/bakr-umayyad-state-1134715]
+sources: [source/muruj-al-dhahab, source/bakr-umayyad-state-1134715, source/al-aalam]
 status:
   review: published
   completeness: 3
 died: { edtf: "686", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Tabari (Tarikh 5/663; killed battle of Khazir 67 AH)" }
 relations:
   - { type: traveled_to, target: place/mecca, note: "Led the Syrian army to Mecca, besieged Ibn al-Zubayr in the sanctuary and bombarded the Ka'ba in 64.", sources: [source/muruj-al-dhahab, source/bakr-umayyad-state-1134715], confidence: medium }
+  - { type: died_in, target: place/mosul, note: "al-Zirikli, al-A'lam, vol. 2 p. 262: killed with Ibn Ziyad near Mosul.", sources: [source/al-aalam], confidence: medium }

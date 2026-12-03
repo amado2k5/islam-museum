@@ -10,6 +10,10 @@ summary:
   tr: "El-Mes'udi'nin kayıp ve olay sayısı için güvendiği Akhbariler arasında, el-Şerqi ibn el-Katemi ve Ebu Mikhnaf ile birlikte, Siffin'in her iki taraftan ölenlerinin yetmiş bin, kırk beş bin el-Şam halkından ve yirmi beş bin Irak'tan olduğunu, bunların yirmi beşinin Badr'da olduğunu kabul etmiştir. Kanna'da Muhammed ibn Talhah'ın Ebu el-Qasim olarak bilindiği anlatılır; bu da el-Vaqidi'den farklı olarak {cite:muruj-al-dhahab p. 659,684} (alıntı:muruj-al-dhahab, s. 659,684} olarak bilinir. Al-Bahlul ibn al-Abbas, Yazid al-Raqashi Asmar al-Saffah'dan el-Tanukhi ve kabileleri hicveden köle kızın hikayesini anlatmıştır {cite:muruj-al-dhahab p. 257-261}. 206 Hicri yılında öldü ve soyundan bahsedildi; bu yüzden 'Adiya'nın Banu Tha'al'a atfedilmesi durumunda 'dal'ın 'ayn'dan önce geleceği söylenir. {cite:muruj-al-dhahab p. 426}. Babası, Osman tarafından Banu Udhra'ya inanan biri olarak gönderildiğini, Urwah ibn Hizam'ı Manhash'ın evinde genç bir adam olarak şarkı söylerken bulduğunu ve annesi yaşlıyken ondan önce öldüğünü anlattı {cite:muruj-al-dhahab p. 539-540} ve İshaq al-Mawsili şöyle demiştir: Üçünü gördüğünde, üçünün eridiğini görürsün: el-Heysem bin 'Adi, Hisham el-Kalbi'yi gördüğünde, Aleviye bir mkharaq gördüğünde ve Ebu Nuwas Ebu el-Atahiyah'ı gördüğünde {cite:fihrist-ibn-al-nadim p. 301}"
   id: "Di antara Akhbaris yang diandalkan oleh al-Mas'udi untuk jumlah korban dan insiden, ia sepakat, bersama al-Sharqi ibn al-Qatami dan Abu Mikhnaf, bahwa korban tewas Siffin dari kedua belah pihak adalah tujuh puluh ribu, empat puluh lima ribu dari penduduk al-Sham, dan dua puluh lima ribu dari Irak, termasuk dua puluh lima di Badr. Diceritakan dalam Kanna bahwa Muhammad ibn Talhah dikenal sebagai Abu al-Qasim, berbeda dengan al-Waqidi {cite:muruj-al-dhahab p. 659,684}. Al-Bahlul ibn al-Abbas menceritakan darinya dari Yazid al-Raqashi Asmar al-Saffah, kisah al-Tanukhi, dan budak perempuan yang menyindir suku-suku {cite:muruj-al-dhahab hlm. 257-261}. Ia meninggal pada tahun 206 H, dan garis keturunannya diisyaratkan, sehingga dikatakan bahwa jika 'Adiya dikaitkan dengan Banu Tha'al, 'dal' akan mendahului 'ayn. {cite:muruj-al-dhahab p. 426}. Ia menceritakan dari ayahnya bahwa Uthman mengirimnya sebagai orang yang beriman kepada Banu Udhra, dan ia menemukan Urwah ibn Hizam seorang pemuda di rumah Manhash sedang bernyanyi, dan ia meninggal sebelum Urwah ibn Hizam saat ibunya sudah tua {cite:muruj-al-dhahab p. 539-540}, dan Ishaq al-Mawsili berkata: Ketika kau melihat tiga, kau melihat tiga meleleh: ketika al-Haytham ibn 'Adi melihat Hisham al-Kalbi, dan Alawiyah ketika ia melihat mkharaq, dan Abu Nuwas ketika ia melihat Abu al-Atahiyah {cite:fihrist-ibn-al-nadim hlm. 301}"
 gender: male
+names:
+  - { kind: kunya, lang: ar, value: "أبو عبد الرحمن" }
+  - { kind: nisba, lang: ar, value: "الطائي" }
+  - { kind: nisba, lang: ar, value: "الكوفي" }
 wings: [people]
 provenance:
   layer: own-research
@@ -17,7 +21,7 @@ provenance:
   generated_by: "Devin (SWE-2 Medium)"
   model: "SWE-2 Medium"
   run: prose-fill-persons-batch34
-sources: [source/muruj-al-dhahab, source/fihrist-ibn-al-nadim]
+sources: [source/muruj-al-dhahab, source/fihrist-ibn-al-nadim, source/shadharat-dhahab]
 external_ids: { wikidata: "Q27546923" }
 status:
   review: published
@@ -25,4 +29,4 @@ status:
 born: { edtf: "747", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: EI2 ('al-Haytham b. Adi' / S. Leder; 130–207 AH) Confirmed on 13 November 2026 against Wikidata Q27546923 (P569, a statement with a reference), item revision 2563762536.", sources: [source/wikidata] }
 died: { edtf: "822", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: EI2 ('al-Haytham b. Adi' / S. Leder; 130–207 AH) Confirmed on 13 November 2026 against Wikidata Q27546923 (P570, a statement with a reference), item revision 2563762536.", sources: [source/wikidata] }
 relations:
-  - { type: lived_in, target: place/mosul, note: "Place association from the person's nisba/name ⁦(الموصلي)⁩; denotes association, not proven residence.", sources: [source/muruj-al-dhahab, source/fihrist-ibn-al-nadim], confidence: low }
+  - { type: lived_in, target: place/kufa, note: "Ibn al-Imad, Shadharat al-Dhahab, vol. 3 p. 39: al-Ta'i al-Kufi; replaces a Mosul edge made from the nisba of Ishaq al-Mawsili, another man named in al-Fihrist.", sources: [source/shadharat-dhahab], confidence: medium }

@@ -1,14 +1,17 @@
 ---
 id: person/al-husayn-ibn-numayr
 lang: ar
-source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/al-husayn-ibn-numayr.md}
+source_lang: ar
+translators: []
+provenance: { generated_by: "Claude Code subagent (prose-gaps verifier)", model: claude-sonnet-5-5, run: prose-gaps-vast-43, source: "al-Zirikli, al-A'lam, vol. 2 p. 262; al-Mas'udi, Muruj al-Dhahab" }
 ---
-## نظرة عامة
-الحسين بن نمير، قائد سوري عينه مصحف بن عقبة على جيش الشعب السوري بعد وفاته في قديد. {cite:muruj-al-dhahab p.69}
+## موجز
+الحصين بن نمير، قائد شامي استخلفه مسرف بن عقبة على جيش أهل الشام عند موته بقديد. {cite:muruj-al-dhahab p.69}
 
 ## حصار مكة
-يروي المسعودي أنه سار إلى مكة وحاصرها، وأقام منجنيقات ومنجنيلات عليها وعلى المسجد الحرام من الجبال والممرات. دمرت الكعبة واحترق مبناها في الثالث من ربيع الأوول 64 ه، قبل أحد عشر يوما من وفاة يزيد ه. {cite:muruj-al-dhahab p.69}
+يروي المسعودي أنه سار إلى مكة وأحاط بها، ونصب المجانيق والعرادات عليها وعلى المسجد من الجبال والفجاج، فانهدمت الكعبة واحترقت البنية لثلاث خلون من ربيع الأول سنة 64هـ، قبل وفاة يزيد بأحد عشر يوماً. {cite:muruj-al-dhahab p.69}
 
-تتضمن قائمة المصادر في هذه الصفحة أيضا كتابا عن الدولة الأموية، لكن البيانات لا توضح ما تم أخذه منها. هذا يحتاج إلى مصدر إضافي.
+وفي قائمة مصادر هذا السجل كتاب عن الدولة الأموية، لكن البيانات لا تبين ما أُخذ منه، وهذا يحتاج إلى مصدر إضافي.
+
+## عند الزركلي
+يذكر الزركلي الحصين بن نمير بن نائل، أبا عبد الرحمن الكندي ثم السكوني، ويطبع وفاته سنة 67هـ ⁦(686م)⁩، ويصفه بأنه قائد من القساة الأشداء المقدمين في العصر الأموي، من أهل حمص. ويقول إنه هو الذي حاصر عبد الله بن الزبير بمكة ورمى الكعبة بالمنجنيق، وإنه كان في آخر أمره على ميمنة عبيد الله بن زياد في حربه مع إبراهيم بن الأشتر، فقتل مع ابن زياد على مقربة من الموصل. {cite:al-aalam vol. 2 p. 262}
