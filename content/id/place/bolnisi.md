@@ -2,11 +2,11 @@
 id: place/bolnisi
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/place/bolnisi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/place/bolnisi.md}
 ---
-## Ringkasan
-Polynesian terletak di Georgia. Bahasa ini tidak muncul dalam Kamus Tanah Yaqut dalam dua volume bacaan, maupun dalam katalog Institut Arkeologi Jerman, sehingga halaman ini hanya didasarkan pada apa yang tercatat dalam katalog Pliades.
+## Ikhtisar
+Polynesi adalah sebuah tempat di Georgia. Tidak ada entri di dua volume Reading Complex of Countries untuk museum ini, maupun di iDAI.gazetteer, sehingga halaman ini hanya mengandalkan apa yang tercatat dalam peta Pleiades.
 
 ## Dalam Indeks Pliades
-Katalog terbuka Pleiades tentang situs dunia kuno mencantumkan situs ini sebagai 'Bolnisi' dan nomor 863760, mengklasifikasikannya sebagai situs arkeologi dengan aktivitas terdokumentasi dari tahun 300 M hingga 1999 M, dan memberinya satu nama Inggris, 'Bolnisi,' yang berasal dari sekitar tahun 1900 M hingga 1999 M. Situs ini disebutkan sebagai situs kuno yang disebutkan dalam Barrington Atlas, peta 88, persegi C3. Indeks menandainya dengan prasasti dan simbol kuil. {cite:pleiades 863760}
+Buku Pleiades, referensi terbuka untuk situs kuno, mencantumkan tempat ini dengan judul 'Polnesi' (nomor Pleiades 863760), diklasifikasikan sebagai monumen, dengan aktivitas terdokumentasi dari tahun 300 M hingga 1999 M. Satu nama, 'Polnessy' dalam bahasa Inggris, tercatat, didokumentasikan dari sekitar tahun 1900 M hingga 1999 M. Deskripsinya hanya menyatakan bahwa ini adalah situs kuno yang disebutkan dalam Atlas Barrington, peta 88, kotak grid C3, dan menandai tempat ini dengan prasasti dan kuil. {cite:pleiades 863760}

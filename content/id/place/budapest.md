@@ -2,11 +2,11 @@
 id: place/budapest
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/place/budapest.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/place/budapest.md}
 ---
-## Ringkasan
-Budapest adalah ibu kota dan kota terbesar di Hungaria. Tempat ini tidak ditemukan dalam dua bagian sastra Kamus Negara Yaqut, sehingga halaman ini hanya didasarkan pada apa yang tercatat dalam katalog Jerman.
+## Ikhtisar
+Budapest adalah ibu kota dan kota terbesar di Hungaria. Halaman ini tidak tercantum dalam volume Kompleks Negara-negara Liaquat yang dibaca museum ini, sehingga halaman ini hanya mengandalkan apa yang tercatat dalam catatan Jerman.
 
 ## Dalam katalog Institut Arkeologi Jerman
-Katalog Institut Arkeologi Jerman mencatat situs ini sebagai tempat dengan nomor 2061547 dan nama utamanya adalah "Budapest," dan ayahnya dalam urutan tersebut mencatatnya sebagai "Ostungarn." Katalog tersebut mencantumkan nama-nama tersebut dalam bahasa Inggris, Jerman, Latin sebagai "Aquincum," dan Yunani, serta dalam bahasa Arab sebagai "Budapest," menghubungkannya dengan pengenal geomes 3054643, pengenal Arachne untuk situs 474, dan catatan Perpustakaan Nasional Jerman 4008684-7. {cite:idai-gazetteer 2061547}
+iDAI.gazetteer dari Institut Arkeologi Jerman mencantumkan tempat ini dengan nomor 2061547 sebagai tempat berpenduduk, dengan nama pilihan 'Budapest.' Nama induk dalam hierarki adalah register bernama 'Ostungarn.' Register ini mencatat nama-nama dalam bahasa Inggris, Jerman, Latin ('Aquincum'), dan Yunani, serta dalam bahasa Arab sebagai 'Budapest', menghubungkan tempat ini dengan nomor geom 3054643, pengenal tempat di Arakny 474, dan catatan Perpustakaan Nasional Jerman 4008684-7. {cite:idai-gazetteer 2061547}

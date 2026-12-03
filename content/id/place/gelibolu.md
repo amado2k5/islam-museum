@@ -2,11 +2,11 @@
 id: place/gelibolu
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/place/gelibolu.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/place/gelibolu.md}
 ---
-## Ringkasan
-Klipula, yang juga dikenal sebagai Gallibolu atau Gelibolu dalam bahasa Turki, adalah situs yang dihuni menurut katalog Institut Arkeologi Jerman. {cite:idai-gazetteer 2102584}
+## نظرة عامة
+جيليبولو، المعروفة بالإنجليزية باسم جاليبولي، هي مكان مأهول بالسكان وفقا لموقع iDAI.gazetteer. {cite:idai-gazetteer 2102584}
 
 ## Dalam katalog Institut Arkeologi Jerman
-Katalog Institut Arkeologi Jerman mencantumkan situs ini dengan nomor 2102584 di bawah nama pilihannya, "Gallipoli," yang mengklasifikasikannya sebagai situs berpenduduk, dengan asal tertinggi dalam urutan ini adalah "Çanakkale (Vilâyeti)," sebuah unit administratif. Di antara nama-nama yang tercatat adalah "Gelibolu" dalam bahasa Turki, "Callipolis" dalam bahasa Latin, dan "Καλλίπολις" dalam bahasa Yunani. Situs ini terkait dengan nomor 501450 dalam katalog Pleiades dan nomor 746983 dalam Geomes. {cite:idai-gazetteer 2102584}
+يدرج iDAI.gazetteer في المعهد الألماني للآثار هذا المكان تحت رقم 2102584 مع الاسم المفضل «جاليبولي»، ويصنف كمكان مأهول؛ أما الاسم الرئيسي في التسلسل الهرمي فهو «تشاناكالي ⁦(فيلايتي)⁩»، وهي وحدة إدارية. ومن بين الأسماء التي يسجلها «جليبولو» ⁦(بالتركية)⁩، «كاليبوليس» ⁦(باللاتينية)⁩، و«Καλλίπολις» ⁦(باليونانية)⁩. يربط المكان برقم الثريا رقم 501450 واسم جيو نام رقم 746983. {cite:idai-gazetteer 2102584}

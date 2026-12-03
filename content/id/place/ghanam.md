@@ -2,8 +2,21 @@
 id: place/ghanam
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/place/ghanam.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/place/ghanam.md}
 ---
-## Ringkasan
-Pulau Domba adalah sebuah pulau besar di laut barat, diikuti oleh banyak pulau kecil. Al-Idrisi menyebutkan bahwa orang-orang yang tertipu yang berkunjung mengetahuinya, dan bahwa pulau ini menjadi rumah bagi burung yang dimakan oleh hewan laut. {cite:nuzhat-al-mushtaq-2002 p.220}
+
+## الخلاصة
+جزيرة الغنم جزيرة كبيرة في بحر الظلمات غرب لشبونة، فيها غنم لا يحصى عددها صغار لحومها مرة لا تؤكل، تليها جزيرة راقا جزيرة الطيور؛ وفيها عين ماء جارية وشجرة تين بري.
+
+## Lokasi dan latar
+ترد في نزهة المشتاق في وصف جزر بحر الظلمات في المحيط الغربي، على ما بلغه المغررون اللوشيون الذين أبحروا من لشبونة؛ ويليها في الذكر جزيرة راقا ثم جزيرة الشاصلند.
+
+## في النصوص
+يقول الإدريسي: «وفي هذا البحر جزيرة الغنم وهي جزيرة كبيرة والظلمات بها وفيها من الغنم ما لا يحصى عددها وهي صغار ولا يقدر أحد أن يأكل لحومها لمرارتها وقد أخبر بذلك أيضا المغررون منها وتليها جزيرة راقا وهي جزيرة الطيور ويقال إن فيها جنسا من الطير في خلق العقبان حمراء ذوات مخالب تصيد دواب البحر وتأكلها ولا تبرح من هذه الجزيرة» {cite:nuzhat-al-mushtaq-2002 p. 220}.
+وفي خبر المغررين: «فخرجوا إلى جزيرة الغنم وفيها من الغنم ما لا يأخذه عد ولا تحصيل وهي سارحة لا راعي لها ولا ناظر إليها فقصدوا الجزيرة فنزلوا بها فوجدوا بها عين ماء جارية وشجرة تين بري عليها فأخذوا من تلك الغنم فذبحوها فوجدوا لحومها مرة لا يقدر أحد على أكلها فأخذوا من جلودها» {cite:nuzhat-al-mushtaq-2002 p. 548}.
+
+## ملاحظات للمحققين
+- إحداثيات السجل تقريبية في جزائر مضيق هرمز؛ النص يضعها في بحر الظلمات غرب البر دون تحديد قارة، وهو ما يرجّح جزائر أقصى المغرب — يحتاج تحققاً جغرافياً.
+- وصف «الظلمات» في الاسم يشير إلى الظلمة/الظلام الدائمين في أقصى الغرب عند تصورات الإدريسي.

@@ -2,13 +2,13 @@
 id: place/jabal-thawr-madina
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/place/jabal-thawr-madina.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/place/jabal-thawr-madina.md}
 ---
-## Ringkasan
-Gunung Thawr di Madinah adalah sebuah gunung kecil di tanah [[place/medina|Madinah]], berbeda dengan Gunung Thawr di Mekah. Gunung ini disebutkan dalam narasi yang melarang Madinah: "antara 'Ir dan Thawr dilarang,' menandai batas utara [[concept/haram-al-madina|suaka Madinah]]." {cite:samhudi-wafa-al-wafa p.105-106}
+## Ikhtisar
+Gunung Thor di kota adalah sebuah gunung kecil di tanah ini [[place/medina|Kota]], berbeda dengan Gunung Thawr di Mekah. Laporan kesucian kota menyatakan bahwa "apa yang berada di antara Ayr dan Thawr adalah suci," sebagai batas utara dari [[concept/haram-al-madina|Kuil Kota]]. {cite:samhudi-wafa-al-wafa p.105-106}
 
-## Anonimitas nama
-Gunung ini disembunyikan dari beberapa ulama hadis. Al-Samhudi mengutip Mus'ab al-Zubayri yang berkata: "Tidak ada unta atau sapi yang diketahui di Madinah." Abu Ubayd al-Qasim ibn Salam dan al-Hazmi berpendapat bahwa aslinya adalah "dari 'Ayr ke Uhud." Yang lain percaya bahwa ambiguitas nama tersebut tidak menyesatkan para narator. {cite:samhudi-wafa-al-wafa p.105-106}
+## Nama tidak diketahui
+Gunung itu menjadi misteri bagi beberapa pembawa kapal setelahnya. Al-Samhudi menyebutkan bahwa Mus'ab al-Zubayri berkata: "Baik keledai maupun banteng tidak diketahui di Madinah." Abu Ubaid al-Qasim ibn Salam dan al-Hazmi menganggap pembacaan aslinya adalah "dari Ayr ke Uhud." Yang lain percaya bahwa ambiguitas nama tersebut tidak menimbulkan keraguan tentang pemancar. {cite:samhudi-wafa-al-wafa p.105-106}
 
-Kecuali disebutkan di sini: lokasi spesifik gunung saat ini. Butuh sumber tambahan.
+Yang tidak dibahas di sini: lokasi pasti gunung saat ini. Sumber tambahan diperlukan.

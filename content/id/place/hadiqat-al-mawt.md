@@ -2,13 +2,13 @@
 id: place/hadiqat-al-mawt
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/place/hadiqat-al-mawt.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/place/hadiqat-al-mawt.md}
 ---
-## Ringkasan
-Taman Maut adalah sebuah kebun buah di Al-Yamama yang disebut 'Ibad.' Para musyrik mencari perlindungan di sana pada hari Pertempuran Al-Yamamah tahun 12 H, dan Musaylimah tewas di sana. Taman itu disebut Taman Maut karena banyaknya orang yang terbunuh di sana. Dia berasal dari [[place/al-yamama|Al-Yamama]]. {cite:futuh-buldan-maarif-1407 p.121}
+## نظرة عامة
+كانت جنة الموت بستان في اليمامة يدعى آباد. لجأ إليها المشركون الآلهة في يوم معركة اليمامة عام 12 ه، وقتلت مسيلمة فيها. ثم سميت بجنة الموت بسبب عدد القتلى فيها. تنتمي إلى [[place/al-yamama|اليمامة]]. {cite:futuh-buldan-maarif-1407 p.121}
 
-## Setelah insiden
-Al-Baladhuri menyebutkan bahwa Ishaq ibn Abi Khumaysa, mantan Qays, membangun masjid jamaah di sana pada masa al-Ma'mun. {cite:futuh-buldan-maarif-1407 p.127}
+## بعد المعركة
+تذكر البلذوري أن إسحاق بن أبي خميسة، أحد عميلات قيس، بنى فيه مسجدا جماعيا في أيام المأمون. {cite:futuh-buldan-maarif-1407 p.127}
 
-Di antara benteng-benteng Al-Yamama, yang ia sebut Qasr Al-Ward, dikaitkan dengan Al-Ward bin Samin bin Ubaid Al-Hanafi, dan benteng Mu'taq, yang dinamai berdasarkan pertahanannya. Di antara mata airnya adalah Al-Riyah. {cite:futuh-buldan-maarif-1407}
+من بين حصون اليمامة الحصون التي يسميها قصر الوردة، المنسوبة إلى الورد بن سمين بن عبيد الحنفي، وحصن معتق الذي سمي بهذا الاسم بسبب قوتها. من بين ينابيعها الرياعة. {cite:futuh-buldan-maarif-1407}

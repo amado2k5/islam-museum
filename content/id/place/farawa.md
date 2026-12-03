@@ -2,8 +2,23 @@
 id: place/farawa
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/place/farawa.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/place/farawa.md}
 ---
-## Ringkasan
-Farawa adalah kota yang beradab, namun wibawanya tidak sebanding dengan kota lain. Ini adalah pelabuhan Khorasan di jantung Mafaza, dan memiliki air dari mata air yang jauh di dalam negeri. {cite:nuzhat-al-mushtaq-2002 p.693}
+
+## الخلاصة
+فراوه مدينة متحضرة لكنها قليلة التجارات والصنائع بقدر الكفاية، وهي رباط لخراسان في نحر المفازة التي تلي الغزية اثنتي عشرة مرحلة، يشرب أهلها من ماء عين في جوف البلد وتسقى مباقلهم من فضل مائها.
+
+## Lokasi dan latar
+ترد في نزهة المشتاق في القسم الخاص ببلاد خراسان، ضمن مدن نيسابور وما يليها، وتذكر أيضاً في فصل وصف بلاد الغور وما يطيف به مما يلي هراة والجوزجان، ضمن بلاد خصيبة أهلها مسلمون.
+
+## في النصوص
+يقول الإدريسي: «وأيضا فإن مدينة فراوه مدينة متحضرة لكنها قليلة التجارات والصنائع بها قدر الكفاية وهي رباط لخراسان في نحر المفازة التي تلي الغزية اثنتا عشرة مرحلة في مفاوز لا أنيس بها ولا تتصل بها عمارة ولا قرية لأهلها وشربهم من ماء عين في جوف البلد وجميع مباقلهم هو على فاضل هذا الماء وليست بكثيرة» {cite:nuzhat-al-mushtaq-2002 p. 693}.
+ومن مدينة فراوه غرباً إلى تستيح أربع مراحل، وهي مدينة صغيرة ذات سور حصين وأسواق مقدرة على شفير المفازة التي بين جرجان وفراوه {cite:nuzhat-al-mushtaq-2002 p. 693}.
+ومن نيسا إلى فراوه أربع مراحل {cite:nuzhat-al-mushtaq-2002 p. 691}.
+وفي وصف بلاد الغور: «يطيف بالغور مما يلي هراة والجوزجان بلد فراوة وبلد داؤود بن العباس ورباط كروان وغرجستان وهذه كلها بلاد خصيبة وأهلها مسلمون» {cite:nuzhat-al-mushtaq-2002 p. 468}.
+
+## ملاحظات للمحققين
+- ورد الاسم في المسح «فراوه» في موضعيه و«فراوة» في الفهرس والخلاصة؛ وهي صفة واحدة.
+- إحداثيات السجل في إقليم بلخان التركماني تتفق مع موضع «رباط لخراسان في نحر المفازة».
