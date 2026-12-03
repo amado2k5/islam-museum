@@ -2,27 +2,28 @@
 id: person/mohamed-ould-ghazouani
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/mohamed-ould-ghazouani.md}
 ---
 
-# Mohamed Ould Ghazouani
+# Mohamed Ould El Ghazouani
 
-Mohamed Ould Ghazouani (born 1956) is a Mauritanian general and politician who has been president of Mauritania since 1 August 2019, succeeding Mohamed Ould Abdel Aziz, of whom he had long been a close associate.{cite:source/wikipedia-mohamed-ould-ghazouani-en}{cite:source/wikipedia-mohamed-ould-ghazouani-fr}
+Mohamed Ould El Ghazouani (lahir 1956) adalah seorang perwira militer dan politisi Mauritania, Presiden Mauritania sejak 1 Agustus 2019, menggantikan Mohamed Ould Abdel Aziz, yang telah lama menjadi salah satu rekan terdekatnya.{cite:source/wikipedia-mohamed-ould-ghazouani-ar}{cite:source/wikipedia-mohamed-ould-ghazouani-fr}
 
-## From the army to the presidency
+## Dari Angkatan Darat ke Kepresidenan
 
-Ghazouani spent a decade as chief of staff of the armed forces — the longest tenure in that post — before becoming minister of defence in October 2018, and he won the presidential election of 22 June 2019 in the first round with about 52 per cent of the vote.{cite:source/wikipedia-mohamed-ould-ghazouani-fr} The transfer of power that August was the first in Mauritania's history between two elected presidents. He was re-elected on 29 June 2024 with about 56 per cent, and he chaired the African Union from February 2024 to February 2025.{cite:source/wikipedia-mohamed-ould-ghazouani-fr} His presidency has overseen the prosecution of his predecessor, a period of relative stability in a coup-prone region, and the start of offshore gas production.{cite:source/wikipedia-mohamed-ould-ghazouani-en}
+Ghazouani menghabiskan satu dekade penuh sebagai Panglima Tertinggi Angkatan Bersenjata — yang terlama menjabat — sebelum menjadi Menteri Pertahanan pada Oktober 2018, kemudian memenangkan pemilihan presiden pada 22 Juni 2019 di putaran pertama, dengan sekitar 52 persen suara.{cite:source/wikipedia-mohamed-ould-ghazouani-fr} Penyerahan kekuasaan pada Agustus tahun itu merupakan yang pertama dalam sejarah Mauritania antara dua presiden terpilih. Ia terpilih kembali pada 29 Juni 2024 dengan sekitar 56 persen suara, dan memimpin Uni Afrika dari Februari 2024 hingga Februari 2025.{cite:source/wikipedia-mohamed-ould-ghazouani-fr} Kepresidenannya menyaksikan persidangan pendahulunya, periode stabilitas relatif di wilayah yang rawan kudeta, dan dimulainya produksi gas lepas pantai.{cite:source/wikipedia-mohamed-ould-ghazouani-en}
 
-## A note on the record
+## Catatan tentang rekaman
 
-Ghazouani was born on 31 December 1956 at Boumdeid, in the Assaba region, according to the French and Arabic articles and Wikidata; the English article gives 4 December instead, and this record follows the majority date while keeping the variant.{cite:source/wikipedia-mohamed-ould-ghazouani-en}{cite:source/wikidata-mohamed-ould-ghazouani}
+Ghazouani lahir pada 31 Desember 1956 di Boumedeid, provinsi Asaba, menurut artikel Prancis, Arab, dan Wikidata; artikel berbahasa Inggris menyebutkan 4 Desember, dan catatan ini mengikuti tanggal mayoritas sambil mempertahankan versi lainnya.{cite:source/wikipedia-mohamed-ould-ghazouani-en}{cite:source/wikidata-mohamed-ould-ghazouani}
 
-On faith, the museum records a school or affiliation only where two independent sources name it in text, and his file shows why. The French article — citing La Libre and L'Opinion — says that he defines himself as a Muslim attached to the values of Islam and to the Maliki rite, and the Arabic article carries the same passage on the same citations; an article and its mirror are one family, so the Maliki reading stands one attestation short and is preserved here rather than recorded.{cite:source/wikipedia-mohamed-ould-ghazouani-fr}{cite:source/wikipedia-mohamed-ould-ghazouani-ar} What the English text adds — a well-known Berber-Sufi family, a father who was a spiritual leader of the maraboutic Ideiboussat tribe, a memorised Quran — is family background and practice, which never count; Wikidata's single religion value is Sufism, and the English and Urdu articles file him among Mauritanian Sufis.{cite:source/wikipedia-mohamed-ould-ghazouani-en}{cite:source/wikidata-mohamed-ould-ghazouani} His faith is therefore entered as unknown, with both readings preserved in the record.
+Adapun agama, museum tidak masuk ke dalam sekte atau afiliasi kecuali jika disebut oleh dua sumber independen dalam teks, dan berkasnya menjelaskan alasannya. Artikel Prancis — mengutip surat kabar L'Éliberte dan Le Pinon — menyatakan bahwa ia "mendefinisikan dirinya sebagai Muslim yang mematuhi nilai-nilai Islam dan ritual Maliki," dan artikel Arab memuat teks yang sama dengan sumber yang sama; artikel dan cerminnya adalah satu keluarga sumber, sehingga bacaan Maliki berdiri di jarak dari satu kesaksian dan disimpan di sini serta tidak termasuk.{cite:source/wikipedia-mohamed-ould-ghazouani-fr}{cite:source/wikipedia-mohamed-ould-ghazouani-ar} Apa yang ditambahkan oleh artikel berbahasa Inggris — sebuah keluarga Sufi Berber yang terkenal, seorang ayah yang merupakan pemimpin spiritual suku Almoravid Edipusat, dan menghafal Al-Qur'an — adalah latar belakang keluarga dan praktik yang tidak pernah dihitung; satu-satunya nilai agama di Wikidata adalah Sufisme, dan artikel dalam bahasa Inggris serta Urdu mengklasifikasikannya dalam Sufisme Mauritania.{cite:source/wikipedia-mohamed-ould-ghazouani-en}{cite:source/wikidata-mohamed-ould-ghazouani} Oleh karena itu, ia mencatat agamanya sebagai "tidak dikenal," sambil menyimpan kedua bacaan tersebut dalam catatan.
 
 ## Sources
 
-- {cite:source/wikipedia-mohamed-ould-ghazouani-en}
 - {cite:source/wikipedia-mohamed-ould-ghazouani-ar}
+- {cite:source/wikipedia-mohamed-ould-ghazouani-en}
 - {cite:source/wikipedia-mohamed-ould-ghazouani-ur}
 - {cite:source/wikipedia-mohamed-ould-ghazouani-fr}
 - {cite:source/wikidata-mohamed-ould-ghazouani}

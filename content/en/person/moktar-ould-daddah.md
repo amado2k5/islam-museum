@@ -2,29 +2,30 @@
 id: person/moktar-ould-daddah
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/moktar-ould-daddah.md}
 ---
 
-# Moktar Ould Daddah
+# Mokhtar Ould Daddah
 
-Moktar Ould Daddah (25 December 1924 – 14 October 2003) was a Mauritanian politician who served as the country's first prime minister (1957–1961) and its first president (1960–1978), leading Mauritania to independence from France. {cite:wikipedia-moktar-ould-daddah-en} {cite:wikidata-moktar-ould-daddah}
+Mokhtar Ould Daddah (25 Desember 1924 – 14 Oktober 2003) adalah seorang politikus Mauritania yang menjabat sebagai Perdana Menteri pertama negara (1957–1961) dan presiden pertamanya (1960–1978), serta memimpin Mauritania menuju kemerdekaan dari Prancis. {cite:wikipedia-moktar-ould-daddah-en} {cite:wikidata-moktar-ould-daddah}
 
-## Formation
+## Kehidupan Awal dan Pelatihan
 
-Daddah was born at Boutilimit into an important marabout family of the Ouled Birri tribe, attended elite Islamic academies, and worked for the French colonial administration as a translator. {cite:wikipedia-moktar-ould-daddah-en} As a law student in Paris he graduated as the first Mauritanian to hold a university degree, and he was admitted to the bar at Dakar in 1955. {cite:wikipedia-moktar-ould-daddah-en}
+Dada lahir di Boutilimit dalam keluarga Almoravid terkemuka dari suku Ouled Berri, bersekolah di akademi Islam elit, dan bekerja sebagai penerjemah untuk administrasi kolonial Prancis. {cite:wikipedia-moktar-ould-daddah-en} Ketika ia belajar hukum di Paris, ia lulus, menjadi orang Mauritania pertama yang meraih gelar universitas, dan diterima di Asosiasi Pengacara Dakar pada tahun 1955. {cite:wikipedia-moktar-ould-daddah-en}
 
-## First president
+## Presiden Pertama
 
-Named acting president of the new Islamic Republic at independence on 28 November 1960 and confirmed in the first post-independence election of August 1961, Daddah established an authoritarian one-party state under his Mauritanian People's Party and followed a policy of "Islamic socialism" with many nationalisations. {cite:wikipedia-moktar-ould-daddah-en} His 1975 charter called for Mauritania to become an Islamic, nationalist, centralist and socialist democracy, and his presidency was consumed by the Western Sahara war after Mauritania joined Morocco in dividing the territory. {cite:wikipedia-moktar-ould-daddah-en}
+Daddah diangkat sebagai presiden sementara Republik Islam baru setelah kemerdekaan pada 28 November 1960, dan dikukuhkan dalam posisinya dalam pemilihan pasca-kemerdekaan pertama pada Agustus 1961. Ia mendirikan negara otokratis satu partai dengan partainya, Partai Rakyat Mauritania, dan menjalankan kebijakan 'sosialis Islam' dengan banyak nasionalisasi. {cite:wikipedia-moktar-ould-daddah-en} Pada tahun 1975, piagamnya menyerukan Mauritania untuk menjadi demokrasi Islam, nasionalis, sentral, sosialis, dan kepresidenannya terpengaruh oleh Perang Sahara Barat setelah Mauritania bergabung dengan Maroko dalam membagi kawasan. {cite:wikipedia-moktar-ould-daddah-en}
 
-## Overthrow, exile and death
+## Penggulingan, Pengasingan, dan Kematian
 
-A military coup deposed Daddah on 10 July 1978. {cite:wikipedia-moktar-ould-daddah-en} After a period of imprisonment he was allowed to go into exile in France in August 1979, where he organised the Alliance for a Democratic Mauritania in 1980; from 1985 he lived with his family at Nice. {cite:wikipedia-moktar-ould-daddah-en} He was allowed to return to Mauritania on 17 July 2001, and he died in Paris on 14 October 2003. {cite:wikipedia-moktar-ould-daddah-en} {cite:wikidata-moktar-ould-daddah}
+Kudeta militer menggulingkan Dadaw pada 10 Juli 1978. {cite:wikipedia-moktar-ould-daddah-en} Setelah masa penahanan, ia diizinkan untuk mengasingkan diri ke Prancis pada Agustus 1979, di mana ia mendirikan Aliansi untuk Mauritania Demokratik pada tahun 1980, dan sejak 1985 ia tinggal bersama keluarganya di Nice. {cite:wikipedia-moktar-ould-daddah-en} Ia diizinkan kembali ke Mauritania pada 17 Juli 2001, dan meninggal di Paris pada 14 Oktober 2003. {cite:wikipedia-moktar-ould-daddah-en} {cite:wikidata-moktar-ould-daddah}
 
-## A note on the record
+## Catatan dalam catatan
 
-The Arabic article's infobox names Daddah's religion "Sunni Muslim", the French article's infobox names Islam, and Wikidata carries Sunni Islam as a single value; no article text attests a school for him personally — the English text gives his marabout family and his Islamic schooling, which are background and formation — so the museum records his faith as unknown and preserves the Sunni reading in the data file. {cite:wikipedia-moktar-ould-daddah-ar} {cite:wikipedia-moktar-ould-daddah-fr} {cite:wikidata-moktar-ould-daddah} The French article's lead gives his death on 15 October 2003, one day later than the English and Arabic articles and Wikidata; the variant is recorded in the data file. {cite:wikipedia-moktar-ould-daddah-fr}
+Kotak info artikel Arab menyebut agama leluhurnya sebagai "Muslim Sunni," sementara kotak artikel Prancis menyebutnya Islam, dan wikidata "Islam Sunni" memiliki nilai yang sama; tidak ada teks yang secara pribadi membuktikan doktrinnya — artikel bahasa Inggris hanya menampilkan keluarga Almoravid dan studi Islam, yang merupakan asal dan asal — sehingga museum mencatat agamanya sebagai tidak diketahui dan menyimpan bacaan Sunni dalam file data. {cite:wikipedia-moktar-ould-daddah-ar} {cite:wikipedia-moktar-ould-daddah-fr} {cite:wikidata-moktar-ould-daddah} Pengantar artikel Prancis ini meninggalkannya pada 15 Oktober 2003, satu hari setelah artikel berbahasa Inggris, Arab, dan Wikidata; perbedaannya tercatat dalam file data. {cite:wikipedia-moktar-ould-daddah-fr}
 
-## Sources
+## Referensi
 
-- The defined source entities cited above, recorded in `data/source/`.
+- Entitas sumber yang disebutkan di atas, terdaftar di `data/source/`.

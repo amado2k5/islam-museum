@@ -2,12 +2,12 @@
 id: person/masud-ibn-al-harith-al-jahmi
 lang: en
 source_lang: ar
-translators: ["Claude Code, claude-fable-5-2, translation"]
-status: { review: draft }
-provenance: { generated_by: "Claude Code", model: claude-fable-5-2, run: microsd-books-b62, source: "حلية الأولياء ⁦(دار الكتب العلمية 1988)⁩ 10/147" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/masud-ibn-al-harith-al-jahmi.md}
 ---
-## Summary
-Mas'ud ibn al-Harith al-Jahmi was a diligent and well-regarded worshipper. [[person/abu-nuaym-al-asbahani-ahmad|Abu Nu'aym]] gives him a notice in the tenth volume of [[work/hilyat-al-awliya|Hilyat al-Awliya]], printed number 512, sequence 513, on page 147. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/147}
+## Ringkasan
+Mas'ud ibn al-Harith al-Jahmi termasuk di antara para penyembah yang rajin, rajin, dan dihormati. [[person/abu-nuaym-al-asbahani-ahmad|Abu Ya]] Dia memberinya pemberitahuan di volume sepuluh [[work/hilyat-al-awliya|Al-Awliyah Halliyat]], nomor cetak 512, nomor seri 513, pada halaman 147. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/147}
 
-## A dream
-Sulayman ibn Musa relates from a man who saw Mas'ud ibn al-Harith, the brother of Khalid, in a dream, and asked him: what has your Lord done with you? He said: He brought me near and drew me close, and said to me: O Mas'ud, long did you wander the roads of the world, and I am content with you. Some names in the chain are unclear in the scan and are not given here. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/147}
+## Mimpi
+Sulayman ibn Musa menceritakan seorang pria yang melihat Mas'ud ibn al-Harith, saudara Khalid, dalam mimpi dan bertanya kepadanya: Apa yang telah Tuhanmu lakukan padamu? Dia berkata: Dia membawa aku dan menarikku kepada-Nya, lalu berkata kepadaku: Wahai Mas'ud, selama ini aku bingung di jalan dunia dan aku puas denganmu. Beberapa nama dalam rantai tidak jelas dalam gambar yang jelas dan tidak disebutkan di sini. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/147}

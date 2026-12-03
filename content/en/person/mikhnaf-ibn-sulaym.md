@@ -2,17 +2,18 @@
 id: person/mikhnaf-ibn-sulaym
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/mikhnaf-ibn-sulaym.md}
 ---
 
-## Summary
-Al-Mikhnaf ibn Sulaym al-Azdi al-Ghamidi, a Companion of the Azd of Kufa and Basra, with a hadith in the four Sunan collections via Abdullah ibn Awn from Amir ibn Abi Ramla: "We were standing with the Messenger of God at Arafat when he said…" — the hadith of the sacrifice and the 'atira {cite:ibn-hajar-isaba p.1381}.
+## Ringkasan
+Al-Mukhnaf ibn Sulaym al-Azdi al-Ghamdi, seorang sahabat dari Azd di Kufa dan Basra, memiliki hadits dalam empat kitab Sunnah melalui Abdullah ibn Awn dari 'Amir ibn Abi Ramla darinya: Kami berdiri bersama Rasulullah di Arafat ketika ia berkata tentang korban dan 'Atirah {cite:ibn-hajar-isaba p.1381}.
 
 ## In al-Isaba
-Ibn al-Kalbi places him among the Azd of Kufa and Basra and notes that his descendants include the famous akhbari Abu Mikhnaf Lut ibn Yahya ibn Sa'id ibn Mikhnaf ibn Sulaym {cite:ibn-hajar-isaba p.1381}. Al-Baghawi counts him a Companion whose hadith is in the four Sunan; al-Tirmidhi calls the Arafat hadith gharib, and al-Askari reports that his name was written with a doubled khaf while the ungeminated form was preferred {cite:ibn-hajar-isaba p.1381}.
+Ibn al-Kalbi berkata: Dia berasal dari Azd di Kufa dan Basra, dan dari keturunannya adalah Abu Mikhnaf Lut ibn Yahya ibn Sa'id ibn Mukhnaf ibn Sulaym al-Akhbari, yang terkenal {cite:ibn-hajar-isaba p.1381}. Al-Baghawi berkata bahwa ia adalah sahabat dan haditsnya tercantum dalam kitab-kitab empat Sunan, dan ia menceritakan hadis tentang korban dan 'Atirah yang ia singgah di Arafat. Al-Tirmidhi berkata tentang hal itu: hadis yang aneh {cite:ibn-hajar-isaba p.1381}. Prajurit itu mengatakan bahwa namanya dipegang dengan tegas dan bersikap lunak {cite:ibn-hajar-isaba p.1381}.
 
-## For young visitors
-Al-Mikhnaf ibn Sulaym was a Companion of the Azd who transmitted one well-known hadith about the sacrifice, and is the ancestor of the historian Abu Mikhnaf Lut ibn Yahya.
+## Untuk pengunjung muda
+Al-Mukhnaf ibn Sulaym adalah sahabat dari Al-Azd, yang menceritakan salah satu hadits terkenal tentang pengorbanan tersebut. Ia adalah leluhur dari Akhbari Abu Mukhnaf Lot ibn Yahya yang terkenal, penulis kitab-kitab syahid.
 
-## Research notes
-- Text from the Dar al-Faysaliyya facsimile, p. 1381; the name's vocalisation (Mikhnaf/Makhnaf) follows al-Askari as quoted in the entry itself.
+## Catatan untuk Peneliti
+- Teks ini diambil dari salinan ilustrasi Dar Al-Faisaliah, hlm. 1381; namanya dikoreksi sebagai (Mikhnaf/Mikhnaf) yang dinarasikan dari Al-Askari dalam teks yang sama.

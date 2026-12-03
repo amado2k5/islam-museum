@@ -1,17 +1,17 @@
 ---
 id: person/miharish-ibn-al-majli
 lang: en
-source_lang: es
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-es-en-2026-12-01, source: content/es/person/miharish-ibn-al-majli.md}
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/miharish-ibn-al-majli.md}
 ---
 
 ## Overview
-Miharish ibn al-Majli al-Uqayli, Arab emir of the [[group/banu-uqayl|Banu Uqayl]], lord of the city of Anah on the Euphrates. {cite:muntazam-ibn-al-jawzi p.113}
+Maharish bin Al-Majlis, seorang pangeran Arab [[group/banu-uqayl|Bani Aqil]], penguasa sebuah kota di tepi Sungai Efrat. {cite:muntazam-ibn-al-jawzi p.113}
 
-## Giving refuge to the caliph
-He gave refuge to the Abbasid caliph al-Qa'im bi-Amr Allah for a full year, after al-Basasiri and Qurayish ibn Badran expelled him from Baghdad in the year 450 of the Hijra. {cite:muntazam-ibn-al-jawzi p.113}
+## Memberikan perlindungan kepada Khalifah
+Ia mencari perlindungan kepada Khalifah Abbasiyah al-Qa'im ibn Amr Allah selama satu tahun penuh, setelah diusir dari Baghdad oleh al-Basasiri dan Quraysh ibn Badran pada tahun 450 H. {cite:muntazam-ibn-al-jawzi p.113}
 
-Ibn al-Jawzi describes him as someone of "good character" and says that he himself attended to the caliph until he returned honored after al-Basasiri's death. {cite:muntazam-ibn-al-jawzi p.113} {cite:shadharat-dhahab p.296}
+Ibn al-Jawzi menggambarkannya sebagai sosok yang "berkarakter baik" dan mengatakan bahwa ia sendiri melayani khalifah hingga ia kembali dengan terhormat setelah kematian al-Bassari. {cite:muntazam-ibn-al-jawzi p.113} {cite:shadharat-dhahab p.296}
 
-It was there that al-Qa'im composed his well-known poem on the Hadith. {cite:muntazam-ibn-al-jawzi p.114}
+Di sana, Al-Qa'im menulis puisi terkenalnya tentang hadits. {cite:muntazam-ibn-al-jawzi p.114}

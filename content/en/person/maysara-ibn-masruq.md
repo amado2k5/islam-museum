@@ -2,14 +2,15 @@
 id: person/maysara-ibn-masruq
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/maysara-ibn-masruq.md}
 ---
 
 ## Overview
-Maysara ibn Masruq al-Absi, one of the commanders of the detachments of [[person/abu-ubayda-ibn-al-jarrah|Abu Ubayda]]. Al-Baladhuri says that some counted him as the first to cross the road, that is, [[event/first-crossing-of-darb-baghras|the Darb Baghras]]. {cite:futuh-buldan-maarif-1407 p.224-225}
+Maysara bin Musraq Al-Absi, salah satu pemimpin brigade [[person/abu-ubayda-ibn-al-jarrah|Abu Ubaida]]. Al-Baldhuri mengatakan bahwa beberapa orang menganggapnya sebagai orang pertama yang menyeberang jalan, artinya: [[event/first-crossing-of-darb-baghras|Al-Darb Baghra]]. {cite:futuh-buldan-maarif-1407 p.224-225}
 
-## The detachment
-Abu Ubayda sent him, and he met a band of Romans with Arabized Ghassanids, Tanukh and Iyad, who wanted to join Heraclius. He struck them and killed a great slaughter among them. It is said that he reached Zanda. {cite:futuh-buldan-maarif-1407 p.224-225}
+## Unit
+Abu Ubaydah mengirimnya dan bertemu sekelompok orang Romawi bersama Ghassanid Arab, Tanukh dan Iyad, yang ingin bergabung dengan Heraclius. Ia menyerang mereka dan membunuh mereka dalam pembantaian besar. Konon ia mencapai Zenda. {cite:futuh-buldan-maarif-1407 p.224-225}
 
-## Disagreement among reports
-This view is contradicted by those who make the first to cut the road 'Umayr ibn Sa'd in the affair of Jabala, or Abu Ubayda himself. {cite:futuh-buldan-maarif-1407 p.224-225}
+## Perbedaan antara laporan
+Pandangan ini bertentangan dengan mereka yang menganggap Umair ibn Saad sebagai yang pertama memblokir jalan dalam kasus Jableh, atau Abu Ubaidah sendiri. {cite:futuh-buldan-maarif-1407 p.224-225}

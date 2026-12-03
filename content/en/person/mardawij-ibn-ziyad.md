@@ -2,16 +2,17 @@
 id: person/mardawij-ibn-ziyad
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/mardawij-ibn-ziyad.md}
 ---
 
 ## Overview
-Mardawij ibn Ziyad al-Daylami, leader of the Daylam. His companions entered Isfahan in 322 AH. Among his commanders was Ali ibn Buya, who separated from him and seized Fars. {cite:tarikh-khulafa-minhaj-1434 p.598}
+Marduj ibn Ziyad al-Daylami, pemimpin Daylami. Para sahabatnya memasuki Isfahan pada tahun 322 H. Di antara para komandannya adalah Ali ibn Buya, yang memisahkan diri darinya dan mengambil alih Persia. {cite:tarikh-khulafa-minhaj-1434 p.598}
 
-## His end
-His affair grew great, and people talked that he wanted Baghdad. Al-Suyuti relays from him a saying attributed to him that he would return the kingdom of the Persians and destroy the kingdom of the Arabs. He died in Isfahan in the days of al-Radi. {cite:tarikh-khulafa-minhaj-1434 p.598}
+## Akhir Hidupnya
+Hubungannya semakin erat, dan orang-orang membicarakan keinginannya di Baghdad. Al-Suyuti menceritakan dari dirinya sebuah pepatah yang dikaitkan dengannya bahwa ia akan memulihkan kerajaan Persia dan menghancurkan kerajaan Arab. Ia meninggal di Isfahan pada masa al-Radi. {cite:tarikh-khulafa-minhaj-1434 p.598}
 
-## In al-Mas'udi
-Al-Mas'udi says that Isfar ibn Shiruya sent him to Sallar, lord of al-Tarm, to take the oath of allegiance from him, and they made a pact against Isfar. Then Mardawij seized the army and the treasuries. {cite:muruj-al-dhahab p.723}
+## Di Al-Masoudi
+Al-Mas'udi mengatakan bahwa Isfir ibn Shiruya mengirimnya kepada Salar, penguasa al-Tarim, untuk mengambil sumpah setia darinya, dan mereka membuat perjanjian melawan Isfar. Kemudian Marduj merebut pasukan dan harta benda. {cite:muruj-al-dhahab p.723}
 
-Al-Mas'udi also says that when the people of Hamadhan killed his sister's son, he went out against them and used the sword among them for three days. The figures differ in his account according to whoever says less or more. Then he descended on Isfahan. {cite:muruj-al-dhahab p.723}
+Al-Mas'udi juga mengatakan bahwa ketika penduduk Hamadan membunuh keponakannya, ia memberontak dan menggunakan pedang di antara mereka selama tiga hari. Angka dalam catatannya bervariasi tergantung siapa yang berkata lebih sedikit atau lebih. Ia kemudian menetap di Isfahan. {cite:muruj-al-dhahab p.723}
