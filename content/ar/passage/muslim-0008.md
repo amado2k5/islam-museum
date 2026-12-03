@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 مصدره [[work/sahih-muslim|صحيح مسلم]]. يذكر [[person/jibril|جبريل]]، و[[person/muhammad|محمد]]، و[[person/umar-ibn-al-khattab|عمر بن الخطاب]]، و[[person/abu-hurayra|أبو هريرة]]، و[[concept/islam-din|الإسلام ⁦(الدين)⁩]]، و[[concept/iman|الإيمان]]، و[[concept/ihsan|الإحسان]]. ويُبنى عليه في أبواب [[concept/ihsan|الإحسان]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/sahih-muslim|صحيح مسلم]]، ومرجعه في سجلاته 8. {cite:sahih-muslim 8} ويصنفه سجل المتحف بأنه حديث أو أثر. {cite:sahih-muslim 8} ونصه في سجل المتحف مقروء آليا من نسخة مصورة للكتاب. {cite:sahih-muslim 8}

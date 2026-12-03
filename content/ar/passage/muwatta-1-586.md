@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-01-salat|الموطأ، كتاب الصلاة]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/muhammad|محمد]]، و[[person/anas-ibn-malik|أنس بن مالك]]، و[[person/al-ala-ibn-abd-al-rahman-al-huraqi|al ala ibn abd al rahman al huraqi]]. ويُبنى عليه في أبواب [[practice/salah|الصلاة]]، و[[concept/nifaq|النفاق]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 1.586. {cite:muwatta-maruf-1997 1.586} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 1.586}

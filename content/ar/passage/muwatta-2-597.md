@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-02-janaza|الموطأ، كتاب الجنائز]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/muhammad|محمد]]، و[[person/yahya-ibn-said-al-ansari|يحيى بن سعيد بن قيس الأنصاري]]، و[[event/burial-of-the-prophet|دفن النبي]]. ويُبنى عليه في أبواب [[practice/takfin|takfin]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 597. {cite:muwatta-maruf-1997 597} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 597}

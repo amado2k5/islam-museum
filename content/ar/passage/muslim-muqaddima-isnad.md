@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 مصدره [[work/sahih-muslim|صحيح مسلم]]. يذكر [[person/abd-allah-ibn-al-mubarak|عبد الله بن المبارك]]، و[[concept/isnad|الإسناد]]، و[[work/sahih-muslim|صحيح مسلم]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/sahih-muslim|صحيح مسلم]]. {cite:sahih-muslim muqaddima} ويصنفه سجل المتحف بأنه حديث أو أثر. {cite:sahih-muslim muqaddima} ونصه في سجل المتحف مقروء آليا من نسخة مصورة للكتاب. {cite:sahih-muslim muqaddima}

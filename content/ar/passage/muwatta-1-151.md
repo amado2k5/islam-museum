@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-01-salat|الموطأ، كتاب الصلاة]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/zayd-ibn-thabit|زيد بن ثابت]]، و[[person/abdallah-ibn-abi-bakr-hazm|عبد الله بن أبي بكر بن حزم]]. ويُبنى عليه في أبواب [[concept/hayd|hayd]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 1.151. {cite:muwatta-maruf-1997 1.151} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 1.151}

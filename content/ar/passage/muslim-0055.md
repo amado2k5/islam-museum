@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 مصدره [[work/sahih-muslim|صحيح مسلم]]. يذكر [[person/tamim-al-dari|تميم الداري]]، و[[person/muhammad|محمد]]، و[[person/jarir-ibn-abd-allah-al-bajali|جرير بن عبد الله البجلي]]. ويُبنى عليه في أبواب [[concept/nasiha|النصيحة]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/sahih-muslim|صحيح مسلم]]، ومرجعه في سجلاته 55. {cite:sahih-muslim 55} ويصنفه سجل المتحف بأنه حديث أو أثر. {cite:sahih-muslim 55} ونصه في سجل المتحف مقروء آليا من نسخة مصورة للكتاب. {cite:sahih-muslim 55}

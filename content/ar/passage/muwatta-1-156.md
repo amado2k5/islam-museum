@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-01-salat|الموطأ، كتاب الصلاة]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/muhammad|محمد]]، و[[person/asma-bint-abi-bakr|أسماء بنت أبي بكر]]، و[[person/fatima-bint-al-mundhir|fatima bint al mundhir]]، و[[person/hisham-ibn-urwa|hisham ibn urwa]]. ويُبنى عليه في أبواب [[concept/hayd|hayd]]، و[[concept/tahara|الطهارة]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 1.156. {cite:muwatta-maruf-1997 1.156} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 1.156}

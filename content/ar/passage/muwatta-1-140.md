@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-01-salat|الموطأ، كتاب الصلاة]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/abdullah-ibn-umar|عبد الله بن عمر بن الخطاب]]، و[[person/nafi-mawla-ibn-umar|nafi mawla ibn umar]]، و[[place/al-jurf|الجُرف]]، و[[place/al-mirbad|المربد]]. ويُبنى عليه في أبواب [[concept/tayammum|tayammum]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 1.140. {cite:muwatta-maruf-1997 1.140} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 1.140}

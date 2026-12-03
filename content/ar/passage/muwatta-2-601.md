@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-02-janaza|الموطأ، كتاب الجنائز]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/umar-ibn-al-khattab|عمر بن الخطاب]]، و[[person/zaynab-bint-jahsh|زينب بنت جحش]]، و[[person/rabia-ibn-abdallah-ibn-al-hudayr|rabia ibn abdallah ibn al hudayr]]، و[[person/muhammad-ibn-al-munkadir|muhammad ibn al munkadir]]. ويُبنى عليه في أبواب [[practice/dafn|dafn]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 601. {cite:muwatta-maruf-1997 601} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 601}

@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-01-salat|الموطأ، كتاب الصلاة]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/said-ibn-al-musayyab|سعيد بن المسيب]]، و[[person/yazid-ibn-abdallah-ibn-qusayt|yazid ibn abdallah ibn qusayt]]، و[[person/umm-salama|أم سلمة هند بنت أبي أمية]]، و[[building/prophets-mosque|المسجد النبوي]]. ويُبنى عليه في أبواب [[practice/salah|الصلاة]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 1.90. {cite:muwatta-maruf-1997 1.90} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 1.90}

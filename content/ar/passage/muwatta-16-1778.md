@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-16-radaa|الموطأ، كتاب الرضاع]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/malik-ibn-anas|مالك بن أنس]]، و[[person/abdallah-ibn-dinar|abdallah ibn dinar]]، و[[person/sulayman-ibn-yasar|سليمان بن يسار]]، و[[person/urwa-ibn-al-zubayr|عروة بن الزبير]]، و[[person/aisha|عائشة بنت أبي بكر]]، و[[person/ibn-abd-al-barr|ابن عبد البر]]. ويُبنى عليه في أبواب [[concept/radaa|radaa]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 1778. {cite:muwatta-maruf-1997 1778} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 1778}

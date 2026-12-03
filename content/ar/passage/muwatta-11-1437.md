@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-11-sayd|الموطأ، كتاب الصيد]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/zayd-ibn-aslam|zayd ibn aslam]]، و[[person/ibn-wala-al-misri|ibn wala al misri]]، و[[person/abdullah-ibn-abbas|عبد الله بن عباس]]. ويُبنى عليه في أبواب [[practice/dhabh|dhabh]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 1437. {cite:muwatta-maruf-1997 1437} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 1437}

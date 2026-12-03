@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 مصدره [[work/sahih-muslim|صحيح مسلم]]. يذكر [[person/muhammad|محمد]]، و[[person/fatima-bint-qays|فاطمة بنت قيس الفهرية]]، و[[person/tamim-al-dari|تميم الداري]]، و[[concept/ashrat-al-saa|أشراط الساعة]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/sahih-muslim|صحيح مسلم]]، ومرجعه في سجلاته 2942. {cite:sahih-muslim 2942} ويصنفه سجل المتحف بأنه حديث أو أثر. {cite:sahih-muslim 2942} ونصه في سجل المتحف مقروء آليا من نسخة مصورة للكتاب. {cite:sahih-muslim 2942}

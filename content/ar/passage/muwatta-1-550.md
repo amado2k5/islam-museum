@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-01-salat|الموطأ، كتاب الصلاة]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/umar-ibn-al-khattab|عمر بن الخطاب]]، و[[person/abd-al-rahman-ibn-hormoz-al-araj|عبد الرحمن بن هرمز الأعرج]]، و[[person/muhammad-ibn-shihab-al-zuhri|محمد بن شهاب الزهري]]، و[[person/abu-hurayra|أبو هريرة]]، و[[person/yahya-ibn-yahya-al-laythi|يحيى بن يحيى الليثي]]. ويُبنى عليه في أبواب [[practice/sujud-al-tilawa|sujud al tilawa]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 1.550. {cite:muwatta-maruf-1997 1.550} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 1.550}
