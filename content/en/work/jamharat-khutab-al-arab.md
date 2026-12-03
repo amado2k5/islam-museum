@@ -1,0 +1,18 @@
+---
+id: work/jamharat-khutab-al-arab
+lang: en
+source_lang: ar
+translators: []
+provenance: { generated_by: "DeepSeek", model: "deepseek-flash", run: "prose-gaps-2026-12-03g", source: "source/jamharat-khutab-al-arab-safwat-1352, ج1 ص 2-6" }
+---
+## Overview
+Jamharat Khutab al-Arab fi 'Usur al-Arabiyya al-Zahira is a book by Ahmad Zaki Safwat, and the copy read carries the words al-Tab'a al-Ula, the first edition. {cite:jamharat-khutab-al-arab-safwat-1352 ص 2} In his preface the author says he looked and found the orations of the Arabs scattered in books of adab and history, with no order joining them and no book gathering their parts. {cite:jamharat-khutab-al-arab-safwat-1352 ص 2} He collected all that was transmitted from the Arabs in the ages of Arab flourishing, of orations and wills, as far as his reading guided him. {cite:jamharat-khutab-al-arab-safwat-1352 ص 3}
+
+## The plan of the book
+He added to them what passed in the assemblies of kings, caliphs and chiefs, of dialogue and debate, as entering the chapter of orations. {cite:jamharat-khutab-al-arab-safwat-1352 ص 3} He named it Jamharat Khutab (the preface's OCR text breaks off there; the edition's title gives it as Jamharat Khutab al-Arab), arranged it in four chapters in three volumes, and the first volume carries the first chapter, on the orations of the Jahiliyya. {cite:jamharat-khutab-al-arab-safwat-1352 ص 3} He says he made that volume a comprehensive diwan and a general reference in which consultation is easy. {cite:jamharat-khutab-al-arab-safwat-1352 ص 3} He notes that al-Sharif al-Radi gave the orations of Imam Ali a book of their own, [[work/nahj-al-balagha|Nahj al-Balagha]], and that Ibn Abi Tahir Tayfur gathered in Balaghat al-Nisa a valuable group of the speech of eloquent women, and says he did not copy what is in them in full but took a good selection. {cite:jamharat-khutab-al-arab-safwat-1352 ص 4} He announces a following book, Jamharat Rasa'il al-Arab. {cite:jamharat-khutab-al-arab-safwat-1352 ص 5} He signs the preface as Ahmad Zaki Safwat. {cite:jamharat-khutab-al-arab-safwat-1352 ص 5}
+
+## His method
+He did not confine an oration to one of the narrations in which it came, but set out to reconcile the different narrations and to note their agreement. {cite:jamharat-khutab-al-arab-safwat-1352 ص 4} Where an oration is transmitted in two forms with a difference between them, he gave both forms together. {cite:jamharat-khutab-al-arab-safwat-1352 ص 4} He set down its words with full vocalisation. {cite:jamharat-khutab-al-arab-safwat-1352 ص 4} He followed every oration with a mention of the sources from which he copied it. {cite:jamharat-khutab-al-arab-safwat-1352 ص 4} He appended to it a commentary explaining its rare words and resolving the difficult parts of its speech, and brought into it historical notes making clear the occasions at which the orations were delivered. {cite:jamharat-khutab-al-arab-safwat-1352 ص 4}
+
+## The sources of the first volume
+At the head of the volume stands the heading The sources of the orations in this volume, naming [[work/amali-al-qali|Amali al-Qali]], [[work/al-aghani-abu-l-faraj|Kitab al-Aghani]] of Abu al-Faraj al-Isbahani, Subh al-A'sha of al-Qalqashandi, Nihayat al-Arab of al-Nuwayri, Uyun al-Akhbar of Ibn Qutayba, al-Kamil of al-Mubarrad, al-Iqd al-Farid of Ibn Abd Rabbih, Zahr al-Adab of al-Husri, [[work/al-bayan-wa-al-tabyin|al-Bayan wa-l-Tabyin (Eloquence and Exposition)]] of al-Jahiz, [[work/nahj-al-balagha|Nahj al-Balagha]] of al-Sharif al-Radi and its commentary by Ibn Abi al-Hadid, Amali al-Murtada, Jam' al-Amthal of al-Maydani, Jamharat al-Amthal of Abu Hilal al-Askari and Khizanat al-Adab of Abd al-Qadir al-Baghdadi. {cite:jamharat-khutab-al-arab-safwat-1352 ص 6}
