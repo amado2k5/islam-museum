@@ -2,15 +2,16 @@
 id: person/jayrun-ibn-sad
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/jayrun-ibn-sad.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/jayrun-ibn-sad.md}
 ---
-## Ringkasan
-Jirun ibn Sa'd ibn 'Ad menurut laporan pra-Islam menurut al-Mas'udi. {cite:muruj-al-dhahab p.449}
 
-## Di Damaskus
-Al-Mas'udi menyebutkan bahwa ia menetap di Damaskus lalu Mesir, mengumpulkan kolom marmer dan marmer, membangun strukturnya, dan menamainya Iram bersama pilar tersebut. {cite:muruj-al-dhahab p.449}
+## نظرة عامة
+جيرون بن سعد بن عاد، وفقا لروايات ما قبل الإسلام للمسعودی. {cite:muruj-al-dhahab p.449}
 
-Pada tahun 332 H, tempat ini menjadi salah satu pasarnya dekat gerbang Masjid Agung, yang dikenal sebagai Jirun. Jirun adalah bangunan besar yang merupakan istana raja ini, dengan pintu tembaga yang megah. {cite:muruj-al-dhahab p.449}
+## في دمشق
+يروي المسعودي أنه جاء إلى دمشق، وبناها كمدينة، وجمع أعمدة الرخام والمرمر هناك، ورفع مبانيه، وسماها إيرام الأعمدة. {cite:muruj-al-dhahab p.449}
 
-Ini adalah berita yang disampaikan oleh penulis dan memerlukan sumber tambahan.
+في عام 332 ه، كان هذا المكان أحد أسواقه بالقرب من باب المسجد الكبير، المعروف باسم جيرون. كان جيرون مبنى كبيرا يمثل قصر هذا الملك، بأبواب برونزية رائعة. {cite:muruj-al-dhahab p.449}
+
+هذا التقرير مقدم من المؤلف ويتطلب مصدرا إضافيا.
