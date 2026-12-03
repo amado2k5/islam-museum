@@ -2,16 +2,16 @@
 id: person/ahmad-ibn-al-khasib
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/ahmad-ibn-al-khasib.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/ahmad-ibn-al-khasib.md}
 ---
-## Ringkasan
-Ahmad ibn al-Khasib adalah seorang menteri yang disebutkan oleh al-Suyuti dan al-Mas'udi, dan narasi mereka berbeda dalam identifikasi.
+## Ikhtisar
+Ahmad ibn al-Khasib, seorang menteri yang disebutkan oleh al-Suyuti dan al-Mas'udi. Kedua narasi tersebut berbeda darinya.
 
-## Di Al-Suyuti
-Al-Suyuti menceritakan dari Al-Suli bahwa ia adalah menteri [[person/al-mutasim-abi-ishaq|Al-Mu'tasim]]. Ia juga melaporkan bahwa Al-Mu'tasim memberitahunya bahwa Umayyah telah memerintah, dan tidak ada Abbasiyah yang memerintah di Al-Andalus, tempat Umayyah memerintah, dan meminta perkiraan apa yang diperlukan untuk perangnya. Ia mulai melakukannya, tetapi penyakitnya memburuk dan ia meninggal. {cite:tarikh-khulafa-minhaj-1434 p. 524}
+## Di Soyuti
+Al-Suyuti menceritakan dari Al-Sulaye bahwa ia adalah seorang menteri [[person/al-mutasim-abi-ishaq|Al-Mu'tasim]]. Disebutkan bahwa Al-Mu'tasim memberitahunya bahwa Umayyah telah memerintah, dan tidak ada Abbasiyah yang memerintah di Al-Andalus, tempat Umayyah berkuasa, dan meminta perkiraan apa yang diperlukan untuk melawan mereka. Ia mulai melakukannya, lalu penyakitnya memburuk parah dan ia meninggal. {cite:tarikh-khulafa-minhaj-1434 p. 524}
 
 ## Di Al-Masoudi
-Al-Mas'udi menyebutkan bahwa ia adalah putra Al-Dhahhak Al-Jurjani, dan bahwa ia adalah beban bagi Al-Muntasir. Ia dikutip berkata: 'Ketika pembeli memaafkan, kesenangan pengampunan lebih manis daripada kesenangan pembalasan,' dan perbuatan paling buruk dari orang yang mampu adalah balas dendam. {cite:muruj-al-dhahab p. 521}
+Al-Mas'udi mengatakan bahwa ia adalah putra al-Dahhak al-Jurjani, dan bahwa ia pernah menjadi menteri untuk al-Muntasir. Dilaporkan darinya, ketika Syariah memaafkan, bahwa kesenangan pengampunan lebih manis daripada kesenangan balas dendam, dan bahwa perbuatan terburuk al-Muqtadir adalah balas dendam. {cite:muruj-al-dhahab p. 521}
 
-Perbedaan dalam laporan ini memerlukan sumber tambahan.
+Perbedaan antara kedua laporan ini memerlukan referensi tambahan.
