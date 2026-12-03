@@ -3,6 +3,7 @@ id: person/al-abbas-ibn-abd-al-azim
 lang: ar
 source_lang: ar
 translators: []
+provenance: { generated_by: "Claude Code subagent (prose-gaps verifier)", model: claude-sonnet-5-5, run: prose-gaps-vast-39, source: "Ibn al-Imad, Shadharat al-Dhahab, vol. 3 p. 215" }
 ---
 ## نظرة عامة
 العباس بن عبد العظيم بن إسماعيل بن توبة العنبري البصري، أبو الفضل، وصفه الذهبي بالحافظ الحجة الإمام {cite:siyar-alam-nubala-ideas-house ص2121}. وكان واسع الرحلة متبحراً في الآثار {cite:siyar-alam-nubala-ideas-house ص2121}. وتشير العلامة المثبتة في ترجمته إلى أن البخاري روى له تعليقاً وأن الباقين أخرجوا له سماعاً {cite:siyar-alam-nubala-ideas-house ص2121}.
@@ -15,3 +16,6 @@ translators: []
 
 ## وفاته
 قال الذهبي إنه توفي سنة 246 هـ {cite:siyar-alam-nubala-ideas-house ص2122}.
+
+## في «شذرات الذهب»
+يذكر ابن العماد في وفيات سنة 246هـ العباس بن عبد العظيم، أبا الفضل العنبري البصري الحافظ، ويعدّه أحد علماء السنة. {cite:shadharat-dhahab vol. 3 p. 215} ويقول إنه سمع يحيى القطان وطبقته، وإنه توفي في رمضان، وإنه كان من الثقات الأخيار. {cite:shadharat-dhahab vol. 3 p. 215}

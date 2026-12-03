@@ -3,13 +3,13 @@ id: person/ahmad-al-bazanti
 lang: en
 source_lang: tr
 translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-en-2026-12-01, source: content/tr/person/ahmad-al-bazanti.md}
+provenance: { generated_by: "Claude Code subagent (prose-gaps verifier)", model: claude-sonnet-5-5, run: prose-gaps-vast-37, source: "al-Zirikli, al-A'lam, vol. 1 p. 203" }
 ---
 ## Overview
-Ahmed ibn Muhammad ibn Zayd al-Sakuni is remembered for his loyalty to Abu Ja'far al-Bazanti, a distinguished scholar from Kufa. Al-Zerkali attributed his death to the year 221 Hijri, that is, 836 AD. {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 203} corresponds to the year.
+Ahmad ibn Muhammad ibn Zayd al-Sakuni by clientage, Abu Ja'far al-Bazanti, was a man of learning from Kufa. Al-Zirikli gives his death as 221 AH (836 CE) and no year of birth. {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 203}
 
-## Biography
-Al-Zarkali says he met two Imams, al-Ridha and Abu Ja'far, and that he held a great status among them {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 203}. Not from Al-Mutahah's biographical text, but here it is explained that the term 'Imam' is applied to the terminology of the Twelve Imams and not for the Ahl al-Sunnah term.
+## His life
+Al-Zirikli says that he met the two Imams al-Rida and Abu Ja'far and held a great standing with both of them. {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 203} The title "Imam" for them is the usage of the Imamiyya.
 
-## Works
-Al-Zarkali, "Al-Cami" and "Al-Nawadir" {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 203} He mentioned his books.
+## His books
+Al-Zirikli names among his books "al-Jami'" and "al-Nawadir", and refers for his entry to Manhaj al-Maqal, al-Tusi's Fihrist and Daw' al-Mishkat. {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 203}

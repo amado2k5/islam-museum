@@ -7,7 +7,7 @@ gender: male
 roles: [scholar]
 traditions: [sunni]
 born: { edtf: "0849", hijri: "0235", calendar: julian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
-died: { edtf: "0927", hijri: "0315", calendar: julian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
+died: { edtf: "0927", hijri: "0315", calendar: julian, precision: year, status: tradition, note: "Ibn Khallikan, Wafayat al-A'yan vol. 3 p. 302: Dhu al-Qa'da (some say Sha'ban) of 315 AH, or some say 316 AH, suddenly at Baghdad.", sources: [source/mawsuat-a3lam-ulama-adaba, source/wafayat-ayan] }
 summary:
   ar: "نحوي بغدادي، يُعرف بالأخفش الصغير تمييزا له عن غيره من النحاة الذين حملوا هذا اللقب."
   en: "A Baghdadi grammarian known as al-Akhfash al-Asghar, to distinguish him from other grammarians who bore the name."
@@ -22,7 +22,7 @@ periods: [period/abbasid-fragmentation]
 regions: [levant-iraq]
 story_roles:
   - { role: scholar, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
-sources: [source/mawsuat-a3lam-ulama-adaba, source/encyclopaedia-of-islam-2]
+sources: [source/mawsuat-a3lam-ulama-adaba, source/encyclopaedia-of-islam-2, source/wafayat-ayan]
 status: { review: published, completeness: 2, generated_by: "Devin; Mawsuat A'lam vol 1 pp. 378-380, lib-mawsuat-a3lam" }
 provenance: { layer: own-research, source: "موسوعة أعلام العلماء والأدباء ⁦(أليكسو/دار الجيل 2004)⁩ ج1 ص378-380", generated_by: "Devin", model: "SWE-2 High", run: "lib-mawsuat-a3lam; EI2 account added in ei2-b009 part 3db" }
 relations:

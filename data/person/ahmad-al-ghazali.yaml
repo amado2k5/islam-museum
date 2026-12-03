@@ -3,6 +3,7 @@ class: person
 label: { ar: "أحمد الغزالي", en: "Ahmad al-Ghazali", fr: "Ahmad al-Ghazali", es: "Ahmad al-Ghazali", ur: "احمد الغزالی" }
 names:
   - { value: "أحمد بن محمد الغزالي", kind: full }
+  - { kind: alternate, lang: ar, value: "أبو الفتوح أحمد بن محمد بن محمد بن أحمد الطوسي الغزالي مجد الدين" }
 gender: male
 summary:
   ar: "أخو أبي حامد الغزالي صاحب الإحياء، اختصر كتابه وسماه لباب الإحياء، وتوفي سنة عشرين وخمس مئة {cite:kashf-zunun-furqan p. 198}. وعظ مرة عند السلطان محمود فأعطي ألف دينار وكان فقيهاً غلب عليه الوعظ وميل إلى الانقطاع والعزلة درس بالنظامية ببغداد لما تركها أخوه زهداً فيها واختصر الإحياء في مجلد سماه لباب الإحياء وله الذخيرة في علم البصيرة، توفي بقزوين سنة عشرين وخمس مئة {cite:shadharat-dhahab p. 540-541}."
@@ -23,7 +24,7 @@ provenance:
   generated_by: "Devin (SWE-2 High) from Apple Vision OCR"
   run: lib-kashf-zunun-batch-9
 external_ids: { wikidata: "Q320324", viaf: "42230786" }
-sources: [source/kashf-zunun-furqan, source/wikidata]
+sources: [source/kashf-zunun-furqan, source/wikidata, source/wafayat-ayan, source/al-aalam, source/shadharat-dhahab]
 status: { review: draft, completeness: 2, generated_by: "Devin (SWE-2 High)" }
 relations:
   - { type: lived_in, target: place/iran, note: "Only the record-level region (persia-central-asia) is attested; broad-region edge flagged for review.", sources: [source/kashf-zunun-furqan], confidence: low }

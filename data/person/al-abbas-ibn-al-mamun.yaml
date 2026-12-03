@@ -7,8 +7,8 @@ summary:
   fr: "Fils d’al-Ma’mun dont la correspondance avec l’empereur et le cercle d’allégeance dans l’armée interrompirent la marche sur Constantinople — emprisonné et mort dans l’année {cite:muruj-al-dhahab p. 450}."
   es: "El hijo de Al-Ma'mun, cuya correspondencia con el emperador y su juramento al ejército truncaron la marcha sobre Constantinopla, fue encarcelado y murió en el plazo de un año {cite:muruj-al-dhahab p. 450}."
   ur: "المامون کا بیٹا جس کی شہنشاہ کے ساتھ خط و کتابت اور فوج میں حلف برداری نے قسطنطنیہ پر مارچ کو مختصر کر دیا - سال کے اندر قید اور مر گیا {cite:muruj-al-dhahab p. 450}۔"
-  tr: "Roma Kralı'nın kâtibi İbn el-Ma'mun, 223 yılında Amorium'dayken el-Mu'tasim'in ordusundaki kişiler tarafından biat aldı. El-Mu'tasim onun ayrılışını hızlandırdı, onu hapse attı ve cenazesine gönderdi. Bu yıl öldü. {cite:muruj-al-dhahab s. 450}"
-  id: "Ibn al-Ma’mun, juru tulis Raja Romawi, menerima sumpah setia dari orang-orang di pasukan al-Mu’tasim ketika ia berada di Amorium pada tahun 223. Al-Mu’tasim mempercepat kepergiannya, memenjarakannya, dan mengirimnya ke pemakamannya. Ia meninggal pada tahun ini. {cite:muruj-al-dhahab p. 450}"
+  tr: "Halife el-Me'mun'un oğlu; el-Mu'tasim Amorium'dayken ordusunda bazı kişilerin ona biat ettiği ve Rum hükümdarıyla yazıştığı kendisine bildirildi; el-Mu'tasim onu ve taraftarlarını hapsetti ve o aynı yıl öldü {cite:muruj-al-dhahab p. 450}."
+  id: "Putra Khalifah al-Ma'mun; ketika al-Mu'tasim berada di Amorium, ia diberi tahu bahwa sebagian orang di pasukannya telah berbaiat kepada al-Abbas dan bahwa al-Abbas berkirim surat kepada penguasa Romawi; al-Mu'tasim memenjarakannya bersama para pengikutnya dan ia meninggal pada tahun itu {cite:muruj-al-dhahab p. 450}."
 gender: male
 wings: [people]
 provenance:
@@ -17,10 +17,10 @@ provenance:
   generated_by: "Devin (SWE-2 Medium)"
   model: "SWE-2 Medium"
   run: prose-fill-persons-batch34
-sources: [source/muruj-al-dhahab]
+sources: [source/muruj-al-dhahab, source/al-aalam]
 status:
   review: published
   completeness: 3
 died: { edtf: "838", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Tabari" }
 relations:
-  - { type: died_in, target: place/samarra, note: "Al-Ma'mun's son imprisoned by al-Mu'tasim during the Amorium campaign; died within the year — location of confinement inferred as the caliphal seat.", sources: [source/muruj-al-dhahab], confidence: low }
+  - { type: died_in, target: place/manbij, note: "al-Zirikli, al-A'lam vol. 3 p. 262: imprisoned by al-Mu'tasim until he died at Manbij.", sources: [source/al-aalam], confidence: medium }

@@ -30,7 +30,7 @@ sources: [source/kamil-ibn-al-athir, source/tarikh-khulafa-minhaj-1434, source/s
 importance: 2
 status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 High)" }
 born: { edtf: "936", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: EI2; Miskawayh (Tajarib al-Umam) Confirmed on 13 November 2026 against Wikidata Q506243 (P569, a statement with a reference), item revision 2558468138.", sources: [source/wikidata] }
-died: { edtf: "983", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: EI2; Miskawayh (Tajarib al-Umam) Confirmed on 13 November 2026 against Wikidata Q506243 (P570, a statement with a reference), item revision 2558468138.", sources: [source/wikidata] }
+died: { edtf: "983", hijri: "0372", calendar: gregorian, precision: year, derived: true, note: "372 AH, in Shawwal according to Ibn al-Imad (Shadharat al-Dhahab, vol. 4 p. 389). Date-enrichment pass; source: EI2; Miskawayh (Tajarib al-Umam) Confirmed on 13 November 2026 against Wikidata Q506243 (P570, a statement with a reference), item revision 2558468138.", sources: [source/wikidata, source/shadharat-dhahab] }
 relations:
   - { type: born_in, target: place/isfahan, note: "Wikidata Q42053 (P19); corroboration recommended.", sources: [source/wikidata], confidence: medium }
   - { type: died_in, target: place/baghdad, note: "Wikidata Q1530 (P20); corroboration recommended.", sources: [source/wikidata], confidence: medium }
