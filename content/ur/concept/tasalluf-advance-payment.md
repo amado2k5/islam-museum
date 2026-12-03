@@ -2,13 +2,14 @@
 id: concept/tasalluf-advance-payment
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/tasalluf-advance-payment.md}
 ---
 ## خلاصہ
-لغت میں تسلیف کا مطلب پیشگی دینا ہے۔ معاملات میں اس سے قرض مراد لیا جاتا ہے، اور ایسی بیع بھی جس میں قیمت فوراً دے دی جائے اور وصف کے ساتھ متعین سامان مقررہ مدت پر فراہم کیا جائے؛ جمہور اسے سلم کہتے ہیں۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5082}
+لغت میں قرض دینا کسی چیز کی پیشکش کا مطلب ہے۔ لین دین میں قرض کا ذکر ہوتا ہے، اور ایسی فروخت بھی جس میں قیمت فورا ادا کی جاتی ہے اور تفصیل میں بیان کردہ سامان مخصوص مدت کے لیے پہنچایا جاتا ہے؛ زیادہ تر لوگ اسے سلام کہتے ہیں۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5082}
 
-## عمومی حکم
-سلف کتاب، سنت اور اجماع سے جائز ہے۔ فقہاء نے سلم کو معدوم چیز کی بیع کی ممانعت سے مستثنیٰ رکھا، تاکہ کاشتکاروں اور تاجروں کو آسانی ہو جو فصل پکنے تک خرچ کے محتاج ہوتے ہیں۔ قرض مستحب ہے اور قرض لینے والے کے لیے جائز ہے، اور اس کے جواز پر مسلمانوں کا اجماع ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5083}
+## مجموعی فیصلہ
+پیش رو قرآن، سنت اور اتفاق رائے سے جائز ہیں۔ فقہاء نے امن کو اس ممانعت سے استثنا قرار دیا کہ جو چیزیں ابھی موجود نہیں ہیں وہ بیچنا منع کر دیں، تاکہ لوگوں کی سہولت ہو، کیونکہ کسانوں اور تاجروں کو اپنی فصلیں پکنے تک پیسے کی ضرورت ہوتی ہے۔ قرض کی سفارش کی جاتی ہے اور قرض لینے کی اجازت دی جاتی ہے، اور مسلمان اس کی قانونی حیثیت پر متفق ہوتے ہیں۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5083}
 
-## مقامات بحث
-سلم کی تفصیل «سلم» اور قرض کی تفصیل «قرض» کے مصطلح میں دیکھی جائے گی۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5083} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5084}
+## مقامات تلاش کریں
+امن کی تفصیلات کو "امن" کے تحت اور قرض کی تفصیلات کو "قرض" کے تحت شمار کیا جاتا ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5083} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5084}

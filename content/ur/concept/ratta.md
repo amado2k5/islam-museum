@@ -2,23 +2,24 @@
 id: concept/ratta
 lang: ur
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/ratta.md}
 ---
 
 ## ماہیت
-وہ ہندی بندق ہے، بندق کے خول میں کھڑکھڑانے والا پھل، جو ناریل جیسے دانے پر پھٹتا ہے {cite:canon-ibn-sina-print-v1 p.662}۔
+یہ ہیزلنٹ ہے، ایک پھل جس کا چھلکا سخت ہے اور وہ ناریل کی طرح بیج پر پھٹ جاتا ہے {cite:canon-ibn-sina-print-v1 p.662}
 
 ## مزاج
-گرم خشک {cite:canon-ibn-sina-print-v1 p.662}۔
+گرم اور خشک {cite:canon-ibn-sina-print-v1 p.662}
 
 ## ورم اور پھنسیاں
-سرکے کے ساتھ خنازیر پر لگانے سے نافع ہے {cite:canon-ibn-sina-print-v1 p.662}۔
+جب آپ اسے سیکروفولا پر سرکہ سے برش کرتے ہیں تو اس سے فائدہ ہوتا ہے۔ {cite:canon-ibn-sina-print-v1 p.662}
 
-## زخم اور قرحے
-خارش اور کھجلی میں نافع ہے {cite:canon-ibn-sina-print-v1 p.662}۔
+## زخم اور زخم
+فوائد: زخم اور خارش {cite:canon-ibn-sina-print-v1 p.662}
 
 ## جوڑ
-پیٹھ کی تکلیف دہ ریاح کو توڑتا ہے {cite:canon-ibn-sina-print-v1 p.662}۔
+پیچھے کی نقصان دہ ہواؤں کو روکتا ہے {cite:canon-ibn-sina-print-v1 p.662}
 
 ## سر کے اعضاء
-لقوے میں اس کی نسوار دی جاتی ہے اور اس سے بہت نفع ہوتا ہے، اسی طرح یہ آدھے سر کے درد اور سر درد میں نافع ہے، اور چکر، مرگی، جنون اور مالیخولیا کے لیے مفید نسوار ہے؛ لقوے میں اس کی نسوار آزمائی گئی تو نتھنوں سے رطوبت اور بہت بلغم بہا؛ اور کتاب کہتی ہے کہ لقوے کے مریض کو اندھیرے گھر میں رہنا چاہیے {cite:canon-ibn-sina-print-v1 p.662}۔
+یہ چہرے کی فالج کے علاج کے لیے پول کے طور پر استعمال ہوتا ہے، اور اس کے فوائد بہت زیادہ ہیں۔ یہ مائیگرین اور سر درد کے لیے بھی فائدہ مند ہے۔ یہ چکر آنا، مرگی، جنون اور ڈپریشن کے لیے ایک مفید پول ہے۔ میں نے چہرے کی فالج اور نمی کے علاج کے لیے نسٹا آزمایا ہے، اور نتھنوں سے بہت زیادہ بلغم نکل رہا تھا۔ کتاب میں کہا گیا ہے کہ مفلوج شخص کو اندھیرے گھر میں رہنا چاہیے {cite:canon-ibn-sina-print-v1 p.662}

@@ -2,16 +2,17 @@
 id: concept/shakwa-ila-allah
 lang: ur
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/shakwa-ila-allah.md}
 ---
 ## خلاصہ
-شیخ کہتے ہیں کہ جاہل لوگوں سے اللہ کی شکایت کرتا ہے، اور جو اپنے رب کو پہچانتا ہے وہ مخلوق سے اس کی شکایت نہیں کرتا۔ {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep03 00:17:00} {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep03 00:17:30}
+شیخ کہتے ہیں کہ جاہل لوگ خدا کے بارے میں لوگوں کے سامنے شکایت کرتے ہیں، اور جو اپنے رب کو جانتا ہے وہ مخلوقات سے اس کی شکایت نہیں کرتا۔ {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep03 00:17:00} {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep03 00:17:30}
 
-## لوگوں کا لوگوں سے شکوہ
-شیخ بیان کرتے ہیں کہ سلف میں سے کسی نے ایک شخص کو دوسرے سے شکوہ کرتے دیکھا، تو اس سے کہا کہ تم اس سے شکوہ کر رہے ہو جو تم پر رحم کرتا ہے، اس کے پاس جو تم پر رحم نہیں کرتا، اور جو انسان سے شکوہ کرتا ہے وہ گویا رحم کرنے والے کا شکوہ اس کے سامنے کرتا ہے جو رحم نہیں کرتا۔ {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep03 00:18:00}
+## کوئی دوسرے سے شکایت کر رہا ہے
+شیخ روایت کرتے ہیں کہ ابتدائی نسلوں میں سے ایک نے ایک آدمی کو دوسرے آدمی کی شکایت کرتے دیکھا اور کہا کہ وہ ان لوگوں کی شکایت کرتا ہے جو ان پر رحم کرتے ہیں جو نہیں کرتے، اور جو بھی کسی کے بارے میں شکایت کرتا ہے وہ ان لوگوں کے ساتھ رشتہ داری کی شکایت کرتا ہے جو رحم نہیں کرتے۔ {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep03 00:18:00}
 
-## اللہ سے شکوے کی آیت
-شیخ ایک آیت پڑھتے ہیں جس میں کہا گیا ہے کہ شکوہ کرنے والا صرف اللہ ہی سے شکوہ کرتا ہے، اور اس آیت کا نام شیخ نے ریکارڈنگ میں نہیں لیا۔ {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep03 00:18:30}
+## خدا سے شکایت کرنے کے بارے میں ایک آیت
+شیخ ایک آیت کا حوالہ دیتے ہیں جس میں کہا جاتا ہے کہ جو صرف اللہ سے شکایت کرتا ہے، وہ اس آیت کا ذکر نہیں کرتا۔ {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep03 00:18:30}
 
-## ہر چھوٹے بڑے سے شکوہ نہ کریں
-شیخ کہتے ہیں کہ ہم ہر چھوٹے بڑے سے شکوہ نہیں کرتے، اور نہ ہر اس شخص سے جس نے ہمیں تکلیف دی ⁦(needs_source: شیخ کی عبارت اس مقام پر ریکارڈنگ میں مضطرب ہے)⁩، اور شکوہ رب العالمین ہی سے کرنا چاہیے۔ {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep02 00:56:00}
+## سب سے شکایت نہ کریں، چاہے تھوڑا بہت ہو۔
+شیخ کہتے ہیں کہ ہمیں ہر چھوٹے یا عظیم شخص سے شکایت نہیں کرنی چاہیے، اور نہ ہی کسی ایسے شخص سے جس نے ہمیں نقصان پہنچایا ہو (needs_source: the Sheikh's wording at this point is garbled in the transcript)، اور یہ شکایت جہانوں کے رب کو بھیجی جانی چاہیے۔ {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep02 00:56:00}

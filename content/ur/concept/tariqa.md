@@ -2,15 +2,16 @@
 id: concept/tariqa
 lang: ur
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/tariqa.md}
 ---
 
-## موجز
-طریقہ بعد کے اصطلاح میں منظم صوفی راستہ ہے جو کسی شیخ اور اس کے طریقے سے منسوب ہوتا ہے — چھٹی صدی ہجری کے بعد تصوف کی سب سے واضح اصطلاحات میں سے {cite:trimingham-sufi-orders-1998}۔
+## جائزہ
+بعد میں استعمال ہونے والا طریقہ شیخ اور اس کے راستے سے منسلک منظم صوفی راستہ ہے — جو چھٹی صدی ہجری کے بعد صوفی ازم میں سب سے نمایاں اصطلاحات میں سے ایک ہے {cite:trimingham-sufi-orders-1998}.
 
-## مآخذ میں
-ٹریمنگہیم مرکزی سلسلوں کی شاخ بندی بیان کرتا ہے — قادریہ، نقشبندیہ، مولویہ اور دیگر — اور عالمِ اسلام میں ان کا پھیلاؤ {cite:trimingham-sufi-orders-1998 pp. 31+}؛ کتابیات کی کتابیں سلسلوں کو ان کے بزرگوں سے نسبت دیتی ہیں {cite:kashf-zunun-furqan}۔
+## ذرائع میں
+ٹرمنگھم اسلامی دنیا بھر میں اہم فرقوں—قادریہ، نقشبندی، مولوی اور دیگر—کی شاخوں کو بیان کرتا ہے {cite:trimingham-sufi-orders-1998 pp. 31+}; کتابیاتی کام ان ترتیبات کو ان کے ناموں سے منسوب کرتے ہیں {cite:kashf-zunun-furqan}.
 
-## شیخ عمر عبد الکافی کے شرح کتاب الفوائد کے درس ⁦(قسط 9)⁩
+## شیخ عمر عبدالکافی کی کتاب الفواد ⁦(قسط 9)⁩ کی وضاحت پر دیے گئے لیکچرز سے
 
-شیخ سیر و سلوک کا ایک قول نقل کرتے ہیں جس کا مطلب ہے کہ بندے اور اللہ اور جنت کے درمیان ایک پل ہے جو قدموں میں طے ہوتا ہے: لوگوں سے معاملات میں نفس سے ایک قدم، اور اللہ کے ساتھ نفس سے ایک قدم۔ {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep09 00:33:00} {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep09 00:34:00} ⁦(needs_source: قول کی نسبت واضح نہیں)⁩
+شیخ روحانی سفر میں ایک کہاوت سناتے ہیں کہ خادم اور خدا کے درمیان ایک پل ہے، اور خادم اور شخص کے درمیان جنت، لوگوں سے معاملات میں انسان کے درمیان، اور خدا کے ساتھ خود سے ایک قدم دوری ہے۔ {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep09 00:33:00} {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep09 00:34:00} (needs_source: the attribution is unclear in the recording)

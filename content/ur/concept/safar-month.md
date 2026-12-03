@@ -2,8 +2,8 @@
 id: concept/safar-month
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/safar-month.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/safar-month.md}
 ---
 ## نام اور تعریف
 الصفار قمری سال کا دوسرا مہینہ ہے؛ کہا جاتا ہے کہ اس کا نام اس لیے رکھا گیا کیونکہ مکہ اپنے باشندوں کو ان کے سفر کے دوران خالی کر دیتا تھا، یا ایک اور روایت کے مطابق، موسم کے زرد ہونے کی وجہ سے۔ {cite:athar-baqiya-thaqafa-2008}
