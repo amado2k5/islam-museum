@@ -2,10 +2,18 @@
 id: person/tughri-birdi-al-zahiri
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/tughri-birdi-al-zahiri.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/tughri-birdi-al-zahiri.md}
 ---
 
-## Görünürdeki papirüsümü baştan çıkarıyorsun
+## تغري بردي الظاهري
 
-Ta'irdi al-Zahiri, el-Şam'ın vekili; Kral el-Zahir, saltanatının başlarında ona bir erik aldı, onu özgürleştirdi, etkili yaptı, ardından barmen yaptı ve Hadari dönemini yönetti. Birkaç kez Şam ve Halep milletvekili oldu ve orada bir cami kurdu. Hoşgörülü, bilge ve güzel görünüşünün bulunduğu topraklarda çok saygı görüyordu. 800 Hicri yılında üçüncü kez Şam'daki vekil makamına yerleşti ve Muharram'ın on altısı Perşembe günü orada vali olarak öldü. Kral el-Nasir Faraj, o sırada Şam'da olduğu için onun için dua etti ve el-Husa meydanındaki prensin mezarında cenaze törenini gördü. Birkaç gün sonra Sefer'de {cite:shadharat-dhahab p. 118} öldürüldü.
+تغري بردي الظاهري نائب الشام؛ اشتراه الملك الظاهر برقوق في أوائل سلطنته فأعتقه وجعله في يوم عتقه «خازكياً» كما رُسمت في النص، ثم صار ساقياً، ثم جعله رأس نوبة الجمدارية وتدرج حتى ولى نيابة دمشق غير مرة ونيابة حلب وأنشأ بها جامعاً، وكان حليماً عاقلاً مشاراً إليه بالتعظيم في الدول جميل الصورة، استقر في نيابة دمشق ثالث مرة سنة ثلاث عشرة وثمانمائة وتوفي والياً بها يوم الخميس سادس عشر المحرم وصلى عليه الملك الناصر فرج لأنه كان يومئذ بدمشق وشهد دفنه بتربة الأمير تنم نائب الشام بميدان الحصا ثم قتل الناصر بعد أيام في صفر {cite:shadharat-dhahab p. 118}.
+
+## عند ابن العماد: «شذرات الذهب»
+
+يذكره ابن العماد في وفيات سنة خمس عشرة وثمانمائة باسم تغري بردي بن عبد الله الظاهري نائب الشام، ويقول إن معنى تغري بردي بلغة التتار: الله أعطى. {cite:shadharat-dhahab vol. 9 p. 164} وينقل عن ولده في «المنهل الصافي» قوله: كان والدي رومي الجنس، اشتراه الملك الظاهر برقوق في أوائل سلطنته تقريباً وأعتقه، وجعله في يوم عتقه «خازكياً»، ثم صار ساقياً، وأنعم عليه فجعله رأس نوبة الجمدارية، وتنقلت به الأحوال إلى أن ولي نيابة دمشق غير مرة. {cite:shadharat-dhahab vol. 9 p. 164}
+
+وينقل عن ابن حجر أنه ولي نيابة حلب فسار فيها سيرة حسنة وأنشأ بها جامعاً، ثم ولي نيابة دمشق. {cite:shadharat-dhahab vol. 9 p. 164} وعن القاضي علاء الدين في «تاريخه» أنه كان عنده عقل وحياء وسكون، حليماً عاقلاً مشاراً إليه بالتعظيم في الدول، وكان جميلاً حسن الصورة جداً، وكان يلهو لكن في سترة وحشمة وإفضال. {cite:shadharat-dhahab vol. 9 p. 164}
+
+ويقول ولده إنه استقر في نيابة دمشق ثالث مرة على كره منه سنة ثلاث عشرة وثمانمائة، وتوفي والياً لها يوم الخميس سادس عشر المحرم، وصلى عليه الملك الناصر فرج لأنه كان يومئذ في دمشق، وشهد دفنه يوم الجمعة بتربة الأمير تنم نائب الشام بميدان الحصا، ثم قُتل الناصر بعد أيام في صفر من السنة المذكورة. {cite:shadharat-dhahab vol. 9 p. 164} وخلف عشرة أولاد، ستة ذكور وأربع إناث، وخلف أموالاً كثيرة استولى عليها الملك الناصر فرج، منها ألف مملوك إلا ثلاثين مملوكاً. {cite:shadharat-dhahab vol. 9 p. 164}

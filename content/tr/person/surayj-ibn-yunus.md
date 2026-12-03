@@ -2,11 +2,11 @@
 id: person/surayj-ibn-yunus
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/surayj-ibn-yunus.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/surayj-ibn-yunus.md}
 ---
-## Özet
-Örnek imam, ezberci Ebu el-Haris el-Mervazi, ardından el-Bağdadi; İsmail bin Ca'fer, Hishim bin Beşir, 'Abbad ibn 'Abbad, Yusuf ibn el-Mecruhun ve onların sınıflarından rivayet etti. Müslüman, el-Buhari, el-Nasa'i, Baki ibn Mukhlad, Ebu Zur'ah, Ebu el-Kasım el-Baghawi ve daha birçokları ondan rivayet etti. Ahmed ibn Hanbal şöyle dedi: 'İyi bir adamdı,' ve Salih el-Cezre dedi ki: 'Çok güvenilir, dindar bir ibadet eden.' {cite:siyar-alam-nubala-ideas-house p.1771}
+## Genel Bakış
+O dönemde Bağdat'ta imam, model ve ezberci Ebu el-Haris el-Mervazi'nin Süreyce ibn Yunus ibn İbrahim'den rivayet etmiş; İsmail ibn Ca'fer, Hishaym ibn al-Beshir, Abd bin 'Abbad, Yusuf ibn al-Mujashin ve benzerlerinden rivayet etmiş, Müslümanlar ve Buhari ise el-Nasa'i, Baqi ibn Mukhlad, Abu al-Zewra, Abu al-Kasim al-Baqawi ve daha birçok kişi aracılığıyla ondan rivayet etmişlerdir. Ahmed ibn Hanbal onu "doğru bir adam" olarak tanımlamış ve doğru kasabı "güvenilir ve dindar" olmuştur. {cite:siyar-alam-nubala-ideas-house p.1771}
 
-## Statüsü
-El-Dahabî şöyle dedi: Sureyc, çeşitli koşullara sahip dindar imamlardan biriydi ve Sünnet'te önde gelen bir figürdü. El-Buhari şöyle dedi: İki yüz otuz beşinci yılın Rebi'l-Avvel ayında öldü. {cite:siyar-alam-nubala-ideas-house p.1771}
+## Durum
+El-Dhahabi, El-Sarij'in dindar imamlardan biri, manevi bir adam ve Sünnetin başı olduğunu söyler. El-Buhari, onun ölümünü 235 Hicri yılında Rabi'l-Avvel olarak tahmin eder. {cite:siyar-alam-nubala-ideas-house p.1771}
