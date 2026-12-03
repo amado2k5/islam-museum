@@ -2,10 +2,11 @@
 id: person/hajji-khalifa-abdallah
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/hajji-khalifa-abdallah.md}
 ---
-## Summary
-Shaykh 'Abdallah, famed as Hajji Khalifa, his origins in the province of Kastamonu; he mastered the outward sciences first, then attached himself to Shaykh Taj al-Din Ibn Bakhshi, receiving the Sufi path until licensed to guide, and was seated in his place after his death. {cite:shadharat-dhahab}
+## Ringkasan
+Sheikh Abdullah, yang dikenal sebagai Haji Khalifa, berasal dari wilayah Kastamonu, pertama kali menguasai ilmu luar, kemudian bergabung dengan Sheikh Taj al-Din bin Bakhshi, mengikuti jalan Sufi hingga memperoleh izin bimbingan, menggantikannya setelah kematiannya. {cite:shadharat-dhahab}
 
-## Character
-He joined learning and gnosis, humble and reverent, of praiseworthy traits and blessed works, a showpiece of goodness, graced, the scholars' resort, raiser of the poor and righteous — a marvel in generosity and chivalry, cheerful and beautiful in character; he died at the end of Jumada II 894. {cite:shadharat-dhahab}
+## Kepribadian
+Ia menggabungkan pengetahuan dan ilmu, rendah hati dan dihormati, dianugerahi kualitas yang layak dipuji dan diberkati, serta seorang pria yang murah hati, tempat perlindungan bagi para cendekiawan, pengasuh bagi orang miskin dan orang benar—sebuah keajaiban kemurahan hati dan kesatria, ceria dan indah dalam karakter; ia meninggal pada akhir Jumada II tahun 894. {cite:shadharat-dhahab}

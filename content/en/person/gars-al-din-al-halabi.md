@@ -2,21 +2,15 @@
 id: person/gars-al-din-al-halabi
 lang: en
 source_lang: ar
-translators: ["Claude Code (OCR-harvest worker I), claude-opus-5-5"]
-status:
-  review: published
-provenance:
-  generated_by: "Claude Code (OCR-harvest worker I)"
-  model: claude-opus-5-5
-  run: ocr-harvest-2026-11-04
-  source: "source/heinen-islamic-cosmology scan pp. 31–32"
-  translator_of: content/ar/person/gars-al-din-al-halabi.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/gars-al-din-al-halabi.md}
 ---
-## Summary
-Gars al-Din ibn Ahmad ibn Khalil al-Halabi was a Syrian astronomer who died in 971 AH (1563) according to Suter, as Heinen reports. {cite:heinen-islamic-cosmology p. 31}
+## Ringkasan
+Ghars al-Din ibn Ahmad ibn Khalil al-Halabi adalah seorang astronom Levantine yang meninggal pada tahun 971 H (1563 M), menurut apa yang disebutkan oleh Zuter dan ditransmisikan oleh Heinen. {cite:heinen-islamic-cosmology p. 31}
 
-## Tanbih al-naqqad
-He wrote [[work/tanbih-al-naqqad|Tanbih al-naqqad ala ma fi al-hay'a al-mashhura min al-fasad]], dated by its colophon to 958 AH (1551), a title showing his dissatisfaction with the prevailing astronomy. {cite:heinen-islamic-cosmology p. 31} In a chapter on the accidental motion of the celestial bodies and spheres he defended the older view against a newer one, using [[concept/earth-rotation-ship-analogy|the ship analogy]]. {cite:heinen-islamic-cosmology p. 31} {cite:heinen-islamic-cosmology p. 32}
+## Bukunya 'Tanbih al-Naqqad'
+A «[[work/tanbih-al-naqqad|Memperingatkan para kritikus tentang korupsi di organisasi yang terkenal ini]] Sebagai kesimpulan, ia menulis pada tahun 958 H (1551 M), dan judulnya menunjukkan ketidakpuasannya terhadap bentuk umum. {cite:heinen-islamic-cosmology p. 31} Dalam sebuah bab tentang pergerakan lateral benda dan bola, ia membela pandangan lama melawan pandangan baru, menggunakan [[concept/earth-rotation-ship-analogy|Perwakilan kapal]]. {cite:heinen-islamic-cosmology p. 31} {cite:heinen-islamic-cosmology p. 32}
 
-## His critique of Ptolemaic astronomy
-In the book he rejects basic Ptolemaic notions such as the equant and the eccentric deferent, citing Ibn al-Shatir and Mu'ayyad al-Din al-Urdi while finding difficulties in their theories too. {cite:heinen-islamic-cosmology p. 32} He notes that the observed diameters of Venus and Mars do not fit the accepted theory, and in geography draws on navigators' experience that the inhabited north extends to 72 degrees. {cite:heinen-islamic-cosmology p. 32}
+## Kritiknya terhadap Otoritas Ptolemaik
+Dalam buku tersebut, ia menolak konsep-konsep fundamental dalam sistem Ptolemaik, seperti astronomi modifikasi jalur dan astronomi pembawa di luar pusat, serta mengutip Ibn al-Shatir dan Mu'ayyad al-Din al-Arzi, tetapi ia juga menemukan kesulitan dalam teori mereka. {cite:heinen-islamic-cosmology p. 32} Perlu dicatat bahwa radius Venus dan Mars yang diamati tidak sesuai dengan teori umum, dan geografi mendapat manfaat dari pengalaman para navigator yang menemukan bahwa urbanisasi di utara mencapai hingga 72 derajat. {cite:heinen-islamic-cosmology p. 32}

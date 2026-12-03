@@ -2,11 +2,12 @@
 id: person/hassan-ibn-milla
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/hassan-ibn-milla.md}
 ---
 
 ## Overview
-Of the [[group/banu-dubayb|Dubayb]] clan, the kin of [[person/rifaa-ibn-zayd-al-judhami|Rifa'a ibn Zayd]] of Judham. He accompanied [[person/dihya-al-kalbi|Dihya al-Kalbi]] before the raid on them, and Dihya taught him Umm al-Kitab. {cite:ibn-hisham-saqqa 4/261} When the army of Zayd ibn Haritha came down upon the people, he was the spokesman of the Dubayb riders. They agreed among themselves that no one but he should speak, for fear of the tongue of his brother Unayf. He said to Zayd: "We are a Muslim people," and he recited Umm al-Kitab to him, and Zayd held back from them. {cite:ibn-hisham-saqqa 4/262} He was also the one who rode to Rifa'a and said to him: "You are sitting milking goats while the women of Judham are captives," and Rifa'a rode to the Prophet. {cite:ibn-hisham-saqqa 4/263}
+Siapa itu [[group/banu-dubayb|Beruang]] Klan, kerabat [[person/rifaa-ibn-zayd-al-judhami|Rifaa bin Zaid]] Dari Yehuda. Didampingi oleh [[person/dihya-al-kalbi|Korban Al-Kalbi]] Sebelum serangan terhadap mereka, dan Dahya, Ibu Buku, mengajarinya. {cite:ibn-hisham-saqqa 4/261} Ketika pasukan Zayd ibn Harithah menyerbu rakyat, ia menjadi juru bicara kavaleri Dhubayb. Mereka sepakat bahwa tidak ada yang akan berbicara kecuali dia, karena takut akan bahasa saudaranya Anif. Ia berkata kepada Zayd: "Kami adalah bangsa Muslim," dan Ibu Kitab menemuinya, dan Zayd mundur dari mereka. {cite:ibn-hisham-saqqa 4/262} Ia juga menunggang kuda kepada Rebecca dan berkata kepadanya, "Kau duduk memerah kambing sementara wanita-wanita Yehuda menjadi tawanan," maka Rebeath menunggang kuda kepada nabi itu. {cite:ibn-hisham-saqqa 4/263}
 
-## Marks of the report
-- "Ibn Hisham said: it is also said Hayyan ibn Milla." {cite:ibn-hisham-saqqa 4/261}
+## Tanda Baru
+- "Ibn Hisham berkata: Dikatakan juga bahwa Hayyan ibn Mulla juga diucapkan." {cite:ibn-hisham-saqqa 4/261}

@@ -2,27 +2,28 @@
 id: person/hanan-barakat
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/hanan-barakat.md}
 ---
-## Summary
-Hanan Barakat is a Qur'an and tajweed teacher who runs a YouTube channel under her own name. {cite:youtube-hanan-barakat}
+## Ringkasan
+Hanan Barakat adalah guru Al-Qur'an dan Tajweed yang menjalankan saluran YouTube yang menggunakan namanya. {cite:youtube-hanan-barakat}
 
-Her channel is dedicated to women: in its own words it is concerned with memorising the Qur'an and teaching the rules of tajweed in a simplified way. {cite:youtube-hanan-barakat}
+Salurannya didedikasikan untuk perempuan: saat ia menggambarkan dirinya, ia tertarik menghafal Al-Qur'an dan mengajarkan aturan Tajweed secara sederhana. {cite:youtube-hanan-barakat}
 
 ## Career
-She presents the channel's lessons herself and links her official Facebook page (hananbarakattajwid) and her Instagram account from her video descriptions. {cite:youtube-hanan-barakat}
+Dia menawarkan pelajaran sendiri di salurannya, menghubungkan halaman Facebook resminya (hananbarakattajwid) dan akun Instagram-nya ke deskripsi videonya. {cite:youtube-hanan-barakat}
 
-No biographical source for her could be verified, so nothing is recorded here about her life beyond the channel she runs. {cite:youtube-hanan-barakat}
+Tidak ada sumber yang dapat diverifikasi tentang dirinya, karena tidak ada yang tercatat di sini tentang kehidupannya kecuali saluran yang ia operasikan. {cite:youtube-hanan-barakat}
 
-## Works
-Her channel carries a complete Surah al-Baqarah series in the Warsh recitation, presented as for women only. {cite:youtube-hanan-barakat}
+## Karya
+Salurannya mencakup seluruh seri Surah Al-Baqarah dengan narasi Warsh, yang disajikan eksklusif untuk perempuan. {cite:youtube-hanan-barakat}
 
-It also carries the morning adhkar and religious talks on various topics, among them reminders on raising children. {cite:youtube-hanan-barakat}
+Acara ini juga mencakup kenangan pagi dan berbagai topik keagamaan, seperti khotbah tentang membesarkan anak. {cite:youtube-hanan-barakat}
 
-## Positions and criticism
-This section presents what the source reports about her work; it is not the museum's verdict on her or on her opinions.
+## Posisi dan Kritik
+Bagian ini menyajikan apa yang disebutkan sumber tentang karyanya; ini bukan penilaian museum terhadap dirinya atau pendapatnya.
 
-The channel's stated purpose is to help women memorise the Qur'an and learn tajweed step by step in simplified form, alongside the transmitted daily adhkar. {cite:youtube-hanan-barakat}
+Tujuan saluran ini adalah membantu perempuan menghafal Al-Qur'an dan belajar Tajweed langkah demi langkah secara sederhana, bersamaan dengan pembacaan harian. {cite:youtube-hanan-barakat}
 
-## References
-- "حنان بركات — YouTube channel" (the author's own channel; a video of hers consulted 26 October 2026). {cite:youtube-hanan-barakat}
+## Referensi
+- "Hanan Barakat — saluran YouTube" (saluran miliknya sendiri; video diulas pada 26 Oktober 2026). {cite:youtube-hanan-barakat}

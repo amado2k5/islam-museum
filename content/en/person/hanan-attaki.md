@@ -2,22 +2,23 @@
 id: person/hanan-attaki
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/hanan-attaki.md}
 ---
-## Summary
-Hanan Attaki (full name Tengku Hanan Attaki) is an Indonesian preacher and Qur'an reciter, born in Banda Aceh in 1981. In 2015 he founded the Pemuda Hijrah movement — known as Shift — in Bandung, a youth-oriented dawah community combining lectures with sports and social activities, and he is known for short lectures that circulate widely on social media and for an environmental project, the RAHEELA PROJECT. {cite:wikipedia-hanan-attaki-id}
+## Ringkasan
+Hanan Ataki (nama lengkap: Tengku Hanan Ataki) adalah seorang pengkhotbah dan pembaca bahasa Indonesia, lahir di Banda Aceh pada tahun 1981. Pada tahun 2015, ia mendirikan gerakan "Migrasi Pemuda" yang dikenal sebagai "Shift," sebuah kelompok keagamaan yang menargetkan pemuda melalui olahraga dan kegiatan komunitas. Ia menjadi terkenal karena kuliah singkatnya yang banyak beredar di media sosial dan untuk proyek lingkungan yang disebut "Raheela." {cite:wikipedia-hanan-attaki-id}
 
-## Early life and education
-Hanan Attaki was born in Banda Aceh; the Indonesian article's lead text dates his birth to 31 December 1981, while its infobox gives 12 July 1981 — the lead is followed here and the conflict recorded. He studied at the Ruhul Islam Anak Bangsa pesantren in Aceh Besar, graduating in 2000, then entered the Faculty of Ushuluddin at Al-Azhar University in Cairo, in the tafsir and qira'at department, taking his licence degree in 2004. In Cairo in 2005 he won first place for best reciter in Fajar TV's "Duta Tarbiyah" contest, and his voice was recorded for the call to prayer on several Indonesian television stations. {cite:wikipedia-hanan-attaki-id}
+## Kehidupan Awal dan Pendidikan
+Hanan Ataki lahir di Banda Aceh; pengantar artikel tersebut menyatakan tanggal lahirnya 31 Desember 1981, sementara infobox tercantum 12 Juli 1981. Kami mengikuti pengantar dan mencatat perbedaan pendapat tersebut. Ia belajar di Spirit of Islam Institute 'Anak Bangsa' di Aceh, Besar, lulus pada tahun 2000, kemudian bergabung dengan Fakultas Dasar Agama di Universitas Al-Azhar di Kairo, Departemen Tafsir dan Bacaan, meraih gelar sarjana pada tahun 2004. Di Kairo, pada tahun 2005, ia meraih juara pertama untuk Reciter Terbaik dalam kompetisi 'Dota Education' di Saluran Satelit Al-Fajr, dan suaranya didengar oleh beberapa saluran TV Indonesia. {cite:wikipedia-hanan-attaki-id}
 
-## Beginnings and career
-After graduating and marrying, Attaki moved to Bandung, where he taught at schools and pesantrens and volunteered in the Salman Mosque community at the Bandung Institute of Technology. In March 2015 he founded Pemuda Hijrah (Youth Hijrah), known as Shift, a youth community that pairs lectures with sports and social activities; his short lectures spread widely through it. On 11 May 2023 he took the baiat joining Nahdlatul Ulama before its East Java chairman, K.H. Marzuki Mustamar. {cite:wikipedia-hanan-attaki-id}
+## Awal Mula dan Karier
+Setelah lulus dan menikah, Hanan Ataki pindah ke Bandung, di mana ia bekerja sebagai guru di sekolah dan institusi serta menjadi relawan di lingkungan Masjid Salman di Institut Teknologi Bandung. Pada Maret 2015, ia mendirikan gerakan Hijrah Pemuda yang dikenal sebagai Shift, sebuah kelompok yang berorientasi pada pemuda yang menggabungkan kuliah, olahraga, dan kegiatan komunitas, dan berkat mereka, kuliah singkatnya menyebar luas. Pada 11 Mei 2023, ia bersumpah setia untuk bergabung dengan Asosiasi Ulama Nahdlatul di hadapan cabang Jawa Timurnya, Sheikh Marzouki Mustafa. {cite:wikipedia-hanan-attaki-id}
 
 ## Projects and initiatives
-Alongside Shift, Attaki leads the RAHEELA PROJECT, an Islamic environmental community running environmental-protection and community-service activities under a dawah banner. {cite:wikipedia-hanan-attaki-id}
+Bersama Shift, Hanan Ataki memimpin PROYEK RAHELETA, sebuah komunitas lingkungan Islam yang mengorganisir kegiatan perlindungan lingkungan dan pelayanan masyarakat dengan nama Da'wah. {cite:wikipedia-hanan-attaki-id}
 
-## Reach
-His YouTube channel had about 2.84 million subscribers by vidIQ's count read on 2 November 2026, and his Instagram account 10.6 million followers — dated platform figures, not facts verified by the museum. {cite:wikipedia-hanan-attaki-id}
+## Dampak dan Audiens
+Channel YouTube-nya memiliki sekitar 2,84 juta pelanggan menurut vidIQ per 2 November 2026, dan akun Instagram-nya memiliki 10,6 juta pengikut, menurut data platform; ini adalah angka yang sudah lama dan tidak dijadikan fakta khusus oleh museum. {cite:wikipedia-hanan-attaki-id}
 
-## References
-- Indonesian Wikipedia, "Hanan Attaki", as read on 4 November 2026. {cite:wikipedia-hanan-attaki-id}
+## Referensi
+- Artikel Wikipedia Indonesia "Hanan Attaki," seperti yang dibaca pada 4 November 2026. {cite:wikipedia-hanan-attaki-id}
