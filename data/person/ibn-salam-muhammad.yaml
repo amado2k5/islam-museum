@@ -33,7 +33,7 @@ died:
   derived: true
   note: "مات في صفر سنة ثلاثين عن إحدى وعشرين عاماً؛ التحويل مشتق {cite:shadharat-dhahab p. 140}."
 relations:
-  - { type: died_in, target: place/damascus, sources: [source/shadharat-dhahab] }
+  - { type: lived_in, target: place/damascus, confidence: medium, note: "Called al-Dimashqi in the entry; the entry gives no place of death (Shadharat al-Dhahab vol. 7 p. 246).", sources: [source/shadharat-dhahab] }
 sources: [source/shadharat-dhahab]
 status:
   review: published

@@ -20,7 +20,7 @@ regions: [levant-iraq]
 died: { edtf: "1479-10-30~", hijri: "0884-08-05", calendar: julian, precision: day, status: tradition, derived: true, note: "توفي بدمشق 5 شعبان 884 ودفن بالروضة {cite:shadharat-dhahab p. 339}", sources: [source/shadharat-dhahab] }
 relations:
   - { type: born_in, target: place/damascus, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
-  - { type: died_in, target: place/damascus, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
+  - { type: died_in, target: place/damascus, confidence: high, note: "Died in Damascus, in his house in al-Salihiyya (Shadharat al-Dhahab vol. 9 p. 508); also Wikidata.", sources: [source/shadharat-dhahab, source/wikidata] }
 external_ids:
   wikidata: Q6534554
   viaf: "90042282"
