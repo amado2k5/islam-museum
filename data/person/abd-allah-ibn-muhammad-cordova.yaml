@@ -37,7 +37,6 @@ provenance:
   run: ei2-b001
 status: { review: published, generated_by: "Claude Code (claude-haiku-5-5)" }
 relations:
-  - { type: lived_in, target: place/damascus, note: "Court/dynasty seat inferred from dynastic affiliation in record; flagged for review.", sources: [source/encyclopaedia-of-islam-2], confidence: low }
   - {sources: [source/nafh-tib-maqqari], target: place/cordoba, type: ruled_over}
 external_ids: {wikidata: Q307680, viaf: "288731044" }
 names:

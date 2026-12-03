@@ -12,11 +12,12 @@ summary:
 wings: [people]
 gender: male
 external_ids: { wikidata: "Q317776" }
-sources: [source/tabari-tarikh-abu-al-fadl, source/tabari-khayyat-part3, source/futuh-buldan-maarif-1407, source/wikidata-abd-allah-ibn-tahir]
-born: { edtf: "798", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Siyar A'lam al-Nubala (al-Dhahabi: Tahirid ruler" }
-died: { edtf: "844", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Siyar A'lam al-Nubala (al-Dhahabi: Tahirid ruler" }
+sources: [source/tabari-tarikh-abu-al-fadl, source/tabari-khayyat-part3, source/futuh-buldan-maarif-1407, source/wikidata-abd-allah-ibn-tahir, source/al-aalam, source/shadharat-dhahab]
+born: { edtf: "798", hijri: "0182", calendar: gregorian, precision: year, derived: true, note: "al-Zirikli, al-A'lam vol. 4 p. 93: 182-230 AH = 798-844 CE; the CE years are the author's conversion. {cite:al-aalam vol. 4 p. 93}", sources: [source/al-aalam] }
+died: { edtf: "844", hijri: "0230", calendar: gregorian, precision: year, derived: true, note: "al-Zirikli, al-A'lam vol. 4 p. 93: died at Nishapur, or at Marw according to another report; Ibn al-Imad lists the death among the events of 230 AH, aged forty-eight. {cite:shadharat-dhahab vol. 3 p. 137}", sources: [source/al-aalam, source/shadharat-dhahab] }
 relations:
   - { type: ruler_of, target: place/khurasan, note: "From text: governor of Khurasan", sources: [source/tabari-tarikh-abu-al-fadl, source/tabari-khayyat-part3, source/futuh-buldan-maarif-1407] }
   - { type: participated_in, target: event/mazyar-revolt }
+  - { type: died_in, target: place/nishapur, note: "al-Zirikli, al-A'lam vol. 4 p. 93: he died at Nishapur, some say at Marw.", sources: [source/al-aalam], confidence: medium }
 provenance: { layer: own-research, generated_by: "Claude (Haiku 5.5) from Apple Vision OCR of Tabari, batch 5", sources: [source/tabari-tarikh-abu-al-fadl] }
 status: { review: draft, completeness: 2, generated_by: "body pages read; Claude (Haiku 5.5)" }

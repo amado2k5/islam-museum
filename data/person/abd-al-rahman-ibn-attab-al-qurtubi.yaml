@@ -26,7 +26,7 @@ provenance:
   generated_by: "Claude Haiku 5.5"
   model: claude-haiku-5-5
   run: mawsua-w05-batch3
-sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3]
+sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3, source/al-aalam]
 status:
   review: draft
   completeness: 1
@@ -37,7 +37,7 @@ occupations:
     status: historical
     note: "bootstrap from roles, 1 Nov 2026 merge map; dates, places and kind to be read in the Phase 3 sweep"
     sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3]
-born: { edtf: "1041", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Sila (Ibn Bashkuwal: 433–520 AH)" }
-died: { edtf: "1126", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Sila (Ibn Bashkuwal: 433–520 AH)" }
+born: { edtf: "1041", hijri: "0433", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Sila (Ibn Bashkuwal: 433–520 AH); al-Zirikli, al-A'lam, vol. 3 p. 327, prints 433 AH = 1041 CE.", sources: [source/al-aalam] }
+died: { edtf: "1126", hijri: "0520", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Sila (Ibn Bashkuwal: 433–520 AH); al-Zirikli, al-A'lam, vol. 3 p. 327, prints 520 AH = 1126 CE.", sources: [source/al-aalam] }
 relations:
   - { type: lived_in, target: place/al-andalus, note: "Place association from the person's nisba/name ⁦(الأندلسي)⁩; denotes association, not proven residence.", sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3], confidence: low }

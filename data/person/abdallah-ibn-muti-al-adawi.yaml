@@ -17,11 +17,12 @@ provenance:
   generated_by: "Devin (SWE-2 Medium)"
   model: "SWE-2 Medium"
   run: prose-fill-persons-batch31
-sources: [source/muruj-al-dhahab, source/bakr-umayyad-state-1134715]
+sources: [source/muruj-al-dhahab, source/bakr-umayyad-state-1134715, source/al-aalam]
 status:
   review: published
   completeness: 3
 
-died: { edtf: "692", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Dhahabi (Siyar A'lam al-Nubala)" }
+died: { edtf: "692", hijri: "0073", calendar: gregorian, precision: year, derived: true, note: "al-Zirikli, al-A'lam vol. 4 p. 139: 000 - 73 AH = 000 - 692 CE; killed with Ibn al-Zubayr during al-Hajjaj's siege of Mecca. {cite:al-aalam vol. 4 p. 139}", sources: [source/al-aalam] }
 relations:
   - { type: lived_in, target: place/medina, note: "From text: أهل المدينة", sources: [source/muruj-al-dhahab, source/bakr-umayyad-state-1134715], confidence: low }
+  - { type: died_in, target: place/mecca, note: "al-Zirikli, al-A'lam vol. 4 p. 139: he settled at Mecca and was killed there with Ibn al-Zubayr during al-Hajjaj's siege.", sources: [source/al-aalam], confidence: medium }

@@ -3,7 +3,7 @@ class: person
 label: { ar: "شهاب الدين العبادي الحنفي", en: "Shihab al-Din al-'Abbadi, the Hanafi", es: "Shihab al-Din al-'Abbadi, the Hanafi", fr: "Shihab al-Din al-'Abbadi, the Hanafi", ur: "شہاب الدین العبادی، حنفی" }
 names:
   - { value: "شهاب الدين أحمد بن أبي بكر بن محمد العبادي الحنفي", kind: full }
-died: { edtf: "1398-12~", hijri: "0801-04", calendar: julian, precision: month, status: tradition, derived: true, note: "توفي في ثامن أو تاسع عشر ربيع الآخر سنة إحدى وثمانمائة {cite:shadharat-dhahab p. 11-12}." }
+died: { edtf: "1398-12~", hijri: "0801-04", calendar: julian, precision: month, status: tradition, derived: true, note: "توفي في ثامن أو تاسع عشر ربيع الآخر سنة إحدى وثمانمائة {cite:shadharat-dhahab p. 11-12}. The text (vol. 9 p. 13) reads 'thamin aw tasi ashar', that is the 18th or 19th." }
 summary:
   ar: "الفقيه الحنفي؛ تفقه على السراج الهندي وفضل ودرّس واشتغل ثم صاهر القايجي وناب في الحكم ووقع على القضاء ودرّس مدرسة الظاهر حسن وكان يجمع الطلبة ويحسن إليهم، وحصلت له مخنة مع السالمي وأخرى مع الملك الظاهر {cite:shadharat-dhahab p. 11-12}."
   tr: "Hanefi hukukçu; Al-Siraj al-Hindi'nin yanında eğitim aldı, üstün başarı gösterdi, öğretti ve çalıştı, ardından El-Kaiji'nin kayınbiraderi oldu, yönetimde vekil olarak atandı, yargıç oldu ve El-Zahir Hasan'ın okulunda öğretmenlik yaptı. Öğrencileri bir araya getirdi ve onlara iyi davrandı. El-Selmi ile ve Al-Malik El-Zahir'de başka bir görev yaptı {cite:shadharat-dhahab p. 11-12}."
@@ -17,7 +17,7 @@ faith:
   - value: sunni-hanafi
     basis: tradition
 relations:
-  - { type: died_in, target: place/cairo, sources: [source/shadharat-dhahab] }
+  - { type: died_in, target: place/cairo, confidence: low, note: "The entry says he taught at the school of al-Nasir Hasan and does not name a place of death (Shadharat al-Dhahab, vol. 9 p. 13).", sources: [source/shadharat-dhahab] }
 sources: [source/shadharat-dhahab]
 status:
   review: published

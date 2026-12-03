@@ -17,10 +17,10 @@ provenance:
   generated_by: "Devin (SWE-2 Medium)"
   model: "SWE-2 Medium"
   run: prose-fill-persons-batch32
-sources: [source/muruj-al-dhahab]
+sources: [source/muruj-al-dhahab, source/shadharat-dhahab]
 status:
   review: published
   completeness: 3
-died: { edtf: "658", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Tabari (Tarikh)" }
+died: { edtf: "659", hijri: "0038", calendar: julian, precision: year, status: tradition, derived: true, note: "Ibn al-Imad lists the killing among the events of Sha'ban 38 AH. {cite:shadharat-dhahab vol. 1 p. 217} An earlier date-enrichment pass gave 658 (al-Tabari).", sources: [source/shadharat-dhahab] }
 relations:
   - { type: ruler_of, target: place/al-madain, note: "From text: governor of Mada'in", sources: [source/muruj-al-dhahab] }

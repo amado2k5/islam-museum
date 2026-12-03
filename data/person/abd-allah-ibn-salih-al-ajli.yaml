@@ -19,7 +19,7 @@ summary:
 wings: [people]
 regions: [levant-iraq]
 periods: [period/abbasid-early]
-sources: [source/al-aalam, source/wikidata, source/wafi-bi-l-wafayat-safadi-dar-ihya-2000]
+sources: [source/al-aalam, source/wikidata, source/wafi-bi-l-wafayat-safadi-dar-ihya-2000, source/shadharat-dhahab]
 external_ids:
   wikidata: Q122173456
 provenance:
@@ -36,3 +36,4 @@ born: { edtf: "0758~", hijri: "0141", calendar: gregorian, precision: year, deri
 relations:
   - { type: lived_in, target: place/abbasid-caliphate, note: "Wikidata Q12536 (P27); corroboration recommended.", sources: [source/wikidata], confidence: medium }
   - { type: born_in, target: place/kufa, note: "al-Safadi, al-Wafi vol. 17 p. 112: born in Kufa in 141 AH", sources: [source/wafi-bi-l-wafayat-safadi-dar-ihya-2000], confidence: high }
+  - { type: lived_in, target: place/baghdad, note: "Ibn al-Imad, Shadharat al-Dhahab vol. 3 p. 55: he taught recitation and narrated hadith in Baghdad.", sources: [source/shadharat-dhahab], confidence: high }

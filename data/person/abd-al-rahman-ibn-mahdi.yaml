@@ -18,7 +18,7 @@ summary:
   id: "Abu Sa'id Abd al-Rahman ibn Mahdi ibn Hassan al-Anbari, ahli hukum terakhir dari Basra yang disebutkan oleh al-Shirazi dalam bagian ini {cite:tabaqat-fuqaha-abbas-1981 hlm. 49}, wafat pada tahun 198 H {cite:tabaqat-fuqaha-abbas-1981 hlm. 49}. Catatan kaki editor menyebutkan bahwa Ibn Sa'd dan al-Qutaybi tidak menelusuri garis keturunannya, sementara Ibn Hajar menegaskannya sebagai \"Abd al-Rahman ibn Mahdi ibn Hassan ibn Abd al-Rahman al-Anbari\"."
 wings: [people]
 external_ids: { wikidata: "Q12222770", viaf: "280123437" }
-sources: [source/tabaqat-fuqaha-abbas-1981, source/wikidata]
+sources: [source/tabaqat-fuqaha-abbas-1981, source/wikidata, source/al-aalam]
 provenance:
   layer: "own-research"
   source: "طبقات الفقهاء ⁦(تحقيق إحسان عباس)⁩ PDF ص48–53"
@@ -35,4 +35,5 @@ occupations:
     note: "bootstrap from roles, 1 Nov 2026 merge map; dates, places and kind to be read in the Phase 3 sweep"
     sources: [source/tabaqat-fuqaha-abbas-1981]
 relations:
-  - { type: lived_in, target: place/shiraz, note: "Place association from the person's nisba/name ⁦(الشيرازي)⁩; denotes association, not proven residence.", sources: [source/tabaqat-fuqaha-abbas-1981], confidence: low }
+  - { type: born_in, target: place/basra, confidence: high, note: "Al-Zirikli, al-A'lam vol. 3 p. 339: born and died in Basra.", sources: [source/al-aalam] }
+  - { type: died_in, target: place/basra, confidence: high, note: "Al-Zirikli, al-A'lam vol. 3 p. 339: born and died in Basra.", sources: [source/al-aalam] }

@@ -17,12 +17,12 @@ provenance:
   generated_by: "Devin (SWE-2 Medium)"
   model: "SWE-2 Medium"
   run: prose-fill-persons-batch27
-sources: [source/muruj-al-dhahab]
+sources: [source/muruj-al-dhahab, source/al-aalam]
 status:
   review: published
   completeness: 3
 
-died: { edtf: "748", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Zirikli (al-A'lam)" }
+died: { edtf: "748", hijri: "0130", calendar: gregorian, precision: year, derived: true, note: "al-Zirikli, al-A'lam vol. 4 p. 144: 000 - 130 AH = 000 - 748 CE; killed in battle near Sana'a. {cite:al-aalam vol. 4 p. 144}", sources: [source/al-aalam] }
 relations:
   - { type: lived_in, target: place/sanaa, note: "Ibadi Kharijite chief who rose from Sanaa and was proclaimed Commander of the Faithful in 129 AH.", sources: [source/muruj-al-dhahab], confidence: medium }
-  - { type: died_in, target: place/jurash, note: "Killed in the Jurash battle, his remnant making Hadramawt Ibadi.", sources: [source/muruj-al-dhahab], confidence: medium }
+  - { type: died_in, target: place/jurash, note: "Killed in the Jurash battle, his remnant making Hadramawt Ibadi (al-Mas'udi); al-Zirikli, al-A'lam vol. 4 p. 144, places the fatal battle near Sana'a.", sources: [source/muruj-al-dhahab, source/al-aalam], confidence: medium }

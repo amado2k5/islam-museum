@@ -26,13 +26,13 @@ born:
   derived: true
   note: "ولد سنة أربع وستين وأربعمائة {cite:shadharat-dhahab p. 609}؛ التحويل مشتق."
 died:
-  edtf: "1147-08~"
-  hijri: "0542-04"
+  edtf: "1146-09~"
+  hijri: "0541-04"
   calendar: julian
-  precision: day
+  precision: month
   status: tradition
   derived: true
-  note: "توفي بكرة الاثنين ثاني عشر ربيع الآخر سنة اثنتين وأربعين وخمسمائة {cite:shadharat-dhahab p. 610}؛ التحويل مشتق."
+  note: "توفي بكرة الاثنين ثاني عشر ربيع الآخر {cite:shadharat-dhahab p. 610}؛ التحويل مشتق. The printing read here (Shadharat al-Dhahab, vol. 6 pp. 210-211) lists him in the year 541 AH, not 542; the earlier year in this record is corrected."
 relations:
   - { type: teacher_of, target: person/ibn-al-jawzi, sources: [source/shadharat-dhahab] }
   - { type: died_in, target: place/baghdad, sources: [source/shadharat-dhahab] }

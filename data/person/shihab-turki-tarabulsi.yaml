@@ -2,7 +2,7 @@ id: person/shihab-turki-tarabulsi
 class: person
 label: { ar: "شهاب الدين التركي الطرابلسي", en: "Shihab al-Din al-Turki al-Tarabulsi", es: "Shihab al-Din al-Turki al-Tarabulsi", fr: "Shihab al-Din al-Turki al-Tarabulsi", ur: "شہاب الدین الترکی الترابلسی" }
 names:
-  - { kind: full, lang: ar, value: "شهاب الدين التركي الطرابلسي الدمشقي الشافعي" }
+  - { kind: full, lang: ar, value: "شهاب الدين أحمد بن حمزة التركي الطرابلسي الدمشقي الشافعي الصوفي" }
 gender: male
 roles: [quran-reciter, scholar]
 traditions: [sunni]
@@ -18,7 +18,7 @@ summary:
   ur: "طرابلس کی مسجد کا امام - ایک متقی شخص جو 'ہر دن اور رات میں دو رکعتوں میں پورا قرآن پڑھتا تھا'؛ d 920 {cite:shadharat-dhahab p. 470}۔"
   tr: "Şihabeddin el-Turki el-Terabülsi el-Dimashqi el-Şafii; Şam'daki Trablus Camii'nde namaz kılardı ve iman ve erdemli bir adamdı. Her gün ve gece iki rekatta tüm Muşaf'ı okurdu; 920 Hicri yılında vefat etti {cite:shadharat-dhahab p. 470}."
   id: "Shihab al-Din al-Turki al-Tarabulsi al-Dimashqi al-Shafi'i; ia biasa shalat di Masjid Tripoli di al-Sham dan merupakan orang yang beriman dan berbudi batu. Ia biasa membaca seluruh Mushaf setiap hari dan malam dalam dua rak'ah; ia meninggal pada tahun 920 H {cite:shadharat-dhahab p. 470}."
-died: { edtf: "1514/1515", hijri: "0920", calendar: julian, precision: year, status: tradition, derived: true, note: "920؛ التحويل مشتق {cite:shadharat-dhahab p. 470}", sources: [source/shadharat-dhahab] }
+died: { edtf: "1514-12-22", hijri: "0920-11-05", calendar: julian, precision: day, status: tradition, derived: true, note: "920؛ التحويل مشتق {cite:shadharat-dhahab p. 470}. Shadharat al-Dhahab vol. 10 p. 138 (al-Nu'aymi): Friday, the fifth of Dhu al-Qa'da (one printing: Thursday); 5 Dhu al-Qa'da 920 converts (tabular, derived) to Friday 22 December 1514 Julian.", sources: [source/shadharat-dhahab] }
 provenance:
   layer: own-research
   source: "شذرات الذهب — ابن العماد ⁦(ط مكتبة المثنى 1351، ج8، سنة 920)⁩، قراءة آبل فيجن"
@@ -42,3 +42,4 @@ occupations:
     sources: [source/shadharat-dhahab]
 relations:
   - { type: lived_in, target: place/damascus, confidence: low, note: "Association inferred from the nisba 'الدمشقي'; specific birthplace or residence is not individually documented.", sources: [source/shadharat-dhahab] }
+born: { edtf: "1431-06/1431-07", hijri: "0834-10", calendar: julian, precision: month, status: tradition, derived: true, note: "Ibn al-Imad, Shadharat al-Dhahab, vol. 10 p. 137: born in Shawwal 834 AH; Shawwal 834 spans 12 June to 10 July 1431 (Julian), tabular conversion.", sources: [source/shadharat-dhahab] }

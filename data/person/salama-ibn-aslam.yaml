@@ -19,8 +19,8 @@ summary:
 wings: [people]
 regions: [arabia]
 periods: [period/prophetic-era]
-sources: [source/al-aalam, source/ibn-hajar-isaba]
-died: { edtf: "0634", hijri: "0013", calendar: julian, precision: year, status: tradition, derived: true, note: "Killed on the day of Abu Ubayd's bridge (Abu Hatim, al-Isaba p. 596); CE year converted from the Hijri", sources: [source/ibn-hajar-isaba] }
+sources: [source/al-aalam, source/ibn-hajar-isaba, source/usd-ghaba]
+died: { edtf: "0634", hijri: "0013", calendar: julian, precision: year, status: debated, derived: true, note: "Killed on the day of Abu Ubayd's bridge (Abu Hatim, al-Isaba p. 596); CE year converted from the Hijri. Ibn al-Athir (Usd al-Ghaba, vol. 2 p. 270, from Abu Hatim via Abu Umar) and al-Zirikli (al-A'lam, vol. 3 p. 112) give 14 AH; the record of the battle dates it to 13 AH (al-Baladhuri).", sources: [source/ibn-hajar-isaba, source/usd-ghaba, source/al-aalam] }
 relations:
   - { type: traveled_to, target: place/badr, sources: [source/al-aalam] }
   - { type: member_of, target: group/sahaba, sources: [source/al-aalam] }

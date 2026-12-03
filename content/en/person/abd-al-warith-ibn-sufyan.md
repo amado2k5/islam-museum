@@ -4,7 +4,7 @@ lang: en
 source_lang: ar
 translators: ["Claude Code (OCR-harvest worker A), claude-opus-5-5, translation from the Arabic, run ocr-harvest-2026-11-04"]
 status: { review: published }
-provenance: { generated_by: "Claude Code (OCR-harvest worker A)", model: claude-opus-5-5, run: ocr-harvest-2026-11-04, source: "al-Tamhid, al-Furqan ed. 2017 vol. 1, editor's introduction p. 13" }
+provenance: { generated_by: "Claude Code subagent (prose-gaps person)", model: claude-sonnet-5-5, run: prose-gaps-vast-28, source: "Ibn al-Imad, Shadharat al-Dhahab, vol. 4 p. 504 (extracted text); earlier text of the page kept (al-Tamhid, al-Furqan ed.)" }
 ---
 ## Summary
 'Abd al-Warith b. Sufyan b. Jabrun b. Sulayman of Cordoba (317–395 AH) was one of the teachers from whom [[person/ibn-abd-al-barr|Ibn 'Abd al-Barr]] transmitted most, and the channel through which he received the learning of [[person/qasim-ibn-asbagh|Qasim b. Asbagh]]. {cite:tamhid-furqan-2017-v1 p. 13}
@@ -14,3 +14,7 @@ He began studying with Qasim b. Asbagh in 333 AH and heard most of his transmiss
 
 ## What Ibn 'Abd al-Barr took from him
 Ibn 'Abd al-Barr read with him Qasim b. Asbagh's *Musannaf* on the Sunan, and Ibn Qutayba's *al-Ma'arif* and *Sharh Gharib al-Hadith*, as al-Humaydi records. {cite:tamhid-furqan-2017-v1 p. 13}
+
+## In Ibn al-Imad: Shadharat al-Dhahab
+
+Among the events of 395 AH Ibn al-Imad names Abd al-Warith ibn Sufyan, Abu al-Qasim al-Qurtubi, the hafiz, known as al-Habib. He says that he transmitted much from Qasim ibn Asbagh and was among the most reliable of people regarding him, that he died when five days of Dhu al-Hijja remained, and that Abu Umar ibn Abd al-Barr took much from him. {cite:shadharat-dhahab vol. 4 p. 504}

@@ -1,12 +1,15 @@
 ---
 id: person/abdallah-al-shabrawi
 lang: ar
-source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/abdallah-al-shabrawi.md}
+source_lang: ar
+translators: []
+provenance: { generated_by: "Claude Code subagent (prose-gaps verifier)", model: claude-sonnet-5-5, run: prose-gaps-vast-29, source: "الزركلي، الأعلام، ج4 ص130، النص المستخرج" }
 ---
 ## نظرة عامة
-عبد الله بن محمد بن أمير الشبراوي كان فقها مصريا كتب أيضا شعرا، وكان يشغل رئاسة الأزهر. يعلن الزركلي ميلاده في عام 1091 ه، 1680 م، ووفاته في 1171 ه، 1758 م {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 130}.
+عبد الله بن محمد بن عامر الشبراوي فقيه مصري له نظم، وقد تولى مشيخة الأزهر. يذكر الزركلي ميلاده سنة 1091هـ الموافقة 1680م ووفاته سنة 1171هـ الموافقة 1758م {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 130}.
 
 ## أعماله
-ذكر الزركلي من بين كتبه "شرق الصدر في غزوات بدر" المطبوعة؛ مجموعة شعرية أطلق عليها مناحة الطاف في مديح الأشرف، مطبوعة؛ "أنوان البيان، نصائح وأقوال"، مطبوعة؛ و"الكتاب بحب الأشرف"، مطبوعة، ونسخ منها بخط يده في مكتبة الرباط بين كتب الكتاني. وتوجد إحدى كتاباته المخطوطة أيضا في مكتبة الرباط، في مجموعة 1282 كتاني {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 130}.
+يذكر الزركلي من كتبه «شرح الصدر في غزوة بدر» مطبوعاً؛ وديوان شعر سماه «منائح الألطاف في مدائح الأشراف» مطبوعاً؛ و«عنوان البيان» في النصائح والحكم مطبوعاً؛ و«الإتحاف بحب الأشراف» مطبوعاً، وله منه نسخ بخطه في خزانة الرباط من كتب الكتاني. وله «ثبت» مخطوط في خزانة الرباط ضمن المجموع 1282 كتاني {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 130}.
+
+## تاريخ الوفاة
+يذكر الزركلي في الحاشية أن «سلك الدرر» يجعل وفاته سنة 1172هـ، وأن أحمد خيري نبّهه إلى أن الجبرتي ذكر وفاته يوم الخميس السادس من ذي الحجة سنة 1171هـ فرجّح الزركلي هذا القول {cite:al-aalam vol. 4 p. 130}.
