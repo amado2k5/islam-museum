@@ -2,20 +2,14 @@
 id: person/al-mutadid-billah-cairo
 lang: fr
 source_lang: en
-translation_of: ar@ccf2e4757a93f775255fa52ecd46bb339dcc0049
-translators:
-- Devin (OPUS-MT), draft translation
-provenance:
-  generated_by: Devin
-  model: Helsinki-NLP/opus-mt-tc-big-en-fr@6e06286
-  run: fr-corpus-person-05-06
-  source: content/en/person/al-mutadid-billah-cairo.md and localized fields from data/person/al-mutadid-billah-cairo.yaml
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/al-mutadid-billah-cairo.md}
 ---
-## Présentation
-Al-Mu'tadid billah, Abu al-Fath Abu Bakr ibn al-Mustakfi, un calife abbasside au Caire qui a régné entre 753 et 763 de l’hégire. {cite:tarikh-khulafa-minhaj-1434 p. 753-755}
+## Vue d'ensemble
+Al-Mu'tadi Billah, Abu al-Fath Abu Bakr ibn al-Mustaskafi, était un calife abbasside au Caire qui régna de 753 à 763 H. {cite:tarikh-khulafa-minhaj-1434 p. 753-755}
 
 ## Sa vie
-Il reçut le serment d’allégeance après la mort de son frère al-Hakim en 753 de l’hégire, par un rendez-vous de lui. Al-Suyuti le décrit comme bon, humble et aimant les gens de l'apprentissage. Il est mort à Jumada al-Ula 763 de l’hégire. {cite:tarikh-khulafa-minhaj-1434 p. 753-755}
+Il gagna la loyauté après la mort de son frère Al-Hakim en 753 H en le nommant. Al-Suyuti le décrivit comme gentil, humble et amoureux du savoir. Il mourut le vendredi Al-Ula en 763 H. {cite:tarikh-khulafa-minhaj-1434 p. 753-755}
 
-## Dans ses jours
-Al-Suyuti dit que le sultan al-Mansour Abu Bakr a été destitué en son temps pour sa corruption, et a été exilé à Qus et tué là-bas. Al-Suyuti voit cela comme une récompense pour ce que le père du sultan avait fait au calife. {cite:tarikh-khulafa-minhaj-1434 p. 753-755}
+## Au cours de sa vie
+Al-Suyuti déclara que le sultan Mansur Abu Bakr fut renversé à son apogée en raison de corruption, exilé chez un prêtre, puis tué là-bas. Al-Suyuti considéra cela comme une punition pour ce que le père du sultan avait fait au calife. {cite:tarikh-khulafa-minhaj-1434 p. 753-755}

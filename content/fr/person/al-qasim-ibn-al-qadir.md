@@ -2,14 +2,8 @@
 id: person/al-qasim-ibn-al-qadir
 lang: fr
 source_lang: en
-translation_of: ar@d1440d159070d47c68204de00bcb6620e43e04f2
-translators:
-- Devin (OPUS-MT), draft translation
-provenance:
-  generated_by: Devin
-  model: Helsinki-NLP/opus-mt-tc-big-en-fr@6e06286
-  run: fr-corpus-person-05-10
-  source: content/en/person/al-qasim-ibn-al-qadir.md and localized fields from data/person/al-qasim-ibn-al-qadir.yaml
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/al-qasim-ibn-al-qadir.md}
 ---
-## Présentation
-Abu'l-Qasim, fils du calife al-Qadir bi'llah ; il est mort la veille de samedi, la dernière nuit de Jumada II 418 - son frère Abu Ja'far (plus tard al-Qa'im) a prié sur lui, le peuple a marché avec sa bière de la tête du pont au mausolée Rusafa, Abu'l-Hasan b et les tambours de l'État se turent pendant vingt jours. {cite:muntazam-ibn-al-jawzi j.8 p.376}
+## Résumé
+Abu al-Qasim ibn Khalifah al-Qadir Billah mourut samedi soir, la nuit laissée à Jumada al-Akhirah en 418 H. Son frère Abu Ja'far (qui devint le chef après lui) dirigea la prière funéraire, et le peuple accompagna ses funérailles depuis l'extrémité du pont jusqu'à la terre de Rusafa. Abu al-Hasan ibn Isa ibn al-Muqtadir répéta la prière funèbre pour lui, et le tambour d'État cessa pendant vingt jours. {cite:muntazam-ibn-al-jawzi j.8 p.376}

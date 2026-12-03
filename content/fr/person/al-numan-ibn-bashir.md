@@ -2,44 +2,42 @@
 id: person/al-numan-ibn-bashir
 lang: fr
 source_lang: en
-translation_of: ar@6d7116b9a7be8d3659410e0b0e7de8e679b85f91
-translators:
-- Devin (OPUS-MT), draft translation
-provenance:
-  generated_by: Devin
-  model: Helsinki-NLP/opus-mt-tc-big-en-fr@6e06286
-  run: fr-corpus-person-05-09
-  source: content/en/person/al-numan-ibn-bashir.md and localized fields from data/person/al-numan-ibn-bashir.yaml
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/al-numan-ibn-bashir.md}
 ---
-## Présentation
-[[person/al-numan-ibn-bashir|Al-Nu'man ibn Bashir al-Ansari]], du Khazraj, le premier enfant né à l'Ansar après l'Hégire selon un compte, et lui et ses parents étaient Compagnons. Il a raconté du Prophète, a gouverné Homs et puis Kufa dans le temps de Mu'awiya, et a été tué après la bataille de Marj Rahit en 64 de l’hégire. {cite:usd-al-ghaba p.1193-1194}
+
+## Résumé
+[[person/al-numan-ibn-bashir|Al-Nu'man bin Bashir Al-Ansari]], de Khazraj, le premier fils des Ansar après la migration, selon le proverbe, et lui et ses parents étaient amis. Il raconta le Prophète, gouverneur de Homs puis de Koufa sous le règne de Muawiyah, et fut tué après Marj Rahit en 64 H {cite:usd-al-ghaba ص1193-1194}.
 
 ## Lignée et naissance
-Il était al-Nu'man ibn Bashir ibn Tha'laba ibn Sa'd ibn Khallas al-Ansari al-Khazraji, et sa kunya était Abu Abd Allah. Sa mère était Amra, fille de Rawaha, la sœur d'Abd Allah ibn Rawaha. {cite:usd-al-ghaba p.1193}
+Il était al-Nu'man ibn Bashir ibn Tha'labah ibn Sa'd ibn Khallas al-Ansari al-Khazraji, et son tuteur était Abu Abdallah. Sa mère était Umrah bint Rawaha, sœur d'Abdallah ibn Rawaha. {cite:usd-al-ghaba ص1193}.
 
-Il est né huit ans et sept mois avant la mort du Prophète, bien qu'il soit dit six ans ; le premier est le sondeur selon Ibn al-Athir. Ibn al-Zubayr a dit qu'al-Nu'man avait six mois de plus que lui. {cite:usd-al-ghaba p.1193}
+Il est né huit ans et sept mois avant la mort du Prophète, et certains disent six ans, mais le premier est plus authentique selon Ibn al-Athir. Ibn al-Zubayr a dit qu'al-Nu'man avait six mois de plus que lui. {cite:usd-al-ghaba ص1193}.
 
-## Ceux qui lui ont raconté
-Ses deux fils Muhammad et Bashir ont raconté de lui, avec al-Sha'bi, Humayd ibn Abd al-Rahman, Khaythama, Simak ibn Harb, Salim ibn Abi al-Ja'd, Abu Ishaq al-Sabi'i, Abd al-Malik ibn Umayr et d'autres. {cite:usd-al-ghaba p.1193}
+## Un roman à son sujet
+Ses deux fils Muhammad et Bashir, Al-Sha'bi, Humayd ibn Abd al-Rahman, Khaythama, Samak ibn Harb, Salim ibn Abi al-Ja'd, Abu Ishaq al-Subai'i, Abd al-Malik ibn Umair, et d'autres ont raconté son texte {cite:usd-al-ghaba ص1193}.
 
-Parmi ses hadiths, on trouve que son père l'a amené au Prophète et lui a dit qu'il avait donné un esclave à ce fils, et le Prophète a dit : "Avez-vous donné à tous vos fils une telle chose ?" Il a dit non, et le Prophète a dit : « Reprenez-la." Al-Bukhari et Muslim racontent cela. {cite:usd-al-ghaba p.1193}
+Parmi les hadiths, il y a que son père l'a amené au Prophète et a dit : « C'est l'abeille de son enfant quand il était enfant. » Le Prophète a dit : « Votre fils a-t-il mangé des abeilles comme ça ? » Il a dit : Non. Il a dit : « Alors rends-le. » Cela est également raconté par al-Bukhari et Muslim {cite:usd-al-ghaba ص1193}.
 
-Le plus connu est le hadith "Le licite est clair, l'illégal est clair, et entre eux sont des questions douteuses", relaté de lui par al-Sha'bi et transmis par al-Tirmidhi. Ibn Abd al-Barr a dit que certaines personnes du hadith n'acceptent pas que les Cha'bi l'aient entendu du Prophète, mais pour lui c'est sain parce que les Cha'bi disent qu'il l'a entendu du Prophète. {cite:usd-al-ghaba p.1193}
+L'un des plus célèbres est le hadith : « Ce qui est valable est clair, ce qui n'est pas valide est clair, et parmi eux se trouvent des choses douteuses », narré par Al-Sha'bi et narré par Al-Tirmidhi. {cite:usd-al-ghaba ص1193}. Abu Umar (Ibn Abd al-Barr) a dit que certains érudits du hadith ne recevaient pas authentiquement son écoute du Prophète, et selon lui, cela est justifié car al-Sha'bi a dit l'avoir entendu du Prophète. {cite:usd-al-ghaba ص1193}.
 
-## Son gouvernement et sa mort
-Mu'awiya l'a nommé sur Homs, puis sur Kufa, et après lui son fils Yazid l'a nommé sur elle. Son inclination était vers Mu'awiya et son fils Yazid. {cite:usd-al-ghaba p.1193}
+## Le mandat du gouverneur et sa mort
+Muawiyah le nomma chef de Homs, puis de Koufa, et après cela, son fils Yazid le nomma là-bas. Son affection était pour Muawiya et son inclination envers lui-même et son fils Yazid {cite:usd-al-ghaba ص1193}.
 
-Lorsque Mu'awiya le congédia de Koufa et le nomma au-dessus de Homs, le chef de Hamdan, al-A'sha, vint à lui pour lui demander sa prime. Al-Nu'man a rassemblé les gens de Homs et a dit que l'homme était leur cousin et leur demandait de l'aide. Ils régnaient sur eux-mêmes deux dinars de chaque homme sur le traitement, de sorte que quarante mille dinars lui sont venus du trésor public. Il les prit et récita des versets le louant. {cite:usd-al-ghaba p.1194}
+Lorsque Muawiya le fit sortir de Koufa et le conduisit à Homs, il alla voir Asha Hamdan pour chercher ses relations. Al-Nu'man rassembla les habitants de Homs et leur dit que cet homme était leur cousin et qu'il les avait expulsés. Ils condamnèrent chaque personne en cadeau à deux dinars, soit quarante mille dinars provenant du trésor de l'État, alors il accepta et récita des versets d'éloge {cite:usd-al-ghaba ص1194}.
 
-Quand Mu'awiya ibn Yazid est mort, il a appelé les gens en Syrie pour prêter allégeance à Abd Allah ibn al-Zubayr. Les gens de Homs n'étaient pas d'accord avec lui, et il quitta Homs. Ils le suivirent et le tuèrent après la bataille de Marj Rahit, en l’an 64 de l’hégire, à Dhu al-Hijja. {cite:usd-al-ghaba p.1193}
+Lorsque Muawiya ibn Yazid mourut, il appela le peuple syrien à prêter allégeance à Abdallah ibn al-Zubayr, mais le peuple de Homs s'opposa à lui, alors il partit, puis le suivirent et le tuèrent après la bataille de Marj Rahit en l'an soixante-quatre à Dhu al-Hijjah {cite:usd-al-ghaba ص1193}.
 
-Ibn al-Athir l’a décrit comme généreux, généreux, poète et courageux. {cite:usd-al-ghaba p.1193}
+Ibn al-Athir le décrivit comme généreux, généreux et un poète courageux {cite:usd-al-ghaba ص1193}.
 
 ## Pour les jeunes visiteurs
-Al-Nu'man ibn Bashir était un compagnon Ansari, né après l'Hégire, et le premier enfant de l'Ansar né après elle selon un récit. Il a raconté du Prophète, et a gouverné Homs et puis Kufa dans les jours de Mu'awiya. Après la mort de Mu'awiya ibn Yazid, les habitants de Homs l'ont tué.
+Al-Nu'man ibn Bashir était un compagnon des Ansar, né après la Hijrah, et selon certaines opinions, il était le premier fils des Ansar après lui. Il a raconté le Prophète : il régna sur Homs puis sur Koufa pendant le règne de Muawiyah, puis le peuple de Homs le tua après la mort de Muawiyah ibn Yazid.
 
-## Notes pour les chercheurs
-- La date de sa naissance est contestée : huit ans et sept mois avant la mort du Prophète, ou six ans. Ibn al-Athir a préféré le premier sans indiquer la base de la préférence. Les deux points de vue sont enregistrés tels qu'ils ont été rapportés.
-- Le hadith "le légitime est clair" est donné par Ibn al-Athir avec la chaîne d'al-Tirmidhi ; la note d'Ibn Abd al-Barr sur l'audition d'al-Sha'bi est enregistrée. La chaîne n'a pas été jugée ici.
-- L'entrée repose sur "Usd al-Ghaba" (pp. 1193-1195) seul. Sa biographie dans al-Istiab, Siyar A'lam al-Nubala' et Tahdhib al-Kamal n'a pas encore été lue, ni les détails historiques de son règne à Homs et Kufa à al-Tabari ; ceux-ci seront ajoutés une fois extraits.
-- L'histoire des quarante mille dinars est rapportée par les livres de nouvelles comme Ibn al-Athir la donne ; elle n'a pas été vérifiée dans une deuxième source.
+## Note aux chercheurs
+- La date de sa naissance fait l'objet de débats : huit ans et sept mois avant la mort du Prophète, ou six ans, et Ibn al-Athir préfère la première sans mentionner une chaîne de préférences. Les deux opinions sont présentées telles qu'elles sont aujourd'hui.
+- Le hadith « Halal Bayn » fut rapporté par Ibn al-Athir via la chaîne de transmission depuis al-Tirmidhi, et il mentionna que certains érudits du hadith ne valident pas l'opinion publique qu'il a entendue ; nous n'avons pas encore évalué cette chaîne ici.
+- Ce matériel est entièrement basé sur le « Lion de la forêt » (pp. 1193–1195). Je n'ai pas lu sa biographie dans Al-Isti'ab, Siyar A'lam al-Nubala et Tahdhib al-Kamal, ni les détails historiques de ses règnes à Homs et Koufa dans l'Histoire d'Al-Tabari, et ils ont été ajoutés après extraction.
+- L'histoire des quarante mille dinars est racontée par un journal rapporté par Ibn al-Athir ; nous ne l'avons pas vérifiée dans la seconde source.
+
+## Dans l'Encyclopédie du contenu islamique
+La carte indique qu'il s'agit d'Al-Nu'man ibn Bashir ibn Saad Al-Ansari Al-Khazraji, né huit ans avant la mort du Prophète, et qu'il était une personne très généreuse {cite:islamenc 108/10274}.

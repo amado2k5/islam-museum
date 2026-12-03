@@ -2,14 +2,8 @@
 id: person/al-muhajir-ibn-qunfudh
 lang: fr
 source_lang: en
-translation_of: ar@8e1cc01c9cf00e3c80f1d1c965f454ba36719b66
-translators:
-- Devin (OPUS-MT), draft translation
-provenance:
-  generated_by: Devin
-  model: Helsinki-NLP/opus-mt-tc-big-en-fr@6e06286
-  run: fr-corpus-person-05-03
-  source: content/en/person/al-muhajir-ibn-qunfudh.md and localized fields from data/person/al-muhajir-ibn-qunfudh.yaml
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/al-muhajir-ibn-qunfudh.md}
 ---
 ## Résumé
-Al-Muhajir ibn Qunfudh ibn Umayr, un Qurashi du clan Taym et un compagnon. Certains disent que son nom était Amr ; le titre al-Muhajir est dit venir de la remarque du Prophète quand il est venu à lui. Certains disent qu’il a embrassé l’islam le jour de la conquête de La Mecque, s’est installé à Bassorah et y est mort. Il a raconté du Prophète ; Abu Sasan Hussayn ibn al-Mundhir a raconté de lui. Abu Dawud, al-Nasa'i et Ibn Majah l'enregistrent. Dates non données. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13368}
+Al-Muhajir ibn Qunfudh ibn Umair al-Qurashi al-Taymi, un compagnon du Prophète, était dit qu'il s'appelait Amr, et il fut surnommé al-Muhajir parce qu'il vint voir le Messager d'Allah et lui dit qu'il s'agissait d'un véritable émigrant. On dit aussi qu'il embrassa l'islam le jour de la conquête de La Mecque, s'installa à Bassorah et y mourut. Il narrait à partir du Prophète, et Abu Sasan Husayn ibn al-Mundhir narrait à partir de lui. Abu Dawood, al-Nasa'i et Ibn Majah narraient de lui. (?-?). {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13368}

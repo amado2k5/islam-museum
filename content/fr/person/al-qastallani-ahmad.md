@@ -2,23 +2,17 @@
 id: person/al-qastallani-ahmad
 lang: fr
 source_lang: en
-translation_of: ar@360c7bf24bc4469fa1aebd6161f41bb3aea6fe69
-translators:
-- Devin (OPUS-MT), draft translation
-provenance:
-  generated_by: Devin
-  model: Helsinki-NLP/opus-mt-tc-big-en-fr@6e06286
-  run: fr-corpus-person-05-11
-  source: content/en/person/al-qastallani-ahmad.md and localized fields from data/person/al-qastallani-ahmad.yaml
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/al-qastallani-ahmad.md}
 ---
-## Présentation
-Ahmad al-Qastallani, juriste malikite, ascète et modèle, élève de Cheikh Abou Abdallah al-Qurashi ; Il a entendu parler d'Abdallah b. Buri, a enseigné et a donné la fatwa en Égypte, puis a habité par le Haram à La Mecque un certain temps et - après la mort de son Cheikh - a épousé sa femme vertueuse et noble Umm Walad Qutb al-Din. {cite:shadharat-dhahab p. 187}
+## Résumé
+Ahmad al-Qastalani, juriste maliki, ascète et érudit exemplaire, élève du cheikh Abu Abdullah al-Qurashi ; il a entendu parler d'Abdullah ibn Bari, a étudié en Égypte, a émis une fatwa, puis est resté quelque temps à La Mecque et, après la mort de son cheikh, a épousé une épouse véritable et noble, la mère de son fils Qutb al-Din. {cite:shadharat-dhahab p. 187}
 
-## Son récit
-Il a raconté que le peuple de Médine a souffert la sécheresse : ils ont prié pour la pluie sur leur jour et n'ont pas été pluvieux - puis il a fait de la nourriture pour les faibles et a prié avec les habitants du Haram, et ils ont été pluvieux. il a une œuvre rassemblant les paroles et le karamat de son Cheikh al-Qurashi. {cite:shadharat-dhahab p. 187}
+## L'histoire
+On raconte que les habitants de Médine étaient des bardes, donc ils cherchèrent de l'eau ce jour-là mais n'en fournirent pas. Puis il fournit de la nourriture aux faibles et chercha de l'eau auprès des voisins, alors ils lui en donnèrent ; il avait une œuvre dans laquelle il recueillait les paroles et les miracles de son maître Al-Qurashi. {cite:shadharat-dhahab p. 187}
 
-## Dans Ibn Khallikan
-Ibn Khallikan le nomme Shaykh Abu al-'Abbas Ahmad ibn 'Ali al-Qastallani et dit qu'il a tenu compagnie à Shaykh Abu 'Abd Allah al-Qurashi, a bénéficié de lui et transmis de lui, et a rassemblé ses paroles et tout ce qui venait de lui dans un grand volume, qu'Ibn Khallikan a vu et cité. {cite:wafayat-ayan}
+## Chez Ibn Khallikan
+Ibn Khallikan l'appela Cheikh Abu al-Abbas Ahmad ibn Ali al-Qastalani, et dit qu'il accompagna le Cheikh Abu Abdullah al-Qurashi, bénéficia de lui, racontait de lui, rassembla ses paroles et ce qui lui fut révélé dans un seul grand volume, et qu'il en fit une revue et en tira parti de ce livre. {cite:wafayat-ayan}
 
-## Note sur ce compte rendu
-Un enregistrement en double avec l'id `person/al-qastalani` a été fusionné en celui-ci ; cet id reste comme un alias pointant ici. Il n'est pas le même homme que Shihab al-Din Ahmad ibn Muhammad al-Qastallani (mort en 923 de l’hégire), le commentateur de Sahih al-Bukhari, qui a son propre dossier : [[person/al-qastallani-shihab-al-din|al-Qastallani Shihab al-Din]].
+## Notes dans les notes
+Fusionnez dans cet enregistrement un enregistrement dupliqué qui possède un identifiant. `person/al-qastalani`, et le terme bien connu reste un pseudonyme qui s'y réfonce. Il n'est pas Shihab al-Din Ahmad ibn Muhammad al-Qastalani (mort en 923 H), un commentateur de Sahih al-Bukhari, et possède des notes indépendantes : [[person/al-qastallani-shihab-al-din|Al-Qastallani Shihab al-Din]].

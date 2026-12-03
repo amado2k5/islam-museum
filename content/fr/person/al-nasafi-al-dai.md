@@ -2,20 +2,14 @@
 id: person/al-nasafi-al-dai
 lang: fr
 source_lang: en
-translation_of: ar@a05f4dee2e9e2a499d78b154e18305edbaa0adf5
-translators:
-- Devin (OPUS-MT), draft translation
-provenance:
-  generated_by: Devin
-  model: Helsinki-NLP/opus-mt-tc-big-en-fr@6e06286
-  run: fr-corpus-person-05-08
-  source: content/en/person/al-nasafi-al-dai.md and localized fields from data/person/al-nasafi-al-dai.yaml
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/al-nasafi-al-dai.md}
 ---
-## Présentation
-Abu Abd Allah Muhammad ibn Ahmad al-Nasafi al-Nakhshabi, l'un des auteurs de l'Isma'ilis. {cite:fihrist-ibn-al-nadim p. 673}
+## Vue d'ensemble
+Abu Abdullah Muhammad ibn Ahmad al-Nasfi al-Nakhshabi, l'un des écrivains ismaéliens. {cite:fihrist-ibn-al-nadim p. 673}
 
 ## Ses œuvres
-Ibn al-Nadim lui attribue le livre "Unwan al-Din", le livre "Usul al-Shar'" et le livre "al-Da'wa al-Mutajjaba". {cite:fihrist-ibn-al-nadim p. 673}
+Ibn al-Nadim l'attribua au livre « Unwan al-Din », au livre « L'origine de la charia » et au livre « Mutajjiba Da'wah ». {cite:fihrist-ibn-al-nadim p. 673}
 
-## Dans le Khurasan
-Ibn al-Nadim raconte qu'il a succédé à al-Marwazi dans le Khurasan, et a amené Nasr ibn Ahmad dans l'appel. Il accusa Nasr de l'argent du sang d'al-Marwazi, et affirma qu'il l'enverrait au souverain du Maghrib qui détenait l'imamate. Puis il rejoignit Nasr et tomba malade  ; il regretta d’avoir répondu à al-Nassafi et de l’avoir fait savoir, et mourut. {cite:fihrist-ibn-al-nadim p. 266}
+## Du Khorasan
+Ibn al-Nadim raconta qu'il remplaça al-Marwazi au Khorasan et amena Nasr ibn Ahmad à la mission. Nasr fut chargé de payer le sang d'al-Marwazi et prétendit l'envoyer au souverain marocain détenant le sacerdoce. Il rejoignit alors Nasr et tomba malade ; il regretta le refus d'al-Nasrfi, l'annonça et mourut. {cite:fihrist-ibn-al-nadim p. 266}

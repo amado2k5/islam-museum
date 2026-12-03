@@ -2,14 +2,8 @@
 id: person/al-mufaddal-ibn-salama
 lang: fr
 source_lang: en
-translation_of: ar@92be843b316fda643645d150e3e7b43e4a336a63
-translators:
-- Devin (OPUS-MT), draft translation
-provenance:
-  generated_by: Devin
-  model: Helsinki-NLP/opus-mt-tc-big-en-fr@6e06286
-  run: fr-corpus-person-05-02
-  source: content/en/person/al-mufaddal-ibn-salama.md and localized fields from data/person/al-mufaddal-ibn-salama.yaml
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/al-mufaddal-ibn-salama.md}
 ---
 ## Résumé
-Al-Mufaddal ibn Salama ibn Asim, Abu Talib al-Dabbi, un philologue connu pour ses travaux sur les arts de la littérature et les significations du Coran. Il a étudié avec Ibn al-A'rabi et d'autres savants bien connus, et al-Suli et d'autres ont étudié avec lui. Ses œuvres incluent al-Bari' fi ilm al-lugha et Diya' al-qulub sur les significations du Coran {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13763}. Le livre donne sa mort en 290 de l’hégire.
+Al-Mufaddal ibn Salamah ibn Asim, Abu Talib al-Dhabi, était un linguiste et auteur d'œuvres célèbres dans les arts littéraires et la signification du Coran. Il étudia sous la direction d'Ibn al-A'rabi et d'autres érudits renommés, ainsi que d'al-Suli et d'autres. Parmi ses œuvres figurent « Al-Bari » fi « ilm al-Lugha » et le livre « Diya al-Qulub » sur la signification du Coran. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13763}. Sa date de décès est consignée dans le livre (?-290 H).

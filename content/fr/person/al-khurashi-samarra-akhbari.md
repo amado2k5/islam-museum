@@ -2,10 +2,10 @@
 id: person/al-khurashi-samarra-akhbari
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/al-khurashi-samarra-akhbari.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/al-khurashi-samarra-akhbari.md}
 ---
-## Vue d'ensemble
-Al-Kharashi, un Irakien originaire de Samarra, akhbari et auteur. Il rassembla des phrases et des anecdotes pleines d'esprit, et était original dans ses écrits. Il mourut en 327 H (938 ap. J.-C.), selon l'« Encyclopédie des érudits notables et des hommes de lettres ». {cite:mawsuat-a3lam-ulama-adaba}
+## Résumé
+Al-Kharashi était un Irakien originaire de Samarra, journaliste et auteur. Il collectionnait du sel et des anecdotes, et faisait preuve de créativité dans ses œuvres. Il mourut en 327 H (938 apr. J.-C.), selon l'« Encyclopédie des notables des érudits et écrivains ». {cite:mawsuat-a3lam-ulama-adaba}
 
-Son nom personnel n'est pas enregistré dans les données du musée et nécessite une source supplémentaire.
+Son nom personnel n'est pas mentionné dans les données du musée et nécessite une source supplémentaire.

@@ -2,23 +2,16 @@
 id: person/al-mustansir-billah-egypt
 lang: fr
 source_lang: en
-translation_of: ar@406a7a9fc979fe40104d7aad87c86329e63663a4
-translators:
-- Devin (OPUS-MT), draft translation
-provenance:
-  generated_by: Devin
-  model: Helsinki-NLP/opus-mt-tc-big-en-fr@6e06286
-  run: fr-corpus-person-05-06
-  source: content/en/person/al-mustansir-billah-egypt.md and localized fields from
-    data/person/al-mustansir-billah-egypt.yaml
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/al-mustansir-billah-egypt.md}
 ---
-## Présentation
-Al-Mustansir billah II, Abu al-Qasim Ahmad ibn al-Zahir, le premier des califes Abbassides en Égypte. {cite:tarikh-khulafa-minhaj-1434 p.723-724}
+## Vue d'ensemble
+Al-Mustansir Billah II, Abu al-Qasim Ahmad ibn al-Zahir, premier calife abbasside en Égypte. {cite:tarikh-khulafa-minhaj-1434 p.723-724}
 
-## L’allégeance au Caire
-Il avait été emprisonné à Bagdad, et a été libéré quand les Tatars l'ont pris. Il s'est enfui vers les Arabes d'Irak. Il vint ensuite à Baybars, qui lui donna l'allégeance le 13 Rajab 659 de l’hégire, après que le califat eut été vacant pendant trois ans et demi. {cite:tarikh-khulafa-minhaj-1434 p.723-724}
+## Loyauté au Caire
+Il fut une fois emprisonné à Bagdad et libéré lorsque les Tatars le capturèrent. Il s'enfuit en Arabie irakienne. Puis il vint à Baybars, à laquelle il prêta allégeance le treizième jour de Rajab 659 H, après un califat vacant depuis trois ans et demi. {cite:tarikh-khulafa-minhaj-1434 p.723-724}
 
-## Partir pour l'Irak
-Il décida de se rendre en Irak, et le sultan l’équipa d’un million de dinars et soixante mille dirhams. Il a pris al-Hadhitha et Hit, puis a rencontré les Tatars. {cite:tarikh-khulafa-minhaj-1434 p.723-724}
+## Départ vers l'Irak
+Il décida d'aller en Irak, et le sultan augmenta ce montant d'un million de dinars et soixante mille dirhams. Il captura les villes de Haditha et Bahaba, puis rencontra les Tatars. {cite:tarikh-khulafa-minhaj-1434 p.723-724}
 
-Il a été perdu dans la bataille sur le troisième de Muharram 660 de l’hégire. On a dit qu'il a été tué, et il a été dit qu'il a survécu et s'est enfui. {cite:tarikh-khulafa-minhaj-1434 p.723-724}
+Il mourut lors de la troisième bataille de Muharram en 660 H. On dit qu'il mourut, tandis que d'autres affirment qu'il survécut et s'échappa. {cite:tarikh-khulafa-minhaj-1434 p.723-724}

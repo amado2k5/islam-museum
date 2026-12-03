@@ -2,17 +2,11 @@
 id: person/al-qurashi-jamal-al-din-muhammad-ibn-umar
 lang: fr
 source_lang: en
-translation_of: ar@6c28494bf636f31627ec6e9620c6de942de22f37
-translators:
-- Devin (OPUS-MT), draft translation
-provenance:
-  generated_by: Devin
-  model: Helsinki-NLP/opus-mt-tc-big-en-fr@6e06286
-  run: fr-corpus-person-05-12
-  source: content/en/person/al-qurashi-jamal-al-din-muhammad-ibn-umar.md and localized
-    fields from data/person/al-qurashi-jamal-al-din-muhammad-ibn-umar.yaml
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/al-qurashi-jamal-al-din-muhammad-ibn-umar.md}
 ---
-## Présentation
-Abu al-Fadl Jamal al-Din Muhammad ibn Umar al-Qurashi, un savant sunnite. Il est né en 628 de l’hégire (1231 de notre ère) et est mort en 702 de l’hégire (1303 de notre ère), et sa mère était de Merv. {cite:mawsuat-a3lam-ulama-adaba}
 
-Ses œuvres, ses professeurs et les autres détails de sa vie ne sont pas enregistrés dans les données et ont besoin d'une source supplémentaire. Les années de naissance et de décès sont consignées dans les registres.
+## Résumé
+Abu al-Fadl Jamal al-Din Muhammad ibn Umar al-Qurashi était un érudit sunnite. Il naquit en 628 H (1231 ap. J.-C.) et mourut en 702 H (1303 ap. J.-C.). Sa mère était originaire de Marw. {cite:mawsuat-a3lam-ulama-adaba}
+
+Des sources supplémentaires sont nécessaires : les écrits, les enseignants et autres détails de sa biographie ne sont pas mentionnés dans les données. Les années de naissance et de décès sont enregistrées dans le récit souvent transmis.

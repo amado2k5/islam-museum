@@ -2,21 +2,15 @@
 id: person/al-numan-qayl-dhi-ruayn
 lang: fr
 source_lang: en
-translation_of: ar@27c73c67b32ab73e591332647318e3cd9eccfe8e
-translators:
-- Devin (OPUS-MT), draft translation
-provenance:
-  generated_by: Devin
-  model: Helsinki-NLP/opus-mt-tc-big-en-fr@6e06286
-  run: fr-corpus-person-05-09
-  source: content/en/person/al-numan-qayl-dhi-ruayn.md and localized fields from data/person/al-numan-qayl-dhi-ruayn.yaml
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/al-numan-qayl-dhi-ruayn.md}
 ---
-## Présentation
-Al-Nu'man, le qayl de Dhi Ru'ayn, Mu'afir et Hamdan, l'un des qayls de Himyar. Le qayl, selon les chercheurs, est un roi en dessous du roi suprême. {cite:ibn-hisham-saqqa p. 235}
+## Vue d'ensemble
+Al-Nu'man, a-t-il dit, est Dhi Ru'in, Muafir, et Hamdan, l'un des Qilat Hamyar. Selon les chercheurs, il est un roi inférieur au plus haut roi. {cite:ibn-hisham-saqqa p. 235}
 
-## La lettre de l'Islam
-Il a écrit avec al-Harith et Nu'aym, les deux fils d'Abd Kulal, au Prophète annonçant leur islam, et le Prophète leur a écrit. Ibn Hisham dit que c'était à son retour de Tabuk. {cite:ibn-hisham-saqqa p. 235} Voir [[event/letter-of-himyar-kings|la lettre des rois de Himyar]] et [[group/himyar|Himyar]].
+## Lettres islamiques
+Il écrivit avec Al-Harith et Nuwayim, fils d'Abd al-Kalal, au Prophète pour annoncer leur conversion à l'islam, et le Prophète leur écrivit. Ibn Hisham a dit que cela s'est produit après son retour de Tabuk. {cite:ibn-hisham-saqqa p. 235} voir [[event/letter-of-himyar-kings|Sourate des rois de Himyar]] و [[group/himyar|Âne]].
 
-## Notes pour les chercheurs
-- La date estimée de l'Islam est d'environ 631 de notre ère ; il est approximatif et attribué au rapport.
-- Les pages sont 235-237 du quatrième volume de la biographie d'Ibn Hisham.
+## Note aux chercheurs
+- La date islamique estimée est autour de 631 apr. J.-C. ; il s'agit d'une estimation et est liée au rapport.
+- Les pages 235 à 237 proviennent du quatrième volume de la biographie d'Ibn Hisham.
