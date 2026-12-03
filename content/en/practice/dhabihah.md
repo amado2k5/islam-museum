@@ -2,13 +2,17 @@
 id: practice/dhabihah
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/practice/dhabihah.md}
 ---
 ## Overview
-In fiqh, dhabh contrasts with nahr: nahr is stabbing the upper chest — recommended for camels — while dhabh is for sheep and the like; 'aqr is a fatal wound to an animal wherever it cannot be reached for slaughter, by arrow or by beasts and birds of prey. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8380}
+Dalam hukum, 'dhab' berbeda dengan 'nahr': prosa adalah tusukan di dada atas—disarankan menjadi unta (unta)—sedangkan 'dhab' untuk domba dan sejenisnya; 'aqr' adalah luka fatal pada hewan yang tidak dapat dijangkau untuk disembelih, baik dengan panah maupun oleh hewan dan burung pemangsa. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8380}
 
-## Tadhkiya
-The verbal noun of dakkaytu — slaughtering or nahr; in usage, the means that permits eating a wild animal at will, and for the Hanafis the lawful way of preserving the animal's purity and permitting its flesh if edible, or its hide and hair if not. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8381}
+## Pemanasan
+Nama harfiah untuk dkaito — penyembelihan atau sungai; dalam penggunaan, ini adalah cara yang memungkinkan makan hewan liar kapan pun mereka mau, dan bagi Hanafi, ini adalah cara yang sah untuk menjaga kemurnian hewan dan membiarkan dagingnya jika bisa dimakan, atau kulit dan bulunya jika tidak. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8381}
 
-## Its effect
-Tadhkiya affects both the edible and the inedible animal; the conditions of the slaughterer and the slaughtered are detailed in the schools' treatments of dhaba'ih. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8381} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8412}
+## Pengaruhnya
+Pengorbanan ini memengaruhi hewan yang dapat dimakan maupun yang tidak dapat dimakan; serta rincian kondisi altar dan yang disembelih dalam perawatan hewan sekolah. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8381} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8412}
+
+## In the Encyclopedia of Islamic Content
+Taga mendefinisikan zakat sebagai pembuangan spesifik darah hewan, dengan menyebutkan dua karakteristik: memotong tenggorokan dan esofagus, yang berarti penyembelihan, atau memukul ampas yang berada di antara leher dan dada, yang merupakan penyembelihan. Kata ini menyatakan bahwa penyembelihan dan penyembelihan terjadi ketika hewan mampu melakukannya. Dalam bahasa tersebut disebutkan bahwa zakat berarti penyelesaian dan penyelesaian dan kemudian berarti penyembelihan dan penyembelihan {cite:islamenc 105/1661}.

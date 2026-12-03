@@ -2,16 +2,17 @@
 id: polity/ildigizid-atabegs
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/polity/ildigizid-atabegs.md}
 ---
 ## Overview
-The Ildigizid atabegate of Adharbayjan, a state whose origin goes back to Shams al-Din Ildiguz, a mamluk from the lands of the Qipchaq who belonged to the Seljuk sultan Mas'ud in Iraq. His state was founded in 531 AH and spread through the mountains, Adharbayjan and Iraq Ajam. {cite:tarikh-islam-hasan-ibrahim p.88-89}
+Hadiah Ildigi kepada Adarbijan, sebuah negara yang awalnya berasal dari Shams al-Din al-Ildiguz, yang merupakan Mamluk dari tanah Qabshaq dan merupakan bagian dari Sultan Seljuk Mas'ud di Irak. Negaranya didirikan pada tahun 531 H dan menyebar ke pegunungan, Azerbaijan, dan Irak lebih dari sekadar negeri asing. {cite:tarikh-islam-hasan-ibrahim p.88-89}
 
-## Succession
-Muhammad Bahlawan Jahan ruled after him in 568 AH, then Qizil Arslan Uthman in 587 AH, then Abu Bakr. {cite:tarikh-islam-hasan-ibrahim p.88-89}
+## Khalifah
+Muhammad Pahlwan Jahan memerintah setelahnya pada tahun 568 H, kemudian Qizil Arslan Osman pada tahun 587 H, dan kemudian Abu Bakr. {cite:tarikh-islam-hasan-ibrahim p.88-89}
 
-## The end
-Khwarazmshah Ala al-Din Muhammad removed the state in 622 AH, at the hands of Uzbek Bahlawan, the last of its emirs. {cite:tarikh-islam-hasan-ibrahim p.88-89}
+## Tamat
+Khwarezm Shah Ala al-Din Muhammad menggulingkan negara pada tahun 622 AH oleh Pahlwan dari Uzbek, pangeran terakhirnya. {cite:tarikh-islam-hasan-ibrahim p.88-89}
 
-## Not covered here
-The Christian dates (1136 CE and 1225 CE) are derived from the Hijri. Details of rule and building need a second source.
+## Apa yang tidak disebutkan di sini
+Tanggal Kristen (1136 M dan 1225 M) berasal dari kalender Hijriah. Rincian pemerintahan dan pembangunan memerlukan sumber sekunder.

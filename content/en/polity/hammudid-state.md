@@ -2,18 +2,17 @@
 id: polity/hammudid-state
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/polity/hammudid-state.md}
 ---
-## Overview
-The Hammudid state, of the Idrisids, descended from Hammud ibn Maymun, in Ceuta, Tangier and the land of Ghumara, and then in al-Andalus. It began with Ali ibn Hammud taking the caliphate in Cordoba in 407 AH (1016 CE), and ended with the killing of Sakut the Barghawati in Ceuta in 476 AH (1083 CE). {cite:tarikh-ibn-khaldun-ibar}
+## Ringkasan
+Negara Banu Hammud ibn Maimonides, dari Idrisid, di Ceuta, Tangier, dan tanah Ghumara, yang saat itu berada di al-Andalus. Negara ini dimulai dengan Ali ibn Hammoud mengambil alih kekhalifahan di Cordoba pada tahun 407 H (1016 M), dan berakhir dengan pembunuhan Scott al-Barghawati di Ceuta pada 476 H (1083 M). {cite:tarikh-ibn-khaldun-ibar}
 
-## Ali ibn Hammud
-When the Amirid state died out, the Berbers appointed Sulayman ibn al-Hakam, and Ali and al-Qasim, the sons of Hammud, became close to him. Sulayman appointed Ali over Tangier, but he broke away, called himself caliph, crossed to al-Andalus and took the caliphate. {cite:tarikh-ibn-khaldun-ibar}
+## Ali bin Hamoud
+Ketika negara Amir berakhir, Sulayman ibn al-Hakam dari Berber mengangkatnya sebagai otoritas tunggal Ali dan al-Qasim, putra Hamud. Suleiman menunjuk Ali ke Tangier, tetapi ia menolak, berdoa untuk dirinya sendiri, menyeberang ke al-Andalus, dan mengambil alih kekhalifahan. {cite:tarikh-ibn-khaldun-ibar}
 
-## The family and the freedmen
-Members of his family, al-Qasim, Yahya and Idris, succeeded one another in Cordoba, Malaga and Algeciras. Then Sakut the Barghawati, the chamberlain, a freedman of theirs, made himself independent in Ceuta and Tangier. {cite:tarikh-ibn-khaldun-ibar}
+## Ahl al-Bayt dan Mawali
+Keluarganya secara berturut-turut memerintah Cordoba, Malaga, dan Algeciras. Ia kemudian merdeka di Ceuta dan Tangier dari pendukung setia mereka, chamberlain Sukout Barghawati. {cite:tarikh-ibn-khaldun-ibar}
 
-## The end
-Yusuf ibn Tashfin attacked him in 476 AH and killed him, and his treasures were found, among them the ring of Yahya ibn Ali ibn Hammud. Their state died out. {cite:tarikh-ibn-khaldun-ibar}
-
-A second source is needed: the year the state came to an end is not recorded in the data.
+## Tamat
+Yusuf ibn Tashfin menangkapnya pada tahun 476 H, membunuhnya, dan menemukan harta karunnya, termasuk cincin Yahya ibn Ali ibn Hamoud. Negara mereka punah. {cite:tarikh-ibn-khaldun-ibar}

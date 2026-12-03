@@ -2,41 +2,42 @@
 id: practice/aqiqa
 lang: en
 source_lang: ar
-translators: [Devin]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/practice/aqiqa.md}
 ---
-## Summary
-'Aqiqa in the language applies to a precious stone, to the hair a child is born with in the womb, and to the animal slaughtered for the newborn when its hair is shaved; juristically, it is what is slaughtered for the newborn in thanks to God, with a specified intention and conditions. Some Shafi'is disliked the name 'aqiqa and preferred calling it nasika. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11783}
+## Ringkasan
+Dalam linguistik, 'aqiqah' merujuk pada manik-manik yang terbuat dari batu mulia, pada rambut bayi yang tumbuh di dalam rahim ibunya, dan pada korban yang disembelih untuk bayi saat mencukur rambutnya; dalam istilah lain: apa yang membakar bayi baru lahir sebagai tanda syukur kepada Allah dengan niat dan syarat tertentu. Beberapa syafi'i tidak suka menyebutnya 'aqiqah' dan lebih memilih menamainya Nasika. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11783}
 
-## In Sheikh Omar Abdelkafy's lesson
-The Sheikh says the aqiqa is made on the seventh, fourteenth or twenty-first day: two sheep or rams for a boy and one for a girl (needs_source: the days and numbers are spoken once in the transcript). {cite:assabile-omar-abdelkafy al-hoquq/ep05 00:07:00}
-He says a boy is held in pledge by his aqiqa, and that the hair is shaved for a boy but not for a girl. {cite:assabile-omar-abdelkafy al-hoquq/ep05 00:07:30} {cite:assabile-omar-abdelkafy al-hoquq/ep05 00:08:00}
-He describes tahnik, which is done on the seventh day together with the aqiqa. [[practice/tahnik|Tahnik]] {cite:assabile-omar-abdelkafy al-hoquq/ep05 00:08:30}
+## Bersama Sheikh Omar Abd El Kafi
+Sheikh menyebutkan bahwa 'aqiqah' dilakukan pada hari ketujuh, keempat belas, atau dua puluh satu, untuk seorang anak laki-laki dua domba atau domba, dan untuk seorang budak perempuan, satu domba ⁦(needs_source: الأيام والعدد يردان مرة واحدة في التسجيل)⁩. {cite:assabile-omar-abdelkafy al-hoquq/ep05 00:07:00}
+Ia mengatakan bahwa anak laki-laki itu terikat oleh 'aqiqah-nya, dan jika rambutnya dicukur, itu untuk rambut anak laki-laki tetapi bukan untuk budak perempuan. {cite:assabile-omar-abdelkafy al-hoquq/ep05 00:07:30} {cite:assabile-omar-abdelkafy al-hoquq/ep05 00:08:00}
+Buku ini menggambarkan tahnik yang dilakukan pada hari ketujuh bersama 'aqiqah. [[practice/tahnik|Tahnik]] {cite:assabile-omar-abdelkafy al-hoquq/ep05 00:08:30}
 
-## From the lectures: shaving the newborn's hair
-The speaker mentions the custom of shaving a newborn's hair on the seventh day, and says the shaving applies to the boy's hair and not the girl's (needs_source: partly garbled) {cite:assabile-omar-abdelkafy al-hoquq/ep05 00:08:00}.
+## Dari episode 'Rights': Mencukur rambut bayi baru lahir
+Sheikh menyebutkan kebiasaan mencukur rambut bayi pada hari ketujuh, dan mengatakan bahwa mencukur untuk anak laki-laki, bukan perempuan. ⁦(needs_source: الجملة مشوشة جزئيا)⁩ {cite:assabile-omar-abdelkafy al-hoquq/ep05 00:08:00}.
 
 :::perspectives
-- **Sunni view: not yet sourced**: not yet sourced.
-- **speaker's view (Omar Abdelkafy)**: He says the boy's hair is shaved and the girl's is not, and presents this as his own belief {cite:assabile-omar-abdelkafy al-hoquq/ep05 00:08:00} (needs_source: partly garbled).
-- **academic view: not yet sourced**: not yet sourced.
-- **other view: not yet sourced**: not yet sourced.
+- **Ahl al-Sunnah: Belum disebutkan sumbernya**: Belum diatribusikan.
+- **pandangan pembicara (Omar Abdelkafy)**: Sheikh mengatakan bahwa rambut anak laki-laki dicukur tanpa rambut perempuan, menyajikan ini sebagai apa yang dia yakini {cite:assabile-omar-abdelkafy al-hoquq/ep05 00:08:00} ⁦(needs_source: الجملة مشوشة جزئيا)⁩.
+- **Pandangan akademik: belum ditentukan**: لم يُنسب بعد.
+- **Tampilan lain: belum ditentukan sumber**: لم يُنسب بعد.
 :::
 
 ## Encyclopaedia of Islam account
-The Encyclopaedia of Islam (2nd ed.), article 'AKIKA (signed Th. W. Juynboll and J. Pedersen), defines the 'akika as the sacrifice on the seventh day after a child's birth. On that day it is recommended to give the child a name, to shave its hair and to slaughter a victim: two rams or two he-goats for a boy, and for a girl one of these according to the Shafi'is, but only one animal for either sex according to the Malikis. If the sacrifice was neglected on the seventh day it may be made later, even by the child itself once grown. The greater part of the meat is given to the poor and needy. {cite:encyclopaedia-of-islam-2 vol. 1 p. 359}
+Ensiklopedia Islam (edisi kedua), dalam artikel "Aqiqah" yang ditulis oleh W. J. J. J. Pedersen, mendefinisikan Aqiqah sebagai pengorbanan pada hari ketujuh setelah kelahiran anak. Pada hari itu disarankan untuk menamai bayi yang baru lahir, mencukur rambutnya, dan menyembelih hewan berupa dua domba atau kambing untuk anak laki-laki, dan satu hewan untuk anak perempuan menurut syafi'i, sedangkan menurut Maliki itu adalah satu korban untuk laki-laki dan perempuan. Jika Aqiqah terlewat pada hari ketujuh, dapat disembelih setelahnya, meskipun bayi baru lahir sendiri sudah dewasa. Sebagian besar daging dibagikan kepada orang miskin dan yang membutuhkan. {cite:encyclopaedia-of-islam-2 vol. 1 p. 359}
 
-Some older scholars, among them Dawud al-Zahiri, held the 'akika to be a duty; Abu Hanifa held it optional. The shorn hair is also called sakika, and the law recommends giving alms in silver or gold equal in weight to the hair. {cite:encyclopaedia-of-islam-2 vol. 1 p. 359}
+Beberapa ulama kuno, termasuk Dawood al-Zahiri, menganggap 'aqiqah' sebagai kewajiban, sementara Abu Hanifa merekomendasikan. Mencukur rambut dari bayi baru lahir disebut 'sakika,' dan menurut hukum Islam dianjurkan untuk memberi amal dengan perak atau emas seberat rambut tersebut. {cite:encyclopaedia-of-islam-2 vol. 1 p. 359}
 
-The 'akika derives from old Arabian heathenism. The Prophet is reported to have said: "When someone wishes to offer a sacrifice for his new-born child, he may do so." In pre-Islamic times the child's head was wetted with the blood of the animal, and some traditions say that Muhammad allowed the Muslims to do the same; the jurists hold this not to be desirable, although it is still done, for example in Palestine. Doughty observed that the 'akika is among the most frequent sacrifices in the Arabian desert, and that there it is performed only at the birth of a boy, never at that of a girl. Similar customs are recorded in Indonesia. {cite:encyclopaedia-of-islam-2 vol. 1 p. 359}
+Asal-usul 'Aqiqah' berasal dari Arab pra-Islam kuno. Dinawayatkan dari Nabi bahwa siapa pun yang ingin menyembelih bayi baru lahirnya diizinkan melakukannya. Pada era pra-Islam, orang-orang biasa menodai kepala bayi baru lahir dengan darah korban, dan beberapa riwayat menyebutkan bahwa Muhammad mengizinkan Muslim melakukannya; para ahli hukum menganggap hal ini tidak dianjurkan, meskipun masih dilakukan seperti di Palestina. Dutti menyebutkan bahwa 'Aqiqah' adalah salah satu korban yang paling umum di gurun Arab, dan dilakukan di sana hanya saat kelahiran anak laki-laki, bukan saat anak perempuan lahir. Adat serupa juga tercatat di Indonesia. {cite:encyclopaedia-of-islam-2 vol. 1 p. 359}
 
-## The status of the aqiqa in al-Nawawi's al-Majmu'
+## Keputusan atas Aqiqah secara keseluruhan menurut Al-Nawawi
 
-[[person/al-nawawi|Al-Nawawi]] sets out in [[work/al-majmu-sharh-al-muhadhdhab|al-Majmu']] the scholars' views on the birth sacrifice:
+Tampilan [[person/al-nawawi|Nuklir]] Dalam "[[work/al-majmu-sharh-al-muhadhdhab|Total]]» Sekolah Pemikiran Sarjana tentang Aqiqah:
 
 :::perspectives
-- **Sunni, Shafi'i and the majority: recommended**: so held Malik, Abu Thawr and most scholars, and it is the sound, well-known view of Ahmad's school; he reports from Ibn al-Mundhir that among those who practised it were Ibn Umar, Ibn Abbas, Fatima the daughter of the Messenger of God, A'isha, Burayda al-Aslami, al-Qasim ibn Muhammad, Urwa, Ata', al-Zuhri, Malik, al-Shafi'i, Ahmad and Ishaq, and that the practice spread through most Muslim lands. {cite:majmu-irshad-v8 p.434}
-- **Sunni: those who held it obligatory**: Burayda ibn al-Husayb, al-Hasan al-Basri, Abu al-Zinad, Dawud al-Zahiri, and a report from Ahmad. {cite:majmu-irshad-v8 p.434}
-- **Sunni, Hanafi: Abu Hanifa as al-Nawawi reports him**: neither obligatory nor sunna, and al-Nawawi reports him as calling it an innovation. Al-Nawawi quotes al-Shafi'i: two men went to excess about the aqiqa, one who said it is obligatory and one who said it is an innovation. {cite:majmu-irshad-v8 p.434} The Hanafi view is not given here from Hanafi books (needs_source).
+- **Ahl al-Sunnah, Shafi'i, dan mayoritas: direkomendasikan**: Ini adalah pandangan Malik, Abu Thawr, dan mayoritas ulama. Ini adalah pandangan otentik yang terkenal dari mazhab Ahmad; dilaporkan dari Ibn al-Mundhir bahwa di antara yang melihatnya adalah Ibn Umar, Ibn Abbas, Fatimah bint Rasul Allah, Aisha, Buraidah al-Aslami, al-Qasim ibn Muhammad, Urwah, Ata, al-Zuhri, Malik, al-Shafi'i, Ahmad, dan Ishaq, dan praktiknya menyebar ke seluruh negara Muslim. {cite:majmu-irshad-v8 p.434}
+- **Ahl al-Sunnah: Pendapat mereka yang menjadikannya wajib**: Buraidah ibn al-Husayb, al-Hasan al-Basri, Abu al-Zinad, dan Dawud al-Zahiri, serta narasi dari Ahmad. {cite:majmu-irshad-v8 p.434}
+- **Ahl al-Sunnah, Hanafi: Abu Hanifa seperti yang diceritakan oleh al-Nawawi**: Ini bukan kewajiban maupun Sunnah, dan al-Nawawi melaporkan darinya bahwa dia mengatakan itu adalah inovasi. Al-Nawawi mengutip al-Shafi'i berkata: Dua orang melakukan 'aqiqah' secara berlebihan: satu mengatakan itu wajib, dan yang lain mengatakan itu inovasi. {cite:majmu-irshad-v8 p.434} Dan di sini pepatah Hanafi tidak dikutip dari buku mereka (needs_source).
 :::
 
-On its amount: for the Shafi'is and the majority, two sheep for a boy and one for a girl; Ibn Umar sacrificed one sheep for each, as Malik held; al-Hasan and Qatada held there is no aqiqa for a girl. {cite:majmu-irshad-v8 p.435} They recommend not breaking its bones and disapprove of smearing the newborn's head with its blood, against al-Hasan and Qatada. {cite:majmu-irshad-v8 p.435}
+Menurut Qadr-nya: Mazhab Shafi'i dan mayoritas memiliki dua domba untuk seorang anak laki-laki dan satu domba untuk seorang budak perempuan. Ibn Umar biasa melakukan 'iqiq untuk masing-masing dari mereka, satu domba demi domba, dan Malik setuju. Al-Hasan dan Qatadah mengatakan tidak ada 'aqiqah untuk budak perempuan. {cite:majmu-irshad-v8 p.435} Di antara mereka disarankan agar tidak mematahkan tulangnya, dan tidak disukai untuk menodai kepala bayi dengan darahnya, berbeda dengan Al-Hasan dan Qatadah. {cite:majmu-irshad-v8 p.435}

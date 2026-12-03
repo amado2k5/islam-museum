@@ -2,26 +2,26 @@
 id: question/is-a-companions-opinion-a-legal-proof
 lang: en
 source_lang: ar
-translators: ["Claude Code (OCR-harvest worker C), claude-opus-5-5, translation"]
-provenance: { generated_by: "Claude Code (OCR-harvest worker C)", model: claude-opus-5-5, run: ocr-harvest-2026-11-04, source: "source/ilam-muwaqqiin-ibn-jawzi-v6 pp. 5, 38–40" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/question/is-a-companions-opinion-a-legal-proof.md}
 ---
-## Summary
-One of the questions of legal theory on which [[person/ibn-qayyim-al-jawziyya|Ibn Qayyim al-Jawziyya]] writes at length in *[[work/ilam-al-muwaqqiin|I'lam al-Muwaqqi'in]]* is whether a Companion's opinion is a proof. He gives many arguments that following the Companions is obligatory, and reports the view of those who do not hold it to be a proof. {cite:ilam-muwaqqiin-ibn-jawzi-v6 p. 5} {cite:ilam-muwaqqiin-ibn-jawzi-v6 p. 39}
+## Ringkasan
+Di antara isu-isu prinsip yurisprudensi yang ia uraikan [[person/ibn-qayyim-al-jawziyya|Ibn Qayyim al-Jawziyyah]] Dalam "[[work/ilam-al-muwaqqiin|Beritahu Penandatangan]]» Otoritas pernyataan Companion: Ia menyajikan banyak alasan untuk kewajiban mengikuti Companions, dan ia menceritakan pendapat mereka yang tidak melihatnya sebagai bukti. {cite:ilam-muwaqqiin-ibn-jawzi-v6 p. 5} {cite:ilam-muwaqqiin-ibn-jawzi-v6 p. 39}
 
-## Ibn al-Qayyim's position
-His twenty-fourth argument is the report of Hudhayfa, narrated by al-Tirmidhi, about following Abu Bakr and Umar. {cite:ilam-muwaqqiin-ibn-jawzi-v6 p. 5} He states that the Companions' interpretation of the Qur'an comes before every other in all kinds of interpretation. They knew the Arabs' language best, he says, witnessed the revelation and knew its circumstances. {cite:ilam-muwaqqiin-ibn-jawzi-v6 p. 38} He explains that those who hold a Companion's opinion to be a proof order the proofs as the Qur'an, then the Sunna, then the Companion's opinion, then analogy. For them a Companion's opinion is stronger than an analogy that contradicts it. {cite:ilam-muwaqqiin-ibn-jawzi-v6 p. 39} {cite:ilam-muwaqqiin-ibn-jawzi-v6 p. 40}
+## Ucapan Ibn al-Qayyim
+Di antara catatan yang dikutip adalah hadits Hudhayfah, yang diceritakan oleh al-Tirmidhi setelah Abu Bakr dan Umar, yang menurut beliau merupakan pendapat kedua puluh empat. {cite:ilam-muwaqqiin-ibn-jawzi-v6 p. 5} Ia menegaskan bahwa pendapat Para Sahabat dalam menafsirkan Al-Qur'an lebih utama daripada semua jenis penafsiran lainnya, karena mereka adalah orang yang paling berpengetahuan dalam bahasa Arab, telah menyaksikan wahyu, dan mengetahui tanda-tanda situasi. {cite:ilam-muwaqqiin-ibn-jawzi-v6 p. 38} Disebutkan bahwa siapa pun yang menganggap pernyataan Sang Sahabat sebagai otoritatif, akan mengatur bukti: Al-Qur'an, lalu Sunnah, lalu pernyataan Sang Sahabat, lalu analogi, dan pernyataan Sang Sahabat lebih kuat bagi mereka daripada analogi yang bertentangan dengannya. {cite:ilam-muwaqqiin-ibn-jawzi-v6 p. 39} {cite:ilam-muwaqqiin-ibn-jawzi-v6 p. 40}
 
-## The Successor
-He discusses whether a Successor's opinion is a proof when no Companion or Successor contradicts it. His answer is that the Successors were spread so widely that one can hardly be confident no one disagreed. He notes that some Hanbalis and Shafi'is held that such an opinion should be followed, and that [[person/al-shafii|al-Shafi'i]] said in one place that he held a view in deference to [[person/ata-ibn-abi-rabah|Ata]]. Most scholars, he adds, distinguish between Companion and Successor, and two narrations are reported from [[person/ahmad-ibn-hanbal|Ahmad]] on using a Successor's interpretation as proof. {cite:ilam-muwaqqiin-ibn-jawzi-v6 p. 38}
+## Pengikut
+Ia membahas apakah pernyataan Tabi'i itu otoritatif jika baik Sahabat maupun Pengikut tidak bertentangan. Ia menjawab bahwa para Pengikut menyebar begitu luas sehingga sulit dipercaya tidak ada kontradiksi. Ia menyebutkan bahwa beberapa Hanbal dan Shafi'i dikatakan mengikutinya, dan bahwa [[person/al-shafii|Al-Shafi'i]] Dia mengatakan di satu tempat bahwa dia mengatakannya meniru [[person/ata-ibn-abi-rabah|Tender]], dan bahwa kebanyakan orang membedakan antara Companion dan Follower, dan bahwa [[person/ahmad-ibn-hanbal|Ahmed]] Dua narasi mendukung interpretasi Tabi'i. {cite:ilam-muwaqqiin-ibn-jawzi-v6 p. 38}
 
-## The other position, as he reports it
-Ibn al-Qayyim reports that those who say a Companion's opinion is not a proof hold two views when it goes against analogy. One is that it is all the more not a proof, since it contradicts a legal proof. The other is that in that case it is a proof, on the assumption that the Companion said it on the basis of something he learned from the Prophet, so that it is like a *mursal* report acted on by the one who narrated it. {cite:ilam-muwaqqiin-ibn-jawzi-v6 p. 39}
+## Pendapat lain seperti yang dia ceritakan
+Ibn al-Qayyim menceritakan bahwa mereka yang mengatakan bahwa pernyataan Sahabat bukanlah bukti yang sah bagi mereka jika analogi bertentangan dengan analogi adalah dua pendapat: lebih baik tidak menjadi bukti karena bertentangan dengan bukti yang sah, atau dalam kasus itu adalah bukti dan ditafsirkan sebagai pernyataan Sahabat sebagai wafq, sehingga menjadi seperti mursal (mursal) yang ditindaki oleh mursalnya. {cite:ilam-muwaqqiin-ibn-jawzi-v6 p. 39}
 
 :::perspectives
-**Sunni (Hanbali): Ibn al-Qayyim in I'lam al-Muwaqqi'in.** Following the Companions is obligatory, and a Companion's opinion is a proof that comes after the Qur'an and the Sunna and before analogy. {cite:ilam-muwaqqiin-ibn-jawzi-v6 p. 39} {cite:ilam-muwaqqiin-ibn-jawzi-v6 p. 40}
+**Ahl al-Sunnah (Hanbali): Ibn al-Qayyim dalam I'lam al-Muwaqqi'in.** Perlu mengikuti para Sahabat, dan pernyataan Sang Sahabat adalah bukti yang muncul setelah Al-Qur'an dan Sunnah serta sebelum analogi. {cite:ilam-muwaqqiin-ibn-jawzi-v6 p. 39} {cite:ilam-muwaqqiin-ibn-jawzi-v6 p. 40}
 
-**The view that it is not a proof, as reported by Ibn al-Qayyim.** A Companion's opinion is not a proof in itself; holders of this view take two positions when it contradicts analogy. {cite:ilam-muwaqqiin-ibn-jawzi-v6 p. 39}
+**Pandangan bahwa itu bukan bukti, seperti yang diceritakan Ibn al-Qayyim.** Pernyataan Sahabat bukanlah bukti itu sendiri, dan para pendukung pandangan ini memiliki dua pendapat dalam analogi yang bertentangan. {cite:ilam-muwaqqiin-ibn-jawzi-v6 p. 39}
 :::
 
-## Not covered here
-The holders of the view that it is not a proof have not yet been added by name, with their arguments from the books of legal theory. Ibn al-Qayyim's earlier arguments, in the preceding volume, have not been added either.
+## Apa yang tidak disebutkan di sini
+Mereka yang berpendapat bahwa nama dan bukti mereka tidak bersifat otoritatif dari kitab usul, serta aspek pertama yang disajikan oleh Ibn al-Qayyim dalam jilid sebelumnya, belum ditambahkan.

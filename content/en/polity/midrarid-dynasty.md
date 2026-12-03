@@ -2,17 +2,18 @@
 id: polity/midrarid-dynasty
 lang: en
 source_lang: ar
-translators: ["Devin, draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/polity/midrarid-dynasty.md}
 ---
 
-## Summary
-The Banū Midrār were a Miknāsa Berber line that ruled Sijilmāsa at the end of the second Islamic century; Ibn Khaldun makes Midrār their founder, notes that he was a Ṣufrī Ibāḍī, and says their dominion in Sijilmāsa reached its height in his era {cite:tarikh-ibn-khaldun-ibar p.1620}.
+## Ringkasan
+Banu Madrar, garis keturunan Berber dari Maknata, memerintah Sijilmasa pada akhir abad kedua H; Ibn Khaldun menganggap pendirinya adalah Madar, dan disebutkan bahwa ia adalah seorang Ibadi dari Safar, dan selama pemerintahannya, pemerintahan mereka di Sijilmasa berkembang pesat. {cite:tarikh-ibn-khaldun-ibar p.1620}.
 
-## Rule, building and intermarriage
-Ibn Khaldun records that ʿAbd al-Raḥmān b. Rustam, master of Tāhart, managed the affairs of the young Midrār through his daughter Urwā, who became the grandmother of their princes — a marriage alliance joining the two Ibāḍī states — and that al-Muʿtazz b. Muḥammad b. Midrār later took sole power: "it was he who finished its building and erecting, and laid out its factories and palaces," dying in 221 {cite:tarikh-ibn-khaldun-ibar p.1620}. He then lists his successors Abū l-Muntaṣir Muḥammad and Midrār, surnamed Abū l-ʿĀfiya, until the crisis of Abū Yazīd and what followed {cite:tarikh-ibn-khaldun-ibar p.1621}.
+## Raja, Urbanisme, dan Pernikahan
+Ibn Khaldun menyebutkan bahwa Abd al-Rahman ibn Rustam, penguasa Tahirt, mengatur Madrar karena usianya yang masih muda dengan putrinya Arwa, neneknya — sebuah ikatan pernikahan yang menyatukan dua negara Ibadi — dan bahwa al-Mu'tazz ibn Muhammad ibn Madrar menjadi tiran setelah sepupunya, "dan dialah yang menyelesaikan pembangunannya dan membangunnya, serta membangun pabrik dan istana di sana," lalu ia meninggal pada tahun dua ratus dua puluh satu {cite:tarikh-ibn-khaldun-ibar p.1620}. Ia berdiri di hadapan penerusnya Abu al-Muntasir Muhammad dan kemudian Mudararān, yang dijuluki Abu al-Afiya, hingga terjadinya pemberontakan Abu Yazid dan apa yang terjadi setelahnya {cite:tarikh-ibn-khaldun-ibar p.1621}.
 
-## For young visitors
-The Banu Midrar were a family that ruled the desert city of Sijilmasa in Morocco; they allied with their neighbours at Tahart and built up a great town.
+## Untuk pengunjung muda
+Madrar Banu adalah keluarga yang memerintah kota Sijilmasa di Sahara Maroko; mereka bersekutu dengan tetangga mereka, pemilik Tahert, dan membangun sebuah kota besar.
 
-## Research notes
-- Text from the harvested Ibar of Ibn Khaldun (Heliopolis 1957): pp. 1619–1621 (the Miknāsa clans and the state of the Banū Midrār). The house is named "Banū Midrār" in the text; its kinship with the Banū Rustam is documented in the same section. The other source filed on the card (Yaʿqūt's Muʿjam al-Buldān) has not yielded an entry for the dynasty — the locally extracted Yaqut volumes do not reach letter sīn — so the source stays on the card without prose drawn from it.
+## Catatan untuk Peneliti
+- Teks ini berasal dari Hasad al-'Ibar oleh Ibn Khaldun (Halyoblius 1957): hlm. 1619–1621 (klan Maknata dan negara Banu Madrar). Atribusi bait ini muncul dalam teks sebagai 'Banu Madrar'; kaitannya dengan Banu Rustum didokumentasikan dalam bab yang sama. Sumber lain yang tercatat dalam kartu (Kamus Negara-negara Yaqut) belum diambil dari garis keturunan — volume Yaqut yang tersedia secara lokal tidak mencapai huruf 'S' — sehingga penambahan pada kartu sumber tetap tanpa teks.

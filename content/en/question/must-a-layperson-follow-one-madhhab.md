@@ -2,25 +2,25 @@
 id: question/must-a-layperson-follow-one-madhhab
 lang: en
 source_lang: ar
-translators: ["Claude Code (OCR-harvest worker C), claude-opus-5-5, translation"]
-provenance: { generated_by: "Claude Code (OCR-harvest worker C)", model: claude-opus-5-5, run: ocr-harvest-2026-11-04, source: "source/ilam-muwaqqiin-ibn-jawzi-v6 pp. 203–205" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/question/must-a-layperson-follow-one-madhhab.md}
 ---
-## Summary
-In the "benefits concerning the fatwa" of *[[work/ilam-al-muwaqqiin|I'lam al-Muwaqqi'in]]*, [[person/ibn-qayyim-al-jawziyya|Ibn Qayyim al-Jawziyya]] asks whether a layperson must adhere to one of the known schools. He records two positions and holds that the layperson need not. {cite:ilam-muwaqqiin-ibn-jawzi-v6 p. 203}
+## Ringkasan
+Tampilan [[person/ibn-qayyim-al-jawziyya|Ibn Qayyim al-Jawziyyah]] Dalam "Manfaat Terkait Fatwa" dari "[[work/ilam-al-muwaqqiin|Beritahu Penandatangan]]» Masalah: Apakah wajib bagi orang awam untuk mengikuti beberapa madhhab terkenal? Ia menyebutkan dua madhhab di dalamnya, tetapi ia percaya bahwa ia tidak wajib mengikutinya. {cite:ilam-muwaqqiin-ibn-jawzi-v6 p. 203}
 
-## Ibn al-Qayyim's position
-His argument is that nothing is obligatory except what God and His Messenger made obligatory. Neither of them obliged anyone to adhere to the school of one man of the community and follow him in the whole of religion, and the best generations had no such affiliation. {cite:ilam-muwaqqiin-ibn-jawzi-v6 p. 203} In his view a layperson cannot really have a school at all. A school belongs to someone with some capacity for reasoning and inference, or someone who has read a book on its rulings and knows its imam's fatwas. Someone who says "I am a Shafi'i" or "a Hanbali" without this does not become one by saying so, any more than he becomes a jurist or a grammarian by claiming it. {cite:ilam-muwaqqiin-ibn-jawzi-v6 p. 203} {cite:ilam-muwaqqiin-ibn-jawzi-v6 p. 204}
+## Ucapan Ibn al-Qayyim
+Ibn al-Qayyim berpendapat bahwa tidak ada kewajiban kecuali yang telah ditetapkan Allah dan Rasul-Nya, dan bahwa mereka tidak mewajibkan siapa pun untuk mengikuti ajaran seorang umat dan mengikutinya dalam agamanya di atas yang lain, dan bahwa generasi yang berbudi luhur tidak memiliki garis keturunan ini. {cite:ilam-muwaqqiin-ibn-jawzi-v6 p. 203} Ia percaya bahwa orang awam sama sekali tidak memiliki aliran pemikiran yang sah, karena sekolah itu untuk seseorang yang memiliki wawasan dan penalaran, atau yang telah membaca buku tentang cabang-cabang aliran dan mengetahui fatwa imamnya. Siapa pun yang mengatakan 'Saya adalah Shafi'i' atau 'Hanbali' tanpa itu tidak bersikeras pada pernyataan semata, sama seperti ia tidak menjadi ahli hukum atau ahli tata bahasa hanya dengan mengklaimnya. {cite:ilam-muwaqqiin-ibn-jawzi-v6 p. 203} {cite:ilam-muwaqqiin-ibn-jawzi-v6 p. 204}
 
-He says that no imam of Islam required anyone to take all of one imam's views and leave everyone else's. He also expresses wonder that the schools of the Companions, the Successors and all the other imams should have died out, leaving only four. {cite:ilam-muwaqqiin-ibn-jawzi-v6 p. 204} He states that once a hadith is sound it must be acted on, whatever the region of the one who holds it. He compares this with the readings of the Qur'an: a Muslim is not bound to the seven readings when another reading matches the script of the Mushaf and Arabic usage and has a sound chain. {cite:ilam-muwaqqiin-ibn-jawzi-v6 p. 205} He adds a limit, however: the layperson may not hunt for the concessions of the schools and take what suits him from whichever school has it, but must follow the truth as far as he can. {cite:ilam-muwaqqiin-ibn-jawzi-v6 p. 205}
+Ia mengatakan bahwa mewajibkan siapa pun untuk menerima semua pendapat seorang Imam dan meninggalkan pendapat orang lain tidak diterima oleh Imam Islam manapun, dan ia terkejut bahwa aliran Para Sahabat, Pengikut, dan semua Imam lainnya telah meninggal kecuali empat orang. {cite:ilam-muwaqqiin-ibn-jawzi-v6 p. 204} Ia menyatakan bahwa jika hadis itu otentik, maka harus dilaksanakan tanpa memandang negara pembicaranya, dan ia membandingkannya dengan mengatakan bahwa seorang Muslim tidak wajib mematuhi tujuh bacaan tersebut jika bacaan sesuai dengan aksara Mushaf dan Arab serta rantai naratifnya otentik. {cite:ilam-muwaqqiin-ibn-jawzi-v6 p. 205} Namun, ia membatasi hal ini dengan menyatakan bahwa orang awam tidak berhak mengikuti konsesi aliran pemikiran dan mengambil tujuannya dari aliran mana pun yang ia temukan di dalamnya; sebaliknya, ia harus mengikuti kebenaran sebanyak mungkin. {cite:ilam-muwaqqiin-ibn-jawzi-v6 p. 205}
 
-## The other position, as he reports it
-Ibn al-Qayyim mentions those who held that a layperson must adhere to the school of some scholar, and, further still from the truth in his view, those who held that he must adhere to one of the four schools. {cite:ilam-muwaqqiin-ibn-jawzi-v6 p. 204} He reports their argument: whoever believes his school to be right must act on his belief. He answers that this would make it forbidden to ask a mufti of another school, and would oblige a person to leave a text when it sides with someone other than his imam. {cite:ilam-muwaqqiin-ibn-jawzi-v6 p. 204}
+## Pendapat lain seperti yang dia ceritakan
+Ibn al-Qayyim menyebutkan pandangan mereka yang mengatakan seorang awam harus mengikuti aliran pemikiran seorang sarjana di antara para ulama, dan pandangan selanjutnya adalah pandangan mereka yang mengatakan harus mengikuti salah satu dari empat aliran tersebut. {cite:ilam-muwaqqiin-ibn-jawzi-v6 p. 204} Ia menceritakan argumen seseorang yang mengoreksi sebuah sekte untuk orang awam: bahwa ia percaya doktrinnya adalah kebenaran dan harus memenuhinya sesuai dengan keyakinannya. Ia menjawab bahwa hal ini mengharuskannya melarang mengeluarkan fatwa selain fatwa sekolahnya dan meninggalkan teks jika ia bersama orang lain selain imamnya. {cite:ilam-muwaqqiin-ibn-jawzi-v6 p. 204}
 
 :::perspectives
-**Sunni (Hanbali): Ibn al-Qayyim in I'lam al-Muwaqqi'in.** A layperson is not required to adhere to a school and cannot truly have one. He must follow the truth as far as he can, without hunting for concessions. {cite:ilam-muwaqqiin-ibn-jawzi-v6 p. 203} {cite:ilam-muwaqqiin-ibn-jawzi-v6 p. 205}
+**Ahl al-Sunnah (Hanbali): Ibn al-Qayyim dalam I'lam al-Muwaqqi'in.** Seorang awam tidak terikat oleh madhhab, dan madhhabnya juga tidak benar-benar sah; ia harus mengikuti kebenaran sebanyak mungkin tanpa mengikuti konsesi. {cite:ilam-muwaqqiin-ibn-jawzi-v6 p. 203} {cite:ilam-muwaqqiin-ibn-jawzi-v6 p. 205}
 
-**The obligation view, as reported by Ibn al-Qayyim.** The layperson must adhere to a scholar's school, or to one of the four, because whoever believes a school correct is bound by his belief. {cite:ilam-muwaqqiin-ibn-jawzi-v6 p. 204}
+**Pandangan tentang kewajiban, sebagaimana diceritakan oleh Ibn al-Qayyim.** Ia wajib mengikuti sekolah ulama atau salah satu dari empat aliran tersebut, karena jika ia percaya suatu aliran benar, ia harus memenuhi keyakinannya. {cite:ilam-muwaqqiin-ibn-jawzi-v6 p. 204}
 :::
 
-## Not covered here
-The holders of the obligation view and their own arguments have not yet been added by name and in their own words.
+## Apa yang tidak disebutkan di sini
+Mereka yang memegang kewajiban dan bukti dari buku mereka belum ditambahkan oleh nama dan teks mereka.

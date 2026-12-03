@@ -2,16 +2,17 @@
 id: question/what-is-niyya
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/question/what-is-niyya.md}
 ---
 
-## Short answer
-Niyya is the intention and purpose from which an action proceeds. A well-known hadith says that actions are by intentions. Scholars distinguish between an intention that tells one act of worship apart from another, and an intention by which the purpose of drawing near to God is recognised.
+## Jawaban singkatnya
+Niat adalah niat dan tujuan dari mana tindakan itu berasal. Hadits terkenal mengatakan bahwa tindakan dibentuk oleh niat. Para ulama membedakan antara niat, yang membedakan suatu tindakan ibadah dari yang lain, dan niat yang mengetahui tujuan untuk mendekatkan diri kepada Tuhan.
 
-## Detailed answer
-Niyya is the intention and will from which an action proceeds. A sound hadith states that actions are by intentions {cite:sahih-al-bukhari 1}. The entry on [[concept/niyya|intention]] presents its meaning in detail.
-Intention combines worship and sincerity. Among its meanings is what the entry explains about distinguishing acts of worship from one another.
-Whoever wishes to see its effect on acts of worship, such as prayer and fasting, can begin with the entry on [[practice/salah|prayer]] and the entry on [[practice/sawm-ramadan|fasting Ramadan]].
+## Jawaban rinci
+Niat adalah niat dan kehendak dari mana tindakan itu berasal. Hadis otentik mengatakan bahwa tindakan dibentuk oleh niat {cite:sahih-al-bukhari 1}. Input ke [[concept/niyya|Niat]] Maknanya dijelaskan secara rinci.
+Niat menggabungkan ibadah dan ketulusan. Salah satu maknanya adalah apa yang dijelaskan dalam pengantar tentang membedakan antara tindakan ibadah satu sama lain.
+Siapa pun yang tertarik melihat dampaknya terhadap tindakan ibadah seperti doa dan puasa dapat mulai dengan masuk ke [[practice/salah|Doa]] dan input pada [[practice/sawm-ramadan|Puasa Ramadan]].
 
-## Not covered here
-The details and the disagreements are added in their related entries.
+## Apa yang tidak disebutkan di sini
+Detail dan ketidaksesuaian ditambahkan dalam entri terkait.

@@ -2,16 +2,17 @@
 id: question/what-is-sadaqa
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/question/what-is-sadaqa.md}
 ---
 
-## Short answer
-Sadaqa in Islam is broader than giving money. It covers every act of good. It is distinct from the obligatory zakat, which has specific conditions and recipients.
+## Jawaban singkatnya
+Amal dalam Islam lebih luas daripada sekadar pemberian finansial. Ia mencakup setiap perbuatan baik. Ia berbeda dari zakat wajib, yang memiliki syarat dan penerima tertentu.
 
-## Detailed answer
-Sadaqa in Islam is broader than giving money. The Prophet pointed the poor among the Companions to other kinds of charity when they thought there was no charity but money, as the entry on [[concept/sadaqa|sadaqa]] presents {cite:sahih-al-bukhari 50}.
-As for [[practice/zakat|zakat]], it is prescribed with specific conditions and recipients. Sadaqa is voluntary, and its giver is rewarded for it.
-This topic is linked to ihsan, the entry on [[concept/ihsan|ihsan]], since charity is one form of ihsan toward people.
+## Jawaban rinci
+Kasih dalam Islam lebih luas daripada sekadar pemberian finansial. Nabi menunjukkan jenis amal lain di kalangan orang miskin di antara para sahabat ketika mereka mengira tidak ada amal selain uang, seperti dalam pengantar [[concept/sadaqa|Amal]] Layanan {cite:sahih-al-bukhari 50}.
+Adapun [[practice/zakat|Zakat]], yang diberlakukan dalam kondisi tertentu dan penerima manfaat. Amal bersifat sukarela, dan mereka yang memberikannya akan diberi penghargaan karenanya.
+Topik ini terkait dengan Ihsan, pengantar tentang [[concept/ihsan|Ihsan]], karena amal adalah salah satu bentuk kebaikan terhadap orang lain.
 
-## Not covered here
-The details and the disagreements are added in their related entries.
+## Apa yang tidak disebutkan di sini
+Detail dan ketidaksesuaian ditambahkan dalam entri terkait.

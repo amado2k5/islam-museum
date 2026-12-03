@@ -2,35 +2,22 @@
 id: question/awwal-man-aslama
 lang: en
 source_lang: ar
-translators: ["Claude Opus 5.5 (claude-opus-5-5)"]
-status:
-  review: published
-provenance:
-  generated_by: "Claude Code (OCR-harvest worker F)"
-  model: claude-opus-5-5
-  run: ocr-harvest-2026-11-04
-  source: "tadrib-rawi-awwama-v5 pp. 211–223"
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/question/awwal-man-aslama.md}
 ---
 
-## The question
-In the thirty-ninth type of Tadrib al-Rawi, commenting on al-Nawawi, al-Suyuti takes up the dispute over which Companion was first to accept Islam. He sets out the scholars' views and evidence and judges the chains of some of them. {cite:tadrib-rawi-awwama-v5 p. 211}
+## Masalahnya
+Dalam tipe ke-39 'Tarib al-Rawi,' Al-Suyuti membahas, menjelaskan pernyataan al-Nawawi, perbedaan pendapat mengenai para sahabat awal Islam, menyajikan pendapat dan bukti para ulama, serta memerintah beberapa dari mereka. {cite:tadrib-rawi-awwama-v5 p. 211}
 
-## The views
+## Pepatah
 :::perspectives
-- **Sunni: Abu Bakr**: held by Ibn Abbas, Hassan, al-Sha'bi and al-Nakha'i among others. In support is the hadith of Amr ibn Abasa in Sahih Muslim: he asked the Prophet who was with him in this, and he answered "a free man and a slave"; with him that day were Abu Bakr and Bilal. The editor Awwama notes that this view has been ascribed to the majority and even claimed as consensus. {cite:tadrib-rawi-awwama-v5 p. 211} {cite:tadrib-rawi-awwama-v5 p. 212}
-- **Sunni: Ali**: reported by al-Tabarani with a sound chain from Ibn Abbas, and from Zayd ibn Arqam, al-Miqdad, Abu Ayyub, Anas, Jabir, Abu Sa'id al-Khudri and others. Al-Hakim reports from Muslim al-Mula'i that the Prophet received his mission on a Monday and Ali accepted Islam on the Tuesday. Al-Hakim claimed that the historians agreed on it, and this was disputed. {cite:tadrib-rawi-awwama-v5 p. 214} {cite:tadrib-rawi-awwama-v5 p. 216} {cite:tadrib-rawi-awwama-v5 p. 217}
-- **Sunni: Khadija**: al-Nawawi, adding to Ibn al-Salah, says this is correct according to a group of verifiers. It is the view of Qatada and Ibn Ishaq. Al-Tha'labi claimed consensus on it, the dispute being over who came after her. Ibn Abd al-Barr said they agreed that Khadija was first to believe, then Ali, and that the sound view is that Abu Bakr was the first to make his Islam public. {cite:tadrib-rawi-awwama-v5 p. 217} {cite:tadrib-rawi-awwama-v5 p. 218}
-- **Sunni: Zayd ibn Haritha and other views**: al-Zuhri said Zayd. Umar ibn Shabba said Khalid ibn Sa'id ibn al-As accepted Islam before Ali. Al-Mas'udi reported one view naming Khabbab and another naming Bilal. Al-Iraqi said one should say that the first man to believe was Waraqa ibn Nawfal. {cite:tadrib-rawi-awwama-v5 p. 217} {cite:tadrib-rawi-awwama-v5 p. 219} {cite:tadrib-rawi-awwama-v5 p. 221}
-- **Sunni: the reconciliation (Ibn al-Salah and al-Nawawi)**: the most scrupulous course is to say: of free men Abu Bakr, of boys Ali, of women Khadija, of freedmen Zayd, of slaves Bilal. This reconciliation is also reported from Abu Hanifa. {cite:tadrib-rawi-awwama-v5 p. 222}
+- **Ahl al-Sunnah: Abu Bakr**: Hal ini dikatakan oleh Ibn Abbas, Hasan, Al-Sha'bi, dan al-Nakha'i dalam hal lain, dan ini didukung oleh hadits Amr ibn Absa dalam Sahih Muslim bahwa ia bertanya kepada Nabi: Siapa yang bersetuju dengan Anda dalam hal ini? Ia berkata: 'Merdeka dan seorang budak,' dan pada saat itu Abu Bakr dan Bilal bersamanya. Peneliti Awwāmah menyebutkan bahwa ia dianggap sebagai mayoritas dan bahkan diklaim bulat. {cite:tadrib-rawi-awwama-v5 p. 211} {cite:tadrib-rawi-awwama-v5 p. 212}
+- **Ahl al-Sunnah: Ali**: Dinawayatkan oleh Al-Tabarani dengan rantai suara dari Ibn Abbas, dan dinarasikan dari Zayd ibn Arqam, Al-Miqdad, Abu Ayyub, Anas, Jabir, Abu Sa'id Al-Khudri, dan lainnya. Al-Hakim narwayatkan dari Muslim al-Mullaei: Nabi diberitahu pada hari Senin dan Ali memeluk Islam pada hari Selasa; Al-Hakim mengklaim konsensus para sejarawan mengenai hal ini dan berbeda pendapat tentang hal itu. {cite:tadrib-rawi-awwama-v5 p. 214} {cite:tadrib-rawi-awwama-v5 p. 216} {cite:tadrib-rawi-awwama-v5 p. 217}
+- **Ahl al-Sunnah: Khadijah**: Al-Nawawi menambahkan kepada Ibn al-Salah: Ini adalah pandangan yang benar menurut sekelompok verifiator, dan juga pandangan Qatadah dan Ibn Ishaq. Al-Tha'labi mengklaim konsensus tentang hal ini dan bahwa perbedaan pendapat itu tentang mereka yang datang setelahnya; dan Ibn Abd al-Barr berkata: Mereka sepakat bahwa Khadijah adalah yang pertama percaya, kemudian Ali, dan pandangan yang benar adalah Abu Bakr adalah yang pertama secara terbuka memeluk Islam. {cite:tadrib-rawi-awwama-v5 p. 217} {cite:tadrib-rawi-awwama-v5 p. 218}
+- **Ahl al-Sunnah: Zayd ibn Haritha dan pendapat lainnya**: Al-Zuhri berkata: Zayd; Umar ibn Shabbah menyebutkan bahwa Khalid ibn Sa'id ibn al-As memeluk Islam sebelum Ali, dan al-Mas'udi menceritakan satu dengan Khabbab dan satu lagi dengan Bilal. Al-Iraqi berkata: Harus dikatakan bahwa orang pertama yang percaya adalah Waraqah ibn Nawfal. {cite:tadrib-rawi-awwama-v5 p. 217} {cite:tadrib-rawi-awwama-v5 p. 219} {cite:tadrib-rawi-awwama-v5 p. 221}
+- **Ahl al-Sunnah: Jamak (Ibn al-Salah dan al-Nawawi)**: Lebih baik dikatakan: di antara orang merdeka ada Abu Bakr, di antara anak laki-laki ada Ali, di antara perempuan ada Khadijah, di antara orang merdeka ada Zayd, dan di antara budak ada Bilal; jamak ini diceritakan dari Abu Hanifa. {cite:tadrib-rawi-awwama-v5 p. 222}
 :::
 
-## Ibn Ishaq's order of the first believers
-Al-Suyuti quotes Ibn Ishaq's order of the first believers:
-1. Khadija;
-2. Ali;
-3. Zayd ibn Haritha;
-4. Abu Bakr, who made his Islam public and called others to God.
-
-Through Abu Bakr's call, Uthman ibn Affan, al-Zubayr ibn al-Awwam, Abd al-Rahman ibn Awf, Sa'd ibn Abi Waqqas and Talha ibn Ubayd Allah accepted Islam. These were the eight who led the way into Islam.
-
-He also quotes Ibn Khalawayh: the first woman to accept Islam after Khadija was Lubaba bint al-Harith, wife of al-Abbas. {cite:tadrib-rawi-awwama-v5 p. 219} {cite:tadrib-rawi-awwama-v5 p. 223}
+## Susunan para pendahulu menurut Ibn Ishaq
+Al-Suyuti melaporkan dari Ibn Ishaq bahwa yang pertama percaya adalah Khadijah, lalu Ali, kemudian Zayd ibn Harithah, kemudian Abu Bakr, yang secara terbuka memeluk Islam dan memanggil Allah. Uthman ibn Affan, al-Zubayr ibn al-Awwam, Abd al-Rahman ibn Awf, Sa'd ibn Abi Waqqas, dan Talha ibn Ubayd Allah memeluk Islam melalui doanya. Dilaporkan dari Ibn Khalawiyah bahwa wanita pertama yang memeluk Islam setelah Khadijah adalah Labbaba bint al-Harith, istri Abbas. {cite:tadrib-rawi-awwama-v5 p. 219} {cite:tadrib-rawi-awwama-v5 p. 223}
