@@ -2,15 +2,12 @@
 id: building/husameddin-pasha-mosque-shtip
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-building-7
-  source: content/en/building/husameddin-pasha-mosque-shtip.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/building/husameddin-pasha-mosque-shtip.md}
 ---
-## Vue d’ensemble
-La mosquée Hüsameddin Pasha se trouve au centre de Shtip, dans le quartier Meydin, ou Muhyiddin, Baba ; sa date exacte est inconnue et son fondateur est Hüsameddin Pasha, appelé conquérant de la Morée. {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023 p. 370} Les archives de la Direction générale des fondations conservent un acte de fondation à son nom daté de 1269 (1853). {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023 p. 370} De passage à Shtip en 1072 (1661-1662), Evliya Çelebi la décrit brièvement comme une mosquée ouvragée sur une colline, à toit de plomb et minaret maçonné. {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023 p. 370}
+## Vue d'ensemble
+La mosquée Hussam al-Din Pacha est située au centre de Shtib, dans le quartier Midin (Muhyi al-Din) de Baba. La date exacte de sa construction est inconnue, et son fondateur est inconnu de Hussam al-Din Pacha, connu sous le nom de Fateh al-Mura. {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023 p. 370} Dans les archives de la Direction générale des dotations, on trouve un fonds de dotation à son nom daté de 1269 H (1853). {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023 p. 370} Oliya Çelebi l'a mentionnée en passant par Ştip en 1072 H (1661–1662) comme une mosquée bien conçue au sommet d'une colline, recouverte de tours en plomb et en pierre. {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023 p. 370}
 
-## Bâtiment et conversion
-Sa salle de prière carrée de 12,40 mètres de côté extérieur porte une seule coupole ; devant, un portique à trois travées d’arcs brisés sur quatre colonnes est accessible par un double escalier de sept marches, et le mur de la qibla forme une saillie à cinq pans avec le mihrab, caractéristiques évoquant le XVe siècle. {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023 p. 370} {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023 p. 371} Seule la base du minaret subsiste. {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023 p. 370} Le 2 août 1973, on commença à y célébrer l’office du Jour de la libération macédonienne ; le minaret fut abattu et elle devint église. En 2006, après un long procès étayé de documents d’archives, elle fut rendue au bureau du mufti de Macédoine orientale. {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023 p. 370} {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023 p. 371}
+## Architecture et sa transformation
+Le sanctuaire est de forme carrée, mesurant 12,40 × 12,40 mètres à l'extérieur dans un seul dôme. Devant lui se trouve un portique à trois sections et des arcs en ogive en quatre colonnes, accessible par un double escalier de sept marches. Le mur de qibla avec un mihrab dépasse en forme pentagonale. Parmi ces caractéristiques, on pense qu'il date du XVe siècle. {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023 p. 370} {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023 p. 371} Seule la tour subsiste à sa base. {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023 p. 370} Le 2 août 1973, la célébration de la Journée de la libération macédonienne commença, son minaret de mosquée fut démoli et transformé en église, puis en 2006 il fut rendu au Mufti de Macédoine de l'Est après une longue action en justice liée à des documents d'archives. {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023 p. 370} {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023 p. 371}

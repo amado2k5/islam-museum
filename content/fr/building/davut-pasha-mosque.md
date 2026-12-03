@@ -2,23 +2,19 @@
 id: building/davut-pasha-mosque
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-building-5
-  source: content/en/building/davut-pasha-mosque.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/building/davut-pasha-mosque.md}
 ---
+
 ## Résumé
-Davut Pasha Camii, sur la Septième Colline, est la plus ancienne mosquée conservée de date connue du règne de Beyazit II ; le grand vizir Davut Pasha la construisit, et une inscription arabe au-dessus de la porte donne la date de 480 H (1485) {cite:freely-ottoman-architecture-2011 p.210}.
+La mosquée Dawood Pacha, située sur le septième tercle, est la plus ancienne mosquée encore existante et date de l'époque de Bayezid II ; cette mosquée fut construite par le Grand Wazir Dawud Pacha, et une inscription arabe au-dessus de la porte indique l'année de construction : 480 H (1485 AD). {cite:freely-ottoman-architecture-2011 p.210}.
 
 ## Description
-La couverture à cinq coupoles du porche s’effondra, mais quatre de ses six colonnes de granit sont encore debout, et les coupoles et les arcs sont bien restaurés ; le plan est simple : une salle carrée sous une grande coupole aveugle, le mihrab dans une abside à cinq pans saillant du mur sud, et deux paires de petites pièces à l’est et à l’ouest qui abritaient les derviches itinérants {cite:freely-ottoman-architecture-2011 p.210-211}. Elle se distingue par sa belle coupole surbaissée, nettement inférieure à une demi-sphère, comme à Yavuz Selim Camii, aux pendentifs à stalactites d’une grande hardiesse descendant très bas aux angles des murs {cite:freely-ottoman-architecture-2011 p.211}. Derrière, un cimetière désordonné entoure le türbe octogonal du fondateur à l’étrange coupole à huit segments ; de l’autre côté de la rue, la medrese du külliye subsiste presque en ruine parmi les maisons, tandis que l’imaret et le mektep ont disparu {cite:freely-ottoman-architecture-2011 p.211}.
+Le toit pentagonal du portique s'est effondré, mais quatre de ses six colonnes en granit subsistent, et les dômes ainsi que les arcs ont été restaurés ; le plan est simple — une pièce carrée avec un grand dôme aveugle, un mihrab dans un mihrab pentagonal qui dépasse du mur sud, et deux petites pièces pour les invités derviches de chaque côté {cite:freely-ottoman-architecture-2011 p.210-211}. Ce bâtiment confère sa grandeur à son magnifique dôme peu profond, moins visible comparé à l'hémisphère — comme la mosquée Yawz Selim — et aux niches densément boisées de muqarnas jusqu'aux coins des murs {cite:freely-ottoman-architecture-2011 p.211}. Derrière se trouve un cimetière entourant le tombeau du fondateur avec un dôme octogonal, et en face à l'est se trouve l'école collégiale, presque en ruine, cachée par des maisons. Ce collège possède une cuisine et des bureaux déjà endommagés {cite:freely-ottoman-architecture-2011 p.211}.
 
 ## Pour les jeunes visiteurs
-Le ministre du sultan Beyazit II construisit cette mosquée en 1485 et inscrivit sa date en arabe au-dessus de la porte — sa coupole en nid d’abeilles émerveille encore les visiteurs.
+Le Wazir Sultan Bayezid II fit construire cette mosquée en 1485 et écrivit son histoire en arabe au-dessus de la porte — son dôme muqarnas émerveille encore les visiteurs.
 
 ## Notes de conservation
-- Source lue : Freely, *A History of Ottoman Architecture* (2011), p. 210–211 (Davut Pasha Camii).
-- La date « 480 H » est reproduite telle qu’imprimée dans la source, probablement une erreur d’OCR ou d’inscription pour une année hégirienne plus tardive.
-- Notice créée dans ce lot.
+- Bibliographie : Freely, History of Ottoman Architecture (2011) pp. 210-211 (Davut Pacha Camii).
+- Cartes fabriquées dans ce lot ; date « A.H. 480 » comme indiqué dans la source (éventuellement OCR ou gravure, enregistrée comme indiquée).

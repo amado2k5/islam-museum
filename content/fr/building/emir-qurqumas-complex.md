@@ -2,18 +2,15 @@
 id: building/emir-qurqumas-complex
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-building-5
-  source: content/en/building/emir-qurqumas-complex.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/building/emir-qurqumas-complex.md}
 ---
-## Vue d’ensemble
-Le complexe de l’émir Qurqumas (1506-1507), dans le [[place/eastern-cemetery-cairo|Cimetière oriental]], fut construit près du [[building/funerary-complex-of-sultan-inal|complexe d’Inal]] par admiration pour celui-ci ; plus grand, son plan central rappelle celui de Qaytbay, et des logements soufis à deux niveaux relient les deux ensembles. {cite:yeomans-islamic-cairo-2006 p.217}
+## Résumé
+Le complexe du prince de Qarqamas (1506-1507 ap. J.-C.) en [[place/eastern-cemetery-cairo|Cimetière de l'Est]], construit à côté de [[building/funerary-complex-of-sultan-inal|Complexe Inal]] S'il est admiré, le bâtiment est plus grand que celui-ci, et sa disposition centrale fait écho au plan de Qaitbay, relié par une résidence soufie à deux étages. {cite:yeomans-islamic-cairo-2006 p.217}
 
-## L’édifice
-Le portail trilobé de muqarnas au nord-est est flanqué du minaret à droite et d’un [[concept/sabil-kuttab|sabil-kuttab]] à gauche, formant l’angle oriental ; la façade sud-est est harmonieusement proportionnée, composée du sabil-kuttab, de la salle de prière et du mausolée en saillie. {cite:yeomans-islamic-cairo-2006 p.217} Le minaret est plus haut que celui d’Inal, suivant un schéma semblable, avec des losanges au deuxième niveau et un pavillon à huit colonnes au troisième ; la coupole repose sur une zone de transition à volutes, avec des losanges dans sa moitié inférieure et des bandes en chevrons au-dessus. {cite:yeomans-islamic-cairo-2006 p.217}
+## Construction
+Porte avec trois muqarnas couvre-t-il sur le côté nord-est, entourée d'une tour à droite et [[concept/sabil-kuttab|Un chemin et un livre]] À gauche se trouve le coin est, et la façade sud-est est proportionnée avec des fontaines, des livres, des salles de prière et des dômes proéminents. {cite:yeomans-islamic-cairo-2006 p.217} La tour est plus haute que la tour Inal dans son style décoratif, avec des losanges au deuxième étage et une gauche avec huit colonnes au troisième étage, ainsi qu'un dôme dans la zone de transition fermée, avec des diamants en bas et des rubans brisés en haut. {cite:yeomans-islamic-cairo-2006 p.217}
 
-## L’autre tombeau de Qurqumas
-Yeomans mentionne un autre tombeau de l’émir Qurqumas (1511), d’abord près de la mosquée d’al-Hakim, déplacé en 1983 près du complexe de Barsbay dans le Cimetière oriental et reconstruit sans décor de coupole. {cite:yeomans-islamic-cairo-2006 p.210} {cite:yeomans-islamic-cairo-2006 p.211}
+## Autres tombes à Qarqamas
+Yumanz mentionne qu'une autre tombe du prince Qarqmas (1511 ap. J.-C.) se trouvait près de la mosquée Hakim, puis déplacée en 1983 dans le complexe de Barsbay dans le cimetière est, et reconstruite sans décoration sur son dôme. {cite:yeomans-islamic-cairo-2006 p.210} {cite:yeomans-islamic-cairo-2006 p.211}

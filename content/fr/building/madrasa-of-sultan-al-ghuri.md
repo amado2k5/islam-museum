@@ -2,18 +2,15 @@
 id: building/madrasa-of-sultan-al-ghuri
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-building-10
-  source: content/en/building/madrasa-of-sultan-al-ghuri.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/building/madrasa-of-sultan-al-ghuri.md}
 ---
-## Vue d’ensemble
-Monté sur le trône à soixante ans en 1501, [[person/qansuh-al-ghawri|al-Ghuri]] rétablit la stabilité par sa force de caractère et renfloua le trésor ruiné par de lourds impôts, finançant de grands travaux dont madrasa, khanqah et wakala dans le quartier à son nom, la Ghuriyya. La madrasa et la mosquée sont à l’ouest de la rue al-Mu’izz, face à [[building/mausoleum-sabil-kuttab-al-ghouri|sa khanqah et son mausolée]]. {cite:yeomans-islamic-cairo-2006 p.229} {cite:yeomans-islamic-cairo-2006 p.229}
+## Résumé
+Le moment où il a pris le contrôle [[person/qansuh-al-ghawri|Al-Ghori]] Le trône en 1501 apr. J.-C. rétablit la stabilité grâce à une forte personnalité et remplit les caisses en faillite avec de lourds impôts, les dépensant pour des projets majeurs tels que son école, sa khanqah et des institutions du voisinage nommé Al-Ghuriya. {cite:yeomans-islamic-cairo-2006 p.229} L'école et la mosquée sont situées du côté ouest de la rue Al-Muizz menant à [[building/mausoleum-sabil-kuttab-al-ghouri|Le monastère et son dôme]]. {cite:yeomans-islamic-cairo-2006 p.229}
 
-## Le minaret
-Le minaret domine, deuxième plus haut du Caire : quatre fûts de section carrée couronnés de cinq fleurons bulbeux. Yeomans juge cette section carrée novatrice, partagée avec le minaret du complexe de l’émir Qanibay al-Rammah (1503), et cite l’hypothèse d’Henri Stierlin de maçons syriens réfugiés au Caire par crainte d’une invasion ottomane. {cite:yeomans-islamic-cairo-2006 p.229} {cite:yeomans-islamic-cairo-2006 p.230}
+## Tour
+La tour domine ce bâtiment, la deuxième plus haute tour du Caire, composée de quatre colonnes carrées faisant face à cinq grands sommets ronds ; Le Yumanz aux segments carrés est considéré comme une innovation, tout comme la tour complexe du prince Qanbay Al-Ramah (1503 apr. J.-C.). On dit qu'Henry Stirlan fut inspiré par deux bâtisseurs levantins qui cherchèrent refuge au Caire par crainte d'une invasion ottomane. {cite:yeomans-islamic-cairo-2006 p.229} {cite:yeomans-islamic-cairo-2006 p.230}
 
-## La salle de prière
-De type [[concept/qaa|qa’a]], elle est bien plus grande que celle de Qaytbay et proche de celle de Qijmas, mais son iwan de qibla dépasse en largeur cour et iwan nord-ouest réunis, presque isolé par un grand arc outrepassé brisé. Elle possède un lambris de marbre noir et blanc et beaucoup de pierre sculptée ; Yeomans juge l’exécution moins fine que chez les prédécesseurs d’al-Ghuri, mais d’une échelle hardie et assurée. {cite:yeomans-islamic-cairo-2006 p.230} {cite:yeomans-islamic-cairo-2006 p.230}
+## Maison de prière
+Maison de prière sous la forme de [[concept/qaa|Hall]], bien plus grand que l'école Qaitbay, ressemblant à la mosquée Qajmas dans son concept, mais son iwan qibla est plus large que la cour et l'iwan du nord-ouest, presque entouré d'un grand arc pointu. {cite:yeomans-islamic-cairo-2006 p.230} La peinture présente un zizar en marbre noir et blanc et de vastes sculptures en pierre, et Yomanz considère son artisanat plus grossier que jamais, avec une assurance et une audace mesurées. {cite:yeomans-islamic-cairo-2006 p.230}

@@ -2,21 +2,18 @@
 id: building/atik-ali-pasha-mosque
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-building-2
-  source: content/en/building/atik-ali-pasha-mosque.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/building/atik-ali-pasha-mosque.md}
 ---
-## Résumé
-Atik Ali Pasha Camii se dresse au sommet de la deuxième colline d’Istanbul, juste en face de la colonne de Constantin érigée en 330 ; elle fut construite en 1496 par Hadım Ali Pacha, grand vizir de Beyazit II {cite:freely-ottoman-architecture-2011 p.215-216}.
 
-## Plan et külliye
-Le plan est inhabituel : une salle rectangulaire divisée par un arc en deux parties inégales — une coupole sur la plus grande partie, au nord, et une demi-coupole au sud, sous laquelle se trouve le mihrab comme dans une grande abside —, tandis que deux paires de petites salles à coupoles flanquant le nord servaient d’hospices de derviches {cite:freely-ottoman-architecture-2011 p.216}. La mosquée possédait autrefois des dépendances — un imaret, une medrese et un tekke — dont seule subsiste une partie de la medrese de l’autre côté de Divan Yolu ; c’est l’un des rares bâtiments turcs décrits par Pierre Gilles après son séjour de 1546–1550, qui signala son portique porté par dix-huit colonnes de marbre vert et blanc {cite:freely-ottoman-architecture-2011 p.217-218}. Le porche d’origine à cinq travées a disparu ; le minaret s’élève à l’angle nord-ouest {cite:freely-ottoman-architecture-2011 p.216}.
+## Résumé
+La mosquée Atiq Ali Pacha est située sur la deuxième colline d'Istanbul, en face de la colonne Constantin, construite en 330 apr. J.-C. ; cette mosquée fut édifiée en 1496 apr. J.-C. par Khadim Ali Pacha, le Grand Vazir de Bayezid II. {cite:freely-ottoman-architecture-2011 p.215-216}.
+
+## Urbaniste et enseignement supérieur
+Sa disposition inhabituelle : une pièce rectangulaire divisée par des arcs en deux parties inégales — un dôme sur le côté nord plus grand et un demi-dôme sur le côté sud, sous lequel le mihrab ressemble à un grand mihrab — et de chaque côté du nord se trouvent quatre pièces avec de petits dômes qui servaient autrefois de logements des derviches {cite:freely-ottoman-architecture-2011 p.216}. La mosquée possède ses annexes : une cuisine caritatif, une école et un tekyeh, dont seule une partie subsiste jusqu'au Diwan Yolu. C'est l'un des rares bâtiments turcs décrits par Pierre Gil après sa construction entre 1546 et 1550 après J.-C., notant que ce portique est soutenu par dix-huit colonnes en marbre vert et blanc {cite:freely-ottoman-architecture-2011 p.217-218}. L'arcade originale en cinq parties de la mosquée a été retirée, et la tour s'élève depuis le coin nord-ouest {cite:freely-ottoman-architecture-2011 p.216}.
 
 ## Pour les jeunes visiteurs
-Face à la plus ancienne colonne d’Istanbul se dresse une mosquée construite par un vizir ottoman en 1496 — un voyageur français la décrivit il y a près de cinq siècles, et ses colonnes de marbre vert sont toujours là.
+En face de la plus ancienne colonne d'Istanbul se trouve une mosquée construite par un vizir ottoman en 1496 apr. J.-C., représentée par un voyageur français il y a environ cinq siècles, et qui montre encore ses colonnes en marbre vert.
 
 ## Notes de conservation
-- Source lue : Freely, *A History of Ottoman Architecture* (2011), p. 215–218 (Atik Ali Pasha Camii et medrese).
+- المصدر المقروء: Freely, A History of Ottoman Architecture (2011)، ص215-218 ⁦(Atik Ali Pasha Camii ومدرسته)⁩.

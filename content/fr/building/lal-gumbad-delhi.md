@@ -2,21 +2,18 @@
 id: building/lal-gumbad-delhi
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-building-10
-  source: content/en/building/lal-gumbad-delhi.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/building/lal-gumbad-delhi.md}
 ---
-## Vue d’ensemble
-Tombeau carré dans le jardin du [[building/humayun-tomb|tombeau de Humayun]] à Delhi, en grès rouge et quartzite gris local, couramment appelé « tombeau du Barbier » ; Nath ne trouve rien justifiant ce nom et propose Lal Gumbad, Coupole rouge, d’après sa pierre. {cite:nath-history-of-mughal-architecture-1-1982 p. 193} {cite:nath-history-of-mughal-architecture-1-1982 p. 195}
+## Vue d'ensemble
+Tombeau carré dans le jardin [[building/humayun-tomb|Maqam Humayun]] Delhi fut construite en grès rouge avec du quartz gris local, communément connue sous le nom de « Temple du Barbier », et Nath pensait que personne ne soutenait ce nom ; il suggéra donc qu'on l'appelle « Lal Gonbad » (dôme rouge) en raison de la couleur de la pierre. {cite:nath-history-of-mughal-architecture-1-1982 p. 193} {cite:nath-history-of-mughal-architecture-1-1982 p. 195}
 
 ## Le bâtiment
-Chaque côté possède un portail central à deux arcs superposés, fermés de jalis sauf au sud, où l’arc inférieur sert d’entrée ; un petit panneau découpé dans le jali ouest marque la qibla. Les arcs sont décoratifs, chaque dalle étant sculptée en forme d’arc : la charge repose donc horizontalement. Quatre chhatris carrés sur piliers élancés encadrent la coupole ; le double dôme s’élève sur haut tambour à seize côtés, avec pinacle à chaque angle, au milieu de quatre chhatris et vingt-huit pinacles. {cite:nath-history-of-mughal-architecture-1-1982 p. 193} {cite:nath-history-of-mughal-architecture-1-1982 p. 193} {cite:nath-history-of-mughal-architecture-1-1982 p. 193}
+Chaque façade comporte un iwan central avec deux arcs chevauchés entourés de grilles, à l'exception de celui sud, qui est l'entrée, et l'iwan ouest possède un petit panneau représentant la qibla. {cite:nath-history-of-mughal-architecture-1-1982 p. 193} L'arc de l'ouverture est décoratif : une seule dalle de pierre sculptée formant un collier, avec une charge horizontale. {cite:nath-history-of-mughal-architecture-1-1982 p. 193} Le dôme est entouré de quatre chitrias carrés avec des colonnes élandes, et le double dôme repose sur un haut col avec seize côtés à chaque coin, de sorte que ce dôme se situe entre quatre chitri et vingt-huit sharafa. {cite:nath-history-of-mughal-architecture-1-1982 p. 193}
 
-## Couverture
-Le toit emploie un système jusque-là inconnu dans la région : quatre arcs de nervures de pierre se croisent jusqu’au côté opposé et s’emboîtent, reposant sur huit piliers pour porter la coupole, sans véritable zone de transition. Nath suggère que l’architecte du Gol Gumbaz de Bijapur, environ un siècle plus tard, a pu y prendre l’idée d’une ossature d’arcs entrecroisés au lieu de trompes ou stalactites, mais à bien plus grande échelle et en brique. {cite:nath-history-of-mughal-architecture-1-1982 p. 193} {cite:nath-history-of-mughal-architecture-1-1982 p. 194} {cite:nath-history-of-mughal-architecture-1-1982 p. 194}
+## Toit
+Son toit fut construit d'une manière jamais vue auparavant dans cette région : le dôme supporte quatre arcs en pierre croisés de chaque côté, certains interconnectés, soutenus par huit colonnes, ne laissant aucune zone de transition au sens artistique. {cite:nath-history-of-mughal-architecture-1-1982 p. 193} {cite:nath-history-of-mughal-architecture-1-1982 p. 194} Nath estime que l'architecture de Gol Gonbad à Bijapur, environ un siècle plus tard, a peut-être inspiré l'idée d'une ossature en arc croisé plutôt que de niches et de muqarna, quelle que soit l'échelle et le matériau. {cite:nath-history-of-mughal-architecture-1-1982 p. 194}
 
-## Date
-Aucune inscription persane ; à l’intérieur, deux pierres tombales de marbre, masculine et féminine, portent des versets coraniques, celle de la femme le nombre 999, peut-être 999 H (1590–1591). Nath le date stylistiquement vers 1570 ; l’homme aurait été un ami ou parent de Humayun estimé de Haji Begum, sa femme étant morte et enterrée à ses côtés plus tard. {cite:nath-history-of-mughal-architecture-1-1982 p. 195} {cite:nath-history-of-mughal-architecture-1-1982 p. 195}
+## Histoire
+Ce livre ne contient pas d'inscriptions perses, et deux pierres tombales en marbre représentant un homme et une femme sont sculptées de vers, et sur les pierres tombales des femmes figurent le numéro 999, possiblement 999 H (1590–1591). {cite:nath-history-of-mughal-architecture-1-1982 p. 195} Nath la date stylistiquement vers 1570, et il est probable que cet homme fût un ami ou un parent de Mayun, qui servit aux côtés de Haji Beg, et que sa femme mourut après lui et fut enterrée à ses côtés. {cite:nath-history-of-mughal-architecture-1-1982 p. 195}

@@ -2,25 +2,21 @@
 id: building/al-muayyad-mosque-cairo
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-building-2
-  source: content/en/building/al-muayyad-mosque-cairo.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/building/al-muayyad-mosque-cairo.md}
 ---
-## Vue d’ensemble
-La mosquée du sultan al-Mu’ayyad Shaykh se trouve à l’intérieur de Bab Zuwayla au Caire. Al-Malik al-Mu’ayyad Abu al-Nasr Shaykh al-Mahmudi al-Zahiri la construisit à l’emplacement de Khizanat Shamail, où l’on emprisonnait les criminels, ainsi que de la qaysariyya de Sanqur al-Ashqar, du Darb al-Saghira et de la qaysariyya de Baha al-Din Arslan {cite:khitat-maqrizi-1998 p.2143}.
+## Résumé
+La mosquée Sultan Al-Mu'ayyad Sheikh est située à côté de Bab Zuweila de l'intérieur. Cette mosquée a été construite par le sultan Al-Malik Al-Mu'ayyad Abu Al-Nasr, cheikh Al-Mahmoudi Al-Zahiri, sur le site de Khazanat Shamail, où il a emprisonné les chefs du crime Sanqar Al-Ashqar Caesarea, Darb Al-Saghira et Baha' al-Din Arslan Caesarea. {cite:khitat-maqrizi-1998 p.2143}
 
-## La qaysariyya
-La qaysariyya de Sanqur al-Ashqar fut intégrée à la mosquée Mu’ayyadi lorsqu’elle fut démolie en joumada I 818 H {cite:khitat-maqrizi-1998 p.1535}.
+## César
+Qaysariyya Sunqur al-Ashqar fait partie de la mosquée Al-Mu'ayyadi car elle fut détruite à Jumada al-Awwal en 818 H. {cite:khitat-maqrizi-1998 p.1535}
 
-## Le minaret
-Al-Maqrizi dit que Baha al-Din Muhammad était chargé de la construction et de l’entretien de la mosquée, et donne des vers composés au sujet de l’inclinaison du minaret au-dessus de Bab Zuwayla {cite:khitat-maqrizi-1998 p.2147}.
+## Tour
+Al-Maqrizi mentionne que Baha' al-Din Muhammad était responsable de la gestion de la mosquée Al-Mu'aydi et de sa construction, ainsi que de la récitation des versets récités dans Mile al-Manar au-dessus du chapitre de Zuwayla. {cite:khitat-maqrizi-1998 p.2147}
 
-## Chez Yeomans
-Yeomans raconte qu’[[person/al-muayyad-shaykh|al-Mu’ayyad Shaykh]], au cours d’une carrière mouvementée, fut emprisonné à la prison Khazanat al-Shama’il, près de [[building/bab-zuwayla|Bab Zuwayla]], et fit vœu, s’il était libéré, de détruire la prison et de bâtir une mosquée à sa place ; il le réalisa avec un ensemble comprenant mosquée, mausolées, khanqah-madrasa et bains (1416-1421), et fit aussi bâtir un maristan près de la Citadelle (1418-1420). {cite:yeomans-islamic-cairo-2006 p.208} Ses deux minarets, construits sur les tours de la porte fatimide Bab Zuwayla, comptent parmi les grands repères de la ville. {cite:yeomans-islamic-cairo-2006 p.208}
+## Say Yomans
+Yomanz a raconté que [[person/al-muayyad-shaykh|Al-Muayyad Sheikh]] Emprisonné, durant des périodes turbulentes de sa vie, à la prison de Khazanat Shamail, près de [[building/bab-zuwayla|Bab Zuweila]], il promit donc de démanteler la prison et d'y construire une mosquée, établissant ainsi un complexe mosquée, un dôme, un khanqah, une école et des bains (1416-1421 ap. J.-C.), ainsi qu'un hôpital près de la forteresse (1418-1420 ap. J.-C.). {cite:yeomans-islamic-cairo-2006 p.208} Les minarets qui s'y trouvaient étaient construits au sommet des deux tours de Bab Zuweila al-Fatimi, ce qui en faisait l'un des monuments les plus emblématiques de la ville. {cite:yeomans-islamic-cairo-2006 p.208}
 
-La mosquée tomba en ruine au XIXe siècle ; seuls subsistent le vestibule, les mausolées et la salle de prière, et la cour est aujourd’hui un jardin. {cite:yeomans-islamic-cairo-2006 p.208} Son portail ablaq à conque trilobée de muqarnas possède un pishtaq et les portes de bronze du sultan Hasan, prises dans sa mosquée dans des circonstances que Yeomans juge juridiquement douteuses ; il cite Rogers, selon qui, en architecture islamique, la flatterie la plus sincère était le vol, non l’imitation. {cite:yeomans-islamic-cairo-2006 p.208} {cite:yeomans-islamic-cairo-2006 p.209} Une frise fatimide en bois, aujourd’hui au British Museum et provenant probablement d’un palais du quartier de Bab Zuwayla, y fut aussi remployée. {cite:yeomans-islamic-cairo-2006 p.209}
+La mosquée fut détruite au XIXe siècle, ne laissant plus que la salle d'entrée, le dôme et la salle de prière, et la cour fut transformée en jardin. {cite:yeomans-islamic-cairo-2006 p.208} Et sa porte en arc avec un chapeau richement décoré, et au-dessus se trouve une porte en bronze du sultan Hassan tirée de sa mosquée dans un état que Youmans décrit comme juridiquement ambigu. Rogers cite que la louange la plus véritable de l'architecture islamique est le vol, pas l'imitation. {cite:yeomans-islamic-cairo-2006 p.208} {cite:yeomans-islamic-cairo-2006 p.209} Le bâtiment présente également des frises en bois fatimides qui se trouvent aujourd'hui au British Museum, probablement provenant de palais du quartier de Bab Zuweila. {cite:yeomans-islamic-cairo-2006 p.209}
 
-Yeomans la considère comme la dernière mosquée royale hypostyle avec des mausolées flanquant la salle de prière, comme dans la khanqah de Faraj. {cite:yeomans-islamic-cairo-2006 p.209} La salle de prière à trois nefs possède un plafond de bois peint et doré ; son lambris est fait de panneaux de marbre prélevés dans de vieilles maisons d’Alexandrie à une époque de pénurie de marbre, surmontés d’arcs aveugles sur des colonnettes de verre turquoise ; le mihrab se dresse entre des colonnes de granit rouge sous une conque à claveaux engrenés rayonnants, et le minbar est en ébène incrusté d’ivoire et de nacre. {cite:yeomans-islamic-cairo-2006 p.209}
+Cette mosquée est considérée comme la dernière mosquée royale avec deux dômes de chaque côté de la maison de prière, similaires au Faraj Khanqah. {cite:yeomans-islamic-cairo-2006 p.209} La salle de prière possède trois carreaux et un plafond en bois plaqué or, et son zizar est fait de dalles de marbre provenant de vieilles maisons d'Alexandrie durant la rareté du marbre. Au-dessus se trouve un sentier en arc tranquille avec des colonnes en verre turquoise, un mihrab entre deux colonnes en granit rouge, un couvercle de cymbales lumineuses et une chaire en bois noir décorée d'ivoire et de coquillages. {cite:yeomans-islamic-cairo-2006 p.209}

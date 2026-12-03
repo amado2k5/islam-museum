@@ -2,18 +2,15 @@
 id: building/aqsunqur-mosque-cairo
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-building-2
-  source: content/en/building/aqsunqur-mosque-cairo.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/building/aqsunqur-mosque-cairo.md}
 ---
-## Vue d’ensemble
-La mosquée de l’émir Aqsunqur (1347), gendre d’[[person/al-nasir-muhammad-ibn-qalawun|al-Nasir Muhammad]], est connue comme la Mosquée bleue pour son abondance de carreaux ottomans ; c’est l’une des deux mosquées construites pour le quartier qui s’étendait entre la Citadelle et Bab Zuwayla. {cite:yeomans-islamic-cairo-2006 p.151} {cite:yeomans-islamic-cairo-2006 p.152} Elle présente de nombreuses irrégularités dues aux restaurations successives. {cite:yeomans-islamic-cairo-2006 p.152}
+## Résumé
+Mosquée du prince Aqsanqur (1347 apr. J.-C.), gendre [[person/al-nasir-muhammad-ibn-qalawun|Al-Nasser Mohammed]] Cette mosquée est connue sous le nom de Mosquée Bleue en raison de ses nombreuses tuiles ottomanes et fait partie des deux mosquées construites par des habitants locaux entre la forteresse et Bab Zuweila. {cite:yeomans-islamic-cairo-2006 p.151} {cite:yeomans-islamic-cairo-2006 p.152} De nombreuses irrégularités résultent de la restauration. {cite:yeomans-islamic-cairo-2006 p.152}
 
-## L’édifice
-Son minaret comptait autrefois quatre niveaux, réduits à trois lors de la restauration du début du XXe siècle : un fût cylindrique lisse, un autre nervuré et un pavillon octogonal à fleuron bulbeux. {cite:yeomans-islamic-cairo-2006 p.152} De manière inhabituelle, de lourdes piles octogonales portent des travées voûtées d’arêtes, peut-être sous une influence syrienne puisque Aqsunqur avait gouverné Tripoli et participa à la construction ; une grande partie des voûtes fut remplacée par des colonnes et des toits plats lors de la restauration ottomane d’Ibrahim Agha en 1652. {cite:yeomans-islamic-cairo-2006 p.152} Le mausolée du sultan enfant Kujuk, antérieur à la mosquée et aligné sur la rue plutôt que sur La Mecque, fut intégré dès l’origine, d’où un plan désaxé et un portique nord-ouest en coin. {cite:yeomans-islamic-cairo-2006 p.152} {cite:yeomans-islamic-cairo-2006 p.153}
+## Construction
+La tour de la mosquée compte quatre étages, qui sont ensuite devenus trois lors de la restauration du début du XXe siècle : une tige cylindrique lisse, une autre rainurée, et un crâne octogonal avec un sommet en forme d'oignon. {cite:yeomans-islamic-cairo-2006 p.152} Parmi ses particularités figurent les lourds piliers octogonaux soutenus par des tuiles avec des dômes croisés. On soupçonne que cela relève d'un effet levant car Aksanqur était gouverneur de Tripoli et participa à la construction ; Ibrahim Agha remplaça de nombreux dômes par des colonnes et des toits plats lors de la Restauration ottomane en 1652. {cite:yeomans-islamic-cairo-2006 p.152} Dès le départ, le dôme du sultan l'Enfant de Kajak fut inclus, plus ancien et orienté vers la rue plutôt que sur la qibla, si bien que le plan de la mosquée fut annulé et son portique nord-ouest devint en forme de coin. {cite:yeomans-islamic-cairo-2006 p.152} {cite:yeomans-islamic-cairo-2006 p.153}
 
-## Mihrab, minbar et carreaux
-La salle de prière possède un beau mihrab encadré d’un double arc à claveaux engrenés avec une conque de marbre blanc, et un minbar de marbre blanc à dais bulbeux et panneaux de marbres colorés. {cite:yeomans-islamic-cairo-2006 p.153} Des carreaux d’Iznik à fleurs, vases et cyprès couvrent aujourd’hui le mur de la qibla, éclipsant, selon Yeomans, la chaleur du marbre mamelouk ; le mélange fonctionne mieux dans le tombeau qu’Ibrahim Agha fit construire pour lui-même, représenté dans le tableau de Ludwig Deutsch *La Prière au tombeau*. {cite:yeomans-islamic-cairo-2006 p.153} {cite:yeomans-islamic-cairo-2006 p.154}
+## Mihrab, Minbar, dan Ubin
+Dans la salle de prière, on trouve un magnifique mihrab encadré de doubles arcs faits de cymbales croisées, avec un couvercle en marbre blanc, et une chaire en marbre blanc avec un dôme rond et des dalles de marbre coloré. {cite:yeomans-islamic-cairo-2006 p.153} Les murs de qibla étaient recouverts de tuiles d'Iznik ornées de fleurs, de contenants, de sapins et de sapins, et Youmanz croyait qu'elles couvraient la chaleur du marbre mamelouk ; cependant, la combinaison de ces deux styles fut plus efficace sur la tombe d'Ibrahim Agha, qu'il construisit pour lui-même et représentée par Ludwig Deutsch dans la peinture « La Prière au tombeau ». {cite:yeomans-islamic-cairo-2006 p.153} {cite:yeomans-islamic-cairo-2006 p.154}

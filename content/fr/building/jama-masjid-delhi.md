@@ -2,15 +2,12 @@
 id: building/jama-masjid-delhi
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-building-8
-  source: content/en/building/jama-masjid-delhi.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/building/jama-masjid-delhi.md}
 ---
-## Vue d’ensemble
-La Jama Masjid de Delhi — à l’origine Masjid-i Jahan-Numa, « la mosquée qui reflète le monde entier » — est la grande mosquée construite entre 1644 et 1656 par l’empereur moghol Shah Jahan dans sa nouvelle capitale Shahjahanabad, le Vieux Delhi, et inaugurée par son premier imam Syed Abdul Ghafoor Shah Bukhari {cite:asher-mughal-india-1992 p. 193}.
+
+## Résumé
+La mosquée de Delhi — initialement nommée « mosquée Jahan Nama », signifiant « la mosquée symbolisant le monde entier »—est une grande mosquée construite par l'empereur moghol Shah Jahan dans sa nouvelle capitale, Shah Jahanabad (Vieille Delhi), entre 1644 et 1656, et inaugurée par son premier imam, Syed Abdul Ghafoor Shah Bukhari {cite:asher-mughal-india-1992 p. 193}.
 
 ## Histoire
-Mosquée impériale de l’Empire moghol jusqu’à la chute de la dynastie en 1857, elle symbolisait le pouvoir moghol dans toute l’Inde {cite:asher-mughal-india-1992 p. 193}. Sous le pouvoir britannique et après, elle porta une mémoire politique et une importance publique étudiées par Hilal Ahmed {cite:ahmed-mosque-monument-2013} ; elle compte aujourd’hui parmi les plus grands monuments de Delhi et bénéficie de la protection des Monuments d’importance nationale.
+Cette mosquée fut la mosquée d'État de l'empire moghol jusqu'à sa chute en 1857, et devint un symbole de l'autorité moghole à travers toute l'Inde {cite:asher-mughal-india-1992 p. 193}. Pendant l'époque britannique et après, cette mosquée resta un lieu ayant une importance politique et une mémoire publique, telle qu'étudiée par Hilal Ahmed. {cite:ahmed-mosque-monument-2013}; C'est actuellement l'un des plus grands monuments de Delhi et un monument de valeur nationale en Inde.

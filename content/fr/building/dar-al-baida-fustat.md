@@ -2,15 +2,11 @@
 id: building/dar-al-baida-fustat
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-building-4
-  source: content/en/building/dar-al-baida-fustat.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/building/dar-al-baida-fustat.md}
 ---
-## Vue d’ensemble
-Ibn Abd al-Hakam dit qu’Abd al-Rahman ibn Udays al-Balawi délimita l’emplacement de la Maison blanche ; d’autres disent que c’était une cour ouverte devant la mosquée et la maison d’[[person/amr-ibn-al-as|Amr ibn al-As]], où les chevaux des musulmans se tenaient à la porte de la mosquée. {cite:futuh-misr-amir-1999 p. 152}
+## Vue d'ensemble
+Ibn Abd al-Hakam affirme qu'Abd al-Rahman ibn al-'Adis al-Balawi a organisé la Maison-Blanche ; d'autres disent qu'il s'agit d'un champ ouvert devant une mosquée et une maison [[person/amr-ibn-al-as|Amr ibn al-As]], où des chevaux musulmans se tiennent à la porte de la mosquée. {cite:futuh-misr-amir-1999 p. 152}
 
 ## La maison de Marwan
-Lorsque [[person/marwan-ibn-al-hakam|Marwan ibn al-Hakam]] vint en Égypte en l’an 65, il y fit construire sa propre maison, disant qu’un calife ne devait pas se trouver dans un pays où il n’avait pas de demeure ; elle fut bâtie en deux mois. {cite:futuh-misr-amir-1999 p. 152} Un ajout dans un manuscrit précise qu’elle fut construite en quarante jours et qu’elle s’effondra d’un seul coup au temps d’al-Mahdi, cent ans plus tard. {cite:futuh-misr-amir-1999 p. 152}
+Quand [[person/marwan-ibn-al-hakam|Marwan bin Al-Hakam]] Il arriva en Égypte en 65 H et la fit construire comme sa propre maison, affirmant que le calife ne pouvait pas vivre sur une terre sans maison, et il bâtit la maison en deux mois. {cite:futuh-misr-amir-1999 p. 152} Un manuscrit ajoute que ce bâtiment fut construit en quarante jours et s'effondra d'un coup durant l'époque du Mahdi, après cent ans. {cite:futuh-misr-amir-1999 p. 152}

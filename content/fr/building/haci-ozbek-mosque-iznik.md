@@ -2,21 +2,18 @@
 id: building/haci-ozbek-mosque-iznik
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-building-7
-  source: content/en/building/haci-ozbek-mosque-iznik.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/building/haci-ozbek-mosque-iznik.md}
 ---
+
 ## Résumé
-Hacı Özbek Camii à Iznik est la plus ancienne mosquée ottomane subsistante conservant l’essentiel de ses matériaux d’origine, datée par une inscription de construction de 1333 {cite:freely-ottoman-architecture-2011 p.71}.
+La mosquée Hacı d'Ouzbékistan, à İznik, est la plus ancienne mosquée ottomane encore existante, conservant la majeure partie de sa structure d'origine, selon l'inscription sur le bâtiment qui la mentionne en 1333 apr. J.-C. {cite:freely-ottoman-architecture-2011 p.71}.
 
 ## Description
-Sa coupole de brique est couverte de tuiles de terre cuite — dont beaucoup d’origine — taillées pour épouser la surface sphérique, marque des premières mosquées ottomanes ; elle n’a jamais eu de minaret. Son porche à trois travées sur deux colonnes de marbre à chapiteaux byzantins fut démoli en 1959 lors de l’élargissement de la rue {cite:freely-ottoman-architecture-2011 p.71}. De type à unité unique, elle possède une coupole hémisphérique sur une ceinture de triangles turcs ; trois niches percent le mur de la qibla, celle du centre abritant le mihrab moderne dépouillé {cite:freely-ottoman-architecture-2011 p.71}.
+Le dôme est en brique, recouvert de tuiles d'argile, principalement originaux et décorés pour correspondre à la surface arrondie — typique des premières mosquées ottomanes — et la mosquée n'a jamais eu de minaret ; la mosquée possède un portique en trois parties sur deux colonnes de marbre avec un capitole byzantin, qui fut démoli en 1959 lors de l'élargissement de la rue {cite:freely-ottoman-architecture-2011 p.71}. La mosquée est de style mono-unité couverte par un dôme hémisphèrel dans la ceinture triangulaire turque, et sur les murs de la qibla se trouvent trois mihrabs, au centre desquels se trouve le mihrab de restauration moderne {cite:freely-ottoman-architecture-2011 p.71}.
 
 ## Pour les jeunes visiteurs
-Dans la ville turque d’Iznik se trouve la plus ancienne mosquée ottomane encore largement d’origine : construite en 1333, elle garde sa coupole couverte de tuiles d’argile.
+Dans la ville d'İznik, en Turquie, se dresse la plus ancienne mosquée ottomane encore existante : construite en 1333 apr. J.-C., son dôme en boue et la plupart de ses murs restent d'origine.
 
 ## Notes de conservation
-- Source lue : Freely, *A History of Ottoman Architecture* (2011), p. 71 (Hacı Özbek Camii).
+- المصدر المقروء: Freely, A History of Ottoman Architecture (2011)، ص71 ⁦(قسم Hacı Özbek Camii)⁩.

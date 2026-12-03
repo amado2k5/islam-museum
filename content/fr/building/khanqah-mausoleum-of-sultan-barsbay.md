@@ -2,18 +2,15 @@
 id: building/khanqah-mausoleum-of-sultan-barsbay
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-building-9
-  source: content/en/building/khanqah-mausoleum-of-sultan-barsbay.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/building/khanqah-mausoleum-of-sultan-barsbay.md}
 ---
-## Vue d’ensemble
-La khanqah-madrasa d’[[person/barsbay|al-Ashraf Barsbay]] dans le [[place/eastern-cemetery-cairo|cimetière oriental]] (1432) appartient à l’un des ensembles les plus saisissants du Caire, avec le tombeau de Ganibak al-Ashrafi (1432) et celui de l’émir Qurqumas (1511), déplacé ici en 1983. {cite:yeomans-islamic-cairo-2006 p.210} Le regard est frappé par les coupoles rassemblées, dont les motifs géométriques s’étendent aux cubes à facettes et à degrés qui les portent. {cite:yeomans-islamic-cairo-2006 p.210}
+## Résumé
+Khanqah et école [[person/barsbay|Ashraf Barsbay]] dans [[place/eastern-cemetery-cairo|Cimetière de l'Est]] (1432 ap. J.-C.) fait partie du groupe architectural le plus important du Caire, aux côtés du dôme Janbak Ashrafi (1432 apr. J.-C.) et du dôme du Prince Qarqmas (1511 apr. J.-C.), qui y ont été déplacés en 1983. {cite:yeomans-islamic-cairo-2006 p.210} Ce qui attire l'attention, c'est l'accumulation de dômes avec leurs motifs géométriques, qui ne se limitent pas à la surface du dôme mais s'étendent aussi aux cubes portant leurs côtés et leurs marches. {cite:yeomans-islamic-cairo-2006 p.210}
 
-## Les coupoles étoilées
-Trois des quatre coupoles subsistent : celle de Barsbay, celle de l’est pour ses proches et le tombeau isolé de Ganibak au nord. {cite:yeomans-islamic-cairo-2006 p.211} Selon l’analyse de Behrens-Abouseif, la coupole de Barsbay passe d’étoiles à huit pointes à la base à sept au milieu puis six au sommet, tel un fin filet ; celle de l’est enchaîne douze, huit, douze et sept pointes ; celle de Ganibak commence par des demi-étoiles à douze pointes puis passe à dix. {cite:yeomans-islamic-cairo-2006 p.211} Pour Yeomans, la disposition des masses et l’équilibre du plein et du vide en font l’un des groupements les plus harmonieux du Caire. {cite:yeomans-islamic-cairo-2006 p.213}
+## Star Dome
+Trois des quatre dômes existent encore : le dôme de Brassbay, le dôme est appartenant à ses proches, et le dôme autonome du côté nord. {cite:yeomans-islamic-cairo-2006 p.211} Selon l'analyse de Behrens Abu Saif, l'inscription du dôme de Persebay passe d'une étoile octogonale en bas à une étoile carrée au centre et à une étoile hexagonale au sommet comme si elle formait un ténis mince. Dans le dôme oriental, les étoiles sont en douze rangs, huit, puis douze, et heptas, et dans le dôme à côté de vous, les douze étoiles décimales sont divisées à la base puis décimales. {cite:yeomans-islamic-cairo-2006 p.211} Youmanz estime que la répartition de ces blocs et l'équilibre entre solide et vide en font l'une des collections architecturales les plus agréables du Caire. {cite:yeomans-islamic-cairo-2006 p.213}
 
-## La khanqah
-Un escalier à double volée mène au portail, puis un petit vestibule à la salle de prière rectangulaire à trois nefs parallèles à la qibla, sous plafond peint, avec du marbre polychrome remployé au sol et en lambris ; le mihrab d’origine a disparu, mais un minbar de bois (1451) fabriqué pour la mosquée d’al-Ghamri subsiste. {cite:yeomans-islamic-cairo-2006 p.213} Le mausolée conserve son mihrab d’origine en mosaïque polychrome incrustée de nacre, précédé du cénotaphe. {cite:yeomans-islamic-cairo-2006 p.213} Les ruines au sud abritaient des appartements à deux étages pour les soufis et leurs familles ; de l’autre côté de la rue se trouvait une zawiya de l’ordre Rifa’i. Behrens-Abouseif note que les khanqahs étaient généralement indépendantes d’un ordre particulier, tandis que les zawiyas servaient la tariqa d’un shaykh. {cite:yeomans-islamic-cairo-2006 p.213}
+## Khanqah
+Il monta deux marches jusqu'à la porte et mena un petit couloir menant à une maison de prière rectangulaire avec trois tuiles alignées sur la qibla, avec un toit peint, un sol et une taille en marbre coloré réutilisé ; le mihrab original manque, et seule la chaire en bois (1451 apr. J.-C.) construite pour la mosquée Al-Ghamri subsiste. {cite:yeomans-islamic-cairo-2006 p.213} À l'intérieur du dôme se trouve le mihrab original avec des mosaïques colorées décorées de coquillages, avec un sarcophage à l'avant. {cite:yeomans-islamic-cairo-2006 p.213} Dans les ruines méridionales, il y a une résidence à deux étages pour les soufis et leurs familles, et de l'autre côté se trouve une zawiya de l'ordre rifa'i ; Bahrnaz Abu Saif note que le khanaq est séparé de la route, tandis que le zawiya sert le chemin d'un certain cheikh. {cite:yeomans-islamic-cairo-2006 p.213}

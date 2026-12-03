@@ -2,11 +2,11 @@
 id: group/rawandiyya
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/group/rawandiyya.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/group/rawandiyya.md}
 ---
 ## Vue d'ensemble
-Selon al-Mas'udi, les Rawandiyya étaient chiites des fils d'al-Abbas ibn Abd al-Muttalib, originaires du Khourasan et d'ailleurs. Ils estimaient que la personne ayant le plus droit à l'imamat après le Prophète était al-Abbas, car il était son oncle, héritier et parent. {cite:muruj-al-dhahab p.224}
+Selon Al-Mas'udi, les Rwandais étaient chiites issus des fils d'Abbas ibn Abd al-Muttalib, du Khorasan et d'ailleurs. Ils croyaient que la personne la plus digne d'être prêtrise après le Prophète était Abbas, car il était son oncle, héritier et parent. {cite:muruj-al-dhahab p.224}
 
 ## Leur point de vue
-Al-Mas'udi affirme qu'ils affirmaient que des gens avaient usurpé son droit jusqu'à ce que Dieu le leur rende. Ils renièrent Abu Bakr et Umar, et permirent l'allégeance à Ali parce qu'il l'avait permise. Il dit qu'al-Jahiz leur écrivit un livre sur l'imamat des fils d'al-Abbas. {cite:muruj-al-dhahab p.224}
+Al-Mas'udi a déclaré qu'ils affirmaient que le peuple avait pris ses droits jusqu'à ce que Dieu les lui rendonne. Ils rejetèrent Abu Bakr et Umar et abandonnèrent leur loyauté envers Ali parce qu'il le permettait. Il a dit qu'Al-Jakhz avait écrit un livre sur l'Imamat des fils des Abbassides. {cite:muruj-al-dhahab p.224}

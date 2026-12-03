@@ -2,15 +2,12 @@
 id: building/khawarnaq-palace
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-building-9
-  source: content/en/building/khawarnaq-palace.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/building/khawarnaq-palace.md}
 ---
-## Vue d’ensemble
-Le palais d’al-Khawarnaq figurait parmi les palais célèbres d’al-Hira devenus proverbiaux chez les Arabes ; les transmetteurs divergent sur son bâtisseur : selon al-Haytham ibn Adi, il fut commandé par al-Nu’man ibn Imri’ al-Qays, qui régna quatre-vingts ans et le construisit en soixante, avec pour architecte un Byzantin nommé Sinmar {cite:mujam-al-buldan v4}.
+
+## Vue d'ensemble
+Le palais Al-Khawanaq est l'un des palais célèbres d'Al-Hirah, considéré par les Arabes comme un mot compagnon ; les émetteurs diffèrent dans leur construction — Al-Haytham ibn Adi affirme que le palais fut commandé par al-Nu'man ibn Imri al-Qais, qui régna pendant quatre-vingts ans et le construisit en soixante ans, et que son architecte était un byzantin nommé Sinmar {cite:mujam-al-buldan v4}.
 
 ## Dans les sources
-Yaqut rapporte aussi d’autres sens du nom : une contrée au Maghreb, un village appelé Khabnak à une demi-farsakh de Balkh et un lieu de Kufa qu’Abu Mansur appelait rivière ; mais le Khawarnaq des vers et proverbes arabes est, selon les traditionnistes, le palais aux abords d’al-Hira {cite:mujam-al-buldan v4}.
+Yaqut note également d'autres significations pour le nom : une ville à l'ouest, un village à moitié farsakh de Balkh appelé Khabangak, et un lieu à Koufa nommé rivière par Abu Mansur ; mais Khawarnaq dans la poésie et les proverbes arabes, selon les vues traditionalistes, est un palais situé en périphérie d'al-Hirah {cite:mujam-al-buldan v4}.
