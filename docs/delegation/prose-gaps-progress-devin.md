@@ -547,3 +547,5 @@ devin-place-7 (train 12, PR 8864)
 - devin-object-11-sources: landed (22 source records; PR pending)
 - - 2026-12-02 packet devin-place-11: 20 entities, languages ar,en (drafted ar/en; five-language machine translation pending).
 - - 2026-12-02 packet devin-building-12: 15 entities, languages ar,en (drafted ar/en; five-language machine translation pending).
+- - 2026-12-02 packet devin-object-10: 15 entities drafted ar/en; machine translation ur/tr/id/fr/es applied per-file (subagent MT, unreviewed).
+- - 2026-12-02 packet devin-object-11: 15 entities; ar/en/fr/es + ur-partial verified (verifier 9fbe3991 PASS-WITH-FIXES; dedup + cartier-hafiz corrections applied); tr/id translation debt.

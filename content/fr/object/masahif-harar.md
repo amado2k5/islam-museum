@@ -2,12 +2,15 @@
 id: object/masahif-harar
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-object-11
-  source: content/en/object/masahif-harar.md
+translators: ["Devin subagent (SWE-2), machine translation, not read by a human"]
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps object-11)", model: "SWE-2", run: devin-object-11-mt, source: "content/en/object/masahif-harar.md", translation: "machine (unreviewed)" }
 ---
-## Vue d’ensemble
-D’anciens corans écrits à Harar, en Éthiopie, dans une écriture africaine ; un témoignage de l’enracinement de l’Islam dans la Corne de l’Afrique. {cite:wikidata}
+## Vue d'ensemble
+Les Masahif-harar sont un manuscrit coranique produit à Harar — l'un des grands centres d'apprentissage islamique de la Corne de l'Afrique depuis au moins le XIIIe siècle — dans les dernières décennies du XVIIIe siècle ; le manuscrit aujourd'hui dans la collection de la bibliothèque de l'Université de Princeton, acquis en 2022, est identifié par une note de waqf postérieure comme un don de Hassan bin Adojo en l'honneur de sa mère Fatima Shashu à Diu {cite:journal18-mirza-harar}. Il mesure 33 × 23 cm et est un volume unique de 15 lignes de texte coranique par page {cite:journal18-mirza-harar}.
+
+## Description
+Pendant la période de l'émirat de Harar (1056/1647-1292/1887), des centaines, sinon des milliers, de manuscrits furent produits à Harar entre la fin du XVIIe et la fin du XIXe siècle, largement religieux par nature et écrits en arabe ou en harari, une langue locale écrite en caractères arabes ; beaucoup restent en Éthiopie dans les mosquées, les tombes, les collections familiales et les musées, tandis que d'autres sont dispersés dans des collections du monde entier {cite:journal18-mirza-harar}. Dans ses dimensions calligraphique, décorative et matérielle, le manuscrit de Hassan bin Adojo est typique des manuscrits coraniques de fin du XVIIIe siècle produits à Harar pour les milieux savants : il est copié sur deux types de papier vergé italien portant les filigranes de Valentino Galvani de Frioul {cite:journal18-mirza-harar}.
+
+## Contexte
+Le grand format en un seul volume aux marges amples et à la mise en page textuelle distinctive fut développé pour un public savant : la page d'incipit divise la mise en page en zones avec la Sourate al-Fatiha et les premiers versets de la Sourate al-Baqara dans une composition élaborée, des informations sur les versets et les mots de chaque chapitre sous les différents styles de récitation canoniques, et de larges bordures remplies de notes marginales en rouge et en noir développant les différences de récitation ; les premières pages reproduisent des informations sur l'autorité du XIIe siècle al-Shatibi sur la récitation coranique, faisant du manuscrit un manuel en un volume présentant la Parole de Dieu et les outils pour la réciter {cite:journal18-mirza-harar}. Un seul autre exemple de manuscrit harari est actuellement connu pour avoir quitté la Corne de l'Afrique avant le XXe siècle : un Coran copié en Shawwal 1162 / septembre-octobre 1749 par Haji Sa'd ibn Adish, qui parvint à Zanzibar en avril-mai 1839 {cite:journal18-mirza-harar}. Le papier vergé porte les filigranes de Valentino Galvani de Frioul — la filigrane « Tre lune » et les initiales V.G. — et l'exemple daté le plus ancien d'un tel papier dans un manuscrit éthiopien date de 1788 ; la note de waqf du Coran Khalili place au moins quatre propriétaires entre 1813 et 1873, plusieurs liés à Oman {cite:journal18-mirza-harar}.

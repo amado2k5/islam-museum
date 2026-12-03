@@ -2,12 +2,17 @@
 id: object/al-sanjak-al-sharif
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-object-1
-  source: content/en/object/al-sanjak-al-sharif.md
+translators: ["Devin subagent (SWE-2), machine translation, not read by a human"]
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps object-11)", model: "SWE-2", run: devin-object-11-mt, source: "content/en/object/al-sanjak-al-sharif.md", translation: "machine (unreviewed)" }
 ---
-## Vue d’ensemble
-La bannière considérée comme celle du Prophète, conservée à Topkapı et portée avec les armées ottomanes lors des guerres et du hajj. {cite:wikidata}
+## Vue d'ensemble
+Le Sancak-ı Şerif est l'étendard traditionnellement tenu pour une relique du Prophète, conservé dans la Mukaddes Emanetler Dairesi du palais de Topkapı ; la branche la plus connue de la tradition est l'étendard noir ukāb que les sources disent avoir été fait du tissu de laine d'un caftan appartenant à ʿĀʾisha, passé aux Ottomans avec la conquête des terres mameloukes {cite:tdv-sancak-i-serif}. L'étendard accompagna l'armée ottomane dans de nombreuses campagnes et cérémonies {cite:tdv-sancak-i-serif}.
+
+## Description
+À l'époque du Prophète, il y avait plusieurs étendards blancs, jaunes, noirs, rouges et d'autres couleurs ; le plus célèbre était l'étendard noir appelé ukāb {cite:tdv-sancak-i-serif}. Après la victoire ottomane à Marj Dabiq en 1516, l'ukāb fut capturé, et après la bataille de Ridaniyya de 1517 il fut laissé en Égypte ; selon le récit le plus plausible, il fut envoyé à Istanbul par le beylerbeyi d'Égypte Hayır Bey avant la campagne de Süleyman sur Rhodes en 1522, et après cette campagne il ne fut pas rendu à l'Égypte mais gardé au palais de Topkapı {cite:tdv-sancak-i-serif}. Usé à force d'être utilisé, il fut remplacé à son tour par d'autres étendards, et au début du XVIIe siècle trois nouveaux sancak-ı şerif furent faits de ses pièces restantes combinées à de l'atlas rouge portant les noms des dix bienheureux {cite:tdv-sancak-i-serif}.
+
+## Contexte
+L'étendard était vénéré comme un précieux souvenir du Prophète et un moyen de bénédiction et de victoire : il était avec Süleyman lors de la campagne de Rhodes et lors de la campagne d'Allemagne de 1532, et le premier des trois nouveaux étendards accompagna des campagnes personnellement commandées par le sultan, comme Chotyn 1621, Erevan 1635 et Bagdad 1638 {cite:tdv-sancak-i-serif}. À la bataille de Keresztes (Haçova) le 26 octobre 1596, Mehmed III ordonna que l'étendard soit déployé au moment le plus critique de l'armée pour en empêcher la désagrégation ; une miniature le montre déployé en vert, et l'étendard fut également demandé pour les guerres ottomano-iraniennes de 1733 et 1743 pour relever le moral {cite:tdv-sancak-i-serif}.
+
+C'était une grande source de moral et de spiritualité, mais aussi un risque : il faillit être perdu aux mains de l'ennemi lors du siège de Vienne en 1683, et un étendard capturé au grand vizir Kara Mustafa Pasha fut un jour exposé dans la basilique Saint-Pierre de Rome en trophée, bien que l'historien Marsigli ait soutenu qu'il ne s'agissait pas du sancak-ı şerif {cite:tdv-sancak-i-serif}. L'ukāb original, usé jusqu'à la poussière et aux miettes, est conservé dans une sacoche d'atlas vert à l'intérieur d'un coffre d'argent au même endroit, la Hırka-i Saadet Dairesi, tandis que le premier des trois étendards faits de ses pièces est conservé dans la même Dairesi et les deux autres dans le Trésor de l'Enderun {cite:tdv-sancak-i-serif}. La Milli Saraylar Başkanlığı consigne que la Mukaddes Emanetler Dairesi accueille depuis 507 ans les inestimables reliques du monde turc et islamique, parmi elles le manteau du Prophète, son épée, des lettres, sa barbe et son empreinte, les épées des califes et des compagnons, les clés de la Kaaba et l'écrin de la Pierre noire, et le Sancak-ı Şerif dont la boîte est dépoussiérée lors des restaurations {cite:milli-saraylar-haber}.

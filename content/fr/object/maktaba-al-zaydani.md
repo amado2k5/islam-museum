@@ -2,12 +2,15 @@
 id: object/maktaba-al-zaydani
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-object-11
-  source: content/en/object/maktaba-al-zaydani.md
+translators: ["Devin subagent (SWE-2), machine translation, not read by a human"]
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps object-11)", model: "SWE-2", run: devin-object-11-mt, source: "content/en/object/maktaba-al-zaydani.md", translation: "machine (unreviewed)" }
 ---
-## Vue d’ensemble
-La bibliothèque du sultan du Maroc Moulay Zaydan, saisie par des pirates et conservée à l’Escurial ; des milliers de manuscrits marocains en Espagne. {cite:wikidata}
+## Vue d'ensemble
+La bibliothèque Zaydani (al-Khizana al-Zaydaniyya) est la collection de manuscrits appartenant à l'origine au sultan saadien Zaydan ben Ahmed du Maroc, prise par des corsaires espagnols dans les eaux atlantiques au large des côtes du Maroc en 1612 et conservée jusqu'à ce jour dans la bibliothèque de la Real Biblioteca del Monasterio de San Lorenzo de El Escorial {cite:enwiki-zaydani-library}. La Real Biblioteca consigne que la collection — « la cuantiosa biblioteca de códices árabes del Sultán de Marruecos Muley Zaydan » — fut saisie par les navires de Luis Fajardo près d'Agadir en 1612 et déposée à El Escorial en 1614, avec un nombre de volumes approchant 4 000 {cite:rbme-historia}.
+
+## Description
+La bibliothèque est composée d'œuvres des bibliothèques personnelles du sultan Zaydan ben Ahmed et de son père le sultan Ahmed al-Mansur, de son frère Sheikh al-Ma'mun et d'Abu Faris, dans des domaines allant des traités en turc, en persan et en latin entre autres langues {cite:enwiki-zaydani-library}. Lors de la révolte d'Ahmed ibn Abi Mahalli, le sultan Zaydan s'enfuit de Marrakech pour Agadir et loua le navire Notre Dame de la Garde du consul français Jean Phillipe de Castellane pour transporter ses biens, dont environ 4 000 manuscrits ; lorsque de Castellane ne fut pas payé, il fit voile pour Marseille, et son navire fut intercepté par une escadre de quatre navires espagnols de la flotte de l'amiral Luis Fajardo {cite:enwiki-zaydani-library}.
+
+## Contexte
+En 1671, un incendie ravagea El Escorial et brûla une grande partie des manuscrits ; seuls environ 2 000 furent sauvés, et ce sont ceux qui restent de la bibliothèque Zaydani aujourd'hui. À son arrivée en 1612, un index détaillé fut dressé par Francisco de Gurmendi puis poursuivi par l'orientaliste écossais David Colville, mais les deux index furent apparemment perdus dans l'incendie {cite:enwiki-zaydani-library}. Après l'incendie, le gouvernement espagnol engagea Miguel Casiri comme interprète des langues orientales à la Real Biblioteca de El Escorial ; ses rapports jetèrent les bases des études orientales en Espagne et il produisit la Bibliotheca Arabico-Hispana Escurialensis (premier volume 1760, second 1770) {cite:enwiki-zaydani-library}. Une étude de 2025 dans Anaquel de estudios árabes examine les manuscrits du Coran conservés dans la Real Biblioteca de El Escorial, en examinant leur lien possible avec la bibliothèque royale saadienne de Muley Zaydan {cite:csic-arias-torres}. Les livres de la succession de Philippe II passèrent dans la collection de l'Escorial en 1602-1614, la bibliothèque Zaydani parmi eux ; l'étude CSIC de 2025 divise les manuscrits du Coran de l'Escorial en cinq groupes et examine leur lien possible avec la bibliothèque royale saadienne, y compris deux manuscrits jusqu'ici classés d'origine incertaine {cite:csic-arias-torres}.
