@@ -2,28 +2,22 @@
 id: person/ala-al-din-tekish
 lang: en
 source_lang: ar
-translators: ["Claude Code (OCR-harvest worker I), claude-opus-5-5"]
-status:
-  review: published
-provenance:
-  generated_by: "Claude Code (OCR-harvest worker I)"
-  model: claude-opus-5-5
-  run: ocr-harvest-2026-11-04
-  source: "source/kamil-ibn-al-athir pp. 232–233; source/ismoilov-xorazmshohlar-tangalari-2025 scan pp. 103–106, 118, 163"
-  translator_of: content/ar/person/ala-al-din-tekish.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ala-al-din-tekish.md}
 ---
-## Summary
-Ala al-Din Tekish, Khwarazmshah, was the father of Ala al-Din Muhammad. He took Rayy in 588 AH at the invitation of Qutlugh Inanj son of al-Bahlawan. {cite:kamil-ibn-al-athir p.232-233}
+## Ringkasan
+Ala al-Din Takish Khwarazm Shah, ayah dari Ala al-Din Muhammad. Ia menjadi raja Ray pada tahun 588 H atas undangan Qutlagh Inang ibn al-Bahlwan. {cite:kamil-ibn-al-athir p.232-233}
 
-His brother Sultanshah had marched on Khwarazm and its people kept him out; he died in 589 AH. Tekish then took over Merv, his brother's realm and treasuries, and made his son Qutb al-Din Muhammad governor of Nishapur. {cite:kamil-ibn-al-athir p.232-233}
+Saudaranya, Sultan Shah, telah melakukan perjalanan ke Khwarezm, tetapi rakyatnya menghalanginya, dan ia meninggal pada tahun 589 H. Ia kemudian menerima komando Marv, kerajaannya, dan perbendaharaan, dan putranya Qutb al-Din Muhammad diangkat menjadi gubernur Nishapur. {cite:kamil-ibn-al-athir p.232-233}
 
-In 590 AH his army killed Sultan Tughril, the last of the Seljuks of Iraq, near Rayy. He took Hamadan and the Jibal, handed them to Qutlugh Inanj, and returned to Khwarazm. {cite:kamil-ibn-al-athir p.232-233}
+Pada tahun 590 H, pasukannya membunuh Sultan Tughril, Seljuk terakhir Irak, di dekat Rayy. Ia memerintah Hamadan dan tanah pegunungan, menyerahkannya kepada Qutlag Inang, dan kembali ke Khwarezm. {cite:kamil-ibn-al-athir p.232-233}
 
-## His coins
-Shohruxmirzo Ismoilov dates his reign 567–596 AH (1172–1200) and reports finding 59 of his coins, struck at Khwarazm and Nishapur, whose dates are hard to fix; he counts 22 types. {cite:ismoilov-xorazmshohlar-tangalari-2025 p. 103} {cite:ismoilov-xorazmshohlar-tangalari-2025 p. 118}
-- Early in his reign he struck three kinds in the name of the caliph al-Mustadi, styling himself "the greatest king, Ala al-Dunya wa al-Din Abu al-Muzaffar Tekish", that is with the title "king". {cite:ismoilov-xorazmshohlar-tangalari-2025 p. 103}
-- He then struck in the name of the caliph al-Nasir li-Din Allah with the title "the greatest sultan". {cite:ismoilov-xorazmshohlar-tangalari-2025 p. 104} {cite:ismoilov-xorazmshohlar-tangalari-2025 p. 105}
-- Among his fulus are a type on the Chinese model with a square at its centre, a hexagonal one bearing an eight-pointed star that the author calls a "Star of David", and five fals types in al-Nasir's name that the author places in Khwarazm, since the parts of Khurasan he held usually struck gold dinars. {cite:ismoilov-xorazmshohlar-tangalari-2025 p. 103} {cite:ismoilov-xorazmshohlar-tangalari-2025 p. 104} {cite:ismoilov-xorazmshohlar-tangalari-2025 p. 105}
-- One of his types names Tughanshah, lord of Nishapur, as "the exalted sultan" and heir of Sanjar. {cite:ismoilov-xorazmshohlar-tangalari-2025 p. 106}
+## uangnya
+Shahrukh Mirza Ismailov menempati masa pemerintahannya antara tahun 567 dan 596 H (1172–1200 M), menyebutkan bahwa ia mengidentifikasi 59 koin yang dicetak di Khwarezm dan Nishapur. Sulit untuk menentukan tanggal pencetakan koinnya, dan ia menghitung 22 jenisnya. {cite:ismoilov-xorazmshohlar-tangalari-2025 p. 103} {cite:ismoilov-xorazmshohlar-tangalari-2025 p. 118}
+- Pada awal pemerintahannya, tiga jenis diciptakan setelah Khalifah al-Mustadi', dan ia diberi gelar 'Raja Terbesar Alaa al-Dunya wa al-Din Abu al-Muzaffar Taksh,' yang berarti 'Raja.' {cite:ismoilov-xorazmshohlar-tangalari-2025 p. 103}
+- Ia kemudian memberikan gelar 'Sultan Agung' atas nama Khalifah al-Nasir li-Din Allah. {cite:ismoilov-xorazmshohlar-tangalari-2025 p. 104} {cite:ismoilov-xorazmshohlar-tangalari-2025 p. 105}
+- Di antara uangnya terdapat sebuah model berbentuk koin Tiongkok dengan kotak di tengahnya, satu lagi berbentuk heksagonal dengan bintang oktagonal yang disebut 'Bintang Daud', dan lima koin yang dinamai menurut Al-Nasir, yang menurut penulis dicetak di Khwarezm, karena apa yang diambil dari Khorasan biasanya digunakan untuk dinar emas. {cite:ismoilov-xorazmshohlar-tangalari-2025 p. 103} {cite:ismoilov-xorazmshohlar-tangalari-2025 p. 104} {cite:ismoilov-xorazmshohlar-tangalari-2025 p. 105}
+- Dalam salah satu gayanya, Tuganshah menyebut penguasa Nishapur dengan gelar 'Sultan al-Mu'azzam' sebagai pewaris Sinjar. {cite:ismoilov-xorazmshohlar-tangalari-2025 p. 106}
 
-The author sees the expansion of the state's borders beginning under Tekish and peaking under his son Muhammad. {cite:ismoilov-xorazmshohlar-tangalari-2025 p. 163}
+Penulis percaya bahwa perluasan perbatasan negara dimulai pada masa pemerintahan Teksh dan mencapai puncaknya pada masa pemerintahan putranya Muhammad. {cite:ismoilov-xorazmshohlar-tangalari-2025 p. 163}

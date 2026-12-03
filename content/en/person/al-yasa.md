@@ -2,39 +2,34 @@
 id: person/al-yasa
 lang: en
 source_lang: ar
-translators: [["Claude Code (OCR-harvest worker G), translation from the Arabic"]]
-status:
-  review: published
-provenance:
-  generated_by: "Claude Code (OCR-harvest worker G)"
-  model: claude-opus-5-5
-  run: ocr-harvest-2026-11-04
-  source: "source/nihayat-al-arab-dar-al-kutub-v14-1943, PDF pp. 7, 25-27, 38-40"
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-yasa.md}
 ---
-## Summary
+## Ringkasan
 
-Al-Yasa' (Elisha) is a prophet of the Children of Israel in Islamic tradition. Volume 14 of [[person/al-nuwayri|al-Nuwayri]]'s [[work/nihayat-al-arab-fi-funun-al-adab|Nihayat al-Arab]] brings together two accounts of him with [[person/ilyas|Ilyas]] (Elijah): that of al-Kisa'i in his stories of the prophets, and that of [[person/abu-ishaq-al-thalabi|al-Tha'labi]] from Ibn Ishaq and the narrators of reports {cite:nihayat-al-arab-dar-al-kutub-v14-1943 p. 7} {cite:nihayat-al-arab-dar-al-kutub-v14-1943 p. 27}. These are story-reports that al-Nuwayri passes on as he found them, often introducing them with "they claim" and "as they claim" {cite:nihayat-al-arab-dar-al-kutub-v14-1943 p. 38} {cite:nihayat-al-arab-dar-al-kutub-v14-1943 p. 39}.
+El-Yasaa adalah seorang nabi di antara para nabi Anak-anak Israel yang berasal dari warisan Islam. Koleksi [[work/nihayat-al-arab-fi-funun-al-adab|Akhir Arab]] Ke [[person/al-nuwayri|Al-Nuwairi]] Pada bagian keempat belas, terdapat dua novel tentang pengalamannya dengan [[person/ilyas|Elias]]: Narasi Al-Sai dalam kisah para nabi, dan narasi [[person/abu-ishaq-al-thalabi|Al-Thalabi]] Tentang Ibn Ishaq dan Akhbar {cite:nihayat-al-arab-dar-al-kutub-v14-1943 p. 7} {cite:nihayat-al-arab-dar-al-kutub-v14-1943 p. 27}. Ini adalah laporan naratif yang disampaikan oleh Al-Nuwairi saat ia menemukannya, sering kali menyajikannya dengan mengatakan, "Demikian klaim mereka" dan "seperti yang mereka klaim." {cite:nihayat-al-arab-dar-al-kutub-v14-1943 p. 38} {cite:nihayat-al-arab-dar-al-kutub-v14-1943 p. 39}.
 
-## In al-Kisa'i's account
+## Dalam novel Al-Kisai
 
-Al-Kisa'i relates that when Ilyas was told to go back to his people after years of drought, he stopped with an old woman who worshipped their idol Ba'l, whose son al-Yasa' followed Ilyas's religion; the boy died of hunger, Ilyas prayed, and al-Yasa' rose bearing witness that there is no god but God, and the old woman believed {cite:nihayat-al-arab-dar-al-kutub-v14-1943 p. 25}. Later, when the people kept to their unbelief after the drought was lifted, Ilyas made al-Yasa' his successor over the believers, and al-Yasa' said: I am weak among an unbelieving people {cite:nihayat-al-arab-dar-al-kutub-v14-1943 p. 26}. Elsewhere the text names him "al-Yasa' ibn Akhtub" {cite:nihayat-al-arab-dar-al-kutub-v14-1943 p. 26}.
+Al-Kisai menceritakan bahwa ketika Elias diperintahkan untuk kembali ke kaumnya setelah bertahun-tahun kekeringan, ia tinggal bersama seorang wanita tua yang berhala Ba'la puja. Putranya, Al-Yasa, mengikuti agama Elias, sehingga pemuda itu meninggal kelaparan. Elias memanggilnya, dan Al-Yasa berdiri sebagai saksi bahwa tidak ada tuhan selain Allah, dan wanita tua itu percaya {cite:nihayat-al-arab-dar-al-kutub-v14-1943 p. 25}. Kemudian, ketika rakyat bersikeras tidak percaya setelah kelaparan dihilangkan, Elias mengangkat Al-Yasa sebagai wakil atas para penganut. Al-Yasa berkata: Aku lemah di antara umat yang tidak percaya {cite:nihayat-al-arab-dar-al-kutub-v14-1943 p. 26}. Teks tersebut juga menyebutnya di tempat lain sebagai "Al-Yasa' ibn Akhtop." {cite:nihayat-al-arab-dar-al-kutub-v14-1943 p. 26}.
 
-## In al-Tha'labi's account
+## Dalam novel Al-Thalabi
 
-In al-Tha'labi's account Ilyas sets out with al-Yasa' ibn Akhtub to the place he was commanded, and al-Yasa' calls to him: Ilyas, what do you command me? {cite:nihayat-al-arab-dar-al-kutub-v14-1943 p. 39}. Al-Tha'labi then says that when God raised Ilyas up, He made al-Yasa' a prophet and sent him as a messenger to the Children of Israel, supporting him as He had supported Ilyas; the Children of Israel believed in him and honoured him, "and God's rule stood among them until al-Yasa' left them" {cite:nihayat-al-arab-dar-al-kutub-v14-1943 p. 40}.
+Dalam narasi Al-Tha'labi, Elias pergi bersama Al-Yasa' ibn Akhtub ke tempat yang diperintahkan, dan Al-Yasa' memanggilnya: Wahai Ilyas, apa yang kau perintahkan padaku? {cite:nihayat-al-arab-dar-al-kutub-v14-1943 p. 39}. Kemudian Al-Tha'labi berkata: Ketika Allah membangkitkan kabar tentang Elia dan menguutusnya sebagai utusan kepada anak-anak Israel, mendukungnya dengan apa yang ia dukung Elias, anak-anak Israel percaya dan menghormatinya, "dan penghakiman Allah berdiri atas mereka sampai Yesus meninggalkan mereka." {cite:nihayat-al-arab-dar-al-kutub-v14-1943 p. 40}.
 
 :::perspectives
-- **Al-Nuwayri's transmission.** He gives both accounts and closes: "This is what he related in the report of Ilyas and al-Yasa'... and God knows best" {cite:nihayat-al-arab-dar-al-kutub-v14-1943 p. 42}.
-- **Sunni hadith scholars and exegetes on such story-reports.** Not yet documented with a cited source on this page.
-- **Academic view of how these accounts relate to the biblical Elisha.** Not yet documented.
+- **Al-Nuwayri mengutip.** Ia menyajikan dua riwayat dan menyimpulkan: "Inilah yang ia laporkan dalam laporan Elias dan Elisa"; "Dan Allah Maha Tahu." {cite:nihayat-al-arab-dar-al-kutub-v14-1943 p. 42}.
+- **Sikap para ulama hadits dan komentator Sunni terhadap laporan anekdot ini.** Tidak ada sumber yang dikutip di halaman ini yang telah didokumentasikan.
+- **Opini akademis tentang hubungan kisah-kisah ini dengan kisah Elisa dalam Taurat.** Belum terdokumentasi.
 :::
 
-## For young visitors
+## Untuk pengunjung muda
 
-Old books tell that al-Yasa' was a young boy when he met the prophet Ilyas, then became his student, and when Ilyas was gone, al-Yasa' was the one who called his people to worship God {cite:nihayat-al-arab-dar-al-kutub-v14-1943 p. 25} {cite:nihayat-al-arab-dar-al-kutub-v14-1943 p. 40}.
+Buku-buku kuno menceritakan bahwa Elesa masih anak laki-laki ketika bertemu nabi Elia, lalu menjadi muridnya. Ketika Elia tidak ada, Elesa adalah orang yang memanggil umatnya untuk menyembah Tuhan {cite:nihayat-al-arab-dar-al-kutub-v14-1943 p. 25} {cite:nihayat-al-arab-dar-al-kutub-v14-1943 p. 40}.
 
-## Notes for researchers
+## Catatan untuk Peneliti
 
-- Citations use PDF page numbers; on these pages printed page = PDF page − 12 (PDF p. 26 bears '١٤', p. 39 bears '٢٧').
-- His father's name "Akhtub" is as in the transmitted account and has not yet been compared with other sources.
-- "Al-Kisa'i" here is the author of stories of the prophets as al-Nuwayri names him; he is not linked to a person record because his identity has not been settled in the museum.
+- Sebutkan nomor halaman PDF; nomor cetak = Nomor PDF minus 12 pada halaman-halaman ini (PDF hlm. 26 dengan "14", hlm. 39 dengan "27").
+- Nama ayahnya adalah 'Akhtub' seperti dalam narasi yang disampaikan, dan ia belum pernah dibandingkan dengan sumber lain.
+- "Al-Kisai," di sini, adalah penulis kisah para nabi, seperti yang disebut Al-Nuwairi; ia tidak dikaitkan dengan catatan seseorang karena identitasnya tidak diputuskan di museum.

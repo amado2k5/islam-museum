@@ -2,10 +2,11 @@
 id: person/al-wahrani
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-wahrani.md}
 ---
-## Summary
-Abu 'Abdallah Muhammad b. Mahraz b. Muhammad al-Wahrani, styled Rukn al-Din — some say Jamal al-Din; one of the wits and virtuosi, he came from his homeland to Egypt in Salah al-Din's day, his craft being the art of insha'. {cite:wafayat-ayan}
+## Ringkasan
+Abu Abdullah Muhammad ibn al-Mahraz ibn Muhammad al-Wahrani, yang dijuluki Rukn al-Din—dan beberapa orang mengatakan Jamal al-Din—adalah salah satu orang cerdas dan berbakat, yang datang dari tanah kelahirannya ke Mesir pada masa Salah al-Din, dan profesinya adalah seni pembangunan. {cite:wafayat-ayan}
 
-## The road of jest
-When he arrived and saw al-Qadi al-Fadil and 'Imad al-Din al-Isfahani, he knew he was not of their rank, so he abandoned the path of earnest for the path of jest, composing the famous dream-visions and epistles ascribed to him — abundant and betraying his lightness of spirit and perfect wit, the most famous being *al-Manam al-kabir*. He wandered the lands, settled at Damascus and held the preaching post at Darayya in the Ghuta. {cite:wafayat-ayan}
+## Cara bercanda
+Ketika ia tiba dan melihat hakim yang berbudi luhur serta Imad al-Din al-Isfahani, ia menyadari bahwa ia bukan dari golongan mereka, sehingga ia meninggalkan jalan kejujuran dan memilih jalan bercanda, menulis penglihatan mimpi dan surat terkenal yang dikaitkan dengannya—surat-surat melimpah yang menunjukkan keceriaan jiwa dan kecerdasan lengkapnya, yang paling terkenal adalah *Al-Manam al-Kabir*. Ia menjelajahi negeri-negeri, menetap di Damaskus, dan memegang posisi sebagai pengkhotbah di Daraya al-Ghouta. {cite:wafayat-ayan}

@@ -2,10 +2,11 @@
 id: person/al-saih-al-alawi
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-saih-al-alawi.md}
 ---
 ## Overview
-Al-Sa'ih al-Alawi, Abu Bakr Ali ibn Muhammad al-Khurasani, a Sufi from the descendants of al-Hasan ibn Ali. Ibn al-Nadim says that the craft of alchemy succeeded for him, according to the people of this craft. {cite:fihrist-ibn-al-nadim p.506}
+Al-Sa'ih Al-Alawi Abu Bakr Ali bin Muhammad Al-Khurasani adalah keturunan Sufi Al-Hasan bin Ali. Ibn Al-Nadim mengatakan bahwa seni kimia berhasil baginya, menurut pendapat orang-orang dalam kerajinan ini. {cite:fihrist-ibn-al-nadim p.506}
 
-## His travels and books
-He used to move between the lands out of fear for himself from the ruler. His books reached Ibn al-Nadim from the regions of the mountains, among them "Risalat al-Yatim", "al-Hajar al-Tahir", "al-Haqir al-Nafi'", "al-Tahir al-Khafi", "al-Usul", and works on poetry, blood, eggs and the making of their waters. {cite:fihrist-ibn-al-nadim p.506}
+## Perjalanan dan bukunya
+Ia bepergian antar negeri karena takut pada penguasa atas dirinya sendiri. Buku-bukunya sampai ke Ibn al-Nadim dari daerah pegunungan, termasuk "Risalah al-Yatim," "Al-Hajar al-Tahir," "Alam Murni Al-Khafi," "Al-Tahir al-Khafi," "Al-Usul," serta karya-karya tentang puisi, darah, telur, dan pembuatan airnya. {cite:fihrist-ibn-al-nadim p.506}

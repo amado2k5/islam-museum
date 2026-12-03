@@ -2,10 +2,11 @@
 id: person/ali-ibn-ahmad-ibn-bakri
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ali-ibn-ahmad-ibn-bakri.md}
 ---
 ## Overview
-Ali ibn Ahmad ibn Bakri, or, as some say, ibn Umar ibn Ahmad ibn Abd al-Baqi ibn Bakri, Abu al-Hasan, was the keeper of the book collection at the Nizamiyya, and al-Safadi titles him the scribe. Al-Safadi gives his death as 575 AH and no year of birth {cite:wafi-bi-l-wafayat-safadi-dar-ihya-2000 vol. 20 pp. 103-104}.
+Ali ibn Ahmad ibn Bakri, atau seperti yang dikatakan beberapa orang, Ibn Umar ibn Ahmad ibn Abd al-Baqi ibn al-Bakri, Abu al-Hasan, adalah seorang penghafal koleksi buku di Nizamiyya, dan penulisnya memukulnya. Al-Safadi menyebutkan kematiannya pada tahun 575 H dan tidak ada tahun kelahirannya {cite:wafi-bi-l-wafayat-safadi-dar-ihya-2000 vol. 20 pp. 103-104}.
 
 ## Life
-Al-Safadi says he had a good knowledge of literature, studied grammar under Abu al-Sa'adat Ibn al-Shajari, under Abu Mansur al-Jawaliqi and others, and was accomplished, with a fine hand and exact copying {cite:wafi-bi-l-wafayat-safadi-dar-ihya-2000 vol. 20 pp. 103-104}. He adds that he copied many literary books, more than can be counted {cite:wafi-bi-l-wafayat-safadi-dar-ihya-2000 vol. 20 pp. 103-104}.
+Al-Safadi mengatakan ia memiliki pengetahuan sastra yang baik dan mempelajari tata bahasa di bawah bimbingan Abu al-Sa'dat ibn al-Shajari, Abu Mansur al-Jawaliqi, dan lainnya. Ia mahir dalam menulis dan menyalin dengan presisi {cite:wafi-bi-l-wafayat-safadi-dar-ihya-2000 vol. 20 pp. 103-104}. Ia menambahkan bahwa ia telah menyalin banyak buku sastra, lebih banyak daripada yang bisa dihitung {cite:wafi-bi-l-wafayat-safadi-dar-ihya-2000 vol. 20 pp. 103-104}.

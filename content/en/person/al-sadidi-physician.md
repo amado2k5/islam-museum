@@ -1,12 +1,12 @@
 ---
 id: person/al-sadidi-physician
 lang: en
-source_lang: id
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-en-2026-12-01, source: content/id/person/al-sadidi-physician.md}
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-sadidi-physician.md}
 ---
-## Summary
-The true sheikh, the sheikh of medicine in Egypt, Sharaf al-Din Abdullah ibn Ali; he learned skills from al-Muwaffaq ibn al-Mutteen, served al-'Adid, the ruler of Egypt, achieved great holiness and prestige, lived a long life, and studied under Nafis al-Din ibn al-Zubayr. {cite:shadharat-dhahab p. 789}
+## Ringkasan
+Sheikh sejati, Sheikh kedokteran di Mesir, Sharaf al-Din Abdullah ibn Ali; ia belajar keterampilan dari al-Mufaq ibn al-Matin, melayani banyak penguasa Mesir, mencapai kesucian dan status tinggi, hidup panjang, dan belajar di bawah Nafis al-Din ibn al-Zubayr. {cite:shadharat-dhahab p. 789}
 
-## His wealth
-Some people narrate that Sheikh al-Sadid received thirty thousand dinars in one day, and Ibn al-Zubayr, his student, narrated that he had purified the son of al-Hafiz li-Din Allah and received about fifty thousand dinars in gold; he died in the year five hundred ninety-two. {cite:shadharat-dhahab p. 789}
+## Kekayaannya
+Beberapa orang menceritakan bahwa Sheikh al-Sadiq menerima tiga puluh ribu dinar dalam satu hari, dan Ibn al-Zubayr, muridnya, menceritakan bahwa ia telah menyucikan Ibn Hafiz al-Din Allah dan memperoleh sekitar lima puluh ribu dinar emas; ia meninggal pada tahun 592. {cite:shadharat-dhahab p. 789}

@@ -2,16 +2,17 @@
 id: person/al-sakran-ibn-amr
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-sakran-ibn-amr.md}
 ---
 ## Overview
-[[person/al-sakran-ibn-amr|Al-Sakran ibn Amr]] ibn Abd Shams ibn Abd Wadd al-Qurashi al-Amiri, brother of [[person/suhayl-ibn-amr|Suhayl ibn Amr]]. Musa ibn Uqba mentions him among the emigrants to Abyssinia, and Ibn Ishaq says the same. {cite:ibn-hajar-isaba p.591} See [[event/first-migration-to-abyssinia|the first migration to Abyssinia]].
+[[person/al-sakran-ibn-amr|Al-Sukran bin Amr]] Ibn Abd Shams bin Abd Wadi Al-Qurashi Al-Amiri, saudara [[person/suhayl-ibn-amr|Suhail bin Amr]]. Musa ibn Uqbah menyebutkannya di antara para emigran ke Abyssinia, dan Ibn Ishaq mengatakan hal yang sama. {cite:ibn-hajar-isaba p.591} lihat [[event/first-migration-to-abyssinia|Migrasi Pertama ke Abyssinia]].
 
-## Marriage
-The Prophet married after him his wife [[person/sawda-bint-zama|Sawda bint Zam'a]], whom her brother Hatib married to him, in Ibn Ishaq's account. {cite:ibn-hajar-isaba p.591}
+## Pernikahan
+Nabi menikahi istrinya setelah dia [[person/sawda-bint-zama|Souda bint Zamaa]], yang dinikahi oleh saudaranya Hatib, menurut riwayat Ibn Ishaq. {cite:ibn-hajar-isaba p.591}
 
-## His end
-The views on this matter differ in the Isaba; they are set out in the list of views at the top of the page.
+## Akhir Hidupnya
+Pendapat tentang hal ini berbeda di ISABA; ISABA tercantum dalam daftar pendapat di bagian atas halaman.
 
-## In Abyssinia ("Al-Rahiq al-Makhtum" p. 117)
-He was the husband of [[person/sawda-bint-zama|Sawda bint Zam'a]] and emigrated with her to Abyssinia, and he died there or after returning to Mecca. {cite:mubarakpuri-raheeq p.117}
+## Di Abyssinia ("The Sealed Man" hlm. 117)
+Dia adalah seorang suami. [[person/sawda-bint-zama|Souda bint Zamaa]] Ia bermigrasi bersamanya ke Abyssinia dan meninggal di sana atau setelah kembali ke Mekah. {cite:mubarakpuri-raheeq p.117}

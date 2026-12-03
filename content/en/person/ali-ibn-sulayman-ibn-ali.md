@@ -2,21 +2,22 @@
 id: person/ali-ibn-sulayman-ibn-ali
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ali-ibn-sulayman-ibn-ali.md}
 ---
-## Overview
-Ali ibn Sulayman ibn Ali ibn Abd Allah ibn al-Abbas, of the Abbasid family. Al-Baladhuri mentions him as governor of al-Jazira and Qinnasrin. {cite:futuh-buldan-maarif-1407}
+## Ringkasan
+Ali ibn Sulayman ibn Ali ibn Abdullah ibn al-Abbas, dari keluarga Abbasiyah. Al-Baladhuri menyebutnya sebagai gubernur Jazira dan Qasrine. {cite:futuh-buldan-maarif-1407}
 
-## The city of al-Hadath
-He built the city of al-Hadath from mud-brick, and it was named al-Muhammadiyya. Al-Mahdi died in 169 AH, when they had just finished building it, so it is also called al-Mahdiyya and al-Hamdiyya. The data link this with [[event/founding-of-al-hadath|the founding of al-Hadath]]. {cite:futuh-buldan-maarif-1407}
+## Kota Acara
+Ia mendirikan kota Hadath di Lebanon, yang dinamai Al-Muhammadiyah. Al-Mahdi meninggal setelah pembangunan selesai pada tahun 169 H; kota ini juga dikenal sebagai Al-Mahdia dan Al-Hamdiyah. Ia mengaitkan data tersebut dengan [[event/founding-of-al-hadath|Pendirian Acara]]. {cite:futuh-buldan-maarif-1407}
 
-Al-Baladhuri relates from Abu al-Khattab that he assigned four thousand people to it and settled them there, and that two thousand men were moved to it from Malatya, Shamshat, Samisat, Kaysum, Duluk and Ra'ban. {cite:futuh-buldan-maarif-1407}
+Al-Baladhuri menceritakan dari Abu Al-Khattab bahwa ia menunjuk empat ribu orang di sana, sehingga ia menempatkan mereka, dan membawa dua ribu orang dari Malatya, Mashmat, Sumisat, Kisum, Duluk, dan Ra'ban. {cite:futuh-buldan-maarif-1407}
 
-## Al-Raqqa
-He had come before that as governor of al-Jazira, and he moved the markets of al-Raqqa to the open space between al-Raqqa and al-Rafiqa (see [[event/founding-of-rafiqa|the founding of al-Rafiqa]]). {cite:futuh-buldan-maarif-1407}
+## Raqqa
+Sebelumnya, ia telah tiba di pulau tersebut sebagai gubernur, memindahkan pasar Raqqa ke ruang antara Raqqa dan Rafqa (lihat [[event/founding-of-rafiqa|Pendirian Al-Rafiqa]]). {cite:futuh-buldan-maarif-1407}
 
-## His dismissal
-Al-Hadi dismissed him and appointed Muhammad ibn Ibrahim in his place. {cite:futuh-buldan-maarif-1407}
+## isolasi
+Ia digulingkan oleh Musa al-Hadi dan digantikan oleh Muhammad ibn Ibrahim. {cite:futuh-buldan-maarif-1407}
 
-## Notes for researchers
-- The information is from "Futuh al-Buldan" alone (pages 247 and 268 according to the source's data), and needs an additional source.
+## Catatan untuk Peneliti
+- Informasi dari 'Futuh al-Buldan' saja (hlm. 247, 268 menurut sumber); sumber tambahan diperlukan.

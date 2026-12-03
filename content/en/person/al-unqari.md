@@ -2,9 +2,10 @@
 id: person/al-unqari
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-unqari.md}
 ---
-## Overview
-Abd Allah ibn Abd al-Aziz ibn Abd al-Rahman al-'Unqari al-Tamimi al-Najdi was a Hanbali judge; his forebears had held a petty emirate at Tharmida' in the Washm villages of Najd. Born there in 1873 CE, he lost his sight at seven, memorised the Qur'an and kept the company of scholars in his town and then in Riyadh, and owned a library at al-Majma'a. {cite:al-aalam v.4 p.98}
+## Ringkasan
+Abdullah bin Abdul Aziz bin Abdul Rahman Al-Anqari Al-Tamimi Al-Najdi: Seorang hakim Hanbali. Nenek moyangnya memiliki emirat di Tharmada, salah satu desa Al-Washm di Najd. Ia lahir di sana pada tahun 1873 M dan kehilangan penglihatannya pada usia tujuh tahun. Ia menghafal Al-Qur'an dan mengikuti para ulama di kampung halamannya lalu di Riyadh. Ia juga memiliki perpustakaan di kota Al-Majma'ah. {cite:al-aalam v.4 p.98}
 
-He held the judgeship of Sudayr and settled at al-Majma'a for thirty-six years, during which he was seconded in 1340 AH to teach at al-Artawiyya and settle disputes among its people, and he dictated his Hashiyat Rawd al-Murbi' in Hanbali fiqh. He resigned about a year before his death to devote himself to teaching, and died in 1373 AH (1954 CE); two versions of his Fatawa survive at Riyadh University. {cite:al-aalam v.4 p.98}
+Ia diangkat menjadi hakim di Sudair, tinggal di Al-Majma'ah, dan bertahan selama tiga puluh enam tahun. Selama waktu ini, ia dipinjamkan pada tahun 1340 AH untuk mengajar di Al-Artawiyah, menyelesaikan beberapa masalah di antara masyarakatnya, dan mendikte 'Catatan Pinggir tentang Al-Rawd Al-Murabba' dalam yurisprudensi Hanbali. Ia mengundurkan diri sekitar setahun sebelum wafat dan mendedikasikan dirinya untuk mengajar, meninggal pada tahun 1373 AH (1954 M). Ia menulis 'Fatwa' dalam dua edisi di Universitas Riyadh. {cite:al-aalam v.4 p.98}
