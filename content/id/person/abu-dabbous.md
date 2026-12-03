@@ -2,8 +2,15 @@
 id: person/abu-dabbous
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/abu-dabbous.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/abu-dabbous.md}
 ---
 ## Ringkasan
-Abu Dabus, penguasa Maghreb, raja terakhir Banu Abd al-Mu'min; ia mengumpulkan pasukan, melompat ke Marrakesh, dan membunuh sepupunya Abu Hafs, pemiliknya. Ia adalah pahlawan yang berani dan gagah berani. {cite:shadharat-dhahab p. 569}
+أبو دبوس صاحب المغرب، آخر ملوك بني عبد المؤمن؛ جمع الجيوش وتوثب على مراكش وقتل ابن عمه صاحبها أبا حفص، وكان بطلاً شجاعاً مقداماً. {cite:shadharat-dhahab p. 569}
+
+## عند الزركلي: «الأعلام»
+يذكره الزركلي باسم إدريس بن محمد بن عمر بن عبد المؤمن الكومي، أبو العلاء، ويقال له أبو دبوس، الملقب بالواثق بالله المعتمد عليه، آخر ملوك دولة الموحدين بالمغرب، ويجعل وفاته سنة 667 هـ، ويقابلها 1269 م في تحويل المؤلف. {cite:al-aalam vol. 1 p. 280}
+
+ويقول إنه ولي بمراكش بعد مقتل المرتضى المؤمني سنة 665 هـ، واستقر في الملك سنتين وأحد عشر شهراً وعشرة أيام، وإن أيامه كانت نكدة كثر فيها الخارجون عليه، وقوي أمر المرينيين فقتلوه في معركة بظاهر مراكش. ويضيف أن دولة الموحدين انقرضت بموته، وأن مدتها من أول ظهور المهدي إلى وفاة أبي دبوس 152 سنة، وأن عدد ملوكها أربعة عشر. {cite:al-aalam vol. 1 p. 280}
+
+وتختلف الروايتان في التفصيل: فتسمّي الترجمة السابقة من «شذرات الذهب» أباه عبد الله وتورد ترجمته في وفيات سنة 668 هـ وتذكر أنه قتل ابن عمه صاحب مراكش أبا حفص، وأما الزركلي فيسمّي أباه محمد بن عمر بن عبد المؤمن، ويجعل وفاته سنة 667 هـ، ويذكر أنه ولي بعد مقتل المرتضى المؤمني. وقد أُثبتت الروايتان كما وردتا دون ترجيح بينهما.
