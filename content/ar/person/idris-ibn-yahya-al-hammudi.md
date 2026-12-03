@@ -1,15 +1,18 @@
 ---
 id: person/idris-ibn-yahya-al-hammudi
 lang: ar
-source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/idris-ibn-yahya-al-hammudi.md}
+source_lang: ar
+translators: []
+provenance: { generated_by: "Claude Code subagent (prose-gaps drafter)", model: claude-sonnet-5-5, run: prose-gaps-vast-48, source: "al-Zirikli, al-A'lam, vol. 1 p. 281; al-Maqqari, Nafh al-Tib, p. 250" }
 ---
+## موجز
+إدريس بن يحيى بن علي بن حمود الحسني، أبو العلاء، من ملوك الدولة الحمودية بالأندلس في أواخر أيامها بمالقة. {cite:al-aalam vol. 1 p. 281} توفي سنة 447هـ ⁦(1055م)⁩ بعد أن ضعف أمره. {cite:al-aalam vol. 1 p. 281}
 
-## نظرة عامة
-إدريس بن يحيى الحمودي، خليفة حمودي في مالقة، من سلالة إدريس العلوي. يذكره المقري في *نفية الطيب* في رواية تتعلق بالشاعر ابن مقانة الإشبوني. {cite:nafh-tib-maqqari p.250}
+## خلافته الأولى
+كان بـ[[place/malaga|مالقة]] أيام ولاية أخيه الحسن بن علي، ولما مات الحسن سنة 434هـ اعتقل إدريس بإشارة متغلب يدعى نجاء الصقلبي، وجاء نجاء إلى مالقة فشدد في اعتقاله. واغتيل نجاء في السنة نفسها، فانطلق إدريس وبويع بالخلافة ولقب نفسه «العالي بالله»، وجاءته بيعة [[place/granada|غرناطة]] وقرمونة وما بينهما من البلاد. ويصفه الزركلي بأنه كان عدلاً خيراً. {cite:al-aalam vol. 1 p. 281}
 
-## القصيدة
-تقدم ابن مقانة أمام خادمه وتلاقى له قصيده المعروف *النونيا*. عندما وصل إلى وصف وجهه، رفع الخليفة الستار بنفسه وقال: "انظر كما تشاء." استرخى مع الشاعر وعامله جيدا. {cite:nafh-tib-maqqari p.250}
+## ترك الخلافة وتنقله
+ثار عليه ابن عم له اسمه محمد بن إدريس، فنزل له العالي عن الخلافة سنة 438هـ، واعتقل مدة قصيرة ثم أطلق. فذهب إلى حصن ببشتر وتبعه عبيده وبعض جنده، ثم استقر عند صاحب [[place/ronda|رندة]] شهوراً، وانتقل إلى [[place/ceuta|سبتة]] وكان حاكمها من أتباعه وظل يخطب له بالخلافة، ثم ذهب إلى بني يفرك بتاكرنا. فلما علم بموت ابن عمه محمد بن إدريس سنة 444هـ عاد إلى مالقة فاستولى عليها، ثم ضعف أمره وتوفي بها. {cite:al-aalam vol. 1 p. 281}
 
-البيانات لا تسجل طول حكمه. يحتاج إلى مصدر إضافي.
+## شاعر أمام حاجبه
+يروي المقري في «نفح الطيب» أن الشاعر [[person/ibn-muqana-al-ishbuni|ابن مقانا الأشبوني]] أنشد بين يدي حاجب إدريس قصيدته النونية المشهورة، حتى بلغ وصف الوجه، فرفع إدريس الستر بنفسه وقال: انظر كيف شئت، وانبسط مع الشاعر وأحسن إليه. {cite:nafh-tib-maqqari p.250}

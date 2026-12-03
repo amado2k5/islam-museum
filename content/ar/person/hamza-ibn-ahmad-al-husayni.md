@@ -1,12 +1,18 @@
 ---
 id: person/hamza-ibn-ahmad-al-husayni
 lang: ar
-source_lang: id
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-ar-2026-12-02, source: content/id/person/hamza-ibn-ahmad-al-husayni.md}
+source_lang: ar
+translators: []
+provenance: { generated_by: "Claude Code subagent (prose-gaps drafter)", model: claude-sonnet-5-5, run: prose-gaps-vast-48, source: "al-Zirikli, al-A'lam, vol. 2 p. 276; Mawsuat al-Fiqh al-Kuwaitiyya, p. 10354" }
 ---
-## التعريف
-حمزة بن أحمد بن علي بن محمد بن العباس، الحسيني، الدمشقي، الشافعي، الفقهاء، المؤرخون والمحفوظون. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.10354}
+## موجز
+حمزة بن أحمد بن علي، عز الدين، مؤرخ من فقهاء الشافعية، من أهل دمشق، عاش بين سنتي 818 و874هـ ⁦(1415 - 1469م)⁩. {cite:al-aalam vol. 2 p. 276} وتذكر الموسوعة الفقهية الكويتية اسمه كاملاً: حمزة بن أحمد بن علي بن محمد بن العباس الحسيني الدمشقي الشافعي. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.10354}
 
-## الترتيب والتصنيف
-حفظ القرآن والتنبيح التنبيه، ودرس فقهه تحت إشراف ابن قاضي الشهبة. كان عالما متواضعا. من بين أعماله: "العيدة على تحرير التنبيه" للنواوي، و"بقية الخبية"، التي تكمل الجوانب الخفية للزوية للزركاشي في فروع الفقدينية الشافعية وفضائل بيت المقدس. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.10354}
+## حياته ووفاته
+ولد بدمشق وزار مصر مراراً، ومات ببيت المقدس ودفن بماملا في موضع بين الشيخ بولاد والشهاب ابن الهائم. {cite:al-aalam vol. 2 p. 276}
+
+## مصنفاته
+من تصانيفه «ذيل مشتبه النسبة»، و«بقايا الخبايا» استدرك فيه على «خبايا الزوايا» للزركشي، و«المنتهى في وفيات أولي النهى» وهو مختصر في التراجم، و«الإيضاح» على «تحرير التنبيه» للنووي، و«طبقات النحاة واللغويين»، و«فضائل بيت المقدس»، و«الأوائل»، و«الذيل على طبقات ابن قاضي شهبة». {cite:al-aalam vol. 2 p. 276}
+
+## في الموسوعة الفقهية الكويتية
+تصفه الموسوعة بأنه فقيه ومؤرخ وحافظ، حفظ القرآن و«التنبيه»، وأخذ الفقه عن ابن قاضي شهبة، وكان فاضلاً متواضعاً. وتذكر من تصانيفه «الإيضاح على تحرير التنبيه» للنووي، و«بقايا الخبايا» وهو استدراك على «خبايا الزوايا» للزركشي في فروع الفقه الشافعي، و«فضائل بيت المقدس». {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.10354}

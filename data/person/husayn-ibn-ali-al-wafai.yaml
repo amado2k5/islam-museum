@@ -9,8 +9,8 @@ label:
 roles: [sufi, poet]
 gender: male
 summary:
-  ar: "بطاقة أولية لحسين بن علي الوفائي، متصوف وشاعر شامي القرن الثامن عشر، توفي سنة ١٧٤٣م؛ تذكره معاجم الأعلام ولم تُراجع ترجمته على الصفحة بعد."
-  en: "Draft card for Husayn ibn Ali al-Wafa'i, the eighteenth-century Syrian mystic and poet, d. 1743; the biographical entry is not yet checked on the page."
+  ar: "حسين بن علي بن محمد الوفائي ⁦(1112 - 1156هـ)⁩، فاضل متصوف من أهل حلب؛ كان شيخ السجادة في إحدى الزوايا، وله نظم جمع في ديوان مخطوط {cite:al-aalam vol. 2 p. 247}."
+  en: "Husayn ibn Ali ibn Muhammad al-Wafa'i (1112-1156 AH / 1700-1743 CE), a learned Sufi of Aleppo; shaykh al-sajjada in one of the zawiyas, with a diwan of verse in manuscript {cite:al-aalam vol. 2 p. 247}."
   es: "Ficha de borrador para Husayn ibn Ali al-Wafa'i, místico y poeta sirio del siglo XVIII, fallecido en 1743; la entrada biográfica aún no ha sido revisada en la página."
   fr: "Fiche de candidature pour Husayn ibn Ali al-Wafa'i, mystique et poète syrien du XVIIIe siècle, mort en 1743; la notice biographique n'est pas encore vérifiée sur la page."
   ur: "اٹھارویں صدی کے شامی صوفی اور شاعر حسین بن علی الوفاعی کے لیے ڈرافٹ کارڈ، ڈی۔ 1743; سوانح عمری کے اندراج کو ابھی تک صفحہ پر چیک نہیں کیا گیا ہے۔"
@@ -25,6 +25,8 @@ relations:
 sources: [source/al-aalam]
 external_ids:
   wikidata: Q107247546
+born: { edtf: "1700", hijri: "1112", calendar: julian, precision: year, status: tradition, sources: [source/al-aalam] }
+died: { edtf: "1743", hijri: "1156", calendar: julian, precision: year, status: tradition, sources: [source/al-aalam] }
 provenance:
   layer: own-research
   source: "Wikidata candidate; book source: al-Zirikli, al-A'lam — entry not yet read on the page"

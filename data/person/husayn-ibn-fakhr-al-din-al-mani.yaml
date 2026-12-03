@@ -9,8 +9,8 @@ label:
 roles: [amir, diplomat, writer]
 gender: male
 summary:
-  ar: "حسين بن فخر الدين بن قرقماس المعني، ابن معن، أديب من أمراء الدروز في لبنان، أُسر صغيرا مع أبيه إلى إسطنبول ونشأ في سراي غلطة، له كتاب التمييز، وقام بسفارة في الهند، وتوفي في إسطنبول."
-  en: "Husayn ibn Fakhr al-Din ibn Qarqmas al-Ma'ni, known as Ibn Ma'n, a man of letters among the Druze emirs of Lebanon, taken to Istanbul as a child with his father and raised in the Galata palace; author of al-Tamyiz, he carried out an embassy to India and died in Istanbul."
+  ar: "حسين بن فخر الدين بن قرقماس المعني ⁦(1036 - 1109هـ)⁩، أديب من أمراء الدروز في لبنان، أُسر صغيراً مع أبيه إلى إسطنبول ونشأ في سراي غلطة على مذهب السنة، وله كتاب «التمييز»، وقام بسفارة في الهند، وتوفي في إسطنبول {cite:al-aalam vol. 2 p. 251}."
+  en: "Husayn ibn Fakhr al-Din ibn Qarqmas al-Ma'ni (1036-1109 AH / 1627-1697 CE), a man of letters among the Druze emirs of Lebanon, taken to Istanbul as a child with his father and raised in the Galata palace in the Sunni school; author of al-Tamyiz, he carried out an embassy to India and died in Istanbul {cite:al-aalam vol. 2 p. 251}."
   es: "Husayn ibn Fakhr al-Din ibn Qarqmas al-Ma'ni, conocido como Ibn Ma'n, fue un hombre de letras entre los emires drusos del Líbano. De niño, fue llevado a Estambul con su padre y criado en el palacio de Galata; autor de al-Tamyiz, realizó una embajada a la India y murió en Estambul."
   fr: "Husayn ibn Fakhr al-Din ibn Qarqmas al-Ma'ni, connu sous le nom d'Ibn Ma'n, homme de lettres parmi les émirs druzes du Liban, emmené à Istanbul enfant avec son père et élevé au palais de Galata; auteur d'al-Tamyiz, il effectua une ambassade en Inde et mourut à Istanbul."
   ur: "حسین بن فخرالدین ابن قرقماس المعنی، جو ابن معن کے نام سے جانا جاتا ہے، لبنان کے دروز امیروں میں سے ایک خطاطی آدمی، بچپن میں اپنے والد کے ساتھ استنبول لے جایا گیا اور گلتا محل میں پرورش پائی؛ التمیز کے مصنف، اس نے ہندوستان میں سفارت خانہ کیا اور استنبول میں انتقال کر گئے۔"
@@ -38,6 +38,8 @@ sources: [source/al-aalam, source/alam-zirikli-dar-al-ilm-2002, source/wikidata]
 external_ids:
   wikidata: Q50886488
   viaf: "56894332"
+born: { edtf: "1627", hijri: "1036", calendar: julian, precision: year, status: tradition, sources: [source/al-aalam] }
+died: { edtf: "1697", hijri: "1109", calendar: julian, precision: year, status: tradition, sources: [source/al-aalam] }
 provenance:
   layer: own-research
   source: "al-Zirikli, al-A'lam, 15th ed. 2002, entry read in full from the local OpenITI text"

@@ -1,16 +1,21 @@
 ---
 id: person/ismail-ibn-ahmad
 lang: ar
-source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/ismail-ibn-ahmad.md}
+source_lang: ar
+translators: []
+provenance: { generated_by: "Claude Code subagent (prose-gaps drafter)", model: claude-sonnet-5-5, run: prose-gaps-vast-48, source: "al-Zirikli, al-A'lam, vol. 1 p. 308; al-Tabari; al-Masudi; Ibn al-Jawzi" }
 ---
+## موجز
+إسماعيل بن أحمد بن أسد بن سامان، أبو إبراهيم، ثاني أمراء [[polity/samanid-dynasty|الدولة السامانية]] في ما وراء النهر، وقد سقط اسم الدولة من النص المستخرج لمدخل الزركلي. عاش بين سنتي 234 و295هـ، وتوفي سنة 907م. وكان يلقب بـ«الأمير الماضي». {cite:al-aalam vol. 1 p. 308}
 
-## نظرة عامة
-إسماعيل بن أحمد السماني. يروي الطبري أنه أسر عمرو بن الليث في عام 287 ه، وأن المعتدي أثنى عليه بذلك. {cite:tabari-tarikh-abu-al-fadl j.10 p.76} {cite:tabari-tarikh-abu-al-fadl j.10 p.77}
+## ولايته
+ولد بفرغانة. وولي بعد وفاة أخيه [[person/nasr-ibn-ahmad|نصر بن أحمد]]، وأقره المعتضد العباسي في ولايته سنة 279هـ، ثم ولاه خراسان مضافة إلى ما وراء النهر. {cite:al-aalam vol. 1 p. 308}
 
-## على اسم أخيه
-يقول المسعودي إن الحكم انتقل إليه بعد وفاة أخيه نصر بن أحمد في 289 ه. أرسل له المعتد هدايا غنية وثلاثمائة ألف دينار ليوزعها بين أتباعه ويرسلها إلى سيستان لمحاربة طاهر بن محمد بن عمرو بن الليث. {cite:muruj-al-dhahab p.628-632}
+## سياسته
+يصفه الزركلي بأنه كان موفقاً في قمع الثورات، حازماً في سياسته، وأن المعتضد وثق به واعتمد عليه المكتفي. وصفا له جو الإمارة في خراسان وما وراء النهر إلى أن توفي في بخارى. وجمع أحد الفضلاء شمائله في كتاب. {cite:al-aalam vol. 1 p. 308}
 
-## الحملة التركية
-يقول ابن الجوزي إنه غار على أراضي الأتراك في عام 280 ه، وغزا مدينة ملكهم، وأسر الملك والخاتون. {cite:muntazam-ibn-al-jawzi p.146}
+## في رواية الطبري والمسعودي وابن الجوزي
+يذكر الطبري أن إسماعيل أسر عمرو بن الليث سنة 287هـ وأن المعتضد مدحه في ذلك. {cite:tabari-tarikh-abu-al-fadl j.10 p.76} {cite:tabari-tarikh-abu-al-fadl j.10 p.77} وعند المسعودي صار إليه الأمر بعد وفاة أخيه نصر بن أحمد سنة 289هـ، وأرسل إليه المعتضد هدايا وثلاثمئة ألف دينار ليفرقها في أصحابه ويبعثهم إلى سجستان لحرب طاهر بن محمد بن عمرو بن الليث. {cite:muruj-al-dhahab p.628-632} وعند ابن الجوزي أنه غزا بلاد الترك سنة 280هـ، وافتتح مدينة ملكهم وأسر الملك وزوجته الخاتون. {cite:muntazam-ibn-al-jawzi p.146}
+
+## اختلاف في سنة الولاية
+يجعل الزركلي إقرار المعتضد له في الولاية سنة 279هـ، ويذكر المسعودي أن الأمر صار إليه بعد وفاة أخيه سنة 289هـ؛ ويورد المتحف الروايتين كما وردتا. وتقع سنة مولده في نص الزركلي 234هـ، ويقابلها في المدخل 748م، وهي لا توافق السنة الهجرية، والتحويل المشتق 848م.

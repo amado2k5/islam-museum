@@ -246,6 +246,16 @@ def candidates():
                 continue  # this script's own identity floor: both death years known and within one year
             out.append({"record": r["id"], "kind": r["book"], "line": int(r["entry_line"]), "page": r["page"], "page_bytes": sz,
                         "register": reg.get(BOOKS[r["book"]][2], "")})
+    ident_ok = os.path.join(PG, "claude", "triage", "ident-confirmed.tsv")  # pairs the server's identity step answered 'yes' with a verified quote
+    if os.path.exists(ident_ok):
+        for r in csv.DictReader(open(ident_ok, encoding="utf8"), delimiter="\t"):
+            if r["book"] not in BOOKS or not r.get("entry_line", "").isdigit():
+                continue
+            cls, slug = r["id"].split("/", 1)
+            if not record(r["id"]) or has_dossier(slug) or page_size(cls, slug) >= SMALL:
+                continue
+            out.append({"record": r["id"], "kind": r["book"], "line": int(r["entry_line"]), "page": r["page"], "page_bytes": page_size(cls, slug),
+                        "register": reg.get(BOOKS[r["book"]][2], "")})
     seen, uniq = set(), []
     for c in out:
         if c["record"] not in seen:

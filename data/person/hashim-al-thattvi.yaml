@@ -10,13 +10,8 @@ roles: [scholar]
 gender: male
 themes: [spirituality-and-sufism]
 summary:
-  ar: "بطاقة أولية لمخدوم محمد هاشم التتوي، فقيه ومتصوف السند في القرن الثامن عشر، توفي سنة ١٧٤٦م؛ تذكره معاجم الأعلام ولم تُراجع ترجمته على الصفحة بعد."
-  en: "Draft card for Makhdum Muhammad Hashim al-Thattvi, the eighteenth-century jurist and Sufi of Sindh, d. 1746; the biographical entry is not yet checked on the page."
-  es: "Ficha de borrador para Makhdum Muhammad Hashim al-Thattvi, jurista y sufí del siglo XVIII de Sindh, fallecido en 1746; la entrada biográfica aún no ha sido revisada en la página."
-  fr: "Fiche de candidature de Makhdum Muhammad Hashim al-Thattvi, juriste et soufi du Sindh du XVIIIe siècle, décédé en 1746; la notice biographique n'est pas encore vérifiée sur la page."
-  ur: "اٹھارویں صدی کے فقیہ اور سندھ کے صوفی مخدوم محمد ہاشم الٹھٹوی کے لیے ڈرافٹ کارڈ، ڈی۔ 1746; سوانح عمری کے اندراج کو ابھی تک صفحہ پر چیک نہیں کیا گیا ہے۔"
-  tr: "1746 yılında ölen, 18. yüzyıl hukukçusu ve Sufi âlimi Makhdoom Muhammad Hashim al-Tatwi'nin ön kartı; önemli şahsiyetlerin sözlüklerinde adı geçmektedir ve biyografisi henüz sayfada incelenmemiştir."
-  id: "Kartu pendahuluan Makhdoom Muhammad Hashim al-Tatwi, seorang ahli hukum dan ulama Sufi abad ke-18, yang meninggal pada tahun 1746 M; ia disebutkan dalam kamus tokoh-tokoh terkenal dan biografinya belum pernah ditinjau di halaman tersebut."
+  ar: "محمد بن هاشم بن عبد الغفور بن عبد الرحمن التتوي ⁦(1104 - 1174هـ)⁩، عالم بالحديث من أهل السند؛ من كتبه «حياة القاري بأطراف صحيح البخاري» و«فتح الغفار لعوالي الأخبار» و«إتحاف الأكابر بمرويات الشيخ عبد القادر» {cite:al-aalam vol. 7 p. 129}."
+  en: "Muhammad ibn Hashim ibn Abd al-Ghafur al-Thattvi (1104-1174 AH / 1692-1760 CE), scholar of hadith; his works include Hayat al-Qari bi-Atraf Sahih al-Bukhari, Fath al-Ghaffar li-Awali al-Akhbar and Ithaf al-Akabir {cite:al-aalam vol. 7 p. 129}."
 wings: [people]
 regions: [south-asia]
 periods: [period/gunpowder-empires]
@@ -28,9 +23,11 @@ sources: [source/al-aalam, source/wikidata]
 external_ids:
   wikidata: Q6739386
   viaf: "103145966"
+born: { edtf: "1692", hijri: "1104", calendar: julian, precision: year, status: tradition, sources: [source/al-aalam] }
+died: { edtf: "1760", hijri: "1174", calendar: julian, precision: year, status: tradition, sources: [source/al-aalam] }
 provenance:
   layer: own-research
-  source: "Wikidata candidate; book source: al-Zirikli, al-A'lam — entry not yet read on the page"
+  source: "Wikidata candidate; book source: al-Zirikli, al-A'lam — entry read on the page (vol. 7 p. 129)"
   generated_by: "Devin (SWE-2 High)"
   model: "SWE-2 High"
   run: wikidata-import-0043

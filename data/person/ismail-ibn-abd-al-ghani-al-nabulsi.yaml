@@ -9,8 +9,8 @@ label:
 roles: [scholar]
 gender: male
 summary:
-  ar: "بطاقة أولية لإسماعيل بن عبد الغني النابلسي؛ لم تُراجع ترجمته على الصفحة بعد."
-  en: "Draft card for Ismail ibn Abd al-Ghani al-Nabulsi; the entry is not yet checked on the page."
+  ar: "إسماعيل بن عبد الغني بن إسماعيل ابن أحمد النابلسي ⁦(1017 - 1062هـ)⁩، فقيه أديب أصله من نابلس ومولده ووفاته بدمشق، وهو والد الشيخ عبد الغني النابلسي؛ له كتاب «الأحكام» في شرح «الدرر» في اثني عشر مجلداً {cite:al-aalam vol. 1 p. 317}."
+  en: "Ismail ibn Abd al-Ghani ibn Ismail ibn Ahmad al-Nabulsi (1017-1062 AH / 1608-1652 CE), a jurist and man of letters of Nablus origin, born and died in Damascus, father of Shaykh Abd al-Ghani al-Nabulsi; he wrote al-Ahkam, a commentary on al-Durar in twelve volumes {cite:al-aalam vol. 1 p. 317}."
   es: "Ficha preliminar para Ismail ibn Abd al-Ghani al-Nabulsi; la entrada aún no ha sido verificada en la página."
   fr: "Fiche de candidature pour Ismail ibn Abd al-Ghani al-Nabulsi; l'entrée n'est pas encore vérifiée sur la page."
   ur: "اسماعیل بن عبد الغنی النبلسی کے لیے ڈرافٹ کارڈ؛ صفحہ پر اندراج ابھی تک چیک نہیں کیا گیا ہے۔"
@@ -18,12 +18,15 @@ summary:
   id: "Kartu pendahuluan untuk Ismail bin Abdul Ghani al-Nabulsi; biografinya belum diulas di halaman tersebut."
 wings: [people]
 regions: [levant-iraq]
-periods: [period/colonial-era]
+periods: [period/gunpowder-empires]
 relations:
   - { type: born_in, target: place/damascus, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
+  - { type: died_in, target: place/damascus, sources: [source/al-aalam] }
 sources: [source/al-aalam]
 external_ids:
   wikidata: Q130300433
+born: { edtf: "1608", hijri: "1017", calendar: julian, precision: year, status: tradition, sources: [source/al-aalam] }
+died: { edtf: "1652", hijri: "1062", calendar: julian, precision: year, status: tradition, sources: [source/al-aalam] }
 provenance:
   layer: own-research
   source: "Wikidata candidate; entry not yet read on the page in a book source"

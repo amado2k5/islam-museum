@@ -9,15 +9,15 @@ label:
 roles: [linguist, poet]
 gender: male
 summary:
-  ar: "بطاقة أولية لأبي نصر الأزدي، لغوي وفقيه وشاعر القرن العاشر، توفي سنة ٩٦٧م؛ تذكره معاجم الأعلام ولم تُراجع ترجمته على الصفحة بعد."
-  en: "Draft card for Abu Nasr al-Azdi, the tenth-century linguist, jurist and poet, d. 967; the biographical entry is not yet checked on the page."
+  ar: "يوسف بن عمر بن محمد الأزدي، أبو نصر، قاضي بغداد نيابةً واستقلالاً من 327 إلى 329هـ وابن وحفيد قضاة، أديب شاعر عالم باللغة، توفي ببغداد سنة 356هـ ⁦(967م)⁩ {cite:al-aalam vol. 8 p. 243}."
+  en: "Yusuf ibn Umar ibn Muhammad al-Azdi, Abu Nasr, judge of Baghdad as deputy and in his own right from 327 to 329 AH, son and grandson of judges, a man of letters, poet and philologist, died in Baghdad in 356 AH (967 CE) {cite:al-aalam vol. 8 p. 243}."
   es: "Ficha de borrador para Abu Nasr al-Azdi, lingüista, jurista y poeta del siglo X, fallecido en 967; la entrada biográfica aún no ha sido revisada en la página."
   fr: "Fiche de projet d'Abu Nasr al-Azdi, linguiste, juriste et poète du Xe siècle, mort en 967; la notice biographique n'est pas encore vérifiée sur la page."
   ur: "دسویں صدی کے ماہر لسانیات، فقیہ اور شاعر ابو نصر العزدی کے لیے ڈرافٹ کارڈ۔ 967; سوانح عمری کے اندراج کو ابھی تک صفحہ پر چیک نہیں کیا گیا ہے۔"
   tr: "Onuncu yüzyılda yaşamış, 967 yılında vefat etmiş dilbilimci, hukukçu ve şair Ebu Nasr el-Azdi'nin ön profili; biyografik sözlüklerde adı geçmektedir ve biyografisi bu sayfada henüz incelenmemiştir."
   id: "Profil pendahuluan Abu Nasr al-Azdi, seorang ahli bahasa, ahli hukum, dan penyair abad ke-10, yang meninggal pada tahun 967 M; ia disebutkan dalam kamus biografi dan biografinya belum diulas di halaman ini."
 wings: [people]
-regions: [persia-central-asia]
+regions: [levant-iraq]
 periods: [period/abbasid-fragmentation]
 born: { edtf: "0917", hijri: "0305", calendar: gregorian, precision: year, note: "From Wikidata Q125099625 (P569, a statement with a reference: P248=Q113504685), item revision 2466203363, read on 30 November 2026 through the Wikidata Query Service. Hijri year from the statement's refine-date qualifier.", sources: [source/wikidata] }
 died: { edtf: "0967-10-15", hijri: "0356-11-03", calendar: gregorian, precision: day, derived: true, note: "From Wikidata Q125099625 (P570, a statement with a reference: P248=Q113504685), item revision 2466203363, read on 30 November 2026 through the Wikidata Query Service. Hijri date converted from the civil date (derived).", sources: [source/wikidata] }
@@ -45,4 +45,4 @@ occupations:
     note: "merge-map link from role 'poet', Job Browser linking wave 48"
     sources: [source/al-aalam]
 relations:
-  - { type: lived_in, target: place/iran, note: "Only the record-level region (persia-central-asia) is attested; broad-region edge flagged for review.", sources: [source/al-aalam], confidence: low }
+  - { type: lived_in, target: place/baghdad, note: "al-Zirikli, al-A'lam, vol. 8 p. 243: from the people of Baghdad, born and died there; its judge for two years.", sources: [source/al-aalam], confidence: high }

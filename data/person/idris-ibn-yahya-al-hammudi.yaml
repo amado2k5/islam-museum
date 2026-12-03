@@ -1,10 +1,10 @@
 id: person/idris-ibn-yahya-al-hammudi
 class: person
-label: { ar: "إدريس بن يحيى الحمودي" }
+label: { ar: "إدريس بن يحيى الحمودي", en: "Idris ibn Yahya al-Hammudi" }
 gender: male
 summary:
-  ar: "خيفة حمودي بمالقة من ولد إدريس العلوي؛ حضر ابن مقانا الأشبوني أمام حاجبه وأنشده قصيدته النونية المشهورة حتى بلغ فيها وصف وجهه فرفع الستر بنفسه وقال انظر كيف شئت وانبسط مع الشاعر وأحسن إليه {cite:nafh-tib-maqqari p. 250}."
-  en: "The Hammudid claimant at Malaga who received panegyric from behind a curtain until Ibn Muqana's nuniyya moved him to raise the veil and welcome the poet {cite:nafh-tib-maqqari p. 250}."
+  ar: "إدريس بن يحيى بن علي بن حمود الحسني، أبو العلاء، من ملوك الدولة الحمودية بالأندلس؛ بويع بالخلافة في مالقة بعد وفاة أخيه الحسن سنة 434هـ ولقب «العالي بالله»، ثم نزل عن الخلافة سنة 438هـ وعاد إلى مالقة سنة 444هـ وتوفي بها سنة 447هـ {cite:al-aalam vol. 1 p. 281}. وتروي «نفح الطيب» أنه رفع الستر بنفسه حين أنشد ابن مقانا الأشبوني وصف الوجه في قصيدته النونية {cite:nafh-tib-maqqari p.250}."
+  en: "Idris ibn Yahya ibn Ali ibn Hammud al-Hasani, Abu al-Ala, a Hammudid king in al-Andalus; he was acclaimed caliph at Malaga after the death of his brother al-Hasan in 434 AH, took the title al-Ali bi-Allah, gave up the caliphate in 438, returned to Malaga in 444 and died there in 447 AH {cite:al-aalam vol. 1 p. 281}. Nafh al-Tib tells how he lifted the curtain himself when Ibn Muqana al-Ishbuni recited the description of a face in his nuniyya {cite:nafh-tib-maqqari p.250}."
   es: "El pretendiente hammudí en Málaga que recibió panegírico desde detrás de una cortina hasta que la nuniyya de Ibn Muqana lo impulsó a levantar el velo y dar la bienvenida al poeta {cite:nafh-tib-maqqari p. 250}."
   fr: "Le prétendant hammudide à Malaga qui recevait des panégyriques derrière un rideau jusqu'à ce que la nuniyya d'Ibn Muqana le pousse à lever le voile et à accueillir le poète {cite:nafh-tib-maqqari p. 250}."
   ur: "ملاگا میں حمودیت کا دعویٰ کرنے والا جس نے پردے کے پیچھے سے ہتک آمیز سلوک کیا یہاں تک کہ ابن مقانہ کی نونیہ نے اسے پردہ اٹھانے اور شاعر کا استقبال کرنے پر اکسایا۔ 250}۔"
@@ -19,12 +19,13 @@ relations:
   - { type: ruled_over, target: polity/hammudid-caliphate, sources: [source/bayan-mughrib-idhari] }
   - { type: successor_of, target: person/al-qasim-ibn-hammud, sources: [source/bayan-mughrib-idhari] }
   - { type: lived_in, target: place/malaga, confidence: low, note: "Associated with Malaga per the record's own summary text; relation type pending review.", sources: [source/nafh-tib-maqqari] }
+  - { type: died_in, target: place/malaga, sources: [source/al-aalam] }
 provenance:
   layer: own-research
   source: "نفح الطيب من غصن الأندلس الرطيب للمقري"
   generated_by: "Devin (SWE-2 High) from Apple Vision OCR"
   run: lib-nafh-tib-batch-28
-sources: [source/nafh-tib-maqqari]
+sources: [source/nafh-tib-maqqari, source/al-aalam]
 status: { review: draft, completeness: 2, generated_by: "Devin (SWE-2 High)" }
 story_roles:
   - { role: rival-claimant, toward: polity/hammudid-caliphate, start: { edtf: "1027", calendar: julian, precision: year }, end: { edtf: "1027", calendar: julian, precision: year }, status: historical, sources: [source/bayan-mughrib-idhari] }
