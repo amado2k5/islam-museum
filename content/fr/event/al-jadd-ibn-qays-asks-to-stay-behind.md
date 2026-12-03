@@ -2,23 +2,23 @@
 id: event/al-jadd-ibn-qays-asks-to-stay-behind
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/event/al-jadd-ibn-qays-asks-to-stay-behind.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/al-jadd-ibn-qays-asks-to-stay-behind.md}
 ---
 ## Résumé
-Le Prophète demanda à al-Jadd ibn Qays, de la tribu des Banu Salima, s'il avait participé à la guerre contre les Banu al-Asfar (les Byzantins). Al-Jadd ibn Qays se justifia, prétextant être trop épris des femmes et craindre la tentation. Le Prophète se détourna de lui et le laissa partir. Ibn Ishaq rapporte qu'un verset de la sourate At-Tawba fut révélé à son sujet, expliquant que le risque de succomber à la tentation en restant était plus grand encore que ce qu'il craignait. {cite:ibn-hisham-saqqa 4/159-160}
+Le Prophète demanda au grand-père d'Ibn Qays de Banu Salamah s'il avait la chance de combattre les Banu al-Asfar, les Romains. Il s'excusa parce qu'il aimait beaucoup les femmes et craignait la tentation ; Le Prophète se détourna de lui et lui donna la permission. Ibn Ishaq dit que le verset de la sourate At-Tawbah avait été révélé à son sujet, et il expliqua que sa chute dans l'épreuve due à sa succession fut plus grande qu'il ne l'avait craint. {cite:ibn-hisham-saqqa 4/159-160}
 
-## Le compte
-Le Prophète, au milieu de ses préparatifs, demanda à al-Jadd ibn Qays de Banu Salima : « As-tu la force cette année de combattre les Banu al-Asfar ? » — « Banu al-Asfar » désignant les Byzantins, d'après la note de bas de page des éditeurs. {cite:ibn-hisham-saqqa 4/159}
+## Le roman
+Le Prophète, alors qu'il était dans son armée, demanda au grand-père d'ibn Qays, l'un des Banu Salamah : Avez-vous un an de combat contre les Banu al-Asfar ? Banu al-Asfar signifie Romains selon les notes de bas de page des érudits. {cite:ibn-hisham-saqqa 4/159}
 
-Al-Jadd répondit : « Me permettrez-vous de ne pas succomber à la tentation ? » Il expliqua que son peuple connaissait son penchant pour les femmes et qu'il craignait de ne pouvoir se retenir s'il voyait les femmes des Banu al-Asfar. {cite:ibn-hisham-saqqa 4/159}
+Le grand-père répondit : Me permettrons-tu de faire cela sans donner de fatwa ? Il expliqua que son peuple connaissait son admiration pour les femmes et craignait qu'ils ne soient impatients s'ils voyaient la femme des Banu al-Asfar. {cite:ibn-hisham-saqqa 4/159}
 
-Le Prophète se détourna de lui et dit : tu as la permission. {cite:ibn-hisham-saqqa 4/159-160}
+Le Prophète se détourna de lui et dit : Je t'ai donné la permission. {cite:ibn-hisham-saqqa 4/159-160}
 
-Ibn Ishaq affirme que le verset 49 de la sourate At-Tawba a été révélé à propos d'Al-Jadd ibn Qays, et il en explique le sens : celui qui craignait la tentation des femmes des Banu al-Asfar est tombé dans une tentation plus grande encore en restant derrière le Prophète. {cite:ibn-hisham-saqqa 4/160}
+Ibn Ishaq expliqua que le verset de la sourate At-Tawbah 49 avait été révélé concernant Al-Jad ibn Qays, puis expliqua sa signification selon laquelle quiconque craignait une incitation parmi les femmes de Banu Al-Asfar était tombé dans une incitation encore plus grande parce qu'elle était derrière le Prophète. {cite:ibn-hisham-saqqa 4/160}
 
-## Ce qui a été révélé lors de l'événement
-- [[passage/quran-9-49|Coran 9 :49]] : révélé à propos d'al-Jadd ibn Qays, selon Ibn Ishaq (p. 160).
+## Ce qui a été publié lors de l'événement
+- [[passage/quran-9-49|Al-Coran 9:49]]: Selon Ibn Ishaq (p. 160), on révèle l'existence d'Al-Jad ibn Qays.
 
-## Signes de faiblesse et de doute
-- La décision concernant al-Jadd ibn Qays et la raison de son maintien en arrière proviennent de l'interprétation d'Ibn Ishaq, et non des paroles mêmes du Prophète ; elles lui sont attribuées.
+## Marqueurs de faiblesse et de doute
+- La décision concernant son grand-père ibn Qays et la raison du retard proviennent du tafsir d'Ibn Ishaq, et non du texte du Prophète ; et elle lui est attribuée.

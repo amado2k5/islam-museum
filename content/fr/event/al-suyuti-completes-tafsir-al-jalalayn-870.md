@@ -2,11 +2,11 @@
 id: event/al-suyuti-completes-tafsir-al-jalalayn-870
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/al-suyuti-completes-tafsir-al-jalalayn-870.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/al-suyuti-completes-tafsir-al-jalalayn-870.md}
 ---
 ## Résumé
-[[person/al-suyuti|Jalal al-Din al-Suyuti]] a achevé le commentaire commencé par [[person/jalal-al-din-al-mahalli|Jalal al-Din al-Mahalli]], depuis le début de la sourate al-Baqara jusqu’à la fin de la sourate al-Isra’, de sorte que les deux parties forment désormais un seul ouvrage, intitulé [[work/tafsir-al-jalalayn|Tafsir al-Jalalayn]]. {cite:tafsir-jalalayn-lithograph-1278 p.4} {cite:tafsir-jalalayn-lithograph-1278 p.369}
+[[person/al-suyuti|Jalal al-Din al-Suyuti]] C'est fait [[person/jalal-al-din-al-mahalli|Jalal al-Din al-Mahalli]] L'interprétation de la sourate Al-Baqarah jusqu'à la fin de la sourate Al-Isra, de sorte que ces deux parties deviennent un seul livre, [[work/tafsir-al-jalalayn|Interprétation des Deux Galilées]]. {cite:tafsir-jalalayn-lithograph-1278 p.4} {cite:tafsir-jalalayn-lithograph-1278 p.369}
 
-## Les dates sont celles indiquées par al-Suyuti
-Dans une note de conclusion relatant l’achèvement de son travail, al-Suyuti indique qu’il l’a commencé le mercredi 1 Ramadan 870 H, qu’il a terminé la rédaction le dimanche 10 Shawwal de la même année, et qu’il a terminé la copie définitive le mercredi 6 Safar 871. {cite:tafsir-jalalayn-lithograph-1278 p.370} Il compare cette période à la durée fixée pour le temps imparti à al-Kalim, Moïse. {cite:tafsir-jalalayn-lithograph-1278 p.369} Les dates du calendrier grégorien présentées dans les données sont des conversions tabulaires et, par conséquent, approximatives.
+## Dates mentionnées par Al-Suyuti
+Dans les notes finales pour compléter ce livre, Al-Suyuti a indiqué avoir commencé le livre le mercredi 1er Ramadan 870 H, terminé sa compilation le dimanche 10 Shawwal de la même année, et achevé la version d'exposition le mercredi 6 Safar 871 H. {cite:tafsir-jalalayn-lithograph-1278 p.370} Son expansion est similaire à celle fixée pour le callim, Moïse. {cite:tafsir-jalalayn-lithograph-1278 p.369} Les dates grégoriennes dans les données sont des transformations tabulaires et peuvent donc être estimées.

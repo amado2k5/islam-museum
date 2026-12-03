@@ -2,32 +2,56 @@
 id: event/arbitration-of-siffin
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/event/arbitration-of-siffin.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/arbitration-of-siffin.md}
 ---
-## Vue d'ensemble
-Après la levée du voile sur le Coran, un traité d'arbitrage fut rédigé entre Ali et Mu'awiya. Il stipulait qu'Abd Allah ibn Qays et Amr ibn al-As seraient les juges de la communauté et que le jugement serait rendu avant le mois de Ramadan. {cite:tabari-tarikh-abu-al-fadl j.5 p.54}
+## Résumé
+Après la publication du Coran, un document d'arbitrage fut rédigé entre Ali et Muawiya. Le document stipulait qu'Abdallah ibn Qays et Amr ibn al-As régneraient parmi les nations, et que le procès durerait jusqu'au Ramadan. {cite:tabari-tarikh-abu-al-fadl j.5 p.54}
 
-## « Nul jugement que celui de Dieu »
-Al-Tabari rapporte qu'un homme, se tenant près de la mosquée, a dit : « Il n'y a de jugement que celui de Dieu. » Des hommes ont alors suivi, réclamant un arbitrage. Ali a répondu que le jugement appartient à Dieu. {cite:tabari-tarikh-abu-al-fadl j.5 p.73}
+## « Il n'y a de punition que de la part d'Allah »
+Al-Tabari raconta qu'un homme de la mosquée dit : Il n'y a pas de jugement sauf Dieu, donc l'homme réussit à commander. Ali leur répondit que le jugement appartient à Dieu. {cite:tabari-tarikh-abu-al-fadl j.5 p.73}
 
-## Ce qu'ajoute al-Mas'udi
-Le peuple de Syrie choisit Amr ibn al-As. al-Ash'ath et ses partisans insistèrent pour qu'Abu Musa soit désigné, malgré l'objection d'Ali qui jugeait Abu Musa indigne de confiance. Le document stipulait que les deux arbitres devaient faire revivre ce que le Coran fait revivre et faire disparaître ce qu'il fait disparaître, sans se laisser guider par leurs propres désirs. Sa rédaction eut lieu quelques jours avant la fin du mois de Safar 37 AH. {cite:muruj-al-dhahab p.682-685}
+## Ce qu'Al-Masoudi a ajouté
+Le peuple de Sham choisit Amr ibn al-As. Al-Ash'ath et ses compagnons insistèrent pour Abu Musa, bien qu'Ali refusât et affirmât qu'on ne pouvait pas lui faire confiance. Il est écrit dans les archives que les deux souverains accorderaient la vie tant que le Coran serait vivant, et que si le Coran mourait, ils ne suivraient pas leurs souhaits. Le contrat était pour le reste de Safar en l'an 37 H. {cite:muruj-al-dhahab p.682-685}
 
-al-Mas'udi mentionne que le premier à prononcer les mots « Il n'y a de jugement que celui de Dieu » fut Urwa ibn Udhayna. {cite:muruj-al-dhahab p.682-685}
+Al-Mas'udi mentionna que le premier à dire « Il n'y a pas de punition autre qu'Allah » fut Urwah ibn Udhaina. {cite:muruj-al-dhahab p.682-685}
 
-## Le nombre de morts
-Les sources divergent quant au nombre de morts. Yahya ibn Ma'in rapporte 110 000 morts des deux camps, sur une période de 110 jours. Al-Haytham ibn Adi, al-Sharqi ibn al-Qatami et Abu Mikhnaf font état de 70 000 morts, dont 25 hommes ayant combattu à Badr. Al-Mas'udi avance un chiffre plus élevé. {cite:muruj-al-dhahab p.682-685}
+## Nombre de décès
+Différents documents concernant le nombre de victimes. Yahya ibn Ma'in a rapporté cent mille dix mille des deux groupes en cent dix jours. Al-Haytham ibn Adi, al-Sharqi ibn al-Qatami et Abu Mikhnaf en ont rapporté soixante-dix mille, dont vingt-cinq Badr. Al-Mas'udi en préférait encore plus. {cite:muruj-al-dhahab p.682-685}
 
-Les index renvoient à la réunion des deux arbitres à Dumat al-Jandal. Voir [[event/arbitration-meeting-at-dumat-al-jandal|la réunion des arbitres à Dumat al-Jandal]]. {cite:tabari-tarikh-abu-al-fadl j.5 p.627}
+L'index montre la rencontre des deux juges à Dumat al-Jandal. Voir [[event/arbitration-meeting-at-dumat-al-jandal|La réunion des deux juges à Dumat Al-Jandal]]. {cite:tabari-tarikh-abu-al-fadl j.5 p.627}
+
+## Ce qu'a ajouté Al-Sallabi : Pourquoi avant l'arbitrage
+Al-Sallabi pensait que les deux parties avaient parvenu à l'arbitrage parce que c'était un dernier recours pour stopper les affrontements, de nombreuses pertes avaient été perdues et que les gens craignaient l'annihilation, et parce que l'épuisement dû à des combats prolongés s'était répandu entre les deux armées, et que l'appel à l'arbitrage était conforme à la parole de Dieu de retourner à Dieu et à Son Messager, qui était son principe. {cite:sallabi-ali-vol2 p. 110}
+
+## Le livre a été écrit entre les deux juges
+Le document stipulait que les deux souverains gouverneraient sur la base du Livre d'Allah et de la Sunna de Son Messager, que la nation les soutiendrait selon leur décision, et qu'ils se rencontreraient au Ramadan en l'an 37 H, si aucun obstacle ne se présentait, à la place intermédiaire entre l'Irak et le Levant. {cite:sallabi-ali-vol2 p. 137} Al-Sallabi mentionna que les témoins documentaires du côté d'Ali étaient Hasan, Husayn, Ibn Abbas, Abdullah ibn Ja'far, Al-Ash'ath et d'autres ; du côté de Muawiyah se trouvaient Habib ibn Maslamah, Abu al-A'war al-Sulami, Basr ibn Arta'ah et d'autres. {cite:sallabi-ali-vol2 p. 138}
+
+## Lieu de rencontre
+Al-Sallabi a mentionné que le lieu choisi est [[place/dumat-al-jandal|Dumat Al-Jandal]], et il est rapporté que certains récits mentionnent l'Adhrah, et leur proximité l'un avec l'autre explique ces différences. {cite:sallabi-ali-vol2 p. 123} {cite:sallabi-ali-vol2 p. 145}
+
+## Le rapport des juges et leur évaluation
+Al-Sallabi pensait que la méthode célèbre dans l'histoire d'arbitrage, où Amr ibn al-As trompait Abu Musa, n'était pas prouvée, car la chaîne la plus forte était Mursal al-Zuhri, qui ne comprenait pas l'incident, et la chaîne incluait Abu Bakr ibn Abi Subrah, accusé de l'avoir falsifiée selon Ahmad, et qu'al-Waqidi avait été abandonné, et qu'Abu Mikhnaf n'avait pas été utilisé comme preuve. {cite:sallabi-ali-vol2 p. 139} {cite:sallabi-ali-vol2 p. 140}
+
+## Abu Musa dan Amr di Al-Sallabi
+L'auteur estime que l'image stéréotypée d'Abu Musa comme naïf et qu'Amr ibn al-As l'aurait trompé repose sur des récits faibles, et que le récit d'al-Husayn ibn al-Mundhir selon al-Boukhari, dans l'histoire, montre que les deux juges étaient d'accord sur ce sur quoi ils étaient d'accord, et qu'Amr mentionna qu'ils parlaient de ceux qui avaient causé la mort du Prophète. {cite:sallabi-ali-vol2 p. 141}
+
+## Ce que l'auteur a décidé dans la décision
+Al-Sallabi estimait que ces deux décisions ne concernaient pas le califat lui-même, que le différend était lié à une vengeance contre l'assassin d'Uthman, que le serment d'allégeance à Ali avait été prêté mais seulement dissous pour des raisons légitimes, et que Muawiya n'avait pas abandonné le califat du vivant d'Ali. {cite:sallabi-ali-vol2 p. 142} {cite:sallabi-ali-vol2 p. 143} Il est mentionné que les deux souverains n'ont pas accepté de le renverser, et que le peuple du Levant a prêté allégeance à Muawiya après la mort d'Ali. {cite:sallabi-ali-vol2 p. 143}
+
+## Consensus des co-sponsors
+Al-Sallabi a dit que les compagnons qui étaient avec Ali, ceux qui étaient avec Muawiyah et ceux qui se sont repliés – tels que Sa'd ibn Abi Waqqas et Ibn Umar – acceptèrent l'arbitrage. {cite:sallabi-ali-vol2 p. 147}
+
+## Opinions étayées
+Al-Sallabi estimait que l'arbitrage est fondamentalement correct, que les différends entre les deux parties peuvent effectivement être résolus par arbitrage, et que la formule régissant ce type de sentence est utile dans tout différend entre pays musulmans. {cite:sallabi-ali-vol2 p. 146} {cite:sallabi-ali-vol2 p. 147}
 
 
 
 ## L'échange — ce que chaque partie a dit
-- **Le peuple de Syrie (choisissant son arbitre)**: a choisi Amr ibn al-As pour juger pour eux.
-- **Al-Ash'ath et ceux qui étaient avec lui (l'insistance)** : ont insisté sur Abu Musa al-Ash'ari malgré l'objection d'Ali et ses mots « il n'est pas digne de confiance » — une scission au sein même du camp d'Ali avant la scission entre les camps.
-- **Urwa ibn Udhayna (le refus)** : le premier à prononcer « le jugement appartient à Dieu seul » selon al-Mas'udi — le cri qui devint la bannière des Muhakkima, au fur et à mesure que les hommes le reprenaient.
-- **Ali (la réponse)**: leur répondit que le jugement appartient à Dieu — acceptant la formulation et portant le différend sur son application.
-- **Le document (le texte convenu)** : il a été écrit que les deux arbitres donneraient la vie à ce que le Coran donne la vie et la mort à ce qu'il tue, ne suivraient aucun désir, jugeraient selon le Livre de Dieu et la sunna de Son Messager, et que la communauté soutiendrait leur décision ; se réunissant au Ramadan de l'an 37 à un lieu intermédiaire — Dumat al-Jandal ou Adhruh.
-- **Ce qui ne ressort pas du récit célèbre** : la fameuse histoire d’Amr trompant Abu Musa ne tient pas pour al-Sallabi — sa source la plus solide est le témoignage d’al-Zuhri, qui n’a pas été témoin de l’événement ; sa chaîne de transmission inclut Ibn Abi Sabra, accusé de fabrication ; al-Waqidi est abandonné ; et Abu Mikhnaf n’est pas probant ; ainsi, le fameux dialogue « Je t’ai déposé, dépose-moi maintenant » est un récit sur lequel le texte du débat ne peut être fondé.
-- **Objet de l'arbitrage** : le différend ne portait pas sur le califat lui-même, mais sur les représailles contre les assassins d'Uthman ; l'allégeance d'Ali était acquise et la Syrie n'avait pas revendiqué le califat pour Mu'awiya de son vivant. {cite:tabari-tarikh-abu-al-fadl j.5 p.54-73} {cite:muruj-al-dhahab p.682-685} {cite:sallabi-ali-vol2 p.110-147}
+- **Le Levant (Juges choisis)** : Ils choisirent Amr ibn al-As comme juge.
+- **Al-Ash'ath et ses compagnons (Al-Israr)** : Ils insistèrent sur Abu Musa al-Ash'ari malgré les objections d'Ali, qui déclara qu'il était « indigne de confiance » — un différend au sein du camp d'Ali avant que les deux parties ne divergent.
+- **Urwah ibn Udhayna (Rejet)** : La première personne à dire « Il n'y a pas de punition sauf Allah » selon Al-Mas'udi — le slogan qui devint la bannière du palais, et les figures suivantes régnèrent.
+- **Ali (Réponse)** : Ils ont répondu que le jugement appartient à Dieu — acceptant ces paroles et élevant le différend à sa validité.
+- **Al-Sahifa (Matn al-Ittifaq)** : Il est écrit que les deux souverains doivent donner la vie tant que le Coran est vivant et morte, ne suivant pas leurs désirs, à en juger par le Livre d'Allah et la Sunna de Son Messager, et que la nation doit les soutenir dans leur jugement, et que la rencontre du Ramadan en l'an 37 H se tiendra au milieu — Dumat al-Jandal ou Adhrah.
+- **Ce qui n'est pas prouvé d'après ce qui est déjà connu** : La célèbre histoire de la tromperie d'Amr contre Abou Moussha n'est pas prouvée par al-Sallabi — la chaîne la plus forte est Mursal al-Zuhri, qui ne comprend pas l'événement. Dans sa chaîne de transmission se trouve Ibn Abi Subrah, accusé de fabrication, al-Waqidi abandonné, et Abu Mikhnaf non soutenu par lui ; le célèbre dialogue « Je t'ai libéré et libéré moi » est un récit qui ne peut servir de base au texte du débat.
+- **Objet du verdict** : Le différend ne portait pas sur le califat lui-même mais sur la vengeance pour l'assassin d'Uthman, et la promesse d'Ali avait été faite, et Levant n'avait pas donné le calife à Muawiya de son vivant. {cite:tabari-tarikh-abu-al-fadl j.5 p.54-73} {cite:muruj-al-dhahab p.682-685} {cite:sallabi-ali-vol2 p.110-147}

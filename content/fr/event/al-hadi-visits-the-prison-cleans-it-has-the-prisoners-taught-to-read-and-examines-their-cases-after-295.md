@@ -2,12 +2,12 @@
 id: event/al-hadi-visits-the-prison-cleans-it-has-the-prisoners-taught-to-read-and-examines-their-cases-after-295
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/al-hadi-visits-the-prison-cleans-it-has-the-prisoners-taught-to-read-and-examines-their-cases-after-295.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/al-hadi-visits-the-prison-cleans-it-has-the-prisoners-taught-to-read-and-examines-their-cases-after-295.md}
 ---
 
 ## Vue d'ensemble
-Al-Hadi se rend à la prison, ordonne qu’elle soit nettoyée, demande aux détenus sachant lire d’enseigner à ceux qui ne savent pas lire, puis examine les dettes des débiteurs et les infractions des coupables.
+Al-Hadi visita la prison, ordonna son nettoyage et demanda aux lecteurs parmi les prisonniers d'enseigner à ceux qui ne savaient pas lire, puis examina les dettes des débiteurs et les crimes des auteurs.
 
-## Détail
-Il s’arrêta devant la prison, puis y entra et ordonna qu’elle soit nettoyée, et demanda aux détenus sachant lire d’enseigner à ceux qui ne savaient pas lire. Il s’enquit de leurs infractions et de leurs dettes. Pour un homme endetté, il examina ses ressources et sa pauvreté, et pour un homme accusé d’une infraction, il examina sa situation et les circonstances de l’affaire. Puis il repartit, après avoir donné des ordres et des instructions dans toute la ville. Le récit se poursuit en haut de la page 387.
+## Détails
+Il se tenait dans la prison, puis entra, ordonna qu'on la nettoie, et ordonna aux lecteurs parmi les prisonniers d'enseigner à ceux qui ne savaient pas lire. Il posa des questions sur leurs crimes et leurs dettes. Pour les hommes accablés de dettes, il examinait leurs ressources et leur pauvreté, et pour un homme qui avait commis des crimes, il examinait cas par cas. Puis il revint, après avoir donné des ordres et des interdictions dans toute la ville. La section continue en haut de la page imprimée 387.

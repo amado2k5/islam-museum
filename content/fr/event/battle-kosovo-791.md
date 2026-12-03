@@ -2,17 +2,13 @@
 id: event/battle-kosovo-791
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-event-02
-  source: content/en/event/battle-kosovo-791.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/battle-kosovo-791.md}
 ---
 ## Vue d'ensemble
-Le sultan [[person/murad-i-uthmani|Murad Ier]] arriva avec ses armées au Kosovo, dans les Balkans. Le combat éclata et s'acheva par une victoire des musulmans. {cite:dawlat-uthmaniyya-salabi p.60-61}
+Sultan [[person/murad-i-uthmani|Murad I]] Il arriva avec ses troupes au Kosovo, dans les Balkans. La bataille éclata et se termina par une victoire musulmane. {cite:dawlat-uthmaniyya-salabi p.60-61}
 
 ## Après la bataille
-Al-Sallabi rapporte que le sultan sortit inspecter le champ de bataille, priant pour les morts et réconfortant les blessés. Un soldat serbe qui avait feint la mort se leva, prétendit vouloir déclarer sa conversion à l'islam, puis poignarda le sultan avec une dague empoisonnée. {cite:dawlat-uthmaniyya-salabi p.60-61}
+Al-Salbi raconta que le sultan était allé inspecter le champ de bataille, prier pour les morts et réconforter les blessés. Un soldat serbe fit semblant d'être mort et prétendit vouloir déclarer sa conversion à l'islam, puis poignarda le sultan avec un poignard empoisonné. {cite:dawlat-uthmaniyya-salabi p.60-61}
 
-Le sultan mourut le 15 Sha'ban 791 H, à l'âge de soixante-cinq ans. Parmi ses dernières recommandations figuraient l'obéissance à son fils Yazid et l'abandon de la torture des captifs. La date grégorienne est déduite et ne figure pas dans la source. Une source supplémentaire est nécessaire pour confirmer la date. {cite:dawlat-uthmaniyya-salabi p.60-61}
+Le sultan mourut le 15 Sha'ban 791 H à l'âge de soixante-cinq ans. L'une de ses dernières instructions fut d'obéir à son fils Yazid et de s'abstenir de torturer les prisonniers. Les dates grégoriennes proviennent et n'apparaissent pas dans les sources. Des sources supplémentaires sont nécessaires pour confirmer la date. {cite:dawlat-uthmaniyya-salabi p.60-61}

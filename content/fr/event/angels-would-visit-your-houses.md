@@ -2,15 +2,15 @@
 id: event/angels-would-visit-your-houses
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/angels-would-visit-your-houses.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/angels-would-visit-your-houses.md}
 ---
 
-## Le récit
-Al-Tirmidhi rapporte, avec une chaîne de transmission remontant au Prophète (marfu’), qu’il a dit que Dieu a déclaré : la prière de celui qui a subi une injustice est exaucée, et par ma puissance, je vous aiderai certainement, même après un certain temps ; et si vous étiez resté dans l’état dans lequel vous vous trouviez lorsque vous m’avez quitté, les anges vous auraient rendu visite chez vous ; et si vous n’aviez pas péché, Allah aurait créé une nouvelle création afin qu’elle puisse pécher et qu’il puisse ainsi les pardonner {cite:jami-al-tirmidhi} [[passage/tirmidhi-2526|Tirmidhi 2526]].
+## L'histoire
+Al-Tirmidhi raconta, tiré d'Abu Huraira, que le Prophète dit : Allah dit : Les prières des opprimés sont exaucées, et avec force je t'aiderai sous peu ; si tu restes dans l'état où tu m'as laissé, les anges te rendront visite chez toi ; et si tu n'es pas pécheur, Allah donnera naissance à de nouvelles créatures pour leur pardonner {cite:jami-al-tirmidhi} [[passage/tirmidhi-2526|Tarmids 2526]].
 
-## La signification
-Dans ce hadith qudsi, les anges visitent les maisons dont les habitants sont dans l’obéissance, et les péchés du serviteur les empêchent de descendre {cite:jami-al-tirmidhi}.
+## Signification
+Dans ce hadith, il est sacré que les anges visitent les maisons dont les habitants obéissants sont sauvés, et que les péchés des serviteurs les empêchent de descendre {cite:jami-al-tirmidhi}.
 
 ## Notes
-Ce hadith qudsi est tiré du *Jami’ al-Tirmidhi* ; le navigateur « Jinn & Devils » le présente dans la section consacrée aux anges {cite:jami-al-tirmidhi}.
+Extrait du Hadith de Jérusalem dans la mosquée Tirmidhi ; les djinns ninja et les démons verront cela dans la section consacrée aux anges. {cite:jami-al-tirmidhi}.

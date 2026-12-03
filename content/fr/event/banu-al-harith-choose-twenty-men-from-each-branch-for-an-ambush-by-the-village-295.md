@@ -2,15 +2,12 @@
 id: event/banu-al-harith-choose-twenty-men-from-each-branch-for-an-ambush-by-the-village-295
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-event-02
-  source: content/en/event/banu-al-harith-choose-twenty-men-from-each-branch-for-an-ambush-by-the-village-295.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/banu-al-harith-choose-twenty-men-from-each-branch-for-an-ambush-by-the-village-295.md}
 ---
-## Vue d'ensemble
-La nuit du vendredi, les Banu al-Harith se réunirent dans leur camp et tinrent conseil. Ils convinrent d'envoyer vingt hommes de chacune de leurs branches pour former une embuscade d'un côté du village, et ils le firent.
 
-## Détail
-La nuit du vendredi, les Banu al-Harith se réunirent dans leur camp et tinrent conseil, et leur jugement s'arrêta sur l'envoi de vingt hommes de chacune de leurs branches pour former une embuscade d'un côté du village ; ils le firent. La fiche s'arrête ici, au bas de la page 369, où le récit se poursuit page 370 avec l'avertissement d'Aqil ibn Abdallah à Abu Ja'far, qui appartient au lot suivant.
+## Vue d'ensemble
+Vendredi soir, les Banu al-Harith se réunirent dans leur camp et consultèrent. Ils acceptèrent d'envoyer vingt hommes de chaque branche pour tendre une embuscade d'un côté du village, et ils le firent.
+
+## Détails
+Vendredi soir, les Banu al-Harith se sont rassemblés à leur camp et ont consulté, et leur décision fut d'envoyer vingt hommes de chaque branche pour tendre une embuscade d'un côté du village ; ils l'ont fait. La note se termine au bas de la page 369, où le récit continue à la page 370 avec un avertissement d'Aqil ibn Abdullah à Abu Ja'far, qui figure dans le paquet suivant.

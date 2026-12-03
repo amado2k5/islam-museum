@@ -2,14 +2,10 @@
 id: event/battle-of-maritsa-763
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-event-02
-  source: content/en/event/battle-of-maritsa-763.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/battle-of-maritsa-763.md}
 ---
 ## Résumé
-La bataille du fleuve Maritsa (Sırpsındığı), sous le règne de Murad Ier : al-Sallabi décrit une coalition de rois balkaniques, Serbes, Bulgares, Bosniaques et autres, rassemblant près de cent mille hommes sur le fleuve près d'Edirne, quand la petite force ottomane de Lala Şahin frappa le camp dans l'obscurité avant l'aube et l'anéantit, les soldats en fuite se noyant dans le fleuve {cite:dawlat-uthmaniyya-salabi p. 58-59}.
+La bataille de la rivière Maritsa (Sirmen) sous le règne du sultan Murad Ier. Al-Salabi mentionne que les rois des Balkans — Serbes, Bulgares, Bosniaques et autres — s'allièrent contre l'Empire ottoman et rassembla une grande armée d'environ cent mille combattants qui avancèrent jusqu'à la rivière Maritsa près d'Edirne. Le commandant ottoman Lailah Shahin les attaqua la nuit avant l'aube, alors que leur nombre était réduit, anéantissant complètement les chrétiens, dont beaucoup se noyèrent dans la rivière {cite:dawlat-uthmaniyya-salabi p. 58-59}.
 
-La victoire ouvrit les Balkans aux Ottomans ; le livre dit que sa nouvelle, parvenue au Caire, y fut accueillie par sept jours de réjouissances publiques {cite:dawlat-uthmaniyya-salabi p. 59}.
+Cette victoire ouvrit la route balkanique pour les Ottomans, et le livre mentionne que la nouvelle parvint au Caire, où les musulmans organisèrent une célébration de sept jours {cite:dawlat-uthmaniyya-salabi p. 59}.

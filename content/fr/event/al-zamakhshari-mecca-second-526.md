@@ -2,9 +2,9 @@
 id: event/al-zamakhshari-mecca-second-526
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/al-zamakhshari-mecca-second-526.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/al-zamakhshari-mecca-second-526.md}
 ---
 
-## Vue d'ensemble
-Environ une décennie plus tard, al-Zamakhshari partit de nouveau vers La Mecque, s’arrêtant pour un temps à Damas où il composa des élégies à la gloire des souverains Burides, Taj al-Muluk Tughtakin (décédé en 526/1131) et de son fils, Shams al-Mulk. Il arriva à La Mecque pour le pèlerinage en 526/1132 et y resta trois ans, étant de nouveau l’hôte d’honneur d’Ibn Wahhas, qui l’encouragea à rassembler ses poèmes dans un diwan et à composer son commentaire du Coran, intitulé al-Kashshaf {cite:encyclopaedia-of-islam-2 vol. 12 p. 918}.
+## Résumé
+Après environ dix ans à Jurjaniyya, Al-Zamakhshari retourna à La Mecque, séjournant quelque temps à Damas en louant les princes purificateurs Taj al-Muluk Tughtekin (mort en 526 H / 1131 AD) et son fils Shams al-Mulk. Il arriva ensuite à La Mecque pour le pèlerinage en 526 H / 1132 AD et y séjourna trois ans comme invité d'Ibn Wahas, qui l'encouragea à compiler son recueil de poésie et à rédiger le tafsir « Al-Kashaf » {cite:encyclopaedia-of-islam-2 vol. 12 p. 918}.

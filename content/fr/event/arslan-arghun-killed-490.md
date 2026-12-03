@@ -2,15 +2,11 @@
 id: event/arslan-arghun-killed-490
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-event-02
-  source: content/en/event/arslan-arghun-killed-490.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/arslan-arghun-killed-490.md}
 ---
 ## Résumé
-En 490 H, Arslan Arghun, fils du sultan Alp Arslan et maître de Merv, Balkh, Nishapur et Termez, fut tué par l'un de ses esclaves à Damghan {cite:shadharat-dhahab p. 394}.
+En 490 H, Arslan Argun, fils du sultan Alp Arslan et gouverneur de Merv, Balkh, Nashapur et Ramz, fut tué par l'un de ses esclaves à Damghan {cite:shadharat-dhahab p. 394}.
 
 ## Conséquences
-Barkiyaruq avait envoyé une armée sous les ordres de son frère Sanjar combattre leur oncle. Lorsque la nouvelle du meurtre leur parvint, Barkiyaruq prit Nishapur et Balkh sans combat, et la khutba fut prononcée en son nom à Samarcande. Sanjar reçut la charge du Khorasan. Muhammad ibn Anushtakin, affranchi de l'émir Mikail le Seldjoukide, fut placé à la tête du Khwarezm et reçut le titre de Khwarazmshah {cite:shadharat-dhahab p. 394-395}.
+Barkiyaruk envoya des troupes dirigées par son frère Sanjar pour combattre leur oncle. Lorsque la nouvelle de l'assassinat leur parvint, Barkiyarq captura Nishapur et Balkh sans résistance et lui prêcha à Samarcande. Sanjar fut laissé pour diriger le Khorasan. Muhammad ibn Anushtakin, le libérateur du prince Mikhaïl le Seldjoukide, fut nommé Khwarazm et reçut le titre de Khwarazmshah {cite:shadharat-dhahab p. 394-395}.

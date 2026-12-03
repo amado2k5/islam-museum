@@ -2,17 +2,13 @@
 id: event/bayat-yazid-ibn-al-walid-al-naqis
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-event-02
-  source: content/en/event/bayat-yazid-ibn-al-walid-al-naqis.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/bayat-yazid-ibn-al-walid-al-naqis.md}
 ---
 ## Vue d'ensemble
-Cette notice traite du serment d'allégeance à Yazid ibn al-Walid, connu sous le nom d'al-Naqis (le Déficient), en 126 H. {cite:tabari-tarikh-abu-al-fadl j.7 p.262}
+Cette entrée inclut un serment d'allégeance à Yazid ibn al-Walid, connu sous le nom d'Al-Naqs, datant de 126 H. {cite:tabari-tarikh-abu-al-fadl j.7 p.262}
 
-## Ce que disent les sources
-Al-Tabari, dans les événements de l'année, mentionne les troubles dans les affaires des Marwanides après le meurtre d'al-Walid ibn Yazid, et le désaccord des gens de Homs. Il rapporte que Marwan ibn Muhammad donna à Yazid ibn al-Walid le titre d'al-Naqis. {cite:tabari-tarikh-abu-al-fadl j.7 p.262}
+## Ce que dit la source
+Al-Tabari mentionna, dans les événements de cette année-là, les troubles dans les affaires de Marwamid après l'assassinat d'al-Walid ibn Yazid et les différends entre le peuple de Homs. Il est mentionné que Marwan ibn Muhammad donna le titre de « Naqs » à Yazid ibn al-Walid. {cite:tabari-tarikh-abu-al-fadl j.7 p.262}
 
-L'intitulé du serment est mentionné dans l'index d'al-Tabari, mais les détails de son déroulement ne figurent pas encore dans les données du musée, et le récit demande une source supplémentaire. {cite:tabari-tarikh-abu-al-fadl j.7 p.663}
+Le titre de la section est mentionné dans le catalogue d'al-Tabari, mais les détails de l'itinéraire n'ont pas encore été inclus dans les données du musée, et le rapport nécessite des sources supplémentaires. {cite:tabari-tarikh-abu-al-fadl j.7 p.663}

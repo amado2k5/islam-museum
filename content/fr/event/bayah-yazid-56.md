@@ -2,20 +2,16 @@
 id: event/bayah-yazid-56
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-event-02
-  source: content/en/event/bayah-yazid-56.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/bayah-yazid-56.md}
 ---
-## Vue d'ensemble
-En 56 H, [[person/muawiya-ibn-abi-sufyan|Mu'awiya ibn Abi Sufyan]] appela au serment d'allégeance à son fils [[person/yazid-ibn-muawiya|Yazid]] comme héritier présomptif, sur le conseil d'al-Mughira ibn Shu'ba. {cite:bakr-umayyad-state-1134715 p.146}
+## Résumé
+En l'an 56 H, il appela [[person/muawiya-ibn-abi-sufyan|Muawiyah ibn Abi Sufyan]] Pour prêter allégeance à son fils [[person/yazid-ibn-muawiya|Yazid]] au prince héritier, sous la direction d'Al-Mughira bin Shu'ba. {cite:bakr-umayyad-state-1134715 p.146}
 
-## L'objection de Ziyad
-Le livre dit que Ziyad ibn Abihi désapprouvait cela, en raison de ce qu'il savait de la légèreté de Yazid et de sa passion pour la chasse, et qu'il envoya dire à Mu'awiya d'y renoncer. L'affaire fut réglée après la mort de Ziyad. {cite:bakr-umayyad-state-1134715 p.146}
+## Objection forte
+Le livre mentionne que Ziyad ibn Abihi n'aimait pas cela car il connaissait le gibier de Yazid et son esprit de chasse, alors il envoya une lettre à Muawiya pour le persuader. Il régla ensuite l'affaire après la mort de Ziyad. {cite:bakr-umayyad-state-1134715 p.146}
 
-## Ceux qui refusèrent
-Sur le chemin de La Mecque à la Syrie, Mu'awiya convoqua ceux qui refusaient le serment : Abd al-Rahman ibn Abi Bakr, Abd Allah ibn Umar, Abd Allah ibn al-Zubayr, al-Husayn ibn Ali et Ibn Abbas. Abd al-Rahman fut le plus véhément dans son refus. Mu'awiya prononça un sermon à Médine alors qu'ils étaient sous la chaire, et les gens prêtèrent allégeance à Yazid sans manifester aucun désaccord. {cite:bakr-umayyad-state-1134715 p.147}
+## Yang s'abstient
+Lors de son voyage de La Mecque vers la Syrie, Muawiyah convoqua ceux qui refusaient de prétendre allégeance, à savoir Abd al-Rahman ibn Abi Bakr, Abdullah ibn Umar, Abdullah ibn al-Zubayr, Husayn ibn Ali et Ibn Abbas. Abd al-Rahman fut le plus féroce d'entre eux. Muawiyah prononça un sermon à Médine alors qu'ils étaient sous la chaire, et il prêta donc serment d'allégeance à Yazid sans contestation. {cite:bakr-umayyad-state-1134715 p.147}
 
-La date grégorienne n'a pas été convertie. Il existe un autre récit de l'événement, [[event/baya-wilayat-ahd-yazid|le serment à Yazid comme héritier présomptif]], qui diffère quant à l'année.
+La date grégorienne n'est pas modifiée. Il existe un autre témoignage de cet événement dans « La Promesse à Yazid en tant que prince héritier » ([[event/baya-wilayat-ahd-yazid|Serment de loyauté à Yazid]]) varie selon l'année.

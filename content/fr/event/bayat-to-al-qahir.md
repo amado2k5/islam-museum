@@ -2,18 +2,14 @@
 id: event/bayat-to-al-qahir
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-event-02
-  source: content/en/event/bayat-to-al-qahir.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/bayat-to-al-qahir.md}
 ---
 ## Vue d'ensemble
-En 320 H, Muhammad al-Qahir bi-Llah reçut le serment du califat le jeudi, deux nuits avant la fin de Shawwal. {cite:tabari-tarikh-abu-al-fadl j.11 p.154}
+En l'an 320 H, Muhammad al-Qahir Billah prêta serment de califat jeudi, deux nuits avant la fin de Shawwal. {cite:tabari-tarikh-abu-al-fadl j.11 p.154}
 
 ## Le récit d'al-Tabari
-Al-Qahir fut transféré de la maison d'Abd Allah ibn Tahir au palais du califat, reçut le serment et fut appelé al-Qahir bi-Llah. {cite:tabari-tarikh-abu-al-fadl j.11 p.154} {cite:tabari-tarikh-abu-al-fadl j.11 p.161}
+Al-Qahir fut transféré de la maison d'Abdallah ibn Tahir au palais du calife, où il fut investi et reçut le titre d'Al-Qahir Billah. {cite:tabari-tarikh-abu-al-fadl j.11 p.154} {cite:tabari-tarikh-abu-al-fadl j.11 p.161}
 
-## Le récit d'al-Suyuti
-Al-Suyuti dit qu'il reçut d'abord ce titre en 317 H, quand Munis et les émirs lui prêtèrent serment après la déposition d'al-Muqtadir. Il siégea le dimanche, mais al-Muqtadir fut rétabli le troisième jour. Il reçut le serment une seconde fois quand al-Muqtadir fut tué en 320 H, après qu'Ibn al-Muktafi eut refusé en disant que son oncle y avait plus de droit. {cite:tarikh-khulafa-minhaj-1434 p.591,597}
+## Le roman d'Al-Suyuti
+Al-Suyuti a déclaré qu'on lui avait accordé ce titre pour la première fois en 317 H, lorsque les Munis et l'émir l'ont partagé après la destitution d'al-Muqtadir. Il siégea dimanche, mais al-Muqtadir fut reconduit le troisième jour. Il prêta serment pour la deuxième fois lorsque al-Muqtadir fut tué en 320 H, après qu'Ibn al-Muqtafi eut refusé et affirmé que son oncle avait un droit supérieur au titre. {cite:tarikh-khulafa-minhaj-1434 p.591,597}

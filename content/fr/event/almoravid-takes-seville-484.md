@@ -2,18 +2,18 @@
 id: event/almoravid-takes-seville-484
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/almoravid-takes-seville-484.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/almoravid-takes-seville-484.md}
 ---
 ## Vue d'ensemble
-En 484 H, les Almoravides entrèrent à [[place/seville|Séville]]. [[person/al-mutamid-ibn-abbad|al-Mu'tamid ibn Abbad]] sortit à leur rencontre, au niveau de la cour du palais, et se rua à plusieurs reprises à leur charge, jusqu’à les repousser jusqu’à la rivière. C’est alors qu’il prit conscience que son règne touchait à sa fin. {cite:nafh-tib-maqqari p.216-218}
+En 484 H, les Almoravides entrèrent [[place/seville|Séville]]. [[person/al-mutamid-ibn-abbad|Al-Mu'tamid bin Abbad]] Il sortit à leur rencontre dans la cour du palais et les attaqua à plusieurs reprises, jusqu'à ce qu'ils soient repoussés dans la rivière. Il fut alors confirmé que son règne était terminé. {cite:nafh-tib-maqqari p.216-218}
 
-## La fin
-al-Maqqari rapporte qu’il quitta le palais pour être emmené en captivité. Il fut enchaîné et conduit à Aghmat, au Maghreb. Ainsi prit fin le règne des Banu Abbad à Séville, après soixante ans, depuis l’époque d’al-Mu'tadid Abbad ibn Isma'il. {cite:nafh-tib-maqqari p.216-218}
+## Fin
+Al-Maqri raconta qu'il fut emmené du palais à la prison. Il fut restreint et conduit à Aghmat au Maghreb. Ainsi, le règne de Banu Abbad à Séville prit fin, après environ soixante ans, depuis l'époque de l'agresseur Abbad ibn Ismail. {cite:nafh-tib-maqqari p.216-218}
 
-al-Maqqari décrit al-Mu'tamid comme le plus célèbre des rois des taifas en matière de poésie, de culture et de gouvernement. {cite:nafh-tib-maqqari p.216-218}
+Al-Maqri décrivit l'agresseur comme le roi le plus célèbre de la secte en poésie, en culture et en gouvernance. {cite:nafh-tib-maqqari p.216-218}
 
-Les données mentionnent [[person/yusuf-ibn-tashfin|Yusuf ibn Tashfin]] comme l’émir almoravide impliqué dans cet événement.
+Nom des données [[person/yusuf-ibn-tashfin|Yusuf bin Tashfin]] En tant que commandant almoravide lors de cet événement.
 
-## Remarque
-Cette date est déduite d’une seule source et nécessite une source supplémentaire pour être confirmée.
+## Notes
+La date est obtenue et ne dépend que d'une seule source. Cela nécessite des sources supplémentaires.

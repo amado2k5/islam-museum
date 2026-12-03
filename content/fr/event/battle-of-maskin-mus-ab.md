@@ -2,17 +2,13 @@
 id: event/battle-of-maskin-mus-ab
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-event-02
-  source: content/en/event/battle-of-maskin-mus-ab.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/battle-of-maskin-mus-ab.md}
 ---
 ## Vue d'ensemble
-Al-Khudari rapporte que lorsqu'Abd al-Malik ibn Marwan voulut l'Irak, Mus'ab ibn al-Zubayr se prépara et plaça Ibrahim ibn al-Ashtar à la tête de son avant-garde. Les deux armées se rencontrèrent à Maskin. {cite:khudari-umayyad-state p.301}
+Al-Khudari raconta que lorsque Abd al-Malik ibn Marwan voulait l'Irak, il prépara Mus'ab ibn al-Zubayr et plaça Ibrahim ibn al-Ashtar au front de sa ligne de front. Les deux armées se rencontrèrent à Miskin. {cite:khudari-umayyad-state p.301}
 
-## L'issue
-Beaucoup de gens d'Irak avaient correspondu avec Abd al-Malik. Lorsque la bataille eut lieu, les gens d'Irak furent mis en déroute, et Mus'ab resta avec quelques hommes fidèles jusqu'à être tué. Abd al-Malik entra dans Koufa. {cite:khudari-umayyad-state p.301}
+## Résultats
+De nombreux Irakiens échangèrent une correspondance avec Abd al-Malik. Lorsque la bataille eut lieu le peuple irakien, et Mus'ab resta avec quelques loyalistes jusqu'à sa mort. Abd al-Malik entra à Koufa. {cite:khudari-umayyad-state p.301}
 
-Le livre ne donne pas la date de la bataille, aussi aucune date n'est consignée ici. Elle demande une source supplémentaire.
+Le livre ne mentionne pas la date de la bataille, donc aucune date n'est enregistrée ici. Des sources supplémentaires sont nécessaires.

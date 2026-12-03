@@ -2,11 +2,11 @@
 id: event/aqsa-umayyad-completion
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/aqsa-umayyad-completion.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/aqsa-umayyad-completion.md}
 ---
-## Vue d'ensemble
-La mosquée omeyyade de [[place/jerusalem|Jérusalem]] s’élevait selon le modèle des grandes mosquées à colonnes ; elle fut construite de toutes pièces ou achevée sous le califat de [[person/al-walid-ibn-abd-al-malik|al-Walid ibn Abd al-Malik]] (86–96/705–715), après que [[person/abd-al-malik-ibn-marwan|Abd al-Malik]] eut bâti sur les fondations existantes. {cite:encyclopaedia-of-islam-2 vol. 6 p. 734} {cite:ahsan-al-taqasim p. 143-144}
+## Résumé
+Une mosquée se dresse [[place/jerusalem|Jérusalem]] Les Omeyyades imitèrent les grandes mosquées et les reconstruisirent ou les achevèrent durant le califat [[person/al-walid-ibn-abd-al-malik|Al-Walid bin Abd al-Malik]] (86–96 H / 705–715 AD), et il est [[person/abd-al-malik-ibn-marwan|Abd al-Malik]] Ce bâtiment a été construit sur la première fondation précédente. {cite:encyclopaedia-of-islam-2 vol. 6 p. 734} {cite:ahsan-al-taqasim p. 143-144}
 
-## Ce qui s’est passé
-La mosquée omeyyade était une construction à colonnes : de nombreuses allées perpendiculaires au mur de la qibla, une nef centrale plus large, située sur l’axe même du Dôme du Rocher, et une grande quantité de matériaux réutilisés provenant de structures antérieures. Selon les historiens de l’architecture, elle fut soit entièrement reconstruite, soit achevée sous le règne d’al-Walid I. {cite:encyclopaedia-of-islam-2 vol. 6 p. 734} Elle servait de mosquée principale à Jérusalem et constituait la partie couverte de l’ensemble du Haram, considéré comme la mosquée de la ville ; al-Muqaddasi, écrivant plusieurs siècles plus tard, affirme que certains la considéraient comme plus belle que la mosquée de Damas, jusqu’à ce que les tremblements de terre de l’époque abbasside ne l’endommagent. {cite:ahsan-al-taqasim p. 143-144}
+## Que s'est-il passé
+La mosquée omeyyade de Jérusalem est une mosquée avec colonnes : de nombreuses arcades perpendiculaires au mur de la qibla et une arcade centrale plus large que les autres sur l'axe du Dôme de la Pierre lui-même, et des pierres de l'ancien bâtiment y furent réutilisées. Les historiens de l'architecture mentionnent que cette mosquée fut construite de bas en haut ou achevée durant le califat d'Al-Walid Ier. {cite:encyclopaedia-of-islam-2 vol. 6 p. 734} Cette mosquée est la mosquée de la ville de Jérusalem et couvre tous les lieux saints considérés comme des mosquées urbaines. Al-Maqdisi l'a décrite plus tard, il y a des siècles, comme le meilleur bâtiment comparé à la mosquée de Damas, jusqu'à ce qu'elle soit frappée par un tremblement de terre durant l'ère abbasside. {cite:ahsan-al-taqasim p. 143-144}

@@ -2,10 +2,10 @@
 id: event/al-suli-chess-praised-before-al-radi
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/al-suli-chess-praised-before-al-radi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/al-suli-chess-praised-before-al-radi.md}
 ---
-## Vue d'ensemble
-Dans l’un de ses jardins, al-Radi demanda à ses compagnons s’ils avaient vu quelque chose de plus beau. Ils firent l’éloge du jardin, et il répondit que le talent d’al-Suli aux échecs était supérieur à ces fleurs et à tout ce qu’ils avaient décrit. {cite:muruj-al-dhahab p. 677}
+## Résumé
+Al-Radi a vu des jardins dans certains de ses jardins, alors il a demandé à ses amis s'ils avaient déjà vu quelque chose de mieux que ça. Ils l'ont loué, et il a dit que la partie d'échecs d'Al-Suli était meilleure que ces dés et tout ce qu'ils leur avaient raconté. {cite:muruj-al-dhahab p. 677}
 
-L’événement est lié au calife [[person/al-radi-billah|al-Radi]] et à [[person/al-suli|al-Suli]]. Le texte n’indique pas l’année ; le contexte est celui du règne d’al-Radi (322–329 H). {cite:muruj-al-dhahab p. 676}
+Cet événement est lié au successeur [[person/al-radi-billah|Al-Radi Billah]] Dan Balnadeem [[person/al-suli|Seul]]. Le texte ne mentionne pas l'année de l'incident, ni le califat d'al-Radi (322–329 H) {cite:muruj-al-dhahab p. 676}.

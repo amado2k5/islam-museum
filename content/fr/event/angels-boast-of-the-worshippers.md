@@ -2,15 +2,15 @@
 id: event/angels-boast-of-the-worshippers
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/angels-boast-of-the-worshippers.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/angels-boast-of-the-worshippers.md}
 ---
 
-## Le récit
-Ibn Majah rapporte, d’après une transmission considérée comme authentique, que le Prophète a dit : Dieu a dit : « Réjouissez-vous – votre Seigneur a ouvert une porte du paradis et se vante de vous auprès des anges, en disant : regardez Mes serviteurs qui ont accompli un devoir et qui attendent le prochain » {cite:sunan-ibn-majah} [[passage/ibnmajah-0801|Ibn Majah 801]].
+## L'histoire
+Ibn Majah racontait d'après le Prophète ressuscité, qui dit : Allah dit : Accepte l'humanité — Ton Seigneur ouvre les portes du Paradis et se vante de Toi aux anges, disant : Regarde Mon serviteur qui a accompli son devoir et attend un autre. {cite:sunan-ibn-majah} [[passage/ibnmajah-0801|Ibn Majah 801]].
 
-## La signification
-Dans ce hadith qudsi, Dieu se vante auprès des anges de Ses serviteurs qui prient – la prière atteint les anges les plus élevés et constitue un témoignage en faveur du serviteur {cite:sunan-ibn-majah}.
+## Signification
+Dans ce hadith, Allah se vante de ses serviteurs qui prient devant les anges — une prière qui atteint l'ange le plus élevé comme témoignage pour ce serviteur {cite:sunan-ibn-majah}.
 
 ## Notes
-Ce hadith qudsi est tiré des *Sunan* d’Ibn Majah ; le navigateur « Jinn & Devils » le présente dans la section consacrée aux anges {cite:sunan-ibn-majah}.
+Extrait du hadith Qudsi dans le livre Sunan Ibn Majah ; l'explorateur des djinns et d'Iblis le montre dans la section consacrée aux anges {cite:sunan-ibn-majah}.

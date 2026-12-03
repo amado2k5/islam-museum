@@ -2,12 +2,12 @@
 id: event/ali-ibn-muhammad-ibn-yahya-dies-in-rajab-327-ah-after-leaning-toward-the-akil
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/ali-ibn-muhammad-ibn-yahya-dies-in-rajab-327-ah-after-leaning-toward-the-akil.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/ali-ibn-muhammad-ibn-yahya-dies-in-rajab-327-ah-after-leaning-toward-the-akil.md}
 ---
 
 ## Vue d'ensemble
-Ali ibn Muhammad ibn Yahya ibn al-Husayn décède d’une maladie le mercredi, six nuits avant la fin du mois de Rajab 327 H. Il avait manifesté une certaine sympathie envers les Akil, au détriment de son cousin.
+Ali ibn Muhammad ibn Yahya ibn al-Husayn mourut de maladie mercredi, six nuits avant la fin de Rajab 327 H. Il montra peu de sympathie pour al-Aqil, qui influença son cousin.
 
-## Détail
-Le livre indique qu’Ali ibn Muhammad ibn Yahya ibn al-Husayn avait manifesté une certaine sympathie envers les Akil, au détriment de son cousin, avec l’intention de le trahir. Une maladie le frappa, et il décéda le mercredi, six nuits avant la fin du mois de Rajab de la même année. Le livre ne mentionne son cousin que par son lien de parenté.
+## Détails
+Le livre mentionne qu'Ali ibn Muhammad ibn Yahya ibn al-Husayn montra peu de sympathie pour al-Aqil en sacrifiant son cousin, avec l'intention de le trahir. Il tomba malade et mourut mercredi, six nuits avant la fin de Rajab la même année. Ce livre ne mentionne son cousin qu'à travers les prières de sa famille.

@@ -2,12 +2,12 @@
 id: event/al-khutut-al-arida
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/event/al-khutut-al-arida.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/al-khutut-al-arida.md}
 ---
 ## L'échange — ce que chaque partie a dit
-- **Al-Khatib (l'auteur)** : le Khutut est une exposition en apparence neutre des principes duodécimains tels qu'ils sont énoncés par les autorités modernes de l'école — la taqiyya, l'imamat, la position de l'école sur les Compagnons et sur la question de la corruption — citant chaque élément à sa source chiite puis l'annotant avec la position sunnite.
-- **Les documents chiites (tels que présentés dans le livre)** : textes des autorités modernes de l’école sur son unité doctrinale — positions sur le Coran, les Compagnons et la taqiyya — tels que publiés au milieu des débats sur le rapprochement.
-- **Annotation d'Al-Khatib** : la réponse sunnite ordonnée — la taqiyya est pour les sunnites une dispense de nécessité, non un principe de foi ; les Compagnons sont des transmetteurs intègres, non un sujet de dénigrement ; et la corruption textuelle est une allégation à laquelle répond le texte transmis du Coran.
-- **La contre-réponse chiite** : l’ouvrage a été accusé de sélection et de déformation des faits — les autorités chiites répliquant que le Khutut rassemble des déclarations sorties de leur contexte.
-- **La valeur** : un petit livret devenu le texte polémique sunnite le plus traduit sur la question — la position sunnite concise en réponse au rapprochement. {cite:mahajjah-al-murajaat-critique}
+- **Al-Khatib (Auteur)** : Ces lignes sont des présentations neutres des principes des Douze sectes tels que déterminés par les érudits contemporains — taqiyya, la prêtrise, l'attitude de la secte envers les Compagnons, et la distorsion — chaque élément est cité dans des sources chiites puis relié aux attitudes sunnites.
+- **Matériel chiite (tel que documenté dans le livre)** : Textes de figures modernes de l'école dans leur unité doctrinale — attitudes envers le Coran, les Compagnons et la taqiyya — publiés par des critiques dans le contexte des approches de réconciliation.
+- **Al-Khatib (Commentaire)** : Réponse sunnite organisée : Taqiyya selon la Sunna est une exception par nécessité, pas une religion fondamentale. Les Compagnons n'étaient que des transmetteurs, pas une petite matière, et la distorsion du texte est une affirmation rejetée par les couches de transmission du Coran.
+- **Réponse chiite** : Ce livre est accusé de sélection sélective et de mauvaise représentation, et les figures chiites répondent que les manuscrits recueillent des affirmations distinctes de leur contexte.
+- **Value** : Un petit livre qui sert de texte au débat sunnite plus large — représentant une brève position sunnite dans le dossier de réponse à l'approche. {cite:mahajjah-al-murajaat-critique}
