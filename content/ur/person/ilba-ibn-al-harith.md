@@ -2,16 +2,17 @@
 id: person/ilba-ibn-al-harith
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/ilba-ibn-al-harith.md}
 ---
 
-## خلاصہ
-علباء بن الحارث الاسدی الکاہلی، [[group/banu-asad-ibn-khuzayma|بنو اسد]] میں سے تھے، اور ان کی قوم نے جس دن امرؤ القیس کے والد حجر کے خلاف بغاوت کی، اس دن وہ ان کے سردار تھے۔ {cite:kamil-ibn-al-athir p.383-384}
+## جائزہ
+البا بن الحارث الاسدی الکہلی سے [[group/banu-asad-ibn-khuzayma|بنی اسد]]، جنہوں نے ان کی قیادت اس دن کی قیادت کی جب انہوں نے عمرالقیس کے والد حجار کے خلاف بغاوت کی۔ {cite:kamil-ibn-al-athir p.383-384}
 
-## حجر کے خلاف بغاوت
-ابن الاثیر ذکر کرتے ہیں کہ انہوں نے حجر پر حملہ کیا اور نیزہ مار کر اسے قتل کر دیا، اور حجر نے ان کے والد کو قتل کیا تھا۔ کہا گیا ہے کہ حجر قید ہوا تو علباء کے بھانجے نے اسی طرح اس پر حملہ کیا۔ {cite:kamil-ibn-al-athir p.383-384}
+## پتھر کے خلاف بغاوت
+ابن الاثیر روایت کرتا ہے کہ اس نے حجر پر حملہ کیا، اسے نیزے سے مارا اور قتل کر دیا کیونکہ ہجر نے اس کے والد کو مار دیا تھا۔ کہا جاتا ہے کہ حجر گرفتار ہو گیا اور البا کے بھتیجے نے بھی اسی طرح اس پر چھلانگ لگائی۔ {cite:kamil-ibn-al-athir p.383-384}
 
-## کوچ
-یہی وہ شخص تھے جنہوں نے بنی اسد کو مشورہ دیا کہ وہ بنو کنانہ کے پاس سے کوچ کریں اور انہیں خبر نہ ہونے دیں، جب امرؤ القیس بکر اور تغلب کے لشکر کے ساتھ اپنا انتقام لینے آئے۔ {cite:kamil-ibn-al-athir p.383-384}
+## روانگی
+وہی تھا جس نے بنو الاسد کو مشورہ دیا کہ وہ بنو کنانه سے دور رہے، بغیر اطلاع دیے جب عمرو القیس بکر کی فوج اور تغلیب کے ساتھ انتقام لینے آیا تھا۔ {cite:kamil-ibn-al-athir p.383-384}
 
-ڈیٹا میں واقعات کی تاریخ درج نہیں۔ اضافی ماخذ درکار ہے۔
+ڈیٹا واقعات کی تاریخ فراہم نہیں کرتا۔ آپ کو ایک اضافی ماخذ کی ضرورت ہے۔
