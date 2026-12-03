@@ -2,13 +2,14 @@
 id: person/salma-bint-hafsa
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/salma-bint-hafsa.md}
 ---
 ## Overview
-Salma bint Hafsa, widow of [[person/al-muthanna-ibn-haritha|al-Muthanna ibn Haritha al-Shaybani]]. Sa'd ibn Abi Waqqas married her after him {cite:muruj-al-dhahab p.610-612}.
+Salma bint Hafsa, janda [[person/al-muthanna-ibn-haritha|Al-Muthanna bin Haritha Al-Shaybani]]. Saad bin Abi Waqqas menikahinya setelah dia {cite:muruj-al-dhahab p.610-612}.
 
 ## Abu Mahjan
-On the night of al-Qadisiyya she released [[person/abu-mihjan-al-thaqafi|Abu Mahjan al-Thaqafi]] from his prison, on the condition that he would return his leg to the shackle. She lent him al-Balqa'. Then she told Sa'd her story, and he released him {cite:muruj-al-dhahab p.610-612}.
+Pada malam Al-Qadisiyyah, ia dibebaskan. [[person/abu-mihjan-al-thaqafi|Abu Mahjan al-Thakafi]] dari memenjarakannya, dengan syarat ia mengembalikan kakinya ke rantai. Balqa meminjamkannya. Lalu ia menceritakan kisahnya kepada Saad, dan ia dibebaskan {cite:muruj-al-dhahab p.610-612}.
 
-## Her dispute with Sa'd
-A dispute arose between her and Sa'd, which angered him, because she had mentioned al-Muthanna. She remained angry with him until she made peace with him on the morning after the night of al-Harir {cite:muruj-al-dhahab p.610-612}.
+## Perselisihan dengan Saad
+Terjadi perselisihan antara dia dan Saad, yang membuatnya marah karena dia menyebut pesan itu. Dia tetap marah padanya sampai dia berdamai dengannya pagi setelah Malam Sutra {cite:muruj-al-dhahab p.610-612}.

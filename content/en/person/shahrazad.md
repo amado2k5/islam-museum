@@ -2,12 +2,13 @@
 id: person/shahrazad
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/shahrazad.md}
 ---
 ## Overview
-Shahrazad, a slave-girl of royal descent, in the original of the tale of "Hazar Afsan" (A Thousand Tales), as Ibn al-Nadim reports. A king who used to kill his wife the next day married her. She began to talk to him and would leave the story unfinished at the end of the night, so he kept her alive for a thousand nights {cite:fihrist-ibn-al-nadim p.422-423}.
+Scheherazade, seorang pemuja keturunan kerajaan, seperti yang diceritakan oleh Ibn al-Nadim dalam cerita "Hazar Afsan" (Seribu Kisah). Dia menikah dengan seorang raja yang membunuh istrinya keesokan harinya. Dia mulai berbicara dengannya dan meninggalkan cerita itu tidak selesai di akhir malam, sehingga dia menjaga istrinya tetap hidup selama seribu malam {cite:fihrist-ibn-al-nadim p.422-423}.
 
-## The stratagem and the ending
-She bore him a son. She showed the boy to the king and told him of her stratagem, and he judged her wise and kept her alive. Dinarzad, the king's chamberlain, helped her {cite:fihrist-ibn-al-nadim p.422-423}.
+## Rencana dan Kesimpulan
+Dia melahirkan seorang putra. Dia menunjukkan anak itu kepada raja dan memberitahunya tentang rencananya, yang memerintah dengan bijak dan menjaga hidupnya. Dinarzad, pelayan raja, membantunya, {cite:fihrist-ibn-al-nadim p.422-423}.
 
-The entry needs an additional source.
+Pintu masuk membutuhkan sumber tambahan.

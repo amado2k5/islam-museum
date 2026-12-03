@@ -2,22 +2,23 @@
 id: person/sanusi-lamido-sanusi
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/sanusi-lamido-sanusi.md}
 ---
 
 # Sanusi Lamido Sanusi
 
-Sanusi Lamido Sanusi (born 31 July 1961 in Kano) is a Nigerian banker and economist of a Fulani ruling family, grandson of the Emir of Kano Muhammadu Sanusi I {cite:wikipedia-sanusi-lamido-sanusi-en}. He studied economics and law at Ahmadu Bello University and later took a master's and a graduate diploma in Sharia at the International University of Africa in Khartoum {cite:wikipedia-sanusi-lamido-sanusi-en}.
+Sanusi Lamido Sanusi (lahir 31 Juli 1961 di Kano) adalah seorang bankir dan ekonom Nigeria, dari keluarga penguasa Fulani, serta cucu dari Pangeran Kano, Mohammed Sanusi I {cite:wikipedia-sanusi-lamido-sanusi-en}. Ia belajar ekonomi dan hukum di Universitas Ahmadu Bello, kemudian meraih gelar master dan diploma Syariah dari International University of Africa di Khartoum {cite:wikipedia-sanusi-lamido-sanusi-en}.
 
-## From the central bank to the emirate
+## Dari Bank Sentral ke Emirat
 
-Sanusi began his banking career in 1985 and headed risk management at United Bank for Africa and then at First Bank of Nigeria {cite:wikipedia-sanusi-lamido-sanusi-en}. President Yar'Adua appointed him Governor of the Central Bank on 3 June 2009; he led a sweeping reform that uncovered some ten billion dollars in losses and rescued failing banks, earning international banker-of-the-year awards, before President Jonathan suspended him in February 2014 after he exposed unremitted oil revenues {cite:wikipedia-sanusi-lamido-sanusi-en}. On 8 June 2014 the Kano kingmakers installed him as emir under the regnal name Muhammadu Sanusi II, succeeding his grand-uncle Ado Bayero; the Kano state government deposed him on 9 March 2020 and exiled him to Nasarawa, and after years of exile and residence the state government reinstated him on 23 May 2024, with the legitimacy of his emirate still contested in court {cite:wikipedia-sanusi-lamido-sanusi-en}.
+Sanusi memulai karier perbankannya pada tahun 1985 dan memimpin manajemen risiko di United Bank of Africa, kemudian manajemen risiko di First Bank of Nigeria {cite:wikipedia-sanusi-lamido-sanusi-en}. Presiden Yar'Adua mengangkatnya sebagai gubernur bank sentral pada 3 Juni 2009, memimpin reformasi perbankan besar-besaran yang mengungkap kerugian sekitar sepuluh miliar dolar dan menyelamatkan bank-bank yang sedang berjuang. Majalah keuangan global menobatkannya sebagai Perbankan Tahun Ini; Presiden Jonathan memecatnya pada Februari 2014 setelah mengungkapkan dana minyak yang belum terselesaikan {cite:wikipedia-sanusi-lamido-sanusi-en}. Pada 8 Juni 2014, para pembuat raja di Kano mengangkatnya sebagai pangeran dengan nama Mohammed Sanusi II, menggantikan pamannya dari pihak ayah, Ado Bayero; pemerintah negara bagian Kano menggulingkannya pada 9 Maret 2020, mengasingkannya ke Nasrawa, dan ia tetap berada di pengasingan dan menetap hingga pemerintah negara bagian mengembalikannya sebagai pangeran pada 23 Mei 2024. Kredibilitas emiratnya masih diperdebatkan secara hukum {cite:wikipedia-sanusi-lamido-sanusi-en}.
 
-## Affiliation, as the sources attest it
+## Afiliasi menurut sumber
 
-The English article's text states personally that Sanusi "is the spiritual leader (khalifa) of the Tijanniyah Sufi order in Nigeria", bears the religious title Khalifa Sanusi II, and records that on 10 May 2021 he was appointed khalifa of the order — a position his grandfather had held — and turbaned in Senegal {cite:wikipedia-sanusi-lamido-sanusi-en}. The French article says that as emir he leads Nigeria's Sufi community gathered in the Tijaniyya branch {cite:wikipedia-sanusi-lamido-sanusi-fr}. This is stronger than descent or office alone — the khalifate was conferred on him personally by the order's leadership, four years after his deposition — yet no text used states his own initiation or discipleship in so many words, and the office reached him within his family's line. Under the museum's headship line the data record therefore leaves his affiliation unknown, flagged for the founder, with the Tijani reading preserved in full in the record's note; Wikidata records Islam only {cite:wikidata-sanusi-lamido-sanusi}.
+Artikel berbahasa Inggris menyatakan bahwa Sanusi adalah "pemimpin spiritual (khalifah) dari tarekat Tijani-Sufi di Nigeria," memegang gelar Khalifah Kedua Sanusi, dan diceritakan bahwa pada 10 Mei 2021, ia diangkat sebagai penerus ordo — posisi yang dipegang oleh kakeknya — dan Tube di Senegal {cite:wikipedia-sanusi-lamido-sanusi-en}. Artikel Prancis menyatakan bahwa sebagai pangeran, ia "memimpin komunitas Sufi Nigeria yang berkumpul di cabang Tijaniya." {cite:wikipedia-sanusi-lamido-sanusi-fr}. Ini lebih kuat daripada sekadar garis keturunan dan posisi: kekhalifahan secara pribadi diberikan kepadanya oleh pimpinan ordo empat tahun setelah ia digulingkan dari emirat; namun, tidak ada teks yang digunakan yang secara eksplisit menyatakan kesetiaannya sebagai murid atau penerimaannya terhadap mawar secara eksplisit, dan kekhalifahan datang kepadanya dalam garis keluarganya. Di garis Museum di Gerbang Presiden, doktrinnya tetap tidak diketahui, menjadi tonggak bagi pengambil keputusan, dan pembacaan Tijaniyya sepenuhnya tercatat dalam catatan catatan; dan satu-satunya nilai Wikidata adalah "Islam." {cite:wikidata-sanusi-lamido-sanusi}.
 
 ## Sources
 
-- The defined source entities cited above, recorded in `data/source/`.
-- Revisions of this article must be dated, and must name the source that changed each fact.
+- Entitas sumber yang disebutkan di atas, terdaftar di `data/source/`.
+- Setiap ulasan artikel ini bertanggal dan menyebutkan sumber yang mengubah setiap insiden.

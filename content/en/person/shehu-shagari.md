@@ -2,22 +2,23 @@
 id: person/shehu-shagari
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/shehu-shagari.md}
 ---
 
-# Shehu Shagari
+# Sheikho Shajari
 
-Shehu Usman Aliyu Shagari (25 February 1925 – 28 December 2018) was a Nigerian politician from the town of Shagari in Sokoto State. He worked briefly as a teacher before entering politics in 1951, was elected to the House of Representatives in 1954, and held a succession of federal cabinet posts between 1958 and 1975 {cite:wikipedia-shehu-shagari-en} {cite:wikidata-shehu-shagari}.
+Sheikho Osman Aliyu Shajari (25 Februari 1925 – 28 Desember 2018) adalah seorang politikus Nigeria dari kota Shagari di Negara Bagian Sekoto. Ia bekerja sebagai guru untuk waktu singkat sebelum terjun ke dunia politik pada tahun 1951, terpilih menjadi anggota Dewan Perwakilan pada tahun 1954, dan memegang posisi menteri federal secara berturut-turut antara tahun 1958 dan 1975 {cite:wikipedia-shehu-shagari-en} {cite:wikidata-shehu-shagari}.
 
-## President of the Second Republic
+## Presiden Republik Kedua
 
-When the military head of state Olusegun Obasanjo handed power to a civilian government in 1979, Shagari became Nigeria's first democratically elected president. He was re-elected in 1983, but his second term was cut short within months by the coup of 31 December 1983 {cite:wikipedia-shehu-shagari-en} {cite:wikipedia-shehu-shagari-ar}. He died in Abuja on 28 December 2018, aged 93 {cite:wikipedia-shehu-shagari-en} {cite:wikidata-shehu-shagari}.
+Ketika kepala militer Olusegun Obasanjo menyerahkan kekuasaan kepada pemerintahan sipil pada tahun 1979, Shagari menjadi presiden pertama Nigeria yang terpilih secara demokratis. Ia terpilih kembali pada tahun 1983, namun masa jabatan keduanya terputus beberapa bulan kemudian oleh kudeta 31 Desember 1983 {cite:wikipedia-shehu-shagari-en} {cite:wikipedia-shehu-shagari-ar}. Ia meninggal di Abuja pada 28 Desember 2018, pada usia 93 tahun {cite:wikipedia-shehu-shagari-en} {cite:wikidata-shehu-shagari}.
 
-## Affiliation, as the sources attest it
+## Afiliasi menurut sumber
 
-The word "Sunni" occurs in the English article's text exactly once, in the family framing that Shagari was "born ... to a Sunni Muslim Fulani family" — attached to his family, not to him {cite:wikipedia-shehu-shagari-en}. The English and Arabic articles file him in "Nigerian Sunni Muslims" categories, and Wikidata carries a single structured value of Sunni Islam {cite:wikipedia-shehu-shagari-ar} {cite:wikidata-shehu-shagari}. Family framing, category filings and one structured value are one framing family, not two independent attestations, so the record keeps his affiliation unknown, flagged for the founder's word, with the Sunni reading preserved in the record's note.
+Kata "Sunni" hanya muncul sekali dalam artikel bahasa Inggris, dalam konteks keluarga: karena "dia lahir" dari "keluarga Sunni Muslim Fulani" — yang melekat pada keluarganya, bukan pada dirinya {cite:wikipedia-shehu-shagari-en}. Artikel dalam bahasa Inggris dan Arab mengklasifikasikannya di bawah "Muslim Sunni Nigeria," dan Wikidata memegang satu nilai struktural: "Islam Sunni." {cite:wikipedia-shehu-shagari-ar} {cite:wikidata-shehu-shagari}. Kerangka keluarga, klasifikasi, dan nilai struktural adalah satu-satunya keluarga bingkai, bukan dua sertifikat independen; oleh karena itu, register menyimpan doktrinnya tidak diketahui, guru untuk pengambil keputusan, dan bacaan Sunni disimpan dalam catatan catatan.
 
 ## Sources
 
-- The defined source entities cited above, recorded in `data/source/`.
-- Revisions of this article must be dated, and must name the source that changed each fact.
+- Entitas sumber yang disebutkan di atas, terdaftar di `data/source/`.
+- Setiap ulasan artikel ini bertanggal dan menyebutkan sumber yang mengubah setiap insiden.

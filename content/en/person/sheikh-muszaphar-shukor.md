@@ -2,55 +2,56 @@
 id: person/sheikh-muszaphar-shukor
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/sheikh-muszaphar-shukor.md}
 ---
-## Summary
-Sheikh Muszaphar Shukor Al Masrie bin Sheikh Mustapha (born 27 July 1972 in Kuala Lumpur) is a Malaysian physician and the first Malaysian to fly in space; in October 2007 he flew under the Angkasawan programme to the International Space Station, where he ran scientific experiments and fasted the last days of Ramadan and celebrated Eid al-Fitr aboard the station. {cite:wikipedia-sheikh-muszaphar-shukor-en} {cite:wikipedia-sheikh-muszaphar-shukor-ms}
+## Ringkasan
+Sheikh Muzaffar Shakur Al-Masri bin Sheikh Mustafa (lahir 27 Juli 1972 di Kuala Lumpur) adalah seorang dokter Malaysia dan orang Malaysia pertama yang terbang ke luar angkasa; ia terbang pada Oktober 2007 sebagai bagian dari program Angkasawan ke Stasiun Luar Angkasa Internasional, melakukan eksperimen ilmiah, berpuasa di akhir Ramadan, dan merayakan Idul Fitri di atas stasiun tersebut. {cite:wikipedia-sheikh-muszaphar-shukor-en} {cite:wikipedia-sheikh-muszaphar-shukor-ms}
 
-His flight was accompanied by the first comprehensive guidebook for performing Islamic rites in space, the 18-page "Guidelines for Performing Islamic Rites (Ibadah) at the International Space Station", drawn up by Malaysia's National Fatwa Council. {cite:wikipedia-sheikh-muszaphar-shukor-en}
+Perjalanannya terkait dengan panduan komprehensif pertama untuk melaksanakan ibadah Islam di luar angkasa, yang diterbitkan oleh Dewan Fatwa Nasional Malaysia dalam delapan belas halaman berjudul "Pedoman untuk Melakukan Ibadah di Stasiun Luar Angkasa Internasional." {cite:wikipedia-sheikh-muszaphar-shukor-en}
 
-## Early life and education
-Muszaphar was born in Kuala Lumpur to Malay parents of distant Egyptian roots — his father, Sheikh Mustapha bin Abdul Shukor, was a businessman, and his mother is Zuraidah Sheikh Ahmad — and, according to the Malay article, he is the third of five brothers. {cite:wikipedia-sheikh-muszaphar-shukor-en} {cite:wikipedia-sheikh-muszaphar-shukor-ms}
+## Kehidupan Awal dan Pendidikan
+Muzaffar lahir di Kuala Lumpur dari orang tua Malaysia yang berasal dari Mesir jauh: ayahnya, Sheikh Mustafa bin Abdul Shakour, adalah seorang pengusaha, dan ibunya, Zuraida Sheikh Ahmed. Ia adalah putra ketiga dari lima bersaudara, semuanya laki-laki, menurut artikel Melayu tersebut. {cite:wikipedia-sheikh-muszaphar-shukor-en} {cite:wikipedia-sheikh-muszaphar-shukor-ms}
 
-He attended high school at the MARA Junior Science College in Muar, Johor, then earned his Bachelor of Medicine and Surgery from Kasturba Medical College in Manipal, India, an affiliated college of Manipal University. {cite:wikipedia-sheikh-muszaphar-shukor-en} {cite:wikipedia-sheikh-muszaphar-shukor-ms}
+Ia menyelesaikan pendidikan menengahnya di Mara College of Preparatory Science di Muwar, Johor, kemudian meraih gelar Sarjana Kedokteran dan Sarjana Bedah dari Kasturba Medical College di Manipal, India, yang berafiliasi dengan Universitas Manipal. {cite:wikipedia-sheikh-muszaphar-shukor-en} {cite:wikipedia-sheikh-muszaphar-shukor-ms}
 
-## Medical career
-Muszaphar worked as an orthopaedic medical officer: at Hospital Seremban in 1998, at Kuala Lumpur General Hospital in 1999, and on staff at Hospital Selayang from 2000 through 2001, as well as at Universiti Kebangsaan Malaysia, and he also worked as a part-time model. {cite:wikipedia-sheikh-muszaphar-shukor-en}
+## Karier Medisnya
+Muzaffar bekerja sebagai petugas medis di bidang bedah ortopedi: di Rumah Sakit Seremban pada tahun 1998, kemudian di Rumah Sakit Umum Kuala Lumpur pada tahun 1999, kemudian di Rumah Sakit Selayang dari tahun 2000 hingga 2001, dan juga bekerja di Universitas Nasional Malaysia, bekerja paruh waktu sebagai model. {cite:wikipedia-sheikh-muszaphar-shukor-en}
 
-The English article states that he never completed his orthopaedic specialisation, while the Malay article describes him as an orthopaedic surgeon; the museum presents both descriptions attributed to their sources without settling between them. {cite:wikipedia-sheikh-muszaphar-shukor-en} {cite:wikipedia-sheikh-muszaphar-shukor-ms}
+Artikel berbahasa Inggris menyebutkan bahwa ia tidak menyelesaikan spesialisasi bedah ortopedi, sementara artikel Melayu menggambarkannya sebagai ahli bedah ortopedi; museum menampilkan kedua deskripsi yang dikaitkan dengan mereka tanpa bukti pasti. {cite:wikipedia-sheikh-muszaphar-shukor-en} {cite:wikipedia-sheikh-muszaphar-shukor-ms}
 
-## The Angkasawan programme
-The Malaysian Angkasawan programme arose after Russia agreed to transport one Malaysian to the International Space Station as part of Malaysia's purchase of eighteen Russian Sukhoi Su-30MKM fighter jets, and 11,275 candidates registered for the programme according to the Malay article. {cite:wikipedia-sheikh-muszaphar-shukor-en} {cite:wikipedia-sheikh-muszaphar-shukor-ms}
+## Angkasawan Program
+Program Angkasawan Malaysia didirikan setelah Rusia menyetujui pemindahan seorang warga Malaysia ke Stasiun Luar Angkasa Internasional sebagai bagian dari pembelian delapan belas jet tempur Rusia Sukhoi Su-30MKM oleh Malaysia, dan menurut artikel Melayu, 11.275 kandidat mengajukan diri ke program tersebut. {cite:wikipedia-sheikh-muszaphar-shukor-en} {cite:wikipedia-sheikh-muszaphar-shukor-ms}
 
-Muszaphar was selected with three other finalists at the beginning of 2006; after initial training at Star City in Russia, he and Faiz Khaleed were chosen for an eighteen-month training programme in Russia, at the end of which Muszaphar was chosen as the prime crew member and Faiz Khaleed served as his back-up, the choice being announced in September 2007. {cite:wikipedia-sheikh-muszaphar-shukor-en} {cite:wikipedia-sheikh-muszaphar-shukor-ms}
+Muzafar terpilih bersama tiga peserta kualifikasi lainnya pada awal 2006. Setelah pelatihan awal di Kota Bintang di Rusia, ia terpilih bersama Faiz Khaled untuk program pelatihan selama delapan belas bulan di Rusia. Ia kemudian dipilih sebagai staf utama, dan Faiz Khaled tetap menjadi cadangan. Pemilihannya diumumkan pada September 2007. {cite:wikipedia-sheikh-muszaphar-shukor-en} {cite:wikipedia-sheikh-muszaphar-shukor-ms}
 
-At a NASA news conference with the Expedition 16 crew on 23 July 2007 he said he hoped to take various live cell cultures to study during his flight. {cite:wikipedia-sheikh-muszaphar-shukor-en}
+Ia mengatakan dalam konferensi pers NASA bersama kru Ekspedisi 16 pada Juli 2007 bahwa ia berharap dapat membawa berbagai kultur sel hidup untuk dipelajari selama misinya. {cite:wikipedia-sheikh-muszaphar-shukor-en}
 
-## His spaceflight
-Muszaphar launched aboard Soyuz TMA-11 on 10 October 2007 with Yuri Malenchenko and Peggy Whitson of the Expedition 16 crew to the International Space Station, flying as a guest of the Russian government under the Angkasawan programme. {cite:wikipedia-sheikh-muszaphar-shukor-en}
+## Perjalanan Luar Angkasanya
+Muzaffar diluncurkan dengan Soyuz TMA-11 pada 10 Oktober 2007, dengan Yuri Malenchenko dan Peggy Whitson dari kru Ekspedisi 16 ke Stasiun Luar Angkasa Internasional, sebagai tamu pemerintah Rusia sebagai bagian dari program Angkasawan. {cite:wikipedia-sheikh-muszaphar-shukor-en}
 
-Aboard the station he performed experiments relating to the characteristics and growth of liver cancer and leukaemia cells, and the crystallisation of various proteins and microbes in space. {cite:wikipedia-sheikh-muszaphar-shukor-en}
+Di atas stasiun, ia melakukan eksperimen tentang sifat dan pertumbuhan sel hati dan leukemia, serta tentang kristalisasi protein dan berbagai mikroba di luar angkasa. {cite:wikipedia-sheikh-muszaphar-shukor-en}
 
-He returned aboard Soyuz TMA-10 with Expedition 15 crew members Fyodor Yurchikhin and Oleg Kotov; the spacecraft undocked on 21 October 2007 and its re-entry became a ballistic trajectory — a commission of inquiry determined it was caused by damage to a cable in the spacecraft's control panel — landing west of Arkalyk, Kazakhstan, about 340 kilometres from the intended site; his flight lasted 10 days, 20 hours and 14 minutes. {cite:wikipedia-sheikh-muszaphar-shukor-en}
+Ia kembali dengan Soyuz TMA-10 bersama anggota misi 15 Fyodor Yurchikhin dan Oleg Kutov. Wahana tersebut terpisah dari stasiun pada 21 Oktober 2007, dan kembali ke lintasan balistik akibat kerusakan kabel pada panel kontrol wahana. Pesawat mendarat di barat Arkalyk di Kazakhstan, sekitar 340 kilometer dari lokasi pendaratan yang direncanakan; perjalanannya berlangsung sepuluh hari, dua puluh jam, dan empat belas menit. {cite:wikipedia-sheikh-muszaphar-shukor-en}
 
-## Religion in space
-Muszaphar's time in space coincided with the last part of Ramadan, and because he is a Muslim the National Fatwa Council of Malaysia drew up the first comprehensive guidebook for Muslims in space, addressing how to pray in a low-gravity environment, how to locate Mecca from the station, how to determine prayer times, and fasting in an orbit with a day/night cycle every ninety minutes. {cite:wikipedia-sheikh-muszaphar-shukor-en}
+## Agama di Luar Angkasa
+Perjalanan Muzaffar bertepatan dengan akhir bulan Ramadan, dan karena ia seorang Muslim, Dewan Fatwa Nasional Malaysia mengeluarkan panduan komprehensif pertama untuk Muslim di luar angkasa, membahas cara salat di lingkungan gravitasi rendah, menentukan arah Mekah dari stasiun, waktu shalat, dan masalah puasa di orbit di mana siklus siang dan malam berulang setiap sembilan puluh menit. {cite:wikipedia-sheikh-muszaphar-shukor-en}
 
-The Malay article records a Malaysian Islamic development department (JAKIM) official's statement that fasting while travelling is not obligatory, so Muszaphar was free to fast or not, and that if he fasted, the fast would follow Baikonur local time, where the capsule was launched; the Malay article calls him the first Muslim to fast and to celebrate Eid al-Fitr in space. {cite:wikipedia-sheikh-muszaphar-shukor-ms}
+Artikel Melayu tersebut menyebutkan pernyataan seorang pejabat dari Dinas Pembangunan Islam Malaysia (JACIM) bahwa puasa saat bepergian bukanlah kewajiban, sehingga Muzaffar diberi pilihan, dan jika ia berpuasa, kapsul diluncurkan di waktu lokal Baikonur; artikel Melayu menyebutnya sebagai Muslim pertama yang berpuasa dan merayakan Idul Fitri di luar angkasa. {cite:wikipedia-sheikh-muszaphar-shukor-ms}
 
-He celebrated Eid al-Fitr aboard the station and shared satay and cookies with the rest of the crew on 13 October 2007 to mark the end of Ramadan. {cite:wikipedia-sheikh-muszaphar-shukor-en}
+Muzafar merayakan Idul Fitri di atas stasiun tersebut, dan krunya berbagi sate dan biskuit pada 13 Oktober 2007, bertepatan dengan akhir Ramadan. {cite:wikipedia-sheikh-muszaphar-shukor-en}
 
-## Positions and criticism
-This section should be read as a presentation of positions reported by the sources, not as the museum's verdict on them.
+## Posisi dan Kritik
+Bagian ini harus dibaca sebagai penyajian posisi yang dikutip dari sumber, bukan sebagai penilaian dari museum.
 
-His title was debated: flying as a guest of the Russian government, Russian Federal Space Agency and NASA documents referred to him as a spaceflight participant, while the Russian ambassador to Malaysia, Alexander Karchava, stated that he was a "fully-fledged cosmonaut", and the retired NASA astronaut Robert Gibson told the Malaysian Star that he was fully qualified as an astronaut, should be called one, and that he regarded him as a peer; the Malay article notes that NASA never officially recognised him as an astronaut. {cite:wikipedia-sheikh-muszaphar-shukor-en} {cite:wikipedia-sheikh-muszaphar-shukor-ms}
+Ada perdebatan mengenai namanya: ia terbang sebagai tamu ke pemerintah Rusia, dan dokumen dari Badan Antariksa Federal Rusia serta NASA melabelinya sebagai "peserta misi luar angkasa," sementara duta besar Rusia untuk Malaysia, Alexander Kartchava, menyebutnya sebagai "astronot lengkap." Astronot NASA yang sudah pensiun, Robert Gibson, mengatakan kepada majalah The Star di Malaysia bahwa ia sepenuhnya memenuhi syarat sebagai astronot dan seharusnya disebut demikian, menganggapnya sebagai rekan; artikel Melayu tersebut menunjukkan bahwa NASA tidak pernah secara resmi mengakuinya sebagai astronot. {cite:wikipedia-sheikh-muszaphar-shukor-en} {cite:wikipedia-sheikh-muszaphar-shukor-ms}
 
-## Honours
-In 2008 Muszaphar was made a Knight Companion of the Order of Loyalty to Negeri Sembilan (DSNS), carrying the title Dato', and the organising committee of the 2008 ASEAN University Games chose an astronaut mascot named "A1 Angkasawan" in honour of his being the first Malaysian sent into space. {cite:wikipedia-sheikh-muszaphar-shukor-en}
+## Penghargaan
+Pada tahun 2008, Muzafar dianugerahi Loyalty Medal kepada Negara Bagian Nigeri Sembilan dengan pangkat Companion Knight (DSNS) dan gelar "Dato" sebagai penghormatan sebagai orang Malaysia pertama yang dikirim ke luar angkasa. Panitia penyelenggara ASEAN Universities Games 2008 memilih seorang astronot sebagai maskot untuk Games tersebut dan menamainya "A1 Angkasawan" untuk menghormatinya. {cite:wikipedia-sheikh-muszaphar-shukor-en}
 
 ## Personal life
-According to the Malay article, Muszaphar married Dr Halina Mohd Yunos, an anaesthetist at Hospital Selayang, on 10 October 2010 in Seremban. {cite:wikipedia-sheikh-muszaphar-shukor-ms}
+Menurut artikel bahasa Melayu, Muzaffar menikah dengan Dr. Halina Mohamed Yunus, seorang ahli anestesi di Rumah Sakit Selayang, pada 10 Oktober 2010 di Seremban. {cite:wikipedia-sheikh-muszaphar-shukor-ms}
 
-## References
-- The defined sources cited above, registered in `data/source/`.
-- Later translations and edits of this article require periodic review with clear update dates.
+## Referensi
+- Sumber-sumber yang disebutkan di atas, yang tercatat dalam `data/source/`.
+- Terjemahan dan penyuntingan selanjutnya dari artikel memerlukan tinjauan berkala dengan tanggal pembaruan yang jelas.

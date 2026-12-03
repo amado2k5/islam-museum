@@ -2,28 +2,29 @@
 id: person/serafeddin-magmumi
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/serafeddin-magmumi.md}
 ---
 
-# Şerafeddin Mağmumi
+# Sharafeddine Maghmoumi
 
-Şerafeddin Mağmumi (1860–1931, dates debated) was an Ottoman physician and writer named by the articles among the founders of the Committee of Union and Progress, known chiefly for the travel memoirs of his exile years. {cite:wikipedia-serafeddin-magmumi-en} {cite:wikipedia-serafeddin-magmumi-tr}
+Sharafeddine Maghmoumi (1860–1931, kedua tanggal diperdebatkan) adalah seorang dokter dan penulis Ottoman yang disebut dalam kedua artikel tersebut sebagai salah satu pendiri Union and Progress Association, dan ia menjadi terkenal karena memoar perjalanannya selama masa pengasingannya. {cite:wikipedia-serafeddin-magmumi-en} {cite:wikipedia-serafeddin-magmumi-tr}
 
-## Life
+## Kehidupannya
 
-The two articles on him are short stubs resting on the same references, and both give his birth at Istanbul in 1860 and his death in 1931; the Biyografya profile behind them, drawn from İhsan Işık's encyclopedia of Turkish authors, adds that he settled in Cairo and died there, and the edition of his own memoir records that he served as a physician to King Farouk of Egypt. He fled the Hamidian regime to Paris, like other Unionist exiles of his circle, before making Cairo his home. {cite:wikipedia-serafeddin-magmumi-en} {cite:wikipedia-serafeddin-magmumi-tr}
+Kedua artikel tentang dirinya singkat dan menggunakan referensi yang sama, keduanya menyebutkan kelahirannya di Istanbul pada tahun 1860 dan kematiannya pada tahun 1931; berkas "Biografi" yang menjadi dasarnya, diambil dari Ihsan Eşık Encyclopedia of Turkish Books, menambahkan bahwa ia menetap di Kairo dan meninggal di sana, dan edisi memoarnya menyebutkan bahwa ia bekerja sebagai dokter untuk Raja Farouk, Raja Mesir. Ia melarikan diri dari rezim Abdul Hamid II ke Paris, seperti para pengasing lain dalam lingkaran faksinya, sebelum menjadikan Kairo sebagai rumahnya. {cite:wikipedia-serafeddin-magmumi-en} {cite:wikipedia-serafeddin-magmumi-tr}
 
-## The date conflict
+## Perselisihan antara kedua tanggal tersebut
 
-A second tradition gives different years: the BnF authority record, carried by Wikidata with day precision, records his birth on 9 November 1869 and his death on 20 July 1927, at the same two places, Istanbul and Cairo. The museum follows the articles' 1860–1931 and records both dates as debated, with the alternative preserved in the data record. {cite:wikidata-serafeddin-magmumi}
+Ada catatan kedua dengan tahun yang berbeda: catatan Otoritas Perpustakaan Nasional Prancis, yang Wikidata simpan tepat hingga hari ini, mencatat kelahirannya pada 9 November 1869, dan kematiannya pada 20 Juli 1927, di tempat yang sama, Istanbul dan Kairo. Museum mengikuti narasi kedua artikel tersebut (1860–1931) dan mencatat kedua tanggal tersebut sebagai yang diperdebatkan, dengan alternatif disimpan dalam buku data. {cite:wikidata-serafeddin-magmumi}
 
-## Works
+## Karya-karyanya
 
-His writings are travel and observation: memoirs of journeys in Anatolia in 1898–99, a Syrian journey of 1896, travels in Europe, and a guide to Paris, alongside research works on plague and on Ramadan, collected studies, poems and translations that the articles list. His memoir was republished in Cahit Kayra's edition as *The Memoirs of an Ottoman Doctor*. {cite:wikipedia-serafeddin-magmumi-en} {cite:wikipedia-serafeddin-magmumi-tr}
+Tulisan-tulisannya meliputi perjalanan dan pengamatan: memoar perjalanan di Anatolia pada tahun 1898–1899, perjalanan ke Suriah pada tahun 1896, perjalanan ke Eropa, panduan ke Paris, serta penelitian tentang wabah dan Ramadan, serta studi tentang koleksi, puisi, dan terjemahan yang dinarasikan oleh kedua artikel tersebut. Memoarnya diterbitkan ulang dengan suntingan kritis oleh Jahid Qayra berjudul "Memoar Seorang Dokter Ottoman." {cite:wikipedia-serafeddin-magmumi-en} {cite:wikipedia-serafeddin-magmumi-tr}
 
-## Affiliation
+## Memiliki
 
-No source records any affiliation for him. The English and Turkish articles say nothing of a religion or a school in text or infobox, and Wikidata carries no religion value for his item, so this record states none. {cite:wikipedia-serafeddin-magmumi-en} {cite:wikipedia-serafeddin-magmumi-tr} {cite:wikidata-serafeddin-magmumi}
+Tidak ada sumber yang membuktikan afiliasi apapun. Artikel dalam bahasa Inggris dan Turki tidak menyebutkan agama atau doktrin dalam teks atau kotak info, dan Wikidata tidak memiliki nilai religius untuk elemennya, sehingga catatan ini tidak membuktikan apa pun. {cite:wikipedia-serafeddin-magmumi-en} {cite:wikipedia-serafeddin-magmumi-tr} {cite:wikidata-serafeddin-magmumi}
 
 ## Sources
 

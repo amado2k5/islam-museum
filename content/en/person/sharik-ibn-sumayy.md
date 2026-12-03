@@ -1,12 +1,12 @@
 ---
 id: person/sharik-ibn-sumayy
 lang: en
-source_lang: fr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/person/sharik-ibn-sumayy.md}
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/sharik-ibn-sumayy.md}
 ---
 ## Overview
-Sharik ibn Sumayy was one of the [[person/amr-ibn-al-as|men of Amr ibn al-As]] during the conquest of Egypt. Ibn Abd al-Hakam reports from Yazid ibn Abi Habib that Amr sent him in pursuit of the Romans and captured and routed them at the mound called Kom Sharik. {cite:futuh-misr-amir-1999 p. 108}
+Bin Samawi berpartisipasi di antara [[person/amr-ibn-al-as|Orang-orang Amr ibn al-As]] Selama penaklukan Mesir. Ibn Abd al-Hakam menyebutkan dari Yazid ibn Abi Habib bahwa Amr mengirimnya untuk mengejar Romawi, menangkap mereka, dan mengalahkan mereka di bukit yang disebut Kum Shirk. {cite:futuh-misr-amir-1999 p. 108}
 
-## On the mound
-Another report reports that he led Amr's vanguard; the Romans met him at Tarnut and pushed him onto the hill, where he resisted surrounded and sent Malik ibn Na'ima al-Sadafi on his chestnut horse toward Amr, who mounted and the Romans withdrew. {cite:futuh-misr-amir-1999 p. 108} See [[event/battle-of-kom-sharik|the battle of Kom Sharik]].
+## Di atas bukit
+Laporan lain menyatakan bahwa ia memimpin barisan depan Amr; Romawi menyambutnya di Tarnut dan mendorongnya ke bukit, di mana ia bertahan dan mengirim Malik ibn Ni'mah al-Sadafi dengan kuda kastanyenya menuju Amr, yang menungganginya, tetapi Romawi mundur. {cite:futuh-misr-amir-1999 p. 108} lihat [[event/battle-of-kom-sharik|Pertempuran Kom Sharq]].

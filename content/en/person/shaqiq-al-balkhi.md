@@ -2,10 +2,11 @@
 id: person/shaqiq-al-balkhi
 lang: en
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/shaqiq-al-balkhi.md}
 ---
-## Summary
-Abu 'Ali Shaqiq ibn Ibrahim al-Balkhi, among the shaykhs of Khurasan, had a tongue in tawakkul and spoke well on it. He was the master of Ibrahim ibn Adham, who took the Path from him. He went to the land of the Turks for trade while still young; a scholar of the idol-worshippers rebuked him by way of argument over sustenance, and that became the cause of his renunciation — he gave away all he owned and sought knowledge. {cite:wafayat-ayan}
+## Ringkasan
+Abu Ali adalah saudara dari ibn Ibrahim al-Balkhi, salah satu sheikh Khursan, yang berbicara tentang ketergantungan pada Tuhan dan berbicara baik tentangnya. Dia adalah tuan Ibrahim ibn Adham, dari siapa dia mengambil jalan tersebut. Dia pergi ke tanah Turki sebagai pedagang saat masih muda; ayahnya adalah seorang ulama penyembahan berhala dengan dalih penghidupan, yang menjadi alasan dia meninggalkannya—dia melepaskan segala miliknya dan mencari ilmu. {cite:wafayat-ayan}
 
 ## From Omar Abdelkafy's programme Wa Nafsin wa ma Sawwaha
-Omar Abdelkafy relates that Shaqiq's pupil Hatim al-Asamm visited his house for thirty years, and that while Shaqiq was making ablution his wife told him 'your blind friend' was at the door; coming out, he told Hatim that his wife thought he was blind, so lowered did he keep his gaze (needs_source: the story is the Sheikh's narration). {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep17 00:03:00} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep17 00:03:30}
+Omar Abdelkafi menceritakan bahwa murid seorang saudara, Hatim Al-Asam, mengunjungi rumahnya selama tiga puluh tahun, dan selama kunjungan saudaranya, istrinya berkata kepadanya 'temanmu yang buta' di pintu; dan ketika dia pergi, dia mengatakan kepada Hatim bahwa istrinya mengira dia buta, jadi dia terus menatapnya (needs_source: the story is the Sheikh's narration). {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep17 00:03:00} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep17 00:03:30}

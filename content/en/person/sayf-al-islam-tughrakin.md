@@ -2,12 +2,13 @@
 id: person/sayf-al-islam-tughrakin
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/sayf-al-islam-tughrakin.md}
 ---
 ## Overview
-Sayf al-Islam Tughtakin, brother of [[person/salah-al-din-yusuf-ibn-ayyub|Salah al-Din]]. Salah al-Din sent him to Yemen in the year 578 AH and placed its affairs in his hands, because they had fallen into disorder {cite:kamil-ibn-al-athir p. 111-112}.
+Saif al-Islam Taghtakin, saudara [[person/salah-al-din-yusuf-ibn-ayyub|Salah al-Din]]. Salah al-Din mengirimnya ke Yaman pada tahun 578 H dan menyerahkan urusannya kepadanya karena telah kacau {cite:kamil-ibn-al-athir p. 111-112}.
 
-## In Yemen
-Hattan ibn Munqidh had gained strength against Izz al-Din Uthman al-Zanjabili, who held Aden. When Sayf al-Islam reached Zabid, Hattan fortified himself in some of the castles. Sayf al-Islam kept giving him safe conduct and sending him gifts, until Hattan came down to him {cite:kamil-ibn-al-athir p. 111-112}.
+## Di Yaman
+Hattan ibn Munqidh telah meningkatkan kekuatannya melawan Izz al-Din Uthman al-Zanjabili, yang menguasai Aden. Ketika Saif al-Islam tiba di Zabid, Hattan memperkuat dirinya di beberapa benteng. Saif al-Islam terus memberinya jalan aman dan mengirimkan hadiah sampai Hattan tinggal di sana {cite:kamil-ibn-al-athir p. 111-112}.
 
-He then arrested Hattan when he wanted to depart with his property and family, recovered all his wealth, and imprisoned him in one of the castles. The report says that he killed him {cite:kamil-ibn-al-athir p. 111-112}.
+Ia kemudian ditangkap ketika ingin pergi bersama barang-barang dan keluarganya, mendapatkan kembali semua hartanya, dan memenjarakannya di salah satu kastil. Laporan tersebut menyebutkan ia membunuhnya {cite:kamil-ibn-al-athir p. 111-112}.
