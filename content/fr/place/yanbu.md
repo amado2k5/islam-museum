@@ -2,13 +2,13 @@
 id: place/yanbu
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/place/yanbu.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/place/yanbu.md}
 ---
 ## Vue d'ensemble
-Yanbu est un port situé sur la côte du Hedjaz, en mer Rouge, et c'était le port de [[place/medina|Médine]] depuis l'Antiquité. {cite:geonames-gazetteer}
+Yanbu est un port situé sur la côte du Hedjaz en mer Rouge, et était autrefois un port [[place/medina|Ville]] Depuis l'Antiquité. {cite:geonames-gazetteer}
 
-La source citée fournit des coordonnées ; la description nécessite une source supplémentaire.
+Les sources mentionnées sont des références pour les coordonnées ; la description nécessite des sources supplémentaires.
 
-## Dans le Mu'jam al-buldan de Yaqut
-L'entrée de Yaqut concernant Yanbu est brève : il s'agit d'un lieu proche de la ville du Messager, c'est-à-dire Médine. Dans d'autres entrées, il parle de la vallée de Yanbu. Dans l'entrée concernant Yalil, il dit que Yalil se situe entre la vallée de Yanbu et al-Udhayba. {cite:mujam-al-buldan-sader-1995 1 p.248} Dans l'entrée concernant Ayla, il dit que la montagne de Yanbu se situe entre La Mecque et Médine. {cite:mujam-al-buldan-sader-1995 1 p.293}
+## Dans Mu'jam al-buldan de Yaqut
+L'entrée de Yaqub à Yanbu est courte : elle se trouve près de la ville du Prophète, bien sûr. À une autre entrée, il mentionne la vallée de Yanbu. Dans une note à propos de Yalil, il est dit que Yalil se trouve entre Wadi Yanebu et Al-Udaibah. {cite:mujam-al-buldan-sader-1995 1 p.248} À l'entrée d'Ayla, on dit que le mont Yanbu se trouve entre La Mecque et Médine. {cite:mujam-al-buldan-sader-1995 1 p.293}

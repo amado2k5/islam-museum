@@ -2,16 +2,21 @@
 id: place/udhayb
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/place/udhayb.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/place/udhayb.md}
 ---
-## Vue d'ensemble
-Udhayb est une étape située au pied d'une montagne sur la route de Médine à al-Jar, et elle possède un puits d'eau douce et courante, selon al-Idrisi. {cite:nuzhat-al-mushtaq-2002 p. 144}
 
-La route de Médine mène d'abord à Dhu Khashab, une étape, puis à Udhayb, et enfin à al-Jar. Al-Jar est un village densément peuplé, situé sur les rives de la mer Salée. Autrefois ville proche de Djeddah, c'est le port de Médine, où les navires entrent et sortent, bien que le commerce y soit peu développé. {cite:nuzhat-al-mushtaq-2002 p. 144}
+## Résumé
+Udhayb est une station située sur la route de Médine à la côte, une étape au-delà de Dhu Khushub ; elle se trouve au pied d'une montagne avec une source d'eau au goût sucré, et de celle-ci jusqu'à al-Jar, sur la rive de la mer Salée, il y a une seule étape.
 
-Le trajet d'al-Jar à Djeddah prend environ dix jours par voie terrestre le long de la côte. La mer s'éloigne parfois, puis se rapproche, et la plupart de ces étapes se déroulent sur du sable aride et des sentiers usés, où les voyageurs sont guidés par la mer et les montagnes. {cite:nuzhat-al-mushtaq-2002 p. 144}
+## Localisation et contexte
+Udhayb apparaît à Nuzhat al-Mushtaq sur l'itinéraire de Médine à la côte, entre Dhu Khushub et al-Jar, sur la rive de la mer Salée. Les documents en font une étape sur la route de Ta'if depuis Djeddah, tandis que le texte du dossier la situe sur la route de Medina — une différence de contexte routier mentionnée dans les notes.
 
-Al-Idrisi mentionne également un autre Udhayb, près d'al-Qadisiyya en Irak, à la lisière du désert. Il s'agit d'un lieu différent. {cite:nuzhat-al-mushtaq-2002 p. 383}
+## Dans les textes
+Al-Idrisi écrit à propos de la route : « La route de Médine à celle-ci quitte Médine pour Dhu Khushub, une seule étape, et de celle-ci vers Udhayb une étape au pied d'une montagne, où se trouve une source dont l'eau est au goût sucré, et d'elle vers al-Jar une étape » {cite:nuzhat-al-mushtaq-2002 p. 144}.
 
-Le géographe Yaqut al-Hamawi mentionne un village appelé al-'Udhayba entre al-Jar et Yanbu'. {cite:mujam-al-buldan-yaqut p. 332}
+## Notes de conservation
+- Le texte du dossier place Udhayb sur « la route de Médine vers celle-ci », c'est-à-dire Médine vers la côte ; le résumé du dossier indique « une étape sur la route de Ta'if depuis Djeddah ». Les deux directions ne correspondent pas : la description ici suit le texte lu et le conflit est enregistré.
+- Dans le scan, des signes de ponctuation épars apparaissent dispersés (ء. et.) ; conservés tels qu'imprimés.
+- La « source désignée » (biʾr muʿayyana dans le texte) n'est décrite que comme ayant une eau au goût sucré ; al-Idrisi n'en dit rien de plus à propos de la station.

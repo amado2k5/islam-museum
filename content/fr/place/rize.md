@@ -2,11 +2,11 @@
 id: place/rize
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/place/rize.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/place/rize.md}
 ---
 ## Vue d'ensemble
-Rize est une ville située sur la côte turque de la mer Noire et le chef-lieu de la province de Rize. Elle est répertoriée comme lieu habité par l'Institut archéologique allemand. {cite:idai-gazetteer 2238326}
+Rizi est une ville située sur la côte de la mer Noire en Turquie et est la capitale de la province de Rizi. La ville a été enregistrée comme lieu habité par l'Institut allemand d'archéologie. {cite:idai-gazetteer 2238326}
 
 ## Dans le iDAI.gazetteer
-Le répertoire iDAI de l'Institut archéologique allemand recense ce lieu sous le numéro 2238326, sous le nom privilégié de « Rize », classé comme localité ; il est rattaché administrativement à la province de Rize. Parmi les noms répertoriés figurent « Rizeh », « Rhizus », « Ριζούντα » (grec) et « ريزه » (arabe). Ce lieu est associé à GeoNames (n° 740483) et à Pleiades (n° 857297). {cite:idai-gazetteer 2238326}
+iDAI.gazetteer de l'Institut archéologique allemand répertorie ce lieu avec le numéro 2238326 nom choisi « Rysi » et le classe comme un lieu habité ; son parent dans la hiérarchie est l'unité administrative du comté de Rize. Parmi les noms enregistrés par « Rize » figurent « Ryzès », « Ριζούντα » (en grec) et « Rize » (en arabe). Ce lieu est associé au nom Geonymus numéro 740483 et Pléiades numéro 857297. {cite:idai-gazetteer 2238326}

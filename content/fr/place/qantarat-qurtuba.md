@@ -2,13 +2,13 @@
 id: place/qantarat-qurtuba
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/place/qantarat-qurtuba.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/place/qantarat-qurtuba.md}
 ---
 ## Vue d'ensemble
-Un pont à [[place/cordoba|Cordoue]] comportant dix-sept arches. Entre chaque arche, on compte environ cinquante travées (shibr), et sa partie arrière s'élève au-dessus de la vallée d'une trentaine de coudées. {cite:nuzhat-al-mushtaq-2002 p.579}
+Pont d'entrée [[place/cordoba|Córdoba]] Avec dix-sept arcs. Entre un arc et l'autre, il y a environ cinquante travées de berger, et leur dos s'élève d'environ trente anses au-dessus de la vallée. {cite:nuzhat-al-mushtaq-2002 p.579}
 
-Selon al-Idrisi, un barrage en pierre se trouve en contrebas. {cite:nuzhat-al-mushtaq-2002 p.579}
+Selon Al-Idrisi, il y a un barrage en pierre. {cite:nuzhat-al-mushtaq-2002 p.579}
 
-## Dans le répertoire des Pléiades
-Pléiades, le répertoire géographique ouvert des lieux antiques, répertorie ce lieu sous le titre « Pont romain, Cordoue » (Pléiades n° 729234307), classé comme pont, avec une activité attestée de 30 av. J.-C. à 300 apr. J.-C. Parmi ses noms répertoriés figure « Pont romain, Cordoue ». Il s'agit d'un pont romain du Ier siècle enjambant le Guadalquivir. {cite:pleiades 729234307}
+## Dans la Gazette des Pléiades
+Le Livre des Pléiades, un registre public des sites anciens, répertorie ce lieu sous le titre « Pont romain de Cordoue » (Pléiades n° 729234307), classé comme pont, documentant son activité de 30 av. J.-C. à 300 apr. J.-C. Parmi les noms enregistrés figure le pont romain de Cordoue. Ce pont représente un pont romain du premier siècle sur le fleuve Guadalquivir. {cite:pleiades 729234307}

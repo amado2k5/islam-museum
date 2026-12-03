@@ -2,14 +2,14 @@
 id: place/tebnine
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/place/tebnine.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/place/tebnine.md}
 ---
 ## Vue d'ensemble
-Dans le Mu'jam al-buldan, Tibnin est une ville située dans les montagnes de Banu Amir, surplombant Banias, entre Damas et Tyr. {cite:mujam-al-buldan-sader-1995 2 p.14}
+Au sein de ce complexe d'États, Tebnine était une ville située dans les montagnes des Bani Amir face à Benis, entre Damas et Tyr. {cite:mujam-al-buldan-sader-1995 2 p.14}
 
-## Dans le Mu'jam al-buldan de Yaqut
-Yaqut corrige la vocalisation du nom : une kasra sur la première lettre, une sukun sur la seconde et une kasra sur le nun, puis un ya muet et un second nun. Il la décrit comme une ville située dans les montagnes de Banu Amir, dominant le pays de Banias, entre Damas et Tyr. L’entrée est brève et ne mentionne ni bâtiments, ni personnes, ni événements ; elle ne conserve que l’orthographe et la localisation. {cite:mujam-al-buldan-sader-1995 2 p.14}
+## Dans Mu'jam al-buldan de Yaqut
+Yaqut donne le ton du nom, avec kasra dans la première lettre, « sukun » dans la seconde, kasra dans les nonnes, puis « Ya silent » et « secondes nonnes ». Il l'appelle une ville dans les montagnes de Banu Amir surplombant la terre de Banu Amir entre Damas et Tyr. Son entrée est courte et ne mentionne ni bâtiments, ni personnes, ni événements, donc il ne conserve que l'orthographe et l'emplacement. {cite:mujam-al-buldan-sader-1995 2 p.14}
 
 ## L'identification du musée
-Les archives du musée situent Tebnine dans le gouvernorat de Nabatieh, au Liban. C'est ainsi que le musée interprète la position de Yaqut ; Yaqut ne mentionne pas Nabatieh.
+Les archives du musée situent Tebnine dans le gouvernorat de Nabatieh au Liban. Voici l'interprétation que le musée fait de la position de Jacob ; Jacob ne mentionne pas Nabatieh.
