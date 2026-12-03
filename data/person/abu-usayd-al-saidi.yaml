@@ -19,9 +19,9 @@ summary:
 wings: [people]
 regions: [arabia]
 periods: [period/prophetic-era]
-sources: [source/al-aalam, source/ibn-hajar-isaba]
-born: { edtf: "583~", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Ibn Hajar (al-Isaba); al-Dhahabi" }
-died: { edtf: "670", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Ibn Hajar (al-Isaba); al-Dhahabi" }
+sources: [source/al-aalam, source/ibn-hajar-isaba, source/usd-ghaba]
+born: { edtf: "602~", calendar: julian, precision: year, status: tradition, derived: true, note: "Approximate: age seventy-eight at death (Ibn al-Athir, Usd al-ghaba vol. 5 p. 14) counted back from a death in 60 AH; replaces 583, which had no cited basis", sources: [source/usd-ghaba] }
+died: { edtf: "680~", hijri: "0060", calendar: julian, precision: year, status: tradition, derived: true, note: "60 AH in Ibn al-Athir, Usd al-ghaba vol. 5 p. 14, who also gives 65 and 30, the last called an error by Abu Umar; replaces 670, which had no cited basis", sources: [source/usd-ghaba] }
 relations:
  - { type: lived_in, target: place/medina, note: "Place association from the person's nisba/name ⁦(الأنصاري)⁩; denotes association, not proven residence.", sources: [source/al-aalam], confidence: low }
  - { type: member_of, target: group/sahaba, sources: [source/al-aalam]}

@@ -22,6 +22,6 @@ sources: [source/wafayat-ayan, source/nihayat-al-arab-nuwayri-vol4-scan]
 status:
   review: published
   completeness: 3
-died: { edtf: "778", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Isfahani, Kitab al-Aghani; al-Zirikli, al-A'lam" }
+died: { edtf: "778", hijri: "0161", calendar: gregorian, precision: year, status: tradition, derived: true, note: "Ibn Khallikan gives 161 AH, adding that it is also said he lived into the days of Harun al-Rashid, whose reign began in 170 AH (Wafayat al-A'yan vol. 2 p. 327); earlier note: al-Isfahani, Kitab al-Aghani; al-Zirikli, al-A'lam", sources: [source/wafayat-ayan] }
 relations:
   - { type: lived_in, target: place/baghdad, note: "Jester-poet attached to al-Saffah, al-Mansur and al-Mahdi; the early Abbasid court sat in Baghdad.", sources: [source/wafayat-ayan, source/nihayat-al-arab-nuwayri-vol4-scan], confidence: medium }

@@ -6,8 +6,8 @@ names:
 gender: male
 roles: [jurist, scholar]
 traditions: [sunni]
-born: { edtf: "1399", hijri: "0802", calendar: julian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
-died: { edtf: "1478", hijri: "0883", calendar: julian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
+born: { edtf: "1399", hijri: "0802", calendar: julian, precision: year, status: tradition, note: "Born at Ibshit in 802 AH, Ibn al-Imad quoting al-Ulaymi (Shadharat al-Dhahab vol. 9 p. 504)", sources: [source/mawsuat-a3lam-ulama-adaba, source/shadharat-dhahab] }
+died: { edtf: "1478", hijri: "0883", calendar: julian, precision: year, status: tradition, note: "Ibn al-Imad lists him under 883 AH and says he died in Medina in Ramadan (Shadharat al-Dhahab vol. 9 p. 504-505)", sources: [source/mawsuat-a3lam-ulama-adaba, source/shadharat-dhahab] }
 summary:
   ar: "فقيه شافعي ثم حنبلي من القاهرة، ولد بإبشيط في الغربية بمصر."
   en: "A Cairene jurist, first Shafi'i and then Hanbali; born in Ibshit in the Gharbiya province of Egypt."
@@ -22,7 +22,7 @@ periods: [period/gunpowder-empires]
 regions: [egypt-nile]
 story_roles:
   - { role: jurist, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
-sources: [source/mawsuat-a3lam-ulama-adaba]
+sources: [source/mawsuat-a3lam-ulama-adaba, source/shadharat-dhahab]
 status:
   review: published
   completeness: 3
@@ -40,3 +40,4 @@ occupations:
     sources: [source/mawsuat-a3lam-ulama-adaba]
 relations:
   - { type: lived_in, target: place/cairo, note: "Place association from the person's nisba/name ⁦(القاهري)⁩; denotes association, not proven residence.", sources: [source/mawsuat-a3lam-ulama-adaba], confidence: low }
+  - { type: died_in, target: place/medina, note: "Ibn al-Imad: he died in Medina in Ramadan, after staying there more than twenty years at the end of his life (Shadharat al-Dhahab vol. 9 p. 504-505)", sources: [source/shadharat-dhahab] }
