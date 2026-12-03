@@ -2,12 +2,12 @@
 id: event/factions-in-saada-turn-on-ahmad-ibn-yahya-and-hassan-ibn-uthman-is-invited-from-gharq-in-322-ah
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/event/factions-in-saada-turn-on-ahmad-ibn-yahya-and-hassan-ibn-uthman-is-invited-from-gharq-in-322-ah.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/event/factions-in-saada-turn-on-ahmad-ibn-yahya-and-hassan-ibn-uthman-is-invited-from-gharq-in-322-ah.md}
 ---
 
-## Ringkasan
-Terjadi hasutan di Sa'dah, menyebabkan orang-orang berpaling dari Ahmad ibn Yahya, dan Hassan ibn Uthman dipanggil dari tenggelam tahun 322 H.
+## Ikhtisar
+Perselisihan di Sa'da membuat orang-orang menjauh dari Ahmad ibn Yahya, dan Hasan ibn Uthman dinamai setelah tenggelam pada tahun 322 H.
 
 ## Detail
-Terjadi perselisihan antara Akili, Yarsami, dan San'ani di Sa'dah, dan rakyat Sana'a berpihak pada Akilis pada awal tahun 322 H. Ahmad ibn Yahya tinggal di rumahnya, dan Uthians serta Yarsamiyun memihaknya, dan mereka menulis kepada Hassan ibn Uthman ibn Ahmad ibn Ya'far, yang tinggal di Gharg. Dia memanggilnya, lalu pergi ke Jabal Bart, memberikan uang yang dimilikinya, dan pergi ke Banu al-Harith di Najran pada bulan Rabi' al-Thani tahun itu. Dalam teks, terdapat kata putih untuk hari-hari seperti dalam catatan kaki.
+Pada awal tahun 322 H, terjadi konflik di Sa'ad antara beberapa faksi; orang Sana'a berpihak pada salah satu dari mereka. Ahmad ibn Yahya tetap tinggal di rumahnya, sementara yang lain berbalik melawannya. Mereka menulis surat kepada Hasan ibn Uthman ibn Ahmad ibn Yafur, yang hidup dalam keadaan tenggelam, dan mengundangnya. Ia pergi ke Jabal Barat, membagikan uang yang dimilikinya, dan mencapai Banu al-Harith di Najran pada Rabi' al-Thani tahun itu. Teks asli mengandung celah pada titik ini, seperti yang ditunjukkan oleh editor. Faksi-faksi tersebut disebutkan dalam bahasa Arab seperti yang dicetak; mereka tidak diulang dalam bahasa Inggris atau Urdu.

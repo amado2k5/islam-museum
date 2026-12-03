@@ -2,8 +2,8 @@
 id: event/dahir-battle
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/event/dahir-battle.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/event/dahir-battle.md}
 ---
 ## Ikhtisar
 Al-Baldhouri menceritakan bahwa [[person/muhammad-ibn-al-qasim|Muhammad bin Al-Qasim]] Ia merancang cara untuk menyeberangi Mehran melewati jembatan yang ia bangun, sementara Daher teralihkan dari jembatan itu. [[person/dahir|Daher]] Mereka bertemu dengannya di atas gajah yang dikelilingi gajah, dan bertarung dengan sengit. {cite:futuh-buldan-maarif-1407}
