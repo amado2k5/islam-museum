@@ -2,15 +2,15 @@
 id: group/banu-zubayd
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/group/banu-zubayd.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/group/banu-zubayd.md}
 ---
-
 ## Résumé
-Une tribu yéménite, qu'Ibn Ishaq compte avec Murad parmi les [[group/madhhij|Madhhij]] {cite:ibn-hisham-saqqa 4/229}.
+La tribu yéménite que préparait Ibn Ishaq avec Murad [[group/madhhij|Madhya Pradesh]]. {cite:ibn-hisham-saqqa 4/229}
 
-## Dans Sira d'Ibn Hisham
-[[person/amr-ibn-madikarib|Amr ibn Ma'd Karib]] vint voir le Prophète avec les habitants de Banu Zubayd et embrassa l'islam ; voir [[event/delegation-of-zubayd|l'arrivée d'Amr ibn Ma'd Karib]] {cite:ibn-hisham-saqqa 4/230}. Le Prophète nomma [[person/farwa-ibn-musayk|Farwa ibn Musayk]] au commandement de Murad, Zubayd et de tout Madhhij {cite:ibn-hisham-saqqa 4/229}. À la mort du Prophète, Amr apostasia parmi son peuple les Banu Zubayd {cite:ibn-hisham-saqqa 4/231}. Dans les listes des émigrants abyssins, Mahmiyya ibn al-Jaz' est dit être l'un d'eux, allié de Banu Sahm {cite:ibn-hisham-saqqa 4/8}.
+## Dans la biographie d'Ibn Hisham
+Football [[person/amr-ibn-madikarib|Amr bin Maadi Karb]] Au sein de la communauté Banu Zubayd, il reçut le Prophète ; voir [[event/delegation-of-zubayd|L'arrivée d'Amr bin Maadi Karb]]. {cite:ibn-hisham-saqqa 4/230} Et le prophète a utilisé [[person/farwa-ibn-musayk|Farwa bin Msik]] Tous Murad, Zabid et Madhhij. {cite:ibn-hisham-saqqa 4/229} Lorsque le Prophète mourut, Amr apostatisa parmi son peuple des Banu Zubid. {cite:ibn-hisham-saqqa 4/231} Dans le registre des migrants abyssiniens, la zone protégée de Ben Al-Juzha était alliée des Banu Sahm. {cite:ibn-hisham-saqqa 4/8}
 
-## Sur la cause de Hilf al-Fudul (al-Raheeq al-Makhtum, p. 60)
-Le livre dit qu'un homme de Zubayd vint à La Mecque avec des marchandises. [[person/al-as-ibn-wail|al-As ibn Wa'il]] de Sahm l'acheta de lui et refusa son paiement. Il fit appel aux alliés (al-Ahlaf), qui ne lui prêtèrent aucune attention, alors il grimpa [[place/jabal-abi-qubays|sur le mont Abi Qubays]] et prononça des versets décrivant son tort. C'est la cause du [[event/hilf-al-fudul|Pacte d'al-Fudul]], qui lui valut son droit {cite:mubarakpuri-raheeq p.60} {cite:mukhtasar-sirat-al-rasul-al-najdi p.30-31}.
+
+## Sur la raison de Hilf al-Fudul (Al-Raheeq al-Makhutum, p. 60)
+Le livre mentionne qu'un homme de Zabid est venu à La Mecque avec des marchandises et les a achetées auprès de lui [[person/al-as-ibn-wail|Al-As bin Wael]] Al-Sahmi refusa ses droits, si bien que l'alliance devint hostile et même indifférente envers lui, même [[place/jabal-abi-qubays|Gunung Abu Qubais]] Il a récité un poème qui décrivait son obscurité, et c'est pourquoi [[event/hilf-al-fudul|Hilf al-Fudul]] Qui lui enlève ses droits {cite:mubarakpuri-raheeq p.60} {cite:mukhtasar-sirat-al-rasul-al-najdi p.30-31}.

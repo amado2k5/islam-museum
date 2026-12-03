@@ -2,29 +2,29 @@
 id: work/surat-al-ard-ibn-hawqal
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
 status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/work/surat-al-ard-ibn-hawqal.md}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/work/surat-al-ard-ibn-hawqal.md}
 ---
 ## Résumé
-*Surat al-Ard* (« L'Image de la Terre ») est la géographie des terres de l'islam par [[person/ibn-hawqal|Abu al-Qasim Ibn Hawqal al-Nasibi]]. Certaines copies portent le titre « Routes et royaumes, déserts et périlles, et un récit des provinces et terres à travers les âges, la nature de leur peuple et les biens des terres elles-mêmes, leurs revenus, taxes foncières et rendements ». {cite:surat-al-ard-ibn-hawqal-dar-maktabat-al-hayat-1992 p. 6}
+Livre « Image de la Terre » [[person/ibn-hawqal|Abu al-Qasim ibn Hawqal al-Nasibi]] À propos de la géographie des terres islamiques. Dans certaines de ses copies, le titre indique : « Routes, Royaumes, Terres et Destruction, mentionnant les territoires et pays à travers les âges, la nature de leur peuple et les caractéristiques de la terre en eux, ainsi que leurs impôts, taxes et exploitations. » {cite:surat-al-ard-ibn-hawqal-dar-maktabat-al-hayat-1992 p. 6}
 
-## Objectif et méthode
-- Ibn Hawqal dit qu'il a écrit le livre sur la forme de la terre et son étendue en longueur et largeur, ainsi que sur les provinces et leurs terres désolées et cultivées, « de toutes les terres de l'islam », détaillant leurs villes et districts. {cite:surat-al-ard-ibn-hawqal-dar-maktabat-al-hayat-1992 p. 9}
-- Il n'a pas suivi la division de la terre en sept climats, car « l'image indienne », bien que correcte, est très confuse. Il réalisa plutôt « un dessin et une forme » pour chaque région montrant sa position, puis décrivit ses environs ainsi que ses villes, rivières, mers, richesses, revenus, dîmes, taxe foncière, distances et commerce. {cite:surat-al-ard-ibn-hawqal-dar-maktabat-al-hayat-1992 p. 9}
-- Il dit que ce qui l'a poussé à écrire, c'était son amour, depuis son enfance, de lire des livres sur les routes, dans lesquels il ne trouvait aucun travail satisfaisant. Les voyages continus l'aidèrent, tout comme son déracinement de sa terre natale à la recherche d'un gagne-pain, à cause de l'injustice des souverains et des difficultés frappant le peuple de l'Orient. {cite:surat-al-ard-ibn-hawqal-dar-maktabat-al-hayat-1992 p. 9}
-- Son objectif, dit-il, est « de représenter ces régions que personne que je connaisse ne les a décrites ». Il omit des récits plus complets d'hommes notables et de souverains pour éviter la monotonie. {cite:surat-al-ard-ibn-hawqal-dar-maktabat-al-hayat-1992 p. 10}
+## Objectifs et méthodologie
+- Ibn Hawqal a déclaré qu'il avait écrit son livre décrivant les formes et les tailles de la terre en longueur et largeur, la superficie terrestre, l'emplacement de Ghamir entre les deux, ainsi que deux villes « provenant de toutes les terres islamiques », détaillant leurs cités et leurs actes. {cite:surat-al-ard-ibn-hawqal-dar-maktabat-al-hayat-1992 p. 9}
+- Il déclara qu'il n'avait pas l'intention de diviser la terre entre les sept provinces, car les « représentations indiennes », bien que vraies, étaient souvent mixtes. Il donna à chaque partie une « représentation et une forme » uniques décrivant l'emplacement de la zone, puis mentionna les villes, rivières, mers, richesses, impôts, impôts, impôts, distances et commerces environnants. {cite:surat-al-ard-ibn-hawqal-dar-maktabat-al-hayat-1992 p. 9}
+- On dit que ce qui l'a inspiré à écrire fut sa passion d'enfance pour la lecture de livres sur ces routes, et qu'il n'y trouvait pas de livres convaincants. Il était soutenu par des voyages continus et par l'inconfort envers sa patrie, sa vie gagnée sa vie, la tyrannie des souverains et les difficultés constantes auxquelles étaient confrontés les peuples de l'Orient. {cite:surat-al-ard-ibn-hawqal-dar-maktabat-al-hayat-1992 p. 9}
+- Il a déclaré que son objectif était de « représenter des régions jamais mentionnées par quiconque les a vues », et il a abandonné l'enquête sur les histoires humaines et rois, par haine, pendant toute la longueur de l'histoire. {cite:surat-al-ard-ibn-hawqal-dar-maktabat-al-hayat-1992 p. 10}
 
-## Le début de son voyage
-Il partit de Bagdad, « la Cité de la Paix », le jeudi 7 Ramadan 331 H. Ce fut le jour où Abu Muhammad al-Hasan ibn 'Abd Allah ibn Hamdan, titré [[person/nasir-al-dawla|Nasir al-Dawla]], fuya la ville en défaite pour Diyar Rabi'a. Ibn Hawqal était alors encore jeune. {cite:surat-al-ard-ibn-hawqal-dar-maktabat-al-hayat-1992 p. 9-10}
+## Le début de son parcours de vie
+Il est mentionné qu'il a commencé son voyage depuis Bagdad, la « Cité de la Paix », le jeudi 7 Ramadan 331 H. Ce jour-là fut celui où Abu Muhammad al-Hasan ibn Abdullah ibn Hamdan, surnommé [[person/nasir-al-dawla|Nasser al-Dawla]], de là, il fut vaincu dans le pays de Rabi'ah. À cette époque, Ibn Hawqal était encore jeune. {cite:surat-al-ard-ibn-hawqal-dar-maktabat-al-hayat-1992 p. 9-10}
 
-## Ses régions
-Dans cette édition, le livre se compose en deux parties : {cite:surat-al-ard-ibn-hawqal-dar-maktabat-al-hayat-1992 p. 437-438}
-- **Première partie** : l'image de la terre, de l'Arabie, de la mer Persique, du Maghrib, d'al-Andalus, de la Sicile, de l'Égypte, de la Syrie, de la Méditerranée, de la Jazira et de l'Irak.
-- **Deuxième partie** : Khuzistan, Fars, Kirman, Sind, Arménie, Azerbaïdjan et Arran, le Jibal, Daylam et Tabaristan, la Caspienne, le désert du Khorasan et du Fars, le Sijistan, le Khorasan, la Transoxiane, et la conclusion.
+## Son territoire
+Les livres de ce bulletin sont divisés en deux parties : {cite:surat-al-ard-ibn-hawqal-dar-maktabat-al-hayat-1992 p. 437-438}
+- **Première partie** : Description de la terre, des terres arabes, de la mer Persique, du Maghreb, de l'Andalousie, de la Sicile, de l'Égypte, du Levant, de la mer romaine, de la péninsule arabique et de l'Irak.
+- **Deuxième partie** : Khuzestan, Fars, Kerman, Sindh, Arménie, Azerbaïdjan, Ran, montagnes, Daylam et Tabaristan, mer Caspienne, phases du Khorasan et de la Perse, Sijistan, Khorasan et Transoxiana, puis la conclusion du livre.
 
-## Sa relation avec le livre d'al-Istakhri
-La préface de l'éditeur indique qu'Ibn Hawqal a pris l'al-Masalik wa-al-Mamalik d'Abu Ishaq [[person/al-istakhri-ibrahim-ibn-muhammad|al-Istakhri]], l'a réécrit en conservant son titre, et l'a attribué à lui-même. Il ajoute que plusieurs auteurs ultérieurs se sont inspirés de son livre, notamment [[person/yaqut-al-hamawi|Yaqut]] dans Mu'jam al-Buldan. C'est le jugement de l'éditeur. {cite:surat-al-ard-ibn-hawqal-dar-maktabat-al-hayat-1992 p. 5}
+## Sa relation avec le livre Al-Istakhri
+L'introduction de l'éditeur indique qu'Ibn Hawqal a critiqué « Al-Masalik wa al-Mamalik » d'Abu Ishaq al-Istakhri ([[person/al-istakhri-ibrahim-ibn-muhammad|Al-Istakhri]]) il a donc réécrit le livre tout en conservant le titre et l'attribution à lui-même. Il a dit que plus d'une personne avait bénéficié de son livre, notamment [[person/yaqut-al-hamawi|Ruby]] Dans 'Mu'jam al-Buldan'. C'est la décision de l'éditeur. {cite:surat-al-ard-ibn-hawqal-dar-maktabat-al-hayat-1992 p. 5}
 
-## Cette édition
-Publié par Dar Maktabat al-Hayat à Beyrouth en 1992, en deux parties. L'éditeur note que le livre fut imprimé deux fois à Leyde : d'abord sous le titre al-Masalik wa-al-Mamalik wa-al-Mafawiz wa-al-Mahalik, puis dans une édition améliorée sous le titre Surat al-Ard. {cite:surat-al-ard-ibn-hawqal-dar-maktabat-al-hayat-1992 p. 3} {cite:surat-al-ard-ibn-hawqal-dar-maktabat-al-hayat-1992 p. 5}
+## Ce Bulletin
+Le livre a été publié par Dar Maktabat Al-Hayat à Beyrouth en 1992 en deux volumes. L'éditeur a mentionné que le livre avait été imprimé deux fois à Leyde : d'abord sous le titre « Paths, Kingdoms, Failures, and Destruction », puis dans une édition améliorée intitulée « L'Image de la Terre ». {cite:surat-al-ard-ibn-hawqal-dar-maktabat-al-hayat-1992 p. 3} {cite:surat-al-ard-ibn-hawqal-dar-maktabat-al-hayat-1992 p. 5}

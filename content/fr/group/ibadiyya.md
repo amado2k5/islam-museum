@@ -2,17 +2,20 @@
 id: group/ibadiyya
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/group/ibadiyya.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/group/ibadiyya.md}
 ---
-## Vue d'ensemble
-Les Ibadiyya sont des disciples d'Abd Allah ibn Ibad, le Kharijite, qui mourut à l'époque d'Abd al-Malik ibn Marwan. Selon Ahmad Amin, ils sont le seul des groupes [[group/khawarij|kharijites]] à avoir vécu et à se répandre, en Afrique du Nord, à Oman, à Hadramawt et à Zanzibar, et qui a continué jusqu 'à aujourd'hui. {cite:duha-islam p.948}
+## Résumé
+Les Ibadi étaient des partisans d'Abdullah ibn Ibad al-Khariji, qui mourut sous le règne d'Abd al-Malik ibn Marwan. Selon Ahmad Amin, ils étaient la seule secte issue de [[group/khawarij|Kharijit]] qui a vécu et s'est répandu en Afrique du Nord, à Oman, à Hadramout et à Zanzibar, et qui continue encore aujourd'hui. {cite:duha-islam p.948}
 
-## Leurs racines et leur jurisprudence
-Ahmad Amin dit qu'ils ont des racines théologiques fortement influencées par le Mu'tazila : la création du Coran, que Dieu n'est pas vu au Paradis, et qu'Il ne pardonne pas les péchés graves. Il dit qu'ils possèdent leurs propres livres de jurisprudence qui diffèrent du peuple de la Sunna sur certains points, comme leur opinion selon laquelle le mariage n'est valable qu'entre eux. {cite:duha-islam p.950}
+## Leurs origines et leur jurisprudence
+Ahmad Amin mentionna qu'ils avaient des principes théologiques fortement influencés par l'école mu'tazilite : l'idée selon laquelle le Coran a été créé, qu'Allah est invisible au paradis, et qu'Il ne pardonne pas les grands péchés. Il possède également un livre de jurisprudence spécial qui diffère d'Ahl al-Sunnah sur plusieurs branches, comme leur affirmation selon laquelle le mariage n'est valable qu'entre eux. {cite:duha-islam p.950}
 
 ## Dans l'histoire
-La révolte d'al-Julanda à Oman éclata parmi eux en l'an 134 H. Leurs écrits ont conservé au Maghrib et à Oman certaines de leurs traces littéraires datant de la période abbasside ancienne. {cite:duha-islam p.956}
+Parmi eux, la rébellion de Jalandi à Oman se révolta en 134 H. Leurs positions au Maroc et à Oman ont préservé certaines de leurs œuvres littéraires datant du début de l'ère abbasside. {cite:duha-islam p.956}
 
-## L'endroit
-Selon al-Hamdani, les sources affirment que [[place/dawan|Dawan]] à Hadramawt était le siège de leur imamat au IVe siècle. {cite:sifat-jazirat-al-arab}
+## Localisation
+Les sources mentionnent que [[place/dawan|Doan]] À Hadramawt, leur résidence en tant qu'imamat se situait au IVe siècle de l'A.H., sous al-Hamdani. {cite:sifat-jazirat-al-arab}
+
+## Dans l'Encyclopédie du contenu islamique
+La carte indique que les Ibadi sont une secte affiliée à Abdullah ibn Ibad al-Tamimi, et qu'ils les considèrent comme des Khawarij. La carte mentionne que certains érudits Ibadi disent que le terme Ibadi est apparu au IIIe siècle de l'A.H., et qu'auparavant ils se qualifiaient eux-mêmes de groupe musulman, de missionnaires ou de gens justes, et rejetaient le nom Khawarij. La carte les contredit, les considérant comme Khawarij, bien qu'il soit dit qu'ils ne sont pas extrémistes comme Azariqa. La carte mentionne également que le terme Ibadi apparaît dans la jurisprudence lorsqu'ils expliquent leurs opinions jurisprudentielles sur la pureté, la prière, le mariage et d'autres choses {cite:islamenc 109/10434}. Cette carte organise ce groupe en fonction de décisions prises d'un point de vue sunnite salafiste critique ; la carte est associée à la carte et n'a pas été adoptée par le musée, ni rapportée ici. {cite:islamenc 109/10434}

@@ -2,11 +2,11 @@
 id: work/zil-shajarat-al-rumman
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/work/zil-shajarat-al-rumman.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/work/zil-shajarat-al-rumman.md}
 ---
-## Vue d'ensemble
-Le roman de Khaled Hosseini (2013) : l’histoire d’une famille afghane dont les liens se ramifient de Kaboul à Paris et à la Californie, et qui interroge la manière dont un peuple se disperse à travers les continents tout en restant lié à la catastrophe originelle. {cite:wikidata}
+## Résumé
+Le roman Khaled Hosseini (2013) ; l'histoire d'une famille afghane s'étendant de Kaboul à Paris et en Californie, s'interrogeant sur la manière dont une nation est répartie sur divers continents et reste liée à la Première Nakba. {cite:wikidata}
 
-## Héritage
-Le plus complexe de ses romans sur le plan temporel ; il a étendu la littérature de la diaspora afghane aux questions de mémoire et d'identité à travers les générations. {cite:wikidata}
+## Impact
+Ses romans les plus interconnectés sont chronologiques ; La littérature de la diaspora afghane a exploré des questions sur la mémoire et l'identité à travers les générations. {cite:wikidata}

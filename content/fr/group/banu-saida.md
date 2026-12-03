@@ -2,19 +2,19 @@
 id: group/banu-saida
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/group/banu-saida.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/group/banu-saida.md}
 ---
 ## Vue d'ensemble
-Une branche d'[[group/al-khazraj|al-Khazraj]] : Banu Sa'ida ibn Ka'b ibn al-Khazraj al-Akbar, le peuple du célèbre [[event/saqifa|Saqifa]]. {cite:samhudi-wafa-al-wafa p.220-222}
+Branches de [[group/al-khazraj|Al, Khazraj]]: Banu Sa'idah bin Ka'b bin Al-Khazraj est le plus grand, le célèbre Shu'b [[event/saqifa|entrepôt]]. {cite:samhudi-wafa-al-wafa p.220-222}
 
-## Leurs maisons
-Ils étaient répartis sur quatre habitations de Médine. Banu al-Harith et Banu Tha'laba vivaient entre le marché et Banu Damra, à l'est du marché, du côté de la Syrie. Il y avait un village près du puits de Bid'a au milieu de leurs maisons. Banu Abi Khuzayma, parent de [[person/sad-ibn-ubada|Sa'd ibn Ubada]], vivait au Jarar de Sa'd. Banu Waqash et Banu Anan vivaient dans la maison de « Banu Tarif », entre al-Madda et le Jarar de Sa'd. {cite:samhudi-wafa-al-wafa p.220-222}
+## leur maison
+La fleur était divisée en quatre habitations dans la ville. Banu al-Harith et Banu Dhalba vivaient entre le marché et Banu Damra, à l'est du marché du côté syrien. Il y avait un village près du puits de Bid'ah au milieu de leur maison. Banu Abi Khuzaymah, des enfants [[person/sad-ibn-ubada|Saad bin Obada]], ils vivaient à Jarrar Sa'd. Banu Waqsh et Banu Anan habitaient dans la maison « Bani Tarif » entre Al-Mada et Jarrar Saad. {cite:samhudi-wafa-al-wafa p.220-222}
 
-Al-Samhudi considère probable que [[place/saqifat-bani-saida|leur Saqifa]] se trouvait au Jarar de Sa'd. {cite:samhudi-wafa-al-wafa p.220-222}
+Al-Samhoudi le considérait très probable [[place/saqifat-bani-saida|Leur entrepôt]] Il y a un tracteur sur le tracteur Saad. {cite:samhudi-wafa-al-wafa p.220-222}
 
-## La forteresse de Mu'arrith
-Ils construisirent la forteresse « Mu'arrith », la dernière maison fortifiée bâtie à Médine. Quand le Prophète arriva, ils étaient en train de la construire, et ils lui demandèrent la permission de la terminer, et il la lui accorda. {cite:samhudi-wafa-al-wafa p.220-222}
+## Benteng Al-Ma'arth
+Ils construisirent la forteresse « Al-Ma'arith », la dernière forteresse construite dans la ville. Quand le Prophète arriva, ils étaient en train de la construire et demandèrent la permission de l'achever, alors le Prophète l'accorda. {cite:samhudi-wafa-al-wafa p.220-222}
 
-## Leur rang parmi les maisons Ansar
-En raison de l'excellence du rapport solide, ils sont quatrièmes parmi les maisons des Ansar. {cite:sahih-al-bukhari 3807}
+## Leur statut parmi les familles soutenantes
+En termes de qualité des rapports audio, ils se classent quatrièmes parmi les foyers Ansar. {cite:sahih-al-bukhari 3807}

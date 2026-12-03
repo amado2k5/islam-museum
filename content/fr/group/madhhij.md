@@ -2,17 +2,17 @@
 id: group/madhhij
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/group/madhhij.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/group/madhhij.md}
 ---
 ## Vue d'ensemble
-Madhhij est l'une des branches les plus connues des Qahtani [[group/kahlan|Kahlan]] dans le comte du Nectar Scellé, avec Hamdan, Anmar, Tayy, Kinda, Lakhm, Judham et al-Azd. {cite:mubarakpuri-raheeq p.16} {cite:muhadarat-tarikh-al-umam-al-islamiyya 1/11-13}
+Al-Madhij est l'une des branches les plus célèbres d'Al-Qahtani [[group/kahlan|Kahlan]] Dans le compte du nectar scellé, avec Hamdan, Anmar, Kinda, Lakhm, Yehudam et Azd. {cite:mubarakpuri-raheeq p.16} {cite:muhadarat-tarikh-al-umam-al-islamiyya 1/11-13}
 
-## Dans la biographie d'Ibn Hisham (volume 4)
-Le Prophète nomma [[person/farwa-ibn-musayk|Farwa ibn Musayk al-Muradi]] « au-dessus de Murad, Zubayd et de tout Madhij », et envoya Khalid ibn Sa'id ibn al-As avec lui pour collecter l'aumône. Ibn Ishaq compte [[group/murad|Murad]] et [[group/banu-zubayd|Zubayd]] parmi les Madhhij. {cite:ibn-hisham-saqqa 4/229}
+## Dans la Biographie d'Ibn Hisham (Volume 4)
+Le prophète désigné [[person/farwa-ibn-musayk|Farwah bin Messik Al-Murad]] « Ali Murad, Zabid et tout le Mudhij », et Khalid ben Sa'id bin Al-As envoyèrent des messages avec lui pour collecter de la charité. Les comtes d'Ibn Ishaq [[group/murad|Murad]] و [[group/banu-zubayd|Zabid]] Parmi les ingrédients. {cite:ibn-hisham-saqqa 4/229}
 
-## Non couvert ici
-Le Nectar Scellé ne va pas au-delà du simple nombre de Madhhij parmi les branches de Kahlan. Sa lignée selon al-Mas'udi figure dans les données de cette entrée.
+## Ce qui n'est pas mentionné ici
+Le nectar scellé ne dépasse pas le nombre de Madhij dans la branche Kahlan. Selon Al-Masoudi, le pourcentage se trouve dans ces données de revenus.
 
 ## Pour les jeunes visiteurs
-Les Madhhij sont une grande tribu yéménite des Qahtan.
+Al-Madhaj était la grande tribu yéménite de Qahtan.

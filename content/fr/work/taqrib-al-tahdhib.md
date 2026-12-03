@@ -2,18 +2,18 @@
 id: work/taqrib-al-tahdhib
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/work/taqrib-al-tahdhib.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/work/taqrib-al-tahdhib.md}
 ---
 
 ## Résumé
-Taqrib al-Tahdhib est l'incarnation par Ibn Hajar al-Asqalani (mort en 852 H) de son propre Tahdhib al-Tahdhib - lui-même une recension de al-Kamal fi Asma' al-Rijal d'al-Mizzi. Ibn al-Imad al-Hanbali le répertorie dans Shadharat al-Dhahab parmi les œuvres d'Ibn Hajar : « et la recension de Tahdhib al-Kamal par le hafiz al-Mizzi en six volumes, et son résumé Taqrib al-Tahdhib en un grand volume » {cite:shadharat-dhahab p.280}.
+Taqrib al-Tahdhib est un résumé d'Ibn Hajar al-Asqalani (mort en 852 H) de son livre « Tahdhib al-Tahdhib », qui est lui-même un raffinement d'al-Kamal fi Asma' al-Rijal d'al-Mizzi ; Ibn al-Imad al-Hanbali le mentionne dans Shadharat al-Dhahab parmi les œuvres d'Ibn Hajar : « Et Tahdhib al-Kamal d'al-Hafiz al-Mizzi en six volumes, et son résumé est Taqrib al-Tahdhib dans un grand volume. » {cite:shadharat-dhahab p.280}.
 
 ## Parmi les œuvres d'Ibn Hajar
-Dans la tarjama d'Ibn Hajar, Ibn al-Imad énumère une longue liste de ses compositions, commençant par Ta'liq al-Ta'liq sur le 'ilal et Fath al-Bari d'al-Bukhari, son commentaire du Sahih en plus de vingt volumes, et incluant aux côtés de Taqrib al-Tahdhib l'Isaba sur la distinction des Compagnons, Lisan al-Mizan, Tabsir al-Muntabih, al-Durar al-Kamina et Anba' al-Ghumr — une image de l'ampleur de son projet rijal, dans lequel le Taqrib se situe au niveau le plus condensé {cite:shadharat-dhahab p.280}.
+Ibn al-Imad mentionne dans sa biographie une longue liste de son ordre, commençant par un commentaire sur 'Ilal al-Bukhari et l'explication de Fath al-Bari sur son Sahih' en plus de vingt volumes. Avec Taqrib al-Tahdhib, al-Isabah fi Tamyiz al-Sahabah, Lisan al-Mizan, Tabsir al-Muntabeh, al-Durar al-Kamina, Anba' al-Ghamr et d'autres — un aperçu de l'ampleur de son projet sur les érudits des hadiths, où l'approche est à un niveau très bref {cite:shadharat-dhahab p.280}.
 
 ## Pour les jeunes visiteurs
-Le Taqrib al-Tahdhib est un abrégé, par Ibn Hajar, de son propre ouvrage plus vaste sur les noms et le statut des transmetteurs de hadiths, et il est devenu l'un des livres les plus utilisés dans ce domaine.
+Taqrib al-Tahdhib, un résumé du livre d'Ibn Hajar sur les noms et les conditions des narrateurs de hadiths, est devenu l'un des ouvrages les plus largement diffusés dans ce domaine.
 
-## Notes de recherche
-- Texte tiré du Shadharat al-Dhahab d'Ibn al-Imad (exemplaire de la moisson AAlexandrina-223853), p. 280, le tarjama d'Ibn Hajar dans les événements du VIIIe siècle ; la terminologie de classement à quatre niveaux du Taqrib attend l'introduction propre au livre.
+## Note aux chercheurs
+- Texte tiré de Shadharat al-Dhahab par Ibn al-Imad (exemplaire d'Al-Hassad Alexandrina-223853), p. 280 — Biographie d'Ibn Hajar dans L'Événement des Cent ; l'approche en quatre lettres de l'état des narrateurs nécessite l'introduction propre au livre.

@@ -2,10 +2,10 @@
 id: work/tuhfat-al-mawdud
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/work/tuhfat-al-mawdud.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/work/tuhfat-al-mawdud.md}
 ---
 
-## Vue d'ensemble
+## Résumé
 
-Tuhfat al-Mawdud bi-Ahkam al-Mawlud par Ibn Qayyim al-Jawziyya (mort en 751 H), sur les décisions du nouveau-né – 'aqiqa, nommer et autres ; Hajji Khalifa le répertorie sous le titre « Ahkam al-Mawlud » {cite:kashf-zunun-furqan p. 215}.
+Tuhfat al-Mawdud bi Ahkam al-Mawlood par Ibn Qayyim al-Jawziyyah (mort en 751 H), concernant le règne d'al-Walid min 'aqiqah, son nommage et autres choses similaires ; Haji Khalifa l'appela « Ahkam al-Mawlood » {cite:kashf-zunun-furqan p. 215}.

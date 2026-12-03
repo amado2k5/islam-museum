@@ -2,22 +2,25 @@
 id: group/ismaili-dawa
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/group/ismaili-dawa.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/group/ismaili-dawa.md}
 ---
-## Vue d'ensemble
-Ibn al-Nadim, dans le Fihrist, relate une branche distincte de l'érudition sur les doctrines ismaéliennes, leurs missionnaires et leurs écrivains. {cite:fihrist-ibn-al-nadim p.673}
+## Résumé
+Ibn al-Nadim mentionne dans Al-Fihrist un art indépendant de la secte ismaélienne, de ses prédicateurs et de ses auteurs. {cite:fihrist-ibn-al-nadim p.673}
 
-## Leurs missionnaires et écrivains
-Parmi eux figurent al-Nasafi, auteur de « Le Titre de la religion » et « Les fondements de la loi », ainsi qu'Abu Hatim al-Razi, auteur du grand « Zina » et du « Jami ». Parmi eux figurent également Banu Hammad al-Mawasila, les partisans de la mission à al-Jazira et ses environs, au nom d'Abu Ya'qub, adjoint de l'imam résident à al-Ray, et ils ont écrit des livres et les ont attribués à Abdan. {cite:fihrist-ibn-al-nadim p.673}
+## Les prédicateurs et leurs classificateurs
+Parmi eux figuraient al-Nasafi, auteur de « Unwan al-Din » et « Usul al-Shar'a », et Abu Hatim al-Razi, auteur d'« Al-Zina » al-Kabir et du livre « Al-Jami ». Parmi eux se trouvait Banu Hammad al-Mawasala, partisan de l'appel à Jazira, et son successeur devant Abu Ya'qub, successeur de l'imam qui vivait à Rayy, qui écrivit des livres qu'ils ajoutèrent à « Abdan ». {cite:fihrist-ibn-al-nadim p.673}
 
-Ibn al-Nadim rapporte l'histoire d'Ibn Nafis, à qui la cour fut transmise comme successeur d'Abu Ya'qub, et qui en fut détesté. Des hommes parmi les non-Arabes furent envoyés pour le tuer secrètement dans sa maison. Il mentionne aussi al-Daylami, qui rivalisa avec lui pour la direction. {cite:fihrist-ibn-al-nadim p.675}
+Ibn al-Nadim mentionne l'histoire d'Ibn Nafis, qui était le calife d'Abu Ya'qub et n'était pas respecté. Il expulsa un groupe de non-Arabes et les tua chez lui pour trahison. Il mentionna al-Dili, qui rivalisait avec lui pour la direction. {cite:fihrist-ibn-al-nadim p.675}
 
-## Les sept étapes
-Les ismaéliens comportent sept étapes, chacune pour une classe selon la durée de leur présence dans la doctrine : la première pour le peuple ordinaire, puis ceux qui y rejoignent un an, puis deux ans, trois, quatre, et la septième, qui contient le résultat de la doctrine et la plus grande révélation. Ibn al-Nadim dit qu'il l'a lu et y a trouvé ce qu'il a décrit comme permettant ce qui est interdit et abolissant les lois. {cite:fihrist-ibn-al-nadim p.268}
+## Sept communications
+Les Ismaéliens ont sept décisions, chacune pour les classes selon la durée de fréquentation scolaire : d'abord pour le grand public, puis pour ceux qui y assistent pendant un an, puis deux ans, puis trois, puis quatre, et la septième est le résultat de l'école et de l'explication plus large. Ibn al-Nadim a dit l'avoir lu et y voir ce qu'il a décrit comme autorisant des choses interdites et les affirmant par la charia. {cite:fihrist-ibn-al-nadim p.268}
 
-## À l'époque d'Ibn al-Nadim
-Ibn al-Nadim affirme que l'affaire de la doctrine s'était estompée pendant environ vingt ans et que les missionnaires avaient diminué, après qu'elle ait été ouverte à l'époque de Mu'izz al-Dawla. {cite:fihrist-ibn-al-nadim p.268}
+## Pada masa Ibn al-Nadeem
+Ibn al-Nadim mentionne que cette doctrine était en déclin depuis environ vingt ans et que les prédicateurs déclinèrent, après que cela devint évident à l'époque de Mu'izz al-Dawla. {cite:fihrist-ibn-al-nadim p.268}
 
 ## Leurs noms selon Ibn al-Jawzi
-Il les appelle les Ismaéliens, les Batiniyya, les Qaramita, les Harmiyya, les Babakiyya, les Muhammira, les Sab'iyya et les Ta'limiyya. {cite:muntazam-ibn-al-jawzi p.111}
+Il les appelait Ismaéliens, Batiniyya, Qarmatiens, Haramiyya, Babakiya, Muhammadiyah, Sab'iyya et Talamiyyah. {cite:muntazam-ibn-al-jawzi p.111}
+
+## Dans l'Encyclopédie du contenu islamique : Une autre carte
+Dans une autre carte, l'encyclopédie définit l'ismaélisme comme une secte associée à Ismail ibn Ja'far al-Sadiq, et mentionne que ses disciples disent qu'il est nécessaire d'avoir un imam qui ne soit jamais explicitement égaré de la lignée de Muhammad ibn Ismail. La carte mentionne que l'ismaélisme compte deux sectes : l'une estimée être Ismail ibn Ja'far, et une autre qui a fait de son petit-fils Muhammad ibn Ismail un imam après Ja'far, et les historiens s'accordent sur la mort d'Ismail du vivant de son père. La carte liste également des titres, décisions et attributions de croyances fortes à des communautés qui ne sont ni transmises ni adoptées par le musée. Il s'agit d'une présentation de ce que l'Encyclopédie du contenu islamique dit avec sa voix doctrinale et religieuse, et non une déclaration muséale, et le musée n'a pas ajouté de présentation académique indépendante sur ce sujet. {cite:islamenc 109/10446}

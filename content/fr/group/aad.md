@@ -2,19 +2,19 @@
 id: group/aad
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/group/aad.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/group/aad.md}
 ---
 
 ## Résumé
-La plus connue des nations arabes disparues — le peuple de Hud, qui habitait les dunes de sable d'al-Ahqaf entre le Yémen et Hadramawt ; parmi eux vint « Aad d'Iram » des piliers, détruit par le vent stérile pour avoir refusé leur prophète {cite:tafsir-tabari-shakir-v01} {cite:tarikh-ard-al-quran}.
+Les personnes les plus célèbres parmi les Arabes disparus étaient les habitants de Hud, qui vivaient sur les sables d'Al-Ahqaf entre le Yémen et Hadhramaut. Aad Iram montre des piliers jamais créés auparavant par d'autres terres ; ils furent détruits par des vents arides lorsqu'ils rejetèrent leur prophète. {cite:tafsir-tabari-shakir-v01} {cite:tarikh-ard-al-quran}.
 
-## Lignée et origine
-Dans les textes : les versets mentionnent « Ad », le premier est « Aad », celui avec le pilier, et Thamud, le peuple de Salih, et le second « Ad » dans leur déclaration. Selon les biographes arabes, il existe trois classes : les éteintes comme 'Ad, Thamud et Jarhum, les 'Araba Qahtaniyyah, et les Adnani arabisés {cite:tarikh-ard-al-quran} {cite:mubarakpuri-raheeq p.14-16}.
+## Lignée et habitat
+Dans le texte : les versets mentionnent 'Aad : le premier est 'Aad, Iram, qui a un pilier, Thamud sont les justes, et le second est 'A'd dans leur déclaration, Luqman ibn 'Ad. Parmi les biographes arabes, il existe trois classes : les éteints tels que 'Ad, Thamud et Jurhum, 'Araba Qahtaniyyah, et Adnanite, qui ont été arabisés {cite:tarikh-ard-al-quran} {cite:mubarakpuri-raheeq p.14-16}.
 
 ## Dans l'islam et l'histoire
-عاد أقدم قوم عرفوا في الجزيرة؛ قصتهم في القرآن أنموذج لغضب الله على الكبر والتكذيب.
+Les plus anciens habitants connus de la péninsule sont leurs récits dans le Coran comme exemples de la colère de Dieu face à l'arrogance et au déni.
 
-## Pour les visiteurs plus jeunes
-عاد جزیرہ کا قدیم ترین قوم ہے؛ قرآن میں ان کی کہانی تکبر اور تکذیب کی تباہی کا نمونہ ہے۔
+## Pour les jeunes visiteurs
+ʿAad est la plus ancienne nation connue de la péninsule ; leur histoire coranique est le schéma de l'orgueil et du déni détruit.
 

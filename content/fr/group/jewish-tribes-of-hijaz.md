@@ -2,20 +2,21 @@
 id: group/jewish-tribes-of-hijaz
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/group/jewish-tribes-of-hijaz.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/group/jewish-tribes-of-hijaz.md}
 ---
-## Vue d'ensemble
-Les tribus juives qui se sont installées à Yathrib ([[place/medina|Medina]]), [[place/khaybar|Khaybar]] et [[place/tayma|Tayma]] après la migration des Juifs de Palestine, et qui y ont construit des villages, des maisons fortifiées et des châteaux. {cite:mubarakpuri-raheeq p.40} {cite:qalb-jazirat-al-arab p.151}
 
-## Les deux migrations
-Le Nectar Scellé décrit deux phases de présence juive sur la péninsule : une migration après [[person/bukhtanasar|que Bouktanasar]] eut ruiné la Palestine en 587 av. J.-C. au nord du Hijaz, et une migration après que les Romains eurent occupé la Palestine en 70 ap. J.-C., lorsque de nombreuses tribus se sont installées dans le Hijaz. {cite:mubarakpuri-raheeq p.40} Les détails se trouvent dans [[concept/judaism-in-arabia|le judaïsme de la péninsule]] arabique.
+## Résumé
+Les tribus juives qui se sont installées à Yathrib ([[place/medina|Ville]]) و [[place/khaybar|Khyber]] و [[place/tayma|Tayma]] Après la migration des Juifs depuis la Palestine, des villages, forts et fortifications y furent établis. {cite:mubarakpuri-raheeq p.40} {cite:qalb-jazirat-al-arab p.151}.
 
-## Les tribus les plus connues
-À l'arrivée de l'islam, les tribus juives les plus connues étaient [[group/jews-of-khaybar|Khaybar]], [[group/banu-nadir|al-Nadir]], al-Mustaliq, [[group/banu-qurayza|Qurayza]] et [[group/banu-qaynuqa|Qaynuqa]]. Al-Samhudi dans le Wafa al-Wafa indique que le nombre de tribus juives dépasse vingt. {cite:mubarakpuri-raheeq p.40} {cite:wafa-al-wafa p.116} Le judaïsme a également joué un rôle dans les événements politiques qui ont précédé l'essor de l'islam et qui ont eu lieu à ses débuts. {cite:mubarakpuri-raheeq p.40}
+## Deux migrations
+Le nectar scellé rappelle deux rôles pour les Juifs sur l'île : la migration après la destruction [[person/bukhtanasar|Bakhtaneser]] La Palestine en 587 av. J.-C. vers le nord du Hedjaz, et la migration après l'occupation romaine de la Palestine en 70 apr. J.-C. lorsque de nombreuses tribus migrèrent vers le Hedjaz {cite:mubarakpuri-raheeq p.40}. Expliqué dans [[concept/judaism-in-arabia|Le judaïsme dans la péninsule arabique]].
 
-## Notes pour les chercheurs
-« Al-Mustaliq » apparaît dans la liste du livre telle qu'il est écrit. Les membres de la tradition biographique considèrent les Banu al-Mustaliq comme une branche du Khuza'a, donc cette mention doit être comparée à une autre édition du livre.
+## Tribus célèbres
+Quand l'islam est arrivé, les célèbres tribus juives étaient [[group/jews-of-khaybar|Khyber]] و [[group/banu-nadir|Al-Nadeer]] Et les conditions ainsi que [[group/banu-qurayza|Quraiza]] و [[group/banu-qaynuqa|Qaynuqa]], et Al-Samhudi mentionne dans Wafa Al-Wafa que le nombre de tribus juives dépasse vingt {cite:mubarakpuri-raheeq p.40} {cite:wafa-al-wafa p.116}. Le judaïsme a également joué un rôle important dans les événements politiques qui ont précédé l'émergence de l'islam et qui ont eu lieu au cœur de son cœur {cite:mubarakpuri-raheeq p.40}.
+
+## Note aux chercheurs
+« Al-Mustaliq » figure dans la liste des livres mentionnés ; et Banu al-Mustaliq parmi les Siyars est une branche du Khuza'ah, cette mention doit donc être comparée à d'autres éditions du livre.
 
 ## Pour les jeunes visiteurs
-Avant l'islam, de nombreuses tribus juives vivaient à Médine, Khaybar et Tayma. Les plus connues étaient Qurayza, al-Nadir et Qaynuqa.
+Avant l'islam, de nombreuses tribus juives vivaient à Médine, Khaybar et Tayma, les plus célèbres étant Qurayza, Al-Nadir et Qaynuqa.
