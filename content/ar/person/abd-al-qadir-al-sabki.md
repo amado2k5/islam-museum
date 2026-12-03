@@ -1,12 +1,17 @@
 ---
 id: person/abd-al-qadir-al-sabki
 lang: ar
-source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/abd-al-qadir-al-sabki.md}
+source_lang: ar
+translators: []
+provenance: { generated_by: "Claude Code subagent (prose-gaps verifier, claude-vast-24)", model: claude-sonnet-5-5, run: prose-gaps-vast-24, source: "Ibn al-Imad, Shadharat al-Dhahab, vol. 10 p. 471, year 960 AH (extracted text)" }
 ---
-## نظرة عامة
-عبد القادر السبكي من مصر، المجدوب؛ يقول الكواكب إنه كان مفتونا، ثم عاد إلى وعيه في سنواته الأخيرة وبدأ يصلي ويكمل خاتما كاملا كل يوم بينما بقيت حالات الكشف والرؤى — وهو قارب حيه، ينقلها عبر الماء في أيام امتلاء النيل. {cite:shadharat-dhahab p. 326-327}
 
-## خدمته
-كان يخدم الأرامل، يشتري لهن احتياجاتهن ويضع كل ما يشتريه في وعاء واحد — زيت، زيت السمسم، عسل، تمر مضغوط وما شابه — ثم يعطي كل واحدة منها ما تحتاجه دون خلط؛ الآن سيرتدي ملابس الجنود، ثم ملابس أبناء الوطن، ثم ملابس الفقراء، ويوبخ من يوبمه. توفي في جمادا الثانية. {cite:shadharat-dhahab p. 326-327}
+## موجز
+عبد القادر السبكي المصري المجذوب، من أهل مصر، ذكره ابن العماد في حوادث سنة 960هـ. {cite:shadharat-dhahab vol. 10 p. 471}
+
+ينقل ابن العماد عن «الكواكب» أنه كان مجذوبًا ثم أفاق في آخر عمره، وصار يصلي ويقرأ كل يوم ختمة، مع بقاء أحواله من الكشف. {cite:shadharat-dhahab vol. 10 p. 471}
+
+## خدمته للأرامل وأحواله
+ويضيف أنه رُئي وهو راكب حمارته يسوقها على الماء أيام وفاء النيل. {cite:shadharat-dhahab vol. 10 p. 471} وكان يخدم الأرامل ويشتري لهن الحوائج، ويضع كل ما يشتريه في إناء واحد من زيت وشيرج وعسل ورُبّ وغير ذلك، ثم يعطي كل واحدة حاجتها من غير اختلاط. {cite:shadharat-dhahab vol. 10 p. 471} وكان تارة يلبس زيّ الجند، وتارة زيّ الريافة، وتارة زيّ الفقراء. {cite:shadharat-dhahab vol. 10 p. 471}
+
+ويقول إنه كان يعطب من ينكر عليه، وهذا من قول «الكواكب» كما نقله ابن العماد، والمتحف لا يحكم فيه. وتوفي في جمادى الآخرة. {cite:shadharat-dhahab vol. 10 p. 471}

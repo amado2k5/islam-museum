@@ -3,10 +3,8 @@ class: person
 label: { ar: "عبيد الله بن يحيى بن خاقان", en: "Ubaydallah ibn Yahya ibn Khaqan", es: "Ubaydallah ibn Yahya ibn Khaqan", fr: "Ubaydallah ibn Yahya ibn Khaqan", ur: "عبیداللہ ابن یحییٰ ابن خاقان" }
 roles: [vizier]
 gender: male
-died:
-  hijri: "0263"
-  status: tradition
-  sources: [source/muntazam-ibn-al-jawzi]
+born: { edtf: "824", hijri: "0209", calendar: gregorian, precision: year, status: tradition, note: "209 AH = 824 CE as al-Zirikli gives them. {cite:al-aalam vol. 4 p. 198}", sources: [source/al-aalam] }
+died: { edtf: "876", hijri: "0263", calendar: gregorian, precision: year, status: tradition, note: "263 AH = 876 CE; the death in 263 AH is in both al-Zirikli {cite:al-aalam vol. 4 p. 198} and Ibn al-Jawzi.", sources: [source/muntazam-ibn-al-jawzi, source/al-aalam] }
 summary:
   ar: "وزير المعتمد على الله؛ هلك سنة ثلاث وستين ومائتين فاستُوزر من الغد الحسين بن مخلد، ثم تقدم موسى بن بغا فهرب الحسين بن مخلد إلى بغداد واستُوزر مكانه سليمان بن وهب {cite:muntazam-ibn-al-jawzi p. 120}."
   en: "Al-Mu'tamid's vizier, of the Khaqanid bureaucratic house; on his death in 263 al-Hasan ibn Makhlad was made vizier, but when Musa ibn Bugha advanced Ibn Makhlad fled to Baghdad and Sulayman ibn Wahb took the office {cite:muntazam-ibn-al-jawzi p. 120}."
@@ -27,7 +25,7 @@ provenance:
   source: "المنتظم لابن الجوزي ⁦(ط حيدرآباد 1357، ج5، سنة 263)⁩، قراءة آبل فيجن"
   generated_by: "Devin (SWE-2 Medium) from Apple Vision OCR"
   run: lib-muntazam-258-349-batch31
-sources: [source/muntazam-ibn-al-jawzi]
+sources: [source/muntazam-ibn-al-jawzi, source/al-aalam]
 status:
   review: published
   completeness: 3

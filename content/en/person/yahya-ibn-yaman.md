@@ -15,3 +15,7 @@ Ali ibn al-Madini said he was truthful but was struck by paralysis and his memor
 
 ## His death
 Al-Dhahabi says he died in 189 AH {cite:siyar-alam-nubala-ideas-house ص4217}.
+
+## In al-Zirikli: al-A'lam
+
+Al-Zirikli has an entry for Yahya ibn al-Yaman al-Ijli al-Kufi, Abu Zakariyya, whom he calls "a memoriser and Qur'an commentator (mufassir), of the people of Kufa", and gives his death as 189 AH (805 CE). {cite:al-aalam vol. 8 p. 177} He says he was truthful, reliable and of great memory, but that he was struck by paralysis, his memory changed and he made mistakes in what he transmitted. {cite:al-aalam vol. 8 p. 177} He credits him with a Tafsir, a manuscript held at the Zahiriyya. {cite:al-aalam vol. 8 p. 177}

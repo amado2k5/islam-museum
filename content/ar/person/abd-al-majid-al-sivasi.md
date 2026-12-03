@@ -1,18 +1,16 @@
 ---
 id: person/abd-al-majid-al-sivasi
 lang: ar
-source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/abd-al-majid-al-sivasi.md}
+source_lang: ar
+translators: []
+provenance: { generated_by: "Claude Code subagent (prose-gaps verifier, claude-vast-24)", model: claude-sonnet-5-5, run: prose-gaps-vast-24, source: "al-Zirikli, al-A'lam, vol. 4 p. 150 (extracted text)" }
 ---
+
 ## نظرة عامة
-عبد الماجد، الملقب باسم شمس الدين، ابن محرم، وهو أبو الليث، ابن محمد السيفاسي، كان واعظا بين علماء الدولة العثمانية. تؤرخ المدخل إلى ميلاده إلى عام 971 ه، أي ما يعادل 1564 م، ووفاته إلى 1049 ه، أي 1639 م {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 150}.
+عبد المجيد، الملقب شمس الدين، ابن محرم، وهو أبو الليث، ابن محمد السيواسي، واعظ من علماء الدولة العثمانية. ويؤرخ الزركلي ولادته سنة 971هـ الموافقة 1564م ووفاته سنة 1049هـ الموافقة 1639م. {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 150}
 
-## الحياة
-استدعاه السلطان محمد الثالث من سيفاس إلى إسطنبول، حيث بقي ليعظ ويرشد حتى وفاته {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 150}.
+## حياته
+استدعاه السلطان محمد الثالث من سيواس إلى الآستانة، فأقام بها للوعظ والإرشاد إلى أن توفي. {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 150}
 
-## الأعمال
-يقول الزرقلي إنه كتب حوالي عشرين كتابا وأطروحة، بعضها بالعربية، من بينها "رساله السيفاسي" بمخطوطة وعربية، محفوظة في توبكابي، عن التصوف؛ و"أمدة المستعيد الدين" عن الصرف، بالعربية {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 150}.
-
-## الوفاة
-توفي في عام 1049 ه، أي ما يعادل عام 1639 ميلادي {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 150}.
+## مؤلفاته
+يقول الزركلي إن له نحو عشرين كتابًا ورسالة، بعضها بالعربية، منها رسالة مخطوطة بالعربية في خزانة طوب قبو في التصوف، سقط عنوانها من النص المستخرج، و«عمدة المستعدين» في الصرف، بالعربية. {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 150}

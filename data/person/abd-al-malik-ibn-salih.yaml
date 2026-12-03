@@ -16,10 +16,13 @@ died: { edtf: "812", calendar: gregorian, precision: year, derived: true, note: 
 relations:
   - { type: lived_in, target: place/qubrus, note: "From text: أهل قبرس حدثاً في ولايته فأرا", sources: [source/futuh-buldan-maarif-1407, source/muruj-al-dhahab], confidence: low }
   - { type: participated_in, target: event/fuqaha-consulta-on-cyprus, role: "الوالي المستشير", sources: [source/futuh-buldan-maarif-1407] }
+  - { type: lived_in, target: place/raqqa, note: "Al-Zirikli, al-A'lam vol. 4 p. 159: appointed over Syria and the Jazira in 193 AH and stayed as amir at Raqqa until he died.", sources: [source/al-aalam], confidence: high }
+  - { type: lived_in, target: place/mosul, note: "Al-Zirikli, al-A'lam vol. 4 p. 159: al-Hadi gave him the governorship of Mosul in 169 AH; al-Rashid dismissed him in 171.", sources: [source/al-aalam], confidence: high }
+  - { type: lived_in, target: place/damascus, note: "Al-Zirikli, al-A'lam vol. 4 p. 159: appointed over Damascus, where he stayed less than a year.", sources: [source/al-aalam], confidence: high }
 provenance:
   layer: own-research
   source: "فتوح البلدان ⁦(ط مؤسسة المعارف 1407هـ/1987م)⁩ ص 211"
   generated_by: "Devin (SWE-2 High) from Apple Vision OCR"
   run: lib-futuh-buldan-batch-11
-sources: [source/futuh-buldan-maarif-1407, source/muruj-al-dhahab]
+sources: [source/futuh-buldan-maarif-1407, source/muruj-al-dhahab, source/al-aalam]
 status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 High)" }

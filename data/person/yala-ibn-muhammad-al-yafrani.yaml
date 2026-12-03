@@ -23,9 +23,10 @@ died:
   precision: year
   status: tradition
   derived: true
-  note: قتل في فتك جوهر به سنة 347هـ؛ التحويل مشتق.
+  note: قتل في فتك جوهر به سنة 347هـ؛ التحويل مشتق. ويذكر الزركلي وفاته سنة 347هـ {cite:al-aalam vol. 8 p. 204}.
   sources:
   - source/tarikh-ibn-khaldun-ibar
+  - source/al-aalam
 wings: [people]
 periods: [period/abbasid-fragmentation]
 regions: [maghreb]
@@ -37,6 +38,7 @@ relations:
 - { type: ruled_over, target: place/wahran, sources: [source/tarikh-ibn-khaldun-ibar], confidence: low, note: "en: 'Ya'la ibn Muhammad ibn Salih al-Yafrani, amir of Zanata in the Maghreb; succeeding his father killed by a" }
 sources:
 - source/tarikh-ibn-khaldun-ibar
+- source/al-aalam
 provenance:
   layer: own-research
   source: ابن خلدون، العبر — الدولة الأولى لبني يفرن، ص1810 ⁦(طبعة هيليوبوليس)⁩

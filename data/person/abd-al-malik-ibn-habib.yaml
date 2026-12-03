@@ -18,9 +18,12 @@ provenance:
   generated_by: "Devin (SWE-2 High) from Apple Vision OCR"
   run: lib-nafh-tib-batch-11
 external_ids: { wikidata: "Q12223823", viaf: "100258612", biblissima: "Q16822" }
-sources: [source/nafh-tib-maqqari, source/wikidata, source/biblissima]
+sources: [source/nafh-tib-maqqari, source/wikidata, source/biblissima, source/al-aalam]
 status: { review: draft, completeness: 2, generated_by: "en label draft (Claude Haiku 5.5, batch 1); Devin (SWE-2 High)" }
 born: { edtf: "790", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Tartib al-Madarik (Qadi Iyad: 174–238 AH) Confirmed on 13 November 2026 against Wikidata Q12223823 (P569, a statement with a reference), item revision 2567390154.", sources: [source/wikidata] }
-died: { edtf: "853", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Tartib al-Madarik (Qadi Iyad: 174–238 AH) Confirmed on 13 November 2026 against Wikidata Q12223823 (P570, a statement with a reference), item revision 2567390154.", sources: [source/wikidata] }
+died: { edtf: "853", calendar: gregorian, precision: year, status: debated, derived: true, note: "Al-Zirikli, al-A'lam vol. 4 p. 157: 238 AH = 853 CE, with a footnote that Jadhwat al-Muqtabis gives Saturday 12 Dhu al-Hijja 239 and elsewhere says the year is disputed. Date-enrichment pass; source: Tartib al-Madarik (Qadi Iyad: 174–238 AH) Confirmed on 13 November 2026 against Wikidata Q12223823 (P570, a statement with a reference), item revision 2567390154.", sources: [source/wikidata, source/al-aalam] }
 relations:
   - { type: lived_in, target: place/al-andalus, note: "From text: عالم الأندلس في عصره", sources: [source/nafh-tib-maqqari], confidence: low }
+  - { type: lived_in, target: place/cordoba, note: "Al-Zirikli, al-A'lam vol. 4 p. 157: lived in Cordoba.", sources: [source/al-aalam], confidence: high }
+  - { type: died_in, target: place/cordoba, note: "Al-Zirikli, al-A'lam vol. 4 p. 157: returned from Egypt to al-Andalus and died in Cordoba.", sources: [source/al-aalam], confidence: high }
+  - { type: traveled_to, target: place/misr, note: "Al-Zirikli, al-A'lam vol. 4 p. 157: visited Egypt.", sources: [source/al-aalam], confidence: high }

@@ -1,6 +1,6 @@
 id: person/tamim-ibn-al-muizz-badis
 class: person
-label: { ar: "تميم بن المعز بن باديس" }
+label: { ar: "تميم بن المعز بن باديس", en: "Tamim ibn al-Mu'izz ibn Badis" }
 names:
   - { value: "أبو يحيى تميم بن المعز بن باديس الصنهاجي", kind: full }
 summary:
@@ -33,6 +33,10 @@ died:
   derived: true
   note: "توفي ليلة السبت متع رجب سنة إحدى وخمسمائة عن تسع وسبعين سنة {cite:shadharat-dhahab p. 483}؛ التحويل مشتق."
 relations:
+  - { type: born_in, target: place/sabra, confidence: medium, note: "Ibn Khallikan: born at al-Mansuriyya, called Sabra, in Ifriqiya. {cite:wafayat-ayan vol. 1 p. 305}", sources: [source/wafayat-ayan] }
+  - { type: lived_in, target: place/al-mahdiyya, confidence: high, note: "His father made him governor of al-Mahdiyya in 445 AH. {cite:wafayat-ayan vol. 1 p. 305}", sources: [source/wafayat-ayan, source/al-aalam] }
+  - { type: died_in, target: place/al-mahdiyya, confidence: high, note: "Al-Zirikli: he died at al-Mahdiyya. {cite:al-aalam vol. 2 p. 88}", sources: [source/al-aalam] }
+  - { type: buried_in, target: place/monastir, confidence: medium, note: "Ibn Khallikan: buried in his palace, then moved to the palace of al-Sayyida at al-Munastir. {cite:wafayat-ayan vol. 1 p. 305}", sources: [source/wafayat-ayan] }
   - { type: child_of, target: person/al-muizz-ibn-badis, sources: [source/shadharat-dhahab] }
   - { type: ruler_of, target: place/ifriqiya, sources: [source/shadharat-dhahab] }
 provenance:
@@ -40,5 +44,5 @@ provenance:
   source: "شذرات الذهب لابن العماد — الجزء الرابع، ممسوح مكتبة الحصاد (AAlexandrina-223861)، قراءة آبل فيجن"
   generated_by: "Devin (SWE-2 High) from Apple Vision OCR"
   run: lib-shadharat-batch-111
-sources: [source/shadharat-dhahab]
+sources: [source/shadharat-dhahab, source/wafayat-ayan, source/al-aalam]
 status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 High)" }

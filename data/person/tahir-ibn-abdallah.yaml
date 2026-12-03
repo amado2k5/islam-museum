@@ -11,10 +11,12 @@ summary:
   id: "Tahir ibn Abdullah ibn Tahir; ayahnya menaklukkan tanah al-Fawziyah dan menaklukkan tempat-tempat yang belum pernah dicapai oleh siapa pun sebelumnya."
 periods: [period/abbasid-early]
 wings: [people]
-died: { edtf: "862", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Tarikh al-Tabari / EI2" }
+died: { edtf: "862", hijri: "0248", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Tarikh al-Tabari / EI2" }
 relations:
+  - { type: ruled_over, target: place/khorasan, confidence: high, note: "Al-Zirikli: he governed Khorasan for eighteen years after his father and died in office. {cite:al-aalam vol. 3 p. 222}", sources: [source/al-aalam] }
+  - { type: child_of, target: person/abd-allah-ibn-tahir, confidence: high, note: "Al-Zirikli: Tahir ibn Abd Allah ibn Tahir; he took over Khorasan after his father's death. {cite:al-aalam vol. 3 p. 222}", sources: [source/al-aalam] }
   - { type: lived_in, target: place/khorasan, sources: [source/futuh-buldan-maarif-1407] }
-sources: [source/futuh-buldan-maarif-1407]
+sources: [source/futuh-buldan-maarif-1407, source/al-aalam]
 status: { review: draft, completeness: 1 }
 provenance:
   layer: own-research

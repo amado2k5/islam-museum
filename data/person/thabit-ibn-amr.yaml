@@ -19,14 +19,14 @@ summary:
 wings: [people]
 regions: [arabia]
 periods: [period/prophetic-era]
-sources: [source/al-aalam]
+sources: [source/al-aalam, source/usd-ghaba]
 died: { edtf: "0625-03", hijri: "0003-10", calendar: julian, precision: month, status: tradition, derived: true, note: "Killed at Uhud, after Ibn Ishaq (al-Isaba p. 179); CE year converted from the Hijri", sources: [source/ibn-hajar-isaba] }
 relations:
   - { type: lived_in, target: place/medina, confidence: low, note: "Companion-era figure of the Medinan community (regions: arabia).", sources: [source/al-aalam] }
   - { type: member_of, target: group/sahaba, sources: [source/al-aalam]}
   - { type: member_of, target: group/banu-al-najjar, note: "al-Isaba p. 179", sources: [source/ibn-hajar-isaba] }
   - { type: member_of, target: group/ansar, note: "al-Isaba p. 179", sources: [source/ibn-hajar-isaba] }
-  - { type: participated_in, target: event/battle-of-badr, note: "al-Isaba p. 179", sources: [source/ibn-hajar-isaba] }
+  - { type: participated_in, target: event/battle-of-badr, note: "al-Isaba p. 179. Ibn al-Athir reports from Abu Umar that he fought at Badr, and that Ibn Ishaq did not count him among the Badr fighters; Abu Nu'aym and Musa ibn Uqba list him. {cite:usd-ghaba vol. 1 p. 274}", sources: [source/ibn-hajar-isaba, source/usd-ghaba] }
   - { type: participated_in, target: event/battle-of-uhud, note: "al-Isaba p. 179", sources: [source/ibn-hajar-isaba] }
   - { type: died_in, target: place/uhud, note: "al-Isaba p. 179", sources: [source/ibn-hajar-isaba] }
 external_ids:

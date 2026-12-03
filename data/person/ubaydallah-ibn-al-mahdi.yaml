@@ -11,13 +11,12 @@ summary:
   id: "Ubayd Allah ibn al-Mahdi al-Abbasi; al-Rashid memberinya tanah pertanian di Ahwaz, sehingga muncul keraguan tentangnya. Ia mengumpulkan kelompok kepada al-Ma'mun dan memerintahkan inspeksi serta inspeksi. Apa pun yang tidak pasti, dilakukan, dan yang diragukan disebut 'meragukan' (yang meragukan), dan ini diketahui dalam Ahwaz."
 periods: [period/abbasid-early]
 wings: [people]
-sources: [source/futuh-buldan-maarif-1407]
+sources: [source/futuh-buldan-maarif-1407, source/al-aalam]
 status: { review: draft, completeness: 1 }
 provenance:
   layer: own-research
   generated_by: "Devin (SWE-2 High)"
   extraction_flow: "Apple Vision OCR -> manual extraction"
-born: { edtf: "771", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Tarikh Baghdad (al-Khatib al-Baghdadi)" }
-died: { edtf: "811", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Tarikh Baghdad (al-Khatib al-Baghdadi)" }
+died: { edtf: "810", hijri: "0194", calendar: gregorian, precision: year, status: tradition, note: "194 AH = 810 CE as al-Zirikli gives them. {cite:al-aalam vol. 4 p. 196}", sources: [source/al-aalam] }
 relations:
   - { type: lived_in, target: place/al-ahwaz, confidence: low, note: "The only place named in the record; specific residence or role there is assumed from context but not separately documented.", sources: [source/futuh-buldan-maarif-1407] }

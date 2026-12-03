@@ -19,7 +19,7 @@ summary:
 wings: [people]
 regions: [levant-iraq]
 periods: [period/buyid-seljuk-fatimid-era]
-sources: [source/al-aalam, source/alam-zirikli-dar-al-ilm-2002]
+sources: [source/al-aalam, source/alam-zirikli-dar-al-ilm-2002, source/wafayat-ayan, source/shadharat-dhahab]
 external_ids:
   wikidata: Q12223774
 provenance:
@@ -31,7 +31,7 @@ provenance:
 status:
   review: draft
   completeness: 3
-died: { edtf: "1028", calendar: gregorian, precision: year, derived: true, note: "Al-Zirikli, al-A'lam vol. 4 p. 152: 419 AH = 1028 CE.", sources: [source/alam-zirikli-dar-al-ilm-2002] }
+died: { edtf: "1028", hijri: "0419", calendar: gregorian, precision: year, derived: true, note: "Al-Zirikli, al-A'lam vol. 4 p. 152: 419 AH = 1028 CE. Ibn Khallikan, Wafayat al-A'yan vol. 3 p. 235, gives Sunday the ninth of Shawwal 419 AH, aged eighty or more; Ibn al-Imad, Shadharat al-Dhahab vol. 5 p. 94, lists him in 419 AH. A tabular conversion puts 9 Shawwal 419 on a Thursday, so the day is left to the source.", sources: [source/alam-zirikli-dar-al-ilm-2002, source/wafayat-ayan, source/shadharat-dhahab] }
 born: { edtf: "950", calendar: gregorian, precision: year, derived: true, note: "Al-Zirikli, al-A'lam vol. 4 p. 152: 339 AH = 950 CE.", sources: [source/alam-zirikli-dar-al-ilm-2002] }
 relations:
   - { type: lived_in, target: place/sur, note: "Place association from the person's nisba/name ⁦(الصوري)⁩; denotes association, not proven residence.", sources: [source/al-aalam], confidence: low }
