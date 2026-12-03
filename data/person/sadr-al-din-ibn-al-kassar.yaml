@@ -2,13 +2,12 @@ id: person/sadr-al-din-ibn-al-kassar
 class: person
 label: { ar: "صدر الدين ابن الكسار الحافظ", en: "Sadr al-Din ibn al-Kassar", es: "Sadr al-Din ibn al-Kassar", fr: "Sadr al-Din ibn al-Kassar", ur: "صدرالدین ابن الکسار" }
 names:
-  - { value: "صدر الدين أبو عبد الله محمد بن إبراهيم بن عبد الله بن محمد بن الكسار الجزري الحافظ", kind: full }
-born: { edtf: "1229~", hijri: "0626", calendar: julian, precision: year, status: tradition, derived: true, note: "ولد سنة ست وعشرين وستمائة {cite:shadharat-dhahab p. 771}." }
-died: { edtf: "1299-04~", hijri: "0698-07", calendar: julian, precision: month, status: tradition, derived: true, note: "توفي في رجب ودفن بمقبرة باب حرب {cite:shadharat-dhahab p. 772}." }
+  - { value: "صدر الدين أبو عبد الله أحمد بن محمد بن الأنجب بن الكسار الواسطي الأصل البغدادي", kind: full }
+born: { edtf: "1229~", hijri: "0626", calendar: julian, precision: year, status: tradition, derived: true, note: "ولد سنة ست وعشرين وستمائة {cite:shadharat-dhahab vol. 7 p. 771}." }
+died: { edtf: "1299-04~", hijri: "0698-07", calendar: julian, precision: month, status: tradition, derived: true, note: "توفي في رجب ودفن بمقبرة باب حرب {cite:shadharat-dhahab vol. 7 p. 771}." }
 summary:
-  ar: "الحافظ الجزري؛ سمع من ابن البخاري وجماعة، وكتب حديثاً كثيراً بخطّ حسن، وكان يلبس الخرق ولا يحسن الزيارة، وآخر عمره فتحت له مدرسة دريجة {cite:shadharat-dhahab p. 771-772}."
-  tr: "El-Hafız el-Cezeri; İbn el-Buhari ve bir gruptan dinledi ve iyi el yazısıyla birçok hadis yazdı. Bez giyerdi ama iyi ziyaret yapmadı. Hayatının sonunda onun için Daricah Okulu açıldı {cite:shadharat-dhahab p. 771-772}."
-  id: "Al-Hafiz al-Jazari; ia mendengar dari Ibn al-Bukhari dan kelompoknya serta menulis banyak hadits dengan tulisan tangan yang baik. Ia mengenakan pakaian compang-camping tetapi tidak melakukan kunjungan yang baik. Pada akhir hidupnya, Sekolah Darijah dibuka untuknya {cite:shadharat-dhahab p. 771-772}."
+  ar: "صدر الدين أبو عبد الله أحمد بن محمد بن الأنجب بن الكسار، واسطي الأصل بغدادي، المحدث الحافظ الحنبلي؛ ولد سنة 626هـ وسمع ببغداد وواسط وعُني بالحديث، وتوفي في رجب سنة 698هـ ودُفن بمقبرة باب حرب {cite:shadharat-dhahab vol. 7 p. 771}."
+  en: "Sadr al-Din Abu Abd Allah Ahmad ibn Muhammad ibn al-Anjab ibn al-Kassar, Wasiti by origin and Baghdadi, Hanbali hadith scholar and hafiz; born 626 AH, heard in Baghdad and Wasit, devoted to hadith, died Rajab 698 AH and buried in the Bab Harb cemetery {cite:shadharat-dhahab vol. 7 p. 771}."
 gender: male
 roles: [scholar, teacher]
 wings: [people]
@@ -18,17 +17,18 @@ faith:
   - value: sunni
     basis: tradition
 relations:
-  - { type: died_in, target: place/damascus, sources: [source/shadharat-dhahab] }
+  - { type: lived_in, target: place/baghdad, note: "From the nisba al-Baghdadi and his burial at Bab Harb; denotes association, not proven residence.", sources: [source/shadharat-dhahab], confidence: low }
+  - { type: lived_in, target: place/wasit, note: "Wasiti by origin; he also heard hadith in Wasit.", sources: [source/shadharat-dhahab], confidence: low }
 sources: [source/shadharat-dhahab]
 status:
   review: published
   completeness: 3
 provenance:
   layer: own-research
-  source: "شذرات الذهب — ابن العماد ⁦(ج7، سنة 698)⁩، قراءة آبل فيجن"
-  generated_by: "Devin (SWE-2 Medium)"
-  model: "SWE-2 Medium"
-  run: prose-fill-persons-batch88
+  source: "Ibn al-Imad, Shadharat al-Dhahab, vol. 7 p. 771 (year 698 AH)"
+  generated_by: "Claude Code subagent (prose-gaps drafter)"
+  model: claude-sonnet-5-5
+  run: prose-gaps-vast-52
 occupations:
   - job: job/teacher
     kind: secondary

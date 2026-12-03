@@ -1,20 +1,15 @@
 id: person/al-sadr-al-bakri
 class: person
-label: { ar: "الصدر البكري", en: "al-Sadr al-Bakri", fr: "al-Sadr al-Bakri", es: "al-Sadr al-Bakri", ur: "الصدر البکری" }
+label: {ar: "الصدر البكري", en: "al-Sadr al-Bakri", fr: "al-Sadr al-Bakri", es: "al-Sadr al-Bakri", ur: "الصدر البکری"}
 names:
-  - { value: "الصدر البكري أبو علي الحسن بن محمد بن محمد بن محمد بن عمروك التيمي النيسابوري ثم الدمشقي الصوفي الحافظ", kind: full }
-born: { edtf: "1178", hijri: "0574", calendar: julian, precision: year, status: tradition, derived: true, note: "ولد سنة أربع وسبعين وخمسمائة {cite:shadharat-dhahab p. 282}." }
-died: { edtf: "1258~", hijri: "0656", calendar: julian, precision: year, status: tradition, derived: true, note: "توفي سنة ست وخمسين وستمائة {cite:shadharat-dhahab p. 282}." }
+  - {value: "الصدر البكري أبو علي الحسن بن محمد بن محمد بن محمد بن عمروك التيمي النيسابوري ثم الدمشقي الصوفي الحافظ", kind: full}
+born: {edtf: "1178", hijri: "0574", calendar: julian, precision: year, status: tradition, derived: true, note: "ولد سنة أربع وسبعين وخمسمائة {cite:shadharat-dhahab p. 282}."}
+died: {edtf: 1258~, hijri: '0656', calendar: julian, precision: year, status: tradition, derived: true, note: 'al-Zirikli prints 656 AH = 1258 CE; the manuscript al-Tibyan, cited in his note, lists him among the deaths of 657 AH. {cite:al-aalam vol. 2 p. 215}', sources: [source/al-aalam]}
 summary:
-  ar: "الصوفي الحافظ؛ سمع بمكة من عمز الميانشي وبدمشق من ابن طبرزد وبخراسان من أبي روح وبإصبهان {cite:shadharat-dhahab p. 282}."
-  en: "The Sufi hafiz (b. 574, d. 656) — of Nishapur then Damascus; heard at Mecca, Damascus, Khurasan and Isfahan {cite:shadharat-dhahab p. 282}."
-  fr: "Le hafiz soufi (né en 574, mort en 656) – de Nichapour puis Damas ; entendu à La Mecque, Damas, Khurasan et Ispahan {cite:shadharat-dhahab p. 282}."
-  es: "El sufí hafiz (n. 574, m. 656) — de Nishapur y luego Damasco; escuchado en La Meca, Damasco, Khurasan e Isfahan {cite:shadharat-dhahab p. 282}."
-  ur: "صوفی حافظ ⁦(پیدائش 574، وفات 656)⁩ - نیشاپور پھر دمشق کے؛ مکہ، دمشق، خراسان اور اصفہان میں سنا ہے 282}۔"
-  tr: "Sufi ve Hafız; Mekke'de Amz el-Mayanşi'den, Şam'da İbn Tabarzad'dan, Horasan'da Ebu Ruh'tan ve İsfahan'da (atı:şadharat-dhahab, s. 282}"
-  id: "Sufi dan Hafiz; ia mendengar di Mekah dari Amz al-Mayanshi, di Damaskus dari Ibn Tabarzad, di Khurasan dari Abu Ruh, dan di Isfahan {cite:shadharat-dhahab p. 282}."
+  ar: "الحسن بن محمد ابن عمروك التيمي النيسابوري ثم الدمشقي، أبو علي، صدر الدين البكري؛ من حفاظ الحديث وضعفه بعضهم، وله اشتغال بالتأريخ؛ استقر بدمشق وولي مشيخة الشيوخ والحسبة، ورحل إلى مصر فمات بها؛ عاش من 574هـ إلى 656هـ ⁦(1178 - 1258م)⁩ {cite:al-aalam vol. 2 p. 215}."
+  en: "Al-Hasan ibn Muhammad ibn Amruk al-Taymi, of Nishapur and then Damascus, Abu Ali, Sadr al-Din al-Bakri; a hadith memoriser whom some judged weak, who also worked in history; settled at Damascus, held the headship of the shaykhs and the market inspectorate, and died in Egypt; lived 574 to 656 AH (1178 to 1258 CE) {cite:al-aalam vol. 2 p. 215}."
 gender: male
-roles: [scholar, mystic, muhaddith]
+roles: [scholar, mystic, muhaddith, historian]
 wings: [people]
 periods: [period/crusades-ayyubid-mamluk]
 regions: [persia-central-asia, levant-iraq]
@@ -22,17 +17,18 @@ faith:
   - value: sunni
     basis: tradition
 relations:
-  - { type: died_in, target: place/damascus, sources: [source/shadharat-dhahab] }
-sources: [source/shadharat-dhahab]
+  - {type: lived_in, target: place/damascus, note: 'al-Zirikli: he settled at Damascus.', sources: [source/al-aalam]}
+  - {type: died_in, target: place/misr, note: 'al-Zirikli: he travelled to Egypt and died there; the earlier card gave Damascus.', sources: [source/al-aalam], confidence: medium}
+sources: [source/shadharat-dhahab, source/al-aalam]
 status:
   review: published
   completeness: 3
 provenance:
   layer: own-research
-  source: "شذرات الذهب — ابن العماد ⁦(ج5، سنة 656)⁩، قراءة آبل فيجن"
-  generated_by: "Devin (SWE-2 Medium)"
-  model: "SWE-2 Medium"
-  run: prose-fill-persons-batch87
+  source: al-Zirikli, al-A'lam, vol. 2 p. 215 (entry read in full from the extracted text); Ibn al-Imad, Shadharat al-Dhahab p. 282 (earlier card)
+  generated_by: Claude Code subagent (prose-gaps drafter)
+  model: claude-sonnet-5-5
+  run: prose-gaps-vast-51
 occupations:
   - job: job/muhaddith
     kind: secondary

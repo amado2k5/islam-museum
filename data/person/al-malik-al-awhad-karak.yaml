@@ -1,18 +1,13 @@
 id: person/al-malik-al-awhad-karak
 class: person
-label: { ar: "الملك الأوحد صاحب الكرك", en: "al-Malik al-Awhad, lord of Karak", es: "al-Malik al-Awhad, lord of Karak", fr: "al-Malik al-Awhad, lord of Karak", ur: "الملک العواد، کرک کا آقا" }
+label: {ar: "الملك الأوحد صاحب الكرك", en: "al-Malik al-Awhad, lord of Karak", es: "al-Malik al-Awhad, lord of Karak", fr: "al-Malik al-Awhad, lord of Karak", ur: "الملک العواد، کرک کا آقا"}
 names:
-  - { value: "الملك الأوحد نجم الدين يوسف بن الناصر داود بن المعظم", kind: full }
-born: { edtf: "1231~", hijri: "0628~", calendar: julian, precision: year, status: tradition, derived: true, note: "توفي وله سبعون سنة {cite:shadharat-dhahab p. 774}." }
-died: { edtf: "1299-09~", hijri: "0698-12", calendar: julian, precision: month, status: tradition, derived: true, note: "توفي بالقدس في ذي الحجة وله سبعون سنة {cite:shadharat-dhahab p. 774}." }
+  - {value: "الملك الأوحد نجم الدين يوسف بن الناصر داود بن المعظم", kind: full}
+born: {edtf: "1231~", hijri: "0628~", calendar: julian, precision: year, status: tradition, derived: true, note: "توفي وله سبعون سنة {cite:shadharat-dhahab p. 774}."}
+died: {edtf: "1299-09~", hijri: "0698-12", calendar: julian, precision: month, status: tradition, derived: true, note: "توفي بالقدس في ذي الحجة وله سبعون سنة {cite:shadharat-dhahab p. 774}."}
 summary:
-  ar: "صاحب الكرك من بيت أيوب، ابن الناصر داود؛ سمع من ابن اللتي وروى عنه الدمياطي في معجمه، وتوفي بالقدس في ذي الحجة وله سبعون سنة {cite:shadharat-dhahab p. 774}."
-  en: "Lord of Karak from the house of Ayyub, son of al-Nasir Dawud; he heard from Ibn al-Lati, and al-Dimyati transmitted from him in his Mu'jam, and he died in Jerusalem in Dhu'l-Hijja, aged seventy {cite:shadharat-dhahab p. 774}."
-  es: "Señor de Karak de la casa de Ayyub, hijo de al-Nasir Dawud; escuchó de Ibn al-Lati, y al-Dimyati transmitió de él en su Mu'jam, y murió en Jerusalén en Dhu'l-Hijja, a la edad de setenta años {cite:shadharat-dhahab p. 774}."
-  fr: "Seigneur de Karak de la maison d'Ayyub, fils d'al-Nasir Dawud; il a entendu d'Ibn al-Lati, et al-Dimyati a transmis de lui dans son Mu'jam, et il est mort à Jérusalem en Dhu'l-Hijja, à l'âge de soixante-dix ans {cite:shadharat-dhahab p. 774}."
-  ur: "کرک کے رب ایوب کے گھر سے، الناصر داؤد کے بیٹے؛ انہوں نے ابن لاطی سے سنا، اور الدمیاطی نے ان سے اپنے معجم میں نقل کیا، اور ان کی وفات یروشلم میں ذی الحجہ میں ستر سال کی عمر میں ہوئی. 774}۔"
-  tr: "Karak'ın sahibi Eyyub Hanedanı'ndan İbn el-Nasir Davud'dur; İbn el-Latti'den duymuştur ve el-Dimyati sözlüğünde ondan rivayet etmiştir. Kudüs'te Zhu'l-Hecce'de yetmiş yaşında vefat etti {cite:shadharat-dhahab p. 774}."
-  id: "Pemilik Karak berasal dari Wangsa Ayyub, Ibn al-Nasir Dawood; ia mendengar dari Ibn al-Latti, dan al-Dimyati menceritakan darinya dalam kamusnya. Ia meninggal di Yerusalem dalam Dhu al-Hijjah pada usia tujuh puluh {cite:shadharat-dhahab p. 774}."
+  ar: "يوسف، نجم الدين الأوحد الثاني، ابن داود الناصر صاحب الكرك ابن عيسى المعظم ابن العادل الأيوبي؛ من أمراء الدولة الأيوبية، له اشتغال في الحديث، وكان ناظر القدس وتوفي بها؛ سمع من ابن اللتي وروى عنه الدمياطي، وعاش من 628هـ إلى 698هـ ⁦(1230 - 1299م)⁩ {cite:al-aalam vol. 8 p. 230}."
+  en: "Yusuf, Najm al-Din al-Awhad al-Thani, son of Dawud al-Nasir, lord of Karak, son of Isa al-Mu'azzam, son of al-Adil the Ayyubid; a prince of the Ayyubid state who worked in hadith, was overseer of Jerusalem and died there; he heard from Ibn al-Lati and al-Dimyati transmitted from him; lived 628 to 698 AH (1230 to 1299 CE) {cite:al-aalam vol. 8 p. 230}."
 gender: male
 roles: [emir, scholar]
 wings: [people]
@@ -33,15 +28,14 @@ occupations:
     note: "merge-map link from role 'scholar', Job Browser linking wave 31"
     sources: [source/shadharat-dhahab]
 relations:
-  - { type: died_in, target: place/jerusalem, note: "From text: died in Jerusalem", sources: [source/shadharat-dhahab] }
-  - { type: died_in, target: place/jerusalem, sources: [source/shadharat-dhahab] }
-sources: [source/shadharat-dhahab]
+  - {type: died_in, target: place/jerusalem, note: 'al-Zirikli: he was overseer (nazir) of Jerusalem and died there.', sources: [source/al-aalam, source/shadharat-dhahab]}
+sources: [source/shadharat-dhahab, source/al-aalam]
 status:
   review: published
   completeness: 3
 provenance:
   layer: own-research
-  source: "شذرات الذهب — ابن العماد ⁦(ج7، سنة 698)⁩، قراءة آبل فيجن"
-  generated_by: "Devin (SWE-2 Medium)"
-  model: "SWE-2 Medium"
-  run: prose-fill-persons-batch88
+  source: al-Zirikli, al-A'lam, vol. 8 p. 230 (entry read in full from the extracted text); Ibn al-Imad, Shadharat al-Dhahab p. 774 (earlier card)
+  generated_by: Claude Code subagent (prose-gaps drafter)
+  model: claude-sonnet-5-5
+  run: prose-gaps-vast-51

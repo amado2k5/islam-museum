@@ -20,17 +20,16 @@ summary:
 wings: [people]
 regions: [arabia]
 periods: [period/umayyad]
-died: { edtf: "741", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Ibn al-Jazari" }
+died: { edtf: "741", hijri: "0123", calendar: gregorian, precision: year, status: tradition, sources: [source/al-aalam, source/fiqh-mawsua-kuwaitiyya-noor-v3], note: "Al-Zirikli, al-A'lam vol. 6 p. 189: 123 AH = 741 CE." }
 relations:
   - { type: lived_in, target: place/mecca, confidence: low, note: "Associated with Mecca per the record's own summary text; relation type pending review.", sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3] }
-sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3]
+sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3, source/al-aalam]
 provenance:
   layer: own-research
-  source: "الموسوعة الفقهية الكويتية، نسخة نور بوك، ملحق تراجم الفقهاء، scan p.13343"
-  generated_by: "Claude Haiku 5.5"
-  model: claude-haiku-5-5
-  run: mawsua-w08-28
+  source: "al-Zirikli, al-A'lam, vol. 6 p. 189; Mawsuat al-Fiqh al-Kuwaitiyya p. 13343"
+  generated_by: "Claude Code subagent (prose-gaps drafter)"
+  model: claude-sonnet-5-5
+  run: prose-gaps-vast-53
 status:
-  review: draft
-  completeness: 1
-  generated_by: "Claude Haiku 5.5; appendix biography from the Mawsu'a fiqhiyya (Noor copy), scan p.13343; dates as printed"
+  review: published
+  completeness: 3

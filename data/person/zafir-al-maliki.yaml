@@ -1,8 +1,8 @@
 id: person/zafir-al-maliki
 class: person
-label: { ar: "ظافر شيخ المالكية" }
+label: {ar: "ظافر شيخ المالكية"}
 names:
-  - { value: "ظافر بن الحسين أبو منصور الأزدي المصري شيخ المالكية", kind: full }
+  - {value: "ظافر بن الحسين أبو منصور الأزدي المصري شيخ المالكية", kind: full}
 summary:
   ar: "ظافر بن الحسين أبو منصور الأزدي المصري شيخ المالكية؛ كان منتصباً للإفادة والفتيا وانتفع به بشر كثير، وتوفي بمصر في جمادى الآخرة سنة سبع وتسعين وخمسمائة {cite:shadharat-dhahab p. 809}."
   en: "Zafir b. al-Husayn Abu Mansur al-Azdi of Egypt, shaykh of the Malikis; he stood for teaching and fatwa, and many profited by him; he died in Egypt in Jumada II 597 {cite:shadharat-dhahab p. 809}."
@@ -13,7 +13,7 @@ summary:
   id: "Dhafir ibn al-Husayn Abu Mansur al-Azdi al-Masri, sheikh Maliki; ia diangkat untuk memberikan nasihat dan mengeluarkan fatwa, memberikan manfaat bagi banyak orang, dan meninggal di Mesir pada Jumada al-Akhirah pada tahun lima ratus sembilan puluh tujuh {cite:shadharat-dhahab p. 809}."
 gender: male
 wings: [people]
-roles: [scholar]
+roles: [scholar, mufti]
 periods: [period/crusades-ayyubid-mamluk]
 regions: [egypt-nile]
 died:
@@ -26,13 +26,14 @@ died:
   note: "توفي بمصر في جمادى الآخرة سنة سبع وتسعين {cite:shadharat-dhahab p. 809}؛ التحويل مشتق."
 provenance:
   layer: own-research
-  source: "شذرات الذهب لابن العماد — الجزء الرابع، ممسوح مكتبة الحصاد (AAlexandrina-223861)، قراءة آبل فيجن"
-  generated_by: "Devin (SWE-2 Medium)"
-  model: "SWE-2 Medium"
-  run: prose-fill-persons-batch116
+  source: Ibn al-Imad, Shadharat al-Dhahab, vol. 6 p. 537 (entry read in full from the extracted text); the earlier card read another printing (p. 809)
+  generated_by: Claude Code subagent (prose-gaps drafter)
+  model: claude-sonnet-5-5
+  run: prose-gaps-vast-51
 sources: [source/shadharat-dhahab]
 status:
   review: published
   completeness: 3
 relations:
-  - { type: lived_in, target: place/misr, confidence: low, note: "Association inferred from the nisba 'المصري'; specific birthplace or residence is not individually documented.", sources: [source/shadharat-dhahab] }
+  - {type: lived_in, target: place/misr, confidence: low, note: "Association inferred from the nisba 'المصري'; specific birthplace or residence is not individually documented.", sources: [source/shadharat-dhahab]}
+traditions: [sunni-maliki]

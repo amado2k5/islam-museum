@@ -10,18 +10,21 @@ summary:
   tr: "El-Mu'tadid onu 283 Hicri yılında El-Selam şehrinde yargıç olarak atadı, görevden aldı ve doğu tarafına atadı. O, şair olan oğlu Yusuf bin Ya'qub'u hicveden Ebu Hazim'dir: 'Aranızda Bağdat halkı kibirlendi; hepiniz Ebu Hazim için bir kurbansınız.' {cite:muruj-al-dhahab p. 620,636}."
   id: "Al-Mu'tadid mengangkatnya sebagai hakim di kota Al-Salam pada tahun 283 H, menggulingkannya, dan menugaskannya ke sisi timur. Dia adalah Abu Hazim, yang putranya, penyair, menyindir Yusuf ibn Ya'qub: 'Rakyat Baghdad di antara kalian telah menjadi sombong; kalian semua adalah korban untuk Abu Hazim.' {cite:muruj-al-dhahab p. 620,636}."
 gender: male
+roles: [qadi]
 wings: [people]
 provenance:
   layer: own-research
-  source: "المسعودي، مروج الذهب وأهل المعاجن"
-  generated_by: "Devin (SWE-2 Medium)"
-  model: "SWE-2 Medium"
-  run: prose-fill-persons-batch31
-born: { edtf: "823", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Tarikh Baghdad (al-Khatib al-Baghdadi)" }
-died: { edtf: "909", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Tarikh Baghdad (al-Khatib al-Baghdadi)" }
+  source: "Ibn al-Imad, Shadharat al-Dhahab, vol. 3 p. 414; al-Zirikli, al-A'lam, vol. 8 p. 258; al-Mas'udi, Muruj al-Dhahab pp. 620, 636; Ibn al-Jawzi, al-Muntazam"
+  generated_by: "Claude Code subagent (prose-gaps drafter)"
+  model: claude-sonnet-5-5
+  run: prose-gaps-vast-53
+born: { edtf: "823", hijri: "0208", calendar: gregorian, precision: year, status: tradition, sources: [source/shadharat-dhahab, source/al-aalam] }
+died: { edtf: "910", hijri: "0297", calendar: gregorian, precision: year, status: tradition, sources: [source/shadharat-dhahab, source/al-aalam], note: "297 AH; al-Zirikli gives 910 CE, the earlier card 909 CE (same Hijri year)." }
 relations:
-  - { type: born_in, target: place/baghdad, sources: [source/muruj-al-dhahab], confidence: low, note: "ar: 'ولاه المعتضد القضاء بمدينة السلام سنة ثلاث وثمانين ومائتين وخلع عليه وانتدبه للجانب الشرقي، وهو أبو حازم " }
-sources: [source/muruj-al-dhahab]
+  - { type: lived_in, target: place/baghdad, sources: [source/al-aalam, source/muntazam-ibn-al-jawzi] }
+  - { type: lived_in, target: place/basra, sources: [source/al-aalam] }
+  - { type: lived_in, target: place/wasit, sources: [source/al-aalam] }
+sources: [source/muruj-al-dhahab, source/shadharat-dhahab, source/al-aalam, source/muntazam-ibn-al-jawzi]
 status:
   review: published
   completeness: 3

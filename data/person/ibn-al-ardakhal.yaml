@@ -17,10 +17,15 @@ wings: [people]
 periods: [period/crusades-ayyubid-mamluk]
 relations:
   - { type: lived_in, target: place/mosul, confidence: low, note: "Associated with Mosul per the record's own summary text; relation type pending review.", sources: [source/wafayat-ayan] }
+  - { type: born_in, target: place/mosul, sources: [source/al-aalam, source/wafayat-ayan] }
+  - { type: died_in, target: place/mayyafariqin, sources: [source/al-aalam, source/wafayat-ayan] }
 provenance:
   layer: own-research
-  source: "وفيات الأعيان لابن خلكان — الجزء الخامس ⁦(ترجمة ابن الأردخل)⁩، طبعة إحسان عباس، النص المقروء آلياً (djvu) من archive.org"
-  generated_by: "Devin (SWE-2 High) from djvu OCR text"
-  run: lib-wafayat-batch-26
-sources: [source/wafayat-ayan]
-status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 High)" }
+  source: "al-Zirikli, al-A'lam, vol. 6 p. 85; Ibn Khallikan, Wafayat al-A'yan (entry of Ibn al-Ardakhal)"
+  generated_by: "Claude Code subagent (prose-gaps drafter)"
+  model: claude-sonnet-5-5
+  run: prose-gaps-vast-52
+sources: [source/wafayat-ayan, source/al-aalam]
+status: { review: published, completeness: 3 }
+names:
+  - { value: "محمد بن الحسن بن يمن بن علي الأنصاري، أبو عبيد الله، مهذب الدين، أبو المعالي، المعروف بابن الأردخل", kind: full }

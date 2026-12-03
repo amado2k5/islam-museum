@@ -8,13 +8,8 @@ roles: [physician, writer]
 traditions: [sunni]
 died: { edtf: "1180", hijri: "0576", calendar: julian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
 summary:
-  ar: "طبيب وصيدلي وخبير بالأدوية المفردة والمركبة وتحضيرها، وله شعر، من أهل المغرب."
-  en: "A Moroccan physician and pharmacist, expert in simple and compound drugs and their preparation, who also wrote poetry."
-  es: "Médico y farmacéutico marroquí, experto en medicamentos simples y compuestos y en su preparación, que también escribía poesía."
-  fr: "Un médecin et pharmacien marocain, expert en médicaments simples et composés et en leur préparation, qui écrivait également de la poésie."
-  ur: "ایک مراکشی معالج اور فارماسسٹ، سادہ اور مرکب ادویات اور ان کی تیاری کا ماہر، جس نے شاعری بھی کی۔"
-  tr: "Bir doktor, eczacı ve tek ile bileşik ilaçlar ve bunların hazırlanması konusunda uzman, şiirleri de var, Fas'tan."
-  id: "Seorang dokter, apoteker, dan ahli obat tunggal dan majemuk serta persiapannya, dan ia memiliki puisi, ia berasal dari Maroko."
+  ar: "عمر بن علي بن البذوخ القلعي المغربي، أبو جعفر؛ عالم بالأدوية المركبة والمفردة وله معرفة بالطب، أصله من المغرب، سكن دمشق وتوفي بها سنة 576هـ؛ من كتبه حواشٍ على قانون ابن سينا وشرح فصول أبقراط أرجوزة {cite:al-aalam vol. 5 p. 55}."
+  en: "Umar ibn Ali ibn al-Baddhukh al-Qal'i al-Maghribi, Abu Ja'far, a scholar of simple and compound drugs with a knowledge of medicine, of Maghribi origin, who settled in Damascus and died there in 576 AH; his books include glosses on Ibn Sina's Canon and a verse commentary on the Aphorisms of Hippocrates {cite:al-aalam vol. 5 p. 55}."
 wings: [people]
 themes: [medicine]
 periods: [period/crusades-ayyubid-mamluk]
@@ -22,18 +17,19 @@ regions: [maghreb]
 story_roles:
   - { role: physician, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
 relations:
-  - { type: lived_in, target: place/morocco, confidence: low, note: "Associated with المغرب per the record's own summary text; relation type pending review.", sources: [source/mawsuat-a3lam-ulama-adaba] }
+  - { type: lived_in, target: place/damascus, sources: [source/al-aalam] }
+  - { type: died_in, target: place/damascus, sources: [source/al-aalam] }
 tags: [tibb-browser, tibb-tibb, tibb-dawa]
-sources: [source/mawsuat-a3lam-ulama-adaba]
+sources: [source/mawsuat-a3lam-ulama-adaba, source/al-aalam]
 status:
   review: published
   completeness: 3
 provenance:
-  layer: "own-research"
-  source: "موسوعة أعلام العلماء والأدباء ⁦(أليكسو/دار الجيل 2004)⁩ ج3 ص272"
-  generated_by: "Devin (SWE-2 Medium)"
-  model: "SWE-2 Medium"
-  run: prose-fill-persons-batch57
+  layer: own-research
+  source: "al-Zirikli, al-A'lam, vol. 5 p. 55; Mawsuat A'lam al-Ulama wa-al-Udaba"
+  generated_by: "Claude Code subagent (prose-gaps drafter)"
+  model: claude-sonnet-5-5
+  run: prose-gaps-vast-52
 occupations:
   - job: job/physician
     kind: secondary

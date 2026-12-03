@@ -7,22 +7,21 @@ gender: male
 roles: [jurist]
 traditions: [sunni]
 summary:
-  ar: "هشام الدستوائي، من أصحاب الحسن البصري وابن سيرين {cite:tabaqat-fuqaha-abbas-1981 p. 48}. لم يذكر الشيرازي تاريخ وفاته."
-  tr: "Hisham al-Dastawi'i, el-Hasan el-Basri ve İbn Sirin'in bir arkadaşı {cite:tabaqat-fuqaha-abbas-1981 p. 48}. El-Şirazi ölüm tarihinden bahsetmedi."
-  id: "Hisham al-Dastawi'i, sahabat al-Hasan al-Basri dan Ibn Sirin {cite:tabaqat-fuqaha-abbas-1981 p. 48}. Al-Shirazi tidak menyebutkan tanggal kematiannya."
+  ar: "هشام بن أبي عبد الله الحافظ البصري الدستوائي؛ سماه أبو داود أمير المؤمنين، وعدّه الشيرازي من أصحاب الحسن البصري وابن سيرين؛ توفي سنة 153هـ على الأصح {cite:shadharat-dhahab vol. 2 p. 245} {cite:tabaqat-fuqaha-abbas-1981 p. 48}."
+  en: "Hisham ibn Abi Abd Allah, the Basran hafiz al-Dastuwa'i, whom Abu Dawud called Amir al-Mu'minin and al-Shirazi counts among the companions of al-Hasan al-Basri and Ibn Sirin; died 153 AH as the sounder view {cite:shadharat-dhahab vol. 2 p. 245} {cite:tabaqat-fuqaha-abbas-1981 p. 48}."
 wings: [people]
-died: { edtf: "769", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Siyar" }
+died: { edtf: "770", hijri: "0153", calendar: gregorian, precision: year, status: tradition, derived: true, note: "Ibn al-Imad lists his death in 153 AH as the sounder view, some saying 154 AH (Shadharat vol. 2 p. 245); the earlier card said 769 CE (Siyar).", sources: [source/shadharat-dhahab] }
 relations:
-  - { type: lived_in, target: place/shiraz, confidence: low, note: "Associated with شيراز per the record's own text; relation type pending review.", sources: [source/tabaqat-fuqaha-abbas-1981] }
   - { type: student_of, target: person/al-hasan-al-basri, role: "من أصحاب الحسن ⁦(PDF ص48)⁩", sources: [source/tabaqat-fuqaha-abbas-1981] }
   - { type: student_of, target: person/muhammad-ibn-sirin, role: "من أصحاب ابن سيرين ⁦(PDF ص48)⁩", sources: [source/tabaqat-fuqaha-abbas-1981] }
-sources: [source/tabaqat-fuqaha-abbas-1981]
+  - { type: lived_in, target: place/basra, note: "Al-Basri; the hafiz of Basra.", sources: [source/shadharat-dhahab] }
+sources: [source/tabaqat-fuqaha-abbas-1981, source/shadharat-dhahab]
 provenance:
-  layer: "own-research"
-  source: "طبقات الفقهاء ⁦(تحقيق إحسان عباس)⁩ PDF ص48–53"
-  generated_by: "Devin (SWE-2 Medium)"
-  model: "SWE-2 Medium"
-  run: prose-fill-persons-batch125
+  layer: own-research
+  source: "Ibn al-Imad, Shadharat al-Dhahab, vol. 2 p. 245 (year 153 AH); al-Shirazi, Tabaqat al-Fuqaha p. 48"
+  generated_by: "Claude Code subagent (prose-gaps drafter)"
+  model: claude-sonnet-5-5
+  run: prose-gaps-vast-52
 status:
   review: published
   completeness: 3

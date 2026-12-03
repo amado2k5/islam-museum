@@ -1,24 +1,25 @@
 id: person/ibn-al-tabban
 class: person
 label: { ar: "عبد الله بن إسحاق ابن التبان", en: "Ibn al-Tabban al-Qayrawani", es: "Ibn al-Tabban al-Qayrawani", fr: "Ibn al-Tabban al-Qayrawani", ur: "ابن الطبان القیروانی" }
-died: { edtf: "0981~", hijri: "0371", calendar: julian, precision: year, status: tradition, derived: true, note: "توفي سنة إحدى وسبعين وثلاثمائة {cite:shadharat-dhahab p. 76}." }
+died: { edtf: "0981~", hijri: "0371", calendar: julian, precision: year, status: tradition, derived: true, note: "توفي سنة إحدى وسبعين وثلاثمائة {cite:shadharat-dhahab vol. 4 p. 385}." }
 summary:
-  ar: "أبو محمد عبد الله بن إسحاق القيرواني المعروف بابن التبان، شيخ المالكية بالمغرب؛ قال القاضي عياض: ضُربت إليه آباط الإبل من الأمصار، وكان حافظاً بعيداً من التصنع والرياء فصيحاً {cite:shadharat-dhahab p. 76}."
-  en: "Abu Muhammad Abdallah b. Ishaq al-Qayrawani, called Ibn al-Tabban (d. 371) — shaykh of the Maghreb Malikis; al-Qadi Iyad said camel-posts were driven to him from every quarter, a hafiz far from affectation and ostentation, eloquent {cite:shadharat-dhahab p. 76}."
-  es: "Abu Muhammad Abdallah b. Ishaq al-Qayrawani, llamado Ibn al-Tabban (m. 371), jeque de los Malikis del Magreb; al-Qadi Iyad dijo que le llevaron puestos de camellos de todas partes, un hafiz lejos de la afectación y la ostentación, elocuente {cite:shadharat-dhahab p. 76}."
-  fr: "Abou Muhammad Abdallah b. Ishaq al-Qayrawani, appelé Ibn al-Tabban (mort en 371) — cheikh des Malikis du Maghreb; al-Qadi Iyad a déclaré que des postes de chameaux lui étaient conduits de tous côtés, un hafiz loin de l'affectation et de l'ostentation, éloquent {cite:shadharat-dhahab p. 76}."
+  ar: "أبو محمد عبد الله بن إسحاق القيرواني المعروف بابن التبان، شيخ المالكية بالمغرب؛ قال القاضي عياض: ضُربت إليه آباط الإبل من الأمصار، وكان حافظاً بعيداً من التصنع والرياء فصيحاً {cite:shadharat-dhahab vol. 4 p. 385}."
+  en: "Abu Muhammad Abdallah b. Ishaq al-Qayrawani, called Ibn al-Tabban (d. 371) — shaykh of the Maghreb Malikis; al-Qadi Iyad said camel-posts were driven to him from every quarter, a hafiz far from affectation and ostentation, eloquent {cite:shadharat-dhahab vol. 4 p. 385}."
+  es: "Abu Muhammad Abdallah b. Ishaq al-Qayrawani, llamado Ibn al-Tabban (m. 371), jeque de los Malikis del Magreb; al-Qadi Iyad dijo que le llevaron puestos de camellos de todas partes, un hafiz lejos de la afectación y la ostentación, elocuente {cite:shadharat-dhahab vol. 4 p. 385}."
+  fr: "Abou Muhammad Abdallah b. Ishaq al-Qayrawani, appelé Ibn al-Tabban (mort en 371) — cheikh des Malikis du Maghreb; al-Qadi Iyad a déclaré que des postes de chameaux lui étaient conduits de tous côtés, un hafiz loin de l'affectation et de l'ostentation, éloquent {cite:shadharat-dhahab vol. 4 p. 385}."
   ur: "ابو محمد عبداللہ بی۔ اسحاق القیروانی، جسے ابن الطبان ⁦(متوفی 371)⁩ کہا جاتا ہے - مغرب مالکیوں کے شیخ؛ القادی عیاض نے کہا کہ ہر چوتھائی سے ان کی طرف اونٹوں کے دھاگے چلائے جاتے تھے، ایک حافظ جو محبت اور دکھاوے سے دور تھا 76}۔"
-  tr: "Ebu Muhammed Abdullah bin İshaq el-Qayrawani, İbn el-Tabban olarak bilinir, Mahili Malikilerin şeyhi; Hakim İyad: Bölgelerden deve eyerleri onun için vurulmuş, kendisi gösterişten uzak, etkileyici bir ezberciydi {cite:shadharat-dhahab p. 76}."
-  id: "Abu Muhammad Abdullah ibn Ishaq al-Qayrawani, dikenal sebagai Ibn al-Tabban, sheikh Malikis di Maghreb; Hakim Iyad berkata: pelana unta dari daerah terpencil dibuatkan untuknya, dan ia adalah penghafal yang jauh dari kepura-puraan dan kemegahan, fasih {cite:shadharat-dhahab p. 76}."
+  tr: "Ebu Muhammed Abdullah bin İshaq el-Qayrawani, İbn el-Tabban olarak bilinir, Mahili Malikilerin şeyhi; Hakim İyad: Bölgelerden deve eyerleri onun için vurulmuş, kendisi gösterişten uzak, etkileyici bir ezberciydi {cite:shadharat-dhahab vol. 4 p. 385}."
+  id: "Abu Muhammad Abdullah ibn Ishaq al-Qayrawani, dikenal sebagai Ibn al-Tabban, sheikh Malikis di Maghreb; Hakim Iyad berkata: pelana unta dari daerah terpencil dibuatkan untuknya, dan ia adalah penghafal yang jauh dari kepura-puraan dan kemegahan, fasih {cite:shadharat-dhahab vol. 4 p. 385}."
 gender: male
 wings: [people]
 periods: [period/abbasid-early]
 relations:
-  - { type: lived_in, target: place/rayy, confidence: low, note: "Associated with الري per the record's own text; relation type pending review.", sources: [source/shadharat-dhahab] }
+  - { type: lived_in, target: place/qayrawan, note: "Place association from the nisba al-Qayrawani; denotes association, not proven residence.", sources: [source/shadharat-dhahab], confidence: low }
 provenance:
   layer: own-research
-  source: "شذرات الذهب لابن العماد — الجزء الثالث، ممسوح مكتبة الحصاد (AAlexandrina-223861)، قراءة آبل فيجن"
-  generated_by: "Devin (SWE-2 High) from Apple Vision OCR"
-  run: lib-shadharat-batch-87
+  source: "Ibn al-Imad, Shadharat al-Dhahab, vol. 4 p. 385 (year 371 AH)"
+  generated_by: "Claude Code subagent (prose-gaps drafter)"
+  model: claude-sonnet-5-5
+  run: prose-gaps-vast-52
 sources: [source/shadharat-dhahab]
-status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 High)" }
+status: { review: published, completeness: 3 }

@@ -16,13 +16,11 @@ roles: [scholar]
 wings: [people]
 periods: [period/buyid-seljuk-fatimid-era]
 regions: [levant-iraq]
-relations:
-  - { type: lived_in, target: place/sawar, confidence: low, note: "Associated with سوار per the record's own summary text; relation type pending review.", sources: [source/shadharat-dhahab] }
 provenance:
   layer: own-research
-  source: "شذرات الذهب لابن العماد — الجزء الثالث، ممسوح مكتبة الحصاد (AAlexandrina-223861)، قراءة آبل فيجن"
-  generated_by: "Devin (SWE-2 Flash High)"
-  model: "SWE-2 Flash High"
-  run: prose-fill-persons-batch45
+  source: "Ibn al-Imad, Shadharat al-Dhahab, vol. 5 p. 412"
+  generated_by: "Claude Code subagent (prose-gaps drafter)"
+  model: claude-sonnet-5-5
+  run: prose-gaps-vast-53
 sources: [source/shadharat-dhahab]
 status: { review: published, completeness: 3 }

@@ -13,14 +13,15 @@ gender: male
 wings: [people]
 provenance:
   layer: own-research
-  source: "مروج الذهب للمسعودي ج2 ص 628"
-  generated_by: "Devin (SWE-2 Medium)"
-  model: "SWE-2 Medium"
-  run: prose-fill-persons-batch45
-sources: [source/muruj-al-dhahab]
+  source: "Ibn al-Imad, Shadharat al-Dhahab, vol. 3 p. 366 (year 288 AH); al-Mas'udi, Muruj al-Dhahab p. 628"
+  generated_by: "Claude Code subagent (prose-gaps drafter)"
+  model: claude-sonnet-5-5
+  run: prose-gaps-vast-52
+sources: [source/muruj-al-dhahab, source/shadharat-dhahab]
 status:
   review: published
   completeness: 3
-died: { edtf: "901", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Iranica" }
+died: { edtf: "901", hijri: "0288", calendar: gregorian, precision: year, status: tradition, derived: true, note: "Ibn al-Imad lists his death in the year 288 AH (Shadharat vol. 3 p. 366); the earlier note named Iranica.", sources: [source/shadharat-dhahab, source/muruj-al-dhahab] }
 relations:
-  - { type: lived_in, target: place/azerbaijan, confidence: low, note: "The only place named in the record; specific residence or role there is assumed from context but not separately documented.", sources: [source/muruj-al-dhahab] }
+  - { type: ruler_of, target: place/azerbaijan, note: "Called emir (Ibn al-Imad) and lord (al-Mas'udi) of Azerbaijan.", sources: [source/shadharat-dhahab, source/muruj-al-dhahab] }
+  - { type: died_in, target: place/azerbaijan, sources: [source/shadharat-dhahab] }

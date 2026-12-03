@@ -1,32 +1,29 @@
 id: person/ibn-zuhayra-burhan
 class: person
-label: { ar: "برهان الدين ابن ظهيرة «عالم الحجاز»", en: "Burhan al-Din ibn Zuhayra, 'alim of the Hijaz", es: "Burhan al-Din ibn Zuhayra, 'alim of the Hijaz", fr: "Burhan al-Din ibn Zuhayra, 'alim of the Hijaz", ur: "برہان الدین ابن زہیرہ، حجاز کا عالم" }
+label: {ar: "برهان الدين ابن ظهيرة «عالم الحجاز»", en: "Burhan al-Din ibn Zuhayra, 'alim of the Hijaz", es: "Burhan al-Din ibn Zuhayra, 'alim of the Hijaz", fr: "Burhan al-Din ibn Zuhayra, 'alim of the Hijaz", ur: "برہان الدین ابن زہیرہ، حجاز کا عالم"}
 names:
-  - { value: "برهان الدين إبراهيم بن علي بن محمد بن محمد بن حسين بن علي بن أحمد بن عطية بن ظهيرة المكي القرشي الشافعي", kind: full }
+  - {value: "برهان الدين إبراهيم بن علي بن محمد بن محمد بن حسين بن علي بن أحمد بن عطية بن ظهيرة المكي القرشي الشافعي", kind: full}
 gender: male
 summary:
-  ar: "برهان الدين ابن ظهيرة المكي القرشي الشافعي عالم الحجاز الإمام العلامة؛ توفي ليلة الجمعة سادس ذي القعدة سنة إحدى وتسعين وثمانمائة عن نحو ست وستين سنة {cite:shadharat-dhahab p. 350}."
-  en: "Ibn Zuhayra — 'the scholar of the Hijaz', of the Meccan Zuhayra ulama house; died Friday night 6 Dhu'l-Qa'da 891 near sixty-five {cite:shadharat-dhahab p. 350}."
-  es: "Ibn Zuhayra - 'el erudito del Hijaz', de la casa de ulemas de La Meca Zuhayra; murió el viernes por la noche 6 Dhu'l-Qa'da 891 cerca de los sesenta y cinco años {cite:shadharat-dhahab p. 350}."
-  fr: "Ibn Zuhayra — « l'érudit du Hijaz », de la maison des oulémas mecquois Zuhayra; est décédé vendredi soir 6 Dhu'l-Qa'da 891 vers soixante-cinq ans {cite:shadharat-dhahab p. 350}."
-  ur: "ابن زہیرہ - 'حجاز کے عالم'، مکہ کے زہیرہ علما کے گھر؛ جمعہ کی رات 6 ذی القعدہ 891 کو پینسٹھ کے قریب وفات پائی 350}۔"
-  tr: "Burhan al-Din Zuhaira el-Makki el-Kurashi el-Şafii, Hicaz âlimi ve seçkin imam; 891 Hicri yılında, Zulüd-Kı'de 6 Cuma gecesi, yaklaşık altmış altı yaşında vefat etti {cite:shadharat-dhahab p. 350}."
-  id: "Burhan al-Din Ibn Zuhaira al-Makki al-Qurashi al-Shafi'i, ulama Hijaz, Imam terkemuka; ia meninggal pada malam Jumat, tanggal 6 Dhu al-Qi'dah, tahun 891 H, sekitar usia enam puluh enam tahun {cite:shadharat-dhahab p. 350}."
+  ar: "برهان الدين إبراهيم بن علي ابن ظهيرة المكي القرشي الشافعي، «عالم الحجاز» الإمام العلامة؛ توفي ليلة الجمعة سادس ذي القعدة سنة 891هـ عن ست وستين سنة {cite:shadharat-dhahab vol. 9 p. 525}."
+  en: "Burhan al-Din Ibrahim ibn Ali ibn Zahira al-Makki al-Qurashi al-Shafi'i, 'the scholar of the Hijaz', the imam and great scholar; died on the night of Friday, 6 Dhu al-Qa'da 891 AH, aged sixty-six {cite:shadharat-dhahab vol. 9 p. 525}."
 roles: [scholar]
 wings: [people]
 themes: [education]
 periods: [period/mongol-post-mongol]
 regions: [arabia]
-died: { edtf: "1486-11-05~", hijri: "0891-11-06", calendar: julian, precision: day, status: tradition, derived: true, note: "توفي ليلة الجمعة 6 ذي القعدة 891 عن نحو 66 {cite:shadharat-dhahab p. 350}", sources: [source/shadharat-dhahab] }
+died: {edtf: "1486-11-05~", hijri: "0891-11-06", calendar: julian, precision: day, status: tradition, derived: true, note: "توفي ليلة الجمعة 6 ذي القعدة 891 عن نحو 66 {cite:shadharat-dhahab p. 350}", sources: [source/shadharat-dhahab]}
 relations:
-  - { type: lived_in, target: place/hijaz, confidence: low, note: "Associated with الحجاز per the record's own summary text; relation type pending review.", sources: [source/shadharat-dhahab] }
+  - {type: lived_in, target: place/hijaz, confidence: low, note: "Associated with الحجاز per the record's own summary text; relation type pending review.", sources: [source/shadharat-dhahab]}
+  - {type: lived_in, target: place/mecca, note: Nisba al-Makki., sources: [source/shadharat-dhahab], confidence: low}
 provenance:
   layer: own-research
-  source: "شذرات الذهب — ابن العماد ⁦(ط مكتبة المثنى 1351، ج7، سنة 891)⁩، قراءة آبل فيجن"
-  generated_by: "Devin (SWE-2 Medium)"
-  model: "SWE-2 Medium"
-  run: prose-fill-persons-batch74
+  source: Ibn al-Imad, Shadharat al-Dhahab, vol. 9 p. 525 (entry read in full from the extracted text)
+  generated_by: Claude Code subagent (prose-gaps drafter)
+  model: claude-sonnet-5-5
+  run: prose-gaps-vast-51
 sources: [source/shadharat-dhahab]
 status:
   review: published
   completeness: 3
+traditions: [sunni-shafii]

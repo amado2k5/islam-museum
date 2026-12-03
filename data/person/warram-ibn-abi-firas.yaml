@@ -9,27 +9,25 @@ label:
 roles: [scholar]
 gender: male
 summary:
-  ar: "بطاقة أولية لورام بن أبي فراس الحلي، عالم القرن الثالث عشر صاحب مجموعة ورام، توفي سنة ١٢٠٨م؛ تذكره معاجم الأعلام ولم تُراجع ترجمته على الصفحة بعد."
-  en: "Draft card for Warram ibn Abi Firas al-Hilli, the thirteenth-century scholar author of Majmu'at Warram, d. 1208; the biographical entry is not yet checked on the page."
-  es: "Ficha preliminar de Warram ibn Abi Firas al-Hilli, erudito del siglo XIII y autor de Majmu'at Warram, fallecido en 1208; la entrada biográfica aún no ha sido revisada en la página."
-  fr: "Fiche de candidature pour Warram ibn Abi Firas al-Hilli, érudit du XIIIe siècle auteur du Majmu'at Warram, mort en 1208; la notice biographique n'est pas encore vérifiée sur la page."
-  ur: "ورم ابن ابی فراس ہلی کے لیے مسودہ کارڈ، تیرہویں صدی کے علمی مصنف، مجمع وارم، ڈی۔ 1208; بائیوگرافیکل اندراج ابھی تک چیک نہیں کیا گیا ہے۔"
-  tr: "13. yüzyıl bilgini ve Waram koleksiyonunun yazarı Urram ibn Abi Firas al-Hilli'nin ön kartı; kendisi önemli kişilerin sözlükleriyle anılmakta ve biyografisi henüz sayfada incelenmemiştir."
-  id: "Kartu pendahuluan oleh Urram ibn Abi Firas al-Hilli, seorang sarjana abad ke-13 dan penulis koleksi Waram, yang meninggal pada tahun 1208 M; ia dikenang oleh kamus tokoh-tokoh terkenal dan biografinya belum pernah ditinjau di halaman tersebut."
+  ar: "ورام بن أبي فراس عيسى بن أبي النجم، أبو الحسين الحلي، من نسل مالك بن الأشتر النخعي، فاضل من أهل الحلة المزيدية كان من الأجناد ثم انقطع إلى العبادة؛ صاحب «نزهة الناظر وتنبيه الخاطر» في المواعظ والحكم؛ تذكر الأعلام وفاته سنة 650هـ ⁦(1252م)⁩."
+  en: "Warram ibn Abi Firas Isa ibn Abi al-Najm, Abu al-Husayn al-Hilli, of the line of Malik ibn al-Ashtar al-Nakha'i, a man of merit from al-Hilla al-Mazyadiyya who began as a soldier and turned to worship; author of Nuzhat al-Nazir wa-Tanbih al-Khatir, on sermons and wise sayings; al-A'lam prints his death as 650 AH (1252 CE)."
 wings: [people]
 regions: [levant-iraq]
 periods: [period/crusades-ayyubid-mamluk]
 relations:
-  - { type: lived_in, target: place/hilla, sources: [source/al-aalam] }
+  - {type: lived_in, target: place/hilla, note: 'al-Zirikli: of the people of al-Hilla al-Mazyadiyya in Iraq.', sources: [source/al-aalam]}
 sources: [source/al-aalam]
 external_ids:
   wikidata: Q12250865
 provenance:
   layer: own-research
-  source: "Wikidata candidate; book source: al-Zirikli, al-A'lam — entry not yet read on the page"
-  generated_by: "Devin (SWE-2 High)"
-  model: "SWE-2 High"
-  run: wikidata-import-0059
+  source: al-Zirikli, al-A'lam, vol. 8 p. 113 (entry read in full from the extracted text)
+  generated_by: Claude Code subagent (prose-gaps drafter)
+  model: claude-sonnet-5-5
+  run: prose-gaps-vast-51
 status:
-  review: draft
-  completeness: 1
+  review: published
+  completeness: 3
+names:
+  - {value: ورام بن أبي فراس عيسى بن أبي النجم، أبو الحسين الحلي, kind: full}
+died: {edtf: '1252', hijri: '0650', calendar: julian, precision: year, status: tradition, derived: true, note: "al-Zirikli prints 650 AH = 1252 CE; the museum's earlier card gave 1208 CE, which is 605 AH (a transposition of digits is possible); the year printed in al-A'lam is recorded. {cite:al-aalam vol. 8 p. 113}", sources: [source/al-aalam]}

@@ -1,38 +1,26 @@
 id: person/ibn-al-zaqqaq
 class: person
-label: { ar: "ابن الزقاق البلنسي" }
+label: {ar: "ابن الزقاق البلنسي", en: Ibn al-Zaqqaq al-Balansi}
 names:
-  - { value: "علي بن عطية اللخمي البلنسي المعروف بابن الزقاق", kind: full }
+  - {value: "علي بن عطية اللخمي البلنسي المعروف بابن الزقاق", kind: full}
 summary:
-  ar: "الشاعر المشهور علي بن عطية اللخمي البلنسي المعروف بابن الزقاق؛ كان شاعراً مفلقاً حسن السبك رشيق العبارة؛ توفي في سنة تسع وعشرين وخمسمائة أو التي قبلها {cite:shadharat-dhahab p. 569}."
-  en: "The celebrated Valencian poet Ali ibn Atiyya al-Lakhmi, known as Ibn al-Zaqqaq; a powerful poet of fine mould and graceful phrasing; d. in 529 or the year before {cite:shadharat-dhahab p. 569}."
-  es: "El célebre poeta valenciano Ali ibn Atiyya al-Lakhmi, también conocido como Ibn al-Zaqqaq; un poderoso poeta de fino estilo y elegante fraseo; murió en 529 o el año anterior {cite:shadharat-dhahab p. 569}."
-  fr: "Le célèbre poète valencien Ali ibn Atiyya al-Lakhmi, également connu sous le nom d'Ibn al-Zaqqaq; un poète puissant, de belle facture et au phrasé gracieux; mort en 529 ou l'année précédente {cite:shadharat-dhahab p. 569}."
-  ur: "مشہور ویلنسیائی شاعر علی ابن عطیہ الخمی، ابن الزقاق کے نام سے جانا جاتا ہے؛ عمدہ مولڈ اور خوبصورت جملے کا ایک طاقتور شاعر؛ d 529 میں یا اس سے پہلے کا سال 569}۔"
-  tr: "Ünlü şair Ali bin Atiyah Al-Lakhmi Al-Balansi, İbn Al-Zuqaq olarak bilinir; yetenekli bir şairdi, üslubu güzeldi ve ifade açısından etkileyici bir şairdi; 529 Hicri yılında veya öncesinde vefat etti {cite:shadharat-dhahab p. 569}."
-  id: "Penyair terkenal Ali bin Atiyah Al-Lakhmi Al-Balansi, yang dikenal sebagai Ibn Al-Zuqaq; adalah penyair terampil, indah dalam gaya, dan fasih dalam ekspresi; ia meninggal pada tahun 529 H atau sebelum {cite:shadharat-dhahab p. 569}."
+  ar: "علي بن عطية بن مطرف، أبو الحسن، اللخمي البلنسي، ويعرف بابن الزقاق؛ شاعر عاش أقل من أربعين عاماً، وشعره أو بعضه في ديوان مخطوط بالظاهرية؛ تذكر الأعلام وفاته سنة 528هـ ⁦(1134م)⁩ {cite:al-aalam vol. 4 p. 312}."
+  en: "Ali ibn Atiyya ibn Mutarrif, Abu al-Hasan, al-Lakhmi of Valencia, known as Ibn al-Zaqqaq; a poet who lived less than forty years, whose verse, or part of it, is in a manuscript diwan at al-Zahiriyya; al-A'lam prints his death as 528 AH (1134 CE) {cite:al-aalam vol. 4 p. 312}."
 gender: male
 wings: [people]
 roles: [poet]
 periods: [period/buyid-seljuk-fatimid-era]
 regions: [andalus-europe]
-died:
-  edtf: "1134~"
-  hijri: "0529"
-  calendar: julian
-  precision: year
-  status: tradition
-  derived: true
-  note: "توفي سنة تسع وعشرين وخمسمائة أو التي قبلها {cite:shadharat-dhahab p. 569}؛ التحويل مشتق."
+died: {edtf: '1134', hijri: '0528', calendar: julian, precision: year, status: tradition, derived: true, note: 'al-Zirikli prints 528 AH = 1134 CE; Shadharat al-Dhahab gives 529 AH or the year before, so the two agree if the earlier year is taken. {cite:al-aalam vol. 4 p. 312}', sources: [source/al-aalam]}
 relations:
-  - { type: died_in, target: place/valencia, sources: [source/shadharat-dhahab] }
+  - {type: died_in, target: place/valencia, sources: [source/shadharat-dhahab]}
 provenance:
   layer: own-research
-  source: "شذرات الذهب لابن العماد — الجزء الرابع، ممسوح مكتبة الحصاد (AAlexandrina-223861)، قراءة آبل فيجن"
-  generated_by: "Devin (SWE-2 Medium)"
-  model: "SWE-2 Medium"
-  run: prose-fill-persons-batch105
-sources: [source/shadharat-dhahab]
+  source: al-Zirikli, al-A'lam, vol. 4 p. 312 (entry read in full from the extracted text); Ibn al-Imad, Shadharat al-Dhahab p. 569 (earlier card)
+  generated_by: Claude Code subagent (prose-gaps drafter)
+  model: claude-sonnet-5-5
+  run: prose-gaps-vast-51
+sources: [source/al-aalam, source/shadharat-dhahab]
 status:
   review: published
   completeness: 3

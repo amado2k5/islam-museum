@@ -4,13 +4,13 @@ label: { ar: "ابن الحمصي أحمد بن محمد", en: "Ibn al-Himsi, Ah
 names:
   - { kind: full, lang: ar, value: "شهاب الدين أحمد بن محمد بن عمر الشهير بابن الحمصي" }
 gender: male
-roles: [scholar]
+roles: [scholar, historian, khatib]
 traditions: [sunni]
-born: { edtf: "1437", hijri: "0841", calendar: julian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
-died: { edtf: "1527", hijri: "0934", calendar: julian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
+born: { edtf: "1447", hijri: "0851", calendar: julian, precision: year, status: tradition, sources: [source/al-aalam], note: "Al-Zirikli (vol. 1 p. 233): 851 AH = 1447 CE. Mawsuat A'lam al-Ulama wa-al-Udaba gave 841 AH = 1437 CE." }
+died: { edtf: "1528", hijri: "0934", calendar: julian, precision: year, status: tradition, sources: [source/al-aalam, source/mawsuat-a3lam-ulama-adaba], note: "Al-Zirikli: 934 AH = 1528 CE; the earlier card gave 1527 CE." }
 summary:
-  ar: "أصله من حمص، وُلد وتوفي فيها، وله مشاركة في علوم عصره."
-  en: "Of Homs origin, born and died there, with a share in the learning of his age."
+  ar: "شهاب الدين أحمد بن محمد بن عمر الأنصاري، مؤرخ حمصي الأصل دمشقي الدار شافعي، تعلم بالشام ومصر، وخطب بجامع دمشق سنة 914هـ، وله «حوادث الزمان ووفيات الشيوخ والأقران» {cite:al-aalam vol. 1 p. 234}."
+  en: "Shihab al-Din Ahmad ibn Muhammad ibn Umar al-Ansari, a historian of Homs origin settled in Damascus and a Shafi'i; he studied in Syria and Egypt, preached at the Umayyad Mosque of Damascus in 914 AH, and wrote the chronicle Hawadith al-Zaman wa-Wafayat al-Shuyukh wa-al-Aqran {cite:al-aalam vol. 1 p. 234}."
   es: "De origen homésico, nacido y fallecido allí, partícipe del saber de su época."
   fr: "Originaire de Homs, né et mort là-bas, il participa au savoir de son époque."
   ur: "حمص سے تعلق رکھنے والا، وہیں پیدا ہوا اور وہیں مر گیا، اس کی عمر کے سیکھنے میں حصہ لیا۔"
@@ -23,14 +23,14 @@ regions: [levant-iraq]
 story_roles:
   - { role: scholar, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
 relations:
-  - { type: lived_in, target: place/iraq, confidence: low, note: "Active in this region per the record's own regions field; coarse association pending a precise place.", sources: [source/mawsuat-a3lam-ulama-adaba] }
-sources: [source/mawsuat-a3lam-ulama-adaba]
+  - { type: lived_in, target: place/damascus, sources: [source/al-aalam] }
+sources: [source/mawsuat-a3lam-ulama-adaba, source/al-aalam]
 status:
   review: published
   completeness: 3
 provenance:
-  layer: "own-research"
-  source: "موسوعة أعلام العلماء والأدباء ⁦(أليكسو/دار الجيل 2004)⁩ ج7 ص256"
-  generated_by: "Devin (SWE-2 Medium)"
-  model: "SWE-2 Medium"
-  run: prose-fill-persons-batch57
+  layer: own-research
+  source: "al-Zirikli, al-A'lam, vol. 1 pp. 233-234; Mawsuat A'lam al-Ulama wa-al-Udaba"
+  generated_by: "Claude Code subagent (prose-gaps drafter)"
+  model: claude-sonnet-5-5
+  run: prose-gaps-vast-53

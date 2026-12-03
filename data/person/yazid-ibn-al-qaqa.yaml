@@ -7,7 +7,7 @@ gender: male
 roles: [scholar]
 traditions: [sunni]
 born: { edtf: "0660", hijri: "0040", calendar: julian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
-died: { edtf: "0747", hijri: "0130", calendar: julian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
+died: { edtf: "0747", hijri: "0130", calendar: julian, precision: year, status: tradition, note: "Mawsuat A'lam al-Ulama gives 130 AH; Ibn al-Imad (Shadharat vol. 2 p. 126) lists his death under 129 AH.", sources: [source/mawsuat-a3lam-ulama-adaba, source/shadharat-dhahab] }
 summary:
   ar: "أحد القراء العشرة المشهورين، من أهل المدينة المنورة."
   en: "One of the ten well-known canonical reciters, from Medina."
@@ -22,15 +22,15 @@ periods: [period/umayyad]
 regions: [arabia]
 story_roles:
   - { role: scholar, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
-sources: [source/mawsuat-a3lam-ulama-adaba]
+sources: [source/mawsuat-a3lam-ulama-adaba, source/shadharat-dhahab]
 status:
   review: published
   completeness: 3
 provenance:
-  layer: "own-research"
-  source: "موسوعة أعلام العلماء والأدباء ⁦(أليكسو/دار الجيل 2004)⁩ ج5 ص323"
-  generated_by: "Devin (SWE-2 Medium)"
-  model: "SWE-2 Medium"
-  run: prose-fill-persons-batch63
+  layer: own-research
+  source: "Ibn al-Imad, Shadharat al-Dhahab, vol. 2 p. 126 (year 129 AH); Mawsuat A'lam al-Ulama wa-al-Udaba"
+  generated_by: "Claude Code subagent (prose-gaps drafter)"
+  model: claude-sonnet-5-5
+  run: prose-gaps-vast-52
 relations:
   - { type: lived_in, target: place/medina, confidence: low, note: "The only place named in the record; specific residence or role there is assumed from context but not separately documented.", sources: [source/mawsuat-a3lam-ulama-adaba] }

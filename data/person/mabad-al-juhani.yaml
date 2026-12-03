@@ -10,16 +10,17 @@ summary:
   tr: "Juhani Tapınağı'nı, Al-Balkhi'ye göre kader üzerine konuşmasında Sansuwayh olarak bilinen Ebu Yunus el-Esvari takip etti. Ebu Yunus, Asvara'dan bir adamdı ve kader ile Mu'tazilit (Mu'tazilitler) hakkında ilk konuşan kişiydi. Süleyman ibn Abdülmelik'in bundan bahsettiği söylenir {cite:fihrist-ibn-al-nadim p. 557}."
   id: "Kuil Juhani diikuti oleh Abu Yunus al-Aswari, yang dikenal sebagai Sansuwayh, dalam ceramahnya tentang predestinasi menurut al-Balkhi. Abu Yunus adalah orang dari Aswara dan yang pertama berbicara tentang predestinasi dan Mu'tazilite (Mu'tazilit). Konon Sulayman ibn Abd al-Malik membicarakannya {cite:fihrist-ibn-al-nadim hlm. 557}."
 wings: [people]
-died: { edtf: "699", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Siyar" }
+died: { edtf: "699", hijri: "0080", calendar: gregorian, precision: year, status: tradition, derived: true, note: "al-Zirikli prints '80 AH = 699 CE' (al-A'lam vol. 7 p. 264); the earlier note named al-Dhahabi's Siyar.", sources: [source/al-aalam] }
 relations:
-  - { type: lived_in, target: place/balkh, confidence: low, note: "Associated with بلخ per the record's own text; relation type pending review.", sources: [source/fihrist-ibn-al-nadim] }
-sources: [source/fihrist-ibn-al-nadim]
+  - { type: lived_in, target: place/basra, sources: [source/al-aalam] }
+  - { type: lived_in, target: place/medina, sources: [source/al-aalam] }
+sources: [source/fihrist-ibn-al-nadim, source/al-aalam]
 status:
   review: published
   completeness: 3
 provenance:
   layer: own-research
-  source: "ابن النديم، الفهرست"
-  generated_by: "Devin (SWE-2 Medium)"
-  model: "SWE-2 Medium"
-  run: prose-fill-persons-batch19
+  source: "al-Zirikli, al-A'lam, vol. 7 pp. 264-265; Ibn al-Nadim, al-Fihrist p. 557"
+  generated_by: "Claude Code subagent (prose-gaps drafter)"
+  model: claude-sonnet-5-5
+  run: prose-gaps-vast-52
