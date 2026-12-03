@@ -1,0 +1,166 @@
+name: Deploy the graph API (reusable, one environment)
+
+# Deploys the graph API Worker (workers/graph-api) to one environment and gives it that environment's Neo4j
+# credentials. Called by deploy-graph-api.yml (production) and deploy-uat-graph-api.yml (UAT), which only the
+# founder starts. It deploys one Worker and nothing else: no bucket, no page, no other Worker.
+#
+# The environment decides everything it touches, from the same GitHub Environment variables the other deploys use:
+#   WRANGLER_ENV   (empty: top level)   uat   -> wrangler deploy --env
+# and from workers/graph-api/wrangler.production.toml of the commit being deployed (the Worker's name, route and vars).
+# The Worker's NEO4J_URI, NEO4J_USERNAME, NEO4J_PASSWORD and NEO4J_DATABASE are copied from the Environment's secrets
+# of the same names (the four lines of the instance's credentials file; an Aura database is named after its
+# instance, not "neo4j"), so the instance a Worker reads is always the one its environment syncs (neo4j-sync-env.yml).
+#
+# check: run the tests and say what a release would do; writes nothing.
+# release: run the tests, deploy the Worker, set its secrets, then ask the deployed Worker for its health and the
+#          two benchmark connections, and fail if any is wrong.
+on:
+  workflow_call:
+    inputs:
+      environment:
+        description: "GitHub Environment: production or uat"
+        required: true
+        type: string
+      action:
+        description: "check or release"
+        required: true
+        type: string
+
+jobs:
+  deploy:
+    name: ${{ inputs.action }} (${{ inputs.environment }})
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment: ${{ inputs.environment }}
+    permissions:
+      contents: read
+      deployments: write
+    steps:
+      - name: Only the repository owner or an admin may start this workflow
+        # The same rule as the website's deploy (founder, 22 October 2026).
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          ACTOR: ${{ github.actor }}
+          OWNER: ${{ github.repository_owner }}
+        run: |
+          [ "$ACTOR" = "$OWNER" ] && { echo "started by the owner ($ACTOR)"; exit 0; }
+          perm=$(gh api "repos/$GH_REPO/collaborators/$ACTOR/permission" --jq .permission 2>/dev/null || echo unknown)
+          [ "$perm" = "admin" ] && { echo "started by an admin ($ACTOR)"; exit 0; }
+          echo "::error::$ACTOR ($perm) may not start this workflow: only the repository owner or an admin may."
+          exit 1
+      - name: Resolve the environment (and refuse a non-production run aimed at a production name)
+        id: env
+        env:
+          ENVIRONMENT: ${{ inputs.environment }}
+          ACTION: ${{ inputs.action }}
+          WRANGLER_ENV: ${{ vars.WRANGLER_ENV }}
+          HAS_NEO4J: ${{ secrets.NEO4J_URI != '' && secrets.NEO4J_USERNAME != '' && secrets.NEO4J_PASSWORD != '' && secrets.NEO4J_DATABASE != '' }}
+          HAS_CLOUDFLARE: ${{ secrets.CLOUDFLARE_API_TOKEN != '' && secrets.CLOUDFLARE_ACCOUNT_ID != '' }}
+        run: |
+          set -euo pipefail
+          fail() { echo "::error::$1"; exit 1; }
+          case "$ENVIRONMENT" in production|uat) ;; *) fail "unknown environment \"$ENVIRONMENT\": the graph API has production and uat." ;; esac
+          case "$ACTION" in check|release) ;; *) fail "unknown action \"$ACTION\": check or release." ;; esac
+          [ "$HAS_NEO4J" = "true" ] || fail "Environment \"$ENVIRONMENT\" lacks one of the secrets NEO4J_URI, NEO4J_USERNAME, NEO4J_PASSWORD, NEO4J_DATABASE (the four lines of the instance's credentials file)."
+          [ "$HAS_CLOUDFLARE" = "true" ] || fail "CLOUDFLARE_API_TOKEN / CLOUDFLARE_ACCOUNT_ID are not set."
+          if [ "$ENVIRONMENT" = "production" ]; then
+            [ -z "$WRANGLER_ENV" ] || fail "production deploys the top-level wrangler environment; WRANGLER_ENV must be empty, got \"$WRANGLER_ENV\"."
+            host=api.islam.museum
+          else
+            [ "$WRANGLER_ENV" = "$ENVIRONMENT" ] || fail "WRANGLER_ENV must equal the environment name \"$ENVIRONMENT\", got \"$WRANGLER_ENV\" (the Worker is named after it)."
+            host=uat-api.islam.museum
+          fi
+          {
+            echo "wrangler_env=$WRANGLER_ENV"
+            echo "worker=islam-museum-graph-api${WRANGLER_ENV:+-$WRANGLER_ENV}"
+            echo "host=$host"
+          } >> "$GITHUB_OUTPUT"
+      - uses: actions/checkout@v7
+      - name: The commit must describe this environment, and agree with it
+        env:
+          WRANGLER_ENV: ${{ steps.env.outputs.wrangler_env }}
+          HOST: ${{ steps.env.outputs.host }}
+          ENVIRONMENT: ${{ inputs.environment }}
+        run: |
+          set -euo pipefail
+          f=workers/graph-api/wrangler.production.toml
+          if [ -n "$WRANGLER_ENV" ]; then
+            grep -Eq "^\[env\.$WRANGLER_ENV\]$" "$f" || { echo "::error::$f has no [env.$WRANGLER_ENV]: wrangler would fall back to the production configuration under a $WRANGLER_ENV name."; exit 1; }
+            section=$(awk -v s="[env.$WRANGLER_ENV" 'index($0, s) == 1 { on = 1 } on' "$f" | grep -v '^[[:space:]]*#')
+          else
+            section=$(awk '/^\[env\./ { exit } { print }' "$f" | grep -v '^[[:space:]]*#')
+          fi
+          echo "$section" | grep -Fq "pattern = \"$HOST/v1/graph*\"" || { echo "::error::$f does not route $HOST/v1/graph* for $ENVIRONMENT."; exit 1; }
+          echo "$section" | grep -Fq "ENVIRONMENT = \"$ENVIRONMENT\"" || { echo "::error::$f does not set ENVIRONMENT = \"$ENVIRONMENT\" for this environment."; exit 1; }
+          if [ "$ENVIRONMENT" != "production" ] && echo "$section" | grep -Fq '"api.islam.museum/'; then echo "::error::the $ENVIRONMENT section of $f names the production host."; exit 1; fi
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+          # The one pinned wrangler of the repository, the same the other Workers are deployed with.
+          cache-dependency-path: workers/r2-sync/package-lock.json
+      - name: Run the Worker's tests
+        run: node --test workers/graph-api/test/*.test.mjs
+      - name: Say what a release would do (writes nothing)
+        if: inputs.action == 'check'
+        env:
+          WORKER: ${{ steps.env.outputs.worker }}
+          HOST: ${{ steps.env.outputs.host }}
+        run: |
+          {
+            echo "### Graph API check (${{ inputs.environment }}): nothing was deployed"
+            echo
+            echo "- A release would deploy Worker \`$WORKER\` from \`${GITHUB_SHA::12}\` and route \`https://$HOST/v1/graph*\` to it."
+            echo "- It would set the Worker's NEO4J_URI, NEO4J_USERNAME, NEO4J_PASSWORD and NEO4J_DATABASE from this environment's secrets."
+            echo "- The Worker's tests passed."
+          } >> "$GITHUB_STEP_SUMMARY"
+      - name: Deploy the Worker and give it this environment's database
+        if: inputs.action == 'release'
+        working-directory: workers/graph-api
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          WRANGLER_ENV: ${{ steps.env.outputs.wrangler_env }}
+          NEO4J_URI: ${{ secrets.NEO4J_URI }}
+          NEO4J_USERNAME: ${{ secrets.NEO4J_USERNAME }}
+          NEO4J_PASSWORD: ${{ secrets.NEO4J_PASSWORD }}
+          NEO4J_DATABASE: ${{ secrets.NEO4J_DATABASE }}
+        run: |
+          set -euo pipefail
+          npm ci --prefix ../r2-sync
+          ../r2-sync/node_modules/.bin/wrangler deploy -c wrangler.production.toml --env="$WRANGLER_ENV"
+          # The four values as one JSON object on standard input: never on a command line, never in a file.
+          node -e 'process.stdout.write(JSON.stringify({ NEO4J_URI: process.env.NEO4J_URI, NEO4J_USERNAME: process.env.NEO4J_USERNAME, NEO4J_PASSWORD: process.env.NEO4J_PASSWORD, NEO4J_DATABASE: process.env.NEO4J_DATABASE }))' \
+            | ../r2-sync/node_modules/.bin/wrangler secret bulk -c wrangler.production.toml --env="$WRANGLER_ENV"
+      - name: Ask the deployed Worker for its health and the benchmark connections
+        if: inputs.action == 'release'
+        env:
+          HOST: ${{ steps.env.outputs.host }}
+          ENVIRONMENT: ${{ inputs.environment }}
+        run: |
+          set -euo pipefail
+          base="https://$HOST/v1/graph"
+          ok=""
+          for i in $(seq 1 12); do
+            if health=$(curl -fsS --max-time 20 "$base/health"); then ok=1; break; fi
+            sleep 10
+          done
+          [ -n "$ok" ] || { echo "::error::$base/health did not answer. If the route did not attach to this host, the Worker is still reachable on its workers.dev address (docs/engineering/93-neo4j-graph-api.md, section 7)."; exit 1; }
+          echo "$health" | node -e '
+            const h = JSON.parse(require("fs").readFileSync(0, "utf8"));
+            const want = process.env.ENVIRONMENT;
+            if (h.status !== "ok") { console.error("::error::health status is " + h.status + ": " + (h.problem ?? "")); process.exit(1); }
+            if (h.environment !== want) { console.error("::error::the Worker says it is " + h.environment + ", not " + want); process.exit(1); }
+            if (!(h.counts.nodes > 50000)) { console.error("::error::the database holds " + h.counts.nodes + " nodes: it has not been synced"); process.exit(1); }
+            console.log("health ok: " + h.counts.nodes + " nodes, " + h.counts.relationships + " relationships, commit " + String(h.graph.commit).slice(0, 12));
+          '
+          check() { curl -fsS --max-time 30 "$base/path?from=$1&to=$2&lang=en$3" | node -e 'const r = JSON.parse(require("fs").readFileSync(0, "utf8")); if (!r.found) { console.error("::error::no path " + r.query.from + " -> " + r.query.to); process.exit(1); } console.log("path ok: " + r.query.from + " -> " + r.query.to + " in " + r.paths[0].hops + " hop(s)");'; }
+          check person/al-shafii person/ahmad-ibn-hanbal ""
+          check person/al-farabi person/ibn-sina "&mode=scholarly_chain"
+          {
+            echo "### Graph API released to ${{ inputs.environment }}"
+            echo
+            echo "- $base/ (Worker \`${{ steps.env.outputs.worker }}\`, commit \`${GITHUB_SHA::12}\`)"
+            echo "- Health and both benchmark connections answered correctly."
+          } >> "$GITHUB_STEP_SUMMARY"

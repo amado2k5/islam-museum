@@ -1,0 +1,34 @@
+name: Graph API tests
+
+# The graph API Worker's own tests (workers/graph-api/test, node:test), run when the Worker changes. They use a
+# stand-in for the database, so they need no secret and reach no service; the ten live tests in the same folder are
+# skipped here (they run against the local mirror, and at each deploy the release itself is checked).
+# The projection and the sync (scripts/graph/) are tested by `npm test` in validate.yml.
+on:
+  pull_request:
+    paths:
+      - "workers/graph-api/**"
+      - ".github/workflows/graph-api-tests.yml"
+  push:
+    branches: [main]
+    paths:
+      - "workers/graph-api/**"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: graph-api-tests-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+      - name: Run the Worker's tests
+        run: node --test workers/graph-api/test/*.test.mjs

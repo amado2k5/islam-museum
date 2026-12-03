@@ -1,0 +1,16 @@
+# Local development only: `wrangler dev -c wrangler.toml` runs the Worker against the local mirror started by
+# docker/neo4j/docker-compose.yml. The values below are that mirror's development connection (docker/neo4j/local.env),
+# not secrets. Nothing is deployed from this file; deploys use wrangler.production.toml.
+name = "islam-museum-graph-api-dev"
+main = "src/index.js"
+compatibility_date = "2025-10-11"
+
+[vars]
+ENVIRONMENT = "local"
+NEO4J_URI = "http://127.0.0.1:7474"
+NEO4J_USERNAME = "neo4j"
+NEO4J_PASSWORD = "islam-museum-local"
+NEO4J_DATABASE = "neo4j"
+NEO4J_TIER = "local"
+CACHE_SECONDS = "60"
+ROBOTS = "disallow"

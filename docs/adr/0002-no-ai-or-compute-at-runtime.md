@@ -1,6 +1,6 @@
 # ADR 0002 · No AI and no compute at runtime
 
-**Status:** accepted · 2026-10-11 (founder decision; `docs/plan/03-architecture.md` §13)
+**Status:** accepted · 2026-10-11 (founder decision; `docs/plan/03-architecture.md` §13) · amended 2026-12-03 by [ADR 0003](0003-graph-query-service.md) for one host path: a graph query service (`/v1/graph/*` on the API host) may use a Worker and a database. The pages, the static API and the ban on runtime AI stand as decided here.
 
 ## Context
 The first plan imagined an "AI docent" (a Cloudflare Worker with a vector index) and other server-side helpers. The museum's trust rests on every statement being sourced and reviewed; a model answering a visitor would put unreviewed text in front of readers at the moment they read it.

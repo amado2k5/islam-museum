@@ -1,0 +1,48 @@
+id: dec-20261203-478
+kind: decision
+date: 2026-12-03
+expires_at: 2027-12-03
+question_hash: a8a86bfdedbf
+lane: graph-api
+class: process
+modality: repo
+domain: governance
+mode: conservative
+question: "Claude Code was given, on 3 December 2026, a build specification for a Neo4j AuraDB projection of the graph, a multi-hop graph API with Model Context Protocol tools behind a Cloudflare Worker at api.islam.museum/v1/graph, and a research workbench. It reported that the specification conflicts with ADR 0002 and the static rule of AGENTS.md (no database, no server code on the visitor path), labelled the change submission-impacting, recommended building the same features without an outside database, and asked the founder which he approved: the no-database Worker, Neo4j AuraDB as specified, or neither."
+options:
+  - the same features from a Worker reading the published graph dump, with no outside database (the agent's recommendation)
+  - Neo4j AuraDB as specified
+  - neither
+evidence:
+  - "Founder decision in chat, 3 December 2026: \"Neo4j as specified\", answering the question \"Which do you approve, as a submission-impacting change: the no-database Worker, Neo4j AuraDB as specified, or neither?\""
+  - "Founder instruction in chat the same day: \"please create an instance for production and one for uat and design them to allow separate deployments\"; he then created both AuraDB Free instances himself and handed over each credentials file by path for the first load"
+  - docs/adr/0003-graph-query-service.md (the decision as an architecture record; amends ADR 0002 for one host path)
+  - docs/delegation/neo4j-graph-api-proposal.md (scope, files, risk label, the judgements made in the build)
+  - "Submission-impacting: the architecture gains a database and a Worker that answers requests; dated notes added to docs/outreach/unesco-nomination-dossier.md A.5 and docs/outreach/dpga-evidence-map.md in the same change; no record, class, licence or count changes"
+  - "Capacity measured on 84d77a90f5b: 93,517 nodes and 130,565 relationships, 46.8% and 32.6% of the AuraDB Free limits"
+  - "Reversible: the database is a projection rebuilt from git by one sync; the Worker and its workflows are files; nothing is deployed, and deploys stay the founder's alone"
+status: founder-docket
+step: founder-reserved
+decision: Neo4j AuraDB as specified, one instance for production and one for UAT with separate deployments (decided by the founder in chat)
+confidence: n/a
+reversible: true
+rationale: "Founder decision in chat, quoted in the evidence. The agent's recommendation was the other option; the founder chose Neo4j."
+review_sampled: true
+decided_by:
+  agent: Claude Code (Claude Fable 5.2)
+  pipeline: founder decision in chat, recorded by hand
+  ruleset: docs/ai-change-gates.md sections 1 and 3
+calibration_log:
+  deterministic_gates_all_pass: true
+  fired_rule_count: 0
+  rule_ids_fired: []
+  precedent_distance: null
+  top_precedent_id: dec-20261201-477
+  top_precedent_status: founder-ruled
+  founder_resolution:
+    verdict: approved
+    at: 2026-12-03
+    by: founder
+    note: 'Founder decision in chat, 3 December 2026: "Neo4j as specified"; then "please create an instance for production and one for uat and design them to allow separate deployments"'
+  founder_override: true
+  calibration_weight: 1

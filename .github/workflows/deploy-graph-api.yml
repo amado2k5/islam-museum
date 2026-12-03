@@ -1,0 +1,34 @@
+name: Deploy the graph API to production
+
+# Production for the graph API: https://api.islam.museum/v1/graph/. Manual only, like every deploy here, and
+# started by the founder. It deploys the Worker islam-museum-graph-api from main and gives it the production
+# AuraDB credentials held in the `production` GitHub Environment. It does not sync the database: run
+# "Sync Neo4j from git" for production first (or after), from the commit the site was deployed from.
+#
+# Review flow, the same as the website's: release to UAT first ("Deploy the graph API to UAT"), look at
+# https://uat-api.islam.museum/v1/graph/, then start this workflow.
+on:
+  workflow_dispatch:
+    inputs:
+      action:
+        description: "check: run the tests and say what would happen, writing nothing. release: deploy the Worker and verify it."
+        required: true
+        type: choice
+        options: [check, release]
+        default: check
+
+permissions:
+  contents: read
+  deployments: write
+
+concurrency:
+  group: graph-api-deploy-production
+  cancel-in-progress: false
+
+jobs:
+  production:
+    uses: ./.github/workflows/deploy-graph-api-env.yml
+    with:
+      environment: production
+      action: ${{ inputs.action }}
+    secrets: inherit
