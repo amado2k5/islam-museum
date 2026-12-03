@@ -31,7 +31,7 @@ relations:
   - { type: born_in, target: place/baghdad, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
   - { type: died_in, target: place/kufa, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
 external_ids: { wikidata: "Q5940162", viaf: "72697956" }
-sources: [source/mawsuat-a3lam-ulama-adaba, source/wikidata, source/nashr-dahman-damascus-1345-v1]
+sources: [source/mawsuat-a3lam-ulama-adaba, source/wikidata, source/nashr-dahman-damascus-1345-v1, source/islamenc]
 status:
   review: published
   completeness: 3

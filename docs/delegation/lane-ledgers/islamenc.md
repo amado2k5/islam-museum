@@ -27,3 +27,33 @@
 - 2026-12-03 | islamenc-108-16 | 9 persons enriched from islamenc enc/108 cards (hand-matched)
 - 2026-12-03 | islamenc-108-17 | 14 new persons from islamenc enc/108 cards
 - 2026-12-03 | islamenc-109-1 | 25 records enriched from islamenc enc/109 cards (sensitive, attributed)
+- 2026-12-03 | islamenc-101-1 | 12 passages from islamenc enc/101 cards
+- 2026-12-03 | islamenc-101-10 | 20 passages from islamenc enc/101 cards
+- 2026-12-03 | islamenc-101-11 | 24 passages from islamenc enc/101 cards
+- 2026-12-03 | islamenc-101-12 | 22 passages from islamenc enc/101 cards
+- 2026-12-03 | islamenc-101-13 | 14 passages from islamenc enc/101 cards
+- 2026-12-03 | islamenc-101-14 | 12 passages from islamenc enc/101 cards
+- 2026-12-03 | islamenc-101-15 | 6 passages from islamenc enc/101 cards
+- 2026-12-03 | islamenc-101-16 | 13 passages from islamenc enc/101 cards
+- 2026-12-03 | islamenc-101-17 | 16 passages from islamenc enc/101 cards
+- 2026-12-03 | islamenc-101-18 | 12 passages from islamenc enc/101 cards
+- 2026-12-03 | islamenc-101-19 | 1 passage from islamenc enc/101 cards
+- 2026-12-03 | islamenc-101-2 | 16 passages from islamenc enc/101 cards
+- 2026-12-03 | islamenc-101-3 | 11 passages from islamenc enc/101 cards
+- 2026-12-03 | islamenc-101-4 | 16 passages from islamenc enc/101 cards
+- 2026-12-03 | islamenc-101-5 | 8 passages from islamenc enc/101 cards
+- 2026-12-03 | islamenc-101-6 | 10 passages from islamenc enc/101 cards
+- 2026-12-03 | islamenc-101-7 | 9 passages from islamenc enc/101 cards
+- 2026-12-03 | islamenc-101-8 | 12 passages from islamenc enc/101 cards
+- 2026-12-03 | islamenc-101-9 | 18 passages from islamenc enc/101 cards
+- 2026-12-03 | islamenc-108-18 | 9 enriched records from islamenc.com encyclopedia cards enc/108 (persons) and enc/103 (places)
+- 2026-12-03 | islamenc-108-19-sensitive | 1 records from islamenc.com encyclopedia card enc/108/10335 (al-Hallaj)
+- 2026-12-03 | islamenc-114-1 | 22 records from islamenc.com encyclopedia cards enc-cards/114
+- 2026-12-03 | islamenc-114-2 | 24 records from islamenc.com encyclopedia cards enc-cards/114
+- 2026-12-03 | islamenc-114-3 | 18 records from islamenc.com encyclopedia cards enc-cards/114
+- 2026-12-03 | islamenc-114-4 | 20 records from islamenc.com encyclopedia cards enc-cards/114, 115 and 113
+- 2026-12-03 | islamenc-114-5 | 9 records from islamenc.com encyclopedia cards enc-cards/114, 115 and 113
+- 2026-12-03 | islamenc-114-6 | 25 records from islamenc.com encyclopedia cards enc-cards/114 (major sins and branches of faith)
+- 2026-12-03 | islamenc-114-7 | 17 records from islamenc.com encyclopedia cards enc-cards/114 (major sins and branches of faith)
+- 2026-12-03 | islamenc-115-1 | 25 records from islamenc.com encyclopedia cards enc-cards/115 (arguments for God's existence)
+- 2026-12-03 | islamenc-115-2 | 6 records from islamenc.com encyclopedia cards enc-cards/115 (arguments for God's existence)
