@@ -2,16 +2,17 @@
 id: person/tez-ilyas
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/tez-ilyas.md}
 ---
-## Summary
-Tez Ilyas (born Mohammed Tehzeeb Ilyas) is a British stand-up comedian from Blackburn. A civil servant before comedy, he is known for his touring show TEZ Talks, for presenting Channel 4's satirical The Tez O'Clock Show, for playing Eight in the BBC Three comedy Man Like Mobeen, and for his 2021 book The Secret Diary of a British Muslim aged 13¾. {cite:wikipedia-tez-ilyas-en}
+## Ringkasan
+Tez Elias (lahir dengan nama Mohamed Tahdheeb Elias) adalah seorang komedian asal Inggris dari Blackburn. Ia bekerja sebagai pegawai pemerintah sebelum menjadi komedi, dan menjadi terkenal lewat acara mobile 'Teez Talks,' membawakan acara satir 'Teez O'Clock Show' di Channel 4, karakter 'It' dalam komedi BBC Three 'A Man Like a Show', dan bukunya 'The Secret Memoirs of a British Muslim at 13:34' (2021). {cite:wikipedia-tez-ilyas-en}
 
 ## Life
-Ilyas was born on 8 April 1983 in Blackburn, Lancashire, to a Pakistani Punjabi family originating from Jhelum in Pakistan; the English article and Wikidata agree on the date. {cite:wikipedia-tez-ilyas-en} {cite:wikidata-tez-ilyas} He read biochemistry at Lancaster University, completing a master's degree as well, and began his career as a civil servant in London. {cite:wikipedia-tez-ilyas-en} He married in July 2022 and is based in Clapham, London. {cite:wikipedia-tez-ilyas-en}
+Elias lahir pada 8 April 1983 di Blackburn, Lancashire, dari keluarga Pakistan yang berasal dari Jhelum, Pakistan; artikel bahasa Inggris dan Wikidata sepakat mengenai tanggal tersebut. {cite:wikipedia-tez-ilyas-en} {cite:wikidata-tez-ilyas} Ia belajar biokimia di Lancaster University dan juga meraih gelar master, serta memulai kariernya sebagai pegawai pemerintah di London. {cite:wikipedia-tez-ilyas-en} Mereka menikah pada Juli 2022 dan tinggal di Clabham, London. {cite:wikipedia-tez-ilyas-en}
 
-## Work
-Ilyas came to comedy in 2010 after a week-long open-mic workshop, and reached the final of the BBC Radio New Comedy Awards in 2011. {cite:wikipedia-tez-ilyas-en} His debut show TEZ Talks, first performed at the Edinburgh Festival Fringe in 2015, is modelled on TED Talks: staged as an introductory seminar on becoming a convert to Islam, it draws on his own life as a British Muslim to explain concepts such as Ramadan and jihad and to answer Islamophobic misconceptions; a BBC Radio 4 series followed, running to three series. {cite:wikipedia-tez-ilyas-en} In 2015 he also made the short film The Fast and the Fool for the BBC's British Muslim Comedy series, following a fasting Muslim through an ordinary office day in Ramadan. {cite:wikipedia-tez-ilyas-en} He played the recurring character Eight in Man Like Mobeen alongside Guz Khan, and from July 2019 presented The Tez O'Clock Show, a satirical comedy programme on Channel 4. {cite:wikipedia-tez-ilyas-en} His stand-up special Teztify was released on YouTube in 2020, and in April 2021 he published his debut book, The Secret Diary of a British Muslim aged 13¾. {cite:wikipedia-tez-ilyas-en}
+## Karya
+Elias memasuki dunia komedi pada tahun 2010 setelah mengikuti lokakarya open-mic selama seminggu, dan mencapai finalis BBC New Radio Comedy Awards pada tahun 2011. {cite:wikipedia-tez-ilyas-en} Acara pertamanya, "Tees Talks," yang tayang perdana di Edinburgh Fringe Festival tahun 2015, dirancang sebagai TED talk: seminar ini diselenggarakan sebagai seminar pengantar bagi mereka yang ingin memeluk Islam, mengambil inspirasi dari kehidupan seorang Muslim Inggris untuk menjelaskan konsep seperti Ramadan dan jihad serta membantah kesalahpahaman tentang Islam; diikuti oleh serial radio tiga episode di BBC Radio 4. {cite:wikipedia-tez-ilyas-en} Pada tahun 2015, ia juga membuat film pendek "The Fast and the Fool" sebagai bagian dari serial komedi Muslim Inggris BBC, di mana film ini mengikuti seorang Muslim yang berpuasa selama hari kerja khas Ramadan. {cite:wikipedia-tez-ilyas-en} Ia memerankan karakter berulang 'It' dalam 'A Man Like Mubin' bersama Joz Khan, dan sejak Juli 2019, ia membawakan 'Teez Oaklock Show,' sebuah acara komedi satir di Channel 4. {cite:wikipedia-tez-ilyas-en} Pameran pribadinya 'Teztify' dirilis di YouTube pada tahun 2020, dan pada April 2021 ia menerbitkan buku pertamanya, 'The Secret Diary of a British Muslim at Thirteen Three-Quarters.' {cite:wikipedia-tez-ilyas-en}
 
 ## Sources
-- The source entities cited above, registered under `data/source/`.
+- Entitas sumber yang disebutkan di atas, terdaftar di bawah `data/source/`.

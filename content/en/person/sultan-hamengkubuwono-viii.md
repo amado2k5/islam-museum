@@ -2,25 +2,26 @@
 id: person/sultan-hamengkubuwono-viii
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/sultan-hamengkubuwono-viii.md}
 ---
 
-# Hamengkubuwono VIII
+# Hamingkubuno VIII
 
-## Summary
-Hamengkubuwono VIII (3 March 1880 – 22 October 1939), also spelled Hamengkubuwana VIII, was the eighth Sultan of Yogyakarta, reigning from 8 February 1921 until his death. Born Gusti Raden Mas Sujadi, he was a son of Sultan Hamengkubuwono VII and his second queen consort, Gusti Kanjeng Ratu Hemas. No Arabic or Urdu Wikipedia article exists for him; this account is written from the English and Indonesian articles and the Wikidata item. {cite:wikipedia-hamengkubuwono-viii-en} {cite:wikipedia-hamengkubuwana-viii-id} {cite:wikidata-hamengkubuwono-viii}
+## Ringkasan
+Hamingkubuona VIII (3 Maret 1880 – 22 Oktober 1939), juga ditulis sebagai Hamingkubuona VIII, adalah Sultan Yogyakarta kedelapan, yang memerintah dari 8 Februari 1921 hingga kematiannya. Ia lahir dengan nama Gusti Raden Mas Sujadi, putra Sultan Hamingkubuno VII dan istri keduanya Gusti Kanjing Ratu Himas. Ia tidak memiliki artikel di Wikipedia bahasa Arab atau Urdu; terjemahan ini ditulis dari artikel bahasa Inggris dan Indonesia serta dari komponen Wikidata. {cite:wikipedia-hamengkubuwono-viii-en} {cite:wikipedia-hamengkubuwana-viii-id} {cite:wikidata-hamengkubuwono-viii}
 
-## Early life
-He was appointed crown prince, with the title Kanjeng Gusti Pangeran Adipati Anom, in 1895. His full regnal style, as the articles record it, styles him "Abdurrahman Sayyidin Panatagama Kalifatullah" — religious titles borne by the Yogyakarta crown rather than statements of personal affiliation, and they are recorded here as titles only. {cite:wikipedia-hamengkubuwono-viii-en} {cite:wikipedia-hamengkubuwana-viii-id}
+## Masa kecilnya
+Ia diangkat menjadi putra mahkota dengan gelar Kanjing Gusti Bangiran Adipati Anum pada tahun 1895. Gelar kerajaan lengkapnya, sebagaimana tercatat dalam dua artikel tersebut, mencakup 'Abdul Rahman Sidin Banathagama, Khalifah Allah,' gelar keagamaan yang dipegang oleh mahkota Yogyakarta tanpa afiliasi pribadi, dan hanya tercantum di sini sebagai gelar. {cite:wikipedia-hamengkubuwono-viii-en} {cite:wikipedia-hamengkubuwana-viii-id}
 
-## Reign
-Under his rule Yogyakarta saw rapid progress in education and health, and he had many of the palace buildings rehabilitated, among them the Bangsal Pagelaran, the Siti Hinggil and the Danapratapa gate, and the Great Mosque; several court dances were created in his time and the standardisation of classical Yogyakarta dance began. He educated many of his twenty-four sons to university level, a number of them in the Netherlands. {cite:wikipedia-hamengkubuwono-viii-en} {cite:wikipedia-hamengkubuwana-viii-id}
+## Kebijaksanaan
+Selama masa pemerintahannya, Yogyakarta mengalami kemajuan pesat dalam pendidikan dan kesehatan, dan banyak bangunan istana dipulihkan, termasuk Balai Bagilaran, City Hingil, Gerbang Dhanabratappa, dan Masjid Besar. Beberapa tarian istana didirikan pada masanya, dan standar tari klasik Yogyakarti disatukan. Banyak dari dua puluh empat anaknya menempuh pendidikan hingga universitas, beberapa di antaranya berada di Belanda. {cite:wikipedia-hamengkubuwono-viii-en} {cite:wikipedia-hamengkubuwana-viii-id}
 
-The English article, citing Ricklefs's history of modern Indonesia, counts him among the first to support Ahmad Dahlan in the formation of the Muhammadiyah organisation; the Indonesian article describes the same support as a form of his loyalty to Islam. That is patronage of an organisation, and neither article names a school of Islam for the sultan himself; the Indonesian infobox's religion field is left deliberately blank, and Wikidata gives Islam in general. His school is therefore not recorded. {cite:wikipedia-hamengkubuwono-viii-en} {cite:wikipedia-hamengkubuwana-viii-id} {cite:wikidata-hamengkubuwono-viii}
+Artikel berbahasa Inggris, yang mengutip History of Modern Indonesia karya Reclef, menganggapnya sebagai salah satu yang pertama mendukung Ahmed Dahlan dalam mendirikan Asosiasi Muhammadiyah, dan artikel Indonesia menggambarkan dukungan tersebut sebagai bentuk kesetiaannya kepada Islam. Ini adalah sponsor sebuah organisasi, dan kedua artikel tersebut tidak menyebutkan doktrin Sultan sendiri; ia sengaja membiarkan kolom agama kosong di kotak info artikel Indonesia, memberikan Wikidata Islam secara umum. Oleh karena itu, doktrinnya tidak tercatat. {cite:wikipedia-hamengkubuwono-viii-en} {cite:wikipedia-hamengkubuwana-viii-id} {cite:wikidata-hamengkubuwono-viii}
 
-## Succession and death
-In 1939 he recalled his son Raden Mas Dorodjatun from his studies in the Netherlands and, at Batavia, handed him the kris of Kyai Ageng Joko Piturun as the sign that he would succeed. He died on 22 October 1939: the English article places his death at Panti Rapih Hospital in Yogyakarta, while the Indonesian article records that he died in the train near Wates on the journey home, with other sources placing the death in the same hospital after he fell ill on the train. He was buried in the Saptarengga mausoleum at Imogiri, and his son succeeded him as Hamengkubuwono IX. {cite:wikipedia-hamengkubuwono-viii-en} {cite:wikipedia-hamengkubuwana-viii-id}
+## Suksesi dan Kematian
+Pada tahun 1939, ia memanggil putranya Raden Mas Dorogaton dari studinya di Belanda dan memberinya belati Kai Aging Joko Bitoron di Batavia, sebagai tanda bahwa ia akan menggantikannya. Ia meninggal pada 22 Oktober 1939: Artikel berbahasa Inggris mencantumkan kematiannya di Rumah Sakit Pemerkosaan Banti di Băujakarta, sementara artikel Indonesia melaporkan bahwa ia meninggal di kereta dekat Watts dalam perjalanan pulang, dengan sumber lain menyatakan bahwa ia meninggal di rumah sakit yang sama setelah jatuh sakit di kereta. Ia dimakamkan di Kuil Saptarenga di Imogiri, digantikan oleh putranya Hamingkubuno IX. {cite:wikipedia-hamengkubuwono-viii-en} {cite:wikipedia-hamengkubuwana-viii-id}
 
 ## Sources
-- The defined source entities cited above, recorded in `data/source/`.
-- Revisions of this article must be dated, and must name the source that changed each fact.
+- Entitas sumber yang disebutkan di atas, terdaftar di `data/source/`.
+- Ulasan artikel ini harus diberi tanggal dan disebutkan sumber yang mengubah setiap insiden.

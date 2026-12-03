@@ -2,18 +2,19 @@
 id: person/sufyan-ibn-awf
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/sufyan-ibn-awf.md}
 ---
 
-## Summary
-Sufyan ibn Awf ibn al-Mughaffal ibn Awf ibn Umayr ibn Kalb ibn Dhuhl ibn Sayyar al-Ghamidi al-Azdi, a Companion and commander of the summer expeditions (al-sawa'if) under Mu'awiya, who held him in honour; he raided deep into Byzantine territory to the gates of Constantinople and died about 53 AH {cite:ibn-hajar-isaba p.588} {cite:al-aalam}.
+## Ringkasan
+Sufyan ibn Awf ibn al-Mughafal ibn Awf ibn Umair ibn Kalb ibn Dhuhl ibn Sayyar al-Ghamdi al-Azdi, seorang sahabat penulis al-Sawa'if pada masa Muawiyah; Muawiyah mengangkatnya sebagai pengganti al-Sawa'if, yang ia hormati, dan ia menggali lebih dalam ke tanah Romawi hingga mencapai gerbang Konstantinopel dan meninggal sekitar tahun 53 H {cite:ibn-hajar-isaba p.588} {cite:al-aalam}.
 
-## In al-Isaba and al-A'lam
-Ibn Hajar records in al-Isaba that Sufyan ibn Awf al-Ghamidi was the commander of the summer expeditions, that Mu'awiya appointed him over them and honoured him, and transmits the report of his raid on Hit and al-Anbar alluded to by Ali in a sermon; Ibn Asakir gives his lineage through al-Mughaffal, Awf, Umayr, Kalb, Dhuhl, Sayyar and Waliba back to Ghamid, styling him sahib al-sawa'if {cite:ibn-hajar-isaba p.588}. Khalifa dated his death to 53 AH and Abu Ubayd to 54 {cite:ibn-hajar-isaba p.588}. Al-Zirikli reports that Mu'awiya sent him with an army into Byzantine lands, where he penetrated to the gates of Constantinople and was killed there {cite:al-aalam}.
+## Tentang Cedera dan Tokoh Penting
+Ibn Hajar menyebutkan dalam 'Al-Isabah' bahwa Sufyan ibn Awf al-Ghamdi adalah pemilik al-Sawā'īf, dan bahwa Muawiyah mengangkatnya sebagai pemimpin dan menghormatinya. Dalam biografinya, ia menyebutkan kisah serangannya di Hit dan al-Anbar, yang disebutkan Ali dalam khotbahnya. Ibn Asakir meneruskan garis keturunannya: Sufyan ibn Awf ibn al-Mughfal ibn Awf ibn Umar ibn Kalb ibn Dhuhl ibn Sayyar ibn Walibah ibn al-Da'il ibn Sa'd ibn Zayd Manat ibn Ghamid, penulis al-Sawa'if {cite:ibn-hajar-isaba p.588}. Khalifa menyebutkan bahwa ia meninggal pada tahun 53, dan Abu Ubaid pada tahun 54 {cite:ibn-hajar-isaba p.588}. Al-Zarkali menyebutkan bahwa Muawiya berbaris dengan pasukan ke tanah Romawi dan menembus di sana hingga mencapai gerbang Konstantinopel di mana ia tewas {cite:al-aalam}.
 
-## For young visitors
-Sufyan ibn Awf was a Companion who led the summer campaigns under Mu'awiya; his raids reached the gates of Constantinople, where he was killed.
+## Untuk pengunjung muda
+Sufyan ibn Awf adalah seorang sahabat yang menjadi komandan ekspedisi musim panas pada masa Muawiya, dan serangannya mencapai gerbang Konstantinopel, di mana ia tewas.
 
-## Research notes
-- The year of death is 53 AH in Khalifa and 54 in Abu Ubayd; al-Zirikli has him killed near Constantinople — the reports are given as transmitted.
-- The Isaba notice is read from the Dar al-Faysaliyya facsimile (pp. 588-589); the record's filed source is the 1328 Sa'ada edition — either citation is to Ibn Hajar's text, and the Sa'ada page may be added on checking.
+## Catatan untuk Peneliti
+- Tahun kematian adalah 53 H dengan Khalifa dan 54 H dengan Abu Ubayd. Al-Zarkali menceritakan pembunuhan di dekat Konstantinopel; kami menyajikan narasi apa adanya tanpa prasangka.
+- Terjemahan Al-Isabah dapat dibaca dari salinan ilustrasi Dar Al-Faisaliah (hlm. 588-589), dan kartu tersebut diambil dari "Al-Isabah Al-Sa'ida Edisi 1328"; merujuk pada teks Ibn Hajar dalam edisi yang benar, dan setelah diverifikasi, halaman Kenaikan ditambahkan.

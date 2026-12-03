@@ -2,18 +2,19 @@
 id: person/tulayha-ibn-khuwaylid
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/tulayha-ibn-khuwaylid.md}
 ---
 
 ## Overview
-Tulayha ibn Khuwaylid, war-chief of Banu Asad who claimed prophethood at the Prophet's death; [[person/khalid-ibn-al-walid|Khalid]] broke him at Buzakha and he fled to Syria — then returned a Muslim and fought in the conquests.
+Tulayha ibn al-Khuwaylid, pemimpin perang Banu Asad yang mengklaim sebagai nabi setelah kematian Nabi; [[person/khalid-ibn-al-walid|Khalid]] Ia mengalahkannya di Bozakha dan melarikan diri ke Suriah—lalu kembali sebagai Muslim dan bertempur dalam penaklukan.
 
 ## Life
-When the Prophet died Tulayha rose among Banu Asad claiming revelation; clans of Ghatafan and Tayy' gathered to him, and his was the Ridda trouble closest to Medina {cite:tabari-donner-1993}.
+Ketika Nabi wafat, Al-Liha berdiri di antara Banu Asad mengklaim wahyu darinya; suku-suku Al-Ghatafan dan Al-Tayy berkumpul di sekelilingnya, dan masalahnya adalah perselisihan antara yang paling dekat dengan Madinah. {cite:tabari-donner-1993}.
 
-Khalid ibn al-Walid marched on him and broke him at [[event/battle-of-buzakha|Buzakha]] in 632 CE, and Tulayha fled to Syria beyond the caliphate's reach {cite:tabari-donner-1993}.
+Khalid ibn al-Walid berjalan mendekat dan memecah kesadarannya [[event/battle-of-buzakha|Bozakha]] Pada tahun 632 M, Tulaiha melarikan diri ke Suriah di luar jangkauan kekhalifahan {cite:tabari-donner-1993}.
 
-Then he returned a Muslim; the tradition says he witnessed the engagements in Iraq among the Muslims' soldiery and died in Umar's caliphate {cite:ibn-sad-tabaqat-bewley}.
+Ia kemudian kembali sebagai seorang Muslim; tradisi mengatakan ia menyaksikan bentrokan di Irak antara tentara Muslim dan meninggal selama kekhalifahan Umar {cite:ibn-sad-tabaqat-bewley}.
 
 ## For young visitors
-Tulayha claimed prophethood, was defeated and fled — then returned a Muslim and fought in the ranks of the side that had beaten him.
+Ia mengklaim otoritas Kenabian, dikalahkan, dan melarikan diri—lalu kembali sebagai Muslim dan bertempur di antara pihak yang mengalahkannya.

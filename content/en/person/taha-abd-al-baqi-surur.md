@@ -2,10 +2,11 @@
 id: person/taha-abd-al-baqi-surur
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/taha-abd-al-baqi-surur.md}
 ---
 ## Overview
-Taha ibn Abd al-Baqi Surur, of the Nu'aym family, was an Egyptian researcher. Al-Zirikli says of him that he had a Sufi leaning and wrote much in the magazines concerned with Islamic affairs {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 232}. He died in Cairo in 1382 AH, 1962 CE; the entry gives no year of birth {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 232}.
+Taha ibn Abd al-Baqi Surur, dari keluarga Al-Nu'aym, adalah seorang peneliti Mesir. Al-Zarkali mengatakan tentang dirinya bahwa ia condong ke arah Sufisme dan menulis secara luas di jurnal-jurnal yang berkaitan dengan urusan Islam {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 232}. Ia meninggal di Kairo pada tahun 1382 H / 1962 M; entri tersebut tidak menyebutkan tahun kelahirannya. {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 232}.
 
-## His works
-Among his printed books al-Zirikli names «al-Ghazali» and «Shakhsiyyat Sufiyya» (Sufi Figures), both small, and «Min A'lam al-Tasawwuf al-Islami» (Among the Luminaries of Islamic Sufism), «al-Hallaj», «Rabi'a al-Adawiyya», «Muhyi al-Din Ibn Arabi», «Abu Ubayda ibn al-Jarrah» and «al-Sha'rani wa al-Tasawwuf al-Islami» (al-Sha'rani and Islamic Sufism) {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 232}. The entry is short and names no teachers or posts.
+## Karya-karyanya
+Di antara buku-bukunya yang diterbitkan adalah Asma al-Zarkali 'Al-Ghazali' dan 'Al-Khashiyya al-Sufiyyah' (Tokoh Sufi), keduanya kecil, 'Dari Dunia Ta'awuf Islam' (salah satu Sufisme Islam paling terkemuka), 'Al-Hallaj', 'Rabi' al-'Adawiyah', 'Muhyiddin ibn al-Arabi', 'Abu Ubaidah ibn al-Jarrah', dan 'al-Sha'rani dan Tafsir Islam' (al-Sha'rani dan Sufisme Islam). {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 232}. Entri ini singkat dan tidak menyebutkan guru atau posisi apa pun.

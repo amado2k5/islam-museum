@@ -2,38 +2,39 @@
 id: person/tamim-bin-hamad-al-thani
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/tamim-bin-hamad-al-thani.md}
 ---
-## Summary
-Tamim bin Hamad Al Thani (born 3 June 1980) is the Emir of Qatar, reigning since 25 June 2013. He is the eighth emir of Qatar and was one of the world's youngest monarchs at his accession. {cite:wikipedia-tamim-bin-hamad-al-thani-en} {cite:wikipedia-tamim-bin-hamad-al-thani-ar}
+## Ringkasan
+Tamim bin Hamad Al Thani (lahir 3 Juni 1980) telah menjadi Emir Qatar sejak 25 Juni 2013. Ia adalah pangeran kedelapan Qatar dan salah satu raja termuda di dunia saat naik takhta. {cite:wikipedia-tamim-bin-hamad-al-thani-en} {cite:wikipedia-tamim-bin-hamad-al-thani-ar}
 
-## Early life and education
-Tamim bin Hamad was born on 3 June 1980 in Doha, Qatar. He is the fourth son of Sheikh Hamad bin Khalifa Al Thani, and the second son of Sheikha Moza bint Nasser Al-Missned, Hamad's second wife. {cite:wikipedia-tamim-bin-hamad-al-thani-en}
+## Kehidupan Awal dan Pendidikan
+Tamim bin Hamad lahir di Doha, Qatar pada 3 Juni 1980. Ia adalah putra keempat dari Sheikh Hamad bin Khalifa Al Thani, dan anak kedua dari istri keduanya, Sheikha Moza bint Nasser Al-Misnad. {cite:wikipedia-tamim-bin-hamad-al-thani-en}
 
-He was educated at Sherborne School's International College in Dorset and at Harrow School, where he sat his A-Levels in 1997. He then attended the Royal Military Academy Sandhurst, graduating in 1998. {cite:wikipedia-tamim-bin-hamad-al-thani-en}
+Ia belajar di Sherborne International College di Dorset dan di Harrow School, di mana ia menyelesaikan ujian lanjutan pada tahun 1997, kemudian bergabung dengan Royal Military Academy Sandhurst dan lulus pada tahun 1998. {cite:wikipedia-tamim-bin-hamad-al-thani-en}
 
-## Heir apparent
-Tamim became crown prince on 5 August 2003, after his elder brother Sheikh Jassim stepped down from the position. Jassim, who had served as crown prince for eight years, wrote to his father that he had not wanted the appointment from the start and that the time was appropriate to step down and prepare for a successor. {cite:wikipedia-tamim-bin-hamad-al-thani-en} {cite:wikipedia-tamim-bin-hamad-al-thani-ar}
+## Putra Mahkota
+Tamim menjadi Putra Mahkota pada 5 Agustus 2003, setelah kakak laki-lakinya Sheikh Jassim mengundurkan diri dari jabatan tersebut; Jassim, yang memegang jabatan Putra Mahkota selama delapan tahun, menulis kepada ayahnya bahwa penunjukan tersebut tidak direncanakan sejak awal dan bahwa saatnya tepat untuk mundur dan menyiapkan penerus. {cite:wikipedia-tamim-bin-hamad-al-thani-en} {cite:wikipedia-tamim-bin-hamad-al-thani-ar}
 
-## Accession
-On 25 June 2013, Tamim's father revealed to close relatives and aides that he planned to step down, and Tamim became Emir of Qatar after his father handed over power in a televised speech. While the previous two Al Thani rulers had come to power in bloodless coups, Tamim was the first to ascend by an abdication, and the transition went smoothly. {cite:wikipedia-tamim-bin-hamad-al-thani-en} {cite:wikipedia-tamim-bin-hamad-al-thani-ar}
+## mengambil alih kekuasaan
+Pada 25 Juni 2013, ayahnya mengungkapkan kepada rekan dekat dan asistennya niatnya untuk mundur, sehingga Tamim menjadi Emir Qatar setelah ayahnya menyerahkan kekuasaan kepadanya dalam pidato yang disiarkan televisi; sementara dua penguasa Al Thani sebelumnya berkuasa melalui dua kudeta kulit putih, Tamim adalah yang pertama naik ke tampuk kekuasaan melalui pengunduran diri, dan transisi berjalan lancar. {cite:wikipedia-tamim-bin-hamad-al-thani-en} {cite:wikipedia-tamim-bin-hamad-al-thani-ar}
 
-Tamim has total executive and legislative power in Qatar. As head of the House of Thani, he oversees the Qatar Investment Authority, the state's sovereign wealth fund. {cite:wikipedia-tamim-bin-hamad-al-thani-en}
+Tamim memegang otoritas eksekutif dan legislatif penuh di Qatar, dan sebagai kepala keluarga Al Thani, ia mengawasi Qatar Investment Authority, dana negara berdaulat. {cite:wikipedia-tamim-bin-hamad-al-thani-en}
 
-## Reign
-The 2022 FIFA World Cup, hosted by Qatar under the preparations begun in his father's reign, and major infrastructure improvements under Qatar National Vision 2030 mark two developmental milestones of his reign. {cite:wikipedia-tamim-bin-hamad-al-thani-en}
+## Putusan
+Piala Dunia 2022, yang diselenggarakan oleh Qatar dengan persiapan yang dimulai pada masa ayahnya, serta pengembangan infrastruktur sesuai dengan Qatar National Vision 2030, merupakan tonggak penting di era tersebut. {cite:wikipedia-tamim-bin-hamad-al-thani-en}
 
-From 2017, Saudi Arabia, the United Arab Emirates, Bahrain and Egypt severed ties with Qatar and imposed a land, sea and air blockade; Tamim led Qatar through the three-year diplomatic crisis until relations were restored in 2021. {cite:wikipedia-tamim-bin-hamad-al-thani-en}
+Sejak 2017, Arab Saudi, UEA, Bahrain, dan Mesir telah memutuskan hubungan dengan Qatar dan memberlakukan blokade darat, laut, dan udara; Tamim memimpin Qatar melalui krisis diplomatik yang berlangsung tiga tahun hingga hubungan dipulihkan pada 2021. {cite:wikipedia-tamim-bin-hamad-al-thani-en}
 
-In 2021 he instituted the first legislative elections for the Shura Council in Qatar, which were later changed after a 2024 constitutional referendum. {cite:wikipedia-tamim-bin-hamad-al-thani-en}
+Pada tahun 2021, Dewan ini mengadakan pemilihan legislatif pertama untuk Dewan Syura di Qatar, lalu mengubah sistemnya setelah referendum konstitusional pada tahun 2024. {cite:wikipedia-tamim-bin-hamad-al-thani-en}
 
-Under Tamim, Qatar has acted as a frequent diplomatic mediator, maintaining active relationships with distinct geopolitical factions. {cite:wikipedia-tamim-bin-hamad-al-thani-en}
+Selama masa jabatannya, Qatar secara konsisten menjaga mediasi diplomatik berulang kali, menjaga hubungan aktif dengan partai-partai geopolitik yang berbeda. {cite:wikipedia-tamim-bin-hamad-al-thani-en}
 
-## Perspectives and criticism
-This section sets out positions as reported in the sources. It is not a verdict by the museum.
+## Posisi dan Kritik
+Bagian ini menyajikan situasi seperti yang dinyatakan dalam sumber dan bukan penilaian museum.
 
-His administration has been under constant scrutiny from human rights organizations regarding the conditions of migrant workers; his government has in response started a number of labour reforms pertaining to the traditional kafala system. {cite:wikipedia-tamim-bin-hamad-al-thani-en}
+Pemerintahannya terus dipantau oleh organisasi hak asasi manusia terkait situasi pekerja migran; sebagai tanggapan, pemerintahannya telah memulai sejumlah reformasi ketenagakerjaan terkait sistem sponsor tradisional. {cite:wikipedia-tamim-bin-hamad-al-thani-en}
 
-## Sources
-- The defined source entities cited above, recorded in `data/source/`.
-- Revisions of this article must be dated, and must name the source that changed each fact.
+## Referensi
+- Entitas dari sumber yang didefinisikan di atas, terdaftar di `data/source/`.
+- Revisi artikel ini harus diberi tanggal dan menyebutkan sumber yang mengubah setiap insiden.
