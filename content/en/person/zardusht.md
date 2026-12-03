@@ -2,12 +2,13 @@
 id: person/zardusht
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/zardusht.md}
 ---
 ## Overview
-al-Mas'udi mentions Zoroaster (Zardusht), the founder of the Magian religion, and reports that after the early kings of Persia he established fire temples, one of which was in the city of Nishapur in the land of Khurasan {cite:muruj-al-dhahab p. 548}.
+Al-Mas'udi menyebutkan Zoroaster (Zoroaster), pendiri agama Majus, dan menyebutkan bahwa setelah raja-raja awal Persia, ia mendirikan kuil api, salah satunya berada di kota Nishapur di tanah Khorasan {cite:muruj-al-dhahab p. 548}.
 
-## Other temples and reports
-al-Mas'udi mentions another house in the city of White Nasa in the land of Fars. He transmits the report of a fire the Magians revered that was carried to this house, with different accounts of who revered it and carried it {cite:muruj-al-dhahab p. 550}.
+## Kuil dan laporan lainnya
+Al-Mas'udi menyebutkan rumah lain di kota Nasa al-Bayda di tanah Persia. Ia melaporkan bahwa kebakaran yang diyakini para Majus telah dibawa ke rumah ini, dengan berbagai catatan tentang siapa yang menguduskan dan membawanya {cite:muruj-al-dhahab p. 550}.
 
-According to him and to the sage Jamasp, the Persian kings were warned against the deed of Alexander. The books were copied and secured in the region of India and China, according to the report of Abu Sahl ibn Nawbakht {cite:fihrist-ibn-al-nadim p. 333}.
+Menurut dia dan resi Jamasp, para raja Persia diperingatkan tentang tindakan Alexander. Buku-buku tersebut disalin dan disimpan di wilayah India dan Tiongkok, menurut laporan Abu Sahl ibn Nubakht {cite:fihrist-ibn-al-nadim p. 333}.

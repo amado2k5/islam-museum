@@ -2,24 +2,25 @@
 id: person/yasser-al-qurashi
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/yasser-al-qurashi.md}
 ---
 # Yasser Al-Qurashi
 
-## Summary
-Yasser Al-Qurashi (Yasser Abdullah Ibrahim Ahmed Qureshi) is an Egyptian Qur'an reciter, born in 1976 in the village of Deir Ganadleh in Asyut province. He memorised the Qur'an from childhood, earned ijazas in the Hafs reading, in tajwid and in the higher readings, and served as imam and preacher in Cairo and later in the United Arab Emirates. His complete murattal recording of the Qur'an in the Hafs reading — close to thirty hours — circulates worldwide through recitation platforms. {cite:assabile-yasser-qureshi-en}
+## Ringkasan
+Yasser Al-Qurashi (Yasser Abdullah Ibrahim Ahmed Quraishi) adalah seorang pembaca Al-Qur'an asal Mesir, lahir pada tahun 1976 di desa Deir Al-Janadla di Gubernur Assiut. Ia menghafal Al-Qur'an sejak kecil dan memperoleh lisensi dalam narasi Hafs, Tajweed, dan bacaan lanjutan. Ia pernah menjadi imam dan pengkhotbah di Kairo dan kemudian di Uni Emirat Arab. Ia memiliki Al-Qur'an lengkap yang dibacakan dalam riwayat Hafs dari Asim, yang banyak beredar oleh pendengar di seluruh dunia. {cite:assabile-yasser-qureshi-en}
 
-## Early life and memorisation
-He was born in Deir Ganadleh, a village in the Egyptian province of Assiut (Asyut), in 1976. His father sent him to the village Qur'anic school, where he memorised a large part of the Qur'an under Sheikh Shaker. The village's limited means interrupted his memorisation for a time: he could not go on to Al-Azhar University and completed only his general primary education. He nevertheless continued memorising under Sheikh Khalaf Hassan and Sheikh Kamal Omar Ali, who were disciples of Sheikh Midni. His schoolteachers noticed the purity of his voice and entrusted him with reciting the Qur'an on the school radio, his first experience of public recitation. {cite:assabile-yasser-qureshi-en}
+## Masa Kecil dan Hafalan Al-Qur'an
+Ia lahir di desa Deir al-Janadla di Gubernur Assiut, Mesir, pada tahun 1976. Ayahnya mengirimnya ke distrik sekolah desa, di mana ia menghafal sebagian besar Al-Quran di bawah bimbingan Sheikh Shaker. Kemudian hafalannya terhenti karena keterbatasan kondisi desanya, sehingga ia tidak bisa mendaftar di Universitas Al-Azhar dan membatasi diri pada pendidikan umum dasar, namun ia terus menghafal di bawah bimbingan Sheikh Khalaf Hassan dan Sheikh Kamal Omar Ali, keduanya murid Sheikh Madani. Para gurunya di sekolah menengah pertama dan atas memperhatikan kemurnian suaranya, sehingga mereka menugaskannya untuk membacakan Al-Quran di radio sekolah, yang merupakan pengalaman pertamanya membacakan Al-Qur'an di depan orang. {cite:assabile-yasser-qureshi-en}
 
-## Cairo, study and imamate
-In 1994 he moved to Cairo to complete his memorisation of the Qur'an and to pursue his college studies. He obtained a bachelor's diploma in social services, and then several Qur'anic certifications: a certification in the Qur'an according to Hafs from Asim, a tajwid certification, and a "high readings" certification. {cite:assabile-yasser-qureshi-en}
+## Kairo, Studi, dan Imamate
+Pada tahun 1994, ia pindah ke Kairo untuk melanjutkan menghafal Al-Qur'an dan mendaftar studi universitas, meraih gelar sarjana pekerjaan sosial, kemudian beberapa sertifikat Al-Qur'an: lisensi Al-Qur'an menurut narasi Hafs dari Asim, lisensi dalam bahasa Tajweed, dan lisensi bacaan lanjut. {cite:assabile-yasser-qureshi-en}
 
-While serving as imam of a mosque in Egypt, he was heard by the owner of a Qur'anic recording company, who liked his voice; the tape he then recorded was his passage to fame in the Islamic world. After receiving a preaching permission from the Ministry of Awqaf, he became imam and preacher at the Musa ibn Nusayr Mosque in Al-Shorouk City in Cairo, before joining one of the mosques in the United Arab Emirates. {cite:assabile-yasser-qureshi-en}
+Saat memimpin sebuah masjid di Mesir, pemilik perusahaan rekaman Al-Qur'an mendengarnya dan terkesan dengan suaranya, sehingga ia merekam sebuah kaset Al-Qur'an yang menjadi gerbang ketenaran di dunia Islam. Setelah memperoleh izin berkhotbah dari Kementerian Awqaf, ia menjadi imam dan pengkhotbah di Masjid Musa bin Nusayr di Kota Al-Shorouk, Kairo, sebelum pindah ke salah satu masjid di Uni Emirat Arab. {cite:assabile-yasser-qureshi-en}
 
-## Recordings
-He has made recordings for several institutions, among them the Hanin Institution, recordings in Mecca, the Al Majd channel of the Holy Qur'an, the Al Iman channel in Gaza, and the Holy Qur'an channel in Nablus, Palestine. His full murattal of the Qur'an in the Hafs reading runs to twenty-nine hours and thirty-eight minutes on the platform that carries his biography. {cite:assabile-yasser-qureshi-en}
+## Rekaman-rekamannya
+Ia merekam untuk beberapa institusi, termasuk Haneen Foundation, rekaman di Mekah, Al-Majd Quran Channel, Al-Iman Channel di Gaza, dan Al-Quran Channel di Nablus, Palestina. Pembacaan Al-Quran secara lengkap dalam narasi Hafs from Asim berlangsung sekitar dua puluh sembilan jam tiga puluh delapan menit di platform yang menerbitkan biografinya. {cite:assabile-yasser-qureshi-en}
 
 ## Sources
-- The defined source entities cited above, recorded in `data/source/`.
-- Revisions of this article must be dated, and must name the source that changed each fact.
+- Entitas dari sumber yang didefinisikan di atas, terdaftar di `data/source/`.
+- Revisi artikel ini harus diberi tanggal dan menyebutkan sumber yang mengubah setiap insiden.

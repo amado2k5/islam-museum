@@ -2,19 +2,19 @@
 id: person/yazid-ibn-ruqaysh
 lang: en
 source_lang: ar
-translators:
-- "Devin (SWE-2 Medium)"
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/yazid-ibn-ruqaysh.md}
 ---
 
-## Summary
-Yazid ibn Ruqaysh ibn Ri'ab ibn Ya'mar, al-Asadi — Musa ibn Uqba and Ibn Ishaq name him among those present at Badr, and Ibn Hibban says he is said to have had companionship {cite:ibn-hajar-isaba p.1588}.
+## Ringkasan
+Yazid ibn Ruqaysh ibn Ri'ab ibn Ya'mar, al-Asadi, yang disebutkan oleh Musa ibn Uqbah dan Ibn Ishaq di antara mereka yang menyaksikan Badr. Ibn Hibban berkata: Dikatakan bahwa ia memiliki teman. {cite:ibn-hajar-isaba p.1588}.
 
-## His entry in al-Isaba
-Ibn Hajar gives him a brief entry: his nasab back to Ya'mar al-Asadi; Musa ibn Uqba and Ibn Ishaq list him among the men of Badr; Ibn Hibban says it is reported that he had companionship; and Abu Umar notes that whoever calls him "Arbad ibn Ruqaysh" has erred {cite:ibn-hajar-isaba p.1588}.
+## Terjemahannya dalam Al-Isabah
+Ibn Hajar secara singkat menyebutkan biografinya: Ia dikaitkan dengan Ya'mar al-Asadi, dan Musa ibn Uqbah serta Ibn Ishaq menyebutkannya di antara mereka yang menyaksikan Badr. Ibn Hibban berkata: Dikatakan ia memiliki teman, dan Abu Umar berkata: Siapa pun yang mengatakan dirinya Irbid ibn Ruqaysh telah melakukan kesalahan {cite:ibn-hajar-isaba p.1588}.
 
-## For younger visitors
-Yazid ibn Ruqaysh was a man of the Asad tribe whom the maghazi authors name among those at Badr; some scholars state his companionship and others only report it.
+## Untuk pengunjung muda
+Yazid ibn Ruqaysh adalah seorang pria dari suku Asad yang disebutkan oleh orang-orang ekspedisi di antara mereka yang menyaksikan Badr, dan kebersamaannya telah dibuktikan oleh beberapa sarjana serta pernyataan dari yang lain.
 
-## Notes for researchers
-- Al-Isaba entry no. 9345 (al-Maktaba al-Asriyya scan, p. 1588); a short entry joining his presence at Badr with Ibn Hibban's qualification on his companionship.
-- The entry itself flags the misspelling "Arbad ibn Ruqaysh", corrected by Abu Umar.
+## Catatan untuk Peneliti
+- Biografinya dalam Al-Isabah No. 9345 (Survei Perpustakaan Modern, hlm. 1588); biografi ini singkat dan menggabungkan kesaksian Badr dengan komentar Ibn Hibban tentang kebersamaannya.
+- Biografi tersebut menunjukkan distorsi yang ia buat sebagai 'Irbid ibn Ruqaysh,' dan telah dikoreksi oleh Abu Umar.

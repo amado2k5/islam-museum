@@ -2,16 +2,16 @@
 id: person/zuhayr-al-shawish
 lang: en
 source_lang: ar
-translators: ["Claude Code (OCR-harvest worker A), claude-opus-5-5, translation from the Arabic, run ocr-harvest-2026-11-04"]
-status: { review: published }
-provenance: { generated_by: "Claude Code (OCR-harvest worker A)", model: claude-opus-5-5, run: ocr-harvest-2026-11-04, source: "Sahih al-Jami al-Saghir wa-Ziyadatuh, al-Maktab al-Islami 3rd ed. 1408/1988, prefaces pp. 5–10, 17, 19" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/zuhayr-al-shawish.md}
 ---
-## Summary
-Zuhayr al-Shawish is named in the book as the owner of al-Maktab al-Islami; he published [[person/al-albani-muhammad-nasir-al-din|Muhammad Nasir al-Din al-Albani]], whom he calls "our teacher"; he supervised the printing of [[work/sahih-al-jami-al-saghir|Sahih al-Jami' al-Saghir wa-Ziyadatuh]]. {cite:sahih-jami-saghir-maktab-islami-1988 p. 5} {cite:sahih-jami-saghir-maktab-islami-1988 p. 17}
+## Ringkasan
+Zuhair Al-Shawish, pemilik Kantor Islam dan penerbit buku [[person/al-albani-muhammad-nasir-al-din|Muhammad Nasir al-Din al-Albani]], yang ia sebut 'guru kami,' dan ia mengawasi pencetakan [[work/sahih-al-jami-al-saghir|Sahih Al-Jami' Al-Saghir dan penambahannya]]. {cite:sahih-jami-saghir-maktab-islami-1988 p. 5} {cite:sahih-jami-saghir-maktab-islami-1988 p. 17}
 
-## His work on Sahih al-Jami'
-He says that at his suggestion he began printing the book in Damascus in 1388 AH in small parts, from drafts al-Albani kept for review and had not prepared for print, then reprinted it photographically; renewing it was long impossible because neither of them was settled in one country, until al-Albani left him free to reissue it. {cite:sahih-jami-saghir-maktab-islami-1988 p. 5-6} For the new edition he corrected errors, moved hadiths between the sound and weak parts according to al-Albani's revised views, added references to al-Albani's books printed since the first edition, arranged the hadiths by fiqh chapters, and added a glossary and notes signed "Zuhayr" or "Z". {cite:sahih-jami-saghir-maktab-islami-1988 p. 6-9} He dated the preface 1 Ramadan 1405 AH. {cite:sahih-jami-saghir-maktab-islami-1988 p. 10}
+## Karyanya dalam 'Sahih al-Jami''
+Perlu disebutkan bahwa buku ini mulai dicetak pada tahun 1388 AH di Damaskus dalam bagian-bagian kecil, berdasarkan draf yang Al-Albani miliki untuk ditinjau tetapi tidak disiapkan untuk dicetak, atas sarannya. Ia kemudian mencetaknya dalam bentuk huruf, dan mereka tidak dapat memperbaruinya untuk sementara waktu karena ketidakstabilan di satu negara, hingga Al-Albani memberinya kebebasan untuk mencetak ulang. {cite:sahih-jami-saghir-maktab-islami-1988 p. 5-6} Di antara yang ia perkenalkan dalam edisi baru adalah: memperbaiki kesalahan dan menyampaikan hadits antara yang otentik dan lemah menurut pendapat baru Al-Albani, menambahkan referensi dari buku-buku Al-Albani yang dicetak setelah edisi pertama, mengatur hadis berdasarkan bab yurisprudensi, kamus kata-kata langka, dan anotasi yang diakhiri dengan "Zuhair" atau "Z." {cite:sahih-jami-saghir-maktab-islami-1988 p. 6-9} Ia menulis pengantar edisi tersebut pada tanggal pertama Ramadan 1405 H. {cite:sahih-jami-saghir-maktab-islami-1988 p. 10}
 
-Al-Albani says they agreed to publish the book in instalments, and that Zuhayr suggested printing an inner number for the *Ziyada* hadiths in place of the letter zay. {cite:sahih-jami-saghir-maktab-islami-1988 p. 17} {cite:sahih-jami-saghir-maktab-islami-1988 p. 19}
+Al-Albani menyebutkan bahwa ia setuju dengannya untuk menerbitkan buku tersebut secara berurutan, dan bahwa ia mengusulkan pencetakan nomor internal untuk hadits penambahan tersebut sebagai pengganti huruf (Z). {cite:sahih-jami-saghir-maktab-islami-1988 p. 17} {cite:sahih-jami-saghir-maktab-islami-1988 p. 19}
 
-Not covered here: his dates of birth and death, which do not appear in the pages read.
+Yang tidak disebutkan di sini: tanggal lahir dan kematiannya, karena tidak disebutkan dalam halaman yang dibaca.

@@ -2,10 +2,11 @@
 id: person/zaynab-bint-sulayman
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/zaynab-bint-sulayman.md}
 ---
 ## Overview
-Zaynab bint Sulayman ibn Ali. al-Mas'udi reports that she was the most learned of the women of the Banu Hashim, and ranked in the assembly of al-Khayzuran. [[person/al-mahdi|al-Mahdi]] had instructed that they should take from her manners, for she was an old woman who had known their earliest {cite:muruj-al-dhahab p. 303-305}.
+Zaynab bint Sulayman ibn Ali. Al-Mas'udi menceritakan bahwa dia adalah wanita paling berpengetahuan di Banu Hashim dan merupakan bagian dari dewan Khayzuran. [[person/al-mahdi|Mahdi]] Dia memerintahkan mereka belajar dari sopan santunnya, karena dia adalah wanita tua yang mengenal yang tertua di antara mereka {cite:muruj-al-dhahab p. 303-305}.
 
-## With al-Ma'mun
-She was the most highly placed of the Abbas's offspring in lineage, and the oldest of them in years. The Hashimites gathered to her, and she spoke to al-Ma'mun about his changing the green. She said that he was more able to show kindness to his family of the children of Ali, without removing a practice of his fathers, than they could show kindness to him. He said to her that no one had spoken to him with words more effective than hers, and then he returned to wearing black {cite:muruj-al-dhahab p. 686}.
+## Bersama Al-Ma'mun
+Dia adalah yang tertinggi di antara keturunan Abbas dalam garis keturunan, lebih tua beberapa tahun. Para Hashemite berkumpul di sekelilingnya, dan dia berbicara dengan Al-Ma'mun tentang perubahan hijaunya. Dia mengatakan Al-Ma'mun lebih mampu menunjukkan kebaikan kepada keluarganya dibandingkan putra-putra Ali, tanpa menghilangkan kebiasaan ayahnya, yang bisa menunjukkan kebaikan kepadanya. Dia mengatakan bahwa tidak ada yang berbicara kepadanya dengan kata-kata yang lebih efektif daripada miliknya, lalu kembali mengenakan pakaian hitam {cite:muruj-al-dhahab p. 686}.

@@ -2,12 +2,13 @@
 id: person/yazdanbakht
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/yazdanbakht.md}
 ---
 ## Overview
-Yazdanbakht, one of the leaders of the Manichaeans in the doctrine of the Abbasid state {cite:fihrist-ibn-al-nadim p. 473}.
+Yazdanbakht, salah satu pemimpin Manikean dalam Kekhalifahan Abbasiyah {cite:fihrist-ibn-al-nadim p. 473}.
 
-## With al-Ma'mun
-Ibn al-Nadim reports that al-Ma'mun summoned him from al-Rayy after giving him safe conduct, and the theologians overwhelmed him. al-Ma'mun said to him: "Become a Muslim, Yazdanbakht." He answered that al-Ma'mun was one of those who do not compel people to abandon their doctrines. al-Ma'mun said: "Indeed" {cite:fihrist-ibn-al-nadim p. 473}.
+## Bersama Al-Ma'mun
+Ibn al-Nadim menyebutkan bahwa al-Ma'mun memanggilnya dari Ra'i setelah memberinya jalan aman, dan para ulama berhasil mengalahkannya. Al-Ma'mun berkata kepadanya: "Jadilah Muslim, Yazdanbakht." Ia menjawab bahwa al-Ma'mun termasuk di antara mereka yang tidak memaksa orang meninggalkan kepercayaannya. Al-Ma'mun berkata: "Memang." {cite:fihrist-ibn-al-nadim p. 473}.
 
-al-Ma'mun lodged him in the district of al-Mukhram and set guards over him, for fear of the mob. Ibn al-Nadim describes him as eloquent and fluent in speech {cite:fihrist-ibn-al-nadim p. 473}.
+Al-Ma'mun menempatkannya di daerah Mukharram dan menempatkan penjaga di sekitarnya karena takut akan kerumunan. Ibn al-Nadim menggambarkannya sebagai sosok yang fasih dan fasih dalam berbicara {cite:fihrist-ibn-al-nadim p. 473}.
