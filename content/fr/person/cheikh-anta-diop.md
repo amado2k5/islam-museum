@@ -2,60 +2,60 @@
 id: person/cheikh-anta-diop
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/cheikh-anta-diop.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/cheikh-anta-diop.md}
 ---
 ## Résumé
-Cheikh Anta Diop (29 décembre 1923 – 7 février 1986) était un historien, physicien, anthropologue et homme politique sénégalais, né dans une famille aristocratique musulmane wolof de la confrérie Mouride. Ses œuvres firent de lui l'un des historiens les plus controversés du XXe siècle : il soutenait que l'Égypte ancienne était une civilisation africaine noire et que la culture africaine formait une unité interconnectée. {cite:wikipedia-cheikh-anta-diop-en} {cite:wikidata-cheikh-anta-diop}
+Cheikh Anta Diop (29 décembre 1923 – 7 février 1986) était un historien, physicien, anthropologue et homme politique sénégalais. Il est né dans une famille musulmane aristocratique appartenant à la famille Wolof appartenant à l'ordre des Muridi. Grâce à ses œuvres, il devint l'un des historiens africains les plus controversés du XXe siècle, affirmant que l'Égypte ancienne était une civilisation africaine noire et que la culture africaine constituait une unité durable. {cite:wikipedia-cheikh-anta-diop-en} {cite:wikidata-cheikh-anta-diop}
 
-La principale université de Dakar porte désormais son nom : l'Université Cheikh Anta Diop. {cite:wikipedia-cheikh-anta-diop-en}
+La principale université de Dakar s'appelle aujourd'hui l'Université Cheikh Anta Diop. {cite:wikipedia-cheikh-anta-diop-en}
 
-## Jeunesse et formation
-Diop est né à Thieytou, dans la région de Diourbel au Sénégal, et a été éduqué dans une école islamique traditionnelle ; il obtint l'équivalent colonial du baccalauréat français au Sénégal avant de s'installer à Paris. {cite:wikipedia-cheikh-anta-diop-en} {cite:wikipedia-cheikh-anta-diop-ar}
+## Jeunesse et éducation
+Diop est né dans la ville de Tietou, dans la région de Diorbel au Sénégal, a reçu une éducation islamique traditionnelle dans son pays et a obtenu une licence française équivalente au Sénégal avant de s'installer à Paris. {cite:wikipedia-cheikh-anta-diop-en} {cite:wikipedia-cheikh-anta-diop-ar}
 
-## Études à Paris
-Diop est allé à Paris en 1946, à vingt-trois ans, s'inscrivant d'abord en mathématiques supérieures puis en philosophie, où il a obtenu sa licence en 1948, suivie de deux diplômes en chimie en 1950. {cite:wikipedia-cheikh-anta-diop-en}
+## Étudier à Paris
+Diop voyagea à Paris en 1946 à l'âge de vingt-trois ans, commença à étudier les mathématiques avancées, puis se tourna vers la philosophie, obtenant une licence en 1948, puis deux diplômes en chimie en 1950. {cite:wikipedia-cheikh-anta-diop-en}
 
-En 1948, il coédita, avec l'historienne de l'art Madeleine Rousseau, un numéro spécial du journal Musée vivant pour le centenaire de l'abolition de l'esclavage dans les colonies françaises, contribuant à l'article « Quand pourrons-nous parler d'une Renaissance africaine ? », qui proposait de reconstruire la culture africaine sur la base de l'Égypte antique, comme la culture européenne s'était construite sur la Grèce et Rome. {cite:wikipedia-cheikh-anta-diop-en}
+En 1948, avec la professeure d'histoire de l'art Madeleine Rousseau, il dirigea un numéro spécial du magazine « Le Musée vivant » pour commémorer le centième anniversaire de l'abolition de l'esclavage dans les colonies françaises, où il publia son article « Quand pouvons-nous parler de la Renaissance africaine ? », proposant que la culture africaine soit reconstruite sur les fondations de l'Égypte antique, tout comme la culture européenne s'est fondée sur l'héritage grec et romain. {cite:wikipedia-cheikh-anta-diop-en}
 
-Il a enregistré successivement des thèses de doctorat sous la direction de professeurs tels que Gaston Bachelard et Marcel Griaule, et à partir de 1957 s'est spécialisé en physique nucléaire dans les laboratoires du Collège de France et de l'Institut Pierre et Marie Curie ; il a traduit des parties de la théorie de la relativité d'Einstein dans son wolof natal. {cite:wikipedia-cheikh-anta-diop-en}
+Diop enregistra des thèses de doctorat consécutives avec des professeurs tels que Gaston Bachelard et Marcel Greuille, qui depuis 1957 se spécialisèrent en physique nucléaire dans les laboratoires du Collège de France et de l'Institut Pierre et Marie Curie, et traduisirent également une partie de la théorie de la relativité d'Einstein dans sa langue maternelle, Wolverine. {cite:wikipedia-cheikh-anta-diop-en}
 
-En 1954, il publia sa thèse intitulée Nations nègres et culture (Nations nègres et culture), soutenant que l'Égypte ancienne avait été peuplée de Noirs et que la langue et la culture égyptiennes s'étaient ensuite répandues en Afrique de l'Ouest, ce qui fit de lui l'un des historiens les plus controversés de son époque. {cite:wikipedia-cheikh-anta-diop-en}
+En 1954, il publia sa thèse originale dans le livre « Negro Nations and Culture », qui soutenait que la population égyptienne ancienne était noire et que la langue et la culture égyptiennes se répandaient plus tard en Afrique de l'Ouest, faisant de lui l'un des historiens les plus controversés de son époque. {cite:wikipedia-cheikh-anta-diop-en}
 
-Il obtint son doctorat en 1960 grâce à une étude comparative des systèmes politiques et sociaux de l'Europe et de l'Afrique, de l'Antiquité à la formation des États modernes. {cite:wikipedia-cheikh-anta-diop-en}
+Diop a obtenu son doctorat en 1960 avec une thèse comparant les systèmes politiques et sociaux en Europe et en Afrique, depuis l'Antiquité jusqu'à la formation des États modernes. {cite:wikipedia-cheikh-anta-diop-en}
 
-## Travail scientifique et UNESCO
-De retour au Sénégal, Diop fonda un laboratoire de datation au radiocarbone à l'Institut fondamental d'Afrique noire ; l'article arabe témoigne également de son intérêt pour l'archéologie africaine et le laboratoire spécialisé qu'il a fondé. {cite:wikipedia-cheikh-anta-diop-ar} {cite:wikipedia-cheikh-anta-diop-en}
+## Travaux scientifiques et UNESCO
+Diop retourna au Sénégal et établit un laboratoire de datation au radiocarbone à l'Institut de base afro-afro-noire. L'article en arabe documentait son intérêt pour l'étude de l'archéologie africaine et fonda un laboratoire spécialisé dans ce domaine. {cite:wikipedia-cheikh-anta-diop-ar} {cite:wikipedia-cheikh-anta-diop-en}
 
-Il a siégé au Comité scientifique international de l'UNESCO pour la rédaction d'une histoire générale de l'Afrique et a rédigé son premier chapitre sur les origines des anciens Égyptiens, présentant lors du symposium du Caire en 1974 ses preuves anthropologiques et historiques d'une étroite affinité entre les anciens Égyptiens et les peuples d'Afrique subsaharienne. {cite:wikipedia-cheikh-anta-diop-en}
+Il devint membre du Comité scientifique international de l'UNESCO chargé de compiler l'« Histoire générale de l'Afrique », où il rédigea le premier chapitre sur les origines des anciens Égyptiens et présenta des preuves anthropologiques et historiques de la relation étroite entre les anciens Égyptiens et les sociétés d'Afrique subsaharienne lors du symposium du Caire en 1974. {cite:wikipedia-cheikh-anta-diop-en}
 
-Ses conclusions lors du symposium ont rencontré des réponses allant de fortes objections à un soutien enthousiaste ; une revue pluridisciplinaire de l'UNESCO en 2025 a conclu que les données accumulées au cours des trois décennies suivantes s'alignaient sur des points importants avec les positions de Diop. {cite:wikipedia-cheikh-anta-diop-en}
+La conclusion du séminaire a été qu'il a reçu des réponses allant de fortes objections à un soutien enthousiaste, et un examen pluridisciplinaire mené par l'UNESCO en 2025 a conclu que les données recueillies au cours des dernières décennies abordent des aspects importants de la position de Diop. {cite:wikipedia-cheikh-anta-diop-en}
 
-## Activité politique
-Diop fut actif dans la politique sénégalaise en tant que rival du président Léopold Sédar Senghor, et contribua à fonder des blocs politiques d'opposition, notamment le Front national et le Rassemblement démocratique national, comme le rapporte l'article arabe. {cite:wikipedia-cheikh-anta-diop-ar}
+## Ses activités politiques
+Diop entra en politique sénégalaise en tant que rival du président Léopold Sédar Senghor et contribua à la fondation de blocs politiques d'opposition, notamment le Front national et le Rassemblement démocratique national, comme le mentionnent les articles arabes. {cite:wikipedia-cheikh-anta-diop-ar}
 
-Ses ouvrages sur l'unité culturelle de l'Afrique noire et sur les fondations d'un futur État fédéral africain faisaient autant partie de son programme politique que de ses travaux savants. {cite:wikipedia-cheikh-anta-diop-en}
+Ses livres sur l'unité culturelle de l'Afrique noire et la fière fondation de l'État fédéral africain restent partie intégrante de son programme politique ainsi que de ses travaux académiques. {cite:wikipedia-cheikh-anta-diop-en}
 
 ## Décès
-Diop est décédé à Dakar le 7 février 1986, comme le rapportent Wikidata et l'article en anglais. {cite:wikipedia-cheikh-anta-diop-en} {cite:wikidata-cheikh-anta-diop}
+Diop est décédé à Dakar le 7 février 1986, comme l'indiquent Wikidata et des articles en anglais. {cite:wikipedia-cheikh-anta-diop-en} {cite:wikidata-cheikh-anta-diop}
 
-## Positions et critiques
-Cette section expose les positions telles qu'elles sont rapportées dans les sources. Ce n'est pas un verdict du musée.
+## Position et critiques
+Cette section présente les opinions couramment trouvées dans les sources comme l'opinion de l'auteur, et non comme un jugement sur le musée.
 
-**Partisans.** L'historien afro-américain John Henrik Clarke a qualifié Diop de « l'un des plus grands historiens émergés dans le monde africain au XXe siècle », et des historiens comme Bethwell Ogot soutenaient que Diop avait arraché la civilisation égyptienne aux égyptologues et l'avait ramenée au courant principal de l'histoire africaine. {cite:wikipedia-cheikh-anta-diop-en}
+**Partisans.** L'historien afro-américain John Henrique Clark a décrit Diop comme « l'un des plus grands historiens émergés dans le monde africain du XXe siècle », et des historiens comme Bethuil Augott considèrent Diop comme ayant capturé la civilisation égyptienne des égyptologues et la ramenant à l'histoire africaine. {cite:wikipedia-cheikh-anta-diop-en}
 
-Diop reçut, conjointement avec W. E. B. Du Bois, le prix de l'intellectuel africain le plus influent lors du premier Festival mondial des arts noirs en 1966. {cite:wikipedia-cheikh-anta-diop-en}
+Diop a reçu le prix du penseur africain le plus influent aux côtés de W. E. B. Du Bois lors du tout premier Festival mondial des arts noirs en 1966. {cite:wikipedia-cheikh-anta-diop-en}
 
-**Critiques.** D'autres historiens ont estimé que son travail a été généralement discrédité, certains le qualifiant de pseudo-histoire afrocentrique ; les linguistes et les classicistes ont critiqué sa méthode de comparaison des langues et son utilisation des sources classiques, et son cadre a été décrit comme piégé dans des modèles datés de classification raciale. {cite:wikipedia-cheikh-anta-diop-en}
+**Critiques.** D'autres historiens contestent généralement son travail, certains le décrivant comme une histoire pseudo-centrée sur l'Afrique. Les linguistes et les historiens classiques critiquent ses méthodes de comparaison des langues et d'utilisation des sources anciennes, considérant son système intellectuel lié à des modèles ethniques anciens. {cite:wikipedia-cheikh-anta-diop-en}
 
-## Écrits
-His works include Nations nègres et culture (1954), L'unité culturelle de l'Afrique noire (1959), L'Afrique noire pré-coloniale (1960), Antériorité des civilisations nègres: mythe ou vérité historique? (1967), The African Origin of Civilization: Myth or Reality in English (1974), and Civilisation ou barbarie (c. 1981). {cite:wikipedia-cheikh-anta-diop-en}
+## Ses œuvres
+Di antara karya-karya Diop adalah : « Negro Nations and Culture » (1954), « The Cultural Unity of Black Africa » (1959), « Black Africa before Colonization » (1960), « The Precedence of Negro Civilizations : Myth or Historical Truth ? » (1967), « The African Origin of Civilization : Myth or Truth » dalam bahasa Inggris (1974), et « Civilisation ou barbarie » (sekitar 1981). {cite:wikipedia-cheikh-anta-diop-en}
 
-## Héritage et portée
-Le travail de Diop est considéré comme fondamental de la théorie de l'afrocentrisme, bien qu'il ne se soit jamais décrit comme afrocentriste, et ses questions sur les biais culturels dans la recherche scientifique ont grandement contribué au tournant postcolonial dans l'étude des civilisations africaines. {cite:wikipedia-cheikh-anta-diop-en}
+## Impact et public
+Les œuvres de Diop restent la base intellectuelle de la théorie du centralisme africain, bien qu'il ne se soit jamais décrit comme centrafricain, et ses questions sur les biais culturels ont influencé la recherche scientifique aux tournants postcoloniaux des études sur la civilisation africaine. {cite:wikipedia-cheikh-anta-diop-en}
 
-L'Université de Dakar fut rebaptisée Université Cheikh Anta Diop en son honneur, portant son nom dans la vie quotidienne de la capitale de son pays. {cite:wikipedia-cheikh-anta-diop-en}
+L'Université de Dakar utilise son nom depuis qu'elle l'a changée pour devenir l'Université Cheikh Anta Diop, faisant de son nom une présence constante dans la vie quotidienne de sa capitale. {cite:wikipedia-cheikh-anta-diop-en}
 
-## Sources
-- Les entités sources définies citées ci-dessus, enregistrées dans `data/source/`.
-- Les révisions de cet article doivent être datées et doivent indiquer la source qui a modifié chaque fait.
+## Références
+- Les sources mentionnées ci-dessus sont enregistrées dans `data/source/`.
+- Toute revue ultérieure de cet article doit avoir une date claire et citer la source qui a modifié chaque événement.

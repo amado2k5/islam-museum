@@ -2,30 +2,30 @@
 id: person/faisal-husseini
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/faisal-husseini.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/faisal-husseini.md}
 ---
-# Faisal Husseini
+# Faisal al-Husseini
 
 ## Résumé
-Faisal Abdel Qader al-Husseini (17 juillet 1940 – 31 mai 2001) était un homme politique palestinien de la famille Husseini de Jérusalem, la figure palestinienne de premier plan à Jérusalem-Est. Il a travaillé pour l'Organisation de libération de la Palestine depuis sa fondation, a fondé la Société d'études arabes, et a terminé sa carrière comme ministre des Affaires de Jérusalem de l'Autorité palestinienne. {cite:wikipedia-faisal-husseini-en} {cite:wikipedia-faisal-husseini-ar}
+Faisal Abdul Qader al-Husseini (17 juillet 1940 – 31 mai 2001) était un homme politique palestinien issu de la famille Al-Husseini de Jérusalem, une figure palestinienne éminente à Jérusalem-Est. Il a travaillé à l'Organisation de libération de la Palestine depuis sa fondation, a fondé l'Association d'études arabes et a terminé sa vie comme ministre de l'Autorité palestinienne chargé des affaires de Jérusalem. {cite:wikipedia-faisal-husseini-en} {cite:wikipedia-faisal-husseini-ar}
 
-## Jeunesse et formation
-Il est né à Bagdad, où son père était en exil. Il était le fils d'Abd al-Qadir al-Husayni, commandant des forces arabes locales lors du siège de Jérusalem en 1948, le petit-fils de Musa Kazim Pacha al-Husseini, ancien maire de Jérusalem, et un parent de Haj Mohammad Amin al-Husayni, ancien Grand Mufti de Jérusalem. Il étudia au Caire, à Bagdad et à Damas, et fut membre fondateur de l'Union générale des étudiants palestiniens en 1959. {cite:wikipedia-faisal-husseini-en}
+## Jeunesse et éducation
+Il est né à Bagdad, où son père était en exil. Il était le fils d'Abdul Qader al-Husseini, un commandant local de l'armée arabe lors du siège de Jérusalem en 1948, et le petit-fils de Musa Kazem Pacha al-Husseini, ancien maire de Jérusalem, ainsi qu'un parent de Haj Muhammad Amin al-Husseini, ancien mufti de Jérusalem. Il étudia au Caire, à Bagdad et à Damas, et devint membre fondateur de l'Union générale des étudiants palestiniens en 1959. {cite:wikipedia-faisal-husseini-en}
 
-## Travail pour l'OLP
-Husseini a commencé à travailler pour l'OLP lors de sa création à Jérusalem, en tant que directeur adjoint de son département des organisations publiques de 1964 à 1965. Il a ensuite reçu une formation militaire au Collège militaire de Damas et a rejoint l'Armée de libération palestinienne en 1967. {cite:wikipedia-faisal-husseini-en}
+## Emplois au PLO
+Al-Husseini a rejoint l'Organisation de libération de la Palestine lors de sa fondation à Jérusalem, a été directeur adjoint du Département des organisations populaires entre 1964 et 1965, puis a reçu une formation militaire à l'École militaire de Damas et a rejoint l'Armée de libération de la Palestine en 1967. {cite:wikipedia-faisal-husseini-en}
 
-## La Société d'études arabes et le travail de Jérusalem
-En 1979, Husseini fonda la Société d'études arabes et en devint le président, et il fut membre du Comité national d'orientation. En 1982, il devint membre du Conseil suprême musulman à Jérusalem. Israël le plaça à plusieurs reprises en résidence surveillée et en résidence surveillée entre 1982 et 1987, et l'emprisonna à plusieurs reprises entre avril 1987 et janvier 1989, tandis qu'il restait actif dans la Première Intifada. {cite:wikipedia-faisal-husseini-en}
+## Association des études arabes et du travail à Jérusalem
+En 1979, Al-Husseini fonda l'Association d'études arabes et en devint le président. Il devint membre du Comité national de pilotage, et en 1982, il devint membre du Conseil islamique suprême à Jérusalem. Israël imposa à plusieurs reprises la résidence surveillée et l'exil dans la ville entre 1982 et 1987, l'arrêta à plusieurs reprises entre avril 1987 et janvier 1989, et resta actif pendant la Première Intifada. {cite:wikipedia-faisal-husseini-en}
 
-Il a ensuite été porte-parole palestinien, président du Conseil national de Jérusalem, conseiller de la délégation palestinienne à la Conférence de paix sur le Moyen-Orient de Madrid en 1991 et aux discussions qui ont suivi, chef de la faction du Fatah en Cisjordanie, et ministre de l'Autorité palestinienne sans portefeuille. Son dernier poste fut celui de ministre des Affaires de Jérusalem, basé à Jérusalem-Est. {cite:wikipedia-faisal-husseini-en}
+Il a ensuite travaillé comme orateur palestinien, président du Conseil national palestinien à Jérusalem, conseiller de la délégation palestinienne à la conférence de paix de Madrid en 1991 et aux pourparlers ultérieurs, chef du mouvement Fatah en Cisjordanie, ainsi que ministre sans portefeuille à l'Autorité palestinienne. Son dernier poste fut ministre des Affaires de Jérusalem à l'Autorité palestinienne, travaillant depuis Jérusalem-Est. {cite:wikipedia-faisal-husseini-en}
 
-Les journalistes considéraient Husseini comme un pragmatique. Il s'est autodidacte l'hébreu et est apparu régulièrement à la radio et à la télévision israéliennes pour présenter le point de vue palestinien. {cite:wikipedia-faisal-husseini-en}
+Al-Husseini était considéré par les journalistes comme pragmatique ; il apprit lui-même l'hébreu et apparut régulièrement à la radio et à la télévision israéliennes pour expliquer les perspectives palestiniennes. {cite:wikipedia-faisal-husseini-en}
 
 ## Décès
-Husseini mourut d'une crise cardiaque au Koweït le 31 mai 2001, alors qu'il tentait de réparer les relations entre le gouvernement koweïtien et l'OLP, brisées depuis la guerre du Golfe de 1991. Après sa mort, la police israélienne s'empara de son quartier général, la Maison de l'Orient. Il fut enterré dans le tombeau familial de la Khatuniyya à Jérusalem, où son grand-père et son père avaient également été enterrés. {cite:wikipedia-faisal-husseini-en}
+Al-Husseini est décédé d'une crise cardiaque au Koweït le 31 mai 2001, alors qu'il tentait de réparer les relations entre le gouvernement koweïtien et l'OLP, qui avaient été rompues depuis la guerre du Golfe en 1991. Après sa mort, la police israélienne s'est emparée de son quartier général, Bayt al-Sharq. Il a été enterré dans le mausolée familial d'Al-Khatouniya, Jérusalem, où son grand-père et son père furent enterrés devant lui. {cite:wikipedia-faisal-husseini-en}
 
-## Sources
-- Les entités sources définies citées ci-dessus, enregistrées dans `data/source/`.
-- Les révisions de cet article doivent être datées et doivent indiquer la source qui a modifié chaque fait.
+## Références
+- Les sources mentionnées ci-dessus, qui sont enregistrées dans `data/source/`.
+- Les traductions et corrections ultérieures des articles nécessitent une révision périodique avec des dates de mise à jour claires.

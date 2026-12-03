@@ -2,18 +2,18 @@
 id: person/fakhruddin-ali-ahmed
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/fakhruddin-ali-ahmed.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/fakhruddin-ali-ahmed.md}
 ---
 ## Résumé
-Fakhruddin Ali Ahmed (13 mai 1905 – 11 février 1977) était un avocat et homme politique indien qui a été le cinquième président de l'Inde de 1974 à 1977. Longtemps figure du Congrès en Assam — deux fois ministre des Finances et une fois avocat général — puis ministre du cabinet de l'Union, il devint le deuxième musulman à occuper la présidence et mourut en fonction. {cite:wikipedia-fakhruddin-ali-ahmed-en} {cite:wikidata-fakhruddin-ali-ahmed}
+Fakhruddin Ali Ahmed (13 mai 1905 – 11 février 1977) était un avocat et homme politique indien, cinquième président de l'Inde de 1974 à 1977. Il fut le leader du Congrès national de l'Assam — ministre des finances à deux reprises et procureur général une fois — puis devint ministre central, devenant ainsi le deuxième musulman à occuper la présidence et mourut en fonction. {cite:wikipedia-fakhruddin-ali-ahmed-ar} {cite:wikidata-fakhruddin-ali-ahmed}
 
-## L'Assam et le cabinet de l'Union
-Ahmed est né à Delhi, a étudié à Delhi et à Cambridge, et a été admis au barreau depuis l'Inner Temple en 1928. Il a exercé le droit à Lahore puis à Guwahati, est entré au Congrès national indien dans les années 1930, et a été ministre des finances de l'Assam dans le gouvernement Gopinath Bordoloi en 1939. Il est devenu avocat général de l'Assam en 1946 et a de nouveau été ministre des finances de 1957 à 1966. Indira Gandhi l'a intégré au cabinet de l'Union en 1966, où, au fil des années, il a occupé des portefeuilles tels que l'énergie, l'irrigation, l'industrie et l'agriculture. {cite:wikipedia-fakhruddin-ali-ahmed-en} {cite:wikipedia-fakhruddin-ali-ahmed-ar}
+## Assam et gouvernement central
+Ahmed est né à Delhi, y a étudié et à Cambridge, et a obtenu son diplôme d'avocat à l'Inner Temple en 1928. Il a exercé le droit à Lahore puis à Guwahati, rejoignant le Congrès national indien dans les années 1930, servant comme ministre des Finances de l'Assam dans le gouvernement de Bordoloi en 1939, procureur général en 1946, puis de nouveau ministre des Finances de 1957 à 1966. Indira Gandhi l'a amené au gouvernement central en 1966, et dans les années suivantes, il a occupé des portefeuilles tels que l'énergie, l'irrigation, l'industrie et l'agriculture. {cite:wikipedia-fakhruddin-ali-ahmed-en} {cite:wikipedia-fakhruddin-ali-ahmed-ar}
 
-## La présidence et l'état d'urgence
-Ahmed a prêté serment en tant que président le 24 août 1974, devenant le deuxième musulman à occuper cette fonction et la première personne à y être élevée directement depuis le cabinet de l'Union. En juin 1975, sur avis du Premier ministre, il a proclamé l'état d'urgence, et son assentiment aux ordonnances et amendements constitutionnels de cette période a consolidé sa réputation de présidence à la base de l'autorité. Il est décédé d'une crise cardiaque en fonction le 11 février 1977 et, après des funérailles d'État, a été enterré dans une mosquée près du Parlement à New Delhi. Aucune source ne cite pour ce document une école religieuse en son honneur, et aucune n'est enregistrée. {cite:wikipedia-fakhruddin-ali-ahmed-en} {cite:wikipedia-fakhruddin-ali-ahmed-ur} {cite:wikidata-fakhruddin-ali-ahmed}
+## Présidence et état d'urgence
+Ahmed prêta serment comme président le 24 août 1974, devenant le deuxième musulman à exercer un poste et le premier directement promu par le gouvernement central. En juin 1975, il déclara « l'état d'urgence » sur avis du Premier ministre, et la ratification des décrets et amendements constitutionnels à l'époque cimenta la réputation de sa présidence comme un « sceau en caoutchouc ». Il mourut d'une crise cardiaque alors qu'il était en fonction le 11 février 1977, et fut enterré après des funérailles officielles dans une mosquée près du bâtiment du Parlement à New Delhi. Aucune source ne mentionne dans ces archives la moindre mention de sa secte religieuse, car aucune secte n'est enregistrée à son nom. {cite:wikipedia-fakhruddin-ali-ahmed-en} {cite:wikipedia-fakhruddin-ali-ahmed-ur} {cite:wikidata-fakhruddin-ali-ahmed}
 
 ## Sources
-- Les entités sources définies citées ci-dessus, enregistrées dans `data/source/`.
-- Les révisions de cet article doivent être datées et doivent indiquer la source qui a modifié chaque fait.
+- Les entités sources mentionnées ci-dessus sont listées dans `data/source/`.
+- Cette critique d'article doit être datée et citée comme source ayant modifié chaque incident.

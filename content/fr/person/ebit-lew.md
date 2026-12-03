@@ -2,45 +2,45 @@
 id: person/ebit-lew
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/ebit-lew.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/ebit-lew.md}
 ---
 
-# Ebit Lew
+# Ebbet Leo
 
 ## Résumé
 
-Ebit Lew (né le 21 décembre 1984) est un prédicateur et entrepreneur malaisien d'origine chinoise, né Lew Yun Pau et connu à titre complet sous le nom d'Ebit Irawan bin Ibrahim Lew. {cite:source/wikipedia-ebit-lew-en} Il a embrassé l'islam à l'âge de douze ans et a construit l'une des plus grandes audiences sur les réseaux sociaux de Malaisie — 6 503 185 abonnés Instagram sur un compteur en direct en novembre 2026. {cite:source/wikipedia-ebit-lew-en} {cite:source/instastatistics-ebit-lew} Il est connu pour ses séminaires motivationnels Keluarga Sunnah (Famille de la Sunnah) et pour ses missions de secours à grande échelle pendant la pandémie de COVID-19. {cite:source/wikipedia-ebit-lew-ms}
+Ibit Liu (né le 21 décembre 1984) est un prédicateur et homme d'affaires malaisien d'origine chinoise, né sous le nom Liu Yun Bao et son nom complet Ibit Irawan bin Ibrahim Liu. {cite:source/wikipedia-ebit-lew-en} Elle a adopté l'islam à l'âge de douze ans et a développé une forte présence publique sur les réseaux sociaux, atteignant 6 503 185 abonnés sur son compte Instagram, selon le Qira Environmental Meter en novembre 2026. {cite:source/wikipedia-ebit-lew-en} {cite:source/instastatistics-ebit-lew} Il est devenu célèbre grâce à son séminaire de motivation familial intitulé « Sunnah Family » et aux vastes efforts de secours qu'il a menés pendant la pandémie de COVID-19. {cite:source/wikipedia-ebit-lew-ms}
 
-## Jeunesse et formation
+## Jeunesse et éducation
 
-Lew est né à Muadzam Shah, Pahang, troisième de onze enfants, sous le nom de naissance chinois Lew Yun Pau (劉潤保). {cite:source/wikipedia-ebit-lew-en} {cite:source/wikipedia-ebit-lew-ms} Il a embrassé l'islam à douze ans, a fréquenté des écoles à Pahang et à Kelantan, et a été diplômé de l'Université Putra Malaisie. {cite:source/wikipedia-ebit-lew-en} {cite:source/wikipedia-ebit-lew-ms}
+Liu est né à Maadham Shah, dans l'État de Bahang, troisième de onze frères et sœurs, et son nom de naissance chinois est Liu Yunbao. {cite:source/wikipedia-ebit-lew-en} {cite:source/wikipedia-ebit-lew-ms} Il a adopté l'islam à l'âge de douze ans, puis a étudié dans des écoles des États de Bhang et Kelantan avant d'obtenir son diplôme de l'Universidad Putra Malaysia. {cite:source/wikipedia-ebit-lew-en} {cite:source/wikipedia-ebit-lew-ms}
 
-## Carrière
+## Débuts et carrière
 
-Lew a fondé Transform Training & Consultancy et a animé des séminaires motivationnels grâce à cette organisation, notamment l'émission familiale Keluarga Sunnah. {cite:source/wikipedia-ebit-lew-ms} Il a tenu des postes de motivation sur les stations de radio IKIM et Sinar en Malaisie, et avec l'essor des réseaux sociaux est devenu l'un des prédicateurs les plus suivis du pays. {cite:source/wikipedia-ebit-lew-ms}
+Liu a fondé Transform Training & Consultancy, où il anime des séminaires motivationnels, dont le plus célèbre est le programme « Famille de l'année » destiné aux familles. {cite:source/wikipedia-ebit-lew-ms} Il a animé des segments motivationnels sur les stations de radio IKIM et Sinnar Malaysia et, avec la diffusion des réseaux sociaux, est devenu l'un des défenseurs les plus suivis du pays. {cite:source/wikipedia-ebit-lew-ms}
 
-## Entreprises
+## Affaires
 
-En 2020, Lew a lancé la chaîne de supermarchés Elewsmart, dont le premier point de vente a ouvert à Bandar Baru Bangi le 18 juillet 2020, promettant des prix bas sur les produits essentiels. {cite:source/wikipedia-ebit-lew-ms} La chaîne s'est étendue à travers la Malaisie avant que tous les points de vente ne soient définitivement fermés à partir de janvier 2024, l'article malais attribuant la fermeture à une mauvaise rentabilité et à une mauvaise gestion. {cite:source/wikipedia-ebit-lew-en} Ses autres projets incluent la ligne de vêtements Elew's Design et les cafés Paramount Coffee House. {cite:source/wikipedia-ebit-lew-ms}
+Leo a lancé la chaîne de magasins Elewsmart, qui a ouvert sa première agence à Bandar Baru Bangui le 18 juillet 2020, promettant des prix bas pour les produits de base. {cite:source/wikipedia-ebit-lew-ms} Le réseau s'est étendu à travers la Malaisie avant de fermer définitivement toutes les agences à partir de janvier 2024 en raison d'une faible rentabilité et d'une mauvaise gestion, selon un article en malais. {cite:source/wikipedia-ebit-lew-en} Il possède également d'autres entreprises, notamment la ligne de vêtements « Elio's Design » et la chaîne de cafés « Paramount Coffee House ». {cite:source/wikipedia-ebit-lew-ms}
 
-## Travail caritatif
+## Activités caritatives
 
-Lew s'est fait connaître au niveau national pendant la pandémie de COVID-19, ayant affrété un avion de Raya Airlines en octobre 2020 pour transporter du matériel médical vers Sabah accompagné d'une dizaine de tonnes d'aide alimentaire. {cite:source/wikipedia-ebit-lew-en} En novembre 2020, il a livré environ 200 kg de bœuf et 500 kg de fruits et légumes au Zoo national pour l'aider à traverser les fermetures liées à la pandémie. {cite:source/wikipedia-ebit-lew-en} Il a également participé aux efforts de secours en Turquie après le tremblement de terre de février 2023, aux côtés d'équipes de secours malaisiennes. {cite:source/wikipedia-ebit-lew-en}
+Le nom de Liu a pris de l'importance pendant la pandémie de COVID-19 lorsqu'il a loué un avion auprès de Raya Airlines pour transporter du matériel médical vers la province de Sabah en octobre 2020, accompagnant environ dix tonnes de provisions alimentaires pour les personnes dans le besoin. {cite:source/wikipedia-ebit-lew-en} En novembre 2020, environ 200 kilogrammes de bœuf et 500 kilogrammes de fruits et légumes ont été envoyés au Zoo national pour aider après le confinement lié à la pandémie. {cite:source/wikipedia-ebit-lew-en} Il a également participé aux opérations de secours en Turquie après le tremblement de terre de février 2023, avec l'équipe de secours malaisienne. {cite:source/wikipedia-ebit-lew-en}
 
-## Positions et critiques
+## Position et critiques
 
-Ce qui suit sont des positions et des événements attribués à leurs sources, et non des verdicts concernant le musée. En mai 2021, Lew a dirigé une mission humanitaire à Gaza avec les sociétés palestinienne et égyptienne du Croissant-Rouge ainsi que le ministère des Affaires étrangères malaisien ; le rappeur Caprice l'a critiqué, l'accusant de tirer profit de fonds d'aide, puis s'est excusé, tandis que l'activiste Nadir Al-Nuri a remis en question l'itinéraire d'entrée de la mission, ses achats en Égypte et sa durée de trois jours. {cite:source/wikipedia-ebit-lew-ms} Lew a nié toute faute lors d'une émission en direct et a déposé une plainte à la police. {cite:source/wikipedia-ebit-lew-ms}
+Voici les positions et faits attribués à la source, et non l'évaluation faite par le musée. En mai 2021, Liu a dirigé une mission d'aide humanitaire à Gaza en coopération avec le Croissant-Rouge palestinien, l'Égypte et le ministère malaisien des Affaires étrangères. Le rappeur Caprice l'a critiqué et l'a accusé de détourner l'aide à des fins personnelles, mais Caprice s'est ensuite excusé ; l'activiste Nazer Al-Nouri a également critiqué la façon dont la mission est entrée à Gaza, a acheté de l'aide à l'Égypte et a raccourci sa durée. {cite:source/wikipedia-ebit-lew-ms} Liu a nié toute faute, a expliqué les accusations portées contre lui lors d'une conférence en direct et en a signalé à la police. {cite:source/wikipedia-ebit-lew-ms}
 
-En août 2021, la police a enquêté sur Lew pour une allégation de harcèlement sexuel, qu'il a niée comme « une calomnie cruelle et excessive » (fitnah yang sangat kejam dan melampau). {cite:source/wikipedia-ebit-lew-ms} Le 18 février 2022, il a plaidé non coupable devant le tribunal de Tenom à Sabah pour 11 chefs d'accusation d'envoi de mots et d'images obscènes via WhatsApp entre mars et juin 2021, et a été libéré sous caution de 11 000 RM. {cite:source/wikipedia-ebit-lew-en} {cite:source/wikipedia-ebit-lew-ms} Le Star a rapporté en février 2023 que le procès se poursuivait avec un nouveau témoin ; ce dossier n'a confirmé aucun résultat final et n'en indique aucun. {cite:source/wikipedia-ebit-lew-en}
+En août 2021, la police a enquêté sur Liu pour des allégations de harcèlement sexuel, qu'il a niées, les qualifiant d'« extrêmement cruelles et d'une calomnie extrême ». {cite:source/wikipedia-ebit-lew-ms} Le 18 février 2022, il a plaidé non coupable devant le tribunal de Tinom, dans l'État de Sabah, de 11 chefs d'accusation liés à l'envoi de mots et d'images obscènes via WhatsApp entre mars et juin 2021, et a été libéré sous caution de 11 000 ringgit. {cite:source/wikipedia-ebit-lew-en} {cite:source/wikipedia-ebit-lew-ms} Le journal The Star a rapporté en février 2023 que le procès était toujours en cours avec de nouveaux témoins ; ce dossier n'a pas encore atteint l'issue finale du procès et ne le mentionne pas. {cite:source/wikipedia-ebit-lew-en}
 
-## Livres
+## Publications
 
-Les livres de Lew incluent Tangisan Umat (2012), The Journey of Guidance for the People (2014, avec Rahman Lew), Tracing Love (2015), Saya Hanya Posmen (2016), My Wife as a Maid (2016) et 11 Practices of Having Wealth (2018). {cite:source/wikipedia-ebit-lew-ms}
+Les écrits de Liu incluent : « National Cry » (Cries of the People, 2012), « The Journey of Guidance for the Ummah, 2014, coécrit avec Rahman Liu »), « The Search for Love » (Tracing Love, 2015), « I Am Just a Post Agent » (I Am Just a Postman, 2016), « My Wife Houriye » (My Angel Wife, 2016) et « 11 Jobs to Have Wealth » (2018). {cite:source/wikipedia-ebit-lew-ms}
 
-## Récompenses, influence et public
+## Récompenses, impact et public
 
-Lew a reçu le National Maulidur Rasul Award pour 1437H/2015, s'est classé deuxième au prix POPULAR–Berita Harian du choix des lecteurs 2019 pour la non-fiction, et a reçu un prix spécial de l'ère MeleTOP en 2020. {cite:source/wikipedia-ebit-lew-ms} Son plus grand public est sur Instagram, où le compteur en direct des instastatstics affichait 6 503 185 abonnés pour @ebitlew lu le 4 novembre 2026 — un chiffre dépassé sur la plateforme, pas un fait vérifié par un musée. {cite:source/instastatistics-ebit-lew}
+Liu a reçu le National Prophet Birthday Award pour l'année 1437 H / 2015 AD, s'est classé deuxième au POPULAR Readers' Choice Award–Daily News en 2019 dans la catégorie non-fiction, et a reçu le prix spécial MeleTOP Era en 2020. {cite:source/wikipedia-ebit-lew-ms} Sa plus grande popularité reste sur Instagram, puisque le nombre direct d'Instatistics a atteint 6 503 185 abonnés @ebitlew le 4 novembre 2026, un chiffre réservé à un historien, et non un fait muséal. {cite:source/instastatistics-ebit-lew}
 
 ## Références
 

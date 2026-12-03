@@ -2,25 +2,25 @@
 id: person/ebrahim-raisi
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/ebrahim-raisi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/ebrahim-raisi.md}
 ---
 # Ebrahim Raisi
 
-Ebrahim Raisi (14 décembre 1960 – 19 mai 2024), nom complet Ebrahim Raisolsadati, était un juriste et homme politique iranien qui a exercé la présidence de l'Iran à partir du 3 août 2021, succédant à Hassan Rohani, jusqu'à sa mort dans un crash d'hélicoptère près de Varzaqan le 19 mai 2024. Le premier article en anglais le qualifie de « clerc et homme politique iranien » et de faqih. {cite:wikipedia-raisi-en} {cite:wikipedia-raisi-ar}
+Ebrahim Raisi (14 décembre 1960 – 19 mai 2024), nom complet Ebrahim Raees Sadati, était un juriste et homme politique iranien, président de l'Iran depuis le 3 août 2021, succédant à Hassan Rouhani jusqu'à sa mort dans un crash d'hélicoptère près de Varzeqan le 19 mai 2024. Cette case d'article indique sa religion comme « musulmane chiite » et commence par mentionner sa présidence comme successeur de Rohani, sa position au Conseil des experts, et le gardien du temple Razavi. {cite:wikipedia-raisi-ar} {cite:wikipedia-raisi-en}
 
 ## Jeunesse et carrière judiciaire
 
-Il est né dans le district de Noghan à Mashhad, y a commencé des études cléricales à quinze ans et a gravi les échelons dans la magistrature révolutionnaire : procureur à Karaj et Hamadan, procureur adjoint à Téhéran, juge en chef adjoint, procureur général, et depuis 2016 gardien d'Astan Quds Razavi, la fondation du sanctuaire Imam Reza. Il a également été membre de l'Assemblée des experts à partir de 2006 et son premier vice-président, puis en 2019 est devenu juge en chef. {cite:wikipedia-raisi-en} {cite:wikipedia-raisi-fa}
+Il est né dans le quartier Noghan de Mashhad, y a commencé ses études religieuses à l'âge de quinze ans, et a gravi les échelons dans la justice révolutionnaire : procureur public à Karaj et Hamadan, procureur adjoint à Téhéran, juge en chef adjoint et procureur du pays. Depuis 2016, il est le gardien du tombeau Razavi (le tombeau de l'imam Reza). Il est membre du Conseil d'experts depuis 2006 et son premier vice-président, et est devenu chef de la magistrature en 2019. {cite:wikipedia-raisi-en} {cite:wikipedia-raisi-fa}
 
 ## Présidence et décès
 
-Après une première candidature infructueuse en 2017, il a remporté la présidence en 2021. Le 19 mai 2024, de retour de la frontière azerbaïdjanaise, son hélicoptère s'est écrasé dans un brouillard montagneux près de Varzaqan et tous les occupants ont été tués ; après des processions funéraires dans plusieurs villes, il a été enterré au sanctuaire de l'Imam Reza à Mashhad le 23 mai 2024, comme le raconte l'article en anglais. {cite:wikipedia-raisi-en}
+Après une première tentative ratée en 2017, il a remporté la présidence en 2021. Le 19 mai 2024, alors qu'il revenait de la frontière azerbaïdjanaise, son hélicoptère s'est écrasé dans la brume de montagne près de Ruzqan, tuant tous les passagers à bord ; après des processions funéraires dans plusieurs villes, il a été enterré sur la tombe de l'imam al-Ridha à Mashhad le 23 mai 2024, selon un article en anglais. {cite:wikipedia-raisi-en}
 
 ## Religion
 
-Sa foi est enregistrée comme Douze chiites, documentée, selon la règle de cartographie chiite du musée, avec la carte précisée — et avec une précision : la seconde attestation ici est structurée, non textuelle, une forme plus faible qu'un cas à deux textes. Le début de l'article persan le qualifie de « juriste chiite », une attestation textuelle personnelle de « chiite » ; la boîte d'information de l'article arabe indique sa religion comme « musulman chiite ». Le texte anglais ne mentionne nulle part le chiite de lui, le texte ourdou ne le qualifie que de juriste musulman, et Wikidata porte l'islam en général — sans aucune valeur chiite. Le contexte de soutien à la branche est vaste : un juriste formé à la hawza de Qom, gardien du sanctuaire de l'imam Reza, membre et premier vice-président de l'Assemblée des experts, et gendre du chef de la prière du vendredi de Mashhad. Si les deux attestations doivent être un texte en cours, ce dossier reste inconnu avec les preuves conservées ici. {cite:wikipedia-raisi-fa} {cite:wikipedia-raisi-ar} {cite:wikipedia-raisi-en} {cite:wikidata-raisi}
+Il a enregistré sa religion sous le nom des Douze Chiites, ce qui est documenté, selon les règles de conversion chiite dans les musées avec autorisation de conversion — et avec la divulgation : le second témoignage ici est organisé, non textuel, et constitue une version plus faible des deux textes. Le premier article persan l'appelait « Faqih chiite » (expert juridique chiite), ce qui est un témoignage textuel personnel en tant que « chiite » ; et cette case d'article indique sa religion comme « musulman chiite ». Quant au texte anglais, il ne l'appelle chiite nulle part, le texte ourdou ne le qualifie que de juriste musulman, et Wikidata diffuse l'islam en général — donc les valeurs chiites ne sont pas incluses du tout. Le contexte de soutien de cette branche est large : un juriste nommé au séminaire de Qom, gardien du tombeau de l'imam al-Ridha, membre du Conseil d'experts et premier vice-président, et gendre de l'imam Jumat Mashhad. S'il est établi que les deux témoignages sont des textes valides, ce document passera à un statut inconnu, mais les preuves resteront stockées ici. {cite:wikipedia-raisi-fa} {cite:wikipedia-raisi-ar} {cite:wikipedia-raisi-en} {cite:wikidata-raisi}
 
-## Sources
-- Les entités sources définies citées ci-dessus, enregistrées dans `data/source/`.
-- Les révisions de cet article doivent être datées et doivent indiquer la source qui a modifié chaque fait.
+## Références
+- Les sources mentionnées ci-dessus, qui sont enregistrées dans `data/source/`.
+- Les traductions et corrections ultérieures des articles nécessitent une révision périodique avec des dates de mise à jour claires.

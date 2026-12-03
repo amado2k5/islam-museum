@@ -2,26 +2,26 @@
 id: person/erekle-i
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/erekle-i.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/erekle-i.md}
 ---
 
 ## Résumé
 
-Erekle Ier (1642-1709), connu sous son nom musulman Nazar Ali Khan et à la cour russe sous le nom de tsarévitch Nicolas Davidovich, était un prince de la dynastie géorgienne des Bagrationi qui régna comme roi de Kartli (1688-1703) puis de Kakheti (1703-1709) sous la protection safavide. {cite:wikipedia-erekle-i-en} Il était le fils du prince David et un petit-fils du roi Teimuraz Ier de Kakhéti. {cite:wikipedia-erekle-i-en} Élevé à Moscou dès son enfance, il accepta l'islam après que le shah lui eut imposé la condition de recevoir une couronne, devenant ainsi l'un des rois musulmans les plus éminents de Géorgie durant la période safavide. {cite:wikipedia-erekle-i-ru}
+Erkely I (1642–1709), connu sous son nom musulman Nazar Ali Khan et sous le nom de Nicolas Davidovich à la cour russe, était un prince issu de la famille Bagrationi de Géorgie qui régna sur Kartli (1688–1703) puis sur Kakheti (1703–1709) sous la protection safavide. {cite:wikipedia-erekle-i-en} Il était le fils du prince David et le petit-fils du roi Timuraz Ier, le roi Kakheti. {cite:wikipedia-erekle-i-en} Il a grandi à Moscou dès son plus jeune âge et a embrassé l'islam après que le Shah lui eut imposé une condition pour accéder au trône, devenant l'un des rois musulmans les plus éminents de Géorgie durant l'ère safavide. {cite:wikipedia-erekle-i-ru}
 
-## Enfance à Moscou
+## Origines à Moscou
 
-Erekle naquit en 1642 selon les articles géorgiens et arabes, tandis que l'article anglais et l'élément Wikidata indiquent 1643 et l'article russe 1637 ou 1642. {cite:wikipedia-erekle-i-ka} {cite:wikipedia-erekle-i-ar} {cite:wikipedia-erekle-i-en} {cite:wikidata-erekle-i} {cite:wikipedia-erekle-i-ru} Son grand-père Teimuraz I avait été exilé et avait perdu le trône de Kakheti, et Erekle fut élevé à partir de 1653 ou 1654 à la cour de Moscou sous le nom de tsarévitch Nicolas Davidovich. {cite:wikipedia-erekle-i-en} En 1671, il fut garçon d'honneur lors du mariage du tsar Alexis, une place d'honneur témoignant de sa place à la cour russe. {cite:wikipedia-erekle-i-en} En 1662, il tenta de reconquérir Kakheti mais échoua face à son rival Archil. {cite:wikipedia-erekle-i-en}
+Erkely est né en 1642 dans le roman Articles géorgiens et arabes, tandis que l'article en anglais et la fiche Wikidata furent donnés en 1643, et l'article russe en 1637 ou 1642. {cite:wikipedia-erekle-i-ka} {cite:wikipedia-erekle-i-ar} {cite:wikipedia-erekle-i-en} {cite:wikidata-erekle-i} {cite:wikipedia-erekle-i-ru} Son grand-père, Timuraz Ier, fut exilé et le trône de Kakhétie fut perdu, si bien qu'Erkely naquit en 1653 ou 1654 à la cour de Moscou sous le nom de tsarévitch Nicolas Davidovich. {cite:wikipedia-erekle-i-en} En 1671, elle épousa le tsar Alexeï, une fonction honorifique qui indiquait son statut à la cour russe. {cite:wikipedia-erekle-i-en} En 1662, il tenta de reprendre Cajite mais échoua face à son rival, Archel. {cite:wikipedia-erekle-i-en}
 
 ## Retour et conversion à l'islam
 
-Erekle retourna dans le Caucase en 1674 espérant le trône de Kartli ou Kakheti avec le soutien perse. {cite:wikipedia-erekle-i-en} Shah Soliman exigea qu'il change de foi comme prix d'une couronne, et il refusa d'abord de devenir musulman, invoquant le serment d'allégeance que son ancêtre Alexandre II de Kakheti avait prêté au tsar Féodor Ier de Russie. {cite:wikipedia-erekle-i-en} Après de longues hésitations, il accepta l'islam et prit le nom de Nazar Ali Khan ; l'article anglais date sa conversion à 1676. {cite:wikipedia-erekle-i-ka} {cite:wikipedia-erekle-i-en} L'article russe rapporte également qu'après hésitation, il accepta l'islam et reçut le nom de Nazar Ali Khan avant de passer quatorze ans à la cour du shah à Ispahan. {cite:wikipedia-erekle-i-ru}
+Erkeli retourna dans le Caucase en 1674 en espérant obtenir le trône de Kartli ou de Kakheti avec le soutien perse. {cite:wikipedia-erekle-i-en} Shah Soliman lui demanda de changer de religion au prix de la couronne, mais il refusa d'abord de devenir musulman, s'appuyant sur le serment d'allégeance prêté par son arrière-grand-père Alexandre II de Kakhéti au tsar Féodor Ier. {cite:wikipedia-erekle-i-en} Après beaucoup d'hésitation, il embrassa l'islam et prit le nom de Nazar Ali Khan. Les articles anglais rapportent qu'il se convertit à l'islam en 1676. {cite:wikipedia-erekle-i-ka} {cite:wikipedia-erekle-i-en} L'article russe raconte qu'il accepta l'islam après hésitation et reçut le titre d'Ali Khan avant de passer quatorze ans au palais du Shah à Ispahan. {cite:wikipedia-erekle-i-ru}
 
-## Roi de Kartli
+## Raja Kartli
 
-Le shah l'installa roi de Kartli en 1688 avec des troupes persanes, tandis que son prédécesseur Georges XI fut chassé à l'exil. {cite:wikipedia-erekle-i-en} Il mena une longue guerre civile contre Georges XI, qui revint d'exil, et en 1691 Georges bloqua Tbilissi sans retrouver définitivement son trône. {cite:wikipedia-erekle-i-en} Sous son règne, l'administration municipale de Tbilissi fut organisée et des chartes furent émises réglementant ses guildes artisanales. {cite:wikipedia-erekle-i-ka}
+Le Shah le couronna roi de Kartli en 1688 sous domination perse, tandis qu'il exila son prédécesseur George XI. {cite:wikipedia-erekle-i-en} Il mena une longue guerre civile contre Georges XI après son retour d'exil, et Georges assiégea la ville de Tbilissi en 1691 sans jamais reprendre son trône. {cite:wikipedia-erekle-i-en} Pendant son mandat, l'administration de la ville de Tbilissi fut organisée, et une charte fut délivrée pour y organiser le syndicat des artisans. {cite:wikipedia-erekle-i-ka}
 
-## Roi de Kakheti et mort
+## Roi Kakheti et mort
 
-En 1703, le shah le transféra pour gouverner Kakheti et le nomma commandant de la garde du shah. {cite:wikipedia-erekle-i-en} Il remit ensuite Kakheti à son fils David II, connu sous le nom d'Imam Quli Khan, qui était également entré dans l'islam. {cite:wikipedia-erekle-i-ka} Selon l'article russe, Erekle épousa Ana Cholokashvili en 1677. {cite:wikipedia-erekle-i-ru} Il mourut à Ispahan en 1709. {cite:wikipedia-erekle-i-ru}
+En 1703, le Shah le transféra au gouvernement kakhéti et le nomma commandant de sa garde. {cite:wikipedia-erekle-i-en} Kakheti fut ensuite hérité par son fils Dawood II, connu sous le nom d'Imam Quli Khan, et son fils embrassa également l'islam. {cite:wikipedia-erekle-i-ka} Erkely épousa Anna Chulukashvili en 1677 dans le roman L'Article russe. {cite:wikipedia-erekle-i-ru} Il mourut à Ispahan en 1709. {cite:wikipedia-erekle-i-ru}

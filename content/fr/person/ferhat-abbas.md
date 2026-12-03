@@ -2,28 +2,28 @@
 id: person/ferhat-abbas
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/ferhat-abbas.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/ferhat-abbas.md}
 ---
 
-# Ferhat Abbas
+# Farhat Abbas
 
 ## Résumé
 
-Ferhat Abbas (24 août 1899 – 24 décembre 1985) était un homme politique et écrivain algérien, premier président du Gouvernement provisoire de la République d'Algérie (GPRA) de 1958 à 1961 et premier président de l'Assemblée nationale constituante d'Algérie après l'indépendance. {cite:wikipedia-ferhat-abbas-en}
+Farhat Abbas (24 août 1899 – 24 décembre 1985) était un homme politique et écrivain algérien, premier président du gouvernement provisoire de la République d'Algérie (1958–1961) et premier président de l'Assemblée nationale constituante après l'indépendance.{cite:wikipedia-ferhat-abbas-ar}
 
-## Jeunesse
+## Son enfance
 
-Abbas naquit à Taher, dans la région de Jijel, dans une famille de notables locaux ; son père était caïd. Après sa scolarité coranaire, il étudia à Sétif et Alger et se forma à l'école de pharmacie de l'Université d'Alger, puis exerça comme pharmacien à Sétif, où il entra en politique. {cite:wikipedia-ferhat-abbas-en} Son premier livre, Le Jeune Algérien (1931), exposa les exigences de la jeune classe instruite algérienne. {cite:wikipedia-ferhat-abbas-fr}
+Il est né dans la région de Jijel (Taher ; articles français mentionnent Douar Wajna dans la commune de Tahir, et Al-Shahna en arabe) dans une famille noble, et son père était un dirigeant. Il étudia le Coran dès son plus jeune âge, puis étudia la pharmacie à l'Université d'Alger et travailla comme pharmacien à Sétif, où il entra en politique et publia son premier livre, « La Jeunesse d'Algérie », en 1931.{cite:wikipedia-ferhat-abbas-en}
 
-## Le Manifeste et l'UDMA
+## Al Bayan et l'Union démocratique
 
-Le 10 février 1943, Abbas publia le Manifeste du peuple algérien, réclamant une république algérienne en fédération avec la France. En 1946, il fonda l'Union démocratique du Manifeste algérien (UDMA) et fut élu à l'Assemblée constituante française. {cite:wikipedia-ferhat-abbas-en} Déçu par le refus de réforme, il se dirigea vers l'indépendance et rejoignit en 1956 le Front de libération nationale (FLN) au Caire. {cite:wikipedia-ferhat-abbas-fr}
+Le 10 février 1943, il publia la « Déclaration du peuple algérien » réclamant une république d'Algérie unie à la France, et en 1946 il fonda l'Union du Manifeste démocratique algérien et fut élu membre de l'Assemblée constituante française.{cite:wikipedia-ferhat-abbas-en} Alors que les réformes commençaient à faiblir, il se dirigea vers l'indépendance et, en 1956, il rejoignit le Front de libération nationale au Caire.{cite:wikipedia-ferhat-abbas-fr}
 
-## La GPRA et après
+## Gouvernement intérimaire et subséquent
 
-Lorsque le gouvernement provisoire de la République algérienne fut proclamé en septembre 1958, Abbas en devint le premier président, fonction qu'il occupa jusqu'en août 1961. {cite:wikipedia-ferhat-abbas-en} Après l'indépendance, il présida l'Assemblée nationale constituante de septembre 1962 jusqu'à sa démission en 1963 ; il fut ensuite placé en résidence surveillée. Parmi ses livres ultérieurs figurent La nuit coloniale (1962) et Autopsie d'une guerre (1980). Il mourut à Alger le 24 décembre 1985 et est enterré au cimetière d'El Alia. {cite:wikipedia-ferhat-abbas-en}
+Il dirigea le gouvernement provisoire de la République d'Algérie depuis la déclaration de septembre 1958 jusqu'en août 1961, puis dirigea l'Assemblée nationale constituante après l'indépendance de septembre 1962 jusqu'à sa démission en 1963, et fut ensuite placé en résidence surveillée. Parmi ses livres figurent « La Nuit coloniale » (1962) et « L'Anatomie de la guerre » (1980). Il mourut à Alger le 24 décembre 1985 et fut enterré au cimetière d'Alia.{cite:wikipedia-ferhat-abbas-en}
 
 ## Références
 
-{{cite:wikipedia-ferhat-abbas-en}} {{cite:wikipedia-ferhat-abbas-fr}} {{cite:wikipedia-ferhat-abbas-ar}}
+{{cite:wikipedia-ferhat-abbas-ar}} {{cite:wikipedia-ferhat-abbas-en}} {{cite:wikipedia-ferhat-abbas-fr}}

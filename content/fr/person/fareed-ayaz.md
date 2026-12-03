@@ -2,36 +2,36 @@
 id: person/fareed-ayaz
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/fareed-ayaz.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/fareed-ayaz.md}
 ---
 
-# Fareed Ayaz
+# Farid Ayaz
 
 ## Résumé
 
-Ghulam Fariduddin Ayaz Al-Hussaini (né le 13 novembre 1952) est un chanteur soufi pakistanais de dévotion et qawwal de la célèbre Gharana Qawwal Bachon ka de Delhi ; avec ses proches, il porte la bannière de cette école et dirige le parti qawwali avec son frère cadet, Abu Muhammad. {cite:wikipedia-fareed-ayaz-en} {cite:wikidata-fareed-ayaz}
+Ghulam Fariduddin Ayaz Al-Husseini (né le 13 novembre 1952) est un chanteur soufi et qawwali originaire du Pakistan, issu d'une famille Qawwali connue sous le nom de « Qawwal Bachan Ka Gharana » à Delhi. Lui et ses proches portent la bannière de cette école et dirigent le groupe Qawwali aux côtés de son jeune frère, Abu Muhammad. {cite:wikipedia-fareed-ayaz-en} {cite:wikidata-fareed-ayaz}
 
 ## Lignée et jeunesse
 
-Il descend de Mir Qutub Bakhsh, à qui le dernier empereur moghol, Bahadur Shah Zafar, a reçu le titre de Tanras Khan, dont il fut le professeur de musique, et l'arbre généalogique remonte à l'un des premiers disciples d'Amir Khusrau. Né à Hyderabad, en Inde, il déménagea avec sa famille à Karachi en 1956 et se forma à la musique classique avec son père, [[person/munshi-raziuddin|Munshi Raziuddin]]. {cite:wikipedia-fareed-ayaz-en}
+Sa lignée provient de Mir Qutb Bakhsh, surnommé le dernier empereur moghol Bahadur Shah Zafar « Tan Ras Khan », et de son professeur de musique. Cette lignée familiale provient de l'un des premiers élèves d'Amir Khusro. Il est né à Hyderabad, en Inde, et sa famille a déménagé à Karachi en 1956, où il a appris la musique classique auprès de son père [[person/munshi-raziuddin|Munshi Radi al-Din]]. {cite:wikipedia-fareed-ayaz-en}
 
 ## Carrière
 
-Il interprète des genres de musique classique hindoustanie — dhrupad, khayal, tarana, thumri et dadra. Le groupe de Fareed Ayaz et Abu Muhammad est considéré comme le plus populaire du Pakistan, et a chanté en Grande-Bretagne, en Australie, aux États-Unis, au Canada, en Europe, en Inde, en Iran, dans le Golfe, en Afrique et au-delà, notamment lors de « Aman ki Asha », initiative conjointe du Times of India et du groupe Jang. {cite:wikipedia-fareed-ayaz-en}
+Il interprète diverses formes de musique classique hindoustanie telles que Drupad, Khayal, Tarana, Thamri et Dadra. Les groupes Farid Ayaz et Abi Muhammad sont considérés aujourd'hui comme les groupes qawwali les plus célèbres du Pakistan, ayant joué au Royaume-Uni, en Australie, aux États-Unis, au Canada, en Europe, en Inde, en Iran, dans les pays du Golfe, en Afrique et ailleurs, ainsi que dans le programme conjoint « Aman Ki Asha » entre le Times of India et le journal Jank. {cite:wikipedia-fareed-ayaz-en}
 
-Ses pièces du studio Coke incluent 'Kangna' (2011) dans le raag Malkauns, utilisé dans le film de 2012 'The Reluctant Fundamentalist', 'Mori Bangri' (2011), 'Aaj Rung Hai' et 'Khabram Raseeda' (2012), 'Shikwa/Jawab-e-Shikwa' avec Natasha Baig et 'Piya Ghar Aaya' (2018), ainsi que 'Aadam' (2019). {cite:wikipedia-fareed-ayaz-en}
+Parmi ses travaux au studio Coke figurent : 'Kingna' (2011) de Raag Malkuns, qui a joué dans les films 'The Hesitant Fundamentalist' (2012), 'Mori Bangri' (2011), 'Aaj Rang Hai', 'Khabaram Rasida' (2012), 'Shikoh / Jawab Shikwa' avec Natasha Baig, 'Piya Ghar Aaya' (2018) et 'Adam' (2019). {cite:wikipedia-fareed-ayaz-en}
 
-## Palmarès
+## Récompenses
 
-Le gouvernement pakistanais lui a décerné la [[award/pride-of-performance|Fierté de la Performance]] en 2006, parmi les prix de la Journée du Pakistan, sous son nom complet Farid Ayaz Al-Hussaini, comme l'a rapporté Dawn le 24 mars 2006. {cite:wikipedia-fareed-ayaz-en}
+Réception des médailles [[award/pride-of-performance|Bonne performance]] du gouvernement pakistanais en 2006, lors du prix de la Journée du Pakistan portant son nom complet, Farid Ayaz Al-Hussaini, selon l'article de Dawn le 24 mars 2006. {cite:wikipedia-fareed-ayaz-en}
 
 ## Empreinte
 
-Wikidata a listé les articles le concernant dans six éditions Wikipédia le 6 novembre 2026 : bengali, anglais, hindi, pendjabi (les deux écritures) et ourdou. {cite:wikidata-fareed-ayaz}
+Il a des articles dans six éditions de Wikipédia selon Wikidata au 6 novembre 2026 : bengali, anglais, hindi, pendjabi (en deux écritures) et ourdou. {cite:wikidata-fareed-ayaz}
 
 ## Références
 
-- Article Wikipédia en anglais, révision du 2 novembre 2026. {cite:wikipedia-fareed-ayaz-en}
+- Article Wikipédia en anglais, révisé le 2 novembre 2026. {cite:wikipedia-fareed-ayaz-en}
 
-- Wikidata item Q5434930. {cite:wikidata-fareed-ayaz}
+- Un élément Q5434930 Wikidata. {cite:wikidata-fareed-ayaz}

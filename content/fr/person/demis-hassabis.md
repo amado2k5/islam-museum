@@ -2,25 +2,25 @@
 id: person/demis-hassabis
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/demis-hassabis.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/demis-hassabis.md}
 ---
-# Demis Hassabis
+# Dems Haspice
 
-Demis Hassabis (né le 27 juillet 1976) est un chercheur et entrepreneur britannique en intelligence artificielle, cofondateur de DeepMind et co-lauréat du prix Nobel de chimie 2024. Les articles en anglais, arabe, persan et ourdou ainsi que Wikidata indiquent sa naissance le 27 juillet 1976 à Londres. {cite:wikipedia-hassabis-en} {cite:wikipedia-hassabis-ar} {cite:wikipedia-hassabis-fa} {cite:wikipedia-hassabis-ur} {cite:wikidata-hassabis}
+Dems Hasabes (né le 27 juillet 1976) est un chercheur et entrepreneur en IA originaire d'Angleterre, l'un des fondateurs de DeepMind, et lauréat du prix Nobel de chimie 2024. Des articles en anglais, arabe, persan, ourdou et Wiki indiquent sa date de naissance le 27 juillet 1976 à Londres. {cite:wikipedia-hassabis-en} {cite:wikipedia-hassabis-ar} {cite:wikipedia-hassabis-fa} {cite:wikipedia-hassabis-ur} {cite:wikidata-hassabis}
 
-## Jeunesse et formation
+## Enfance et éducation
 
-Hassabis est né à Londres de Costas et Angela Hassapis ; son père est un chypriote grec et sa mère une Singapourienne chinoise, et il a grandi dans le nord de Londres. Prodige des échecs ayant atteint le niveau de maître à treize ans, il a acheté son premier ordinateur grâce à des gains d'échecs et a appris à programmer par lui-même. Après avoir travaillé dans les jeux vidéo chez Bullfrog Productions, il a étudié l'informatique à l'Université de Cambridge, fondé la société de jeux Elixir Studios, puis a obtenu un doctorat en neurosciences à l'University College London en 2009. {cite:wikipedia-hassabis-en}
+Hasabes est né à Londres de Kostas et Angela Hasabes ; son père est chypriote grec et sa mère est d'origine sino-singapourienne, et il a grandi dans le nord de Londres. C'est un prodige des échecs, ayant obtenu son master à treize ans, acheté son premier ordinateur d'échecs et appris à programmer de manière autonome. Après une première carrière dans les jeux vidéo chez Bullfrog Productions, il a étudié l'informatique à l'Université de Cambridge, fondé la société de jeux Elixir Studios, puis obtenu un doctorat en neurosciences à l'University College London en 2009. {cite:wikipedia-hassabis-en}
 
-## Carrière et recherche
+## Sa carrière et ses recherches
 
-En 2010, Hassabis a cofondé DeepMind à Londres ; Google a acquis l'entreprise en 2014. Sous sa direction, DeepMind a produit AlphaGo, qui a battu le joueur de Go de classe mondiale Lee Sedol en 2016, et AlphaFold, dont les prédictions de structure protéique ont valu à Hassabis et John Jumper le prix Nobel de chimie 2024, ainsi que le Breakthrough Prize, le Gairdner Award et le Lasker Award. Il a fondé la société de découverte de médicaments Isomorphic Labs en 2021, a été nommé CBE en 2017 et fait chevalier en 2024, et occupe le poste de conseiller en IA du gouvernement britannique. L'article tel que lu relate son passage à la présidence de Google DeepMind et à la fonction de scientifique en chef d'Alphabet. {cite:wikipedia-hassabis-en}
+En 2010, Hasabase a cofondé DeepMind à Londres, qui a été rachetée par Google en 2014. Sous sa direction, DeepMind a produit AlphaGo, qui a battu le joueur mondial de Go Lee Sedwell en 2016, ainsi que Alphafold, dont les prédictions de structure protéique ont valu à Hasabase et John Gamper le prix Nobel de chimie en 2024, ainsi que le prix Breakthrough, le prix Gardner et le prix Lasker. Il a fondé la société de découverte pharmaceutique Isomorphic Labs en 2021, a reçu l'Ordre de l'Empire britannique en 2017, le titre persan en 2024, et a travaillé comme conseiller auprès du gouvernement britannique sur l'intelligence artificielle. L'article mentionne également sa transition vers le poste de président de Google DeepMind et le poste de scientifique en chef de l'alphabet. {cite:wikipedia-hassabis-en}
 
 ## Religion
 
-Sa foi est enregistrée comme inconnue. Aucune source ne cite d'affiliation religieuse pour lui : les articles en anglais, arabe, persan et ourdou ne parlent pas de religion, et Wikidata n'a aucune valeur religieuse. Sa filiation — un père chypriote grec et une mère sino-singapourienne — est d'origine familiale, pas d'attestation, et son commentaire public sur la philosophie et la conscience ne constitue pas une déclaration d'affiliation dans un sens ou dans l'autre. {cite:wikipedia-hassabis-en} {cite:wikipedia-hassabis-ar} {cite:wikidata-hassabis}
+Il a consigné sa religion anonymement. Il n'existe aucune source de ce qu'il a lu mentionnant une affiliation religieuse : les articles en anglais, arabe, persan et ourdou ne traitent pas de religion, et Wikidata n'a aucune valeur religieuse. Ses parents — père chypriote grec et mère sino-singapourienne — ont des origines familiales, aucun témoignage d'affiliation, et son commentaire général sur la philosophie et la conscience ne montre aucune affiliation. {cite:wikipedia-hassabis-en} {cite:wikipedia-hassabis-ar} {cite:wikidata-hassabis}
 
 ## Sources
-- Les entités sources définies citées ci-dessus, enregistrées dans `data/source/`.
-- Les révisions de cet article doivent être datées et doivent indiquer la source qui a modifié chaque fait.
+- Les entités sources mentionnées ci-dessus sont listées dans `data/source/`.
+- Cette critique d'article doit être datée et citée comme source ayant modifié chaque incident.

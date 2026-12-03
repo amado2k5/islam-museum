@@ -2,21 +2,21 @@
 id: person/fatima-bint-amr
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/fatima-bint-amr.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/fatima-bint-amr.md}
 ---
 
 ## Résumé
-Fatima bint Amr ibn A'idh ibn Imran ibn Makhzum ibn Yaqaza ibn Murra était l'épouse d' [[person/abd-al-muttalib|Abd al-Muttalib]] et la mère d' [[person/abdullah-ibn-abd-al-muttalib|Abdallah]], le père du Prophète. Elle est donc la grand-mère paternelle du Prophète. Elle était de [[group/banu-makhzum|Banu Makhzum]], l'une des branches de [[group/quraysh|Quraysh]] {cite:mubarakpuri-raheeq p. 52} {cite:talqih-fuhum-ahl-al-athr p. 8-9}.
+Fatimah bint Amr bin A'idh bin Imran bin Makhzum bin Yaqza bin Murrah, mari [[person/abd-al-muttalib|Abdul Muttalib]] et mère [[person/abdullah-ibn-abd-al-muttalib|Abdallah]] le père du Prophète, puisqu'il était la grand-mère du côté paternel du Prophète, de [[group/banu-makhzum|Bani Makhzoom]] Un des estomacs [[group/quraysh|Quraysh]] {cite:mubarakpuri-raheeq p.52} {cite:talqih-fuhum-ahl-al-athr p.8-9}.
 
-## Sa lignée dans Le Nectar Scellé
-Lorsque le livre parvient à Abdallah, le père du Prophète, il révèle la lignée complète de sa mère : Fatima bint Amr ibn A'idh ibn Imran ibn Makhzum ibn Yaqaza ibn Murra {cite:mubarakpuri-raheeq p. 52} {cite:rahma-lil-alamin 2/56-66}. Ainsi, les oncles maternels d'Abdallah étaient de Banu Makhzum, et ce sont eux qui empêchèrent Abd al-Muttalib de le sacrifier avec son frère [[person/abu-talib|Abu]] Talib lorsque les flèches tombèrent sur lui ([[event/vow-and-lot-of-abd-al-muttalib|vœu d'Abd al-Muttalib et tout le]] reste) {cite:mubarakpuri-raheeq p. 52} {cite:ibn-hisham-sira 1/151-155}.
+## Sa proportion dans le nectar fermé
+Lorsque la lettre parvint à Abdallah, le père du Prophète, il mentionna sa mère ainsi que sa lignée complète : Fatimah bint Amr ibn A'idh ibn Imran ibn Makhzum ibn Yaqza ibn Murrah {cite:mubarakpuri-raheeq p.52} {cite:rahma-lil-alamin 2/56-66}. Ainsi, les oncles maternels d'Abdallah venaient de Banu Makhzum, et ce sont eux qui empêchèrent Abdul Muttalib de le massacrer ainsi que son frère [[person/abu-talib|Abu Talib]] Quand les lumières s'éteignent ([[event/vow-and-lot-of-abd-al-muttalib|Le serment d'Abdul Muttalib et tout le reste]]) {cite:mubarakpuri-raheeq p.52} {cite:ibn-hisham-sira 1/151-155}.
 
-## D'une autre source
-Al-Baladhuri mentionne que sa mère était Fatima bint Abdullah ibn Rizam al-Hawaziniyya, et que la mère de cette Fatima, Fatima bint al-Harith ibn Bahtha ibn Sulaym, mourut en couches, si bien que la jeune fille fut nommée en son honneur {cite:ansab-al-ashraf p. 533}.
+## D'autres sources
+Al-Baladhuri mentionne que sa mère Fatimah bint Abdullah ibn Razam al-Hawazniyyah, et sa mère Fatimah bint al-Harith ibn Bahtha ibn Sulaym moururent après l'accouchement, si bien que leur fille fut nommée en son honneur. {cite:ansab-al-ashraf p.533}.
 
-## Non couvert ici
-Le Nectar Scellé ne mentionne pas sa naissance, sa mort, ni ses autres enfants issus d'Abd al-Muttalib. Ce que disent les livres de généalogie, à savoir qu'Abu Talib, al-Zubayr et Abdallah étaient frères de biche de la même mère, nécessite une source qui puisse être lue et citée.
+## Ce qui n'est pas mentionné ici
+Le nectar scellé ne mentionne ni la naissance, ni la mort ni les autres enfants d'Abd al-Muttalib ; les livres de généalogie affirmant qu'Abu Talib, Al-Zubayr et Abdallah étaient les frères de sa mère exigent que les sources soient lus et citées.
 
 ## Pour les jeunes visiteurs
-Fatima bint Amr est la grand-mère du Prophète du côté paternel, de Banu Makhzum, l'une des grandes familles des Quraysh. Parce qu'elle était de Banu Makhzum, les oncles maternels de son fils Abdallah se sont opposés à son grand-père lorsqu'il voulait le sacrifier.
+Fatimah bint Amr était la grand-mère paternelle du Prophète, originaire de Banu Makhzum, l'une des familles Quraysh les plus influentes ; et parce qu'elle était originaire de Banu Makhzum, les oncles maternels de son fils, Abdallah, s'opposèrent à son grand-père lorsqu'il avait l'intention de le tuer.

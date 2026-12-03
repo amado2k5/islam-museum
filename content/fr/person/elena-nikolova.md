@@ -2,13 +2,13 @@
 id: person/elena-nikolova
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/elena-nikolova.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/elena-nikolova.md}
 ---
 # Elena Nikolova
 
 ## Résumé
-Elena Nikolova est la fondatrice et créatrice de MuslimTravelGirl.com, un blog de voyage halal. Son profil sur Travel Massive la décrit comme la première femme à devenir Chartered Islamic Marketer au Royaume-Uni, et note qu'elle a grandi à Corfou, où sa famille tenait un hôtel. {cite:travelmassive-elena-nikolova}
+Elena Nikolova est la fondatrice et fondatrice de MuslimTravelGirl.com Blog, un blog de voyage halal. Son profil sur Travel Massive la décrit comme la première femme à devenir marketeuse islamique certifiée au Royaume-Uni, précisant qu'elle a grandi à Corfou, où sa famille gérait un hôtel. {cite:travelmassive-elena-nikolova}
 
-## Voyageuse musulmane
-Sur son propre site web, elle se présente comme une blogueuse de voyage primée qui aide les musulmans depuis 2012 à planifier des vacances halal et des voyages Omrah DIY pour moins cher. Elle écrit également des reportages mensuels de voyage pour des magazines de lifestyle musulmans et prend la parole lors de conférences halal-travel. {cite:muslimtravelgirl-website} {cite:travelmassive-elena-nikolova}
+## Fille musulmane en voyage
+Sur son site web, il se présente comme un blogueur de voyage primé qui aide les musulmans à organiser eux-mêmes des vacances halal et des voyages d'Omrah à moindre coût depuis 2012. Il rédige également des articles de voyage mensuels pour des magazines de lifestyle islamique et intervient lors de conférences de voyage halal. {cite:muslimtravelgirl-website} {cite:travelmassive-elena-nikolova}

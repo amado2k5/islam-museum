@@ -2,15 +2,14 @@
 id: person/faraj-ibn-barquq
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/faraj-ibn-barquq.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/faraj-ibn-barquq.md}
 ---
+## Résumé
+Le roi Al-Nasir Faraj bin Barquq était un sultan mamelouk de Circassie. Il fut nommé pour succéder à son père au sultanat à sa mort en Shawwal 801 H et reçut le titre d'Al-Nasir. À Rabi' al-Awwal en 808 H, il fut déchu, et son frère Abdul Aziz reçut le titre d'Al-Mansur. Puis Abdulaziz fut démis à Jumada al-Akhirah, et Al-Nasir Faraj fut rétabli. {cite:tarikh-khulafa-minhaj-1434 p.761}
 
-## Vue d'ensemble
-Al-Malik al-Nasir Faraj ibn Barquq, un sultan mamelouk circassien. Il fut installé à la place de son père dans le sultanat lorsque celui-ci mourut en Shawwal 801 H, et reçut le titre d'al-Nasir. En Rabi' al-Awwal 808 H, il fut déchu, et son frère Abd al-Aziz fut incriminé et reçut le titre d'al-Mansur. Abd al-Aziz fut ensuite démis à Jumada al-Akhira, et al-Nasir Faraj fut rétabli. {cite:tarikh-khulafa-minhaj-1434 p.761}
+## La fin de sa vie
+Il s'opposa à l'émir cheikh, fut vaincu et tué. Le calife Al-Musta'in prêta serment de fidélité au sultanat et rejoignit le califat. {cite:tarikh-khulafa-minhaj-1434 p.765}
 
-## Sa fin
-Il partit combattre Amir Shaykh, fut vaincu et tué, et le calife al-Musta'in reçut le sultanat en même temps que le califat. {cite:tarikh-khulafa-minhaj-1434 p.765}
-
-## In Yeomans
-Faraj monta sur le trône enfant et affronta aussitôt la révolte des émirs syriens ; lorsque l'alliance mamelouk-ottomane s'effondra, Tamerlan occupa Alep, Hama, Homs et Damas, et durant cette occupation, Ibn Khaldun, en compagnie de Faraj, visita Tamerlan à Damas en 1401. {cite:yeomans-islamic-cairo-2006 p.208} La guerre ruina les économies d'Égypte et de Syrie, peste et famine s'ensuivirent, et Faraj fut finalement assassiné ; Yeomans le considère comme le dernier sultan à accéder au pouvoir par hérédité. {cite:yeomans-islamic-cairo-2006 p.208} Il fit construire [[building/farag-ibn-barquq-complex|sa khanqah]] au cimetière de l'Est (1400-1411), le plus grand du Caire, et y déplaça le corps de son père. {cite:yeomans-islamic-cairo-2006 p.202} {cite:yeomans-islamic-cairo-2006 p.204}
+## Say Yomans
+Faraj prit le pouvoir alors qu'il était enfant et fit face à des rébellions des princes du Levant. Lorsque l'alliance ottomane et mamelouk s'effondra, Timur occupa Alep, Hama, Homs et Damas. Pendant cette occupation, Ibn Khaldun visita Timur à Damas en 1401 apr. J.-C., accompagné de Faraj. {cite:yeomans-islamic-cairo-2006 p.208} Puis la guerre détruisit les économies de l'Égypte et du Levant, et l'Égypte fut frappée par la peste et la famine. Faraj mourut finalement, et pendant deux jours elle fut considérée comme la dernière à hériter du sultanat. {cite:yeomans-islamic-cairo-2006 p.208} et construction [[building/farag-ibn-barquq-complex|Monastère]] Dans le cimetière de l'Est (1400-1411 apr. J.-C.), le plus grand canyon du Caire, où les restes de son père furent déplacés. {cite:yeomans-islamic-cairo-2006 p.202} {cite:yeomans-islamic-cairo-2006 p.204}
