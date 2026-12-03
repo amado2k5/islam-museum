@@ -2,8 +2,8 @@
 id: person/abdullah-ibn-umar
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-23, source: content/ar/person/abdullah-ibn-umar.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/abdullah-ibn-umar.md}
 ---
 
 ## Özet
@@ -48,6 +48,9 @@ El-Buhari, 'Tarih'te Malik'in seksen yedi yaşına geldiğini söyler, Malik'ten
 Abdullah ibn Ömer evlenmeden önce Peygamber'in Camii'ni ziyaret eder, namazdan sonra orada uyur, Peygamber'in izinden gider ve nereye giderse namaz kılardı. {cite:al-masjid-fi-al-islam-azhar p. 22}
 
 Birkaç fetvadan ibaretti, hata korkusuyla cevap vermekten daha fazla ve sık sık 'Bilmiyorum' diyordu. {cite:al-masjid-fi-al-islam-azhar p. 24} Kitap bu konuda Nafi'den alıntı yapar ve İbn Ömer'e "Kim 'Bilmiyorum' derse fetva vermiştir" sözünü atfeder; bu sözü Malik'ten rivayet edilmiştir. {cite:al-masjid-fi-al-islam-azhar p. 24}
+
+## İslami İçerik Ansiklopedisi'nde
+Kartta kendisi örnek İmam olan Ebu Abdulrahman El-Kuraşi El-Adavi olarak tanımlanır. Görevden iki yıl sonra doğmuş, gençken babasıyla birlikte İslam'a geçmiş ve yetişkinliğe ulaşmadan önce onunla birlikte göç etmiştir. Uhud günü reşit olmayan biriydi ve ilk savaşı Hendek'teydi. Ağacın altında bağlılık yemini edenler arasındaydı. {cite:islamenc 108/10279}.
 
 ## Tomurcuklar için
 Medine'den saygın bir sahabe olan Sher, Peygamber'i severdi ve onun davranışlarında ve Allah'a itaatinde onu örnek almaya hevesliydi.

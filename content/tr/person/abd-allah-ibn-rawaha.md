@@ -2,42 +2,45 @@
 id: person/abd-allah-ibn-rawaha
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/person/abd-allah-ibn-rawaha.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/abd-allah-ibn-rawaha.md}
 ---
 
 ## Özet
-[[person/abd-allah-ibn-rawaha|Abdullah bin Ravaha]] el-Ensari el-Hazarci, lakabı Ebu Muhammed, Akabe'de önder olarak bulunmuş, Bedir, Uhud, Hendek, Hudeybiye, Hayber ve Kadere Umresine şahit olmuş ve Mu'te Muharebesi'nde {cite:usd-al-ghaba ص666} komutanlardan biri olmuştur.
+[[person/abd-allah-ibn-rawaha|Abdullah bin Rawaha]] El-Ensari El-Hazraci, nam-ı diğer Ebu Muhammed, Akabe'yi bir lider olarak gördü ve ayrıca Bedir, Uhud, Hendek, Hudeybiye, Haybar ve Umre el-Kade'ye tanıklık etti. Mu'tah Savaşı'nda prenslerden biriydi {cite:usd-al-ghaba ص666}.
 
-## oran
-Annesi, Beni Al-Harith bin Al-Khazraj kabilesinden Kabsha bint Waqid bin Amr bin Al-Itnabah idi {cite:usd-al-ghaba ص666} ve kendisi Al-Nu’man bin Bashir’in {cite:usd-al-ghaba ص666} anne tarafından amcasıydı.
+## Yüzde
+Annesi, Banu al-Harith ibn al-Khazraj'dan Kabsha bint Waqid ibn Amr ibn Al-Etnabah'tı {cite:usd-al-ghaba ص666}, ve Al-Nu'man bin Beşir'in anne tarafından amcasıdır {cite:usd-al-ghaba ص666}.
 
-## Akabe ve manzaraları
-Akabe'ye şahit olanlar arasındaydı ve Beni el-Harith ibn el-Hazraj'ın lideriydi. Bedir, Uhud, Hendek, Hudeybiye, Hayber, Kadır Umre'si ve Peygamber ile birlikte yapılan tüm savaşlara şahit oldu, ancak Fetih ve sonrasındaki savaşlara şahit olmadı, çünkü onlardan önce öldürülmüştü {cite:usd-al-ghaba ص666}.
+## Zorluk ve Sahneler
+Banu al-Haris ibn al-Hazraj'ın lideri Akabe'yi görenlerdendi; Bedir, Ühud, Hendek, Hudeybiyye, Haybar, Umre el-Kade ve Peygamber'le yapılan diğer tüm savaşlara tanıklık edenlerdendi; ancak fetih ve sonrasında öldürülmüştü; çünkü ondan önce öldürülmüştü {cite:usd-al-ghaba ص666}.
 
-## Mu'tah
-O, Mu'tah Muharebesi'ndeki {cite:usd-al-ghaba ص666} prenslerden biriydi.
+## Mutah
+Mu'tah Savaşı'nda prenslerden biriydi {cite:usd-al-ghaba ص666}.
 
-## Onun hakkında neler anlatılıyor?
-İbn el-Athir, Hammad ibn Zayd'dan, o da Sabit'ten, o da Abdurrahman ibn Abi Leyla'dan rivayet eder ki, Peygamberimiz hutbe verirken yanına geldi ve Peygamberimizin "Otur" dediğini duydu. Bunun üzerine Peygamberimiz hutbesini bitirinceye kadar mescidin dışında yerinde oturdu. Peygamberimiz ona şöyle dedi: "Allah, Allah'a ve Resulüne itaat etme isteğini artırsın." {cite:usd-al-ghaba ص666}
-Onun fetih seferine ilk çıkan ve en son dönen kişi olduğu ve Allah'ın Elçisi için savaşan şairlerden biri olduğu belirtilmektedir {cite:usd-al-ghaba ص666}.
+## Onun hakkında anlatılanlar
+İbn al-Athir, Hammad bin Zayd'den, Tebit'ten Abd al-Rahman ibn Ebi Leyla'dan, Peygamber'in vaaz verirken yanına geldiğini ve onun "Otur" dediğini duyduğunu rivayet eder. Böylece Peygamber konuşmasını bitirene kadar caminin dışında yerinde oturdu ve Peygamber ona: "Allah, Allah'a ve O'nun Elçisine itaat etme hevesini artırsın" dedi. {cite:usd-al-ghaba ص666}.
+Sefere ilk giden ve son konvoy olarak katılan kişi olduğu ve Tanrı'nın Elçisi adına mücadele eden şairler arasında olduğu belirtilir {cite:usd-al-ghaba ص666}.
 
 ## Genç ziyaretçiler için
-Abdullah ibn Ravaha, Medine'nin Ensar'ından biriydi. Akabe Biatı'na, Bedir Savaşı'na, Uhud Savaşı'na ve diğer tüm savaşlara katıldı. Şiirleriyle Peygamber'i savunan bir şairdi ve her zaman savaşa ilk giden ve en son dönen kişiydi. Mu'te Savaşı'nda şehit oldu.
+Abdullah ibn Rawaha, Akabe, Bedir, Uhud ve diğer savaşlara tanık olan Medine'nin destekçilerinden biriydi. Peygamber'i şiirleriyle savunan bir şairdi; savaşlara ilk çıkan ve savaşlardan son dönen kişiydi. Mu'tah'ta şehit edildi.
 
 ## Araştırmacılar İçin Notlar
-- Mu'tah'taki ölüm tarihi diğer kaynaklarda geçmektedir; okuduğumuz 666. sayfada belirtilmediği için burada yıl ile teyit etmedik.
-- İbn el-Athir'in Peygamberimiz hakkında yazdığı şiirlerinden alıntıladığı ayetleri buraya dahil etmedik; alıntı yapmadan önce metnin onaylı baskısını incelemeniz gerekmektedir.
-- "Mu'tah Muharebesi'ndeki prenslerden biriydi" ifadesi İbn el-Athir'e atfedilir; bu ifade İbn İshak ve İbn Sa'd'ın rivayetleriyle birlikte incelenmelidir.
+- Mu'tah'taki ölüm tarihi başka kaynaklarda da belirtilmiştir; 666. sayfada okunmadığı için burada yıl olarak belirtilmemiştir.
+- İbn al-Athir'in Peygamber hakkındaki şiirlerinden alıntılanan ayetler burada kaydedilmemiştir; aktarım öncesi onaylanmış baskıdaki metne bakınız.
+- 'Mu'tah Savaşı'ndaki prenslerden biri' olduğu iddiası İbn el-Athir'den aktarılmıştır; İbn İshaq ve İbn Sa'd'ın anlatımlarıyla birlikte incelenmiştir.
 
-## Onu Yasir ibn Razam'a gönderdi
-İbn İshak rivayet eder ki, Peygamber, [[person/al-yasir-ibn-rizam|Yasir ibn Razam]] adlı Yahudinin kendisine saldırmak üzere Gatafan topladığını duyunca, onu ve bir grup sahabesini Hayber'e gönderdi. Onu bir vaatle kandırıp yolda öldürdüler; [[event/killing-of-al-yasir-ibn-rizam|rivayete bakınız]]. {cite:ibn-hisham-saqqa 4/266}
+## Onu Al-Yasir bin Razam'a gönderdi
+İbn İshaq, Peygamber'in kendisini bir grup sahabesiyle birlikte gönderdiğini rivayet eder [[person/al-yasir-ibn-rizam|El-Yasir bin Razam]] Haybar'daki Yahudi, Peygamber'i işgal etmek için Ghatafan'ı topladığını duyunca, onu bir vaatle aşağı gönderdiler ve yolda öldürdüler; bakınız [[event/killing-of-al-yasir-ibn-rizam|Haberler]]. {cite:ibn-hisham-saqqa 4/266}
+
+## İslami İçerik Ansiklopedisi'nde
+Kartta onu, Peygamber'in şairlerinden biri, Akabe'nin liderlerinden biri ve Badrilerden biri olan Ensari Hazraci olarak tanımlar. Kartta, İslam öncesi ve İslam dönemlerinde büyük bir itibar sahibi olduğu ve 8. yılda Mu'tah'ta öldürüldüğü belirtilir {cite:islamenc 108/10244}.
 
 ## Tomurcuklar için
-Abdullah bin Ravaha el-Ensari el-Hazarci, lakabı Ebu Muhammed; Akabe, Bedir, Uhud ve fetih hariç tüm savaşlara önderlik etmiş ve Mu'te Savaşı'nda komutanlardan biri olmuştur.
+Abdullah ibn Rawaha al-Ansari al-Khazraji, nam-ı diğer Ebu Muhammed, kaptan olarak Akabah savaşlarına, Bedr, Uhud ve fetih hariç tüm savaşlara tanıklık etti. Mu'tah Savaşı'nda prenslerden biriydi.
 
 ## Kaşifler için
-Abdullah ibn Ravaha el-Ensari el-Hazereci, diğer adıyla Ebu Muhammed, Akabe Biatı sırasında Beni el-Harith ibn el-Hazereci kabilesinin liderlerinden biriydi. Bedir, Uhud, Hendek, Hudeybiye, Hayber ve Küçük Hac (Umre el-Kada) savaşlarına katıldı ve Mekke'nin Fethi ve sonrasındaki savaşlar hariç, Peygamber ile birlikte tüm diğer savaşlarda yer aldı; çünkü bu savaşlardan önce şehit edildi. Mu'te Savaşı'nda komutanlardan biriydi. Annesi Beni el-Harith ibn el-Hazereci kabilesinden Kabşa bint Vakid ibn Amr ibn el-İtnabe idi ve Numan ibn Beşir'in dayısıydı.
+Abdullah ibn Rawaha al-Ansari al-Khazraji, nam-ı diğer Ebu Muhammed; Akabe'yi bir kaptan olarak—Banu al-Haris ibn al-Khazraj'ın lideri—gördü ve Bedr, Uhud, Hendek, el-Hudeybiyyah, Haybar, Umre ve Peygamber ile yapılan diğer tüm savaşlara tanıklık etti; ancak fetih ve sonrasında Peygamber'in önünde şehit edildi. Mu'tah Savaşı'nda prenslerden biriydi. Annesi, Banu al-Harit ibn al-Khazraj'dan Kabsha bint Waqid ibn Amr ibn al-Utnabah idi ve o, el-Nu'man bin Beşir'in anne tarafından amcasıydı.
 
 ## Öğrenenler İçin
-Abdullah ibn Ravaha el-Ensari el-Hazarci, Ebu Muhammed olarak da bilinir, Akabe Biatı'nda önderlik etmiş ve Bedir, Uhud, Hendek, Hudeybiye, Hayber ve Umre el-Kade savaşlarına katılmıştır. Ayrıca Mu'te Savaşı'nda komutanlardan biriydi. Annesi, Beni el-Harith ibn el-Hazarci kabilesinden Kabşa bint Vakid ibn Amr ibn el-İtnabe idi. Nu'man ibn Beşir'in dayısıydı. Akabe'de biat edenler arasındaydı ve Beni el-Harith ibn el-Hazarci kabilesinin önderiydi. Bedir, Uhud, Hendek, Hudeybiye, Hayber ve Umre el-Kada savaşlarına ve Peygamber ile birlikte yapılan diğer tüm savaşlara katıldı; ancak Mekke'nin fethi ve sonrasındaki savaşlara katılamadı, çünkü o zamana kadar öldürülmüştü.
+Abdullah ibn Rawaha al-Ansari al-Khazraci, nam-ı diğer Ebu Muhammed, Akabe'yi kaptan olarak görmüş ve Kade'de Bedir, Uhud, el-Handaq, el-Hudeybiyye, Haybar ve Umre'ye tanıklık etmiştir. Mu'tah Savaşı'nın komutanlarından biriydi. Annesi, Banu el-Haris bin Hazraj'dan Kabsha bint Vaqid bin Amr ibn el-Utnabah'tı ve el-Nu'man bin Bişir'in anne tarafından amcasıydı. Banu el-Haris ibn el-Hazraj'ın kaptanı Aqaba'yı ve Peygamber'le birlikte tüm diğer savaşları, fetih ve sonrasında (kendisinden önce öldürülmüştü) görenler arasındaydı.

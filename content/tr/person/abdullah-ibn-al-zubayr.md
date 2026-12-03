@@ -2,8 +2,8 @@
 id: person/abdullah-ibn-al-zubayr
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-23, source: content/ar/person/abdullah-ibn-al-zubayr.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/abdullah-ibn-al-zubayr.md}
 ---
 ## Özet
 Abdullah bin Al-Zubair, oğludur [[person/zubayr-ibn-al-awwam|El-Zubeyr bin El-Avwam]] و [[person/asma-bint-abi-bakr|Asma bint Abi Bakr]]. Mekke'den halifeliği arayanlardan biri olarak anılmaktadır. [[event/second-fitna|İkinci İsyan]]. El-Mes'udi, Mekke ve Irak halkının kendisine halife olarak bağlılık yemini ettiğini, El-Hurra sınavlarını ve Kabe'nin inşasını yaşadığını söylüyor. {cite:muruj-al-dhahab p. 104-105} İslami Ansiklopedi'nin ikinci baskısı, makalesine 'Anlaşmazlıklardaki Halife' başlığını koymuştur; bu başlık müzenin dilinden olmayan yazılı bir başlıktır ve onu Kureyşli Abdüluzza'nın soyundan olarak gösterir. Annesinin bir kız kardeş olduğunu belirtir [[person/aisha|Aisha]]. {cite:encyclopaedia-of-islam-2 vol. 1 p. 73} Ve yargısını aşağıdaki müzede sergiliyor [[polity/zubayrid-caliphate|Zubayri Halifeliği]].
@@ -63,3 +63,6 @@ damga basıyor [[person/khalifa-ibn-khayyat|Halife bin Khayyat]] Bu dönemin iş
 
 ## Omar Abdul Kafi'nin Al-Hikmat Al-Atatiyah Açıklaması serisinden
 Ömer Abd al-Kafi, Ömer bin el-Hattab'ın oynayan çocukların yanından geçip Abdullah ibn al-Zubayr hariç kaçtığını anlatır. Ömer ona neden kaçmadığını sorduğunda, korkmak için günah işlemediğini ve yolun onu genişletecek kadar dar olmadığını söyler. {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep07 00:38:30} {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep07 00:39:30} {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep07 00:40:00} {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep07 00:40:30}
+
+## İslami İçerik Ansiklopedisi'nde
+Kartta kendisinin Asadi Kureyşi ibn al-Zubeyr ibn al-Awwam olduğu ve annesinin Asma bint Ebi Bekir olduğu belirtilir. 2. yılında doğdu ve zamanında Kureyş şövalyesiydi. Halifeliği dokuz yıl boyunca elinde tuttu ve 73 Hicri'de öldürüldü {cite:islamenc 108/10245}.

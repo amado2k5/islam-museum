@@ -2,16 +2,15 @@
 id: person/abdullah-ibn-abi-bakr
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/person/abdullah-ibn-abi-bakr.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/abdullah-ibn-abi-bakr.md}
 ---
 
 ## Özet
-[[event/ghar-thawr|Mâcebihaç]] gecelerinde {cite:sahih-al-bukhari} haber veren kişi.
+Abdullah ibn Ebi Bekir, Gecelerde Peygamber ve Babasına Hikmet Gözleri [[event/ghar-thawr|Mağara]] {cite:sahih-al-bukhari}.
 
-## dönüş
-[[person/aisha|Ayşe onu “genç, zeki ve anlayışlı bir çocuk” olarak]] tanımladı. Geceyi onlarla mağarada geçirir, şafakta dışarı çıkar ve sanki geceyi orada geçirmiş gibi Kureyş ile birlikte Mekke'ye dönerdi. Onlara karşı kurulan herhangi bir komployu duyduğunda ezberler ve karanlık çöktüğünde onlara getirirdi {cite:mubarakpuri-raheeq p.165}. [[person/amir-ibn-fuhayra|Emir ibn Fuhayra]], izlerini gizlemek için koyunlarıyla onun izlerini takip ederdi {cite:mubarakpuri-raheeq p.165}.
+## Güzergah
+Kız kardeşi [[person/aisha|Aisha]] "Keskin zekalı ve çabuk zekalı bir genç adam" olarak tanımlandı; geceyi mağarada onlarla geçirdi, sonra şafak öncesi ayrıldı ve Mekke'de Kureyşlilerin arasında uyuyan biri olarak göründü—onlara karşı bir komplo duymadı, ama ezberledi ve karanlık çöktüğünde onları oraya getirdi {cite:mubarakpuri-raheeq p. 165}. [[person/amir-ibn-fuhayra|Amir bin Fuhayrah]] Eskiden izlerini silmek için bir delik açarak peşinden giderdi. {cite:mubarakpuri-raheeq p. 165}.
 
 ## Göçten sonra
-Hicretten sonra, Ayşe {cite:mubarakpuri-raheeq p.173} {cite:zad-al-maad} dahil olmak üzere babasının ailesiyle birlikte Medine'ye gitti. Bilinen rivayete göre, İbn el-Zübeyr'in savaşı sırasında Taif'te öldürüldü {cite:tabaqat-ibn-sad}.
-
+Göçten sonra babasının ailesini Medine'ye götürdü ve aralarında Aisha da vardı {cite:mubarakpuri-raheeq p. 173} {cite:zad-al-maad}. Bilinen anlatıma göre, İbn el-Zubeyr savaşı sırasında Taif'te öldürüldü {cite:tabaqat-ibn-sad}.
