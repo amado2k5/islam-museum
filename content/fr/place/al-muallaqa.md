@@ -2,10 +2,20 @@
 id: place/al-muallaqa
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/place/al-muallaqa.md}
+translators: ["Devin subagent (SWE-2), machine translation, not read by a human"]
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps place-9)", model: "SWE-2", run: "devin-place-9-mt", source: "content/en/place/al-muallaqa.md" }
 ---
-## Vue d'ensemble
-al-Muallaqa : une ville en ruines située à Ifriqiya, sur la côte maritime, à environ seize milles de [[place/tunis|Tunis]]. On raconte qu’elle appartenait à la fille du roi qui s’empara de tous les navires par la force. {cite:umari-masalik-1924 p.244}
 
-Il recèle d'imposants vestiges, de grandes pierres, des fosses et des citernes profondes. Parmi ses merveilles figure ce qu'al-Umari relate : ses pierres sont transportées vers ce qui se trouve à proximité, leur approvisionnement est inépuisable et leur abondance ne semble jamais faiblir. {cite:umari-masalik-1924 p.244}
+## Résumé
+Al-Mu'allaqa est une ville d'Ifriqiya sur la côte méditerranéenne, à une quinzaine de milles de Tunis, qui aurait appartenu à la fille du roi célèbre pour avoir saisi des navires ; elle conserve de grandes ruines, d'énormes pierres, de profonds puits et de profondes citernes, et ses pierres sont transportées vers les chantiers voisins sans que le stock s'épuise jamais {cite:umari-masalik-1924 scan p. 282}.
+
+## Localisation et contexte
+Al-Umari la mentionne dans le Masalik al-Absar parmi les villes d'Ifriqiya qui font face à la Méditerranée, en décrivant dans le même passage la ville voisine de Sharsal.
+
+## Dans les textes
+Al-Umari écrit que c'est « une ville d'Ifriqiya sur la côte méditerranéenne, à une quinzaine de milles de Tunis », qui aurait appartenu à la fille du roi dont on rapporte qu'il saisissait des navires {cite:umari-masalik-1924 scan p. 282}. Il la décrit comme abritant « de grands monuments, d'énormes pierres, de profonds puits et de profondes dépressions d'eau qui inspirent l'étonnement à qui les contemple » {cite:umari-masalik-1924 scan p. 282}. Ce qui s'y trouve de plus grand, dit-il, c'est que ses pierres sont transportées vers tous ses voisins au fil du temps, sans que la réserve s'épuise ni que son abondance diminue visiblement {cite:umari-masalik-1924 scan p. 282}.
+
+## Notes pour les vérificateurs
+- Source lue : Masalik al-Absar fi Mamalik al-Amsar d'al-Umari, édition de 1924, texte OCR local ; les numéros de page de numérisation et imprimés sont tous deux donnés (p. imprimée 244).
+- Le nom al-Mu'allaqa est lié à la tradition du « roi qui saisissait les navires » de la sourate de la Caverne, comme le texte lui-même le rapporte.
