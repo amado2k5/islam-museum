@@ -2,27 +2,28 @@
 id: person/cheikh-bouamama
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/cheikh-bouamama.md}
 ---
 
-# Cheikh Bouamama
+# Sheikh Bouamama
 
-## Summary
+## Ringkasan
 
-Cheikh Bouamama (born 1833 by the French article's sourced account, 1841 in the English article; died 17 October 1908) was an Algerian resistance leader of the Awlad Sidi Shaykh who fought the French conquest in the southwest of Algeria from 1881 to 1908.{cite:wikipedia-cheikh-bouamama-en}
+Sheikh Bouamama (berbeda dalam tahun lahir: 1833 dalam sumber Prancis, dan 1841 dalam bahasa Inggris – 17 Oktober 1908) adalah seorang pemimpin perlawanan Aljazair dari Ouled Sidi Sheikh, yang memimpin perlawanan di Oran selatan dan Sahara melawan invasi Prancis dari tahun 1881 hingga kematiannya.{cite:wikipedia-cheikh-bouamama-ar}
 
-## Early life
+## Masa kecilnya
 
-He was born at El-Hammam El-Fougani in the ksar of Figuig, in present-day Morocco, into the Awlad Sidi Shaykh, and received a Sufi education; in about 1875 he settled at Moghrar Tahtani, in the Algerian South Oranais, and founded a zawiya for teaching the Qur'an.{cite:wikipedia-cheikh-bouamama-fr}
+Ia lahir di Qasr Al-Hammam Al-Fawqani di wilayah Figuig, Maroko, keturunan keturunan Sidi Sheikh; ia menghafal Al-Quran dan mempelajari ilmu keagamaan di zawiya. Ia dibesarkan sebagai Sufi dari pemimpin Sidi Sheikh Zawiya, Sidi Muhammad bin Abderrahman, lalu pindah sekitar tahun 1875 ke Maghrar Al-Tahtani, di mana ia mendirikan zawiya untuk mengajarkan Al-Qur'an, yang menjadi populer di kalangan suku-suku di wilayah tersebut. Teks artikel Arab tersebut menyatakan afiliasi ideologisnya dengan tarekat Taybiyyah.{cite:wikipedia-cheikh-bouamama-ar}
 
-## The revolt
+## Revolusi
 
-His rising opened with the battle of Sfissifa, south of Aïn Sefra, on 27 April 1881, in which the French column was defeated.{cite:wikipedia-cheikh-bouamama-fr} For more than two decades he sustained a mobile guerrilla war across the South Oranais and the northern Sahara, withdrawing at times into Morocco and the Touat, and was never captured.{cite:wikipedia-cheikh-bouamama-en}
+Revolusinya dimulai dengan Pertempuran Sfisifa di selatan Ain Sefra pada 27 April 1881, di mana Prancis dikalahkan. Ia kemudian melanjutkan perang gerilya bergerak di Oran selatan dan Sahara utara selama lebih dari dua dekade, berpindah antara Maroko dan Touat, dan tidak pernah tertangkap.{cite:wikipedia-cheikh-bouamama-fr}
 
-## Death
+## Kematiannya
 
-He died on 17 October 1908 (the French article's text gives 7 October) at El Aioun Sidi Mellouk, near Oujda.{cite:wikipedia-cheikh-bouamama-ar} His life was the subject of the Algerian film The Epic of Cheikh Bouamama (1983).{cite:wikipedia-cheikh-bouamama-en}
+Ia meninggal pada 17 Oktober 1908 di Laayoune, Sidi Mellouk dekat Oujda (artikel Prancis menyebutkan 7 Oktober). Hidupnya ditandai dengan karya-karya termasuk film "The Epic of Sheikh Bouamama" (1983).{cite:wikipedia-cheikh-bouamama-ar}
 
-## References
+## Referensi
 
-{{cite:wikipedia-cheikh-bouamama-en}} {{cite:wikipedia-cheikh-bouamama-fr}} {{cite:wikipedia-cheikh-bouamama-ar}}
+{{cite:wikipedia-cheikh-bouamama-ar}} {{cite:wikipedia-cheikh-bouamama-fr}} {{cite:wikipedia-cheikh-bouamama-en}}

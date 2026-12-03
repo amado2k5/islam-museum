@@ -2,16 +2,17 @@
 id: person/ayaz-ishaki
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ayaz-ishaki.md}
 ---
-## Summary
+## Ringkasan
 
-# Ayaz İshaki
+# Ayaz Ishaki
 
-Muhammed Ayaz İshaki (Ğayaz İsxaqi; 22 February 1878 – 22 July 1954) was a leading figure of the Tatar national movement: author, journalist, publisher and politician, whose standing in Tatar literature has been compared to Pushkin's and Tolstoy's among Russians. He was born at the village of Yaushirma near Kazan, to Mishar Tatar parents, was taught at home by his father and then in a madrasa, and completed the Russian-Tatar teachers' school in 1898–1902.{cite:wikipedia-ayaz-ishaki-en}
+Mehmet Ayaz Ishaki (Gayaz Tİskaki; 22 Februari 1878 – 22 Juli 1954) adalah sosok terkemuka dalam gerakan nasional Tatar: penulis, jurnalis, penerbit, dan politisi. Statusnya dalam sastra Tatar sering dibandingkan dengan Pushkin dan Tolstoy di kalangan orang Rusia. Ia lahir di desa Yavshirma dekat Kazan, dari orang tua yang berasal dari Mishar Tatar. Ia dididik di rumah oleh ayahnya dan kemudian di sekolah pengantar, menyelesaikan Sekolah Guru Rusia-Tatar dari tahun 1898 hingga 1902.{cite:wikipedia-ayaz-ishaki-en}
 
-In Kazan from 1904 he moved among the socialists, was arrested in 1907 and imprisoned near Arkhangelsk, and after the February Revolution threw himself into the campaign for Tatar cultural autonomy: he was secretary of state of the short-lived Idel-Ural State of 1918. Harried by the Soviet authorities, he emigrated in 1920, published the journal Milli Yul ("The Way of the Nation") in Berlin from 1928, and travelled through Poland, Germany, Japan, China and Finland organising the Tatar diaspora before settling in Turkey in 1939.{cite:wikipedia-ayaz-ishaki-en}{cite:wikipedia-ayaz-ishaki-ru}
+Di Kazan, sejak 1904 ia berpindah ke kalangan sosialis, ditangkap pada 1907, dan dipenjara di dekat Arkhangelsk. Setelah Revolusi Februari, ia terlibat dalam kampanye kemerdekaan budaya untuk Tatar: menjabat sebagai sekretaris negara Idel-Ural yang singkat pada 1918. Di bawah tekanan otoritas Soviet, ia bermigrasi pada 1920, menerbitkan majalah Milli Yul ("Jalan Bangsa") di Berlin sejak 1928, dan melakukan perjalanan melalui Polandia, Jerman, Jepang, Cina, dan Finlandia, mengorganisir diaspora Tatar sebelum menetap di Turki pada 1939.{cite:wikipedia-ayaz-ishaki-en}{cite:wikipedia-ayaz-ishaki-ru}
 
-His best-known works are the dystopian story "Extinction in 200 Years" (1904) and the play "Zuleiha" (1917), on the forced baptism of his people. His daughter was the Turkologist Saadet Çağatay. İshaki died at Ankara on 22 July 1954 and was buried in the Edirnekapı graveyard in Istanbul.{cite:wikipedia-ayaz-ishaki-en}{cite:wikipedia-ayaz-ishaki-ru}
+Karya-karya terkenalnya adalah cerita distopia "Kepunahan dalam 200 Tahun" (1904) dan drama "Zuleiha" (1917), tentang pembaptisan paksa bangsanya. Putrinya adalah ahli warisan Saadet Cagatay. Işaki meninggal di Ankara pada 22 Juli 1954, dan dimakamkan di Pemakaman Edirnekpi di Istanbul.{cite:wikipedia-ayaz-ishaki-en}{cite:wikipedia-ayaz-ishaki-ru}
 
-The English and Russian articles agree on his career; Wikidata fixes his birth in the Julian form, 10 February 1878, and his death at Ankara. Wikidata gives his religion as Islam in general, but no text names a school for him personally — his father's home teaching, his madrasa schooling and his Jadid alignment are instruction, education and movement, not attestation — so his faith is recorded as unknown.
+Artikel dalam bahasa Inggris dan Rusia sepakat tentang kariernya; Wikidata mencatat kelahirannya dalam versi Julian pada 10 Februari 1878, dan kematiannya di Ankara. Wikidata menyebutkan agamanya sebagai Islam secara umum, tetapi tidak ada teks yang menyebutkan sekolah pribadinya—pendidikan ayahnya di rumah, pendidikan agamanya, dan keturunan barunya adalah pendidikan, pendidikan, dan gerakan, bukan kesaksian—sehingga imannya tercatat sebagai tidak diketahui.

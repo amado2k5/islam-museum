@@ -2,12 +2,13 @@
 id: person/baliq
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/baliq.md}
 ---
 ## Overview
-Baliq, the companion of Mu'nis al-Muzaffar and one of his most trusted companions. He and his son Ali were among his commanders. {cite:kamil-ibn-al-athir p.190-195}
+Baliq, sahabat Munis al-Muzaffar dan salah satu sahabat paling dipercayanya. Ia dan putranya Ali termasuk di antara pemimpinnya. {cite:kamil-ibn-al-athir p.190-195}
 
-## His end
-Ibn al-Athir relates that he agreed with Ibn Muqla and Sayma' to depose al-Qahir. They gave out that Abu Tahir al-Qarmati had come to Kufa so that they could bring the army out. {cite:kamil-ibn-al-athir p.190-195}
+## Akhir Hidupnya
+Ibn al-Athir menceritakan bahwa ia setuju dengan Ibn Muqla' dan Simaa untuk menggulingkan al-Qahir. Mereka melaporkan bahwa Abu Tahir al-Qarmati datang ke Kufa untuk mengirim pasukan. {cite:kamil-ibn-al-athir p.190-195}
 
-Al-Qahir arrested them with Mu'nis at the start of Sha'ban 321 AH, and killed them in the same month. In the report, his son Ali was slaughtered first and his head was carried to him; then he too was slaughtered and his head was carried to Mu'nis. The heads were paraded along both sides of Baghdad and then returned to the head-store. {cite:kamil-ibn-al-athir p.190-195}
+Al-Qahir menangkap mereka bersama Al-Munis pada awal Sha'ban 321 AH dan membunuh mereka pada bulan yang sama. Dalam laporan itu, putranya Ali pertama-tama dibantai dan kepalanya dibawa kepadanya; kemudian dia juga dibantai dan dibawa ke Mu'inis. Kepala-kepala itu diarak di kedua sisi Baghdad dan kemudian dikembalikan ke gudang listrik. {cite:kamil-ibn-al-athir p.190-195}

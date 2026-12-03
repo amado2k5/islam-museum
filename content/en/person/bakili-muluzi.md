@@ -2,40 +2,41 @@
 id: person/bakili-muluzi
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/bakili-muluzi.md}
 ---
 
-# Bakili Muluzi
+# Bakele Muluzi
 
-Elson Bakili Muluzi is a Malawian politician who was president of Malawi from 24 May 1994 to 24 May 2004. He won the country's first multiparty election in 1994, ending the three decades of Hastings Banda's rule, and was Malawi's first Muslim president. {cite:wikipedia-bakili-muluzi-en}
+Elson Bakile Muluzi Politisi Malawi adalah Presiden Malawi dari 24 Mei 1994 hingga 24 Mei 2004. Ia memenangkan pemilihan pluralistik pertama negara itu pada tahun 1994, mengakhiri tiga dekade pemerintahan Hastings Banda, dan menjadi presiden Muslim pertama Malawi. {cite:wikipedia-bakili-muluzi-en}
 
-## Early career
+## Karier Awal
 
-Muluzi was born on 17 March 1943 at Machinga, in what was then Nyasaland. {cite:wikipedia-bakili-muluzi-en} {cite:wikipedia-bakili-muluzi-ar} He served in Banda's government in various ministerial portfolios, including minister without portfolio, and as secretary general of the Malawi Congress Party for years, until he was dismissed for abusing party funds; he retired from government in 1980. He came to lead the United Democratic Front (UDF) after leaving the Banda government and became an advocate for democracy. {cite:wikipedia-bakili-muluzi-en}
+Mulozi lahir pada 17 Maret 1943 di Mashinga, yang saat itu disebut Nyasaland. {cite:wikipedia-bakili-muluzi-en} {cite:wikipedia-bakili-muluzi-ar} Ia pernah menjabat di pemerintahan Banda dalam berbagai portofolio menteri, termasuk sebagai menteri tanpa portofolio dan sekretaris jenderal Partai Kongres Malawi selama bertahun-tahun hingga ia diberhentikan atas tuduhan penyalahgunaan dana partai; ia pensiun dari pemerintahan pada tahun 1980. Ia kemudian memimpin Front Persatuan Demokratik setelah meninggalkan pemerintahan Banda dan menjadi pendukung demokrasi. {cite:wikipedia-bakili-muluzi-en}
 
-## Presidency
+## Kepresidenan
 
-Muluzi was the UDF candidate in the May 1994 presidential election, Malawi's first multiparty election. He won with 47 percent of the vote against Hastings Kamuzu Banda — with no provision for a runoff, that was enough to end Banda's 33-year rule. {cite:wikipedia-bakili-muluzi-en} He was re-elected in June 1999 with 52.4 percent of the vote, defeating Gwanda Chakuamba. {cite:wikipedia-bakili-muluzi-en} {cite:wikipedia-bakili-muluzi-ar} In 2002 he proposed a constitutional amendment that would have let him run for a third term, but abandoned it in the face of demonstrations and vigorous opposition from the legislature and courts. After the May 2004 election he handed over power to Bingu wa Mutharika, the UDF candidate he had handpicked and groomed. {cite:wikipedia-bakili-muluzi-en}
+Muluzi adalah kandidat Democratic Unity Front dalam pemilihan presiden Mei 1994, pemilihan multi-partai pertama Malawi, dan memenangkan 47 persen atas Hastings Kamuzu Banda — dan karena konstitusi tidak mengatur putaran kedua, itu sudah cukup untuk mengakhiri masa pemerintahan Banda selama 33 tahun. {cite:wikipedia-bakili-muluzi-en} Ia terpilih kembali pada Juni 1999 dengan 52,4 persen, mengalahkan Gwanda Chakwamba. {cite:wikipedia-bakili-muluzi-en} {cite:wikipedia-bakili-muluzi-ar} Pada tahun 2002, ia mengusulkan amandemen konstitusi yang memungkinkannya mencalonkan diri untuk masa jabatan ketiga, namun ia membatalkannya di tengah protes dan penolakan keras dari dewan legislatif serta pengadilan. Setelah pemilihan Mei 2004, kekuasaan diserahkan kepada Benjo wa Mutharika, kandidat Front yang ia pilih dan sponsori secara pribadi. {cite:wikipedia-bakili-muluzi-en}
 
-His presidency was marred by the sale of Malawi's maize reserves to other countries shortly before the onset of a drought, which resulted in famine throughout the country. Despite international pressure, the millions of dollars realised from the sale were never turned over, and it is widely suspected that they wound up in foreign accounts belonging to Muluzi and his supporters. {cite:wikipedia-bakili-muluzi-en}
+Masa kepresidenannya ternoda oleh penjualan cadangan jagung Malawi ke negara lain sebelum kekeringan dimulai, yang menyebabkan kelaparan di seluruh negeri. Meski mendapat tekanan internasional, jutaan dolar yang diperoleh dari penjualan tersebut tidak pernah luput, dan secara luas diduga bahwa dana tersebut akhirnya masuk ke rekening asing milik Muluozi dan para pendukungnya. {cite:wikipedia-bakili-muluzi-en}
 
-## Post-presidency
+## Pasca kepresidenan
 
-Muluzi remained chairman of the UDF after leaving office. His successor Mutharika left the UDF and formed the Democratic Progressive Party in February 2005, and in April 2005 Muluzi apologised to Malawians for choosing Mutharika as his successor "and imposing him on the country". {cite:wikipedia-bakili-muluzi-en}
+Muluzi tetap menjadi kepala Front Persatuan Demokratik setelah meninggalkan jabatan. Penggantinya, Mutharika, meninggalkan Front dan mendirikan Partai Progresif Demokratik pada Februari 2005, dan pada April 2005, Muluzi meminta maaf kepada rakyat Malawi karena memilih Mutharika sebagai penggantinya dan karena 'memaksakannya ke negara.' {cite:wikipedia-bakili-muluzi-en}
 
-On 27 July 2006 Muluzi was arrested on fraud and corruption charges and released on bail the same day; the director of public prosecutions dropped the charges. {cite:wikipedia-bakili-muluzi-en} {cite:wikipedia-bakili-muluzi-ar} In May 2008, after eight of his associates were arrested over an alleged plot to overthrow Mutharika, Muluzi himself was arrested at Lilongwe airport on his return from the United Kingdom, held under house arrest at his home in Limbe, and granted bail on 30 May, the judge holding that in the absence of charges he had to be released. {cite:wikipedia-bakili-muluzi-en} He was arrested again on 26 February 2009 and initially charged with 86 counts of corruption and abuse of office, accused of diverting 1.7 billion Malawi kwacha (about US$11 million) of donor money into his personal account. {cite:wikipedia-bakili-muluzi-en}
+Pada 27 Juli 2006, Muluzi ditangkap atas tuduhan penipuan dan korupsi dan dibebaskan dengan jaminan pada hari yang sama; jaksa penuntut mencabut dakwaan tersebut. {cite:wikipedia-bakili-muluzi-en} {cite:wikipedia-bakili-muluzi-ar} Pada Mei 2008, setelah delapan asistennya ditangkap dalam dugaan rencana untuk menggulingkan Mutharika, Muluzi menangkap dirinya sendiri di Bandara Lilongwe setelah kembali dari Inggris, ditempatkan dalam tahanan rumah di rumahnya di Limby, dan diberikan jaminan pada 30 Mei, karena hakim memutuskan bahwa tanpa dakwaan, dia harus dibebaskan. {cite:wikipedia-bakili-muluzi-en} Ia kembali ditangkap pada 26 Februari 2009, dan awalnya didakwa dengan 86 tuduhan korupsi dan penyalahgunaan jabatan, dituduh mentransfer dana donor sebesar 1,7 miliar kwacha Malawi (sekitar 11 juta dolar) ke rekening pribadinya. {cite:wikipedia-bakili-muluzi-en}
 
-A UDF convention in April 2008 had chosen Muluzi as the party's 2009 presidential candidate, but the Malawi Electoral Commission barred him from running a third time, and on 16 May 2009 the Constitutional Court ruled that he could not run again. {cite:wikipedia-bakili-muluzi-en} {cite:wikipedia-bakili-muluzi-ar} On 23 December 2009 he announced his retirement from active politics, with Friday Jumbe replacing him as UDF leader. {cite:wikipedia-bakili-muluzi-en} As a former Commonwealth leader he chaired the Commonwealth Observer Group for the 2012 Lesotho general election, and in July 2014 he was appointed Special Commonwealth Envoy to Swaziland. {cite:wikipedia-bakili-muluzi-en}
+Pada April 2008, konferensi Front memilihnya sebagai kandidat partai untuk pemilihan 2009, tetapi Komisi Pemilihan Malawi melarangnya mencalonkan diri untuk masa jabatan ketiga, dan Mahkamah Konstitusi memutuskan pada 16 Mei 2009 bahwa ia tidak dapat mencalonkan diri lagi. {cite:wikipedia-bakili-muluzi-en} {cite:wikipedia-bakili-muluzi-ar} Pada 23 Desember 2009, ia mengumumkan pensiun dari politik aktif dan digantikan oleh Friday Gombe sebagai pemimpin Front. {cite:wikipedia-bakili-muluzi-en} Sebagai mantan pemimpin Persemakmuran, ia memimpin Kelompok Pengamat Persemakmuran untuk pemilihan umum Lesotho 2012, dan pada Juli 2014 diangkat sebagai Utusan Khusus Persemakmuran untuk Swaziland. {cite:wikipedia-bakili-muluzi-en}
 
 ## Personal life
 
-Muluzi was married to Annie Chidzira Muluzi and then to Patricia Shanil Muluzi, and has seven children, among them Atupele Muluzi. {cite:wikipedia-bakili-muluzi-en}
+Mulozi menikah dengan Annie Chidzira Mulozi dan kemudian Patricia Chanel Mulozzi, dan memiliki tujuh anak, termasuk Atubile Mulozzi. {cite:wikipedia-bakili-muluzi-en}
 
-## Note on the record
+## Catatan tentang Dokumentasi
 
-No source names a religious school for Muluzi. The English article's text calls him "Malawi's first Muslim president" — an attestation of Muslim identity that names no school — and the Arabic article's text is silent on religion, carrying only the category filing; Wikidata gives his religion as Islam with no branch. {cite:wikipedia-bakili-muluzi-en} {cite:wikipedia-bakili-muluzi-ar} {cite:wikidata-bakili-muluzi} His faith is therefore recorded as unknown.
+Tidak ada sumber yang menyebut Molosey sebagai sekolah agama. Artikel berbahasa Inggris menyebutnya "presiden Muslim pertama Malawi" — yang merupakan bukti identitas Muslim yang tidak menyebutnya sekolah — dan artikel Arab itu diam tentang agama dan hanya memiliki klasifikasi, dan Wikidata menyebut agamanya sebagai Islam tanpa cabang. {cite:wikipedia-bakili-muluzi-en} {cite:wikipedia-bakili-muluzi-ar} {cite:wikidata-bakili-muluzi} Oleh karena itu, ia mencatat agamanya secara anonim.
 
-He succeeded Hastings Banda as president and was succeeded by Bingu wa Mutharika; neither man has a record in the museum, so no succession relations are written. His son Atupele's record, built in the same batch, carries the parentage edge. {cite:wikipedia-bakili-muluzi-en}
+Hastings menggantikan Banda sebagai presiden dan digantikan oleh Benjo dan Mutharika; keduanya tidak didokumentasikan di museum, dan tidak ada hubungan suksesi yang tercatat. Dokumentasi putranya Atubili, yang merupakan bagian dari kelompok yang sama, memiliki garis keturunan. {cite:wikipedia-bakili-muluzi-en}
 
 ## Sources
 

@@ -2,10 +2,11 @@
 id: person/awn-ibn-abd-allah-ibn-utba
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/awn-ibn-abd-allah-ibn-utba.md}
 ---
 ## Overview
-'Awn ibn 'Abdallah ibn 'Utba ibn Mas'ud, the imam, exemplar and ascetic Abu 'Abdallah al-Hudhali of Kufa, brother of Medina's jurist 'Ubaydallah; he narrated from his father, his brother, Ibn al-Musayyab, Ibn 'Abbas, 'Abdallah ibn 'Amr and others, and from 'A'isha and Abu Hurayra — though his transmission from those two is held to be mursal — and he likewise reported from his great-uncle 'Abdallah ibn Mas'ud. Ahmad and others declared him trustworthy. {cite:siyar-alam-nubala-ideas-house p.2980}
+Awn ibn Abdullah ibn Utbah ibn Mas'ud, imam, model, dan pertapa Abu Abdullah al-Hadli dari Kufa, serta saudara dari ahli hukum Madinah Ubayd Allah; ia menceritakan dari ayahnya, saudaranya Ibn al-Musayyib, Ibn Abbas, Abdullah ibn Amr, dan lainnya, serta dari Aisha dan Abu Harira — meskipun transmisinya dari kedua orang ini dianggap mursal (mursal) — seperti yang dilaporkan oleh pamannya yang tertua, Abdullah ibn Mas'ud. Ahmad dan lainnya menyatakan bahwa ia dapat dipercaya. {cite:siyar-alam-nubala-ideas-house p.2980}
 
-## Piety
-When 'Umar ibn 'Abd al-'Aziz took the caliphate he came to him on a visit; he lived ninety years, a truthful man with no fault known; he died in Dhu'l-Qa'da, 230 AH. {cite:siyar-alam-nubala-ideas-house p.2980}
+## kesalehan
+Ketika Umar ibn Abd al-Aziz mengambil alih kekhalifahan, ia mengunjunginya selama sembilan puluh tahun, seorang yang jujur tanpa cacat yang diketahui; ia meninggal di Dhu al-Qi'dah pada tahun 230 H. {cite:siyar-alam-nubala-ideas-house p.2980}

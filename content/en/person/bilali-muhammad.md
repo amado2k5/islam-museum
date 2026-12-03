@@ -2,33 +2,34 @@
 id: person/bilali-muhammad
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/bilali-muhammad.md}
 ---
 
-# Bilali Muhammad
+# Bilali Mohamed
 
-## Summary
+## Ringkasan
 
-Bilali Muhammad (about 1770 – 1857) was a Guinean Muslim scholar from Timbo in Fouta Djallon who was enslaved as a teenager, held for ten years in the Caicos Islands, and sold in 1802 to Sapelo Island, Georgia, where Thomas Spalding made him the head driver and manager of his plantation. After his death a thirteen-page Arabic manuscript he had written came to light: the Bilali Document, a brief statement of Islamic belief and ritual law drawn from the Risalah of Ibn Abi Zayd al-Qayrawani, described by the researcher Muhammed al-Ahari as the "Mother Text" of American Islamic literature. {cite:wikipedia-bilali-muhammad-en} {cite:wikipedia-bilali-muhammad-id}
+Bilali Muhammad (sekitar 1770–1857) adalah seorang ulama Muslim Guinea dari Tymbo, Fota Gallon. Ia diperbudak saat remaja dan tinggal selama sepuluh tahun di Kepulauan Caicos, kemudian dijual pada tahun 1802 ke Pulau Sapelo di Georgia, di mana Thomas Spalding mengangkatnya sebagai pengawas utama dan pengelola pertaniannya. Setelah kematiannya, sebuah manuskrip Arab sepanjang tiga belas halaman diterbitkan olehnya, dikenal sebagai Dokumen Bilali: penjelasan singkat tentang ajaran Islam, aturan tentang wudhu, salat pagi, dan panggilan untuk berdoa, diambil dari risalah Ibn Abi Zayd al-Qayrawani. Peneliti Muhammad al-Ahari menggambarkannya sebagai 'teks induk' sastra Islam Amerika. {cite:wikipedia-bilali-muhammad-ar} {cite:wikipedia-bilali-muhammad-en}
 
-## Early life and enslavement
+## Masa Kecil dan Perbudakan
 
-He was born in Timbo, in present-day Guinea, sometime between 1760 and 1779, to a well-educated West African Muslim family; Hodgson's account, followed by the Arabic article, gives the year as about 1770. He grew up literate in Arabic and Fula, with knowledge of the Qur'an and, in the Indonesian article's account, of hadith, Islamic law and exegesis. Enslaved as a teenager, he was taken to the Bahamas and sold to Dr. Bell, a Loyalist refugee of the American Revolutionary War, and worked for ten years on Bell's plantation on Middle Caicos. In 1802 Bell sold him to a trader who carried him to Georgia. {cite:wikipedia-bilali-muhammad-en} {cite:wikipedia-bilali-muhammad-ar} {cite:wikipedia-bilali-muhammad-id}
+Ia lahir di Timboo, di Guinea saat ini, antara tahun 1760 dan 1779, dari keluarga Muslim Afrika yang berpendidikan tinggi; Catatan Hodgson, yang diikuti oleh artikel Arab, menyatakan bahwa ia lahir sekitar tahun 1770, yang juga memberinya unsur Wikidata. Ia tumbuh dengan pendidikan bahasa Arab dan Fula, menguasai Al-Qur'an, serta hadis Syariah dan tafsir, seperti yang disebutkan dalam artikel Indonesia. Ia kemudian diperbudak saat remaja, dipindahkan ke Bahama, dan dijual kepada Dr. Bell, seorang pengungsi loyalis Mahkota dari Perang Kemerdekaan Amerika, yang bekerja selama sepuluh tahun di pertaniannya di Caicos tengah. Pada tahun 1802, Bell menjualnya kepada seorang pedagang yang membawanya ke Georgia. {cite:wikipedia-bilali-muhammad-en} {cite:wikipedia-bilali-muhammad-ar} {cite:wikipedia-bilali-muhammad-id}
 
-His descendant Cornelia Walker Bailey, in her history God, Dr. Buzzard and the Bolito Man, placed his origins in the area of present-day Sierra Leone rather than Timbo; the museum records both traditions. {cite:wikipedia-bilali-muhammad-en}
+Namun, salah satu cucunya, Cornelia Walker Bailey, menyatakan dalam buku sejarah keluarganya bahwa asal-usulnya berasal dari wilayah Sierra Leone saat ini, bukan dari Timbhu; museum mencatat kedua catatan tersebut bersama-sama. {cite:wikipedia-bilali-muhammad-en}
 
-## Sapelo Island
+## Pulau Sapelo
 
-On Sapelo Island he was bought by Thomas Spalding and appointed head driver, then manager of the plantation, overseeing approximately five hundred enslaved people; his skill as a master cultivator of rice was prized by Georgia planters. The scholar William Brown Hodgson was among those who met him. In the War of 1812, Bilali and his fellow Muslims on Sapelo helped to defend the United States against a British attack. {cite:wikipedia-bilali-muhammad-en} {cite:wikipedia-bilali-muhammad-fr}
+Di Pulau Sabello, ia dibeli oleh Thomas Spalding dan diangkat sebagai pengemudi utama lalu manajer pertanian, mengawasi sekitar lima ratus budak. Keahliannya dalam budidaya padi diapresiasi oleh para petani Georgia. Ilmuwan William Brown Hodgson bertemu dengannya. Dalam Perang 1812, Bilali dan rekan-rekan Muslimnya di Sapelo membantu mempertahankan Amerika Serikat dari serangan Inggris. {cite:wikipedia-bilali-muhammad-en} {cite:wikipedia-bilali-muhammad-fr}
 
-## The Bilali Document
+## Dokumen Belali
 
-He died in 1857, and after his death his thirteen-page Arabic manuscript was discovered. At first taken for a diary, it proved on inspection to be a brief statement of Islamic beliefs together with the rules for ablution, the morning prayer and the calls to prayer, composed from the Risalah of Ibn Abi Zayd al-Qayrawani, a legal treatise that formed part of West Africa's Muslim curriculum. Joseph Greenberg published the first partial translation in the Journal of Negro History in 1939–1940, and the text has since been analysed by Ronald Judy, Joseph Progler, Allan D. Austin and Muhammed al-Ahari. The manuscript is held at the Hargrett Rare Book and Manuscript Library of the University of Georgia, among the Francis Goulding papers, where it is known as the Ben Ali (Bilali) Manuscript. {cite:wikipedia-bilali-muhammad-en} {cite:wikipedia-bilali-muhammad-ar}
+Ia meninggal pada tahun 1857, dan setelah kematiannya, naskah Arabnya yang terdiri dari tiga belas halaman ditemukan. Awalnya, naskah itu dianggap sebagai memoar pribadi, tetapi setelah diperiksa, naskah itu merupakan penjelasan singkat tentang ajaran Islam beserta aturan wudhu, salat pagi, dan panggilan doa, yang terdiri dari risalah Abu Zayd al-Qayrawani, sebuah risalah yurisprudensi yang merupakan bagian dari metodologi Islam di Afrika Barat. Joseph Greenberg menerbitkan terjemahan parsial pertamanya di Journal of the History of the Negroes pada tahun 1939, dan sejak awal abad ke-21, naskah ini telah dianalisis oleh Ronald Judy, Joseph Brugler, Allan D. Austin, dan Muhammad al-Ahari. Naskah ini disimpan di Perpustakaan Hargrett untuk Buku dan Manuskrip Langka di Universitas Georgia, di antara dokumen Francis Golding, di mana naskah Ben Ali (Bilali) diketahui. {cite:wikipedia-bilali-muhammad-ar} {cite:wikipedia-bilali-muhammad-en}
 
 ## Faith
 
-The articles agree in presenting Bilali as a Muslim throughout his life: born into a Muslim scholarly family, keeper of his Arabic learning through decades of enslavement, and author of a treatise of Islamic belief and practice. They do not, however, name a legal school or order for him personally. His manuscript transmits a Maliki legal text because that was the curriculum in which he had been educated in Fouta Djallon; the museum does not convert a schoolbook into a personal affiliation, and so records his school as unknown while preserving the Maliki-curriculum fact here. {cite:wikipedia-bilali-muhammad-en} {cite:wikipedia-bilali-muhammad-id} {cite:wikidata-bilali-muhammad}
+Artikel-artikel tersebut sepakat untuk menampilkan Balali sebagai seorang Muslim sepanjang hidupnya: lahir dari keluarga Muslim terdidik, yang mempertahankan pengetahuan Arabnya selama puluhan tahun perbudakan, dan menulis risalah tentang ajaran dan ibadah Islam. Namun, tidak disebutkan sekolah atau metode yurisprudensi khusus untuknya. Ia meneruskan teks yurisprudensi Maliki karena itulah metodologi yang ia terima di Fota Gallon; dan museum tidak mengubah buku teks menjadi afiliasi pribadi, mencatat doktrin yang tidak diketahui sambil mempertahankan metodologi Maliki di sini. {cite:wikipedia-bilali-muhammad-en} {cite:wikipedia-bilali-muhammad-id} {cite:wikidata-bilali-muhammad}
 
-## Legacy
+## Dampaknya
 
-A Bilali Muhammad Historical Research Society was founded in Chicago in 1987 and later renamed the Muslim American Cultural Heritage Institute. The English article also warns that some accounts have conflated Bilali Muhammad with other men of similar names, among them Yusuf Benenhaley of South Carolina and the Wahab brothers of Ocracoke Island; he was a distinct person from both. {cite:wikipedia-bilali-muhammad-en}
+Di Chicago, pada tahun 1987, Asosiasi Bilali Muhammad untuk Penelitian Sejarah didirikan, yang kemudian berganti nama menjadi Institute for Islamic Cultural Heritage of America. Artikel berbahasa Inggris tersebut menunjukkan bahwa beberapa catatan telah membingungkan Bilali Muhammad dengan pria lain yang memiliki nama serupa, termasuk Yusuf Binhali dari South Carolina dan Ikhwa al-Wahhab dari Pulau Ocracoke; seseorang yang berbeda dari semuanya. {cite:wikipedia-bilali-muhammad-en}

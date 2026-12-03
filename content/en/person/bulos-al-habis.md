@@ -2,10 +2,11 @@
 id: person/bulos-al-habis
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/bulos-al-habis.md}
 ---
-## Summary
-Bulus al-Habis, the monk-katib; he dwelt in a cave on Mount Helwan near Cairo — it was said he chanced upon al-Hakim's treasure and shared it with the poor and respectable of every community, till his fame spread; he answered the confiscators for a vast sum, six hundred thousand dinars, apart from what he gave the poor. {cite:wafayat-ayan}
+## Ringkasan
+Paul si Habs, biksu juru tulis, tinggal di sebuah gua di Gunung Helwan dekat Kairo—konon ia menemukan harta orang bijak itu dan membagikannya kepada orang miskin dan dihormati di setiap masyarakat, hingga ketenarannya menyebar; ia membalas para penyita dengan jumlah besar enam ratus ribu dinar, selain apa yang ia berikan kepada orang miskin. {cite:wafayat-ayan}
 
-## His interrogation
-The sultan summoned him, treated him kindly and asked for the money; he fenced and evaded, and when he wearied the sultan he was pressed and tortured until he died — confessing nothing. He was carried dead from the citadel and cast at the Qarafa gate; he had eaten nothing of that money nor worn it, and nothing of it appeared in his estate. {cite:wafayat-ayan}
+## Interogasi
+Sultan memanggilnya, memperlakukannya dengan baik, dan meminta uang; ia melakukan perjalanan dan melarikan diri, dan ketika sultan kelelahan, ia ditekan dan disiksa hingga meninggal—tanpa mengaku apa pun. Ia dibawa mati dari benteng dan dilempar ke gerbang Qarafa; ia tidak memakan uang itu, tidak memakainya, dan tidak ada yang muncul di miliknya. {cite:wafayat-ayan}

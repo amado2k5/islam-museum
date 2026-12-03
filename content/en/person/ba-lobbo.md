@@ -2,22 +2,23 @@
 id: person/ba-lobbo
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ba-lobbo.md}
 ---
-## Summary
-Ba Lobbo was a nephew of Seku Amadu, founder of the Massina Empire, and the empire's able general; no source read gives his birth or death date. {cite:wikipedia-ba-lobbo-en} Considered as his uncle's successor in 1845, he was passed over by the council for the founder's son Amadu Seku (Amadu II); considered again on Amadu II's death in 1853, he backed his nephew Amadu Amadu (Amadu III). {cite:wikipedia-ba-lobbo-en} After Hamdullahi fell in 1862 he led the remaining Massina forces and drove Umar Tall from the city in 1864, and ruler lists give him as Massina's almami in 1863–1867. {cite:wikipedia-ba-lobbo-en} {cite:wikipedia-massina-empire-en}
+## Ringkasan
+Ba Labu adalah keponakan Sheikh Ahmadu, pendiri dan komandan militer terkemuka Kekaisaran Masina, dan tidak ada sumber terpercaya yang menyebutkan tanggal lahir atau kematiannya. {cite:wikipedia-ba-lobbo-en} Ia dinominasikan untuk menggantikan pamannya setelah kematiannya pada tahun 1845, sehingga dewan memilih putra pendiri, Ahmadu Sekou (Ahmadu II), dan kembali dinominasikan setelah kematian Ahmadu II pada tahun 1853, mendukung keponakannya Ahmadu (Ahmadu III). {cite:wikipedia-ba-lobbo-en} Setelah jatuhnya Hamdallah pada tahun 1862, ia memimpin sisa-sisa pasukan Masina dan mengusir Umar Tal dari mereka pada tahun 1864. Ia tercatat dalam daftar penguasa sebagai Imam Masina pada tahun 1863-1867. {cite:wikipedia-ba-lobbo-en} {cite:wikipedia-massina-empire-en}
 
 ## Career
-His short English biographical article — the only one found on him, resting wholly on Bâ and Daget's L'empire peul du Macina (1975) — presents him as an able general of his uncle's empire. {cite:wikipedia-ba-lobbo-en} The French article on Seku Amadu likewise calls him the founder's nephew. {cite:wikipedia-seku-amadu-fr} On his uncle's death in 1845 his name was put forward for the succession and the council chose the founder's son Amadu Seku instead; on Amadu II's death in 1853 he was considered again, backed his nephew Amadu Amadu, and served as the army's leading general under him. {cite:wikipedia-ba-lobbo-en}
+Esai singkat berbahasa Inggris — satu-satunya esai biografi yang ditemukan tentangnya, sepenuhnya berdasarkan buku Ba dan Dagie "The Volpe Empire of Massena" (1975) — menggambarkannya sebagai komandan militer yang mampu di kerajaan pamannya. {cite:wikipedia-ba-lobbo-en} Hubungan kekerabatannya dengan pendiri juga dikonfirmasi dalam artikel Prancis tentang Sheikh Ahmedu, di mana ia disebut keponakannya. {cite:wikipedia-seku-amadu-fr} Ketika pamannya meninggal pada tahun 1845, namanya dicalonkan untuk menjadi kekhalifahan, sehingga dewan lebih memilih putra pendiri, Ahmadu Siko, daripada dirinya. Setelah kematian Ahmadu II pada tahun 1853, namanya diperkenalkan kembali untuk mendukung keponakannya Ahmadu Ahmadu dan ia menjadi komandan tentara terkemuka selama masa pemerintahannya. {cite:wikipedia-ba-lobbo-en}
 
-## Resistance after the fall
-When Hamdullahi fell to Umar Tall in 1862 and Amadu III was executed, Ba Lobbo led what remained of the Massina forces. {cite:wikipedia-ba-lobbo-en} He assembled a force of Fulas and Kountas and in 1864 drove Umar Tall from Hamdullahi into the cliffs of Dogon country near Bandiagara, where Umar died; Umar's nephew Tidiani Tall then suppressed Ba Lobbo's resistance. {cite:wikipedia-ba-lobbo-en} The almami list in the English Massina Empire article places him last in its sequence, dated 1863–1867, after Amadu III (1852–1862). {cite:wikipedia-massina-empire-en}
+## Perlawanan setelah jatuh
+Ketika Hamdallah jatuh ke tangan Umar Tal pada tahun 1862 dan Ahmed III dieksekusi, Ba Labbou memimpin sisa pasukan Masina. {cite:wikipedia-ba-lobbo-en} Ia mengumpulkan pasukan Fulani dan Count, serta mengusir Umar Tal dari Hamdallah pada tahun 1864 ke tebing tanah Dogon dekat Bandiagara, tempat Umar meninggal, lalu keponakan Umar, Tidiani Tal, menumpas perlawanan di Ba Labu. {cite:wikipedia-ba-lobbo-en} Daftar imam dalam artikel tentang Kekaisaran Inggris Massina menempatkannya sebagai imam terakhir dalam rangkaian dari tahun 1863 hingga 1867, setelah Ahmad III (1852-1862). {cite:wikipedia-massina-empire-en}
 
-## Positions and criticism
-This section sets out different positions as reported in the sources. It is not a verdict by the museum.
+## Posisi dan Kritik
+Bagian ini dibaca sebagai penyajian situasi yang dikutip dari sumber, bukan sebagai penilaian dari museum.
 
-The English empire article's decline narrative loosely calls Ba Lobbo Amadu III's brother, against the biographical article's sourced statement that he was Seku Amadu's nephew (Bâ and Daget); the record follows the biographical article and states the loose wording here. {cite:wikipedia-massina-empire-en} {cite:wikipedia-ba-lobbo-en} No source read names a school, order or affiliation for Ba Lobbo personally, so his faith stands unclassified in the data record: that the Massina state he served was a Qadiriyya state is the state's character and his milieu, not an attestation of the man. {cite:wikipedia-ba-lobbo-en} {cite:wikipedia-massina-empire-en}
+Artikel tentang Kekaisaran Inggris yang menceritakan kemunduran negara kadang-kadang menggambarkannya sebagai saudara Ahmadu III, sebuah deskripsi samar yang bertentangan dengan artikel biografi yang menjadikannya keponakan pendiri berdasarkan Ba dan Dajieh. Museum mengikuti artikel biografi dan menyebutkan perselisihan di sini. {cite:wikipedia-massina-empire-en} {cite:wikipedia-ba-lobbo-en} Tidak ada sumber bacaan yang mengaitkan kepribadiannya dengan aliran atau metode apa pun, sehingga keyakinannya tetap tidak diklasifikasikan dalam kartu data; jadi, fakta bahwa negara Masina, yang ia layani sebagai negara Qadriya, bukanlah kesaksian tentang pria itu sendiri. {cite:wikipedia-ba-lobbo-en} {cite:wikipedia-massina-empire-en}
 
-## Sources
-- The defined source entities cited above, recorded in `data/source/`.
-- Revisions of this article must be dated, and must name the source that changed each fact.
+## Referensi
+- Sumber-sumber yang disebutkan di atas, yang tercatat dalam `data/source/`.
+- Terjemahan dan penyuntingan selanjutnya dari artikel memerlukan tinjauan berkala dengan tanggal pembaruan yang jelas.

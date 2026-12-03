@@ -2,16 +2,17 @@
 id: person/chaudhry-muhammad-ali
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/chaudhry-muhammad-ali.md}
 ---
-## Summary
-Chaudhri Muhammad Ali (15 July 1905 – 2 December 1982) was a Pakistani civil servant and politician who served as the fourth prime minister of Pakistan, from 12 August 1955 to 12 September 1956. His government promulgated the first Constitution of Pakistan in 1956, transitioning the country from a dominion to a republic. {cite:wikipedia-chaudhry-muhammad-ali-en}
+## Ringkasan
+Chaudhry Muhammad Ali (15 Juli 1905 – 2 Desember 1982) adalah seorang pegawai negeri dan politisi Pakistan yang menjabat sebagai Perdana Menteri Pakistan dari 12 Agustus 1955 hingga 12 September 1956. Pemerintahannya memproklamasikan konstitusi pertama Pakistan pada tahun 1956, mengubah negara dari Dominion menjadi republik. {cite:wikipedia-chaudhry-muhammad-ali-en}
 
-## Early life and civil service
-Muhammad Ali was born at Jalandhar in Punjab into an Arain Punjabi family. He read chemistry at Punjab University, taking his BSc in 1925 and MSc in 1927, lectured briefly at Islamia College, and entered the Indian Civil Service in 1928 through the Audit and Accounts Service. He served as private secretary to Finance Minister James Grigg, was one of the two secretaries of the Partition Council in 1946–1947, and opted for Pakistan at Partition, becoming its first finance secretary. {cite:wikipedia-chaudhry-muhammad-ali-en}
+## Kehidupan awal dan pelayanan sipilnya
+Muhammad Ali lahir di Jalandhar, Punjab, dari keluarga Arya Punjabi. Ia belajar kimia di Universitas Punjab, meraih gelar sarjana pada tahun 1925 dan gelar magister pada tahun 1927. Ia sempat belajar singkat di Islamic College, lalu masuk ke dinas sipil India pada tahun 1928 di Departemen Akuntansi dan Audit. Ia bekerja sebagai sekretaris pribadi Menteri Keuangan James Greig dan menjadi salah satu sekretaris Dewan Pemisahan pada tahun 1946–1947. Ia memilih Pakistan saat pemisahan dan menjadi Sekretaris Jenderal Keuangan pertamanya. {cite:wikipedia-chaudhry-muhammad-ali-en}
 
-## Finance minister and prime minister
-As federal secretary he helped set up Pakistan's civil bureaucracy and its first federal budgets, earning the description "doyen of the civil bureaucracy". Appointed finance minister in 1951, he was raised to the premiership by Governor-General Iskandar Mirza on 11 August 1955. His government implemented the One Unit scheme and, on 23 March 1956, promulgated the constitution that declared Pakistan an Islamic republic with a parliamentary form of government. A poor party politician, he lost the Muslim League's confidence and resigned in September 1956, succeeded by Huseyn Shaheed Suhrawardy. {cite:wikipedia-chaudhry-muhammad-ali-en}
+## Kementerian Keuangan dan Perdana Menteri
+Sebagai sekretaris federal, ia membantu mendirikan birokrasi sipil Pakistan dan anggaran federal pertamanya, hingga ia digambarkan sebagai Sheikh birokrasi sipil. Ia diangkat sebagai Menteri Keuangan pada tahun 1951, kemudian diangkat oleh Gubernur Jenderal Iskander Mirza sebagai perdana menteri pada 11 Agustus 1955. Pemerintahannya melaksanakan Rencana Satu Unit, dan pada 23 Maret 1956, konstitusi diumumkan yang menjadikan Pakistan republik Islam dengan sistem parlementer. Ia adalah politisi partai yang lemah, kehilangan kepercayaan Liga Muslim, mengundurkan diri pada September 1956, dan digantikan oleh Hussain Shaheed Suhrawardi. {cite:wikipedia-chaudhry-muhammad-ali-en}
 
-## Later life
-After his resignation he advised the National Bank of Pakistan and withdrew from front-line politics, later joining the Nizam-e-Islam Party. In 1967 he published his memoir-history The Emergence of Pakistan, still a standard insider account of the state's first decade. He died of a cardiac arrest at Karachi on 2 December 1982 and was buried there; Wikidata also carries a conflicting death value of 2 December 1980, which his data record discloses. {cite:wikipedia-chaudhry-muhammad-ali-en} {cite:wikidata-chaudhry-muhammad-ali}
+## Tahun-tahun Akhir Hidupnya
+Setelah mengundurkan diri, ia bekerja sebagai penasihat Bank Nasional Pakistan dan menarik diri dari politik garis depan, kemudian bergabung dengan partai Nizam-e-Islam. Pada tahun 1967, ia menerbitkan memoar sejarahnya 'The Origins of Pakistan,' yang tetap menjadi saksi internal standar dekade pertama negara tersebut. Ia meninggal karena serangan jantung di Karachi pada 2 Desember 1982, dan dimakamkan di sana; Wikidata juga memiliki nilai yang bertentangan untuk kematiannya, yaitu 2 Desember 1980, yang tercantum dalam catatannya. {cite:wikipedia-chaudhry-muhammad-ali-en} {cite:wikidata-chaudhry-muhammad-ali}
