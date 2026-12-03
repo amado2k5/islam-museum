@@ -2,12 +2,12 @@
 id: person/muhammad-ibn-ali-al-azafi
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/muhammad-ibn-ali-al-azafi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/muhammad-ibn-ali-al-azafi.md}
 ---
 
-## Ringkasan
-Muhammad ibn Ali al-Azfi adalah penguasa Ceuta ketika Sultan Abu al-Hasan al-Marini menaklukkannya. Menurut Ibn Khaldun, Sultan menunjuk armada Maroko yang berkumpul di pelabuhan Ceuta untuknya, yang berjumlah sekitar seratus kapal, dan memerintahkannya untuk menghadapi armada Kristen di gang tersebut. Kapal-kapal itu bentrokan, dan Muslim menang, dan komandan musuh bernama 'Al-Maland' tewas, dan kapal-kapal mereka ditarik ke pelabuhan. {cite:tarikh-ibn-khaldun-ibar}
+## Ikhtisar
+Muhammad ibn Ali al-Azzafi, penguasa Ceuta ketika Sultan Abu al-Hasan al-Marini merebutnya. Menurut Ibn Khaldun, Sultan menunjuknya sebagai pemimpin armada Maghreb yang berkumpul di pelabuhan Ceuta, sekitar seratus kapal, dan memerintahkannya untuk menghadapi armada Kristen di selat tersebut. Kapal-kapal berkumpul, Muslim menang, dan komandan musuh bernama "Al-Maland" tewas, dan kapal-kapal mereka dibawa ke pelabuhan. {cite:tarikh-ibn-khaldun-ibar}
 
 ## Perjalanan
-Data entri menyatakan bahwa ia adalah komandan armada Muslim dalam Insiden Selat (peristiwa/pertempuran selat-740). {cite:tarikh-ibn-khaldun-ibar}
+Data mencatat bahwa ia adalah komandan armada Islam dalam Pertempuran Al-Madiq (Al-Hadath/Pertempuran Al-Madiq - 740). {cite:tarikh-ibn-khaldun-ibar}

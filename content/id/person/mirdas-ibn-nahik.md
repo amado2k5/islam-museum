@@ -2,12 +2,12 @@
 id: person/mirdas-ibn-nahik
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/mirdas-ibn-nahik.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/mirdas-ibn-nahik.md}
 ---
 
-## Ringkasan
-Seorang pria dari Al-Harqa dari [[group/juhayna|Juhaynah]], sekutu [[group/banu-murra|Banu Murrah]]; kisahnya diketahui oleh Ibn Ishaq kecuali kematiannya dalam [[event/raid-of-ghalib-on-banu-murra|Pertempuran Ghalib ibn Abdullah di tanah Banu Murrah]]. {cite:ibn-hisham-saqqa 4/271} [[person/usama-ibn-zayd|Usama ibn Zayd]] dan seorang pria dari Ansar mengejarnya. Ketika dia mengangkat senjata, dia berkata: Aku bersaksi bahwa tidak ada tuhan selain Allah, maka mereka membunuhnya. Nabi menyangkal ini kepada Usama dan bertanya: Siapakah kamu tanpa tuhan selain Allah? {cite:ibn-hisham-saqqa 4/271}
+## Ikhtisar
+Seorang pria yang pedas maag [[group/juhayna|Johina]], sekutu [[group/banu-murra|Nyonya]]. Narasi Ibn Ishaq tentang dirinya tidak menyebutkan apa pun kecuali bahwa ia dibunuh pada [[event/raid-of-ghalib-on-banu-murra|Serangan Ghalib bin Abdullah ke tanah Banu Mara]]. {cite:ibn-hisham-saqqa 4/271} [[person/usama-ibn-zayd|Osama bin Zaid]] Seorang pria dari Ansar menangkapnya. Ketika mereka membawa pedang mereka melawannya, dia berkata: "Aku bersaksi bahwa tidak ada tuhan selain Allah," maka mereka membunuhnya. Nabi menolak dan bertanya kepada Usama: "Siapa yang akan memberi kesaksian kepadamu bahwa 'Tidak ada Tuhan selain Allah'?" {cite:ibn-hisham-saqqa 4/271}
 
 ## Tanda Baru
-- Atribusinya kepada 'al-harqa' berasal dari Juhaynah, seperti yang disebutkan oleh Ibn Hisham dari Abu Ubaidah, dan para sarjana menunjukkan adanya kesalahpahaman dalam konteks frasa tersebut dalam beberapa versi. {cite:ibn-hisham-saqqa 4/271}
+- Garis keturunannya dikaitkan dengan pembakaran Juhayna karya Ibn Hisham dari Abu Ubaydah, dan para editor menunjukkan adanya ketidakteraturan dalam penyusunan beberapa salinan. {cite:ibn-hisham-saqqa 4/271}

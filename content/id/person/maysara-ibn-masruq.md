@@ -2,14 +2,15 @@
 id: person/maysara-ibn-masruq
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/maysara-ibn-masruq.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/maysara-ibn-masruq.md}
 ---
-## Ringkasan
-Maysarah ibn Masruq al-Absi adalah salah satu komandan brigade Abu [[person/abu-ubayda-ibn-al-jarrah|Ubaidah]]. Al-Baladhuri menceritakan bahwa beberapa orang menganggapnya sebagai yang pertama menyeberang jalan tersebut, yang berarti [[event/first-crossing-of-darb-baghras|jalan dengan hutan kecil]]. {cite:futuh-buldan-maarif-1407 p.224-225}
 
-## Kerahasiaan
-Abu Ubaidah berbalik kepadanya dan bertemu dengan sekelompok orang Romawi, yang telah diarabadikan dari Ghassan, Nukh, dan Iyad, dengan tujuan mengejar Heraclius. Ia mengalahkan mereka dan membunuh mereka dengan cara yang besar. Konon ia mencapai Zandah. {cite:futuh-buldan-maarif-1407 p.224-225}
+## Ikhtisar
+Maysara bin Musraq Al-Absi, salah satu pemimpin brigade [[person/abu-ubayda-ibn-al-jarrah|Abu Ubaida]]. Al-Baldhuri mengatakan bahwa beberapa orang menganggapnya sebagai orang pertama yang menyeberang jalan, artinya: [[event/first-crossing-of-darb-baghras|Al-Darb Baghra]]. {cite:futuh-buldan-maarif-1407 p.224-225}
 
-## Perselisihan dalam Narasi
-Pandangan ini ditentang oleh mereka yang menganggap Umair ibn Sa'd sebagai yang pertama memutus masalah Jableh, atau Abu Ubaidah sendiri. {cite:futuh-buldan-maarif-1407 p.224-225}
+## Unit
+Abu Ubaydah mengirimnya dan bertemu sekelompok orang Romawi bersama Ghassanid Arab, Tanukh dan Iyad, yang ingin bergabung dengan Heraclius. Ia menyerang mereka dan membunuh mereka dalam pembantaian besar. Konon ia mencapai Zenda. {cite:futuh-buldan-maarif-1407 p.224-225}
+
+## Perbedaan antara laporan
+Pandangan ini bertentangan dengan mereka yang menganggap Umair ibn Saad sebagai yang pertama memblokir jalan dalam kasus Jableh, atau Abu Ubaidah sendiri. {cite:futuh-buldan-maarif-1407 p.224-225}
