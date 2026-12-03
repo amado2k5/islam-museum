@@ -2,23 +2,23 @@
 id: person/kurz-ibn-jabir-al-fihri
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/kurz-ibn-jabir-al-fihri.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/kurz-ibn-jabir-al-fihri.md}
 ---
 
 ## Résumé
-Un compagnon de Banu Muharib ibn Fihr. Il faisait partie de la cavalerie de [[person/khalid-ibn-al-walid|Khalid ibn al-Walid]] le jour où La Mecque fut conquise. Il dévia de la route principale avec [[person/khunays-ibn-khalid|Khunays ibn Khalid]], et ils rencontrèrent un rassemblement de résistants à [[place/al-khandama|al-Khandama]]. Il tomba en martyr, combattant pour défendre Khunays {cite:ibn-hisham-saqqa 4/50}.
+Compagnon de Banu Muharib ibn Fihr ; il montait à cheval [[person/khalid-ibn-al-walid|Khalid ibn al-Walid]] le jour où La Mecque fut conquise, elle se sépara ensuite de [[person/khunays-ibn-khalid|Khunis bin Khalid]] Depuis la route principale, Falqiya rassembla des résistants en [[place/al-khandama|Al Khandama]], de sorte qu'il devint un martyr luttant pour la défendre {cite:ibn-hisham-saqqa 4/50}.
 
 ## Son martyre
-Lorsque la cavalerie de Khalid entra à La Mecque, Kurz et Khunays prirent une route secondaire et rencontrèrent la résistance de Safwan et Ikrima à al-Khandama. Khunays fut touché en premier, et Kurz se plaça en sa défense, chantant des vers :
-« Safra' de Banu Fihr sait : clair de visage, net de poitrine ; aujourd'hui je frapperai sûrement pour Abu Sakhr »,
-jusqu'à ce qu'il soit tué comme martyr {cite:ibn-hisham-saqqa 4/50}.
+Lorsque le cheval de Khalid entra à La Mecque, Karaz et Khunais prirent une route secondaire, affrontant la résistance de Safwan et d'Ikrimah à Al-Khandama. Khunais fut blessé le premier, alors Karaz prit sa défense, déclarant :
+« J'ai appris une femme jaune de Banu Fihr / visage pur et poitrine propre / à attaquer Abu Sakhr aujourd'hui » jusqu'à ce qu'elle soit tuée comme martyre {cite:ibn-hisham-saqqa 4/50}.
 
 ## Pour les jeunes visiteurs
-Un cavalier courageux qui s'est égaré avec son compagnon le jour où la Mecque fut entrée. Lorsque les deux furent encerclés, il défendit son ami blessé avec une loyauté totale jusqu'à ce qu'il soit martyrisé.
+Un chevalier courageux qui se perdit avec son ami le jour de son entrée à La Mecque, et lorsqu'ils furent assiégés, il resta loyal et défendit son camarade blessé jusqu'à devenir un martyr.
 
-## Son expédition pour traquer les tueurs de Yasar
-Ibn Hisham raconte que le Prophète l'envoya à la poursuite du groupe de Bujayla qui avait tué le berger du Prophète, Yasar, et chassé les chameaux laitiers. Il les rattrapa et les amena au Prophète au retour du Prophète de Dhu Qarad. Voir [[event/sariyya-of-kurz-ibn-jabir-against-the-killers-of-yasar|le rapport et ses parallèles]] {cite:ibn-hisham-saqqa 4/290}.
+## Sa discrétion dans la poursuite du meurtrier de gauche
+Ibn Hisham raconta que le Prophète l'envoya parmi les troupes de Bajilah qui tuèrent son troupeau à gauche et reçurent le vaccin. Il les suivit, et le Prophète les apporta de Dhu Qarad ; voir [[event/sariyya-of-kurz-ibn-jabir-against-the-killers-of-yasar|Actualités et leur perspective]]. {cite:ibn-hisham-saqqa 4/290}
 
-## Son raid sur les prairies de Médine (*The Sealed Nectar*, p. 199)
-Il attaqua les pré-sagréges de Médine avec une force légère et s'empara de bétail. Le Prophète partit à sa poursuite avec soixante-dix hommes, jusqu'à Safwan du côté du Badr, mais ne le rattrapa pas, et revint sans combattre ([[event/expedition-of-safwan|l'expédition de Safwan]]) {cite:mubarakpuri-raheeq p.199}.
+
+## Son attaque contre le pâturage de la ville (Al-Raheeq Al-Maktoum, p. 199)
+Il attaqua les préturages de la ville avec des troupes légères et pilla du bétail. Le Prophète partit avec soixante-dix hommes pour le poursuivre jusqu'à son arrivée à Safwan par le côté de Badr, mais il ne parvint pas à le rattraper, et il revint donc sans résistance ([[event/expedition-of-safwan|La bataille de Safwan]]) {cite:mubarakpuri-raheeq p.199}.

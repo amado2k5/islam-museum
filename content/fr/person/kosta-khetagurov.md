@@ -2,27 +2,27 @@
 id: person/kosta-khetagurov
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/kosta-khetagurov.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/kosta-khetagurov.md}
 ---
 
-# Kosta Khetagurov
+# Kosta Khitagorov
 
-Kosta Levanovitch Khetagurov (15 octobre 1859 – 1er avril 1906) était un poète ossète généralement considéré comme le fondateur de la littérature ossète, ainsi qu'un peintre talentueux et bienfaiteur public {cite:wikipedia-kosta-khetagurov-en}.
+Kosta Levanovitch Khitagorov (15 octobre 1859 – 1er avril 1906) était un poète ossète généralement considéré comme le fondateur de la littérature ossète, et il était également un peintre talentueux ainsi qu'une figure publique de premier plan {cite:wikipedia-kosta-khetagurov-en}.
 
-## Vie et œuvre
+## Vie et œuvres
 
-Né dans le village de montagne de Nar en Ossétie, Khétagurov étudia au gymnase de Stavropol de 1871 à 1881 et entra à l'Académie des beaux-arts de Saint-Pétersbourg, mais dut abandonner ses études en 1885 lorsque sa bourse lui fut retirée {cite:wikipedia-kosta-khetagurov-en}. De retour en Ossétie, ses poèmes, composés en ossète, se diffusèrent oralement dans les villes et villages ; il publia également des vers, des nouvelles et des articles dans des journaux russes, éditant lui-même Severny Kavkaz de 1893 à 1902, et son tableau de saint Nino, baptême des Géorgiens du IVe siècle, fut particulièrement accueilli en Géorgie {cite:wikipedia-kosta-khetagurov-en}. Sa collection La Lyre ossète, publiée pour la première fois en 1899, est depuis très appréciée parmi les livres ossètes {cite:wikipedia-kosta-khetagurov-en}.
+Il est né dans le village montagneux de Nar en Ossétie, a étudié au lycée de Stavropol de 1871 à 1881, puis s'est inscrit à l'Académie des arts de Saint-Pétersbourg, mais a été contraint d'abandonner ses études en 1885 lorsque sa bourse a été révoquée {cite:wikipedia-kosta-khetagurov-en}. Après son retour en Ossétie, sa poésie orale en ossète se répandit dans les villes et villages. Il publia des poèmes, des histoires et des articles dans des journaux russes et fut lui-même rédacteur du journal « Caucase du Nord » de 1893 à 1902. Son tableau de saint Niño, patriarche géorgien du IVe siècle, reçut des éloges particuliers en Géorgie {cite:wikipedia-kosta-khetagurov-en}. Son recueil « La Lyre ossète », publié pour la première fois en 1899, occupe encore une place parmi les livres ossètes {cite:wikipedia-kosta-khetagurov-en}.
 
-## Exil et décès
+## Son exil et sa mort
 
-Pour ses critiques du gouvernement impérial, Khetagurov fut exilé à deux reprises, de 1891 à 1896 puis de nouveau de 1899 à 1902 ; le second exil détruisit sa santé, et il mourut peu après son retour, à Laba en 1906 {cite:wikipedia-kosta-khetagurov-en}. Il fut transporté à Vladikavkaz et enterré dans la nécropole de l'Église ossète là-bas {cite:wikipedia-kosta-khetagurov-ru}.
+Khitagorov fut exilé deux fois pour avoir critiqué le gouvernement impérial, de 1891 à 1896 puis de 1899 à 1902 ; le second exil détruisit sa santé, et il mourut peu après son retour à Lapa en 1906 {cite:wikipedia-kosta-khetagurov-en}. Il fut emmené à Vladikokaz et enterré dans le cimetière de l'église ossète là-bas {cite:wikipedia-kosta-khetagurov-ru}.
 
-## Foi
+## Religion
 
-Aucune édition ne mentionnait Khétagourovov comme un chrétien orthodoxe en autant de mots, aucune boîte d'information ne contient un champ religieux, et Wikidata ne contient aucune valeur religieuse {cite:wikipedia-kosta-khetagurov-en} {cite:wikidata-kosta-khetagurov}. L'article russe rapporte qu'il assistait aux offices de l'église ossète de Vladikavkaz, que le rite funéraire orthodoxe y était chanté pour lui en russe et en ossète, et qu'il fut enterré dans la nécropole de cette église {cite:wikipedia-kosta-khetagurov-ru}. La fréquentation de l'église, les rites funéraires et l'orthodoxie historique ossète constituent un milieu et un rite, à défaut de deux textes indépendants nommant sa propre affiliation. Son segment de foi est donc enregistré comme inconnu, signalé, les preuves étant conservées dans la note du dossier.
+Il n'existe aucune édition lisible mentionnant explicitement Khitagorov comme chrétien orthodoxe, aucune infobox contenant le champ religion, et Wikidata n'a aucune valeur pour la religion {cite:wikipedia-kosta-khetagurov-en} {cite:wikidata-kosta-khetagurov}. Des articles russes rapportent qu'il assista à la prière de l'Église ossète à Vladikavkaz, que des prières funéraires orthodoxes y furent célébrées en russe et en ossète, et qu'il fut enterré dans le cimetière de l'église {cite:wikipedia-kosta-khetagurov-ru}. La participation aux prières, aux cérémonies funéraires et à l'orthodoxie ossète historique figurent parmi les deux textes distincts mentionnant leur affiliation. Ainsi, leur religion est enregistrée comme « inconnue » avec un avertissement, et les preuves sont conservées dans les registres.
 
 ## Sources
 
-- Les entités sources définies citées ci-dessus, enregistrées dans `data/source/`.
-- Les révisions de cet article doivent être datées et doivent indiquer la source qui a modifié chaque fait.
+- Entités issues de la source définie ci-dessus, listées dans `data/source/`.
+- Cette révision de l'article doit être datée et citer la source qui a modifié chaque incident.

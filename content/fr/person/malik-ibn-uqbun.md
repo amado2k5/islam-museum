@@ -2,17 +2,17 @@
 id: person/malik-ibn-uqbun
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/malik-ibn-uqbun.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/malik-ibn-uqbun.md}
 ---
 
 ## Vue d'ensemble
-Malik ibn Uqbun, l'un des Sabiens harraniens. Al-Mas'udi le mentionne comme interprète d'un écrit syriaque à la porte de l'assemblée des Sabiens. {cite:muruj-al-dhahab p.542-543}
+Malik ibn Uqboun, l'un des Sabiens originaires de Harran. Al-Mas'udi le désignait comme le traducteur de l'écriture syriaque à la porte du complexe Sabian. {cite:muruj-al-dhahab p.542-543}
 
-## L'écriture sur la porte
-Al-Mas'udi vit sur le porte-frapper de l'assemblée des Sabiens une écriture en syriaque, une phrase de Platon : « Celui qui se connaît devient divin. » Malik ibn Uqbun et d'autres l'expliquèrent. {cite:muruj-al-dhahab p.546}
+## Écriture sur la porte
+Al-Mas'udi vit une inscription syrienne à la porte de l'Association Sabienne, où Platon disait : « Quiconque se connaît lui-même devient divin. » Malik ibn Uqboun et d'autres expliquent cela. {cite:muruj-al-dhahab p.546}
 
-## Son échange avec al-Mas'udi
-Al-Mas'udi s'adressa à lui avec une partie de ce qui lui était parvenu au sujet de leurs conditions. Il en reconnut une partie et nia une partie de ce qui avait été dit à propos des sacrifices. {cite:muruj-al-dhahab p.542-543}
+## Échange avec Almasoudi
+Al-Mas'udi lui parla de certaines choses qu'il avait apprises sur leur état. Il reconnut certaines de ces choses et nia une partie de ce qui avait été dit à propos du sacrifice. {cite:muruj-al-dhahab p.542-543}
 
-Al-Mas'udi mentionne l'assemblée de Jurjan à un endroit, et les données confondent « Jaran » avec « Jurjan » ; la source nécessite un recours.
+Al-Masoudi mentionne une réunion à Jurjan à un endroit, et les données confondent « Jarran » et « Jurjan » ; la source doit être examinée.

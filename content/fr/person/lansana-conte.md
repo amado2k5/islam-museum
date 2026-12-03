@@ -2,26 +2,26 @@
 id: person/lansana-conte
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/lansana-conte.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/lansana-conte.md}
 ---
 
-# Lansana Conté
+# Lansana Conte
 
-Lansana Conté (30 novembre 1934 – 22 décembre 2008) était un général et homme politique guinéen qui a été le deuxième président de la Guinée de 1984 jusqu'à sa mort en 2008. {cite:wikipedia-lansana-conte-en} {cite:wikidata-lansana-conte}
+Lansana Conté (30 novembre 1934 – 22 décembre 2008) était un général et homme politique guinéen, qui a été le deuxième président de la Guinée de 1984 jusqu'à sa mort en 2008. {cite:wikipedia-lansana-conte-en} {cite:wikidata-lansana-conte}
 
 ## Jeunesse et service militaire
 
-Conté est né à Moussayah Loumbaya, près de Dubréka, membre du peuple Susu ; l'article anglais note qu'il estima sa propre date de naissance sans jamais la connaître exactement. {cite:wikipedia-lansana-conte-en} {cite:wikipedia-lansana-conte-ar} Il fut scolarisé dans une école coranique locale puis à l'école primaire de Dubréka, puis dans des écoles préparatoires militaires à Bingerville et Saint-Louis. {cite:wikipedia-lansana-conte-en} Il s'engagea dans l'armée française en 1955 et servit en Algérie, puis rejoignit la nouvelle armée guinéenne lors de l'indépendance en 1958, gravissant les échelons par ses écoles d'officiers ; en 1980, il participa au pèlerinage officiel du parti au pouvoir à La Mecque en tant que chef de délégation en sa qualité gouvernementale. {cite:wikipedia-lansana-conte-en}
+Conte est né à Musaiah Lumbaya près de Dobrica, et il était issu de la tribu Suso ainsi qu'un musulman ; Les articles anglais mentionnent qu'il estimait lui-même sa date de naissance mais n'en était pas certain. {cite:wikipedia-lansana-conte-en} {cite:wikipedia-lansana-conte-ar} Il étudia à l'école coranairene locale puis à l'école élémentaire Dobrika, puis dans des écoles préparatoires militaires à Bingerville et Saint-Louis. {cite:wikipedia-lansana-conte-en} Il a rejoint l'armée française en 1955 et a servi en Algérie, puis a rejoint l'armée de Nouvelle-Guinée après l'indépendance en 1958 et a poursuivi l'école d'officier ; en 1980, il a participé au pèlerinage officiel du parti au pouvoir à La Mecque dans le cadre d'une délégation gouvernementale. {cite:wikipedia-lansana-conte-en}
 
-## Le coup d'État et le régime de 1984
+## Le coup d'État de 1984 et le gouvernement
 
-Le président Ahmed Sékou Touré mourut le 26 mars 1984 et, après un bref passage sous le Premier ministre, Conté mena le coup d'État militaire du 3 avril 1984 et fut proclamé président le 5 avril, succédant à Touré comme deuxième président de la Guinée. {cite:wikipedia-lansana-conte-en} Il dénonça les violations des droits de l'homme commises par le régime de Touré, libéra des prisonniers politiques et ferma le centre de détention du Camp Boiro. {cite:wikipedia-lansana-conte-en} Son gouvernement poursuivit la libéralisation économique et, au début des années 1990, il entama une transition vers un régime multipartite, remportant les élections présidentielles de 1993, 1998 et 2003 au milieu d'accusations de fraude de l'opposition ; son régime resta autoritaire mais plus modéré que celui de Touré. {cite:wikipedia-lansana-conte-en} Il mourut en fonction à Conakry le 22 décembre 2008. {cite:wikipedia-lansana-conte-en} {cite:wikidata-lansana-conte}
+Le président Ahmed Sekou Touré mourut le 26 mars 1984 et, après une brève période de transition sous le Premier ministre, Conté mena un coup d'État le 3 avril 1984 et fut proclamé président le 5 avril, succédant à Touré et au deuxième président de la Guinée. {cite:wikipedia-lansana-conte-en} Il condamna les violations du régime des droits de l'homme du régime de Touré, libéra des prisonniers politiques et ferma le camp Boiru. {cite:wikipedia-lansana-conte-en} Son gouvernement a évolué vers la libéralisation économique et, au début des années 1990, a commencé à basculer vers la politique multipartite, remportant les élections de 1993, 1998 et 2003 au milieu d'accusations de fraude de la part de l'opposition ; son régime est resté autoritaire, bien que plus modéré que celui du régime conservateur. {cite:wikipedia-lansana-conte-en} Il est décédé alors qu'il servait à Conakry le 22 décembre 2008. {cite:wikipedia-lansana-conte-en} {cite:wikidata-lansana-conte}
 
-## Une note au registre
+## Notes dans les notes
 
-L'article arabe indique dans un texte que Conté était de religion musulmane ; l'article anglais ne mentionne que son éducation coranique et sa participation à un pèlerinage officiel du parti à La Mecque, et le classe parmi les musulmans guinéens, tandis que Wikidata porte la valeur unique : l'islam. {cite:wikipedia-lansana-conte-ar} {cite:wikipedia-lansana-conte-en} {cite:wikidata-lansana-conte} Aucune source ne mentionne une école ou une branche pour lui, si bien que le musée indique sa foi comme inconnue et conserve l'attestation dans le fichier de données.
+L'article arabe précise explicitement que Conte est musulman ; l'article en anglais ne mentionne que ses études à l'école du Coran et sa participation aux pèlerinages officiels à La Mecque, le classant parmi les musulmans guinéens, et Wikidata n'a qu'une valeur : « l'islam ». {cite:wikipedia-lansana-conte-ar} {cite:wikipedia-lansana-conte-en} {cite:wikidata-lansana-conte} Aucune source ne mentionne la secte ou la branche, donc le musée enregistre sa religion comme « inconnue » et conserve le certificat dans un fichier de données.
 
-## Sources
+## Références
 
-- Les entités sources définies citées ci-dessus, enregistrées dans `data/source/`.
+- Les entités sources mentionnées ci-dessus sont listées dans `data/source/`.

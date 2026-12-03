@@ -2,18 +2,21 @@
 id: person/maria-al-qibtiyya
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/maria-al-qibtiyya.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/maria-al-qibtiyya.md}
 ---
 
 ## Résumé
-[[person/maria-al-qibtiyya|Maria la Coptte]], um walad du [[person/muhammad|Prophète]] {cite:ibn-hajar-isaba p. 1958}.
+[[person/maria-al-qibtiyya|Maria et Coptik]] Euh, euh, non. [[person/muhammad|Le Prophète]] {cite:ibn-hajar-isaba p.1958}.
 
-## Le cadeau
-Ibn Sa'd raconte qu'al-Muqawqis, seigneur d'Alexandrie, envoya au Prophète en l'an 7 H Maria et sa sœur Sirin mille mithqals d'or, vingt vêtements de lin, son mulet al-Duldul et son âne Ufayr — avec eux un eunuque nommé Ma'bur, frère de Maria — envoyant tout cela avec [[person/hatib-ibn-abi-baltaa|Hatib ibn Abi Balta]]'a. Hatib présenta l'islam à Maria et elle devint musulmane, tout comme sa sœur ; l'eunuque devint musulman plus tard à Médine {cite:ibn-hajar-isaba p. 1958}.
+## Prix
+Ibn Sa'd raconta qu'Al-Muqawqis, le souverain d'Alexandrie, envoya au Prophète en 7 H Marie et sa sœur Sirin, accompagnées de mille mithqal d'or, vingt vêtements doux, son âne avec une lance, et son âne Ifir, ainsi qu'un eunuque nommé Mabur, frère de Marie. Il envoya tout cela ensemble [[person/hatib-ibn-abi-baltaa|Hatib bin Abi Balta'a]]. Hatib offrit à Mary l'islam, et Marie embrassa l'islam, sa sœur embrassa l'islam, et l'eunuque embrassa alors l'islam à Médine {cite:ibn-hajar-isaba p.1958}.
 
-## À Medina
-Le Prophète l'hébergea à al-Aliya et le lieu fut appelé « la mashraba d'um Ibrahim » ; elle fut conçue par lui et donna naissance là-bas à Dhu al-Hijja de l'an 8 H {cite:ibn-hajar-isaba p. 1958}. Amra raconte d'après A'isha qu'elle était belle et aux cheveux bouclés et que le Prophète fut pris d'elle ; qu'il l'hébergea d'abord, en l'amenant, dans la maison de Haritha ibn al-Nu'man ; et qu'il resta avec elle jusqu'à ce qu'A'isha s'inquiète — il la déplaça donc à al-Aliya {cite:ibn-hajar-isaba p. 1958}. Al-Baladhuri dit que la mère de Maria était byzantine {cite:ibn-hajar-isaba p. 1958}.
+## En ville
+Le Prophète le fit descendre dans un lieu élevé, si bien que cet endroit fut nommé « Bois um Ibrahim », et il y naquit et y fut placé à Dhu al-Hijjah en l'an 8 H. {cite:ibn-hajar-isaba p.1958}. L'Umrah raconta d'Aïcha qu'elle était belle et ridée, et que le Prophète l'admirait. Il l'emmena d'abord chez Haritha ibn al-Nu'man, et il resta avec elle jusqu'à ce qu'Aïcha soit épuisée, puis il l'emmena au sommet {cite:ibn-hajar-isaba p.1958}. Al-Baladhuri a dit qu'um Maria était romaine {cite:ibn-hajar-isaba p.1958}.
 
 ## Sa mort
-Al-Waqidi raconte qu'Abu Bakr dépensa pour Maria jusqu'à sa mort, puis pour Umar, jusqu'à sa mort dans son califat ; al-Waqidi dit qu'elle mourut à Muharram de l'an 16 H — Umar rassemblait les gens pour la prendre en charge et priait pour elle à al-Baqi' {cite:ibn-hajar-isaba p. 1958}. Ibn Manda dit qu'elle mourut cinq ans après le Prophète {cite:ibn-hajar-isaba p. 1958}.
+Al-Waqidi raconta qu'Abu Bakr dépensait de l'argent pour Mariah jusqu'à sa mort, puis Umar jusqu'à la mort de Mariah sous son califat. Al-Waqidi dit : Elle mourut à Muharram en l'an 16 H, alors Umar rassembla des gens pour la voir et prier pour elle à Al-Baqi. {cite:ibn-hajar-isaba p.1958}. Ibn Mandah déclara : Il mourut cinq ans après le Prophète {cite:ibn-hajar-isaba p.1958}.
+
+## Dans l'Encyclopédie du contenu islamique
+La carte indique qu'elle était une esclave affranchie du Messager d'Allah et mère de son fils Abraham, qu'elle est morte en l'an 16 H, qu'Umar a personnellement rassemblé des gens pour assister à ses prières funéraires, et qu'elle a été enterrée à Al-Baqi. {cite:islamenc 108/10240}.

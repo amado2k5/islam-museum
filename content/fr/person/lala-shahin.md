@@ -2,8 +2,8 @@
 id: person/lala-shahin
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/lala-shahin.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/lala-shahin.md}
 ---
 ## Résumé
-Lala Şahin Pacha, commandant de Murad Ier — selon al-Sallabi, il mena la force ottomane à la Maritsa, frappant le camp de la coalition balkanique dans l'obscurité avant l'aube avec un petit groupe d'hommes et détruisant une armée de près de cent mille hommes, ouvrant la route balkanique {cite:dawlat-uthmaniyya-salabi p. 58-59}.
+Lala Şahin était un commandant ottoman sous le règne du sultan Murad Ier. Al-Sallabi mentionna qu'il mena les forces ottomanes lors de la bataille de la rivière Maritsa contre le Pacte balkanique, attaquant les camps chrétiens la nuit précédant l'aube alors que leur nombre était réduit, les anéantissant complètement, et beaucoup se noyèrent dans le fleuve. Cette victoire ouvrit la route des Balkans pour les Ottomans {cite:dawlat-uthmaniyya-salabi p. 58-59}.

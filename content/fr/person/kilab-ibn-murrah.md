@@ -2,16 +2,16 @@
 id: person/kilab-ibn-murrah
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/kilab-ibn-murrah.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/kilab-ibn-murrah.md}
 ---
 
 ## Résumé
-Père de Qusayy et Zuhra ; il mourut alors qu'il était encore bébé, si bien que sa mère Fatima bint Sa'd l'emmena au Yémen où il grandit jusqu'à son retour à La Mecque alors qu'il était jeune homme. De Zuhra ibn Kilab viennent Banu Zuhra — le clan d'Amina bint Wahb la mère du Prophète, Abd al-Rahman ibn Awf et Sa'd ibn Abi Waqqas {cite:mubarakpuri-raheeq p.48-49} {cite:ibn-hisham-sira 1/1-4} {cite:isaba}.
+père d'Al-Qusay et d'Al-Zahra ; il mourut en bas âge, si bien que sa mère Fatimah bint Sa'd l'emmena au Yémen, où il grandit et retourna à La Mecque jeune homme. De Zahra ibn Kilab naquit Banu Zuhra — le clan d'Amin bint Wahb, la mère du Prophète, Abd al-Rahman ibn Awf et Sa'd ibn Abi Waqqas. {cite:mubarakpuri-raheeq p.48-49} {cite:ibn-hisham-sira 1/1-4} {cite:isaba}.
 
-## Sa place dans la lignée
-La descendance de Kilab se divisa en deux maisons : la maison de Qusayy, qui détenait la lignée du Prophète, et celle des Omeyyades, et la maison de Zuhra, qui détenait la mère du Prophète et ses grands Compagnons {cite:isaba}.
+## Leur statut dans la lignée
+Les descendants de Kalab étaient divisés en deux maisons : Bayt al-Qusayy, qui avait la lignée du Prophète et des Omeyyades, et Bayt al-Zahra, qui comprenait la mère du Prophète et ses compagnons. {cite:isaba}.
 
-## Pour les visiteurs plus jeunes
-Kilab ibn Murra est l'un des ancêtres du Prophète dans la partie de la lignée sur laquelle les généalogistes s'accordent, d'Adnan jusqu'à Abdallah ibn Abd al-Muttalib.
+## Pour les jeunes visiteurs
+Kilab ibn Murrah est l'un des ancêtres du Prophète dans une partie reconnue par les généalogistes, d'Adnan à Abdallah ibn Abd al-Muttalib.
 

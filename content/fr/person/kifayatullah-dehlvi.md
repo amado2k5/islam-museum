@@ -2,37 +2,37 @@
 id: person/kifayatullah-dehlvi
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/kifayatullah-dehlvi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/kifayatullah-dehlvi.md}
 ---
 
-# Kifayatullah Dehlvi
+# Kifayat Allah Al-Dehlawi
 
-Kifayatullah Dehlvi (1875 – 31 décembre 1952), connu sous le nom de Mufti Kifayatullah, était un érudit islamique indien et un juriste hanafite, considéré comme le Grand Mufti de l'Inde {cite:wikipedia-kifayatullah-dehlvi-en}. Il fut le deuxième recteur de la Madrasa Aminia à Delhi, fut nommé président intérimaire de Jamiat Ulama-e-Hind lors de sa fondation en 1919, et devint son deuxième président après la mort de Mahmud Hasan Deobandi, occupant la présidence jusqu'en 1940 {cite:wikipedia-kifayatullah-dehlvi-en}.
+Kifayatullah Dehlawi (1875 – 31 décembre 1952), connu sous le nom de Mufti Kifayatullah, était un érudit islamique indien et un juriste hanafite, considéré comme le Grand Mufti de l'Inde {cite:wikipedia-kifayatullah-dehlvi-en}. Il fut le deuxième directeur de l'école Aminya à Delhi et fut nommé président par intérim de l'Association des savants indiens lors de sa création en 1919. Il devint ensuite le deuxième président après la mort de Mahmood Hassan Deobandi, et resta en fonction jusqu'en 1940 {cite:wikipedia-kifayatullah-dehlvi-en}.
 
-## Jeunesse et formation
+## Enfance et éducation
 
-Il naquit à Shahjahanpur, dans l'actuel Uttar Pradesh, en 1875, dans une famille qui y avait déménagé depuis Bhopal ; son père Inayatullah était pauvre, et le jeune Kifayatullah couvrait ses propres frais d'études en tissant et en vendant des casquettes {cite:wikipedia-kifayatullah-dehlvi-en}. La biographie en ourdou associe son année de naissance elle-même : 1292 H à 1875 {cite:wikipedia-kifayatullah-dehlvi-ur}. Il commença dans un maktab local, poursuivit à la Madrasa Azeeziya et à la Madrasa Shahi à Moradabad, puis s'inscrivit au Darul Uloom Deoband en 1895, terminant ses études en 1898 à l'âge de vingt-deux ans avec les meilleures notes à ses examens {cite:wikipedia-kifayatullah-dehlvi-en}. La biographie arabe nomme ses maîtres comme Abd al-Ali al-Miruthi, Khalil Ahmad Saharanpuri et Mahmud Hasan Deobandi {cite:wikipedia-kifayatullah-dehlvi-ar}, et la liste des enseignants de la biographie en ourdou inclut également Mahmud Hasan {cite:wikipedia-kifayatullah-dehlvi-ur}.
+Elle est née à Shah Jahanpur, aujourd'hui en Uttar Pradesh, en 1875, dans une famille qui a déménagé de Bhopal pour y s'installer ; son père, Inayatullah, était pauvre, si bien que le fils Kifayatullah a couvert ses frais d'études en tricotant et en vendant des foulards {cite:wikipedia-kifayatullah-dehlvi-en}. Biographie en ourdou relie son année de naissance : 1292 H à 1875 {cite:wikipedia-kifayatullah-dehlvi-ur}. Il a commencé dans une école locale, puis a rejoint l'école Azizia puis l'école Shahi à Moradabad. Il a rejoint Darul Uloom Deoband en 1895 et a terminé ses études en 1898 à l'âge de vingt-deux ans avec les meilleures notes {cite:wikipedia-kifayatullah-dehlvi-en}. Il mentionna les biographies arabes de ses maîtres Abdul Ali Al-Mirthi, Khalil Ahmed Al-Saharnafouri et Mahmoud Hassan Deobandi {cite:wikipedia-kifayatullah-dehlvi-ar}, et la liste des cheikhs biographies en ourdou mentionne également Mahmoud Hassan {cite:wikipedia-kifayatullah-dehlvi-ur}.
 
-## Enseignement et fatwas
+## Enseignement et publication des fatwas
 
-Après l'obtention de son diplôme, il enseigna à la Madrasa Ainul Ilm à Shahjahanpur, où il commença également à répondre aux fatwas et fonda le mensuel Al Burhan contre les croyances qadiani {cite:wikipedia-kifayatullah-dehlvi-en}. Il s'installa ensuite à Delhi comme enseignant à la Madrasa Aminia, mit en œuvre des réformes dans son programme, fonda une assemblée de débat pour les élèves, et devint avec le temps recteur {cite:wikipedia-kifayatullah-dehlvi-en} de la madrasa. Pendant environ cinquante ans, il répondit à des centaines de milliers de fatwas, précieuses pour leur concision et leurs preuves soigneusement rédigées ; les tribunaux préférèrent ses décisions dans les affaires religieuses, et ses fatwas collectées furent publiées sous le titre Kifayat al-Mufti {cite:wikipedia-kifayatullah-dehlvi-en}{cite:wikipedia-kifayatullah-dehlvi-ar}.
+Après l'obtention de son diplôme, il étudia à l'école Ain al-Ilm à Shah Jahanpur, où il commença à répondre aux fatwas et fonda le magazine mensuel « Al-Burhan » en réponse aux croyances qadiani {cite:wikipedia-kifayatullah-dehlvi-en}. Il a ensuite déménagé à Delhi comme enseignant à l'école Amniya, où il a amélioré le programme, créé un conseil de débat étudiant et en est finalement devenu le directeur {cite:wikipedia-kifayatullah-dehlvi-en}. Pendant plus de cinquante ans, il répondit à des centaines de milliers de fatwas, connues pour leur concision et leur collecte de preuves. Les tribunaux préféraient leurs décisions dans les affaires religieuses, et ses fatwas furent compilées dans le « Kifayat al-Mufti » {cite:wikipedia-kifayatullah-dehlvi-en}{cite:wikipedia-kifayatullah-dehlvi-ar}.
 
-## Jamiat Ulama-e-Hind et vie publique
+## Association des intellectuels indiens et de la vie publique
 
-Il fut nommé premier président intérimaire de la Jamiat Ulama-e-Hind lors de sa fondation en novembre 1919, et après la mort de Mahmud Hasan Deobandi, il en devint le deuxième président le 6 septembre 1921, fonction qu'il occupa jusqu'au 7 juin 1940 {cite:wikipedia-kifayatullah-dehlvi-en}. Il fut membre fondateur de la Jamia Millia Islamia, à New Delhi, siégeant au comité fondateur de la Jamia Hasan {cite:wikipedia-kifayatullah-dehlvi-en}. Il rédigea une fatwa recommandant un boycott des produits britanniques, signée par environ cinq cents érudits musulmans {cite:wikipedia-kifayatullah-dehlvi-en}.
+Il fut nommé premier président intérimaire de l'Association des intellectuels indiens lors de sa fondation en novembre 1919, et après la mort de Mahmood Hassan Deobandi, il devint le deuxième président le 6 septembre 1921 et occupa ce poste jusqu'au 7 juin 1940 {cite:wikipedia-kifayatullah-dehlvi-en}. Il fut membre fondateur de l'Université islamique Millia à New Delhi et membre fondateur du comité sous la supervision de Mahmood Hassan {cite:wikipedia-kifayatullah-dehlvi-en}. Il rédigea une fatwa appelant au boycott des produits britanniques, signée par environ cinq cents érudits musulmans. {cite:wikipedia-kifayatullah-dehlvi-en}.
 
-## La foi, comme l'attestent les sources
+## Cette école, comme en témoignent les sources
 
-Le début de l'article en anglais le décrit dans le texte comme un juriste hanafite {cite:wikipedia-kifayatullah-dehlvi-en}, le texte en ourdou fait de même {cite:wikipedia-kifayatullah-dehlvi-ur}, et la biographie arabe porte al-Hanafi dans sa lignée {cite:wikipedia-kifayatullah-dehlvi-ar}. La boîte d'information de l'article en anglais indique sa dénomination comme sunnite, sa jurisprudence comme hanafite et son credo comme maturidi {cite:wikipedia-kifayatullah-dehlvi-en} ; Wikidata enregistre sa religion uniquement comme islam {cite:wikidata-kifayatullah-dehlvi}. Le registre de données du musée précise exactement comment ces attestations se combinent, et ce qui repose uniquement sur la boîte d'information.
+L'introduction de l'article anglais le décrit comme un juriste hanafite {cite:wikipedia-kifayatullah-dehlvi-en}, et l'introduction de l'article en ourdou le décrit ainsi {cite:wikipedia-kifayatullah-dehlvi-ur}, et sa lignée est « hanafite » dans sa lignée dans la biographie arabe. {cite:wikipedia-kifayatullah-dehlvi-ar}. La boîte d'information de l'article en anglais liste sa secte sunnite, l'école de droit hanafite et son credo Maturidi {cite:wikipedia-kifayatullah-dehlvi-en}; mais Wikidata indique que sa religion est uniquement l'islam {cite:wikidata-kifayatullah-dehlvi}. Les données du journal du musée montrent avec précision comment ces certificats sont combinés et ce qui repose uniquement sur la boîte d'information.
 
-## Œuvres
+## Ses œuvres
 
-Sa publication la plus connue est Ta'limul Islam, quatre volumes de questions et réponses en langage simple pour enfants et adultes ; sa forme de fatwas Kifayat al-Mufti, et son poème arabe précoce Raudur Rayyaahin parut en 1909 {cite:wikipedia-kifayatullah-dehlvi-en}.
+Son célèbre livre est « Islamic Education », une séance de questions-réponses en quatre volumes en langage facile pour les enfants et les adultes ; parmi les fatwas qu'il a collectées figurent « Kifayat al-Mufti » et son poème arabe précoce « Rawd al-Rayahin » (Jardin des Fleurs), publié en 1909. {cite:wikipedia-kifayatullah-dehlvi-en}.
 
-Dans ses dernières années, il se retira de la vie politique ; il mourut d'une maladie hépatique le 31 décembre 1952 — date que la biographie en ourdou associe au 13 Rabi' al-thani 1372 H {cite:wikipedia-kifayatullah-dehlvi-ur} — et fut enterré à Mehrauli à Delhi près de Qutbuddin Bakhtiar Kaki, à laquelle assistèrent cent mille personnes {cite:wikipedia-kifayatullah-dehlvi-en}.
+Dans ses dernières années, il se retira de la vie politique ; il mourut d'une maladie du foie le 31 décembre 1952 — une date qui, selon la biographie en ourdou, est le 13 Rabi' al-Thani 1372 H {cite:wikipedia-kifayatullah-dehlvi-ur} — Il fut enterré à Maharawli, Delhi, près de Qutb al-Din Bakhtiar Kaki, et ses funérailles furent présentes par cent mille personnes {cite:wikipedia-kifayatullah-dehlvi-en}.
 
 ## Sources
 
-- Les entités sources définies citées ci-dessus, enregistrées dans `data/source/`.
-- Les révisions de cet article doivent être datées et doivent indiquer la source qui a modifié chaque fait.
+- Les entités de ressources définies ci-dessus sont listées dans `data/source/`.
+- Cette révision de l'article doit être datée et citer des sources qui modifient chaque fait.
