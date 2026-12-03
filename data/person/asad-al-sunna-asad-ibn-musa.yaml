@@ -1,14 +1,14 @@
 id: person/asad-al-sunna-asad-ibn-musa
 class: person
-label: { ar: "أسد السنة", en: "Asad al-Sunna", es: "Asad al-Sunna", fr: "Asad al-Sunna", ur: "اسد السنہ" }
+label: {ar: "أسد السنة", en: "Asad al-Sunna", es: "Asad al-Sunna", fr: "Asad al-Sunna", ur: "اسد السنہ"}
 names:
-  - { kind: full, lang: ar, value: "أسد بن موسى بن إبراهيم الأموي، المعروف بأسد السنة" }
+  - {kind: full, lang: ar, value: "أسد بن موسى بن إبراهيم الأموي، المعروف بأسد السنة"}
 gender: male
 roles: [scholar]
 traditions: [sunni]
 summary:
-  ar: "محدّث من أهل مصر في القرن الثاني الهجري، من رواة السنة."
-  en: "Egyptian hadith transmitter of the second century AH."
+  ar: "أسد بن موسى بن إبراهيم بن الوليد بن عبد الملك بن مروان الأموي المعروف بأسد السنة ⁦(132-212هـ)⁩، من حفاظ الحديث وله تصانيف، نزل مصر وأقام فيها؛ قال البخاري مشهور الحديث وقال النسائي ثقة {cite:al-aalam vol. 1 p. 298}."
+  en: "Asad ibn Musa ibn Ibrahim ibn al-Walid ibn Abd al-Malik ibn Marwan al-Umawi, known as Asad al-Sunna (132-212 AH), one of the hadith memorisers and an author, who settled in Egypt; al-Bukhari said he was well known in hadith and al-Nasa'i that he was reliable {cite:al-aalam vol. 1 p. 298}."
   es: "Transmisor egipcio de hadices del siglo II de la Hégira."
   fr: "Transmetteur de hadiths égyptien du IIe siècle de l'Hégire."
   ur: "دوسری صدی ہجری کا مصری حدیث نقل کرنے والا۔"
@@ -19,18 +19,16 @@ themes: [scripture-and-its-sciences]
 periods: [period/abbasid-early]
 regions: [egypt-nile]
 story_roles:
-  - { role: transmitter, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
-sources: [source/mawsuat-a3lam-ulama-adaba]
-status:
-  review: published
-  completeness: 3
+  - {role: transmitter, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba]}
+sources: [source/mawsuat-a3lam-ulama-adaba, source/al-aalam]
+status: {review: published, completeness: 3}
 provenance:
-  layer: "own-research"
-  source: "موسوعة أعلام العلماء والأدباء ⁦(أليكسو/دار الجيل 2004)⁩ ج1 ص572-573"
-  generated_by: "Devin (SWE-2 Medium)"
-  model: "SWE-2 Medium"
-  run: prose-fill-persons-batch55
-born: { edtf: "749", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Siyar A'lam al-Nubala" }
-died: { edtf: "827", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Siyar A'lam al-Nubala" }
+  layer: own-research
+  source: al-Zirikli, al-A'lam, vol. 1 p. 298; Mawsuat A'lam al-Ulama wa-al-Udaba (earlier card)
+  generated_by: Claude Code subagent (prose-gaps drafter)
+  model: claude-sonnet-5-5
+  run: prose-gaps-vast-54
+born: {edtf: '750', hijri: '0132', calendar: gregorian, precision: year, status: tradition, derived: true, note: "Al-Zirikli, al-A'lam vol. 1 p. 298: 132 AH = 750 CE; the earlier card gave 749 CE from the Siyar (the same Hijri year).", sources: [source/al-aalam]}
+died: {edtf: '827', hijri: '0212', calendar: gregorian, precision: year, status: tradition, derived: true, note: "Al-Zirikli, al-A'lam vol. 1 p. 298: 212 AH = 827 CE.", sources: [source/al-aalam]}
 relations:
-  - { type: lived_in, target: place/misr, note: "From text: Egyptian (nationality adjective); broad association, flagged for review.", sources: [source/mawsuat-a3lam-ulama-adaba], confidence: low }
+  - {type: lived_in, target: place/misr, note: "From text: Egyptian (nationality adjective); broad association, flagged for review.", sources: [source/mawsuat-a3lam-ulama-adaba], confidence: low}

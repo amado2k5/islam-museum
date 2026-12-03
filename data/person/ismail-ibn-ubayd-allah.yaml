@@ -9,8 +9,8 @@ label:
 roles: [governor]
 gender: male
 summary:
-  ar: "بطاقة أولية لإسماعيل بن عبيد الله بن أبي المهاجر، عامل بني أمية على إفريقية؛ لم تُراجع ترجمته على الصفحة بعد."
-  en: "Draft card for Ismail ibn Ubayd Allah ibn Abi al-Muhajir, the Umayyads' governor of Ifriqiya; his entry is not yet checked on the page."
+  ar: "إسماعيل بن عبيد الله بن أبي المهاجر المخزومي بالولاء، أبو عبد الحميد الدمشقي، من التابعين، استعمله عمر بن عبد العزيز على أهل إفريقية سنة 99هـ ليحكم بينهم ويفقههم في الدين، وأسلم على يديه جمع كبير من البربر؛ توفي سنة 132هـ ⁦(750م)⁩. {cite:al-aalam vol. 1 p. 319}"
+  en: "Isma'il ibn Ubayd Allah ibn Abi al-Muhajir, Abu Abd al-Hamid, a Tabi'i and client of the Banu Makhzum, was appointed by Umar ibn Abd al-Aziz over the people of Ifriqiya in 99 AH to judge among them and teach them their religion; many Berbers became Muslim at his hands. He died in 132 AH (750 CE). {cite:al-aalam vol. 1 p. 319}"
   es: "Ficha preliminar para Ismail ibn Ubayd Allah ibn Abi al-Muhajir, gobernador omeya de Ifriqiya; su entrada aún no ha sido verificada en la página."
   fr: "Fiche de convocation d'Ismail ibn Ubayd Allah ibn Abi al-Muhajir, gouverneur omeyyade d'Ifriqiya; son inscription n'est pas encore vérifiée sur la page."
   ur: "عفریقیہ کے اموی گورنر اسماعیل بن عبید اللہ ابن ابی المہاجر کے لیے ڈرافٹ کارڈ؛ اس کے اندراج کو ابھی تک صفحہ پر چیک نہیں کیا گیا ہے۔"
@@ -19,24 +19,17 @@ summary:
 wings: [people]
 regions: [maghreb]
 periods: [period/umayyad]
-died: { edtf: "0750", precision: year, status: tradition, derived: true }
+died: {edtf: "750", hijri: "0132", calendar: julian, precision: year, status: tradition, sources: [source/al-aalam, source/siyar-alam-nubala-ideas-house], note: "Al-Zirikli, al-A'lam vol. 1 p. 319: 132 AH = 750 CE; the Siyar also gives 132 AH."}
 occupations:
   - job: job/wali
     kind: primary
     status: historical
     note: "merge-map link from role 'governor', Job Browser linking wave"
     sources: [source/al-aalam]
-relations:
-  - { type: lived_in, target: place/ifriqiya, confidence: low, note: "Associated with إفريقية per the record's own summary text; relation type pending review.", sources: [source/al-aalam] }
-sources: [source/al-aalam]
+relations: [{type: lived_in, target: place/ifriqiya, sources: [source/al-aalam], note: "Appointed over the people of Ifriqiya in 99 AH by Umar ibn Abd al-Aziz (al-Zirikli vol. 1 p. 319)."}, {type: lived_in, target: place/damascus, sources: [source/siyar-alam-nubala-ideas-house], note: "Called al-Dimashqi in the Siyar, p. 1114."}]
+sources: [source/al-aalam, source/siyar-alam-nubala-ideas-house]
 external_ids:
   wikidata: Q6084894
-provenance:
-  layer: own-research
-  source: "Wikidata candidate; entry not yet read on the page in a book source"
-  generated_by: "Devin (SWE-2 Medium)"
-  model: "SWE-2 Medium"
-  run: prose-fill-persons-batch64
-status:
-  review: published
-  completeness: 3
+provenance: {layer: own-research, source: "al-Zirikli, al-A'lam, vol. 1 p. 319; al-Dhahabi, Siyar A'lam al-Nubala' (Ideas House ed.) p. 1114", generated_by: "Claude Code subagent (prose-gaps drafter)", model: claude-sonnet-5-5, run: prose-gaps-vast-56}
+status: {review: published, completeness: 3}
+names: [{kind: full, lang: ar, value: "إسماعيل بن عبيد الله بن أبي المهاجر المخزومي"}, {kind: kunya, lang: ar, value: "أبو عبد الحميد"}]

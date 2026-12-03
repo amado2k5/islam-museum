@@ -3,10 +3,10 @@ class: person
 label: { ar: "الملك المظفر غازي بن العادل", en: "al-Malik al-Muzaffar Ghazi b. al-Adil", es: "al-Malik al-Muzaffar Ghazi b. al-Adil", fr: "al-Malik al-Muzaffar Ghazi b. al-Adil", ur: "الملک المظفر غازی بی۔ العدل" }
 names:
   - { value: "الملك المظفر شهاب الدين غازي بن الملك العادل", kind: full }
-died: { edtf: "1247", hijri: "0645", calendar: julian, precision: year, status: tradition, derived: true, note: "حج من بغداد ثم توفي في هذه السنة وتملك بعده ابنه الملك الكامل ناصر الدين {cite:shadharat-dhahab p. 241}." }
+died: { edtf: "1247", hijri: "0645", calendar: julian, precision: year, status: tradition, derived: true, note: "Ibn al-Imad lists him among the deaths of 645 AH (vol. 7 p. 402); he performed the pilgrimage from Baghdad and died in that year. The Julian year is derived.", sources: [source/shadharat-dhahab] }
 summary:
-  ar: "ابن الملك العادل؛ كان فارساً شجاعاً وشهماً مهيباً وملكاً جواداً، وكان صاحب ميافارقين وخلاط وحصن منصور وغير ذلك؛ حج من بغداد ثم توفي في هذه السنة وتملك بعده ابنه الشهيد الملك الكامل ناصر الدين {cite:shadharat-dhahab p. 241}."
-  en: "Al-Adil's son (d. 645) — the bold, awe-inspiring lord of Mayyafariqin, Khilat and Hisn Mansur, who performed the hajj out of Baghdad; succeeded by his son the martyred al-Kamil Nasir al-Din {cite:shadharat-dhahab p. 241}."
+  ar: "ابن الملك العادل؛ كان فارساً شجاعاً وشهماً مهيباً وملكاً جواداً، وكان صاحب ميافارقين وخلاط وحصن منصور وغير ذلك؛ حجّ من بغداد ثم توفي في وفيات سنة 645هـ، وتولى الملك بعده ابنه الشهيد الملك الكامل ناصر الدين. {cite:shadharat-dhahab vol. 7 p. 402}"
+  en: "Son of al-Adil; a brave horseman, spirited, awe-inspiring and generous, lord of Mayyafariqin, Khilat and Hisn Mansur among other places; he made the pilgrimage from Baghdad and died in 645 AH, and his son al-Malik al-Kamil Nasir al-Din ruled after him. {cite:shadharat-dhahab vol. 7 p. 402}"
   es: "El hijo de Al-Adil (m. 645), el audaz e imponente señor de Mayyafariqin, Khilat e Hisn Mansur, que realizó el Hajj desde Bagdad; sucedido por su hijo, el mártir al-Kamil Nasir al-Din {cite:shadharat-dhahab p. 241}."
   fr: "Le fils d'Al-Adil (mort en 645) — le seigneur audacieux et impressionnant de Mayyafariqin, Khilat et Hisn Mansur, qui a accompli le hajj hors de Bagdad; remplacé par son fils le martyr al-Kamil Nasir al-Din {cite:shadharat-dhahab p. 241}."
   ur: "العادل کا بیٹا ⁦(وفات 645)⁩ - مایافارکین، خلعت اور حسن منصور کا دلیر، خوفناک رب، جس نے بغداد سے حج کیا؛ ان کے بعد ان کے بیٹے شہید الکامل ناصر الدین نے وفات پائی۔ 241}۔"
@@ -29,7 +29,7 @@ status:
   completeness: 3
 provenance:
   layer: own-research
-  source: "شذرات الذهب — ابن العماد ⁦(ج5، سنة 645)⁩، قراءة آبل فيجن"
-  generated_by: "Devin (SWE-2 Medium)"
-  model: "SWE-2 Medium"
-  run: prose-fill-persons-batch70
+  source: "Ibn al-Imad, Shadharat al-Dhahab, vol. 7 p. 402"
+  generated_by: "Claude Code subagent (prose-gaps drafter)"
+  model: claude-sonnet-5-5
+  run: prose-gaps-vast-55

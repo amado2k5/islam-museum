@@ -1,10 +1,10 @@
 id: person/sallam-al-khasir
 class: person
-label: { ar: "سلم الخاسر", en: "Sallam al-Khasir", es: "Sallam al-Khasir", fr: "Sallam al-Khasir", ur: "السلام علیکم" }
+label: {ar: "سلم الخاسر", en: "Sallam al-Khasir", es: "Sallam al-Khasir", fr: "Sallam al-Khasir", ur: "السلام علیکم"}
 aliases: [person/salm-al-khasir]
 summary:
-  ar: "شاعر رثى البرامكة بقوله خوت أنجم الجدوى وشلت يد الندى وغاضت بحار الجود بعد البرامك {cite:muruj-al-dhahab p. 367}. وعدّه ابن النديم في الشعراء الذين يظهرون الإسلام ويبطنون الزندقة {cite:fihrist-ibn-al-nadim p. 473}."
-  en: "The poet of 'the seas of bounty ebbed after the Barmakids' {cite:muruj-al-dhahab p. 367}. وعدّه ابن النديم في الشعراء الذين يظهرون الإسلام ويبطنون الزندقة {cite:fihrist-ibn-al-nadim p. 473}."
+  ar: "سلم بن عمرو بن حماد المعروف بسلم الخاسر، شاعر من أهل البصرة من الموالي، سكن بغداد، له مدائح في المهدي والرشيد وأخبار مع بشار وأبي العتاهية وشعره رقيق رصين؛ توفي سنة 186هـ ⁦(802م)⁩ {cite:al-aalam vol. 3 pp. 110-111} {cite:muruj-al-dhahab p. 367}."
+  en: "Salm ibn Amr ibn Hammad, known as Salm al-Khasir, a poet of Basra and a mawla who settled in Baghdad, with eulogies of al-Mahdi and al-Rashid and reports with Bashshar and Abu al-Atahiya, his verse delicate and sound; he died in 186 AH (802 CE) {cite:al-aalam vol. 3 pp. 110-111} {cite:muruj-al-dhahab p. 367}."
   es: "El poeta de «los mares de abundancia retrocedieron tras los Barmakids» {cite:muruj-al-dhahab p. 367}. Ibn al-Nadim lo incluyó entre los poetas que exteriormente profesan el Islam pero interiormente albergan herejía {cite:fihrist-ibn-al-nadim p. 473}."
   fr: "Le poète de « la mer de l'abondance s'est retirée après les Barmakids » {cite:muruj-al-dhahab p. 367}. Ibn al-Nadim l'a inclus parmi les poètes qui professent extérieurement l'islam mais qui abritent intérieurement l'hérésie {cite:fihrist-ibn-al-nadim p. 473}."
   ur: "'برمکوں کے بعد فضل کے سمندر ابل پڑے' کا شاعر 367}۔ ان اشعار میں ابن الندیم کا وعدہ جو اسلام کا اظہار کرتے ہیں اور بدعت پر مشتمل ہیں 473}۔"
@@ -14,14 +14,14 @@ gender: male
 wings: [people]
 provenance:
   layer: own-research
-  source: "مروج الذهب للمسعودي ⁦(ط الدار الإفريقية/دار التحرير)⁩ ج2 ص 367"
-  generated_by: "Devin (SWE-2 Medium)"
-  model: "SWE-2 Medium"
-  run: prose-fill-persons-batch44
-sources: [source/muruj-al-dhahab, source/fihrist-ibn-al-nadim]
-status:
-  review: published
-  completeness: 3
-died: { edtf: "803", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Kitab al-Aghani" }
+  source: al-Zirikli, al-A'lam, vol. 3 pp. 110-111; al-Mas'udi, Muruj al-Dhahab p. 367; Ibn al-Nadim, al-Fihrist p. 473 (earlier card)
+  generated_by: Claude Code subagent (prose-gaps drafter)
+  model: claude-sonnet-5-5
+  run: prose-gaps-vast-54
+sources: [source/muruj-al-dhahab, source/fihrist-ibn-al-nadim, source/al-aalam]
+status: {review: published, completeness: 3}
+died: {edtf: '802', hijri: '0186', calendar: gregorian, precision: year, status: tradition, derived: true, note: "Al-Zirikli, al-A'lam vol. 3 p. 110: 186 AH = 802 CE; the earlier card gave 803 CE from Kitab al-Aghani.", sources: [source/al-aalam]}
 relations:
-  - { type: lived_in, target: place/basra, confidence: low, note: "Poet of the Basran milieu (al-Fihrist, Muruj al-dhahab).", sources: [source/muruj-al-dhahab, source/fihrist-ibn-al-nadim] }
+  - {type: lived_in, target: place/basra, note: "Poet from Basra, a mawla (al-Zirikli vol. 3 p. 110).", sources: [source/muruj-al-dhahab, source/fihrist-ibn-al-nadim, source/al-aalam]}
+  - {type: lived_in, target: place/baghdad, note: Settled in Baghdad (al-Zirikli vol. 3 pp. 110-111)., sources: [source/al-aalam]}
+roles: [poet]

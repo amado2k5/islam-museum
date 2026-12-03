@@ -1,13 +1,13 @@
 id: person/husam-al-din-al-hadhabani
 class: person
-label: { ar: "حسام الدين الهذباني", en: "Husam al-Din al-Hadhabani", es: "Husam al-Din al-Hadhabani", fr: "Husam al-Din al-Hadhabani", ur: "حسام الدین الحذابانی" }
+label: {ar: "حسام الدين الهذباني", en: "Husam al-Din al-Hadhabani", es: "Husam al-Din al-Hadhabani", fr: "Husam al-Din al-Hadhabani", ur: "حسام الدین الحذابانی"}
 names:
-  - { value: "حسام الدين الهذباني أبو علي محمد بن علي الكردي", kind: full }
-born: { edtf: "1196", hijri: "0592", calendar: julian, precision: year, status: tradition, derived: true, note: "ولد بحلب سنة اثنتين وتسعين وخمسمائة {cite:shadharat-dhahab p. 304}." }
-died: { edtf: "1260~", hijri: "0658", calendar: julian, precision: year, status: tradition, derived: true, note: "أصابه في آخر عمره صرع وتزايد به حتى مات سنة ثمان وخمسين وستمائة {cite:shadharat-dhahab p. 304}." }
+  - {value: "حسام الدين الهذباني أبو علي محمد بن علي الكردي", kind: full}
+born: {edtf: "1196", hijri: "0592", calendar: julian, precision: year, status: tradition, derived: true, sources: [source/shadharat-dhahab], note: "Born at Aleppo in 592 AH (Ibn al-Imad, Shadharat vol. 7 p. 512); the Julian year is derived from the Hijri year."}
+died: {edtf: "1260~", hijri: "0658", calendar: julian, precision: year, status: tradition, derived: true, sources: [source/shadharat-dhahab], note: "Listed among the deaths of 658 AH (Ibn al-Imad, Shadharat vol. 7 p. 512); the Julian year is derived."}
 summary:
-  ar: "أبو علي محمد بن علي الكردي، من كبار الدولة وأجلانها؛ كان له اختصاص زائد بالملك الصالح نجم الدين وناب في سلطنة دمشق له ثم في سلطنة مصر وحج سنة تسع وأربعين ثم أصابه في آخر عمره صرع وتزايد به حتى مات؛ ولد بحلب سنة اثنتين وتسعين وخمسمائة وله شعر جيد {cite:shadharat-dhahab p. 304}."
-  en: "The Kurdish amir (b. Aleppo 592) — al-Salih Ayyub's intimate, his na'ib over Damascus then Egypt's sultanate; epilepsy crept on him till it killed him; he left good verse {cite:shadharat-dhahab p. 304}."
+  ar: "أبو علي محمد بن علي الكردي، من كبار الدولة وأجلائها، كان له اختصاص زائد بالملك الصالح نجم الدين وناب عنه في سلطنة دمشق ثم في سلطنة مصر، وحج سنة 649هـ، وأصابه في آخر عمره صرع حتى مات؛ وُلد بحلب سنة 592هـ وتوفي سنة 658هـ، وله شعر جيد. {cite:shadharat-dhahab vol. 7 p. 512}"
+  en: "Abu Ali Muhammad ibn Ali al-Kurdi, a great and distinguished man of the state, close to al-Malik al-Salih Najm al-Din and his deputy for the sultanate of Damascus and then of Egypt. He made the pilgrimage in 649 AH, suffered epilepsy in his last years, was born in Aleppo in 592 AH, died in 658 AH, and wrote good poetry. {cite:shadharat-dhahab vol. 7 p. 512}"
   es: "El emir kurdo (n. Alepo 592) — íntimo de al-Salih Ayyub, su na'ib sobre Damasco y luego sobre el sultanato de Egipto; la epilepsia lo aquejó hasta matarlo; dejó buenos versos {cite:shadharat-dhahab p. 304}."
   fr: "L'émir kurde (né à Alep en 592) — intime d'al-Salih Ayyub, son na'ib sur Damas puis le sultanat d'Égypte; l'épilepsie l'a atteint jusqu'à ce qu'il le tue; il a laissé de bons vers {cite:shadharat-dhahab p. 304}."
   ur: "کرد امیر ⁦(پیدائش حلب 592)⁩ - الصالح ایوب کا قریبی، دمشق پر اس کا نائب پھر مصر کی سلطنت؛ مرگی اس پر پڑی یہاں تک کہ اس کی موت ہوگئی۔ انہوں نے اچھی آیت چھوڑ دی 304}۔"
@@ -33,14 +33,7 @@ occupations:
     note: "merge-map link from role 'poet', Job Browser linking wave 31"
     sources: [source/shadharat-dhahab]
 relations:
-  - { type: born_in, target: place/aleppo, sources: [source/shadharat-dhahab] }
+  - {type: born_in, target: place/aleppo, sources: [source/shadharat-dhahab]}
 sources: [source/shadharat-dhahab]
-status:
-  review: published
-  completeness: 3
-provenance:
-  layer: own-research
-  source: "شذرات الذهب — ابن العماد ⁦(ج5، سنة 658)⁩، قراءة آبل فيجن"
-  generated_by: "Devin (SWE-2 Medium)"
-  model: "SWE-2 Medium"
-  run: prose-fill-persons-batch103
+status: {review: published, completeness: 3}
+provenance: {layer: own-research, source: "Ibn al-Imad, Shadharat al-Dhahab, vol. 7 p. 512 (year 658 AH)", generated_by: "Claude Code subagent (prose-gaps drafter)", model: claude-sonnet-5-5, run: prose-gaps-vast-56}

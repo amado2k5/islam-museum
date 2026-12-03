@@ -1,16 +1,16 @@
 id: person/al-tattai-muhammad-ibn-ibrahim
 class: person
-label: { ar: "التتائي محمد بن إبراهيم", en: "Al-Tattai, Muhammad ibn Ibrahim", fr: "Al-Tattai, Muhammad ibn Ibrahim", es: "Al-Tattai, Muhammad ibn Ibrahim", ur: "الطائی، محمد بن ابراہیم" }
+label: {ar: "التتائي محمد بن إبراهيم", en: "Al-Tattai, Muhammad ibn Ibrahim", fr: "Al-Tattai, Muhammad ibn Ibrahim", es: "Al-Tattai, Muhammad ibn Ibrahim", ur: "الطائی، محمد بن ابراہیم"}
 names:
-  - { kind: full, lang: ar, value: "محمد بن إبراهيم بن خليل التتائي المالكي" }
+  - {kind: full, lang: ar, value: "محمد بن إبراهيم بن خليل التتائي المالكي"}
 gender: male
 roles: [jurist, scholar]
 traditions: [sunni]
-born: { edtf: "1451", hijri: "0855", calendar: julian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
-died: { edtf: "1535", hijri: "0942", calendar: julian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
+born: {edtf: "1451", hijri: "0855", calendar: julian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba], note: "Mawsuat A'lam al-Ulama wa-al-Udaba p. 391; al-Zirikli gives no birth date."}
+died: {edtf: "1535", hijri: "0942", calendar: julian, precision: year, status: tradition, sources: [source/al-aalam, source/mawsuat-a3lam-ulama-adaba], note: "Al-Zirikli, al-A'lam vol. 5 p. 302: 942 AH = 1535 CE; the Mawsuat p. 391 agrees."}
 summary:
-  ar: "فقيه مالكي، صاحب «تنوير المقالة» في الفقه المالكي."
-  en: "A Maliki jurist, author of Tanwir al-Maqala on Maliki law."
+  ar: "محمد بن إبراهيم بن خليل التتائي، فقيه من علماء المالكية، نسبته إلى «تتا» من قرى المنوفية بمصر، نعته الغزي بقاضي القضاة بالديار المصرية، من كتبه «فتح الجليل» شرح مختصر خليل و«جواهر الدرر» و«تنوير المقالة»؛ توفي سنة 942هـ ⁦(1535م)⁩. {cite:al-aalam vol. 5 pp. 302-303}"
+  en: "Muhammad ibn Ibrahim ibn Khalil al-Tattai, a Maliki jurist whose nisba is from Tatta, a village of al-Minufiyya in Egypt, styled chief judge in the Egyptian lands by al-Ghazzi; his books include Fath al-Jalil, a long commentary on Khalil's Mukhtasar, Jawahir al-Durar and Tanwir al-Maqala. He died in 942 AH (1535 CE). {cite:al-aalam vol. 5 pp. 302-303}"
   fr: "Juriste malikite, auteur de Tanwir al-Maqala sur la loi malikite."
   es: "Jurista Maliki, autor de Tanwir al-Maqala sobre la ley Maliki."
   ur: "ایک مالکی فقیہ، مالکی قانون پر تنویر المکلا کے مصنف۔"
@@ -19,24 +19,17 @@ summary:
 wings: [people]
 themes: [development-of-law-theology-institutions]
 periods: [period/gunpowder-empires]
-regions: [maghreb]
+regions: [egypt-nile]
 story_roles:
-  - { role: jurist, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
-sources: [source/mawsuat-a3lam-ulama-adaba]
-status:
-  review: published
-  completeness: 3
-provenance:
-  layer: "own-research"
-  source: "موسوعة أعلام العلماء والأدباء ⁦(أليكسو/دار الجيل 2004)⁩ ج4 ص391"
-  generated_by: "Devin (SWE-2 Medium)"
-  model: "SWE-2 Medium"
-  run: prose-fill-persons-batch54
+  - {role: jurist, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba]}
+sources: [source/mawsuat-a3lam-ulama-adaba, source/al-aalam]
+status: {review: published, completeness: 3}
+provenance: {layer: own-research, source: "al-Zirikli, al-A'lam, vol. 5 pp. 302-303; Mawsuat A'lam al-Ulama wa-al-Udaba p. 391", generated_by: "Claude Code subagent (prose-gaps drafter)", model: claude-sonnet-5-5, run: prose-gaps-vast-56}
 occupations:
   - job: job/faqih
     kind: secondary
     status: historical
     note: "bootstrap from roles, 1 Nov 2026 merge map; dates, places and kind to be read in the Phase 3 sweep"
     sources: [source/mawsuat-a3lam-ulama-adaba]
-relations:
-  - { type: lived_in, target: place/maghreb, note: "Only the record-level region (maghreb) is attested; broad-region edge flagged for review.", sources: [source/mawsuat-a3lam-ulama-adaba], confidence: low }
+relations: [{type: lived_in, target: place/misr, sources: [source/al-aalam], note: "Nisba from Tatta in al-Minufiyya, Egypt, and styled chief judge in the Egyptian lands (al-Zirikli vol. 5 p. 302). The earlier card placed him in the Maghreb without a source."}]
+faith: [{value: sunni-maliki, basis: tradition}]

@@ -1,14 +1,15 @@
 id: person/shams-al-din-al-kalabadhi
 class: person
-label: { ar: "شمس الدين الكلاباذي الفرضي", en: "Shams al-Din al-Kalabadhi", es: "Shams al-Din al-Kalabadhi", fr: "Shams al-Din al-Kalabadhi", ur: "شمس الدین الکلابدھی" }
+label: {ar: "شمس الدين الكلاباذي الفرضي", en: "Shams al-Din al-Kalabadhi", es: "Shams al-Din al-Kalabadhi", fr: "Shams al-Din al-Kalabadhi", ur: "شمس الدین الکلابدھی"}
 names:
-  - { value: "الفرضي الإمام الحافظ شمس الدين أبو العلاء محمود بن أبي بكر بن أبي العلاء البخاري الكلاباذي الحنفي الصوفي", kind: full }
-born: { edtf: "1247~", hijri: "0644~", calendar: julian, precision: year, status: tradition, derived: true, note: "توفي وله ست وخمسون سنة {cite:shadharat-dhahab p. 798}." }
-died: { edtf: "1300~", hijri: "0700", calendar: julian, precision: year, status: tradition, derived: true, note: "نزل بماردين أشهراً فأدركه أجله بها وله ست وخمسون سنة {cite:shadharat-dhahab p. 798}." }
+  - {value: "الفرضي الإمام الحافظ شمس الدين أبو العلاء محمود بن أبي بكر بن أبي العلاء البخاري الكلاباذي الحنفي الصوفي", kind: full}
+born: {edtf: "1247~", hijri: "0644~", calendar: julian, precision: year, status: tradition, derived: true, sources: [source/shadharat-dhahab], note: "Derived from the age of fifty-six at death in 700 AH (Ibn al-Imad vol. 7 p. 798)."}
+died: {edtf: "1300~", hijri: "0700", calendar: julian, precision: year, status: tradition, derived: true, sources: [source/shadharat-dhahab], note: "Listed among the deaths of 700 AH; he died at Mardin aged fifty-six (Ibn al-Imad vol. 7 p. 798). The Julian year is derived."}
 summary:
-  ar: "الإمام الحافظ الفرضي البخاري الحنفي الصوفي؛ كان إماماً في الفرائض مصنفاً فيها، وسمع الكثير بخراسان والعراق والشام ومصر، وكتب بخطه الأنيق المتقن الكثير وأوقف أجزاءه، وراح مع التتار من خوف الغلاء فنزل بماردين أشهراً فأدركه أجله بها؛ قال الذهبي: كان صالحاً ديناً سنياً {cite:shadharat-dhahab p. 798}."
+  ar: "شمس الدين أبو العلاء محمود بن أبي بكر ابن أبي العلاء البخاري الكلاباذي الحنفي الصوفي الحافظ الفرضي، كان إماماً في الفرائض مصنفاً فيها، وسمع الكثير بخراسان والعراق والشام ومصر، وتوفي بماردين سنة 700هـ وله ست وخمسون سنة؛ قال الذهبي: كان صالحاً ديناً سنياً. {cite:shadharat-dhahab vol. 7 p. 798}"
   tr: "İmam, ezberci, el-Ferdi, el-Buhari, Hanefi, Sufi; miras imamı ve bu işte bir imamdı. Horasan, Irak, Levant ve Mısır'dan çok şey duydu. Zarif ve kesin el yazısıyla yazdı ve birçok bölüm tamamladı. Yüksek fiyatlardan korktuğu için Tatarlarla seyahat etti, aylarca Mardin'de kaldı ve orada kaderini yaşadı; el-Dhahabi şöyle dedi: O doğru, dindar ve Sünniydi {cite:shadharat-dhahab p. 798}."
   id: "Imam, pengapal, al-Fardi, al-Bukhari, Hanafi, Sufi; ia adalah imam warisan dan karya di dalamnya. Ia banyak mendengar dari Khorasan, Irak, Levant, dan Mesir. Ia menulis dengan tulisan tangan yang elegan dan tepat serta menyelesaikan banyak bagian. Ia bepergian bersama Tatar karena takut akan harga tinggi, tinggal di Mardin selama berbulan-bulan, dan menemui nasibnya di sana; al-Dhahabi berkata: Ia benar, taat, dan Sunni {cite:shadharat-dhahab p. 798}."
+  en: Shams al-Din Abu al-Ala Mahmud ibn Abi Bakr ibn Abi al-Ala al-Bukhari al-Kalabadhi, a Hanafi Sufi and hafiz, imam in the law of inheritance and author on it; he heard hadith in Khurasan, Iraq, Syria and Egypt and died at Mardin in 700 AH aged fifty-six. Al-Dhahabi called him pious, religious and a Sunni. {cite:shadharat-dhahab vol. 7 p. 798}
 gender: male
 roles: [scholar, jurist, mystic]
 wings: [people]
@@ -18,20 +19,12 @@ faith:
   - value: sunni-hanafi
     basis: tradition
 sources: [source/shadharat-dhahab]
-status:
-  review: published
-  completeness: 3
-provenance:
-  layer: own-research
-  source: "شذرات الذهب — ابن العماد ⁦(ج7، سنة 700)⁩، قراءة آبل فيجن"
-  generated_by: "Devin (SWE-2 Medium)"
-  model: "SWE-2 Medium"
-  run: prose-fill-persons-batch88
+status: {review: published, completeness: 3}
+provenance: {layer: own-research, source: "Ibn al-Imad, Shadharat al-Dhahab, vol. 7 p. 798 (year 700 AH)", generated_by: "Claude Code subagent (prose-gaps drafter)", model: claude-sonnet-5-5, run: prose-gaps-vast-56}
 occupations:
   - job: job/faqih
     kind: secondary
     status: historical
     note: "bootstrap from roles, 1 Nov 2026 merge map; dates, places and kind to be read in the Phase 3 sweep"
     sources: [source/shadharat-dhahab]
-relations:
-  - { type: lived_in, target: place/bukhara, confidence: low, note: "Association inferred from the nisba 'البخاري'; specific birthplace or residence is not individually documented.", sources: [source/shadharat-dhahab] }
+relations: [{type: lived_in, target: place/bukhara, confidence: low, note: "Association inferred from the nisba al-Bukhari; no residence is stated.", sources: [source/shadharat-dhahab]}, {type: died_in, target: place/mardin, sources: [source/shadharat-dhahab]}]

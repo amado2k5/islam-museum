@@ -3,9 +3,10 @@ class: person
 label: { ar: "ابن القلانسي" }
 names:
   - { value: "العميد أبو يعلى حمزة بن أرشد بن القلانسي التميمي الدمشقي", kind: full }
+  - { kind: alternate, lang: ar, value: "حمزة بن أسد بن علي بن محمد التميمي، أبو يعلى" }
 summary:
-  ar: "العميد بن القلانسي أبو يعلى حمزة بن أرشد التميمي الدمشقي الكاتب صاحب تاريخ دمشق الذي انتهى به إلى سنة خمس وخمسين وخمسمائة؛ حدث عن سهل بن بشر الإسفرائيني وولي رئاسة البلد مرتين وكان يسعى أيضاً المسلك؛ توفي في ربيع الأول سنة خمس وخمسين وخمسمائة عن بضع وثمانين سنة {cite:shadharat-dhahab p. 654}."
-  en: "Al-Umayd Ibn al-Qalanisi Abu Ya'la Hamza ibn Arshad al-Tamimi of Damascus, chancery man and author of the Tarikh Dimashq which he carried down to the year 555; he transmitted from Sahl ibn Bishr al-Isfarayini, twice held the city's headship, and died in Rabi' I 555 at eighty-odd {cite:shadharat-dhahab p. 654}."
+  ar: "أبو يعلى حمزة بن أسد بن علي بن محمد التميمي الدمشقي، المعروف بابن القلانسي والعميد، مؤرخ ثقة وكاتب أديب، تولى رئاسة كتّاب دمشق مرتين، وصاحب «تاريخ دمشق» وذيله، وحدّث عن سهل بن بشر الإسفراييني؛ 464 - 555هـ عند الزركلي، وتوفي في ربيع الأول سنة 555هـ. {cite:al-aalam vol. 2 p. 276} {cite:shadharat-dhahab vol. 6 p. 290} {cite:shadharat-dhahab vol. 6 p. 291}"
+  en: "Abu Ya'la Hamza ibn Asad ibn Ali ibn Muhammad al-Tamimi al-Dimashqi, known as Ibn al-Qalanisi and al-Amid, a reliable historian and man of letters who twice headed the scribes of Damascus and wrote the Tarikh Dimashq and its continuation; he narrated from Sahl ibn Bishr al-Isfara'ini; 464-555 AH in al-Zirikli, died in Rabi' I 555 AH. {cite:al-aalam vol. 2 p. 276} {cite:shadharat-dhahab vol. 6 p. 290} {cite:shadharat-dhahab vol. 6 p. 291}"
   es: "Al-Umayd Ibn al-Qalanisi Abu Ya'la Hamza ibn Arshad al-Tamimi de Damasco, canciller y autor del Tarikh Dimashq que llevó hasta el año 555; transmitió de Sahl ibn Bishr al-Isfarayini, ocupó dos veces la jefatura de la ciudad y murió en Rabi' I 555 a los ochenta y tantos años {cite:shadharat-dhahab p. 654}."
   fr: "Al-Umayd Ibn al-Qalanisi Abu Ya'la Hamza ibn Arshad al-Tamimi de Damas, chancelier et auteur du Tarikh Dimashq qu'il a transmis jusqu'en 555; il a transmis de Sahl ibn Bishr al-Isfarayini, a occupé deux fois la direction de la ville et est mort en Rabi' I 555 à l'âge de quatre-vingts ans environ {cite:shadharat-dhahab p. 654}."
   ur: "العمید ابن القلانی ابو یلا حمزہ ابن ارشد التمیمی دمشق، مرجع تقلید اور تاریخ دمشق کا مصنف جسے اس نے 555ء تک پہنچایا۔ اس نے سہل بن بشر الاصفرینی سے نقل کیا، دو مرتبہ شہر کی سربراہی پر فائز رہے، اور ربیع الثانی 555ء میں اسی سال وفات پائی۔ 654}۔"
@@ -17,20 +18,25 @@ roles: [historian, writer]
 periods: [period/buyid-seljuk-fatimid-era]
 regions: [levant-iraq]
 died:
-  edtf: "1160-02~"
+  edtf: "1160-03~"
   hijri: "0555-03"
   calendar: julian
   precision: month
   status: tradition
   derived: true
-  note: "توفي في ربيع الأول سنة خمس وخمسين وخمسمائة عن بضع وثمانين سنة {cite:shadharat-dhahab p. 654}؛ التحويل مشتق."
+  note: "Ibn al-Imad (vol. 6 pp. 290-291): died in Rabi' I 555 AH at over eighty; al-Zirikli (vol. 2 p. 276): 464-555 AH = 1072-1160 CE, died in Damascus. The Julian month is derived."
+  sources: [source/shadharat-dhahab, source/al-aalam]
 relations:
   - { type: died_in, target: place/damascus, sources: [source/shadharat-dhahab] }
 provenance:
   layer: own-research
-  source: "شذرات الذهب لابن العماد — الجزء الرابع، ممسوح مكتبة الحصاد (AAlexandrina-223861)، قراءة آبل فيجن"
-  generated_by: "Devin (SWE-2 High) from Apple Vision OCR"
-  run: lib-shadharat-batch-117
+  source: "al-Zirikli, al-A'lam, vol. 2 p. 276; Ibn al-Imad, Shadharat al-Dhahab, vol. 6 pp. 290-291"
+  generated_by: "Claude Code subagent (prose-gaps drafter)"
+  model: claude-sonnet-5-5
+  run: prose-gaps-vast-55
 external_ids: { openiti: "0555IbnQalanisi" }
-sources: [source/shadharat-dhahab, source/openiti-corpus]
-status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 High)" }
+sources: [source/shadharat-dhahab, source/al-aalam, source/openiti-corpus]
+status:
+  review: published
+  completeness: 3
+born: { edtf: "1072", hijri: "0464", calendar: julian, precision: year, status: tradition, note: "Al-Zirikli, al-A'lam vol. 2 p. 276: 464 AH = 1072 CE; Ibn al-Imad's 'over eighty' at death in 555 AH would imply a later birth.", sources: [source/al-aalam] }

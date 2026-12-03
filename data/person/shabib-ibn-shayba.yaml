@@ -1,9 +1,9 @@
 id: person/shabib-ibn-shayba
 class: person
-label: { ar: "شبيب بن شيبة", en: "Shabib ibn Shayba", es: "Shabib ibn Shayba", fr: "Shabib ibn Shayba", ur: "شبیب بن شیبہ" }
+label: {ar: "شبيب بن شيبة", en: "Shabib ibn Shayba", es: "Shabib ibn Shayba", fr: "Shabib ibn Shayba", ur: "شبیب بن شیبہ"}
 summary:
-  ar: "أبو معمر شبيب بن شيبة الخطيب المنقري البصري؛ حدث عن الحسن ومعاوية بن قرة وعطاء بن أبي رباح وروى عنه عيسى بن يونس وأبو بدر شجاع بن الوليد؛ كان له لسان وفصاحة؛ قدم بغداد في أيام المنصور فاتصل به وبالمهدي من بعده وكان كريماً عليهما أثيراً عندهما؛ وكانت بينه وبين خالد بن صفوان منافسة في الخطابة {cite:wafayat-ayan}."
-  en: "Abu Ma'mar Shabib b. Shayba of Basra — celebrated preacher and orator with famous eloquence; attached to al-Mansur and al-Mahdi at Baghdad; rival of the orator Khalid b. Safwan {cite:wafayat-ayan}."
+  ar: "أبو معمر شبيب بن شيبة بن عبد الله التميمي المنقري الأهتمي البصري، يقال له الخطيب لفصاحته، أديب الملوك وجليس الفقراء، حدّث عن الحسن ومعاوية بن قرة وعطاء بن أبي رباح، وقدم بغداد في أيام المنصور فاتصل به وبالمهدي؛ توفي نحو سنة 170هـ ⁦(نحو 786م)⁩. {cite:al-aalam vol. 3 p. 156} {cite:wafayat-ayan vol. 2 p. 458}"
+  en: "Abu Ma'mar Shabib ibn Shayba ibn Abd Allah al-Tamimi al-Minqari al-Ahtami of Basra, called al-Khatib for his eloquence, companion of kings and of the poor; he narrated from al-Hasan, Mu'awiya ibn Qurra and Ata ibn Abi Rabah and came to Baghdad in al-Mansur's days, attaching himself to him and to al-Mahdi. He died about 170 AH (about 786 CE). {cite:al-aalam vol. 3 p. 156} {cite:wafayat-ayan vol. 2 p. 458}"
   es: "Abu Ma'mar Shabib b. Shayba de Basora — célebre predicador y orador de famosa elocuencia; vinculado a al-Mansur y al-Mahdi en Bagdad; rival del orador Khalid b. Safwan {cite:wafayat-ayan}."
   fr: "Abu Ma'mar Shabib b. Shayba de Bassora — célèbre prédicateur et orateur à l'éloquence renommée; attaché à al-Mansur et al-Mahdi à Bagdad; rival de l'orateur Khalid b. Safwan {cite:wafayat-ayan}."
   ur: "ابو معمر شبیب ب۔ بصرہ کی شیبہ - مشہور فصاحت کے ساتھ مشہور مبلغ اور خطیب؛ بغداد میں المنصور اور المہدی سے منسلک؛ مقرر کے حریف خالد بی۔ صفوان {cite:wafayat-ayan}۔"
@@ -12,16 +12,10 @@ summary:
 gender: male
 wings: [people]
 periods: [period/abbasid-early]
-provenance:
-  layer: own-research
-  source: "وفيات الأعيان لابن خلكان — الجزء الثاني، طبعة إحسان عباس، النص المقروء آلياً (djvu) من archive.org"
-  generated_by: "Devin (SWE-2 Medium)"
-  model: "SWE-2 Medium"
-  run: prose-fill-persons-batch93
-died: { edtf: "786~", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Tarikh Baghdad" }
-relations:
-  - { type: traveled_to, target: place/baghdad, sources: [source/wafayat-ayan], confidence: low, note: "ar: 'أبو معمر شبيب بن شيبة الخطيب المنقري البصري؛ حدث عن الحسن ومعاوية بن قرة وعطاء بن أبي رباح وروى عنه عيسى " }
-sources: [source/wafayat-ayan]
-status:
-  review: published
-  completeness: 3
+provenance: {layer: own-research, source: "al-Zirikli, al-A'lam, vol. 3 p. 156; Ibn Khallikan, Wafayat al-A'yan, vol. 2 pp. 458-460", generated_by: "Claude Code subagent (prose-gaps drafter)", model: claude-sonnet-5-5, run: prose-gaps-vast-56}
+died: {edtf: "786~", hijri: "0170~", calendar: julian, precision: year, status: tradition, sources: [source/al-aalam], note: "Al-Zirikli, al-A'lam vol. 3 p. 156: about 170 AH = about 786 CE."}
+relations: [{type: lived_in, target: place/basra, sources: [source/al-aalam, source/wafayat-ayan]}, {type: traveled_to, target: place/baghdad, sources: [source/wafayat-ayan], note: "Came to Baghdad in the days of al-Mansur (Ibn Khallikan vol. 2 p. 458)."}]
+sources: [source/al-aalam, source/wafayat-ayan]
+status: {review: published, completeness: 3}
+names: [{kind: full, lang: ar, value: "شبيب بن شيبة بن عبد الله التميمي المنقري الأهتمي"}, {kind: kunya, lang: ar, value: "أبو معمر"}, {kind: laqab, lang: ar, value: "الخطيب"}]
+roles: [khatib]

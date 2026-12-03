@@ -4,8 +4,8 @@ label: { ar: "الطغرائي الوزير", en: "al-Tughra'i, the vizier", fr:
 names:
   - { value: "مؤيد الدين أبو إسماعيل الحسين بن علي الأصبهاني الطغرائي", kind: full }
 summary:
-  ar: "صاحب ديوان الإنشاء للسلطان محمد بن ملكشاه ثم اتصل بابنه مسعود، فأُخذ أسيراً وذُبح بين يدي الملك محمود في ربيع الأول سنة أربع عشرة وخمسمائة وقد نيف على الستين؛ كان من أفراد الدهر وحامل لواء النظم والنثر وهو صاحب «لامية العجم» وله ديوان شعر جيد {cite:shadharat-dhahab p. 521-522}."
-  en: "Mu'ayyid al-Din al-Tughra'i — head of the diwan al-insha' for Sultan Muhammad b. Malikshah then his son Mas'ud; taken captive and slaughtered before King Mahmud in Rabi' I 514, past sixty; one of the age's singular men of verse and prose, author of the Lamiyyat al-Ajam {cite:shadharat-dhahab p. 521-522}."
+  ar: "الطغرائي الوزير مؤيد الدين أبو إسماعيل الحسين بن علي الأصبهاني، صاحب ديوان الإنشاء للسلطان محمد بن ملكشاه ثم اتصل بابنه مسعود وكان وزيره بالموصل؛ من أفراد الدهر في النظم والنثر وصاحب «لامية العجم» وله ديوان شعر جيد؛ أُخذ أسيراً وقُتل بين يدي الملك محمود في ربيع الأول سنة 514هـ وقد نيّف على الستين. {cite:shadharat-dhahab vol. 6 p. 68} {cite:shadharat-dhahab vol. 6 p. 69} {cite:shadharat-dhahab vol. 6 p. 70}"
+  en: "Mu'ayyid al-Din Abu Isma'il al-Husayn ibn Ali al-Isbahani al-Tughra'i the vizier, head of the Diwan al-Insha' for Sultan Muhammad ibn Malikshah and then attached to his son Mas'ud, whose vizier he was at Mosul; unique in his age for verse and prose and author of the Lamiyyat al-Ajam, with a fine diwan; taken captive and put to death before King Mahmud in Rabi' I 514 AH, a little over sixty. {cite:shadharat-dhahab vol. 6 p. 68} {cite:shadharat-dhahab vol. 6 p. 69} {cite:shadharat-dhahab vol. 6 p. 70}"
   fr: "Mu'ayyid al-Din al-Tughra'i - chef du diwan al-insha 'pour Sultan Muhammad b. Malikshah puis son fils Mas'ud ; capturé et massacré devant le roi Mahmud en Rabi I 514, soixante ans passé ; l'un des hommes singuliers de l'âge de vers et de prose, auteur de la Lamiyyat al-Ajam {cite:shadharat-dhahab p. 521-522}."
   es: "Mu'ayyid al-Din al-Tughra'i — jefe del diwan al-insha' del sultán Muhammad b. Malikshah y luego de su hijo Mas'ud; capturado y asesinado ante el rey Mahmud en Rabi' I 514, pasados los sesenta años; uno de los hombres singulares de la época en verso y prosa, autor del Lamiyyat al-Ajam {cite:shadharat-dhahab p. 521-522}."
   ur: "معیّد الدین الطغری - سلطان محمد بن کے دیوان الانشا کے سربراہ۔ ملک شاہ پھر اس کا بیٹا مسعود۔ ربیع اول 514 میں شاہ محمود کے سامنے اسیر ہو کر ذبح کر دیا گیا، ساٹھ کے قریب۔ آیت اور نثر کے زمانے کے واحد آدمیوں میں سے ایک، لمیات العجم کے مصنف 521-522}۔"
@@ -13,7 +13,7 @@ summary:
   id: "Ia adalah penulis Diwan al-Insha untuk Sultan Muhammad bin Malik Shah, yang saat itu terkait dengan putranya Masoud. Ia ditawan dan dibantai di hadapan Raja Mahmud di Rabi' al-Awwal pada tahun 500 H, lebih dari enam puluh tahun; ia adalah pelopor pada masa itu dan pembawa panji puisi serta prosa. Ia adalah penulis 'Lamiyyat al-Ajam' dan memiliki kumpulan puisi yang indah {cite:shadharat-dhahab p. 521-522}."
 gender: male
 wings: [people]
-roles: [poet, writer]
+roles: [poet, writer, vizier]
 periods: [period/buyid-seljuk-fatimid-era]
 regions: [persia-central-asia]
 died:
@@ -23,13 +23,18 @@ died:
   precision: month
   status: tradition
   derived: true
-  note: "أُخذ أسيراً وذُبح بين يدي الملك محمود في ربيع الأول سنة أربع عشرة وخمسمائة {cite:shadharat-dhahab p. 522}؛ التحويل مشتق."
+  note: "Ibn al-Imad (vol. 6 pp. 68-70): killed in Rabi' I 514 AH, over sixty; he mentions a view of 518 AH. The Julian month is derived."
+  sources: [source/shadharat-dhahab]
 provenance:
   layer: own-research
-  source: "شذرات الذهب لابن العماد — الجزء الرابع، ممسوح مكتبة الحصاد (AAlexandrina-223861)، قراءة آبل فيجن"
-  generated_by: "Devin (SWE-2 High) from Apple Vision OCR"
-  run: lib-shadharat-batch-112
+  source: "Ibn al-Imad, Shadharat al-Dhahab, vol. 6 pp. 68-70"
+  generated_by: "Claude Code subagent (prose-gaps drafter)"
+  model: claude-sonnet-5-5
+  run: prose-gaps-vast-55
 sources: [source/shadharat-dhahab]
-status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 High)" }
+status:
+  review: published
+  completeness: 3
 relations:
   - { type: lived_in, target: place/iran, note: "Only the record-level region (persia-central-asia) is attested; broad-region edge flagged for review.", sources: [source/shadharat-dhahab], confidence: low }
+  - { type: lived_in, target: place/baghdad, confidence: low, note: "He composed the Lamiyyat al-Ajam in Baghdad in 505 AH (vol. 6 p. 69).", sources: [source/shadharat-dhahab] }

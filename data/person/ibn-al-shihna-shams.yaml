@@ -5,8 +5,8 @@ names:
   - { value: "قاضي الحنفية بالديار المصرية شمس الدين محمد بن محمد بن محمد بن محمد بن محمود بن الشهاب غازي الحلبي الحنفي المعروف كسلفه بابن الشحنة", kind: full }
 gender: male
 summary:
-  ar: "قاضي الحنفية بالديار المصرية شمس الدين ابن الشحنة الحلبي الإمام العالم الناظم النادر سليل العلماء الأجلاء ومن نظمه «قلت له لما وفى موعدي وما بقلبي لسواه نفاق وجاد بالوصل على وجهه حتى سما كل حبيب وفاق»، توفي في المحرم سنة تسعين وثمانمائة عن خمس وثمانين سنة {cite:shadharat-dhahab p. 349-350}."
-  en: "Ibn al-Shihna — Egypt's Hanafi qadi, 'scion of the illustrious scholars' and a poet; died Muharram 890 at eighty-five {cite:shadharat-dhahab p. 349-350}."
+  ar: "قاضي الحنفية بالديار المصرية شمس الدين محمد بن محمد بن محمد بن محمد بن محمود بن الشهاب غازي الحلبي الحنفي، المعروف كسلفه بابن الشحنة، الإمام العالم الناظم الناثر سليل العلماء الأجلاء؛ توفي في المحرم سنة 890هـ عن خمس وثمانين سنة. {cite:shadharat-dhahab vol. 9 p. 524}"
+  en: "Shams al-Din Muhammad ibn Muhammad ibn Muhammad ibn Muhammad ibn Mahmud ibn al-Shihab Ghazi al-Halabi al-Hanafi, Hanafi chief judge of Egypt, known like his predecessor as Ibn al-Shihna; imam, scholar, poet and prose writer, scion of illustrious scholars; he died in Muharram 890 AH aged eighty-five. {cite:shadharat-dhahab vol. 9 p. 524}"
   es: "Ibn al-Shihna, cadí hanafi de Egipto, \"vástago de los eruditos ilustres\" y poeta; murió Muharram en 890 a los ochenta y cinco años {cite:shadharat-dhahab p. 349-350}."
   fr: "Ibn al-Shihna — cadi Hanafi d'Égypte, « descendant d'illustres savants » et poète; est décédé Muharram 890 à quatre-vingt-cinq ans {cite:shadharat-dhahab p. 349-350}."
   ur: "ابن الشینا - مصر کا حنفی قاضی، 'ممتاز علماء کا خاندان' اور ایک شاعر؛ وفات محرم 890 کو پچاسی میں 349-350}۔"
@@ -17,15 +17,15 @@ wings: [people]
 themes: [education]
 periods: [period/mongol-post-mongol]
 regions: [egypt-nile]
-died: { edtf: "1485-01~", hijri: "0890-01", calendar: julian, precision: month, status: tradition, derived: true, note: "توفي المحرم 890 عن 85 {cite:shadharat-dhahab p. 350}", sources: [source/shadharat-dhahab] }
+died: { edtf: "1485-01~", hijri: "0890-01", calendar: julian, precision: month, status: tradition, derived: true, note: "Ibn al-Imad lists him among the deaths of 890 AH and says he died in Muharram aged eighty-five (vol. 9 p. 524). The Julian month is derived.", sources: [source/shadharat-dhahab] }
 relations:
   - { type: lived_in, target: place/misr, confidence: low, note: "Associated with Egypt per the record's own summary text; relation type pending review.", sources: [source/shadharat-dhahab] }
 provenance:
   layer: own-research
-  source: "شذرات الذهب — ابن العماد ⁦(ط مكتبة المثنى 1351، ج7، سنة 890)⁩، قراءة آبل فيجن"
-  generated_by: "Devin (SWE-2 Medium)"
-  model: "SWE-2 Medium"
-  run: prose-fill-persons-batch74
+  source: "Ibn al-Imad, Shadharat al-Dhahab, vol. 9 p. 524"
+  generated_by: "Claude Code subagent (prose-gaps drafter)"
+  model: claude-sonnet-5-5
+  run: prose-gaps-vast-55
 sources: [source/shadharat-dhahab]
 status:
   review: published

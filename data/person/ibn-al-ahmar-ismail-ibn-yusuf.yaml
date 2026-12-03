@@ -1,16 +1,15 @@
 id: person/ibn-al-ahmar-ismail-ibn-yusuf
 class: person
-label: { ar: "ابن الأحمر إسماعيل بن يوسف", en: "Ibn al-Ahmar, Isma'il ibn Yusuf", es: "Ibn al-Ahmar, Isma'il ibn Yusuf", fr: "Ibn al-Ahmar, Isma'il ibn Yusuf", ur: "ابن الاحمر، اسماعیل بن یوسف" }
-names:
-  - { kind: full, lang: ar, value: "إسماعيل بن يوسف بن محمد النصري" }
+label: {ar: "ابن الأحمر إسماعيل بن يوسف", en: "Ibn al-Ahmar, Isma'il ibn Yusuf", es: "Ibn al-Ahmar, Isma'il ibn Yusuf", fr: "Ibn al-Ahmar, Isma'il ibn Yusuf", ur: "ابن الاحمر، اسماعیل بن یوسف"}
+names: [{kind: full, lang: ar, value: "إسماعيل بن يوسف بن محمد بن نصر الخزرجي الأنصاري النصري"}, {kind: kunya, lang: ar, value: "أبو الوليد"}, {kind: alternate, lang: ar, value: "ابن الأحمر"}]
 gender: male
 roles: [historian, poet, writer]
 traditions: [sunni]
-born: { edtf: "1324~", calendar: julian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
-died: { edtf: "1404", hijri: "0807", calendar: julian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
+born: {edtf: "1324~", calendar: julian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba]}
+died: {edtf: "1404", hijri: "0807", calendar: julian, precision: year, status: tradition, sources: [source/al-aalam, source/mawsuat-a3lam-ulama-adaba], note: "Al-Zirikli, al-A'lam vol. 1 p. 329: 807 AH = 1404 CE; he calls the statement in Hadiyyat al-Arifin (died about 771) an error (vol. 1 p. 330)."}
 summary:
-  ar: "أديب ومؤرخ أندلسي من بني نصر في غرناطة، عاش بعد مغادرته لها مع أبيه إلى بجاية ثم فاس."
-  en: "An Andalusian man of letters and historian of the Nasrid family in Granada. After leaving Granada with his father he lived in Bougie and then Fez."
+  ar: "إسماعيل بن يوسف بن محمد بن نصر الخزرجي الأنصاري النصري، أبو الوليد، المعروف بابن الأحمر، مؤرخ أديب غرناطي الأصل، أقام بفاس وتوفي بها سنة 807هـ ⁦(1404م)⁩؛ من كتبه «نثر الجمان» و«حديقة النسرين في أخبار بني مرين». {cite:al-aalam vol. 1 p. 329} {cite:al-aalam vol. 1 p. 330}"
+  en: "Isma'il ibn Yusuf ibn Muhammad ibn Nasr al-Khazraji al-Ansari al-Nasri, Abu al-Walid, known as Ibn al-Ahmar, historian and man of letters of Granadan origin who lived and died at Fez in 807 AH (1404 CE); his books include Nathr al-Juman and Hadiqat al-Nisrin fi Akhbar Bani Marin. {cite:al-aalam vol. 1 p. 329} {cite:al-aalam vol. 1 p. 330}"
   es: "Erudito andaluz e historiador de la familia nazarí en Granada. Tras abandonar Granada con su padre, vivió en Bougie y luego en Fez."
   fr: "Homme de lettres andalou et historien de la famille nasride de Grenade. Après avoir quitté Grenade avec son père, il vécut à Bougie puis à Fès."
   ur: "خطوط کا ایک اندلس کا آدمی اور غرناطہ میں نصری خاندان کا مورخ۔ اپنے والد کے ساتھ گراناڈا چھوڑنے کے بعد وہ بوگی اور پھر فیز میں مقیم رہے۔"
@@ -21,16 +20,8 @@ themes: [history-writing-and-social-thought, literature]
 periods: [period/gunpowder-empires]
 regions: [andalus-europe]
 story_roles:
-  - { role: historian, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
-relations:
-  - { type: lived_in, target: place/granada, confidence: low, note: "Associated with غرناطة per the record's own summary text; relation type pending review.", sources: [source/mawsuat-a3lam-ulama-adaba] }
-sources: [source/mawsuat-a3lam-ulama-adaba]
-status:
-  review: published
-  completeness: 3
-provenance:
-  layer: "own-research"
-  source: "موسوعة أعلام العلماء والأدباء ⁦(أليكسو/دار الجيل 2004)⁩ ج1 ص335-337"
-  generated_by: "Devin (SWE-2 Medium)"
-  model: "SWE-2 Medium"
-  run: prose-fill-persons-batch56
+  - {role: historian, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba]}
+relations: [{type: lived_in, target: place/granada, sources: [source/mawsuat-a3lam-ulama-adaba, source/al-aalam], note: "Of Granadan origin (al-Zirikli vol. 1 p. 330); left Granada with his father (Mawsuat pp. 335-337)."}, {type: lived_in, target: place/bejaia, sources: [source/mawsuat-a3lam-ulama-adaba]}, {type: lived_in, target: place/fez, sources: [source/al-aalam, source/mawsuat-a3lam-ulama-adaba]}, {type: died_in, target: place/fez, sources: [source/al-aalam]}]
+sources: [source/mawsuat-a3lam-ulama-adaba, source/al-aalam]
+status: {review: published, completeness: 3}
+provenance: {layer: own-research, source: "al-Zirikli, al-A'lam, vol. 1 pp. 329-330; Mawsuat A'lam al-Ulama wa-al-Udaba pp. 335-337", generated_by: "Claude Code subagent (prose-gaps drafter)", model: claude-sonnet-5-5, run: prose-gaps-vast-56}

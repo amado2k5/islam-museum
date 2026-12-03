@@ -1,9 +1,9 @@
 id: person/said-ibn-abi-aruba
 class: person
-label: { ar: "سعيد بن أبي عروبة", en: "Sa'id ibn Abi Aruba", es: "Sa'id ibn Abi Aruba", fr: "Sa'id ibn Abi Aruba", ur: "سعید بن ابی عروبہ" }
+label: {ar: "سعيد بن أبي عروبة", en: "Sa'id ibn Abi Aruba", es: "Sa'id ibn Abi Aruba", fr: "Sa'id ibn Abi Aruba", ur: "سعید بن ابی عروبہ"}
 summary:
-  ar: "سعيد بن أبي عروبة واسم أبي عروبة مهران؛ من وفد أهل البصرة إلى المنصور في أمر السبيطية وهم حملوا صورة البطيحة."
-  en: "Sa'id ibn Abi Aruba — Abu Aruba's name being Mihran; one of the Basran delegation to al-Mansur bearing the batiha's picture."
+  ar: "سعيد بن أبي عروبة مهران، العدوي بالولاء، البصري، أبو النضر، حافظ للحديث لم يكن في زمانه أحفظ منه وإمام أهل البصرة في زمانه عند الذهبي؛ رُمي بالقدر واختلط في آخر عمره وتوفي سنة 156هـ ⁦(773م)⁩، وكان من وفد البصرة إلى المنصور {cite:al-aalam vol. 3 p. 98} {cite:futuh-buldan-maarif-1407}."
+  en: "Sa'id ibn Abi Aruba Mihran, al-Adawi by clientship, al-Basri, Abu al-Nadr, a hadith memoriser with no one in his time who memorised more and, in al-Dhahabi's words, the imam of the people of Basra; accused of qadar and confused in old age, he died in 156 AH (773 CE) and was one of Basra's delegation to al-Mansur {cite:al-aalam vol. 3 p. 98} {cite:futuh-buldan-maarif-1407}."
   es: "Sa'id ibn Abi Aruba: el nombre de Abu Aruba es Mihran; uno de los miembros de la delegación de Basran en al-Mansur con la fotografía de la batiha."
   fr: "Sa'id ibn Abi Aruba — le nom d'Abu Aruba étant Mihran; un membre de la délégation basrane à al-Mansur portant la photo de la batiha."
   ur: "سعید بن ابی عروبہ - ابو عروبہ کا نام مہران؛ بصران کے وفد میں سے ایک المنصور بطحاء کی تصویر اٹھائے ہوئے ہے۔"
@@ -11,15 +11,17 @@ summary:
   id: "Saeed ibn Abi 'Uruba, yang bernama Abu 'Uruba Mehran, berasal dari delegasi rakyat Basra ke Al-Mansur terkait masalah Al-Subaitiyyah, dan mereka membawa gambar Al-Batiha."
 periods: [period/abbasid-early]
 wings: [people]
-external_ids: { wikidata: "Q2228675", viaf: "79478588" }
-born: { edtf: "0689", calendar: gregorian, precision: year, note: "From Wikidata Q2228675 (P569, a statement with a reference: P248=Q36578), item revision 2534213884, read on 30 November 2026 through the Wikidata Query Service.", sources: [source/wikidata] }
-died: { edtf: "773", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Siyar Confirmed on 13 November 2026 against Wikidata Q2228675 (P570, a statement with a reference), item revision 2534213884.", sources: [source/wikidata] }
+external_ids: {wikidata: "Q2228675", viaf: "79478588"}
+born: {edtf: "0689", calendar: gregorian, precision: year, note: "From Wikidata Q2228675 (P569, a statement with a reference: P248=Q36578), item revision 2534213884, read on 30 November 2026 through the Wikidata Query Service.", sources: [source/wikidata]}
+died: {edtf: '773', hijri: '0156', calendar: gregorian, precision: year, status: tradition, note: "Al-Zirikli, al-A'lam vol. 3 p. 98: 156 AH = 773 CE; also Wikidata Q2228675.", sources: [source/al-aalam, source/wikidata]}
 relations:
-  - { type: lived_in, target: place/basra, sources: [source/futuh-buldan-maarif-1407] }
-sources: [source/futuh-buldan-maarif-1407, source/wikidata]
-status: { review: draft, completeness: 1 }
+  - {type: lived_in, target: place/basra, sources: [source/futuh-buldan-maarif-1407]}
+sources: [source/futuh-buldan-maarif-1407, source/wikidata, source/al-aalam]
+status: {review: published, completeness: 3}
 provenance:
-  source: "the record's cited sources (source/futuh-buldan-maarif-1407); field added 13 November 2026"
   layer: own-research
-  generated_by: "Devin (SWE-2 High)"
-  extraction_flow: "Apple Vision OCR -> manual extraction"
+  source: al-Zirikli, al-A'lam, vol. 3 p. 98; al-Baladhuri, Futuh al-Buldan (earlier card)
+  generated_by: Claude Code subagent (prose-gaps drafter)
+  model: claude-sonnet-5-5
+  run: prose-gaps-vast-54
+roles: [scholar]

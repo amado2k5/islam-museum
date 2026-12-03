@@ -1,26 +1,23 @@
 id: person/ibn-al-sawwaf
 class: person
-label: { ar: "أبو يعلى العبدي ابن الصواف شيخ مالكية العراق" }
+label: {ar: "أبو يعلى العبدي ابن الصواف شيخ مالكية العراق", en: "Ibn al-Sawwaf, Abu Ya'la al-Abdi"}
 summary:
-  ar: "أبو يعلى العبدي أحمد بن محمد من ذرية الحسن البصري ويعرف بابن الصواف — شيخ مالكية العراق؛ تفقه على القاضي علي بن هارون وحدث عن البرقاني وطائفة، وكان علامة زاهداً مجتهداً في العبادة عارفاً بالحديث؛ قال بعضهم كان إماماً في عشرة أنواع من العلوم؛ توفي في رمضان سنة تسعين وأربعمائة بالبصرة وله تسعون سنة {cite:shadharat-dhahab p. 395}."
-  en: "Abu Ya'la al-Abdi Ahmad b. Muhammad of al-Hasan al-Basri's progeny, known as Ibn al-Sawwaf — shaykh of Iraq's Malikis; studied under Qadi Ali b. Harun, a learned ascetic versed in hadith whom some called an imam in ten branches of knowledge; died Ramadan 490 at Basra aged ninety {cite:shadharat-dhahab p. 395}."
+  ar: "أبو يعلى العبدي أحمد بن محمد، من ذرية الحسن البصري، يعرف بابن الصواف، شيخ مالكية العراق؛ تفقه على القاضي علي بن هارون وحدّث عن البرقاني، وتوفي بالبصرة في رمضان سنة 490هـ وله تسعون سنة. {cite:shadharat-dhahab vol. 5 p. 395}"
+  en: "Abu Ya'la al-Abdi Ahmad ibn Muhammad, a descendant of al-Hasan al-Basri known as Ibn al-Sawwaf, shaykh of the Malikis of Iraq; he studied fiqh under the judge Ali ibn Harun, narrated from al-Barqani, and died at Basra in Ramadan 490 AH aged ninety. {cite:shadharat-dhahab vol. 5 p. 395}"
   es: "Abu Ya'la al-Abdi Ahmad b. Muhammad de la progenie de al-Hasan al-Basri, conocido como Ibn al-Sawwaf, jeque de los Malikis de Irak; Estudió con Qadi Ali b. Harun, un erudito asceta versado en hadices a quien algunos llamaban imán en diez ramas del conocimiento; murió en Ramadán 490 en Basora a la edad de noventa años {cite:shadharat-dhahab p. 395}."
   fr: "Abu Ya'la al-Abdi Ahmad b. Mahomet de la progéniture d'al-Hasan al-Basri, connu sous le nom d'Ibn al-Sawwaf — cheikh des Malikis d'Irak; étudié sous Qadi Ali b. Harun, un érudit ascète versé dans les hadiths que certains appelaient un imam dans dix branches du savoir; décédé Ramadan 490 à Bassorah à l'âge de quatre-vingt-dix ans {cite:shadharat-dhahab p. 395}."
   ur: "ابو یعلٰی العبدی احمد ب۔ حسن البصری کی نسل کا محمد، جسے ابن الصوف کے نام سے جانا جاتا ہے - عراق کے مالکیوں کے شیخ؛ قادی علی بی کے تحت تعلیم حاصل کی۔ ہارون، حدیث کا ایک عالم دین جسے کچھ علم کی دس شاخوں میں امام کہتے ہیں۔ 490 رمضان المبارک کو بصرہ میں نوے سال کی عمر میں وفات پائی۔ 395}۔"
   tr: "Ebu Ya'la el-Abdi Ahmed bin Muhammed, Irak Malikilerinin şeyhi olarak bilinen el-Hasan el-Basri'nin soyundan gelir; yargıç Ali ibn Harun'un yanında hukuk eğitimi almış ve el-Barkani ile bir mezhepten rivayet etmiştir. Alim, münzevi, ibadete gayretli ve hadis konusunda bilgiliydi. Bazıları onun on farklı alanda imam olduğunu söyler; Ramazan'da, dört yüz doksan yıl sonra Basra'da doksan yaşında vefat etti {cite:shadharat-dhahab p. 395}."
   id: "Abu Ya'la al-Abdi Ahmad ibn Muhammad adalah keturunan al-Hasan al-Basri, yang dikenal sebagai Ibn al-Sawwaf — Sheikh dari Malikis Irak; ia mempelajari hukum di bawah Hakim Ali ibn Harun dan menceritakan dari al-Barqani serta sebuah sekte. Ia adalah seorang ulama, pertapa, rajin beribadah, dan berpengetahuan dalam hadis. Beberapa mengatakan ia adalah imam dalam sepuluh jenis ilmu pengetahuan; ia meninggal pada bulan Ramadan tahun empat ratus sembilan puluh tahun di Basra pada usia sembilan puluh {cite:shadharat-dhahab p. 395}."
 gender: male
-died: { edtf: "1097-09~", hijri: "0490-09", calendar: julian, precision: month, status: tradition, derived: true, note: "رمضان سنة 490 بالبصرة عن 90 سنة {cite:shadharat-dhahab p. 395}." }
-roles: [scholar]
+died: {edtf: "1097-09~", hijri: "0490-09", calendar: julian, precision: month, status: tradition, derived: true, sources: [source/shadharat-dhahab], note: "Died at Basra in Ramadan 490 AH aged ninety (Ibn al-Imad vol. 5 p. 395); the Julian month is derived."}
+roles: [scholar, jurist]
 wings: [people]
 periods: [period/buyid-seljuk-fatimid-era]
 regions: [levant-iraq]
-relations:
-  - { type: lived_in, target: place/iraq, confidence: low, note: "Associated with العراق per the record's own summary text; relation type pending review.", sources: [source/shadharat-dhahab] }
-provenance:
-  layer: own-research
-  source: "شذرات الذهب لابن العماد — الجزء الثالث، ممسوح مكتبة الحصاد (AAlexandrina-223861)، قراءة آبل فيجن"
-  generated_by: "Devin (SWE-2 High) from Apple Vision OCR"
-  run: lib-shadharat-batch-109
+relations: [{type: lived_in, target: place/iraq, confidence: low, note: "Shaykh of the Malikis of Iraq; no city of residence is stated apart from his death at Basra.", sources: [source/shadharat-dhahab]}, {type: died_in, target: place/basra, sources: [source/shadharat-dhahab]}]
+provenance: {layer: own-research, source: "Ibn al-Imad, Shadharat al-Dhahab, vol. 5 p. 395 (year 490 AH)", generated_by: "Claude Code subagent (prose-gaps drafter)", model: claude-sonnet-5-5, run: prose-gaps-vast-56}
 sources: [source/shadharat-dhahab]
-status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 High)" }
+status: {review: published, completeness: 3}
+names: [{kind: full, lang: ar, value: "أبو يعلى العبدي أحمد بن محمد"}, {kind: alternate, lang: ar, value: "ابن الصواف"}]
+faith: [{value: sunni-maliki, basis: tradition}]

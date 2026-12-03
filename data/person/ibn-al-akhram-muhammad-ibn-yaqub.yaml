@@ -1,16 +1,16 @@
 id: person/ibn-al-akhram-muhammad-ibn-yaqub
 class: person
-label: { ar: "ابن الأخرم", en: "Ibn al-Akhram", es: "Ibn al-Akhram", fr: "Ibn al-Akhram", ur: "ابن الاخرم" }
+label: {ar: "ابن الأخرم", en: "Ibn al-Akhram", es: "Ibn al-Akhram", fr: "Ibn al-Akhram", ur: "ابن الاخرم"}
 names:
-  - { kind: full, lang: ar, value: "أبو عبد الله محمد بن يعقوب بن يوسف الشيباني النيسابوري، المعروف بابن الأخرم" }
+  - {kind: full, lang: ar, value: "أبو عبد الله محمد بن يعقوب بن يوسف الشيباني النيسابوري، المعروف بابن الأخرم"}
 gender: male
 roles: [scholar]
 traditions: [sunni]
-born: { edtf: "0864", hijri: "0250", calendar: julian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
-died: { edtf: "0955", hijri: "0344", calendar: julian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
+born: {edtf: "0864", hijri: "0250", calendar: julian, precision: year, status: tradition, sources: [source/al-aalam, source/mawsuat-a3lam-ulama-adaba], note: "Al-Zirikli, al-A'lam vol. 7 p. 145: 250 AH = 864 CE; the Mawsuat p. 363 agrees."}
+died: {edtf: "0955", hijri: "0344", calendar: julian, precision: year, status: tradition, sources: [source/al-aalam, source/mawsuat-a3lam-ulama-adaba], note: "Al-Zirikli, al-A'lam vol. 7 p. 145: 344 AH = 955 CE; the Mawsuat p. 363 agrees."}
 summary:
-  ar: "محدّث من نيسابور، من علماء الحديث في القرن الرابع الهجري."
-  en: "Hadith scholar of Nishapur in the fourth century AH."
+  ar: "أبو عبد الله محمد بن يعقوب بن يوسف الشيباني النيسابوري، المعروف بابن الأخرم، حافظ كان صدر أهل الحديث بنيسابور في عصره ولم يرحل منها، له «مستخرج» على الصحيحين و«مسند» كبير؛ عاش من 250هـ إلى 344هـ ⁦(864–955م)⁩. {cite:al-aalam vol. 7 p. 145}"
+  en: "Abu Abd Allah Muhammad ibn Yaqub ibn Yusuf al-Shaybani al-Naysaburi, known as Ibn al-Akhram, a hafiz and the foremost hadith scholar of Nishapur in his time, who never left the city; he wrote a mustakhraj on the two Sahihs and a large Musnad and lived 250 to 344 AH (864 to 955 CE). {cite:al-aalam vol. 7 p. 145}"
   es: "Erudito de hadices de Nishapur en el siglo IV AH."
   fr: "Érudit du hadith de Nishapur au IVe siècle de l'Hégire."
   ur: "چوتھی صدی ہجری میں نیشاپور کے عالم حدیث۔"
@@ -21,16 +21,8 @@ themes: [scripture-and-its-sciences]
 periods: [period/abbasid-fragmentation]
 regions: [persia-central-asia]
 story_roles:
-  - { role: transmitter, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
-relations:
-  - { type: lived_in, target: place/nishapur, confidence: low, note: "Associated with نيسابور per the record's own summary text; relation type pending review.", sources: [source/mawsuat-a3lam-ulama-adaba] }
-sources: [source/mawsuat-a3lam-ulama-adaba]
-status:
-  review: published
-  completeness: 3
-provenance:
-  layer: "own-research"
-  source: "موسوعة أعلام العلماء والأدباء ⁦(أليكسو/دار الجيل 2004)⁩ ج1 ص363"
-  generated_by: "Devin (SWE-2 Medium)"
-  model: "SWE-2 Medium"
-  run: prose-fill-persons-batch57
+  - {role: transmitter, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba]}
+relations: [{type: lived_in, target: place/nishapur, sources: [source/al-aalam, source/mawsuat-a3lam-ulama-adaba], note: "Head of the hadith scholars of Nishapur and never left it (al-Zirikli vol. 7 p. 145)."}]
+sources: [source/mawsuat-a3lam-ulama-adaba, source/al-aalam]
+status: {review: published, completeness: 3}
+provenance: {layer: own-research, source: "al-Zirikli, al-A'lam, vol. 7 p. 145; Mawsuat A'lam al-Ulama wa-al-Udaba p. 363", generated_by: "Claude Code subagent (prose-gaps drafter)", model: claude-sonnet-5-5, run: prose-gaps-vast-56}

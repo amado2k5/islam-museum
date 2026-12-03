@@ -1,16 +1,17 @@
 id: person/al-raffaqi-al-husayn-ibn-muhammad
 class: person
-label: { ar: "الرافقي الحسين بن محمد", en: "Al-Raffaqi, al-Husayn ibn Muhammad", fr: "Al-Raffaqi, al-Husayn ibn Muhammad", es: "Al-Raffaqi, al-Husayn ibn Muhammad", ur: "الرفاقی، الحسین بن محمد" }
+label: {ar: "الرافقي الحسين بن محمد", en: "Al-Raffaqi, al-Husayn ibn Muhammad", fr: "Al-Raffaqi, al-Husayn ibn Muhammad", es: "Al-Raffaqi, al-Husayn ibn Muhammad", ur: "الرفاقی، الحسین بن محمد"}
 names:
-  - { kind: full, lang: ar, value: "أبو عبد الله الحسين بن محمد بن جعفر الرافقي" }
+  - {kind: full, lang: ar, value: "أبو عبد الله الحسين بن محمد بن جعفر الرافقي"}
+  - {value: الخالع, kind: laqab}
 gender: male
 roles: [writer, poet]
 traditions: [sunni]
-born: { edtf: "0983", hijri: "0373", calendar: julian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
-died: { edtf: "1031", hijri: "0422", calendar: julian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
+born: {edtf: '0945', hijri: '0333', calendar: julian, precision: year, status: tradition, derived: true, note: "Al-Zirikli, al-A'lam vol. 2 p. 254: 333 AH = 945 CE; the earlier card, from the Mawsuat, gave 373 AH (983 CE).", sources: [source/al-aalam, source/mawsuat-a3lam-ulama-adaba]}
+died: {edtf: "1031", hijri: "0422", calendar: julian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba, source/al-aalam]}
 summary:
-  ar: "أديب من الرافقة، كنيته أبو عبد الله."
-  en: "A man of letters from al-Raqqa, with the kunya Abu Abd Allah."
+  ar: "الحسين بن محمد بن جعفر الرافقي المعروف بالخالع ⁦(333-422هـ)⁩، أديب له شعر حسن، أصله من الرافقة وسكن بغداد، وأخذ عن الفارسي والسيرافي، وله «الأودية والجبال والرمال» و«تخيلات العرب» {cite:al-aalam vol. 2 p. 254}."
+  en: "al-Husayn ibn Muhammad ibn Ja'far al-Raffaqi, known as al-Khali' (333-422 AH), a man of letters with good poetry whose family came from al-Rafiqa and who lived in Baghdad; he studied under al-Farisi and al-Sirafi and wrote al-Awdiya wa-l-Jibal wa-l-Rimal and Takhayyulat al-Arab {cite:al-aalam vol. 2 p. 254}."
   fr: "Un homme de lettres d'al-Raqqa, avec la kunya Abu Abd Allah."
   es: "Un hombre de letras de al-Raqqa, con la kunya Abu Abd Allah."
   ur: "رقہ سے خطوط کا آدمی، کنیہ ابو عبد اللہ کے ساتھ۔"
@@ -21,16 +22,17 @@ themes: [literature]
 periods: [period/buyid-seljuk-fatimid-era]
 regions: [levant-iraq]
 story_roles:
-  - { role: scholar, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
+  - {role: scholar, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba]}
 relations:
-  - { type: lived_in, target: place/raqqa, note: "A man of letters from al-Rafiqa per the record.", sources: [source/mawsuat-a3lam-ulama-adaba], confidence: high }
-sources: [source/mawsuat-a3lam-ulama-adaba]
-status:
-  review: published
-  completeness: 3
+  - {type: lived_in, target: place/raqqa, note: "A man of letters from al-Rafiqa per the record.", sources: [source/mawsuat-a3lam-ulama-adaba], confidence: high}
+  - {type: student_of, target: person/abu-ali-al-farisi, sources: [source/al-aalam]}
+  - {type: student_of, target: person/al-sirafi, sources: [source/al-aalam]}
+  - {type: lived_in, target: place/baghdad, sources: [source/al-aalam]}
+sources: [source/mawsuat-a3lam-ulama-adaba, source/al-aalam]
+status: {review: published, completeness: 3}
 provenance:
-  layer: "own-research"
-  source: "موسوعة أعلام العلماء والأدباء ⁦(أليكسو/دار الجيل 2004)⁩ ج8 ص82"
-  generated_by: "Devin (SWE-2 Medium)"
-  model: "SWE-2 Medium"
-  run: prose-fill-persons-batch54
+  layer: own-research
+  source: al-Zirikli, al-A'lam, vol. 2 p. 254; Mawsuat A'lam al-Ulama wa-al-Udaba (earlier card)
+  generated_by: Claude Code subagent (prose-gaps drafter)
+  model: claude-sonnet-5-5
+  run: prose-gaps-vast-54

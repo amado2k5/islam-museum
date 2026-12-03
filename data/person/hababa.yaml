@@ -1,9 +1,9 @@
 id: person/hababa
 class: person
-label: { ar: "حبابة", en: "Hababa", es: "Hababa", fr: "Hababa", ur: "حبابہ" }
+label: {ar: "حبابة", en: "Hababa", es: "Hababa", fr: "Hababa", ur: "حبابہ"}
 summary:
-  ar: "جارية مغنية اشترتها أم سعيد العثمانية جدة يزيد بن عبد الملك احتيالاً عليه فكان في نفسه منها شيء قديماً، فوهب سلامة القس لأم سعيد، وبعثت حبابة إلى الأحوص ومعبد فغناه فما العيش إلا ما تلذ وتشتهي وإن لام فيه ذو الشنان وفند {cite:muruj-al-dhahab p. 185-186}."
-  en: "The singing-girl procured by Yazid's grandmother to displace Salama — she summoned al-Ahwas's verse and Ma'bad's singing: 'life is only what delights you' {cite:muruj-al-dhahab p. 185-186}."
+  ar: "حبابة، جارية يزيد بن عبد الملك، مغنية من ألحن من رُؤي في عصرها وأحسنهم وجهاً وأكملهم عقلاً وأدباً، قرأت القرآن وروت الشعر وأخذت الغناء عن ابن سريج وابن محرز؛ ماتت سنة 105هـ ⁦(723م)⁩ ومات يزيد بعدها بأربعين يوماً {cite:al-aalam vol. 2 p. 163} {cite:muruj-al-dhahab p. 185-186}."
+  en: "Hababa, slave girl of Yazid ibn Abd al-Malik, a singer among the most melodious of her era and among the finest of face, mind and manners, who read the Qur'an, narrated poetry and learned singing from Ibn Surayj and Ibn Muharriz; she died in 105 AH (723 CE) and Yazid died forty days after her {cite:al-aalam vol. 2 p. 163} {cite:muruj-al-dhahab p. 185-186}."
   es: "La cantante contratada por la abuela de Yazid para reemplazar a Salama — ella invocó el verso de al-Ahwas y el canto de Ma'bad: 'la vida es solo aquello que te deleita' {cite:muruj-al-dhahab p. 185-186}."
   fr: "La jeune chanteuse que la grand-mère de Yazid a engagée pour remplacer Salama — elle a invoqué le vers d'al-Ahwas et le chant de Ma'bad: « la vie n'est que ce qui te délice » {cite:muruj-al-dhahab p. 185-186}."
   ur: "یزید کی دادی نے سلامہ کو بے گھر کرنے کے لیے گانے والی لڑکی کو حاصل کیا تھا - اس نے الاحواس کی آیت اور معبد کے گانے کو طلب کیا: 'زندگی صرف وہی ہے جو آپ کو خوش کرتی ہے' {cite:muruj-al-dhahab p. 185-186}۔"
@@ -11,16 +11,15 @@ summary:
   id: "Seorang penyanyi pelayan dibeli oleh um Sa'id al-Uthmani, nenek Yazid ibn Abd al-Malik, sebagai penipuan terhadapnya, sehingga ia memiliki sesuatu dari Yazid dari masa lalu. Salamat al-Qass diberikan kepada um Sa'id, dan Hababa dikirim kepada Al-Ahwas dan Ma'bad, yang menyanyikan untuknya. Tidak ada apa pun dalam hidup selain apa yang kau nikmati dan inginkan, bahkan jika Dhu al-Shanan menyalahkannya dan menolak {cite:muruj-al-dhahab hlm. 185-186}."
 gender: female
 wings: [people]
-died: { edtf: "724", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Tabari / Ibn Kathir" }
+died: {edtf: '723', hijri: '0105', calendar: gregorian, precision: year, status: tradition, derived: true, note: "Al-Zirikli, al-A'lam vol. 2 p. 163: 105 AH = 723 CE; the earlier card gave 724 CE (al-Tabari / Ibn Kathir).", sources: [source/al-aalam]}
 relations:
-  - { type: lived_in, target: place/merv, confidence: low, note: "Associated with مرو per the record's own text; relation type pending review.", sources: [source/muruj-al-dhahab] }
+  - {type: student_of, target: person/ibn-surayj, sources: [source/al-aalam]}
 provenance:
   layer: own-research
-  source: "المسعودي، مروج الذهب وأهل المعاجن"
-  generated_by: "Devin (SWE-2 Medium)"
-  model: "SWE-2 Medium"
-  run: prose-fill-persons-batch37
-sources: [source/muruj-al-dhahab, source/bakr-umayyad-state-1134715]
-status:
-  review: published
-  completeness: 3
+  source: al-Zirikli, al-A'lam, vol. 2 p. 163; al-Mas'udi, Muruj al-Dhahab pp. 185-186 (earlier card)
+  generated_by: Claude Code subagent (prose-gaps drafter)
+  model: claude-sonnet-5-5
+  run: prose-gaps-vast-54
+sources: [source/muruj-al-dhahab, source/bakr-umayyad-state-1134715, source/al-aalam]
+status: {review: published, completeness: 3}
+roles: [singer]

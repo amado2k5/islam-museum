@@ -8,31 +8,32 @@ label:
   ur: "ابن الترکمانی"
 names:
   - { value: "ابن التركماني", kind: full }
-died: { hijri: "0750", calendar: julian, precision: year, status: tradition, sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3], note: "Dates as given in the appendix: 683-750 AH." }
+died: { edtf: "1349", hijri: "0750", calendar: julian, precision: year, status: tradition, derived: true, note: "683-750 AH = 1284-1349 CE in al-Zirikli (vol. 4 p. 311) and in the Kuwaiti appendix (p. 1599).", sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3, source/al-aalam] }
+born: { edtf: "1284", hijri: "0683", calendar: julian, precision: year, status: tradition, derived: true, note: "Al-Zirikli, al-A'lam vol. 4 p. 311: 683 AH = 1284 CE.", sources: [source/al-aalam, source/fiqh-mawsua-kuwaitiyya-noor-v3] }
 summary:
-  ar: "علاء الدين علي بن عثمان المارديني، المعروف بابن التركماني، فقيه حنفي من أهل مصر، تولى قضاء الحنفية بالديار المصرية، وأفتى ودرّس وصنّف في الفقه والأصول. من كتبه «الكفاية في مختصر الهداية»، و«مقدمة في أصول الفقه»، و«تخريج أحاديث الهداية». {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1599}"
-  en: "Ala' al-Din Ali ibn Uthman al-Mardini, known as Ibn al-Turkumani, a Hanafi jurist from Egypt who held the Hanafi judgeship there and taught, issued fatwas and wrote on law and usul al-fiqh. His works include al-Kifaya fi mukhtasar al-Hidaya, an introduction to usul al-fiqh, and a takhrij of the hadiths of the Hidaya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1599}"
+  ar: "علاء الدين أبو الحسن علي بن عثمان بن إبراهيم بن مصطفى المارديني، المعروف بابن التركماني، قاضٍ حنفي من علماء الحديث واللغة من أهل مصر، ولي قضاء الحنفية بالديار المصرية وأفتى ودرّس وصنّف؛ من كتبه «المنتخب» و«الجوهر النقي في الرد على البيهقي» و«الكفاية في مختصر الهداية» و«تخريج أحاديث الهداية»؛ 683 - 750هـ. {cite:al-aalam vol. 4 p. 311} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1599}"
+  en: "Ala' al-Din Abu al-Hasan Ali ibn Uthman ibn Ibrahim ibn Mustafa al-Mardini, known as Ibn al-Turkumani, a Hanafi judge and scholar of hadith and language from Egypt who held the Hanafi judgeship there, issued fatwas, taught and wrote; his books include al-Muntakhab, al-Jawhar al-Naqi fi al-Radd ala al-Bayhaqi, al-Kifaya fi Mukhtasar al-Hidaya and a takhrij of the hadiths of al-Hidaya; 683-750 AH. {cite:al-aalam vol. 4 p. 311} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1599}"
   es: "Ala' al-Din Ali ibn Uthman al-Mardini, conocido como Ibn al-Turkumani, fue un jurista hanafí egipcio que ejerció como juez hanafí en Egipto, donde impartió clases, emitió fatuas y escribió sobre derecho y usul al-fiqh. Entre sus obras destacan al-Kifaya fi mukhtasar al-Hidaya, una introducción a usul al-fiqh, y un takhrij de los hadices de la Hidaya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1599}"
   fr: "Ala' al-Din Ali ibn Uthman al-Mardini, connu sous le nom d'Ibn al-Turkumani, était un juriste hanafite égyptien qui exerça la magistrature hanafite en Égypte, enseigna, émit des fatwas et écrivit sur le droit et les fondements juridiques (usul al-fiqh). Parmi ses œuvres figurent al-Kifaya fi mukhtasar al-Hidaya, une introduction aux fondements juridiques (usul al-fiqh), et un takhrij des hadiths de la Hidaya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1599}"
   ur: "علاء الدین علی ابن عثمان المردینی، جسے ابن الترکمانی کے نام سے جانا جاتا ہے، مصر سے تعلق رکھنے والے ایک حنفی فقیہ تھے جو وہاں حنفی قاضی تھے اور تعلیم دیتے تھے، فتوے دیتے تھے اور قانون اور اصول فقہ پر لکھتے تھے۔ ان کی تصانیف میں الکفایہ فی مختار الہدایہ، اصول الفقہ کا تعارف اور ہدایہ کی احادیث کی تخریج شامل ہیں۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1599}"
   tr: "Alaa al-Din Ali ibn Osman el-Mardini, İbn al-Türkmeni olarak bilinir, Mısır'da Hanefi yargıcı olarak görev yapmış, fetvalar çıkarmış, öğretmiş ve fıkıh ile ilkeler üzerine eserler yazmıştır. Kitapları arasında \"El-Kifayah fi Mukhtasar al-Hidayah\", \"Fıkıh İlkelerine Giriş\" ve \"Hadislerin Doğruluğu\" bulunmaktadır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1599}"
   id: "Alaa al-Din Ali ibn Uthman al-Mardini, yang dikenal sebagai Ibn al-Turkmani, adalah seorang ahli hukum Hanafi dari Mesir yang pernah menjabat sebagai hakim Hanafi di Mesir, mengeluarkan fatwa, mengajar, dan menulis karya-karya dalam bidang hukum dan prinsip-prinsip. Di antara bukunya terdapat \"Al-Kifayah fi Mukhtasar al-Hidayah,\" \"Pengantar Prinsip-prinsip Hukum,\" dan \"Autentikasi Hadis al-Hidayah.\" {cite:fiqh-mawsua-kuwaitiyya-noor-v3 hlm.1599}"
 gender: male
-roles: [jurist]
+roles: [jurist, qadi]
 wings: [people]
 relations:
   - { type: lived_in, target: place/misr, confidence: low, note: "Associated with Egypt per the record's own summary text; relation type pending review.", sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3] }
 external_ids: { openiti: "0750IbnTurkamani" }
-sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3, source/openiti-corpus]
+sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3, source/al-aalam, source/openiti-corpus]
 status:
   review: published
   completeness: 3
 provenance:
   layer: own-research
-  source: "الموسوعة الفقهية الكويتية، نسخة نور بوك، ملحق تراجم الفقهاء، ص 1599 من المسح"
-  generated_by: "Devin (SWE-2 Medium)"
-  model: "SWE-2 Medium"
-  run: prose-fill-persons-batch84
+  source: "al-Zirikli, al-A'lam, vol. 4 p. 311; Mawsuat al-Fiqh al-Kuwaitiyya (appendix of jurists), p. 1599"
+  generated_by: "Claude Code subagent (prose-gaps drafter)"
+  model: claude-sonnet-5-5
+  run: prose-gaps-vast-55
 occupations:
   - job: job/faqih
     kind: primary

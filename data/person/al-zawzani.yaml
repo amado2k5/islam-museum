@@ -9,8 +9,8 @@ label:
 names:
   - { value: "علي بن محمود بن إبراهيم بن ماخرة أبو الحسن الزوزني", kind: full }
 summary:
-  ar: "شيخ الصوفية ببغداد، ولد سنة ست وستين وثلاثمائة وأمه ماخرة كانت عجوزًا، صحب أبا الحسن الحصري وروى عن أبي عبد الرحمن السلمي، وصار شيخ الصوفية فنُسب إليه الرباط المقابل لجامع المنصور، وإنما بني للحصري والزوزني صاحب الحصري فنُسب إلى الزوزني، وكان يقول «صحبت ألف شيخ أحدهم الحصري، أحفظ عن كل شيخ حكاية». توفي في رمضان سنة إحدى وخمسين وأربعمائة ودُفن بالرباط {cite:muntazam-ibn-al-jawzi j.8 p.555}."
-  en: "Shaykh of the Sufis of Baghdad, companion of Abu'l-Hasan al-Husri and transmitter from Abd al-Rahman al-Sulami; the ribat opposite the Mansur mosque — built for al-Husri — came to bear his name, and he used to say 'I accompanied a thousand shaykhs, the first of them al-Husri, and from each I kept a tale'. Died Ramadan 451, buried in the ribat {cite:muntazam-ibn-al-jawzi j.8 p.555}."
+  ar: "أبو الحسن علي بن محمود الزوزني، شيخ الصوفية ببغداد، نسبته إلى زوزن بين هراة ونيسابور؛ كثير الأسفار سمع بدمشق من عبد الوهاب الكلابي وروى عن أبي عبد الرحمن السلمي، ونُسب إليه الرباط المقابل لجامع المنصور الذي بُني للحصري، وتوفي في رمضان سنة 451هـ عن خمس وثمانين سنة. {cite:shadharat-dhahab vol. 5 p. 222} {cite:muntazam-ibn-al-jawzi v. 16 p. 59}"
+  en: "Abu al-Hasan Ali ibn Mahmud al-Zawzani, shaykh of the Sufis in Baghdad, his nisba from Zawzan between Herat and Nishapur; a widely travelled man who heard in Damascus from Abd al-Wahhab al-Kalabi and narrated from Abu Abd al-Rahman al-Sulami; the ribat facing the Mansur mosque, built for al-Husri, came to bear his name; he died in Ramadan 451 AH aged eighty-five. {cite:shadharat-dhahab vol. 5 p. 222} {cite:muntazam-ibn-al-jawzi v. 16 p. 59}"
   fr: "Cheikh des soufis de Bagdad, compagnon d'Abou al-Hasan al-Husri et transmetteur d'Abd al-Rahman al-Sulami ; le ribat en face de la mosquée de Mansour – construite pour al-Husri – portait son nom, et il avait l’habitude de dire : « J’ai accompagné mille cheikhs, le premier d’entre eux al-Husri, et de chacun j’ai gardé une histoire ». Décédé Ramadan 451, enterré dans le ribat {cite:muntazam-ibn-al-jawzi j.8 p.555}."
   es: "Shaykh de los sufíes de Bagdad, compañero de Abu'l-Hasan al-Husri y transmisor de Abd al-Rahman al-Sulami; el ribat frente a la mezquita de Mansur —construido para al-Husri— llegó a llevar su nombre, y solía decir: «Acompañé a mil shaykhs, el primero de ellos al-Husri, y de cada uno guardé una historia». Murió en Ramadán de 451 y fue enterrado en el ribat {cite:muntazam-ibn-al-jawzi j.8 p.555}."
   ur: "بغداد کے صوفیاء کے شیخ، ابوالحسن الحسری کے ساتھی اور عبدالرحمن السلمی سے نقل کرنے والے؛ منصور مسجد کے بالمقابل رباط جو الحسری کے لیے بنائی گئی تھی، اس کا نام لے کر آیا، اور وہ کہتا تھا کہ میں نے ایک ہزار شیخوں کو ساتھ لیا، جن میں سے پہلے الحسری تھے، اور ہر ایک سے میں نے ایک کہانی لکھی تھی۔ وصال رمضان 451، رباط میں مدفون"
@@ -20,19 +20,20 @@ gender: male
 wings: [people]
 periods: [period/buyid-seljuk-fatimid-era]
 regions: [levant-iraq]
-born: { edtf: "0977~", hijri: "0366", calendar: julian, precision: year, status: tradition, derived: true, note: "ولد سنة ٣٦٦؛ التحويل مشتق {cite:muntazam-ibn-al-jawzi j.8 p.555}." }
-died: { edtf: "1059-08", hijri: "0451-09", calendar: julian, precision: month, status: tradition, derived: true, note: "رمضان ٤٥١؛ التحويل مشتق {cite:muntazam-ibn-al-jawzi j.8 p.555}." }
-roles: [scholar]
+born: { edtf: "0977~", hijri: "0366", calendar: julian, precision: year, status: tradition, derived: true, note: "Derived: Ibn al-Imad says he died in Ramadan 451 AH aged eighty-five (vol. 5 p. 223), which puts his birth at about 366 AH.", sources: [source/shadharat-dhahab] }
+died: { edtf: "1059-10", hijri: "0451-09", calendar: julian, precision: month, status: tradition, derived: true, note: "Ibn al-Imad lists him among the deaths of 451 AH, in Ramadan (vol. 5 pp. 222-223); Ibn al-Jawzi also says Ramadan of that year. The Julian month is derived.", sources: [source/shadharat-dhahab, source/muntazam-ibn-al-jawzi] }
+roles: [scholar, mystic]
 relations:
-  - { type: lived_in, target: place/baghdad, note: "From text: of Baghdad", sources: [source/muntazam-ibn-al-jawzi], confidence: low }
+  - { type: lived_in, target: place/baghdad, note: "Ibn al-Imad calls him the shaykh of the Sufis in Baghdad (vol. 5 p. 222).", sources: [source/shadharat-dhahab, source/muntazam-ibn-al-jawzi], confidence: medium }
+  - { type: traveled_to, target: place/damascus, sources: [source/shadharat-dhahab] }
   - { type: student_of, target: person/al-sulami, role: "روى عنه", sources: [source/muntazam-ibn-al-jawzi] }
 provenance:
   layer: own-research
-  source: "المنتظم لابن الجوزي ⁦(ط حيدرآباد 1357، ج8، وفيات سنة 451)⁩، قراءة آبل فيجن"
-  generated_by: "Devin (SWE-2 Medium) from Apple Vision OCR"
-  run: lib-muntazam-350-474-batch25
-sources: [source/muntazam-ibn-al-jawzi]
+  source: "Ibn al-Imad, Shadharat al-Dhahab, vol. 5 pp. 222-223; Ibn al-Jawzi, al-Muntazam, vol. 16 p. 59"
+  generated_by: "Claude Code subagent (prose-gaps drafter)"
+  model: claude-sonnet-5-5
+  run: prose-gaps-vast-55
+sources: [source/muntazam-ibn-al-jawzi, source/shadharat-dhahab]
 status:
   review: published
   completeness: 3
-

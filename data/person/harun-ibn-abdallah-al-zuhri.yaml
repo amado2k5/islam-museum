@@ -1,15 +1,15 @@
 id: person/harun-ibn-abdallah-al-zuhri
 class: person
-label: { ar: "هارون بن عبد الله الزهري", en: "Harun ibn Abdallah al-Zuhri", es: "Harun ibn Abdallah al-Zuhri", fr: "Harun ibn Abdallah al-Zuhri", ur: "ہارون بن عبداللہ الزہری" }
+label: {ar: "هارون بن عبد الله الزهري", en: "Harun ibn Abdallah al-Zuhri", es: "Harun ibn Abdallah al-Zuhri", fr: "Harun ibn Abdallah al-Zuhri", ur: "ہارون بن عبداللہ الزہری"}
 names:
-  - { kind: full, lang: ar, value: "أبو يحيى هارون بن عبد الله بن محمد بن كثير بن معن بن عبد الرحمن بن عوف الزهري المدني" }
-  - { kind: kunya, lang: ar, value: "أبو يحيى" }
-  - { kind: nisba, lang: ar, value: "الزهري" }
-roles: [muhaddith]
+  - {kind: full, lang: ar, value: "أبو يحيى هارون بن عبد الله بن محمد بن كثير بن معن بن عبد الرحمن بن عوف الزهري المدني"}
+  - {kind: kunya, lang: ar, value: "أبو يحيى"}
+  - {kind: nisba, lang: ar, value: "الزهري"}
+roles: [muhaddith, jurist, judge]
 gender: male
 summary:
-  ar: "أبو يحيى الزهري المدني، من ذرية عبد الرحمن بن عوف؛ سمع مالك بن أنس وعبد الرحمن بن زيد بن أسلم وهدامة⁦(هدام?)⁩ الزهري وعبد العزيز الدراوردي وعبد الله بن سلمة الزبيري، وروى عنه يحيى بن بكير وغيره؛ نسبه يصل ببيت الزهرة بني عبد الرحمن بن عوف {cite:tarikh-baghdad-khatib j.11 p.13}."
-  en: "Abu Yahya al-Zuhri of Medina, descended of the line of 'Abd al-Rahman b. 'Awf — among the late hearers of Malik b. Anas, transmitting also from Ibn Zayd b. Aslam, al-Darawardi and Ibn Salama al-Zubayri; Yahya b. Bukayr among his students {cite:tarikh-baghdad-khatib j.11 p.13}."
+  ar: "أبو يحيى هارون بن عبد الله الزهري العوفي، فقيه مالكي وقاضٍ نزيل بغداد، تفقه بأصحاب مالك وسمع منه، وهو أعلم من صنف في مختلف قول مالك عند أبي إسحاق الشيرازي، وولي قضاء العسكر ثم قضاء مصر؛ توفي سنة 232هـ {cite:shadharat-dhahab vol. 3 pp. 149-150} {cite:tarikh-baghdad-khatib j.11 p.13}."
+  en: "Abu Yahya Harun ibn Abd Allah al-Zuhri al-Awfi, a Maliki jurist and judge who settled in Baghdad; he studied with the companions of Malik and heard from him, was the most knowledgeable author on Malik's differing sayings according to Abu Ishaq al-Shirazi, and was judge of the army camp and then of Egypt; he died in 232 AH {cite:shadharat-dhahab vol. 3 pp. 149-150} {cite:tarikh-baghdad-khatib j.11 p.13}."
   es: "Abu Yahya al-Zuhri de Medina, descendiente de la línea de 'Abd al-Rahman b. 'Awf, se encontraba entre los últimos oyentes de Malik b. Anas, transmitiendo también de Ibn Zayd b. Aslam, al-Darawardi e Ibn Salama al-Zubayri; Yahya b. Bukayr entre sus alumnos {cite:tarikh-baghdad-khatib j.11 p.13}."
   fr: "Abu Yahya al-Zuhri de Médine, descendant de la lignée de 'Abd al-Rahman b. 'Awf — parmi les derniers auditeurs de Malik b. Anas, transmettant également d'Ibn Zayd b. Aslam, al-Darawardi et Ibn Salama al-Zubayri; Yahya b. Bukayr parmi ses élèves {cite:tarikh-baghdad-khatib j.11 p.13}."
   ur: "ابو یحییٰ الزہری مدینہ منورہ، عبدالرحمٰن بن عبدالرحمٰن کی نسل سے ہیں۔ عوف - مالک بن کے مرحوم سننے والوں میں۔ انس، ابن زید سے بھی نقل کرتے ہیں۔ اسلم، الدراوردی اور ابن سلمہ الزبیری؛ یحییٰ بی۔ بقر اپنے شاگردوں میں {cite:tarikh-baghdad-khatib j.11 p.13}۔"
@@ -19,18 +19,20 @@ wings: [people]
 themes: [scripture-and-its-sciences]
 regions: [arabia, levant-iraq]
 periods: [period/abbasid-early]
-died: { edtf: "846", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Tarikh al-Islam" }
+died: {edtf: '846', hijri: '0232', calendar: gregorian, precision: year, status: tradition, derived: true, note: 'Ibn al-Imad, Shadharat vol. 3 p. 149, annals of 232 AH; the earlier edtf 846 (from Tarikh al-Islam) is the same year.', sources: [source/shadharat-dhahab]}
 relations:
-  - { type: lived_in, target: place/medina, confidence: low, note: "Associated with Medina per the record's own summary text; relation type pending review.", sources: [source/tarikh-baghdad-khatib] }
-  - { type: student_of, target: person/malik-ibn-anas, sources: [source/tarikh-baghdad-khatib] }
+  - {type: lived_in, target: place/medina, confidence: low, note: "Associated with Medina per the record's own summary text; relation type pending review.", sources: [source/tarikh-baghdad-khatib]}
+  - {type: student_of, target: person/malik-ibn-anas, sources: [source/tarikh-baghdad-khatib]}
+  - {type: lived_in, target: place/baghdad, note: Nazil Baghdad (Ibn al-Imad vol. 3 p. 149)., sources: [source/shadharat-dhahab]}
+  - {type: lived_in, target: place/misr, note: 'Judge of Egypt (Ibn al-Imad vol. 3 p. 150, quoting al-Khatib).', sources: [source/shadharat-dhahab]}
 provenance:
   layer: own-research
-  source: "تاريخ بغداد للخطيب البغدادي ⁦(ج11، ترجمة 7349، ص13)⁩، قراءة آبل فيجن"
-  generated_by: "Devin (SWE-2 Medium) from Apple Vision OCR"
-  model: "SWE-2 Medium"
-  run: lib-tarikh-baghdad-tb6
-sources: [source/tarikh-baghdad-khatib]
-status: { review: draft, completeness: 2, generated_by: "Devin (SWE-2 Medium)" }
+  source: Ibn al-Imad, Shadharat al-Dhahab, vol. 3 pp. 149-150; al-Khatib al-Baghdadi, Tarikh Baghdad (earlier card)
+  generated_by: Claude Code subagent (prose-gaps drafter)
+  model: claude-sonnet-5-5
+  run: prose-gaps-vast-54
+sources: [source/tarikh-baghdad-khatib, source/shadharat-dhahab]
+status: {review: published, completeness: 3}
 occupations:
   - job: job/muhaddith
     kind: primary

@@ -1,13 +1,13 @@
 id: person/al-muazzam-turanshah-al-kabir
 class: person
-label: { ar: "الملك المعظم توران شاه الكبير", en: "al-Malik al-Mu'azzam Turanshah the Elder", fr: "al-Malik al-Mu‘azzam Turanshah l’Ancien", es: "al-Malik al-Mu'azzam Turanshah the Elder", ur: "المالک المعظم تورانشاہ بزرگ" }
+label: {ar: "الملك المعظم توران شاه الكبير", en: "al-Malik al-Mu'azzam Turanshah the Elder", fr: "al-Malik al-Mu‘azzam Turanshah l’Ancien", es: "al-Malik al-Mu'azzam Turanshah the Elder", ur: "المالک المعظم تورانشاہ بزرگ"}
 names:
-  - { value: "الملك المعظم أبو المفاخر صلاح الدين توران شاه", kind: full }
-born: { edtf: "1181", hijri: "0577", calendar: julian, precision: year, status: tradition, derived: true, note: "ولد سنة سبع وسبعين وخمسمائة {cite:shadharat-dhahab p. 300}." }
-died: { edtf: "1260-03~", hijri: "0658-03", calendar: julian, precision: month, status: tradition, derived: true, note: "سلم قلعة حلب بالأمان لما عجز وأدركه الموت إثر ذلك فتوفي في ربيع الأول وله ثمانون سنة {cite:shadharat-dhahab p. 300}." }
+  - {value: "الملك المعظم أبو المفاخر صلاح الدين توران شاه", kind: full}
+born: {edtf: "1181", hijri: "0577", calendar: julian, precision: year, status: tradition, derived: true, note: "ولد سنة سبع وسبعين وخمسمائة {cite:shadharat-dhahab p. 300}."}
+died: {edtf: "1260-03~", hijri: "0658-03", calendar: julian, precision: month, status: tradition, derived: true, note: "سلم قلعة حلب بالأمان لما عجز وأدركه الموت إثر ذلك فتوفي في ربيع الأول وله ثمانون سنة {cite:shadharat-dhahab p. 300}."}
 summary:
-  ar: "كبير البيت الأيوبي وكان السلطان يجله ويتأدب معه؛ سمع من يحيى الثقفي وابن صدقة الحراني وأجاز له عبد الله بن بري؛ سلم قلعة حلب بالأمان لما عجز وأدركه الموت إثر ذلك فتوفي في ربيع الأول وله ثمانون سنة {cite:shadharat-dhahab p. 300}."
-  en: "The grand old man of the Ayyubid house (b. 577) — the sultan stood in awe of him; unable to hold Aleppo's citadel he yielded it for aman and died soon after, Rabi' I 658, at eighty {cite:shadharat-dhahab p. 300}."
+  ar: "الملك المعظم أبو المفاخر ابن السلطان صلاح الدين توران شاه، ولد سنة 577هـ وسمع من يحيى الثقفي وابن صدقة الحراني، وكان كبير البيت الأيوبي؛ سلم قلعة حلب بالأمان لما عجز وتوفي إثر ذلك في ربيع الأول سنة 658هـ وله ثمانون سنة {cite:shadharat-dhahab vol. 7 p. 505}."
+  en: "al-Malik al-Mu'azzam Abu al-Mafakhir, son of Sultan Salah al-Din, Turan Shah; born in 577 AH, he heard hadith from Yahya al-Thaqafi and Ibn Sadaqa al-Harrani and was the senior figure of the Ayyubid house; he handed over the citadel of Aleppo under a guarantee of safety and died soon after, in Rabi' al-Awwal 658 AH, aged eighty {cite:shadharat-dhahab vol. 7 p. 505}."
   fr: "Le grand vieillard de la maison ayyoubide (né en 577) - le sultan se tenait dans la crainte de lui ; incapable de tenir la citadelle d'Alep, il a cédé pour aman et mourut peu de temps après, Rabi 'I 658, à quatre-vingts ans {cite:shadharat-dhahab p. 300}."
   es: "El gran anciano de la casa ayubí (n. 577) —el sultán lo veneraba; incapaz de mantener la ciudadela de Alepo, la cedió a Aman y murió poco después, en Rabi' I 658, a los ochenta años {cite:shadharat-dhahab p. 300}."
   ur: "ایوبی گھر کا عظیم الشان بوڑھا آدمی ⁦(پیدائش 577)⁩ - سلطان اس سے خوفزدہ کھڑا تھا۔ حلب کے قلعے پر قبضہ کرنے سے قاصر ہو کر اس نے اسے امان کے لیے دے دیا اور ربیع الثانی 658 کے فوراً بعد اسّی میں وفات پائی۔ 300}۔"
@@ -34,14 +34,13 @@ occupations:
     sources: [source/shadharat-dhahab]
 
 relations:
-  - { type: died_in, target: place/aleppo, sources: [source/shadharat-dhahab] }
+  - {type: died_in, target: place/aleppo, sources: [source/shadharat-dhahab]}
+  - {type: child_of, target: person/salah-al-din-yusuf-ibn-ayyub, note: "'Ibn al-sultan al-kabir Salah al-Din' in a passage the editor completes from al-'Ibar (Ibn al-Imad vol. 7 p. 505).", sources: [source/shadharat-dhahab]}
 sources: [source/shadharat-dhahab]
-status:
-  review: published
-  completeness: 3
+status: {review: published, completeness: 3}
 provenance:
   layer: own-research
-  source: "شذرات الذهب — ابن العماد ⁦(ج5، سنة 658)⁩، قراءة آبل فيجن"
-  generated_by: "Devin (SWE-2 Medium)"
-  model: "SWE-2 Medium"
-  run: prose-fill-persons-batch103
+  source: Ibn al-Imad, Shadharat al-Dhahab, vol. 7 p. 505 (annals of 658 AH; the earlier card cited p. 300 of another pagination)
+  generated_by: Claude Code subagent (prose-gaps drafter)
+  model: claude-sonnet-5-5
+  run: prose-gaps-vast-54

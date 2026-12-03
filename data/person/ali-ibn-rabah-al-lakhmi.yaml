@@ -3,8 +3,8 @@ class: person
 label: { ar: "علي بن رباح اللخمي" }
 gender: male
 summary:
-  ar: "تابعي بصري لخمي يكنى أبا عبد الله؛ ولد عام اليرموك سنة خمس عشرة وكانت له عند عبد العزيز بن مروان مكانة وهو الذي زف ابنته أم البنين لزوجها الوليد، ثم عتب عليه عبد العزيز فأغزاه إفريقية، وكان من التابعين الثلاثة الذين دخلوا الأندلس عند ابن حبيب {cite:nafh-tib-maqqari p. 314-315}."
-  en: "The Basran Lakhmi tabi'i born in the year of Yarmuk who served Abd al-Aziz b. Marwan, gave away Umm al-Banin to al-Walid, was posted to Ifriqiya in disgrace, and entered al-Andalus {cite:nafh-tib-maqqari p. 314-315}."
+  ar: "علي بن رباح اللخمي المصري، تابعي حمل عن عدد من الصحابة وولي غزو إفريقية لعبد العزيز بن مروان، وكان من علماء زمانه؛ ذكره ابن العماد في وفيات سنة 114هـ وقال إنه في عشر المائة. {cite:shadharat-dhahab vol. 2 p. 73}"
+  en: "Ali ibn Rabah al-Lakhmi al-Misri, a Successor who carried narrations from several Companions and led the Ifriqiya campaign for Abd al-Aziz ibn Marwan; one of the scholars of his time, listed by Ibn al-Imad among the deaths of 114 AH in his nineties. {cite:shadharat-dhahab vol. 2 p. 73}"
   es: "El Basran Lakhmi probablemente nació en el año de Yarmuk, quien sirvió a Abd al-Aziz b. Marwan, tras entregar a Umm al-Banin a al-Walid, fue enviado a Ifriqiya en desgracia y entró en al-Andalus {cite:nafh-tib-maqqari p. 314-315}."
   fr: "Le Basran Lakhmi est probablement né l'année de Yarmouk, qui a servi Abd al-Aziz b. Marwan, après avoir donné Umm al-Banin à al-Walid, a été envoyé à Ifriqiya en disgrâce et est entré en al-Andalus {cite:nafh-tib-maqqari p. 314-315}."
   ur: "بصران لخمی تابعی یرموک کے سال میں پیدا ہوئے جنہوں نے عبد العزیز بن عبدالعزیز کی خدمت کی۔ مروان نے ام البنین کو الولید کے حوالے کر دیا، ذلت کے ساتھ افریقیہ میں تعینات کیا گیا، اور اندلس میں داخل ہو گیا۔ 314-315}۔"
@@ -16,12 +16,16 @@ periods: [period/umayyad]
 regions: [andalus-europe, maghreb]
 provenance:
   layer: own-research
-  source: "نفح الطيب من غصن الأندلس الرطيب للمقري"
-  generated_by: "Devin (SWE-2 High) from Apple Vision OCR"
-  run: lib-nafh-tib-batch-33
-sources: [source/nafh-tib-maqqari]
-status: { review: draft, completeness: 2, generated_by: "Devin (SWE-2 High)" }
+  source: "Ibn al-Imad, Shadharat al-Dhahab, vol. 2 p. 73; earlier card: Siyar A'lam al-Nubala' p. 2779, Nafh al-Tib pp. 314-315"
+  generated_by: "Claude Code subagent (prose-gaps drafter)"
+  model: claude-sonnet-5-5
+  run: prose-gaps-vast-55
+sources: [source/nafh-tib-maqqari, source/shadharat-dhahab, source/siyar-alam-nubala-ideas-house]
+status:
+  review: published
+  completeness: 3
 born: { edtf: "636", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Tahdhib al-Kamal" }
-died: { edtf: "732", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Tahdhib al-Kamal" }
+died: { edtf: "732", hijri: "0114", calendar: gregorian, precision: year, derived: true, note: "Ibn al-Imad lists him among the deaths of 114 AH and reports a view of 117 AH (vol. 2 p. 73); Siyar A'lam al-Nubala' (p. 2779) also gives 114 AH. Gregorian year derived.", sources: [source/shadharat-dhahab] }
 relations:
+  - { type: lived_in, target: place/misr, confidence: medium, note: "Ibn al-Imad calls him al-Misri, the Egyptian (vol. 2 p. 73); the Basra edge below comes from the Nafh al-Tib summary and is kept at low confidence.", sources: [source/shadharat-dhahab] }
   - { type: lived_in, target: place/basra, note: "Place association from the person's nisba/name ⁦(بصري)⁩; denotes association, not proven residence.", sources: [source/nafh-tib-maqqari], confidence: low }
