@@ -2,18 +2,18 @@
 id: work/yt-5rtivnstqxi
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-23, source: content/ar/work/yt-5rtivnstqxi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/work/yt-5rtivnstqxi.md}
 ---
 
 ## Özet
-Ramazan'ın yirmi yedinci gecesi Londra'da yapılan bir konuşma, aralarda Kıyamet Günü üzerine okuma ve düşüncelerle serpiştirilmiş. Söylenenler, konuşmacının zamanlama için belirtilen açıklamasıdır ve bahsettiği sayılar doğru değildir.
+Müftü İsmail bin Musa'dan Londra'da Ramazan'ın yirmi yedinci gecesinde sizden bir gece namazı hadisi, Kıyamet Günü üzerine okuma ve tefekkürle birlikte. Her nokta kendi anlatımıdır, kronolojik olarak alıntılanır; numaraları izlenmez olarak işaretlenmiştir.
 
 ## Ders dakika dakika ilerliyor
-- Kıyamet Günü'nü düşünür; yeryüzü ve dağlar sarsılır. {cite:youtube-muftimenkofficial 5rTiVnsTQXI 00:37:14}
-- Tanrı'nın bir kişinin bütün gece dua etmeye dayanamayacağını bildiğini, bu yüzden mümkün olan her şeyi okumasına izin verdiğini söyler. {cite:youtube-muftimenkofficial 5rTiVnsTQXI 00:38:35}
-- Namaz kılmayı, zekat vermeyi ve Allah yolunda harcamayı teşvik eder. {cite:youtube-muftimenkofficial 5rTiVnsTQXI 00:39:04}
+- Kıyamet Günü'nü düşünür; o zaman yer ve dağlar sarsılacaktır. {cite:youtube-muftimenkofficial 5rTiVnsTQXI 00:37:14}
+- Tanrı, insanların tüm gece duasını tamamlayamayacağını söyler, bu yüzden kolay olanı okumalarına izin verir. {cite:youtube-muftimenkofficial 5rTiVnsTQXI 00:38:35}
+- Dua etmeyi, zekat vermeyi ve Tanrı'ya borç vermeyi teşvik eder. {cite:youtube-muftimenkofficial 5rTiVnsTQXI 00:39:04}
 
 ## Gitmedi
-- Öğretim görevlisinin belirttiği sayılar ve yaşlar onun ifadesinden alınmıştır ve bir kaynakla karşılaştırılmamıştır.
-- Otomatik metnin yanlış yüklendiği bölümler çıkarıldı.
+- Kayıttaki numaralar ve yaşlar onlara aittir ve herhangi bir kaynakla doğrulanmamıştır.
+- AutoText tarafından bozulan bölümler silindi.

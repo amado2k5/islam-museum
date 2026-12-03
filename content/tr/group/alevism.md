@@ -2,14 +2,14 @@
 id: group/alevism
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/group/alevism.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/group/alevism.md}
 ---
 
-## Özet
-Alevilik, Ali, Ehl el-Beyt, Ojaq zincirleri ve {cite:dressler-writing-religion-2013} toplantılarına bağlılık etrafında şekillenen Anadolu dini ve kültürel bir harekettir.
+## Genel Bakış
+Alevilik, Ali ve Ehl-el-Beyt'e, Ojak azizlerinin soylarına ve Değerler Derneği'ne ibadetle ilgili Anadolu dini ve kültürel bir harekettir {cite:dressler-writing-religion-2013}.
 
-## Görüşler
-- **Sünni Sınıflandırma:** Ali'deki aşırılıkla ilişkilendirilen hareketler — Nusayriler dahil — Al-Shahrastani {cite:milal-nihal-shahrastani} tarafından mezhep kitaplarında aşırı mezhepler arasında sınıflandırılmıştır.
-- **Akademik Araştırma:** 'Aleviler', geç Osmanlılar ve Türk Cumhuriyeti bağlamında, Kızılbaşı sadakat sınıfları ve aziz soylarının {cite:dressler-writing-religion-2013} üzerinde kristalleşen bir gruptur.
-- **Kendisinin tanımı:** Ali'nin yolu — Ehlülbeyt'in miras yoluyla evcek ve cami konseyi {cite:dressler-writing-religion-2013} yerine miras yoluyla liderliği.
+## Perspektifler
+- **Sünni Sınıflandırma:** Ali ile ilgili aşırılıkla bağlantılı akımlar — Nusayriler dahil — Şahristani'nin sapkınlığındaki gulyabaniler arasında sınıflandırılmıştır {cite:milal-nihal-shahrastani}.
+- **Akademik:** 'Aleviler', geç Osmanlı ve Türk Cumhuriyeti bağlamında Kızılbaş sadakati ve azizlerin soy sınıfları etrafında kurulmuş bir kategoridir {cite:dressler-writing-religion-2013}.
+- **Kendini Tanımlama:** Ali'nin Yolu — Cami yerine değil, kalıtsal Ujjak ve Jim soyları aracılığıyla Ehlül-Beyt'e bağlılık {cite:dressler-writing-religion-2013}.
