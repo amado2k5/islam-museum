@@ -6,7 +6,7 @@ translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/abu-tahir-al-qarmati.md}
 ---
 ## Visión general
-Abu Tahir Sulayman al-Qarmati, hijo de [[person/abu-said-al-qarmati|Abu Said al-Qarmati]]. Se hizo conocido por su ataque contra los peregrinos en La Meca y por tomar la Piedra Negra. {cite:tarikh-khulafa-minhaj-1434 p.592-593}
+Abu Tahir Sulayman al-Qarmati, hijo de [[person/abu-said-al-jannabi|Abu Said al-Qarmati]]. Se hizo conocido por su ataque contra los peregrinos en La Meca y por tomar la Piedra Negra. {cite:tarikh-khulafa-minhaj-1434 p.592-593}
 
 ## El ataque a La Meca
 Al-Suyuti relata que atacó la caravana de peregrinos en la Mezquita Sagrada el día de Tarwiya en el año 317 H. Mató a los peregrinos y arrojó a los muertos al pozo de Zamzam. Rompió la Piedra Negra con una maza y la sacó; permaneció con ellos durante más de veinte años, hasta que fue devuelto al califato de al-Muti. {cite:tarikh-khulafa-minhaj-1434 p.592-593}

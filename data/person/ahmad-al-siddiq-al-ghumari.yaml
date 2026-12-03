@@ -1,12 +1,17 @@
 id: person/ahmad-al-siddiq-al-ghumari
 class: person
+aliases: [person/ahmad-al-ghumari]   # the same Moroccan hadith scholar (1902-1960) filed twice; merged 3 Dec 2026 on a research decision (the same man filed twice), the old id still resolves
+tags: [ulama-browser]
 label:
   ar: "أحمد بن الصديق الغماري"
   en: "Ahmad al-Ghumari"
   fr: "Ahmad al-Ghumari"
   es: "Ahmad al-Ghumari"
   ur: "احمد الغماری"
-roles: [muhaddith]
+names:
+  - { kind: alternate, lang: ar, value: "أحمد الغماري" }
+  - { kind: alternate, lang: ar, value: "أبو الفيض الغماري" }
+roles: [muhaddith, scholar]
 gender: male
 summary:
   ar: "أحمد بن محمد بن الصديق بن أحمد، أبو الفيض الغماري الحسني الأزهري، متفقه شافعي مغربي من نزلاء طنجة، تعلم في الأزهر واستقر وتوفي بالقاهرة، من كتبه رياض التنزيه ومطالع البدور وإبراز الوهم المكنون. يذكر الزركلي وفاته سنة 1380 هـ."
@@ -19,9 +24,9 @@ summary:
 wings: [people]
 regions: [maghreb]
 periods: [period/contemporary-era]
-born: { edtf: "1902", precision: year, status: tradition, derived: true }
-died: { edtf: "1961", precision: year, status: tradition, derived: true }
-sources: [source/al-aalam, source/wikidata, source/alam-zirikli-dar-al-ilm-2002]
+born: { edtf: "1902", precision: year, status: tradition, derived: true, note: "Born at Tangier in 1902 (Wikipedia, carried from the merged record); al-Zirikli gives no year of birth.", sources: [source/wikipedia-ahmad-al-ghumari] }
+died: { edtf: "1960", hijri: "1380", calendar: gregorian, precision: year, status: tradition, derived: true, note: "al-Zirikli, al-A'lam vol. 1 p. 253, prints 1380 AH = 1960 CE, and Wikipedia gives 1960; the earlier value 1961 is given by neither.", sources: [source/alam-zirikli-dar-al-ilm-2002, source/wikipedia-ahmad-al-ghumari] }
+sources: [source/al-aalam, source/wikidata, source/alam-zirikli-dar-al-ilm-2002, source/wikipedia-ahmad-al-ghumari]
 external_ids:
   wikidata: Q3793274
   viaf: "69260524"
@@ -44,3 +49,8 @@ relations:
   - { type: lived_in, target: place/maghreb, note: "Place association from the person's nisba/name ⁦(المغربي)⁩; denotes association, not proven residence.", sources: [source/al-aalam], confidence: low }
   - { type: lived_in, target: place/tanja, note: "al-Zirikli, vol. 1 p. 253: lived at Tangier for a time", sources: [source/alam-zirikli-dar-al-ilm-2002], confidence: low }
   - { type: died_in, target: place/cairo, note: "al-Zirikli, vol. 1 p. 253: settled and died in Cairo", sources: [source/alam-zirikli-dar-al-ilm-2002], confidence: high }
+faith:
+  - value: unknown
+    basis: unknown
+    note: "Moroccan Sunni hadith master of the Ghumari family. This attestation is preserved here, but under the two-independent-sources rule for modern figures a single source does not settle a school or order, so the value is recorded as unknown."
+    sources: [source/wikipedia-ahmad-al-ghumari]

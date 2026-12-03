@@ -8,6 +8,4 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google 
 ---
 ## Resumen
 
-Un Compañero, hijo de Ali ibn Abi Talib.
-
-{cite:al-aalam}
+Hijo de Ali ibn Abi Talib. El museo no registra ninguna fuente que lo haga Compañero, así que no figura entre los Compañeros hasta que se lea una fuente completa.

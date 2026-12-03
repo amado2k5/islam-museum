@@ -5,7 +5,7 @@ source_lang: ar
 translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Abu Tahir Sulayman al-Qarmati, son of [[person/abu-said-al-qarmati|Abu Said al-Qarmati]]. He became known for his attack on the pilgrims at Mecca and for taking the Black Stone. {cite:tarikh-khulafa-minhaj-1434 p.592-593}
+Abu Tahir Sulayman al-Qarmati, son of [[person/abu-said-al-jannabi|Abu Said al-Qarmati]]. He became known for his attack on the pilgrims at Mecca and for taking the Black Stone. {cite:tarikh-khulafa-minhaj-1434 p.592-593}
 
 ## The attack on Mecca
 Al-Suyuti relates that he attacked the pilgrims' caravan in the Sacred Mosque on the day of Tarwiya in 317 AH. He killed the pilgrims and threw the dead into the Zamzam well. He broke the Black Stone with a mace and pulled it out; it stayed with them for more than twenty years, until it was returned in the caliphate of al-Muti. {cite:tarikh-khulafa-minhaj-1434 p.592-593}

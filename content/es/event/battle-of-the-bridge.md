@@ -11,7 +11,7 @@ La batalla del Puente, también llamada "el día de Qass al-Natif", se libró en
 ## El curso de la batalla
 Abu Ubayd ordenó la construcción del puente, y la gente de Baniqya lo ayudó. Luego, los musulmanes cruzaron y se encontraron con Dhu al-Hajib, quien contaba con cuatro mil hombres armados y uno o más elefantes. Lucharon con gran ferocidad y los musulmanes sufrieron numerosas heridas. {cite:futuh-buldan-maarif-1407 p.351-352}
 
-[[person/salit-ibn-qays|Sulayt ibn Qays]] le recordó a Abu Ubayd que le había prohibido cortar el puente, y luchó hasta que lo mató. Entonces Abu Ubayd golpeó la trompa del elefante, y [[person/abu-muhjan-al-thaqafi|Abu Mihjan al-Thaqafi]] golpeó su pata, y Abu Ubayd murió. Se dice que el elefante se arrodilló sobre él. {cite:futuh-buldan-maarif-1407 p.351-352}
+[[person/salit-ibn-qays|Sulayt ibn Qays]] le recordó a Abu Ubayd que le había prohibido cortar el puente, y luchó hasta que lo mató. Entonces Abu Ubayd golpeó la trompa del elefante, y [[person/abu-mihjan-al-thaqafi|Abu Mihjan al-Thaqafi]] golpeó su pata, y Abu Ubayd murió. Se dice que el elefante se arrodilló sobre él. {cite:futuh-buldan-maarif-1407 p.351-352}
 
 ## Tras su muerte
 Su hermano al-Hakam tomó el estandarte y fue asesinado, luego su hijo Jabr fue asesinado. Entonces [[person/al-muthanna-ibn-haritha|al-Muthanna ibn Haritha]] lo tomó por un tiempo y se retiró con el pueblo. {cite:futuh-buldan-maarif-1407 p.351-352}

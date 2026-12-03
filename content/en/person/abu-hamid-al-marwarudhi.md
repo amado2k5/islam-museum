@@ -29,3 +29,6 @@ Al-Zirikli names him Ahmad ibn Amir ibn Bishr ibn Hamid, a jurist, one of the gr
 Ibn al-Imad lists him among the deaths of 362 AH as Ahmad ibn Amir ibn Bishr, the Shafi'i, author of works and companion of Abu Ishaq al-Marwazi, an imam whose dust could not be overtaken, from whom the people of Basra studied jurisprudence. He quotes al-Isnawi that he was Ahmad ibn Bishr ibn Amir al-Amiri al-Marwarudhi, who settled in Basra and from whom its jurists took, who commented on al-Muzani's Mukhtasar, wrote the grand book al-Jami' in the school and a work on the principles of jurisprudence, and died in 362 AH. The text adds that Abu Ishaq made Amir his father and Bishr his grandfather, and that the correct order is the reverse, Ahmad ibn Bishr ibn Amir. {cite:shadharat-dhahab vol. 4 p. 327}
 
 The four books agree on a death in 362 AH and differ on the order of the names in his lineage; no choice is made between the two orders here.
+
+## Not to be confused
+Ibn Khallikan names him al-Marwarrudhi and says that the nisba to Marwarrudh is both Marwarrudhi and Marwazi, so he appears as Abu Hamid al-Marwazi in some sources; he is one man, who died in 362 AH. He is not to be mistaken for Abu Hamid al-Marwazi Ahmad ibn al-Husayn ibn Ali, known as Ibn al-Tabari, the chief judge of Khurasan, whom al-Zirikli enters with a death in 376 AH. {cite:al-aalam vol. 1 p. 114}
