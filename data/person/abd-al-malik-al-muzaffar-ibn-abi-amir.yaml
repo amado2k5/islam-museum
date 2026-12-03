@@ -14,7 +14,7 @@ roles: [vizier, ruler]
 wings: [people]
 periods: [period/crusades-ayyubid-mamluk]
 regions: [andalus-europe, maghreb]
-died: { edtf: "1008", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Bayan al-Mughrib (Ibn Idhari: d. 399 AH)" }
+died: { edtf: "1008", hijri: "0399", calendar: gregorian, precision: year, derived: true, note: "Al-Zirikli, al-A'lam vol. 4 p. 163: died 399 AH = 1008 CE; the date-enrichment pass (al-Bayan al-Mughrib, Ibn Idhari: d. 399 AH) agrees.", sources: [source/al-aalam] }
 relations:
   - { type: lived_in, target: place/maghreb, note: "Only the record-level region (andalus-europe) is attested; broad-region edge flagged for review.", sources: [source/nafh-tib-maqqari], confidence: low }
   - { type: child_of, target: person/al-mansur-ibn-abi-amir, sources: [source/nafh-tib-maqqari] }
@@ -23,7 +23,7 @@ provenance:
   source: "نفح الطيب من غصن الأندلس الرطيب للمقري"
   generated_by: "Devin (SWE-2 High) from Apple Vision OCR"
   run: lib-nafh-tib-batch-30
-sources: [source/nafh-tib-maqqari]
+sources: [source/nafh-tib-maqqari, source/al-aalam]
 status: { review: draft, completeness: 2, generated_by: "en label draft (Claude Haiku 5.5, batch 1); Devin (SWE-2 High)" }
 occupations:
   - job: job/vizier

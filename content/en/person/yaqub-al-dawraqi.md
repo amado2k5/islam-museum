@@ -22,3 +22,9 @@ Ya'qub al-Dawraqi was one of the greatest hadith scholars of Baghdad; he gathere
 - Taqrib al-Tahdhib, entry 7812 (Majmu'at al-kutub scan, p. 680).
 - "Died year two and fifty" in the scan is completed to "two hundred" by the context and his stated age.
 - He is mentioned with his brother Ahmad ibn Ibrahim al-Dawraqi in the kunya section of the same edition.
+
+## In al-Zirikli: al-A'lam
+
+Al-Zirikli has an entry for Ya'qub ibn Ibrahim ibn Kathir ibn Zayd ibn Aflah al-Abdi, Abu Yusuf, dates his life 166-252 AH (782-866 CE), and calls him "the hadith scholar of Iraq in his age", "reliable, a memoriser, exacting", from whom "the six imams took", with a Musnad in hadith. {cite:al-aalam vol. 8 p. 194} He writes the ancestor's name as Aflah where al-Taqrib, quoted above, has Aqlah. {cite:al-aalam vol. 8 p. 194}
+
+He explains the nisba: al-Dawraqi comes from wearing the dawraqiyya, tall caps that ascetics wore at that time, and the word later came to be applied to any ascetic. {cite:al-aalam vol. 8 p. 194}

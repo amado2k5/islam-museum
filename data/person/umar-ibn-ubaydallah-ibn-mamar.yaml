@@ -11,10 +11,11 @@ summary:
   id: "Umar ibn Ubayd Allah ibn Mu'ammar al-Taymi; ia bersama Abd al-Rahman ibn Samura, salah satu bangsawan Sijistan, dalam penaklukan Kabul, dan ia bersekutu dengan al-Muhallab ibn Abi Safra sebagai kabar gembira penaklukan."
 periods: [period/umayyad]
 wings: [people]
-died: { edtf: "701", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Tarikh al-Tabari; Tahdhib al-Tahdhib" }
+born: { edtf: "642", hijri: "0022", calendar: gregorian, precision: year, status: tradition, note: "22 AH = 642 CE as al-Zirikli gives them. {cite:al-aalam vol. 5 p. 54}", sources: [source/al-aalam] }
+died: { edtf: "701", hijri: "0082", calendar: gregorian, precision: year, status: tradition, note: "82 AH = 701 CE as al-Zirikli gives them. {cite:al-aalam vol. 5 p. 54}", sources: [source/al-aalam] }
 relations:
   - { type: traveled_to, target: place/kabul, sources: [source/futuh-buldan-maarif-1407] }
-sources: [source/futuh-buldan-maarif-1407]
+sources: [source/futuh-buldan-maarif-1407, source/al-aalam]
 status: { review: draft, completeness: 1 }
 provenance:
   layer: own-research

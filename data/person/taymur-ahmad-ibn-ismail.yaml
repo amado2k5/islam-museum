@@ -22,7 +22,7 @@ periods: [period/modern-era]
 regions: [egypt-nile]
 story_roles:
   - { role: scholar, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
-sources: [source/mawsuat-a3lam-ulama-adaba]
+sources: [source/mawsuat-a3lam-ulama-adaba, source/al-aalam]
 status:
   review: published
   completeness: 3
@@ -33,4 +33,6 @@ provenance:
   model: "SWE-2 Medium"
   run: prose-fill-persons-batch62
 relations:
+  - { type: born_in, target: place/cairo, confidence: high, note: "Al-Zirikli: born and died in Cairo. {cite:al-aalam vol. 1 p. 100}", sources: [source/al-aalam] }
+  - { type: died_in, target: place/cairo, confidence: high, note: "Al-Zirikli: born and died in Cairo. {cite:al-aalam vol. 1 p. 100}", sources: [source/al-aalam] }
   - { type: lived_in, target: place/cairo, confidence: low, note: "The only place named in the record; specific residence or role there is assumed from context but not separately documented.", sources: [source/mawsuat-a3lam-ulama-adaba] }

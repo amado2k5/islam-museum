@@ -7,7 +7,7 @@ gender: male
 roles: [jurist, historian]
 traditions: [sunni]
 born: { edtf: "1766", hijri: "1180", calendar: gregorian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
-died: { edtf: "1827", hijri: "1242", calendar: gregorian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
+died: { edtf: "1827", hijri: "1242", calendar: gregorian, precision: year, status: tradition, note: "1242 AH spans 1826 and 1827 CE; al-Zirikli gives 1826 CE, and a note to his entry records other years (1240, 1250, 1248 AH). {cite:al-aalam vol. 4 p. 206}", sources: [source/mawsuat-a3lam-ulama-adaba, source/al-aalam] }
 summary:
   ar: "فقيه وأديب وشاعر ومؤرخ نجدي، له مشاركات في أنواع من العلوم."
   en: "A jurist, man of letters, poet and historian from Najd, with contributions across several fields of learning."
@@ -22,7 +22,7 @@ periods: [period/gunpowder-empires]
 regions: [arabia]
 story_roles:
   - { role: jurist, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
-sources: [source/mawsuat-a3lam-ulama-adaba]
+sources: [source/mawsuat-a3lam-ulama-adaba, source/al-aalam]
 status:
   review: published
   completeness: 3

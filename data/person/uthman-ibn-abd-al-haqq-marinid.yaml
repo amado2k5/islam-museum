@@ -16,6 +16,7 @@ summary:
   id: "Abu Sa'id Uthman ibn Abd al-Haqq al-Marini memimpin Banu Marin setelah kematian ayahnya pada tahun 614 H. Ia memberontak melawan ayah dan saudaranya Idris hingga ia sembuh dari para pembunuh mereka. Ia memimpin rakyat melintasi Maghreb, mempelajari rute dan bangsa mereka, serta mengenakan denda kepada rakyat mereka hingga sebagian besar bergabung dengan ordonya. Zawa'in dan suku-suku Hawara, Zakara, Tasawul, Meknasa, Toba, Kastilia, Sidrata, Bahlulu. la, dan Madinah bersumpah setia kepada mereka, mengenakan pajak kepada mereka, membagi-bagi di antara mereka, dan memberlakukan pajak yang diketahui pada provinsi barat Fez, Tazi, Meknasa, dan Qasr Katama untuk menghentikan perampokan mereka. Ia menyerang Zanata pada tahun 620 H, memperkuat keterlibatan mereka hingga mereka tunduk. Ia kemudian berbalik ke arah angin Azghar dan Al-Habt, memperkuat mereka, dan memusnahkan mereka. Ia melanjutkan praktik ini hingga ia meninggal dalam pembunuhan Alja pada tahun 637 H."
 gender: male
 roles: [ruler]
+born: { edtf: "1197", hijri: "0593", calendar: gregorian, precision: year, status: tradition, note: "593 AH = 1197 CE as al-Zirikli gives them. {cite:al-aalam vol. 4 p. 207}", sources: [source/al-aalam] }
 died:
   edtf: "1239"
   hijri: "0637"
@@ -23,9 +24,10 @@ died:
   precision: year
   status: tradition
   derived: true
-  note: اغتالته علجة سنة 637هـ؛ التحويل مشتق.
+  note: اغتالته علجة سنة 637هـ؛ التحويل مشتق. وعند الزركلي أنه توفي سنة 638هـ، وفي هامشه أن المقريزي يجعل مقتله سنة 637هـ {cite:al-aalam vol. 4 p. 207}.
   sources:
   - source/tarikh-ibn-khaldun-ibar
+  - source/al-aalam
 wings: [people]
 periods: [period/crusades-ayyubid-mamluk]
 regions: [maghreb]
@@ -34,6 +36,7 @@ relations:
 - { type: "child_of", target: "person/abd-al-haqq-ibn-mahyu", sources: [source/tarikh-ibn-khaldun-ibar] }
 sources:
 - source/tarikh-ibn-khaldun-ibar
+- source/al-aalam
 provenance:
   layer: own-research
   source: ابن خلدون، العبر — إمارة عثمان بن عبد الحق، ص1904 ⁦(طبعة هيليوبوليس)⁩

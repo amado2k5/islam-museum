@@ -17,3 +17,11 @@ Mu'izz al-Dawla sent against him his vizier Abu Ja'far al-Saymari, who fought hi
 
 ## His death
 Ibn al-Athir reports that he died in the year 369 AH, after the kings and caliphs had sought him for forty years, and that he died of natural causes. His son al-Hasan succeeded him {cite:kamil-ibn-al-athir p.514}.
+
+## In al-Zirikli: al-A'lam
+
+Al-Zirikli calls Imran ibn Shahin "head of the Shahini emirate in the marshes (al-Bati'a) and its founder" and gives his death as 369 AH (979 CE). {cite:al-aalam vol. 5 p. 70} He says his origin was from al-Jami'da, in the district of [[place/wasit|Wasit]], of unknown lineage, raised in the Sawad, and that he claimed descent from the Banu Sulaym. {cite:al-aalam vol. 5 p. 70}
+
+In his account Imran was wanted for bloodshed and fled to the [[place/bataih|marshes]], where he took shelter in the reed-beds hunting fish and birds; fishermen joined him and robbers gathered around him, so that his following and power grew, and he built strongholds. The government of Wasit could not deal with him; he took al-Jami'da and his rule spread through the marsh country. {cite:al-aalam vol. 5 p. 71}
+
+[[person/muizz-al-dawla|Mu'izz al-Dawla]] sent an army from Baghdad in 338 AH, which Imran defeated; further battles ended in a peace by which the emirate of the marsh stayed with Imran. {cite:al-aalam vol. 5 p. 71} Mu'izz al-Dawla and, after him, his son tried to subdue him but weakened, and Imran remained an inaccessible emir for forty years from the start of his rising and died in his bed; his sons inherited the emirate after him, but it did not last long. {cite:al-aalam vol. 5 p. 71}

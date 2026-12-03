@@ -19,8 +19,8 @@ summary:
 wings: [people]
 regions: [levant-iraq]
 periods: [period/buyid-seljuk-fatimid-era]
-born: { edtf: "1008", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Siyar A'lam al-Nubala (al-Dhahabi) Confirmed on 13 November 2026 against Wikidata Q124498884 (P569, a statement with a reference), item revision 2512943614.", sources: [source/wikidata] }
-died: { edtf: "1098", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Siyar A'lam al-Nubala (al-Dhahabi) Confirmed on 13 November 2026 against Wikidata Q124498884 (P570, a statement with a reference), item revision 2512943614.", sources: [source/wikidata] }
+born: { edtf: "1008", hijri: "0398", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Siyar A'lam al-Nubala (al-Dhahabi) Confirmed on 13 November 2026 against Wikidata Q124498884 (P569, a statement with a reference), item revision 2512943614.", sources: [source/wikidata] }
+died: { edtf: "1098", hijri: "0491", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Siyar A'lam al-Nubala (al-Dhahabi) Confirmed on 13 November 2026 against Wikidata Q124498884 (P570, a statement with a reference), item revision 2512943614.", sources: [source/wikidata] }
 occupations:
   - job: job/muhaddith
     kind: primary

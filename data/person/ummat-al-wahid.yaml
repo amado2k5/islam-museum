@@ -7,10 +7,10 @@ label:
   fr: "Ummat al-Wahid"
   ur: "امت الواحد"
 roles: [scholar]
-gender: male
+gender: female
 summary:
-  ar: "بطاقة أولية لأمة الواحد بنت الحسين المحاملي؛ لم تُراجع ترجمته على الصفحة بعد."
-  en: "Draft card for Ummat al-Wahid; the entry is not yet checked on the page."
+  ar: "أمة الواحد، ابنة القاضي الحسين بن إسماعيل المحاملي، فقيهة شافعية مفتية؛ حفظت القرآن والفقه والنحو والفرائض والعلوم، وكانت تفتي مع أبي علي بن أبي هريرة، وتوفيت سنة 377هـ {cite:shadharat-dhahab vol. 4 p. 407}."
+  en: "Ummat al-Wahid, daughter of the qadi al-Husayn ibn Isma'il al-Mahamili, a Shafi'i jurist who issued fatwas; she memorised the Qur'an, fiqh, grammar, inheritance law and the sciences, gave fatwas with Abu Ali ibn Abi Hurayra, and died in 377 AH {cite:shadharat-dhahab vol. 4 p. 407}."
   es: "Ficha preliminar para Ummat al-Wahid; la entrada aún no ha sido revisada en la página."
   fr: "Fiche de candidature pour Ummat al-Wahid; l'inscription n'est pas encore cochée sur la page."
   ur: "امۃ الواحد کے لیے کارڈ کا مسودہ؛ صفحہ پر اندراج ابھی تک چیک نہیں کیا گیا ہے۔"
@@ -22,7 +22,7 @@ periods: [period/buyid-seljuk-fatimid-era]
 died: { edtf: "988", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Tarikh Baghdad (al-Khatib al-Baghdadi) Confirmed on 13 November 2026 against Wikidata Q20390294 (P570, a statement with a reference), item revision 2544806475.", sources: [source/wikidata] }
 relations:
   - { type: born_in, target: place/baghdad, sources: [source/wikidata], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q1530)" }
-sources: [source/al-aalam]
+sources: [source/al-aalam, source/shadharat-dhahab, source/siyar-alam-nubala-ideas-house]
 external_ids:
   wikidata: Q20390294
 provenance:

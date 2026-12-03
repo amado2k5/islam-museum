@@ -6,7 +6,7 @@ names:
 gender: male
 roles: [companion]
 traditions: [sunni]
-born: { edtf: "0641", hijri: "0021", calendar: julian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
+born: { edtf: "0600~", calendar: julian, precision: decade, status: tradition, derived: true, note: "Ibn al-Imad has him say he was thirty on the day of the Farewell Pilgrimage, which he reckons as a hundred and six years at death in 86 AH, so about twenty years before the Hijra; the earlier value of 21 AH is contradicted by this and by his being a Companion. {cite:shadharat-dhahab vol. 1 p. 351}", sources: [source/shadharat-dhahab] }
 died: { edtf: "0705", hijri: "0086", calendar: julian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
 summary:
   ar: "صحابي من قيس غيلان، ينتسب إلى باهلة، وتتفق المصادر على نسبه إليها مع اختلاف في اسمه."
@@ -23,9 +23,10 @@ regions: [arabia]
 story_roles:
   - { role: companion, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
 relations:
+  - { type: lived_in, target: place/homs, confidence: high, note: "Ibn al-Imad: a resident of Hims. {cite:shadharat-dhahab vol. 1 p. 351}", sources: [source/shadharat-dhahab] }
   - { type: member_of, target: group/sahaba, sources: [source/mawsuat-a3lam-ulama-adaba] }
   - { type: lived_in, target: place/medina, confidence: low, note: "Companion-era figure of the Medinan community (regions: arabia).", sources: [source/mawsuat-a3lam-ulama-adaba] }
-sources: [source/mawsuat-a3lam-ulama-adaba]
+sources: [source/mawsuat-a3lam-ulama-adaba, source/shadharat-dhahab]
 status:
   review: published
   completeness: 3

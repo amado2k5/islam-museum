@@ -1,6 +1,6 @@
 id: person/sultan-mahmud-ibn-muhammad
 class: person
-label: { ar: "السلطان محمود بن محمد بن ملكشاه" }
+label: { ar: "السلطان محمود بن محمد بن ملكشاه", en: "Sultan Mahmud ibn Muhammad ibn Malikshah" }
 names:
   - { value: "مغيث الدين السلطان محمود بن السلطان محمد بن ملكشاه بن ألب أرسلان السلجوقي", kind: full }
 summary:
@@ -25,6 +25,7 @@ died:
   derived: true
   note: "توفي يوم الخميس منتصف شوال سنة خمس وعشرين وخمسمائة بباب أصبهان ودفن بها {cite:shadharat-dhahab p. 557}؛ التحويل مشتق."
 relations:
+  - { type: died_in, target: place/hamadan, confidence: low, note: "Al-Zirikli says he died at Hamadan aged about twenty-seven; Ibn al-Imad says at the gate of Isfahan. The sources differ. {cite:al-aalam vol. 7 p. 181}", sources: [source/al-aalam] }
   - { type: child_of, target: person/muhammad-ibn-malikshah, sources: [source/shadharat-dhahab] }
   - { type: died_in, target: place/isfahan, sources: [source/shadharat-dhahab] }
   - { type: died_in, target: place/isbahan, sources: [source/shadharat-dhahab] }
@@ -35,7 +36,7 @@ provenance:
   generated_by: "Devin (SWE-2 Medium)"
   model: "SWE-2 Medium"
   run: prose-fill-persons-batch105
-sources: [source/shadharat-dhahab]
+sources: [source/shadharat-dhahab, source/al-aalam]
 status:
   review: published
   completeness: 3

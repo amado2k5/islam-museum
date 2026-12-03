@@ -1,12 +1,14 @@
 id: person/yahya-ibn-yahya-al-ghassani
 class: person
-label: { ar: "يحيى بن يحيى الغساني" }
+label: { ar: "يحيى بن يحيى الغساني", en: "Yahya ibn Yahya al-Ghassani" }
 names:
   - { kind: full, lang: ar, value: "يحيى بن يحيى الغساني" }
+  - { kind: full, lang: ar, value: "يحيى بن يحيى بن قيس بن حارثة الغساني، أبو عثمان" }
 gender: male
 roles: [jurist]
 traditions: [sunni]
 summary:
+  en: "Yahya ibn Yahya al-Ghassani, mufti of the people of Damascus in his time; al-Shirazi gives his death in 135 AH and al-Zirikli in 133 AH, and after him the fatwa in Syria was confirmed on the school of al-Awza'i and Sa'id ibn Abd al-Aziz {cite:tabaqat-fuqaha-abbas-1981 p. 41} {cite:al-aalam vol. 8 p. 176}."
   ar: "مفتي أهل دمشق في زمانه، هلك سنة خمس وثلاثين ومائة؛ وثبتت الفتيا بالشام بعده على مذهب الأوزاعي وسعيد بن عبد العزيز {cite:tabaqat-fuqaha-abbas-1981 p. 41}."
   tr: "Kendi döneminde Şam halkının müftüsü, yüz otuz beşinci yılda vefat etti; ondan sonra Levant'ta fetvalar Al-Awza'i ve Sa'id ibn Abd al-Aziz mezhebine göre belirlendi {cite:tabaqat-fuqaha-abbas-1981 p. 41}."
   id: "Mufti rakyat Damaskus pada masanya meninggal pada tahun seratus tiga puluh lima; fatwa di Levant setelahnya ditetapkan menurut mazhab Al-Awza'i dan Sa'id ibn Abd al-Aziz {cite:tabaqat-fuqaha-abbas-1981 p. 41}."
@@ -17,7 +19,8 @@ regions: [levant-iraq]
 died: { hijri: "0135", edtf: "0752~", calendar: julian, precision: year, status: tradition, derived: true, note: "الشيرازي: هلك سنة خمس وثلاثين ومائة ⁦(PDF ص41)⁩.", sources: [source/tabaqat-fuqaha-abbas-1981] }
 relations:
   - { type: lived_in, target: place/damascus, sources: [source/tabaqat-fuqaha-abbas-1981] }
-sources: [source/tabaqat-fuqaha-abbas-1981]
+born: { edtf: "683", hijri: "0064", calendar: gregorian, precision: year, status: tradition, note: "64 AH = 683 CE as al-Zirikli gives them. {cite:al-aalam vol. 8 p. 176}", sources: [source/al-aalam] }
+sources: [source/tabaqat-fuqaha-abbas-1981, source/al-aalam]
 provenance:
   layer: "own-research"
   source: "طبقات الفقهاء ⁦(تحقيق إحسان عباس)⁩ PDF ص41–43"

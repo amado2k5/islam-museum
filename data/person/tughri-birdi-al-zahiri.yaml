@@ -16,7 +16,7 @@ roles: [emir, general]
 wings: [people]
 periods: [period/mongol-post-mongol]
 regions: [levant-iraq]
-died: { edtf: "1412-04-23~", hijri: "0815-01-16", calendar: julian, precision: day, status: tradition, derived: true, note: "يوم الخميس سادس عشر المحرم 815؛ التحويل مشتق {cite:shadharat-dhahab p. 118}", sources: [source/shadharat-dhahab] }
+died: { edtf: "1412-04-28~", hijri: "0815-01-16", calendar: julian, precision: day, status: tradition, derived: true, note: "يوم الخميس سادس عشر المحرم 815؛ التحويل مشتق {cite:shadharat-dhahab p. 118}", sources: [source/shadharat-dhahab] }
 provenance:
   layer: own-research
   source: "شذرات الذهب — ابن العماد ⁦(ط مكتبة المثنى 1351، ج7، سنة 815)⁩، قراءة آبل فيجن"
@@ -35,6 +35,8 @@ occupations:
     note: "merge-map link from role 'general', Job Browser linking wave"
     sources: [source/shadharat-dhahab]
 relations:
+  - { type: buried_in, target: place/damascus, confidence: medium, note: "Buried at the tomb of Amir Tanam in the Maydan al-Hasa, Damascus. {cite:shadharat-dhahab vol. 9 p. 164}", sources: [source/shadharat-dhahab] }
+  - { type: died_in, target: place/damascus, confidence: high, note: "Ibn al-Imad: he died in office as governor of Damascus. {cite:shadharat-dhahab vol. 9 p. 164}", sources: [source/shadharat-dhahab] }
   - { type: ruled_over, target: place/damascus, sources: [source/shadharat-dhahab] }
   - { type: ruled_over, target: place/aleppo, sources: [source/shadharat-dhahab] }
 sources: [source/shadharat-dhahab]

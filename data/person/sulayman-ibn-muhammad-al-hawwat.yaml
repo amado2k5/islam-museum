@@ -22,7 +22,7 @@ periods: [period/gunpowder-empires]
 regions: [maghreb]
 story_roles:
   - { role: scholar, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
-sources: [source/mawsuat-a3lam-ulama-adaba]
+sources: [source/mawsuat-a3lam-ulama-adaba, source/al-aalam]
 status:
   review: published
   completeness: 3
@@ -33,4 +33,6 @@ provenance:
   model: "SWE-2 Medium"
   run: prose-fill-persons-batch62
 relations:
+  - { type: born_in, target: place/chefchaouen, confidence: high, note: "Al-Zirikli: born at Shafshawan, the Moroccan town of Chefchaouen. {cite:al-aalam vol. 3 pp. 133-134}", sources: [source/al-aalam] }
+  - { type: died_in, target: place/fes, confidence: high, note: "Al-Zirikli: he settled and died at Fes. {cite:al-aalam vol. 3 pp. 133-134}", sources: [source/al-aalam] }
   - { type: lived_in, target: place/fes, confidence: low, note: "Association inferred from the nisba 'الفاسي'; specific birthplace or residence is not individually documented.", sources: [source/mawsuat-a3lam-ulama-adaba] }

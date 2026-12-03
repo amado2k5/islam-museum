@@ -11,12 +11,12 @@ summary:
   id: "Ubayd Allah ibn Ziyad ibn Dhubyan, salah satu putra Aisha ibn Malik ibn Taymullah ibn Tha'labah ibn Ukabah; ia membalas dendam atas saudaranya al-Nabi dengan menikam Mutraf ibn Saydan dan membunuhnya. Kemudian ia bergabung dengan Abd al-Malik ibn Marwan dan bertempur melawan Mus'ab ibn al-Zubayr, membunuhnya dan kepalanya dipenggal."
 periods: [period/umayyad]
 wings: [people]
-sources: [source/futuh-buldan-maarif-1407]
+sources: [source/futuh-buldan-maarif-1407, source/al-aalam]
 status: { review: draft, completeness: 1 }
 provenance:
   layer: own-research
   generated_by: "Devin (SWE-2 High)"
   extraction_flow: "Apple Vision OCR -> manual extraction"
-died: { edtf: "695~", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-A'lam (al-Zirikli)" }
+died: { edtf: "694", hijri: "0075", calendar: gregorian, precision: year, status: tradition, note: "75 AH = 694 CE as al-Zirikli gives them. {cite:al-aalam vol. 4 p. 193}", sources: [source/al-aalam] }
 relations:
-  - { type: lived_in, target: place/iraq, confidence: low, note: "Of the family of Ubaydallah ibn Ziyad of Basra (Futuh al-buldan).", sources: [source/futuh-buldan-maarif-1407] }
+  - { type: lived_in, target: place/iraq, confidence: low, note: "Futuh al-Buldan places him among the Banu Aisha ibn Malik of Bakr in Iraq; he is not Ubayd Allah ibn Ziyad the Umayyad governor.", sources: [source/futuh-buldan-maarif-1407] }
