@@ -2,17 +2,17 @@
 id: person/safiyya-bint-huyayy
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/safiyya-bint-huyayy.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/safiyya-bint-huyayy.md}
 ---
 
 ## Genel Bakış
-Safiyyah bint Huyyy, Yahudi Banu el-Nadir [[group/banu-nadir|'in reisi Huyyy ibn Akhtab]]'ın kızı. 628 yılında Haybar'ın düştüğü gün büyülendi, onu özgürleştirdi ve Peygamber onu ilk grubun en hassas geçişlerinden birinde evlendirdi.
+Safiyyah bint Hay, Hayyy ibn Akhtab Sayyid'in kızı. [[group/banu-nadir|Beni El-Nadir]] Yahudi. 628 yılında Haybar'ın düştüğü gün esir alındı, onu serbest bıraktı ve Peygamber, ilk grubun en kesin geçişlerinden birinde onunla evlendi.
 
 ## Hayatı
-Yaklaşık 610 yılında doğdu ve Medine'den Haybar Vahası'na sürgün edilen Yahudi kabilesi Banu Nadir [[place/khaybar|arasında büyüdü {cite:watt-1956-medina}. Haybar]] Savaşı'nda [[event/battle-of-khaybar|düştüğünde — babası daha önce öldürülmüştü ve kocası barış antlaşmasından sonra idam edilmişti —]] Muhammed [[person/muhammad|'e {cite:ibn-ishaq-guillaume} esir alındı]].
+Yaklaşık 610 yılında doğdu ve Medine'den bir vaha olarak sürgün edilen Yahudi kabilesi Banu Nadir arasında büyüdü [[place/khaybar|Hayber]] {cite:watt-1956-medina}. Ve Haybar düştüğünde [[event/battle-of-khaybar|Haybar Muharebesi]] — Babası önceden öldürülmüştü ve kocası barıştıktan sonra idam edilmişti — Kendisi mahkum olarak getirildi [[person/muhammad|Muhammed]] {cite:ibn-ishaq-guillaume}.
 
-Kaynaklar, Peygamber'in onu özgür bırakıp evlendiğini, çeyizinin çeyiz olduğunu ve İslam'ı benimsediğini belirtir. Medine'de müminlerin annelerinden biri oldu ve yaklaşık M.S. 670 yılında {cite:ibn-sad-tabaqat-bewley} öldü.
+Kaynaklar, Peygamber'in onu özgür bırakıp evlendiğini, çeyizinin çeyiz olduğunu ve İslam'ı benimsediğini belirtir. Medine'de müminlerin annelerinden biri oldu ve yaklaşık 670 yılında öldü {cite:ibn-sad-tabaqat-bewley}.
 
 ## Etkisi
 Hayat Safiya, iki grubun bir kavşağında yer alır: Yahudi doğumlu bir kadın, savaş esiri ve Peygamber'in eşi. Roman, yakın akrabalarının ona kökenini hatırlatması ve Peygamber'in babasını peygamber soyundan ve kocasını peygamber olarak adlandırmasına verdiği tepkiyi yaşattığı acıyı korur.
@@ -22,13 +22,16 @@ Safia savaşta her şeyini kaybetti, sonra tamamen yeni bir hayata başladı. İ
 
 
 ## Medine'de Peygamber'in gelişinde (El-Raheeq El-Hatum, s. 181)
-Babası Huhyay bin Akhtab ve amcası Ebu Yasir'den, sabah Kübe geldiğinde Peygamber'e gittiklerinde tembelce döndüklerini ve amcasının babasına şöyle dediğini anlatır: 'O onu tanır, peki senin neyin var?' demiştir. O da şöyle cevap verir: 'Tanrı'ya yemin ederim, onun düşmanlığı ([[concept/medina-society-at-hijra|göç sırasında Medine'deki cemaatin]] kalmadı) {cite:mubarakpuri-raheeq p.181} {cite:ibn-hisham-sira 1/518-519}.
+Babası Huhyay ibn Akhtab ve amcası Ebu Yasir'den, sabah Kübe indiğinde Peygamber'e gittiklerinde tembelce geri döndüklerini ve amcasının babasına, 'O onu tanıyor, peki senin neyin var?' dediğini anlatır. Babası şöyle dedi: 'Allah'a yemin ederim, onun düşmanlığı benim elimden geldiğince sürdü.'[[concept/medina-society-at-hijra|Göç dönemindeki şehirdeki topluluk]]) {cite:mubarakpuri-raheeq p.181} {cite:ibn-hisham-sira 1/518-519}.
 
 ## Şeyh Ömer Abdul Kafi'nin dersinden: Kur'an Yorumu (Bölüm 10)
 
-Şeyh, Aisha ve Hafsa'nın Safiyyah'a 'Ey Yahudi kızı' dediklerini, annesinin Yahudi olduğunu ve babası Hayyi ibn Akhtab'ın Yahudi liderler arasında bir lider olduğunu (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:46:30} anlatır.
+Şeyh, Aisha ve Hafsa'nın Safiya'ya 'Ey Yahudi kızı' dediklerini, annesinin Yahudi olduğunu ve babası Huyay bin Akhtab'ın Yahudilerin lideri olduğunu anlatır (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:46:30}.
 
-Peygamber'in ona iyi davrandığını ve 'Eğer ona bunu söylerse, babamın Harun, amcam Musa ve kocamın Muhammed (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:48:00} olduğunu söylemesini söylediğini söyler.
+Ve peygamberin ona iyi davrandığını ve eğer ona böyle bir şey söylenirse babam Harun, amcam Musa ve kocam Muhammed'in demesini söylediğini söylüyor (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:48:00}.
+
+## İslami İçerik Ansiklopedisi'nde
+Kartta, onun İnananların Anneleri arasında ve Banu Nadir'den olduğu belirtilir, soyunun Yakup'un oğlu Levi kabilesine ve ardından İmran oğlu Harun'un soyundan gelenlere kadar uzandığı, Peygamber'in kocası olduğu ve ölümünün 50. yıla tarihlendiği belirtilir {cite:islamenc 108/10202}.
 
 ## Tomurcuklar için
 Seyyid Banu el-Nadir'in kızı Safiyyah bint Huyyy, bir savaşta her şeyini kaybetti ve ardından yeni bir hayata başladı. Özgür bırakıldı, Peygamber tarafından evlendirildi ve İnananların Annelerinden biri oldu.

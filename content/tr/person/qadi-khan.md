@@ -2,21 +2,21 @@
 id: person/qadi-khan
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/qadi-khan.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/qadi-khan.md}
 ---
 
-## Özet
+## Genel Bakış
 
-Fakhr al-Din al-Hasan ibn Mansur ibn Abi al-Kasim Mahmud ibn Abd al-Aziz, 'Kadi Han' el-Ewcendi el-Farghani olarak bilinen, 592 Hicri (1196 M.S.) yılında ölen önde gelen bir Hanefi hukukçusuydu. {cite:al-aalam vol. 2 p. 223}
+Fakhr al-Din al-Hasan ibn Mansur ibn Ebi el-Kasım Mahmud ibn Abd al-Aziz, Kadi Han el-Avcendi el-Farghani olarak bilinir, okulunun önde gelen alimlerinden biri olarak kabul edilen bir Hanefi hukukçusuydu. 592 Hicri / 1196 yılında öldü.{cite:al-aalam vol. 2 p. 223}
 
-## Onun oranı
+## Nisba
 
-Fergana yakınlarındaki İsfahan bölgesinde Uzjend kasabasına atfedilir ve Uzcandi al-Farghani olarak bilinirdi. {cite:al-aalam vol. 2 p. 223}
+Özcendi'nin yaptığı anıt, İsfahan bölgesinde Fergana yakınlarındaki Ozjand'a atıfta bulunur ve bu da adının ikinci kısmını alır.{cite:al-aalam vol. 2 p. 223}
 
 ## Eserleri
 
-"Al-Fatawa"yı üç cilt halinde yazdı: "Al-Waqi'at," "Al-Muhadhar" ve Al-Khassaf'ın "Sharh Adab Al-Qada'sı." Ayrıca "Al-Amali," "Sharh Al-Ziyadat" ve "Sharh Al-Jami' Al-Saghir" adlı eserleri de yazdı; bu kitapları el yazması olarak etiketledi ve "Sharh Al-Jami' Al-Saghir"in iki cilt halinde olduğunu belirtti. {cite:al-aalam vol. 2 p. 223}
+*Fetvalar* (Fetva, üç cilt) basıldı. Ayrıca *El-Vak'a*, *El-Mahadir* ve *Adab el-Kadi* üzerine tefsirler yazdı. Ayrıca El-Zerkali *El-Amali* girişinden de bahseder; bu eser *El-Ziyada* üzerine bir tefsir ve *El-Cemi' el-Saghir* üzerine bir şerhtir; bu yazılar el yazması olarak sınıflandırılmış ve bunların iki bölümü kaydedilmiştir.{cite:al-aalam vol. 2 p. 223}
 
 ## Kaynaklar
 

@@ -2,8 +2,8 @@
 id: person/salman-al-farisi
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-23, source: content/ar/person/salman-al-farisi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/salman-al-farisi.md}
 ---
 
 ## Genel Bakış
@@ -77,3 +77,6 @@ Levant'ta Salman, hayırseverliği teşvik eden ve sonra kendisi için biriktire
 Kalb kabilesinden tüccarlar onu hayvanları karşılığında götürdü, sonra onu ihanete uğratıp Wadi al-Qura'da köle olarak sattılar. Banu Qurayza'dan bir Yahudi onu satın aldı ve Yathrib'e götürdü; burada iki Hara arasındaki palmiye ağacı olarak anılmaya başlandı. {cite:assabile-tareq-al-suwaidan kissa-wa-fikra/ep01 00:17:30} {cite:assabile-tareq-al-suwaidan kissa-wa-fikra/ep01 00:18:00} Ras Nahlah'ta çalışırken, Mekke'den gelen ve kendini peygamber olarak tanıtan bir adamdan bir haber duydu. Ona önce hurma hediye etti, sonra hediye olarak verdi ve iki işareti gördü. Sonra Al-Baqi'deki yüzüğü gördü ve ağlayarak öptü. {cite:assabile-tareq-al-suwaidan kissa-wa-fikra/ep01 00:19:00} {cite:assabile-tareq-al-suwaidan kissa-wa-fikra/ep01 00:20:30} {cite:assabile-tareq-al-suwaidan kissa-wa-fikra/ep01 00:21:30} {cite:assabile-tareq-al-suwaidan kissa-wa-fikra/ep01 00:22:00} Peygamber, ondan hikayesini sahabelere anlatmasını istedi ve El-Suveidan bunun bize "Sahih Muslim ve diğerlerinde" ulaştığını söyledi. {cite:assabile-tareq-al-suwaidan kissa-wa-fikra/ep01 00:23:00} {cite:assabile-tareq-al-suwaidan kissa-wa-fikra/ep01 00:23:30}
 
 Peygamber ona yazmasını emretti ve Sahabeler yazmasını tamamlamasına yardım etti. Badr ve Uhud tarafından kölelikle hapsedildi ve hicra'nın üçüncü yılından sonra serbest bırakıldığında, sonrasında yaşanan tüm sahnelere tanık oldu. {cite:assabile-tareq-al-suwaidan kissa-wa-fikra/ep01 00:24:00} {cite:assabile-tareq-al-suwaidan kissa-wa-fikra/ep01 00:24:30} Al-Suwaidan ise Osman halifeliği sırasında öldüğünü belirtir ve yüz yirmi yaşından büyük olduğu söylenir. {cite:assabile-tareq-al-suwaidan kissa-wa-fikra/ep01 00:25:00} Son dersi: Gerçek fikri arayan kişinin kriterlere ihtiyacı vardır, bunu deneyimle test eder, bilge olanı sorar, akademisyenlere okur ve araştırmaya devam eder. {cite:assabile-tareq-al-suwaidan kissa-wa-fikra/ep01 00:27:00}
+
+## İslami İçerik Ansiklopedisi'nde
+Kartta Salman'ın kendisine İslam'ın Salmanı dediği ve kökeninin İsfahanlı Medencileri olduğu belirtilir. Onu beden olarak güçlü, sağlam bir görüş sahibi ve kanunları bilen biri olarak tanımlar. Konfederasyon Savaşı sırasında Müslümanları siper kazmaya yönlendirmiştir; bu savaş Mühacir ile Ensar arasında soyu üzerine anlaşmazlıklara yol açmıştır. Peygamber, 'O bizden biridir, Ehl-Beyt'tir,' dedi ve ölümü 36 yılına tarihlendirilir {cite:islamenc 108/10189}.

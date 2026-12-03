@@ -2,13 +2,14 @@
 id: person/rutbil
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/rutbil.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/rutbil.md}
 ---
-## Özet
-Zabulilerin kralı Ratbil, Al-Baladhuri'nin {cite:futuh-buldan-maarif-1407} belirttiği gibi, altmış yaşına gelene kadar Zabulistan ve Rukhj'a hükmetti.
+
+## Genel Bakış
+Zabulilerin kralı Ratbil, Al-Bous'a ulaşana kadar Zabulistan ve Rukh'u kontrol eden Ratbil, Al-Baldhouri'nin bildirdiğine göre {cite:futuh-buldan-maarif-1407}.
 
 ## Müslümanlarla
-Kabil, Müslümanların Şahı'nı Kabil'den kovduktan sonra, El-Rabi'bin Ziyad Babesta onunla savaştı, onu yendi ve El-Rukhj'a kadar peşinden koştu. Sonra Übeyd Allah bin Ebi Bekra'ya barış istemek için gönderdi ve bin dirhem ödemeyi kabul etti; bu da Ziyad tarafından imzalandı {cite:futuh-buldan-maarif-1407}.
+Kabil Şah Müslümanları Kabil'den kovduktan sonra, El-Rabi bin Ziyad Bust'ta onunla savaştı, onu yendi ve Rukh'a kadar takip etti. Daha sonra Übeydullah bin Ebu Bekra'ya barış talebinde bulundu. Bir milyon dirhem karşılığında bir anlaşmaya varıldı ve Ziyad barışı onayladı {cite:futuh-buldan-maarif-1407}.
 
-El-Sallabi, Abdullah ibn Umeyye'nin kendisini üç yüz bin dirhem karşılığında istifa ettiğini, ancak Abdülmelik'in onu görevden aldığını belirtir. Ve Ubeyd Allah bin Ebi Bekra'nın bazen vergiyi ödeyebildiğini, bazen ise kestirdiğini belirtir. El-Hacc, 80 Hicri {cite:salabi-umayyad-state-2020 p.87-88} yılında kırk bin kişilik bir orduyla ilerledi.
+El-Selbi, Abdullah bin Umeyye'nin üç yüz bin dirhem karşılığında onunla barış yaptığını ve Abdülmelik'in bu yüzden onu kovduğunu anlatır. Ubeyd Allah bin Ebe Bekra'nın bir süre cizye ödeyerek barış yaptığı ve diğer zamanlarda reddettiği belirtilir. El-Hacc, 80 Hicri yılında kırk bin kişilik bir orduyla ilerledi {cite:salabi-umayyad-state-2020 p.87-88}.
