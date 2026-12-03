@@ -571,3 +571,7 @@ devin-place-7 (train 12, PR 8864)
 - - 2026-12-03 packet devin-object-23: 15 entities; ar/en drafted; fr/es/ur/tr/id translation debt per founder 2-Dec rule (stubs remain in repo).
 - - 2026-12-03 packet devin-place-18: 20 entities, languages ar,en (drafted ar/en; five-language machine translation pending).
 - - 2026-12-03 packet devin-object-17: 15 entities; ar/en drafted; fr/es/ur/tr/id translation debt per founder 2-Dec rule (stubs remain in repo).
+- train 36 (PR #8950): devin-place-18 — 20 places ar/en (first book-dossier batch; verifier PASS-WITH-FIXES; 12 conflicts → TSV)
+- train 37 (PR #8953): devin-object-17 — 15 objects ar/en (verifier PASS-WITH-FIXES)
+- train 35 (PR #8948): devin-object-23 — 15 objects ar/en + qasa-* kind repairs
+- backlog corrected: remaining work = stub-prose enrichment; C-group places need 521 dossiers, objects 149; batches C/G launched; place-19 + object-24 drafting in flight
