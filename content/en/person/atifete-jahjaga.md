@@ -2,65 +2,66 @@
 id: person/atifete-jahjaga
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/atifete-jahjaga.md}
 ---
-## Summary
-Atifete Jahjaga (born 20 April 1975) is a Kosovo Albanian politician and former police officer who served as the third President of Kosovo from 7 April 2011 to 7 April 2016. {cite:wikipedia-atifete-jahjaga-en} {cite:wikipedia-atifete-jahjaga-ar}
+## Ringkasan
+Atefat Yahya Agha (lahir 20 April 1975) adalah seorang politikus Albania Kosovo dan mantan polisi yang menjabat sebagai presiden ketiga Kosovo dari 7 April 2011 hingga 7 April 2016. {cite:wikipedia-atifete-jahjaga-en} {cite:wikipedia-atifete-jahjaga-ar}
 
-She was Kosovo's first woman president, its first non-partisan presidential candidate, and the youngest person elected to the office — chosen not from politics but from the top of the Kosovo Police, where she had risen to deputy director with a general's rank. {cite:wikipedia-atifete-jahjaga-en} {cite:wikipedia-atifete-jahjaga-ur}
+Dia adalah wanita pertama yang memimpin Kosovo, kandidat presiden nonpartisan pertama, dan yang termuda yang memegang posisi tersebut — dipilih bukan oleh politik tetapi oleh puncak Kepolisian Kosovo, di mana dia naik menjadi wakil direktur dengan pangkat jenderal. {cite:wikipedia-atifete-jahjaga-en} {cite:wikipedia-atifete-jahjaga-ur}
 
-Her presidency worked the themes of European integration, anti-corruption, women's advancement and support for survivors of wartime sexual violence. {cite:wikipedia-atifete-jahjaga-en}
+Kepresidenannya bekerja pada topik seperti integrasi Eropa, pemberantasan korupsi, kemajuan perempuan, dan mendukung penyintas kekerasan seksual dalam perang. {cite:wikipedia-atifete-jahjaga-en}
 
-## Early life and education
-Jahjaga was born on 20 April 1975 at Gjakova, then part of the Socialist Federal Republic of Yugoslavia, into a Kosovo Albanian family whose paternal ancestry came from Berisha in northern Albania. {cite:wikipedia-atifete-jahjaga-en} {cite:wikipedia-atifete-jahjaga-ur}
+## Kehidupan Awal dan Pendidikan
+Atefa lahir pada 20 April 1975 di Jakova, yang saat itu merupakan bagian dari Republik Federal Sosialis Yugoslavia, dalam keluarga Albania Kosovo yang akar ayahnya berasal dari Berisha di Albania utara. {cite:wikipedia-atifete-jahjaga-en} {cite:wikipedia-atifete-jahjaga-ur}
 
-She attended elementary and secondary school in Gjakova and graduated from the Faculty of Law of the University of Pristina in 2000. {cite:wikipedia-atifete-jahjaga-en}
+Ia belajar di Sekolah Dasar dan Menengah Jakova dan lulus dari Fakultas Hukum Universitas Pristina pada tahun 2000. {cite:wikipedia-atifete-jahjaga-en}
 
-In 2006/07 she completed a graduate and certificate programme in police management and criminal law at the University of Leicester, and she trained at the George C. Marshall European Center for Security Studies in Germany and at the FBI National Academy in the United States, receiving a postgraduate certification in crime science from the University of Virginia in 2007. {cite:wikipedia-atifete-jahjaga-en} {cite:wikipedia-atifete-jahjaga-ur}
+Pada tahun 2006/2007, ia menyelesaikan program pascasarjana dan sertifikat dalam Administrasi Kepolisian dan Hukum Pidana di University of Leicester, menjalani pelatihan di George C. Marshall European Center for Security Studies di Jerman dan di FBI Academy di Amerika Serikat, serta meraih gelar pascasarjana kriminologi dari University of Virginia pada tahun 2007. {cite:wikipedia-atifete-jahjaga-en} {cite:wikipedia-atifete-jahjaga-ur}
 
-## Police career
-After the Kosovo War she completed the Kosovo Police Academy and rose through the new force — major, then colonel, then major general. {cite:wikipedia-atifete-jahjaga-en} {cite:wikipedia-atifete-jahjaga-ur}
+## Pawai Polisi
+Setelah Perang Kosovo, ia menyelesaikan Akademi Kepolisian Kosovo dan dipromosikan ke pasukan baru: mayor, lalu kolonel, lalu brigadir. {cite:wikipedia-atifete-jahjaga-en} {cite:wikipedia-atifete-jahjaga-ur}
 
-She served as Deputy Director of the Kosovo Police and briefly as acting General Director in 2010, holding the rank of general lieutenant colonel, described in the sources as the highest rank achieved by a woman officer in Southeastern Europe. {cite:wikipedia-atifete-jahjaga-en} {cite:wikipedia-atifete-jahjaga-ur}
+Ia sempat menjabat sebagai Wakil Direktur Kepolisian Kosovo dan Direktur Jenderal Pelaksana pada tahun 2010, dengan pangkat Letnan Jenderal, yang menurut sumber disebut sebagai pangkat tertinggi yang pernah dipegang sebagai perwira di Eropa Tenggara. {cite:wikipedia-atifete-jahjaga-en} {cite:wikipedia-atifete-jahjaga-ur}
 
-The Urdu article records that American officers and diplomats marked her out as a representative of Kosovo's new generation of officials, presenting her to senior American visitors. {cite:wikipedia-atifete-jahjaga-ur}
+Artikel dalam bahasa Urdu mencatat bahwa perwira dan diplomat Amerika mengakui dirinya sebagai wakil generasi baru pejabat Kosovo dan memperkenalkannya kepada pengunjung Amerika yang terkenal. {cite:wikipedia-atifete-jahjaga-ur}
 
-## Election
-On 6 April 2011 Jahjaga was announced as the consensus presidential candidate of the governing PDK, the opposition LDK and the New Kosovo Alliance, with the support of the United States ambassador, Christopher Dell. {cite:wikipedia-atifete-jahjaga-en}
+## Pemilihan
+Pada 6 April 2011, Atefa diumumkan sebagai kandidat presiden konsensus dari koalisi Partai Demokrat yang berkuasa, oposisi Kosovo Democratic League, dan New Kosovo Alliance, didukung oleh Duta Besar AS Christopher Dell. {cite:wikipedia-atifete-jahjaga-en}
 
-The next day the Assembly elected her in the first round, by 80 votes to 10 of the 100 MPs present — the only Kosovar president elected at the first ballot. {cite:wikipedia-atifete-jahjaga-en}
+Keesokan harinya, dewan memilihnya di putaran pertama, dengan mayoritas 80 suara berbanding 10 dari 100 deputi yang hadir — menjadikannya satu-satunya presiden Kosovo yang terpilih melalui putaran pertama. {cite:wikipedia-atifete-jahjaga-en}
 
-The Arabic article notes that her election met internal controversy at home and a welcome in Europe. {cite:wikipedia-atifete-jahjaga-ar}
+Artikel berbahasa Arab mencatat bahwa pemilihannya memicu kontroversi internal di negaranya dan mendapat sambutan dari Eropa. {cite:wikipedia-atifete-jahjaga-ar}
 
-## Presidency, 2011–2016
-In 2012 she returned the draft Criminal Code to the Assembly over provisions on defamation and the disclosure of journalistic sources, judging them against European standards, and she established a National Council for European Integration and a National Anti-Corruption Council, the latter on 14 February 2012. {cite:wikipedia-atifete-jahjaga-en}
+## Kepresidenan 2011–2016
+Pada tahun 2012, ia mengembalikan rancangan Kitab Undang-Undang Hukum Pidana kepada Dewan karena ketentuannya terkait pencemaran nama baik dan pengungkapan sumber jurnalis, yang diukur sesuai standar Eropa, serta mendirikan Dewan Nasional untuk Integrasi Eropa dan Dewan Nasional untuk Memerangi Korupsi, yang terakhir pada 14 Februari 2012. {cite:wikipedia-atifete-jahjaga-en}
 
-She used the presidential pardon sparingly — granting none in 2015 — a restraint that drew criticism from the Ministry of Justice and from prisoner advocates, as the article records. {cite:wikipedia-atifete-jahjaga-en}
+Dia menggunakan pengampunan presiden secara moderat — dia tidak memberikan pengampunan pada 2015 — sebuah pengekangan yang mendapat kritik dari Departemen Kehakiman dan advokat narapidana, menurut artikel tersebut. {cite:wikipedia-atifete-jahjaga-en}
 
-She mediated the political impasse that followed the 2014 elections, work for which President Barack Obama commended her. {cite:wikipedia-atifete-jahjaga-en}
+Dia menjadi mediator kebuntuan politik setelah pemilihan 2014, sebuah langkah yang dipuji Presiden Barack Obama. {cite:wikipedia-atifete-jahjaga-en}
 
-Against violent extremism she addressed the UN Security Council in September 2014 and in March 2015 decreed the law banning Kosovars from joining foreign armed conflicts. {cite:wikipedia-atifete-jahjaga-en}
+Sebagai tanggapan terhadap ekstremisme kekerasan, ia berbicara di Dewan Keamanan PBB pada September 2014 dan mengeluarkan undang-undang pada Maret 2015 yang melarang warga Kosovo bergabung dalam konflik bersenjata di luar negeri. {cite:wikipedia-atifete-jahjaga-en}
 
-At Easter 2013 she visited the Serbian Orthodox monastery of Dečani as a gesture of inter-religious tolerance. {cite:wikipedia-atifete-jahjaga-en}
+Pada Paskah 2013, Biara Ortodoks Serbia mengunjungi Dečany sebagai bentuk toleransi antaragama. {cite:wikipedia-atifete-jahjaga-en}
 
-In March 2014 she founded the National Council for Survivors of Sexual Violence, and in 2012 she hosted the International Women's Summit in Pristina, whose outcome document is known as the Pristina Principles; she joined the Council of Women World Leaders in May 2012. {cite:wikipedia-atifete-jahjaga-en}
+Pada Maret 2014, ia mendirikan Dewan Nasional untuk Penyintas Kekerasan Seksual, dan pada tahun 2012 menjadi tuan rumah KTT Perempuan Internasional di Pristina, yang dokumen akhirnya dikenal sebagai Prinsip Pristina; pada Mei 2012, ia bergabung dengan Dewan Perempuan Dunia. {cite:wikipedia-atifete-jahjaga-en}
 
-In 2015 she secured a €22 million donation from Sheikha Bint Mubarak of the United Arab Emirates for a paediatric surgical hospital in Kosovo, and in December 2015 Kosovo passed the Millennium Challenge Corporation scorecard and was selected as eligible for a compact. {cite:wikipedia-atifete-jahjaga-en}
+Pada tahun 2015, mereka mendapatkan donasi sebesar 22 juta euro dari Sheikha bint Mubarak dari Uni Emirat Arab untuk rumah sakit bedah anak di Kosovo, dan pada Desember 2015, Kosovo lolos dari kartu skor Millennium Challenge Corporation dan terpilih sebagai yang memenuhi syarat untuk perjanjian tersebut. {cite:wikipedia-atifete-jahjaga-en}
 
-The article records that during her term her office ranked as the most trusted institution in Kosovo. {cite:wikipedia-atifete-jahjaga-en}
+Artikel tersebut mencatat bahwa selama masa jabatannya, kantornya diklasifikasikan sebagai institusi paling dipercaya di Kosovo. {cite:wikipedia-atifete-jahjaga-en}
 
-## After the presidency
-In March 2018 Jahjaga founded the Jahjaga Foundation, working on women's empowerment, youth and the survivors of wartime sexual violence. {cite:wikipedia-atifete-jahjaga-en}
+## Setelah Masa Kepresidenan
+Pada Maret 2018, Atefa mendirikan Yayasan Yahiga, yang bekerja memberdayakan perempuan, pemuda, dan penyintas kekerasan seksual dalam perang. {cite:wikipedia-atifete-jahjaga-en}
 
-Her honours include an honorary doctorate from Durham University in 2013, the Clinton Global Initiative's Leadership in Public Service Award in 2014, and an honorary doctorate of laws from the University of Leicester in 2015. {cite:wikipedia-atifete-jahjaga-en}
+Penghargaan kehormatan yang diterimanya meliputi gelar doktor kehormatan dari Durham University pada 2013, Public Service Leadership Award dari Clinton Global Initiative pada 2014, dan gelar doktor kehormatan hukum dari University of Leicester pada 2015. {cite:wikipedia-atifete-jahjaga-en}
 
-## Belief and affiliation
-The English article names no religion for Jahjaga; the Arabic article says only that she descends from a Muslim family, and Wikidata gives Islam generically. {cite:wikipedia-atifete-jahjaga-en} {cite:wikipedia-atifete-jahjaga-ar} {cite:wikidata-atifete-jahjaga}
+## Iman dan rasa memiliki
+Artikel berbahasa Inggris tidak menyebutkan agama yang disukai Yahya Agha; hanya menyatakan bahwa dia berasal dari keluarga Muslim dan menyebutkan Islam Wikipedia secara umum. {cite:wikipedia-atifete-jahjaga-en} {cite:wikipedia-atifete-jahjaga-ar} {cite:wikidata-atifete-jahjaga}
 
-A family's described identity is not an attestation of her own school, so her faith is recorded as unknown in the data. {cite:wikipedia-atifete-jahjaga-ar}
+Identitas keluarga yang dijelaskan bukanlah sertifikat dari sekolah mereka sendiri, sehingga kepercayaan mereka tercatat dalam data sebagai "tidak diketahui." {cite:wikipedia-atifete-jahjaga-ar}
 
 ## Personal life
-The Arabic article records that Jahjaga is married and has no children. {cite:wikipedia-atifete-jahjaga-ar}
+Artikel berbahasa Arab menyebutkan bahwa Atefa sudah menikah dan tidak memiliki anak. {cite:wikipedia-atifete-jahjaga-ar}
 
-## References
-The sources for this record are the English Wikipedia article "Atifete Jahjaga" (revision 1380229161), the Arabic Wikipedia article «عاطفة يحيى آغا» (revision 76474923), the Urdu Wikipedia article «عاطفہ یحیی آغا» (revision 9667113), and Wikidata item Q57509, all registered as source entities in the museum's data and checked on 25 October 2026.
+## Referensi
+Sumber untuk catatan ini adalah artikel Wikipedia bahasa Inggris "Atifete Jahjaga" (ulasan 1380229161), artikel Wikipedia Arab "Atefat Yahya Agha" (ulasan 76474923), artikel Wikipedia Urdu "Atefeh Yahya Agha" (ulasan 9667113), dan item Wikidata Q57509, semuanya terdaftar sebagai entitas sumber dalam data museum dan diverifikasi pada 25 Oktober 2026.

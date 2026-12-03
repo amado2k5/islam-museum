@@ -2,26 +2,27 @@
 id: person/alikhan-bukeikhanov
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/alikhan-bukeikhanov.md}
 ---
 
-# Alikhan Bukeikhanov
+# Alikhan Bukikhanov
 
 ## Summary
-Alikhan Bukeikhanov (5 March 1866 – 27 September 1937) was a Kazakh statesman, journalist and scholar who led the Alash party and chaired the Alash Orda government, the Kazakh autonomy of 1917–1920. A descendant of Barak Sultan and thus of Genghis Khan, educated at Omsk and St Petersburg, he sat in the first State Duma, co-founded the Kazakh national movement, and after two decades of scholarly work under Soviet suspicion was arrested in the Great Terror and shot in Moscow's Butyrka prison; he was rehabilitated in 1989. {cite:wikipedia-bukeikhanov-en} {cite:wikipedia-bukeikhanov-ru}
+Alikhan Bukikhanov (5 Maret 1866 – 27 September 1937) adalah seorang negarawan, jurnalis, dan cendekiawan Kazakh yang memimpin Partai Alash dan memimpin pemerintahan Alash Orda, Administrasi Otonom Kazakh, dari tahun 1917 hingga 1920. Ia berasal dari Buraq Sultan, dari Genghis Khan, belajar di Omsk dan Petersburg, duduk di Duma Pertama, dan berpartisipasi dalam pendirian Gerakan Nasional Kazakh. Setelah dua dekade bekerja secara ilmiah di bawah kecurigaan Soviet, ia ditangkap selama Pembersihan Besar dan dieksekusi dengan regu tembak di penjara Butyrka di Moskow; ia direhabilitasi pada tahun 1989. {cite:wikipedia-bukeikhanov-en} {cite:wikipedia-bukeikhanov-ru}
 
-## Origins and education
-He was born in Tokraunskaya volost, Karkaraly uyezd, Semipalatinsk Oblast, into a Kazakh Muslim family, the son of Nurmuhammed Bukeikhanov. He graduated from the Russian-Kazakh school at Karkaraly and from Omsk Technical School in 1890, spent fourteen years at Omsk — teaching mathematics in a school for Kazakh children and joining the Shcherbina expedition that surveyed the steppe region — and in 1894 took a degree in economics at the St Petersburg Forestry Institute. {cite:wikipedia-bukeikhanov-en}
+## Masa kecil dan pendidikannya
+Ia lahir di distrik Tokraon, distrik Karakrali di wilayah Semipalatinsk, dalam keluarga Muslim Kazakh, putra dari Nur Muhammad Bukikhanov. Ia lulus dari sekolah Kazakh Rusia di Karakrali dan dari Sekolah Teknik Omsk pada tahun 1890, dan menghabiskan empat belas tahun di Omsk—seorang guru matematika di sekolah anak-anak Kazakhstan dan peserta ekspedisi Shcherbina yang menelusuri wilayah stepa—dan pada tahun 1894 meraih gelar ekonomi dari Institut Kehutanan Petersburg. {cite:wikipedia-bukeikhanov-en}
 
-## Politics and Alash Orda
-He joined the Constitutional Democratic Party (Kadets) in 1905, was arrested after trying to found a Kazakh democratic party at Uralsk, and in exile was elected to the State Duma in 1906, signing the Vyborg Manifesto. In April and July 1917 he and his colleagues — among them Akhmet Baitursynov and Mirjaqip Dulatuli — convened the All-Kazakh congresses at Orenburg, which demanded the return of confiscated lands and then proclaimed territorial autonomy and founded the Alash party; in December 1917 the second congress established Alash Orda, with Bukeikhanov as its chairman, a post he held until the autonomy was abolished in 1920. His major political writing, "Kirgizy" ("The Kazakhs", 1910), set out the Kazakh case inside the Kadets' volume on the empire's nationalities, and he helped found the Kazakh newspaper Qazaq. {cite:wikipedia-bukeikhanov-en} {cite:wikipedia-bukeikhanov-ru}
+## Politik dan Alash Orda
+Ia bergabung dengan Partai Demokrat Konstitusional (Kadet) pada tahun 1905, ditangkap setelah mencoba mendirikan Partai Demokrat Kazakhstan di Uralsk, terpilih dalam pengasingan ke Duma pada tahun 1906, dan menandatangani Deklarasi Vyborg. Pada April dan Juli 1917, ia dan rekan-rekannya—termasuk Ahmad Pietersinov dan Mirzaqib Dolatuli—mengadakan Kongres Umum Cossack di Orenburg, menuntut pengembalian tanah yang disita, lalu mendeklarasikan otonomi regional dan mendirikan Partai Alash; pada Desember 1917, kongres kedua diadakan dengan Alashorda dan Bukikhanov sebagai presidennya, bertahan hingga penghapusan otonomi pada tahun 1920. Karya politik terbesarnya, "The Kyrgyz" ("The Kazakh," 1910), menyajikan perjuangan Kazakh dalam volume Kadet tentang kebangsaan kekaisaran, dan ia berpartisipasi dalam pendirian surat kabar Kazakh "Kazak." {cite:wikipedia-bukeikhanov-en} {cite:wikipedia-bukeikhanov-ru}
 
-## Soviet years and death
-In 1920 he joined the Bolshevik party and returned to scholarly life in Moscow, but his Alash past kept him under suspicion: he was arrested in 1926 and again in 1928 and held in Butyrka, though the 1926 case collapsed for lack of evidence. Arrested a final time in the Great Terror, he was shot in Butyrka prison on 27 September 1937. The Soviet authorities rehabilitated him only in 1989. {cite:wikipedia-bukeikhanov-en} {cite:wikipedia-bukeikhanov-ru}
+## Tahun-tahun Soviet dan kematiannya
+Pada tahun 1920, ia bergabung dengan Partai Bolshevik dan kembali ke dunia akademik di Moskow, namun masa lalunya di Alachia membuatnya diragukan: ia ditangkap pada tahun 1926, kemudian pada tahun 1928, dan dipenjara di Butyrka, meskipun kasus tahun 1926 gagal karena kurangnya bukti. Akhirnya ia ditangkap selama Pembersihan Besar dan dieksekusi dengan regu tembak di penjara Butyrka pada 27 September 1937. Otoritas Soviet baru mengembalikan statusnya pada tahun 1989. {cite:wikipedia-bukeikhanov-en} {cite:wikipedia-bukeikhanov-ru}
 
-## Faith
-His faith is recorded as unknown, flagged. The Russian and Kazakh articles' infoboxes both give Sunni Islam, but two infoboxes are one infobox family and neither is referenced to a text; against them, Wikidata gives his religion as atheism, a bare structured value that no article text supports. The English text attests only his birth into a Muslim family, and the Russian narrative records his criticism of the Muslim clergy and his place among the westernizers — neither an affiliation nor an unbelief. Both structured readings are preserved here for the founder; with no text attestation on either side, the segment stays unknown. {cite:wikipedia-bukeikhanov-ru} {cite:wikipedia-bukeikhanov-kk} {cite:wikidata-bukeikhanov}
+## Agamanya
+Agamanya dicatat secara anonim dengan peringatan. Mereka mengatakan artikel Rusia dan Kazakh dalam formatnya "Islam Sunni," tetapi kedua template tersebut adalah satu keluarga cetakan dan tidak ada yang didasarkan pada teks; sebaliknya, Wikidata memberikan agamanya "ateisme," nilai struktural yang sederhana yang tidak didukung oleh teks artikel di mana pun. Teks bahasa Inggris hanya membuktikan kelahirannya dalam keluarga Muslim Kazakh — latar belakang keluarga — dan narasi Rusia mencatat kritiknya terhadap ulama Muslim dan posisinya di antara pencerahan yang terbaratkan, bukan milik maupun non-agama. Dua pembacaan struktural di sini diperuntukkan bagi pendiri; karena tidak ada kesaksian tekstual dari pihak manapun, agama tersebut tetap tidak diketahui. {cite:wikipedia-bukeikhanov-ru} {cite:wikipedia-bukeikhanov-kk} {cite:wikidata-bukeikhanov}
 
 ## Sources
-- The defined source entities cited above, recorded in `data/source/`.
-- Revisions of this article must be dated, and must name the source that changed each fact.
+- Entitas sumber yang disebutkan di atas, terdaftar di `data/source/`.
+- Revisi artikel ini harus diberi tanggal dan menyebutkan sumber yang mengubah setiap kejadian.
