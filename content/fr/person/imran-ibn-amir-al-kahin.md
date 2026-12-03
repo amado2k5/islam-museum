@@ -2,19 +2,19 @@
 id: person/imran-ibn-amir-al-kahin
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/imran-ibn-amir-al-kahin.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/imran-ibn-amir-al-kahin.md}
 ---
 
 ## Vue d'ensemble
-Imran ibn Amir al-Kahin, frère d'Amr ibn Amir Muzayqiya, de l'Azd à l'époque préislamique. Al-Mas'udi raconte qu'il dirigea les fils de l'Azd lorsqu'ils quittèrent Ma'rib. {cite:muruj-al-dhahab p. 497-498}
+Imran ibn Amir al-Kahin, frère d'Amr ibn Amir Muziqi, originaire d'Al-Azd à l'époque préislamique. Al-Mas'udi raconta qu'il était le chef des fils d'Al-Azd lorsqu'ils quittèrent Al-Mu'arrab. {cite:muruj-al-dhahab p. 497-498}
 
-## Diriger l'Azd
-Selon le récit d'al-Mas'udi, chaque groupe était appelé à une destination selon ce qu'il souhaitait. {cite:muruj-al-dhahab p. 497-498}
+## Sorties AZD
+Selon les archives d'Al-Mas'udi, chaque groupe était invité à sa propre destination selon ses souhaits. {cite:muruj-al-dhahab p. 497-498}
 
-- Quiconque veut le besoin, la politique et l'intuition doit se rendre dans la vallée de Marr, où Khuza'a s'est installé.
-- Quiconque veut des palmiers doit se rendre à Yathrib, où al-Aws et al-Khazraj se sont installés.
-- Quiconque veut du vin, de la soie et de la gestion devrait se rendre à Busra et à Huffayr, où les Ghassanides se sont installés.
-- Quiconque veut de beaux vêtements, des chevaux rapides et des trésors devrait aller en Irak.
+- Quiconque cherche des besoins, de la politique ou des éclaircissements devrait se rendre à Wadi Mar, où réside Khuzaa.
+- Quiconque voulait des palmiers se rendait à Yathrib, où les Aws et les Khazraj s'étaient installés.
+- Ceux qui voulaient du vin, de la soie et de l'administration devaient se rendre à Bosra et Hafir, où les Ghassanides s'installèrent.
+- Quiconque voulait des vêtements élégants, des chevaux rapides et des trésors devait se rendre en Irak.
 
-Quant à Imran lui-même, il resta chez les Banu Nasr de l'Azd entre al-Sarat et La Mecque. {cite:muruj-al-dhahab p. 497-498}
+Quant à Imran lui-même, il resta auprès de Banu Nasr depuis la forteresse située entre Sarats et La Mecque. {cite:muruj-al-dhahab p. 497-498}

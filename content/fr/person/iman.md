@@ -2,46 +2,58 @@
 id: person/iman
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/iman.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/iman.md}
 ---
-## Résumé
-Iman Mohamed Abdulmajid, connue simplement sous le nom d'Iman, est une mannequin, actrice et entrepreneure somali-américaine née à Mogadiscio en 1955. L'un des visages emblématiques de la mode de la fin du XXe siècle, elle a ensuite fondé une entreprise de cosmétiques pionnière, et The Muslim 500 la classe parmi les figures culturelles musulmanes influentes. {cite:muslim500-iman} {cite:wikipedia-iman}
+## Aperçu
+Iman Mohamed Abdelmajid, connu simplement sous le nom d'« Iman », est un mannequin, acteur et entrepreneur somalo-américain né à Mogadiscio en 1955. Il fut l'une des figures fondatrices de la mode de la fin du XXe siècle et fonda plus tard une entreprise de cosmétiques de premier plan. Les musulmans le considèrent comme l'une des cinq cents figures culturelles musulmanes influentes. {cite:muslim500-iman} {cite:wikipedia-iman}
 
-## Jeunesse et découverte
-Fille d'un diplomate somalien et d'une mère médecin, elle a été éduquée en Égypte et à l'Université de Nairobi, où elle étudiait les sciences politiques lorsque le photographe Peter Beard l'a découverte en 1975 et l'a emmenée à New York. {cite:wikipedia-iman}
+## Origines et découvertes
+Elle est la fille d'un diplomate somalien et d'une mère titulaire d'un doctorat. Elle a étudié en Égypte puis à l'Université de Nairobi, où elle étudiait les sciences politiques lorsque le photographe Peter Beard l'a découverte en 1975 et l'a emmenée à New York. {cite:wikipedia-iman}
 
-## Carrière de mannequin
-Elle devint une muse pour des créateurs tels que Yves Saint Laurent, Calvin Klein, Donna Karan et Versace — Saint Laurent lui consacra toute une collection de couture — et apparut sur les couvertures de Vogue et Harper's Bazaar à la fin des années 1970 et dans les années 1980, franchissant les barrières pour les mannequins de couleur. {cite:wikipedia-iman}
+## Sa carrière dans l'émission
+Elle a inspiré des créateurs tels que Yves Saint Laurent, Calvin Klein, Donna Carran et Versace — à qui toute la collection haute couture Saint Laurent avait été dédiée — et est apparue en couverture de Vogue et Harper's Bazaar à la fin des années 1970 et dans les années 1980, brisant les barrières pour les mannequins de couleur. {cite:wikipedia-iman}
 
-## Affaires et philanthropie
-En 1994, elle a fondé IMAN Cosmetics, l'une des premières grandes lignes destinées aux femmes de couleur, avant de se développer dans la mode et les marques de maison. Elle a été militante mondiale de CARE, a travaillé avec Save the Children et l'UNICEF sur des causes en Somalie et les réfugiés, et conserve l'héritage de son défunt mari David Bowie, qu'elle a épousé en 1992. {cite:wikipedia-iman}
+## Entreprises et subventions
+En 1994, elle a fondé Iman Cosmetics, l'une des premières grandes lignes destinées aux personnes de couleur, avant de s'étendre plus tard à la mode et à la maison. Elle a travaillé comme avocate internationale chez CARE, Save the Children, UNICEF, ainsi que pour les questions de Somalie et des réfugiés, préservant l'héritage de son défunt mari, David Bowie, qu'elle a épousé en 1992. {cite:wikipedia-iman}
 
-## Évaluation
-Iman est créditée d'avoir élargi l'idée de beauté de la mode et d'avoir construit une entreprise de beauté inclusive à ses débuts ; les commentaires soulignent également son engagement en faveur des causes africaines et somaliennes. Le musée rapporte des évaluations attribuées, sans verdict. {cite:wikipedia-iman} {cite:muslim500-iman}
+## Appréciation
+Iman est reconnu pour avoir élargi l'idée de beauté dans la mode et pour avoir construit l'une des premières œuvres de beauté complètes ; ces commentaires mettent en lumière son plaidoyer pour les causes africaines et somaliennes ; et le musée expose des estimations données sans jugement. {cite:wikipedia-iman} {cite:muslim500-iman}
 
 
-## IMAN Cosmetics
-IMAN Cosmetics fut l'une des premières lignes de beauté grand public formulées pour les femmes de couleur, construisant une niche durable avant le tournant « inclusif » ultérieur de l'industrie ; elle a raconté avoir fondé cette entreprise après qu'on lui ait répété à plusieurs reprises qu'il n'existait pas de marché pour les teintes plus foncées. {cite:wikipedia-iman}
+## Iman Cosmetics
+Iman Cosmetics fut l'une des premières lignes de beauté grand public destinées aux personnes de couleur, construisant une position durable avant le prochain changement « inclusif » de l'industrie ; elle a décrit son établissement après plusieurs rapports indiquant qu'il n'existait pas de marché pour les teintes foncées. {cite:wikipedia-iman}
 
 ## Plaidoyer
-Son travail humanitaire s'étend sur des décennies : CARE Militante mondiale pour les programmes de santé des réfugiés et des mères, campagne en première ligne avec Save the Children et UNICEF sur la Somalie, et plaidoyer public pour la diversité sur les podiums et dans le casting — elle a cofondé la Diversity Coalition avec d'autres mannequins. {cite:wikipedia-iman}
+Son travail humanitaire s'étend sur des décennies : elle a été une militante mondiale pour CARE dans les programmes de santé des réfugiés et maternels, des campagnes de terrain avec Save the Children et UNICEF Somalia, ainsi que des plaidoyers publics pour la diversité sur les plateformes et la représentation — elle a cofondé la Diversity Coalition avec d'autres modèles. {cite:wikipedia-iman}
 
-## Bowie et héritage
-Mariée à David Bowie de 1992 jusqu'à sa mort en 2016, elle a soigneusement géré à la fois son héritage commercial et sa succession, apparaissant publiquement accepter des honneurs en son nom tout en gardant distincte sa propre notoriété philanthropique. {cite:wikipedia-iman} {cite:muslim500-iman}
+## Enfants et héritage
+Mariée à David Bowie de 1992 jusqu'à sa mort en 2016, elle a géré soigneusement son héritage commercial et l'a laissé, acceptant ouvertement des récompenses à son nom tout en conservant son bilan caritatif indépendant. {cite:wikipedia-iman} {cite:muslim500-iman}
 
-## Parcours de carrière
-Ses années de mannequin ont allé de ses débuts en 1975 à des couvertures et campagnes pour presque toutes les grandes maisons, et sa couverture Vogue de 1989 — une rare couverture solo pour un mannequin d'origine africaine à l'époque — est régulièrement citée dans les histoires de la ligne de couleurs de la mode. {cite:wikipedia-iman}
+## Voyage prolongé
+Elle a fait ses débuts en 1975 grâce aux couvertures et campagnes pour presque toutes les grandes maisons, et la couverture de Vogue de 1989 — une rare couverture solo d'un mannequin afro-américain à l'époque — était souvent mentionnée lors des dates de colorline de la mode. {cite:wikipedia-iman}
 
-## IMAN Cosmetics
-Fondée en 1994, sa société de cosmétiques a comblé un déficit documenté — des produits pour femmes de couleur ignorés par les lignes traditionnelles — et est devenue une marque multimillionnaire distribuée aux États-Unis et à l'étranger. {cite:wikipedia-iman}
+## Iman Cosmetics
+Son entreprise de beauté, fondée en 1994, a comblé les lacunes documentées — les produits destinés aux femmes de couleur étaient négligés par le grand public — et a développé des marques valant plusieurs millions de dollars réparties à travers l'Amérique et à l'étranger. {cite:wikipedia-iman}
 
-## Philanthropie et plaidoyer
-Elle a travaillé avec le Children's Defense Fund, Keep a Child Alive et CARE — en tant que première militante mondiale de CARE — et a utilisé sa plateforme pour des causes de réfugiés et de Somalis pendant des décennies. {cite:wikipedia-iman} {cite:muslim500-iman}
+## Bonté et Dawah
+Elle collabore avec le Children's Defense Fund, Keep a Child Alive et CARE — la première militante mondiale de CARE — et utilise sa plateforme pour les questions des réfugiés et des Somalies depuis des décennies. {cite:wikipedia-iman} {cite:muslim500-iman}
 
-## La ligne de couleurs du modelisme
-La carrière d'Iman dans le mannequinat — commençant par sa découverte en 1975 par le photographe Peter Beard et passant en couverture et campagnes pour presque toutes les grandes maisons — s'est déroulée à une époque où les podiums et pages éditoriales de la haute couture étaient presque uniformément blancs. Sa présence, prolongée pendant deux décennies et culminant avec la couverture de Vogue en 1989, est régulièrement citée dans les histoires de l'ordre racial de l'industrie comme l'un des jalons de sa lente évolution. {cite:wikipedia-iman}
+## Lignes de couleur en largeur
+Le parcours de Faith dans l'exposition — débutant par son invention en 1975 par le photographe Peter Bird et couvrant les couvertures et campagnes de presque toutes les grandes maisons — s'est déroulé à une époque où les défilés et les premières pages de la haute couture étaient presque entièrement blancs. Sa présence, mentionne-t-on, a duré plus de deux décennies et a culminé avec la couverture de Vogue en 1989, qui retrace régulièrement le système racial de l'industrie comme jalon de sa lenteur évolution. {cite:wikipedia-iman}
 
-## La liste des 500 musulmans
-Le Muslim 500 la classe parmi les musulmans les plus influents dans les arts et le divertissement, citant sa carrière de mannequinat, le rôle marquant de son entreprise de cosmétiques dans la lutte contre la négligence du marché envers les femmes de couleur, ainsi que ses décennies de plaidoyer humanitaire en faveur des réfugiés et des causes somaliennes. {cite:muslim500-iman}
+## Liste des 500 musulmans
+Muslim 500 la classe parmi les musulmans les plus influents dans le secteur des arts et du divertissement, citant sa carrière dans la performance, son rôle en tant qu'entreprise de beauté dans la lutte contre la négligence des femmes de couleur sur le marché, ainsi que des décennies de plaidoyer humanitaire sur les questions des réfugiés et des Somaliens. {cite:muslim500-iman}
 
+
+
+## Statut dans le domaine
+
+Iman fait partie du mannequin international de mode Somalie dont l'entreprise a répondu au négligence du marché envers les femmes de couleur — une position qui explique le niveau d'attention du public que cette marche a reçu. L'inclusion dans Muslim 500 place Iman parmi les musulmans les plus influents de la génération actuelle dans ce domaine, reflétant le large public atteint par cette œuvre et la mesure dans laquelle le personnage est représenté en dehors du cercle rapproché. {cite:muslim500-iman}
+
+
+
+
+## Échos dans un public plus large
+
+Ce qui ressort dans le parcours d'Iman, c'est que son impact a dépassé les publics internationaux spécialisés de la mode pour atteindre un cercle plus large ; son nom est souvent mentionné dans la couverture médiatique publique chaque fois que le domaine a grandi et évolué. Cela rend son inclusion parmi les figures les plus influentes du Muslim 500 cohérente avec les chiffres et tendances suivants. {cite:muslim500-iman}

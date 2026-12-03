@@ -2,20 +2,20 @@
 id: person/ilig-khan-sulayman
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/ilig-khan-sulayman.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/ilig-khan-sulayman.md}
 ---
 
-## Vue d'ensemble
-Ilig Khan Sulayman al-Khaqani, frère de Bughra Khan, dont le titre était Shahir al-Dawla. Il prit la royauté turque à Kashgar après son frère, puis entra à Boukhara en 389 H, ce qui mit fin au règne des Samanides. {cite:tarikh-ibn-khaldun-ibar p.1154}
+## Résumé
+Ilak Khan Suleiman al-Khaqani était le frère de Baqarakhan, et son titre était Shahir al-Dawla. Il succéda à son frère comme roi turc à Kashgar, puis entra à Boukhara en 389 H, mettant ainsi fin à la dynastie Samani. {cite:tarikh-ibn-khaldun-ibar p.1154}
 
-## Royauté
-Ibn Khaldun raconte qu'après son frère, son règne sur le Turkestan et ses districts fut assuré. Il honora le serviteur Faʾiq pour les guerres qu'il avait subies au Khorassan, et intercéda pour lui auprès de l'Amir Nuh, qui le nomma alors sur Samarqand. {cite:tarikh-ibn-khaldun-ibar p.1154}
+## Roi
+Ibn Khaldun mentionna qu'on lui avait confié le trône roi du Turkestan et que ses affaires lui étaient confiées à son frère. Il respectait Faiqa al-Khadim pour la guerre qu'il avait menée au Khorasan, et il joua le rôle d'intermédiaire auprès du prince Noé et le nomma à Samarcande. {cite:tarikh-ibn-khaldun-ibar p.1154}
 
 ## Entrée à Boukhara
-Il convoitait la royauté de Boukhara et marcha avec les armées turques, faisant semblant de défendre Abd al-Malik. Il s'empara de Bakjkarzun, des émirs et des commandants. Il entra à Boukhara le dixième jour de Dhu al-Qaïda 389 H, « selon la lecture du texte », c'est-à-dire comme le texte imprimé le mentionne. Il s'installa dans le palais de l'amirate, emprisonna Abd al-Malik jusqu'à sa mort, et emprisonna avec lui Mansur, Abu al-Harith, qui avait été déposé. {cite:tarikh-ibn-khaldun-ibar p.1154}
+Il désirait le règne de Boukhara, et il voyagea donc parmi les Turcs Murya en tant qu'avocat pour le compte d'Abd al-Malik. Il captura Bakatharzun, les princes et les commandants. Il entra à Boukhara le dixième de Dhu al-Qi'dah en l'an 389 H « lisant le texte », c'est-à-dire tel qu'écrit dans le texte imprimé. Il séjourna à la résidence du gouverneur, emprisonna Abd al-Malik jusqu'à sa mort, et emprisonna avec lui Mansur, Abu al-Harith, qui fut déposé. {cite:tarikh-ibn-khaldun-ibar p.1154}
 
-Il s'affronta ensuite avec Isma'il al-Mustansir al-Samani et le vainquit dans les districts d'Usrushana. {cite:tarikh-ibn-khaldun-ibar p.1154}
+Il affronta ensuite Ismail al-Mustansir al-Samani et le vainquit près d'Asrusuna. {cite:tarikh-ibn-khaldun-ibar p.1154}
 
-## Note
-Les données relationnelles le décrivent comme « juge de l'État samanide », ce qui ne concorde pas avec le rapport, et donc elle n'a pas été utilisée ici. Il nécessite une source supplémentaire et doit être relié à [[polity/qarakhanid-dynasty|l'État qarakanide]].
+## Notes
+Dans l'énoncé de relation, il y a une description qui ne correspond pas au rapport (« Qadi al-Dawla Samand »), donc elle n'est pas adoptée ici. Des sources supplémentaires sont nécessaires, avec un lien vers [[polity/qarakhanid-dynasty|État Karakhanid]].
