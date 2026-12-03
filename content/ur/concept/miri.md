@@ -2,32 +2,33 @@
 id: concept/miri
 lang: ur
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/miri.md}
 ---
 
 ## مزاج
-تیسرے درجے تک گرم خشک۔ ابن ماسویہ نے کہا کہ مچھلی والی جو والی سے کم گرم خشک ہے؛ مصنف کہتا ہے کہ میں اس کی تصدیق نہیں کرتا {cite:canon-ibn-sina-print-v1 p.573}۔
+گرم اور خشک تیسرے درجے تک۔ ابن مسویح نے کہا: مچھلی کی قسم جو کی قسم کے مقابلے میں کم گرم اور خشک ہوتی ہے؛ مصنف مزید کہتے ہیں کہ وہ اس پر یقین نہیں کرتے {cite:canon-ibn-sina-print-v1 p.573}.
 
-## افعال اور خواص
-گاڑھے اخلاط کو جلا دیتی، نرم اور خشک کرتی ہے، اور اس میں قبض اور بلغم کی صفائی ہے {cite:canon-ibn-sina-print-v1 p.573}۔
+## افعال اور خصوصیات
+یہ گاڑھے مکسچر کو صاف کرتا ہے، نرم اور خشک کرتا ہے، اس میں کٹھن اور بلغم کی صفائی ہوتی ہے {cite:canon-ibn-sina-print-v1 p.573}.
 
 ## زینت
-منہ کی بو کو خوشگوار کرتی ہے {cite:canon-ibn-sina-print-v1 p.574}۔
+روح کو میٹھا بناتا ہے {cite:canon-ibn-sina-print-v1 p.574}.
 
-## زخم اور قرحے
-سڑے ہوئے زخموں کے لیے اچھی؛ جو مچھلی اور نمکین گوشت سے بنی ہو اس کے بارے میں کہا گیا ہے کہ وہ خبیث زخم کو پھیلنے سے روکتی ہے {cite:canon-ibn-sina-print-v1 p.574}۔
+## زخم اور زخم
+سڑے ہوئے زخموں کے لیے مفید؛ وہ قسم جو مچھلی اور نمکین گوشت سے بنائی جاتی ہے، کہا جاتا ہے کہ یہ مہلک زخموں کے پھیلاؤ کو روکتی ہے {cite:canon-ibn-sina-print-v1 p.574}.
 
 ## جوڑ
-کولہے کے درد اور عرق النسا میں مفید {cite:canon-ibn-sina-print-v1 p.574}۔
+کولہے کے درد اور سائٹیکا کے لیے مفید {cite:canon-ibn-sina-print-v1 p.574}.
 
-## آنکھ
-چیچک کے آغاز میں اس کا سرمہ لگایا جاتا ہے تو پھنسیاں آنکھ سے رکی رہتی ہیں {cite:canon-ibn-sina-print-v1 p.574}۔
+## آنکھوں کے اعضاء
+چیچک کے آغاز میں آئی لائنر کے طور پر لگائیں اور دانوں کو آنکھوں تک پہنچنے سے روکیں۔ {cite:canon-ibn-sina-print-v1 p.574}.
 
-## نظامِ غذا
-معدے کی رطوبت میں مفید ہے اور اندرونی اعضاء کی رطوبتیں صاف کرتی ہے {cite:canon-ibn-sina-print-v1 p.574}۔
+## خوراک کے اعضاء
+معدے کو نمی دینے میں مدد دیتا ہے اور آنتوں سے نمی دور کرتا ہے {cite:canon-ibn-sina-print-v1 p.574}.
 
 ## اخراجی اعضاء
-قولنج میں مفید ہے اور اس کی دواؤں اور خاص طور پر چھلنے کے زخم صاف کرنے والی حقنوں میں شامل ہوتی ہے {cite:canon-ibn-sina-print-v1 p.574}۔
+یہ کولک میں مدد دیتا ہے اور اس کے علاج میں شامل ہے، اور اینل اینل سپلین خاص طور پر السر کو کھرچنے سے صاف کرتے ہیں {cite:canon-ibn-sina-print-v1 p.574}.
 
-## زہر اور ڈنک
-کہا گیا ہے کہ باؤلے کتے کے کاٹنے میں مفید ہے {cite:canon-ibn-sina-print-v1 p.574}۔
+## زہریلے مادے
+کہا جاتا ہے کہ یہ پاگل کتے کے کاٹنے میں مدد دیتا ہے۔ {cite:canon-ibn-sina-print-v1 p.574}.

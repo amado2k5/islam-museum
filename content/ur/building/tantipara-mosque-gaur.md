@@ -2,20 +2,15 @@
 id: building/tantipara-mosque-gaur
 lang: ur
 source_lang: ar
-translators: ["Claude Code (OCR-harvest worker H), translation"]
-status:
-  review: published
-provenance:
-  generated_by: "Claude Code (OCR-harvest worker H)"
-  model: claude-opus-5-5
-  run: ocr-harvest-2026-11-04
-  source: "source/hasan-mosque-architecture-pre-mughal-bengal-1979, printed pp. 127, 131-135"
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/building/tantipara-mosque-gaur.md}
 ---
 ## جائزہ
-تانتی پاڑا مسجد بنگال میں مستطیل کثیر گنبدی قسم کی قدیم ترین مثالوں میں ہے؛ کننگھم نے اسے گوڑ کی باقی عمارتوں میں سب سے عمدہ کہا۔ یہ چھوٹے ساگر دیگھی اور بھاگیرتھی کے درمیان، قلعے کی مشرقی دیوار سے ایک میل شمال میں، [[building/lattan-mosque-gaur|لٹن]] اور [[building/chamkatti-mosque-gaur|چمکٹی]] مسجدوں کے بیچ ہے۔ {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 131} اس کا نام محلے سے ہے — «تانتی» جولاہا اور «پاڑا» محلہ — جیسا کہ کریٹن بتاتے ہیں جنہوں نے 1801–07ء میں اس کی تصویر بنائی۔ {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 131} اسے سلطان یوسف شاہ نے 885ھ/1480ء میں بنوایا۔ {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 116} {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 127}
+تانتی پارا مسجد بنگال میں مستطیل کثیر گنبد نما طرز کی قدیم ترین مثالوں میں سے ایک ہے۔ کننگھم نے کہا کہ یہ گور کی سب سے خوبصورت باقی ماندہ عمارت ہے، جو چھوٹے ساگر دیگی اور بھاگیراتھی دریا کے درمیان، قلعے کی مشرقی دیوار کے شمالی ڈھلوان پر، درمیان میں واقع ہے۔ [[building/lattan-mosque-gaur|لاتان مسجد]] و [[building/chamkatti-mosque-gaur|چمکاتی مسجد]]. {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 131} اس محلے سے ان کا نام 'تانٹے' ہے، جو محلے کا بنکر اور 'پاراہ' ہے، جیسا کہ کرائچٹن نے کہا، جنہوں نے 1801 سے 1807 کے درمیان اسے پینٹ کیا۔ {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 131} یہ قلعہ سلطان یوسف شاہ نے 885 ہجری / 1480 عیسوی میں تعمیر کروایا تھا۔ {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 116} {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 127}
 
 ## عمارت
-یہ اینٹ کی مستطیل عمارت ہے، اندر سے 78 × 31 اور باہر سے 91 × 44 فٹ، جسے مربع قاعدوں والے چار سنگی ستونوں پر ایک محرابی قطار دو صفوں میں بانٹتی ہے؛ مصنف کے نزدیک یہ ستون ہم عصر ہیں، براؤن کے خیال کے برعکس مندر سے نہیں لیے گئے۔ {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 131} قبلہ دیوار میں بھرپور گچ کاری کے مستطیل چوکھٹوں میں پانچ نوکیلی محرابیں ہیں؛ پتھر کا غلاف نفیس ہے؛ مشرق سے پانچ محرابوں سے داخلہ ہے، برآمدہ نہیں؛ دیواریں 6½ فٹ موٹی ہیں۔ {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 133} چار ہشت پہلو کونی برج، قبلہ دیوار کے باہر محراب کا ابھار، اور دوہری خم دار کارنس ہے۔ {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 134}
+ایک مستطیل اینٹوں کی عمارت جس کی اندرونی لمبائی 78 × 31 فٹ اور باہر سے 91 × 44 فٹ ہے، جو چار پتھریلے ستونوں پر محرابوں کے ساتھ قطاروں میں تقسیم ہے جن کی بنیادیں مربع ہیں، مصنف اسے اپنے ہم عصر سمجھتے ہیں نہ کہ جیسا کہ براؤن کے خیال میں کسی مندر سے لی گئی ہے۔ {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 131} قبلہ کی دیوار پر پانچ نوک دار طاقیں ہیں جو مستطیل فریموں میں بھرے ہوئے ہیں جن پر نفیس پتھریلی تہہ کاری کی گئی ہے۔ مشرق سے پانچ محرابیں بغیر سامنے والے پورٹیکو کے داخل ہوتی ہیں، اور اس کی دیواریں 6.5 فٹ موٹی ہیں۔ {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 133} اس میں چار آٹھ کونوں والے زاویہ دار مینار ہیں، قبلہ کی دیوار کے پیچھے ایک محراب نکلا ہوا ہے، اور ایک دوہری خم دار کارنیش ہے۔ {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 134}
 
-## زنانہ گیلری
-اس کی سب سے نمایاں خصوصیت زنانہ گیلری تھی جس کا پتا شمالی محراب کے اوپر قبلہ دیوار میں ایک چھوٹے طاق سے چلتا ہے، اور جس میں شمال سے ایک ڈیوڑھی کے راستے داخلہ تھا — اسی لیے شمالی دیوار میں جالی دار کھڑکیوں کے بجائے دو چھوٹے محرابی روزن اور دو کے بجائے ایک دروازہ ہے۔ {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 133} {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 134} مصنف اسے گوامالتی میں فیروز شاہ ثانی کی مسجد، گوڑ کی جہانیان مسجد اور باگھا مسجد کا پیش رو سمجھتے ہیں۔ {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 134} {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 137}
+## خواتین کا ونگ
+خواتین کا حصہ ⁦(الزنانہ)⁩ اس کی سب سے نمایاں خصوصیت تھی، جو قبلہ کی دیوار کے اوپر شمالی محراب کے اوپر ایک چھوٹے طاق سے ظاہر ہوتی تھی، اور اس تک شمال سے بیرونی پورٹیکو کے ذریعے رسائی ممکن تھی؛ اسی لیے شمالی دیوار میں جالی دار کھڑکیوں کی جگہ دو چھوٹے محرابی سوراخ تھے، اور دو کی جگہ ایک دروازہ تھا۔ {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 133} {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 134} مصنف اسے گوامالائٹ میں فیروز شاہ دوم مسجد، غور کی جہانیاں مسجد، اور باغہ مسجد کا پیش رو قرار دیتا ہے۔ {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 134} {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 137}

@@ -2,11 +2,12 @@
 id: work/kaab-ibn-malik-hunayn
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/work/kaab-ibn-malik-hunayn.md}
 ---
-## موجز
-[[person/kaab-ibn-malik|کعب بن مالک انصاری]] کا قصیدہ، جو حنین کے دن اور طائف کے محاصرے کے لیے لشکر کی روانگی پر ہے۔ اس میں اللہ کی اپنے نبی کو دی گئی نصرت، شرک کی شکست اور طائف کے قلعوں کے انہدام کا بیان ہے۔ {cite:ibn-hisham-saqqa}
+## خلاصہ
+کعب ابن ملک الانصاری کی ایک نظم ⁦([[person/kaab-ibn-malik|کعب بن ملک]])⁩ حنین کے دن اور فوج کے طائف کے محاصرے کے لیے روانگی۔ یہ خدا کی اپنے نبی کے لیے فتح، مشرک کی شکست، اور طائف کے قلعوں کی تباہی کو بیان کرتی ہے۔ {cite:ibn-hisham-saqqa}
 
-یہ [[event/battle-of-hunayn|غزوۂ حنین]] سے جڑا ہوا ہے اور [[event/siege-of-taif|محاصرۂ طائف]] کا ذکر کرتا ہے۔ عجائب گھر کے ڈیٹا میں اس کی تاریخ شوال 8ھ ہے، جو اس روایت سے اخذ کی گئی ہے۔ {cite:ibn-hisham-saqqa}
+تم کال کرو [[event/battle-of-hunayn|ہنین کی جنگ]]، اور اس کا ذکر بھی ہوا [[event/siege-of-taif|طائف کا محاصرہ]]. میوزیم کے اعداد و شمار کے مطابق اسے سال 8 ہجری میں شوال سے منسوب کیا گیا ہے، جو ناول سے اخذ اور منسلک ہے۔ {cite:ibn-hisham-saqqa}
 
-عجائب گھر ان اشعار کا متن نقل نہیں کرتا۔
+میوزیم اشعار کا متن منتقل نہیں کرتا۔

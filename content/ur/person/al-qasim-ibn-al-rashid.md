@@ -2,13 +2,14 @@
 id: person/al-qasim-ibn-al-rashid
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/al-qasim-ibn-al-rashid.md}
 ---
-## خلاصہ
-القاسم بن ہارون الرشید، ان بیٹوں میں تیسرے تھے جنھیں رشید نے ولی عہد بنایا۔ {cite:muruj-al-dhahab p. 341}
+## نظرة عامة
+القاسم بن هارون الرشد، الثالث من أبنائه الذين عينه ورثة. {cite:muruj-al-dhahab p. 341}
 
-## ولی عہدی
-رشید نے مامون کے بعد سنہ 187ھ میں ان کی ولی عہدی کی بیعت لی۔ اگر خلافت مامون کے پاس آتی تو قاسم کا معاملہ اسی کے ہاتھ میں ہوتا: چاہتا تو انھیں برقرار رکھتا اور چاہتا تو معزول کر دیتا۔ مامون نے انھیں سنہ 198ھ میں ولی عہدی سے معزول کر دیا۔ {cite:muruj-al-dhahab p. 341} {cite:muruj-al-dhahab p. 419}
+## الوراثة
+أعطاه الرشيد الولاء كوريث بعد المأمون في عام 187 ه. إذا جاءت الخلافة إلى المأمون، فستكون مسألة القاسم له أن يؤكدها أو يخلوه. أزاله المأمون من الوريثة في عام 198 ه. {cite:muruj-al-dhahab p. 341} {cite:muruj-al-dhahab p. 419}
 
-## سرحدیں
-البلاذری کے مطابق قاسم دابق میں مقیم تھے جب رومیوں نے عین زربہ پر حملہ کیا، اور وہاں کے لوگوں کے مویشی ہانک لے گئے اور کچھ لوگوں کو قید کر لیا۔ تب مصیصہ کے باشندے اور وہاں کے رضاکار ان کی طرف دوڑے اور جو کچھ انھوں نے لیا تھا واپس چھین لیا۔ اس کے بعد قاسم نے شہر کا قلعہ مضبوط کرایا، اس کی مرمت کرائی اور اس کی حفاظتی فوج بڑھا دی۔ {cite:futuh-buldan-maarif-1407 p. 235}
+## الحدود
+يقول البلذوري إنه كان يقيم في دابق عندما هاجم البيزنطيون عين زربة وطردوا قطعان شعبها وأسروا بعض الرجال. نهض أهل المسيسى ومتطوعوها إليهم واستعادوا ما أخذوه. ثم أرسل القاسم من المدينة وأصلح دفاعاتها وزاد من حاميتها. {cite:futuh-buldan-maarif-1407 p. 235}

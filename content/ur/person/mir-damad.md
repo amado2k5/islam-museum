@@ -2,12 +2,12 @@
 id: person/mir-damad
 lang: ur
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-status: { review: published }
-provenance: { generated_by: "Claude Code (Lane B6 worker, packet b6-oxford-5)", model: claude-sonnet-5-5, run: b6-oxford-5-2026-11-16, source: "The Oxford Dictionary of Islam, t125 entries e1522, read through the Wayback Machine (captures listed in data provenance)" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/mir-damad.md}
 ---
 ## خلاصہ
-صفوی دور کے ایک ایرانی فلسفی اور متکلم جن کی وفات 1630 میں ہوئی، آکسفرڈ ڈکشنری آف اسلام کے مطابق۔ {cite:oxford-dictionary-of-islam e1522}
+صفوی دور کے ایک فلسفی اور الہیات دان جو 1630 میں وفات پا گئے، آکسفورڈ ڈکشنری آف اسلام کے مطابق۔ {cite:oxford-dictionary-of-islam e1522}
 
 ## آکسفرڈ ڈکشنری آف اسلام میں
-آکسفرڈ ڈکشنری آف اسلام میر داماد ⁦(وفات 1630)⁩، جو میر محمد باقر بن شمس الدین محمد استرآبادی کے نام سے بھی معروف ہیں، کو صفوی دور کے ایرانی فلسفی اور متکلم اور مکتبِ اصفہان کی ایک بنیادی شخصیت کے طور پر درج کرتی ہے۔ وہ ابنِ سینا کے مشائی فلسفے اور حکمتِ اشراق کے فلسفۂ اشراق کے ان کے نمایاں امتزاج، اور تشیع اور تصوف کو ملانے کی ان کی کوششوں کی طرف اشارہ کرتی ہے۔ ڈکشنری کا سالِ وفات 1630 اوپر کے ابتدائی کارڈ کے 1631 سے مختلف ہے؛ دونوں اقوال پیش ہیں اور کسی کا فیصلہ نہیں کیا گیا۔ {cite:oxford-dictionary-of-islam e1522}
+آکسفورڈ ڈکشنری آف اسلام میں میر دماد ⁦(وفات 1630)⁩، جو میر محمد باقر ابن شمس الدین محمد استرآبادی کے نام سے بھی جانے جاتے ہیں، کا ذکر فارسی صفوی دور کے فلسفی اور الہیات دان اور اصفہان مکتب کے اہم شخصیات میں سے ایک کے طور پر کیا گیا ہے۔ یہ لغت ان کے متحرک فلسفے کو روشن خیالی کے فلسفے کے ساتھ روشنی کی حکمت کے فلسفے اور شیعہ و صوفی ازم کو متحد کرنے کے کام کو نمایاں کرتی ہے۔ لغت کی وفات کا سال، 1630، مذکورہ بھرتی کارڈ میں 1631 سے مختلف ہے؛ دونوں کا ذکر ہے لیکن تصدیق شدہ نہیں۔ {cite:oxford-dictionary-of-islam e1522}

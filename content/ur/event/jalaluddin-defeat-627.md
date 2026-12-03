@@ -2,13 +2,14 @@
 id: event/jalaluddin-defeat-627
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/jalaluddin-defeat-627.md}
 ---
-## خلاصہ
-رمضان 627 ہجری میں جلال الدین خوارزمی کے دشمنوں نے ان کا لشکر شکست دے دیا، جیسا کہ ابن العماد بیان کرتے ہیں۔ {cite:shadharat-dhahab p.127}
+## جائزہ
+رمضان 627 ہجری میں، جلال الدین الخوارزمی کے دشمنوں نے اس کی فوج کو توڑ دیا، جیسا کہ ابن العماد نے روایت کیا ہے۔ {cite:shadharat-dhahab p.127}
 
-## خبر
-شام وغیرہ کے لوگ خوارزمیوں سے ڈر گئے، تو انہوں نے جلال الدین سے جنگ کرنے پر اتفاق کیا۔ رمضان میں ان کا سامنا ہوا اور انہوں نے انہیں شکست دی اور ان کے لشکر کو تاراج کر دیا۔ جلال الدین صرف سات آدمیوں کے ساتھ خلاط کی طرف بھاگے، پھر آذربائیجان چلے گئے۔ {cite:shadharat-dhahab p.127}
+## اکاؤنٹ
+شام کے لوگ اور دیگر خوارزمیوں سے خوفزدہ تھے، اور انہوں نے جلال الدین کے خلاف جنگ کرنے پر اتفاق کیا۔ انہوں نے رمضان میں اس سے ملاقات کی، اسے شکست دی اور اس کے کیمپ کو لوٹا۔ وہ سات آدمیوں کے ساتھ خلات فرار ہو گیا، پھر آذربائیجان چلا گیا۔ {cite:shadharat-dhahab p.127}
 
-## صلح
-جلال الدین نے ملک اشرف کو صلح کا پیغام بھیجا اور خلاط کو امان ملی۔ ابن العماد موفق عبد اللطیف سے نقل کرتے ہیں کہ خوارزمی تھوڑے سے سامان ہی سے شکست کھا گئے۔ {cite:shadharat-dhahab p.127}
+## امن
+جلال الدین نے بادشاہ الاشرف سے امن کی درخواست کی، اور خلات کو تحفظ ملا۔ ابن العماد نے الموفاق عبد اللطیف سے رپورٹ کیا کہ خوارزمیوں کو بہت کم خوراک کے ساتھ شکست ہوئی۔ {cite:shadharat-dhahab p.127}

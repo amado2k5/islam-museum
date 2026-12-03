@@ -2,10 +2,11 @@
 id: screen/malcolm-x-1992
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/screen/malcolm-x-1992.md}
 ---
-## خلاصہ
-«مالکم ایکس» ایک فلم ہے جو 1992ء میں امریکہ میں بنی، جسے [[person/spike-lee|اسپائیک لی]] نے ڈائریکٹ کیا۔ اس کے نمایاں اداکاروں میں [[person/denzel-washington|ڈینزل واشنگٹن]]، [[person/angela-bassett|انجیلا بیسیٹ]]، [[person/albert-hall|البرٹ ہال]]، [[person/al-freeman-jr|ال فری مین جونیئر]] اور [[person/delroy-lindo|ڈیلروئے لنڈو]] شامل ہیں۔ اسپائیک لی کی فلم جس میں ڈینزل واشنگٹن نے کام کیا، مالکم ایکس کی زندگی پر جو جرم سے اسلامی قوم اور مکہ کے حج کے بعد سنی اسلام تک کی کہانی ہے؛ امریکی سینمائی سوانح عمریوں میں سے مشہور ترین۔ {cite:wikidata} {cite:imdb}
+## جائزہ
+"میلکم ایکس" ایک فلم ہے جو معاصر اسلامی زندگی کے بارے میں ہے، جو 1992 میں ریلیز ہوئی، امریکہ میں تیار کی گئی، اور ہدایت کاری کی: [[person/spike-lee|اسپائیک لی]]. اس میں سب سے نمایاں فنکاروں میں سے ایک [[person/denzel-washington|ڈینزل واشنگٹن]], [[person/angela-bassett|انجیلا باسٹ]], [[person/albert-hall|البرٹ ہال]], [[person/al-freeman-jr|ال فری مین جونیئر]] و [[person/delroy-lindo|ڈیلرائے لینڈو]]. اسپائیک لی کی فلم جس میں ڈینزل واشنگٹن نے مرکزی کردار ادا کیا ہے، میلکم ایکس کی زندگی کے بارے میں ہے، جو جرائم سے لے کر نیشن آف اسلام اور سنی اسلام تک، مکہ کے سفر کے بعد ہے؛ یہ امریکہ کی سب سے مشہور سوانحی فلموں میں سے ایک ہے۔ {cite:wikidata} {cite:imdb}
 
 ## سیاق اور استقبال
-یہ کام [[person/malcolm-x|مالکم ایکس]] اور [[practice/hajj|حج]] کو پیش کرتا ہے۔ اس کے ریکارڈ شدہ انعامات اور اعزازات میں شامل ہیں: National Board of Review: Top Ten Films۔ {cite:wikidata}
+یہ کام اس بات کا موضوع ہے [[person/malcolm-x|میلکم ایکس]] و [[practice/hajj|حج]]. ان کے ایوارڈز اور اعزازات میں: نیشنل بورڈ آف ریویو: ٹاپ ٹین فلمز۔ {cite:wikidata}

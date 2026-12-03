@@ -2,14 +2,15 @@
 id: person/abdullah-ibn-abi-bakr
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/abdullah-ibn-abi-bakr.md}
 ---
 
 ## خلاصہ
-عبداللہ بن ابی بکر، غار کی راتوں میں نبی اور ان کے والد کی خبریں لانے والے تھے۔ {cite:sahih-al-bukhari} ⁦([[event/ghar-thawr|غارِ ثور]])⁩
+عبداللہ ابن ابی بکر، نبی اور ان کے والد پر راتوں میں حکمت کی نظریں [[event/ghar-thawr|غار]] {cite:sahih-al-bukhari}.
 
-## ان کا کردار
-ان کی بہن [[person/aisha|عائشہ]] نے انھیں «نوجوان، ہوشیار اور فطین لڑکا» کہا؛ وہ رات کو ان دونوں کے پاس غار میں ٹھہرتے، پھر سحر کے وقت نکلتے اور صبح مکہ میں قریش کے ساتھ اس طرح ہوتے جیسے وہیں سوئے ہوں، اس لیے جو بھی مشورہ ان کے خلاف ہوتا وہ سنتے اور رات کے اندھیرے میں انھیں آ کر بتا دیتے۔ {cite:mubarakpuri-raheeq p.165} اور [[person/amir-ibn-fuhayra|عامر بن فہیرہ]] اپنی بکریاں ان کے نشانِ قدم پر چلاتے تاکہ نشان مٹ جائے۔ {cite:mubarakpuri-raheeq p.165}
+## راستہ
+اس کی بہن [[person/aisha|عائشہ]] اسے "تیز دماغ اور تیز دماغ نوجوان" کے طور پر بیان کیا گیا؛ اس نے ان کے ساتھ غار میں رات گزاری، پھر طلوع آفتاب سے پہلے چلا گیا اور مکہ کے قریش کے درمیان ایک ایسے شخص کے طور پر ظاہر ہوا جو وہاں سوتا تھا—اس نے ان کے خلاف سازش کا کوئی ذکر نہیں سنا، لیکن اسے یاد کر لیا اور اندھیرا ہونے پر انہیں وہاں لے گیا {cite:mubarakpuri-raheeq p. 165}. [[person/amir-ibn-fuhayra|امیر بن فحیرہ]] وہ اس کے نشان مٹانے کے لیے سوراخ کے ساتھ اس کا پیچھا کرتا تھا۔ {cite:mubarakpuri-raheeq p. 165}.
 
 ## ہجرت کے بعد
-ہجرت کے بعد وہ اپنے والد کے اہل و عیال کے ساتھ مدینہ کی طرف نکلے، جن میں عائشہ بھی تھیں۔ {cite:mubarakpuri-raheeq p.173} {cite:zad-al-maad} اور مشہور قول کے مطابق ابن زبیر کی جنگ میں طائف کے مقام پر شہید ہوئے۔ {cite:tabaqat-ibn-sad}
+ہجرت کے بعد، انہوں نے اپنے والد کے خاندان کی قیادت مدینہ کی، جن میں عائشہ بھی شامل تھی {cite:mubarakpuri-raheeq p. 173} {cite:zad-al-maad}. وہ طائف میں ابن الزبیر کی جنگ کے دوران مارے گئے، معروف روایت کے مطابق {cite:tabaqat-ibn-sad}.

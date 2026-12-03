@@ -2,10 +2,11 @@
 id: person/amir-ibn-al-adbat-al-ashjai
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/amir-ibn-al-adbat-al-ashjai.md}
 ---
-## خلاصہ
-بنو اشجع کا ایک شخص، جس کی موت کے سوا ہمیں اس کے بارے میں کچھ معلوم نہیں: [[person/abdullah-ibn-abi-hadrad|ابن ابی حدرد]] کا دستہ بطنِ اضم میں اس کے پاس سے گزرا، وہ اپنے اونٹ پر بیٹھا تھا، اس کے ساتھ سامان اور دودھ کی مشک تھی؛ اس نے اسلام کی تحیت سے سلام کیا، تو لوگ اس سے رک گئے، لیکن [[person/muhallim-ibn-jaththama|محلّم بن جثامہ]] نے اس پر حملہ کر کے اسے قتل کر دیا۔ {cite:ibn-hisham-saqqa 4/275} ابن ابی حدرد کہتے ہیں کہ ان کے بارے میں [[passage/quran-4-94|سورۃ النساء کی آیت 94]] نازل ہوئی۔ {cite:ibn-hisham-saqqa 4/275} حنین کے موقع پر [[person/uyayna-ibn-hisn|عیینہ بن حصن]] نے غطفان کے سردار کی حیثیت سے اس کا خون بہا مانگا، تو نبی نے سو اونٹ دیت کا فیصلہ کیا: پچاس سفر میں اور پچاس واپسی پر؛ دیکھیے [[event/raid-of-ibn-abi-hadrad-on-batn-idam|غزوہ]]۔ {cite:ibn-hisham-saqqa 4/276}
+## جائزہ
+اشجا خاندان کا ایک شخص صرف اپنی موت کے لیے جانا جاتا ہے۔ مشن سے گزرنا [[person/abdullah-ibn-abi-hadrad|ابن ابی حضر]] آدم کے پیٹ میں، اپنے گھوڑے پر بیٹھا کچھ سامان اور دودھ کی کھالوں کے ساتھ۔ اس نے اسلام کے سلام کے ساتھ ان کا استقبال کیا، لیکن لوگوں نے اسے روک دیا، اور [[person/muhallim-ibn-jaththama|المحلم بن جثمہ]] وہ موقع پر پہنچا اور اسے مار ڈالا۔ {cite:ibn-hisham-saqqa 4/275} ابن ابی حضر کہتے ہیں کہ ایک آیت [[passage/quran-4-94|النساء 94]] وہ بے نقاب تھے۔ {cite:ibn-hisham-saqqa 4/275} نوستالجیا میں [[person/uyayna-ibn-hisn|عیینہ بن حسن]] انہوں نے گٹاوان کے سربراہ کے طور پر اپنا پیسہ مانگا، اور نبی نے فیصلہ کیا کہ رقم سو اونٹ ہے: سفر کے لیے پچاس اور واپسی کے لیے پچاس۔ دیکھیں [[event/raid-of-ibn-abi-hadrad-on-batn-idam|چھاپہ]]. {cite:ibn-hisham-saqqa 4/276}
 
-## روایت کی علامات
-- اس کا اسلام اس کی تحیت اور آیت کے سیاق سے سمجھا جاتا ہے؛ ابن اسحاق نے اسے صراحت سے بیان نہیں کیا، سوائے اس کے جو انہوں نے اقرع سے نقل کیا کہ اس کی قوم دھمکی کے مقام پر گواہی دے سکتی ہے کہ «وہ کافر مارا گیا، اس نے کبھی نماز نہیں پڑھی»۔ {cite:ibn-hisham-saqqa 4/277}
+## محققین کے لیے نوٹس
+- ان کا اسلام ان کے سلام اور آیت کے سیاق و سباق سے اخذ کیا جاتا ہے۔ ابن اسحاق نے یہ بات واضح طور پر نہیں کہی سوائے اس کے جو وہ 'اقرع' سے بیان کرتے ہیں تاکہ ان کے لوگ گواہی دیں کہ انہوں نے "ایک کافر کو قتل کیا جو کبھی نماز نہیں پڑھا"، اور یہ دھمکی کے تناظر میں تھا۔ {cite:ibn-hisham-saqqa 4/277}

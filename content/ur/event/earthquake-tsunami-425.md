@@ -2,13 +2,14 @@
 id: event/earthquake-tsunami-425
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/earthquake-tsunami-425.md}
 ---
 ## خلاصہ
-425ھ میں نصیبین میں ایک سیاہ آندھی چلی جس نے وہاں کے باغات کے بہت سے درخت اکھاڑ دیے اور ایک محل کو گرا دیا جو اینٹ، پتھر اور چونے سے بنا تھا، اور اولوں کی بارش ہوئی جو ہتھیلیوں، ستونوں اور انگلیوں کی شکل کی تھی۔ {cite:shadharat-dhahab p. 228}
+425 ہجری میں، سیاہ ہوائیں نصیبن پر چلیں، اس کے کئی باغات نگل گئیں اور اینٹوں، پتھر اور مخلوط چونے سے بنی ایک محل کو تباہ کر دیا۔ اولے ہاتھوں، ستونوں اور انگلیوں کی صورت میں گرے {cite:shadharat-dhahab p. 228}.
 
 ## زلزلہ
-رملہ میں زلزلہ آیا تو اس کا تقریباً نصف حصہ منہدم ہو گیا، کچھ بستیاں زمین میں دھنس گئیں، بیت المقدس کی دیوار کا کچھ حصہ گرا، اور عسقلان کی جامع مسجد کا مینار گر گیا۔ {cite:shadharat-dhahab p. 228}
+رملہ ہل گیا، اور اس کا تقریبا نصف حصہ تباہ ہو گیا۔ دیہات ڈوب گئے، یروشلم کی دیوار کا ایک حصہ گر گیا، اور اشکلون مسجد کا مینار گر گیا {cite:shadharat-dhahab p. 228}.
 
-## سمندر کا پیچھے ہٹنا
-سمندر تقریباً تین فرسخ پیچھے ہٹ گیا، تو لوگ مچھلیاں اور سیپیاں ڈھونڈنے نکل آئے، پھر پانی واپس آیا اور ان میں سے کچھ لوگوں کو بہا لے گیا۔ {cite:shadharat-dhahab p. 228}
+## سمندر پیچھے ہٹ رہا ہے
+سمندر تقریبا تین میل پیچھے ہٹ گیا، اور لوگ مچھلی اور صدف جمع کرنے نکلے۔ پھر پانی واپس آیا اور کچھ مچھلیاں لے گئے۔ {cite:shadharat-dhahab p. 228}.

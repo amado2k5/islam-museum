@@ -2,11 +2,12 @@
 id: person/harith-ibn-masud-al-qarmati
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/harith-ibn-masud-al-qarmati.md}
 ---
 
-## خلاصہ
-حریث بن مسعود قرمطی، قرامطہ کے ایک رہنما جو عراق کے سواد میں ظاہر ہوئے۔ ابن الاثیر «الکامل» میں روایت کرتے ہیں کہ واسط کے سواد میں ان کے گرد دس ہزار سے زیادہ ایسے لوگ جمع ہوئے جو قرامطہ کے مسلک کا عقیدہ رکھتے تھے اور اسے چھپاتے تھے، تو انہوں نے اسے ظاہر کر دیا {cite:kamil-ibn-al-athir p.137}۔
+## جائزہ
+حارث ابن مسعود القرمتی، قرمتی کے رہنماؤں میں سے ایک جو عراق کے دیہی علاقوں میں ظاہر ہوا۔ ابن الاثیر نے "الکمیل" میں ذکر کیا ہے کہ دس ہزار سے زائد مرد جو قراطیوں کے عقیدے کو لے کر اسے چھپاتے تھے، واسط کے دیہی علاقے میں اس کے گرد جمع ہوئے اور پھر اسے ظاہر کیا۔ {cite:kamil-ibn-al-athir p.137}
 
-## موفقیہ کے علاقوں میں
-حریث موفقیہ کے علاقوں کی طرف گئے، وہاں ایک گھر بنایا جسے «دار الہجرۃ» کا نام دیا، اور اس علاقے پر قبضہ کر لیا۔ ابن الاثیر ان کے پیروکاروں کو لوٹ مار کرنے، قیدی بنانے اور قتل کرنے والا بیان کرتے ہیں، اور یہ کہ انہوں نے بنی بن نفیس کو شکست دی {cite:kamil-ibn-al-athir p.137}۔
+## الوفقیہ کی زمینوں میں
+حارث الوفقیہ کی زمینوں پر منتقل ہوا، وہاں ایک گھر بنایا جسے "ہجرت کا گھر" کہا جاتا ہے، اور اس علاقے پر قبضہ کر لیا۔ ابن الاثیر اپنے پیروکاروں کو لوٹ مار، قید اور قتل کرنے والے قرار دیتے ہیں، اور کہتے ہیں کہ انہوں نے بنی ابن نفیس کو شکست دی۔ {cite:kamil-ibn-al-athir p.137}

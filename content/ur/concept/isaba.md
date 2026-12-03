@@ -2,8 +2,8 @@
 id: concept/isaba
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/isaba.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/isaba.md}
 ---
 ## خلاصہ
 لغت میں، لفظ 'اسابا' 'asb' سے آیا ہے، جو ایک سخت پابندی ہے؛ یہ لفظ پگڑی یا زخم کو جوڑنے والی چیز کے لیے استعمال ہوتا ہے {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11638}.

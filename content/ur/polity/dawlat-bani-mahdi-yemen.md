@@ -2,14 +2,15 @@
 id: polity/dawlat-bani-mahdi-yemen
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/polity/dawlat-bani-mahdi-yemen.md}
 ---
-## خلاصہ
-یمن میں علی بن مہدی الحمیری اور ان کی اولاد کی ریاست۔ اس کا آغاز واعظ علی بن مہدی کی دعوت سے ہوا، اور جب بنو ایوب آئے اور یمن پر قابض ہوئے تو یہ ریاست ختم ہو گئی۔ {cite:tarikh-ibn-khaldun-ibar}
+## جائزہ
+یمن میں علی بن مہدی الحمیاری اور ان کے بیٹوں کی ریاست۔ یہ واعظ علی بن مہدی کی دعوت سے شروع ہوئی اور جب ایوبی آئے اور یمن پر قبضہ کر لیا تو یہ ختم ہو گئی۔ {cite:tarikh-ibn-khaldun-ibar}
 
 ## ریاست کا قیام
-ام فاتک کی وفات کے بعد 545 ہجری میں پہاڑی علاقوں کے لوگ ان کے حلیف بن گئے، اور ان کا معاملہ نمایاں ہو گیا۔ انہوں نے تہامہ اور اس کے پہاڑوں پر قبضہ کیا، اور 554 ہجری میں زبید میں بنو نجاح کو شکست دے کر اس شہر کو اپنے قبضے میں لے لیا۔ {cite:tarikh-ibn-khaldun-ibar}
+پہاڑی لوگوں نے ام فتح کی موت کے بعد 545 ہجری میں اس کے ساتھ اتحاد کیا، اور انہیں اس کی صورتحال کا علم ہوا۔ اس نے تہامہ اور اس کے پہاڑوں پر قبضہ کیا، زبید میں بنی نجاح کو شکست دی، اور 554 ہجری میں اسے فتح کیا۔ {cite:tarikh-ibn-khaldun-ibar}
 
-ابن خلدون بیان کرتے ہیں کہ بنو سلیمان کی بادشاہت تمام تہائم، پہاڑی علاقوں اور یمن سے بنو مہدی کے ہاتھوں نکل گئی۔ {cite:tarikh-ibn-khaldun-ibar}
+ابن خلدون کہتے ہیں کہ بنی سلیمان کی خودمختاری تمام تہامہ، پہاڑوں اور یمن سے بنی مہدی کے ہاتھوں کھو دی گئی۔ {cite:tarikh-ibn-khaldun-ibar}
 
-مزید ماخذ درکار ہے: ریاست کے خاتمے کا سال ڈیٹا میں درج نہیں ہے۔
+دوسرا ماخذ درکار ہے: وہ سال جب ملک ڈیٹا میں درج نہیں ہوا۔

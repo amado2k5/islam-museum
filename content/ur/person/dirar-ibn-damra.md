@@ -2,13 +2,14 @@
 id: person/dirar-ibn-damra
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/dirar-ibn-damra.md}
 ---
 
-## خلاصہ
-ضرار بن ضمرہ [[person/ali-ibn-abi-talib|علی]] کے خاص ساتھیوں میں سے تھے، اور وہ [[person/muawiya-ibn-abi-sufyan|معاویہ]] کے سامنے علی کے بیان کے لیے مشہور ہیں۔ {cite:muruj-al-dhahab p.710-711}
+## جائزہ
+دیرار بن دمرا، قریبی ساتھیوں میں سے ایک [[person/ali-ibn-abi-talib|علی]]، جسے اس کی سابقہ وضاحت کے طور پر جانا جاتا ہے [[person/muawiya-ibn-abi-sufyan|معاویہ]]. {cite:muruj-al-dhahab p.710-711}
 
-## علی کی صفت
-وہ وفد کی صورت میں معاویہ کے پاس گئے، تو معاویہ نے اصرار کیا کہ وہ علی کی صفت بیان کریں۔ انہوں نے کہا کہ وہ دور تک نظر رکھنے والے اور سخت قوت والے تھے، فیصلہ کن بات کہتے اور عدل سے حکم دیتے تھے، اور ان کے ہر پہلو سے علم کے چشمے پھوٹتے تھے۔ {cite:muruj-al-dhahab p.710-711}
+## علی کے لیے ایک تفصیل
+معاویہ ایلچی کے طور پر داخل ہوئے، اور معاویہ نے ان پر دباؤ ڈالا کہ وہ علی کا ذکر کریں۔ انہوں نے کہا کہ وہ کشادہ النظر اور طاقت میں مضبوط ہیں، فیصلہ کن بات کرتے ہیں اور انصاف کرتے ہیں، اور یہ علم ہر طرف سے آتا ہے۔ {cite:muruj-al-dhahab p.710-711}
 
-انہوں نے یہ بھی ذکر کیا کہ وہ دین والوں کی تعظیم کرتے، مسکینوں پر رحم کرتے، دنیا سے وحشت محسوس کرتے اور رات میں سکون پاتے تھے۔ پھر انہوں نے ان کے محراب، ان کے رونے اور ان کے اس قول کا ذکر کیا کہ اے دنیا! کسی اور کو دھوکا دے، مجھے نہیں۔ {cite:muruj-al-dhahab p.710-711}
+انہوں نے کہا کہ علی مذہبی لوگوں کی عزت کرتا ہے، غریبوں پر رحم کرتا ہے، دنیا سے بیگانگی محسوس کرتا ہے، اور رات کو آرام پاتا ہے۔ پھر اس نے اپنی نماز کی کتاب، آنسوؤں اور الفاظ بیان کیے: "اے عالم، کسی اور کو دھوکہ دو۔" {cite:muruj-al-dhahab p.710-711}

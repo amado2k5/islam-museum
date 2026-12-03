@@ -2,10 +2,11 @@
 id: person/yahya-ii-hafsid
 lang: ur
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/yahya-ii-hafsid.md}
 ---
 ## جائزہ
-یحییٰ، جن کا لقب الواثق باللہ تھا، محمد المستنصر باللہ بن یحییٰ بن عبدالواحد ابن ابی حفص کے بیٹے اور تونس میں حفصی سلطنت کے بادشاہوں میں سے تھے۔ زرکلی ان کی وفات 679ھ بمطابق 1280ء بتاتے ہیں اور سالِ ولادت کی جگہ صفر لکھتے ہیں، یعنی وہ معلوم نہیں {cite:alam-zirikli-dar-al-ilm-2002 vol. 8 p. 165}۔
+یحییٰ، جنہیں الواثق بلہ کہا جاتا ہے، محمد المستنصر باللہ بن یحییٰ ابن عبد الواحد ابن ابی حفص کے بیٹے تھے، تیونس کے حفصید خاندان کے بادشاہوں میں سے ایک تھے۔ الزرقیلی ان کی وفات کا ذکر 679 ہجری / 1280 عیسوی میں کرتے ہیں، اور یہ سال پیدائش کے لیے صفر کے طور پر چھاپا گیا ہے، یعنی وہ نامعلوم ہیں {cite:alam-zirikli-dar-al-ilm-2002 vol. 8 p. 165}.
 
-## سیرت
-اپنے والد کی وفات کے بعد 675ھ میں ان کی بیعت ہوئی؛ انہوں نے مظالم دور کیے، قیدیوں کو رہا کیا اور فوج پر عطیات کی بارش کی {cite:alam-zirikli-dar-al-ilm-2002 vol. 8 p. 165}۔ ان کے چچا ابراہیم بن یحییٰ نے ان کے خلاف بغاوت کی تو انہوں نے 678ھ میں خود کو معزول کر لیا؛ پھر چچا نے انہیں قید کیا اور ان کے بیٹوں سمیت انہیں ذبح کر دیا {cite:alam-zirikli-dar-al-ilm-2002 vol. 8 p. 165}۔ زرکلی لکھتے ہیں کہ اس کے بعد وہ "المخلوع" یعنی معزول کے نام سے مشہور ہوئے {cite:alam-zirikli-dar-al-ilm-2002 vol. 8 p. 165}۔
+## زندگی
+انہوں نے اپنے والد کی وفات کے بعد 675 ہجری میں حلف اٹھایا۔ انہوں نے شکایات اور غلطیاں دور کیں، قیدیوں کو رہا کیا، اور فوج کو فیاضی سے عطیہ دیا {cite:alam-zirikli-dar-al-ilm-2002 vol. 8 p. 165}. اس کے چچا ابراہیم ابن یحییٰ نے اس کے خلاف بغاوت کی اور 678 ہجری میں پیچھے ہٹ گیا۔ پھر اس کے چچا نے اسے گرفتار کر کے اس کے بیٹوں سمیت قتل کر دیا {cite:alam-zirikli-dar-al-ilm-2002 vol. 8 p. 165}. الزرکالی مزید کہتے ہیں کہ بعد میں انہیں معزول یعنی معزول کے نام سے جانا جانے لگا {cite:alam-zirikli-dar-al-ilm-2002 vol. 8 p. 165}.

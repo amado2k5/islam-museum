@@ -2,15 +2,16 @@
 id: event/tabasayn-sulh
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/tabasayn-sulh.md}
 ---
-## خلاصہ
-ابو موسیٰ اشعری نے عبداللہ بن بدیل بن ورقاء الخزاعی کو غازی بنا کر بھیجا، وہ کرمان آئے اور [[place/al-tabasayn|الطبسین]] تک پہنچ گئے۔ یہ دو قلعے ہیں، جن میں سے ایک کو طبس اور دوسرے کو قرین کہا جاتا ہے، ان میں کھجوروں کے باغات ہیں، اور یہ خراسان کا دروازہ ہیں۔ [[person/abdallah-ibn-budayl|ابن بدیل]] کو وہاں غنیمت ہاتھ آئی۔ {cite:futuh-buldan-maarif-1407}
+## جائزہ
+ابو موسیٰ العشعرری نے بھیجا [[person/abdallah-ibn-budayl|عبداللہ بن بدائل الخزائی]] بطور حملہ آور۔ وہ کرمان آیا اور اس وقت تک جاری رہا جب تک کہ وہ پہنچ نہ گیا [[place/al-tabasayn|تاباسن]]. یہ دو قلعے، ایک کو طباط اور دوسرے کو قرن، کھجور کے درختوں پر مشتمل ہیں، اور یہ خراسان کا دروازہ ہیں۔ ابن بادال نے وہاں مال غنیمت حاصل کیا۔ {cite:futuh-buldan-maarif-1407}
 
-## صلح
-طبسین کے کچھ لوگ عمر بن الخطاب کے پاس آئے اور ساٹھ ہزار پر صلح کی، کہا جاتا ہے کہ پچھتر ہزار پر، اور عمر نے ان کے لیے ایک تحریر لکھی۔ {cite:futuh-buldan-maarif-1407}
+## امن
+الطباسین کے کچھ لوگ عمر ابن خطاب کے پاس آئے اور اس سے صلح کر لی، اس کے بدلے ساٹھ ہزار، یا کہا جاتا ہے پچھتر ہزار، اور انہیں خط لکھا۔ {cite:futuh-buldan-maarif-1407}
 
-## ایک اور روایت
-بلاذری بیان کرتے ہیں کہ ابن بدیل شاید اپنے طور پر اصبہان سے روانہ ہوئے تھے۔ {cite:futuh-buldan-maarif-1407}
+## ایک اور بیان
+البلدھوری کہتے ہیں کہ ابن بدال نے اپنی پہل پر اصفہان سے آغاز کیا ہو۔ {cite:futuh-buldan-maarif-1407}
 
-تاریخ متعین کرنے کے لیے کسی اضافی ماخذ کی ضرورت ہے۔
+تاریخ معلوم کرنے کے لیے دوسرا ماخذ درکار ہے۔

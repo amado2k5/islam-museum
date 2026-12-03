@@ -2,13 +2,15 @@
 id: person/ibn-al-qadwa
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/ibn-al-qadwa.md}
 ---
-## خلاصہ
-قاضی مجد الدین عبد المجید بن عمر، جو ابن القدوۃ کے نام سے معروف ہیں، [[group/karramiyya|کرامیہ]] کی ہیصمیہ شاخ سے تھے، اور فیروزکوہ میں ان کے زہد، علم اور خاندان کی وجہ سے ان کا بڑا مقام تھا۔ {cite:kamil-ibn-al-athir p. 262}
 
-## مناظرہ
-انہوں نے 595 ہجری میں سلطان غیاث الدین غوری کی مجلس میں [[person/fakhr-al-din-al-razi|فخر الدین رازی]] سے مناظرہ کیا، اور بات دیر تک چلتی رہی۔ ابن الأثیر روایت کرتے ہیں کہ رازی نے ان پر زیادتی کی اور انہیں برا بھلا کہا۔ {cite:kamil-ibn-al-athir p. 262}
+## جائزہ
+جج مجد الدین عبدالمجید بن عمر، جنہیں ابن القوضوہ کے نام سے جانا جاتا ہے، [[group/karramiyya|انگور کا باغ]] ہیسامیہ شاخ سے۔ وہ فیروزکوہ میں اپنی ریاضت، علم اور وطن کی وجہ سے ان میں اعلیٰ مقام رکھتے تھے۔ {cite:kamil-ibn-al-athir p. 262}
 
-## فتنہ
-اگلے دن ابن القدوۃ نے جامع مسجد میں وعظ کیا اور اعلان کیا کہ وہ وہی بات کہیں گے جو رسول اللہ سے ثابت ہو۔ لوگ روئے اور شور مچایا اور شہر فتنے سے بھر گیا، یہاں تک کہ سلطان نے مداخلت کی اور رازی کو فیروزکوہ سے نکال دیا۔ دیکھیں [[event/firuzkuh-fitna-595|فیروزکوہ کا فتنہ]]۔ {cite:kamil-ibn-al-athir p. 262}
+## ان کا مباحثہ
+بحث کریں [[person/fakhr-al-din-al-razi|فخر الدین الرازی]] 595 ہجری میں سلطان غیاث الدین الغوری کے دربار میں، اور یہ تبادلہ طویل عرصے تک جاری رہا۔ ابن الاثیر روایت کرتے ہیں کہ الرازی غالب ہو گیا اور اس کی توہین کی۔ {cite:kamil-ibn-al-athir p. 262}
+
+## خلل
+اگلے دن، ابن القدوہ نے مسجد میں خطبہ دیا اور اعلان کیا کہ وہ صرف وہی کہیں گے جو رسول اللہ نے سچ کہا ہے۔ لوگ روتے اور چیختے رہے، اور شہر میں بے چینی پھیل گئی یہاں تک کہ سلطان نے مداخلت کی اور الرازی کو فیروزکوہ سے نکال دیا۔ دیکھیں [[event/firuzkuh-fitna-595|فیروزکوہ کے خلل]]. {cite:kamil-ibn-al-athir p. 262}

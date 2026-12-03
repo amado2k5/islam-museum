@@ -2,10 +2,11 @@
 id: concept/zij-sabi-hipparchus-ptolemy-battani-year-length
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/zij-sabi-hipparchus-ptolemy-battani-year-length.md}
 ---
-## سال کی تصحیحات
-متن کہتا ہے کہ ہپرخس نے سال کو پورے دنوں اور ایک چوتھائی پر رکھا، دنوں کا عدد اسکین میں بگڑا ہوا ہے، بطلیموس نے تقریباً تین سو سال میں ایک دن کی تصحیح کی، اور البتانی نے بطلیموس کے بعد رصد کر کے سال کو پورے دنوں اور چوتھائی سے کچھ کم پایا، عدد بگڑا ہوا ہے، اور تقریباً سات سو پچاس سال میں بطلیموس پر تصحیح کی۔ صحیح اعداد اسکین میں کچھ بگڑے ہوئے ہیں۔ {cite:zij-sabi-nallino-byblion p.195}
+## سنت میں اصلاحات
+متن میں کہا گیا ہے کہ ہپارکس نے پورے سال دن اور چوتھائی پر کام کیا، جہاں دنوں کی گنتی اسکیننگ میں الجھ گئی، بطلمیوس نے تین سو سال میں تقریبا ایک دن درست کیا، اور البطانی نے بطلمیوس کے بعد دیکھا اور پایا کہ سال دن کی مکمل تعداد اور تقریبا ایک چوتھائی سے کم ہے، اور گنتی بگڑی ہوئی تھی، جسے بطلیموس نے تقریبا سات سو پچاس سال میں درست کیا۔ صحیح اعداد و شمار اسکیننگ میں جزوی طور پر مسخ کیے گئے ہیں۔ {cite:zij-sabi-nallino-byblion p.195}
 
-## بعد کی قیمتیں
-البتانی کے دن کے کسر کی دقیق قیمت اور مصری سال میں شمسی حرکت کی تصحیح بگڑی ہوئی ہے، اس لیے صرف واضح اعداد لیے گئے اور باقی اصل لاطینی متن کی طرف لوٹائے گئے۔ {cite:zij-sabi-nallino-byblion p.195}
+## بعد کی قدریں
+دن کا عین حصہ الباتانی اور مصری سال میں اس کی درست شمسی حرکت سے متاثر ہوتا ہے، اس لیے صرف واضح اعداد منتقل ہوتے ہیں اور باقی نمبر لاطینی متن میں واپس آ جاتے ہیں۔ {cite:zij-sabi-nallino-byblion p.195}

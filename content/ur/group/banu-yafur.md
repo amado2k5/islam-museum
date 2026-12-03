@@ -2,10 +2,11 @@
 id: group/banu-yafur
 lang: ur
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/group/banu-yafur.md}
 ---
 ## جائزہ
-آل یعفر ایک یمنی خاندان ہے جس کا ذکر کتاب میں [[person/al-hadi-yahya-al-rassi|ہادی]] کے [[place/sanaa|صنعاء]] اور شبام کے بیانات میں آتا ہے۔ ابو العتاہیہ نے ہادی سے کہا کہ آل یعفر اور آل طریف کو قید کریں؛ دونوں نے اس پر اتفاق کیا اور ہادی نے انہیں قید کرنے کا حکم دیا {cite:sira-hadi-ila-al-haqq p.18}۔
+الیافور ایک یمنی خاندان ہے جس نے کتاب کے ناولوں میں ایک نام کا ذکر کیا ہے [[person/al-hadi-yahya-al-rassi|الہادی]] پر [[place/sanaa|صنعاء]] اور شیبام۔ ابو العطاحیہ نے الہادی سے کہا کہ یفور اور التریف کو قید کر دے؛ دونوں نے اتفاق کیا اور الہادی نے ان کی حراست کا حکم دیا۔ {cite:sira-hadi-ila-al-haqq p.18}
 
 ## ہادی کے خلاف جنگ میں
-ابو الخیر بن یعفر کی نسل کا ایک شخص شبام سے نکلا اور دوسروں کے ساتھ ہادی کے خلاف عہد باندھا {cite:sira-hadi-ila-al-haqq p.18} {cite:sira-hadi-ila-al-haqq p.19}۔ پھر رجب 288ھ میں ان کے صنعاء میں داخل ہونے کے بعد ہادی اور آل یعفر و آل طریف کے درمیان جنگ بھڑکی؛ عثمان بن احمد بن یعفر اور اسعد بن ابی یعفر نے معاملہ سنبھالا، اسعد شبام میں رہا، اور صنعاء میں عبد الحکیم بن احمد بن یعفر تھا {cite:sira-hadi-ila-al-haqq p.20}۔ دیکھیے [[group/banu-tarif]]۔
+ابو الخیر ابن یفور کی نسل سے تعلق رکھنے والے ایک شخص نے شیپم چھوڑ کر دوسروں کے ساتھ الحادی کے خلاف اتحاد میں شامل ہو گیا۔ {cite:sira-hadi-ila-al-haqq p.18} {cite:sira-hadi-ila-al-haqq p.19} پھر الہادی، الیفور اور التریف کے درمیان جنگ چھڑ گئی جب وہ رجب 288 ہجری میں صنعاء میں داخل ہوا۔ عثمان بن احمد بن یفوری اور اسعاد بن ابی یفوری نے قیادت سنبھالی، اور اسع شبام میں آباد ہو گیا، جبکہ عبدالحکیم بن احمد بن یفوری صنعاء میں تھا۔ {cite:sira-hadi-ila-al-haqq p.20} دیکھیں [[group/banu-tarif]].

@@ -2,13 +2,14 @@
 id: concept/zij-sabi-tangent-figure-for-the-moons-combined-inequality
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/zij-sabi-tangent-figure-for-the-moons-combined-inequality.md}
 ---
 ## خلاصہ
-البتانی ایک شکل بناتے ہیں جس میں فلکِ تدویر اور خارج المرکز فلک کے لیے مماسی خطوط اور قائم الزاویہ مثلثات ہیں، تاکہ ہندسے سے مرکب اختلاف تک پہنچا جائے؛ اس میں دونوں مرکزوں کا فاصلہ تقریباً دس اجزاء اور انیس دقائق ہے۔ {cite:zij-sabi-nallino-byblion p.79}۔
+کمبل ایک شکل بناتا ہے جس میں پچھلے دائرے، غیر مرکزی کرے، اور دائیں سے دائیں مثلثوں کی طرف مماس لکیریں ہوتی ہیں تاکہ جیومیٹری میں جمع شدہ عدم مساوات تک پہنچا جا سکے۔ دونوں مراکز کے درمیان فاصلہ تقریبا دس حصے اور انیس منٹ تک پہنچتا ہے۔ {cite:zij-sabi-nallino-byblion p.79}.
 
-## آٹھ اجزاء کا نصف قطر
-متن جس مقام کا ذکر کرتا ہے وہاں منحرف فلکِ تدویر کا نصف قطر تقریباً آٹھ اجزاء کے قریب ہے، اور زاویہ معلوم کرنے کے لیے مماسی دائرہ اور منصف وتر دونوں سے کام لیا جاتا ہے۔ {cite:zij-sabi-nallino-byblion p.79}۔
+## ریڈیئس میں آٹھ حصے
+جہاں متن کا ذکر ہوتا ہے، وہاں ترچھی حلقے کا رداس تقریبا آٹھ حصوں پر مشتمل ہوتا ہے، اور تقسیم شدہ کورڈ کے ساتھ ٹینجنٹ دائرہ زاویہ کو مستحکم کرنے کے لیے استعمال کیا جاتا ہے۔ {cite:zij-sabi-nallino-byblion p.79}.
 
-## اطراف کی پیمائش
-اطراف کی نسبتوں سے وہ دکھاتے ہیں کہ مجموعہ تقریباً سات اجزاء اور چالیس دقائق تک پہنچتا ہے، اور چاند کے دوسرے مقامات کے لیے اسی شکل پر حساب دہراتے ہیں۔ {cite:zij-sabi-nallino-byblion p.82}۔
+## ابعاد
+اطراف کے تناسب سے کل سات حصے اور چالیس منٹ تک پہنچ جاتا ہے، اور آخر میں چاند کے دیگر حصوں پر اسی عدد پر حساب دہرایا جاتا ہے۔ {cite:zij-sabi-nallino-byblion p.82}.

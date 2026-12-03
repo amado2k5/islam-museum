@@ -2,20 +2,27 @@
 id: listing/darussalam
 lang: ur
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/listing/darussalam.md}
 ---
 
-# دار السلام پبلشرز
+# دار السلام للنشر والتوزيع
 
-## خلاصہ
-دار السلام سعودی پاکستانی بین الاقوامی اسلامی اشاعتی و تقسیمی ادارہ ہے جو 35 ممالک میں کام کرتا ہے اور زیادہ تر شیخوپورہ، پاکستان میں چھپائی کرتا ہے؛ نومبر 2020 میں یہ [[group/king-fahd-complex-for-printing-the-holy-quran|شاہ فہد قرآن کمپلیکس]] کے بعد قرآن اور کتبِ حدیث کے تراجم کا دنیا کا دوسرا بڑا ناشر تھا۔ {cite:wikipedia-darussalam-publishers-en}
+## موجز
+دار السلام دار نشر وتوزيع إسلامية دولية، سعودية باكستانية، تعمل في 35 بلدًا وتطبع في الغالب في شيخوبورة بباكستان، وكانت في نوفمبر 2020 ثاني أكبر ناشر لترجمات القرآن وكتب الحديث في العالم بعد [[group/king-fahd-complex-for-printing-the-holy-quran|مجمع الملك فهد لطباعة المصحف الشريف]]. {cite:wikipedia-darussalam-publishers-en}
 
-## قیام اور اشاعتیں
-اسے 1986 میں مکہ میں مقیم پاکستانی عالم عبد المالک مجاہد نے قائم کیا؛ مارچ 2017 تک 1500 سے زیادہ کتابیں، 29 زبانوں میں قرآن کے تراجم و تفاسیر، اور صحاحِ ستہ کا انگریزی ترجمہ 38 جلدوں میں شائع ہو چکا تھا۔ {cite:wikipedia-darussalam-publishers-en}
+## التأسيس
+أسسها سنة 1986 العالم الباكستاني المقيم في مكة عبد المالك مجاهد، وبدأت متجرًا واحدًا في السعودية، ثم امتدت إلى أكثر من 35 بلدًا، فيها 32 متجرًا وشبكة توزيع عالمية. {cite:wikipedia-darussalam-publishers-en}
 
-## انگریزی تراجمِ قرآن
-1994 میں اس نے [[work/noble-quran-hilali-khan|ہلالی و خان]] کے ترجمے کی مکمل نظرِ ثانی شدہ اشاعت نکالی، اور یہ [[work/clear-quran-khattab|دی کلیئر قرآن]] کم قیمت پر تقسیم کرتا ہے۔ {cite:gloqur-hilali-khan-part-1} {cite:gloqur-clear-and-easy-translations}
+## ما تنشره
+نشرت حتى مارس 2017 أكثر من 1500 كتاب إسلامي بلغات عدة، منها أكثر من 64 كتابًا في السيرة، وترجمات للقرآن وتفسيره بـ29 لغة، وأتمّت ترجمة الكتب الستة في الحديث إلى الإنجليزية في 38 مجلدًا و20780 صفحة. {cite:wikipedia-darussalam-publishers-en} وفي مارس 2012 نشرت موسوعة في السيرة النبوية بالإنجليزية في أحد عشر مجلدًا، وفي نوفمبر 2020 أصدرت ترجمة بنجابية للقرآن. {cite:wikipedia-darussalam-publishers-en}
 
-## حوالہ جات
-- انگریزی ویکیپیڈیا، «Darussalam Publishers»۔ {cite:wikipedia-darussalam-publishers-en}
-- گلوبل قرآن، تحریریں ‎#102 اور ‎#204۔ {cite:gloqur-hilali-khan-part-1} {cite:gloqur-clear-and-easy-translations}
+## صلتها بترجمات القرآن الإنجليزية
+أصدرت سنة 1994 طبعة منقّحة كليًا من ترجمة [[work/noble-quran-hilali-khan|الهلالي وخان]] في مجلد واحد وفي تسعة مجلدات، اعتمد عليها مجمع الملك فهد في طبعته سنة 1997. {cite:gloqur-hilali-khan-part-1} وهي توزع ترجمة [[work/clear-quran-khattab|القرآن الواضح]] لمصطفى خطاب بسعر منخفض، وترى جوانا بينك أن شبكات توزيعها الواسعة من أسباب انتشار تلك الترجمة. {cite:gloqur-clear-and-easy-translations}
+
+## آج
+وقّعت سنة 2021 اتفاقًا مع مؤسسة دبي للإعلام لإتاحة القرآن وغيره من النصوص الإسلامية بأكثر من ثلاثين لغة، ولها مقالات في ويكيبيديا بالبنغالية والإنجليزية والأردية. {cite:wikipedia-darussalam-publishers-en}
+
+## المراجع
+- ويكيبيديا الإنجليزية، «Darussalam Publishers»، المراجعة 1380863507. {cite:wikipedia-darussalam-publishers-en}
+- مشروع «القرآن العالمي»، التدوينتان ‎#102 و‎#204. {cite:gloqur-hilali-khan-part-1} {cite:gloqur-clear-and-easy-translations}

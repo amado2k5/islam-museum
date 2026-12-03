@@ -2,13 +2,14 @@
 id: concept/canon-hairlike-and-leaven-like-sediment
 lang: ur
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/canon-hairlike-and-leaven-like-sediment.md}
 ---
 ## خلاصہ
-ابن سینا کہتے ہیں کہ بال نما تلچھٹ گردے میں لمبی نمی سے حرارت کے عمل سے جمتی ہے، اور بھیگے خمیر کے ٹکڑوں جیسی تلچھٹ معدے اور آنتوں کی کمزوری اور بدہضمی پر دلالت کرتی ہے، اور شاید دودھ اور پنیر کھانے سے ہو۔ {cite:canon-ibn-sina-print-v1 p.195}۔
+ابن سینا کہتے ہیں کہ گردوں میں بالوں جیسے ذخائر حرارت سے طویل عرصے تک نمی کی وجہ سے جمع ہو جاتے ہیں، اور گیلے خمیر کے ٹکڑوں کی طرح جمع ہونے والے ذخائر معدے اور آنتوں میں کمزوری اور بدہضمی ظاہر کرتے ہیں، ممکنہ طور پر دودھ اور پنیر کے استعمال کی وجہ سے۔ {cite:canon-ibn-sina-print-v1 p.195}.
 
-## بال نما
-بال نما تلچھٹ لمبی نمی کے حرارت کے اثر سے جمنے سے بنتی ہے؛ سفید بھی ہو سکتی ہے اور سرخ بھی، اور گردے میں جمتی ہے، اور کہا گیا ہے کہ کبھی اس کی لمبائی بالشتوں تک ہوتی ہے۔ {cite:canon-ibn-sina-print-v1 p.195}۔
+## بالوں سے مشابہت رکھتا ہے
+بالوں کی طرح جمع شدہ ذرات حرارت کی وجہ سے طویل عرصے تک نمی کی وجہ سے بنتے ہیں؛ یہ سفید یا سرخ ہو سکتے ہیں اور گردوں میں بیٹھ سکتے ہیں، اور کہا جاتا ہے کہ یہ طویل فاصلے تک پھیل جاتے ہیں۔ {cite:canon-ibn-sina-print-v1 p.195}.
 
-## خمیر کے ٹکڑوں جیسی
-بھیگے خمیر کے ٹکڑوں جیسی تلچھٹ معدے اور آنتوں کی کمزوری اور ان میں بدہضمی کا پتا دیتی ہے، اور اس کا سبب دودھ اور پنیر کھانا بھی ہو سکتا ہے۔ {cite:canon-ibn-sina-print-v1 p.195}۔
+## جیسے خمیر کے ٹکڑے۔
+بھیگے ہوئے خمیر کے ٹکڑے جیسے باقیات معدے اور آنتوں میں کمزوری اور ناقص ہاضمہ ظاہر کرتے ہیں، جو دودھ اور پنیر کے استعمال کی وجہ سے ہو سکتی ہے۔ {cite:canon-ibn-sina-print-v1 p.195}.

@@ -2,18 +2,19 @@
 id: person/ali-ibn-mazyad
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/ali-ibn-mazyad.md}
 ---
-## خلاصہ
-ابوالحسن علی بن مزید الاسدی [[group/banu-mazyad|بنو مزید]] کے سربراہ تھے۔ ابن خلدون بیان کرتے ہیں کہ وہ ان کے معاملے کے بانی تھے، اور انہیں [[polity/mazyadid-dynasty|مزیدی ریاست]] کے حکمرانوں کے سلسلے میں شمار کرتے ہیں۔ {cite:tarikh-ibn-khaldun-ibar}
+## جائزہ
+ابو الحسن علی ابن میزید الاسدی، صدر [[group/banu-mazyad|بنی میزید]]. ابن خلدون کہتے ہیں کہ انہوں نے ان کے تعلقات کی بنیاد رکھی اور اسے حکمرانوں کی قطار میں رکھا [[polity/mazyadid-dynasty|مزیہ ریاست]]. {cite:tarikh-ibn-khaldun-ibar}
 
-## سیرت
-انہوں نے اپنے بھائی ابو الغنائم کا انتقام لیا، جو سنہ 401ھ میں قتل ہوئے تھے۔ انہوں نے بنی دبیس کو شکست دی، حسان اور نبہان کو قتل کیا اور جزیرۂ دبیسیہ پر قبضہ کر لیا۔ {cite:tarikh-ibn-khaldun-ibar}
+## اس کا رویہ
+اس نے اپنے بھائی ابو الغنیم سے انتقام لیا، جو 401 ہجری میں مارا گیا۔ اس نے بنو دوبے کو شکست دی، حسن اور نبھان کو قتل کیا، اور جزیرہ الدبیسی پر قبضہ کر لیا۔ {cite:tarikh-ibn-khaldun-ibar}
 
-فخر الدولہ نے طیب اور قرقوب کے سوا باقی علاقوں کا انتظام ان کے سپرد کیا۔ پھر مضر بن دبیس نے ان کے خلاف بغاوت کی اور وہ علاقے ان سے چھین لیے۔ {cite:tarikh-ibn-khaldun-ibar}
+فخر الدولہ نے اسے معاملات سونپے تھے، سوائے الطیب اور القرقاب کے۔ بعد میں، مضر ابن دبیس نے اس کی مخالفت کی اور اسے اس سے چھین لیا۔ {cite:tarikh-ibn-khaldun-ibar}
 
 ## وفات
-وہ سنہ 408ھ میں فوت ہوئے ⁦(تقریباً 1017ء؛ تاریخ کی تبدیلی اخذ شدہ ہے)⁩۔ ان کی زندگی میں معاملہ ان کے بیٹے دبیس کو سونپ دیا گیا، تو سلطان الدولہ نے انہیں خلعت دی اور ان کی ولایت کی اجازت دی۔ {cite:tarikh-ibn-khaldun-ibar}
+وہ 408 ہجری ⁦(تقریبا 1017 عیسوی)⁩ میں وفات پا گئے؛ مذہب قبول کرنے کا سراغ مستقبل تک جاتا ہے۔ ان کے بیٹے دوبیاس نے ان کی زندگی میں اقتدار سنبھالا تھا: سلطان نے انہیں ریاست دی اور حکومت کرنے کی اجازت دی۔ {cite:tarikh-ibn-khaldun-ibar}
 
 ## محققین کے لیے نوٹس
-- معلومات صرف ابن خلدون سے ہیں؛ اضافی مصدر درکار ہے۔
+- یہ معلومات صرف ابن خلدون سے لی گئی ہیں؛ اسے ایک اضافی ذریعہ کی ضرورت ہے۔

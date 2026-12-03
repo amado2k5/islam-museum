@@ -2,10 +2,12 @@
 id: person/kanz-al-dawla
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/kanz-al-dawla.md}
 ---
-## خلاصہ
-الکنز مصر کے بالائی صعید کا حاکم تھا۔ اس نے سنہ 570 ہجری کے آغاز میں بغاوت کی، اور اس کے گرد ملک کی رعایا، سوڈان کے باشندوں اور عربوں میں سے بہت سے لوگ جمع ہو گئے۔ {cite:kamil-ibn-al-athir p. 64-65}.
 
-## بغاوت اور انجام
-اس نے صلاحیہ کے ایک امیر کو اس کی جاگیر میں قتل کیا، جو [[person/abu-al-hayja-al-samin|ابو الہیجاء السمین]] کا بھائی تھا۔ ابو الہیجاء صلاح الدین کے دیے ہوئے لشکر کے ساتھ اس کی طرف بڑھے، اور جب کنز ایک وادی سے فارغ ہوا تو اس نے ان سے جنگ کی، اور اسے اور اس کے ساتھ کے بدوؤں کو قتل کر دیا گیا، اور اس کے بعد ملک میں امن ہو گیا۔ {cite:kamil-ibn-al-athir p. 64-65} ابن الاثیر ذکر کرتے ہیں کہ وہ سنہ 570 ہجری میں قتل ہوا۔ {cite:kamil-ibn-al-athir p. 65}.
+## جائزہ
+الکانز، مصر کے بالائی مصر ⁦(السعید)⁩ کا حکمران۔ اس نے 570 ہجری کے آغاز میں بغاوت کی، اور زمین، سوڈان اور عربوں کی بڑی تعداد اس کے ساتھ شامل ہو گئی۔ {cite:kamil-ibn-al-athir p. 64-65}
+
+## ان کا عروج اور وفات
+اس نے صالحیہ کے ایک شہزادے کو اپنی جاگیر کے دوران قتل کیا، اور وہ شہزادے کا بھائی تھا [[person/abu-al-hayja-al-samin|ابو الحیاجہ السمبی]]. ابو الحیا نے صلاح الدین کی بھیجی ہوئی فوج کے ساتھ اس کے خلاف حملہ کیا۔ اس نے تود کو ختم کرنے کے بعد اس سے لڑائی کی، اسے اور اس کے ساتھ بدو کو مار ڈالا، اور اس کے بعد زمین محفوظ ہو گئی۔ {cite:kamil-ibn-al-athir p. 64-65} ابن الاثیر کہتے ہیں کہ انہیں 570 ہجری میں قتل کیا گیا۔ {cite:kamil-ibn-al-athir p. 65}

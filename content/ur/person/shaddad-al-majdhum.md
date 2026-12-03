@@ -2,12 +2,12 @@
 id: person/shaddad-al-majdhum
 lang: ur
 source_lang: ar
-translators: ["Claude Code, claude-fable-5-2, translation"]
-status: { review: draft }
-provenance: { generated_by: "Claude Code", model: claude-fable-5-2, run: microsd-books-b61, source: "حلية الأولياء ⁦(دار الكتب العلمية 1988)⁩ 10/145-146" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/shaddad-al-majdhum.md}
 ---
 ## خلاصہ
-شداد مجذوم عبادت گزار تھے، جو اللہ سے راضی رہنے والے بندوں میں مشہور اور ذکر کیے جاتے ہیں۔ [[person/abu-nuaym-al-asbahani-ahmad|ابو نعیم]] نے «[[work/hilyat-al-awliya|حلیۃ الاولیاء]]» کی دسویں جلد میں ⁦(نمبر 509)⁩ صفحات 145 اور 146 پر ان کا ترجمہ لکھا ہے؛ چھپا ہوا نمبر 509 ہے، تسلسل میں 510۔ {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/145} {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/146}
+لیپر پل خدا سے خوش لوگوں میں ایک مشہور مزار تھا۔ [[person/abu-nuaym-al-asbahani-ahmad|ابو ہاں]] وہ اسے والیم دس میں نوٹس دیتا ہے [[work/hilyat-al-awliya|العولیہ حلیات]]، پرنٹ نمبر 509، سیریل 510، صفحات 145 اور 146 پر۔ {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/145} {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/146}
 
-## حسن بصری کے ساتھیوں کی عیادت
-مخلد بن حسین بیان کرتے ہیں کہ بصرہ میں شداد نامی ایک شخص تھے جنہیں کوڑھ ہو گیا اور وہ کبھی ٹھیک نہ ہوا۔ حسن بصری کے ساتھی ان کی عیادت کو آئے اور پوچھا: کیسے ہو؟ انہوں نے کہا: اچھا ہوں؛ بیماری کے بعد سے میری رات کا وظیفہ نہیں چھوٹا، اور مجھے بس یہ تکلیف ہے کہ جماعت کی نماز میں حاضر نہیں ہو سکتا۔ سند کے بعض نام اسکین میں واضح نہیں، اس لیے یہاں درج نہیں کیے گئے۔ {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/146}
+## الحسن کے صحابہ نے اس کا دورہ کیا
+مخلاد ابن الحسین روایت کرتے ہیں کہ بصرہ میں ایک شخص تھا جس کا نام شداد تھا، جو مسلسل کوڑھ میں مبتلا تھا۔ حسن کے صحابہ اس سے ملنے آئے اور اس کی حالت کے بارے میں پوچھا۔ انہوں نے کہا: اچھا؛ بیماری کے بعد سے میں اپنی رات کی نماز نہیں چھوڑا، اور میری واحد مشکل یہ ہے کہ میں جماعتی نمازوں میں شرکت نہیں کر سکتا۔ زنجیر میں کچھ نام واضح نہیں ہیں اور یہاں ذکر نہیں کیے گئے۔ {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/146}

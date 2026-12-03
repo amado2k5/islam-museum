@@ -2,10 +2,11 @@
 id: place/thermopylae
 lang: ur
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/place/thermopylae.md}
 ---
 ## خلاصہ
-پلیئیڈس تھرموپلائی کو ایک تنگ درہ بتاتا ہے جو تھیسلی سے لوکریس کی طرف جاتا ہے، اور جہاں 480 قبل مسیح میں یونانی فارسی جنگوں کی ایک فیصلہ کن لڑائی ہوئی۔ {cite:pleiades 541140}
+تھرموپائلی کے پلیئڈز کو تھیسالی سے لوسیریس تک ایک تنگ راستہ قرار دیا گیا ہے، جہاں 480 قبل مسیح میں یونانی-فارسی جنگوں میں فیصلہ کن جنگ ہوئی۔ {cite:pleiades 541140}
 
 ## پلیئیڈس اشاریے میں
-قدیم دنیا کے مقامات کا کھلا اشاریہ پلیئیڈس یہ اس مقام کو «Thermopylae» کے عنوان ⁦(پلیئیڈس نمبر 541140)⁩ سے درج کرتا ہے اور اسے قلعہ اور درہ قرار دیتا ہے۔ وہاں درج ناموں میں «Thermopylae» ⁦(30 قبل مسیح سے 300 عیسوی)⁩، یونانی رسم الخط میں «Thermopýlai» یعنی «Θερμοπύλαι» ⁦(550 قبل مسیح سے 300 عیسوی)⁩ اور «Thermopilai» ⁦(1700 سے 2100 عیسوی)⁩ شامل ہیں۔ {cite:pleiades 541140}
+قدیم دنیا کے مقامات کی ایک کھلی فہرست میں اس مقام کو 'تھرموپائلی' ⁦(تھرمیڈز نمبر 541140)⁩ کے طور پر درج کیا گیا ہے اور اسے ایک قلعہ اور گزرگاہ کے طور پر بیان کیا گیا ہے۔ وہاں درج ناموں میں 'تھرموپائلی' ⁦(30 قبل مسیح سے 300 عیسوی تک)⁩، یونانی رسم الخط میں 'تھرموپائلی' یا 'Θερμοπύλαι' ⁦(550 قبل مسیح سے 300 عیسوی)⁩، اور 'تھرموپائلی' ⁦(1700 سے 2100 عیسوی تک)⁩ شامل ہیں۔ {cite:pleiades 541140}

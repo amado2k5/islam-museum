@@ -2,10 +2,12 @@
 id: person/abd-al-jalil-al-bali
 lang: ur
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/abd-al-jalil-al-bali.md}
 ---
+
 ## جائزہ
-عبد الجلیل بن ابی المواہب محمد بن عبد الباقی، مواہبی حنبلی بعلی دمشقی، کو زرکلی صاحبِ فضل قرار دیتے ہیں۔ ان کا اصل بعلبک سے تھا جس کی طرف نسبت ہے، اور وہ دمشق میں پیدا ہوئے اور وہیں فوت ہوئے۔ الاعلام میں ان کے سال 1079ھ بمطابق 1669ء سے 1119ھ بمطابق 1707ء تک دیے گئے ہیں {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 276}۔
+عبدالجلیل ابن ابی المواہب محمد ابن عبد الباقی، المواہبی الحنبلی الباعلی الدمشقی، جنہیں الزرکلی نے نیک قرار دیا ہے۔ ان کی اصل بعلبک سے ہے، جس سے ان کی نسبت ملتی ہے؛ وہ دمشق میں پیدا ہوئے اور وہیں وفات پائی۔ الزرکلی میں ان کے سال پیدائش اور وفات 1079 ہجری اور 1119 ہجری کا ذکر ہے، جو 1669 اور 1707 عیسوی کے مطابق ہیں۔ {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 276}
 
 ## تصانیف
-زرکلی نے ان کے کاموں میں صرف میں الشافیہ کی منظوم صورت اور اس کی شرح، نحو میں ابن مالک کی الفیہ کی تشطیر، عروض میں ایک ارجوزہ، اور رسائل کا ذکر کیا ہے، اور کہا ہے کہ ان کا کچھ شعر بھی ہے {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 276}۔ اندراج مختصر ہے اور اس سے زیادہ کچھ نہیں کہتا۔
+الزرکالی نے صرف و ساخت اور اس کی وضاحت پر اپنے کاموں کا ذکر کیا، جیسے گرامر میں "تشتیر المملک کی الفیہ"، "نثر میں نظم" اور "رسالے"، اور وہ کہتے ہیں کہ انہوں نے شاعری تخلیق کی۔ {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 276} ترجمہ مختصر ہے اور اس سے آگے نہیں جاتا۔

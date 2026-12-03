@@ -2,13 +2,14 @@
 id: event/zuhayr-ghatafan-haram-war
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/zuhayr-ghatafan-haram-war.md}
 ---
-## خلاصہ
-یہ اسلام سے پہلے کے عربوں کے ایام میں سے ایک جنگ ہے، جسے ابن الاثیر [[person/zuhayr-ibn-janab-al-kalbi|زہیر بن جناب الکلبی]] اور [[group/ghatafan|غطفان]] کے حوالے سے روایت کرتے ہیں۔ {cite:kamil-ibn-al-athir p.378}
+## نظرة عامة
+هذه حرب من أيام العرب قبل الإسلام، رواها ابن الأثير من [[person/zuhayr-ibn-janab-al-kalbi|زهير بن جنب الكلبي]] و [[group/ghatafan|غتفان]]. {cite:kamil-ibn-al-athir p.378}
 
 ## سبب
-بنو بغیض بن ریث بن غطفان جب عزت والے ہو گئے اور صداء، جو مذحج کا ایک قبیلہ تھا، کے ساتھ اپنی شدت پسندی سے انہوں نے فائدہ اٹھایا، تو کہنے لگے کہ ہم ایک حرم بنائیں گے جیسا مکہ ہے، جس کا شکار قتل نہ کیا جائے اور جس کی پناہ میں آنے والے کو نہ چھیڑا جائے۔ انہوں نے ایک حرم بنایا جس کے متولی بنو مرہ بن عوف تھے۔ {cite:kamil-ibn-al-athir p.378}
+بعد أن أصبح بني بوغد بن ريث بن غطفان أقوياء وأثرياء بقتلهم لقبيلة الصدا، إحدى قبيلة المدهي، قالوا: "سنأخذ ملاذا مثل مكة، لا يقتل فيه الصيد ولا يضايق لاجئه." بنوا ملاذا مقدسا، وكان بني مرى بن عوف مسؤولا عنه. {cite:kamil-ibn-al-athir p.378}
 
-## حملہ
-یہ خبر زہیر کو پہنچی، جنہیں ان کی درست رائے کی وجہ سے کاہن کہا جاتا تھا۔ انہوں نے کہا کہ وہ زندہ رہتے ہوئے غطفان کو حرم بنانے نہیں دیں گے۔ انہوں نے ان پر حملہ کیا، سخت لڑائی کی اور ان پر فتح پائی۔ ان کے ایک سوار کو ان کے حرم میں پکڑ کر قتل کیا، اور وہ حرم معطل کر دیا۔ پھر انہوں نے غطفان پر احسان کیا، عورتیں واپس کیں اور مال لے لیا۔ {cite:kamil-ibn-al-athir p.378}
+## الغارة
+وعندما وصل هذا إلى زهير، الذي كان يدعى العراف بسبب صحة حكمه، قال إنه لن يترك قطفان ليأخذ ملاذا طالما هو حي. هاجمهم وقاتلهم بشراسة وهزمهم. أخذ فارسا منهم في ملاذهم وقتله، وأنهى ذلك الملجأ. ثم منح الغاتفان الفضل، وأعاد النساء وأخذ الممتلكات. {cite:kamil-ibn-al-athir p.378}

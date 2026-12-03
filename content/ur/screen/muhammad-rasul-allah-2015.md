@@ -2,10 +2,11 @@
 id: screen/muhammad-rasul-allah-2015
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/screen/muhammad-rasul-allah-2015.md}
 ---
-## خلاصہ
-«محمد رسول اللہ» ایک تاریخی ڈرامائی فلم ہے جو 2015ء میں ایران میں بنی، جسے [[person/majid-majidi|مجید مجیدی]] نے ڈائریکٹ کیا۔ اس کے نمایاں اداکاروں میں [[person/alireza-shoja-nouri|علی رضا شجاع نوری]]، [[person/sareh-bayat|ثریا بیات]]، [[person/mahdi-pakdel|مہدی پاک دل]]، [[person/mina-sadati|None]] اور [[person/mohsen-tanabandeh|محسن تنابندہ]] شامل ہیں۔ مجید مجیدی کی ایک رزمیہ ایرانی فلم جو مکہ میں نبی کے بچپن کے بارے میں ہے؛ ان کا کردار پیچھے سے اور ہاتھوں کے ذریعے دکھایا گیا ہے، چہرے کے نقوش کے بغیر، اور یہ ایک تین حصوں کی سہ رکنی سیریز کا پہلا حصہ ہونا تھا۔ {cite:wikidata} {cite:imdb}
+## جائزہ
+"محمد: پیغامبر اللہ" ایک تاریخی ڈرامہ فلم ہے جو 2015 میں ریلیز ہوئی، جو ایران میں تیار اور ہدایت کاری کی گئی [[person/majid-majidi|ماجد مجدی]]. اس میں سب سے نمایاں فنکاروں میں سے ایک [[person/alireza-shoja-nouri|علی رضا شجاع نوری]], [[person/sareh-bayat|سارہ بیات]], [[person/mahdi-pakdel|مہدی بکادل]], [[person/mina-sadati|کچھ نہیں]] و [[person/mohsen-tanabandeh|محسن تنابندہ]]. یہ ایک ایرانی مہاکاوی فلم ہے جس کی ہدایت کاری مجید مجدی نے نبی کے مکہ میں بچپن کے بارے میں ہے؛ یہ کردار کو پیچھے اور ہاتھوں سے دکھاتی ہے، بغیر چہرے کے نقوش کے، اور یہ ایک مثلث کا پہلا حصہ ہونا چاہیے تھا۔ {cite:wikidata} {cite:imdb}
 
 ## سیاق اور استقبال
-یہ کام [[person/muhammad|محمد]]، [[period/pre-islamic-arabia|اسلام سے پہلے کا جزیرہ نمائے عرب]] اور [[place/mecca|مکہ مکرمہ]] کو پیش کرتا ہے۔ اس میں نبی چہرے کے نقوش کے بغیر دکھائے گئے ہیں۔ اس پر الأزہر اور سعودی علماء نے اعتراض کیا، جیسا کہ پریس کی کوریج میں آیا۔ {cite:wikidata}
+یہ کام اس بات کا موضوع ہے [[person/muhammad|محمد]], [[period/pre-islamic-arabia|اسلام سے پہلے جزیرہ نما عرب]]، و [[place/mecca|مکہ]]. اس میں نبی بغیر چہرے کے نقوش کے ظاہر ہوتے ہیں۔ اس پر الازہر اور سعودی علماء کی طرف سے اعتراضات ہوئے، جیسا کہ پریس کوریج میں رپورٹ ہوا۔ {cite:wikidata}

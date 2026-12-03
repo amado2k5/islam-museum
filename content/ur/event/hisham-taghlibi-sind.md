@@ -2,18 +2,18 @@
 id: event/hisham-taghlibi-sind
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/hisham-taghlibi-sind.md}
 ---
+## جائزہ
+خلیفہ [[person/al-mansur|ال، منصور]] مخصوص [[person/hisham-ibn-amr-al-taghlibi|ہشام بن عمرو التغلبی]] دستاویز پر۔ {cite:futuh-buldan-maarif-1407}
 
-## خلاصہ
-خلیفہ [[person/al-mansur|منصور]] نے [[person/hisham-ibn-amr-al-taghlibi|ہشام بن عمرو تغلبی]] کو سندھ کا حاکم مقرر کیا {cite:futuh-buldan-maarif-1407}۔
+## البالدری نے کیا ذکر کیا
+البلدھوری کہتے ہیں کہ ہشام نے جو بند تھا اسے کھولا، عمرو ابن جمال کو جنگی جہازوں کے ساتھ نرند بھیجا، قشیر کو فتح کیا، بہت سے قیدی اور غلام قید کیے، اور ملتان کو فتح کیا۔ قندبل میں عرب تغلبیوں کا ایک گروہ تھا، جنہوں نے انہیں وہاں سے نکال دیا۔ پھر وہ ایک جہاز لے کر آیا [[place/qandahar|قندھار]] اس نے اس پر حملہ کیا، وہاں مجسمے کا مندر گرا دیا، اور اس کی جگہ ایک مسجد تعمیر کی۔ {cite:futuh-buldan-maarif-1407}
 
-## بلاذری کا بیان
-بلاذری بیان کرتے ہیں کہ ہشام نے وہ علاقے فتح کیے جو مشکل سمجھے جاتے تھے۔ انہوں نے عمرو بن جمل کو بحری جہازوں کے ساتھ نارند کی طرف بھیجا، قشیر فتح کیا اور بہت سے قیدی اور غلام ہاتھ آئے، اور ملتان بھی فتح ہوا۔ قندابیل میں عرب غالب قبیلوں کا ایک گروہ تھا جسے انہوں نے وہاں سے نکال دیا۔ پھر وہ کشتیوں کے ذریعے [[place/qandahar|قندھار]] پہنچے اور اسے فتح کیا، ایک بت خانہ گرایا اور اس کی جگہ مسجد بنوائی {cite:futuh-buldan-maarif-1407}۔
+یہ بھی ذکر کیا گیا ہے کہ اس کے دور حکومت میں زمین پھلی پھولی اور لوگ اس کے ذریعے برکتیں تلاش کرنے لگے۔ {cite:futuh-buldan-maarif-1407}
 
-بلاذری نقل کرتے ہیں کہ ان کی حکومت میں علاقہ خوشحال ہو گیا اور لوگ ان کی برکت سے فائدہ اٹھاتے تھے {cite:futuh-buldan-maarif-1407}۔
+## اس کے بعد حکمران
+اس کے بعد سندھ کی سرحدیں کنٹرول میں آ گئیں۔ [[person/umar-ibn-hafs-hazarmard|عمر بن حفص ہزارمارد]]، تو [[person/dawud-ibn-yazid-ibn-hatim|داؤد بن یزید بن حاتم]]. {cite:futuh-buldan-maarif-1407}
 
-## بعد کے حاکم
-ان کے بعد سندھ کی سرحد [[person/umar-ibn-hafs-hazarmard|عمر بن حفص ہزار مرد]] کے سپرد ہوئی، پھر [[person/dawud-ibn-yazid-ibn-hatim|داؤد بن یزید بن حاتم]] کے۔ {cite:futuh-buldan-maarif-1407}
-
-ڈیٹا میں تاریخ واضح نہیں، اس لیے مزید ماخذ درکار ہے۔
+تاریخ ڈیٹا میں ذکر نہیں کی گئی: اضافی ماخذ درکار ہے۔

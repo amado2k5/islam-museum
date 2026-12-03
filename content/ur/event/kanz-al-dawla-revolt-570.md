@@ -2,13 +2,14 @@
 id: event/kanz-al-dawla-revolt-570
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/kanz-al-dawla-revolt-570.md}
 ---
-## خلاصہ
-ابن الاثیر کے مطابق سنہ 570ھ کے آغاز میں [[person/kanz-al-dawla|الکنز]] مصر کے صعید میں بغاوت پر اتر آئے، اور ان کے گرد بہت سے رعایا، سوڈانی اور عرب جمع ہو گئے۔ {cite:kamil-ibn-al-athir p.64-65}
+## جائزہ
+سال 570 ہجری کے آغاز میں [[person/kanz-al-dawla|خزانہ]] انہوں نے بالائی مصر میں بغاوت کی، اور بہت سے عام لوگ، سوڈانی اور عرب، ان کے گرد جمع ہو گئے، ابن الاثیر کے مطابق۔ {cite:kamil-ibn-al-athir p.64-65}
 
-## مہم کا سبب
-الکنز نے ایک صلاحی امیر کو قتل کر دیا جو ان کی جاگیر میں تھا، اور وہ [[person/abu-al-hayja-al-samin|ابو الہیجاء السمین]] کا بھائی تھا۔ ابو الہیجاء ان سے لڑنے نکلے، اور ان کے ساتھ [[person/salah-al-din-yusuf-ibn-ayyub|صلاح الدین]] نے کئی امیر اور بڑا لشکر بھیجا۔ {cite:kamil-ibn-al-athir p.64-65}
+## مہم کی وجہ
+اس خزانے نے امیر صلاحی کو اس کی جاگیر میں مار ڈالا، جو شہزادے کا بھائی تھا [[person/abu-al-hayja-al-samin|ابو الحیاجہ السمبی]]. ابو الحیا اس سے لڑنے گیا اور اس کے ساتھ بھیجا [[person/salah-al-din-yusuf-ibn-ayyub|صلاح الدین]] شہزادوں کے ایک گروہ اور بہت سے سپاہیوں کے ساتھ۔ {cite:kamil-ibn-al-athir p.64-65}
 
 ## لڑائی
-لشکر طود کے شہر پہنچا تو وہاں کے لوگ ان کے مقابل پناہ گزیں ہوئے، لشکر نے ان سے لڑ کر فتح پائی۔ پھر لشکر الکنز کی طرف بڑھا اور ان سے جنگ ہوئی، جس میں وہ خود اور ان کے ساتھ کے عرب اور دوسرے لوگ مارے گئے۔ ابن الاثیر کہتے ہیں کہ ان کے بعد ملک میں امن ہو گیا اور لوگ مطمئن ہو گئے۔ {cite:kamil-ibn-al-athir p.64-65}
+فوج تود شہر تک پہنچی، جس کے لوگ ان کے خلاف پناہ لے چکے تھے؛ انہوں نے اس کے لوگوں سے لڑائی کی اور فتح حاصل کی۔ پھر سپاہیوں نے خزانے کی طرف مارچ کیا اور اس سے لڑے، اور وہ عربوں اور دیگر کے ساتھیوں کے ساتھ مارا گیا۔ ابن الاثیر کہتے ہیں کہ اس کے بعد زمین محفوظ تھی اور اس کے لوگ امن میں تھے۔ {cite:kamil-ibn-al-athir p.64-65}

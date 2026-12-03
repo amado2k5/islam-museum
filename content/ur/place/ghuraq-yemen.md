@@ -2,8 +2,8 @@
 id: place/ghuraq-yemen
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/place/ghuraq-yemen.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/place/ghuraq-yemen.md}
 ---
 ## جائزہ
 غرق وہ جگہ ہے جہاں جانا چاہیے [[person/al-daam-ibn-ibrahim|حمایتی]] سے منتقل کیا گیا [[place/khiwan|خیوان]]، کئی دن گزر گئے جب اس نے صفر 286 ہجری میں الہادی سے لڑنے کا فیصلہ نہیں کیا۔ {cite:sira-hadi-ila-al-haqq p.113} نام حرف علت "غوراق" میں چھپا ہوتا ہے؛ مدیر مقام کے بارے میں کوئی حواشی شامل نہیں کرتا، اس لیے مقام یا کوآرڈینیٹس نہیں دیے جاتے۔ دیکھیں [[event/al-daam-gives-up-the-fight-and-leaves-khiwan-for-ghuraq-286]].

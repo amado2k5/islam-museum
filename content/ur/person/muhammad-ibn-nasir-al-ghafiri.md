@@ -2,13 +2,14 @@
 id: person/muhammad-ibn-nasir-al-ghafiri
 lang: ur
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/muhammad-ibn-nasir-al-ghafiri.md}
 ---
 ## جائزہ
-محمد بن ناصر بن عامر بن رمثہ بن خمیس الغافری عمان کے ائمہ میں سے تھے۔ زرکلی انھیں بہادر، مضبوط قبائلی پشت پناہی والا، اور امامت سے پہلے اور بعد اپنی قوم میں مطاع بتاتے ہیں۔ وہ ان کی وفات 1140ھ بمطابق 1727ء بتاتے ہیں اور سالِ ولادت نہیں دیتے {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 121}۔
+محمد بن ناصر بن امیر بن رمثہ بن خمیس الغفوری عمان کے اماموں میں سے ایک تھے۔ الزرکالی انہیں بہادر، مضبوط قبائلی پیروکاروں والے، اور اپنے امام سے پہلے اور بعد میں اپنے لوگوں کے تابع قرار دیتے ہیں۔ وہ ان کی وفات 1140 ہجری، 1727 عیسوی میں ذکر کرتے ہیں، بغیر پیدائش کے سال کے {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 121}.
 
-## سوانح
-یعرب بن بلعرب اور دوسروں کی امامت کے دنوں میں ان کے بہت سے معرکے ہوئے۔ نزوی میں 1137ھ میں ان کی امامت پر اتفاق ہوا؛ پھر انھوں نے پوری ہمت سے باغیوں اور مخالفین سے، بدو ہوں یا شہری، جنگ کی اور پوری عمانی سلطنت میں ان کا اقتدار قریب قریب قائم ہو گیا تھا {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 121}۔
+## زندگی
+انہوں نے یعقوب ابن بلربی اور دیگر کے دور میں کئی جنگیں لڑیں۔ 1137 ہجری میں ان کی امامت پر ایک معاہدہ ہوا۔ اس کے بعد وہ مشن میں شامل ہو گئے اور باغیوں اور مخالفوں، چاہے وہ خانہ بدوش ہوں یا آبادکار، سے لڑے اور تقریبا پورے عمانی سلطنت کو محفوظ کر لیا {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 121}.
 
 ## وفات
-زرکلی لکھتے ہیں کہ صحار کے ایک معرکے میں انھیں گولی لگی اور اسی میں ان کی وفات ہوئی {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 121}۔
+الزرقلی کہتے ہیں کہ ایک گولی صحار کی ایک لڑائی پر لگی اور وہ اسی جنگ میں مارا گیا {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 121}.

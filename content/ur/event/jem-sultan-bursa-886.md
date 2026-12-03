@@ -2,10 +2,11 @@
 id: event/jem-sultan-bursa-886
 lang: ur
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/jem-sultan-bursa-886.md}
 ---
-## خلاصہ
-886ھ/1481ء میں فاتح کی وفات کے بعد خانہ جنگی میں بورصہ کے لوگ شہزادہ جم کے ساتھ تھے، جس نے اٹھارہ دن وہاں سلطان کے طور پر حکومت کی اور اپنے نام کے سکے ڈھالے۔ {cite:encyclopaedia-of-islam-2 vol. 1 p. 1398}
+## جائزہ
+خانہ جنگی میں، 886/1481 میں محمد دوم کی وفات کے بعد، برسا کے باشندے شہزادہ سم کے ساتھ کھڑے رہے، جو اٹھارہ دن تک سلطان کے طور پر شہر میں رہے اور ان کے نام پر سکے بنائے۔ {cite:encyclopaedia-of-islam-2 vol. 1 p. 1398}
 
 ## اٹھارہ دن
-صلابی لکھتے ہیں کہ جم باپ کی وفات کی خبر پر بورصہ میں مقیم تھا اور اہلِ شہر سے بیعت لی؛ اس نے بھائی بایزید کو سلطنت بانٹنے کی پیشکش کی — یورپ بایزید کا اور ایشیا جم کا — مگر بایزید نے تقسیم کے اصول ہی سے انکار کیا، فوج لے کر بورصہ پر چڑھا اور حملہ کیا، تو جم مصر میں سلطان قایتبای کے پاس بھاگ گیا۔ {cite:dawlat-uthmaniyya-salabi p. 163} جم کا ارادہ تھا کہ کم از کم اناطولیہ پر بورصہ کو دارالحکومت بنا کر حکومت کرے۔ {cite:encyclopaedia-of-islam-2 vol. 1 p. 1398}
+الصلبی لکھتے ہیں کہ جیم برسا میں مقیم تھے جب ان کے والد کی موت کی خبر پہنچی، اور انہوں نے شہریوں کی وفاداری حاصل کی؛ انہوں نے سلطنت کو تقسیم کرنے کی تجویز دی—بایزید کے لیے یورپ، اور ایشیا اپنے لیے—لیکن بایزید نے اسی اصول کو رد کر دیا، فوج برسا کی طرف روانہ کی اور حملہ کیا، جس سے جیم مصر کے مملوک سلطان قتبائی تک پہنچا۔ {cite:dawlat-uthmaniyya-salabi p. 163} جیم کم از کم اناطولیہ پر حکومت کرنے کا ارادہ رکھتے تھے اور برسا کو اپنا دارالحکومت بنانا چاہتے تھے۔ {cite:encyclopaedia-of-islam-2 vol. 1 p. 1398}

@@ -2,12 +2,13 @@
 id: event/balat-al-shuhada
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/balat-al-shuhada.md}
 ---
-## خلاصہ
-مقری «نفح الطیب» میں بیان کرتے ہیں کہ [[person/abd-al-rahman-al-ghafiqi|عبد الرحمن بن عبد اللہ الغافقی]]، اندلس کے امیر، نے فرنگیوں کی سرزمین پر حملہ کیا۔ سنہ 114ھ کے رمضان میں ان کا لشکر ایک جگہ پر، جو [[place/balat-al-shuhada|بلاطِ الشہداء]] کے نام سے مشہور ہوئی، شکست سے دوچار ہوا، اور اسی سے اس غزوے کا نام پڑا۔ {cite:nafh-tib-maqqari p. 272}
+## جائزہ
+المقری "نافع الطیب" میں بیان کرتے ہیں کہ [[person/abd-al-rahman-al-ghafiqi|عبدالرحمن بن عبداللہ الغافقی]]، الاندلس کے شہزادے، جنہوں نے فرانکوں کی سرزمین پر حملہ کیا۔ ان کی فوج پر رمضان 114 ہجری میں ایک جگہ پر حملہ ہوا جسے [[place/balat-al-shuhada|شہداء کا کلہاڑی]] اور یہ چھاپہ اسی کے لیے مشہور ہوا۔ {cite:nafh-tib-maqqari p. 272}
 
 ## جدید مطالعہ
-الصلابی کی کتاب «الدولۃ الأموية» بیان کرتی ہے کہ اس قائد نے موسیٰ بن نصیر کا منصوبہ دوبارہ زندہ کرنے کی کوشش کی، جو تقریباً بیس سال بعد ختم ہو چکا تھا۔ کتاب کی رائے ہے کہ موسیٰ پیرینیز کے پہاڑ عبور کرنے کا منصوبہ رکھتے تھے، اور ولید کا انہیں واپس بلانا اس منصوبے میں رکاوٹ بن گیا۔ {cite:salabi-umayyad-state-2020 p.79-80}
+الصالیبی کی اموی ریاست پر کتاب میں کہا گیا ہے کہ رہنما نے موسیٰ ابن نصیر کے منصوبے کو اس کے نقصان کے تقریبا بیس سال بعد دوبارہ زندہ کرنے کی کوشش کی۔ کتاب کا خیال ہے کہ موسیٰ پیرینیز عبور کرنے کا منصوبہ بنا رہا تھا، اور الولید کو بلانے سے یہ منصوبہ ختم ہو گیا۔ {cite:salabi-umayyad-state-2020 p.79-80}
 
-عیسوی تاریخ ⁦(تقریباً اکتوبر 732ء)⁩ تبدیل شدہ ہے۔
+گریگورین تاریخ ⁦(تقریبا اکتوبر 732 عیسوی)⁩ مذہبی تبدیلی سے ماخوذ ہے۔

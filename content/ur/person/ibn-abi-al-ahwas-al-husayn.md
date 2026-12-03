@@ -2,8 +2,9 @@
 id: person/ibn-abi-al-ahwas-al-husayn
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/ibn-abi-al-ahwas-al-husayn.md}
 ---
 
 ## خلاصہ
-حسین بن عبد العزیز بن محمد بن ابی الاحوص القرشی الفہری، جو ابن الناظر کے نام سے مشہور ہیں۔ قاری، مفسر، محدث اور عربی زبان کے عالم تھے۔ وہ جیان میں چھ سو تین ہجری یعنی بارہ سو چھ عیسوی میں پیدا ہوئے، غرناطہ میں سکونت اختیار کی، اور چھ سو ننانوے ہجری یعنی تیرہ سو عیسوی میں وفات پائی۔ {cite:mawsuat-a3lam-ulama-adaba p.350}
+الحسین بن عبدالعزیز ابن محمد بن ابی الاحواس القرشی الفہری، جنہیں ابن النذیر کے نام سے جانا جاتا ہے۔ ایک قاری، مفسر، حدیث کے عالم، اور عربی کے عالم تھے۔ وہ بیجیان ⁦(603 ہجری / 1206 عیسوی)⁩ میں پیدا ہوئے، غرناطہ میں آباد ہوئے اور 699 ہجری ⁦(1299 عیسوی)⁩ میں وفات پا گئے۔ {cite:mawsuat-a3lam-ulama-adaba p.350}

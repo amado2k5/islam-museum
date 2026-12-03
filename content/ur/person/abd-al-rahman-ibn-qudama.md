@@ -2,11 +2,14 @@
 id: person/abd-al-rahman-ibn-qudama
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/abd-al-rahman-ibn-qudama.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/abd-al-rahman-ibn-qudama.md}
 ---
 ## جائزہ
 عبدالرحمن ابن محمد بن احمد بن قدمہ المقدسی الجمیلی الحنبلی، ابو الفراج، شمس الدین، ایک فقیہ اور حنبلیوں کے نمایاں ترین شخصیات میں شمار ہوتے تھے۔ وہ 597 ہجری، 1200 عیسوی میں پیدا ہوئے، 682 ہجری، 1283 عیسوی میں وفات پا گئے، اور دمشق میں پیدا ہوئے اور وہیں وفات پائی {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 329}.
 
 ## حکمرانی اور تصانیف
 وہ دمشق میں حنبلی جج کے عہدے پر فائز ہونے والے پہلے شخص تھے؛ انہوں نے تقریبا بارہ سال تک اس عہدے پر فائز رہے بغیر معاوضہ لیے، پھر رضاکارانہ طور پر استعفیٰ دے دیا {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 329}. انہوں نے کئی تصانیف لکھیں؛ الزرکالی نے انہیں "الشافعی" کہا، اور حنبلی فقہ میں "المقنی" پر اہم تفسیر شائع کی {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 329}.
+
+## اسلامی مواد کے انسائیکلوپیڈیا میں
+اس کارڈ میں ابو الفراج عبد الرحمن ابن ابی عمر محمد بن احمد بن قدمہ المقدسی الجماعلی الحنبلی، جو مفسر کے طور پر جانے جاتے ہیں، کو ایک حنبلی فقیہ کے طور پر شناخت کیا گیا ہے، جو 597 میں دمشق میں پیدا ہوئے اور وہیں وفات پا گئے۔ اس میں لکھا ہے کہ وہ نمایاں حنبلی علماء میں سے ایک تھے اور تقریبا 12 سال تک دمشق میں حنبلی عدلیہ رکھنے والے پہلے شخص تھے۔ ان کے کاموں میں 'الشافی' شامل ہے، جو المقنی کی حنبلی فقہ پر سب سے بڑی تفسیر ہے، اور ان کی وفات 682 میں منسوب کی گئی ہے {cite:islamenc 108/10305}.

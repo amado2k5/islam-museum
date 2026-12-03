@@ -2,16 +2,18 @@
 id: person/abd-al-majid-i-uthmani
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/abd-al-majid-i-uthmani.md}
 ---
-## موجز
-سلطان عبد المجید اول بن [[person/mahmud-ii-uthmani|محمود ثانی]]، اپنے والد کے بعد تخت نشین ہوئے۔ {cite:dawlat-uthmaniyya-salabi p.548}
 
-## ان کی صفات
-صلابی انہیں کمزور جسم، بے حد ذہین، حقیقت پسند اور رحم دل بتاتے ہیں، اور آلِ عثمان کے عظیم ترین سلاطین میں سے شمار کرتے ہیں۔ {cite:dawlat-uthmaniyya-salabi p.548}
+## جائزہ
+سلطان عبدالمجید اول، بیٹے [[person/mahmud-ii-uthmani|محمود دوم]]، جو اپنے والد کے بعد تخت پر بیٹھا۔ {cite:dawlat-uthmaniyya-salabi p.548}
 
-## ان کے دور کی اصلاحات
-صلابی بتاتے ہیں کہ وہ اپنے وزیر رشید پاشا کے زیرِ اثر تھے، اور ان کے دور کی اصلاحی تحریک تین نکات کے گرد گھومتی تھی: فوج اور نظمِ حکومت و انتظام میں مغرب سے اخذ، معاشرے کو سیکولر ڈھانچے کی طرف لے جانا، اور اقتدار کو استنبول اور صوبوں میں مرکز کی طرف لے جانا۔ {cite:dawlat-uthmaniyya-salabi p.548} یہ مصنف کا تجزیہ ہے، میوزیم کا فیصلہ نہیں۔
+## شخصیت
+النبی انہیں کمزور جسم، بہت ذہین، عملی اور ہمدرد، اور خاندان عثمان کے سب سے معزز سلطانوں میں سے ایک قرار دیتے ہیں۔ {cite:dawlat-uthmaniyya-salabi p.548}
 
-## محققین کے لیے نوٹ
-- بیانات میں ان کی ولایت اور وفات کی تاریخ نہیں ہے؛ اضافی ماخذ درکار ہے۔
+## ان کے دور حکومت میں اصلاحات
+السلبی کہتے ہیں کہ وہ اپنے وزیر اعظم رشید پاشا کے زیر اثر تھے، اور ان کے دور حکومت میں اصلاحی تحریک تین نکات پر مبنی تھی: فوج، حکومت اور انتظامیہ کی تنظیم میں مغرب سے مستعار لینا؛ معاشرے کو سیکولر شکل کی طرف لے جانا؛ اور استنبول اور صوبوں میں اقتدار کو مرکزیت دینے کی طرف بڑھنا۔ {cite:dawlat-uthmaniyya-salabi p.548} یہ مصنف کی رائے ہے، میوزیم کا نہیں۔
+
+## محققین کے لیے نوٹس
+- اعداد و شمار میں ان کی حکومت یا وفات کی تاریخیں شامل نہیں ہیں۔ ایک اضافی ماخذ کی ضرورت ہے۔

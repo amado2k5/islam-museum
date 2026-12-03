@@ -2,8 +2,8 @@
 id: concept/asma-al-karim
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/concept/asma-al-karim.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/asma-al-karim.md}
 ---
 
 ## خلاصہ
@@ -14,3 +14,12 @@ provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align l
 
 ## سنت میں
 انہوں نے ابو حریرہ کی حدیث میں روایت کی: "اللہ کے انوے نام ہیں، سو کے سوا ایک کے؛ اور جو انہیں یاد کرے گا وہ جنت میں جائے گا۔" {cite:sahih-muslim}.
+
+## اسلامی مواد کے انسائیکلوپیڈیا میں
+کارڈ میں نام "الکریم - الأکرم" کو بھلائی اور دینے میں مالا مال قرار دیا گیا ہے، جس کے ہاتھ میں سب کچھ بھلائی ہے، اور اس کی طرف سے سب کچھ بھلا ہے، جلال اس کی ہو۔ اس کے معنی میں الخطابی، ابن تیمیہ، ابن القائم، اور السعدی سے اقتباس کیا گیا ہے، اور کہا گیا ہے کہ یہ اللہ تعالیٰ کے معروف ناموں میں شامل ہے، حالانکہ خوبصورت ناموں کے بارے میں لکھنے والوں میں سے زیادہ تر نے اس کا ذکر کیا {cite:islamenc 104/1589}.
+
+قرآن میں اس نام کے مقامات میں ذکر کیا گیا ہے: [[passage/quran-27-40|27:40]]، [[passage/quran-82-6|82:6]]، [[passage/quran-23-116|23:116]]، [[passage/quran-96-3|96:3]] {cite:islamenc 104/1589}.
+
+یہ کارڈ نام 'الکریم' کو بھلائی اور عظیم فائدے والا قرار دیتا ہے، اور اس کے معنی کے بارے میں ابن تیمیہ، جو القائیم اور السعدی کے بیٹے تھے، کی اقوال منتقل کرتا ہے {cite:islamenc 104/36285}.
+
+کارڈ میں نام "اکرم" کو بھلائی اور سخاوت میں فراوان قرار دیا گیا ہے، جس کے ہاتھ میں تمام بھلائی اور تمام نیکی اس سے آتی ہے، جلال اس کے لیے ہو۔ اس بارے میں اقوال ابن تیمیہ اور ابن القیم سے منتقل ہوتے ہیں {cite:islamenc 104/36286}.

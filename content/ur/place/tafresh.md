@@ -2,8 +2,8 @@
 id: place/tafresh
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/place/tafresh.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/place/tafresh.md}
 ---
 ## جائزہ
 تفارش ایران کے صوبہ مرکزی کا ایک شہر ہے، اور اسے جرمن انسٹی ٹیوٹ آف آرکیالوجی نے ایک آباد جگہ اور انتظامی یونٹ کے طور پر رجسٹر کیا تھا۔ {cite:idai-gazetteer 2768410}

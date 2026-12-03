@@ -2,14 +2,14 @@
 id: person/ahmad-al-arusi
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/ahmad-al-arusi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/ahmad-al-arusi.md}
 ---
 ## جائزہ
-احمد ابن موسیٰ ابن داود العروسی ⁦(شہاب الدین)⁩ کے مطابق، الزرکلی کے مطابق، ایک شاندار مصری عالم تھے {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 262}. الزرقالی اپنی وفات 1208 ہجری، 1793 عیسوی لکھتے ہیں، بغیر پیدائش کا سال ذکر کیے {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 262}.
+احمد ابن موسیٰ ابن داود العروسی، شہاب الدین، الزرکلی کے مطابق ایک مصری نیک شخصیت {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 262}. الزرکلی نے ان کی وفات 1208 ہجری ⁦(1793 عیسوی)⁩ میں درج کی ہے اور پیدائش کا سال ذکر نہیں کیا {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 262}.
 
-## زندگی
-وہ منیات عروس میں پیدا ہوئے، جو مصر کے منوفیہ کا ایک دور دراز علاقہ ہے، اور اپنی تعلیم الازہر میں حاصل کی {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 262}. الزرکالی کے داخلے میں الازہر کی صدارت کا ذکر نہیں ہے {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 262}.
+## ان کی زندگی
+وہ منیا عروس ⁦(مصر کے مینوفیہ ضمیموں میں سے ایک)⁩ میں پیدا ہوئے اور الازہر میں تعلیم حاصل کی۔ {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 262}. الزرکالی اپنی سوانح حیات میں ذکر نہیں کرتے کہ انہوں نے الازہر کی قیادت سنبھالی {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 262}.
 
-## تصانیف
-الزرقیلی اپنی کتابوں میں منصوبہ بندی کو نظر انداز کرنے کے بارے میں روشن خیالی کے تلفظ پر ایک تبصرہ اور سامرقندیہ میں ملاوی کے کام پر ایک تبصرہ ذکر کرتے ہیں {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 262}.
+## ان کے کام
+الزرکلی نے اپنی کتابوں 'انتظامیہ کے زوال میں روشن خیالی کی نظمیں کی وضاحت' اور 'الملوی آن سمرقندیہ پر حاشیے کا حوالہ' کا ذکر کیا ہے {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 262}.

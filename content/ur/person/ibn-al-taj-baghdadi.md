@@ -2,8 +2,8 @@
 id: person/ibn-al-taj-baghdadi
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/ibn-al-taj-baghdadi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/ibn-al-taj-baghdadi.md}
 ---
 ## خلاصہ
 علاء ابن تاج البغدادی، شافعی امام، حدیث کے عالم، دقیق اور فراوان — اپنے وقت کے بغداد کے خوبصورت شخصیت؛ 793 ہجری میں پیدا ہوئے، انہوں نے الحسنی اور القاری کے زیر تربیت تعلیم حاصل کی، جوانی میں ابو ہریرہ بن الظہابی سے، اور قاہرہ اور دمشق میں ایک گروہ سے۔ {cite:shadharat-dhahab}

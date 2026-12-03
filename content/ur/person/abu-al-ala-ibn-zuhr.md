@@ -2,11 +2,14 @@
 id: person/abu-al-ala-ibn-zuhr
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/abu-al-ala-ibn-zuhr.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/abu-al-ala-ibn-zuhr.md}
 ---
 ## جائزہ
-ابو الاعلیٰ زہر ابن عبد الملك الایادی سیویل سے، الاندلس کے طبیب اور کاموں کے مصنف؛ انہوں نے اپنے والد سے وراثت حاصل کی، ابو علی الغسانی اور دیگر سے نسل در نسل منتقل ہوئے، اور خوبصورت شاعری کے ساتھ عالمی قیادت حاصل کی، بعد میں ریاست کی طرف سے مار پیٹ کا نشانہ بنے۔ {cite:shadharat-dhahab p. 554-555}
+ابو العلاء زهر ابن عبد الملک بن محمد بن مروان بن زہر الایادی الاشبیلی اندلس کے طبیب اور مصنف تھے۔ انہوں نے اپنے والد کے زیر تربیت تعلیم حاصل کی، ابو علی الغسانی اور ایک گروہ سے روایت کی، وسیع دنیا اور عظیم قیادت حاصل کی، شاعری میں فصیح تھے، اور اپنی زندگی کے آخری سالوں میں ریاست سے مشکلات کا شکار رہے۔ {cite:shadharat-dhahab vol. 6 p. 124}
 
 ## ان کی حیثیت
-ابن العبار نے فرمایا: خوبصورت شاعری، عظیم قیادت، بے پناہ دولت؛ ابو الخطاب ابن دحیاء کے اساتذہ میں سے ایک؛ انہوں نے ذو الرمہ—جو زبان کا ایک تہائی حصہ تھا—کو حفظ کیا، ساتھ ہی طب کا مکمل علم بھی تھا، اور ان کا پورا خاندان عالم اور وزیر تھا۔ وہ سن 525 میں وفات پا گئے۔ {cite:shadharat-dhahab p. 554-555}
+ابن عماد ابن الاحدال کا حوالہ دیتے ہیں کہ ان کی شاعری نفیس تھی، عظیم قیادت تھی، اور وہ ابو الخطاب بن دحییہ کے اساتذہ میں سے تھے۔ انہوں نے ذو الرمہ کی شاعری جو زبان کا ایک تہائی حصہ تھی، طب کا مکمل علم تھا، اور ان کے تمام خاندان کے افراد وزیر اور علماء تھے۔ {cite:shadharat-dhahab vol. 6 p. 124}
+
+## وفات
+ابن عماد نے ان کی وفات کو سال 525 ہجری میں درج کیا ہے، لیکن یہاں ان کی وفات کی تاریخ یا مقام کا ذکر نہیں کیا۔ {cite:shadharat-dhahab vol. 6 p. 124}

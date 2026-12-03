@@ -2,35 +2,36 @@
 id: concept/naft
 lang: ur
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/naft.md}
 ---
 
 ## ماہیت اور انتخاب
-سفید قسم معروف ہے، اور سیاہ بابلی قار اور دوسروں کا خلاصہ ہے {cite:canon-ibn-sina-print-v1 p.581}۔
+سفید رنگ معروف قسم ہے، اور سیاہ بابل کے رنگ اور دیگر کی پاکیزگی ہے۔ {cite:canon-ibn-sina-print-v1 p.581}.
 
 ## مزاج
-چوتھے درجے تک گرم خشک {cite:canon-ibn-sina-print-v1 p.581}۔
+گرم اور خشک چوتھے درجے تک {cite:canon-ibn-sina-print-v1 p.581}.
 
-## افعال اور خواص
-لطیف، خاص طور پر سفید، تحلیل کرنے والا، گھلانے والا اور سدے کھولنے والا {cite:canon-ibn-sina-print-v1 p.581}۔
+## افعال اور خصوصیات
+نرم، خاص طور پر سفید رکاوٹیں جو پگھلتی اور کھلتی ہیں {cite:canon-ibn-sina-print-v1 p.581}.
 
 ## جوڑ
-کولہوں اور جوڑوں کے دردوں میں مفید، خاص طور پر سفید {cite:canon-ibn-sina-print-v1 p.581}۔
+کولہے اور جوڑوں کے درد کو کم کرنے میں مدد دیتا ہے، خاص طور پر سفید رنگ {cite:canon-ibn-sina-print-v1 p.581}.
 
-## سر، کان اور دانت
-نیلا نفط کان کے ٹھنڈے دردوں میں مفید {cite:canon-ibn-sina-print-v1 p.581}۔
+## سر کے اعضاء
+نیلا نیفتھا سرد کان کے درد کو کم کرنے میں مدد دیتا ہے {cite:canon-ibn-sina-print-v1 p.581}.
 
-## آنکھ
-آنکھ کی سفیدی اور اترتے پانی میں مفید {cite:canon-ibn-sina-print-v1 p.581}۔
+## آنکھوں کے اعضاء
+آنکھوں کی سفیدی اور پانی کم کرنے میں مدد دیتا ہے {cite:canon-ibn-sina-print-v1 p.581}.
 
 ## سینہ اور سانس
-کتاب اسے دمے اور پرانی کھانسی کے لیے گنواتی ہے؛ بتایا گیا طریقۂ استعمال یہاں نقل نہیں کیا گیا {cite:canon-ibn-sina-print-v1 p.581}۔
+کتاب میں اس کا ذکر دمہ اور دائمی کھانسی کے لیے کیا گیا ہے؛ اس کے استعمال کا طریقہ یہاں منتقل نہیں کیا گیا {cite:canon-ibn-sina-print-v1 p.581}.
 
 ## اخراجی اعضاء
-مروڑ اور ہواؤں کو تسکین دیتا ہے، اور اس کی بتی بنائی جائے تو کیڑے مارتی ہے، خاص طور پر سیاہ؛ اور سب پیشاب جاری کرتا ہے {cite:canon-ibn-sina-print-v1 p.581}۔
+یہ کولک اور ہوا کو سکون دیتا ہے، اور جب یہ بتی بناتا ہے تو کیڑوں، خاص طور پر کالے کیڑوں کو مار دیتا ہے؛ یہ سب پیشاب کو متحرک کرتا ہے {cite:canon-ibn-sina-print-v1 p.581}.
 
 ## رحم، حیض اور باہ ⁦(کتاب کی منقول فہرست، بانی کے فیصلے کے لیے موقوف)⁩
-حیض جاری کرتا اور مثانے کی ہواؤں اور رحم کی ٹھنڈک کو توڑتا ہے {cite:canon-ibn-sina-print-v1 p.581}۔
+حیض کے چکر کو متحرک کرتا ہے اور مثانے اور رحم کی سردی کو توڑتا ہے {cite:canon-ibn-sina-print-v1 p.581}.
 
-## زہر اور ڈنک
-ڈنک میں مفید {cite:canon-ibn-sina-print-v1 p.581}۔
+## زہریلے مادے
+ڈنکوں میں مدد دیتا ہے {cite:canon-ibn-sina-print-v1 p.581}.

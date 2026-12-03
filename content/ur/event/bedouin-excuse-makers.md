@@ -2,15 +2,16 @@
 id: event/bedouin-excuse-makers
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/bedouin-excuse-makers.md}
 ---
-## موجز
-اعراب میں سے عذر پیش کرنے والے آئے اور نبی کے سامنے عذر پیش کیے، تو ابن اسحاق کے مطابق اللہ تعالیٰ نے انھیں معذور نہیں سمجھا، اور ان کے بارے میں بتایا گیا کہ وہ بنو غفار کے چند آدمی تھے۔ {cite:ibn-hisham-saqqa 4/162}
+## خلاصہ
+بدو آئے اور نبی کے سامنے معذرت پیش کی، لیکن ابن اسحاق کے الفاظ کے مطابق اللہ نے انہیں قبول نہیں کیا؛ انہوں نے ذکر کیا کہ وہ بنو غفار گروہ سے تھے۔ {cite:ibn-hisham-saqqa 4/162}
 
-## روایت
-اور اعراب میں سے عذر پیش کرنے والے آئے اور انھوں نے اپنا عذر پیش کیا، تو اللہ تعالیٰ نے انھیں معذور نہیں سمجھا، ابن اسحاق کی عبارت کے مطابق۔ {cite:ibn-hisham-saqqa 4/162}
+## اکاؤنٹ
+دعویدار بدویوں سے آئے اور انہیں بہانے پیش کیے، لیکن اللہ نے انہیں قبول نہیں کیا — ابن اسحاق کے بیان کے مطابق۔ {cite:ibn-hisham-saqqa 4/162}
 
-ابن اسحاق نے کہا: اور مجھے بتایا گیا ہے کہ وہ بنو غفار کے چند آدمی تھے۔ {cite:ibn-hisham-saqqa 4/162}
+ابن اسحاق نے کہا: مجھے بتایا گیا کہ وہ بنو غفار گروہ سے تھے۔ {cite:ibn-hisham-saqqa 4/162}
 
-## تمریض اور شک کی علامات
-- ابن اسحاق نے کہا: «اور مجھے بتایا گیا ہے کہ وہ بنو غفار کے چند آدمی تھے»؛ یہ تمریض ⁦(شک کا اظہار)⁩ کا کلمہ ہے ⁦(ص 162)⁩۔
+## دودھ پلانے کی علامات اور شک
+- ابن اسحاق نے کہا: "انہوں نے مجھے بتایا کہ وہ بنو غفر گروہ سے تھے" — جو کمزور منتقلی کی علامت ہے ⁦(صفحہ 162)⁩۔

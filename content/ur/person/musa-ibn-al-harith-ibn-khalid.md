@@ -2,16 +2,17 @@
 id: person/musa-ibn-al-harith-ibn-khalid
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/musa-ibn-al-harith-ibn-khalid.md}
 ---
 ## خلاصہ
-ابن الحارث بن خالد اور ریطہ بنت الحارث کے بیٹے، جو حبشہ کی سرزمین میں پیدا ہوئے اور راستے میں ہلاک ہو گئے۔ {cite:ibn-hisham-saqqa 4/10}
+ابن الحارث ابن خالد، ریطہ بنت الحارث؛ حبشہ کی سرزمین میں پیدا ہوئے اور راستے میں وفات پا گئے۔ {cite:ibn-hisham-saqqa 4/10}
 
 ## حبشہ کی ہجرت کے باب میں
-ابن اسحاق نے انہیں ان «بچوں» میں ذکر کیا جو حبشہ کی سرزمین میں ہلاک ہوئے، اور وہ بنو تیم میں سے تھے۔ {cite:ibn-hisham-saqqa 4/10} ایک اور مقام پر انہوں نے کہا کہ وہ اپنی والدہ اور دو بہنوں کے ساتھ راستے میں پانی سے ہلاک ہوئے جو انہوں نے پیا۔ {cite:ibn-hisham-saqqa 4/11} اور انہیں ان پانچ مردوں میں شمار کیا جو حبشہ کی سرزمین میں پیدا ہوئے۔ {cite:ibn-hisham-saqqa 4/11}
+ابن اسحاق نے انہیں ان "بچوں" میں ذکر کیا ہے جو حبشہ کی سرزمین میں، بنی تیم میں مارے گئے۔ {cite:ibn-hisham-saqqa 4/10} دوسری طرف، وہ کہتا ہے کہ وہ اپنی ماں اور دو بہنوں کے ساتھ سڑک پر پانی پینے سے مر گیا۔ {cite:ibn-hisham-saqqa 4/11} انہیں ابیسینیا کی سرزمین میں پیدا ہونے والے پانچ مردوں میں سے ایک سمجھا جاتا ہے۔ {cite:ibn-hisham-saqqa 4/11}
 
 ## قبیلہ
-ابن اسحاق کے مطابق ان کا نسب [[group/banu-tahm|بنو تیم بن مرہ]] سے ہے۔ {cite:ibn-hisham-saqqa 4/10}
+ابن اسحاق کے مطابق، وہ [[group/banu-tahm|بنی تیم بن مری]] {cite:ibn-hisham-saqqa 4/10}
 
-## ماخذ اور تشکیک کے ملاحظات
-- ابن اسحاق نے صفحہ 10 پر کہا کہ وہ «حبشہ کی سرزمین میں ہلاک ہونے والوں» میں سے ہیں، اور صفحہ 11 پر کہا کہ وہ «راستے میں» ہلاک ہوئے؛ یہ تعارض بغیر کسی تبصرے کے ہے۔
+## ماخذ اور نرسنگ نوٹس
+- صفحہ 10 پر، ابن اسحاق اسے "ان لوگوں میں شامل کرتے ہیں جو حبشہ کی سرزمین میں ہلاک ہوئے"، اور صفحہ 11 پر کہتے ہیں کہ وہ "راستے میں" فوت ہوئے — ایک غیر محسوس تضاد۔

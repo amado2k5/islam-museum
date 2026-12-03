@@ -2,8 +2,8 @@
 id: place/bayt-dhukhar
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/place/bayt-dhukhar.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/place/bayt-dhukhar.md}
 ---
 ## جائزہ
 بیت دہخار ایک پہاڑ ہے جس کا ذکر سال 288 ہجری میں ایک روایت میں ملتا ہے۔ [[person/al-hadi-yahya-al-rassi|الہادی]] وہ کوہ بیت ظہر پر چڑھے اور محمد ابن عباد کو شیپام میں اپنا نائب چھوڑ دیا، اور مخالفین شیپام میں داخل ہو کر ابن عباد کو قتل کر گئے۔ {cite:sira-hadi-ila-al-haqq p.19}

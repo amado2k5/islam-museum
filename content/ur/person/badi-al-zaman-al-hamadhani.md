@@ -2,13 +2,13 @@
 id: person/badi-al-zaman-al-hamadhani
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/badi-al-zaman-al-hamadhani.md}
 ---
+## جائزہ
+ابو الفضل احمد ابن الحسین، جنہیں بدا الزمان الحمدانی کے نام سے جانا جاتا ہے، "مقامات" اور "الرسائل" کے مصنف ہیں۔ "شدرۃ الذهب" انہیں فصیح اور بہترین شاعر قرار دیتے ہیں، اور کہتے ہیں کہ الحریری نے ان کے مقام میں پیروی کی۔ {cite:shadharat-dhahab p.158-159}
 
-## خلاصہ
-ابو الفضل احمد بن حسین، جو بدیع الزمان ہمذانی کے نام سے معروف ہیں، «مقامات» اور رسائل کے مصنف ہیں۔ کتاب «شذرات الذہب» انہیں فصیح اور اچھے شاعر کے طور پر بیان کرتی ہے، اور ذکر کرتی ہے کہ حریری نے اپنے مقامات میں ان کی پیروی کی {cite:shadharat-dhahab p.158-159}.
-
-ان کی وفات ہرات میں 11 جمادی الآخرہ سنہ 398ھ جمعہ کے دن ہوئی۔ روایت ہے کہ انہیں زہر دیا گیا تھا، اور کہا گیا ہے کہ انہیں سکتہ ہوا اور اس لیے تدفین جلد کر دی گئی {cite:shadharat-dhahab p.158-159}.
+وہ جمعہ کو جمعہ الآخرہ 398 ہجری کو ہرات میں انتقال کر گئے۔ رپورٹ کے مطابق انہیں زہر دیا گیا، اور یہ بھی کہا گیا کہ انہیں فالج ہوا اور انہیں جلدی دفن کر دیا گیا۔ {cite:shadharat-dhahab p.158-159}
 
 ## OpenITI مجموعے میں تصانیف
-OpenITI مجموعہ اس مصنف کے لیے شناخت 0398BadicZamanHamadhani کے تحت 2 تصانیف رکھتا ہے، جن میں یہ شامل ہیں: ديوان بديع الزمان الهمذاني، مقامات بديع الزمان الهمذاني۔ {cite:openiti-corpus 0398BadicZamanHamadhani}
+اوپن آئی ٹی آئی سوئٹ میں مصنف کی شناختی نمبر 0398BadicZamanHamadhani کے تحت دو تصانیف شامل ہیں، جن میں شامل ہیں: دیوان؛ مقامات۔ {cite:openiti-corpus 0398BadicZamanHamadhani}

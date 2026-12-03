@@ -2,10 +2,11 @@
 id: concept/zij-sabi-the-degree-that-sets-with-a-star
 lang: ur
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/zij-sabi-the-degree-that-sets-with-a-star.md}
 ---
 ## خلاصہ
-جس درجے پر ستارہ غروب ہوتا ہے اسے جاننے کے لیے اس اقلیم میں اس درجے کے نظیر کے مقابل ازمان لیے جاتے ہیں جو ستارے کے ساتھ وسط السماء میں آتا ہے، پھر اگر ستارے کی نصف قوس بڑی ہو تو ان میں دونوں دنوں کے فرق کا نصف جمع کیا جاتا ہے، چھوٹی ہو تو گھٹایا جاتا ہے؛ نتیجہ اس درجے کے مقابل درجے کا مطلع ہے جس کے ساتھ ستارہ غروب ہوتا ہے، اور اس کا نظیر ہی ستارے کے غروب کے ساتھ ڈوبتا ہے۔ {cite:zij-sabi-nallino-byblion p.54}۔
+ستارے کے غروب ہونے کی ڈگری معلوم کرنے کے لیے، ہم اس موسم میں ستارے تک پہنچنے کی ڈگری کے مطابق اوقات لیتے ہیں اور اگر ستارے کا قوس کا نصف حصہ بڑا ہو تو دو دنوں کے درمیان فرق کا آدھا حصہ جمع کرتے ہیں یا اگر وہ چھوٹا ہو تو اس کی تفریق؛ نتیجہ غروب آفتاب کے درجے کے برابر مقدار اور ستارے کے ساتھ مخالف درجہ غروب ہوتا ہے۔ {cite:zij-sabi-nallino-byblion p.54}.
 
-## بغیر عرض کا ستارہ
-اگر ستارے کا عرض نہ ہو تو وسط السماء میں اس کے گزرنے میں فرق نہیں آتا اور اس کا طلوع و غروب فلک البروج کے اسی جزء کے ساتھ ہوتا ہے جس میں وہ ہے، جو پچھلے باب میں بغیر عرض کے ستارے کے بارے میں کہی گئی بات کا اعادہ ہے۔ {cite:zij-sabi-nallino-byblion p.54}۔
+## بغیر عرض بلد کے ستارہ
+اگر کسی ستارے کا عرض بلد نہ ہو تو اس کا آسمان کے وسط سے گزرنا بھی مختلف نہیں؛ وہ اس حصے کے ساتھ طلوع اور غروب ہوتا ہے جہاں وہ کھڑا ہے، جو پچھلے باب میں کہی گئی وہی بات دہرائی گئی ہے جس میں بغیر عرض بلد کے ستارے کے بارے میں کہا گیا تھا۔ {cite:zij-sabi-nallino-byblion p.54}.

@@ -2,15 +2,16 @@
 id: event/fall-of-raqqada-296
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/fall-of-raqqada-296.md}
 ---
-## خلاصہ
-رجب سن 296ھ میں [[person/abu-abd-allah-al-shii|ابو عبداللہ الشیعی]] نے ابراہیم بن ابی الاغلب کے لشکر کو شکست دی۔ [[person/ziyadat-allah-iii|زیادۃ اللہ]] مصر کی طرف بھاگ گیا، اور الشیعی رقادہ میں داخل ہو گیا۔ اسی کے ساتھ دولتِ اغالبہ ختم ہو گئی۔ {cite:tarikh-ibn-khaldun-ibar p.803-804}
+## جائزہ
+رجب میں 296 ہجری [[person/abu-abd-allah-al-shii|ابو عبداللہ الشیعی]] اس نے ابراہیم ابن ابی اغلاب کی فوج کو شکست دی۔ [[person/ziyadat-allah-iii|خدا آپ کو سلامت رکھے]] وہ مصر فرار ہو گئے، اور شیعہ رکادا میں داخل ہو گئے۔ یوں اغلبیوں کی حکومت ختم ہو گئی۔ {cite:tarikh-ibn-khaldun-ibar p.803-804}
 
-## رقادہ میں داخلہ
-الشیعی نے اس کے محلات میں قیام کیا اور اس کے گھر کتامہ میں بانٹ دیے۔ اس نے امان کا اعلان کیا، اور زیادۃ اللہ کے مال اور اسلحہ جمع کرکے ان کی حفاظت کا حکم دیا۔ {cite:tarikh-ibn-khaldun-ibar p.803-804}
+## رقہ میں داخلہ
+وہ اس کے محلوں میں مقیم تھا اور اس کے گھروں کو کوٹاماس میں تقسیم کیا۔ اس نے سلامتی کا اعلان کیا، خدا کی اضافی چیزوں سے دولت اور ہتھیار جمع کیے، اور اس کی حفاظت کا حکم دیا۔ {cite:tarikh-ibn-khaldun-ibar p.803-804}
 
-## رقادہ سے پہلے
-وہ پہلے قسنطینہ کا محاصرہ کر چکا تھا، جسے امان پر فتح کیا۔ اور اس نے ملک کا ایک ایک قلعہ لیا: بلزمہ زبردستی، طبنہ امان پر، پھر باغایہ، مرماجنہ، تیفاش اور القصرین۔ {cite:tarikh-ibn-khaldun-ibar p.803-804}
+## رقہ سے پہلے
+اس نے قسطنطین کا محاصرہ کیا اور محفوظ گزرگاہ کے حالات میں اسے فتح کر لیا۔ اس نے قصبے کے محل کو ایک ایک کر کے فتح کیا: بولزیما کو زبردستی حاصل کیا، پھر تابنا کو محفوظ گزرگاہ کے تحت، پھر باگیا، مارمیگنا، تیفاش، اور کاسرین۔ {cite:tarikh-ibn-khaldun-ibar p.803-804}
 
-اس واقعے کی عیسوی تاریخ تبدیلی سے اخذ کی گئی ہے۔ {cite:tarikh-ibn-khaldun-ibar p.803}
+تقریب کی تاریخ گریگورین کیلنڈر میں تبدیل کی جاتی ہے۔ {cite:tarikh-ibn-khaldun-ibar p.803}

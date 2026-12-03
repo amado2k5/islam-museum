@@ -2,8 +2,8 @@
 id: building/dar-al-baida-fustat
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/building/dar-al-baida-fustat.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/building/dar-al-baida-fustat.md}
 ---
 ## جائزہ
 ابن عبد الحکم کہتے ہیں کہ عبدالرحمن ابن العادیس البلوی نے وائٹ ہاؤس کا انتظام کیا؛ دوسرے کہتے ہیں کہ یہ مسجد اور گھر کے سامنے کھلا عدالت تھا [[person/amr-ibn-al-as|عمرو ابن العاص]]، جہاں مسلمانوں کے گھوڑے مسجد کے دروازے پر کھڑے ہوتے تھے۔ {cite:futuh-misr-amir-1999 p. 152}

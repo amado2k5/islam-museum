@@ -2,10 +2,11 @@
 id: person/sinnimar
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/sinnimar.md}
 ---
-## خلاصہ
-سنمار، ایک معمار جن کا ذکر عمری نے «مسالک الابصار» میں کیا ہے۔ انہوں نے نعمان بن امرؤ القیس کے لیے [[place/al-khawarnaq|خورنق]] اور سدیر بنایا، اور دونوں کو بیس سال میں مکمل کیا۔ {cite:umari-masalik-1924 p.230}
+## جائزہ
+سنیمار، وہ ڈھانچہ جس کا ذکر العمری نے "مسالیک الابصار" میں کیا۔ وہی ہے جس نے تعمیر کیا [[place/al-khawarnaq|الخرناق]] اور الصدر از النعمان ابن عمری القیس، جنہوں نے انہیں بیس سال میں مکمل کیا {cite:umari-masalik-1924 p.230}.
 
-## سنمار کی مثال
-عمری بیان کرتے ہیں کہ نعمان عمارت کے پاس کھڑے ہوئے اور اس کی تعریف کی، تو سنمار نے ان سے کہا کہ اگر آپ چاہیں تو میں اسے سورج کے ساتھ گھمانے کے قابل بنا سکتا ہوں۔ نعمان نے حکم دیا کہ اسے اس کے محل کی بلند ترین فصیل سے گرا دیا جائے، اور اسی سے یہ مثل مشہور ہوئی کہ «اس کا بدلہ سنمار جیسا ملا»۔ ان کا تعلق [[person/al-numan-ibn-imri-al-qays|نعمان بن امرؤ القیس]] سے ہونا اسی ماخذ میں مذکور ہے۔ {cite:umari-masalik-1924 p.230}
+## سینیمر کہو
+العمری بیان کرتا ہے کہ النعمان عمارت کی چھت پر کھڑا تھا اور اس کی تعریف کرتا تھا۔ سنمار نے کہا: "اگر میں چاہتا تو سورج کے ساتھ اسے گھما سکتا تھا، اور میں کر لیتا۔" النعمان نے حکم دیا کہ اسے دیواروں کی چوٹی سے پھینکا جائے، یوں یہ بن گیا: "اسے پہلے ہی سنمار نے انعام دیا ہے۔" اس کا تعلق [[person/al-numan-ibn-imri-al-qays|النعمان ابن عمری القیس]] اسی ماخذ میں ذکر {cite:umari-masalik-1924 p.230}.

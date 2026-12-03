@@ -2,12 +2,13 @@
 id: person/rifaa-ibn-qays-al-jushami
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/rifaa-ibn-qays-al-jushami.md}
 ---
 
-## خلاصہ
-[[group/banu-jusham|بنو جشم بن معاویہ]] کا ایک شخص، جسے جشم میں نام اور عزت حاصل تھی۔ وہ اپنی قوم اور ساتھیوں کے ساتھ غابہ میں اترا، اور چاہتا تھا کہ قیس کو نبی کے خلاف جنگ پر اکٹھا کرے {cite:ibn-hisham-saqqa 4/278}. وہ اپنے ایک چرواہے کے پیچھے اکیلا نکلا جو دیر سے آیا تھا، اور کسی کو ساتھ لے جانے سے انکار کیا۔ [[person/abdullah-ibn-abi-hadrad|ابن ابی حدرد]] نے اس کے دل پر تیر مارا، وہ کچھ نہ بولا، اور ابن ابی حدرد نے اس کا سر کاٹ کر نبی کی خدمت میں پیش کیا؛ دیکھیے [[event/raid-of-ibn-abi-hadrad-on-al-ghaba|غزوۂ غابہ]]. {cite:ibn-hisham-saqqa 4/279}
+## جائزہ
+آدمی سے [[group/banu-jusham|بنو جشام بن معاویہ]]"اشرافیہ کے درمیان اور اشرافیہ کے درمیان۔" اس نے اپنے لوگوں اور اپنے ساتھیوں کے ساتھ جنگل میں خیمہ لگایا، تاکہ القیس کو نبی کے خلاف جنگ کے خلاف متحد کرے {cite:ibn-hisham-saqqa 4/278}. وہ ایک مرحوم سرپرست کے پیچھے اکیلا نکلا اور کسی کو اپنے ساتھ جانے کی اجازت نہیں دی۔ [[person/abdullah-ibn-abi-hadrad|ابن ابی حضر]] اس نے اس کے دل میں تیر مارا، اور وہ دوبارہ کچھ نہ بولا۔ اس نے اس کا سر قلم کیا اور نبی کے پاس لے گیا؛ دیکھیں [[event/raid-of-ibn-abi-hadrad-on-al-ghaba|جنگل پر چھاپہ]] {cite:ibn-hisham-saqqa 4/279}.
 
-## روایت کے نشانات
-- «رفاعہ بن قیس یا قیس بن رفاعہ»: ابن اسحاق کی عبارت میں نام کے بارے میں شک ہے۔ {cite:ibn-hisham-saqqa 4/278}
-- اس کی طرف جو جنگ کی نیت منسوب کی جاتی ہے وہ ابن اسحاق کی طرف سے دستہ بھیجنے کی وجہ بیان کرنا ہے، ان کی براہ راست خبر نہیں۔
+## رپورٹ کے اشاریے
+- "رفعت ابن قیس یا قیس بن رفعہ": ابن اسحاق کے متن میں شک {cite:ibn-hisham-saqqa 4/278}.
+- ان کی نیت ابن اسحاق کی تقسیم بھیجنے کی تشریح ہے، نہ کہ ان کی طرف سے کوئی رپورٹ {cite:ibn-hisham-saqqa 4/278}.

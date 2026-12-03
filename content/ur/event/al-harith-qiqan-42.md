@@ -2,16 +2,17 @@
 id: event/al-harith-qiqan-42
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/al-harith-qiqan-42.md}
 ---
-## خلاصہ
-[[person/al-harith-ibn-murra|حارث بن مرہ العبدی]] علی کی اجازت سے رضاکارانہ طور پر ہند کی سرحد کی طرف گئے، تو انہوں نے مال غنیمت اور قیدی پائے، پھر سنہ 42ھ میں [[place/qiqan|قیقان]] کی سرزمین میں ان کے اکثر ساتھیوں سمیت قتل ہو گئے۔ {cite:futuh-buldan-maarif-1407}
+## جائزہ
+[[person/al-harith-ibn-murra|الحارث بن مارا العبدی]] وہ علی کی اجازت سے رضاکار کے طور پر بھارت کی سرحدوں پر روانہ ہوا۔ اس نے مال غنیمت اور قیدی جمع کیے، پھر اپنے زیادہ تر ساتھیوں کے ساتھ ملک میں مارا گیا [[place/qiqan|بٹیر]] سن 42 ہجری میں۔ {cite:futuh-buldan-maarif-1407}
 
-## غزوہ
-حارث نے فتح پائی، مال غنیمت اور قیدی پائے، اور ایک ہی دن میں ایک ہزار سر تقسیم کیے۔ {cite:futuh-buldan-maarif-1407}
+## چھاپہ
+الحارث نے فتح حاصل کی، غنیمت اور قیدی لے لیے، اور ایک دن میں ہزار سر قیدیوں اور مویشیوں کو تقسیم کیا۔ {cite:futuh-buldan-maarif-1407}
 
-## ان کی شہادت
-حارث اور ان کے ساتھی قیقان کی سرزمین میں قتل ہوئے، سوائے چند کے، اور یہ سنہ 42ھ میں ہوا۔ قیقان سندھ کے شہروں میں سے ہے جو خراسان کی طرف واقع ہے۔ {cite:futuh-buldan-maarif-1407}
+## وفات
+الحارث اور اس کے ساتھیوں کو سوائے چند کے سال 42 میں قتل کر دیا گیا۔ قاقان سندھ کی زمینوں سے ہیں جو خراسان کے سامنے واقع ہے۔ {cite:futuh-buldan-maarif-1407}
 
-## ملاحظات
-ماخذ کے متن میں سنہ 42ھ ہے، اور بیانات میں کوئی تفصیلی تاریخ نہیں، اس لیے مزید ماخذ درکار ہے۔
+## نوٹس
+سال 42 اصل متن سے لیا گیا ہے۔ ڈیٹا میں تفصیلی تاریخ نہیں ہے، اس لیے آپ کو اضافی ماخذ کی ضرورت ہے۔

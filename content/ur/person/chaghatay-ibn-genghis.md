@@ -2,17 +2,17 @@
 id: person/chaghatay-ibn-genghis
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/chaghatay-ibn-genghis.md}
 ---
+## جائزہ
+شغتائی ابن چنگیز خان، جنہیں ابن خلدون ان میں "کدائی" کہتے ہیں، ان کے بیٹے [[person/genghis-khan|چنگیز خان]] اور بھائی [[person/jochi-ibn-genghis|گوچی]]. {cite:tarikh-ibn-khaldun-ibar p.1536}
 
-## خلاصہ
-جغتای بن چنگیز خان، جنہیں ابن خلدون ان کے ہاں «کداي» کہتے ہیں، [[person/genghis-khan|چنگیز خان]] کے بیٹے اور [[person/jochi-ibn-genghis|جوجی]] کے بھائی {cite:tarikh-ibn-khaldun-ibar p.1536}.
+## بادشاہتوں میں اس کا حصہ
+ان کے والد نے انہیں اویغور زمینوں، سمرقند، بخارا اور جنوبی نقرہ کے درمیان زمینیں سونپیں۔ {cite:tarikh-ibn-khaldun-ibar p.1536}
 
-## ان کا حصہ
-ان کے والد نے ان کے لیے ایغور کی سرزمین، سمرقند، بخارا اور ماوراء النہر کے درمیان کا علاقہ مقرر کیا {cite:tarikh-ibn-khaldun-ibar p.1536}.
+## ان کی وفات کے بعد
+ابن خلدون بیان کرتا ہے کہ وہ اپنے تعلقات کو طے کیے بغیر فوت ہو گیا، اس لیے منگو تیمور نے دریا کے پار اپنے بیٹوں کو مقرر کیا، اور چنگیز خان کی وراثت کو ان کے والد سے نافذ کیا۔ سلطنت ان کی نسلوں میں سمرقند اور اس کے علاقوں میں رہی۔ {cite:tarikh-ibn-khaldun-ibar p.1536}
 
-## وفات کے بعد
-ابن خلدون ذکر کرتے ہیں کہ وہ اپنا معاملہ مکمل کیے بغیر فوت ہوئے، تو منکوقان نے ان کی اولاد کو ماوراء النہر پر مقرر کیا، تاکہ چنگیز خان کی وہ وصیت پوری ہو جو انہوں نے اپنے بیٹوں کے لیے کی تھی۔ ان کی نسل میں بادشاہت سمرقند اور اس کے علاقوں میں قائم رہی {cite:tarikh-ibn-khaldun-ibar p.1536}.
-
-## نوٹ
-ان کی ولادت اور وفات کا سال ڈیٹا میں درج نہیں؛ اس کے لیے ایک اضافی ماخذ درکار ہے۔
+## نوٹس
+- ڈیٹا میں ان کی پیدائش اور وفات کے سال درج نہیں ہیں، جس کے لیے اضافی ماخذ کی ضرورت ہوتی ہے۔

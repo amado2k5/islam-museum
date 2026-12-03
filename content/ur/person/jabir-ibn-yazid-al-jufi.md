@@ -2,8 +2,8 @@
 id: person/jabir-ibn-yazid-al-jufi
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/jabir-ibn-yazid-al-jufi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/jabir-ibn-yazid-al-jufi.md}
 ---
 ## جائزہ
 جابر ابن یزید ابن الحارث الجوفی، ابو عبداللہ، ایک طبیبہ اور شیعہ فقہاء میں سے ایک تھے، جو کوفہ میں پیدا ہوئے؛ انہیں اسی تعارف میں بیان کردہ شیعہ سیاق و سباق میں رکھا گیا ہے۔ اندراج میں ان کی وفات 128 ہجری ⁦(745 عیسوی)⁩ کی تاریخ ہے اور پیدائش کا سال ذکر نہیں کیا گیا {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 105}.

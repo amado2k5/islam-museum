@@ -2,15 +2,16 @@
 id: event/first-ashura-matam-baghdad-352
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/first-ashura-matam-baghdad-352.md}
 ---
-## خلاصہ
-سن 352ھ کی عاشورا کے دن [[person/muizz-al-dawla|معز الدولہ]] نے بغداد کے لوگوں کو حسین پر نوحہ اور ماتم کرنے کا پابند کیا۔ کتاب ذہبی سے نقل کرتی ہے کہ بغداد میں سب سے پہلے اسی پر نوحہ کیا گیا۔ {cite:shadharat-dhahab p.17}
+## جائزہ
+عاشورا کے دن، سال 352 ہجری پر، [[person/muizz-al-dawla|معز الدولة]] انہوں نے بغداد کے لوگوں سے کہا کہ وہ حسین کے لیے سوگ منائیں اور سوگ منائیں۔ کتاب میں الدہابی کا حوالہ دیا گیا ہے کہ یہ پہلی بار تھا کہ انہیں بغداد میں سوگ منایا گیا۔ {cite:shadharat-dhahab p.17}
 
 ## کیا ہوا
-بازار بند کرنے اور ان پر ٹاٹ لٹکانے کا حکم دیا گیا، اور باورچیوں کو کھانے پکانے سے منع کیا گیا۔ عورتیں بکھرے بالوں کے ساتھ نکلیں اور سینہ کوبی کرتی رہیں۔ {cite:shadharat-dhahab p.17}
+اس نے بازاروں کو بند کرنے اور ان پر تھیلے لٹکانے اور باورچیوں کو کھانا تیار کرنے سے روکنے کا حکم دیا۔ عورتیں اپنے بال باندھ کر باہر آتی تھیں اور خود کو مار رہی تھیں۔ {cite:shadharat-dhahab p.17}
 
-## عیدِ غدیر
-اسی روایت میں یہ بھی ہے کہ اسی سال ذو الحجہ کی اٹھارہ تاریخ کو شیعہ نے عیدِ غدیر منائی۔ انہوں نے ڈھول بجائے اور صحرا میں عید کی نماز پڑھی۔ {cite:shadharat-dhahab p.17}
+## غدیر فیسٹیول
+اسی روایت میں کہا گیا ہے کہ اسی سال اٹھارہ ذوالحجہ کو شیعہ عید غدیر مناتے تھے۔ وہ صحرا میں ڈھول بجاتے اور عید کی نماز پڑھتے تھے۔ {cite:shadharat-dhahab p.17}
 
-عیسوی تاریخ اس واقعے کی تبدیلی سے اخذ کی گئی ہے۔ {cite:shadharat-dhahab p.17}
+تقریب کی تاریخ گریگورین کیلنڈر میں تبدیل کی جاتی ہے۔ {cite:shadharat-dhahab p.17}

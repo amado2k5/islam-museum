@@ -2,13 +2,14 @@
 id: concept/tasnim-grave-ridge
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/tasnim-grave-ridge.md}
 ---
 ## خلاصہ
-تسنیم سے مراد قبر کو زمین سے تقریباً ایک بالشت یا کچھ زیادہ اونچا کرنا ہے، اور اس کا مقابل تسطیح ہے، یعنی قبر کو ہموار کر دینا۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5113} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5114}
+تسنیم ایک قبر کو زمین سے تقریبا ایک یا تھوڑا سا اوپر اٹھاتا ہے؛ اس کے برعکس التسطہ ہے، جو قبر کو ہموار اور ہموار بناتا ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5113} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5114}
 
-## عمومی حکم
-سب کے نزدیک قبر پر مٹی ایک بالشت کے بقدر اونچی کرنا مستحب ہے، تاکہ معلوم ہو کہ یہ قبر ہے اور اس سے بچا جائے اور صاحبِ قبر کے لیے رحم کی دعا کی جائے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5113} حنفیہ، مالکیہ اور حنابلہ کوہان نما قبر کو مستحب اور ہموار قبر کو مکروہ کہتے ہیں، جبکہ شافعیہ ہموار کرنے کو مستحب اور افضل کہتے ہیں۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5114}
+## مجموعی فیصلہ
+سب اس بات پر متفق ہیں کہ قبر کے اوپر زمین کو ایک خاص حد تک بلند کرنا تجویز کیا جاتا ہے تاکہ قبر کو پہچانا، بچنا اور دعا کی جا سکے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5113} حنفی، مالکی اور حنبلی کنارے کی سفارش کرتے ہیں اور لمبی سطح کو پسند نہیں کرتے؛ شافعی لیول کو بلند کرنے اور بہتر برقرار رکھنے کا مشورہ دیتے ہیں۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5114}
 
-## مواطنِ بحث
-اگر کوئی مسلمان دارِ اسلام سے باہر دفن ہو اور اس کی میت کو منتقل کرنا ممکن نہ ہو تو بہتر یہ ہے کہ قبر کو ہموار اور پوشیدہ کر دیا جائے، تاکہ اس کی بےحرمتی کا خطرہ نہ رہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5115}
+## مقامات تلاش کریں
+اگر کوئی مسلمان اسلام کے وطن سے باہر کسی ایسی سرزمین میں فوت ہو جائے اور اسے منتقل نہ کیا جا سکے، تو بہترین راستہ یہ ہے کہ قبر کو نکالنے کے خوف سے آباد ہو کر چھپا دیا جائے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5115}

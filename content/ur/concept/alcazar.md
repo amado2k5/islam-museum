@@ -1,11 +1,12 @@
 ---
 id: concept/alcazar
 lang: ur
-source_lang: en
-translators: ["Claude Code (claude-haiku-5-5)"]
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/alcazar.md}
 ---
-## جائزہ
-الکازار ہسپانوی لفظ ہے، جو عربی «القصر» سے ماخوذ ہے، اور اس کے معنی قلعہ یا گڑھ ہیں۔ {cite:encyclopaedia-of-islam-2 vol. 1 p. 380}
+## نظرة عامة
+الألكازار لفظ إسباني من العربية ⁦(القصر)⁩، ويعني القلعة أو الحصن. {cite:encyclopaedia-of-islam-2 vol. 1 p. 380}
 
-## مشہور مثالیں
-سب سے مشہور اشبیلیہ، قرطبہ، سیگوویا اور طلیطلہ کے الکازار ہیں۔ یہ نام مقامات کے ناموں میں بھی عام ہے: «الکازار دے سان خوان» ہسپانوی صوبے سیوداد ریال کا ایک قصبہ ہے، اور «الکازار کیویر» مراکش کے شہر القصر الکبیر کا ہسپانوی نام ہے۔ {cite:encyclopaedia-of-islam-2 vol. 1 p. 380}
+## أمثلة مشهورة
+أشهرها ألكازارات إشبيلية وقرطبة وسيغوفيا وطليطلة. ويكثر الاسم في أسماء الأماكن، فـ«ألكازار دي سان خوان» بلدة في إقليم سيوداد ريال الإسباني، و«ألكازار كيفير» هو الاسم الإسباني لمدينة القصر الكبير بالمغرب. {cite:encyclopaedia-of-islam-2 vol. 1 p. 380}

@@ -2,16 +2,17 @@
 id: event/jarir-quarter-stipulation
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/jarir-quarter-stipulation.md}
 ---
-## خلاصہ
-بلاذری روایت کرتے ہیں کہ [[person/jarir-ibn-abd-allah-al-bajali|جریر بن عبد اللہ]] نے [[person/umar-ibn-al-khattab|عمر]] سے شرط رکھی کہ اگر وہ عراق جائیں تو جو علاقہ فتح ہو اس کا ایک چوتھائی انہیں دیا جائے۔ {cite:futuh-buldan-maarif-1407 p.353}
+## جائزہ
+بیلادوری رپورٹ میں ذکر ہے کہ [[person/jarir-ibn-abd-allah-al-bajali|جریر بن عبداللہ]] مشروط اس پر [[person/umar-ibn-al-khattab|عمر]] اگر وہ عراق گیا تو اس کا چوتھائی حصہ ضبط کیا گیا۔ {cite:futuh-buldan-maarif-1407 p.353}
 
 ## پس منظر
-ابو عبید کی شہادت کے بعد عمر ایک سال تک عراق کا ذکر نہیں کرتے تھے۔ [[person/al-muthanna-ibn-haritha|مثنیٰ]] اُلَیس کے علاقے میں مقیم تھے اور جہاد کی طرف بلا رہے تھے۔ پھر عمر نے لوگوں کو عراق جانے کی دعوت دی تو لوگ اس سے کترانے لگے۔ {cite:futuh-buldan-maarif-1407 p.353}
+ابو عبید سانحے کے بعد عمر نے عراق کا ذکر کیے بغیر ایک سال گزارا۔ [[person/al-muthanna-ibn-haritha|المثنی]] وہ علیس کے علاقے میں رہتے تھے اور جہاد کی دعوت دیتے تھے۔ پھر عمر نے لوگوں کو عراق بلایا، اس لیے وہ ان سے دور رہے۔ {cite:futuh-buldan-maarif-1407 p.353}
 
-## شرط
-جریر بجیلہ کے ساتھ آئے اور درخواست کی کہ وہ عراق جائیں، بشرطیکہ انہیں اور ان کی قوم کو وہ ایک چوتھائی دیا جائے جو وہ فتح کریں۔ عمر نے ان کی بات مان لی۔ {cite:futuh-buldan-maarif-1407 p.353}
+## حالت
+جریر بگیلا کے ساتھ آیا اور اسے عراق آنے کو کہا بشرطیکہ اسے اور اس کے لوگوں کو فتح شدہ رقم کا چوتھائی حصہ دیا جائے، اور عمر نے اتفاق کیا۔ {cite:futuh-buldan-maarif-1407 p.353}
 
-## راستے کے بارے میں اختلاف
-بلاذری بیان کرتے ہیں کہ کچھ لوگ کہتے ہیں کہ وہ بصرہ سے گزرے اور مرزبان مذار کو شکست دی، کچھ کہتے ہیں کہ وہ خالد بن ولید کے ساتھ تھے، اور کچھ کہتے ہیں کہ وہ فید اور ثعلبیہ کے راستے سے مذیب گئے۔ {cite:futuh-buldan-maarif-1407 p.353}
+## سڑک کی مختلف کہانیاں
+البلدھوری کہتے ہیں کہ کچھ لوگ کہتے ہیں کہ وہ بصرہ سے گزرے اور المدھر کی مرزیبانہ کو شکست دی؛ کچھ کہتے ہیں کہ وہ خالد بن الولید کے ساتھ تھے؛ کچھ کہتے ہیں کہ انہوں نے فد اور الثلیبیہ کو المدیب لے گئے۔ {cite:futuh-buldan-maarif-1407 p.353}

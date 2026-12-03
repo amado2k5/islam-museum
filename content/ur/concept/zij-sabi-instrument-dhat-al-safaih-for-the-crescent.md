@@ -2,10 +2,11 @@
 id: concept/zij-sabi-instrument-dhat-al-safaih-for-the-crescent
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/zij-sabi-instrument-dhat-al-safaih-for-the-crescent.md}
 ---
 ## خلاصہ
-البتانی ہلال کی رؤیت کا طریقہ ایک آلے سے بیان کرتے ہیں جسے ذات الصفائح کہا جاتا ہے: کھلے افق والی جگہ پر قامت کے برابر ایک ستون نصب کیا جاتا ہے، اس پر ایک دائرہ بنایا جاتا ہے جو درجوں میں تقسیم ہو، مرکز پر ایک مسطرہ یا نلکی ہلال کی سمت کے فاصلے کے مطابق لگائی جاتی ہے، پھر ذات الصفائح لٹکائی جاتی ہے اور مسطرہ کا سرا اٹھایا جاتا ہے۔ {cite:zij-sabi-nallino-byblion p.137}۔
+الباطانی ہلال کو دیکھنے کے عمل کو ایک آلے کے ذریعے بیان کرتے ہیں جسے 'شیٹ پلیٹس' کہا جاتا ہے۔ ایک ستون ایک کھلے افقی مقام پر انسانی اونچائی پر رکھا جاتا ہے؛ اس پر ایک دائرہ درجوں میں تقسیم کیا جاتا ہے؛ دائرے کے مرکز میں ہلال کی سمت کے مشرق یا مغرب سے فاصلے کے مطابق ایک حکمران یا نلی لگائی جاتی ہے؛ پھر آلہ جوڑا جاتا ہے اور حکمران کا سرا اٹھایا جاتا ہے۔ {cite:zij-sabi-nallino-byblion p.137}.
 
-## نظر کی سمت
-وہ کہتے ہیں کہ ناظر ہلال کو مسطرہ یا نلکی کی سمت میں دیکھتا ہے، تو اس کی نظر رصد کے مقام سے ہلال تک اسی سمت میں جاتی ہے؛ یہ اس شکل کی تصویر ہے جو انہوں نے بیان کی۔ {cite:zij-sabi-nallino-byblion p.138}۔
+## نظر کی لائن
+وہ کہتا ہے کہ مشاہدہ کرنے والا ہلال کو حکمران یا ٹیوب کی سمت میں دیکھتا ہے، اس لیے اس کی نظر کی لائن نقطہ نظر سے چاند تک اس سمت میں پھیلتی ہے؛ یہ اس شکل کی تصویر ہے جو اس نے بیان کی۔ {cite:zij-sabi-nallino-byblion p.138}.

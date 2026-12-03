@@ -2,11 +2,12 @@
 id: person/ibn-akhi-rabi-al-sabbagh-abd-allah-al-kalabi
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/ibn-akhi-rabi-al-sabbagh-abd-allah-al-kalabi.md}
 ---
 
 ## خلاصہ
-عبد اللہ بن حنین بن عبد اللہ بن عبد الملک الکلابی القرطبی، کنیت ابو محمد، جو ابن اخی ربیع الصباغ کے نام سے معروف ہوئے۔ وہ [[place/cordoba|قرطبہ]] کے علما میں سے تھے، بنو امیہ کے موالی میں سے، اور انہوں نے اندلس میں علم حاصل کیا۔ {cite:mawsuat-a3lam-ulama-adaba p.393}
+عبداللہ ابن حنین بن عبداللہ بن عبداللہ بن عبدالملک الکلبی القرطوبی، ابو محمد، جو ربیع الصباغ کے بھتیجے کے طور پر جانے جاتے ہیں۔ علماء میں شامل [[place/cordoba|کورڈوبا]]، امویوں کا آزاد کردہ آدمی، جو الاندلس میں تعلیم حاصل کرتا تھا۔ {cite:mawsuat-a3lam-ulama-adaba p.393}
 
 ## وفات
-انسائیکلوپیڈیا ان کی وفات تین سو اٹھارہ ہجری یعنی نو سو تیس عیسوی بتاتا ہے۔ {cite:mawsuat-a3lam-ulama-adaba p.393} یہ تاریخ ایک ہی ماخذ سے ہے، اس لیے اضافی ماخذ درکار ہے۔
+انسائیکلوپیڈیا میں ان کی وفات کا ذکر 318 ہجری ⁦(930 عیسوی)⁩ میں کیا گیا ہے۔ {cite:mawsuat-a3lam-ulama-adaba p.393} تاریخ ایک ہی ماخذ سے ہے، اور ایک اضافی ماخذ کی ضرورت ہے۔

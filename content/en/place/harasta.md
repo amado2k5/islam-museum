@@ -2,7 +2,20 @@
 id: place/harasta
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ["Devin subagent (prose-gaps place-25), draft translation"]
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps place-25)", model: "Devin", run: devin-place-25, source: "Yaqut al-Hamawi, Mu'jam al-Buldan (Sader ed. 1995), vol. 2 p. 241; Wikidata" }
 ---
-## In Yaqut's Mu'jam al-Buldan
-Yaqut gives the name with fathas on the ha and ra, a sukun on the sin and a ta with two dots. He describes it as a large, flourishing village amid the orchards of Damascus on the road to Homs, more than a league from Damascus. {cite:mujam-al-buldan-sader-1995 2 p.241} He names as its most notable son his own teacher, the judge 'Abd al-Samad ibn Muhammad ibn Abi al-Fadl al-Ansari al-Harastani, a learned Shafi'i imam and teacher who took the judgeship of Damascus in middle age, left it, and took it again after turning ninety. Yaqut calls him trustworthy and careful; he was born in 520 AH and died on 5 Dhu al-Hijja 614 AH at the age of 94. {cite:mujam-al-buldan-sader-1995 2 p.241} Of earlier figures he names Abu Malik Hammad ibn Malik al-Ashja'i al-Harastani, who related from al-Awza'i and others. {cite:mujam-al-buldan-sader-1995 2 p.241}
+
+## Summary
+Harasta is the name of two places in Syria: Harasta al-Munazzara, one of the villages of the Ghuta east of Damascus, and another Harasta, a village of the district of Ri'bann near Aleppo with a fortress and abundant waters.
+
+## Location and context
+Mu'jam al-Buldan carries the two under one heading: the first in the Ghuta east of Damascus, known as al-Munazzara, and the second in the district of Ri'bann on the Aleppo side, fortified and well watered. The record gathers them because the single name points to two places.
+
+## In the texts
+Yaqut writes: "And Harasta al-Munazzara: one of the villages of Damascus also, in the Ghuta to its east. And Harasta also: a village of the works of Ri'bann in the Aleppo countryside, in which is a fortress and abundant waters" {cite:mujam-al-buldan-sader-1995 2 p.241}.
+
+## Curatorial notes
+- The record describes the place generically as "a city in Syria"; the text studied shows the name covers two villages, not one city — one in the Ghuta, one near Aleppo.
+- Today's Harasta near Damascus most likely matches the first Ghuta site, but that identification is modern geography not found in the read text.

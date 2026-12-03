@@ -2,14 +2,13 @@
 id: person/qays-ibn-al-musakhkhar
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/qays-ibn-al-musakhkhar.md}
 ---
 
-## خلاصہ
+## جائزہ
+بنی یامور کے ساتھی اور شاعر۔ ابن اسحاق نے چوتھی جلد میں ان کا ذکر دو جگہوں پر کیا ہے۔ میں [[event/battle-of-mutah|تقرری]] ہزار آیات جن میں وہ اس دن پیش آنے والے واقعے پر معذرت کرتا ہے اور خالد بن الولید کی تعریف کرتا ہے {cite:ibn-hisham-saqqa 4/25}. میں [[event/raid-of-zayd-on-banu-fazara-and-umm-qirfa|زید ابن حارثہ کا بنی فزارہ پر دوسرا حملہ]], [[person/masada-ibn-hakama|مساعدہ بن حکمت]] اسے قتل کر دیا گیا، اور شاعر نے اس کے بارے میں اشعار لکھے۔ زید کا حکم [[person/umm-qirfa|ام دار چینی]] اسے قتل کیا گیا، اور اسے مار دیا گیا۔ {cite:ibn-hisham-saqqa 4/265} {cite:ibn-hisham-saqqa 4/266}.
 
-صحابی اور شاعر، بنو یعمر سے۔ ابن اسحاق ان کا ذکر کتاب کے چوتھے جزو میں دو مقامات پر کرتے ہیں: [[event/battle-of-mutah|موتہ]] میں ان کے اشعار ہیں جن میں انھوں نے اس دن کے واقعات پر معذرت کی اور خالد بن الولید کی تعریف کی۔ {cite:ibn-hisham-saqqa 4/25} اور [[event/raid-of-zayd-on-banu-fazara-and-umm-qirfa|زید بن حارثہ کے بنو فزارہ پر دوسرے حملے]] میں [[person/masada-ibn-hakama|مسعدہ بن حکمہ]] قتل ہوئے اور انھوں نے اس پر شعر کہے، اور زید نے انھیں [[person/umm-qirfa|ام قرفہ]] کے قتل کا حکم دیا تو انھوں نے اسے قتل کر دیا۔ {cite:ibn-hisham-saqqa 4/265} {cite:ibn-hisham-saqqa 4/266}
-
-## روایت کی علامات
-
-- ان کے والد کے نام کا ضبط: طبع میں «المسحّر» ہے، اور بعض نسخوں میں اس کے خلاف ہے، جیسا کہ محققین نے اشارہ کیا۔ {cite:ibn-hisham-saqqa 4/266}
-- مسعدہ کے قتل کے بارے میں ان کے شعر کا مفہوم بیان کیا گیا ہے، متن نقل نہیں کیا گیا۔
+## ناول سائنز
+- ان کے والد کا نام ایڈیشن اور کچھ دیگر مخطوطات میں "الموصوہر" کے طور پر ذکر کیا گیا ہے، جیسا کہ مدیران نے نوٹ کیا ہے۔ {cite:ibn-hisham-saqqa 4/266}
+- ان کی اشعار المعادہ کے قتل کے بارے میں معنی بیان کرتی ہیں، متن کو نہیں۔

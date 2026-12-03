@@ -2,11 +2,13 @@
 id: person/ahmad-ibn-al-aydarus
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/person/ahmad-ibn-al-aydarus.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/ahmad-ibn-al-aydarus.md}
 ---
 ## جائزہ
-احمد بن شیخ حسین بن شیخ عبداللہ العیدر کو اللہ کا قطب اور عالم قرار دیا گیا؛ نور نے انہیں اس راستے کے ماہرین میں شامل کیا جو سچائی کے نور بنے، اخلاقی اور جسمانی کمال، وسیع علم، نیک نیتوں، اور تعلقات میں ایمانداری کے ساتھ ساتھ کئی فضائل اور مشہور مثالیں حاصل کی۔ {cite:shadharat-dhahab p. 352}
+
+احمد بن شیخ حسین بن شیخ عبداللہ العیدروس، جنہیں ابن العماد "وہ قطب جو اللہ تعالیٰ کو جانتا ہے" کہتے ہیں اور انہیں 968 ہجری میں وفات پانے والے کے طور پر ذکر کرتے ہیں۔ {cite:shadharat-dhahab vol. 10 p. 513} کتاب 'النور' سے روایت ملتی ہے کہ وہ صوفی سلسلہ کے بزرگوں میں سے تھے، جنہوں نے سچائی کی روشنیوں کو ظاہر کیا، جس میں کامل کردار اور کردار، وسیع علم، ارادے کی خلوص اور مخلصانہ معاملات کو یکجا کیا گیا۔ ان کی خوبیاں بے شمار تھیں اور ان کی حالتیں معروف تھیں۔ {cite:shadharat-dhahab vol. 10 p. 513}
 
 ## وفات
-وہ 7 جمادہ اول کو تریم میں وفات پا گئے؛ راوی کہتا ہے کہ ان کے والد نے ان کا سوگ منایا ایک عظیم نظم میں جو یوں شروع ہوتی ہے: "جبر تقدیر ہے، اور اپنے راستے پر چلتے رہو؛ صاف پانی کے بعد گدلا پانی آتا ہے۔" {cite:shadharat-dhahab p. 352}
+
+وہ جمعہ الاول کی ساتویں تاریخ کو تریم میں وفات پا گئے۔ {cite:shadharat-dhahab vol. 10 p. 514} ابن عماد کہتے ہیں کہ ان کے والد نے انہیں ایک عظیم مرثیہ کے ساتھ مرثیہ کیا جس کا آغاز یوں ہوتا ہے: "یہ حکم دیتا ہے، اور تقدیر اپنا فیصلہ طے کرتی ہے — اور پاک لوگ اس کی پیروی کرتے ہیں۔" {cite:shadharat-dhahab vol. 10 p. 514}

@@ -2,13 +2,14 @@
 id: place/tarabulus-sham
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/place/tarabulus-sham.md}
 ---
-## موجز
-طرابلس ⁦(شام)⁩ ایک عظیم شہر ہے جس پر مضبوط فصیل ہے، اور یہاں زیتون، پھل اور طرح طرح کی پیداوار ہے۔ ادریسی اسے شام کے ساحل پر اسلام کے مضبوط مورچوں میں سے ایک قرار دیتے ہیں۔ {cite:nuzhat-al-mushtaq-2002 p.372}
+## جائزہ
+طرابلس ⁦(شام)⁩ ایک عظیم شہر ہے جس کی دیوار مضبوط ہے۔ اس میں زیتون، پھل اور مختلف فصلیں پائی جاتی ہیں۔ الادریسی اسے لیوانٹ کے ساحل پر اسلام کے قلعوں کا قلعہ قرار دیتے ہیں۔ {cite:nuzhat-al-mushtaq-2002 p.372}
 
 ## نومسما میں
-نومسما کی سکہ شناسی لغت اس اندراج کو تصور «tripolis_phoenicia» سے جوڑتی ہے، اور اس کے مربوط مجموعوں میں 38 سکّے یا سکّوں کی اقسام درج ہیں جو اسے جاری کنندہ، اختیار یا ٹکسال کے طور پر ظاہر کرتی ہیں۔ {cite:nomisma tripolis_phoenicia}
+نمسما کی مالیاتی لغت اس اندراج کو "tripolis_phoenicia" کے تصور سے جوڑتی ہے، جس میں اس کے 38 سکے یا سکوں کی اقسام کے جڑے ہوئے سیٹ درج ہیں جنہیں جاری کنندہ، اتھارٹی یا منٹ نے نامزد کیا ہے۔ {cite:nomisma tripolis_phoenicia}
 
 ## یاقوت کی معجم البلدان میں
-«طرابلس الشام» کی مد میں یاقوت صرف اس کا اقلیم اور اس کے محل وقوع کے اعداد دیتے ہیں: یہ چوتھے اقلیم میں ہے، اس کا طول ساٹھ درجے پینتیس دقیقے اور عرض چونتیس درجے ہے۔ {cite:mujam-al-buldan-sader-1995 4 p.26}
+"طرابلس الشام" کے داخلی دروازے پر، یاقوت کو صرف موسمی علاقوں اور نقاط میں اپنی جگہ دی گئی ہے: یہ چوتھے آب و ہوا میں واقع ہے، طول بلد پینسٹھ ڈگری اور پینتیس منٹ طول بلد اور عرض بلد چونتیس ڈگری پر۔ {cite:mujam-al-buldan-sader-1995 4 p.26}

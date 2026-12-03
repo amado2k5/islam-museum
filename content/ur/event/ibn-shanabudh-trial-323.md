@@ -2,14 +2,15 @@
 id: event/ibn-shanabudh-trial-323
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/ibn-shanabudh-trial-323.md}
 ---
-## خلاصہ
-سنہ 323 ہجری میں [[person/ibn-shanabudh|ابن شنبوذ]] کا واقعہ پیش آیا، جسے سیوطی نے مشہور قرار دیا ہے {cite:tarikh-khulafa-minhaj-1434 p. 604}۔
+## جائزہ
+سال 323 ہجری میں ایک حکم آیا [[person/ibn-shanabudh|ابن شنابودھ]]، جسے ال-سیوتی نے مشہور قرار دیا۔ {cite:tarikh-khulafa-minhaj-1434 p. 604}
 
-## واقعہ
-ابن شنبوذ کو شاذ قراءت کرنے پر توبہ کرائی گئی، اور وزیر [[person/ibn-muqla|ابوعلی بن مقلہ]] کی موجودگی میں ان کے خلاف ایک تحریری بیان لکھا گیا {cite:tarikh-khulafa-minhaj-1434 p. 604}۔
+## اکاؤنٹ
+ابن شنابوذ سے کہا گیا کہ وہ بے قاعدہ تلاوت سے توبہ کریں، اور وزیر کی موجودگی میں ان کے خلاف ریکارڈ تیار کیا گیا [[person/ibn-muqla|ابو علی ابن مقلہ]]. {cite:tarikh-khulafa-minhaj-1434 p. 604}
 
-سیوطی بیان کرتے ہیں کہ ابن شنبوذ نے وزیر کے خلاف بددعا کی کہ اللہ ان کا ہاتھ کاٹ دے، اور ان کی دعا قبول ہوئی، چنانچہ وزیر کا ہاتھ کاٹ دیا گیا اور انہیں ذلت کا مزہ چکھنا پڑا۔ یہ سیوطی کا نقل کردہ بیان ہے، میوزیم کا اپنا حکم نہیں {cite:tarikh-khulafa-minhaj-1434 p. 604}۔
+السیوطی کہتے ہیں کہ ابن شنابوذ نے وزیر کے خلاف خدا کو پکارا، اس لیے اس نے اس کا ہاتھ کاٹ دیا اور اس نے اس کی پکار قبول کی۔ وزیر کا ہاتھ کاٹ دیا گیا اور اس نے توہین کا ذائقہ چکھا۔ یہی وہ بات ہے جو السیوطی نے ذکر کی ہے، نہ کہ میوزیم کا اپنا فیصلہ۔ {cite:tarikh-khulafa-minhaj-1434 p. 604}
 
-مقدمے کی تفصیلات اور فریقین کے دلائل یہاں درج نہیں کیے گئے، اس لیے مزید ماخذ درکار ہے۔
+مقدمے کی کارروائیاں اور فریقین کے دلائل یہاں درج نہیں کیے گئے: اضافی ماخذ کی ضرورت ہے۔

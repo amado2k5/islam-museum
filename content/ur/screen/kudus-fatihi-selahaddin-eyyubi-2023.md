@@ -2,10 +2,11 @@
 id: screen/kudus-fatihi-selahaddin-eyyubi-2023
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/screen/kudus-fatihi-selahaddin-eyyubi-2023.md}
 ---
-## خلاصہ
-«صلاح الدین: فاتح القدس» ایک تاریخی ڈرامائی سیریز ہے جو 2023ء میں ترکی اور پاکستان کی پروڈکشن میں بنی۔ اس کے نمایاں اداکاروں میں [[person/ugur-gunes|اوغور گونیش]]، [[person/mehmet-ali-nuroglu|محمد علی نور اوغلو]]، [[person/ali-ersan-duru|علی ارسان]]، [[person/sezgin-erdemir|سزگین اردمیر]] اور [[person/sezin-akbasogullari|سیزین اکباشوغلو لاری]] شامل ہیں۔ ترکی-پاکستانی مشترکہ سیریز جو صلاح الدین ایوبی کے مصر میں عروج سے لے کر بیت المقدس کی بازیابی تک کے بارے میں ہے؛ صلیبی جنگوں کے ہیرو پر عصری ٹیلی ویژن کی سب سے بڑی پروڈکشن۔ {cite:wikidata} {cite:imdb}
+## جائزہ
+"صلاح الدین الایوبی: کدوس فتحی" ایک تاریخی ڈرامہ سیریز ہے جو 2023 میں ریلیز ہوئی، جو ترکی اور پاکستان میں تیار کی گئی۔ اس میں سب سے نمایاں اداکاروں میں شامل [[person/ugur-gunes|اوگور گونیش]], [[person/mehmet-ali-nuroglu|محمد علی نور اوغلو]], [[person/ali-ersan-duru|علی ارسان ڈورو]], [[person/sezgin-erdemir|سیزگن اردمیر]] و [[person/sezin-akbasogullari|Sezin Akbaşoğulları]]. صلاح الدین ایوبی کے بارے میں ایک ترک-پاکستانی مشترکہ سیریز، مصر میں ان کے عروج سے لے کر یروشلم کی واپسی تک؛ صلیبی جنگوں کے ہیرو پر سب سے بڑی معاصر ٹیلی ویژن پروڈکشن۔ {cite:wikidata} {cite:imdb}
 
 ## سیاق اور استقبال
-یہ کام [[person/salah-al-din-yusuf-ibn-ayyub|صلاح الدین یوسف بن ایوب، الملک الناصر]]، [[polity/ayyubid-dynasty|ایوبی سلطنت]]، [[period/crusades-ayyubid-mamluk|صلیبی جنگیں، ایوبی اور مملوک]]، [[place/jerusalem|القدس]] اور [[place/cairo|قاہرہ]] کو پیش کرتا ہے۔
+یہ کام اس بات کا موضوع ہے [[person/salah-al-din-yusuf-ibn-ayyub|صلاح الدین یوسف ابن ایوب الملک الناصر]], [[polity/ayyubid-dynasty|ایوبی خاندان]], [[period/crusades-ayyubid-mamluk|صلیبی جنگیں، ایوبی، اور مملوک]], [[place/jerusalem|یروشلم]]، و [[place/cairo|قاہرہ]].

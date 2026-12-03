@@ -2,14 +2,15 @@
 id: event/umar-ibn-hubayra-survey
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/umar-ibn-hubayra-survey.md}
 ---
-## خلاصہ
-یزید بن عبدالملک نے [[person/umar-ibn-hubayra|عمر بن ہبیرہ]] کو لکھا کہ عرب کی سرزمین میں امیر المؤمنین کا کوئی خرصہ ⁦(اندازہ)⁩ نہیں، اور انہیں حکم دیا کہ وہ قطائع ⁦(جاگیروں)⁩ سے گزریں اور ان کی زائد زمین لے لیں۔ {cite:futuh-buldan-maarif-1407}
+## جائزہ
+یزید ابن عبد الملک نے لکھا کہ [[person/umar-ibn-hubayra|عمر بن حبیرہ]] اور کہ مومنین کے رہنما کو عرب زمین پر قبضہ کرنے کا حق نہیں، اور اس نے اسے زمینوں پر قبضہ کرنے اور ان کی اضافی زمین لینے کا حکم دیا۔ {cite:futuh-buldan-maarif-1407}
 
-## پیمائش
-عمر ایک جاگیر پر جاتے، اس کے بارے میں پوچھتے، پھر اسے ناپ لیتے۔ جب انہوں نے زمین کے مالک سے پوچھا کہ یہ اس کے پاس کہاں سے آئی، تو اس نے جواب دیا کہ یہ اسے نیک آباؤ اجداد سے ملی ہے اور اس کے بیٹے بھی اسے وراثت میں لیں گے۔ {cite:futuh-buldan-maarif-1407}
+## سروے
+عمر جائیداد کے پاس گیا، اس کے بارے میں پوچھا اور پھر اسے مٹا دیا۔ جب زمین دار نے پوچھا کہ اسے یہ حق کہاں سے ملا، تو اس نے جواب دیا کہ انہوں نے یہ حق حقیقی والدوں سے وراثت میں پایا ہے اور ان کے بچے اسے وراثت میں پائیں گے۔ {cite:futuh-buldan-maarif-1407}
 
-اس کے بعد لوگ اس پر چیخ اٹھے تو انہوں نے رک جانا مناسب سمجھا۔ {cite:futuh-buldan-maarif-1407}
+پھر لوگوں نے اس پر شکایت کی اور رک گئے۔ {cite:futuh-buldan-maarif-1407}
 
-ادارے کے ڈیٹا میں اس واقعے کا مقام [[place/basra|بصرہ]] بتایا گیا ہے، اور اس کے لیے کسی اضافی ماخذ کی ضرورت ہے۔
+ڈیٹا میں ایونٹ کی جگہ ہے [[place/basra|بصرہ]]، اور اس کے لیے ایک اضافی ماخذ درکار ہے۔

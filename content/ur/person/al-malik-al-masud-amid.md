@@ -2,8 +2,8 @@
 id: person/al-malik-al-masud-amid
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/al-malik-al-masud-amid.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/al-malik-al-masud-amid.md}
 ---
 ## جائزہ
 بادشاہ المسعود، جو ڈین کا سردار تھا، نے 630 میں اس کا محاصرہ کیا اور منگون کے ساتھ اس کے شہر کی تلاشی لی۔ جب اس نے اپنی شکست دیکھی، تو وہ رومال گلے میں ڈال کر چلا گیا—الکامل نے اسے معاف کر دیا اور شہر پر قبضہ کر لیا۔ {cite:shadharat-dhahab p. 135}

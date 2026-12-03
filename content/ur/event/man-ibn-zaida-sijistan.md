@@ -2,14 +2,14 @@
 id: event/man-ibn-zaida-sijistan
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/man-ibn-zaida-sijistan.md}
 ---
-
-## خلاصہ
-البلاذری روایت کرتے ہیں کہ منصور نے [[person/man-ibn-zaida|معن بن زائدہ]] کو سجستان کا حاکم مقرر کیا۔ معن نے [[person/rutbil|رتبیل]] کو لکھا کہ وہ وہ خراج ادا کرے جس پر اس نے حجاج کے ساتھ صلح کی تھی۔ {cite:futuh-buldan-maarif-1407}
+## جائزہ
+البلدری روایت کرتے ہیں کہ المنصور ایک آنکھ تھا۔ [[person/man-ibn-zaida|بن زادہ کی طرف سے]] سیستان پر۔ مان نے لکھا [[person/rutbil|روٹبل]] انہوں نے انہیں جزیہ ادا کرنے کا حکم دیا، جو انہوں نے زائرین کو ادا کرنے پر رضامندی ظاہر کی۔ {cite:futuh-buldan-maarif-1407}
 
 ## مہم
-رتبیل نے اونٹ، ترکی خیمے اور غلام بھیجے اور ان کی قیمت بڑھا کر ظاہر کی، تو معن ناراض ہوا اور رخج کی طرف روانہ ہوا، جس کے ہراول دستے پر [[person/yazid-ibn-mazyad|یزید بن مزید]] تھے۔ معن کو معلوم ہوا کہ رتبیل [[place/zabulistan|زابلستان]] کی طرف نکل گیا ہے، تو اس نے وہ علاقہ فتح کیا، بہت سے قیدی پکڑے اور تقریباً تیس ہزار افراد کو قید کیا۔ {cite:futuh-buldan-maarif-1407}
+انہوں نے اونٹ، ترک خیمے اور غلام بھیجے، جس سے ان کی قدر بڑھ گئی۔ معان غصے میں آ گیا اور رخ کی طرف مارچ کیا، [[person/yazid-ibn-mazyad|یزید بن میزید]] اپنے پیش رو کے محاذ پر۔ اس نے پایا کہ روٹبل باہر جاتا ہے [[place/zabulistan|زابولستان]]، اس نے اسے قبضے میں لے لیا، بہت سے قیدی پکڑے، اور تقریبا تیس ہزار کو گرفتار کیا۔ {cite:futuh-buldan-maarif-1407}
 
 ## ماوند
-رتبیل کے نائب [[person/mawand|ماوند]] نے امان مانگی اس شرط پر کہ وہ اسے امیر المومنین کے پاس لے جائے گا۔ معن نے امان دی اور اسے اپنے پانچ ہزار جنگجوؤں کے ساتھ بغداد بھیج دیا۔ منصور نے اس کی عزت کی اور اس کا وظیفہ مقرر کیا۔ {cite:futuh-buldan-maarif-1407}
+[[person/mawand|ماوند]]، رتبل کے نائب نے محفوظ گزرگاہ کی درخواست کی شرط یہ تھی کہ وہ اسے مومنین کے کمانڈر کے پاس لے جائے۔ معون نے اتفاق کیا اور اسے پانچ ہزار جنگجوؤں کے ساتھ بغداد بھیج دیا۔ المنصور نے ان کی عزت کی اور تنخواہ دی۔ {cite:futuh-buldan-maarif-1407}

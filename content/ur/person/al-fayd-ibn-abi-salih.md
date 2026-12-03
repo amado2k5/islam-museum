@@ -2,13 +2,14 @@
 id: person/al-fayd-ibn-abi-salih
 lang: ur
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/al-fayd-ibn-abi-salih.md}
 ---
 ## جائزہ
-فیض بن ابی صالح شیرویہ فارسی، ابو جعفر؛ ذہبی انہیں وزیرِ کبیر کہتے ہیں۔ وہ نصرانی تھے، پھر مسلمان ہوئے اور مہدی کی حکومت کے آخری دنوں میں اس کے وزیر بنے {cite:siyar-alam-nubala-ideas-house ص3053}۔
+الفیض ابن ابی صالح شراویح الفاریسی، ابو جعفر، کو الظہابی اعظم وزیر کہا جاتا ہے؛ وہ عیسائی ہونے کے بعد مسلمان ہوئے، اور مہدی نے اپنی حکومت کے آخری سالوں میں وزیر کے طور پر خدمات انجام دیں {cite:siyar-alam-nubala-ideas-house ص3053}.
 
-## وزارت اور اوصاف
-ذہبی لکھتے ہیں کہ وہ سخی اور فیاض تھے، ان کی سخاوت ضرب المثل تھی، اور ان میں غرور کی حد سے بڑھی ہوئی کیفیت تھی جس نے لوگوں کو وزیر ابو عبید اللہ کا غرور بھلا دیا {cite:siyar-alam-nubala-ideas-house ص3053}۔ صولی کہتے ہیں کہ وہ مہدی کی وفات تک وزیر رہے، پھر فیض نے وفات تک دیوانِ جیش سنبھالا {cite:siyar-alam-nubala-ideas-house ص3053}۔ ذہبی نے اس ترجمے کے مآخذ میں تاریخ طبری، جہشیاری کی الوزراء والکتاب اور وفیات الاعیان کا ذکر کیا ہے {cite:siyar-alam-nubala-ideas-house ص3053}۔
+## وزیر اور ان کی شخصیت
+الذاہبی کہتے ہیں کہ وہ فیاض اور کشادہ ذہن کے مالک تھے، اور ان کی سخاوت مثالی تھی، اور ان میں حد سے زیادہ غرور تھا کہ لوگ وزیر ابو عبیداللہ کے غرور کو بھلا دیتے تھے {cite:siyar-alam-nubala-ideas-house ص3053}. السالم کہتے ہیں کہ وہ المہدی کی وفات تک وزیر رہے، جس کے بعد الفید نے اپنی موت تک فوجی عہدہ سنبھالا {cite:siyar-alam-nubala-ideas-house ص3053}. الذاہبی کی جانب سے تعارف کے لیے شامل کیے گئے ذرائع میں الطبری کی تاریخ، وزیروں اور کاتبوں کی وجشیاریوں کی کتابیں، اور وفا العین شامل ہیں۔ {cite:siyar-alam-nubala-ideas-house ص3053}.
 
 ## وفات
-صولی کے حوالے سے ذہبی کے مطابق ان کی وفات 173ھ میں ہوئی {cite:siyar-alam-nubala-ideas-house ص3053}۔
+الظہابی کے مطابق وہ سال 173 ہجری میں وفات پا گئے۔ {cite:siyar-alam-nubala-ideas-house ص3053}.

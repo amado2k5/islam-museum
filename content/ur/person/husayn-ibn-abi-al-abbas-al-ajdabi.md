@@ -2,8 +2,9 @@
 id: person/husayn-ibn-abi-al-abbas-al-ajdabi
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/husayn-ibn-abi-al-abbas-al-ajdabi.md}
 ---
 
 ## خلاصہ
-حسین بن ابی العباس عبد اللہ بن عبد الرحمن الاجدابی، کنیت ابو عبد اللہ۔ قیروان کے مالکی فقیہ، قاری اور محدث تھے، ان کی اصل لیبیا کے شہر اجدابیہ سے تھی۔ انہوں نے مدرسۂ قیروان کے نامور علما سے علم حاصل کیا۔ وفات چار سو بتیس ہجری یعنی ایک ہزار چالیس عیسوی میں ہوئی۔ {cite:mawsuat-a3lam-ulama-adaba p.289-291}
+حسین ابن ابی العباس، عبداللہ ابن عبدالرحمن العجدبی، ابو عبداللہ۔ قیروان کے مالکی فقہ، قرآنی قاری اور حدیث کے عالم، جو اصل میں لیبیا کے اجدبیہ سے تعلق رکھتے تھے۔ انہوں نے قیروان مکتب کے معروف علماء کے تحت تعلیم حاصل کی۔ وہ 432 ہجری ⁦(1040 عیسوی)⁩ میں وفات پا گئے۔ {cite:mawsuat-a3lam-ulama-adaba p.289-291}

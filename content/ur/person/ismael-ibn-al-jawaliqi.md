@@ -2,8 +2,8 @@
 id: person/ismael-ibn-al-jawaliqi
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/ismael-ibn-al-jawaliqi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/ismael-ibn-al-jawaliqi.md}
 ---
 ## جائزہ
 اسماعیل ابن الجوالی، ایک ادبی شخصیت اور ایک ادبی شخص ابو القاسم ابن ابی منصور الحنبلی کے بیٹے تھے؛ 512 ہجری میں شعبان میں پیدا ہوئے، ابو الحسین کی باتیں سنتے، قرآن اور ادب کا مطالعہ اپنے والد کی نگرانی میں کیا، زبان، عربی اور ادب میں ماہر تھے اور خلافت کے محل میں اپنے والد کے جانشین بنے۔ {cite:shadharat-dhahab p. 729-730}

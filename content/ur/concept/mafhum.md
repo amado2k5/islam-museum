@@ -2,9 +2,9 @@
 id: concept/mafhum
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
 status: draft
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/mafhum.md}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/mafhum.md}
 ---
 ## خلاصہ
 قانونی نظریہ میں، ضمنی معنی ⁦(مافوم)⁩ وہ ہے جس کی طرف فارمولا اشارہ کرتا ہے بغیر اس جگہ کے جہاں کہا گیا ہے: کسی غیر ذکر شدہ چیز کے لیے فیصلہ، یا اس کی حالت۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14843}

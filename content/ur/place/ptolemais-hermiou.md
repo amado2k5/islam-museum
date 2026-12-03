@@ -2,10 +2,11 @@
 id: place/ptolemais-hermiou
 lang: ur
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/place/ptolemais-hermiou.md}
 ---
-## خلاصہ
-بطلمیس ہرمیو وہ شہر تھا جسے بطلیموس اول سوتر نے بالائی مصر کے دارالحکومت کے طور پر قائم کیا، اور پلیئیڈس کے مطابق اسے پسوئی کے نام سے بھی جانا جاتا ہے۔ {cite:pleiades 756635}
+## جائزہ
+بطلیموس ہرمیو ایک شہر تھا جسے بطلیموس اول سوٹر نے بالائی مصر کے دارالحکومت کے طور پر قائم کیا تھا، جسے پلیئڈیز کتاب کے مطابق باسوئی بھی کہا جاتا ہے۔ {cite:pleiades 756635}
 
 ## پلیئیڈس اشاریے میں
-قدیم دنیا کے مقامات کا کھلا اشاریہ پلیئیڈس اس مقام کو «Ptolemais Hermiou/Psoi» کے عنوان، پلیئیڈس نمبر 756635، سے درج کرتا ہے، اسے بستی قرار دیتا ہے، اور 330 قبل مسیح سے 2100 عیسوی تک کی مدت بیان کرتا ہے۔ درج شدہ ناموں میں «Ptolemais Hermiou»، «Psoi» اور «El-Mansha» شامل ہیں۔ وہ اسے ایسا شہر بتاتا ہے جسے بطلیموس اول سوتر نے بالائی مصر کے دارالحکومت کے طور پر قائم کیا۔ {cite:pleiades 756635}
+کتاب پلیئڈیز، جو قدیم مقامات کا کھلا ریکارڈ ہے، اس جگہ کو 'بطلیموس ہرمیو/پسوی' ⁦(پلیئڈز نمبر 756635)⁩ کے عنوان سے درج کرتی ہے، جسے ایک بستی کے طور پر درجہ بند کیا گیا ہے، جس کا دور 330 قبل مسیح سے 2100 عیسوی تک ہے۔ بطلیموس ہرمیو کے ریکارڈ کردہ ناموں میں 'پسوی' اور 'فاؤنڈیشن' شامل ہیں۔ اس جگہ کو ایک شہر کے طور پر بیان کیا گیا ہے جسے بطلیموس اول سوٹر نے اوپری مصر کا دارالحکومت کے طور پر قائم کیا تھا۔ {cite:pleiades 756635}

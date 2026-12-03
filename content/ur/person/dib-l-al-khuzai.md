@@ -2,16 +2,17 @@
 id: person/dib-l-al-khuzai
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/dib-l-al-khuzai.md}
 ---
 
-## خلاصہ
-دعبل خزاعی ایک شاعر تھے، جنہیں سیوطی شیعہ بتاتے ہیں، اور وہ بنی عباس کے خلفاء کی ہجو کے لیے مشہور ہیں۔ {cite:tarikh-khulafa-minhaj-1434 p.521-522}
+## جائزہ
+دبیل الخزائی، ایک شاعر جنہیں السیوطی نے شیعہ قرار دیا، عباسی خلیفوں پر طنز کے لیے جانے جاتے ہیں۔ {cite:tarikh-khulafa-minhaj-1434 p.521-522}
 
-## معتصم کی ہجو
-انہوں نے [[person/al-mutasim-abi-ishaq|معتصم]] کی ہجو اپنے مشہور قصیدے میں کی، جس کا مطلع بنی عباس کے بادشاہوں کی گنتی سے شروع ہوتا ہے، اور اس میں معتصم کو اصحاب کہف کے کتے سے تشبیہ دی۔ انہوں نے وصیف اور اشناس کی بھی ہجو کی۔ {cite:tarikh-khulafa-minhaj-1434 p.521-522}
+## المعتصم کا مذاق
+وہ مذاق اڑا رہا تھا [[person/al-mutasim-abi-ishaq|المعتصم]] اپنی مشہور نظم میں، جو جملے "عباسی بادشاہ کتابوں میں سات ہیں" سے شروع ہوتی ہے، اس نے اسے غار کے لوگوں کے کتے سے تشبیہ دی۔ اس نے واصف اور اشنا کا بھی مذاق اڑایا۔ {cite:tarikh-khulafa-minhaj-1434 p.521-522}
 
-جب معتصم کو ان کی خبر ہوئی تو دعبل خوفزدہ ہو کر بھاگ گئے، مصر پہنچے، اور پھر مغرب کی طرف نکل گئے۔ {cite:tarikh-khulafa-minhaj-1434 p.521-522}
+جب المعتصم کو اس کا علم ہوا تو دبیل خوفزدہ ہو گیا اور مصر پہنچنے تک فرار ہو گیا، پھر مراکش چلا گیا۔ {cite:tarikh-khulafa-minhaj-1434 p.521-522}
 
-## برامکہ کا مرثیہ
-مسعودی نے ان کے کچھ اشعار نقل کیے ہیں جن میں انہوں نے برامکہ کا مرثیہ کہا، ان میں سے ایک مصرع یہ ہے کہ کیا تم نے آلِ برمک پر زمانے کی گردش نہیں دیکھی۔ {cite:muruj-al-dhahab p.369}
+## بارماکڈ خاندان کے لیے مرثیہ
+المسعودی نے برمکیوں کے سوگ منانے والی آیات کا حوالہ دیا، جن میں شامل ہیں: "کیا تم نے برمکائی خاندان کے خلاف وقت کی تبدیلی نہیں دیکھی؟" {cite:muruj-al-dhahab p.369}

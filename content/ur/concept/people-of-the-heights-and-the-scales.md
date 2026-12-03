@@ -2,16 +2,17 @@
 id: concept/people-of-the-heights-and-the-scales
 lang: ur
 source_lang: ar
-translators: ["Claude (Haiku 5.5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/people-of-the-heights-and-the-scales.md}
 ---
 ## خلاصہ
-شعراوی سورۃ الاعراف میں مذکور میزان کے حساب کو پیش کرتے ہیں۔ جن کے پلڑے بھاری ہوں وہ کامیاب ہیں، اور جن کے پلڑے ہلکے ہوں انہوں نے اپنا آپ کھو دیا {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1233}۔
+الشعراوی حساب کتاب کو ترازو کے ذریعے پیش کرتا ہے جیسا کہ رسم و رواج میں ہوتا ہے۔ جس کے پاس بھاری اور پھلکی ترازو ہو، اور جس کے ترازو ہلکے ہوں، وہ خود کو کھو چکا ہے {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1233}.
 
-## اعراف والے
-ان کے نزدیک اعراف والے وہ ہیں جن کی نیکیاں اور برائیاں برابر ہوں۔ قرآن یہ صراحت سے نہیں کہتا، مگر اللہ کی مغفرت اس کے غضب سے پہلے ہے، اس لیے وہ ان کے لیے مغفرت کی خبر دیتے ہیں {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1233}۔
+## ہائی لینڈ ویلیز
+وہ یقین رکھتے ہیں کہ پہاڑی علاقوں کے لوگ وہ ہیں جن کے اچھے اور برے کام برابر ہیں۔ قرآن اس بات کو واضح طور پر نہیں کہتا، لیکن اللہ کی معافی اس کے غضب سے پہلے آتی ہے، اس لیے وہ انہیں معافی دیتا ہے {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1233}.
 
-## ریکارڈ کے ذریعے حساب
-ان کے نزدیک اللہ کا حساب صرف علم سے نہیں بلکہ واضح ریکارڈ سے ہے، اور ہر شخص اپنا نامہ اعمال خود پڑھے گا، وہ سورۃ الاسراء کی آیت کا حوالہ دیتے ہیں {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1232} {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1233}۔
+## ریکارڈ کے لحاظ سے اکاؤنٹنگ
+وہ یقین رکھتے ہیں کہ خدا کا حساب صرف علم نہیں بلکہ ایک واضح ریکارڈ بھی ہے، اور ہر کوئی اپنی کتاب پڑھتا ہے، جس میں اسرائیل کی آیت کا حوالہ دیا جاتا ہے {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1232} {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1233}.
 
-## ابھی تک جانچ نہیں ہوئی
-اعراف والوں کی یہ تفسیر شعراوی کی قراءت ہے اور تفسیری کتابوں سے نہیں جانچی گئی۔ علمی رائے اور غیر سنی رائے کا موازنہ نہیں ہوا۔
+## جو ابھی تک جائزہ نہیں لیا گیا
+ہائی لینڈ کے لوگوں کی یہ تشریح شعاری تشریح ہے اور اس کا موازنہ تفسیری کتابوں سے نہیں کیا گیا۔ علمی رائے اور کسی غیر سنی نقطہ نظر کی تصدیق نہیں ہوئی۔

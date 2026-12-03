@@ -2,17 +2,18 @@
 id: event/almoravid-takes-seville-484
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/almoravid-takes-seville-484.md}
 ---
-## خلاصہ
-سنہ 484ھ میں مرابطون [[place/seville|اشبیلیہ]] میں داخل ہوئے۔ [[person/al-mutamid-ibn-abbad|المعتمد بن عباد]] ان سے ملنے قصر کے صحن ⁦(رحبۃ القصر)⁩ کی طرف نکلے، اور بار بار ان پر حملے کیے یہاں تک کہ انہیں دریا تک لے گئے۔ پھر انہیں یقین ہو گیا کہ ان کی حکومت ختم ہو گئی ہے۔ {cite:nafh-tib-maqqari p.216-218}
+## جائزہ
+484 ہجری میں، المرابطین نے داخل ہو گئے [[place/seville|سیویل]]. [[person/al-mutamid-ibn-abbad|المعتمید بن عباد]] وہ محل کے صحن میں ان سے ملنے گیا اور بار بار حملہ کیا، یہاں تک کہ انہیں دریا میں نکال دیا گیا۔ پھر تصدیق ہوئی کہ اس کی حکومت ختم ہو چکی ہے۔ {cite:nafh-tib-maqqari p.216-218}
 
-## انجام
-مقری روایت کرتے ہیں کہ وہ محل سے اتر کر قید ہو گئے، باندھے گئے اور مغرب کے اغمات لے جائے گئے۔ اس طرح اشبیلیہ میں بنی عباد کی حکومت ختم ہوئی، جو معتضد عباد بن اسماعیل کے زمانے سے تقریباً ساٹھ سال قائم رہی۔ {cite:nafh-tib-maqqari p.216-218}
+## اختتام
+المقری روایت کرتے ہیں کہ انہیں محل سے قید میں لے جایا گیا۔ انہیں قید کر کے مغرب کے شہر آغمت لے جایا گیا۔ یوں، سیویل میں بنی عباد کی حکمرانی تقریبا ساٹھ سال کے بعد، جارح عباد ابن اسماعیل کے زمانے سے ختم ہو گئی۔ {cite:nafh-tib-maqqari p.216-218}
 
-مقری معتمد کو ملوک الطوائف میں شعر، تہذیب اور حکومت میں سب سے مشہور بتاتے ہیں۔ {cite:nafh-tib-maqqari p.216-218}
+المقری جارح کو فرقے کا شاعری، ثقافت اور حکمرانی میں سب سے مشہور بادشاہ قرار دیتے ہیں۔ {cite:nafh-tib-maqqari p.216-218}
 
-بیانات اس واقعے میں [[person/yusuf-ibn-tashfin|یوسف بن تاشفین]] کو مرابطین کا امیر کہتے ہیں۔
+ڈیٹا کے نام [[person/yusuf-ibn-tashfin|یوسف بن تاشفین]] اس واقعے میں المرابطین کے کمانڈر کے طور پر۔
 
-## ملاحظہ
-تاریخ اخذ شدہ ہے اور ایک ہی ماخذ سے ہے۔ مزید ماخذ درکار ہے۔
+## نوٹ
+تاریخ ماخوذ ہے اور ایک ہی ماخذ پر منحصر ہے۔ اس کے لیے ایک اضافی ماخذ کی ضرورت ہے۔

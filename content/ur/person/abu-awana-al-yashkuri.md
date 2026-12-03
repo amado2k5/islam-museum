@@ -2,8 +2,8 @@
 id: person/abu-awana-al-yashkuri
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/abu-awana-al-yashkuri.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/abu-awana-al-yashkuri.md}
 ---
 ## جائزہ
 ابو عوانہ — بصرہ کے عین اور روایتی امام اور حافظ، الوضاح بن عبداللہ الیشقوری؛ یہ روایت سفیان الثوری، شبہ، قیس بن الربیع، الربیع الزہرانی، محمد بن عبید بن حسب، مسداد، لووین، سعید بن ابی عروبہ، حمام اور کئی دیگر سے روایت کی گئی ہے۔ {cite:siyar-alam-nubala-ideas-house p.4119}

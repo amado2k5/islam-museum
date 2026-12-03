@@ -2,13 +2,15 @@
 id: group/banu-nasr
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/group/banu-nasr.md}
 ---
+
 ## خلاصہ
-یہ حجاز میں [[group/hawazin|ہوازن]] کا ایک بڑا بطن ہے، جس میں سے نوجوان قائد [[person/malik-ibn-awf|مالک بن عوف النصری]] ابھرے، جنہوں نے [[event/battle-of-hunayn|غزوۂ حنین]] میں ہوازن اور ثقیف کے لشکروں کی مجموعی قیادت سنبھالی {cite:ibn-hisham-saqqa 4/80}۔
+ایک نمایاں قبیلہ [[group/hawazin|حوازین]] حجاز میں قبائل؛ جہاں سے نوجوان رہنما پروان چڑھا [[person/malik-ibn-awf|ملک بن عوف النصری]]، جنہوں نے حوازین اور ثاقف کی فوج کی قیادت کی۔ [[event/battle-of-hunayn|حنین کی مہم]] {cite:ibn-hisham-saqqa 4/80}.
 
-## حنین میں
-پورا بنو نصر مالک بن عوف کے ساتھ جمع ہوا، اور انہوں نے اپنے مال اور بال بچوں کی خاطر سخت جنگ کی، جنہیں وہ ساتھ لائے تھے {cite:ibn-hisham-saqqa 4/80-81}۔ شکست کے بعد مالک بن عوف مسلمان ہوئے، اور ان کا اسلام اچھا رہا، اور نبی نے انہیں اپنی قوم پر مقرر کیا {cite:ibn-hisham-saqqa 4/137}۔
+## نوستالجیا میں
+ہر فتح کا سامنا ملک بن عوف سے ہوا، جو دولت اور ان خاندانوں کے لیے شدید لڑائی کرتا تھا جن کی قیادت وہ ان کے ساتھ کرتا تھا {cite:ibn-hisham-saqqa 4/80-81}. شکست کے بعد، مالک ابن عوف مسلمان ہو گئے، اپنی اسلام کو صالح قرار دیا، اور نبی نے انہیں اپنی قوم میں شامل کیا {cite:ibn-hisham-saqqa 4/137}.
 
-## چھوٹے قارئین کے لیے
-ہوازن قبیلے کی ایک شاخ جس کے سردار مالک بن عوف نے حنین کی جنگ میں لڑنے والوں کی قیادت کی، پھر وہ مسلمان ہو گئے اور مسلمانوں کے قائدین میں شامل ہوئے۔
+## نوجوان زائرین کے لیے
+حواذین قبیلے کی ایک شاخ؛ ان کے رہنما ملک ابن عوف نے لڑائی حنین میں جنگجوؤں کی قیادت کی، پھر مسلمان بن گئے اور مسلم رہنماؤں میں شامل ہوئے۔

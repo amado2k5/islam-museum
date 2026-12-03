@@ -2,12 +2,12 @@
 id: person/hazim-al-hanafi
 lang: ur
 source_lang: ar
-translators: ["Claude Code, claude-fable-5-2, translation"]
-status: { review: draft }
-provenance: { generated_by: "Claude Code", model: claude-fable-5-2, run: microsd-books-b56, source: "حلية الأولياء ⁦(دار الكتب العلمية 1988)⁩ 10/140" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/hazim-al-hanafi.md}
 ---
 ## خلاصہ
-حازم حنفی ذکر کے وقت بے قابو ہو جاتے تھے، اور ان کا سر زخموں کی وجہ سے پٹی میں بندھا رہتا تھا۔ [[person/abu-nuaym-al-asbahani-ahmad|ابو نعیم]] نے «[[work/hilyat-al-awliya|حلیۃ الاولیاء]]» کی دسویں جلد میں صفحہ 140 پر ان کا ترجمہ لکھا ہے؛ چھپا ہوا نمبر 494 ہے، تسلسل میں 495۔ {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/140}
+حازم الحنفی اس یاد سے مغلوب ہو گئے اور اپنے زخموں سے سر باندھ لیا۔ [[person/abu-nuaym-al-asbahani-ahmad|ابو ہاں]] وہ اسے والیم دس میں نوٹس دیتا ہے [[work/hilyat-al-awliya|العولیہ حلیات]]، پرنٹ نمبر 494، سیریل نمبر 495، صفحہ 140 پر۔ {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/140}
 
-## خالد بن سفر کا مشاہدہ
-خالد بن سفر نقل کرتے ہیں کہ حازم حنفی جب دیوار کے پہلو میں بیٹھ کر اللہ کا ذکر کرتے تو اپنا سر دیوار سے ٹکراتے یہاں تک کہ خون بہہ پڑتا۔ انہوں نے ان کا سر کپڑے سے بندھا ہوا دیکھا، اور انہیں سلیم قاری کے پاس بھی دیکھا۔ ایک شخص سلیم کے پاس قرآت سنانے آیا تو سلیم نے کہا: اٹھو، چلیں، کیونکہ حازم دیوار کے پہلو میں قرآن نہیں سنتے، اس لیے سر دیوار پر مارتے ہیں۔ روایت اس عمل کی مزید وضاحت نہیں کرتی۔ {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/140}
+## خالد بن الصفار نے کیا دیکھا
+خالد بن الصفر روایت کرتے ہیں کہ جب حازم الحنفی نے دیوار کے پاس اللہ کو یاد کیا تو اس نے اپنا سر دیوار سے ٹکرا کر خون بہنے لگا۔ اس نے دیکھا کہ حازم کا سر کپڑے سے بندھا ہوا ہے اور اسے سلیم قاری کے ساتھ دیکھا۔ ایک شخص سلیم کے پاس آیا تاکہ اسے تلاوت کرے، اور سلیم نے کہا: اٹھو، چلو، کیونکہ حازم دیوار کے پاس ہے اور قرآن نہیں سنتا، اس لیے اس نے اپنا سر دیوار سے ٹکرا دیا۔ یہ روایت رسم کی مزید وضاحت نہیں کرتی۔ {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/140}

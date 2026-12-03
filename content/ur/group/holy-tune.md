@@ -2,14 +2,15 @@
 id: group/holy-tune
 lang: ur
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/group/holy-tune.md}
 ---
-## Summary
-Holy Tune is a Bangladeshi record label and production company for Islamic music — the label of Kalarab Shilpigosthi, the national Islamic cultural organisation for children and teenagers. The label was established in 2016, has been under contract with Kalarab since its inception, and is owned by the singer Muhammad Badruzzaman; all Kalarab songs are exclusively produced and distributed by Holy Tune. {cite:wikipedia-kalarab-shilpigosthi-en} Its YouTube channel (@holytunebdofficial) counted about 10.8 million subscribers by vidIQ's count read on 5 November 2026, a dated platform figure, ranking it among the largest Islamic music channels in Bangladesh. {cite:vidiq-holy-tune}
+## خلاصہ
+ہولی ٹیون بنگلہ دیش میں اسلامی موسیقی کی پروڈکشن اور تقسیم کی کمپنی ہے، جو کلاراراپ شلپیگشٹی سے منسلک برانڈ اور پروڈکشن کمپنی ہے، جو بچوں اور نوجوانوں کے لیے قومی اسلامی ثقافتی تنظیم ہے۔ یہ کمپنی 2016 میں قائم ہوئی، اپنے قیام سے ہی کلارا راپ کے ساتھ معاہدہ شدہ ہے، اور اس کی ملکیت گلوکار محمد بدر زمان کے پاس ہے؛ تمام کلارا راپ کے گانے خصوصی طور پر ہولی ٹیون کے ذریعے تیار اور تقسیم کیے جاتے ہیں۔ {cite:wikipedia-kalarab-shilpigosthi-en} اس کے یوٹیوب چینل (@holytunebdofficial) کے سبسکرائبرز کی تعداد تقریبا 10.8 ملین تک پہنچ گئی، جو 5 نومبر 2026 کو پڑھے گئے vidIQ میٹر کے مطابق، ایک تاریخی پلیٹ فارم نمبر ہے جو اسے بنگلہ دیش کے سب سے بڑے اسلامی موسیقی چینلز میں شامل کرتا ہے۔ {cite:vidiq-holy-tune}
 
-## Catalogue and reach
-vidIQ records 1,280 videos and about 3.06 billion total views for the channel, which was created on 14 January 2011 — before the label's formal establishment in 2016 — and whose most-viewed releases are Bengali Islamic songs (gojol) by Kalarab artists and by Jahidul Islam Shawon, Muhammad Badruzzaman, Sayed Ahmad and Qari Abu Rayhan, the most popular passing 111 million views. {cite:vidiq-holy-tune} The channel has received YouTube's Silver, Gold and Diamond Play Buttons, and in 2022 Holy Tune received a special honour from the Bangladesh Deeni Seba Foundation for its promotion of Islamic music. {cite:wikipedia-kalarab-shilpigosthi-en}
+## کیٹلاگ اور تقسیم
+vidIQ نے 1,280 کلپس اور تقریبا 3.06 ارب کل ویوز ریکارڈ کیے ہیں۔ یہ 14 جنوری 2011 کو قائم ہوئی تھی — کمپنی کے سرکاری قیام سے پہلے 2016 میں — اور اس کی سب سے مشہور ریلیزز بنگالی اسلامی گانے ⁦(غزل)⁩ ہیں جو فنکاروں کلاراراپ، جہاد اسلام شاون، محمد بدر الزمان، سید احمد، اور قاری ابو ریحان کے ہیں، جن کی سب سے زیادہ مقبولیت 111 ملین سے تجاوز کر گئی ہے۔ {cite:vidiq-holy-tune} چینل کو سلور، گولڈ اور ڈائمنڈ یوٹیوب بٹن ملے، اور 2022 میں ہولی ٹیون کو بنگلہ دیش دینی سیپا فاؤنڈیشن کی جانب سے اسلامی موسیقی کے فروغ میں کردار کے لیے خصوصی اعزاز ملا۔ {cite:wikipedia-kalarab-shilpigosthi-en}
 
-## References
-- "Kalarab Shilpigosthi", English Wikipedia, as read on 5 November 2026. {cite:wikipedia-kalarab-shilpigosthi-en}
-- Holy Tune, vidIQ channel statistics (@holytunebdofficial), page updated 5 November 2026, as read on 5 November 2026. {cite:vidiq-holy-tune}
+## حوالہ جات
+- "کلاراراپ چیلبیگوشٹی،" انگریزی ویکیپیڈیا، جیسا کہ 5 نومبر 2026 کو پڑھا گیا۔ {cite:wikipedia-kalarab-shilpigosthi-en}
+- ہولی ٹیون، vidIQ چینل (@holytunebdofficial اسٹیٹسٹکس، صفحہ 5 نومبر 2026 کو اپ ڈیٹ کیا گیا اور 5 نومبر 2026 کو پڑھا گیا۔ {cite:vidiq-holy-tune}

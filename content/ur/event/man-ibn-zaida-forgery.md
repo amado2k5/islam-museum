@@ -2,16 +2,16 @@
 id: event/man-ibn-zaida-forgery
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/man-ibn-zaida-forgery.md}
 ---
-
-## خلاصہ
-البلاذری روایت کرتے ہیں کہ [[person/man-ibn-zaida|معن بن زائدہ]] نے [[person/umar-ibn-al-khattab|عمر]] کے زمانے میں خلافت کی مہر کی نقل بنا کر اس سے کوفہ کے خراج کا کچھ مال حاصل کیا۔ {cite:futuh-buldan-maarif-1407}
+## جائزہ
+البلدوری بیان کرتے ہیں کہ [[person/man-ibn-zaida|بن زادہ کی طرف سے]] خلیفہ کے مہر کی تحریر دور میں [[person/umar-ibn-al-khattab|عمر]]، یوں کوفہ کے زمین کے ٹیکس سے پیسہ کماتے تھے۔ {cite:futuh-buldan-maarif-1407}
 
 ## قید اور فرار
-عمر نے [[person/al-mughira-ibn-shuba|مغیرہ بن شعبہ]] کو لکھا کہ اس پر حکم نافذ کیا جائے، تو معن کو قید کر دیا گیا۔ اس نے نکلنے کی تدبیر کی، اپنے گھر والوں کو اپنی اونٹنی اور لونڈی بھیج دی، اور رات کو نکل کر عمر کے پاس پہنچا جب وہ صبح کی نماز کے لیے تہجد گزاروں کو جگا رہے تھے۔ معن نے کہا کہ وہ توبہ کرتے ہوئے ان کے پاس آیا ہے۔ {cite:futuh-buldan-maarif-1407}
+عمر نے لکھا کہ [[person/al-mughira-ibn-shuba|المقیرہ ابن الشعبہ]] اپنے حکم پر عمل کرنے کے لیے، اور اس نے معان کو قید کر دیا۔ اس نے جانے کا ارادہ کیا: اس نے اپنے خاندان کو بھیجا کہ وہ اپنا اونٹ اور خادم لے آئیں، اور رات کو روانہ ہوا یہاں تک کہ عمر پہنچا، جو رات کو نماز کے لیے دعا کرنے والوں کو جگاتا تھا۔ اس نے کہا کہ وہ اس کے پاس پچھتاوے کے ساتھ آیا۔ {cite:futuh-buldan-maarif-1407}
 
-## عمر کا فیصلہ
-عمر نے لوگوں سے مشورہ کیا، کسی نے کہا اس کا ہاتھ کاٹ دو، کسی نے کہا اسے سولی دے دو۔ [[person/ali-ibn-abi-talib|علی]] نے کہا کہ جو شخص جھوٹ بولے اس کی سزا اس کی بشرے ⁦(چہرے)⁩ میں ہے، یعنی اسے رسوا کیا جائے۔ عمر نے اسے مارا اور قید میں رکھا، پھر کچھ دیر بعد اس کے بارے میں سوچا، اس کے ساتھ مال تقسیم کیا اور اسے آزاد کر دیا۔ {cite:futuh-buldan-maarif-1407}
+## عمر نے کیا فیصلہ کیا
+عمر نے لوگوں سے مشورہ کیا۔ ایک نے کہا: اس کا ہاتھ کاٹ دو؛ دوسرے نے کہا: اسے صلیب پر چڑھا دو۔ [[person/ali-ibn-abi-talib|علی]] اس نے کہا کہ جو شخص جھوٹ بولتا ہے اسے اپنی خوشی میں سزا ملتی ہے۔ عمر نے اسے مارا پیٹا اور قید کر دیا، پھر کچھ عرصے بعد اس نے دوبارہ غور کیا، پیسے اس کے ساتھ بانٹے اور رہا ہو گیا۔ {cite:futuh-buldan-maarif-1407}
 
-واقعے کی معلومات میں مقام: [[place/kufa|کوفہ]]۔
+ایونٹ ڈیٹا میں جگہ ہے [[place/kufa|کوفہ]].

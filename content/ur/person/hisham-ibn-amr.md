@@ -2,12 +2,13 @@
 id: person/hisham-ibn-amr
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/hisham-ibn-amr.md}
 ---
 ## خلاصہ
-ہشام بن عمرو عامری قرشی، مکہ کے ایک معزز شخص جو مروّت اور صلۂ رحمی کے لیے مشہور تھے۔ وہ رات کو شعبِ ابو طالب آتے، ان کے ساتھ ایک اونٹ ہوتا جس پر کھانا اور کپڑا لدا ہوتا، اور جب شعب کے دہانے پر پہنچتے تو اس کی مہار چھوڑ کر اسے مارتے، اونٹ شعب میں داخل ہو جاتا، اور بنو ہاشم اور بنو مطلب اسے لے لیتے۔ {cite:mubarakpuri-raheeq}
+ہشام بن عمرو عمری قریشی، مکہ کے معزز شخص تھے اور اپنی مہربانی اور خاندانی تعلقات قائم رکھنے کے لیے مشہور تھے۔ رات کو وہ ابو طالب کے لوگوں کے پاس کھانا اور کپڑوں سے بھرا گٹھا لے کر آتے، اور جب وہ وادی کے دہانے تک پہنچتے تو اس کی لگام چھوڑ کر اسے مارتے؛ اونٹ وادی میں داخل ہوتا، اور بنی ہاشم اور بنو مٹلب اسے لے جاتے۔ {cite:mubarakpuri-raheeq}
 
-وہ بائیکاٹ کے عہد نامے کو توڑنے کی پہلی تحریک کے محرک تھے۔ انہوں نے [[person/zuhayr-ibn-abi-umayya|زہیر بن ابی امیہ]] کے پاس جا کر انہیں ان کے ننہیال کی یاد دلائی، پھر [[person/mutim-ibn-adi|مطعم بن عدی]]، پھر [[person/abu-al-bakhtari-ibn-hisham|ابو البختری بن ہشام]]، پھر [[person/zamaa-ibn-al-aswad|زمعہ بن اسود]] کے پاس گئے، یہاں تک کہ وہ حجون میں جمع ہوئے اور عہد نامہ پھاڑنے اور معاہدہ توڑنے پر باہم پختہ ہوئے۔ {cite:mubarakpuri-raheeq}
+اس تحریک کی پہلی تحریک جس نے بائیکاٹ کے دور کو توڑا۔ وہ [[person/zuhayr-ibn-abi-umayya|زہیر بن ابی امیہ]] وہ ان کے پاس گیا اور انہیں ماں کی طرف سے رشتہ داروں کی یاد دہانی کرائی، پھر [[person/mutim-ibn-adi|معتایم بن عدی]]، تو [[person/abu-al-bakhtari-ibn-hisham|ابو البختاری ابن ہشام]]، تو [[person/zamaa-ibn-al-aswad|زماع بن اسود]] وہ ہاگون میں بھی ملے اور معاہدے کو توڑنے اور معاہدہ توڑنے کا فیصلہ کیا۔ {cite:mubarakpuri-raheeq}
 
-## بائیکاٹ کا عہد نامہ توڑنے کے بارے میں ⁦(الرحیق المختوم، صفحہ 110)⁩
-وہ رات کو چھپ کر شعب میں بنو ہاشم کو کھانا پہنچاتے تھے، اور وہی وہ شخص تھے جنہوں نے عہد نامہ توڑنے کی کوشش شروع کی، اور [[person/zuhayr-ibn-abi-umayya|زہیر بن ابی امیہ]] کے پاس گئے ⁦([[event/nullification-of-boycott-covenant|عہد نامہ توڑنا]])⁩ {cite:mubarakpuri-raheeq p.110}۔
+## بائیکاٹ معاہدے کی خلاف ورزی پر ⁦(دی سیلڈ پرزنر، صفحہ 110)⁩
+وہ رات کو وادیوں میں خفیہ طور پر بنو ہاشم کو کھانا پہنچاتا تھا، اور وہی تھا جس نے عہد توڑنے کی کوشش شروع کی، اور [[person/zuhayr-ibn-abi-umayya|زہیر بن ابی امیہ]] میں گیا تھا ⁦([[event/nullification-of-boycott-covenant|عہد توڑنا]])⁩ {cite:mubarakpuri-raheeq p.110}۔

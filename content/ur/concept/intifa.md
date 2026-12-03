@@ -2,20 +2,51 @@
 id: concept/intifa
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/intifa.md}
 ---
 ## تعریف
-انتفاع لغت میں نفع پانے کو کہتے ہیں۔ اس سے مراد ذاتی حقِ انتفاع بھی ہے جو کسی دوسرے کو منتقل نہیں ہوتا، اور ملکِ منفعت بھی جو قابلِ تصرف اور قابلِ انتقال ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3437}
+استحصال لسانی طور پر فائدہ ہے، جو فائدے تک رسائی ہے۔ اسے 'حق استعمال کا حق' کہا جا سکتا ہے، جو ذاتی غیر قابل منتقلی حق کی طرف اشارہ کرتا ہے، یا 'حق استعمال' یا 'فائدے کی ملکیت'، جو اس حق تصرف کی طرف اشارہ کرتا ہے جو اس کے حامل کی طرف سے دوسروں کو منتقل کیا جاتا ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3437}
 
-## حکم
-- واجب: حفظِ جان کے لیے مباح چیز کھانا، اگرچہ عین حرام ہو۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3439}
-- حرام: شرعاً حرام چیز سے انتفاع، یا مباح چیز سے دوسرے کے حق کو نقصان پہنچانا۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3439}
-- جائز: مباح اشیاء اور عقد یا اجازت سے ملک کا انتفاع۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3439}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3440}
+## یوزفرکٹ اور یوسفرکٹ کے درمیان فرق
+- یوسفرکٹ کے حقوق کی وجہ عمومی ہے، جو معاہدوں، اصل اجازت، اور اجازت کے ذریعے طے کی جاتی ہے۔ جہاں تک یوسفرکٹ کا تعلق ہے، ملکیت صرف مخصوص وجوہات جیسے کرایہ، قرض دینا، وصیت، اور اوقاف کے ذریعے دی جاتی ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3438}
+- خالص فائدہ اٹھانے کا حق کمزور ہے، جبکہ فائدے کی ملکیت مالک کی طرف سے اسی طرح استعمال کی جاتی ہے جیسے مالک کرتا ہے، اس لیے اسے کرایہ پر دیا جاتا ہے اور توہین کی جاتی ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3438}
+- محض استعمال کی مثالوں میں اسکولوں اور رباط میں رہائش شامل ہیں، اور فائدہ مند جائیداد کی مثالوں میں کرایہ دار، ادھار، وصیت اور وقف شدہ جائیداد شامل ہیں۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3438}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3439}
+- ایزمنٹ کا حق ملکیت والی جائیداد کا ہوتا ہے اور اس کی منتقلی کے بعد منتقل ہو جاتا ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3438}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3439}
 
-## اسباب
-اباحت، اضطرار، اور عقد ⁦(اجارہ، عاریت، وصیتِ منفعت، وقف)⁩۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3440}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3441}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3443}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3444}
+## واجب کی حکمت
+- فرض: تباہی کے خوف سے جائز کھانا کھانا، چاہے نظر بد ممنوع ہو، اکثریت کے مطابق۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3439}
+- محرم: کسی مذہبی طور پر ممنوع چیز سے فائدہ اٹھانا، جیسے مردہ جانور یا خون، جب تک کہ ضروری نہ ہو، یا جائز چیز کے ساتھ اگر وہ فائدے کی وضاحت کے لیے ہو، جیسے محرم کے لیے شکار کا گوشت، یا اگر اس میں کسی اور کی جائیداد پر تجاوز شامل ہو۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3439}
+- جائز: اجازت شدہ جائیداد جیسے کھانا جب تک پیٹ بھر نہ جائے، اور مشترکہ فوائد جیسے سڑکیں اور ہوا، اور مالک کی اجازت یا معاہدے کے تحت ملکیت ہو۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3439}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3440}
 
-## احکام خاصہ
-- رد: عاریت میں مالک کے طلب کرنے پر واپسی واجب ہے؛ اجارہ کی مدت ختم ہونے پر مستأجر کو واپس کرنا لازم نہیں۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3450}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3451}
-- ضمان: مباح انتفاع ضمان نہیں لاتا؛ غصب یا امانت سے انتفاع ضمان لاتا ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3449}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3450}
-- توریث: جمہور اجارہ اور وصیت میں انتفاع کی وراثت کے قائل ہیں، عاریت میں نہیں۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3447}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3448}
+## فائدے کی وجوہات
+- اجازت: اصل شکل جیسے عوامی دریا اور غیر ملکیتی سڑکیں، اور قانونی شکلیں جن کے پاس مخصوص متن اور نجی مالک کی اجازت ہو۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3440}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3441}
+- ضرورت: اپنے آپ کے لیے تباہی سے خوفزدہ ہو، بشرطیکہ شخص محفوظ اور کھڑا ہو، اور اسے روکنے کا کوئی اور طریقہ نہ ہو، اور یہ ضرورت سے زیادہ نہ ہو۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3441}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3442}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3443}
+  - ضرورت کی صورت میں محرم سے فائدہ لینا اکثریتی رائے کے مطابق واجب ہے اور شافعیوں کے مطابق جائز ہے، جو کہ زیادہ درست رائے اور دیگر کے خلاف ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3441}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3442}
+  - گانٹھ کو دور کرنے کے لیے شراب نوشی جائز ہے، لیکن زیادہ تر فقیہ کے مطابق مردار اور خون کا علاج جائز نہیں ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3442}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3443}
+  - مردہ آدمی کا گوشت ضرورت میں مختلف ہوتا ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3443}
+  - اگر مردہ اور دوسروں کی ملکیت مل جائے تو اکثریت مردہ کو پیش کرتی ہے، کیونکہ اس کی اجازت واضح طور پر بیان کی گئی ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3443}
+- معاہدہ: کرایہ، قرض، سود کے لیے وصیت، اور وقف فائدہ فراہم کرتے ہیں، جبکہ رہن اور جمع شدہ رقم مخصوص شرائط کے مطابق فائدہ دیتی ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3443}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3444}
+
+## فوائد
+- جب تک جائیداد موجود ہو، جیسے لیز اور لیز، استعمال کریں، اور قرض لینے والے کو اس جائیداد کو کرایہ پر دینے کی اجازت نہیں ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3444}
+- استحصال اور معاوضہ حاصل کرنا، جیسے کہ وقف اور وصیتیں اگر اونڈر یا وصیت کنندہ واضح طور پر اپنی مرضی کے مطابق فائدہ اٹھانے کا حق بیان کرے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3444}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3445}
+- کھانا، جیسے ضیافتوں میں کھانا اور مشروب، اور بغیر وزن اور وزن کے، یہ قرض ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3445}
+
+## استعمال کی حدود اور حدود
+- فائدہ شریعت کے مطابق ہونا چاہیے اور کسی کو نقصان نہیں پہنچانا چاہیے، جیسے سڑک پر بیٹھنا اس طرح کہ گزرنے والوں پر کوئی پابندی نہ ہو۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3445}
+- حق استعمال کرنے والے کو مالک کی اجازت کی حدود کی پابندی کرنی چاہیے؛ دوسروں کو کھانا دینا صرف رضامندی سے جائز ہے، اور نہ ہی دوسروں کے لیے اجازت کے بغیر اجازت سے فائدہ اٹھانا جائز ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3446}
+- اسے معاہدے میں طے شدہ پابندیوں کی پابندی کرنی ہوتی ہے، اور اگر اسے رہا کیا جاتا ہے تو یہ رسم و رواج کے مطابق ہوتا ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3446}
+
+## خصوصی دفعات
+- استفادے کو شرائط سے محدود کرنا: اگر وہ خود گھوڑا سواری کے لیے ادھار دے تو اسے دوسروں کو قرض دینے کی اجازت نہیں۔ پابندی صرف شخص تک محدود ہے اور معاملات میں استعمال کرنے والے کے لحاظ سے مختلف ہوتے ہیں، اور یہ حنفی کے خلاف ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3446}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3447}
+- حق استفادے کی وراثت: اکثریت اسے لیز اور وصیت میں قبول کرتی ہے، قرض کی صورت میں نہیں؛ حنفی وراثت کو مکمل طور پر ممنوع قرار دیتے ہیں۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3447}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3448}
+- فائدہ مند جائیداد کے اخراجات: اگر فائدہ معاوضے کے لیے جائیداد کا مالک ہو، اور فائدہ اٹھانے والا اگر حنفیوں اور مالکی مکتب کے مطابق مفت ہو۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3448}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3449}
+- استحصال کی ضمانت: مجاز استعمال کے لیے ذمہ داری ضروری نہیں؛ قبضہ شدہ اور جمع شدہ جائیداد لازمی ہے، اور دوسروں کی جائیداد کے ساتھ پریشان شخص کا فائدہ عوام کے سامنے ذمہ داری کا تقاضا کرتا ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3449}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3450}
+- مستفید ہونے والی جائیداد کی فراہمی: پابند معاہدے میں پابند ہے، وصولی سے پہلے عطیہ دینے پر پابند نہیں۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3450}
+- جائیداد کی واپسی: قرض دی گئی جائیداد میں، اگر قرض دہندہ کی درخواست کی جائے تو یہ لازمی ہے، اور کرایہ دار کو لیز ختم ہونے کے بعد اسے واپس کرنے کا پابند نہیں ہوتا۔ لیز واپس کرنے کا بوجھ لیز دینے والے اور قرض لینے والے پر ہوتا ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3450}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3451}
+
+## حق استعمال کا خاتمہ اور خاتمہ
+- خاتمہ: عطیہ کے معاہدوں میں یکطرفہ وصیت کے ذریعے، لیز میں نقائص، نظر اور حالت جیسے اختیارات کے ذریعے، اکثریتی رائے میں ناممکنی، اور برطرفی کے ذریعے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3451}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3452}
+- اختتام: مدت ختم ہونے پر، جائیداد کی تباہی، مستفید ہونے والے کی ضروری معاہدے میں موت، اور جائز وضاحت جیسے ضرورت کا خاتمہ۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3452}
+- دکان پر قبضہ کرنے کے لیے عوام کو اسے تحلیل کرنا پڑتا ہے، اسے تحلیل کرنا نہیں۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3452}

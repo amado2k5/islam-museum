@@ -2,14 +2,15 @@
 id: event/munafarat-hashim-umayya
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/munafarat-hashim-umayya.md}
 ---
-## خلاصہ
-[[person/umayya-ibn-abd-shams|امیہ بن عبد شمس]] اور [[person/hashim-ibn-abd-manaf|ہاشم بن عبد مناف]] کے درمیان پچاس اونٹوں اور دس سال کی جلاوطنی پر ایک مقابلہ ⁦(منافرہ)⁩ ہوا۔ بلاذری کی روایت کے مطابق یہ ان دونوں کے درمیان پہلی دشمنی تھی۔ {cite:ansab-al-ashraf p.61-62}
+## جائزہ
+تنازعہ [[person/umayya-ibn-abd-shams|امیہ ابن عبد شمس]] و [[person/hashim-ibn-abd-manaf|ہاشم بن عبد مناف]] پچاس سے زیادہ سزائیں اور دس سال سے زیادہ جلاوطنی۔ بالدوری کے ناول میں، یہ ان کی پہلی دشمنی تھی۔ {cite:ansab-al-ashraf p.61-62}
 
-## واقعہ
-امیہ نے قریش کو «رفادہ» کھلانے میں ہاشم جیسا کرنا چاہا، مگر ناکام رہے۔ قریش کے کچھ لوگوں نے ان پر طعنے دیے اور ان کا مذاق اڑایا۔ وہ غضبناک ہوئے اور ہاشم سے مقابلہ ٹھہرایا: سیاہ آنکھوں والے پچاس اونٹ، جو مکہ میں ذبح کیے جائیں، اور دس سال کی جلاوطنی۔ {cite:ansab-al-ashraf p.61-62}
+## اکاؤنٹ
+ناخواندہ شخص نے ہاشم کی طرح قریش کو رفدہ میں کھانا کھلانے کی کوشش کی لیکن ناکام رہا۔ قریش کے کچھ لوگوں نے اسے الزام دیا اور اس کا مذاق اڑایا۔ وہ غصے میں آ گیا اور ہاشم کو مکہ میں پچاس سزاؤں کی سزا اور دس سال جلاوطن کرنے کا چیلنج دیا۔ {cite:ansab-al-ashraf p.61-62}
 
-دونوں نے اپنے درمیان فیصلہ کرنے کے لیے [[person/kahin-asfan-al-khuzai|خزاعی کاہن]] کو حکم بنایا، جن کا گھر عسفان میں تھا۔ اس نے ہاشم کے حق میں فیصلہ دیا۔ ہاشم نے اونٹ ذبح کیے اور ان کا گوشت وہاں موجود لوگوں کو کھلایا۔ امیہ شام کی طرف نکل گئے اور دس سال وہیں رہے۔ {cite:ansab-al-ashraf p.61-62}
+انہوں نے انہیں جج بنا دیا۔ [[person/kahin-asfan-al-khuzai|العرف الخزائعی]]، جو اسفان میں رہتے تھے اور ہاشم کے لیے حکومت کرتے تھے۔ ہاشم نے اونٹ ذبح کیے اور ان کا گوشت موجود لوگوں کو کھلایا۔ امیہ شام گیا اور وہاں دس سال رہا۔ {cite:ansab-al-ashraf p.61-62}
 
-تاریخ تقریبی ہے، یعنی نبی کے دادا اور معاویہ کے دادا کے زمانے کے قریب، کوئی یقینی تاریخ نہیں۔ {cite:ansab-al-ashraf p.61}
+تاریخ تقریبا ایک نسل پہلے کی ہے، نبی اور معاویہ کے آباواجداد سے ایک نسل، اور کوئی تصدیق شدہ تاریخ ذکر نہیں کی گئی۔

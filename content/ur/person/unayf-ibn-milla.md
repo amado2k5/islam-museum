@@ -2,12 +2,11 @@
 id: person/unayf-ibn-milla
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/unayf-ibn-milla.md}
 ---
-## خلاصہ
-[[group/banu-dubayb|بنو ضبیب]] سے، جو جذام کا حصہ ہیں، [[person/hassan-ibn-milla|حسان بن ملہ]] کے بھائی۔ وہ ان کے اور [[person/abu-zayd-ibn-amr-al-dubaybi|ابو زید بن عمرو]] کے ساتھ زید بن حارثہ کے لشکر کی طرف ملہ کے گھوڑے رغال پر سوار ہو کر گئے۔ ان کے دونوں ساتھی ان کی زبان سے ڈرتے تھے، اس لیے انہوں نے آپس میں طے کیا کہ حسان کے سوا کوئی نہ بولے۔ {cite:ibn-hisham-saqqa 4/262}
+## جائزہ
+کون ہے [[group/banu-dubayb|ریچھ]] میری طرف سے، بھائی۔ [[person/hassan-ibn-milla|حسن بن ملہ]]. وہ اس کے ساتھ اور اس کے ساتھ سواری کرتا تھا [[person/abu-zayd-ibn-amr-al-dubaybi|ابو زید ابن عمرو]] زید ابن حارثہ کی فوج میں، جو میلا راغال کے گھوڑے پر سوار تھا۔ اس کے ساتھی اس کی زبان سے ڈرتے تھے، اور انہوں نے اتفاق کیا کہ صرف حسن بولے گا۔ {cite:ibn-hisham-saqqa 4/262}. جب فوج کے ایک نائٹ نے انہیں دور دھکیل دیا، تو اس نے اسلام کے سامنے ایک لفظ کہا اور انہیں لڑنے کی تلقین کی، لہٰذا حسن نے اسے باندھ دیا اور اسی رات رفاع ابن زید کے پاس روانہ ہو گیا {cite:ibn-hisham-saqqa 4/262} {cite:ibn-hisham-saqqa 4/263}.
 
-جب لشکر کے ایک سوار نے انہیں ہانکا تو انیف نے جاہلیت کا ایک جملہ کہا جس سے وہ حملے کو ابھارنا چاہتے تھے، تو حسان نے انہیں روک دیا، اور اسی رات وہ رفاعہ بن زید کے پاس روانہ ہو گئے۔ {cite:ibn-hisham-saqqa 4/262} {cite:ibn-hisham-saqqa 4/263}
-
-## روایت کے نشانات
-- واقعہ ابن اسحاق کے ہاں [[event/raid-of-zayd-on-judham|جذام کے غزوے]] کے سیاق میں ہے، بغیر کسی مذکور سند کے۔ {cite:ibn-hisham-saqqa 4/262}
+## ناول سائنز
+- یہ رپورٹ اس سیاق و سباق میں آئی ہے [[event/raid-of-zayd-on-judham|گوڈھم پر چھاپہ]] ابن اسحاق میں، بغیر کسی نامزد زنجیر کے۔ {cite:ibn-hisham-saqqa 4/262}

@@ -2,12 +2,13 @@
 id: person/idris-ibn-abd-al-karim-al-haddad
 lang: ur
 source_lang: ar
-translators: ["Claude Code (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/idris-ibn-abd-al-karim-al-haddad.md}
 ---
-## خلاصہ
+## جائزہ
 
-ابو الحسن ادریس بن عبد الکریم حداد، [[person/khalaf-ibn-hisham|خلف بن ہشام]] کے اختیار کے دو راویوں میں سے ایک ہیں؛ دوسرے [[person/ishaq-ibn-ibrahim-al-warraq|اسحاق وراق]] ہیں۔ 292ھ میں تریانوے برس کی عمر میں فوت ہوئے۔ {cite:nashr-dahman-damascus-1345-v1 p. 177}
+ابو الحسن ادریس ابن عبد الکریم الحداد ان رسولوں میں سے ایک ہیں جنہیں انہوں نے ذاتی طور پر منتخب کیا [[person/khalaf-ibn-hisham|خلف بن ہشام]], کے ساتھ [[person/ishaq-ibn-ibrahim-al-warraq|اسحاق الوراق]]. وہ 292 ہجری میں تینانوے سال کی عمر میں وفات پا گئے۔ {cite:nashr-dahman-damascus-1345-v1 p. 177}
 
-## ان کا مقام اور طرقِ روایت
+## ان کی حیثیت اور منتقلی کی لائنیں
 
-ابن الجزری انہیں ضابط، متقن اور ثقہ امام کہتے ہیں جنہوں نے خلف سے ان کی روایت اور اختیار دونوں روایت کیے؛ دارقطنی سے پوچھا گیا تو انہوں نے کہا: ثقہ اور ثقہ سے ایک درجہ اوپر۔ {cite:nashr-dahman-damascus-1345-v1 p. 177} ان پر قطیعی، ابن بویان، مطوعی اور شطی نے پڑھا، اور ابن الجزری ادریس کے نو طرق گنتے ہیں۔ {cite:nashr-dahman-damascus-1345-v1 p. 201} ایک اور مقام پر وہ ادریس کے واسطے سے خلف کی حمزہ کی قراءت کی روایت کے ترپن طرق گنتے ہیں۔ {cite:nashr-dahman-damascus-1345-v1 p. 171}
+ابن الجزاری انہیں ایک درست، دقیق اور قابل اعتماد امام کے طور پر بیان کرتے ہیں جو اپنی روایات اور انتخاب کے پیچھے سے روایت کرتے تھے۔ وہ لکھتے ہیں کہ جب الدراقوتنی سے ان کے بارے میں پوچھا گیا تو انہوں نے کہا کہ وہ قابل اعتماد اور قابل اعتماد ہیں۔ {cite:nashr-dahman-damascus-1345-v1 p. 177} القطئی، ابن بویان، المتاوی اور الشطی نے انہیں پڑھ کر پڑھا۔ ابن الجزاری نے ادریس کے خطوط کی نو سطریں گنتی ہیں۔ {cite:nashr-dahman-damascus-1345-v1 p. 201} دوسری جگہوں پر، ادریس نے ایک ناول میں پیچھے سے 53 لائنیں گنی ہیں، جو خود حمزہ کی پڑھائی کے بارے میں چھوڑ گیا ہے۔ {cite:nashr-dahman-damascus-1345-v1 p. 171}

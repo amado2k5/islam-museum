@@ -2,14 +2,15 @@
 id: building/qubbat-al-mazalim-muhtadi
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/building/qubbat-al-mazalim-muhtadi.md}
 ---
-## خلاصہ
-ایک گنبد جسے خلیفہ [[person/al-muhtadi|المہتدی]] ⁦(255-256ھ)⁩ نے بنایا، اور اس کے چار دروازے تھے۔ وہ اس میں عوام و خواص کے لیے بیٹھ کر مظالم کے معاملات دیکھتے تھے۔ {cite:tarikh-dawla-abbasiyya-taqqush p.166}
+## جائزہ
+خلیفہ کی تعمیر کردہ گنبد [[person/al-muhtadi|کنفیڈریسی]] ⁦(255–256 ہجری)⁩، جس میں چار حصے تھے۔ وہ وہاں بیٹھ کر عام لوگوں اور اشرافیہ کی شکایات سنتے تھے۔ {cite:tarikh-dawla-abbasiyya-taqqush p.166}
 
-## ان کی اصلاحات کے سیاق میں
-طقوش ذکر کرتے ہیں کہ المہتدی نے اپنی اصلاحی مہم خود سے شروع کی: زندگی کی شان و شوکت اور زیب و زینت سے کنارہ کش ہوئے، نیکی کا حکم دیا اور برائی سے روکا۔ وہ ہر جمعے جامع مسجد آتے، لوگوں کو خطبہ دیتے اور امامت کرتے، اور دیوانوں کی نگرانی کرتے۔ {cite:tarikh-dawla-abbasiyya-taqqush p.166}
+## ان کی اصلاحات کے تناظر میں
+التقوش کہتے ہیں کہ المختدی نے خود اپنا اصلاحی پروگرام شروع کیا: انہوں نے زندگی کی فضول خرچی اور زیورات سے خود کو محروم کیا، نیک کام کا حکم دیا، اور غلطیوں سے منع کیا۔ ہر جمعہ کو وہ جماعت کی مسجد میں جاتے، لوگوں کو وعظ دیتے، نماز کی قیادت کرتے، اور سرکاری دفاتر کی نگرانی کرتے۔ {cite:tarikh-dawla-abbasiyya-taqqush p.166}
 
-وہ مزید کہتے ہیں کہ ان کا رعب عوام و خواص دونوں پر بھاری پڑا یہاں تک کہ وہ اکتاہٹ میں مبتلا ہو گئے۔ {cite:tarikh-dawla-abbasiyya-taqqush p.166}
+وہ مزید کہتے ہیں کہ اس کی شدت عام عوام اور اشرافیہ پر اتنی شدید تھی کہ وہ تھکے ہوئے محسوس کرتے تھے۔ {cite:tarikh-dawla-abbasiyya-taqqush p.166}
 
-میوزیم کے بیانات کے مطابق گنبد کا مقام [[place/samarra|سامراء]] میں ہے۔
+گنبد کی جگہ [[place/samarra|سمارا]] میوزیم کے ڈیٹا میں ذکر ہے۔

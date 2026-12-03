@@ -2,13 +2,14 @@
 id: event/ibn-al-ashath-end-sijistan
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/ibn-al-ashath-end-sijistan.md}
 ---
-## خلاصہ
-[[person/abd-al-rahman-ibn-muhammad-ibn-al-ashath|عبدالرحمن بن محمد بن اشعث]] نے عبدالملک بن مروان اور حجاج کی اطاعت ترک کی اور [[place/sijistan|سجستان]] چلے گئے، جہاں ان کا معاملہ ختم ہوا۔ یہ بات بلاذری نے بیان کی ہے {cite:futuh-buldan-maarif-1407}۔
+## جائزہ
+[[person/abd-al-rahman-ibn-muhammad-ibn-al-ashath|عبدالرحمن بن محمد بن العصاث]] عبدالملک ابن مروان اور الحجاج کی وفاداری سے الگ ہو گئے، اور باہر گئے [[place/sijistan|سیستان]] اور بیلدوری کے مطابق، اس کا تعلق وہیں ختم ہو گیا۔ {cite:futuh-buldan-maarif-1407}
 
-## واقعہ
-ابن اشعث نے [[person/rutbil|رتبیل]] کے ساتھ صلح کی اور اس کے پاس چلے گئے۔ پھر حجاج کی دھمکیوں کے خوف سے رتبیل نے انہیں ان کے حوالے کر دیا۔ ابن اشعث نے خود کو پہاڑ کی چوٹی سے گرا دیا، اور بعض کے مطابق چھت سے، اور جو لوگ انہیں تھامے ہوئے تھے وہ بھی ساتھ گر گئے، اور وہ مر گئے۔ ان کا سر حجاج کے پاس لایا گیا {cite:futuh-buldan-maarif-1407}۔
+## اکاؤنٹ
+ابن الشعث نے جنگ بندی کی [[person/rutbil|روٹبل]] وہ اس کے پاس گئے۔ پھر رتبل نے انہیں الحجاج کے خوف سے حوالے کر دیا، جنہوں نے انہیں اس بارے میں دھمکیاں دی تھیں۔ ابن الاشاث کو پہاڑ سے پھینک دیا گیا، یا کہا جاتا ہے کہ چھت سے نیچے پھینکا گیا، اور اس کے محافظ اس کے ساتھ زنجیروں میں جکڑ کر گر کر مر گئے۔ وہ اپنا سر الحجاج لے آیا۔ {cite:futuh-buldan-maarif-1407}
 
-## صلح
-حجاج نے رتبیل سے اس شرط پر صلح کی کہ سات سال، بعض کے مطابق نو سال، وہ اس پر حملہ نہیں کریں گے، اور اس کے بعد ہر سال نو لاکھ درہم سامان کی صورت میں ادا کیے جائیں گے {cite:futuh-buldan-maarif-1407}۔
+## امن
+الحجاج نے رتبل سے اس شرط پر صلح کی کہ وہ سات سال تک اس پر حملہ نہ کرے، یا کہا جائے کہ نو سال، اور پھر سالانہ نو لاکھ درہم مالوں کی صورت میں ادا کرے گا۔ {cite:futuh-buldan-maarif-1407}

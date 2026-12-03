@@ -2,13 +2,14 @@
 id: concept/qissat-al-baqara
 lang: ur
 source_lang: ar
-translators: [draft, machine-assisted, not yet reviewed]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/qissat-al-baqara.md}
 ---
 ## خلاصہ
-شعراوی کے مطابق سورۂ بقرہ کا نام گائے کے واقعے سے ہے: ایک مقتول کو گائے کے کسی حصے سے مارا گیا تو وہ زندہ ہو کر اپنے قاتل کا نام بتا گیا، جو حشر کا ثبوت ہے۔ وہ آیت [[passage/quran-2-73|البقرة 73]] کا حوالہ دیتے ہیں۔ {cite:tafsir-sharawi-khawatir-scan p.95} {cite:tafsir-sharawi-khawatir-scan p.96}
+الشراوی کا ماننا ہے کہ گائے کا نام گائے کی کہانی سے لیا گیا تھا: ایک قتل شدہ شخص جسے گائے کے ایک حصے سے مارا گیا، پھر وہ کھڑا ہوا اور اپنے قاتل کو نشان زد کیا، جسے وہ قیامت کا ثبوت سمجھتا تھا۔ وہ اس آیت کا حوالہ دیتے ہیں [[passage/quran-2-73|البگارہ 73]]. {cite:tafsir-sharawi-khawatir-scan p.95} {cite:tafsir-sharawi-khawatir-scan p.96}
 
-## نیک آدمی کا واقعہ
-شعراوی بیان کرتے ہیں کہ ایک نیک آدمی نے اپنی گائے اللہ کے سپرد کی، پھر بڑا ہونے پر اس کے بیٹے نے گائے پائی اور اس کی کھال بھر سونے کے بدلے بیچی، اور وہ اسے سورۂ کہف کی دیوار کے واقعے سے جوڑتے ہیں۔ تفصیلات ان کا اپنا بیان ہیں، آیات کا متن نہیں۔ {cite:tafsir-sharawi-khawatir-scan p.96} {cite:tafsir-sharawi-khawatir-scan p.97}
+## اچھا آدمی
+الشعراوی ایک نیک آدمی کی روایت کرتا ہے جس نے اپنی گائے خدا کے سپرد کی؛ اس کا بیٹا جو بڑا ہوا، اسے پایا، اس کے سونے کے وزن پر بیچ دیا، اور الکاف کی دیوار سے باندھ دیا۔ تفصیلات وہی الشعراوی کی روایت ہیں، نہ کہ آیات کا متن۔ {cite:tafsir-sharawi-khawatir-scan p.96} {cite:tafsir-sharawi-khawatir-scan p.97}
 
 ## مصنف کی رائے
-یہ شعراوی کی تفسیر ہے اور ان کی طرف منسوب ہے۔ مقتول، گائے اور نیک آدمی کی تفصیلات پر تفسیری روایات یہاں پیش نہیں کی گئیں اور ان کی اصل کی جانچ نہیں ہوئی۔
+یہ الشعراوی کی تشریح ہے اور انہی کے نام منسوب کی گئی ہے۔ سروے میں قتل شدہ، گائے یا نیک انسان کی تفصیلات پر کوئی رپورٹ فراہم نہیں کی گئی، اور ان میں سے کسی کا بھی جائزہ نہیں لیا گیا۔

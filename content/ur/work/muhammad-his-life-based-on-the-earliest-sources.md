@@ -2,14 +2,14 @@
 id: work/muhammad-his-life-based-on-the-earliest-sources
 lang: ur
 source_lang: ar
-translators: ["Devin, translation from the Arabic, run ulama-books210-art3a"]
-status: { review: published }
-provenance: { generated_by: "Devin", model: "unknown", run: "ulama-books210-art3a", source: "content/ar/work/muhammad-his-life-based-on-the-earliest-sources.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/work/muhammad-his-life-based-on-the-earliest-sources.md}
 ---
-## موجز
+## خلاصہ
 
-«محمد: قدیم ترین مآخذ کی بنیاد پر ان کی زندگی» مارٹن لنگز کی انگریزی سیرت ہے جو 1983 میں لندن سے ایلن اینڈ اَنوِن اور اسلامک ٹیکسٹس سوسائٹی نے 359 صفحات میں شائع کی۔ {cite:openlibrary-muhammad-lings-1983}
+*محمد: ان کی زندگی قدیم ترین ذرائع پر مبنی* ایک انگریزی زبان میں سوانح عمری ہے جو مارٹن لنگز نے لکھی، جو 1983 میں لندن میں ایلن اینڈ انوین اور اسلامک ٹیکسٹس سوسائٹی نے شائع کی، اور اس میں 359 صفحات شامل ہیں۔ {cite:openlibrary-muhammad-lings-1983}
 
 ## اشاعت اور ایڈیشن
 
-کتاب سیرت کو پچاسی مختصر فصلوں میں بیان کرتی ہے، جن کی ابتدا بیت اللہ اور عام الفیل سے ہوتی ہے اور پھر بعثت، ہجرت، بدر و احد اور ان کے بعد کے برسوں تک جاتی ہے۔ {cite:archive-org-lings-muhammad-1983-scan} مآخذ کی فہرست میں وہ ابن اسحاق کی سیرت بروایتِ ابن ہشام، ابن سعد کی طبقات اور واقدی کی مغازی کو بنیادی مآخذ بتاتے ہیں، اور کبھی کبھار ازرقی، طبری، سہیلی اور حدیث کی آٹھ کتابوں سے بھی رجوع کرتے ہیں۔ {cite:archive-org-lings-muhammad-1983-scan}
+کتاب زندگی کو پچاسی مختصر ابواب میں بیان کرتی ہے، جو خدا کے گھر اور ہاتھی کے سال سے شروع ہو کر وحی کے آغاز، ہجرت، بدر اور احد کی جنگوں اور اس کے بعد کے سالوں تک جاتی ہے۔ {cite:archive-org-lings-muhammad-1983-scan} ان کے ذرائع کی فہرست میں ابن ہشام کے مسودے میں ابن اسحاق کی کتاب "سیرا"، ابن سعد کی کتاب الطبقات، اور لقیدی کی مغازی کو اہم ذرائع کے طور پر ذکر کیا گیا ہے، جن میں وقفے وقفے سے "الازرقی"، الطبری اور السہیلی کے ساتھ ساتھ آٹھ احادیث کے مجموعے شامل ہیں۔ {cite:archive-org-lings-muhammad-1983-scan}

@@ -2,10 +2,11 @@
 id: person/zuhayr-ibn-qays-al-balawi
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/zuhayr-ibn-qays-al-balawi.md}
 ---
-## خلاصہ
-زہیر بن قیس بلوی کو عبدالعزیز بن مروان نے افریقیہ کا حاکم بنایا۔ انہوں نے توتس فتح کیا، پھر برقہ کی طرف لوٹے۔ انہیں خبر ملی کہ رومیوں کا ایک گروہ اپنی کشتیوں سے نکل کر فساد برپا کر رہا ہے، تو وہ گھڑسواروں کی ایک چھوٹی ٹکڑی لے کر ان کی طرف گئے، اور وہ اور ان کے ساتھی شہید ہو گئے۔ وہ وہیں دفن ہوئے، اور ان کی قبروں کو شہداء کی قبریں کہا جاتا ہے۔ {cite:futuh-buldan-maarif-1407}
+## جائزہ
+زہیر ابن قیس البلوی، جنہیں عبد العزیز ابن مروان نے افریقہ پر تعینات کیا تھا۔ اس نے توتا پر حملہ کیا اور پھر سیرینائیکا کی طرف پیچھے ہٹ گیا۔ جب اسے معلوم ہوا کہ بازنطینیوں کا ایک گروہ اپنے جہاز چھوڑ کر فساد پھیلا چکا ہے، تو اس نے ہلکے گھڑ سواروں کے ہتھیاروں سے حملہ کیا اور اسے اور ان کے ساتھیوں کو شہید بنا کر قتل کر دیا۔ انہیں وہاں دفن کیا گیا، اور ان کی قبریں شہداء کی قبریں کہلاتی ہیں {cite:futuh-buldan-maarif-1407}.
 
-## جدید روایت
-صلابی بیان کرتے ہیں کہ ان کی شہادت لیبیا کے مشرق میں درنہ کے مقام پر بازنطینیوں کے ساتھ ایک جنگ میں سن 71ھ میں ہوئی، اور اس کے بعد عبدالملک نے حسان بن نعمان کی قیادت میں ایک لشکر بھیجا۔ {cite:salabi-umayyad-state-2020 p.58} دیکھیے [[event/zuhayr-martyrdom-barqa|برقہ میں زہیر کی شہادت]]۔
+## جدید ناول
+الصلبی ذکر کرتے ہیں کہ وہ 71 ہجری میں مشرقی لیبیا کے دارنہ میں بازنطینیوں کے ساتھ ایک جنگ میں شہید ہوئے، اور عبدالملک نے حسن ابن النعمان کی قیادت میں ایک فوج بھیجی {cite:salabi-umayyad-state-2020 p.58}. دیکھیں [[event/zuhayr-martyrdom-barqa|برقا میں زہیر کی شہادت]].

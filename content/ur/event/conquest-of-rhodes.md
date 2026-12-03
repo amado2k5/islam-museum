@@ -2,12 +2,13 @@
 id: event/conquest-of-rhodes
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/conquest-of-rhodes.md}
 ---
-## خلاصہ
-بلاذری بیان کرتے ہیں کہ [[person/muawiya-ibn-abi-sufyan|معاویہ]] نے [[person/janada-ibn-abi-umayya|جنادہ بن ابی امیہ الازدی]] کو [[place/rudis|رودس]] بھیجا تو انہوں نے اسے زبردستی فتح کیا۔ انہوں نے وہاں مسلمانوں کی ایک جماعت کو آباد کیا، اور یہ سنہ 53 ہجری میں ہوا۔ {cite:futuh-buldan-maarif-1407 p.330}
+## جائزہ
+البلدوری بیان کرتے ہیں کہ [[person/muawiya-ibn-abi-sufyan|معاویہ]] بھیجیں [[person/janada-ibn-abi-umayya|جنادہ ابن ابی امیہ الازدی]] کے لیے [[place/rudis|روڈز]]، اور زبردستی قبضہ کیا، اور مسلمان وہاں آباد ہو گئے۔ یہ سال 53 ہجری میں تھا۔ {cite:futuh-buldan-maarif-1407 p.330}
 
-## قیام اور انہدام
-بلاذری اس جزیرے کو سب سے زرخیز جزیروں میں شمار کرتے ہیں، تقریباً ساٹھ میل، جہاں زیتون، انگور اور پھل ہیں۔ واقدی سے روایت ہے کہ مسلمان وہاں سات سال ایک قلعے میں رہے جو ان کے لیے بنایا گیا تھا۔ پھر جب معاویہ فوت ہوئے تو [[person/yazid-ibn-muawiya|یزید]] نے جنادہ کو لکھا کہ قلعہ گرا دیں اور واپس آ جائیں۔ {cite:futuh-buldan-maarif-1407 p.330}
+## آبادکاری اور مسماری
+البلدھوری اس جزیرے کو سب سے زرخیز جزیروں میں سے ایک قرار دیتے ہیں، جو تقریبا ساٹھ میل دور ہے، جہاں زیتون، انگور کے باغات اور پھل موجود ہیں۔ العقیدی کے حکم پر، مسلمان وہاں سات سال تک ایک قلعے میں رہے جو انہوں نے اپنے لیے بنایا تھا۔ جب معاویہ کا انتقال ہوا، [[person/yazid-ibn-muawiya|یزید]] اس نے جونادا کو خط لکھا اور قلعہ گرا کر پیچھے ہٹنے کا حکم دیا۔ {cite:futuh-buldan-maarif-1407 p.330}
 
-اور وہاں [[person/mujahid-ibn-jabr|مجاہد بن جبر]] مقیم تھے جو لوگوں کو قرآن پڑھاتے تھے۔
+[[person/mujahid-ibn-jabr|مجاہد بن جابر]] وہ وہاں رہتے تھے اور لوگوں کو قرآن پڑھاتے تھے۔

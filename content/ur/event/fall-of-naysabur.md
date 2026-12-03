@@ -2,15 +2,16 @@
 id: event/fall-of-naysabur
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/fall-of-naysabur.md}
 ---
-## خلاصہ
-[[person/abd-allah-ibn-amir|عبداللہ بن عامر]] نے ابرشہر کا محاصرہ کیا، جو [[place/nishapur|نیشاپور]] کا شہر ہے، کئی مہینے تک۔ پھر مسلمان رات کے وقت اس میں داخل ہوئے، اور اس کے مرزبان نے مال کے بدلے صلح کی۔ {cite:futuh-buldan-maarif-1407}
+## جائزہ
+[[person/abd-allah-ibn-amir|عبداللہ بن عامر]] ابرشہر کا محاصرہ، ایک شہر [[place/nishapur|نیشاپور]]، مہینوں تک۔ پھر مسلمان رات کو سڑک پر نکلے، اور اس کے حکمران نے پیسے کے لیے ان سے صلح کر لی۔ {cite:futuh-buldan-maarif-1407}
 
 ## محاصرہ اور داخلہ
-شہر کے ہر حصے پر ایک آدمی مقرر تھا۔ ایک حصے کے نگران نے امان مانگی اس شرط پر کہ وہ مسلمانوں کو اندر لائے، تو اسے امان دی گئی۔ اس نے انہیں رات کے وقت اندر لایا اور انہوں نے دروازہ کھول دیا۔ {cite:futuh-buldan-maarif-1407}
+شہر کے ہر محلے میں ایک آدمی بیٹھا ہوتا تھا۔ ایک محلے کے مالک نے مسلمانوں کو داخلے کی اجازت دینے کے بدلے محفوظ گزرگاہ کی درخواست کی، اور یہ منظور ہو گیا۔ اس نے انہیں رات کو اندر آنے دیا، اور انہوں نے دروازہ کھول دیا۔ {cite:futuh-buldan-maarif-1407}
 
-## صلح
-مرزبان اپنے کچھ ساتھیوں کے ساتھ قہندز میں قلعہ بند ہو گیا، پھر اس نے امان مانگی۔ ابنِ عامر نے پورے نیشاپور کے بدلے اس سے صلح کی، اس مال کے عوض جو وہ ادا کرے گا: ایک ملین درہم، اور کہا جاتا ہے سات لاکھ۔ {cite:futuh-buldan-maarif-1407}
+## امن
+گورنر نے ایک گروہ کے ساتھ قلعے میں پناہ لی اور محفوظ گزرگاہ کی درخواست کی۔ امن کے شہزادے کے بیٹے نے نیشاپور کے تمام باشندوں کے لیے ایک ملین درہم ⁦(جو کہ سات لاکھ کہا جاتا ہے)⁩ کے عوض صلح کی۔ {cite:futuh-buldan-maarif-1407}
 
-جب ابنِ عامر نے اسے فتح کیا تو نیشاپور پر [[person/qays-ibn-al-haytham|قیس بن الہیثم السلمی]] کو والی مقرر کیا۔ {cite:futuh-buldan-maarif-1407}
+جب باب کے شہزادہ کے بیٹے کو یہ ملا، تو اس نے اسے مقرر کیا [[person/qays-ibn-al-haytham|قیس بن الہیثم السلامی]] نیشاپور کے اوپر۔ {cite:futuh-buldan-maarif-1407}

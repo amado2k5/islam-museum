@@ -2,10 +2,14 @@
 id: person/ibn-malik-al-jayyani
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/ibn-malik-al-jayyani.md}
 ---
 ## خلاصہ
-شیخ جمال الدین ابو عبد اللہ محمد بن عبد اللہ الطائی الجیانی، جو ابن مالک النحوی کے نام سے مشہور ہیں، سنہ 672ھ میں وفات پا گئے۔ وہ نحو میں [[work/alfiyya-ibn-malik|الألفية]] کے مصنف تھے۔ {cite:kashf-zunun-furqan p.578}
+شیخ جمال الدین ابو عبداللہ محمد بن عبداللہ الطائی الجیانی، جنہیں ابن ملک نحور دان کے نام سے جانا جاتا ہے۔ وہ 672 ہجری میں وفات پا گئے، اور وہ [[work/alfiyya-ibn-malik|ملینیم]] گرامر میں۔ {cite:kashf-zunun-furqan p.578}
 
-## ما یرد عنه
-ان کی سیرت اور ان کے اساتذہ: اضافی ماخذ کی ضرورت ہے۔
+## اس کے بارے میں کیا جواب نہیں دیا گیا
+ان کی سوانح حیات اور شیخ: اضافی ماخذ کی ضرورت ہے۔
+
+## اسلامی مواد کے انسائیکلوپیڈیا میں
+کارڈ میں لکھا ہے کہ وہ محمد ابن عبداللہ بن ملک الطائی الجیانی جمال الدین ہیں، جو گرامر اور عربی علوم کے امام تھے۔ وہ 600 ہجری میں جیان، اندلس میں پیدا ہوئے، اور ان کی سب سے مشہور کتاب 'الفیہ' ہے۔ {cite:islamenc 108/10391}.

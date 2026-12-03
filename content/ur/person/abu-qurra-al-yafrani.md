@@ -2,15 +2,16 @@
 id: person/abu-qurra-al-yafrani
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/abu-qurra-al-yafrani.md}
 ---
-## خلاصہ
-ابو قرہ یفرنی زناتی، ابتدائی عباسی دور میں تلمسان کے اطراف میں [[group/banu-yafran|بنی یفرن]] کے سرداروں میں سے۔ {cite:tarikh-ibn-khaldun-ibar}
+## جائزہ
+ابو قراء الیافرانی الزناتی، رہنماؤں میں سے ایک [[group/banu-yafran|بنی یفران]] عباسی ریاست کے آغاز میں تلمسان کے علاقے میں۔ {cite:tarikh-ibn-khaldun-ibar}
 
-## ابن خلدون کے ہاں ان کی سیرت
-ابن خلدون بیان کرتے ہیں کہ انہوں نے اس علاقے میں اپنی قوم کی حکمرانی کی، اور عمر بن حفص، جو طبنہ میں امویوں کے عامل تھے، کا محاصرہ کیا یہاں تک کہ وہ افریقیہ کی طرف لوٹنے پر مجبور ہو گئے۔ {cite:tarikh-ibn-khaldun-ibar}
+## ان کی روایت ابن خلدون میں
+ابن خلدون کہتے ہیں کہ وہ اس علاقے میں اپنے لوگوں کا بادشاہ تھے اور اموی حکمران عمر ابن حفص کو طبنہ میں محاصرہ کیا یہاں تک کہ انہوں نے انہیں افریقہ واپس جانے پر مجبور کیا۔ {cite:tarikh-ibn-khaldun-ibar}
 
-ابن خلدون انہیں مغرب اوسط کے ان زناتی اعیان میں شمار کرتے ہیں جو پہلے گزرے، اس سے پہلے کہ ان کے بعد بنی یفرن کی سرداری محمد بن صالح اور ان کے بیٹے یعلیٰ کو حاصل ہو۔ {cite:tarikh-ibn-khaldun-ibar}
+ابن خلدون انہیں وسطی مراکش کے ابتدائی دور کے سب سے نمایاں زناطوں میں شمار کرتے ہیں، اس سے پہلے کہ رہنما بعد میں بنو یفران کے ساتھ محمد ابن صالح اور ان کے بیٹے یعلا میں آباد ہو گئے۔ {cite:tarikh-ibn-khaldun-ibar}
 
-## نوٹ
-ڈیٹا میں صفحہ نمبر اور ان کا سالِ وفات درج نہیں؛ اس کے لیے اضافی ماخذ درکار ہے۔
+## محققین کے لیے نوٹس
+- ڈیٹا صفحہ نمبر یا موت کا سال درج نہیں کرتا، جس کے لیے اضافی ماخذ کی ضرورت ہوتی ہے۔

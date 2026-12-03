@@ -2,13 +2,12 @@
 id: person/jabbar-ibn-sakhr
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/jabbar-ibn-sakhr.md}
 ---
 
-## خلاصہ
-انصار میں سے ایک شخص، جنہیں نبی نے [[person/amr-ibn-umayya-al-damri|عمرو بن امیہ الضمری]] کے ساتھ [[event/mission-of-amr-ibn-umayya-against-abu-sufyan|ابو سفیان کے قتل کے لیے مکہ کی طرف بھیجے جانے کے واقعے]] میں بھیجا۔ جب وہ دونوں رات کو مکہ میں داخل ہوئے تو جبار نے عمرو سے کہا: کیا ہم بیت اللہ کا طواف کریں اور دو رکعت نماز پڑھیں؟ تو دونوں نے طواف کیا اور نماز پڑھی۔ {cite:ibn-hisham-saqqa 4/282}
+## جائزہ
+انصاری نبی نے ان کے ساتھ بھیجا [[person/amr-ibn-umayya-al-damri|عمرو ابن امیہ الدماری]] پر [[event/mission-of-amr-ibn-umayya-against-abu-sufyan|ابو سفیان کو قتل کرنے کے لیے مکہ کا مشن]]. جب وہ رات کو مکہ میں داخل ہوئے تو عمرو نے کہا: "کاش ہم نے گھر کے گرد چکر لگایا ہوتا اور دو رکعہ نماز پڑھتے۔" انہوں نے ایسا کیا۔ جب قریش نے الخبیب کی لاش گرا کر ان کا پیچھا کیا، تو عمرو نے کہا کہ دوڑو جب تک وہ اپنے پہاڑ تک نہ پہنچ جائے اور اس پر چڑھ جائے، کیونکہ عمرو لوگوں کی توجہ ہٹاتا تھا؛ الانصاری کے پاس چلنے کی طاقت نہیں تھی، یعنی اس کے پاس چلنے کی طاقت نہیں تھی۔ {cite:ibn-hisham-saqqa 4/282} {cite:ibn-hisham-saqqa 4/283}
 
-خبیب کی لاش اس تختے سے اتارنے کے بعد جب قریش نے ان کا پیچھا کیا تو عمرو نے ان سے کہا: بھاگو یہاں تک کہ تم اپنے اونٹ تک پہنچ کر اس پر سوار ہو جاؤ، میں لوگوں کو تم سے ہٹا دوں گا۔ انصاری میں پیدل چلنے کی طاقت نہیں تھی۔ {cite:ibn-hisham-saqqa 4/283}
-
-## روایت کی نشانیاں
-- ان کا پورا واقعہ ابن ہشام کی روایت میں ہے، جو ایک معتبر شخص سے منقول ہے، ابن اسحاق کے ہاں اس مقام پر نہیں۔ {cite:ibn-hisham-saqqa 4/282}
+## ناول سائنز
+- ان کی تمام روایات ابن ہشام کے مسودے میں ترجمہ کی گئی ہیں، کسی ایسے شخص سے جس پر وہ بھروسہ کرتے تھے، اور اس مرحلے پر ابن اسحاق میں نہیں۔ {cite:ibn-hisham-saqqa 4/282}

@@ -2,29 +2,30 @@
 id: concept/qaiqahan
 lang: ur
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/qaiqahan.md}
 ---
 
 ## ماہیت
-ناگوار ذائقے کا گوند جو عرب کے علاقوں سے لایا جاتا ہے؛ بعض نے دعویٰ کیا کہ یہ سندروس ہے مگر یہ ثابت نہیں؛ اور مر اور میعہ کے ساتھ اس کی دھونی بھی دی جاتی ہے {cite:canon-ibn-sina-print-v1 p.653}۔
+ایک گم جس کا ذائقہ غیر جلن بخش تھا اور عربوں کی سرزمین سے لایا گیا تھا؛ کچھ نے دعویٰ کیا کہ یہ سندرس تھا، لیکن اس کا علم نہیں؛ یہ مر اور مایا کے لیے جراثیم کش کے طور پر بھی استعمال ہوتا ہے {cite:canon-ibn-sina-print-v1 p.653}
 
-## افعال اور خواص
-اس میں ہلکی چپکانے کی قوت ہے {cite:canon-ibn-sina-print-v1 p.653}۔
+## افعال اور خصوصیات
+اس میں ہلکی چپکنے کی طاقت ہے {cite:canon-ibn-sina-print-v1 p.653}
 
 ## زینت
-قرحوں کے نشان جلدی صاف کرتا ہے، اور سکنجبین یا پانی کے ساتھ پیا جائے تو اس میں دبلا کرنے کی قوت ہے {cite:canon-ibn-sina-print-v1 p.653}۔
+السر کے نشانات جلدی صاف کرتا ہے اور ساکانجپائن یا پانی کے ساتھ پینے پر وزن کم کرنے کی صلاحیت رکھتا ہے {cite:canon-ibn-sina-print-v1 p.653}
 
 ## سر کے اعضاء
-دانت کے درد اور مسوڑھوں کے گرنے کو دور کرنے میں کوئی چیز اس کے برابر نہیں {cite:canon-ibn-sina-print-v1 p.653}۔
+دانت کے درد اور مسوڑھوں کے پیچھے ہٹنے کے مقابلے میں کچھ بھی نہیں {cite:canon-ibn-sina-print-v1 p.653}
 
-## آنکھ کے اعضاء
-بینائی کو جلا دیتا ہے {cite:canon-ibn-sina-print-v1 p.653}۔
+## آنکھوں کے اعضاء
+منظر کو صاف کرتا ہے {cite:canon-ibn-sina-print-v1 p.653}
 
-## تنفس کے اعضاء
-شہد کے پانی کے ساتھ دمے میں نافع ہے، پہلوان اسے استعمال کرتے ہیں {cite:canon-ibn-sina-print-v1 p.653}۔
+## روح کے اعضاء
+دمہ شہد کے پانی کے ساتھ فائدہ مند ہے اور پہلوان اسے استعمال کرتے ہیں {cite:canon-ibn-sina-print-v1 p.653}
 
-## نظامِ ہضم اور غذا کے اعضاء
-سکنجبین کے ساتھ پیا جائے تو تلی کو بہت دبلا کر دیتا ہے {cite:canon-ibn-sina-print-v1 p.653}۔
+## خوراک کے اعضاء
+ساکانجابن کی نشہ آوری، کیونکہ اس سے تلی بہت زیادہ ضائع ہو جاتی ہے {cite:canon-ibn-sina-print-v1 p.653}
 
 ## رحم، حیض، جنین اور باہ ⁦(کتاب کی منقول فہرست، بانی کے فیصلے کے لیے موقوف)⁩
-کتاب میں درج ہے کہ یہ شہد کے پانی کے ساتھ حیض جاری کرتا ہے {cite:canon-ibn-sina-print-v1 p.653}۔
+کتاب میں ذکر ہے کہ یہ شہد کے پانی کے ساتھ حیض لاتی ہے {cite:canon-ibn-sina-print-v1 p.653}

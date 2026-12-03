@@ -2,9 +2,9 @@
 id: building/cimcime-mehmed-celebi-mosque-timisoara
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
 status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/building/cimcime-mehmed-celebi-mosque-timisoara.md}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/building/cimcime-mehmed-celebi-mosque-timisoara.md}
 ---
 ## جائزہ
 چمچیمے مسجد تیمیشوارا کی دیواروں کے اندر واقع تھی، اسی علاقے میں جس کے نام پر اس کا نام رکھا گیا؛ یہ 1569 سے پہلے تیمیشوارا کے خزانچی محمد چلیبی نے تعمیر کی تھی، جنہوں نے اپنی آمدنی کے لیے دو ملیں اور سات دکانیں عطیہ کیں۔ فاؤنڈیشنز آرکائیو میں 1587 کا ریکارڈ موجود ہے۔ {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-2-2023 p. 662} {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-2-2023 p. 663}

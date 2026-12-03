@@ -2,23 +2,24 @@
 id: concept/shahmanj
 lang: ur
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/shahmanj.md}
 ---
 
 ## مزاج
-دوسرے درجے میں گرم خشک؛ حاشیے میں ہے کہ یہ شاہ بانک ہے {cite:canon-ibn-sina-print-v1 p.676}۔
+گرم اور خشک دوسری کلاس؛ ایڈیٹر کا نوٹ کہتا ہے یہ شاہ بینک ہے۔ {cite:canon-ibn-sina-print-v1 p.676}
 
-## افعال اور خواص
-بہت تحلیل کرنے اور لطیف بنانے والا؛ لڑکوں کے تکیے کے نیچے رکھا جائے تو ان کے منہ کی رال میں نافع ہے {cite:canon-ibn-sina-print-v1 p.676}۔
+## افعال اور خصوصیات
+بہت حل پذیر اور درست؛ جب اسے تکیے کے نیچے رکھا جائے تو یہ ان کے منہ کے لعاب کو فائدہ پہنچاتا ہے۔ {cite:canon-ibn-sina-print-v1 p.676}
 
 ## جوڑ
-فالج میں لیپ، نسوار اور مشروب ⁦(الشراب)⁩ کے ساتھ پینے کی صورت میں نافع ہے {cite:canon-ibn-sina-print-v1 p.676}۔
+یہ فالج کے لیے فائدہ مند ہے، وائپ کے طور پر، وائپ کے طور پر، اور مشروب کے ساتھ لیا جانے والا مشروب ⁦(سیرپ)⁩ کے طور پر {cite:canon-ibn-sina-print-v1 p.676}
 
 ## سر کے اعضاء
-اس کا پانی سونگھایا جائے تو دماغ کو صاف کرتا ہے، اور مشروب ⁦(الشراب)⁩ کے ساتھ پینے سے لقوے اور مرگی میں بھی نافع ہے {cite:canon-ibn-sina-print-v1 p.676}۔
+جب اسے پانی کی طرح ٹھنڈا کیا جائے تو یہ دماغ کو صاف کرتا ہے، اور جب اسے مشروب کے ساتھ پینے پر چہرے کی فالج اور مرگی میں بھی مدد ملتی ہے {cite:canon-ibn-sina-print-v1 p.676}
 
-## نظامِ ہضم اور غذا کے اعضاء
-معدے کی رطوبتوں میں نافع ہے، اور جیسا کہ انہوں نے دعویٰ کیا، لڑکوں کے سروں کے نیچے رکھا جائے تو ان کے منہ کی رال میں نافع ہے {cite:canon-ibn-sina-print-v1 p.676}۔
+## خوراک کے اعضاء
+یہ معدے میں نمی بڑھانے میں مدد دیتا ہے، اور جیسا کہ انہوں نے دعویٰ کیا، بچوں کے منہ میں تھوک بہانے میں مدد دیتا ہے جب اسے سر کے نیچے رکھا جائے {cite:canon-ibn-sina-print-v1 p.676}
 
 ## رحم، حیض، جنین اور باہ ⁦(کتاب کی منقول فہرست، بانی کے فیصلے کے لیے موقوف)⁩
-کتاب درج کرتی ہے کہ یہ رحم کی ہواؤں میں نافع ہے {cite:canon-ibn-sina-print-v1 p.676}۔
+کتاب میں ذکر ہے کہ یہ رحم کی ہوا کے لیے فائدہ مند ہے {cite:canon-ibn-sina-print-v1 p.676}

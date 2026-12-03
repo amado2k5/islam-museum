@@ -2,17 +2,17 @@
 id: person/akram-diya-al-umari
 lang: ur
 source_lang: ar
-translators: ["Claude Code (OCR-harvest worker E), claude-opus-5-5, translation"]
-provenance: { generated_by: "Claude Code (OCR-harvest worker E)", model: claude-opus-5-5, run: ocr-harvest-2026-11-04, source: "source/sahih-sira-umari-ulum-hikam-1994 PDF pp. 2, 5, 11–14, 54" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/akram-diya-al-umari.md}
 ---
 ## خلاصہ
-ڈاکٹر اکرم ضیاء العمری [[work/al-sira-al-nabawiyya-al-sahiha-umari|السیرۃ النبویۃ الصحیحہ]] کے مصنف ہیں، جس کا ذیلی عنوان «سیرت کی روایات کی تنقید میں محدثین کے قواعد کے اطلاق کی ایک کوشش» ہے۔ {cite:sahih-sira-umari-ulum-hikam-1994 p.2}
+ڈاکٹر اکرم ضیا العمری ایک مصنف ہیں [[work/al-sira-al-nabawiyya-al-sahiha-umari|مستند نبوتی سوانح حیات]]، ذیلی عنوان کے تحت "حدیث علماء کے قواعد کو سیرا رپورٹس پر تنقید پر لاگو کرنے کی کوشش۔" {cite:sahih-sira-umari-ulum-hikam-1994 p.2}
 
-## تاریخ میں ان کا منہج
-وہ اسانید کی تنقید کے محدثانہ منہج اور جدید تاریخی تنقید کے نتائج کو اسلامی تصور کے معیارات کے تحت جمع کرنے کی دعوت دیتے ہیں، اور سمجھتے ہیں کہ جدید اسلامی تاریخی مطالعات ابھی راستے کے آغاز میں ہیں۔ {cite:sahih-sira-umari-ulum-hikam-1994 p.12} {cite:sahih-sira-umari-ulum-hikam-1994 p.13} {cite:sahih-sira-umari-ulum-hikam-1994 p.14} وہ اپنے کاموں میں مغازی کے پیش روؤں پر جدید مطالعات کے ضمن میں موسیٰ بن عقبہ پر اپنے ایک مضمون کا ذکر کرتے ہیں۔ {cite:sahih-sira-umari-ulum-hikam-1994 p.54}
+## ان کا تاریخی نقطہ نظر
+یہ حدیث کے علماء کی زنجیروں پر تنقید کو جدید تاریخی تنقید کے نتائج کے ساتھ جوڑنے کا مطالبہ کرتا ہے، بشرطیکہ یہ اسلامی نظریہ دنیا بینی کے معیار کے مطابق ہو، اور جدید اسلامی تاریخی مطالعات کو ابھی بھی راستے کی ابتدا میں سمجھتا ہے۔ {cite:sahih-sira-umari-ulum-hikam-1994 p.12} {cite:sahih-sira-umari-ulum-hikam-1994 p.13} {cite:sahih-sira-umari-ulum-hikam-1994 p.14} اپنی تصانیف میں، وہ موسیٰ ابن عقیبہ کے بارے میں ایک مضمون کا ذکر کرتے ہیں جو مہماتی ادب کے پیش روؤں کے جدید مطالعات میں شامل ہے۔ {cite:sahih-sira-umari-ulum-hikam-1994 p.54}
 
-## ننھے زائرین کے لیے
-ایک معاصر عالم جنہوں نے سب سے معتبر روایات کی بنیاد پر نبی کی سیرت لکھی۔
+## نوجوان زائرین کے لیے
+ایک جدید عالم نے نبی کی زندگی سب سے معتبر رپورٹس پر لکھی۔
 
-## محققین کے لیے نوٹ
-- کتاب اپنے مصنف کا ترجمہ نہیں دیتی۔
+## تحقیقی نوٹس
+- کتاب اپنے مصنف کی کوئی سوانح حیات فراہم نہیں کرتی۔

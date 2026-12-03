@@ -2,20 +2,23 @@
 id: person/al-irbad-ibn-sariya
 lang: ur
 source_lang: ar
-translators: []
-status:
-  review: published
-provenance:
-  generated_by: "Claude Code (OCR-harvest worker A)"
-  model: claude-opus-5-5
-  run: ocr-harvest-2026-11-04
-  source: "istiab-alam-2002 p. 590 (entry 2030)"
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/al-irbad-ibn-sariya.md}
 ---
 ## خلاصہ
-عرباض بن ساریہ سلمی، جن کی کنیت ابو نجیح تھی، صحابی اور [[concept/ahl-al-suffa|اہلِ صفہ]] میں سے تھے۔ {cite:istiab-alam-2002 p. 590}
+الارباد بن ساریہ السلمی، جنہیں ابو نجیہ کے نام سے جانا جاتا ہے، ایک ساتھی تھے جو ان میں شامل تھے [[concept/ahl-al-suffa|مرتبے کے حامل افراد]]. {cite:istiab-alam-2002 p. 590}
 
-## رہائش اور وفات
-وہ [[place/al-sham|شام]] میں رہے اور وہیں 75ھ میں فوت ہوئے؛ بعض کہتے ہیں ابن الزبیر کے فتنے کے دوران فوت ہوئے۔ {cite:istiab-alam-2002 p. 590}
+## ان کی رہائش اور وفات
+رہائش [[place/al-sham|دمشق]] وہ وہاں پچھتر سال میں وفات پا گئے، اور کہا جاتا ہے: بلکہ، وہ ابن الزبیر کے مقدمے کے دوران فوت ہوئے۔ {cite:istiab-alam-2002 p. 590}
 
-## ان سے روایت کرنے والے
-صحابہ میں سے ابو رہم اور [[person/abu-umama-al-bahili|ابو امامہ]] نے، اور شام کے تابعین کی ایک جماعت نے ان سے روایت کی۔ {cite:istiab-alam-2002 p. 590}
+## جس نے اس کی طرف سے روایت کی
+ابو رحم نے صحابہ سے ان سے روایت کی اور [[person/abu-umama-al-bahili|ابو امامہ]]، اور شام کے لوگوں کے ایک گروہ نے ان سے روایت کی۔ {cite:istiab-alam-2002 p. 590}
+
+## ابن الاثیر کے مطابق: 'جنگل کا شیر'
+
+ابن الاثیر نے ارباد بن ساریہ السلمی کی سوانح حیات لکھی ہے، جس میں ذکر ہے کہ ان کا نام ابو نجیہ تھا، اور عبدالرحمن بن عمرو، جبیر ابن نوفیر، خالد بن مدان اور دیگر نے ان سے روایت کی، اور وہ لیونٹ میں رہتے تھے۔ {cite:usd-ghaba vol. 3 p. 516}
+
+عبدالرحمن ابن عمرو کی طرف سے خالد بن مدان سے گزرنے والی زنجیر سے روایت آتی ہے کہ الارباد نے فرمایا: رسول اللہ نے ہمیں ایک گہری نصیحت دی جس نے آنکھوں میں آنسو لے آئے اور دلوں کو بھر دیا۔ ایک شخص نے کہا: اے رسول اللہ، یہ الوداعی نصیحت ہے، تو انہوں نے ہمیں کیا وعدہ کیا ہے؟ ان کا جواب، جیسا کہ الارباد نے روایت کیا، یہ نصیحت تھی کہ اللہ سے ڈرو، سنو اور اطاعت کرو، چاہے حکمران حبشی غلام ہی کیوں نہ ہو، اور حاضرین کو بہت فرق نظر آئے گا، اور وہ نبی کی سنت اور صحیح راہ پر چلنے والے خلفاء کی سنت پر عمل کرے، اس پر قائم رہے اور نئی باتوں سے خبردار رہے۔ {cite:usd-ghaba vol. 3 p. 517}
+
+ابن الاثیر کہتے ہیں کہ الارباد سال 75 ہجری میں وفات پا گئے، اور کہا جاتا ہے کہ وہ ابن الزبیر کی فتنہ کے دوران وفات پا گئے۔ {cite:usd-ghaba vol. 3 p. 517}

@@ -2,8 +2,8 @@
 id: concept/asal
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/asal.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/asal.md}
 ---
 ## خلاصہ
 لغت میں، شہد وہ لعاب ہے جو خدا نے انسانوں کے علاج کے طور پر پیدا کیا؛ عرب یہ لفظ کسی بھی میٹھا چیز کے لیے استعمال کرتے ہیں جو انہیں ملے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11602}.

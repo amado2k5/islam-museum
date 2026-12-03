@@ -2,16 +2,16 @@
 id: person/bustam-ibn-qays
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/bustam-ibn-qays.md}
 ---
+## جائزہ
+بسطم بن قیس بن مسعود الشیبانی ⁦(صحابہ کے والد کی کائنات)⁩، جو ذو الجدیان کے نام سے جانے جاتے ہیں، ایک استاد [[group/banu-shayban|بنی شیبان]] قبل از اسلام دور میں۔ {cite:kamil-ibn-al-athir p.461}
 
-## خلاصہ
-بسطام بن قیس بن مسعود شیبانی، ابو الصہباء، ان کا لقب ذو الجدین تھا، اور جاہلیت میں [[group/banu-shayban|بنو شیبان]] کے سردار تھے {cite:kamil-ibn-al-athir p.461}.
+## ان کی رپورٹس
+ابن الاثیر کہتے ہیں کہ انہوں نے بنی الدبہ پر حملہ کیا اور جمال ملک بن المتفاق کو گرفتار کیا۔ {cite:kamil-ibn-al-athir p.461}
 
-## ان کے واقعات
-ابن اثیر ذکر کرتے ہیں کہ وہ بنو ضبہ پر حملہ آور ہوئے اور مالک بن المنتفق کے اونٹ پکڑ لیے {cite:kamil-ibn-al-athir p.461}.
+وہ سسٹر ڈے پر مارے گئے، جب وہ اپنے ساتھیوں کی حفاظت کرنے والوں کے پیچھے اپنے سیاہ گھوڑے زفران پر سوار تھے۔ ان کے بارے میں بہت شاعری لکھی گئی، اور عام لوگ کہتے تھے: "جاگنے کے دن، انہیں مہر لگا دی گئی۔" {cite:kamil-ibn-al-athir p.461}
 
-وہ شقیقہ کے دن قتل ہوئے، اور وہ لوگوں کے آخر میں اپنے سیاہ گھوڑے پر، جو زعفران کے نام سے مشہور تھا، اپنے ساتھیوں کی حفاظت کر رہے تھے۔ ان کے بارے میں بہت سے اشعار کہے گئے، اور عوام کہتے تھے کہ یومِ افاقہ میں بسطام کو ⁦(دشمن کے)⁩ حوالے کر دو {cite:kamil-ibn-al-athir p.461}.
-
-## نوٹ
-ان کی ولادت اور وفات کا سال ڈیٹا میں درج نہیں؛ اس کے لیے ایک اضافی ماخذ درکار ہے۔
+## نوٹس
+- ڈیٹا ان کی پیدائش یا وفات کے سال درج نہیں کرتا، جس کے لیے اضافی ماخذ کی ضرورت ہوتی ہے۔

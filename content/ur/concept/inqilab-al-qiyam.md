@@ -2,10 +2,11 @@
 id: concept/inqilab-al-qiyam
 lang: ur
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/inqilab-al-qiyam.md}
 ---
 ## خلاصہ
-شیخ اقدار کے الٹ جانے کے بارے میں ایک عبارت کی تشریح کرتے ہیں، جس میں نفس عقل کی جگہ، خواہش ہدایت کی جگہ، ظلم عدل کی جگہ، برائی نیکی کی جگہ، جہالت علم کی جگہ، ریا اخلاص کی جگہ، باطل حق کی جگہ اور خوشامد نصیحت کی جگہ لے لیتی ہے ⁦(needs_source: عبارت کا اصل ماخذ ریکارڈنگ میں نہیں بتایا گیا، اور آخری جوڑے ریکارڈنگ میں مضطرب ہیں)⁩۔ {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep02 00:13:00}
+شیخ ایک عبارت کو دوبارہ بیان کرتے ہیں جو اقدار کے بالکل مخالف ہے، جہاں روح عقل کی جگہ لے لیتی ہے، صحیح رہنمائی کی خواہش ہے، ناانصافی انصاف کی جگہ لے لیتی ہے، غلطیاں درست کی جاتی ہیں، جہالت علم ہے، سچائی ظاہر ہوتی ہے، جھوٹ سچ میں ہے، اور ادب نصیحت ہے (needs_source: the origin of the passage is not named in the recording, and the last pairs are garbled in the transcript). {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep02 00:13:00}
 
-## جو لوگ ایسے زمانے میں اشارہ پاتے ہیں
-شیخ کہتے ہیں کہ ایسے زمانے میں انہی الٹی صفات والے لوگوں کی طرف اشارہ کیا جاتا ہے اور غلبہ انہی کو حاصل ہوتا ہے، جبکہ پہلے معاملہ اس کے برعکس تھا اور اچھی صفات والے لوگ اشارہ پاتے تھے۔ {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep02 00:13:30}
+## جن کا ذکر انہوں نے غور و فکر کے دوران کیا
+شیخ کہتے ہیں کہ جن کے پاس یہ الٹی خصوصیات ہیں وہی اس دور میں حوالہ دیتے ہیں اور غالب رہتے ہیں، جبکہ پہلے اس کے برعکس تھا اور قابل تعریف خصوصیات رکھنے والوں کا ذکر کیا جاتا تھا۔ {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep02 00:13:30}

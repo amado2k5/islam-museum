@@ -2,26 +2,27 @@
 id: concept/lazward
 lang: ur
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/lazward.md}
 ---
 
 ## ماہیت اور انتخاب
-اس کی قوت لزاق الذہب جیسی ہے، ذرا کمزور۔ محقق کے حاشیے میں اسے ازوریت کا پتھر کہا گیا ہے {cite:canon-ibn-sina-print-v1 p.538}۔
+اس کی مضبوطی سنہری ویلڈنگ کی ہے، جو تھوڑی کمزور ہے۔ مدیر کے نوٹ میں اسے ایزورائٹ پتھر کہا گیا ہے۔ {cite:canon-ibn-sina-print-v1 p.538}.
 
 ## مزاج
-دوسرے درجے میں گرم اور تیسرے میں خشک {cite:canon-ibn-sina-print-v1 p.538}۔
+دوسری کلاس میں گرم اور تیسری کلاس میں خشک {cite:canon-ibn-sina-print-v1 p.538}.
 
-## افعال اور خواص
-اس میں چبھنے والی، گلانے والی اور جلا دینے والی قوت ہے، تیزی اور ہلکی قبض کے ساتھ، اور یہ جلاتا اور چھالے ڈالتا ہے {cite:canon-ibn-sina-print-v1 p.538}۔
+## افعال اور خصوصیات
+اس میں جلن، سڑن، اور جراثیم کشی کی طاقت ہوتی ہے جس میں تیزی اور ہلکی گرفت ہوتی ہے، اور یہ جلنے اور السر کا شکار بھی ہوتا ہے۔ {cite:canon-ibn-sina-print-v1 p.538}.
 
 ## زینت
-مسوں کو گرا دیتا ہے {cite:canon-ibn-sina-print-v1 p.538}۔
+مسے گرنے لگتا ہے {cite:canon-ibn-sina-print-v1 p.538}.
 
-## آنکھ
-پلکوں کے کناروں کو سنوارتا اور گھنا کرتا ہے؛ کہا گیا کہ یہ اس کی خاصیت ہے، اور یہ بھی کہ بالوں کے اچھے اگنے میں رکاوٹ بننے والے خراب اخلاط کو نکالنے کی وجہ سے {cite:canon-ibn-sina-print-v1 p.538}۔
+## آنکھوں کے اعضاء
+یہ پلکوں کے کناروں کو بہتر اور موٹا بناتا ہے؛ کہا جاتا ہے کہ یہ اس کی خاصیت ہے، اور یہ بھی کہا جاتا ہے کہ یہ خراب مرکبات کے اخراج سے پیدا ہوتا ہے جو بالوں کی نشوونما کو اچھی طرح روکتے ہیں {cite:canon-ibn-sina-print-v1 p.538}.
 
 ## سینہ اور سانس
-سانس پھولنے میں مفید ہے {cite:canon-ibn-sina-print-v1 p.538}۔
+سانس لینے میں دشواری میں مدد دیتا ہے {cite:canon-ibn-sina-print-v1 p.538}.
 
 ## اخراجی اعضاء
-پیشاب اچھی طرح جاری کرتا ہے، پی کر یا چڑھا کر، سودا اور خون میں ملی ہر گاڑھی چیز کو خارج کرتا ہے اور گردے کے درد میں مفید ہے {cite:canon-ibn-sina-print-v1 p.538}۔
+یہ پیشاب کو اچھی طرح فروغ دیتا ہے، چاہے آپ نشے میں ہوں یا ہچکچاہٹ، بلیک بائل اور گاڑھے خون کے ملے ہوئے کسی بھی چیز کو دور کرتا ہے، اور گردے کے درد میں مدد دیتا ہے {cite:canon-ibn-sina-print-v1 p.538}.

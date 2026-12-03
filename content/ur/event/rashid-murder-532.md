@@ -2,15 +2,16 @@
 id: event/rashid-murder-532
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/rashid-murder-532.md}
 ---
-## خلاصہ
-معزولی کے بعد [[person/al-rashid-billah|الراشد]] آذربائیجان کی طرف نکلے، پھر مراغہ، ہمدان اور اصفہان میں فساد کرتے رہے۔ پھر اصفہان کے باہر وہ سخت بیمار ہو گئے۔ {cite:tarikh-khulafa-minhaj-1434 p. 670}
+## جائزہ
+ان کی برطرفی کے بعد، [[person/al-rashid-billah|الرشید]] وہ آذربائیجان گئے اور مراگہ، ہمدان اور اصفہان میں بدعنوانی پھیلائی۔ اس کے بعد انہیں اصفہان کے باہر ایک سنگین بیماری ہو گئی۔ {cite:tarikh-khulafa-minhaj-1434 p. 670}
 
 ## قتل
-ان کے کچھ عجمی خادم، جو ان کے فراش تھے، ان کے پاس آئے اور چھریوں سے انھیں قتل کر دیا، 16 رمضان سنہ 532ھ کو، پھر وہ سب بھی قتل کر دیے گئے۔ ان کی چادر اور عصا قتل تک ان سے نہیں لیے گئے تھے، اس کے بعد وہ [[person/al-muqtafi-billah|المقتفی]] کے پاس لائے گئے۔ {cite:tarikh-khulafa-minhaj-1434 p. 670}
+غیر عربوں کا ایک گروہ جو اس کی خدمت کر رہا تھا، 16 رمضان 532 ہجری کو اندر آیا اور اسے چاقو سے قتل کر دیا، پھر سب کو قتل کر دیا گیا۔ انہوں نے اس سے چادر یا چھڑی نہیں لی جب تک کہ وہ مارا نہ گیا، پھر انہیں لایا گیا [[person/al-muqtafi-billah|ٹریکر]]. {cite:tarikh-khulafa-minhaj-1434 p. 670}
 
-عماد الکاتب نے ان کے بارے میں، جیسا کہ سیوطی نقل کرتے ہیں، کہا: «الراشد میں یوسف جیسی خوبصورتی اور حاتم جیسی سخاوت تھی»۔ {cite:tarikh-khulafa-minhaj-1434 p. 670}
+السیوتی نے مصنف عماد کا حوالہ دیا ہے جنہوں نے ان کے بارے میں کہا: "الرشید نے حسن الیوسفی کی سخاوت اور حاتم کی سخاوت سے لطف اٹھایا۔" {cite:tarikh-khulafa-minhaj-1434 p. 670}
 
-## ملاحظہ
-عیسوی تاریخ ہجری سے مشتق ہے۔
+## نوٹ
+گریگورین تاریخ ہجری کیلنڈر سے ماخوذ ہے۔

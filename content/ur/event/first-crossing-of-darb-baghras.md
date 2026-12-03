@@ -2,16 +2,17 @@
 id: event/first-crossing-of-darb-baghras
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/first-crossing-of-darb-baghras.md}
 ---
-## خلاصہ
-راویوں میں اختلاف ہے کہ درب بغراس کو سب سے پہلے کس نے عبور کیا۔ بلاذری تین اقوال نقل کرتے ہیں۔ {cite:futuh-buldan-maarif-1407}
+## جائزہ
+راوی اس بات پر اختلاف کرتے ہیں کہ سب سے پہلے بگرا گزرگاہ کس نے عبور کی۔ بالدھوری تین آراء پیش کرتی ہیں۔ {cite:futuh-buldan-maarif-1407}
 
-## اقوال
-بعض کہتے ہیں: [[person/maysara-ibn-masruq|میسرہ بن مسروق العبسی]] کو [[person/abu-ubayda-ibn-al-jarrah|ابو عبیدہ بن الجراح]] نے بھیجا۔ اس نے رومیوں کے ایک گروہ سے مقابلہ کیا، جن کے ساتھ غسان، تنوخ اور ایاد کے عرب تھے، اور انہیں شکست دی۔ پھر [[person/malik-al-ashtar|مالک الاشتر النخعی]] کمک کے طور پر اس سے آ ملے۔ {cite:futuh-buldan-maarif-1407}
+## آراء
+کچھ نے کہا: [[person/maysara-ibn-masruq|میسارہ بن مصراق العباسی]] بھیجا گیا [[person/abu-ubayda-ibn-al-jarrah|ابو عبیدہ ابن جراح]]. اس نے رومیوں کی فوجوں سے ملاقات کی، جن میں غسان، تنوخ اور ایاد کے عرب بھی شامل تھے، اور انہیں شکست دی۔ پھر [[person/malik-al-ashtar|میلوکریوس ایش ٹرے کا مالک]] میں اس کے ساتھ مدد کے طور پر شامل ہو گیا۔ {cite:futuh-buldan-maarif-1407}
 
-بعض کہتے ہیں: پہلے اسے [[person/umayr-ibn-sad|عمیر بن سعد الانصاری]] نے عبور کیا، جب وہ جبلہ بن الایہم کے معاملے کے لیے روانہ ہوا۔ {cite:futuh-buldan-maarif-1407}
+اور دوسروں نے کہا: جو سب سے پہلے اسے عبور کرے گا وہ ہے [[person/umayr-ibn-sad|عمیر بن سعد الانصاری]]، جب انہوں نے جبلا ابن ایام کا مقدمہ شروع کیا۔ {cite:futuh-buldan-maarif-1407}
 
-ابو الخطاب الازدی کہتے ہیں: انہیں خبر ملی کہ ابو عبیدہ خود موسمِ گرما کی مہم پر گئے، تو مصیصہ اور طرسوس سے گزرتے ہوئے زندہ تک پہنچے۔ اور دوسرے نے کہا: میسرہ کو بھیجا گیا، تو وہ زندہ تک پہنچا۔ {cite:futuh-buldan-maarif-1407}
+ابو الخطاب الازدی نے کہا: انہیں معلوم ہوا کہ ابو عبیدہ نے خود گرمیوں میں ایک چھاپہ مارا، مسیسا اور طرسوس سے گزرتے ہوئے زونڈا پہنچا۔ ایک اور نے کہا: انہوں نے بائیں ہاتھ بھیجا اور زونڈا پہنچ گئے۔ {cite:futuh-buldan-maarif-1407}
 
-یہ واقعہ [[event/conquest-of-syria|فتحِ شام]] کا حصہ ہے۔
+یہ ایونٹ [[event/conquest-of-syria|شام پر حملہ]].

@@ -1277,3 +1277,1282 @@ claims:
     agent: "Claude Code subagent (prose-gaps verifier, Sonnet 5.5)"
     state: done
     date: "2026-12-03"
+# Enrichment claims: append-only. See README.md. One entry per claim; never delete or rewrite another agent's entry,
+# change only the state, prs and note of your own (or append a new entry).
+claims:
+  - id: c-20261114-founder-held-musta-in
+    gap: ledger.open
+    class: ledger
+    slugs: [README-L22, README-L23, README-L24, README-L25, README-L26, README-L27, README-L28, README-L29, README-L30, README-L31, README-L32, README-L33, README-L34]
+    agent: orchestrator
+    state: blocked
+    date: 2026-11-14
+    reason: "needs founder: items under Not decided in docs/delegation/lane-ledgers/README.md; approval record dec-20261114-277"
+  - id: c-20261114-gemini-batch
+    gap: ledger.gemini
+    class: ledger
+    agent: orchestrator
+    state: blocked
+    date: 2026-11-14
+    reason: "needs Gemini: questions logged as GEMINI: lines are sent in batches through the founder; the orchestrator hands back verified answers, which you still verify against a primary source"
+  - id: c-20261115-b1-b1-enrich-place-24
+    gap: prose.missing.ar
+    class: place
+    slugs: [ray, humayma, ascalon, khujand, cija, mount-qasioun, amad, kharpoot, ayn-al-warda]
+    agent: B1 lane worker (Sonnet 5.5)
+    state: done
+    date: 2026-11-15
+  - id: c-20261115-b1-b1-enrich-place-25
+    gap: prose.missing.ar
+    class: place
+    slugs: [azaz, firozkoh, erci, diyala-river, biqa, eastern-arabia, persian-gulf, dayr-al-jathaliq, darzijan]
+    agent: B1 lane worker (Sonnet 5.5)
+    state: done
+    date: 2026-11-15
+  - id: c-20261116-oxford-islamic-studies-wayback
+    gap: source.family.pilot
+    class: source
+    slugs: [oxford-islamic-studies-online, oxford-dictionary-of-islam, internet-archive-defunct-sites]
+    agent: oxford lane worker (Sonnet 5.5)
+    state: done
+    date: 2026-11-16
+    note: "registration and pilot (3 entries); the remaining opr entry ids are listed in docs/delegation/library/oxford-islamic-studies-wayback.md for a later lane"
+  - id: c-20261116-b1-b1-enrich-place-27
+    gap: prose.missing.ar
+    class: place
+    slugs: [nahr-al-kalb, tebnine, sarvestan, sehwan, khabur-river, jurbadhaqan, dinavar-district, tyana, ishbiliya, mallorca, cuenca, ja-n-province]
+    agent: B1 lane worker (Sonnet 5.5)
+    state: done
+    date: 2026-11-16
+  - id: c-20261116-b1-b1-enrich-place-28
+    gap: prose.missing.ar
+    class: place
+    slugs: [fakhkh, harem, juwayn, pechina, huete, sahyun, salkhad, carthage, dara, caesarea-maritima, orontes-river, dvin]
+    agent: B1 lane worker (Sonnet 5.5)
+    state: done
+    date: 2026-11-16
+  - id: c-20261116-b1-b1-enrich-place-29
+    gap: prose.partial.ar
+    class: place
+    slugs: [hudaybiyya, dhu-al-hulayfa, al-karaj, nafta, saghaniyan, nihavand, ayn-al-tamr, dania, ukbara, marw-al-rudh]
+    agent: B1 lane worker (Sonnet 5.5)
+    state: done
+    date: '2026-11-16'
+  - id: c-20261116-b1-b1-enrich-place-30
+    gap: prose.partial.ar
+    class: place
+    slugs: [afra, shaqif-arnun, buhayrat-tabariyya, wabar, jabal-nafusa, munyat-ibn-al-khasib, samura, mazar, baylaqan, al-khandama]
+    agent: B1 lane worker (Sonnet 5.5)
+    state: done
+    date: '2026-11-16'
+  - id: c-20261116-b1-b1-enrich-place-31-partial
+    gap: prose.partial.ar
+    class: place
+    slugs: [barbastro, buhayrat-khwarazm, shimshat, al-musayla, tabarqa, qurya, lorca]
+    agent: B1 lane worker (Sonnet 5.5)
+    state: done
+    date: '2026-11-16'
+  - id: c-20261116-b1-b1-enrich-place-31-missing
+    gap: prose.missing.ar
+    class: place
+    slugs: [narbonne, evora, amedi, al-zabadani, volubilis]
+    agent: B1 lane worker (Sonnet 5.5)
+    state: done
+    date: '2026-11-16'
+  - id: c-20261116-b6-b6-oxford-1
+    gap: prose.missing.ar
+    class: place
+    slugs: [algeria, brunei, bulgaria, cameroon, canada, kosovo]
+    agent: B6 lane worker (Sonnet 5.5)
+    state: done
+    date: '2026-11-16'
+    note: "new trilingual prose from The Oxford Dictionary of Islam via Wayback (t125 e114 e377 e381 e406 e407 e1318 e1319); packet b6-oxford-1"
+  - id: c-20261116-b6-b6-oxford-1-enrich
+    gap: prose.partial
+    class: mixed
+    slugs: [al-barzakh, al-dimuqratiyya-wal-sharia, al-lawh-al-mahfuz, dar-al-islam, muwahhidun, al-lat, abd-al-rahman-al-kawakibi, aisha-abd-al-rahman, al-baladhuri, babur-mughal, khalid-muhammad-khalid, khayr-al-din-al-tunisi, muhammad-abu-zahra, mustafa-ibn-kamal-al-din-al-bakri, sayf-al-din-al-amidi, byzantine-empire, kashmir, aqiqah]
+    agent: B6 lane worker (Sonnet 5.5)
+    state: done
+    date: '2026-11-16'
+    note: "section added from The Oxford Dictionary of Islam via Wayback; packet b6-oxford-1"
+  - id: c-20261116-b6-b6-oxford-2
+    gap: prose.partial
+    class: mixed
+    slugs: [ahl-al-hall-wal-aqd, ajal, aql, asaba, astronomy, battle-lepanto-978, capitulations-941, banu-israil, berbers, abbas-mahmoud-al-aqqad, abd-el-krim, abraha, al-baydawi-abd-allah-ibn-umar, bahira, jamal-al-din-al-afghani, khurshid-ahmad-economist, musa-ibn-jafar-al-kazim, nana-asmau, qasim-amin, shah-abd-al-aziz-dihlawi, shaukat-ali, tunku-abdul-rahman, al-aqsa-mosque, alamut, aligarh]
+    agent: B6 lane worker (Sonnet 5.5)
+    state: done
+    date: '2026-11-16'
+    note: "section added from The Oxford Dictionary of Islam via Wayback; packet b6-oxford-2"
+  - id: c-20261116-b1-b1-enrich-place-32-partial
+    gap: prose.partial.ar
+    class: place
+    slugs: [marda, labla, ronda, manf, zamakhshar, rabigh, aydhab, dayr-al-jamajim, hisn-fayd, asfi, khiva, qarmasin]
+    agent: B1 lane worker (Sonnet 5.5)
+    state: done
+    date: '2026-11-16'
+  - id: c-20261116-b1-b1-enrich-place-33
+    gap: prose.partial.ar
+    class: place
+    slugs: [buwat, hamra-al-asad, tabala, usfan, muzdalifa, al-raji, sirwah, ayn-zarba, waddan, qalhat, ghadamis, sohar]
+    agent: B1 lane worker (Sonnet 5.5)
+    state: done
+    date: '2026-11-16'
+  - id: c-20261116-b6-b6-oxford-3
+    gap: prose.partial
+    class: mixed
+    slugs: [dar-al-islam, fitra, hajar-aswad, hanif, constitution-of-medina, dar-al-ulum, duruz, al-hallaj, al-hujwiri, chiragh-ali, farazdaq, ibn-al-farid, ibn-al-muqaffa, ibn-al-nadim, ibn-aqil, ibn-hisham, ibn-kathir, ibn-majah, central-asia, chad, china, fatawa-alamgiriyya]
+    agent: B6 lane worker (Sonnet 5.5)
+    state: done
+    date: '2026-11-16'
+    note: "section added from The Oxford Dictionary of Islam via Wayback; packet b6-oxford-3"
+  - id: c-20261116-b1-b1-enrich-place-34
+    gap: prose.partial.ar
+    class: place
+    slugs: [al-juhfa, al-kharrar, al-arj, dar-al-nadwa, dhat-anwat, dhu-amarr, thaniyyat-al-mirar, hulay, al-sirin, fayd, al-akhdar, al-salsal]
+    agent: B1 lane worker (Sonnet 5.5)
+    state: done
+    date: '2026-11-16'
+  - id: c-20261116-b6-b6-oxford-4
+    gap: prose.partial
+    class: mixed
+    slugs: [bayah, ihsan, battle-chaldiran-920, chishtiyya, ikhwan-al-safa, khalwatiyya, abd-al-hamid-ibn-badis, abd-al-razzaq-al-qashani, abdullah-ibn-saba, amin-ahsan-islahi, muhammad-ilyas-kandhlawi, al-azhar, caliphate-of-c-rdoba, futa-tooro, india, afsharid-dynasty, aghlabid-emirate, ayyubid-dynasty, buyid-dynasty, crimean-khanate, durrani-empire, fatimid-caliphate, hafsid-dynasty, khanate-of-bukhara, iftar]
+    agent: B6 lane worker (Sonnet 5.5)
+    state: done
+    date: '2026-11-16'
+    note: "section added from The Oxford Dictionary of Islam via Wayback; packet b6-oxford-4"
+  - id: c-20261116-b1-b1-enrich-place-35
+    gap: prose.partial.ar
+    class: place
+    slugs: [batn-marr, al-sunh, bir-ghars, bir-ana, khayf-bani-kinana, zarud, rafah, al-khurayba, rahqan, hammam-ayan, qasr-aws, marj-al-suffar]
+    agent: B1 lane worker (Sonnet 5.5)
+    state: done
+    date: '2026-11-16'
+  - id: c-20261116-b1-b1-enrich-place-36
+    gap: prose.partial.ar
+    class: place
+    slugs: [al-buwayb, zuwayla, sabitla, ajdabiyya, ansina, dalas, kalwadha, qatarrabul, arbus, al-ushmunayn, mussisa, al-falalij]
+    agent: B1 lane worker (Sonnet 5.5)
+    state: done
+    date: '2026-11-16'
+  - id: c-20261116-b6-b6-oxford-5
+    gap: prose.partial
+    class: mixed
+    slugs: [kazakhstan, ma-mingxin, janissaries, mahmal, makruh, abd-al-rahman-ibn-muhammad-ibn-al-ashath, ibn-jubayr-muhammad, ahmad-al-badawi, kalila-wa-dimna, ilhad, al-ayn, ahd, al-mahdi, mahram, mahr, mauritania, mir-damad, muezzin, mujtahid, muqarnas, mawlid-al-nabi, mesopotamia, mughal-empire, abu-mansur-al-maturidi, mongols]
+    agent: B6 lane worker (Sonnet 5.5)
+    state: done
+    date: '2026-11-16'
+    note: "section added from The Oxford Dictionary of Islam via Wayback; packet b6-oxford-5"
+  - id: c-20261116-b6-b6-oxford-6
+    gap: prose.partial
+    class: mixed
+    slugs: [niger, north-africa, najaf, nabi, naskh, minbar, al-masudi, qalandariyya, qadiriyya, dome-of-the-rock, zabur, rif, rif-war, nabi-and-rasul, ahmad-al-quduri, senegal, ruzbihan-al-baqli, sadaqah, al-shahrastani, mahmud-shaltut, sawda-bint-zama, sri-lanka, southeast-asia, sokoto-caliphate, abd-al-rauf-al-sinkili]
+    agent: B6 lane worker (Sonnet 5.5)
+    state: done
+    date: '2026-11-16'
+    note: "section added from The Oxford Dictionary of Islam via Wayback; packet b6-oxford-6"
+  - id: c-20261116-b1-b1-enrich-place-37
+    gap: prose.partial.ar
+    class: place
+    slugs:
+    - qudayd
+    - dhubab
+    - majanna
+    - al-rabadha
+    - zubala
+    - al-suqya
+    - awtas
+    - wadi-nakhla
+    - maan
+    - al-hijr
+    - radaa
+    - shabwa
+    agent: Devin subagent (SWE-2 Medium, Lane B1 worker)
+    state: done
+    date: '2026-11-16'
+  - id: c-20261116-b1-b1-enrich-place-38
+    gap: prose.partial.ar
+    class: place
+    slugs:
+    - jabala
+    - qina
+    - al-yamama
+    - hadramawt
+    - ahnas
+    - jannaba
+    - hit
+    - al-ruwayan
+    - raqqada
+    - baysan
+    - maysan
+    - rudis
+    agent: Devin subagent (SWE-2 Medium, Lane B1 worker)
+    state: done
+    date: '2026-11-16'
+  - id: c-20261116-b6-b6-oxford-7
+    gap: prose.partial
+    slugs:
+    - selim-iii-uthmani
+    - saad-al-din-al-taftazani
+    - taghut
+    - tahrif
+    - tajwid
+    - tanzania
+    - al-tanzih
+    - al-taqlid
+    - abu-hayyan-al-tawhidi
+    - ahmad-al-tijani
+    - timur-lang
+    - al-tirmidhi-muhammad-ibn-isa
+    - trinidad-and-tobago
+    - turkey
+    - shaykh-al-tusi
+    - uganda
+    - ukaz
+    - shah-waliullah-al-dahlawi
+    - al-wansharisi
+    - kutub-zahir-al-riwaya
+    - zahiri-madhhab
+    - zayd-ibn-ali
+    - zaydiyya
+    - zanzibar
+    - al-zaytuna-mosque
+    agent: Devin subagent (SWE-2 Medium, Lane B6 worker)
+    state: done
+    date: '2026-11-16'
+    note: section added from The Oxford Dictionary of Islam via Wayback; packet b6-oxford-7
+    class: mixed
+  - id: c-20261116-b1-b1-enrich-place-39
+    gap: prose.partial.ar
+    class: place
+    slugs:
+    - harrat-al-rajla
+    - arwad
+    - baniqya
+    - al-qatul
+    - al-jurf
+    - al-marghab
+    - al-muhammadiyya
+    - ani
+    - tudela
+    - tarifa
+    - jerez
+    - dhi-qar
+    agent: Devin subagent (SWE-2 Medium, Lane B1 worker)
+    state: done
+    date: '2026-11-16'
+  - id: c-20261116-b6-b6-oxford-8
+    gap: prose.partial
+    slugs:
+    - waraqa-ibn-nawfal
+    - al-zamakhshari
+    - zand-dynasty
+    - mothers-of-the-believers
+    - taziya
+    - urf
+    - wird-fiqh
+    - wudu
+    - zuhd
+    - zulm
+    - zaynab-bint-ali
+    - zaynab-bint-jahsh
+    - zaynab-bint-muhammad
+    - ali-zayn-al-abidin
+    - battle-of-yarmuk
+    - year-of-the-elephant-and-birth
+    - ziyarat-al-qubur
+    - battle-of-uhud
+    - umayyad-caliphate
+    - treaty-of-hudaybiyya
+    - umar-ibn-abd-al-aziz
+    - umar-ibn-al-khattab
+    - uthman-ibn-affan
+    - sulayman-al-qanuni
+    - al-tabari
+    agent: Devin subagent (SWE-2 Medium, Lane B6 worker)
+    state: done
+    date: '2026-11-16'
+    note: section added from The Oxford Dictionary of Islam via Wayback; packet b6-oxford-8
+    class: mixed
+  - id: c-20261116-b1-b1-enrich-place-40
+    gap: prose.partial.ar
+    class: place
+    slugs:
+    - qarqisiya
+    - suways
+    - ghadir-khumm
+    - al-ghaba
+    - al-nahrawan
+    - dhu-al-majaz
+    - dhu-al-ushayra
+    - al-talabiyya
+    - sawa
+    - masisa
+    - qudaid
+    agent: Devin subagent (SWE-2 Medium, Lane B1 worker)
+    state: done
+    date: '2026-11-16'
+  - id: c-20261116-b1-b1-enrich-place-41
+    gap: prose.partial.ar
+    class: place
+    slugs:
+    - taif
+    - hama
+    - hamadan
+    - tustar
+    - ubulla
+    - zaranj
+    - bust
+    - farghana
+    - aden
+    - sanaa
+    - daybul
+    - sijilmasa
+    agent: Devin subagent (SWE-2 Medium, Lane B1 worker)
+    state: done
+    date: '2026-11-16'
+  - id: c-20261116-b1-b1-enrich-place-42
+    gap: prose.partial.ar
+    class: place
+    slugs:
+    - khuttal
+    - taraz
+    - merv
+    - tlemcen
+    - gabes
+    - kashgar
+    - ghazna
+    - aleppo
+    - najran
+    - tunis
+    - oman
+    - basra
+    agent: Devin subagent (SWE-2 Medium, Lane B1 worker)
+    state: done
+    date: '2026-11-16'
+  - id: c-20261116-b1-b1-enrich-place-43
+    gap: prose.partial.ar
+    class: place
+    slugs:
+    - alexandria
+    - antakiya
+    - kufa
+    - samarra
+    - ifriqiya
+    - petra
+    - askalan
+    - khuzistan
+    - madinat-al-zahra
+    - siqilliya
+    - misr
+    - al-andalus
+    agent: Devin subagent (SWE-2 Medium, Lane B1 worker)
+    state: done
+    date: '2026-11-16'
+  - id: c-20261116-b1-b1-enrich-place-44
+    gap: prose.partial.ar
+    class: place
+    slugs:
+    - samarqand
+    - baghdad
+    - al-hira
+    - al-khawarnaq
+    - al-anbar
+    - nasibin
+    - al-jabiya
+    - ayla
+    - badr
+    - aghmat
+    - akhmim
+    - asyut
+    agent: Devin subagent (SWE-2 Medium, Lane B1 worker)
+    state: done
+    date: '2026-11-16'
+  - id: c-20261201-prose-gaps-claude-person-2
+    gap: prose
+    class: person
+    slugs: [abu-al-husayn-ibn-al-qattan, abu-ishaq-al-thalabi, abu-musa-al-madini, ahmad-ibn-umar-ibn-surayj, al-hafiz-fatimid, al-hariri, al-jubbai, al-malik-al-ashraf, al-malik-al-muazzam, al-muzani, al-rabi-ibn-sulayman-al-muradi, al-zahir-fatimid, ali-ibn-isa-al-rummani, ibn-abi-dhib, ibn-al-hajib, ibn-faris, ibn-tufayl, muqatil-ibn-sulayman, tutush]
+    agent: "Claude Code subagent (prose-gaps person, Sonnet 5.5)"
+    state: done
+    date: "2026-12-01"
+  - id: c-20261201-prose-gaps-claude-person-1
+    gap: prose
+    class: person
+    slugs: [abd-al-hamid-ii-uthmani, abdullah-ibn-abi-rabia, abdullah-ibn-al-husayn-al-rassi, abdullah-ibn-bustam, abu-al-zinad, ahmad-ibn-abbad-al-akili, al-daam-ibn-ibrahim, al-hadi-yahya-al-rassi, al-malik-al-afdal-ali, al-murtada-umar-almohad, al-mustain-cairo, al-mustakfi-i-cairo, al-mustamsik-cairo, al-mutasim, ghazan-khan, ibrahim-ibn-khalaf-ibn-tarif, mehmed-v-uthmani, said-ibn-al-as, selim-i-uthmani, ubayd-allah-ibn-ziyad, yasir-ibn-amir]
+    agent: "Claude Code subagent (prose-gaps person, Sonnet 5.5)"
+    state: done
+    date: "2026-12-01"
+  - id: c-20261201-prose-gaps-claude-misc-1
+    gap: prose
+    class: polity
+    slugs: [bahmani-sultanate, ghaznavid-empire, hindu-shahi, kartid-dynasty, khalji-dynasty, qutb-shahi-dynasty, rasulid-dynasty, saadi-dynasty, samanid-dynasty, sayyid-dynasty-delhi, tahirid-dynasty, tahirid-sultanate-yemen, tughlaq-dynasty, zengid-dynasty]
+    agent: "Claude Code subagent (prose-gaps misc, Sonnet 5.5)"
+    state: done
+    date: "2026-12-01"
+  - id: c-20261201-prose-gaps-claude-person-3
+    gap: prose
+    class: person
+    slugs: [ahmad-ibn-muhammad-governor-of-najran, al-bajuri-ibrahim-ibn-muhammad, al-buhuti-mansur-ibn-yunus, al-mamun-almohad, al-sakkaki, amr-ibn-kulthum, badr-al-din-lulu, baha-al-dawla, humayun-mughal, ibn-al-dahhak-rebel-at-khiwan-286, ibn-humayd-of-banu-al-harith-286, muhammad-ibn-said-ibn-yusuf, musab-ibn-al-zubayr, qutuz, safwan-ibn-al-muattal, sasaa-ibn-jafar-al-hamdani, yahya-ibn-said-al-qattan, lut, ishaq, salih, yahya, abd-al-aziz-ibn-marwan, jalinus, rustam-farrukhzad, wagdy-ghoneim]
+    agent: "Claude Code subagent (prose-gaps person, Sonnet 5.5)"
+    state: done
+    date: "2026-12-01"
+  - id: c-20261201-prose-gaps-claude-person-4
+    gap: prose
+    class: person
+    slugs: [abd-al-qadir-ibn-shaykh-aydarus, abu-shama-al-dimashqi, al-isfarayini-abu-ishaq-ibrahim, ali-ibn-ghaniya, ali-ibn-yusuf-al-murabiti, ibn-bajja, ibn-battal, ibn-rushd-al-jadd, ibrahim-al-harbi, qatada-ibn-idris-al-alawi, siraj-al-din-al-bulqini, arghun-khan, al-sadafi, roger-of-sicily]
+    agent: "Claude Code subagent (prose-gaps person, Sonnet 5.5)"
+    state: done
+    date: "2026-12-01"
+  - id: c-20261201-prose-gaps-claude-misc-2-polity
+    gap: prose
+    class: polity
+    slugs: [bavand-dynasty, hammudid-caliphate, kalbid-emirate, khwarazmian-empire, musafirid-dynasty, sulayhid-dynasty]
+    agent: "Claude Code subagent (prose-gaps misc, Sonnet 5.5)"
+    state: done
+    date: "2026-12-01"
+  - id: c-20261201-prose-gaps-claude-misc-2-group
+    gap: prose
+    class: group
+    slugs: [banu-mazyad, banu-uqayl, hudhayl, mutazila]
+    agent: "Claude Code subagent (prose-gaps misc, Sonnet 5.5)"
+    state: done
+    date: "2026-12-01"
+  - id: c-20261201-prose-gaps-claude-person-5
+    gap: prose
+    class: person
+    slugs: [abd-al-hamid-ibn-yahya, abu-al-hasan-al-shadhili, al-bara-ibn-marur, al-sanusi, hujr-ibn-adi, ishaq-al-mawsili, jarir-ibn-atiya, kharija-ibn-zayd-ibn-thabit, khuzayma-ibn-khazim, makhrama-ibn-nawfal, masud-ibn-mahmud, masud-ibn-muhammad-saljuqi, mistah-ibn-uthatha, muhammad-al-hattab, muhammad-ibn-abd-allah-ibn-tahir, musa-ibn-abdallah-ibn-khazim, qays-ibn-al-khatim, rawh-ibn-hatim, ubaydallah-ibn-abi-bakra, yazid-ibn-hatim, yusuf-al-nabhani]
+    agent: "Claude Code subagent (prose-gaps person, Sonnet 5.5)"
+    state: done
+    date: "2026-12-01"
+  - id: c-20261201-prose-gaps-claude-misc-3-polity
+    gap: prose
+    class: polity
+    slugs: [bornu-empire, hamdanid-emirate-of-aleppo, hussain-shahi-dynasty, ilyas-shahi-dynasty, kabardia, kingdom-of-baguirmi, lodi-dynasty]
+    agent: "Claude Code subagent (prose-gaps misc, Sonnet 5.5)"
+    state: done
+    date: "2026-12-01"
+  - id: c-20261201-prose-gaps-claude-misc-3-group
+    gap: prose
+    class: group
+    slugs: [al-bu-said, al-saud, bakil, banu-kilab, banu-nawfal-ibn-abd-manaf, hashid, iyad]
+    agent: "Claude Code subagent (prose-gaps misc, Sonnet 5.5)"
+    state: done
+    date: "2026-12-01"
+  - id: c-20261201-prose-gaps-claude-misc-4-polity
+    gap: prose
+    class: polity
+    slugs: [bruneian-sultanate, khanate-of-khiva, malacca-sultanate, marashi-dynasty, mataram-sultanate, nabhani-dynasty, ramadanid-emirate, samma-dynasty, sultanate-of-lahej, yogyakarta-sultanate]
+    agent: "Claude Code subagent (prose-gaps misc, Sonnet 5.5)"
+    state: done
+    date: "2026-12-01"
+  - id: c-20261201-prose-gaps-claude-misc-4-group
+    gap: prose
+    class: group
+    slugs: [giray-dynasty, guddala, hamadisha, nafzawah, nimatulliyya, qibjaq, suhrawardiyya, wazzaniyya, yasawiyya]
+    agent: "Claude Code subagent (prose-gaps misc, Sonnet 5.5)"
+    state: done
+    date: "2026-12-01"
+  - id: c-20261201-prose-gaps-claude-misc-5-polity
+    gap: prose
+    class: polity
+    slugs: [annazid-dynasty, ikhshidid-dynasty, ouaddai-empire, rawadid-dynasty, shaddadid-dynasty, sur-empire, yaruba-dynasty, ziyadid-dynasty]
+    agent: "Claude Code subagent (prose-gaps misc, Sonnet 5.5)"
+    state: done
+    date: "2026-12-01"
+  - id: c-20261201-prose-gaps-claude-misc-5-group
+    gap: prose
+    class: group
+    slugs: [banu-kalb]
+    agent: "Claude Code subagent (prose-gaps misc, Sonnet 5.5)"
+    state: done
+    date: "2026-12-01"
+  - id: c-20261201-prose-gaps-claude-person-6
+    gap: prose
+    class: person
+    slugs: [abd-al-wahid-ibn-zayd, abu-ali-ibn-abi-hurayra, abu-raja-al-utaridi, ahmad-al-hashimi, ahmad-al-sawi, ahmad-ibn-ibrahim-al-saruji, al-ajurri, al-barqani-ahmad-ibn-muhammad, al-dahhak-ibn-qays-al-fihri, al-zafir-fatimid, ali-al-jarim, ali-ibn-abi-bakr-al-haythami, badr-al-din-al-damamini, busr-ibn-said, masruq-ibn-al-ajda, muhammad-ibn-marwan, muhammad-ibn-yahya-al-dhuhli, musa-ibn-bugha, quraysh-ibn-badran, salih-ibn-ahmad-ibn-hanbal, yazid-ibn-abi-habib, yazid-ibn-abi-kabsha, yuhanna-ibn-masawayh, yusuf-al-dijwi, zufar-ibn-al-hudhayl]
+    agent: "Claude Code subagent (prose-gaps person, Sonnet 5.5)"
+    state: done
+    date: "2026-12-01"
+  - id: c-20261201-prose-gaps-claude-person-7
+    gap: prose
+    class: person
+    slugs: [al-hasan-al-saghani, al-haskafi-muhammad-ibn-ali, al-khatib-al-tibrizi, al-mutarrizi, al-ukbari-abu-al-baqa, al-zajjaj, ali-ibn-abd-al-barr-al-wanai, bishr-ibn-marwan, george-sale, ibn-usfur-al-ishbili, ibrahim-al-mawsili, ishaq-ibn-ibrahim-al-farabi, izz-al-din-farrukhshah, mahmud-sami-al-barudi, muhammad-abd-allah-draz, muhammad-ibn-raiq, nuh-ibn-nasr, nur-al-din-al-ujhuri, qadi-abd-al-wahhab-al-maliki, qasim-ibn-qutlubugha, said-ibn-mansur, shihab-al-din-al-ramli, sulayman-al-jamal, uthman-al-zaylai, yahya-ibn-yahya-al-tamimi]
+    agent: "Claude Code subagent (prose-gaps person, Sonnet 5.5)"
+    state: done
+    date: "2026-12-01"
+  - id: c-20261201-prose-gaps-claude-person-g1
+    gap: prose
+    class: person
+    slugs: [al-sadafi, arghun-khan, muhammad-abd-al-daim-al-jundi, nazir-ayyad, roger-of-sicily, siddiq-abubakar-iii]
+    agent: "Claude Code subagent (prose-gaps person, Sonnet 5.5)"
+    state: done
+    date: "2026-12-01"
+  - id: c-20261201-prose-gaps-claude-person-8
+    gap: prose
+    class: person
+    slugs: [abbad-ibn-ziyad, abdallah-ibn-sawar, abu-al-muhajir-dinar, abu-azza-al-jumahi, abu-bakr-ghulam-al-khallal, abu-hashim-al-jubai, abu-uthman-al-mazini, ahmad-al-hamlawi, ahmad-al-sharji-al-zabidi, ahmad-ibn-salman-al-najjad, al-birzali, al-fadl-ibn-rawh, al-kharaqi, al-malik-al-salih-ismail, al-maydani, al-mughira-ibn-al-muhallab, al-walid-ibn-utba-ibn-abi-sufyan, dawud-ibn-isa, hanbal-ibn-ishaq, hawdha-ibn-ali-al-hanafi, ibn-badran, jafar-al-khuldi, masud-ibn-haritha, taqi-al-din-umar, umar-ibn-abd-al-aziz-sadr-al-shahid]
+    agent: "Claude Code subagent (prose-gaps person, Sonnet 5.5)"
+    state: done
+    date: "2026-12-01"
+  - id: c-20261201-prose-gaps-claude-person-g3
+    gap: prose
+    class: person
+    slugs: [abd-al-rahman-sokoto, abu-bakr-atiku, abubakar-ii-sokoto, ahmad-al-rufai, ahmad-atiku, ali-babba, aliyu-karami, muhammadu-mai-turare, muhammadu-tambari, umaru-ibn-ali]
+    agent: "Claude Code subagent (prose-gaps person, Sonnet 5.5)"
+    state: done
+    date: "2026-12-01"
+  - id: c-20261201-prose-gaps-claude-person-g4
+    gap: prose
+    class: person
+    slugs: [abu-zura-al-razi, adud-al-din-al-iji, ahmad-muhammad-shakir, ahmad-rida, ala-al-din-khalji, bahlul-lodi, bayazid-i-yildirim, dara-shikoh, firuz-shah-tughluq, hamida-banu-begum, ibn-al-humam, jamal-al-din-al-mizzi, nadir-shah-afshar]
+    agent: "Claude Code subagent (prose-gaps person, Sonnet 5.5)"
+    state: done
+    date: "2026-12-01"
+  - id: c-20261201-prose-gaps-claude-person-g5
+    gap: prose
+    class: person
+    slugs: [ahmad-mukhtar-umar, zheng-he]
+    agent: "Claude Code subagent (prose-gaps person, Sonnet 5.5)"
+    state: done
+    date: "2026-12-01"
+  - id: c-20261201-prose-gaps-claude-person-g6
+    gap: prose
+    class: person
+    slugs: [al-adil-abdallah-almohad, al-mustansir-yusuf-almohad, al-muhtadid-yahya-almohad, abu-al-rabi-al-kilai, tashfin-ibn-ali, abd-allah-ibn-maslama-al-qanabi]
+    agent: "Claude Code subagent (prose-gaps person, Sonnet 5.5)"
+    state: done
+    date: "2026-12-01"
+  - id: c-20261201-prose-gaps-claude-person-g7
+    gap: prose
+    class: person
+    slugs: [shams-tabrizi, hafiz-al-shirazi, nasir-khusraw, ata-malik-al-juwayni, berke-khan, sultan-al-dawla, pir-reis-ahmad-ibn-muhyi-al-din, ahmad-al-suhrawardi, shawar]
+    agent: "Claude Code subagent (prose-gaps person, Sonnet 5.5)"
+    state: done
+    date: "2026-12-01"
+  - id: c-20261201-prose-gaps-claude-person-g8
+    gap: prose
+    class: person
+    slugs: [abu-abdallah-al-natili, abu-ali-al-khayyat, arfaja-al-bariqi, al-azraqi-muhammad-ibn-abd-allah, umayr-ibn-abi-waqqas, ribi-ibn-amir, nur-al-din-itr, sunan-ampel, jad-al-haqq-ali-jad-al-haqq]
+    agent: "Claude Code subagent (prose-gaps person, Sonnet 5.5)"
+    state: done
+    date: "2026-12-01"
+  - id: c-20261201-prose-gaps-claude-claude-person-g9
+    gap: prose
+    class: person
+    slugs: [hud, idris, abu-basir, abu-jandal-ibn-suhayl, haram-ibn-milhan, zinnira, zuhayr-ibn-abi-umayya, zuhra-ibn-hawiyya, marhab-al-yahudi]
+    agent: "Claude Code subagent (prose-gaps person, Sonnet 5.5)"
+    state: done
+    date: "2026-12-01"
+  - id: c-20261201-prose-gaps-claude-claude-person-g10
+    gap: prose
+    class: person
+    slugs: [abd-al-rahman-ibn-habib-al-fihri, abu-al-hasan-al-marini, abu-hilal-al-askari, baha-al-din-walad, al-qaim-cairo, husayn-ibn-ali-sharif-makkah, said-al-mutadid-almohad, qays-ibn-al-haytham, raja-ibn-haywa, yusuf-ibn-muhammad-al-hasani]
+    agent: "Claude Code subagent (prose-gaps person, Sonnet 5.5)"
+    state: done
+    date: "2026-12-01"
+  - id: c-20261201-prose-gaps-claude-claude-person-g11
+    gap: prose
+    class: person
+    slugs: [mustafa-iv-uthmani, ibrahim-dasuki, muhammadu-maccido, abd-al-rahman-rafat-al-basha, muhammad-hamza-ismail-al-haddad, muhyi-al-din-afifi-ahmad]
+    agent: "Claude Code subagent (prose-gaps person, Sonnet 5.5)"
+    state: done
+    date: "2026-12-01"
+  - id: c-20261201-prose-gaps-devin-building-1
+    gap: prose
+    class: building
+    slugs: [qarawiyyin, shaykhu-complex-cairo, jame-masjid-isfahan, three-doors-mosque-kairouan, masjid-al-shah-isfahan, jami-halab-al-kabir, zawiya-sabil-faraj-ibn-barquq, qalat-halab, darb-e-imam-isfahan, alcazar-seville, al-otrush-mosque-aleppo, al-attarine-madrasa]
+    agent: "Devin subagent (prose-gaps building, Archnet via Wayback)"
+    state: done
+    date: "2026-12-01"
+  - id: c-20261201-prose-gaps-devin-building-2
+    gap: prose
+    class: building
+    slugs: [abu-dulaf-mosque-samarra, al-khulafa-mosque-baghdad, alamut-castle, eski-saray-istanbul, generalife, great-mosque-mahdia, great-mosque-tinmal, haram-fatima-masuma-qum, khaneqah-sheikh-safi-ardabil, madrasa-of-granada, maqam-nabi-dawud, mashhad-khalid-hims, mustansiriyya-madrasa, qalat-dimashq, shah-chiragh-shiraz]
+    agent: "Devin subagent (prose-gaps building, EI2/TDV)"
+    state: done
+    date: "2026-12-01"
+  - id: c-20261201-prose-gaps-devin-place-1
+    gap: prose
+    class: place
+    slugs: [adra, al-madain, al-qays, al-rusafa, babil, barcelona, ghawr, haifa, harat, jurjaniyya, marw, monastir, russia, tarabulus-gharb]
+    agent: "Devin subagent (prose-gaps place, Yaqut/Idrisi/EI2)"
+    state: done
+    date: "2026-12-01"
+  - id: c-20261201-prose-gaps-devin-object-1
+    gap: prose
+    class: object
+    slugs: [maqam-ibrahim, tiraz-132-london, awraq-quran-abbasi, duranir-andalusiyya, kursi-quran, mihrab-isfahan, mosque-lamp-va-79400, ud-shami, qasa-firuz, sahn-furusiyya, tiraz-132-manchester, tiraz-132-moscow]
+    agent: "Devin subagent (prose-gaps object, museum APIs)"
+    state: done
+    date: "2026-12-01"
+  - id: c-20261202-prose-gaps-devin-building-3
+    gap: prose
+    class: building
+    slugs: [al-hamra-mosque-kufa, al-hannanah-mosque-najaf, al-madrasa-al-sadiyya, albanian-islamic-center-harper-woods, ali-bitchin-mosque, arnavut-pasha-bath-eger, bimaristan-al-muqtadiri, bimaristan-al-sayyida, dayr-al-naqi, dayr-al-tur, dayr-fayq, dayr-hind-al-aqdam, dayr-hizqil, divrigi-ulu-mosque, gedik-ahmet-pasha-hamam]
+    agent: "Devin subagent (prose-gaps building)"
+    state: done
+    date: "2026-12-02"
+  - id: c-20261202-prose-gaps-devin-place-2
+    gap: prose
+    class: place
+    slugs: [abarqawayh, abr-kawan, abrandas, adhana, adranto, afli, afsin, akharun, akhilu, akhrida, al-ahri, al-akjh, al-amshiyya, al-awsiyya-al-kubra, al-banas]
+    agent: "Devin subagent (prose-gaps place)"
+    state: done
+    date: "2026-12-02"
+  - id: c-20261202-prose-gaps-claude-claude-person-web-1
+    gap: prose
+    class: person
+    slugs: [al-ramahurmuzi, hafiz-osman, ibn-manzur, khunais-ibn-hudhaifa, tawfiq-al-hakim, uthman-iii-uthmani]
+    agent: "Claude Code subagent (prose-gaps person, Sonnet 5.5)"
+    state: done
+    date: "2026-12-02"
+  - id: c-20261202-prose-gaps-claude-person-9
+    gap: prose
+    class: person
+    slugs: [dawud-ibn-yazid-ibn-hatim, habib-ibn-al-muhallab, abdullah-ibn-atik, abu-mahdhura, al-hasan-ibn-sahl, al-mufaddal-ibn-al-muhallab, yazid-ibn-umar-ibn-hubayra, awana-ibn-al-hakam, al-malik-al-masud-ibn-al-kamil, al-salih-ismail-ibn-al-adil, al-tibi, amin-al-khuli, abd-al-rahman-al-sufi, abdallah-ibn-muawiya-ibn-abdallah-ibn-jafar, abdullah-ibn-al-zubayr-al-asadi, ahmad-ibn-nasr-al-khuzai, al-hurr-ibn-yazid, muhammad-ibn-al-ashath-al-khuzai, abdallah-al-battal, muhammad-ibn-al-ashath-al-kindi, ibrahim-ibn-al-mudabbir, abu-al-mahasin-yusuf-al-fasi, ali-al-muttaqi-hindi, abu-al-husayn-al-khayyat]
+    agent: "Claude Code subagent (prose-gaps person, Sonnet 5.5)"
+    state: done
+    date: "2026-12-02"
+  - id: c-20261202-prose-gaps-devin-building-4
+    gap: prose
+    class: building
+    slugs: [ahmadiyya-mosque-akhaltsikhe, great-mosque-djenne, haykal-kausan-farghana, hurmali-balkapan-hans, ishak-pasha-mosque-topkapi, islamic-center-of-cleveland-parma, islamic-cultural-center-tempe, jami-al-qarafa-mosque-cairo, kara-davut-pasha-mosque, kazancilar-mosque, khirbat-al-mafjar, kirkcu-hani, madrasah-al-kamiliya-cairo, qasr-al-shadiyakh, qasr-shams-al-muluk]
+    agent: "Devin subagent (prose-gaps building)"
+    state: done
+    date: "2026-12-02"
+  - id: c-20261202-prose-gaps-claude-misc-6-polity
+    gap: prose
+    class: polity
+    slugs: [keira-dynasty, muzaffarid-shahs-gujarat, quba-khanate, taifa-of-granada, taifa-of-murcia]
+    agent: "Claude Code subagent (prose-gaps misc, Sonnet 5.5)"
+    state: done
+    date: "2026-12-02"
+  - id: c-20261202-prose-gaps-claude-misc-6-group
+    gap: prose
+    class: group
+    slugs: [aq-qoyunlu, bayramiyya, kaysaniyya, khawlan-tribe, sufriyya]
+    agent: "Claude Code subagent (prose-gaps misc, Sonnet 5.5)"
+    state: done
+    date: "2026-12-02"
+  - id: c-20261202-prose-gaps-claude-misc-6-practice
+    gap: prose
+    class: practice
+    slugs: [dhikr, rihla-ilm]
+    agent: "Claude Code subagent (prose-gaps misc, Sonnet 5.5)"
+    state: done
+    date: "2026-12-02"
+  - id: c-20261202-prose-gaps-localmodel-person-1
+    gap: prose
+    class: person
+    slugs: [shihab-al-din-al-azazi, shaykh-jafar, shaykh-al-saduq, sharaf-al-din-ibn-al-rahbi, salik-ibn-salaka, safi-al-din-qashashi, sadullah-sadi, sadr-al-sharia-al-asghar]
+    agent: "localmodel (Ollama local models)"
+    state: done
+    date: "2026-12-02"
+  - id: c-20261202-prose-gaps-devin-object-2
+    gap: prose
+    class: object
+    slugs: [abwab-minbar, akbar-asad, akbar-jaymal, al-balqa, amira-qarura, amira-zarqa, anasir-mujawhara, ashiqan, awraq-mushaf-15, awraq-mushaf-950, awraq-quran-mamluk-bif, bahram-dilaram, bahram-hindi, balata-dimashq-1420, balata-dimashq-1550]
+    agent: "Devin subagent (prose-gaps object)"
+    state: done
+    date: "2026-12-02"
+  - id: c-20261202-prose-gaps-devin-object-3
+    gap: prose
+    class: object
+    slugs: [balata-dimashq-2, balata-dimashq-3, balata-ilkhaniyya, balata-iran-1200, balata-istanbul-1727, balata-kashan-1266, balata-kashan-1305, balata-kunya-1200, balata-kutahya-1733, balata-lutus, balata-qabr-kashan, balata-rajul-qarura, balata-rum-1200, balata-samarkand, balata-timuriyya]
+    agent: "Devin subagent (prose-gaps object)"
+    state: done
+    date: "2026-12-02"
+  - id: c-20261202-prose-gaps-devin-place-3
+    gap: prose
+    class: place
+    slugs: [al-ghayl-saada, al-hajar-najran, al-nil, allaf-yemen, bayt-bus-sanaa-yemen, bayt-dhud-yemen, constantine, hadaqan-sanaa-yemen, hawth-yemen, herat, hyderabad-deccan, jakarta, minas-najran, tarim, wasaha-yemen]
+    agent: "Devin subagent (prose-gaps place)"
+    state: done
+    date: "2026-12-02"
+  - id: c-20261202-prose-gaps-devin-building-6
+    gap: prose
+    class: building
+    slugs: [harun-al-rashid-mausoleum-tus, hassan-ii-mosque, imam-bukhari-memorial, ince-minaret-medrese, iskender-bey-mosque-giannitsa, khan-al-khalili, maqam-nabi-noah-hebron, mausoleum-of-hasan-al-basri, mosque-of-omar-jerusalem, nasrid-palaces-alhambra, nur-al-din-madrasa-damascus, tomb-of-isa-khan-delhi]
+    agent: "Devin subagent (prose-gaps building)"
+    state: done
+    date: "2026-12-02"
+  - id: c-20261202-prose-gaps-claude-person-10
+    gap: prose
+    class: person
+    slugs: [bashshar-ibn-burd, bishr-ibn-ghiyath-al-marisi, hammad-ibn-abi-hanifa, al-walid-ibn-tarif-al-shari, al-mustali-fatimid, ali-al-adawi-al-saidi, ibn-duqmaq, ibn-bashkuwal-khalaf, al-hasan-ibn-sufyan-al-nasawi, ahmad-ibn-yahya-tha-lab, abu-al-abbas-ibn-al-qass-al-tabari]
+    agent: "Claude Code subagent (prose-gaps person, Sonnet 5.5)"
+    state: done
+    date: "2026-12-02"
+  - id: c-20261202-prose-gaps-devin-place-4-sources
+    gap: prose
+    class: source
+    slugs: [architecture-uae-damluji-2006, banglapedia-dhaka, britannica-ionian-sea, britannica-okara, iranica-shatt-al-arab, lands-eastern-caliphate-le-strange-1905, lixus-nul-lamta-2023, lorimer-gazetteer-persian-gulf-ii-1908, nahr-al-dhahab-kamil-ghazi-1929, pak-archaeology-29, ranke-ottoman-spanish-1845, suma-oriental-1944, tdv-dakka, tdv-dubey, tdv-katar, tdv-malaka, tdv-mostar, tdv-sattularap, tdv-yedi-ada-cumhuriyeti, unesco-tl-khor-dubai-5662, unesco-whc-al-zubarah-1402, unesco-whc-melaka-george-town-1223, unesco-whc-old-bridge-mostar-946]
+    agent: "Devin subagent (prose-gaps place)"
+    state: done
+    date: "2026-12-02"
+  - id: c-20261202-prose-gaps-devin-place-4
+    gap: prose
+    class: place
+    slugs: [buzaa, dhaka, dubai, ionian-sea, lamta-maghreb, malacca, mostar, okara, qatar, shatt-al-arab]
+    agent: "Devin subagent (prose-gaps place)"
+    state: done
+    date: "2026-12-02"
+  - id: c-20261202-prose-gaps-devin-building-5-sources
+    gap: prose
+    class: source
+    slugs: [aleqt-daily, aljazeera-bhutto-mausoleum-2016, aljazeera-ibn-hanbal-shrine, almaqamat-royal-committee, alwatan-sa, azerbaijan-travel, azernews, greenpaktourism, ircica-tabrez-bazaar-inventory, masrtimes, media964-ahmad-ibn-hanbal, penang-traveltips, petra-gov-jordan, sembangkuala, sis-egypt-state-info, stdc-gos-pk, tdv-islamabad, tdv-nizameddin-evliya, unesco-mosul-nuri-excavation, unesco-tabrez-nomination-1346, unesco-whc-aleppo-soc-2025, visitmadinah-authority, wakafdiraja-sultan-idris, wikipedia-alinja-en, wikipedia-faisal-mosque-en]
+    agent: "Devin subagent (prose-gaps building)"
+    state: done
+    date: "2026-12-02"
+  - id: c-20261202-prose-gaps-devin-building-5
+    gap: prose
+    class: building
+    slugs: [abu-ubaidah-mosque-jordan-valley, ahmad-al-badawi-mosque, ahmad-ibn-hanbal-mosque, al-anbariyya-mosque, al-ghufran-royal-mausoleum, al-halawiyah-madrasa, alinja-tower, badshahi-mosque, bazaar-tabriz, bhutto-family-mausoleum, dargah-nizamuddin, faisal-mosque, great-mosque-of-al-nuri]
+    agent: "Devin subagent (prose-gaps building)"
+    state: done
+    date: "2026-12-02"
+  - id: c-20261202-prose-gaps-claude-person-11
+    gap: prose
+    class: person
+    slugs: [al-azdi-yahya-ibn-sadun, ibn-khalawayh, al-jawaliqi-abu-mansur-mawhub-ibn-ahmad, ibn-khafaja, usama-ibn-munqidh, abu-al-hasan-al-qabisi, bahaa-al-din-qaraqush, abd-al-aziz-al-daraki, abdallah-ibn-abd-al-hakam, salih-ibn-abd-al-quddus, al-harith-ibn-miskin, barkyaruq]
+    agent: "Claude Code subagent (prose-gaps person, Sonnet 5.5)"
+    state: done
+    date: "2026-12-02"
+  - id: c-20261202-prose-gaps-devin-building-8
+    gap: prose
+    class: building
+    slugs: [dayr-al-tur, dayr-fayq, dayr-hind-al-aqdam, dayr-hizqil, divrigi-ulu-mosque, gedik-ahmet-pasha-hamam, great-mosque-djenne, haykal-kausan-farghana, hurmali-balkapan-hans, ishak-pasha-mosque-topkapi, qasr-shams-al-muluk]
+    agent: "Devin subagent (prose-gaps building-8)"
+    state: done
+    date: "2026-12-02"
+  - id: c-20261202-prose-gaps-devin-object-4
+    gap: prose
+    class: object
+    slugs: [kisa-al-nabi, minbar-kutubiyya, tiraz-132-new-york, qadah-al-nabi, naal-al-nabi, tiraz-va-10, qita-tiraz-9, jahiz-tawus, makhutat-burda]
+    agent: "Devin subagent (prose-gaps object-4)"
+    state: done
+    date: "2026-12-02"
+  - id: c-20261202-prose-gaps-claude-person-12
+    gap: prose
+    class: person
+    slugs: [al-iraqi-al-khatib, thaalab, mujahid-al-din-qaymaz, ibrahim-ibn-hilal-al-sabi, al-naqqash-al-muqri, al-qanabi, uthman-ibn-said-al-anmati, ibn-shas-al-judhami, abu-ayyub-al-muryani, kathir-azza, al-yazidi-muhammad, dalaj-ibn-ahmad, ibn-al-qaysarani, bakkar-ibn-qutayba, tuways, muhammad-ibn-ahmad-ulaysh]
+    agent: "Claude Code subagent (prose-gaps person, Sonnet 5.5)"
+    state: done
+    date: "2026-12-02"
+  - id: c-20261202-prose-gaps-devin-building-7
+    gap: prose
+    class: building
+    slugs: [al-kadhimiya-mosque, itimad-ud-daulah-tomb, sidi-abderrahman-mosque-algiers, hagia-sophia-iznik, lusail-stadium, sandal-bedesten, uzunkopru-bridge, wadi-us-salaam, qasr-sindad, qasr-zaydan]
+    agent: "Devin subagent (prose-gaps building-7)"
+    state: done
+    date: "2026-12-02"
+  - id: c-20261202-prose-gaps-devin-place-5
+    gap: prose
+    class: place
+    slugs: [sawhan-najran, mihran, al-darb-banu-rabia-yemen, sabur, jazirat-ibn-umar, al-furat-city, sabal-sanaa-yemen, gao, marj-dabiq, kaskar, al-fur-medina, yarmuk, philippines, nakla-al-yamaniya, ghayman-sanaa-yemen]
+    agent: "Devin subagent (prose-gaps place-5)"
+    state: done
+    date: "2026-12-02"
+  - id: c-20261202-prose-gaps-devin-object-5
+    gap: prose
+    class: object
+    slugs: [kaaba-key-nuhad-es-said-13th-century, kaaba-key-nuhad-es-said-740, kas-minai, tiraz-zahir, balata-turkiya-13, balata-zahra, balata-zawj-1266, balatat-izniq-1600, bayt-bijapur, beaker-va-829, bir-toledo, bottle-va-340297, bottle-va-624, bottle-va-77052, bowl-va-209609]
+    agent: "Devin subagent (prose-gaps object-5)"
+    state: done
+    date: "2026-12-02"
+  - id: c-20261202-prose-gaps-claude-person-13
+    gap: prose
+    class: person
+    slugs: [umar-ibn-shabba, muhammad-ibn-fattuh-al-humaydi, al-shirazi-faqih, al-azjani-nasih-al-din-ahmad, al-baharzi-abu-al-qasim-ali, al-jarmi-salih-ibn-ishaq, ibn-al-haddad-al-misri, ibn-shahid-al-andalusi, ibn-barri-abd-allah-ibn-abi-al-wahsh, abd-al-wahhab-ibn-ali-al-baghdadi, abu-al-tayyib-tahir-ibn-abdallah, muafa-ibn-zakariya-al-jariri, azhari-muhammad-ibn-ahmad, ali-ibn-abd-al-ghani-al-fihri, ibn-al-arabi-muhammad, al-shantamari-yusuf-ibn-sulayman, abu-al-hakam-al-maghribi, abd-allah-ibn-al-sayyid-al-batalyawsi, al-qali, abu-al-abbas-al-nashi, al-baghdadi-abu-al-ala-sa-id-ibn-al-hasan, al-balkhi-abu-mashar-jafar-ibn-muhammad]
+    agent: "Claude Code subagent (prose-gaps person, Sonnet 5.5)"
+    state: done
+    date: "2026-12-02"
+  - id: c-20261202-prose-gaps-claude-misc-7-group
+    gap: prose
+    class: group
+    slugs: [bani-abd-al-wad, banu-al-aghlab, barghawata, bektashiyya, ghumara, ghuzz, hawwara, kutama, mawlawiyya, shadhiliyya]
+    agent: "Claude Code subagent (prose-gaps misc, Sonnet 5.5)"
+    state: done
+    date: "2026-12-02"
+  - id: c-20261202-prose-gaps-claude-misc-7-polity
+    gap: prose
+    class: polity
+    slugs: [samudra-pasai-sultanate, shaybanid-dynasty]
+    agent: "Claude Code subagent (prose-gaps misc, Sonnet 5.5)"
+    state: done
+    date: "2026-12-02"
+  - id: c-20261202-prose-gaps-localmodel-person-1b
+    gap: prose
+    class: person
+    slugs: [qutb-al-din-al-rawandi, nuaymi, muhdhab-al-din-al-rumi, muhammad-ibn-najah, muhammad-ibn-ishaq-al-fakihi, muhammad-ibn-abd-allah-ibn-al-barqi, jamal-al-din-al-sakuni, ibrahim-ibn-hamdan-al-taghlibi, ibn-yunus-al-hanbali, ibn-wakil-al-aqlishi, ibn-malik-al-hamawi, ibn-faraj-historian]
+    agent: "localmodel (Ollama local models)"
+    state: done
+    date: "2026-12-02"
+  - id: c-20261202-prose-gaps-devin-place-6
+    gap: prose
+    class: place
+    slugs: [al-ghayl-al-bawn-yemen, alab-sanaa-yemen, afqayn-yemen, al-rahba-sanaa, damghan, mankath-yemen, tawwaj, zabwa-sanaa-yemen, al-akhtut-yemen, al-bawn-yemen, al-kudr, al-numays-allaf-yemen, atwa-yemen, balis, dabil]
+    agent: "Devin subagent (prose-gaps place-6)"
+    state: done
+    date: "2026-12-02"
+  - id: c-20261202-prose-gaps-claude-person-14
+    gap: prose
+    class: person
+    slugs: [ghaylan-al-dimashqi, muhammad-al-khidr-husayn, al-lului, al-hamdani, thabit-qutna, al-jassas, al-humaydi-abd-allah-ibn-al-zubayr, ibn-abi-usaybia-ahmad, najm-al-din-al-tufi, zayn-al-din-ibn-naja, jalal-al-din-al-bulqini, umar-ibn-husayn-al-khiraqi, harmala-ibn-yahya, ibn-al-wardi, asim-ibn-adi, fakhr-al-dawla, al-barbahari-al-hasan-ibn-ali, ibn-al-khashshab-abd-allah, ibn-abd-al-zahir, turanshah, kamal-al-din-ibn-al-adim, al-wathiq-umar-cairo]
+    agent: "Claude Code subagent (prose-gaps person, Sonnet 5.5)"
+    state: done
+    date: "2026-12-02"
+  - id: c-20261202-prose-gaps-devin-building-9
+    gap: prose
+    class: building
+    slugs: [sagricilar-mosque, selcuk-hatun-mosque, seyh-vefa-turbesi, shama-wa-tama, shaykh-al-tusi-mosque-najaf, tahtakale-hamam-istanbul, tomb-of-askia, ulmas-al-hajib-mosque, western-wall, yarhisar-mosque, yavasca-sahin-mosque]
+    agent: "Devin subagent (prose-gaps building-9)"
+    state: done
+    date: "2026-12-02"
+  - id: c-20261202-prose-gaps-devin-building-10
+    gap: prose
+    class: building
+    slugs: [qarawiyyin, haram-fatima-masuma-qum, masjid-al-rifai, karatay-madrasa, sayyida-nafisa-mosque, shah-chiragh-shiraz, shaykhu-complex-cairo, adina-mosque-pandua, al-qubba-al-khadra, alamut-castle, generalife, jame-masjid-isfahan, madrasa-of-granada, maqam-nabi-dawud, masjid-aisha-tanim]
+    agent: "Devin subagent (prose-gaps building-10)"
+    state: done
+    date: "2026-12-02"
+  - id: c-20261202-prose-gaps-devin-object-6
+    gap: prose
+    class: object
+    slugs: [bottle-va-86652, bowl-va-281984, bowl-va-281990, bowl-va-85593, bowl-va-85594, bowl-va-85911, bowl-va-86480, bunduq-fitala, burtri-alemghir, burtri-asaf-khan, burtri-muhammad-ali, burtri-qutb-shah, burtri-tahmasb, chand-bibi, cup-va-182982]
+    agent: "Devin subagent (prose-gaps object-6)"
+    state: done
+    date: "2026-12-02"
+  - id: c-20261202-prose-gaps-claude-person-15
+    gap: prose
+    class: person
+    slugs: [abu-al-qasim-al-shabi, abu-yala-al-saghir, mahmud-al-marghinani, ibrahim-al-dabbagh, yusuf-al-khalidi, muhammad-ibn-yusuf-al-warraq, ibn-al-kharrat, ibn-al-labbad, ali-al-rimawi, ali-ibn-muhammad-al-manufi, ibn-al-dubaythi, abd-al-wahhab-ibn-arabshah, sayf-al-din-al-mashtub, ismail-ibn-ishaq-al-qadi, yahya-ibn-ali-ibn-ghaniya, abu-hakim-al-nahrawani, jafar-ibn-uthman-al-mushafi, ibn-quzman, qawam-al-din-al-kaki]
+    agent: "Claude Code subagent (prose-gaps person, Sonnet 5.5)"
+    state: done
+    date: "2026-12-02"
+  - id: c-20261202-prose-gaps-claude-person-16
+    gap: prose
+    class: person
+    slugs: [ibn-al-gharas, ubaydallah-ibn-mamar, muhammad-ibn-qasim-al-qassar-al-fasi, al-shurunbulali, ibrahim-ibn-ali-al-ahdab, al-abbi-muhammad, ahmad-al-maghribi-al-rashidi, hasan-ibn-umran-al-batih, ibn-ajrum-muhammad, al-shaqundi, ibn-sahl-abu-asbagh-isa, al-walid-ibn-muslim, ahmad-ibn-muhammad-al-qamuli, ibn-khayr-al-ishbili, al-fanari-shams-al-din, mansur-al-namri, ahmad-ibn-said-al-darimi]
+    agent: "Claude Code subagent (prose-gaps person, Sonnet 5.5)"
+    state: done
+    date: "2026-12-02"
+  - id: c-20261202-prose-gaps-claude-person-17
+    gap: prose
+    class: person
+    slugs: [ibn-sudun, jamal-al-din-ibn-fadlan, yusuf-al-findalawi, ibn-al-qaisarani, al-udhri, yahya-ibn-umar-al-talibi, maghlatay-ibn-qalij, abd-al-qadir-al-nuaymi, al-malik-al-mansur-hajji, saad-al-dawla-sharif, yahya-ibn-tamim, al-tarithithi-qutb-al-din, qutb-al-din-muhammad-ibn-zangi, nasrallah-al-azhari-al-iskandari, ibn-al-maghribi-al-wazir, ibn-naqiya, shihab-ibn-ulayf, al-furani, harun-ibn-al-munajjim, ali-ibn-muslim-al-sulami]
+    agent: "Claude Code subagent (prose-gaps person, Sonnet 5.5)"
+    state: done
+    date: "2026-12-02"
+  - id: c-20261202-prose-gaps-claude-vast-1
+    gap: prose
+    class: person
+    slugs: [abd-al-ali-al-lucknawi, abd-al-rahman-al-sharbini, abd-al-rahman-ibn-ziyad-ibn-anam, abu-al-hajjaj-al-balawi, abu-hatim-ahmad-al-razi, ahmad-ibn-uways, al-ashraf-inal, al-husayn-ibn-zikrawayh, al-jabari-abu-ishaq-ibrahim-ibn-umar, al-mutasim-ibn-sumadih, al-nasir-muhammad-ibn-qaytbay, al-nuwaji, al-zaki-al-barzali, hibat-allah-ibn-al-barizi, ibn-al-fuwati, ibn-al-majdi, ibn-hijja-al-hamawi, ismail-al-hadrami, musa-ibn-abd-al-malik-al-isbahani, najm-al-din-al-kubra]
+    agent: "Claude Code subagent (prose-gaps person, Sonnet 5.5)"
+    state: done
+    date: "2026-12-02"
+  - id: c-20261202-prose-gaps-localmodel-person-2
+    gap: prose
+    class: person
+    slugs: [ibn-budayr, ibn-abi-tayyi, ibn-abi-tahir-tayfur, burhan-al-din-ibn-al-qayyim, burhan-al-din-al-jabari, ali-ibn-ishaq-al-zahi, ala-al-din-fanari, al-zarkashi-al-hanbali, al-mudliji, al-bundari, al-ashiri-al-sinhaji, ahmad-ibn-ubayya-al-maqdisi, ahmad-ibn-nasr-al-shadhai]
+    agent: "localmodel (Ollama local models)"
+    state: done
+    date: "2026-12-02"
+  - id: c-20261202-prose-gaps-devin-place-7
+    gap: prose
+    class: place
+    slugs: [caesarea-of-cappadocia, damavand, karawi-banu-rabia-yemen, khaqan, malwa, masabadhan, nizamiyya, sabat, samh-yemen, shama, sur-lubnan, thath-yemen, wadan, wadi-muhassir, warwar-yemen, zahr-yemen, al-haira-hamdan-yemen, al-kiraj, al-rumiyya, al-subaytiyya]
+    agent: "Devin subagent (prose-gaps place-7)"
+    state: done
+    date: "2026-12-02"
+  - id: c-20261202-prose-gaps-claude-person-18
+    gap: prose
+    class: person
+    slugs: [abu-al-hasan-al-bakri-egypt, ibn-al-qattan-al-misri, ubayd-allah-ibn-maruf, ibn-al-sammak, sulayman-ibn-dawud-al-hashimi, yahya-ibn-ayyub-al-maqabiri, adi-ibn-adi-al-kindi, jafar-ibn-shakir-al-saigh, ibn-barri-ali-ibn-muhammad, al-zahir-yahya-rasulid, al-muthanna-ibn-al-sabbah, ibrahim-ibn-yazid-al-taymi, al-asad-ibn-mammati, ibn-samun, al-nami, ibn-zubada, al-atawi, abu-bakr-al-yafai-qadi, abu-muhammad-abd-allah-ibn-muhammad-al-khwarazmi-al-bafi, al-husayn-ibn-al-fadl-al-bajali, al-mursi-lawraqi, sad-al-din-ibn-arabi, abd-allah-ibn-dinar]
+    agent: "Claude Code subagent (prose-gaps person, Sonnet 5.5)"
+    state: done
+    date: "2026-12-02"
+  - id: c-20261202-prose-gaps-claude-person-19
+    gap: prose
+    class: person
+    slugs: [idris-ibn-idris, musa-ibn-kab-al-tamimi, sulayman-al-bujayrami, al-isnawi-abd-al-rahim, al-aziz-ghiyath-al-din-muhammad, ali-al-akbar-ibn-al-husayn, ibn-atham-al-kufi-ahmad-ibn-muhammad, ibn-al-jazzar-ahmad, bayram-al-thani-muhammad, bilal-ibn-abi-burda, muhammad-ibn-talha-al-sajjad, al-jawzajani-ibrahim-ibn-yaqub, ibn-al-athir-imad-al-din, al-rabi-ibn-sabih, abdallah-ibn-buraydah, abd-al-malik-ibn-rifaa-al-fahmi, abd-al-qadir-al-baghdadi, abd-allah-al-shabibi, abu-bakr-ibn-abi-al-qasim-al-ahdal, ahmad-ibn-mustafa-ibn-al-khawja, abd-al-rahman-ibn-rustum, al-amidi-al-hasan-ibn-bishr]
+    agent: "Claude Code subagent (prose-gaps person, Sonnet 5.5)"
+    state: done
+    date: "2026-12-02"
+  - id: c-20261202-prose-gaps-localmodel-person-3
+    gap: prose
+    class: person
+    slugs: [ahmad-ibn-ibrahim-al-dawraqi, ahmad-ibn-hasan-al-nahwi, ahmad-ibn-al-nadr, ahmad-ibn-al-haim, abu-uthman-al-maghribi, abu-talib-yahya, abu-talib-al-zaynabi, abu-talib-abd-al-qadir-al-yusufi, abu-said-al-jannabi, abu-sahl-ibn-ziyad, abu-rabi-al-ilaqi, abu-jafar-al-hashmi, abu-ismail-muhammad-ibn-ismail-al-sulami, abu-ishaq-al-marwazi, abu-hamid-al-marwazi]
+    agent: "localmodel (Ollama local models)"
+    state: done
+    date: "2026-12-02"
+  - id: c-20261202-prose-gaps-devin-place-8
+    gap: prose
+    class: place
+    slugs: [al-bir-al-muattala-wal-qasr-al-mashid, al-buris-dimashq, al-dardur, al-dimas, al-funt, al-ghadir-maghrib, al-ghayt, al-hait-al-muhit, al-hamma-ifriqiya, al-hawraa, al-ijana, al-jafar-oasis, al-kahf-wal-raqim, al-kalbaniyya, al-khattl, al-madhar, al-mahfuza, al-mahjara, al-manhi, al-manjashaniyya]
+    agent: "Devin subagent (prose-gaps place-8)"
+    state: done
+    date: "2026-12-02"
+  - id: c-20261202-prose-gaps-devin-object-7
+    gap: prose
+    class: object
+    slugs: [cup-va-183373, dabus-hindi, dagger-and-sheath-va-158359, dagger-hilt-va-156857, dagger-va-15481, dalla-istanbul, damascus-room-met, darawish-raqis, darbazan-hamadan, dawa-asal, daymun-muqayyad, dish-va-111824, dish-va-118201, dish-va-185858, dish-va-283689]
+    agent: "Devin subagent (prose-gaps object-7)"
+    state: done
+    date: "2026-12-02"
+  - id: c-20261202-prose-gaps-devin-object-8
+    gap: prose
+    class: object
+    slugs: [dish-va-85947, dish-va-86500, dish-va-86655, divana-husayn, dumluj-dhahab, eid-sada, ewer-va-120695, fanus-9, farhad-shirin, fat-habbus, fata-ruman, finjan-kutahya-1725, footed-bowl-va-85377, ghita-qabr-bursa, ghita-qabr-bursa-2]
+    agent: "Devin subagent (prose-gaps object-8)"
+    state: done
+    date: "2026-12-02"
+  - id: c-20261202-prose-gaps-claude-vast-2
+    gap: prose
+    class: person
+    slugs: [abd-al-malik-al-sadi, abu-yusuf-yaqub-marini, ahmad-faris-al-shidyaq, al-biqai-ibrahim-ibn-umar, al-mutamid-ibn-abbad, al-qadi-al-fadil, al-qaylawi, ali-mubarak-pasha, amr-ibn-al-layth, hunayn-ibn-ishaq, ibn-al-nahwi, ibn-ayyash, ibn-jirjis, ibn-zaghdan, ibrahim-hashem, mahmud-kabadu]
+    agent: "Claude Code subagent (prose-gaps person, Sonnet 5.5)"
+    state: done
+    date: "2026-12-02"
+  - id: c-20261202-prose-gaps-localmodel-person-4
+    gap: prose
+    class: person
+    slugs: [abu-hafs-al-bazzar, abu-bakr-ibn-faris, abu-al-hasan-ali-nouri, abu-abd-al-rahman-al-muayti, abdallah-ibn-jafar-al-himyari, abd-al-rahman-al-adhrai]
+    agent: "localmodel (Ollama local models)"
+    state: done
+    date: "2026-12-02"
+  - id: c-20261202-prose-gaps-claude-vast-3
+    gap: prose
+    class: person
+    slugs: [abd-al-azim-al-mundhiri, abd-al-malik-ibn-qatan-al-fihri, abd-al-malik-ibn-siraj, abdullah-ibn-abi-umayya, abu-al-arab-al-tamimi-muhammad, abu-al-hasan-al-saghir, abu-al-hasan-ibn-al-marzuban, abu-firas-al-hamdani, abu-hadrad-al-aslami, ahmad-ibn-abd-al-rahim-ibn-al-iraqi, ahmad-ibn-yusuf-al-tifashi, al-junayd-ibn-muhammad, al-mundhir-ibn-amr, al-rammadi-yusuf-ibn-harun, al-tai-billah, al-tilimsani-al-sharif-muhammad-ibn-ahmad]
+    agent: "Claude Code subagent (prose-gaps person, Sonnet 5.5)"
+    state: done
+    date: "2026-12-02"
+  - id: c-20261202-prose-gaps-claude-vast-4
+    gap: prose
+    class: person
+    slugs: [abu-ali-al-tabari-al-hasan-ibn-al-qasim, abu-hamid-al-barawi, ahmad-ibn-arus, ahmad-ibn-attash, ahmad-ibn-harun-al-rashid, al-asili-abu-muhammad-abd-allah, al-babarti-akmal-al-din, al-barzanji-jafar, al-bazdawi-abu-al-yusr-muhammad, al-husayn-ibn-al-dahhak-al-khali, al-istakhri-abu-said-al-hasan, al-jahshiyari-abu-abd-allah-muhammad-ibn-abdus, al-jawad-yunus, al-mundhir-andalusi, al-mursi, al-tabbani-jalal-al-din-ibn-ahmad, al-tanasi-muhammad-ibn-abd-allah]
+    agent: "Claude Code subagent (prose-gaps person, Sonnet 5.5)"
+    state: done
+    date: "2026-12-02"
+  - id: c-20261202-prose-gaps-claude-vast-5
+    gap: prose
+    class: person
+    slugs: [amir-ibn-fuhayra, amir-ibn-rabia, bakhraq-muhammad-ibn-umar, ibn-al-bitar-abu-muhammad-abd-allah-ibn-ahmad, ibn-al-rumiyya, ibn-al-tilmidh, ibn-durayd, ibn-jabir-al-andalusi-muhammad, ibn-jama-a-badr-al-din, kharija-ibn-hudhafa, mari-al-karmi, muayyad-dawud-rasulid, tawfiq-abu-al-huda]
+    agent: "Claude Code subagent (prose-gaps person, Sonnet 5.5)"
+    state: done
+    date: "2026-12-02"
+  - id: c-20261202-prose-gaps-claude-vast-6
+    gap: prose
+    class: person
+    slugs: [al-sari-al-raffa, asad-ibn-al-furat, asbagh-ibn-al-faraj, ashhab-ibn-abd-al-aziz, baybars-al-mansuri-rukn-al-din, bishr-ibn-al-bara, hibat-allah-ibn-al-akfani, ibn-abi-zamanayn, ibn-al-dabbagh, ibn-al-hajj-al-tujibi, ibn-al-khalkhali-shams-al-din-muhammad-ibn-muzaffar, ibn-al-labbana, ibn-al-yasamin, ibn-hamid]
+    agent: "Claude Code subagent (prose-gaps person, Sonnet 5.5)"
+    state: done
+    date: "2026-12-02"
+  - id: c-20261202-prose-gaps-claude-vast-7
+    gap: prose
+    class: person
+    slugs: [ibn-iyas-muhammad-ibn-ahmad, ibn-khalil-al-dimashqi-abu-al-hajjaj-yusuf, ibn-masdi, ibn-zarqun, khubayb-ibn-issaf, maqil-ibn-yasar, mughith-al-rumi, muhammad-ibn-abd-allah-bulayhid, mujalli-ibn-jumay, muqallad-ibn-nasr-al-kinani, najm-al-din-al-ghazzi, rafi-ibn-al-mala, sad-ibn-khawla, said-al-andalusi, salah-al-din-al-alai]
+    agent: "Claude Code subagent (prose-gaps person, Sonnet 5.5)"
+    state: done
+    date: "2026-12-02"
+  - id: c-20261202-prose-gaps-devin-place-9
+    gap: prose
+    class: place
+    slugs: [al-miyanij, al-muallaqa, al-mudhar, al-mudhayyib, al-mughitha, al-munakkab, al-munarij, al-nashastaj, al-nawasa, al-qasaba-kawar, al-quwayah, al-rami, al-samaghan, al-shawt, al-shiz, al-shuaybiyya, al-tahiriyya-khwarazm, al-wahat-al-dakhila, al-wahat-al-kharija, al-zabuqa]
+    agent: "Devin subagent (prose-gaps place-9)"
+    state: done
+    date: "2026-12-02"
+  - id: c-20261202-prose-gaps-claude-vast-8
+    gap: prose
+    class: person
+    slugs: [abd-al-rahman-ibn-abra, abd-allah-ibn-al-saib, abdallah-ibn-bahina, abdul-hakim-sialkoti, al-nasimi-al-manzilawi, al-ubshithi-sulayman, hizir-bey, ibn-futays, shihab-al-din-al-khafaji, suraqah-al-bariqi]
+    agent: "Claude Code subagent (prose-gaps person, Sonnet 5.5)"
+    state: done
+    date: "2026-12-02"
+  - id: c-20261202-prose-gaps-claude-vast-9
+    gap: prose
+    class: person
+    slugs: [abu-sad-al-naysaburi, abu-zayd-al-dabusi, al-hakam-ibn-hazn-al-kulafi, al-husri-abu-ishaq-ibrahim-ibn-ali, al-talamanke, amr-ibn-bana, amr-ibn-salama-al-jarmi, dhu-al-shamalayn, hasan-ibn-umar-al-shatti, husam-al-din-al-abiwardi, husayn-al-jisr, husayn-al-ushari, ibn-abd-al-razzaq-efendi, ibn-abi-al-isba, ibn-abi-jamra, ibn-al-ayni, ibn-al-fahham, ibn-al-furfur]
+    agent: "Claude Code subagent (prose-gaps person, Sonnet 5.5)"
+    state: done
+    date: "2026-12-02"
+  - id: c-20261202-prose-gaps-claude-vast-11
+    gap: prose
+    class: person
+    slugs: [muayyad-ibn-al-qalansi, muhammad-al-hajwi-al-tha-alibi, muhammad-al-ruhuni, muhammad-al-shubrawi, muhammad-al-tafilalti, muhammad-ibn-abd-al-hadi, muhammad-ibn-al-walid-al-zubaydi, muhammad-ibn-al-yunini, muhammad-ibn-ali-al-ansari-al-jayyani, muhammad-ibn-buri, muhammad-ibn-dawud-ibn-al-jarrah, muhammad-ibn-hazim-al-bahili, muhammad-ibn-ibrahim-tabataba, muhammad-ibn-ishaq-al-saghani, muhammad-ibn-mahran, muhammad-ibn-mustafa-bayram, muhammad-ibn-sad-al-din-habashi]
+    agent: "Claude Code subagent (prose-gaps person, Sonnet 5.5)"
+    state: done
+    date: "2026-12-02"
+  - id: c-20261202-prose-gaps-claude-vast-10
+    gap: prose
+    class: person
+    slugs: [ibn-al-lahham, ibn-al-qawba, ibn-al-sai, ibn-amir-hajj, ibn-bint-al-maylaq, ibn-dawud-al-hilli, ibn-tahman, isa-ibn-dab, ishaq-al-ilthi, izz-al-din-abd-al-hadi, jan-balat, kamal-al-din-al-ghazzi, khalil-al-faradisi, majd-al-din-al-barmawi, majd-al-din-al-kinani, majd-al-din-ibn-daqiq, maytham-al-tammar, mihyar-al-daylami, muammar-ibn-abbad]
+    agent: "Claude Code subagent (prose-gaps person, Sonnet 5.5)"
+    state: done
+    date: "2026-12-02"
+  - id: c-20261202-prose-gaps-claude-vast-12
+    gap: prose
+    class: person
+    slugs: [ibn-iyaz-jamal-al-din, ibn-khaqan-al-qaysi-al-fath, ibn-qani-al-baghwi, ibn-rawaha-646, ibn-shakir-al-kutubi, ibn-thabit-al-zamzami, ibn-ziyad-al-nisaburi, ibn-zuhra-al-husayni, ibrahim-al-damiri-maliki, ibrahim-al-shadhili-misri, ibrahim-al-tarabulusi, ibrahim-al-zayyat, ibrahim-ibn-al-qalqashandi, ibrahim-ibn-muflih-mufti, ibrahim-ibn-sad-al-zuhri, ibrahim-ibn-yahya-al-ansari-al-mursi, ilyas-al-qarmani, ilyas-ibn-habib, imad-al-din-ibn-al-shaykh]
+    agent: "Claude Code subagent (prose-gaps person, Sonnet 5.5)"
+    state: done
+    date: "2026-12-02"
+  - id: c-20261202-prose-gaps-claude-vast-14
+    gap: prose
+    class: person
+    slugs: [lutfullah-al-tawqani, mabad-al-mughanni, madyan-al-qusuni, muhammad-ibn-ahmad-al-rahuni, muhammad-ibn-umar-al-tunisi, muhammad-tawfiq-al-bakri, muhibb-al-din-al-khatib, muhibb-allah-ibn-abd-al-shakur, muhyi-al-din-ibn-al-ghazali, muhyi-al-din-ibn-fadlan, muin-al-din-ibn-juwayni, mujahid-al-din-ibn-adnba, mujir-al-din-yaqub, mukhtar-ibn-mahmud-al-zahidi, mulla-hasan-al-bazzaz, mus-ab-al-khushani, musa-ibn-ishaq-al-ansari]
+    agent: "Claude Code subagent (prose-gaps person, Sonnet 5.5)"
+    state: done
+    date: "2026-12-02"
+  - id: c-20261202-prose-gaps-devin-object-9
+    gap: prose
+    class: object
+    slugs: [al-hajar-al-aswad, ardabil-carpet, bayad-wa-riyad, baysunghur-shahnameh, book-of-felicity, davari-shahnameh, florence-shahnameh, griffin-pisa, hazz-idn-hall, hunting-carpet-poldi, ibriq-blacas, ibriq-korning, jahangir-sufi-shaikh, mosul-ewer-1246, mushaf-birmingham]
+    agent: "Devin subagent (prose-gaps object-9)"
+    state: done
+    date: "2026-12-02"
+  - id: c-20261202-prose-gaps-devin-place-10
+    gap: prose
+    class: place
+    slugs: [ala-dagh, alburkan, alsh-elche, alwa, ancona, andarab, angers, aqlibah, ard-al-asbahaniyyin, arsah, ashura-island, askanja, astrik, astur, atbash, athrubi, atrasa, awbakin]
+    agent: "Devin subagent (prose-gaps place-10)"
+    state: done
+    date: "2026-12-02"
+  - id: c-20261202-prose-gaps-claude-vast-13
+    gap: prose
+    class: person
+    slugs: [isa-ibn-aban, isa-ibn-abd-al-aziz-al-jaziri, ishaq-al-nubakhti, ishaq-ibn-al-furat, ishaq-ibn-bishr, ismail-ibn-muhammad-al-ajluni, ismail-ibn-sawdakin, izz-al-din-al-maqdisi, izz-al-din-ibn-al-saigh, jafar-al-khatti, jafar-ibn-al-mubashshir, jafar-ibn-harb, jait-muhammad-al-aziz-ibn-yusuf, jamal-al-din-ibn-jarir, karim-al-jabari, karima-umm-al-kiram, katila-al-harbi, khalil-ibn-muhammad-al-aqfahsi-abu-al-safa, khallaf-abd-al-wahhab-ibn-abd-al-wahid]
+    agent: "Claude Code subagent (prose-gaps person, Sonnet 5.5)"
+    state: done
+    date: "2026-12-02"
+  - id: c-20261202-prose-gaps-claude-concept-1
+    gap: prose
+    class: concept
+    slugs: [ruqba-fiqh, rabiba-fiqh, rahan-fiqh, wasm-fiqh, ratq-fiqh, rusgh-fiqh, rutubah-fiqh, rifada-fiqh, yalamlam-fiqh, radkh-fiqh, rawaj-fiqh]
+    agent: "Claude Code subagent (prose-gaps concept, Sonnet 5.5)"
+    state: done
+    date: "2026-12-02"
+  - id: c-20261202-prose-gaps-claude-work-1-work
+    gap: prose
+    class: work
+    slugs: [uddat-al-milimmat, thimar-al-maqasid, wasail-al-shia, unwan-al-sharaf-al-wafi, unwan-al-majd-fi-tarikh-najd, tatir-al-misham, tashrih-al-aflak, tarikh-i-bayhaq, zubdat-al-halab, uqud-al-luluyya-fi-tarikh-al-dawla-al-rasuliyya, tafsirat-al-ahmadiyya, tanwir-al-miqbas, tajil-al-manfaa-bi-zawaid-rijal-al-aimma-al-arbaa, shifa-al-gharam, tarikh-al-jahmiyya-wal-mutazila]
+    agent: "Claude Code subagent (prose-gaps work, Sonnet 5.5)"
+    state: done
+    date: "2026-12-02"
+  - id: c-20261202-prose-gaps-claude-vast-15
+    gap: prose
+    class: person
+    slugs: [ibn-bakr-muhammad-ibn-yahya, ibn-barrajan-abd-al-salam, ibn-batish, ibn-bukayr-abu-abd-allah-al-husayn-ibn-ahmad, ibn-durustawayh, ibn-hasnun, mustafa-al-bakri, mustafa-al-ruhaybani, muzaffar-shah-gujarat, naftawayh, najib-al-haddad, najib-ibn-al-awd, nasir-al-din-al-qaymuri, nasr-ibn-muzahim, qasim-ibn-isa-ibn-naji, qassam-al-harithi, qays-ibn-zuhayr]
+    agent: "Claude Code subagent (prose-gaps person, Sonnet 5.5)"
+    state: done
+    date: "2026-12-02"
+  - id: c-20261202-prose-gaps-claude-vast-16
+    gap: prose
+    class: person
+    slugs: [abd-al-aziz-ibn-abi-salama-al-umari, abd-al-ghani-ibn-said-al-azdi, abd-al-rahman-ibn-muhammad-ibn-al-ashath, abd-al-rahman-ibn-yamur-al-dili, abd-allah-ibn-nawfal, abd-allah-ibn-qurt, abd-allah-ibn-yazid-ibn-hisn-al-awsi, abdallah-ibn-makhrama, abdallah-ibn-wahb-al-misri, abu-abd-allah-al-khatan, abu-al-jawaiz-al-wasiti, abu-al-mahasin-al-shawwa, abu-al-tayyib-ibn-salama, abu-ali-al-hatimi, abu-bakr-muhammad-ibn-abd-allah-al-sayrafi]
+    agent: "Claude Code subagent (prose-gaps person, Sonnet 5.5)"
+    state: done
+    date: "2026-12-02"
+  - id: c-20261202-prose-gaps-claude-vast-17
+    gap: prose
+    class: person
+    slugs: [abu-basra-al-ghifari, abu-dalama, abu-marthad-al-ghanawi, abu-usayd-al-saidi, al-abshitay-ahmad, al-ansari-al-sarqusti-ismail, al-arghiyani, al-baghdadi-malik-al-nuhat-al-hasan-ibn-safi, al-barmawi-shams, al-buwayti, al-fariqi, al-farisi-ibn-shahuya]
+    agent: "Claude Code subagent (prose-gaps person, Sonnet 5.5)"
+    state: done
+    date: "2026-12-02"
+  - id: c-20261203-prose-gaps-claude-vast-18
+    gap: prose
+    class: person
+    slugs: [al-ghazzi-ibrahim, al-halimi-abu-abd-allah-al-husayn-ibn-al-hasan, al-hamdani-abu-al-faraj, al-hamidh, al-harith-ibn-hatib-ibn-al-harith, al-harith-ibn-nawfal, al-humaydi-muhammad-ibn-futuh, al-husayn-ibn-ali-al-maghribi, al-ifliili-ibrahim-ibn-muhammad, al-irbad-ibn-sariya, al-jayyani-al-husayn-ibn-muhammad, al-kharaqi-umar-ibn-al-husayn, al-khuwayyi-abu-al-abbas-shams-al-din-ahmad, al-kindi-abu-al-yumn, al-kiya-al-harrasi-ali-ibn-muhammad, al-malik-al-zahir-ghazi, al-muhajir-ibn-ziyad]
+    agent: "Claude Code subagent (prose-gaps person, Sonnet 5.5)"
+    state: done
+    date: "2026-12-03"
+  - id: c-20261203-prose-gaps-claude-vast-19
+    gap: prose
+    class: person
+    slugs: [al-numan-ibn-muqarrin, al-qadai-muhammad-ibn-salama, al-qadi-al-rashid-al-aswani, al-thaalibi, al-thamanini-abu-al-qasim-umar-ibn-thabit, al-urjani, al-zafir-al-qadi, amr-ibn-masada, aq-sunqur-al-hajib, bakhtiyar-izz-al-dawla, bashir-ibn-al-khasasiyya, bashir-ibn-sad-al-ansari, bishr-ibn-al-mutamir, buri-ibn-ayyub, fakhr-al-dawla, faraj-ibn-qasim-ibn-lubb, hasan-celebi-fanari, hisham-ibn-muawiya-al-darir]
+    agent: "Claude Code subagent (prose-gaps person, Sonnet 5.5)"
+    state: done
+    date: "2026-12-03"
+  - id: c-20261203-prose-gaps-claude-vast-20
+    gap: prose
+    class: person
+    slugs: [ibn-al-abbar-muhammad, ibn-al-banna, ibn-al-dayri, ibn-al-furat, ibn-al-khayyat, ibn-al-sallar, ibn-al-sawwadi, ibn-al-shihna, ibn-awn-hanafi, ibn-babak, ibn-bisal, ibn-fahd-jar-allah-muhibb-al-din-muhammad, ibn-hudhayl-yahya, ibn-janah-abd-al-aziz-al-janabadhi, ibn-kannan, ibn-khatib-sarmin, ibn-khumays-husayn-ibn-nasr, ibn-kulayb]
+    agent: "Claude Code subagent (prose-gaps person, Sonnet 5.5)"
+    state: done
+    date: "2026-12-03"
+  - id: c-20261203-prose-gaps-claude-vast-21
+    gap: prose
+    class: person
+    slugs: [ibn-manda-al-abdi, ibn-muflih-burhan, ibn-nubata-al-misri, ibn-rawaha-izz, ibn-sakra, ibn-shuayb-al-siqilli, ibn-unayn, ibn-waki-al-tinnisi, ibn-wathiq, ibrahim-al-halabi, ibrahim-ibn-mubarakshah, irbili-ahmad-ibn-musa, isa-ibn-muhanna, ishaq-ibn-dawud-habashi, iskandar-al-barudi]
+    agent: "Claude Code subagent (prose-gaps person, Sonnet 5.5)"
+    state: done
+    date: "2026-12-03"
+  - id: c-20261203-prose-gaps-claude-vast-22
+    gap: prose
+    class: person
+    slugs: [ismail-ibn-abdallah-al-salihi, iyad-ibn-zuhayr, jamal-al-din-al-qasimi, jamil-ibn-abdallah-al-udhri, khalid-ibn-khudash, khatib-zada-al-rumi, khaythama-ibn-sulayman-al-atrabulusi, mahmud-ibn-buri, muayyad-ahmad-ibn-inal, muhammad-al-shaykh-al-sadi, muhammad-ibn-abbad-al-qadi, muhammad-ibn-ali-al-jawad, muhammad-tatar, muin-al-din-ibn-bundar, muqatil-ibn-atiyya, mustakimzade-sulayman, qabisa-ibn-al-mukhariq]
+    agent: "Claude Code subagent (prose-gaps person, Sonnet 5.5)"
+    state: done
+    date: "2026-12-03"
+  - id: c-20261203-prose-gaps-claude-vast-23
+    gap: prose
+    class: person
+    slugs: [aban-al-raqqashi, aban-ibn-uthman, abd-al-aziz-al-alawi, abd-al-aziz-al-dabbagh, abd-al-aziz-al-darawardi, abd-al-aziz-ibn-yahya-al-kinani, abd-al-barr-ibn-al-shihna, abd-al-ghaffar-al-qazwini, abd-al-ghafir-al-farisi, abd-al-ghani-al-rafii, abd-al-ghani-ibn-nuqa, abd-al-hamid-ibn-abd-al-rahman-ibn-zayd-ibn-al-khattab, abd-al-hamid-ibn-badis, abd-al-haqq-dihlawi, abd-al-jabbar-al-hamadhani, abd-al-jabbar-al-jumurd]
+    agent: "Claude Code subagent (prose-gaps person, Sonnet 5.5)"
+    state: done
+    date: "2026-12-03"
+  - id: c-20261203-prose-gaps-claude-vast-24
+    gap: prose
+    class: person
+    slugs: [abd-al-jalil-al-bali, abd-al-karim-ibn-tawus, abd-al-latif-al-baghdadi, abd-al-majid-al-sivasi, abd-al-malik-al-muzaffar-ibn-abi-amir, abd-al-malik-ibn-adi-al-istarabadhi, abd-al-malik-ibn-habib, abd-al-malik-ibn-salih, abd-al-masih-ibn-amr, abd-al-mughith-al-harbi, abd-al-muhsin-al-suri, abd-al-qadir-al-rahawi, abd-al-qadir-al-sabki, abd-al-qadir-al-tabari-makki, abd-al-qahir-al-jurjani]
+    agent: "Claude Code subagent (prose-gaps verifier, Sonnet 5.5)"
+    state: done
+    date: "2026-12-03"
+  - id: c-20261203-prose-gaps-claude-vast-26
+    gap: prose
+    class: person
+    slugs: [sitt-al-qudat, sudayy-ibn-ajlan-al-bahili, sulayman-ibn-al-mughira, sulayman-ibn-muhammad-al-hawwat, sulayman-ibn-musa-al-ashdaq, sulayman-ibn-yasar, sultan-al-balabakki, sultan-mahmud-ibn-muhammad, tahir-al-jazairi, tahir-ibn-abdallah, taj-al-din-al-sami, tamim-ibn-al-muizz-badis, taqi-al-din-ibn-abi-al-yusr, tarrad-al-zaynabi, taymur-ahmad-ibn-ismail, thabit-ibn-amr, thiqa-al-dawla-ibn-al-anbari, thumama-ibn-ashras, tughri-birdi-al-zahiri, tuman-bay-i, ubayd-allah-ibn-al-husayn-al-jallab]
+    agent: "Claude Code subagent (prose-gaps person, Sonnet 5.5)"
+    state: done
+    date: "2026-12-03"
+  - id: c-20261203-prose-gaps-claude-vast-27
+    gap: prose
+    class: person
+    slugs: [ubaydallah-ibn-al-mahdi, ubaydallah-ibn-yahya-ibn-khaqan, ubaydallah-ibn-ziyad-ibn-zubyan, umar-ibn-ubaydallah-ibn-mamar, umm-al-baha-fatima, umm-al-khayr-fatima, ummat-al-wahid, umran-ibn-shahin, usama-ibn-sharik, uthman-ibn-abd-al-haqq-marinid, uthman-ibn-said-al-darimi, uthman-ibn-sanad-al-basri, uwaym-ibn-saida, wasif-al-turki, yahya-ibn-watthab, yahya-ibn-yahya-al-ghassani, yahya-ibn-yaman, yala-ibn-muhammad-al-yafrani, yamut-ibn-al-muzarri, yaqub-al-dawraqi]
+    agent: "Claude Code subagent (prose-gaps person, Sonnet 5.5)"
+    state: done
+    date: "2026-12-03"
+  - id: c-20261203-prose-gaps-claude-vast-25
+    gap: prose
+    class: person
+    slugs: [abd-al-rahman-abu-zayd-al-fasi, abd-al-rahman-al-dakhil, abd-al-rahman-al-ghafiqi, abd-al-rahman-al-hulwani, abd-al-rahman-al-sadi, abd-al-rahman-al-tha-alibi, abd-al-rahman-ibn-abi-layla, abd-al-rahman-ibn-attab-al-qurtubi, sad-ibn-ubayd, said-ibn-makhlad, salama-ibn-aslam, shihab-ahmad-ibn-mughli, shihab-al-abir, shihab-al-din-al-abbadi, shihab-al-din-al-suhrawardi, shihab-al-din-ibn-taymiyya, shihab-turki-tarabulsi, shuayb-ibn-harb, shuayb-ibn-harb-al-madaini, shurayk-ibn-abd-allah-al-nakhai, sibt-al-khiyat, siraj-al-din-makki-haramayn]
+    agent: "Claude Code subagent (prose-gaps person, Sonnet 5.5)"
+    state: done
+    date: "2026-12-03"
+  - id: c-20261203-prose-gaps-claude-vast-28
+    gap: prose
+    class: person
+    slugs: [abd-al-rahman-ibn-khalid, abd-al-rahman-ibn-mahdi, abd-al-rahman-ibn-rabia, abd-al-rahman-iii-al-nasir, abd-al-rahman-shaykhizade, abd-al-rauf-al-manawi, abd-al-razzaq-al-bitar, abd-al-razzaq-ibn-abd-al-qadir, abd-al-salam-al-laqani, abd-al-salam-ibn-abd-al-qadir, abd-al-wahhab-al-shirazi, abd-al-wahhab-ibn-abd-al-qadir, abd-al-wahhab-ibn-sulayman, abd-al-wahid-al-marrakushi, abd-al-wahid-ibn-ashir, abd-al-warith-ibn-sufyan, abd-allah-al-fakihi, abd-allah-ibn-abi-malika, abd-allah-ibn-miqdad-al-aqfahsi, abd-allah-ibn-muhammad-cordova]
+    agent: "Claude Code subagent (prose-gaps person, Sonnet 5.5)"
+    state: done
+    date: "2026-12-03"
+  - id: c-20261203-prose-gaps-claude-vast-29
+    gap: prose
+    class: person
+    slugs: [abd-allah-ibn-salih-al-ajli, abd-allah-ibn-tahir, abd-allah-ibn-yazid-al-khatmi, abdallah-al-ghalib-al-sadi, abdallah-al-shabrawi, abdallah-al-suwaydi, abdallah-al-yunini, abdallah-ibn-abi-bakr-hazm, abdallah-ibn-ahmad-marinid, abdallah-ibn-al-hasan, abdallah-ibn-amir-al-yahsibi, abdallah-ibn-awn-al-kharraz, abdallah-ibn-budayl, abdallah-ibn-ibad, abdallah-ibn-khabbab, abdallah-ibn-muhammad-al-shinshawri, abdallah-ibn-muti-al-adawi, abdallah-ibn-yahya-al-kindi, abdallah-ibn-yusuf-al-juwayni, abdallah-ibn-zaydun, abdul-ghani-al-jamil, abdullah-al-yafii, abdullah-al-zawawi]
+    agent: "Claude Code subagent (prose-gaps verifier, Sonnet 5.5)"
+    state: done
+    date: "2026-12-03"
+  - id: c-20261203-prose-gaps-claude-vast-32
+    gap: prose
+    class: person
+    slugs: [abu-ali-al-shalubin, abu-ali-al-thaqafi, abu-ali-al-tusi, abu-ali-ibn-duwayra, abu-ali-ibn-khayran, abu-ali-lahiq-al-artahi, abu-amir-al-azdi, abu-amir-al-rahib, abu-amir-muhammad-ibn-ahmad-al-balawi, abu-asim-al-abbadi, abu-asim-al-nabil, abu-awn-abd-allah-ibn-awn, abu-bakr-al-dinawari, abu-bakr-al-haddad-yamani, abu-bakr-al-khwarazmi, abu-bakr-al-marrudhi, abu-bakr-al-naysaburi-ibn-ziyad, abu-bakr-al-shafii-muhaddith, abu-bakr-al-shashi, abu-bakr-ash-shahid-hafsid, abu-bakr-ibn-abd-al-baqi, abu-bakr-ibn-abd-al-rahman-ibn-al-harith, abu-bakr-ibn-al-jaabi, abu-bakr-ibn-al-mundhir-al-nisaburi]
+    agent: "Claude Code subagent (prose-gaps verifier, Sonnet 5.5)"
+    state: done
+    date: "2026-12-03"
+  - id: c-20261203-prose-gaps-claude-vast-30
+    gap: prose
+    class: person
+    slugs: [abdullah-ibn-abi-hadrad, abdullah-ibn-muflih, abkarius-iskandar-ibn-yaqub, abu-abd-allah-al-shii, abu-ahmad-al-askari, abu-ahmad-al-musawi, abu-al-ala-ibn-zuhr, abu-al-anbas-al-saymari, abu-al-atahiyya, abu-al-ayna, abu-al-bakhtari-ibn-hisham, abu-al-baqa-al-kafawi, abu-al-faraj-al-maqdisi-hanbali, abu-al-faraj-al-shirazi-al-hanbali, abu-al-fath-abdus, abu-al-fath-al-haddad-al-isbahani, abu-al-fath-al-karajki, abu-al-fath-ibn-al-taawidhi, abu-al-ghanaim-al-narsi, abu-al-ghayth-ibn-jamil, abu-al-hasan-al-damaghani]
+    agent: "Claude Code subagent (prose-gaps verifier, Sonnet 5.5)"
+    state: done
+    date: "2026-12-03"
+  - id: c-20261203-prose-gaps-claude-vast-31
+    gap: prose
+    class: person
+    slugs: [abu-al-husayn-al-maqdisi-zahid, abu-al-jarud, abu-al-khayr-al-alai, abu-al-mahasin-al-ruyani, abu-al-mawahib-al-tunisi, abu-al-muin-al-nasafi, abu-al-muzaffar-al-samani, abu-al-najib-al-suhrawardi, abu-al-nasr-al-khatib, abu-al-rabi-al-asqalani, abu-al-rabi-sulayman-marinid, abu-al-saib-utba-hamadhani, abu-al-salt-al-andalusi, abu-al-saraya, abu-al-tufayl-amir-ibn-wathila, abu-al-waqt-al-sijzi, abu-ali-al-daqqaq, abu-ali-al-farisi, abu-ali-al-hasan-ibn-hamkan-al-hamadhani, abu-ali-al-hashimi, abu-ali-al-hijri, abu-ali-al-muhassin-al-tanukhi]
+    agent: "Claude Code subagent (prose-gaps verifier, Sonnet 5.5)"
+    state: done
+    date: "2026-12-03"
+  - id: c-20261203-prose-gaps-claude-vast-33
+    gap: prose
+    class: person
+    slugs: [abu-bakr-ibn-mansur-al-samani, abu-bakr-ibn-qawam, abu-bakr-ibn-umar-al-lamtuni, abu-bakr-khuqir, abu-bakra-al-thaqafi, abu-dabbous, abu-dharr-al-harawi, abu-dhuayb-al-hudhali, abu-dulaf-al-qasim, abu-ghalib-al-zurari, abu-hafs-al-bazzar, abu-hamid-al-gharnati, abu-hamid-al-isfarayini, abu-hamid-al-marwarudhi, abu-hamid-al-marwazi, abu-hammu-i-musa-zayyanid, abu-hashim-ibn-al-hanafiyya, abu-hassan-al-ziyadi, abu-hasun-al-wattasi, abu-hatim-al-sijistani, abu-hayyan-al-gharnati]
+    agent: "Claude Code subagent (prose-gaps verifier, Sonnet 5.5)"
+    state: done
+    date: "2026-12-03"
+  - id: c-20261203-prose-gaps-claude-vast-34
+    gap: prose
+    class: person
+    slugs: [abu-idris-al-khawlani, abu-imran-al-fasi, abu-imran-al-mirtuli, abu-isa-al-warraq, abu-ishaq-al-habbal, abu-l-faraj-al-isfahani, abu-l-hayja-ibn-hamdan, abu-l-layth-al-samarqandi, abu-l-mughira-ibn-hazm, abu-mansur-al-azhari, abu-mashar-al-tabari, abu-muhjan-al-thaqafi, abu-muti-al-balkhi, abu-nadra-al-abdi, abu-nasr-ibn-al-qushayri, abu-nuwas, abu-qays-ibn-al-aslat, abu-rabi-al-ilaqi, abu-rafaa-umara-ibn-wathima, abu-sad-al-mutawalli, abu-sahl-al-suluki, abu-sahl-ibn-ziyad]
+    agent: "Claude Code subagent (prose-gaps verifier, Sonnet 5.5)"
+    state: done
+    date: "2026-12-03"
+  - id: c-20261203-prose-gaps-claude-vast-35
+    gap: prose
+    class: person
+    slugs: [abu-hashim-ibn-muhammad, abu-ishaq-al-barmaki, abu-ishaq-al-fazari, abu-ishaq-al-marwazi, abu-ishaq-al-saffar-al-bukhari, abu-ishaq-al-shirazi, abu-ishaq-ibrahim-al-marwazi, abu-jafar-al-hinduwani, abu-jafar-al-nufayli, abu-jafar-al-qari, abu-jafar-al-tirmidhi-muhammad-ibn-ahmad, abu-jafar-al-uqayli, abu-jalnak, abu-khalifa-al-jumhi, abu-said-al-qarmati, abu-said-ismail-ibn-ahmad-al-ismaili, abu-sakhr-al-hudhali, abu-salama-al-khallal, abu-shuja-al-rudhrawari, abu-tahir-al-khujandi, abu-tahir-al-qarmati, abu-talib-abd-al-qadir-al-yusufi]
+    agent: "Claude Code subagent (prose-gaps verifier, Sonnet 5.5)"
+    state: done
+    date: "2026-12-03"
+  - id: c-20261203-prose-gaps-claude-vast-36
+    gap: prose
+    class: person
+    slugs: [abu-talib-ibn-ghaylan, abu-tammam, abu-tashfin-i-zayyanid, abu-thabit-marinid, abu-thalaba-al-khushani, abu-ubayd-ibn-harawayh, abu-ubayd-ibn-masud, abu-ubayda-mammar, abu-umar-al-duri, adam-ibn-abi-iyas, ahmad-al-asyuti, ahmad-al-bashbishi, ahmad-al-jarai, ahmad-ibn-abdallah-al-barqi, ahmad-ibn-al-tayyib, ahmad-ibn-badil, ahmad-ibn-baqi, ahmad-ibn-imad-al-aqfahsi, ahmad-ibn-muhammad-al-natifi, ahmad-ibn-muhsin]
+    agent: "Claude Code subagent (prose-gaps verifier, Sonnet 5.5)"
+    state: done
+    date: "2026-12-03"
+  - id: c-20261203-prose-gaps-claude-vast-37
+    gap: prose
+    class: person
+    slugs: [abd-allah-ibn-ayyub-al-taymi, abdallah-ibn-maymun-al-qaddah, abu-bakr-al-hudhali, abu-l-ala-al-maarri, abu-yahya-al-ghafiqi, abu-yala-al-farra, abu-yusuf-al-qazwini, abu-zakariya-al-hafsi, abu-zakariya-al-tikriti, abu-zayd-al-balkhi, abu-zayd-al-marwazi, abu-ziyan-muhammad-ibn-uthman, abu-zurah-al-dimashqi, abul-qasim-al-ismaili, adud-al-dawla, afif-al-din-al-tilimsani, ahmad-al-arusi, ahmad-al-baali, ahmad-al-badawi-zawitan, ahmad-al-bazanti, ahmad-al-ghazali, ahmad-al-jawhari]
+    agent: "Claude Code subagent (prose-gaps verifier, Sonnet 5.5)"
+    state: done
+    date: "2026-12-03"
+  - id: c-20261203-prose-gaps-claude-vast-38
+    gap: prose
+    class: person
+    slugs: [ahmad-al-kawm-al-rishi, ahmad-al-rifai, ahmad-al-tijani, ahmad-al-wattasi, ahmad-ibn-al-aydarus, ahmad-ibn-al-furat, ahmad-ibn-al-tayyib-al-sarakhsi, ahmad-ibn-atwah, ahmad-ibn-fahad-al-hilli, ahmad-ibn-harun-al-bardiji, ahmad-ibn-ismail-al-kurani, ahmad-ibn-ismail-al-taliqani, ahmad-ibn-kamil, ahmad-ibn-said-al-busaidi, ahmad-ibn-umar-al-qurtubi-mufhim, ahmad-zaki-pasha]
+    agent: "Claude Code subagent (prose-gaps verifier, Sonnet 5.5)"
+    state: done
+    date: "2026-12-03"
+  - id: c-20261203-prose-gaps-claude-vast-39
+    gap: prose
+    class: person
+    slugs: [ahmad-zayni-dahlan, aisha-bint-sad-ibn-abi-waqqas, al-abadi-abd-al-qadir, al-abbas-ibn-abd-al-azim, al-abbas-ibn-al-ahnaf, al-abbas-ibn-al-hasan, al-abbas-ibn-al-mamun, al-abbas-ibn-al-walid, al-ablah, al-abri-abu-al-hasan, al-adil-ii, al-akhfash-al-asghar-ali, al-akhfash-al-awsat-said, al-alusi-abu-said-al-muayyad, al-amir-fatimid, al-amir-husayn-hafsi, al-amjad-bahram-shah, al-anbari-abd-al-rahman, al-anmati-abd-al-wahhab, al-ansari-al-harawi-abd-allah, al-arradjani, al-ashari]
+    agent: "Claude Code subagent (prose-gaps verifier, Sonnet 5.5)"
+    state: done
+    date: "2026-12-03"
+  - id: c-20261203-prose-gaps-claude-vast-40
+    gap: prose
+    class: person
+    slugs: [ahmad-ibn-shah-rukh, ahmad-ibn-yahya-al-jalla, aitakh-al-turki, al-abhari-abu-bakr, al-abraqawhi-ahmad, al-ama-al-tutili-ahmad-ibn-abd-allah, al-aswad-ibn-yafur, al-ayki, al-aziz-yusuf-ibn-barsbay, al-babbagha, al-baghawi-ahmad-ibn-mani, al-bakharzi-said, al-balansi-abu-al-hasan, al-banani-abd-al-rahman, al-bandarmahwi, al-barinbari, al-barqi-abu-bakr-ahmad-ibn-abd-allah, al-barzali-abu-al-qasim, al-basasiri, al-bashti-abu-hamid-ahmad-ibn-muhammad]
+    agent: "Claude Code subagent (prose-gaps verifier, Sonnet 5.5)"
+    state: done
+    date: "2026-12-03"
+  - id: c-20261203-prose-gaps-claude-vast-41
+    gap: prose
+    class: person
+    slugs: [al-bayadi-ahmad-ibn-al-hasan, al-bayakandi-ahmad-ibn-ali, al-bazzazi, al-bisati, al-buhturi, al-bukhari-makki-ahmad, al-bulaydi-abu-abd-allah-muhammad-ibn-muhammad, al-buqai-ibrahim, al-burjulani, al-burqani, al-busiri, al-busrawi-ala-al-din-ali-ibn-yusuf, al-dahhak-ibn-muzahim, al-damaghani, al-dardir, al-dawlabi-muhammad, al-dulai-al-dimashqi, al-fadl-ibn-dukayn, al-fadl-ibn-sahl]
+    agent: "Claude Code subagent (prose-gaps verifier, Sonnet 5.5)"
+    state: done
+    date: "2026-12-03"
+  - id: c-20261203-prose-gaps-claude-vast-42
+    gap: prose
+    class: person
+    slugs: [al-fadl-ibn-shadhan, al-faiz-fatimid, al-fakhr-al-balabakki, al-fakhr-ibn-al-bukhari, al-faradi-ubayd-allah, al-farawi-kamal-al-din, al-farra, al-faruthi, al-fath-ibn-khaqan, al-fath-ibn-sulaym-al-razi, al-fujaa-bujayr-ibn-iyas, al-ghayti-najm-al-din, al-ghazzal, al-hadi-musa, al-hafizi-muhammad-ibn-ahmad-ibn-abd-al-qadir, al-hajari-isa, al-hakim-bi-amr-illah, al-halabi-qutb-al-din-abd-al-karim-ibn-abd-al-nur, al-hammani-abu-zakariyya-yahya-ibn-abd-al-hamid, al-harimi-abu-mansur, al-harith-al-awar, al-harith-ibn-abi-shamir, al-harith-ibn-abi-shumr, al-harith-ibn-murra]
+    agent: "Claude Code subagent (prose-gaps verifier, Sonnet 5.5)"
+    state: done
+    date: "2026-12-03"
+  - id: c-20261203-prose-gaps-claude-vast-43
+    gap: prose
+    class: person
+    slugs: [al-harith-ibn-surayj, al-hasan-al-askari, al-hasan-ibn-abi-al-rabi, al-hasan-ibn-al-qasim-alawi, al-hasan-ibn-ali-al-jawhari, al-hasan-ibn-arafa-al-abdi, al-hasan-ibn-mahbub, al-hasan-ibn-makhlad, al-hasan-ibn-muhammad-al-zafarani, al-hasan-ibn-musa-al-nawbakhti, al-hasan-ibn-salih-ibn-hayy, al-haskafi-muin-al-din, al-hatimi-abu-ali, al-hawfi-al-grammarian, al-haytham-ibn-adi, al-hisni-taqi-al-din-abu-bakr-ibn-muhammad, al-husayn-al-najjar, al-husayn-ibn-numayr, al-husri-abu-al-hasan]
+    agent: "Claude Code subagent (prose-gaps verifier, Sonnet 5.5)"
+    state: done
+    date: "2026-12-03"
+  - id: c-20261203-prose-gaps-claude-vast-44
+    gap: prose
+    class: person
+    slugs: [al-hutay-ah-jarwal, al-irbili-ahmad-ibn-al-husayn, al-itqani, al-izniki-muhammad, al-izz-ibn-abd-al-ghani, al-jafari-badr, al-jaghmini-mahmud-ibn-muhammad-ibn-umar, al-janadari-ahmad-ibn-abd-allah, al-jawzajani-musa-ibn-sulayman, al-jaysh-ibn-khumarawayh, al-julanda-ibn-masud, al-junayd-ibn-abd-al-rahman, al-jundi-ali-al-sayyid, al-jurayri-al-maafa-ibn-zakariyya, al-jurjani-ali-ibn-abd-al-aziz, al-juwayni-1246, al-kajji, al-kalabadhi-ahmad, al-kalwadhani, al-kamal-al-darir, al-kamal-al-fuwayra, al-kamal-al-mahalli, al-kamal-ibn-al-shaar, al-kamal-ishaq]
+    agent: "Claude Code subagent (prose-gaps verifier, Sonnet 5.5)"
+    state: done
+    date: "2026-12-03"
+  - id: c-20261203-prose-gaps-claude-vast-45
+    gap: prose
+    class: person
+    slugs: [al-kamal-salar-al-irbili, al-kamil-mayyafariqin, al-karabisi, al-karajiki, al-karukhi, al-kashmihani, al-kawashi, al-kazaruni, al-khabri-abu-hakim-abd-allah-ibn-ibrahim, al-khalil-ibn-ahmad-al-farahidi, al-khalil-ibn-ahmad-al-qadi, al-khalili-abu-ya-la-al-khalil-ibn-abd-allah, al-khashshab-abu-al-hasan-ismail-ibn-sad, al-khasibi, al-khasruwshahi, al-khatib-al-shirbini, al-khawafi-abu-al-qasim-mahdi-ibn-ahmad, al-khayali-ahmad-ibn-musa-shams-al-din, al-khazraji-muwaffaq-al-din-ali-ibn-al-hasan, al-khidr-ibn-shibl, al-khirit-ibn-rashid, al-khunaji, al-khunaji-afdal-al-din-muhammad, al-khuyi-ahmad]
+    agent: "Claude Code subagent (prose-gaps verifier, Sonnet 5.5)"
+    state: done
+    date: "2026-12-03"

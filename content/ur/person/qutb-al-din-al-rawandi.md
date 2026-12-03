@@ -2,19 +2,18 @@
 id: person/qutb-al-din-al-rawandi
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (translator subagent), machine translation, not read by a human"]
-provenance: { generated_by: "translator subagent", model: claude-haiku-5-5, run: localmodel-person-1b-translate, source: "content/ar/person/qutb-al-din-al-rawandi.md" }
-status: { review: published }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/qutb-al-din-al-rawandi.md}
 ---
 
 ## خلاصہ
 
-ان کا نام سعید بن ہبۃ اللہ بن الحسن الراوندی، کنیت ابو الحسن اور لقب قطب الدین تھا۔ {cite:al-aalam vol. 3 p. 104} زرکلی نے انہیں ایک امامی محقق کہا ہے۔ {cite:al-aalam vol. 3 p. 104}
+ان کا نام سعید بن حبت اللہ بن الحسن الرواندی، ابو الحسن ہے اور ان کا لقب قطب الدین ہے۔ {cite:al-aalam vol. 3 p. 104} الزرکلی نے انہیں امامی محقق کے طور پر بیان کیا۔ {cite:al-aalam vol. 3 p. 104}
 
 ## تصانیف
 
-ان کی کتابوں میں «الخرايج والجرايح» ہے، جو چھپ چکی ہے اور نبوی معجزات اور بارہ اماموں کی کرامات وغیرہ کے بارے میں ہے۔ {cite:al-aalam vol. 3 p. 104} «نهج البلاغة» کی ایک شرح «منهاج البراعة» کے نام سے ان کی ہے، جس کا دوسرا جز شستربیٹی لائبریری میں ⁦(نمبر 3059)⁩ کے تحت مخطوطہ ہے۔ ان کی «قصص الأنبياء» بھی ہے۔ {cite:al-aalam vol. 3 p. 104}
+انہوں نے کتابیں تصنیف کیں، جن میں 'الخوارج و الجرائیہ' شامل ہیں اور شائع کیں، جن میں نبوی معجزات، بارہ اماموں کے معجزات اور دیگر موضوعات شامل ہیں۔ {cite:al-aalam vol. 3 p. 104} انہوں نے نہج البلاغہ پر ایک تفسیر بھی لکھی جس کا نام 'منهاج البراء آہ' ہے، اور اس کا دوسرا حصہ چیسٹر بیٹی میں نمبر 3059 کے تحت ایک مسودہ ہے۔ انہوں نے 'انبیاء کی کہانیاں' بھی لکھی۔ {cite:al-aalam vol. 3 p. 104}
 
 ## وفات
 
-وہ قم کے شہر میں فوت ہوئے اور وہیں ان کی قبر ہے۔ {cite:al-aalam vol. 3 p. 104} زرکلی نے ان کی وفات 573 ہجری بتائی ہے۔ {cite:al-aalam vol. 3 p. 104}
+وہ قم کے قصبے میں وفات پا گئے اور وہیں دفن ہوئے۔ {cite:al-aalam vol. 3 p. 104} الزرکلی نے ان کی وفات کا ذکر سال 573 ہجری میں کیا {cite:al-aalam vol. 3 p. 104}، جو 1177–1178 عیسوی کے برابر ہے؛ تاہم، اس کے ساتھ جھنڈوں میں چھاپے گئے گریگورین سال 1187 ہجری سال سے مطابقت نہیں رکھتا، اور میوزیم ہجری سال کو اپناتا ہے۔

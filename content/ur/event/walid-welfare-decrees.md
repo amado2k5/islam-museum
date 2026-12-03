@@ -2,8 +2,8 @@
 id: event/walid-welfare-decrees
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/walid-welfare-decrees.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/walid-welfare-decrees.md}
 ---
 ## جائزہ
 السیوٹی کہتا ہے کہ [[person/al-walid-ibn-abd-al-malik|الولید بن عبد الملک]] اس نے اپنے دور میں مقدس جنگ کی حمایت کی اور اپنی خلافت کے دوران عظیم فتوحات حاصل کیں۔ وہ اسے ایک ظالم ظالم قرار دیتا ہے؛ یہ سویوٹی کی حکمرانی ہے، میوزیم کی حکمرانی نہیں۔ {cite:tarikh-khulafa-minhaj-1434 p.367}

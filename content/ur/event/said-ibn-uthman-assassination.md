@@ -2,8 +2,8 @@
 id: event/said-ibn-uthman-assassination
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/said-ibn-uthman-assassination.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/said-ibn-uthman-assassination.md}
 ---
 ## جائزہ
 بیلادوری رپورٹ میں ذکر ہے کہ [[person/said-ibn-uthman|سعید بن عثمان]] اس نے یرغمالیوں کو شہر لے جایا جنہیں اس نے سغدیوں میں شامل کیا تھا۔ اس نے ان کے کپڑے اور بیلٹ اپنے گاہکوں میں تقسیم کیے، انہیں اون کے لباس میں ملبوس کیا، اور انہیں پانی اور کام کا خیال رکھنے کا حکم دیا۔ {cite:futuh-buldan-maarif-1407}

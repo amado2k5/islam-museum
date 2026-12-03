@@ -2,13 +2,14 @@
 id: person/al-gharur-ibn-al-mundhir
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/al-gharur-ibn-al-mundhir.md}
 ---
-## خلاصہ
-الغرور بن المنذر بن النعمان بن المنذر، حیرہ کے شاہی خاندان سے تھے۔ نبی کی وفات کے بعد ان کے ساتھ وہ لوگ اپنے پہلے دین کی طرف لوٹ گئے جو [[group/abd-al-qays|عبدالقیس]] میں سے اسلام لا چکے تھے۔ {cite:ibn-hisham-saqqa 4/222}
+## جائزہ
+الغوٗر ابن المنذر ابن النعمان ابن المنذر، الحیرہ کے بادشاہوں کے گھرانے سے۔ ان کے ساتھ، نبی کی وفات کے بعد، وہ [[group/abd-al-qays|عبدالقیس]] جو لوگ اسلام قبول کرتے تھے وہ اپنے سابقہ مذہب کی طرف لوٹ جاتے تھے۔ {cite:ibn-hisham-saqqa 4/222}
 
-## ابن ہشام کی سیرت میں
-ابن اسحاق ان کا ذکر [[person/al-jarud-al-abdi|الجارود]] کی روایت میں کرتے ہیں: جب ان کی قوم میں سے اسلام لانے والے الغرور بن المنذر کے ساتھ اپنے پہلے دین کی طرف لوٹ گئے تو الجارود کھڑے ہوئے اور اسلام کی طرف دعوت دی۔ {cite:ibn-hisham-saqqa 4/222} محققین [[person/al-suhayli|السہیلی]] سے نقل کرتے ہیں کہ ان کا نام المنذر تھا، اور انھیں الغرور اس لیے کہا گیا کہ انھوں نے [[event/ridda-wars|ارتداد]] کی جنگ کے دن اپنی قوم کو دھوکہ دیا تھا۔ {cite:ibn-hisham-saqqa 4/222}
+## ابن ہشام کی سوانح حیات میں
+ابن اسحاق نے اس کا ذکر ایک روایت میں کیا ہے [[person/al-jarud-al-abdi|الجرود]]: جب جو لوگ اسلام قبول کر چکے تھے اور الغرور بن المنذر کے ساتھ اپنے سابقہ مذہب کی طرف لوٹے، تو الجرود اٹھے اور اسلام کی پکار اٹھی۔ {cite:ibn-hisham-saqqa 4/222} ایڈیٹرز سے رابطہ [[person/al-suhayli|السحیلی]] اور اس کا نام المندار ہے، اور اسے تکبر کہا جاتا ہے کیونکہ اس نے ایک دن اپنے لوگوں کو دھوکہ دیا [[event/ridda-wars|رضا]] جنگیں۔ {cite:ibn-hisham-saqqa 4/222}
 
-## ملاحظہ
-ان کا تعلق [[person/al-numan-ibn-al-mundhir|النعمان بن المنذر]] سے ہے، جو ان کے نسب سے اخذ کیا گیا ہے جیسا کہ کتاب میں چھپا ہے؛ اس کتاب میں ان کے بارے میں اس خبر سے زیادہ کچھ مذکور نہیں۔
+## نوٹ
+ان کا تعلق [[person/al-numan-ibn-al-mundhir|النعمان ابن المنذر]] ان کی نسل سے لیا گیا جیسا کہ چھپا ہوا ہے۔ کتاب میں اس کے علاوہ کچھ نہیں ہے سوائے اس رپورٹ کے۔

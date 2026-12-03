@@ -2,15 +2,17 @@
 id: person/hujr-ibn-al-harith-al-kindi
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/hujr-ibn-al-harith-al-kindi.md}
 ---
-## خلاصہ
-حجر بن حارث بن عمرو کندی، ابو امرؤ القیس، [[person/al-harith-ibn-amr-al-kindi|حارث]] کے سب سے بڑے بیٹے اور شاعر امرؤ القیس کے والد۔ وہ [[group/kinda|کندہ]] سے تھے۔ {cite:kamil-ibn-al-athir p.382-383}
 
-## حکومت
-ابن اثیر بیان کرتے ہیں کہ ان کے والد نے انہیں بنو اسد بن خزیمہ، غطفان اور کنانہ پر حاکم بنایا، اور ان کے لیے ان پر انعام اور ٹیکس مقرر کیا۔ {cite:kamil-ibn-al-athir p.382-383}
+## جائزہ
+حجر ابن الحارث ابن عمرو الکندی، ابو عمر القیس، سب سے بڑے بیٹے [[person/al-harith-ibn-amr-al-kindi|الحارث بن عمرو الکندی]] اور شاعر عمرو القیس کے والد۔ وہ ان میں سے ایک تھے [[group/kinda|کچھ حد تک]]. {cite:kamil-ibn-al-athir p.382-383}
+
+## حکمت
+ابن الاثیر روایت کرتے ہیں کہ ان کے والد نے انہیں بنی اسد بن خزیمہ، غتفان اور کنانہ کا گورنر مقرر کیا اور ان سے انعام اور خراج دیا۔ {cite:kamil-ibn-al-athir p.382-383}
 
 ## قتل
-جب انہوں نے اپنے ٹیکس وصول کرنے والے بھیجے تو بنو اسد نے ان کے قاصدوں کو نکال دیا۔ وہ ان کی طرف روانہ ہوئے، ان کے سرداروں کو پکڑا، اموال لوٹنے کی اجازت دی اور ان کے کچھ اشراف کو قید کر دیا، جن میں عبید بن ابرص بھی تھے۔ پھر ان کے کاہن عوف بن ربیعہ نے پیش گوئی کی، تو وہ ان کے خیمے میں ان پر ٹوٹ پڑے اور علباء بن حارث کاہلی نے انہیں قتل کر دیا، کیونکہ حجر نے ان کے والد کو قتل کیا تھا۔ قیس اور کنانہ نے ان کا مال و اسباب لوٹ لیا۔ {cite:kamil-ibn-al-athir p.382-383}
+جب ٹیکس وصول کرنے والا بھیجا گیا، تو بنی اسد نے اپنے ایلچیوں کو نکال دیا۔ اس نے ان کے خلاف مارچ کیا، ان کے رہنماؤں کو گرفتار کیا، ان کی جائیدادیں ضبط کیں، اور ان کے چند اشرافیہ کو قید کر دیا، جن میں عبید ابن ابراس بھی شامل تھا۔ پھر ان کے فالگیر اوف بن ربیعہ نے پیش گوئی کی، اس کے خیمے میں حملہ کیا، البا بن الحارث الکهیلی کو قتل کیا، اور اس کے والد کا پتھر مار دیا۔ قیس اور کنانہ نے اس کے مال لوٹ لیے۔ {cite:kamil-ibn-al-athir p.382-383}
 
-ہمارے ریکارڈ میں ان کے بھائی یہ ہیں: [[person/shurahbil-ibn-al-harith|شرحبیل بن حارث]] اور [[person/salama-ibn-al-harith-al-taghlibi|سلمہ بن حارث]]۔ {cite:kamil-ibn-al-athir}
+ہمارے اعداد و شمار کے مطابق، اس کے بہن بھائی [[person/shurahbil-ibn-al-harith|شرحبیل ابن الحارث]] و [[person/salama-ibn-al-harith-al-taghlibi|سلامہ ابن الحارث التغلبی]]. {cite:kamil-ibn-al-athir}

@@ -8,7 +8,7 @@ One writer per folder: this script writes to-vast/ only; the server writes from-
   python3 scripts/research/vast_sync.py orders <packet dir> [--records N] [--skip-lang xx]
         turn a packet's verified ar/en prose into translation work orders (one file per record and language:
         ur, tr, id from the Arabic page, fr, es from the English page) in to-vast/work/
-  python3 scripts/research/vast_sync.py draft-orders <namespace> <person-slug> ...   draft orders (ar and en pages from a dossier's facts only)
+  python3 scripts/research/vast_sync.py draft-orders <namespace> <person-slug | class/slug> ...   draft orders (ar and en pages from a dossier's facts only)
   python3 scripts/research/vast_sync.py report                    queue length, results, token-check pass rate, minutes per order
 
 Mirroring back: from-vast/results/*.json -> prose-gaps/vast/results/; from-vast/msg/*.md -> comms/to-<recipient>/
@@ -140,12 +140,14 @@ def draft_orders(slugs, ns):
     out = os.path.join(BR, "to-vast", "work")
     os.makedirs(out, exist_ok=True)
     k = 0
-    for slug in slugs:
-        d = yaml.safe_load(open(os.path.join(PG, "claude", "dossiers", "person", slug + ".yaml"), encoding="utf8"))
+    for arg in slugs:
+        cls, slug = arg.split("/", 1) if "/" in arg else ("person", arg)  # class/slug (extract dossiers) or a bare person slug
+        d = yaml.safe_load(open(os.path.join(PG, "claude", "dossiers", cls, slug + ".yaml"), encoding="utf8"))
         facts = [{"fact": f["fact"], "cite": f"{f['source'].split('/', 1)[-1]} {f['loc']}", "quote": (f.get("quote") or "")[:300]} for f in d["facts"] if f.get("fact") and f.get("source")]
-        label = slug.replace("-", " ")
+        lab = d.get("label") or {}
+        label = lab.get("en") or slug.replace("-", " ")
         for lang in ("ar", "en"):
-            oid = f"{ns}__{slug}__draft-{lang}"
+            oid = f"{ns}__{slug if cls == 'person' else cls + '-' + slug}__draft-{lang}"
             fp = os.path.join(out, oid + ".json")
             if not os.path.exists(fp) and len(facts) >= 3:
                 json.dump({"id": oid, "job": "draft", "to": lang, "label": label, "facts": facts}, open(fp, "w", encoding="utf8"), ensure_ascii=False)

@@ -2,11 +2,12 @@
 id: event/umari-dismissal-damascus-743
 lang: ur
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/umari-dismissal-damascus-743.md}
 ---
 
-## Summary
-شہاب الدین کو 3 صفر 743ھ ⁦(جولائی 1342ء)⁩ کو دمشق کے کاتبِ سر کے منصب سے معزول کر دیا گیا اور اس کے بھائی بدر الدین محمد نے اس کی جگہ لی؛ وہ چار ماہ فلکیہ میں رہا، پھر اس کے خلاف شکایات کی کثرت پر مصر طلب کیا گیا، جب تک کہ اس کے بھائی علاء الدین نے سفارش کی اور وہ بے عہدہ دمشق واپس آیا — اور پھر کبھی منصب پر نہیں آیا {cite:durar-kamina-jil-1993 1/333} {cite:encyclopaedia-of-islam-2 vol. 3 pp. 790-791}۔
+## خلاصہ
+شہاب الدین کو 3 کتاب 743 ⁦(جولائی 1342)⁩ کو دمشق کونسل سے معزول کر دیا گیا، اور ان کی جگہ ان کے بھائی بدرالدین محمد نے لی؛ انہیں الفلقیہ میں چار ماہ قید رکھا گیا، پھر متعدد شکایات کی وجہ سے مصر طلب کیا گیا، یہاں تک کہ ان کے بھائی علاء الدین نے مداخلت کی اور وہ عہدے سے نکل کر دمشق واپس آ گئے—اور پھر کبھی عہدہ نہ سنبھالا {cite:durar-kamina-jil-1993 1/333} {cite:encyclopaedia-of-islam-2 vol. 3 pp. 790-791}.
 
-## Details
-اس کے خلاف شکایات بڑھتی گئیں یہاں تک کہ وہ اس کی معزولی کا سبب بنیں؛ ذہبی، جس نے اس کے ساتھ ست القضاة بنت شیرازی سے حدیث سنی، اس کے دونوں فنون میں طولِ بازو اور دونوں فنونِ بلاغت میں مہارت بیان کرتا ہے {cite:durar-kamina-jil-1993 1/333} {cite:encyclopaedia-of-islam-2 vol. 3 pp. 790-791}۔
+## تفصیلات
+ان کے خلاف شکایات بڑھ گئیں یہاں تک کہ انہیں برطرف کر دیا گیا؛ الظہابی، جنہوں نے ان سے یہ گفتگو محترمہ القدس بنت الشیرازی سے سنی تھی، ان دونوں فنوں کے طویل علم اور فصاحت کی عظمت کے لیے سمجھے جاتے ہیں {cite:durar-kamina-jil-1993 1/333} {cite:encyclopaedia-of-islam-2 vol. 3 pp. 790-791}.

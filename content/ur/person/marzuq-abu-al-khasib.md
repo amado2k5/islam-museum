@@ -2,14 +2,16 @@
 id: person/marzuq-abu-al-khasib
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/marzuq-abu-al-khasib.md}
 ---
-## خلاصہ
-مرزوق ابو الخصیب خازم بن خزیمہ کے غلام تھے، اور کوفہ کا قصرِ خصیب انہی کی طرف منسوب ہے۔ {cite:futuh-buldan-maarif-1407}
 
-## طبرستان کی تدبیر
-میوزیم کے ڈیٹا کے مطابق انہوں نے طبرستان فتح کرنے کے لیے منصور کے سامنے ایک تدبیر پیش کی، اور اسی سلسلے میں [[event/marzuq-ispahbadh-ruse|مرزوق کی اصبہبذ کے ساتھ چال]] مشہور ہوئی۔ دونوں امیروں نے انہیں مارا اور ان کا سر اور داڑھی منڈوا دی، تو انہوں نے اصبہبذ کے پاس جا کر دعویٰ کیا کہ ان دونوں نے ان کے ساتھ بدسلوکی کی ہے، اور وہ ان کے پاس بھاگ گئے۔ {cite:futuh-buldan-maarif-1407}
+## جائزہ
+مرزق ابو الخاسب، جو الخزم بن الخزیمہ کے ساتھی تھے، اور کوفہ میں الخسیب کا محل ان کے نام منسوب ہے۔ {cite:futuh-buldan-maarif-1407}
 
-یہاں تک کہ اصبہبذ کو ان پر اعتماد ہو گیا، اور انہوں نے عربوں کی کمزوریاں بتائیں، اور دروازے کے بارے میں ایسی تدبیر کی کہ مسلمانوں نے شہر فتح کر لیا۔ {cite:futuh-buldan-maarif-1407}
+## تبرستان کا جادو
+میوزیم کے اعداد و شمار سے پتہ چلتا ہے کہ انہوں نے المنصور کی تبراس کی فتح کے خلاف ایک منصوبہ بنایا، جو کہ ہے [[event/marzuq-ispahbadh-ruse|مرزوق کا اسفاباد کے ساتھ چال]]. دو کمانڈروں نے اسے مارا پیٹا، اس کا سر اور داڑھی منڈوا لی، اور اصفآباد کو دعویٰ کیا کہ انہوں نے اس کے ساتھ زیادتی کی ہے، اس لیے وہ فرار ہو گیا۔ {cite:futuh-buldan-maarif-1407}
 
-اس کے لیے ایک اضافی ماخذ درکار ہے: صفحے کا نمبر اور واقعے کی تاریخ۔
+اصفآباد نے ان پر اعتماد کیا، انہیں عربوں کے کمزور مقامات تک لے جایا اور دروازے تک جانے کا راستہ بنایا جب تک کہ مسلمانوں نے شہر پر قبضہ نہ کر لیا۔ {cite:futuh-buldan-maarif-1407}
+
+صفحہ نمبر اور ایونٹ کی تاریخ کے لیے اضافی ذرائع درکار ہیں۔

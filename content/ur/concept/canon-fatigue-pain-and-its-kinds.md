@@ -2,13 +2,14 @@
 id: concept/canon-fatigue-pain-and-its-kinds
 lang: ur
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/canon-fatigue-pain-and-its-kinds.md}
 ---
 ## خلاصہ
-ابن سینا تھکاوٹ کے درد کو اس کے سبب کے لحاظ سے تھکنے سے، کھینچنے والی خلط سے تمددی، ہوا سے نافخ، اور جلانے والی خلط سے قروحی اقسام میں بانٹتے ہیں، اور مرکب اقسام کا بھی ذکر کرتے ہیں جیسے بورقی، جو تمددی اور قروحی سے مل کر بنتی ہے {cite:canon-ibn-sina-print-v1 p.150}۔
+ابن سنت تھکن کے درد کو اس کی وجہ کے مطابق تقسیم کرتے ہیں: مشقت کی تھکن، کھچاؤ کے مرکب سے شدید تھکن، ہوا سے تھکن، اور پریشان کن مرکبات کی وجہ سے السرٹیو تھکن۔ وہ مرکبات جیسے بورک قسم کا مشاہدہ کرتے ہیں، جو کھچاؤ اور السر کا مجموعہ ہے {cite:canon-ibn-sina-print-v1 p.150}.
 
 ## اقسام
-تھکاوٹ کے درد کا سبب یا تو محنت ہے، جس کا درد تعبی اعیا کہلاتا ہے؛ یا کھینچنے والی خلط، جس سے ہونے والا اعیا تمددی کہلاتا ہے؛ یا ہوا، جسے نافخ اعیا کہتے ہیں؛ یا جلانے والی خلط، جسے قروحی اعیا کہتے ہیں {cite:canon-ibn-sina-print-v1 p.150}۔
+تھکاوٹ کے درد کی وجہ یا تو محنت ہے، جسے اسٹرین تھکاوٹ کہا جاتا ہے؛ یا اسٹریچنگ مکسچرز، جو اسے شدید تھکاوٹ کہتے ہیں؛ یا ہوا، جسے پھولا ہوا تھکاوٹ کہا جاتا ہے؛ یا ایک پریشان کن مرکب جسے السرٹیو تھکاوٹ کہا جاتا ہے {cite:canon-ibn-sina-print-v1 p.150}.
 
-## مرکبات
-ان سے مرکب اقسام بنتی ہیں جنہیں وہ ان کے مخصوص مقام پر بیان کرنے کا وعدہ کرتے ہیں۔ مرکبات میں وہ اعیا ہے جو بورقی کے نام سے معروف ہے اور تمددی اور قروحی کا مرکب ہے {cite:canon-ibn-sina-print-v1 p.150}۔
+## گاڑیاں
+مرکبات ان مرکبات پر مشتمل ہوتے ہیں، اور وہ کہتے ہیں کہ وہ انہیں مناسب جگہ پر سمجھائیں گے۔ ان میں تھکن ہے جسے بریک کہا جاتا ہے، جو کھچاؤ اور زخموں کا مرکب ہے {cite:canon-ibn-sina-print-v1 p.150}.

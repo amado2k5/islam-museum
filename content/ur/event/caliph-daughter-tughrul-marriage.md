@@ -2,12 +2,13 @@
 id: event/caliph-daughter-tughrul-marriage
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/caliph-daughter-tughrul-marriage.md}
 ---
-## خلاصہ
-سیوطی کے مطابق سنہ 454ھ میں خلیفہ [[person/al-qaim-billah|القائم]] نے اپنی بیٹی کا نکاح [[person/tughril-beg|طغرل بیگ]] سے کیا۔ {cite:tarikh-khulafa-minhaj-1434 p.645}
+## جائزہ
+سن 454 ہجری میں، خلیفہ [[person/al-qaim-billah|القائم]] انہوں نے اپنی بیٹی سے شادی کی [[person/tughril-beg|تغرل بے]]، ال-سویوتی کے مطابق۔ {cite:tarikh-khulafa-minhaj-1434 p.645}
 
-## خبر
-سیوطی بیان کرتے ہیں کہ القائم نے اس معاملے کو ہر ممکن طریقے سے ٹالا، پریشان ہوئے اور معذرت کی، پھر آخر کار راضی ہو گئے۔ وہ کہتے ہیں کہ بنی بویہ کے بادشاہوں کو، خلفاء پر اپنا تسلط ہونے کے باوجود، یہ مقام کبھی حاصل نہ ہوا۔ {cite:tarikh-khulafa-minhaj-1434 p.645}
+## اکاؤنٹ
+السیوطی کہتے ہیں کہ القائم نے ہر ممکن مخالفت کی، انہیں پریشان کیا، برطرفی کی درخواست کی، اور پھر پیچھے ہٹ گئے۔ وہ کہتے ہیں کہ بویہ بادشاہوں میں سے کسی کو بھی وہی چیز نہیں ملی، حالانکہ وہ خلفاء پر قابو رکھتے تھے۔ {cite:tarikh-khulafa-minhaj-1434 p.645}
 
-طغرل بیگ اگلے سال آئے، خلیفہ کی بیٹی سے رخصتی ہوئی، انہوں نے میراث اور محصولات کو بحال کیا، اور بغداد کو ایک لاکھ پچاس ہزار دینار کے عوض اپنے ذمے لیا۔ پھر وہ ری کی طرف لوٹے اور رمضان میں وہیں وفات پا گئے۔ {cite:tarikh-khulafa-minhaj-1434 p.645}
+اگلے سال طغرل بیگ آئے، خلیفہ کی بیٹی سے اپنی شادی مکمل کی، وراثت اور فیس بحال کی، اور بغداد کو ایک لاکھ پچاس ہزار دینار کی ضمانت دی۔ اس کے بعد وہ الرائے واپس آئے اور رمضان میں وہیں وفات پا گئے۔ {cite:tarikh-khulafa-minhaj-1434 p.645}

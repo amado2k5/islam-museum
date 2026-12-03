@@ -2,10 +2,12 @@
 id: group/banu-al-anbar
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/group/banu-al-anbar.md}
 ---
-## خلاصہ
-[[group/banu-tamim|بنو تمیم]] کا ایک بطن: ابن ہشام کے نسب کے مطابق عنبر بن عمرو بن تمیم۔ {cite:ibn-hisham-saqqa 4/270} نبی کے حکم پر [[person/uyayna-ibn-hisn|عیینہ بن حصن]] نے ان پر حملہ کیا، قتل کیا اور قیدی بنائے، پھر بنو تمیم کا ایک وفد ان کے ساتھ سوار ہو کر آیا تو نبی نے کچھ قیدی آزاد کیے اور کچھ کا فدیہ لیا؛ دیکھیے [[event/sariyya-of-uyayna-to-banu-tamim|سریہ]]۔ {cite:ibn-hisham-saqqa 4/269} {cite:ibn-hisham-saqqa 4/270}
 
-## ابن اسحاق کے نام لیے ہوئے افراد
-ان کے مقتولین میں عبد اللہ اور ان کے دو بھائی بنو وہب، شداد بن فراس، اور حنظلہ بن دارم تھے؛ اور ان کے قیدیوں میں اسماء بنت مالک، کاس بنت اری، نجوہ بنت نہد، جمیعہ بنت قیس، اور عمرہ بنت مطر؛ اور انہی میں عدی بن جندب تھے جن کا مرثیہ [[person/salma-bint-attab|سلمی بنت عتاب]] نے کہا۔ {cite:ibn-hisham-saqqa 4/270}
+## جائزہ
+شاخ [[group/banu-tamim|بنی تمیم]]: الانبار بن عمرو بن تمیم، جیسا کہ ابن ہشام نسب دیتا ہے۔ {cite:ibn-hisham-saqqa 4/270} [[person/uyayna-ibn-hisn|عیینہ بن حسن]] انہوں نے نبی کے حکم پر ان پر حملہ کیا، انہیں قتل کیا اور قیدیوں کو قید کیا۔ پھر بنی تمیم کی ایک وفد آئی، اور نبی نے کچھ قیدیوں کو رہا کیا اور کچھ کو تاوان دیا۔ دیکھیں [[event/sariyya-of-uyayna-to-banu-tamim|مشن]]. {cite:ibn-hisham-saqqa 4/269} {cite:ibn-hisham-saqqa 4/270}
+
+## جن کا ذکر ابن اسحاق نے کیا
+مارے جانے والوں میں عبداللہ اور اس کے دو بھائی، جو وهب کے بیٹے، شداد بن فارس اور حنزالہ بن دریم کے بیٹے تھے، شامل تھے۔ خاندان کے قیدیوں میں اسماء بنت ملک، کس بنت آری، نجوا بنت نہد، جمعہ بنت قیس، اور عمرہ بنت مطر شامل تھے۔ ان میں عدی ابن جندوب بھی شامل تھے، جنہوں نے [[person/salma-bint-attab|سلمہ بنت عطاب]] اس نے اس کے لیے ایک مرثیہ انداز میں سوگ منایا۔ {cite:ibn-hisham-saqqa 4/270}

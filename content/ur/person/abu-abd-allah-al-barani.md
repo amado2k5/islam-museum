@@ -2,12 +2,12 @@
 id: person/abu-abd-allah-al-barani
 lang: ur
 source_lang: ar
-translators: ["Claude Code, claude-fable-5-2, translation"]
-status: { review: draft }
-provenance: { generated_by: "Claude Code", model: claude-fable-5-2, run: microsd-books-b51, source: "حلية الأولياء ⁦(دار الكتب العلمية 1988)⁩ 10/137-138" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/abu-abd-allah-al-barani.md}
 ---
 ## خلاصہ
-ابو عبد اللہ برانی مشہور عبادت گزاروں میں سے تھے۔ [[person/abu-nuaym-al-asbahani-ahmad|ابو نعیم]] نے «[[work/hilyat-al-awliya|حلیۃ الاولیاء]]» کی دسویں جلد میں ⁦(نمبر 489)⁩ صفحات 137 اور 138 پر ان کا ترجمہ لکھا ہے۔ {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/137}
+ابو عبداللہ البرانی سب سے مشہور عبادت گزاروں میں سے ایک تھے۔ [[person/abu-nuaym-al-asbahani-ahmad|ابو ہاں]] وہ اسے والیم دس میں نوٹس دیتا ہے [[work/hilyat-al-awliya|العولیہ حلیات]], صفحات 137 اور 138 پر۔ {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/137}
 
-## رضا اور عمل کے بارے میں اقوال
-حکیم بن جمعہ ابو عبد اللہ برانی سے نقل کرتے ہیں: قیامت کے دن سب سے بلند درجہ ان لوگوں کا ہوگا جو ہر حال میں اللہ سے راضی رہیں، اور جسے رضا عطا ہوئی وہ بہترین درجات تک پہنچ گیا۔ جو حقیقت کو سمجھ کر زہد اختیار کرے اس کا بوجھ ہلکا ہوتا ہے، اور جو اعمال کا ثواب نہ جانے اس پر ہر حال بھاری ہو جاتا ہے۔ راوی کا نام اسکین میں واضح نہیں، اس لیے یہاں سیاق کے مطابق درج کیا گیا ہے۔ {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/138}
+## ان کے اقوال اطمینان اور اعمال پر
+حکیم ابن جمعہ ابو عبداللہ البرانی سے روایت کرتے ہیں: قیامت کے دن سب سے اعلیٰ مرتبہ ان کا ہے جو ہر حالت میں اللہ سے خوش ہوں، اور جو راضی ہیں وہ اعلیٰ درجے تک پہنچ چکے ہیں۔ جو حقیقت کو سمجھ کر حقیقت کو چھوڑ دیتا ہے وہ ہلکا بوجھ اٹھاتا ہے، اور جو اپنے اعمال کے اجر سے واقف نہیں ہوتا اسے ہر کیس بھاری لگتا ہے۔ بھیجنے والے کا نام مٹانا واضح نہیں ہے؛ یہاں ذکر کیا گیا ہے جیسا کہ سیاق و سباق میں واضح ہے۔ {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/138}

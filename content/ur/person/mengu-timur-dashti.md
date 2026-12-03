@@ -2,15 +2,17 @@
 id: person/mengu-timur-dashti
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/mengu-timur-dashti.md}
 ---
-## خلاصہ
-منکو تیمور بن طغان بن ناظو خان بن دوشی ⁦(جوجی)⁩ سنہ 665 ہجری میں برکہ کے بعد دشتِ قپچاق کے شمال کا حکمران تھا۔ {cite:tarikh-ibn-khaldun-ibar p.1539}
 
-## اس کی حکومت
-ابن خلدون بیان کرتا ہے کہ اس کا دورِ حکومت طویل ہوا، اور اس نے سنہ 670 ہجری میں قسطنطنیہ کی طرف پیش قدمی کی، تو وہاں کے بادشاہ نے عاجزی اور رغبت کے ساتھ اس کا استقبال کیا، اور وہ وہاں سے واپس لوٹ گیا۔ {cite:tarikh-ibn-khaldun-ibar p.1539}
+## جائزہ
+منگو تیمور بن توغان بن نازو خان بن دوشی ⁦(گوچی)⁩، برکے کے بعد شمال میں میدان کے بادشاہ، 665 ہجری میں۔ {cite:tarikh-ibn-khaldun-ibar p.1539}
 
-پھر سنہ 680 ہجری میں ابغا بن ہلاکو کی مدد کے لیے وہ شام کی طرف بڑھا اور حماۃ کا محاصرہ کیا۔ حمص کے قریب منصور قلاوون کے مقابلے میں اسے شکست ہوئی۔ {cite:tarikh-ibn-khaldun-ibar p.1539}
+## حکمت
+ابن خلدون کہتے ہیں کہ ان کے دن طویل تھے، اور 670 ہجری میں وہ قسطنطنیہ کی طرف بڑھے، جہاں بادشاہ نے ان کا استقبال اطاعت اور خواہش کے ساتھ کیا، لیکن وہ وہاں سے دستبردار ہو گئے۔ {cite:tarikh-ibn-khaldun-ibar p.1539}
 
-## اس کی وفات
-سنہ 681 ہجری ⁦(1282ء، تاریخ کا تبادلہ حساب میں لیا گیا ہے)⁩ میں اس کا انتقال ہوا، اور اس کا بیٹا تدان حکمران بنا۔ وہ [[polity/golden-horde|گولڈن ہورڈ]] کے حکمرانوں میں سے تھا۔ {cite:tarikh-ibn-khaldun-ibar p.1539}
+پھر، 680 ہجری میں، وہ ابن حلجو کی بغاوت کی حمایت میں شامی علاقے میں داخل ہوا اور حما کا محاصرہ کیا۔ لیکن اس کے برعکس نتیجہ یہ نکلا کہ وہ المنصور قلاون کے ساتھ حمص کے قریب تھا۔ {cite:tarikh-ibn-khaldun-ibar p.1539}
+
+## وفات
+وہ 681 ہجری ⁦(1282 عیسوی)⁩ میں وفات پا گئے، اور ان کے بعد ان کے بیٹے تودان نے حکومت کی۔ وہ حکمرانوں میں سے ایک تھے [[polity/golden-horde|گولڈن ہورڈ]]. {cite:tarikh-ibn-khaldun-ibar p.1539}

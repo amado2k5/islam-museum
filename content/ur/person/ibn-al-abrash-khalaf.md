@@ -2,11 +2,12 @@
 id: person/ibn-al-abrash-khalaf
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/ibn-al-abrash-khalaf.md}
 ---
 
 ## خلاصہ
-خلف بن یوسف بن فرتون الشنتریني، شنترین کے اندلسی نحوی اور شاعر، جن کی وفات قرطبہ میں پانچ سو بتیس ہجری یعنی گیارہ سو اڑتیس عیسوی میں ہوئی۔ {cite:mawsuat-a3lam-ulama-adaba p.168-174}
+خلف ابن یوسف ابن فرطون الشانتاری ایک اندلسی زبان دان اور شاعر تھے جو چنترین سے تعلق رکھتے تھے، جو 532 ہجری ⁦(1138 عیسوی)⁩ میں قرطبہ میں وفات پا گئے۔ {cite:mawsuat-a3lam-ulama-adaba p.168-174}
 
-## جو یہاں ذکر نہیں ہوا
-ڈیٹا میں ان کی ولادت، ان کے اساتذہ اور ان کے شعر کا ذکر نہیں ہے۔ اضافی ماخذ درکار ہے۔
+## یہاں کیا بات نہیں کی گئی
+ڈیٹا میں اس کی تاریخ پیدائش، بزرگوں یا بالوں کا ذکر نہیں ہے۔ ایک اضافی ماخذ کی ضرورت ہے۔

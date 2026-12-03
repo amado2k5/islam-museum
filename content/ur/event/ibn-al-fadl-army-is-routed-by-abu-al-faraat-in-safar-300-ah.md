@@ -1,12 +1,13 @@
 ---
-id: "event/ibn-al-fadl-army-is-routed-by-abu-al-faraat-in-safar-300-ah"
+id: event/ibn-al-fadl-army-is-routed-by-abu-al-faraat-in-safar-300-ah
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/ibn-al-fadl-army-is-routed-by-abu-al-faraat-in-safar-300-ah.md}
 ---
 
-## خلاصہ
-علی بن الفضل اپنا لشکر ابو الفارات کے مقابلے پر بھیجتا ہے۔ کتاب کے مطابق اللہ نے ابو الفارات کو ان پر فتح دی، اور صفر 300ھ میں لشکر کے بہت سے لوگ مارے گئے۔
+## جائزہ
+علی ابن الفضل نے اپنی فوج ابو الفرعت کے خلاف بھیجی۔ کتاب میں کہا گیا ہے کہ اللہ نے ابو الفرعت کو ان پر فتح دی اور 300 ہجری میں صفر میں کئی فوج کو قتل کر دیا۔
 
 ## تفصیل
-کتاب کے مطابق ابن فضل نے اپنا لشکر ابو الفارات کے خلاف بھیجا۔ ابو الفارات نے ان سے لڑ کر انہیں شکست دی، اور مصنف کے مطابق اللہ نے انہیں ان پر فتح دی، اور لشکر کے بہت سے لوگ مارے گئے۔ یہ صفر 300ھ کا واقعہ ہے۔ حاشیے میں مدوّن نے لکھا ہے کہ اصل متن میں جمع کا صیغہ ہے جسے وہ غلطی سمجھ کر واحد پڑھتے ہیں۔ یہ جملہ ص400 کے آخر سے شروع ہو کر یہاں مکمل ہوتا ہے۔
+کتاب میں کہا گیا ہے کہ ابن الفضل نے اپنی فوج ابو الفرات کے خلاف بھیجی، جس نے ان سے لڑائی کی، انہیں شکست دی اور فتح حاصل کی؛ فوج کے بہت سے افراد 300 ہجری صفر میں مارے گئے۔ مدیر کے نوٹ میں کہا گیا ہے کہ اصل اور دیگر دونوں ورژنز فعل کو جمع میں پڑھتے ہیں، جسے مدیر ایک واحد غلطی سمجھتا ہے۔ یہ اس جملے کو مکمل کرتا ہے جو صفحہ 400 کے نیچے سے شروع ہوا۔
