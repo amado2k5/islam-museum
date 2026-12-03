@@ -2,22 +2,18 @@
 id: person/abbas-ibn-ismail-al-tamdi
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-person-01
-  source: content/en/person/abbas-ibn-ismail-al-tamdi.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/abbas-ibn-ismail-al-tamdi.md}
 ---
-
 ## Résumé
-Abu al-Fadl Abbas ibn Isma'il al-Tamdi était connu pour son adoration et la douceur de son caractère dans une position ferme, et pour un savoir vaste et utile. [[person/abu-nuaym-al-asbahani-ahmad|Abu Nu'aym]] lui consacre une notice au dixième volume de la [[work/hilyat-al-awliya|Hilyat al-Awliya]], numéro imprimé 682, rang 683, aux pages 398 à 400. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/398} {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/400}
+Abu al-Fadl al-Abbas ibn Ismail al-Tamudi était connu pour son culte et sa douceur dans les lieux établis, malgré la vaste et bénéfique connaissance dont il s'appuyait. Biographie de lui [[person/abu-nuaym-al-asbahani-ahmad|Abu Naeem]] Dans la dixième partie de "[[work/hilyat-al-awliya|L'ornement des saints]]» (Traduction imprimée 682) aux pages 398 à 400, série 683. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/398} {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/400}
 
-## Son chagrin pour ses khatmas perdues
-Tombé malade plusieurs jours et trouvé affligé, il dit : cette maladie m'a laissé faible et m'a coûté trente khatmas de ma récitation mensuelle. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/399}
+## Désolé pour ses tampons
+Abbas al-Tamudi déclara, après avoir été malade quelques jours, et le trouva regrettant : Cette maladie me suivait avec faiblesse, ce qui réduisait mon scellement trente fois par mois. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/399}
 
-## Le mot d'Ibn al-Mubarak
-Abd Allah ibn Kawthar al-Isbahani rapporte à La Mecque d'Abbas al-Tamdi, de Husayn ibn al-Faraj, d'Ibn al-Mubarak : si la vertu est dans la communauté, le salut est dans la solitude. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/399}
+## Dit le fils du bienheureux
+Abdullah ibn Kawthar al-Isfahani a entendu à La Mecque Abbas al-Tamudi de Husayn ibn al-Faraj, d'Ibn al-Moubarak, qui a dit : Si la vertu est dans la communauté, alors la sécurité réside dans l'unité. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/399}
 
-## Un récit de l'adresse de Dieu au fils d'Adam
-Muhammad ibn Yusuf al-Sufi rapporte d'Abbas ibn Isma'il, de Makki ibn Ibrahim ibn Musa ibn Ubayda al-Rabadhi, de Muhammad ibn Ka'b al-Qurazi, qu'il lut dans la Torah, ou dans les feuillets d'Abraham, une adresse de Dieu au fils d'Adam : Dieu lui rappelle qu'Il l'a fait d'argile, puis d'une goutte, d'une adhérence, d'un morceau de chair, d'os, et qu'Il a revêtu les os de chair ; qu'Il a allégé le fardeau du sein maternel, mis la miséricorde dans le cœur de ses parents, et l'a nourri des fruits de l'été et de l'hiver ; puis Il l'appelle à prier et à demander pardon, car Il est proche et exauce, pardonne et fait miséricorde. Le texte de l'adresse n'est pas donné ici. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/399} {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/400}
+## Un rapport dans l'adresse de Dieu au fils d'Adam
+Muhammad ibn Yusuf al-Sufi raconte dans al-Abbas ibn Isma'il, dans Makki ibn Ibrahim ibn Musa ibn Ubaydah al-Rabdhi, dans Muhammad ibn Ka'b al-Quradhi, qu'il lut dans la Torah ou dans les rouleaux d'Abraham une lettre d'Allah au fils d'Adam, lui rappelant ce qu'Il créa à partir de l'argile, puis d'une goutte de fluide, d'une sangsue, d'une masse, d'os et d'un tissu de chair. Qu'Allah allégea le fardeau de porter sa mère, plaça la miséricorde pour lui dans le cœur de ses parents, et qu'Il le nourrit des fruits de l'été et de l'hiver, puis l'appela à prier et à lui demander pardon, car Il est proche, réceptif, pardonneux, miséricordieux. Le texte du discours n'a pas été cité ici. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/399} {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/400}

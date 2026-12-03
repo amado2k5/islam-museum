@@ -2,16 +2,11 @@
 id: person/abd-al-wahhab-al-thaqafi
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-person-01
-  source: content/en/person/abd-al-wahhab-al-thaqafi.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/abd-al-wahhab-al-thaqafi.md}
 ---
-
 ## Vue d'ensemble
-'Abd al-Wahhab ibn 'Ata' al-Khaffaf al-Thaqafi, Abu Nasr, était parmi les savants de Bassora. Il transmit de Humayd, de Khalid al-Hadhdha', d'al-Jurayri et de Sulayman al-Taymi, reçut les lectures d'Abu 'Amr ibn al-'Ala', et mourut à la fin de 204 H, certains disent 206. {cite:tazkirat-al-huffaz j.2 p.313-314}
+Abdul Wahhab ibn Ata al-Khafaf al-Thakafi, Abu Nasr, fut l'un des érudits de Bassorah. Il narra des œuvres de Humayd, Khalid al-Hadith, al-Jarayari et Sulayman al-Tamimi, et apprit les lectures d'Abu Amr ibn al-Ala. Il mourut à la fin de 204 H, et certains disent 206. {cite:tazkirat-al-huffaz j.2 p.313-314}
 
-## Transmission et rang
-Ahmad, al-Za'farani, 'Abbas al-Duri, 'Umar al-Naqid, al-Harith ibn Abi Usama, Yahya ibn Abi Talib et d'autres transmirent de lui. Ibn Sa'd nota l'abondance de ses récits et sa fréquentation d'Ibn Abi 'Uruba ; Ibn Ma'in et al-Daraqutni le déclarèrent fiable, al-Bukhari dit « il n'est pas solide », Ahmad l'appela un savant favorisé, et un autre le décrivit comme un homme bon, au cœur généreux et prompt aux larmes. {cite:tazkirat-al-huffaz j.2 p.313-314}
+## Transmission et décoration
+Ahmad, al-Za'farani, Abbas al-Duri, Umar al-Naqid, al-Harith ibn Abi Usama, Yahya ibn Abi Talib et d'autres ont raconté son œuvre. Ibn Sa'had mentionna nombre de ses récits et de sa compagnie avec Ibn Abi al-'Uruba ; Ibn Ma'in et al-Daraqatni le considéraient, et al-Bukhari dit : « Il n'est pas fort », et Ahmad le décrivit comme un érudit chanceux, tandis qu'un autre le décrivit comme un homme de cœur sain et généreux de cœur. {cite:tazkirat-al-huffaz j.2 p.313-314}

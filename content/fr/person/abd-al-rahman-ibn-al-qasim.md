@@ -2,22 +2,20 @@
 id: person/abd-al-rahman-ibn-al-qasim
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-person-01
-  source: content/en/person/abd-al-rahman-ibn-al-qasim.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/abd-al-rahman-ibn-al-qasim.md}
 ---
+## Résumé
+Abd al-Rahman ibn al-Qasim al-Mutqi al-Masri, Abu Abdallah, leur affranchi ; érudit des terres égyptiennes, mufti et compagnon de l'imam Malik, mourut en l'an cent quatre-vingt-onze. {cite:siyar-alam-nubala-ideas-house p.2215}
 
-## En bref
-Abd al-Rahman b. al-Qasim al-Utaqi al-Misri, Abu Abdallah, leur client ; le savant et mufti des terres d'Égypte et le compagnon de l'imam Malik, mort en 191 H. {cite:siyar-alam-nubala-ideas-house p.2215}
+## Prends-le pour ton argent
+Il raconta des extraits de Malik, Abd al-Rahman ibn Shurayh, Nafi' ibn Abi Nu'aym al-Muqri', Bakr ibn Mudar, et d'un petit groupe ; Asbagh, al-Harith ibn Miskin, Sahnun, Isa ibn Dinar, Muhammad ibn Abdullah ibn Abd al-Hakam, et d'autres ont raconté de lui. Il fut mentionné par Malik, qui déclara : Qu'Allah lui accorde le bien-être, c'est comme un sac rempli de musc. On posa des questions à Malik sur lui et sur Ibn Wahb, et Ibn Wahb répondit : Ibn Wahb est un homme érudit, et Ibn al-Qasim est un juriste. {cite:siyar-alam-nubala-ideas-house p.2215}
 
-## Auprès de Malik
-Il transmit de Malik, d'Abd al-Rahman b. Shurayh, du lecteur Nafi' b. Abi Nu'aym, de Bakr b. Mudar et d'un petit groupe ; de lui transmirent Asbagh, al-Harith b. Miskin, Sahnun, Isa b. Dinar, Muhammad b. Abdallah b. Abd al-Hakam et d'autres. Lorsqu'on le mentionnait devant Malik, celui-ci disait — que Dieu le guérisse — qu'il était comme une bourse remplie de musc, et lorsqu'on interrogea Malik sur lui et sur Ibn Wahb, il dit qu'Ibn Wahb était un savant et Ibn al-Qasim un juriste. {cite:siyar-alam-nubala-ideas-house p.2215}
-
-## Sa piété et sa fortune
-Il était un homme fortuné qui dépensa sa fortune pour le savoir et refusa les présents des gouvernants ; il dit être allé au Hedjaz douze fois, dépensant mille dinars à chaque fois, et Asad b. al-Furat dit qu'il achevait deux lectures complètes du Coran chaque jour et chaque nuit. Al-Harith b. Miskin dit qu'il réunissait l'adoration, la générosité, le courage, le savoir, le scrupule et l'ascèse, et que dans sa jeunesse il était plus connu pour son adoration que pour son savoir. {cite:siyar-alam-nubala-ideas-house p.2215-2216}
+## Sa piété et son argent
+Il était riche et mondain, dépensant ce temps en connaissance mais s'abstenant des récompenses du sultan ; on raconte qu'il se rendit douze fois au Hijaz, dépensant mille dinars à chaque fois. Asad ibn al-Furat disait qu'il accomplissait deux tours chaque jour et chaque nuit. Al-Harith ibn Miskin disait qu'il possédait culte, générosité, courage, savoir, piété et ascétisme. Il était réputé pour sa connaissance même lorsqu'il était jeune homme dans le culte. {cite:siyar-alam-nubala-ideas-house p.2215-2216}
 
 ## Dans le fichier d'autorité Biblissima
-Le fichier d'autorité français Biblissima enregistre cette personne sous l'identifiant Q266397 avec la forme de nom « ʿAbd al-Raḥmān ibn al-Qāsim (0746?-0806?) », forme qui inclut les années de naissance et de mort telles que le fichier les donne. {cite:biblissima Q266397}
+La biblissima française enregistre ce drapeau sous l'identifiant Q266397 sous la forme « ʿAbd al-Raḥmān ibn al-Qāsim (0746 ?-0806 ?) », et le format inclut les années de naissance et de décès telles que fournies dans le dossier. {cite:biblissima Q266397}
+
+## Dans l'Encyclopédie du contenu islamique
+La carte l'identifie comme Abu Abdullah al-Atqi, leur affranchi égyptien, juriste maillique né en 132, compagnon de l'imam Malik, érudit des terres égyptiennes, et mufti de l'Imam. Il était riche et dépensait ce temps pour le savoir, et on raconte qu'il s'abstint de recevoir les récompenses du sultan {cite:islamenc 108/10304}.

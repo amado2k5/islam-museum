@@ -2,15 +2,10 @@
 id: person/abd-al-ghafur-al-kardari
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-person-01
-  source: content/en/person/abd-al-ghafur-al-kardari.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/abd-al-ghafur-al-kardari.md}
 ---
+## Résumé
+Abdul Ghafour ibn Luqman ibn Muhammad, Sharaf al-Judge Taj al-Din Abu al-Mufakhir al-Kurdari : L'un des imams des Hanafi, originaire de Kardar, un village du Khwarazm, servit comme juge d'Alep et y mourut en 562 H (1167 AD). {cite:al-aalam v.4 p.32}
 
-## Vue d'ensemble
-Abd al-Ghafur ibn Luqman ibn Muhammad, Sharaf al-Quda' Taj al-Din Abu al-Mafakhir al-Kardari, était l'un des imams des hanafites, originaire du village de Kardar au Khwarezm ; il occupa la judicature d'Alep et y mourut en 562 H (1167 ap. J.-C.). {cite:al-aalam v.4 p.32}
-
-Il écrivit un livre d'usul al-fiqh ; le Sharh al-Tajrid ; le Sharh al-Jami' al-Saghir ; le Sharh al-Jami' al-Kabir ; et la Hayrat al-Fuqaha', où il rassembla les problèmes qui déroutent les savants. {cite:al-aalam v.4 p.32}
+Il a écrit des ouvrages sur « Usul al-Fiqh », « Sharh al-Tajreed », « Sharh al-Jami » al-Saghir », « Sharh al-Jami » al-Kabir et « Le Mystère des juristes », dans lesquels il a compilé ce que les chercheurs ont envisagé de résoudre. {cite:al-aalam v.4 p.32}
