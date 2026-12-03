@@ -2,8 +2,8 @@
 id: concept/mayta
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/mayta.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/mayta.md}
 ---
 ## تعریف
 لسانیات میں، مردہ جانور وہ ہے جس کی ناک جانور سے مر جائے، اور اصطلاحات میں مردہ جانور جو ذبح شدہ جانور نہیں ہے۔ اگر یہ جائز نہ ہو تو یہ انسانی عمل کی وجہ سے ہو سکتا ہے۔ اسلامی قانون میں اس سے مراد زندہ جانور سے بنایا گیا عضو ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15349}
@@ -43,3 +43,6 @@ provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align l
 
 ## سمندری مردہ اور ٹڈی دل
 اکثریت نے مردہ سمندر کی پاکیزگی اور اس کے کھانے کی جواز پر یقین کیا، اور اس آیت کا حوالہ دیا: 'سمندر کی شکار اور خوراک آپ کے لیے جائز ہے'، اور بحر کی حدیث کا حوالہ دیا۔ اکثریت نے مردہ ٹڈی دل اور ان کے کھانے کی پاکیزگی کو جائز قرار دیا، حدیث کی بنیاد پر: 'دو مردہ اور دو مردہ اور خون ہمارے لیے جائز ہے۔' {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15363} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15364}
+
+## اسلامی مواد کے انسائیکلوپیڈیا میں
+کارڈ میں ذکر ہے کہ شریعت کے متون میں اکثر مردار اور سور کا گوشت کھانے پر پابندی لگا دی گئی ہے، اور مردار کو اس چیز کے طور پر بیان کیا گیا ہے جو بغیر جائز زکات کے مر جائے، چاہے ذبح کی گئی ہو، ذبح کی گئی ہو یا خون سے تبدیل کی گئی ہو۔ یہ مچھلی اور ٹڈی دل کو شریعت کے تحت مستثنیٰ قرار دیتا ہے، اور اس ممانعت کو اس طرح جائز قرار دیتا ہے کہ اگر کوئی جانور اپنی ناک کے آخر میں مر جائے تو اس کا خون اس کی رگوں میں پھنس جاتا ہے، سڑ جاتا ہے اور خراب ہو جاتا ہے۔ {cite:islamenc 114/22500}

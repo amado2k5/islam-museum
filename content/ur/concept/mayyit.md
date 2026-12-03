@@ -2,8 +2,8 @@
 id: concept/mayyit
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/mayyit.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/mayyit.md}
 ---
 ## تعریف
 لسانیات میں، 'مردہ' کا مطلب ہے 'جو فوت ہو چکا ہے'، اور 'شاید' اور 'شاید' کا مطلب ایک ہی ہے۔ 'ال-مت' شدہ کے ساتھ وہ شخص ہے جسے 'مردہ' سمجھا جاتا ہے، نہ کہ 'میت'۔ اصطلاحات میں، 'مے' وہ ہے جو فوت ہو چکا ہو، اور زندہ جو زندگی سے پہچانا جاتا ہے اس کا الٹ ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15380} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15381}
@@ -55,3 +55,6 @@ provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align l
 
 ## مردہ اور زندہ کے درمیان جدوجہد
 فقہاء نے اتفاق کیا کہ اگر پانی ان میں سے کسی کا ہے تو وہ اس کا زیادہ حق دار ہے۔ اگر جائز ہو تو حنفی جناب، نئے ایجاد شدہ اور مردوں کے درمیان فرق کرتے ہیں۔ مالکیوں میں مرحوم کو زندہ حدیث عالم پر فوقیت حاصل ہے، اور شافعیوں کے مطابق اگر پانی جائز ہو تو مرحوم کو ترجیح دی جاتی ہے کیونکہ یہ تطہیر کا اختتام ہے۔ احمد کی روایت میں زندہ کو ترجیح دی جاتی ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15392} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15393}
+
+## اسلامی مواد کے انسائیکلوپیڈیا میں
+کارڈ میں ذکر ہے کہ سب سے بڑے حقوق میں مرنے والوں کے حقوق شامل ہیں، اور مرنے والوں کے مسلمانوں پر تلاوت، دھونا، کفن پہننا، ان پر دعا، تدفین، تعزیت، وصیت پوری کرنا، اور قرضوں کی ادائیگی کی پہل کرنا شامل ہیں۔ {cite:islamenc 114/22444}

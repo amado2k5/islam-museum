@@ -2,20 +2,21 @@
 id: concept/laiya
 lang: ur
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/laiya.md}
 ---
 
 ## ماہیت اور انتخاب
-دامنِ کوہ کا ایک درخت جس کا پھول ہلکی خوشبو والا ہے اور شہد کی مکھیاں اسے چرتی ہیں؛ ممکن ہے وہ وہی درخت ہو جس کے متن میں نام آئے ہیں ⁦(قرأت غیر یقینی ہے)⁩، مگر مصنف کہتا ہے کہ وہ اس کی تحقیق نہیں کر پایا۔ اس کی قوت فراسیون کے مناسب ہے مگر اس سے کمزور؛ یہ یتوع ہے۔ محقق کا حاشیہ اسے یتوعات میں سے کہتا ہے {cite:canon-ibn-sina-print-v1 p.539}۔
+پہاڑی درخت جس کا پھول ہلکی میٹھی خوشبو رکھتا ہے، مکھیوں کو چرتا ہے؛ یہ ممکن ہے کہ یہ متن میں نامزد درخت ہو ⁦(پڑھائی غیر یقینی ہے)⁩، اگرچہ مصنف اس کی تصدیق نہیں کرتا۔ اس کی طاقت ماروبیئم جیسی ہے، لیکن کمزور؛ یہ یاتو' ⁦(سبرگ)⁩ ہے۔ مدیر کا نوٹ اسے پودوں کے درختوں میں رکھتا ہے {cite:canon-ibn-sina-print-v1 p.539}.
 
 ## مزاج
-دوسرے درجے میں گرم اور خشک، اور کہا گیا کہ چوتھے درجے تک گرم اور خشک {cite:canon-ibn-sina-print-v1 p.539}۔
+دوسری ڈگری میں گرم اور خشک؛ اور کہا جاتا ہے کہ یہ چوتھی ڈگری تک گرم اور خشک بھی ہے {cite:canon-ibn-sina-print-v1 p.539}.
 
-## افعال اور خواص
-کتاب کہتی ہے کہ اس کا دودھ مچھلی کے تالاب میں ڈالا جائے تو اسے 'بجھا دیتا ہے' ⁦(کتاب کا لفظ)⁩ {cite:canon-ibn-sina-print-v1 p.539}۔
+## افعال اور خصوصیات
+کتاب میں کہا گیا ہے کہ اگر اس کا کچھ دودھ مچھلی کے تالاب میں پھینک دیا جائے تو وہ اسے 'بجھا دیتا ہے' ⁦(جو کتاب کا اظہار ہے)⁩ {cite:canon-ibn-sina-print-v1 p.539}.
 
-## نظامِ ہضم اور غذا کے اعضاء
-شدت سے قے کراتا ہے {cite:canon-ibn-sina-print-v1 p.539}۔
+## خوراک کے اعضاء
+کسی کو شدید قے کرنے پر مجبور کر دیتا ہے {cite:canon-ibn-sina-print-v1 p.539}.
 
 ## اخراجی اعضاء
-پانی خارج کرتا ہے {cite:canon-ibn-sina-print-v1 p.539}۔
+یہ پانی کو پتلا کر دیتا ہے۔ {cite:canon-ibn-sina-print-v1 p.539}.

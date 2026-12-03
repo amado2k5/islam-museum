@@ -2,12 +2,12 @@
 id: concept/maskan
 lang: ur
 source_lang: ar
-translators: ["Devin (SWE-2 Medium)"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
 status: draft
-provenance: { generated_by: "Devin (SWE-2 Medium)", model: swe-2-medium, run: usra-browser-b1, source: "source/tanzil-quran; source/sahih-al-bukhari; source/al-adab-al-mufrad" }
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/maskan.md}
 ---
 ## تعریف
-مسکن مسلمان کا گھر اور رہائش ہے؛ اللہ نے مکانوں کو لوگوں کے لیے سکون بنایا اور اپنی کتاب میں گھروں، کمرے خاصوں اور دیار کا ذکر کیا۔ شادی میں «لتسکنوا إليها» میں سکن رہائش اور سکون دونوں کا نام ہے۔ معروف ترین مسکن نبی کی ازواج کے حجرے ہیں جو مسجد نبوی سے لگے ہوئے تھے، اور مدینہ میں اس کے گرد صحابہ کے گھر۔ {cite:tanzil-quran} {cite:sahih-al-bukhari}
+رہائش گاہ ایک مسلمان کا گھر اور رہائش گاہ ہے؛ اللہ نے گھروں کو لوگوں کے لیے پناہ گاہ بنایا، اور اپنی کتاب میں گھروں، کمروں اور رہائش گاہوں کا ذکر کیا ہے۔ شادی میں، 'تاکہ آپ اس میں سکون پا سکیں'، وہ رہائش اور آرام دونوں کو کہتے ہیں۔ سب سے مشہور اسلامی رہائش گاہ نبی کی بیویوں کے کمرے ہیں جو نبی کے ساتھ واقع ہیں اور مدینہ میں اس کے ارد گرد صحابہ کے گھر ہیں۔ {cite:tanzil-quran} {cite:sahih-al-bukhari}
 
-## گھر کا ادب
-اسلام میں گھر کا ایک ادب ہے: کوئی اجازت اور سلام کے بغیر داخل نہیں ہوتا؛ شریعت اس کی پردہ اور کمرے خاصوں کی حرمت کی حفاظت کرتی ہے اور پڑوسی کا پڑوسی پر لکھے ہوئے حقوق ہیں۔ فقہ رہائش، کرایہ اور شرعی مسکن کے احکام بیان کرتی ہے۔ {cite:al-adab-al-mufrad}
+## گھریلو آداب
+گھر میں اسلامی آداب ہیں: کوئی بھی اجازت اور سلام کے بغیر داخل نہیں ہوتا؛ شریعت اس کی پرائیویسی، پردہ اور کمروں کی حرمت کا تحفظ کرتی ہے؛ پڑوسی کو رہائش کے پڑوسی پر تحریری حقوق حاصل ہیں۔ فقہ رہائش، کرایہ اور جائز رہائش کے فیصلوں سے متعلق ہے۔ {cite:al-adab-al-mufrad}
