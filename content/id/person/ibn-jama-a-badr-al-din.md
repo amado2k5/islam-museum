@@ -2,14 +2,24 @@
 id: person/ibn-jama-a-badr-al-din
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/ibn-jama-a-badr-al-din.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), machine translation, not read by a human"]
+provenance: { generated_by: "translator subagent", model: claude-haiku-5-5, run: claude-vast-5-translate, source: "الزركلي، الأعلام، نص مستخرج" }
+status: { review: published }
 ---
+
 ## Ringkasan
-Badr al-Din Muhammad ibn Ibrahim ibn Sa'd Allah ibn Jama'ah adalah seorang ahli hukum Shafi'i, ulama hadis, dan ahli tata bahasa, salah satu ulama terkemuka Kairo dan Damaskus pada masanya. Ia lahir pada tahun 639 H (1241 M) dan meninggal pada tahun 733 H (1332 M). {cite:mawsuat-a3lam-ulama-adaba p.392}
+Badr ad-Din Muhammad bin Ibrahim bin Sa'dullah bin Jama'ah, seorang ahli fikih Syafi'i, muhaddits, dan ahli nahwu; termasuk ulama besar Kairo dan Damaskus pada zamannya. Ia lahir pada tahun 639 H (1241 M) dan wafat pada tahun 733 H (1332 M) {cite:mawsuat-a3lam-ulama-adaba p.392}.
 
-## Apa yang belum terjawab tentang dirinya
-Sumber menyebutkan bahwa ia menggabungkan yurisprudensi, hadis, dan tata bahasa. Rincian tentang guru, buku, dan posisinya: Perlu sumber tambahan.
+## Yang diriwayatkan tentangnya
+Sumber menyebutkan bahwa ia menggabungkan fikih, hadis, dan nahwu. Rincian guru-gurunya memerlukan sumber tambahan.
 
-## Menurut Ibn Hajar dalam Al-Durar Al-Kamina
-Biografi Ibn Hajar [[person/ibn-hajar-al-asqalani|]] Muhammad ibn Ibrahim ibn Sa'd Allah ibn Jama'ah al-Kinani al-Hamawi al-Shafi'i, menyebutkan bahwa ia lahir di Hama pada tahun 639, belajar di al-Qaymariyya, dan diangkat menjadi hakim Yerusalem, kemudian hakim Mesir pada Ramadan 690, kemudian hakim Damaskus pada tahun 693 dengan khotbah dan jabatan sheikh, sebelum dikembalikan ke pengadilan Mesir. {cite:durar-kamina-jil-1993 3/281} Ia diberhentikan pada tahun 709, kemudian diangkat kembali pada Safar 710, kemudian diberhentikan atas permintaannya dalam Jumada al-Awwal 727 setelah dirugikan. {cite:durar-kamina-jil-1993 3/281} {cite:durar-kamina-jil-1993 3/282} Ia meninggal di Jumada al-Akhirah 733, setelah berusia sembilan puluh empat tahun, dan dimakamkan di Al-Qarafah dekat al-Shafi'i. {cite:durar-kamina-jil-1993 3/283}
+## Dalam *ad-Durar al-Kaminah* karya Ibnu Hajar
+[[person/ibn-hajar-al-asqalani|Ibnu Hajar]] memuat biografi Muhammad bin Ibrahim bin Sa'dullah Ibnu Jama'ah al-Kinani al-Hamawi asy-Syafi'i: lahir di Hama pada tahun 639, mengajar di al-Qaimariyyah, menjabat sebagai qadhi Yerusalem, kemudian qadhi agung Mesir sejak Ramadhan 690, lalu qadhi Damaskus pada tahun 693 bersama jabatan khatib dan syaikh al-syuyukh, dan kemudian dikembalikan lagi sebagai qadhi Mesir {cite:durar-kamina-jil-1993 3/281}. Ia dicopot pada tahun 709, dikembalikan pada Safar 710, dan diberhentikan atas permintaannya sendiri pada Jumadal Ula 727 setelah matanya bermasalah {cite:durar-kamina-jil-1993 3/281} {cite:durar-kamina-jil-1993 3/282}. Ia wafat pada Jumadal Akhirah 733 dalam usia lebih dari sembilan puluh empat tahun, dan dimakamkan di Qarafah dekat asy-Syafi'i {cite:durar-kamina-jil-1993 3/283}.
+
+## Menurut az-Zirikli: kehidupannya
+Dalam *al-A'lam*, az-Zirikli menyebut namanya Muhammad bin Ibrahim bin Sa'dullah bin Jama'ah al-Kinani al-Hamawi asy-Syafi'i, Badr ad-Din, Abu Abdullah; ia menempatkan masa hidupnya antara 639 dan 733 H (1241-1333 M), dan menyebutnya sebagai seorang qadhi dan salah satu ulama hadis serta ilmu-ilmu agama lainnya {cite:al-aalam vol. 5 p. 297}. Ia menyebutkan bahwa ia lahir di Hama, memegang jabatan hukum dan khatib di Yerusalem, kemudian qadhi di Mesir, lalu di Syam, lalu kembali qadhi di Mesir hingga tua dan buta; ia termasuk qadhi-qadhi terbaik, dan wafat di Mesir {cite:al-aalam vol. 5 p. 297}.
+
+## Menurut az-Zirikli: karya-karyanya
+Di antara karyanya ia menyebut *al-Manhal ar-Rawi fi al-Hadith an-Nabawi* (naskah tulisan tangan); *Kasyf al-Ma'ani fi al-Mutasyabih min al-Matsani* (naskah tulisan tangan); *Gharrah at-Tibyan li-man Lam Yusamma fi al-Qur'an* (naskah tulisan tangan); *Tadzkirah as-Sami' wa al-Mutakallim fi Adab al-'Alim wa al-Muta'allim* (dicetak); dan *Gharar al-Bayan li-Mubhamat al-Qur'an* (naskah tulisan tangan) {cite:al-aalam vol. 5 p. 297-298}.
+
+Ia juga menyebut *Tahrir al-Ahkam fi Tadbir Ahl al-Islam* (naskah tulisan tangan); sebuah ringkasan tentang sirah Nabi (naskah tulisan tangan); *Mustanad al-Ajnad fi Alat al-Jihad*; syair rajaz tentang para qadhi Mesir, para qadhi Damaskus, dan para khalifah (naskah tulisan tangan); sebuah risalah tentang astrolab; dan *al-Fawa'id al-Ghazirah min Hadith Barirah* (naskah tulisan tangan), yang sebagiannya berada di Perpustakaan Arab di Damaskus {cite:al-aalam vol. 5 p. 298}.

@@ -2,8 +2,16 @@
 id: person/abu-hamid-al-barawi
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/abu-hamid-al-barawi.md}
+translators: ["Claude Haiku 5.5 translator subagent (claude-haiku-5-5), machine translation, not read by a human"]
+provenance: { generated_by: "translator subagent", model: claude-haiku-5-5, run: claude-vast-4-translate, source: "translated from content/ar/person/abu-hamid-al-barawi.md" }
+status: { review: published }
 ---
 ## Özet
-Muhammed ibn Yahya'nın öğrencisi ve ünlü anlaşmazlık tefsiri yazarı olan Abu Hamid al-Burwi al-Tusi Muhammed ibn Muhammed el-Fıkih el-Şafii, teoloji, akıl yürütme, retorik ve diyalektik konusundaki nihai bilgisiyle tanınır, Aş'eri okulunu anlamada ustaydı; Bağdat'a gelmiş, Hanbalılara karşı isyan etmiş, isyanı kışkırtmış ve Nizamiiye'yi vaaz etmiştir. Ünü sonrası ölmüştür. Hanbalıların ona bir kadınla birlikte zehirli tatlılardan oluşan bir tabak hediye ettiği söylenir. El-Barwi'nin şöyle dediği söylenir: Eğer bir emrim olsaydı, Hanbalılara cizye dayatırdım; biyografisi ise 567 Hicri yılında Akhbar'da. {cite:shadharat-dhahab p. 704}
+Ebu Hamid el-Berevî et-Tûsî, Muhammed ibn Muhammed, Şafiî fakihi; Muhammed ibn Yahya'nın öğrencisi ve ihtilafta meşhur «et-Ta'lika»nın sahibi. Kelâm, nazar, belâgat ve cedel ilminde son sözü söyleyen kişi olarak anılır; Eş'arî mezhebini bilmede ustaydı. Bağdad'a geldi, Hanbelîlerle çekişti, fitne çıkardı ve Nizamiye'de vaaz etti; şöhret bulduktan sonra ölü bulundu. Hanbelîlerin, bir kadın aracılığıyla ona zehirli bir tatlı tabağı gönderdiği söylenir; Berevî'nin «Emir bende olsaydı, Hanbelîlere cizye koyardım» dediği de rivayet edilir. Ölümü 567 yılı olaylarında kaydedilmiştir. {cite:shadharat-dhahab p. 704}
+
+## İbn el-İmâd: «eş-Şezerât»
+İbn el-İmâd, «Şezeratü'z-zeheb»de 567 yılı ölümleri arasında Şafiî fakihi Ebu Hamid el-Berevî et-Tûsî, Muhammed ibn Muhammed'i anar; onun Muhammed ibn Yahya'nın öğrencisi ve ihtilafta meşhur «et-Ta'lika»nın sahibi olduğunu söyler. {cite:shadharat-dhahab vol. 6 p. 370}
+
+Onu kelâm, nazar, belâgat ve cedel ilminde son sözü söyleyen, Eş'arî mezhebini bilmekte mâhir biri olarak niteler. Bağdad'a geldiğini, Hanbelîlere karşı kışkırttığını, fitne çıkardığını ve Nizamiye'de vaaz ettiğini; şöhretinin yayılmasının ardından ölü bulunduğunu anlatır. Hanbelîlerin ona bir kadın aracılığıyla zehirli tatlı tabağı gönderdiği söylenir; Berevî'nin de iktidarı olsaydı Hanbelîlere cizye koyacağını söylediği rivayet edilir. İbn el-İmâd bunu «el-İber»den aktardığını belirtir. {cite:shadharat-dhahab vol. 6 p. 370}
+
+Nisbeti «el-Berevî» olarak ayrıca ele alır: ilk harf olan be üzerinde fetha, müdgam m. ötre ile okunan r harfi üzerinde şedde vardır; basılı metinde bu, «Büruye cedd»e nispettir. {cite:shadharat-dhahab vol. 6 p. 370}

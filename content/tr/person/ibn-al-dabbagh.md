@@ -2,11 +2,15 @@
 id: person/ibn-al-dabbagh
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/ibn-al-dabbagh.md}
+translators: ['Claude Haiku 5.5 (claude-haiku-5-5), machine translation, not read by a human']
+provenance: { generated_by: "translator subagent", model: claude-haiku-5-5, run: claude-vast-6-translate, source: "İbnü'l-İmâd, Şezerâtü'z-zeheb (çıkarılmış metin)" }
+status: { review: published }
 ---
 ## Özet
-İbn el-Dabbagh, Arapça ve Kur'an okumalarında Endülüs'ün ustasıdır; Ebu Bekir bin Saf'tan ve Arapça'yı Ebu Dharr bin Ebi Rukab el-Haşni'den incelemiş ve döneminin Arapça'da baskın âlimiydi. {cite:shadharat-dhahab p. 244}
+İbnü'd-Debbâğ, Arapça ve kıraat ilminde Endülüs'ün şeyhi; kıraati Ebû Bekr İbn Sâf'tan, Arapçayı Ebû Zer İbn Ebî Rakkâb el-Hüşenî'den aldı ve çağdaşları arasında Arapçada öne çıktı. {cite:shadharat-dhahab p. 244}
 
-## Ölümü
-Romalılar onu Şaban'da ele geçirdikten sonra Sevilla'da öldü. Çan sesi ve ezan sessizliği onu şaşırttı, özlem, pişmanlık ve üzüntü içinde vefat edene kadar sürdü. Söylenene göre, ezamı aldığı gün öldü. {cite:shadharat-dhahab p. 244}
+## Vefatı
+Rumların Işbîliye'yi (Sevilla) almasından sonra Şaban ayında orada öldü. Çanın sesi ve ezanın susması onu derinden sarsmış; hasret ve üzüntü içinde, huzursuz bir hâlde ölünceye kadar kalmıştır. Şehrin düştüğü gün öldüğü de söylenmiştir. {cite:shadharat-dhahab p. 244}
+
+## İbnü'l-İmâd'da: adı ve doğum yılı
+İbnü'l-İmâd, «Şezerâtü'z-zeheb»de H. 646 yılında ölenler arasında İbnü'd-Debbâc ⁦(okunan baskıda cim harfiyle yazılmıştır)⁩, âlim Ebü'l-Hasan Ali b. Cabir, nahiv ve kıraat alimi, Endülüs'ün şeyhi olarak anar ve H. 566'da doğduğunu söyler. {cite:shadharat-dhahab vol. 7 p. 407}

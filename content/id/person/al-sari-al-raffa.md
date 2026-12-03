@@ -2,13 +2,17 @@
 id: person/al-sari-al-raffa
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/al-sari-al-raffa.md}
+translators: ['Claude Haiku 5.5 (claude-haiku-5-5), machine translation, not read by a human']
+provenance: { generated_by: "translator subagent", model: claude-haiku-5-5, run: claude-vast-6-translate, source: "al-Zirikli, al-A'lam (teks terekstrak)" }
+status: { review: published }
 ---
 ## Ringkasan
-Al-Sari ibn Ahmad ibn al-Sari al-Kindi, Abu al-Hasan, dikenal sebagai al-Sari al-Rifa': seorang penyair dan tokoh sastra dari Mosul. Di masa mudanya, ia biasa menjahit pakaian dan menyulamnya di sebuah toko, sehingga ia dikenal sebagai al-Rifa. Setelah menguasai puisinya, ia pergi ke Sayf al-Dawla di Aleppo, memujinya, dan tinggal bersamanya untuk sementara waktu. Setelah kematiannya, ia pindah ke Baghdad dan memuji sekelompok menteri dan pejabat penting. {cite:al-aalam v.3 p.81}
+As-Sari bin Ahmad bin As-Sari Al-Kindi, Abu Al-Hasan, dikenal sebagai As-Sari Ar-Rafa': penyair dan sastrawan dari Mosul. Pada masa mudanya ia menambal dan menyulam pakaian di sebuah toko di kota itu, sehingga dikenal dengan sebutan tersebut. Setelah syairnya matang, ia pergi ke Sayf Ad-Dawla di Aleppo, memujinya, dan tinggal bersamanya beberapa waktu. Setelah sang pangeran wafat, ia pindah ke Baghdad dan memuji sejumlah wazir dan tokoh terkemuka. {cite:al-aalam v.3 p.81}
 
-Puisinya dihabiskan hingga para Khalidid Muhammad dan Saeed, putra Hashim, menghadapi dirinya. Terjadi perselisihan antara dia dan mereka, yang membuatnya terpisah dari pertemuan para bangsawan. Hidupnya menjadi sempit dan dia terpaksa bekerja di bidang administrasi, memisahkan puisinya, menjualnya, dan menyalinnya untuk orang lain dengan bayaran. Dia meninggal di Baghdad pada tahun 366 H (976 M). Dia adalah pria yang manis dan sangat tertarik pada perumpamaan dan deskripsi. Di antara karyanya adalah kumpulan puisinya dan 'Al-Muhabb, Al-Mahboob, Al-Mashmoum, dan Al-Sharrub'. {cite:al-aalam v.3 p.81}
+Syairnya sempat laku, hingga dua bersaudara dari keluarga Khalidi, Muhammad dan Sa'id putra Hashim, menantangnya dalam saling ejek. Akibatnya ia tersingkir dari majelis para pembesar. Penghidupannya menyempit, dan ia terpaksa bekerja sebagai penjilid dan penyalin naskah: menyalin dan menjual syairnya sendiri serta menyalin untuk orang lain dengan upah. Ia wafat di Baghdad pada tahun 366 H ⁦(976 M)⁩. Ia dikenal dengan kata-kata yang merdu dan kemahirannya dalam perumpamaan serta deskripsi. Karyanya antara lain diwan syairnya dan «Al-Muhibb wa-l-Mahbub wa-l-Mashmum wa-l-Mashrub». {cite:al-aalam v.3 p.81}
 
-## Dalam "Al-Fihrist oleh Ibn al-Nadim"
-Al-Sari Al-Rifa adalah seorang penyair yang merupakan tetangga Abu al-Hasan Ali ibn Isa al-Rumani di pasar yang haus. Ia akan duduk bersamanya, berbicara dengannya, dan memanggilnya ke dalam sekularisme. Al-Sari adalah seorang Syiah. {cite:fihrist-ibn-al-nadim p. 530}
+## Dalam «Al-Fihrist» karya Ibnu An-Nadim
+As-Sari Ar-Rafa', seorang penyair yang menjadi tetangga Abu Al-Hasan Ali bin Isa Ar-Rummani di Pasar Al-Atsy. Ar-Rummani biasa mengundangnya untuk duduk, berbincang, dan mengajaknya ke paham Mu'tazilah, sementara As-Sari sendiri condong kepada Syiah. {cite:fihrist-ibn-al-nadim p. 530}
+
+## Dalam al-Zirikli: lanjutan
+Al-Zirikli menambahkan bahwa As-Sari terlilit utang dan wafat di Baghdad dalam keadaan itu, serta tidak memiliki penampilan yang berwibawa atau mengesankan. Ia menyebut diwan syairnya sudah tercetak, sedangkan «Al-Muhibb wa-l-Mahbub wa-l-Mashmum wa-l-Mashrub» masih berupa naskah tulisan tangan. {cite:al-aalam vol. 3 p. 81}
