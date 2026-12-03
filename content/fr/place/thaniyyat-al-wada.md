@@ -2,24 +2,27 @@
 id: place/thaniyyat-al-wada
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/place/thaniyyat-al-wada.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/place/thaniyyat-al-wada.md}
 ---
 
-## Résumé
-Un col surplombant la ville, par lequel passent ceux qui se rendent à La Mecque, selon les éditeurs du texte. Le Prophète y installa son armée lorsqu'il partit pour Tabuk. {cite:ibn-hisham-saqqa 4/162}
+## Aperçu
+Une tente donnant sur Médine a été fournie par ceux qui souhaitaient se rendre à La Mecque, selon les chercheurs ; Le Prophète y campait lorsqu'il se rendait à Tabuk. {cite:ibn-hisham-saqqa 4/162}
 
-## Emplacement
-Aucune information concernant son emplacement n'a encore été enregistrée au musée.
+## Lokasi
+Il n'existe aucune information enregistrée concernant l'emplacement du site dans le musée.
 
 ## Dans le musée
-Les documents du musée concernant ce lieu comprennent des événements qui s'y sont déroulés : 1.
+Les documents du musée concernant cet endroit incluent : Événements qui y ont eu lieu : 1.
 
-### Événements qui se sont déroulés ici
-- [[event/tabuk-departure-and-deputies|Le départ du Prophète de Médine et la nomination de ses représentants à sa tête]] (630 ap. J.-C.)
+### Événements qui s'y sont produits
+- [[event/tabuk-departure-and-deputies|Le départ du Prophète de Médine et sa nomination comme son représentant à cet égard]] ⁦(630م)⁩
 
-## Contenu de cette page
-Cette page rassemble les éléments liés au lieu par le musée : événements, personnes et bâtiments. Elle ne constitue pas une description historique complète. Une description du lieu et de son histoire, basée sur des sources primaires, sera ajoutée ultérieurement.
+## Ce que cette page couvre
+Cette page est complète pour les événements, les personnes et les bâtiments reliés par le musée au lieu ; il ne s'agit pas d'une description historique complète ; des descriptions du lieu et de son histoire issues de la source originale seront ajoutées dans de futures sections.
 
-## Dans le Mu'jam al-Buldan de Yaqut
-Yaqut explique qu'al-Wada' (avec une fatha sur le waw) est un nom dérivé de l'expression « faire ses adieux » au moment du départ, et décrit la Thaniyya comme un col surplombant Médine que traversent tous ceux qui se rendent à La Mecque. {cite:mujam-al-buldan-sader-1995 2 p.86} Il recense les divergences d'opinions concernant l'origine du nom : certains affirment que c'était le lieu où les voyageurs quittant Médine pour La Mecque faisaient leurs adieux ; d'autres que le Prophète y aurait fait ses adieux à certains de ceux qu'il avait laissés à Médine lors de son dernier voyage ou lors d'une de ses expéditions ; d'autres encore qu'al-Wada' est le nom d'une vallée de Médine. {cite:mujam-al-buldan-sader-1995 2 p.86} Sa propre conclusion est que ce nom est ancien, datant de la période préislamique, et qu'il désignait les adieux des voyageurs. {cite:mujam-al-buldan-sader-1995 2 p.86}
+## Dans Mu'jam al-Buldan de Yaqut
+Yaqut connaît l'adieu thuniya, avec la fatha à l'écran, car l'adieu est le terme pour dire adieu au départ, et le thuniya face à Médine est l'endroit où quiconque souhaite entrer à La Mecque mettra les pieds. {cite:mujam-al-buldan-sader-1995 2 p.86} Le différend sur la raison du nom est mentionné : on raconte que cet endroit était l'endroit où les voyageurs de Médine à La Mecque faisaient leurs adieux, et on raconte que le Prophète fit ses adieux à certains de ses successeurs à Médine à la fin de son départ, certains disent cela dans certains de ses palais, et on dit que « adieu » est le nom d'une vallée de Médine. {cite:mujam-al-buldan-sader-1995 2 p.86} Il décida alors que la bonne idée était qu'il s'agissait d'un ancien nom de l'époque préislamique, nommé pour dire adieu aux voyageurs. {cite:mujam-al-buldan-sader-1995 2 p.86}
+
+## Dans l'Encyclopédie du contenu islamique
+La carte d'adieu Thiniyat la définit comme l'entrée nord de Médine, au début de la route adjacente à Jabal Sala, et un lieu pour faire ses adieux aux voyageurs. La carte mentionne que le Prophète a organisé une course de chevaux de là jusqu'à la mosquée Banu Zurayq, et que le chant « La pleine lune se lève au-dessus de nous » y a été entendu à son retour de l'expédition à Tabuk, selon les chercheurs, et que Médine avait organisé un autre Thaniyat d'adieu sur le côté sud de la route de Quba. {cite:islamenc 103/5360}.

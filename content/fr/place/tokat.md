@@ -2,11 +2,11 @@
 id: place/tokat
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/place/tokat.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/place/tokat.md}
 ---
 ## Vue d'ensemble
-Tokat est un lieu répertorié dans le répertoire géographique allemand. Il n'apparaît pas dans les deux premiers volumes du Mu'jam al-buldan de Yaqut ; cette page se base donc sur les informations du répertoire iDAI.gazetteer.
+Tukat est un lieu inscrit au registre allemand. Cet endroit n'apparaît pas dans les deux premiers volumes du livre de Jacob « Le Conseil des Nations », c'est pourquoi cette page conserve ce qui est consigné dans iDAI.gazetteer.
 
 ## Dans le iDAI.gazetteer
-Le répertoire iDAI.gazetteer recense ce lieu sous le numéro 2097021, sous le nom privilégié de « Tokat », classé comme localité ; il est rattaché administrativement à « Tokat (Provinz) ». Parmi ses noms enregistrés figurent « Toqat », « Dazimon » et « Tukat », ainsi que sa forme en caractères arabes « توقات ». Ce lieu est associé aux numéros GeoNames 738743, GND 4273162-8 et Pleiades 857105. {cite:idai-gazetteer 2097021}
+iDAI.gazetteer répertorie ce lieu avec 2097021 numéro avec le nom choisi « Tuwkat », qui est classé comme un lieu habité ; le nom parent dans la hiérarchie est « Tukat (Provins) » (unité administrative). Parmi ses noms enregistrés figurent « Tuwkat », « Dazimon », « Tuqat » et la forme arabe « Tuwkat ». Ce lieu est lié au nom géographique numéro 738743, au numéro GND 4273162-8 et au numéro des Pléiades 857105. {cite:idai-gazetteer 2097021}

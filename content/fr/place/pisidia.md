@@ -2,11 +2,11 @@
 id: place/pisidia
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/place/pisidia.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/place/pisidia.md}
 ---
 ## Vue d'ensemble
-La Pisidie est une région historique d'Asie Mineure ; le musée recense un point représentatif la concernant aux alentours de 38,3 degrés nord et 31,02 degrés est. {cite:wikidata} Cette page ne contient pas encore de description de la région elle-même issue d'une source consultée pour cette recherche.
+La Bisidie est une région historique d'Asie Mineure ; le musée note ses points représentatifs à environ 38,3 degrés nord et 31,02 degrés est. {cite:wikidata} Cette page ne contient pas la même description de zone que celle de la source lisant ce tour.
 
-## En nomisme
-Le vocabulaire numismatique Nomisma associe cette entrée au concept de « pisidia », et son terme final recense 141 monnaies ou types de monnaies qui la désignent comme leur région, c’est-à-dire une zone d’émission et non un atelier monétaire ou une autorité émettrice ; 38 autres concepts Nomisma l’utilisent comme terme plus général. Les types datés s’échelonnent de 500 av. J.-C. à 25 av. J.-C. {cite:nomisma pisidia}
+## Dans la médaille
+Le vocabulaire monétaire de Numisma relie cette entrée au concept de « bicydia », et le dernier point indique 141 pièces ou types de monnaie qu'ils appellent leur territoire, c'est-à-dire le territoire émettric, et non le lieu d'impression ou d'autorité émettrice ; les 38 autres concepts Numisma le désignent comme un terme plus large. Types originaires de 500 av. J.-C. à 25 av. J.-C. {cite:nomisma pisidia}

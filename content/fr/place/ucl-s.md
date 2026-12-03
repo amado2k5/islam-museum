@@ -2,13 +2,13 @@
 id: place/ucl-s
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/place/ucl-s.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/place/ucl-s.md}
 ---
-## Vue d'ensemble
-Uclés est une ville d'Espagne. Cette page s'appuie sur le répertoire géographique allemand et sur Yaqut.
+## Résumé
+Eqlich est une ville d'Espagne, et cette page combine ce qui est enregistré dans le catalogue allemand avec ce que Yaqot note.
 
 ## Dans le iDAI.gazetteer
-L'iDAI.gazetteer de l'Institut archéologique allemand (n° 2756492) répertorie ce lieu sous le nom privilégié « Uclés » [espagnol], comme un lieu habité. On le trouve également sous les noms suivants : « Uclés (Cuenca) » [anglais], « Uclès » [français] et « أقليش » [arabe]. Il porte les identifiants GeoNames 2510106. {cite:idai-gazetteer 2756492}
+Le catalogue de l'Institut archéologique allemand enregistre ce lieu sous le numéro 2756492 et son nom principal est « Uclés » [espagnol], le classant comme un lieu approprié. Parmi les autres noms figurent « Uclés (Cuenca) » [anglais], « Ucles » [français], « Iqlish » [arabe]. Les documents incluent des identifiants : Geomes 2510106. {cite:idai-gazetteer 2756492}
 
-Dans le Mu'jam al-buldan (tome 1) de Yaqut al-Hamawi, Uclés est présentée comme une ville d'al-Andalus, appartenant au district de Shantabariyya (Santaver), alors sous domination franque. L'auteur cite al-Humaydi, qui la décrit comme une petite ville du district de Tolède. Yaqut mentionne également des savants connus sous le nom de nisba al-Aqlishi, parmi lesquels Abu al-Abbas Ahmad ibn Ma'ruf al-Tujibi, arrivé à Alexandrie en 546 H puis parti pour le Hedjaz, et Abu Muhammad Abdallah ibn Yahya al-Tujibi, qui reçut des hadiths à Tolède et mourut en 502 AH. {cite:mujam-al-buldan-yaqut 1 p.317}
+Dans « Mu'jam al-Buldan » de Yaqut al-Hamawi (Volume Un), il est mentionné qu'Iqlish était une ville d'Andalousie au milieu du désert, et qu'à son époque, elle était sous contrôle franc. Al-Humaydi affirma que cette ville était une ville de la région de Tolède. Un groupe de chercheurs la relia à la lignée d'Al-Iqlishi, dont Abu al-Abbas Ahmad ibn Ma'ruf al-Tujibi, qui arriva à Alexandrie en 546 H et se rendit ensuite au Hijaz, dont Abu Muhammad Abdullah ibn Yahya al-Tujibi, qui entendit les hadiths à Tolède et mourut en 502 H. {cite:mujam-al-buldan-yaqut 1 p.317}

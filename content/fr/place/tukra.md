@@ -2,11 +2,11 @@
 id: place/tukra
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/place/tukra.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/place/tukra.md}
 ---
 ## Vue d'ensemble
-Selon al-Idrisi, Tukra est un grand palais situé sur la route. Il est entouré de terres cultivées et densément peuplées, et se trouve à deux étapes de Qafiz. {cite:nuzhat-al-mushtaq-2002 p.315}
+Tokra est un grand palais le long de la route, selon Al-Idrisi. Autour de celui-ci se trouvent des terres cultivées et habitées, situées à deux niveaux d'Al-Qafiz. {cite:nuzhat-al-mushtaq-2002 p.315}
 
-## Dans le répertoire des Pléiades
-Pléiades, le répertoire géographique ouvert des lieux antiques, recense cet endroit sous le nom d'« Arsinoé/Taucheira » (Pléiades n° 373736), classé comme un établissement, avec une activité attestée de 750 av. J.-C. à 2099 apr. J.-C. ; parmi les noms répertoriés figurent « Arsinoé », « Tocra » et « Tūkrah ». Selon sa description, Arsinoé/Taucheira (l'actuelle Tocra) pourrait avoir été à l'origine une fondation grecque faisant partie de la Pentapole de Cyrénaïque ; elle devint une colonie romaine et fut fortifiée à l'époque de Justinien. {cite:pleiades 373736}
+## Dans la Gazette des Pléiades
+Pleiades, un annuaire ouvert des sites anciens, répertorie ce site sous le titre « Arsinoe/Taushira » (Pléiades n° 373736), classé comme un établissement d'habitation, avec une activité documentée de 750 av. J.-C. à 2099 apr. J.-C. ; les noms enregistrés incluent « Arsinoé », « Tokra », « Tokra ». Dans sa description, Arsinoé/Taushira (l'actuelle Tokra) pourrait à l'origine être une institution grecque faisant partie de la Pentapolis de Barqa ; la ville devint une colonie romaine et fut fortifiée à l'époque de Justinien. {cite:pleiades 373736}

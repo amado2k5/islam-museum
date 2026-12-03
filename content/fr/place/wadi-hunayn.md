@@ -2,15 +2,18 @@
 id: place/wadi-hunayn
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/place/wadi-hunayn.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/place/wadi-hunayn.md}
 ---
 
 ## Résumé
-Une large vallée des vallées de Tihama entre La Mecque et Taïf près de Dhu al-Majaz; ses ravins et ses passages étroits ont caché l'embuscade que les tribus de [[group/hawazin|Hawazin ont tendue à l'armée musulmane lors de l']] [[event/battle-of-hunayn|expédition de Hunayn]] en Shawwal 8 H {cite:ibn-hisham-saqqa 4/84-86}.
+Une large vallée située entre les vallées de Tihama, entre La Mecque et Taif, près de Dhu al-Majaz ; ses vallées étroites et ses montagnes dissimulent l'embuscade. [[group/hawazin|Hawazeen]] Tribus musulmanes qui ont établi des armées musulmanes en [[event/battle-of-hunayn|La mission de Haneen]] Par Shawwal 8 H {cite:ibn-hisham-saqqa 4/84-86}.
 
-## Son terrain
-Le Compagnon Jabir ibn Abdullah la décrit comme « une vallée parmi les vallées de Tihama, creuse et escarpée – nous y descendions sans cesse » {cite:ibn-hisham-saqqa 4/85}. Son terrain accidenté et ses entrées étroites en faisaient un lieu idéal pour l'embuscade surprise que les archers d'Hawazin exécutèrent au petit matin {cite:ibn-hisham-saqqa 4/85-86}.
+## Sa topographie
+Le camarade Jaber bin Abdallah l'a décrite comme « une vallée des vallées de Tihama, creuse et raide — nous y descendions sans cesse. » {cite:ibn-hisham-saqqa 4/85}. Le terrain escarpé et l'entrée étroite en faisaient un lieu propice pour une embuscade soudaine menée par des archers Hawazins le matin {cite:ibn-hisham-saqqa 4/85-86}.
 
 ## Pour les jeunes visiteurs
-Une vallée désertique en pente douce au cœur des montagnes, où les combattants d'Hawazin se cachaient parmi les rochers pour surprendre l'armée — avant que les musulmans ne se ressaisissent et ne l'emportent.
+Une vallée désertique descend entre les montagnes où des combattants Hawadhin se cachent sous les rochers pour surprendre les troupes — avant que les musulmans ne se rassemblent et ne gagnent.
+
+## Dans l'Encyclopédie du contenu islamique
+Cette carte présente Hanina comme une vallée dans le village d'Al-Shara'i Al-Ulya, dans le nord-est de La Mecque. La carte mentionne que son nom apparaît dans le Coran dans la sourate At-Tawbah, que la bataille de Hunayn y eut lieu la huitième année suivant la conquête de La Mecque, et que ses habitants actuels viennent d'Ashraf et de Hudhayl {cite:islamenc 103/5331}.

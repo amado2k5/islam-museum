@@ -2,11 +2,11 @@
 id: place/sk-dar
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/place/sk-dar.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/place/sk-dar.md}
 ---
 ## Vue d'ensemble
-Üsküdar est un quartier d'Istanbul situé sur la rive asiatique du Bosphore ; les sources anciennes et européennes l'appellent Chrysopolis ou Scutari. Aucune source arabe n'ayant été consultée pour cette page, nous nous basons sur les informations du répertoire géographique allemand.
+Üsküdar est une région d'Istanbul située sur la côte asiatique du Bosphore ; les sources européennes plus anciennes l'appellent Chrysopolis ou Skotari. Aucune source arabe ne le lit pour cette page, si bien que des archives allemandes subsistent.
 
 ## Dans le iDAI.gazetteer
-Le répertoire iDAI.gazetteer recense ce lieu sous le numéro 2234942 comme localité, sous le nom privilégié d'« Üsküdar ». Il est rattaché à la province d'Istanbul. Parmi ses noms enregistrés figurent « Chrysopolis », « Scutari » et « Skutari », ainsi qu'une forme russe. Ce lieu est lié à GeoNames (n° 738329), à Pleiades (n° 520995) et à la notice d'autorité de la Bibliothèque nationale allemande (n° 4122696-3). {cite:idai-gazetteer 2234942}
+Le site iDAI.gazetteer indique ce lieu avec 2234942 numéro comme lieu habité, avec le nom préféré « Üsküdar ». L'unité mère dans la hiérarchie est l'unité administrative « Istanbul (Provinci) ». Parmi ses noms enregistrés figurent « Chrysopolis », « Skotari » et « Skotari », ainsi que la forme russe, qui relie ce lieu au geom numéro 738329, au numéro des Pléiades 520995, et au Registre de la Bibliothèque nationale allemande 4122696-3. {cite:idai-gazetteer 2234942}

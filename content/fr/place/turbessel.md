@@ -2,11 +2,11 @@
 id: place/turbessel
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/place/turbessel.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/place/turbessel.md}
 ---
 ## Vue d'ensemble
-Turbessel, connu en arabe sous le nom de Tell Bashir, est un lieu que les Pléiades identifient à la ville sans remparts nommée Til-Bašerê dans les sources néo-assyriennes. {cite:pleiades 404687440}
+Torbasal, connue en arabe sous le nom de Tel Bashir, est le lieu où les Pléiades sont associées à la ville sans murailles qui, dans les sources néo-assyriennes, est appelée Tel-Bashiri. {cite:pleiades 404687440}
 
-## Dans le répertoire des Pléiades
-Pléiades, le répertoire géographique ouvert des lieux antiques, répertorie cet endroit sous le nom de « Til-Bašerê » (Pléiades n° 404687440), classé comme un établissement, entre 3000 av. J.-C. et 2100 apr. J.-C. Parmi les noms qu'il recense figurent « تل باشر » en arabe, « Turbessel » en français et « Til-bašerê » en akkadien. Il décrit le lieu comme une ville sans remparts mentionnée dans des sources néo-assyriennes et identifiée à Tell Bašir. {cite:pleiades 404687440}
+## Dans la Gazette des Pléiades
+Le magazine Pleiades, un registre public des sites anciens, répertorie ce lieu sous le titre « Tel-Bashiri » (Pléiades n° 404687440), classé comme un établissement d'habitation, avec une période allant de 3000 av. J.-C. à 2100 apr. J.-C. Parmi les noms enregistrés figurent « Tell Bashir » en arabe, « Torpelel » en anglais et « Tel-Bashiri » en akkadien. Cet endroit est décrit comme une ville sans murailles mentionnée dans les sources néo-assyriennes et est connu sous le nom de Tel Bashir. {cite:pleiades 404687440}

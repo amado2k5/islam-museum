@@ -2,11 +2,11 @@
 id: place/rethymno
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/place/rethymno.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/place/rethymno.md}
 ---
 ## Vue d'ensemble
-Réthymnon est une ville située sur l'île de Crète, en Grèce, et cette page se conforme aux informations du répertoire géographique allemand.
+Rethymno est une ville située sur l'île de Crète en Grèce, et cette page suit ce qui est indiqué sur la carte allemande.
 
 ## Dans le iDAI.gazetteer
-L'iDAI.gazetteer de l'Institut archéologique allemand (n° 2764408) répertorie ce lieu sous le nom privilégié de « Rhethymnon » [allemand], comme site archéologique et lieu habité ; son rattachement hiérarchique est « Rethymno (Regionalbezirk) », une unité administrative. On le trouve également sous les noms de « Resmo » [turc], « Ρέθυμνο » [grec] et « Rhithymna » [latin]. Ses identifiants sont GeoNames 254352, Pleiades 590028 et GND 4274296-1. {cite:idai-gazetteer 2764408}
+L'Institut archéologique allemand iDAI.gazetteer (numéro 2764408) recense ce lieu sous le nom choisi « Rhethymnon » [en allemand], classé comme site archéologique et habitation ; le nom parent dans la hiérarchie est « Rethymno (Regionalbezirk) », qui est une unité administrative. D'autres noms incluent « Resmo » [turc] ; « Ρέθυμνο » [grec] ; « Rhithymna » [latin]. Ses identifiants sont GeoNames 254352, Pleiades 590028, GND 4274296-1. {cite:idai-gazetteer 2764408}

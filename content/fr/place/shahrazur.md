@@ -2,16 +2,16 @@
 id: place/shahrazur
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/place/shahrazur.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/place/shahrazur.md}
 ---
 
-## Vue d'ensemble
-Shahrazur fut prise par Utba ibn Farqad après des combats, selon des conditions similaires à celles de Hulwan. Al-Baladhuri rapporte que l'accord d'Utba avec al-Samghan et Daraabad prévoyait un impôt par tête (jizya) et un tribut, et que les pertes musulmanes incluaient des hommes tués par des piqûres de scorpions. {cite:futuh-buldan-maarif-1407 p.466–467}
+## Résumé
+Shahrazor la conquit par l'intermédiaire d'Utbah ibn Farqad après la bataille, à l'instar du traité de Helwan, de la réconciliation des habitants de Samghan et de Darabaz contre le paiement du tribut. Puis Shahrazur et ses œuvres restèrent annexés à Mossoul jusqu'à leur dissolution à la fin du califat d'al-Rashid. {cite:futuh-buldan-maarif-1407 p.466–467}
 
 ## Détails
-Al-Baladhuri rapporte qu'Azra ibn Qays, gouverneur de Hulwan dans le califat d'Umar, tenta de s'emparer de la ville sans succès. Utba attaqua alors et remporta la victoire après de violents combats ; les scorpions (al-Maqarib) frappèrent les combattants musulmans, dont certains périrent. {cite:futuh-buldan-maarif-1407 p.466}
+Al-Baladhuri mentionne qu'Azrah ibn Qays tenta de le conquérir lorsqu'il était gouverneur de Helwan sous le califat d'Umar, mais il échoua. Utbah ibn Farqad l'attaqua et le captura après la bataille, de manière similaire au traité de Helwan. Une piqûre de scorpion frapperait un musulman et lui causarait la mort. {cite:futuh-buldan-maarif-1407 p.466}
 
-Al-Samghan et Daraabad conclurent la paix avec Utba concernant la capitation et l'impôt foncier, à condition que leurs populations ne soient ni tuées ni réduites en esclavage et qu'elles puissent circuler librement sur les routes de leur choix. Utba combattit les Kurdes et en tua un grand nombre. Il écrivit à Umar que ses conquêtes avaient atteint l'Azerbaïdjan ; Umar lui céda alors cette province et nomma Harthama ibn Arfaja à Mossoul. {cite:futuh-buldan-maarif-1407 p.467}
+Il réconcilia les habitants de Samghan et de Darabad avec les Utbah sous forme de tributs et d'impôts, à condition qu'ils ne soient ni tués, ni humiliés, ni empêchés de suivre la route. Il combattit les Kurdes et en tua certains, écrivit à Umar qu'il avait conquis l'Azerbaïdjan, le nomma là-bas et nomma Harthama ibn Arfajah gouverneur de Mossoul. {cite:futuh-buldan-maarif-1407 p.467}
 
-Shahrazur et ses districts restèrent rattachés à Mossoul jusqu'à la fin du califat d'al-Rachid, lorsqu'ils furent séparés et qu'un seul gouverneur fut nommé pour Shahrazur, al-Samghan et Daraabad. {cite:futuh-buldan-maarif-1407 p.467}
+Shahrazur et ses œuvres restèrent attachées à Mossoul jusqu'à leur dissolution à la fin du califat d'al-Rashid, lorsque Shahrazur, Samghan et Darabad furent faits d'un seul groupe. {cite:futuh-buldan-maarif-1407 p.467}

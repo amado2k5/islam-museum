@@ -2,11 +2,11 @@
 id: place/shamakhi
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/place/shamakhi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/place/shamakhi.md}
 ---
 ## Vue d'ensemble
-Shamakhi était une ville populeuse et la capitale du pays de Shirvan, aux portes d'Arran. Yaqut la compte parmi les districts de Bab al-Abwab, le col de Derbent, et dit que son souverain était le Shirvanshah, frère du seigneur de Derbent. {cite:mujam-al-buldan-sader-1995 3 p.361}
+Shamakhi était une ville densément peuplée et la capitale du territoire de Shirvan, en périphérie d'Aran. Yaqub la considérait comme l'un des districts de Bab al-Abwab, l'allée de Dirbant, et disait que son souverain était Shirvanshah, frère de Sayyid Dirbant. {cite:mujam-al-buldan-sader-1995 3 p.361}
 
-## Distances et minbar
-Yaqut cite le trajet d'al-Istakhri de Barda'a à Barzanj, dix-huit farsakh, puis de là, en traversant le fleuve Kur, jusqu'à Shamakhi, quatorze farsakh, où il n'y avait pas de minbar (la chaire utilisée pour le sermon du vendredi). De Shamakhi à Shabran, une petite ville dotée d'un minbar, le trajet prenait trois jours. Yaqut interprète ces détails comme indiquant que Shamakhi avait récemment été érigée en ville. {cite:mujam-al-buldan-sader-1995 3 p.361} Dans l'entrée concernant Barzanj, la traversée du Kur à Barzanj est décrite comme la voie vers Shamakhi, « ville de Shirvan ». {cite:mujam-al-buldan-sader-1995 1 p.382}
+## Distance et Minbar
+Yaqub cite la route Istakhri de Barda à Brzenj, dix-huit farsakh, puis de là traverser la rivière Kor jusqu'à Shamkhi, quatorze farsakh, où il n'y a pas de minbar (chaire utilisée pour les sermons du vendredi). De Shamkhi à Shubran, une petite ville dotée d'un minbar, le trajet dure trois jours. Yaqut interprète ce détail comme une preuve que Shumakhi venait tout juste de devenir une ville. {cite:mujam-al-buldan-sader-1995 3 p.361} À l'entrée de Barzanj, la rivière Kur traverse Barzang, qui est la route menant à Shamakhi, la « ville de Shirvan ». {cite:mujam-al-buldan-sader-1995 1 p.382}

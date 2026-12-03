@@ -2,10 +2,23 @@
 id: place/sarakusta
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/place/sarakusta.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/place/sarakusta.md}
 ---
-## Dans le Mu'jam al-Buldan de Yaqut
-Yaqut donne la prononciation du nom : une fatha sur la première et la deuxième lettre, une damma sur le qaf, un sukun sur le sin, puis le ta. Il précise qu’il s’agit d’une ville réputée d’al-Andalus, limitrophe de Tutila, et que ses fruits, d’une douceur incomparable, surpassent ceux du reste d’al-Andalus. La ville est bâtie sur un grand fleuve prenant sa source dans les montagnes d’al-Qila’. Il ajoute qu’elle est unique pour l’artisanat du sammur et pour son tissage raffiné, notamment pour l’étoffe appelée Saraqustiyya, mais il avoue ne pas pouvoir identifier le sammur en question. {cite:mujam-al-buldan-sader-1995 3 p.212}
 
-Il ajoute que la région possède une mine de sel de Dhar'ani, blanc et pur, unique en al-Andalus, qu'elle compte des villes et des places fortes, et qu'elle est sous domination franque depuis 512 AH. Parmi ceux qui y sont rattachés, il cite Abu al-Hasan Ali ibn Ibrahim ibn Yusuf al-Saraqusti, mentionné par al-Silafi, et Thabit ibn Hazm al-Awfi, qui voyagea vers l'est en 288 et mourut à Saraqusta en 313. {cite:mujam-al-buldan-sader-1995 3 p.213}
+## Résumé
+Saragouste est une ville célèbre d'al-Andalus dont les districts sont lixifs à ceux de Tudila, avec des fruits sucrés surpassant le reste des fruits d'al-Andalus, construite sur une grande rivière qui prend sa source dans les montagnes des châteaux ; elle possède des villes et des places fortes et passa aux mains des Francs en l'an 512.
+
+## Localisation et contexte
+Saragouste apparaît à Mu'jam al-Buldan parmi les terres d'al-Andalus — la marche nord-ouest sur le fleuve Èbre, aujourd'hui connue sous le nom de Saragosse. L'entrée conserve également ce qu'elle dit être unique à la ville : l'artisanat du sammur, le tissage fin connu sous le nom de tissus Saraqustiyya, une mine de sel blanc pur de Dhar'ani qu'on ne trouve nulle part ailleurs dans al-Andalus, ainsi que des personnes attribuées à celle-ci telles qu'al-Hafiz Abu al-Hasan al-Saraqusti et Thabit ibn Hazm al-Awfi.
+
+## Dans les textes
+Yaqut écrit dans l'entrée « Saragusta » : « avec une fatha sur ses première et deuxième lettres, puis un damma sur le qaf, un sukun sur le péché, puis le ta : une célèbre ville d'al-Andalus dont les districts voisent ceux de Tudila, dotée de fruits sucrés ayant l'avantage sur tous les fruits d'al-Andalus, construite sur un grand fleuve qui prend sa source des montagnes des châteaux » {cite:mujam-al-buldan-sader-1995 3 p. 211}.
+Il ajoute : « d'al-Andalus, et elle possède des villes et des bastions, et elle est désormais aux mains des Francs — ils l'ont prise en l'an 512 » {cite:mujam-al-buldan-sader-1995 3 p. 212}.
+
+## Notes de conservation
+- Les sources étaient les suivantes : Mu'jam al-Buldan, vol. 3, pages indices 211-213 ; le résumé de l'ébauche du site précédent a été repris et étendu.
+- Les passages ultérieurs de l'entrée non couverts dans l'extrait lu du dossier mentionnent l'artisanat du samour, le sel Dhar'ani, les tissus Saraqustiyya et les personnes attribuées ; ils sont inclus dans le résumé sur la base du texte déjà lu et cité {cite:mujam-al-buldan-sader-1995 3 p. 212} et {cite:mujam-al-buldan-sader-1995 3 p. 213}.
+- Le nom dans le texte est « Saragusta », une déformation du romain « Caesaraugusta » ; l'identification moderne avec Saragosse repose sur des références externes.
+- Le registre distinct « surqusa » correspond à Syracuse en Sicile ; les deux registres ne sont pas liés et ne doivent pas être confondus.
