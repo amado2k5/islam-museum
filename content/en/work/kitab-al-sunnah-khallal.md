@@ -2,43 +2,43 @@
 id: work/kitab-al-sunnah-khallal
 lang: en
 source_lang: ar
-translators: ["Claude Code (OCR-harvest worker K), claude-opus-5-5, translation from the Arabic, run ocr-harvest-2026-11-04"]
-status: { review: published }
-provenance: { generated_by: "Claude Code (OCR-harvest worker K)", model: claude-opus-5-5, run: ocr-harvest-2026-11-04, source: "Kitab al-Sunna, ed. Al Hamdan 2018, PDF pp. 3–23, 145–147, 160, 171, 948–949" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/kitab-al-sunnah-khallal.md}
 ---
-## Summary
-Kitab al-Sunna by [[person/abu-bakr-al-khallal|Abu Bakr Ahmad ibn Muhammad ibn Harun al-Khallal]] (234–311 AH) is, in its editor 'Adil Al Hamdan's words, one of the best-known and largest Sunni books of creed with chains of transmission. {cite:kitab-al-sunna-khallal-al-hamdan-2018 p. 3} {cite:kitab-al-sunna-khallal-al-hamdan-2018 p. 7} In it al-Khallal gathered what [[person/ahmad-ibn-hanbal|Ahmad ibn Hanbal]] said on these matters, arranged it under chapter headings and commented in places; he did not keep to Ahmad's words alone but filled it with texts and the sayings of the early authorities. {cite:kitab-al-sunna-khallal-al-hamdan-2018 p. 3}
+## Ringkasan
+"Kitab al-Sunnah" oleh [[person/abu-bakr-al-khallal|Abu Bakr Ahmad ibn Muhammad ibn Harun al-Khallal]] (234–311 H) adalah salah satu kitab Ahl al-Sunnah yang paling terkenal dan luas dalam bab-bab dalam kredo, sebagaimana dijelaskan oleh editornya Adel Al-Hamdan. {cite:kitab-al-sunna-khallal-al-hamdan-2018 p. 3} {cite:kitab-al-sunna-khallal-al-hamdan-2018 p. 7} Di dalamnya, kombinasi perbedaan pendapat adalah kata-kata [[person/ahmad-ibn-hanbal|Imam Ahmad ibn Hanbal]] Dalam bab-bab ini, ia mengatur dan menyusun bab-bab, mengomentari bagian-bagiannya, dan tidak membatasi diri pada kata-kata Ahmad tetapi mengisinya dengan teks dan ucapan generasi awal. {cite:kitab-al-sunna-khallal-al-hamdan-2018 p. 3}
 
-## Its standing
-- The editor quotes [[person/ibn-taymiyya|Ibn Taymiyya]] in Majmu' al-Fatawa: "It is the fullest book recording Ahmad's views on the foundations of religion, though he has views beyond what is in it." {cite:kitab-al-sunna-khallal-al-hamdan-2018 p. 3}
-- And [[person/ibn-qayyim-al-jawziyya|Ibn al-Qayyim]] in Ijtima' al-Juyush: a great book no scholar can do without. {cite:kitab-al-sunna-khallal-al-hamdan-2018 p. 4}
+## Statusnya di kalangan para cendekiawan
+- Kutipan penyelidik [[person/ibn-taymiyya|Ibn Taymiyyah]] Pernyataannya dalam "Majmu' al-Fatawa": "Ini adalah buku paling komprehensif di mana pernyataan Ahmad tentang prinsip-prinsip agama disebutkan, meskipun memuat lebih banyak pendapat daripada yang terkandung di dalamnya." {cite:kitab-al-sunna-khallal-al-hamdan-2018 p. 3}
+- Dan tentang [[person/ibn-qayyim-al-jawziyya|Ibn al-Qayyim]] Dalam "The Gathering of the Armies," buku ini adalah buku mulia yang tidak bisa ditinggalkan oleh seorang cendekiawan. {cite:kitab-al-sunna-khallal-al-hamdan-2018 p. 4}
 
-## Works it contains
-The editor notes that al-Khallal included whole books and letters, or much of them: {cite:kitab-al-sunna-khallal-al-hamdan-2018 p. 4}
-- Ahmad's book "On Faith and the Refutation of the Murji'a", in full.
-- Ahmad's [[work/al-radd-ala-al-jahmiyya|al-Radd 'ala al-Zanadiqa wa-al-Jahmiyya]] on the ambiguous verses, which several scholars who saw complete copies say he gave in full.
-- [[person/abu-bakr-al-marrudhi|Al-Marrudhi]]'s book on the question of the "utterance" of the Qur'an, and much of his book against those who rejected [[person/mujahid-ibn-jabr|Mujahid]]'s report on [[question/al-maqam-al-mahmud|the Praiseworthy Station]].
-- Letters of Ahmad, among them his letter to al-Mutawakkil on the Qur'an and his two letters on faith as word and deed.
+## Apa saja yang termasuk dalam buku-buku tersebut
+Penyelidik menyebutkan bahwa Al-Khallal memasukkan buku dan surat lengkap dalam bukunya, atau banyak di antaranya: {cite:kitab-al-sunna-khallal-al-hamdan-2018 p. 4}
+- Buku Ahmad tentang 'Al-Iman wa al-Radd 'ala al-Murji'ah', diceritakan secara lengkap.
+- Buku Ahmad [[work/al-radd-ala-al-jahmiyya|"Penolakan terhadap para bid'ah dan Jahmiyyah dalam apa yang saya ragukan di antara aspek-aspek ambigu Al-Qur'an"]], dan lebih dari satu orang yang telah mempelajari salinan lengkap tersebut menyatakan bahwa ia menceritakan secara keseluruhan.
+- Pesan [[person/abu-bakr-al-marrudhi|Al-Maroudhi]] tentang masalah kata-kata dalam Al-Qur'an, dan banyak bagian bukunya yang membantah mereka yang menyangkal efeknya [[person/mujahid-ibn-jabr|Mujahid]] dalam [[question/al-maqam-al-mahmud|Kuil yang Terpuji]].
+- Surat-surat kepada Ahmad, termasuk suratnya kepada Al-Mutawakkil mengenai isu Al-Qur'an, dan dua suratnya yang menyatakan bahwa iman adalah kata dan tindakan.
 
-## What survives
-His biographers say the Kitab al-Sunna filled three large volumes; the first survives, in seven parts. {cite:kitab-al-sunna-khallal-al-hamdan-2018 p. 4-5} Its surviving chapters cover: {cite:kitab-al-sunna-khallal-al-hamdan-2018 p. 5}
-1. Obedience to rulers, civil strife, [[group/khawarij|the Kharijites]] and robbers.
-2. The Prophet's merits and the Praiseworthy Station denied by [[group/jahmiyya|the Jahmiyya]].
-3. The Companions, the caliphate and precedence.
-4. Predestination and the refutation of the Qadariyya.
-5. Faith and the refutation of [[group/murjia|the Murji'a]].
-6. Some chapters on the Qur'an as God's uncreated speech and the refutation of the Jahmiyya, the Lafziyya and the Waqifa.
+## Tidak ada yang tersisa darinya
+Mereka yang telah menerjemahkan Al-Khallal menyebutkan bahwa Kitab Sunnah terdiri dari tiga jilid utama, dan jilid pertama tersedia dalam tujuh jilid. {cite:kitab-al-sunna-khallal-al-hamdan-2018 p. 4-5} Pintu-pintunya meliputi: {cite:kitab-al-sunna-khallal-al-hamdan-2018 p. 5}
+1. Pendengaran, ketaatan, dan godaan serta [[group/khawarij|Kharijit]] Dan pencuri.
+2. Kebajikan Nabi dan apa yang saya tolak [[group/jahmiyya|Al-Jahmiyyah]] Dari maqam yang terpuji.
+3. Para Pendamping dan Isu Khalifah serta Preferensi.
+4. Predestinasi dan respons terhadap fatalisme.
+5. Iman dan Tanggapan terhadap [[group/murjia|Al-Murji'ah]].
+6. Beberapa bab dalam Al-Qur'an menyatakan bahwa firman Allah tidak diciptakan, dan membantah Jahmiyyah, kata-kata lisan dan kata-kata yang berdiri.
 
-The editor thinks most of what is lost concerned the refutation of the Jahmiyya and the attributes, and cites a quotation in Tabaqat al-Hanabila from "the thirteenth part" refuting al-Karabisi on the utterance question. {cite:kitab-al-sunna-khallal-al-hamdan-2018 p. 5}
+Editor percaya bahwa sebagian besar yang hilang adalah bab-bab yang membantah Jahmiyyah, Mu'talabit, dan sifat-sifatnya, dan ia menyebutkan kutipan dalam "Tabaqat al-Hanabila" dari "Volume Tiga Belas" di mana ia membantah al-Karabisi mengenai masalah kata-kata. {cite:kitab-al-sunna-khallal-al-hamdan-2018 p. 5}
 
-## Manuscript and title
-The editor knew of only one manuscript, British Museum no. 2675, of 199 leaves, copied by 'Abd al-Hadi ibn 'Abd al-Malik ibn al-Qasim, holding the first volume (seven parts), with the second and third parts lost. {cite:kitab-al-sunna-khallal-al-hamdan-2018 p. 14} Its title reads "al-Musnad min Masa'il Abi 'Abd Allah Ahmad ibn Muhammad ibn Hanbal, in the transmission of Abu Bakr … al-Khallal", but the editor holds that the correct name is Kitab al-Sunna, as al-Khallal himself called it. {cite:kitab-al-sunna-khallal-al-hamdan-2018 p. 14} It bears audition notes, among them one of 506 AH through a chain passing Abu Ishaq al-Barmaki from [[person/abu-bakr-ghulam-al-khallal|Abu Bakr 'Abd al-'Aziz Ghulam al-Khallal]] from al-Khallal. {cite:kitab-al-sunna-khallal-al-hamdan-2018 p. 15}
+## Naskah dan Judul
+Editor hanya menemukan satu salinan di British Museum, nomor 2675, yang terdiri dari 199 panel tulisan tangan Abdul Hadi bin Abdul Malik bin Al-Qasim, yang mencakup bagian pertama (tujuh bagian), di mana bagian kedua dan ketiga hilang. {cite:kitab-al-sunna-khallal-al-hamdan-2018 p. 14} Judulnya adalah: "Al-Musnad min Masa'il Abu Abdullah Ahmad ibn Muhammad ibn Hanbal, dinarasikan oleh Abu Bakr... Al-Khallal." Editor menganggap nama yang benar adalah "Kitab al-Sunnah" seperti yang disebut Al-Khallal sendiri. {cite:kitab-al-sunna-khallal-al-hamdan-2018 p. 14} Gereja ini juga memiliki alat penyadap, termasuk sidang pada tahun 506 AH dengan rantai yang dikirimkan melalui Abu Ishaq al-Barmaki dari [[person/abu-bakr-ghulam-al-khallal|Abu Bakr Abd al-Aziz Ghulam al-Khallal]] Tentang perantara. {cite:kitab-al-sunna-khallal-al-hamdan-2018 p. 15}
 
-## Reading it in Tarsus
-Al-Khallal relates that he read Kitab al-Sunna in [[place/tarsus|Tarsus]] many times over the years in the congregational mosque and elsewhere; when he read it in the year ninety-two and reached the chapter on the Praiseworthy Station, he learned that some newcomers to Tarsus, followers of a man he calls "al-Tirmidhi the innovator", had rejected it; he shunned them and wrote to his teachers in Baghdad, who sent a letter that he read to his companions in Tarsus and that people copied. {cite:kitab-al-sunna-khallal-al-hamdan-2018 p. 171}
+## Baca karya Peter
+Al-Khallal menceritakan bahwa ia membaca 'Kitab Sunnah' bersama [[place/tarsus|Tarsus]] Ia mengunjungi Masjid Agung dan tempat lain selama bertahun-tahun. Ketika ia membacanya pada tahun 1992 dan melewati Gerbang Kuil Terpuji, ia mendengar bahwa beberapa orang datang ke Tarsus dari teman-teman seorang pria yang ia sebut 'Al-Tirmidhi Sang Penobar,' yang menolaknya. Ia meninggalkan mereka dan menulis kepada guru-gurunya di Baghdad, yang menulis surat yang ia bacakan kepada teman-temannya Petrus dan disalin oleh rakyat. {cite:kitab-al-sunna-khallal-al-hamdan-2018 p. 171}
 
-## Editions
-It had been printed twice before: by Dar al-Raya in 1410 AH, a doctoral thesis the editor finds full of misreadings, and by Dar al-Faruq al-Haditha in 1428 AH. {cite:kitab-al-sunna-khallal-al-hamdan-2018 p. 11} Al Hamdan re-edited it and added an appendix gathering some 263 quotations from the lost parts, Ahmad's refutation of the heretics and the Jahmiyya, and a fragment of Ghulam al-Khallal's al-Sunna on affirming the attributes and passing them on as they came. {cite:kitab-al-sunna-khallal-al-hamdan-2018 p. 5-6} {cite:kitab-al-sunna-khallal-al-hamdan-2018 p. 949}
+## Publikasinya
+Edisi ini dicetak dua kali sebelum edisi ini: edisi Dar Al-Raya pada tahun 1410 H, yang merupakan tesis doktoral yang digambarkan oleh editor memiliki banyak edisi, dan edisi modern oleh Dar Al-Farouq pada tahun 1428 H. {cite:kitab-al-sunna-khallal-al-hamdan-2018 p. 11} Al-Hamdan menyunting ulang dan menambahkan suplemen di mana ia mengumpulkan sekitar 263 karya yang ditransmisikan dari bagian yang hilang, buku Ahmad yang membantah para bidat dan Jahmiyyah, serta sebuah fragmen dari buku Al-Sunnah karya Ghulam Al-Khallal tentang penegasan atribut dan pemberiannya. {cite:kitab-al-sunna-khallal-al-hamdan-2018 p. 5-6} {cite:kitab-al-sunna-khallal-al-hamdan-2018 p. 949}
 
-## Not covered here
-The chapters on the caliphate, precedence, predestination, faith and the Qur'an have not yet been read in detail; they will be added in later batches.
+## Apa yang tidak disebutkan di sini
+Bab-bab dalam kitab tentang kekhalifahan, preferensi, takdir, iman, dan Al-Qur'an belum dibaca secara rinci; bab-bab tersebut akan ditambahkan dalam batch berikutnya.

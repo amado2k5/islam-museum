@@ -2,24 +2,18 @@
 id: work/lane-early-islamic-pottery
 lang: en
 source_lang: ar
-translators: ["Claude Code (OCR-harvest worker I), claude-opus-5-5"]
-status:
-  review: published
-provenance:
-  generated_by: "Claude Code (OCR-harvest worker I)"
-  model: claude-opus-5-5
-  run: ocr-harvest-2026-11-04
-  source: "source/lane-early-islamic-pottery-1947 scan pp. 3–14, 25–31, 35, 50–65"
-  translator_of: content/ar/work/lane-early-islamic-pottery.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/lane-early-islamic-pottery.md}
 ---
-## Summary
-*Early Islamic Pottery: Mesopotamia, Egypt and Persia* is a book by Arthur Lane of the Victoria and Albert Museum, published by Faber and Faber in London in 1947 in the Faber Monographs on Pottery and Porcelain edited by W. B. Honey. {cite:lane-early-islamic-pottery-1947 p. 3} {cite:lane-early-islamic-pottery-1947 p. 6} {cite:lane-early-islamic-pottery-1947 p. 7} The editor's foreword says the Burlington House exhibition of 1931 had revealed Persian pottery to the public, that Lane shows it to belong to a larger Islamic world in which potters moved freely from court to court, and that the survey ends with the thirteenth century. {cite:lane-early-islamic-pottery-1947 p. 8}
+## Ringkasan
+"Keramik Islam Awal: Mesopotamia, Mesir, dan Persia" adalah sebuah buku karya Arthur Lane dari Victoria and Albert Museum, diterbitkan oleh Weber & Weber di London pada tahun 1947 sebagai bagian dari seri studi tentang porselen dan porselen yang diedit oleh W. B. Henney. {cite:lane-early-islamic-pottery-1947 p. 3} {cite:lane-early-islamic-pottery-1947 p. 6} {cite:lane-early-islamic-pottery-1947 p. 7} Editor mengatakan dalam pengantarnya bahwa pameran Burlington House tahun 1931 memperkenalkan publik pada keramik Persia, dan bahwa buku Lin menunjukkan bahwa porselen ini adalah bagian dari dunia Islam yang lebih luas di mana para pembuat tembikar bergerak bebas dari ubin ke ubin, dan buku ini berakhir pada abad ketiga belas. {cite:lane-early-islamic-pottery-1947 p. 8}
 
-## Structure
-Eleven chapters: the Islamic scene; the Umayyads and the sources of Islamic ornament; first contacts with China and the Abbasid school of Mesopotamia; painted wares of Samarkand and Persia; Egyptian lustre-painted and carved pottery of the Fatimid period; common pottery; the Saljuq Turks and the new epoch in Persia; Saljuq carved, moulded and silhouette-painted pottery; Persian and Mesopotamian lustre wares; *minai* and *lajvardina* wares; and underglaze painting; followed by a hundred plates. {cite:lane-early-islamic-pottery-1947 p. 12} {cite:lane-early-islamic-pottery-1947 p. 14}
+## Putrinya
+Sebelas bab: Adegan Islam; Umayyah dan Sumber Ornamen; Kontak Pertama dengan Tiongkok dan Sekolah Abbasiyah di Irak; Keramik Berlukis di Samarkand dan Persia; Keramik Mesir dengan Kilau Logam dan Ukiran pada Era Fatimiyah; Keramik Rakyat; Seljuk dan Era Baru di Persia; Keramik Ukiran, Cetakan, dan Hitam (Siluet); Keramik Berkilau di Persia dan Semenanjung; Keramik Portage dan Lajordine; Lukisan di bawah Cat; kemudian Seratus Panel. {cite:lane-early-islamic-pottery-1947 p. 12} {cite:lane-early-islamic-pottery-1947 p. 14}
 
-## Main arguments
-- He attributes the sudden rise of Islamic pottery in the ninth century to the court's discovery that pottery could be an art worth patronising when Chinese wares reached Baghdad, citing Bayhaqi's report that Ali ibn Isa, governor of Khurasan, sent Harun al-Rashid twenty pieces of "Chinese imperial porcelain" and two thousand other pieces. He rejects the view that it was owed to the prohibition of gold and silver vessels, citing al-Maqrizi's inventory of gold and silver vessels in al-Mustansir's palace in 1062. {cite:lane-early-islamic-pottery-1947 p. 25}
-- He holds that the Baghdad potters devised the opaque white tin glaze to imitate white Chinese ware and then painted on it, and that lustre was first used on glass in Egypt and then on pottery in Iraq in the Samarra period. {cite:lane-early-islamic-pottery-1947 p. 28} {cite:lane-early-islamic-pottery-1947 p. 29}
-- On circumstantial evidence he suggests that the best Baghdad potters moved to Fatimid Cairo, and that after the fall of the Fatimids in 1171 Egyptian potters moved on to Rayy and Raqqa. {cite:lane-early-islamic-pottery-1947 p. 31} {cite:lane-early-islamic-pottery-1947 p. 35} {cite:lane-early-islamic-pottery-1947 p. 56}
-- He describes the hard white bodies of glass frit, silica and clay in Saljuq Persia and the sequence of wares made on them: white and coloured carved wares, *lakabi*, silhouette wares, lustre, *minai* and underglaze painting. {cite:lane-early-islamic-pottery-1947 p. 50} {cite:lane-early-islamic-pottery-1947 p. 52} {cite:lane-early-islamic-pottery-1947 p. 60} {cite:lane-early-islamic-pottery-1947 p. 65}
+## Pendapat Paling Menonjol
+- Ia percaya bahwa kebangkitan mendadak keramik Islam pada abad kesembilan disebabkan oleh penemuan istana bahwa pornografi bisa menjadi seni yang layak ketika keramik Tiongkok tiba di Baghdad. Ia mengutip laporan Ali ibn Isa, gubernur Khurasan, yang memberikan Harun al-Rashid dua puluh potong 'Al-Sinai al-Faghfuri' dan dua ribu lainnya. Beberapa orang mengaitkan hal ini dengan larangan penggunaan wadah emas dan perak, mengutip apa yang disebutkan al-Maqrizi tentang wadah emas dan perak di istana al-Mustansir pada tahun 1062 M. {cite:lane-early-islamic-pottery-1947 p. 25}
+- Dipercaya bahwa para pembuat tembikar Baghdad menciptakan lapisan timah putih untuk meniru porselen putih Tiongkok dan kemudian mengecat di atasnya, dan teknik glitter logam pertama kali digunakan pada kaca di Mesir dan kemudian pada porselen di Irak selama era Samarra. {cite:lane-early-islamic-pottery-1947 p. 28} {cite:lane-early-islamic-pottery-1947 p. 29}
+- Kemungkinan berdasarkan bukti tidak langsung bahwa Khazafi terbaik di Baghdad pindah ke Kairo Fatimiyah, kemudian Khazaf Mesir pindah setelah jatuhnya Fatimiyah pada 1171 M ke Rayy dan Raqqa. {cite:lane-early-islamic-pottery-1947 p. 31} {cite:lane-early-islamic-pottery-1947 p. 35} {cite:lane-early-islamic-pottery-1947 p. 56}
+- Ia menggambarkan tubuh putih padat yang terbuat dari kaca hancur, silika, dan tanah liat pada Seljuk Persia, serta jenis-jenis yang diikuti: ukiran putih dan berwarna, 'al-laqbi', 'siluet', kilau metalik, 'enamel', dan lukisan di bawah cat. {cite:lane-early-islamic-pottery-1947 p. 50} {cite:lane-early-islamic-pottery-1947 p. 52} {cite:lane-early-islamic-pottery-1947 p. 60} {cite:lane-early-islamic-pottery-1947 p. 65}

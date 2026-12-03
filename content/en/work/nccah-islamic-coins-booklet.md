@@ -2,25 +2,19 @@
 id: work/nccah-islamic-coins-booklet
 lang: en
 source_lang: ar
-translators: ["Claude Code (OCR-harvest worker I), claude-opus-5-5"]
-status:
-  review: published
-provenance:
-  generated_by: "Claude Code (OCR-harvest worker I)"
-  model: claude-opus-5-5
-  run: ocr-harvest-2026-11-04
-  source: "source/nccah-islamic-coins-brochure scan pp. 2–28"
-  translator_of: content/ar/work/nccah-islamic-coins-booklet.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/nccah-islamic-coins-booklet.md}
 ---
-## Summary
-*Islamic Coins* is a thirty-page illustrated booklet in Arabic and English, prepared by the Department of Museums and Antiquities of the National Council for Culture, Arts and Heritage in Doha (Islamic Coins Centre), under the supervision of Ibrahim Jabir al-Jabir, with text and coin photographs by Ahmad Hamad al-Musa and Amal Sarhan. {cite:nccah-islamic-coins-brochure p. 2} {cite:nccah-islamic-coins-brochure p. 3}
+## Ringkasan
+"Koin Islam" adalah buku kecil bergambar dalam bahasa Arab dan Inggris, terdiri dari tiga puluh halaman, disiapkan oleh Departemen Museum dan Antik di Dewan Nasional untuk Kebudayaan, Seni, dan Warisan di Doha (Pusat Koin Islam), diawasi oleh Ibrahim Jaber Al-Jaber. Materi dan ilustrasi koinnya disiapkan oleh Ahmed Hamad Al-Mousa dan Amal Sarhan. {cite:nccah-islamic-coins-brochure p. 2} {cite:nccah-islamic-coins-brochure p. 3}
 
-## Contents
-- **What Islamic numismatics is**: it says Muslims used Persian and Byzantine coins until Abd al-Malik ibn Marwan struck an independent coinage in 77/696, that scholars found coins shedding light on history not found in books and used them to correct common errors, and it explains the origins of the words dinar, dirham and fals. {cite:nccah-islamic-coins-brochure p. 4}
-- **Coins by dynasty**: from Sasanian and Byzantine coins and the reform issues, such as a dirham of Qatari ibn al-Fuja'a of 75 AH and Abd al-Malik's dinar of 77 AH, to the Umayyads, Abbasids, Tulunids, Ikhshidids, Hamdanids, Fatimids and Sulayhids, the North African states (Idrisids, Aghlabids, Almoravids, Almohads, Hafsids), the Ayyubids, Mamluks and Ottomans, and the Buyids, Samanids, Ghaznavids, Ghurids and Ilkhanids. {cite:nccah-islamic-coins-brochure p. 6} {cite:nccah-islamic-coins-brochure p. 8} {cite:nccah-islamic-coins-brochure p. 10} {cite:nccah-islamic-coins-brochure p. 12} {cite:nccah-islamic-coins-brochure p. 14} {cite:nccah-islamic-coins-brochure p. 16} {cite:nccah-islamic-coins-brochure p. 18} {cite:nccah-islamic-coins-brochure p. 20}
-- **Weights and measures**: citing Father Anastas Mari al-Karmali's book on Arab coins, it gives the canonical dirham as ten dirhams to seven mithqals and the mithqal as seventy-two barley grains, and introduces the glass weights that kept standards fixed. {cite:nccah-islamic-coins-brochure p. 22}
-- **Gulf coins and the Saudi era**: the larin (*malawiyat*), the Maria Theresa thaler countermarked for Najd and Hijaz, and the rupee countermarked "Najd". {cite:nccah-islamic-coins-brochure p. 24} {cite:nccah-islamic-coins-brochure p. 26}
-- **Propaganda coins**: coins carrying a political or publicity message. {cite:nccah-islamic-coins-brochure p. 28}
+## Dijamin
+- **Pengantar Numismatika**: Disebutkan bahwa Muslim menggunakan koin Persia dan Roma hingga Abd al-Malik ibn Marwan mencetak koin independen pada tahun 77 H / 696 M. Para sarjana menemukan dalam koin sesuatu yang menerangi sejarah yang mungkin tidak ada dalam buku, sehingga mereka menggunakannya sebagai cara untuk memperbaiki kesalahan umum. Ia menjelaskan asal-usul istilah dinar, dirham, dan fils. {cite:nccah-islamic-coins-brochure p. 4}
+- **Pasokan Mata Uang menurut Negara**: Dari koin Sassanid, Bizantium, dan Islah, seperti dirham untuk ibn al-Faja'a Qatar pada 75 H dan dinar untuk Abd al-Malik pada 77 H, kemudian Umayyah, Abbasiyah, Tulunid, Ikhshidid, Hamdanid, Fatimid, Sulayhid, dan negara-negara Afrika Utara (Idrisid, Aghlabid, Almoravid, Almohad, dan Hafsid), Ayyubid, Mamluk, Ottoman, Buyid, Samanid, Ghaznavid, Ghurid, dan Ilkhanates. {cite:nccah-islamic-coins-brochure p. 6} {cite:nccah-islamic-coins-brochure p. 8} {cite:nccah-islamic-coins-brochure p. 10} {cite:nccah-islamic-coins-brochure p. 12} {cite:nccah-islamic-coins-brochure p. 14} {cite:nccah-islamic-coins-brochure p. 16} {cite:nccah-islamic-coins-brochure p. 18} {cite:nccah-islamic-coins-brochure p. 20}
+- **Berat dan Ukuran**: Dikutip dari Pastor Anastas Mari Al-Karmeli dalam koin Arab bahwa dirham legal beratnya sepuluh, di mana tujuh mithqal, dan bahwa miqqal terdiri dari tujuh puluh dua butir jelai, yang dikenal sebagai simbal kaca yang dulu menjaga berat tetap tetap. {cite:nccah-islamic-coins-brochure p. 22}
+- **Koin Teluk dan Mahkota Saudi**: Mulwaiyas (larin), Maria Teresa Rial yang dicap dengan segel Najd dan Hejaz, dan rupee bertuliskan kata Najd. {cite:nccah-islamic-coins-brochure p. 24} {cite:nccah-islamic-coins-brochure p. 26}
+- **Koin Media**: Uang yang membawa pesan politik atau propaganda. {cite:nccah-islamic-coins-brochure p. 28}
 
 ## Notes
-The booklet states some judgements in general terms, for instance calling coins "important documents beyond doubt or challenge". {cite:nccah-islamic-coins-brochure p. 4} Some of its dates are evidently loose, such as dating the Maria Theresa thaler to 1780 alongside King Abd al-Aziz, which is the date of the original type rather than of the countermark. {cite:nccah-islamic-coins-brochure p. 24}
+Buku kecil ini menyajikan beberapa ketentuan secara umum, seperti menggambarkan uang sebagai "dokumen penting yang tidak diragukan atau dipertanyakan." {cite:nccah-islamic-coins-brochure p. 4} Beberapa tanggalnya mengandung kesalahan survei yang jelas, seperti tanggal Real Maria Theresa pada tahun 1780 M yang menyebut Raja Abdulaziz, yang merupakan tanggal pencetakan model asli, bukan tanggal penyegelan. {cite:nccah-islamic-coins-brochure p. 24}

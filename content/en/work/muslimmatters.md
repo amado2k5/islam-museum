@@ -2,19 +2,20 @@
 id: work/muslimmatters
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/muslimmatters.md}
 ---
 
-# MuslimMatters (muslimmatters.org)
+# Mat Muslim (muslimmatters.org)
 
-## Summary
+## Ringkasan
 
-MuslimMatters is an English-language Muslim group blog. Its earliest capture in the Internet Archive is dated 13 March 2007, where it describes itself as "Discourses in the Intellectual Traditions, Political Situation, and Social Ethics of Muslims", with sections for About, Chronicles, M-Media and Connect. {cite:wayback-muslimmatters-2007}
+Muslimat adalah blog kolektif Islam berbahasa Inggris. Entri pertamanya di Internet Archive tertanggal 13 Maret 2007, di mana blog ini menggambarkan dirinya sebagai "Discourses on the Intellectual Tradition, Political Situation, and Social Ethics of Muslims," dengan bagian untuk majalah About, Chronicles, M-Media, dan Connect. {cite:wayback-muslimmatters-2007}
 
 ## Today
 
-The blog is active at muslimmatters.org. Its own pages on its origins (2012) and on its 2007 listing among influential religion blogs no longer open and were not read. {cite:wayback-muslimmatters-2007}
+Blog ini aktif pada tahun muslimmatters.org. Halaman sendiri tentang asal-usulnya (2012), dan kemasukannya pada tahun 2007 di antara blog agama berpengaruh tidak lagi terbuka dan tidak dapat dibaca. {cite:wayback-muslimmatters-2007}
 
-## References
+## Referensi
 
-- Internet Archive capture of muslimmatters.org, 13 March 2007. {cite:wayback-muslimmatters-2007}
+- Arsip internet tertanggal muslimmatters.org, 13 Maret 2007. {cite:wayback-muslimmatters-2007}

@@ -2,14 +2,14 @@
 id: work/muhammad-his-life-based-on-the-earliest-sources
 lang: en
 source_lang: ar
-translators: ["Devin, translation from the Arabic, run ulama-books210-art3a"]
-status: { review: published }
-provenance: { generated_by: "Devin", model: "unknown", run: "ulama-books210-art3a", source: "content/ar/work/muhammad-his-life-based-on-the-earliest-sources.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/muhammad-his-life-based-on-the-earliest-sources.md}
 ---
-## Summary
+## Ringkasan
 
-*Muhammad: His Life Based on the Earliest Sources* is a biography in English by Martin Lings, published in London in 1983 by Allen & Unwin and the Islamic Texts Society, in 359 pages. {cite:openlibrary-muhammad-lings-1983}
+*Muhammad: His Life Based on the Oldest Sources* adalah biografi berbahasa Inggris yang ditulis oleh Martin Lings, diterbitkan di London pada tahun 1983 oleh Allen & Unwin dan Islamic Texts Society, dengan total 359 halaman. {cite:openlibrary-muhammad-lings-1983}
 
 ## Publication and editions
 
-The book tells the life in eighty-five short chapters, beginning with the House of God and the Year of the Elephant and moving through the first revelations, the Hijra, the battles of Badr and Uhud and the years after them. {cite:archive-org-lings-muhammad-1983-scan} His list of sources names Ibn Ishaq's Sira in Ibn Hisham's recension, Ibn Sa'd's Tabaqat and al-Waqidi's Maghazi as his main sources, with occasional use of al-Azraqi, al-Tabari and al-Suhayli and of eight hadith collections. {cite:archive-org-lings-muhammad-1983-scan}
+Buku ini menceritakan kehidupan dalam delapan puluh lima bab pendek, dimulai dari Rumah Allah dan Tahun Gajah, melewati awal wahyu, migrasi, pertempuran Badr dan Uhud, serta tahun-tahun berikutnya. {cite:archive-org-lings-muhammad-1983-scan} Daftar sumbernya menyebutkan buku Ibn Ishaq "Sira" dalam manuskrip Ibn Hisham, Kitab al-Tabaqat karya Ibn Sa'd, dan Maghazi Luqaydi sebagai sumber utama, dengan penggunaan berkala "Al-Azrqi," Al-Tabari, dan Al-Suhayli, serta delapan kumpulan hadits. {cite:archive-org-lings-muhammad-1983-scan}

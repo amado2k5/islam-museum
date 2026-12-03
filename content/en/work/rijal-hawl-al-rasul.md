@@ -2,26 +2,26 @@
 id: work/rijal-hawl-al-rasul
 lang: en
 source_lang: ar
-translators: ["Claude Code (OCR-harvest worker E), claude-opus-5-5, translation"]
-provenance: { generated_by: "Claude Code (OCR-harvest worker E)", model: claude-opus-5-5, run: ocr-harvest-2026-11-04, source: "source/rijal-hawl-al-rasul-muqattam-1994 PDF pp. 7–13, 640–644" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/rijal-hawl-al-rasul.md}
 ---
-## Summary
-*Rijal Hawl al-Rasul* ("Men Around the Messenger") is a book by [[person/khalid-muhammad-khalid|Khalid Muhammad Khalid]] presenting sixty Companions of the Prophet; it first appeared in Cairo in Rabi' II 1384 / September 1964, then in five separate parts, and then in a "unified, complete edition". {cite:rijal-hawl-al-rasul-muqattam-1994 p.8} {cite:rijal-hawl-al-rasul-muqattam-1994 p.13}
+## Ringkasan
+"Men Around the Prophet" adalah sebuah buku karya [[person/khalid-muhammad-khalid|Khalid Mohammed Khalid]] Edisi ini menampilkan enam puluh tokoh dari para sahabat Nabi. Edisi pertamanya muncul di Kairo dalam Rabi' al-Thani 1384 AH / September 1964 M, kemudian diterbitkan dalam lima volume terpisah, dan kemudian dalam 'Edisi Terpadu dan Lengkap.' {cite:rijal-hawl-al-rasul-muqattam-1994 p.8} {cite:rijal-hawl-al-rasul-muqattam-1994 p.13}
 
-## Purpose
-In his introduction the author says the greatness of the Companions shown in the book "is not legend, even if in its wonder it seems like legend", since no other era received such documentation and search for truth, and that his book does not claim to present this greatness fully but only "to point to its features". {cite:rijal-hawl-al-rasul-muqattam-1994 p.11} He holds that these sixty stand for the thousands of their brethren, so that in their portraits one sees all the Companions. {cite:rijal-hawl-al-rasul-muqattam-1994 p.13}
+## Tujuannya
+Penulis menyatakan dalam pengantarnya bahwa kebesaran yang tercantum di halaman kitab sahabat Nabi 'bukanlah mitos, meskipun tampak seperti legenda,' karena era itu menerima dokumentasi dan pencarian kebenaran yang tidak pernah dilakukan era lain, dan bukunya tidak mengklaim untuk menyajikan kebesaran ini secara penuh melainkan 'memberi petunjuk tentang ciri-cirinya.' {cite:rijal-hawl-al-rasul-muqattam-1994 p.11} Dia percaya bahwa enam puluh orang ini mewakili ribuan saudara mereka; dalam gambar mereka, kamu bisa melihat gambar semua teman. {cite:rijal-hawl-al-rasul-muqattam-1994 p.13}
 
-## Structure
-The four caliphs are not included, because he devoted a book to each (*Wa-Ja'a Abu Bakr*, *Bayna Yaday Umar*, *Fi Rihab Ali*, *Wada'an Uthman*). {cite:rijal-hawl-al-rasul-muqattam-1994 p.13} Each chapter opens with a literary title summing up its subject, such as "Devil of the Jahiliyya, Disciple of Islam" for [[person/umayr-ibn-wahb-al-jumahi|Umayr ibn Wahb]], "Falcon of the Day of al-Yamama" for [[person/zayd-ibn-al-khattab|Zayd ibn al-Khattab]], "Tomorrow you will see the governors after me" for [[person/utba-ibn-ghazwan|Utba ibn Ghazwan]], "A legend of sacrifice and love" for [[person/habib-ibn-zayd|Habib ibn Zayd]] and "A hero to the end" for [[person/abd-al-rahman-ibn-abi-bakr|Abd al-Rahman ibn Abi Bakr]]. {cite:rijal-hawl-al-rasul-muqattam-1994 p.323} {cite:rijal-hawl-al-rasul-muqattam-1994 p.347} {cite:rijal-hawl-al-rasul-muqattam-1994 p.449} {cite:rijal-hawl-al-rasul-muqattam-1994 p.491} {cite:rijal-hawl-al-rasul-muqattam-1994 p.529} It closes with a "word of farewell", the list of the sixty and a list of the author's works. {cite:rijal-hawl-al-rasul-muqattam-1994 p.641} {cite:rijal-hawl-al-rasul-muqattam-1994 p.642} {cite:rijal-hawl-al-rasul-muqattam-1994 p.643}
+## Konstruksinya
+Keempat khalifah tidak termasuk dalam buku tersebut karena ia mendedikasikan sebuah buku untuk masing-masing ('Dan Abu Bakr datang,' 'Sebelum Umar,' 'Dalam Mundurnya Ali,' 'Selamat tinggal kepada Utsman'). {cite:rijal-hawl-al-rasul-muqattam-1994 p.13} Setiap bab dibuka dengan judul sastra yang merangkum penulisnya, seperti "Iblis Kebodohan dan Para Sahabat Islam" untuk [[person/umayr-ibn-wahb-al-jumahi|Umair bin Wahb]], dan "Saqr Yawm Al-Yamamah" oleh [[person/zayd-ibn-al-khattab|Zaid ibn al-Khattab]], dan "Besok Kau Akan Melihat Para Pangeran Setelahku" oleh [[person/utba-ibn-ghazwan|Utbah bin Ghazwan]], dan "The Legend of Sacrifice and Love" oleh [[person/habib-ibn-zayd|Habib bin Zaid]], dan 'Hero to the End' untuk [[person/abd-al-rahman-ibn-abi-bakr|Abd al-Rahman ibn Abi Bakr]]. {cite:rijal-hawl-al-rasul-muqattam-1994 p.323} {cite:rijal-hawl-al-rasul-muqattam-1994 p.347} {cite:rijal-hawl-al-rasul-muqattam-1994 p.449} {cite:rijal-hawl-al-rasul-muqattam-1994 p.491} {cite:rijal-hawl-al-rasul-muqattam-1994 p.529} Ia mengakhiri dengan 'Kata Perpisahan,' daftar tahun enam puluhan, dan daftar karya sang penulis. {cite:rijal-hawl-al-rasul-muqattam-1994 p.641} {cite:rijal-hawl-al-rasul-muqattam-1994 p.642} {cite:rijal-hawl-al-rasul-muqattam-1994 p.643}
 
-## Sources
-At the end he lists "historical references": Ibn Hajar's *al-Isaba*, Ibn Abd al-Barr's *al-Isti'ab*, Ibn al-Athir's *Usd al-Ghaba*, Ibn Hisham's *al-Sira al-Nabawiyya*, Ibn Sa'd's *al-Tabaqat al-Kubra*, Ibn Kathir's *al-Bidaya wa-al-Nihaya* and Abu Nu'aym's *Hilyat al-Awliya'*. {cite:rijal-hawl-al-rasul-muqattam-1994 p.644}
+## Penyitaan
+Di akhir, ia menyebutkan "Referensi Sejarah": "Al-Isaba" oleh Ibn Hajar, "Al-Isti'ab" oleh Ibn Abd al-Barr, "Asad al-Ghabah" oleh Ibn al-Athir, "Biografi Nabi" oleh Ibn Hisham, "Al-Tabaqat al-Kubra" oleh Ibn Sa'd, "Al-Bidaya wa al-Nihaya" oleh Ibn Kathir, dan "Hilyat al-Awliya" oleh Abu Nu'aym. {cite:rijal-hawl-al-rasul-muqattam-1994 p.644}
 
-## Style
-The book is literary and hortatory: it retells reports known from the sira and biographical works in rhetorical prose with the author's reflections, without citing a source for each report, though it sometimes names the narrator — "let Urwa ibn al-Zubayr relate their conversation to us". {cite:rijal-hawl-al-rasul-muqattam-1994 p.325}
+## Gaya Hidupnya
+Buku ini bersifat sastra dan khotbah, menceritakan laporan-laporan terkenal dalam buku biografi dan biografi dalam frasa retoris dan mengomentarinya dengan refleksi. Sumber tidak disebutkan untuk setiap laporan, tetapi kadang-kadang narator disebutkan, seperti dalam perkataannya: "Mari kita biarkan Urwah ibn al-Zubayr menyampaikan kisah mereka kepada kita." {cite:rijal-hawl-al-rasul-muqattam-1994 p.325}
 
-## For young visitors
-A famous book telling the stories of sixty Companions of the Prophet in moving, beautiful language, one story per chapter.
+## Untuk pengunjung muda
+Sebuah buku terkenal yang menceritakan kisah enam puluh sahabat dari para sahabat Nabi dengan gaya yang indah dan mengharukan, setiap cerita dalam sebuah bab.
 
-## Research notes
-- Pages are PDF pages of the 1994 Dar al-Muqattam edition; printed = PDF − 4. The judgements and reflections in the book are its author's.
+## Catatan untuk Peneliti
+- Halaman PDF dari edisi Dar Al-Mokattam 1994, dicetak = PDF − 4. Putusan dan refleksi dalam buku ini dikaitkan dengan penulisnya.

@@ -2,24 +2,18 @@
 id: work/marcais-poteries-faiences-bougie
 lang: en
 source_lang: ar
-translators: ["Claude Code (OCR-harvest worker I), claude-opus-5-5"]
-status:
-  review: published
-provenance:
-  generated_by: "Claude Code (OCR-harvest worker I)"
-  model: claude-opus-5-5
-  run: ocr-harvest-2026-11-04
-  source: "source/marcais-poteries-faiences-bougie-1916 scan pp. 1, 3, 5–8, 10, 29–33"
-  translator_of: content/ar/work/marcais-poteries-faiences-bougie.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/marcais-poteries-faiences-bougie.md}
 ---
-## Summary
-*Les poteries et faïences de Bougie* is part III of Georges Marçais's *Contribution à l'étude de la céramique musulmane*, published in Constantine in 1916. {cite:marcais-poteries-faiences-bougie-1916 p. 1} Its subject is about a hundred Islamic-period ceramic fragments collected by M. Debruge in and around Bougie between 1903 and 1907, mostly outside the western rampart near the Bab Fouka, and later given to the Constantine Museum. {cite:marcais-poteries-faiences-bougie-1916 p. 3}
+## Ringkasan
+"Keramik dan Keramik Bejaia" adalah bagian ketiga dari "Kontribusi untuk Studi Keramik Islam" karya Georges Marseille, yang diterbitkan di Constantine pada tahun 1916. {cite:marcais-poteries-faiences-bougie-1916 p. 1} Subjeknya adalah sekitar seratus pecahan keramik dari era Islam yang dikumpulkan oleh Tuan Dubrugge di Bejaia dan sekitarnya antara tahun 1903 dan 1907, sebagian besar berada di luar tembok barat dekat Bab Fouqa, kemudian diserahkan ke Museum Konstantinus. {cite:marcais-poteries-faiences-bougie-1916 p. 3}
 
-## The town's history in his account
-- Bougie was the Carthaginian Saldae and then a Roman city; Ibn Hawqal mentions it in the tenth century, and al-Bakri calls it a very ancient city with a good winter anchorage, peopled by Andalusians. {cite:marcais-poteries-faiences-bougie-1916 p. 5}
-- When Arab tribes threatened their mountain citadel, the Banu Hammad made it their capital; it became a city of trade, shipbuilding and ironwork, and many legends attach to the Hammadid al-Nasir. {cite:marcais-poteries-faiences-bougie-1916 p. 5} {cite:marcais-poteries-faiences-bougie-1916 p. 6}
-- After the fall of the Hammadids in 1152 it sank to the seat of a distant Almohad province; from 1234 it was a Hafsid seat and appanage of the Hafsid heir, and a centre for merchants of Venice, Pisa, Genoa, Marseille and Catalonia. {cite:marcais-poteries-faiences-bougie-1916 p. 7}
-- The Spanish took it in 1510, and Salah Rais retook it in 1555. {cite:marcais-poteries-faiences-bougie-1916 p. 8}
+## Sejarah kota ini ada bersamanya
+- Perlu disebutkan bahwa Bejaia adalah lokasi 'Saldai' Kartago dan kemudian kota Romawi, dan Ibn Hawqal menyebutkannya pada abad kesepuluh, dan Al-Bakri menggambarkannya sebagai kota tua yang mapan dan dihuni oleh orang Andalusia. {cite:marcais-poteries-faiences-bougie-1916 p. 5}
+- Ketika Banu Hammad mengancam benteng pegunungan mereka, Banu Hammad menjadikannya ibu kota mereka, menjadikannya kota perdagangan, pembuatan kapal, dan besi. Banyak cerita dikaitkan dengan Al-Nasser Al-Hammadi. {cite:marcais-poteries-faiences-bougie-1916 p. 5} {cite:marcais-poteries-faiences-bougie-1916 p. 6}
+- Setelah jatuhnya Hammadid pada tahun 1152 M, wilayah ini dikurangi menjadi Kasbah dari provinsi Almohad, kemudian pada tahun 1234 M menjadi kursi Hafsid dan wilayah feodal putra mahkota Hafsid, serta pusat bagi pedagang dari Venesia, Pisa, Genoa, Marseille, dan Catalonia. {cite:marcais-poteries-faiences-bougie-1916 p. 7}
+- Spanyol merebutnya pada tahun 1510 M, kemudian Saleh Reis merebutnya kembali pada tahun 1555 M. {cite:marcais-poteries-faiences-bougie-1916 p. 8}
 
-## Findings
-He divides the fragments into about ten families and holds most of them to be local Berber work of Bougie, with some imports: Hammadid faience (late eleventh to mid-twelfth century) with brown manganese lines and green spots; the blue-painted "Marseille period" group, whose counterparts found at Marseille let him date it to the thirteenth century; black-painted and incised pottery; lustre ware, whose manufacture and export at Bougie he infers from a text of 1312; and blue pieces probably from Valencia. {cite:marcais-poteries-faiences-bougie-1916 p. 10} {cite:marcais-poteries-faiences-bougie-1916 p. 30} {cite:marcais-poteries-faiences-bougie-1916 p. 31} {cite:marcais-poteries-faiences-bougie-1916 p. 32} He concludes that Bougie, heir to the industry of the Qal'a of the Banu Hammad, had its own processes, style and favourite motifs, including the grid, and exported its wares to Italy and Provence. {cite:marcais-poteries-faiences-bougie-1916 p. 33}
+## Hasil
+Kasra terbagi menjadi sekitar sepuluh keluarga, dengan mayoritas dianggap sebagai Bejai Berber lokal, dengan karya impor: tembikar Hammadi (akhir abad ke-11 – pertengahan abad ke-12) dengan garis mangan coklat dan bintik hijau; keramik 'era Marseille' berwarna biru, yang padanan ditemukan di Marseille dan berasal dari abad ke-13; tembikar hitam dengan logam yang dicat dan beralur; tembikar dengan kilau logam yang menunjukkan pembuatan dan ekspor di Bejaia dengan teks bertanggal 1312 M; dan potongan biru yang diyakini berasal dari Valencia. {cite:marcais-poteries-faiences-bougie-1916 p. 10} {cite:marcais-poteries-faiences-bougie-1916 p. 30} {cite:marcais-poteries-faiences-bougie-1916 p. 31} {cite:marcais-poteries-faiences-bougie-1916 p. 32} Kesimpulan tersebut menyimpulkan bahwa Bejaia, pewaris industri kastil Beni Hammad, memiliki gaya dan dekorasi favoritnya, termasuk desain persegi, dan bahwa bejaia diekspor ke Italia dan Provence. {cite:marcais-poteries-faiences-bougie-1916 p. 33}

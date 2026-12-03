@@ -2,17 +2,18 @@
 id: work/nisa-hawl-alrasul
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/nisa-hawl-alrasul.md}
 ---
 ## Overview
-A one-volume book of biographies and stories, which tells in a simplified narrative style the lives of the women around the Prophet. It was prepared by Muhammad Ali al-Qutb, Muhammad Umar al-Da'uq and Ahmad Abd al-Jawad al-Dumi. {cite:nisa-hawl-alrasul}
+Sebuah buku satu jilid berisi biografi dan cerita, menceritakan kehidupan perempuan di sekitar Nabi dalam gaya naratif yang disederhanakan. Disusun oleh Muhammad Ali Al-Qutb, Muhammad Omar Al-Da'a, dan Ahmed Abdul Jawad Al-Doumi. {cite:nisa-hawl-alrasul}
 
-## Its sections
-The book has five sections, in this order:
-- The mothers of the Messenger (pp. 11–34): Amina, Halima, Umm Ayman and Fatima bint Asad.
-- The wives of the Messenger (pp. 35–178): his thirteen wives and Maria the Copt.
-- Women who lived in the time of the Messenger (pp. 179–388): twenty-five Companions.
-- The daughters of the Messenger (pp. 389–438): his four daughters.
-- The granddaughters of the Messenger (pp. 439–461): three of his granddaughters.
+## Bagian-bagiannya
+Buku ini terdiri dari lima bagian, yang disusun dalam urutan berikut:
+- Ibu-ibu Nabi (hlm. 11–34): Amina, Halima, um Ayman, dan Fatimah bint Asad.
+- Istri-istri Rasul (hlm. 35–178): Tiga belas istrinya dan Maria si Kopt.
+- Perempuan yang hidup pada zaman Nabi (hlm. 179–388): Dua puluh lima sahabat.
+- Putri-Putri Nabi (hlm. 389–438): Keempat Putrinya.
+- Cucu-cucu Nabi (hlm. 439–461): Tiga cucunya.
 
-Then comes the table of contents (pp. 462–464). {cite:nisa-hawl-alrasul}
+Kemudian datang daftar isi (hlm. 462–464). {cite:nisa-hawl-alrasul}

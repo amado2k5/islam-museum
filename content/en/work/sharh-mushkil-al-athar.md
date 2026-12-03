@@ -2,28 +2,29 @@
 id: work/sharh-mushkil-al-athar
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/sharh-mushkil-al-athar.md}
 ---
-## Summary
-*Sharh mushkil al-athar* is a book by Abu Ja'far Ahmad ibn Muhammad ibn Salama al-Tahawi (d. 321 AH) ([[person/al-tahawi|his biography]]). It sets out reports whose wording seems to conflict, and reconciles them, identifies the abrogating report, or weighs one against the other. {cite:sharh-mushkil-al-athar-arnaout p. 8}
+## Ringkasan
+"Sharh Mushkil al-Athar" oleh Abu Ja'far Ahmad ibn Muhammad ibn Salama al-Tahawi (wafat 321 H) ([[person/al-tahawi|Terjemahannya]]). [eos]He presents hadiths and reports that appear contradictory, combining them, clarifying their abrogators, or preferring them. {cite:sharh-mushkil-al-athar-arnaout p. 8}
 
-## Method
-The introduction explains the method. The author states the two conflicting reports, analyses them until their meanings can be brought together and the conflict disappears. If one of them is weak, he sets it aside and keeps the sound one, since a weak opposing report does not affect a sound one. If both are equally sound, he searches for a meaning that reconciles them. If they clash and cannot be combined, and the dates of both are known, the earlier is taken as abrogated by the later. If the dates are unknown, he prefers one by the ways of weighing reports. {cite:sharh-mushkil-al-athar-arnaout p. 8}
+## Kurikulum
+Penulis menjelaskan bahwa ia memulai dengan menyebutkan dua hadits yang saling bertentangan, menjelaskan dan menganalisisnya hingga maknanya didamaikan dan kontradiksi dihilangkan. Jika salah satu hadits lemah, ia mengabaikannya dan mengambil hadits kuat, karena yang kuat tidak memengaruhi lawan yang lemah. Jika mereka berada pada tingkat keaslian yang sama, ia mencari makna yang merekonsiliasi mereka; jika keduanya saling bertentangan dan tidak dapat didamaikan, jika tanggal masing-masing diketahui, ia memutuskan untuk membatalkan hadits yang lebih awal dan yang lebih baru; jika tanggalnya tidak diketahui, maka ia dipilih berdasarkan preferensi. {cite:sharh-mushkil-al-athar-arnaout p. 8}
 
-The introduction also says he follows no particular school. He follows the meaning of the hadith and draws rulings from it. {cite:sharh-mushkil-al-athar-arnaout p. 8}
+Al-Tahawi tidak mengikuti aliran pemikiran tertentu dalam buku ini; melainkan berputar pada makna hadis dan menarik kesimpulan darinya. {cite:sharh-mushkil-al-athar-arnaout p. 8}
 
-## Arrangement
-The introduction notes that the book does not arrange its chapters by fiqh subject, as the author's *Sharh ma'ani al-athar* does. Hadiths on wudu, prayer, fasting and other rules are scattered from the beginning to the end of the book. {cite:sharh-mushkil-al-athar-arnaout p. 8}
+## Peringkat Buku
+Pembawa acara menjelaskan bahwa buku ini tidak mengatur bab-bab berdasarkan topik yurisprudensi seperti yang dilakukan penulis dalam "Sharh Ma'ani al-Athar," di mana Anda menemukan hadis tentang wudhu tersebar dari awal hingga akhir, serta hadits tentang doa, puasa, hukum, dan keputusan. {cite:sharh-mushkil-al-athar-arnaout p. 8}
 
-## A sample chapter
-The chapter "Explaining what is difficult in what is reported from Aisha" takes up the report that the Prophet did not die until women were made lawful to him. It gives Aisha's and Umm Salama's reports with their chains. The editor judges one chain sound on the conditions of al-Bukhari and Muslim, and records where the report is found in al-Nasa'i, al-Tirmidhi and Ibn Sa'd. {cite:sharh-mushkil-al-athar-arnaout p. 571}
+## Contoh pintu
+Bab "Memperjelas Masalah Apa yang Diceritakan dari Aisha" menyajikan sebuah hadits yang menyatakan bahwa Nabi tidak meninggal sampai wanita diizinkan untuknya. Bab ini menyajikan riwayat Aisha dan um Salama beserta rantai transmisi mereka. Verifier menilai keaslian rantai satu narasi sesuai dengan syarat dua Shaykh, dan meneruskan otentikasinya dari Ahmad, An-Nasa'i, Al-Tirmidhi, dan Ibn Sa'd. {cite:sharh-mushkil-al-athar-arnaout p. 571}
 
-The next chapter, on difficult reports from the Prophet, continues the same work, presenting each report, its soundness, and its meaning. {cite:sharh-mushkil-al-athar-arnaout p. 577}
+Selanjutnya adalah bagian "Masalah Apa yang Diceritakan oleh Rasulullah," yang mengikuti hadits yang maknanya disajikan, keasliannya diperjelas, dan maknanya dibahas. {cite:sharh-mushkil-al-athar-arnaout p. 577}
 
-## Other editions
-*Tuhfat al-akhyar bi-tartib sharh mushkil al-athar* is the same work, re-arranged by Khalid Mahmud al-Rabat by fiqh subject. The book has 1,002 chapters in its original order, and the editor says they run in no fixed sequence. He kept each chapter whole, placed it under its subject (faith, purification, prayer and so on), and left the author's commentary attached to each chapter. Takhrij was reduced to the sources he judged most useful, since the Arna'ut edition already carries full takhrij. {cite:tuhfat-akhyar-rabat p. 95}, {cite:tuhfat-akhyar-rabat p. 96}, {cite:tuhfat-akhyar-rabat p. 97}
+## Dicetak berdasarkan topik
+"Tuhfat al-Akhyar bi Artiq Sharh Mushkil al-Athar" adalah buku yang sama setelah Khalid Mahmoud al-Rabat mengaturnya kembali berdasarkan topik yurisprudensi. Awalnya terdiri dari 1002 bab yang tidak mengikuti susunan yang tepat, editor mengumpulkan setiap bab sesuai judulnya, mengatur setiap bab sesuai dengan komentar penulis, dan membatasi dirinya pada autentikasi yang dianggap membantu. {cite:tuhfat-akhyar-rabat p. 95}، {cite:tuhfat-akhyar-rabat p. 96}، {cite:tuhfat-akhyar-rabat p. 97}
 
-The editor also notes that the book contains more than six thousand chains, most of them sound or fair, with few weak and rare forgeries. {cite:tuhfat-akhyar-rabat p. 95}
+Editor menyebutkan bahwa buku ini berisi lebih dari enam ribu rantai transmisi, sebagian besar berkisar dari yang asli hingga baik, termasuk beberapa rantai buatan yang lemah dan langka. {cite:tuhfat-akhyar-rabat p. 95}
 
-## A note on the source
-The judgements on chains in this record are the editor's, as they appear in his notes. Page numbers are scan pages, because not all printed folio numbers are legible in the OCR. {cite:sharh-mushkil-al-athar-arnaout p. 8}
+## Catatan tentang sumber
+Keputusan tentang rantai transmisi dalam register ini adalah keputusan verifier sebagaimana tercantum dalam catatan kaki. Nomor halaman adalah halaman survei, dan tidak semua nomor cetak dibaca dengan jelas. {cite:sharh-mushkil-al-athar-arnaout p. 8}
