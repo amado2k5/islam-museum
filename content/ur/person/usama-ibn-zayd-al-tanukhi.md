@@ -2,12 +2,13 @@
 id: person/usama-ibn-zayd-al-tanukhi
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/usama-ibn-zayd-al-tanukhi.md}
 ---
-## خلاصہ
-اسامہ بن زید تنوخی سلیمان بن عبد الملک کے دورِ حکومت میں مصر کے خراج کے نگران تھے۔ وہ صحابی اسامہ بن زید نہیں ہیں۔ {cite:salabi-umayyad-state-2020 p.202}
+## جائزہ
+اسامہ بن زید التنوخی، جو سلیمان بن عبد الملک کے دور حکومت میں مصر میں زمین کے ٹیکس کے ذمہ دار تھے۔ اسامہ بن زید کے ساتھی نہیں تھے {cite:salabi-umayyad-state-2020 p.202}.
 
-## معزولی اور واپسی
-کتاب ان کا تعارف ایک سخت گیر اور ظالم شخص کے طور پر کرتی ہے، جو سزاؤں میں ہاتھ کاٹ دیتا تھا حالانکہ ہاتھ کاٹنے کی شرائط پوری نہیں ہوتی تھیں۔ عمر بن عبد العزیز نے انہیں معزول کیا اور حکم دیا کہ ایک سال مصر میں اور ایک سال فلسطین میں قید رکھے جائیں۔ عمر کی وفات کے بعد یزید بن عبد الملک نے انہیں دوبارہ ان کے عہدے پر بحال کر دیا۔ {cite:salabi-umayyad-state-2020 p.202}
+## باب اور واپسی
+کتاب انہیں ظالم اور ظالم کے طور پر بیان کرتی ہے، جو سزا کے طور پر اس کے ہاتھ کاٹ دیتا تھا بغیر اس کے کہ وہ کٹائی کی شرائط پوری کرے۔ عمر ابن عبدالعزیز نے اسے برطرف کر دیا اور قید کا حکم دیا، ایک سال مصر میں اور ایک سال فلسطین میں۔ پھر یزید ابن عبد الملک نے عمر کی موت کے بعد اسے اس کے عہدے پر بحال کر دیا {cite:salabi-umayyad-state-2020 p.202}.
 
-کتاب یہ بھی بتاتی ہے کہ وہ ان والیوں میں سے تھے جن کے مالی اختیارات انتظامی اختیارات سے الگ کیے گئے تھے۔ {cite:salabi-umayyad-state-2020 p.435-436}
+کتاب میں انہیں ان حکمرانوں میں بھی ذکر کیا گیا ہے جن کی مالی اتھارٹی ان کے انتظامی اختیار سے الگ تھی {cite:salabi-umayyad-state-2020 p.435-436}.

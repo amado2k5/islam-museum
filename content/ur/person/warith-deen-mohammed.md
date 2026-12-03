@@ -2,32 +2,45 @@
 id: person/warith-deen-mohammed
 lang: ur
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/warith-deen-mohammed.md}
 ---
 
-# وریتھ دین محمد
+# وارث الدین محمد
 
 ## خلاصہ
 
-وریتھ دین محمد 30 اکتوبر 1933 کو ہیمٹرامک، مشی گن میں والس ڈی محمد کے نام سے پیدا ہوئے؛ وہ نیشن آف اسلام کے رہنما ایلیاہ محمد اور ان کی اہلیہ کلارا محمد کے بیٹے تھے۔{cite:wikipedia-warith-deen-mohammed-en}{cite:wikidata-warith-deen-mohammed}
-وہ 1975 میں اپنے والد کے جانشین بنے اور 1976 میں اصل نیشن آف اسلام کو تحلیل کر کے اپنی جماعت کو مرکزی دھارے کے اسلام کی طرف لے گئے۔{cite:wikipedia-warith-deen-mohammed-en}{cite:wikipedia-warith-deen-mohammed-ur}
-انہوں نے بانی والیس فارڈ محمد کی دیوتایت کو مسترد کیا، گوروں کو ساتھی عبادت گزاروں کے طور پر قبول کیا اور اسلام کے پانچ ستون متعارف کرائے۔{cite:wikipedia-warith-deen-mohammed-ur}
-وہ 9 ستمبر 2008 کو شکاگو میں وفات پا گئے۔{cite:wikipedia-warith-deen-mohammed-en}
+وارث الدین محمد 30 اکتوبر 1933 کو ہیمٹرمک، مشی گن میں والیس ڈی۔ محمد، ایلیاہ محمد، 'نیشن آف اسلام' کے رہنما، اور ان کی اہلیہ کلارا محمد کے بیٹے کے بیٹے تھے۔{cite:wikipedia-warith-deen-mohammed-en}{cite:wikidata-warith-deen-mohammed}
+محمد نے 1975 میں اپنے والد کی وفات کے بعد تحریک کی قیادت سنبھالی اور انہیں 'سپریم منسٹر' کا خطاب ملا۔{cite:wikipedia-warith-deen-mohammed-en}{cite:wikipedia-warith-deen-mohammed-ur}
+1976 میں، محمد نے اصل 'نیشن آف اسلام' کو تحلیل کر کے اپنے گروپ کو اس کی غالب شکل میں اسلام قبول کیا، جس کا اعلان کردہ مقصد امریکی مسلمانوں کو سنی اسلام کے ساتھ ہم آہنگ کرنا تھا۔{cite:wikipedia-warith-deen-mohammed-en}{cite:wikipedia-warith-deen-mohammed-ar}
+محمد 9 ستمبر 2008 کو شکاگو میں انتقال کر گئے اور الینوائے کے ماؤنٹ گلین ووڈ سدرن میموریل قبرستان میں دفن ہوئے۔{cite:wikipedia-warith-deen-mohammed-en}
 
-## زندگی و کیریئر
+## سفر
 
-محمد نے اپنی جماعت کا نام کئی بار بدلا: ورلڈ کمیونٹی آف اسلام ان دی ویسٹ، پھر امریکن مسلم مشن، اور آخر میں امریکن سوسائٹی آف مسلمز۔{cite:wikipedia-warith-deen-mohammed-en}{cite:wikipedia-warith-deen-mohammed-ur}
-لوئس فاراخان 1970 کی دہائی کے آخر میں ان سے الگ ہو گئے اور اصل نام اور تعلیمات کے ساتھ نیشن آف اسلام کو دوبارہ قائم کیا۔{cite:wikipedia-warith-deen-mohammed-en}
-انگریزی مقالے کے مطابق ان کا ہدف امریکی مسلمانوں کو سنی اسلام سے ہم آہنگ کرنا تھا، اور عربی مقالہ بھی انہیں امریکی سنی مسلمانوں میں شمار کرتا ہے؛ اسی لیے عجائب گھر کے ڈیٹا میں ان کا مسلک «سنی» درج ہے۔{cite:wikipedia-warith-deen-mohammed-en}{cite:wikipedia-warith-deen-mohammed-ar}
+محمد نے اپنے والد کی تحریک میں پرورش پائی، اس کے اسکولوں اور مساجد میں تربیت حاصل کی، اور اپنی جوانی میں اس تحریک میں مذہبی عہدے سنبھالے۔{cite:wikipedia-warith-deen-mohammed-en}
+محمد نے بار بار اپنی تحریک کا نام تبدیل کیا: 'مغرب میں اسلام کا عالمی گروپ'، پھر 'مشن آف امریکن مسلمز'، اور آخر کار 'امریکن مسلم ایسوسی ایشن' پر اکتفا کیا۔{cite:wikipedia-warith-deen-mohammed-en}{cite:wikipedia-warith-deen-mohammed-ur}
+محمد نے تحریک کے بانی ڈبلیو۔ D. فرد نے سفید فاموں کو اپنے گروپ کے رکن اور عبادت گزار کے طور پر قبول کیا، اور اسلام کے پانچ ستون اپنے گروپ کے عقیدے اور طریقہ کار میں شامل کیے۔{cite:wikipedia-warith-deen-mohammed-en}{cite:wikipedia-warith-deen-mohammed-ur}
+لوئس فرقان نے 1970 کی دہائی کے آخر میں محمد گروہ سے علیحدگی اختیار کی اور 'نیشن آف اسلام' اور اس کی اصل تعلیمات کو دوبارہ زندہ کیا۔{cite:wikipedia-warith-deen-mohammed-en}
+محمد نے اپنی کمیونٹی کی قیادت تین دہائیوں سے زیادہ عرصہ تک کی، یہاں تک کہ ان کا انتقال ہوا، اور امریکن مسلم ایسوسی ایشن نے ان کی میراث کو ان کے بعد جاری رکھا۔{cite:wikipedia-warith-deen-mohammed-en}
 
-## کام
+## تصانیف
 
-محمد کی سب سے بڑی کامیابی لاکھوں پیروکاروں کی دینی تبدیلی ہے، جسے امریکی تاریخ کی بڑی مذہبی تبدیلیوں میں شمار کیا جاتا ہے۔{cite:wikipedia-warith-deen-mohammed-en}
-انہوں نے اپنی جماعت کے اخبارات و مطبوعات جاری کیں اور عالم اسلام کی اسلامی اداروں سے روابط قائم کیے۔{cite:wikipedia-warith-deen-mohammed-en}
+محمد کا سب سے نمایاں کام 'نیشن آف اسلام' کے لاکھوں پیروکاروں کو دنیا بھر کے غالب اسلام کے قریب ایک عمل میں تبدیل کرنا ہے، جو امریکی تاریخ کی سب سے بڑی مذہبی تبدیلیوں میں سے ایک ہے۔{cite:wikipedia-warith-deen-mohammed-en}
+محمد اور ان کے گروپ نے اخبارات اور مذہبی اشاعتیں شائع کیں، اسلامی دنیا میں اسلامی اداروں کے ساتھ تعلقات قائم کیے، اور امریکہ میں مسلم تارکین وطن کمیونٹیز کے لیے کھل گئے۔{cite:wikipedia-warith-deen-mohammed-en}{cite:wikipedia-warith-deen-mohammed-ar}
+محمد نے اپنے پیچھے خطبات، لیکچرز، اور قرآن کی تفسیر اور اپنی کمیونٹی کی سوانح حیات پر اسباق کا تحریری ورثہ چھوڑا۔{cite:wikipedia-warith-deen-mohammed-en}
 
-## مآخذ
+## موقف اور تنقید
 
-- وریتھ دین محمد — انگریزی وکیپیڈیا{cite:wikipedia-warith-deen-mohammed-en}
-- وارث الدين محمد — عربی وکیپیڈیا{cite:wikipedia-warith-deen-mohammed-ar}
-- وریتھ دین محمد — اردو وکیپیڈیا{cite:wikipedia-warith-deen-mohammed-ur}
-- وریتھ دین محمد — وکی ڈیٹا Q2030011{cite:wikidata-warith-deen-mohammed}
+یہ سیکشن مختلف حالات کو ذرائع میں رپورٹ شدہ طور پر پیش کرتا ہے اور میوزیم کا فیصلہ نہیں ہے۔
+انگریزی مضمون میں کہا گیا ہے کہ محمد کا مقصد امریکی مسلمانوں کو سنی اسلام کے ساتھ ہم آہنگ کرنا تھا، اور ان کی تبدیلی کو مرکزی دھارے کے قریب ایک بنیاد پرست اسلامی تحریک قرار دیا گیا ہے۔{cite:wikipedia-warith-deen-mohammed-en}
+عربی مضمون میں ان کی تبدیلی کو اس طرح بیان کیا گیا ہے کہ انہوں نے "نیشن آف اسلام" کی تعلیمات کو مشرق میں عام سنی اسلام کے قریب خیالات سے بدل دیا، اور انہیں "امریکی سنی مسلمانوں" میں شامل کیا گیا۔ ان دو آزاد ذرائع کی بنیاد پر، ان کے فرقے کو میوزیم کے ڈیٹا میں "سنی" کے طور پر دستاویزی شکل دی گئی ہے۔{cite:wikipedia-warith-deen-mohammed-ar}
+عربی مضمون میں فرقہ وارانہ اداریہ بھی شامل ہے کہ اس کی 'حقیقی اسلام' میں تبدیلی کی حد کتنی ہے، جو مضمون کے اداریہ سے نقل کیا گیا ہے اور میوزیم نے اسے اپنایا نہیں۔{cite:wikipedia-warith-deen-mohammed-ar}
+ذرائع نے ریکارڈ کیا کہ محمد کو کلاسیکی فقہ مکاتب فکر کی اہمیت پر شک تھا جیسا کہ وہ جغرافیائی طور پر تشکیل پاتے ہیں، اور 2008 کے ایک انٹرویو میں انہوں نے امریکی مکتبہ فکر کے ابھرنے کے بارے میں بات کی، اس لیے میوزیم کے ڈیٹا میں ان کے نام سے کوئی مخصوص فقہی اسکول منسوب نہیں کیا گیا۔{cite:wikipedia-warith-deen-mohammed-en}
+لوئس فرقان کے حامی اصل 'نیشن آف اسلام' کی بحالی کو ایلیجہ محمد کی میراث کی درست توسیع سمجھتے ہیں، جبکہ وارث مذہب کے پیروکار اس تبدیلی کو درست توسیع سمجھتے ہیں، اور میوزیم میں ان دو بندوں کو بغیر وزن کے نمائش کے پیش کیا گیا ہے۔{cite:wikipedia-warith-deen-mohammed-en}
+
+## حوالہ جات
+
+- وارت الدین محمد — انگریزی ویکیپیڈیا{cite:wikipedia-warith-deen-mohammed-en}
+- وارث الدین محمد — عربی ویکیپیڈیا{cite:wikipedia-warith-deen-mohammed-ar}
+- وریتھ دین محمد — ويكيبيديا الأردية{cite:wikipedia-warith-deen-mohammed-ur}
+- ورث الدین محمد — ویکی ڈیٹا Q2030011{cite:wikidata-warith-deen-mohammed}
