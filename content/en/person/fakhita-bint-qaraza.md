@@ -2,14 +2,15 @@
 id: person/fakhita-bint-qaraza
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/fakhita-bint-qaraza.md}
 ---
 
 ## Overview
-Fakhita bint Qaraza al-Qurashiyya, a wife of [[person/muawiya-ibn-abi-sufyan|Muawiya ibn Abi Sufyan]]. {cite:futuh-buldan-maarif-1407 p.208}
+Fakhta bint Qarza al-Qurashiyya, istri [[person/muawiya-ibn-abi-sufyan|Muawiyah ibn Abi Sufyan]]. {cite:futuh-buldan-maarif-1407 p.208}
 
-## The raid on Cyprus
-He took her with him on the [[event/first-raid-on-cyprus|first raid on Cyprus]] in the year 28 AH, in keeping with the condition of [[person/uthman-ibn-affan|Uthman]] that he must sail the sea with his wife, or not at all. {cite:futuh-buldan-maarif-1407 p.208}
+## Serangan ke Siprus
+Dia membawanya bersama [[event/first-raid-on-cyprus|Serangan Pertama ke Siprus]] pada tahun 28 H, sesuai dengan kondisi [[person/uthman-ibn-affan|Osman]] Ia harus berlayar bersama istrinya, atau tidak berlayar sama sekali. {cite:futuh-buldan-maarif-1407 p.208}
 
-## The account of al-Mas'udi
-Al-Mada'ini reports, in al-Mas'udi, that Muawiya went in to her with a eunuch while she was uncovered, and she covered her head. He asked her about this, and she answered that mutilating a man does not make lawful to him what God has forbidden. After that he did not allow a servant to enter upon his womenfolk. {cite:muruj-al-dhahab p.610}
+## Al-Mas'udi Novel
+Al-Mu'da'ini menceritakan dalam buku Al-Mas'udi bahwa Muawiya masuk ke dalamnya bersama seorang kasim saat ia tidak bertutup dan menutupi kepalanya. Ia menanyakan hal itu, dan ia menjawab bahwa memutilasi seorang pria bukanlah pelanggaran atas apa yang telah dilarang Tuhan. Setelah itu, budak itu tidak diizinkan masuk ke rumah istrinya. {cite:muruj-al-dhahab p.610}

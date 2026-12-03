@@ -2,16 +2,17 @@
 id: person/daghful-ibn-al-muqarrij
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/daghful-ibn-al-muqarrij.md}
 ---
 
 ## Overview
-Daghful ibn al-Muqarrij al-Ta'i, a commander who seized Ramla and the territories attached to it during the Fatimid period. {cite:kamil-ibn-al-athir p.513}
+Dagh ibn al-Muqraj al-Ta'i adalah seorang komandan yang merebut Ramla dan wilayah yang dianeksasi selama masa Fatimiyah. {cite:kamil-ibn-al-athir p.513}
 
-## His account
-Ibn al-Athir says that he showed obedience to al-Aziz without acting on his orders. He moved against the Uqayl tribes living in Syria to drive them out, and the Uqayl gathered around Abu Taghlib to ask for his support. {cite:kamil-ibn-al-athir p.513}
+## Narasinya
+Ibn al-Athir mengatakan ia menunjukkan ketaatan kepada al-Aziz tanpa menjalankan perintahnya. Ia bergerak melawan suku-suku Aqil yang tinggal di Suriah untuk mengusir mereka, dan al-Aqil berkumpul di sekitar Abu Taghlib untuk mencari dukungannya. {cite:kamil-ibn-al-athir p.513}
 
-When Abu Taghlib marched on Ramla in 369 AH, Daghful and al-Fadl mustered their troops, the Uqayl were routed, and Abu Taghlib was taken prisoner. Daghful captured him and bound him. {cite:kamil-ibn-al-athir p.513}
+Ketika Abu Taghlib bergerak menuju Raml pada tahun 369 H, ia mengumpulkan pasukan Daghful dan al-Fadl, mengalahkan al-Aqil, dan menangkap Abu Taghlib. Daghfil menangkap dan mengikatnya. {cite:kamil-ibn-al-athir p.513}
 
-## The killing of Abu Taghlib
-Al-Fadl wanted to bring Abu Taghlib to al-Aziz in Egypt. Daghful feared that al-Aziz would deal with him as he had dealt with Subuktakin, so he killed him while al-Fadl was not paying attention and sent his head to Egypt, according to Ibn al-Athir. {cite:kamil-ibn-al-athir p.514}
+## Abu Taghlib dibunuh
+Al-Fadl ingin membawa Abu Taghlib ke Al-Aziz di Mesir. Dagful takut Al-Aziz akan memperlakukannya seperti ia memperlakukan Subtakin, sehingga ia membunuh Al-Fadl saat Al-Fadl tidak memperhatikan dan mengirim kepalanya kembali ke Mesir, menurut Ibn Al-Athir. {cite:kamil-ibn-al-athir p.514}

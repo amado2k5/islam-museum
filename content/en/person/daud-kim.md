@@ -2,40 +2,41 @@
 id: person/daud-kim
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/daud-kim.md}
 ---
 
 # Daud Kim
 
-## Summary
+## Ringkasan
 
-Daud Kim (born Kim Jae-han on 21 July 1992 in Seoul) is a South Korean singer and YouTuber who began uploading as the singer Jay Kim, embraced Islam in September 2019, and became South Korea's best-known Muslim content creator. {cite:source/starsunfolded-daud-kim} {cite:source/wikitubia-daud-kim} His YouTube channel counted 8.45 million subscribers and 4.33 billion total views in vidIQ statistics updated on 4 November 2026. {cite:source/vidiq-daud-kim}
+Dawood Kim (lahir dengan nama Kim Jae Han pada 21 Juli 1992 di Seoul) adalah seorang penyanyi dan video blogger asal Korea Selatan yang memulai kariernya dengan bernyanyi dengan nama Jae Kim di YouTube, kemudian memeluk Islam pada September 2019 dan menjadi kreator konten Muslim paling terkenal di Korea Selatan. {cite:source/starsunfolded-daud-kim} {cite:source/wikitubia-daud-kim} Jumlah pelanggan saluran YouTube-nya mencapai 8,45 juta, dengan total 4,33 miliar penonton menurut statistik vidIQ yang diperbarui pada 4 November 2026. {cite:source/vidiq-daud-kim}
 
-## Early life and education
+## Kehidupan Awal dan Pendidikan
 
-Kim was raised Catholic, with the Christian name David, and studied music at Dankook University in Yongin, specialising in singing. {cite:source/starsunfolded-daud-kim} He served in the Republic of Korea Army as a singer in the Capital Defense Command band in 2013–2014. {cite:source/starsunfolded-daud-kim}
+Kim tumbuh dalam keluarga Katolik dengan nama Kristen David, dan belajar musik di Universitas Dankok di Yongin, di mana ia mengkhususkan diri dalam menyanyi. {cite:source/starsunfolded-daud-kim} Ia bertugas di tentara Korea Selatan sebagai musisi dan penyanyi di band Defense of the Capital Command antara tahun 2013 dan 2014. {cite:source/starsunfolded-daud-kim}
 
-## Beginnings and career
+## Awal Mula dan Karier
 
-Kim started his YouTube channel in 2013 and posted his first singing videos in 2014, covering songs in translation and making reaction videos. {cite:source/starsunfolded-daud-kim} Live streaming on Bigo Live built him a large fan base in Malaysia and Indonesia, and by his own account a fan meeting in Jakarta changed his view of Muslims. {cite:source/starsunfolded-daud-kim}
+Kim memulai channel YouTube-nya pada tahun 2013 dan merilis video musik pertamanya pada tahun 2014 dengan lagu terjemahan dan klip interaktif. {cite:source/starsunfolded-daud-kim} Melalui siaran langsung di platform Pego, ia membangun basis penggemar yang besar di Malaysia dan Indonesia, dan menurut ceritanya, pertemuan penggemar di Jakarta mengubah pandangannya terhadap Muslim. {cite:source/starsunfolded-daud-kim}
 
-## Conversion to Islam
+## Konversi ke Islam
 
-After the Jakarta meeting Kim began studying Islam and reading a Korean translation of the Qur'an, filming a January 2019 video titled "Why am I interested in Islam?" while still identifying as non-religious. {cite:source/starsunfolded-daud-kim} He embraced Islam in September 2019 — the Wikitubia profile gives 25 September 2019 — taking the name Daud. {cite:source/starsunfolded-daud-kim} {cite:source/wikitubia-daud-kim} His content since centres on his life as a Muslim in Korea — language videos, reactions to Pakistani and Indian content and music covers — and he performed Umrah in 2022. {cite:source/wikitubia-daud-kim} {cite:source/starsunfolded-daud-kim}
+Setelah pertemuan di Jakarta, Kim mulai mempelajari Islam dan membaca terjemahan Al-Quran dalam bahasa Korea, dan pada Januari 2019, ia merekam klip berjudul "Mengapa Saya Tertarik pada Islam?" di mana ia tidak menganut agama apa pun. {cite:source/starsunfolded-daud-kim} Ia memeluk Islam pada September 2019 — dan halaman Wikipedia dijadwalkan pada 25 September 2019 — mengambil nama Dawood. {cite:source/starsunfolded-daud-kim} {cite:source/wikitubia-daud-kim} Isinya kini berpusat pada kehidupannya sebagai Muslim di Korea: klip bahasa, interaksi dengan konten Pakistan dan Hindi, serta versi musik, dan ia melakukan Umrah pada tahun 2022. {cite:source/wikitubia-daud-kim} {cite:source/starsunfolded-daud-kim}
 
-## The Incheon mosque project
+## Proyek Masjid Incheon
 
-Kim launched a fundraising campaign to build a mosque and Islamic centre in Korea, posting bank details and asking his followers to contribute. {cite:source/wikitubia-daud-kim} {cite:source/starsunfolded-daud-kim} On 13 April 2024 he announced he had signed a contract to buy 284.4 m² of land on Yeongjong Island, Incheon, for 189.2 million won, to build a prayer place and an Islamic podcast studio "for D'awah to Koreans". {cite:source/starsunfolded-daud-kim} Local residents protested that the site stood near schools and homes; the landowner asked to cancel the contract, saying he had not known of the mosque plan, and Kim agreed to the cancellation, while the Korea Muslim Federation stated the project was an unregistered personal project unrelated to it. {cite:source/starsunfolded-daud-kim} The Wikitubia profile, by contrast, states that the mosque was completed in 2024; the two accounts conflict, this record verified neither, and both are presented attributed and unreconciled. {cite:source/wikitubia-daud-kim}
+Kim meluncurkan kampanye penggalangan dana untuk membangun masjid dan pusat Islam di Korea, serta mempublikasikan detail rekening bank yang meminta para pengikutnya untuk berkontribusi. {cite:source/wikitubia-daud-kim} {cite:source/starsunfolded-daud-kim} Pada 13 April 2024, diumumkan bahwa kontrak telah ditandatangani untuk membeli sebidang tanah seluas 284,4 meter persegi di Pulau Yongjong, Incheon City, seharga 189,2 juta won untuk membangun tempat salat dan studio podcast Islam "untuk mengundang orang Korea." {cite:source/starsunfolded-daud-kim} Namun, penduduk setempat memprotes kedekatan lokasi dengan sekolah dan perumahan, sehingga pemilik tanah meminta penghentian kontrak dengan alasan tidak mengetahui rencana masjid, dan Kim setuju untuk membatalkan; Federasi Muslim Korea juga mengumumkan bahwa proyek tersebut bersifat pribadi, tidak terdaftar, dan tidak ada kaitannya dengannya. {cite:source/starsunfolded-daud-kim} Halaman Wikipedia, di sisi lain, menyebutkan bahwa masjid ini selesai dibangun pada tahun 2024; kedua catatan tersebut saling bertentangan, dan catatan ini belum diverifikasi untuk keduanya, sehingga diberikan tanpa bobot apa pun. {cite:source/wikitubia-daud-kim}
 
-## Positions and criticism
+## Posisi dan Kritik
 
-What follows are events attributed to their sources, not verdicts of the museum. In 2020 a woman publicly accused Kim on TikTok of attempted rape in an incident dated 27 June 2019; he apologised in a YouTube video, saying he had been drunk at the time and that his lawyer had reached a settlement with the woman — as reported in the Korea Times-derived account in his biography profile. {cite:source/starsunfolded-daud-kim} Some critics have also publicly questioned the motives behind his conversion, while millions follow his content as a window on Muslim life in Korea. {cite:source/wikitubia-daud-kim}
+Berikut adalah fakta yang dikaitkan dengan sumbernya, bukan penilaian yang diambil oleh museum. Pada tahun 2020, istri Kim secara terbuka menuduhnya melalui TikTok atas percobaan pemerkosaan dalam sebuah insiden yang terjadi sejak 27 Juni 2019, dan dia meminta maaf dalam sebuah klip YouTube, mengatakan bahwa dia sedang mabuk saat itu dan bahwa pengacaranya telah mencapai kesepakatan dengan wanita tersebut, menurut liputan yang dikaitkan dengan Korea Times dalam berkas biografinya. {cite:source/starsunfolded-daud-kim} Kim juga menghadapi skeptisisme terbuka dari beberapa kritikus tentang motivasinya memeluk Islam, sementara jutaan orang mengikuti kontennya sebagai jendela ke kehidupan Muslim di Korea. {cite:source/wikitubia-daud-kim}
 
-## Influence and audience
+## Dampak dan Audiens
 
-Kim is the largest Muslim presence in Korean content creation: his channel @jaehankim66 began on 23 August 2013 and holds 1,712 videos, and vidIQ counted 8.45 million subscribers for it in November 2026. {cite:source/vidiq-daud-kim} At the time of the mosque announcement in April 2024, press coverage credited him with about 5.52 million YouTube subscribers and 3.5 million Instagram followers. {cite:source/starsunfolded-daud-kim}
+Kim dianggap sebagai wajah terbesar Islam di industri konten Korea: saluran @jaehankim66-nya dimulai pada 23 Agustus 2013, menampilkan 1.712 klip, dan vidIQ mencatat 8,45 juta pelanggan saat diperbarui pada November 2026. {cite:source/vidiq-daud-kim} Ketika proyek masjid diumumkan pada April 2024, Kim memiliki sekitar 5,52 juta pelanggan di YouTube dan 3,5 juta pengikut di Instagram, menurut liputan pers saat itu. {cite:source/starsunfolded-daud-kim}
 
-## References
+## Referensi
 
 - {cite:source/vidiq-daud-kim}
 - {cite:source/wikitubia-daud-kim}

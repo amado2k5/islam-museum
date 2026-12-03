@@ -2,78 +2,79 @@
 id: person/firawn
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/firawn.md}
 ---
-## Summary
-Pharaoh as Sheikh Omar Abdelkafy mentions him in the series "Al Fawzu Al Moubeen": his dream and what his counsellors made of it, his arrogance in what he said, and a comparison between the sending of Musa to him and the sending of the prophets to their peoples. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep09 00:26:30}
+## Ringkasan
+Firaun, seperti yang disebutkan Sheikh Omar Abdel Kafi dalam seri "Al-Fawz Al-Mubeen": visinya, apa yang diungkapkan rombongannya, kesombongannya dalam kata-katanya, dan perbandingan antara utusan Musa kepadanya dengan para nabi yang dikirim ke bangsa mereka. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep09 00:26:30}
 
-## The dream and the fear of a child
-The Sheikh says that Pharaoh saw a dream, which his counsellors interpreted to mean that a boy from the Children of Israel would grow up and remove him from his kingdom. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep09 00:26:30}
+## Penglihatan dan ketakutan terhadap bayi baru lahir
+Sheikh menceritakan bahwa Firaun mendapat penglihatan, yang ditafsirkan oleh rombongannya, bahwa seorang hamba dari Anak-anak Israel akan tumbuh dan mengusirnya dari kerajaannya. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep09 00:26:30}
 
-## Pharaoh's story in the Qur'an
-The Sheikh says that the Qur'an relates the stories of Qarun, Pharaoh, Musa and Shu'ayb in brief, and that its verses present images of tyranny, hoarding and injustice. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep06 00:40:30}
+## Kisah Firaun dalam Al-Qur'an
+Sheikh menyebutkan bahwa Al-Qur'an menyampaikan kisah Qarun, Firaun, Musa, dan Shu'ayb, dan ayat-ayatnya menampilkan gambaran tirani, harta, dan ketidakadilan. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep06 00:40:30}
 
-## Musa sent to Pharaoh
-The Sheikh compares the sending of the prophets to their peoples with the sending of Musa to Pharaoh, and some sentences at this point are unclear (needs_source: the sentences are garbled in the recording). {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep09 00:27:30}
+## Mengirim Musa kepada Firaun
+Sheikh membandingkan pengiriman nabi kepada umatnya dan pengiriman Musa kepada Firaun, dan beberapa kalimat di sini masih tidak jelas ⁦(needs_source: الجمل مشوشة في التسجيل)⁩. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep09 00:27:30}
 
-## The speaker's view: Pharaoh's arrogance
-The Sheikh criticises Pharaoh's arrogance and describes his saying that he sees only what he himself sees, and he notes that the prophets were sent to their peoples. [[passage/quran-40-29|The verse the Sheikh cites on Pharaoh's words]] {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep09 00:27:00}
+## Pendapat Sheikh: Kesombongan Firaun
+Sheikh mengkritik kesombongan Firaun, menggambarkan ucapannya bahwa ia hanya melihat apa yang ia lihat, dan menyebutkan bahwa para nabi dikirim ke kaumnya. [[passage/quran-40-29|Ayat yang dikutip oleh Sheikh dalam perkataan Firaun]] {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep09 00:27:00}
 
-## The speaker's view: the gentle word to Pharaoh
-The Sheikh reports al-Shafi'i's explanation of God's command to Musa and Harun to speak gently, and he wonders why they were commanded to be gentle with one who claimed supreme lordship [[passage/quran-20-44|The verse on the command to speak gently]] (needs_source: the work of al-Shafi'i is not named in the recording). {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep09 00:28:00}
+## Pendapat Sheikh: Ucapan lembut Firaun
+Sheikh mengutip dari Imam Al-Shafi'i sebuah tafsiran perintah Allah kepada Musa dan Harun dengan kata-kata lembut, dan ia terkejut karena mereka diperintahkan untuk bersikap lembut kepada mereka yang mengklaim kekuasaan tertinggi [[passage/quran-20-44|Ayat dalam perintah untuk berbicara dengan lembut]] ⁦(needs_source: لم يُسمَّ كتاب الشافعي في التسجيل)⁩. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep09 00:28:00}
 
-## The speaker's view: what Pharaoh said to Musa about his upbringing
-The Sheikh presents Pharaoh's words to Musa reminding him of how he was raised, then applies the same point to someone who holds over his nephew the cost of what he spent on him. He speaks of treating orphans gently and cites a verse on that [[passage/quran-93-9|The verse on the treatment of the orphan]]. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep05 00:30:30}
+## Pendapat Sheikh: Apa yang dikatakan Firaun kepada Musa tentang masa kecilnya
+Sang Sheikh menyampaikan kata-kata Firaun kepada Musa yang mengingatkannya akan apa yang telah ia bangkitkan darinya, lalu membandingkannya dengan orang yang memberikan kebaikan kepada keponakannya atas apa yang telah ia keluarkan, dan membahas perlakuan baik kepada anak yatim piatu, mengutip sebuah ayat yang serupa [[passage/quran-93-9|Ayat tentang perlakuan terhadap anak yatim]]. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep05 00:30:30}
 
-## From Sheikh Omar Abdelkafy's Tafsir lectures (episode 04)
+## Dari pelajaran Sheikh Omar Abdul Kafi: Penafsiran Al-Qur'an (Episode 04)
 
-The Sheikh holds that Hell lies in wait for the tyrants and watches them, and he notes that in the passage he is discussing God did not describe Pharaoh as a disbeliever but as a transgressor, saying that his disbelief is a matter between him and God, who will judge him on the Day of Resurrection {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep04 00:20:30}.
+Sheikh percaya bahwa Neraka mengawasi para tiran dan memandang mereka, dan ia menyadari bahwa Tuhan tidak menggambarkan Firaun sebagai kafir dalam konteks yang ia alami, melainkan menggambarkannya sebagai tirani, mengatakan bahwa ketidakpercayaannya adalah urusan antara dirinya dan Tuhan dan akan menuntutnya bertanggung jawab atas hal itu pada Hari Penghakiman {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep04 00:20:30}.
 
-He mentions that the sea is one of God's soldiers, standing beside some people and drowning others, that no one threw Pharaoh into the sea but that he entered it on his horse, and that the sea cast him out after he had drowned {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep04 00:33:00}.
+Disebutkan bahwa laut adalah salah satu prajurit Tuhan, berdiri di samping beberapa orang dan menenggelamkan yang lain, dan Firaun tidak bertemu siapa pun di laut; sebaliknya, ia masuk ke laut dengan kudanya, dan laut mengusirnya setelah ia tenggelam {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep04 00:33:00}.
 
-The Sheikh imagines what Pharaoh's media would have said had he vanished in the sea, for example claiming that he had gone to meet the ruling god and share the universe with him, or that he was resting from the strain of the battle {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep04 00:33:30}.
+Sang sheikh membayangkan apa yang akan dikatakan media Firaun jika ia menghilang ke laut, seperti mengklaim ia pergi menemui Dewa yang berkuasa dan berbagi alam semesta dengannya, atau bahwa ia beristirahat dari kelelahan pertempuran {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep04 00:33:30}.
 
-He reports from French scientists that the mummy attributed to Pharaoh indicates death by drowning rather than by suffocation or cold, and then compares the rain at Badr, which firmed the sand under the Muslims' feet and made the ground slippery under the feet of the disbelievers: the rain was one and its effect different (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep04 00:34:00}.
+Dilaporkan oleh para sarjana Prancis bahwa mumi yang dikaitkan dengan Firaun menunjukkan kematian karena tenggelam, bukan karena dicekik atau kedinginan. Kemudian ia dibandingkan dengan hujan Badr, yang menempelkan pasir di bawah kaki Muslim dan membuat bumi tergelincir di bawah kaki orang kafir. Hujan sama dan efeknya berbeda (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep04 00:34:00}.
 
-## From Sheikh Omar Abdelkafy's Tafsir lectures (episode 10)
+## Dari pelajaran Sheikh Omar Abdul Kafi: Penafsiran Al-Qur'an (Episode 10)
 
-The Sheikh holds that Pharaoh loved spectacle, media and the distortion and embellishment of facts, and he mentions that Musa's staff became a serpent and that the magicians were gathered to face him {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:34:00}.
+Sang sheikh percaya bahwa Firaun menyukai pertunjukan, media, pemalsuan fakta, dan melebih-lebihkannya. Ia menyebutkan bahwa tongkat Musa berubah menjadi ular dan para penyihir berkumpul untuk menghadapinya {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:34:00}.
 
-The Sheikh poses the question of what connects the story of Musa to Surat al-Nazi'at and to the hereafter, and then gives his answer, saying that it is his view and God knows best {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:34:30}.
+Sheikh mengajukan pertanyaan: Apa hubungan antara kisah Musa dan Nazi'at dengan akhirat? Kemudian ia menyampaikan jawabannya, mengatakan bahwa itu adalah pendapatnya, dan Tuhan yang paling tahu. {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:34:30}.
 
-He says that Musa came to the Pharaohs of Egypt when they had reached a remarkable civilisation, and that whoever visits the museums in Luxor and Aswan finds the throne of the deity as they drew it in their belief (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:35:00}.
+Ia mengatakan bahwa Musa datang kepada para Firaun Mesir setelah mencapai peradaban yang menakjubkan, dan bahwa siapa pun yang mengunjungi museum di Luxor dan Aswan akan menemukan Takhta Tuhan seperti yang mereka gambarkan dalam kredo mereka (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:35:00}.
 
-He states that this depiction goes back about seven thousand years and that in it the throne is carried by eight (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:35:30}.
+Disebutkan bahwa gambaran ini berasal dari sekitar tujuh ribu tahun yang lalu dan tahta di dalamnya dipegang oleh delapan orang (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:35:30}.
 
-He asks whether these people had a message, whether Idris was Egyptian, and how the Pharaohs knew that the Throne of the Merciful is carried by eight, given that Musa came thousands of years after them (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:35:30}.
+Ia bertanya-tanya: Apakah orang-orang ini membawa pesan? Dan apakah Idris orang Mesir? Ia bertanya bagaimana para Firaun tahu bahwa Takhta Yang Maha Penyayang membawa delapan orang, meskipun Musa mendahului mereka seribu tahun (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:35:30}.
 
-He mentions that the Pharaohs believed in life after death and so buried the dead person's belongings with him, and he tells an anecdote of a former Japanese emperor who left a will that a video showing his favourite wrestler around the clock be placed in his tomb (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:36:00}.
+Disebutkan bahwa para Firaun percaya pada kehidupan setelah kematian dan menguburkan barang-barang almarhum bersamanya. Ia menceritakan lelucon tentang mantan kaisar Jepang yang merekomendasikan agar video pegulat favoritnya ditempatkan di makamnya sepanjang waktu (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:36:00}.
 
-He notes that God mentioned Musa after speaking of the departure of the soul and the beginning of the hereafter, says that whoever God does not guide and enlighten should not be expected to do good, and then speaks of the Copts, the Egyptians and Bani Israel at that time {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:36:30}.
+Perlu dicatat bahwa Tuhan menyebut Musa setelah berbicara tentang keberangkatan Roh dan awal akhirat, dengan mengatakan bahwa siapa pun yang tidak dibimbing dan diterangi oleh Tuhan tidak dapat mengharapkan kebaikan dari-Nya. Kemudian Dia berbicara tentang orang Koptik, Mesir, dan Anak-anak Israel pada masa itu {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:36:30}.
 
-He observes that God sent to Thamud, Madyan and Ad messengers who were brothers from among their own peoples, whereas Musa is sent to Pharaoh {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:51:00}.
+Dicatat bahwa Tuhan mengirim utusan ke Thamud dan Midian, serta utusan yang kembali yang merupakan saudara dari bangsa mereka sendiri, sementara Musa dikirim kepada Firaun {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:51:00}.
 
-He says that each of those peoples was sent a single messenger, whereas Pharaoh sits in Egypt with a populous nation, so Musa is sent to the head of the order {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:51:30}.
+Ia mengatakan bahwa setiap orang ini dikirim utusan kepada mereka, tetapi Firaun berada di Mesir dan rakyat Mesir jumlahnya banyak, sehingga Musa dikirim ke kepala komando {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:51:30}.
 
-The Sheikh holds that one method of calling to God is to approach the head of such a regime, for if he responds the whole people follow, and he describes Pharaoh as a criminal {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:52:00}.
+Sheikh percaya bahwa salah satu metode memanggil adalah dengan menargetkan kepala rezim tersebut; jika ia merespons, seluruh rakyat mengikutinya, dan ia menggambarkan Firaun sebagai penjahat {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:52:00}.
 
-The Sheikh mocks Pharaoh and Haman over the building of the tower so that Pharaoh could climb up to Musa's God, and calls Pharaoh the first astronaut {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:52:30}.
+Sheikh mengejek Firaun dan Haman dalam pembangunan bangunan agar Firaun dapat muncul di hadapan Tuhan Musa, menggambarkan Firaun sebagai astronot pertama {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:52:30}.
 
-He says that if Pharaoh had gone up into space and seen creation, he ought to have believed, calls him a criminal, and asks where he himself stands in relation to the other planets {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:53:00}.
+Ia mengatakan bahwa jika Firaun naik ke luar angkasa dan melihat ciptaan, ia akan mempercayainya, menggambarkannya sebagai penjahat, dan mempertanyakan tempatnya serta lokasi planet-planet lain {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:53:00}.
 
 :::perspectives
-- **Sunni view (not yet sourced)**: The Sunni position on this matter has not yet been sourced.
-- **The speaker's view (opinion)**: The Sheikh sees in the Pharaohs' depiction of the deity's throne carried by eight something worth reflecting on, and raises the question of where their knowledge of this came from {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:35:30}.
-- **Academic and other views (not yet sourced)**: Academic and other views on this matter have not yet been sourced.
+- **Ahl al-Sunnah (belum diatribusikan)**: Posisi Ahl al-Sunnah dalam isu ini belum disebutkan.
+- **Pendapat Sheikh Omar Abdel Kafi (pendapat pribadi)**: Sheikh melihat penggambaran Takhta Tuhan oleh para Firaun sebagai hal yang layak direnungkan, dan ia mengajukan pertanyaan tentang sumber pengetahuan mereka {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:35:30}.
+- **Pendapat akademik atau pendapat lain (belum didukung)**: Pendapat akademik dan lainnya mengenai hal ini belum didukung.
 :::
 
 :::perspectives
-- **Sunni view (not yet sourced)**: The Sunni position on this matter has not yet been sourced.
-- **The speaker's view (rant)**: He mocks Pharaoh and Haman and holds that Pharaoh, had he seen outer space, ought to have believed, and he calls him a criminal {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:52:30} {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:53:00}.
-- **Academic and other views (not yet sourced)**: Academic and other views on this matter have not yet been sourced.
+- **Ahl al-Sunnah (belum diatribusikan)**: Posisi Ahl al-Sunnah dalam isu ini belum disebutkan.
+- **Pendapat Sheikh Omar Abdel Kafi (pendapat pribadi)**: Mengejek Firaun dan Haman dan percaya bahwa jika Firaun melihat luar angkasa, ia seharusnya percaya, menyebutnya sebagai penjahat {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:52:30} {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:53:00}.
+- **Pendapat akademik atau pendapat lain (belum didukung)**: Pendapat akademik dan lainnya mengenai hal ini belum didukung.
 :::
 
 ## From Omar Abdelkafy's programme Wa Nafsin wa ma Sawwaha
-The Sheikh sees in Pharaoh's drowning God's law that evil scheming recoils on those who scheme: the infant Musa was cast into the river and saved, while mighty Pharaoh went into the sea and drowned, and his power did not save him. {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep09 00:08:30} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep09 00:09:00} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep09 00:09:30} See: [[concept/al-makr-al-sayyi|evil scheming]].
+Sheikh melihat tenggelamnya Firaun sebagai cara Tuhan yang licik berbalik merugikan rakyatnya: Musa si bayi dilemparkan ke laut dan selamat, dan Firaun yang kuat turun ke laut dan tenggelam, tetapi kekuatannya tidak terselamatkan. {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep09 00:08:30} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep09 00:09:00} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep09 00:09:30} Lihat: [[concept/al-makr-al-sayyi|kelicikan buruk]].
 
-On [[passage/quran-2-49|verse 49]], al-Tabari says "Pharaoh" is a title borne by the kings of the Amalekites in Egypt, as Roman kings were called Caesar, and that the Pharaoh of Moses is said to have been named al-Walid ibn Mus'ab ibn al-Rayyan; "Pharaoh's people" are those of his religion, his community and his followers. {cite:tafsir-tabari-shakir-v02 p. 37} {cite:tafsir-tabari-shakir-v02 p. 38}
+Dan dalam sebuah interpretasi [[passage/quran-2-49|Ayat 49]] Al-Tabari menyebutkan bahwa 'Firaun' adalah nama yang diberikan oleh raja-raja Amalek di Mesir, sama seperti raja-raja Romawi disebut Caesar. Dikatakan bahwa nama Firaun adalah Moses al-Walid ibn Mus'ab ibn al-Rayyan, dan bahwa 'keluarga Firaun' adalah pengikut agama, bangsa, dan pengikutnya. {cite:tafsir-tabari-shakir-v02 p. 37} {cite:tafsir-tabari-shakir-v02 p. 38}

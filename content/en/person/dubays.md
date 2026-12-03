@@ -2,7 +2,8 @@
 id: person/dubays
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), prose-fill-persons batch 16"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/dubays.md}
 ---
-## Overview
-Dubays (Muhammad ibn Yazid), pupil of al-Kindi, who practised the crafts and brazier-making; author of Kitab al-Jami' and a book on the making of dyes, ink and writing-fluid. {cite:fihrist-ibn-al-nadim p. 506}
+## Ringkasan
+Dabeis (Muhammad ibn Yazid) adalah murid Al-Kindi, yang terlibat dalam kerajinan tangan dan pekerjaan barnatial. Ia menulis buku Al-Jami' dan buku tentang pekerjaan pewarna, tinta, dan tinta. {cite:fihrist-ibn-al-nadim p. 506}

@@ -2,40 +2,41 @@
 id: person/fatima-barkatulla
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/fatima-barkatulla.md}
 ---
-## Summary
-Fatima Barkatulla is a British Islamic scholar ('alimah), author and podcaster, born in London. {cite:atlantic-books-fatima-barkatulla} {cite:wikidata-fatima-barkatulla}
+## Ringkasan
+Fatima Baraka Allah adalah seorang sarjana Syariah asal Inggris, penulis, dan pembawa acara podcast, lahir di London. {cite:atlantic-books-fatima-barkatulla} {cite:wikidata-fatima-barkatulla}
 
-She specialised in fiqh (Islamic jurisprudence), founded and leads Muslim Womanhood, directed the Seeds of Change conference for Muslim women, and writes on women in early Islam. {cite:albalagh-fatima-barkatulla}
+Ia mengkhususkan diri dalam bidang hukum, mendirikan dan mengelola platform 'Muslim Womanhood', memimpin konferensi perempuan 'Seeds of Change,' dan menulis biografi perempuan Islam awal. {cite:albalagh-fatima-barkatulla}
 
 ## Career
-She began her Arabic and Islamic studies in Egypt, learning at the Al Fajr Center, the Qortoba Institute and a college affiliated with Al-Azhar University. {cite:albalagh-fatima-barkatulla}
+Ia mulai belajar bahasa Arab dan Islam di Mesir, di mana ia belajar di Pusat Al-Fajr, Institut Cordoba, dan fakultas yang berafiliasi dengan Universitas Al-Azhar. {cite:albalagh-fatima-barkatulla}
 
-She graduated from the AlSalam Institute's Advanced Licence in Islamic Scholarship and specialised in fiqh at Ebrahim College. {cite:albalagh-fatima-barkatulla} Her Islam21c author page describes two Alimiyyah degrees, one from Ebrahim College with the fiqh specialisation and one from the AlSalam Institute with distinction, awarded by Muhammad Akram Nadwi. {cite:islam21c-fatima-barkatulla}
+Ia lulus dengan gelar sarjana lanjutan dalam Studi Islam dari Institute for Peace dan mengkhususkan diri dalam Jurisprudensi di Ibrahim College. {cite:albalagh-fatima-barkatulla} Halaman beliau di Islam21c menggambarkan dua sertifikat internasional: satu dari Ibrahim College yang mengkhususkan diri dalam bidang hukum, dan satu lagi dari Institute of Peace dengan predikat istimewa, yang diberikan kepadanya oleh Mohammed Akram Al-Nadwi. {cite:islam21c-fatima-barkatulla}
 
-She earned a master's degree at the SOAS Law School, University of London, as an Aziz Foundation Scholar — "Middle East Law" in her academy biography, "Islamic Law" in her Islam21c page — and received the Doreen Hinchcliffe Memorial Prize in 2022 as the best overall master's student in Islamic Law. {cite:albalagh-fatima-barkatulla} {cite:islam21c-fatima-barkatulla}
+Ia meraih gelar master dari Fakultas Hukum di Soas (University of London) sebagai peneliti di Aziz Foundation — "Middle East Law" dalam biografi akademik dan "Syariah Islam" di halaman Islam21c miliknya — serta menerima Doreen Hentschleff Memorial Award pada tahun 2022 sebagai mahasiswa magister terbaik dalam Syariah Islam secara keseluruhan. {cite:albalagh-fatima-barkatulla} {cite:islam21c-fatima-barkatulla}
 
-She is the founder and CEO of Muslim Womanhood, a platform for the education and support of Muslim women, and directed Seeds of Change, described by her academy biography as Europe's largest Muslim women's conference; she also serves as CEO of Raising Believers. {cite:albalagh-fatima-barkatulla}
+Ia mendirikan dan mengelola secara eksekutif platform 'Muslim Womanhood' untuk mendidik dan mendukung perempuan Muslim. Ia juga mengelola konferensi 'Seeds of Change', yang menurut biografi akademisnya adalah konferensi terbesar untuk perempuan Muslim di Eropa. Ia juga menjabat sebagai direktur eksekutif yayasan 'Raising Believers'. {cite:albalagh-fatima-barkatulla}
 
-In 2014 she received the IKON UKHWAH International Award for young women in community service, at a ceremony in Kuala Lumpur. {cite:albalagh-fatima-barkatulla}
+Pada tahun 2014, ia menerima IKON UKHWAH International Award for Young Women in Community Service dalam sebuah upacara yang diadakan di Kuala Lumpur. {cite:albalagh-fatima-barkatulla}
 
-## Works
-Her first book, Khadijah, First Lady of Islam, was published in English as Khadijah: Mother of History's Greatest Nation, a life of Khadijah bint Khuwaylid. {cite:albalagh-fatima-barkatulla} {cite:atlantic-books-fatima-barkatulla}
+## Karya
+Buku pertamanya, "Khadijah: The First Lady of Islam," diterbitkan dalam bahasa Inggris dengan judul "Khadijah: Mother of History's Greatest Nation," yang merupakan biografi Khadijah bint Khuwaylid. {cite:albalagh-fatima-barkatulla} {cite:atlantic-books-fatima-barkatulla}
 
-Her academy biography lists two further books, Women in the Qur'an and Aisha, the latter a life of Aisha bint Abi Bakr for younger readers. {cite:albalagh-fatima-barkatulla}
+Biografinya di akademi menyebutkan dua buku lainnya: "Women in the Quran" dan "Aisha," dan yang kedua tentang biografi Aisha bint Abi Bakr, yang ditujukan kepada pembaca perempuan muda. {cite:albalagh-fatima-barkatulla}
 
-She presents the IlmFeed podcast and broadcasts as a commentator on Muslim women's questions. {cite:albalagh-fatima-barkatulla} {cite:atlantic-books-fatima-barkatulla}
+Ia menjadi pembawa acara dan membagikan podcast 'IlmFeed' sebagai komentator tentang isu-isu yang berkaitan dengan perempuan Muslim. {cite:albalagh-fatima-barkatulla} {cite:atlantic-books-fatima-barkatulla}
 
-## Positions and criticism
-This section presents what the sources report about her work and its themes; it is not the museum's verdict on her or on her opinions.
+## Posisi dan Kritik
+Bagian ini dibaca sebagai presentasi tentang apa yang disebutkan sumber tentang karya dan subjeknya, bukan sebagai penilaian dari museum tentang dirinya atau pendapatnya.
 
-Her public work is centred on Muslim women in the West — their religious education, family life and confidence — which her biographies present as the purpose of Muslim Womanhood and of the Seeds of Change conference. {cite:albalagh-fatima-barkatulla}
+Karya publiknya berpusat pada perempuan Muslim di Barat: pendidikan agama mereka, kehidupan keluarga, dan kepercayaan mereka, yang biografinya sajikan sebagai tujuan utama platform 'Muslim Womanhood' dan konferensi 'Seeds of Change'. {cite:albalagh-fatima-barkatulla}
 
-She has appeared as a commentator in BBC programmes and on Channel 4 and the Islam Channel, speaking on contemporary questions facing British Muslims. {cite:albalagh-fatima-barkatulla}
+Ia tampil diskors di program BBC serta di Channel 4 dan Islam Channel, berbicara tentang isu-isu kontemporer yang dihadapi Muslim Inggris. {cite:albalagh-fatima-barkatulla}
 
-## References
-- "Wikidata: Fatima Barkatulla (Q67007177)". {cite:wikidata-fatima-barkatulla}
-- "Al Balagh Academy: Ustadah Fatima Barkatulla", teacher biography. {cite:albalagh-fatima-barkatulla}
-- "Islam21c: Fatima Barkatulla", author page. {cite:islam21c-fatima-barkatulla}
-- "Atlantic Books: Khadijah — Mother of History's Greatest Nation", publisher page. {cite:atlantic-books-fatima-barkatulla}
+## Referensi
+- "Wikidata: Fatima Baraka Allah (Q67007177)". {cite:wikidata-fatima-barkatulla}
+- "Akademi Al-Balakah: Nona Fatima Baraka Allah," halaman Biografi. {cite:albalagh-fatima-barkatulla}
+- "Islam21c: Fatima Baraka Allah," halaman penulis. {cite:islam21c-fatima-barkatulla}
+- "Atlantic Books: Khadija — Ibu Bangsa Terbesar dalam Sejarah," halaman penerbit. {cite:atlantic-books-fatima-barkatulla}

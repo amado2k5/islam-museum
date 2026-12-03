@@ -2,15 +2,15 @@
 id: person/erzurumi-ibrahim-haqqi
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/erzurumi-ibrahim-haqqi.md}
 ---
+## Ringkasan
+Ibrahim Haqi Al-Ardrumli adalah seorang ulama Ottoman dari Erzurum. {cite:mawsuat-a3lam-ulama-adaba p.467}
 
-## Overview
-Ibrahim Haqqi al-Erzurumi, an Ottoman scholar from Erzurum. {cite:mawsuat-a3lam-ulama-adaba p.467}
+## Biografinya
+Ia kembali ke Erzurum setelah kematian ayahnya dan menerima pendidikan di sana. Ia kemudian melayani salah satu gurunya di Nilu. {cite:mawsuat-a3lam-ulama-adaba p.467}
 
-## His life
-He returned to Erzurum after his father's death and was educated there. He then served one of his teachers in Nillo. {cite:mawsuat-a3lam-ulama-adaba p.467}
+Data menyebutkan kelahirannya sekitar tahun 1115 H (1703 M) dan kematiannya sekitar 1194 H (1780 M), menurut narasi tersebut. {cite:mawsuat-a3lam-ulama-adaba p.467}
 
-The data gives his birth as around 1115 AH (1703 CE) and his death as around 1194 AH (1780 CE), according to one report. {cite:mawsuat-a3lam-ulama-adaba p.467}
-
-Not mentioned here: his works and the details of his learning; an additional source is needed.
+Yang tidak disebutkan di sini: tulisan-tulisannya dan rincian pengetahuannya; sumber tambahan diperlukan.

@@ -2,24 +2,25 @@
 id: person/elvis-naci
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/elvis-naci.md}
 ---
-## Summary
-Elvis Naçi (born 7 April 1977 in Tirana) is an Albanian theologian and imam. He was director of Islamic preaching at the Islamic Community of Albania and preaches at the Tabak (Tanners') Mosque in Tirana. {cite:wikipedia-elvis-naci-en} His Facebook page counts over 1.4 million followers and his YouTube channel over 582,000 subscribers, on the English Wikipedia article's figures as updated in August 2026. {cite:wikipedia-elvis-naci-en}
+## Ringkasan
+Elvis Natchi (lahir 7 April 1977 di Tirana) adalah seorang ulama dan imam Albania, yang pernah menjabat sebagai direktur Da'wah Islam di Keuskupan Agung Islam di Albania, serta berkhotbah di Masjid Tabaq (Masjid Penyamakan Kulit) di Tirana. {cite:wikipedia-elvis-naci-en} Halaman Facebook-nya diikuti oleh lebih dari 1,4 juta orang, dan saluran YouTube-nya memiliki lebih dari 582.000 pelanggan, menurut data dari artikel Wikipedia bahasa Inggris yang diperbarui pada Agustus 2026. {cite:wikipedia-elvis-naci-en}
 
-## Beginnings and career
-Naçi directed Islamic preaching for the Islamic Community of Albania, a post documented by Olsi Jazexhi in the Yearbook of Muslims in Europe (2014), and made the Tabak Mosque in the capital the base of his preaching. {cite:wikipedia-elvis-naci-en} He hosts the television programme "Shqiptarët për Shqiptarët" ("Albanians for Albanians") and became one of the most visible religious figures in Albanian media and on the platforms. {cite:wikipedia-elvis-naci-en} Several Albanian magazines named him Man of the Year for 2019. {cite:wikipedia-elvis-naci-en}
+## Awal Mula dan Karier
+Natchi mengelola panggilan Islam di Sheikhdom Islam di Albania, sebuah posisi yang didokumentasikan oleh Olsi Gazihi dalam majalah tahunan 2014 "Muslims in Europe," dan ia menjadikan Masjid Tabaq di ibu kota sebagai markas dakwah dan aktivitasnya. {cite:wikipedia-elvis-naci-en} Ia membawakan program televisi berjudul "Albanians for Albanians" (Shqiptarët për Shqiptarët), dan telah menjadi salah satu tokoh agama paling menonjol di media dan platform Albania. {cite:wikipedia-elvis-naci-en} Ia terpilih oleh beberapa majalah Albania sebagai 'Man of the Year' pada tahun 2019. {cite:wikipedia-elvis-naci-en}
 
 ## Projects and initiatives
-Naçi founded and presides over the Firdeus Non-Profit Cultural Foundation, his vehicle for charitable and social work. {cite:wikipedia-elvis-naci-en} After Albania's November 2019 earthquake he led a wide donation campaign through the foundation and announced that over €7 million had been collected for those affected — the foundation's announced total as reported by Telegrafi, not an independently audited figure. {cite:telegrafi-naci-earthquake-2019} The Context study (2025) notes that his charity campaigns have become a central part of his public presence and his influence among young people. {cite:context-cupi-2025}
+Natchi mendirikan dan memimpin organisasi nirlaba Ferdows Cultural Foundation, yang merupakan cabang amal dan sosialnya. {cite:wikipedia-elvis-naci-en} Setelah gempa bumi Albania pada November 2019, ia memimpin kampanye donasi luas melalui yayasan tersebut dan mengumumkan bahwa jumlah yang dikumpulkan untuk korban gempa melebihi tujuh juta euro, yang merupakan angka yang diumumkan oleh agensi Telegraph, bukan angka yang diverifikasi secara independen. {cite:telegrafi-naci-earthquake-2019} Studi Context (2025) mencatat bahwa kampanye amalnya telah menjadi bagian sentral dari kehadiran publik dan dampaknya terhadap kaum muda. {cite:context-cupi-2025}
 
-## Positions and criticism
-The English article describes Naçi as a progressive Muslim and a harsh critic of radical Islam; he publicly accused the government of doing too little about radical imams, and the mosque where he preaches hired security, according to the Shqiptarja.com report of 2015 that the article cites. {cite:wikipedia-elvis-naci-en} These descriptions and events are recorded as the sources state them; they are not the museum's verdict.
+## Posisi dan Kritik
+Artikel berbahasa Inggris menggambarkan Natchi sebagai Muslim progresif dan kritikus tajam Islam radikal, serta secara terbuka menuduh pemerintah tidak cukup berbuat melawan imam radikal, sampai-sampai masjid tempat ia berkhotbah menyewa penjaga keamanan, menurut laporan tahun 2015 yang dikutip oleh situs web Shkiptaria. {cite:wikipedia-elvis-naci-en} Deskripsi dan fakta ini dicatat sesuai dengan sumber dan bukan penilaian dari museum.
 
-## Impact and audience
-Alongside Wikipedia's 2026 figures, the peer-reviewed Context study — reading the platform pages in October 2024 — recorded 1.3 million followers on Facebook, 1.3 million on Instagram and 537,000 subscribers on YouTube, making him the most followed preacher in Albania in the study's tables. {cite:context-cupi-2025} The figures are dated platform counts, not facts the museum measures itself.
+## Dampak dan Audiens
+Bersama dengan angka Wikipedia untuk tahun 2026, studi "Context" yang telah ditinjau sejawat, dari halaman platform yang dilihat pada Oktober 2024, mencatat 1,3 juta pengikut di Facebook, 1,3 juta di Instagram, dan 537.000 pelanggan di YouTube, menjadikannya pengkhotbah dengan pengikut terbanyak di Albania menurut tabel studi. {cite:context-cupi-2025} Angka-angka itu adalah platform yang sudah usang, bukan fakta yang diukur oleh museum itu sendiri.
 
-## References
-- English Wikipedia article on Elvis Naçi, read in full on 4 November 2026. {cite:wikipedia-elvis-naci-en}
-- Deniz Çupi (Xhoga), study in Context 12:2 (2025) on social media and religious identity among young people in Albania. {cite:context-cupi-2025}
-- Telegrafi report (2019) on the Firdeus Foundation's announcement of over €7 million collected for earthquake victims. {cite:telegrafi-naci-earthquake-2019}
+## Referensi
+- Artikel Wikipedia bahasa Inggris tentang Elvis Natche, dibaca secara lengkap pada 4 November 2026. {cite:wikipedia-elvis-naci-en}
+- Studi Deniz Chobi (Khoga) di jurnal "Context" 12:2 (2025) tentang media komunikasi dan identitas agama di kalangan pemuda Albania. {cite:context-cupi-2025}
+- Berita dari agensi Telegraph (2019) tentang Yayasan Firdous yang mengumumkan bahwa mereka telah mengumpulkan lebih dari tujuh juta euro untuk korban gempa. {cite:telegrafi-naci-earthquake-2019}

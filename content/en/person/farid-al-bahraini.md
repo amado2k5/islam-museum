@@ -2,21 +2,22 @@
 id: person/farid-al-bahraini
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/farid-al-bahraini.md}
 ---
 # Farid al-Bahraini
 
 ## Summary
-Farid al-Bahraini is a Bahraini Muslim researcher and debater who runs the Farid Responds YouTube channel, which answers objections raised against Islam and against the hadith literature. {cite:youtube-farid-responds} A podcast profile identifies the channel's presenter by his personal name: "Ustadh Farid al-Bahraini (Farid Responds)". {cite:listennotes-farid-responds}
+Farid Al-Bahraini adalah peneliti dan debater Muslim Bahrain yang menjalankan saluran YouTube 'Farid Responds', yang mengkhususkan diri dalam menanggapi keberatan terhadap Islam dan hadis Nabi. {cite:youtube-farid-responds} Dan sebuah file podcast yang memperkenalkan pembawa acara saluran dengan nama pribadinya: "Mr. Farid Al-Bahraini (Farid Yarded)." {cite:listennotes-farid-responds}
 
-## Work
-Farid co-founded the websites TwelverShia.net and Sunni Discourse and created Nahjul-Balagha.net, sites devoted to answering Twelver Shia claims from Sunni sources. His published books include The Martyrdom of al-Husayn in Light of the Authentic Traditions, a short account of Karbala restricted to narrations he presents as authentic by the hadith scholars' conditions, with chains and references for every narration. {cite:tadabburbooks-farid-al-bahraini} His channel's debates and response videos address Christian, atheist and Shia interlocutors, and he has taken part in Muslim conference and podcast discussions of the online dawah scene. {cite:listennotes-farid-responds}
+## Karyanya
+Farid berpartisipasi dalam pendirian situs TwelverShia.net dan Sunni Discourse serta mengedit situs Nahjul-Balagha.net, yang didedikasikan untuk menanggapi klaim Syiah Dua Belas dari sumber Sunni. Di antara buku-bukunya yang diterbitkan adalah "The Martyrdom of Husayn in Light of Authentic Narators," sebuah tinjauan singkat tentang Karbala yang terbatas pada narasi yang ia sajikan sebagai otentik menurut kriteria para ulama hadis, beserta rantai transmisi dan referensi untuk setiap narasi. {cite:tadabburbooks-farid-al-bahraini} Debat dan video tanggapan di salurannya menampilkan lawan bicara Kristen, ateis, dan Syiah, serta ia telah berpartisipasi dalam seminar Islam dan podcast tentang dunia da'wah daring. {cite:listennotes-farid-responds}
 
 ## Positions and faith
-This section should be read as a presentation of what the sources give, not as a verdict of the museum.
+Bagian ini sebaiknya dibaca sebagai presentasi tentang apa yang diberikan sumber, bukan sebagai penilaian dari museum.
 
-No source consulted names a legal school for Farid al-Bahraini personally. His refutation work argues the Sunni side against Twelver Shia claims, and Shia respondents label him a Salafi apologist; polemical alignment and opponents' labels are not two independent attestations of a school, so no faith value is recorded for him. {cite:listennotes-farid-responds} {cite:tadabburbooks-farid-al-bahraini}
+Tidak ada sumber yang ditinjau yang menyebutkan aliran pemikiran yurisprudensi untuk Farid al-Bahraini secara pribadi. Karya-karyanya di Al-Radd membela sikap Sunni terhadap klaim Syiah Dua Belas Jam, dan responden Syiah menggambarkannya sebagai pembela Salafi; bias dialektisnya dan deskripsi penentang bukanlah kesaksian independen berdasarkan sekte, sehingga tidak ada nilai iman yang tercatat untuknya. {cite:listennotes-farid-responds} {cite:tadabburbooks-farid-al-bahraini}
 
-## References
-- The defined sources cited above, registered in `data/source/`.
-- Later translations and edits of this article need periodic review with clear update dates.
+## Referensi
+- Sumber-sumber yang didefinisikan di atas, terdaftar di `data/source/`.
+- Terjemahan dan penyuntingan selanjutnya dari artikel ini memerlukan tinjauan berkala dengan tanggal pembaruan yang jelas.

@@ -2,16 +2,17 @@
 id: person/fatima-bint-al-mujallal
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/fatima-bint-al-mujallal.md}
 ---
-## Summary
-Wife of Hatib ibn al-Harith al-Jumahi; she emigrated to Abyssinia and returned with her two sons in one of the two ships. {cite:ibn-hisham-saqqa 4/7}
+## Ringkasan
+Istri Hatib ibn al-Harith al-Jama'i; ia bermigrasi ke Abyssinia dan kembali bersama dua putranya dengan salah satu dari dua kapal tersebut. {cite:ibn-hisham-saqqa 4/7}
 
 ## In the Abyssinian emigrants chapter
-Ibn Ishaq names her wife of Hatib ibn al-Harith, saying she came with her sons Muhammad and al-Harith in one of the two ships after her husband died a Muslim in Abyssinia. {cite:ibn-hisham-saqqa 4/7} In the listing of women he mentions "the daughter of al-Mujallal" among Banu Amir ibn Lu'ayy without a name. {cite:ibn-hisham-saqqa 4/11}
+Ibn Ishaq menyebutkan istrinya Lahtib ibn al-Harith, mengatakan bahwa ia datang bersama putra-putranya Muhammad dan Al-Harith dengan salah satu dari dua kapal setelah kematian suaminya sebagai Muslim di Abyssinia. {cite:ibn-hisham-saqqa 4/7} Dalam daftar wanita, "Bint al-Mujallal" disebutkan di antara Banu Amir ibn Lu'ayy tanpa nama. {cite:ibn-hisham-saqqa 4/11}
 
 ## Tribe
-She belongs, per Ibn Ishaq, to [[group/banu-amir|Banu Amir ibn Lu'ayy]] {cite:ibn-hisham-saqqa 4/7}
+Menurut Ibn Ishaq, wilayah ini termasuk dalam [[group/banu-amir|Bani Amir bin Luay]] {cite:ibn-hisham-saqqa 4/7}
 
 ## Source notes and markers of doubt
-- A guess: "the daughter of al-Mujallal" in the women's list (p. 11, under Banu Amir) is Fatima bint al-Mujallal herself (p. 7); the text does not state it — a low-confidence museum inference.
+- Tebak: "Putri Al-Majlal" dalam daftar perempuan (hlm. 11, di bawah kepemimpinan Banu Amir) adalah Fatima bint Al-Majlal sendiri (hlm. 7); Teks tidak menyebutkan hal ini — ini adalah kesimpulan museum yang kurang dipercaya.

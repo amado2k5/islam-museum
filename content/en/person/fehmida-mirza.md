@@ -2,49 +2,50 @@
 id: person/fehmida-mirza
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/fehmida-mirza.md}
 ---
-## Summary
-Fehmida Mirza (born 20 December 1956) is a Pakistani politician and physician who served as Speaker of the National Assembly of Pakistan from 19 March 2008 to 3 June 2013, the first woman to hold that office, and subsequently as Federal Minister for Inter Provincial Coordination from 2018 to 2022. {cite:wikipedia-fehmida-mirza-en}
+## Ringkasan
+Fahmida Mirza (lahir 20 Desember 1956) adalah seorang dokter dan politisi Pakistan yang menjabat sebagai Ketua Majelis Nasional Pakistan dari 19 Maret 2008 hingga 3 Juni 2013, menjadi wanita pertama yang memegang posisi ini, dan kemudian menjadi Menteri Koordinasi Uni dari 2018 hingga 2022. {cite:wikipedia-fehmida-mirza-en}
 
-The English article spells her first name "Fahmida"; the Urdu article and common Pakistani usage give "Fehmida", the spelling this record keeps, with the variant noted. {cite:wikipedia-fehmida-mirza-en} {cite:wikipedia-fehmida-mirza-ur}
+Artikel dalam bahasa Inggris menulis nama depannya sebagai "Fahmida," sementara artikel dalam bahasa Urdu menyebutkan penggunaan umum dalam bahasa Pakistan "Fehmida," yang merupakan bentuk yang diadopsi oleh catatan ini beserta bukti alternatif. {cite:wikipedia-fehmida-mirza-en} {cite:wikipedia-fehmida-mirza-ur}
 
-She has sat in the National Assembly across five terms — 1997–99, 2002–07, 2008–13, 2013–18 and 2018–23 — each time elected from Badin in Sindh. {cite:wikipedia-fehmida-mirza-en}
+Ia menjabat di Majelis Nasional selama lima periode — 1997–1999, 2002–2007, 2008–2013, 2013–2018, dan 2018–2023 — masing-masing dipilih oleh kandidat di Sindh. {cite:wikipedia-fehmida-mirza-en}
 
-## Early life and education
-She was born on 20 December 1956 in Karachi, the daughter of Qazi Abdul Majeed Abid, a politician and journalist from Hyderabad. {cite:wikipedia-fehmida-mirza-en} {cite:wikidata-fehmida-mirza}
+## Kehidupan Awal dan Pendidikan
+Ia lahir pada 20 Desember 1956 di Karachi, putri dari Qazi Abdul Majeed Abid, seorang politisi dan jurnalis dari Hyderabad. {cite:wikipedia-fehmida-mirza-en} {cite:wikidata-fehmida-mirza}
 
-The Urdu article fills out the family: the Mirzas are known as the Qazis of Hyderabad, her grandfather Qazi Abdul Qayyum was the first Muslim president of Hyderabad Municipality, and her father held provincial ministries in Sindh. {cite:wikipedia-fehmida-mirza-ur}
+Artikel dalam bahasa Urdu melanjutkan gambaran keluarga: Keluarga Mirza dikenal sebagai hakim Hyderabad. Kakeknya, Qazi Abdul Qayyum, adalah walikota Muslim pertama Hyderabad, dan ayahnya memegang jabatan kementerian provinsi di Sindh. {cite:wikipedia-fehmida-mirza-ur}
 
-She completed her schooling at St Mary's Convent in Hyderabad in 1972 and took her MBBS from Liaquat Medical College in Jamshoro in 1982, then worked as chief executive of a Karachi-based advertising company and as chief executive officer of Mirza Sugar Mills. {cite:wikipedia-fehmida-mirza-en}
+Ia menyelesaikan studinya di St. Mary's School di Hyderabad pada tahun 1972, meraih gelar Sarjana Kedokteran dan Bedah dari Liaquat Medical College di Jamshoro pada tahun 1982, kemudian bekerja sebagai CEO perusahaan periklanan di Karachi dan CEO Mirza Sugar Factories. {cite:wikipedia-fehmida-mirza-en}
 
-## The PPP years and five elections
-She joined the Pakistan Peoples Party in 1997 and was elected to the National Assembly from NA-173 (Badin-II) in that year's general election. {cite:wikipedia-fehmida-mirza-en}
+## Tahun-tahun Partai Rakyat dan lima pemilihan
+Ia bergabung dengan Partai Rakyat Pakistan pada tahun 1997 dan terpilih sebagai anggota Majelis Nasional untuk NA-173 (Badin-2) dalam pemilihan tahun itu. {cite:wikipedia-fehmida-mirza-en}
 
-She was re-elected from NA-225 (Badin-II) in 2002 with 71,537 votes against the PML-Q's Khan Mohammad Halipota, and again in 2008 from NA-225 (Badin-cum-Tando Muhammad Khan-II) with 88,983 votes against Bibi Yasmeen Shah. {cite:wikipedia-fehmida-mirza-en}
+Ia terpilih kembali untuk NA-225 (Badin-2) pada tahun 2002 dengan 71.537 suara melawan Khan Muhammad Halibuta dari Muslim League (Q), dan kembali pada tahun 2008 untuk NA-225 (Badin-2 bersama Tando Mohammad Khan-2) dengan 88.983 suara di atas Bibi Yasmin Shah. {cite:wikipedia-fehmida-mirza-en}
 
-## Speaker of the National Assembly
-On 19 March 2008 she was elected Speaker of the National Assembly — the article's lead numbers her the 16th Speaker and its narrative section the 18th, a discrepancy inside the article that this record notes without resting on either number — receiving 249 votes to Muhammad Israr Tareen's 70, and becoming the first woman to hold the position. {cite:wikipedia-fehmida-mirza-en}
+## Kepresidenan Majelis Nasional
+Pada 19 Maret 2008, ia terpilih sebagai presiden Majelis Nasional — presiden keenam belas diberi nomor di awal artikel dan presiden kedelapan belas disebutkan dalam bagian narasi, perbedaan dalam artikel itu sendiri dikonfirmasi oleh catatan ini tanpa mengandalkan angka tersebut — ia menerima 249 suara dibandingkan 70 untuk Mohamed Israr Tarin, menjadi wanita pertama yang memegang posisi tersebut. {cite:wikipedia-fehmida-mirza-en}
 
-She held the speakership until 3 June 2013, and was meanwhile re-elected to the Assembly in 2013 from Badin with 110,738 votes. {cite:wikipedia-fehmida-mirza-en}
+Ia tetap menjabat sebagai presiden hingga 3 Juni 2013, dan terpilih kembali sebagai anggota majelis pada tahun 2013 oleh Badin dengan 110.738 suara. {cite:wikipedia-fehmida-mirza-en}
 
-## Departure from the PPP and the ministry
-In May 2018 she resigned from the PPP, stating that its government had caused deteriorating conditions in Sindh and had ignored the people of Badin, and in June 2018 she joined the Grand Democratic Alliance; in the same month the State Bank of Pakistan declared both her and her husband, Zulfiqar Mirza, loan defaulters, as the article records. {cite:wikipedia-fehmida-mirza-en}
+## Kepergian Partai Rakyat dan Kementerian
+Pada Mei 2018, ia mengundurkan diri dari Partai Rakyat, dengan alasan pemerintahannya menyebabkan kemunduran di Sindh dan mengabaikan rakyat Badin. Pada Juni 2018, ia bergabung dengan Aliansi Demokrasi Besar; pada bulan yang sama, Bank Negara Pakistan mengumumkan bahwa ia dan suaminya Zulfiqar Mirza mengalami ketertinggalan pinjaman, seperti yang disebutkan dalam artikel tersebut. {cite:wikipedia-fehmida-mirza-en}
 
-She was re-elected from NA-230 (Badin-II) as a GDA candidate in the 2018 general election, and on 20 August 2018 she was sworn in as Federal Minister for Inter Provincial Coordination in Prime Minister Imran Khan's cabinet, holding the portfolio until 10 April 2022. {cite:wikipedia-fehmida-mirza-en}
+Ia terpilih kembali sebagai NA-230 (BDIN-2) sebagai kandidat dari Grand Democratic Alliance dalam pemilihan tahun 2018, dan pada 20 Agustus 2018, ia dilantik sebagai Menteri Federal untuk Koordinasi Antarprovinsi dalam pemerintahan Perdana Menteri Imran Khan, dan menjabat hingga 10 April 2022. {cite:wikipedia-fehmida-mirza-en}
 
-## Belief and affiliation
-This section reports what the sources record of Mirza's belief, without a verdict from the museum.
+## Iman dan rasa memiliki
+Bagian ini menyajikan apa yang disebutkan sumber tentang Iman Mirza, tanpa penilaian dari museum.
 
-The English article records no religion for her. Wikidata's structured claims give her religion as Islam, and also as Shia Islam. {cite:wikipedia-fehmida-mirza-en} {cite:wikidata-fehmida-mirza}
+Artikel bahasa Inggris tidak menyebutkan agamanya. Klaim strukturalis Wikidata menyebutkan agamanya sebagai "Islam," dan juga "Islam Syiah." {cite:wikipedia-fehmida-mirza-en} {cite:wikidata-fehmida-mirza}
 
-The Urdu article describes her as belonging to "a Sindhi Shia Muslim political family" — a statement about her family's identity, not an attestation of her own school. {cite:wikipedia-fehmida-mirza-ur}
+Artikel dalam bahasa Urdu menggambarkan dia sebagai anggota "keluarga politik Muslim Syiah Sunni" — sebuah pernyataan tentang identitas keluarganya, bukan kesaksian tentang sektenya sendiri. {cite:wikipedia-fehmida-mirza-ur}
 
-Under the museum's rules, one structured-data claim plus a family's described identity do not make two independent attestations of a branch, and family background never counts; the faith segment therefore stays unknown, with the attestations stated exactly as above. {cite:wikidata-fehmida-mirza} {cite:wikipedia-fehmida-mirza-ur}
+Menurut aturan museum, satu klaim struktural yang dikombinasikan dengan deskripsi identitas keluarga tidak merupakan dua kesaksian terpisah pada suatu cabang, dan latar belakang keluarga tidak pernah dihitung; dengan demikian, klausul iman tetap "tidak diketahui," dengan kesaksian yang dibuktikan persis seperti yang disebutkan di atas. {cite:wikidata-fehmida-mirza} {cite:wikipedia-fehmida-mirza-ur}
 
 ## Personal life
-She is married to Zulfiqar Mirza, a Sindh politician, and has two sons and two daughters; the museum publishes no further family detail. {cite:wikipedia-fehmida-mirza-en}
+Ia menikah dengan Zulfiqar Mirza, politisi Sindhi, dan memiliki dua putra serta dua putri; museum ini tidak menerbitkan detail keluarga lainnya. {cite:wikipedia-fehmida-mirza-en}
 
-## References
-- English Wikipedia article "Fahmida Mirza" (revision 1381570096); Urdu Wikipedia article «فہمیدہ مرزا» (revision 7889697); Arabic Wikipedia article «فهميدة ميرزا» (revision 75290614); Wikidata item Q2371076.
-- Conflicts recorded, not resolved: the spelling of her first name (Fahmida in the English article, Fehmida in Urdu usage and the founder's queue — Fehmida is kept); the article's numbering of her speakership (16th in its lead, 18th in its narrative).
+## Referensi
+- Artikel Wikipedia bahasa Inggris "Fahmida Mirza" (revisi 1381570096); artikel Wikipedia Urdu "Fahmida Mirza" (ulasan 7889697); artikel Wikipedia Arab "Fahmida Mirza" (ulasan 75290614); elemen Wikidata Q2371076.
+- Sengketa yang belum terselesaikan yang tercatat: nama depannya dieja (Fahmida dalam artikel bahasa Inggris, Fehmida dalam penggunaan Urdu, dan daftar pendiri — Fehmida diadopsi); dan kepemimpinannya diberi nomor dalam artikel (yang keenam belas di awal dan kedelapan belas dalam narasi).
