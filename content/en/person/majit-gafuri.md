@@ -2,16 +2,17 @@
 id: person/majit-gafuri
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/majit-gafuri.md}
 ---
-## Summary
+## Ringkasan
 
-# Majit Gafuri
+# Magit Gavrey
 
-Majit Gafuri (Ğəbdilməjit Nurğəniy olı Ğafurov; 20 July 1880 – 28 October 1934) was a Bashkir and Tatar poet, writer and playwright, one of the leaders of the democratic trend in Tatar literature and one of the founders of national children's literature. He was born in the village of Zilim-Karanovo in Ufa Governorate, fifth child of a Tatar-speaking teacher (khalfa); the Russian article's genealogy of his family also names mullah ancestors.{cite:wikipedia-majit-gafuri-en}{cite:wikipedia-majit-gafuri-ru}
+Majit Gafuri (Ğəbdilməjit Nurğəniy olı Ğafurov; 20 Juli 1880 – 28 Oktober 1934) adalah seorang penyair dan dramawan Bashkir dan Tatar, salah satu pemimpin gerakan demokratis dalam sastra Tatar, serta salah satu pendiri sastra anak-anak nasional. Ia lahir di desa Zilem-Karanovo di Provinsi Ufa dan merupakan anak kelima dari seorang guru yang berbicara bahasa Tatar (Khalva); Catatan artikel Rusia menyebutkan leluhur keluarganya sebagai mullah.{cite:wikipedia-majit-gafuri-en}{cite:wikipedia-majit-gafuri-ru}
 
-Orphaned in 1893, he studied at a neighbouring village madrasa and from 1898 at the Räsüliä madrasa in Troitsk, working in his spare time in gold mines and teaching Kazakh children on the steppe; in 1905 he studied at the Möxämmädiä madrasa in Kazan and in 1906 at the Ğäliä madrasa in Ufa, where he stayed after finishing in 1908. His first poem appeared in 1902 and his first book, "The Siberian Railway, or the State of the Nation", in 1904 at Orenburg.{cite:wikipedia-majit-gafuri-en}{cite:wikipedia-majit-gafuri-ru}
+Setelah wafat pada tahun 1893, ia belajar di sebuah sekolah di desa tetangga, dan sejak 1898 di Sekolah Rasulya di Troitsk, di mana ia bekerja di tambang emas dan mengajar anak-anak Kazakhstan di stepa; pada tahun 1905, ia belajar di Sekolah Muhammadiya di Kazan, dan pada tahun 1906 di Sekolah Galia di Uva, tempat ia tetap tinggal setelah menyelesaikan studinya pada tahun 1908. Puisi pertamanya terbit pada tahun 1902, dan buku pertamanya, "Kereta Api Siberia, atau Keadaan Bangsa," terbit pada tahun 1904 di Orenburg.{cite:wikipedia-majit-gafuri-en}{cite:wikipedia-majit-gafuri-ru}
 
-After the death of Gabdulla Tukay in 1913, Gafuri took up the mantle of the leading democratic voice in Tatar literature. He wrote poetry and plays celebrating workers and the struggle against tsardom during the civil war, helped organise Bashkortostan's local newspapers, and published the semi-autobiographical "Black-Faced" (1927) and "In the Poet's Gold Mines" (1931), as well as fables for children from Kazakh folklore. He was named People's Poet of the Bashkir ASSR in 1923. He died at Ufa on 28 October 1934 and was buried there.{cite:wikipedia-majit-gafuri-en}{cite:wikipedia-majit-gafuri-ru}
+Setelah kematian Abdullah Tokai pada tahun 1913, Gavori mengambil peran sebagai suara demokratis utama dalam sastra Tatar. Ia menulis puisi dan drama yang merayakan para pekerja dan perjuangan melawan Tsar selama perang saudara, membantu mengorganisir surat kabar lokal di Bashkortostan, serta menerbitkan buku semi-autobiografi "The Black-Faced One" (1927) dan "In the Poet's Gold Mines" (1931), serta dongeng anak-anak dari cerita rakyat Kazakh. Ia diangkat sebagai Penyair Rakyat Republik Soviet Otonom Bashkir pada tahun 1923. Ia meninggal di Ufa pada 28 Oktober 1934, dan dimakamkan di sana.{cite:wikipedia-majit-gafuri-en}{cite:wikipedia-majit-gafuri-ru}
 
-The articles dual-date his birth, 8 July 1880 by the Julian calendar, carried here as 20 July 1880. None of the sources names a religion or school for him: neither article has a religion field, Wikidata carries no religion value, the mullahs in his family tree are family background, his teacher's description as a Muslim enlightener concerns another man, and his madrasa years are formation — so his faith is recorded as unknown.
+Artikel-artikel tersebut menandatangani tanggal kelahirannya pada 8 Juli 1880, menurut kalender Julian, dan diterbitkan di sini pada 20 Juli 1880. Tidak ada sumber yang menyebutkan agama atau sekolahnya: tidak ada artikel yang memuat bidang keagamaan, Wikidata tidak memiliki nilai keagamaan, para mullah dalam silsilah keluarganya berasal dari latar belakang keluarga, gurunya digambarkan sebagai guru tercerahkan milik orang lain, dan tahun-tahun pelatihan keagamaan — sehingga imannya tercatat sebagai tidak diketahui.

@@ -2,20 +2,21 @@
 id: person/khaled-hosseini
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/khaled-hosseini.md}
 ---
 
 ## Summary
 
-Khaled Hosseini (born 1965) is an Afghan-American novelist, UNHCR goodwill ambassador and former physician whose debut novel The Kite Runner (2003) was a critical and commercial success, followed by A Thousand Splendid Suns (2007) and And the Mountains Echoed (2013) {cite:wikipedia-khaled-hosseini-en} {cite:wikipedia-khaled-hosseini-ar}.
+Khalid Hosseini (lahir 1965) adalah seorang novelis Afghan-Amerika, utusan goodwill untuk Komisaris Tinggi PBB untuk Pengungsi, dan mantan dokter. Novel pertamanya, "Kite Runner" (2003), meraih kesuksesan kritis dan komersial, diikuti oleh "A Thousand Bright Suns" (2007) dan "The Mountains Echoed" (2013). {cite:wikipedia-khaled-hosseini-en} {cite:wikipedia-khaled-hosseini-ar}.
 
-## Life
+## Kehidupannya
 
-Hosseini was born on 4 March 1965 in Kabul, the eldest of five children of a diplomat father and a Persian-language teacher mother, and spent a privileged childhood in the Wazir Akbar Khan neighbourhood {cite:wikipedia-khaled-hosseini-en} {cite:wikipedia-khaled-hosseini-ar}. The family moved to Tehran in 1970 and to Paris in 1976, and in 1980, after the Soviet invasion, sought asylum in the United States, settling in San Jose, California {cite:wikipedia-khaled-hosseini-en}. He studied biology at Santa Clara University and medicine at the University of California, San Diego, and practised internal medicine for more than a decade {cite:wikipedia-khaled-hosseini-en}.
+Hosseini lahir pada 4 Maret 1965 di Kabul, anak sulung dari lima bersaudara dari ayah diplomatis dan ibu yang merupakan guru bahasa Persia, dan menghabiskan masa kecil yang makmur di lingkungan Wazir Akbar Khan {cite:wikipedia-khaled-hosseini-en} {cite:wikipedia-khaled-hosseini-ar}. Keluarga tersebut pindah ke Teheran pada tahun 1970, kemudian ke Paris pada tahun 1976, dan pada tahun 1980, setelah invasi Soviet, mereka mencari perlindungan di Amerika Serikat dan menetap di San Jose, California {cite:wikipedia-khaled-hosseini-en}. Ia belajar biologi di Santa Clara University dan kedokteran di University of California, San Diego, serta berpraktik di bidang penyakit dalam selama lebih dari satu dekade {cite:wikipedia-khaled-hosseini-en}.
 
-## Work
+## Karya-karyanya
 
-The Kite Runner spent 101 weeks on The New York Times Best Seller list, and his three novels have all been set at least partly in Afghanistan with Afghan protagonists, spreading awareness of Afghanistan's people and culture {cite:wikipedia-khaled-hosseini-en} {cite:wikipedia-khaled-hosseini-ar}. He is a Goodwill Envoy for the UNHCR and established the Khaled Hosseini Foundation to support Afghan refugees returning home {cite:wikipedia-khaled-hosseini-en}. His short work Sea Prayer (2018) was inspired by the drowned Syrian child Alan Kurdi, with proceeds to the UNHCR and his foundation {cite:wikipedia-khaled-hosseini-en}. Hosseini has described himself in his own words as a secular Muslim, a self-description that names no school, so his faith is recorded as unknown with that statement preserved in the data note {cite:wikipedia-khaled-hosseini-en} {cite:wikipedia-khaled-hosseini-ar} {cite:wikidata-khaled-hosseini}.
+"Kite Runner" tetap berada di daftar bestseller New York Times selama 101 minggu, dan ketiga novelnya setidaknya sebagian berlatar di Afghanistan dan tentang pahlawan Afghanistan, meningkatkan kesadaran di kalangan masyarakat dan budaya Afghanistan {cite:wikipedia-khaled-hosseini-en} {cite:wikipedia-khaled-hosseini-ar}. Ia adalah utusan itikad baik untuk UNHCR dan mendirikan Khalid Hosseini Foundation untuk mendukung pengungsi Afghanistan yang kembali {cite:wikipedia-khaled-hosseini-en}. Karya singkatnya "Prayer of the Sea" (2018) terinspirasi dari tenggelamnya anak Suriah Alan Kurdi, dengan hasil penjualan diberikan kepada UNHCR dan yayasannya {cite:wikipedia-khaled-hosseini-en}. Hosseini menggambarkan dirinya dengan kata-katanya sendiri sebagai Muslim sekuler, sebuah deskripsi yang tidak menyebut sekte (sekte), sehingga catatan agamanya tidak diketahui, meskipun deskripsi ini disimpan dalam catatan kaki {cite:wikipedia-khaled-hosseini-en} {cite:wikipedia-khaled-hosseini-ar} {cite:wikidata-khaled-hosseini}.
 
 ## Sources
 

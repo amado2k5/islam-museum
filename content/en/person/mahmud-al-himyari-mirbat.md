@@ -2,11 +2,12 @@
 id: person/mahmud-al-himyari-mirbat
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/mahmud-al-himyari-mirbat.md}
 ---
 
 ## Overview
-Mahmud ibn Muhammad al-Himyari, lord of Mirbat, Zafar and the Hadhramaut coast. Ibn al-Athir says that he began with a ship he hired out at sea to merchants, then became vizier to the lord of Mirbat, and that he had generosity, courage and good conduct. {cite:kamil-ibn-al-athir p.297}
+Mahmoud bin Muhammad al-Himyari, penguasa Mirbat, Zafar, dan pesisir Hadramawt. Ibn al-Athir mengatakan ia memulai dengan kapal yang ia sewa di laut untuk para pedagang, kemudian menjadi menteri Mirbat, dan ia dikenal karena kemurahan hati, keberanian, dan perilakunya pada masa itu. {cite:kamil-ibn-al-athir p.297}
 
-## His rule
-When the lord of Mirbat died, he took the city, and the people obeyed him for love of him. In 619 AH he laid waste Mirbat and Zafar, and built a new city on the coast near Mirbat, at a great sweet spring that he channelled to it. He put a wall and a ditch around it, and called it al-Ahmadiyya. He loved poetry and gave generously to poets. {cite:kamil-ibn-al-athir p.297}
+## Kebijaksanaan
+Ketika Sayyid Mirbat meninggal, ia mengambil alih kota dan membuat rakyat menaati dengan cintanya. Pada tahun 619 H, ia menghancurkan Mirbat dan Zafar, serta membangun kota baru di pantai dekat Mirbat, dekat mata air manis yang mengalir ke dalamnya. Ia membangun tembok dan parit di sekelilingnya, yang dinamai Ahmadiya. Ia mencintai puisi dan dengan murah hati memberi kepada para penyair. {cite:kamil-ibn-al-athir p.297}

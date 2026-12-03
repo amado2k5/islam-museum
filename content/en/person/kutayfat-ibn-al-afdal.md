@@ -1,14 +1,15 @@
 ---
 id: person/kutayfat-ibn-al-afdal
 lang: en
-source_lang: en
-translators: ["Claude Code (claude-haiku-5-5)"]
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/kutayfat-ibn-al-afdal.md}
 ---
 
 ## Summary
-Kutayfat ibn al-Afdal was the son of the vizier al-Afdal. He seized power in Egypt after the death of the caliph al-Amir in 1130, declared the Fatimid dynasty deposed, and was killed in 1131.
+Kitifat ibn al-Afdal adalah seorang wazir Fatimiyah, putra al-Afdal ibn Badr al-Jamali. Ia merebut kekuasaan di Mesir setelah kematian penguasa pada tahun 524 H (1130 M), menyatakan berakhirnya kekhalifahan Fatimiyah, dan kemudian dibunuh pada tahun 526 H (1131 M).
 
 ## Encyclopaedia of Islam account
-The Encyclopaedia of Islam (2nd ed.), signed S. M. Stern, says that after the death of the caliph al-Amir on 12 Dhu 'l-Qa'da 524 (17 October 1130), two favourites of the late caliph, Hazarmard and Barghash, made al-Amir's cousin 'Abd al-Majid temporary regent. Four days later the army raised Kutayfat, who took the title al-Afdal, to the vizierate. He declared the Fatimid dynasty deposed and placed the empire under the Expected Imam of the Twelver Shi'a. 'Abd al-Majid was removed and imprisoned, and Kutayfat ruled as a dictator. Coins of 525 bear the name of "al-Imam Muhammad Abu 'l-Qasim al-Muntazir", and coins of 526 give the vizier the title of representative and lieutenant. Kutayfat did not outlaw Isma'ilism, and the college of qadis he appointed included an Isma'ili, a Hanafi, a Shafi'i and an Imami. {cite:encyclopaedia-of-islam-2 vol. 1 p. 237}
+Ensiklopedia Islam (edisi kedua, ditandatangani oleh S. M. Stern) menyebutkan bahwa setelah kematian komandan pada 12 Dhu al-Qi'dah 524 H (17 Oktober 1130 M), ia mengangkat al-Muqarrab Hazarmard dan Barghash, sepupu komandan Abd al-Majid, sebagai wali sementara. Empat hari kemudian, para tentara mengangkat Katifat sebagai wazir, dan ia diberi gelar yang lebih baik. Ia menyatakan berakhirnya kekhalifahan Fatimiyah dan menempatkan negara di bawah pemerintahan Imam al-Muntazar pada Ishariyya Dua Belas, menggulingkan Abd al-Majid dan memenjarakan, serta memerintah Katifat sebagai penguasa despotik. Koin tahun 525 bertuliskan nama 'Imam Muhammad Abu al-Qasim al-Muntazar li-Amr Allah,' dan tahun 526 menjadikan wazir sebagai wakil dan khalifah. Ia tidak melarang Katifat Ismaili dan memasukkan Dewan Hakim yang diangkat oleh hakim Ismaili, Hanafi, Shafi'i, dan Ima. {cite:encyclopaedia-of-islam-2 vol. 1 p. 237}
 
-Kutayfat was killed while riding outside the city, and 'Abd al-Majid was brought out of prison on 16 Muharram 526 (8 December 1131). He was proclaimed caliph under the title al-Hafiz li-Din Allah. The event was commemorated every year until the end of the Fatimid dynasty. {cite:encyclopaedia-of-islam-2 vol. 1 p. 237}
+Katifat dibunuh saat menunggang kuda di luar Madinah, dan Abd al-Majid dibebaskan dari penjara pada 16 Muharram 526 H (8 Desember 1131 M), dan disumpah setia kepada kekhalifahan dengan gelar Hafiz li-Din Allah. Perayaan peristiwa ini berlangsung setiap tahun hingga berakhirnya negara Fatimiyah. {cite:encyclopaedia-of-islam-2 vol. 1 p. 237}

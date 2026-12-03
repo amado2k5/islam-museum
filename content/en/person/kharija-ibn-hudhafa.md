@@ -2,23 +2,25 @@
 id: person/kharija-ibn-hudhafa
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
-provenance: { generated_by: "Claude Code subagent (prose-gaps person) from rented-server draft", model: claude-sonnet-5-5, run: prose-gaps-vast-5, source: "Ibn al-Athir, Usd al-Ghaba (extracted text)" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/kharija-ibn-hudhafa.md}
 ---
+## Ringkasan
+Kharijah ibn Hudhafah. Umar menulis kepada Amr ibn al-As meminta agar ia diberi kehormatan untuk memberi atas keberaniannya. {cite:futuh-buldan-maarif-1407}
 
-## Overview
-Kharija ibn Hudhafa. Umar wrote to Amr ibn al-As that he should assign him a share in the honour of the stipend, for his courage. {cite:futuh-buldan-maarif-1407}
+Dia mungkin Kharija bin Hudhafa al-Adawi, tetapi data tidak menentukan hal itu. Sumber tambahan diperlukan.
 
-He may be Kharija ibn Hudhafa al-Adawi, but the data do not settle this. It needs an additional source.
+## Menurut Ibn al-Athir: Sahabat Kharijah ibn Hudhafah
+Ibn al-Athir menyebutkan dalam 'Asad al-Ghabah' sebuah biografi Kharijah ibn Hudhafah ibn Ghanim ibn Amir ibn Abdullah ibn Ubayj ibn 'Uwaij ibn 'Adi ibn Ka'b ibn Lu'ayy, al-Qurashi al-'Adawi, yang ibunya adalah Fatimah bint Amr ibn Bajrah al-'Adawiyah. {cite:usd-ghaba vol. 1 p. 560} Dia mengatakan bahwa dia adalah salah satu ksatria Quraisy, dan dikatakan nilainya lebih dari seribu penunggang kuda. {cite:usd-ghaba vol. 1 p. 560}
 
-## In Ibn al-Athir: the Companion Kharija ibn Hudhafa
-In Usd al-Ghaba, Ibn al-Athir gives an entry for Kharija ibn Hudhafa ibn Ghanim ibn Amir ibn Abd Allah ibn Ubayd ibn Uwayj ibn Adi ibn Ka'b ibn Lu'ayy, of Quraysh and the Banu Adi; his mother was Fatima bint Amr ibn Bajra of the Banu Adi. {cite:usd-ghaba vol. 1 p. 560} He says he was one of the horsemen of Quraysh, and that it is said he was worth a thousand riders. {cite:usd-ghaba vol. 1 p. 560}
+Disebutkan bahwa Amr ibn al-As menulis kepada Umar ibn al-Khattab meminta tiga ribu penunggang kuda, yang memberinya Kharijah ibn Hudhafah, al-Zubayr ibn al-Awwam, dan al-Miqdad ibn al-Aswad. {cite:usd-ghaba vol. 1 p. 560} Ia menyaksikan penaklukan Mesir. Dikatakan ia adalah hakim untuk Amr ibn al-As, dan juga dikatakan menjadi petugas polisi untuknya di Mesir. Ia tetap berada di Mesir sampai salah satu dari tiga Kharijit yang ditunjuk untuk membunuh Ali, Muawiyah, dan Amr membunuhnya. Al-Khariji ingin membunuh Amr, tetapi ia dibunuh oleh Kharijah, mengira dirinya adalah Amr. {cite:usd-ghaba vol. 1 p. 560}
 
-He reports that Amr ibn al-As wrote to Umar ibn al-Khattab asking for three thousand riders in reinforcement, and Umar reinforced him with Kharija ibn Hudhafa, al-Zubayr ibn al-Awwam and al-Miqdad ibn al-Aswad. {cite:usd-ghaba vol. 1 p. 560} Kharija took part in the conquest of Egypt; it is said that he was a judge for Amr ibn al-As, and it is also said that he commanded his police there. He stayed in Egypt until one of the three Kharijites who had volunteered to kill Ali, Mu'awiya and Amr killed him: the Kharijite meant to kill Amr and killed Kharija, thinking him Amr. {cite:usd-ghaba vol. 1 p. 560}
+Dilaporkan bahwa ketika pembunuh dibawa ke Amr ibn al-As, ia bertanya: Dan siapa yang kau bunuh? Dikatakan: Kharija. Amr berkata: "Aku menginginkan 'Amr dan Allah berarti Kharija." Juga dikatakan: Sebaliknya, Amr berkata demikian kepada Khariji. {cite:usd-ghaba vol. 1 p. 560}
 
-When the killer was taken and brought in to Amr and asked whom he had killed, he was told 'Kharija', and Amr is reported to have said 'You wanted Amr and God wanted Kharija'; it is also said that Amr said this to the Kharijite. {cite:usd-ghaba vol. 1 p. 560}
+## Perbedaan pendapat ini berkaitan dengan garis keturunannya dan haditsnya
+Ibn al-Athir menyebutkan bahwa Kharijah yang dibunuh al-Khariji di Mesir adalah Kharijah ibn Hudhafah, saudara Abdullah ibn Hudhafah dari Banu Sahm, sebuah klan Amr ibn al-As, dan ia menghakiminya sebagai 'tidak ada apa-apanya,' serta mengatakan bahwa makam Kharijah ibn Hudhafah diketahui oleh rakyatnya di Mesir. {cite:usd-ghaba vol. 1 p. 560-561} Disebutkan bahwa Al-Bukhari dalam sejarahnya mengklasifikasikannya sebagai 'Adawiyyah' dan menceritakan hadits Witr, dan Ibn Abi Asim dalam bukunya 'Al-Ahad wa al-Mathani' menganggapnya sebagai 'Sahmi' dan juga menceritakan hadits Witr. {cite:usd-ghaba vol. 1 p. 561}
 
-## The dispute over his clan and his hadith
-Ibn al-Athir mentions a view that the Kharija killed by the Kharijite in Egypt was Kharija ibn Hudhafa, brother of Abd Allah ibn Hudhafa of the Banu Sahm, the clan of Amr ibn al-As, and judges that it is 'nothing'; he adds that Kharija ibn Hudhafa's grave is known in Egypt to its people. {cite:usd-ghaba vol. 1 p. 560-561} He says al-Bukhari in his history made him of the Banu Adi and reported for him the hadith of the witr prayer, while Ibn Abi Asim in al-Ahad wa-l-Mathani made him of the Banu Sahm and also reported the witr hadith for him. {cite:usd-ghaba vol. 1 p. 561}
+Cerita ini diceritakan dari Ibrahim ibn Muhammad ibn Mihran al-Faqih dan lainnya dengan rantai transmisi mereka kepada Abu Isa Muhammad ibn Isa, dari Qutaybah, dari al-Layth, dari Yazid ibn Abi Habib, dari Abdullah ibn Rashid al-Zofi, dari Abdullah ibn Abi Murrah al-Zufi, dari Kharijah ibn Hudhafah, yang berkata: Nabi keluar kepada kami dan berkata: Allah telah menyediakan doa yang lebih baik untukmu daripada unta merah, yang merupakan doa yang jarang. Allah mendapatkannya untukmu di antara shalat Isha hingga fajar menyingsing. {cite:usd-ghaba vol. 1 p. 561}
 
-He gives the hadith through Ibrahim ibn Muhammad ibn Mihran the jurist and others, by their chains, to Abu Isa Muhammad ibn Isa, through Qutayba, al-Layth, Yazid ibn Abi Habib, Abd Allah ibn Rashid al-Zawfi and Abd Allah ibn Abi Murra al-Zawfi, from Kharija ibn Hudhafa, who said that the Prophet came out to them and said that God had reinforced them with a prayer better for them than red camels, the witr, which God set for them between the night prayer and the rising of dawn. {cite:usd-ghaba vol. 1 p. 561}
+## In the Encyclopedia of Islamic Content
+Kartu tersebut menyatakan bahwa ia berasal dari Banu Ka'b ibn Lu'ayy, salah satu pria pemberani dan dihitung sebagai seribu penunggang kuda. Umar ibn al-Khattab memberikannya kepada Amr ibn al-As, yang menyaksikan penaklukan Mesir dan memimpin polisinya {cite:islamenc 108/10291}.

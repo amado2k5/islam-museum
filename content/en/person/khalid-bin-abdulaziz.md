@@ -2,30 +2,31 @@
 id: person/khalid-bin-abdulaziz
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/khalid-bin-abdulaziz.md}
 ---
 
 # Khalid bin Abdulaziz Al Saud
 
-Khalid bin Abdulaziz Al Saud was the fourth King of Saudi Arabia, reigning from 25 March 1975 until his death on 13 June 1982. A son of King Abdulaziz, he had been crown prince since 1965. {cite:wikipedia-khalid-bin-abdulaziz-en} {cite:wikipedia-khalid-bin-abdulaziz-ar}
+Khalid bin Abdulaziz Al Saud adalah raja keempat Kerajaan Arab Saudi, memerintah dari 25 Maret 1975 hingga wafatnya pada 13 Juni 1982. Ia adalah putra Raja Abdulaziz dan menjadi putra mahkota sejak 1965. {cite:wikipedia-khalid-bin-abdulaziz-en} {cite:wikipedia-khalid-bin-abdulaziz-ar}
 
-## Early life and career
+## Kehidupan Awal dan Karier
 
-He was born at Qasr Al Hukm in Riyadh on 13 February 1913; the Arabic article pairs the date with 6 Rabi' al-Awwal 1331 AH, while Wikidata carries conflicting values (13 February 1911 and the year 1912) that are not followed here. {cite:wikipedia-khalid-bin-abdulaziz-en} {cite:wikipedia-khalid-bin-abdulaziz-ar} {cite:wikidata-khalid-bin-abdulaziz} He attended the Mufirej school in Riyadh, acquiring basic literacy and arithmetic, and at fourteen was sent by his father as his representative to the desert tribes. {cite:wikipedia-khalid-bin-abdulaziz-en} He served briefly as viceroy of Hejaz in the 1930s, visited the United States with Faisal in 1943 as the two kingdoms established diplomatic relations, became deputy prime minister in 1962, and was named crown prince in 1965 after his full brother Muhammad removed himself from the line of succession. {cite:wikipedia-khalid-bin-abdulaziz-en}
+Ia lahir di Istana Al-Hukm di Riyadh pada 13 Februari 1913, 6 Rabi' al-Awwal 1331 H; sedangkan untuk Wikidata, terdapat dua nilai yang bertentangan (13 Februari 1911 dan 1912) yang tidak diikuti di sini. {cite:wikipedia-khalid-bin-abdulaziz-en} {cite:wikipedia-khalid-bin-abdulaziz-ar} {cite:wikidata-khalid-bin-abdulaziz} Ia tumbuh di bawah asuhan ayahnya, belajar membaca dan menulis, menghafal Al-Qur'an, dan menerima ilmu keberagamaan dari para ulama terkemuka. Ia berlatih dalam berkuda dan memanah, unggul di keduanya. {cite:wikipedia-khalid-bin-abdulaziz-ar} Ia sempat bertugas di wilayah Hejaz, mengunjungi Amerika Serikat bersama Faisal pada tahun 1943, menjadi Wakil Perdana Menteri pada tahun 1962, dan Putra Mahkota pada tahun 1965 setelah saudaranya Muhammad mundur dari garis suksesi. {cite:wikipedia-khalid-bin-abdulaziz-en}
 
-## Reign
+## Putusan
 
-Following the assassination of King Faisal on 25 March 1975, Khalid ascended the throne. {cite:wikipedia-khalid-bin-abdulaziz-en} His reign saw huge development in the country on the back of rising oil revenues, and in November 1979 armed civilians seized the Grand Mosque of Mecca; Saudi forces regained the mosque, and stricter religious policies followed. {cite:wikipedia-khalid-bin-abdulaziz-en} Contemporaries described him as warm, cheerful, attentive and devout, a king who listened carefully to his subjects at majlis. {cite:wikipedia-khalid-bin-abdulaziz-en}
+Setelah pembunuhan Raja Faisal pada 25 Maret 1975, Khalid naik tahta. {cite:wikipedia-khalid-bin-abdulaziz-en} Era beliau menyaksikan perkembangan besar di negara tersebut di tengah meningkatnya pendapatan minyak. Pada November 1979, warga sipil bersenjata merebut Masjid Agung di Mekah; pasukan Saudi merebut kembali masjid tersebut, diikuti dengan pengetatan kebijakan keagamaan. {cite:wikipedia-khalid-bin-abdulaziz-en} Rekan-rekannya menggambarkannya sebagai ramah, ceria, perhatian, dan religius, dengan seksama mendengarkan rakyatnya dalam konsili. {cite:wikipedia-khalid-bin-abdulaziz-en}
 
 ## Death
 
-Khalid died of a heart attack on 13 June 1982 in his summer palace in Taif — the English article's text and infobox place his death there, against Wikidata's Riyadh value — and was buried the same day at Al Oud cemetery in Riyadh after funeral prayers at the Grand Mosque in Mecca; his half-brother Fahd succeeded him. {cite:wikipedia-khalid-bin-abdulaziz-en} {cite:wikidata-khalid-bin-abdulaziz}
+Khalid meninggal karena serangan jantung pada 13 Juni 1982, di istana musim panasnya di Taif — begitulah artikel berbahasa Inggris dan infobox menempatkan kematiannya di sana, sesuai dengan nilai Riyadh di Wikidata — dan dimakamkan pada hari yang sama di Pemakaman Al-Oud di Riyadh setelah doa diadakan untuknya di Masjid Agung, yang digantikan oleh saudaranya Fahd. {cite:wikipedia-khalid-bin-abdulaziz-en} {cite:wikidata-khalid-bin-abdulaziz}
 
-## Note on the record
+## Catatan dalam catatan
 
-No article text names a religious school for Khalid. The Arabic article's infobox religion field reads "Muslim Sunni" — a single structured value in one article; the English article calls him devout, which is piety rather than affiliation; his religious upbringing and schooling are formation; and Wikidata's only religion value is Islam, with no branch. {cite:wikipedia-khalid-bin-abdulaziz-en} {cite:wikipedia-khalid-bin-abdulaziz-ar} {cite:wikidata-khalid-bin-abdulaziz} His faith is therefore recorded as unknown, with the Sunni reading preserved for the founder's attention.
+Teks artikel mana pun tidak menyebutkan sekolah agama untuk Khalid. Kolom agama dalam infobox artikel Arab berbunyi "Sunni Muslim" — satu nilai terstruktur dalam satu artikel; artikel bahasa Inggris menggambarkannya sebagai religius, bukan milik sendiri; asal agama dan pendidikannya adalah asal-usulnya; dan satu-satunya nilai agama di Wikidata adalah Islam tanpa cabang. {cite:wikipedia-khalid-bin-abdulaziz-en} {cite:wikipedia-khalid-bin-abdulaziz-ar} {cite:wikidata-khalid-bin-abdulaziz} Oleh karena itu, kredonya tercatat sebagai 'tidak diketahui,' dengan pembacaan Sunni yang diperhatikan dengan cermat oleh pendirinya.
 
-He succeeded Faisal on the throne, and both that succession and his sonship of King Abdulaziz are written in this record. {cite:wikipedia-khalid-bin-abdulaziz-en}
+Faisal menggantikannya di tahta, dan suksesi ini serta keturunannya dengan Raja Abdulaziz tercatat dalam catatan ini. {cite:wikipedia-khalid-bin-abdulaziz-en}
 
 ## Sources
 

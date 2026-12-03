@@ -1,11 +1,12 @@
 ---
 id: person/kudama-al-sijilli
 lang: en
-source_lang: en
-translators: []
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/kudama-al-sijilli.md}
 ---
 ## Overview
-Kudama al-Sijilli was an Arab poet of the first/seventh-eighth century, who died after 105/724. The unsigned Encyclopaedia of Islam (2nd ed.) entry says that although he composed several qasidas, his fame rests on his rajaz verses about bedouin subjects, such as camels, horses and ounces, and on his eulogies of the Umayyads 'Abd al-Malik and Hisham, of Malik b. Bishr, and of the governor al-Hajjaj. {cite:encyclopaedia-of-islam-2 vol. 1 p. 161}
+Qaddah al-Sujaili adalah seorang penyair Arab dari abad pertama, ketujuh, dan kedelapan, yang meninggal setelah tahun 105/724 H. Ensiklopedia Islam Tanpa Tanda Tangan (edisi kedua) menyatakan bahwa meskipun ia menulis beberapa puisi, ketenarannya didasarkan pada bait-bait puisinya tentang bangsa Badui seperti unta, kuda, dan ons, pujian terhadap Umayyah oleh Abd al-Malik dan Hisham oleh Malik ibn Bishr, serta tentang al-Hakim al-Hajjaj. {cite:encyclopaedia-of-islam-2 vol. 1 p. 161}
 
-## Reputation and rivalry
-The critics include him among the four best rajaz poets, with his fellow tribesman al-Aghlab and the two Tamimites of Basra, al-'Ajjaj and his son Ru'ba, and they rank him highest for description and praise his facility in improvisation. His rivalry with al-'Ajjaj, the Mudar against the Rabi'a, is famous, and the biographers describe a grotesque scene at al-Mirbad, in which the rivals' camels are put to flight. {cite:encyclopaedia-of-islam-2 vol. 1 p. 161}
+## Reputasi dan Persaingan
+Para kritikus memperhatikan salah satu dari empat penyair terbaik Rajaz, bersama rekan-rekannya dari suku Aghlab dan dua Tamimin di Basra, Al-Ajj dan putranya Raba', yang memberinya penilaian tertinggi dalam deskripsi dan memuji kemampuan improvisasinya. Persaingannya dengan Al-'Ajj, yang berhadapan dengan Raba', terkenal, dan otobiografi menggambarkan adegan aneh di Al-Marbad, di mana keindahan para pesaing terlepas. {cite:encyclopaedia-of-islam-2 vol. 1 p. 161}

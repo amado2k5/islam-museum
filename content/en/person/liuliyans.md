@@ -2,14 +2,15 @@
 id: person/liuliyans
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/liuliyans.md}
 ---
 
 ## Overview
-Ibn al-Nadim mentions Liuliyanus as a king who turned away from Christianity to the doctrine of the philosophers after Galen, and Themistius was his secretary, and he had his letter. {cite:fihrist-ibn-al-nadim p.355}
+Putra dari pendamping menyebut Julian sebagai raja yang berpaling dari Kekristenan ke doktrin filsuf setelah Galenus, dengan Themestheus sebagai sekretarisnya dan misinya sendiri. {cite:fihrist-ibn-al-nadim p.355}
 
-## Lilian in the account of al-Andalus
-In *Nafh al-Tib* of al-Maqqari there is a man of this name, said to have held to obedience to the Goths and their faith, and to have been king of the Berbers in the mountains of Ghumara. Al-Maqqari says that he incited Musa ibn Nusayr to invade al-Andalus because of what had happened between him and Roderic, and that he joined Tariq and uncovered for the Arabs the weakness of the Goths. {cite:nafh-tib-maqqari p.267-268}
+## Lilian dalam novel Al-Andalus
+Dalam *Nafih al-Tayyib* di al-Maqri, ada seorang pria dengan nama ini, yang dikatakan taat kepada Goth dan agama mereka, dan merupakan raja Berber di pegunungan Ghumara. Al-Maqri mengatakan ia menghasut Musa ibn Nusayr untuk menyerang al-Andalus karena apa yang terjadi antara dirinya dan Roderick, dan ia bergabung dengan Tariq dan mengungkapkan kepada orang Arab kelemahan bangsa Goth. {cite:nafh-tib-maqqari p.267-268}
 
-## Note
-The file brings together under one entry two persons of the same name: the king whom Ibn al-Nadim mentions, and the figure in the account of al-Andalus in al-Maqqari. Telling them apart needs an additional source.
+## Catatan
+Berkas ini mengumpulkan dua orang dengan nama yang sama dalam satu daftar: raja yang disebutkan oleh Ibn al-Nadim, dan orang dalam catatan Al-Andalus di Makari. Membedakan di antara mereka memerlukan sumber tambahan.

@@ -2,16 +2,17 @@
 id: person/mahmiyya-ibn-al-jaz
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/mahmiyya-ibn-al-jaz.md}
 ---
-## Summary
-A Companion of Zubayd, an ally of Banu Sahm; he emigrated to Abyssinia, came in the two ships, and the Prophet set him over the Muslims' fifth. {cite:ibn-hisham-saqqa 4/5}
+## Ringkasan
+Sahabat Zabid, sekutu Banu Sahm; ia bermigrasi ke Abyssinia, tiba dengan dua kapal, dan Nabi menempatkannya di kapal kelima untuk umat Muslim. {cite:ibn-hisham-saqqa 4/5}
 
 ## In the Abyssinian emigrants chapter
-Ibn Ishaq names him of Banu Sahm, describing him as "an ally of theirs from Banu Zubayd", and says the Prophet set him over the Muslims' fifth. {cite:ibn-hisham-saqqa 4/5} The editors' note remarks that his father's name is related with a doubled zay without hamza, and the correct form has the hamza, as al-Daraqutni fixed it (p. 5).
+Ibn Ishaq memanggilnya dari Banu Sahm, menggambarkannya sebagai "sekutu mereka dari Banu Zabid," dan mengatakan bahwa Nabi menempatkannya di kelima untuk umat Muslim. {cite:ibn-hisham-saqqa 4/5} Catatan editor menunjukkan bahwa nama ayahnya terkait dengan kata ganda 'Zi' tanpa Hamza, dan bentuk yang benar memuat Hamza, sebagaimana didefinisikan oleh Al-Daraqatni (hlm. 5).
 
 ## Tribe
-He belongs, per Ibn Ishaq, to [[group/banu-sahm|Banu Sahm]] {cite:ibn-hisham-saqqa 4/5}
+Menurut Ibn Ishaq, ia termasuk dalam [[group/banu-sahm|Banu Sahm]] {cite:ibn-hisham-saqqa 4/5}
 
 ## Source notes and markers of doubt
-- The reading of "al-Jaz'": related with doubled zay without hamza; the correct form has hamza per al-Daraqutni (editors' note p. 5).
+- Membaca "penalti": terkait dengan jamak ganda tanpa Hamza; bentuk yang benar adalah Hamza Ali al-Darqatni (catatan editor, hlm. 5).

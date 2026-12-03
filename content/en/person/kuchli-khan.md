@@ -2,14 +2,15 @@
 id: person/kuchli-khan
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/kuchli-khan.md}
 ---
 
 ## Overview
-King of a nation of Tatars who settled on the borders of China, between it and Turkestan. There was enmity and war between them and the Khitai. {cite:tarikh-ibn-khaldun-ibar p.1530}
+Ia memerintah sebuah bangsa Tatar yang menetap di perbatasan Tiongkok, antara Tiongkok dan Turkestan. Terjadi permusuhan dan perang antara mereka dan Khitaytes. {cite:tarikh-ibn-khaldun-ibar p.1530}
 
-## With the Khitai and the Khwarazm-shah
-He marched with his peoples against the Khitai to seize the opportunity against them, and sent to the Khwarazm-shah asking for victory over them. The Khwarazm-shah prepared, making each side think that he was on its side, and stayed apart from both. When they clashed, the Khitai were defeated and he turned with the Khwarazm-shah against them. {cite:tarikh-ibn-khaldun-ibar p.1530}
+## Bersama Khitai dan Khwarazm Shah
+Ia berbaris bersama rakyatnya melawan Khitai untuk memanfaatkan kesempatan melawan mereka, dan mengirim surat ke Khwarezmshah, menuntut kemenangan atas mereka. Khwarazmshah bersiap membuat setiap pihak berpikir mereka berpihak padanya, dan menjauh dari kedua pihak. Ketika mereka bentrokan, Khitai dikalahkan dan berbalik melawan mereka bersama Khwarazm Shah. {cite:tarikh-ibn-khaldun-ibar p.1530}
 
-## Afterwards
-He seized Kashgar, the lands of Turkestan and Sagun. Then a group of the Mughal rose against him, led by their king [[person/genghis-khan|Genghis Khan]], and he was occupied with fighting them. {cite:tarikh-ibn-khaldun-ibar p.1530}
+## Setelah itu
+Ia merebut Kashgar, wilayah Turkestan, dan Sagun. Kemudian sekelompok Mongol memberontak melawannya di bawah kepemimpinan raja mereka [[person/genghis-khan|Genghis Khan]], dan dia sibuk melawan mereka. {cite:tarikh-ibn-khaldun-ibar p.1530}

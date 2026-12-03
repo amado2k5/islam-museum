@@ -2,21 +2,15 @@
 id: person/malik-ambar
 lang: en
 source_lang: ar
-translators: ["Claude Code (OCR-harvest worker I), claude-opus-5-5"]
-status:
-  review: published
-provenance:
-  generated_by: "Claude Code (OCR-harvest worker I)"
-  model: claude-opus-5-5
-  run: ocr-harvest-2026-11-04
-  source: "source/zebrowski-deccani-painting-1983 scan pp. 35, 37, 38"
-  translator_of: content/ar/person/malik-ambar.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/malik-ambar.md}
 ---
-## Summary
-Mark Zebrowski calls Malik Ambar the most extraordinary nobleman of Ahmadnagar: a former African slave who as a child had been sold to an Arab merchant in Baghdad. When the Mughals took Ahmadnagar fort in 1600 but could not secure the whole state, he harassed their army with guerrilla tactics and won the support of the Marathas. {cite:zebrowski-deccani-painting-1983 p. 35}
+## Ringkasan
+Mark Zabrowski menggambarkan raja Anbar sebagai bangsawan Ahmadnagar yang paling terkesan: seorang budak Afrika yang dijual saat kecil kepada seorang pedagang Arab di Baghdad. Ketika bangsa Mongol merebut benteng Ahmadnagar pada tahun 1600 M dan tidak dapat menguasai seluruh negara, ia mulai mengganggu tentara Mongol dengan perang gerilya dan mendapatkan dukungan para wanita mereka. {cite:zebrowski-deccani-painting-1983 p. 35}
 
-## Political career
-He set up a Nizam Shahi ruler, Murtaza II (1600–10), made himself prime minister, married the young king to his daughter, and reconquered most of the kingdom; by 1620 he had retaken the capital, besieged Burhanpur, the Mughal base in the northern Deccan, and penetrated deep into Malwa. The author records that he had his first royal protégé poisoned in 1610 and replaced by a minor prince, Burhan III. He died suddenly in 1626, a year before [[person/jahangir-mughal|Jahangir]], when poised to expel the Mughals from the Deccan. Contemporary histories call him a generous patron of the arts; he founded and embellished Kirki, which became the Mughal capital Aurangabad. {cite:zebrowski-deccani-painting-1983 p. 35}
+## Biografi Politiknya
+Raja Anbar mengangkat penguasa kerajaan, Murtada II (1600–1610 M), mengangkat dirinya sebagai perdana menteri, menikahkan raja muda itu dengan putrinya, dan merebut kembali sebagian besar kerajaan. Pada tahun 1620 M, ia telah merebut kembali ibu kota, mengepung Burhanpur, basis Mongol di utara Deccan, dan menembus ke Malwah. Penulis menyebutkan bahwa ia menunjuk pelindung pertamanya pada tahun 1610 M dan mengangkat seorang pangeran muda menggantikannya, Burhan III. Ia meninggal secara mendadak pada tahun 1626 M, sebelum [[person/jahangir-mughal|Jahangir]] Dalam setahun, ia hampir mengusir Mughal dari Deccan. Laporan kontemporer mengatakan ia adalah pelindung seni yang dermawan, mendirikan dan menghias kota Karaki, yang kemudian menjadi ibu kota Mughal di Aurangabad. {cite:zebrowski-deccani-painting-1983 p. 35}
 
-## His portraits
-The author takes Malik Ambar to be the likeliest patron of the nine paintings given to [[concept/ahmadnagar-painting|Ahmadnagar]] between 1600 and 1626, eight of them of Africans. Which portraits show him is disputed: Coomaraswamy and Stchoukine took the short, stout African to be Malik Ambar and the tall one with an aquiline nose his son Fath Khan; Khandalavala disagreed. Zebrowski holds that the short African is Malik Ambar, since two Mughal portraits by [[person/hashim-painter|Hashim]] follow this type and one, in the Victoria and Albert Museum, bears an inscription, probably in Jahangir's hand, naming him. {cite:zebrowski-deccani-painting-1983 p. 35} {cite:zebrowski-deccani-painting-1983 p. 37} {cite:zebrowski-deccani-painting-1983 p. 38}
+## Gambar
+Penulis menyarankan bahwa Raja Anbar adalah pelindung dari sembilan lukisan yang dikaitkan dengan [[concept/ahmadnagar-painting|Ahmadnagar]] Pada tahun 1600–1626 M, delapan di antaranya adalah orang Afrika. Ada perbedaan pendapat tentang gambar mana yang mewakili dirinya: Coomaraswamy dan Stchokin percaya bahwa orang Afrika yang pendek dan gemuk itu adalah raja Anbar, dan yang tinggi dengan hidung paling tajam adalah putranya Fath Khan, dan Khandelavala menentang mereka. Zabrowski percaya bahwa yang pendek itu adalah raja Amber, karena dua gambar Mongol [[person/hashim-painter|Hashim]] Mereka menelusuri gaya ini, salah satunya ada di Museum Victoria dan Albert dengan sebuah prasasti, kemungkinan dalam aksara Jahangir, yang menyebutnya sebagai raja. {cite:zebrowski-deccani-painting-1983 p. 35} {cite:zebrowski-deccani-painting-1983 p. 37} {cite:zebrowski-deccani-painting-1983 p. 38}
