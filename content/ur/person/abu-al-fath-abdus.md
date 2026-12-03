@@ -2,7 +2,8 @@
 id: person/abu-al-fath-abdus
 lang: ur
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/abu-al-fath-abdus.md}
 ---
 ## خلاصہ
-ابو الفتح عبدوس بن عبید اللہ بن محمد بن عبدوس — ہمذان کا رئیس اور محدث؛ ابو بکر بن لال نے اجازت دی، محمد بن احمد بن حمدویہ الطوسی اور حسین بن فتحویہ سے سنا؛ جمادی الثانی 490 میں پچانوے برس کی عمر میں فوت ہوا، اور ابو زرعہ کے بعد روایت کی۔ {cite:shadharat-dhahab p. 395}
+ابو الفتح عبد الابن عبید اللہ ابن محمد بن عبدس، ہماذان کے سردار اور حدیثی عالم؛ ابو بکر بن لال نے ان کی اجازت دی، اور انہوں نے محمد بن احمد بن حمدوہ الطوسی اور الحسین بن فتحویہ سے سنا؛ وہ جمعہ الآخرہ میں سال چار سو پچانوے سال میں وفات پا گئے، اور ابو الظرہ نے ان سے روایت کی۔ {cite:shadharat-dhahab p. 395} {cite:shadharat-dhahab vol. 5 p. 396}

@@ -2,16 +2,16 @@
 id: person/abu-bakr-al-sibi
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/abu-bakr-al-sibi.md}
 ---
+## جائزہ
+ابو بکر احمد ابن محمد بن علی ابن الحسین ابن یحییٰ السیبی، ایک فقہاء تھے۔ وہ 296 ہجری میں ابن حبیرہ کے محل میں پیدا ہوئے اور رجب 372 ہجری کے آغاز میں وفات پا گئے، جیسا کہ الشیرازی کے مطابق ہے۔ {cite:tabaqat-fuqaha-abbas-1981 p.61}
 
-## خلاصہ
-ابو بکر احمد بن محمد بن علی بن الحسین بن یحییٰ السیبی فقیہ تھے۔ شیرازی کے مطابق وہ سنہ 296ھ میں قصرِ ابنِ ہبیرہ میں پیدا ہوئے، اور سنہ 372ھ کے رجب کے آغاز میں فوت ہوئے {cite:tabaqat-fuqaha-abbas-1981 p.61}.
+## ان کی زندگی
+وہ بغداد میں داخل ہوئے جب قرمتی نے 314 ہجری میں ابن ہبیرہ کے محل کو جلا دیا۔ انہوں نے تعلیم حاصل کی [[person/abu-ishaq-ibrahim-al-marwazi|ابو اسحاق المروازی]] اس کے بعد وہ اپنے محل واپس آئے اور وہاں شافعی مکتب کو پھیلایا۔ {cite:tabaqat-fuqaha-abbas-1981 p.61}
 
-## ان کی سیرت
-وہ بغداد آئے، اس کے بعد کہ قرامطہ نے سنہ 314ھ میں قصرِ ابنِ ہبیرہ کو جلا دیا تھا۔ انہوں نے [[person/abu-ishaq-ibrahim-al-marwazi|ابو اسحاق المروزی]] سے پڑھا، پھر اپنے محل میں لوٹے اور وہاں مذہبِ شافعی پھیلایا {cite:tabaqat-fuqaha-abbas-1981 p.61}.
+## فیصد
+مدیر کے نوٹ میں بتایا گیا ہے کہ ان کی نسل بعض ذرائع میں "الحسن" اور "السنی" کے طور پر ملتی ہے۔ "الصبی" کی نسل السیب سے ہے جو قصر ابن حبیرہ کے محلوں میں واقع ہے۔ {cite:tabaqat-fuqaha-abbas-1981 p.61}
 
-## نسبت
-محقق کا حاشیہ متنبہ کرتا ہے کہ بعض مآخذ میں ان کا نسب «الحسن» اور «السنی» بھی آیا ہے۔ نسبت «السیبی» «السیب» کی طرف ہے، جو قصرِ ابنِ ہبیرہ کے علاقوں میں ہے {cite:tabaqat-fuqaha-abbas-1981 p.61}.
-
-ان کی وفات کی تاریخ کے لیے دوسرے ماخذ کی ضرورت ہے۔
+ان کی وفات کی تاریخ کے لیے مزید ذرائع درکار ہیں۔

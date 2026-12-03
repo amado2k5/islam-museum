@@ -2,17 +2,18 @@
 id: person/abu-hudhayfa-ibn-utba
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/abu-hudhayfa-ibn-utba.md}
 ---
 
 ## خلاصہ
-[[person/abu-hudhayfa-ibn-utba|ابو حذیفہ بن عتبہ]] بن ربیعہ بن عبد شمس القرشی العبشمی {cite:ibn-hajar-isaba p.1649}. معاویہ نے کہا: ان کا نام مہشم تھا، اور کہا گیا ہے کہ ہشیم، اور کہا گیا ہے کہ ہاشم، اور کہا گیا ہے کہ قیس {cite:ibn-hajar-isaba p.1649}.
+[[person/abu-hudhayfa-ibn-utba|ابو حذیفہ ابن عتبہ]] ابن ربیعہ بن عبدالشمس القرشی الابشامی {cite:ibn-hajar-isaba p. 1649}. معاویہ نے کہا کہ اس کا نام مشام ہے؛ یہ بھی کہا جاتا ہے کہ ہشایم، ہاشم یا قیس {cite:ibn-hajar-isaba p. 1649}.
 
-## پہل اسلام میں
-وہ «اسلام کی طرف سبقت کرنے والوں میں سے تھے، انہوں نے دونوں ہجرتیں کیں، اور دونوں قبلوں کی طرف نماز پڑھی» {cite:ibn-hajar-isaba p.1649}. ابن اسحاق نے کہا: وہ تینتالیس افراد کے بعد اسلام لائے {cite:ibn-hajar-isaba p.1649}.
+## ابتدائی اسلام
+وہ "اسلام قبول کرنے والوں میں سے ایک تھے، دونوں ہجرتوں میں ہجرت کرتے اور دونوں قبلاء میں نماز پڑھتے رہے۔" {cite:ibn-hajar-isaba p. 1649}. ابن اسحاق نے کہا کہ وہ تینتالیس سال بعد مسلمان ہوئے {cite:ibn-hajar-isaba p. 1649}.
 
-## بدر اور سالم
-ان کا ذکر صحیحین میں سالم کے قصے میں زہری کے طریق سے عروہ کی عائشہ سے روایت کے ذریعے ثابت ہے، اور وہ [[event/battle-of-badr|بدر]] میں شریک تھے {cite:ibn-hajar-isaba p.1649}. ابن حجر اپنے غلام [[person/salim-mawla-abi-hudhayfa|سالم]] کے ترجمے کی طرف اشارہ کرتے ہیں جنہیں انہوں نے متبنّیٰ بنایا تھا {cite:ibn-hajar-isaba p.1649}.
+## بدر اور سلیم
+یہ دو جلدوں میں سلیم کی کہانی میں، عروہ سے عائشہ کی الزهری کی زنجیر پر اور گواہوں کے درمیان قائم کیا گیا [[event/battle-of-badr|بدر]] {cite:ibn-hajar-isaba p. 1649}. ابن حجر اپنے مؤکل کی سوانح حیات کا حوالہ دیتے ہیں [[person/salim-mawla-abi-hudhayfa|آواز]]، جسے انہوں نے اپنایا {cite:ibn-hajar-isaba p. 1649}.
 
-## صفت اور شہادت
-کہا گیا ہے کہ وہ لمبے قد والے اور خوبصورت چہرے والے تھے، اور وہ [[place/al-yamama|یمامہ]] کے دن ساٹھ سے چھ سال کم عمر میں شہید ہوئے {cite:ibn-hajar-isaba p.1649}.
+## تفصیل اور شہادت
+کہتے ہیں وہ لمبا اور خوبصورت تھا؛ ایک دن شہید ہوا [[place/al-yamama|الیمامہ]] چھپن سال کی عمر میں {cite:ibn-hajar-isaba p. 1649}.
