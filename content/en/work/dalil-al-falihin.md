@@ -2,18 +2,19 @@
 id: work/dalil-al-falihin
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/dalil-al-falihin.md}
 ---
-## Summary
-*Dalil al-falihin li-turuq riyad al-salihin* is a commentary on al-Nawawi's *Riyad al-salihin* by Muhammad ibn Allan al-Siddiqi al-Shafi'i al-Ash'ari al-Makki (d. 1057 AH) ([[person/muhammad-ibn-allan-al-siddiqi|his biography]]). It follows the chapters of the Riyad and sets out the routes of its hadiths and their meanings. {cite:dalil-al-falihin-dar-al-marifa-vol1-2004 p. 1}
+## Ringkasan
+"Panduan Yang Berhasil dalam Jalan-jalan Riyadh al-Salihin" oleh Muhammad ibn Allan al-Siddiqi al-Shafi'i al-Ash'ari al-Makki (wafat 1057 H) ([[person/muhammad-ibn-allan-al-siddiqi|Terjemahannya]]). [eos]A commentary on 'Riyadh al-Salihin' by al-Nawawi, tracing its chapters and explaining the chains and meanings of its hadiths. {cite:dalil-al-falihin-dar-al-marifa-vol1-2004 p. 1}
 
-## Volume one
-The volume printed by Dar al-Ma'rifa (4th edition, 1425 AH / 2004 CE) follows the Riyad from its opening. Its chapter headings include sincerity (scan page 49), repentance (page 90), jihad (page 157), patience (page 158), truthfulness (page 207), watchfulness (page 218) and piety (page 250). {cite:dalil-al-falihin-dar-al-marifa-vol1-2004 p. 49}, {cite:dalil-al-falihin-dar-al-marifa-vol1-2004 p. 90}, {cite:dalil-al-falihin-dar-al-marifa-vol1-2004 p. 157}, {cite:dalil-al-falihin-dar-al-marifa-vol1-2004 p. 250}
+## Bagian Satu
+Indeks survei menunjukkan bahwa bagian pertama, dalam edisi keempat Dar al-Ma'arifa (1425 H / 2004 M), menelusuri bab-bab Riyadh sejak awal, termasuk bab tentang kesungguhan pada halaman 49, bab tentang pertobatan di halaman 90, Kitab Jihad pada halaman 157, bab tentang kesabaran pada halaman 158, bab tentang kebenaran pada halaman 207, bab tentang kewaspadaan pada halaman 218, dan bab tentang kesalehan pada halaman 250. {cite:dalil-al-falihin-dar-al-marifa-vol1-2004 p. 49}، {cite:dalil-al-falihin-dar-al-marifa-vol1-2004 p. 90}، {cite:dalil-al-falihin-dar-al-marifa-vol1-2004 p. 157}، {cite:dalil-al-falihin-dar-al-marifa-vol1-2004 p. 250}
 
-The title page names Khalil Ma'mun Shiha as the editor, who has numbered and referenced the verses and hadiths. {cite:dalil-al-falihin-dar-al-marifa-vol1-2004 p. 1}
+Bagian pertama disunting oleh Sheikh Khalil Ma'moun Shiha, yang merupakan pencerita bernomor dan narator ayat-ayat serta hadits sesuai dengan halaman judul. {cite:dalil-al-falihin-dar-al-marifa-vol1-2004 p. 1}
 
-## Volume eight
-The volume printed by Dar al-Kitab al-Arabi (Beirut) moves through later chapters of the Riyad. Its headings include steadfastness, guarding the tongue, prohibiting harm, plucking grey hairs, the disliked riding of an animal fed on filth (al-jallala), the chapter of remembrance (adhkar), and, at scan page 400, the chapter on forbidden matters: forbidding contempt for a Muslim, showing malicious glee at a Muslim, and mistreating a servant or animal. {cite:dalil-al-falihin-dar-al-kitab-vol8 p. 7}, {cite:dalil-al-falihin-dar-al-kitab-vol8 p. 67}, {cite:dalil-al-falihin-dar-al-kitab-vol8 p. 138}, {cite:dalil-al-falihin-dar-al-kitab-vol8 p. 169}, {cite:dalil-al-falihin-dar-al-kitab-vol8 p. 245}, {cite:dalil-al-falihin-dar-al-kitab-vol8 p. 400}
+## Bagian Delapan
+Indeks volume kedelapan edisi Dar Al-Kitab Al-Arabi menampilkan bab-bab dari buku Al-Riyadh tentang kejujuran, menjaga lidah, melarang menyakiti orang, mencabut rambut uban, tidak suka menunggang keagungan, lalu buku peringatan, dan volume ini diakhiri dengan buku tentang hal-hal terlarang di halaman 400, termasuk bab tentang larangan membenci seorang Muslim, bab yang melarang membanggakan diri pada seorang Muslim, dan bab yang melarang menyiksa budak dan binatang. {cite:dalil-al-falihin-dar-al-kitab-vol8 p. 7}، {cite:dalil-al-falihin-dar-al-kitab-vol8 p. 67}، {cite:dalil-al-falihin-dar-al-kitab-vol8 p. 138}، {cite:dalil-al-falihin-dar-al-kitab-vol8 p. 169}، {cite:dalil-al-falihin-dar-al-kitab-vol8 p. 245}، {cite:dalil-al-falihin-dar-al-kitab-vol8 p. 400}
 
-## A note on the source
-Two volumes are read here. A third file in the drive folder has a garbled text layer and has not been OCR'd, so it is not used. Page numbers are scan pages. {cite:dalil-al-falihin-dar-al-marifa-vol1-2004 p. 1}
+## Catatan tentang sumber
+Edisi yang digunakan di sini adalah dua bagian dari buku, dan bagian ketiga (file 4_20260415_20260415) tidak dibaca karena lapisan teks rusak dan belum dikenali. Nomor halaman adalah nomor halaman yang dipindai. {cite:dalil-al-falihin-dar-al-marifa-vol1-2004 p. 1}

@@ -2,30 +2,25 @@
 id: work/al-quran-muhawala-li-fahm-asri
 lang: en
 source_lang: ar
-translators: ["Claude Code (OCR-harvest worker G), translation from the Arabic"]
-status:
-  review: published
-provenance:
-  generated_by: "Claude Code (OCR-harvest worker G)"
-  model: claude-opus-5-5
-  run: ocr-harvest-2026-11-04
-  source: "source/mm-quran-muhawala-digital pp. 1-4"
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/al-quran-muhawala-li-fahm-asri.md}
 ---
-## Summary
-Al-Qur'an: Muhawala li-Fahm 'Asri ("The Qur'an: an attempt at a contemporary understanding") is a book by [[person/mostafa-mahmoud|Mostafa Mahmoud]] in which he reads the Qur'an in what he calls a "contemporary" way. {cite:mm-quran-muhawala-digital p. 1} The edition read here opens with a preface announcing "the new edition" of the book in the Kitab Mayu series, followed by the chapter "The architecture of the Qur'an". {cite:mm-quran-muhawala-digital p. 3} {cite:mm-quran-muhawala-digital p. 4}
+## Ringkasan
+Buku "Al-Qur'an: Upaya Pemahaman Modern" [[person/mostafa-mahmoud|Mostafa Mahmoud]] Ia membacakan Al-Qur'an dengan cara yang ia sebut 'Asriyah' (Asriya). {cite:mm-quran-muhawala-digital p. 1} Edisi cetak di sini dibuka dengan pengantar yang mengumumkan "edisi baru" buku dalam seri "May Book", diikuti oleh bab "Arsitektur Al-Quran." {cite:mm-quran-muhawala-digital p. 3} {cite:mm-quran-muhawala-digital p. 4}
 
-## The preface: the Qur'an and the sciences of the age (the author's view)
+## Pendahuluan: Al-Qur'an dan Ilmu Pengetahuan Zaman (Pendapat Penulis)
 :::perspectives
-- **Mostafa Mahmoud's view (opinion).** He holds that the Qur'an "still challenges minds" as if revealed to speak of today's sciences of astronomy, physics, geology and medicine, and gives examples he regards as Qur'anic anticipations: Joseph's dream in [[passage/quran-12-4|Yusuf 4]], which he links to the number of planets observed around the sun; the singling out of the fingertips in [[passage/quran-75-4|al-Qiyama 4]], which he links to fingerprints; mountains as pegs in [[passage/quran-78-7|al-Naba' 7]], which he links to mountain roots and the balance of the earth's rotation; and the sending down of iron in [[passage/quran-57-25|al-Hadid 25]], which he links to exploding stars. {cite:mm-quran-muhawala-digital p. 1} {cite:mm-quran-muhawala-digital p. 2} He links the covenant of witness in [[passage/quran-7-172|al-A'raf 172]] to President Clinton's announcement of the decoding of the human genome, and holds that the witnessing "in this new sense is wider and more comprehensive than what is in the old books of exegesis". {cite:mm-quran-muhawala-digital p. 2} {cite:mm-quran-muhawala-digital p. 3}
-- **The dispute over scientific exegesis:** these matters belong to [[concept/al-ijaz-al-ilmi|the "scientific miracle" question]], on which scholars and exegetes differ; the arguments of supporters and opponents are not yet documented with a defined source in this entry.
+- **Opini Mustafa Mahmoud (Opini).** Ia percaya bahwa Al-Qur'an 'masih menantang pikiran,' seolah-olah diwahyukan untuk membahas ilmu pengetahuan masa kini dalam astronomi, alam, geologi, dan kedokteran, serta memberikan contoh yang ia anggap sebagai preseden Al-Qur'an: visi Yusuf dalam [[passage/quran-12-4|Yusuf 4]] yang ia kaitkan dengan jumlah planet yang diamati di sekitar matahari, dan mengalokasikan bulan dengan menyamakan [[passage/quran-75-4|Kebangkitan 4]] yang menghubungkannya dengan jejak kaki, dan gunung-gunung menjadi taruhan di [[passage/quran-78-7|Berita 7]] yang menghubungkannya dengan akar gunung dan keseimbangan rotasi Bumi, serta pelepasan besi ke dalam [[passage/quran-57-25|Setrika 25]] yang mengaitkannya dengan ledakan bintang-bintang yang mengamuk. {cite:mm-quran-muhawala-digital p. 1} {cite:mm-quran-muhawala-digital p. 2} Dan kesaksian tersebut terkait dengan [[passage/quran-7-172|Al-A'raf 172]] dengan pengumuman Presiden AS Clinton yang menguraikan genom manusia, dan ia percaya bahwa menyatakan "konsep baru ini lebih luas dan komprehensif daripada yang ditemukan dalam buku-buku interpretatif lama." {cite:mm-quran-muhawala-digital p. 2} {cite:mm-quran-muhawala-digital p. 3}
+- **Perbedaan dalam Interpretasi Ilmiah:** Isu-isu ini termasuk dalam kategori [[concept/al-ijaz-al-ilmi|Keajaiban Ilmiah]] Tentang mana para sarjana dan komentator berbeda pendapat; dan pernyataan pendukung serta penentang belum didokumentasikan dengan sumber pasti dalam entri ini.
 :::
 
-## "The architecture of the Qur'an": the first meeting
-The author relates that his first meeting with the Qur'an was at the age of four in the Qur'an school of Shaykh Mahmud, repeating after him the opening of Surat al-Duha without understanding a letter; that he received the Qur'anic words "with a completely blank mind" because his family forced neither religion nor study on him; and that the phrases would come back to him of their own accord "as if a living, independent creature". {cite:mm-quran-muhawala-digital p. 4}
+## "Arsitektur Al-Qur'an": Pertemuan Pertama
+Penulis menceritakan bahwa pertemuan pertamanya dengan Al-Qur'an adalah pada kelas empat dalam buku Sheikh Mahmoud, di mana ia akan mengucapkan awal Surah Ad-Dua tanpa memahami satu huruf pun, dan bahwa ia menerima frasa Al-Qur'an "dengan pikiran yang benar-benar murni" karena keluarganya tidak memaksanya untuk menjadi religius atau belajar, dan frasa-frasa itu kembali kepadanya "seolah-olah mereka adalah makhluk hidup dan mandiri." {cite:mm-quran-muhawala-digital p. 4}
 
-## For young visitors
-In this book Mostafa Mahmoud tells of his love for the Qur'an since childhood, and tries to link its verses with what modern science has found; this is his view, which some scholars share and others reject.
+## Untuk pengunjung muda
+Dalam buku ini, Mustafa Mahmoud menceritakan kecintaannya pada Al-Qur'an sejak kecil, berusaha menghubungkan ayat-ayatnya dengan apa yang telah ditemukan oleh ilmu pengetahuan modern, sebuah pendapat yang disetujui oleh beberapa ulama dan yang lain tidak setuju.
 
-## Notes for researchers
-- The text is digital with no publication data; page numbers are pages of the file.
-- No Qur'anic text was taken from the file; verses are referred to by the numbers the author gives.
+## Catatan untuk Peneliti
+- Teksnya digital tanpa data publikasi, dan nomor halaman adalah halaman file.
+- Tidak ada yang diambil dari teks ayat; referensi pada ayat-ayat beserta nomornya yang disebutkan oleh penulis tidak disertakan.

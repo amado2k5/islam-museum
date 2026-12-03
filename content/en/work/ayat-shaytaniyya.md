@@ -2,10 +2,11 @@
 id: work/ayat-shaytaniyya
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/ayat-shaytaniyya.md}
 ---
-## Overview
-The novel by Salman Rushdie (1988): two Indian migrants who after a plane crash turn into an angel and a devil in London, with chapters that imitate the early days of Islam in a style of magical realism. {cite:wikidata}
+## Ringkasan
+Novel Salman Rushdie (1988); dua imigran India berubah setelah kecelakaan pesawat menjadi malaikat dan iblis di London, dengan bab-bab yang meniru awal mula Islam dalam gaya realisme magis. {cite:wikidata}
 
-## Legacy
-The most famous controversial novel of the twentieth century; the Iranian fatwa of 1989 made it a global freedom-of-expression case, while its artistic record is broader than its noise. {cite:wikidata}
+## Dampak
+Novel kontroversial paling terkenal di abad kedua puluh; dekrit kematian Iran pada tahun 1989 menjadikannya isu global tentang kebebasan berekspresi, dan catatan artistiknya lebih luas daripada sekadar kebisingannya. {cite:wikidata}

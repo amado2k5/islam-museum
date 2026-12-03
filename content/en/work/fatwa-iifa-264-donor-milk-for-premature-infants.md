@@ -2,21 +2,22 @@
 id: work/fatwa-iifa-264-donor-milk-for-premature-infants
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/fatwa-iifa-264-donor-milk-for-premature-infants.md}
 ---
 
-## Summary
+## Ringkasan
 
-A collective resolution of the International Islamic Fiqh Academy on feeding premature infants with donated breast milk, weighing the infant's need against the rules of milk kinship. {cite:iifa resolution 264}
+Keputusan kolektif oleh International Islamic Fiqh Academy mengenai menyusui bayi prematur dengan susu donor, menyeimbangkan kebutuhan anak dengan menjaga persediaan mahram. {cite:iifa resolution 264}
 
-## The subject
+## Pokok Keputusan
 
-The Academy's council considered the research and deliberations on feeding premature infants with milk from known or unknown donors. {cite:iifa resolution 264}
+Dewan mempertimbangkan penelitian dan pembahasan tentang bayi prematur yang menyusui dari produk susu donor yang diketahui atau tidak diketahui. {cite:iifa resolution 264}
 
-## What the Academy resolved
+## Apa yang diputuskan oleh Dewan
 
-The Academy reaffirmed its resolution 6 (6/2) on milk banks, and defined suckling as a woman's milk reaching the stomach of a child in its first two years, whether from the breast or poured into the mouth or nose. {cite:iifa resolution 264} It defined a premature infant as one born before the thirty-seventh week of pregnancy, and resolved that feeding a child is a duty on its family that is stronger still for a premature child because of its need, so the lawful means of feeding it must be attended to. {cite:iifa resolution 264} It allowed donors to stipulate that no information about them be published, a condition that must be honoured; required companies making medicines from donor milk for premature infants to let the infants' families know who the donors are, to preserve the rules of kinship; called on the authorities to regulate milk donation; and recommended that health authorities encourage wet-nursing initiatives. {cite:iifa resolution 264}
+Majelis mengonfirmasi keputusan No. 6 (6/2) mengenai bank susu, yang mendefinisikan menyusui sebagai kedatangan ASI wanita ke dalam rahim anak pada dua tahun pertama dengan mengisap dari payudara atau menuangkannya ke mulut atau hidung. {cite:iifa resolution 264} Bayi prematur didefinisikan sebagai seseorang yang lahir sebelum mencapai tiga puluh tujuh minggu kehamilan, dan diputuskan bahwa menyusui adalah kewajiban bagi keluarga serta hak bayi prematur dikonfirmasi sesuai kebutuhan mereka, sehingga perlu merawat cara menyusui yang sah. {cite:iifa resolution 264} Undang-undang ini memungkinkan donor untuk meminta agar informasi tentang mereka tidak dipublikasikan tetapi hal ini harus dipenuhi, dan mewajibkan perusahaan yang memproduksi obat dari donor susu untuk bayi prematur agar keluarga mereka mengenal donor guna menjaga kerahasiaan. Ia menyerukan kepada otoritas terkait untuk memberlakukan peraturan regulasi donor dan merekomendasikan agar otoritas kesehatan mendorong inisiatif menyusui. {cite:iifa resolution 264}
 
 ## About this record
 
-The International Islamic Fiqh Academy, an organ of the Organisation of Islamic Cooperation, adopted this as resolution 264 at its 26th session in Doha (6–10 Dhu al-Qa'da 1446, 4–8 May 2025), and published it on iifa-aifi.org. {cite:iifa resolution 264} The museum records this text as a historical document attributed to the body or scholar that issued it; it issues no ruling of its own.
+Akademi Fiqh Islam Internasional, yang berafiliasi dengan Organisasi Kerjasama Islam, mengeluarkan resolusi No. 264 ini dalam sesi ke-26 di Doha (6–10 Dhu al-Qi'dah 1446 H, sesuai dengan 4–8 Mei 2025), dan mempublikasikannya di situs webnya iifa-aifi.org. {cite:iifa resolution 264} Museum mencatat teks ini sebagai dokumen sejarah yang dikaitkan dengan penulisnya dan tidak mengeluarkan fatwa.

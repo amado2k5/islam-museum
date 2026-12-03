@@ -2,10 +2,11 @@
 id: work/alif-al-khafi
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/alif-al-khafi.md}
 ---
-## Overview
-The novel by G. Willow Wilson (2012): Alif, an Arab hacker, protects his clients from the surveillance of the digital state until an obscure manuscript reaches him, carrying words that defy the zeros and ones. {cite:wikidata}
+## Ringkasan
+Novel oleh G. Willow Wilson (2012); Alif dari Bajak Laut Arab melindungi kliennya dari sensor negara digital sampai ia menemukan sebuah manuskrip misterius yang berisi kata-kata yang menentang angka nol dan satu. {cite:wikidata}
 
-## Legacy
-It blended science fiction with Arab magic in a novel that won awards, written by an American Muslim who knows Arabic from within. {cite:wikidata}
+## Dampak
+Dia memadukan fiksi ilmiah dengan sihir Arab dalam novel pemenang penghargaan yang ditulis oleh seorang wanita Muslim Amerika yang menguasai bahasa Arab secara mendalam. {cite:wikidata}

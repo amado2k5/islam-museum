@@ -2,10 +2,11 @@
 id: work/al-kitab-al-awsat
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/al-kitab-al-awsat.md}
 ---
-## Overview
-"Al-Kitab al-Awsat" (The Middle Book), a book by al-Mas'udi ([[person/al-masudi|al-Mas'udi]]), which sits between "Akhbar al-Zaman" and "Muruj al-Dhahab". {cite:muruj-al-dhahab p. 430, 500}
+## Ringkasan
+"Buku Tengah" adalah sebuah buku karya Al-Mas'udi ([[person/al-masudi|Al-Masoudi]]), yang berada di antara 'Akhbar al-Zaman' dan 'Muruj al-Dhahab'. {cite:muruj-al-dhahab p. 430, 500}
 
-## Al-Mas'udi's references to it
-He refers to it for the beginning of the genealogy from Abraham to Nizar ibn Ma'add, and for the reports of soothsayers, such as the account of al-Samaw'al ibn Adiya and the treasurer of a soothsayer, among others. {cite:muruj-al-dhahab p. 430, 500}
+## Rujukan Al-Masoudi kepadanya
+Ia menyebutnya pada awal garis keturunan dari Ibrahim hingga Nizar ibn Ma'ad, dan dalam catatan para peramal, seperti catatan Samwa'il ibn 'Adiya, Khazen al-Kahin, dan lainnya. {cite:muruj-al-dhahab p. 430, 500}

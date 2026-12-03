@@ -1,20 +1,20 @@
 ---
 id: work/al-rahbiyya
 lang: en
-source_lang: tr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-en-2026-12-01, source: content/tr/work/al-rahbiyya.md}
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/al-rahbiyya.md}
 ---
 
-## Abstract
-Al-Rahbiyyah fi 'Ilm al-Fara'id: Abu Bakr al-Rahbi composed works consisting of approximately two hundred and fifteen verses in simple mode; these are the most famous heritage texts containing numerous commentaries {cite:al-mutun-al-ilmiyya-azhar} {cite:al-aalam}.
+## Ringkasan
+Al-Rahbiyyah dalam Ilmu Firaun: Abu Bakr Al-Rahbi menyusun karya-karya yang terdiri dari sekitar dua ratus lima belas bait dengan gaya sederhana; ini adalah teks warisan paling terkenal yang memuat banyak penjelasan {cite:al-mutun-al-ilmiyya-azhar} {cite:al-aalam}.
 
-## Author
-Author: Al-Rahbi Shafi'i is a Shafi'i school from the Levant people.
+## Penulis
+Penulis: Al-Rahbi Al-Shafi'i adalah aliran Shafi'i dari masyarakat Levant.
 
-## Explanations and Lesson
-It includes the tafsirs of Al-Karafi, Al-Shanqeeti, and Ibn Hajar. No — it includes later Shafi'i tafhids and is the main source of the inheritance lesson {cite:al-mutun-al-ilmiyya-azhar}.
+## Penjelasan dan Pelajaran
+Dokumen ini mencakup tafsir al-Karafi, al-Shanqiti, dan Ibn Hajar. Tidak — mencakup tafhid Shafi'i yang lebih baru, yang merupakan sumber utama untuk studi warisan {cite:al-mutun-al-ilmiyya-azhar}.
 
 ## For young visitors
-Al-Rahbiyya is a poem that preserves the rulings of inheritance in the style of the Shafi'i school.
+Al-Rahbiyyah adalah puisi yang mempertahankan aturan warisan dalam gaya mazhab Syafi'i.
 
