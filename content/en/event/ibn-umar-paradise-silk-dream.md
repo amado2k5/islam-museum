@@ -2,14 +2,15 @@
 id: event/ibn-umar-paradise-silk-dream
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 High), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/ibn-umar-paradise-silk-dream.md}
 ---
 
 ## The story
-Abdullah ibn Umar saw in a dream as though a piece of silk brocade was in his hand; wherever he wished in Paradise it flew to him. He told it to Hafsa, who told the Prophet, who said "Abdullah is a righteous man; would that he prayed at night" {cite:sahih-muslim} [[passage/muslim-2479|Muslim 2479]].
+Abdullah ibn Umar melihat dalam mimpi sepotong brokat sutra di tangannya; ke mana pun dia inginkan di Surga, itu akan terbang kepadanya. Dia memberitahu Hafsa, yang berkata kepada Nabi, berkata: "Abdullah adalah orang yang benar; aku berharap dia berdoa di malam hari." {cite:sahih-muslim} [[passage/muslim-2479|Muslim 2479]].
 
-## Its meaning
-In this hadith the good dream is glad tidings, and the Prophet interpreted it as a sign of Ibn Umar's goodness, advising him to keep up the night prayer {cite:sahih-muslim}. It is among the texts of the good dream in the Sahih {cite:sahih-muslim}.
+## Makna
+Dalam hadits ini, mimpi bahagia adalah kabar bahagia, dan Nabi menafsirkannya sebagai tanda kebaikan Ibn Umar serta menyarankan agar ia melanjutkan shalat malam {cite:sahih-muslim}. Ini adalah salah satu teks mimpi indah dalam Sahih {cite:sahih-muslim}.
 
 ## Notes
-This episode is among the clearest models of the good dream in the Sahih; this browser shows it in the dreams section with the rest of the dream texts {cite:sahih-muslim}.
+Episode ini adalah salah satu contoh paling jelas dari mimpi yang benar di Authentic; browser ini menampilkannya di bagian mimpi bersama dengan teks mimpi lainnya. {cite:sahih-muslim}.

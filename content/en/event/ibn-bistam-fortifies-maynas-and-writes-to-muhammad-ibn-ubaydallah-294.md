@@ -2,11 +2,12 @@
 id: event/ibn-bistam-fortifies-maynas-and-writes-to-muhammad-ibn-ubaydallah-294
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/ibn-bistam-fortifies-maynas-and-writes-to-muhammad-ibn-ubaydallah-294.md}
 ---
 
 ## Overview
-Ibn Bistam fortified Maynas and wrote to Muhammad ibn Ubaydallah that he was not with Banu al-Harith and Ya'am, and that he had fortified Maynas for al-Hadi, so that al-Hadi could fight Banu al-Harith there if they rose.
+Ibn Bastam memperkuat Minas dan menulis kepada Muhammad ibn Ubayd Allah bahwa ia tidak bersama Banu Al-Harith dan Al-Ya'am, dan bahwa ia adalah benteng Minas untuk al-Hadi, sehingga al-Hadi dapat bertempur melawan Banu al-Harith di sana jika mereka memberontak.
 
 ## Detail
-The book says Ibn Bistam fortified Maynas and wrote to Muhammad ibn Ubaydallah to report the gathering of Banu al-Harith and Ya'am, to say that he was not with them, and that he had fortified Maynas for al-Hadi. If the Banu al-Harith rose, al-Hadi would come to the fort and fight them there. The narrator adds that the letter was written so that no one could object to the fortifying of the fort. Ibn Bistam is the same man who had earlier asked for the release of Ali ibn al-Rabi'.
+Kitab tersebut menyebutkan bahwa Ibn Bastam memperkuat Minas dan menulis kepada Muhammad ibn Ubayd Allah untuk melaporkan pertemuan Banu al-Harith dan al-Ya'am, mengatakan bahwa ia tidak bersama mereka dan bahwa ia telah memperkuat Minas untuk al-Hadi. Jika Banu al-Harith memberontak, al-Hadi akan datang ke benteng dan berperang di sana. Narator menambahkan bahwa surat itu ditulis agar tidak ada yang keberatan untuk memperkuat benteng. Ibn Bastam adalah orang yang sama yang sebelumnya meminta pembebasan Ali ibn al-Rabi'.

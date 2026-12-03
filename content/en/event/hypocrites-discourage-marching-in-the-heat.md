@@ -2,19 +2,20 @@
 id: event/hypocrites-discourage-marching-in-the-heat
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/hypocrites-discourage-marching-in-the-heat.md}
 ---
-## Summary
-Some men of the "hypocrites", in Ibn Ishaq's account, said to one another: do not march out in the heat — out of scant appetite for jihad, doubt in the truth and agitation against the Prophet; he says two verses of Sura al-Tawba came down about them. {cite:ibn-hisham-saqqa 4/160}
+## Ringkasan
+Sekelompok 'munafik,' menurut Ibn Ishaq, berkata kepada yang lain: Jangan terdorong oleh panas; asketisme dalam jihad, keraguan akan kebenaran, dan gemetar terhadap Nabi. Ia mengatakan bahwa dua ayat dari Surah At-Tawbah telah diwahyukan tentang mereka. {cite:ibn-hisham-saqqa 4/160}
 
-## The account
-Men of the hypocrites said to one another: do not march out in the heat. This is Ibn Ishaq's own description of them and of their motives: scant appetite for jihad, doubt in the truth and agitation against the Prophet. {cite:ibn-hisham-saqqa 4/160}
+## The Novel
+Sekelompok munafik saling berkata: Jangan terdorong pergi dalam panas. Inilah deskripsi Ibn Ishaq tentang dirinya dan motivasi mereka: asketisme dalam jihad, keraguan akan kebenaran, dan gemetar melawan Nabi. {cite:ibn-hisham-saqqa 4/160}
 
-He says God sent down about them verses 81 and 82 of Sura al-Tawba. {cite:ibn-hisham-saqqa 4/160}
+Ia berkata bahwa Allah telah mewahyukan kepada mereka ayat 81 dan 82 Surah At-Tawbah. {cite:ibn-hisham-saqqa 4/160}
 
-## What was revealed in the event
-- [[passage/quran-9-81|Qur'an 9:81]]: revealed about those who said "do not march out in the heat", in Ibn Ishaq's account (p. 160).
-- [[passage/quran-9-82|Qur'an 9:82]]: revealed about those who said "do not march out in the heat", in Ibn Ishaq's account (p. 160).
+## Apa yang diposting dalam acara tersebut
+- [[passage/quran-9-81|Al-Qur'an 9:81]]: Terungkap tentang mereka yang berkata, 'Jangan menolak dalam panas,' menurut Ibn Ishaq (hlm.160).
+- [[passage/quran-9-82|Al-Qur'an 9:82]]: Terungkap tentang mereka yang berkata, 'Jangan menolak dalam panas,' menurut Ibn Ishaq (hlm.160).
 
 ## Markers of weakness and doubt
-- The word "hypocrites" and the description of motives are Ibn Ishaq's phrasing; the museum does not attribute it to itself.
+- Istilah "munafik" dan deskripsi motif berasal dari ungkapan Ibn Ishaq; museum tidak mengaitkannya dengan dirinya sendiri.

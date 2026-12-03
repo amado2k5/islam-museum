@@ -2,12 +2,13 @@
 id: event/genoese-capture-tripoli-757
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/genoese-capture-tripoli-757.md}
 ---
 ## Overview
-Ibn Khaldun, in "The Lessons" (al-Ibar), reports that Tripoli of the Maghrib was in the fifties of the eighth century AH a remote frontier town far from the capital, and that merchants from the southern lands used to visit it and learned of its weak points. {cite:tarikh-ibn-khaldun-ibar}
+Ibn Khaldun menyebutkan dalam bukunya "Al-Darous" (Al-Ibar) bahwa Tripoli di Maroko adalah kota perbatasan terpencil yang jauh dari ibu kota pada tahun 1950-an, dan para pedagang dari tanah selatan sering mengunjunginya dan mempelajari kelemahannya. {cite:tarikh-ibn-khaldun-ibar}
 
-## The attack
-Then their herald called out for war, with the men already armed, and the people were terrified. When they saw them on the walls, the people cared for nothing but saving themselves. Their leader Thabit ibn Umar escaped to al-Hilla and joined his brother in the far reaches of Ifriqiya. {cite:tarikh-ibn-khaldun-ibar}
+## Serangan
+Kemudian misionaris mereka menyerukan perang, dan para pria sudah bersenjata, dan rakyat ketakutan. Ketika mereka melihat mereka di tembok, rakyat hanya peduli untuk menyelamatkan diri sendiri. Pemimpin mereka, Thabit ibn Umar, melarikan diri ke Hilla dan bergabung dengan saudaranya di penjuru terjauh Afrika. {cite:tarikh-ibn-khaldun-ibar}
 
-The Christians held the town until the Muslims took it back. The date is approximate (around 757 AH) on the basis of Ibn Khaldun's account, and the conversion is derived. A second source is needed. {cite:tarikh-ibn-khaldun-ibar}
+Orang Kristen mempertahankan kota ini sampai kota tersebut direbut kembali oleh Muslim. Tanggalnya kira-kira (sekitar tahun 757 H) berdasarkan catatan Ibn Khaldun, dan konversi ke agama disimpulkan. Sumber kedua diperlukan. {cite:tarikh-ibn-khaldun-ibar}

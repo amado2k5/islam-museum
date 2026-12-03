@@ -2,13 +2,14 @@
 id: event/franks-damietta-647
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/franks-damietta-647.md}
 ---
 ## Overview
-The "Fragments of Gold" reports that the Franks besieged Damietta by land and sea in Rabi al-Awwal 647 AH, and took it without a blow or a thrust. {cite:shadharat-dhahab p.245-246}
+"Pecahan Emas" menyebutkan bahwa bangsa Frank mengepung Damietta melalui darat dan laut di Rabi' al-Awwal tahun 647 AH dan merebutnya tanpa pukulan atau dorongan. {cite:shadharat-dhahab p.245-246}
 
-## The sultan
-Sultan al-Salih Najm al-Din Ayyub was at al-Mansura. He grew angry at the people of Damietta, and hanged sixty of its notables. Then he died on the night of the middle of Sha'ban, and his death was concealed for days. He sent his client Aqtay to the fortress of Kayfa, and brought forward his son Turan Shah. {cite:shadharat-dhahab p.245-246}
+## Sultan
+Sultan al-Salih Najm al-Din Ayyub berada di Mansoura. Ia marah kepada rakyat Damietta dan mengeksekusi enam puluh tokoh terkemuka di sana. Ia kemudian meninggal pada malam pertengahan Sha'ban, dan kematiannya disembunyikan selama beberapa hari. Kliennya mengirim Aqtay ke benteng Kifa dan membawa putranya Turan Shah. {cite:shadharat-dhahab p.245-246}
 
-## The battle of al-Mansura
-The battle took place in Dhu al-Qa'da. The Franks charged until they reached the sultan's vestibule, and the commander of the army, Fakhr al-Din ibn al-Shaykh, fought until he was killed. The Muslims were routed, then came back at the Franks, and a great number of them were killed. {cite:shadharat-dhahab p.245-246}
+## Pertempuran Mansoura
+Pertempuran berlangsung di Dhu al-Qada. Ia menyerang bangsa Frank hingga mereka mencapai pintu masuk Sultan, dan bertarung melawan komandan tentara, Fakhr al-Din ibn al-Sheikh, hingga ia tewas. Umat Muslim dikalahkan, lalu kembali ke bangsa Franka, membunuh sejumlah besar dari mereka. {cite:shadharat-dhahab p.245-246}

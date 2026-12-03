@@ -2,16 +2,17 @@
 id: event/jalaluddin-takes-tiflis-623
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/jalaluddin-takes-tiflis-623.md}
 ---
 ## Overview
-On the eighth of Rabi al-Awwal 623 AH [[person/jalal-al-din-khwarazmshah|Jalal al-Din Khwarazmshah]] took the city of [[place/tiflis|Tiflis]] from the Georgians. {cite:kamil-ibn-al-athir p.460}
+Pada tanggal delapan Rabi' al-Awwal 623 AH [[person/jalal-al-din-khwarazmshah|Jalal al-Din Khwarazmshah]] Ia merebut kota tersebut [[place/tiflis|Tbilisi]] Dari orang Georgia. {cite:kamil-ibn-al-athir p.460}
 
 ## The battle
-Jalal al-Din marched on the Georgians, who had mustered the Alans, the Lakz and the Qipchaq. He set an ambush for them, and they turned in flight, and his army pursued them. {cite:kamil-ibn-al-athir p.460}
+Jalal al-Din bergerak menuju pasukan Georgia, yang telah mengumpulkan Alan, Lakz, dan Al-Qibshaq. Ia memasang penyergapan terhadap mereka, dan mereka bergegas pergi, dan pasukannya mengejar mereka. {cite:kamil-ibn-al-athir p.460}
 
-## Taking the city
-He went to Tiflis with three thousand horsemen and hid most of his army. The Georgians came out to him, hoping for his small number, and he withdrew until they entered the ambushes, and they fled to the city. The Muslims followed them and took the town by force. {cite:kamil-ibn-al-athir p.461}
+## Penaklukan kota
+Ia pergi ke Tbilisi dengan tiga ribu penunggang kuda dan menyembunyikan sebagian besar pasukannya. Orang Georgia keluar ke arahnya, berharap kalah jumlah, sehingga mereka mundur hingga mereka menyergapnya dan melarikan diri ke kota. Muslim mengejar mereka dan merebut kota dengan paksa. {cite:kamil-ibn-al-athir p.461}
 
-## What Ibn al-Athir adds
-He says it was one of the most fortified cities on the river Kur, and that the Georgians had taken it in 515 AH. {cite:kamil-ibn-al-athir p.462}
+## Apa yang ditambahkan Ibn al-Athir
+Ia mengatakan bahwa kota ini adalah salah satu kota paling kuat di Sungai Kur, dan bangsa Georgia merebutnya pada tahun 515 H. {cite:kamil-ibn-al-athir p.462}

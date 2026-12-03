@@ -2,13 +2,14 @@
 id: event/franks-antioch-491
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/franks-antioch-491.md}
 ---
-## Summary
-In 491 AH the Franks set out with a great army, besieged Antioch for seven months, and took it by storm {cite:shadharat-dhahab p. 396}.
+## Ringkasan
+Pada tahun 491 H, bangsa Franka berangkat dengan pasukan besar, mengepung Antiokhia selama tujuh bulan, dan merebutnya dalam badai {cite:shadharat-dhahab p. 396}.
 
-## After Antioch
-The Muslims came out against them and were defeated. The Franks pursued them to al-Ma'arra, where they killed and ravaged, and they stayed there and killed 100,000 Muslims. Forty days later they marched on Homs, whose people made peace with them, and then they turned towards Jerusalem {cite:shadharat-dhahab p. 396}.
+## Setelah Antiokhia
+Muslim bangkit melawan mereka dan dikalahkan. Bangsa Frank mengejar mereka hingga Ma'ara, di mana mereka membunuh dan menghancurkan dinas, tetap di sana dan membunuh 100.000 Muslim. Setelah empat puluh hari, mereka berbaris menuju Homs, yang rakyatnya berdamai dengan mereka, lalu menuju Yerusalem {cite:shadharat-dhahab p. 396}.
 
-## Context
-This battle was the first link in the great Frankish movement, which in the following year led to the capture of Jerusalem {cite:shadharat-dhahab p. 396}.
+## Konteks
+Pertempuran ini merupakan episode pertama dalam gerakan besar Franka, yang pada tahun berikutnya mengarah pada penaklukan Yerusalem {cite:shadharat-dhahab p. 396}.
