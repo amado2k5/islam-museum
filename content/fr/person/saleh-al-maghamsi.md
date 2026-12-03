@@ -2,62 +2,62 @@
 id: person/saleh-al-maghamsi
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/saleh-al-maghamsi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/saleh-al-maghamsi.md}
 ---
 ## Résumé
-Saleh bin Awad al-Maghamsi est un érudit saoudien, prédicateur et exégète du Coran, né le 17 novembre 1963, correspondant au 1er Rajab 1383 H. Il est connu pour ses leçons d'interprétation du Coran à la mosquée Quba à Médine, publiées en cinq albums sous le titre Ta'ammulat Qur'aniyya (Réflexions coraniques), ainsi que pour ses programmes télévisés d'exégèse et de prédication sur plusieurs chaînes arabes. {cite:wikipedia-saleh-al-maghamsi-en} {cite:wikipedia-saleh-al-maghamsi-ar}
+Saleh bin Awad Al-Maghamsi, érudit saoudien, prédicateur et interprète du Coran, est né le 17 novembre 1963, équivalent au 1er Rajab 1383 H. Il est connu pour ses leçons d'interprétation coranique à la mosquée Quba à Médine, publiées en cinq albums intitulés « Qur'an Reflections », ainsi que pour ses émissions télévisées d'interprétation et ses sermons sur plusieurs chaînes arabes. {cite:wikipedia-saleh-al-maghamsi-en} {cite:wikipedia-saleh-al-maghamsi-ar}
 
-En février 2026, il a été nommé par décret royal imam de la mosquée du Prophète, où il a dirigé sa première prière d'Isha le 21 février 2026, après avoir servi comme imam et khatib de la mosquée Quba à partir d'environ 2006. {cite:wikipedia-saleh-al-maghamsi-en}
+En février 2026, il a été nommé par décret royal imam de la mosquée du Prophète et chef de la congrégation lors de sa première prière d'Isha là-bas le 21 février 2026, après avoir servi comme imam et prédicateur de la mosquée Quba depuis environ 2006. {cite:wikipedia-saleh-al-maghamsi-en}
 
-## Jeunesse et formation
-Al-Maghamsi est né dans le village de Khayf al-Huzami dans le Wadi al-Safra, dans le gouvernorat de Badr, à l'ouest de Médine, puis a déménagé à Médine, vivant dans le quartier de Bab al-Kawma, où il a terminé ses études primaires, intermédiaires et secondaires. {cite:wikipedia-saleh-al-maghamsi-ar}
+## Jeunesse et éducation
+Al-Maghamsi est né dans le village de Khaif Al-Hazami dans le Wadi Al-Safra, gouvernorat de Badr, à l'ouest de Médine. Il a ensuite déménagé à Médine et s'est installé dans la région de Bab Al-Kuma, où il a terminé ses études primaires, secondaires et secondaires. {cite:wikipedia-saleh-al-maghamsi-ar}
 
-Il a fait ses études universitaires à l'Université Roi Abdulaziz, branche de Medina, au département de langue arabe et d'études islamiques, sa spécialisation étant la langue arabe. {cite:wikipedia-saleh-al-maghamsi-ar} {cite:wikipedia-saleh-al-maghamsi-en}
+Il a étudié à l'Université King Abdulaziz, branche de Médine, au département de langue arabe et d'études islamiques, avec une spécialisation en arabe. {cite:wikipedia-saleh-al-maghamsi-ar} {cite:wikipedia-saleh-al-maghamsi-en}
 
-Il étudia auprès de savants tels qu'Atiyya Muhammad Salem et Abu Bakr al-Jaza'iri, et eut l'occasion de rencontrer Ibn Uthaymin ainsi qu'un nombre limité de rencontres avec Ibn Baz. Muhammad al-Amin al-Shanqiti était son voisin mais mourut avant l'âge de onze ans d'Al-Maghamsi, si bien qu'il compensa cela en se consacrant aux livres d'al-Shanqiti. {cite:wikipedia-saleh-al-maghamsi-ar} {cite:wikipedia-saleh-al-maghamsi-en}
+Il étudia sous la direction de savants éminents tels qu'Atiyah Muhammad Salim et Abu Bakr al-Jaza'iri. Il rencontra Ibn Uthaymeen et eut plusieurs rencontres avec Ibn Baz. Muhammad al-Amin al-Shanqeeti était son voisin et décéda, alors qu'al-Maghamsi n'avait pas encore onze ans, il compensa donc en se consacrant à ses livres. {cite:wikipedia-saleh-al-maghamsi-ar} {cite:wikipedia-saleh-al-maghamsi-en}
 
-Son kunya est Abu Hashim, du nom de son fils aîné. {cite:wikipedia-saleh-al-maghamsi-ar}
+Al-Maghamsi était connu sous le nom d'Abu Hashim, nommé d'après son fils aîné. {cite:wikipedia-saleh-al-maghamsi-ar}
 
 ## Débuts et carrière
-Al-Maghamsi a d'abord dirigé les prières à la mosquée Al-Salam à Médine et en est resté l'imam pendant vingt ans. {cite:wikipedia-saleh-al-maghamsi-ar}
+Al-Maghamsi dirigea la première prière à la mosquée Al-Salam à Médine et resta imam pendant vingt ans. {cite:wikipedia-saleh-al-maghamsi-ar}
 
-Il occupa ensuite une série de postes, comme sa biographie publiée et celle de l'assassin les consignent : superviseur éducatif au département de langue arabe de la direction de l'éducation de Médine en 1992 (vers 1991 dans l'autre récit) ; membre de la Commission de sensibilisation islamique au Hajj vers 1994 ; khatib à la mosquée roi Abdul Aziz à Médine en 1422 H (vers 2001) ; et membre de la Commission internationale des signes scientifiques dans le Coran et la Sunna en 1426 H (vers 2005). {cite:wikipedia-saleh-al-maghamsi-ar} {cite:wikipedia-saleh-al-maghamsi-en}
+Il a occupé plusieurs postes successifs, comme mentionné dans sa biographie publiée et sur le site web d'Al-Asari : superviseur de l'éducation au département de langue arabe du département d'éducation de Madinah en 1992 (et vers 1991 selon d'autres documents), membre du Comité de sensibilisation islamique pour le Hajj vers 1994, prédicateur à la mosquée roi Abdulaziz à Médine en 1422 h (vers 2001), et membre de la Commission internationale pour les miracles scientifiques du Coran et de la Sunna en 1426 h (vers 2005). {cite:wikipedia-saleh-al-maghamsi-ar} {cite:wikipedia-saleh-al-maghamsi-en}
 
-Il est devenu imam de la mosquée Quba vers 2006 et est resté dans son imamat et khutba jusqu'en mars 2020. Il a été nommé mufti officiel de la chaîne de télévision saoudienne 1 l'année suivante, directeur général du Centre de recherche et d'études à Médine vers 2010, et chargé de cours à l'Institut supérieur des imams et orateurs de l'Université de Taibah vers 2011 ; il est également membre du corps professoral de la Faculté d'éducation de l'Université de Taibah. {cite:wikipedia-saleh-al-maghamsi-en} {cite:wikipedia-saleh-al-maghamsi-ar}
+Il est devenu imam de la mosquée Quba vers 2006, y est resté imam et a prêché jusqu'en mars 2020. Il a été officiellement nommé premier mufti d'Arabie Saoudite l'année suivante, puis directeur général du Centre de recherche et d'études à Médine vers 2010, et est devenu chargé de cours à l'Institut supérieur des imams et prédicateurs de l'Université de Taibah vers 2011. Il est membre du corps professoral de la Faculté d'éducation de l'Université de Taibah. {cite:wikipedia-saleh-al-maghamsi-en} {cite:wikipedia-saleh-al-maghamsi-ar}
 
-## Nomination à la Mosquée du Prophète
-En février 2026, un décret royal a nommé Al-Maghamsi imam de la mosquée du Prophète à Médine, et il a dirigé la prière d'Isha là-bas pour la première fois le 21 février 2026, comme l'ont rapporté la Saudi Gazette et The Times of India, selon l'article en anglais. {cite:wikipedia-saleh-al-maghamsi-en}
+## Nomination à la mosquée du Prophète
+En février 2026, un décret royal a été émis nommant Al-Maghamsi imam de la mosquée du Prophète à Médine et chef de la prière d'Isha pour la première fois le 21 février 2026, selon des articles en anglais publiés dans la Saudi Gazette et le Times of India. {cite:wikipedia-saleh-al-maghamsi-en}
 
-## Programmes et œuvres
-- **Ta'ammulat Qur'aniyya (Réflexions coraniques)** : enregistrements de sa leçon hebdomadaire d'exégèse à la mosquée Quba, produits par Al-Faliheen Recordings et publiés en cinq albums. {cite:wikipedia-saleh-al-maghamsi-ar}
-- **Mahasin al-Ta'wil (Avantages de l'interprétation)** : une émission hebdomadaire d'exégèse sur la chaîne Al-Majd Scientific. {cite:wikipedia-saleh-al-maghamsi-ar}
-- **Qutuf Daniya (Close Clusters)** : une réunion mensuelle télévisée sur la chaîne Al-Majd. {cite:wikipedia-saleh-al-maghamsi-ar}
-- **Majma' al-Bahrayn (Complexe de Bahreïn)** : une série de treize épisodes d'une demi-heure sur la chaîne Al-Majd Scientific. {cite:wikipedia-saleh-al-maghamsi-ar} {cite:wikipedia-saleh-al-maghamsi-en}
-- **Al-Maqam al-Amin (Le Lieu du Secrétaire)** : sur Qatar Television. {cite:wikipedia-saleh-al-maghamsi-ar}
-- **Ma'a al-Qur'an (Avec le Coran)** : à la télévision saoudienne pendant le Ramadan. {cite:wikipedia-saleh-al-maghamsi-ar}
-- **Al-'Urjun al-Qadim** : une émission en direct chaque vendredi sur la chaîne Iqraa. {cite:wikipedia-saleh-al-maghamsi-ar}
-- **Al-Baqiyat al-Salihat** : une émission en direct diffusée chaque samedi sur Dubaï TV. {cite:wikipedia-saleh-al-maghamsi-ar}
-- Il donne également des cours mensuels à Djeddah, que l'article en anglais mentionne avec un drapeau « citation nécessaire ». {cite:wikipedia-saleh-al-maghamsi-en}
+## Programmes et affaires
+- **« Qur'an Reflection »** : Leçons hebdomadaires de Tafsir enregistrées à la mosquée Quba, produites par Al-Falihin Recordings, et cinq albums sortis. {cite:wikipedia-saleh-al-maghamsi-ar}
+- **« La vertu de l'interprétation »** : Une émission sur Tafsir sur la chaîne scientifique Al-Majd. {cite:wikipedia-saleh-al-maghamsi-ar}
+- **'Close Drops'** : Interviews télévisées mensuelles sur la chaîne publique Al-Majd. {cite:wikipedia-saleh-al-maghamsi-ar}
+- **« Bahrain Complex »** : Seri tiga belas épisode sur la chaîne scientifique Al-Majd. {cite:wikipedia-saleh-al-maghamsi-ar} {cite:wikipedia-saleh-al-maghamsi-en}
+- **"Al-Maqam Al-Amin"** : De TV Qatar. {cite:wikipedia-saleh-al-maghamsi-ar}
+- **« Avec le Coran »** : À la télévision saoudienne pendant le Ramadan. {cite:wikipedia-saleh-al-maghamsi-ar}
+- **'Old Arjun'** : Programme en direct chaque vendredi sur la chaîne Iqraa. {cite:wikipedia-saleh-al-maghamsi-ar}
+- **'The Righteous Ones'** : Programme en direct chaque samedi sur Dubai TV. {cite:wikipedia-saleh-al-maghamsi-ar}
+- Il a des cours mensuels à Djeddah, mentionnés dans l'article en anglais avec des tags nécessitant des sources. {cite:wikipedia-saleh-al-maghamsi-en}
 
-Son site officiel est Al-Rasekhoon fi Al-Elm (« Inébranlable dans la connaissance ») ; selon le site, son nom vient d'un verset du Coran, et il vise à expliquer la signification du Coran sans négliger la Sunna. {cite:wikipedia-saleh-al-maghamsi-en}
+Son site officiel est « The StrongGrounded in Knowledge », et le site indique que son nom est tiré d'un verset du Coran, visant à clarifier la signification du Coran sans négliger la Sunnah. {cite:wikipedia-saleh-al-maghamsi-en}
 
-## Positions et critiques
-Cette section expose les positions telles qu'elles sont rapportées dans les sources. Ce n'est pas un verdict du musée.
+## Position et critiques
+Cette section doit être lue comme une présentation de la position citée par des sources, et non comme une évaluation muséale.
 
-**Proximité avec le roi Salmane.** Le magazine Foreign Policy, comme le rapporte l'article anglais, décrivait Al-Maghamsi comme ayant des liens étroits avec le roi Salman : le roi avait dirigé le conseil de surveillance du centre de recherche de Médine. Al-Maghamsi dirigeait, parrainait et assistait à un grand festival culturel que le prédicateur avait organisé un an après ses propos controversés sur ben Laden, et Al-Maghamsi conseille deux des fils du roi. {cite:wikipedia-saleh-al-maghamsi-en}
+**Sa proximité avec le roi Salman :** Selon un article anglophone du magazine Foreign Policy, Al-Maghamsi décrivait Al-Maghamsi comme ayant des liens étroits avec le roi Salman : le roi dirige le conseil de surveillance du Centre de recherche de la ville, qui est géré par Al-Maghamsi. Après une année de commentaires controversés sur ben Laden, le roi a parrainé et assisté à un grand festival culturel organisé par le religieux, et Al-Maghamsi a également servi de conseiller auprès des deux fils du roi. {cite:wikipedia-saleh-al-maghamsi-en}
 
-**La déclaration de ben Laden.** Le 27 mars 2012, sur la chaîne de télévision du Qatar, Al-Maghamsi a déclaré que, bien que l'organisation d'Oussama ben Laden ait causé un grand tort à la nation musulmane (umma), ben Laden « a plus de sainteté et d'honneur que n'importe quel infidèle » — infidèle étant défini par lui comme « Juifs, chrétiens, zoroastriens, apostats et athées », comme le rapporte le clip de MEMRI et l'article. {cite:wikipedia-saleh-al-maghamsi-en}
+**Ses paroles à propos de Ben Laden : ** Le 27 mars 2012, Al-Maghamsi a déclaré à la télévision du Qatar que, bien que l'organisation d'Oussama ben Laden ait causé de grands torts à la nation musulmane, ben Laden était « plus saint et plus honorable que n'importe quel infidèle », et a défini les infidèles, selon ses propres mots, comme étant juifs, chrétiens, mages, apostats et athées, comme rapporté par l'organisation MEMRI et par l'article. {cite:wikipedia-saleh-al-maghamsi-en}
 
-**Autres positions rapportées.** Lors de la controverse de 2014 sur le voile facial, il a déclaré qu'il est « toujours préférable d'être modeste », tout en admettant que tous les chercheurs ne s'accordent pas à dire que les femmes doivent couvrir le visage. En 2016, il a déclaré qu'écouter de la musique n'est pas haram, et a exprimé l'avis que les non-musulmans devraient être autorisés à entrer à La Mecque, comme l'a rapporté Al Arabiya English et l'article le rapporte. Il a également déclaré que prendre soin des mosquées historiques est un acte de culte, et non une pratique non orthodoxe. {cite:wikipedia-saleh-al-maghamsi-en}
+**Autres opinions citées :** Lors du débat de 2014 sur le niqab, il a déclaré qu'il « avait toujours préféré que les femmes soient humbles », tout en reconnaissant que tous les chercheurs n'étaient pas d'accord sur l'obligation de couvrir le visage. En 2016, il a déclaré qu'écouter de la musique n'était pas interdit et a exprimé son avis selon lequel les non-musulmans devraient être autorisés à entrer à La Mecque, comme rapporté par « Al Arabiya English » et l'article cité. Il a déclaré que maintenir des mosquées historiques est un acte de culte et de religion, non d'innovation. {cite:wikipedia-saleh-al-maghamsi-en}
 
 ## Vie personnelle
-Son kunya est Abu Hashim, du nom de son fils aîné ; le musée ne publie aucun détail familial au-delà de ce que la compréhension de son travail exige. {cite:wikipedia-saleh-al-maghamsi-ar}
+Il a été surnommé Abu Hashim, d'après son fils aîné, et le musée ne publiera pas plus de détails familiaux que nécessaire pour comprendre son travail. {cite:wikipedia-saleh-al-maghamsi-ar}
 
-## Portée et audience
-Al-Maghamsi devint connu pour un style d'exégèse accessible, et ses leçons parcoururent la mosquée Quba — la première mosquée fondée dans l'islam — à de nombreux écrans arabes et du Golfe, jusqu'à devenir imam de la mosquée du Prophète, parmi les imamats les plus anciens du monde musulman. {cite:wikipedia-saleh-al-maghamsi-en} {cite:wikipedia-saleh-al-maghamsi-ar}
+## Impact et public
+Al-Maghamsi était connu pour son style de tafsir proche du peuple, et ses leçons ont évolué de la mosquée Quba, la première mosquée établie dans l'islam, à plusieurs langues arabes et écrans de couverture, jusqu'à ce qu'il devienne imam de la mosquée du Prophète, l'un des plus hauts postes imams du monde islamique. {cite:wikipedia-saleh-al-maghamsi-en} {cite:wikipedia-saleh-al-maghamsi-ar}
 
-Ses conférences et leçons sont diffusées sur la chaîne YouTube d'Al-Rasekhoon (@alrasekhoon), dont About indique qu'elle est diffusée via le site officiel d'Al-Rasekhoon, son site officiel, telle qu'elle était lors de la vérification du 25 octobre 2026. {cite:youtube-alrasekhoon}
+Les conférences et leçons sont diffusées sur la chaîne YouTube « Al-Rasikhun fi Al-Ilm » (@alrasekhoon), une chaîne où la section « À propos » indique que cela est géré via le site officiel d'Al-Rasikhun fi Al-'Ilm, tel qu'il apparaissait lors de la vérification le 25 octobre 2026. {cite:youtube-alrasekhoon}
 
-## Sources
-- Les entités sources définies citées ci-dessus, enregistrées dans `data/source/`.
+## Références
+- Les sources mentionnées ci-dessus, qui sont enregistrées dans `data/source/`.

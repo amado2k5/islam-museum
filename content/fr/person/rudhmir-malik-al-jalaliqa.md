@@ -2,15 +2,15 @@
 id: person/rudhmir-malik-al-jalaliqa
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-fr-2026-12-02, source: content/en/person/rudhmir-malik-al-jalaliqa.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/rudhmir-malik-al-jalaliqa.md}
 ---
 
 ## Vue d'ensemble
-Rudhmir, roi des Galiciens jusqu'en 332 H. Avant lui, la royauté était détenue par Ordoño, et avant lui par Adefonso, comme le rapporte al-Mas'udi {cite:muruj-al-dhahab p.359-360}.
+Rudemir, roi des Galciens jusqu'en 332 H. Avant lui, le trône était sous Ordoño, et avant cela sous Edafonso, comme le mentionne Al-Mas'udi {cite:muruj-al-dhahab p.359-360}.
 
-## Son vizir
-Il nomma Umayya ibn Ishaq son vizir, frère du vizir d'Abd al-Rahman al-Nasir qui fut tué, et Omeyya lui montra les points faibles des musulmans {cite:muruj-al-dhahab p.359-360}.
+## Ministre
+Il nomma Omeyya ibn Ishaq comme vizir et frère du ministre assassiné Abd al-Rahman al-Nasir, et Omeyya montra la faiblesse de la communauté musulmane envers lui {cite:muruj-al-dhahab p.359-360}.
 
-## La bataille de Simancas
-La bataille entre lui et Abd al-Rahman, seigneur d'al-Andalus, eut lieu à Simancas en Shawwal en 327 H. Selon al-Mas'udi, environ cinquante mille musulmans y furent tués après avoir traversé la tranchée {cite:muruj-al-dhahab p.359-360}.
+## Bataille de Simancas
+Une bataille eut lieu entre lui et Abd al-Rahman, le souverain d'al-Andalus, à Simancas, Shawwal, en 327 H. Selon al-Mas'udi, environ cinquante mille musulmans y moururent après avoir franchi les tranchées {cite:muruj-al-dhahab p.359-360}.

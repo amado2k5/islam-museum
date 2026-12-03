@@ -2,14 +2,14 @@
 id: person/saada-bint-kurayz
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/saada-bint-kurayz.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/saada-bint-kurayz.md}
 ---
 
 ## Résumé
-Sa'da bint Kurayz ibn Rabi'a ibn Abd Shams al-Abshamiyya, devin des devins arabes et poètesse de leurs poètes, tante maternelle d' [[person/uthman-ibn-affan|Uthman ibn Affan]] {cite:alam-al-nisa-kahhala-risala-1984-v2 p. 197}.
+Saadi bint Kariz bin Rabi'ah bin Abd Shams al-Abbashamiya, prêtresse parmi les prêtres arabes et poétesse parmi leurs poètes, tante maternelle [[person/uthman-ibn-affan|Othman bin Affan]] {cite:alam-al-nisa-kahhala-risala-1984-v2 p. 197}.
 
-## La prophétie à Uthman
-Uthman raconta qu'il se trouvait à la cour de la Kaaba lorsque la nouvelle fut reçue que Muhammad avait épousé Ruqayya, fille d'Utba ibn Abi Lahab, et le chagrin le saisit ; il rentra chez lui et trouva sa tante Sa'da assise avec sa famille, ayant prédit pour son peuple. Elle lui récita ses versets : « Réjouis-toi — trois fois à trois, puis trois fois de plus... tu es un premier-né et tu as rencontré un premier-né ; par Dieu tu as épousé une monture en pleine faute » {cite:alam-al-nisa-kahhala-risala-1984-v2 p. 197}. Elle lui dit alors que Muhammad ibn Abd Allah était venu à lui avec la révélation et le critère {cite:alam-al-nisa-kahhala-risala-1984-v2 p. 197}.
+## Spéculations pour Osman
+Uthman ibn Affan raconta qu'il se trouvait dans la cour de la Ka'bah lorsqu'on lui rapporta l'histoire du mariage de Ruqayyah avec Ibn Abdul Muttalib. Il fut submergé par la tristesse, il rentra donc chez lui et rencontra sa tante Saada, assise avec sa famille, laquelle avait deviné son peuple. Il lui récita ses versets : « Je me réjouis, et je vivrai trois fois plus que cela, puis trois fois plus. » « Tu es encore vierge et tu as rencontré une vierge, par Dieu, tu as épousé un cheval en fleur. » {cite:alam-al-nisa-kahhala-risala-1984-v2 p. 197}. Puis il lui dit que Muhammad avait reçu une révélation et des critères {cite:alam-al-nisa-kahhala-risala-1984-v2 p. 197}.
 
-Uthman alla alors voir Abu Bakr al-Siddiq et lui raconta ce que sa tante avait dit ; Abu Bakr répondit : « Par Dieu, ta tante a dit la vérité — ce Muhammad ibn Abd Allah a été envoyé par Dieu avec Son message » {cite:alam-al-nisa-kahhala-risala-1984-v2 p. 197-198}. Uthman épousa Ruqayya, et Sa'da composa des versets sur son islam et son mariage en début : « Il fut guidé — et par Dieu Il guide vers la vérité » {cite:alam-al-nisa-kahhala-risala-1984-v2 p. 198}. Ibn Hajar la mentionne dans al-Isaba et Ibn Abd al-Hadi dans al-Iqd al-Tamm {cite:alam-al-nisa-kahhala-risala-1984-v2 p. 198}.
+Puis Uthman alla voir Abu Bakr al-Siddiq et l'informa de sa tante maternelle. Abu Bakr lui dit : « Par Allah, je t'ai dit la vérité, tante maternelle. Voici Muhammad ibn Abdallah, qu'Allah a envoyé avec Son message. » {cite:alam-al-nisa-kahhala-risala-1984-v2 p. 197-198}. Othman épousa Ruqayyah, et Saadi récita des versets sur son repentir et son mariage, commençant par « Alors guide-le, et Allah le conduira vers la vérité. » {cite:alam-al-nisa-kahhala-risala-1984-v2 p. 198}. Ce terme est mentionné par Ibn Hajar dans Al-Isabah et Ibn Abdulhadi dans Al-'Iqd Al-Tamam {cite:alam-al-nisa-kahhala-risala-1984-v2 p. 198}.

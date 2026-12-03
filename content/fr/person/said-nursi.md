@@ -2,78 +2,78 @@
 id: person/said-nursi
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/said-nursi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/said-nursi.md}
 ---
 ## Résumé
-Said Nursi (1294 H / 1877 – 23 mars 1960), connu parmi ses disciples sous les titres honorifiques Bediüzzaman (« prodige de l'époque ») et Üstad (« l'enseignant »), était un érudit kurde de l'Empire ottoman et l'auteur du Risale-i Nur, un corpus de commentaires coraniques dépassant six mille pages. {cite:wikipedia-said-nursi-en}
+Said al-Nursi (1294 H / 1877 AD – 23 mars 1960), connu parmi ses disciples sous les titres « Badi' al-Zaman » et « al-Ustadh », était un érudit kurde de l'Empire ottoman, auteur de « Rasa'il al-Nur », un recueil sur l'exégèse coranique et la signification de la foi, comprenant plus de six mille pages. {cite:wikipedia-said-nursi-en}
 
-Nursi divisa sa propre vie en périodes : le « Vieux Said », actif en politique ; le « Nouveau Said », consacré à l'écriture du Risale après la chute de l'Empire ottoman ; et une troisième période de 1949 jusqu'à sa mort. {cite:wikipedia-said-nursi-en}
+Al-Nursi lui-même divisa sa vie en plusieurs étapes : « Ancien Mot », actif en politique, et « Nouveau Mot », qui se consacra à écrire des lettres après la chute de l'Empire ottoman, et une autre de 1949 jusqu'à sa mort. {cite:wikipedia-said-nursi-en}
 
-Ses écrits ont inspiré le mouvement Nur (Nurcu), qui a joué un rôle vital dans la renaissance de l'islam en Turquie. Une publication de 2008 estimait ses adeptes entre cinq et six millions dans le monde, avec environ 5 500 dershanes (salles d'étude) où ses écrits sont lus. {cite:wikipedia-said-nursi-en}
+Le mouvement « Nur » (norgéen) a émergé autour de son livre, jouant un rôle clé dans la relance de l'islam en Turquie. Selon une publication de 2008, le mouvement compte entre cinq et six millions de fidèles dans le monde, ainsi qu'environ 5 500 écoles (Darskhaneh) où ses traités sont enseignés. {cite:wikipedia-said-nursi-en}
 
-## Jeunesse et formation
-Il est né Sait Okur dans le village kurde de Nurs près de Hizan dans le vilayet de Bitlis de l'Empire ottoman, fils de Mirza et Nuriye, une modeste famille de sept enfants ; son nom « Nursi » vient de son village. {cite:wikipedia-said-nursi-en} {cite:wikipedia-said-nursi-ar}
+## Jeunesse et éducation
+Il est né sous le nom de Said Okur dans le village de Nurs près de Heizan, dans la province ottomane de Bitlis, de parents kurdes Mirza et Nuriyeh. Ils venaient d'une famille modeste avec sept enfants, et son village est associé au nom « Nursi ». {cite:wikipedia-said-nursi-en} {cite:wikipedia-said-nursi-ar}
 
-Jeune homme, il a brièvement circulé entre les madrasas et les cheikhs locaux sans obtenir de diplôme traditionnel (nom d'icazet). Les sources rapportent qu'à treize ou quatorze ans, il termina l'intégralité du programme de madrasas — normalement dix à quinze ans d'études — en trois mois. {cite:wikipedia-said-nursi-en}
+Dans sa jeunesse, il passait entre les écoles villageoises et les cheikhs pour y séjourner brièvement sans permission officielle. Des sources mentionnent qu'il a terminé l'intégralité du programme scolaire de la charia en trois mois à l'âge de treize ou quatorze ans, ce qui prend généralement entre dix et quinze ans. {cite:wikipedia-said-nursi-en}
 
-Ils rapportent également qu'il lut une page de la Maqamat d'al-Hariri, la mémorisa et la répéta par cœur devant le mollah Fathullah, après quoi les érudits de Siirt lui attribuèrent le titre de Bediuzzaman, « prodige de l'époque ». {cite:wikipedia-said-nursi-en}
+On raconte aussi qu'il a lu une page de « la Maqamah d'Al-Hariri », l'a mémorisée, puis l'a apprise par cœur devant Mulla Fathallah, qui a répandu la nouvelle de son génie, et que les érudits de Siret lui ont donné le titre de « Badi' al-Zaman », signifiant le miracle de cette époque. {cite:wikipedia-said-nursi-en}
 
-L'article arabe affirme qu'il a mémorisé près de quatre-vingt-dix livres majeurs et débattu avec les érudits de sa région, les surpassant tous, ce qui a fait connaître sa renommée. {cite:wikipedia-said-nursi-ar}
+L'Encyclopédie arabe mentionne qu'il a mémorisé près de quatre-vingt-dix ouvrages majeurs et débattu avec des chercheurs de sa région, apparaissant parmi eux et répandant sa renommée. {cite:wikipedia-said-nursi-ar}
 
-## Le « Vieux Dit » : Van, le plan universitaire et Istanbul
-De 1897 à 1907, il vécut à Van sous le patronage du gouverneur, Tahir Pacha, et, dans la bibliothèque du gouverneur, il avait accès à des ouvrages d'histoire, de géographie, de mathématiques, de géologie, de physique, de chimie, d'astronomie et de philosophie, en plus des sciences islamiques. {cite:wikipedia-said-nursi-en}
+## Saeed Al-Qadim : Satu, Universitas, dan Istanbul
+Il vécut à Van entre 1897 et 1907 sous la protection et la résidence de son gouverneur, Tahir Pacha, et dans sa bibliothèque il passait en revue des ouvrages d'histoire, de géographie, de mathématiques, de géologie, de physique, de chimie, d'astronomie, de philosophie et de sciences islamiques. {cite:wikipedia-said-nursi-en}
 
-Durant cette période, il élabora son projet d'université dans les provinces ottomanes orientales, qu'il nomma Madrasat-uz Zahra — calquée sur al-Azhar, comme le dit l'article arabe — combinant l'enseignement religieux et l'enseignement scientifique moderne. Il obtint un financement auprès du sultan Mehmed V et la construction commença en 1913, mais la Première Guerre mondiale annula le projet. {cite:wikipedia-said-nursi-en} {cite:wikipedia-said-nursi-ar}
+Durant cette période, un projet universitaire fut mis en place en Anatolie orientale appelé « École Al-Zahra » — similaire à Al-Azhar, tel qu'écrit dans des articles arabes — combinant connaissances religieuses et sciences modernes. L'école reçut un financement du sultan Mehmed V, et la construction débuta en 1913, mais fut ensuite annulée en raison de la Première Guerre mondiale. {cite:wikipedia-said-nursi-en} {cite:wikipedia-said-nursi-ar}
 
-Il arriva à Istanbul fin 1907 et, après la Révolution des Jeunes Turcs de 1908, devint un fervent partisan du régime constitutionnel, publiant des articles sur la charia, la consultation (shura), l'éducation et les besoins des Kurdes. Après la contre-révolution de 1909, il fut arrêté, jugé et acquitté de toutes les accusations. {cite:wikipedia-said-nursi-en}
+Il arriva à Istanbul à la fin de 1907 et, après la Révolution de la jeunesse turque de 1908, il devint partisan du système constitutionnel et écrivit des articles dans les journaux sur la charia, la choura (consultation religieuse), l'éducation et les besoins du peuple kurde. Après l'incident du 31 mars 1909, il fut arrêté et jugé, acquitté de toutes les accusations. {cite:wikipedia-said-nursi-en}
 
-En 1911, il prononça son célèbre sermon de Damas (al-Khutba al-Shamiyya) à la mosquée omeyyade devant des milliers de fidèles ; ses élèves considèrent cela comme un programme politique et social complet pour l'umma. {cite:wikipedia-said-nursi-ar}
+En 1911, il prononça son célèbre sermon « Le Sermon levantin » à la mosquée omeyyade de Damas devant des milliers de congrégations, ce qui constituait pour ses élèves un programme politique et social complet pour la nation. {cite:wikipedia-said-nursi-ar}
 
-## Guerre et captivité
-Lorsque l'Empire ottoman entra dans la Première Guerre mondiale, Nursi forma une brigade de volontaires composée de ses étudiants et en servit comme commandant dans la 3e armée sur le front du Caucase. Pendant les combats, il dictait son commentaire coranique İşârâtü'l-İ'câz à un scribe, à cheval ou dans les tranchées. {cite:wikipedia-said-nursi-en} {cite:wikipedia-said-nursi-ar}
+## Guerre et capture
+Avec l'entrée de l'Empire ottoman dans la Première Guerre mondiale, Nursi forma un groupe de volontaires composé de ses élèves et les mena dans la Troisième armée sur le front du Caucase. Pendant la bataille, il dicta son interprétation des « Signes des Miracles » à un scribe à cheval ou dans les tranchées. {cite:wikipedia-said-nursi-en} {cite:wikipedia-said-nursi-ar}
 
-Il se cassa la jambe au combat et fut capturé, passant environ deux ans et demi dans le camp de prisonniers de Kostroma, au nord-est de Moscou (l'article arabe indique deux ans et quatre mois). Il s'évada après la Révolution russe de février et retourna à Istanbul en juin 1918, accueilli comme héros et nommé au Dar al-Hikma al-Islamiyya. {cite:wikipedia-said-nursi-en} {cite:wikipedia-said-nursi-ar}
+Il se cassa la jambe au combat, ce qui conduisit à sa capture, et passa environ deux ans et demi dans un camp de concentration à Kostorma, au nord-est de Moscou (l'article arabe indique : deux ans et quatre mois), puis s'échappa après la Révolution russe de février et retourna à Istanbul en juin 1918, où il reçut les héros et fut nommé membre de la « Maison de la Sagesse islamique ». {cite:wikipedia-said-nursi-en} {cite:wikipedia-said-nursi-ar}
 
-L'article en anglais relate son témoignage selon lequel il a tenté de sauver des femmes et des enfants arméniens à Bitlis d'un massacre en 1915–1917, et note que jusqu'où il a réussi, ainsi que son attitude envers les civils arméniens en général, restent un « sujet de débat » parmi les chercheurs. {cite:wikipedia-said-nursi-en}
+L'article en anglais relayait son témoignage selon lequel il avait tenté de sauver les femmes arméniennes et leurs enfants du massacre de Bitlis entre 1915 et 1917, et soulignait que son succès et son attitude envers les civils arméniens en général restaient « controversés » parmi les chercheurs. {cite:wikipedia-said-nursi-en}
 
-Après la guerre, alors qu'Istanbul était sous occupation étrangère, il contesta publiquement comme invalide la fatwa que le gouvernement ottoman avait émise sous la pression britannique contre le Mouvement d'indépendance nationale en Anatolie. {cite:wikipedia-said-nursi-en}
+Après la guerre, alors qu'Istanbul était sous occupation, il s'opposa à la fatwa émise par le gouvernement ottoman sous la pression britannique contre le Mouvement d'indépendance nationale en Anatolie et déclara la fatwa nulle. {cite:wikipedia-said-nursi-en}
 
-## Le « New Said » et le Risale-i Nur
-Il se rendit à Ankara en 1922 et fut accueilli favorablement par le parlement, mais sa vision d'une république islamique contredisait les plans de Mustafa Kemal Atatürk pour une république laïque, et il ne resta pas. En 1924, il retourna à Van et se retira de la vie publique et politique. {cite:wikipedia-said-nursi-en}
+## Nouveau Saeed et Message de Lumière
+Il se rendit à Ankara en 1922, où le parlement l'accueillit, mais sa vision d'une république islamique entrait en conflit avec le plan de Mustafa Kemal pour une république laïque, il ne resta donc pas, et en 1924 il retourna à Van et se retira de la vie publique et politique. {cite:wikipedia-said-nursi-en}
 
-Il rejeta l'invitation de Cheikh Said à rejoindre sa rébellion de 1926 et la critiqua ; néanmoins, il fut ensuite exilé à Burdur, et le gouverneur d'Isparte l'envoya ensuite au village de Barla, où il écrivit les deux tiers du Risale-i Nur. {cite:wikipedia-said-nursi-en} {cite:wikipedia-said-nursi-ar}
+Il refusa l'invitation de Cheikh Said à rejoindre sa révolution en 1926 et le critiqua ; cependant, il fut ensuite exilé à Burdur, où il fut envoyé par le gouverneur spartiate au village de Parla, où les deux tiers de la « Lettre de Lumière » furent rédigés. {cite:wikipedia-said-nursi-en} {cite:wikipedia-said-nursi-ar}
 
-Les manuscrits furent envoyés au village de Sav, où les gens les copièrent à la main en écriture arabe — officiellement remplacée par l'alphabet latin en 1928 — et les livres terminés furent distribués à ses disciples à travers toute la Turquie via le « système postal Nurcu ». {cite:wikipedia-said-nursi-en}
+Les manuscrits de ces lettres furent envoyés au village de Sau, où les gens les copiaient manuellement dans l'alphabet arabe — qui fut officiellement remplacé par l'alphabet latin en 1928 — puis distribués à ses étudiants dans toute la Turquie via ce qu'on appelait le « Courrier de la Lumière ». {cite:wikipedia-said-nursi-en}
 
-La collection s'est développée pour compter plus de 130 traités sur les significations du Coran dans un style moderne et rationnel : démontrant l'existence de Dieu, la nature de l'âme et le but de la vie par la raison et l'analogie plutôt que par l'imitation aveugle, et soutenant que le Coran englobe un savoir compatible avec la science moderne. {cite:wikipedia-said-nursi-ar} {cite:wikipedia-said-nursi-en}
+Le traité dépasse les 130 versets, se concentrant sur l'interprétation des versets coraniques dans un style scientifique moderne : prouver l'existence de Dieu, la réalité de l'âme et le but ultime de la vie par la preuve et l'analogie, et non par l'imitation, et affirmer que le Coran apporte une connaissance conforme à la science moderne. {cite:wikipedia-said-nursi-ar} {cite:wikipedia-said-nursi-en}
 
-Il vécut plus de vingt ans en prison et en exil pour son travail de renaissance religieuse sous l'État laïque, et ses livres ne purent être imprimés en presse qu'en 1956 (l'article arabe indique que l'impression a commencé après 1954 sous sa propre supervision). {cite:wikipedia-said-nursi-en} {cite:wikipedia-said-nursi-ar}
+Il vécut plus de vingt ans entre l'emprisonnement et l'exil pour avoir tenté de raviver la religion sous le régime laïque, et ses livres ne furent pas autorisés à être imprimés sur l'imprimerie avant 1956 (l'article arabe indique que l'impression a commencé après 1954 et qu'il en a personnellement supervisé). {cite:wikipedia-said-nursi-en} {cite:wikipedia-said-nursi-ar}
 
-## Sa méthode et ses idées
-Il soutenait que le monde musulman avait trois ennemis — l'ignorance, la pauvreté et la division — et trois armes contre eux : l'éducation, l'industrie et l'unité. {cite:wikipedia-said-nursi-en}
+## Méthodologie et ses idées
+Il a vu que les musulmans avaient trois ennemis : l'ignorance, la pauvreté et la division, et leurs armes pour les affronter étaient l'éducation, l'industrie et l'unité. {cite:wikipedia-said-nursi-en}
 
-Il considérait le matérialisme et l'athéisme, et leur source, la philosophie matérialiste, comme ses véritables ennemis à cette époque, et les combattait avec ce qu'il considérait comme des preuves raisonnées dans la Risale. Sa méthode se résume en deux expressions : le jihad de mânevî, le « jihad spirituel » et « l'action positive » — ses élèves devaient éviter toute force et toute action perturbatrice, et réparer à travers les vérités du Coran les dommages qu'il attribuait à l'incrédulité, tout en maintenant l'ordre public et la sécurité. {cite:wikipedia-said-nursi-en}
+Il considérait le matérialisme, l'athéisme et sa philosophie comme ses véritables ennemis à l'ère de la science, les confrontant avec des preuves rationnelles qu'il considérait dans ses lettres. Il appelait sa méthodologie « jihad spirituel » et « action positive » : afin que ses étudiants s'abstiennent de toute violence ou toute action destructrice, et corrigent par des faits ce qui a été corrompu par les forces de l'incrédulité tout en maintenant l'ordre public et la sécurité. {cite:wikipedia-said-nursi-en}
 
-Lors de sa seconde période, il abandonna la politique sous sa célèbre devise « Je cherche refuge en Dieu contre Satan et face à la politique », et fit de son projet « la foi salvatrice et le service du Coran » : transformer la foi des gens d'une croyance héritée et imitative en une foi vérifiée et attestée. {cite:wikipedia-said-nursi-ar}
+Dans sa seconde phase, il a lancé la politique avec son célèbre slogan : « Je cherche refuge auprès d'Allah contre Satan et la politique », et a créé son projet « Saving Faith and Dedicating the Qur'an » : transformer la foi des gens d'une foi traditionnelle héritée en une foi reconnue et vérifiée. {cite:wikipedia-said-nursi-ar}
 
-Il prônait l'enseignement des sciences religieuses dans les écoles laïques et des sciences modernes dans les écoles religieuses. {cite:wikipedia-said-nursi-en}
+Il a appelé à l'enseignement des sciences religieuses dans les écoles laïques et des sciences modernes dans les écoles religieuses. {cite:wikipedia-said-nursi-en}
 
-## Vie ultérieure et décès
-Il fut acquitté des accusations portées contre lui en 1956 et passa la dernière décennie de sa vie installé à Isparte. Il conseilla à ses partisans de voter pour le Parti démocrate d'Adnan Menderes, qui avait restauré une certaine liberté religieuse, et il fut un farouche anticommuniste, dénonçant le communisme comme le plus grand danger de l'époque. {cite:wikipedia-said-nursi-en}
+## Ses dernières années et sa mort
+Il fut acquitté des accusations portées contre lui en 1956 et passa la dernière décennie de sa vie à vivre à Sparte, conseillant à ses partisans de voter pour le Parti démocrate dirigé par Adnan Menderes, qui rétablit une certaine liberté religieuse et s'opposa fermement au communisme, le considérant comme la plus grande menace de son temps. {cite:wikipedia-said-nursi-en}
 
-Il mourut le 25 Ramadan 1379 H / 23 mars 1960 à Urfa, épuisé après son voyage, et fut enterré en face de la grotte où l'on croit largement qu'Ibrahim (Abraham) est né. {cite:wikipedia-said-nursi-ar} {cite:wikipedia-said-nursi-en}
+Il mourut le 25 Ramadan 1379 H / 23 mars 1960 à Urfa. Il s'y rendit et acheva son voyage, puis fut enterré là, en face de la grotte où l'on croit qu'Ibrahim est né. {cite:wikipedia-said-nursi-ar} {cite:wikipedia-said-nursi-en}
 
-Quatre mois plus tard, après le coup d'État militaire de 1960, des soldats ouvrirent sa tombe et le réenterrèrent dans un lieu inconnu près d'Isparte afin d'empêcher toute vénération populaire ; sa tombe demeure inconnue. {cite:wikipedia-said-nursi-en} {cite:wikipedia-said-nursi-ar}
+Quatre mois après le coup d'État militaire de 1960, l'armée ouvrit sa tombe et déplaça son corps vers un lieu inconnu près d'Isparte afin d'empêcher les gens de demander des bénédictions, si bien que sa tombe demeure inconnue à ce jour. {cite:wikipedia-said-nursi-en} {cite:wikipedia-said-nursi-ar}
 
 ## Critiques
-Cette section expose différentes positions telles que rapportées dans les sources. Ce n'est pas un verdict du musée. L'article arabe rapporte des critiques adressées au mouvement Risale-i Nur par certains érudits musulmans, notamment salafistes : que l'abandon de la politique par le mouvement et la devise de son cheikh avaient laissé certains partisans proies à des partis laïques ; et qu'il n'a pas soutenu la révolte kurde de Cheikh Saïd en 1925. L'article relie sa position à sa doctrine consistant à commencer par le djihad de l'âme, à la prédication pacifique et à la réforme progressive, et à ne pas entrer dans des conflits internes avec ses confrères musulmans. {cite:wikipedia-said-nursi-ar}
+Cette section doit être lue comme une présentation de diverses positions citées dans des sources, et non comme une évaluation muséale. L'article arabe présente des critiques dirigées par certains savants musulmans — notamment salafistes — contre le groupe Rasa'il al-Nur : parmi elles, l'exclusion du groupe de la politique et de ses slogans cheikhs avait eu un impact négatif sur certains de ses partisans, les rendant la proie des partis laïques. Parmi eux figuraient leurs critiques de ne pas soutenir la révolution de Sheikh Saeed al-Kurdi en 1925. L'article associait sa position à ses idées promouvant l'autolutte et la défense pacifique ainsi que l'évitement des affrontements internes avec les musulmans. {cite:wikipedia-said-nursi-ar}
 
-## Héritage
-Le mouvement Nur issu de ses livres donna plus tard naissance à plusieurs mouvements, parmi lesquels le mouvement Gülen, l'Okuyucular (Lecteurs), le mouvement Yeni Asya et le Yazıcılar (Éditeurs). {cite:wikipedia-said-nursi-en}
+## Impact
+Plusieurs mouvements émergèrent après sa mort, notamment le mouvement Gülen, le mouvement Okuyuular, le mouvement Yeni Asia et le mouvement des éditeurs (Yazıcılar). {cite:wikipedia-said-nursi-en}
 
-Un film turc, Free Man, basé sur sa biographie, a été réalisé en 2011, tout comme un film d'animation sur ses années Barla. {cite:wikipedia-said-nursi-en}
+Un film turc intitulé « Free Man » a été réalisé sur lui en 2011, et un film d'animation sur ses années à Parla a été réalisé la même année. {cite:wikipedia-said-nursi-en}
 
-## Sources
-- Les entités sources définies citées ci-dessus, enregistrées dans `data/source/`.
-- Les révisions de cet article doivent être datées et doivent indiquer la source qui a modifié chaque fait.
+## Références
+- Les sources mentionnées ci-dessus, qui sont enregistrées dans `data/source/`.
+- Les traductions et corrections ultérieures des articles nécessitent une révision périodique avec des dates de mise à jour claires.

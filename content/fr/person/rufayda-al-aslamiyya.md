@@ -2,20 +2,20 @@
 id: person/rufayda-al-aslamiyya
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/rufayda-al-aslamiyya.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/rufayda-al-aslamiyya.md}
 ---
 
-## Vue d'ensemble
-[[person/rufayda-al-aslamiyya|Rufayda al-Aslamiyya]], une Compagne connue pour soigner les malades et les blessés dans la mosquée. Elle possédait une tente bien connue vers laquelle les blessés étaient transportés {cite:nisa-hawl-alrasul p.232}.
+## Résumé
+[[person/rufayda-al-aslamiyya|Rufaida al-Aslamiya]] Une amie connue pour s'occuper des malades et des blessés à la mosquée, et elle possède une célèbre tente pour transporter les blessés. {cite:nisa-hawl-alrasul ص232}.
 
-## La tente de Rufayda au Trench
-Sa première mention dans le livre est liée à la bataille de la Tranchée, lorsque [[person/sad-ibn-muadh|Sa'd ibn Mu'adh]] fut touché par une flèche dans la veine du bras et grièvement blessé. Le Prophète dit : « Placez-le dans la tente de Rufayda, qui se trouve dans la mosquée, jusqu'à ce que je lui rende visite d'à proximité » {cite:nisa-hawl-alrasul p.232} ([[event/battle-of-the-trench|la bataille de la Tranchée]]).
+## La tente de Rafida dans le fossé
+Sa première mention dans le livre concerne la bataille de la tranchée, lorsqu'il fut blessé [[person/sad-ibn-muadh|Saad bin Muadh]] Il frappa la flèche dans son cheval noir et le blessa grièvement. Le Prophète dit : « Placez-le dans la tente de Rufaydah dans la mosquée jusqu'à ce que je le ramène immédiatement. » {cite:nisa-hawl-alrasul ص232}. ([[event/battle-of-the-trench|Bataille de la tranchée]])
 
-## Ses soins aux blessés
-Le livre dit qu'elle supervisait les malades et les blessés, les soignait, s'occupait d'eux, et qu'elle dépensait pour cela de son propre argent sans en toucher de salaire {cite:nisa-hawl-alrasul p.233}.
+## Son service aux blessés
+Le livre mentionne qu'il veillait sur les malades et les blessés, s'occupait d'eux, les servait, et dépensait de l'argent de son propre argent sans recevoir de paiement {cite:nisa-hawl-alrasul ص233}.
 
-## Notes pour les chercheurs
-- La description selon laquelle sa tente a voyagé avec l'armée d'une expédition à une autre est un commentaire des auteurs du livre, et n'a pas encore été établie à partir d'une source originale ; pour cette raison, elle n'est pas mentionnée ici.
-- Le livre « Nisa' hawl al-Rasul » est une référence moderne utilisée uniquement pour les événements et les citations, et sa formulation n'est pas reformulée ici.
-- Sa date de naissance, sa mort et sa lignée ne sont pas indiquées dans les pages lues.
+## Note aux chercheurs
+- La description selon laquelle ses tentes ont été transportées avec des soldats d'une campagne à une autre est un commentaire de l'auteur du livre, et n'a pas été confirmée par la source originale ; elle n'est donc pas mentionnée ici.
+- Le livre « Women About the Prophet » est une référence hadith utilisée uniquement pour des faits et références, et sa formulation n'a pas été modifiée.
+- Sa naissance, sa mort et sa lignée ne sont pas mentionnées sur les pages qu'il lit.

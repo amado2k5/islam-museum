@@ -2,37 +2,41 @@
 id: person/saad-al-ghamdi
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/saad-al-ghamdi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/saad-al-ghamdi.md}
 ---
 
 # Saad Al-Ghamdi
 
 ## Résumé
 
-Saad ibn Said ibn Saad al-Ghamdi (né le 7 août 1967) est un récitateur saoudien du Coran et imam originaire de Dammam. Il a terminé sa mémorisation du Coran en 1990, a reçu une ijaza avec isnad lors de la récitation de Hafs en 1417 H, a travaillé comme enseignant et superviseur éducatif avant de devenir superviseur général des écoles privées Muhammad Al-Fatih à Dammam, et est imam de la mosquée Yousef bin Ahmed Kanoo de cette ville. Lors du Ramadan 1430 H (2009), il a dirigé les prières de Tarawih en tant qu'imam invité à la mosquée du Prophète à Médine, et il a publié un Coran murattal enregistré et travaille sur l'adhkar et la ruqya. {cite:wikipedia-saad-al-ghamdi-en} {cite:wikipedia-saad-al-ghamdi-ar}
+Saad bin Saeed bin Saad Al-Ghamdi (né le 7 août 1967) est un imam et récitateur du Coran originaire de la province orientale. Il a terminé sa mémorisation du Coran en 1990 et obtenu l'autorisation pour la chaîne de transmission selon la narration Haf d'Asim en 1417 H. Il a travaillé comme enseignant et superviseur de l'éducation, puis comme superviseur général de l'école privée Muhammad Al-Fateh à Dammam. Il était imam et prédicateur de la mosquée Yusuf bin Ahmad Kanoo à Dammam, a participé comme imam à la prière de Taraweeh à la mosquée du Prophète pendant le Ramadan 1430 H, et a eu des récitations coraniques ainsi que des publications sur les souvenirs et les ruqyah (lectures spirituelles).{cite:wikipedia-saad-al-ghamdi-ar}{cite:wikipedia-saad-al-ghamdi-en}
 
-## Jeunesse et formation
+## Sa naissance et son éducation
 
-Il est né à Dammam, dans la province de l'Est, en 1967. L'article arabe associe le 7 août 1967 à 1 Jumada al-Ula 1387 H, et Wikidata ainsi que l'article français concordent ; la boîte d'information anglaise indique 19 mai 1967, contre son propre texte, qui ne donne que l'année — les archives du musée datent du 7 août 1967 et présentent le conflit dans ses données. Il a reçu son éducation primaire à Dammam, fréquentant l'école primaire Musab bin Umair, puis l'école intermédiaire Al-Faisal, et enfin le lycée Al-Shati. {cite:wikipedia-saad-al-ghamdi-ar} {cite:wikidata-saad-al-ghamdi} {cite:wikipedia-saad-al-ghamdi-en}
+Il est né à Dammam le 7 août 1967, selon le 1 Jumada al-Awwal 1387 H, mentionné dans l'article arabe, ainsi que selon Wikidata ainsi que l'article français ; la boîte d'article en anglais indique le 19 mai 1967, contredisant le texte qui ne mentionne que l'année. Le musée enregistre le 7 août 1967 une mention d'incohérence dans son journal de données. Il étudia tous les niveaux d'éducation à Dammam et participa à des centres d'été, des cercles de mémorisation du Coran et des bibliothèques dédiées au développement des compétences des jeunes, notamment la lecture et le chant. Il commença à chanter au lycée en 1405 H et enregistra des enregistrements des premier et deuxième chants de dammam. Parmi ses chansons les plus célèbres figurent « Notre Seigneur de ce monde est des siècles » et « Étrangers », mais il abandonna le chant au début de ses conférences en 1407 H et se consacra à mémoriser le Coran.{cite:wikipedia-saad-al-ghamdi-ar}{cite:wikidata-saad-al-ghamdi}{cite:wikipedia-saad-al-ghamdi-en}
 
-Il fut diplômé du Collège de charia de l'Université islamique Imam Mohammad ibn Saud à Al-Ahsa, où il révisait et maîtrisait le Coran, et en 1990, à vingt-deux ans, il mémorisa l'intégralité du Coran. L'article arabe ajoute qu'il avait commencé à chanter nasheed au secondaire en 1405 H, enregistré les premières et deuxièmes cassettes Dammam, et quitté le chant au début de ses années universitaires, en 1407 H, pour se consacrer à la mémorisation ; en 1417 H, il reçut son ijaza avec isnad lors de la récitation de Hafs d'Asim. {cite:wikipedia-saad-al-ghamdi-en} {cite:wikipedia-saad-al-ghamdi-ar}
+Il fut diplômé de la Faculté de charia de l'Université islamique Imam Muhammad ben Saoud à Al-Ahsa, se spécialisant dans les Fondamentaux de la religion, en 1410, et la même année acheva la mémorisation complète du Coran.{cite:wikipedia-saad-al-ghamdi-ar}
 
-## Carrière et imamat
+## Le Coran et l'Imamat
 
-Il a travaillé comme enseignant jusqu'en 1995, puis comme superviseur pédagogique pour l'éducation islamique à Dammam jusqu'en 2003 ; il travaille actuellement comme superviseur général des écoles privées Muhammad Al-Fatih à Dammam. L'article arabe ajoute qu'il est également superviseur général du Centre Imam al-Shatibi pour le Coran à Dammam et du Centre Manar al-Huda pour la charia et les cours éducatifs, et membre du comité social de Dammam. {cite:wikipedia-saad-al-ghamdi-en} {cite:wikipedia-saad-al-ghamdi-ar}
+Il fut influencé par les récitations du cheikh Marwan bin Abdul Rahman Al-Qadri, imam et prédicateur de la mosquée Sheikh Ali Al-Majdoui dans le quartier d'Al-Badia à Dammam. En 1411 H, il mena la congrégation lors de la prière de Taraweeh, marquant le début de sa carrière de récitation. Il publia les premières publications, dont les sourates Al-Ahzab et Az-Zumar. Il obtint une licence pour la chaîne de transmission dans la narration Haf d'Asim en 1417 H.{cite:wikipedia-saad-al-ghamdi-ar}
 
-Il fut influencé, selon l'article arabe, par la récitation du Shaykh Marwan ibn Abd al-Rahman al-Qadiri, imam et khatib de la mosquée Shaykh Ali al-Majdu'i dans le district d'Al-Badi'a à Dammam, et en 1411 H il mena le peuple dans la prière de Tarawih — le début de son chemin de récitation — avec sa première libération comprenant la sourate al-Ahzab et la sourate al-Zumar. Au Ramadan 1430 H, il dirigea les prières de Tarawih, servant comme imam invité, dans la mosquée du Prophète. En 2012, il devint imam de la mosquée Yousef bin Ahmed Kanoo à Dammam, tout en dirigeant également les prières dans plusieurs mosquées aux États-Unis, au Royaume-Uni, en Autriche, au Koweït et à Bahreïn. {cite:wikipedia-saad-al-ghamdi-ar} {cite:wikipedia-saad-al-ghamdi-en}
+Il était généralement l'imam de la mosquée Kano, et il dirigeait les prières dans diverses mosquées des pays du Golfe et du monde entier, comme en Autriche, en Amérique et en Angleterre. Il dirigea comme imam à Bahreïn et fut invité à prier à la Grande Mosquée du Koweït, mais les circonstances l'empêchèrent. En 1430, un décret royal fut émis le nommant imam participant à la prière de Taraweeh à la mosquée du Prophète.{cite:wikipedia-saad-al-ghamdi-ar}{cite:wikipedia-saad-al-ghamdi-en}
 
-## Œuvres
+## Ses œuvres
 
-Ses œuvres enregistrées incluent le Coran murattal publié en 1417 H, des versifications et éditions liées à la mémorisation — le Nazm Hidayat al-Murtab d'al-Sakhawi sur des passages similaires du Coran et l'Alfiyya d'al-Irak — une lettre « Au peuple du Coran », l'Adhkar, al-Ruqya al-Shar'iyya, ainsi que les textes d'al-Jazariyya et de Tuhfat al-Atfal. Il a également produit des albums de nasheeds islamiques. {cite:wikipedia-saad-al-ghamdi-ar} {cite:wikipedia-saad-al-ghamdi-en}
+Il a travaillé dans l'enseignement de 1411 à 1415 H, puis comme superviseur de l'éducation islamique en 1416 H. Actuellement, il travaille comme superviseur général de l'école privée Muhammad Al-Fateh à Dammam, superviseur général du Centre Imam Al-Shatibi pour le Coran à Dammam, et superviseur général du Centre Manar Al-Huda pour la charia et les cours d'éducation. Il est imam et prédicateur de la mosquée Yusuf bin Ahmed Kanoo à Dammam ainsi que membre du Comité social de Dammam affilié au Département des affaires sociales.{cite:wikipedia-saad-al-ghamdi-ar}{cite:wikipedia-saad-al-ghamdi-en}
 
-## Parcours de foi
+## Ses publications
 
-Le musée indique sa foi comme inconnue. La boîte d'information de l'article en anglais indique sa jurisprudence comme « Hanbali, Salafi », sans champ de dénomination, sans référence ; la boîte d'information arabe indique son credo comme Ahl al-Sunna wa-l-Jama'a, avec le champ fiqh laissé vide ; les articles en ourdou et français ne mentionnent aucune école pour lui ; Wikidata ne donne que l'islam. Aucun texte d'article n'atteste d'une école personnellement dédiée. Une tradition de la boîte d'information n'est pas due attestations indépendantes. {cite:wikipedia-saad-al-ghamdi-en} {cite:wikipedia-saad-al-ghamdi-ar} {cite:wikidata-saad-al-ghamdi}
+Parmi ses publications : Le Coran récité du Coran, publié en 1417 H ; le poème Hidayat al-Murtab, Ghayat al-Huffaz wa al-Talaba fi Tabyin Mutahashabih al-Kitab par l'imam Ilm al-Din al-Sakhawi ; le poème Alfiyyah al-Iraqi d'al-Hafiz al-Iraqi ; le traité « Ila Ahl al-Qur'an » ; al-Adhkar ; al-Ruqyah al-Shari'ah ; le texte al-Jazariyya ; et le texte Tuhfat al-Atla'l.{cite:wikipedia-saad-al-ghamdi-ar}
+
+## Inscrivez-vous à Iman
+
+Le musée indique son école de pensée comme inconnue. La case d'article en anglais liste sa jurisprudence comme « Hanbali, Salafi » sans secte ni référence ; la case d'article arabe mentionne son credo comme « Ahl al-Sunnah wa al-Jama'ah », donc la section jurisprudence est vide ; les articles en ourdou et français ne mentionnent pas l'école ; et Wikidata ne mentionne que l'islam. Il n'existe aucun texte nommant l'école elle-même. Donc copier une case ne signifie pas deux témoignages indépendants.{cite:wikipedia-saad-al-ghamdi-ar}{cite:wikipedia-saad-al-ghamdi-en}{cite:wikidata-saad-al-ghamdi}
 
 ## Sources
 
-- Les entités sources définies citées ci-dessus, enregistrées dans `data/source/`.
-- Les révisions de cet article doivent être datées et doivent indiquer la source qui a modifié chaque fait.
+- Les entités de ressources définies ci-dessus sont listées dans `data/source/`.
+- Cette révision de l'article doit être datée et citer la source qui a modifié chaque incident.

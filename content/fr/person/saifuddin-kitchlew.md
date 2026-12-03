@@ -2,33 +2,33 @@
 id: person/saifuddin-kitchlew
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/saifuddin-kitchlew.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/saifuddin-kitchlew.md}
 ---
 
-# Saifuddin Kitchlew
+# Saif al-Din Ketchlu
 
-Le Dr Saifuddin Kitchlew (15 janvier 1888 – 9 octobre 1963) était un militant pour l'indépendance indienne, avocat et homme politique, surtout connu pour les manifestations du Pendjab en 1919 qui conduisirent au massacre de Jallianwala Bagh {cite:wikipedia-saifuddin-kitchlew-en}. Il fut membre fondateur de Jamia Millia Islamia et, plus tard, un leader du mouvement pacifiste, recevant le Prix Staline de la paix en 1952 {cite:wikipedia-saifuddin-kitchlew-en}.
+Le Dr Saifuddin Ketchlo (15 janvier 1888 – 9 octobre 1963) était un militant pour l'indépendance indienne, avocat et homme politique, surtout connu pour les manifestations du Pendjab en 1919 qui ont conduit au massacre de Jallianwala Bagh {cite:wikipedia-saifuddin-kitchlew-en}. Il fut l'un des fondateurs de l'Université islamique Millia, qui était alors un leader du mouvement pacifiste, recevant le Prix Staline de la paix en 1952 {cite:wikipedia-saifuddin-kitchlew-en}. Elle ne contient pas d'article sur Wikipédia en arabe ; cette page est rédigée à partir d'articles en anglais et en ourdou.
 
-## Jeunesse
+## Origine
 
-Il naquit à Amritsar dans une famille cachemirienne du clan Kitchlew ; son père Azizuddin, commerçant de pachmina et de safran, appartenait à une famille pandit kashmiri Baramulla qui s'était convertie à l'islam depuis l'hindouisme des générations plus tôt {cite:wikipedia-saifuddin-kitchlew-en}. Il fréquenta l'Islamia High School à Amritsar, obtint une licence à Cambridge et un doctorat dans une université allemande, puis retourna pratiquer le droit à Amritsar {cite:wikipedia-saifuddin-kitchlew-en}.
+Il est né à Amritsar dans une famille cachemirienne du clan Kutchlu ; son père, Azizuddin, était un marchand de pachmina et de safran issu de la famille pandit cachemirienne de Paramulla, qui avait adopté l'islam plusieurs générations plus tôt {cite:wikipedia-saifuddin-kitchlew-en}. Il a étudié dans un lycée islamique à Amritsar, obtenu une licence à Cambridge et un doctorat dans une université allemande, puis est retourné exercer le droit à Amritsar {cite:wikipedia-saifuddin-kitchlew-en}.
 
 ## 1919 et Jallianwala Bagh
 
-Attiré par le nationalisme par le tollé suscité par les lois Rowlatt, il fut élu commissaire municipal d'Amritsar en 1919, abandonna sa pratique pour le mouvement indépendantiste et rejoignit le Comité national du Khilafat {cite:wikipedia-saifuddin-kitchlew-en}. Le 10 avril 1919, lui et le Dr Satyapal furent secrètement déportés à Dharamsala ; la réunion de protestation qui se tint à Jallianwala Bagh le 13 avril contre leur arrestation et celle de Gandhi fut prise pour cible par les troupes du général Dyer {cite:wikipedia-saifuddin-kitchlew-en}{cite:wikipedia-saifuddin-kitchlew-ur}.
+Il s'est intéressé au nationalisme à la suite du choc de la loi Rollat, si bien qu'il a été élu commissaire municipal d'Amritsar en 1919, a quitté la pratique du droit pour le mouvement indépendantiste et a rejoint le Comité de succession de toute l'Inde {cite:wikipedia-saifuddin-kitchlew-en}. Le 10 avril 1919, il fut secrètement exilé avec le Dr Satyapal à Dharamsala ; une réunion de protestation a eu lieu à Jallianwala Bagh le 13 avril contre leur arrestation et celle de Gandhi, et les forces du général Dyer l'ont fusillé {cite:wikipedia-saifuddin-kitchlew-en}{cite:wikipedia-saifuddin-kitchlew-ur}.
 
 ## Carrière politique
 
-Il a pris la tête du Comité du Congrès provincial du Pendjab et est devenu secrétaire général du Comité du Congrès de toute l'Inde en 1924, a présidé le comité d'accueil de la session du Congrès de Lahore 1929–30, a fondé le quotidien ourdou Tanzim et le Swaraj Ashram à Amritsar, et a passé environ quatorze ans dans les prisons britanniques durant les luttes de 1930–34 {cite:wikipedia-saifuddin-kitchlew-en}. Il siégea au comité fondateur de la Jamia Millia Islamia en 1920 {cite:wikipedia-saifuddin-kitchlew-en}. Il prôna un nationalisme indien uni et s'opposa jusqu'à la fin à la partition de l'Inde, qualifiant son acceptation de renonciation au nationalisme au profit du communautarisme {cite:wikipedia-saifuddin-kitchlew-en}. Après que sa maison d'Amritsar eut été incendiée lors des émeutes de 1947, il déménagea à Delhi, quitta le Congrès, se rapprocha du Parti communiste indien et dirigea le Conseil de la paix pan-indien ainsi que le travail indien du Conseil mondial de la paix {cite:wikipedia-saifuddin-kitchlew-en}.
+Il devint président du comité régional de la conférence du Pendjab et devint secrétaire général du comité de la conférence de toute l'Inde en 1924, dirigea le comité pour la session de Lahore de 1929 à 1930, fonda le quotidien ourdou « Nazm » et le « Suraj Ashram » à Amritsar, et passa environ quatorze ans en prison britannique durant la lutte de 1930 à 1934 {cite:wikipedia-saifuddin-kitchlew-en}. Il siégea également au comité fondateur de l'Université islamique nationale en 1920. {cite:wikipedia-saifuddin-kitchlew-en}. Il défendit le patriotisme indien uni et s'opposa jusqu'au bout à la partition de l'Inde, décrivant son acceptation comme une reddition au nationalisme face au sectarisme {cite:wikipedia-saifuddin-kitchlew-en}. Après que sa maison à Amritsar eut brûlé lors des émeutes de 1947, il déménagea à Delhi, quitta le Congrès, se rapprocha du Parti communiste indien et dirigea le Conseil de paix pan-indien {cite:wikipedia-saifuddin-kitchlew-en}.
 
-## La foi, comme l'attestent les sources
+## La religion telle qu'attestée par les sources
 
-L'article en anglais relate la conversion de sa famille à l'hindouisme des générations avant sa naissance — histoire familiale — et le classe parmi les musulmans cachemiris et indiens ; l'article en ourdou le qualifie de leader du nationalisme musulman en Asie du Sud {cite:wikipedia-saifuddin-kitchlew-ur}. Aucun article ne nomme une école pour l'homme lui-même, et Wikidata indique sa religion uniquement comme islam {cite:wikidata-saifuddin-kitchlew}. Les données du musée laissent donc son école inconnue et expose précisément les preuves.
+Des articles en anglais relatent la conversion de sa famille à l'islam plusieurs générations avant sa naissance — histoire familiale — et le classent parmi les musulmans cachemiris et indiens ; Les articles en ourdou le décrivent comme un leader du nationalisme musulman en Asie du Sud {cite:wikipedia-saifuddin-kitchlew-ur}. Il n'existe aucun article mentionnant la doctrine de cet homme elle-même, et Wikidata ne mentionne que sa religion, « l'islam ». {cite:wikidata-saifuddin-kitchlew}. Ainsi, les archives du musée maintiennent sa doctrine inconnue, tout en présentant les preuves telles quelles.
 
-Il mourut à Delhi le 9 octobre 1963, laissant derrière lui son fils Toufique et cinq filles {cite:wikipedia-saifuddin-kitchlew-en}. Kitchlu Nagar à Ludhiana et Kitchlu Chowk à Amritsar portent son nom, et Jamia Millia Islamia créa la chaire Saifuddin Kitchlew en 2009 {cite:wikipedia-saifuddin-kitchlew-en}.
+Il mourut à Delhi le 9 octobre 1963 {cite:wikipedia-saifuddin-kitchlew-en}. L'église porte le nom de Ketchlu Nagar à Ludhiana et de Ketchlo Chok à Amritsar, et l'Université Islamique Millia a créé la chaire Saifuddin Ketchlu en 2009. {cite:wikipedia-saifuddin-kitchlew-en}.
 
 ## Sources
 
-- Les entités sources définies citées ci-dessus, enregistrées dans `data/source/`.
-- Les révisions de cet article doivent être datées et doivent indiquer la source qui a modifié chaque fait.
+- Les entités sources mentionnées ci-dessus sont listées dans `data/source/`.
+- Cette révision de l'article doit être datée et citer la source qui a modifié chaque incident.

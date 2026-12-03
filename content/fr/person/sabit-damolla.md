@@ -2,29 +2,29 @@
 id: person/sabit-damolla
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/sabit-damolla.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/sabit-damolla.md}
 ---
 
-# Sabit Damolla
+# Thabet Damla Abdul Baqi
 
 ## Résumé
-Sabit Damolla Abdulbaqi (juin 1883 – juillet 1934) était un érudit ouïghoure et un dirigeant indépendantiste qui devint le premier et unique Premier ministre de la Première République du Turkestan oriental, proclamée à Kashgar le 12 novembre 1933. Capturé après l'effondrement de la république, il aurait été exécuté par pendaison en juillet 1934. {cite:wikipedia-sabit-damolla-en} {cite:wikipedia-sabit-damolla-zh}
+Thabet Damla Abdul Baqi (juin 1883 – juillet 1934) était un érudit et un dirigeant indépendantiste ouïghour, qui devint le premier et unique Premier ministre de la République du Turkestan oriental, proclamé à Kashgar le 12 novembre 1933. Après la chute de la république, il fut arrêté, et les archives indiquent qu'il fut exécuté par pendaison en juillet 1934. {cite:wikipedia-sabit-damolla-en} {cite:wikipedia-sabit-damolla-zh}
 
-Il n'existe aucun article en arabe ou en ourdou à son sujet ; cette page repose sur les articles en anglais et en chinois, tels qu'indiqués dans ses sources.
+Il n'existe aucun article en arabe ou en ourdou à ce sujet ; cette page est basée sur des articles en anglais et en chinois mentionnés dans la source.
 
-## Formation et voyages
-Il naquit à Atush (Artux) dans le vilayet de Kashgar au Xinjiang en juin 1883. Il reçut une éducation religieuse et étudia à l'Académie de politique et de droit du Xinjiang ; le titre de Damolla désigne un mollah et enseignant érudit. Il voyagea beaucoup — en Arabie Saoudite, en Turquie, en Égypte et en Union soviétique — rencontrant, selon l'article anglais, de nombreux dignitaires politiques et religieux et revenant au Xinjiang via l'Inde en 1932 pour œuvrer à l'indépendance du Turkestan oriental. {cite:wikipedia-sabit-damolla-en}
+## Composition et parcours
+Il naquit à Atush (Artux) dans la province de Kashgar, Xinjiang, en juin 1883. Il reçut une éducation religieuse et étudia à l'Académie de politique et de droit du Xinjiang ; le titre « Damla » signifie un grand érudit chevronné. Il voyagea beaucoup — en Arabie Saoudite, en Turquie, en Égypte et en Union soviétique — et, selon des articles anglais, rencontra de nombreuses personnalités politiques et religieuses, puis retourna au Xinjiang via l'Inde en 1932 pour œuvrer à l'indépendance du Turkestan oriental. {cite:wikipedia-sabit-damolla-en}
 
 ## Premier ministre
-La République islamique turquique du Turkestan oriental fut proclamée à Kashgar le 12 novembre 1933, avec Khoja Niyaz nommé président par contumace et Sabit Damolla premier ministre ; une fuite gouvernementale de Kashgar à Yengisar le 10 février 1934, attaquée par les forces de Ma Zhancang, mit en pratique fin à la république, dont les restes furent dissous le 16 avril 1934. Il se dirigea ensuite vers Aksu, fut encerclé et capturé par les troupes de Khoja Niyaz fin avril 1934, puis remis à Sheng Shicai. {cite:wikipedia-sabit-damolla-en}
+La République islamique du Turkestan oriental fut proclamée à Kashgar le 12 novembre 1933, avec Khoja Niyaz nommé président absent et Thabet Damla premier ministre ; la république prit fin de fait lorsque le gouvernement fuya Kashgar vers Yingisar le 10 février 1934, fut attaqué par les forces de Ma Changtsang, et les restes furent dissous le 16 avril 1934. Elle se dirigea ensuite vers Aksu, où elle fut assiégée par les forces de Khoja Niaz et sa famille fin avril 1934 et remise à Sheng Shicai. {cite:wikipedia-sabit-damolla-en}
 
 ## Décès
-L'article anglais, citant Forbes's Warlords and Muslims in Chinese Central Asia (p. 123), rapporte qu'il fut exécuté par pendaison à Aksu en juillet 1934. Le même article conserve également une allégation ultérieure selon laquelle Sheng Shicai l'aurait plutôt retenu secrètement à Ürümqi — un passage lié aux événements de 1944 — et la boîte d'information de l'article chinois indique également son lieu de décès comme étant Dihua (Ürümqi) en 1934. Le registre du musée indique que la mort est en juillet 1934 après Forbes, marquée comme débattue car les deux récits sont en conflit sur le lieux. {cite:wikipedia-sabit-damolla-en} {cite:wikipedia-sabit-damolla-zh}
+L'article en anglais, basé sur Forbes dans son livre « Warlords and Muslims in Chinese Central Asia » (p. 123), mentionne qu'il fut pendu à Aksu en juillet 1934. Le même article indiqua plus tard que Sheng Shicai l'avait secrètement emprisonné à Urumqi — une section liée aux événements de 1944 — et que la boîte d'information de l'article chinois mentionne également Dihua (Urumqi), le lieu où il mourut en 1934. Les registres de décès du musée attestent de juillet 1934 selon Forbes, qui est considéré comme contesté en raison de divers documents concernant le lieu. {cite:wikipedia-sabit-damolla-en} {cite:wikipedia-sabit-damolla-zh}
 
 ## Foi
-Sa foi est enregistrée comme inconnue, non ébranlée. Aucune source ne cite une école ou un ordre légal pour lui : l'article anglais le qualifie (citant Tursun 2014) de jadidiste — membre du mouvement moderniste musulman d'Asie centrale, un descripteur de mouvement plutôt qu'une école — la boîte d'information chinoise ne donne sa religion que comme « islam » en général, et la valeur religieuse de Wikidata est également « islam » en général. Son apprentissage et son bureau indiquent ce qu'il faisait, pas l'école à laquelle il appartenait. {cite:wikipedia-sabit-damolla-en} {cite:wikipedia-sabit-damolla-zh} {cite:wikidata-sabit-damolla}
+Il a consigné sa doctrine anonymement, sans bannières. Il n'existe aucune source qui mentionne des écoles ou des méthodes de jurisprudence à cet effet : l'article anglais (basé sur Torson 2014) l'appelle Jadidi — c'est-à-dire islamique du Mouvement réformiste en Asie centrale, décrivant un mouvement non confessionnel — et la boîte d'information chinoise ne mentionne sa religion que comme « islam » en général, et Wikidata respecte cette religion ainsi que « l'islam » en général. Ses connaissances et sa position indiquent ce qu'il fait, pas la secte qu'il suit. {cite:wikipedia-sabit-damolla-en} {cite:wikipedia-sabit-damolla-zh} {cite:wikidata-sabit-damolla}
 
 ## Sources
-- Les entités sources définies citées ci-dessus, enregistrées dans `data/source/`.
-- Les révisions de cet article doivent être datées et doivent indiquer la source qui a modifié chaque fait.
+- Les entités de ressources définies ci-dessus sont listées dans `data/source/`.
+- Cette révision de l'article doit être datée et citer la source qui a modifié chaque incident.
