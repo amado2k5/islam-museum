@@ -2,9 +2,23 @@
 id: place/tigris
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/place/tigris.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/place/tigris.md}
 ---
 
-## Dalam kamus negara Yaqut
-Yaqut mengenal Tigris sebagai sungai Baghdad, dan tidak termasuk huruf 'alif' atau 'lam'. Dilaporkan dari Hamza bahwa sungai ini ditransliterasi dari 'Dild' dan memiliki dua nama lain dalam bahasa Persia yang berarti 'sungai kecil.' {cite:mujam-al-buldan-sader-1995 2 p.440} Kemudian ia menceritakan dari Abu Abdullah al-Marzubani sebuah teks yang dikaitkan dengan Al-Kasrawi yang menggambarkan muara sungai dari Ain Dijlah dekat Amad dan sungai-sungai serta lembah yang mengalir ke sana, termasuk Zab Besar dan Zab Bawah, ke Samarra. {cite:mujam-al-buldan-sader-1995 2 p.441} Ia juga menyatakan bahwa asalnya berasal dari sebuah gunung dekat Amad dekat benteng Dhu al-Qarnayn, dan bahwa sungai ini melewati Miafariqin, Hasn Kifa, Jazirat Ibn Umar, Mosul, Tikrit, Baghdad, Wasit, Basra, dan Abadan, kemudian mengalir ke Laut Hindia, dan setelah Wasit sungai ini terbagi menjadi lima sungai besar. {cite:mujam-al-buldan-sader-1995 2 p.441} Ia menceritakan dari Ibn Abbas sebuah laporan bahwa Tuhan mengilhami Daniel untuk menggali dua sungai, mengatakan bahwa Tigris Al-Awrah adalah nama Tigris Basra. Ia kemudian mengutip ayat-ayat dari Abu Al-Ala Al-Ma'arri, Al-Tanukhi, dan lainnya yang menggambarkannya, serta menyebutkan bahwa Tigris juga merupakan tempat di gurun Arab. {cite:mujam-al-buldan-sader-1995 2 p.442}
+## Kesimpulan
+Tigris adalah sungai besar yang mengalir melalui tanah Mesopotamia. Yaqut menyebutnya 'Sungai Baghdad,' dan tidak tercakup oleh huruf 'alif' atau 'lam'. Sungai ini memiliki nama lain termasuk Arnak Rouj dan Kodak Darya, yang berarti 'laut kecil'; sungai ini melewati Wasit, yang berdiri di kedua sisi dan dihubungkan oleh jembatan besar.
+
+## Lokasi dan latar
+Sungai Tigris muncul dalam Kamus Negara, yang menyediakan entri linguistik dan geografis yang menyebutkan nama, makna, dan sumber atau sumber pertamanya, serta dalam Nuzhat al-Mushtaq yang menggambarkan Wasit dan tanah yang dilalui sungai tersebut. Menurut Yaqut, pintu keluar pertama Sungai Tigris dari mata air yang disebut Tigris adalah perjalanan dua setengah hari dari Amad.
+
+## Dalam teks-teks
+Yaqut mengatakan dalam entri itu: "Sungai Baghdad, jangan masuk dengan huruf pasti 'lam' atau 'lam'. Hamza berkata: 'Tigris diarabadikan dengan nama 'Dilad,' dan memiliki nama lain." {cite:mujam-al-buldan-sader-1995 2 p.440}.
+Kursus pertamanya disebutkan: "Sungai Tigris dalam perjalanan dua setengah hari dari Amed dari tempat yang dikenal sebagai Bahlours, dari sebuah gua gelap, dan yang pertama" dari keluarnya dari tempat yang dikenal sebagai Mata Air Tigris {cite:mujam-al-buldan-sader-1995 2 p.440}.
+Al-Idrisi menggambarkan dua kota Wasit: "Dan dua kota Wasit di kedua sisi Sungai Tigris, dengan sebuah jembatan besar dibangun di atas jembatan di antara mereka." {cite:nuzhat-al-mushtaq-2002 p. 380}.
+
+## Catatan untuk Penyidik
+- Entri Yaqut memadukan deskripsi, nama, dan sumber sungai; bagian-bagian tersebut dikutip seperti yang ditemukan dalam survei, dan beberapa dimulai atau diakhiri di tengah kalimat.
+- Frasa 'pintu keluar pertama' dipahami dari konteks pintu masuk sebagai aliran sungai yang tampak pertama, dan kata-kata dalam teks yang dibaca terfragmentasi.
+- Nama sungai lain (Arnak Rouge dan Kodak Darya) berasal dari Yaqut menurut para sejarawan, dan bukan nama Arab yang umum.

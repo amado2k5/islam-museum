@@ -2,16 +2,21 @@
 id: place/udhayb
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/place/udhayb.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/place/udhayb.md}
 ---
-## Ringkasan
-Adhib adalah sebuah tahap di titik terendah gunung di jalan dari kota ke tetangga, dan menurut Al-Idrisi, terdapat sumur khusus dengan air minum yang segar. {cite:nuzhat-al-mushtaq-2002 p. 144}
 
-Jalan dari kota dimulai dari Dhi Khashab, sebuah tahap, kemudian mencapai Adhib, kemudian ke Al-Jayar. Al-Jayar adalah desa yang padat penduduk dan makmur di tepi Laut Garam. Sebelumnya, kota ini adalah kota dekat Jeddah, yang merupakan gerbang kota, sering dikunjungi dengan perahu dan berangkat, dan tidak memiliki perdagangan besar. {cite:nuzhat-al-mushtaq-2002 p. 144}
+## Kesimpulan
+Adhib adalah stasiun di jalan dari kota ke pantai, setelah Dhi Khashab dalam satu tahap; stasiun ini terletak di kaki gunung dan memiliki sumur minum segar khusus, dan dari sana ke tetangga di panggung pantai laut asin.
 
-Dari tetangga ke Jeddah, sekitar sepuluh hari melalui darat sepanjang pantai, dengan laut kadang lebih jauh dan kadang lebih dekat. Sebagian besar tahap ini berada di pasir kering dan jalan yang dipelajari, di mana laut dan pegunungan disimpulkan. {cite:nuzhat-al-mushtaq-2002 p. 144}
+## Lokasi dan latar
+Kota ini muncul dalam 'Nuzhat al-Mushtaq' di sepanjang rute dari Madinah ke pantai barat, antara Dhi Khashab dan Al-Jar di pesisir Laut Garam. Catatan mencatatnya sebagai stasiun di jalan Taif dari Jeddah, sementara teks Al-Dusayh menempatkannya sebagai jalan menuju Madinah — perbedaan rute yang kita catat dalam catatan.
 
-Al-Idrisi menyebutkan 'Athayb lain dekat Al-Qadisiyyah di Irak, di awal garis gurun, yang merupakan tempat berbeda. {cite:nuzhat-al-mushtaq-2002 p. 383}
+## Dalam teks-teks
+Al-Idrisi berkata di jalan: "Jalan dari Madinah ke jalan itu menghubungkan Madinah ke (Dhu) Khashb adalah sebuah panggung, dan dari sana. Ke Adhib adalah sebuah panggung di kaki gunung dengan beberapa panci air minum segar. Dan dari sana ke tetangga ada sebuah panggung." {cite:nuzhat-al-mushtaq-2002 p. 144}.
 
-Yaqut al-Hamawi menyebutkan sebuah desa bernama Al-Athaybah di antara tetangga dan Yanbu. {cite:mujam-al-buldan-yaqut p. 332}
+## Catatan untuk Penyidik
+- Teks Al-Dusiyah menempatkan 'Atheeb di jalan dari Madinah ke sana,' yang berarti dari Madinah ke pantai; sementara ringkasan catatan menggambarkannya sebagai panggung di jalan Taif dari Jeddah. Kedua arah tersebut tidak identik: deskripsi telah dikoreksi pada teks yang dibaca dan catatan ketidaksepakatan.
+- Dalam teks survei, terdapat tanda baca yang tidak jelas (ع. dan dari itu.) ; dipertahankan seperti diterima.
+- "Sumur tertentu" dalam teks ("lepuhan spesifik" dalam survei) digambarkan memiliki air tawar; al-Idrisi tidak menyebutkan hal lain tentang stasiun tersebut.

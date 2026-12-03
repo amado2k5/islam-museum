@@ -2,13 +2,13 @@
 id: place/qal-at-ja-bar
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/place/qal-at-ja-bar.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/place/qal-at-ja-bar.md}
 ---
-## Ringkasan
-Kastil Ja'bar adalah sebuah benteng di tepi Sungai Efrat di utara Suriah. Yaqut dikenal karena lokasinya yang berhadapan dengan Siffin dan nama pemiliknya, sehingga dinamai menurut namanya. {cite:mujam-al-buldan-sader-1995 4 p.390}
+## Ikhtisar
+Kastil Ja'bar adalah sebuah benteng di Sungai Efrat di utara Suriah. Yaqut mengidentifikasi ini berdasarkan lokasinya yang berseberangan dengan Siffin dan dari orang yang mengambilnya serta memberinya nama. {cite:mujam-al-buldan-sader-1995 4 p.390}
 
 ## Dalam kamus negara
-Yaqut mengatakan bahwa benteng Ja'bar berada di tepi Sungai Efrat, berseberangan dengan Siffin, tempat pertempuran antara Muawiyah dan Ali ibn Abi Talib terjadi. Disebutkan bahwa benteng ini awalnya dikenal sebagai Dawsar, kemudian dimiliki oleh seorang pria dari Banu Numayr bernama Ja'bar ibn Malik, yang menguasainya, dan dinamai menurut namanya. {cite:mujam-al-buldan-sader-1995 4 p.390}
+Ya'qub mengatakan bahwa Kastil Ja'bar terletak di Sungai Efrat berseberangan dengan dua Siff, tempat pertempuran antara Muawiya dan Ali ibn Abi Talib. Ia mengatakan bahwa awalnya dikenal sebagai Al-Dur, hingga seorang pria dari Banu Numayr bernama Ja'bar ibn Malik merebutnya, menaklukkannya, dan dinamai menurut namanya. {cite:mujam-al-buldan-sader-1995 4 p.390}
 
-Di pintu masuk 'Deir Hafir,' Yaqut menyertakan bait-bait karya Qaysarani yang memuji Ali ibn Malik ibn Salim al-Aqili, pemilik Kastil Ja'bar, menyebut Bals, Deir Hafir, dan Sungai Efrat, yang menunjukkan bahwa benteng tersebut saat itu adalah kediaman seorang pangeran dari Banu Aqil. {cite:mujam-al-buldan-sader-1995 4 p.504}
+Di bawah pintu masuk "Deir Hafir," Yaqub mengutip ayat-ayat dari Al-Qaysarani yang memuji Ali ibn Malik ibn Sulaym al-Aqili, penguasa Benteng Ja'bar, menyebutkan Palis, Deir Havir, dan Sungai Efrat, yang menunjukkan bahwa benteng tersebut saat itu adalah tempat pemerintahan penguasa Banu Aqil. {cite:mujam-al-buldan-sader-1995 4 p.504}

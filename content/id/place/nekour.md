@@ -2,8 +2,8 @@
 id: place/nekour
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/place/nekour.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/place/nekour.md}
 ---
 ## Ikhtisar
 Nakur adalah kota kuno yang terletak di pesisir Rif di sisi lain Maroko, di antara dua sungai, salah satunya juga disebut Nakur, dan sumbernya berasal dari tanah Kazanaya, menurut Ibn Khaldun. Kota ini merupakan pusat Kerajaan Banu Salih bin Mansur al-Ghamara. {cite:tarikh-ibn-khaldun-ibar p.1662-1663}
