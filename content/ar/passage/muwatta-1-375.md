@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-01-salat|الموطأ، كتاب الصلاة]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/muhammad-ibn-amr-ibn-hazm|muhammad ibn amr ibn hazm]]، و[[person/rabia-ibn-abi-abd-al-rahman|rabia ibn abi abd al rahman]]. ويُبنى عليه في أبواب [[practice/salah|الصلاة]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 1.375. {cite:muwatta-maruf-1997 1.375} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 1.375}

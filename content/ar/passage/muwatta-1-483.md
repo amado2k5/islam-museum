@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-01-salat|الموطأ، كتاب الصلاة]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/ata-ibn-yasar|عطاء بن يسار]]، و[[building/prophets-mosque|المسجد النبوي]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 1.483. {cite:muwatta-maruf-1997 1.483} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 1.483}

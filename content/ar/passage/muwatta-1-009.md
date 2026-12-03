@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-01-salat|الموطأ، كتاب الصلاة]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/abu-hurayra|أبو هريرة]]، و[[person/abdallah-ibn-rafi-mawla-umm-salama|abdallah ibn rafi mawla umm salama]]، و[[person/yazid-ibn-ziyad-al-madani|yazid ibn ziyad al madani]]، و[[person/umm-salama|أم سلمة هند بنت أبي أمية]]. ويُبنى عليه في أبواب [[practice/salah|الصلاة]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 1.9. {cite:muwatta-maruf-1997 1.9} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 1.9}

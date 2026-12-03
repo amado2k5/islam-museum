@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-01-salat|الموطأ، كتاب الصلاة]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/umar-ibn-al-khattab|عمر بن الخطاب]]، و[[person/salim-ibn-abd-allah-ibn-umar|سالم بن عبد الله بن عمر بن الخطاب]]، و[[person/abu-al-nadr-salim-ibn-abi-umayya|abu al nadr salim ibn abi umayya]]، و[[place/al-butayha-medina|al butayha medina]]، و[[building/prophets-mosque|المسجد النبوي]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 1.484. {cite:muwatta-maruf-1997 1.484} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 1.484}

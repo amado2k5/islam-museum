@@ -30,6 +30,7 @@ def waiting():
 
 def main():
     last_result, n_res = time.time(), 0
+    tried = set()  # slugs already offered once: draft-orders may refuse one (thin dossier), which must not block the rest
     while True:
         subprocess.run([sys.executable, SYNC, "sync"], capture_output=True)
         res = len(glob.glob(os.path.join(PG, "vast", "results", "*.json")))
@@ -40,10 +41,11 @@ def main():
         if w < 40:
             have = {os.path.basename(f).split("__")[1] for f in glob.glob(os.path.join(BR, "to-vast", "work", "*__draft-*.json"))}
             have |= {os.path.basename(f).split("__")[1] for f in glob.glob(os.path.join(BR, "to-vast", "hold", "*.json"))}
-            todo = [os.path.basename(f)[:-5] for f in sorted(glob.glob(os.path.join(PG, "claude", "dossiers", "person", "*.yaml"))) if os.path.basename(f)[:-5] not in have]
+            todo = [os.path.basename(f)[:-5] for f in sorted(glob.glob(os.path.join(PG, "claude", "dossiers", "person", "*.yaml"))) if os.path.basename(f)[:-5] not in have and os.path.basename(f)[:-5] not in tried]
             if todo:
                 ns = "feed" + time.strftime("%H%M")
                 subprocess.run([sys.executable, SYNC, "draft-orders", ns, *todo[:60]], capture_output=True)
+                tried.update(todo[:60])
                 added = len(todo[:60]) * 2
         st = os.path.join(BR, "status", "vast.md")
         age = int((time.time() - os.path.getmtime(st)) / 60) if os.path.exists(st) else -1

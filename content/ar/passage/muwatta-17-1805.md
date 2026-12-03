@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-17-buyu|الموطأ، كتاب البيوع]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/malik-ibn-anas|مالك بن أنس]]، و[[person/muhammad-ibn-shihab-al-zuhri|محمد بن شهاب الزهري]]، و[[person/abd-al-rahman-ibn-awf|عبد الرحمن بن عوف]]، و[[person/abu-salama-ibn-abd-al-rahman-ibn-awf|abu salama ibn abd al rahman ibn awf]]. ويُبنى عليه في أبواب [[concept/bay|bay]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 1805. {cite:muwatta-maruf-1997 1805} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 1805}

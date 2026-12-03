@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-14-nikah|الموطأ، كتاب النكاح]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/ishaq-ibn-abdallah-ibn-abi-talha|ishaq ibn abdallah ibn abi talha]]، و[[person/anas-ibn-malik|أنس بن مالك]]. ويُبنى عليه في أبواب [[concept/nikah|nikah]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 1574. {cite:muwatta-maruf-1997 1574} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 1574}

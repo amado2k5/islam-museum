@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-12-aqiqa|الموطأ، كتاب العقيقة]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/zayd-ibn-aslam|zayd ibn aslam]]، و[[person/ibn-abd-al-barr|ابن عبد البر]]. ويُبنى عليه في أبواب [[practice/aqiqa|aqiqa]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 1441. {cite:muwatta-maruf-1997 1441} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 1441}

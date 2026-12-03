@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-12-aqiqa|الموطأ، كتاب العقيقة]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/jafar-al-sadiq|جعفر بن محمد الصادق]]، و[[person/fatima|فاطمة بنت محمد]]، و[[person/husayn-ibn-ali|الحسين بن علي]]. ويُبنى عليه في أبواب [[practice/aqiqa|aqiqa]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 1442. {cite:muwatta-maruf-1997 1442} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 1442}

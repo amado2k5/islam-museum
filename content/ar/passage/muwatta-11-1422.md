@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-11-sayd|الموطأ، كتاب الصيد]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/saad-ibn-abi-waqqas|سعد بن أبي وقاص]]. ويُبنى عليه في أبواب [[practice/sayd|sayd]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 1422. {cite:muwatta-maruf-1997 1422} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 1422}

@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-01-salat|الموطأ، كتاب الصلاة]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/muhammad|محمد]]، و[[person/abu-qatada-cousin-of-kaab|أبو قتادة ⁦(ابن عم كعب بن مالك)⁩]]، و[[person/amr-ibn-sulaym-al-zuraqi|amr ibn sulaym al zuraqi]]، و[[person/amir-ibn-abdallah-ibn-al-zubayr|amir ibn abdallah ibn al zubayr]]. ويُبنى عليه في أبواب [[practice/salah|الصلاة]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 1.447. {cite:muwatta-maruf-1997 1.447} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 1.447}

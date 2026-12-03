@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 مصدره [[work/sahih-muslim|صحيح مسلم]]. يذكر [[person/muhammad|محمد]]، و[[person/abu-qatada-al-ansari|abu qatada al ansari]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/sahih-muslim|صحيح مسلم]]، ومرجعه في سجلاته 1162. {cite:sahih-muslim 1162} ويصنفه سجل المتحف بأنه حديث أو أثر. {cite:sahih-muslim 1162} ونصه في سجل المتحف مقروء آليا من نسخة مصورة للكتاب. {cite:sahih-muslim 1162}

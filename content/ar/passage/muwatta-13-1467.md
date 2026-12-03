@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-13-faraid|الموطأ، كتاب الفرائض]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/zayd-ibn-aslam|zayd ibn aslam]]، و[[person/umar-ibn-al-khattab|عمر بن الخطاب]]. ويُبنى عليه في أبواب [[concept/faraid|faraid]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 1467. {cite:muwatta-maruf-1997 1467} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 1467}

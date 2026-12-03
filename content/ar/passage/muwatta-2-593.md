@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-02-janaza|الموطأ، كتاب الجنائز]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/abu-bakr|أبو بكر الصديق]]، و[[person/asma-bint-umays|أسماء بنت عميس]]، و[[person/abdallah-ibn-abi-bakr-hazm|عبد الله بن أبي بكر بن حزم]]، و[[event/death-of-abu-bakr|وفاة أبي بكر الصديق]]. ويُبنى عليه في أبواب [[practice/ghusl-al-mayyit|ghusl al mayyit]]، و[[practice/ghusl|ghusl]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 593. {cite:muwatta-maruf-1997 593} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 593}

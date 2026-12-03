@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-01-salat|الموطأ، كتاب الصلاة]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/saad-ibn-abi-waqqas|سعد بن أبي وقاص]]، و[[person/musab-ibn-sad-ibn-abi-waqqas|musab ibn sad ibn abi waqqas]]، و[[person/ismail-ibn-muhammad-ibn-sad|ismail ibn muhammad ibn sad]]. ويُبنى عليه في أبواب [[practice/wudu|wudu]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 1.101. {cite:muwatta-maruf-1997 1.101} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 1.101}
