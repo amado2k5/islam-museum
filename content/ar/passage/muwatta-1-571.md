@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-01-salat|الموطأ، كتاب الصلاة]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/muhammad|محمد]]، و[[person/aisha|عائشة بنت أبي بكر]]، و[[person/muhammad-ibn-ibrahim-al-taymi|muhammad ibn ibrahim al taymi]]، و[[person/yahya-ibn-said-al-ansari|يحيى بن سعيد بن قيس الأنصاري]]، و[[person/al-tirmidhi-muhammad-ibn-isa|الترمذي محمد بن عيسى]]، و[[person/ibn-abd-al-barr|ابن عبد البر]]. ويُبنى عليه في أبواب [[practice/dua|dua]]، و[[practice/qiyam-al-layl|qiyam al layl]].
+
+## في موسوعة المحتوى الإسلامي
+تصنف موسوعة المحتوى الإسلامي هذا الحديث في الأبواب الآتية: الفقه، الصلاة، أذكار الصلاة. وتذكر البطاقة في تخريجه: رواه مسلم. وتصفه بقولها: حديث صحيح. {cite:islamenc 101/8547}

@@ -63,3 +63,22 @@
 - 2026-12-03 | islamenc-115-3 | 24 records from islamenc.com encyclopedia cards enc-cards/115 (second pass)
 - 2026-12-03 | islamenc-115-4 | 25 records from islamenc.com encyclopedia cards enc-cards/115 (second pass)
 - 2026-12-03 | islamenc-115-5 | 8 records from islamenc.com encyclopedia cards enc-cards/115 (second pass)
+- 2026-12-03 | islamenc-101-h1 | 24 passage notes (prose only) from islamenc enc/101 cards
+- 2026-12-03 | islamenc-101-h2 | 24 passage notes (prose only) from islamenc enc/101 cards
+- 2026-12-03 | islamenc-101-h3 | 24 passage notes (prose only) from islamenc enc/101 cards
+- 2026-12-03 | islamenc-101-h4 | 23 passage notes (prose only) from islamenc enc/101 cards
+- 2026-12-03 | islamenc-101-h5 | 24 passage notes (prose only) from islamenc enc/101 cards
+- 2026-12-03 | islamenc-101-h6 | 21 passage notes (prose only) from islamenc enc/101 cards
+- 2026-12-03 | islamenc-101-h7 | 23 passage notes (prose only) from islamenc enc/101 cards
+- 2026-12-03 | islamenc-101-h8 | 24 passage notes (prose only) from islamenc enc/101 cards
+- 2026-12-03 | islamenc-103-5 | 1 records from x
+- 2026-12-03 | islamenc-105-4 | 1 record from islamenc.com encyclopedia card enc/105/1668
+- 2026-12-03 | islamenc-109-2 | 25 records from islamenc.com encyclopedia cards enc/109
+- 2026-12-03 | islamenc-109-3 | 3 records from islamenc.com encyclopedia cards enc/109
+- 2026-12-03 | islamenc-114-12 | 25 records from islamenc.com encyclopedia cards enc-cards/114 (further cards)
+- 2026-12-03 | islamenc-114-13 | 2 records from islamenc.com encyclopedia cards enc-cards/114 (further cards)
+- 2026-12-03 | islamenc-115-10 | 1 records from x
+- 2026-12-03 | islamenc-115-6 | 25 records from islamenc.com encyclopedia cards enc-cards/115
+- 2026-12-03 | islamenc-115-7 | 25 records from islamenc.com encyclopedia cards enc-cards/115 and enc-cards/113
+- 2026-12-03 | islamenc-115-8 | 25 records from islamenc.com encyclopedia da'wa leaflets enc-cards/113
+- 2026-12-03 | islamenc-115-9 | 9 records from islamenc.com encyclopedia da'wa leaflets enc-cards/113
