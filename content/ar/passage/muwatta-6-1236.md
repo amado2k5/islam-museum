@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-06-hajj|الموطأ، كتاب الحج]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/abu-bakr-ibn-hazm|أبو بكر بن حزم]]، و[[person/abu-salama-ibn-abd-al-rahman|abu salama ibn abd al rahman]]، و[[person/umm-sulaym|أم سليم بنت ملحان]]. ويُبنى عليه في أبواب [[practice/tawaf|tawaf]]، و[[practice/hajj|الحج]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 1236. {cite:muwatta-maruf-1997 1236} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 1236}

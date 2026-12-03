@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-03-zakat|الموطأ، كتاب الزكاة]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/malik-ibn-anas|مالك بن أنس]]، و[[person/muhammad|محمد]]، و[[person/abdullah-ibn-umar|عبد الله بن عمر بن الخطاب]]، و[[person/al-bukhari|محمد بن إسماعيل البخاري]]. ويُبنى عليه في أبواب [[practice/zakat-al-fitr|zakat al fitr]]، و[[practice/salat-al-id|salat al id]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 778. {cite:muwatta-maruf-1997 778} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 778}

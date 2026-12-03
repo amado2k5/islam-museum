@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-02-janaza|الموطأ، كتاب الجنائز]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/aisha|عائشة بنت أبي بكر]]، و[[person/amra-bint-abd-al-rahman|amra bint abd al rahman]]. ويُبنى عليه في أبواب [[practice/dafn|dafn]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 638. {cite:muwatta-maruf-1997 638} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 638}

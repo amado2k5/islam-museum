@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-28-ashriba|الموطأ، كتاب الأشربة]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/malik-ibn-anas|مالك بن أنس]]، و[[person/thawr-ibn-zayd-al-daili|thawr ibn zayd al daili]]، و[[person/ali-ibn-abi-talib|علي بن أبي طالب]]، و[[person/umar-ibn-al-khattab|عمر بن الخطاب]]. ويُبنى عليه في أبواب [[concept/hadd|hadd]]، و[[concept/khamr|الخمر]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 2442. {cite:muwatta-maruf-1997 2442} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 2442}

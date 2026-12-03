@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-02-janaza|الموطأ، كتاب الجنائز]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/saad-ibn-abi-waqqas|سعد بن أبي وقاص]]، و[[person/said-ibn-zayd|سعيد بن زيد]]، و[[place/al-aqiq-medina|al aqiq medina]]، و[[place/medina|المدينة المنورة]]. ويُبنى عليه في أبواب [[practice/dafn|dafn]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 624. {cite:muwatta-maruf-1997 624} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 624}

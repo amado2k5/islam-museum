@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-09-dahaya|الموطأ، كتاب الضحايا]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/abdullah-ibn-abi-bakr-ibn-hazm|abdullah ibn abi bakr ibn hazm]]، و[[person/abdallah-ibn-waqid|abdallah ibn waqid]]، و[[person/amra-bint-abd-al-rahman|amra bint abd al rahman]]، و[[person/aisha|عائشة بنت أبي بكر]]. ويُبنى عليه في أبواب [[practice/dhabh|dhabh]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 1393. {cite:muwatta-maruf-1997 1393} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 1393}

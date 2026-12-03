@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-04-siyam|الموطأ، كتاب الصيام]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/umar-ibn-al-khattab|عمر بن الخطاب]]، و[[person/al-harith-ibn-hisham|الحارث بن هشام المخزومي]]، و[[person/abd-al-rahman-ibn-al-harith-ibn-hisham|abd al rahman ibn al harith ibn hisham]]. ويُبنى عليه في أبواب [[practice/sawm-ashura|sawm ashura]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 824. {cite:muwatta-maruf-1997 824} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 824}

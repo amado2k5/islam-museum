@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-06-hajj|الموطأ، كتاب الحج]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/abdullah-ibn-umar|عبد الله بن عمر بن الخطاب]]، و[[person/abu-al-zubayr-al-makki|abu al zubayr al makki]]، و[[person/abu-muaiz-al-aslami|abu muaiz al aslami]]، و[[person/al-bukhari|محمد بن إسماعيل البخاري]]. ويُبنى عليه في أبواب [[practice/tawaf|tawaf]]، و[[practice/ghusl|ghusl]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 1085. {cite:muwatta-maruf-1997 1085} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 1085}

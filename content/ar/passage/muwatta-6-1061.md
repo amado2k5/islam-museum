@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-06-hajj|الموطأ، كتاب الحج]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/hisham-ibn-urwa|hisham ibn urwa]]، و[[person/urwa-ibn-al-zubayr|عروة بن الزبير]]، و[[person/abdallah-ibn-zubayr|abdallah ibn zubayr]]، و[[place/tanim|tanim]]. ويُبنى عليه في أبواب [[practice/tawaf|tawaf]]، و[[practice/umrah|umrah]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 1061. {cite:muwatta-maruf-1997 1061} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 1061}

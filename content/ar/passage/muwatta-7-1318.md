@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-07-jihad|الموطأ، كتاب الجهاد]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/said-ibn-al-musayyab|سعيد بن المسيب]]. ويُبنى عليه في أبواب [[concept/ghanima|ghanima]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 1318. {cite:muwatta-maruf-1997 1318} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 1318}

@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-07-jihad|الموطأ، كتاب الجهاد]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/zayd-ibn-aslam|zayd ibn aslam]]، و[[person/umar-ibn-al-khattab|عمر بن الخطاب]]، و[[place/medina|المدينة المنورة]]. ويُبنى عليه في أبواب [[concept/shahada|الشهادتان]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 1331. {cite:muwatta-maruf-1997 1331} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 1331}

@@ -7,6 +7,7 @@ names:
   - { kind: laqab, lang: ar, value: "تقي الدين" }
   - { kind: nisba, lang: ar, value: "الحصني" }
   - { kind: nisba, lang: ar, value: "الدمشقي" }
+  - { kind: nisba, lang: ar, value: "الحسيني" }
 gender: male
 roles: [jurist, scholar]
 traditions: [sunni]
@@ -26,7 +27,7 @@ periods: [period/crusades-ayyubid-mamluk]
 regions: [levant-iraq]
 story_roles:
   - { role: jurist, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
-sources: [source/mawsuat-a3lam-ulama-adaba]
+sources: [source/mawsuat-a3lam-ulama-adaba, source/al-aalam]
 status:
   review: published
   completeness: 3
@@ -44,3 +45,4 @@ occupations:
     sources: [source/mawsuat-a3lam-ulama-adaba]
 relations:
   - { type: lived_in, target: place/damascus, note: "Place association from the person's nisba/name ⁦(الدمشقي)⁩; denotes association, not proven residence.", sources: [source/mawsuat-a3lam-ulama-adaba], confidence: low }
+  - { type: died_in, target: place/damascus, note: "al-Zirikli, al-A'lam, vol. 2 p. 69: a jurist of Damascus whose death was there.", sources: [source/al-aalam], confidence: medium }

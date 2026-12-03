@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-04-siyam|الموطأ، كتاب الصيام]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/malik-ibn-anas|مالك بن أنس]]، و[[person/said-ibn-jubayr|سعيد بن جبير]]. ويُبنى عليه في أبواب [[concept/fidya|fidya]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 856. {cite:muwatta-maruf-1997 856} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 856}

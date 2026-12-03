@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-05-itikaf|الموطأ، كتاب الاعتكاف]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/malik-ibn-anas|مالك بن أنس]]. ويُبنى عليه في أبواب [[concept/hayd|hayd]]، و[[concept/itikaf|itikaf]]، و[[concept/kaffara|kaffara]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 883. {cite:muwatta-maruf-1997 883} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 883}

@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-04-siyam|الموطأ، كتاب الصيام]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/muhammad|محمد]]، و[[person/aisha|عائشة بنت أبي بكر]]، و[[person/abu-salama-ibn-abd-al-rahman|abu salama ibn abd al rahman]]، و[[person/al-tirmidhi-muhammad-ibn-isa|الترمذي محمد بن عيسى]]. ويُبنى عليه في أبواب [[practice/sawm-tatawwu|sawm tatawwu]]، و[[practice/sawm-ramadan|صيام رمضان]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 859. {cite:muwatta-maruf-1997 859} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 859}

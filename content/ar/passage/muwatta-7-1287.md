@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-07-jihad|الموطأ، كتاب الجهاد]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/yahya-ibn-said-al-ansari|يحيى بن سعيد بن قيس الأنصاري]]، و[[person/ubada-ibn-al-walid-ibn-ubada|ubada ibn al walid ibn ubada]]، و[[person/ubada-ibn-al-samit|عبادة بن الصامت]]. ويُبنى عليه في أبواب [[practice/jihad|jihad]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 1287. {cite:muwatta-maruf-1997 1287} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 1287}

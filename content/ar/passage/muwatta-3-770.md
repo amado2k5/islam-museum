@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-03-zakat|الموطأ، كتاب الزكاة]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/malik-ibn-anas|مالك بن أنس]]. ويُبنى عليه في أبواب [[practice/zakat-al-fitr|zakat al fitr]]، و[[concept/mukataba|mukataba]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 770. {cite:muwatta-maruf-1997 770} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 770}

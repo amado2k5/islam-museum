@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-29-uqul|الموطأ، كتاب العقول]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/malik-ibn-anas|مالك بن أنس]]، و[[person/rabiah-ibn-abi-abd-al-rahman|rabiah ibn abi abd al rahman]]. ويُبنى عليه في أبواب [[concept/ghurra|ghurra]]، و[[concept/diya|diya]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 2480. {cite:muwatta-maruf-1997 2480} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 2480}

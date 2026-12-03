@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-08-nudhur|الموطأ، كتاب النذور والأيمان]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/hisham-ibn-urwa|hisham ibn urwa]]، و[[person/urwa-ibn-al-zubayr|عروة بن الزبير]]، و[[person/aisha|عائشة بنت أبي بكر]]. ويُبنى عليه في أبواب [[concept/kaffara|kaffara]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 1366. {cite:muwatta-maruf-1997 1366} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 1366}

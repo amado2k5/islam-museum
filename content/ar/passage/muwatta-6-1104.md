@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-06-hajj|الموطأ، كتاب الحج]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/abdullah-ibn-amr-ibn-al-as|عبد الله بن عمرو بن العاص]]، و[[person/amr-ibn-al-as|عمرو بن العاص]]، و[[person/ibn-abd-al-barr|ابن عبد البر]]. ويُبنى عليه في أبواب [[practice/sawm-tatawwu|sawm tatawwu]]، و[[practice/hajj|الحج]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 6.1104. {cite:muwatta-maruf-1997 6.1104} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 6.1104}

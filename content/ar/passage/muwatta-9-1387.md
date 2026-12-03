@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-09-dahaya|الموطأ، كتاب الضحايا]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/al-bara-ibn-azib|البراء بن عازب]]، و[[person/amr-ibn-al-harith|عمرو بن الحارث أبو أمية]]، و[[person/ubayd-ibn-fayruz|ubayd ibn fayruz]]. ويُبنى عليه في أبواب [[practice/dhabh|dhabh]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 1387. {cite:muwatta-maruf-1997 1387} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 1387}

@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-06-hajj|الموطأ، كتاب الحج]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/aisha|عائشة بنت أبي بكر]]، و[[person/alqama-ibn-abi-alqama|alqama ibn abi alqama]]. ويُبنى عليه في أبواب [[practice/ihram|ihram]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 1033. {cite:muwatta-maruf-1997 1033} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 1033}

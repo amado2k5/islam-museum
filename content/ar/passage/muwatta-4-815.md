@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-04-siyam|الموطأ، كتاب الصيام]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/muhammad|محمد]]، و[[person/abu-hurayra|أبو هريرة]]، و[[person/muhammad-ibn-shihab-al-zuhri|محمد بن شهاب الزهري]]، و[[person/humayd-ibn-abd-al-rahman-ibn-awf|humayd ibn abd al rahman ibn awf]]. ويُبنى عليه في أبواب [[concept/kaffara|kaffara]]، و[[practice/sawm-ramadan|صيام رمضان]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 815. {cite:muwatta-maruf-1997 815} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 815}

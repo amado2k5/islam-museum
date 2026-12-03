@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-06-hajj|الموطأ، كتاب الحج]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/usama-ibn-zayd|أسامة بن زيد]]، و[[person/musa-ibn-uqba|موسى بن عقبة]]، و[[place/arafat|عرفات]]، و[[place/muzdalifa|المزدلفة]]. ويُبنى عليه في أبواب [[practice/wudu|wudu]]، و[[practice/salah|الصلاة]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 1192. {cite:muwatta-maruf-1997 1192} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 1192}

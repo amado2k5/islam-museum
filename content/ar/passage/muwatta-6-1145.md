@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-06-hajj|الموطأ، كتاب الحج]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/sadaqa-ibn-yasar|sadaqa ibn yasar]]، و[[person/abdullah-ibn-umar|عبد الله بن عمر بن الخطاب]]. ويُبنى عليه في أبواب [[practice/umrah|umrah]]، و[[practice/qiran|qiran]]، و[[practice/hady|hady]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 1145. {cite:muwatta-maruf-1997 1145} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 1145}

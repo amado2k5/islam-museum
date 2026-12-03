@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-07-jihad|الموطأ، كتاب الجهاد]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/abu-hurayra|أبو هريرة]]، و[[person/abu-bakr|أبو بكر الصديق]]، و[[person/muhammad-ibn-shihab-al-zuhri|محمد بن شهاب الزهري]]، و[[person/humayd-ibn-abd-al-rahman-ibn-awf|humayd ibn abd al rahman ibn awf]]. ويُبنى عليه في أبواب [[practice/jihad|jihad]]، و[[practice/salah|الصلاة]]، و[[practice/zakat|الزكاة]]، و[[practice/sawm-ramadan|صيام رمضان]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 1346. {cite:muwatta-maruf-1997 1346} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 1346}

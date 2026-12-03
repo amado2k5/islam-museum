@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-06-hajj|الموطأ، كتاب الحج]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/muhammad|محمد]]، و[[person/nubayh-ibn-wahb|nubayh ibn wahb]]، و[[person/umar-ibn-ubaydallah-ibn-mamar|عمر بن عبيد الله بن معمر التيمي]]، و[[person/aban-ibn-uthman|أبان بن عثمان]]، و[[person/uthman-ibn-affan|عثمان بن عفان]]. ويُبنى عليه في أبواب [[practice/ihram|ihram]]، و[[practice/hajj|الحج]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 997. {cite:muwatta-maruf-1997 997} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 997}

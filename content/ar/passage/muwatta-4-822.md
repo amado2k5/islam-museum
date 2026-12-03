@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-04-siyam|الموطأ، كتاب الصيام]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/aisha|عائشة بنت أبي بكر]]، و[[person/muhammad|محمد]]، و[[person/hisham-ibn-urwa|hisham ibn urwa]]، و[[person/urwa-ibn-al-zubayr|عروة بن الزبير]]، و[[place/medina|المدينة المنورة]]، و[[person/al-bukhari|محمد بن إسماعيل البخاري]]. ويُبنى عليه في أبواب [[practice/sawm-ashura|sawm ashura]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 822. {cite:muwatta-maruf-1997 822} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 822}

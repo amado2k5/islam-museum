@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-31-jami|الموطأ، كتاب الجامع]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/malik-ibn-anas|مالك بن أنس]]، و[[person/abu-al-nadr|abu al nadr]]، و[[person/ubaydallah-ibn-abdallah-ibn-utba|عبيد الله بن عبد الله بن عتبة]]، و[[person/abu-talha-al-ansari|أبو طلحة الأنصاري]]، و[[person/sahl-ibn-hunayf|sahl ibn hunayf]]، و[[person/uthman-ibn-hunayf|عثمان بن حنيف]]. ويُبنى عليه في أبواب [[concept/suwar|suwar]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 2772. {cite:muwatta-maruf-1997 2772} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 2772}

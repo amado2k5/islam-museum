@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-03-zakat|الموطأ، كتاب الزكاة]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/umar-ibn-al-khattab|عمر بن الخطاب]]، و[[person/abdullah-ibn-umar|عبد الله بن عمر بن الخطاب]]، و[[person/salim-ibn-abd-allah-ibn-umar|سالم بن عبد الله بن عمر بن الخطاب]]، و[[person/muhammad-ibn-shihab-al-zuhri|محمد بن شهاب الزهري]]، و[[group/nabat|nabat]]، و[[place/medina|المدينة المنورة]]. ويُبنى عليه في أبواب [[concept/ushr|ushr]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 763. {cite:muwatta-maruf-1997 763} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 763}

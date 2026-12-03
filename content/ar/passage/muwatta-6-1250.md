@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-06-hajj|الموطأ، كتاب الحج]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/kab-ibn-ujra|كعب بن عجرة]]، و[[person/abd-al-karim-al-jazari|abd al karim al jazari]]، و[[person/abd-al-rahman-ibn-abi-layla|abd al rahman ibn abi layla]]، و[[person/mujahid-ibn-jabr|مجاهد بن جبر]]. ويُبنى عليه في أبواب [[practice/halq|halq]]، و[[concept/kaffara|kaffara]]، و[[practice/hady|hady]]، و[[practice/sawm|sawm]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 1250. {cite:muwatta-maruf-1997 1250} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 1250}

@@ -1,0 +1,8 @@
+---
+id: passage/nawadir-juha-324
+lang: ar
+source_lang: ar
+translators: []
+---
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/nawadir-juha-al-kubra|نوادر جحا الكبرى]]، ومرجعه في سجلاته 161:324. {cite:juha-nawadir-kubra-djuwaydi 161:324} ويصنفه سجل المتحف بأنه مقطع من كتاب. {cite:juha-nawadir-kubra-djuwaydi 161:324} ونصه في سجل المتحف مقتطف قصير قُرئ آليا من الصفحة 161 من نسخة مصورة للكتاب ولم يُصحح. {cite:juha-nawadir-kubra-djuwaydi 161:324}

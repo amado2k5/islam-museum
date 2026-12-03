@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-06-hajj|الموطأ، كتاب الحج]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/muhammad|محمد]]، و[[person/abdallah-ibn-dinar|abdallah ibn dinar]]، و[[person/abdullah-ibn-umar|عبد الله بن عمر بن الخطاب]]، و[[place/dhu-al-hulayfa|ذو الحليفة]]، و[[place/al-juhfa|الجحفة]]، و[[place/qarn-al-manazil|قرن المنازل]]، و[[place/yalamlam|yalamlam]]. ويُبنى عليه في أبواب [[practice/hajj|الحج]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 928. {cite:muwatta-maruf-1997 928} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 928}

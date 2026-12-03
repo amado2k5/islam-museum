@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-07-jihad|الموطأ، كتاب الجهاد]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/muhammad-ibn-shihab-al-zuhri|محمد بن شهاب الزهري]]، و[[person/abd-al-rahman-ibn-kab-ibn-malik|abd al rahman ibn kab ibn malik]]، و[[person/abdullah-ibn-abi-al-huqayq|abdullah ibn abi al huqayq]]. ويُبنى عليه في أبواب [[practice/jihad|jihad]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 1290. {cite:muwatta-maruf-1997 1290} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 1290}

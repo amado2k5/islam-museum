@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-07-jihad|الموطأ، كتاب الجهاد]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/abu-al-nadr|abu al nadr]]، و[[person/abu-bakr|أبو بكر الصديق]]، و[[place/uhud|جبل أحد]]. ويُبنى عليه في أبواب [[concept/shahada|الشهادتان]]، و[[practice/jihad|jihad]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 1329. {cite:muwatta-maruf-1997 1329} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 1329}

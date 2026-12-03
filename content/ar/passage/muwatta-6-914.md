@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-06-hajj|الموطأ، كتاب الحج]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/uthman-ibn-affan|عثمان بن عفان]]، و[[person/al-furafisa-ibn-umayr|al furafisa ibn umayr]]، و[[person/yahya-ibn-said-al-ansari|يحيى بن سعيد بن قيس الأنصاري]]، و[[person/al-qasim-ibn-muhammad|القاسم بن محمد]]، و[[place/al-arj|العرج]]. ويُبنى عليه في أبواب [[practice/ihram|ihram]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 914. {cite:muwatta-maruf-1997 914} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 914}

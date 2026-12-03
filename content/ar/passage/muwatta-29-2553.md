@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-29-uqul|الموطأ، كتاب العقول]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/malik-ibn-anas|مالك بن أنس]]، و[[person/muhammad-ibn-abd-al-rahman-ibn-sad-ibn-zurara|muhammad ibn abd al rahman ibn sad ibn zurara]]، و[[person/hafsa-bint-umar|hafsa bint umar]]. ويُبنى عليه في أبواب [[concept/sihr|sihr]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 2553. {cite:muwatta-maruf-1997 2553} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 2553}

@@ -3,6 +3,7 @@ id: person/al-haytham-ibn-adi
 lang: en
 source_lang: ar
 translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+provenance: { generated_by: "Claude Code subagent (prose-gaps verifier)", model: claude-sonnet-5-5, run: prose-gaps-vast-43, source: "Ibn al-Imad, Shadharat al-Dhahab, vol. 3 p. 39" }
 ---
 ## Overview
 Al-Haytham ibn Adi al-Ta'i, one of the akhbaris whom al-Mas'udi relies on for the numbers of the dead and the battles. {cite:muruj-al-dhahab p.659}
@@ -14,3 +15,6 @@ He died in 206 AH, and he was disparaged about his lineage, so verses were said 
 
 ## In Ibn al-Nadim
 Ibn al-Nadim relates from Ishaq al-Mawsili his words about a tale concerning al-Haytham ibn Adi and Hisham al-Kalbi. {cite:fihrist-ibn-al-nadim p.301}
+
+## In Ibn al-Imad
+Ibn al-Imad lists among the deaths of 207 AH al-Haytham ibn Adi, Abu Abd al-Rahman al-Ta'i al-Kufi, the khabari and historian. He says that he narrated from Mujalid, Ibn Ishaq and others, that his hadith is abandoned (matruk), and quotes Abu Dawud al-Sijistani as calling him a liar. {cite:shadharat-dhahab vol. 3 p. 39} The year of death here is 207 AH, while al-Mas'udi, as above, has 206, and both accounts are kept.

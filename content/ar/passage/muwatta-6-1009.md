@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-06-hajj|الموطأ، كتاب الحج]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/abu-hurayra|أبو هريرة]]، و[[person/said-ibn-al-musayyab|سعيد بن المسيب]]، و[[person/umar-ibn-al-khattab|عمر بن الخطاب]]، و[[place/medina|المدينة المنورة]]. ويُبنى عليه في أبواب [[practice/ihram|ihram]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 1009. {cite:muwatta-maruf-1997 1009} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 1009}

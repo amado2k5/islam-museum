@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-31-jami|الموطأ، كتاب الجامع]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/malik-ibn-anas|مالك بن أنس]]، و[[person/yazid-ibn-ziyad|yazid ibn ziyad]]، و[[person/muhammad-ibn-kab-al-qurazi|muhammad ibn kab al qurazi]]، و[[person/muawiya-ibn-abi-sufyan|معاوية بن أبي سفيان]]. ويُبنى عليه في أبواب [[concept/qadar|القدر]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 2623. {cite:muwatta-maruf-1997 2623} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 2623}

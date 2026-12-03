@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-06-hajj|الموطأ، كتاب الحج]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/ali-ibn-abi-talib|علي بن أبي طالب]]، و[[person/jafar-al-sadiq|جعفر بن محمد الصادق]]، و[[person/muhammad-al-baqir|محمد بن علي بن الحسين بن علي بن أبي طالب ⁦(الباقر)⁩]]، و[[place/arafat|عرفات]]. ويُبنى عليه في أبواب [[concept/talbiya|talbiya]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 952. {cite:muwatta-maruf-1997 952} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 952}

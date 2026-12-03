@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-06-hajj|الموطأ، كتاب الحج]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[place/mecca|مكة المكرمة]]. ويُبنى عليه في أبواب [[concept/kaffara|kaffara]]، و[[practice/hady|hady]]، و[[practice/sawm|sawm]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 1253. {cite:muwatta-maruf-1997 1253} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 1253}

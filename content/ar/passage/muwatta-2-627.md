@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-02-janaza|الموطأ، كتاب الجنائز]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/ali-ibn-abi-talib|علي بن أبي طالب]]، و[[person/malik-ibn-anas|مالك بن أنس]]، و[[person/al-tahawi|أبو جعفر الطحاوي]]. ويُبنى عليه في أبواب [[practice/dafn|dafn]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 627. {cite:muwatta-maruf-1997 627} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 627}

@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-06-hajj|الموطأ، كتاب الحج]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/muhammad|محمد]]، و[[place/al-jiranah|al jiranah]]، و[[person/ibn-abd-al-barr|ابن عبد البر]]، و[[person/al-tirmidhi-muhammad-ibn-isa|الترمذي محمد بن عيسى]]. ويُبنى عليه في أبواب [[practice/umrah|umrah]]، و[[practice/ihlal|ihlal]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 931. {cite:muwatta-maruf-1997 931} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 931}

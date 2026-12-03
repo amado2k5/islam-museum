@@ -1,0 +1,8 @@
+---
+id: passage/sahaba-isti-ab-halal-3-43
+lang: ar
+source_lang: ar
+translators: []
+---
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/al-istiab|الاستيعاب في معرفة الأصحاب]]، ومرجعه في سجلاته 3:43. {cite:isti-ab-ibn-abd-al-barr 3:43} ويصنفه سجل المتحف بأنه مقطع من كتاب. {cite:isti-ab-ibn-abd-al-barr 3:43} ونصه في سجل المتحف مقتطف قصير قُرئ آليا من الصفحة 43 من نسخة مصورة للكتاب ولم يُصحح. {cite:isti-ab-ibn-abd-al-barr 3:43}

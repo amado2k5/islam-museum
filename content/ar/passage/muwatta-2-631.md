@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-02-janaza|الموطأ، كتاب الجنائز]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/muhammad|محمد]]، و[[person/abu-hurayra|أبو هريرة]]، و[[person/said-ibn-al-musayyab|سعيد بن المسيب]]، و[[person/muhammad-ibn-shihab-al-zuhri|محمد بن شهاب الزهري]]، و[[person/muslim-ibn-al-hajjaj|مسلم بن الحجاج]]. ويُبنى عليه في أبواب [[concept/ihtisab|ihtisab]]، و[[concept/sabr|الصبر]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 631. {cite:muwatta-maruf-1997 631} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 631}

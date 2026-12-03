@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-06-hajj|الموطأ، كتاب الحج]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/abd-al-malik-ibn-marwan|عبد الملك بن مروان]]، و[[person/aban-ibn-uthman|أبان بن عثمان]]، و[[place/dhu-al-hulayfa|ذو الحليفة]]. ويُبنى عليه في أبواب [[practice/ihlal|ihlal]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 937. {cite:muwatta-maruf-1997 937} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 937}
