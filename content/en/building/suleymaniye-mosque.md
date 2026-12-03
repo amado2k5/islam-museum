@@ -2,21 +2,22 @@
 id: building/suleymaniye-mosque
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/building/suleymaniye-mosque.md}
 ---
 
 ## Summary
-The Süleymaniye is the city's second-largest imperial mosque complex after Fatih Camii and by far the most magnificent; Sinan built it for Süleyman the Magnificent — construction began in 1550, the mosque itself finished in 1557 and the attendant buildings years later — and for Freely it is incontestably the most important Ottoman building in Istanbul {cite:freely-ottoman-architecture-2011 p.260-262}.
+Suleymaniye is the second largest and most magnificent sultanic complex in Istanbul after the conqueror; it was built by Sinan for Suleiman the Magnificent. Construction began in 1550 AD, and the mosque was completed in 1557 AD. Its annexes were delayed by years. According to Freli, it is the most important Ottoman building in the city. {cite:freely-ottoman-architecture-2011 p.260-262}.
 
-## The külliye
-The mosque stands in the centre of a vast outer courtyard of 216 by 144 metres walled on three sides, with the tombs of Süleyman and Roxelana behind it and the little darülkura beyond; around the court the complex folded in seven medreses — Evvel, Sâni, Sâlis, Râbi'a, the darülhadis and the medical school — plus the darüşşifa hospital, imaret, caravanserai, hamam, and, in the north-east corner, the triangular garden-türbe of Sinan himself {cite:freely-ottoman-architecture-2011 p.262-264}. Evliya Çelebi relays that ten Frankish visitors skilled in geometry stood a full hour biting their fingers in astonishment before the arches that carry the dome {cite:freely-ottoman-architecture-2011 p.261-262}.
+## The College
+The mosque is situated in the center of a large outdoor courtyard measuring 216×144 meters, surrounded on three sides by walls with windows. Behind it are the tombs of Suleiman and Roxlana and the Small Reciters' House. Around the courtyard, the complex includes seven schools—first, second, third, and fourth, Dar Al-Hadith, and the medical school—then the hospital, the charity kitchen, the caravan, and the bathhouse. In the northeast corner, the Turbat Sinan garden itself {cite:freely-ottoman-architecture-2011 p.262-264}. The account of Uliya Çelebi recounts that ten skilled European men in engineering and architecture entered the mosque and stood for a whole hour, biting their fingers in amazement in front of the dome-bearing necklaces {cite:freely-ottoman-architecture-2011 p.261-262}.
 
 ## Interior
-The interior is of a severely simple grandeur; only the south wall is enlivened by colour — stained-glass windows by the glazier Şarhoş Ibrahim and the earliest known Iznik tiles, leaf and flower motifs in turquoise, deep blue and red on white {cite:freely-ottoman-architecture-2011 p.267}. Mihrab and mimber are restrained works in Proconnesian marble, the inscriptions are by the celebrated calligrapher Ahmet Karahisarı and his pupil Hasan Çelebi, and the four great monolithic columns of Theban and Syenitic granite include the notorious Column of Virginity that Pierre Gilles saw being transported {cite:freely-ottoman-architecture-2011 p.267-268}.
+The interior is dominated by simple majesty; the southern wall alone pulses with color with stained glass windows made by the well-known Sharhoush Ibrahim, and the tiles — the oldest known example of Izeniq ovens — are decorated with turquoise, indigo, and red floral decorations on a white floor {cite:freely-ottoman-architecture-2011 p.267}. The mihrab and pulpit are made of simple and distinctive Proconesus marble, with inscriptions by the calligrapher Ahmed Qarah Hesari and his student Hassan Jalabi, and the four great columns made of Tibi and Seni granite, one of which is the famous Virgin Column witnessed by Pierre Gilles {cite:freely-ottoman-architecture-2011 p.267-268}.
 
 ## For young visitors
-Istanbul's grandest mosque was built by the most famous Ottoman architect for Sultan Süleyman — ringed by seven schools, a hospital, a soup kitchen, and the architect's own modest tomb in the garden corner.
+The greatest mosque in Istanbul was built by the most famous Ottoman architects for Sultan Suleiman — surrounded by seven schools, a hospital, a kitchen for the poor, and the architect's own tomb in the corner of the garden.
 
 ## Curatorial notes
-- Source read: Freely, *A History of Ottoman Architecture* (2011), pp. 260–268 (Süleymaniye chapter: külliye, courtyard, interior).
-- Record created in this batch; no prior YAML existed.
+- Source read: Freely, A History of Ottoman Architecture (2011), pp. 260-268 (Sulaymaniyah Chapter: College, Courtyard, Interior).
+- A card was created in this batch; before that, Sulaymaniyah had no record.

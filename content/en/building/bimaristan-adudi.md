@@ -2,13 +2,14 @@
 id: building/bimaristan-adudi
 lang: en
 source_lang: ar
-translators: ["Grok (xAI), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/building/bimaristan-adudi.md}
 ---
 ## Overview
-The Adudi Bimaristan in [[place/baghdad|Baghdad]], the hospital built by the Buyid [[person/adud-al-dawla|Adud al-Dawla]]; it was opened at the beginning of Rabi II 372 AH. {cite:muntazam-ibn-al-jawzi j.7 p.118-119}
+Adodi Hospital in [[place/baghdad|Baghdad]], the hospital built by the Buyids [[person/adud-al-dawla|Enemies of the State]]; It was inaugurated at the beginning of Rabi' al-Thani 372 AH. {cite:muntazam-ibn-al-jawzi j.7 p.118-119}
 
-## Staff and fabric
-Everything needed for its work was spent on it. Physicians, medicines, stewards, servants, vessels and clothing, and all that the sick require, were gathered there. Endowments were set for those who stayed in it from among its people, and their care was made good; the poor were given the clothing and vessels that left it. {cite:muntazam-ibn-al-jawzi j.7 p.119}
+## Stick and fabric
+He spent everything necessary to work on it. He gathered doctors, medicines, a janitor, servants, utensils, clothes, and everything the patients needed. An endowment was allocated for those who remained among its people, and they were well cared for; the poor were given clothes and utensils that they left behind. {cite:muntazam-ibn-al-jawzi j.7 p.119}
 
-## Not yet covered here
-An additional source is still needed: its exact site in Baghdad, and the names of the physicians who served it, such as Ibn Hamdun and Ibn Qaraj.
+## This has not been covered here yet
+Additional sources are still needed: its exact location in Baghdad and the names of doctors who served it, such as Ibn Hamdun and Ibn Qaraj.

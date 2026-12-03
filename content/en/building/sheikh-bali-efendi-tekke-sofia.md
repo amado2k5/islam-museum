@@ -2,20 +2,15 @@
 id: building/sheikh-bali-efendi-tekke-sofia
 lang: en
 source_lang: ar
-translators: ["Claude Code (OCR-harvest worker H), translation"]
-status:
-  review: published
-provenance:
-  generated_by: "Claude Code (OCR-harvest worker H)"
-  model: claude-opus-5-5
-  run: ocr-harvest-2026-11-04
-  source: "source/yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023, printed pp. 156-157"
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/building/sheikh-bali-efendi-tekke-sofia.md}
 ---
 ## Overview
-At Salihiye (Knyazhevo) on the Pernik road out of Sofia stood the zawiya of Shaykh Bali Efendi — mosque, lodge, *imaret* and tomb — built in the sixteenth century by the Sofia qadi Alikuşçuzade Abd al-Rahman Efendi; only the tomb survives. {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023 p. 156} Evliya Çelebi calls the shaykh a Bayrami, born at Sofia of the Yörük people, with seventy thousand disciples, and describes his tomb under a masonry dome in his grove, with the date 960/1553 in a verse inscription over its door. {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023 p. 156}
+It was located in Salehiye (Knyazevu) on the Bernik Road in Sofia the Zawiya of Sheikh Bali Effendi. It is a mosque, tekyeh, building, and mausoleum, built in the sixteenth century by the Sufi judge Ali Qushchizadeh Abdul Rahman Effendi, of which only the mausoleum remains. {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023 p. 156} Uliya Çelebi describes the Sheikh as belonging to the Bayramid order, born in Sofia from the Yuruk tribe, and had seventy thousand followers. His tomb is described under a stone dome in his forest, in the year 960 AH/1553 AD, in an inscription on his door. {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023 p. 156}
 
-## The shaykh and the sultan
-The author notes that Bali Efendi, one of the great saints of Rumelia, joined some of Süleyman the Magnificent's campaigns to lend the army spiritual support. {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023 p. 156} Evliya relates that on the Szigetvár campaign the sultan camped in the shaykh's grove hoping to visit him; the soldiers damaged the grove and the shaykh withdrew, and the sultan sent Ebussuud Efendi, to whom the shaykh foretold the fall of Szigetvár and showed signs of the sultan's coming death. {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023 p. 156} {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023 p. 157}
+## The Sheikh and the Sultan
+The author mentions that Bali Efendi, one of Rumeli's senior saints, participated in some of Suleiman the Magnificent's campaigns to provide moral support to the army. {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023 p. 156} Uliya Jalbi narrates that the Sultan camped in his forest during the Sigtwar campaign intending to visit him, but the soldiers damaged the forest, causing the sheikh to retire. The Sultan sent Abu al-Saud Effendi to him, who gave him the good news of the conquest of Sigtwar and showed him signs of the Sultan's imminent death. {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023 p. 156} {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023 p. 157}
 
-## Its fate
-The *imaret*, lodge and mosque were demolished in 1879, and in 1893 the church of St Elijah was built on the mosque's site. {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023 p. 157} The domed tomb Evliya described and its inscription are gone; the present tomb is a plain building of stone walls under a roof, repaired in 1897 and 1901, restored in 1943 by Abdülkadir Efendi, son of Sultan Abdülhamid, burnt in 1994 and restored again. {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023 p. 157} The author says it is held sacred and visited by Christians as well as Muslims. {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023 p. 157}
+## His fate
+The building, the tekyeh, and the mosque were demolished in 1879, and the church of Saint Elijah was built in 1893. {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023 p. 157} The domed tomb described by Uliya Çelebi and its inscription have not remained. The current mausoleum is a simple structure with stone walls and a roof. It was restored in 1897 and 1901, then restored in 1943 by Abdulkader Effendi, son of Sultan Abdulhamid, burned down in 1994 and was restored. {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023 p. 157} The author says that Christians revere and visit it just as Muslims do. {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023 p. 157}
