@@ -1,9 +1,10 @@
 id: person/al-fariqi
 class: person
 label: { ar: "الفارقي", en: "Al-Fariqi", fr: "Al-Fariqi", es: "Al-Fariqi", ur: "الفاریقی" }
-died: { edtf: "1133~", hijri: "0528", calendar: julian, precision: month, status: tradition, derived: true, note: "توفي بواسط يوم الأربعاء الثاني والعشرين من المحرم سنة 528 {cite:wafayat-ayan}." }
+died: { edtf: "1133-11-22~", hijri: "0528-01-22", calendar: julian, precision: day, status: tradition, derived: true, note: "توفي بواسط يوم الأربعاء الثاني والعشرين من المحرم سنة 528 {cite:wafayat-ayan vol. 2 p. 77}، وهي السنة نفسها عند ابن العماد {cite:shadharat-dhahab vol. 6 p. 140}.", sources: [source/wafayat-ayan, source/shadharat-dhahab] }
+born: { edtf: "1041-12~", hijri: "0433-04", calendar: julian, precision: month, status: tradition, derived: true, note: "ولد بميافارقين في شهر ربيع الآخر سنة 433 {cite:wafayat-ayan vol. 2 p. 77}، وهي السنة نفسها عند ابن العماد {cite:shadharat-dhahab vol. 6 p. 140}.", sources: [source/wafayat-ayan, source/shadharat-dhahab] }
 summary:
-  ar: "أبو علي الحسن بن إبراهيم الفارقي، الشافعي الأزدي؛ اشتغل أولاً على أبي محمد المجد الكازروني ثم انتقل إلى بغداد فاشتغل على الشيخ أبي إسحاق الشيرازي صاحب المهذب وعلى أبي نصر بن الصباغ صاحب الشامل، وتولى قضاء واسط وكان زاهداً متورعاً، وسمع الحديث من الخطيب أبي بكر، وله كتاب الفوائد على المهذب {cite:wafayat-ayan}."
+  ar: "أبو علي الحسن بن إبراهيم الفارقي، الشافعي الأزدي؛ اشتغل أولاً على أبي عبد الله محمد الكازروني ثم انتقل إلى بغداد فاشتغل على الشيخ أبي إسحاق الشيرازي صاحب المهذب وعلى أبي نصر بن الصباغ صاحب الشامل، وتولى قضاء واسط وكان زاهداً متورعاً، وسمع الحديث من الخطيب أبي بكر، وله كتاب الفوائد على المهذب {cite:wafayat-ayan}."
   en: "Abu Ali al-Fariqi — Shafi'i qadi of Wasit; studied under Abu Ishaq al-Shirazi and Ibn al-Sabbagh at Baghdad, heard hadith from al-Khatib al-Baghdadi, authored al-Fawa'id on the Muhadhdhab {cite:wafayat-ayan}."
   fr: "Abu Ali al-Fariqi — cadi chaféite de Wasit ; il étudia auprès d’Abu Ishaq al-Shirazi et d’Ibn al-Sabbagh à Bagdad, entendit le hadith d’al-Khatib al-Baghdadi et écrivit al-Fawa’id sur le Muhadhdhab {cite:wafayat-ayan}."
   es: "Abu Ali al-Fariqi - cadí shafi'i de Wasit; estudió con Abu Ishaq al-Shirazi e Ibn al-Sabbagh en Bagdad, escuchó hadices de al-Khatib al-Baghdadi, fue autor de al-Fawa'id sobre el Muhadhdhab {cite:wafayat-ayan}."
@@ -27,3 +28,5 @@ relations:
   - { type: traveled_to, target: place/baghdad, note: "From text: انتقل إلى بغداد فاشتغل على الشيخ أبي إسح", sources: [source/wafayat-ayan, source/shadharat-dhahab] }
   - { type: died_in, target: place/wasit, note: "From text: توفي بواسط يوم الأربعاء الثاني والعش", sources: [source/wafayat-ayan, source/shadharat-dhahab] }
   - { type: lived_in, target: place/wasit, note: "From text: qadi of Wasit", sources: [source/wafayat-ayan, source/shadharat-dhahab] }
+  - { type: born_in, target: place/mayyafariqin, note: "Born at Mayyafariqin in Rabi' al-Akhir 433 AH (Wafayat al-A'yan vol. 2 p. 77)", sources: [source/wafayat-ayan, source/shadharat-dhahab] }
+  - { type: buried_in, target: place/wasit, note: "Buried in his own madrasa at Wasit (Wafayat al-A'yan vol. 2 p. 77)", sources: [source/wafayat-ayan] }

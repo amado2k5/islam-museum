@@ -7,7 +7,7 @@ names:
 gender: male
 roles: [scholar, poet]
 traditions: [sunni]
-died: { edtf: "1062", hijri: "0455", calendar: julian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
+died: { edtf: "1063-01-04~", hijri: "0455-01-01", calendar: julian, precision: day, status: tradition, derived: true, note: "Sunday, 1 Muharram 455 AH, Ibn Khallikan (Wafayat al-A'yan vol. 1 p. 233); 455 AH, al-Zirikli (al-A'lam vol. 1 p. 313); the earlier year 1062 did not fit 455 AH, whose first day falls in early January 1063", sources: [source/wafayat-ayan, source/al-aalam, source/mawsuat-a3lam-ulama-adaba] }
 summary:
   ar: "مقرئ ونحوي وأديب من سرقسطة في الأندلس، انتقل إلى مصر وأقام فيها."
   en: "A reciter, grammarian and man of letters from Zaragoza in al-Andalus, who moved to Egypt and settled there."
@@ -22,7 +22,7 @@ periods: [period/buyid-seljuk-fatimid-era]
 regions: [andalus-europe]
 story_roles:
   - { role: scholar, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
-sources: [source/mawsuat-a3lam-ulama-adaba]
+sources: [source/mawsuat-a3lam-ulama-adaba, source/wafayat-ayan, source/al-aalam]
 status:
   review: published
   completeness: 3
