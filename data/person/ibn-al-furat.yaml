@@ -3,6 +3,7 @@ class: person
 label: { ar: "عز الدين ابن الفرات", en: "Izz al-Din Ibn al-Furat", es: "Izz al-Din Ibn al-Furat", fr: "Izz al-Din Ibn al-Furat", ur: "عزالدین ابن الفرات" }
 names:
   - { value: "القاضي عز الدين عبد الرحيم بن القاضي ناصر الدين علي بن الحسين الحنفي المعروف بابن الفرات", kind: full }
+  - { value: "عبد الرحيم بن محمد بن عبد الرحيم، عز الدين، المعروف بابن الفرات", kind: full, lang: ar }
 gender: male
 summary:
   ar: "القاضي عز الدين ابن الفرات الحنفي الإمام المسند المعمر المحدث الرحلة المؤرخ؛ نشأ بالمدينة فحفظ القرآن وتلا بالسبع على الشيخين عبد الله الشنيني ويحيى التلساني الضرير وعن والده الجلال أخذ النحو وعن أبيه وغيره الفقه وانتفع بأخيه وسمع على ابن صديق ختم الصحيح وعلى أبيه الزين العراقي والمراغي وعبد الرحمن الأنصاري قاضي المدينة والبرهان بن فرحون وابن الجزري وناصر الدين بن صالح وقرأ على الجمال الأسيوطي وأجاز له أبو هريرة بن الذهبي والتنوخي والبلقيني وابن الملقن وأبو عبد الله بن مرزوق الكبير في آخرين، وحج غير مرة وبرع في العربية وتعانى الأدب وجمع لنفسه ديواناً وأنشأ عدة رسائل بحيث انفرد بذلك، ودرس وحدث بالبخاري وغيره وسمع منه الطلبة ولقيه البقاعي فكتب عنه وكان فاضلاً بارعاً ناظماً ناثراً كيساً حسن المجالسة كثير النوادر والملح أكرم زائد {cite:shadharat-dhahab p. 269-270}."
@@ -17,16 +18,18 @@ wings: [people]
 themes: [education]
 periods: [period/mongol-post-mongol]
 regions: [arabia, egypt-nile]
-died: { edtf: "1447~", hijri: "0851", calendar: julian, precision: year, status: tradition, derived: true, note: "ترجمته ضمن سنة 851 {cite:shadharat-dhahab p. 269-270}", sources: [source/shadharat-dhahab] }
+born: { edtf: "1358", hijri: "0759", calendar: julian, precision: year, status: tradition, derived: true, note: "Born in Cairo in 759 AH (Shadharat vol. 9 p. 393); al-Zirikli gives 1358 CE (al-A'lam vol. 3 p. 348).", sources: [source/shadharat-dhahab, source/al-aalam] }
+died: { edtf: "1448", hijri: "0851", calendar: julian, precision: year, status: tradition, derived: true, note: "Died in Cairo at the end of Dhu al-Hijja 851 AH (Shadharat vol. 9 p. 393); al-Zirikli gives 1448 CE (al-A'lam vol. 3 p. 348). The earlier value 1447~ was a guess and is replaced.", sources: [source/shadharat-dhahab, source/al-aalam] }
 relations:
-  - { type: lived_in, target: place/al-furat-city, confidence: low, note: "Associated with الفرات per the record's own summary text; relation type pending review.", sources: [source/shadharat-dhahab] }
+  - { type: born_in, target: place/cairo, note: "Born in Cairo (Shadharat vol. 9 p. 393; al-A'lam vol. 3 p. 348).", sources: [source/shadharat-dhahab, source/al-aalam] }
+  - { type: died_in, target: place/cairo, note: "Died in Cairo at the end of Dhu al-Hijja 851 AH (Shadharat vol. 9 p. 393).", sources: [source/shadharat-dhahab, source/al-aalam] }
 provenance:
   layer: own-research
   source: "شذرات الذهب — ابن العماد ⁦(ط مكتبة المثنى 1351، ج7، سنة 851)⁩، قراءة آبل فيجن"
   generated_by: "Devin (SWE-2 Medium)"
   model: "SWE-2 Medium"
   run: prose-fill-persons-batch80
-sources: [source/shadharat-dhahab]
+sources: [source/shadharat-dhahab, source/al-aalam]
 status:
   review: published
   completeness: 3

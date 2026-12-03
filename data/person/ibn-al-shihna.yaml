@@ -16,10 +16,12 @@ roles: [historian, jurist]
 wings: [people]
 periods: [period/mongol-post-mongol]
 regions: [levant-iraq]
-born: { edtf: "1348~", hijri: "0749", calendar: julian, precision: year, status: tradition, derived: true, note: "ولد سنة تسع وأربعين وسبعمائة {cite:shadharat-dhahab p. 121}", sources: [source/shadharat-dhahab] }
+born: { edtf: "1348~", hijri: "0749", calendar: julian, precision: year, status: tradition, derived: true, note: "ولد سنة تسع وأربعين وسبعمائة {cite:shadharat-dhahab p. 121}؛ وعند الزركلي 749 - 815هـ = 1348 - 1412م، مولده ووفاته بحلب {cite:al-aalam vol. 7 p. 45}", sources: [source/shadharat-dhahab, source/al-aalam] }
 died: { edtf: "1412-07-15~", hijri: "0815-04-12", calendar: julian, precision: day, status: tradition, derived: true, note: "توفي بحلب يوم الجمعة ثاني عشر ربيع الآخر 815 {cite:shadharat-dhahab p. 122}", sources: [source/shadharat-dhahab] }
 relations:
-  - { type: lived_in, target: place/damascus, confidence: low, note: "Associated with دمشق per the record's own summary text; relation type pending review.", sources: [source/shadharat-dhahab] }
+  - { type: born_in, target: place/aleppo, note: "Born in Aleppo (al-A'lam vol. 7 p. 45).", sources: [source/al-aalam] }
+  - { type: died_in, target: place/aleppo, note: "Died in Aleppo, Friday 12 Rabi' II 815 AH (Shadharat p. 122; al-A'lam vol. 7 p. 45).", sources: [source/shadharat-dhahab, source/al-aalam] }
+  - { type: lived_in, target: place/damascus, confidence: low, note: "Held the judgeship of the Hanafis at Damascus and was appointed judge there and in Cairo (al-A'lam vol. 7 p. 45).", sources: [source/shadharat-dhahab, source/al-aalam] }
 provenance:
   layer: own-research
   source: "شذرات الذهب — ابن العماد ⁦(ط مكتبة المثنى 1351، ج7، سنة 815)⁩، قراءة آبل فيجن"
@@ -27,7 +29,7 @@ provenance:
   model: "SWE-2 Medium"
   run: prose-fill-persons-batch77
 external_ids: { wikidata: "Q31313776", viaf: "82873826" }
-sources: [source/shadharat-dhahab, source/wikidata]
+sources: [source/shadharat-dhahab, source/wikidata, source/al-aalam]
 status:
   review: published
   completeness: 3

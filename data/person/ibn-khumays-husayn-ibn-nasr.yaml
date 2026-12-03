@@ -7,7 +7,7 @@ gender: male
 roles: [muhaddith, jurist]
 traditions: [sunni]
 born: { edtf: "1073", hijri: "0466", calendar: julian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
-died: { edtf: "1157", hijri: "0552", calendar: julian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
+died: { edtf: "1157", hijri: "0552", calendar: julian, precision: year, status: tradition, note: "توفي في شهر ربيع الآخر سنة 552 {cite:wafayat-ayan vol. 2 p. 139}", sources: [source/mawsuat-a3lam-ulama-adaba, source/wafayat-ayan] }
 summary:
   ar: "محدّث وفقيه من أهل الموصل، من بني جهينة، ولد سنة 466هـ وتوفي سنة 552هـ."
   en: "A hadith scholar and jurist from Mosul, of the Juhayna tribe, born in 466 AH and died in 552 AH."
@@ -23,8 +23,8 @@ regions: [levant-iraq]
 story_roles:
   - { role: transmitter, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
 relations:
-  - { type: lived_in, target: place/mosul, confidence: low, note: "Associated with الموصل per the record's own summary text; relation type pending review.", sources: [source/mawsuat-a3lam-ulama-adaba] }
-sources: [source/mawsuat-a3lam-ulama-adaba]
+  - { type: lived_in, target: place/mosul, confidence: medium, note: "Settled in Mosul after serving as judge at Rahbat Malik ibn Tawq (Wafayat vol. 2 p. 139).", sources: [source/mawsuat-a3lam-ulama-adaba, source/wafayat-ayan] }
+sources: [source/mawsuat-a3lam-ulama-adaba, source/wafayat-ayan]
 status:
   review: published
   completeness: 3

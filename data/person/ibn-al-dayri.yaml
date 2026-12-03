@@ -19,12 +19,12 @@ summary:
 wings: [people]
 regions: [levant-iraq]
 periods: [period/mongol-post-mongol]
-born: { edtf: "1367", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Daw' al-Lami Confirmed on 13 November 2026 against Wikidata Q107246101 (P569, a statement with a reference), item revision 2555051297.", sources: [source/wikidata] }
-died: { edtf: "1462", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Daw' al-Lami Confirmed on 13 November 2026 against Wikidata Q107246101 (P570, a statement with a reference), item revision 2555051297.", sources: [source/wikidata] }
+born: { edtf: "1367", hijri: "0768", calendar: gregorian, precision: year, derived: true, note: "768 AH, which al-Zirikli equates with 1367 CE (al-A'lam vol. 3 p. 87); also Wikidata Q107246101 (P569), item revision 2555051297, read on 13 November 2026.", sources: [source/al-aalam, source/wikidata] }
+died: { edtf: "1462/1463", hijri: "0867", calendar: gregorian, precision: year, derived: true, note: "867 AH, which al-Zirikli equates with 1463 CE (al-A'lam vol. 3 p. 87); the year 867 AH began in September 1462, so both Gregorian years are given. Wikidata Q107246101 (P570) has 1462, item revision 2555051297, read on 13 November 2026.", sources: [source/al-aalam, source/wikidata] }
 relations:
-  - { type: born_in, target: place/jerusalem, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
-  - { type: died_in, target: place/cairo, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
-sources: [source/shadharat-dhahab]
+  - { type: born_in, target: place/jerusalem, confidence: medium, note: "Born in Jerusalem (al-A'lam vol. 3 p. 87).", sources: [source/wikidata, source/al-aalam] }
+  - { type: died_in, target: place/cairo, confidence: medium, note: "Settled in Cairo and died in Egypt (al-A'lam vol. 3 p. 87).", sources: [source/wikidata, source/al-aalam] }
+sources: [source/shadharat-dhahab, source/al-aalam]
 external_ids:
   wikidata: Q107246101
 provenance:
