@@ -2,7 +2,8 @@
 id: work/al-istibsar
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/work/al-istibsar.md}
 ---
 ## موجز
-«الاستبصار» [[person/al-masudi|مسعودی]] کی کتاب ہے، جو ادیان اور نحل کے ماننے والوں کے مقالات پر ہے۔ انہوں نے عبد المطلب کے ایمان کے مسئلے میں اس کا حوالہ دیا ہے، ساتھ ہی اپنی کتاب «المقالات فی اصول الدیانات» کا بھی۔ {cite:muruj-al-dhahab p. 447}
+«الاستبصار» كتاب للمسعودي ⁦([[person/al-masudi|المسعودي]])⁩ في مقالات أهل الأديان والنحل. أحال عليه في مسألة إيمان عبد المطلب، مع كتابه «المقالات في أصول الديانات». {cite:muruj-al-dhahab p. 447}

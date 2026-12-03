@@ -2,21 +2,22 @@
 id: work/fatwa-aliftaa-jo-wudu-and-ghusl-with-zamzam-water
 lang: ur
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/work/fatwa-aliftaa-jo-wudu-and-ghusl-with-zamzam-water.md}
 ---
 
 ## خلاصہ
 
-زمزم کے پانی سے وضو اور غسل کے بارے میں سوال، جس میں [[group/general-iftaa-department-jordan|اردن کے جنرل افتاء ڈیپارٹمنٹ]] نے کہا کہ دونوں جائز ہیں، اور علما نے صرف اس سے استنجا کو مکروہ کہا ہے۔ {cite:aliftaa-jo fatwa 4035}
+وضو کرنے اور زمزم کے پانی کے ساتھ فلرٹ کرنے کے بارے میں ایک سوال، جہاں [[group/general-iftaa-department-jordan|اردن میں جنرل سیلز ایڈمنسٹریشن]] انہوں نے جواب دیا کہ دونوں کی اجازت ہے، اور سائنسدان اسے صرف پیشاب کے بعد روح کو پاک کرنے کے لیے استعمال کرنا پسند نہیں کرتے۔ {cite:aliftaa-jo fatwa 4035}
 
 ## سوال
 
-سائل نے زمزم کے پانی سے وضو اور غسل کا حکم پوچھا۔ {cite:aliftaa-jo fatwa 4035}
+سوال کرنے والے سے وضو اور زمزم کے پانی کے ساتھ چھیڑ چھاڑ کے فیصلے کے بارے میں پوچھا گیا۔ {cite:aliftaa-jo fatwa 4035}
 
 ## جواب
 
-ڈیپارٹمنٹ نے جواب دیا کہ زمزم کے پانی سے وضو اور غسل جائز ہے۔ {cite:aliftaa-jo fatwa 4035} اس نے کہا کہ علما نے صرف اس سے استنجا کو مکروہ کہا ہے۔ {cite:aliftaa-jo fatwa 4035}
+انتظامیہ نے جواب دیا کہ وضو اور زمزم کے پانی کے ساتھ چھیڑ چھاڑ کی اجازت ہے۔ {cite:aliftaa-jo fatwa 4035} انہوں نے کہا کہ سائنسدان اسے صرف نشے کے لیے استعمال کرنا پسند کرتے ہیں، یعنی پیشاب کے بعد روح کو پاک کرنے کے لیے۔ {cite:aliftaa-jo fatwa 4035}
 
 ## اس ریکارڈ کے بارے میں
 
-اردن کے جنرل افتاء ڈیپارٹمنٹ نے یہ فتویٰ aliftaa.jo پر نمبر 4035، 15 جنوری 2026 کی تاریخ کے ساتھ شائع کیا۔ {cite:aliftaa-jo fatwa 4035} میوزیم اس متن کو جاری کرنے والے عالم یا ادارے کی طرف منسوب ایک تاریخی دستاویز کے طور پر درج کرتا ہے، اور خود کوئی فتویٰ جاری نہیں کرتا۔
+اردن کے جنرل ڈیپارٹمنٹ آف فتویٰ نے یہ فتویٰ aliftaa.jo نمبر 4035 میں 15 جنوری 2026 کو شائع کیا۔ {cite:aliftaa-jo fatwa 4035} میوزیم اس متن کو تاریخی دستاویز کے طور پر درج کرتا ہے جو اس ادارے یا عالم سے منسوب ہے جس نے اسے جاری کیا؛ اس کے بارے میں کوئی خاص فیصلہ نہیں دیا گیا۔

@@ -2,20 +2,29 @@
 id: work/bukhari-encyclopedia
 lang: ur
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/work/bukhari-encyclopedia.md}
 ---
 
-# موسوعۂ صحیح بخاری ⁦(ویب سائٹ)⁩
+# موسوعة صحيح البخاري ⁦(موقع)⁩
 
-## خلاصہ
+## موجز
 
-«موسوعۂ صحیح بخاری» [[work/sahih-al-bukhari|صحیح بخاری]] اور اس پر لکھی گئی کتابوں کی ویب سائٹ اور ڈیجیٹل لائبریری ہے، جس کی مالک [[group/ataat-al-ilm-foundation|مؤسسہ عطاءات العلم]] ہے۔ {cite:wikipedia-bukhari-encyclopedia-ar}
+«موسوعة صحيح البخاري» موقع إلكتروني ومكتبة رقمية تعتني بـ [[work/sahih-al-bukhari|صحيح البخاري]] والكتب المؤلفة عليه، وتقدّم للباحثين خدمات علمية متعددة، وتملكها [[group/ataat-al-ilm-foundation|مؤسسة عطاءات العلم]]. {cite:wikipedia-bukhari-encyclopedia-ar}
 
-## اجرا اور مواد
+## النشأة والإصدارات
 
-کام 2003 میں شروع ہوا؛ پہلا اجرا 2016 کے آغاز میں تقریباً ساٹھ کتابوں کے ساتھ، دوسرا 2017 کے آخر میں 120 کتابوں کے ساتھ، اور تیسرا 2019 کے آغاز میں۔ اس میں صحیح کے مخطوطات، شروح، رجال اور دراسات ہیں؛ اپنے اعداد کے مطابق اس نے صحیح کو یونینی نسخے کی چھ خطی شاخوں سے جوڑا اور 15 غیر مطبوعہ کتابیں نکالیں۔ یہ منصوبے کے اپنے اعداد ہیں۔ {cite:wikipedia-bukhari-encyclopedia-ar} {cite:wikidata-bukhari-encyclopedia}
+بدأ العمل في الموسوعة سنة 2003، وأُطلق إصدارها الأول أوائل سنة 2016 بقرابة ستين كتابًا، ثم الثاني مع نهاية 2017 حين اكتمل فيها 120 كتابًا، والثالث مطلع 2019. {cite:wikipedia-bukhari-encyclopedia-ar} وعمل فيها منذ بدايتها فريق من 25 باحثًا ومتخصصًا في العلوم الشرعية والتقنية، اتسع حتى بلغ 260 متخصصًا مع نهاية 2017، بحسب أرقامها. {cite:wikipedia-bukhari-encyclopedia-ar}
 
-## حوالہ جات
+## ما تضمه
 
-- عربی ویکیپیڈیا، «موسوعة صحيح البخاري»، نظرِ ثانی 73503774۔ {cite:wikipedia-bukhari-encyclopedia-ar}
-- ویکی ڈیٹا Q65232279۔ {cite:wikidata-bukhari-encyclopedia}
+تضم الموسوعة قسمًا للصحيح فيه مخطوطاته وشروحها والأطراف والغريب والمعلقات والروايات، وقسمًا للمكتبة فيه متن الصحيح ومتعلقاته، والشروح المطبوعة والمخطوطة، وتتمات الشروح، وكتب التعريف بالإمام البخاري ورجاله، ومقدمات الصحيح وأختامه، والدراسات حوله. {cite:wikipedia-bukhari-encyclopedia-ar} وتذكر أرقامها ربط الصحيح بستة فروع خطية للنسخة اليونينية، وإدخال 135 كتابًا في نحو 180 ألف صفحة ونحو 260 مجلدًا، وإخراج 15 كتابًا لم تُطبع من قبل، ونشر 45 كتابًا بصيغة PDF. {cite:wikipedia-bukhari-encyclopedia-ar} وعند عرض الحديث يربطه الموقع بأصوله الخطية والطبعة السلطانية، وبأطرافه، وبالشروح المدرجة مع إمكان المقارنة بينها. {cite:wikipedia-bukhari-encyclopedia-ar}
+
+## آج
+
+الموقع نشط على bukhari-pedia.net، وأرقامه أعلاه أرقام المشروع نفسه. وله مقالة في ويكيبيديا العربية. {cite:wikipedia-bukhari-encyclopedia-ar} {cite:wikidata-bukhari-encyclopedia}
+
+## المراجع
+
+- ويكيبيديا العربية، «موسوعة صحيح البخاري»، المراجعة 73503774. {cite:wikipedia-bukhari-encyclopedia-ar}
+- ويكي بيانات Q65232279. {cite:wikidata-bukhari-encyclopedia}

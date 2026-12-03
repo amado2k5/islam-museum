@@ -2,12 +2,13 @@
 id: place/qantarat-qurtuba
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/place/qantarat-qurtuba.md}
 ---
-## خلاصہ
-[[place/cordoba|قرطبہ]] کے پل میں سترہ محراب ہیں۔ دو محرابوں کے درمیان تقریباً پچاس بالشت کا فاصلہ ہے، اور اس کی سطح وادی سے تقریباً تیس ہاتھ بلند ہے۔ {cite:nuzhat-al-mushtaq-2002 p.579}
+## جائزہ
+برج ان [[place/cordoba|کورڈوبا]] سترہ محرابوں کے ساتھ۔ ایک محراب سے دوسری محراب کے درمیان تقریبا پچاس اسپین ⁦(چرواہا)⁩ ہیں، اور اس کی پشت وادی سے تقریبا تیس کیوبٹ بلند ہے۔ {cite:nuzhat-al-mushtaq-2002 p.579}
 
-ادریسی کے مطابق اس کے نیچے پتھر سے بنا ہوا ایک بند ہے۔ {cite:nuzhat-al-mushtaq-2002 p.579}
+الادریسی کے مطابق یہاں ایک پتھر کا بند ہے۔ {cite:nuzhat-al-mushtaq-2002 p.579}
 
 ## پلیئیڈس اشاریے میں
-قدیم دنیا کے مقامات کا کھلا اشاریہ پلیئیڈس اس مقام کو «Roman bridge, Córdoba» کے عنوان ⁦(پلیئیڈس نمبر 729234307)⁩ سے درج کرتا ہے، اسے پل قرار دیتا ہے، اور 30 قبل مسیح سے 300 عیسوی تک سرگرمی بیان کرتا ہے۔ اس کے درج شدہ ناموں میں Roman bridge, Córdoba شامل ہیں۔ وہ اسے پہلی صدی کا رومی پل بتاتا ہے جو دریائے وادی الکبیر پر بنا تھا۔ {cite:pleiades 729234307}
+کتاب پلیئڈیز، جو قدیم مقامات کا کھلا ریکارڈ ہے، اس جگہ کو 'رومن پل، کورڈوبا' ⁦(پلیئڈیز نمبر 729234307)⁩ کے عنوان سے درج کرتی ہے، جسے پل کے طور پر درجہ بند کیا گیا ہے، اور 30 قبل مسیح سے 300 عیسوی تک اس کی سرگرمیوں کو دستاویزی شکل دیتا ہے۔ اس کے ریکارڈ شدہ ناموں میں ایک رومی پل، کورڈوبا، شامل ہے۔ یہ گوادالکیویر دریا پر پہلی صدی کے ایک رومی پل کی وضاحت کرتا ہے۔ {cite:pleiades 729234307}
