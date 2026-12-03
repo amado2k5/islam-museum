@@ -2,17 +2,17 @@
 id: event/djerba-capture-683
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/djerba-capture-683.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/djerba-capture-683.md}
 ---
-## Vue d'ensemble
-En Rajab 683 H, les flottes de Frédéric, fils du roi de Barcelone, prirent l’[[place/jarba|île de Djerba]], avec environ soixante-dix navires de guerre et galères. Ibn Khaldun le décrit comme l’un des événements les plus importants et des plus pénibles pour les musulmans. {cite:tarikh-ibn-khaldun-ibar}
+## Résumé
+En Rajab 683 H, la flotte de Frédéric, fils du roi de Barcelone, réussit à capturer [[place/jarba|Pulau Djerba]], en environ soixante-dix navires corbeaux et bergers. Ibn Khaldun décrivit cela comme l'un des événements les plus grands et les plus tragiques pour les musulmans. {cite:tarikh-ibn-khaldun-ibar}
 
-## L’état de l’île à cette époque
-Le commandement de l’île était alors entre les mains de Muhammad ibn Sammun, l’un des chefs des Wahbiyya, et d’Ibn Amghar, le chef des Nakkaza. Selon Ibn Khaldun, il s’agit de deux sectes kharidjites. {cite:tarikh-ibn-khaldun-ibar}
+## Al Jazeera à cette époque
+La direction de Jazira était détenue par Muhammad ibn Samun, l'un des cheikhs de Wahbi, et par Ibn Amghar, cheikh Nakaza, tous deux appartenant à la faction kharijite selon Ibn Khaldun. {cite:tarikh-ibn-khaldun-ibar}
 
-## Ce qui s’est passé
-Ils pillèrent ses richesses et emmenèrent ses habitants comme captifs et esclaves. On dit qu’ils en capturèrent environ huit mille, après avoir jeté les nourrissons dans les jarres d’eau. Ils construisirent une forteresse sur sa côte, la garnirent de troupes et d’armes, et imposèrent au reste de la population une taxe annuelle de cent mille dinars. L’île resta aux mains des chrétiens jusqu’à la fin des années 40 du VIIIe siècle. {cite:tarikh-ibn-khaldun-ibar}
+## Que s'est-il passé
+Ils pillèrent ses richesses et prirent ses habitants comme captifs et captifs, et on dit qu'ils atteignirent huit mille après avoir jeté des bébés dans la cruche. Ils construisirent un fort sur sa côte, le chargeaient de garnisons et d'armes, et imposèrent une amende de cent mille dinars chaque année sur le reste. Le fort resta sous domination chrétienne jusqu'à la fin du 40e siècle de l'A.H. {cite:tarikh-ibn-khaldun-ibar}
 
-## La date
-La date du calendrier grégorien (environ septembre 1284 apr. J.-C.) est calculée à partir de la date du calendrier hégirien. {cite:tarikh-ibn-khaldun-ibar}
+## Histoire
+La date grégorienne (vers septembre 1284 apr. J.-C.) est calculée à partir du calendrier hijri. {cite:tarikh-ibn-khaldun-ibar}

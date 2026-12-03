@@ -2,13 +2,13 @@
 id: event/death-of-saladin-589
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/death-of-saladin-589.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/death-of-saladin-589.md}
 ---
 ## Vue d'ensemble
-Selon al-Suyuti, le sultan [[person/salah-al-din-yusuf-ibn-ayyub|Salah al-Din]] est décédé en 589 H. Un émissaire arriva à Bagdad, porteur de son habit de guerre, de son cheval, d’un dinar et de trente-six dirhams, qui représentaient la totalité de sa fortune. {cite:tarikh-khulafa-minhaj-1434 p. 693}
+Selon Al-Suyuti, le sultan [[person/salah-al-din-yusuf-ibn-ayyub|Salah al-Din]] Il mourut en 589 H. Il arriva à Bagdad en tant que messager transportant des uniformes militaires, des chevaux, des dinars et trente-six dirhams, représentant toute sa richesse. {cite:tarikh-khulafa-minhaj-1434 p. 693}
 
 ## Après lui
-l’Égypte passa à son fils Imad al-Din Uthman, al-Malik al-Aziz ; Damas à son fils Nur al-Din Ali, al-Malik al-Afdal ; et Alep à son fils Ghiyath al-Din Ghazi, al-Malik al-Zahir. {cite:tarikh-khulafa-minhaj-1434 p. 693}
+L'Égypte fut héritée par son fils Imad al-Din Uthman, roi Aziz ; Damas par son fils Nur al-Din Ali, le meilleur roi ; et Alep par son fils Ghiyath al-Din Ghazi, roi d'al-Zahir. {cite:tarikh-khulafa-minhaj-1434 p. 693}
 
-Voir également [[event/death-of-salah-al-din-589|le récit de la mort de Salah al-Din dans l’ouvrage « al-Kamil » d’Ibn al-Athir]]. La date du calendrier grégorien est dérivée de la date du calendrier hégirien.
+Voir aussi [[event/death-of-salah-al-din-589|Et le récit de la mort de Salah al-Din dans l'œuvre d'Ibn al-Athir « al-Kamil »]]. Les dates du calendrier grégorien proviennent du calendrier hijri.

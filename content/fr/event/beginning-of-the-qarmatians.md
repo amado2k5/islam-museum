@@ -2,18 +2,14 @@
 id: event/beginning-of-the-qarmatians
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-event-02
-  source: content/en/event/beginning-of-the-qarmatians.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/beginning-of-the-qarmatians.md}
 ---
 ## Vue d'ensemble
-Al-Tabari mentionne le début de l'affaire des Qarmates dans le récit de l'année 278 H. {cite:tabari-tarikh-abu-al-fadl j.10 p.23}
+Al-Tabari mentionne le début de la question qarmate dans le calcul de l'an 278 H. {cite:tabari-tarikh-abu-al-fadl j.10 p.23}
 
 ## Le récit d'al-Tabari
-Au début, un homme vint de la direction du Khuzistan dans la campagne de Koufa. Il fit montre d'ascétisme et s'installa en un lieu appelé al-Nahrayn, puis il informa ceux qui le fréquentaient qu'il appelait à un imam issu des Gens de la Maison. {cite:tabari-tarikh-abu-al-fadl j.10 p.23}
+Au départ, un homme vint du Khuzestan vers la campagne de Koufa. Il fit preuve d'un comportement ascétique et s'installa dans un lieu appelé Al-Naharayn, puis dit à ceux qui étaient assis avec lui qu'il avait invité un imam d'Ahl al-Bayt. {cite:tabari-tarikh-abu-al-fadl j.10 p.23}
 
-## Le récit d'al-Mas'udi
-Selon al-Mas'udi, le Qarmate apparut en Syrie en 289 H, et il mena des guerres contre Tughj et les armées des Égyptiens. Al-Muktafi marcha vers al-Raqqa, et les Qarmates la prirent en 291 H. Dhikrawayh ibn Mihrawayh apparut parmi les pèlerins en 294 H, jusqu'à ce qu'il soit tué et transporté dans la Cité de la Paix (Bagdad). {cite:muruj-al-dhahab p.638}
+## Romans Al-Mas'udi
+Selon Al-Maswadi, Qarmati apparut en Syrie en 289 H et combattit contre Taghiz et l'armée égyptienne. Al-Muqtafi marcha vers Raqqa, qui fut capturée par Qarmmatian en 291 H. Zikrawiya ibn Maharawiyah apparut parmi al-Hajjaj en 294 H jusqu'à ce qu'il soit tué et transféré dans la ville paisible (Bagdad). {cite:muruj-al-dhahab p.638}

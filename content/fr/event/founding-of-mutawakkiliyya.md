@@ -2,14 +2,14 @@
 id: event/founding-of-mutawakkiliyya
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/founding-of-mutawakkiliyya.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/founding-of-mutawakkiliyya.md}
 ---
 ## Vue d'ensemble
-Al-Baladhuri rapporte que [[person/al-mutawakkil|al-Mutawakkil]] fut installé comme calife en Dhu al-Hijja 232 H, qu’il fut logé à al-Haruni et qu’il y fit construire de nombreux édifices, puis il fonda une ville qu’il nomma al-Mutawakkiliyya, près de [[place/samarra|Samarra]]. {cite:futuh-buldan-maarif-1407 p.418}
+Le rapport de Beladori indique que [[person/al-mutawakkil|Al-Mutawakkil]] Il fut nommé calife à Dhu al-Hijrah en 232 H, vécut à Al-Harouni, construisit de nombreuses propriétés, puis fonda une ville voisine nommée Al-Mutawakkil [[place/samarra|Samarra]]. {cite:futuh-buldan-maarif-1407 p.418}
 
-## Les constructions
-Il accorda des terres à des particuliers dans l’enceinte qu’al-Mu’tasim avait délimitée. Il fit construire une mosquée de congrégation, dans laquelle il investit des sommes considérables, et fit élever son minaret jusqu’à ce qu’il puisse être aperçu à plusieurs farsakhs. Il fonda ensuite al-Mutawakkiliyya entre al-Karkh, connu sous le nom de Firuz, et al-Qatul, connu sous le nom de Kisra. {cite:futuh-buldan-maarif-1407 p.418}
+## Bâtiment
+Il donna des terres aux habitants du mur où al-Mu'tasim l'avait construit. Il fit construire des mosquées communales, détruisit de nombreux minarets et érigea des minarets pour qu'ils puissent être vus depuis un farsakh. Puis al-Mutawakkil établit une ligne entre Al-Karkh, connu sous le nom de Fairuz, et Al-Qatwal, connu sous le nom de Kasra. {cite:futuh-buldan-maarif-1407 p.418}
 
-## Sa résidence et sa mort
-Il y établit sa résidence au début de 246 H, et y mourut en Shawwal 247 H. Il fut suivi par [[person/al-muntasir|al-Muntasir]], qui quitta les lieux pour s’installer à Samarra. {cite:futuh-buldan-maarif-1407 p.418}
+## Résidence et décès
+Il y vécut au début de l'an 246 H et mourut là-bas à Shawwal en 247 H. Il fut succédé [[person/al-muntasir|Al-Muntasir]], qui a ensuite déménagé à Samarra. {cite:futuh-buldan-maarif-1407 p.418}

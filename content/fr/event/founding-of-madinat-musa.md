@@ -2,17 +2,17 @@
 id: event/founding-of-madinat-musa
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/founding-of-madinat-musa.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/founding-of-madinat-musa.md}
 ---
 ## Vue d'ensemble
-Al-Baladhuri rapporte que lorsque Musa al-Hadi arriva à Rayy, il se rendit à [[place/qazwin|Qazvin]] et ordonna la construction d’une ville sur son territoire, connue sous le nom de Ville de Musa. {cite:futuh-buldan-maarif-1407}
+Al-Baldhuri raconta que lorsque Musa al-Hadi vint à Ray, il alla à [[place/qazwin|Qazvin]] Il ordonna la construction d'une ville sur ses terres, connue sous le nom de Cité de Moïse. {cite:futuh-buldan-maarif-1407}
 
-## Dotations et gouverneurs
-Il acheta un terrain appelé Rustambadh et en fit une dotation pour les besoins de la ville. Son client, Amr al-Rumi, en fut le gouverneur, puis Muhammad ibn Amr lui succéda. {cite:futuh-buldan-maarif-1407}
+## Waqf et souverains
+Il acheta des terres appelées Rostamabad et les transforma en fonds permanent pour les besoins de la ville. Son agent Amr al-Rumi lui commanda, suivi de Muhammad ibn Amr. {cite:futuh-buldan-maarif-1407}
 
-## La Ville d’al-Mubarak
-Al-Mubarak al-Turki fit construire une forteresse qui fut appelée la Ville d’al-Mubarak, et un groupe de ses clients y résida. {cite:futuh-buldan-maarif-1407}
+## Kota Al-Mubarak
+Al-Moubarak le Turc construisit une forteresse appelée la ville de Moubarak, domicile d'un groupe de ses clients. {cite:futuh-buldan-maarif-1407}
 
-## Ce qui n’est pas traité ici
-Les données disponibles ne précisent pas l’année de construction. Une source supplémentaire est nécessaire. La relation de participation est liée à l’identifiant « Musa al-Hadi », mais il n’existe pas encore de fichier correspondant.
+## Ce qui n'est pas mentionné ici
+Les données ne mentionnent pas l'année de construction. Des sources supplémentaires sont nécessaires. Cette relation de partage est liée à l'identifiant « Musa Al-Hadi », qui ne possède pas encore de fichier.

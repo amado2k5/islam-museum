@@ -2,21 +2,21 @@
 id: event/death-of-mutasim
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/event/death-of-mutasim.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/death-of-mutasim.md}
 ---
-## Vue d'ensemble
-[[person/al-mutasim-abi-ishaq|al-Mu'tasim]] est décédé jeudi, onze nuits avant la fin du mois de Rabi' al-Awwal 227 H, selon al-Suyuti. {cite:tarikh-khulafa-minhaj-1434 p. 523-524}
+## Résumé
+Décès [[person/al-mutasim-abi-ishaq|Al-Mu'tasim]] Le jeudi est resté à Rabi' al-Awwal pendant onze nuits en l'an 227 H, selon Al-Suyuti. {cite:tarikh-khulafa-minhaj-1434 p. 523-524}
 
-## Sa dernière maladie
-al-Suyuti rapporte qu'il aurait dit, durant sa maladie : « La ruse a disparu, il n'y a plus de ruse. » Dans un autre récit, il aurait commencé à dire : « Je suis arraché à cette création. » {cite:tarikh-khulafa-minhaj-1434 p. 523-524}
+## Dans sa maladie fatale
+Al-Suyuti rapporta qu'il avait déclaré à propos de sa maladie : « Le piège est parti, donc il n'y a plus de tromperie. » Dans une autre déclaration, il a déclaré : « On m'a enlevé parmi ces gens. » {cite:tarikh-khulafa-minhaj-1434 p. 523-524}
 
-Al-Suyuti raconte qu'il avait décidé de marcher vers l'extrême ouest pour gouverner les terres qui n'étaient pas encore passées sous la domination des Banu al-Abbas. Il dit à Ahmad ibn al-Khasib que les Banu Umayya régnaient et qu'ils avaient un émir omeyyade en al-Andalus. Puis sa maladie s'aggrava et il mourut. {cite:tarikh-khulafa-minhaj-1434 p. 523-524}
+Al-Suyuti mentionna qu'il était déterminé à s'étendre loin à l'ouest pour gouverner des territoires qui n'étaient pas encore sous domination abbasside. Il dit à Ahmad ibn al-Khasib que les Omeyyades avaient régné et qu'ils avaient un gouverneur omeyyade à al-Andalus. Puis sa maladie s'aggrava et il mourut. {cite:tarikh-khulafa-minhaj-1434 p. 523-524}
 
-La date grégorienne est dérivée de la date hégirienne.
+Le calendrier grégorien trouve son origine dans le calendrier hijri.
 
 ## Dans Khalifa ibn Khayyat
-[[person/khalifa-ibn-khayyat|Khalifa ibn Khayyat]] rapporte qu'al-Mu'tasim est décédé un jeudi, onze nuits avant la fin de Rabi' al-Awwal 227, et qu'al-Wathiq a reçu le serment. {cite:tarikh-khalifa-umari-1985 p. 478}
+Prononciation [[person/khalifa-ibn-khayyat|Khalifa bin Khayyat]] Al-Mu'tasim est décédé jeudi, onze jours après le mois de Rabi' al-Awwal, en l'an 227 H, et al-Wathiq a prêté serment d'allégeance. {cite:tarikh-khalifa-umari-1985 p. 478}
 
-## À al-Ya'qubi
-[[person/al-yaqubi|Al-Ya'qubi]] rapporte qu'al-Mu'tasim mourut un jeudi, onze nuits avant la fin du mois de Rabi' I. Son fils Harun al-Wathiq dirigea la prière funéraire et il fut inhumé dans son palais, al-Jawsaq. Son règne dura huit ans et ses fils furent Harun al-Wathiq, Ja'far al-Mutawakkil, Muhammad, Ahmad, Ali et al-Abbas. Ses chambellans étaient un groupe de Turcs, parmi lesquels Wasif. La date de son décès (onze nuits avant la fin du mois) diffère de celle de ceux qui le situent le onzième jour du mois. {cite:tarikh-yaqubi-houtsma-1883 vol. 2 p. 584}
+## In al-Ya'qubi
+dis [[person/al-yaqubi|Al, Yacoubi]] Al-Mu'tasim mourut jeudi pendant onze nuits à Rabi' al-Awwal. Son fils Harun (al-Wathiq) dirigea la prière funéraire pour lui, et il fut enterré dans son palais connu sous le nom d'al-Jawsq. Son règne dura huit ans, laissant derrière lui les fils de Harun al-Wathiq, Ja'far al-Mutawakkil, Muhammad, Ahmad, Ulya et al-Abbas. Il est mentionné que ses pèlerins étaient un groupe de Turcs, dont un second serviteur. Son jour (car onze jours restaient) différait de celui de ceux qui le fixaient comme onzième jour de ce mois-là. {cite:tarikh-yaqubi-houtsma-1883 vol. 2 p. 584}

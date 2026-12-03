@@ -2,13 +2,13 @@
 id: event/egypt-census-837
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/egypt-census-837.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/egypt-census-837.md}
 ---
 ## Vue d'ensemble
-Les “Fragments d’Or” font état, pour l’année 837 H, du nombre de tisserands à Alexandrie et dans les villages d’Égypte, et le comparent à ce qui avait été enregistré auparavant. {cite:shadharat-dhahab p. 226}
+Le « Fragment d'Or » indique l'année 837 H, lorsque les tisserands étaient comptés à Alexandrie et dans les villages d'Égypte, en la comparant à ce qui existait auparavant. {cite:shadharat-dhahab p. 226}
 
-## Les chiffres présentés
-Le nombre de tisserands à Alexandrie a été recensé, et on y comptait huit cents métiers à tisser, alors qu’à la fin du VIIIe siècle, on en comptait quatorze mille. Le registre de l’armée a recensé les villages d’Égypte, du sud et du nord, au nombre de deux mille cent soixante-dix. Au début de l’État fatimide, on en comptait dix mille. {cite:shadharat-dhahab p. 226}
+## Chiffres fournis
+Les tisserands d'Alexandrie comptaient, et il y avait huit cents métiers à tisser, tandis qu'à la fin du VIIIe siècle, il y avait quatorze mille métiers à tisser. Les archives militaires montrent que la récolte des villages du sud et du nord de l'Égypte s'élevait à deux mille cent soixante-dix. Au début de l'État fatimide, il y avait dix mille villages. {cite:shadharat-dhahab p. 226}
 
-Les chiffres sont fournis selon les informations contenues dans la source elle-même. Une source supplémentaire serait nécessaire.
+Les chiffres sont donnés en fonction de l'autorité de la source elle-même. Des sources supplémentaires sont nécessaires.

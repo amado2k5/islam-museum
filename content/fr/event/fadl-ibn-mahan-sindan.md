@@ -2,16 +2,16 @@
 id: event/fadl-ibn-mahan-sindan
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/fadl-ibn-mahan-sindan.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/fadl-ibn-mahan-sindan.md}
 ---
 ## Vue d'ensemble
-Selon le récit d’Al-Baladhuri, [[person/al-fadl-ibn-mahan|al-Fadl ibn Mahan]], un client du clan Banu Sama, a conquis [[place/sindan|Sindan]] et y a établi son autorité, puis il a invoqué al-Ma’mun dans la mosquée qu’il y avait fait construire. {cite:futuh-buldan-maarif-1407}
+Le rapport de Beladori indique que [[person/al-fadl-ibn-mahan|Al-Fadl bin Mahan]], l'un des agents du Fils du Ciel, attaqué [[place/sindan|pépinière déterrifiée]] Il les vainquit et convoqua Al-Ma'mun dans une mosquée communautaire qu'il y construisit. {cite:futuh-buldan-maarif-1407}
 
 ## Al-Fadl et ses fils
-Al-Fadl envoya un éléphant et son secrétaire à al-Ma’mun. Après sa mort, son fils Muhammad lui succéda et partit avec soixante-dix navires de guerre vers la côte indienne, où il en fit périr un grand nombre. Il revint à Sindan, où son frère, du nom de Mahan, avait déjà établi son autorité, et il écrivit à al-Mu’tasim, lui envoyant une grande quantité de bois de teck. {cite:futuh-buldan-maarif-1407}
+Al-Fadl envoya une villa accompagnée de sa lettre à al-Ma'mun. À sa mort, son fils Muhammad lui succéda et partit avec soixante-dix navires de guerre vers la côte de l'Inde, où il en tua beaucoup. Il retourna à la fondation en fer, où son frère Mahan avait gagné, alors il écrivit une lettre à al-Mu'tasim et lui envoya une grande quantité de bois de teck. {cite:futuh-buldan-maarif-1407}
 
-## La fin
-Al-Baladhuri rapporte que les habitants de l’Inde se sont retournés contre Mahan, l’ont tué et l’ont crucifié, avant de reprendre le contrôle de Sindan et de laisser sa mosquée à la disposition des musulmans pour qu’ils s’y rassemblent et y prient pour le calife. {cite:futuh-buldan-maarif-1407}
+## Fin
+Al-Baldhari a déclaré que les Indiens se sont retournés contre Mahan, l'ont tué, crucifié, puis vaincu la fondation de fer, laissant sa mosquée aux musulmans pour qu'ils s'y rassemblent et prient le calife. {cite:futuh-buldan-maarif-1407}
 
-Le texte ne contient aucune date. Une source supplémentaire serait nécessaire.
+Aucune date n'est mentionnée dans ce texte. Des sources supplémentaires sont nécessaires.

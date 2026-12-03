@@ -2,13 +2,13 @@
 id: event/earthquake-sham-565
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/earthquake-sham-565.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/earthquake-sham-565.md}
 ---
 ## Vue d'ensemble
-En Shawwal 565 H, un violent tremblement de terre frappa la Syrie, ainsi que le rapporte l’ouvrage intitulé « Fragments d’or ». {cite:shadharat-dhahab p. 696}
+À Shawwal 565 H, un tremblement de terre dévastateur frappa la Syrie, comme mentionné dans un livre intitulé « L'Éclat d'Or ». {cite:shadharat-dhahab p. 696}
 
-## Les pertes signalées
-Ibn al-Imad rapporte que la plus grande partie de Damas s’est effondrée, ainsi que les remparts de la mosquée des Omeyyades. Il ajoute que la moitié de la citadelle d’Alep et sa porte se sont effondrées, et que 80 000 habitants de Hama ont péri. Il indique également que le château de Hisn al-Akrad s’est effondré, et qu’il n’en reste aucune trace de ses murs. {cite:shadharat-dhahab p. 696}
+## Pertes déclarées
+Ibn al-Imad mentionna que la majeure partie de Damas s'était effondrée, tout comme les murs de la mosquée omeyyade. Il ajouta que la moitié de la forteresse d'Alep et ses portes s'étaient effondrées, et 80 000 habitants de Hama étaient morts. Il a également mentionné que la forteresse d'al-Akrad s'était effondrée, et qu'il n'y a aucune trace de ses murs. {cite:shadharat-dhahab p. 696}
 
-Ces chiffres proviennent uniquement de cette source ; une source supplémentaire serait nécessaire.
+Ces chiffres proviennent uniquement de cette source ; des sources supplémentaires seront nécessaires.

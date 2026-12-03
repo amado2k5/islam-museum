@@ -2,9 +2,9 @@
 id: event/death-ibn-qayyim-751
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/death-ibn-qayyim-751.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/death-ibn-qayyim-751.md}
 ---
 
-## Vue d'ensemble
-Shams al-Din Ibn Qayyim al-Jawziyya est décédé à Damas le 13 Rajab 751 H, et ses funérailles ont rassemblé une foule considérable {cite:durar-kamina-jil-1993 3/403}. L’Encyclopédie de l’Islam indique une autre date possible, le 23 Rajab 751/26 septembre 1350, et précise qu’il a été inhumé aux côtés de sa mère, au cimetière de Bab al-Saghir; son fils, Jamal al-Din Abd Allah (décédé en 756 H), lui a succédé à son poste d’enseignant à la Sadriyya {cite:encyclopaedia-of-islam-2 vol. 3 p. 855}.
+## Résumé
+Shams al-Din Ibn Qayyim al-Jawziyya mourut à Damas le treizième Rajab, 751 H, et ses funérailles furent très bondées {cite:durar-kamina-jil-1993 3/403}; L'Encyclopédie islamique mentionne sa mort le 23 Rajab 751 H / 26 septembre 1350 apr. J.-C., et qu'il fut enterré à côté de sa mère au cimetière de Bab al-Saghir, remplacé par son fils Jamal al-Din Abdullah (mort en 756 H) alors qu'il enseignait à Sadriya {cite:encyclopaedia-of-islam-2 vol. 3 p. 855}.

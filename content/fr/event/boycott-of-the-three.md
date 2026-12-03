@@ -2,28 +2,24 @@
 id: event/boycott-of-the-three
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-event-02
-  source: content/en/event/boycott-of-the-three.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/boycott-of-the-three.md}
 ---
 ## Résumé
-Il fut interdit aux gens de parler aux trois pendant cinquante nuits, et pendant ce temps les gens changèrent à leur égard, selon le récit de Ka'b ibn Malik. {cite:ibn-hisham-saqqa 4/175, 178-179}
+Il était interdit aux gens de parler pendant cinquante nuits, période durant laquelle ils changeaient d'avis, selon l'histoire de Ka'b ibn Malik. {cite:ibn-hisham-saqqa 4/175, 178-179}
 
-## L'ordre
-Le Prophète interdit de parler aux trois de ceux qui étaient restés en arrière ; les gens les évitèrent et changèrent à leur égard, jusqu'à ce que la terre elle-même devienne étrangère à Ka'b, « ce n'était plus la terre que je connaissais », et ils restèrent ainsi cinquante nuits. {cite:ibn-hisham-saqqa 4/178}
+## Commandes
+Le Prophète interdit la parole des trois personnes parmi ceux qui restèrent derrière, alors les gens les évitèrent et changeaient d'attitude jusqu'à ce qu'ils se déguisent et que la terre dise : « Quelle terre ai-je jamais connue ? » Ils restèrent ici pendant cinquante nuits. {cite:ibn-hisham-saqqa 4/178}
 
-## L'état des trois
-Ses deux compagnons se résignèrent et restèrent enfermés chez eux ; Ka'b, le plus jeune et le plus endurant des trois, sortait, assistait aux prières avec les musulmans et parcourait les marchés sans que personne ne lui parle. {cite:ibn-hisham-saqqa 4/178}
+## Troisième situation
+Quant à ses deux amis, ils restèrent calmes et restèrent à la maison ; tandis que Ka'b, le plus flamboyant et le plus souvent fouetté, sortait et assistait à la prière avec les musulmans, errant autour du marché sans que personne ne lui parle. {cite:ibn-hisham-saqqa 4/178}
 
-## Auprès du Prophète
-Il venait auprès du Prophète et le saluait alors qu'il était assis dans son assemblée après la prière, se disant : a-t-il remué les lèvres pour me rendre mon salut ? Puis il priait près de lui et lui jetait des regards furtifs : quand Ka'b se tournait vers sa prière, le Prophète le regardait, et quand Ka'b se tournait vers lui, il détournait le regard. {cite:ibn-hisham-saqqa 4/178}
+## Avec le Prophète
+Le Prophète venait le saluer lorsqu'il était rassemblé après la prière, et il se disait : A-t-il bougé les lèvres en réponse à la salutation ? Puis il priait près de lui et lui volait le regard. Quand il se tournait pour prier, le Prophète le regardait, et quand il se tournait vers lui, il se détournait. {cite:ibn-hisham-saqqa 4/178}
 
-## Les événements pendant le boycott
-[[event/kaab-and-abu-qatada-at-the-garden-wall|Abu Qatada]], la [[event/ghassan-kings-letter-to-kaab|lettre du roi de Ghassan]], la [[event/order-to-the-three-to-separate-from-their-wives|séparation d'avec les épouses]], et sa fin à l'[[event/repentance-of-the-three-accepted|acceptation du repentir]].
+## Événements au sein du district
+[[event/kaab-and-abu-qatada-at-the-garden-wall|Abu Qatada]]، و [[event/ghassan-kings-letter-to-kaab|Kitab Raja Ghassan]]، و [[event/order-to-the-three-to-separate-from-their-wives|Pensions des femmes]], et conclusions [[event/repentance-of-the-three-accepted|Acceptation du repentir]].
 
-## Notes sur les sources et indices de doute
-- « Cinquante nuits » est le chiffre du narrateur ; on en compte la quarantième nuit et dix nuits supplémentaires (p. 179).
-- Le texte ne donne aucune durée précise pour le changement d'état de Marara et de Hilal, sinon qu'ils « se résignèrent et restèrent chez eux ».
+## Notes de source et marqueurs de doute
+- « Cinquante nuits » est le nombre du narrateur, et à partir de ce chiffre, la quarantième nuit est comptée, puis dix nuits (p. 179).
+- Le texte ne mentionne pas de période précise pour le changement des conditions de Mararah et Hilal, mais ils « restent et restent chez eux ».

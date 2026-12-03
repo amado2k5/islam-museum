@@ -2,25 +2,21 @@
 id: event/burial-of-dhu-al-bijadayn
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-event-02
-  source: content/en/event/burial-of-dhu-al-bijadayn.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/burial-of-dhu-al-bijadayn.md}
 ---
 ## Résumé
-Ibn Ishaq rapporte, d'après Muhammad ibn Ibrahim ibn al-Harith al-Taymi, qu'Abdullah ibn Mas'ud racontait s'être levé au plus profond de la nuit pendant l'expédition de Tabuk et avoir vu une flambée au bord du camp : c'étaient le Prophète, Abu Bakr et Umar, car Abdullah Dhu al-Bijadayn al-Muzani était mort et ils avaient creusé sa tombe, le Prophète à l'intérieur tandis que les deux autres lui descendaient le corps, disant « approchez de moi votre frère » ; puis il pria pour lui, et Ibn Mas'ud dit : que n'ai-je été l'homme de cette tombe ! {cite:ibn-hisham-saqqa 4/171-172}
+Ibn Ishaq raconta de Muhammad ibn Ibrahim ibn al-Harith al-Taymi qu'Abdullah ibn Mas'ud raconta qu'il se tenait au milieu de la nuit pendant la bataille de Tabuk et avait vu des flammes près de l'armée. Le Prophète, Abu Bakr et Umar virent qu'Abdullah Dhu al-Bajadayn al-Muzani était mort, et ils creusèrent pour lui pendant que le Prophète était dans sa fosse en le guidant vers lui, disant : « Amène ton frère à moi. » Puis il pria pour lui. Ibn Mas'ud dit : « J'aimerais être le propriétaire de ce trou. » {cite:ibn-hisham-saqqa 4/171-172}
 
-## Le récit
-Ibn Ishaq rapporte, d'après Muhammad ibn Ibrahim ibn al-Harith al-Taymi, qu'Abdullah ibn Mas'ud racontait s'être levé au plus profond de la nuit pendant l'expédition de Tabuk et avoir vu une flambée au bord du camp, et l'avoir suivie. {cite:ibn-hisham-saqqa 4/171}
+## Le roman
+Ibn Ishaq raconte de Muhammad ibn Ibrahim ibn al-Harith al-Taymi qu'Abdullah ibn Mas'ud disait qu'il s'était levé de minuit lors de la bataille de Tabuk et avait vu des flammes près d'al-Askar, alors il le suivit. {cite:ibn-hisham-saqqa 4/171}
 
-Il y avait là le Prophète, Abu Bakr et Umar ; Abdullah Dhu al-Bijadayn al-Muzani était mort et ils avaient creusé pour lui, le Prophète dans sa tombe tandis qu'Abu Bakr et Umar le lui descendaient, et il disait : approchez de moi votre frère. {cite:ibn-hisham-saqqa 4/171}
+Puis le Prophète, Abu Bakr et Umar, et lorsque Abdullah Dhu al-Bajadayn al-Muzzani mourut, ils creusèrent pour lui, et le Prophète creusait sa tranchée et Abu Bakr et Umar le guidèrent vers lui, disant : « Viens à moi, ton frère. » {cite:ibn-hisham-saqqa 4/171}
 
-Quand il l'eut mis en place, il dit : « Ô Dieu, je suis ce matin satisfait de lui ; sois satisfait de lui. » Ibn Mas'ud dit : que n'ai-je été l'homme de cette tombe ! {cite:ibn-hisham-saqqa 4/171}
+Lorsqu'il le prépara pour sa portion, il dit : Ô Allah, j'ai passé la nuit heureuse avec lui, alors sois content de lui. Ibn Mas'ud dit : Si seulement j'étais le propriétaire de ce trou. {cite:ibn-hisham-saqqa 4/171}
 
-Ibn Hisham explique le nom de Dhu al-Bijadayn : il était attiré par l'islam, mais les siens l'en empêchaient et le tenaient enfermé, jusqu'à ne lui laisser qu'un seul manteau grossier sans rien d'autre sur lui ; il s'enfuit vers le Prophète et, près de lui, déchira son manteau en deux, en nouant une moitié autour de sa taille et en jetant l'autre sur lui ; on l'appela donc « l'homme aux deux manteaux ». {cite:ibn-hisham-saqqa 4/172}
+Ibn Hisham expliqua la raison de son nom Dhu al-Bijadayn : il rivalisait pour l'islam, mais ses disciples l'empêchaient d'être dérangé jusqu'à ce qu'ils le laissent dans un endroit où personne d'autre ne lui faisait face. Il s'enfuit vers le Prophète, et près de lui, sa mâchoire se fendit en deux, le forçant à rejoindre l'un et l'autre. Il fut appelé Dhu al-Bijadayn. {cite:ibn-hisham-saqqa 4/172}
 
-## Indices de faiblesse et de doute
-- L'explication du nom est d'Ibn Hisham et ne fait pas partie du récit d'Ibn Ishaq (p. 172) ; le bijad est un drap grossier selon sa glose.
-- La prière du Prophète « sois satisfait de lui » est une supplication pour lui ; aucune formule d'exaltation ne lui est attribuée.
+## Marqueurs de faiblesse et de doute
+- L'explication de ce nom vient des paroles d'Ibn Hisham, et non du récit d'Ibn Ishaq (p. 172) ; et « al-bijad » est une robe épaisse selon son commentaire.
+- La phrase de la prière du Prophète « Fard 'anhu » est une prière pour lui ; il n'y a aucun mot « Tafqim » associé à celle-ci.

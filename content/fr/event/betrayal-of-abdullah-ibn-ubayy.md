@@ -2,19 +2,15 @@
 id: event/betrayal-of-abdullah-ibn-ubayy
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-event-02
-  source: content/en/event/betrayal-of-abdullah-ibn-ubayy.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/betrayal-of-abdullah-ibn-ubayy.md}
 ---
 ## Résumé
-À un moment des plus critiques, peu avant l'aube, alors que l'armée musulmane se trouvait dans la zone d'« al-Shawt », près de l'ennemi, un retrait soudain eut lieu, mené par [[person/abdullah-ibn-ubayy|Abdullah ibn Ubayy ibn Salul]] {cite:mubarakpuri-raheeq p. 253}. [[person/abdullah-ibn-ubayy|Ibn Salul]] se retira avec environ un tiers de l'armée, quelque trois cents combattants, en arguant que [[person/muhammad|le Prophète]] avait abandonné son avis et obéi à d'autres dans la décision de sortir de [[place/medina|Médine]] {cite:mubarakpuri-raheeq p. 253}.
+À un moment très critique, peu avant l'aube, alors que l'armée islamique se trouvait dans la zone « Al-Shut » près de l'ennemi, un retrait soudain s'est produit mené par ses dirigeants [[person/abdullah-ibn-ubayy|Abdullah bin Abi bin Salul]] {cite:mubarakpuri-raheeq p.253}. Elle s'est retirée [[person/abdullah-ibn-ubayy|Ibn Salul]] Environ un tiers de l'armée, soit environ trois cents combattants, protestèrent contre [[person/muhammad|Le Prophète]] Il a laissé son opinion de côté et a obéi aux autres dans sa décision de partir [[place/medina|Ville]] {cite:mubarakpuri-raheeq p.253}.
 
 ## Détails
-L'auteur d'al-Rahiq al-Makhtum estime que le retrait n'était pas une simple objection à l'avis militaire ; ses instigateurs voulaient semer la confusion dans les rangs musulmans face à leur ennemi et briser le moral de ceux qui restaient avec le Prophète, et ils espéraient que la direction revienne à Ibn Salul {cite:mubarakpuri-raheeq p. 254}.
+Le propriétaire du nectar scellé estimait que le retrait n'était pas seulement une objection à l'opinion militaire, mais aussi que ses partisans avaient l'intention de semer la confusion parmi les musulmans devant leurs ennemis et de briser leur esprit pour rester auprès du Prophète, et ils espéraient que la présidence reviendrait à Ibn Salul {cite:mubarakpuri-raheeq p.254}.
 
-Le retrait faillit faire s'effondrer des parties de l'armée : deux fractions, des Aws (Banu Haritha) et des Khazraj (Banu Salama), faillirent se retirer elles aussi, mais Dieu les affermit après un moment de trouble {cite:mubarakpuri-raheeq p. 254}. [[person/abdullah-ibn-amr-ibn-haram|Abdullah ibn Haram]], père de Jabir ibn Abdullah, suivit les déserteurs en les pressant de revenir, et ils lui répondirent, comme le relate le livre : « si nous avions su que vous combattriez, nous ne serions pas revenus » ; il s'en retourna donc en disant : « que Dieu vous éloigne, ennemis de Dieu ; Dieu épargnera de vous Son Prophète » {cite:mubarakpuri-raheeq p. 254}.
+Ce retrait faillit provoquer l'effondrement d'une partie de l'armée, alors que deux factions — Aws (Banu Haritha) et Khazraj (Banu Salamah) — tentèrent de battre en retraite, mais Dieu les stabilisa après une période de troubles {cite:mubarakpuri-raheeq p.254}. Alors suivez les retraits [[person/abdullah-ibn-amr-ibn-haram|Abdullah bin Haram]] —le père de Jabir ibn Abdallah—les exhorta à revenir, alors ils répondirent, comme écrit dans le livre : « Si nous savions que vous combattiez, nous ne reviendrions pas. » Il se retourna et dit : « Qu'Allah vous éloigne, ennemis d'Allah, et qu'Allah soit suffisant pour Son Prophète de vous. » {cite:mubarakpuri-raheeq p.254}.
 
-Après ce retrait, il ne resta avec le Prophète que sept cents combattants, qui poursuivirent leur marche vers [[place/uhud|le mont Uhud]] {cite:mubarakpuri-raheeq p. 254}.
+Après ce retrait, seuls sept cents combattants restèrent avec le Prophète, qui poursuivit leur voyage vers [[place/uhud|Mont Uhud]] {cite:mubarakpuri-raheeq p.254}.

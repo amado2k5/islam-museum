@@ -2,19 +2,19 @@
 id: event/founding-of-ramla
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/event/founding-of-ramla.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/founding-of-ramla.md}
 ---
-## Vue d'ensemble
-Al-Baladhuri rapporte qu'[[person/al-walid-ibn-abd-al-malik|al-Walid ibn Abd al-Malik]] a nommé son frère [[person/sulayman-ibn-abd-al-malik|Sulayman]] à la tête des troupes de Palestine, et que celui-ci s'est installé à Lydda, puis a fondé et aménagé la ville de [[place/ramla|Ramla]]. {cite:futuh-buldan-maarif-1407 p.195}
+## Résumé
+Al-Baladhuri a raconté que [[person/al-walid-ibn-abd-al-malik|Al-Walid bin Abd al-Malik]] Et son frère [[person/sulayman-ibn-abd-al-malik|Salomon]] Il recruta la Palestine, s'installa à Lydd, puis fonda une ville [[place/ramla|Ramla]] et l'Égypte. {cite:futuh-buldan-maarif-1407 p.195}
 
-## Le bâtiment
-La première chose qu'il fit construire fut son palais et la Maison des Teinturiers, dans laquelle il fit aménager une citerne. Ensuite, il conçut et construisit la mosquée, mais il devint calife avant d'en avoir achevé les travaux. [[person/umar-ibn-abd-al-aziz|Umar ibn Abd al-Aziz]] la termina en réduisant les dimensions initiales et déclara que les habitants de Ramla s'en contenteraient. {cite:futuh-buldan-maarif-1407 p.195}
+## Construction
+Il construisit d'abord le palais et les maisons des teinturiers, puis construisit un réservoir d'eau à l'intérieur. Puis il conçut et construisit la mosquée, et fut nommé calife avant de l'achever. Il l'acheva [[person/umar-ibn-abd-al-aziz|Omar ben Abdulaziz]] avec des lacunes dans le plan, et il déclara que les habitants de Ramla étaient satisfaits de ce chiffre. {cite:futuh-buldan-maarif-1407 p.195}
 
-Sulayman autorisa la population à construire, et un canal appelé Barda ainsi que des puits furent creusés à leur intention. Les dépenses furent gérées par un scribe chrétien de Lydda nommé al-Batriq ibn al-Naka. {cite:futuh-buldan-maarif-1407}
+Salomon permit au peuple de construire, et un canal appelé Burda ainsi qu'un puits furent creusés pour eux. Les frais furent pris en charge par un scribe chrétien de Lydda nommé Al-Batarguq ibn al-Naka. {cite:futuh-buldan-maarif-1407}
 
-## Après Sulayman
-Ramla n'existait pas avant Sulayman ; son emplacement était sablonneux. Les Omeyyades ont continué à investir dans ses puits et son canal, puis les Abbassides. Al-Mu'tasim a consigné ces dépenses dans un registre qui a continué d'être tenu. {cite:futuh-buldan-maarif-1407}
+## Après Suleiman
+Ramla n'était pas antérieure à Salomon, et son emplacement était le sable. Les Omeyyades continuèrent à dépenser de l'argent pour ses puits et ses canaux, puis les Abbassides. Al-Mu'tasim enregistra ces dépenses comme des archives qui devinrent plus tard des esclaves. {cite:futuh-buldan-maarif-1407}
 
-## La date
-La date correspond approximativement au gouvernorat d'al-Walid (86-96 H), et la conversion en découle. {cite:futuh-buldan-maarif-1407 p.195}
+## Temps
+Sa date se situe approximativement à l'ère Walid (86–96 H), et cette transformation fut transmise. {cite:futuh-buldan-maarif-1407 p.195}

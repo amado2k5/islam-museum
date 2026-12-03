@@ -2,15 +2,15 @@
 id: event/disheveled-hair-like-shaytan
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/disheveled-hair-like-shaytan.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/disheveled-hair-like-shaytan.md}
 ---
 
-## Le récit
-Malik rapporte, d’après Zayd ibn Aslam, qu’Ata ibn Yasar lui a raconté que le Messager de Dieu se trouvait dans la mosquée lorsqu’un homme aux cheveux et à la barbe en désordre entra. Le Messager lui fit un geste pour qu’il sorte, dans le but qu’il se coiffe et arrange sa barbe. Lorsque l’homme revint, il lui dit : « N’est-ce pas mieux que l’un d’entre vous se présente avec les cheveux et la barbe en désordre, comme un shaytan {cite:muwatta-maruf-1997} [[passage/muwatta-31-2732|Muwatta 2732]].
+## L'histoire
+Malik raconta de Zayd ibn Aslam qu'Ata ibn Yasar lui avait dit que le Messager d'Allah était dans la mosquée lorsqu'un homme aux cheveux et à la barbe en désordre entra ; Le Prophète lui fit signe d'aller se coiffer et de se remettre en ordre la barbe. À son retour, il me dit : N'est-ce pas mieux que l'un d'entre vous dont les cheveux et la barbe sont éparpillés comme Satan ? {cite:muwatta-maruf-1997} [[passage/muwatta-31-2732|Morton 2732]].
 
-## La signification
-Dans ce récit, l’apparence négligée est comparée à celle du shaytan, en termes de manque de raffinement et de dignité, et la guidance du Prophète consiste à prendre soin de son apparence avant d’entrer dans la mosquée {cite:muwatta-maruf-1997}.
+## Signification
+Dans ce rapport, la diffusion de l'apparence ressemble au diable en élégance et en dignité, ainsi qu'aux conseils du Prophète pour stabiliser l'apparence avant d'entrer dans la mosquée {cite:muwatta-maruf-1997}.
 
 ## Notes
-Ce récit fait partie des règles de bienséance à observer lors de l’entrée dans la mosquée, selon le Muwatta ; le navigateur “Jinn & Devils” le classe dans la section des démons {cite:muwatta-maruf-1997}.
+D'après la manière dont la mosquée est entrée à Al-Muwatah, les explorateurs de Jinn et d'Iblis le montrent dans la section d'Iblis {cite:muwatta-maruf-1997}.

@@ -2,12 +2,12 @@
 id: event/factions-in-saada-turn-on-ahmad-ibn-yahya-and-hassan-ibn-uthman-is-invited-from-gharq-in-322-ah
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/factions-in-saada-turn-on-ahmad-ibn-yahya-and-hassan-ibn-uthman-is-invited-from-gharq-in-322-ah.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/factions-in-saada-turn-on-ahmad-ibn-yahya-and-hassan-ibn-uthman-is-invited-from-gharq-in-322-ah.md}
 ---
 
 ## Vue d'ensemble
-Une querelle à Sa’da éloigne les gens d’Ahmad ibn Yahya, et Hassan ibn Uthman est invité depuis Gharq en 322 H.
+Le différend à Sa'da poussa les gens à prendre leurs distances avec Ahmad ibn Yahya, et Hasan ibn Uthman fut nommé d'après son naufrage en 322 H.
 
 ## Détails
-Au début de l’année 322 H, une querelle éclate à Sa’da entre plusieurs factions ; les habitants de Sanaa prennent le parti de l’une d’entre elles. Ahmad ibn Yahya se confine à sa demeure, et d’autres se retournent contre lui. Ils écrivent à Hassan ibn Uthman ibn Ahmad ibn Ya’fur, qui résidait alors à Gharq, et l’invitent. Il se rend sur le mont Barat, distribue l’argent dont il disposait, et rejoint les Bani al-Harith à Najran, au mois de Rabi’ II de cette même année. Le texte original présente une lacune à ce point, ce que l’éditeur a noté. Les noms des factions sont indiqués dans le texte arabe tel qu’il est imprimé ; ils ne sont pas répétés dans les versions anglaise et ourdou.
+Au début de 322 H, un conflit éclata à Sa'ad entre plusieurs factions ; les Sana'an se rangeaient du côté de l'une d'elles. Ahmad ibn Yahya resta chez lui, tandis que les autres se retournèrent contre lui. Ils écrivirent une lettre à Hasan ibn Uthman ibn Ahmad ibn Yafur, qui vivait dans un état de noyade, et l'invitèrent. Il se rendit au Jabal de l'Ouest, distribua l'argent qu'il possédait et atteignit Banu al-Harith à Najran à Rabi' al-Thani cette année-là. Le texte original contient des lacunes à ce stade, comme l'indique l'éditeur. Les factions sont mentionnées en arabe telles qu'elles sont imprimées ; elles ne sont pas répétées en anglais ou en ourdou.

@@ -2,11 +2,11 @@
 id: event/fall-of-algeciras-744
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/fall-of-algeciras-744.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/fall-of-algeciras-744.md}
 ---
 ## Vue d'ensemble
-Al-Maqqari rapporte que le sultan [[person/abu-al-hasan-al-marini|Abu al-Hasan al-Marini]] a équipé de nombreuses flottes pour la guerre sainte en al-Andalus, et que les Francs ont capturé al-Jazira al-Khadra ainsi qu’un grand nombre de ces navires. {cite:nafh-tib-maqqari p. 389-390}
+Le rapport d'al-Maqri mentionne que le sultan [[person/abu-al-hasan-al-marini|Abu al-Hasan al-Marini]] Ils préparèrent de nombreuses flottes pour la guerre sainte à al-Andalus, et les Francs capturèrent l'île d'Al-Khadra ainsi que nombre de ses navires. {cite:nafh-tib-maqqari p. 389-390}
 
 ## Le récit
-Al-Maqqari affirme que les Francs rassemblèrent de grandes armées pour s’emparer des territoires restants aux musulmans. Les habitants d’al-Andalus firent appel au sultan Abu al-Hasan, qui se rendit lui-même à Ceuta. Les Francs étaient arrivés avec un nombre incalculable de navires et l’empêchèrent de traverser et d’aider les habitants d’al-Andalus, jusqu’à ce qu’ils s’emparent d’al-Jazira al-Khadra et le mettent en déroute avec ses navires. Une lettre qu’il adressa aux sultans d’Égypte, de Syrie et du Hijaz l’atteste. {cite:nafh-tib-maqqari p. 389-390}
+Al-Maqri déclara que les Francs rassemblent une grande armée pour s'emparer des territoires musulmans restants. Le peuple d'al-Andalus convoqua le sultan Abu al-Hasan, qui vint lui aussi à Ceuta. Les Francs vinrent avec de nombreux navires, les empêchèrent de traverser et aidèrent le peuple d'al-Andalus jusqu'à ce qu'ils capturent Alger et la détruisent avec leurs navires. Les lettres qu'il envoya aux sultans d'Égypte, de Syrie et du Hedjaz illustrent clairement cela. {cite:nafh-tib-maqqari p. 389-390}

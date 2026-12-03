@@ -2,14 +2,14 @@
 id: event/founding-of-rafiqa
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/founding-of-rafiqa.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/founding-of-rafiqa.md}
 ---
 ## Vue d'ensemble
-Selon al-Baladhuri, al-Rafiqa ne possédait aucun vestige ancien et [[person/al-mansur|al-Mansur]] l’a fondée en 155 H, en lui donnant le plan de sa ville de Bagdad. Il y installa des troupes venant du Khorasan. {cite:futuh-buldan-maarif-1407 p.247}
+Al-Baldouri a déclaré que Rufqa'a ne possède pas de reliques anciennes, et que [[person/al-mansur|Al, Mansur]] Il la fit construire en 155 H dans le style de la ville de Bagdad. Il y déploya des troupes venues du Khorasan. {cite:futuh-buldan-maarif-1407 p.247}
 
-## Achèvement
-Les travaux de construction se poursuivirent sous le règne de [[person/al-mahdi|al-Mahdi]], alors qu’il était prince héritier. Puis [[person/harun-al-rashid|al-Rashid]] fit construire ses palais. Entre al-Raqqa et al-Rafiqa, il y avait une zone de terres agricoles, et Ali ibn Sulayman y transféra les marchés d’al-Raqqa, puis al-Rashid les agrandit. {cite:futuh-buldan-maarif-1407 p.247}
+## Solution
+La construction se poursuit sous l'évier [[person/al-mahdi|Mahdi]] Tant qu'il est l'héritier officiel de l'accord. Alors [[person/harun-al-rashid|Al-Rasheed]] Il construisit ses palais. Entre Raqqa et Rifqa, il y avait une zone ouverte avec de l'agriculture, et Ali ben Soliman y déplaça le marché de Raqqa, tandis qu'Al-Rashid étendit ces marchés. {cite:futuh-buldan-maarif-1407 p.247}
 
-## La Rusafa de Hisham
-Quant à la Rusafa de [[person/hisham-ibn-abd-al-malik|Hisham ibn Abd al-Malik]], il s’était auparavant arrêté à al-Zaytuna. Après l’établissement du pouvoir, son domaine devint celui de Zubayda bint Ja’far, qui y fit construire l’enceinte qui lui est attribuée. {cite:futuh-buldan-maarif-1407}
+## Hisham Rusfa
+Quant à Rosava [[person/hisham-ibn-abd-al-malik|Hisham bin Abd al-Malik]], qui s'était auparavant arrêté à Al-Zaytuna. Après la création de l'État, sa propriété devint celle de Zubaida bint Ja'far, et il y fit construire un bassin associé à elle. {cite:futuh-buldan-maarif-1407}

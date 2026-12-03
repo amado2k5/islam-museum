@@ -2,14 +2,14 @@
 id: event/first-raid-on-sicily
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/first-raid-on-sicily.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/first-raid-on-sicily.md}
 ---
 ## Vue d'ensemble
-Selon Al-Baladhuri, [[person/muawiya-ibn-khudayj|Mu’awiya ibn Hudayj al-Kindi]] a mené une expédition contre [[place/siqilliya|la Sicile]] à l’époque de [[person/muawiya-ibn-abi-sufyan|Mu’awiya ibn Abi Sufyan]], il fut le premier à le faire, et ces expéditions se sont poursuivies après lui. {cite:futuh-buldan-maarif-1407 p.329}
+Al-Baldhouri a dit que [[person/muawiya-ibn-khudayj|Muawiyah bin Hudayj al-Kindi]] grotte [[place/siqilliya|Sicile]] Dans quelques jours [[person/muawiya-ibn-abi-sufyan|Muawiyah ibn Abi Sufyan]], et qu'il fut le premier à l'attaquer, et que les attaques continuèrent après elle. {cite:futuh-buldan-maarif-1407 p.329}
 
-## La capture par Abd Allah ibn Qays
-Al-Baladhuri, citant al-Waqidi, rapporte qu’[[person/abdallah-ibn-qays-al-dazzaqi|Abd Allah ibn Qays al-Dazzaqi]] a capturé des prisonniers en Sicile et y a découvert des idoles en or et en argent incrustées de pierres précieuses. Il les envoya à Mu’awiya, qui les fit ensuite acheminer vers Basra pour qu’elles soient transportées en Inde et vendues là-bas. {cite:futuh-buldan-maarif-1407 p.329}
+## Capturé par Abdallah ben Qaïs
+Le rapport d'Al-Baldari depuis Al-Waqidi qui [[person/abdallah-ibn-qays-al-dazzaqi|Abdullah bin Qais Al-Dazaqi]] Il captura des prisonniers en Sicile et trouva des statues en or et en argent ornées de pierres précieuses. Il envoya les statues à Muawiya, qui les envoya ensuite à Bassorah pour être transportées en Inde et vendues là-bas. {cite:futuh-buldan-maarif-1407 p.329}
 
-## La datation
-La source ne précise aucune année particulière, indiquant seulement « à l’époque de Mu’awiya ibn Abi Sufyan ». La période est donc estimée approximativement entre 660 et 680 apr. J.-C., et elle est déduite du règne de Mu’awiya, et non d’une affirmation datée présente dans le texte.
+## Histoire
+La source ne mentionne pas d'année précise, mais indique simplement « durant le temps de Muawiya ibn Abi Sufyan ». Par conséquent, cette période se situe approximativement entre 660 et 680 après J.-C., et provient de l'ère Muawiya plutôt que des déclarations datées du texte.

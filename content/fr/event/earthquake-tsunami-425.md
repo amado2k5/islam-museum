@@ -2,14 +2,14 @@
 id: event/earthquake-tsunami-425
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/earthquake-tsunami-425.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/earthquake-tsunami-425.md}
 ---
 ## Résumé
-En 425 H, un vent noir a soufflé sur Nisibin, déracinant une grande partie de ses vergers et détruisant un palais construit en briques cuites, en pierre et en chaux. La grêle est tombée sous la forme de mains, de piliers et de doigts {cite:shadharat-dhahab p. 228}.
+En 425 H, un vent noir souffla sur Nusaybin, dévorant nombre de ses vergers et détruisant un palais construit en briques, pierres et calcaire. La grêle tomba sous forme de mains, de pertes et de doigts {cite:shadharat-dhahab p. 228}.
 
-## Le tremblement de terre
-Ramla a été secouée et environ la moitié de la ville a été détruite. Des villages ont été engloutis, une partie des remparts de Jérusalem s’est effondrée et le minaret de la mosquée d’Ascalon s’est écroulé {cite:shadharat-dhahab p. 228}.
+## Tremblement de terre
+Ramlah fut secouée, et environ la moitié fut détruite. Des villages furent submergés, une partie des murs de Jérusalem s'effondra, et la tour de la mosquée d'Ashkelon s'effondra {cite:shadharat-dhahab p. 228}.
 
-## Le retrait de la mer
-La mer s’est retirée sur environ trois lieues, et les habitants sont sortis pour ramasser des poissons et des coquillages. Puis, l’eau est revenue et en a emporté certains {cite:shadharat-dhahab p. 228}.
+## La mer commence à se retirer
+La mer se retire d'environ trois miles, et les gens sortent pour cueillir du poisson et des coquillages. Puis l'eau revient et en emporte quelques-uns {cite:shadharat-dhahab p. 228}.
