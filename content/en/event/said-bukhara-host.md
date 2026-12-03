@@ -2,14 +2,15 @@
 id: event/said-bukhara-host
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/said-bukhara-host.md}
 ---
 ## Overview
-Al-Baladhuri says that Mu'awiya appointed [[person/said-ibn-uthman|Sa'id ibn Uthman ibn Affan]] over Khurasan, and he crossed the river, the first to do so with his troops. [[person/rufay-abu-al-aliya|Rufay Abu al-Aliya al-Riyahi]] was with him. {cite:futuh-buldan-maarif-1407}
+Al-Baldhouri mengatakan bahwa Muawiya adalah sebuah mata [[person/said-ibn-uthman|Saeed bin Othman bin Affan]] Ia menyeberangi Khorasan dan menyeberangi sungai, dan menjadi yang pertama melakukannya bersama pasukannya. [[person/rufay-abu-al-aliya|Rafai Abu Al-Alia Al-Rihi]] Dia bersamanya. {cite:futuh-buldan-maarif-1407}
 
-## The meeting at Bukhara
-When [[person/khatun-of-bukhara|Khatun]] learned that he had crossed the river, she sent him a peace offer. Then the Soghdians, the Turks, and the people of Kush and Nasaf came against Sa'id with a hundred and twenty thousand, and they met at [[place/bukhara|Bukhara]]. Khatun had come to regret paying the tribute and broke the covenant. {cite:futuh-buldan-maarif-1407}
+## Pertemuan di Bukhara
+Ketika [[person/khatun-of-bukhara|nyonya]] Ketika aku mengetahui bahwa dia telah menyeberangi sungai, aku mengirimkan tawaran damai kepadanya. Kemudian orang Sogdia, Turki, penduduk Kush, dan Half menyerang Said dengan seratus dua puluh ribu dan bertemu di [[place/bukhara|Bukhari]]. Khatun menyesal membayar upeti dan melanggar perjanjian. {cite:futuh-buldan-maarif-1407}
 
-A slave of Sa'id's withdrew with some of those in the gatherings, and the rest were broken. Khatun gave the pledge and restored the peace, and Sa'id entered the city of Bukhara. {cite:futuh-buldan-maarif-1407}
+Abd mundur dari Said bersama beberapa orang yang hadir dalam pertemuan, dan sisanya dihancurkan. Khatun memberikan janji dan memulihkan perdamaian, dan Said memasuki kota Bukhara. {cite:futuh-buldan-maarif-1407}
 
-The figure of one hundred and twenty thousand is as al-Baladhuri relates it, and needs an additional source.
+Angka seratus dua puluh ribu seperti yang diceritakan Al-Baladhouri, dan membutuhkan sumber tambahan.

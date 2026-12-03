@@ -2,12 +2,13 @@
 id: event/treaty-passarowitz-1130
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/treaty-passarowitz-1130.md}
 ---
 ## Overview
-A peace concluded in 1130 AH / 1718 CE with the mediation of Britain and the Netherlands, after the victory of Austria and the fall of Belgrade in 1129 AH / 1717 CE, in the reign of Sultan [[person/ahmed-iii-uthmani|Ahmed III]]. {cite:dawlat-uthmaniyya-salabi p.311}
+Perdamaian dicapai pada tahun 1130 H / 1718 M yang dimediasi oleh Inggris dan Belanda, setelah kemenangan Austria dan jatuhnya Beograd pada 1129 H / 1717 M, selama masa pemerintahan Sultan [[person/ahmed-iii-uthmani|Ahmed III]]. {cite:dawlat-uthmaniyya-salabi p.311}
 
-## Results
-The Austrians took Belgrade and most of Serbia and part of Wallachia. The coasts of Dalmatia remained with Venice, and the Morea returned to the Ottomans. {cite:dawlat-uthmaniyya-salabi p.311}
+## Hasil
+Austria merebut Beograd, sebagian besar Serbia, dan sebagian Wallachia. Pantai Dalmatia tetap bersama Venesia, sementara Morea kembali ke tangan Ottoman. {cite:dawlat-uthmaniyya-salabi p.311}
 
-Al-Salabi says that the peace allowed the Catholic clergy to recover their old privileges, which became an entry for intervention in the name of protection. A separate agreement on freedom of trade gave Austria the right to protect foreign merchants within the state. {cite:dawlat-uthmaniyya-salabi p.311}
+Al-Passabi mengatakan bahwa perdamaian memungkinkan para rohaniwan Katolik mengembalikan hak istimewa lama mereka, yang kemudian menjadi intervensi terorganisir atas nama perlindungan. Perjanjian perdagangan bebas terpisah memberikan Austria hak untuk melindungi pedagang asing di dalam negara. {cite:dawlat-uthmaniyya-salabi p.311}

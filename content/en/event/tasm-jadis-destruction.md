@@ -2,15 +2,16 @@
 id: event/tasm-jadis-destruction
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/tasm-jadis-destruction.md}
 ---
 ## Overview
-Al-Baladhuri relates that Tasm settled between Yemen and al-Yamama, and Jadis settled at [[place/al-yamama|al-Yamama]], and was known as Jaww. There were wars between them in which Jadis destroyed most of Tasm, so that it was said: "O Tasm, what you met at the hands of Jadis!" {cite:ansab-al-ashraf p.8}
+Al-Baldhuri menceritakan bahwa Tsam menetap di antara Yaman dan Al-Yamama, dan Al-Jadis menetap di [[place/al-yamama|Al Yamamah]] Dia dikenal sebagai Jao. Ada perang di antara mereka di mana Jadis menghancurkan sebagian besar Tasem, sampai aku diberitahu: "Ya Tasem, aku tidak bertemu denganmu di tangan Jadis!" {cite:ansab-al-ashraf p.8}
 
-## Their end
-The remainder of Tasm joined Jadis in al-Yamama. Then Tuba' came from Yemen, and Abd Kulal ibn Mathub came, and killed Tasm and Jadis at al-Yamama. He crucified a woman of Jadis called al-Yamama, daughter of Marr, at the gate of Jaww, and Jaww was named after her. {cite:ansab-al-ashraf p.8}
+## Akhir mereka
+Sisa Tasm bergabung dengan Al-Jadis di Al-Yamamah. Kemudian ia datang ke Tuba dari Yaman, dan Abd al-Qawl ibn Mathub datang, dan Tasem serta Jadis dibunuh di Al-Yamamah. Ia ditemui oleh seorang wanita dari Jadis bernama Al-Yamanah, putri Al-Murr, di Bab Jaw, dan Jaw dinamai menurut namanya. {cite:ansab-al-ashraf p.8}
 
-## Another account
-It is said that Jadis refused a tribute that was owed by them, so Tasm was seized for their wrongdoing. {cite:ansab-al-ashraf p.8}
+## Akun lain
+Dikatakan bahwa Jadis menolak upeti yang terutang kepada mereka, sehingga Sam disita karena kesalahan mereka. {cite:ansab-al-ashraf p.8}
 
-There is no verified date for the event, which is among the reports of the time of the Tubba'. {cite:ansab-al-ashraf p.8}
+Belum ada tanggal pasti untuk peristiwa ini, dan ini termasuk dalam laporan terkait waktu dokter. {cite:ansab-al-ashraf p.8}

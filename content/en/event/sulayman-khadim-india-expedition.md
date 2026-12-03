@@ -2,17 +2,18 @@
 id: event/sulayman-khadim-india-expedition
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/sulayman-khadim-india-expedition.md}
 ---
-## Overview
-Al-Salabi says that Sultan [[person/sulayman-al-qanuni|Suleiman the Magnificent]] ordered [[person/sulayman-pasha-khadim|Suleiman Pasha al-Khadim]], governor of Egypt, to equip a fleet at Suez and set out for India to cut off the routes of the Portuguese to Mecca. {cite:dawlat-uthmaniyya-salabi p. 196-197}
+## Ringkasan
+Al-Sallabi menyebutkan bahwa Sultan [[person/sulayman-al-qanuni|Suleiman yang Agung]] Pesanan [[person/sulayman-pasha-khadim|Suleiman Pasha al-Khadim]], gubernur Mesir, untuk menyiapkan armada di Suez dan berangkat ke India untuk memutus jalur Portugis ke Mekah. {cite:dawlat-uthmaniyya-salabi p. 196-197}
 
-## Preparation
-The sultan saw that defending the holy places was a responsibility of the Ottoman state. He made an agreement with the rulers of Calicut and Cambay, who had suffered from the Portuguese invasion, to act together. {cite:dawlat-uthmaniyya-salabi p. 196-197}
+## Pendahuluan
+Sultan melihat pertahanan situs suci sebagai tanggung jawab negara Ottoman. Ia membuat kesepakatan dengan penguasa Calicut dan Campai, yang terdampak invasi Portugis, untuk tindakan bersama. {cite:dawlat-uthmaniyya-salabi p. 196-197}
 
-## The campaign
-Suleiman Pasha reached Jeddah in seven days, then Kamaran, and took [[place/aden|Aden]] and put in it a garrison of six hundred soldiers. Then he besieged Diu, did not storm it, and withdrew, having lost about four hundred of his men. {cite:dawlat-uthmaniyya-salabi p. 196-197}
+## Kampanye
+Suleiman Al-Khadim tiba di Jeddah dalam tujuh hari, lalu Kamaran, dan mengambil alih [[place/aden|Aden]] Ia menempatkan garnisun enam ratus tentara di sana. Kemudian Dio mengepung tetapi tidak menyerbu, mundur setelah kehilangan sekitar empat ratus pasukannya. {cite:dawlat-uthmaniyya-salabi p. 196-197}
 
-He returned and took one of the forward fortresses and captured eighty Portuguese. Al-Salabi holds that the fortresses would have surrendered had it not been for new Portuguese reinforcements, and that the campaign enabled the Ottomans to secure the Red Sea. {cite:dawlat-uthmaniyya-salabi p. 196-197}
+Ia kembali, merebut salah satu benteng depan, dan menangkap delapan puluh orang Portugis. Al-Salabi percaya bahwa benteng-benteng tersebut akan menyerah tanpa pasokan Portugis yang baru, dan kampanye ini memungkinkan Ottoman mengamankan Laut Merah. {cite:dawlat-uthmaniyya-salabi p. 196-197}
 
-The year of the campaign (945 AH / 1538 CE) is derived from the context of the campaign on Aden and Yemen. {cite:dawlat-uthmaniyya-salabi p. 191-192}
+Tahun kampanye (945 H / 1538 M) berasal dari konteks kampanye Aden dan Yaman. {cite:dawlat-uthmaniyya-salabi p. 191-192}

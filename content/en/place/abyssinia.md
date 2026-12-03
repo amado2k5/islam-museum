@@ -2,15 +2,16 @@
 id: place/abyssinia
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/abyssinia.md}
 ---
 ## Overview
-Abyssinia (Axum): the kingdom beyond the Red Sea; Yemen's occupier twice, author of the Elephant campaign, and later shelter of the Muslim emigrants.
+Abyssinia (Axum): Kerajaan di balik Laut Merah; Yaman pernah diduduki dua kali, penulis Kampanye Gajah, dan kemudian menjadi tempat perlindungan bagi imigran Muslim.
 
-## The place
-The Abyssinians first occupied Yemen in 340 CE, exploiting the rivalry between Hamdan and Himyar, and their occupation lasted until 378 CE {cite:tafhim-al-quran}.
+## Lokasi
+Abyssinia pertama kali menduduki Yaman pada tahun 340 M, memanfaatkan persaingan antara Hamdan dan Himyar, dan pendudukan mereka berlanjut hingga tahun 378 M {cite:tafhim-al-quran}.
 
-Then they occupied it again in 525 CE with seventy thousand soldiers under Aryat and a Roman fleet; among their governors was Abraha, author of the Elephant campaign against Mecca {cite:mubarakpuri-raheeq}.
+Mereka kemudian merebutnya kembali pada tahun 525 M dengan tujuh puluh ribu tentara di bawah komando Arya dan armada Romawi; di antara penguasa mereka adalah Ibraha, penulis Kampanye Gajah melawan Mekah {cite:mubarakpuri-raheeq}.
 
 ## For young visitors
-Abyssinia is a great African kingdom facing Yemen; it ruled Yemen for a time, and from it came the famous Elephant campaign.
+Abyssinia adalah kerajaan Afrika besar yang menghadapi Yaman; ia memerintah Yaman untuk beberapa waktu, dan melalui itu lahirlah Kampanye Gajah yang terkenal.

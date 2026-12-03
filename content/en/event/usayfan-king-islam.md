@@ -2,14 +2,15 @@
 id: event/usayfan-king-islam
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/usayfan-king-islam.md}
 ---
 ## Overview
-Al-Baladhuri mentions a land called [[place/al-usayfan|al-Usayfan]], between Qashmir, Multan and Kabul, whose king became Muslim in the caliphate of [[person/al-mutasim-abi-ishaq|al-Mu'tasim]]. {cite:futuh-buldan-maarif-1407}
+Al-Baldhuri menyebutkan sebuah tanah yang disebut [[place/al-usayfan|Al-Asifan]], antara Kashmir, Multan, dan Kabul, yang rajanya menjadi Muslim selama masa Khalifah [[person/al-mutasim-abi-ishaq|Al-Mu'tasim]]. {cite:futuh-buldan-maarif-1407}
 
 ## The report
-The people of the land worshipped an idol, over which a house had been built. The son of the king fell ill, and he asked the guardians of the house to call on the idol to heal him. They came back and said that it had answered them, but the boy died. {cite:futuh-buldan-maarif-1407}
+Orang-orang di bumi menyembah sebuah patung yang di atasnya didirikan sebuah rumah. Putra raja jatuh sakit dan meminta penjaga rumah untuk memanggil patung itu untuk menyembuhkannya. Mereka kembali dan mengatakan bahwa dia menjawab, tetapi anak itu meninggal. {cite:futuh-buldan-maarif-1407}
 
-The king tore down the house, broke the idol and killed the guardians. Then he called Muslim merchants, who put forward the Oneness of God, and he professed it and became Muslim. {cite:futuh-buldan-maarif-1407}
+Raja merobohkan rumah itu, memecahkan patung, dan membunuh para penjaga. Kemudian para pedagang Muslim yang menawarkan kesatuan Allah dipanggil, dan ia mengakui hal itu lalu menjadi seorang Muslim. {cite:futuh-buldan-maarif-1407}
 
-The specific year is not given in the data and needs an additional source.
+Tahun spesifik tidak disebutkan dalam data dan memerlukan sumber tambahan.

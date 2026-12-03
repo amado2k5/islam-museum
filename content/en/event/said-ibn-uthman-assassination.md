@@ -1,14 +1,14 @@
 ---
 id: event/said-ibn-uthman-assassination
 lang: en
-source_lang: fr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/event/said-ibn-uthman-assassination.md}
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/said-ibn-uthman-assassination.md}
 ---
 ## Overview
-Al-Baladhuri reports that [[person/said-ibn-uthman|Sa'id ibn Uthman]] he took to Medina the hostages he had captured among the Soghdians. He distributed their clothes and belts to his clients, had them dressed in woolen robes, and ordered them to take care of the water and work. {cite:futuh-buldan-maarif-1407}
+Laporan Beladori menyebutkan bahwa [[person/said-ibn-uthman|Saeed bin Othman]] Ia mengambil sandera ke kota yang telah ia tangkap di antara orang Sogdian. Ia membagikan pakaian dan ikat pinggang mereka kepada kliennya, mengenakan jubah wol, dan memerintahkan mereka untuk mengurus air dan pekerjaan. {cite:futuh-buldan-maarif-1407}
 
-## His assassination
-The hostages attacked him while he was in a meeting and killed him, then committed suicide. Al-Baladhuri claims that Malik ibn al-Rayb and Khalid ibn Uqba ibn Abi Mu'ayt composed two elegies in his memory. {cite:futuh-buldan-maarif-1407}
+## Pembunuhannya
+Para sandera menyerangnya saat berkumpul, membunuhnya, lalu bunuh diri. Al-Baldhuri mengklaim bahwa Malik ibn al-Rayb dan Khalid ibn Uqbah ibn Abi Ma'in menulis dua ribu elegi untuk menghormatinya. {cite:futuh-buldan-maarif-1407}
 
-The date of this event is not mentioned in the available sources and requires an additional source.
+Tanggal peristiwa ini tidak disebutkan dalam sumber yang tersedia dan memerlukan sumber tambahan.

@@ -2,12 +2,13 @@
 id: event/rutbil-rabi-war
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/rutbil-rabi-war.md}
 ---
 ## Overview
-In al-Baladhuri's account, Kabul Shah gathered forces against the Muslims and drove out those who were among them in Kabul. [[person/rutbil|Rutbil]] came and prevailed over Zabulistan and Rukhkh until he reached Bust. {cite:futuh-buldan-maarif-1407}
+Menurut catatan Balduri, Kabul Shah mengumpulkan kekuatan melawan Muslim dan mengusir mereka yang berada di Kabul. [[person/rutbil|Rotbel]] Ia datang dan mengalahkan Zapolestan serta Rukh hingga mencapai Post. {cite:futuh-buldan-maarif-1407}
 
-## The fighting
-[[person/al-rabi-ibn-ziyad-al-harithi|al-Rabi ibn Ziyad]] went out with the people and fought Rutbil at Bust and defeated him. He followed him as far as Rukhkh and fought him there, then went on and took the lands of al-Dawar. {cite:futuh-buldan-maarif-1407}
+## Pertempuran
+[[person/al-rabi-ibn-ziyad-al-harithi|Al-Rabi' bin Ziyad]] Ia pergi bersama rakyat dan melawan Ratbil di Post dan mengalahkannya. Ia mengikutinya hingga Rokh bertarung bersamanya di sana, lalu merebut tanah desa. {cite:futuh-buldan-maarif-1407}
 
-The data names [[person/kabul-shah|Kabul Shah]] as the one who drove the Muslims out of Kabul. The history of this war is not recorded in the data and needs an additional source.
+Nama data [[person/kabul-shah|Kabul Shah]] Sebagai salah satu Muslim yang diusir dari Kabul. Sejarah perang ini tidak tercatat dalam data dan memerlukan sumber tambahan.

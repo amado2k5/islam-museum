@@ -2,15 +2,16 @@
 id: event/qutam-death-samarqand
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/qutam-death-samarqand.md}
 ---
 ## Overview
-[[person/qutam-ibn-al-abbas|Qutham ibn al-Abbas]] was with Sa'id ibn Uthman in Khurasan, and died in Samarqand. Al-Baladhuri says it is said that he was martyred there. {cite:futuh-buldan-maarif-1407}
+[[person/qutam-ibn-al-abbas|Al-Qutb ibn al-Abbas]] Ia bersama Sa'id ibn Uthman di Khorasan dan meninggal di Samarkand. Al-Baldhuri mengatakan ia menjadi martir di sana. {cite:futuh-buldan-maarif-1407}
 
-## What the source says
-Qutham came to Sa'id ibn Uthman in Khurasan, and Sa'id offered him five shares of the booty. He said: no, but give me one share for myself and one for my horse. {cite:futuh-buldan-maarif-1407}
+## Apa yang dikatakan sumber
+Bulan datang kepada Sa'id ibn Uthman di Khorasan, dan Sa'id menawarkan lima bagian rampasan kepadanya. Ia berkata: Tidak, lebih baik berikan aku satu bagian untuk diriku sendiri dan satu bagian untuk kudaku. {cite:futuh-buldan-maarif-1407}
 
-When news of his death reached Abd Allah ibn Abbas, he said: "How far apart are his birth and his grave." Then he began to pray, and recited the verse about seeking help through patience and prayer. {cite:futuh-buldan-maarif-1407}
+Ketika kabar kematiannya sampai kepada Abdullah ibn Abbas, ia berkata: "Sejauh mana kelahiran dan makamnya?" Kemudian ia mulai berdoa dan mengucapkan ayat yang meminta pertolongan dengan sabar dan memohon. {cite:futuh-buldan-maarif-1407}
 
-## Note
-This report comes from a single source and needs an additional source.
+## Catatan
+Laporan ini berasal dari satu sumber dan membutuhkan sumber tambahan.

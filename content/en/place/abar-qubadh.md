@@ -2,16 +2,17 @@
 id: place/abar-qubadh
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/abar-qubadh.md}
 ---
-## Overview
-Abar Qubadh: a town in the districts of the Tigris. The conquest accounts say that [[person/utba-ibn-ghazwan|Utba ibn Ghazwan]] turned to it at once, and God granted him its conquest. {cite:futuh-buldan-maarif-1407}
+## Ringkasan
+Abr Qabad, sebuah kota dari Sungai Tigris. Al-Futuh menyebutkan bahwa [[person/utba-ibn-ghazwan|Utbah bin Ghazwan]] Dia segera menoleh padanya, dan Tuhan membukanya untuknya. {cite:futuh-buldan-maarif-1407}
 
-An additional source is needed: the place file does not state its location or the date of the conquest.
+Memerlukan sumber tambahan: File lokasi tidak menyebutkan lokasi atau tanggal bukanya.
 
-## Encyclopaedia of Islam
-The Encyclopaedia of Islam calls Abarkubadh one of the sub-districts (fassuj) of Turak, in the Sasanian division that the Arabs adopted. It belonged to the district of Khusraw Shadh Bahman, the district of the Tigris, and covered a strip of land along the western frontier of Khuzistan between Wasit and Basra. {cite:encyclopaedia-of-islam-2 vol. 1 p. 22}
+## Ensiklopedia Islam
+Ensiklopedia Islam menggambarkan Abrakubadh sebagai salah satu subdivisi (al-Fasuj) dalam pembagian Sasanian yang diambil oleh orang Arab. Wilayah ini merupakan bagian dari Kora Shaz Bahman karya Khusraw, yang berarti Kora Dijlah, dan mencakup sebidang tanah di perbatasan barat Khuzestan antara Wasit dan Basra. {cite:encyclopaedia-of-islam-2 vol. 1 p. 22}
 
-The name comes from the Sasanian king Kawadh (Kubadh) I. Its first element is probably abar, "cloud", not Abaz or Abadh as the Arab geographers wrote. Some Arab authors place Arradjan in this district, which the article calls a mistake. {cite:encyclopaedia-of-islam-2 vol. 1 p. 22}
+Nama ini dikaitkan dengan raja Sasanian Kwadas (Kabada) I, dan bagian pertama kemungkinan besar adalah 'Abar' yang berarti awan, bukan 'Abaz' atau 'Abdh' seperti yang ditulis oleh ahli geografi Arab. Beberapa penulis Arab menempatkan Arjan dalam lingkup ini, dan artikel tersebut menganggap ini sebagai kesalahan. {cite:encyclopaedia-of-islam-2 vol. 1 p. 22}
 
-The summary above calls Abarkubadh a city; the encyclopaedia calls it a sub-district. Both descriptions are recorded here and the difference is left open.
+Ringkasan di atas menggambarkannya sebagai sebuah kota, dan ensiklopedia menggambarkannya sebagai subbagian. Kedua deskripsi tersebut dicatat di sini, dan perbedaannya masih terbuka.
