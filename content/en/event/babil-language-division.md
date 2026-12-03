@@ -2,12 +2,13 @@
 id: event/babil-language-division
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/babil-language-division.md}
 ---
 ## Overview
-al-Mas'udi, in "Muruj al-Dhahab", relates that a wind arose in the reign of Nimrod ibn Kush ibn Ham and levelled his palace at Babylon in the land of Iraq. People went to sleep speaking one language, and in the morning their tongues had divided into seventy-two languages. From that time the place was named Babel. {cite:muruj-al-dhahab p. 448}
+Al-Mas'udi menceritakan dalam "Padang Emas" bahwa angin bertiup selama masa pemerintahan Nimrod putra Kush putra Ham dan menghancurkan istananya di Babilonia di tanah Irak. Orang-orang tidur sambil berbicara dalam satu bahasa, dan di pagi hari lidah mereka terbagi menjadi tujuh puluh dua bahasa. Sejak saat itu, tempat itu disebut Babilon. {cite:muruj-al-dhahab p. 448}
 
-## The distribution of tongues
-The source says that the sons of Sam had nineteen tongues, the sons of Ham sixteen, and the sons of Japheth thirty-seven. {cite:muruj-al-dhahab p. 448}
+## Distribusi lidah
+Sumber mengatakan bahwa anak-anak Sem memiliki sembilan belas bahasa, anak-anak Ham enam belas, dan anak-anak Yafet tiga puluh tujuh. {cite:muruj-al-dhahab p. 448}
 
-This is a historical report transmitted by al-Mas'udi. We have no second source here that supports or discusses it. It needs an additional source.
+Ini adalah laporan sejarah yang dikutip oleh Al-Mas'udi. Kami tidak memiliki sumber kedua di sini untuk mendukung atau membahasnya. Ini membutuhkan sumber tambahan.

@@ -2,10 +2,11 @@
 id: event/astrologers-scare-582
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/astrologers-scare-582.md}
 ---
-## Summary
-Al-Imad al-Katib, who was then in the service of Sultan Salah al-Din, reports that astrologers across the lands agreed that the world would be destroyed in Sha'ban that year, when six planets met in the sign of Libra, with a gale of wind. They frightened the Persians and the Byzantines, who dug caves and stocked them with water and food {cite:shadharat-dhahab p. 753}.
+## Ringkasan
+Imad al-Katib, yang saat itu melayani Sultan Salah al-Din, melaporkan bahwa para astronom di seluruh negeri sepakat bahwa dunia akan hancur di Sha'ban tahun itu, ketika enam planet bertemu di Libra dengan badai yang kuat. Mereka menakuti bangsa Persia dan Bizantium, yang menggali gua dan memasok mereka dengan air dan makanan {cite:shadharat-dhahab p. 753}.
 
-## A windless night
-When the night the astrologers had named came, nothing happened. Al-Imad said: "We were sitting with the sultan, and the candles were burning without moving. We had never seen a night so still" {cite:shadharat-dhahab p. 753}.
+## Malam tanpa angin
+Ketika malam yang disebutkan para ahli astrologi tiba, tidak terjadi apa-apa. Dekan berkata: "Kami duduk bersama Sultan, dan lilin-lilin menyala tanpa bergerak. Kami belum pernah melihat malam yang begitu tenang." {cite:shadharat-dhahab p. 753}.

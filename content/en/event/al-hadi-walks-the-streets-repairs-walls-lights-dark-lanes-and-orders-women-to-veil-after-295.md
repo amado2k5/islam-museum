@@ -1,12 +1,13 @@
 ---
-id: "event/al-hadi-walks-the-streets-repairs-walls-lights-dark-lanes-and-orders-women-to-veil-after-295"
+id: event/al-hadi-walks-the-streets-repairs-walls-lights-dark-lanes-and-orders-women-to-veil-after-295
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/al-hadi-walks-the-streets-repairs-walls-lights-dark-lanes-and-orders-women-to-veil-after-295.md}
 ---
 
 ## Overview
-Al-Hadi walks the markets and lanes, orders a leaning wall repaired, a road cleared and a dark alley lit at night, orders women to veil, and is said to have introduced the face-veil for women in Yemen.
+Al-Hadi berkeliaran di pasar dan gang, memerintahkan perbaikan tembok miring, membersihkan jalan, menerangi gang gelap di malam hari, memerintahkan wanita mengenakan kerudung, dan dikatakan bahwa ia memperkenalkan hijab kepada wanita di Yaman.
 
 ## Detail
-When al-Hadi rose from his sitting he walked the markets and lanes with his companions. If he saw a leaning wall he ordered its owners to repair it, if he saw a bad road he ordered it cleared, and if he saw a dark alley he ordered its people to light it at night for passers-by and for those going to the mosque and elsewhere. If he saw a woman he ordered her to veil, and if she was past the age of marriage he ordered her to cover herself. The narrator says that he introduced the face-veil for women in Yemen and ordered them to wear it. The record gives this as the narrator's account of the Hadi's rule in Sa'da.
+Ketika al-Hadi bangkit dari tempat duduknya, ia akan berjalan di pasar dan gang bersama teman-temannya. Jika ia melihat tembok yang miring, ia akan memerintahkan teman-temannya untuk memperbaikinya; jika melihat jalan yang buruk, ia akan memerintahkan agar tembok itu dikeluarkan; dan jika ia melihat gang gelap, ia akan memerintahkan penduduknya untuk menyalakannya pada malam hari bagi orang yang lewat dan pergi ke masjid serta tempat lain. Jika ia melihat seorang wanita, ia akan memerintahkannya untuk berhasil; jika wanita itu melewati usia menikah, ia akan memerintahkan wanita itu untuk menutupi dirinya. Narator mengatakan bahwa ia memperkenalkan hijab untuk wanita di Yaman dan memerintahkan mereka untuk memakainya. Catatan ini disebutkan sebagai narasi oleh narator tentang pemerintahan al-Hadi di Sa'ad.

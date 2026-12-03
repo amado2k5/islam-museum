@@ -2,10 +2,11 @@
 id: event/ashraf-takes-damascus-626
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/ashraf-takes-damascus-626.md}
 ---
 ## Overview
-On Monday, 2 Sha'ban 626 AH, [[person/al-malik-al-ashraf|al-Malik al-Ashraf]] took Damascus from his nephew Dawud ibn al-Mu'azzam, according to Ibn al-Athir. {cite:kamil-ibn-al-athir p. 482}
+Senin, 2 Sha'ban 626 AH, [[person/al-malik-al-ashraf|Al-Malik Al-Ashraf]] Ia merebut Damaskus dari keponakannya Dawud ibn al-Mu'azzam, menurut Ibn al-Athir. {cite:kamil-ibn-al-athir p. 482}
 
 ## The account
-Dawud had sought help from his uncle al-Ashraf against his other uncle [[person/al-malik-al-kamil|al-Kamil]], but then al-Ashraf and al-Kamil made peace. al-Ashraf besieged Damascus until al-Kamil arrived. Dawud was pressed by shortage of money, and sold his wives' jewellery. He then went out to al-Kamil and offered to surrender Damascus, on condition that he keep al-Karak, al-Shawbak, al-Ghawr and Nablus, and that Aybak keep Salkhad. al-Kamil handed the citadel to al-Ashraf, after his brother had taken Harran, al-Ruha, al-Raqqa, Sarudj and Ras al-Ayn. {cite:kamil-ibn-al-athir p. 482}
+David meminta bantuan pamannya Ashraf melawan pamannya yang lain [[person/al-malik-al-kamil|Selesai]] Namun setelah itu, Al-Ashraf dan Al-Kumayl berdamai. Al-Ashraf mengepung Damaskus hingga Al-Kumayl tiba. Dawud tertekan karena kekurangan uang, sehingga ia menjual perhiasan istrinya. Kemudian ia pergi ke Al-Kumail dan menawarkan untuk menyerahkan Damaskus, dengan syarat ia mempertahankan Karak, Shoubak, Al-Ghor, dan Nablus, dan Al-Aybak akan mempertahankan Salkhad. Al-Kamil menyerahkan benteng kepada Al-Ashraf setelah saudaranya merebut Harran, Al-Ruha, Raqqa, Al-Saruj, dan Ras al-'Ain. {cite:kamil-ibn-al-athir p. 482}
