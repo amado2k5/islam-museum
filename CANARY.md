@@ -15,6 +15,31 @@ open a new block on top with the new version and today's date.
 
 ## v3.2.0 — 2026-12-03
 ### Added
+- Object packet 31 — 19 objects drafted from museum records: an illustrated
+    folio of al-Jazari's Elephant Clock, probably Syria or Iraq, dated 715
+    AH/1315 CE (Met 57.51.23), a rectangular carved wooden ceiling, Egyptian
+    or Spanish 15th century (V&A O297459 / FWK.LOST.838-2007), Ilkhanid
+    Baghdad folios on Khusrau Parviz and Nushirwan from a Shahnama, c.
+    1299 (Cleveland 1944.480), the Anhalt Medallion Carpet of Iran, probably
+    first half 16th century (Met 46.128), a Kubachi fritware dish, Caucasus
+    or northern Iran, c. 1600 (Cleveland 1915.595), a Safavid Iranian
+    engraved-brass astrolabe, 1600–1700 (V&A O138837 / 419-1876), the
+    "Bellini" carpet of Turkey, 16th–17th century (Met 22.100.114), an
+    Iznik dish of two birds among flowering plants, ca. 1575–90 (Met
+    59.69.1), the Sword of Aurangzeb, Mughal ca. 1680 (V&A O158364 /
+    IS.218&A-1964), an Abbasid Basra dish with splashes of green, 830–900
+    (Cleveland 1915.304), a Deccan gauntlet sword with a Solingen blade,
+    first quarter 17th century (V&A O158360 / 3327 IS), an openwork ivory
+    pyxis of Madinat al-Zahra, ca. 964 (V&A O76562 / 217-1865), the Five
+    Medallion Carpet of probably Cairo, ca. 1500 (Met 1970.105), an Iznik
+    dish with grape bunches, 1550–1570 (V&A O85935 / 716-1902), a mid-16th
+    century silk lampas (kemha) fragment, probably Istanbul (Met 52.20.22),
+    Ukaydir's gold-laced brocade qaba' as a textual attestation in Ibn
+    Hisham's Sira (gap dossier — book attestation, not a museum object), a
+    Shah Jahan Album leaf of 1627–28 (Met 55.121.10.24), a carved painted
+    and gilded Spanish wooden ceiling of the 16th century (Met 56.234.35),
+    and a Safavid Isfahan sketch of a young man with Persian calligraphy,
+    1630–50 (Cleveland 1925.132).
 - Object packet 30 — 20 objects drafted from museum records: a large Iznik
     dish with artichokes, Turkey, Ottoman period, c. 1535–40 (Cleveland
     1995.17), a blue stamped glass coin weight of one dirham from the
