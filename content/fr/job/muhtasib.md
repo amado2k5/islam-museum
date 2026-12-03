@@ -2,8 +2,8 @@
 id: job/muhtasib
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/job/muhtasib.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/job/muhtasib.md}
 ---
 ## Résumé
 Le muhtasib est le responsable chargé de hisba : encourager le bien et interdire le mal dans la vie publique. Il surveille les marchés, les poids et mesures, les prix, et il maintient l'ordre public et la morale publique. Les juristes considèrent la hisba comme un devoir collectif envers tous les musulmans, et comme un devoir personnel envers le fonctionnaire qui la détient. {cite:tdv-hisbe}
@@ -61,3 +61,6 @@ Les sections sur la géographie détaillée, le lieu de travail (le bureau du mu
 
 ## Références
 - TDV Encyclopedia of Islam, « REPORT », Cengiz Kallek, A. S. Bazmee Ansari, et Ziya Kazıcı. {cite:tdv-hisbe}
+
+## Plus en détail
+Le rythme du muhtasib était le marché lui-même : poids et mesures, prix du pain, de la viande et de l'huile, produits avariés, rues bloquées, bains publics et morale publique — sous le commandement du Coran 3:104 sur le bien et l'interdiction du mal, appliqué au marché. Les manuels classiques (al-Hisba d'Ibn Taymiyya, Nihayat al-Rutba d'al-Shayzari) lui donnent le pouvoir d'inspecter, d'avertir, d'amender et de démolir — mais pas de fouetter ou d'emprisonner ; ceux-ci restaient la propriété du qadi et du souverain. Nommé par les inspecteurs du marché d'Umar (al-Shifa bint Abd Allah fut placé sur le marché de Médine selon les rapports) dans un bureau abbasside défini, le muhtasib était la rencontre quotidienne du citoyen avec l'autorité morale de l'État.

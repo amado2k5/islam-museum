@@ -2,22 +2,18 @@
 id: object/suwar-hait-al-kaba
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-object-20
-  source: content/en/object/suwar-hait-al-kaba.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/object/suwar-hait-al-kaba.md}
 ---
-## Vue d’ensemble
-Al-Mas’udi mentionne que les murs de la Kaaba, lorsque Quraysh la construisit avant la mission prophétique, portaient de nombreuses images peintes avec divers pigments. {cite:muruj-al-dhahab p.570-571}
+## Vue d'ensemble
+Al-Mas'udi mentionne que lorsque les murs de la Ka'bah furent construits par les Quraysh avant de devenir prophètes, ils contenaient de nombreuses images peintes de différentes couleurs. {cite:muruj-al-dhahab p.570-571}
 
-## Ce que décrit al-Mas’udi
-- Une image d’[[person/ibrahim|Ibrahim]] tenant les flèches divinatoires à la main.
-- Face à elle, une image d’[[person/ismail|Ismail]] à cheval, conduisant les gens à leur départ.
-- Une image appelée « al-Faruq », debout auprès d’un groupe de personnes et répartissant entre elles des parts.
-- Environ soixante autres images de leurs descendants jusqu’à [[person/qusayy-ibn-kilab|Qusayy ibn Kilab]], chacune portant le nom du personnage, la manière dont il était adoré et ce que l’on connaissait de ses actes.
+## Ce qu'Al-Masoudi a expliqué
+- Gambar [[person/ibrahim|Ibrahim]] Avec une flèche de divination à la main.
+- De l'autre côté, une image [[person/ismail|Ismail]] À cheval, il guidait le peuple alors qu'ils marchaient.
+- Une image intitulée « La Différence » se dresse au-dessus d'un groupe de personnes et est divisée entre elles.
+- Environ soixante photos de plus de leurs petits-enfants même [[person/qusayy-ibn-kilab|Qusai bin Kilab]] Chacun porte le nom de son propriétaire, la façon dont il adore et ce que l'on sait de ses actes.
 
-Lorsque Quraysh acheva le bâtiment, les images furent remises en place et leur forme et leur exécution perfectionnées, selon al-Mas’udi. {cite:muruj-al-dhahab p.570-571}
+Lorsque les Quraysh achevèrent la construction, ils reconstruisirent les images et perfectionnèrent leur forme et leur savoir-faire, selon Al-Mas'udi. {cite:muruj-al-dhahab p.570-571}
 
-Il s’agit d’un récit porté ici par la seule source citée. Une source supplémentaire est nécessaire.
+Ce rapport ne vous est présenté que par les sources mentionnées ici. Des sources supplémentaires sont nécessaires.

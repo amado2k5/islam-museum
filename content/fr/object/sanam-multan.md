@@ -2,20 +2,16 @@
 id: object/sanam-multan
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-object-18
-  source: content/en/object/sanam-multan.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/object/sanam-multan.md}
 ---
-## Vue d’ensemble
-L’idole de la maison de [[place/multan|Multan]]. On dit que cette maison est l’une des sept maisons. {cite:fihrist-ibn-al-nadim p.485}
+## Vue d'ensemble
+Statues de maison dans [[place/multan|Multan]]. On dit que cette maison est l'une des sept maisons. {cite:fihrist-ibn-al-nadim p.485}
 
 ## Description
-À l’intérieur se trouve une idole de fer haute de sept coudées, au milieu de la coupole. Elle est maintenue par des pierres d’aimant de tous côtés, avec des forces égales. On dit qu’elle pencha d’un côté à cause d’un mal qui la frappa. {cite:fihrist-ibn-al-nadim p.485}
+À l'intérieur se trouve une statue de fer de sept coudées de haut, située au centre du dôme. Il tient des poutres de tous côtés avec une force égale. On dit qu'il s'est penché sur le côté à cause de la maladie dont il souffrait. {cite:fihrist-ibn-al-nadim p.485}
 
-La maison se trouve au pied d’une montagne et consiste en une coupole haute de cent quatre-vingts coudées. {cite:fihrist-ibn-al-nadim p.485}
+La maison est située au pied d'une montagne, un dôme haut de cent quatre-vingts coudées. {cite:fihrist-ibn-al-nadim p.485}
 
-## Le pèlerinage vers elle
-Les Indiens s’y rendent en pèlerinage depuis les extrémités de leurs pays, par terre et par mer, et la route depuis Balkh est directe. On dit qu’il ne passait jamais une heure sans qu’un groupe y arrive. Au sommet de la montagne et à son pied se trouvent des maisons pour les ascètes et les dévots, ainsi que des lieux pour les sacrifices et les offrandes. {cite:fihrist-ibn-al-nadim p.485}
+## Pèlerinage là-bas
+Les Indiens y faisaient des pèlerinages depuis les recoins les plus éloignés de leur terre, tant par terre que par mer, et la route depuis Balkh était droite. On dit qu'aucune heure ne passa sans que personne ne vienne. Au sommet de la montagne et à son pied se trouvaient des maisons pour ascètes et fidèles, ainsi que des lieux de sacrifices et d'offrandes. {cite:fihrist-ibn-al-nadim p.485}

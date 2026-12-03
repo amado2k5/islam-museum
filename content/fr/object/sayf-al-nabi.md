@@ -2,20 +2,16 @@
 id: object/sayf-al-nabi
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-object-19
-  source: content/en/object/sayf-al-nabi.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/object/sayf-al-nabi.md}
 ---
-## Vue d’ensemble
-Une épée connue comme l’épée du [[person/muhammad|Prophète]]. Al-Bukhari rapporte qu’[[person/ali-zayn-al-abidin|Ali ibn al-Husayn]] vint à Médine de chez [[person/yazid-ibn-muawiya|Yazid ibn Muawiya]] après la mort violente d’al-Husayn, et qu’[[person/al-miswar-ibn-makhrama|al-Miswar ibn Makhrama]] proposa de la garder pour lui. {cite:sahih-al-bukhari 3110}
+## Vue d'ensemble
+Une épée appelée épée [[person/muhammad|Le Prophète]]. Al-Bukhari a raconté que [[person/ali-zayn-al-abidin|Ali bin Al-Hussein]] Il est venu en ville depuis [[person/yazid-ibn-muawiya|Yazid ibn Muawiya]] Après l'assassinat de Hussein, et [[person/al-miswar-ibn-makhrama|Al-Maswar bin Makhrama]] Il lui proposa de le garder. {cite:sahih-al-bukhari 3110}
 
-## Le récit
-Al-Miswar dit : « Je crains que les gens ne te la prennent de force. » Il jura que, si elle lui était confiée, ils ne pourraient l’atteindre tant qu’il lui resterait un souffle. {cite:sahih-al-bukhari 3110}
+## Récit
+Al-Maswar déclara : « Je crains que les gens ne te vainquent. » Il jura que si on lui donnait ces écrits, ils ne lui parviendraient pas tant qu'il aurait encore une âme. {cite:sahih-al-bukhari 3110}
 
-## Dans le chapitre sur les effets du Prophète
-Al-Bukhari mentionne son épée dans le chapitre « Ce qui est rapporté de la cotte de mailles, du bâton, de l’épée, de la coupe et de la bague du Prophète », parmi les effets par lesquels ses Compagnons recherchaient la bénédiction après sa mort. {cite:sahih-al-bukhari 3110}
+## Dans le chapitre sur la richesse du Prophète
+Al-Bukhari mentionne son épée dans le chapitre « Ce qui a été rapporté sur l'emblème du Prophète sous forme de boucliers, bâtons, épées, bols et anneaux » parmi les trésors recherchés par ses compagnons après sa mort. {cite:sahih-al-bukhari 3110}
 
-Ce que devint ensuite l’épée : une source supplémentaire est nécessaire.
+Qu'advient-il de l'épée suivante : Des ressources supplémentaires sont nécessaires.

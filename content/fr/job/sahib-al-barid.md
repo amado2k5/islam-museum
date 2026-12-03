@@ -2,8 +2,8 @@
 id: job/sahib-al-barid
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/job/sahib-al-barid.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/job/sahib-al-barid.md}
 ---
 ## Résumé
 Le sahib al-barid était le chef du service postal et de renseignement de l'État. Le mot *barid* signifiait d'abord un cheval postier ou un coursier, puis le service postal lui-même et les lettres qu'il transportait. Le chef portait les ordres du souverain aux gouverneurs et rapportait leurs rapports, et il racontait également au souverain ce qu'il apprenait sur les fonctionnaires et le peuple. {cite:tdv-berid p.498-501}
@@ -37,4 +37,7 @@ L'État ottoman appelait ses courriers postaux ulak ou tatars. Au XIXe siècle, 
 La bibliographie de l'entrée n'a pas été lue pour ce document. L'entrée nomme Kabisa ibn Zuayb sous les Omeyyades et Abd al-Malik al-Zayyat sous les Abbassides comme les chefs les plus importants du poste. Le musée ne possède aucun registre personnel pour eux, donc ils ne sont pas inscrits ici, et le seul détenteur mentionné est Yahya ibn Khalid al-Barmaki, dont l'affectation est décrite dans l'entrée comme la restauration du service. L'entrée ne décrit pas en détail le service postal moderne.
 
 ## Références
-- TDV Encyclopedia of Islam, « BERÎD », vol. 5, İbrahim Harekât, pp. 498–501, Istanbul 1992. {cite:tdv-berid p.498-501}
+- Encyclopédie TDV de l'Islam, « BERÎD », vol. 5, Ibrahim Harekât, pp. 498–501, Istanbul 1992. {cite:tdv-berid p.498-501}
+
+## Plus en détail
+Ibn Khordadbeh et Qudama ibn Ja'far consignent la mécanique : des stations de relais (sikak, dont le bureau tire son nom) se trouvaient tous les 2 farsakhs (~12 km) en Irak et à l'Est et tous les 4 farsakhs (~24 km) en Syrie et en Égypte, chacune gardant des mules fraîches et des courriers ; Les dépêches de Bagdad à Damas pouvaient parcourir ~850 km en 4 à 6 jours. Surtout, le sahib al-barid provincial répondait au Sahib Diwan al-Barid wa al-Akhbar de Bagdad, jamais au gouverneur — il rapportait directement les prix, abus et verdicts au calife. Al-Mansur l'a formulé ainsi : « Mon trône repose sur quatre piliers : un qadi incorruptible, un chef de police ferme, un collecteur d'impôts honnête, et un sahib al-barid qui m'écrit honnêtement sur les trois. »

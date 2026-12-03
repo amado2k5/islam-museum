@@ -2,18 +2,19 @@
 id: journey/syria-trade-for-khadija
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/journey/syria-trade-for-khadija.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/journey/syria-trade-for-khadija.md}
 ---
-## Vue d'ensemble
-Un voyage commercial avec la richesse de [[person/khadija|Khadija bint Khuwaylid]] vers la Syrie, au cours duquel le [[person/muhammad|prophète Muhammad]] partit avec sa servante [[person/maysara|Maysara]] {cite:mubarakpuri-raheeq p.60}.
 
-## L'itinéraire
-- **De La Mecque à la Syrie :** Khadija lui proposa de partir avec sa fortune comme marchand, et qu'elle lui donnerait le meilleur de ce qu'elle offrait aux autres marchands. Il accepta et partit avec Maysara jusqu'à leur arrivée en Syrie {cite:mubarakpuri-raheeq p.60}.
-- **De Syrie à La Mecque :** À son retour à La Mecque, Khadija vit en sa richesse une fiabilité et une bénédiction qu'elle n'avait jamais vues auparavant. Maysara lui raconta ce qu'il avait vu de ses qualités remarquables et de son caractère noble {cite:mubarakpuri-raheeq pp.60-61}.
+## Résumé
+Voyages d'affaires au centre commercial [[person/khadija|Khadijah bint Khuwaylid]] vers le Levant, où il est allé [[person/muhammad|Nabi Muhammad]] Et avec son gendre [[person/maysara|Pratique]] {cite:mubarakpuri-raheeq p.60}.
 
-## Sur la route
-Le texte ne mentionne pas les stations entre La Mecque et la Syrie, et n'identifie pas une ville particulière en Syrie, donc aucune station n'est listée.
+## Ligne
+- **De La Mecque au Levant :** Khadijah proposa d'envoyer un marchand avec sa fortune et de lui donner le meilleur qu'elle pouvait donner à d'autres marchands. Elle accepta, et elle accompagna Maysara jusqu'à ce qu'elle atteigne le Levant. {cite:mubarakpuri-raheeq p.60}.
+- **Du Levant à La Mecque :** Lorsqu'elle revint à La Mecque, Khadijah vit sa richesse, une confiance et une bénédiction qu'elle n'avait jamais vues auparavant. Maysara lui raconta ce qu'elle voyait en elle à travers sa nature douce et noble {cite:mubarakpuri-raheeq pp.60-61}.
+
+## En route
+Le texte ne mentionne pas les stations entre La Mecque et le Levant, ni aucune ville spécifique du Levant, donc il ne mentionne pas les gares.
 
 ## Notes
-Le texte ne donne aucune date pour ce voyage autre que l'âge du Prophète à l'époque (vingt-cinq ans), donc aucune date n'a été fixée. Ce voyage marqua le début de l'histoire de son mariage avec Khadija {cite:mubarakpuri-raheeq p.60}.
+Le texte ne mentionne que la date de ce voyage lorsque le Prophète avait vingt-cinq ans, et aucune date n'est mentionnée. Ce voyage marqua le début de son mariage avec Khadijah {cite:mubarakpuri-raheeq p.60}.
