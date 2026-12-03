@@ -2,8 +2,8 @@
 id: person/al-saymari-al-husayn
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/al-saymari-al-husayn.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/al-saymari-al-husayn.md}
 ---
 ## جائزہ
 الحسین السماری، بغداد کے حنفی جج — جو بصرہ کے دریائے سمار سے تعلق رکھتے تھے، جہاں گاؤں ہیں؛ 351 میں پیدا ہوئے، وہ عراقی فقہاء میں سے ایک ممتاز تھے — ایک نفیس اظہار اور بصیرت رکھنے والے — اور کرخ ضلع میں دعووں کے جج کے عہدے پر فائز تھے؛ ابو بکر المفید، ابن شاذان اور ابن شاہین نے ان کے حوالے کیے — سچے، ذہین سے بھرپور، ممتاز ساتھی، اور علماء کے حقوق پر پراعتماد۔ {cite:muntazam-ibn-al-jawzi j.8 p.439,461}

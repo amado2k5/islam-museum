@@ -2,15 +2,14 @@
 id: person/al-mustasim-zakariya-cairo
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/al-mustasim-zakariya-cairo.md}
 ---
-## خلاصہ
-زکریا بن ابراہیم بن المستمسک بن الحاکم، لقب المستعصم باللہ، قاہرہ کے عباسی خلیفہ تھے جنہوں نے دو بار خلافت سنبھالی اور آخر میں معزول ہو گئے۔ {cite:tarikh-khulafa-minhaj-1434 p. 759-761}
+## جائزہ
+زکریا ابن ابراہیم بن المستمسک بن الحکیم، جنہیں المستصم بلہ، قاہرہ میں عباسی خلیفہ تھے جنہوں نے یہ عہدہ دو بار سنبھالا اور آخرکار معلولہ پہنچ گئے۔ {cite:tarikh-khulafa-minhaj-1434 p. 759-761}
 
-## ان کی دو خلافتیں
-سیوطی کے مطابق انہیں 779ہجری میں اتابک ایںبک البدری نے خلیفہ مقرر کیا، بغیر بیعت اور بغیر اتفاقِ رائے کے، چنانچہ ان کی پہلی خلافت پندرہ دن رہی، یہاں تک کہ [[person/al-mutawakkil-ala-llah|المتوکل]] واپس آ گئے۔ {cite:tarikh-khulafa-minhaj-1434 p. 759-761}
+## ان کی دو جانشینیاں
+السیوطی کا کہنا ہے کہ العتابک عینبک البدری نے 779 ہجری میں بغیر کسی وفاداری یا اتفاق رائے کے اسے خلیفہ بنایا، اس لیے اس کی پہلی خلافت پندرہ دن تک جاری رہی یہاں تک کہ [[person/al-mutawakkil-ala-llah|المتوکل]] عادت۔ {cite:tarikh-khulafa-minhaj-1434 p. 759-761} پھر برقوق نے اپنے بھائی الواثق عمر کی وفات کے بعد اسے وفاداری عطا کی، جو 791 ہجری تک جاری رہی۔ اسی سال، برقوق نے اس پر پچھتاوا کیا، المتوکل کو بحال کیا اور زکریا کو معزول کر دیا۔ {cite:tarikh-khulafa-minhaj-1434 p. 759-761}
 
-پھر ان کے بھائی الواثق عمر کی وفات کے بعد برقوق نے ان سے بیعت کی، اور یہ سلسلہ 791ہجری تک جاری رہا۔ اسی سال برقوق کو افسوس ہوا، تو اس نے المتوکل کو بحال کیا اور زکریا کو معزول کر دیا۔ {cite:tarikh-khulafa-minhaj-1434 p. 759-761}
-
-## آخری حالت
-وہ معزولی کے عالم میں اپنے گھر میں ہی رہے، یہاں تک کہ فوت ہو گئے۔ {cite:tarikh-khulafa-minhaj-1434 p. 759-761}
+## ان کے آخری سال
+وہ گھر پر رہا یہاں تک کہ انکشاف کے دوران انتقال کر گیا۔ {cite:tarikh-khulafa-minhaj-1434 p. 759-761}

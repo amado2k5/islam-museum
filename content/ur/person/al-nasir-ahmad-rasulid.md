@@ -2,13 +2,14 @@
 id: person/al-nasir-ahmad-rasulid
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/al-nasir-ahmad-rasulid.md}
 ---
-## خلاصہ
-الملک الناصر احمد بن الاشرف اسماعیل بن الافضل عباس، بنو رسول میں سے یمن کے حکمران تھے۔ {cite:shadharat-dhahab p. 190}
+## جائزہ
+بادشاہ الناصر احمد بن الاشرف، اسماعیل بن الافضل عباس، یمن کے حکمران نبی کے بیٹوں کے لیے۔ {cite:shadharat-dhahab p. 190}
 
-## ان کی زندگی
-وہ سنہ 803 ہجری میں اپنے والد کے بعد سلطنت پر قائم ہوئے، اور ان کے دور میں کئی واقعات پیش آئے۔ ابن العماد انہیں فاجر اور ظالم کہتے ہیں۔ {cite:shadharat-dhahab p. 190}
+## حکمت
+انہوں نے اپنے والد کے بعد 803 ہجری میں سلطنت میں سکونت اختیار کی، اور ان کے دور میں واقعات پیش آئے۔ ابن العماد انہیں بدعنوان اور جابرانہ قرار دیتے ہیں۔ {cite:shadharat-dhahab p. 190}
 
 ## وفات
-ابن العماد ابن حجر سے نقل کرتے ہیں کہ ان کی وفات اس طرح ہوئی کہ ان کے شیشے کے قلعے پر بجلی گری، اس کی آواز سے وہ گھبرا گئے، بیمار پڑے اور پھر فوت ہو گئے۔ یہ واقعہ جمادی الآخرہ سنہ 827 ہجری کی سولہ تاریخ کو ہوا۔ ابن العماد نے بجلی کے بارے میں قرآن کی ایک آیت سے اس کا تعلق جوڑا: [[passage/quran-13-13|سورۃ الرعد 13]]۔ {cite:shadharat-dhahab p. 190}
+ابن عماد ابن حجر سے روایت کرتے ہیں کہ وہ اس لیے فوت ہوئے کیونکہ بجلی کا کڑکا ان کے شیشے کے قلعے پر گرا؛ ان کی آواز ٹوٹ گئی، وہ بیمار ہو گئے اور فوت ہو گئے۔ یہ واقعہ آخری سردی کی سولہویں تاریخ 827 ہجری کو ہوا۔ ابن عماد بجلی کے بارے میں ایک آیت پر تبصرہ کرتے ہیں: [[passage/quran-13-13|تھنڈر 13]]. {cite:shadharat-dhahab p. 190}
