@@ -139,7 +139,7 @@ translators: []
 - **أنقاب المدينة:** [[person/abdullah-ibn-masud|ابن مسعود]] {cite:tarikh-khalifa-umari-1985 p. 122}
 - **البحرين:** [[person/al-ala-ibn-al-hadrami|العلاء بن الحضرمي]] ⁦(حتى توفي أبو بكر فأقره عمر)⁩، ثم [[person/anas-ibn-malik|أنس]] ⁦(رواية موسى بن أنس)⁩ {cite:tarikh-khalifa-umari-1985 p. 122} {cite:tarikh-khalifa-umari-1985 p. 123}
 - **عمان:** [[person/ikrima-ibn-abi-jahl|عكرمة بن أبي جهل]] ⁦(وجهه إليها ثم إلى اليمن)⁩، ثم حذيفة العلقاني ⁦(حتى توفي أبو بكر؛ والنسبة مختلف فيها عند المحقق)⁩ {cite:tarikh-khalifa-umari-1985 p. 123}
-- **صنعاء:** [[person/al-muhajir-ibn-abi-umayya|المهاجر بن أبي أمية المخزومي]] ⁦(بين (( )) في الطبعة: أثبته المحقق من نقول المتأخرين عن خليفة)⁩ {cite:tarikh-khalifa-umari-1985 p. 123}
+- **صنعاء:** [[person/al-muhajir-ibn-abi-umayya|المهاجر بن أبي أمية المخزومي]] (بين (( )) في الطبعة: أثبته المحقق من نقول المتأخرين عن خليفة) {cite:tarikh-khalifa-umari-1985 p. 123}
 - **اليمن:** [[person/ziyad-ibn-labid-al-bayadi|زياد بن لبيد الأنصاري]] ⁦(على ما سوى صنعاء من الساحل)⁩ {cite:tarikh-khalifa-umari-1985 p. 123}
 - **خولان:** [[person/yala-ibn-umayya|يعلى بن أمية]] {cite:tarikh-khalifa-umari-1985 p. 123}
 - **مكة:** [[person/attab-ibn-usayd|عتاب بن أسيد]] ⁦(أقره؛ وتوفي هو وأبو بكر في يوم واحد)⁩ {cite:tarikh-khalifa-umari-1985 p. 123}
@@ -148,7 +148,7 @@ translators: []
 - **الكاتب:** [[person/uthman-ibn-affan|عثمان بن عفان]]، ثم [[person/zayd-ibn-thabit|زيد بن ثابت]] ⁦(ويقال: كتب له أيضاً)⁩ {cite:tarikh-khalifa-umari-1985 p. 123}
 - **الحاجب:** شديد مولاه {cite:tarikh-khalifa-umari-1985 p. 123}
 - **على أمره كله والقضاء:** [[person/umar-ibn-al-khattab|عمر بن الخطاب]] {cite:tarikh-khalifa-umari-1985 p. 123}
-- **بيت المال:** [[person/abu-ubayda-ibn-al-jarrah|أبو عبيدة بن الجراح]] ⁦(ثم وجهه إلى الشام؛ بين (( )) في الطبعة: أثبته المحقق من نقول المتأخرين عن خليفة)⁩ {cite:tarikh-khalifa-umari-1985 p. 123}
+- **بيت المال:** [[person/abu-ubayda-ibn-al-jarrah|أبو عبيدة بن الجراح]] (ثم وجهه إلى الشام؛ بين (( )) في الطبعة: أثبته المحقق من نقول المتأخرين عن خليفة) {cite:tarikh-khalifa-umari-1985 p. 123}
 - **المؤذن:** سعد القرظ مولى عمار بن ياسر {cite:tarikh-khalifa-umari-1985 p. 123}
 
 ## من سلسلة شرح الحكم العطائية ⁦(عمر عبد الكافي)⁩
@@ -162,3 +162,6 @@ translators: []
 
 ## في برنامج أحمد عبد السلام «أصلّي عليه»
 يروي [[person/ahmed-abdussalam|أحمد عبد السلام]] في الحلقة الثالثة عشرة من برنامجه [[work/ossali-alayh|«أصلّي عليه»]] أن النبي لما أخبر الناس بالإسراء ذهب بعضهم إلى أبي بكر يظنون أنه سيتخلى عن صاحبه، فسألهم أقال ذلك، فلما قالوا نعم قال إنه صدق، وإنه يصدقه فيما هو أبعد من ذلك من خبر السماء؛ ويتخذ من ذلك مثلًا على التصديق. {cite:assabile-ahmed-abdussalam ossali-alayh/ep13 00:02:00} {cite:assabile-ahmed-abdussalam ossali-alayh/ep13 00:02:30} {cite:assabile-ahmed-abdussalam ossali-alayh/ep13 00:03:00} ويمر سريعًا بحمايته النبي في الغار، وبمشيه في الهجرة تارة أمامه وتارة عن يمينه وعن يساره ومن خلفه. {cite:assabile-ahmed-abdussalam ossali-alayh/ep13 00:04:00} {cite:assabile-ahmed-abdussalam ossali-alayh/ep13 00:04:30} ثم يروي فرحه بإسلام أبيه [[person/abu-quhafa|أبي قحافة]] وبكاءه حين رأى يده في يد النبي، ويقول إنه بكى لأنه تمنى لو كانت تلك يد أبي طالب، لأنه علم أن ذلك أحب إلى قلب النبي. {cite:assabile-ahmed-abdussalam ossali-alayh/ep13 00:06:30} {cite:assabile-ahmed-abdussalam ossali-alayh/ep13 00:07:30} {cite:assabile-ahmed-abdussalam ossali-alayh/ep13 00:08:30} {cite:assabile-ahmed-abdussalam ossali-alayh/ep13 00:09:00} {cite:assabile-ahmed-abdussalam ossali-alayh/ep13 00:09:30} ⁦(needs_source: سبب البكاء كما يرويه المتحدث.)⁩
+
+## في موسوعة المحتوى الإسلامي
+تعرّف البطاقة أبا بكر الصديق عبد الله بن أبي قحافة عثمان بن عامر القرشي التيمي بأنه خليفة رسول الله وأول من أسلم من الرجال وأحد العشرة المبشرين بالجنة وصاحب النبي في الغار، وتقول إن النبي تزوج ابنته وإنه شهد المشاهد كلها مع النبي وصلى بالناس إمامًا في مرض النبي الذي مات فيه، وتنقل حديثًا رواه البخاري يذكر فيه النبي فضل أبي بكر في صحبته وماله، وتصفه بأنه أفضل هذه الأمة بعد نبيها، وتؤرّخ وفاته بسنة 13 {cite:islamenc 108/10247}.

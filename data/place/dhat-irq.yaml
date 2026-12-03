@@ -1,0 +1,18 @@
+class: place
+id: place/dhat-irq
+kind: site
+label: { ar: "ذات عرق", en: "Dhat Irq", ur: "ذات عرق", fr: "Dhat Irq", es: "Dhat Irq", tr: "Dhat Irq", id: "Dhat Irq" }
+summary:
+  ar: "تعرّف البطاقة ذات عرق بأنها ميقات لأهل العراق سميت بذلك لأن فيه عرقًا وهو الجبل الصغير {cite:islamenc 103/5385}."
+  en: "Dhat Irq: the station of ihram for the people of Iraq, about 100 km east of Mecca, as the islamenc.com card for it (103/5385) describes it. {cite:islamenc 103/5385}"
+wings: [place]
+periods: [period/prophetic-era]
+regions: [arabia]
+sources: [source/islamenc]
+status: { review: draft, completeness: 1, generated_by: "Claude (claude-sonnet-5-5), lane islamenc, 3 December 2026" }
+provenance:
+  generated_by: "Claude (claude-sonnet-5-5), subagent islamenc-harvest, Claude Code"
+  model: claude-sonnet-5-5
+  run: islamenc-103
+  layer: own-research
+  source: "islamenc.com card enc/103/5385 read from the saved page on 3 December 2026; facts restated in the museum's own words, rulings and merit claims on the card not carried over; no coordinates (the card gives none); Arabic and English only, other languages to follow in the bulk translation stage"

@@ -1,0 +1,20 @@
+class: place
+id: place/al-khandaq-medina
+kind: site
+label: { ar: "الخندق", en: "al-Khandaq (the trench of Medina)", ur: "الخندق", fr: "al-Khandaq", es: "al-Khandaq", tr: "al-Khandaq", id: "al-Khandaq" }
+summary:
+  ar: "تعرّف البطاقة الخندق بأنه حفرة طويلة حفرها النبي وأصحابه شمال غرب المدينة المنورة على شكل نصف دائرة بعمق يصعب الخروج منه واتساع يصعب قفزه {cite:islamenc 103/5342}."
+  en: "al-Khandaq: the long trench dug by the Prophet and his companions north-west of Medina for the battle of the Confederates, as the islamenc.com card for it (103/5342) describes it. {cite:islamenc 103/5342}"
+wings: [place]
+periods: [period/prophetic-era]
+regions: [arabia]
+relations:
+  - { type: part_of, target: place/medina, sources: [source/islamenc] }
+sources: [source/islamenc]
+status: { review: draft, completeness: 1, generated_by: "Claude (claude-sonnet-5-5), lane islamenc, 3 December 2026" }
+provenance:
+  generated_by: "Claude (claude-sonnet-5-5), subagent islamenc-harvest, Claude Code"
+  model: claude-sonnet-5-5
+  run: islamenc-103
+  layer: own-research
+  source: "islamenc.com card enc/103/5342 read from the saved page on 3 December 2026; facts restated in the museum's own words, rulings and merit claims on the card not carried over; no coordinates (the card gives none); Arabic and English only, other languages to follow in the bulk translation stage"

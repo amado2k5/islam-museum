@@ -37,7 +37,7 @@ relations:
   - { type: participated_in, target: event/assassination-of-sallam-ibn-abi-al-huqayq, role: "قائد السرية وفاتح الحصن", sources: [source/mubarakpuri-raheeq, source/sahih-al-bukhari] }
   - { type: member_of, target: group/sahaba, sources: [source/ibn-hisham-sira]}
   - { type: participated_in, target: event/battle-of-yamama, note: "al-Isaba p. 912", sources: [source/ibn-hajar-isaba] }
-sources: [source/mubarakpuri-raheeq, source/sahih-al-bukhari, source/ibn-hisham-sira, source/ibn-hajar-isaba, source/al-aalam]
+sources: [source/mubarakpuri-raheeq, source/sahih-al-bukhari, source/ibn-hisham-sira, source/ibn-hajar-isaba, source/al-aalam, source/islamenc]
 status: { review: draft, completeness: 2, generated_by: "Devin; al-Raheeq al-Makhtum pp. 319–321" }
 provenance:
   layer: own-research

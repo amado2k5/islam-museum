@@ -25,7 +25,7 @@ died: { edtf: "0849-08-02", hijri: "0235-01-08", calendar: julian, precision: da
 relations:
   - { type: born_in, target: place/kufa, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata, source/tdv-ibn-ebu-seybe-ebu-bekir] }
   - { type: died_in, target: place/kufa, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
-sources: [source/wafayat-ayan, source/wikidata, source/alam-zirikli-dar-al-ilm-2002, source/tdv-ibn-ebu-seybe-ebu-bekir]
+sources: [source/wafayat-ayan, source/wikidata, source/alam-zirikli-dar-al-ilm-2002, source/tdv-ibn-ebu-seybe-ebu-bekir, source/islamenc]
 external_ids:
   wikidata: Q6532914
   viaf: "20010618"

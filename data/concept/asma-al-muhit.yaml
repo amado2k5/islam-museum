@@ -1,0 +1,27 @@
+class: concept
+id: concept/asma-al-muhit
+kind: divine-name
+label:
+  ar: "المحيط"
+  en: "al-Muhit — The All-Encompassing"
+  ur: "المحيط"
+  fr: "al-Muhit"
+  es: "al-Muhit"
+  tr: "al-Muhit"
+  id: "al-Muhit"
+name_meta:
+  transliteration: "al-Muhit"
+  enumeration: [other]
+summary:
+  ar: "المحيط: اسم من أسماء الله تعالى، عرّفته بطاقة موسوعة المحتوى الإسلامي بأنه اسم يدل على علو الله على خلقه وإحاطته بكل شيء علمًا وقدرةً وقهرًا {cite:islamenc 104/1575}."
+  en: "al-Muhit, The All-Encompassing: a name of God. The islamenc.com card for it (104/1575) reads it as the Encompassing: God's knowledge, power and dominion take in everything, and the name points to His height above creation. {cite:islamenc 104/1575}"
+relations:
+  - { type: part_of, target: concept/asma-allah-al-husna, sources: [source/islamenc] }
+sources: [source/islamenc]
+status: { review: draft, completeness: 1, generated_by: "Claude (claude-sonnet-5-5), lane islamenc, 3 December 2026" }
+provenance:
+  generated_by: "Claude (claude-sonnet-5-5), subagent islamenc-harvest, Claude Code"
+  model: claude-sonnet-5-5
+  run: islamenc-104
+  layer: own-research
+  source: "islamenc.com card enc/104/1575 read from the saved page on 3 December 2026; meaning restated in the museum's own words; Arabic and English only, other languages to follow in the bulk translation stage"

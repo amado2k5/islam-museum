@@ -1,0 +1,20 @@
+class: place
+id: place/al-rawha-medina-badr
+kind: site
+label: { ar: "الروحاء", en: "al-Rawha' (between Medina and Badr)", ur: "الروحاء", fr: "ar-Rawha'", es: "ar-Rawha'", tr: "ar-Rawha'", id: "ar-Rawha'" }
+summary:
+  ar: "تعرّف البطاقة الروحاء بأنها موضع بين المدينة وبدر على نحو 80 كم من المدينة {cite:islamenc 103/5343}."
+  en: "ar-Rawha': a historic place about 80 km from Medina on the road to Badr, as the islamenc.com card for it (103/5343) describes it. {cite:islamenc 103/5343}"
+wings: [place]
+periods: [period/prophetic-era]
+regions: [arabia]
+relations:
+  - { type: part_of, target: place/medina, sources: [source/islamenc] }
+sources: [source/islamenc]
+status: { review: draft, completeness: 1, generated_by: "Claude (claude-sonnet-5-5), lane islamenc, 3 December 2026" }
+provenance:
+  generated_by: "Claude (claude-sonnet-5-5), subagent islamenc-harvest, Claude Code"
+  model: claude-sonnet-5-5
+  run: islamenc-103
+  layer: own-research
+  source: "islamenc.com card enc/103/5343 read from the saved page on 3 December 2026; facts restated in the museum's own words, rulings and merit claims on the card not carried over; no coordinates (the card gives none); Arabic and English only, other languages to follow in the bulk translation stage"

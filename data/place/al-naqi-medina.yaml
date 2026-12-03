@@ -1,0 +1,20 @@
+class: place
+id: place/al-naqi-medina
+kind: site
+label: { ar: "النقيع", en: "al-Naqi' (south of Medina)", ur: "النقيع", fr: "an-Naqi'", es: "an-Naqi'", tr: "an-Naqi'", id: "an-Naqi'" }
+summary:
+  ar: "تعرّف البطاقة النقيع بأنه واد كبير جنوب المدينة المنورة يبلغ طوله نحو 150 كم وهو من أكبر روافد وادي العقيق {cite:islamenc 103/5350}."
+  en: "an-Naqi': a large valley south of Medina, a tributary of Wadi al-Aqiq, as the islamenc.com card for it (103/5350) describes it. {cite:islamenc 103/5350}"
+wings: [place]
+periods: [period/prophetic-era]
+regions: [arabia]
+relations:
+  - { type: part_of, target: place/medina, sources: [source/islamenc] }
+sources: [source/islamenc]
+status: { review: draft, completeness: 1, generated_by: "Claude (claude-sonnet-5-5), lane islamenc, 3 December 2026" }
+provenance:
+  generated_by: "Claude (claude-sonnet-5-5), subagent islamenc-harvest, Claude Code"
+  model: claude-sonnet-5-5
+  run: islamenc-103
+  layer: own-research
+  source: "islamenc.com card enc/103/5350 read from the saved page on 3 December 2026; facts restated in the museum's own words, rulings and merit claims on the card not carried over; no coordinates (the card gives none); Arabic and English only, other languages to follow in the bulk translation stage"

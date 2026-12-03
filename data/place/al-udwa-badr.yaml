@@ -1,0 +1,18 @@
+class: place
+id: place/al-udwa-badr
+kind: site
+label: { ar: "العدوة", en: "al-Udwa (the rim of the valley of Badr)", ur: "العدوة", fr: "al-Udwa", es: "al-Udwa", tr: "al-Udwa", id: "al-Udwa" }
+summary:
+  ar: "تعرّف البطاقة العدوة بأنها حافة وادي بدر غرب المدينة المنورة {cite:islamenc 103/5329}."
+  en: "al-Udwa: the two banks of the valley of Badr, the near one towards Medina and the far one towards Mecca, as the islamenc.com card for it (103/5329) describes it. {cite:islamenc 103/5329}"
+wings: [place]
+periods: [period/prophetic-era]
+regions: [arabia]
+sources: [source/islamenc]
+status: { review: draft, completeness: 1, generated_by: "Claude (claude-sonnet-5-5), lane islamenc, 3 December 2026" }
+provenance:
+  generated_by: "Claude (claude-sonnet-5-5), subagent islamenc-harvest, Claude Code"
+  model: claude-sonnet-5-5
+  run: islamenc-103
+  layer: own-research
+  source: "islamenc.com card enc/103/5329 read from the saved page on 3 December 2026; facts restated in the museum's own words, rulings and merit claims on the card not carried over; no coordinates (the card gives none); Arabic and English only, other languages to follow in the bulk translation stage"

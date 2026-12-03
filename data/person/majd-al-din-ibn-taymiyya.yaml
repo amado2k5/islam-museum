@@ -29,7 +29,7 @@ relations:
   - { type: related_to, target: person/ibn-taymiyya, sources: [source/shadharat-dhahab] }
   - { type: born_in, target: place/harran, sources: [source/shadharat-dhahab] }
   - { type: died_in, target: place/harran, sources: [source/shadharat-dhahab] }
-sources: [source/shadharat-dhahab, source/al-aalam, source/wikidata]
+sources: [source/shadharat-dhahab, source/al-aalam, source/wikidata, source/islamenc]
 status:
   review: published
   completeness: 3

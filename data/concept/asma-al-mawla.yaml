@@ -1,0 +1,27 @@
+class: concept
+id: concept/asma-al-mawla
+kind: divine-name
+label:
+  ar: "المولى"
+  en: "al-Mawla — The Patron, the Lord"
+  ur: "المولى"
+  fr: "al-Mawla"
+  es: "al-Mawla"
+  tr: "al-Mawla"
+  id: "al-Mawla"
+name_meta:
+  transliteration: "al-Mawla"
+  enumeration: [other]
+summary:
+  ar: "المولى: اسم من أسماء الله تعالى، عرّفته بطاقة موسوعة المحتوى الإسلامي بأنه مولى الخلق أجمعين بمعنى أنه سيدهم ومالكهم وخالقهم ومعبودهم الحق، ومولى عباده المؤمنين يحبهم ويوفقهم وينصرهم ويوصل إليهم مصالحهم الدينية والدنيوية {cite:islamenc 104/1580}."
+  en: "al-Mawla, The Patron, the Lord: a name of God. The islamenc.com card for it (104/1580) reads it as the Patron or Lord: master, owner, creator and rightful object of worship of all creatures, and the helper of the believers, whom He loves, guides and supports. {cite:islamenc 104/1580}"
+relations:
+  - { type: part_of, target: concept/asma-allah-al-husna, sources: [source/islamenc] }
+sources: [source/islamenc]
+status: { review: draft, completeness: 1, generated_by: "Claude (claude-sonnet-5-5), lane islamenc, 3 December 2026" }
+provenance:
+  generated_by: "Claude (claude-sonnet-5-5), subagent islamenc-harvest, Claude Code"
+  model: claude-sonnet-5-5
+  run: islamenc-104
+  layer: own-research
+  source: "islamenc.com card enc/104/1580 read from the saved page on 3 December 2026; meaning restated in the museum's own words; Arabic and English only, other languages to follow in the bulk translation stage"
