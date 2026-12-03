@@ -2,17 +2,17 @@
 id: concept/luzum-al-jamaa
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/luzum-al-jamaa.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/luzum-al-jamaa.md}
 ---
 ## Özet
-Şeyh Ömer Abdulkafi tarafından sunulan hadis, iyilik ve kötülük ile toplumla ilgilidir ve bunu sıkıntı zamanının bir tanımı olarak görür. {cite:assabile-omar-abdelkafy aadau-al-islam/ep01 00:10:00}
+Şeyh Ömer Abdul Kafi tarafından sunulan roman, iyilik ve kötülük ile toplumu konu alır ve bunu bir sınav döneminin tasviri olarak okur. {cite:assabile-omar-abdelkafy aadau-al-islam/ep01 00:10:00}
 
-## Şeyh'in raporundaki tartışma
-Şeyh, hadisin el-Buhari tarafından rivayet edildiğini söyler. {cite:assabile-omar-abdelkafy aadau-al-islam/ep01 00:10:00} Bir sahabe, Peygamber'e iyilikten sonra kötülükten sonra gelen iyilikten sonra iyiyi sorar. {cite:assabile-omar-abdelkafy aadau-al-islam/ep01 00:10:30} ⁦(needs_source: اسم الصحابي غير واضح في النسخة الآلية.)⁩
+## Anlatı sunulduğu şekliyle
+Hikayenin Sahih al-Buhari'de anlatıldığını söylüyor. {cite:assabile-omar-abdelkafy aadau-al-islam/ep01 00:10:00} Kitapta, sahabelerden biri Peygamber'e iyilikten sonra kötülük, kötülükten sonra iyilik hakkında soruyor. {cite:assabile-omar-abdelkafy aadau-al-islam/ep01 00:10:30} (needs_source: the Companion's name is not clear in the automatic transcript.)
 
-## Gerekli sıralama
-Şeyh, Peygamber'in bazılarını tanıyan ve inkar eden, cehennem kapılarına çağrılan bir topluluğu tarif ettiğini belirtir. {cite:assabile-omar-abdelkafy aadau-al-islam/ep01 00:11:00} Müslüman cemaatin ve imamlarının itaatini emretti. {cite:assabile-omar-abdelkafy aadau-al-islam/ep01 00:11:30}
+## Uyum talimatları
+Peygamber'in, Cehennem kapılarına çağrılan bilinen ve nefret edilen insanları anlattığı rivayet edilir. {cite:assabile-omar-abdelkafy aadau-al-islam/ep01 00:11:00} Peygamber, Müslümanlara müminler topluluğuna ve liderlerine sıkı sıkıya bağlı kalmalarını emretti. {cite:assabile-omar-abdelkafy aadau-al-islam/ep01 00:11:30}
 
-## Zamana Uygulaması
-Şeyh, bu tanımın ulusun kendi zamanında yaşadıklarına uygun olduğuna inanır. {cite:assabile-omar-abdelkafy aadau-al-islam/ep01 00:11:30}
+## Zamanında uygulama
+Bu tanımın, ülkenin kendi döneminde yaşadıklarıyla örtüştüğüne inanıyor. {cite:assabile-omar-abdelkafy aadau-al-islam/ep01 00:11:30}

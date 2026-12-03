@@ -2,17 +2,17 @@
 id: concept/ramadan-month
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/ramadan-month.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/ramadan-month.md}
 ---
 ## Tanım
-Dokuzuncu ay olan Ramazan, yoğun sıcaklık olan Ramad'dan adını almıştır ve ayların adlandırıldığı yoğun yaz döneminde gerçekleşir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3}
+Ramazan, dokuzuncu aydır ve adını, ısıyı yakan ay olan külden adını alır; çünkü aylar yaz atmosferine denk gelirdi. {cite:fiqh-mawsua-kuwaitiyya-noor-v3}
 
-## Oruç zorunluluğu
-Allah, Hicren'in ikinci yılındaki Şaban orucunu zorunlu kılmıştır: 'Aranızda o ayı gören oruç tutmalıdır.' Peygamber dokuz yıl oruç tuttu. {cite:fiqh-mawsua-kuwaitiyya-noor-v3}
+## Zorunlu oruç
+Allah, Hicra'nın ikinci yılı Şaban'da orucu zorunlu kılmıştır: Ayı gören oruç tutmalıdır; Peygamber Ramazan 9. ayında oruç tutmuştur. {cite:fiqh-mawsua-kuwaitiyya-noor-v3}
 
 ## Kur'an ve Güç Gecesi
-Ramazan'da Kur'an, bir anda dünyanın gennetine indirildi, ardından yirmi yıl boyunca iki yıldız indirildi. Burada bin aydan daha iyi olan Laylat al-Qadr var ve bilinen görüşe göre son on gecede. {cite:fiqh-mawsua-kuwaitiyya-noor-v3}
+Ramazan'da Kur'an vahyedildi ve o gecede, bin aydan daha uzun olan Güç Gecesi vardır; mevcut rivayete göre son on gecede istenir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3}
 
 ## İyiliğin Kapıları
-Ramazan başladığında, cennetin kapıları açılır, cehennem ateşinin kapıları kapanır ve şeytanlar zincirlenir. Ramazan sırasında teravih namazları, son on gecede yapılan itikaf ve umre hac ile eşdeğerdir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3}
+Ramazan başladığında, cennetin kapıları açılır, cehennem ateşinin kapıları kapanır ve şeytanlar zincirlenir; bu süre zarfında teravih namazları, son on günün kaldırılması ve hac ile eşdeğer Umre yapılır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3}

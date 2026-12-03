@@ -2,33 +2,33 @@
 id: concept/miri
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/miri.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/miri.md}
 ---
 
 ## Baskı
-Üçüncüye kadar sıcak ve kuru. İbn Masawayh şöyle demiştir: Balık, arpadan daha az sıcak ve daha kurudur, ben buna inanmıyorum {cite:canon-ibn-sina-print-v1 p.573}.
+üçüncü dereceye kadar sıcak ve kuru. İbn Maswih şöyle demiştir: Balık türü, arpa türünden daha az sıcak ve daha kurudur; yazar buna inanmadığını ekliyor {cite:canon-ibn-sina-print-v1 p.573}.
 
 ## Fiiller ve Özellikler
-Kalın karışımları durular, yumuşatır ve kurutur; balgamı sıkılaştırıp arıtmaya yardımcı olur {cite:canon-ibn-sina-print-v1 p.573}.
+Yoğun karışımları temizler, yumuşatır ve kurutur, büzücü ve mukus temizliği sağlar {cite:canon-ibn-sina-print-v1 p.573}.
 
 ## Süslemeler
-Lezzet zevkleri {cite:canon-ibn-sina-print-v1 p.574}.
+ruhu daha tatlı yapar {cite:canon-ibn-sina-print-v1 p.574}.
 
 ## Yaralar ve yaralar
-Çürük yaralar için iyidir ve ondan yapılan balık ile tuzlu etler, denildiği gibi, kötülük peşinden koşmayı engeller {cite:canon-ibn-sina-print-v1 p.574}.
+Çürümüş ülserler için faydalıdır; balık ve tuzlu etten yapılan, kötü huylu ülserlerin yayılmasını durdurduğu söylenen türden {cite:canon-ibn-sina-print-v1 p.574}.
 
 ## Eklem makineleri
 Kalça ağrısı ve siyatik için faydalıdır {cite:canon-ibn-sina-print-v1 p.574}.
 
 ## Göz organları
-Erken vakalarda çiçek hastalığını tedavi etmek için kullanılır ve göz sivilcelerini önlemek için kullanılır {cite:canon-ibn-sina-print-v1 p.574}.
+Çiçek hastalığının başında eyeliner olarak uygulayın ve sivilcelerin gözlere ulaşmasını önleyin. {cite:canon-ibn-sina-print-v1 p.574}.
 
 ## Gıda organları
-Mide nemini azaltmaya ve visseral organlardan {cite:canon-ibn-sina-print-v1 p.574} nemi uzaklaştırmaya yardımcı olur.
+Mideyi nemlendirmeye ve bağırsaklardan nemi uzaklaştırmaya yardımcı olur {cite:canon-ibn-sina-print-v1 p.574}.
 
 ## Üyelerin Tartışılması
-Kolik için faydalıdır ve özellikle {cite:canon-ibn-sina-print-v1 p.574} sajj ülserlerini arındırmak için ilaçları ve enjeksiyonları içinde yer alır.
+Kolikle mücadeleye yardımcı olur ve tedavilerine dahildir, anal anal dalak ise ülserin kazınmasını özellikle temizler {cite:canon-ibn-sina-print-v1 p.574}.
 
 ## toksinler
-Köpeğin köpeği ısırması için faydalı olduğu söylenir, denir {cite:canon-ibn-sina-print-v1 p.574}.
+Kuduz bir köpeğin ısırığına yardımcı olduğu söylenir. {cite:canon-ibn-sina-print-v1 p.574}.

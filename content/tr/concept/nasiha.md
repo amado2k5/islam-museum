@@ -2,14 +2,14 @@
 id: concept/nasiha
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/nasiha.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/nasiha.md}
 ---
 ## Özet
 Öğüt, öğüt alanlara iyilik yapma ve onlara hem isteyerek hem de eylemle iyilik yapma niyetidir. Tamim Al-Dari hadisinde 'din, Allah'a, Kitabına, Elçi'ne, Müslümanların imamlarına ve onların halkına öğüttür' denir. {cite:sahih-muslim}
 
 ## Yani İbn Receb'e göre
-[[person/ibn-rajab|İbn Receb]], El-Hattabi'den alıntı yapar: Dildeki samimiyetin kökü samimiyettir. Bu, O'na ibadet ederken O'nun birliğine ve samimiyetine inanmak, O'nun Kitabına inanmak ve ona göre hareket etmek, peygamberliğine inanmak ve O'nun emrettiği ve yasakladığı şeylerde itaat etmek ve genel Müslüman topluluğu çıkarlarına yönlendirmek anlamına gelir. {cite:ibn-rajab-jami-ulum-hikam p.193-204}
+o aktarır [[person/ibn-rajab|İbn Receb]] El-Hattabi'ye göre, dildeki samimiyetin kökü samimiyettir. Bu, Allah'ın birliğine inanmanın ve O'na ibadet ederken niyetin samimiyetinin, O'nun Kitabına inanmanın ve ona göre hareket etmenin, peygamberliğine inanmanın ve O'nun emrettiği ve yasakladığı şeylerde itaat etmenin yanı sıra genel Müslüman rehberliğinin çıkarlarına yönelik olması anlamına gelir. {cite:ibn-rajab-jami-ulum-hikam p.193-204}
 
 İbn al-Salah'tan hepsine verilen öğütleri ayrıntılı olarak aktarır. Jarir bin Abdullah'ın "her Müslümana namaz kılmak, zekat vermek ve öğüt vermek" sözünü belirtir. {cite:ibn-rajab-jami-ulum-hikam p.193-204}
 
@@ -17,22 +17,25 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 İbn Receb, Ebu Davud'dan bunun fıkıhın dayandığı hadislerden biri olduğunu, Muhammed bin Aslam el-Tusi'den ise bunun dinin bir kollarından biri olduğunu anlatır. {cite:ibn-rajab-jami-ulum-hikam p.193-204}
 
 ## Şeyh Ömer Abdul Kafi'nin Dersinde Tavsiye (Birinci Bölüm)
-Şeyh, dinin öğüt olduğunu belirtir ve öğütlerin kimlere yöneltildiğini sıralar: Allah, Elçisi ve Müslümanların ve onların halkının imamları için. İkincisi derken, genel Müslüman cemaatini kasteder (needs_source). {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep01 00:01:30}
+Şeyh, dinin öğüt olduğunu belirtir ve bu tavsiyenin kimlere yöneltildiğini sayar: Allah, Elçisi, Müslümanların imamları ve genel halk için. İkincisi derken, genel Müslüman topluluğu kastediyor (needs_source). {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep01 00:01:30}
 
 ## Şeyh Ömer Abdul Kafi'nin dersinden: Kur'an Yorumu (Bölüm 2)
-Şeyh, bir Müslümanın öğüdü varsa, onu ifşa etmenin görevi olmadığını; bunun yerine çocuğu ya da kızı bir kenara çekip özel olarak konuştuğuna inanır {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 00:43:30}.
+Şeyh, bir Müslümanın öğüdü varsa, onu ifşa etmenin görevi olmadığını; bunun yerine çocuğu ya da kızı bir kenara çekip özel olarak konuştuğunu düşünür {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 00:43:30}.
 
-Babasının ölümüne yas tutan karıslarına, kalbi açan nazik sözlerle teselli vermelerini öğütler; çünkü baba onun destekçisi ve bir parçasıydı ve bir iki hafta {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 01:05:00} ağlamış olabilir.
+Babası babasının ölümüne yas tutan eşi, kalbi açan sözlerle ona teselli sunmalarını tavsiye eder; çünkü baba onun desteği ve bir parçasıydı ve belki de bir iki hafta boyunca ağlatmıştı {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 01:05:00}.
 
-Koca, merhumun iyi işlerini merhuma hatırlatmasını ve Tanrı'ya onun için istediği gibi iyi bir son vermesi için dua etmesini önerir; böylece kadın onun kendisini sevdiğini hisseder ve kalbi ona yönelir, çünkü babası ve oğlu onun için en değerli kişiler arasındadır {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 01:06:00}.
+Kocanın, merhumun iyi işlerini iyi davranışlarıyla hatırlatmasını ve Tanrı'ya dua etmesini önerir; böylece eş onun kendisini sevdiğini hisseder ve kalbi ona yönelir, çünkü babası ve oğlu onun için en değerli kişiler arasındadır {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 01:06:00}.
 
-Ona 'Allah ona rahmet etsin' gibi nazik bir kelime söylemekle, kuru bir azarlamayla azarlamak arasında büyük fark olduğunu söyler; çünkü nazik bir söz sevgi izi bırakır {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 01:07:00}.
+Ona 'Tanrı ona merhamet etsin' gibi nazik bir söz söylemekle, kuru bir azarlamayla azarlamak arasında büyük fark olduğunu söyler; çünkü iyi bir söz sevgi izi bırakır {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 01:07:00}.
 
-Bir şaka, aralarındaki tartışmadan sonra ona eve dönüp mutfağa girmesini ve karısına bir fincan çay yapmasını tavsiye eden bir adamın anlatımını anlatır. Adam bu sözleri kelimesi kelimesine aldı ve sonunda koridorda (needs_source) ve {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 01:07:30} uyudu.
+Bir şaka, aralarındaki tartışmadan sonra ona eve dönmesini, mutfağa girmesini ve karısına bir fincan çay yapmasını tavsiye eden bir adamı anlatır. Adam bu sözleri kelimesi kelimesine aldı ve sonunda oturma odasında uyudu. (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 01:07:30}.
 
 ## Şeyh Ömer Abdülkafi'nin dersinden: Kur'an Yorumu (6. Bölüm)
-Şeyh, bir eşin kocasına günahların kendisine ait olduğunu ve af dilemesi gerektiğini söylediğini anlatır. Bunu, Tanrı'nın Zakeriye hakkındaki kocasını kendisi için doğru hale getirdiğine dair söylemiyle ilişkilendirir ve buradan, Tanrı'nın her iki eşi diğeriyle uzlaştırdığı anlaşılır {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep06 00:15:30}.
+Şeyh, bir kadının kocasına günahların kendisine ait olduğunu ve affedilmesi gereken kişi olduğunu söylediğini anlatır. Bunu, Tanrı'nın Zekeriya hakkındaki sözleriyle ilişkilendirir ve buradan, Tanrı'nın her iki eşi de birbirine uzlaştırdığı anlaşılır. {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep06 00:15:30}.
 
-Uzlaşma, iki tarafı, bir tabanı ve bir zirvesi olan bir üçgene benzetilir: uzlaşma arayan taraf değil, tepeye gider, çünkü uzlaşma yukarıdan gelir, yani önce Tanrı ile ilişkiyi onarmaktan, diğer tarafı değiştirmekten değil {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep06 00:16:00}.
+Uzlaşma, iki tarafı, bir tabanı ve bir köşesi olan bir üçgene benzetilir: uzlaşma arayan kişi hiçbir tarafa değil, zirveye gitmelidir, çünkü uzlaşma yukarıdan gelir, yani önce Tanrı ile ilişkiyi onarmaktan, diğer tarafı değiştirmekten değil {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep06 00:16:00}.
 
-Ayrıca, doğru bir halktan bilinen bir sözü aktarır: Onlar kendileriyle Rableri arasındaki şeyi barıştırdılar, böylece Allah kurt ile koyunu (needs_source) uzlaştırdı {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep06 00:16:30}.
+Ve doğru bir halktan bir söz alır: Onlar Rableriyle aralarındaki barışmayı barıştırdılar, Allah da kurt ile koyun arasında barıştı (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep06 00:16:30}.
+
+## İslami İçerik Ansiklopedisi'nde
+Kart, Allah'ın insanları yönlendirmek ve öğüt vermek için elçiler gönderdiğini, kitapları vahyettiğini ve insanlara birbirlerine öğüt vermelerini emrettiğini, böylece bu dünyada ve ahirette başarılı olmalarını emrettiğini gösterir. Bu nedenle, öğüt eylemin erdemlerinden biri ve iman sahipleri için bir dal olarak kabul edilirdi. {cite:islamenc 114/22420}

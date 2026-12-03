@@ -2,30 +2,30 @@
 id: concept/mawizaj
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/mawizaj.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/mawizaj.md}
 ---
 
 ## Doğa ve Seçim
-Bu, kara nohut gibi kısık gözleri kısalan dağ kuru üzümüdür {cite:canon-ibn-sina-print-v1 p.564}.
+Dağ kuru üzümleri, nohut gibi kırışık siyah tohum {cite:canon-ibn-sina-print-v1 p.564}.
 
 ## Baskı
-Sıcak ve kuru, 3 {cite:canon-ibn-sina-print-v1 p.564}.
+Üçüncü sınıfın sıcak ve kuru {cite:canon-ibn-sina-print-v1 p.564}.
 
 ## Fiiller ve Özellikler
-Keskin, acılı bir yiyici {cite:canon-ibn-sina-print-v1 p.564}.
+Yanıyor, yiyor, yalnız ve yalnız hissediyor {cite:canon-ibn-sina-print-v1 p.564}.
 
 ## Süslemeler
-Özellikle arsenik {cite:canon-ibn-sina-print-v1 p.564} ile bitleri öldürür.
+Özellikle arsenik ile bitleri öldürür. {cite:canon-ibn-sina-print-v1 p.564}.
 
 ## Yaralar ve yaralar
-Arsenikle veya uyuz ve soyma üzerinde tek başına {cite:canon-ibn-sina-print-v1 p.564}.
+Arsenikli veya tek başına, pullarda ve kabuk üzerinde {cite:canon-ibn-sina-print-v1 p.564}.
 
 ## Baş organları
-Beyindeki balgam ve nemi sağmak için çiğneyin, sirkede pişirin, diş ağrısı ve diş eti nemi için durulayın, kötü pamukçuk {cite:canon-ibn-sina-print-v1 p.564} balıyla tedavi edin.
+Beyindeki balgam ve nemi atmak için çiğnenir; sirkede haşlanır ve diş ağrısı ile diş eti nemini tedavi etmek için durulama olarak kullanılır, bal ile kötü ağız ülserlerini iyileştirir. {cite:canon-ibn-sina-print-v1 p.564}.
 
 ## Gıda organları
-Keratinden yapışkan kimoza kusmak için su olarak verilir ve belirtilen miktar burada {cite:canon-ibn-sina-print-v1 p.564} bildirilmemiştir.
+İki kıtadan gelen suyla verildiğinde, kişinin yapışkan bir forma kusmasına neden olur; burada bahsedilen miktar kopyalanmaz {cite:canon-ibn-sina-print-v1 p.564}.
 
 ## Üyelerin Tartışılması
-İçmek tehlikelidir çünkü mesaneyi ülserleştirir ve faydalı içeriklerle ve ölçülü şekilde yapılırsa arındırılır {cite:canon-ibn-sina-print-v1 p.564}.
+İçmek tehlikelidir çünkü mesane ülserlerine neden olur; kitapta orta derecede düzeltmelerle arındırdığı belirtilir {cite:canon-ibn-sina-print-v1 p.564}.

@@ -2,17 +2,17 @@
 id: concept/people-of-the-heights-and-the-scales
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/people-of-the-heights-and-the-scales.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/people-of-the-heights-and-the-scales.md}
 ---
 ## Özet
-El-Şaarawi, terazinin hesaplanmasını Sure'Eraf'ta belirtildiği gibi sunar ve şöyle der: Kim ağır bir pula sahip olsa, o da başarılı olur, hafif pula sahip olan ise kendini kaybeder {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1233}.
+Al-Sha'rawi, gümrüklerde görüldüğü gibi terazilerle hesaplama sunar. Ağır ve parlak pullara sahip olan, hafif pulu olan ise kendini kaybetmiş olur {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1233}.
 
-## Geleneksel Sahipler
-El-Şaarawi, A'raf halkının iyi ve kötü işleri eşit olanlar olduğunu ve Kur'an'ın bunu açıkça sadece işaret yoluyla söylediğini, ancak Allah'ın bağışlanmasının öfkesinden önce geldiğini, bu yüzden onlar için affedilmeyi bildirdiğini belirtir {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1233}.
+## Highland Vadileri
+O, yüksek arazilerin insanlarının, iyi ve kötü davranışlarının eşit olduğuna inanır. Kur'an bunu açıkça söylemez, ancak Allah'ın affı öfkesinden önce gelir, bu yüzden onlara bağışlar {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1233}.
 
-## Kayıt yoluyla hesap
-Tanrı'nın hesap vermesinin sadece bilgiyle değil, açık kayda da dayandığına inanır ve bir kişinin kitabını kendi başına okuduğunu ve El-İsra {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1232} {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1233} ayetini alıntıladığını söyler.
+## Kayıtlara göre muhasebe
+Tanrı'nın hesaplaşmasının sadece bilgi değil, aynı zamanda açık bir kayıt olduğuna ve herkesin kendi kitabını, İsrail'in ayetini alıntılayarak okuduğuna inanır {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1232} {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1233}.
 
 ## Henüz gözden geçirilmemiş olanlar
-A'raf Halkı Tafsir'i El-Şaaravi tarafından okunur ve tefsir, akademik görüş veya Ehl-sünnet dışında kimseyi incelememiştir.
+Highland halkının bu yorumu Sha'ari okumasıdır ve yorum kitaplarıyla karşılaştırılmamıştır. Akademik görüşler ve Sünni olmayan görüşler doğrulanmamıştır.

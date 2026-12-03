@@ -2,17 +2,17 @@
 id: concept/rajab-month
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/rajab-month.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/rajab-month.md}
 ---
-## Tanımı ve Erdemi
-Rajab yedinci aydır ve en kutsal ve eşsiz aydır çünkü helal aylar arasında ayrı bir kutsal aydır. Araplar ona saygı duyar ve silah sesi duyulmadığı için Allah el-Esam ayı olarak adlandırırlar. {cite:athar-baqiya-thaqafa-2008}
+## Tanım ve Ayrım
+Rajab, Al-Assab ve Al-Izlah olarak adlandırılan yedinci aydır. Kutsal bir aydır ve kutsal olmayan aylar arasında tek başına durur; Araplar onu onurlandırmış ve silah çarpışması duyulmadığı için Sağırlar İlahi Ayı adını vermişlerdir. {cite:athar-baqiya-thaqafa-2008}
 
-## kutsallığı
-Tawbe suresinin metninde yasaklanan aylardan biridir; kavga etmek ancak kalabalığı püskürtmek için yasaktır ve haksız yere savaşanlar için günahlar bu aylarda yoğunlaşır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3}
+## Kutsal
+Tövbe Suresi metnine göre kutsal aylardan biridir; bu dönemde saldırganı püskürtmek dışında savaşmak yasaktır. Çoğunluk açısından günah, saldırgan için daha ağırdır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3}
 
 ## Ona ne oldu
-Peygamber, yedinci yılın Rajab ayında Kamah Umresini kılmıştır; umre yerine bu namaz kılmıştır. İsra ve Mi'raj'ın Rajab'da olduğu rivayet edilir, ancak bunlarla ilgili güvenilir bir metin yoktur. {cite:mubarakpuri-raheeq}
+Peygamber, yedinci yılda Rajap'ta Umre ayini yaptı ve geri döndüğü yerine "Kudde Umresi"ni yaptı; gece yolculuğunun Recep'te olduğunu da belirtti, ancak bunu kanıtlayan güvenilir bir metin yok. {cite:mubarakpuri-raheeq}
 
-## Kanıtlanmamış
-Hadis âlimlerine göre Rajab gecesi gecesinde ya da arzuda gerçek bir erdem yoktur ve Rajab erdemiyle ilgili birçok hadis zayıf veya uydurmadır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3}
+## Kanıtlanmamış olanlar
+Hadis alimleri arasında Rajab gecesi veya Raghib namazı için sağlam bir erdem belirlenmemiştir; Rajab'ın ayrımcılığına dair birçok rapor zayıf veya uydurmadır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3}
