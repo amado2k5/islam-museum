@@ -2,11 +2,11 @@
 id: person/abu-shujaa-ibn-qasas
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/abu-shujaa-ibn-qasas.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/abu-shujaa-ibn-qasas.md}
 ---
-## Özet
-Komutanın tutuklanması sırasında el müsadereleri sırasında ortaya çıkan keşiş Ebu Şuca bin Kasas, başlangıçta devlet valisi Ebu el-Berakat bin Yahya bin Ebu el-Leyt'e hizmet etti. Sonra komutanla iletişime geçerek bir grup Hristiyanı el koyması için yüz bin dinar verdi, onlara serbest hareket hakkı verildi. Durum, Mısır'ın tüm cumhurbaşkanları, yargıçları ve memurları ülkeye yayılana kadar devam etti. {cite:wafayat-ayan}
+## Genel Bakış
+Ebu Şuca' ibn Kasses, emirin döneminde el konulan keşiş; ilişkisinin başında devlet valisi Ebu el-Barakat bin Yahya ibn Ebi el-Leyt'e hizmet etti, sonra emire katıldı ve bir grup Hristiyanı çekmek için ona yüz bin dinar teklif etti — ancak o elini onlara bıraktı ve işler tırmandı, ta ki Mısır'daki tüm liderler, yargıçlar ve şövalyeler dahil edilene kadar. {cite:wafayat-ayan}
 
 ## Onun Sonu
-Altın ve gümüşle süslenmiş eyerlere binmeye başladı ve Mısır'daki Eski Camii'nin hatiplerin soyunma odasının koridorunda oturup insanları el koymaya çağırdı, ta ki Mısır valisi el-Miqdad tarafından öldürülüp köprüde çarmıha gerilene kadar. {cite:wafayat-ayan}
+Altın ve gümüşle süslenmiş eyerlerle binmişti ve Mısır'ın eski camisindeki vaizler salonunda oturup insanları el koymaya çağırıyordu — ta ki Mısır hükümdarı el-Miqdad tarafından öldürülüp köprüye bağlanana kadar. {cite:wafayat-ayan}

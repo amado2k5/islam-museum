@@ -2,11 +2,13 @@
 id: person/abu-jalnak
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/abu-jalnak.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/abu-jalnak.md}
 ---
 ## Özet
-Ünlü şair Ebu Celnak Ahmed el-Halabi, Halep'te Tatarlar tarafından yakalandı ve büyüyüp büyüyen Müslüman ordusu hakkında sorular sordu ve yedi yüz {cite:shadharat-dhahab p. 795} yılında öldürüldü.
+Ünlü şair Ebu Celnak Ahmed el-Halabi, Halep'te Tatarlar tarafından esir alındı. Ona Müslüman ordusu hakkında sorular sordular, o büyüdü ve sayıca üstün oldu, bu yüzden yedi yüz yılda öldürüldü {cite:shadharat-dhahab p. 795}.
 
 ## Detaylar
-İbn al-İmad, 'Yedi Yüz Yılındaki Ewvat'ta ünlü şair Ebu Celemnak Ahmed el-Halabi'den bahseder ve Tatarların onu Halep'te yakalayıp Müslüman ordusunu sorduklarını, bu yüzden gözünde onu sayıca çok üstün ve öldürdüklerini {cite:shadharat-dhahab p. 795} belirtmiştir. Ölümü, Halep'i Tatarlar tarafından ele geçirilirken gerçekleşmiştir ve editör, biyografisine kendisinden önceki kaynaklarda rastlamadığını belirtmiştir, bu yüzden hakkındaki bilgimiz Shadharat al-Dhahab {cite:shadharat-dhahab p. 795} kelimesiyle sınırlıdır. Yazar şiirinden iki satır eklemiştir: 'Ve sen bir cadı gibisin, ne ayrılır ne de geride kalırsın...' 'Ne bahane uydun?' Bu şiir, halkının cesaretini abartırken bir adamın zorlukla öldürüldüğü bir adamın şiirlerinden kalıntıdır {cite:shadharat-dhahab p. 795}.
+İbn al-İmad, yedi yüz yıllık ölümünde "ünlü şair Ebu Celnak Ahmed el-Halabi"den bahseder ve Tatarların onu Halep'te yakaladıklarını, Müslüman ordusunu sorduklarını, bu yüzden büyüyüp onu öldürdüğünü söyler. {cite:shadharat-dhahab p. 795} Editörün kenarında, kendisinden önceki kaynaklarda biyografisini bulmadığı için, burada onun hakkında bilgimiz 'Shadharat al-Dhahab'daki bu referansa dayanmaktadır. {cite:shadharat-dhahab p. 795}
+
+İbn al-İmad, şiirlerinden "Hangi bahaneler için özür diliyorsun?" ile başlar ve ardından "Ve sen bir özlem gibisin, ne ayrılır ne de terk edersin." diye başlar. Sonra şiir, bahaneleri büyüyen genç bir adamın yüzünü anlatmaya devam eder. {cite:shadharat-dhahab p. 795}

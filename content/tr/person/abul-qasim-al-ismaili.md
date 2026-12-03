@@ -2,12 +2,18 @@
 id: person/abul-qasim-al-ismaili
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-02, source: content/ar/person/abul-qasim-al-ismaili.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/abul-qasim-al-ismaili.md}
 ---
 ## Özet
-İsmail ibn Muhammed ibn İsmail ibn İmam Ebu Bekir Ahmed ibn İbrahim el-İsmaili, İmam Ebu el-Kasım, bilgi, erdem ve liderlik ailesine mensup olan Al-Jurjan toplumundan geliyordu. Büyük bir lider ve büyük bir âlimdi; anlayış, bilgi ve takvayla vaaz verir, vaaz, organizasyon ve düzyazıda yetenekliydi. 477 yılında, bazılarına göre altıncı yılında, Jurjan'da doğdu. Atalarından Ebu Ala ve Ebu Bekir El-Saji'den hukuk aldı, ayrıca babası ve amcası El-Mufeddh Hamza El-Sahmi ile Hakim Ebu Ömer El-Bastami'den de öğrendi.
+İsmail ibn Mas'ada ibn İmam Ebu Bekir Ahmed ibn İbrahim el-İsmaili, Ebu el-Kasım el-Jurcani, bilgi, erdem ve liderlik evinden gelen, vaazları, örgütlenmesi ve düzyazısıyla tanınan önde gelen bir alimdi. 407 Hicri yılında, bazılarına göre 406 yılında Jurcan'da doğdu ve büyükbabası Ebu el-Ala' ile Ebu Bekir el-Sijzi'den hukuk eğitimi aldı. Babası, amcası Hamza el-Sahmi ve yargıç Ebu Ömer el-Bastami'den haber aldı. {cite:tabaqat-shafiiyya-subki j.3 p.129-130}
 
-Ebu Muhammed Abdullah ibn Yusuf el-Jurcani onun hakkında şöyle demiştir: Kendi zamanının tek tanrıcıydı ve hukuk, edebiyat, dindarlık ve münzevim alanlarında eşsizdi. Kendisine gelen soyluların ve yabancıların gelişine cömert ve dikkatliydi. O topraklara seyahat etti, oraya girdi ve orada Nişapur, Ray ve İsfahan gibi hadisleri duydular. Hac için Bağdat'a girdi ve Ebu İshaq el-Şirazi onu karşıladı ve şöyle dedi: Barış şehrine girmek mi yoksa imamı görmek mi hoşuma gitti — bu yüzden Bağdat halkına sözleri için teşekkür ederim.
+Ebu Muhammed Abdullah bin Yusuf el-Jurcani, onun zamanında eşsiz, fıkıh, edebiyat, dindarlık ve münzevide eşsiz, cömert ve iyi karşılanan soylular ve yabancılar olduğunu söylemiştir. {cite:tabaqat-shafiiyya-subki j.3 p.129-130} Ülkeyi dolaştı ve Nişapur, Rayy ve İsfahan'da konuşmalar yaptı. Hac yolculuğu için Bağdat'a girdi; burada Ebu İshaq el-Şirazi onu karşıladı ve şöyle dedi: Hangisinden daha çok mutlu olduğumu bilmiyorum, Barış Şehri'ne girerek mi yoksa İmam'ı görerek mi? {cite:tabaqat-shafiiyya-subki j.3 p.129-130}
 
-El-Kumayl'dan İbn 'Adi, Tarih El-Kurban ve diğerleri tarafından anlatıldı; Zahir, Nahiya, İbn El-Şahami, İsmail el-Samarqandi, Ebu Mansur bin Khayrun ve diğerleri tarafından kendisinden anlatıldı. 477 H yılında Jorgan'da öldü.
+İbn 'Adi'nin 'El-Kamil' ve 'Tarikh Gorgan' eserlerini anlattı ve bir grup ondan anlattı. 477 Hicri'de Gorgan'da öldü. {cite:tabaqat-shafiiyya-subki j.3 p.129-130}
+
+## İbn el-İmad'da
+
+İbn el-İmad, 'Şadharat el-Dhahab'da 477 Hicri yılında öldüğünü belirtir. İsmail ibn Mas'ada ibn İmam Ebu Bekir Ahmed ibn İbrahim el-İsmalı el-Jurcani, Ebu el-Kasım. {cite:shadharat-dhahab vol. 5 p. 331} Onu, hem şiir hem de düzyazıda güçlü bir yeteneğe sahip, önde gelen ve üretken bir âlim olarak tanımlar. Hamza al-Sahmi ve bir grubundan rivayet ettiğini, yetmiş yıl yaşadığını ve İbn 'Adi'nin 'El-Kamil'ini anlattığını söyler. {cite:shadharat-dhahab vol. 5 p. 331}
+
+İbn al-İmad, biyografinin babasını Mas'ada olarak adlandırmış, bu sayfada ve müze kayıtlarında babanın adı ise 'Muhammed' olarak değiştirilmiştir; isim 'Mas'ada' olarak düzeltilmiş ve 477 Hicri yılının ölümü, 407 H yılında yetmiş doğum yaşına denk gelmektedir.

@@ -2,17 +2,17 @@
 id: person/abu-ruhm-al-ghifari
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/abu-ruhm-al-ghifari.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/abu-ruhm-al-ghifari.md}
 ---
 ## Özet
-İbn İshaq'a göre ağacın altında itaat eden Ghaf'tan bir yoldaş; Peygamber, Ghafar ve İslam'dan geride kalanlar hakkında sorduğunda Tabuk Savaşı'nı anlattı. {cite:ibn-hisham-saqqa 4/172}
+Rafiq Ghaffar, ağacın altında İbn İshaq'ın hükmüne yemin edenler arasındadır; Tabuk Kampanyacıları Peygamber'in Ghaffar ve Aslam'da geride kalanlar hakkında kendisine sorduğu soruyu anlatır. {cite:ibn-hisham-saqqa 4/172}
 
 ## Tabuk Muharebesi'nde
-İbn İshak, onu Peygamber'in ağacın altında itaat eden sahabelerden biri olan Ebu Raham Kultum ibn al-Hüseyin olarak anmış ve Tabuk'a gittiğini söylemiştir. {cite:ibn-hisham-saqqa 4/172} Yeğeni ona, Peygamber'in bir gece El-Ahdar'da ona Ghafar'dan geride kalanları ve ardından İslam olanları sorduğunu anlatmıştır. {cite:ibn-hisham-saqqa 4/172-173}
+İbn İshaq ona Peygamber'in ağacın altında yemin eden sahabelerinden biri olan Ebu Ruh Kultum ibn al-Husayn der ve Tabuk'ta sefer yürüttüğünü söyler. {cite:ibn-hisham-saqqa 4/172} Yeğeni ona, El-Akhdar'da bir gece Peygamber'in Ghafar'da kalanları sorduğunu ve ardından bir grup Aslam hakkında bilgi verdiğini anlatır. {cite:ibn-hisham-saqqa 4/172-173}
 
 ## Kabile
-Soyu, Banu Ghafar'dan İbn İshaq'tı. {cite:ibn-hisham-saqqa 4/172}
+İbn İshaq soyunu anlatır: Banu Ghafar'dan. {cite:ibn-hisham-saqqa 4/172}
 
 ## Kaynak ve hemşirelik notları
-- İbn İshaq'a göre tam adı 'Kultum ibn al-Husayn'dır; yeğeninden geçen anlatı zinciri bilinmemektedir.
+- İbn İshak'a göre tam adı "Kultum ibn al-Hüseyin"dir; bilinmeyen yeğeninden geçen zincir bilinmemektedir.

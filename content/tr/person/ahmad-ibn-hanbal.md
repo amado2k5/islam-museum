@@ -2,8 +2,8 @@
 id: person/ahmad-ibn-hanbal
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-23, source: content/ar/person/ahmad-ibn-hanbal.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/ahmad-ibn-hanbal.md}
 ---
 
 ## Özet
@@ -135,3 +135,6 @@ Bu yazarın OpenITI blogu, 0241IbnHanbal kimliği altında 17 eseri korumaktadı
 
 ## Biblissima referans dosyasında
 Fransızca referans dosyası Biblissima, bu bayrağı Q511 kimliği altında, «Aḥmad ibn Muḥammad Ibn Ḥanbal (0780-0855)» isim formunda kaydetmiş ve format, dosyada belirtilen doğum ve ölüm yıllarını içermektedir. {cite:biblissima Q511}
+
+## İslami İçerik Ansiklopedisi'nde
+Kartta, Ebu Abdullah el-Şeybani'nin 164 Hicri yılında doğduğu ve onu İslam'ın önde gelen imamlarından biri olarak kabul ettiği belirtilir. El-Şafii, onun hadis, fıkıh, dil, Kur'an, yoksulluk, münzevi, takva ve sünnette bir İmamat olarak tanımlandığını aktarır {cite:islamenc 108/10217}.

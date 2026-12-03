@@ -2,8 +2,8 @@
 id: person/abu-yusuf-al-qadi
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/abu-yusuf-al-qadi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/abu-yusuf-al-qadi.md}
 ---
 ## Özet
 Ebu Yusuf Ya'qub bin İbrahim el-Ensari, Ebu Hanife'nin yoldaşı ve okulunun en büyük ileticisidir. El-Reşid için yargı yürüttü. {cite:fihrist-ibn-al-nadim p.286-287}
@@ -16,4 +16,7 @@ Oğlu Ebu Işak, babasının yaşamı boyunca yargıçlık yaptı ve 192 Hicri'd
 
 ## Kharaj Kitabı
 
-Ebu Yusuf, Sadıkların Komutanı [[work/kitab-al-kharaj-abu-yusuf|Harun el-Raşid]] tarafından yazılmış '[[person/harun-al-rashid|Kharaj Kitabı'nı]] yazmıştır; Rashid, kendisinden vergi, ondalık, sadaka ve kaçakçılık toplamak için kullanacağı kapsamlı bir kitap hazırlamasını istemiştir; Selefi baskının başlık sayfasında ise 'İmam Ebu Hanifa'nın sahabesi' olarak tanımlanır ve hayatı 113-182 H.S. arasında anlatılır. {cite:kitab-al-kharaj-salafiyya-1392 p.1} {cite:kitab-al-kharaj-salafiyya-1392 p.5} Kitabı, Halife'ye verdiği bir vaazla açar; Tanrı'nın ona milletin işlerini emanet ettiğini hatırlatır, yakın ile uzak arasında adil olmasını ve kapris ile öfkeyle hükmetmemesini öğütler. {cite:kitab-al-kharaj-salafiyya-1392 p.5} {cite:kitab-al-kharaj-salafiyya-1392 p.6}
+Abu Yusuf şöyle yazdı: «[[work/kitab-al-kharaj-abu-yusuf|Kharaj Kitabı]]» İnananların Komutanı için [[person/harun-al-rashid|Harun el-Reşid]], kendisinden vergi, ondalık, sadaka ve seyahat vergisi toplamak için kapsamlı bir kitap hazırlamasını istedi; böylece tebaasından haksızlığı kaldırmak amaçlandı; Selefi baskının başlık sayfasında "İmam Ebu Hanifa'nın sahabi" olarak tanımlanır ve 113-182 Hicri yılları arasındaki hayatını anlatır. {cite:kitab-al-kharaj-salafiyya-1392 p.1} {cite:kitab-al-kharaj-salafiyya-1392 p.5} Kitap, Halife'ye verdiği bir vaazla başlar; burada Tanrı'nın ona ulusun işlerini emanet ettiğini hatırlatır, yakın ile uzak arasında adil olmasını ve kapris ile öfkeyle yönetmekten kaçınmasını söyler. {cite:kitab-al-kharaj-salafiyya-1392 p.5} {cite:kitab-al-kharaj-salafiyya-1392 p.6}
+
+## İslami İçerik Ansiklopedisi'nde
+Kartta onun Ebu Yusuf Ya'qub bin İbrahim el-Ensari el-Kufi olduğu belirtilir; kendisi hukukçu, müctehî hakim, hadislerde güvenilir bir Hanefi hukukçusu, Ebu Hanife'nin sahabelerinden biri ve Muhammed bin el-Hasan'ın şeyhlerinden biridir. {cite:islamenc 108/10412}.

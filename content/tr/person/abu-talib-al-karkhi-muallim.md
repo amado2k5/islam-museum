@@ -2,11 +2,11 @@
 id: person/abu-talib-al-karkhi-muallim
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/abu-talib-al-karkhi-muallim.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/abu-talib-al-karkhi-muallim.md}
 ---
-## Özet
-İbn el-Khal'ın arkadaşı Ebu Talib el-Karhi, adı el-Mübarek bin el-Mübarek — Bağdat'taki döneminde Şafii âlim, atfedilen yazının yazarı ve el-Nasir li-Din Allah'ın oğullarının akıl hocası; Ebu el-Khair el-Kazivi'den sonra Nizamiyye'de eğitim gördü, orada bir grup halinde eğitim aldı ve İbn el-Hüseyin'den rivayet etti. Bilgi, uygulama, münzevi ve dindar bir adamdı. {cite:shadharat-dhahab p. 764}
+## Genel Bakış
+Kuzeninin yoldaşı Ebu Talib el-Karkahi, Mübarek ibn Mübarek olarak bilinen — kendi döneminde Bağdat'taki Şafi'lerin şeyhi, atfedilen ellerin ustası ve el-Nasir li-Din'in oğullarının öğretmeni. Ebu el-Hayr el-Kazwini'nin denetiminde okudu; bu grup altında bilgi, eylem, ibadet ve cesaret Efendi'nden aktarılan fıkıh eğitimi aldı. {cite:shadharat-dhahab p. 764}
 
-## Katmanları
-Babası bir şarkıcıydı, bu yüzden oğlu ud çalmakla meşguldü, ta ki tapınak sınıfında olduğunu tanıklık edene kadar. Sonra bunu engelledi, bu yüzden yazı daha belirgin hale geldi ve bazıları onun İbn al-Bawwab'dan daha yetenekli olduğunu ekledi. Sonra kendini fıkıhla ilgilendirdi ve en yüksek bilgi seviyesine ulaştı; 585 Hicri yılında öldü. {cite:shadharat-dhahab p. 764}
+## Sahneleri
+Babası bir şarkıcıydı, bu yüzden oğlu başlangıçta ud çalmakla meşguldü, ta ki ibadet edenlerin düzeyinde olduğu ortaya çıkana kadar; sonra bundan nefret etti ve hat sanatında ustalaştı; bazıları onun İbn el-Bawwab'dan daha fazla yazdığını söyler; sonra fıkıhla ilgilendi ve bilgi sınırlarına ulaştı. 585 yılında öldü. {cite:shadharat-dhahab p. 764}

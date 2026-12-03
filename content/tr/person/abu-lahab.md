@@ -2,17 +2,17 @@
 id: person/abu-lahab
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/abu-lahab.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/abu-lahab.md}
 ---
 
 ## Genel Bakış
 Ebu Lahab — Abdul Uzza ibn Abd al-Muttalib — Peygamber'in amcası, kendisi ve eşi Um Jamil tarafından kamuoyunda reddedilmiştir. Rivayet, Mesad suresi evlerine isim verene kadar aralarındaki düşmanlığı korur.
 
 ## Hayatı
-İbn [[person/abd-al-muttalib|Abdül-Muttəlib ve]] Ebu Talib'in [[person/abu-talib|kardeşi]] Ebu Lahab, Peygamber'e o kadar yakındı ki, rivayeti adadı: Biyografi, Muhammed'i Mekke pazarlarında takip ettiğini ve insanlara ona inanmamalarını söylediğini kaydeder {cite:ibn-sad-tabaqat-bewley}. [[event/boycott-of-banu-hashim|Bölgede]] kendi kabilesine karşı yer aldı.
+Oğul [[person/abd-al-muttalib|Abdul Muttalib]] ve kardeşi [[person/abu-talib|Ebu Talib]] Ebu Lahab, raporda belirttiği kadar Peygamber'e yakındı: Biyografi, Muhammed'i Mekke pazarlarında takip ettiğini ve insanlara ona inanmamalarını söylediğini kaydeder {cite:ibn-sad-tabaqat-bewley}. Ve [[event/boycott-of-banu-hashim|Boykot]] Kendi klanının tarafını tuttu.
 
-Ve Mesad Suresi — yorumcuların hemfikir olduğu üzere — Mu'adhir {cite:ibn-sad-tabaqat-bewley} tarafından yazılmış kitaptaki tek suredir. Bedr'den kısa bir süre sonra hastalıktan öldü ve rivayet, Surenin {cite:ibn-sad-tabaqat-bewley} doğrulanması olarak okunur.
+Ve Mesad suresi — yorumcuların hemfikir olduğu ve karısında olduğu — kitapta 'Mu'arid' için yazılmış tek suredir {cite:ibn-sad-tabaqat-bewley}. Badr'dan kısa bir süre sonra hastalıktan öldü ve rivayet onda okundu, sure doğrulandı. {cite:ibn-sad-tabaqat-bewley}.
 
 ## Etkisi
 Onun hikayesi, tek bir evin bölünmesinin sergideki en doğru örneğidir: bir yeğen vaaz verir, bir amca ise bunu reddeder, aynı Banu Hashim evinde.
@@ -22,29 +22,32 @@ Peygamber'in amcası kendisi ona karşı durdu — ve Kur'an'da onun hakkında b
 
 
 ## Mühürlü Nektarın Doğuşu Bölümü Üzerine (s.55)
-Kitap, annesi Ebu Lahab'ın özgür kadını Thuwaybah [[person/thuwayba|'tan sonra Peygamber'i emzirenin ilk]] olarak, Masruh {cite:mubarakpuri-raheeq p.55}, {cite:talqih-fuhum-ahl-al-athr p.4} ve {cite:mukhtasar-sirat-al-rasul-al-najdi p.13} adındaki oğlunu sağdığı belirtilir. Kitapta onu, on Banu [[person/abd-al-muttalib|Abd al-Muttalib]]'in altıncısı olarak kabul eder {cite:mubarakpuri-raheeq p.52}.
+Kitapta, annesinden sonra Peygamber'i emziren ilk kişinin olduğu belirtilir [[person/thuwayba|Thuwaiba]] Abu Lahab'ın özgür kadını, oğlu Masrouh adında sütle {cite:mubarakpuri-raheeq p.55} {cite:talqih-fuhum-ahl-al-athr p.4} {cite:mukhtasar-sirat-al-rasul-al-najdi p.13}. Kitapta onu altıncı oğul olarak kabul eder [[person/abd-al-muttalib|Abdul Muttalib]] On kişi {cite:mubarakpuri-raheeq p.52}.
 
 
 ## Sesli Çağrı Üzerine (Al-Raheeq Al-Makhutum, s. 79–86)
-Ebu Lahab çağrıya karşı koyma rolünü üstlendi: Peygamber kabilesini ([[event/dawat-al-ashira|yakın akrabalara çağrı) çağırdığında, Banu Haşim'in ilk meclisini]] yozlaştırdı ve El-Safa'ya "Günün geri kalanı vay sana vay be," dedi; böylece Mesad ([[event/safa-proclamation|Safa feryadı]]) {cite:mubarakpuri-raheeq p.79} ve {cite:mubarakpuri-raheeq p.80} sureleri inkar edildi. Mevsimlerde, Peygamber'in peşinden Ukaz, Mejne ve Dhi al-Majaz gibi insanların evlerinde "Ona itaat etme, çünkü o yalancıdır {cite:mubarakpuri-raheeq p.82}") derdi. Peygamber'e topukları kanayana kadar taş atardı {cite:mubarakpuri-raheeq p.86}. Eşi [[person/umm-jamil|Ümmü Cemil]], Peygamber'in {cite:mubarakpuri-raheeq p.86} en amansız düşmanlarından biriydi.
+Ebu Lahab misyonun liderliğini üstlendi: Peygamber kabilesini davet ettiğinde Banu Haşim'in ilk konseyini yozlaştırdı ([[event/dawat-al-ashira|Yakınları Çağırmak]]), ve El-Safa'ya şöyle dedi: "Günün geri kalanını lanetle," böylece Mesad suresi ([[event/safa-proclamation|Saflık çığlığı]]) {cite:mubarakpuri-raheeq p.79} {cite:mubarakpuri-raheeq p.80}. Mevsimlerde, Peygamber'i insanların evlerinde takip ederdi ve Ukaz, Majnah ve Dhay al-Majaz derlerdi: Ona itaat etme, çünkü o yalancı ve yalancıdır. {cite:mubarakpuri-raheeq p.82}. Peygamber topukları kanayana kadar taş atardı. {cite:mubarakpuri-raheeq p.86}. Ve eşi [[person/umm-jamil|Um Jamil]] Peygambere karşı en düşmanca kişilerden biri {cite:mubarakpuri-raheeq p.86}.
 
 
 ## Bedr'den Tahtı (Al-Raheeq Al-Makhtum, s. 206)
-Kureyşli soylular arasında, Bedir'e giden tek kişi Ebu Lahab hariç, onun yerine borçlu bir adamı ([[event/badr-expedition-setup|Bedr'den önce seferberlik]]) {cite:mubarakpuri-raheeq p.206} getirdi.
+Kureyş'in soyluları arasında, Bedir'e giden tek kişi Ebu Lahab hariç, ona borçlu bir adamı getirdi ([[event/badr-expedition-setup|Dolunay öncesi paketleme]]) {cite:mubarakpuri-raheeq p.206}.
 
 
 ## Bedr'den Sonra Ölümü (Al-Raheeq Al-Makhtum, s. 225–226)
-Yenilgiyi duyunca, eşi Um el-Fadl onu bir çubukla vurdu ve yaraladı, yedi gece sonra öldü. Üç gün boyunca kaldı, cenazesine bile yaklaşmadı, sonra onu bir çukura sopa ile attılar ve taşladılar ([[event/badr-aftermath|Badr'ın]] ardından) {cite:mubarakpuri-raheeq p.226}.
+Yenilgi haberini duyunca, eşi Um al-Fadl onu bir çubukla vurup vurdu ve yedi gece sonra öldü. Üç gün boyunca kaldı, cenazesine bile yaklaşmadı, sonra onu bir çukura bir çukura attılar ve taş attılar ([[event/badr-aftermath|Badr'dan Sonra]]) {cite:mubarakpuri-raheeq p.226}.
 
 ## Şeyh Ömer Abdul Kafi'nin dersinden: Kur'an Yorumu (Bölüm 06)
 
-Şeyh Ebu Lahab, hakkında vahy edilen kişinin Ebu Lahab'ı anar ve ailesine zarar geldiğinden şikayetini Peygamber'in diliyle dile getirir; Ebu Lahab'ın Peygamber'in amcası ve kâfir olduğunu, ancak Peygamber'in kimseye zarar vermeyi sevmediğini (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep06 00:34:00} belirtir.
+Şeyh, hakkında vahy edilen kişi olarak Ebu Lahab'ı anar ve ailesine zarar verdiğinden şikayet eder; Ebu Lahab'ın Peygamber'in amcası ve kâfir olduğunu, ancak Peygamber'in kimseye zarar vermeyi sevmediğini söyler (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep06 00:34:00}.
 
 ## Şeyh Ömer Abdul Kafi'ye Öğreten Kişi: Değerli Din
 
-Şeyh, Ebu Lahab'ın Peygamber'den bahsettiğini ve Kureyş'in Peygamber'i ⁦(needs_source: الحوار مشوش في النسخة الآلية، ولا تُنقل ألفاظ أبي لهب هنا)⁩ {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep02 00:12:30} () yılından kırk yıl önce tanıdığını belirtir.
+Şeyh, Ebu Lahab'ın Peygamber'den bahsettiğini ve Kureyş'in Peygamber'i çağrıdan kırk yıl önce tanıdığını belirtir ⁦(needs_source: الحوار مشوش في النسخة الآلية، ولا تُنقل ألفاظ أبي لهب هنا)⁩ {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep02 00:12:30}.
 
-Peygamber'in amcası Ebu Lahab'ın cevabında ona sert bir şekilde karşı çıktığı rivayet edilir; Şeyh bu duruşu sert bir saldırı olarak tanımlar; bu onun hükmüdür ve Peygamber'in cevabı otomatik versiyonda (needs_source) {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep06 00:34:30} net değildir.
+Peygamber'in amcası Ebu Lahab'ın cevabında ona sert bir şekilde karşı çıktığını anlatır. Şeyh, bu durumu keskin bir saldırı olarak tanımlar, bu onun hükmüdür ve Peygamber'in ona verdiği yanıt otomatik kopyada net değildir (needs_source) {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep06 00:34:30}.
+
+## İslami İçerik Ansiklopedisi'nde
+Kartta adının Abdul Uzza bin Abdul Muttalib olduğu, Allah'ın Elçisi'nin amcalarından biri olduğu, kendisi ve eşi hakkında Mesad Suresinin indirildiği ve onların çok tanrılılıkta öldükleri belirtilmektedir. {cite:islamenc 108/10334}.
 
 ## Tomurcuklar için
 Ebu Lahab — Abdul Uzza ibn Abdul Muttalib — Peygamber'in amcası, kendisi ve eşi Um Cil ondan uzaklaştı. Biyografide, Peygamber'i Mekke pazarlarında takip ettiğini, insanlara ona inanmamalarını söylediği ve Mesad Suresi'nde kendisi ve ailesi anılmaktadır. Bedr'den kısa bir süre sonra öldü.

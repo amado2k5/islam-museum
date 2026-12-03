@@ -2,21 +2,24 @@
 id: person/abu-thalaba-al-khushani
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/person/abu-thalaba-al-khushani.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/abu-thalaba-al-khushani.md}
 ---
-
 ## Özet
-[[person/abu-thalaba-al-khushani|Ebu Te'labe el-Huşani]] "lakabıyla bilinen ünlü bir sahabe olup, ismi hakkında çok fazla ihtilaf vardır." Ahmed, Müslim, İbn Zenceveyh ve İbn Sa'd'ın belirttiği gibi, isminin Cürhum olduğu söylenmiştir. Ayrıca Cürtham, Cürhum, Cürthum veya Cürthumah olduğu da söylenmiştir. Zayd veya Ömer olduğu ve diğer görüşler de mevcuttur. Aynı şekilde, babasının ismi hakkında da ihtilaf vardır. {cite:ibn-hajar-isaba p.1636} {cite:ibn-hajar-isaba p.1637}
+[[person/abu-thalaba-al-khushani|Abu Thala'bah al-Haşni]] "Ünlü bir yoldaş, kunya'sıyla (onur lakabı) bilinir ve adı hakkında çok anlaşmazlık vardır," der İbn Hajar. Jarhum'un Ahmed (Müslim, İbn Zanjuyeh ve İbn Sa'd) tarafından söylendiği söylenir; bazıları Jirtham, Jirhum, Jirtuma veya Jirthumah; bazıları Zayd veya Umar ve diğerleri demiştir. Benzer şekilde, babasının adı konusunda da anlaşmazlıklar olmuştur {cite:ibn-hajar-isaba p.1636} {cite:ibn-hajar-isaba p.1637}.
 
-## Oranı
-Bani Khashin'e atfedilen adı Wael bin Al-Nimr bin Wabrah bin Taghlib bin Hulwan bin Imran bin Al-Haf bin Quda'ah'dır. İbnü'l-Kelbi dedi ki: O, Livan bin Mur bin Haşin'in {cite:ibn-hajar-isaba p.1637} torunlarındandır.
+## Onun oranı
+Banu Khashin'e atfedilir ve adı Wa'il ibn al-Nimr ibn Wabra ibn Taghlib ibn Halwan ibn Imran ibn al-Haf ibn Quda'ah'dır. İbn al-Kalbi şöyle demiştir: Liwan ibn Marr ibn Khashin'in soyundan gelmektedir {cite:ibn-hajar-isaba p.1637}.
 
 ## Yiyecek ve avcılıkla ilgili sorusu
-İki Sahih hadiste Rabi'ah bin Yazid'den rivayet edildiğine göre, şöyle demiştir: "Ey Allah'ın Resulü, ben Kitap Ehli'nin topraklarındayız ve onların kaplarından yiyoruz. Orası avcılık yapılan bir yer ve ben yayımla, eğittiğim köpeğimle ve eğitilmemiş köpeğimle avlanıyorum. Bunlardan hangisi bize helaldir, söyleyin bana." {cite:ibn-hajar-isaba p.1637}
+İki Sahih'te Rabiah ibn Yezid aracılığıyla şöyle bir söz anlattı: Ey Allah'ın Elçisi, biz Kitap Ahlından bir topluluğun topraklarındayız, onların kaplarında yemek yiyoruz, ve yayımla, rehber köpeklerimle avlanan bir av ülkesinde, rehber gösterilmeyen köpeğimle avlanıyoruz. O halde bana bundan bizim için ne yasal olduğunu söyle {cite:ibn-hajar-isaba p.1637}.
 
-## Onun İslam'ı
-İbn el-Barki, İbn el-Kalbi'yi takip ederek şöyle dedi: "O, ağacın altında biat edenler arasındaydı ve Peygamber ona Hayber'deki ganimetten bir pay verdi [[event/battle-of-khaybar|ve]] onu kavmine gönderdi; onlar da İslam'ı kabul ettiler." {cite:ibn-hajar-isaba p.1637} İbn Sa'd, Mihjan ibn Vahb'dan rivayetle şöyle dedi: "Ebu Tha'labe, Peygamber Hayber'e hazırlanırken yanına geldi, İslam'ı kabul etti ve onunla birlikte dışarı çıktı ve buna şahit oldu. Daha sonra, kavminden yedi kişi geldi, İslam'ı kabul etti ve onunla birlikte kaldılar." {cite:ibn-hajar-isaba p.1637}
+## İslamı
+İbn el-Barqi, İbn el-Kalbi'yi takip ederek şöyle dedi: O, ağacın altında itaat edenler arasındaydı ve Peygamber ona payını verdi. [[event/battle-of-khaybar|Hayber]], ve onu halkına gönderdi, onlar da İslam'ı benimsediler {cite:ibn-hajar-isaba p.1637}. İbn Sa'd, Muhjan bin Vahb'den şöyle rivayet etti: Ebu Telabah, Peygamber'e hazırlanırken ona geldi, İslam'ı benimsedi ve onunla birlikte dışarı çıktı ve ona tanık oldu. Bundan sonra, yedi kaveri gelip İslam'ı benimsedi ve onunla kaldılar. {cite:ibn-hajar-isaba p.1637}.
 
-## Ondan gelen anlatıcılar
-Levant'ta yaşadı ve Homs'ta yaşadığı söylenir. Ebu İdris el-Havlanî, Ebu Umeyye el-Şabani, Ebu Esma el-Rahbi, Sa'id ibn el-Musayyab, Cübeyr ibn Nufeyr, Ebu Kulabe, Makhul ve diğerleri ondan rivayet etmişlerdir ve bunlardan bazıları onunla hiç karşılaşmamıştır {cite:ibn-hajar-isaba p.1637}.
+## Anlatıcılar onun tarafındandır
+Levant'a yerleşti ve Homs'ta söylenir. Ebu İdris el-Khawlani, Ebu Umeyye el-Şabani, Ebu Esma el-Rahbi, Seyid ibn el-Musayyib, Cubeyr bin Nufir, Ebu Kılaba, Makhul ve diğerleri ondan rivayet etti, bazıları ise ona ulaşmadı {cite:ibn-hajar-isaba p.1637}.
+
+## İbn el-İmad'da
+
+İbn el-İmad, 75 Hicri yılında Ebu Telaba el-Haşni'yi anar ve onun Levant'ta öldüğünü, Haybar'ın fethine tanık olduğunu söyler. {cite:shadharat-dhahab vol. 1 p. 313} Araştırmacının dipnotunda, kunyahıyla tanınan ünlü bir yoldaştır ve adı hakkında çok fazla anlaşmazlık vardır. Levant'ta yaşadığı, Homs'ta olduğu ve gece namazında secde ederken vefat ettiği söylenir. {cite:shadharat-dhahab vol. 1 p. 313}
