@@ -2,21 +2,22 @@
 id: person/abdur-raheem-green
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/abdur-raheem-green.md}
 ---
-# Abdur Raheem Green
+# Abd al-Rahim Green
 
 ## Summary
-Abdur Raheem Green is a British dawah preacher, and the founder and chairman of iERA, the Islamic Education and Research Academy. He was born Anthony Waclaw Gavin Green in Dar es Salaam in September 1964, to a father who was a colonial administrator in the British Empire and a Polish mother; Wikidata's item for him agrees on the September 1964 birth and also carries a rival 1962 value, which is not followed. {cite:wikipedia-abdur-raheem-green-en} {cite:wikidata-abdur-raheem-green}
+Abdul Rahim Green is a British preacher, founder of the IRA (Academy of Islamic Education and Research) and chairman of its board. He was born as Anthony Wacław Gavin Green in Dar es Salaam in September 1964, to a father who was an administrator in the British Empire and a Polish mother; his Wikidata card matches his birth date to September 1964, and it also carries a competitive value of 1962 that does not follow. {cite:wikipedia-abdur-raheem-green-en} {cite:wikidata-abdur-raheem-green}
 
-## Dawah and iERA
-Raised a Roman Catholic and educated at Ampleforth College, Green embraced Islam in 1988 and became known for dawah at Speakers' Corner in Hyde Park and in televised formal settings. {cite:wikipedia-abdur-raheem-green-en} In 2009 he founded iERA in the United Kingdom as a missionary organisation for the propagation of Islam, and he chairs the charity. {cite:wikipedia-iera-en} {cite:wikipedia-abdur-raheem-green-en}
+## Invitation and Aira
+Green was raised Catholic, educated at Ampleforth College, converted to Islam in 1988, and became known for preaching at the Preachers' Corner in Hyde Park and on television platforms. {cite:wikipedia-abdur-raheem-green-en} In 2009, IRA founded a missionary organization in the United Kingdom to spread Islam, and he chairs the board of its charitable association. {cite:wikipedia-iera-en} {cite:wikipedia-abdur-raheem-green-en}
 
-## Positions and faith
-This section should be read as a presentation of what the sources give, not as a verdict of the museum.
+## Positions and Religion
+This section should be read as a presentation of what the sources provide, not as a judgment from the museum.
 
-The English article's infobox gives his denomination as Sunni, without a cited source in its text, and its categories file him as a British Sunni Muslim; those are one article's filings. The article's text quotes the academic Innes Bowen describing him as having "remained a Salafi" while becoming a popular speaker across a wide range of organisations, and Wikidata gives his religion only as Islam in the generic value. No two independent sources name a legal school for him, and the movement the academics describe has no value in the museum's faith vocabulary, so no faith value is recorded for him; the question is flagged for the founder. {cite:wikipedia-abdur-raheem-green-en} {cite:wikidata-abdur-raheem-green}
+The English article infobox states that his sect is "Sunni" without a source cited in its text, and the same categories in the article classify him as "British Sunni Muslims"; these are classifications in a single article. The article quotes the academic Ennis Bowen describing him as "remaining Salafi" and becoming a well-known speaker for various organizations. Wikidata mentions his religion as "Islam" only in a general form. Two independent sources do not name his jurisprudential school, and the movement described by academics has no value in the museum's religious vocabulary, so it has no religious value, and the matter is before the founder. {cite:wikipedia-abdur-raheem-green-en} {cite:wikidata-abdur-raheem-green}
 
 ## References
-- The defined sources cited above, registered in `data/source/`.
-- Later translations and edits of this article need periodic review with clear update dates.
+- The specified sources mentioned above, registered in `data/source/`.
+- Subsequent translations and edits to this article require periodic review with clear update dates.

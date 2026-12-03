@@ -2,17 +2,18 @@
 id: person/abu-bakr-al-aydarus
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/abu-bakr-al-aydarus.md}
 ---
-## Overview
-Shaykh Abu Bakr ibn Abd Allah al-Shadhili, known as al-Aydarus, to whom "Shadharat al-Dhahab" attributes the invention of the coffee made from the coffee bean brought from Yemen. He died in 909 AH (converted by derivation: 1503/1504 CE). {cite:shadharat-dhahab p.456}
+## Summary
+Sheikh Abu Bakr bin Abdullah Al-Shadhili, known as Al-Aidrus, is attributed with 'Shadharat al-Dhahab,' the invention of coffee made from coffee brought from Yemen. He died in 909 AH (derived transliteration: 1503/1504 AD). {cite:shadharat-dhahab p.456}
 
 ## Coffee
-"Shadharat" says that the origin of his taking it was that, on his travels, he passed by coffee bushes left neglected though plentiful, and he found in it a drying of the brain, a means of keeping awake, and an invigoration of worship. He took it as food, drink and nourishment, and guided his followers to it. {cite:shadharat-dhahab p.456}
+Al-Shadharat mentions that the origin of his adoption of them was that during his travels, he passed by coffee trees, abandoned despite their abundance, and found in them a dehydrated mind, a source of staying awake, and an energizer for worship. He took it as food, food, and drink, and guided his followers to that. {cite:shadharat-dhahab p.456}
 
-Coffee then spread in Yemen, then the Hijaz, then Syria and Egypt, then all the other lands. {cite:shadharat-dhahab p.456}
+Then coffee spread in Yemen, then in the Hijaz, the Levant, Egypt, and then the rest of the lands. {cite:shadharat-dhahab p.456}
 
-## The dispute over its ruling
-In the early tenth century the scholars differed over coffee. A group held it to be forbidden, among them the book names Shihab al-Din al-Aythawi al-Shafi'i, al-Qutb ibn Sultan al-Hanafi and Ahmad ibn Abd al-Haqq al-Sanbati. The majority held it lawful. The book quotes al-Najm al-Ghazzi in "al-Kawakib al-Sa'ira" that consensus was formed on this after them. {cite:shadharat-dhahab p.456}
+## Dispute over its ruling
+Scholars differed in the early tenth century regarding coffee. A group held that it was forbidden, including the book Shihab al-Din al-Aythawi al-Shafi'i, al-Qutb ibn Sultan al-Hanafi, and Ahmad ibn Abd al-Haqq al-Sunbati. Most of them held that it was permissible. The book quotes al-Najm al-Ghazi in 'Al-Kawakib al-Sa'ira' that consensus was reached after them. {cite:shadharat-dhahab p.456}
 
-What is not covered here: the arguments of each side, and what other writers than Ibn al-Imad say of the origin of coffee. This needs an additional source.
+What was not mentioned here: the evidence of each group, and what only Ibn al-Imad said regarding the origin of coffee. Needs an additional source.

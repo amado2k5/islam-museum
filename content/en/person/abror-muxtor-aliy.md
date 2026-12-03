@@ -2,30 +2,31 @@
 id: person/abror-muxtor-aliy
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/abror-muxtor-aliy.md}
 ---
 ## Summary
-Abror Muxtor Aliy is an Uzbek Islamic blogger and preacher whose real name is Abror Abduazimov; he is Uzbekistan's most prominent independent online preacher. His YouTube channel counted about 1,100,000 subscribers by vidIQ's count read on 4 November 2026 — a dated platform figure, not a museum-verified fact. {cite:youtube-abror-muxtor-aliy} The US Department of State's 2022 International Religious Freedom report names him among the country's "popular Islamic bloggers". {cite:us-state-dept-irf-uzbekistan-2022}
+Abroor Mukhtar Ali is an Uzbek Islamic blogger and preacher, whose real name is Abroor Abdulazimov, and he is the most famous independent preacher on the internet in Uzbekistan; his YouTube channel has about 1,100,000 subscribers according to the vidIQ meter read on November 4, 2026, a number of historians verified by the museum. {cite:youtube-abror-muxtor-aliy} The U.S. State Department's 2022 International Religious Freedom Report named him one of the country's "popular Islamist bloggers." {cite:us-state-dept-irf-uzbekistan-2022}
 
-## Early life and education
-Biographical profiles circulated with his lecture app give his birth as 22 July 1976 in Karkidon village, Chust district, Namangan region, while a mirrored encyclopedia text gives a conflicting 22 March 1976; the day is therefore recorded as debated, with the year and region agreed. {cite:app-abror-muxtor-aliy} He finished school in 1992 and studied at madrasas in Andijan — the Abdussalom Maxdum madrasa and then the Sayyid Muhyiddin Maxdum madrasa — at the Mulla Qirg'iz madrasa in Namangan (1998–2000), and at the Tashkent Islamic Institute named after Imam al-Bukhari (2000–2008), later taking a master's degree in journalism at the Mirzo Ulugbek National University of Uzbekistan. {cite:app-abror-muxtor-aliy}
+## Early Life and Education
+The identifiers circulating with his lectures mention that he was born on July 22, 1976, in the village of Karkidon in the Chusht district of the Namangan region, while a copied encyclopedic text gives a different date as March 22, 1976, which is now a subject of dispute and records the year and region. {cite:app-abror-muxtor-aliy} He completed school in 1992 and studied at religious schools in Andijan, including Abdulsalam Makhdoom School, then Seyyed Mohieddin Makhdoom, then Mulla Kyrgyz School in Namangan between 1998 and 2000, then at the Tashkent Islamic Institute named after Imam Bukhari between 2000 and 2008. He later earned a master's degree in journalism from Mirza Ulugh Beg National University of Uzbekistan. {cite:app-abror-muxtor-aliy}
 
-## Career and posts
-Aliy worked as an imam-khatib and teacher, took third place in the 2008 republican qurrāʾ competition in the mujawwid category, and taught Qur'an and tajwid. {cite:app-abror-muxtor-aliy} Biographical profiles present him as a chief researcher in the public relations department of the Center for Islamic Civilization of Uzbekistan and deputy head of the Qur'an and Tajweed teaching department of the Muslim Board of Uzbekistan. {cite:app-abror-muxtor-aliy} In September 2022 the authorities dismissed him from two government positions in the country's Islamic academy and muftiate, as the US State Department's report records. {cite:us-state-dept-irf-uzbekistan-2022}
+## Career and Positions
+Ali worked as an imam, preacher, and teacher, and won third place in the Republic Reciters Competition in 2008 in the category of provocated reciters, and taught in Quranic sciences and Tajweed. {cite:app-abror-muxtor-aliy} He is presented with introductory texts as a principal researcher in the Public Relations Department at the Islamic Civilization Center in Uzbekistan and as Deputy Head of the Department of Quran Education and Tajweed at the Muslims Administration of Uzbekistan. {cite:app-abror-muxtor-aliy} In September 2022, the authorities dismissed him from two government positions at the Islamic Academy and the country's Fatwa Institute, as recorded by the U.S. State Department report. {cite:us-state-dept-irf-uzbekistan-2022}
 
-## His channels and online work
-His YouTube channel began on 10 August 2017 and by 4 November 2026 carried 5,409 videos and about 169.6 million views by vidIQ's count; it is his own channel, publishing his Uzbek-language lessons and lectures. {cite:youtube-abror-muxtor-aliy} In 2022 the State Department estimated his audience at approximately half a million followers across dozens of channels on several social media outlets. {cite:us-state-dept-irf-uzbekistan-2022} His audio lectures also circulate through a mobile app published under his name. {cite:app-abror-muxtor-aliy}
+## His Channels and Work on the Internet
+His YouTube channel started on August 10, 2017, and by November 4, 2026, it had reached 5,409 clips and about 169.6 million views according to vidIQ, his own channel where he publishes his lessons and lectures in Uzbek. {cite:youtube-abror-muxtor-aliy} The U.S. State Department report estimated its audience in 2022 at about half a million followers distributed across dozens of channels across various social platforms. {cite:us-state-dept-irf-uzbekistan-2022} His audio lectures are also broadcast through a mobile app bearing his name. {cite:app-abror-muxtor-aliy}
 
-## Translations
-Alongside teaching, Aliy worked as a translator: he rendered Izzuddin Bayyanuni's work on the rulings of purity and prayer into Uzbek and took part in the team that translated the "Oltin silsila" (Golden Chain) hadith collection. {cite:app-abror-muxtor-aliy}
+## His translations
+Ali worked in translation alongside teaching; he translated the book "Ahkam al-Tahara wa al-Salat" by Ezzedine Bayanouni into Uzbek and participated in the translation team of the hadith collection "The Golden Chain" (Altin Silsila). {cite:app-abror-muxtor-aliy}
 
-## Positions and criticism
-This section presents positions reported in the sources; they are not the museum's verdict. The US State Department's 2022 report relays human rights activists' report of an increase in anti-Christian, antisemitic, anti-Western and misogynist content on the social media channels of popular Islamic bloggers such as Abror Muxtor Aliy. {cite:us-state-dept-irf-uzbekistan-2022} His dismissal from the two government positions in September 2022 came in the context of this official and international attention to his channels. {cite:us-state-dept-irf-uzbekistan-2022}
+## Positions and Criticism
+This section presents positions quoted in sources, which are not a judgment from the museum. A 2022 U.S. State Department report quoted human rights activists as saying that anti-Christian, Jewish, Western, and disrespectful content has increased on the channels of popular Islamist bloggers, including Abroor Mukhtar Ali. {cite:us-state-dept-irf-uzbekistan-2022} His dismissal from government positions in September 2022 came in the context of this official and international attention to his channels. {cite:us-state-dept-irf-uzbekistan-2022}
 
-## Influence and audience
-Aliy's audience is chiefly Uzbekistan's Uzbek-speaking public, and by dated platform measures his channel is among the country's largest religious channels: about 1.1 million subscribers in November 2026, after a US government report had estimated his combined following across his channels at about half a million in 2022. {cite:youtube-abror-muxtor-aliy} {cite:us-state-dept-irf-uzbekistan-2022}
+## Impact and Audience
+Ali's audience is primarily the Uzbek-speaking audience of Uzbek, and his channel is one of the largest religious channels in the country compared to the platforms figures dated to about 1.1 million subscribers in November 2026, after an official American report estimated his total followers on his channels at around half a million in 2022. {cite:youtube-abror-muxtor-aliy} {cite:us-state-dept-irf-uzbekistan-2022}
 
 ## References
-- US Department of State, "2022 Report on International Religious Freedom: Uzbekistan", as read on 4 November 2026. {cite:us-state-dept-irf-uzbekistan-2022}
-- vidIQ, statistics for the YouTube channel "Аброр Мухтор Алий", as read on 4 November 2026. {cite:youtube-abror-muxtor-aliy}
-- The biographical profile published with the Abror Muxtor Aliy lecture app (AppBrain), as read on 4 November 2026. {cite:app-abror-muxtor-aliy}
+- U.S. Department of State, "International Religious Freedom Report 2022: Uzbekistan," as read on November 4, 2026. {cite:us-state-dept-irf-uzbekistan-2022}
+- vidIQ, statistics from the channel "Аброр Мухтор Алий" on YouTube, as read on November 4, 2026. {cite:youtube-abror-muxtor-aliy}
+- The introductory text published with the Abrour Mokhtar Ali lectures app (AppBrain), as read on November 4, 2026. {cite:app-abror-muxtor-aliy}

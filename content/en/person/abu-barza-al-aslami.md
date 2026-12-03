@@ -2,26 +2,24 @@
 id: person/abu-barza-al-aslami
 lang: en
 source_lang: ar
-translators: []
-status:
-  review: published
-provenance:
-  generated_by: "Claude Code (OCR-harvest worker A)"
-  model: claude-opus-5-5
-  run: ocr-harvest-2026-11-04
-  source: "istiab-alam-2002 pp. 719 (entry 2580), 782-783 (entries 2851, 2853); futuh-buldan-maarif-1407; bakr-umayyad-state-1134715"
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/abu-barza-al-aslami.md}
 ---
-## Overview
-Abu Barza al-Aslami is known chiefly by his kunya, and his name and his father's are given variously: Nadla ibn 'Ubayd ibn al-Harith, Nadla ibn 'Abd Allah ibn al-Harith, 'Abd Allah ibn Nadla, Salama ibn 'Ubayd, or Nadla ibn 'A'idh. Ibn 'Abd al-Barr says the first is correct, quoting Ahmad ibn Zuhayr, who heard his father and Yahya ibn Ma'in say that Abu Barza's name is Nadla ibn 'Ubayd; this is also the view of Ahmad ibn Hanbal. {cite:istiab-alam-2002 p. 719, 783} His full lineage runs: Nadla ibn 'Ubayd ibn al-Harith ibn Hibal ibn Di'bil ibn Rabi'a ibn Anas ibn Khuzayma ibn Malik ibn Salaman ibn [[group/aslam|Aslam]] ibn Afsa ibn Haritha ibn 'Amr ibn 'Amir al-Aslami. {cite:istiab-alam-2002 p. 783}
+## Summary
+Abu Barzah al-Aslami, his kunya was predominantly attributed to him, and there was disagreement about his name and his father's name: it was said Nadhlah ibn Ubayd ibn al-Harith, some said Nadhlah ibn Abdullah ibn al-Harith, some said Abdullah ibn Nadhlah, some Salamah ibn Ubayd, and some said Nadhlah ibn 'A'idh. Ibn Abd al-Barr said: The correct view is what we have mentioned, and it is reported from Ahmad ibn Zuhayr that he heard his father and Yahya ibn Ma'in say: The name of Abu Barzah is Nadhlah ibn Ubayd, which is also the view of Ahmad ibn Hanbal. {cite:istiab-alam-2002 p. 719, 783} He attributes the lineage of: Nadhlah ibn Ubayd ibn al-Harith ibn Hubal ibn Da'bal ibn Rabi'ah ibn Anas ibn Khuzaymah ibn Malik ibn Salaman ibn [[group/aslam|Islam]] Ibn Afsa ibn Haritha ibn Amr ibn Amir al-Aslami. {cite:istiab-alam-2002 p. 783}
 
-## Conversion and the conquest of Mecca
-He accepted Islam early and was present at [[event/conquest-of-mecca|the conquest of Mecca]]. {cite:istiab-alam-2002 p. 719} He is reported to have said: "I killed [[person/abdullah-ibn-khatal|Ibn Khatal]] as he clung to the curtains of the Ka'ba." {cite:istiab-alam-2002 p. 719}
+## His Islam and the Conquest of Mecca
+He converted to Islam long ago and witnessed [[event/conquest-of-mecca|The Conquest of Mecca]]. {cite:istiab-alam-2002 p. 719} It was narrated from him that he said: I was killed [[person/abdullah-ibn-khatal|Ibn Khatal]] It is attached to the curtains of the Kaaba. {cite:istiab-alam-2002 p. 719}
 
-## Appearance and students
-Al-Azraq ibn Qays said: "I saw Abu Barza al-Aslami, a man of middle height and dark complexion." Those who narrated from him include [[person/abu-al-aliya-al-riyahi|Abu al-'Aliya]], Abu al-Minhal, Abu al-Wadi', [[person/al-hasan-al-basri|al-Hasan al-Basri]] and others. {cite:istiab-alam-2002 p. 719}
+## His description and those who narrated from him
+Al-Azraq ibn Qays said: I saw Abu Barzah al-Aslami a man of a squared man, Adam. And it was narrated from him [[person/abu-al-aliya-al-riyahi|Abu Al-Aliya]] And Abu Al-Minhal and Abu Al-Wadhi and [[person/al-hasan-al-basri|Al-Hassan Al-Basri]] and a group of others. {cite:istiab-alam-2002 p. 719}
 
-## Basra and Khurasan
-He moved to [[place/basra|Basra]], where his children lived and he had a house, then campaigned in [[place/khurasan|Khurasan]] and settled at [[place/merv|Merv]]. {cite:istiab-alam-2002 p. 719, 783} According to al-Baladhuri he commanded the right wing of [[person/abd-allah-ibn-amir|'Abd Allah ibn 'Amir]] at [[event/conquest-of-istakhr|the conquest of Istakhr]]. {cite:futuh-buldan-maarif-1407} {cite:bakr-umayyad-state-1134715} [[person/abu-bakra-al-thaqafi|Abu Bakra al-Thaqafi]], who died in Basra in 51 or 52 AH, asked in his will that Abu Barza lead his funeral prayer, and he did. {cite:istiab-alam-2002 p. 782-783}
+## Basra and Khorasan
+Turn to [[place/basra|Basra]] and his children there, and he had a house there, then he went to war [[place/khurasan|Khorasan]] And he went down [[place/merv|Merv]]. {cite:istiab-alam-2002 p. 719, 783} And he was on his right [[person/abd-allah-ibn-amir|Abdullah bin Amer]] Day [[event/conquest-of-istakhr|Fath Istakher]], as mentioned by Al-Baladhuri. {cite:futuh-buldan-maarif-1407} {cite:bakr-umayyad-state-1134715} and recommended [[person/abu-bakra-al-thaqafi|Abu Bakrah al-Thaqafi]], who died in Basra in the year 51 or 52 AH, Abu Barzah led the funeral prayer over him, and he prayed over him. {cite:istiab-alam-2002 p. 782-783}
 
-## Death
-Ibn 'Abd al-Barr gives differing reports in his two notices: under the names, that he died in Khurasan in the days of [[person/yazid-ibn-muawiya|Yazid ibn Mu'awiya]] or at the end of [[person/muawiya-ibn-abi-sufyan|Mu'awiya's]] caliphate; under the kunyas, that he died in Basra after Ibn Ziyad's governorship and before Mu'awiya's death in 60, or else in 64 AH. {cite:istiab-alam-2002 p. 719, 783}
+## His Death
+Ibn Abd al-Barr mentions different narrations in two places: in the chapter on names, he died in Khurasan during the days [[person/yazid-ibn-muawiya|Yazid ibn Muawiya]] Or in the last caliphate [[person/muawiya-ibn-abi-sufyan|Muawiya]]; and in the chapter on kunyas, he died in Basra after the governorship of Ibn Ziyad and before the death of Muawiyah in the year sixty, and it is said that he even died in the year sixty-four. {cite:istiab-alam-2002 p. 719, 783}
+
+## In the Encyclopedia of Islamic Content
+The card states that there was disagreement about his name; it is said Nadhlah ibn Ubaid, which is the more accurate, and others Nadhlah ibn Amr, and that he embraced Islam before the conquest, fought seven battles, and died in the year 65 AH. {cite:islamenc 108/10273}.
