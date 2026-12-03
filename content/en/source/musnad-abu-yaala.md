@@ -2,10 +2,12 @@
 id: source/musnad-abu-yaala
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/source/musnad-abu-yaala.md}
 ---
+
 ## Overview
-Musnad Abi Ya'la by Abu Ya'la al-Mawsili, Ahmad ibn Ali al-Mawsili (d. 307 AH), edited by Husayn Salim Asad, Dar al-Ma'mun lil-Turath, Damascus, 1st edition 1984 CE (1404 AH). Primary source, book, in Arabic.
+"Musnad Abi Ya'la" — Abu Ya'la al-Mawsili, Dar al-Ma'mun lil-Turath, Damascus. Primary source — Book — in Arabic. Musnad of Abu Ya'la Ahmad ibn Ali al-Mawsili (d. 307 AH), edited by Hussein Salim Asad, Dar al-Ma'mun lil-Turath, Damascus, first edition 1984 (1404 AH).
 
 ## Reliance on it
-This source is cited in 1 museum record.
+This source is cited in 1 of the museum's records.

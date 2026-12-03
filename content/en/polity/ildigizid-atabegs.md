@@ -2,16 +2,17 @@
 id: polity/ildigizid-atabegs
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/polity/ildigizid-atabegs.md}
 ---
 ## Overview
-The Ildigizid atabegate of Adharbayjan, a state whose origin goes back to Shams al-Din Ildiguz, a mamluk from the lands of the Qipchaq who belonged to the Seljuk sultan Mas'ud in Iraq. His state was founded in 531 AH and spread through the mountains, Adharbayjan and Iraq Ajam. {cite:tarikh-islam-hasan-ibrahim p.88-89}
+The Ildigi Gift to Adarbijan, a state originally descended from Shams al-Din al-Ildiguz, who was a Mamluk from the lands of the Qabshaq and was part of the Seljuk Sultan Mas'ud in Iraq. His state was founded in 531 AH and spread across the mountains, Azerbaijan, and Iraq was more than a foreign land. {cite:tarikh-islam-hasan-ibrahim p.88-89}
 
-## Succession
-Muhammad Bahlawan Jahan ruled after him in 568 AH, then Qizil Arslan Uthman in 587 AH, then Abu Bakr. {cite:tarikh-islam-hasan-ibrahim p.88-89}
+## The Caliphate
+Muhammad Pahlwan Jahan ruled after him in 568 AH, then Qizil Arslan Osman in 587 AH, and then Abu Bakr. {cite:tarikh-islam-hasan-ibrahim p.88-89}
 
-## The end
-Khwarazmshah Ala al-Din Muhammad removed the state in 622 AH, at the hands of Uzbek Bahlawan, the last of its emirs. {cite:tarikh-islam-hasan-ibrahim p.88-89}
+## The End
+Khwarezm Shah Ala al-Din Muhammad overthrew the state in 622 AH at the hands of the Uzbeks Pahlwan, its last prince. {cite:tarikh-islam-hasan-ibrahim p.88-89}
 
-## Not covered here
-The Christian dates (1136 CE and 1225 CE) are derived from the Hijri. Details of rule and building need a second source.
+## What is not mentioned here
+The Christian dates (1136 AD and 1225 AD) are derived from the Hijri calendar. Details of governance and construction require a secondary source.

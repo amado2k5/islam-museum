@@ -2,10 +2,12 @@
 id: source/sharh-shudhur-al-dhahab
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/source/sharh-shudhur-al-dhahab.md}
 ---
+
 ## Overview
-Sharh Shudhur al-Dhahab by Ibn Hisham al-Ansari (708–761 AH), Matba'at al-Sa'ada, Egypt. Secondary source, book, in Arabic. One of the sources of al-Raheeq al-Makhtum.
+"Sharh Shadhur al-Dhahab" — Ibn Hisham al-Ansari, Al-Saada Press, Egypt. Secondary source — Book — in Arabic. Commentary by Ibn Hisham al-Ansari (708–761 AH) on Shadhur al-Dhahab; from sources of sealed nectar.
 
 ## Reliance on it
-This source is cited in 1 museum record.
+This source is cited in 1 of the museum's records.
