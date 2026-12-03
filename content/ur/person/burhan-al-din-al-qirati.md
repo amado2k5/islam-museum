@@ -2,8 +2,8 @@
 id: person/burhan-al-din-al-qirati
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/burhan-al-din-al-qirati.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/burhan-al-din-al-qirati.md}
 ---
 ## جائزہ
 ابراہیم ابن عبداللہ ابن محمد بن اسقر التائی، جنہیں برہان الدین القراتی کے نام سے جانا جاتا ہے، ایک شاعر اور قاہرہ کے نمایاں شخصیات میں سے ایک تھے۔ الزرکلی ان کی پیدائش 726 عیسوی، 1326 عیسوی اور وفات 781 عیسوی، 1379 عیسوی میں بیان کرتے ہیں۔ {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 49}.

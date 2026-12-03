@@ -2,16 +2,16 @@
 id: person/charlemagne-malik-al-ifranj
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/charlemagne-malik-al-ifranj.md}
 ---
-
-## خلاصہ
-قارلہ بن تبین، افرنجہ کے بادشاہ ہیں جو مسعودی کی فہرست میں درج ہیں، اور لاطینی تاریخوں میں شارلمین کے نام سے جانے جاتے ہیں۔ {cite:muruj-al-dhahab p.358}
+## جائزہ
+چارلا ابن تابن، فرانکوں کے بادشاہ، ان کے بادشاہوں کی فہرست میں جو المسعودی نے پیش کی۔ لاطینی تاریخ میں انہیں شارلی مین کے نام سے جانا جاتا ہے۔ {cite:muruj-al-dhahab p.358}
 
 ## بادشاہوں کی فہرست میں
-مسعودی بیان کرتے ہیں کہ یہ فہرست عرماز، جربدہ کے اسقف سے ملی، اور ان کا اسقفی دور چھبیس برس رہا، اور یہ زمانہ اندلس کے حاکم کے ایام سے ملتا ہے۔ {cite:muruj-al-dhahab p.358}
+المسعودی کہتے ہیں کہ یہ فہرست ارماز، جربادہ کے بشپ سے آئی تھی، اور اس کا بشپ چھبیس سال تک جاری رہا، اور اس کی تاریخیں اندلس کے حکمران حکمرانوں کے دور سے مطابقت رکھتی ہیں۔ {cite:muruj-al-dhahab p.358}
 
-اس فہرست کے مطابق ان کے بعد ان کی اولاد آپس میں لڑی، یہاں تک کہ ان ہی کی وجہ سے افرنجہ کا خاتمہ ہو گیا۔ {cite:muruj-al-dhahab p.359}
+اس فہرست کے مطابق، اس کے بیٹوں نے پھر آپس میں جھگڑا کیا، اور فرانکس ان کی وجہ سے تباہ ہو گئے۔ {cite:muruj-al-dhahab p.359}
 
-## نوٹ
-ان کی شناخت شارلمین سے کرنا اس بنیاد پر ہے کہ مسعودی کے بیان میں لاطینی تاریخوں کا حوالہ ملتا ہے؛ اس کے لیے مزید ماخذ کی ضرورت ہے۔
+## نوٹس
+- شارلیمان کی شناخت لاطینی تاریخوں کے ڈیٹا کی بنیاد پر کی جاتی ہے۔ اس کے لیے ایک اضافی ماخذ درکار ہے۔

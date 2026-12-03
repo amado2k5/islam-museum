@@ -2,17 +2,18 @@
 id: person/dubays-ibn-sadaqa
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/dubays-ibn-sadaqa.md}
 ---
 
-## خلاصہ
-دبیس بن صدقہ بن منصور مزیدی مزیدی خاندان کے امیر تھے، ان کا ذکر ابن خلدون کی «العبر» میں آیا ہے۔ {cite:tarikh-ibn-khaldun-ibar}
+## جائزہ
+دوبایس بن صدقہ بن منصور المزیدی، شہزادہ مازیعی، جن کی کہانی ابن خلدون کی کتاب "الابار" میں ذکر ہے۔ {cite:tarikh-ibn-khaldun-ibar}
 
 ## ان کی زندگی
-501 ہجری میں اپنے والد [[person/sadaqa-ibn-mansur-mazyadid|صدقہ]] کے قتل کے دن وہ قید ہوئے۔ سلطان محمد نے ان کی والدہ کی خاطر انہیں رہا کیا اور ان سے اطاعت کا حلف لیا۔ پھر سلطان محمود نے انہیں ان کے علاقے میں واپس بھیجا، تو وہ حلہ کے حکمران بن گئے، اور ان کے گرد عرب و کرد لوگ جمع ہو گئے۔ {cite:tarikh-ibn-khaldun-ibar}
+وہ اسی دن گرفتار ہوا جب اس کے والد کو گرفتار کیا گیا [[person/sadaqa-ibn-mansur-mazyadid|خیرات]] انہیں 501 ہجری میں قتل کر دیا گیا۔ سلطان محمد نے انہیں اپنی والدہ کے لیے رہا کیا اور اطاعت کی قسم کھائی تھی۔ پھر سلطان محمود نے انہیں اس کی سرزمین واپس بھیج دیا، جہاں انہوں نے حلہ پر حکومت کی، اور ان کے گرد بڑی تعداد میں عرب اور کرد جمع ہو گئے۔ {cite:tarikh-ibn-khaldun-ibar}
 
-پھر انہوں نے خلیفہ [[person/al-mustarshid-billah|مسترشد]] کے خلاف بغاوت کی، تو خلیفہ نے ان کے مقابلے کے لیے لشکر جمع کیا، ان کا لشکر شکست کھا گیا اور 517 ہجری میں ان کے اہل خانہ قیدی بنا لیے گئے۔ {cite:tarikh-ibn-khaldun-ibar}
+پھر انہوں نے خلیفہ کے خلاف بغاوت کی [[person/al-mustarshid-billah|گائیڈ]]. خلیفہ نے اس کے خلاف فوجیں جمع کیں، اس کی فوجوں کو شکست دی، اور 517 ہجری میں اس کی بیویوں کو قید کر لیا۔ {cite:tarikh-ibn-khaldun-ibar}
 
-پھر وہ فرنگیوں کے پاس جا پہنچے اور 518 ہجری میں انہیں حلب کا لالچ دلایا، مگر وہ شہر ان کے قابو میں نہ آ سکا۔ پھر وہ ملک طغرل بن سلطان محمد سے جا ملے، اور انہیں عراق کی طرف پیش قدمی پر آمادہ کیا اور ان کی بادشاہت کی ضمانت دی۔ {cite:tarikh-ibn-khaldun-ibar}
+اس نے فرانکوں میں شمولیت اختیار کی اور 518 ہجری میں انہیں حلب پر حملہ کرنے کی ترغیب دی، لیکن انہوں نے مزاحمت کی۔ اس کے بعد وہ بادشاہ تغرل ابن سلطان محمد کے ساتھ شامل ہوا اور اسے عراق کی طرف پیش قدمی کی ترغیب دی، اور اپنی حکمرانی کا وعدہ کیا۔ {cite:tarikh-ibn-khaldun-ibar}
 
-وہ [[group/banu-mazyad|بنی مزید]] میں سے ہیں۔
+یہ وہاں سے تھا [[group/banu-mazyad|بنی میزید]].

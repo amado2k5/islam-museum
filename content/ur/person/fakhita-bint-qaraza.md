@@ -2,14 +2,15 @@
 id: person/fakhita-bint-qaraza
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/fakhita-bint-qaraza.md}
 ---
 
-## خلاصہ
-فاختہ بنتِ قرظہ قرشیہ [[person/muawiya-ibn-abi-sufyan|معاویہ بن ابی سفیان]] کی اہلیہ تھیں {cite:futuh-buldan-maarif-1407 p.208}۔
+## جائزہ
+فختہ بنت قرزا القرشیہ، بیوی [[person/muawiya-ibn-abi-sufyan|معاویہ ابن ابی سفیان]]. {cite:futuh-buldan-maarif-1407 p.208}
 
-## قبرص کا غزوہ
-28 ہجری میں [[event/first-raid-on-cyprus|قبرص کے پہلے غزوے]] میں معاویہ انہیں اپنے ساتھ لے گئے، کیونکہ [[person/uthman-ibn-affan|عثمان]] کی شرط تھی کہ وہ سمندری سفر تبھی کریں جب ان کی بیوی ساتھ ہو، ورنہ نہیں {cite:futuh-buldan-maarif-1407 p.208}۔
+## قبرص پر چھاپہ
+وہ اسے اپنے ساتھ لے گیا [[event/first-raid-on-cyprus|قبرص پر پہلا حملہ]] سال 28 ہجری میں، حالات کے مطابق [[person/uthman-ibn-affan|عثمان]] اسے اپنی بیوی کے ساتھ سمندر میں سفر کرنا ہوگا، ورنہ بالکل بھی سفر نہیں کرے گا۔ {cite:futuh-buldan-maarif-1407 p.208}
 
-## مسعودی کی روایت
-مدائنی نے مسعودی کے واسطے سے روایت کیا کہ معاویہ ان کے پاس آئے تو ان کے ساتھ ایک خواجہ سرا تھا، اور وہ سر کھلا ہوئے تھیں تو انہوں نے سر ڈھانپ لیا۔ معاویہ نے اس کا سبب پوچھا تو انہوں نے جواب دیا کہ اس شخص کے ساتھ ایسا سلوک اس کے لیے جائز نہیں جسے اللہ نے حرام کیا ہے۔ اس کے بعد معاویہ نے اپنے حرم کے پاس کسی خادم کو داخل ہونے نہیں دیا {cite:muruj-al-dhahab p.610}۔
+## المسعودی ناول
+المعاعینی نے المعاودی کی کتاب میں روایت کی ہے کہ معاویہ نے ایک خصی کے ساتھ اس کے ساتھ داخل ہو کر اس کا سر ڈھانپ لیا۔ اس نے اس سے اس بارے میں پوچھا، تو اس نے جواب دیا کہ کسی مرد کو مسخ کرنا اس کے خلاف نہیں ہے جو اللہ نے حرام کیا ہے۔ اس کے بعد غلام کو اپنی بیویوں میں داخل ہونے کی اجازت نہیں تھی۔ {cite:muruj-al-dhahab p.610}

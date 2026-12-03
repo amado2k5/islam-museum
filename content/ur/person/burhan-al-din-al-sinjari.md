@@ -2,8 +2,8 @@
 id: person/burhan-al-din-al-sinjari
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/burhan-al-din-al-sinjari.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/burhan-al-din-al-sinjari.md}
 ---
 ## خلاصہ
 برہان الدین السنجری، القدس کے جج، نے صالح ریاست کے دوران مصر کے واحد جج کے طور پر خدمات انجام دیں، پھر وزیر بہاء الدین کے ہاتھوں نقصان پہنچا اور تباہ کن جہاز کے ساتھ منسلک ہو گئے۔ {cite:shadharat-dhahab p. 690}
