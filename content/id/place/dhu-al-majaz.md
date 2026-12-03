@@ -2,12 +2,12 @@
 id: place/dhu-al-majaz
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/place/dhu-al-majaz.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/place/dhu-al-majaz.md}
 ---
 
 ## Ringkasan
-Dhu al-Majaz adalah salah satu pasar Arab terkenal yang diadakan selama bulan-bulan suci bersama [[place/ukaz|Okaz]], [[place/majanna|Majna]], dan lainnya, karena keamanan perdagangan yang diperlukan tidak ada di pulau kecuali selama bulan-bulan tersebut {cite:mubarakpuri-raheeq p.46}. Lihat [[concept/economic-condition-jahiliyya|situasi ekonomi]].
+Dhu al-Majaz adalah salah satu pasar Arab terkenal yang dulu diadakan selama bulan-bulan suci dengan [[place/ukaz|Okaz]] و [[place/majanna|Magnet]] dan lainnya, karena keamanan yang diperlukan untuk perdagangan tidak ada di pulau kecuali selama bulan-bulan tersebut {cite:mubarakpuri-raheeq p.46}. lihat [[concept/economic-condition-jahiliyya|Situasi Ekonomi]].
 
 ## Apa yang tidak disebutkan di sini
 Lokasi pasar di dekat Arafat dan apa yang disebutkan oleh sumber berita tentang pasar tersebut belum diumumkan.
@@ -20,3 +20,6 @@ Yaqut menyebut 'al-Majaz' dengan fatha, diakhiri dengan zāy: dikatakan: 'Aku me
 
 ## Definisi Museum
 Metafora menurut Yaqut adalah pasar pra-Islam di Arafat, sebuah farsakh yang bertahan delapan hari. Ini adalah pasar kartu yang disiapkan dengan Ukaz dan Majnah; Yaqut menggambarkannya sebagai tempat dan air dari Kabkab Hudhayl, yang sesuai dengan pasar itu sendiri, dan metafora dekat Yanbu adalah tempat lain yang tidak terkait dengan kartu tersebut.
+
+## Dalam Ensiklopedia Konten Islam
+Kartu ini memperkenalkan metafora ini sebagai tempat di mana terdapat pasar untuk orang Arab di timur Mekah dekat Arafat. Kartu tersebut menyebutkan bahwa ini adalah salah satu pasar Arab pada era pra-Islam di mana karavan pedagang berkumpul selama musim Haji, dan bahwa itu adalah sebuah bangsa yang mengalir dari Kabbak ke barat untuk mengalir ke lembah Arna. Nabi biasa mengunjunginya secara bergantian dari tanggal pertama Dhu al-Hijjah hingga hari kedelapan untuk memperkenalkan Islam kepada suku-suku {cite:islamenc 103/5364}.

@@ -2,8 +2,22 @@
 id: place/hajr-yamama
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/place/hajr-yamama.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/place/hajr-yamama.md}
 ---
-## Ringkasan
-Hajar Al-Yamamah adalah sebuah kota di Al-Yamamah. Al-Idrisi menyebutkan bahwa kota ini menjadi reruntuhan pada zamannya dan bahwa kota ini merupakan markas Al-Yamamah pada masa itu. {cite:nuzhat-al-mushtaq-2002 p.160}
+
+## الخلاصة
+حجر مدينة من مدن اليمامة صارت في زمن الإدريسي خراباً، وبها كانت اليمامة الملكة ساكنة في وقتها؛ وتتصل بها برقة وسلمية وهما مدينتان متقاربتان.
+
+## Lokasi dan latar
+ترد في نزهة المشتاق ضمن مدن اليمامة؛ ومنها إلى مكة طريق بمراحل: إلى العرض ثم إلى الحذيقة ثم إلى الشنية ثم إلى السفرا وغيرها.
+
+## في النصوص
+يقول الإدريسي: «ومن مدنها حجر وهي الآن خراب وبها كانت اليمامة الملكة ساكنة» «في وقتها ويتصل بها برقة وسلمية وهما مدينتان متقاربتان» {cite:nuzhat-al-mushtaq-2002 p. 160}.
+«ومن اليمامة إلى مكة طريق وهو من اليمامة إلى العرض مرحلة ثم إلى» «الحذيقة مرحلة ثم إلى الشنية مرحلة ثم إلى السفرا مرحلة» {cite:nuzhat-al-mushtaq-2002 p. 160}.
+
+## ملاحظات للمحققين
+- المصدر المقروء: نزهة المشتاق، طبعة القاهرة 2002، نص OCR للمسح؛ أرقام الصفحات فهارس مسح.
+- السجل يقول إنها «قاعدة اليمامة» في وقتها؛ النص المقروء يقول «بها كانت اليمامة الملكة ساكنة» — أي مسكن الملكة لا وصف القاعدة، والسياقان متقاربان لكن اللفظ مختلف.
+- الإحداثيات في السجل من مرور جغرافي لاحق ⁦(قلب الرياض)⁩؛ النص الإدريسي لا يذكر موضعها بدقة.

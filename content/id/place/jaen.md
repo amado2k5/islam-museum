@@ -2,11 +2,11 @@
 id: place/jaen
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/place/jaen.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/place/jaen.md}
 ---
-## Ringkasan
-Jayan adalah kota yang indah kaya akan kesuburan, madu, dan daging, menurut Al-Idrisi. Kota ini memiliki mata air yang mengalir di bawah temboknya dan alang-alang yang kuat. Diketahui lebih dari tiga ribu desa mengelilinginya tempat ulat sutra dibesarkan. {cite:nuzhat-al-mushtaq-2002 p.568}
+## Ikhtisar
+Jain adalah kota yang indah kaya akan kesuburan, madu, dan daging, menurut Al-Idrisi. Kota ini memiliki mata air yang mengalir di bawah temboknya dan benteng yang kuat. Ia mengatakan kota ini dikelilingi oleh lebih dari tiga ribu desa tempat ulat sutra dibesarkan. {cite:nuzhat-al-mushtaq-2002 p.568}
 
 ## Dalam kamus negara
-Yaqut Jiyan menyebutkan sebuah kota di al-Andalus, dengan lingkar luas yang terhubung ke wilayah Bireh, membentang dari al-Bireh menuju wilayah Al-Jawf di timur Cordoba, dan di antara kota itu dan Cordoba terdapat tujuh belas liga, serta lingkupnya terhubung ke Kura Tadamir dan Kura Toledo. Wilayah ini dikaitkan dengan wilayah ini oleh al-Husayn ibn Muhammad ibn Ahmad al-Ghasani, yang dikenal sebagai al-Jiyani, meskipun ia bukan berasal dari sana, karena ayahnya menetap di sana selama masa kekacauan. Ia adalah ulama hadis utama di Cordoba dan menulis sebuah buku tentang para pria dari kedua Sahih. {cite:mujam-al-buldan-sader-1995 2 p.195}
+Yaqut menggambarkan Jain sebagai kota di Andalusia dengan wilayah luas yang terhubung ke wilayah Al-Bira. Wilayah ini membentang dari Al-Bireh menuju Al-Jawf di timur Cordoba, dan Jain berjarak tujuh belas farsakh dari Cordoba. Wilayahnya terhubung dengan wilayah Todamir dan wilayah Toledo. Di antara pria yang disebutkan adalah Al-Husayn ibn Muhammad ibn Ahmad al-Ghasani, yang dikenal sebagai Al-Jiyani. Ia bukan berasal dari Jain sendiri; ayahnya menetap di sana selama masa gejolak. Ia adalah penyampai utama hadis di Cordoba dan menulis sebuah buku tentang para pria dari kedua Sahih. {cite:mujam-al-buldan-sader-1995 2 p.195}

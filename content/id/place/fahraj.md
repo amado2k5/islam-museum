@@ -2,8 +2,20 @@
 id: place/fahraj
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/place/fahraj.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/place/fahraj.md}
 ---
-## Ringkasan
-Al-Fahraj adalah sebuah kota di jalan menuju Sijistan. Al-Rabi' ibn Ziyad menetap di sana, lalu menyeberangi Al-Mafaza, yang terdiri dari tujuh puluh lima farsakh, menuju Rustaq Zaliq. {cite:futuh-buldan-maarif-1407}
+
+## الخلاصة
+الفهرج بلد على طريق سجستان؛ نزل به الربيع بن زياد في مسيره إليها سنة 30هـ، ثم قطع المفازة وهي خمسة وسبعون فرسخاً إلى رستاق زالق.
+
+## Lokasi dan latar
+ترد في فتوح البلدان عند فتح سجستان في عهد عبد الله بن عامر بن كريز، وترد أيضاً في نزهة المشتاق ضمن مدن إقليم كرمان.
+
+## في النصوص
+يقول البلاذري: وجّه عبد الله بن عامر «الربيع بن زياد بن أنس بن الدَّيّان الحارثي الى سجستان فسار حتَّى نزل الفَهرَج، ثم قطع المفازة وهي خمسة وسبعون فرسخاً ، فأتى رستاق زالِق ، وبين زالِق وبين سجستان خمسة فراسخ وزالِق حصن ، فاغار على أهله في يوم مهرجان» {cite:futuh-buldan-maarif-1407 p.553}.
+ويعدّ الإدريسي الفهرج في مدن كرمان: «ومن كثة إلى الفهرج في جهة الجنوب خمسة عشر ميلا والفهرج مدينة صغيرة متحضرة لها سوق عامرة وأهلها أكياس ومن الفهرج إلى أنار وهي مدينة صغيرة لا سور لها خمسة وسبعون ميلا» {cite:nuzhat-al-mushtaq-2002 p. 431}.
+
+## ملاحظات للمحققين
+- إحداثيات السجل تنسب الفهرج إلى فهرج في محافظة يزد بإيران؛ موضع البلاذري على طريق سجستان فيُقبل التعريف بشرط مراجعة الدقة.

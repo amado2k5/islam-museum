@@ -2,8 +2,22 @@
 id: place/fandarina
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/place/fandarina.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/place/fandarina.md}
 ---
-## Ringkasan
-Vandarina adalah kota pesisir di sebuah sungai kecil yang berasal dari wilayah Manibar, tempat kapal dari India dan Sindh berlabuh. Di utaranya, sebuah gunung besar tumbuh Qaqala. {cite:nuzhat-al-mushtaq-2002 p.191}
+
+## الخلاصة
+فندرينه مدينة على ساحل الملبار، على خور يأتي من ناحية منيبار تحط به مراكب تجار جزء من الهند ومراكب السند، وفي شمالها جبل كبير ينبت في حوافيه القاقلة التي تحمل إلى أقطار الأرض.
+
+## Lokasi dan latar
+ترد في نزهة المشتاق في باب مدن ساحل الملبار في جنوب الهند، في المسار من تانه إلى فندرينه إلى جرباتن.
+
+## في النصوص
+يقول الإدريسي: «ومن تانه إلى مدينة فندرينه على الساحل أربع مراحل ومدينة فندرينة على خور واد يأتي من ناحية منيبار وتحط به مراكب التجار من جزاء الهند ومراكب السند أيضا ولأهلها أموال ياسرة وأسواق عامرة ومتاجر ومكاسب» {cite:nuzhat-al-mushtaq-2002 p. 191}.
+و«وبشمال هذه المدينة وعليها جبل كبير سامي العلو كثير الشجر عامر بالقرى والمواشي وتنبت في حوافيه القاقلة ومنها تحمل إلى سانر أقطار الأرض» {cite:nuzhat-al-mushtaq-2002 p. 191}.
+و«ونبات القاقلة تكون أشبه الأشياء بنبات الشهدانج ولها مزاود فيها بزرها» {cite:nuzhat-al-mushtaq-2002 p. 192}.
+وترد ضمن مدن الملبار: «منها بروج وسندابور وتانه وفندرينه وجرباتن وكلكيان وضنجى وكلكسار ولولوا وكنجه وسمندر» {cite:nuzhat-al-mushtaq-2002 p. 186}.
+
+## ملاحظات للمحققين
+- إحداثيات السجل تنسب فندرينه إلى Pantalayani Kollam ⁦(كويلاندي)⁩ في كيرالا؛ سياق الملبار في النص يوافق السواحل الكيرالية إجمالاً، فيُقبل التعريف بشرط مراجعة الدقة.

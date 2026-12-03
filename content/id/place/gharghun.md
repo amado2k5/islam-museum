@@ -2,8 +2,22 @@
 id: place/gharghun
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/place/gharghun.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/place/gharghun.md}
 ---
-## Ringkasan
-Gurgon adalah danau besar sepanjang sekitar seratus mil, dengan air tawar, ikan melimpah, dan gunung salju di atasnya. Wilayah ini sepenuhnya terletak di Marghar, dan Al-Idrisi menyebutkan bahwa penduduknya memperkuat diri. {cite:nuzhat-al-mushtaq-2002 p.840}
+
+## الخلاصة
+غرغون اسم بحيرة كبيرة في بلاد الأغزاز ومرابع عليها للجنغاكشين، وعلى جبل صخري جنوبيها حصن كبير سُميت البحيرة به ونُسبت إليه.
+
+## Lokasi dan latar
+ترد في نزهة المشتاق في وصف بلاد ما وراء نهر جيحون، في موضع نهر روذا الخارج من جبل أصغرون؛ تقع البحيرة غرباً وتفيض فيها نحو خمسين عيناً من جبال مرغار، وتبعد عن مدينة جاجان ست مراحل بين غرب وجنوب.
+
+## في النصوص
+يقول الإدريسي: «فتمر غربا إلى بجيرة غرغون وهي بحيرة كبيرة جدا يكون محيط دورها أربع مائة ميل وماؤها حلو وفيها سمك كثير ومنه أكثر قوت القوم وينفجر من جبال مرغار نحو من خمسين عينا وتقع بجملتها في هذه البحيرة وعليها مرابع وخصب كثير للجنغاكشين وهم صنف من الأتراك الأغزاز لا يفارقون حمل السلاح» {cite:nuzhat-al-mushtaq-2002 p. 840}.
+ويصف الضفة الجنوبية: «وعلى هذه البحيرة من جهة الجنوب جبل من الصخر الصلد لا ينبت شيئا من النبات وعليه حصن كبير يسمى غرغون وبهذا الحصن عرفت البحيرة ونسبت إليه، ومن غرغون إلى مدينة جاجان بين غرب وجنوب ست مراحل» {cite:nuzhat-al-mushtaq-2002 p. 841}.
+
+## ملاحظات للمحققين
+- خلاصة السجل تقول إن طول البحيرة «نحو مائة ميل»؛ نص الإدريسي يقول إن محيط دورها أربع مائة ميل — يحتاج الملخص إلى تصحيح.
+- الإشارة في النص إلى «جبل من الثلج» غير موجودة في هذا الموضع؛ الجبل الثلجي في السياق هو جبل مرغار الحاجز، وملخص السجل يخلط بينهما.
+- إحداثيات السجل ⁦(إقليم الـGORJÓN بالإسبانيا)⁩ لا تتفق مع سياق النص في بلاد الأغزاز والتراك؛ يحتاج تحققاً جغرافياً عاجلاً.

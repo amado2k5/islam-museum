@@ -2,8 +2,22 @@
 id: place/fanmark
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/place/fanmark.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/place/fanmark.md}
 ---
-## Ringkasan
-Fenmark adalah tanah yang penuh dengan desa, bangunan, dan domba. Penulis menyebutkan bahwa tanahnya sebagian besar kosong, dan tidak ada negara makmur kecuali Abura dan Qalmar. {cite:nuzhat-al-mushtaq-2002 p.953}
+
+## الخلاصة
+فنمارك أرض في أقصى الشمال كثيرة القرى والعمارات والأغنام، ليس بها بلد عامر إلا مدينتا أبورة وقلمار، وكلتاهما كبيرتان لكن البداوة عليها ظاهرة والشقاء على أهلهما غالب، وأمطارها قائمة دائماً.
+
+## Lokasi dan latar
+ترد في نزهة المشتاق في القسم الرابع من الإقليم السابع، ضمن البلاد الشمالية التي يذكرها المؤلف: بلاد الروسية وفنمارك وأرض طبست وأرض أستلاندة وأرض المجوس، وهي أكثرها خلاء وبرار وثلوج دائمة وبلادها قليلة.
+
+## في النصوص
+يقول الإدريسي: «فأما أرض فنمارك فأرض كثيرة القرى والعمارات والأغنام وليس بها بلاد عمارة إلا مدينة أبورة ومدينة قلمار وهما مدينتان كبيرتان لكن البداوة عليها بادية والشقوة على أهلهما غالبة وبهما من الأقوات المقدرة أقل مما يكفيهم والأمطار عليهما قائمة دائبة» {cite:nuzhat-al-mushtaq-2002 p. 953}.
+ويضيف: «وملك فنمارك له بلاد وعمارات في جزيرة رباغة السابق ذكرها» {cite:nuzhat-al-mushtaq-2002 p. 953}.
+ومن مدينة قلمار إلى الذراع الثاني من نهر قطولو ثمانون ميلاً، ومن قطولو إلى مدينة رغولدة مائة ميل وهي مدينة كبيرة عامرة على نهر البحر تنسب إلى أرض طبست {cite:nuzhat-al-mushtaq-2002 p. 953}.
+
+## ملاحظات للمحققين
+- المسافة من قلمار إلى سقطون وردت في المسح «مائنا ميل» وقراءتها غير محسومة؛ تُركت كما هي دون تصحيح.
+- إحداثيات السجل تقريبية، والنص يضع فنمارك في أقصى الشمال ضمن قسم البلاد الروسية والثلجية.
