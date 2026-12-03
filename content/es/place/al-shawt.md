@@ -2,13 +2,20 @@
 id: place/al-shawt
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 10)", model: "claude-sonnet-5-5", run: "spanish-w10-2026-11-18", source: "content/en/place/al-shawt.md" }
+translators: ["Devin subagent (SWE-2), machine translation, not read by a human"]
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps place-9)", model: "SWE-2", run: "devin-place-9-mt", source: "content/en/place/al-shawt.md" }
 ---
-## Visión general
-al-Shawt: un lugar cercano a Medina, entre esta y Uhud, en el camino de salida hacia [[place/uhud|Uhud]]. Allí vivían gentes de los Ansar, y en él hay una torre fortificada conocida como al-Shar'i. {cite:samhudi-wafa-al-wafa p.177}
 
-## El día de Uhud
-En al-Shawt, [[person/abdullah-ibn-ubayy|Abd Allah ibn Ubayy]] se retiró con aproximadamente un tercio del ejército el día de Uhud, según al-Samhudi e Ibn Hisham. {cite:samhudi-wafa-al-wafa p.211} {cite:ibn-hisham-wustenfeld-1858 p.23}
+## Resumen
+Al-Shawt era un lugar entre las moradas de los Banu al-Harith ibn al-Khazraj; su gente tenía la torre fortificada llamada al-Shar'i, y allí Abd Allah ibn Abi se apartó el día de Uhud con trescientos — o un tercio de la gente {cite:samhudi-wafa-al-wafa scan p. 177} {cite:samhudi-wafa-al-wafa scan p. 296}.
 
-Su ubicación aún no ha sido fijada por coordenadas, y los números de página de la entrada necesitan cotejarse con los escaneos.
+## Ubicación y contexto
+Al-Samhudi la menciona en el Wafa al-Wafa entre los asentamientos ansaríes alrededor de Medina, en el capítulo sobre las casas de los Banu al-Harith ibn al-Khazraj y las torres y moradas que ocupaban; se encontraba en el camino de Medina a Uhud.
+
+## En los textos
+Al-Samhudi dice que entre las moradas de los Banu al-Harith ibn al-Khazraj figuraban «gente en al-Shawt, al-'Anabis, al-Walij y Zabala hasta 'Ayn Fatima», y que la gente de al-Shawt poseía la torre llamada al-Shar'i — la torre debajo de Dhabab — que luego perteneció a los Banu Jusham ibn al-Harith ibn al-Khazraj {cite:samhudi-wafa-al-wafa scan p. 177}. Utba ibn Umar ibn Khudayj de los Banu al-Harith ibn al-Khazraj salió y se instaló en al-Shawt y Kum al-Kuma, llamada Kum Abi al-Hara', y luego regresó a al-Sanh {cite:samhudi-wafa-al-wafa scan p. 211}. Y en la marcha del Profeta hacia Uhud, cuando llegaron a al-Shawt, Abd Allah ibn Abi se apartó con un tercio de la gente; Ibn Ishaq refiere que cuando el Profeta salió hacia Uhud, en al-Shawt Abd Allah ibn Abi se retiró con trescientos — o en un relato con un tercio de la gente {cite:samhudi-wafa-al-wafa scan p. 295} {cite:samhudi-wafa-al-wafa scan p. 296}.
+
+## Notas para los verificadores
+- Fuentes leídas: Wafa al-Wafa de al-Samhudi (Dar al-Kutub al-Ilmiyya), texto OCR local; la ficha también cita a Ibn Hisham/Wustenfeld, pero el texto escaneado legible no contiene claramente el pasaje de Uhud; por tanto cada hecho aquí se apoya en al-Samhudi.
+- Los números de página son índices de escaneo; las citas de la ficha (pp. 177, 211, 296) coinciden con los pasajes leídos.

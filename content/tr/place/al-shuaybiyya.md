@@ -2,12 +2,20 @@
 id: place/al-shuaybiyya
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/place/al-shuaybiyya.md}
+translators: ["Devin subagent (SWE-2), machine translation, not read by a human"]
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps place-9-i18n)", model: "SWE-2", run: devin-place-9-mt, source: "content/ar/place/al-shuaybiyya.md", translation: "machine (unreviewed)" }
 ---
+
 ## Özet
-El-Şueybiyye, Basra'da bir yerdir. Halkı, el-Reşid'in halifeliği sırasında Fırat Nehri'nden Ali bin Emir el-Muminin el-Raşid'e getirildi; bunun şartıyla, orada onun çiftçisi olmaları ve anlaşmazlıktan paylarını hafifletmesi şartı vardı. {cite:futuh-buldan-maarif-1407}
+eş-Şu'aybiyya Basra'dadır; halkı Fırat'tan gelmişti ve onu Ali b. Emîru'l-Mu'minîn er-Reşîd için topladılar — Reşîd halifeliğinde — ona orada kendilerinin çiftçi olmaları ve hisselerinin hafifletilmesi şartıyla; bu hususta konuştu ve onu sadakanın onda biri yaptı, halkını razı oldukları üzere paylaştırdı; işini Vâsıta'lı Nu'ayb b. Ziyâd yürüttü, ona nisbet edildi {cite:futuh-buldan-maarif-1407 scan p. 517}.
 
-Bu yüzden sadaka olarak bir ondalık koydu ve halkı arasında memnun olduklarına göre paylaştırdı. Nu'ayb bin Ziyad al-Wasti bunu üstlendi. {cite:futuh-buldan-maarif-1407}
+## Konum ve bağlam
+Haber, "Fütûhu'l-Büldân"da Basra'nın malları ve çiftlikleri haberleri arasında geçer; eş-Şu'aybiyya, Basra yakınında Fırat kıyısında bir çiftliktir.
 
-Ek bir kaynak gerektirir: Giriş verilerinde sayfadan bahsedilmiyor.
+## Metinlerde
+el-Belâzurî şöyle der: "eş-Şu'aybiyya halkı Fırat'tan idi; Reşîd halifeliğinde Ali b. Emîru'l-Mu'minîn er-Reşîd için onu topladılar, ona orada kendilerinin çiftçi olmaları ve hisselerinin hafifletilmesi şartıyla; bu hususta konuştu ve onu sadakanın onda biri yaptı, halkını razı oldukları üzere paylaştırdı; işini Vâsıta'lı Nu'ayb b. Ziyâd yürüttü; onun bir oğlunun Vâsıta'da Dicle kıyısında evi vardı; ona nisbet edildi" {cite:futuh-buldan-maarif-1407 scan p. 517}.
+
+## Doğrulayıcı notları
+- Okunan kaynak: el-Belâzurî'nin "Fütûhu'l-Büldân"ı, Müessesetü'l-Ma'ârif baskısı 1407h/1987m, yerel OCR metni; sayfa numaraları taramanın sebebidir.
+- Kaydın koordinatları Kızıldeniz'deki eski Mekke iskelesi eş-Şu'aybiyya/eş-Şu'aybah'a işaret ederken, Belâzurî'nin metni onu Basra'da Fırat üzerinde gösterir — çelişki gözden geçirilmeyi gerektirir.
