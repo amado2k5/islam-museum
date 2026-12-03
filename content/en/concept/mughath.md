@@ -1,28 +1,28 @@
 ---
 id: concept/mughath
 lang: en
-source_lang: fr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/concept/mughath.md}
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/mughath.md}
 ---
 
 ## Nature and selection
-Some have said it is the root of the wild pomegranate, which does not share the report that its seed is suitable for sexual ability and strongly stimulates it {cite:canon-ibn-sina-print-v1 p.559}.
+Beberapa orang mengatakan bahwa ini adalah akar delima liar, yang tidak membagikan kabar bahwa bijinya cocok untuk kemampuan seksual dan sangat merangsangnya. {cite:canon-ibn-sina-print-v1 p.559}.
 
 ## Temperament
-Hot at the second degree and humid at the third degree {cite:canon-ibn-sina-print-v1 p.559}.
+Suhu di tingkat dua dan lembap di derajat ketiga {cite:canon-ibn-sina-print-v1 p.559}.
 
-## Actions and properties
-It strengthens the organs {cite:canon-ibn-sina-print-v1 p.559}.
+## Kata kerja dan Properti
+Memperkuat organ {cite:canon-ibn-sina-print-v1 p.559}.
 
-## Cosmetic uses
-It grows {cite:canon-ibn-sina-print-v1 p.559}.
+## Ornamen
+dia tumbuh {cite:canon-ibn-sina-print-v1 p.559}.
 
 ## Joints
-Applied as a poultice, it helps counteract sprains, fractures, and muscle weakness; it helps with gout and spasms and is beneficial for joint stiffness {cite:canon-ibn-sina-print-v1 p.559}.
+Digunakan sebagai kompres, alat ini membantu mengatasi keseleo, patah tulang, dan kelemahan otot; membantu mengatasi asam urat dan kram, serta bermanfaat untuk kekakuan sendi. {cite:canon-ibn-sina-print-v1 p.559}.
 
 ## Chest and breathing
-It softens the hardness of the throat and lungs {cite:canon-ibn-sina-print-v1 p.559}.
+Mengurangi kekakuan tenggorokan dan paru-paru {cite:canon-ibn-sina-print-v1 p.559}.
 
 ## Womb, menses and desire (labelled book listing, held for the founder's ruling)
-The book says it awakens sexual desire, especially its seed {cite:canon-ibn-sina-print-v1 p.559}.
+Buku itu mengatakan bahwa ia membangkitkan hasrat seksual, terutama benihnya {cite:canon-ibn-sina-print-v1 p.559}.

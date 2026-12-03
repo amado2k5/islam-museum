@@ -2,14 +2,15 @@
 id: concept/lamz-fiqh
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/lamz-fiqh.md}
 ---
-## Summary
-Lamz, in lexicon, is blame in secret, its root being a sign with the eye, head and lip together with a low speech; some say it is blame to the face and attacking people. Hamz is pressing and backbiting, ghamz is a sign with the eye or brow, and ghiba is mentioning a person with what he dislikes even if true. Lamz is wider than hamz and ghamz, and ghiba is wider than it, since lamz is one of its kinds {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13699} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13700}.
+## Ringkasan
+Merujuk dalam bahasa berarti cacat secara rahasia, awalnya merujuk pada mata, kepala, dan bibir dengan ucapan halus. Juga dikatakan bahwa cacat itu ada pada wajah dan jatuh ke dalam manusia; hamz adalah mengedipkan mata dan mengumpat dengan kata, dan petunjuk adalah gestur dengan mata atau alis. Menyerah adalah mengingatkan seseorang dengan cara yang tidak disukai, meskipun itu benar. Hubungannya adalah bahwa petunjuk lebih luas daripada hamza dan ghamma, dan menghina lebih luas karena petunjuk termasuk jenisnya {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13699} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13700}.
 
-## The ruling on lamz
-Lamz is forbidden and among the major sins, on the verse of the surah of Repentance (verse 79) about those who blame the charitable among the believers, and on the verse of the surah of the Chambers (verse 11) cited without quoting, that one should not blame himself or revile by nicknames {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13700} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13701}. Al-Qurtubi says a sensible man does not blame himself, so he should not blame another, since the other is like himself {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13701}.
+## Putusan atas Al-Lamnaj
+Al-Lammah termasuk di antara perbuatan terlarang dan dosa besar, seperti yang dikatakan Allah Yang Maha Kuasa dalam Surah At-Tawbah (ayat 79) tentang mereka yang menghina umat beriman dalam kasih, dan seperti yang Dia katakan dalam Surah Al-Hujurat (ayat 11) tanpa mengutip teksnya: 'Dan jangan saling menghina atau memanggil satu sama lain dengan julukan {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13700} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13701}. Al-Qurtubi berkata bahwa orang bijak tidak menyalahkan dirinya sendiri, jadi ia tidak boleh mengkritik orang lain karena ia seperti dirinya sendiri {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13701}.
 
-## The case of the almsgiver and the three words
-The verse is said to have come down about Abd al-Rahman ibn Awf, who gave half his property in alms and was called a show-off by some people; it warns against mocking, blaming and nicknaming {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13700}. Ibn Hajar al-Haytami counted lamz among the major sins and ranked the three: mockery is the most hurtful, then blame, then nicknames {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13701}.
+## Mutsadaq Lam dan Dampak Hadis
+Ayat tersebut diungkapkan tentang Abdul Rahman ibn Awf, yang memberikan setengah dari hartanya untuk amal, dan beberapa orang mengatakan itu adalah kemunafikan, serta memuat peringatan tentang ejekan, penghinaan, dan penghinaan {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13700}. Ibn Hajar al-Haytami menyebut al-Lam di antara dosa-dosa besar, membedakan antara tiga istilah: sarkasme lebih berat dalam bahaya, lalu al-lamm, lalu al-nabz {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13701}.
 

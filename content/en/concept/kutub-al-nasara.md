@@ -2,15 +2,16 @@
 id: concept/kutub-al-nasara
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/kutub-al-nasara.md}
 ---
 ## Overview
-Ibn al-Nadim in the *Fihrist* records the books and writings of the Christians. {cite:fihrist-ibn-al-nadim p. 57-58}
+Ibn al-Nadim dalam *Al-Mahr* mencatat buku dan tulisan orang Kristen. {cite:fihrist-ibn-al-nadim p. 57-58}
 
-## The books
-He mentions the four Gospels: Matthew, Mark, Luke, and John; the book of the Apostles, known as the Praxis; and the Epistles of Paul, which number twenty-four. He also mentions books of rules, among them the books of the Western and Eastern Synods. {cite:fihrist-ibn-al-nadim p. 57-58}
+## Buku
+Ia menyebutkan empat Injil: Matius, Markus, Lukas, dan Yohanes; Kitab Para Rasul, yang dikenal sebagai Kisah Para Rasul; dan Surat-surat Paulus, yang berjumlah dua puluh empat. Ia juga menyebutkan kitab-kitab kanon, termasuk kitab Konsili Barat dan Timur. {cite:fihrist-ibn-al-nadim p. 57-58}
 
-## Their scholars
-He names among their scholars Abd Yeshu' ibn Bahrir, who was metropolitan of Harran and then of Mosul. He mentions among their translators Fathyun, whom he describes as the most accurate of the translators, Tawma al-Rabawi, and Abu Qurra, the Melkite bishop of Harran. {cite:fihrist-ibn-al-nadim p. 57-58}
+## Para sarjana mereka
+Di antara para cendekiawan mereka adalah Abd Yashua ibn Bahreer, yang merupakan uskup Harran dan kemudian Mosul. Di antara penerjemah mereka, Fathiyoun, yang ia gambarkan sebagai yang paling akurat di antara para penerjemah, disebut sebagai Thomas al-Rabawi dan Abu Qurra, uskup kerajaan Harran di Harran. {cite:fihrist-ibn-al-nadim p. 57-58}
 
-This is Ibn al-Nadim's list as it appears, and some of the names in it need a further source.
+Ini adalah daftar Ibn al-Nadim sesuai keinginanmu, dan beberapa nama di dalamnya memerlukan sumber tambahan.

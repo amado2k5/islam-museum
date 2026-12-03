@@ -2,13 +2,14 @@
 id: concept/muharram-month
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/muharram-month.md}
 ---
-## Name and definition
-Muharram is the first month of the lunar year, named for the prohibition of fighting in it among the Arabs before and after Islam; it is one of the four sacred months named in the verse: of them four are sacred. {cite:athar-baqiya-thaqafa-2008}
+## Nama dan Definisi
+Muharram adalah bulan pertama tahun lunar, dinamai berdasarkan larangan berperang di antara orang Arab sebelum dan sesudah Islam; ini adalah salah satu dari empat bulan suci yang disebutkan dalam ayat: empat di antaranya adalah bulan suci. {cite:athar-baqiya-thaqafa-2008}
 
-## Its excellence
-It is called in the hadith the month of God, and the best fasting after Ramadan is the month of God, Muharram, making it the best month for fasting after Ramadan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3}
+## Keunikan
+Dalam hadis, ini disebut bulan Allah, dan puasa terbaik setelah Ramadan adalah bulan Allah, Muharram, sehingga menjadi bulan terbaik untuk berpuasa setelah Ramadan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3}
 
-## 'Ashura
-'Ashura is the tenth of Muharram. The Prophet fasted it and ordered its fast in distinction from the Jews; when told that the Jews and Christians honour it he said: if I live until next year I shall fast the ninth as well. Fasting it expiates the past year. {cite:fiqh-mawsua-kuwaitiyya-noor-v3}
+## Ashura
+Ashura adalah yang kesepuluh dalam Muharram. Nabi berpuasa dan memerintahkan agar dibedakan dari orang Yahudi; dan ketika dia diberitahu bahwa orang Yahudi dan Kristen menghormati puasa, dia berkata: Jika aku hidup sampai tahun depan, aku juga akan berpuasa pada tahun kesembilan. Berpuasa menebus tahun sebelumnya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3}

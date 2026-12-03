@@ -2,21 +2,15 @@
 id: concept/mughal-painting
 lang: en
 source_lang: ar
-translators: ["Claude Code (OCR-harvest worker I), claude-opus-5-5"]
-status:
-  review: published
-provenance:
-  generated_by: "Claude Code (OCR-harvest worker I)"
-  model: claude-opus-5-5
-  run: ocr-harvest-2026-11-04
-  source: "source/beach-grand-mogul-1978 scan pp. 16–20, 23, 25, 26"
-  translator_of: content/ar/concept/mughal-painting.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/mughal-painting.md}
 ---
-## Summary
-Milo Cleveland Beach writes that a recognisable Mughal style was formed under [[person/jalal-al-din-akbar|Akbar]]: the emperor placed the Iranians Mir Sayyid Ali and Abd al-Samad in charge of the painting studios, yet what emerged was a new style mixing Hindu (Rajput) and Muslim Indian elements with those of Safavid Iran. Akbar's "invention" of portraiture, and the shift from religious and poetic texts to historical scenes and natural history, were the period's great innovations. {cite:beach-grand-mogul-1978 p. 16}
+## Ringkasan
+Milo Cleveland Beach mengatakan bahwa gaya Mongol yang terkenal terbentuk pada era [[person/jalal-al-din-akbar|Terbesar]]: Kaisar Iran menempatkan Mir Seyyed Ali dan Abd al-Samad di depan upacara melukis, namun yang muncul adalah gaya baru yang memadukan unsur India (Rajputian) dan India Islam dengan unsur Safawiyah Iran. Salah satu inovasi Akbar yang Agung adalah potret, yang bergeser dari teks keagamaan dan puisi ke adegan sejarah dan tema sejarah alam. {cite:beach-grand-mogul-1978 p. 16}
 
-## Naturalism, 1600–1660
-From the late sixteenth century into the mid-seventeenth, Mughal painting concentrated on naturalism, and above all on portraiture. Beach compares a Deccani elephant, which the line makes a general type, a Rajput one, which stays a generalised metaphor, and a Mughal one that presents a specific elephant in a relatively naturalistic space — a radical change of outlook within both Indian and Muslim contexts. {cite:beach-grand-mogul-1978 p. 17} {cite:beach-grand-mogul-1978 p. 18} Persian works and European prints served as models, and European prints were the source of the new techniques of shading. {cite:beach-grand-mogul-1978 p. 18} {cite:beach-grand-mogul-1978 p. 20}
+## Alami antara tahun 1600 dan 1660
+Dari akhir abad keenam belas hingga pertengahan abad ketujuh belas, lukisan Mughal terutama berfokus pada naturalisme, terutama potret. Penulis membandingkan gajah Deccan yang dibuat sebagai gaya umum dengan kaligrafi, gajah Rajput tetap menjadi simbol umum, dan gajah Mongol yang menggambarkan gajah tertentu dalam suasana yang relatif alami, mengalami transformasi radikal baik dalam konteks India maupun Islam. {cite:beach-grand-mogul-1978 p. 17} {cite:beach-grand-mogul-1978 p. 18} Para fotografer memodelkan karya Persia dan cetakan Eropa, dan teknik bayangan baru diadopsi dari cetakan Eropa. {cite:beach-grand-mogul-1978 p. 18} {cite:beach-grand-mogul-1978 p. 20}
 
-## Under Jahangir and Shah Jahan
-[[person/jahangir-mughal|Jahangir]] preferred small books with few, fine illustrations and single pictures for his [[practice/mughal-muraqqa-album|albums]], and discouraged the Akbari division of one picture among a designer, a colourist and a portraitist. {cite:beach-grand-mogul-1978 p. 19} {cite:beach-grand-mogul-1978 p. 23} Under [[person/shah-jahan-mughal|Shah Jahan]] the range of subjects narrowed, single portraits dominated, and technical perfection became expressive in its own right in painters such as [[person/hashim-painter|Hashim]], while [[person/payag-painter|Payag]] massed troops into great units — for the author a deeply Indian attitude. {cite:beach-grand-mogul-1978 p. 25} {cite:beach-grand-mogul-1978 p. 26} He suggests that [[person/dara-shikoh|Dara Shikoh]] may have been the patron of the new direction, since so many major works show him. {cite:beach-grand-mogul-1978 p. 26} When [[person/aurangzeb-mughal|Aurangzeb]] withdrew from active patronage in the 1660s, many painters moved to provincial governors and nobles. {cite:beach-grand-mogul-1978 p. 18}
+## Pada masa pemerintahan Jahangir dan Shah Jahan
+Favor [[person/jahangir-mughal|Jahangir]] Buku kecil dengan sedikit gambar indah dan gambar tunggal di [[practice/mughal-muraqqa-album|Album]], dan gambar tunggal menjadi karya satu fotografer, alih-alih membagi karya antara desainer, pewarna, dan fotografer wajah seperti pada era Akbar. {cite:beach-grand-mogul-1978 p. 19} {cite:beach-grand-mogul-1978 p. 23} Pada era [[person/shah-jahan-mughal|Shah Jahan]] Variasi subjek berkurang, gambar individu menjadi dominan, dan penguasaan teknis menjadi tujuan yang jelas bagi fotografer seperti [[person/hashim-painter|Hashim]], dan berkumpul [[person/payag-painter|Piag]] Para prajurit berada dalam jumlah besar, dan penulis memiliki sikap mendalam terhadap India. {cite:beach-grand-mogul-1978 p. 25} {cite:beach-grand-mogul-1978 p. 26} Dia percaya bahwa [[person/dara-shikoh|keluh Dara]] Ia mungkin menjadi pelindung tren baru ini, karena banyak karya besar yang menjadi subjeknya. {cite:beach-grand-mogul-1978 p. 26} Dan saat dia pergi [[person/aurangzeb-mughal|Ornakzeb]] Terkait patronase artistik aktif pada tahun 1860-an, banyak fotografer pindah untuk melayani gubernur dan bangsawan regional. {cite:beach-grand-mogul-1978 p. 18}
