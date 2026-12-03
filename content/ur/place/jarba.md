@@ -2,12 +2,13 @@
 id: place/jarba
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/place/jarba.md}
 ---
-## موجز
-جرباء وہ مقام ہے جس کے لوگ [[place/tabuk|تبوک]] میں نبی کے پاس آئے اور انہوں نے جزیہ دیا، ابن اسحاق کے مطابق۔ {cite:ibn-hisham-saqqa}
+## جائزہ
+الجرعہ وہ جگہ ہے جہاں اس کے لوگ نبی کے پاس آئے تھے [[place/tabuk|تبوک]] ابن اسحاق کے مطابق انہوں نے انہیں ووٹنگ ٹیکس دیا۔ {cite:ibn-hisham-saqqa}
 
-اس مقام کے محددات دستیاب نہیں، کیونکہ اس کی تعیین یقینی نہیں ہے۔
+اس مقام کے لیے کوئی کوآرڈینیٹس نہیں ہیں، کیونکہ اس کی درست جگہ غیر یقینی ہے۔
 
 ## یاقوت کی معجم البلدان میں
-یاقوت کہتا ہے کہ جرباء گویا اجرب کی مؤنث شکل ہے، اور یہ شام کے علاقے بلقاء میں عمان کے اضلاع میں ایک جگہ ہے، حجاز کی طرف سراۃ کے پہاڑوں کے قریب، اور اذرح کا ایک گاؤں ہے۔ {cite:mujam-al-buldan-sader-1995 2 p.118} وہ بتاتا ہے کہ انہی دونوں مقامات کے درمیان عمرو بن العاص اور ابو موسیٰ اشعری کے درمیان حَکَمین کا معاملہ ہوا۔ {cite:mujam-al-buldan-sader-1995 2 p.118} وہ ایک دوسرا جرباء بھی درج کرتا ہے، بنو سعد بن زید مناۃ بن تمیم کا ایک چشمہ جو بصرہ اور یمامہ کے درمیان ہے۔ {cite:mujam-al-buldan-sader-1995 2 p.118}
+یعقوب کہتے ہیں کہ جربہ کو یوں پڑھا جاتا ہے جیسے یہ مؤنث عجرب ہو، اور یہ شام کے بلقا کے عمان علاقے میں ایک جگہ ہے، جو حجاز کی طرف سرات پہاڑوں کے قریب ایک گاؤں ہے جو ادروحہ سے تعلق رکھتا ہے۔ {cite:mujam-al-buldan-sader-1995 2 p.118} وہ مزید کہتے ہیں کہ ان دونوں ججاؤں کے درمیان دو قاضیوں، عمرو ابن العاص اور ابو موسیٰ العشعرری کا معاملہ ہوا۔ {cite:mujam-al-buldan-sader-1995 2 p.118} وہ دوسرے جربہ کا بھی ذکر کرتے ہیں، جو تمیم میں بنی سعد بن زید منات کا کنواں ہے، جو بصرہ اور یمامہ کے درمیان واقع ہے۔ {cite:mujam-al-buldan-sader-1995 2 p.118}

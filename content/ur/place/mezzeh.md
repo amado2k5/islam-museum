@@ -2,12 +2,13 @@
 id: place/mezzeh
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/place/mezzeh.md}
 ---
-## خلاصہ
-یاقوت المزہ کو دمشق کے باغات کے بیچ ایک بڑا اور سرسبز گاؤں بتاتے ہیں، جو شہر سے نصف فرسخ کے فاصلے پر ہے، اور جسے «مزۃ کلب» بھی کہا جاتا تھا۔ {cite:mujam-al-buldan-sader-1995 5 p.122}
+## جائزہ
+یعقوب المزا کو ایک بڑا، زرخیز گاؤں قرار دیتے ہیں جو دمشق کے باغات کے بیچ میں واقع ہے، شہر سے آدھا لیگ دور، جسے مزات کلب بھی کہا جاتا ہے۔ {cite:mujam-al-buldan-sader-1995 5 p.122}
 
-## یاقوت کا بیان
-یاقوت کہتے ہیں کہ ان کا گمان ہے کہ یہ نام عجمی ہے، کیونکہ میم کی زیر کے ساتھ اس کا عربی میں کوئی معنی انہیں معلوم نہ ہو سکا۔ {cite:mujam-al-buldan-sader-1995 5 p.122} وہ لکھتے ہیں کہ یہاں دحیہ کلبی کی قبر بتائی جاتی ہے، جو رسول اللہ کے صحابی تھے، مگر یہ بات کہی جاتی ہے، اس کو یقینی بات کے طور پر پیش نہیں کیا گیا۔ {cite:mujam-al-buldan-sader-1995 5 p.122}
+## روبی انٹرنس
+یاقوت کہتے ہیں کہ انہیں شک ہے کہ یہ نام غیر ملکی ہے، کیونکہ وہ اس کا عربی مطلب نہیں جانتے اور حرف m پر کہانی ہے۔ {cite:mujam-al-buldan-sader-1995 5 p.122} ذکر ہے کہ زہیت الکلبی، جو نبی کے صحابہ میں سے ایک تھے، کی قبر وہاں موجود ہے۔ درج میں کہا گیا ہے کہ یہی کہا گیا، نہ کہ تصدیق شدہ حقیقت کے طور پر۔ {cite:mujam-al-buldan-sader-1995 5 p.122}
 
-یاقوت ابن قیس الرقیات کے دو شعر بھی نقل کرتے ہیں جو انہوں نے مزۃ کلب میں گزاری راتوں کے بارے میں کہے، جن میں شراب کا ذکر ہے۔ {cite:mujam-al-buldan-sader-1995 5 p.122}
+یعقوب ابن قیس الرقیات کی دو لائنیں بھی نقل کرتا ہے جو مزات کلب میں گزاری گئی راتوں کے بارے میں ہیں، جہاں شاعر شراب نوشی کی بات کرتا ہے۔ {cite:mujam-al-buldan-sader-1995 5 p.122}

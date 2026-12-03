@@ -2,12 +2,13 @@
 id: place/hadiqat-al-mawt
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/place/hadiqat-al-mawt.md}
 ---
-## موجز
-حدیقۃ الموت یمامہ کا ایک باغ تھا جسے پہلے اباض کہا جاتا تھا۔ جنگِ یمامہ کے دن 12 ہجری میں مشرکین نے اسی میں پناہ لی، اور وہیں مسیلمہ قتل ہوا۔ اسی کثرتِ اموات کی بنا پر اس دن اسے حدیقۃ الموت کا نام ملا۔ یہ [[place/al-yamama|یمامہ]] کا حصہ ہے۔ {cite:futuh-buldan-maarif-1407 p.121}
+## جائزہ
+باغ موت الیمامہ میں ایک باغ تھا جسے آباد کہا جاتا تھا۔ مشرکین اور دیوتا نے 12 ہجری میں الیمامہ کی جنگ کے دن وہاں پناہ لی، اور مسیلمہ وہیں مارے گئے۔ اس وقت اسے وہاں جانی نقصان کی تعداد کی وجہ سے باغ موت کہا جانے لگا۔ یہ [[place/al-yamama|الیمامہ]]. {cite:futuh-buldan-maarif-1407 p.121}
 
 ## جنگ کے بعد
-بلاذری بیان کرتے ہیں کہ قیس کے مولیٰ اسحاق بن ابی خمیسہ نے مامون کے زمانے میں یہاں ایک جامع مسجد تعمیر کی۔ {cite:futuh-buldan-maarif-1407 p.127}
+البلدھوری میں ذکر ہے کہ قیس کے ایجنٹوں میں سے ایک، اسحاق ابن ابی خمیسہ نے المأمون کے زمانے میں وہاں ایک اجتماعی مسجد تعمیر کی۔ {cite:futuh-buldan-maarif-1407 p.127}
 
-یمامہ کے قلعوں میں قصر الورد بھی ہے، جو ورد بن سمین بن عبید حنفی کی طرف منسوب ہے، اور حصنِ معتق ہے جو اپنی مضبوطی کی وجہ سے اس نام سے مشہور ہوا۔ یہاں کے چشموں میں سے ایک الریہ ہے۔ {cite:futuh-buldan-maarif-1407}
+یمامہ کے قلعوں میں قصر الوردہ نامی قلعے شامل ہیں، جنہیں الورد بن سمین بن عبید الحنفی سے منسوب کیا جاتا ہے، اور معتیق قلعہ، جو اپنی مضبوطی کی وجہ سے اس نام سے منسوب ہے۔ اس کے چشموں میں الریعہ بھی شامل ہے۔ {cite:futuh-buldan-maarif-1407}

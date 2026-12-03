@@ -2,8 +2,8 @@
 id: place/irbid
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/place/irbid.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/place/irbid.md}
 ---
 ## جائزہ
 اربد اردن کا ایک شہر ہے، جسے جرمن آثار قدیمہ انسٹی ٹیوٹ نے ایک آباد جگہ کے طور پر رجسٹر کیا ہے، اور اس کے ناموں میں 'اربیلا' بھی شامل تھا۔ {cite:idai-gazetteer 2281649}
