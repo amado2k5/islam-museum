@@ -2,12 +2,13 @@
 id: person/yunus-ibn-abd-al-ala
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/yunus-ibn-abd-al-ala.md}
 ---
-## خلاصہ
-یونس بن عبدالاعلیٰ صدفی امام شافعی کے شاگردوں اور ان کے مذہب کے راویوں میں سے تھے، اور مصر میں رہتے تھے۔ وہ وہیں 264 ہجری میں فوت ہوئے، اس وقت ان کی عمر بانوے برس تھی۔ {cite:muruj-al-dhahab p.577}
+## جائزہ
+یونس ابن عبدالعلاء الصذافی، جو شافعی کے صحابہ اور مصر میں ان کے اسکول کے ناقدین میں سے ایک تھے۔ وہ وہیں 264 ہجری میں بیانوے سال کی عمر میں وفات پا گئے {cite:muruj-al-dhahab p.577}.
 
-شیرازی نے ذکر کیا ہے کہ ان کی وفات اسی سال ہوئی جس سال مزنی کا انتقال ہوا۔ {cite:tabaqat-fuqaha-abbas-1981}
+الشیرازی کا ذکر ہے کہ وہ اسی سال فوت ہوئے جس سال المزانی فوت ہوئے {cite:tabaqat-fuqaha-abbas-1981}.
 
-## مصر میں طبری کے شیخ
-احمد خالد بابکر ان کا تعارف یونس بن عبد الاعلیٰ بن موسیٰ بن میسرہ صدفی مصری کے طور پر کراتے ہیں، فقیہ اور مقری، شافعی کے رفیق اور ابن وہب اور ابن عیینہ کے شاگرد ⁦(م 264ھ)⁩، اور بتاتے ہیں کہ [[person/al-tabari|طبری]] نے مصر میں ان سے نافع کی قراءت میں ورش کی روایت اور مالکی فقہ لی۔ {cite:qiraat-inda-al-tabari-thesis-umm-al-qura p.31} انہی کے طریق سے طبری ورش کی روایت میں نافع کی قراءت بیان کرتے تھے، وہی روایت جسے [[person/ibn-mujahid|ابن مجاہد]] ان سے اکیلے سننا چاہتے تھے۔ {cite:qiraat-inda-al-tabari-thesis-umm-al-qura p.33}
+## مصر میں تبری استاد
+احمد خالد بابیکر خود کو یونس ابن عبدالعلاء ابن موسیٰ بن میسارہ الصدافی المصری قرار دیتے ہیں، جو فقہ، قرآن قاری، شافعی کے صحابہ اور ابن وهب اور ابن عینہ ⁦(وفات 264 ہجری)⁩ کے شاگرد ہیں، اور کہتے ہیں: [[person/al-tabari|الطبری]] مصر میں، انہوں نے نافع اور مالکی قانون پڑھنے کے لیے ورکشاپس کیں۔ {cite:qiraat-inda-al-tabari-thesis-umm-al-qura p.31} ان کے ذریعے، الطبری نے وارش مخطوطے میں ایک ناوی کی تلاوت منتقل کی، جو کہ رسالہ ہے [[person/ibn-mujahid|ابن مجاہد]] وہ اکیلے اپنی خبر سن کر بہت پرجوش تھا۔ {cite:qiraat-inda-al-tabari-thesis-umm-al-qura p.33}

@@ -2,8 +2,8 @@
 id: concept/abjad-kings-etymology
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/abjad-kings-etymology.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/abjad-kings-etymology.md}
 ---
 ## جائزہ
 المسعودی روایت کرتے ہیں کہ ابجد کے حروف، جن میں انتیس حروف شامل ہیں اور جو حروف کی قیمت ⁦(مجموعے کے مجموعے)⁩ کے حساب پر مبنی ہیں، شعیب کے لوگوں کے بادشاہوں کے نام پر رکھے گئے تھے جو بنی المهد بن جندل بن یساب بن مدیان سے تعلق رکھتے تھے۔ {cite:muruj-al-dhahab p.459}

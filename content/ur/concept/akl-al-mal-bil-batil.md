@@ -2,19 +2,23 @@
 id: concept/akl-al-mal-bil-batil
 lang: ur
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/akl-al-mal-bil-batil.md}
 ---
 ## خلاصہ
-شعراوی «لا تأکلوا أموالکم بینکم بالباطل» کو ہر فرد کے لیے حکم سمجھتے ہیں کہ وہ دوسرے کا مال بغیر حق کے نہ لے، اور باہمی رضامندی کی تجارت کو جائز راستہ قرار دیتے ہیں۔ {cite:tafsir-sharawi-khawatir-scan-vol-2 p. 2142}{cite:tafsir-sharawi-khawatir-scan-vol-2 p. 2143}
+الشعراوی پڑھتا ہے، "ایک دوسرے کی دولت ناانصافی سے نہ کھاؤ،" جو ہر فرد کے لیے حکم ہے کہ دوسروں کا پیسہ ناانصافی سے نہ لے، اور وہ باہمی رضامندی سے تجارت کو جائز راستہ بناتا ہے۔ {cite:tafsir-sharawi-khawatir-scan-vol-2 p. 2142}{cite:tafsir-sharawi-khawatir-scan-vol-2 p. 2143}
 
-## باطل کیا ہے
-وہ سود، چوری، خیانت، رشوت، دھوکہ اور جوا گنواتے ہیں، اور کہتے ہیں کہ زبردستی یا شرم کے دباؤ سے رضامندی کے بغیر لیا گیا مال حلال نہیں۔ {cite:tafsir-sharawi-khawatir-scan-vol-2 p. 2144}{cite:tafsir-sharawi-khawatir-scan-vol-2 p. 2145}{cite:tafsir-sharawi-khawatir-scan-vol-2 p. 2146}
+## کیا غیر معتبر سمجھا جاتا ہے
+الشعاروی نے سوخور، چوری، بدعنوانی، رشوت، دھوکہ دہی اور سہولت کاری کا ذکر کیا ہے، اور کہا ہے کہ بغیر رضامندی کے زبردستی یا حیا سے لینا جائز نہیں ہے۔ {cite:tafsir-sharawi-khawatir-scan-vol-2 p. 2144}{cite:tafsir-sharawi-khawatir-scan-vol-2 p. 2145}{cite:tafsir-sharawi-khawatir-scan-vol-2 p. 2146}
 
-## رشتہ داروں اور دوستوں کے گھر کھانا
-وہ بیان کرتے ہیں کہ مسلمان بھائیوں کے گھر کھانے سے احتیاط کرتے تھے، یہاں تک کہ سورۃ النور کی آیت نے یہ تنگی ختم کی، اور وہ اس کو ناحق مال کھانے سے الگ رکھتے ہیں۔ {cite:tafsir-sharawi-khawatir-scan-vol-2 p. 2144}
+## رشتہ داروں اور دوستوں کے گھروں میں کھانا
+الشعراوی روایت کرتے ہیں کہ مسلمان اپنے بھائیوں کے سامنے کھانا کھانے میں شرمندہ تھے، اس لیے نور کی آیت نازل کی گئی تاکہ شرمندگی دور ہو جائے، اور اس اور ناجائز دولت کے استعمال میں فرق کیا گیا۔ {cite:tafsir-sharawi-khawatir-scan-vol-2 p. 2144}
 
-## معاشرے کا تحفظ
-ان کے نزدیک ہر فرد کے مال کی حفاظت پورے معاشرے کی حرکت کی حفاظت ہے، کیونکہ جو شخص اپنی محنت کے ثمر پر مطمئن ہو وہ زیادہ کام کرتا ہے۔ {cite:tafsir-sharawi-khawatir-scan-vol-2 p. 2142}{cite:tafsir-sharawi-khawatir-scan-vol-2 p. 2143}{cite:tafsir-sharawi-khawatir-scan-vol-2 p. 2145}
+## کمیونٹی کا تحفظ
+الشعراوی کا ماننا ہے کہ فرد کی دولت کو محفوظ رکھنا پورے معاشرے کی نقل و حرکت کو محفوظ رکھتا ہے، کیونکہ جو اپنی محنت کے پھل حاصل کرتا ہے اسے زیادہ کام ملتا ہے، اور دوسروں کی دولت کو استعمال نہ کرنے کا حکم اپنی دولت کی حفاظت کرنا ہے۔ {cite:tafsir-sharawi-khawatir-scan-vol-2 p. 2142}{cite:tafsir-sharawi-khawatir-scan-vol-2 p. 2143}{cite:tafsir-sharawi-khawatir-scan-vol-2 p. 2145}
 
-## یہاں جانچا نہیں گیا
-ان صفحات میں کوئی معاشی یا فقہی مستند رائے پیش نہیں کی گئی (needs_source)۔
+## جو کچھ یہاں دکھایا نہیں گیا
+ان صفحات پر کوئی تصدیق شدہ اقتصادی یا قانونی رائے پیش نہیں کی گئی؛ اس کے لیے مخصوص حوالہ درکار ہے (needs_source).
+
+## اسلامی مواد کے انسائیکلوپیڈیا میں
+کارڈ غیر قانونی طور پر لوگوں کے پیسے کی بدعنوانی کو بغیر جائز جواز کے ضبطی قرار دیتا ہے، اسے ایک بڑا گناہ سمجھتا ہے، اور چوری، رشوت، یتیموں کی دولت کا استعمال، سود خوری، جوا، غصب، دھوکہ دہی، اجارہ داری، اور ترازو میں چھیڑ چھاڑ جیسی مثالیں دیتا ہے۔ {cite:islamenc 114/22490}

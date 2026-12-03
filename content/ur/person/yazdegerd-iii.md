@@ -2,12 +2,13 @@
 id: person/yazdegerd-iii
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/yazdegerd-iii.md}
 ---
-## خلاصہ
-ساسانیوں کا آخری بادشاہ۔ جب فارس پر حالات سخت ہوئے تو رستم اور الفیرزان نے کسریٰ کی اولاد کو تلاش کیا۔ کہا گیا ہے کہ شہریار بن کسریٰ کی نسل سے یزدجرد نام کا ایک لڑکا باقی تھا، جس کی ماں بادوریا کی تھی، تو انھوں نے اس کی ماں کو اسی کی وجہ سے پکڑ لیا۔ {cite:tabari-tarikh-abu-al-fadl j.3 p.477}
+## جائزہ
+ساسانیوں کا آخری بادشاہ۔ جب فارسیوں کے لیے حالات خراب ہوئے، رستم اور الفیرزان نے خسرو کے بیٹوں کی تلاش کی۔ کہا جاتا ہے کہ ایک لڑکا یزدگرد شہریار ابن خسرو کی نسل سے تھا، اور اس کی والدہ بدوریہ سے تھیں، اور وہ اسے اپنے ساتھ لے گئے {cite:tabari-tarikh-abu-al-fadl j.3 p.477}.
 
-## فرار اور قتل
-وہ 30 ہجری میں خراسان کی طرف بھاگ گیا۔ {cite:tabari-tarikh-abu-al-fadl j.4 p.286} طبری کی فہرست میں اس کے قتل کا سال 31 ہجری درج ہے۔ {cite:tabari-tarikh-abu-al-fadl j.4 p.581}
+## ان کا فرار اور موت
+وہ سال 30 ہجری میں خراسان فرار ہو گئے {cite:tabari-tarikh-abu-al-fadl j.4 p.286}. الطبری کے انڈیکس میں ان کی وفات سال 31 ہجری میں درج ہے {cite:tabari-tarikh-abu-al-fadl j.4 p.581}.
 
-بلاذری کے مطابق وہ مدائن سے حلوان، پھر اصفہان، پھر اصطخر، پھر کرمان، پھر سجستان اور پھر خراسان گیا۔ اس کے بعد مرو کے مرزبان ماہویہ نے نیزک طرخان کے ساتھ مل کر اس کے خلاف سازش کی، اور وہ رغاب پر بیت طحان میں قتل ہوا۔ کہا گیا ہے کہ اسے گلا گھونٹ کر مارا گیا اور لاش پانی میں ڈال دی گئی۔ {cite:futuh-buldan-maarif-1407}
+البلدھوری روایت کرتے ہیں کہ وہ دعویداروں سے ہلوان فرار ہو گئے، پھر اصفہان، پھر استخار، کرمان، سیستان اور خراسان چلے گئے۔ پھر المحوی، سید مرو، نے نزاق ترخان کے ساتھ اتحاد کیا اور تہان کے گھر الرغاب میں مارا گیا۔ یہ بھی کہا جاتا ہے کہ انہوں نے کمان کی ڈور کو گلا گھونٹ کر پانی میں پھینک دیا {cite:futuh-buldan-maarif-1407}.

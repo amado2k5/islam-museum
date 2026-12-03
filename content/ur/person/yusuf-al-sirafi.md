@@ -2,8 +2,8 @@
 id: person/yusuf-al-sirafi
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/yusuf-al-sirafi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/yusuf-al-sirafi.md}
 ---
 ## جائزہ
 ابو محمد یوسف ابن ابی سعید السیرافی، گرامر، لسانیات دان اور رپورٹر، ابن الشاہر [[person/al-sirafi|سیرافک]]. ان کی وفات کے بعد انہوں نے اپنے والد کی کونسل کی قیادت سنبھالی اور اپنے عہدے سنبھالے۔ انہوں نے اپنے والد کی کتاب "الععنا" مکمل کی، جس کا وہ مکمل کرنے سے پہلے وفات پا گئے {cite:wafayat-ayan p.72-73}.
