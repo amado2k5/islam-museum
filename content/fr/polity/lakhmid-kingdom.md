@@ -2,26 +2,26 @@
 id: polity/lakhmid-kingdom
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/polity/lakhmid-kingdom.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/polity/lakhmid-kingdom.md}
 ---
 
 ## Résumé
-Le royaume d' [[place/al-hira|al-Hira]], le royaume de la maison de [[group/banu-lakhm|Lakhm]] (les Mundhirides), qui étaient les gouverneurs perses sur les Arabes d'Irak et du désert. Al-Raheeq al-Makhtum le compte, ainsi que les rois du Yémen et la maison de Ghassan, parmi les rois couronnés qui n'étaient en réalité pas indépendants {cite:mubarakpuri-raheeq p.23}.
+Gouvernement [[place/al-hira|Confusion]], Maison du gouvernement [[group/banu-lakhm|Lakham]] (Al-Munadhara) Gouverneur persan sur le peuple arabe d'Irak et du désert : le nectar scellé est considéré comme le roi du Yémen et de la dynastie Ghassan parmi les rois couronnés mais pas encore vraiment indépendants {cite:mubarakpuri-raheeq p.23}.
 
-## Pourquoi les Perses ont fait d'un homme de leur propre peuple le roi sur eux
-[[person/ardashir-i-ibn-babak|Ardashir]] jugea qu'il ne pouvait pas gouverner directement les Arabes ni les empêcher de piller ses frontières, à moins de leur faire un homme à part entière doté d'un soutien tribal (asabiyya), qu'il pourrait utiliser contre les Romains. Cela placerait également les Arabes d'Irak face aux Arabes de Syrie, que les Romains avaient cultivés. Il garda à la cour du roi d'al-Hira une unité de troupes perses {cite:mubarakpuri-raheeq p.26} {cite:muhadarat-tarikh-al-umam-al-islamiyya 1/29-32}.
+## Pourquoi le roi perse avait-il un homme issu d'eux ?
+Saw [[person/ardashir-i-ibn-babak|Ardeshir]] Il ne pouvait pas commander directement les Arabes et les empêcher d'attaquer ses frontières, sauf en ayant parmi eux un homme qui le soutiennait, qu'il pouvait utiliser pour aider les Romains, afin que les Arabes Irakiens combattent les Arabes du Levant, qui avaient été orchestrés par les Romains, et qu'il maintienne un bataillon de soldats persans aux côtés du roi Al-Hirah {cite:mubarakpuri-raheeq p.26} {cite:muhadarat-tarikh-al-umam-al-islamiyya 1/29-32}.
 
-## Les rois
-- [[person/jadhima-al-abrash|Jadhima al-Abrash]] fut gouverneur d'al-Hira et de tous ceux qui vivaient dans le désert irakien et les Jazira de Rabi'a et Mudar à l'époque d'Ardashir. Il mourut vers 268 ap. J.-C. {cite:mubarakpuri-raheeq p.26}.
-- [[person/amr-ibn-adi|Amr ibn Adi ibn Nasr al-Lakhmi]] fut le premier des rois lakhmides, à l'époque de Khosrow Shapur ibn Ardashir, et les rois des Lakhmides le suivirent {cite:mubarakpuri-raheeq p.26}.
-- [[person/al-mundhir-ibn-ma-al-sama|al-Mundhir ibn Ma' al-Sama]]' : Qubadh le destitua pour avoir refusé la doctrine mazdakite et nomma [[person/al-harith-ibn-amr-al-kindi|al-Harith ibn Amr al-Kindi]] à sa place ; puis Anushirvan le rétablit {cite:mubarakpuri-raheeq p.26}.
-- La lignée d'al-Mundhir continua jusqu'à [[person/al-numan-ibn-al-mundhir|al-Nu'man ibn al-Mundhir]], contre qui Khosrow se mit en colère à cause de la calomnie de [[person/zayd-ibn-adi-al-ibadi|Zayd ibn Adi al-Ibadi]], et il l'emprisonna jusqu'à sa mort {cite:mubarakpuri-raheeq p.26}.
-- Après lui vint [[person/iyas-ibn-qabisa|Iyas ibn Qabisa al-Ta'i]]. À son époque vint [[event/battle-of-dhu-qar|la bataille de Dhu Qar]], et le Prophète naquit huit mois après son règne {cite:mubarakpuri-raheeq p.26}.
-- Après Iyas vint un gouverneur perse. Puis, en 632 ap. J.-C., la royauté revint à la maison de Lakhm, et [[person/al-mundhir-al-marur|al-Mundhir, connu sous le nom d'al-Marur]], la prit en tête. Son règne ne dépassa pas huit mois avant que Khalid ibn al-Walid ne vienne le voir avec les armées des musulmans {cite:mubarakpuri-raheeq p.27} {cite:muhadarat-tarikh-al-umam-al-islamiyya 1/29-32}.
+## Rois
+- [[person/jadhima-al-abrash|Kusta Al-Wadah]] Il régna sur Al-Hirah et d'autres déserts en Irak ainsi que sur la région jazira de Rabi'ah et Mudar durant le règne d'Ardashir, et mourut vers 268 apr. J.-C. {cite:mubarakpuri-raheeq p.26}.
+- [[person/amr-ibn-adi|Amr bin Adi bin Nasr Al-Lakhmi]] Les premiers rois de Lakhmit, sous le règne de Khosrow Sapur fils d'Ardashir, puis successifs rois de Lakhmit. {cite:mubarakpuri-raheeq p.26}.
+- [[person/al-mundhir-ibn-ma-al-sama|Al-Mundhir bin Ma' Al-Sama]] Il fut renvoyé par Qabad car il venait de la secte Mazdaki et il partit [[person/al-harith-ibn-amr-al-kindi|Al-Harith bin Amr Al-Kindi]], puis Anushirwan le rendit {cite:mubarakpuri-raheeq p.26}.
+- Après l'arrivée de l'avertissement [[person/al-numan-ibn-al-mundhir|Al-Nu'man ibn al-Mundhir]] Ce qui mit Khosrow en colère à cause de ce murmure [[person/zayd-ibn-adi-al-ibadi|Zaid bin Uday al-Abadi]] Il l'a donc emprisonné jusqu'à sa mort {cite:mubarakpuri-raheeq p.26}.
+- [[person/iyas-ibn-qabisa|Iyas bin Qubaysa Al-]] Après lui, et à ses jours [[event/battle-of-dhu-qar|Dhu Qar]], et le Prophète naquit huit mois après son règne {cite:mubarakpuri-raheeq p.26}.
+- Souverain perse après Iyas, puis en 632 apr. J.-C. le roi revint à la famille Lakhm-fuli [[person/al-mundhir-al-marur|Al-Mundhir, surnommé Al-Ma'roor]] Son règne ne dura pas plus de huit mois jusqu'à ce que Khalid ibn al-Walid vienne le voir avec l'armée musulmane {cite:mubarakpuri-raheeq p.27} {cite:muhadarat-tarikh-al-umam-al-islamiyya 1/29-32}.
 
-## L'allégeance des tribus
-Les tribus proches d'al-Hira étaient soumises au roi des Arabes à al-Hira, mais cette allégeance était nominale plutôt que réelle {cite:mubarakpuri-raheeq p.32}. Certains rois d'al-Hira adoptèrent le christianisme {cite:mubarakpuri-raheeq p.41}.
+## Dépendance tribale
+Les tribus proches d'Al-Hirah étaient sous le roi arabe Al-Hirah, mais cette affiliation était nominale, non réelle. {cite:mubarakpuri-raheeq p.32}. Et certains rois étaient confus quant à l'adoption du christianisme {cite:mubarakpuri-raheeq p.41}.
 
 ## Pour les jeunes visiteurs
-al-Hira était un royaume arabe près de Koufa. Ses rois, de la maison de Lakhm, servaient les rois de Perse et gardaient leurs frontières.
+Al-Hirah était un royaume arabe près de Koufa. Ses rois de Beit Lakhm servaient les rois persans et gardaient leurs frontières.

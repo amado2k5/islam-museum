@@ -2,18 +2,18 @@
 id: polity/midrarid-dynasty
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/polity/midrarid-dynasty.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/polity/midrarid-dynasty.md}
 ---
 
 ## Résumé
-Les Banū Midrār étaient une lignée berbère Miknāsa qui régna sur Sijilmāsa à la fin du deuxième siècle islamique ; Ibn Khaldun fait de Midrār leur fondateur, note qu'il était un Ṣufrī Ibāḍī, et affirme que leur domination sur Sijilmāsa atteignit son apogée à son époque {cite:tarikh-ibn-khaldun-ibar p.1620}.
+Les Banu Madrar, une lignée berbère originaire de Maknata, régnèrent sur Sijilmasa à la fin du IIe siècle AH ; Ibn Khaldun considérait son fondateur comme Madar, et il est mentionné qu'il était un Ibadi originaire de Safar, et durant son règne, leur règne à Sijilmasa prospéra. {cite:tarikh-ibn-khaldun-ibar p.1620}.
 
-## Règne, construction et mariages mixtes
-Ibn Khaldun rapporte que ʿAbd al-Raḥmān b. Rustam, maître de Tāhart, gérait les affaires du jeune Midrār par l'intermédiaire de sa fille Urwā, qui devint la grand-mère de leurs princes — une alliance matrimoniale unissant les deux États Ibāḍī — et qu'al-Muʿtazz b. Muḥammad b. Midrār prit ensuite le pouvoir seul : « c'est lui qui en acheva la construction et l'édification, et qui en aménagea les usines et palais », mourant en 221 {cite:tarikh-ibn-khaldun-ibar p.1620}. Il liste ensuite ses successeurs Abū l-Muntaṣir Muḥammad et Midrār, surnommés Abū l-ʿĀfiya, jusqu'à la crise d'Abū Yazīd et ce qui suivit {cite:tarikh-ibn-khaldun-ibar p.1621}.
+## Roi, urbanisme et mariage
+Ibn Khaldun mentionne qu'Abd al-Rahman ibn Rustam, le souverain de Tahirt, régna sur Madrar en raison de son jeune âge avec sa fille Arwa, sa grand-mère — un lien matrimonial qui unissait deux États ibadis — et qu'al-Mu'tazz ibn Muhammad ibn Madrar devint un tyran après son cousin, « et c'est lui qui acheva sa construction et la fit construire, puis y fit construire des usines et des palais », puis il mourut en l'an deux cent vingt-et-un {cite:tarikh-ibn-khaldun-ibar p.1620}. Il se dressa devant son successeur Abu al-Muntasir Muhammad puis plus tard Mudararān, surnommé Abu al-Afiya, jusqu'à la rébellion d'Abu Yazid et à ce qui suivit {cite:tarikh-ibn-khaldun-ibar p.1621}.
 
 ## Pour les jeunes visiteurs
-Les Banu Midrar étaient une famille qui gouvernait la ville désertique de Sijilmasa au Maroc ; ils s'allièrent avec leurs voisins de Tahart et bâtirent une grande ville.
+Les Madrar Banu étaient une famille qui gouvernait la ville de Sijilmasa dans le Sahara marocain ; ils s'allièrent à leur voisin, le propriétaire de Tahert, et construisirent une grande ville.
 
-## Notes de recherche
-- Texte tiré de l'Ibar récolté d'Ibn Khaldun (Heliopolis 1957) : pp. 1619–1621 (les clans Miknāsa et l'État des Banū Midrār). La maison est nommée « Banū Midrār » dans le texte ; sa parenté avec le Banū Rustam est documentée dans la même section. L'autre source inscrite sur la carte (Muʿjam al-Buldān de Yaʿqūt) n'a pas donné d'entrée pour la dynastie — les volumes Yaqut extraits localement ne parviennent pas à la lettre sīn — si bien que la source reste sur la carte sans que la prose n'en soit tirée.
+## Note aux chercheurs
+- Ce texte provient de Hasad al-'Ibar d'Ibn Khaldun (Halyoblius 1957) : pp. 1619–1621 (le clan Maknata et la nation Banu Madrar). L'attribution de ce verset apparaît dans le texte sous le nom de « Banu Madrar » ; son lien avec Banu Rustum est documenté dans le même chapitre. D'autres sources mentionnées sur la carte (Dictionnaire des pays Yaqut) n'ont pas été tirées de la lignée — les volumes disponibles localement de Yaqut n'atteignent pas la lettre « S » — si bien que les ajouts aux cartes sources restent sans texte.

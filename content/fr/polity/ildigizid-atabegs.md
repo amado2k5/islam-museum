@@ -2,17 +2,17 @@
 id: polity/ildigizid-atabegs
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/polity/ildigizid-atabegs.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/polity/ildigizid-atabegs.md}
 ---
 ## Vue d'ensemble
-L'atabegate ildigizide de l'Adharbayjan, un État dont l'origine remonte à Shams al-Din Ildiguz, un mamelouk originaire des terres des Qipchaq appartenant au sultan seldjoukide Mas'ud en Irak. Son État fut fondé en 531 H et s'étendit dans les montagnes, l'Adharbayjan et l'Iraq Ajam. {cite:tarikh-islam-hasan-ibrahim p.88-89}
+Le don d'Ildigi à Adarbijan, un État originaire de Shams al-Din al-Ildiguz, qui était un Mamelouk originaire du pays de Qabshaq et faisait partie du sultan seldjoukide Mas'ud en Irak. Son État fut fondé en 531 H et s'étendit aux montagnes, à l'Azerbaïdjan et à l'Irak, au-delà du simple statut de terre étrangère. {cite:tarikh-islam-hasan-ibrahim p.88-89}
 
-## Succession
-Muhammad Bahlawan Jahan régna après lui en 568 H, puis Qizil Arslan Uthman en 587 H, puis Abu Bakr. {cite:tarikh-islam-hasan-ibrahim p.88-89}
+## Khalifah
+Muhammad Pahlwan Jahan régna après lui en 568 H, puis Qizil Arslan Osman en 587 H, et enfin Abu Bakr. {cite:tarikh-islam-hasan-ibrahim p.88-89}
 
-## La fin
-Khwarazmshah Ala al-Din Muhammad renversa l'État en 622 H, aux mains de l'Ouzbek Bahlawan, dernier de ses émirs. {cite:tarikh-islam-hasan-ibrahim p.88-89}
+## Fin
+Khwarezm Shah Ala al-Din Muhammad renversa l'État en 622 H par Pahlwan des Ouzbeks, son dernier prince. {cite:tarikh-islam-hasan-ibrahim p.88-89}
 
-## Non couvert ici
-Les dates chrétiennes (1136 ap. J.-C. et 1225 ap. J.-C.) dérivent de l'Hijri. Les détails de la gouvernance et de la construction nécessitent une seconde source.
+## Ce qui n'est pas mentionné ici
+Les dates chrétiennes (1136 et 1225 ap. J.-C.) proviennent du calendrier hijri. Les détails du gouvernement et du développement nécessitent des sources secondaires.

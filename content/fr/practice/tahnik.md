@@ -2,16 +2,16 @@
 id: practice/tahnik
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/practice/tahnik.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/practice/tahnik.md}
 ---
-## La pratique
-Le cheikh Omar Abdelkafy décrit le tahnik comme le fait de mâcher une datte puis de la frotter sur le palais du nouveau-né avec un doigt propre. {cite:assabile-omar-abdelkafy al-hoquq/ep05 00:08:00} {cite:assabile-omar-abdelkafy al-hoquq/ep05 00:08:30}
+## Attributs
+Le cheikh Omar Abdelkafi a décrit le tahnik comme prenant des dattes, les léchant, puis essuyant le palais du bébé avec des doigts propres. {cite:assabile-omar-abdelkafy al-hoquq/ep05 00:08:00} {cite:assabile-omar-abdelkafy al-hoquq/ep05 00:08:30}
 
-## Sa place
-Le cheikh mentionne le tahnik dans le contexte de l'aqiqa et du rasage des cheveux du nouveau-né, et dit que cela se fait le septième jour après la naissance (needs_source: the day is spoken once in the transcript). {cite:assabile-omar-abdelkafy al-hoquq/ep05 00:08:00}
+## Position
+Sheikh mentionne tahneek dans le contexte de l'« aqiqah » et du rasage des cheveux d'un nouveau-né, et dit que cela se produit le septième jour après la naissance. ⁦(needs_source: اليوم يرد مرة واحدة في التسجيل)⁩. {cite:assabile-omar-abdelkafy al-hoquq/ep05 00:08:00}
 
-## D'après les conférences : tahnik au septième jour
-L'orateur explique qu'un nouveau-né reçoit le tahnik le septième jour suivant la naissance : une datte est mâchée puis frottée sur le palais de l'enfant avec un doigt {cite:assabile-omar-abdelkafy al-hoquq/ep05 00:08:00}.
-Il explique pourquoi les médecins disent que les dents ont des alvéoles autour des gencives et que cela aide les dents à pousser rapidement ; il attribue cela à des médecins sans source, donc ce n'est pas adopté ici (needs_source) {cite:assabile-omar-abdelkafy al-hoquq/ep05 00:08:30}.
-Dans le même passage, il mentionne une affirmation concernant la circoncision d'Ibrahim après quatre-vingts ans ; la phrase est brouillée et n'est pas écrite ici (needs_source).
+## Extrait de l'épisode « Le Credo du Cheikh » : Tahneek au septième jour
+Cheikh mentionnait que les nouveau-nés deviennent sages après la naissance le septième jour en prenant des fruits et en essuyant la bouche du bébé avec leurs doigts {cite:assabile-omar-abdelkafy al-hoquq/ep05 00:08:00}.
+Le cheikh explique cela en disant que les dentistes ont des poches autour des gencives, qui aident les dents à pousser rapidement ; cette phrase est citée par le cheikh d'un médecin sans source, elle n'est donc pas adoptée ici (needs_source) {cite:assabile-omar-abdelkafy al-hoquq/ep05 00:08:30}.
+Le cheikh mentionne dans la même déclaration ce qui est attribué à Abraham concernant la circoncision après les années 80, ce qui est une affirmation confuse qui n'est pas écrite ici (needs_source).
