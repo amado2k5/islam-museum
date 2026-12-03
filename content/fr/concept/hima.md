@@ -2,14 +2,24 @@
 id: concept/hima
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/concept/hima.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/hima.md}
 ---
-## Vue d'ensemble
-Une *hima* est une terre que le souverain réserve, de sorte que nul ne peut y faire paître d'autres animaux que ceux à qui elle a été réservée. {cite:ibn-hisham-saqqa 4/234}
+## Résumé
+La fièvre est une terre protégée appartenant au propriétaire des biens, donc seuls ceux qui en sont protégés s'en occupent. {cite:ibn-hisham-saqqa 4/234}
 
-## Dans la Sira d'Ibn Hisham
-Lorsque les habitants de [[place/jurash|Jurash]] se convertirent à l'islam, le Prophète leur réserva une *hima* autour de leur village, délimitée par des signes distinctifs, pour le cheval, le chameau de selle et le bœuf de labour (*muthira*). Quiconque y faisait paître son bétail s'enrichissait illégalement. Voir [[event/surad-campaign-against-jurash|la campagne de Surad contre Jurash]]. {cite:ibn-hisham-saqqa 4/234} Dans la lettre du Prophète à la délégation de [[event/delegation-of-hamdan|Hamdan]], il est précisé qu'ils disposent des pâturages de leur terre, tant dans ses plaines que dans ses hauteurs ; ils peuvent s'y nourrir et y faire paître leur bétail tant qu'ils accomplissent la prière et s'acquittent de l'aumône. {cite:ibn-hisham-saqqa 4/245}
+## Dans la biographie d'Ibn Hisham
+Quand les musulmans [[place/jurash|Détruire]] Le Prophète les protégeait autour de leur village avec un drapeau connu pour ses chevaux, montures et étriers, qui sont des bœufs labourés. Quiconque pâture parmi le peuple a perdu sa richesse ; voir [[event/surad-campaign-against-jurash|La bataille de Sard à Jerash]]. {cite:ibn-hisham-saqqa 4/234} Et dans le livre du Prophète à la délégation [[event/delegation-of-hamdan|Hamedan]] Qu'ils ont des branches de terre et des basses terres, à savoir les parties haute et basse, qui les nourrissent et veillent à leur bien-être tant qu'ils prient et donnent la zakat. {cite:ibn-hisham-saqqa 4/245}
 
-## Ce qui n'est pas enregistré ici
-Les règles relatives à la *hima* en jurisprudence, la *hima* d'al-Naqi' et la parole du Prophète « il n'y a de *hima* qu'en Dieu et Son Messager », seraient ajoutées à partir des livres de hadiths et de jurisprudence.
+## Ce qui n'est pas mentionné ici
+La décision sur la fièvre dans le fijerin, la protection du blé et la déclaration du Prophète « Il n'y a aucune protection autre qu'Allah et Son Messager » sont ajoutées à partir de livres de hadith et de firih.
+
+## Dari buku : Fondements de l'économie islamique
+L'auteur distingue les installations publiques qui bénéficient à tous et les installations publiques destinées aux animaux du jihad et des animaux de charité, et considère la fièvre comme une exception aux installations publiques qui ne sont pas transférées à des propriétés privées ou étatiques {cite:usul-iqtisad-islami-0660 p. 59} {cite:usul-iqtisad-islami-0660 p. 60}.
+
+
+
+## Fièvre généralisée et fièvre spécifique
+La fièvre personnelle est interdite en islam, et à l'époque préislamique, un noble aboyait un chien en hauteur pour le protéger aussi fort que possible et empêcher les gens de brourer là-bas. Le Prophète a dit : « Il n'y a aucune protection sauf Allah et Son Messager. » {cite:usul-iqtisad-islami-0660 p. 223}.
+
+La fièvre par la tromperie ou la violence est interdite, comme empêcher l'excès d'eau de monopoliser les pâturages, ou contrôler des terres autorisées à être protégées {cite:usul-iqtisad-islami-0660 p. 223}. Quant à la fièvre générale, la loi islamique la permet au bénéfice des musulmans, des chevaux du jihad, du bétail pour la charité et de la jizya {cite:usul-iqtisad-islami-0660 p. 223} {cite:usul-iqtisad-islami-0660 p. 224}.

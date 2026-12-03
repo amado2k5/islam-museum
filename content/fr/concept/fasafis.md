@@ -2,24 +2,24 @@
 id: concept/fasafis
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/concept/fasafis.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/fasafis.md}
 ---
 
 ## Nature
-Un animal ressemblant à la tique, connu en Syrie, se trouve dans les lits et semble être ce que nous appelons chez nous al-anhal. La note de bas de page de l'éditeur indique que fasafis est la punaise de lit {cite:canon-ibn-sina-print-v1 p.635}.
+Des animaux comme les puces, connus en Syrie, font partie de la famille et semblent être connus parmi nous comme un troupeau. La marge de l'éditeur indique que Vasavis est une punaise de lit {cite:canon-ibn-sina-print-v1 p.635}
 
-## Organes de la poitrine
-On dit que bu avec du vinaigre ou du vin, il fait sortir la sangsue de la gorge {cite:canon-ibn-sina-print-v1 p.635}
+## Organes du thorax
+On dit que lorsque vous la buvez avec du vinaigre ou du vin, des sangsues sortent de la gorge. {cite:canon-ibn-sina-print-v1 p.635}
 
 ## Organes excréteurs
-On dit que la poudre et la mise dans l'orifice de l'urètre guérissent les difficultés à uriner {cite:canon-ibn-sina-print-v1 p.635}
+On dit que ce médicament est placé dans l'ouverture urétrale pour soulager la difficulté à uriner {cite:canon-ibn-sina-print-v1 p.635}
 
-## Utérus, menstruations, fœtus et désir (liste de livres étiquetés, réservée à la décision du fondateur)
-Le livre énumère les bienfaits de son odeur sur l'asphyxie de l'utérus et la revit {cite:canon-ibn-sina-print-v1 p.635}
+## Utérus, menstruation, fœtus et désir (étiqueté liste de livres, conservée pour la décision du fondateur)
+Le livre mentionne que son arôme est bénéfique contre l'étouffement et la réinfection utérine {cite:canon-ibn-sina-print-v1 p.635}
 
 ## Fièvres
-On dit que mettre une fève et l'avaler avant que la fièvre quarte ne s'installe en apporte des bienfaits {cite:canon-ibn-sina-print-v1 p.635}
+On raconte qu'il prit la pilule et l'avala avant que la fièvre de Guartan ne frappe. {cite:canon-ibn-sina-print-v1 p.635}
 
-## Poisons et morsures
-On dit que, avalé sans le haricot, il soulage les piqûres de vermine {cite:canon-ibn-sina-print-v1 p.635}
+## toxine
+On dit qu'une fois avalée sans noix, elle bénéficie des piqûres de nuisibles {cite:canon-ibn-sina-print-v1 p.635}

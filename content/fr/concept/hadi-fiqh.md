@@ -2,17 +2,17 @@
 id: concept/hadi-fiqh
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/concept/hadi-fiqh.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/hadi-fiqh.md}
 ---
 ## Résumé
-Au sens technique, le terme « hadi » est un terme malikite désignant un liquide blanchâtre qui s'écoule d'une femme enceinte à l'approche de l'accouchement. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16764} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16765}
+Techniquement, sédatif est un terme possessif désignant le liquide blanc provenant des femmes enceintes approchant de l'accouchement. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16764} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16765}
 
-## Notions distinctes
-Le terme « hadi » se distingue du « madhi », du « wadi », du sperme, des menstruations et des saignements post-partum par son origine utérine ; les menstruations nécessitent un bain, contrairement au « hadi ». {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16765} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16766}
+## Concept distinctif
+Hadi diffère par la matière, le vagin, le sperme, le cycle menstruel et les saignements post-partum dans son arrivée depuis l'utérus ; les règles nécessitent un bain, alors que Hadi n'en a pas besoin. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16765} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16766}
 
-## Que cela interrompe les ablutions
-Les Malikites ont deux avis : celui qui est accepté affirme que cela annule les ablutions ; l’autre affirme que cela n’a aucune importance et ne nécessite pas d’ablutions, car ce n’est pas une pratique habituelle. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16766} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16767}
+## Qu'est-ce que c'est pour casser la joue
+Les Malekis ont un point de vue : certains disent que cela viole le rituel ; d'autres disent que ce n'est rien et que l'ablucination n'est pas nécessaire car elle n'est pas coutume. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16766} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16767}
 
-## Impureté
-Les Malikites le considèrent impur ; les Hanafites, les Shafi'ites et les Hanbalites s'accordent sur l'impureté de ce qui provient d'une femme enceinte avant l'accouchement. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16767} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16768}
+## Dirt
+Maliki la considérait comme impure ; tandis que les érudits hanafi, shhafi'i et hanbali s'accordaient sur la pureté de ce qui provient d'une femme enceinte avant l'accouchement. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16767} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16768}

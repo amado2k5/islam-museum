@@ -2,38 +2,44 @@
 id: concept/hamil
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/concept/hamil.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/hamil.md}
 ---
 
-## Vue d'ensemble
+## Résumé
 
-Une femme enceinte (hamil) est une femme qui porte un enfant. Les règles régissent son sang, le jeûne, le mariage, le divorce, le délai d'attente, la pension alimentaire, les sanctions et les préjudices causés au fœtus. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6729}
+Une femme enceinte est une femme enceinte, et ses décisions incluent le sang, le jeûne, le mariage, le divorce, la période d'attente, la pension alimentaire, le hudud et les attaques contre le fœtus. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6729}
 
 ## Sang et jeûne
 
-Normalement, il n'y a pas d'écoulement de sang pendant la grossesse. Selon les écoles hanafite et hanbalite, la présence de sang pendant la grossesse est considérée comme un saignement irrégulier ; le cas du sang entre deux accouchements est controversé. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6730}
+En général, aucun sang ne sort d'une femme enceinte, et le sang que l'on voit pendant la grossesse est considéré comme une istihadah selon les hanafites et les hanbali, et concernant le sang entre les naissances, il y a deux opinions. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6730}
 
-Une femme enceinte peut rompre son jeûne si elle craint pour sa propre sécurité ou celle de son enfant, et doit rattraper les jours perdus ; la question de savoir si une rançon (fidya) est due est controversée. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6730}
+Une femme enceinte peut rompre le jeûne si elle craint pour elle-même ou pour son enfant, et elle doit rattraper le jeûne. Il existe des opinions divergentes concernant l'obligation du fidya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6730}
 
 ## Mariage et divorce
 
-Les écoles chaféite et hanafite autorisent le mariage d'une femme enceinte née d'une union illégitime ; les hanbalites exigent le repentir, et les malikites interdisent le mariage avant la naissance. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6731} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6732}
+Les mariages de femmes enceintes considérés comme adultère selon les Shafi'i et les Hanafi exigent la repentance, et Maliki interdisait son mariage avant l'accouchement. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6731} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6732}
 
-Le divorce d'une femme enceinte est valide, révocable ou définitif. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6732}
+Le divorce d'une femme enceinte est valide et ne peut être annulé, et si elle est enceinte, le divorce prend effet immédiatement selon la majorité. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6732}
 
-## Délai d'attente et entretien
+## Temps d'attente et maintenance
 
-La période d'attente d'une femme enceinte prend fin avec l'accouchement, de l'avis de la plupart des juristes. Une femme divorcée enceinte bénéficie d'une pension alimentaire jusqu'à son accouchement. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6732} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6733}
+Selon la majorité des experts juridiques, la période d'attente pour les femmes enceintes est obligatoire, et le maintien des femmes enceintes divorcées est obligatoire jusqu'à leur accouchement. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6732} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6733}
 
-## Pénalités et blessures
+Les avis divergent concernant les soins aux femmes enceintes non conformes et aux femmes enceintes dont le mari est décédé. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6733} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6734}
 
-Les peines ne sont appliquées à une femme enceinte qu'après son accouchement. Un coup qui provoque la mort du fœtus à la naissance entraîne une amende équivalente à la valeur d'un esclave, homme ou femme. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6736} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6737}
+## Frontières et agressivité
 
-## Mort et enterrement
+La punition pour les femmes enceintes n'est pas appliquée avant l'accouchement, et la lapidation est reportée jusqu'au sevrage de l'enfant, selon la majorité des experts juridiques. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6736}
 
-Si une femme enceinte décède avec un fœtus vivant, son corps peut être ouvert pour sauver l'enfant, selon les écoles hanafite et chaféite. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6738}
+Attaquer des femmes enceintes est un crime, et un fœtus décédé est considéré comme la cause du décès selon les experts juridiques. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6737}
 
-## Animaux
+## Morts et fœtus
 
-La plupart des juristes considèrent qu'un fœtus est abattu de la même manière que sa mère. Un animal gestant n'est pas soumis à la zakat, et un fœtus ne peut être inclus dans une vente en tant qu'article séparé. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6740}
+Si une femme enceinte meurt et a un fœtus vivant dans son ventre, son estomac se fendra selon les hanafites et les shafi'is, si sa vie est pleine d'espoir et que ses funérailles sont reportées. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6738} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6739}
+
+## Grossesse animale
+
+Selon la majorité des experts juridiques, les fœtus chez les animaux sont considérés comme valides selon le zakat de la mère, et les femmes enceintes ne sont pas considérées comme zakat sur l'animal, ni des exceptions pour les fœtus en vente. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6740}
+
+Note : Décisions détaillées en termes (période d'attente, mariage, divorce, hudud, crimes graves, avortement). {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6729}

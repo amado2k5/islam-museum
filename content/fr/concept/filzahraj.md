@@ -2,21 +2,21 @@
 id: concept/filzahraj
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/concept/filzahraj.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/filzahraj.md}
 ---
 
 ## Nature
-On dit que c'est l'arbre du huḍuḍ, avec un fruit ressemblant au poivre ; le huḍuḍ est fait à partir de celui-ci, et une autre sorte est faite à partir de l'épine-vinette et de l'arabe, et le pouvoir du filzahraj est proche de celui du huḍuḍ fait à partir de celui-ci, et légèrement plus faible {cite:canon-ibn-sina-print-v1 p.629}
+On dit qu'il s'agit de l'arbre Haddh, avec des fruits ressemblant au poivre ; Le Haddh est fabriqué à partir de cet arbre, et d'autres types sont fabriqués à partir de Barbarie et d'Arabe. La force du Haddh s'approche de celle du Hadhud qui en est fait, et est légèrement plus faible {cite:canon-ibn-sina-print-v1 p.629}
 
-## Produits de beauté
-Appliqué seul ou avec de l'huile, il renforce les cheveux {cite:canon-ibn-sina-print-v1 p.630}
+## Ornements
+Appliqué seul ou avec du sébum, les cheveux deviennent plus forts {cite:canon-ibn-sina-print-v1 p.630}
 
-## La digestion et les organes de la nutrition
-Ses branches sont cuites dans du vinaigre et bues pour la rate, et sont très bénéfiques, et de même pour la jaunisse {cite:canon-ibn-sina-print-v1 p.630}
+## Organes d'alimentation
+Les branches sont cuites avec du vinaigre et bues pour la rate, ce qui est très bénéfique, ainsi que contre la jaunisse {cite:canon-ibn-sina-print-v1 p.630}
 
 ## Organes excréteurs
-Son fruit, bu en petite quantité, délie beaucoup d'humeur flegmatique {cite:canon-ibn-sina-print-v1 p.630}
+Ses fruits, s'ils sont consommés en petites quantités, apaisent la plupart de ce sens de l'humour. {cite:canon-ibn-sina-print-v1 p.630}
 
-## Utérus, menstruations, fœtus et désir (liste de livres étiquetés, réservée à la décision du fondateur)
-Le livre indique qu'une décoction de ses feuilles et de ses branches provoque les menstruations {cite:canon-ibn-sina-print-v1 p.630}
+## Utérus, menstruation, fœtus et désir (étiqueté liste de livres, conservée pour la décision du fondateur)
+Le livre mentionne que faire bouillir les feuilles et les branches provoque les menstruations {cite:canon-ibn-sina-print-v1 p.630}

@@ -2,18 +2,18 @@
 id: concept/dimagh
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/concept/dimagh.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/dimagh.md}
 ---
 
 ## Sélection et tempérament
-Les meilleurs sont les cerveaux d'oiseaux, en particulier ceux des oiseaux de montagne ; parmi les quadrupèdes, le cerveau du chameau puis celui du veau {cite:canon-ibn-sina-print-v1 p.436}. Tempérament : froid et humide {cite:canon-ibn-sina-print-v1 p.437}.
+Les meilleurs sont les cerveaux des oiseaux, en particulier des oiseaux de montagne ; parmi les animaux à quatre pattes, le cerveau des chameaux est le cerveau des veaux {cite:canon-ibn-sina-print-v1 p.436}. Tempérament : frais et humide {cite:canon-ibn-sina-print-v1 p.437}.
 
-## Actes
-Il génère du flegme et des humeurs épaisses {cite:canon-ibn-sina-print-v1 p.437}.
+## Verbes et propriétés
+Produit un mucus épais et de la confusion {cite:canon-ibn-sina-print-v1 p.437}.
 
-## Utilisations par organe
-Tête : le cerveau de poulet aide à stopper un saignement nasal dû à une membrane ; un cerveau de chameau, séché et donné avec du vinaigre de vin, aide à soulager l'épilepsie {cite:canon-ibn-sina-print-v1 p.437}.
-Aliment : il est difficile à digérer, provoque des nausées, coupe l'appétit, doit être consommé avec des épices et reste dans l'estomac {cite:canon-ibn-sina-print-v1 p.437}.
-Organes excréteurs : il adoucit le ventre ; le cerveau de canard fait partie des remèdes contre les gonflements de l'anus {cite:canon-ibn-sina-print-v1 p.437}.
-Poisons : le cerveau est efficace contre les poisons ingérés et contre les morsures d’animaux lorsqu’il est mangé {cite:canon-ibn-sina-print-v1 p.437}.
+## Utilisations par l'orgue
+Tête : cerveau de poulet aide à traiter les saignements de nez sur les membranes ; Cerveau de chameau, séché et donné au vinaigre de vin, aide à traiter l'épilepsie {cite:canon-ibn-sina-print-v1 p.437}.
+Nourriture : contient une digestion abondante, provoque des nausées, réduit l'appétit, doit être consommée avec des épices et adhère à l'estomac {cite:canon-ibn-sina-print-v1 p.437}.
+Sortie d'organes : ramollissement abdominal ; le cerveau de canard est l'un des traitements pour le gonflement anal {cite:canon-ibn-sina-print-v1 p.437}.
+Toxines : Le cerveau est utile pour les toxines lorsqu'il est ivre et pour les morsures d'animaux lorsqu'elles sont consommées {cite:canon-ibn-sina-print-v1 p.437}.

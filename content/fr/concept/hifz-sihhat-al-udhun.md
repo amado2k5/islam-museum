@@ -2,10 +2,10 @@
 id: concept/hifz-sihhat-al-udhun
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/concept/hifz-sihhat-al-udhun.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/hifz-sihhat-al-udhun.md}
 ---
-## Les soins le devaient
-L'oreille doit être soignée : protégée de la chaleur, du froid, du vent et des éléments étrangers extrêmes, de peur que l'eau ou les animaux n'y pénètrent ; sa saleté doit être nettoyée ; puis l'huile connue doit être versée une fois par semaine — elle est merveilleuse ; et il faut surveiller de près que des gonflements, des pustules et des ulcères ne s'y développent, car ils corrompent l'oreille (les noms des gouttes ne sont pas indiqués) {cite:canon-ibn-sina-print-v2 p.217}
-## Ce qui lui nuit
-En cas de crainte de pustules, on utilise les gouttes connues une fois par semaine — une précaution contre la progression du catarrhe. Ce qui nuit à l'oreille et à tous les sens, c'est l'indigestion et la satiété, surtout le fait de dormir après avoir trop mangé. {cite:canon-ibn-sina-print-v2 p.217} {cite:canon-ibn-sina-print-v2 p.218}
+## Les soins en valent la peine
+Les oreilles doivent être soignées : protégées de la chaleur, du froid, du vent et des objets très étranges afin que l'eau ou les animaux n'entrent pas ; nettoyer leur saleté ; puis verser l'huile familière une fois par semaine — c'est très bon ; et faire attention à ne pas agrandir les gonflements, cloques ou ulcères causés par l'endommagement de l'oreille (le nom des gouttes n'est pas porté {cite:canon-ibn-sina-print-v2 p.217}
+## Qu'est-ce qui lui fait du mal ?
+S'il y a des inquiétudes concernant l'acné, des gouttes connues sont utilisées une fois par semaine — comme mesure préventive pour empêcher le capsis de pénétrer à l'intérieur. Ce qui endommage les oreilles et tous les sens, ce sont les troubles digestifs et l'incomplétude, et surtout, le sommeil lorsqu'il est pleinement développé {cite:canon-ibn-sina-print-v2 p.217} {cite:canon-ibn-sina-print-v2 p.218}

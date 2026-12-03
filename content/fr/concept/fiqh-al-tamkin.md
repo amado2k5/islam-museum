@@ -2,41 +2,41 @@
 id: concept/fiqh-al-tamkin
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/concept/fiqh-al-tamkin.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/fiqh-al-tamkin.md}
 ---
 ## Résumé
-Le cheikh Omar Abdelkafy soutient que l'émancipation d'une nation est soumise à des conditions, des causes, des obstacles et des résultats, et que lorsque la nation a abandonné ses causes, celles-ci ont été remplacées après avoir été émancipée. Il appelle « le fiqh de l'émancipation » ce dont la nation a besoin pour se reconstruire. {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep11 00:04:30} {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep11 00:05:00}
+Cheikh Omar Abdul Kafi croyait que l'autonomisation de la nation comporte des conditions, des causes, de la résistance et des conséquences, et que lorsqu'une nation abandonne sa raison d'être, elle est remplacée une fois qu'elle devient possible. Il appelle ce dont la nation a besoin pour la retrouver de « jurisprudence de l'autonomisation ». {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep11 00:04:30} {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep11 00:05:00}
 
-## La première question
-Le cheikh demande comment la nation pourrait être affaiblie et remplacée, alors que Dieu a promis la force à ceux qui croient et font de bonnes œuvres. {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep11 00:04:00}
+## Première question
+Le cheikh a demandé : Comment cette nation pourrait-elle être faible et remplacée alors qu'Allah a promis à ceux qui croient et font le bien de donner du pouvoir à ceux qui croient et font le bien ? {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep11 00:04:00}
 
-## Conditions et causes de l'autonomisation
-Le cheikh soutient que l’émancipation « a des conditions, des causes, des obstacles et des résultats ». Il affirme que lorsque la nation a abandonné ses causes, elle a commencé à subir l’humiliation. {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep11 00:04:30}
-Il soutient que la nation a perdu le fiqh de l'émancipation lorsqu'elle a réduit le fiqh au culte et aux transactions commerciales, et que c'est ce fiqh qui ramène la nation à sa place. {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep11 00:05:00}
-Il compte parmi les causes de la perte d'autonomie la tolérance des abus au sein de la communauté et donne l'image des passagers d'un bateau. {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep11 00:25:30}
+## Conditions et raisons de l'autonomisation
+Cheikh croit que l'autonomisation « a des conditions, des raisons, de la résistance et des résultats ». Il estime que lorsque les nations abandonnent leurs objectifs, l'État commence à se plaindre de l'humiliation. {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep11 00:04:30}
+Il estimait que la nation avait perdu sa jurisprudence d'autonomisation lorsqu'elle réduisait la jurisprudence à des actes de culte et de traitement, et que c'était cette jurisprudence qui avait ramené la nation à sa place légitime. {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep11 00:05:00}
+L'une des raisons de la perte d'autonomisation est le silence sur le mal au sein de la communauté, assimilé aux passagers des navires. {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep11 00:25:30}
 
-## S'attaquer aux causes
-Le cheikh cite Dhu al-Qarnayn comme l'un de ceux qui ont reçu les moyens et les ont utilisés, jusqu'à ériger une barrière entre un peuple qui se plaignait de la corruption dans le pays et ceux qui le corrompaient. {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep11 00:18:30}
-Il décrit Dhu al-Qarnayn comme un homme doté de connaissances, de maîtrise des langues et d'un vaste savoir, ce qui lui permit de voyager à l'est et à l'ouest de la terre, et il considère que cela était un don de Dieu. {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep11 00:19:30}
-Il soutient que le croyant doit prendre les moyens et ne doit pas se contenter de dire « Ô Seigneur ». {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep12 00:25:00}
+## Prendre des excuses
+Le cheikh Dhul-Qarnayn cite l'exemple de quelqu'un à qui on donne des moyens et qui les utilise, allant même jusqu'à ériger une barrière entre ceux qui doutent de la corruption sur terre et ceux qui la détruisent. {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep11 00:18:30}
+Dhul-Qarnayn le décrit comme possédant connaissance, langue et jurisprudence étendue, voyageant vers l'est et l'ouest de la terre, et c'est la grâce de Dieu. {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep11 00:19:30}
+Cheikh croit que les croyants doivent prendre les mesures nécessaires, et non simplement dire : Ô Seigneur. {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep12 00:25:00}
 
-## Le principe selon lequel aucun moyen n'est laissé de côté
-Le cheikh énonce un troisième principe : aucun moyen ne doit être négligé. Il affirme que les savants s’accordent à dire que si des non-musulmans excellent dans un domaine du savoir et que des musulmans n’y excellent pas, tous les musulmans sont en faute (needs_source: the scholarly consensus he attributes is not sourced in the recording). {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep11 00:34:30}
-Il soutient que la nation doit exceller dans tous les domaines et ne pas laisser les arts et les sciences aux autres. {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep11 00:35:00}
+## Le principe de laisser la cause derrière
+Le cheikh a mentionné le troisième principe : ne pas abandonner un objectif sans épuisement. Il a dit que les érudits s'accordent à dire que si les non-musulmans excellent dans un domaine particulier et que les musulmans n'excellent pas dans ce domaine, alors tous les musulmans sont considérés comme pécheurs ⁦(needs_source: الإجماع المنسوب إلى العلماء لم يُسنَد في التسجيل)⁩. {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep11 00:34:30}
+Le cheikh croyait que la nation devait exceller dans tous les domaines et ne pas transmettre le savoir et l'art aux autres. {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep11 00:35:00}
 
-## Identité et tawhid
-Le cheikh soutient que le fiqh de l'émancipation consiste à éveiller la nation à son identité et à sa réalité, et que la grandeur de la nation réside dans l'unicité de Dieu. {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep11 00:09:00}
-Il affirme que ce fiqh est la redécouverte du passé de la nation et cite l'époque d'Umar ibn Abd al-Aziz, où les collecteurs de la zakat ne trouvaient aucun pauvre pour la recevoir. {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep11 00:09:30}
-Il affirme que l'Afrique recèle des richesses minérales incommensurables (needs_source: the estimate is not sourced in the recording), et qu'à cette époque, les collecteurs de zakat n'y ont trouvé personne dans le besoin. {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep11 00:10:00}
+## Identité et unité
+Cheikh croit que la jurisprudence sur l'autonomisation éveille la nation à son identité et à sa vérité, et que l'élévation de la nation s'accomplit par l'unité de Dieu. {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep11 00:09:00}
+Il est mentionné que la jurisprudence sur l'autonomisation est la restauration du passé de la nation, et il mentionne l'époque d'Umar ibn Abd al-Aziz où il ne pouvait pas trouver de pauvres collecteurs de zakat pour la recevoir. {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep11 00:09:30}
+Il a déclaré que l'Afrique possède d'innombrables ressources minérales ⁦(needs_source: لم يُسنَد التقدير في التسجيل)⁩, et la zakat n'y était pas trouvée pour être acceptée par quiconque à cette époque. {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep11 00:10:00}
 
-## La ville qui était sécurisée
-Le cheikh raconte la parabole d'une ville qui était sûre et paisible, ses provisions lui parvenant en abondance, mais qui s'est ensuite montrée ingrate envers les bienfaits de Dieu et a été affligée par la faim et la peur. {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep12 00:17:30}
-Il soutient qu'une bénédiction change lorsqu'une nation ne la traite pas bien, et que les pages de l'histoire se ressemblent. {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep12 00:18:00}
+## L'histoire de Safe Village
+Cheikh cita l'exemple d'un village sûr et sécurisé, doté de provisions abondantes, mais ingrat envers les bénédictions de Dieu, ce qui le rendait affamé et effrayé. {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep12 00:17:30}
+Il croyait que la grâce changeait si la nation ne rétablissait pas l'harmonie avec ses voisins, et que les pages de l'histoire restaient les mêmes. {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep12 00:18:00}
 
-## Une question ouverte
-Le programme s'interroge sur le point de savoir si les érudits et les prédicateurs ont manqué à leur devoir de transmettre le fiqh de l'émancipation ; le cheikh considère la question comme ouverte. {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep11 00:29:00}
+## Question ouverte
+Ce programme soulève la question suivante : les chercheurs et les prédicateurs oment-ils expliquer la jurisprudence sur l'autonomisation ? Le cheikh traite cela par des questions ouvertes. {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep11 00:29:00}
 
-## Une société propre
-Le cheikh estime que l'une des causes de l'émancipation est une société saine où hommes et femmes, jeunes et vieux, participent tous. {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep11 00:53:30}
-L'avis du cheikh Omar Abdelkafy : le pouvoir vient du don à Dieu, car Dieu honore le croyant généreux. {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep11 01:23:00}
+## Société Propre
+Le cheikh estime qu'une des raisons de l'autonomisation est une société propre à laquelle hommes et femmes, jeunes et vieux, participent. {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep11 00:53:30}
+Il croit que l'autonomisation vient du shopping selon la voie d'Allah, car Allah honore les croyants qui font de la charité. {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep11 01:23:00}

@@ -2,26 +2,26 @@
 id: concept/fana-al-dunya
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/concept/fana-al-dunya.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/fana-al-dunya.md}
 ---
 ## Résumé
-La fugacité du monde dans l'enseignement du cheikh Omar Abdelkafy : ce monde est une visite temporaire après laquelle les êtres humains retournent à leur véritable demeure ; il est inconstant et éphémère. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep06 00:24:00} Il donne l'exemple d'un palais qui disparaît et de tyrans réduits à l'état de simples traces. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep05 00:17:00} {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep05 00:18:30}
+La perte du monde selon les mots du cheikh Omar Abdul Kafi : Le monde est une visite temporaire, après laquelle les gens retournent à leur place, et ce monde est une visite instable et indurable. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep06 00:24:00} Le cheikh donna des exemples de palais temporaires et de tyrans devenus des reliques. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep05 00:17:00} {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep05 00:18:30}
 
-## Le palais imparfait
-Le cheikh raconte l'histoire d'un roi qui fit construire un palais et l'admira, jusqu'à ce qu'un homme lui signale deux défauts : sa ruine au fil du temps et la mort de son propriétaire. Il évoque ensuite des tyrans qui ne furent plus que des traces (needs_source: the parable is not named in the recording). {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep05 00:17:00}
+## Comme un palais en ruines
+Le cheikh donna l'exemple d'un roi qui bâtit un palais et fut impressionné, alors un homme souligna deux lacunes : sa destruction après un certain temps et la mort de son propriétaire. Il mentionna ensuite les tyrans qui étaient devenus des monuments ⁦(needs_source: المثل غير مسمّى في التسجيل)⁩. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep05 00:17:00}
 
-## Le point de vue de l'orateur : la chute des tyrans et la mise en garde concernant l'eau
-Le cheikh fait référence aux pharaons devenus des vestiges dans les musées, et il s'attend à ce que le conflit à venir porte sur l'eau et met en garde contre sa pollution (needs_source: the forecast of a conflict over water is the speaker's own and has not been verified). {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep05 00:18:30}
+## L'opinion du cheikh : la chute des tyrans et un signe de guerre de l'eau
+Le cheikh désigna les pharaons qui étaient devenus des artefacts dans le musée, espérant que le prochain conflit éclaserait à cause de l'eau, et avertit de ne pas la polluer ⁦(needs_source: التوقع بصراع على الماء قول الشيخ ولم يُتحقق منه)⁩. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep05 00:18:30}
 
-## Le monde est une heure, et le contentement
-Le cheikh cite des hadiths transmis qui appellent à faire du monde un moyen d’obéissance et de contentement, et il décrit le monde comme inconstant et éphémère (needs_source: the sayings are not attributed in the recording). {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep05 00:19:00}
+## Le monde est une heure et une satisfaction
+Cheikh cite un proverbe qui appelle le monde à être obéissant et satisfait, décrivant le monde comme quelque chose de facilement changeant et instable ⁦(needs_source: الأقوال غير منسوبة في التسجيل)⁩. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep05 00:19:00}
 
-## L'avis de l'orateur : le monde est une visite temporaire
-Le cheikh soutient que les gens sur cette terre ne font qu'un passage temporaire, après quoi ils retournent au véritable lieu pour lequel ils se sont mis en route. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep06 00:24:00}
+## L'opinion du cheikh : Le monde n'est qu'une visite temporaire
+Le cheikh considère les habitants de ce monde comme des visites temporaires, après quoi ils retournent à leurs véritables destinations. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep06 00:24:00}
 
-## Le point de vue de l'orateur : la place d'une personne dans le monde
-Le cheikh soutient que ce qui importe à une personne n'est pas l'âge du monde en millions d'années, mais la période qu'elle y vit, et qu'elle doit donc tenir compte de sa propre durée de vie. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep12 00:29:00}
+## L'opinion du cheikh : l'âge d'une personne dans ce monde
+Sheikh croyait que ce qui importe pour une personne n'est pas la durée de vie du monde sur des millions d'années, mais la période de sa vie en son sein, qui est responsable de sa durée de vie. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep12 00:29:00}
 
-## Noé s'est renseigné sur le monde
-Le cheikh raconte que Noé fut interrogé sur le monde et répondit qu'il le trouvait semblable à une maison à deux portes : il entrait par l'une et sortait par l'autre, et qu'une personne y est comme un cavalier qui se repose sous un arbre puis repart (needs_source: the saying is not sourced in the recording). {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep12 00:29:30}
+## La question de Noah sur le monde
+Le cheikh raconta qu'on avait interrogé Noé sur le monde et qu'il l'avait trouvé comme une demeure avec deux portes, entrant par l'une et sortant par l'autre, et l'homme à l'intérieur ressemblait à un cavalier se réfugiant dans un arbre puis partant ⁦(needs_source: القول غير مسنَد في التسجيل)⁩. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep12 00:29:30}

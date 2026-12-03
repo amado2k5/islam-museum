@@ -2,14 +2,14 @@
 id: concept/east-and-west-winds-in-the-canon
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/concept/east-and-west-winds-in-the-canon.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/east-and-west-winds-in-the-canon.md}
 ---
 ## Résumé
-Ibn Sina clôt le chapitre sur les vents avec les vents d'est et d'ouest et lie le caractère de chacun à l'heure de la journée à laquelle il souffle {cite:canon-ibn-sina-print-v1 p.126}.
+Ibn Sina terminait la saison du vent par des vents d'est et d'ouest et associait chaque personnage au réveil du jour {cite:canon-ibn-sina-print-v1 p.126}.
 
-## Le vent d'est
-Si le vent d'est souffle en fin de nuit et au début du jour, il provient d'un air que le soleil a tempéré et raréfié, et dont l'humidité est faible ; il est donc plus sec et plus fin ; s'il souffle en fin de jour et au début de la nuit, c'est l'inverse. Le vent d'est est, globalement, préférable au vent d'ouest {cite:canon-ibn-sina-print-v1 p.126}.
+## East Wind
+Si le vent d'est vient à la fin de la nuit et au début de la journée, il provient de l'air qui a modéré le soleil, le rendant doux et légèrement humide, devenant ainsi plus sec ; s'il vient à la fin de la journée et au début de la nuit, alors inversement. Le vent d'est, en général, est meilleur que celui d'ouest {cite:canon-ibn-sina-print-v1 p.126}.
 
-## Le vent d'ouest
-Si le vent d'ouest arrive à la fin de la nuit et au début du jour, d'un air sur lequel le soleil n'a pas travaillé, il est plus dense et plus épais ; s'il arrive à la fin du jour et au début de la nuit, c'est l'inverse {cite:canon-ibn-sina-print-v1 p.126}.
+## vent d'ouest
+Si le vent d'ouest vient à la fin de la nuit et au début de la journée, venant d'un air non contrôlé par le soleil, alors le vent devient plus dense ; mais s'il vient à la fin de la journée et au début de la nuit, la situation est en réalité l'inverse {cite:canon-ibn-sina-print-v1 p.126}.

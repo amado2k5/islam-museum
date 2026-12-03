@@ -2,22 +2,22 @@
 id: concept/haith
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/concept/haith.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/haith.md}
 ---
 
 ## Vue d'ensemble
 
-Haith désigne le mur, et l'encyclopédie traite des règles relatives à un mur mitoyen et à la pose de poutres sur celui-ci. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6690}
+La bruyère est un mur, et l'encyclopédie discute des règles du mur commun ainsi que de l'installation de poutres au-dessus. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6690}
 
-## Le mur mitoyen et le devoir d'un partenaire
+## Fonctions de mur partagé et de partenaires
 
-Lorsqu'un mur mitoyen s'effondre, les Hanafites estiment que l'autre partenaire peut être contraint de participer à sa reconstruction, lorsque les fondations sont indivisibles. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6692}
+Lorsque le mur commun s'effondre, le robinet permet aux autres partenaires d'être contraints de participer à la reconstruction car les fondations ne peuvent pas être séparées. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6692}
 
-## Installation de poutres sur le mur du voisin
+## Installation de poutres sur les murs voisins
 
-L'école hanbalite et l'ancienne école shafi'ite estiment qu'un voisin peut être contraint d'autoriser son voisin à installer des poutres dans son mur. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6691}
+Hanbaliyyin et l'ancienne vision shafi'ie soutiennent que les voisins peuvent être contraints de permettre à leurs voisins de poser des poutres sur leurs murs. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6691}
 
 ## Démolition
 
-Lorsqu'on craint qu'un mur mitoyen ne s'effondre, il doit être démoli, et le partenaire qui le fait peut réclamer sa part à l'autre. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6695}
+Lorsqu'il y a peur qu'un mur s'effondre ensemble, le mur doit être abattu, et le partenaire qui tombe peut prendre sa part à l'autre. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6695}
