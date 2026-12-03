@@ -2,8 +2,8 @@
 id: concept/five-pillars
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-23, source: content/ar/concept/five-pillars.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/concept/five-pillars.md}
 ---
 
 ## Ringkasan
@@ -52,3 +52,6 @@ Lima tindakan yang menjadi dasar Islam dalam hadis yang otentik: menjadi saksi b
 
 ## Dalam Oxford Dictionary of Islam
 Oxford Dictionary of Islam, yang diedit oleh John Esposito, menyebut pilar-pilar ini sebagai pilar Islam atau pilar agama, dan menghitung lima tindakan wajib dalam urutan ini: syahid, lima salat harian, zakat, puasa Ramadan, dan melaksanakan Haji setidaknya sekali seumur hidup. Ia menambahkan bahwa Sunni dan Syiah sepakat tentang dasar-dasar pelaksanaan tersebut, dan kesalehan Sufi populer telah mengambil tindakan internal, menjadikan syahid sebagai kenangan konstan akan Tuhan, dan salat telah menjadi kehidupan doa dan kontemplasi yang terus-menerus. {cite:oxford-dictionary-of-islam e1859}
+
+## Dalam Ensiklopedia Konten Islam
+Kartu ini mendefinisikan pilar-pilar Islam sebagai dasar praktis yang menjadi dasar agama seorang Muslim: dua kesaksian iman, menetapkan shalat, memberikan zakat, puasa Ramadan, dan melaksanakan Haji ke Rumah bagi mereka yang mampu. Jelas bahwa kedua kesaksian ini adalah gerbang masuk ke Islam, dan bahwa shalat adalah tindakan ibadah praktis terbesar yang berulang. Zakat adalah penyucian kekayaan dan rahmat bagi mereka yang membutuhkan. Puasa adalah aliran kesalehan dan kesabaran. Haji adalah tindakan ibadah yang menyeluruh yang mewujudkan makna monoteisme, mengikuti keikutan, dan penyerahan kepada Tuhan. {cite:islamenc 115/35784}

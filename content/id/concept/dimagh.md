@@ -2,18 +2,18 @@
 id: concept/dimagh
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/concept/dimagh.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/concept/dimagh.md}
 ---
 
-## Seleksi dan pencetakan
-Pilihan: Yang terbaik adalah otak burung, terutama yang berbentuk gunung, dan di antara otak bertubuh empat adalah otak unta, lalu anak sapi {cite:canon-ibn-sina-print-v1 p.436}. Temperamen: Dingin dan lembap {cite:canon-ibn-sina-print-v1 p.437}.
+## Seleksi dan Temperamen
+Yang terbaik adalah otak burung, terutama burung gunung; di antara hewan berkaki empat, otak unta adalah otak anak sapi {cite:canon-ibn-sina-print-v1 p.436}. Temperamen: Sejuk dan lembap {cite:canon-ibn-sina-print-v1 p.437}.
 
 ## Kata kerja dan Properti
-Ia menghasilkan dahak dan humor kasar {cite:canon-ibn-sina-print-v1 p.437}.
+Menghasilkan dahak tebal dan kebingungan {cite:canon-ibn-sina-print-v1 p.437}.
 
 ## Manfaat oleh Anggota
-Organ kepala: Otak ayam bermanfaat untuk mimisan hiatal, dan otak unta, jika dikeringkan dan disiram dengan cuka anggur, bermanfaat untuk epilepsi {cite:canon-ibn-sina-print-v1 p.437}.
-Organ makanan: Obat ini mencerna dan meredakan hasrat, dan harus dimakan bersama hidangan pembuka, serta lambat dicerna dan menguras lambung {cite:canon-ibn-sina-print-v1 p.437}.
-Goyangkan organ: melunakkan perut dan otak bebek dari obat tumor jongkok {cite:canon-ibn-sina-print-v1 p.437}.
-Racun: Otak cocok untuk menyiram racun dan mengeringkan hewan saat mereka makan {cite:canon-ibn-sina-print-v1 p.437}.
+Kepala: otak ayam membantu mimisan pada membran; Otak unta, dikeringkan dan diberi cuka anggur, membantu mengobati epilepsi {cite:canon-ibn-sina-print-v1 p.437}.
+Makanan: mengandung pencernaan berat, menyebabkan mual, mengurangi nafsu makan, harus dikonsumsi dengan rempah-rempah, dan menempel pada lambung {cite:canon-ibn-sina-print-v1 p.437}.
+Organ keluaran: Pelembutan perut; otak bebek adalah salah satu pengobatan pembengkakan anus {cite:canon-ibn-sina-print-v1 p.437}.
+Racun: Otak bermanfaat untuk racun saat mabuk dan untuk gigitan hewan saat dikonsumsi {cite:canon-ibn-sina-print-v1 p.437}.

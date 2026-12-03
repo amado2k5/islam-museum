@@ -2,8 +2,8 @@
 id: concept/hady-fiqh
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/concept/hady-fiqh.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/concept/hady-fiqh.md}
 ---
 ## Ringkasan
 Hewan korban adalah yang dipersembahkan kepada Haram berupa unta, sapi, dan domba, dan dibakar sebagai cara untuk mendekatkan diri kepada Allah selama hari-hari pengorbanan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16486}
@@ -30,3 +30,6 @@ Jika hewan korban rusak di jalan sebelum sampai tujuan, hewan itu disembelih seb
 ## Waktu dan tempat pembantaian
 Tempat suci ini menyembelih semua darah hewan korban (hewan korban), yang menurut pandangan sekolah Hanafi, Shafi'i, dan Hanbali, dan Malili menyembelih hewan korban sukarela selama tiga hari pengorbanan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16503} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16504} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16505} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16506}
 Direkomendasikan dalam penyembelihan hewan pengorbanan seperti yang dianjurkan dalam penyembelihan kurban. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16507}
+
+## Dalam Ensiklopedia Konten Islam
+Kartu ini mendefinisikan peniruan sebagai meletakkan kalung di leher, dan menjelaskan bahwa peniruan pada hewan korban adalah dengan memasang kalung kulit di leher hewan korban atau hewan serupa, membedakannya dari ternak lain karena merupakan hadiah, dan dianggap sebagai Sunnah yang direkomendasikan dalam hewan korban. Asal kata ini adalah menempelkan sesuatu pada sesuatu dan memasangnya {cite:islamenc 105/1654}.
