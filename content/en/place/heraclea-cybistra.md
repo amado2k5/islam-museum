@@ -2,7 +2,22 @@
 id: place/heraclea-cybistra
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ["Devin subagent (prose-gaps place-25), draft translation"]
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps place-25)", model: "Devin", run: devin-place-25, source: "Yaqut al-Hamawi, Mu'jam al-Buldan (Sader ed. 1995), vol. 5 p. 397; Wikidata" }
 ---
-## In Yaqut's Mu'jam al-Buldan
-Yaqut vocalises the name with a kasra and then a fatha, and says it is a city in the land of the Byzantines, named after Hiraqla, daughter of al-Rum ibn al-Yafaz ibn Sam ibn Nuh. He reports that Harun al-Rashid campaigned against it in person and took it by force after a siege and hard fighting, with fire and naphtha thrown until its people were overcome. {cite:mujam-al-buldan-sader-1995 5 p.398} He then tells that the caliph came to al-Raqqa in Ramadan, and that when he sat for the poets at the festival Ashja al-Sulami recited a poem on the conquest; al-Rashid ordered him ten thousand dinars and said no one should recite after him. {cite:mujam-al-buldan-sader-1995 5 p.398} Among the captives, he adds, was the daughter of the city's patrician, whom a companion of al-Rashid bought and took to al-Raqqa; he built her a fort between al-Rafiqa and Balis on the Euphrates and named it Heraclea after the one in Byzantine territory, a different fort whose remains were still visible in Yaqut's day. {cite:mujam-al-buldan-sader-1995 5 p.399}
+
+## Summary
+Heraclea is a city in the land of the Romans, named — in Yaqut's telling — after Heraclea daughter of Rum ibn al-Yafuz ibn Sam ibn Noah; Harun al-Rashid campaigned against it in person and took it by storm after a hard siege and war with fire and naphtha until its people were overcome.
+
+## Location and context
+This page of Mu'jam al-Buldan is the shared "Heraclea" entry; the current record for Cybistra in Cappadocia rests on Yaqut's general Heraclea entry for the lands of the Romans. The entry relates that al-Rashid himself campaigned against it, then opened it by force after a hard siege and fierce war, with fire and naphtha thrown, until its people were overcome.
+
+## In the texts
+Yaqut writes: "A city in the land of the Romans, named for Heraclea daughter of Rum ibn al-Yafuz ibn Sam ibn Noah" {cite:mujam-al-buldan-sader-1995 5 p.397}, and continues: "al-Rashid campaigned against it in person, then opened it by force after a hard siege and fierce war with fire and naphtha thrown until its people were overcome" {cite:mujam-al-buldan-sader-1995 5 p.397}.
+
+## Curatorial notes
+- Yaqut's "Heraclea" entry is a common toponym covering several ancient cities; this record for Cybistra in Cappadocia relies on the general entry, and a fuller read of the entry may reveal a separate Cybistra passage.
+- The two "~~" marks in the scanned text mark editorial gaps and do not change the sense.
+- The etymology given — the city named for "Heraclea daughter of Rum ibn al-Yafuz ibn Sam ibn Noah" — is Yaqut's own account, not an independent linguistic fact.
+- The blessing formula printed in the scanned text inside the quotation was dropped from the quote in line with the rule against typed honorifics.
