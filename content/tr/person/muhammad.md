@@ -2,8 +2,8 @@
 id: person/muhammad
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-23, source: content/ar/person/muhammad.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/muhammad.md}
 ---
 
 ## Özet
@@ -206,3 +206,6 @@ Peygamber'i dünyanın şafağı ve doğumu olarak tanımlayan başka ayetler ok
 ## Şeyh Ömer Abdul Kafi'nin dersinden: Faydalar Kitabı'nın Açıklaması (8. Bölüm)
 
 Şeyh, Peygamber'in biriyle konuştuğunda ona tüm yüzünü verdiğini, insanlarla konuşurken ise herkesin bakışını paylaştığını ve herkesin sadece kendisi tarafından övüleceğini düşündüğünü belirtir. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep08 00:48:00} ⁦(needs_source: صياغة التسجيل مضطربة)⁩
+
+## İslami İçerik Ansiklopedisi'nde
+Kartta, soyundan İsmail bin İbrahim'in soyundan gelen Adnan soyundan bahseder ve onu Peygamberler ve Elçilerin Mührü olan Ebu el-Kasim olarak tanımlar; Tanrı onu dünyalara merhamet olarak göndermiştir. Kırk yaşında Mekke'ye gönderildiği ve orada on üç yıl kaldığı, ardından Medine'ye göç ettiği ve on yıl kaldığı belirtilir; burada on yıl kalmış ve Hicra'nın 11. yılında ölmüştür. {cite:islamenc 108/10387}

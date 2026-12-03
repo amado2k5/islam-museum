@@ -2,14 +2,14 @@
 id: person/muadh-al-harra
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/muadh-al-harra.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/muadh-al-harra.md}
 ---
 ## Genel Bakış
-Mu'adh ibn Muslim al-Harra', şiirle uzun ömürlü bir edebi figür, Kufe'den. Al-Zerkali onun 187 Hicri (803 M.S.) yılındaki ölümünü belirtir ancak doğum yılını {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 258} belirtmez.
+Muadh ibn Muslim al-Hurra, Ebu Müslim, Kufe halkından şiirler yazan büyük bir edebiyat adamıydı. El-Zerkali ölümünü doğum yılı değil, 187 Hicri (803 M.S.) olarak belirtir {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 258}.
 
-## Soyu ve etkileri
-Herat şehrinden ithal edilen Hara'a giysilerini satmasıyla tanınıyordu. Kaybolan dilbilgisi üzerine kitaplar yazdı ve çağdaşlarıyla birçok hikayesi var {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 258}.
+## Adı ve Yazıları
+Herat şehrinden gelen Harawi kumaşlarını sattığı için Al-Hira olarak adlandırıldı. Kaybolan dil kuralları hakkında kitaplar yazdı ve çağdaşları tarafından kendisiyle ilgili birçok rapor kaydedilmiştir {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 258}.
 
 ## Hakkında neler söylendi
-Al-Zerkali, Sahl ibn Ebi Ghalib Al-Khazraji'nin kendisi hakkında şiirler yazdığını, bunların arasında Mu'adh'ın yanından geçen herkese hitap ederek uzun ömrünün dolup taştığını, yani hayatının zamanın tükendiğini bildirdiğini belirtir {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 258}.
+El-Zerkili, Sahil ibn Abi Ghalib al-Khazraji'nin onun hakkında binlerce ayet yazdığını, bunların arasında Mu'adh'ın yanından geçenlere zamanın tüm hayatından yorulduğunu söylemelerini öğütleyen bir satır da vardır {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 258}.

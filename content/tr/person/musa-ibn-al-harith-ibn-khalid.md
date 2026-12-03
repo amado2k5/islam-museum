@@ -2,17 +2,17 @@
 id: person/musa-ibn-al-harith-ibn-khalid
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/musa-ibn-al-harith-ibn-khalid.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/musa-ibn-al-harith-ibn-khalid.md}
 ---
 ## Özet
-İbn el-Harit bin Halid, Rita bint al-Harith, Habeşistan topraklarında doğdu ve yolda öldü. {cite:ibn-hisham-saqqa 4/10}
+İbn el-Haris bin Halid, Raytah bint al-Harith; Habeşistan topraklarında doğdu ve yolda öldü. {cite:ibn-hisham-saqqa 4/10}
 
 ## Etiyopyalı göçmenler bölümünde
-İbn İshaq, onu 'Al-Abna'da Banu Teym'den Habeşistan topraklarında ölen adamdan bahsetmiştir. {cite:ibn-hisham-saqqa 4/10} Başka bir yerde, annesi ve iki kız kardeşiyle birlikte yolda içtikleri sudan öldüğünü söylemiştir. {cite:ibn-hisham-saqqa 4/11} Bunu Habeşistan'da doğan beş adam arasında saymıştır. {cite:ibn-hisham-saqqa 4/11}
+İbn İshaq, onu Habeşistan topraklarında, Banu Taym arasında ölen "çocuklar" arasında anmaktadır. {cite:ibn-hisham-saqqa 4/10} Başka bir yerde, annesi ve iki kız kardeşiyle yolda, içtiği sudan dolayı öldüğünü söylüyor. {cite:ibn-hisham-saqqa 4/11} Habeşistan topraklarında doğan beş adamdan biri olarak kabul edilir. {cite:ibn-hisham-saqqa 4/11}
 
 ## Kabile
-İbn İşak'a göre, kendisi [[group/banu-tahm|Banu Teym bin Murrah]] 'a {cite:ibn-hisham-saqqa 4/10} atfedilir
+İbn İshak'a göre, o [[group/banu-tahm|Bani Taym bin Marri]] {cite:ibn-hisham-saqqa 4/10}
 
 ## Kaynak ve hemşirelik notları
-- İbn İshaq, s.10'da 'Habeşistan topraklarında ölenler' arasında olduğunu ve s.11'de 'yolda' öldüğünü söylemiştir; bu çelişki yorumlanmamaktadır.
+- 10. sayfada İbn İshak onu "Habeşistan topraklarında ölenler" arasında koyarken, 11. sayfada "yolda" öldüğünü söyler — fark edilmeyen bir çelişki.
