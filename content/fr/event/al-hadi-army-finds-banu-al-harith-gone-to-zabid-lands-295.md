@@ -2,12 +2,12 @@
 id: event/al-hadi-army-finds-banu-al-harith-gone-to-zabid-lands-295
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/al-hadi-army-finds-banu-al-harith-gone-to-zabid-lands-295.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/al-hadi-army-finds-banu-al-harith-gone-to-zabid-lands-295.md}
 ---
 
 ## Vue d'ensemble
-L’armée a fouillé les montagnes à la recherche de Banu al-Harith et a découvert qu’ils avaient poursuivi leur route et fui vers les terres de Zabid. Al-Hadi est retourné avec son armée, indemne et avec un butin, au village d’al-Hajr, où il est resté plusieurs jours.
+Les troupes cherchèrent les Banu al-Harith dans les montagnes et découvrirent qu'ils avaient avancé et fui vers la terre de Zibad. Al-Hadi revint sain et sauf avec ses troupes transportant des butins jusqu'au village d'Al-Hajar, où il séjourna plusieurs jours.
 
 ## Détails
-Le livre indique qu’Al-Hadi a ordonné à l’armée, avec son frère Abdallah ibn al-Husayn, de rechercher Banu al-Harith à l’endroit où ils se trouvaient précédemment. Ils ont escaladé une autre montagne appelée Far’ al-Dadam et ont constaté que les clans avaient quitté ces hauteurs et s’étaient réfugiés dans les terres de Zabid. Al-Hadi est ensuite retourné avec l’ensemble de son armée, indemne et avec un butin, au village d’al-Hajr, où il est resté plusieurs jours.
+Le livre mentionne qu'al-Hadi ordonna aux troupes, avec son frère Abdullah ibn al-Husayn, de rechercher les Banu al-Harith où qu'ils se trouvent. Ils gravirent une autre montagne appelée Far' al-Damm et découvrirent que les tribus avaient quitté les hautes terres pour fuir vers la terre de Zibad. Al-Hadi revint alors sain et sauf avec toutes ses troupes et le butin au village d'Al-Hajar, où il séjourna plusieurs jours.

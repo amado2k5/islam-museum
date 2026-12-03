@@ -2,11 +2,11 @@
 id: concept/zij-sabi-moons-true-place-from-mean-and-anomaly
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/concept/zij-sabi-moons-true-place-from-mean-and-anomaly.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/zij-sabi-moons-true-place-from-mean-and-anomaly.md}
 ---
 ## Résumé
-Pour trouver à tout moment la véritable place de la Lune dans le zodiaque, on prend le Soleil moyen, la Lune moyenne et l'anomalie de la Lune pour le jour et l'heure recherchés. Le Soleil moyen est soustrait de la Lune moyenne, le reste correspond à l'allongement moyen de la Lune, et les tableaux donnent alors l'équation. {cite:zij-sabi-nallino-byblion p.111}.
+Pour trouver la position réelle de la lune dans le zodiaque à un moment donné, nous prenons la moyenne du soleil, la moyenne du mois et l'anomalie de la lune pour le jour et l'heure désirés. La moyenne du soleil est soustraite de la moyenne du mois, le reste est la moyenne de la longueur de la lune, puis le tableau des équations est donné. {cite:zij-sabi-nallino-byblion p.111}.
 
-## Entrée dans l'anomalie et dans l'allongement
-L'anomalie est saisie dans les deux rangées de nombres des tableaux des équations lunaires ; son équivalent est pris dans le troisième tableau et les minutes correspondantes dans le quatrième, chacune portée séparément. Ce que donne le troisième tableau, c'est l'équation de l'anomalie. {cite:zij-sabi-nallino-byblion p.112}.
+## Entrée des écarts et expansion
+Les anomalies sont introduites en deux rangées de nombres dans les équations du tableau du mois ; les équivalents enregistrés dans le tableau trois et les procès-verbaux correspondants dans le tableau quatre, chacun est porté séparément. Ce que fournit le tableau trois, c'est l'équation d'anomalie. {cite:zij-sabi-nallino-byblion p.112}.

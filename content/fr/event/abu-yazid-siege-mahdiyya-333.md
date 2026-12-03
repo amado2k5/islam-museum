@@ -2,24 +2,20 @@
 id: event/abu-yazid-siege-mahdiyya-333
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-event-01
-  source: content/en/event/abu-yazid-siege-mahdiyya-333.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/abu-yazid-siege-mahdiyya-333.md}
 ---
-## Vue d’ensemble
-Ibn al-Athir rapporte qu’en 333 de l’hégire, [[person/abu-yazid-makhlad|Abu Yazid Makhlad ibn Kaydad]], l’Homme à l’âne, assiégea le calife fatimide [[person/al-qaim-fatimid|al-Qa'im]] à [[place/mahdiyya|al-Mahdiyya]]. {cite:kamil-ibn-al-athir p. 318-321}
+## Résumé
+Ibn al-Athir mentionna qu'en 333 H, il assiégea [[person/abu-yazid-makhlad|Abu Yazid Mukhlid bin Kidad]], propriétaire d'âne, chef obaidi ([[person/al-qaim-fatimid|Al-Qaïdam]]) dans [[place/mahdiyya|Mahdia]]. {cite:kamil-ibn-al-athir p. 318-321}
 
 ## Avant le siège
-Lorsque les Sanhaja et les Kutama se préparèrent à soutenir al-Qa'im, Abu Yazid prit peur et marcha vers al-Mahdiyya. Il campa à quinze milles et envoya ses groupes de pillards. Les Kutama et les hommes d’al-Qa'im convinrent de sortir contre lui, mais il les surprit. Son fils le rejoignit avec des forces de Kairouan ; il les vainquit et les poursuivit jusqu’à Bab al-Fath. {cite:kamil-ibn-al-athir p. 318-321}
+Alors que Sanhaja et Katama se préparaient à soutenir al-Qaïm, Abu Yazid, effrayé, marcha vers Mahdiyya, campa à quinze miles de distance et stationna sa garnison. Katama et les compagnons d'al-Qaïm acceptèrent d'aller vers lui, mais il les surprit. Son fils le rejoignit avec des troupes de Kairouan, les vainquit et les poursuivit jusqu'à la Porte de la Victoire. {cite:kamil-ibn-al-athir p. 318-321}
 
-En jumada al-akhira, il avança, franchit le mur et surplomba la ville jusqu’à atteindre sa porte, près du lieu de prière de l’Aïd. Puis [[person/ziri-ibn-manad|Ziri ibn Manad]] arriva avec les Sanhaja, et Abu Yazid fut déconcerté. Il se déplaça à Tarfawda et creusa un fossé autour de son camp. {cite:kamil-ibn-al-athir p. 318-321}
+Puis il avança à Jumada al-Akhirah, franchit les murs et veilla sur Médine jusqu'à atteindre sa porte au lieu de prière de l'Aïd al-Fitr. Puis il arriva [[person/ziri-ibn-manad|Ziri Ben Menad]] À Sanhaja, Abou Yazid était confus, puis il se rendit à Tarfudah et creusa une tranchée au-dessus de son camp. {cite:kamil-ibn-al-athir p. 318-321}
 
 ## Le siège
-Une grande multitude le rejoignit depuis l’Ifriqiya, parmi les Berbères, les Nafusa, al-Zab et le Maghreb lointain. Il assiégea étroitement al-Mahdiyya, empêchant toute entrée et toute sortie. Il mena quatre assauts entre jumada al-akhira et shawwal. {cite:kamil-ibn-al-athir p. 318-321}
+De grandes foules se rassemblèrent autour de lui venant d'Ifriqiya, Berbère, Nafusa, Zab et des coins lointains du Maroc. Il encercla Mahdisya d'un siège serré et empêcha les gens d'entrer et de sortir. Quatre troupes marchèrent de Jumada al-Akhirah à Shawwal. {cite:kamil-ibn-al-athir p. 318-321}
 
-Les difficultés des habitants d’al-Mahdiyya s’aggravèrent jusqu’à ce qu’ils mangent bêtes et charognes. Al-Qa'im ouvrit les greniers d’al-Mahdi et en distribua le contenu à ses hommes. Le narrateur dit que les Berbères tuaient quiconque sortait et lui ouvraient le ventre pour y chercher de l’or, jusqu’à ce qu’il ne restât en Ifriqiya ni lieu habité ni toit debout. {cite:kamil-ibn-al-athir p. 318-321}
+La souffrance frappa le peuple du Mahdi si grande qu'ils mangeaient des animaux et des carognes. Al-Qaïm conquit le cercueil du Mahdi et répandit le contenu du cercueil à ses troupes. Le narrateur mentionne que les Berbères tuaient ceux qui partaient fendre leur ventres à la recherche d'or, jusqu'à ce qu'il ne reste plus de colonies ni de toits élevés en Ifriqiya. {cite:kamil-ibn-al-athir p. 318-321}
 
-La conversion grégorienne est dérivée. Une source supplémentaire est nécessaire pour confirmer la date.
+Les conversions grégoriennes sont dérivées. Des sources supplémentaires sont nécessaires pour confirmer la date.

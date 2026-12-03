@@ -2,15 +2,12 @@
 id: event/abdallah-ibn-bistam-asks-al-hadi-to-free-ali-ibn-al-rabi-and-is-refused-294
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-event-01
-  source: content/en/event/abdallah-ibn-bistam-asks-al-hadi-to-free-ali-ibn-al-rabi-and-is-refused-294.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/abdallah-ibn-bistam-asks-al-hadi-to-free-ali-ibn-al-rabi-and-is-refused-294.md}
 ---
-## Vue d’ensemble
-Après l’arrivée des prisonniers à Najran, Ibn Bistam espéra libérer Ali ibn al-Rabi' et demanda à al-Hadi de le lui céder. Al-Hadi refusa, le qualifiant de fauteur de troubles. Le narrateur dit qu’Ibn Bistam n’avait pas fait cette demande par affection pour lui.
 
-## Détail
-Le livre rapporte qu’à l’arrivée des prisonniers à Najran, Ibn Bistam espéra libérer Ali ibn al-Rabi'. Il se rendit auprès d’al-Hadi et lui demanda de lui donner Ali et de le faire sortir de prison. Al-Hadi désapprouva cette demande et lui dit qu’Ali était un fauteur de troubles et l’un de ceux que l’on qualifiait de guerre contre la religion et de ruine des musulmans. Le narrateur dit que la demande d’Ibn Bistam n’était motivée ni par l’amour d’Ali ni par la pitié, mais par le souhait de s’attacher dans une certaine mesure Ali comme client.
+## Vue d'ensemble
+Après l'arrivée des captifs à Najran, Ibn Bastam espérait libérer Ali ibn al-Rabi' et demanda à al-Hadi de le livrer. al-Hadi refusa, le qualifiant de fauteur de troubles. Le narrateur dit qu'Ibn Bastam ne l'a pas demandé par affection pour lui.
+
+## Détails
+Le livre indique que lorsque les prisonniers arrivèrent à Najran, Ibn Bastam espérait libérer Ali ibn al-Rabi'. Il alla voir al-Hadi et lui demanda de lui remettre Ali et de le libérer de prison. Al-Hadi ne fut pas impressionné par cela et déclara qu'Ali était un fauteur de troubles et l'un de ceux qui appelaient à la guerre contre la religion et à la destruction de la communauté musulmane. Le narrateur dit que la demande d'Ibn Bastam ne venait ni de l'amour ni de la compassion envers Ali, mais plutôt par désir de gagner le cœur d'Ali en tant qu'agent en quelque sorte.
