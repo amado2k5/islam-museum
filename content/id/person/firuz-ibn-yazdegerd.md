@@ -2,13 +2,14 @@
 id: person/firuz-ibn-yazdegerd
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/firuz-ibn-yazdegerd.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/firuz-ibn-yazdegerd.md}
 ---
-## Ringkasan
-Fairuz ibn Yazdegerd adalah seorang raja dari Persia Sasanian. Al-Tabari menyebutnya dengan judul "Penyebutan Masa Pemerintahan Fairuz ibn Yazdegerd." {cite:tabari-tarikh-abu-al-fadl j.2 p.82}
 
-Butuh sumber tambahan: Anda belum membaca rincian Sunni raja dan beritanya.
+## Ikhtisar
+Fairuz ibn Yazdegerd, raja Persia Sasanian. Al-Tabari menyebutnya dengan judul "Pemerintahan Fairuz ibn Yazdegerd." {cite:tabari-tarikh-abu-al-fadl j.2 p.82}
+
+Sumber tambahan diperlukan: Anda belum membaca rincian tahun-tahun pemerintahan dan urusannya.
 
 ## Di Al-Dinawari
-Al-Dinawari [[person/abu-hanifa-al-dinawari|menceritakan]] bahwa Firuz melarikan diri dari saudaranya Hormuz ke Al-Hayathla, yang memberinya tiga puluh ribu, dan selama tujuh tahun kekeringan, ia menaikkan pajak dan mengancam para pekerjanya bahwa jika ada yang mati kelaparan sampai hujan turun, kata mereka. {cite:akhbar-tiwal-amir p. 58} {cite:akhbar-tiwal-amir p. 59} Disebutkan bahwa ia membangun ladang irigasi, Ram Firuz, dan Ardabil, Badh Firuz. {cite:akhbar-tiwal-amir p. 59} {cite:akhbar-tiwal-amir p. 60}
+[[person/abu-hanifa-al-dinawari|Al-Danawari]] Dilaporkan bahwa Pyrroz melarikan diri dari saudaranya Hormizd ke Phthalites, yang memberinya tiga puluh ribu orang, dan seperti yang dikatakan orang, selama tujuh tahun kekeringan, ia menaikkan pajak tanah dan mengancam para penguasanya jika ada yang mati kelaparan sampai hujan turun. {cite:akhbar-tiwal-amir p. 58} {cite:akhbar-tiwal-amir p. 59} Ia mengatakan bahwa Piruz membangun Ray (Ram Fairuz) dan Ardabil (Bad Fairuz). {cite:akhbar-tiwal-amir p. 59} {cite:akhbar-tiwal-amir p. 60}

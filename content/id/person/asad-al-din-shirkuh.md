@@ -2,16 +2,16 @@
 id: person/asad-al-din-shirkuh
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/asad-al-din-shirkuh.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/asad-al-din-shirkuh.md}
 ---
-## Ringkasan
-Asad al-Din Shirkuh, Emir Nur al-Din, mempersiapkannya dengan dua ribu kuda ke Mesir pada tahun 562 H. {cite:tarikh-khulafa-minhaj-1434 p.679-680}
+## Ikhtisar
+Asad al-Din Sharkuh, Emir Nur al-Din. Ia memberinya dua ribu penunggang kuda untuk Mesir pada tahun 562 H. {cite:tarikh-khulafa-minhaj-1434 p.679-680}
 
-## Kamu membawanya ke Mesir
-Ia berperang melawan Mesir dan Franka, mengalahkan pasukan kecilnya, membunuh ribuan Frank dan memungut pajak Mesir Hulu. {cite:tarikh-khulafa-minhaj-1434 p.679-680}
+## Kamu membawanya di Mesir
+Ia bertempur melawan Mesir dan Franka dan menang meski pasukannya kecil, membunuh ribuan orang Frank, dan memungut pajak tanah di Mesir Hulu. {cite:tarikh-khulafa-minhaj-1434 p.679-680}
 
-Kemudian ia membawa pasukannya pada tahun 564 H, dan Al-Adid mengangkatnya sebagai menteri. Ia meninggal setelah enam puluh lima hari, dan digantikan oleh keponakannya Salah al-Din. {cite:tarikh-khulafa-minhaj-1434 p.679-680}
+Ia kemudian datang bersama pasukannya pada tahun 564 H dan diangkat oleh Al-'Aqid sebagai wazir. Ia meninggal enam puluh lima hari kemudian, dan digantikan oleh keponakannya, Salah al-Din. {cite:tarikh-khulafa-minhaj-1434 p.679-680}
 
 ## Catatan
-- Sumber di sini adalah Al-Suyuti (Sejarah Khalifah); dan sumber tambahan diperlukan, termasuk 'Wafayat al-A'yan' yang disebutkan dalam daftar sumber tanpa halaman.
+- Sumber di sini adalah "Sejarah Khalifah" oleh Al-Suyuti; sumber ini membutuhkan sumber tambahan, termasuk "Wafayat al-Ayan" yang tercantum dalam sumber yang tidak memiliki halaman.

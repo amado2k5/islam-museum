@@ -2,8 +2,8 @@
 id: person/aziz-sancar
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/aziz-sancar.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/aziz-sancar.md}
 ---
 ## Ringkasan
 Aziz Sinjar adalah seorang biokimiawan Turki-Amerika, lahir pada 8 September 1946, di distrik Savur, provinsi Mardin, tenggara Turki. Ia menempuh pendidikan sebagai dokter dan kemudian mendedikasikan hidupnya untuk mempelajari bagaimana sel memperbaiki DNA yang rusak, menjelaskan mekanisme perbaikan reseksi nukleotida pada bakteri dan kemudian pada manusia. Ia dianugerahi bersama Hadiah Nobel Kimia pada tahun 2015 bersama Thomas Lindahl dan Paul Modrić atas studi mekanistik mereka tentang perbaikan DNA, menjadi orang Turki kedua yang menerima Hadiah Nobel setelah Orhan Pamuk. {cite:nobelprize-aziz-sancar-facts} {cite:wikipedia-aziz-sancar-en}
@@ -22,7 +22,7 @@ Ia dianugerahi penghargaan pada tahun 2015 untuk "Studi Otomatis Perbaikan DNA,"
 ## Posisi dan Kritik
 Bagian ini harus dibaca sebagai presentasi berbagai posisi yang dikutip dari sumber, bukan sebagai penilaian oleh museum.
 
-**Kontroversi Asal Etnis:** Setelah penghargaan diterima, media sosial mempertanyakan asal-usulnya. Sepupunya Matt mengatakan keluarganya Arab dan bahasa ibunya Arab, sementara Sinjar mengatakan kepada BBC: "Saya bilang saya tidak bisa berbahasa Arab atau Kurdi dan saya orang Turki... Saya orang Turki, dan itu saja," meskipun ia menyebutkan dalam wawancara lain bahwa ia dulu berbicara bahasa Arab dengan orang tuanya. {cite:wikipedia-aziz-sancar-en}
+**Kontroversi Asal Etnis:** Setelah penghargaan tersebut, media sosial mempertanyakan asal-usulnya. Sepupunya Mattat mengatakan keluarganya Arab dan bahasa ibunya adalah Arab, sementara Sinjar mengatakan kepada BBC: "Saya bilang saya tidak bisa berbicara Arab atau Kurdi dan saya orang Turki"; "Saya orang Turki, itu saja," meskipun dia menyebutkan dalam wawancara lain bahwa dia dulu berbicara bahasa Arab dengan orang tuanya. {cite:wikipedia-aziz-sancar-en}
 
 **Politik dan Pemuda:** Artikel berbahasa Inggris melaporkan bahwa selama masa kuliahnya di Istanbul, ia terlibat dalam organisasi ekstremis nasionalis 'Grey Wolves', sementara Sinjar sendiri mengatakan ia 'idealis' (Olkogu) di masa mudanya tetapi tidak ikut serta dalam kegiatan organisasi tersebut dan mengatakan ia mendukung secara moderat gagasan persatuan Turki. Pada tahun 2021, ia menjadi tamu kehormatan di Dewan Negara Turki, di mana ia menyampaikan pidato berjudul 'Pengetahuan dan Kebangkitan Nasional Dunia Turki.' {cite:wikipedia-aziz-sancar-en}
 
@@ -32,7 +32,7 @@ Bagian ini harus dibaca sebagai presentasi berbagai posisi yang dikutip dari sum
 Pada tahun 1978, ia menikah dengan Gün Bowles Sinjar, yang ia temui selama studi doktoral mereka di Dallas. Ia juga merupakan profesor biokimia dan biofisika di University of North Carolina. Bersama-sama, mereka mendirikan Aziz and Gun Sinjar Foundation dan pada tahun 2008 membeli 'Turkish House' di Chapel Hill, sebuah pusat budaya dan tempat tinggal bagi mahasiswa Turki. Ia memiliki kewarganegaraan Turki, Amerika Serikat, dan Republik Turki Siprus Utara, di mana ia dinaturalisasi pada tahun 2025. Di antara penghargaan yang ia dapatkan antara lain: President's Award for Young Researchers pada tahun 1984, Tobitak Science Prize pada tahun 1995 (mengutip sumber Turki tahun 1997), Vehbi Koç Award pada tahun 2007, dan Ambassador of Turkish Culture Medal dari organisasi Turksui pada tahun 2025. {cite:wikipedia-aziz-sancar-en} {cite:wikipedia-aziz-sancar-ar}
 
 ## Referensi
-- Sumber-sumber yang disebutkan di atas, tercatat dalam `data/source/`.
+- Sumber-sumber yang disebutkan di atas, yang tercatat dalam `data/source/`.
 - Tidak ada pengenal Wikidata atau sumber Wikidata yang tercatat dalam catatan ini: Wikidata merespons dengan error 403 saat mencoba membukanya selama verifikasi ini (24 Oktober 2026), tidak menebak angkanya; data ditambahkan segera setelah verifikasi.
 - Sumber berbeda dalam tahun Tobitak Science Prize: infobox artikel bahasa Inggris dan daftar Tobitak mengatakan 1995, dan Wikipedia Turki serta halaman Universitas Kyrenia mengatakan 1997; artikel ini diadopsi pada 1995 dan mencatat perbedaannya. Mereka juga berbeda dalam lamanya masa kerjanya sebagai dokter di Savur: satu setengah tahun dalam artikel bahasa Inggris, sekitar dua tahun dalam biografinya di situs Nobel, dan fitur lainnya; artikel ini mencatat keduanya bersama-sama.
 - Terjemahan dan penyuntingan selanjutnya dari artikel memerlukan tinjauan berkala dengan tanggal pembaruan yang jelas.

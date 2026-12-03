@@ -2,11 +2,11 @@
 id: person/bulos-al-habis
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/bulos-al-habis.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/bulos-al-habis.md}
 ---
 ## Ringkasan
-Paulus Biarawan dan Juru Tulis yang Dipenjara; ia tinggal di sebuah gua di Gunung Helwan dekat Kairo. Dikatakan bahwa ia jatuh ke dalam harta penguasa Mesir, dan ia menghibur kaum miskin dan kurang beruntung dari setiap agama. Reputasinya menjadi terkenal dan dikenal luas. Ia mengumpulkan dari sumber-sumber sejumlah besar enam ratus ribu dinar, melebihi apa yang biasa ia belanjakan untuk orang miskin. {cite:wafayat-ayan}
+Paul si Habs, biksu juru tulis, tinggal di sebuah gua di Gunung Helwan dekat Kairo—konon ia menemukan harta orang bijak itu dan membagikannya kepada orang miskin dan dihormati di setiap masyarakat, hingga ketenarannya menyebar; ia membalas para penyita dengan jumlah besar enam ratus ribu dinar, selain apa yang ia berikan kepada orang miskin. {cite:wafayat-ayan}
 
 ## Interogasi
-Sultan memanggilnya, memanggilnya, bersikap baik padanya, dan meminta uang. Dia mulai menipu dan menipunya. Ketika kelelahan, dia mengganggu dan menyiksanya sampai meninggal, dan dia menolak menerima apa pun. Dia dibawa keluar dari benteng dalam keadaan mati dan dilempar ke gerbang Al-Qarafa. Dia tidak makan dari uang itu, tidak mengenakan apa pun, dan tidak ada yang muncul dari uang itu di tanahnya. {cite:wafayat-ayan}
+Sultan memanggilnya, memperlakukannya dengan baik, dan meminta uang; ia melakukan perjalanan dan melarikan diri, dan ketika sultan kelelahan, ia ditekan dan disiksa hingga meninggal—tanpa mengaku apa pun. Ia dibawa mati dari benteng dan dilempar ke gerbang Qarafa; ia tidak memakan uang itu, tidak memakainya, dan tidak ada yang muncul di miliknya. {cite:wafayat-ayan}

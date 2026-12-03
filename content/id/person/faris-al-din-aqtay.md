@@ -2,11 +2,11 @@
 id: person/faris-al-din-aqtay
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/faris-al-din-aqtay.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/faris-al-din-aqtay.md}
 ---
 ## Ringkasan
-Faris al-Din Aqtay, pangeran terkenal; ia memiliki tujuh ratus Mamluk dan negaranya ditakuti. Ia adalah pedang yang tiada tara dan pejuang yang gagah. Shajar al-Durr, Raja al-Mu'izz, dan para pengikutnya sepakat dengan niat buruknya dan mengatakan bahwa ia hanya bisa diusir dari Mesir dengan kecerdikan. {cite:shadharat-dhahab}
+Faris al-Din al-Aqtay, pangeran terkenal; seorang penguasa Mamluk berusia tujuh ratus orang, dipercaya memiliki pedang tak tertandingi dan pejuang pemberani. Shaqar al-Durr, Raja al-Mu'izz, dan timnya sepakat bahwa niatnya jahat, mengatakan bahwa hanya kecerdikan yang bisa mengusirnya dari Mesir. {cite:shadharat-dhahab}
 
-## Dia terbunuh
-Al-Mu'izz memanggilnya ke benteng gunung, di mana ia ditinggalkan sendirian dan mendapat jeda, meninggalkannya dalam keadaan busuk, dengan tanda-tanda kejahatan dan racun di wajahnya, dan ia tidak menyerang sampai ia meninggal; konon ia terkena tombak, dan ia bersaksi tentang penyerahan tugasnya kepada Abda ibn Abd al-Rahman al-Sulami, hakim kotanya, dan menganggap kematiannya sebagai awal kejatuhan negara mereka dan runtuhnya kerajaan mereka; ia menulis sebuah puisi yang memuji Nabi. {cite:shadharat-dhahab}
+## Pembunuhan
+Al-Mu'izz memanggilnya ke benteng, membawanya ke samping, memukulinya, dan membawanya kembali dengan memar di wajahnya—dia meracuni dan meninggal dalam kesakitan; atau, katanya, dia dihancurkan oleh tombak, yang kematiannya dikaitkan dengan Abd ibn Abd al-Rahman al-Sulami, hakim kotanya. Kematiannya dianggap terkait dengan kejatuhan negara mereka; dia memiliki sebuah puisi yang memuji Nabi. {cite:shadharat-dhahab}

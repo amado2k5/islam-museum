@@ -2,8 +2,8 @@
 id: person/azhar-al-samman
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/person/azhar-al-samman.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/azhar-al-samman.md}
 ---
 ## Ikhtisar
 Al-Samman tampaknya adalah teman Abu Ja'far al-Mansur pada masa Umayyah. Al-Mas'udi menceritakan bahwa mereka bepergian bersama dan mendengarkan hadits. {cite:muruj-al-dhahab p.427-428}
