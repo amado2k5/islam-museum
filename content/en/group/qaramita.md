@@ -2,15 +2,19 @@
 id: group/qaramita
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/group/qaramita.md}
 ---
-## Overview
-The Qaramita are a branch of the Batiniyya whose power grew at the end of the third century and the beginning of the fourth AH, according to Ibn al-Jawzi in al-Muntazam. {cite:muntazam-ibn-al-jawzi p.111-112}
+## Summary
+The Qarmatians are a sect of the Batiniyyah that became prominent in the late third and early fourth centuries, as mentioned by Ibn al-Jawzi in Al-Muntazam. {cite:muntazam-ibn-al-jawzi p.111-112}
 
 ## Names
-Ibn al-Jawzi says that the Batiniyya were given titles, among them the Ismailis, after Isma'il ibn Ja'far al-Sadiq; the Batiniyya, because they claim that the outward meanings of the Qur'an and the reports have inner meanings; and the Qaramita, the Harmiyya, the Babakiyya, the Muhammira, the Sab'iyya and the Ta'limiyya. He gives six accounts of why they were called Qaramita, among them that the first to make them known was Muhammad al-Warraq al-Muqarmis al-Kufi, and another that they had a leader from the peasants of the Nabateans called Qarmat. {cite:muntazam-ibn-al-jawzi p.111-112}
+Ibn al-Jawzi mentions that the Batiniyah were given titles including the Ismailis, named after Ismail ibn Ja'far al-Sadiq, and the Batiniyyah, because they claimed that the outward appearances of the Qur'an and reports had hidden meanings, and the Qarmatians, the Haramiyya, the Babakians, the Muhammaris, the Sab'iyya, and the Talimiyya. There are six opinions regarding the reason for their naming the Qarmatians, including that the first to refer to them was Muhammad al-Warraq al-Muqrisit al-Kufi, and the other is that they had a leader from the Nabataeans who was called Qarmata. {cite:muntazam-ibn-al-jawzi p.111-112}
 
-## Their call according to Ibn al-Jawzi
-He says that they enticed people with what suited each group, and instructed their missionaries not to speak to a scholar but to the ignorant. {cite:muntazam-ibn-al-jawzi p.118-119}
+## Their prayer is with Ibn al-Jawzi
+It is mentioned that they used to lure people in a way that suited every nation, and advised their preachers not to speak to a scholar but to the ignorant. {cite:muntazam-ibn-al-jawzi p.118-119}
 
-He transmits the chain of their leaders and says that they supported one another in the days of al-Mu'tasim, and that Ubayd Allah ibn Maymun was their head. This is Ibn al-Jawzi's account, and no other views are added here; a second source is needed. {cite:muntazam-ibn-al-jawzi p.119-120}
+He narrates the chain of their leaders and that they allied during the days of al-Mu'tasim, and that Ubayd Allah ibn Maymun was their leader. This is Ibn al-Jawzi's account, and no other opinions have been added here; an additional source is needed. {cite:muntazam-ibn-al-jawzi p.119-120}
+
+## In the Islamic Content Encyclopedia: Another Card
+In another card, the encyclopedia uses the term Qarmatia, meaning distorting texts and replacing them with interpretations it considers invalid, in wording, meaning, or both. It states that the name is attributed to the Qarmatians, followers of Hamdan ibn Qarmatia, and mentions in its brief definition that the movement is attributed to Hamdan ibn al-Ash'ath. This is a use by the encyclopedia in its doctrinal and da'wah voice of a historical term, and its judgment on this movement and its interpretations is not conveyed by the museum. This is a presentation of what the Islamic Content Encyclopedia says in its doctrinal and da'wah voice, not the museum's statement, and the museum has not yet added an independent presentation of the subject from an academic source. {cite:islamenc 109/10487}

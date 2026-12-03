@@ -2,16 +2,20 @@
 id: group/ibadiyya
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/group/ibadiyya.md}
 ---
-## Overview
-The Ibadiyya are followers of Abd Allah ibn Ibad, the Kharijite, who died in the time of Abd al-Malik ibn Marwan. According to Ahmad Amin, they are the only one of the [[group/khawarij|Kharijite]] groups that lived and spread, in North Africa, Oman, Hadramawt and Zanzibar, and has continued to the present day. {cite:duha-islam p.948}
+## Summary
+The Ibadis are followers of Abdullah ibn Ibad al-Khariji, who died during the reign of Abd al-Malik ibn Marwan. According to Ahmad Amin, they are the only sect of [[group/khawarij|Kharijites]] which lived and spread in North Africa, Oman, Hadramout, and Zanzibar, and has continued to this day. {cite:duha-islam p.948}
 
-## Their roots and jurisprudence
-Ahmad Amin says that they have theological roots strongly influenced by the Mu'tazila: the createdness of the Qur'an, that God is not seen in Paradise, and that He does not forgive grave sins. He says they have their own books of jurisprudence that differ from the People of the Sunna on some points, such as their view that marriage is valid only among themselves. {cite:duha-islam p.950}
+## Their Origins and Jurisprudence
+Ahmad Amin mentions that they have theological principles largely influenced by the Mu'tazilite school: the view that the Qur'an was created, that God is not seen in Paradise, and that He does not forgive major sins. He also has special jurisprudential books that differ from Ahl al-Sunnah in some branches, such as their statement that marriage is only valid between themselves. {cite:duha-islam p.950}
 
 ## In history
-The revolt of al-Julanda in Oman broke out among them in the year 134 AH. Their writings preserved in the Maghrib and Oman some of their literary traces from the early Abbasid period. {cite:duha-islam p.956}
+Among them, the Jalandi revolt in Oman revolted in 134 AH. Their offices in Morocco and Oman preserved some of their literary works from the early Abbasid era. {cite:duha-islam p.956}
 
-## The place
-The sources say that [[place/dawan|Dawan]] in Hadramawt was the seat of their imamate in the fourth century, according to al-Hamdani. {cite:sifat-jazirat-al-arab}
+## Location
+Sources mention that [[place/dawan|Doan]] In Hadramawt, their residence of imamate was in the fourth century AH, under al-Hamdani. {cite:sifat-jazirat-al-arab}
+
+## In the Encyclopedia of Islamic Content
+The card mentions that the Ibadis are a sect affiliated with Abdullah ibn Ibad al-Tamimi, and they consider them among the Khawarij. It mentions that some Ibadi scholars say the term Ibadi appeared in the third century AH, and that before that, they called themselves the group of Muslims, the people of the mission, or the people of uprightness, and denied the name Khawarij. The card contradicts them in this, counting them as Khawarij, even though it says they are not among their extremists like the Azariqa. It also mentions that the term Ibadi appears in jurisprudence when explaining their jurisprudential opinions on purity, prayer, marriage, and others {cite:islamenc 109/10434}. The card rules this group based on rulings issued from a critical Sunni Salafi perspective; it is attributed to the card and not adopted by the museum, and is not reported here. {cite:islamenc 109/10434}

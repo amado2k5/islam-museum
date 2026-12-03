@@ -2,14 +2,15 @@
 id: group/tanukh
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/group/tanukh.md}
 ---
 ## Overview
-Tanukh is a tribe whose lineage al-Mas'udi gives as follows: Tanukh ibn Malik ibn Fahm ibn Taym al-Lat ibn al-Azd ibn Wabara ibn Tha'laba ibn Hulwan ibn Imran ibn al-Hafi ibn Qudaa ibn Malik ibn Himyar. {cite:muruj-al-dhahab p.425}
+Tanukh is a tribe whose lineage is given by Al-Mas'udi as follows: Tanukh bin Malik bin Fahm bin Taym Al-Lat bin Al-Azd bin Wabara bin Thalaba bin Halwan bin Imran bin Al-Hafi bin Al-Quda bin Malik bin Al-Himyar. {cite:muruj-al-dhahab p.425}
 
-## Their kings
-Al-Mas'udi reports that the first to rule over Tanukh was al-Nu'man ibn Amr ibn Malik, then his son Amr, then al-Hawari ibn al-Nu'man. He says that no one else ruled over Tanukh besides them. {cite:muruj-al-dhahab p.425}
+## Their Kings
+Al-Mas'udi narrates that the first to rule Tanuh was al-Nu'man ibn Amr ibn Malik, then his son Amr, and then al-Hawari ibn al-Nu'man. He says no one ruled Tanakh except them. {cite:muruj-al-dhahab p.425}
 
-Then Salih came to Syria, overcame Tanukh and became Christian. {cite:muruj-al-dhahab p.425}
+Then Salih came to Syria, defeated Tanoch, and became a Christian. {cite:muruj-al-dhahab p.425}
 
-Not covered here: the dates, and a second source for what precedes. A second source is needed.
+Not covered here: dates, and a secondary source for the above. A second source is needed.
