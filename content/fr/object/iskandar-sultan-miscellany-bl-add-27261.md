@@ -2,20 +2,15 @@
 id: object/iskandar-sultan-miscellany-bl-add-27261
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-status:
-  review: published
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-object-7
-  source: content/en/object/iskandar-sultan-miscellany-bl-add-27261.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/object/iskandar-sultan-miscellany-bl-add-27261.md}
 ---
 ## Résumé
-Le recueil d’Iskandar Sultan est un manuscrit de petit format réalisé pour lui à [[place/shiraz|Chiraz]] vers 1410–1411, à l’apogée de son académie ; il est conservé à la British Library sous la cote Add. 27261. {cite:titley-persian-miniature-painting-1983 p. 222} {cite:titley-persian-miniature-painting-1983 p. 233} Norah Titley dit que les enlumineurs d’Iskandar Sultan étaient alors inégalés dans l’invention des motifs et l’utilisation de la couleur et de l’or. {cite:titley-persian-miniature-painting-1983 p. 233}
+La collection Iskandar Sultan se compose de petits manuscrits réalisés pour lui au cours de l'année [[place/shiraz|Shiraz]] Vers 1410–1411 apr. J.-C., lorsque la collection atteignit son apogée, cette œuvre fut conservée à la Bibliothèque anglaise sous l'Add. 27261. {cite:titley-persian-miniature-painting-1983 p. 222} {cite:titley-persian-miniature-painting-1983 p. 233} Nora Titley déclara que la figure décorative d'Iskender Sultan à cette époque était inégalée en design, en couleur et en or. {cite:titley-persian-miniature-painting-1983 p. 233}
 
-## Ses bordures
-Les bordures de certaines pages contiennent de petits dessins légèrement peints de sujets du Shahnama et de Nizami — des guerriers combattant, Khusraw observant Shirin — bien moins nombreux que les divers motifs géométriques et d’arabesques. {cite:titley-persian-miniature-painting-1983 p. 224} Parmi eux figure ce qui est probablement le plus ancien exemple de l’[[concept/waqwaq-arabesque|arabesque waqwaq]], avec des têtes humaines et animales sur ses vrilles. {cite:titley-persian-miniature-painting-1983 p. 224} {cite:titley-persian-miniature-painting-1983 p. 233} Chaque feuillet comporte un repère triangulaire pour le pouce d’un dessin différent, et un bordeaux profond apprécié des enlumineurs d’Iskandar Sultan traverse son décor. {cite:titley-persian-miniature-painting-1983 p. 233}
+## Notes
+En marge de plusieurs pages, on trouve de petites illustrations aux couleurs vives des thèmes des poèmes de Shahnameh et Nizami, représentant des combattants combattant et perdant le contrôle de Shireen, surmontés par divers motifs géométriques et décorations de pavage. {cite:titley-persian-miniature-painting-1983 p. 224} Et ce livre contient des exemples qui sont probablement les plus anciens exemples de [[concept/waqwaq-arabesque|Couche protectrice]] Ses branches portent les têtes d'humains et d'animaux. {cite:titley-persian-miniature-painting-1983 p. 224} {cite:titley-persian-miniature-painting-1983 p. 233} Chaque feuille porte une marque triangulaire en forme de « pouce » avec un motif différent, dominée par des couleurs bordeaux foncé que j'aime des designers Iskander Sultan. {cite:titley-persian-miniature-painting-1983 p. 233}
 
-## Sa place dans une chaîne
-Des compositions du [[object/khamsa-khvaju-kirmani-bl-add-18113|manuscrit de Khvaju Kirmani]] (1396) réapparaissent dans ce recueil, dont les propres compositions servirent à leur tour de modèles durant tout le XVe siècle, dans une chaîne allant de Bagdad à Chiraz et à Hérat. {cite:titley-persian-miniature-painting-1983 p. 222} {cite:titley-persian-miniature-painting-1983 p. 223}
+## Sa localisation dans la série
+Des combinaisons de manuscrits sont répétées dans cette collection [[object/khamsa-khvaju-kirmani-bl-add-18113|Khajoo Kermani]] (1396 apr. J.-C.), qui devint plus tard un modèle tout au long du XVe siècle, dans une série s'étendant de Bagdad à Shiraz et Hérat. {cite:titley-persian-miniature-painting-1983 p. 222} {cite:titley-persian-miniature-painting-1983 p. 223}

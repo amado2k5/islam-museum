@@ -2,22 +2,19 @@
 id: building/selimiye-mosque-uskudar
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-building-14
-  source: content/en/building/selimiye-mosque-uskudar.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/building/selimiye-mosque-uskudar.md}
 ---
+
 ## Résumé
-Derrière les grandes casernes Selimiye d’Üsküdar, rive asiatique de Marmara, Selim III bâtit cette mosquée pour leurs soldats en 1803–1804, dernière et l’une des plus belles du pur baroque. {cite:freely-ottoman-architecture-2011 p.408-409}
+La mosquée Selimiye à Üsküdar se dresse juste derrière la grande caserne Selimiye sur la côte asiatique ; cette mosquée fut construite par Selim III entre 1803 et 1804 pour les soldats stationnés dans les casernes qui portent son nom. C'est la dernière et la plus belle mosquée baroque pure {cite:freely-ottoman-architecture-2011 p.408-409}.
 
 ## Description
-Très beau jardin à trois des plus beaux platanes de la ville ; galerie ouest, mihrab et minbar de marbre gris poli ; loge impériale en kiosque reprise ensuite. Külliye avec mektep, çeşme, sebil et muvakkithane de l’astronome. {cite:freely-ottoman-architecture-2011 p.409} {cite:freely-ottoman-architecture-2011 p.409}
+La mosquée est située dans un magnifique jardin parmi trois des plus beaux arbres volants de la ville ; la cour ouest, le mihrab et la chaire sont faits de marbre gris poli, et la dague (la réunion du sultan) a la forme d'un kiosque — une caractéristique distinctive qui devint la marque de fabrique des mosquées sultaniennes ultérieures {cite:freely-ottoman-architecture-2011 p.409}. Ce collège possède des bureaux, des fontaines, des fontaines et une maison de mines pour la mosquée {cite:freely-ottoman-architecture-2011 p.409}.
 
 ## Pour les jeunes visiteurs
-Derrière les casernes géantes, une petite mosquée élégante pour leurs soldats, dernière du baroque.
+Derrière la plus grande caserne ottomane d'Üsküdar se trouve une petite mosquée élégante construite par le sultan Selim III pour ses soldats — la dernière mosquée de style baroque.
 
 ## Notes de conservation
-- Source lue : Freely, *A History of Ottoman Architecture* (2011), pp. 408–409 (Selimiye Cami, Üsküdar).
-- Notice créée ici ; distincte de building/selimiye-mosque à Edirne.
+- المصدر المقروء : Freely, A History of Ottoman Architecture (2011)، ص408-409 (Selimiye Cami, Üsküdar).
+- Les cartes fabriquées dans ce lot ; ne doivent pas être confondues avec le bâtiment/mosquée de Selimiye (Edirne).

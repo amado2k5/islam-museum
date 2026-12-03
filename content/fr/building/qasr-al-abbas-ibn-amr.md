@@ -2,20 +2,16 @@
 id: building/qasr-al-abbas-ibn-amr
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-building-12
-  source: content/en/building/qasr-al-abbas-ibn-amr.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/building/qasr-al-abbas-ibn-amr.md}
 ---
-## Vue d’ensemble
-Palais entre Sinjar et Nasibin, bâti par al-Abbas ibn Amr al-Ghanawi des gens de Tall Sayyar. {cite:umari-masalik-1924 p. 245-248}
+## Vue d'ensemble
+Un palais entre Sinjar et Nasbin, construit par al-Abbas ibn Amr al-Ghanawi de Tell Sayyar. {cite:umari-masalik-1924 p. 245-248}
 
-## Son bâtisseur
-Bâtisseur d’al-Raqqa et Ras al-Ayn, originaire de la forteresse de Maslama ibn Abd al-Malik ibn Marwan, il gouverna al-Yamama et Bahrayn. Al-Mu’tadid l’envoya contre les Qarmates avec dix mille cavaliers ; tous périrent, lui seul fut épargné. {cite:umari-masalik-1924 p. 245-248}
+## Sa construction
+Il fut le bâtisseur de Raqqa et de Ras al-Ain, issu de la forteresse de Maslamah ibn Abd al-Malik ibn Marwan, et régna sur al-Yamama et Bahreïn. L'agresseur l'envoya contre Qaramita avec dix mille cavaliers ; tous furent tués, et il réussit seul. {cite:umari-masalik-1924 p. 245-248}
 
-## Les écrits sur le palais
-Le palais devint support d’exhortations. Sayf al-Dawla y écrivit de sa main en 331 H ; dessous, al-Ghadanfar ibn al-Hasan ibn Ali ibn Hamdan écrivit en 362, puis al-Muqallid ibn al-Musayyab ibn Rafi’ en 388. {cite:umari-masalik-1924 p. 245-248}
+## Ce qui est écrit dans le palais
+Le palais devint une scène de sermons. Saif al-Dawla y écrivit de sa propre écriture en 331 H, et en dessous figure l'inscription al-Ghadanfar ibn al-Hasan ibn Ali ibn Hamdan en 362 H, puis al-Maqalid ibn al-Musayyib ibn al-Rafi'i en 388 H. {cite:umari-masalik-1924 p. 245-248}
 
-Son fils Qarwash y écrivit en 401. Résolu à le démolir comme lieu de mauvais augure, il le laissa finalement debout. {cite:umari-masalik-1924 p. 245-248}
+Puis son fils Qurash écrivit en 401 H. Il décida de démanteler la lettre, disant qu'il s'agissait de richesse, mais il la laissa en place. {cite:umari-masalik-1924 p. 245-248}

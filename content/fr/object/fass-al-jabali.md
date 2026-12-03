@@ -2,17 +2,13 @@
 id: object/fass-al-jabali
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-object-5
-  source: content/en/object/fass-al-jabali.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/object/fass-al-jabali.md}
 ---
-## Vue d’ensemble
-Une gemme de rubis rouge du trésor califal, connue sous le nom d’al-Jabali. Al-Musta’in la fit sortir en 248 H. {cite:muruj-al-dhahab p.548-549}
+## Vue d'ensemble
+Une gemme rouge rubis provenant du trésor du califat, connue sous le nom d'al-Jabali. Extraite par Al-Musta'in en 248 H. {cite:muruj-al-dhahab p.548-549}
 
-## Son histoire
-Al-Mas’udi dit qu’al-Rashid l’acheta pour quarante mille dinars et y fit graver son nom, Ahmad. Il rapporte qu’elle passa entre les mains des rois portant le titre de Kisra, et qu’aucun roi ne la grava sans périr de mort violente, si bien que son successeur effaçait la gravure en la grattant. {cite:muruj-al-dhahab p.548-549}
+## L'histoire
+Al-Mas'udi raconta qu'Al-Rashid acheta l'inscription pour quarante mille dinars et l'écrivit sous le nom d'Ahmad. Il est mentionné qu'elle passa entre les mains des rois de Kasra, et qu'aucun roi n'y fut gravé sans mourir tragiquement, si bien que la personne suivante effaça l'inscription. {cite:muruj-al-dhahab p.548-549}
 
-Il la décrit comme brillant la nuit à la manière d’une lampe, avec des figures qui y apparaissent. Elle reparut à l’époque d’al-Muqtadir, puis sa trace se perdit. {cite:muruj-al-dhahab p.548-549}
+Il la décrivit comme la lumière d'une lampe qui s'illumine la nuit, avec les formes qui y apparaissent. Elle apparut à l'époque d'Al-Muqtadir, puis ses traces disparurent. {cite:muruj-al-dhahab p.548-549}

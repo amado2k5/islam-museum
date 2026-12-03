@@ -2,15 +2,12 @@
 id: building/rac-bath-buda
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-building-13
-  source: content/en/building/rac-bath-buda.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/building/rac-bath-buda.md}
 ---
-## Vue d’ensemble
-Le bain Tabakhane (« tannerie »), actuel Rác, doit son nom au quartier ottoman des tanneurs, Tabán. Bâti dans les années 1560, acheté par Sokollu Mustafa Pacha au cadi de Pest Mevlana Hasan Efendi puis doté en fondation, il dispose comme les autres bains de Buda ses iwans autour d’un bassin octogonal. {cite:yilmaz-ottoman-architecture-hungary-2024 p. 43} {cite:yilmaz-ottoman-architecture-hungary-2024 p. 43}
+## Vue d'ensemble
+Tap Bath (« Usine de tannage de cuir ») a été nommée d'après le district ottoman de tannage (Taban) où se trouvait la ville, et est aujourd'hui connue sous le nom de Rak Bath. {cite:yilmaz-ottoman-architecture-hungary-2024 p. 43} Le bain fut construit dans les années 1660, acheté par Sokolu Mustafa Pacha auprès de Qazi Best, Mawlana Hasan Efendi, et financé ; comme d'autres bains bouddhistes, ce bain fut conçu avec un iwan entourant une piscine octogonale. {cite:yilmaz-ottoman-architecture-hungary-2024 p. 43}
 
-## Aujourd’hui
-De nombreux voyageurs prêtaient à ses eaux la guérison de maladies. Très endommagé durant la Seconde Guerre mondiale, restauré puis joint à un grand complexe thermal, il est masqué dehors par les nouveaux bâtiments. {cite:yilmaz-ottoman-architecture-hungary-2024 p. 43}
+## Aujourd'hui
+De nombreux voyageurs rapportent que son eau guérit de nombreuses maladies. Le bâtiment a été gravement endommagé pendant la Seconde Guerre mondiale, restauré et relié à un vaste complexe thermique, et il est impossible de voir de l'extérieur en raison des nouveaux bâtiments à proximité. {cite:yilmaz-ottoman-architecture-hungary-2024 p. 43}

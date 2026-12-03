@@ -2,23 +2,19 @@
 id: object/baylatan-of-tulaytula
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-object-3
-  source: content/en/object/baylatan-of-tulaytula.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/object/baylatan-of-tulaytula.md}
 ---
-## Vue d’ensemble
-Deux bassins (baylatan) à [[place/tulaytula|Tolède]], qu’al-Maqqari comptait parmi les merveilles d’al-Andalus. Ils furent fabriqués par Abd al-Rahman, nommé Abu al-Qasim Abd al-Rahman al-Zarqal dans la copie de Rabat. {cite:nafh-tib-maqqari p.242-244}
+## Résumé
+de Bilton (bassin) [[place/tulaytula|Toledo]] Al-Maqri les considérait comme l'un des objets rares en Andalousie. Ces œuvres furent créées par Abd al-Rahman, qui est Abu al-Qasim Abd al-Rahman al-Zarqal dans le manuscrit de Rabat. {cite:nafh-tib-maqqari p.242-244}
 
 ## Fabrication
-Il entendit parler d’un talisman dans la ville d’Aryn, au pays de l’Inde, qui tourne avec son doigt de l’aube au coucher du soleil. Il les fabriqua donc dans une maison creuse au milieu du grand fleuve, à la porte des Tanneurs. {cite:nafh-tib-maqqari p.242-244}
+Il reçut la nouvelle d'un talisman dans la ville aryenne en Inde, où il tournait du bout des doigts de l'aube au coucher du soleil. Il le fit dans une maison creuse au fond de la Grande Rivière près de Bab al-Dabbaghin. {cite:nafh-tib-maqqari p.242-244}
 
-## Leur fonctionnement
-Ils se remplissent et se vident avec la croissance et la décroissance de la lune, d’environ un demi-septième par jour et nuit. Ils sont pleins la quinzième nuit, et il n’y reste rien la vingt-neuvième. Si quelqu’un y verse de l’eau, ils l’absorbent ; si quelqu’un les vide, ils se remplissent aussitôt. {cite:nafh-tib-maqqari p.242-244}
+## Leurs œuvres
+Ils se remplissent et reculent à mesure que la lune se lève ou se couche, sept heures trente pendant le jour et la nuit. Ils se remplissent à la quinzième nuit, et rien ne reste à la vingt-neuvième nuit. Quiconque la rend rouge d'eau, elle l'avale, et quiconque la vide, elle est remplie à partir de ce moment-là. {cite:nafh-tib-maqqari p.242-244}
 
 ## Leur fin
-Ils subsistèrent jusqu’à la prise de Tolède par le roi chrétien. Alphonse ordonna d’en arracher un pour découvrir d’où venait l’eau. Il fut arraché en 528 H, et leur mouvement s’arrêta. {cite:nafh-tib-maqqari p.242-244}
+Ils continuèrent jusqu'à ce que les chrétiens prennent le contrôle de Tolède, alors les Finlandais ordonnèrent que l'un d'eux soit emmené afin qu'il puisse découvrir d'où provenait l'eau. Ils furent retirés en 528 H, et leur mouvement fut stoppé. {cite:nafh-tib-maqqari p.242-244}
 
-Un autre récit dit que leur dégradation fut causée par l’astrologue juif Hatin ibn Rabwa, qui promit de les faire se remplir le jour et se vider la nuit ; après l’arrachement de l’un d’eux, il ne put le rétablir. {cite:nafh-tib-maqqari p.242-244}
+D'autres documents mentionnent que la cause de leur corruption était la mine juive de Hitin ibn Rabwah, qui promit de la remplir pendant la journée et de se retirer la nuit. Lorsque l'une d'elles fut retirée, il ne put la rendre. {cite:nafh-tib-maqqari p.242-244}
