@@ -2,28 +2,29 @@
 id: person/amir-kabir
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/amir-kabir.md}
 ---
 
-# Amir Kabir
+# Pangeran Agung
 
 ## Summary
-Amir Kabir — Mirza Taghi Khan-e Farahani (9 January 1807 – 10 January 1852) — was the chief minister of Naser al-Din Shah from 1848 to 1851 and the most capable and innovative figure of the Qajar period. In three years he rebuilt the state's finances, army and administration, founded the Dar ol-Fonun college and the official newspaper Vaqaye'-ye Ettefaqiyeh, and made enemies at court and among the clergy whose privileges he cut; dismissed and exiled to Kashan, he was murdered in the Fin Garden on the young Shah's order. {cite:wikipedia-amir-kabir-en}
+Seorang pangeran besar — Mirza Taqi Khan Farahani (9 Januari 1807 – 10 Januari 1852) — perdana menteri Naser al-Din Shah dari tahun 1848 hingga 1851, dan sosok paling dihormati serta inovatif pada era Qajar. Dalam tiga tahun, ia membangun kembali keuangan, militer, dan administrasi negara, mendirikan sekolah Dar al-Funoon dan surat kabar resmi "Vaqae'i Itfaqih," serta membuat musuh untuknya di istana dan di kalangan ulama yang melanggar hak istimewa mereka; ia digulingkan dan diasingkan ke Kashan serta dibunuh di Hammam Bagh Fin atas perintah Shah muda. {cite:wikipedia-amir-kabir-en}
 
-The day of his death is split across the sources: the English article gives 10 January 1852, while Wikidata carries 9 January 1852 on a Britannica reference. This record follows the article, with the variant stated. {cite:wikidata-amir-kabir} {cite:wikipedia-amir-kabir-en}
+Tanggal kematiannya dibagi ke beberapa sumber: artikel bahasa Inggris mencatat 10 Januari 1852, sementara Wikidata mencatat 9 Januari 1852, mengutip Britannica. Catatan ini mengikuti artikel dengan bacaan lain yang disebutkan. {cite:wikidata-amir-kabir} {cite:wikipedia-amir-kabir-en}
 
-## Rise
-He was born at Hazaveh, in the Farahan district near Arak, the son of Karbalayi Mohammad Qorban, a cook who rose to steward in the household of the minister Qa'em-Maqam Farahani; the boy was educated in that household alongside the minister's children. He served on missions to Russia and to the Ottoman lands, and as tutor to the crown prince Naser al-Din in Azerbaijan. When the prince became Shah in 1848, Mirza Taghi Khan was made chief minister — shakhs-e avval, the first person of the state — with the titles Amir-e Nezam and, in time, Amir Kabir, the Great Commander. {cite:wikipedia-amir-kabir-en}
+## Asal-usul dan kebangkitannya
+Ia lahir di Hazawa dari wilayah Farahan dekat Arak, putra Karbala'i Muhammad Qurban, seorang juru masak yang naik menjadi wakil Dar al-Wazir, wakil Farahani, di mana ia belajar saat masih anak-anak bersama putra-putra menteri. Ia bertugas dalam misi ke Rusia dan tanah Ottoman serta menjadi guru bagi Putra Mahkota Nasir al-Din di Azerbaijan. Ketika ia menjadi pangeran Shah pada tahun 1848, ia mengangkat Mirza Taqi Khan sebagai perdana menteri — 'orang terkemuka' di negara bagian — dan diberi gelar Amir Nizam lalu emir agung, yang berarti pangeran agung. {cite:wikipedia-amir-kabir-en}
 
-## The reforms
-His ministry balanced the budget by cutting court pensions and reordering taxation, reformed the army and founded military industries, and regularised the administration and the judiciary. His two foundations outlived him: the Dar ol-Fonun, opened in Tehran to teach medicine, engineering, military science and languages with European and Persian instructors, and the newspaper Vaqaye'-ye Ettefaqiyeh, among the first Persian newspapers. He also issued an edict against ornate, formula-laden official prose, from which a plainer modern Persian administrative style is dated. {cite:wikipedia-amir-kabir-en}
+## Reformasinya
+Kementeriannya menyeimbangkan anggaran dengan memotong pensiun istana dan mengatur ulang pajak, mereformasi militer, mendirikan industri militer, serta merestrukturisasi administrasi dan peradilan. Dua yayasan utamanya tetap ada: Dar al-Funoon di Teheran, untuk pengajaran kedokteran, teknik, ilmu militer, dan bahasa dengan guru-guru Eropa dan Persia, serta surat kabar "Vaqa'i' Etfaqih," salah satu surat kabar Persia paling awal. Ia juga mengeluarkan perintah terhadap prosa formal yang rumit dan rumus, mendokumentasikan gaya administrasi Persia yang lebih sederhana dan modern. {cite:wikipedia-amir-kabir-en}
 
-## Religion as policy
-His government suppressed the Babi upheavals of 1848–51, and in 1850 he ordered the execution of the Bab; at the same time he sought to curb the political power of the clergy and moved to prohibit ta'ziyeh performances and ritual self-flagellation, which brought him the ulama's enmity. These were acts of state by a minister who treated religious movements and clerical privilege alike as questions of order; the sources record the policy and make no statement of a school of his own. {cite:wikipedia-amir-kabir-en}
+## Agama adalah politik
+Pemerintahannya menumpas pemberontakan Bábí pada tahun 1848-51, dan pada tahun 1850 ia memerintahkan eksekusi Báb; pada saat yang sama, ia berusaha membatasi pengaruh politik para rohaniwan dan mencegah persembahan belasungkawa serta ritual pemukulan tubuh, sehingga menimbulkan permusuhan dari para cendekiawan. Ini adalah tindakan negara dari menteri yang bertanggung jawab atas gerakan keagamaan dan hak istimewa rohaniwan baik sebagai urusan ketertiban; sumber politik tidak mencatat apa pun tentang doktrinnya sendiri. {cite:wikipedia-amir-kabir-en}
 
-## Fall and death
-The coalition of notables he had excluded, in which the queen mother Mahd-e Olia was active, persuaded the Shah that Amir Kabir aimed at the throne. In November 1851 he was dismissed and exiled to Kashan, whose governorship was his last post; on 10 January 1852 he was murdered in the Fin Garden bathhouse on the Shah's order. Through his marriage to Ezzat ed-Dowleh, the Shah's sister, he had been the Shah's brother-in-law; his daughter Taj ol-Molouk married Naser al-Din's son Mozaffar ad-Din, making Amir Kabir the grandfather of Mohammad Ali Shah. {cite:wikipedia-amir-kabir-en} {cite:wikidata-amir-kabir}
+## Kejatuhan dan kematiannya
+Aliansi para tokoh penting yang ia keluarkan, terutama Ratu Ibu Mahd Alia, meyakinkan Shah bahwa seorang emir besar menginginkan tahta. Pada November 1851, ia digulingkan dan diasingkan ke Kashan, yang pemerintahannya tetap menjadi posisi terakhirnya; pada 10 Januari 1852, ia dibunuh di Hammam Bagh Fin atas perintah Shah. Menantunya Shah—yang menikah dengan Izzat al-Dawla, saudara perempuan Shah—adalah menantunya; putrinya Taj al-Mulk menikah dengan Muzaffar al-Din, putra Nasir al-Din, dan menjadi pangeran agung, kakek Muhammad Ali Shah bagi ibunya. {cite:wikipedia-amir-kabir-en} {cite:wikidata-amir-kabir}
 
 ## Sources
-- The defined source entities cited above, recorded in `data/source/`.
-- Revisions of this article must be dated, and must name the source that changed each fact.
+- Entitas sumber daya yang didefinisikan di atas, terdaftar di `data/source/`.
+- Revisi artikel ini harus diberi tanggal dan menyebutkan sumber yang mengubah setiap insiden.

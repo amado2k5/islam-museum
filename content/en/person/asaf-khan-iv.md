@@ -2,23 +2,24 @@
 id: person/asaf-khan-iv
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/asaf-khan-iv.md}
 ---
 
-# Asaf Khan IV
+# Abu al-Hasan Asif Khan
 
 ## Summary
 
-Abu'l-Hasan Asaf Khan (c. 1569 – 12 June 1641) was a Mughal noble of Persian origin who became one of the most powerful men of the empire under Jahangir and Shah Jahan.{cite:wikipedia-asaf-khan-iv-en} He was the son of Mirza Ghiyas Beg, the elder brother of Nur Jahan, and the father of Arjumand Banu Begum, known after her marriage to Shah Jahan as Mumtaz Mahal.{cite:wikipedia-asaf-khan-iv-en}{cite:findly-nur-jahan-1993}
+Abu al-Hasan Asaf Khan (sekitar 1569 – 12 Juni 1641) adalah seorang bangsawan Mongol keturunan Persia, yang menjadi salah satu negarawan paling berkuasa selama masa pemerintahan Jahangir dan Shah Jahan.{cite:wikipedia-asaf-khan-iv-en} Ia adalah putra Mirza Ghiyath Beg, kakak laki-laki Nur Jahan, dan ayah dari Arjumand Banu Bek, yang dikenal setelah menikah dengan Shah Jahan sebagai Mumtaz Mahal.{cite:wikipedia-asaf-khan-iv-en}{cite:findly-nur-jahan-1993}
 
-## Family and early life
+## Kehidupan Awal dan Keluarga
 
-Asaf Khan was born around 1569 into a Persian family; his father Mirza Ghiyas Beg had held office at the court of Shah Ismail II before the family moved to India.{cite:wikipedia-asaf-khan-iv-en} The articles disagree on his birthplace: the English article gives Safavid Iran, while the Arabic and Urdu articles give Kandahar.{cite:wikipedia-asaf-khan-iv-en}{cite:wikipedia-asaf-khan-iv-ar}{cite:wikipedia-asaf-khan-iv-ur} He married Diwanji Begum, a daughter of Khwaja Ghias-ud-din of Qazvin, and his daughter Arjumand Banu Begum married Prince Khurram, the future Shah Jahan, in 1612.{cite:wikipedia-asaf-khan-iv-en}
+Asif Khan lahir sekitar tahun 1569 dari keluarga Persia, dan ayahnya, Mirza Ghiyath Beg, pernah memegang jabatan di istana Shah Ismail II sebelum keluarganya pindah ke India.{cite:wikipedia-asaf-khan-iv-en} Artikel-artikel tersebut berbeda dalam tempat lahirnya: artikel dalam bahasa Inggris menyebut Iran Safavid, sementara artikel Arab dan Urdu menyebutkan Kandahar.{cite:wikipedia-asaf-khan-iv-en}{cite:wikipedia-asaf-khan-iv-ar}{cite:wikipedia-asaf-khan-iv-ur} Diwanji Bekum, putri Khwaja Ghiyath al-Din al-Qazwini, menikah, dan putrinya Arjumand Banu Bekum kemudian menikah dengan Pangeran Khurram, Shah Jahan, pada tahun 1612.{cite:wikipedia-asaf-khan-iv-en}
 
-## At Jahangir's court
+## Di Jahangir Tile
 
-Asaf Khan entered Mughal service and rose through the ranks, receiving a military rank at Jahangir's court in 1607.{cite:wikipedia-asaf-khan-iv-en} After his sister Nur Jahan married Jahangir in 1611 his influence grew, and he was appointed the emperor's vakil-i mutlaq, his plenipotentiary deputy.{cite:wikipedia-asaf-khan-iv-en}{cite:findly-nur-jahan-1993} In 1615 he was granted arms and a standard with a higher rank, and in 1619 Jahangir gave him charge of the royal prince.{cite:wikipedia-asaf-khan-iv-en} At Lahore he entertained Jahangir with lavish feasts at his residence there.{cite:wikipedia-asaf-khan-iv-en}
+Asif Khan masuk dinas Mughal dan naik pangkat, mencapai pangkat militer pada tahun 1607 di istana Jahangir.{cite:wikipedia-asaf-khan-iv-en} Setelah saudara perempuannya, Nur Jahan, menikah dengan Jahangir pada tahun 1611, pengaruhnya meningkat, dan ia diangkat sebagai wakil absolut kaisar.{cite:wikipedia-asaf-khan-iv-en}{cite:findly-nur-jahan-1993} Pada tahun 1615, ia dianugerahi panji dan genderang, dan pangkatnya dinaikkan. Pada tahun 1619, Jahangir mempercayakan kepadanya perlindungan pangeran kerajaan.{cite:wikipedia-asaf-khan-iv-en} Ia biasa menghadiri jamuan mewah untuk Jahangir di Lahore di kediamannya di sana.{cite:wikipedia-asaf-khan-iv-en}
 
-## Grand vizier and death
+## Menteri Agung dan Kematiannya
 
-When Jahangir died in 1627, Asaf Khan orchestrated the enthronement of the puppet emperor Dawar Bakhsh in order to secure Shah Jahan's eventual accession.{cite:wikipedia-asaf-khan-iv-en} Shah Jahan rewarded him with appointment as grand vizier, and he remained in office until his death.{cite:wikipedia-asaf-khan-iv-en} He was known for his interest in architecture and built himself a garden residence in Lahore.{cite:wikipedia-asaf-khan-iv-en} He died on 12 June 1641 and was buried in his tomb at Shahdara Bagh in Lahore, across the Ravi from Jahangir's tomb.{cite:wikipedia-asaf-khan-iv-en}
+Setelah kematian Jahangir pada tahun 1627, Asaf Khan mengatur pelantikan Dawar Bakhsh sebagai kaisar Tyre untuk memastikan Shah Jahan akhirnya naik takhta.{cite:wikipedia-asaf-khan-iv-en} Shah Jahan memberinya penghargaan dengan mengangkatnya sebagai Wazir Agung, dan ia tetap menjabat hingga wafat.{cite:wikipedia-asaf-khan-iv-en} Ia dikenal karena minatnya pada arsitektur, sehingga ia membangun markas taman untuk dirinya sendiri di Lahore.{cite:wikipedia-asaf-khan-iv-en} Ia meninggal pada 12 Juni 1641, dan dimakamkan di makamnya di Shahdra Bagh, Lahore, dekat makam Jahangir di seberang Sungai Ravi.{cite:wikipedia-asaf-khan-iv-en}

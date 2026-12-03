@@ -1,14 +1,15 @@
 ---
 id: person/amr-ibn-qamia
 lang: en
-source_lang: en
-translators: ["Claude Code (claude-haiku-5-5)"]
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/amr-ibn-qamia.md}
 ---
 ## Overview
-'Amr ibn Qami'a was a pre-Islamic Arab poet of the Bakr group, of the Kays ibn Tha'laba branch. {cite:encyclopaedia-of-islam-2 vol. 1 p. 474}
+Amr ibn Qumay'ah adalah seorang penyair pra-Islam dari Bakr, dari cabang Kays ibn Tha'labah. {cite:encyclopaedia-of-islam-2 vol. 1 p. 474}
 
-## Life
-The only biographical details the sources give concern his quarrels with his uncle Marthad ibn Sa'd, whose wife tried to seduce him, and his journey to Byzantium with Imru' al-Qays. Ibn Qutayba places him in the household of Hujr, the father of Imru' al-Qays; al-Aghani says the two poets met when 'Amr was already old. He died in Byzantine territory, around 530-540 CE. {cite:encyclopaedia-of-islam-2 vol. 1 p. 474}
+## Kehidupannya
+Hanya cerita yang diketahui tentang perselisihannya dengan pamannya Mirthad ibn Sa'd, yang istrinya mencoba mendekati, dan perjalanannya ke Bizantium bersama Imru' al-Qais. Narasi Ibn Qutaybah menempatkannya di rumah Hajar Abu Imru' al-Qais, dan lagu-lagu tersebut mengatakan bahwa kedua penyair itu bertemu ketika Amr sudah tua di usia tua. Ia meninggal di tanah Bizantium sekitar tahun 530–540 M. {cite:encyclopaedia-of-islam-2 vol. 1 p. 474}
 
-## Poetry and transmission
-His poems, collected by the philologists of the second/eighth century, were often quoted by critics who admired their delicacy and simplicity. They were edited and translated into English by Charles Lyall. The family of Ibn Qami'a, also called Ibn Kamla, included 'Abd Allah (or Ma'mar) ibn Qami'a, father of the Udhri poet Jamil, and the poet Rabi'a ibn Kamla al-Sabi. {cite:encyclopaedia-of-islam-2 vol. 1 p. 474}
+## Puisi dan naratornya
+Narator mengumpulkan puisinya pada abad kedua AH, dan para kritikus sering mengutipnya yang mengagumi ketepatan dan kesederhanaannya. Kumpulan puisinya diterbitkan dan diterjemahkan ke dalam bahasa Inggris oleh Charles Lyell. Di antara keluarganya, yang juga dikenal sebagai Ibn Kamila, terdapat Abdullah (atau Mu'ammar) bin Qumayya, ayah penyair Al-Uthri Jamil, dan penyair Rabi'ah bin Kamla Al-Sibni. {cite:encyclopaedia-of-islam-2 vol. 1 p. 474}

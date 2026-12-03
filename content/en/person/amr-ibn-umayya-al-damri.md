@@ -2,13 +2,14 @@
 id: person/amr-ibn-umayya-al-damri
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/amr-ibn-umayya-al-damri.md}
 ---
-Amr ibn Umayya ibn Khuwaylid al-Damri al-Kinani, a prominent Companion and a horseman of the desert, one of the Muslims' eyes. He witnessed the events of the Sira after his Islam, and he was among those who attended the tragedy of Bi'r Ma'una with al-Mundhir ibn Muhammad, in the Muslims' grazing herd. {cite:mubarakpuri-raheeq}
+Amr ibn Umayyah ibn Khuwaylid al-Damari al-Kinani, salah satu sahabat terkemuka dan ksatria gurun, menjadi perhatian umat Muslim. Ia menyaksikan peristiwa biografi setelah ia masuk Islam dan termasuk di antara mereka yang menghadiri tragedi Bir Ma'unah bersama al-Mundhir ibn Muhammad, di antara umat Muslim. {cite:mubarakpuri-raheeq}
 
-When the two saw the birds hovering, they came and saw their companions felled in their blood, and they fought. Al-Mundhir was killed and Amr was taken prisoner. When Amir ibn al-Tufayl learned that he was of Mudar, he cut his forelock and set him free, to fulfil a vow to free a slave that his mother had made. Amr returned to Medina carrying to the Prophet the news of the martyrdom of the reciters. {cite:mubarakpuri-raheeq}
+Ketika keduanya melihat burung melayang, mereka datang dan melihat teman-teman mereka berlumuran darah, maka mereka bertarung. Al-Mundhir dibunuh dan Amr ditangkap. Ketika Amir ibn al-Tufayl mengetahui bahwa ia berasal dari Madri, ia menggores dahinya dan dibebaskan untuk memenuhi sumpah membebaskan seorang budak yang ibunya telah diputus. Amr kembali ke kota sekunder membawa kabar syahid para pembaca kepada Nabi. {cite:mubarakpuri-raheeq}
 
-Amr ibn Umayya was the Prophet's eye and a trusted diplomatic envoy. He was the one the Prophet chose as ambassador to Ashama the Negus, king of Abyssinia, carrying the letters of invitation and the matter of the marriage of Umm Habiba. He died in Medina late in the caliphate of Mu'awiya. {cite:mubarakpuri-raheeq}
+Amr ibn Umayyah adalah penunjukan Nabi dan utusan diplomatik yang dipercaya. Ia dipilih oleh Nabi sebagai duta besar untuk Ashama al-Nagus, raja Abyssinia, membawa pesan undangan dan urusan pernikahan um Habiba. Ia wafat di Madinah pada akhir kekhalifahan Muawiya. {cite:mubarakpuri-raheeq}
 
-## His mission to Mecca to kill Abu Sufyan
-Ibn Hisham relates, in a passage that Ibn Ishaq did not mention among the lists of expeditions, that after the killing of Khubayb ibn Adi the Prophet sent him to Mecca to kill Abu Sufyan ibn Harb, together with Jabbar ibn Sakhr. He was recognised in Mecca and fled. On the way he killed a Qurayshi who had glimpsed their hiding-place in a cave, took down Khubayb's wooden post and threw it into a ravine. On his way back he killed a one-eyed old man of Banu al-Dil, a spy for Quraysh, and took another man prisoner; see [[event/mission-of-amr-ibn-umayya-against-abu-sufyan|the report]]. {cite:ibn-hisham-saqqa 4/282} {cite:ibn-hisham-saqqa 4/283} {cite:ibn-hisham-saqqa 4/284}
+## Misinya ke Mekah untuk membunuh Abu Sufyan
+Ibn Hisham menceritakan, dalam sebuah bagian yang tidak disebutkan oleh Ibn Ishaq dari daftar misi, bahwa setelah pembunuhan Khabib ibn 'Ad, Nabi mengirimnya ke Mekah untuk membunuh Abu Sufyan ibn Harb bersama Jabbar ibn Sakhr. Ia diidentifikasi di Mekah dan melarikan diri. Dalam perjalanan, ia membunuh Quraisy yang melihat tempat persembunyian mereka di sebuah gua, menjatuhkan sebuah tiang kayu milik al-Khabib, dan melemparkannya ke sebuah lembah. Dalam perjalanan pulang, ia membunuh seorang pria tua dari Banu al-Dil, seorang mata-mata untuk Quraisy dengan satu mata, dan menangkap seorang pria lain; lihat [[event/mission-of-amr-ibn-umayya-against-abu-sufyan|Laporan]]. {cite:ibn-hisham-saqqa 4/282} {cite:ibn-hisham-saqqa 4/283} {cite:ibn-hisham-saqqa 4/284}

@@ -2,25 +2,26 @@
 id: person/anas-action
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/anas-action.md}
 ---
-## Summary
-Anas Action is a Saudi content creator who publishes under this name, presenting long-form YouTube videos on religion, society and general knowledge. {cite:thoughtleaders-anas-action}
+## Ringkasan
+Anas Akshin adalah seorang kreator konten asal Saudi yang menerbitkan dengan nama ini dan memposting klip panjang di kanal YouTube-nya yang membahas topik agama, masyarakat, dan pengetahuan umum. {cite:thoughtleaders-anas-action}
 
-Analytics for his channel describe it as an Arabic channel hosted by a single young male creator who produces his content independently; its first videos appeared on 18 October 2016, and the channel profile places it in Saudi Arabia. {cite:thoughtleaders-anas-action}
+Analisis menggambarkan salurannya sebagai saluran Arab yang dipresentasikan oleh seorang kreator konten muda yang memproduksi kontennya sendiri. Segmen pertamanya dimulai pada 18 Oktober 2016, dan profil saluran ini menempatkannya di Arab Saudi. {cite:thoughtleaders-anas-action}
 
-Anas Action publishes under this published name; none of the sources checked publishes a fuller legal name for him, so this entry carries the published name. {cite:youtube-anas-action} {cite:thoughtleaders-anas-action}
+Anas Action menerbitkan publikasi ini dengan nama sendiri; tidak ada sumber yang memeriksa yang menerbitkan nama hukum yang lebih lengkap untuknya, sehingga kartu ini memuat nama yang diterbitkan. {cite:youtube-anas-action} {cite:thoughtleaders-anas-action}
 
-## His content
-His video descriptions link his playlists — among them "Sirat Rasul Allah" (the Prophet's biography), "Al-Bidaya wa'l-Nihaya" and "Qasas Mukhtalifa" (assorted stories) — and his Snapchat, Instagram and Twitter accounts. {cite:youtube-anas-action}
+## Isi
+Deskripsi klip-klipnya menautkan daftar putarnya, termasuk daftar 'Biografi Utusan Tuhan', daftar 'Awal dan Akhir', daftar 'Berbagai Cerita', serta akun Snapchat, Instagram, dan Twitter-nya. {cite:youtube-anas-action}
 
-His videos treat extended religious and social topics, such as the "Depression Trade" video, in which he discusses addiction and depression and urges stepping back from distractions and turning to worship. {cite:youtube-anas-action}
+Dalam klip-klipnya, ia membahas topik agama dan sosial yang luas, seperti segmen "Trade of Depression", di mana ia membahas kecanduan dan depresi serta menyerukan pengurangan gangguan dan beralih ke ibadah. {cite:youtube-anas-action}
 
-His videos average about forty minutes according to the channel analytics, and his style is built on his own on-camera narration and storytelling treatment of historical and religious events. {cite:thoughtleaders-anas-action} {cite:youtube-anas-action}
+Menurut analisis saluran tersebut, rata-rata panjang klipnya sekitar empat puluh menit, dan gaya bicaranya terutama pada kehadiran berbicara dan penceritaan tentang peristiwa sejarah dan keagamaan. {cite:thoughtleaders-anas-action} {cite:youtube-anas-action}
 
-## Reach and audience
-His channel's analytics page records in its FAQ 5 million subscribers and 511 million total views, while its descriptive copy gives the earlier rounded figures of over 4.1 million subscribers, over 400 million views and 132 videos; all are platform figures dated to the check day (25 October 2026), not fixed facts. {cite:thoughtleaders-anas-action}
+## Dampak dan Audiens
+Halaman analitik salurannya mencatat 5 juta pelanggan dan 511 juta total tayangan di FAQ, sementara versi deskriptifnya menyebutkan angka close-up lama yang melebihi 4,1 juta pelanggan, 400 juta tayangan, dan 132 klip; semua ini adalah angka platform yang tertanggal tanggal verifikasi (25 Oktober 2026), bukan fakta tetap. {cite:thoughtleaders-anas-action}
 
-## References
-- His YouTube channel, his video descriptions and his playlists, checked 25 October 2026.
-- The ThoughtLeaders analytics page for his channel, checked 25 October 2026.
+## Referensi
+- Channel YouTube, deskripsi klip, dan playlist-nya, diverifikasi pada 25 Oktober 2026.
+- Halaman ThoughtLeaders Analytics di salurannya, diverifikasi pada 25 Oktober 2026.

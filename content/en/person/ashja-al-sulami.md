@@ -2,16 +2,17 @@
 id: person/ashja-al-sulami
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ashja-al-sulami.md}
 ---
-## Overview
-Ashja' al-Sulami, a poet. Al-Mas'udi admired his elegy for the Barmakids. {cite:muruj-al-dhahab p.367-369}
+## Ringkasan
+Saya mendorong Al-Salmi untuk menjadi penyair. Al-Mas'udi memuji eleginya untuk Barmakid. {cite:muruj-al-dhahab p.367-369}
 
-## His elegy for the Barmakids
-Al-Mas'udi quotes his ode which begins: "Now we have rested and our mounts have rested", and his lines "Yours is a Barmakid sword, keen, that was struck by a Hashimite keen sword", and "The Barmakids turned away from the world, and had they been spared of men they would not have increased." {cite:muruj-al-dhahab p.367-369}
+## Eleginya untuk Barmakeh
+Al-Mas'udi menyebutkan puisinya, yang dimulai dengan "Sekarang kita telah beristirahat dan para penunggang kita beristirahat," dan ucapannya, "Dan di dekatmu sebuah pedang Barmaki yang diayunkan dipukul oleh pedang Hasyemit Muhannad," dan perkataannya, "Anak-anak Barmak telah meninggalkan dunia, jadi jika mereka bersatu melawan rakyat, keadaannya tidak akan bertambah." {cite:muruj-al-dhahab p.367-369}
 
 ## Notes
-- The only source is al-Mas'udi and needs an additional source for his life.
+- Satu-satunya sumber adalah Al-Mas'udi; membutuhkan sumber tambahan untuk biografinya.
 
-## Encyclopaedia of Islam: the poet's career
-The Encyclopaedia of Islam entry on al-Sulami, Abu 'l-Walid, an Arab poet of the end of the second/eighth century, identifies him with this poet, as its text names his brother Ahmad, also a poet, who confined himself to erotic verse. An orphan, he settled young at Basra with his mother. When he showed talent, the Kaysites of Basra, who had had no eminent poet since the death of Bashshar ibn Burd, fabricated a Kaysite genealogy for him. After his training he went to al-Raqqa to Ja'far ibn Yahya al-Barmaki, who presented him to al-Rashid, and from then on he was the panegyrist of the caliph and his entourage, including the Barmakids, al-Qasim ibn al-Rashid, al-Amin, al-Fadl ibn al-Rabi' and Muhammad ibn Mansur ibn Ziyad. Most of his surviving work is panegyric, widely circulated through the Kaysites of Basra; there are a few funeral orations, notably for al-Rashid. {cite:encyclopaedia-of-islam-2 vol. 1 p. 746}
+## Ensiklopedia Islam: Perjalanan Penyair
+Entri al-Sulami tentang Abu al-Walid muncul dalam Ensiklopedia Islam, seorang penyair Arab dari akhir abad kedua AH (abad kedelapan M), dan ia diperkenalkan oleh penyair ini sendiri, menyebut saudaranya Ahmad, yang juga seorang penyair, tetapi hanya mencintai puisi. Ia adalah yatim piatu, sehingga ia menetap muda di Basra bersama ibunya. Ketika tanda-tanda bakat muncul dalam dirinya, suku Qaysi di Basra, yang tidak memiliki penyair terkemuka sejak kematian Bashar ibn Burd, menciptakan garis keturunan Qaysi untuknya. Setelah menyelesaikan pelatihannya, ia pergi ke Raqqa kepada Ja'far ibn Yahya al-Barmaki, yang memperkenalkannya kepada al-Rashid. Sejak saat itu, ia menjadi puji khalifah dan rombongannya, termasuk Barmakid, al-Qasim ibn al-Rashid, al-Amin, al-Fadl ibn al-Rabi', dan Muhammad ibn Mansur ibn Ziyad. Sebagian besar puisinya yang masih ada adalah pujian, yang menyebar berkat Qaysi di Basra; ia juga menulis beberapa elegi, terutama dalam Al-Rashid. {cite:encyclopaedia-of-islam-2 vol. 1 p. 746}

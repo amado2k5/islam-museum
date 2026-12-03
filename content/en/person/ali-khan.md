@@ -2,31 +2,32 @@
 id: person/ali-khan
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ali-khan.md}
 ---
 
-# Ali Khan
+# Muhammad Ali Khan
 
-## Summary
+## Ringkasan
 
-Pir-o-Murshid Muhammad Ali Khan (7 July 1881 – 29 September 1958) was an Indian musician and Sufi teacher who led the International Sufi Movement from 1948 until his death.{cite:wikipedia-ali-khan-en} He was a second cousin of Inayat Khan, the movement's founder — the grandson of Inayat's grandfather, and therefore, by Indian custom, regarded as a brother.{cite:wikipedia-ali-khan-en}
+Bir Murshid Muhammad Ali Khan (7 Juli 1881 – 29 September 1958) adalah seorang musisi dan guru Sufi India, yang memimpin gerakan Sufi global dari tahun 1948 hingga wafatnya.{cite:wikipedia-ali-khan-ar} Ia adalah sepupu kedua Inayat Khan, pendiri gerakan tersebut; ia adalah cucu dari kakek Inayat, sehingga dianggap sebagai saudaranya menurut adat India.{cite:wikipedia-ali-khan-en}
 
-## Early life and music
+## Kehidupan Awal dan Musiknya
 
-He was born in Baroda on 7 July 1881.{cite:wikipedia-ali-khan-en} Besides Indian classical music he received training in European music, and he played the trumpet, trombone and bagpipes; as a young man he was also keenly interested in physical culture and wrestling.{cite:wikipedia-ali-khan-en} In the West he continued his musical career, receiving training in operatic singing from Emma Nevada, who recognised great potential in his tenor voice, and he even appeared on the stage of La Scala.{cite:wikipedia-ali-khan-en}
+Ia lahir di Krada pada 7 Juli 1881.{cite:wikipedia-ali-khan-ar} Selain musik klasik India, ia juga mendapat pelatihan musik Eropa, memainkan terompet, trombon, dan tas, dan di masa mudanya, ia tertarik pada budaya fisik dan gulat.{cite:wikipedia-ali-khan-en} Di Barat, ia melanjutkan karier musiknya, menerima pelatihan menyanyi opera dari Emma Nevada, yang menyadari potensi suara tenornya, dan tampil di panggung La Scala.{cite:wikipedia-ali-khan-en}
 
-## Leadership of the movement
+## Kepemimpinannya dalam gerakan
 
-After Inayat Khan's death the leadership of his movement passed through other hands before Ali Khan became leader of the International Sufi Movement in 1948, a position he held until his own death ten years later.{cite:wikipedia-ali-khan-en} The Arabic article, a translation of the English text, gives the same account of his leadership.{cite:wikipedia-ali-khan-ar}
+Ia mengambil alih kepemimpinan gerakan Sufi dunia pada tahun 1948 dan tetap menjadi pemimpinnya hingga wafat sepuluh tahun kemudian.{cite:wikipedia-ali-khan-ar} Artikel Arab adalah terjemahan dari artikel bahasa Inggris, jadi dalam narasi ini mereka berbagi sumber yang sama.{cite:wikipedia-ali-khan-en}
 
-## Healing
+## Penyembuhan
 
-Ali Khan was believed by some to possess a natural gift of healing, developed, they say, through his deep devotion; many stories tell of friends and mureeds (disciples) receiving help from his touch, his glance, or by prayers and absent healing.{cite:wikipedia-ali-khan-en} To their thanks he would point to heaven and reply: "Not I. God."{cite:wikipedia-ali-khan-en}
+Beberapa orang percaya bahwa Ali Khan memiliki bakat alami dalam penyembuhan yang dipupuk oleh pengabdian mendalamnya, dan banyak cerita diceritakan tentang teman dan pengikut yang menerima bantuan melalui sentuhannya, tatapannya, atau melalui doa dan penyembuhan yang tidak ada.{cite:wikipedia-ali-khan-en} Ketika mereka berterima kasih kepada-Nya, Dia akan menunjuk ke langit dan dengan rendah hati berkata: "Aku bukan Tuhan."{cite:wikipedia-ali-khan-ar}
 
-## Death and legacy
+## Kematian dan dampaknya
 
-He died on 29 September 1958 in The Hague and is buried at the Oud Eik en Duinen cemetery there; his tombstone names him Pir-o-Murshid Mohammad Ali Khan.{cite:wikipedia-ali-khan-en} Wikidata records his birth in 1881 and his death in 1958, with Islam as its only religion value.{cite:wikidata-ali-khan}
+Ia meninggal pada 29 September 1958 di Den Haag dan dimakamkan di Pemakaman Oud Ik en Donen di sana. Nama Bir Murshid Muhammad Ali Khan terukir di batu nisannya.{cite:wikipedia-ali-khan-ar} Entri Wikidata mencatat kelahirannya pada tahun 1881 dan kematiannya pada tahun 1958, dan nilai agamanya di dalamnya adalah Islam secara umum.{cite:wikidata-ali-khan}
 
-## References
+## Referensi
 
-{{cite:wikipedia-ali-khan-en}} {{cite:wikipedia-ali-khan-ar}} {{cite:wikidata-ali-khan}}
+{{cite:wikipedia-ali-khan-ar}} {{cite:wikipedia-ali-khan-en}} {{cite:wikidata-ali-khan}}
