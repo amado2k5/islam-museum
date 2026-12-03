@@ -2,25 +2,23 @@
 id: person/abu-marthad-al-ghanawi
 lang: en
 source_lang: ar
-translators: ["Devin, draft translation"]
-status:
-  review: draft
-provenance:
-  generated_by: "Devin"
-  model: "unknown"
-  run: companions-phase5-batch6
-  source: "{cite:ibn-hajar-isaba p.1765}"
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/abu-marthad-al-ghanawi.md}
 ---
 ## Summary
 
-Abu Marthad al-Ghanawi, named Kunaz ibn al-Husayn, an ally of Hamza. He witnessed Badr, narrated the prohibition on sitting on graves and praying toward them, and settled in Syria.
+Abu Murtad al-Ghanwi, named Kanaz ibn al-Husayn, was an ally of Hamzah. He witnessed Badr and narrated from the Prophet the prohibition of sitting on graves and praying to them, and he settled in the Levant.
 
 {cite:ibn-hajar-isaba p.1765}
 
-## In Ibn al-Athir: Usd al-ghaba
+## According to Ibn al-Athir: 'The Lion of the Jungle'
 
-Ibn al-Athir says Abu Marthad's name was Kunaz ibn Husayn ibn Yarbu' ibn Turayf ibn Kharasha ibn Ubayd ibn Sa'd ibn Awf ibn Ka'b ibn Jilan ibn Ghanm ibn Ghani ibn A'sur ibn Sa'd ibn Qays Aylan, and he gives a second line of ancestors for the same name. {cite:usd-ghaba vol. 5 p. 282} Another view gives his name as Husayn ibn Kunaz, but the first is better known. {cite:usd-ghaba vol. 5 p. 282}
+His name according to Ibn al-Athir is Kanaz ibn Husayn ibn Yarbu' ibn Tarif ibn Kharsha ibn Ubayd ibn Sa'd ibn Awf ibn Ka'b ibn Jalan ibn Ghanam ibn Ghani ibn Asr ibn Sa'd ibn Qays Aylan, and another account was mentioned for his lineage. {cite:usd-ghaba vol. 5 p. 282} It is said his name was Husayn ibn Kanaz, and the first is more famous. {cite:usd-ghaba vol. 5 p. 282}
 
-He was an ally of Hamza ibn Abd al-Muttalib and of the same age as him. {cite:usd-ghaba vol. 5 p. 282} He and his son Marthad both took part in Badr; Ibn al-Athir quotes, through Ibn Ishaq's list of the allies of Banu Hashim at Badr, that Abu Marthad Kunaz ibn Husayn ibn Yarbu' and his son Marthad ibn Abi Marthad were allies of Hamza ibn Abd al-Muttalib. {cite:usd-ghaba vol. 5 p. 282} His son Marthad was killed at al-Raji' during the Prophet's lifetime. {cite:usd-ghaba vol. 5 p. 282} Abu Marthad died in 12 AH, in Abu Bakr's lifetime as caliph, aged sixty-six, a tall man with abundant hair. {cite:usd-ghaba vol. 5 p. 282}
+He was an ally of Hamza ibn Abd al-Muttalib and was in his soil, meaning in his age. {cite:usd-ghaba vol. 5 p. 282} He and his son Murtad testified to Badr; Ibn al-Athir narrates, with his chain of transmission from Ibn Ishaq, naming those who witnessed Badr among the allies of Banu Hashim, that Abu Murtad Kanaz ibn Husayn ibn Yarbu' and his son Murtad ibn Abi Murtad were allies of Hamza ibn Abd al-Muttalib. {cite:usd-ghaba vol. 5 p. 282} His son Marthad was killed on the day of the return during the lifetime of the Messenger of God. {cite:usd-ghaba vol. 5 p. 282} Abu Murtad died in the year twelve during the lifetime of Abu Bakr at the age of sixty-six, and he was a tall, hairy man. {cite:usd-ghaba vol. 5 p. 282}
 
-Ibn al-Athir gives, through Wathila ibn al-Asqa', Abu Marthad's report that he heard the Messenger of God say not to sit on graves nor pray toward them. {cite:usd-ghaba vol. 5 p. 283} He adds that the naming of Abu Idris in the chain is a slip by Ibn al-Mubarak. {cite:usd-ghaba vol. 5 p. 283} Abu Nu'aym, Abu Umar and Abu Musa included the hadith in their works. {cite:usd-ghaba vol. 5 p. 283}
+Ibn al-Athir narrates, with his chain of transmission from Wathila ibn al-Asqa', from Abu Murtad al-Ghanawi, that he said: I heard the Messenger of Allah say: Do not sit on graves nor pray to them. {cite:usd-ghaba vol. 5 p. 283} He says that Abu Idris is mentioned in the chain of transmission and they are from Ibn al-Mubarak. {cite:usd-ghaba vol. 5 p. 283} His hadith was narrated by Abu Nu'aym, Abu Umar, and Abu Musa. {cite:usd-ghaba vol. 5 p. 283}
+
+## In the Encyclopedia of Islamic Content
+The card identifies Abu Murtad al-Ghanawi as Kanaz ibn al-Husayn as a famous companion by his kunya, one of the great companions who witnessed Badr, Uhud, the trench, and all the battlefields. It states that he died in Medina during the caliphate of Abu Bakr in the year 12 at the age of sixty-six {cite:islamenc 108/10239}.

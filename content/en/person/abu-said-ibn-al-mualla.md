@@ -2,7 +2,8 @@
 id: person/abu-said-ibn-al-mualla
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/abu-said-ibn-al-mualla.md}
 ---
 ## Summary
-Abu Said ibn al-Mu'alla al-Ansari of Medina, a Companion. His name is given as Rafi ibn Aws, or al-Harith ibn Aws. Hafs ibn Asim and Ubayd ibn Hunayn narrated from him; al-Bukhari, Abu Dawud, al-Nasa'i and Ibn Majah record him. Death 73 H as printed. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13345}
+Abu Sa'id ibn al-Mu'alla al-Ansari al-Madani, who had companionship, and it is said his name was Rafi' ibn Aws, and it is also said al-Harith. Hafs ibn Asim, Ubayd ibn Hunayn, narrated from him, and al-Bukhari, Abu Dawood, al-Nasa'i, and Ibn Majah narrated from him. (? - 73 AH). {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13345}

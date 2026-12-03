@@ -2,14 +2,15 @@
 id: person/abu-saada
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/abu-saada.md}
 ---
 ## Overview
-Abu Sa'da, a man of the Banu Abs in Kufa, mentioned in al-Baladhuri's "Futuh al-Buldan" in an account about [[person/saad-ibn-abi-waqqas|Sa'd ibn Abi Waqqas]]. {cite:futuh-buldan-maarif-1407 p.391-392}
+Abu Sa'da, a man from Banu Abs in Kufa, was mentioned in Al-Baldhuri's book "Futuh al-Buldan" in a narration about [[person/saad-ibn-abi-waqqas|Saad bin Abi Waqqas]]. {cite:futuh-buldan-maarif-1407 p.391-392}
 
 ## The report
-Al-Baladhuri relates that when people asked Abu Sa'da about Sa'd, he said that Sa'd did not divide equally nor judge justly. Sa'd prayed against him, if he was lying, that God would lengthen his life, keep him poor, blind him and expose him to trials. {cite:futuh-buldan-maarif-1407 p.391-392}
+Al-Baldhuri narrates that when people asked Abu Sa'd about Sa'd, he said Sa'd did not divide equally nor judge justly. Al-Sa'd prayed against him if he was lying, asking that God prolong his life, keep him poor, blind him, and expose him to trials. {cite:futuh-buldan-maarif-1407 p.391-392}
 
-Then Abd al-Malik ibn Umayr is reported to have seen him in the streets approaching slave-women and saying: "A great one tested; the prayer of Sa'd has struck me." {cite:futuh-buldan-maarif-1407 p.391-392}
+It is also said that Abd al-Malik ibn Umair saw him in the streets approaching the slaves and saying: "Great is the test; Saad's prayers struck me." {cite:futuh-buldan-maarif-1407 p.391-392}
 
-This is a report in al-Baladhuri, and the speaker of the claim against Sa'd is Abu Sa'da himself. It needs an additional source.
+This is a report in Al-Baldouri, and the spokesperson for the prosecution against Saad is Abu Saad himself. An additional source is needed.

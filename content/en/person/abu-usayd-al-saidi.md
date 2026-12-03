@@ -2,27 +2,25 @@
 id: person/abu-usayd-al-saidi
 lang: en
 source_lang: ar
-translators: ["Devin, draft translation"]
-status:
-  review: draft
-provenance:
-  generated_by: "Devin"
-  model: "unknown"
-  run: companions-phase5-batch5
-  source: "{cite:ibn-hajar-isaba p.1620}"
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/abu-usayd-al-saidi.md}
 ---
 ## Summary
 
-Abu Usayd al-Sa'idi, named Malik ibn Rabi'a, a Companion best known by his kunya. Ibn Hajar cross-references this entry to his biography under the names.
+Abu Asid al-Sa'idi, whose name is Malik ibn Rabi'ah, is one of the well-known companions by his kunya. Ibn Hajar refers him here to his biography in the Names section.
 
 {cite:ibn-hajar-isaba p.1620}
 
-## In Ibn al-Athir: Usd al-ghaba
+## According to Ibn al-Athir: 'The Lion of the Jungle'
 
-Ibn al-Athir gives Abu Usayd al-Sa'idi's name as Malik ibn Rabi'a, with another view that it was Hilal ibn Rabi'a, and says Malik is more widely held. {cite:usd-ghaba vol. 5 p. 13} He was an Ansari of the Khazraj, of the Banu Sa'ida, and fought at Badr. {cite:usd-ghaba vol. 5 p. 13} Ibn al-Athir gives, through Yunus from Ibn Ishaq, the list of the Banu Sa'ida who were at Badr, in which the name is Malik ibn Rabi'a ibn al-Badn. {cite:usd-ghaba vol. 5 p. 14}
+His name is according to Ibn al-Athir Malik ibn Rabi'ah, and it is said Hilal ibn Rabi'ah, and the majority is Malik. {cite:usd-ghaba vol. 5 p. 13} He was an Ansari Khazraji from Banu Sa'idah who witnessed Badra. {cite:usd-ghaba vol. 5 p. 13} In the narration of Yunus from Ibn Ishaq, regarding the naming of those who witnessed Badr from Banu Sa'idah: Malik ibn Rabi'ah ibn al-Badan. {cite:usd-ghaba vol. 5 p. 14}
 
-He is counted among the people of the Hijaz. {cite:usd-ghaba vol. 5 p. 14} Sahl ibn Sa'd transmitted that Abu Usayd, after he had gone blind, said that if God restored his sight he would show him the ravine from which the angels came out against them. {cite:usd-ghaba vol. 5 p. 14}
+It is considered among the people of the Hijaz. {cite:usd-ghaba vol. 5 p. 14} Sahl ibn Sa'd narrated from him that he said to him, blindfolded: If God had granted me my sight, I would have shown you the people from whom the angels have come out upon us. {cite:usd-ghaba vol. 5 p. 14}
 
-Abu Usayd died in 60 AH, according to Ibn al-Athir; other views give 65 and 30, and Abu Umar calls the last an error. {cite:usd-ghaba vol. 5 p. 14} It is said that he was the last of the Badr fighters to die; he was short, with abundant hair, did not change the grey of his beard, though some say he dyed it yellow, and his age is given as seventy-eight. {cite:usd-ghaba vol. 5 p. 14} Abu Nu'aym, Abu Umar and Abu Musa included his hadith in their works. {cite:usd-ghaba vol. 5 p. 14}
+Abu Asid died in the year sixty, and some say sixty-five, and others say thirty. Abu Umar said that the latter is an illusion. {cite:usd-ghaba vol. 5 p. 14} It is said he was the last to die among the Badr tribes, and he was short and hairy and did not change the gray hair of his beard. It is also said he used to turn it yellow, and he was seventy-eight years old. {cite:usd-ghaba vol. 5 p. 14} His hadith was narrated by Abu Nu'aym, Abu Umar, and Abu Musa. {cite:usd-ghaba vol. 5 p. 14}
 
-Ibn al-Athir also relays Abu Umar's rebuttal of Abu Ahmad al-Hakim's Kitab al-Kuna. Al-Hakim listed a separate Abu Usayd ibn Ali ibn Malik al-Ansari and, on Qatada's authority, made him the man whom the Prophet sent to a woman of Amir ibn Sa'sa'a to propose on his behalf when he married Zaynab bint Khuzayma, before the Prophet had seen her. Abu Umar says al-Hakim erred in this, and that the man who proposed for the Prophet was Abu Usayd al-Sa'idi. {cite:usd-ghaba vol. 5 p. 14}
+Ibn al-Athir narrates from Abu Umar a commentary on Abu Ahmad al-Hakim in the book "Al-Kuna," where al-Hakim mentioned Abu Asid ibn Ali ibn Malik al-Ansari and reported from Qatadah that the Prophet married Zaynab bint Khuzaymah and sent Abu Asid to a woman from Banu Amir ibn Sa'sa'a, who proposed to her on the spot, but the Prophet did not see her, so he made him someone other than Abu Asid al-Sa'idi. Abu Umar said that al-Hakim was deluded and erred, and that the one who addressed the Prophet was Abu Asid al-Sa'idi. {cite:usd-ghaba vol. 5 p. 14}
+
+## In the Encyclopedia of Islamic Content
+The card identifies Abu Asid al-Sa'idi, Malik ibn Rabi'ah al-Ansari al-Khazraji, as famous by his kunya (honorable nickname), and says that the most correct form is the diminutive form, and that he witnessed Badr, Uhud, and those after them, and that he carried the banner of Banu Sa'idah on the day of the conquest, and he was the last of the Badr dynasty. He has a narration. His death is dated to 40, and some say 60, and others {cite:islamenc 108/10348}.

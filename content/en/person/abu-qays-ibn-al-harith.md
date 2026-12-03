@@ -2,19 +2,20 @@
 id: person/abu-qays-ibn-al-harith
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/abu-qays-ibn-al-harith.md}
 ---
-## Overview
-Of Banu Sahm; he emigrated to Abyssinia and was killed at al-Yamama in the caliphate of Abu Bakr. {cite:ibn-hisham-saqqa 4/8}
+## Summary
+From Banu Sahm, he emigrated to Abyssinia and was killed on the day of Yamama during the caliphate of Abu Bakr. {cite:ibn-hisham-saqqa 4/8}
 
 ## In the Abyssinian emigrants chapter
-Ibn Ishaq names him among Banu Sahm in "the rest of the emigrants to Abyssinia", saying he was killed at al-Yamama in Abu Bakr's caliphate. {cite:ibn-hisham-saqqa 4/8}
+Ibn Ishaq mentioned him among Banu Sahm from the 'other Abyssinian emigrants,' and said he was killed on the day of Yamama during the caliphate of Abu Bakr. {cite:ibn-hisham-saqqa 4/8}
 
 ## In al-Isaba
-Ibn Hajar gives him his own entry in al-Isaba, no. 10476: "Abu Qays ibn al-Harith ibn Qays ibn Adi ibn Sa'd ibn Sahm, the Qurashi: he was among the first to Islam and among the emigrants to Abyssinia; he witnessed Uhud and what came after; he is the brother of Abd Allah ibn al-Harith. All of that is recorded by Muhammad ibn Ishaq, and Abu Umar transmits from Muhammad ibn Ishaq that his name was Abd Allah ibn al-Harith." {cite:ibn-hajar-isaba p.1750}
+Ibn Hajar wrote a biography of him in "Al-Isaba" numbered 10476: "Abu Qays ibn al-Harith ibn Qays ibn 'Adi ibn Sa'd ibn Sahm al-Qurashi: He was among the early converts to Islam and from the migration to Abyssinia, witnessed Uhud and those after it, and he was the brother of Abdullah ibn al-Harith; all of this was mentioned by Muhammad ibn Ishaq, and Abu Umar narrated from Muhammad ibn Ishaq that his name was Abdullah ibn al-Harith." {cite:ibn-hajar-isaba p.1750}
 
 ## Source notes and markers of doubt
-- The name "Abu Qays" is unstable in transmission: Ibn Ishaq's maghazi copies agree that Abd Allah was his brother and that the recorded name is in fact a kunya; Ibn Hajar then carries the dispute about the man of this name in the story of the verse "do not marry women your fathers married" (4:22), where calling the speaker al-Aslat was said to be an error. The disagreement is kept as reported.
+- The name 'Abu Qays' is unstable in transmission: Ibn Ishaq mentioned manuscripts from the Maghazi unanimously stating that Abdullah was his brother and that his name was his kunya; Ibn Hajar follows by citing the dispute about a man with this name in the story of the revelation of the verse (And do not marry what your fathers married to women) [An-Nisa: 22], and it is said that the description of the author as 'al-islat' is an illusion. The disagreement remains as reported.
 
 ## Tribe
-He belongs, per Ibn Ishaq, to [[group/banu-sahm|Banu Sahm]] {cite:ibn-hisham-saqqa 4/8}
+According to Ibn Ishaq, he is attributed to [[group/banu-sahm|Bani Sahm]] {cite:ibn-hisham-saqqa 4/8}

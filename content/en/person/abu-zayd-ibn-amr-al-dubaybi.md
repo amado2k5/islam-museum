@@ -2,10 +2,11 @@
 id: person/abu-zayd-ibn-amr-al-dubaybi
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/abu-zayd-ibn-amr-al-dubaybi.md}
 ---
 ## Overview
-Of the [[group/banu-dubayb|Banu Dubayb]] of Judham. He rode his horse with Shammar, with Hassan and Unayf, the two sons of Milla, to the army of Zayd ibn Haritha, then with Rifa'a ibn Zayd to the Prophet in Medina. {cite:ibn-hisham-saqqa 4/262} {cite:ibn-hisham-saqqa 4/263} He was the one who said to the Prophet, when he ordered what had been taken returned: "Release for us whoever is alive, and whoever was killed is under the sole of my foot." The Prophet said: "Abu Zayd has spoken the truth." {cite:ibn-hisham-saqqa 4/264} See [[event/raid-of-zayd-on-judham|the raid of Zayd ibn Haritha on Judham]].
+Who is it [[group/banu-dubayb|Bani Dbeib]] From Judah. He rode his horse with Shammar, with Hasan and Ainaif, sons of Mila, to the army of Zayd ibn Haritha, then with Rifa' ibn Zayd to the Prophet in Medina. {cite:ibn-hisham-saqqa 4/262} {cite:ibn-hisham-saqqa 4/263} He is the one who told the Prophet when he ordered the return of what was taken: "Release for us those who are alive, and whoever is killed will be under my feet." The Prophet said: "Abu Zayd spoke the truth." {cite:ibn-hisham-saqqa 4/264} see [[event/raid-of-zayd-on-judham|The raid of Zaid ibn Haritha on Goodham]].
 
-## Notes for researchers
-- The name of his horse and the wording of his speech come from Ibn Ishaq's report without a named chain of transmission. {cite:ibn-hisham-saqqa 4/264}
+## Notes for Researchers
+- The name of his horse and the wording of his speech are derived from Ibn Ishaq's report without a named transmission chain. {cite:ibn-hisham-saqqa 4/264}

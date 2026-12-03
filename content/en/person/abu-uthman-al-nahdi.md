@@ -1,12 +1,12 @@
 ---
 id: person/abu-uthman-al-nahdi
 lang: en
-source_lang: tr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-en-2026-12-01, source: content/tr/person/abu-uthman-al-nahdi.md}
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/abu-uthman-al-nahdi.md}
 ---
-## Abstract
-Abu Osman al-Nahdi, whose name was Abdurrahman bin Mul, narrated that on the day of al-Qadisiyyah, while herding camels in Kazimah, he encountered the Messenger of Allah. Ali narrated from Ibn Mas'ud, Hudayfah, Mansur, al-Amash, Ibn Abi Khalid, Sulayman al-Taymi, Walid ibn al-Mizab, Amr ibn Abdullah Abu Muawiya al-Nakhai, and others; he lived for one hundred and thirty years. {cite:tazkirat-al-huffaz j.1 p.65-66}
+## Summary
+Abu Uthman al-Nahdhi, whose name was Abd al-Rahman ibn Mawl, narrated that on the day of al-Qadisiyyah, while herding camels in Kazimah, he met the Messenger of Allah. Ali narrated from Ibn Mas'ud, Hudhayfah, Mansur, al-Amsh, Ibn Abi Khalid, Sulayman al-Tami, the father of ibn al-Muzab, Amr ibn Abdullah Abu Mu'awiyah al-Nakha'i, and others; he lived one hundred and thirty years. {cite:tazkirat-al-huffaz j.1 p.65-66}
 
 ## Ölümü
-Asim said that Abu Umar al-Shaybani recited the Qur'an in the Grand Mosque, and that Abu Uthman was recited to him and that he was brought to him by his own will. He said he died in the ninety-fifth year. {cite:tazkirat-al-huffaz j.1 p.66}
+Asim said that Abu Umar al-Shaybani used to meet the Qur'an in the Great Mosque, and that Abu Uthman was told that it was brought to him of his own accord. He said he died in the year ninety-five. {cite:tazkirat-al-huffaz j.1 p.66}

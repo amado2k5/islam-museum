@@ -2,24 +2,24 @@
 id: person/ahmad-ibn-al-ghamr
 lang: en
 source_lang: ar
-translators: ["Claude Code, claude-fable-5-2, translation"]
-status: { review: draft }
-provenance: { generated_by: "Claude Code", model: claude-fable-5-2, run: microsd-books-b46, source: "حلية الأولياء (دار الكتب العلمية 1988) 10/131-132" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ahmad-ibn-al-ghamr.md}
 ---
 ## Summary
-Ahmad ibn al-Ghamr al-Himsi, kept from idle play and music, strengthened with steadiness and patience. [[person/abu-nuaym-al-asbahani-ahmad|Abu Nu'aym]] gives him notice 475 in the tenth volume of [[work/hilyat-al-awliya|Hilyat al-Awliya]], on pages 131–132. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/131-132}
+Ahmad ibn al-Ghamr al-Himsi, preserved from amusement and al-zamar, supported by steadfastness and patience. Biography of him [[person/abu-nuaym-al-asbahani-ahmad|Abu Naeem]] In the tenth part of "[[work/hilyat-al-awliya|The ornament of the saints]]» (Translation 475) on pages 131 and 132. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/131-132}
 
-## The monk's exchange
-Ahmad ibn al-Ghamr said: I heard Muhammad ibn al-Mubarak al-Suri say: I asked a monk when a man reaches the reality of intimacy with God. He said: when affection is pure in him and his dealing between him and God is sincere. I asked: when does affection become pure and dealing become sincere? He said: when concern gathers and becomes one in obedience. I asked: when does concern gather into obedience? He said: when the many worries become one concern. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/132}
+## Monk Dialogue
+Ahmad ibn al-Ghamr said: I heard Muhammad ibn al-Mubarak al-Suri say: I asked a monk: When does a man truly attain intimacy with Allah? He said: When affection is purified in him, and the interaction between the servant and Allah is completed. I said: When does affection become pure and the interaction ends? He said: When worry gathers and becomes obedience. I said: When worries come together and become obedience? He said: When worries come together and become one worries. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/132}
 
-## Little food and the road to rest
-I asked: what helps against scant food? He said: scrutiny of earnings, and attention to clothing. I said: admonish me briefly. He said: eat what is lawful, and sleep wherever you like. I asked: where is the road to rest? He said: in opposing desire. I asked: when does a man find rest? He said: at the first step he takes into Paradise. I asked: by what is the road to God cut? He said: by continual vigil and thirst in the midday heat. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/132}
+## Lack of restaurants and the road to comfort
+I said: What is one to seek help for having little food? He said: By seeking to gain and looking into clothing. I said: Admonish me and be concise. He said: Everyone who is lawful and sleeps wherever you wish. I said: So where is the path to comfort? He said: It is contrary to desire. I said: When does a man find comfort? He said: At the first foot he puts in Paradise. I said: By what means does he block the path to Allah? He said: By constant staying up late and thirst in the deserts. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/132}
 
-## Signs of knowledge, ignorance and scruple
-I asked the sign of knowledge: fear and compassion. The sign of ignorance: greed and desire. The sign of scruple: flight from places of doubt. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/132}
+## Signs of Knowledge, Beauty, and Piety
+I said: What is the sign of knowledge? He said: Fear and compassion. I said: What is the sign of ignorance? He said: Greed and desire. I said: What is the sign of piety? He said: Fleeing from places of doubt. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/132}
 
-## What keeps him in this state
-I asked what kept him in this pledge. He said: I was told that whoever walks on the earth stumbles, so the fear of the wise hastened me to take refuge in the One in heaven from the trial of those on earth; I feared that the thieves of the intellect would steal my intellect. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/132}
+## He can't be reasonable
+I said: What is your mind in this pledge? He said: I heard that whoever walked on earth stumbled, so the panic of the bags rushed, so I fortified myself with the One in the heavens from the trials of those on earth; because I feared that the thieves of intellect would steal my mind. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/132}
 
-## Provision and contentment
-On food he gave an answer which is garbled in the scan; it is not recorded here. He said that good opinion of God brings rest to the soul. He then recited verses that no one who clings to the world escapes it, and that death diminished the rank of a great king by removing him from what he had. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/132}
+## Livelihood and Contentment
+He said: He who created the living with flour; regarding food, it is mentioned that He eats from the seeds of what He sows, and from having good expectations of Allah, the soul finds peace. Then he recited verses about how the world does not escape those who cling to it, and that death is the smallest measure of a great angel, so it takes him out of the depths of what he was in. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/132}

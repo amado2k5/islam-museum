@@ -2,24 +2,28 @@
 id: person/abu-said-al-khudri
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/abu-said-al-khudri.md}
 ---
 
 ## Summary
-[[person/abu-said-al-khudri|Abu Sa'id al-Khudri]] is Sa'd ibn Malik ibn Sinan al-Ansari al-Khazraji, famed by his kunya. He was found too young for [[event/battle-of-uhud|Uhud]] — his father was martyred there — and campaigned in all that came after {cite:ibn-hajar-isaba p. 563}.
+[[person/abu-said-al-khudri|Abu Saeed Al-Khudri]] He is Sa'd ibn Malik ibn Sinan al-Ansari al-Khazraji, famous by his kunyah. He belittled [[event/battle-of-uhud|Sunday]] His father was martyred by her and invaded her after her {cite:ibn-hajar-isaba p.563}.
 
-## Transmission
-He related much from the Prophet, and from Abu Bakr, Umar, Uthman, Ali and Zayd ibn Thabit; from him relate, of the Companions, Ibn Abbas, Ibn Umar, Jabir, Mahmud ibn Labid, Abu Umama ibn Sahl and Abu al-Tufayl, and of the great Successors Ibn al-Musayyab, Abu Uthman al-Nahdi, Tariq ibn Shihab and Ubayd ibn Umayr {cite:ibn-hajar-isaba p. 563}. He transmits copiously: Hanzala ibn Abi Sufyan said of his shaykhs that "he was among the most knowledgeable of the younger Companions", and al-Khatib said he was among the most excellent Companions and preserved much hadith {cite:ibn-hajar-isaba p. 563}.
+## The Novel
+He narrated much from the Prophet and from Abu Bakr, Umar, Uthman, Ali, and Zayd ibn Thabit. Among the companions were Ibn Abbas, Ibn Umar, Jabir, Mahmoud ibn Labid, Abu Umamah ibn Sahl, and Abu al-Tufayl. Among the prominent Tabi'in were Ibn al-Musayyib, Abu Uthman al-Nahdi, Tariq ibn Shihab, and Ubayd ibn Umair {cite:ibn-hajar-isaba p.563}. He was a frequent narrator of hadith. Hanzala ibn Abi Sufyan said about his teachers: "He was among the most knowledgeable of the events of the Companions." Al-Khatib said: He was among the most virtuous of the Companions and memorized many hadiths {cite:ibn-hajar-isaba p.563}.
 
-## A pledge to speak truth
-Al-Haytham ibn Kulayb relates in his Musnad that Sahl ibn Sa'd said: I pledged to the Prophet — I, Abu Dharr, Ubada ibn al-Samit, Muhammad ibn Maslama, Abu Sa'id al-Khudri and a sixth — that no blamer's blame would take us in God; the sixth begged release and was released {cite:ibn-hajar-isaba p. 563}.
+## A pledge to speak the truth
+Al-Haytham ibn Kulayb narrated in his Musnad that Sahl ibn Sa'd said: I, Abu Dharr, Ubadah ibn al-Samit, Muhammad ibn Maslamah, Abu Sa'id al-Khudri, and a sixth pledged allegiance to the Prophet, on the condition that no blame of a blamer would take us for the sake of Allah. The sixth resigned and dismissed him {cite:ibn-hajar-isaba p.563}.
 
-## Reports and narrations
-Ahmad relates through Atiyya from Abu Sa'id: "my father was killed a martyr on the day of Uhud and left us with no wealth, so I came asking the Messenger of God; when he saw me he said: 'whoever seeks self-sufficiency God suffices him, and whoever seeks to be chaste God makes him chaste', so I went back." The root of this hadith is in the two Sahihs through Ata' ibn Yazid with another story {cite:ibn-hajar-isaba p. 564}.
+## News and Narrations
+Ahmad narrated through Atiyah from Abu Sa'id who said: My father was killed as a martyr on the day of Uhud and left us without money. So I went to the Messenger of Allah to ask him, and when he saw me, he said: "Whoever becomes self-sufficient, Allah will enrich him, and whoever seeks relief, Allah will protect him." So I returned. The origin of this hadith is in the two Sahihs through Ata ibn Yazid with another story {cite:ibn-hajar-isaba p.564}.
 
-In Ibn al-Shukhayr's account, Abu Sa'id went out on the day of al-Harra and entered a cave; a Syrian came in on him and said "come out", he said "I will not come out, and if you come at me I will kill you" — Abu Sa'id set down the sword and said: "bear your own sin". The Syrian asked: are you Abu Sa'id al-Khudri? He said yes; he said: then ask forgiveness for me {cite:ibn-hajar-isaba p. 564}.
+In the narration of Ibn al-Shakhir, Abu Sa'id went out on the day of Al-Harrah and entered a raid. A Shami entered and said: Go out. He said: No, go out, and if you enter on me, I will kill you. Abu Sa'id put down his sword and said: "Speak of your sin." Al-Shami asked him: Are you Abu Sa'id Al-Khudri? He said: Yes. He said: Then ask forgiveness for me {cite:ibn-hajar-isaba p.564}.
 
-Sa'id ibn Mansur relates that they said to him: blessed are you with having seen the Messenger of God and his company; he said: "you do not know what we have wrought after him" {cite:ibn-hajar-isaba p. 564}.
+Sa'id ibn Mansur narrates that they said to him: Congratulations to you on seeing the Messenger of Allah and his companionship. He said: "You do not know what we have brought after him." {cite:ibn-hajar-isaba p.564}.
 
-## His death
-Al-Waqidi said he died in 74 AH; it is also said 64 AH. Al-Mada'ini said 63 AH, and al-Askari 65 AH {cite:ibn-hajar-isaba p. 564}.
+## His Death
+Al-Waqidi said: He died in the year 74 AH, and it is said 64 AH. Al-Mada'ini said: He died in the year 63 AH, and Al-Askari said: The year 65 AH {cite:ibn-hajar-isaba p.564}.
+
+## In the Encyclopedia of Islamic Content
+The card states that his name was Sa'd ibn Malik ibn Sinan al-Khazraji al-Khudri and that he was famous by his kunya (kunya), and that he was among the most frequent narrators of the Prophet. His first encounter was the trench, and he fought twelve battles with him. His death is dated to the year 74 {cite:islamenc 108/10183}.
