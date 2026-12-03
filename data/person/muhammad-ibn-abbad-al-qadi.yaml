@@ -10,20 +10,22 @@ summary:
   tr: "Ebu el-Kasım Muhammed bin İsmail ibn 'Abbad ibn Qurayş el-Lakhmi, Sevilla yargıcı ve Abadi devletinin kurucusuydu; halkı Yahya'ya saldırdı ve onu öldürdü, konu Muhammed'e verildi; Muhammed önce Sevilla'yı, ardından Cordoba ve diğer yerleri yönetti. Öldüğünde, oğlu el-Mu'tadid Billah Abbad onun yerine geçti {cite:shadharat-dhahab p. 253}."
   id: "Abu al-Qasim Muhammad ibn Ismail ibn 'Abbad ibn Quraysh al-Lakhmi, hakim Sevilla dan pendiri negara Abadi; rakyatnya menyerang Yahya dan membunuhnya, dan perkara itu diserahkan kepada Muhammad, yang memerintah Sevilla, kemudian memerintah Cordoba dan tempat-tempat lain. Ketika ia meninggal, putranya al-Mu'tadid Billah Abbad menggantikannya {cite:shadharat-dhahab p. 253}."
 gender: male
-died: { edtf: "1042~", hijri: "0433-05", calendar: julian, precision: month, status: tradition, derived: true, note: "توفي في جمادى الأولى سنة ثلاث وثلاثين وأربعمائة ودفن بقصر أشيلية {cite:shadharat-dhahab p. 253}." }
+died: { edtf: "1042-01-24", hijri: "0433-05-29", calendar: julian, precision: day, status: tradition, derived: true, note: "توفي يوم الأحد تاسع عشري جمادى الأولى سنة ثلاث وثلاثين وأربعمائة، أي التاسع والعشرين منه، ودفن بقصر إشبيلية {cite:shadharat-dhahab vol. 5 p. 163}؛ التحويل مشتق، وقد وافق التاريخ المحوّل يوم الأحد. وعند الزركلي أنه توفي سنة 433هـ ⁦(1041م)⁩ {cite:al-aalam vol. 6 p. 35}.", sources: [source/shadharat-dhahab, source/al-aalam] }
 roles: [ruler, jurist]
 wings: [people]
 periods: [period/abbasid-early]
 regions: [andalus-europe]
 relations:
   - { type: parent_of, target: person/al-mutadid-abbad, sources: [source/shadharat-dhahab] }
-  - { type: ruler_of, target: place/cordoba, sources: [source/shadharat-dhahab], confidence: low, note: "ar: 'أبو القاسم محمد بن إسماعيل بن عباد بن قريش اللخمي، قاضي إشبيلية ومؤسس الدولة العبادية؛ وثب أهلها على يحيى" }
+  - { type: ruler_of, target: place/cordoba, sources: [source/shadharat-dhahab, source/al-aalam], confidence: medium, note: "He took Cordoba after taking Seville. {cite:shadharat-dhahab vol. 5 p. 162} {cite:al-aalam vol. 6 p. 35}" }
+  - { type: ruler_of, target: place/seville, sources: [source/shadharat-dhahab, source/al-aalam], confidence: high, note: "Judge of Seville, made its ruler by its notables, founder of the Abbadid state there. {cite:shadharat-dhahab vol. 5 p. 162} {cite:al-aalam vol. 6 p. 35}" }
+  - { type: buried_in, target: place/seville, sources: [source/shadharat-dhahab], confidence: high, note: "Buried in the palace of Seville. {cite:shadharat-dhahab vol. 5 p. 163}" }
 provenance:
   layer: own-research
   source: "شذرات الذهب لابن العماد — الجزء الثالث، ممسوح مكتبة الحصاد (AAlexandrina-223861)، قراءة آبل فيجن"
   generated_by: "Devin (SWE-2 High) from Apple Vision OCR"
   run: lib-shadharat-batch-94
-sources: [source/shadharat-dhahab]
+sources: [source/shadharat-dhahab, source/al-aalam]
 status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 High)" }
 occupations:
   - job: job/faqih

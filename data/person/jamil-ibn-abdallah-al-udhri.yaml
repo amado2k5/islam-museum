@@ -12,16 +12,18 @@ summary:
 gender: male
 wings: [people]
 born: { edtf: "659", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: EI2 / Encyclopaedia of Islam" }
-died: { edtf: "701", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: EI2 / Encyclopaedia of Islam" }
+died: { edtf: "701", hijri: "0082", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: EI2 / Encyclopaedia of Islam" }
 relations:
-  - { type: lived_in, target: place/merv, confidence: low, note: "Associated with مرو per the record's own text; relation type pending review.", sources: [source/muruj-al-dhahab] }
+  - { type: member_of, target: group/banu-udhra, confidence: high, note: "Of the Udhra branch of Quda'a. {cite:wafayat-ayan vol. 1 p. 366}", sources: [source/wafayat-ayan] }
+  - { type: lived_in, target: place/wadi-al-qura, confidence: medium, note: "Ibn Khallikan: the dwellings of Jamil and Buthayna were in Wadi al-Qura. {cite:wafayat-ayan vol. 1 p. 366}", sources: [source/wafayat-ayan] }
+  - { type: died_in, target: place/misr, confidence: medium, note: "Died in Egypt in 82 AH on the report of the judge Harun ibn Abd Allah; another report places a visit during his last illness in Syria. {cite:wafayat-ayan vol. 1 p. 370}", sources: [source/wafayat-ayan] }
 provenance:
   layer: own-research
   source: "مروج الذهب للمسعودي ⁦(ط الدار الإفريقية/دار التحرير)⁩ ج2 ص 360"
   generated_by: "Devin (SWE-2 Medium)"
   model: "SWE-2 Medium"
   run: prose-fill-persons-batch44
-sources: [source/muruj-al-dhahab]
+sources: [source/muruj-al-dhahab, source/wafayat-ayan]
 status:
   review: published
   completeness: 3

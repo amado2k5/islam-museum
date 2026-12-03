@@ -3,6 +3,7 @@ class: person
 label: { ar: "القاضي الأعز نصر الله الأزهري" }
 names:
   - { value: "أبو الفتح نصر الله بن عبد الله بن مخلوف بن ملمس الأزهري الإسكندري الملقب القاضي الأعز", kind: full }
+  - { value: "أبو الفتح نصر الله بن عبد الله بن مخلوف بن علي بن عبد القوي بن قلاقس اللخمي الأزهري الإسكندري، الملقب القاضي الأعز", kind: full }
 summary:
   ar: "القاضي الأعز أبو الفتح نصر الله بن عبد الله الأزهري الإسكندري؛ كان سناطاً لا لحية له وشاعراً مجيداً صحب السلفي وانتفع بصحبته، ودخل اليمن وامتدح أمير عدن فأجزل عطيته ثم غرق ما معه فعاد إليه عرياناً فأنشده قصيدته التي أولها «صدرنا وقد نادى السماح بنا ردوا فعدنا إلى مغناك والعود أحمد» فأحسن إليه أيضاً؛ ترجمته في أخبار سنة سبع وستين وخمسمائة {cite:shadharat-dhahab p. 704-705}."
   en: "Qadi al-A'azz Abu al-Fath Nasrallah ibn Abdallah al-Azhari of Alexandria; poet who accompanied al-Silafi, entered Yemen and praised Aden's amir who gave lavishly — then he was shipwrecked and returned naked, reciting the ode opening 'we set out, and Generosity called to us to turn back, so we returned to your abode, and the return is the finer', and the amir was good to him again; his notice falls in year 567 {cite:shadharat-dhahab p. 704-705}."
@@ -12,25 +13,21 @@ summary:
   tr: "Kadi el-Ea'azz Ebu'l-Feth Nasrullah ibn Abdullah el-Ezheri el-İskenderani; sakalı olmayan (sennat) ve güzel şiirler söyleyen bir şairdi; Selefi'nin sohbetinde bulundu ve bundan faydalandı. Yemen'e girdi ve Aden emirini övdü; emir ona bol bağış verdi, sonra yanındaki her şey denizde battı ve çıplak olarak emire döndü; başlangıcı «Sadderna ve kad nâdâ's-semâhu bina ruddu fe‘adna ila magnâke ve'l-ʿavdu ahmed» olan kasidesini okudu; emir yine iyi davrandı. Kaydı 567 hicri yılının vefatları arasındadır. {cite:shadharat-dhahab p. 704-705}"
   id: "Al-Qadhi al-A'azz Abu al-Fath Nashrullah ibn Abdullah al-Azhari al-Iskandari; tidak berjanggut dan penyair yang mahir; menemani as-Silafi dan mengambil manfaat dari persahabatan itu. Ia masuk ke Yaman dan memuji amir Aden, yang memberinya hadiah yang melimpah; kemudian semua yang dibawanya tenggelam dan ia kembali kepada sang amir dalam keadaan telanjang, lalu membacakan qasidahnya yang dimulai dengan «Shadarna wa qad nada as-samahu bina / Ruddu fa'adna ila maghnaka wal-'audu ahmad»; sang amir kembali berbuat baik kepadanya. Biografinya ada dalam berita tahun 567 H. {cite:shadharat-dhahab p. 704-705}"
 gender: male
+born: { edtf: "1137-12-20~", hijri: "0532-04-04", calendar: julian, precision: day, status: tradition, derived: true, note: "ولادته بثغر الإسكندرية يوم الأربعاء رابع شهر ربيع الآخر سنة اثنتين وثلاثين وخمسمائة {cite:wafayat-ayan vol. 5 p. 388}؛ التحويل مشتق، ويقع التاريخ المحوّل قبل يوم الأربعاء المذكور بيومين، فهو تقريبي.", sources: [source/wafayat-ayan] }
 wings: [people]
 roles: [qadi, poet]
 periods: [period/crusades-ayyubid-mamluk]
 regions: [egypt-nile]
-died:
-  edtf: "1171~"
-  hijri: "0567"
-  calendar: julian
-  precision: year
-  status: tradition
-  derived: true
-  note: "ترجمته في أخبار سنة سبع وستين وخمسمائة {cite:shadharat-dhahab p. 704}؛ التحويل مشتق."
+died: { edtf: "1172-05-29~", hijri: "0567-10-03", calendar: julian, precision: day, status: tradition, derived: true, note: "وتوفي ثالث شوال سنة سبع وستين وخمسمائة بعيذاب {cite:wafayat-ayan vol. 5 p. 388}؛ وترجمته عند ابن العماد في أخبار سنة سبع وستين وخمسمائة {cite:shadharat-dhahab p. 704}؛ التحويل مشتق وتقريبي.", sources: [source/wafayat-ayan, source/shadharat-dhahab] }
 provenance:
   layer: own-research
   source: "شذرات الذهب لابن العماد — الجزء الرابع، ممسوح مكتبة الحصاد (AAlexandrina-223861)، قراءة آبل فيجن"
   generated_by: "Devin (SWE-2 High) from Apple Vision OCR"
   run: lib-shadharat-batch-118
 relations:
-  - { type: lived_in, target: place/yemen, sources: [source/shadharat-dhahab], confidence: low, note: "ar: 'القاضي الأعز أبو الفتح نصر الله بن عبد الله الأزهري الإسكندري؛ كان سناطاً لا لحية له وشاعراً مجيداً صحب السل" }
+  - { type: born_in, target: place/alexandria, confidence: high, note: "Born at the port of Alexandria. {cite:wafayat-ayan vol. 5 p. 388}", sources: [source/wafayat-ayan] }
+  - { type: died_in, target: place/aydhab, confidence: high, note: "Died at Aydhab on 3 Shawwal 567 AH. {cite:wafayat-ayan vol. 5 p. 388}", sources: [source/wafayat-ayan] }
+  - { type: lived_in, target: place/yemen, sources: [source/wafayat-ayan, source/shadharat-dhahab], confidence: medium, note: "Reached the Yemen in 565 AH. {cite:wafayat-ayan vol. 5 p. 388}" }
 sources: [source/shadharat-dhahab, source/wafayat-ayan]
 status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 High)" }
 occupations:

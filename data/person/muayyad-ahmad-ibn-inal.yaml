@@ -4,6 +4,7 @@ label: { ar: "الملك المؤيد أحمد بن إينال", en: "al-Malik a
 names:
   - { value: "الملك المؤيد شهاب الدين أبو الفتح أحمد بن إينال الأشرفي", kind: full }
 gender: male
+born: { edtf: "1424", hijri: "0827", calendar: gregorian, precision: year, status: tradition, derived: true, note: "827-893 AH = 1424-1488 CE as al-Zirikli gives them. {cite:al-aalam vol. 1 p. 102}", sources: [source/al-aalam] }
 summary:
   ar: "الملك المؤيد أحمد بن إينال؛ عقد له أبوه السلطان الأشرف إينال السلطنة في يوم الأربعاء رابع عشر ليلة خلت من جمادى الأولى سنة خمس وستين وثمانمائة وخلع أتابكه خشقدم بعد خمسة أشهر وخمسة أيام {cite:shadharat-dhahab p. 305}."
   en: "Al-Mu'ayyad Ahmad ibn Inal — proclaimed sultan by his abdicating father al-Ashraf Inal on Wed 14 Jumada I 865; his atabeg Khushqadam deposed him after five months and five days {cite:shadharat-dhahab p. 305}."
@@ -12,7 +13,7 @@ summary:
   ur: "المعیاد احمد بن انال - کو اس کے دست بردار والد الاشرف انال نے 14 جمادی الثانی 865 بروز بدھ کو سلطان کا اعلان کیا۔ اس کے عتبہ خوشقدم نے اسے پانچ ماہ اور پانچ دن کے بعد معزول کر دیا۔ 305}۔"
   tr: "Kral El-Mueyyad Ahmed bin İnal; babası Sultan el-Eşref İnal, 865 H. yılının Cumadeldi-Avval'in on dördüncü gecesi Çarşamba günü onu hükümdar olarak atadı ve Atabega Haşkadam'ı beş ay beş gün sonra tahttan indirdi {cite:shadharat-dhahab p. 305}."
   id: "Raja Al-Mu'ayyad Ahmad ibn Inal; ayahnya, Sultan al-Ashraf Inal, mengangkatnya sebagai penguasa pada hari Rabu, malam keempat belas Jumada al-Awwal, 865 H, dan menggulingkan Atabega Khashqadam setelah lima bulan dan lima hari {cite:shadharat-dhahab p. 305}."
-died: { edtf: "1488-01~", hijri: "0893-02", calendar: julian, precision: month, status: tradition, derived: true, note: "استمر خاملاً إلى أن توفي في صفر 893 عن سبع وخمسين سنة {cite:shadharat-dhahab p. 354}", sources: [source/shadharat-dhahab] }
+died: { edtf: "1488-01~", hijri: "0893-02", calendar: julian, precision: month, status: tradition, derived: true, note: "استمر خاملاً إلى أن توفي في صفر 893 عن سبع وخمسين سنة {cite:shadharat-dhahab p. 354}. Al-Zirikli dates his life 827-893 AH, which makes him sixty-six at death; the two accounts of his age differ. {cite:al-aalam vol. 1 p. 102}", sources: [source/shadharat-dhahab, source/al-aalam] }
 roles: [sultan]
 wings: [people]
 periods: [period/mongol-post-mongol]
@@ -22,8 +23,8 @@ relations:
   - { type: child_of, target: person/al-ashraf-inal, sources: [source/shadharat-dhahab] }
   - { type: participated_in, target: event/khushqadam-accession-865, role: "السلطان المعزول", sources: [source/shadharat-dhahab] }
   - { type: born_in, target: place/gaza, sources: [source/wikidata], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q47492)" }
-  - { type: died_in, target: place/alexandria, sources: [source/wikidata], confidence: medium, note: "Wikidata P20 place of death (Wikidata Q87)" }
-  - { type: buried_in, target: place/cairo, sources: [source/wikidata], confidence: medium, note: "Wikidata P119 place of burial (Wikidata Q85)" }
+  - { type: died_in, target: place/alexandria, sources: [source/al-aalam, source/wikidata], confidence: high, note: "Released from prison and lodged at Alexandria with honour until he died (al-A'lam vol. 1 p. 102); also Wikidata P20 (Q87)." }
+  - { type: buried_in, target: place/cairo, sources: [source/al-aalam, source/wikidata], confidence: medium, note: "His body was carried to Cairo (al-A'lam vol. 1 p. 102); also Wikidata P119 (Q85)." }
 provenance:
   layer: own-research
   source: "شذرات الذهب — ابن العماد ⁦(ط مكتبة المثنى 1351، ج7، سنة 865)⁩، قراءة آبل فيجن"
@@ -31,7 +32,7 @@ provenance:
   model: "SWE-2 Medium"
   run: prose-fill-persons-batch78
 external_ids: { wikidata: "Q2829257" }
-sources: [source/shadharat-dhahab]
+sources: [source/shadharat-dhahab, source/al-aalam]
 status:
   review: published
   completeness: 3
