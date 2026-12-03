@@ -2,13 +2,14 @@
 id: concept/canon-what-pain-brings-about
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/canon-what-pain-brings-about.md}
 ---
-## Summary
-In chapter 22 Ibn Sina says pain loosens the power and keeps organs from their proper acts, and may first heat an organ and finally cool it, through what it dissolves and what it defeats of spirit and life {cite:canon-ibn-sina-print-v1 p.151}.
+## Ringkasan
+Dalam bab 22, Ibn Sina mengatakan bahwa rasa sakit mengurangi kekuatan dan mencegah organ menjalankan fungsi yang semestinya; rasa sakit mungkin terlebih dahulu menghangatkan anggota tubuh lalu mendinginkannya dengan melarutkan dan mengalahkan roh dan kehidupan {cite:canon-ibn-sina-print-v1 p.151}.
 
-## Loosening the power
-Pain loosens the power and keeps organs from the acts proper to them, to the point of stopping a breathing person from breathing, or troubling his action, or making it broken or frequent, in general moving it off its natural course {cite:canon-ibn-sina-print-v1 p.151}.
+## Mitigasi daya
+Rasa sakit mengurangi kekuatan dan mencegah organ menjalankan fungsi biasanya, sejauh mencegah orang yang bernapas bernapas, menghalangi fungsinya, atau membuatnya rusak atau berulang, sehingga mengalihkan dari jalur alami mereka {cite:canon-ibn-sina-print-v1 p.151}.
 
-## Heat, then cold
-It may heat the organ at first and chill it in the end, by what it dissolves and by what it defeats of spirit and life {cite:canon-ibn-sina-print-v1 p.151}.
+## Panaskan lalu dingin
+Organ dapat dipanaskan awalnya lalu akhirnya didinginkan, melarutkan dan mengalahkan roh dan kehidupan {cite:canon-ibn-sina-print-v1 p.151}.

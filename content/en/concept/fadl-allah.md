@@ -2,20 +2,21 @@
 id: concept/fadl-allah
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/fadl-allah.md}
 ---
 
-## Summary
-Sha'rawi reads the verses that say bounty lies in God's hand and he gives it to whom he wills ([[passage/quran-3-73|Al Imran 73]], [[passage/quran-3-74|Al Imran 74]]) as a reply to those who schemed to turn believers from their faith. He holds that bounty cannot be taken from one whom God has given faith {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1540}{cite:tafsir-sharawi-khawatir-scan-vol-2 p.1541}.
+## Ringkasan
+Al-Shaarawi membacakan ayat-ayat yang menunjukkan bahwa pujian ada di tangan Allah, yang diberikan Dia kepada siapa pun yang Dia kehendaki ([[passage/quran-3-73|Al Imran 73]]، [[passage/quran-3-74|Al Imran 74]]) Sebagai tanggapan terhadap mereka yang ingin menipu orang percaya dan menjauhkan mereka dari iman, serta percaya bahwa kebajikan tidak diambil dari mereka yang Allah percayai {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1540}{cite:tafsir-sharawi-khawatir-scan-vol-2 p.1541}.
 
-## Bounty in God's hand
-Sha'rawi says a scheme cannot take away the bounty of faith once God has given it. God is generous, meaning that he is able to give bounty to all creation without his own store being diminished, and he knows who deserves it, because the heart of such a person is occupied with his Lord {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1541}.
+## Kredit ada di tangan Tuhan
+Al-Shaarawi berkata bahwa tipu daya tidak menghilangkan kebajikan iman selama Allah memberikannya, dan Allah maha luas dalam arti bahwa Dia mampu memberikan kasih kepada seluruh ciptaan tanpa mengurangi rahmat-Nya sedikit pun. Dia mengetahui siapa yang pantas menerima rahmat karena hatinya sibuk dengan Tuhan mereka {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1541}.
 
-## No claim upon God
-Sha'rawi holds that no one has a right over God. Every moment of life is a bounty from him, and he gives his mercy, through faith in his law, to whom he wills; he is the one of absolute bounty {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1542}.
+## Tidak ada yang berhak melawan Tuhan
+Al-Shaarawi percaya bahwa tidak ada seorang pun yang berhak atas Tuhan; setiap momen dalam hidup adalah kebajikan dari-Nya, dan bahwa Dia memberikan rahmat-Nya melalui iman pada metode-Nya kepada siapa pun yang Dia kehendaki. Dia adalah pemilik kebajikan mutlak {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1542}.
 
-## Fairness in judgement
-Sha'rawi notes that the next verse shows that among the People of the Book some return a large trust and others will not return a single coin unless pressed. He says that exposing the scheming of some does not mean an attack on all of them, but is an act of fairness that gives each person his due {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1542}{cite:tafsir-sharawi-khawatir-scan-vol-2 p.1543}.
+## Keadilan dalam Penilaian
+Al-Shaarawi menyebutkan bahwa ayat berikut menjelaskan bahwa beberapa Orang Kitab memenuhi kepercayaan dengan satu pound, sementara yang lain tidak membayar dinar kecuali dengan mengejar, dan bahwa mengungkap kelicikan beberapa dari mereka bukan berarti kampanye melawan semua Umat Kitab, melainkan keadilan yang memberikan hak kepada semua orang {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1542}{cite:tafsir-sharawi-khawatir-scan-vol-2 p.1543}.
 
-## Note on this entry
-This is Sha'rawi's reading alone, taken from a scanned copy whose edition is not yet verified, and it is presented under his name. See also [[concept/hidaya|Guidance: indication and help]] and [[concept/amanah|Trust]].
+## Catatan di pintu masuk
+Ini adalah bacaan Al-Shaarawi saja, dari fotokopi yang edisinya belum diverifikasi, dan disajikan dengan mengatributkan kepadanya. Lihat juga [[concept/hidaya|Panduan: Makna dan Bantuan]]، و [[concept/amanah|Sekretariat]].

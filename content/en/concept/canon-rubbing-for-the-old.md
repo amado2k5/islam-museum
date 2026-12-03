@@ -2,13 +2,14 @@
 id: concept/canon-rubbing-for-the-old
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/canon-rubbing-for-the-old.md}
 ---
-## Summary
-In the fifth chapter Ibn Sina says briefly that rubbing the old must be moderate in kind and amount and must not fall on the weak organs, using rough cloths or bare hands; it benefits them and prevents bouts of illness in their organs, and the bath with rubbing benefits them. Some words in the middle of the chapter are garbled in the printing and are not taken {cite:canon-ibn-sina-print-v1 pp.253-254}.
+## Ringkasan
+Pada bab kelima, Ibn Sina secara singkat menyatakan bahwa menggosok para tetua harus berbentuk sedang dan tidak boleh diaplikasikan pada anggota tubuh yang lemah menggunakan kain kasar atau tangan kosong; hal ini bermanfaat bagi mereka dan mencegah serangan penyakit pada organ mereka, dan merpati dengan astronomi juga menguntungkan mereka. Beberapa kata di tengah bab membingungkan dalam cetakan dan tidak boleh diterima {cite:canon-ibn-sina-print-v1 pp.253-254}.
 
-## Moderation
-The rubbing must be moderate in kind and amount and not fall upon the weak organs. In the middle of this passage of the printing some words are garbled and are not taken {cite:canon-ibn-sina-print-v1 p.253}.
+## Moderasi
+Gosokan harus bersifat dan jumlah yang sedang serta tidak jatuh pada organ yang lemah. Di tengah bagian cetak ini, beberapa kata buram dan tidak boleh diambil {cite:canon-ibn-sina-print-v1 p.253}.
 
-## The benefit
-The text then says that rubbing with rough cloths or bare hands benefits them and prevents bouts of illness in their organs, and that the bath with rubbing benefits them {cite:canon-ibn-sina-print-v1 pp.253-254}.
+## Manfaat
+Kemudian teks mengatakan bahwa menggosok dengan kain kasar atau tangan kosong bermanfaat bagi mereka dan mencegah kejang penyakit di organ mereka, dan mandi dengan astronomi bermanfaat bagi mereka {cite:canon-ibn-sina-print-v1 pp.253-254}.

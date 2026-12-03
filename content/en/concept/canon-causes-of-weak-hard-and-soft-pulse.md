@@ -2,13 +2,14 @@
 id: concept/canon-causes-of-weak-hard-and-soft-pulse
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/canon-causes-of-weak-hard-and-soft-pulse.md}
 ---
-## Summary
-Ibn Sina lists the things that make the pulse weak, hard or soft {cite:canon-ibn-sina-print-v1 p.175}.
+## Ringkasan
+Ibn Sina mencantumkan hal-hal yang membuat denyut jantung lemah, keras, atau lunak {cite:canon-ibn-sina-print-v1 p.175}.
 
-## Weakness
-Among the changing causes of a weak pulse are grief, sleeplessness, evacuation, change of place, bad humour, excessive exercise, the stirring of the humours and their meeting organs that are keen of sense and next to the heart, and everything that dissolves {cite:canon-ibn-sina-print-v1 p.175}.
+## Kelemahan
+Di antara penyebab perubahan denyut nadi yang lemah adalah kesedihan, insomnia, evakuasi, pindah tempat, suasana hati yang buruk, olahraga berlebihan, pergerakan humor dan organ-organ yang bertemu sensasi dan dekat jantung, serta segala sesuatu yang larut {cite:canon-ibn-sina-print-v1 p.175}.
 
-## Hardness and softness
-The causes of hardness are dryness of the vessel's substance, its great stretching, or severe congealing cold; the pulse may harden in carpenters through the strain of their labour and the stretching of their limbs toward the direction of nature's pushing. The causes of softness are moistening causes that are natural, like food, or morbid, like dropsy, or neither natural nor morbid, like bathing {cite:canon-ibn-sina-print-v1 p.175}.
+## Kekerasan dan kelembutan
+Penyebab kekerasan meliputi kekeringan bahan wadah, peregangan ekstrem, atau dingin beku yang parah; tukang kayu dapat mengalami denyut nadi kaku akibat usaha kerja mereka dan perpanjangan anggota tubuh mereka ke arah dorongan alam. Penyebab kelembutan adalah penyebab kelembapan alami, seperti makanan, penyebab patologis seperti jatuh, atau alami dan tidak memuaskan, seperti mandi {cite:canon-ibn-sina-print-v1 p.175}.

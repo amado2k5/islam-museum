@@ -2,23 +2,24 @@
 id: concept/fasafis
 lang: en
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/fasafis.md}
 ---
 
 ## Nature
-An animal like the tick, known in Syria, found in beds, and it seems to be what is known among us as al-anhal. The editor's footnote says that fasafis is the bedbug {cite:canon-ibn-sina-print-v1 p.635}
+Hewan seperti kutu, yang dikenal di Suriah, ada dalam keluarga dan tampaknya dikenal di antara kita sebagai kawanan. Margin editor menyatakan bahwa Vasavis adalah kutu kasur {cite:canon-ibn-sina-print-v1 p.635}
 
 ## Organs of the chest
-It is said that drunk with vinegar or with wine it brings the leech out of the throat {cite:canon-ibn-sina-print-v1 p.635}
+Dikatakan bahwa ketika Anda meminumnya bersama cuka atau anggur, lintah keluar dari tenggorokan. {cite:canon-ibn-sina-print-v1 p.635}
 
 ## Excretory organs
-It is said that ground and put in the opening of the urethra it cures difficulty in urination {cite:canon-ibn-sina-print-v1 p.635}
+Dikatakan bahwa obat ini ditempatkan di lubang uretra untuk mengatasi kesulitan buang air kecil {cite:canon-ibn-sina-print-v1 p.635}
 
 ## Womb, menses, foetus and desire (labelled book listing, held for the founder's ruling)
-The book lists that smelled it benefits suffocation of the womb and revives {cite:canon-ibn-sina-print-v1 p.635}
+Buku tersebut menyebutkan bahwa aromanya bermanfaat untuk tersedak dan reinfeksi rahim {cite:canon-ibn-sina-print-v1 p.635}
 
 ## Fevers
-It is said that put in a broad bean and swallowed before the quartan fever takes hold it benefits {cite:canon-ibn-sina-print-v1 p.635}
+Dikatakan bahwa ia mengonsumsi pil lebar dan menelannya sebelum demam guartan menyerang. {cite:canon-ibn-sina-print-v1 p.635}
 
-## Poisons and bites
-It is said that swallowed without the bean it benefits the stings of vermin {cite:canon-ibn-sina-print-v1 p.635}
+## toksin
+Dikatakan bahwa ketika ditelan tanpa kacang, ia mendapat manfaat dari gigitan hama {cite:canon-ibn-sina-print-v1 p.635}

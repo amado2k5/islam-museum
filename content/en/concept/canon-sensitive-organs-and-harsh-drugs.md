@@ -2,10 +2,11 @@
 id: concept/canon-sensitive-organs-and-harsh-drugs
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/canon-sensitive-organs-and-harsh-drugs.md}
 ---
-## Summary
-Ibn Sina adds a third way of weighing an organ's strength, the keenness or dullness of its sense: in keenly sensitive nervous organs he avoids drugs of bad quality, biting or harmful, such as the spurges, and he lists three classes of drug to be shunned {cite:canon-ibn-sina-print-v1 p.270}.
+## Ringkasan
+Ibn Sina menambahkan metode ketiga untuk mengukur kekuatan organ, yaitu ketajaman atau tidak aktif, artinya: pada organ saraf yang sangat sensitif, ia menghindari obat berkualitas buruk, baik organik maupun berbahaya, seperti pil kecil, dan menyebutkan tiga kategori obat yang harus dihindari {cite:canon-ibn-sina-print-v1 p.270}.
 
-## The three classes
-The drugs to be shunned are of three classes: dissolvers, those that cool in potency, and those with opposing qualities such as verdigris, white lead, burnt copper and the like. With this the account of choosing a drug by the nature of the organ ends {cite:canon-ibn-sina-print-v1 p.270}.
+## Tiga kategori
+Obat yang harus dihindari dibagi menjadi tiga kategori: zat terlarut, yang memiliki kekuatan dingin, dan yang memiliki sifat yang bertentangan seperti hijau, timbal putih, tembaga terbakar, dan sejenisnya. Dengan demikian, perhitungan pemilihan obat diselesaikan berdasarkan sifat organ {cite:canon-ibn-sina-print-v1 p.270}.

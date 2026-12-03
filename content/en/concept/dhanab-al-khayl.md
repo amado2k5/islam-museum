@@ -2,22 +2,23 @@
 id: concept/dhanab-al-khayl
 lang: en
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/dhanab-al-khayl.md}
 ---
 ## Nature
-A plant that grows in pits and ditches, with hollow stalks tending to red, rough and hard, knotted with interlocking joints, and at the joints like the leaves of idhkhir, thin and dense, clinging to what is near the trees, then many ends hang from it like the tail of a horse, and it has a hard root {cite:canon-ibn-sina-print-v1 p.719}
+Tanaman yang tumbuh di lubang dan parit, dengan batang berongga yang cenderung kemerahan, kasar, dan keras, saling terkait dengan sendi yang saling terkait, dan di sendi seperti daun idkhir, tanaman ini tipis dan padat, menempel pada pohon di sekitar, lalu menggantung banyak cabang darinya, seperti ekor kuda, dan memiliki akar yang kokoh {cite:canon-ibn-sina-print-v1 p.719}
 
 ## Temperament
-Cold in the first degree and dry in the second {cite:canon-ibn-sina-print-v1 p.719}
+Dingin dari derajat pertama dan kering di derajat kedua {cite:canon-ibn-sina-print-v1 p.719}
 
-## Actions and properties
-Astringent, and its sap especially strongly drying without sting, very beneficial for bleeding {cite:canon-ibn-sina-print-v1 p.719}
+## Kata kerja dan Properti
+Astringen, dan jusnya mengering dengan kekuatan khusus tanpa gigitan, sangat bermanfaat untuk perdarahan {cite:canon-ibn-sina-print-v1 p.719}
 
 ## Wounds and ulcers
-It heals ulcers and wounds wonderfully, and even if a nerve is in them it heals them also {cite:canon-ibn-sina-print-v1 p.719}
+Obat ini menyembuhkan luka dan luka dengan sangat baik, dan meskipun ada saraf di dalamnya, ia juga menyembuhkannya {cite:canon-ibn-sina-print-v1 p.719}
 
 ## Joints
-Applied or laid as a poultice it also benefits bruising of the middle of the muscles, and it shrinks hernia of the intestines {cite:canon-ibn-sina-print-v1 p.719}
+Ketika diaplikasikan atau diaplikasikan sebagai kompres, ini juga bermanfaat untuk memar di tengah otot dan mengurangi hernia usus {cite:canon-ibn-sina-print-v1 p.719}
 
-## Organs of nourishment
-It benefits swellings of the stomach and liver, and dropsy {cite:canon-ibn-sina-print-v1 p.720}
+## Organ makanan
+Ini bermanfaat untuk pembengkakan lambung dan hati, serta mengalami hemoragik {cite:canon-ibn-sina-print-v1 p.720}

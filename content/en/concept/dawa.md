@@ -2,25 +2,29 @@
 id: concept/dawa
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/dawa.md}
 ---
 
-## Overview
-Da'wa in Islamic usage is the conveying of Islam to people; the Kuwaiti Fiqh Encyclopedia lists 'conveying the Islamic call' among its entries {cite:fiqh-mawsua-kuwaitiyya-noor-v3}.
+## Ringkasan
+Dalam terminologi Islam, Da'wah adalah penyampaian Islam kepada masyarakat; Ensiklopedia Ilmu Juri menyebutkan 'Menyampaikan Da'wah Islam' di antara artikel-artikelnya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3}.
 
-## In the sources
-The encyclopedia names da'wa and nida' among its related terms {cite:fiqh-mawsua-kuwaitiyya-noor-v3}.
+## Dalam hukum dan khotbah
+Ensiklopedia menyebutkan panggilan dan panggilan dalam istilah terkait. {cite:fiqh-mawsua-kuwaitiyya-noor-v3}.
 
-## From Sheikh Omar Abdelkafy's Tafsir lectures (episode 2)
+## Dari pelajaran Sheikh Omar Abdul Kafi: Penafsiran Al-Qur'an (Episode 2)
 
-The Sheikh advises that whoever tries to persuade another person should enter from the ground that person stands on, and he points back to what he said in the Friday lesson about Abu Sufyan {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 00:31:30}. He says that the Prophet approached them through the door of pride, and that when Adi ibn Hatim came the Prophet honored him greatly and he entered Islam {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 00:32:00}. He relates that the chief of the Abd al-Qays in Bahrain, on hearing that the Messenger of God was coming, was not willing to meet him with the dust of travel, so he washed, perfumed himself and put on his clothes {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 00:32:00}.
+Sheikh merekomendasikan siapa pun yang mencoba membujuk seseorang untuk masuk dari tanah tempat mereka berdiri, dan merujuk pada apa yang ia sebutkan dalam pelajaran Jumat dari Abu Sufyan {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 00:31:30}. Ia mengatakan bahwa Nabi masuk di antara mereka karena kesombongan, dan ketika Adi ibn Hatim datang, ia sangat menghormatinya, sehingga ia memeluk Islam {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 00:32:00}. Diceritakan bahwa pemimpin Abdul Qais di Bahrain, ketika dikatakan bahwa Rasul Allah akan datang, menolak untuk menyambutnya dengan debu perjalanan, sehingga ia mandi, mengoleskan parfum, dan mengenakan pakaian {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 00:32:00}.
 
-The Sheikh says that after the Prophet was commanded to warn his nearest kin ([[passage/quran-26-214|Qur'an 26:214]]), he went to his relatives, who were preparing for their yearly summer journey to Sham; among them were Abu Talib, Hamza, al-Abbas and his other uncles {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 00:44:00} {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 00:44:30}. He mentions that the Prophet found them busy preparing the journey and so did not raise the matter of the message with them; the Sheikh explains that the listener had not yet lent him his ear, and counts this as part of the Prophet's insight in calling to God {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 00:44:00} {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 00:44:30}.
+Sheikh berkata bahwa Nabi, setelah memerintahkan untuk memperingatkan kerabat terdekatnya, [[passage/quran-26-214|Penyair 214]] Ia pergi ke kerabatnya, dan mereka sedang mempersiapkan perjalanan musim panas tahunan ke Levant, termasuk Abu Talib, Hamza, Al-Abbas, dan semua pamannya {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 00:44:00} {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 00:44:30}. Ia menyebutkan bahwa ia mendapati mereka sibuk mempersiapkan perjalanan, sehingga ia tidak membuka topik surat dengan mereka. Sheikh membenarkan hal ini dengan mengatakan bahwa penerima belum memberikan izin, dan ia menganggapnya bagian dari yurisprudensi Nabi dalam berkhotbah {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 00:44:00} {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 00:44:30}.
 
-## From Sheikh Omar Abdelkafy's Tafsir lectures (episode 4)
+## Dari pelajaran Sheikh Omar Abdul Kafi: Penafsiran Al-Qur'an (Episode 4)
 
-The Sheikh recalls the hadith that God guiding a single man through you is better for you than red camels, or than the world and all it contains {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep04 00:48:00}.
+Sheikh menyebutkan hadits yang mengatakan, 'Jika Allah membimbingmu kepada satu orang, itu lebih baik untukmu daripada unta merah, atau dari dunia dan segala sesuatu yang ada di dalamnya {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep04 00:48:00}.
 
-## From Sheikh Omar Abdelkafy's Tafsir lectures (episode 9)
+## Dari pelajaran Sheikh Omar Abdul Kafi: Penafsiran Al-Qur'an (Episode 9)
 
-The Sheikh relates that Umar asked a man who had missed the prayer with them, and the man answered that he was ill and pointed to the place of the pain in his side and neck; Umar then placed his right hand on the man's side and his left on his neck and recited the Fatiha {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep09 00:09:30}. He adds that the man then stood up as if released from a rope {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep09 00:10:00}.
+Sang Sheikh menceritakan bahwa Umar meminta seorang pria yang terlambat untuk berdoa bersama mereka. Pria itu menjawab bahwa ia sakit dan menunjuk ke rasa sakit di sisi dan lehernya. Umar meletakkan tangan kanannya di sisi pria itu, tangan kirinya di leher, dan membaca Al-Fatiha {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep09 00:09:30}. Diceritakan bahwa pria itu kemudian berdiri seolah-olah ia telah dilepas dari ikat kepala {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep09 00:10:00}.
+
+## In the Encyclopedia of Islamic Content
+Kartu ini mendefinisikan panggilan kepada Tuhan sebagai panggilan ciptaan untuk bersatu bersama Pencipta, mendedikasikan ibadah kepada-Nya, memperjelas apa yang Dia perintahkan mereka lakukan, apa yang harus mereka lakukan, dan apa yang harus mereka hindari dalam kata-kata dan tindakan. Kartu ini juga menyebutkan bahwa itu adalah jalan mereka yang mengikuti para nabi dan utusan. {cite:islamenc 114/22402}

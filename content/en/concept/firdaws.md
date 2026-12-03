@@ -2,11 +2,12 @@
 id: concept/firdaws
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/firdaws.md}
 ---
 
 ## Overview
-Al-Firdaws is the highest station of Paradise, named in two suras: «for those who believe and do righteousness, the gardens of al-Firdaws are a lodging» in al-Kahf, and «who inherit al-Firdaws; they will abide therein» in al-Mu'minun {cite:tanzil-quran}. Ibn Kathir glosses al-Firdaws as the middlemost and noblest of Paradise {cite:tafsir-ibn-kathir}.
+Surga adalah tempat tertinggi di Surga, disebutkan dalam dua bab: "Bagi mereka yang percaya dan berbuat adil, taman Surga adalah tempat tinggal" dalam Al-Kahf, dan "Mereka yang mewarisi Surga; mereka akan tetap di sana" dalam Al-Mumnoon. {cite:tanzil-quran}. Ibn Kathir menggambarkan Al-Firdaw sebagai yang paling terhormat dan menengah di Surga. {cite:tafsir-ibn-kathir}.
 
-## In the Sunnah
-In Sahih al-Bukhari, from Abu Hurayra, the Prophet said: «When you ask God, ask Him for al-Firdaws, for it is the middlemost and highest part of Paradise; above it is the Throne of the Merciful, and from it the rivers of Paradise spring» {cite:sahih-al-bukhari}. It is therefore the station a suppliant is taught to request by name.
+## Per tahun
+Dalam Sahih al-Bukhari dari Abu Huraira, Nabi berkata: "Ketika kamu mencari Allah, kamu mencari Surga karena itu adalah yang tengah dan tertinggi di Surga; di atasnya adalah Takhta Yang Maha Penyayang, dan dari sana memuat sungai-sungai Surga." {cite:sahih-al-bukhari}. Oleh karena itu, presenter tahu untuk meminta stasiun atas namanya.

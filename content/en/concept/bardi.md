@@ -2,22 +2,23 @@
 id: concept/bardi
 lang: en
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/bardi.md}
 ---
 
 ## Nature and selection
-It is well known, and paper is made from it; it has the power of paper, and the burnt form dries more {cite:canon-ibn-sina-print-v1 p.410}. The editor's footnote says it is a plant like the palm, from which mats are made.
+Alat ini sudah dikenal luas dan dibuat menjadi kertas; memiliki kekuatan kertas, dan bentuk yang terbakar lebih mengering {cite:canon-ibn-sina-print-v1 p.410}. Catatan kaki editor menunjukkan bahwa tanaman ini mirip palem, dari mana tikar dibuat.
 
 ## Temperament and actions
-Cold and dry {cite:canon-ibn-sina-print-v1 p.410}.
+Dingin dan kering {cite:canon-ibn-sina-print-v1 p.410}.
 
 ## Uses by organ
-Actions: helps bleeding, and its ash stops it {cite:canon-ibn-sina-print-v1 p.410}.
+Tindakan: membantu mengurangi pendarahan, abu menghentikannya {cite:canon-ibn-sina-print-v1 p.410}.
 
-Wounds and ulcers: sprinkled on fresh wounds it closes them; it may be steeped in vinegar and dried; it enters the treatment of fistula and all creeping ulcers and wounds {cite:canon-ibn-sina-print-v1 p.410}.
+Luka dan tukak lambung: Semprot pada luka segar dan tutup; dapat direndam dalam cuka dan dikeringkan; digunakan untuk mengobati fistula dan semua luka serta luka yang merayap. {cite:canon-ibn-sina-print-v1 p.410}.
 
-Head: its ash helps mouth sores {cite:canon-ibn-sina-print-v1 p.411}.
+Kepala: Abu membantu mengobati borok mulut {cite:canon-ibn-sina-print-v1 p.411}.
 
-Breath: its ash holds back spitting of blood {cite:canon-ibn-sina-print-v1 p.411}.
+Pernapasan: abu menghalangi darah yang meludah {cite:canon-ibn-sina-print-v1 p.411}.
 
-Excretory organs: taken, wrapped in flax, and left until dry, then applied to piles, it helps them {cite:canon-ibn-sina-print-v1 p.411}.
+Organ ekskretori: diambil, dibungkus dengan linen, dibiarkan kering, lalu ditumpuk dan dibantu {cite:canon-ibn-sina-print-v1 p.411}.

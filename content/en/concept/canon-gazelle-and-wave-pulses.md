@@ -2,13 +2,14 @@
 id: concept/canon-gazelle-and-wave-pulses
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/canon-gazelle-and-wave-pulses.md}
 ---
-## Summary
-Ibn Sina begins the third chapter, on the compound pulses that have names of their own, with the gazelle pulse and the wave pulse {cite:canon-ibn-sina-print-v1 pp.172-173}.
+## Ringkasan
+Ibn Sina memulai bab ketiga tentang pulsa majemuk yang memiliki nama sendiri, dengan pulsa gazelle dan gelombang {cite:canon-ibn-sina-print-v1 pp.172-173}.
 
-## The gazelle pulse
-The gazelle pulse is the one uneven in a single part, slow at first, then it breaks off and quickens {cite:canon-ibn-sina-print-v1 p.172}.
+## Gazelle Pulse
+Pulsa gazelle adalah satu-satunya bagian yang tidak merata di satu bagian, awalnya lambat, lalu berhenti dan mempercepat {cite:canon-ibn-sina-print-v1 p.172}.
 
-## The wave pulse
-The wave pulse is uneven in the largeness and smallness or the rise of the parts of the vessels, in breadth and in earliness and lateness at the start of the pulse's motion, with softness in it; it is not very small and has some breadth, as if waves following one another in a straight line, differing among themselves in rise, fall, speed and slowness {cite:canon-ibn-sina-print-v1 pp.172-173}.
+## pulsa gelombang
+Pulsa gelombang tidak sama dalam ukuran, kecil, atau tinggi wadah, dan lebarnya tidak sama pada awal gerakan pulsa, meskipun lembut; tidak terlalu kecil dan memiliki amplitudo, seolah-olah gelombang saling mengikuti dalam garis lurus, berbeda dalam tinggi dan turun, kecepatan, dan kelambatan {cite:canon-ibn-sina-print-v1 pp.172-173}.

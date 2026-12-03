@@ -2,10 +2,11 @@
 id: concept/canon-pulse-in-pain
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/canon-pulse-in-pain.md}
 ---
-## Summary
-In the sixteenth chapter Ibn Sina shows that pain changes the pulse through its severity, its seat in a principal organ or its long duration, and sets out its stages from stirring up to collapse {cite:canon-ibn-sina-print-v1 p.181}.
+## Ringkasan
+Dalam pasal enam belas, Ibn Sunnah menunjukkan bahwa rasa sakit mengubah denyut nadi melalui intensitasnya, lokasinya di organ utama, atau durasi panjangnya, dan mendefinisikan tahap-tahapnya dari gerakan hingga runtuh {cite:canon-ibn-sina-print-v1 p.181}.
 
-## The start of pain and its end
-Pain at its start stirs power, moves it to resist and defend, and inflames the heat, so the pulse is great, quick and more widely spaced, since need leads to greatness and speed. When the pain wounds power, the pulse begins to go back until it loses greatness and speed, replaced first by extreme frequency, then by smallness, the wormlike and the ant-like pulse; if it increases it leads to wide spacing and then to death {cite:canon-ibn-sina-print-v1 p.181}.
+## Awal dan akhir dari rasa sakit
+Pada awalnya, rasa sakit menggerakkan kekuatan, memindahkannya ke resistensi dan pertahanan, serta membangkitkan panas. Oleh karena itu, denyut nadi menjadi besar, cepat, dan lebih lebar, karena kebutuhan mengarah pada kebesaran dan kecepatan. Ketika rasa sakit melukai kekuatan, denyut mulai kembali hingga kehilangan kebesaran dan kecepatan, digantikan oleh keraguan yang intens, kemudian lebih kecil, denyut yang menyerupai cacing dan semut; jika meningkat, itu menyebabkan jarak yang luas dan kemudian kematian {cite:canon-ibn-sina-print-v1 p.181}.

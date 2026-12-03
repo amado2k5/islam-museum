@@ -2,10 +2,11 @@
 id: concept/cat-in-hadith
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/cat-in-hadith.md}
 ---
-## Summary
-In the chapter 'the prohibition of torturing a cat and the like of an animal that does no harm' in Sahih Muslim, Ibn Umar and Abu Hurayra transmit from the Prophet that a woman was punished because of a cat she had shut up until it died; she entered the Fire, since she neither fed it nor gave it drink while she held it, nor let it go to eat from the vermin of the earth {cite:sahih-muslim ch-taḥrīm-taʿdhīb-al-hirra}.
+## Ringkasan
+Dalam bab "Dilarang menyiksa kucing atau hewan serupa yang tidak menyakiti" dalam Sahih Muslim, Ibn Umar dan Abu Huraira menceritakan dari Nabi bahwa seorang wanita dihukum karena kucing yang dikurungnya sampai meninggal; dia masuk ke Neraka karena tidak memberi makan atau meminumnya saat memegangnya, dan tidak membiarkannya memakan hama di bumi {cite:sahih-muslim ch-taḥrīm-taʿdhīb-al-hirra}.
 
-## Significance
-The hadith is the basis for the duty to care for an animal in one's keeping, and for the view that withholding food and drink from a confined animal is a sin.
+## Pentingnya
+Hadis adalah dasar dari kewajiban merawat hewan yang dirawat, dan pandangan bahwa merampas makanan dan minuman dari hewan yang ditangkap adalah dosa.
