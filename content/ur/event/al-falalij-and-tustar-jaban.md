@@ -2,16 +2,17 @@
 id: event/al-falalij-and-tustar-jaban
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/al-falalij-and-tustar-jaban.md}
 ---
-## خلاصہ
-بلاذری روایت کرتے ہیں کہ خالد بانقیا سے واپسی پر الفلالیج آئے، پھر [[place/tustar|تستر]] میں جابان کی طرف ایک لشکر بھیجا تو وہ ان سے بھاگ گیا۔ {cite:futuh-buldan-maarif-1407 p. 343-344}
+## جائزہ
+البلدری روایت کرتے ہیں کہ خالد بنقیہ سے واپسی پر الفلج آیا، پھر ایک فوج کو ایک پہاڑ پر بھیجا [[place/tustar|ٹوسٹار]] اور جابان اس سے بھاگ گیا۔ {cite:futuh-buldan-maarif-1407 p. 343-344}
 
-## الفلالیج
-خالد الفلالیج آئے جب وہ بانقیا سے لوٹ رہے تھے، وہاں عجموں کا ایک جمع تھا مگر وہ منتشر ہو گئے اور ان کا کوئی مقابلہ نہ ہوا۔ پھر وہ حیرہ لوٹ گئے۔ {cite:futuh-buldan-maarif-1407 p. 343-344}
+## دی فلیج
+خالد بنقیہ سے واپسی پر الفلاج پہنچا۔ فارسیوں کا اجتماع ہوا، لیکن وہ منتشر ہو گئے، اور اسے کوئی مزاحمت کا سامنا نہیں کرنا پڑا۔ پھر وہ الحیرہ واپس آیا۔ {cite:futuh-buldan-maarif-1407 p. 343-344}
 
-## تستر میں جابان
-خالد کو خبر ملی کہ [[person/jaban|جابان]] تستر میں ایک بڑے لشکر کے ساتھ ہے۔ تو انہوں نے [[person/al-muthanna-ibn-haritha|مثنیٰ بن حارثہ]] الشیبانی اور بنی تمیم کے [[person/hanzala-al-katib|حنظلہ بن الربیع]] الاسدی کو بھیجا، جنہیں حنظلہ الکاتب کہا جاتا تھا۔ جب وہ اس تک پہنچے تو وہ بھاگ گیا۔ {cite:futuh-buldan-maarif-1407 p. 343-344}
+## ٹوسٹار میں جاپان
+خالد کو خبر ملی کہ [[person/jaban|جاپان]] وہ ٹوسٹار میں ایک عظیم میزبان کے ساتھ تھا۔ بھیجا گیا [[person/al-muthanna-ibn-haritha|المثنى بن حارثی]] الشیبانی اور [[person/hanzala-al-katib|حنزالہ بن الربیع]] الاسدی بنی تمیم سے ہے، جسے حنزالہ الکاتیب کہا جاتا ہے۔ جب وہ اس کے پاس پہنچے تو وہ فرار ہو گیا۔ {cite:futuh-buldan-maarif-1407 p. 343-344}
 
-## ملاحظات
-بیانات میں یہ ہے کہ خالد کی یہ مہم تقریباً 12ھ میں تھی، اور تاریخ اخذ شدہ ہے اور اس کی تصدیق کے لیے مزید ماخذ درکار ہے۔
+## نوٹس
+ڈیٹا اس واقعے کو خالد کے مارچ میں رکھتا ہے، تقریبا سال 12 ہجری میں۔ یہ تاریخ اخذ کی گئی ہے اور اس کے لیے اضافی ماخذ درکار ہے۔

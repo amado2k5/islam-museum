@@ -2,10 +2,11 @@
 id: concept/zij-sabi-rising-and-setting-degrees-by-the-day-arc
 lang: ur
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/zij-sabi-rising-and-setting-degrees-by-the-day-arc.md}
 ---
 ## خلاصہ
-البتانی ایک اور طریقہ بتاتے ہیں: وہ جزء جو ستارے کے ساتھ وسط السماء میں آتا ہے اس کے فلک مستقیم کے مطالع کے ازمان لیے جائیں، ان میں ستارے کی نصف قوسِ نہار جمع بھی کی جائے اور گھٹائی بھی جائے؛ مجموعہ اس درجے کے نظیر کا مطلع ہے جس پر ستارہ ڈوبتا ہے، اور باقی اس درجے کا مطلع ہے جس کے ساتھ وہ اقلیم میں طلوع ہوتا ہے، پھر جدول میں ان کے مقابل درجے لیے جاتے ہیں۔ {cite:zij-sabi-nallino-byblion p.54}۔
+الباطانی ایک اور طریقہ پیش کرتا ہے: اس حصے کے چڑھائی کے اوقات لیں جو ستارے کی چوٹی پر صحیح کرہ میں پہنچتا ہے، اس میں ستارے کا نصف دن کا قوس شامل کریں، اور وہاں سے شروع کریں؛ مجموعہ ستارے کے غروب آفتاب کی ڈگری کی طرف الٹا چڑھائی ہے، اور باقی موسم میں اس کی چڑھائی کا اضافہ ہے، پھر جدول سے متعلقہ درجات نکالیں۔ {cite:zij-sabi-nallino-byblion p.54}.
 
-## ایک ہی عمل دوسری راہ سے
-اس طریقے کو دونوں دنوں کے فرق کی ضرورت نہیں؛ یہ ستارے کی نصف قوسِ نہار کو براہِ راست فلک مستقیم کے مطالع کے ازمان پر استعمال کرتا ہے اور اسی نتیجے پر دوسری جہت سے پہنچتا ہے۔ {cite:zij-sabi-nallino-byblion p.54}۔
+## یہی طریقہ کار دوسرے دروازے پر بھی ہوتا ہے
+اس طرح، آپ کو دو دن تقسیم کرنے کی ضرورت نہیں؛ آپ اسٹار ہاف ڈے بریکٹ کو براہ راست دائیں گیند کے چڑھائی کے اوقات پر استعمال کرتے ہیں اور دوسری طرف سے بھی وہی نتیجہ حاصل کرتے ہیں۔ {cite:zij-sabi-nallino-byblion p.54}.

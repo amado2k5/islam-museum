@@ -2,8 +2,8 @@
 id: concept/umariyya
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/umariyya.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/umariyya.md}
 ---
 ## خلاصہ
 العمریہ وراثت میں دو صورتوں کا نام ہے: ایک شوہر جس کے دونوں والدین ہوں، یا ایک بیوی جس کے دونوں والدین ہوں، جس کا نام عمر بن خطاب کے نام پر رکھا گیا ہے، جو سب سے پہلے ان کے درمیان فیصلہ کرنے والے تھے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11836}.

@@ -2,10 +2,11 @@
 id: concept/zij-sabi-true-conjunction-from-the-lead-of-the-moon
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/zij-sabi-true-conjunction-from-the-lead-of-the-moon.md}
 ---
 ## خلاصہ
-البتانی بتاتے ہیں کہ اوسط اجتماع سے حقیقی اجتماع کیسے معلوم ہو: سورج اور چاند کے مقامات کا فرق دیکھا جاتا ہے، اگر وہ ایک دقیقے کے اندر برابر ہوں تو یہی حقیقی اجتماع کا وقت ہے، اور اگر مختلف ہوں تو درجات اور دقائق کا فرق لیا جاتا ہے، اور کون زیادہ ہے اس کے مطابق اس کا چھٹا اور آٹھواں حصہ لیا جاتا ہے۔ {cite:zij-sabi-nallino-byblion p.141}۔
+الباطانی وضاحت کرتے ہیں کہ اصل ملاپ اوسط سے کیسے نکلا جاتا ہے: سورج اور چاند کی پوزیشنز کے فرق کو دیکھا جاتا ہے۔ اگر وہ ایک منٹ کے ساتھ میل کھاتے ہیں تو یہ جوڑے کا حقیقی وقت ہے؛ اگر وہ مختلف ہوں تو درجات اور منٹوں کا فرق چھٹے اور آٹھویں فرق کے ساتھ لیا جاتا ہے، جو بھی زیادہ ہو۔ {cite:zij-sabi-nallino-byblion p.141}.
 
-## فرق سے خاصے کی تصحیح
-فرق کا چھٹا اور آٹھواں حصہ چاند کے خاصے میں جمع یا تفریق کیا جاتا ہے، جس کا انحصار اس پر ہے کہ فرق سورج کا ہے یا چاند کا؛ حاصل تعدیل کے جداول میں داخل ہوتا ہے، اور واحد تعدیل عرض کی حرکت میں جمع یا تفریق ہوتا ہے۔ {cite:zij-sabi-nallino-byblion p.141}۔
+## ٹیموں کے لحاظ سے بے قاعدگیوں کو ایڈجسٹ کرنا
+فرق کا ایک چھٹا اور آٹھواں حصہ چاند کی انومالی میں شامل یا لیا جاتا ہے، اس بات پر منحصر ہے کہ فرق سورج کا ہے یا چاند کا؛ نتیجہ مساوات کی جدولوں میں داخل ہوتا ہے، اور واحد مساوات کو عرض بلد میں حرکت میں شامل یا لے جایا جاتا ہے۔ {cite:zij-sabi-nallino-byblion p.141}.

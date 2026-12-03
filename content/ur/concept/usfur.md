@@ -2,23 +2,24 @@
 id: concept/usfur
 lang: ur
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/usfur.md}
 ---
 
 ## ماہیت
-دیسقوریدوس نے کہا: یہ ایسا پودا ہے جس کے پتے لمبے، کنگرے دار، کھردرے اور کانٹوں والے ہیں، تنا بغیر کانٹے کے ہے جس پر بڑی زیتون کی گٹھلیوں جیسے گول سر ہیں، پھول زعفران جیسا اور سفید کھلاؤ ہے، اور اس میں کچھ سرخی کی طرف مائل ہے، اور اس کا پھول کبھی کھانے میں استعمال ہوتا ہے {cite:canon-ibn-sina-print-v1 p.611}۔
+ڈایوسکورائڈیز نے کہا کہ یہ ایک ایسا پودا ہے جس کے لمبے، دراڑے، کھردرے، کانٹے دار پتے اور بغیر اسپنڈل کے ڈنڈی ہوتی ہے جس کے سر بڑے زیتون کے پتھروں کی طرح گول ہوتے ہیں۔ اس کا پھول زعفران کی طرح دکھائی دیتا ہے، اور اس کے پھول سفید ہوتے ہیں، جن میں سے کچھ سرخ رنگ کی طرف مائل ہوتے ہیں۔ اس کا پھول کبھی کبھار خوراک میں استعمال ہوتا ہے {cite:canon-ibn-sina-print-v1 p.611}
 
 ## مزاج
-پہلے درجے میں گرم اور دوسرے میں خشک {cite:canon-ibn-sina-print-v1 p.611}۔
+پہلی ڈگری میں گرم اور دوسری ڈگری میں خشک {cite:canon-ibn-sina-print-v1 p.611}
 
-## افعال اور خواص
-اس میں معتدل قبض اور پکانے کی قوت ہے {cite:canon-ibn-sina-print-v1 p.611}۔
+## افعال اور خصوصیات
+پختگی کے ساتھ درمیانی گرفت رکھتا ہے {cite:canon-ibn-sina-print-v1 p.611}
 
 ## زینت
-جھائیوں اور برص کو صاف کرتا ہے {cite:canon-ibn-sina-print-v1 p.611}۔
+فریکلز اور وائٹلیگو کو صاف کرتا ہے {cite:canon-ibn-sina-print-v1 p.611}
 
-## زخم اور قروح
-سرکے کے ساتھ دادر پر لگایا جاتا ہے {cite:canon-ibn-sina-print-v1 p.611}۔
+## زخم اور زخم
+سرکہ کے ساتھ رنگ ورم کی جلد پر لگائیں {cite:canon-ibn-sina-print-v1 p.611}
 
 ## سر کے اعضاء
-جنگلی عصفر سے شہد کے ساتھ لیپ بنایا جائے تو بچوں کے چھالوں میں فائدہ دیتا ہے {cite:canon-ibn-sina-print-v1 p.611}۔
+جنگلی ہائسنتھ کا پھول اگر بچوں میں اسٹورک کے لیے شہد سے بنایا جائے تو فائدہ مند ہوتا ہے {cite:canon-ibn-sina-print-v1 p.611}

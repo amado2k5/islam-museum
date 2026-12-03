@@ -2,8 +2,8 @@
 id: concept/zij-sabi-procedure-to-test-whether-the-crescent-is-seen
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/zij-sabi-procedure-to-test-whether-the-crescent-is-seen.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/zij-sabi-procedure-to-test-whether-the-crescent-is-seen.md}
 ---
 ## خلاصہ
 البطانی ہلال کو دیکھنے یا نہ دیکھنے کے لیے ایک آزمائش بیان کرتے ہیں: وہ سورج اور چاند کو سنگم کے دوسرے دن ⁦(عربی مہینے کی 29 تاریخ)⁩ کے غروب آفتاب کے وقت کے لیے حساب کرتے ہیں؛ پھر ان کی پوزیشنز اور طول بلد اور لائن میں قطر کا فرق، جو چاند کی مرئی پوزیشن ظاہر کرتا ہے۔ {cite:zij-sabi-nallino-byblion p.130}.
