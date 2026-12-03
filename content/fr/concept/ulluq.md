@@ -2,20 +2,20 @@
 id: concept/ulluq
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/concept/ulluq.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/ulluq.md}
 ---
 ## Résumé
-Dans le lexique, ulluq signifie s'attacher et se déposer ; dans l'usage des juristes, il s'agit de conception par rapport ou par émission {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11801}.
+Dans les dictionnaires, ulluq signifie attachement et stabilité ; dans l'usage légal, cela signifie grossesse par rapport sexuel ou accouchement {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11801}.
 
-## Lignée par conception sur le lit nuptial
-Lorsqu'un homme capable d'avoir des enfants a des rapports sexuels avec sa femme, sans que personne d'autre ne les partage, et qu'elle porte un enfant pendant la période de gestation, l'enfant lui est attribué par accord {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11802}.
+## Lignée par la grossesse dans le lit conjugal
+Lorsqu'un homme capable de concevoir avec sa femme et que personne d'autre ne participe, et qu'il donne naissance à un enfant pendant la grossesse, l'enfant lui est donné par accord {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11802}.
 
-## La femme faisant l'objet d'un divorce révocable
-L'enfant qu'elle a conçu est attribué au mari même si la naissance survient plus de deux ans plus tard, car sa propreté et sa conception ont pu être retardées ; les rapports sexuels pendant la période d'attente rétablissent le mariage, et la naissance constitue la preuve du retour {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11802}.
+## Une femme vivant sous un divorce pouvant être annulé
+L'enfant qu'elle a donné naissance était lié à son mari même si la naissance a eu lieu plus de deux ans plus tard, car l'hygiène et la grossesse retardaient l'intégrité ; alors que pour les relations sexuelles pendant la période d'attente, le mariage était renouvelé et l'accouchement était un signe de retour. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11802}.
 
-## Effet sur les legs et l'héritage
-La conception affecte un legs à un enfant à naître, et en héritage la part est détenue jusqu'à la naissance {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11802}.
+## Impact des testaments et de l'héritage
+La grossesse affecte la volonté du fœtus, et la partie héréditaire est gardée jusqu'à la naissance {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11802}.
 
-## Où chercher plus loin
-La lignée est traitée sous le « nazab » et le retour à l'épouse sous le « raj'a » {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11802}.
+## Rechercher l'emplacement
+La lignée est traitée sous la « Lignée » et revient à l'épouse sous la forme de « Roi ». {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11802}.

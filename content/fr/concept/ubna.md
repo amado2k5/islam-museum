@@ -2,14 +2,14 @@
 id: concept/ubna
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/concept/ubna.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/ubna.md}
 ---
 ## Résumé
-Ubna est, selon l'usage des juristes, une condition du rectum interne qui pousse une personne à désirer l'acte interdit du peuple de Lot. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1466}
+Selon les experts juridiques, l'Opna est un état de fermeté intérieure qui pousse quelqu'un à désirer des actions interdites de la part du peuple du Lot. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1466}
 
-## Décision générale
-La personne atteinte est priée de lutter contre ce désir et de s'abstenir de ses causes. S'il commet l'acte interdit, les règles de sodomie s'appliquent à lui ; si quelqu'un l'en accuse, les règles de calomnie s'appliquent à l'accusateur, comme punition fixe ou discrétionnaire. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1467}
+## Conclusion générale
+La personne lésée est tenue de résister à ce désir et de s'abstenir de sa cause. Si l'acte interdit est commis, la règle de sodomie s'applique ; si d'autres l'accusent, la règle de diffamation s'applique au prévenu, soit sous forme de peine fixe, soit comme punition discrétionnaire. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1467}
 
-## Lieux de discussion
-Les juristes traitent l'ubna dans le contexte du suivi d'un imam dans la prière congrégationnelle (où cela peut invalider ce qui suit), dans l'option de défaut lors d'une vente, dans la calomnie, et dans les règles de sodomie dans le chapitre sur les peines fixes. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1467}
+## Espace de discussion
+Les experts juridiques traitent l'obna dans le cadre du suivi de l'imam dans la prière congrégationnelle (où ce qui suit peut être invalidé), dans la sélection des défauts dans les ventes et la calomnie, ainsi que dans les règles de sodomie pour la séparation des punitions fixes. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1467}

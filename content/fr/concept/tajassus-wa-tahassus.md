@@ -2,18 +2,21 @@
 id: concept/tajassus-wa-tahassus
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/concept/tajassus-wa-tahassus.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/tajassus-wa-tahassus.md}
 ---
 ## Résumé
-Le cheikh Omar Abdelkafy distingue le tahassus, qui consiste à vérifier une affaire avec ses sens, du tajassus, qui s'immisce dans les affaires des gens, ce qu'il dit être interdit. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep03 00:49:00} Il raconte comment Umar entendit une voix étrange, grimpa un mur et trouva des hommes boire du vin, et leur réponse à lui, bien que la narration soit en partie brouillée dans l'enregistrement (needs_source). {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep03 00:47:00} {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep03 00:47:30}
+Cheikh Omar Abdul Kafi distingue entre détection et espionnage, affirmant que la détection consiste à vérifier les commandes par les sens, et que l'espionnage est une ingérence entre les gens dans leurs affaires, et qu'il est interdit. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep03 00:49:00} Il racontait l'histoire d'Omar avec des personnes qu'il trouvait en train de boire de l'alcool, un récit confus dans les images (needs_source). {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep03 00:47:00} {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep03 00:47:30}
 
-## Tahassus et Tajassus
-Le cheikh dit que le tahassus consiste à vérifier une affaire avec ses sens, et il donne l'exemple de vérifier les portes. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep03 00:49:00}
-Il dit que le tajassus s'immisce parmi les gens dans leurs affaires, et que c'est interdit. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep03 00:49:00}
+## Espions et espions
+Sheikh a dit que ce sentiment survient lorsque quelqu'un est certain de l'ordre avec ses sens, et il assimile cela à vérifier la porte. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep03 00:49:00}
+Il a dit que l'espionnage est une ingérence entre les gens dans leurs affaires, et qu'il est interdit. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep03 00:49:00}
 
-## Umar et les hommes buvant du vin
-Le cheikh raconte qu'Umar entendit une voix étrange, grimpa un mur et trouva trois hommes buvant du vin. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep03 00:47:00} Les hommes lui dirent qu'il avait désobéi à Dieu de trois façons, notamment en espionnant. Le cheikh cite également un verset qu'il ne nomme pas, à propos d'entrer dans les maisons par leurs portes (needs_source: the narration is partly garbled in the recording). {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep03 00:47:30}
+## L'histoire d'Omar avec les gens qui boivent du vin
+Le cheikh raconta qu'Umar avait entendu un bruit étrange, alors il grimpa le mur et trouva trois personnes buvant du vin. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep03 00:47:00} On lui disait qu'il désobéissait à Dieu de trois façons, y compris l'espionnage, et le cheikh cita un verset qu'il n'avait pas mentionné à propos d'entrer dans une maison par la porte ⁦(needs_source: الرواية مشوشة في التسجيل)⁩. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep03 00:47:30}
 
-## Extrait de la série Nafahat Ramadaniyya (les fautes de la langue) d'Omar Abdelkafy
-Dans un épisode consacré à la couverture des fautes d'un musulman, le cheikh affirme que Dieu a interdit l'espionnage, et l'applique aux conjoints : une épouse qui soupçonne la conduite de son mari ne doit pas suivre ses nouvelles ni fouiller son téléphone pour confirmer ce qui lui passe par la tête, ni le mari le sien ; il considère que l'espionnage se retourne sur l'espion en ce qui lui fait du mal. {cite:assabile-omar-abdelkafy nafahat-ramadaneya-1436-h/ep05 00:04:00} {cite:assabile-omar-abdelkafy nafahat-ramadaneya-1436-h/ep05 00:04:30}
+## Extrait de la série « Angin Ramadan » (Maladie de la langue) d'Omar Abdelkafi
+Dans le segment sur la dissimulation des musulmans, le cheikh a mentionné que Dieu interdit l'espionnage, et il applique cela à son partenaire : une femme qui doute du comportement de son mari ne devrait pas suivre ses nouvelles ni fouiller son téléphone pour trouver ce qu'il a en tête, et vice versa. Elle croit que les espions nuisent à leur propriétaire d'une manière qui lui nuit à elle. {cite:assabile-omar-abdelkafy nafahat-ramadaneya-1436-h/ep05 00:04:00} {cite:assabile-omar-abdelkafy nafahat-ramadaneya-1436-h/ep05 00:04:30}
+
+## Dans l'Encyclopédie du contenu islamique
+La carte indique que l'espionnage des musulmans au profit des autres est l'un des dangers les plus dangereux pour la sécurité nationale et l'un des grands péchés qui, selon l'encyclopédie, révèle souvent l'hypocrisie de son propriétaire. {cite:islamenc 114/22529}

@@ -2,20 +2,20 @@
 id: concept/uqr
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/concept/uqr.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/uqr.md}
 ---
 ## Résumé
-Dans le lexique, uqr signifie la dot, en particulier la dot donnée à une femme forcée ou prise comme esclave, et aussi la dot d'une femme possédée par erreur {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11769}.
+Dans le dictionnaire, « al-'aq » désigne une dot, en particulier une dot donnée aux femmes contraintes ou prises comme esclaves, ainsi qu'une dot pour les femmes qui la reçoivent par erreur {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11769}.
 
-## Son montant
-Pour une femme libre, c'est la dot coutumière ; pour une esclave, c'est un dixième de sa valeur si elle était vierge et la moitié de ce poids si elle ne l'était pas {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11769} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11770}.
+## Total
+Quant aux femmes libres, c'est une dot ordinaire ; pour les esclaves, elle représente un dixième de sa valeur si elle est encore vierge et la moitié si elle ne l'est pas {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11769} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11770}.
 
-## Ajr et uqr
-Ajr est plus large et couvre généralement le prix des avantages, tandis que uqr est utilisé uniquement pour le bénéfice provenant du corps de la femme {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11770}.
+## AJR و uqr
+L'AJR est plus large et couvre les coûts des bénéfices généraux, tandis que l'UQR n'est utilisé que pour le bénéfice du corps des femmes. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11770}.
 
-## Quand il est dû
-La dot est due dans un mariage valide dans le contrat et la consommation, et dans un mariage nul lors de la consommation ; elle est également due à un rapport sexuel en cas d'erreur. Les juristes divergent quant à savoir si la dot stipulée ou la dot coutumière est due {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11770}.
+## Quand est le temps d'attente
+La dot doit être versée dans un mariage valide conformément au contrat et au règlement, et dans un mariage nul après sa conclusion ; la dot doit également être versée pour la mauvaise relation sexuelle. Les experts juridiques divergent quant à savoir si la dot est fixe ou la dot traditionnelle qui doit être versée {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11770}.
 
-## Où chercher plus loin
-Les règles de dot sont traitées sous « mahr », et l'erreur sous « shubha » {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11770}.
+## Rechercher l'emplacement
+La règle de la dot est régie par « Muhrr », et les erreurs par « shubha » {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11770}.

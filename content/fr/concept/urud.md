@@ -2,14 +2,14 @@
 id: concept/urud
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/concept/urud.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/urud.md}
 ---
 ## Résumé
-Urud est le pluriel de ard, dont un sens est celui des biens. Abu Ubayd définissait l'urud comme une marchandise qui n'est ni mesurée en volume ni en poids et qui n'est ni un animal ni un bien immobilier {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11573}.
+Al-'Arud est le pluriel de l'arabe, et l'une de ses significations est « biens ». Abu Ubaid définit Al-Arud comme des biens qui ne sont ni mesurés par la taille ni par le poids, ni par les animaux, ni par la propriété {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11573}.
 
-## Zakat sur les biens de commerce
-En termes techniques, ard désigne toute propriété autre que les monnaies, de toute nature {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11573}. La zakat est due sur les biens de commerce lorsque ses conditions sont remplies, sur la base de l'appel coranique à dépenser sur les bonnes choses gagnées et d'un rapport prophétique à payer l'aumône à partir de ce qui est préparé à la vente {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11574}. Les biens détenus à but lucratif sont, comme le bétail et les deux métaux précieux, préparés à la croissance {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11574}.
+## Zakat sur les biens commerciaux
+En termes techniques, l'ARD désigne tous les actifs sauf les devises, de tous types {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11573}. La zakat est donnée sur des biens commerciaux lorsque les conditions sont remplies, sur la base de l'appel du Coran à dépenser à partir du bien obtenu par les humains et du décret de la famille de donner de la charité à partir de ce qui est destiné à être vendu {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11574}. Les matières premières stockées pour le profit, telles que le bétail et les métaux précieux, sont conçues pour la croissance {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11574}.
 
-## Où chercher plus loin
-Les règles détaillées sont traitées sous le titre « zakat » {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11574}.
+## Rechercher l'emplacement
+Les règles détaillées sont régies dans le « Zakat » {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11574}.

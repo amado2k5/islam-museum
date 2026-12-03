@@ -2,27 +2,27 @@
 id: concept/talq
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/concept/talq.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/talq.md}
 ---
 
 ## Nature
-Certains avertissent que le boire est dangereux, car il s'accroche aux plis de l'estomac, à la gorge et à l'égorge. La note de bas de page de l'éditeur, citant Ibn al-Baytar, la décrit comme une pierre brillante qui se dissout en petites draps lorsqu'on la frappe et qui servait de lampes de bains publics à la place du verre. {cite:canon-ibn-sina-print-v1 p.500}
+Certains avertissent que la boire est dangereuse car elle adhère aux plis de l'estomac, de la gorge et du liquide de la gorge. La marge de l'éditeur, citant Ibn al-Baytar, la qualifie de pierre brillante qui fond en une petite assiette lorsqu'on la frappe, et qui sert de lampe de bain au lieu de verre. {cite:canon-ibn-sina-print-v1 p.500}
 
 ## Tempérament
-Froid au premier degré et sec au second. {cite:canon-ibn-sina-print-v1 p.500}
+Froid depuis le premier niveau et jusqu'au deuxième niveau. {cite:canon-ibn-sina-print-v1 p.500}
 
 ## Propriétés
-La forme calcinée est plus forte et fine. {cite:canon-ibn-sina-print-v1 p.500}
+La forme frittée est plus solide et plus lisse. {cite:canon-ibn-sina-print-v1 p.500}
 
-## Actions
-Il est astringent et retient le sang. Il est utilisé dans la pâte dépilatoire, comme Paul et d'autres l'ont affirmé, afin qu'il sèche davantage ; le feu ne le brûle que par artifice. {cite:canon-ibn-sina-print-v1 p.500}
+## Verbes et propriétés
+Ce médicament est astringent et empêche les saignements. Il est utilisé dans la pâte épilatoire, comme l'affirment Paul et d'autres, afin qu'il puisse se dessécher davantage ; le feu ne le brûle qu'à travers l'innovation. {cite:canon-ibn-sina-print-v1 p.500}
 
 ## Organes du thorax
-Il aide à contrer les gonflements des seins, des testicules, derrière les oreilles et d'autres parties de chair molle, au début du gonflement. {cite:canon-ibn-sina-print-v1 p.501}
+Ce médicament aide à réduire le gonflement des seins, des testicules, derrière les oreilles, ainsi que les résidus des tissus mous lorsque le gonflement commence à apparaître. {cite:canon-ibn-sina-print-v1 p.501}
 
-## Organes du souffle
-Il retient de cracher du sang avec l'eau de la langue d'agneau. {cite:canon-ibn-sina-print-v1 p.501}
+## organe respiratoire
+Il est interdit de cracher du sang avec de l'eau de la langue de l'organisateur. {cite:canon-ibn-sina-print-v1 p.501}
 
 ## Organes excréteurs
-Elle retient le sang de l'utérus et de l'anus, et elle aide la dysenterie lorsque la pierre lavée est utilisée comme boisson et comme cataplasme. La liste de l'utérus est celle du livre, étiquetée. {cite:canon-ibn-sina-print-v1 p.501}
+Ces calculs retiennent le sang de l'utérus et de l'anus et aident à traiter la dysenterie. Lorsque les calculs sont lavés, ils sont utilisés comme boissons et compresses. La liste des calculs utérus est pour un livre intitulé : {cite:canon-ibn-sina-print-v1 p.501}

@@ -2,28 +2,28 @@
 id: concept/ulu-al-amr
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/concept/ulu-al-amr.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/ulu-al-amr.md}
 ---
 ## Définition
-Ulu est un mot qui reste attaché à un nom suivant ; son singulier est dhu. Ulu al-amr signifie ceux qui détiennent l'autorité : les chefs et les érudits. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3328} Le lexical amr est une demande d'un acte d'un supérieur vers un inférieur, et cela signifie aussi une affaire ou un état de fait. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3328}
+« Ulul » est un mot qui inclut le génitif, le singulier « dhu », et « ulul al-'amr » signifie chef et érudit. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3328} Linguistiquement, impératif signifie demander une action par supériorité, à savoir statut et condition. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3328}
 
 ## Interprétation
-La phrase du Coran (Nisa 4:59) a deux points de vue principaux. La première est celle du peuple du Coran et de la connaissance, la vision de Malik, Ibn Abbas, Mujahid et Ata', car l'origine du commandement et du jugement se trouve chez eux. La seconde concerne les souverains et gouverneurs, ce que préférait al-Tabari, car les rapports sont solides selon lesquels l'obéissance est due aux imams et aux gouverneurs dans ce qui est l'obéissance de Dieu et dans l'intérêt public. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3328} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3329}
+Cette opinion apparaît dans le verset An-Nisa (4:59). L'opinion la plus correcte en est deux : la première est celle des disciples du Coran et de la connaissance, qui est le choix de Malik, et l'opinion d'Ibn Abbas, Mujahid et Ata, car le gouvernement matériel et originel leur appartient. La seconde est celle du souverain et du souverain, choisis par al-Tabari, en raison de l'authenticité du rapport ordonnant l'obéissance à l'imam et au gouverneur dans les questions liées à l'obéissance à Dieu et au bénéfice de la communauté musulmane. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3328}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3329}
 
-## Conditions
-Le calife, le plus haut rang parmi ceux qui détiennent l'autorité, doit être musulman, libre, adulte, sain d'esprit, homme, instruit, droit et capable. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3329} La capacité inclut le pouvoir d'appliquer les sanctions, la salubrité des sens et des membres, le courage et le jugement. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3329} Ceux qui sont en dessous du calife ont moins de conditions, mesurées par la force et la fiabilité. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3329}
+## Conditions applicables
+Les conditions pour ceux nommés au califat, qui est le grade le plus élevé pour ceux qui détiennent l'autorité, sont : l'islam, la liberté, la puberté, l'intellect, la masculinité, le savoir, la justice et la compétence. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3329} La compétence inclut la capacité à fixer des limites, l'intégrité sensorielle et organisationnelle, le courage et le jugement. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3329} Sans calife, la situation est moins présente que celle décrite ci-dessous, en raison de la force et de la confiance. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3329}
 
-## Devoirs des sujets
-- L'obéissance dans les limites de la Loi, comme le montrent le verset de Nisa (4:59) et l'expression « ne pas obéir à une créature en désobéissance au Créateur ». {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3330}
-- Soutien dans ce qui n'est pas péché, et conseil, comme l'enseigne le dicton « la religion est conseil ». {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3330}
-- Consultation avec des gens de jugement, que le Coran recommande. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3331} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3332}
+## Ce que les autorités devraient faire pour les sujets
+- Obéissance dans les limites de la charia, selon le verset An-Nisa (4:59), et le hadith : « Il n'y a pas d'obéissance aux créatures qui désobéissent au Créateur. » {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3330}
+- Les soutenir autrement que le péché, et les conseiller, selon le hadith : « La religion est un conseil sincère. » {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3330}
+- Consultez ceux qui ont des avis, car l'appel à la consultation (shura) est mentionné dans le Coran. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3331}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3332}
 
-## Fonctions des autorités
-- Protéger la religion sur ses bases établies, faire respecter les décisions entre les parties et protéger l'État. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3330} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3331}
-- Appliquer des sanctions, protéger les frontières, combattre ceux qui s'opposent à l'islam après l'appel, combattre rebelles, brigands et bandits de grand chemin, et conclure des traités et des pactes de protection. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3331}
-- Nommer vizirs, gouverneurs, juges, chefs du pèlerinage et commandants militaires, fixer des allocations au trésor et choisir des agents dignes de confiance. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3331} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3332}
-- Agir dans l'intérêt public, en suivant la règle selon laquelle la gestion des sujets par le souverain dépend de l'intérêt public. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3330}
+## Fonctions du Gardien
+- Maintenir la dette sous sa forme correcte, faire respecter les décisions entre les parties en conflit et protéger l'État. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3330}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3331}
+- Établir des frontières, renforcer les frontières, combattre ceux qui s'opposent à l'islam après l'appel, combattre les oppresseurs, les combattants et les bandits, et signer des traités et contrats de dhimma. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3331}
+- Nommer ministres, princes, juges, princes pèlerins, chefs d'armée et imams, apprécier les dons du trésor de l'État, et nommer des saints. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3331}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3332}
+- Agir d'une manière qui sert l'intérêt public, fondé sur le principe : agir sur le sujet dépend de ces intérêts. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3330}
 
-## Lieux connexes
-Le traitement complet se trouve dans l'entrée sur le grand imamate. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3332}
+## Rechercher l'emplacement
+Détails sur le terme (Première Prêtrise). {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3332}

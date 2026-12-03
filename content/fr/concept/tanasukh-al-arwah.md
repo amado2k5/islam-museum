@@ -2,13 +2,13 @@
 id: concept/tanasukh-al-arwah
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/concept/tanasukh-al-arwah.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/tanasukh-al-arwah.md}
 ---
 ## Vue d'ensemble
-La transmigration des âmes (*tanasukh al-arwah*) est une doctrine qu'al-Masudi rapporte d'un groupe d'anciens philosophes grecs et indiens, qui n'affirmèrent ni parole révélée ni prophète envoyé. Parmi eux, il mentionne Platon et ceux qui suivirent leur chemin. {cite:muruj-al-dhahab p.546}
+La réincarnation de l'âme (*crochet de réincarnation*) est une doctrine narrée par al-Mas'udi à partir d'un groupe de philosophes anciens parmi les Grecs et les Indiens, qui n'affirmèrent ni le mot « Naziha » ni le prophète envoyé. Parmi eux se trouvaient Platon et ceux qui suivirent sa voie. {cite:muruj-al-dhahab p.546}
 
-## Ce qu'il transmet
-Ils affirment que l'âme est une substance qui n'est pas un corps, vivante, savante, distinguée par sa propre essence, gouvernant des corps composites. Elle ressent plaisir et douleur, et elle meurt. Sa mort, selon eux, est son passage d'un corps à un autre, et la personne qui s'est décomposée est annulée. {cite:muruj-al-dhahab p.546} {cite:muruj-al-dhahab p.547}
+## Qu'est-ce qui a été transmis ?
+Ils affirment que l'âme n'est pas un corps, ni un corps, un être vivant, une connaissance, distinguée par sa propre essence, qui gouverne le corps composite. L'âme ressent plaisir et douleur, puis meurt. Sa mort, selon eux, est sa transition d'un corps à un autre, et la personne en décomposition est annulée. {cite:muruj-al-dhahab p.546} {cite:muruj-al-dhahab p.547}
 
-Il s'agit d'une présentation du récit d'al-Masudi sur les adeptes de la doctrine, et non d'une déclaration du musée.
+Ceci est une présentation de l'histoire d'Al-Mas'udi pour les adeptes de cet enseignement, pas une déclaration du musée.

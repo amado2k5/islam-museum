@@ -2,80 +2,80 @@
 id: concept/ummat-wasat
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/concept/ummat-wasat.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/ummat-wasat.md}
 ---
 ## Résumé
-La communauté est décrite dans al-Baqara 143 comme une communauté intermédiaire. [[person/rashid-rida|Muhammad Rashid Rida]] note que les exégètes expliquent le terme « milieu » comme justice et excellence, puis interprètent cette description comme une modération entre esprit et corps et entre extrémisme et négligence. {cite:tafsir-manar-v02 p.4} {cite:tafsir-manar-v02 p.5}
+La description de la nation au verset 143 d'Al-Baqarah comme une « nation modérée ». Elle est mentionnée [[person/rashid-rida|Mohammad Rashid Reda]] Les commentateurs interprètent la partie centrale comme la justice et le choix, puis lisent la description comme un équilibre entre l'âme et le corps, ainsi qu'entre extrémisme et négligence. {cite:tafsir-manar-v02 p.4} {cite:tafsir-manar-v02 p.5}
 
-## La signification du terme « milieu » chez les exégètes
-Le milieu est la justice et l'excellence, car aller au-delà de ce qui est requis est un excès et ne pas y arriver est négligence, et les deux sont une déviation du bon chemin. Rida rapporte par l'imam Ustadh deux raisons pour choisir le mot « milieu » plutôt que « excellent » : celui du milieu voit les deux extrêmes, et que le mot implique une causalité, donc la communauté est excellente parce qu'elle est du milieu. {cite:tafsir-manar-v02 p.4}
+## La signification du milieu selon les commentateurs
+Le milieu est la justice et le choix, car l'excès sur ce qui est nécessaire est l'excès et le déficit est la négligence, et les deux sont des écarts par rapport au sérieux. Le plaisir de l'Imam mentionne deux aspects en choisissant le terme milieu plutôt que choix : ce milieu voit les deux côtés, et que les mots impliquent la causalité, donc la nation est le choix parce qu'elle est la voie médiane. {cite:tafsir-manar-v02 p.4}
 
-## La lecture de Rida
-Rida dit qu'avant l'islam, les gens étaient de deux sortes : l'un dominé par le matérialisme, et l'autre dominé par la pure spiritualité qui renonçait au monde. La communauté islamique, cependant, combinait le droit de l'esprit et le droit du corps, et se voyait attribuer tous les droits de l'être humain : le droit de Dieu, le droit du soi, le droit du corps et le droit des personnes. {cite:tafsir-manar-v02 p.5}
+## Lire Reda
+Ridha disait qu'avant l'islam, les humains étaient composés de deux types : l'un dominé par le matérialisme, et l'autre dominé par la pure spiritualité et le rejet du monde. Quant à la nation musulmane, ils combinaient les droits de l'âme et des droits corporels, et accordaient tous les droits humains : les droits de Dieu, les droits de l'âme, les droits du corps et les droits de l'homme. {cite:tafsir-manar-v02 p.5}
 
-## Témoigner sur les gens
-Rida soutient que la communauté témoigne sur les gens par sa conduite, et que le Messager témoigne pour elle dans la mesure où elle se conforme à sa sunna. Si elle s'écarte de cette voie et tombe à l'un des extrêmes, le Messager devient une preuve contre elle. {cite:tafsir-manar-v02 p.5} [[passage/quran-2-143|Al-Baqara 2:143]]
+## Témoignages auprès des gens
+Ridha croit que la nation témoigne des humains par leur comportement, et le Prophète témoigne selon sa Sunnah. S'il s'écarte de cette voie, il tombe de côté, et le Prophète en est la preuve contraire. {cite:tafsir-manar-v02 p.5} [[passage/quran-2-143|Coran 2:143]]
 
-## La modération dans les leçons du cheikh Omar Abdelkafy (épisode 1)
-Le cheikh dit que la mission du Prophète s'est faite au point central du monde, partageant jour et nuit, avec modération dans tout, même dans le commerce, et que la loi est modérée en tout (selon lui). {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep01 00:12:00}
+## La modération dans les leçons du cheikh Omar Abdul Kafi (premier épisode)
+Le cheikh a dit que le message du Prophète est venu au milieu du monde, divisant jour et nuit avec modération dans toutes les affaires, même dans les magasins, et que la charia est centrale en toutes les affaires (selon lui). {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep01 00:12:00}
 
-## Extrait des conférences Tafsir du cheikh Omar Abdelkafy (épisode 1)
+## Extrait de la leçon du cheikh Omar Abdul Kafi : Interprétation du Coran (Épisode 1)
 
-Le cheikh mentionne que dans certaines parties de la terre il y a des jours sans nuit et des jours sans jour, et que Dieu a envoyé le Prophète dans la région centrale du monde où le jour et la nuit partagent le temps, et il voit en cette modération en tout {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep01 01:12:00}
+Le cheikh mentionna que dans certaines régions de la terre il y a des jours sans nuit et des jours sans jour, et qu'Allah a envoyé le Prophète dans la région centrale du monde où la nuit et le jour divisent le temps, et il considérait cela comme de la modération en toutes choses {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep01 01:12:00}.
 
-## Al Naba Al Safi : le milieu entre l'excès et la négligence
-Le cheikh explique le mot wasat à travers l'image d'un collier : le joyau central est la pièce la plus précieuse, celle qui tient ensemble les autres perles. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep05 00:04:00}
+## Ressorts propres : un équilibre entre avantages et négligences
+Le cheikh du Milieu le définit par la métaphore du collier : la pierre centrale est l'essence de son contenu, et elle stocke tous les autres grains. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep05 00:04:00}
 
-Le cheikh affirme que la religion est ferme et qu'il faut la traiter avec douceur, et cite un hadith sur la modération. Il place le milieu entre l'excès et la négligence, et décrit Ahl al-Sunna comme le peuple du chemin droit. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep05 00:00:30}
-
-:::perspectives
-- **Position sunnite (pas encore source)** : La position sunnite sur cette question n'a pas encore été retrouvée sous source.
-- **Le point de vue (opinion personnelle) du locuteur** : Le cheikh soutient que la religion est ferme et qu'il faut l'aborder avec douceur, que le milieu se situe entre l'excès et la négligence, et il décrit Ahl al-Sunna comme le peuple du chemin droit. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep05 00:00:30}
-- **Opinions académiques ou autres (non encore sourceées)** : Les opinions académiques et autres n'ont pas encore été sourceées.
-:::
-
-Il affirme qu'un musulman doit être modéré en tout domaine, éviter à la fois la sécheresse et l'excès, et que la communauté est une communauté de modération. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep05 00:36:00}
-
-Il énumère les traits de la communauté modérée comme excellence, justice, facilité, levée des difficultés, sagesse et droiture. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep05 00:37:00}
-
-Il soutient que le courage est le milieu entre l'imprudence et la lâcheté ; il cite un guerrier de l'histoire ancienne des Arabes et cite un hadith sur la modération dans l'alimentation. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep05 00:32:00}
-
-Il dit que l'islam s'oppose à la fois à l'avarie et à l'extravagance, et raconte l'histoire d'un avare qui refusa de prêter une aiguille à un prophète ; il dit que les généreux sont proches de Dieu, près du Paradis et près des gens (needs_source: the story) {cite:assabile-omar-abdelkafy al-naba-al-safi/ep05 00:34:00}
-
-Il soutient qu'une personne doit concilier le travail sérieux avec le repos, en répartissant son temps entre le culte, la famille, les proches, les funérailles et les célébrations. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep07 00:35:30}
-
-## Excès et négligence : exemples
-Il raconte un hadith l'histoire d'une corde attachée entre deux piliers de la mosquée pour une femme qui pria jusqu'à s'épuiser, et dit que le Prophète lui a dit de prier dans la mesure de ses capacités. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep05 00:09:00}
-
-Il soutient que l'excès mène à la négligence. Il cite un passage coranique contre l'obéissance à quelqu'un dont le cœur est indifférent à Dieu, et utilise des raisins éparpillés pour décrire une vie perdue par négligence. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep05 00:14:30}
-
-Il définit la négligence comme l'opposé de la justice, et affirme que les actes non fondés sur la connaissance et la révélation n'ont aucune valeur, et que le discours sur Dieu doit reposer sur la révélation. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep05 00:15:30}
-
-Il distingue deux types de péché : négliger les actes commandés, tels que la prière, la zakat et l'exhortation au bien, et commettre des actes interdits, tels que la malparlerie, les commérages, le mensonge et le meurtre. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep03 00:08:30}
-
-Il raconte un hadith dans lequel les anges interrogent sur les actes volontaires d'un serviteur pour compenser ce qui manquait dans ses actes obligatoires, et donne un avertissement à la personne qui néglige habituellement la sunna. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep18 00:15:30}
-
-Il distingue un orphelin ayant perdu son père dans son enfance d'un enfant négligé dont les parents sont vivants mais absents. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep10 00:44:00}
-
-Il raconte un hadith à deux extrêmes dans l'au-delà : un homme qui avait tout le confort du monde mais aucune piété est trempé une fois dans le feu et demandé s'il a jamais vu du réconfort ; un homme qui a souffert de la piété est trempé une fois au paradis et oublie sa souffrance. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep09 00:26:00}
-
-## Avis de l'orateur : modération dans la vie quotidienne
-Il critique ceux qui jugent l'état final des gens, attribuant certains au Paradis et d'autres au Feu ou les qualifiant d'hypocrites et d'innovateurs ; il considère cela comme un excès et affirme que juger les cœurs appartient à Dieu. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep05 00:13:30}
+Le cheikh a déclaré que la religion est ferme et acceptée avec douceur, citant des hadiths sur la modération, établissant une voie intermédiaire entre excellence et négligence, et décrivant Ahl al-Sunnah comme une communauté sur la voie droite. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep05 00:00:30}
 
 :::perspectives
-- **Position sunnite (pas encore source)** : La position sunnite sur cette question n'a pas encore été retrouvée sous source.
-- **Le point de vue (opinion personnelle)** de l'orateur : Le cheikh soutient que juger l'état final de certaines personnes est un excès, et que juger les cœurs appartient à Dieu seul. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep05 00:13:30}
-- **Opinions académiques ou autres (non encore sourceées)** : Les opinions académiques et autres n'ont pas encore été sourceées.
+- **Ahl al-Sunnah (sans source)** : La position d'Ahl al-Sunnah sur cette question n'a pas été expliquée.
+- **L'opinion du cheikh Omar Abdul Kafi (opinion personnelle)** : Le cheikh estime que la religion est ferme et considérée comme douce, et que la voie intermédiaire se situe entre la vertu et la négligence, et présente Ahl al-Sunnah comme une communauté sur la voie droite. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep05 00:00:30}
+- **Opinions académiques ou autres (non encore attribuées)** : Les opinions académiques et autres n'ont pas été attribuées.
 :::
 
-Il critique ceux qui n'honorent pas les érudits ou les anciens et ceux qui rompent les liens de parenté, et qualifie ces formes à la fois de négligence et de dureté. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep05 00:22:00}
+Il a déclaré qu'un musulman modéré évite à tous points la sécheresse et l'excès, et que la nation est une nation modérée. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep05 00:36:00}
 
-Il critique les musulmans qui ne respectent pas l'heure comme le font les Occidentaux, et appelle à maintenir les rendez-vous liés aux heures de prière. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep07 00:10:30}
+Parmi les caractéristiques d'une nation modérée figurent : la bonté, la justice, la facilitation, l'élimination des difficultés, la sagesse et l'honnêteté. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep05 00:37:00}
 
-Il soutient que le sommeil excessif gâche une vie, et le calcule sur huit heures par jour, de sorte qu'une personne dort vingt ans ou soixante (needs_source: the figures) {cite:assabile-omar-abdelkafy al-naba-al-safi/ep17 00:31:00}
+Il croyait que le courage se trouve entre négligence et lâcheté, citait un guerrier de l'histoire arabe ancienne et citait des hadiths sur l'économie alimentaire. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep05 00:32:00}
 
-Il critique ceux qui négligent le Coran et la sunna, s'immiscent dans la vie des autres et interviennent dans ce qui ne les concerne pas. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep19 00:38:30}
+Il a dit que l'islam s'oppose à l'avare et au luxe, a raconté l'histoire d'un homme radin qui a refusé de prêter une aiguille au prophète, et a affirmé que les gens généreux sont plus proches de Dieu, du Ciel et de l'humanité ⁦(needs_source: الحكاية)⁩. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep05 00:34:00}
 
-## Dans l'émission de Ragheb el-Sergani : Qu'est-ce que les musulmans ont apporté au monde
-Interrogé dans le deuxième épisode sur ce que signifie pour la communauté d'être un témoin sur les gens, [[person/ragheb-al-sergani|Ragheb El-Sergani]] répond que témoigner signifie que la communauté évalue les civilisations qui l'entourent selon la méthode du Coran et de la Sunne : celle-ci est glorieuse, celle-ci a raison (au sens d'avoir touché la cible), celle-ci est erronée, celle-ci est criminelle, celle-ci avait raison à un égard et tort à un autre. {cite:assabile-ragheb-el-sergani what-did-muslims-bring-to-the-world/ep02 00:24:00} {cite:assabile-ragheb-el-sergani what-did-muslims-bring-to-the-world/ep02 00:24:30} Toute civilisation, dit-il, prétend être civilisée, et parce que la communauté est la meilleure communauté qu'elle peut témoigner sur ceux qui l'entourent, véridique à un égard et fausse à un autre. {cite:assabile-ragheb-el-sergani what-did-muslims-bring-to-the-world/ep02 00:25:00} Il compte dans cela comme témoin de la civilisation des Perses et des Romains, des Anglais et des Français, des Américains et des Russes, et de tous ceux qui viennent après eux jusqu'au Jour du Jugement. {cite:assabile-ragheb-el-sergani what-did-muslims-bring-to-the-world/ep02 00:27:00} C'est sa lecture du verset dans son exposé sur la civilisation.
+Il croyait qu'on équilibre travail acharné et réconfort, en partageant son temps entre le culte, la famille, le ventre, les funérailles et la joie. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep07 00:35:30}
+
+## Avantages et inconvénients : images et exemples
+Il narra un hadith à propos d'une femme qui pria jusqu'à s'épuiser, si bien que le Prophète lui ordonna de prier autant que possible. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep05 00:09:00}
+
+Il a dit que l'excès mène à la négligence, citant un verset qui interdit l'obéissance à ceux dont le cœur ne se soucie pas de la mémoire de Dieu, et décrit une vie perdue dans l'indifférence face aux raisins éparpillés. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep05 00:14:30}
+
+Il définissait la négligence comme l'opposé de la vérité, et disait que les actions non fondées sur la connaissance et la révélation n'avaient aucune valeur, et que parler de Dieu devait être fondé sur la révélation. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep05 00:15:30}
+
+Il distingue deux types de péché : négliger ce qui est commandé, comme la prière, l'aumône et l'exhortation à la bonté, ainsi que commettre des actes interdits tels que calomnies, commérages, mensonges et meurtres. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep03 00:08:30}
+
+Il narra un hadith dans lequel on interrogea les anges sur la prière volontaire d'un serviteur pour accomplir ce qu'il manquait de ses obligations obligatoires, et il avertit ceux qui négligeaient régulièrement la Sunna. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep18 00:15:30}
+
+Il distingue les orphelins qui ont perdu leur père dans leur enfance et les enfants négligés dont les parents sont encore en vie mais aucun d'eux. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep10 00:44:00}
+
+Il a narré un hadith sur deux parties dans l'au-delà : un homme qui atteint tous les plaisirs de ce monde mais manque de piété, puis qui se plonge un jour dans le Feu et on lui demande s'il a déjà vu le bonheur ; et un homme qui est mis à l'épreuve malgré son obéissance, et qui s'est noyé un jour au Paradis et a oublié ses épreuves. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep09 00:26:00}
+
+## L'opinion du cheikh : modération dans la vie quotidienne
+Le cheikh critiquait ceux qui jugent le destin humain, plaçant certains au Paradis et d'autres en Enfer, ou les présentant comme hypocrisie et innovants, considérant cela comme excessif, et affirmant que le jugement du cœur appartient à Dieu. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep05 00:13:30}
+
+:::perspectives
+- **Ahl al-Sunnah (sans source)** : La position d'Ahl al-Sunnah sur cette question n'a pas été expliquée.
+- **L'opinion du cheikh Omar Abdul Kafi (opinion personnelle)** : Le cheikh estime que juger le sort d'une personne dans l'au-delà est excessif, et que le jugement du cœur n'appartient qu'à Dieu. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep05 00:13:30}
+- **Opinions académiques ou autres (non encore attribuées)** : Les opinions académiques et autres n'ont pas été attribuées.
+:::
+
+Il critiquait ceux qui manquaient de respect aux érudits et aux anciens, ainsi qu'à ceux qui rompaient les liens familiaux, considérant cela à la fois comme négligent et cruel. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep05 00:22:00}
+
+Il a critiqué les musulmans qui ne respectent pas le temps comme les Occidentaux et a appelé à la régulation des horaires de prière. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep07 00:10:30}
+
+Il croyait qu'un sommeil excessif gaspillait la vie, compte huit heures par jour, disant qu'une personne dort vingt ans sur soixante ans ⁦(needs_source: الأرقام في الحساب)⁩. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep17 00:31:00}
+
+Il a critiqué ceux qui négligent le Coran et la Sunna, s'immiscent dans les affaires des autres et s'impliquent dans des affaires qui ne leur relèvent pas. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep19 00:38:30}
+
+## Dans l'émission « Ce que les musulmans ont apporté au monde » de Ragheb El-Serjani
+demanda-t-il [[person/ragheb-al-sergani|Ragheb Al, Sergents]] Dans le deuxième épisode, à propos du sens de la nation en tant que témoin de l'humanité, il a dit que le martyre signifie qu'une nation juge la civilisation qui l'entoure selon la méthodologie du Coran et de la Sunna : C'est une noble civilisation, c'est un désastre, c'est mal, c'est criminel, c'est juste d'un côté et faux de l'autre. {cite:assabile-ragheb-el-sergani what-did-muslims-bring-to-the-world/ep02 00:24:00} {cite:assabile-ragheb-el-sergani what-did-muslims-bring-to-the-world/ep02 00:24:30} Il a dit que chaque civilisation prétend être civilisée, et que les nations, parce qu'elles sont les meilleures, peuvent témoigner auprès de ceux qui les entourent avec la vérité d'un côté et des mensonges de l'autre. {cite:assabile-ragheb-el-sergani what-did-muslims-bring-to-the-world/ep02 00:25:00} Cela est considéré comme une preuve de la civilisation des nations perses et romaines, de l'Angleterre et de la France, de l'Amérique et de la Russie, ainsi que de tous ceux qui les ont suivis jusqu'au Jour du Jugement. {cite:assabile-ragheb-el-sergani what-did-muslims-bring-to-the-world/ep02 00:27:00} C'est sa lecture du verset dans le contexte de sa discussion sur la civilisation.
