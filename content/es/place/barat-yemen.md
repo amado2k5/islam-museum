@@ -2,8 +2,20 @@
 id: place/barat-yemen
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 10)", model: "claude-sonnet-5-5", run: "spanish-w10-2026-11-18", source: "content/en/place/barat-yemen.md" }
+translators: ["Devin subagent (SWE-2), machine translation, not read by a human"]
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps place-11)", model: "SWE-2", run: devin-place-11-mt, source: "content/en/place/barat-yemen.md", translation: "machine (unreviewed)" }
 ---
-## Visión general
-Barat es una montaña grande, imponente y escarpada en tierras de [[group/shakir-hamdan-tribe|Shakir]] de Hamdan en la que ningún gobernante había entrado jamás, con solo tres vías de ascenso, y cuya gente es un grupo hamdaní llamado «Dahma»; la nota del editor remite a Sifat jazirat al-Arab. {cite:sira-hadi-ila-al-haqq p.82} {cite:sira-hadi-ila-al-haqq p.83} [[person/al-hadi-yahya-al-rassi|Al-Hadi]] se detuvo ante ella en «al-Hajar» y luego en «Udla», al pie de la montaña, la escaló y combatió a su gente en Safar de 285 H; después les dio seguridad y nombró a Abd al-Aziz ibn Marwan sobre ellos. {cite:sira-hadi-ila-al-haqq p.83} {cite:sira-hadi-ila-al-haqq p.84} {cite:sira-hadi-ila-al-haqq p.85} El texto no da coordenadas y no se aporta ninguna. Véase [[event/al-hadi-expedition-to-barat-285]].
+
+## Resumen
+Barat es una gran montaña escarpada y accidentada en la tierra de Shakir del Hamdan en la que ningún sultán había entrado jamás, cuyo pueblo era una tribu numerosa llamada al-Dahma; al-Hadi marchó contra ella en Safar de 285 H, y después de los combates su pueblo pidió salvoconducto y pacto, que al-Hadi aceptó — liberando cautivos y devolviendo el botín.
+
+## Ubicación y contexto
+Barat se encuentra en la tierra de Shakir del Hamdan en Yemen, dentro del teatro de las guerras de al-Hadi; la ficha le da coordenadas aproximadas en las montañas de Sa'dah.
+
+## En los textos
+El narrador de la sira escribe: « Luego marchó ese mismo día hacia Barat, que es una gran montaña escarpada y accidentada en la que ningún sultán había entrado jamás » {cite:sira-hadi-ila-al-haqq p. 83}. « Su pueblo era una tribu numerosa — gente del Shakir del Hamdan llamada al-Dahma » {cite:sira-hadi-ila-al-haqq p. 83}. Tras los combates « pidieron salvoconducto y pacto a al-Hadi ila al-Haqq; lo aceptó de ellos, les concedió seguridad » {cite:sira-hadi-ila-al-haqq p. 84}. Y « al-Hadi llegó a Sa'dah el domingo, último día de Safar de 285 H » {cite:sira-hadi-ila-al-haqq p. 85}.
+
+## Notas para los verificadores
+- Fuente leída: Sirat al-Hadi ila al-Haqq, ed. Suhayl Zakkar, Dar al-Fikr, pp. 83-85 impresas.
+- La sira lo nombra «Barat»; qué montaña concreta de la tierra de Shakir es necesita verificación sobre el terreno.

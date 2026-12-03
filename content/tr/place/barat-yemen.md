@@ -2,8 +2,20 @@
 id: place/barat-yemen
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/place/barat-yemen.md}
+translators: ["Devin subagent (SWE-2), machine translation, not read by a human"]
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps place-11)", model: "SWE-2", run: devin-place-11-mt, source: "content/ar/place/barat-yemen.md", translation: "machine (unreviewed)" }
 ---
+
 ## Özet
-Barat, Hamadan'ın Şakir bölgesinde [[group/shakir-hamdan-tribe|yer alan büyük, engebeli bir dağdır]] ; hiçbir Sultan tarafından girilmemiştir ve tırmanmak için sadece üç yolu vardır. Halkı, Hamdanlı bir halk olan 'Dahmah'dır; editörün dipnotunda 'Sifat Jazira al-Arab' {cite:sira-hadi-ila-al-haqq p.82} {cite:sira-hadi-ila-al-haqq p.83} ifadesine atıf vardır. [[person/al-hadi-yahya-al-rassi|Al-Hadi]], önce 'Al-Hajar' yerine yerleşti, ardından dağın eteğindeki 'Adhla' yerinde yerleşti ve 285 Hicri Sefer'de halkına çıktı, ardından onları güvence altına aldı ve Abdul Aziz bin Merwan'ı {cite:sira-hadi-ila-al-haqq p.83} {cite:sira-hadi-ila-al-haqq p.84} {cite:sira-hadi-ila-al-haqq p.85} atadı. Metinde verdiğimiz koordinat yok. Bkz. [[event/al-hadi-expedition-to-barat-285]].
+Berat, Yemen Himdan'ına bağlı Şâkir topraklarında büyük ve sarp bir dağdır; hiçbir sultan oraya hiç girmedi; halkı Duhme denen Himdan kavminden kalabalık bir topluluktur; Hâdî 285 h. Safer'ında oraya yürüdü, halkı onunla savaştı, sonra eman ve biat istediler; Hâdî kabul etti, onlara eman verdi, esirleri serbest bıraktı ve ganimeti geri verdi.
+
+## Konum ve bağlam
+Berat, Yemen Himdan'ına bağlı Şâkir topraklarında, Hâdî'nin savaş sahalarında yer alır; kayıt onu Sa'de dağlarında yaklaşık koordinatlar verir.
+
+## Metinlerde
+Sîre yazarı şunu söyler: "O günü 'Berat'a yürüdü; o, hiçbir sultanın hiç girmediği büyük ve sarp bir dağdır" {cite:sira-hadi-ila-al-haqq p. 83}. "Halkı kalabalık bir topluluktu; onlar Şâkir'den Himdan'a mensup, 'Duhme' denen bir kavimdir" {cite:sira-hadi-ila-al-haqq p. 83}. Savaştan sonra "el-Hâdî'ye eman ve biat istediler; o da onlardan bunu kabul etti ve onlara eman verdi" {cite:sira-hadi-ila-al-haqq p. 84}. Ve "el-Hâdî, 285 h. Safer ayının son gününde Pazar günü es-Samd'e ulaştı" {cite:sira-hadi-ila-al-haqq p. 85}.
+
+## Doğrulayıcı notları
+- Okunan kaynak: "es-Sîre el-Hâdî ilâ el-Hakk", Sohayl Zekker tahkiki, Beyrut: Dârü'l-Fikr, basılı sayfalar 83-85.
+- Sîre'deki ad "Berat"tır; mevki yerinin yeri (Şâkir dağlarından hangisi) saha doğrulaması gerektirir.

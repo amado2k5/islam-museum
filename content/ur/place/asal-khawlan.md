@@ -2,7 +2,20 @@
 id: place/asal-khawlan
 lang: ur
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ["Devin subagent (SWE-2), machine translation, not read by a human"]
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps place-11)", model: "SWE-2", run: devin-place-11-mt, source: "content/ar/place/asal-khawlan.md", translation: "machine (unreviewed)" }
 ---
-## تعارف
-اسل [[group/khawlan-tribe|خولان]] کے علاقے کا ایک مقام ہے جہاں [[person/al-hadi-yahya-al-rassi|ہادی]] اترے {cite:sira-hadi-ila-al-haqq p.127}، خیمے لگائے، [[person/abu-jafar-muhammad-ibn-ubaydallah-al-abbasi|محمد بن عبید اللہ]] اور ان کے بیٹے [[person/ali-ibn-muhammad-ibn-ubaydallah-al-abbasi|علی]] خولان کے لشکر کے ساتھ ان سے ملے، اور رات کو انہوں نے مقتولین کے ولیوں سے مشورہ کیا {cite:sira-hadi-ila-al-haqq p.128}۔ محقق نے «صفۃ جزیرۃ العرب» ص82 کا حوالہ دیا ہے {cite:sira-hadi-ila-al-haqq p.127}؛ ماخذ نہیں پڑھا گیا اس لیے احداثیات نہیں دی جاتیں۔ دیکھیے [[event/al-hadi-reconciles-khawlan-and-banu-salman-at-madhab-and-the-cloud-286]]۔
+
+## خلاصہ
+اسل خولان کا ایک مقام ہے جہاں الہادی القمشية سے آتے ہوئے اترا؛ اور اگلے دن اس نے خولان میں ابو محمد بن عبید الله الصارخ کو حکم دیا کہ فوج جمع کرے، تو وہ اسل میں اس سے ملا جب کہ وہ ابہا میں اپنے جنگی سازے بجا چکا تھا، اور اس نے قتل شدگان کے متعلقین کو بھیجا، جو خولان کے سرداروں اور بزرگوں میں سے تھے۔
+
+## موضع اور سیاق
+اسل خولان میں ہے — صنعاء کے جنوب میں پہاڑوں کا علاقہ؛ اور ریکارڈ اسے خولان کے علاقے کی سطح پر تقریباً متناسقات دیتا ہے، کسی مخصوص قصبے کے لیے نہیں۔
+
+## متون میں
+سیرت کے مصنف کہتے ہیں کہ الہادی «القمشية سے یہاں تک چلا کہ ایک مقام اترا جسے اسل کہتے ہیں، خولان کی زمین سے» {cite:sira-hadi-ila-al-haqq p. 127}. اور اگلے دن اس نے خولان میں ابو محمد بن عبید الله الصارخ کو حکم دیا تو اس کے پاس ایک بڑی فوج جمع ہوئی، تو وہ اسل میں اس سے ملا جب کہ وہ ابہا میں اپنے جنگی سازے بجا چکا تھا {cite:sira-hadi-ila-al-haqq p. 128}. اور اسل میں «اس نے قتل شدگان کے متعلقین کو بھیجا، اور ان میں سے ایک حسین بن ابی العباس تھا، اور اس کا باپ خولان کے سرداروں اور بزرگوں میں سے تھا» {cite:sira-hadi-ila-al-haqq p. 128}. اور ہمدانی لکھتے ہیں: «اور خولان کا ظاہر حصہ اسل ہے جس میں چرگاہیں، کھیت اور انگوروں کے باغ ہیں» {cite:sifat-jazirat-al-arab scan p. 97}۔
+
+## تصدیق نوٹس
+- پڑھے گئے ماخذ: «سيرة الهادي إلى الحق»، سہیل زکار کی تحقیق، بیروت: دار الفكر، چھپے ہوئے صفحات؛ اور ہمدانی کی «صفة جزيرة العرب»، مولر ایڈیشن، OCR مسح کا متن۔
+- اسل خولان کے کھلے علاقے کا نام ہے، کسی مخصوص قصبے کا نہیں؛ متناسقات علاقے کی سطح پر تقریباً ہیں۔

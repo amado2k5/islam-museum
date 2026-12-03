@@ -2,8 +2,20 @@
 id: place/asal-khawlan
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/place/asal-khawlan.md}
+translators: ["Devin subagent (SWE-2), machine translation, not read by a human"]
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps place-11)", model: "SWE-2", run: devin-place-11-mt, source: "content/ar/place/asal-khawlan.md", translation: "machine (unreviewed)" }
 ---
-## Definisi
-Asal adalah sebuah tempat di kota [[group/khawlan-tribe|Khawlan]] tempat [[person/al-hadi-yahya-al-rassi|al-Hadi]] {cite:sira-hadi-ila-al-haqq p.127} berkemah, dan tempat ia mendirikan kemahnya. [[person/abu-jafar-muhammad-ibn-ubaydallah-al-abbasi|Muhammad ibn Ubayd Allah]] bertemu dengannya di sana bersama putranya [[person/ali-ibn-muhammad-ibn-ubaydallah-al-abbasi|Ali]] dan pasukan Khawlan, di mana ia berkonsultasi dengan keluarga korban yang terbunuh pada malam hari {cite:sira-hadi-ila-al-haqq p.128}. Editor merujuk pada 'Sifat Jazirat al-Arab' hlm. 82 {cite:sira-hadi-ila-al-haqq p.127}; ia tidak membaca sumbernya, sehingga tidak ada koordinat yang diberikan. Lihat [[event/al-hadi-reconciles-khawlan-and-banu-salman-at-madhab-and-the-cloud-286]].
+
+## Ringkasan
+Asal adalah sebuah tempat dari negeri Khawlan; al-Hâdî berdiam di sana ketika datang dari al-Qumasyah; keesokan harinya ia memerintahkan Abu Muhammad bin Ubaidullah as-Sârih di Khawlan untuk menghimpun pasukan, lalu ia menemui al-Hâdî di Asal setelah ia memukul genderang perangnya di Abhâ, dan ia mengirim kepada kaum terdekat para korban yang terbunuh dari para pembesar dan tokoh Khawlan.
+
+## Lokasi dan latar
+Asal berada di Khawlan — wilayah pegunungan di selatan Shana'; catatan ini memberinya koordinat perkiraan pada tingkat wilayah Khawlan, bukan untuk suatu kota tertentu.
+
+## Dalam teks
+Penulis sîrat mengatakan bahwa al-Hâdî "dari al-Qumasyah berjalan hingga berdiam di suatu tempat yang disebut Asal dari negeri Khawlan" {cite:sira-hadi-ila-al-haqq p. 127}. Keesokan harinya ia memerintahkan Abu Muhammad bin Ubaidullah as-Sârih di Khawlan, maka terkumpul padanya pasukan besar, dan ia menemui al-Hâdî di Asal setelah ia memukul genderang perangnya di Abhâ {cite:sira-hadi-ila-al-haqq p. 128}. Dan di Asal "ia mengirim kepada kaum terdekat para korban yang terbunuh; salah satunya adalah al-Husain bin Abi al-Abbas, dan ayahnya termasuk pembesar dan tokoh Khawlan" {cite:sira-hadi-ila-al-haqq p. 128}. Dan al-Hamdani menulis: "Adapun bagian dataran Khawlan adalah Asal; di dalamnya terdapat padang rumput, ladang dan kebun-kebun anggur" {cite:sifat-jazirat-al-arab scan p. 97}.
+
+## Catatan untuk verifier
+- Sumber yang dibaca: "Sîrat al-Hâdî ilâ al-Haqq", tahqiq Suhail Zakkâr, Beirut: Dâr al-Fikr, halaman cetak; dan "Shifat Jazîrat al-Arab" karya al-Hamdani, edisi Müller, teks OCR hasil pindaian.
+- Asal adalah nama wilayah terbuka Khawlan, bukan suatu kota tertentu; koordinat bersifat perkiraan pada tingkat wilayah.

@@ -2,8 +2,20 @@
 id: place/al-sabra-allaf-yemen
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/place/al-sabra-allaf-yemen.md}
+translators: ["Devin subagent (SWE-2), machine translation, not read by a human"]
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps place-11)", model: "SWE-2", run: devin-place-11-mt, source: "content/ar/place/al-sabra-allaf-yemen.md", translation: "machine (unreviewed)" }
 ---
+
 ## Özet
-El-Sabra, Aşil Dağları için [[place/allaf-yemen|Allaf]] {cite:sira-hadi-ila-al-haqq p.192} dağlarından bir dağdı. İbn Abbad oraya yaklaşık yüz elli atlı atadı; bunlar halk arasında birçok yara vermişti. [[person/al-hadi-yahya-al-rassi|El-Hadi onları]] yedi atlıyla {cite:sira-hadi-ila-al-haqq p.192} yönetti. İkinci çıkışta, El-Hadi El-Sabra yakınından bakarak onları dağın bir tarafında toplanmış halde gördü {cite:sira-hadi-ila-al-haqq p.195}. Bu, İfrikiye'deki Mansuri Sabra değildir. Koordinatları yoktur. Bkz. [[event/al-hadi-charges-the-akilis-at-al-sabra-and-the-fourteen-arrows-287]].
+es-Subre, 'Alâf'taki Ekiylîlerin dağıdır; İbn 'Abbâd içine yaklaşık yüz elli seçkin süvari koymuştu, Hâdî onu yedi süvarisiyle ele geçirdi; onlar onu on dört okla yaralayıp geri püskürttüler, kavim 'Alâf'tan çıktı, Hâdî 'Alâf'ı ele geçirdi ve en-Nemîs köyünü yıktırıp yaktı.
+
+## Konum ve bağlam
+es-Subre, 286 h. yılında 'Alâf çevresinde Hâdî ile Ekiylîler ve Benî Kelb arasındaki savaş sahasında yer alır; kayıt onu Sa'de bölgesinde Vâdî 'Alâf'ta konumlandırır.
+
+## Metinlerde
+Sîre yazarı şunu söyler: "Ekiylîlerden bir topluluk 'es-Subre' denen kendi dağlarındaydı ve insanlara çok yara açmışlardı; onlar İbn 'Abbâd'ın seçtiği yaklaşık yüz elli süvari idi" {cite:sira-hadi-ila-al-haqq p. 191}. "Hâdî onları görünce kendi arkadaşlarından yedi süvariyle onlara hücum etti" {cite:sira-hadi-ila-al-haqq p. 191}. Ve "kavim kendilerine gelen belâ ve yenilginin halini görünce 'Alâf'tan çıktı; Hâdî Vâdî 'Alâf'ın dibine indi, o ve arkadaşları en-Nemîs köyüne girdi; Hâdî onun yıkılmasını emretti, yıkıldı ve yakıldı" {cite:sira-hadi-ila-al-haqq p. 192}. Ve Ekiylîlerle Rebîmîlerin "dünyada hiçbir kimsenin 'Alâf'taki en-Nemîs diye bilinen o kaleye güç yetirebileceğini sanmadıklarını" söyler {cite:sira-hadi-ila-al-haqq p. 192}.
+
+## Doğrulayıcı notları
+- Okunan kaynak: "es-Sîre el-Hâdî ilâ el-Hakk", Sohayl Zekker tahkiki, Beyrut: Dârü'l-Fikr, basılı sayfalar 191-192.
+- Metindeki adlar "es-Subre" ve "en-Nemîs"tir; koordinatlar Vâdî 'Alâf düzeyinde yaklaşıktır.
