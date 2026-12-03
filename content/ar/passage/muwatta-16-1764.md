@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-16-radaa|الموطأ، كتاب الرضاع]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/malik-ibn-anas|مالك بن أنس]]، و[[person/muhammad-ibn-shihab-al-zuhri|محمد بن شهاب الزهري]]، و[[person/urwa-ibn-al-zubayr|عروة بن الزبير]]، و[[person/aisha|عائشة بنت أبي بكر]]، و[[person/aflah-brother-of-abu-al-quays|aflah brother of abu al quays]]. ويُبنى عليه في أبواب [[concept/radaa|radaa]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 1764. {cite:muwatta-maruf-1997 1764} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 1764}

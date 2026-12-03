@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 مصدره [[work/sahih-muslim|صحيح مسلم]]. يذكر [[event/isra-and-miraj|الإسراء والمعراج]]، و[[person/muhammad|محمد]]، و[[person/anas-ibn-malik|أنس بن مالك]]، و[[person/abu-dharr-al-ghifari|أبو ذر الغفاري]]، و[[person/jibril|جبريل]]، و[[person/musa|موسى]]. ويُبنى عليه في أبواب [[event/isra-and-miraj|الإسراء والمعراج]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/sahih-muslim|صحيح مسلم]]، ومرجعه في سجلاته 162. {cite:sahih-muslim 162} ويصنفه سجل المتحف بأنه حديث أو أثر. {cite:sahih-muslim 162} ونصه في سجل المتحف مقروء آليا من نسخة مصورة للكتاب. {cite:sahih-muslim 162}

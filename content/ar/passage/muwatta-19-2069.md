@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-19-musaqat|الموطأ، كتاب المساقاة]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/malik-ibn-anas|مالك بن أنس]]. ويُبنى عليه في أبواب [[concept/musaqat|musaqat]]، و[[concept/ijara|ijara]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 2069. {cite:muwatta-maruf-1997 2069} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 2069}

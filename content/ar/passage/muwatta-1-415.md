@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-01-salat|الموطأ، كتاب الصلاة]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/muhammad|محمد]]، و[[person/umm-hani-bint-abi-talib|أم هانئ بنت أبي طالب]]، و[[person/abu-murra-mawla-aqil|abu murra mawla aqil]]، و[[person/musa-ibn-maysara|musa ibn maysara]]، و[[event/conquest-of-mecca|فتح مكة ⁦(الفتح الأعظم)⁩]]. ويُبنى عليه في أبواب [[practice/salah|الصلاة]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 1.415. {cite:muwatta-maruf-1997 1.415} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 1.415}

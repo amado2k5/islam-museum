@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-15-talaq|الموطأ، كتاب الطلاق]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/abu-al-zinad|عبد الله بن ذكوان أبو الزناد]]، و[[person/sulayman-ibn-yasar|سليمان بن يسار]]، و[[person/umm-salama|أم سلمة هند بنت أبي أمية]]، و[[person/uthman-ibn-affan|عثمان بن عفان]]، و[[person/zayd-ibn-thabit|زيد بن ثابت]]. ويُبنى عليه في أبواب [[concept/talaq|talaq]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 1672. {cite:muwatta-maruf-1997 1672} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 1672}

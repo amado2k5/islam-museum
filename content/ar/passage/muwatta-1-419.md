@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-01-salat|الموطأ، كتاب الصلاة]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/muhammad|محمد]]، و[[person/anas-ibn-malik|أنس بن مالك]]، و[[person/mulayka-grandmother-of-anas|mulayka grandmother of anas]]، و[[person/ishaq-ibn-abdallah-ibn-abi-talha|ishaq ibn abdallah ibn abi talha]]. ويُبنى عليه في أبواب [[practice/salah|الصلاة]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 1.419. {cite:muwatta-maruf-1997 1.419} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 1.419}

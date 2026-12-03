@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-01-salat|الموطأ، كتاب الصلاة]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/umar-ibn-al-khattab|عمر بن الخطاب]]، و[[person/uthman-ibn-affan|عثمان بن عفان]]، و[[person/aisha|عائشة بنت أبي بكر]]، و[[person/said-ibn-al-musayyab|سعيد بن المسيب]]، و[[person/muhammad-ibn-shihab-al-zuhri|محمد بن شهاب الزهري]]. ويُبنى عليه في أبواب [[concept/tahara|الطهارة]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 1.113. {cite:muwatta-maruf-1997 1.113} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 1.113}

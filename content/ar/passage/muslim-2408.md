@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 مصدره [[work/sahih-muslim|صحيح مسلم]]. يذكر [[person/zayd-ibn-arqam|زيد بن أرقم]]، و[[person/muhammad|محمد]]، و[[group/ahl-al-bayt|أهل البيت]]، و[[place/ghadir-khumm|غدير خم]]، و[[event/ghadir-khumm|غدير خم]]. ويُبنى عليه في أبواب [[event/ghadir-khumm|غدير خم]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/sahih-muslim|صحيح مسلم]]، ومرجعه في سجلاته 2408. {cite:sahih-muslim 2408} ويصنفه سجل المتحف بأنه حديث أو أثر. {cite:sahih-muslim 2408} ونصه في سجل المتحف مقروء آليا من نسخة مصورة للكتاب. {cite:sahih-muslim 2408}

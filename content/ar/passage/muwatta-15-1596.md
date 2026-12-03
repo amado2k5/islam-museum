@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-15-talaq|الموطأ، كتاب الطلاق]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/aisha|عائشة بنت أبي بكر]]، و[[person/abd-al-rahman-ibn-abi-bakr|عبد الرحمن بن أبي بكر]]، و[[person/hafsa-bint-abd-al-rahman|hafsa bint abd al rahman]]، و[[person/al-mundhir-ibn-al-zubayr|al mundhir ibn al zubayr]]. ويُبنى عليه في أبواب [[concept/talaq|talaq]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 1596. {cite:muwatta-maruf-1997 1596} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 1596}

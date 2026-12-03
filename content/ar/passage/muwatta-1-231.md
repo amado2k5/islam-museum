@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-01-salat|الموطأ، كتاب الصلاة]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/muhammad|محمد]]، و[[person/abu-hurayra|أبو هريرة]]، و[[person/said-ibn-al-musayyab|سعيد بن المسيب]]، و[[person/abu-salama-ibn-abd-al-rahman|abu salama ibn abd al rahman]]، و[[person/muhammad-ibn-shihab-al-zuhri|محمد بن شهاب الزهري]]. ويُبنى عليه في أبواب [[practice/salah|الصلاة]]، و[[concept/maghfira|المغفرة]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 1.231. {cite:muwatta-maruf-1997 1.231} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 1.231}

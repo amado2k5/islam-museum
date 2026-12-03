@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 مصدره [[work/sahih-muslim|صحيح مسلم]]. يذكر [[person/muhammad|محمد]]، و[[person/jarir-ibn-abd-allah-al-bajali|جرير بن عبد الله البجلي]]، و[[concept/sadaqa|الصدقة]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/sahih-muslim|صحيح مسلم]]، ومرجعه في سجلاته 1017. {cite:sahih-muslim 1017} ويصنفه سجل المتحف بأنه حديث أو أثر. {cite:sahih-muslim 1017} ونصه في سجل المتحف مقروء آليا من نسخة مصورة للكتاب. {cite:sahih-muslim 1017}

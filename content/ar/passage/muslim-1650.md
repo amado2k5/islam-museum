@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 مصدره [[work/sahih-muslim|صحيح مسلم]]. يذكر [[person/muhammad|محمد]]، و[[person/abd-al-rahman-ibn-samura|عبد الرحمن بن سمرة]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/sahih-muslim|صحيح مسلم]]، ومرجعه في سجلاته 1650. {cite:sahih-muslim 1650} ويصنفه سجل المتحف بأنه حديث أو أثر. {cite:sahih-muslim 1650} ونصه في سجل المتحف مقروء آليا من نسخة مصورة للكتاب. {cite:sahih-muslim 1650}

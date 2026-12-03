@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-01-salat|الموطأ، كتاب الصلاة]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/muhammad|محمد]]، و[[person/abu-humayd-al-saidi|abu humayd al saidi]]، و[[person/amr-ibn-sulaym-al-zuraqi|amr ibn sulaym al zuraqi]]، و[[person/abdallah-ibn-abi-bakr-hazm|عبد الله بن أبي بكر بن حزم]]. ويُبنى عليه في أبواب [[practice/salah|الصلاة]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 1.456. {cite:muwatta-maruf-1997 1.456} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 1.456}

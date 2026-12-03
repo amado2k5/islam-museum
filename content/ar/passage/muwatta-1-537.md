@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-01-salat|الموطأ، كتاب الصلاة]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/umar-ibn-al-khattab|عمر بن الخطاب]]، و[[person/muhammad-ibn-sirin|محمد بن سيرين]]، و[[person/ayyub-al-sakhtiyani|أيوب السختياني]]، و[[person/musaylima|مسيلمة]]، و[[work/quran|القرآن]]. ويُبنى عليه في أبواب [[practice/wudu|wudu]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 1.537. {cite:muwatta-maruf-1997 1.537} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 1.537}

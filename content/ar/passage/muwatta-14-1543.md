@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-14-nikah|الموطأ، كتاب النكاح]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/qabisa-ibn-dhuayb|قبيصة بن ذؤيب بن عمرو الخزاعي]]، و[[person/uthman-ibn-affan|عثمان بن عفان]]، و[[person/muhammad-ibn-shihab-al-zuhri|محمد بن شهاب الزهري]]، و[[person/ali-ibn-abi-talib|علي بن أبي طالب]]. ويُبنى عليه في أبواب [[concept/nikah|nikah]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 1543. {cite:muwatta-maruf-1997 1543} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 1543}

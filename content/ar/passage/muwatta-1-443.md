@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-01-salat|الموطأ، كتاب الصلاة]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/abu-bakr-ibn-abd-al-rahman-ibn-al-harith|abu bakr ibn abd al rahman ibn al harith]]، و[[person/sumayy-mawla-abi-bakr|sumayy mawla abi bakr]]. ويُبنى عليه في أبواب [[practice/salah|الصلاة]]، و[[concept/ilm|طلب العلم]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 1.443. {cite:muwatta-maruf-1997 1.443} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 1.443}

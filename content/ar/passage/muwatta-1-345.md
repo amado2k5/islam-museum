@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-01-salat|الموطأ، كتاب الصلاة]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/muhammad|محمد]]، و[[person/said-ibn-al-musayyab|سعيد بن المسيب]]، و[[person/abd-al-rahman-ibn-harmala-al-aslami|abd al rahman ibn harmala al aslami]]. ويُبنى عليه في أبواب [[practice/salah|الصلاة]]، و[[concept/nifaq|النفاق]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 1.345. {cite:muwatta-maruf-1997 1.345} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 1.345}

@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-10-dhaba-ih|الموطأ، كتاب الذبائح]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/hisham-ibn-urwa|hisham ibn urwa]]، و[[person/urwa-ibn-al-zubayr|عروة بن الزبير]]. ويُبنى عليه في أبواب [[practice/dhabh|dhabh]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 1403. {cite:muwatta-maruf-1997 1403} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 1403}

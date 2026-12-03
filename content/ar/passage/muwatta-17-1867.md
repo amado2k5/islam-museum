@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-17-buyu|الموطأ، كتاب البيوع]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/malik-ibn-anas|مالك بن أنس]]، و[[person/zayd-ibn-thabit|زيد بن ثابت]]، و[[person/marwan-ibn-al-hakam|مروان بن الحكم]]. ويُبنى عليه في أبواب [[concept/riba|riba]]، و[[concept/bay|bay]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 1867. {cite:muwatta-maruf-1997 1867} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 1867}

@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-01-salat|الموطأ، كتاب الصلاة]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/abdullah-ibn-amr-ibn-al-as|عبد الله بن عمرو بن العاص]]، و[[person/kab-al-ahbar|كعب الأحبار]]، و[[person/ata-ibn-yasar|عطاء بن يسار]]، و[[person/afif-ibn-amr-al-sahmi|afif ibn amr al sahmi]]. ويُبنى عليه في أبواب [[practice/salah|الصلاة]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 1.254. {cite:muwatta-maruf-1997 1.254} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 1.254}

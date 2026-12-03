@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-02-janaza|الموطأ، كتاب الجنائز]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/muhammad|محمد]]، و[[person/aisha|عائشة بنت أبي بكر]]، و[[person/urwa-ibn-al-zubayr|عروة بن الزبير]]، و[[person/hisham-ibn-urwa|hisham ibn urwa]]، و[[place/yemen|اليمن]]، و[[person/al-bukhari|محمد بن إسماعيل البخاري]]، و[[event/burial-of-the-prophet|دفن النبي]]. ويُبنى عليه في أبواب [[practice/takfin|takfin]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 596. {cite:muwatta-maruf-1997 596} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 596}

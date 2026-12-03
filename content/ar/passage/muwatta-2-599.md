@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-02-janaza|الموطأ، كتاب الجنائز]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/abdullah-ibn-amr-ibn-al-as|عبد الله بن عمرو بن العاص]]، و[[person/humayd-ibn-abd-al-rahman-ibn-awf|humayd ibn abd al rahman ibn awf]]، و[[person/muhammad-ibn-shihab-al-zuhri|محمد بن شهاب الزهري]]. ويُبنى عليه في أبواب [[practice/takfin|takfin]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 599. {cite:muwatta-maruf-1997 599} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 599}

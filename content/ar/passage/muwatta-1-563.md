@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-01-salat|الموطأ، كتاب الصلاة]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/said-ibn-al-musayyab|سعيد بن المسيب]]، و[[person/umara-ibn-sayyad|umara ibn sayyad]]. ويُبنى عليه في أبواب [[concept/dhikr|الذكر]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/muwatta-malik|الموطأ]]، ومرجعه في سجلاته 1.563. {cite:muwatta-maruf-1997 1.563} ويصنفه سجل المتحف بأنه رواية في الموطأ. {cite:muwatta-maruf-1997 1.563}
