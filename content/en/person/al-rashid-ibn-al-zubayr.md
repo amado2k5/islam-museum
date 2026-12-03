@@ -2,10 +2,11 @@
 id: person/al-rashid-ibn-al-zubayr
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-rashid-ibn-al-zubayr.md}
 ---
 ## Overview
-Al-Qadi al-Rashid Abu Ishaq Ibrahim b. Ahmad b. al-Husayn Ibn al-Zubayr al-Ghassani al-Aswani; of the people of excellence, brilliance and leadership — he wrote the Kitab al-jinan naming a company of famous excellent men, and has the Kitab al-'aja'ib, al-turaf, al-hadaya and al-tuhaf, and a diwan. {cite:wafayat-ayan}
+Hakim bijak Abu Ishaq Ibrahim ibn Ahmad ibn al-Husayn ibn al-Zubayr al-Ghassani al-Aswani; salah satu tokoh terhormat, jenius, dan pemimpin — menulis buku Al-Jinan, di mana ia menyebutkan sekelompok tokoh terkemuka. Ia juga menulis buku Al-Aja'ib, Al-Taraf, Al-Hadiyya, Al-Tuhaf, dan kumpulan buku. {cite:wafayat-ayan}
 
-## Office and end
-He held the inspectorate at Alexandria's frontier in the sultanic diwans — not by his choice — in 559, then was killed unjustly; Ibn Khallikan said: al-Rashid was unique in his era in geometry, mathematics, the religious sciences and poetic adab. {cite:wafayat-ayan}
+## Jabatan dan Akhir
+Ia menjabat sebagai inspektur perbatasan Alexandria di istana kerajaan—bukan atas pilihannya—pada tahun 559, lalu dibunuh secara tidak adil; Ibn Khalikan berkata: Al-Rashid unik pada zamannya dalam bidang teknik, matematika, ilmu agama, dan sastra puisi. {cite:wafayat-ayan}

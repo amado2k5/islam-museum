@@ -2,15 +2,16 @@
 id: person/al-mawardi-al-laib
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-mawardi-al-laib.md}
 ---
 ## Overview
-Al-Mawardi the player, a chess player who was favoured by the caliph al-Muktafi. {cite:muruj-al-dhahab p. 677} His full name is not known from the data.
+Al-Maawardi adalah pemain catur yang disukai oleh Khalifah Al-Muqtafi. {cite:muruj-al-dhahab p. 677} Nama lengkapnya tidak diketahui dari data.
 
-## The match
-It was mentioned to al-Muktafi that Abu Bakr al-Suli was a good player, so he played with al-Mawardi in his presence. Al-Mas'udi describes al-Muktafi's inclination towards al-Mawardi, and that he put friendship before supporting al-Suli. {cite:muruj-al-dhahab p. 677}
+## Pertandingan
+Ia menyebutkan kepada Al-Muktafi bahwa Abu Bakr Al-Sulayi adalah pemain yang baik, sehingga ia bermain bersama Al-Muradi di hadapannya. Al-Masoudi menggambarkan kecenderungan Al-Muktafi terhadap Al-Muradi, mengatakan bahwa ia lebih mengutamakan persahabatan daripada mendukung Al-Suli. {cite:muruj-al-dhahab p. 677}
 
-When the game went on, al-Suli beat him severely, so al-Muktafi turned from his favour. He said to him: "Your rose-water has become urine." {cite:muruj-al-dhahab p. 677}
+Saat permainan berlanjut, Al-Sali memukulnya dengan keras, sehingga pelacak itu berbalik dengan kebaikannya. Dia berkata kepadanya, "Air mawarmu telah menjadi Paula." {cite:muruj-al-dhahab p. 677}
 
-## Notes for researchers
-- There is no other report than this one; the rest of his life needs an additional source.
+## Catatan untuk Peneliti
+- Tidak ada laporan lain selain ini; sisa hidupnya membutuhkan sumber tambahan.

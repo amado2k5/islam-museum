@@ -2,12 +2,13 @@
 id: person/al-muqtadir-ibn-hud
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-muqtadir-ibn-hud.md}
 ---
 ## Overview
-Ahmad al-Muqtadir ibn Sulayman ibn Hud, lord of Zaragoza. He became known in al-Maqqari's "Nafh al-Tib" for recovering the city of Barbastro in 457 AH. {cite:nafh-tib-maqqari p.449}
+Ahmad al-Muqtadir ibn Sulayman ibn Hud, penguasa Zaragoza. Ia menjadi terkenal dalam "Nafh al-Tib" al-Maqari karena merebut kembali kota Barbastro pada tahun 457 H. {cite:nafh-tib-maqqari p.449}
 
-## Barbastro
-Al-Maqqari relates that his brother Yusuf had been negligent in protecting Barbastro, so the army of the Ardamanis took it in 456 AH and inflicted punishment on its people. Al-Muqtadir prepared to march on it with a host of Muslims, with reinforcements from his ally Abbad. {cite:nafh-tib-maqqari p.449}
+## barbasastro
+Al-Maqri menceritakan bahwa saudaranya Yusuf lalai dalam melindungi Barbastro, sehingga tentara Ardamani merebutnya pada tahun 456 AH dan menjatuhkan hukuman kepada rakyatnya. Al-Muqtadir bersiap untuk berbaris melawannya dengan pasukan Muslim, yang diperkuat oleh sekutunya Abbad. {cite:nafh-tib-maqqari p.449}
 
-In Jumada al-Ula 457 AH the fighting took place, and about a thousand horsemen and five thousand foot-soldiers of the enemy were killed, and about fifty of the Muslims were wounded. The phrase "the Muslims washed it of the filth of idolatry" is the wording of Ibn Hayyan, as al-Maqqari relates it. {cite:nafh-tib-maqqari p.454}
+Di Jumada al-Ula, tahun 457 H, terjadi pertempuran, menewaskan sekitar seribu penunggang kuda dan lima ribu infanteri musuh, serta melukai sekitar lima puluh Muslim. Ungkapan "orang Muslim membersihkannya dari kotoran berhala" diciptakan oleh Ibn Hayyan, seperti yang diceritakan oleh al-Maqri. {cite:nafh-tib-maqqari p.454}

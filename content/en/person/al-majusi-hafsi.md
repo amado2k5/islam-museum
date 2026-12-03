@@ -2,13 +2,14 @@
 id: person/al-majusi-hafsi
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-majusi-hafsi.md}
 ---
-## Overview
-A man of al-Andalus who came to Tunis and served in the works of Sultan Abu Zakariya al-Hafsi. Ibn Khaldun relates that he pointed out that the affairs of the state were properly ordered but were not collected into a register, so it was handed to him, and he increased its revenue and set its register in order. {cite:tarikh-ibn-khaldun-ibar}
+## Summary
+An Andalusian came to Tunisia and served in the affairs of Sultan Abu Zakariya al-Hafsi. Ibn Khaldun reports that he warned that state affairs were disciplined but not collected in a diwan, so it was paid to him, so he raised its collection and established its diwan. {cite:tarikh-ibn-khaldun-ibar}
 
-Then the sultan employed him in the public works, an office that none but a great man among the Almohad shaykhs held. He took the emblem of the men of swords and kept horses. {cite:tarikh-ibn-khaldun-ibar}
+Then the Sultan employed him in the work, a plan followed only by a senior Almohad sheikh. He took on the badge of the swordsmen and tied the horses. {cite:tarikh-ibn-khaldun-ibar}
 
-Ibn Khaldun says that one day he said that he had a thousand soldiers at his gate, and the sultan turned away from him and arrested him in 689 AH, and he left his trial to his enemies. {cite:tarikh-ibn-khaldun-ibar}
+Ibn Khaldun mentions that one day he said he had a thousand soldiers at his doorstep, but the sultan turned away from him, captured him in 689 AH, and made his test for his enemies. {cite:tarikh-ibn-khaldun-ibar}
 
-The Gregorian date of the arrest (about 1290 CE) is derived from the Hijri date. {cite:tarikh-ibn-khaldun-ibar}
+The date of the Gregorian arrest (around 1290 AD) is derived from the Hijri calendar. {cite:tarikh-ibn-khaldun-ibar}

@@ -2,10 +2,11 @@
 id: person/al-mutalammis
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-mutalammis.md}
 ---
 ## Overview
-Jarir ibn Abd al-Uzza, or Abd al-Masih, of the Banu Dubay'a of Rabi'a, was a pre-Islamic poet from Bahrain, known as al-Mutalammis; he was the maternal uncle of Tarafa ibn al-Abd {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 115}. He was a drinking companion of Amr ibn Hind, king of Iraq, and then satirised him; Amr wanted to kill him, so he fled to Syria, joined the Jafnid kings and died at Busra, in the district of Hawran in Syria {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 115}. Al-A'lam puts his death about 50 years before the Hijra, about 569 CE, and gives no birth year {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 115}.
+Jarir ibn Abd al-Azza, atau Abd al-Masih, dari Banu al-Dib'ah di Rabi'ah, adalah seorang penyair pra-Islam dari Bahrain, yang dikenal sebagai al-Mutallami; ia adalah paman dari pihak ibu dari Tarafa ibn Abd {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 115}. Ia adalah teman minum Amr ibn Hind, raja Irak, lalu mengejeknya; Amr berniat membunuhnya, sehingga ia melarikan diri ke Suriah, bergabung dengan raja-raja Jaffni, dan meninggal di Bosra, wilayah Hauran, Suriah {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 115}. Al-Allam menempatkan kematiannya sekitar 50 tahun sebelum Hijrah, sekitar tahun 569 M, dan tidak menyebutkan tahun kelahirannya {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 115}.
 
-## In the proverbs
-Al-Zirikli then notes that among the proverbs is the saying «more ill-omened than the letter» («ashamu min sahifa»). The text read here stops at that phrase, so nothing beyond it is written {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 115}.
+## Dalam Amsal
+Kemudian Al-Zarkili mencatat bahwa di antara peribahasa tersebut terdapat pepatah, "Lebih penting daripada surat" ("Ashamo berasal dari surat kabar"). Teks yang dibacakan di sini berhenti pada frasa ini, karena tidak ada yang tertulis lebih dari itu {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 115}.
