@@ -2,27 +2,27 @@
 id: person/dubaa-bint-amir
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/dubaa-bint-amir.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/dubaa-bint-amir.md}
 ---
 
-## Vue d'ensemble
-[[person/dubaa-bint-amir|Dubaa bint Amir al-Qushayriyya]] des Banu Qushayryr. Elle devint musulmane après avoir épousé Hisham ibn al-Mughira et donné naissance à son fils Salama, et elle faisait partie des femmes qui embrassèrent l'islam avec le Prophète à La Mecque. {cite:nisa-hawl-alrasul p.300}.
+## Résumé
+[[person/dubaa-bint-amir|Dhaba bint Amer Al-Qushairiyya]] de Banu Qushayr, qui embrassa l'islam après avoir épousé Hisham ibn al-Mughira et donné naissance à son fils Salamah. Il faisait partie de ceux qui embrassèrent l'islam avec le Prophète à La Mecque {cite:nisa-hawl-alrasul ص300}.
 
 ## Son premier mariage
-Abd Allah ibn Jud'an lui fixa des conditions difficiles si elle souhaitait épouser Hisham ibn al-Mughira. Elle demanda du temps pour réfléchir, puis accepta, et son premier mariage se termina par un divorce. {cite:nisa-hawl-alrasul p.298}
+Abdallah ibn Judaan proposa une condition difficile s'il voulait épouser Hisham ibn al-Mughira, il demanda donc du temps pour reconsidérer, puis accepta, et leur premier mariage se termina par un divorce {cite:nisa-hawl-alrasul ص298}.
 
 ## Son mari Hisham et son fils
-Elle épousa Hisham ibn al-Mughira et lui donna naissance à son fils Salama. Hisham mourut avant qu'elle ne devienne musulmane. {cite:nisa-hawl-alrasul p.300}
+Hisham ibn al-Mughira l'épousa, et elle donna naissance à un fils, Salamah, puis Hisham mourut avant d'embrasser l'islam {cite:nisa-hawl-alrasul ص300}.
 
-## Ukaz
-Le livre Les Femmes autour du messager rapporte, d'après les anciens de son peuple, que le Prophète vint les voir alors qu'ils étaient à Ukaz et les invita à le soutenir. Ils refusèrent. Un homme des Banu Qushayr nommé Bajir ibn Faras frappa alors le chameau du Prophète, qui se dressa et le projeta. Dubaa se précipita auprès de ses cousins pour les réveiller, et chacun d'eux saisit un homme, le jeta au sol, s'assit sur sa poitrine et frappa son visage. Le Prophète pria pour obtenir une bénédiction sur eux. {cite:nisa-hawl-alrasul p.300}, {cite:nisa-hawl-alrasul p.301}.
+## Okaz
+Le livre « Les femmes autour du Prophète » raconte des anciens de son peuple que le Prophète vint à eux avec 'Ukaz, les invitant à le soutenir, mais ils refusèrent. Puis un homme de Banu Qushayr nommé Bajar ibn Firas arriva, heurta le chameau du Prophète et le jeta. Une hyène se précipita vers son cousin pour les réveiller, alors chacun prit un homme, le jeta au sol, s'assit sur sa poitrine et lui gifla le visage. Le Prophète pria pour leur bénédiction {cite:nisa-hawl-alrasul ص300}، {cite:nisa-hawl-alrasul ص301}.
 
-## Émigration
-Elle ne quitta jamais La Mecque pour un autre endroit jusqu'à son émigration vers Yathrib, lorsqu'elle partit avec son fils Salama. {cite:nisa-hawl-alrasul p.301}
+## Migration
+La Mecque ne partit pas en migrant ailleurs avant la migration vers Yathrib, et Salama partit avec son fils Salama {cite:nisa-hawl-alrasul ص301}.
 
-## Notes pour les chercheurs
-- Les événements précédant sa conversion (les conditions de mariage et la circumambulation) proviennent de Women Around the Messenger ; les détails préislamiques ne sont pas répétés ici, et seuls les événements dont la biographie a besoin sont conservés.
-- Women Around the Messenger est utilisé ici uniquement pour les événements et les références.
-- Les références du livre à Ibn Hisham (la Sira, 164/1) et aux sources d'al-Isaba et d'Usd al-Ghaba n'ont pas encore été lues dans les sources locales.
-- Ses dates de naissance et de décès ne sont pas indiquées dans les pages lues.
+## Note aux chercheurs
+- Les événements précédant sa conversion (exigences de mariage et itinéraires) sont tirés du livre « Femmes à propos du Prophète » ; les détails de la période préislamique ne sont pas repris ici, et les faits demandés par la biographie suffisent.
+- Le livre « Women About the Prophet » est utilisé ici uniquement à des fins factuelles et de référence.
+- Les références dans ce livre à propos d'Ibn Hisham (Al-Sirah 164/1) et des sources Al-Isabah et le Lion des Forêts n'ont jamais été lues dans les sources locales.
+- Ses dates de naissance et de décès ne sont pas mentionnées sur les pages qu'il lit.

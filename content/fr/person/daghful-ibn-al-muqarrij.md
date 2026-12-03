@@ -2,17 +2,17 @@
 id: person/daghful-ibn-al-muqarrij
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/daghful-ibn-al-muqarrij.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/daghful-ibn-al-muqarrij.md}
 ---
 
 ## Vue d'ensemble
-Daghful ibn al-Muqarrij al-Ta'i, un commandant qui s'empara de Ramla et des territoires qui lui étaient rattachés durant la période fatimide. {cite:kamil-ibn-al-athir p.513}
+Dagh ibn al-Muqraj al-Ta'i était un commandant qui captura Ramla et les territoires annexés durant l'ère fatimide. {cite:kamil-ibn-al-athir p.513}
 
-## Son récit
-Ibn al-Athir affirme qu'il a montré obéissance à al-Aziz sans exécuter ses ordres. Il s'est opposé aux tribus Uqayl vivant en Syrie pour les chasser, et les Uqayl se sont rassemblés autour d'Abu Taghlib pour demander son soutien. {cite:kamil-ibn-al-athir p.513}
+## Le récit
+Ibn al-Athir déclara qu'il avait montré obéissance à al-Aziz sans exécuter ses ordres. Il s'est opposé aux tribus Aqil vivant en Syrie pour les chasser, et al-Aqil s'est rassemblé autour d'Abu Taghlib pour solliciter son soutien. {cite:kamil-ibn-al-athir p.513}
 
-Lorsque Abu Taghlib marcha sur Ramla en 369 H, Daghful et al-Fadl rassemblent leurs troupes, les Uqayl furent mis en déroute et Abu Taghlib fut fait prisonnier. Daghful le captura et le liou. {cite:kamil-ibn-al-athir p.513}
+Lorsque Abu Taghlib se dirigea vers Raml en 369 H, il rassembla les forces de Daghful et d'al-Fadl, vainquit al-Aqil et captura Abu Taghlib. Daghfil le captura et l'attacha. {cite:kamil-ibn-al-athir p.513}
 
-## Le meurtre d'Abu Taghlib
-Al-Fadl voulait amener Abu Taghlib à al-Aziz en Égypte. Daghful craignait qu'al-Aziz ne traite avec lui comme il l'avait fait avec Subuktakin, alors il le tua alors qu'al-Fadl ne prêtait pas attention et envoya sa tête en Égypte, selon Ibn al-Athir. {cite:kamil-ibn-al-athir p.514}
+## Abu Taghlib a été tué
+Al-Fadl voulait emmener Abu Taghlib à Al-Aziz, en Égypte. Dagful craignait qu'Al-Aziz ne le traite comme il avait traité Subtakin, alors il tua Al-Fadl alors qu'il ignorait et renvoya sa tête en Égypte, selon Ibn Al-Athir. {cite:kamil-ibn-al-athir p.514}

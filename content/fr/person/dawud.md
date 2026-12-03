@@ -2,18 +2,18 @@
 id: person/dawud
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/dawud.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/dawud.md}
 ---
 
-## Vue d'ensemble
-Dawud, prophète des Enfants d'Israël et père de [[person/sulayman|Sulayman]]. {cite:sahih-al-bukhari}
+## Résumé
+David fut un prophète pour les enfants d'Israël et le père de [[person/sulayman|Salomon]]. {cite:sahih-al-bukhari}
 
-## Dans les hadiths
-Al-Bukhari rapporte que le Prophète a dit à [[person/abu-musa-al-ashari|Abu Musa al-Ash'ari]], pour la beauté de sa récitation du Coran : « On t'a donné une flûte des flûtes de la famille de Dawud. » {cite:sahih-al-bukhari 5048}
+## Dans le Hadith
+Al-Bukhari a raconté que le Prophète a dit à [[person/abu-musa-al-ashari|Abu Musa al-Ash'ari]] Il récita magnifiquement le Coran : « On m'a donné une flûte provenant des Psaumes de la Maison de David. » {cite:sahih-al-bukhari 5048}
 
-## Note
-Les données mentionnent sa mention dans le Coran mais ne donnent pas de lieu précis ; une source supplémentaire est nécessaire.
+## Notes
+Ces données font référence à leur mention dans le Coran et ne mentionnent aucun lieu précis ; les données nécessitent des sources supplémentaires.
 
 ## Extrait de l'émission Bustan al-Amal d'Omar Abdelkafy
-Le cheikh soutient que Dawud fut prophète, messager, roi et homme riche, que sa voix dans les Psaumes était si belle que l'eau cessait de couler dans la rivière et que les oiseaux et les montagnes le faisaient écho, que Dieu avait adouci le fer pour lui, et pourtant la famille de Dawud avait reçu l'ordre de « travailler en gratitude » ; il cite cela pour la dignité du travail (needs_source: the water stopping as the Sheikh tells it). {cite:assabile-omar-abdelkafy bustan-el-amal/ep20 00:05:00} {cite:assabile-omar-abdelkafy bustan-el-amal/ep20 00:06:00} {cite:assabile-omar-abdelkafy bustan-el-amal/ep20 00:06:30}
+Cheikh croyait que David était prophète, messager, roi et riche, et sa voix dans les Psaumes était si belle que l'eau cessait de couler dans la rivière et que les oiseaux et les montagnes résonnaient avec lui, et que Dieu lui avait donné du fer. Néanmoins, on dit à la famille de David : « Travail, ô maison de David, avec gratitude », et cela fut qualifié d'honneur pour ce travail ⁦(needs_source: وقوف الماء كما رواه الشيخ)⁩. {cite:assabile-omar-abdelkafy bustan-el-amal/ep20 00:05:00} {cite:assabile-omar-abdelkafy bustan-el-amal/ep20 00:06:00} {cite:assabile-omar-abdelkafy bustan-el-amal/ep20 00:06:30}

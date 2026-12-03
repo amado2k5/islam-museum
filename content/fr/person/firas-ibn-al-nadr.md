@@ -2,20 +2,20 @@
 id: person/firas-ibn-al-nadr
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/firas-ibn-al-nadr.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/firas-ibn-al-nadr.md}
 ---
 ## Résumé
-De Banu Abd al-Dar ; Ibn Ishaq le mentionne parmi les autres émigrants en Abyssinie. {cite:ibn-hisham-saqqa 4/7}
+De Banu Abd al-Dar, mentionné par Ibn Ishaq dans les vestiges de la migration abyssine. {cite:ibn-hisham-saqqa 4/7}
 
 ## Dans le chapitre des émigrants abyssiniens
-Ibn Ishaq le nomme deuxième après Abu al-Rum des Banu Abd al-Dar, faisant remonter sa lignée à Abd Manaf ibn Abd al-Dar. {cite:ibn-hisham-saqqa 4/7}
+Ibn Ishaq le mentionne en second après Abu al-Rum de Banu Abd al-Dar, faisant remonter sa lignée à Abd Manaf ibn Abd al-Dar. {cite:ibn-hisham-saqqa 4/7}
 
 ## À al-Isaba
-Ibn Hajar lui donne sa propre entrée dans al-Isaba, n° 7015 : « Firas ibn al-Nadr ibn al-Harith ibn Alqama ibn Kalda ibn Abd Abd Manaf ibn Abd al-Dar ibn Qusayy al-Abdari, donné la kunya Abu al-Harith » ; il rapporte qu'Ibn Ishaq l'a mentionné parmi ceux qui ont émigré en Abyssinie et a été martyrisé au Yarmuk, tandis que son père a été tué à Badr comme incrédule. {cite:ibn-hajar-isaba p.1189}
+Ibn Hajar écrivit une biographie à son sujet dans « Al-Isaba » numéro 7015 : « Firas ibn al-Nadr ibn al-Harith ibn Alqamah ibn Kaldah ibn Abd Manaf ibn Abd al-Dar ibn Qusay al-Abdari, connu sous le nom d'Abu al-Harith », et mentionne qu'Ibn Ishaq le mentionna parmi ceux qui migrèrent en Abyssinie et fut tué comme martyr le jour de Yarmouk, et que son père fut tué le jour de Badr en raison d'un mécréant. {cite:ibn-hajar-isaba p.1189}
 
 ## Tribu
-Il appartient, selon Ibn Ishaq, aux [[group/banu-abd-dar|Banu Abd al-Dar]] {cite:ibn-hisham-saqqa 4/7}
+Selon Ibn Ishaq, elle est associée à [[group/banu-abd-dar|Beni Abd al-Dar]] {cite:ibn-hisham-saqqa 4/7}
 
 ## Notes de source et marqueurs de doute
-- Le nom est déformé dans le scan machine ; on pouvait lire « Firas ibn al-Nadr » à partir de l'image de la page 7 (voir : al-Nadr ibn al-Harith ibn Kalda d'Abd al-Dar).
+- Le nom dans l'enquête est automatiquement déformé ; lu comme « Firas ibn al-Nadr » d'après l'image à la page 7 (à comparer : al-Nadr ibn al-Harith ibn Kalda d'Abd al-Dar).

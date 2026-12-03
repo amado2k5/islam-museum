@@ -2,17 +2,17 @@
 id: person/empedocles
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/empedocles.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/empedocles.md}
 ---
 ## Vue d'ensemble
-Empédocle est le philosophe grec dont les Arabes écrivaient le nom Anbaduklis, souvent corrompu en Abiduklis. {cite:encyclopaedia-of-islam-2 vol. 1 p. 506}
+Anapadoclès était un philosophe grec, dont le nom était écrit par les Arabes « Anapadocle », et souvent mal orthographié en « Épidocle ». {cite:encyclopaedia-of-islam-2 vol. 1 p. 506}
 
-## Transmission
-Certaines informations authentiques sur ses doctrines sont parvenues aux musulmans à travers les œuvres d'Aristote et la doxographie du Pseudo-Plutarque, citée par Abu Sulayman al-Mantiqi dans le Siwan al-Hikma et par al-Maqdisi. L'Empédocle authentique, cependant, ne joue aucun rôle dans la philosophie islamique. {cite:encyclopaedia-of-islam-2 vol. 1 p. 506}
+## Transfert à l'arabe
+Des informations authentiques sur ses vues parvinrent aux musulmans à travers les livres d'Aristote et ce que les historiens transmettent concernant la documentation attribuée à Plutarque, telle qu'elle le transmet Abu Sulayman al-Manqqi dans « Sawan al-Hikmah » et al-Maqdisi. Quant aux authentiques Anapadocles, il n'eut aucun rôle dans la philosophie islamique. {cite:encyclopaedia-of-islam-2 vol. 1 p. 506}
 
-## Écrits néoplatoniciens portant son nom
-Les cercles néoplatoniciens tardifs s'approprièrent sa figure, et des traités contenant des spéculations néoplatoniciennes furent mis dans sa bouche et traduits en arabe. L'exemple principal est le Livre des Cinq Substances, dont l'arabe est perdu mais dont les parties subsistent dans une traduction hébraïque tirée de l'arabe. Des citations dans le Ghayat al-Hakim de Pseudo-Madriti et dans al-Shahrastani proviennent de sources apparentées ; L'Ara' al-falasifa d'Ammonius, qui distribue les doctrines néoplatoniciennes parmi les Grecs, fut la principale source d'al-Shahrastani pour les philosophes anciens. {cite:encyclopaedia-of-islam-2 vol. 1 p. 506-507}
+## Écrits néoplatoniciens qui lui sont associés
+Le cercle néoplatonien tardifon adopta son image et plaça sur sa langue des lettres contenant des réflexions néoplatoniciennes, qui furent ensuite traduites en arabe. Le plus célèbre est le livre « Les Cinq Joyaux », qui a perdu sa traduction arabe, laissant une partie de la traduction hébraïque faite à partir de l'arabe. Les citations de l'auteur attribuées à Al-Madriti dans « Ghayat al-Hakim » ainsi qu'al-Shahrastani renvoient à leurs sources apparentées ; « L'Opinion des philosophes » d'Ammonius, qui partageait les vues néoplatoniciennes parmi les philosophes grecs, est la principale source de Shahrastani sur les philosophes anciens. {cite:encyclopaedia-of-islam-2 vol. 1 p. 506-507}
 
-## Dans la littérature biographique
-Selon Sa'id al-Andalouse, Ibn Masarra connaissait les livres d'Empédocle. La littérature biographique considérait Empédocle comme le premier des cinq grands philosophes, avec Pythagore, Socrate, Platon et Aristote, et en fit un contemporain de David, qui prit sa philosophie de Luqman. {cite:encyclopaedia-of-islam-2 vol. 1 p. 507}
+## Dans les biographies
+Sa'id al-Andalouse mentionna qu'Ibn Masarra connaissait les livres d'Anpadocles. Il considérait son œuvre biographique comme l'un des cinq premiers grands philosophes, aux côtés de Pythagore, Socrate, Platon et Aristote, ce qui en faisait un contemporain de David et prenait sa philosophie de Luqman. {cite:encyclopaedia-of-islam-2 vol. 1 p. 507}
