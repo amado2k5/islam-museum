@@ -1,12 +1,21 @@
 ---
 id: person/tawba-al-anbari
 lang: ar
-source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/tawba-al-anbari.md}
+source_lang: ar
+translators: []
+provenance: { generated_by: "Claude Code (prose-gaps repair)", model: claude-sonnet-5-5, run: prose-gaps-merges-and-tawba-2026-12-03, source: "al-Zirikli, al-A'lam, 15th ed. 2002, vol. 2 p. 90" }
 ---
-## نظرة عامة
-وصفه الزركلي بأنه أحد حوالا ورواة الحديث عن توبة بن أبي الأسد قيسان الأنبري البصري {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 90}. أصوله تعود إلى سيجستان، حيث ولد وأصله في اليمامة، ثم انتقل إلى البصرة، وكان الابن السابق لأيوب بن الأزهر {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 90}. تتراوح التواريخ في الإدخالات بين 57 إلى 131 ه، وهو ما يعادل من 677 إلى 748 ميلادي {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 90}.
+## موجز
+توبة بن أبي الأسد كيسان العنبري البصري، أبو المورع، يصفه الزركلي بأنه أحد الولاة ومن رجال الحديث. عاش بين سنتي 57 و131هـ ⁦(677 - 748م)⁩ كما تطبع ترجمته. {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 90}
 
-## محافظتها
-وصل إلى عمر بن عبد العزيز، الذي عينه يوسف بن عمر صبور، الذي عينه حاكما للأهواز {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 90}. توفي بسبب تفشي مرض {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 90}.
+## أصله ونشأته
+أصله من سجستان، ومولده في اليمامة ومنشؤه بها، ثم تحول إلى [[place/basra|البصرة]]. وهو مولى أيوب بن أزهر. {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 90}
+
+## ولاياته
+وفد على [[person/umar-ibn-abd-al-aziz|عمر بن عبد العزيز]]. وولاه يوسف بن عمر سابور، ثم ولاه الأهواز. لا يقول الزركلي أي يوسف بن عمر يعني، ولا يحدد سنوات الولايتين، ولا يبين أي سابور هي؛ ويقرؤها المتحف سابور فارس مع تحفظ. {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 90}
+
+## وفاته
+مات في الطاعون سنة 131هـ ⁦(748م)⁩، وهي السنة التي يطبعها الزركلي في رأس الترجمة. {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 90}
+
+## ملاحظة على السجل
+هذه الصفحة لتوبة بن أبي الأسد العنبري وحده؛ وهي غير صفحة «العنبري» ⁦(معاذ بن معاذ العنبري، توفي نحو 812م)⁩ التي تبقى على حالها. وكانت الصفحة السابقة لهذا السجل مترجمة آلياً ترجمة مضطربة فاستُبدلت بهذا النص المعاد صوغه من الترجمة. {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 90}
