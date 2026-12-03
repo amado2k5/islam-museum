@@ -2,10 +2,11 @@
 id: person/ubaydallah-ibn-abbas
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ubaydallah-ibn-abbas.md}
 ---
 ## Overview
-Ubaydallah ibn al-Abbas ibn Abd al-Muttalib, a cousin of Ali ibn Abi Talib. Al-Sallabi lists him among Ali's governors, as governor of Yemen and Bahrain {cite:sallabi-ali-vol1 p.358}.
+Ubayd Allah ibn al-Abbas ibn Abd al-Mutlaq, cousin of Ali ibn Abi Talib. He is mentioned by al-Sulabi among Ali's rulers, as the ruler of Yemen and Bahrain {cite:sallabi-ali-vol1 p.358}.
 
-## Under Ali
-In defending Ali's appointment of kinsmen to provinces, al-Sallabi names the sons of al-Abbas ibn Abd al-Muttalib whom Ali appointed: Abdallah, Ubaydallah, Qutham and Tammam {cite:sallabi-ali-vol1 p.357}. In the book's list of Ali's governors, Ubaydallah is ninth, with Yemen and Bahrain as his provinces {cite:sallabi-ali-vol1 p.358}. The book gives neither the dates of his office nor further reports on these pages.
+## Under the rule of Ali
+In his defense of Ali's appointment of relatives in the provinces, Al-Selbi mentioned the names of the sons of Abbas ibn Abdul Muttalib whom Ali appointed: Abdullah, Ubaydullah, Al-Qutham, and Al-Tamam {cite:sallabi-ali-vol1 p.357}. In the list of Ali rulers in the book, Ubaydullah ranks ninth, with Yemen and Bahrain as his two provinces {cite:sallabi-ali-vol1 p.358}. The author does not mention the dates of his office or additional reports on these pages.

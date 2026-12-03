@@ -2,10 +2,11 @@
 id: person/taha-abd-al-baqi-surur
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/taha-abd-al-baqi-surur.md}
 ---
 ## Overview
-Taha ibn Abd al-Baqi Surur, of the Nu'aym family, was an Egyptian researcher. Al-Zirikli says of him that he had a Sufi leaning and wrote much in the magazines concerned with Islamic affairs {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 232}. He died in Cairo in 1382 AH, 1962 CE; the entry gives no year of birth {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 232}.
+Taha ibn Abd al-Baqi Surur, from the Al-Nu'aym family, was an Egyptian researcher. Al-Zarkali says about him that he leaned towards Sufism and wrote extensively in journals related to Islamic affairs {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 232}. He died in Cairo in 1382 AH / 1962 AD; the entry does not mention the year of birth. {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 232}.
 
-## His works
-Among his printed books al-Zirikli names «al-Ghazali» and «Shakhsiyyat Sufiyya» (Sufi Figures), both small, and «Min A'lam al-Tasawwuf al-Islami» (Among the Luminaries of Islamic Sufism), «al-Hallaj», «Rabi'a al-Adawiyya», «Muhyi al-Din Ibn Arabi», «Abu Ubayda ibn al-Jarrah» and «al-Sha'rani wa al-Tasawwuf al-Islami» (al-Sha'rani and Islamic Sufism) {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 232}. The entry is short and names no teachers or posts.
+## His Works
+Among his published books are Asma al-Zarkali 'Al-Ghazali' and 'Al-Khashiyya al-Sufiyyah' (Sufi Figures), both small, 'From the World of Islamic Ta'awuf' (one of the most prominent Islamic Sufisms), 'Al-Hallaj', 'Rabi' al-'Adawiyah', 'Muhyiddin ibn al-Arabi', 'Abu Ubaidah ibn al-Jarrah', and 'al-Sha'rani and Islamic Tafsir' (al-Sha'rani and Islamic Sufism). {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 232}. The entry is short and does not mention any teachers or positions.

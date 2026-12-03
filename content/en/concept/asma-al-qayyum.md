@@ -1,16 +1,21 @@
 ---
 id: concept/asma-al-qayyum
 lang: en
-source_lang: tr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-en-2026-12-01, source: content/tr/concept/asma-al-qayyum.md}
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/asma-al-qayyum.md}
 ---
 
-## Abstract
-Al-Qayyum: The One who stands up, supports others, and upholds every soul according to the value it has earned. According to Al-Tirmidhi, the 63rd name mentioned in Abu Huraira's hadiths list of Allah's Most Beautiful Names {cite:jami-al-tirmidhi} It is; Ibn Qayyim al-Jawziyyah explained these names in Jala al-Afham {cite:jala-afham-ibn-qayyim} He has devoted a chapter in his book titled.
+## Summary
+Al-Qayyum: the one who stands and supports others and elevates every soul according to the value it has earned. According to Al-Tirmidhi, the sixty-third name mentioned in Abu Huraira's hadith list is among the most beautiful names of Allah {cite:jami-al-tirmidhi} He is; Ibn Qaqim al-Jawziyyah, Explanation of These Names in Jalal al-Afham {cite:jala-afham-ibn-qayyim} He dedicated a chapter in his book titled:
 
 ## In the Qur'an
-The noun appears in the following lines: [[passage/quran-2-255|2:255]], [[passage/quran-20-111|20:111]], [[passage/quran-3-2|3:2]].
+The name appears in the following lines: [[passage/quran-2-255|2:255]], [[passage/quran-20-111|20:111]], [[passage/quran-3-2|3:2]].
 
-## Annual
-It is narrated in a hadith by Abu Huraira: "Indeed, Allah has ninety-nine names, except one hundred; whoever counts them will enter Paradise." {cite:sahih-muslim}. Among the legends in which the name is mentioned are: [[passage/muwatta-1-583|1.583]].
+## annual
+It is narrated in the hadith of Abu Huraira: "Allah has ninety-nine names except one hundred; and whoever counts them will enter Paradise." {cite:sahih-muslim}. Among the legends in which the name is mentioned: [[passage/muwatta-1-583|1.583]].
+
+## In the Encyclopedia of Islamic Content
+The card defines the name 'Al-Qayyum' as the One who stands by Himself and does not need anyone, and who has done everything and is indispensable to anyone. It quotes in its meaning from Al-Tabari, Ibn Taymiyyah, Ibn Al-Qayyim, and Sa'di, and says that he is among the established names of Allah Almighty, although most of those who wrote about the Most Beautiful Names mentioned him {cite:islamenc 104/1548}.
+
+It is mentioned among the places of the name in the Qur'an: [[passage/quran-2-255|2:255]]، [[passage/quran-3-2|3:2]]، [[passage/quran-20-111|20:111]] {cite:islamenc 104/1548}.

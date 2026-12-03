@@ -2,14 +2,18 @@
 id: concept/asma-al-bari
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/asma-al-bari.md}
 ---
 
-## Overview
-al-Bari — The Maker. It is name number 12 in the enumeration of God's most beautiful names in the hadith of Abu Hurayra at al-Tirmidhi {cite:jami-al-tirmidhi}; Ibn Qayyim al-Jawziyya devoted a chapter of Jala' al-Afham to explaining these names {cite:jala-afham-ibn-qayyim}.
+## Summary
+Al-Creator: the One who created His creation without any previous example. It is the 12th name in the list of the Most Beautiful Names of Allah mentioned in the hadith of Abu Huraira by Al-Tirmidhi {cite:jami-al-tirmidhi}; Ibn Qayyim al-Jawziyyah dedicated a chapter to explain these names in the clarification of understandings {cite:jala-afham-ibn-qayyim}.
 
 ## In the Qur'an
-The name occurs in the Qur'an, among them: [[passage/quran-59-24|59:24]].
+The name appears in verses, including: [[passage/quran-59-24|59:24]].
 
-## In the Sunna
-Abu Hurayra reports: 'God has ninety-nine names — a hundred less one; whoever enumerates them enters Paradise' {cite:sahih-muslim}.
+## Per year
+It is mentioned in the hadith of Abu Huraira: "Indeed, Allah has ninety-nine names, one hundred except one; whoever enumerates them will enter Paradise." {cite:sahih-muslim}.
+
+## In the Encyclopedia of Islamic Content
+The card defines the name 'Al-Bari' as the Creator who created and shaped all beings after they were no longer there. It quotes Ibn Taymiyyah, the son of Al-Qayyim and Al-Sa'di, and says that it is among the fixed names of Allah Almighty, although most of those who wrote about the Most Beautiful Names mentioned it {cite:islamenc 104/1550}.

@@ -2,11 +2,17 @@
 id: concept/asma-al-hasib
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/asma-al-hasib.md}
 ---
 
-## Overview
-al-Hasib — The Reckoner. It is name number 40 in the enumeration of God's most beautiful names in the hadith of Abu Hurayra at al-Tirmidhi {cite:jami-al-tirmidhi}; Ibn Qayyim al-Jawziyya devoted a chapter of Jala' al-Afham to explaining these names {cite:jala-afham-ibn-qayyim}.
+## Summary
+Al-Hasib: The Sufficient is His servants, who are held accountable for their deeds. It is the 40th name in the list of the Most Beautiful Names of Allah, as mentioned in the hadith of Abu Huraira by Al-Tirmidhi {cite:jami-al-tirmidhi}; Ibn Qayyim al-Jawziyyah dedicated a chapter to explain these names in the clarification of understandings {cite:jala-afham-ibn-qayyim}.
 
-## In the Sunna
-Abu Hurayra reports: 'God has ninety-nine names — a hundred less one; whoever enumerates them enters Paradise' {cite:sahih-muslim}.
+## Per year
+It is mentioned in the hadith of Abu Huraira: "Indeed, Allah has ninety-nine names, one hundred except one; whoever enumerates them will enter Paradise." {cite:sahih-muslim}.
+
+## In the Encyclopedia of Islamic Content
+The card defines the name "Al-Haseeb" as the Sufficient for His believing servants who rely on Him, the Knower of the deeds of His servants, who are held accountable for them. It quotes from Al-Zajjaji and Al-Sa'di regarding its meaning, and states that a group of scholars are his enemy in the Most Beautiful Names, naming among them Ibn Mandah, Al-Halimi, Al-Bayhaqi, Ibn Al-Arabi, Ibn Al-Wazir, Ibn Hajar, Al-Sa'di, and Al-Uthaymeen {cite:islamenc 104/1606}.
+
+It is mentioned among the places of the name in the Qur'an: [[passage/quran-4-6|4:6]]، [[passage/quran-4-86|4:86]]، [[passage/quran-33-39|33:39]] {cite:islamenc 104/1606}.

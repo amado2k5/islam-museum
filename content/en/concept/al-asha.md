@@ -1,19 +1,15 @@
 ---
-
 id: concept/al-asha
-
 lang: en
-
 source_lang: ar
-
-translators: [ai]
-
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/al-asha.md}
 ---
 
-## Its definition, cause and those it befalls
+## Its definition, its cause, and who affects it
 
-Night blindness is the disabling of sight at night while it sees by day and weakens toward the end of day. Its cause is an abundance of moistures. It befalls the kohl-eyed rather than the blue-eyed, the small-pupilled, and those whose eye holds many colours and streaks, for these point to a scant visual spirit in their constitution; and this complaint may come from a disease in the eye itself or by participation of the stomach and brain, known by their signs {cite:canon-ibn-sina-print-v2 p.206}
+Night blindness is the impairment of vision at night while seen during the day and weakened by the end of the day. Its cause is excessive moisture. It affects those with navy blue instead of blue eyes, those with small eyes, and those whose eyes have many colors and lines, as these indicate a weak visual structure in their structure; this complaint may come from a disease in the eye itself or from the involvement of the stomach and brain, which are known for their symptoms {cite:canon-ibn-sina-print-v2 p.206}
 
-## The treatment
+## Treatment
 
-If there is abundance, let him be bled and use the known evacuants repeatedly; and among its tried medicines are the persevered compounds described for it ⁦(the names, recipes, and the drawing of what drips from the pierced goat liver and its compounds are not reproduced)⁩ {cite:canon-ibn-sina-print-v2 p.207}
+If there is an abundance, the well-known gels should be bled and used repeatedly; among the experimental drugs are the persistent compounds prescribed for it (names, prescriptions, and the drawing of the distillation of perforated goat liver and its compounds are not repeated). {cite:canon-ibn-sina-print-v2 p.207}

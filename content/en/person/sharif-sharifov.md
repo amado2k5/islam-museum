@@ -2,18 +2,19 @@
 id: person/sharif-sharifov
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/sharif-sharifov.md}
 ---
 
 # Sharif Sharifov
 
 ## Summary
 
-Sharif Naidhajavovich Sharifov (born 11 November 1988, in Gunukh, Charodinsky District, Dagestan) is a Russian-Azerbaijani former freestyle wrestler.{cite:wikipedia-sharif-sharifov-en}
+Sharif Naidhavovich Sharifov (born November 11, 1988 in Gonukh, Charudinsky region, Dagestan) is a former Russian-Azerbaijani freestyle wrestler.{cite:wikipedia-sharif-sharifov-en}
 
 ## Career
 
-He won the world title at Istanbul in 2011 and the European title in 2019, and finished first at the World Championships while also taking a bronze at the European Championships earlier in his career.{cite:wikipedia-sharif-sharifov-en} At the London Olympics of 2012 he won the gold medal in the 84 kg event, defeating Jaime Espinal of Puerto Rico.{cite:wikipedia-sharif-sharifov-en} At Rio 2016 he won bronze in the 86 kg class, beating Bi Shengfeng and Zbigniew Baranowski, losing to Abdulrashid Sadulaev, and defeating Pedro Ceballos in the repechage.{cite:wikipedia-sharif-sharifov-en} He also took bronze at the 2017 Islamic Solidarity Games in Baku.{cite:wikipedia-sharif-sharifov-en} The Arabic article gives his origin as Avar and his residence as Makhachkala, Russia.{cite:wikipedia-sharif-sharifov-ar}
+He won the World Championship in Istanbul in 2011 and the European title in 2019, finished his first World Championship title, and also won bronze at the European Championships earlier in his career.{cite:wikipedia-sharif-sharifov-en} At the London 2012 Olympics, he won the gold medal in the 84 kg race, defeating Jaime Espinal from Puerto Rico.{cite:wikipedia-sharif-sharifov-en} In Rio 2016, he won bronze in the 86 kg category, defeating Bi Xingfeng and Zbigniew Paranovski, lost to Abdulrashid Saduliev, and defeated Pedro Ceballos in the qualifiers.{cite:wikipedia-sharif-sharifov-en} He also won the bronze medal at the 2017 Islamic Solidarity Games in Baku.{cite:wikipedia-sharif-sharifov-en} The Arabic article mentions his origin as Avar and his residence in Makhachkala, Russia.{cite:wikipedia-sharif-sharifov-ar}
 
 ## References
 
