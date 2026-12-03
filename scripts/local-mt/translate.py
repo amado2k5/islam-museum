@@ -20,6 +20,8 @@ import argparse, concurrent.futures, glob, itertools, json, os, re, sys, threadi
 
 import yaml
 
+import blocked  # noqa: E402  (scripts/local-mt/blocked.py: the hard block on blocked-organisation names)
+
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 LANG_NAME = {"es": "Spanish", "fr": "French", "tr": "Turkish", "id": "Indonesian"}
 SPINE = ["event", "place", "work", "person", "concept", "building", "object"]
@@ -281,6 +283,8 @@ def main():
                                  "model": a.model, "run": run, "source": f"content/en/{ident}.md"}
             text = "---\n" + yaml.safe_dump(new, allow_unicode=True, sort_keys=False, width=10000, default_flow_style=None).rstrip("\n") + "\n---\n" + tr
             if not text.endswith("\n"): text += "\n"
+            problem = blocked.problem(ident, text)  # hard block (AGENTS.md): a translator can turn ordinary words into a blocked group's name
+            if problem: raise ValueError(problem)
             os.makedirs(os.path.dirname(target), exist_ok=True)
             tmp = target + ".tmp"
             with open(tmp, "w", encoding="utf-8") as f: f.write(text)
