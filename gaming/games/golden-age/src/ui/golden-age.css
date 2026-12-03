@@ -87,6 +87,13 @@ button.linklike:hover { background: none; color: var(--accent); }
 
 /* ---- Side panel ---- */
 .side { position: absolute; inset-block: calc(var(--bar) + 12px) 150px; inset-inline-start: 12px; width: min(350px, calc(100vw - 24px)); display: flex; flex-direction: column; background: var(--panel); border: 1px solid var(--line); border-radius: 14px; box-shadow: 0 10px 40px rgba(0, 0, 0, 0.4); overflow: hidden; }
+.side[hidden], .sideshow[hidden] { display: none; }
+.tabhead { display: flex; align-items: stretch; border-bottom: 1px solid var(--line); }
+.tabhead .tabs { flex: 1; border-bottom: 0; }
+.sidefold { display: inline-flex; align-items: center; justify-content: center; width: 40px; min-height: 40px; border: 0; border-inline-start: 1px solid var(--line); border-radius: 0; background: none; color: var(--muted); cursor: pointer; }
+.sidefold:hover, .sidefold:focus-visible { color: var(--ivory); background: rgba(255, 255, 255, 0.06); }
+.sideshow { position: absolute; inset-block-start: calc(var(--bar) + 12px); inset-inline-start: 12px; border: 1px solid var(--line); border-radius: 12px; background: var(--panel); box-shadow: 0 10px 40px rgba(0, 0, 0, 0.4); }
+[dir="rtl"] .sidefold svg { transform: scaleX(-1); }
 .tabs { display: flex; border-bottom: 1px solid var(--line); }
 .tabs button { flex: 1; justify-content: center; border: 0; border-radius: 0; background: none; padding: 10px 6px; color: var(--muted); border-bottom: 3px solid transparent; }
 .tabs button[aria-selected="true"] { color: var(--ivory); border-bottom-color: var(--accent); }
