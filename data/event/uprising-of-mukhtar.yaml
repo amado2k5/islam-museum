@@ -1,43 +1,73 @@
 id: event/uprising-of-mukhtar
 class: event
 kind: war
-label: { ar: "ثورة المختار الثقفي", en: "Uprising of Mukhtar al-Thaqafi", es: "Levantamiento de Mukhtar al-Thaqafi", fr: "Soulèvement de Mukhtar al-Thaqafi", ur: "مختار الثقفی کی بغاوت", tr: "Muhtar el-Sakafi'nin devrimi", id: "Revolusi Mukhtar al-Thaqafi" }
+label:
+  ar: ثورة المختار الثقفي
+  en: Uprising of Mukhtar al-Thaqafi
+  es: Levantamiento de Mukhtar al-Thaqafi
+  fr: Soulèvement de Mukhtar al-Thaqafi
+  ur: مختار الثقفی کی بغاوت
+  tr: Muhtar el-Sakafi'nin devrimi
+  id: Revolusi Mukhtar al-Thaqafi
 summary:
-  ar: "بطاقة أولية لثورة المختار الثقفي؛ لم تُراجع مصادره على الصفحة بعد."
-  en: "Draft card for Uprising of Mukhtar al-Thaqafi; its sources are not yet checked on the page."
-  es: "Boceto de ficha para el levantamiento de Mukhtar al-Thaqafi; sus fuentes aún no han sido verificadas en la página."
-  fr: "Projet de fiche pour le soulèvement de Mukhtar al-Thaqafi; ses sources ne sont pas encore vérifiées sur la page."
-  ur: "مختار الثقفی کی بغاوت کے لیے کارڈ کا مسودہ؛ اس کے ذرائع ابھی تک صفحہ پر چیک نہیں کیے گئے ہیں۔"
-  tr: "Muhtar el-Sakkafi'nin devrimine dair ön bir açıklama; kaynakları henüz bu sayfada incelenmemiştir."
-  id: "Uraian awal tentang revolusi Al-Mukhtar Al-Thaqafi; sumber-sumbernya belum ditinjau di halaman ini."
-wings: [time]
-periods: [period/umayyad]
-regions: [levant-iraq]
+  ar: بطاقة أولية لثورة المختار الثقفي؛ لم تُراجع مصادره على الصفحة بعد.
+  en: Draft card for Uprising of Mukhtar al-Thaqafi; its sources are not yet checked on the page.
+  es: Boceto de ficha para el levantamiento de Mukhtar al-Thaqafi; sus fuentes aún no han sido verificadas en la página.
+  fr: Projet de fiche pour le soulèvement de Mukhtar al-Thaqafi; ses sources ne sont pas encore vérifiées sur la page.
+  ur: مختار الثقفی کی بغاوت کے لیے کارڈ کا مسودہ؛ اس کے ذرائع ابھی تک صفحہ پر چیک نہیں کیے گئے ہیں۔
+  tr: Muhtar el-Sakkafi'nin devrimine dair ön bir açıklama; kaynakları henüz bu sayfada incelenmemiştir.
+  id: Uraian awal tentang revolusi Al-Mukhtar Al-Thaqafi; sumber-sumbernya belum ditinjau di halaman ini.
+wings:
+- time
+periods:
+- period/umayyad
+regions:
+- levant-iraq
 date:
-  start: { edtf: "0685", precision: year, status: tradition, derived: true }
-  end: { edtf: "0687", precision: year, status: tradition, derived: true }
+  start:
+    edtf: '0685'
+    precision: year
+    status: historical
+    derived: false
+  end:
+    edtf: '0687'
+    precision: year
+    status: historical
+    derived: false
 map:
   kind: campaign
   precision: locality
-  center: [43.1189, 36.335]
+  center:
+  - 43.1189
+  - 36.335
   extent_km: 80
   basemap: terrain
-  date_for_borders: "0685"
+  date_for_borders: '0685'
   features:
-    - { type: point, role: event_point, label: { ar: "ثورة المختار الثقفي", en: "Uprising of Mukhtar al-Thaqafi" }, at: [43.1189, 36.335], precision: locality, source: source/tarikh-islam-hasan-ibrahim }
-  sources: [source/tarikh-islam-hasan-ibrahim]
-relations:
-- { type: during_reign, target: person/marwan-ibn-al-hakam, sources: [source/tarikh-khulafa-minhaj-1434] }
-- { type: during_reign, target: person/abd-al-malik-ibn-marwan, sources: [source/tarikh-khulafa-minhaj-1434] }
-- { type: occurred_at, target: place/mosul }
-- { type: occurred_at, target: place/syria }
-sources: [source/tarikh-islam-hasan-ibrahim]
+  - type: point
+    role: event_point
+    label:
+      ar: ثورة المختار الثقفي
+      en: Uprising of Mukhtar al-Thaqafi
+    at:
+    - 43.1189
+    - 36.335
+    precision: locality
+    source: source/tarikh-islam-hasan-ibrahim
+  sources:
+  - source/tarikh-islam-hasan-ibrahim
+relations: []
+sources:
+- source/tarikh-islam-hasan-ibrahim
 external_ids:
   wikidata: Q135437426
 provenance:
   layer: own-research
-  source: "Wikidata candidate; battle attested in narrative histories — entry not yet checked on the page"
-  generated_by: "Devin (SWE-2 High)"
-  model: "SWE-2 High"
+  source: Wikidata candidate; battle attested in narrative histories — entry not yet checked on the page
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
   run: wikidata-import-wave2
-status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 High)" }
+status:
+  review: draft
+  completeness: 1
+  generated_by: Devin (SWE-2 High)

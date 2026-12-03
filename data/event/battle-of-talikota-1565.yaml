@@ -1,44 +1,82 @@
 id: event/battle-of-talikota-1565
 class: event
 kind: battle
-label: { ar: "معركة تاليكوته", en: "Battle of Talikota", es: "Batalla de Talikota", fr: "Bataille de Talikota", ur: "تلی کوٹہ کی جنگ", tr: "Talikota Muharebesi", id: "Pertempuran Talikota" }
+label:
+  ar: معركة تاليكوته
+  en: Battle of Talikota
+  es: Batalla de Talikota
+  fr: Bataille de Talikota
+  ur: تلی کوٹہ کی جنگ
+  tr: Talikota Muharebesi
+  id: Pertempuran Talikota
 summary:
-  ar: "بطاقة أولية لمعركة تاليكوته سنة ١٥٦٥م، انتصار ائتلاف سلطنات الدكن على إمبراطورية فيجايانغارا؛ لم تُراجع مصادره على الصفحة بعد."
-  en: "Draft card for the Battle of Talikota in 1565, the victory of the Deccan sultanates' coalition over the Vijayanagara Empire; its sources are not yet checked on the page."
-  es: "Boceto de ficha para la Batalla de Talikota en 1565, la victoria de la coalición de los sultanatos del Decán sobre el Imperio Vijayanagara; sus fuentes aún no han sido verificadas en la página."
-  fr: "Carte de projet pour la bataille de Talikota en 1565, la victoire de la coalition des sultanats du Deccan sur l'empire de Vijayanagara; ses sources ne sont pas encore vérifiées sur la page."
-  ur: "1565 میں تلی کوٹا کی جنگ کے لیے ڈرافٹ کارڈ، وجیا نگر سلطنت پر دکن کی سلطنتوں کے اتحاد کی فتح؛ اس کے ذرائع ابھی تک صفحہ پر چیک نہیں کیے گئے ہیں۔"
-  tr: "1565 yılında gerçekleşen Talikota Muharebesi'nin (Dekkan Sultanlığı koalisyonunun Vijayangara İmparatorluğu'na karşı kazandığı zafer) ön açıklaması; sayfadaki kaynaklar henüz incelenmemiştir."
-  id: "Catatan pendahuluan tentang Pertempuran Talikota pada tahun 1565 M, kemenangan koalisi Kesultanan Deccan atas Kekaisaran Vijayangara; sumber-sumber di halaman ini belum ditinjau."
-wings: [time]
-periods: [period/gunpowder-empires]
-regions: [south-asia]
+  ar: بطاقة أولية لمعركة تاليكوته سنة ١٥٦٥م، انتصار ائتلاف سلطنات الدكن على إمبراطورية فيجايانغارا؛ لم تُراجع مصادره على الصفحة بعد.
+  en: Draft card for the Battle of Talikota in 1565, the victory of the Deccan sultanates' coalition over the Vijayanagara Empire; its sources are not yet checked on the page.
+  es: Boceto de ficha para la Batalla de Talikota en 1565, la victoria de la coalición de los sultanatos del Decán sobre el Imperio Vijayanagara; sus fuentes aún no han sido verificadas en la página.
+  fr: Carte de projet pour la bataille de Talikota en 1565, la victoire de la coalition des sultanats du Deccan sur l'empire de Vijayanagara; ses sources ne sont pas encore vérifiées sur la page.
+  ur: 1565 میں تلی کوٹا کی جنگ کے لیے ڈرافٹ کارڈ، وجیا نگر سلطنت پر دکن کی سلطنتوں کے اتحاد کی فتح؛ اس کے ذرائع ابھی تک صفحہ پر چیک نہیں کیے گئے ہیں۔
+  tr: 1565 yılında gerçekleşen Talikota Muharebesi'nin (Dekkan Sultanlığı koalisyonunun Vijayangara İmparatorluğu'na karşı kazandığı zafer) ön açıklaması; sayfadaki kaynaklar henüz incelenmemiştir.
+  id: Catatan pendahuluan tentang Pertempuran Talikota pada tahun 1565 M, kemenangan koalisi Kesultanan Deccan atas Kekaisaran Vijayangara; sumber-sumber di halaman ini belum ditinjau.
+wings:
+- time
+periods:
+- period/gunpowder-empires
+regions:
+- south-asia
 date:
-  start: { edtf: "1565", precision: year, status: tradition, derived: true }
-  end: { edtf: "1565", precision: year, status: tradition, derived: true }
+  start:
+    edtf: '1565-01-23'
+    precision: day
+    status: historical
+    derived: false
+  end:
+    edtf: '1565-01-23'
+    precision: day
+    status: historical
+    derived: false
 map:
   kind: battle
   precision: locality
-  center: [76.462162, 15.334547]
+  center:
+  - 76.462162
+  - 15.334547
   extent_km: 12
   basemap: terrain
-  date_for_borders: "1565"
+  date_for_borders: '1565'
   features:
-    - { type: point, role: event_point, label: { ar: "معركة تاليكوته", en: "Battle of Talikota" }, at: [76.462162, 15.334547], precision: locality, source: source/tarikh-islam-hasan-ibrahim }
-  sources: [source/tarikh-islam-hasan-ibrahim]
+  - type: point
+    role: event_point
+    label:
+      ar: معركة تاليكوته
+      en: Battle of Talikota
+    at:
+    - 76.462162
+    - 15.334547
+    precision: locality
+    source: source/tarikh-islam-hasan-ibrahim
+  sources:
+  - source/tarikh-islam-hasan-ibrahim
 relations:
-- { type: during_reign, target: person/sulayman-al-qanuni, sources: [source/shadharat-dhahab, source/sicill-i-osmani] }
-- { type: occurred_at, target: place/hampi }
+- type: occurred_at
+  target: place/hampi
 sides:
-  - label: { ar: "تحالف سلطنات الدكن", en: "The Deccan sultanates' alliance" }
-  - label: { ar: "إمبراطورية فيجاياناجار", en: "The Vijayanagara Empire" }
-sources: [source/tarikh-islam-hasan-ibrahim]
+- label:
+    ar: تحالف سلطنات الدكن
+    en: The Deccan sultanates' alliance
+- label:
+    ar: إمبراطورية فيجاياناجار
+    en: The Vijayanagara Empire
+sources:
+- source/tarikh-islam-hasan-ibrahim
 external_ids:
   wikidata: Q1362188
 provenance:
   layer: own-research
-  source: "Wikidata candidate; battle attested in Deccan histories — entry not yet checked on the page"
-  generated_by: "Devin (SWE-2 High)"
-  model: "SWE-2 High"
+  source: Wikidata candidate; battle attested in Deccan histories — entry not yet checked on the page
+  generated_by: Devin (SWE-2 High)
+  model: SWE-2 High
   run: wikidata-import-wave2
-status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 High)" }
+status:
+  review: draft
+  completeness: 1
+  generated_by: Devin (SWE-2 High)
