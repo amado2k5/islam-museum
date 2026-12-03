@@ -2,15 +2,11 @@
 id: person/abu-isa-al-isfahani
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-person-02-b17
-  source: content/en/person/abu-isa-al-isfahani.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/abu-isa-al-isfahani.md}
 ---
 ## Vue d'ensemble
-Abu Isa al-Isfahani était un prétendant juif au titre de Messie. La notice de l'encyclopédie, signée par S. M. Stern, le place sous l'Omeyyade 'Abd al-Malik b. Marwan, ou selon d'autres sous Marwan II. La plus remarquable de ses doctrines était sa reconnaissance de la validité de l'islam et du christianisme pour les non-juifs. {cite:encyclopaedia-of-islam-2 vol. 1 p. 149}
+Abu Isa al-Isfahani était un prétendant juif au titre de Christ. Une encyclopédie, signée par S. M. Stern, le place sous la supervision de l'omeyyade Abd al-Malik ibn Marwan, ou, selon d'autres, durant le règne de Marwan II. Sa croyance la plus marquante est sa reconnaissance que l'islam et le christianisme sont valables pour les non-juifs. {cite:encyclopaedia-of-islam-2 vol. 1 p. 149}
 
-## Sa mort et la secte
-Il fut tué dans une bataille contre les musulmans. Sa secte, appelée les Isawiyya, survécut jusqu'au dixième siècle. L'article cite al-Biruni, Ibn Hazm, al-Shahrastani et al-Maqrizi, ainsi que l'histoire des juifs de H. Graetz. {cite:encyclopaedia-of-islam-2 vol. 1 p. 149}
+## La mort et la secte
+Il fut tué lors d'une bataille contre les musulmans. Sa secte, appelée les Issawi, continua jusqu'au Xe siècle. L'article cite l'Histoire d'Al-Bruni, d'Ibn Hazim, d'Al-Shahrastani, d'Al-Maqrizi, et l'Histoire des Juifs par L. Gretz. {cite:encyclopaedia-of-islam-2 vol. 1 p. 149}
