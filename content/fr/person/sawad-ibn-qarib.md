@@ -2,19 +2,19 @@
 id: person/sawad-ibn-qarib
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/sawad-ibn-qarib.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/sawad-ibn-qarib.md}
 ---
-## Vue d'ensemble
-Sawad ibn Qarib al-Azdi était un homme du Yémen « issu d'une maison de rang et de rang parmi eux », un devin avant l'islam. [[person/al-hakim-al-nisaburi|Al-Hakim]] raconte son histoire dans le Livre de la Connaissance des Compagnons du [[work/al-mustadrak-ala-al-sahihayn|*Mustadrak*]] (hadith 6558) tel que raconté par Muhammad ibn Ka'b al-Qurazi. {cite:mustadrak-ilmiyya-ata-v3 p. 704}
+## Résumé
+Sawad ibn Qarib al-Azdi était un homme originaire du Yémen « issu d'une famille d'honneur et de statut », qui fut imam à l'époque préislamique, et dont on se souvient [[person/al-hakim-al-nisaburi|Souverains]] Dans le livre, apprendre à connaître les compagnons de [[work/al-mustadrak-ala-al-sahihayn|« Al-Mustadrak »]] (Hadith 6558) narré par Muhammad ibn Ka'b al-Quradhi. {cite:mustadrak-ilmiyya-ata-v3 p. 704}
 
-## Sa rencontre avec 'Umar
-La légende raconte que [[person/umar-ibn-al-khattab|'Umar ibn al-Khattab]] était assis dans la mosquée lorsqu'un homme est passé, et quelqu'un lui a dit : voici Sawad ibn Qarib, à qui son esprit familier a apporté la nouvelle de l'apparition du Prophète. 'Umar l'appela et lui demanda : « Es-tu toujours ce que tu étais dans ta divinité ? » Sawad se mit très en colère et dit que personne ne l'avait confronté à cela depuis qu'il était devenu musulman. 'Umar répondit que l'idolâtrie qu'ils avaient eux-mêmes pratiquée était pire que sa divinité, et lui demanda de raconter l'histoire de son esprit. {cite:mustadrak-ilmiyya-ata-v3 p. 704-705}
+## Sa rencontre avec Omar
+L'histoire raconte cette histoire [[person/umar-ibn-al-khattab|Omar ibn al-Khattab]] Il était assis dans la mosquée lorsqu'un homme passa. On lui dit : Voici Sawad ibn Qarib, qui accepta son opinion sur l'apparition du Prophète. Umar l'appela et lui demanda : Es-tu comme ta prophétie ? Sawad se mit très en colère et dit que personne ne l'avait accepté avec cela depuis qu'il était devenu musulman. Umar répondit : « Ce qu'ils associent avec leurs partenaires est plus grand que ce qu'ils font dans la prophétie », et lui demanda de transmettre son opinion. {cite:mustadrak-ilmiyya-ata-v3 p. 704-705}
 
-## L'esprit familier
-Sawad lui raconta qu'une nuit, entre le sommeil et l'éveil, son esprit vint, le poussa du pied et lui dit de se lever et de comprendre : un messager avait été envoyé de Lu'ayy ibn Ghalib appelant Dieu et son adoration ; et il récita des versets sur l'émerveillement du djinn se précipitant à La Mecque en quête de conseil. Sawad n'y prêta aucune attention, et il revint la deuxième nuit et la troisième nuit avec le même message. {cite:mustadrak-ilmiyya-ata-v3 p. 705}
+## Al-Ra'i News
+Suwad lui raconta qu'une nuit, il dormait et était éveillé, et sa vision vint, le frappa du pied et lui ordonna de se lever et de réfléchir. Il lui dit qu'un messager de Lu'ayy ibn Ghalib avait été envoyé pour appeler Allah et l'adorer, et il récita des versets sur les miracles des djinns lorsqu'ils se rendirent à La Mecque chercher des conseils. Suwad ne leva pas la tête pour dire cela, alors il revint vers lui la deuxième et la troisième nuit de la même manière. {cite:mustadrak-ilmiyya-ata-v3 p. 705}
 
-L'amour de l'islam s'empara alors de lui. Il sella sa monture et se mit en route pour [[place/mecca|La]] Mecque, mais en chemin on lui dit que le Prophète avait émigré à [[place/medina|Médine]]. Il s'y rendit et entra dans la mosquée alors que les gens se rassemblaient autour du Prophète ; [[person/abu-bakr|Abu Bakr]] le fit avancer jusqu'à ce qu'il se tienne devant lui, et il récita des versets rappelant l'esprit et ses trois nuits, témoignant de l'unité de Dieu et de la mission du Prophète, et demandant son intercession. Le Prophète et ses compagnons se réjouirent vivement de sa conversion, et 'Umar bondit, le prit dans ses bras et dit : « J'ai longtemps voulu entendre cela de ta bouche. {cite:mustadrak-ilmiyya-ata-v3 p. 705-706}
+Il tomba amoureux de l'islam, alors il monta à cheval vers [[place/mecca|La Mecque]], et lorsqu'il était sur une route, on lui dit que le Prophète avait migré vers [[place/medina|Ville]], puis il vint vers lui et entra dans la mosquée, et le peuple entoura le Prophète, donc en bas [[person/abu-bakr|Abu Bakr]] Jusqu'à ce qu'il soit devant lui, il récita des versets évoquant la vision et les trois nuits qu'il visita, témoigna du monothéisme et des messages, et demanda l'intercession. Le Prophète et ses compagnons se réjouissaient grandement de son islam, et Umar se leva d'un bond et l'accompagna, disant : J'aimerais beaucoup entendre cela de ta bouche. {cite:mustadrak-ilmiyya-ata-v3 p. 705-706}
 
-## Comment le rapport est jugé
-[[person/al-dhahabi|Al-Dhahabi]] dit dans les *Talkhis* : la chaîne est rompue. {cite:mustadrak-ilmiyya-ata-v3 p. 704}
+## Verdict du roman
+Il a dit [[person/al-dhahabi|Or]] En résumé : la chaîne narrative est rompue. {cite:mustadrak-ilmiyya-ata-v3 p. 704}

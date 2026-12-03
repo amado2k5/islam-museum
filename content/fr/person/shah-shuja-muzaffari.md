@@ -2,13 +2,13 @@
 id: person/shah-shuja-muzaffari
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/shah-shuja-muzaffari.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/shah-shuja-muzaffari.md}
 ---
 ## Vue d'ensemble
-Shah Shuja ibn Muhammad ibn al-Muzaffar, le plus connu des souverains muzaffarides, seigneur de Shiraz et de Kerman {cite:tarikh-ibn-khaldun-ibar}.
+Shah Shuja bin Muhammad bin Al-Muzaffar, le souverain le plus célèbre de Muzaffar et souverain de Shiraz et du Kerman. {cite:tarikh-ibn-khaldun-ibar}.
 
-## Son règne
-En l'an 760 H, son frère Mahmud, accompagné de Shah Wali, lui s'emparèrent du pouvoir et le rendit aveugle ; puis il prit le trône {cite:tarikh-ibn-khaldun-ibar}. Ses jours furent l'âge d'or de Shiraz en matière de construction, d'apprentissage et de poésie, et savants, poètes et artisans s'y rassemblèrent.
+## Sagesse
+En 760 H, son frère Mahmud, accompagné d'un roi qui était également souverain, s'empara du pouvoir et l'aveugla ; puis il monta sur le trône {cite:tarikh-ibn-khaldun-ibar}. Ses jours marquaient l'âge d'or de la construction, de l'apprentissage et de la poésie à Shiraz, où se rassemblaient savants, poètes et artisans.
 
-Il mourut en l'an 787 H. Son fils Zayn al-Abidin devint alors indépendant à Ispahan, et à Shiraz et Fars il fut remplacé par Mansur, neveu de Shah Wali {cite:tarikh-ibn-khaldun-ibar}.
+Il mourut en 787 H. Puis son fils Zain al-Abidin déclara son indépendance à Ispahan, à Chiraz et en Perse, le remplaçant par Mansur, le neveu du Shah Wali. {cite:tarikh-ibn-khaldun-ibar}.

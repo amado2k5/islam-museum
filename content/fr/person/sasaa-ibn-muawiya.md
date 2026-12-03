@@ -2,11 +2,11 @@
 id: person/sasaa-ibn-muawiya
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/sasaa-ibn-muawiya.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/sasaa-ibn-muawiya.md}
 ---
-## Vue d'ensemble
-Sa'sa'a ibn Mu'awiya ibn Husayn ibn 'Umayr ibn 'Ubada ibn al-Nazzal ibn Murra ibn 'Ubayd ibn Muqa'is ibn 'Amr ibn Ka'b ibn Sa'd ibn Zayd Manat ibn [[group/banu-tamim|Tamim]] était l'oncle paternel d' [[person/al-ahnaf-ibn-qays|al-Ahnaf ibn Qays]]. [[person/al-hakim-al-nisaburi|Al-Hakim]] tire sa lignée d'Abu 'Ubayda Ma'mar ibn al-Muthanna, et [[person/al-dhahabi|al-Dhahabi]] note dans les *Talkhis* qu'il vint voir le Prophète en délégation et accepta l'islam. {cite:mustadrak-ilmiyya-ata-v3 p. 711}
+## Résumé
+Sa'sa'ah ibn Muawiyah ibn Husayn ibn Umair ibn Ubadah ibn al-Nazzal ibn Murrah ibn Ubayd ibn Maqa'is ibn Amr ibn Ka'b ibn Sa'd ibn Zaid Manat ibn [[group/banu-tamim|Tamim]] Et pour le faire [[person/al-ahnaf-ibn-qays|Al-Ahnaf ibn Qais]]; Transfert [[person/al-hakim-al-nisaburi|Souverains]] Sa lignée vient d'Abu Ubaidah Mu'ammar ibn al-Muthanna, et il a dit [[person/al-dhahabi|Or]] En bref, il s'est tourné vers le Prophète et a embrassé l'islam. {cite:mustadrak-ilmiyya-ata-v3 p. 711}
 
-## « Assez pour moi, assez »
-Al-Hakim donne, avec sa chaîne à travers [[person/al-hasan-al-basri|al-Hasan]], le rapport de Sa'sa'a selon lequel il est venu voir le Prophète et l'a entendu réciter les deux versets de la sourate al-Zalzala disant que celui qui fait le poids du bien d'un atome le verra, et celui qui fait le poids du mal d'un atome le verra ([[passage/quran-99-7|al-Zalzala 7]] et [[passage/quran-99-8|8]]). Il dit : « Ça ne me dérange pas de ne jamais rien entendre d'autre ; cela me suffit, suffit. » Al-Dhahabi a laissé ce hadith hors des *Talkhis*. {cite:mustadrak-ilmiyya-ata-v3 p. 711}
+## « Hasbi Hasbi »
+Al-Hakim a narré dans sa série de transmissions à propos de [[person/al-hasan-al-basri|Al-Hassan]] Sa'sa'a rapporta qu'il était venu voir le Prophète et l'avait entendu réciter deux versets de la sourate Az-Zalzalah, qui disaient : Celui qui fait le bien aussi grand qu'un atome le verra, et celui qui fait un atome lourd et maléfique le verra ([[passage/quran-99-7|Séismes : 7]] و [[passage/quran-99-8|8]]), il a dit : Je me fiche d'entendre autre chose ; cela me suffit. Al-Dhahabi a omis ce hadith du résumé. {cite:mustadrak-ilmiyya-ata-v3 p. 711}

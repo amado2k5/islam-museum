@@ -2,13 +2,13 @@
 id: person/shahrazad
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/shahrazad.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/shahrazad.md}
 ---
 ## Vue d'ensemble
-Shahrazad, une esclave d'ascendance royale, dans l'original du conte « Hazar Afsan » (Mille contes), comme le rapporte Ibn al-Nadim. Un roi qui avait l'habitude de tuer sa femme le lendemain l'épousa. Elle commença à lui parler et laissait l'histoire inachevée à la fin de la nuit, alors il la garda en vie pendant mille nuits {cite:fihrist-ibn-al-nadim p.422-423}.
+Shéhérazade, un adorateur de la lignée royale, comme le raconte Ibn al-Nadim dans l'histoire « Hazar Afsan » (Mille histoires). Il épousa un roi qui tua sa femme le lendemain. Il commença à lui parler et laissa l'histoire inachevée à la fin de la nuit, si bien qu'il garda sa femme en vie pendant mille nuits {cite:fihrist-ibn-al-nadim p.422-423}.
 
-## La stratagème et la fin
-Elle lui donna un fils. Elle montra le garçon au roi et lui parla de sa stratagème, et il la jugea sage et la garda en vie. Dinarzad, le chambellan du roi, l'aida {cite:fihrist-ibn-al-nadim p.422-423}.
+## Plan et conclusion
+Elle donna naissance à un fils. Elle montra l'enfant au roi et lui parla de son plan, qui gouverna sagement et protégea sa vie. Dinarzad, le serviteur du roi, l'aida, {cite:fihrist-ibn-al-nadim p.422-423}.
 
-L'entrée nécessite une source supplémentaire.
+L'entrée nécessite des ressources supplémentaires.

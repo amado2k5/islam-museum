@@ -2,14 +2,14 @@
 id: person/shams-al-din-ildigiz
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/shams-al-din-ildigiz.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/shams-al-din-ildigiz.md}
 ---
-## Vue d'ensemble
-Shams al-Din Eldiguz était un mamelouk turc originaire des terres de Qipchaq, acheté par le sultan seldjoukide Mas'ud ibn Muhammad. Il commença dans la cuisine du sultan, puis gravit les échelons de la cour en Irak jusqu'à ce qu'on lui accorde la province d'Arran dans le nord de l'Azerbaïdjan, et qu'il épousa la belle-sœur veuve du sultan. {cite:tarikh-islam-hasan-ibrahim v.4 p.90}
+## Résumé
+Shams al-Din Ildgez était un Mamelouk turc originaire de la région de Captchak. Le sultan Masud ibn Muhammad le Seldjoukide l'acheta et travailla d'abord dans la cuisine du sultan, puis gravit les échelons à la cour irakienne jusqu'à sa nomination dans la région d'Aran, dans le nord de l'Azerbaïdjan. Il épousa la sœur de l'épouse du sultan, veuve. {cite:tarikh-islam-hasan-ibrahim v.4 p.90}
 
-## Expansion et fondation de l'État
-Eldiguz étendit progressivement son pouvoir, s'emparant de la majeure partie de l'Azerbaïdjan ainsi que Jibal, Hamadan, Ispahan et Ray, jusqu'à ce que son autorité s'étende de Tiflis à Makran ; de cette manière, il fonda l'[[polity/ildigizid-atabegs|Atabegate de l'Azerbaïdjan]] en 531 H (1136 apr. J.-C.). Son fils Muhammad fut le dirigeant effectif de l'Irak en plus du gouvernorat de l'Azerbaïdjan, et succéda à son père à sa mort en 568 H (1172 apr. J.-C.). {cite:tarikh-islam-hasan-ibrahim v.4 p.90}
+## Expansion et établissement des États
+Ildgez étendit son influence en s'emparant de la majeure partie de l'Azerbaïdjan, des régions montagneuses, Hamadan, Ispahan et Rayy, et son influence s'étendit de Tbilissi à Makran, établissant ainsi [[polity/ildigizid-atabegs|Atabegia d'Azerbaïdjan]] qui fut établie en 531 H (1136 AD). Son fils Muhammad fut le souverain de facto de l'Irak ainsi que de la province d'Azerbaïdjan, et il succéda à son père après sa mort en 568 H (1172 AD). {cite:tarikh-islam-hasan-ibrahim v.4 p.90}
 
-## Fin de la dynastie
-Ces territoires éloignés se rétinrent jusqu'à l'Azerbaïdjan sous l'atabeg Abu Bakr Muhammad, qui fit de Tabriz sa capitale, et ils restèrent sous la famille jusqu'à ce que Jalal al-Din Mingburnu, le dernier Khwarazmshah, les prenne à l'ouzbek Pahlavan, son dernier amir, en 622 H (1225 ap. J.-C.). {cite:tarikh-islam-hasan-ibrahim v.4 p.90}
+## La fin de la famille
+Cette vaste terre se réduisit à l'Azerbaïdjan sous le règne de l'Atabeg Abu Bakr Muhammad, qui fit de Tabriz sa capitale. La région resta sous la domination de la famille jusqu'à ce que Jalal al-Din Mankbarti, dernier Shahat de Khwarezm, soit pris au héros ouzbek, son dernier prince, en 622 H (1225 AD). {cite:tarikh-islam-hasan-ibrahim v.4 p.90}

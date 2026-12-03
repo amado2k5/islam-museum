@@ -2,12 +2,12 @@
 id: person/shibl-al-madri
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
 status: {review: draft}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/shibl-al-madri.md}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/shibl-al-madri.md}
 ---
 ## Résumé
-Shibl al-Madri fut veillé avec douceur et rétabli. [[person/abu-nuaym-al-asbahani-ahmad|Abu Nu'aym]] lui remet une mention dans le dixième volume de [[work/hilyat-al-awliya|Hilyat al-Awliya]], imprimé numéro 531, suite 532, aux pages 161 et 162. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/161} {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/162}
+L'enfant d'Al-Madari fut aimablement pris en charge et libéré. Traduit à lui [[person/abu-nuaym-al-asbahani-ahmad|Abu Naeem]] Dans la dixième partie "[[work/hilyat-al-awliya|Ornement pour saint]]» (biographie imprimée 531) aux pages 161 et 162, ordre 532. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/161} {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/162}
 
-## Les deux cerfs-volants et la viande
-Abu Musa al-Tawil al-Basri raconte que Shibl al-Madri avait soif de viande, et qu'en la prenant pour la cuire, un cerf-volant descendit et la lui arracha. Il fit le vœu de jeûner et retourna à la mosquée. Un autre cerf-volant vint et combattit le premier pour la proie ; un morceau tomba et atterrit sur les genoux de la femme de Shibl, à côté de sa maison, et elle le cuitit. Quand Shibl revint à la maison pour rompre son jeûne, elle lui apporta la viande, et il demanda d'où elle venait. Elle lui parla des deux cerfs-volants et de leur lutte. Shibl pleura et dit : louange à Dieu, qui n'a pas oublié Shibl, bien que Shibl l'oublie. Une variante manuscrite dans la marge indique la nisba comme al-Rawzi ; c'est noté et non préféré ici. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/161} {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/162}
+## Insectes et viande
+Abu Musa al-Tawil al-Basri raconta que Shibl al-Madari voulait de la viande, mais qu'en la portant à la cuire, un berger vint la voler. Il avait l'intention de jeûner et de retourner à la mosquée. Un autre berger, peinant à trouver de la nourriture, vint, et un morceau tomba sur les genoux d'une femme déshydratée près de chez lui. Il se leva et le cuisina. Quand Shebl revint au petit-déjeuner, sa femme lui offrit de la viande, et elle dit : Où as-tu eu cette viande ? J'ai parlé des deux croûtes, et elles se disputèrent. Shabl pleura et dit : Louange soit Dieu qui n'oublie pas le jeune lion, même s'il l'oublie. Il cite un autre manuscrit en marge, « Shibl al-Ruzi », qui est mal aimé ici. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/161} {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/162}

@@ -2,25 +2,25 @@
 id: person/shervin-pishevar
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/shervin-pishevar.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/shervin-pishevar.md}
 ---
-# Shervin Pishevar
+# Sherwin Beshivar
 
-Shervin Kordary Pishevar (né le 24 mars 1974) est un entrepreneur, capital-risqueur, investisseur ultra-ange et philanthrope irano-américain. Il est cofondateur et directeur général de Sherpa Capital ainsi qu'un cofondateur et ancien président exécutif d'Hyperloop One. L'article en anglais et Wikidata indiquent sa naissance le 24 mars 1974 à Téhéran ; l'article persan indique Téhéran et l'année 1974. Aucune édition arabe ou ourdou de son article n'existe ; les textes complémentaires en arabe et ourdou de ce fichier sont rédigés à partir des mêmes sources. {cite:wikipedia-pishevar-en} {cite:wikipedia-pishevar-fa} {cite:wikidata-pishevar}
+Shervin Kardari Bishivar (né le 24 mars 1974) est un entrepreneur, investisseur en capital-risque et philanthrope américain d'origine iranienne, l'un des fondateurs et PDG de Sherpa Capital, l'un des fondateurs d'Hyperloop One, et ancien PDG de son conseil d'administration. Des articles en anglais et Wiki fournissent ses données de naissance datées du 24 mars 1974 à Téhéran, et des articles en persan mentionnent Téhéran ainsi que l'année 1974. Il n'existe aucun article en arabe ou en ourdou à son sujet ; les textes arabes et ourdou sont écrits à partir de la même source. {cite:wikipedia-pishevar-en} {cite:wikipedia-pishevar-fa} {cite:wikidata-pishevar}
 
-## Jeunesse et formation
+## Enfance et éducation
 
-Pishevar est né à Téhéran, fils d'Abraham Pishevar, cadre de télévision et de radio, et d'Eshrat (Kordary) Pishevar. Son père a déménagé aux États-Unis après qu'il ait été placé sur une liste d'exécution pour avoir transmis des instructions sur le départ de l'Iran à des ressortissants étrangers ; la famille l'a rejoint environ dix-huit mois plus tard dans le Maryland. Pishevar a fréquenté le programme spécialisé du lycée Montgomery Blair et a étudié la biologie moléculaire et cellulaire à l'Université de Californie à Berkeley, où il a reçu une bourse présidentielle ; en 1996, il a coécrit un article dans le Journal of the American Medical Association qui a contribué à la création du Protocole d'Istanbul. {cite:wikipedia-pishevar-en}
+Peshivar est né à Téhéran, fils d'Ebrahim Peshivar, réalisateur de télévision et de radio, et d'Asherat (Kerdari) Peshivar. Son père a déménagé aux États-Unis après avoir été condamné à mort pour avoir ordonné à des ressortissants étrangers de quitter l'Iran, et sa famille l'a rejoint après environ dix-huit mois dans le Maryland. Peshivar a étudié au lycée Montgomery Blair, puis a étudié la biologie moléculaire et cellulaire à l'Université de Californie à Berkeley grâce à une bourse présidentielle ; en 1996, il a contribué à la rédaction d'articles dans le Journal of the American Medical Association qui ont contribué à la publication du Protocole d'Istanbul documentant la torture. {cite:wikipedia-pishevar-en}
 
 ## Carrière
 
-Pishevar a fondé et dirigé des entreprises technologiques telles que webs.com, WebOS, Social Gaming Network et HyperOffice. En tant que directeur général chez Menlo Ventures, il a dirigé des investissements dans Warby Parker, Tumblr, Machine Zone et la série B d'Uber, et a été observateur au conseil d'administration d'Uber de 2011 à 2015. Il a cofondé Sherpa Capital, dont le fonds a investi dans Airbnb, Uber, Slack, Robinhood et d'autres sociétés, et a cofondé le projet de transport Hyperloop One. En tant qu'investisseur providentiel, il a lancé plus de 60 entreprises. Il a siégé au Global Entrepreneurs Council de la Fondation des Nations Unies à partir de 2011, a été nommé Américain Exceptionnel par choix en 2012, a été nommé au Conseil des bourses étrangères J. William Fulbright en 2015, et a reçu la Médaille d'honneur d'Ellis Island en 2016. {cite:wikipedia-pishevar-en}
+Peshivar a fondé et gère des entreprises technologiques telles que Webz.com, WebOS, réseaux de jeux sociaux et HyperOffice. En tant que directeur général chez Menlo Ventures, il a dirigé des investissements dans Warby, Parker, Templar, Machine Zone et Round B d'Uber, et a également été observateur au conseil d'administration d'Uber de 2011 à 2015. Il a cofondé Sherpa Capital, dont il a investi les fonds dans Airbnb, Uber, Slack, Robinhood et d'autres, et a contribué à la création du projet de transport Hyperloop One ; et en tant qu'investisseur dans le propriétaire original du centre, il a travaillé avec plus de 60 entreprises. Il siège au Global Entrepreneurs Board de la United Nations Foundation depuis 2011, a été nommé « Outstanding American » en 2012, nommé au Fulbright Foreign Grants Board en 2015, et a reçu la Médaille d'honneur d'Ellis Island en 2016. {cite:wikipedia-pishevar-en}
 
 ## Religion
 
-Sa foi est enregistrée comme inconnue. Aucune source ne lit de mentions d'une quelconque affiliation religieuse pour lui : les articles anglais et persan ne parlent pas de religion, et Wikidata n'a aucune valeur religieuse. Sa naissance iranienne et l'histoire de sa famille sont une biographie, pas une attestation. {cite:wikipedia-pishevar-en} {cite:wikipedia-pishevar-fa} {cite:wikidata-pishevar}
+Il a consigné sa religion anonymement. Il n'existe aucune source, d'après ce que j'ai lu, qui mentionne qu'il avait une affiliation religieuse : les articles en anglais et en persan ne parlent pas de religion, et Wikidata ne respecte pas la religion. Sa naissance et son histoire familiale en Iran sont biographiques, non une preuve d'appartenance. {cite:wikipedia-pishevar-en} {cite:wikipedia-pishevar-fa} {cite:wikidata-pishevar}
 
 ## Sources
-- Les entités sources définies citées ci-dessus, enregistrées dans `data/source/`.
-- Les révisions de cet article doivent être datées et doivent indiquer la source qui a modifié chaque fait.
+- Les entités sources mentionnées ci-dessus sont listées dans `data/source/`.
+- Cette critique d'article doit être datée et citée comme source ayant modifié chaque incident.
