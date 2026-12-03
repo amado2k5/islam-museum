@@ -2,12 +2,12 @@
 id: person/abu-abd-allah-al-barani
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
 status: {review: draft}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/abu-abd-allah-al-barani.md}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/abu-abd-allah-al-barani.md}
 ---
 ## Ringkasan
-Abu Abdullah al-Barani, salah satu pemuja taat terkenal, sangat dihormati di kalangan masyarakat terhormat. [[person/abu-nuaym-al-asbahani-ahmad|Abu Nu'aym memberikan biografi tentangnya]] dalam jilid kesepuluh "[[work/hilyat-al-awliya|Hilyat al-Awliya]]" (biografi 489) pada halaman 137 dan 138. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/137}
+Abu Abdullah al-Barani adalah salah satu pemuja paling terkenal. [[person/abu-nuaym-al-asbahani-ahmad|Abu Ya]] Dia memberinya pemberitahuan di volume sepuluh [[work/hilyat-al-awliya|Al-Awliyah Halliyat]], pada halaman 137 dan 138. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/137}
 
-## Ucapannya tentang Kepuasan dan Kerja
-Hakim ibn Juma'ah menceritakan, dari Abu Abdullah al-Barani, bahwa ia berkata: Pada Hari Kebangkitan, tidak ada pangkat yang lebih tinggi akan kembali kepada mereka yang berkenan kepada Allah, dan siapa pun yang diberi kepuasan telah mencapai pangkat terbaik. Siapa pun yang meninggalkan realitas yang nasibnya ringan, dan siapa pun yang tidak mengetahui ganjaran atas perbuatan, segala keadaan akan membebani dirinya. Nama narator dari al-Barani muncul dalam pemindaian dengan cara yang tidak jelas, sehingga dikonfirmasi di sini sesuai konteksnya. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/138}
+## Ucapannya tentang Kepuasan dan Perbuatan
+Hakim ibn Juma'ah menceritakan dari Abu Abdullah al-Barani: Pangkat tertinggi pada Hari Kebangkitan adalah milik mereka yang berkenan Allah dalam setiap situasi, dan mereka yang memberi kepuasan telah mencapai pangkat tertinggi. Siapa pun yang meninggalkan realitas dengan memahami realitas menanggung beban ringan, dan siapa pun yang tidak mengetahui ganjaran atas perbuatan menganggap setiap kasus berat. Menghapus nama pengirim tidak jelas; disebutkan di sini seperti yang jelas dalam konteksnya. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/138}
