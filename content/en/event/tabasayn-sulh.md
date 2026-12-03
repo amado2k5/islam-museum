@@ -2,15 +2,16 @@
 id: event/tabasayn-sulh
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/tabasayn-sulh.md}
 ---
 ## Overview
-Abu Musa al-Ash'ari sent [[person/abdallah-ibn-budayl|Abd Allah ibn Budayl al-Khuza'i]] as a raider. He came to Kirman and went on until he reached [[place/al-tabasayn|al-Tabasayn]]. These are two fortresses, one called Tabas and the other Qarin, which have palms, and they are the gate of Khurasan. Ibn Budayl took booty there. {cite:futuh-buldan-maarif-1407}
+Abu Musa al-Ash'ari mengirim [[person/abdallah-ibn-budayl|Abdullah bin Badail Al-Khazai]] sebagai penyerang. Dia datang ke Kerman dan melanjutkan sampai mencapai [[place/al-tabasayn|Tabasin]]. Kedua benteng ini, satu disebut Tabat dan satu lagi Qaran, memiliki pohon palem, dan mereka adalah gerbang menuju Khorasan. Ibn Badal mengambil rampasan di sana. {cite:futuh-buldan-maarif-1407}
 
-## The peace
-Some people of al-Tabasayn came to Umar ibn al-Khattab and made peace with him for sixty thousand, or it is said seventy-five thousand, and he wrote them a letter. {cite:futuh-buldan-maarif-1407}
+## Perdamaian
+Beberapa orang Al-Tabasin datang kepada Umar ibn Al-Khattab dan berdamai dengannya dengan imbalan enam puluh ribu, atau dikatakan tujuh puluh lima ribu, lalu menulis surat kepada mereka. {cite:futuh-buldan-maarif-1407}
 
-## Another account
-Al-Baladhuri says that Ibn Budayl may have set out from Isfahan on his own initiative. {cite:futuh-buldan-maarif-1407}
+## Akun lain
+Al-Baldhuri mengatakan bahwa Ibn Badal mungkin memulai dari Isfahan atas inisiatifnya sendiri. {cite:futuh-buldan-maarif-1407}
 
-A second source is needed to fix the date.
+Sumber kedua diperlukan untuk menentukan tanggal.

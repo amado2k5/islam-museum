@@ -1,17 +1,17 @@
 ---
 id: event/treaty-of-ukaydir
 lang: en
-source_lang: fr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/event/treaty-of-ukaydir.md}
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/treaty-of-ukaydir.md}
 ---
-## Summary
-Khalid brought Ukaydir to the Prophet, who spared his life, concluded a peace treaty with him in exchange for the payment of the jizya, then released him, and he returned to his village. {cite:ibn-hisham-saqqa 4/170}
+## Ringkasan
+Khalid Al-Akadir dibawa kepada Nabi, yang mengampuni nyawanya, dan membuat perjanjian damai dengannya sebagai imbalan membayar jizya, lalu membebaskannya dan kembali ke desanya. {cite:ibn-hisham-saqqa 4/170}
 
 ## The story
-Then Khalid brought Ukaydir to the Prophet, who spared his life, concluded a peace treaty with him in exchange for the payment of the jizya, then released him, and he returned to his village. {cite:ibn-hisham-saqqa 4/170}
+Kemudian Khalid Al-Akaydir dibawa kepada Nabi, yang mengampuni hidupnya, dan membuat perjanjian damai dengannya sebagai imbalan membayar jizya, kemudian membebaskannya dan kembali ke desanya. {cite:ibn-hisham-saqqa 4/170}
 
-A man from the Tayy tribe, named Bujayr ibn Bajara, recited verses mentioning the words of the Prophet to Khalid and what the wild cattle did that night. {cite:ibn-hisham-saqqa 4/170}
+Seorang pria dari suku bernama Bajar bin Bajara membacakan ayat-ayat yang menyebutkan kata-kata Nabi kepada Khalid dan apa yang dilakukan sapi liar malam itu. {cite:ibn-hisham-saqqa 4/170}
 
-## Signs of weakness and doubt
-- The text does not specify the amount of the jizya.
+## Tanda-tanda kelemahan dan keraguan
+- Teks tidak menyebutkan jumlah jizya.

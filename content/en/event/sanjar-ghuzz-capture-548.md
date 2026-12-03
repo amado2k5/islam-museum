@@ -1,14 +1,14 @@
 ---
 id: event/sanjar-ghuzz-capture-548
 lang: en
-source_lang: fr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/event/sanjar-ghuzz-capture-548.md}
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/sanjar-ghuzz-capture-548.md}
 ---
 ## Overview
-In 548 H, the [[group/ghuzz|Ghuzz]] revolted against the sultan [[person/sanjar|Sanjar]], captured him and took control of his territories. {cite:tarikh-khulafa-minhaj-1434 p. 674}
+Pada tahun 548 H, [[group/ghuzz|Kenari]] pemberontakan terhadap sultan [[person/sanjar|Sanjar]], menangkapnya dan mengambil alih tanahnya. {cite:tarikh-khulafa-minhaj-1434 p. 674}
 
-## During his captivity
-Al-Suyuti claims that the Ghuzz continued to have the sermon delivered in his name so that he would retain the title of sultanate without exercising power. He adds that he used to lament his fate, and that his treatment was comparable to that of a mere groom among the grooms. {cite:tarikh-khulafa-minhaj-1434 p. 674}
+## Selama penawanannya
+Al-Suyuti mengklaim bahwa Goz terus menyampaikan khotbah atas namanya agar ia dapat mempertahankan gelar Kesultanan tanpa menggunakan kekuasaan. Ia menambahkan bahwa ia meratapi nasibnya, dan perlakuannya mirip dengan pengantin pria di antara pengantin pria. {cite:tarikh-khulafa-minhaj-1434 p. 674}
 
-The date of the Gregorian calendar is derived from the year of the Hijri calendar. The narrative is based on a single source and requires an additional source.
+Tanggal kalender Gregorian berasal dari tahun kalender Hijriah. Narasi didasarkan pada satu sumber dan memerlukan sumber tambahan.

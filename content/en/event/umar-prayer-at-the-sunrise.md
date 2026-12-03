@@ -2,14 +2,15 @@
 id: event/umar-prayer-at-the-sunrise
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 High), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/umar-prayer-at-the-sunrise.md}
 ---
 
 ## The story
-Malik relates from Ibn Umar that Umar ibn al-Khattab used to say: "do not seek your prayer at sunrise or sunset, for the shaytan's horns rise with the sunrise and set with the sunset," and he would beat people for praying then {cite:muwatta-maruf-1997} [[passage/muwatta-1-589|Muwatta 589]].
+Malik menceritakan dari Ibn Umar bahwa Umar ibn Al-Khattab dulu berkata: "Jangan mencari doa saat matahari terbit atau terbenam, karena tanduk Setan naik seiring matahari terbit dan terbenam saat matahari terbenam," dan ia biasa memukul orang-orang yang berdoa pada waktu itu {cite:muwatta-maruf-1997} [[passage/muwatta-1-589|Moata 589]].
 
-## The meaning
-In Umar's saying the prohibited prayer-times are tied to the shaytan's horn; at sunrise and sunset the sun is where the shaytan holds sway, which is why prayer was forbidden in those hours {cite:muwatta-maruf-1997}. The Muwatta cites parallels of this prohibition in the chapters of prayer-times {cite:muwatta-maruf-1997}.
+## Makna
+Menurut Umar, waktu doa yang dilarang terkait dengan tanduk Setan; pada waktu matahari terbit dan terbenam, matahari adalah tempat di mana Setan memerintah, dan karena itu, doa dilarang pada jam-jam tersebut {cite:muwatta-maruf-1997}. Moata menyebutkan pengalaman serupa dengan larangan ini saat waktu doa {cite:muwatta-maruf-1997}.
 
 ## Notes
-This is among the reports of the Companions' dealings with the shaytan in the Muwatta; this browser shows it in the devils section {cite:muwatta-maruf-1997}.
+Ini adalah salah satu laporan tentang hubungan Para Sahabat dengan Setan dalam saling mendukung; browser ini menampilkannya di bagian tentang setan {cite:muwatta-maruf-1997}.

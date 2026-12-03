@@ -2,15 +2,16 @@
 id: event/sinan-makran
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/sinan-makran.md}
 ---
 ## Overview
-Al-Baladhuri relates that Ziyad ibn Abi Sufyan appointed [[person/sinan-ibn-salama|Sinan ibn Salama al-Hudhali]] in the days of Mu'awiya, and he conquered [[place/makran|Makran]] by force. {cite:futuh-buldan-maarif-1407}
+Al-Baldhuri menceritakan bahwa Ziyad ibn Abi Sufyan menunjuk [[person/sinan-ibn-salama|Sinan bin Salama Al-Hadali]] pada masa Muawiya, dan ia menaklukkannya [[place/makran|Makran]] Dengan paksa. {cite:futuh-buldan-maarif-1407}
 
 ## The conquest
-Al-Baladhuri describes Sinan as a virtuous, pious man, and the first to make the troops swear by divorce. He came to the frontier and took Makran by force, built a city there, settled in it and controlled the country. A poet composed a verse about his oath. {cite:futuh-buldan-maarif-1407}
+Al-Baldhuri menggambarkan Sinan sebagai pria yang berbudi luhur dan canggih, serta yang pertama membuat tentara bersumpah cerai. Ia datang ke perbatasan, merebut Makran dengan paksa, membangun kota di sana, menetap di sana, dan menguasai tanah tersebut. Seorang penyair menulis sebuah puisi tentang sumpahnya. {cite:futuh-buldan-maarif-1407}
 
-## Another account
-Al-Baladhuri relates from Ibn al-Kalbi that the man who conquered Makran was [[person/hakim-ibn-jabala|Hakim ibn Jabala al-Abdi]]. Then Ziyad appointed [[person/rashid-ibn-amr|Rashid ibn Amr]] over the frontier, who raided al-Qiqan and was victorious, then raided al-Mid and was killed. Sinan took over the command, and Ziyad appointed him over the frontier, and he remained there for two years. {cite:futuh-buldan-maarif-1407}
+## Akun lain
+Al-Baldhuri menceritakan dari Ibn al-Kalbi bahwa orang yang menyerbu Makran adalah [[person/hakim-ibn-jabala|Hakim bin Jabala Al-Abdi]]. Kemudian ia mengangkat Ziad [[person/rashid-ibn-amr|Rashid bin Amr]] Menyeberangi perbatasan, yang menyerang Qayqan dan menang, kemudian menyerang dan membunuh orang Mid. Sinan mengambil alih komando, mengangkat Ziyad melewati perbatasan, dan tinggal di sana selama dua tahun. {cite:futuh-buldan-maarif-1407}
 
-The date needs an additional source.
+Sejarah membutuhkan sumber tambahan.

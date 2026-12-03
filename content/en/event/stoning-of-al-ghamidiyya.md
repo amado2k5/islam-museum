@@ -2,14 +2,15 @@
 id: event/stoning-of-al-ghamidiyya
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/stoning-of-al-ghamidiyya.md}
 ---
 
-## Summary
-[[person/al-ghamidiyya|The Ghamidi woman]] was stoned in year 9 AH after she came and confessed the indecency against herself {cite:mubarakpuri-raheeq p. 439}.
+## Ringkasan
+[[person/al-ghamidiyya|Wanita Al-Ghamidiyah]] Dia dihancurkan pada tahun kesembilan Hijri setelah datang dan mengaku penghinaan terhadap dirinya sendiri {cite:mubarakpuri-raheeq p. 439}.
 
 ## The account
-She confessed before the Prophet, who turned her away until she confessed fully and insisted; then he deferred her until she bore her son and weaned him — and she was stoned after the weaning {cite:mubarakpuri-raheeq p. 439; sahih-muslim}. The Prophet said of her that she had repented a repentance which, if divided among seventy of Medina's people, would have sufficed them {cite:sahih-muslim}.
+Dia mengaku dosa di hadapan Nabi, yang menolaknya sampai dia benar-benar mengaku dan bersikeras; kemudian dia menunda pengakuan dosa sampai melahirkan putranya dan menyapihnya — dan ditolak setelah menyapih {cite:mubarakpuri-raheeq p. 439; sahih-muslim}. Nabi berkata dia bertobat setelah bertobat, dan jika dia dibagi di antara tujuh puluh orang Madinah, itu sudah cukup bagi mereka {cite:sahih-muslim}.
 
 ## For young visitors
-A woman confessed a grave sin and insisted on bearing its punishment after bearing and weaning her child — and the Prophet described her repentance as having been immense.
+Seorang wanita mengaku dosa besar dan bersikeras menanggung hukumannya setelah melahirkan dan menyapih — dan nabi menggambarkan pertobatannya sebagai sesuatu yang besar.

@@ -2,19 +2,20 @@
 id: event/umar-ii-prison-reform
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/umar-ii-prison-reform.md}
 ---
 ## Overview
-Al-Salabi says that [[person/umar-ibn-abd-al-aziz|Umar ibn Abd al-Aziz]] ordered that the cases of the accused be decided quickly: whoever deserved punishment was disciplined and whoever had no case against him was released. He held that establishing the prescribed punishments reduces the number of prisoners. {cite:salabi-umayyad-state-2020 p.378}
+Negatifnya mengatakan bahwa [[person/umar-ibn-abd-al-aziz|Omar bin Abdulaziz]] Ia memerintahkan agar kasus-kasus terdakwa segera diselesaikan: mereka yang layak dihukum dihukum, dan mereka yang tidak ada kasusnya harus dibebaskan. Diputuskan bahwa penetapan hukuman yang ditetapkan akan mengurangi jumlah tahanan. {cite:salabi-umayyad-state-2020 p.378}
 
-## The condition of the prisoners
-- Their maintenance from alms, month by month.
-- Their clothing in winter and in summer.
-- The shrouding of whoever died among them with no guardian, and his burial from the public treasury.
-- Care for their sick.
-- A separate prison for women.
-- Appointing to the prison someone trusted in integrity who takes no bribes.
+## Situasi tahanan
+- Menjaga mereka dari amal, bulan demi bulan.
+- Pakaian mereka di musim dingin dan musim panas.
+- Melindungi mereka yang meninggal di antara mereka tanpa wali, dan mengubur mereka dari kas negara.
+- Jaga pasien-pasiennya.
+- Penjara wanita terpisah.
+- Tunjukkan orang yang dipercaya di penjara yang tidak menerima suap.
 
 {cite:salabi-umayyad-state-2020 pp.378-379}
 
-The book does not give a precise date for these orders, which fall within his caliphate from 99 AH.
+Buku tersebut tidak menyebutkan tanggal pasti untuk taruhan tersebut, yang berada dalam kekhalifahan beliau dari tahun 99 H.

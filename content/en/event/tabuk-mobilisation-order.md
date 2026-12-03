@@ -2,19 +2,20 @@
 id: event/tabuk-mobilisation-order
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/tabuk-mobilisation-order.md}
 ---
-## Summary
-Ibn Ishaq says the Prophet stayed in Medina from Dhu al-Hijja to Rajab, then ordered the people to prepare to invade the Byzantines — in a time of hardship, fierce heat and drought, when the fruits had ripened. His custom was to give a feigned name to every expedition, except the Tabuk expedition, which he made plain to the people because of the distance, the season's severity and the enemy's numbers. {cite:ibn-hisham-saqqa 4/159}
+## Ringkasan
+Ibn Ishaq berkata bahwa Nabi tinggal di Madinah dari Dhu al-Hijjah hingga Rajab, lalu memerintahkan rakyat untuk bersiap menghadapi invasi Romawi pada masa kesulitan, panas yang hebat, dan kekeringan, ketika buah-buahan sudah matang; jarang sekali ia pergi dalam kampanye kecuali untuk Pertempuran Tabuk, yang ia jelaskan kepada rakyat karena jarak, beratnya waktu, dan banyaknya musuh. {cite:ibn-hisham-saqqa 4/159}
 
-## The account
-The Prophet stayed in Medina from Dhu al-Hijja to Rajab, then ordered the people to prepare to invade the Byzantines. {cite:ibn-hisham-saqqa 4/159}
+## The Novel
+Nabi tinggal di Madinah antara Dhu al-Hijjah dan Rajab, lalu memerintahkan rakyat untuk bersiap menghadapi invasi Romawi. {cite:ibn-hisham-saqqa 4/159}
 
-Ibn Ishaq names those who related the expedition to him: al-Zuhri, Yazid ibn Ruman, Abdullah ibn Abi Bakr, Asim ibn Umar ibn Qatada and others; he says each of them related what reached him, some telling what others did not. {cite:ibn-hisham-saqqa 4/159}
+Ibn Ishaq menyebut mereka yang menceritakan tentang pertempuran itu sebagai al-Zuhri, Yazid ibn Roman, Abdullah ibn Abi Bakr, Asim ibn Umar ibn Qatadah, dan lainnya; dan ia mengatakan bahwa masing-masing dari mereka menceritakan apa yang telah ia sampaikan, dan beberapa menceritakan apa yang tidak diceritakan oleh yang lain. {cite:ibn-hisham-saqqa 4/159}
 
-Ibn Ishaq describes the season: the people's hardship, the heat's severity, the land's drought, the fruit's ripeness — people preferred staying by their fruits and in their shade and hated going out. {cite:ibn-hisham-saqqa 4/159}
+Ibn Ishaq menggambarkan era itu sebagai masa kesulitan rakyat, panas yang parah, dan kekeringan tanah. Ketika buah-buahan matang dan orang lebih memilih tetap di bawah buah dan teduh, mereka tidak suka keluar. {cite:ibn-hisham-saqqa 4/159}
 
-He adds that it was the Prophet's custom to feign his intended destination — except on the Tabuk expedition, which he made plain, telling them he intended the Byzantines, so they might take their full equipment. {cite:ibn-hisham-saqqa 4/159}
+Ia menambahkan bahwa kebiasaan Nabi adalah menentukan tujuan yang akan dituju, kecuali selama Pertempuran Tabuk, ketika ia menjelaskannya kepada rakyat dan mengatakan bahwa ia ingin Romawi membawa pasukan mereka. {cite:ibn-hisham-saqqa 4/159}
 
 ## Markers of weakness and doubt
-- A composite account: Ibn Ishaq combined the reports of several of his authorities, saying some tell what others do not (p. 159).
+- Narasi gabungan: Ibn Ishaq mengumpulkan narasi dari beberapa ulamanya dan mengatakan bahwa beberapa menceritakan apa yang tidak dilakukan yang lain lakukan (hal. 159).
