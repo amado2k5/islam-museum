@@ -2,8 +2,8 @@
 id: concept/ghayba
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/ghayba.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/ghayba.md}
 ---
 ## Özet
 İmam okulunda gizlenme, imamın varlığı sona ermeden görünmez olabileceği inancıdır. Bu makalede bahsedilen gizlenme, on ikinci İmam olan Mehdi'nin gizlenmesidir. {cite:duha-islam p.857}
@@ -21,3 +21,6 @@ El-Kulayni'nin bildirdiği İman: zamanında kirli olan ve sonra parlayan bir me
 
 ## Görünmeyenin bağlamında
 İnananın sırtından bağırması, görünmeyeni bilmeyen dilin günahıdır — görünmeyenle karıştırmayın, çünkü bu tarayıcının kapısıdır.
+
+## İslami İçerik Ansiklopedisi'nde
+Kartta, arkadan iğrenmenin Şeriat'ın yasakladığı ve sahibinin itibarına uğradığı, öyle ki Müslüman kardeşinin ölü halde etini yemeye eşdeğer olduğu belirtiliyor. {cite:islamenc 114/22506}

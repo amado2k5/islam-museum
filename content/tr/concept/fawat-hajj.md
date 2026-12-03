@@ -2,12 +2,12 @@
 id: concept/fawat-hajj
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-12-03, source: content/ar/concept/fawat-hajj.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/fawat-hajj.md}
 ---
 
 ## Özet
-Kartta "kayıp" ifadesi, ibadetin belirlenen zamanın dışında gerçekleşmesi olarak tanımlanır; buna örnek olarak, bir kişinin Hac için ihrama girmesi ancak Arafat'ta durma vaktinin geçmesi ve hiçbir ibadeti yerine getirmemesi durumunda meydana gelen Hac'ın kaçırılması verilebilir. Dilbilimsel olarak, öncelik ve bir şeyi kavrayamama olarak belirtilir ve ayrıca bir şeyin kaybını ve sona ermesini de ifade eder {cite:islamenc 105/1681}.
+Kaçırılan kart, ibadet eylemini Şeriat'a göre belirlenen zamanından sapma olarak tanımlar ve kaçırılmış Hac ile temsil edilir; bu, bir kişinin Hac sırasında ihrama girip ardından Arafat'ta durma süresini hiçbir zamana ulaşamadığı anlamına gelir. Dilde bunun öncelik olduğu ve bir şeyin farkına varmamak olduğu, bir şeyin ayrılması ve sona ermesi anlamına geldiği belirtilir {cite:islamenc 105/1681}.
 
 ## İslami İçerik Ansiklopedisi'nde
-Kartta "kayıp" ifadesi, ibadetin belirlenen zamanın dışında gerçekleşmesi olarak tanımlanır; buna örnek olarak, bir kişinin Hac için ihrama girmesi ancak Arafat'ta durma vaktinin geçmesi ve hiçbir ibadeti yerine getirmemesi durumunda meydana gelen Hac'ın kaçırılması verilebilir. Dilbilimsel olarak, öncelik ve bir şeyi kavrayamama olarak belirtilir ve ayrıca bir şeyin kaybını ve sona ermesini de ifade eder {cite:islamenc 105/1681}.
+Kaçırılan kart, ibadet eylemini Şeriat'a göre belirlenen zamanından sapma olarak tanımlar ve kaçırılmış Hac ile temsil edilir; bu, bir kişinin Hac sırasında ihrama girip ardından Arafat'ta durma süresini hiçbir zamana ulaşamadığı anlamına gelir. Dilde bunun öncelik olduğu ve bir şeyin farkına varmamak olduğu, bir şeyin ayrılması ve sona ermesi anlamına geldiği belirtilir {cite:islamenc 105/1681}.

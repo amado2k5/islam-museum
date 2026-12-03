@@ -2,8 +2,8 @@
 id: concept/hady-fiqh
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/hady-fiqh.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/hady-fiqh.md}
 ---
 ## Özet
 Kurban hayvanları, deve, sığır ve koyun haramına sunulan hayvanlardır ve kurban günlerinde Allah'a yaklaşmak için yakılırlar. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16486}
@@ -30,3 +30,6 @@ Kurban hayvanı yolda varış noktasına ulaşmadan zarar görürse, yerine kesi
 ## Katliam zamanı ve yeri
 Kutsal alan, Hanefi, Şafii ve Hanbali mezheblerinin görüşü olarak kurbanlık hayvanlarının (kurban hayvanlarının) tüm kanını keser; Malikiler ise üç günlük kurban süresince gönüllü kurban hayvanlarını kesir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16503} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16504} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16505} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16506}
 Kurban hayvanının kesilmesinde önerilenler önerilir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16507}
+
+## İslami İçerik Ansiklopedisi'nde
+Kart, takliti boynuna kolye takmak olarak tanımlar ve kurban hayvanlarında taklitçin, kurban hayvanının veya benzeri hayvanların boynuna deri bir kolye takmak olduğunu açıklar; bu kolye diğer hayvanlardan ayırır çünkü bu bir armağandır ve kurban hayvanlarda önerilen bir sünnet olarak kabul edilir. Kelimenin kökeni, bir şeyi bir şeye takmak ve ona bağlamaktır {cite:islamenc 105/1654}.

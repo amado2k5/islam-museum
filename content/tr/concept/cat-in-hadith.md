@@ -2,11 +2,11 @@
 id: concept/cat-in-hadith
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/cat-in-hadith.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/cat-in-hadith.md}
 ---
 ## Özet
-Sahih Muslim'ın "Kedi ve benzeri hayvanlara işkence etmenin yasak" başlıklı bölümünde, İbn Ömer ve Ebu Huraira Peygamber'den bir kadının ölene kadar tuttuğu bir kedinin işkence gördüğünü ve ateşe girdiğini; onu hapsettiğinde ne beslediğini ne de su verdiğini, yeryüzünün kabuklularından yemesine izin vermediğini {cite:sahih-muslim ch-taḥrīm-taʿdhīb-al-hirra} rivayet ederler.
+Sahih Muslim'daki "Zarar vermeyen bir kedi veya benzeri bir hayvana işkence etmek yasaktır" bölümünde, İbn Ömer ve Ebu Hureyre, Peygamber'den bir kadının bir kedi yüzünden cezalandırıldığını, kediyi tuttuğu için cezalandırıldığını; onu tutarken beslemediği ve içmediği ve yeryüzündeki zararlılardan yemesine izin vermediği için cehenneme girdiğini rivayet etmişlerdir {cite:sahih-muslim ch-taḥrīm-taʿdhīb-al-hirra}.
 
 ## Önemi
-Hadis, insan gözetimindeki hayvanlara karşı nazik olma yükümlülüğüne ve hayvanı günah olan ve cezalandırılması gereken birine yiyecek ve içecek vermeme yükümlülüğüne dayanır.
+Hadis, bakımda bulunan hayvana bakma görevinin ve esaret altındaki bir hayvanın yiyecek ve içecekten mahrum bırakılmasının günah olduğu görüşünün temelidir.

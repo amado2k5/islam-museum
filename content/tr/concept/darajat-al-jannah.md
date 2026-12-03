@@ -2,12 +2,12 @@
 id: concept/darajat-al-jannah
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/darajat-al-jannah.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/darajat-al-jannah.md}
 ---
 
-## Özet
-Cennetin seviyeleri, sakinlerinin inançları ve eylemleriyle ayırt edildiği kademelerdir. En yüksek olan Cennettir, onların altında ise cennet, sığınak, ebedilik ve mutluluk olan Cennet Cennetleri vardır. Yüce Allah şöyle buyurdu: "Bakın, bazılarını diğerlerinden nasıl üstün tuttuk; ahiret için en büyük rütbeler ve en büyük tercih vardır." {cite:tanzil-quran}.
+## Genel Bakış
+Cennetin dereceleri, halkının iman ve önceden gönderildikleri işler açısından farklılık gösterdiği kademelerdir; en yüksek olan Cennet, altında ise Aden, Mezve, sonsuzluk ve mutluluk bahçeleri vardır. Allah şöyle der: "Bakın, bazılarını diğerlerinden nasıl üstün tuttuk — ve ahiret giderek daha büyük bir düzen içinde olur." {cite:tanzil-quran}.
 
 ## Yıllık
-Sahih Muslim'da Ebu Said el-Hudri, Allah'ın Elçisi şöyle dediğini aktardı: "Gerçekten de cennet hali, yukarıdaki odaların sakinlerini, ufukta doğudan ya da batıdan uzak yıldızı gördükleri gibi görürler, böylece onları ayırt edeceklerdir." Dediler ki: Ey Allah'ın Elçisi, bunlar peygamberlerin mevzileri olup kimsenin ulaşamadığı yerler midir? Dedi ki: "Evet, Allah'a inanan ve elçilere iman eden insanlar, ruhum Kimin elinde olan Allah'a adına" {cite:sahih-muslim}.
+Sahih al-Muslim'da, Ebu Sa'id al-Khudri'den Peygamber şöyle dedi: "Cennet halkı, yukarıdaki odaların ahline, ufukta doğuda ya da batıda geri çekilen parlayan bir yıldıza bakarlar, aralarında üstün olmak için." Sordular: Bunlar, kimsenin ulaşamadığı peygamberlerin meskunları mı? O dedi ki: "Hayır—Allah'a yemin ederim, bu benim elimdedir: Allah'a iman eden ve elçilere güvenilir olan insanlar." {cite:sahih-muslim}.

@@ -2,14 +2,14 @@
 id: concept/canon-pus-like-and-raw-sediment
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/canon-pus-like-and-raw-sediment.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/canon-pus-like-and-raw-sediment.md}
 ---
 ## Özet
-İbn Sina, 'Mada' teriminin özellikle idrar organlarında patlayıcı bir ülseri gösterdiğini belirtir ve onu ham sudan kötü koku, tümörlerin ilerlemesi ve sık sık toplanıp dağılmanın kolay olması ile ayırt eder. {cite:canon-ibn-sina-print-v1 p.195}.
+İbn Sünne, irin benzeri birikintilerin özellikle idrar organlarında bir patlama gösterdiğini ve bunun koku, önceki şişlik ve kolayca eriyen kısımlar yoluyla ham birikintilerle gösterildiğini belirtir. {cite:canon-ibn-sina-print-v1 p.195}.
 
-## Menzil
-Bu terim, özellikle idrar organlarında, özellikle kalıcı nar varsa, patlayıcı bir ülser anlamına gelir. Bazıları çok sulu iken, diğerleri ayırt edicidir. {cite:canon-ibn-sina-print-v1 p.195}.
+## irin gibi
+İtiin benzeri birikintiler, özellikle idrar organlarında, övgüye değer stabil kalıntılarla birlikte patlayıcı ülserler gösterir. Bazıları sulu kısımla iyi karışırken, diğerleri ayrılır. {cite:canon-ibn-sina-print-v1 p.195}.
 
-## Onunla ham petrol arasındaki fark
-Olgun ile ham arasındaki fark, yarıçapın çürük bir tümörle olması ve tümörün kanıtı sağlaması, parçalarının birleşip dağılmasını kolaylaştırmasıdır; çiğ ise kolayca birleşmeyen ve kolayca dağılmayan kalın bir yumru olmasıdır. {cite:canon-ibn-sina-print-v1 p.195}.
+## Hammaddeden nasıl farklıdır
+İtine benzeri birikintiler kötü bir koku ve önceden şişme izi taşır, parçaları kolayca birikir ve dağılır; ham birikintiler bulanık ve kalındır, kolayca birikmez veya dağılmaz. {cite:canon-ibn-sina-print-v1 p.195}.
