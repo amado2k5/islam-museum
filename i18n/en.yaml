@@ -12924,3 +12924,122 @@ tanmiya:
       title: 'The institutions'
       desc: 'The academies, franchise networks, fatwa portals and channels through which the method is taught and contested in the Muslim world.'
     curated: 'Curated records'
+workbench:
+  title: The Living Archive
+  nav: Living Archive
+  lede: "Trace how the museum's records connect: a scholar's teachers and students, the road between two people, a term and the texts that use it. Every link names its source."
+  static_note: "The workbench below needs JavaScript and the museum's graph service. Without them, this page still lists the curated exhibits, and the Connections explorer draws any record's neighbours from static files."
+  offline: "The graph service is not answering right now. The Connections explorer works without it."
+  open_constellation: Open the Connections explorer
+  presets_title: Curated exhibits
+  preset_open: Open this exhibit
+  preset_records: Records in this exhibit
+  mode: What to look for
+  mode_explore: Explore a neighbourhood
+  mode_trace: Trace a connection
+  mode_term: Follow a term
+  root_label: Record at the centre
+  from_label: From
+  to_label: To
+  term_label: Term or concept
+  search_placeholder: "A name, for example al-Shafi'i"
+  suggestions: Records that match
+  depth: Hops
+  max_hops: Longest road, in hops
+  path_mode: Kind of road
+  path_shortest: Shortest
+  path_all: Every shortest road
+  path_scholarly: Chain of learning
+  verified_only: Only links that carry their own source
+  go: Show
+  filters: Filters
+  classes: Kinds of record
+  relations: Relations
+  rel_teacher_student: Teacher and student
+  rel_authored_commented: Wrote and commented
+  rel_refuted_debated: Refuted and debated
+  rel_influence: Influence
+  rel_cited_in: Cited in
+  rel_located_in: Places
+  rel_family: Family
+  rel_affiliation: Schools and groups
+  century: Hijri centuries
+  century_from: From century
+  century_to: To century
+  century_span: "Centuries {from} to {to} AH"
+  undated: Records without a date
+  view: View
+  view_network: Network
+  view_chain: Chain of evidence
+  view_map: Journeys on the map
+  view_table: Table
+  layout: Layout
+  layout_tree: Tree
+  layout_force: Clusters
+  layout_rings: Rings
+  canvas_label: "Network of connected records. The Table view lists the same records and links."
+  inspector: Reading panel
+  inspector_empty: Choose a record or a link to read it here.
+  open_entry: Open the full museum entry
+  sources: Sources
+  no_sources: "No source is written on this link itself; it rests on the sources of its record."
+  dates: Dates
+  ah: AH
+  ce: CE
+  ah_derived: Hijri year converted from the Gregorian date
+  century_n: "Century {n} AH"
+  degree: Connections on record
+  stub: Wanted record, no page yet
+  actions: Actions
+  expand: Show one more hop
+  set_root: Make it the centre
+  pin: Pin in place
+  unpin: Release
+  hide: Hide
+  prune: Hide its branch
+  path_from: Find a road from here
+  copy_citation: Copy citation
+  copied: Copied
+  export: Export
+  export_png: Image (PNG)
+  export_svg: Drawing (SVG)
+  export_jsonld: Linked data (JSON-LD)
+  export_graphml: Network file (GraphML)
+  export_csv: Table (CSV)
+  export_bibtex: Sources (BibTeX)
+  share: Copy a link to this view
+  reset: Start again
+  show_hidden: "Show the {n} hidden"
+  loading: Loading…
+  failed: The graph could not be loaded. Try again in a moment.
+  not_found: "No record of that name. Try another spelling, or an id such as person/al-shafii."
+  no_path: "No connection is on record within {n} hops. The graph holds what its sources state so far."
+  path_found: "{n} steps"
+  strength_direct: A direct connection
+  strength_mention: Connected through a work that mentions both
+  step: "Step {n}"
+  truncated: "The best-connected records are shown first. Narrow the filters to see others."
+  counts: "{nodes} records, {edges} links"
+  table_records: Records
+  table_links: Links
+  table_record: Record
+  table_kind: Kind
+  table_century: Century (AH)
+  table_degree: Connections
+  table_from: From
+  table_relation: Relation
+  table_to: To
+  table_sources: Sources
+  map_none: None of these records has a place with coordinates.
+  map_legend: "Lines join a person to the places of birth, residence, travel and death on record."
+  watermark: "islam.museum · data CC0 · sources at the address below"
+  graph_from: "Graph as of commit {commit}"
+  trace_bar: Trace lineage and connections
+  trace_find: Find a connection to…
+  viewpoints_network: See the scholars behind these positions
+  viewpoints_title: Positions on record
+  viewpoints_note: "Each position is listed as the record states it, attributed and cited. The museum gives no verdict."
+  holders: Held by
+  tradition: Tradition
+  close: Close
+  menu: Menu for this record

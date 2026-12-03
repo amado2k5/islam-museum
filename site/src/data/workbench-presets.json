@@ -1,0 +1,132 @@
+[
+  {
+    "id": "four-imams",
+    "title": {
+      "ar": "الأئمة الأربعة وشيوخهم وتلاميذهم",
+      "en": "The four Sunni imams, their teachers and their students",
+      "ur": "ائمہ اربعہ، ان کے اساتذہ اور شاگرد",
+      "fr": "Les quatre imams sunnites, leurs maîtres et leurs élèves",
+      "es": "Los cuatro imames sunníes, sus maestros y sus discípulos",
+      "tr": "Dört mezhep imamı, hocaları ve talebeleri",
+      "id": "Empat imam mazhab Sunni, guru dan murid mereka"
+    },
+    "lede": {
+      "ar": "أبو حنيفة ومالك والشافعي وأحمد بن حنبل، ومن أخذوا عنه ومن أخذ عنهم، كما سجَّلته مصادر المتحف إلى الآن.",
+      "en": "Abu Hanifa, Malik, al-Shafi'i and Ahmad ibn Hanbal, with those they learned from and those who learned from them, as the museum's sources record so far.",
+      "ur": "ابو حنیفہ، مالک، شافعی اور احمد بن حنبل، جن سے انھوں نے علم لیا اور جنھوں نے ان سے علم لیا، جیسا کہ عجائب گھر کے ماخذ اب تک بتاتے ہیں۔",
+      "fr": "Abou Hanifa, Malik, al-Chafi'i et Ahmad ibn Hanbal, avec ceux dont ils ont appris et ceux qui ont appris d'eux, tels que les sources du musée les consignent à ce jour.",
+      "es": "Abu Hanifa, Malik, al-Shafi'i y Ahmad ibn Hanbal, con quienes les enseñaron y quienes aprendieron de ellos, según registran hasta hoy las fuentes del museo.",
+      "tr": "Ebu Hanife, Malik, Şafii ve Ahmed b. Hanbel; ilim aldıkları ve kendilerinden ilim alanlarla birlikte, müzenin kaynaklarının bugüne dek kaydettiği kadarıyla.",
+      "id": "Abu Hanifah, Malik, asy-Syafi'i dan Ahmad bin Hanbal, beserta guru dan murid mereka, sebagaimana dicatat sumber-sumber museum sejauh ini."
+    },
+    "seeds": ["person/abu-hanifa", "person/malik-ibn-anas", "person/al-shafii", "person/ahmad-ibn-hanbal"],
+    "rels": ["teacher_student"],
+    "classes": "person",
+    "layout": "tree",
+    "limit": 30
+  },
+  {
+    "id": "philosophy-baghdad-cordoba",
+    "title": {
+      "ar": "انتقال الفلسفة والمنطق من بغداد إلى قرطبة",
+      "en": "The passage of philosophy and logic from Baghdad to Cordoba",
+      "ur": "فلسفہ اور منطق کا بغداد سے قرطبہ تک سفر",
+      "fr": "Le passage de la philosophie et de la logique de Bagdad à Cordoue",
+      "es": "El paso de la filosofía y la lógica de Bagdad a Córdoba",
+      "tr": "Felsefe ve mantığın Bağdat'tan Kurtuba'ya geçişi",
+      "id": "Perjalanan filsafat dan logika dari Bagdad ke Kordoba"
+    },
+    "lede": {
+      "ar": "من الكندي والفارابي ويحيى بن عدي إلى ابن سينا، ثم ابن باجة وابن طفيل وابن رشد: من علَّم من، ومن أثَّر في من.",
+      "en": "From al-Kindi, al-Farabi and Yahya ibn Adi to Ibn Sina, then Ibn Bajja, Ibn Tufayl and Ibn Rushd: who taught whom, and who influenced whom.",
+      "ur": "کندی، فارابی اور یحییٰ بن عدی سے ابن سینا تک، پھر ابن باجہ، ابن طفیل اور ابن رشد: کس نے کس کو پڑھایا اور کس نے کس پر اثر ڈالا۔",
+      "fr": "D'al-Kindi, al-Farabi et Yahya ibn Adi à Ibn Sina, puis Ibn Bajja, Ibn Tufayl et Ibn Rushd : qui a enseigné à qui, et qui a influencé qui.",
+      "es": "De al-Kindi, al-Farabi y Yahya ibn Adi a Ibn Sina, y luego Ibn Bajja, Ibn Tufayl e Ibn Rushd: quién enseñó a quién y quién influyó en quién.",
+      "tr": "Kindi, Farabi ve Yahya b. Adi'den İbn Sina'ya, ardından İbn Bacce, İbn Tufeyl ve İbn Rüşd'e: kim kime ders verdi, kim kimi etkiledi.",
+      "id": "Dari al-Kindi, al-Farabi dan Yahya bin Adi hingga Ibnu Sina, lalu Ibnu Bajjah, Ibnu Thufail dan Ibnu Rusyd: siapa mengajar siapa, dan siapa memengaruhi siapa."
+    },
+    "seeds": ["person/al-kindi", "person/al-farabi", "person/yahya-ibn-adi", "person/ibn-sina", "person/ibn-bajja", "person/ibn-tufayl", "person/ibn-rushd"],
+    "rels": ["teacher_student", "influence"],
+    "classes": "person",
+    "layout": "tree",
+    "limit": 20
+  },
+  {
+    "id": "lexicographers",
+    "title": {
+      "ar": "أصحاب المعاجم ومعاجمهم",
+      "en": "The great lexicons and those who made them",
+      "ur": "بڑی لغات اور ان کے مؤلفین",
+      "fr": "Les grands lexiques et leurs auteurs",
+      "es": "Los grandes léxicos y sus autores",
+      "tr": "Büyük sözlükler ve müellifleri",
+      "id": "Kamus-kamus besar dan para penyusunnya"
+    },
+    "lede": {
+      "ar": "كتاب العين والصحاح ومقاييس اللغة والمحكم ولسان العرب والقاموس المحيط وتاج العروس، وما يتصل بها من مؤلفين ونصوص في متصفح المعاجم.",
+      "en": "Kitab al-Ayn, al-Sihah, Maqayis al-Lugha, al-Muhkam, Lisan al-Arab, al-Qamus al-Muhit and Taj al-Arus, with the authors and texts tied to them in the Dictionaries Browser.",
+      "ur": "کتاب العین، الصحاح، مقاییس اللغۃ، المحکم، لسان العرب، القاموس المحیط اور تاج العروس، اور ان سے جڑے مؤلفین اور متون۔",
+      "fr": "Kitab al-Ayn, al-Sihah, Maqayis al-Lugha, al-Muhkam, Lisan al-Arab, al-Qamus al-Muhit et Taj al-Arus, avec les auteurs et les textes qui leur sont liés.",
+      "es": "Kitab al-Ayn, al-Sihah, Maqayis al-Lugha, al-Muhkam, Lisan al-Arab, al-Qamus al-Muhit y Taj al-Arus, con los autores y los textos vinculados a ellos.",
+      "tr": "Kitabü'l-Ayn, es-Sıhah, Mekayisü'l-Luga, el-Muhkem, Lisanü'l-Arab, el-Kamusü'l-Muhit ve Tacü'l-Arus; bunlarla bağlantılı müellifler ve metinlerle birlikte.",
+      "id": "Kitab al-'Ain, ash-Shihah, Maqayis al-Lughah, al-Muhkam, Lisan al-'Arab, al-Qamus al-Muhith dan Taj al-'Arus, beserta para penyusun dan teks yang terkait."
+    },
+    "seeds": ["work/kitab-al-ayn", "work/al-sihah-jawhari", "work/maqayis-al-lugha", "work/al-muhkam-ibn-sida", "work/lisan-al-arab", "work/al-qamus-al-muhit", "work/taj-al-arus", "work/mufradat-gharib-al-quran"],
+    "rels": ["authored_commented", "cited_in"],
+    "classes": null,
+    "layout": "force",
+    "limit": 15
+  },
+  {
+    "id": "muhaddithat",
+    "title": {
+      "ar": "المحدِّثات عبر القرون",
+      "en": "Women who transmitted hadith, across the centuries",
+      "ur": "صدیوں میں حدیث روایت کرنے والی خواتین",
+      "fr": "Les femmes qui ont transmis le hadith, au fil des siècles",
+      "es": "Las mujeres que transmitieron el hadiz, a través de los siglos",
+      "tr": "Yüzyıllar boyunca hadis rivayet eden kadınlar",
+      "id": "Para perempuan periwayat hadis dari abad ke abad"
+    },
+    "lede": {
+      "ar": "من عائشة ومعاذة العدوية إلى كريمة المروزية وتقية بنت غيث وزينب بنت مكي وزينب بنت الكمال: من سمعن منه ومن سمع منهن.",
+      "en": "From Aisha and Mu'adha al-Adawiyya to Karima al-Marwaziyya, Taqiyya bint Ghayth, Zaynab bint Makki and Zaynab bint al-Kamal: those they heard from and those who heard from them.",
+      "ur": "عائشہ اور معاذہ عدویہ سے کریمہ مروزیہ، تقیہ بنت غیث، زینب بنت مکی اور زینب بنت الکمال تک: جن سے انھوں نے سنا اور جنھوں نے ان سے سنا۔",
+      "fr": "D'Aïcha et Mu'adha al-Adawiyya à Karima al-Marwaziyya, Taqiyya bint Ghayth, Zaynab bint Makki et Zaynab bint al-Kamal : ceux qu'elles ont entendus et ceux qui les ont entendues.",
+      "es": "De Aisha y Mu'adha al-Adawiyya a Karima al-Marwaziyya, Taqiyya bint Ghayth, Zaynab bint Makki y Zaynab bint al-Kamal: de quiénes oyeron y quiénes oyeron de ellas.",
+      "tr": "Aişe ve Muaze el-Adeviyye'den Kerime el-Merveziyye, Takıyye bint Gays, Zeyneb bint Mekki ve Zeyneb bint el-Kemal'e: kimlerden dinledikleri ve kendilerinden kimlerin dinlediği.",
+      "id": "Dari Aisyah dan Mu'adzah al-Adawiyyah hingga Karimah al-Marwaziyyah, Taqiyyah binti Ghaits, Zainab binti Makki dan Zainab binti al-Kamal: dari siapa mereka mendengar dan siapa yang mendengar dari mereka."
+    },
+    "seeds": ["person/aisha", "person/muadha-al-adawiyya", "person/karima-al-marwaziyya", "person/taqiyya-bint-ghayth-al-armanaziyya", "person/zaynab-bint-makki", "person/zaynab-bint-al-kamal", "person/zaynab-bint-ismail-ibn-al-khabbaz"],
+    "rels": ["teacher_student"],
+    "classes": "person",
+    "layout": "force",
+    "limit": 20
+  },
+  {
+    "id": "andalus",
+    "title": {
+      "ar": "علماء الأندلس وشبكاتهم",
+      "en": "The scholars of al-Andalus and their networks",
+      "ur": "اندلس کے علما اور ان کے روابط",
+      "fr": "Les savants d'al-Andalus et leurs réseaux",
+      "es": "Los sabios de al-Ándalus y sus redes",
+      "tr": "Endülüs âlimleri ve ağları",
+      "id": "Para ulama Andalusia dan jaringan mereka"
+    },
+    "lede": {
+      "ar": "ابن عبد البر وابن حزم وابن رشد وأبو حيان والشاطبي، ومعهم الزهراوي وعباس بن فرناس والزرقالي وابن زهر وابن البيطار: الشيوخ والتلاميذ والمؤلفات.",
+      "en": "Ibn Abd al-Barr, Ibn Hazm, Ibn Rushd, Abu Hayyan and al-Shatibi, with al-Zahrawi, Abbas ibn Firnas, al-Zarqali, Ibn Zuhr and Ibn al-Baytar: teachers, students and works.",
+      "ur": "ابن عبد البر، ابن حزم، ابن رشد، ابو حیان اور شاطبی، اور ان کے ساتھ زہراوی، عباس بن فرناس، زرقالی، ابن زہر اور ابن البیطار: اساتذہ، شاگرد اور تصانیف۔",
+      "fr": "Ibn Abd al-Barr, Ibn Hazm, Ibn Rushd, Abou Hayyan et al-Chatibi, avec al-Zahrawi, Abbas ibn Firnas, al-Zarqali, Ibn Zuhr et Ibn al-Baytar : maîtres, élèves et œuvres.",
+      "es": "Ibn Abd al-Barr, Ibn Hazm, Ibn Rushd, Abu Hayyan y al-Shatibi, con al-Zahrawi, Abbas ibn Firnas, al-Zarqali, Ibn Zuhr e Ibn al-Baytar: maestros, discípulos y obras.",
+      "tr": "İbn Abdilber, İbn Hazm, İbn Rüşd, Ebu Hayyan ve Şatıbi; Zehravi, Abbas b. Firnas, Zerkali, İbn Zühr ve İbnü'l-Baytar ile birlikte: hocalar, talebeler ve eserler.",
+      "id": "Ibnu Abdil Barr, Ibnu Hazm, Ibnu Rusyd, Abu Hayyan dan asy-Syathibi, bersama az-Zahrawi, Abbas bin Firnas, az-Zarqali, Ibnu Zuhr dan Ibnu al-Baithar: guru, murid dan karya."
+    },
+    "seeds": ["person/ibn-abd-al-barr", "person/ibn-hazm", "person/ibn-rushd", "person/abu-hayyan-al-gharnati", "person/abu-ishaq-al-shatibi", "person/al-zahrawi", "person/abbas-ibn-firnas", "person/al-zarqali", "person/ibn-zuhr", "person/ibn-al-baytar"],
+    "rels": ["teacher_student", "influence", "authored_commented"],
+    "classes": null,
+    "layout": "force",
+    "limit": 15
+  }
+]

@@ -87,7 +87,8 @@ Founder decision of 3 December 2026 (ADR 0003, `docs/delegation/neo4j-graph-api-
 - **Instances:** two AuraDB Free instances created by the founder, `islam_museum_production` and `islam_museum_uat`, each loaded with the whole graph from `84d77a90f5b` on 3 December 2026: 93,517 nodes and 130,565 relationships, 46.8% and 32.6% of the Free limits.
 - **Waiting on the founder:** the four Neo4j secrets in each GitHub Environment, rotating the two instance passwords, then "Deploy the graph API to UAT" and "to production" (runbook sections 5 and 6). Until a Worker is deployed, nothing keeps an instance awake except syncs: AuraDB Free pauses after 72 hours without a write.
 - **Not verified until a deploy:** the Worker route on `api.islam.museum` beside the static API's bucket domain, the rate-limit binding, and the scheduled keep-alive.
-- **Stage 2, proposed:** the workbench on `/[lang]/graph/`, `llms.txt` and OpenAPI entries, and the page integrations (the bar on every record page is a `rewrites-all-pages` change held for the founder).
+- **Stage 2, built 3 Dec 2026:** The Living Archive, the workbench at `/[lang]/graph/workbench/` in seven languages (`site/public/shell/workbench.js` and `workbench.css`, five vendored MIT libraries under `site/public/vendor/`, five curated exhibits in `site/src/data/workbench-presets.json`), linked from the Connections explorer. Checked against the local Worker and mirror: the four views, the filters, one more hop, hide and prune, export, Arabic right to left and a 390-pixel screen. It stays hidden until the graph service answers, so it is safe to deploy the site before the Worker.
+- **Held until the service is live:** the "Trace lineage and connections" chip on record pages and the link from perspectives blocks (one plain file, `site/public/shell/entity.js`); `llms.txt` and the OpenAPI description; a header menu entry (a `rewrites-all-pages` change, the founder's timing).
 
 ## The local harvest (outside the repo)
 

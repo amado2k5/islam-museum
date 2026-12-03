@@ -1,0 +1,171 @@
+---
+// The Living Archive: the research workbench over the museum's graph service (docs/adr/0003, docs/engineering/93).
+//
+// What is static, and read without JavaScript or the graph service: what the workbench is for, and the curated
+// exhibits, each with links to its records' own pages. That part is indexed by search (data-pagefind-body).
+// What needs both: the workbench below it (site/public/shell/workbench.js and workbench.css, plain files loaded by
+// this page only), which stays hidden until the graph service answers its health check. The Connections explorer
+// (/<lang>/graph/) draws any record's neighbours from static files and is linked from here as the way in without it.
+//
+// The one address the script calls is in data-api: /v1/graph/ on the API host. In UAT the site Worker's host rewrite
+// turns it into the UAT API host, like every other link to the API.
+import BaseLayout from "../../../../layouts/BaseLayout.astro";
+import PageHeader from "../../../../components/PageHeader.astro";
+import { ui, LANGS, type Lang } from "../../../../lib/i18n";
+import { byId, href, labelOf } from "../../../../lib/graph";
+import { createHash } from "node:crypto";
+import { readFileSync } from "node:fs";
+import { repoPath } from "../../../../lib/paths";
+import basemap from "../../../../data/basemap-world.json";
+import presets from "../../../../data/workbench-presets.json";
+
+export function getStaticPaths() { return LANGS.map((lang) => ({ params: { lang }, props: { lang } })); }
+const { lang } = Astro.props as { lang: Lang };
+const T = ui(lang);
+const W = T.workbench;
+const dir = lang === "ar" || lang === "ur" ? "rtl" : "ltr";
+const API = "https://api.islam.museum/v1/graph";
+// The two plain files are named with a hash of their content, so a page is always run by the script it was built with.
+const assetVersion = (file: string) => createHash("sha256").update(readFileSync(repoPath("site", "public", "shell", file))).digest("hex").slice(0, 10);
+const REL_GROUPS = ["teacher_student", "authored_commented", "refuted_debated", "influence", "cited_in", "located_in", "family", "affiliation"];
+
+const shown = (presets as any[]).map((p) => ({
+  id: p.id as string,
+  title: (p.title[lang] ?? p.title.en) as string,
+  lede: (p.lede[lang] ?? p.lede.en) as string,
+  records: (p.seeds as string[]).map((id) => byId.get(id)).filter(Boolean) as any[],
+}));
+const config = {
+  lang, dir, t: W, classes: T.class,
+  presets: Object.fromEntries((presets as any[]).map((p) => [p.id, { seeds: p.seeds, rels: p.rels, classes: p.classes, layout: p.layout, limit: p.limit }])),
+};
+---
+<BaseLayout lang={lang} title={W.title} description={W.lede} path={`/${lang}/graph/workbench/`}>
+  <link rel="stylesheet" href={`/shell/workbench.css?v=${assetVersion("workbench.css")}`} slot="head" />
+  <PageHeader title={W.title} lede={W.lede} crumbs={[{ label: T.nav.home, href: `/${lang}/` }, { label: T.graph.title, href: `/${lang}/graph/` }, { label: W.title }]} crumbsLabel={T.entity.breadcrumb} />
+
+  <div class="wrap" style="padding-block:20px 30px">
+    <p class="ui muted" data-wb-offline hidden role="status">{W.offline} <a href={`/${lang}/graph/`}>{W.open_constellation}</a></p>
+
+    <div class="wb ui" data-workbench data-api={API} hidden data-pagefind-ignore>
+      <section class="wb-top" aria-label={W.presets_title}>
+        <div class="wb-presets">
+          {shown.map((p) => <button type="button" class="wb-preset" data-wb-preset={p.id}>{p.title}</button>)}
+        </div>
+        <form class="wb-form" data-wb-form role="search">
+          <fieldset>
+            <legend>{W.mode}</legend>
+            <label><input type="radio" name="wb-mode" value="explore" data-wb-mode checked /> {W.mode_explore}</label>
+            <label><input type="radio" name="wb-mode" value="trace" data-wb-mode /> {W.mode_trace}</label>
+            <label><input type="radio" name="wb-mode" value="term" data-wb-mode /> {W.mode_term}</label>
+          </fieldset>
+          {[["root", W.root_label, "explore"], ["from", W.from_label, "trace"], ["to", W.to_label, "trace"], ["term", W.term_label, "term"]].map(([name, label, when]) => (
+            <label class="wb-field" data-wb-when={when}>
+              <span>{label}</span>
+              <input type="text" data-wb-input={name} data-id="" dir="auto" autocomplete="off" placeholder={W.search_placeholder} role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls={`wb-suggest-${name}`} />
+              <ul class="wb-suggest" id={`wb-suggest-${name}`} data-wb-suggest={name} role="listbox" aria-label={W.suggestions} hidden></ul>
+            </label>
+          ))}
+          <label class="wb-field" data-wb-when="explore"><span>{W.depth}</span>
+            <select data-wb-depth><option value="1">1</option><option value="2" selected>2</option><option value="3">3</option></select>
+          </label>
+          <label class="wb-field" data-wb-when="trace"><span>{W.max_hops}</span>
+            <select data-wb-hops>{[2, 3, 4, 5, 6].map((n) => <option value={n} selected={n === 5}>{n}</option>)}</select>
+          </label>
+          <label class="wb-field" data-wb-when="trace"><span>{W.path_mode}</span>
+            <select data-wb-pm><option value="shortest">{W.path_shortest}</option><option value="all_shortest">{W.path_all}</option><option value="scholarly_chain">{W.path_scholarly}</option></select>
+          </label>
+          <label data-wb-when="trace"><input type="checkbox" data-wb-verified /> {W.verified_only}</label>
+          <button type="submit" class="btn btn-lapis">{W.go}</button>
+        </form>
+      </section>
+
+      <div class="wb-drawer-toggles">
+        <button type="button" class="wb-mini" data-wb-open="left">{W.filters}</button>
+        <button type="button" class="wb-mini" data-wb-open="right">{W.inspector}</button>
+      </div>
+
+      <div class="wb-body">
+        <aside class="wb-left" aria-label={W.filters}>
+          <button type="button" class="wb-mini wb-close" data-wb-close>{W.close}</button>
+          <h2 class="wb-h">{W.filters}</h2>
+          <div class="wb-group"><h3>{W.view}</h3>
+            <div class="wb-chips">
+              {[["network", W.view_network], ["chain", W.view_chain], ["map", W.view_map], ["table", W.view_table]].map(([v, label]) => <button type="button" class="wb-mini" data-wb-setview={v} aria-pressed={v === "network" ? "true" : "false"}>{label}</button>)}
+            </div>
+          </div>
+          <div class="wb-group" data-wb-layouts><h3>{W.layout}</h3>
+            <div class="wb-chips">
+              {[["tree", W.layout_tree], ["force", W.layout_force], ["rings", W.layout_rings]].map(([v, label]) => <button type="button" class="wb-mini" data-wb-setlayout={v} aria-pressed={v === "force" ? "true" : "false"}>{label}</button>)}
+            </div>
+          </div>
+          <div class="wb-group"><h3>{W.classes}</h3><div class="wb-chips" data-wb-classes></div></div>
+          <div class="wb-group"><h3>{W.relations}</h3>
+            <div class="wb-chips">
+              {REL_GROUPS.map((r) => <button type="button" class="wb-mini" data-wb-rel={r} aria-pressed="false">{W[`rel_${r}`]}</button>)}
+            </div>
+          </div>
+          <div class="wb-group"><h3>{W.century}</h3>
+            <svg class="wb-hist" data-wb-hist viewBox="0 0 210 40" preserveAspectRatio="none" role="img" aria-label={W.century}></svg>
+            <div class="wb-range">
+              <span data-wb-cspan></span>
+              <label>{W.century_from} <input type="range" data-wb-cmin min="1" max="15" value="1" step="1" /></label>
+              <label>{W.century_to} <input type="range" data-wb-cmax min="1" max="15" value="15" step="1" /></label>
+              <label><input type="checkbox" data-wb-undated checked /> {W.undated}</label>
+            </div>
+          </div>
+        </aside>
+
+        <div class="wb-stage">
+          <p class="wb-status" data-wb-status role="status" aria-live="polite"></p>
+          <div class="wb-view" data-wb-view="network"><div class="wb-canvas" data-wb-canvas role="img" aria-label={W.canvas_label}></div></div>
+          <div class="wb-view" data-wb-view="chain" hidden></div>
+          <div class="wb-view" data-wb-view="map" hidden>
+            <p class="wb-muted" data-wb-map-none hidden>{W.map_none}</p>
+            <svg class="wb-map" data-wb-map viewBox={basemap.viewBox} role="img" aria-label={W.view_map}>
+              <g class="wb-land">{basemap.paths.map((p: { d: string }) => <path d={p.d} />)}</g>
+              <g data-wb-map-layer></g>
+            </svg>
+            <p class="wb-muted">{W.map_legend} {basemap.credit}.</p>
+          </div>
+          <div class="wb-view" data-wb-view="table" hidden></div>
+          <div class="wb-tools" data-wb-tools hidden>
+            <span class="wb-muted" style="margin:0">{W.export}:</span>
+            {[["png", W.export_png], ["svg", W.export_svg], ["json-ld", W.export_jsonld], ["graphml", W.export_graphml], ["csv", W.export_csv], ["bibtex", W.export_bibtex]].map(([f, label]) => <button type="button" class="wb-mini" data-wb-export={f}>{label}</button>)}
+            <button type="button" class="wb-mini" data-wb-share>{W.share}</button>
+            <button type="button" class="wb-mini" data-wb-showhidden hidden></button>
+            <button type="button" class="wb-mini" data-wb-reset>{W.reset}</button>
+            <span class="wb-commit" data-wb-commit></span>
+          </div>
+        </div>
+
+        <aside class="wb-right" aria-label={W.inspector}>
+          <button type="button" class="wb-mini wb-close" data-wb-close>{W.close}</button>
+          <div data-wb-inspector aria-live="polite"><h2 class="wb-h">{W.inspector}</h2><p class="wb-muted">{W.inspector_empty}</p></div>
+        </aside>
+      </div>
+      <div class="wb-menu" data-wb-menu role="menu" aria-label={W.menu} hidden></div>
+    </div>
+
+    <section class="wb-static reading ui-body" data-pagefind-body>
+      <p>{W.static_note} <a href={`/${lang}/graph/`}>{W.open_constellation}</a></p>
+      <h2>{W.presets_title}</h2>
+      <ul class="wb-static-presets">
+        {shown.map((p) => (
+          <li>
+            <h3>{p.title}</h3>
+            <p>{p.lede}</p>
+            <p class="ui wb-needs-service"><button type="button" class="wb-mini" data-wb-preset={p.id}>{W.preset_open}</button></p>
+            <details>
+              <summary>{W.preset_records}</summary>
+              <ul>{p.records.map((n) => <li><a href={href(lang, n.id)}>{labelOf(n, lang)}</a></li>)}</ul>
+            </details>
+          </li>
+        ))}
+      </ul>
+    </section>
+  </div>
+
+  <script type="application/json" id="wb-config" set:html={JSON.stringify(config).replace(/</g, "\\u003c")}></script>
+  <script is:inline src={`/shell/workbench.js?v=${assetVersion("workbench.js")}`} defer></script>
+</BaseLayout>

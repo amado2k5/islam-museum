@@ -56,7 +56,7 @@ npm run neo4j:sync -- --env-file <file> --audit                   # what the dat
 ```
 
 - **Connection**: `NEO4J_URI`, `NEO4J_USERNAME`, `NEO4J_PASSWORD`, `NEO4J_DATABASE`, from the environment or from `--env-file`. The credentials file Aura offers for download has exactly these keys. An Aura database is named after its instance, not `neo4j`.
-- **Memory**: the compile needs `NODE_OPTIONS=--max-old-space-size=12288` (about 9 GB and four to five minutes on 90,000 records, without prose).
+- **Memory**: the compile fits in an 8 GB heap (about 9 GB resident, four to five minutes on 90,000 records, without prose); the workflow gives it 12 GB. On a machine whose npm configuration sets `node-options`, an exported `NODE_OPTIONS` is ignored by `npm run`: set `npm_config_node_options` instead.
 - **Incremental**: every node stores the hash of its row and the hash of its outgoing edges. A run reads the hashes, writes the nodes whose row changed, rewrites the edges of the records whose outgoing side changed, and deletes what left git. Nothing changed: nothing written (about ten seconds after the compile).
 - **Safe to repeat**: edges are MERGEd on a key and stamped with the run; a rewritten record's edges without the stamp are pruned. A run that stops half way is finished by the next.
 - **Mass-delete guard**: a run that would delete more than 2% of the database (and more than 50 nodes) stops before deleting. `--allow-mass-delete` is the deliberate override.
@@ -127,7 +127,7 @@ docker compose -f docker/neo4j/docker-compose.yml up -d --wait
 ```
 
 ```bash
-NODE_OPTIONS=--max-old-space-size=12288 npm run neo4j:sync -- --env-file docker/neo4j/local.env --mode full_reconcile
+npm run neo4j:sync -- --env-file docker/neo4j/local.env --mode full_reconcile
 ```
 
 ```bash
@@ -180,3 +180,28 @@ All `GET`, all with `lang` (`ar` default, `en`, `ur`, `tr`, `id`, `fr`, `es`); a
 - Every statement is fixed text in `cypher.js`; values travel as parameters; the two things ever written into a statement (a hop count, relationship type names) are checked against a range and against the vocabulary, and again against a pattern. `workers/graph-api/test/cypher.test.mjs` fails if the Worker gains a second write.
 - The database's own error text is never passed to a caller.
 - The content rules of `AGENTS.md` are enforced where content is written (the validator, before a record reaches `main`); the projection adds no text of its own.
+
+## 12. The workbench: The Living Archive
+
+`/[lang]/graph/workbench/` (`site/src/pages/[lang]/graph/workbench/index.astro`), in seven languages, linked from the Connections explorer (`/[lang]/graph/`). Built 3 December 2026; like the service it calls, **not live until deployed**.
+
+- **Static part** (read without JavaScript, indexed by search): what the workbench is for, and the five curated exhibits of `site/src/data/workbench-presets.json`, each with links to its records' own pages.
+- **The workbench** (`site/public/shell/workbench.js`, `workbench.css`; plain files, not bundled, loaded by this page only): hidden until `GET /v1/graph/health` answers `ok`. If it does not, the page says so and points at the Connections explorer, which works from static files. So the site can be deployed before the Worker.
+- **What it calls:** only the address in the page's `data-api` attribute, `https://api.islam.museum/v1/graph` (in UAT the site Worker's host rewrite makes it the UAT API host). No credentials, no referrer, no cookie, nothing stored on the device; the view's state is in the page address. `scripts/workbench.test.ts` pins all of that.
+- **Three questions:** a record's neighbourhood (1 to 3 hops), a road between two records (shortest, every shortest, a chain of learning; optionally only links with their own source), a term's surroundings. A fourth, the recorded positions on a contested matter, opens from an address (`?mode=viewpoints&topic=<id>`).
+- **Four views of the same answer:** the network (tree, clusters or rings), the chain of evidence (each step a placard with its citation), journeys on the map (a person's places of birth, residence, travel and death, joined), and a sortable table, which is also the keyboard and screen-reader reading of the network.
+- **Working on the graph:** filters by kind of record, relation group and Hijri century (a histogram of what is loaded, and the two ends of the span); double-click or "Show one more hop" to grow from a record without moving what is placed; the record's menu (right click, long press, or the Actions list in the reading panel): make it the centre, pin, hide, hide its branch, find a road from here, copy a citation.
+- **Export:** PNG and SVG of the canvas with a footer (licence, address, commit), and JSON-LD, GraphML, CSV and BibTeX of the visible records through `/v1/graph/export`. "Copy a link to this view" copies the address, which holds the whole state.
+- **The five libraries** are vendored unmodified from the npm registry (3 December 2026), loaded from this site only when the network is first drawn, about 813 KB before compression:
+
+| File under `site/public/vendor/` | npm package and version | File in the package | Licence | Bytes | SHA-256 |
+|---|---|---|---|---|---|
+| `cytoscape-3.35.0.min.js` | `cytoscape@3.35.0` | `dist/cytoscape.min.js` | MIT | 442,752 | `71fa9ebec21a7ca2c40cff6aacc30d1f6464e363662ad4b2c197e1adc770cd94` |
+| `cytoscape-dagre-4.1.0.min.js` | `cytoscape-dagre@4.1.0` | `dist/cytoscape-dagre.min.js` | MIT | 45,684 | `001b3542c717f2084177aa58b73879986c2d2406017fa63968980677c056f279` |
+| `layout-base-2.0.1.js` | `layout-base@2.0.1` | `layout-base.js` | MIT | 147,958 | `ec15ab5df9af3f20708f4faab994accf91cda71848cd5bb10a23432cc50b6745` |
+| `cose-base-2.2.0.js` | `cose-base@2.2.0` | `cose-base.js` | MIT | 118,906 | `7cae9509bd36235a63a85e71c8d9fa2cd0bc1d0c1ecc5b5a737976f39d040ddf` |
+| `cytoscape-fcose-2.2.0.js` | `cytoscape-fcose@2.2.0` | `cytoscape-fcose.js` | MIT | 57,239 | `4b1cab218d74996aa59cd8473f9239cc6398b8c1774d84d7e59ad9a68959cb57` |
+
+**To run it locally** (three terminals, or the two temporary entries described in the pull request): the mirror (section 8), the Worker (`cd workers/graph-api && npx wrangler dev -c wrangler.toml --local --port 8799`), the site (`cd site && NODE_OPTIONS=--max-old-space-size=12288 npx astro dev --port 4323`), then `http://localhost:4323/en/graph/workbench/?api=http://127.0.0.1:8799/v1/graph`. The `?api=` override is honoured only on a page served from `localhost` and only for a local `/v1/graph` address.
+
+**Held until the service is live** (`docs/delegation/neo4j-graph-api-proposal.md` section 4): the chip on record pages, the link from perspectives blocks, `llms.txt` and the OpenAPI description, and a header menu entry.

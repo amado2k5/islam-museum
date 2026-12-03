@@ -34,14 +34,15 @@ The decision is recorded as `docs/adr/0003-graph-query-service.md`.
 
 Not touched in stage 1: `site/`, `data/`, `content/`, `schema/`, `i18n/`, the validator, any existing workflow or Worker.
 
-## 4. Stage 2: proposed, not built
+## 4. Stage 2: the workbench (built 3 December 2026) and what is still held
 
-The workbench and the public discovery files, to land after the founder has deployed the Worker (so no public file names an address that does not answer):
+**Built, in its own pull request:** The Living Archive at `/[lang]/graph/workbench/` (not `/explore/network`: the site's addresses are `/[lang]/<name>/`, and `/[lang]/network/` is the affiliates page), in seven languages, right to left for Arabic and Urdu. The page's static part (what the workbench is for, the five curated exhibits with links to their records) reads without JavaScript and is indexed by search; the workbench itself stays hidden until the graph service answers its health check, so the page is safe to deploy before the Worker. Plain files, no bundle change: `site/public/shell/workbench.js`, `workbench.css`, five vendored MIT libraries. `scripts/workbench.test.ts` holds the script to the one address it may call. `scripts/check-static.ts` is unchanged in what it checks.
 
-- The workbench as an extension of the existing constellation page `/[lang]/graph/` (the specification's `/explore/network`: `/[lang]/network/` is already the affiliates page), in seven languages, right-to-left for Arabic and Urdu, readable without JavaScript.
-- An allowance in `scripts/check-static.ts` for calls to `/v1/graph/` on the API host, and only that.
-- `llms.txt`, the OpenAPI description, the developers page, `docs/site/browsers.md` and the plan index.
-- **Held for the founder:** the "Trace lineage and connections" bar on every record page rewrites every page of the site (a `rewrites-all-pages` deploy); and the "View scholarly network" toggle inside the Viewpoints sections. Each needs his word on timing.
+**Still held**, to land after the founder has deployed the Worker (so no public file names an address that does not answer):
+
+- `llms.txt`, the OpenAPI description and the developers page.
+- The "Trace lineage and connections" chip on record pages and the "See the scholars behind these positions" link on records with a perspectives block. Both can be added in the plain file `site/public/shell/entity.js` (one upload, not a rewrite of every page); the words are already in `i18n/` (`workbench.trace_bar`, `workbench.viewpoints_network`).
+- **For the founder's timing:** an entry in the header menu, which rewrites every page of the site (a `rewrites-all-pages` deploy).
 
 ## 5. Judgements made in the build
 

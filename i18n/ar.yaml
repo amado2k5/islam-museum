@@ -11625,3 +11625,122 @@ tanmiya:
       title: 'المؤسسات'
       desc: 'الأكاديميات وشبكات الامتياز وبوابات الإفتاء والقنوات التي يُدرَّس بها المنهج ويُناقَش في العالم الإسلامي.'
     curated: 'سجلات منتقاة'
+workbench:
+  title: الشبكة المعرفية
+  nav: الشبكة المعرفية
+  lede: "تتبَّع كيف تتصل سجلات المتحف بعضها ببعض: شيوخ العالِم وتلاميذه، والطريق بين شخصين، والمصطلح والنصوص التي تستعمله. كل رابط يذكر مصدره."
+  static_note: "تحتاج هذه الورشة إلى جافاسكربت وإلى خدمة الشبكة في المتحف. ومن دونهما تعرض هذه الصفحة المعارض المختارة، ويرسم مستكشف الروابط جيران أي سجل من ملفات ثابتة."
+  offline: "خدمة الشبكة لا تجيب الآن. مستكشف الروابط يعمل من دونها."
+  open_constellation: افتح مستكشف الروابط
+  presets_title: معارض مختارة
+  preset_open: افتح هذا المعرض
+  preset_records: سجلات هذا المعرض
+  mode: ما الذي تبحث عنه
+  mode_explore: استكشاف الجوار
+  mode_trace: تتبُّع صلة
+  mode_term: متابعة مصطلح
+  root_label: السجل في المركز
+  from_label: من
+  to_label: إلى
+  term_label: مصطلح أو مفهوم
+  search_placeholder: "اسم، مثل الشافعي"
+  suggestions: سجلات مطابقة
+  depth: عدد الخطوات
+  max_hops: أطول طريق بالخطوات
+  path_mode: نوع الطريق
+  path_shortest: الأقصر
+  path_all: كل الطرق القصرى
+  path_scholarly: سلسلة التلقي
+  verified_only: الروابط التي لها مصدرها الخاص فقط
+  go: اعرض
+  filters: التصفية
+  classes: أنواع السجلات
+  relations: العلاقات
+  rel_teacher_student: شيخ وتلميذ
+  rel_authored_commented: تأليف وشرح
+  rel_refuted_debated: ردّ ومناظرة
+  rel_influence: تأثُّر وتأثير
+  rel_cited_in: ذِكر في النصوص
+  rel_located_in: الأماكن
+  rel_family: القرابة
+  rel_affiliation: المذاهب والجماعات
+  century: القرون الهجرية
+  century_from: من القرن
+  century_to: إلى القرن
+  century_span: "من القرن {from} إلى القرن {to} هـ"
+  undated: سجلات بلا تاريخ
+  view: طريقة العرض
+  view_network: الشبكة
+  view_chain: سلسلة الأدلة
+  view_map: الرحلات على الخريطة
+  view_table: جدول
+  layout: الترتيب
+  layout_tree: شجرة
+  layout_force: تجمُّعات
+  layout_rings: حلقات
+  canvas_label: "شبكة السجلات المتصلة. يعرض الجدول السجلات والروابط نفسها."
+  inspector: لوحة القراءة
+  inspector_empty: اختر سجلًا أو رابطًا لتقرأه هنا.
+  open_entry: افتح صفحة السجل كاملة في المتحف
+  sources: المصادر
+  no_sources: "لم يُكتب على هذا الرابط مصدر خاص به؛ وهو قائم على مصادر سجله."
+  dates: التواريخ
+  ah: هـ
+  ce: م
+  ah_derived: السنة الهجرية محوَّلة من التاريخ الميلادي
+  century_n: "القرن {n} هـ"
+  degree: الروابط المسجَّلة
+  stub: سجل مطلوب، لا صفحة له بعد
+  actions: إجراءات
+  expand: أظهر خطوة أخرى
+  set_root: اجعله في المركز
+  pin: ثبِّته في مكانه
+  unpin: حرِّره
+  hide: أخفِه
+  prune: أخفِ فرعه
+  path_from: ابحث عن طريق من هنا
+  copy_citation: انسخ التوثيق
+  copied: نُسخ
+  export: تصدير
+  export_png: صورة PNG
+  export_svg: رسم SVG
+  export_jsonld: بيانات مترابطة JSON-LD
+  export_graphml: ملف شبكة GraphML
+  export_csv: جدول CSV
+  export_bibtex: المصادر BibTeX
+  share: انسخ رابط هذا العرض
+  reset: ابدأ من جديد
+  show_hidden: "أظهر المخفيّ وعدده {n}"
+  loading: جارٍ التحميل…
+  failed: تعذَّر تحميل الشبكة. حاول بعد قليل.
+  not_found: "لا سجل بهذا الاسم. جرِّب رسمًا آخر للاسم، أو معرِّفًا مثل person/al-shafii."
+  no_path: "لا صلة مسجَّلة في حدود {n} خطوات. الشبكة تحمل ما نصَّت عليه مصادرها إلى الآن."
+  path_found: "{n} خطوات"
+  strength_direct: صلة مباشرة
+  strength_mention: صلة عبر نصٍّ يذكر الطرفين
+  step: "الخطوة {n}"
+  truncated: "تظهر أولًا السجلات الأكثر روابط. ضيِّق التصفية لترى غيرها."
+  counts: "{nodes} سجلًا و{edges} رابطًا"
+  table_records: السجلات
+  table_links: الروابط
+  table_record: السجل
+  table_kind: النوع
+  table_century: القرن الهجري
+  table_degree: الروابط
+  table_from: من
+  table_relation: العلاقة
+  table_to: إلى
+  table_sources: المصادر
+  map_none: ليس لأيٍّ من هذه السجلات مكان له إحداثيات.
+  map_legend: "تصل الخطوط الشخص بأماكن مولده وإقامته ورحلته ووفاته المسجَّلة."
+  watermark: "islam.museum · البيانات CC0 · المصادر في العنوان أدناه"
+  graph_from: "الشبكة حسب الإيداع {commit}"
+  trace_bar: تتبَّع السند والروابط
+  trace_find: ابحث عن صلة بـ…
+  viewpoints_network: انظر العلماء أصحاب هذه الأقوال
+  viewpoints_title: الأقوال المسجَّلة
+  viewpoints_note: "يُعرض كل قول كما نصَّ عليه السجل، منسوبًا وموثَّقًا. والمتحف لا يرجِّح."
+  holders: القائلون به
+  tradition: الاتجاه
+  close: إغلاق
+  menu: قائمة هذا السجل
