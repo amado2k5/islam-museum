@@ -41,7 +41,7 @@ regions:
 born: { edtf: "1449", hijri: "0853", calendar: julian, precision: year, status: tradition, note: "al-Zirikli, al-A'lam vol. 1 p. 76: 853 AH = 1449 CE {cite:al-aalam vol. 1 p. 76}", sources: [source/al-aalam] }
 died: { edtf: "1516", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-A'lam" }
 relations:
-  - { type: born_in, target: place/tripoli-al-sham, confidence: medium, note: "Born at Tripoli of the Levant (طرابلس الشام) per al-Zirikli, al-A'lam vol. 1 p. 76; the earlier link to Tripoli in Greece was a mismatch.", sources: [source/al-aalam] }
+  - { type: born_in, target: place/tripoli-al-sham, confidence: medium, note: "Born at Tripoli of the Levant ⁦(طرابلس الشام)⁩ per al-Zirikli, al-A'lam vol. 1 p. 76; the earlier link to Tripoli in Greece was a mismatch.", sources: [source/al-aalam] }
 provenance:
   layer: own-research
   source: الموسوعة الفقهية الكويتية، نسخة نور بوك، ملحق تراجم الفقهاء، ص 7508 من المسح
