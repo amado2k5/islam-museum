@@ -2,18 +2,18 @@
 id: concept/dimagh
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/dimagh.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/dimagh.md}
 ---
 
-## Seçim ve baskı
-Seçim: En iyileri kuşların, özellikle dağ kuşlarının beyinleridir ve dört vücutlu beyinler arasında devenin beyni, ardından buzağının beyni {cite:canon-ibn-sina-print-v1 p.436} bulunur. Mizaç: Soğuk ve nemli {cite:canon-ibn-sina-print-v1 p.437}.
+## Seçim ve Mizaç
+Bunların en iyileri kuş beyinleridir, özellikle dağ kuşlarının; dört ayaklı hayvanlar arasında devenin beyni buzağının beynidir {cite:canon-ibn-sina-print-v1 p.436}. Mizaç: Serin ve nemli {cite:canon-ibn-sina-print-v1 p.437}.
 
 ## Fiiller ve Özellikler
-Balgam ve kaba humorlar {cite:canon-ibn-sina-print-v1 p.437} üretir.
+Kalın balgam ve karışıklık oluşturur {cite:canon-ibn-sina-print-v1 p.437}.
 
 ## Üyelerin Faydaları
-Baş organları: Tavuk beyni hiatal burun kanamaları için faydalıdır ve deve beyni, kurutulup şarap sirkesi ile sulandırıldığında epilepsi için faydalıdır {cite:canon-ibn-sina-print-v1 p.437}.
-Gıda organları: Sindirir ve isteği giderir, mezelerle birlikte yenir, sindirimi yavaştır ve mideyi tüketir {cite:canon-ibn-sina-print-v1 p.437}.
-Organları sallayın: çömelme tümörü ilaçlarından {cite:canon-ibn-sina-print-v1 p.437} karın ve ördek beynini yumuşatın.
-Zehirler: Beyinler, hayvanları yemek yediklerinde toksinleri sulamak ve kurutmak için uygundur {cite:canon-ibn-sina-print-v1 p.437}.
+Baş: tavuk beyni, zarın burun kanamasına yardımcı olur; Kurutulup şarap sirkesi ile verilen deve beyni, epilepsi tedavisine yardımcı olur {cite:canon-ibn-sina-print-v1 p.437}.
+Yiyecekler: ağır sindirim içerir, mide bulantısı yapar, iştahı azaltır, baharatlarla tüketilmelidir ve mideye yapışır {cite:canon-ibn-sina-print-v1 p.437}.
+Dışkı organları: Karın yumuşaması; ördek beyni anal şişkinlik tedavilerinden biridir {cite:canon-ibn-sina-print-v1 p.437}.
+Zehirler: Beyin, sarhoşken toksinlere ve tüketildiğinde hayvan ısırıklarına karşı faydalıdır {cite:canon-ibn-sina-print-v1 p.437}.

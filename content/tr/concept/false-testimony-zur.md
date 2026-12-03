@@ -2,8 +2,8 @@
 id: concept/false-testimony-zur
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/false-testimony-zur.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/false-testimony-zur.md}
 ---
 ## Tanım ve Karar
 Yanlış tanıklık, bir kişiye zarar vermek, para almak, yasak olanı kabul etmek veya yasak olanı yasaklamak gibi yalanlara yol açan sahte tanıklıktır. Bunun büyük günahlar arasında olduğu ve dini olarak yasak olduğu konusunda tartışma yoktur. Allah, 'Putlardan ve yalan söylemlerden kaçının' dediği gibi, putlara karşı yasakla birlikte bunu yasaklamıştır. Peygamber'in rivayetine göre, yalan tanıklığı Allah'la ortaklarla birleştirmekle eşitlemiş ve şöyle demiştir: 'Gerçekten de yalan söylem ve sahte tanıklıktır.' {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.10225} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.10226}
@@ -24,3 +24,6 @@ Intikam veya hudud tanıkları hükümden sonra ve ceza tamamlanmadan önce geri
 
 ## Yanlış Tanıklığın Tövbesi
 Hanefiler, Şafiiler, Hanbaliler ve Ebu Savr, sahte bir şahit tövbe ederse ve tövbesi ortaya çıkarsa, doğruluğu ve adaleti ortaya çıkarsa, onun tanıklığının kabul edildiğini savunmuştur; bu, İmran Suresi'ndeki (89) 'Tövbe edip ıslah edenler hariç' sözüne dayanarak kabul edilir. Ve hadis hakkında: 'Günahtan tövbe eden, günahsız olan gibidir.' Bunun onlara en kısa göründüğü süre bir yıldır. El-Babarti altı ay dedi ve doğru görüş onun hakime devredildiğidir. Maliki okulu şöyle derdi: Eğer görünürdeki doğruluk yalan ifade etmekse, sonrasında tanıklığı kabul edilmez; eğer değilse, kabul hakkında iki görüş vardır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.10231} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.10232}
+
+## İslami İçerik Ansiklopedisi'nde
+Kart, sahibine ve topluma büyük zarar veren büyük bir yanlış tanıklık olarak kabul edilir ve onu bir ruhu öldürmek, para almak, yasak olanı kabul etmek veya yasal olanı yasaklamak gibi yanlış sonuçlara ulaşmayı amaçlayan yanlış tanıklık olarak tanımlar. {cite:islamenc 114/22499}
