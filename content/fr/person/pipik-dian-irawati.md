@@ -2,25 +2,25 @@
 id: person/pipik-dian-irawati
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/pipik-dian-irawati.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/pipik-dian-irawati.md}
 ---
 
 ## Résumé
 
-Pipik Dian Irawati Popon, connue sous le nom d'Umi Pipik (« Mère Pipik »), est une prédicatrice indonésienne, née le 26 novembre 1977 à Semarang, Java Central{cite:wikipedia-pipik-dian-irawati-id}. Elle a commencé comme mannequin, actrice et chanteuse, a épousé le prédicateur Jeffry Al Buchori en 1999, et après sa mort dans un accident en 2013, elle a repris elle-même sa prédication, devenant l'une des prédicatrices les plus connues d'Indonésie{cite:wikipedia-pipik-dian-irawati-id}.
+Tante Diane Irawati Bobon, connue sous le surnom d'« Omi Bik » (Mère de la tante), est une pasteure indonésienne, née le 26 novembre 1977 à Semarang, Java central{cite:wikipedia-pipik-dian-irawati-id}. Elle a commencé sa carrière comme mannequin, actrice et chanteuse, et a épousé le prédicateur Jeffrey Al-Bukhari en 1999. Après la mort de Jeffrey Al-Bukhari dans un accident en 2013, elle a personnellement pris le parti de Jeffrey et est devenue l'une des prédicatrices les plus célèbres d'Indonésie{cite:wikipedia-pipik-dian-irawati-id}.
 
-## Débuts et mariage
+## Origines et mariage
 
-Irawati a posé pour le magazine Aneka de 1995 à 1997, a joué dans des séries et des films, et à partir de 2010 a chanté avec le groupe vocal religieux Fatimah Voice {cite:wikipedia-pipik-dian-irawati-id}. Elle a épousé le prédicateur Jeffry Al Buchori, connu sous le nom d'Uje, en 1999, et ils ont eu quatre enfants {cite:wikipedia-pipik-dian-irawati-id}. Uje était l'une des jeunes prédicatrices les plus célèbres d'Indonésie, et à cette époque, Irawati était connue comme son épouse et une soutenante de son travail {cite:wikipedia-pipik-dian-irawati-id}.
+Irawati a travaillé comme mannequin pour le magazine Anika de 1995 à 1997, a joué dans des séries télévisées et des films, et depuis 2010 a rejoint le groupe vocal « Fatima Voice »{cite:wikipedia-pipik-dian-irawati-id}. Le prédicateur Jeffrey Al-Bukhari, surnommé « Oji », s'est marié en 1999 et a eu quatre enfants.{cite:wikipedia-pipik-dian-irawati-id}. Oji était l'un des jeunes avocats les plus célèbres d'Indonésie, et Irawati devint célèbre durant ces années en tant qu'épouse et soutien de son activisme{cite:wikipedia-pipik-dian-irawati-id}.
 
-## Le tournant vers la prédication
+## Conversion vers le plaidoyer
 
-Jeffry Al Buchori est décédé le 26 avril 2013 dans un accident de moto dans le sud de Jakarta {cite:wikipedia-pipik-dian-irawati-id}. Après sa mort, Irawati a commencé à donner elle-même des cours et des conférences, lors d'assemblées féminines et lors de tournées de prédication à travers l'Indonésie ; elle est devenue connue sous le nom d'Umi Pipik, et ses leçons ont été diffusées sur Instagram, TikTok et YouTube en tant qu'héritière des prédications de son mari et mère spirituelle pour son public {cite:wikipedia-pipik-dian-irawati-id}.
+Jeffrey Al-Bukhari est décédé le 26 avril 2013, à la suite d'un accident de moto dans le sud de Jakarta{cite:wikipedia-pipik-dian-irawati-id}. Après sa mort, Irawati a commencé à donner elle-même des cours et des conférences lors de conseils féminins et de voyages missionnaires à travers l'Indonésie, surnommée « Omi Bebek ». Ses leçons ont été diffusées sur Instagram, TikTok et YouTube en tant qu'héritière de l'invitation de son mari et en mère spirituelle pour son public{cite:wikipedia-pipik-dian-irawati-id}.
 
-## Impact et audience
+## Impact et public
 
-Irawati compte parmi les femmes prédicatrices les plus en vue d'Indonésie : environ 3,3 millions de comptes Instagram et 1,3 million de comptes TikTok l'ont suivie dans une étude de 2025 — des chiffres de plateforme qui changent constamment et ne sont pas présentés par le musée comme des faits fixes {cite:wikipedia-pipik-dian-irawati-id}.
+Irawati est l'une des défenseures les plus en vue en Indonésie ; elle compte environ 3,3 millions de comptes Instagram et 1,3 million d'abonnés TikTok selon une étude de 2025 ; les chiffres de cette plateforme en constante évolution montrent que le musée ne fournit pas de faits fixes{cite:wikipedia-pipik-dian-irawati-id}.
 
 ## Références
 

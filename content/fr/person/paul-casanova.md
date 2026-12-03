@@ -2,11 +2,11 @@
 id: person/paul-casanova
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/paul-casanova.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/paul-casanova.md}
 ---
 ## Résumé
-Paul Casanova, orientaliste français qui enseigna la langue et la littérature arabes au Collège de France puis à l'Université égyptienne, écrivit *Muhammad et la fin du monde*. {cite:al-islam-kama-yarahu-al-urubiyyun-azhar p. 78}
+Paul Casanova, orientaliste français qui a étudié la langue et la littérature arabes à la Faculté de français puis à l'Université d'Égypte, a écrit le livre *Muhammad et la fin du monde*. {cite:al-islam-kama-yarahu-al-urubiyyun-azhar p. 78}
 
-## Sa thèse telle que présentée par Ghallab
-Ghallab lui attribue dans ce livre la thèse selon laquelle le Coran fut modifié après la mort du Prophète et que le Prophète croyait que l'Heure était proche ; Ghallab expose ses arguments et les discute chapitre par chapitre {cite:al-islam-kama-yarahu-al-urubiyyun-azhar p. 79}, et là où Casanova s'appuie sur le Muqaddima d'Ibn Khaldun sur l'imamate, Ghallab le commente {cite:al-islam-kama-yarahu-al-urubiyyun-azhar p. 92} — cela décrit la présentation par Ghallab de la thèse du livre, et non un jugement sur l'homme.
+## Sa thèse présentée par Ghallab
+Ghallab lui relate dans ce livre la thèse selon laquelle le Coran a changé après la mort du Prophète et que le Prophète croyait que l'heure était proche ; Jallab présente ses arguments et les discute chapitre par chapitre {cite:al-islam-kama-yarahu-al-urubiyyun-azhar p. 79}, et là où Casanova s'appuie sur l'introduction d'Ibn Khaldun au sacerdoce, Jallab en commente {cite:al-islam-kama-yarahu-al-urubiyyun-azhar p. 92} — Cela décrit la présentation par Djellab de la thèse de l'auteur, et non son évaluation de l'homme.

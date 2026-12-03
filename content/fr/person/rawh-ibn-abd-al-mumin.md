@@ -2,13 +2,13 @@
 id: person/rawh-ibn-abd-al-mumin
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/rawh-ibn-abd-al-mumin.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/rawh-ibn-abd-al-mumin.md}
 ---
 ## Vue d'ensemble
 
-Abu al-Hasan Rawh ibn 'Abd al-Mu'min ibn 'Abda ibn Muslim al-Hudhali al-Basri, grammairien et l'un des deux transmetteurs de la lecture de [[person/yaqub-al-hadrami|Ya'qub al-Hadrami]], avec [[person/ruways-muhammad-ibn-al-mutawakkil|les Ruways]]. Il mourut en 234 ou 235 H. {cite:nashr-dahman-damascus-1345-v1 p. 197}
+Abu al-Hasan Rawd ibn Abd al-Mu'min ibn Abd ibn Muslim al-Hassali al-Basri, grammairien et l'un des principaux lecteurs [[person/yaqub-al-hadrami|Yaqub al-Hadrami]], avec [[person/ruways-muhammad-ibn-al-mutawakkil|Narrateur]]. Il mourut en l'an 234 ou 235 H. {cite:nashr-dahman-damascus-1345-v1 p. 197}
 
-## Sa position
+## Localisation
 
-Ibn al-Jazari le qualifie de lecteur éminent, fiable, exact et célèbre, parmi les plus distingués et dignes de confiance des compagnons de Ya'qub, et note qu'al-Bukhari a raconté de lui dans son Sahih. {cite:nashr-dahman-damascus-1345-v1 p. 197} Il compte quarante-quatre lignes transmises de Rawh, parmi lesquelles celles d'Ibn Wahb et d'al-Zubayri. {cite:nashr-dahman-damascus-1345-v1 p. 196}
+Ibn al-Jazari le décrivit comme un lecteur éminent, fiable, précis et bien connu, ainsi que l'un des compagnons les plus éminents et les plus en vue de Ya'qub. Il convient de noter qu'al-Bukhari a raconté son texte dans son Sahih. {cite:nashr-dahman-damascus-1345-v1 p. 197} Cette église contient quarante-quatre lignes transmises depuis Al-Rawah, y compris les lignes d'Ibn Wahb et d'Al-Zubari. {cite:nashr-dahman-damascus-1345-v1 p. 196}

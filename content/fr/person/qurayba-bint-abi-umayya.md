@@ -2,25 +2,25 @@
 id: person/qurayba-bint-abi-umayya
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/qurayba-bint-abi-umayya.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/qurayba-bint-abi-umayya.md}
 ---
 
 ## Résumé
-Qurayba al-Sughra bint Abi Umayya ibn al-Mughira al-Qurashiyya al-Makhzumiyya, sœur de la Mère des Croyants um Salama Hind bint Abi Umayya, comptait parmi les plus belles femmes de Quraysh à Médine, et mère d'Abd Allah, um Hakim et Hafsa par Abd al-Rahman ibn Abi Bakr {cite:ibn-hajar-isaba p.1946}.
+Parente de la jeune fille d'Abi Umayyah ibn al-Mughira ibn Abdullah ibn Umar ibn Makhzum al-Qurayshiyyah al-Makhzumiyyah, sœur d'um al-Mu'minin um Salamah Hind bint Abi Umayyah, l'une des plus belles femmes Quraysh parmi les habitants de Médine, et d'um Abdallah, um Hakim et Hafsa d'Abd al-Rahman ibn Abi Bakr {cite:ibn-hajar-isaba p.1946}.
 
 ## À al-Isaba
-Ibn Sa'd rapporte qu'elle était Qurayba la Jeune, sa mère étant Atika bint Utba ibn Rabi'a ; al-Baladhuri rapporte que Mu'awiya ibn Abi Sufyan l'a épousée lorsqu'il a embrassé l'islam, après quoi Abd al-Rahman ibn Abi Bakr l'a épousée et elle lui a donné Abd Allah, um Hakim et Hafsa {cite:ibn-hajar-isaba p.1946}. Ibn Hajar transmet par une chaîne sonore d'Ibn Abi Mulayka qu'Abd al-Rahman a épousé Qurayba, la sœur d'um Salama, et que son tempérament était dur : un jour, elle lui a dit : « Par Dieu, je t'avais averti » ; il répondit : « Ta liaison est entre tes mains ; elle répondit : « Je ne choisis personne plutôt que le fils d'al-Siddiq », alors il la garda {cite:ibn-hajar-isaba p.1946}.
+Ibn Sa'd mentionna qu'il était un parent de la jeune génération et que sa mère était Atikah bint Utbah ibn Rabi'ah. Al-Baladhuri raconta que Muawiyah ibn Abi Sufyan l'épousa après qu'elle eut embrassé l'islam, puis Abd al-Rahman ibn Abi Bakr l'épousa, et elle donna naissance à Abdallah, la mère de Hakim, et de Hafsa {cite:ibn-hajar-isaba p.1946}. Ibn Hajar transmit dans une chaîne de voix à Ibn Abi Mulayka qu'Abd al-Rahman avait épousé une parente de la sœur d'um Salama et avait un tempérament fort. Un jour, il lui dit : Par Allah, je t'ai avertie. Il dit : Ton affaire est entre tes mains. Il dit : Je n'ai choisi personne plutôt qu'Ibn al-Siddiq, alors il a choisi avec lui. {cite:ibn-hajar-isaba p.1946}.
 
-## Célèbre pour sa beauté
-Qurayba était réputée pour sa beauté. Le Kitab Makka d'Ibn Shabba rapporte, dans Yahya ibn Abd Allah ibn Abi al-Harith al-Zam'i, que lorsque le Messager de Dieu entra à La Mecque le jour de la conquête, et que Sa'd ibn Ubada déclara qu'ils n'avaient vu aucune femme de Quraysh d'une telle beauté, le Prophète demanda : « Avez-vous vu les filles d'Abi Umayya ibn al-Mughira ? Avez-vous vu Qurayba ? Avez-vous vu Hind ? Les avez-vous vues après avoir été privés de leurs pères et fils ? » {cite:ibn-hajar-isaba p.1946}. Dans le propre rapport d'um Salama, Qurayba bint Abi Umayya la seconda dans cette affaire ; et on dit que son fils Salama la donna en mariage au Messager de Dieu {cite:ibn-hajar-isaba}.
+## Sa renommée vient de sa beauté
+Elle était une proche parente représentée dans sa beauté ; Ibn Shibah raconta, dans le Livre de La Mecque de Yahya ibn Abdullah ibn Abi al-Harith al-Zam'i, que lorsque le Messager d'Allah entra à La Mecque le jour de la conquête, il dit à Sa'd ibn Ubadah : Nous n'avons jamais vu parmi les femmes Quraysh la beauté mentionnée : « Avez-vous vu les filles d'Abu Umayyah ibn al-Moughira ? Avez-vous vu des proches ? Avez-vous vu des femmes indiennes ? Les avez-vous vues pleurer leur père et leurs enfants ? » {cite:ibn-hajar-isaba p.1946}. Dans le hadith d'um Salama dans sa biographie, il est mentionné qu'un parent de la fille d'Abi Umayyah était d'accord avec lui sur ce point, et on dit que la personne qui maria um Salama au Messager d'Allah était le fils de Salamah {cite:ibn-hajar-isaba}.
 
-## Note d'Ibn Hajar sur son statut
-Ibn Hajar écrit dans son entrée : « Je n'ai pas vu d'affirmation explicite de son islam ; mais si elle a vécu jusqu'à la conquête, elle est comptée parmi les Compagnes féminines », notant qu'il a trouvé à la fin du Kitab al-Bayan d'al-Jahiz que son nom était Layla {cite:ibn-hajar-isaba p.1946}.
+## L'attitude d'Ibn Hajar à propos de sa solidarité
+Ibn Hajar déclara dans sa biographie : « Je n'ai vu aucune déclaration explicite sur son islam ; mais si elle a vécu jusqu'à la conquête, elle faisait partie des compagnes féminines. » Il mentionna qu'il avait vu à la fin d'Al-Bayan d'Al-Jahiz qu'elle s'appelait Layla {cite:ibn-hajar-isaba p.1946}.
 
-## Pour les visiteurs plus jeunes
-Qurayba était la sœur d'um Salama, l'épouse du Prophète, et était si célèbre pour sa beauté que le Prophète lui-même posa des questions sur elle le jour où La Mecque fut conquise. Mariée à Abd al-Rahman ibn Abi Bakr, elle prononça ses mots bien connus : « Je ne choisis personne plutôt que le fils d'al-Siddiq. »
+## Pour les jeunes visiteurs
+Une parente d'um Salama, le mari du Prophète et l'une des plus belles femmes de La Mecque, au point que le Prophète lui-même posa des questions sur elle le jour de la conquête de La Mecque. Abd al-Rahman ibn Abi Bakr l'épousa, et il déclara célèbrement : « Je ne choisis personne parmi les enfants des justes. »
 
-## Notes pour les chercheurs
-- Texte tiré du fac-similé Dar al-Jil (vol. 2, section femmes), p. 1946 ; le nom de sa mère est rapporté par Ibn Sa'd dans la même entrée.
-- Son islam n'est pas explicitement indiqué dans ce qu'Ibn Hajar a lu ; sa classification comme Compagne est conditionnée à sa survie lors de la conquête, comme l'a observé le Hafiz lui-même.
+## Note aux chercheurs
+- Ce texte est tiré d'un exemplaire de Dar Al-Jeel Al-Massawra (Volume Deux, Section Femmes), p. 1946 ; le nom de sa mère est cité d'Ibn Saad dans la même biographie.
+- Son islam n'est pas explicitement indiqué dans ce que lit Ibn Hajar ; sa classification comme Compagnon dépend de l'atteinte du rang de Fath, qui fut également consigné par Hafiz lui-même.

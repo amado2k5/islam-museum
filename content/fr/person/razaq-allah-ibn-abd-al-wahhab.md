@@ -2,11 +2,10 @@
 id: person/razaq-allah-ibn-abd-al-wahhab
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/razaq-allah-ibn-abd-al-wahhab.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/razaq-allah-ibn-abd-al-wahhab.md}
 ---
+## Résumé
+Rizq Allah ibn Abd al-Wahhab ibn Abd al-Tamimi était un juriste et historien hanbali originaire de Bagdad. L'Encyclopédie des érudits et écrivains mentionne qu'Ibn al-Jawzi et d'autres ont écrit des biographies à son sujet. {cite:mawsuat-a3lam-ulama-adaba p.620}
 
-## Vue d'ensemble
-Razzaq Allah ibn Abd al-Wahhab ibn Abd al-Tamimi, un juriste et historien hanbali originaire de Bagdad. Le « Mawsu'at a'lam al-ulama wa al-udaba » rapporte qu'Ibn al-Jawzi et d'autres ont écrit sa biographie {cite:mawsuat-a3lam-ulama-adaba p.620}.
-
-L'encyclopédie indique sa naissance en 1010 ap. J.-C. (401 H) et sa mort en 1095 ap. J.-C. (488 H). {cite:mawsuat-a3lam-ulama-adaba p.620} Ces deux dates proviennent d'une seule source et nécessitent une source supplémentaire.
+L'encyclopédie mentionne sa naissance en 1010 apr. J.-C. (401 H) et sa mort en 1095 AD (488 H). {cite:mawsuat-a3lam-ulama-adaba p.620} Les deux dates proviennent de la même source et nécessitent des sources supplémentaires.
