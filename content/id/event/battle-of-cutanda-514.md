@@ -2,13 +2,13 @@
 id: event/battle-of-cutanda-514
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/event/battle-of-cutanda-514.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/event/battle-of-cutanda-514.md}
 ---
-## Ringkasan
-Al-Maqri menyebutkan pertempuran Katanda pada tahun 514 H, dan Katanda dari daerah Duraqa di Perbatasan Atas. Kekalahan menimpa umat Muslim. {cite:nafh-tib-maqqari p.465}
+## Ikhtisar
+Al-Maqri menyebutkan Pertempuran Kotanda pada tahun 514 H. Kotanda terletak di wilayah Dorca di tanah Zaragoza, di perbatasan atas. Umat Muslim dikalahkan. {cite:nafh-tib-maqqari p.465}
 
 ## Kerugian
-Sekitar dua puluh ribu sukarelawan tewas di sana, dan tidak ada tentara yang tewas. Di antara umat Muslim terdapat Pangeran Ibrahim ibn Yusuf ibn Tashfin. Di antara yang kalah di sana [[person/al-sadafi|adalah Abu Ali al-Sadafi]], yang keluar sebagai pejuang. {cite:nafh-tib-maqqari p.465}
+Sekitar dua puluh ribu sukarelawan tewas, dan tidak ada tentara reguler yang tewas. Muslim berada di bawah komando Pangeran Ibrahim ibn Yusuf ibn Tashfin. Di antara yang hilang adalah [[person/al-sadafi|Abu Ali al-Sadafi]], yang keluar untuk menyerang mereka. {cite:nafh-tib-maqqari p.465}
 
-Lebih dari satu orang mengatakan bahwa tentara telah pergi ke Valencia, dan bahwa Hakim [[person/abu-bakr-ibn-al-arabi-qadi|Abu Bakr ibn al-Arabi]] menghadirinya. Ketika ditanya tentang kondisinya, ia menjawab dengan peribahasa Maroko yang terkenal bahwa ia telah kehilangan segalanya. {cite:nafh-tib-maqqari p.465}
+Beberapa orang mengatakan tentara mundur ke Valencia, dan hakim [[person/abu-bakr-ibn-al-arabi-qadi|Abu Bakr ibn al-Arabi]] Dia ada di sana. Ketika ditanya tentang kondisinya, dia menjawab dengan peribahasa Maroko yang terkenal bahwa dia kehilangan semua yang dimilikinya. {cite:nafh-tib-maqqari p.465}

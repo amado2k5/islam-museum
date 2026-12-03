@@ -2,11 +2,11 @@
 id: person/al-mundhir-ibn-sawa
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/al-mundhir-ibn-sawa.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/al-mundhir-ibn-sawa.md}
 ---
-## Özet
-Bahreyn [[place/bahrayn|'in]] büyükü, Mekke [[group/abd-al-qays|'nin fethinden önce Peygamber]] El-Ala bin Hadrami tarafından gönderilen [[person/al-ala-ibn-al-hadrami|Abdül-Kais]]'ten ve İslam'ı benimsediği için İslam'ı benimsedi. {cite:ibn-hisham-saqqa 4/222}
+## Genel Bakış
+büyük adam [[place/bahrayn|Bahreyn]] Kim o? [[group/abd-al-qays|Abd al-Kais]]. Peygamber gönderdi [[person/al-ala-ibn-al-hadrami|El-Alaa bin El-Hadrami]] Mekke'nin fethinden önce İslam'ı benimsemiş ve doğru inanca sahipti. {cite:ibn-hisham-saqqa 4/222}
 
 ## İbn Hişam'ın biyografisinde
-İbn İshaq, Abdülkays heyetinin raporunu sonlandırır; Peygamber'in Mekke'yi fethetmeden önce el-Alaa bin el-Hadrami'yi el-Mundhir bin Sava el-Abdi'ye gönderdiğini, Müslüman'ı kabul ettiğini ve iyi bir şekilde dönüştüğünü ve ardından Allah'ın Resulu'ndan sonra Bahreyn halkının dinden dönmeden önce öldüğünü ve El-Alaa'nın onunla birlikte Peygamber'in Bahreyn'deki komutanı olarak bulunduğunu belirtir; bkz. [[event/islam-of-al-mundhir-ibn-sawa|el-Munzir bin Sawa'nın İslam'ı]]. {cite:ibn-hisham-saqqa 4/222} Peygamber'in Hudeybiyyah'tan sonra yazdığı Arap kralları arasında mühürlenmiş nektar olarak kabul edilir; bkz. [[event/letters-to-rulers-and-kings|kralların yazışmaları]]. {cite:mubarakpuri-raheeq p.358}
+İbn İshaq, Abdül-Kays heyetinin rivayetini, Peygamber'in Mekke'yi fethetmeden önce El-Ala ibn el-Hadrami'yi el-Mundhir bin Sava el-Abdi'ye gönderdiğini, onun İslam'ı benimsediğini ve sağlam bir inanca sahip olduğunu söyleyerek bitirir. Daha sonra Allah'ın Elçisi'nden sonra, Bahreyn halkının dinden dönmeden önce öldü ve El-Alaa, Allah'ın Ressupeli olarak Bahreyn valisi olarak onunla birlikteydi. Bkz. [[event/islam-of-al-mundhir-ibn-sawa|İslam El-Mundhir bin Sava]]. {cite:ibn-hisham-saqqa 4/222} Mühürlü nektar, Peygamber'in Hudeybiyyah'tan sonra yazdığı Arap krallarından biri olarak kabul edilir. Bkz. [[event/letters-to-rulers-and-kings|Hükümdarlara ve Krallara Mektuplar]]. {cite:mubarakpuri-raheeq p.358}

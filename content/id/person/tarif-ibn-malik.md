@@ -2,8 +2,8 @@
 id: person/tarif-ibn-malik
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/person/tarif-ibn-malik.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/tarif-ibn-malik.md}
 ---
 ## Ikhtisar
 Tariq ibn Malik memimpin kampanye pengintaian menuju al-Andalus. Buku tersebut menyebutkan bahwa kampanye tersebut melibatkan lima ratus tentara, termasuk sekitar seratus ksatria Persia, dan bahwa ia adalah seorang Muslim Berber {cite:salabi-umayyad-state-2020 p.67}.

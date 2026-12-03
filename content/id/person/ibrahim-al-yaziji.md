@@ -2,8 +2,8 @@
 id: person/ibrahim-al-yaziji
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/ibrahim-al-yaziji.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/ibrahim-al-yaziji.md}
 ---
 # Ibrahim Al-Yazji
 
@@ -17,7 +17,7 @@ Ia lahir di Beirut dalam keluarga berpengetahuan, di mana ayahnya adalah penyair
 Salah satu komitmen intelektualnya yang paling terkenal, menurut artikel berbahasa Inggris, adalah, "Membela bahasa Arab sebagai ikatan identitas di atas agama di antara mereka yang dipersatukan oleh bahasa"; ini adalah proyek sosial dan politik dari masa kebangkitan yang ia anjurkan, menurut kata-kata Yasser Suleiman, "secara jujur dan terkenal" selama hidupnya. Salah satu inovasi praktis terpentingnya adalah menyederhanakan bentuk huruf Arab dari sekitar tahun 300 menjadi 60, hingga mendekati huruf Latin, yang berkontribusi pada penciptaan mesin tik Arab. {cite:wikipedia-ibrahim-al-yaziji-en}
 
 ## Pepatah kontemporer tentangnya
-Khair al-Din al-Zarkali berkata: "Seorang cendekiawan sastra dan bahasa," dan Umar Rida Kahhala berkata: "Seorang tokoh sastra, seorang ahli bahasa." Muhammad Rashid Rida berkata, seperti yang dilaporkan artikel Arab: "Dia termasuk di antara penulis Kristen tertinggi di Levant, dan terkenal karena perhatian serta penelitiannya dalam bahasa Arab... Dan rakyatnya menghormati statusnya," lalu dia mengeluhkan kekaguman, kesombongan, dan kesombongannya. Artikel Arab itu juga menyebutkan, tanpa sumber, bahwa dia dikatakan tergabung dalam organisasi Masonik. {cite:wikipedia-ibrahim-al-yaziji-ar}
+Khair al-Din al-Zarkali berkata: "Seorang cendekiawan sastra dan bahasa," dan Umar Rida Kahala berkata: "Seorang tokoh sastra, seorang ahli bahasa." Muhammad Rashid Rida berkata, seperti yang dilaporkan artikel Arab: "Ia termasuk di antara penulis Kristen teratas di Levant, dan terkenal karena kepedulian serta penelitiannya dalam bahasa Arab"; "dan rakyatnya menghormati statusnya," lalu ia mengeluhkan kekaguman, kesombongan, dan kesombongannya. Artikel berbahasa Arab juga menyebutkan, tanpa sumber, bahwa ia dikatakan tergabung dalam organisasi Masonik. {cite:wikipedia-ibrahim-al-yaziji-ar}
 
 ## Catatan tentang agamanya
 Tidak ada teks yang secara eksplisit menyebut Ibrahim al-Yazji sebagai afiliasi agama. Satu-satunya frasa gereja dalam artikel bahasa Inggris merujuk pada ayahnya: Nassif lahir dalam keluarga Katolik kerajaan dari Homs — kerangka keluarga, bukan pernyataan tentang putranya. Satu-satunya deskripsi pribadi adalah Rashid Rida yang dikutip dalam artikel Arab, di mana ia menganggapnya sebagai "kelas pertama penulis Kristen Levant" — satu pidato kontemporer dalam satu teks. Terjemahan Alkitabnya adalah pesanan dari Jesuit, dan karya itu bukan bukti kebersamaan; seruannya untuk identitas Arab sekuler menggambarkan kebijakannya, bukan rasa memiliki atau penyangkalan. Nilai satu-satunya Wikidata strukturalis, "Islam," bertentangan dengan setiap sumber teks tentang keluarga dan ditangani dengan buruk. Satu kesaksian pribadi dengan pengawasan keluarga adalah yang dianggap 'tidak diketahui' dalam kasus Mai Ziadeh dan Suleiman al-Bustani, sehingga ia mencatat agamanya di sini sebagai 'tidak diketahui' sambil menghafal kedua bacaan dan merujuk masalah tersebut kepada pendiri untuk diputuskan. {cite:wikipedia-ibrahim-al-yaziji-en} {cite:wikipedia-ibrahim-al-yaziji-ar} {cite:wikidata-ibrahim-al-yaziji}

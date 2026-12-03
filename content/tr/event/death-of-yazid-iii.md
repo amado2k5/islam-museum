@@ -2,20 +2,20 @@
 id: event/death-of-yazid-iii
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/death-of-yazid-iii.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/event/death-of-yazid-iii.md}
 ---
-## Özet
-El-Neqis olarak bilinen [[person/yazid-ibn-al-walid|Yezid bin el-Velid]], 126 Hicri yılının yedinci Zhu'd-Hicce'sinde vefat etti; aynı yıl halifeliği üstlendi. {cite:tarikh-khulafa-minhaj-1434 p.408-409}
+## نظرة عامة
+[[person/yazid-ibn-al-walid|يزيد بن الوليد]]، المعروف باسم النقيس، توفي في السابع ذو الحجة 126 ه، في نفس العام الذي تولى فيه الخلافة. {cite:tarikh-khulafa-minhaj-1434 p.408-409}
 
-## Halifeliğin Süresi ve Yaşı
-Halifeliği altı ay kısıtlıydı. Al-Suyuti'ye göre otuz beş yaşındaydı ve bazıları kırk altı olduğunu söylüyor. Veba hastalığından öldüğü söylenir. {cite:tarikh-khulafa-minhaj-1434 p.408-409}
+## مدة خلافته وعمره
+كانت خلافته أقل من ستة أشهر. يذكر السويوتي عمره خمسة وثلاثين عاما، ويقال أيضا إنه ستة وأربعين. ويقال إنه توفي بسبب الطاعون. {cite:tarikh-khulafa-minhaj-1434 p.408-409}
 
-## Unvanı
-Askerlerin erzak eksikliği nedeniyle ona 'Min' lakabı takıldı. {cite:tarikh-khulafa-minhaj-1434 p.408-409}
+## لقبه
+كان يطلق عليه اسم النقيس لأنه خفض رواتب الجنود. {cite:tarikh-khulafa-minhaj-1434 p.408-409}
 
-## Tarihçe
-Gregoryen tarihi (yaklaşık Ekim 744) Hicri takvimine göre hesaplanmıştır. {cite:tarikh-khulafa-minhaj-1434 p.409}
+## التأريخ
+التاريخ الغريغوري ⁦(حوالي أكتوبر 744 ميلادي)⁩ مشتق من تاريخ الهجري. {cite:tarikh-khulafa-minhaj-1434 p.409}
 
 ## Halife ibn Khayyat ile
-Halife ibn Xeyyet, [[person/khalifa-ibn-khayyat|Yezid bin el-Velid'in Zulhice'den on gün önce, yüz yirmi altı yılında, Şam'da öldüğünü belirtir. {cite:tarikh-khalifa-umari-1985 p. 369}]]
+[[person/khalifa-ibn-khayyat|خليفة بن الخيات]] يقول يزيد بن الوليد إن توفي في دمشق قبل عشرة ليال من نهاية ذو الحجة عام 126. {cite:tarikh-khalifa-umari-1985 p. 369}

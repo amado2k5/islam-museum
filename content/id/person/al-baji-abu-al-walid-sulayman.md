@@ -2,11 +2,14 @@
 id: person/al-baji-abu-al-walid-sulayman
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/al-baji-abu-al-walid-sulayman.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/al-baji-abu-al-walid-sulayman.md}
 ---
 ## Ringkasan
-Abu al-Walid Sulayman ibn Khalaf ibn Sa'd ibn Ayyub al-Tujibi al-Baji al-Andalusi dari masyarakat Baja di al-Andalus, Maliki dari aliran pemikiran. Ensiklopedia menggambarkannya sebagai ulama hadits, ahli hukum, tokoh sastra, penyair, teolog, dan ulama Usul. Ia lahir pada tahun 403 H dan meninggal pada 474 H. {cite:mawsuat-a3lam-ulama-adaba p.40}
+أبو الوليد سليمان بن خلف بن سعد بن أيوب التجيبي الباجي الأندلسي من أهل باجة في الأندلس، مالكي المذهب. تصفه الموسوعة بأنه محدث وفقيه وأديب وشاعر ومتكلم وأصولي. تذكر مولده سنة 403هـ ووفاته سنة 474هـ. {cite:mawsuat-a3lam-ulama-adaba p.40}
 
-## Perjalanannya
-Al-Maqri menyebutkan bahwa ia datang ke Baghdad dan tinggal di sana selama tiga tahun, mempelajari hukum dan membaca hadis, serta bertemu Abu al-Tayyib al-Tabari, Abu Ishaq al-Shirazi, al-Saymari, dan Ibn Amrus. Ia tinggal di Mosul selama setahun bersama Abu Ja'far al-Samnani untuk belajar teologi darinya. Ia dan al-Khatib al-Baghdadi saling bercerita. Ia kembali ke al-Andalus setelah tiga belas tahun dengan banyak pengetahuan yang telah ia peroleh meski miskin dan suci. {cite:nafh-tib-maqqari p.73}
+## رحلته
+يذكر المقري أنه قدم بغداد فأقام بها ثلاثة أعوام يدرس الفقه ويقرأ الحديث، ولقي أبا الطيب الطبري وأبا إسحاق الشيرازي والصيمري وابن عمروس. وأقام بالموصل سنة مع أبي جعفر السمناني يأخذ عنه علم الكلام. وروى هو والخطيب البغدادي كل منهما عن الآخر. ورجع إلى الأندلس بعد ثلاث عشرة سنة بعلم كثير حصله مع الفقر والتعفف. {cite:nafh-tib-maqqari p.73}
+
+## Dalam Ensiklopedia Konten Islam
+تذكر البطاقة أنه أبو الوليد سليمان بن خلف التجيبي الباجي المالكي الأندلسي القرطبي، محدث أصولي فقيه وُلد سنة 403 وارتحل إلى المشرق ثم رجع إلى الأندلس {cite:islamenc 108/10296}.

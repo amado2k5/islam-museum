@@ -2,14 +2,14 @@
 id: person/muzahim-ibn-khaqan
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/muzahim-ibn-khaqan.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/muzahim-ibn-khaqan.md}
 ---
 ## Genel Bakış
-Muzahim ibn Khaqan ibn Artouj ya da Artuj, Ebu el-Fawaris, Bağdat'tan aslen Türk olan bir komutan ve Abbasi valilerinden biriydi. Al-Zarkali, 254 Hicri yılında, yani 868 M.S. yılında öldüğünü belirtir, ancak doğum yılını {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 211} belirtmez.
+Muzheim ibn Khaqan ibn Artaj (veya Artuj), Ebu el-Fawaris, bir komutan ve Abbasi hükümdarlarından biriydi; aslen Türk kökenliydi ve Bağdat'ta büyümüştür. El-Zerkali, onun doğum yılında değil, 254 Hicri / 868 yılında öldüğünü belirtir {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 211}.
 
-## Mısır Valiliği
-El-Mu'tazz el-Abbasi, 252 Hicri yılında, İskenderiye'de Mısır Emiri Yezid bin Abdullah'a karşı çıkan isyanı bastırmak için Irak'tan büyük bir orduyla onu gönderdi; Abdullah isyanı yönetip bastırdı. El-Mu'tazz onu 253 Hicri yılında Mısır topraklarının valisi olarak atadı ve döneminde isyanlar devam etti. Çok kararlıydı, birçok yeniliği reddetti ve cezalandırdı {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 211}.
+## Mısır hükümdarı
+Abbasi Halifesi el-Mu'tazz, 252 Hicri'de onu Irak'tan büyük bir orduyla Mısır Emiri Yezid bin Abdullah'a karşı İskenderiye'de patlak veren isyanı bastırmak için gönderdi; geldi ve isyanı bastırdı. Sonra el-Mu'tazz ona 253 Hicri'de Mısır'ın liderliğini verdi ve döneminde ardı ardına çatışmalar yaşandı. El-Zerkali onu katı ve kararlı biri olarak tanımlar; birçok yeniliğe son verdi ve uygulayanları cezalandırdı {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 211}.
 
-## Ölümü
-{cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 211} emirliğinde Mısır'da öldü.
+## Ölüm
+Görevdeyken Mısır'da öldü {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 211}.

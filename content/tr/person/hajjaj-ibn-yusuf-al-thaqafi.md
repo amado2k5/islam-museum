@@ -2,11 +2,11 @@
 id: person/hajjaj-ibn-yusuf-al-thaqafi
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/hajjaj-ibn-yusuf-al-thaqafi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/hajjaj-ibn-yusuf-al-thaqafi.md}
 ---
-## Özet
-Hacc ibn Yusuf ibn Hacac, Ebu Muhammed bin Şeyr Abi; Bağdat'ta büyüdü, bilgi aradı ve Ebu el-Nadr, Ya'qub bin İbrahim, Ebu Davud, Hacı bin Muhammed, el-Uqdi, Ebu Ahmed el-Zubeyri, Abdül-Samad el-Tanuri ve diğerlerinin yanında yazdı. {cite:siyar-alam-nubala-ideas-house p.1371}
+## Genel Bakış
+El-Hacı bin Yusuf ibn el-Hacac, Ebu Muhammed, İbn al-Şair (İbn al-Şair) olarak bilinir; Bağdat'ta büyüdü ve bilgi aradı. Ebu el-Nadir, Ya'qub bin İbrahim, Ebu Davud, el-Haccac bin Muhammed, el-Akkadi, Ebu Ahmed el-Zubeyri, Abdül-Samad el-Tanuri ve diğerleriyle birlikte yazdı. {cite:siyar-alam-nubala-ideas-house p.1371}
 
-## Onun Özgüveni
-Müslim, Ebu Davud, Baki ibn Mukhlad, Ebu Ya'la al-Mawsili, Musa ibn Harun, Abd al-Rahman ibn Ebi Hatim ve el-Mahamili ondan rivayet ettiler. İbn Ebi Hatim güvenilir ve ezberlediğini söyledi, Ebu Davud ise bunun el-Ramadi gibi yüz kişiden daha iyi olduğunu söyledi. Salih şöyle dedi: Hacc bin el-Şair'in şöyle dediğini duydum: Annem benim için yüz ekmek topladı, keseye koydu ve Al-Mada'in'deki Şababa'ya gitti. 259 Hicri yılında öldü. {cite:siyar-alam-nubala-ideas-house p.1371} {cite:muntazam-ibn-al-jawzi p.106}
+## güvenilirlik
+Müslüman Ebu Davud, Baqiyya ibn Mukhlad, Abu Ya'la al-Musayli, Musa ibn Harun, Abd al-Rahman ibn Abi Hatim ve Al-Muhallilili ondan rivayet ettiler. İbn Abi Hatim onu güvenilir bir ezberci olarak tanımladı, Abu Davud ise onun el-Ramadi kadar yüz olduğunu söyledi. Salih el-Cezara onu, annesinin Şababa'ya gitmeden önce onun için yüz ekmek topladığını anlattığını duydu. 259 Hicri yılında öldü. {cite:siyar-alam-nubala-ideas-house p.1371} {cite:muntazam-ibn-al-jawzi p.106}

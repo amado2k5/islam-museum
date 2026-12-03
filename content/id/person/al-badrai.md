@@ -2,11 +2,11 @@
 id: person/al-badrai
 lang: id
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-id-2026-11-23, source: content/ar/person/al-badrai.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/al-badrai.md}
 ---
-## Ringkasan
-Al-Badra’i, seorang ulama terkemuka di bidang hukum warisan; ia belajar di sekolah Nizamiyya dan beberapa kali diutus untuk menjalankan misi keagamaan, dan ia mengajar di Aleppo, Damaskus, Mesir dan Baghdad, dan ia membangun di Damaskus sekolah besar yang terkenal karena jasanya dan dikenal sebagai Al-Badra’iyya. {cite:shadharat-dhahab p. 277}
+## نظرة عامة
+البدرائي، العالم الفارائي؛ درس في النظامية، وأجرى مراسلات الديوان أكثر من مرة، ونقل إلى حلب ودمشق ومصر وبغداد؛ وبنى في دمشق المدرسة الكبرى التي سميت باسمه، البدرعية. {cite:shadharat-dhahab p. 277}
 
-## Pujiannya
-Al-Dhahabi berkata: Beliau adalah seorang ahli hukum, seorang ulama, seorang tokoh agama, seorang figur yang bermartabat dan dihormati, berwibawa dan berkedudukan tinggi, rendah hati, berkarakter lembut, dan mudah didekati. Beliau diangkat menjadi hakim di Baghdad melawan kehendaknya dan meninggal lima belas hari kemudian pada bulan Dzul Qa'dah. Allah menyelamatkannya dari musibah Tatar. Al-Suyuti berkata: Beliau diberi nama Badraya, sebuah desa di distrik Wasit. {cite:shadharat-dhahab p. 277}
+## مديح
+قال الذاهابي إنه "فقه-عالم، تقي، شخصية محترمة، متحفظة، ذات قيمة نبيلة وقداسة وفيرة، متواضع، لطيف الطبع، وقريب منها"؛ تولى حكم بغداد على مضض وتوفي بعد خمسة عشر يوما في ذو القعدة — فقد أنقذه الله من مصائب التتار. السيوتي: من بدرية، قرية في أراضي الوسيط. {cite:shadharat-dhahab p. 277}

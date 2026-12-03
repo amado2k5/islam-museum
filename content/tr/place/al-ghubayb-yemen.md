@@ -2,8 +2,22 @@
 id: place/al-ghubayb-yemen
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/place/al-ghubayb-yemen.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/place/al-ghubayb-yemen.md}
 ---
-## Özet
-El-Ghabib, rehberin arandığı bir yerdir [[person/al-hadi-yahya-al-rassi|]]. [[person/ibn-al-dahhak-rebel-at-khiwan-286|İbn el-Dahhak]] ve arkadaşları, halkın ayrıldığını görünce, bağlarının kesilmesini ve evlerinin yıkılmasını emretti {cite:sira-hadi-ila-al-haqq p.144}. Onlara güvenli geçiş izni verdikten ve ona biat ettikten sonra, orada bir gece geçirdi ve ertesi gün [[place/khiwan|Hayvan'a doğru yola çıktı {cite:sira-hadi-ila-al-haqq p.145}. Kitabın dizininde "el-Ghabib" yalnızca 145. sayfada listeleniyor ve ansiklopedi, 136. sayfada bahsedilen]] [[place/al-ghubayyib-yemen|el-Ghabib ile aynı kişi]] olduğunu doğrulamıyor, ancak isim neredeyse aynı. Bkz. [[event/al-hadi-at-hawth-and-al-ghubayb-and-the-return-to-khiwan-on-1-dhu-al-qada-286]].
+
+## Sonuç
+Al-Ghabib, el-Hadi'nin Khiyawan Savaşı'ndan sonra İbn al-Dahhak ve yoldaşlarını aramak için kaldığı yerdir. Geceyi boş bulup orada geçirdi. Halk ona 286 Hic'in başında yemin etti, ardından Khiyawan'a döndü.
+
+## Konum ve bağlam
+El-Hadi ila el-Haqq'ın biyografisinde bahsedilir; bu, El-Kuseyb ile yapılan savaş ve İbn el-Dahhak'ın Ebu el-Kasım'a saldırısından yansımaktadır; önce araştırmaya dalmış ve isyancı bir evi yıkmış, ardından Khawan gecesinde Ebu el-Kasım ile savaşan İbn el-Dahhak ve yoldaşlarını aramak için Al-Ghabib'e gitmiştir.
+
+## Metinlerde
+Yolculukta: "O gün orada kaldı, sonra İbn dahhak ve Ebu el-Kasım ile Khaiwan gecesi savaşan yoldaşlarını aramak için Al-Ghabib adlı bir yere gitti." {cite:sira-hadi-ila-al-haqq p.144}.
+Ve bağlılık yemininde: "Böylece onları dinleyip itaat edeceklerine yemin etti ve ertesi gün Hiwan'a gitti; bu yıl iki yüz seksen altının başında Zhu'd-Qi'dah'ın başındaydı." {cite:sira-hadi-ila-al-haqq p.145}.
+
+## Araştırmacılar İçin Notlar
+- Okuma kaynağı: Sirat al-Hadi ila al-Haqq, Suhail Zakkar tarafından düzenlenmiş, Beyrut: Dar al-Fikr; basılı sayfa numaraları.
+- Kayıt özeti, Al-Hadi'nin "boş bulduğunu" söylüyor; okunan alıntıdaki detaylar şafakta duruyor — kullanılıyorsa basılı sayfanın doğrulanması gerekiyor.
+- Kayıt koordinatları (16.7554, 43.7586) (Amran) bölgesinde yereldir; biyografi metni onu Hamdan topraklarındaki Huth ile Khiyawan arasında konumlandırır — neredeyse tutarlıdır ancak konum tam olarak örtüşmüyor.

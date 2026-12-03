@@ -2,24 +2,24 @@
 id: concept/ukr-al-zayt
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/ukr-al-zayt.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/ukr-al-zayt.md}
 ---
 
 ## Doğa
-Yağ, Kıbrıs bakır kapında pişirildiğinde koyulaşıp bal gibi hale gelene kadar bulanıklaşırsa, sindirim için uygundur ve ishal {cite:canon-ibn-sina-print-v1 p.623} tercih eder
+Yağ başlıkları, kebrian bakır tencerede, bal gibi koyu ve balına gelene kadar pişirildiğinde, sınırlara uygun ve sınırları aşan şeyler için uygundur {cite:canon-ibn-sina-print-v1 p.623}
 
 ## Baş organları
-Hasram suyu ile pişirilip yenen dişleri kalınlaştırıp lekelenene kadar pişirilirse, çıkarılır {cite:canon-ibn-sina-print-v1 p.623}
+Fergusla birlikte kalınlaşana ve çürüyen dişlerde sersemlenene kadar pişirin, sonra çıkarın {cite:canon-ibn-sina-print-v1 p.623}
 
 ## Göz organları
-Göz ilaç karışımlarında bulunabilir {cite:canon-ibn-sina-print-v1 p.624}
+Bazen göz ilaçlarının karışımlarına da karışıyor {cite:canon-ibn-sina-print-v1 p.624}
 
 ## Üyelerin Tartışılması
-Eğer serbest bırakılırsa, bu onun için daha iyidir ve mide için faydalı bir enjeksiyon hazırlanır {cite:canon-ibn-sina-print-v1 p.624}
+Yaşlandıkça daha iyi olur ve mide için faydalı bir lavman hazırlanır {cite:canon-ibn-sina-print-v1 p.624}
 
 ## Eklem makineleri
-Ve bundan gelen yenilik pişmiş değildir, çünkü ezilip göğüslerin ve eklem ağrısı olanların üzerine dökülürse onlara fayda sağlar {cite:canon-ibn-sina-print-v1 p.624}
+Henüz pişmemiş taze, eklem ağrısı çeken gut hastalarına dökülüp bastırılırsa onlara fayda sağlar {cite:canon-ibn-sina-print-v1 p.624}
 
 ## Rahim, adet ve paah (kurucunun kararının askıya alınmış başlıklı raporu)
-Kitap, yaşlanmış yağın bulanıklığından alınan enjeksiyonun rahim ülserleri için faydalı olduğunu belirtir {cite:canon-ibn-sina-print-v1 p.624}
+Kitap, yaşlı sakızdan yapılan lavmanı rahim ülserleri için faydalı olarak belirtiyor {cite:canon-ibn-sina-print-v1 p.624}

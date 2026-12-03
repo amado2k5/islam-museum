@@ -2,16 +2,19 @@
 id: person/ibn-battal
 lang: tr
 source_lang: ar
-translators: ['Claude Code subagent (claude-haiku-5-5), machine translation, not read by a human']
-provenance: {generated_by: "Claude Code subagent (prose-gaps translation)", model: claude-haiku-5-5, run: prose-gaps-person-4-mt, source: "content/ar/person/ibn-battal.md"}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/ibn-battal.md}
 ---
 ## Özet
-İmam ve hafız Ebu'l-Hasan Ali b. Halef b. Battal el-Maliki, hadis alanında *el-İ'tisam* adlı eserin yazarıdır. {cite:kashf-zunun-furqan p. 469}
+İmam El-Hafız Ebu el-Hasan Ali ibn Halef ibn Battal el-Maliki, hadislerde 'El-İ'tisam'ın yazarı. {cite:kashf-zunun-furqan p. 469}
 
-[[work/al-itisam-ibn-battal|el-İ'tisam]] adlı kitap ona nispet edilir. Hayatının tarihleri müzenin verilerinde belgelenmemiştir ve ek bir kaynağa ihtiyaç duyar. {cite:kashf-zunun-furqan p. 469}
+Ona bir kitap atfedilir [[work/al-itisam-ibn-battal|Oturma eylemi]]. Yaşam tarihleri müze verilerinde belgelenmemiştir ve ek kaynaklar gerektirir. {cite:kashf-zunun-furqan p. 469}
 
-## Ez-Zirikli'deki Kaydı
-Ez-Zirikli, Ali b. Halef b. Abdulmelik b. Battal, Ebu'l-Hasan'ın kaydında onu Kurtuba'dan bir hadis alimi olarak niteler ve ölümünü hicri 449 (miladi 1057) olarak gösterir. {cite:al-aalam vol. 4 p. 285} El yazması *Şerhu'l-Buhari*'sini sayar: birinci, üçüncü ve dördüncü cüzleri el-Ezhar kütüphanesinde, ikinci cüzü 776 yılında istinsah edilmiş olarak Fas'taki Karaviyyin kütüphanesinde, beşinci ve son cüzü Chester Beatty'de, bir parçası da İstanbul'dadır. {cite:al-aalam vol. 4 p. 285}
+## Medyadaki çevirisi
+El-Zerkali, Ali bin Halef ibn Abd al-Malik ibn Battal, Ebu el-Hasan hakkında bir biyografi yazmış, onu Kordoba halkından bir hadis âlimi olarak tanımlamış ve ölümünü 449 Hicri yılı, yani M.S. 1057'ye atfeder. {cite:al-aalam vol. 4 p. 285} 'El-Buhari Tefsiri' bir el yazmasında anılmıştır: birinci, üçüncü ve dördüncü ciltleri El-Ezhariyya'da, ikinci cildi ise 776 Hicri yılında Fez'deki Karawiyyin Kütüphanesi'nde, beşinci ve son bölümü Šüsterpeti'de, bir parçası ise İstanbul'da yer almaktadır. {cite:al-aalam vol. 4 p. 285}
 
-## Şezeratü'z-Zeheb'de
-İbn İmad onu hicri 449 olayları arasında, *Şerhu'l-Buhari*'nin müellifi Ebu'l-Hasan Ali b. Halef b. Abdulmelik b. el-Battal el-Kurtubi olarak anar; Ebu'l-Mutarrif el-Kanaziî ve kadı Yunus b. Abdullah'tan rivayet ettiğini ve Safer ayında vefat ettiğini söyler. {cite:shadharat-dhahab vol. 5 p. 214}
+## Altın parçalarında
+İbn al-İmad, onu 449 Hicri yılındaki olaylarda 'Şerh el-Buhari' adlı eserin yazarı olarak anar; Ebu el-Hasan Ali bin Halaf ibn Abd al-Malik ibn al-Battal al-Qurtubi'yi anlatır; Ebu el-Mutarif el-Kâzii ve Yunus ibn Abdullah el-Kadi'den rivayet ettiğini ve Sefer'de öldüğünü belirtir. {cite:shadharat-dhahab vol. 5 p. 214}
+
+## İslami İçerik Ansiklopedisi'nde
+Kartta İbn Battal, Mali âlimleri arasında bir hadis âlimi ve 'Şerh Sahih el-Buhari'nin yazarı' olarak bilinen Ebu el-Hasan Ali bin Halaf el-Kurtubi el-Balansi, diğer adıyla İbn el-Lijam olarak da bilinir. Kartta ölümünü 449 Hicri yılına tarihlendirir ve İyad'dan bildirilir ki, 474 Hicri yılında Valensiya'da ölmüş ve bir yanılsama olabileceği belirtilmiştir. {cite:islamenc 108/10369}.

@@ -2,15 +2,15 @@
 id: concept/hajar-al-yahud
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/hajar-al-yahud.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/hajar-al-yahud.md}
 ---
 
 ## Doğa
-Küçük bir ceviz gibi, ucundan çıkan çizgilerle kesilir, karşısındaki diğer çizgiler ise paralel, kesişir ve küçük parlak talis gibi bırakır. {cite:canon-ibn-sina-print-v1 p.495}
-Araştırmacının dipnotuna göre, bunlar İsrail zeytinleri. {cite:canon-ibn-sina-print-v1 p.495}
+Küçük bir fındık gibi, hafifçe uzamış; çizgiler uçta başlar ve diğer paralel çizgilerle karşıttır; kesişir ve küçük parlak parçalar olarak kalır. {cite:canon-ibn-sina-print-v1 p.495}
+Editörün notunda bunun İsrail zeytini olduğu belirtiliyor. {cite:canon-ibn-sina-print-v1 p.495}
 
 ## Üyelerin Faydaları
-Diyet organları: mideyi zayıflatır, uyum sağlamaz ve isteklerini kaybeder. {cite:canon-ibn-sina-print-v1 p.495}
-Sallanan uzuvlar: Böbrek taşlarından faydalanır, onları atarım, sıcak su içer ve içecek başıboş bırakılır. Bazıları mesane taşlarından fayda sağladığını iddia eder, ancak bu doğru değildir ve anal devenin kanını kestiği söylenir. {cite:canon-ibn-sina-print-v1 p.495}
+Sindirim organları: Bu mideyi zayıflatır, buna uygun değildir ve iştahı bastırır. {cite:canon-ibn-sina-print-v1 p.495}
+Salgılama organları: sıcak suda alınır, böbrek taşlarının giderilmesine yardımcı olur; dozajı belirtilmemiştir. Bazıları mesane taşlarının atılmasına yardımcı olduğunu iddia eder, ancak bu doğru değildir; anal kanamayı durdurduğu söylenir. {cite:canon-ibn-sina-print-v1 p.495}
 

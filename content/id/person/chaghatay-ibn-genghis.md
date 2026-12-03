@@ -2,18 +2,17 @@
 id: person/chaghatay-ibn-genghis
 lang: id
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-id-2026-11-23, source: content/ar/person/chaghatay-ibn-genghis.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/chaghatay-ibn-genghis.md}
 ---
+## Ikhtisar
+Shaghtai ibn Genghis Khan, yang oleh Ibn Khaldun disebut "Kadai" di antara mereka, putra [[person/genghis-khan|Genghis Khan]] dan saudara laki-laki [[person/jochi-ibn-genghis|Gucci]]. {cite:tarikh-ibn-khaldun-ibar p.1536}
 
-## Ringkasan
-Gaftai bin Gengzakhan, dan Ibn Khaldun memanggilnya “Kadai” di antara mereka, putra [[person/genghis-khan|Gengzakhan]] dan saudara laki-laki [[person/jochi-ibn-genghis|Joji]]. {cite:tarikh-ibn-khaldun-ibar p.1536}
-
-## Bagiannya dari kerajaan-kerajaan itu
-Ayahnya menunjuknya untuk memerintah wilayah antara Uyghur, Samarkand, Bukhara, dan Transoxiana. {cite:tarikh-ibn-khaldun-ibar p.1536}
+## Bagiannya dalam kerajaan-kerajaan
+Ayahnya mempercayakan kepadanya tanah antara wilayah Uyghur, Samarkand, Bukhara, dan Nuqra selatan. {cite:tarikh-ibn-khaldun-ibar p.1536}
 
 ## Setelah kematiannya
-Ibn Khaldun melaporkan bahwa ia meninggal sebelum memenuhi tujuannya, sehingga Möngke Khan menunjuk putra-putranya untuk memerintah Transoxiana sesuai dengan wasiat Genghis Khan kepada ayah mereka. Kerajaan kemudian didirikan di bawah keturunannya di Samarkand dan wilayah sekitarnya. {cite:tarikh-ibn-khaldun-ibar p.1536}
+Ibn Khaldun menceritakan bahwa ia meninggal tanpa menyelesaikan hubungannya, sehingga Mengu Timur menunjuk putra-putranya ke seberang sungai, mengeksekusi warisan Genghis Khan dari ayah mereka. Kerajaan tetap berada di tangan keturunannya di Samarkand dan wilayahnya. {cite:tarikh-ibn-khaldun-ibar p.1536}
 
 ## Catatan
-Data tersebut tidak mencantumkan tahun kelahiran dan kematiannya; informasi tambahan diperlukan.
+- Data tersebut tidak mencatat tahun kelahiran dan kematiannya, sehingga memerlukan sumber tambahan.

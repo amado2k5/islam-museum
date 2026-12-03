@@ -2,8 +2,20 @@
 id: place/falmus
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/place/falmus.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/place/falmus.md}
 ---
-## Ringkasan
-Lamus adalah benteng yang menurut penulis hancur di musim dingin, sehingga penduduknya melarikan diri ke gua-gua jauh di mana mereka menyalakan api, lalu kembali ke sana di musim panas. {cite:nuzhat-al-mushtaq-2002 p.954}
+
+## الخلاصة
+حصن فلموس حصن يبعد عن الساحل مائة ميل في أرض الشمال الباردة، يخرب في زمن الشتاء فيفر أهله إلى كهوف بعيدة عن البحر يوقدون فيها النيران، ثم يعودون إليه في الصيف إذا انجلى القتام وارتفعت الأمطار.
+
+## Lokasi dan latar
+ترد في نزهة المشتاق في الجزء الرابع من الإقليم السابع، وهو باب بلاد الروسية وأهل الشمال في مسار الساحل البارد.
+
+## في النصوص
+يقول الإدريسي: «ومنه إلى حصن فلموس على بعد من الساحل مائة ميل وهو حصن خراب في زمن الشتاء وأهله يفرون عنه إلى كهوف بعيدة عن البحر فيأرون إليها ويوقدون فيها النيران مدة أيام الشتاء وزمن البرد ولا يفترون عن وقود النيران فإذا كان زمن الصيف وانجلى القتام عن الساحل وارتفعت الأمطار عادوا إلى حصنهم» {cite:nuzhat-al-mushtaq-2002 p. 954}.
+ومن هذا الحصن إلى مدينة مدسونة ثلاث مائة ميل، وهي مدينة كبيرة عامرة أهلها مجوس يعبدون النيران، ومنها إلى مدينة صونو من أرض المجوس على الساحل سبعون ميلاً {cite:nuzhat-al-mushtaq-2002 p. 954}.
+
+## ملاحظات للمحققين
+- إحداثيات السجل تنسب حصن فلموس إلى حصن في وسط صقلية/الأندلس ⁦(سواحل المتوسط)⁩؛ لكن موضع النص في باب بلاد الروسية والبحر البارد يضعه في أقصى الشمال — التباس واضح بين سياق القسم الجغرافي والإحداثيات، فيُنصح بمراجعة الهوية بالكامل.

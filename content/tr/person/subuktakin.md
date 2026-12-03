@@ -2,11 +2,11 @@
 id: person/subuktakin
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/subuktakin.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/subuktakin.md}
 ---
-## Özet
-Sebuktakin, İzz-Devle Bakhtiyar ibn Mu'izz al-Dawla'nın başkâşıydı. El-Suyuti, el-Muti'nin felç geçirip dili ağırlaştığında, onu tahttan çekilmeye ve konuyu oğlu el-Ta'i'ye devretmeye teşvik ettiğini ve bunun 363 Hicri yılında yaptığını belirtir. {cite:tarikh-khulafa-minhaj-1434 p.624}
+## Genel Bakış
+Subtakin, İzz-Devle Bakhtiyar ibn Mu'izz al-Dawla'nın hizmetkârı. Al-Suyuti, al-Muta'i felç olduğunda ve dili ağırlaştığında, onunla birlikte tahttan çekilmesini ve liderliği oğlu el-Tai'ye devretmesi için dua ettiğini anlatır. Bunu 363 Hicri yılında yaptı. {cite:tarikh-khulafa-minhaj-1434 p.624}.
 
-## Khula'dan sonra
-Ertesi günden itibaren El-Ta'i onu tahttan indirdi, sultanlığı indirdi, sancağa atadı ve ona Nasr al-Dawla unvanını verdi. Sonra onunla İzzdövle arasında bir çatışma çıktı, bu yüzden Türkler kendilerini çağırdı, kabul ettiler ve aralarında savaşlar başladı. {cite:tarikh-khulafa-minhaj-1434 p.626}
+## Bildirimden sonra
+Ertesi gün Al-Tai ona kraliyet giysisini, bayrağını verdi ve Nasr al-Dawla unvanını verdi. Sonra Izz al-Dawla ile arasında bir anlaşmazlık çıktı. Türkleri sarayına çağırdı, onlar da ona karşılık verdi ve aralarında savaşlar çıktı {cite:tarikh-khulafa-minhaj-1434 p.626}.

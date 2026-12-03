@@ -2,16 +2,17 @@
 id: person/ridwan-ibn-tutush
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/ridwan-ibn-tutush.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/ridwan-ibn-tutush.md}
 ---
-## Özet
-Ridwan ibn Tac al-Dawla [[person/tutush|Tutuch]] ibn Alp Arslan'ın kardeşi [[person/duqaq-ibn-tutush|Duqqaq]] Şam'daydı, bu yüzden kral ile anlaşmazlık yaşadılar {cite:tarikh-ibn-khaldun-ibar}.
 
-## Halep Kralı
-İbn Haldun, babasının saf öncesi yoldaşlarına itaat etmelerini öğütlediğini anlatır. Tuttiş, 488 Hicri'de Rayı'da öldürüldüğünde, Hit'ten haber aldı ve Halep'e döndü {cite:tarikh-ibn-khaldun-ibar}.
+## Genel Bakış
+Ridwan bin Tac al-Dawla [[person/tutush|Totosh]] İbn Alp Arslan. Kardeşi [[person/duqaq-ibn-tutush|Kapı Tık]] Şam'da ve her ikisi de El-Kaide'ye karşı çıktı {cite:tarikh-ibn-khaldun-ibar}.
 
-Al-Hasan ibn Aftakin'in devlet kanadı gece Halep Kalesi'nde isyan etti ve sloganını ilan ederek vaazlar sundu. İbn Haldun, devletini iyi yönettiğini belirtti {cite:tarikh-ibn-khaldun-ibar}.
+## Halep Valisi
+İbn Haldun, babasının savaş öncesi yoldaşlarına Ridwan'a itaat etmelerini emrettiğini belirtir. Tutush, 488 Hicri'de Rai'de öldürüldüğünde, haber Hit'te Ridwan'a ulaştı ve Halep'e döndü {cite:tarikh-ibn-khaldun-ibar}.
 
-## Nasibib
-499 Hicri {cite:tarikh-ibn-khaldun-ibar} yılında el-Albi ile birlikte Nisibi'yi kuşattı.
+El-Hasan bin İftekin'in devlet kanadı Halep Kalesi'nde gece durdu, amblemini ilan etti ve vaazlar vererek vaazların kürsüsünde ve mahallelerinde ona verdiği vaazlar verdi. İbn Haldun, devletini iyi yönettiğinden bahseder {cite:tarikh-ibn-khaldun-ibar}.
+
+## Nisibin
+499 Hicri'de el-Alabi ile birlikte Nusaybin'i kuşattı {cite:tarikh-ibn-khaldun-ibar}.

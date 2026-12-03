@@ -2,8 +2,8 @@
 id: event/conrad-montferrat-assassination-588
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/event/conrad-montferrat-assassination-588.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/event/conrad-montferrat-assassination-588.md}
 ---
 ## Ikhtisar
 Pada 13 Rabi' al-Akhir 588 H, Marquis dari bangsa Franka, Penguasa Tyre ([[person/conrad-de-montferrat|Conrad dari Montferrat]]), ia dibunuh. Ibn al-Athir menganggapnya sebagai salah satu iblis terbesar bangsa Franka. {cite:kamil-ibn-al-athir p.213}

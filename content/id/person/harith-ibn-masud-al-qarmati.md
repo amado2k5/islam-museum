@@ -2,11 +2,12 @@
 id: person/harith-ibn-masud-al-qarmati
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/harith-ibn-masud-al-qarmati.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/harith-ibn-masud-al-qarmati.md}
 ---
-## Ringkasan
-Harith ibn Mas'ud al-Qarmati adalah pemimpin Qarmatian yang muncul di wilayah hitam Irak. Ibn al-Athir menceritakan dalam Al-Kamil bahwa lebih dari sepuluh ribu orang berkumpul bersamanya di bagian selatan Wasit yang percaya pada sekte Qarmatian dan merahasiakannya, lalu mereka membongkar keberadaannya. {cite:kamil-ibn-al-athir p.137}
 
-## Dalam karya kesuksesan
-Harith memulai kampanye Al-Muwafiqiyya dan membangun sebuah rumah di sana yang disebut 'Dar al-Hijra,' dan mengambil alih wilayah tersebut. Ibn al-Athir menggambarkan para pengikutnya sebagai orang yang menjarah, mengutuk, dan membunuh, serta mengalahkan Banu ibn Nafis. {cite:kamil-ibn-al-athir p.137}
+## Ikhtisar
+Harith ibn Mas'ud al-Qarmati, salah satu pemimpin Qarmati yang muncul di pedesaan Irak. Ibn al-Athir menyebutkan dalam "Al-Kumail" bahwa lebih dari sepuluh ribu orang yang membawa Kredo Qatar dan menyembunyikannya berkumpul di sekelilingnya di pedesaan Wasit, lalu mengungkapkannya. {cite:kamil-ibn-al-athir p.137}
+
+## Di tanah Al-Wafaqiya
+Harith pindah ke tanah Al-Wafaqiyah, membangun sebuah rumah di sana yang disebut "Rumah Migrasi," dan merebut wilayah itu. Ibn al-Athir menggambarkan para pengikutnya sebagai orang yang menjarah, menangkap, dan membunuh, serta mengatakan mereka mengalahkan Banu ibn Nufis. {cite:kamil-ibn-al-athir p.137}

@@ -2,19 +2,19 @@
 id: concept/diyudar
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/diyudar.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/diyudar.md}
 ---
 
 ## Doğa ve Seçim
-Doğa: Hint çamı adı verilen bir bal cinsi, çubukları zarnabad çubuklarına benzer ve hafif bir keskinliği vardır. Ve çiy payı, yani sütü, sıcak, baharatlı ve susamıştır. {cite:canon-ibn-sina-print-v1 p.440}
-Cazibe: Üçüncü kademede sıcakta olduğundan daha fazla kurutulur. {cite:canon-ibn-sina-print-v1 p.440}
+Doğa: Hint çamı adı verilen bir çam türü. Sapları Zarnabad ağacına benzer; hafif bir keskinliği vardır. Sütü sıcak ve geçirgendir, susuzluk yapar. {cite:canon-ibn-sina-print-v1 p.440}
+Mizaç: Üçüncü derece, sıcaklığından daha yüksek kuruluğu. {cite:canon-ibn-sina-print-v1 p.440}
 
 ## Fiiller ve Özellikler
-Sütünde yanmış bir tür bulunur ve kusmukta özü boşalır. {cite:canon-ibn-sina-print-v1 p.440}
+Sütünün yakıcı bir nüfuzu vardır ve özü bir hikaye anlatıcısının kusmasıdır. {cite:canon-ibn-sina-print-v1 p.440}
 
 ## Üyelerin Faydaları
-Eklem makineleri: sinir gevşemesi, felç ve güç için iyidir, hiçbir şey bunun yerini tutamaz. {cite:canon-ibn-sina-print-v1 p.440}
-Baş organları: Soğuk beyin hastalıkları için faydalıdır. {cite:canon-ibn-sina-print-v1 p.440}
-Gıda organları: Süt susuzluğu. {cite:canon-ibn-sina-print-v1 p.440}
-Organ sallanma: böbrek ve mesanedeki taşları kırar, doğayı hapseder ve yemek pişirirken oturma yerinin gevşemesini ortadan kaldırır. {cite:canon-ibn-sina-print-v1 p.440}
+Eklemler: Sinir krizi, felç ve yüz felci için iyidir; kitap bu durumlar için daha iyi bir şey olmadığını söylüyor. {cite:canon-ibn-sina-print-v1 p.440}
+Baş: Beyin soğuk algınlığı için faydalıdır. {cite:canon-ibn-sina-print-v1 p.440}
+Sindirim organları: Sütü susuzluğa neden olur. {cite:canon-ibn-sina-print-v1 p.440}
+Dışkı organları: Böbrekler ve mesanedeki taşları parçalar, bağırsakları bağlar ve çıban halindeyken anal sarkmayı giderir. {cite:canon-ibn-sina-print-v1 p.440}

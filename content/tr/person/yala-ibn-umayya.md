@@ -2,11 +2,14 @@
 id: person/yala-ibn-umayya
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/yala-ibn-umayya.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/yala-ibn-umayya.md}
 ---
-## Özet
-Ya'la ibn Umayyah ibn Abi Ubeyde el-Tamimi el-Makki, Kurayş'ın müttefiki; kendisi Ya'la ibn Muniya bint Ghazwan'dır, Utbah ibn Ghazwan'ın kız kardeşidir. Fetih günü İslam'ı benimsedi ve dönüşümü iyiydi. Taif ve Tabuk'a katıldı, yaklaşık yirmi hadisi vardır ve hadisleri iki sahihtedir. {cite:siyar-alam-nubala-ideas-house p.4254}
+## Genel Bakış
+Mekke'den olan Ya'la ibn Umeyye ibn Abi Ubeyde el-Temimi, Kureyş'in müttefiki — annesi Utbah ibn Gazvan'ın kız kardeşi Minya bint Gazvan'dı. Fetih gününde İslam'ı benimsedi ve bu konuda üstün başarı gösterdi; iki Sahih'te materyalleri bulunan yaklaşık yirmi hadisi vardır. {cite:siyar-alam-nubala-ideas-house p.4254}
 
-## Statüsü
-İbn Sa'd şöyle demiştir: Ya'la ibn Muniyah Mekke'de fetvalar verirdi ve söylenir ki Ömer'in komşuları tarafından atanmıştır. En cömert ve güvenilir sahabelerden biriydi; Yemen'deyken kitapları ilk kez o tarihe çıkardı. Altmış yaşında öldü. {cite:siyar-alam-nubala-ideas-house p.4254}
+## Durum
+İbn Sa'd, Ya'la'nın Mekke'de bir fetva verdiğini söyler; diğerleri ise Umar'ın onu komşularına atadığını; cömert ve zengin yoldaşlar arasında yer aldığını ve Yemen'deki döneminde bugün bile yazan ilk kişi olduğunu belirtir. 60 Hile yılında öldü. {cite:siyar-alam-nubala-ideas-house p.4254}
+
+## İslami İçerik Ansiklopedisi'nde
+Kart, Kureyş'in müttefiki Ya'la ibn Umeyye el-Tamimi el-Makki'yi, fetih gününde İslam'ı benimsemiş ve Teif ile Tabuk'a tanık olan bir sahabe olarak tanımlar. Yaklaşık yirmi hadisi vardır ve hadisleri iki Sahih'tedir. 38 Hicri yılında Ali ile birlikte Sifin'de öldürüldüğü yazmaktadır. {cite:islamenc 108/10413}.

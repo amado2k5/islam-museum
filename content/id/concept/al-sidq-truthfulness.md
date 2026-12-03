@@ -2,17 +2,17 @@
 id: concept/al-sidq-truthfulness
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/concept/al-sidq-truthfulness.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/concept/al-sidq-truthfulness.md}
 ---
 ## Ringkasan
 Dalam riwayat Ka'b, ia diselamatkan oleh kebenaran ketika menyadari bahwa ia hanya bisa diselamatkan melalui kebenaran, dan bahwa kejujurannya kepada Nabi dianggap sebagai berkah terbesar setelah Islam. {cite:ibn-hisham-saqqa 4/177, 180-181}
 
 ## Dalam novel
-[[event/kaab-tells-the-prophet-the-truth|Dia percaya padanya]] dan apa yang terjadi setelahnya; lalu [[event/kaab-offers-his-wealth-and-vows-truthfulness|dia membuat sumpahnya]]. {cite:ibn-hisham-saqqa 4/177, 180-181}
+[[event/kaab-tells-the-prophet-the-truth|Amal]] Dan apa yang terjadi setelahnya; lalu [[event/kaab-offers-his-wealth-and-vows-truthfulness|sumpah]]. {cite:ibn-hisham-saqqa 4/177, 180-181}
 
 ## Catatan
-- Halaman tersebut mengutip apa yang dikatakan Kaab tentang dirinya sendiri; perlakuan etis umum memerlukan sumber lain (needs_source).
+- Halaman tersebut menyampaikan apa yang dikatakan Kaab tentang dirinya sendiri; perlakuan etis umum memerlukan sumber lain (needs_source).
 
 ## Dari rangkaian kemenangan jelas
 Sheikh Omar Abdul Kafi mengatakan dalam episode kedua bahwa Nabi membenci kebohongan dan menyukai kebenaran, mengkritik bahwa banyak orang berbohong bahkan dalam ibadah. Ia memberikan contoh Takbir Ihram, yang diucapkan oleh penyembah tanpa mempertimbangkan maknanya. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep02 00:13:00}
@@ -37,9 +37,9 @@ Sheikh menceritakan tentang sebuah perusahaan keamanan yang didatangi oleh pemud
 :::
 
 ## Dari pelajaran Sheikh Omar Abdel Kafi: Penafsiran Al-Qur'an (Episode 6)
-Sheikh mengatakan bahwa kebohongan menyebabkan kebingungan dan ketegangan di dunia ini, dan mengklaim bahwa pembohong menggunakan tujuh area di otaknya untuk mengonfirmasi kebohongannya, lalu perlu mengingat dan mencocokkannya dengan kebohongan berikutnya, sementara orang yang jujur hanya menempati tiga area (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep06 00:43:00}.
+Sheikh mengatakan bahwa kebohongan menimbulkan kebingungan dan ketegangan di dunia, mengklaim bahwa pembohong menggunakan tujuh area di otaknya untuk mengonfirmasi kebohongannya, lalu harus mengingat dan mencocokkannya dengan kebohongan berikutnya, sementara yang jujur hanya menempati tiga area (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep06 00:43:00}.
 
-Sang Sheikh menceritakan sebuah hadits yang menyatakan bahwa berbohong membawa pada ketidakmoralan dan kejahatan menyebabkan Api, dan bahwa seseorang terus berbohong sampai ia tercatat sebagai pembohong di hadapan Tuhan. Ia berdoa kepada Allah agar kita menjadi jujur dalam ucapan, perbuatan, dan tindakan {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep06 00:43:30}. Ia menjelaskan bahwa omongan kosong adalah sesuatu yang diabaikan oleh orang rasional dari perhitungannya dan tidak membuang waktunya {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep06 00:43:30}.
+Sheikh menceritakan hadis yang berbohong menyebabkan ketidakmoralan dan kejahatan membawa pada Api, dan bahwa seseorang terus berbohong sampai ia tercatat sebagai pembohong di hadapan Tuhan, berdoa kepada Tuhan agar kita menjadi jujur dalam ucapan, perbuatan, dan perbuatan {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep06 00:43:30}. Dia menjelaskan bahwa pembicaraan kosong adalah sesuatu yang orang rasional akan membatalkan dari akunnya dan tidak membuang waktunya {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep06 00:43:30}.
 
 ## Dari seri Pure Spring: Tingkatan Kejujuran
 Sheikh mengatakan bahwa kejujuran memiliki tingkat: kejujuran dalam ucapan, lalu niat, kemudian tekad, kemudian kesetiaan, dan kemudian dalam semua agama—doa, zakat, puasa, menjaga ikatan keluarga, dan menghindari fitnah, iri hati, dan kebencian. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep20 00:27:00}
@@ -77,8 +77,11 @@ Sheikh mengkritik karyawan dan pejabat yang bekerja tanpa ketulusan, mengatakan 
 Sheikh merangkum kualitas-kualitas dalam kerangka berikut: kejujuran dalam ucapan, kejujuran dalam perbuatan, ketulusan niat, kepercayaan, dan makan makanan yang sah. Ia menyebutkan bahwa utusan memerintahkan untuk makan hal-hal baik, dan bertanya apakah sifat-sifat ini menjadi cara bertindak. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep21 00:36:30}
 
 ## Di program Mostafa Hosni "People of Paradise"
-Mustafa Hosni [[person/mustafa-hosny|mendedikasikan]] episode ketujuh dari programnya [[work/ahl-al-jannah|"Orang-orang Surga"]] untuk yang jujur dan pembohong, menggambarkan yang benar sebagai orang yang memilih kebenaran untuk mencapai apa yang diinginkannya, meskipun berbohong adalah cara hidupnya. {cite:assabile-mustafa-hosny ahl-al-jannah/ep07 00:02:30} Ka [[person/kaab-ibn-malik|'b ibn Malik]] dianggap sebagai salah satu Sahabat Kebenaran yang paling terkenal: dia meninggalkan Tabuk saat memiliki dua tunggangan. Pertempuran di tengah panas itu berlangsung sekitar seribu kilometer seperti yang dia katakan, dan para munafik meminta maaf karena berbohong. Adapun dia, dia berkata kepada Nabi bahwa jika dia berada di antara orang-orang di dunia ini, dia akan melarikan diri dari amarahnya dengan alasan karena dia menjadi sasaran perdebatan, tetapi dia tidak akan berbohong. {cite:assabile-mustafa-hosny ahl-al-jannah/ep07 00:04:00} {cite:assabile-mustafa-hosny ahl-al-jannah/ep07 00:04:30} {cite:assabile-mustafa-hosny ahl-al-jannah/ep07 00:05:00} Dinawayatkan bahwa Abu Sufyan, seorang politeis, jujur dalam jawabannya kepada Nabi di hadapan bangsa Romawi besar, mengatakan bahwa jika bukan karena rasa malu karena terpengaruh oleh kebohongan, ia akan berbohong. {cite:assabile-mustafa-hosny ahl-al-jannah/ep07 00:15:00} Ia mengatakan bahwa saat muda, ia mengikuti kursus penjualan sekitar sepuluh tahun lalu, di mana ia belajar bahwa dunia mencari kredibilitas. Ia menyarankan 'lembaran kebohongan': menghitung kebohongannya setiap hari selama seminggu lalu menguranginya hingga kertasnya kosong. {cite:assabile-mustafa-hosny ahl-al-jannah/ep07 00:17:00} {cite:assabile-mustafa-hosny ahl-al-jannah/ep07 00:24:00}
+dia mengalokasikan [[person/mustafa-hosny|Mostafa Hosni]] Episode tujuh dari programnya [[work/ahl-al-jannah|"Orang-Orang Surga"]] Karena yang jujur dan pembohong, dan yang jujur didefinisikan sebagai seseorang yang memilih kebenaran untuk mencapai apa yang mereka inginkan, meskipun berbohong adalah cara hidupnya. {cite:assabile-mustafa-hosny ahl-al-jannah/ep07 00:02:30} dan membuat [[person/kaab-ibn-malik|Ka'b bin Malik]] Di antara sahabat paling terkenal yang jujur: ia meninggalkan Tabuk saat ia memiliki dua tunggangan. Pertempuran di tengah panas membentang sekitar seribu kilometer, seperti yang ia katakan, dan para munafik itu meminta izin karena berbohong. Adapun dirinya, ia berkata kepada Nabi bahwa jika ia bersama orang lain dari dunia, ia akan melarikan diri dari amarahnya dengan alasan karena ia sering berdebat, tetapi ia tidak akan berbohong. {cite:assabile-mustafa-hosny ahl-al-jannah/ep07 00:04:00} {cite:assabile-mustafa-hosny ahl-al-jannah/ep07 00:04:30} {cite:assabile-mustafa-hosny ahl-al-jannah/ep07 00:05:00} Diceritakan bahwa Abu Sufyan, seorang politeis, jujur dalam jawabannya tentang Nabi di hadapan bangsa Romawi besar, mengatakan bahwa jika bukan karena kerendahan hati dipengaruhi oleh kebohongan, ia akan berbohong. {cite:assabile-mustafa-hosny ahl-al-jannah/ep07 00:15:00} Dia mengatakan bahwa dia mengikuti kursus penjualan sekitar sepuluh tahun lalu saat muda, di mana dia belajar bahwa dunia mencari kredibilitas, dan dia menyarankan sebuah "lembar kebohongan": menghitung kebohongannya setiap hari selama seminggu lalu menguranginya sampai kertas kosong. {cite:assabile-mustafa-hosny ahl-al-jannah/ep07 00:17:00} {cite:assabile-mustafa-hosny ahl-al-jannah/ep07 00:24:00}
 
 ## Dari pelajaran Sheikh Omar Abdul Kafi: Penjelasan Kitab Manfaat (Episode 9)
 
 Sheikh menyebutkan bahwa berbohong membawa pada kebejatan dan kejahatan ke Api, dan bahwa kebenaran dan kebenaran membawa ke Surga, dan bahwa orang yang mengumpulkan hadits melawan Nabi adalah salah satu orang yang paling menipu. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep09 00:00:00} {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep09 00:00:30} ⁦(needs_source: صياغة التسجيل مضطربة)⁩
+
+## Dalam Ensiklopedia Konten Islam
+Kartu kebenaran adalah kebajikan besar dari etika Islam dan cabang iman yang memurnikan jiwa, dan didefinisikan sebagai narasi sesuatu apa adanya, dan bahwa itu adalah kebalikan dari kebohongan. {cite:islamenc 114/22397}

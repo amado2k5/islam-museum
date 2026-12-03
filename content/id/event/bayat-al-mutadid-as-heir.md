@@ -2,16 +2,16 @@
 id: event/bayat-al-mutadid-as-heir
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/event/bayat-al-mutadid-as-heir.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/event/bayat-al-mutadid-as-heir.md}
 ---
-## Ringkasan
-Al-Tabari menyebutkan sumpah setia kepada Abu al-Abbas sebagai putra mahkota, dan ia diberi gelar Al-Mu'tadid Billah. Definisi Sunnah berbeda antara dua riwayat. {cite:tabari-tarikh-abu-al-fadl j.10 p.22}
+## Ikhtisar
+Al-Tabari menyebutkan sumpah setia kepada Abu al-Abbas sebagai ulama Zahir, yang diberi gelar penyerang Tuhan. Ia menyebut Sunnah dengan cara berbeda dalam dua riwayat. {cite:tabari-tarikh-abu-al-fadl j.10 p.22}
 
 ## Narasi Al-Tabari
-Dalam berita tahun 278 H, al-Tabari menyebutkan sumpah setia kepada Abu al-Abbas sebagai putra mahkota di Safar, dan memberinya gelar Al-Mu'tadid Billah. {cite:tabari-tarikh-abu-al-fadl j.10 p.22} Dalam berita tahun 279 H, ia menyebutkan penggulingan Ja'far al-Mufawwakkid dari perjanjian dan pengangkatannya sebagai al-Mu'tadid dalam Muharram. {cite:tabari-tarikh-abu-al-fadl j.10 p.28}
+Dalam sebuah riwayat dari tahun 278 H, al-Tabari menyebutkan sumpah Abu al-Abbas sebagai ahli waris yang sah di Safar, dan gelarnya adalah al-Mu'tadi billah. {cite:tabari-tarikh-abu-al-fadl j.10 p.22} Dalam perhitungan tahun 279 H, disebutkan pemecatan Ja'far al-Mufawad dari kekhalifahan dan penunjukan agresor di Muharram. {cite:tabari-tarikh-abu-al-fadl j.10 p.28}
 
-## Narasi Al-Suuji
-Al-Suyuti menceritakan bahwa Al-Mu'tamid duduk dalam dewan umum pada tahun 279 H, di mana ia bersaksi bahwa ia telah mencopot putra yang diangkatnya dari jabatan putra mahkota dan bersumpah setia kepada Abu al-Abbas, dengan gelar al-Mu'tadid. {cite:tarikh-khulafa-minhaj-1434 p.569}
+## The Novel of Al-Suyuti
+Al-Suyuti menceritakan bahwa sang pelaku mengadakan sidang umum pada tahun 279 H, memanggil saksi bahwa ia telah mengeluarkan putranya al-Mufawad dari kekhalifahan, dan ia mengucapkan sumpah kepada Abu al-Abbas dengan gelar 'Mu'ta'id' (pelanggar). {cite:tarikh-khulafa-minhaj-1434 p.569}
 
-Konflik antara tahun 278 dan 279 ada dalam sumber-sumbernya, dan museum ini tidak mungkin terjadi.
+Konflik antara tahun 278 dan 279 ditemukan dalam sumber-sumbernya, dan museum tidak mendukung keduanya.

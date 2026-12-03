@@ -2,22 +2,21 @@
 id: journey/medina-to-mecca
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/journey/medina-to-mecca.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/journey/medina-to-mecca.md}
 ---
-
-## Ringkasan
-Perjalanan Ibn Battuta dari [[place/medina|Madinah]] ke [[place/mecca|Mekah]] selama ziarah pertamanya, bersama dengan karavan Levant, seperti yang diceritakan dalam perjalanannya {cite:rihla-ibn-battuta-1958 pp.78–79}.
+## Ikhtisar
+Jalan Ibn Battuta dari [[place/medina|Kota]] Ke [[place/mecca|Mekah]] dalam perjalanan ziarah pertamanya, bersama karavan Suriah, seperti yang ia ceritakan dalam perjalanannya {cite:rihla-ibn-battuta-1958 pp.78–79}.
 
 ## Jalur
-Ia meninggalkan Madinah dengan tujuan Mekah, sehingga ia tinggal di dekat Dhu al-Hulayfah dan masuk Ihram untuk Haji sendirian, lalu tinggal di Al-Rawha' {cite:rihla-ibn-battuta-1958 p.78}.
+Ia meninggalkan Madinah menuju Mekah, dan di dekat Dhu al-Hulayfah, ia memasuki negara Ihram untuk Haji sendirian, lalu turun dari kuda di Al-Rahah {cite:rihla-ibn-battuta-1958 p.78}.
 
-Dari Al-Ruha ke [[place/badr|Badr]], melewati Al-Safra, yang merupakan lembah dengan air, pohon palem, dan benteng {cite:rihla-ibn-battuta-1958 p.78}.
+Dari perjalanan ke [[place/badr|Badr]], melewati Safra, sebuah lembah air, pohon palem, dan sebuah benteng {cite:rihla-ibn-battuta-1958 p.78}.
 
-Dari Badr ke Al-Bazwa, lalu Wadi Rabigh, dan dari sana tiga tahap ke Khulais, kemudian Aqbat Al-Suwaiq, Asfan, dan Batn Mar, akhirnya tiba di Mekah pada pagi hari {cite:rihla-ibn-battuta-1958 pp.78–79}.
+Dari Badr ke Al-Buzawi, lalu Wadi Rabig. Dari sana, ada tiga tahap menuju Khalifah, lalu naik Al-Suwaiq, Asfan, dan Batn Al-Mar, tiba di Mekah saat fajar {cite:rihla-ibn-battuta-1958 pp.78–79}.
 
-## Catatan tentang tanda baca
-Nomor diberi nomor dalam cetakan pada edisi 1958. Versi pemindai yang digunakan dalam pengaturan meningkatkan nomor cetak satu di atas nomor halaman dalam file.
+## Catatan tentang pemisahan halaman
+Nomor halaman adalah nomor cetak untuk edisi 1958. Versi hasil scan yang digunakan untuk menyiapkan halaman ini menambahkan satu nomor pada nomor halaman cetak dalam file.
 
 ## Sumber
 - {cite:rihla-ibn-battuta-1958}

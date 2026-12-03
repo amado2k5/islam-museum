@@ -2,16 +2,20 @@
 id: person/abdallah-ibn-abi-bakr-hazm
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/abdallah-ibn-abi-bakr-hazm.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/abdallah-ibn-abi-bakr-hazm.md}
 ---
 ## Özet
-Abdullah ibn Abi Bekir ibn Muhammed ibn Amr ibn Hazm al-Ansari, Ahmed Amin {cite:duha-islam p.642-643} sunumunda Al-Maghazi kitabının ikinci kategorisindendir.
+Abdullah ibn Ebi Bekir ibn Muhammed ibn Amr ibn Hazm el-Ensari, Maghazi kitabının ikinci bölümünden Ahmed Amin sunumunda {cite:duha-islam p.642-643}.
 
 ## Soyu ve ailesi
-Büyük büyükbabası [[person/amr-ibn-hazm|Amr bin Hazm]], önde gelen sahabelerden biriydi. Peygamber, onu Yemen halkına dini anlayış sağlamak için gönderdi. Babası Ebu Bekir, Ömer bin Abdülaziz için Medine'nin hakimiydi ve [[person/umar-ibn-abd-al-aziz|Ömer bin Abdülaziz ona]] hadislerin toplanmasını talep eden mektup yazdı {cite:duha-islam p.642-643}.
+Cidde El-Tala [[person/amr-ibn-hazm|Amr bin Hazm]] Peygamber'in Yemen halkına din öğretmek için gönderdiği büyük sahabelerden biriydi. Babası Ebu Bekir, Ömer bin Abdülaziz için Medine'nin hakimiydi ve ona yazdı [[person/umar-ibn-abd-al-aziz|Ömer bin Abdülaziz]] Hadislerin toplanmasını gerektirir {cite:duha-islam p.642-643}.
 
 ## Maghazi üzerindeki etkisi
-Umre'den Aişe'den rivayetçi olan Fatimah ile evlendi, böylece askeri seferlerle ilgili birçok hadis toplayabildi. [[person/ibn-ishaq|İbn İshaq]], [[person/al-waqidi|el-Vaqidi]], İbn Sad ve [[person/al-tabari|el-Taberi tarafından kendisinden birçok rapor iletildi]] ve biyografi ve seferler kitapları üzerinde büyük etki yarattı {cite:duha-islam p.642-643}.
+Fatıma ile evlendi; Fatimah, Umre bint Abd al-Rahman'dan Aişeden rivayet eder, böylece seferlerle ilgili birçok hadis toplayabildi. Kendisinden bahsettiği birçok haber aktarıldı [[person/ibn-ishaq|İbn İshaq]] و [[person/al-waqidi|El-Vaqidi]] Ve İbn Saad ve [[person/al-tabari|el-Tabari]], ve biyografi ile keşif gezileri kitapları üzerinde büyük bir etki bıraktı {cite:duha-islam p.642-643}.
 
-Ahmed Amin'in çizelgesinde 135 Hicri {cite:duha-islam p.639} yılında öldüğü belirtilir; bu tarih tek bir kaynaktan alınmakta olup ikinci bir kaynak gerektirir.
+Ahmed Amin'in ölüm listesinde 135 Hicri'deki ölümünü belirtir {cite:duha-islam p.639}; ve bu tarih bir kaynaktan alınmıştır ve ikinci bir kaynak gerektirir.
+
+## İbn al-Imad'a göre: 'Şadharat al-Dhahab'
+
+İbn al-İmad, onu yüz otuz beş hicri yılında anar ve "doğru görüşe göre" der ve Malik ve Sufyanların şeyhi Abdullah ibn Ebi Bekir ibn Muhammed ibn Amr ibn Hazm el-Ensari el-Medeni adına "doğru görüşe göre" der. {cite:shadharat-dhahab vol. 2 p. 156} Anas ve bir gruptan anlattığını ve çok bilgili olduğunu ekler. {cite:shadharat-dhahab vol. 2 p. 156} Bu, Ahmed Amin'in takviminde belirttiği 135 Hicri yılında öldüğüne uyanıyor.

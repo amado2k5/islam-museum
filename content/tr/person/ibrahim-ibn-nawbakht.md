@@ -2,14 +2,14 @@
 id: person/ibrahim-ibn-nawbakht
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/ibrahim-ibn-nawbakht.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/ibrahim-ibn-nawbakht.md}
 ---
 
-## Özet
-Ebu İshaq İbrahim bin Nevbekht, en erken Şii ilahiyatçılardan biri ve "El-Yakut" kitabının yazarıydı. {cite:duha-islam p.892}
+## Genel Bakış
+Ebu İshaq İbrahim bin Nevbekt, erken dönem Şii ilahiyatçılarından biri ve *Al-Yaqut* (Al-Yaqut) adlı kitabın yazarıydı. {cite:duha-islam p.892}
 
 ## Yakut Kitabı
-Ahmed Amin, "Duha al-Islam"da kitabı arkadaşı Ebu Abdullah el-Zancani tarafından kendisine hediye edilen nadir bir el yazmasında okuduğunu belirtir. Kitabın, Mu'tazillerin temel kitaplarına benzediğine inanır; birkaç konu dışında, İmamı, Ali'nin İmamı ve ondan sonraki on bir İmam gibi. Bu, Şiiler ile Mu'tazillerin temel ilkelerinin yakınlaştığının kanıtı olarak kabul edilir. Bu, Ahmed Amin'in görüşüdür. {cite:duha-islam p.892}
+Ahmed Amin, *İslam'ın Açıklaması* adlı eserinde, kitabı arkadaşı Ebu Abdullah el-Zancani tarafından hediye olarak verilen nadir bir el yazması olarak okuduğunu söyler. Kitabın, bazı sorularda sadece İmam Emili, Ali'nin İmamı ve ondan sonraki on bir İmam gibi bazı konularda Mu'tazili ilkelerinin kitaplarına benzediğine inanır. Bu, Şii ve Mütazilit ilkelerinin örtüştüğünün kanıtıdır. Bu, Ahmed Amin'in bakış açısıdır. {cite:duha-islam p.892}
 
-Verilerde ölüm yılı belirtilmemektedir. Ek bir kaynağa ihtiyaç vardır.
+Veriler ölüm yılını kaydetmemektedir. Ek bir kaynağa ihtiyaç vardır.

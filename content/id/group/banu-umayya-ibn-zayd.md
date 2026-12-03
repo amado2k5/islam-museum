@@ -2,17 +2,18 @@
 id: group/banu-umayya-ibn-zayd
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/group/banu-umayya-ibn-zayd.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/group/banu-umayya-ibn-zayd.md}
 ---
+
 ## Ringkasan
-Suku yang disebutkan oleh Ibn Ishaq, termasuk Thalaba ibn Hatib dan Wadi'ah ibn Thabit. {cite:ibn-hisham-saqqa 4/174}
+Sebuah klan dari mana putra Ishaq dinamai Thalaba bin Hatib dan Wadi'ah bin Thabit. {cite:ibn-hisham-saqqa 4/174}
 
 ## Dalam batch ini
-Ibn Ishaq menelusuri [[person/thalaba-ibn-hatib|Thalaba ibn Hatib]] ke 'Banu Umayyah ibn Zayd, dan [[person/wadia-ibn-thabit|Wadi'ah ibn Thabit]] ke 'Banu Umayyah [ibn Zayd] dari garis keturunan Abu Lubaba ibn Abd al-Mundhir. {cite:ibn-hisham-saqqa 4/174}
+Karya Ibn Ishaq [[person/thalaba-ibn-hatib|Thalba ibn Hatab]] kepada "Banu Umayyah ibn Zayd," dan [[person/wadia-ibn-thabit|Wadi'ah bin Thabit]] kepada "Banu Umayyah [ibn Zayd], kerabat Abu Lubaba ibn Abd al-Mundhir." {cite:ibn-hisham-saqqa 4/174}
 
 ## Sumber dan catatan keperawatan
-- Penambahan "[Ibn Zayd]" dalam garis keturunan deposit dari manuskrip (A) menurut para editor (hlm. 174, catatan kaki 2).
+- Penambahan "[Ibn Zayd]" dalam silsilah Wadi'ah berasal dari naskah (A), menurut para editor (hlm. 174, catatan 2).
 
-## Asmaa bint Marwan
-Di antara mereka [[person/asma-bint-marwan|adalah Asma bint Marwan]], yang berada di bawah Yazid ibn Zayd al-Khatmi, dan menulis puisi yang mengkritik Islam dan umatnya, sehingga Umair ibn Adi membunuhnya; lihat [[event/killing-of-asma-bint-marwan|laporan dan referensinya]]. {cite:ibn-hisham-saqqa 4/285}
+## Asma bint Marwan
+Di antaranya [[person/asma-bint-marwan|Asma bint Marwan]], yang menikah dengan Yazid ibn Zayd al-Khatami. Ia menulis ayat-ayat yang menghina Islam dan rakyatnya, dan Umayr ibn 'Adi dibunuh. Lihat [[event/killing-of-asma-bint-marwan|Laporkan dan salin]]. {cite:ibn-hisham-saqqa 4/285}

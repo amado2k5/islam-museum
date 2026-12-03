@@ -2,17 +2,17 @@
 id: person/bekir-coban-zade
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/bekir-coban-zade.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/bekir-coban-zade.md}
 ---
 ## Özet
 
-# Bakir Jobanzadeh
+# بكير تشوبان-زاده
 
-Bekir Fapıoğlu Güpanzadeh (27 Mayıs 1893 – 13 Ekim 1937), Kırımlı bir Tatar şairi ve Türkçe profesörüydü; Sovyet Doğusu'nda Türk çalışmalarının kurucularından biriydi. Kırım'ın Kara Subazar'ında, Kırım Tatarcasında "Joban" adlı bir çobanın oğlu olarak doğdu ve bu nedenle "çobanın oğlu" lakabını aldı. Memleketinin İslami hayır kurumu tarafından İstanbul'a gönderildi; burada Galatasaray Lisesi'nde eğitim aldı, ardından savaş esiri olarak Macaristan'a geldikten sonra Budapeşte'deki Bazménio Peter Üniversitesi'nde doktora yaptı. {cite:wikipedia-bekir-coban-zade-en} {cite:wikipedia-bekir-coban-zade-ru}
+بكير واب أوغلو تشوبان زاده ⁦(27 مايو 1893 – 13 أكتوبر 1937)⁩ كان شاعرا تتاريا من أصل القرم وأستاذا للغات التركية، وأحد مؤسسي علم التركة في الشرق السوفيتي. ولد في قرسوفبازار بالقرم، وهو ابن راع يدعى تشوبان — الذي اشتق منه لقب "ابن الراعي". أرسله جمعية الخير الإسلامي في مدينته إلى إسطنبول، ودرس في ثانوية غالاطة سراي، ثم حصل على درجة الدكتوراه من جامعة بازماني بيتر في بودابست، بعد أن وصل إلى المجر كأسير حرب.{cite:wikipedia-bekir-coban-zade-en}{cite:wikipedia-bekir-coban-zade-ru}
 
-Kırım'a döndü ve Simferopol'da Kırım Tatar dili ve edebiyatı dersleri verdi, 1922'de Kırım Üniversitesi'nde Türk çalışmaları kürsüsünü üstlendi. 1924'te Bakü'ye taşındı ve Bakü Devlet Üniversitesi'nde Türkoloji profesörü olarak görev yaptı; burada Yeni Türk Alfabesi için Tüm Birlik Merkez Komitesi'ne liderlik etti ve Türkçe dilleri ve edebiyatları üzerine yaklaşık 150 bilimsel eser yazdı; bunların birçoğu konularının Azerbaycanca ilk bilimsel incelemeleriydi. {cite:wikipedia-bekir-coban-zade-ru}
+عاد إلى القرم ودرس اللغة والأدب التتارية القرمية في سيمفيروبول، وفي عام 1922 تولى كرسي علم التركية في جامعة القرم. في عام 1924 انتقل إلى باكو كأستاذ لعلم التركية في جامعة باكو الحكومية، حيث ترأس اللجنة الاتحادية العامة للأبجدية التركية الجديدة وكتب حوالي 150 عملا علميا حول اللغات التركية وأدبها، العديد منها كان أولى المعالجات العلمية لمواضيعها باللغة الأذربيجانية.{cite:wikipedia-bekir-coban-zade-ru}
 
-Ocak 1937'de Jobanzadeh tutuklandı ve yirmi dakikalık bir duruşmanın ardından 13 Ekim 1937'de idam edildi. Yaklaşık yirmi yıl sonra, eşinin talebi üzerine Sovyet askeri mahkemesi cezayı bozdu ve suçlamaları asılsız ilan etti. {cite:wikipedia-bekir-coban-zade-en}
+في يناير 1937 تم اعتقال تشوبان-زاده؛ وبعد محاكمة استمرت عشرين دقيقة، أدين بالإعدام، وأعدم في 13 أكتوبر 1937. وبعد حوالي عشرين عاما، وبناء على استئناف زوجته، ألغت محكمة عسكرية سوفيتية الحكم وأعلنت التهم بلا أساس.{cite:wikipedia-bekir-coban-zade-en}
 
-İngilizce ve Rusça makaleler onun geçmişi ve kariyeri konusunda örtüşüyor ve Wikidata doğum tarihi formatlarını içeriyor. Hiçbir kaynak onu bir din veya tarikat olarak adlandırmıyor — İngilizce makale sadece "Rus İmparatorluğu'ndan Müslümanlar" olarak sınıflandırıyor, bu da bir aidiyet sertifikası değil — bu yüzden dini anonimdir.
+تتفق المقالات الإنجليزية والروسية على تواريخ ومسيرته، ويكيداتا تحمل كلا الشكلين لتاريخ ميلاده. لا تذكر أي من المصادر ديانة أو مدرسة له — فالمقالة الإنجليزية تصنفه فقط تحت فئة "مسلمون من الإمبراطورية الروسية"، وهي تصنيف وليس شهادة — لذا يسجل إيمانه كغير معروف.

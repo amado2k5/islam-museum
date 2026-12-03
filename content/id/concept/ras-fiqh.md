@@ -2,13 +2,13 @@
 id: concept/ras-fiqh
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/concept/ras-fiqh.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/concept/ras-fiqh.md}
 ---
 ## Ringkasan
-Dalam bahasa, kepala berada di atas segalanya, dan secara metaforis merujuk pada pemimpin rakyat. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8529}
+Dalam kamus, Ra adalah puncak dari segala hal, dan secara metaforis berarti pemimpin rakyat. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8529}
 
 ## Kesimpulan Keseluruhan
-Mengelap kepala saat wudhu diperlukan menurut kesepakatan para ahli hukum. Dilarang kepala ditutupi oleh jamaah selama Haji dan Umrah, dan siapa pun yang menutupnya harus berfidya. Disarankan bagi pria untuk menutupi kepalanya saat salat dengan sorban atau penutup serupa, dan wanita harus menutupi kepalanya saat shalat. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8529} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8530}
+Mengelap kepala dengan wudah diperlukan berdasarkan kesepakatan para ahli hukum. Tidak diperbolehkan bagi seorang pria untuk menutup kepalanya saat dalam ihram untuk Haji atau Umrah, dan siapa pun yang melakukannya harus membayar fidya. Disarankan bagi seorang pria untuk menutupi kepalanya dengan sorban atau bahan serupa, dan seorang wanita harus menutupi kepalanya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8529} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8530}
 
-Mayoritas berpendapat bahwa kepala yang dipukul tidak boleh dipukul sesuai hukuman atau hukuman diskresioner, dan Abu Yusuf tidak setuju serta mengizinkannya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8530}
+Mayoritas percaya bahwa kepala seseorang yang dihukum dengan hukuman tetap atau bersifat diskresi tidak boleh dipukul; Abu Yusuf tidak setuju dengan hal ini dan mengizinkannya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8530}

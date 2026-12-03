@@ -2,16 +2,16 @@
 id: person/al-nadr-ibn-kinana
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/al-nadr-ibn-kinana.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/al-nadr-ibn-kinana.md}
 ---
 
 ## Ringkasan
-Menurut mayoritas ahli silsilah, ia adalah 'Quraisy': Quraisy adalah putra al-Nadr ibn Kinana. Siapa pun yang keturunan dari keturunannya dianggap Quraisy; Abu Malik ibn al-Nadr. Di antara keturunannya lainnya adalah Kinana, Abd Manat, Malikan, dan Qand {cite:ibn-hisham-sira 1/1-4} {cite:mubarakpuri-raheeq p.48}.
+Ia adalah 'Quraisy' dalam definisi garis keturunan: Quraisy adalah putra Al-Nadr bin Kinana, dan mereka yang dekat dengan garis keturunannya adalah Qurashi; ayah dari Malik bin Al-Nadir, Kinana, Abd Manat, Malkan, dan Qand {cite:ibn-hisham-sira 1/1-4} {cite:mubarakpuri-raheeq p.48}.
 
-## Posisinya dalam garis keturunan
-Dalam Walad al-Nadr, kisah Quraisy ditetapkan: anak-anak Malik adalah Quraisy yang terlihat, dan di antara keturunannya lainnya terdapat klan-klan Kinana al-Qurashi, yang bukan keturunan Malik, dan oleh para ahli silsilah disebut Quraisy Muda {cite:ibn-hisham-sira 1/1-4} {cite:ansab-al-ashraf}.
+## Statusnya dalam garis keturunan
+Kisah Quraisy diceritakan melalui putra-putra al-Nadr: garis keturunan Malik adalah Quraisy sejati, sementara putra-putra lainnya membawa klan Kinani, yaitu Qurashi, yang berarti Quraisy yang lebih luas dan lebih kecil menurut silsilah {cite:ibn-hisham-sira 1/1-4} {cite:ansab-al-ashraf}.
 
 ## Untuk pengunjung muda
-Al-Nadr ibn Kinana adalah salah satu leluhur Nabi dalam sumpah yang disepakati oleh para ulama silsilah, dari Adnan hingga Abdullah ibn Abdul Muttalib.
+Al-Nadr ibn Kinana dianggap sebagai salah satu leluhur Nabi dalam bagian yang disepakati oleh para ahli silsilah, dari Adnan hingga Abdullah ibn Abd al-Muttalib.
 

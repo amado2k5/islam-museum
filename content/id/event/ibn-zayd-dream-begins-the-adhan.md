@@ -2,15 +2,15 @@
 id: event/ibn-zayd-dream-begins-the-adhan
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/event/ibn-zayd-dream-begins-the-adhan.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/event/ibn-zayd-dream-begins-the-adhan.md}
 ---
 
 ## Cerita
-Al-Muwatta menceritakan sebuah riwayat mursal dari Yahya ibn Sa'id al-Ansari bahwa Nabi ingin mengambil dua tongkat kayu untuk dipukul agar orang-orang berkumpul untuk shalat. Abdullah ibn Zayd al-Ansari dari Banu al-Harith ibn al-Khazraj melihat dua potong kayu dalam mimpinya dan berkata bahwa keduanya mirip dengan apa yang dimaksudkan oleh Rasulullah. Ia menceritakan penglihatannya kepada Nabi, dan Nabi memerintahkan agar ia memanggil adhan seperti yang dilihatnya. Bilal memberikan adhan pada hari itu {cite:muwatta-maruf-1997} [[passage/muwatta-1-172|Al-Muwatta 172]].
+يروي الموطة مرصل من يحيى بن سعيد الأنصاري بأن النبي أراد أن يضرب بمصطلحين خشبيين ليجمعا الناس للصلاة؛ رأى عبد الله بن زيد الأنصاري من بني الحارث بن الخزراج في حلم صفقين وقال إنهما كما أراد رسول الله؛ روى حلمه للنبي الذي أمره باستدعاء الأذان كما رآه، فدعا بلال الاذان في ذلك اليوم {cite:muwatta-maruf-1997} [[passage/muwatta-1-172|موواتا 172]].
 
 ## Makna
-Ini adalah salah satu contoh paling terkenal dari visi yang mengubah ritual Islam; dinyatakan bahwa visi sejati dapat membangkitkan Sunnah praktis {cite:muwatta-maruf-1997}.
+هذا من أشهر الأمثلة على حلم غير مذهبا في الإسلام؛ الحلم الحقيقي يمكن أن يوقظ سنة عملية {cite:muwatta-maruf-1997}.
 
 ## Catatan
-Dari teks-teks visioner yang menetapkan panggilan doa; ditampilkan oleh browser di bagian mimpi {cite:muwatta-maruf-1997}.
+من بين نصوص الأحلام التي أسست الأذان؛ يعرض هذا المتصفح ذلك في قسم الأحلام {cite:muwatta-maruf-1997}.

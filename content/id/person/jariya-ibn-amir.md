@@ -2,15 +2,15 @@
 id: person/jariya-ibn-amir
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/jariya-ibn-amir.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/jariya-ibn-amir.md}
 ---
 ## Ringkasan
-Salah satu dari dua belas orang yang membangun Masjid Al-Darar menurut Ibn Ishaq; garis keturunannya: Ibn Ishaq tidak menyebutkan klannya di tempat ini. {cite:ibn-hisham-saqqa 4/174}
+واحد من الاثني عشر رجلا الذين بنوا مسجد الدرار بحكم ابن إسحاق؛ نسبه: ابن إسحاق لم يذكر عشيرته في ذلك الوقت. {cite:ibn-hisham-saqqa 4/174}
 
-## Di Masjid Al-Darrar
-Ibn Ishaq menyebutnya sebagai salah satu yang membangun masjid yang diperintahkan Nabi untuk dihancurkan setelah kembali dari Tabuk. {cite:ibn-hisham-saqqa 4/174} Ia juga menyebutkan bersama dua putranya, Majma' ibn Jariyah dan Zayd ibn Jariyah. {cite:ibn-hisham-saqqa 4/174}
+## في مسجد ديرار
+يذكره ابن إسحاق في قائمة من بنوا المسجد الذي أمر النبي بهدمه عند عودته من تبوك. {cite:ibn-hisham-saqqa 4/174} يسمي معه أبنائه المجمع بن جريا وزيد بن جرية. {cite:ibn-hisham-saqqa 4/174}
 
 ## Sumber dan catatan keperawatan
-- Ibn Ishaq tidak menyebutkan pria di tempat ini kecuali garis keturunan dan namanya di antara dua belas orang.
-- Deskripsi kelompok ini sebagai "munafik" dalam buku ini tidak dikaitkan di sini dengan pria tertentu ini; dan ayat "di antara mereka" disebutkan dalam frasa tersebut (hlm. 174).
+- لا يذكر ابن إسحاق هنا شيئا عن الرجل سوى اسمه ونسبه بين الاثني عشر.
+- وصف الكتاب للمجموعة بأنها "منافقون" غير مرتبط هنا بهذا الرجل تحديدا؛ فنسب الآية يغطيهم جميعا معا ⁦(ص. 174)⁩.

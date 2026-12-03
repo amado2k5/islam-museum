@@ -2,17 +2,21 @@
 id: person/abd-allah-ibn-salih-al-ajli
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/abd-allah-ibn-salih-al-ajli.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/abd-allah-ibn-salih-al-ajli.md}
 ---
 ## Genel Bakış
-Şivitçi Abdullah ibn Salih ibn Muslim al-Ajli al-Kufi, hadis âlimi Ahmed ibn Abdullah al-Ajli'nin babasıdır; el-Safadi el-Vafi bil-Vafayat'ta kendisinden bahseder. 141 Hicri yılında Kufe'de doğmuş ve 211 Hicri'de ölmüştür. Yaklaşık 200 sonrası 200 civarında olduğu söylenmiştir ve Gregoryen ölüm yılının {cite:wafi-bi-l-wafayat-safadi-dar-ihya-2000 vol. 17 pp. 112-113}'den türemiş olarak 826 AD olduğunu belirtmektedir.
+Abdullah bin Salih bin Muslim Al-Ajli Al-Kufi, hafızacı ve tarih yazarı Ahmad bin Abdullah Al-Ajli'nin babası; Al-Safadi, onu ölüm belgesi olarak Al-Wafi'de anar; 141 Hicri yılında Kufe'de doğmuş ve 211 H yılında ölmüştür. Ölüm tarihinin yaklaşık 200 sonrası olduğu söylenmiştir ve Gregoryen ölüm yılı 826 AD olarak türetilmiştir. {cite:wafi-bi-l-wafayat-safadi-dar-ihya-2000 vol. 17 pp. 112-113}.
 
 ## Öğrencileri ve Şeyhleri
-Kur'an'ı Hamza al-Zayyat'a okudu ve el-Safadi, Mevla'da {cite:wafi-bi-l-wafayat-safadi-dar-ihya-2000 vol. 17 pp. 112-113} ona son okuyan kişi olduğunu söyler. Hamza, Ebu Bekir el-Nahşali, el-Hasan bin Salih ibn Hayy, Abd al-Rahman ibn Tebit ibn Tevben, Fudayl ibn Marzuq, Zuhair ibn Muaviye, Hammad ibn Salamah, Asbat ibn Nasr, Şab ibn Şeybah, Abdülaziz ibn el-Meşşon ve bir grup {cite:wafi-bi-l-wafayat-safadi-dar-ihya-2000 vol. 17 pp. 112-113}'tan rivayet etti.
+Kur'an'ı Hamza al-Zayyat'a okudu ve Al-Safadi, ölümünde ona son okuyan kişi olduğunu söylüyor {cite:wafi-bi-l-wafayat-safadi-dar-ihya-2000 vol. 17 pp. 112-113}. Hamza, Ebu Bekir el-Nahşali, el-Hasan ibn Salih ibn Hayy, Abd al-Rahman ibn Thabit ibn Thawban, Fudayl ibn Marzuq, Zuhayr ibn Muaviye, Hammad ibn Salamah, Asbat ibn Nasr, Shabib ibn Shaybah, Abdul Aziz ibn al-Majshoon ve başka bir gruptan rivayet etti {cite:wafi-bi-l-wafayat-safadi-dar-ihya-2000 vol. 17 pp. 112-113}.
 
 ## Öğrencileri
-El-Buhari, oğlu Ahmed bin Abdullah el-Ecli, Ahmed ibn Ebi Azrah, Ahmad ibn Yahya el-Baladhuri, Bişr bin Musa, Ebu Zur'ah el-Razi, Ebu Hatim, Muhammed ibn Ghalib Tamtam, İbrahim el-Harbi ve diğerleriyle birlikte rivayet etmiştir {cite:wafi-bi-l-wafayat-safadi-dar-ihya-2000 vol. 17 pp. 112-113}.
+El-Buhari, oğlu Ahmed ibn Abdullah al-Ajli, Ahmed ibn Ebi Azrah, Ahmad ibn Yahya el-Baladhuri, Bişr bin Musa, Ebu Zur'ah el-Razi, Ebu Hatim, Muhammed bin Halib Tamtam, İbrahim el-Harbi ve daha birçokları ile birlikte rivayet etmiştir {cite:wafi-bi-l-wafayat-safadi-dar-ihya-2000 vol. 17 pp. 112-113}.
 
 ## Bilim İnsanlarının Görüşleri
-El-Safadi, Yahya ibn Ma'in'in kendisinin güvenilir olduğunu söylediğini, Ebu Hatim'in güvenilir olduğunu söylediğini ve İbn Hibban'ın 'El-Thiqat' adlı kitabında güvenilir bir hadis olduğunu söylediğini bildirir {cite:wafi-bi-l-wafayat-safadi-dar-ihya-2000 vol. 17 pp. 112-113}.
+El-Safadi, Yahya ibn Ma'in'in güvenilir olduğunu söylediğini, Ebu Hatim'in güvenilir olduğunu söylediğini ve İbn Hibban'ın 'El-Thiqat' kitabında güvenilir bir anlatıcı olduğunu söylediğini aktarır {cite:wafi-bi-l-wafayat-safadi-dar-ihya-2000 vol. 17 pp. 112-113}.
+
+## İbn al-Imad'a göre: 'Şadharat al-Dhahab'
+
+İbn al-İmad, onu 211 Hicri yılında Kur'an okuyucusu ve hadis âlimi Abdullah bin Salih al-Ajli al-Kufi olarak anmış ve Fas'ta yaşayan hadis alimi Ahmed bin Abdullah al-Ajli'nin babası olduğunu söyler. {cite:shadharat-dhahab vol. 3 p. 55} Ayrıca, Kur'an'ı Hamza'ya okuduğunu, İsrail ve sınıfından duyduğunu ve Bağdat'ta okunup rivayet ettiğini ekledi. {cite:shadharat-dhahab vol. 3 p. 55}

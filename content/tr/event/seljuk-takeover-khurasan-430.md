@@ -2,15 +2,15 @@
 id: event/seljuk-takeover-khurasan-430
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/seljuk-takeover-khurasan-430.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/event/seljuk-takeover-khurasan-430.md}
 ---
-## Özet
-430 Hicri yılında, Cumada-el-Akhira'da Horasan ve El-Cil'in Selçukları (metinde olduğu gibi) kral oldu ve [[person/masud-ibn-mahmud|Mes'ud bin Mahmud]] Sabuktakin kaçtı. [[person/tughril-beg|Tuğrilbeg]], kardeşi Davud ve Mikael'in oğullarından diğerleri toprakları ele geçirip bölgeleri böldü. {cite:muntazam-ibn-al-jawzi j.8 p.400, 413}
+## Genel Bakış
+430 H.C.'nin son Cuma'sında, Selçuklular metinde belirtildiği gibi Horasan'ı ve dağları ele geçirdiler, İbn al-Jawzi'ye göre, ve [[person/masud-ibn-mahmud|Mesud bin Mahmud Subtakin]] Kaçış. [[person/tughril-beg|Tughrlebek]], kardeşi David ve Michael'ın oğullarından diğerleri toprakları ele geçirip dış bölgelerini böldü. {cite:muntazam-ibn-al-jawzi j.8 p.400, 413}
 
 ## Sonrasında
-432 Hicri'de Mes'ud Gazni'ye döndü, Tuğril Beg ise Nişapur'a döndü. Gaziler tüm Horasan'ın kontrolünü ele geçirdi. {cite:muntazam-ibn-al-jawzi j.8 p.400, 413}
+432 Hicri yılında, Mes'ud Gazni'ye döndü ve Tuğril Beg Nişapur'a geri döndü. Ghuzlar tüm Horasan'ı ele geçirdi. {cite:muntazam-ibn-al-jawzi j.8 p.400, 413}
 
-İbn al-Jawzi, bilmecelerde yer alanları sınırı aşan olarak tanımlar; onların öldürülmesini ve Kur'an ile diğerlerinden birçok niyeti belirtir. {cite:muntazam-ibn-al-jawzi j.8 p.400, 413}
+İbn el-Cavazi, el-Ghawz hakkında ortaya çıkanları tüm sınırları aşan olarak tanımlar; onların insanları öldürdüklerinden ve birçok kâtip ile diğerlerine yönelik saldırılarından bahseder. {cite:muntazam-ibn-al-jawzi j.8 p.400, 413}
 
-İletilen metinde, bir isim için soru işareti vardır, bu yüzden kesin değildir ve ek bir kaynak gerektirir.
+Alıntılanan metindeki isimlerden birinin yanında soru işareti var, bu yüzden doğrulanmamış; dönem ek bir kaynak gerektiriyor.

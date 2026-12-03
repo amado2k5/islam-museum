@@ -2,11 +2,16 @@
 id: person/al-kamal-ibn-al-shaar
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/al-kamal-ibn-al-shaar.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/al-kamal-ibn-al-shaar.md}
 ---
 ## Ringkasan
-Al-Kamal ibn al-Sha'ar Abu al-Barakat al-Mubarak ibn Abi Bakr ibn Hamdan al-Mawsili al-Hafiz dan penulis 'Uqud al-Juman fi Shu'ara' al-Zaman, meninggal di Aleppo pada tahun enam ratus lima puluh empat {cite:shadharat-dhahab p. 266}.
+Al-Kamal ibn al-Sha'ar, Abu al-Barakat al-Mubarak ibn Abi Bakr ibn Hamdan al-Mawsili, penulis 'Uqud al-Juman fi Shu'ara' al-Zaman,' meninggal di Aleppo pada tahun 654 H. {cite:shadharat-dhahab vol. 7 p. 460}
 
-## Detail
-Ia adalah Hafiz al-Mawsili al-Kamal ibn al-Sha'ar, Abu al-Barakat al-Mubarak ibn Abi Bakr ibn Hamdan, penulis buku 'Uqud al-Juman fi Shu'ara' al-Zaman, sebuah kamus yang mengumpulkan biografi penyair pada zamannya dan orang-orang terdekatnya, menjadikannya salah satu buku sastra dan biografi paling dapat diandalkan di antara mereka yang datang setelahnya {cite:shadharat-dhahab p. 266}. Ibn al-Imad memasukkan biografinya dalam 'Dead in the Year 654 H,' menyebutkan bahwa ia meninggal di Aleppo, dan hanya memperkenalkan nama terkenal serta kepengarangannya {cite:shadharat-dhahab p. 266}. Buku ini menggabungkan puisi dan sejarah, mendokumentasikan kelas penulis abad ketujuh H, banyak di antaranya akan hilang tanpa dirinya. Penulisnya adalah seorang hafiz Mosuli yang hidup pada masa ketika Mosul dan Aleppo berulang kali terdampak oleh peristiwa Tatar, menjaga wajah sastra di era yang penuh gejolak itu {cite:shadharat-dhahab p. 266}.
+## Di Ibn al-Imad
+Ibn al-Imad menyebutnya pada tahun 654 H sebagai Al-Kamal ibn al-Sha'ar Abu al-Barakat al-Mubarak ibn Abi Bakr ibn Hamdan al-Mawsili, penulis 'Uqud al-Juman fi Shu'ara' al-Zaman,' dan mengatakan bahwa ia meninggal di Aleppo. {cite:shadharat-dhahab vol. 7 p. 460} Terjemahan tidak berlanjut.
+
+## Di Al-Zarkali
+Al-Zarkali memanggilnya Al-Mubarak bin Ahmad (Abu Bakr) bin Hamdan bin Ahmad bin Alwan Al-Mawsili, Abu Al-Barakat Kamal al-Din, dikenal sebagai Ibn Al-Sha'ar, dan menyebutkan dua tahun hidupnya sebagai 593 dan 654 H (1197 dan 1256 M). {cite:al-aalam vol. 5 p. 269} Ia menggambarkannya sebagai sejarawan sastra yang ingatannya melestarikan kisah para penyair pada zamannya, termasuk kelahirannya, rumahnya di Mosul, dan kematiannya di Aleppo. {cite:al-aalam vol. 5 p. 269} Dilaporkan dari Ibn al-Futi bahwa ia bertahan selama lima puluh tahun menulis puisi, baik dalam perjalanan maupun di kota. {cite:al-aalam vol. 5 p. 269}
+
+Karya terpentingnya adalah "Dekade Al-Juman fi Shu'ara' Hazm al-Zaman," sebuah manuskrip, dan Al-Zarkali memperoleh salinan tujuh jilidnya. {cite:al-aalam vol. 5 p. 269} Ia juga menulis lampiran "Tuhfat al-Wazira" untuk "Mu'jam al-Shu'ara," menyebutkan semua yang dikenal karena menulis puisi setelah kematian Al-Marzubani hingga tahun 600 H, yang ia selesaikan dalam Sha'ban 631 H, "Al-Tadhkira" dalam dua belas jilid, dan "Qala'id al-Fara'id," yang dikutip al-Younini dalam lampiran "Cermin Waktu." {cite:al-aalam vol. 5 p. 269}

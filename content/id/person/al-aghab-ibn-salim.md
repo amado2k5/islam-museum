@@ -2,8 +2,8 @@
 id: person/al-aghab-ibn-salim
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/person/al-aghab-ibn-salim.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/al-aghab-ibn-salim.md}
 ---
 ## Ikhtisar
 Al-Aghlab ibn Sulaym berasal dari Marw al-Rawd, yang berasal dari Khurasan bersama pendukung Abbasiyah, menurut al-Baldari. Al-Hadi menunjuknya sebagai pemimpin Maroko. {cite:futuh-buldan-maarif-1407 p.326}

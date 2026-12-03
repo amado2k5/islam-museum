@@ -2,19 +2,17 @@
 id: concept/dhukura-fiqh
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/dhukura-fiqh.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/dhukura-fiqh.md}
 ---
 ## Özet
-Erkeklik, kadınlıktan farklıdır ve birçok kararda bir koşul olarak kabul edilir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8474}
+Erkeklik, kadınlığın tam tersidir ve hukukçular bunu birkaç kararda bir örnek olarak ele alır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8474}
+Malikiler bunu dua için ister ve çoğunluk kadınların erkekleri yönlendirmesini yasaklar; Hanbaliler ve diğerleri kadınların kadınlara liderlik etmesine izin verir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8474} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8475}
+Erkeklik, Cuma ve Kutsal Savaş duaları için zorunlu bir gerekliliktir, bu yüzden ne kadın ne de belirsiz cinsiyetten biseksüel biri ikamet etmez. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8475} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8476}
 
-## Dua, Cihad ve Cuma
-Malikiler duanın bir erkeğin liderliğini gerektirir ve hukukçuların çoğu kadınların erkekler için dua etmesini yasaklar. Hanbaliler ve diğerleri, kadınların duayı yönetmesini caiz bulur. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8474} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8475}
-Elde edilen erkeklik, Cuma namazı ve cihat zorunluluğunun bir koşuludur, bu yüzden ne kadın ne de hermafrodit kadın bunu yapmak zorunda değildir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8475} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8476}
-
-## Devletler
-Hukukçular, erkekliğin Büyük İmalık için bir koşul olduğu konusunda hemfikirdi. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8477}
-Çoğunluk yargıçta erkek olmasını şart koşuyordu ve Hanefi okulu hadd cezası veya misilleme olmayan konularda kadının karar vermesine izin veriyordu. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8477}
+## Yönetim
+Hukukçular, erkekliğin yüce İmamat için bir koşul olduğu konusunda hemfikirdir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8477}
+Çoğunluk erkek bir yargıç gerektirirken, Hanafiler kadınların davalarda hadd cezası olmadan karar vermesine izin verir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8477}
 
 ## Evlilik
-Çoğunluk, vasi statüsünde erkek statüsünün kadının kendisiyle evlenmemesi olduğunu belirtti ve Hanefi okulu olgun bir kadının kendisinin evlenmesine izin verdi. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8475} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8476}
+Çoğunluk erkek vasi ister, bu yüzden kadının kendi evlenmesine izin verilmezken, Hanefi yasası olgun bir kadının kendi evlenmesine izin verir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8475} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8476}

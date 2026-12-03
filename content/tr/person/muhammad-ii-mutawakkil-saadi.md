@@ -2,14 +2,14 @@
 id: person/muhammad-ii-mutawakkil-saadi
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/muhammad-ii-mutawakkil-saadi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/muhammad-ii-mutawakkil-saadi.md}
 ---
 ## Özet
-İbn Abdullah el-Halib el-Sa'di; amcası Abdülmelik'in taht için rakiplerinin sonuncusudur {cite:dawlat-uthmaniyya-salabi p. 258-265}.
+İbn Abdullah el-Ghalib; amcası Abdülmalik'in taht için son rakibi {cite:dawlat-uthmaniyya-salabi p. 258-265}.
 
 ## Hristiyan bağımlılığı
-Babası tarafından Hristiyan ülkelerin barışlaştırılması planını takip etti ve İngiltere ile bir ticaret anlaşması imzaladı, ardından [[person/sebastian-i-portugal|Sebastian ile amcasını sürgün etmesi]] karşılığında Fas kıyılarının tamamını bırakma sözü verdi. Ceuta'da dört ay kaldı ve birkaç yüz {cite:dawlat-uthmaniyya-salabi p. 258-260} kişiyle Portekiz seferine eşlik etti.
+Babası gibi Hristiyan yanlısı politikasını sürdürerek, İngiltere ile bir ticaret anlaşması imzaladı ve ardından Fas kıyılarının tamamını taahhüt etti [[person/sebastian-i-portugal|Sebastian]] Amcasını kovmak için Ceuta'da dört ay kaldı ve birkaç yüz adamla işgale katıldı {cite:dawlat-uthmaniyya-salabi p. 258-260}.
 
-## Bilginlerin Mesajı ve Son
-Mağrip halkına Hristiyanlar aracılığıyla yardım istedi; Fas alimleri ise Müslümanlara karşı kâfirlere olan bağımlılığını ortaya koyan bir mektupla karşılık verdi; {cite:dawlat-uthmaniyya-salabi p. 261-265} Savaşı günü Wadi Al-Makhazin Nehri'nde boğuldu.
+## Bilginlerin Cevabı ve Son
+Fas halkını Hristiyanlara karşı toplamak gerektiğini yazdı; alimlerin yanıtı, Müslümanlara karşı kâfirleri topladığını ortaya koydu. Savaş günü Wadi Al-Makhazin Nehri'nde boğuldu {cite:dawlat-uthmaniyya-salabi p. 261-265}.

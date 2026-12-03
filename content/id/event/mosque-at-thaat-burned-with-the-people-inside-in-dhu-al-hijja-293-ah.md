@@ -2,12 +2,12 @@
 id: event/mosque-at-thaat-burned-with-the-people-inside-in-dhu-al-hijja-293-ah
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/event/mosque-at-thaat-burned-with-the-people-inside-in-dhu-al-hijja-293-ah.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/event/mosque-at-thaat-burned-with-the-people-inside-in-dhu-al-hijja-293-ah.md}
 ---
 
-## Ringkasan
-Masjid Itu, termasuk pria, wanita, dan anak-anaknya, dibakar selama sembilan malam sebelum Dhu al-Hijjah pada tahun 293 H. Kitab ini mengaitkan perbuatan tersebut dengan al-Qarmati dan para sahabatnya.
+## Ikhtisar
+Kitab tersebut menyatakan bahwa masjid di Tha'a'at dibakar di dalam oleh pria, wanita, dan anak-anak sembilan malam setelah Dhu al-Hijjah 293 H, dan pembakaran tersebut dikaitkan dengan Qarmatian dan pengikutnya.
 
 ## Detail
-Ini adalah kelanjutan dari laporan yang dimulai di halaman sebelumnya: Setelah pembunuhan Abu al-Ashira Ahmad ibn Muhammad ibn al-Ruwayyah di Sana, orang-orang berpihak pada masjid, dan masjid itu dibakar bersama semua pria, wanita, dan anak-anak di dalamnya. Ini terjadi sembilan malam sebelum Dhu al-Hijjah pada tahun 293 H. Penulis buku ini adalah pendukung al-Hadi, jadi ini adalah laporannya dari pihak lain.
+Ini melengkapi narasi yang dimulai di halaman sebelumnya. Setelah pembunuhan Abu al-Ashira Ahmad ibn Muhammad ibn al-Rawa'ah di Tha'at, orang-orang mundur ke masjid, dan buku menyebutkan bangunan itu dibakar bersama dengan mereka yang di dalamnya—pria, wanita, dan anak-anak. Tanggal tersebut mencantumkan sembilan malam Dhu al-Hijjah 293 H dan mengaitkan pembakaran itu kepada Qarmatian dan Qarmatian. Penulis menulis dari arah al-Hadi, jadi ini adalah narasinya untuk pihak lain. Tanggal-tanggal tersebut adalah tanggal Hijriyah dari kitab itu sendiri.

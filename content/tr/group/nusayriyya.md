@@ -2,13 +2,16 @@
 id: group/nusayriyya
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/group/nusayriyya.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/group/nusayriyya.md}
 ---
-## Özet
-Nusayriyye, yakın zamanda 'Aleviler' olarak adlandırılan Hasan İbrahim Hasan tarafından önde gelen Şiiler arasında kabul edilmiştir. İsimleri, 260 Hicri yılında ölen ve el-Hasan el-Eskeri'nin takipçisi Muhammed bin Nusayr'a atfedilmiştir. {cite:tarikh-islam-hasan-ibrahim p.252-253}
+## Genel Bakış
+Modern çağda "Aleviler" olarak adlandırılan el-Nusayri, Hasan İbrahim Hasan'a göre aşırı uç Şiiler arasında kabul edilir. İsimleri, 260 Hicri yılında ölen ve Hasan el-Askari'nin takipçisi olan Muhammed bin Nusayr'a dayanır. {cite:tarikh-islam-hasan-ibrahim p.252-253}
 
-## Anavatanları
-Anavatanları Lübnan Dağı'ndan Al-Nusayriya Dağı veya El-Ansariyah'dır ve toprakları doğuya doğru Hama, Homs ve Halep ovalarına ve Antakya'nın kuzeyine kadar uzanır. Dürzilerin gelişinden önce kuzey Suriye'nin en eski sakinleri arasında oldukları belirtilir. {cite:tarikh-islam-hasan-ibrahim p.252-253}
+## Kendi toprakları
+Anavatanları Lübnan Dağı'ndaki El-Ansariya Dağı'dır ve toprakları doğuya doğru Hama, Hums ve Half ovalarına, kuzeye ise Antakya'nın ötesinde uzanır. Dürzilerin gelişinden önce kuzey Suriye'nin en eski sakinleri arasında olduklarını söyler. {cite:tarikh-islam-hasan-ibrahim p.252-253}
 
-Dinlerinin Dürzilere benzer sırlar içerdiği ve bazılarının Hristiyan bayramları ile Hristiyan kökenli isimler taşıdığı belirtilir. Bu, tek bir yazarın tanımıdır ve ek bir kaynak gerektirir, ayrıca Nusayri geleneğinin kaynaklarının kendisinin de sunulmasını gerektirir. {cite:tarikh-islam-hasan-ibrahim p.252-253}
+Dinlerinin Dürzilere benzer sırlar taşıdığını ve bazılarının Hristiyan bayramları ile Hristiyan kökenli isimler koruduğunu belirtir. Bu, bir yazarın tanımıdır ve ikinci bir kaynak gerektirir; ayrıca Nusayri geleneğinin kaynakları da sağlanmalıdır. {cite:tarikh-islam-hasan-ibrahim p.252-253}
+
+## İslami İçerik Ansiklopedisi'nde
+Kartta, Nusayrilerin, 270 Hicri'de ölen Ebu Şuayb Muhammed bin Nusayr el-Nimeiri ile bağlantılı bir mezhep olduğu ve Ali bin Ebi Talib'in takipçilerinden Alevi olduklarını iddia ettikleri, daha sonra Alevi olarak adlandırıldıkları belirtilir {cite:islamenc 109/10474}. Kart, bu grubu eleştirel bir Sünni Selefi bakış açısından verilen kararlara göre yönetir; karta atfedilir ve müze tarafından benimsenmemiştir, burada rapor edilmemiştir. {cite:islamenc 109/10474}

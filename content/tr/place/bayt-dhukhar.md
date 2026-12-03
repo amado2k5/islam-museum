@@ -2,11 +2,11 @@
 id: place/bayt-dhukhar
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/place/bayt-dhukhar.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/place/bayt-dhukhar.md}
 ---
-## Özet
-Bayt Dhikhar, kitapta 288 Hicri yılına ait bir raporda bahsedilen bir dağdır: [[person/al-hadi-yahya-al-rassi|El-Hadi]], Beyt Dizhar'a tırmanmış ve Muhammed bin Abbad'ı Şibab'ın yerine yardımcısı olarak atamıştır. Muhalifler Şibab'a girmiş ve İbn Abbad'ı öldürmüştür {cite:sira-hadi-ila-al-haqq p.19}.
+## Genel Bakış
+Beit Dahkhar, 288 Hicri yılında bir anlatımda bahsedilen bir dağdır. [[person/al-hadi-yahya-al-rassi|El-Hadi]] Beit Dhahr Dağı'na tırmandı ve Muhammed bin Abbad'ı Şeyfam'da yardımcısı olarak bıraktı; muhalifler Şeyfam'a girip İbn Abbad'ı öldürdü. {cite:sira-hadi-ila-al-haqq p.19}
 
-## Konum Tanıtımı
-Kitabın editörü, kenar notunda Arap coğrafyacıların kitaplarında ismi bulamadığını, "Al-Barq al-Yamani"deki bir metnin Shibam'a yakın olduğunu ve Al-Hamdani'nin "Sifat Jazirat al-Arab" adlı eserinde Jabal Dhikhar'ın Wadi Mur'da {cite:sira-hadi-ila-al-haqq p.19} büyük bir dağ olduğunu belirttiğini belirtir. Haritadaki konumu belirlemek için başka bir referans gereklidir.
+## Konum seçimi
+Editör, ara bir notta, danıştığı Arap coğrafyacılar arasında bu ismi bulamadığını, Yemen Barq'ında bir pasajın Şaybam'a yakın olduğunu belirttiğini, Al-Hamdani'nin ise Arap Yarımadası'nı anlatırken Cebel Dahr'ın Wadi Mawr'da büyük bir dağ olduğunu belirttiğini belirtiyor. {cite:sira-hadi-ila-al-haqq p.19} Haritada düzeltmek için başka bir referans gerekir.

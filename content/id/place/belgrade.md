@@ -2,11 +2,11 @@
 id: place/belgrade
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/place/belgrade.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/place/belgrade.md}
 ---
-## Ringkasan
-Beograd adalah kota benteng di persimpangan Sava di Sungai Danube, dan museum mencatat lokasinya di lintang 44,804 dan bujur 20,465. {cite:geonames-gazetteer} Catatan museum mencakup pengepungan Mehmed Sang Penakluk pada tahun 1456 M dan perlawanannya, yang dirinci dalam [[event/siege-of-belgrade-1456|pengepungan Beograd pada tahun 1456, yang juga mencakup]] peristiwa pengepungan dan penaklukan berikutnya yang diulas di kartu-kartunya. Tidak ada sumber tentang kota itu sendiri yang dibaca di halaman ini kecuali kartu-kartu tersebut.
+## Ikhtisar
+Beograd adalah kota benteng di pertemuan sungai Sava dan Danube; museum menempatkannya pada 44,804 derajat utara dan 20,465 derajat timur. {cite:geonames-gazetteer} Catatan museum mencakup pengepungan Mehmed II pada tahun 1456, yang dipegang teguh oleh kota [[event/siege-of-belgrade-1456|Pengepungan Beograd, 1456]]; Pengepungan dan penaklukan berikutnya memiliki kartu tersendiri. Tidak ada sumber tentang kota itu sendiri yang membaca halaman ini kecuali apa yang ditunjukkan oleh kartu-kartu tersebut.
 
 ## Di Numisma
-Indeks Mata Uang Nomisma mengaitkan entri ini dengan konsep 'beograd'; titik datanya tidak menyebutkan koin atau jenis nama yang disebutkan oleh penerbit, otoritas, pencetakan koin, atau wilayah, karena konsep ini hanya tercantum dalam kosakata. {cite:nomisma belgrade}
+Kosakata moneter Numisma mengaitkan entri ini dengan konsep 'Beograd'; tidak ada mata uang atau jenis mata uang di akhir yang menyebutnya sebagai sumber, otoritas, pencetakan uang (mint), atau wilayah, sehingga ini hanya konsep kosakata saja. {cite:nomisma belgrade}

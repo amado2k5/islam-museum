@@ -2,13 +2,13 @@
 id: concept/rada
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/concept/rada.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/concept/rada.md}
 ---
-## Ringkasan
-Larangan menyusui, subjek hadis keempat puluh empat dari tambahan Ibn Rajab: "Menyusui melarang apa yang melarang persalinan." Dan dalam kata lain: "Menyusui melarang apa yang dilarang oleh garis keturunan." {cite:ibn-rajab-jami-ulum-hikam p.864}
+## Ikhtisar
+Kekerabatan melalui adopsi (*larangan persetujuan*) adalah subjek hadis keempat puluh empat dari tambahan Ibn Rajab: "Adopsi melarang apa yang membuat kelahiran menjadi ilegal." Dengan kata lain: "Apa yang tidak sah berdasarkan garis keturunan tidak sah melalui adopsi." {cite:ibn-rajab-jami-ulum-hikam p.864}
 
-## Dampaknya
-Ibn Rajab [[person/ibn-rajab|menceritakan]] konsensus para ulama untuk menerapkannya secara umum. Ketentuan ini ditetapkan melalui pemberian susu yang dilarang, yang ditetapkan melalui kelahiran dalam pernikahan, sehingga bayi dilarang melakukan apa yang seharusnya dilarang jika ia masih anak-anak, dari sudut pandang ibu menyusui dan kerabatnya, serta dari pihak tukang susu. {cite:ibn-rajab-jami-ulum-hikam p.864}
+## Pengaruhnya
+[[person/ibn-rajab|Ibn Rajab]] Buku ini menceritakan kesepakatan para sarjana tentang tindakan yang sesuai secara umum. Kekerabatan adopsi menetapkan tingkat larangan yang sama dalam pernikahan seperti yang ditentukan oleh kelahiran, sehingga apa yang seharusnya dilarang bagi anak yang menyusui menjadi dilarang baginya jika ia masih anak-anak, baik melalui perawat dan kerabatnya maupun melalui tukang susu. {cite:ibn-rajab-jami-ulum-hikam p.864}
 
-Pembagian larangan dalam komentar menjadi 'mu'ta'id' (mu'ta'id) untuk 'mu'id' (mu'mad) dan lainnya berlaku untuk menyusui seperti halnya garis keturunan. {cite:ibn-rajab-jami-ulum-hikam p.864}
+Pembagian derajat yang dilarang dalam komentar menjadi yang dilarang secara permanen dan yang lain berlaku untuk perawatan serta garis keturunan. {cite:ibn-rajab-jami-ulum-hikam p.864}

@@ -2,17 +2,17 @@
 id: question/what-is-dhikr
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/question/what-is-dhikr.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/question/what-is-dhikr.md}
 ---
 
-## Kısa Cevap
-Anma, Allah'ı kalple ve dille hatırlama eylemidir. Müslümanların sıklıkla yerine getirdiği ibadet biçimlerinden biridir ve âlimler bu konuda birçok kitap derlemişlerdir.
+## Kısa cevap
+Zikr, Allah'ın kalpte ve dilde anılmasıdır. Müslümanların sıkça gerçekleştirdiği ibadet eylemlerinden biridir ve alimler bu konuda birçok kitap yazmıştır.
 
 ## Detaylı cevap
-İslam'da zikir, Allah'ı kalple ve dille anma eylemidir. İbadet şekillerinden biridir ve [[concept/dhikr|zikre giriş bölümü]] onun anlamını ve biçimlerini sunmaktadır.
-Anma, dua ile bağlantılıdır ve bir kısmı dua sırasında ve sonrasında söylenir. [[practice/salah|Duaya giriş bölümü]], duanın zamanlarını ve temel unsurlarını sunar.
-Anma yöntemleri ve duaları insanlar, düşünce ekolleri ve yollar arasında farklılık gösterir. Bu nedenle, bu giriş, duaların ayrıntılarına girmeden genel ilkeyi sunmaktadır.
+İslam'da anma, Allah'ı kalpten ve dilden anmaktır. Bu, ibadet eylemlerinden biridir. Giriş [[concept/dhikr|El-Zikr]] Anlamını ve biçimlerini sunar.
+Zikr, namaz ile bağlantılıdır ve namazın sırasında ve sonrasında söylenenleri içerir. Giriş [[practice/salah|Dua]] Dönemini ve odak noktasını sunuyor.
+Anma yöntemleri ve gelenekleri insanlar, okullar ve keşişler arasında farklılık gösterdiğinden, bu giriş genel ilkeyi litürjileri detaylandırmadan sunar.
 
 ## Burada bahsedilmeyenler
-Ayrıntılar ve görüş ayrılıkları ilgili maddelerde belirtilmiştir.
+Detaylar ve tutarsızlıklar ilgili maddelere eklenmiştir.

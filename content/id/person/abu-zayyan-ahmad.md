@@ -2,11 +2,11 @@
 id: person/abu-zayyan-ahmad
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/abu-zayyan-ahmad.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/abu-zayyan-ahmad.md}
 ---
 ## Ringkasan
-Penguasa Zayyani dari Tlemcen yang mengambil alih kekuasaan dengan dukungan Ottoman {cite:dawlat-uthmaniyya-salabi p. 230}.
+Gubernur Ziani dari Tlemcen naik ke tampuk kekuasaan dengan dukungan Ottoman {cite:dawlat-uthmaniyya-salabi p. 230}.
 
-## Berpindah ke Spanyol
-Al-Sallabi menyebutkan bahwa ia mengalami konspirasi eksternal dan mulai mendekati Spanyol. Penduduk setempat meyakinkannya dan memutuskan untuk menggulingkannya serta bersumpah [[person/al-hasan-zayyani-tlemcen|setia kepada saudaranya Al-Hasan]]. Ia pergi ke Oran untuk mencari dukungan dari orang Spanyol dan bersumpah setia. Gubernur Oran menyiapkan pasukan yang diikuti oleh warga Spanyol dari Bani Amer, Flita, dan Bani Rashid, dipimpin [[person/al-mansur-ibn-bu-ghannam|oleh Al-Mansur ibn Bu Ghannam]], tetapi [[person/hasan-ibn-khayr-al-din|Hassan ibn Khayr al-Din]] mencegah mereka mengembalikannya ke takhta {cite:dawlat-uthmaniyya-salabi p. 230}.
+## Pendekatan dengan Spanyol
+Al-Nalbi menyebutkan bahwa konspirasi asing membawanya lebih dekat ke Spanyol; penduduk setempat, yang membencinya, memutuskan untuk menggulingkannya dan mendorong saudaranya [[person/al-hasan-zayyani-tlemcen|Al-Hassan]]. Ia pergi ke Oran untuk mencari bantuan Spanyol, dengan janji kesetiaan; gubernur mengirim pasukan yang bergabung dengan suku-suku yang dikuasai Spanyol — Beni Amir, Valletta, dan Beni Rachid — di bawah komando [[person/al-mansur-ibn-bu-ghannam|Al-Mansour bin Bu Ghanam]], tetapi [[person/hasan-ibn-khayr-al-din|Hassan bin Khair al-Din]] Menghalanginya untuk pulih {cite:dawlat-uthmaniyya-salabi p. 230}.

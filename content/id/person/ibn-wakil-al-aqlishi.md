@@ -2,19 +2,18 @@
 id: person/ibn-wakil-al-aqlishi
 lang: id
 source_lang: ar
-translators: ["Claude Haiku 5.5 (translator subagent), machine translation, not read by a human"]
-provenance: { generated_by: "translator subagent", model: claude-haiku-5-5, run: localmodel-person-1b-translate, source: "content/ar/person/ibn-wakil-al-aqlishi.md" }
-status: { review: published }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/ibn-wakil-al-aqlishi.md}
 ---
 
 ## Ringkasan
 
-Ia adalah Ahmad bin Ma'add bin Isa bin Wakil al-Tujibi, Abu al-Abbas, yang dikenal sebagai Ibn al-Aqlishi. {cite:al-aalam vol. 1 p. 259} Al-Zirikli menyebutnya seorang ulama hadis yang keluarganya berasal dari Aqlish (Uclés) di al-Andalus; ia lahir dan dibesarkan di Denia. {cite:al-aalam vol. 1 p. 259} Ia bepergian ke Timur, menetap beberapa tahun di Mekah, lalu hendak kembali ke Maghrib, tetapi wafat di Qus, Mesir Hulu. {cite:al-aalam vol. 1 p. 259}
+Ia adalah Ahmad ibn Ma'ad ibn Isa ibn Wakil al-Tujibi, Abu al-Abbas, yang dikenal sebagai Ibn al-Aqlishi. {cite:al-aalam vol. 1 p. 259} Al-Zarkali mengatakan bahwa ia adalah seorang ulama hadis, berasal dari Iqlish di Andalusia, lahir dan besar di Dania. {cite:al-aalam vol. 1 p. 259} Ia melakukan perjalanan ke Timur, tinggal di dekat Mekah selama bertahun-tahun, dan kembali ke Maroko, di mana ia meninggal di Qos, Mesir Hulu. {cite:al-aalam vol. 1 p. 259}
 
-## Karya
+## Karya-karyanya
 
-Di antara kitabnya ialah al-Najm min Kalam Sayyid al-Arab wa-l-Ajam (telah dicetak), al-Ghurur min Kalam Sayyid al-Bashar, Diya al-Awliya dalam beberapa jilid, dan al-Kawkab al-Durri tentang hadis. {cite:al-aalam vol. 1 p. 259} Ia juga menulis Tafsir al-Ulum wa-l-Maani atas Surat al-Fatihah (naskah di al-Azhar) dan al-Haqaiq al-Wadihat, naskah dalam satu jilid tipis dengan tulisan Maghribi di perpustakaan Rabat; dalam pendahuluannya ia menyebut kitab itu al-Haqaiq al-Wadihat fi Sharh al-Baqiyat al-Salihat. Ia juga meninggalkan syair. {cite:al-aalam vol. 1 p. 259}
+Di antara bukunya adalah "Al-Najm min Kalam Sayyid al-Arab wal-Ajam" (cetak), "Al-Ghurur min Kalam Sid al-Bashar," "Diya al-Awliya" dalam beberapa jilid, dan "Al-Kawkab al-Durri" tentang hadits. {cite:al-aalam vol. 1 p. 259} Ia menulis "Tafsir al-'Ulum wa al-Ma'ani" dari Surah Al-Fatiha, naskah dalam Al-Azhariyya, dan "Al-Haqaiq al-Wadihat," sebuah naskah dalam sebuah volume rapi dalam aksara Maroko di perpustakaan Rabat. Dalam pengantarnya, ia mengatakan bahwa ia menyebutnya "Al-Haqaiq al-Wadihat fi Sharh al-Baqiyat al-Salihat." Ia juga menulis puisi. {cite:al-aalam vol. 1 p. 259}
 
-## Wafat
+## Kematiannya
 
-Al-Zirikli mencatat wafatnya pada 550 H (1155 M). {cite:al-aalam vol. 1 p. 259}
+Al-Zarkali menyebutkan kematiannya pada tahun 550 H (1155 M) {cite:al-aalam vol. 1 p. 259}, dan ia disebutkan oleh Al-Shafrat di antara kematian tahun 550 H {cite:shadharat-dhahab v.6 p.255}. Catatan ini juga memiliki tanggal lain, 3 Ramadan 549 AH, yang dipindahkan dari Wikidata dan tidak didukung oleh sumber cetak.

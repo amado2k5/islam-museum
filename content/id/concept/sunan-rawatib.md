@@ -2,8 +2,8 @@
 id: concept/sunan-rawatib
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/concept/sunan-rawatib.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/concept/sunan-rawatib.md}
 ---
 ## Definisi
 Jamak dari 'rawatib' adalah 'rātibah' ('rātibah'), dari 'ṭrātib' (pangkat sesuatu) jika menjadi stabil dan bertahan. Sunnah disebut 'al-rawatib' (praktik tradisional) karena legitimasi ketekunan dalam mempertahankannya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9848} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9849}
@@ -65,7 +65,10 @@ Umat Maliki berkata bahwa tidak ada shalat sukarela yang dibuat kecuali dalam Su
 Para Hanbal mengatakan bahwa gaji yang terlewat diganti dengan tindakan wajib jika jumlahnya sedikit; jika terlalu banyak, lebih baik ditinggalkan, kecuali dalam Sunnah Fajr, di mana gaji tersebut diganti meskipun terlalu banyak. Istri dan pekerja diperbolehkan membayar gaji beserta tindakan wajib karena mereka bergantung pada itu. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9859}
 
 ## Dalam pelajaran Ahmed Farid "The Boat"
-[[work/the-boat-ahmad-farid|Dalam "Al-Qarib,"]] Ahmad Farid [[person/ahmad-farid|membuat]] dua belas rak'ah siang dan malam, kecuali yang tertulis, contoh pertama doa sukarela, dari hadits [[person/umm-habiba-bint-abi-sufyan|um Habiba]] bahwa siapa pun yang berdoa akan dibangun rumah untuknya di Surga. {cite:assabile-ahmad-farid the-boat/ep10 00:01:30} {cite:assabile-ahmad-farid the-boat/ep10 00:02:00} Dia menempatkannya setelah menyelesaikan doa wajib dalam perbuatan yang membuat hamba mendekatkan diri kepada Allah sehingga dia mengasihi Dia. {cite:assabile-ahmad-farid the-boat/ep10 00:01:00}
+dalam [[work/the-boat-ahmad-farid|"Perahu"]] membuat [[person/ahmad-farid|Ahmed Farid]] Dua belas rak'ah siang dan malam kecuali yang tertulis. Contoh pertama doa sukarela berasal dari hadits. [[person/umm-habiba-bint-abi-sufyan|Um Habiba]] Agar siapa pun yang berdoa akan dibina rumah untuknya di Surga. {cite:assabile-ahmad-farid the-boat/ep10 00:01:30} {cite:assabile-ahmad-farid the-boat/ep10 00:02:00} Dan setelah menyelesaikan perbuatan wajib, Dia menempatkannya dalam perbuatan yang melalui mana hamba mendekatkan diri kepada Tuhan sehingga dia mengasihi Dia. {cite:assabile-ahmad-farid the-boat/ep10 00:01:00}
 
 ## Dalam program "Our Families" oleh Abdulrahman Mansour
-[[person/abd-al-rahman-mansour|Abdul Rahman Mansour]] merekomendasikan dalam programnya [[work/ahaleena|'Ahalina']] agar anak di usia kanak-kanak lanjut diikutsertakan dalam doa sukarela setelah ia menetapkan doa wajib, dengan menyebutkan dua belas rak'ah yang dikonfirmasi per hari, dan mengatakan bahwa kemajuan bertahap diperlukan seperti yang dilakukan anak dalam doa wajib. {cite:assabile-abd-al-rahman-mansour ahaleena/ep09 00:13:00} {cite:assabile-abd-al-rahman-mansour ahaleena/ep09 00:13:30} Ia menjadikan sebagai hadiah pada masa kanak-kanak paruh waktu untuk memuji anak jika ia menyukai doa sukarela. {cite:assabile-abd-al-rahman-mansour ahaleena/ep08 00:12:30}
+dia merekomendasikan [[person/abd-al-rahman-mansour|Abd El, Rahman Mansour]] Dalam programnya [[work/ahaleena|"Ahalina"]] Ia harus memasukkan anak yang berada di tahap akhir masa kanak-kanak untuk doa sukarela setelah ia menetapkan doa wajib, menyebutkan dua belas rak'ah yang dikonfirmasi setiap hari, dan mengatakan bahwa kemajuan bertahap diperlukan seperti yang dilakukan anak dalam doa wajib. {cite:assabile-abd-al-rahman-mansour ahaleena/ep09 00:13:00} {cite:assabile-abd-al-rahman-mansour ahaleena/ep09 00:13:30} Dia menjadikan sebagai hadiah di masa kanak-kanak paruh baya untuk memuji anak jika dia menyukai doa sukarela. {cite:assabile-abd-al-rahman-mansour ahaleena/ep08 00:12:30}
+
+## Dalam Ensiklopedia Konten Islam
+Kartu ini mendefinisikan Sunnah dari Kisah Tetap dan juga menyebutnya Sunnah yang dikonfirmasi, yaitu doa yang dihafal Nabi dan terkait dengan sebagian besar tindakan wajib yang terjadi sebelum, sesudah, atau keduanya. Doa-doa tersebut dihitung sebagai dua belas rak'ah, termasuk dalam kebajikan perbuatan, dan dianggap sebagai cabang iman. {cite:islamenc 114/22409}

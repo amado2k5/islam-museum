@@ -2,8 +2,22 @@
 id: person/abu-dalama
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/abu-dalama.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/abu-dalama.md}
 ---
 ## Özet
-Ebu Dalama Zand bin el-Jawn; Asvad, Banu Asad'ın özgür bırakılmış kölesiydi ve babası onların adamlarından birinin kölesiydi, o da onu özgür bıraktı. Anekdotlar, hikayeler, edebiyat ve şiir yazan biriydi. Son Emeviylerle tanıştı ancak onların döneminde büyük bir anlayışa sahip değildi. Abbasi döneminde üstün başarı gösterdi, ardından kendisini sunan ve övgülerini öven El-Safah, El-Mansur ve El-Mehdi'ye adadı; söylenir ki, El-Reşid'in halifeliğine kadar kaldı ve yerleşmemiştir; geniş çapta yayımlandı. {cite:wafayat-ayan}
+أبو دلامة زند بن الجون؛ كان أسود مولى لبني أسد وأبوه عبد لرجل منهم فأعتقه؛ صاحب نوادر وحكايات وأدب ونظم، أدرك آخر بني أمية ولم تكن له نباهة في أيامهم ونبغ في أيام بني العباس فانقطع إلى السفاح والمنصور والمهدي وكانوا يقدمونه ويستطربون نوادره؛ وقيل إنه بقي إلى خلافة الرشيد ولا يثبت؛ كان مطبوعاً كثير النوادر. {cite:wafayat-ayan}
+
+## عند ابن خلكان: «وفيات الأعيان»
+
+يسميه ابن خلكان أبا دلامة زند بن الجون، ويقول إنه كان صاحب نوادر وحكايات وأدب ونظم. {cite:wafayat-ayan vol. 2 p. 320} وينقل عن ابن الجوزي في «تنوير الغبش» أنه كان عبداً أسود حبشياً مولى لبني أسد، وأن أباه كان عبداً لرجل منهم يقال له قصاقص فأعتقه. {cite:wafayat-ayan vol. 2 p. 320} أدرك آخر بني أمية ولم تكن له نباهة في أيامهم، ونبغ في أيام بني العباس، فانقطع إلى السفاح والمنصور والمهدي، وكانوا يقدمونه ويفضلونه ويستطيبون نوادره. {cite:wafayat-ayan vol. 2 p. 320}
+
+ومدح المنصور في قصيدة ذكر فيها قتله أبا مسلم. {cite:wafayat-ayan vol. 2 p. 320} وأنشدها بحضرة المنصور في ملأ من الناس، فقال له: احتكم، فطلب عشرة آلاف درهم فأمر له بها، فلما خلا به قال له إنه لو تعدّاها لقتله. {cite:wafayat-ayan vol. 2 p. 320}
+
+ويروي ابن خلكان عن ثعلب، عن محمد بن زياد، أن حمادة بنت عيسى، ابنة عم المنصور وزوجته، لما ماتت حضر جنازتها وجلس لدفنها حزيناً، فجلس أبو دلامة قريباً منه، فقال له المنصور: ويحك، ما أعددت لهذا المكان؟ وأشار إلى القبر. فقال: ابنة عم أمير المؤمنين. فضحك المنصور حتى استلقى، ثم قال له: ويحك، فضحتنا بين الناس. {cite:wafayat-ayan vol. 2 p. 320-321}
+
+وأمره المهدي بالخروج نحو عبد الله بن علي، فاستعفاه أبو دلامة قائلاً إنه شهد تسعة عساكر انهزمت كلها وإنه يخاف أن يكون عسكر المهدي العاشر، فضحك منه وأعفاه. {cite:wafayat-ayan vol. 2 p. 321} وعن أبي العيناء أنه أنشد المهدي قصيدة، فقال له: سلني حاجتك، فقال: هب لي كلباً. فغضب المهدي ثم أمر له بكلب صيد، وتتابعت طلبات أبي دلامة، فأمر له بدابة ثم بغلام ثم بجارية ثم بدار. {cite:wafayat-ayan vol. 2 p. 321}
+
+ومن حكاياته أنه دخل على المهدي فقال إن أم دلامة ماتت وبقي لا أحد يعاطيه، فأمر له بألف درهم يشتري بها أمة، وكان قد أرسل أم دلامة إلى الخيزران تقول إن أبا دلامة مات، فأمرت لها بألف درهم أيضاً؛ فلما عرف المهدي ذلك قال: قاتل الله أبا دلامة وأم دلامة، قد خدعانا. {cite:wafayat-ayan vol. 2 p. 326}
+
+وكانت وفاته سنة إحدى وستين ومائة، ويقال إنه عاش إلى أيام هارون الرشيد، ويذكر ابن خلكان أن ولاية الرشيد كانت في سنة سبعين ومائة. {cite:wafayat-ayan vol. 2 p. 327} ويضبط اسمه: دلامة بضم الدال، وزند بفتح الزاي وسكون النون وبعدها دال، وقيل اسمه زبد بالباء، والأول أثبت. {cite:wafayat-ayan vol. 2 p. 327}

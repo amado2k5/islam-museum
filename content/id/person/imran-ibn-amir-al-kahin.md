@@ -2,18 +2,19 @@
 id: person/imran-ibn-amir-al-kahin
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/imran-ibn-amir-al-kahin.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/imran-ibn-amir-al-kahin.md}
 ---
-## Ringkasan
-Imran ibn Amir al-Kahn adalah saudara dari Amr ibn Amir Muziqiyya, dari Al-Azd pada era pra-Islam. Al-Mas'udi menceritakan bahwa ia adalah pemimpin putra-putra Al-Azd ketika mereka meninggalkan Marib. {cite:muruj-al-dhahab p. 497-498}
 
-## Panduan Al-Azd
-Menurut kisah Al-Masoudi, ia mengundang setiap tim ke tujuan sesuai keinginan mereka. {cite:muruj-al-dhahab p. 497-498}
+## Ikhtisar
+Imran ibn Amir al-Kahin, saudara dari Amr ibn Amir Muziqi, dari Al-Azd pada masa pra-Islam. Al-Mas'udi menceritakan bahwa ia adalah pemimpin putra-putra Al-Azd ketika mereka meninggalkan Al-Mu'arrab. {cite:muruj-al-dhahab p. 497-498}
 
-- Siapa pun yang mencari kebutuhan, kebijakan, atau visi harus bergabung dengan perut Marr, jadi Khuza'ah menetap di sana.
-- Siapa pun yang ingin pohon palem harus bergabung dengan Yathrib, jadi para Aws dan Khazraj menetap di sana.
-- Siapa pun yang menginginkan anggur, sutra, dan manajemen harus bergabung dengan Bosra dan Hafir, jadi Ghassan menetap di sana.
-- Siapa pun yang menginginkan pakaian halus, kuda, dan harta harus bergabung dengan Irak.
+## Keluaran AZD
+Menurut catatan Al-Mas'udi, setiap kelompok diundang ke tujuannya sendiri sesuai keinginannya. {cite:muruj-al-dhahab p. 497-498}
 
-Adapun Imran sendiri, ia tinggal bersama Banu Nasr dari Azd antara Sarats dan Mekah. {cite:muruj-al-dhahab p. 497-498}
+- Siapa pun yang mencari kebutuhan, politik, dan wawasan harus pergi ke Wadi Mar, tempat Khuzaa menetap.
+- Siapa pun yang menginginkan pohon palem pergi ke Yathrib, tempat para Aws dan Khazraj telah menetap.
+- Mereka yang menginginkan anggur, sutra, dan administrasi harus pergi ke Bosra dan Hafir, tempat para Ghassanid menetap.
+- Siapa pun yang menginginkan pakaian mewah, kuda cepat, dan harta harus pergi ke Irak.
+
+Adapun Imran sendiri, ia tetap bersama Banu Nasr dari benteng antara Sarats dan Mekah. {cite:muruj-al-dhahab p. 497-498}

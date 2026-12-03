@@ -2,11 +2,11 @@
 id: person/kudama-al-sijilli
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/kudama-al-sijilli.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/kudama-al-sijilli.md}
 ---
-## Özet
-Qudamah al-Sujaili, 105 Hicri / 724 yılından sonra ölen birinci yüzyıl Hicri (7.–8. yüzyıl) Arap şairidir. Ansiklopedi materyali (imzasız baskı), ününün çölü anlatan develer, atlar ve hayvanlar gibi şiirlerine ve Abd al-Malik, Hisham ibn Abd al-Malik, Malik ibn Bishr ve al-Hacaj'a yaptığı övgülere dayandığını belirtir. {cite:encyclopaedia-of-islam-2 vol. 1 p. 161}
+## Genel Bakış
+Kadda el-Süceili, 105/724 Hicri'den sonra ölen birinci, yedinci ve sekizinci yüzyıllardan Arap bir şairdi. İmzasız İslam Ansiklopedisi (ikinci baskı), birkaç şiir yazmasına rağmen, şöhretinin develer, atlar ve ons gibi bedeviler hakkındaki şiirleri, Abd al-Malik'in Emevilileri övmesi ve Malik bin Bişr'in Hisham'ı ve el-Hakim el-Haccac üzerine yazdığı şiirlere dayandığını belirtir. {cite:encyclopaedia-of-islam-2 vol. 1 p. 161}
 
-## Şöhreti ve rekabeti
-Eleştirmenler, onu Aghlab kabilesi ve Tamimi Basran kabilesi Al-Ajaj ile oğlu Ru'bah ile birlikte rajaz'ın en iyi dört üyesi arasında görür. Statüsü betimleme açısından yükselir ve doğaçlaması övülür. Al-Ajaj ile rekabeti iyi bilinir, Mudar ile Rabi'ah arasındaki rekabet ve anlatıcılar, rakiplerin develerinin kaçtığı Al-Murbad'daki mizahi bir sahneyi anlatırlar. {cite:encyclopaedia-of-islam-2 vol. 1 p. 161}
+## İtibar ve Rekabet
+Eleştirmenler, Rajaz'ın en iyi dört şairinden biri, Aghlab kabilelerinden meslektaşları ve Basra'daki iki Tamimin olan Al-Ajj ve oğlu Raba'ya dikkat eder; onlar ona en yüksek betimleme puanını verir ve doğaçlama yeteneklerini överler. Raba'ya karşı yarışan Al-'Ajj ile rekabeti ünlüdür ve otobiyografi, rakiplerin güzelliğinin kaçtığı Al-Marbad'daki garip bir sahneyi anlatır. {cite:encyclopaedia-of-islam-2 vol. 1 p. 161}

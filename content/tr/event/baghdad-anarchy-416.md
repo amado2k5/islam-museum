@@ -2,14 +2,14 @@
 id: event/baghdad-anarchy-416
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/baghdad-anarchy-416.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/event/baghdad-anarchy-416.md}
 ---
 ## Özet
-On altı yüz yılında, Sultan Şeraf el-Devle öldü, hazinesi yağmalandı ve Baha'd-Devla'nın oğlu Celal al-Devle Ebu Tahir Basra'da hüküm sürdü {cite:shadharat-dhahab p. 204}.
+416 Hicri'de Sultan Şeraf el-Devle öldü, hazineleri yağmalandı ve Baha'd-Devla'nın oğlu Celal el-Devle Ebu Tahir, henüz Basra'dayken iktidara geldi {cite:shadharat-dhahab p. 204}.
 
-## Adol Al-Jund
-Celal-Devle, veziri Alam al-Din Şeraf el-Malik Ebu Said bin Makula'yı görevden aldı. Askerlerin iddiaya göre Kral Ebu Kalijar'ı desteklediği ve ona isimle isim verdiği iddia edildi. Babası veliaht prensi Sultan al-Dawla'ydı ve Bağdat'ta ona bir vaaz verdi {cite:shadharat-dhahab p. 204}.
+## Güçler sadakatlerini değiştiriyor
+Celal el-Dawla, bakanına onur cübbesini Kral Ebu Said bin Makula'ya verdi. Bunun üzerine kuvvetler, babası Sultan el-Devla'nın varisi Kral Ebu Kalijar'a yöneldi ve adını Bağdat'ta ilan etti {cite:shadharat-dhahab p. 204}.
 
-## İki kalibre kaos
-İnsanlar şaşırdı ve kalibre yağmacılar onları açıkça aldı. Geceleri mum ve meşalelerle yürür, evi parçalar, sahibini alır ve mühimmatını itiraf edene kadar işkence ederlerdi. Şerif el-Murtada'nın evini yaktılar ve Bağdat'tan {cite:shadharat-dhahab p. 204} hiçbir kervan ayrılmadı.
+## Hırsızların Kaosu
+İnsanlar şaşkınlık içinde içeri girdi. Silahlı çeteler insanları açıkça yakaladı, geceleri mum ve meşalelerle sokaklarda dolaştı, evlere baskın yaptı ve ev sahiplerine işkence yaptı, ta ki değerli eşyalarını ortaya çıkarana kadar. Şerif el-Murtada'nın evini yaktılar ve hiçbir kervan Bağdat'tan ayrılmadı {cite:shadharat-dhahab p. 204}.

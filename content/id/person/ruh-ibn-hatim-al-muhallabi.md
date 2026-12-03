@@ -2,14 +2,14 @@
 id: person/ruh-ibn-hatim-al-muhallabi
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/ruh-ibn-hatim-al-muhallabi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/ruh-ibn-hatim-al-muhallabi.md}
 ---
-## Ikhtisar
-Ruh ibn Hatim ibn Qubaysa ibn al-Muhallab al-Azdi, seorang pangeran bangsawan dan dipuji, meninggal pada tahun 174 H (791 M). Al-Zarkali tidak menyebutkan tahun kelahirannya {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 34}.
+## نظرة عامة
+روح بن حاتم بن القبيسة بن المحلوب الأزدي كان أميرا يعتبر من رجال الكرم المشاهير. يذكر الزركلي وفاته عام 174 ه ⁦(791 م)⁩ ولا سنة ميلاد {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 34}.
 
-## Biografinya
-Ia menjadi chamberlain al-Mansur al-Abbasi, mengangkat al-Mahdi ibn al-Mansur sebagai al-Sanad, lalu memindahkannya ke Basra dan Kufa {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 34}. Al-Rashid mengangkatnya sebagai gubernur Palestina dan kemudian memecatnya dari sana. Ia kemudian menuju Baghdad, di mana saat tiba kabarnya bertepatan dengan kematian saudaranya Yazid ibn Hatim, gubernur Ifriqiya. Al-Rashid mengirimnya ke sana sebagai gubernur Kairouan pada tahun 171 H, dan ia tinggal di sana hingga wafat {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 34}.
+## المسيرة المهنية
+خدم كخادم للخليفة العباسي المنصور؛ وقام المهدي، ابن المنصور، بتعيينه على السند ثم نقله إلى البصرة والكفة {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 34}. عينه هارون الرشيد حاكما لفلسطين ثم استدعاه. في طريقه إلى بغداد وصلت أنباء وفاة أخيه يزيد بن حاتم، أمير إفريقيا، وأرسل الرشيد روح هناك كحاكم للقيروان في عام 171 ه. ظل في المنصب حتى وفاته {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 34}.
 
-## Kematian dan Deskripsinya
-Ia dimakamkan di samping saudaranya, dan Al-Zarkali menggambarkannya dikenal karena pengetahuan, keberanian, dan ketegasan {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 34}.
+## الوفاة والشخصية
+دفن بجانب أخيه. يصفه الزركلي بأنه معروف بعلمه وشجاعته وعزيمته {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 34}.

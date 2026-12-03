@@ -2,11 +2,11 @@
 id: concept/canon-purple-urine
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/concept/canon-purple-urine.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/concept/canon-purple-urine.md}
 ---
 ## Ringkasan
-Ibn Sina menyebutkan bahwa urin ungu buruk dalam pertempuran karena menunjukkan terbakar dua kali, dan merah yang mengalir bersama kegelapan menunjukkan demam dan demam gabungan dari humor kasar, dan di sisi yang sama jika urine lebih jernih dan hitam cenderung ke kepala {cite:canon-ibn-sina-print-v1 pp.188-189}.
+Ibn Sina mengatakan bahwa urin ungu itu buruk dan mematikan karena menunjukkan rasa panas empedu, dan transisi dari merah ke hitam menunjukkan demam dan demam gabungan dari humor padat, dan junba jika lebih jernih dan hitam mendekati puncaknya {cite:canon-ibn-sina-print-v1 pp.188-189}.
 
-## Ungu dan merah hitam
-Di antaranya adalah ungu, yang kurang baik dalam pertempuran karena menunjukkan terbakar dua kali. Warna ini bisa berwarna merah dengan warna hitam, menandakan demam majemuk dan akibat campuran kasar; jika lebih murni dan hitam condong ke kepala, itu menunjukkan sisi {cite:canon-ibn-sina-print-v1 pp.188-189}.
+## Ungu dan merah berubah menjadi hitam
+Di antara warnanya adalah ungu, yang buruk dan mematikan karena menunjukkan terbakar kedua empedu. Mungkin juga ada warna merah dengan kegelapan yang melintasinya, menandakan demam dan demam gabungan dari humor tebal; jika lebih terang dan hitam lebih dekat ke atas, pleurisitis akan muncul. {cite:canon-ibn-sina-print-v1 pp.188-189}.

@@ -2,8 +2,8 @@
 id: person/zayn-al-din-yusuf-irbil
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/person/zayn-al-din-yusuf-irbil.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/zayn-al-din-yusuf-irbil.md}
 ---
 ## Ikhtisar
 Zain al-Din Yusuf, putra Zain al-Din Ali, penguasa Erbil. Ia datang ke Salah al-Din bersama pasukannya, jatuh sakit, dan meninggal pada tanggal delapan belas Ramadan, 586 H. Ia tidak memiliki saudara selain [[person/muzaffar-al-din-kokburi|Muzaffar al-Din]], juga tidak memiliki anak {cite:kamil-ibn-al-athir p. 199}.

@@ -2,19 +2,19 @@
 id: person/muzaffar-yusuf-rasulid
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/muzaffar-yusuf-rasulid.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/muzaffar-yusuf-rasulid.md}
 ---
 
-## Özet
-El-Muzaffar Kralı Şemseddin Yusuf ibn Ömer ibn Ali ibn Rasul, Yemen'deki Banu Resul'un üçüncü kralı. O [[person/mansur-umar-ibn-ali-rasuli|, el-Mansur Ömer]]'in oğlu ve [[polity/rasulid-dynasty|Rasuli devletinin]] yöneticisiydi. {cite:tarikh-ibn-khaldun-ibar}
+## Genel Bakış
+Yemen'in üçüncü Rasulid kralı El-Muzaffar Şems-Din Yusuf ibn Ömer ibn Ali ibn Rasul. Oğluydu [[person/mansur-umar-ibn-ali-rasuli|Al-Mansour Omar]] ve yargıç [[polity/rasulid-dynasty|Apostolik Devlet]]. {cite:tarikh-ibn-khaldun-ibar}
 
 ## Bilgelik
-Babası 648 Hicri'de öldükten sonra konuyu ele aldı. İbn Haldun onu adil ve hayırsever olarak tanımlar. {cite:tarikh-ibn-khaldun-ibar}
+648 Hicri'de babasının suikastından sonra liderliği üstlendi. İbn Haldun onu adil ve erdemli biri olarak tanımlar. {cite:tarikh-ibn-khaldun-ibar}
 
-Mısır krallarına Türkler bağımsızlık kazandığında kendisine vergi koydu ve orada onları desteklemeye devam etti. {cite:tarikh-ibn-khaldun-ibar}
+Mısır'ın Türk kralları bağımsız hale geldiğinde, onlara bir vergi koydu ve onları yatıştırmaya devam etti. {cite:tarikh-ibn-khaldun-ibar}
 
-İlk saltanatı Damlawa kalesinde ve [[person/mutawakkil-ahmad-ibn-husayn|Safed'de yirmi kaleye sahip]] olan Ahmed al-Muwatti al-Zaydi'nin isyanı sırasında gerçekleşti. {cite:tarikh-ibn-khaldun-ibar}
+Saltanatının ilk bölümünü Al-Damlawa Kalesi'nde ve bir isyanla sürdürdü [[person/mutawakkil-ahmad-ibn-husayn|Ahmed Al-Mutai]] Safed'in yirmi kalesini kontrol eden Zaydiler. {cite:tarikh-ibn-khaldun-ibar}
 
 ## Ölümü
-Kırk altı yıllık saltanatının ardından 694 Hicri'nde aniden ölene kadar Yemen valisi olarak kaldı. Gregoryen dönüşümü (1295 MS) türetilmiştir. {cite:tarikh-ibn-khaldun-ibar}
+Yemen'in hükümdarı olarak kaldı ve kırk altı yıl süren 694 Hicri yılında, aniden öldü. Gregoryen Dönüşümü'nden (1295) türemiştir. {cite:tarikh-ibn-khaldun-ibar}

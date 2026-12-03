@@ -2,16 +2,16 @@
 id: event/harb-al-basus
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/event/harb-al-basus.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/event/harb-al-basus.md}
 ---
-## Ringkasan
-Perang Basus antara Bakr dan Taghlib, putra Wa'il. Ibn al-Athir menggambarkannya sebagai yang terpanjang dan paling terkenal di antara bangsa Arab. {cite:kamil-ibn-al-athir p.390-397}
+## Ikhtisar
+Perang Basus terjadi antara Al-Bakr dan Taghlib, putra Wa'il. Ibn Al-Athir menggambarkannya sebagai era Arab terpanjang dan paling terkenal. {cite:kamil-ibn-al-athir p.390-397}
 
 ## Alasannya
-[[person/kulayb-ibn-rabia|Kulayb ibn Rabi'ah]] al-Taghlibi telah melindungi sebuah tanah yang hanya dijangkau oleh para prajurit. Unta betina Sa'd ibn Shamis al-Jarmi, [[person/jasas-ibn-murra|tetangga Jassas ibn Murrah, masuk ke dalamnya]]. Kulayb menembakkan ambingnya dengan panah, dan [[person/al-basus-bint-munqidh|al-Basus bint Munqidh]], bibi dari pihak ibu Jassas, berteriak: 'Hinakan dia.' {cite:kamil-ibn-al-athir p.390-397}
+[[person/kulayb-ibn-rabia|Kulaib bin Rabi'ah Al-Taghlibi]] Dia melindungi tanah yang hanya didatangi oleh pejuang itu. Jamal Saeed bin Shams Al-Jarmi, rekan [[person/jasas-ibn-murra|Jasas Ben Murray]] Dia masuk ke dalamnya. Kulayb menembakkan panah ke ambingnya, dan [[person/al-basus-bint-munqidh|Albasous bint Munqidh]] Bibi Jassas berteriak, "Sayang sekali mempermalukan kami!" {cite:kamil-ibn-al-athir p.390-397}
 
 ## Perang
-Jassas mencari Ghara Kulayb hingga ia ditusuk dan meninggal. Saudaranya [[person/al-muhalhil|Muhallal ibn Rabi'ah bangkit]] untuk membalas dendam. Perang antara [[group/bakr-ibn-wail|Bakr]] dan [[group/banu-taghlib|Taghlib]] berlangsung selama empat puluh tahun, menurut sumber. {cite:kamil-ibn-al-athir p.390-397}
+Jasas menyaksikan saat Kulip diabaikan sampai dia ditusuk dan meninggal. Saudaranya [[person/al-muhalhil|Al-Muhallal bin Rabi'ah]] Rose mencari balas dendam. Perang Antara [[group/bakr-ibn-wail|Perawan]] و [[group/banu-taghlib|Dominasi]] Menurut sumber, hal ini berlangsung selama empat puluh tahun. {cite:kamil-ibn-al-athir p.390-397}
 
-Perlu sumber tambahan: tanggalnya perkiraan dan berasal dari tradisi.
+Sumber tambahan diperlukan: tanggalnya perkiraan dan berasal dari tradisi.

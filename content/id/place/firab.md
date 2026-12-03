@@ -2,8 +2,21 @@
 id: place/firab
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/place/firab.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/place/firab.md}
 ---
-## Ringkasan
-Ferber adalah kota yang ramai dengan bangunan-bangunan yang bagus, jalan-jalan yang menyenangkan, dan bentengnya sendiri. Kota ini terletak di tepi barat sungai, dan menurut Al-Idrisi, perahu menyeberanginya dari tepi lain. {cite:nuzhat-al-mushtaq-2002 p.493}
+
+## الخلاصة
+فربر مدينة عامرة حسنة المباني ظريفة الشوارع على الضفة الشرقية لنهر جيحون، تُقطع إليها بالمراكب من الضفة الأخرى، وهي على مقربة من النهر ومضمومة بجملتها إلى بخارا.
+
+## Lokasi dan latar
+ترد في نزهة المشتاق في وصف بلاد خراسان وراء النهر، على الطريق من آمل إلى بخارا عبر نخارا، وتليها بيكند ثم بخارا؛ وتذكر ثانية في فصل عمل خوارزم بما وراء النهر.
+
+## في النصوص
+يقول الإدريسي: «والطريق أيضا من آمل إلى نخارا تحرج من آمار إن النهر ثلاثة أمباز فتعبر في المراكب إلى مدينة فربر في الضفة الشرقية من النهر وهي مدينة عامرة حسنة المباني ظريفة الشوارع والمسالك ولها زراعات وبساتي وهي في ذاتها حصينة ومن فربر إلى مدينة بيكند مرحلة وهو متوسط الطريق إلى بخارا» {cite:nuzhat-al-mushtaq-2002 p. 493}.
+وفي موضع آخر: «وأما ما خلف النهر من بلاد خراسان فمن آمل إلى النهر إلى مدينة فربر وهي مدينة حسنة على مقربة من النهر ومضمومة بجملتها إلى بخارا وذلك أن من فربر إلى بيكند مرحلتان خفيفتان وذلك أن تخرج من فربر إلى حصن أم جعفر ثمانية عشر ميلا ومن حصن أم جعفر إلى بيكند ثمانية عشر ميلا» {cite:nuzhat-al-mushtaq-2002 p. 698}.
+
+## ملاحظات للمحققين
+- خلاصة السجل تقول إن فربر «تقع على الضفة الغربية للنهر»؛ نص الإدريسي يضعها صراحة في الضفة الشرقية ويُعبر إليها بالمراكب — يحتاج الملخص إلى تصحيح.
+- الإحداثيات في السجل ⁦(فارب/فراب، تركمانستان)⁩ تتفق مع موضعها على نهر جيحون شرقاً من آمل.

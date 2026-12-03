@@ -2,14 +2,15 @@
 id: person/ibn-sida
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/ibn-sida.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/ibn-sida.md}
 ---
-## Ringkasan
-Abu al-Hasan Ali ibn Ahmad, yang dikenal sebagai Ibn Sayyid al-Mursi, adalah seorang ahli hukum dan imam dalam bahasa dan bahasa Arab. Salah satu bukunya yang paling terkenal adalah 'Al-Muhkam'. {cite:nafh-tib-maqqari p.31}
 
-## Di ubin Dania
-Al-Muqarri melaporkan dari Al-Mutma'i bahwa ia terhubung dengan Al-Muwaffaq, penulis Daniya. Ia menemukan waktu luang untuk pengetahuan dan menulis Al-Muhkam, yang merupakan buku paling kreatif dan bijaksana dalam menggambarkan Al-Muqam. {cite:nafh-tib-maqqari p.31} Lihat [[work/al-muhkam-ibn-sida|Al-Muhkam]].
+## Ikhtisar
+Abu al-Hasan Ali ibn Ahmad, yang dikenal sebagai Ibn Sayyid al-Mursi, adalah seorang ahli hukum dan imam dalam bahasa dan tata bahasa. Salah satu bukunya yang paling terkenal adalah *Al-Muhkam* (Al-Thabat). {cite:nafh-tib-maqqari p.31}
 
-## Setelah kematian yang sukses
-Ketika al-Muwaffaq meninggal, Ibn Sidah takut pada putranya Iqbal al-Dawla dan melarikan diri ke beberapa bisnis tetangga. Ia menulis sebuah puisi memohon kepadanya, dimulai dengan: 'Apakah tidak ada cara untuk mencium telapak tangan kananmu?' {cite:nafh-tib-maqqari p.31}
+## Di istana agama
+Al-Maqri menceritakan dari *Al-Mutlaq* bahwa ia mendedikasikan dirinya kepada Al-Muwaffaq, sang maestro agama. Di sana, ia menemukan kesempatan untuk belajar dan menulis *Al-Muhkam*, yang Al-Maqqari gambarkan sebagai yang paling otentik dan otentik dalam kitab ini. {cite:nafh-tib-maqqari p.31} lihat [[work/al-muhkam-ibn-sida|arbiter]].
+
+## Setelah kematian Al-Mufid
+Ketika Al-Wifaq meninggal, Ibn Sida takut pada putranya Iqbal al-Dawla dan melarikan diri ke wilayah tetangga. Dari sana, ia menulis sebuah puisi untuk mencari persetujuannya, dimulai: "Apakah ada cara untuk mencium tangan kananmu?" {cite:nafh-tib-maqqari p.31}

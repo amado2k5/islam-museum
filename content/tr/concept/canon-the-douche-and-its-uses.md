@@ -2,14 +2,14 @@
 id: concept/canon-the-douche-and-its-uses
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/canon-the-douche-and-its-uses.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/canon-the-douche-and-its-uses.md}
 ---
 ## Özet
-İbn Sina, el-Natulat'ı baş ve diğer organlardan analiz edilmesi gerekenler için ve ruh halini değiştirmek için iyi bir çare olarak görür. Önce sıcak su, sonra merak nedeniyle değilse şiddetlendirmek için soğuk su ile kullandı; aksi takdirde tersi de geçerli {cite:canon-ibn-sina-print-v1 p.289}.
+İbn Sina, dosatların baş ve diğer organlarda çözünmesi gereken ve doğasını değiştirmesi gereken şeyler için iyi tedaviler olduğunu düşünür. Önce sıcak su, fazla su aşağıya akmadığında kısmı güçlendirmek için soğuk su ile kullanılmalarını, tersi ise tersi durumlarda kullanılmasını önerir {cite:canon-ibn-sina-print-v1 p.289}.
 
 ## Faydaları
-Natulat, baş ve diğer organlardan temizlenmesi gerekenler, ruh halini değiştirmesi gerekenler ve sıcak-soğuk taniti gerektiren organlar için iyi tedavilerdir {cite:canon-ibn-sina-print-v1 p.289}.
+Duş almak, baş ve diğer organlardan çözülmesi gerekenler, alışkanlıklarını değiştirmesi gerekenler ve sıcak ya da soğuk duş gerektiren organlar için iyi bir tedavidir {cite:canon-ibn-sina-print-v1 p.289}.
 
-## Sıralama
-Eğer kesin bir merak yoksa, önce sıcak tencereyi kullanın, sonra soğuk suyla sertleştirin; anlaşmazlık olursa soğuk suyla başlayın {cite:canon-ibn-sina-print-v1 p.289}.
+## Kullanım Sırası
+Taşma yoksa, önce sıcak duş kullanın, sonra parça sertleşene kadar soğuk su kullanın; Eğer tam tersi ise, soğuk ile başlayın {cite:canon-ibn-sina-print-v1 p.289}.

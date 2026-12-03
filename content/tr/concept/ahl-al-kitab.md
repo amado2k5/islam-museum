@@ -2,12 +2,12 @@
 id: concept/ahl-al-kitab
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/ahl-al-kitab.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/ahl-al-kitab.md}
 ---
 ## Tanım
 Kitap Ahli, hukukçuların çoğunluğuna göre çeşitli mezheplerden Yahudiler ve Hristiyanlardır. Hanafiler, bir peygambere inanan ve bir kitabı kabul eden herkesi kapsayacak şekilde genişledi; örneğin Davud'un Mezmurları ve İbrahim ile Şet parşömenleri. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3636}
-- Magiler, cizye ile muamele görseler bile Kitap Ahli'nin ortak üyeleri arasında değildir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3636} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3637}
+- Magiler, cizye ile muamele görseler bile Kitap Ahli'nin ortak üyeleri arasında değildir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3636}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3637}
 - Sabialılar: Aralarında anlaşmazlık vardır. Ebu Hanife onları Kitap Ehlileri arasında görür ve Şafii mezhebi ise, dinlerinin temellerinde onlarla hemfikir olurlarsa bir tür Hristiyan olduklarını savunur. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3636}
 
 ## İlgili terimler
@@ -15,29 +15,29 @@ Kitap Ahli, hukukçuların çoğunluğuna göre çeşitli mezheplerden Yahudiler
 - Zimmi halkı: onlarla ve başkalarıyla anlaşmaları olan, aralarında karşılıklı bir bağ olmadığı kişiler, çünkü bir zimmi yazılı kişi olmayabilir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3637}
 
 ## Aralarındaki fark
-Hukukçular Magianizmin kötü olduğu konusunda hemfikir olmuş ve Yahudilik ile Hristiyanlık konusunda farklı görüşler paylaşmışlardır: çoğunluk aralarında ayrılık yapmazken, bazı Hanafiler Hristiyanlığı Yahudilikten daha kötü görürken, diğerleri Yahudileri daha da inançsız olarak görür. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3637} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3638}
+Hukukçular Magianizmin kötü olduğu konusunda hemfikir olmuş ve Yahudilik ile Hristiyanlık konusunda farklı görüşler paylaşmışlardır: çoğunluk aralarında ayrılık yapmazken, bazı Hanafiler Hristiyanlığı Yahudilikten daha kötü görürken, diğerleri Yahudileri daha da inançsız olarak görür. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3637}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3638}
 
 ## Sorumluluk Sözleşmesi
 Kitap Ahli için anlaşma yoluyla sorumluluk üstlenmek ve onların kanını ve servetini korumak caizdir. Eğer isterlerse ve faydalıysa, İmam Maliki ve Şafii mezheblerine göre onlara cevap vermelidir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3638}
 
 ## Katliamlar, avcılık, evlilik, damarlar ve kan parası
-- Çoğu bilgine göre katledilen hayvanları ve avlanmaları izinlidir ve savaşçı ile dhimmi arasında fark yoktur. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3638} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3639}
+- Çoğu bilgine göre katledilen hayvanları ve avlanmaları izinlidir ve savaşçı ile dhimmi arasında fark yoktur. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3638}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3639}
 - Eğer ebeveynlerinden biri hayvanı yasaklar arasındaysa, Hanbaliler izin vermez, Şafii belirtir ve Ebu Hanife izin verir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3639}
-- Kur'an'daki kadının evliliği Müslümanlar için oybirliğiyle kabul edilir ve Ahmed, Banu Taghlib'deki Hristiyanların kadınların yasaklandığını anlatmıştır; en doğru görüş ise diğerleridir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3639} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3640}
+- Kur'an'daki kadının evliliği Müslümanlar için oybirliğiyle kabul edilir ve Ahmed, Banu Taghlib'deki Hristiyanların kadınların yasaklandığını anlatmıştır; en doğru görüş ise diğerleridir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3639}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3640}
 - Hanafi ve Maliki'ye göre, onların saf olmadığından emin olmadıkça ve sevmeyen bir rivayette Şafiiler ve Hanbelilere göre onların mutfak gereçlerini kullanmak izinlidir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3640}
 - Malik ve Ahmed'e göre kan paraları, bir Müslümanın, Şafii'lere göre üçte biri ve Hanefilere göre Müslüman kan parasının yarısıdır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3640}
 
 ## Onlarla mücadele ediyorum ve yardımlarını arıyorum
 - Tanrı, Kitap Ahli'nin savaşmasını emretti, ta ki alçaltılarken cizye elle verilene kadar ve özellikle onları tek tanrıcılığı ve Elçileri bildikleri için andı. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3640}
-- Hanefi, Hanbali ve Şafi'lere göre, ihanetleri güvende olduğu ve Malikilerin yasakladığı sürece, savaşta yardım istemek caizdir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3640} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3641}
+- Hanefi, Hanbali ve Şafi'lere göre, ihanetleri güvende olduğu ve Malikilerin yasakladığı sürece, savaşta yardım istemek caizdir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3640}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3641}
 
 ## Çoktanrıcılarla ortak kararlar
-- Bazı hukukçulara göre Haram'a girmelerini, Arap Yarımadası'na yerleşmelerini ve camilere girmelerini engelledi. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3641} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3642}
+- Bazı hukukçulara göre Haram'a girmelerini, Arap Yarımadası'na yerleşmelerini ve camilere girmelerini engelledi. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3641}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3642}
 - İslam evinde bir tapınak kurmaları ve Müslüman mezarlıklarında defnedilmeleri engellendi. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3642}
 
 ## Vasilik, Evlilik ve Ilişkiler
 - Gayrimüslimin bir Müslüman üzerinde vesayeti yoktur, bu yüzden ne imamdır, ne yargıçtır, ne de evlilikte vasidir. İnanç, onları reddetmeden tamamlanmaz, vesayet ise masumiyetle çelişir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3642}
-- Müslüman bir kadının evliliği Kitap tarafından izin verilmez ve adalet, Müslüman ve İncil'deki eşler arasında bölünmelidir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3642} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3643}
+- Müslüman bir kadının evliliği Kitap tarafından izin verilmez ve adalet, Müslüman ve İncil'deki eşler arasında bölünmelidir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3642}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3643}
 - Onlarla uğraşmak izinlidir, çünkü Peygamber bir Yahudi'den ödünç olarak yiyecek almış, kalkanını ona taahhüt etmiş, dikmiş ve sulandırmıştır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3643}
 
 ## İslam Ansiklopedisi Anlatımı
@@ -51,9 +51,15 @@ Tartışmalı kitaplar iki görüş arasında gidip geliyordu: özgün olduklar�
 
 ## Şeyh Ömer Abdul Kafi'nin dersinden: Kur'an Yorumu (Bölüm 10)
 
-Şeyh, bir dini konferansla ilgili bir hikaye anlatır: Mağrip namaz vakti geldiğinde izin istedi ve ayağa kalkıp namaz kılırdı, ardından Vatikan'ın başrahibi ona seslendi {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:47:00}.
+Şeyh, bir dini konferansla ilgili bir hikaye anlatır: Mağrip namaz vakti gelmişti, izin istedi ve ayağa kalkıp namaz kılındı, ardından Vatikan başrahibi ona seslendi {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:47:00}.
 
-Rahibin, kendisinin orada namaz kılmasına izin verdiği gibi Kabe'de namaz kılmasına izin verilmesini istediği rivayet edilir. Şeyh, farkın basit olduğunu söyledi: rahip Musa ve İsa'ya inanır, eğer Muhammed'e de inanırsa, Kabe'de namaz kılmasına izin verilirken, bir Müslüman Musa, İsa ve Muhammed'e inanır {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:47:30}.
+Rahibin, kendisinin Kabe'de namaz kılmasına izin verdiği gibi ona da namaz kılmasını istediği rivayet edilir. Şeyh ise farkın basit olduğunu söyledi: rahip Musa ve İsa'ya inanır, eğer Muhammed'e de inanırsa, Kabe'de namaz kılmasına izin verilirken, bir Müslüman Musa, İsa ve Muhammed'e inanır {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:47:30}.
 
 ## Yusuf el-Karadavi'nin derslerinde: 'Kur'an Düşünceleri'
-Yusuf el-Karadawi [[person/yusuf-al-qaradawi|]], Roma'da "İslam-Hristiyan Zirvesi" olarak adlandırılan İslam-Hristiyan diyaloğunda Müslümanların Hristiyanları tanıdığını ve Müslümanları tanımadığını ve Müslümanların her vahiy kitabına ve gönderilen her peygambere inandığını anlatır. {cite:assabile-yusuf-al-qaradawi taamolat-qurania-1/ep01 00:01:30} {cite:assabile-yusuf-al-qaradawi taamolat-qurania-1/ep01 00:02:00} Hristiyan tarafının, Kahire'de düzenlenen bir konferansta nihai ifadede "ilahi dinler" ve "ilahi değerler" ifadelerini reddettiğini anlatır. {cite:assabile-yusuf-al-qaradawi taamolat-qurania-1/ep01 00:05:00} {cite:assabile-yusuf-al-qaradawi taamolat-qurania-1/ep01 00:05:30} Kur'an, Kitap Ahli hakkında konuşurken üç biçimi ayırır: kitabın Allah'a övgü için verilmesi, etesf kelimenin övgü ve suçlama olabilir ve kitabın payını suçlama biçimi. {cite:assabile-yusuf-al-qaradawi taamolat-qurania-2/ep12 00:06:30} {cite:assabile-yusuf-al-qaradawi taamolat-qurania-2/ep12 00:09:00} Ayette, her takımın dinler arası hoşgörü ve ahirette hesaplaşma için kendi temeli olduğunu görür ([[passage/quran-28-55|El-Kasas 55]]). {cite:assabile-yusuf-al-qaradawi taamolat-qurania-2/ep12 00:27:30}
+o sulanıyor [[person/yusuf-al-qaradawi|Yusuf el-Karadavi]] Roma'da "İslam-Hristiyan Zirvesi" olarak adlandırılan bir İslam-Hristiyan diyaloğunda, Müslümanların Hristiyanları tanıdığını ama Müslümanları tanımadığını ve Müslümanların her vahiy kitabına ve gönderilen her peygambere inandığını söyledi. {cite:assabile-yusuf-al-qaradawi taamolat-qurania-1/ep01 00:01:30} {cite:assabile-yusuf-al-qaradawi taamolat-qurania-1/ep01 00:02:00} Hristiyan tarafının Kahire'deki bir konferansta nihai açıklamada "ilahi dinler" ve "ilahi değerler" terimlerini reddettiğini anlatıyor. {cite:assabile-yusuf-al-qaradawi taamolat-qurania-1/ep01 00:05:00} {cite:assabile-yusuf-al-qaradawi taamolat-qurania-1/ep01 00:05:30} Kur'an, Kitap Ahli hakkında yapılan tartışmada üç biçimi ayırır: Kitabı Allah'a övgü için verme biçimi; övgü ve suçlama taşıyabilen pasif biçim; ve suçlama için Kitaptan pay verme biçimi. {cite:assabile-yusuf-al-qaradawi taamolat-qurania-2/ep12 00:06:30} {cite:assabile-yusuf-al-qaradawi taamolat-qurania-2/ep12 00:09:00} Ayette, her takımın dinler arasında hoşgörü ve ahirette hesaplaşma için kendi temeli olduğunu görür ([[passage/quran-28-55|Hikayeler 55]]). {cite:assabile-yusuf-al-qaradawi taamolat-qurania-2/ep12 00:27:30}
+
+## İslami İçerik Ansiklopedisi'nde
+Kart, Kitap Ahli'ni çeşitli mezheplerinde Yahudi ve Hristiyan olarak tanımlar ve kâfirleri üç gruba ayırdığını açıklar: Kitap Halkı olan Yahudilik ve Hristiyanlık, tüm soy ve inançlarıyla birlikte; Kitaptan şüphesi olmayan bir grup olan Bilginler; ve kitabı olmayan veya Kitap şüphesi olmayan bir grup olan putperestler. Kitap Ahli iki gruba ayrılır: kan yoluyla yanılmaz olan dhimma, Aman veya Antlaşma olanlar ve savaşçılar. Başka bir kartta Kitap Ahlİ'nin Yahudilere veya Hristiyanlara verilen bir isim olduğu ve Yahudi mezhepleri arasında Ferisiler, Sadukiler ve Samiriyeliler olduğu belirtilir {cite:islamenc 109/10459}.
+
+## İslami İçerik Ansiklopedisi'nde: Başka Bir Kart
+Başka bir kartta, ansiklopedi Kitap Halkı'nı çeşitli mezheplerinde Yahudiler ve Hristiyanlar olarak tanımlar; bu ansiklopedinin doktrinsel ve dini sesini tanımlar. {cite:islamenc 109/10460}

@@ -2,14 +2,14 @@
 id: event/haramiyya-anarchy-424
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/haramiyya-anarchy-424.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/event/haramiyya-anarchy-424.md}
 ---
 ## Özet
-Dört yüz yirmi dört yılında, hırsızların emriyle Bağdat'taki huzursuzluklar şiddetlendi; hırsızlar halkın parasını bizzat aldılar, polis memurlarını öldürdüler ve on bin dinar {cite:shadharat-dhahab p. 227} değerinde bir tüccarı kaçırdılar.
+424 Hicri yılında, Bağdat, gündüz vakti insanların parasını alan, polis şefini öldüren ve tek bir tüccardan 10.000 dinar değerinde mal alan haydutların yönetimi altında karışıklık içindeydi {cite:shadharat-dhahab p. 227}.
 
-## piroklastik
-Hatta insanları — kimsenin bunu yapmasını beklemeden — prensleri Barjami'den korktukları için, bir kadını göstermemesi ve kimsenin ondan bir şey almasına izin vermemesiyle ünlü olan Barjami'den korktukları için bile insanlara ilgi duydular {cite:shadharat-dhahab p. 227}.
+## Barjami
+İnsanlar evlere baskın yaptı, kimsenin yapamayacağını düşündükleri için liderleri Barjami'den korktular. Bir kadına asla dokunmadığı ve kimsenin ondan bir şey almasına izin vermediği bilinirdi {cite:shadharat-dhahab p. 227}.
 
-## Felaketin şiddetlenmesi
-Sonra, yirmi altıncı yılda, hırsızların belası arttı; açıkça servet aldılar, ahlaksızlık, sefahat sergilediler ve Ramazan'da oruçlarını açtılar; ta ki Bağdat'ın kontrolünü {cite:shadharat-dhahab p. 230} ele geçirene kadar.
+## Sorunların kötüleşmesi
+426 Hicri'de haydutların verdiği zarar arttı. Parayı açıkça aldılar, yolsuzluğu ortaya çıkardılar ve Ramazan ayında açıkça kuşatıldılar, ta ki fiilen Bağdat'ın kontrolünü ele alana kadar {cite:shadharat-dhahab p. 230}.

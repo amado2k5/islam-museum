@@ -2,8 +2,8 @@
 id: person/al-shafii
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-23, source: content/ar/person/al-shafii.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/al-shafii.md}
 ---
 ## Özet
 Şafii mezhebinin imamı Muhammed bin İdris el-Şafii el-Muttalibi, el-Mevun döneminde vefat etti. {cite:tarikh-khulafa-minhaj-1434 p.518}
@@ -110,3 +110,6 @@ Muhammed bin İdris el-Şafii el-Kuraşi el-Mutalibi (150–204 H) Şafii okulun
 
 ## Omar Abdelkafi'nin "Wanafs wa wa Othera" programından
 Şeyh, El-Şafii'nin yetmiş yılını güçlü beyaz dişlerle geçirdiğini anlatır. Sorulduğunda, bunların Allah'ın çocuklukta koruduğu emanetler olduğunu, bu yüzden yaşlılıkta onun için koruduğunu söyler. Şeyh bunu, yasak şeyleri tüketmekten, insanların onurunu zedelemekten ve karalamaktan koruduğunu söyleyerek açıklar ⁦(needs_source: القصة من رواية الشيخ)⁩. {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep08 00:07:30} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep08 00:08:00} Bkz: [[concept/iftira|Yaratılışa karşı iftira]].
+
+## İslami İçerik Ansiklopedisi'nde
+Kart, İmam el-Şafii Muhammed bin İdris ibn el-Abbas el-Kuraşi el-Muttalibi'nin 150 Hicri yılında Gazze'de doğduğunu belirtir. Babası genç yaşta öldüğünde, annesinin bakımında yetim olarak büyüdü ve annesi iki yaşında onunla birlikte Mekke'ye döndü. Okçuluğa yöneldiği ve akranlarını geride bıraktığı, sonra Arapça, ardından Şeriat bilimlerine yöneldiği belirtilir. Ebu Ubeyd'in, el-Şafi'den daha mantıklı birini hiç görmediğini söylediği aktarılır. Ölümü 204 Hicri yılına tarihlendirilir {cite:islamenc 108/10374}.

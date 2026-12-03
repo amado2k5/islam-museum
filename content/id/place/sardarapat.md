@@ -2,11 +2,11 @@
 id: place/sardarapat
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/place/sardarapat.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/place/sardarapat.md}
 ---
-## Ringkasan
-Sardarabat adalah sebuah desa di provinsi Ermavir, Armenia, yang tercatat dalam Katalog Pliades sebagai situs temuan dan situs arkeologi. Desa ini tidak memiliki entri dalam volume satu dan dua Kamus Tanah oleh Yaqut. {cite:pleiades 308320790}
+## Ikhtisar
+Serdarbat adalah sebuah desa di Provinsi Aramphir, Armenia, dan tercatat di Pleiades sebagai situs penemuan dan arkeologi. Dua volume pertama dari buku "Mu'jam al-Buldan" tidak memuat pengenalan tentang hal ini. {cite:pleiades 308320790}
 
 ## Dalam Indeks Pliades
-Katalog terbuka situs Pleiades mencantumkan situs ini sebagai 'Sardarapat' dan jumlahnya 308320790, mengklasifikasikannya sebagai situs temuan dan arkeologi, dengan situs terdokumentasi dari tahun 1700 M hingga 2100 M, mewakili wilayah terbuka untuk era modern. Katalog ini memberikan satu nama, 'Sardarapat,' yang terdokumentasi di era modern. Situs ini digambarkan sebagai situs prasasti kuneiform. {cite:pleiades 308320790}
+Pleiades, catatan terbuka situs kuno, mencantumkan tempat ini dengan judul 'Sardarabat' (Pleiades No. 308320790), diklasifikasikan sebagai situs penemuan dan arkeologi, dengan lokasi yang tercatat berasal dari tahun 1700 hingga 2100 M, dan merupakan domain terbuka untuk periode modern. Tempat ini mencatat satu nama tunggal, 'Sardarabat,' yang didokumentasikan pada periode modern. Deskripsinya menyatakan bahwa ini adalah tempat di mana sebuah prasasti kuneiform ditemukan. {cite:pleiades 308320790}

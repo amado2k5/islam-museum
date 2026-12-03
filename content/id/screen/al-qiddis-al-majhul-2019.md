@@ -2,12 +2,11 @@
 id: screen/al-qiddis-al-majhul-2019
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/screen/al-qiddis-al-majhul-2019.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/screen/al-qiddis-al-majhul-2019.md}
 ---
-
-## Ringkasan
-"Wali yang Tidak Dikenal" adalah film komedi yang dirilis pada tahun 2019, diproduksi di Maroko dan Prancis, disutradarai oleh [[person/alaa-eddine-aljem|Alaa Eddine Jem]]. Aktor paling menonjolnya termasuk [[person/younes-bouab|Younes Bouab]], [[person/anas-el-baz|Anas El-Baz]], dan [[person/salah-bensalah|Saleh Ben Saleh]]. Komedi Maroko karya Alaa El-Din Jem tentang seorang pencuri yang mengubur barang-barang curiannya di makam fiksi, mengubah tempat itu menjadi tempat suci populer; sebuah elegi main-main tentang berkah dan religiusitas populer. {cite:wikidata} {cite:imdb}
+## Ikhtisar
+"Sang Santo Tak Dikenal" adalah film komedi yang dirilis pada tahun 2019, diproduksi di Maroko dan Prancis, serta disutradarai oleh [[person/alaa-eddine-aljem|Aladdin Al-Jim]]. Di antara para pemain paling menonjol di dalamnya [[person/younes-bouab|Younes Bawab]], [[person/anas-el-baz|Anas Al-Baz]] و [[person/salah-bensalah|Salah bin Salah]]. Sebuah komedi Maroko yang disutradarai oleh Alaa Eddine Jem tentang seorang pencuri yang mengubur hasil rampasannya di sebuah makam fiksi, dan tempat itu berubah menjadi tempat perlindungan populer; sebuah elegi penuh sukacita tentang berkah dan kesalehan rakyat. {cite:wikidata} {cite:imdb}
 
 ## Konteks dan penerimaan
-Karya ini terdaftar dalam indeks aula pameran beserta data dan tautan eksternalnya.
+Karya ini tercantum dalam indeks ruang proyeksi beserta data dan tautan eksternalnya.

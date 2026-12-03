@@ -2,16 +2,14 @@
 id: event/sulh-of-fadak
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/sulh-of-fadak.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/event/sulh-of-fadak.md}
 ---
-## Özet
-Haybar'dan döndüklerinde, Peygamber [[person/muhayyisa-ibn-masud|Muhas ibn Mas'ud]] al-Ansari'yi Fadak halkına [[place/fadak|İslam'a]] davet ederek gönderdi. Liderleri Yahudi Yeşu bin Nun idi, bu yüzden onu toprakların yarısı ve toprağı ile uzlaştırdılar ve o da bunu kabul etti. {cite:futuh-buldan-maarif-1407 p.41-42}
+## Genel Bakış
+Peygamber Haybar'dan döndüğünde gönderdi [[person/muhayyisa-ibn-masud|El-Muhaidha bin Mesud El-Ensari]] halk için [[place/fadak|Fadak]] onları İslam'a davet etmek için. Liderleri, Yahudi Nun'un oğlu Yeşu'ydu ve onunla toprakların ve topraklarının yarısı üzerinde barış yaptılar, o da kabul etti. {cite:futuh-buldan-maarif-1407 p.41-42}
 
-## Başka bir roman
-Bir anlatımda, Haybar'ın geri kalanı kendilerini güçlendirdi ve kanlarının bağışlanmasını istedi, yürüyeceklerini söylediler. Fadak halkı bunu duydu ve benzer bir olayda yerleşti. {cite:futuh-buldan-maarif-1407 p.41-42}
+## Başka bir hesap
+Başka bir anlatımda, Haybar halkının kalıntıları kendilerini güçlendirip kanları ve sürgünleri için merhamet istediler. Fadak halkı bunu duyunca aynı şartları kabul ettiler. {cite:futuh-buldan-maarif-1407 p.41-42}
 
 ## Dünyanın Kaderi
-Fadak'ın yarısı sadece Peygamber'e aitti, çünkü hiçbir cimri ya da binici ondan sarhoş olmazdı. Yolda yolculara aldığı parayı harcardı. Bu olay Bab [[concept/fay|al-Fa']] i ile bağlantılıdır. {cite:futuh-buldan-maarif-1407 p.41-42}
-
-Tarih yaklaşık 7 Hicri'dir ve dönüşüm türetilmiştir. {cite:futuh-buldan-maarif-1407 p.41-42}
+Fadak'ın yarısı, at veya deveyle götürülmediği için Peygamber'in münhasır mülkü oldu ve elde ettiği parayı seyahate harcadı. Olay mevsimle ilgilidir [[concept/fay|Ganimetler]]. Tarih yaklaşık olarak 7 Hicri yılına denk gelir ve dönüşüm türetilmiştir. {cite:futuh-buldan-maarif-1407 p.41-42}

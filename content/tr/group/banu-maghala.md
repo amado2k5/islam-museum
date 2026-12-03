@@ -2,13 +2,13 @@
 id: group/banu-maghala
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/group/banu-maghala.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/group/banu-maghala.md}
 ---
-## Özet
-Banu Neccer [[group/banu-al-najjar|'in bir kolu]], yani Banu Adi ibn Amr ibn Malik; ve Mughala um Adi. {cite:samhudi-wafa-al-wafa p.222-223}
+## Genel Bakış
+Şube [[group/banu-al-najjar|Bani Al-Najjar]]: Banu Adi ibn Amr ibn Malik; O, Adi'nin annesi Babür'dü. {cite:samhudi-wafa-al-wafa p.222-223}
 
-## Şölenin evi ve ateşi
-Medine'deki [[place/medina|Peygamber Camii'nin karşısındaki son karonun sağ tarafından]] indiler. Banu Talha ibn Ubeyd Allah'ın evlerine bakan 'Fari' atamını inşa ettiler ve daha sonra Ja'far bin Yahya al-Barmaki'nin evine girdiler. {cite:samhudi-wafa-al-wafa p.222-223}
+## Ev ve Bilet Kalesi
+Peygamberin Camii'ne bakan asfalt yolun sonunda ayakta duran herkesin sağ tarafında otururlardı. [[place/medina|Şehir]]. "Fari" adlı kaleyi inşa ettiler; bu kale, Banu Talha ibn Ubayd Allah'ın evlerine bakıyor ve daha sonra Ca'far bin Yahya el-Barmaki'nin evine giriyordu. {cite:samhudi-wafa-al-wafa p.222-223}
 
-Bu durumda, Safiye, hendek günü Peygamber'in teyzesiydi ve [[person/hassan-ibn-thabit|Hasan ibn Tebit de onunla]] birlikteydi. El-Zeyn el-Maragi, Hassan'ın babasının Tebit olduğunu söyledi. İbn Seyyad onda Müslümanların bir hadisinde bulundu. {cite:samhudi-wafa-al-wafa p.222-223}
+Bu kalede, hendek günü Peygamber'in teyzesi Safiyya vardı ve onunla birlikteydi [[person/hassan-ibn-thabit|Hasan bin Thabit]]. Al-Zain Al-Maraghi, Al-Thabit'in Hasan'ın babası olduğunu söyledi. İbn al-Seyyid'i Müslümanların hadislerinde buldu. {cite:samhudi-wafa-al-wafa p.222-223}

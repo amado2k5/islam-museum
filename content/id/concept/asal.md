@@ -2,14 +2,14 @@
 id: concept/asal
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/concept/asal.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/concept/asal.md}
 ---
 ## Ringkasan
-Madu dalam bahasa adalah air liur lebah; Tuhan menjadikannya penyembuhan bagi manusia, dan orang Arab menyebut segala sesuatu yang menikmati madu {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11602}.
+Dalam kamus, madu adalah air liur, yang diciptakan oleh Tuhan sebagai obat bagi manusia; orang Arab menggunakan kata itu untuk apa pun yang mereka anggap manis. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11602}.
 
-## Terapi Madu
-Diperbolehkan mengobati dengan madu, dan mayoritas sarjana mengatakan bahwa madu memberikan penyembuhan bagi manusia, seperti yang disebutkan dalam ayat An-Nahl {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11603}.
+## Madu sebagai obat
+Penggunaan madu sebagai obat metaforis, dan kebanyakan ulama membaca ayat Al-Quran sebagai mengatakan bahwa madu mengandung penyembuhan {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11603}.
 
 ## Zakat pada Madu
-Hanafi dan Hanbal berpendapat bahwa persepuluhan wajib atas madu, dan Hanafi menetapkan bahwa lebah harus berada di tanah sepuluh {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11603} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11604}. Umat Malik dan Shafi'i berpendapat bahwa tidak ada zakat atas madu {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11605}. Hanbal dan al-Zuhri berpendapat bahwa kuorum adalah sepuluh pemisahan, sedangkan Abu Hanifa mewajibkan persepuluhan untuk jumlah kecil atau besar {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11605}.
+Hanafi dan Hanbal percaya bahwa madu berhak atas sepersepuluh dari persepuluhan; sedangkan untuk Hanafi, lebah diwajibkan berada di tanah persepuluhan {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11603} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11604}. Umat Malik dan Shafi'i menganggap madu tidak tunduk pada zakat. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11605}. Hanbal dan Zahrayun menetapkan ambang batas sepuluh perbedaan; Abu Hanifa meminta sepuluh dari jumlah berapa pun {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11605}.

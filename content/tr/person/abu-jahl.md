@@ -2,8 +2,8 @@
 id: person/abu-jahl
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-23, source: content/ar/person/abu-jahl.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/abu-jahl.md}
 ---
 
 ## Genel Bakış
@@ -44,6 +44,9 @@ Ansiklopedinin materyalinde tam adının Kurayş'ın Banu Makhzum'undan Ebu el-H
 Şeyh Ebu Cahl, inanç dalları üzerine tartışmasında bahseder ve bu onun görüşüdür ki, inancın ilk kolu tek tanrıcılığın tanıklığı ve Ebu Cehl onun gerekliliklerini anlamış ama sonra reddetmiştir. Bu, Şeyh'in kendi pozisyonu hakkındaki yargısıdır {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep01 00:39:00} {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep01 00:39:30}. Şeyh, Peygamber'e Yathrib'e ulaşmadan önce ona karşı harekete geçmesi hakkındaki Kureyş'in sözlerini ona iletir ⁦(needs_source: الحوار كما يذكره الشيخ)⁩ {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep01 00:39:30}.
 
 Şeyh, Ebu Sufyan'ın başka bir yolu eşekle gidip hayatta kaldığını, Abu Jahl'ın ise kervanı korumak için Badr'a gitmekte ısrar ettiğini anlatır (needs_source) {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep10 00:03:30}. Ebu Cahl'ın çatışmada ısrar ettiği, Peygamber'in savaş öncesinde sahabelerine danıştığı ve Ebu Cehl'in ordunun ortak komutanı olduğu rivayet edilir ⁦(needs_source: الحوار مشوش في النسخة الآلية)⁩ {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep10 00:04:00}.
+
+## İslami İçerik Ansiklopedisi'nde
+Kartta kendisi Amr ibn Hisham al-Kurashi al-Makhzumi olarak tanımlanır ve erken İslam'da Peygamber'e karşı en düşmanca kişi, Kureyş'in reislerinden, kahramanlarından ve reislerinden biri olarak tanımlanır. Ayrıca onun ve el-Akhnas ibn Şurayq arasında Kuran'dan bir şeyler duymak ve Banu Makhzum ile Banu Abd Manaf arasındaki onur rekabeti üzerine bir diyalog da yer alır {cite:islamenc 108/10341}.
 
 ## Tomurcuklar için
 Ebu Cahl'ın adı Amr ibn Hisham'dı ve Kureyş'in liderlerinden biri, Peygamber'in Mekke'deki en şiddetli muhaliflerinden biriydi. İlk Müslümanlara zarar verdi ve onlara karşı Mekke savaşını yönetti; ta ki 624 yılında Bedir'de ölene kadar. Müslümanlar ona 'Ebu Cah' adını verdiler; halkının ona 'Ebu al-Hakam' dediği yerine.

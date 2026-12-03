@@ -2,8 +2,8 @@
 id: place/medina
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-23, source: content/ar/place/medina.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/place/medina.md}
 ---
 
 ## Genel Bakış
@@ -142,3 +142,6 @@ Antik dünya alanlarının açık kataloğunda bu alan 'Iathrippa' başlığı a
 
 ## Alman Arkeoloji Enstitüsü kataloğunda
 Alman Arkeoloji Enstitüsü'nün coğrafi kataloğunda bu yer 2043268 numarası altında, tercih edilen "Medine" adı altında listelenmiştir ve en yüksek referansı "Suudi Arabistan" dizisiyle geçerek idari birim olarak sınıflandırılmıştır. Kayıtlı isimler arasında "Medina," "Lathrippa" ve "Yathrib" bulunmaktadır. {cite:idai-gazetteer 2043268}
+
+## İslami İçerik Ansiklopedisi'nde
+Kart, Peygamber'in şehrini Allah'ın Elçisi'nin şehri ve onun göç ettiği yer, öldüğü ve gömüldüğü yer olarak tanımlar. Ayrıca Medine, Teybe ve Taba olarak da adlandırılır. İslam öncesi dönemde Yahrib olarak adlandırılmıştır. İslam'ın ilk başkenti olarak tanımlanır; en büyük fetihlerinden biri buradan başlamıştır. Peygamber'in Camii ve türbesi bulunur ve konumunu Suudi Arabistan Krallığı'nın batı kesiminde konumlandırır. {cite:islamenc 103/5310}.

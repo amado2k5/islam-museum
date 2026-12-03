@@ -2,13 +2,13 @@
 id: event/battle-of-al-araba
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/event/battle-of-al-araba.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/event/battle-of-al-araba.md}
 ---
-## Ringkasan
-Al-Baladhuri menceritakan bahwa [[person/yazid-ibn-abi-sufyan|Yazid ibn Abi Sufyan]] sampai kepadanya bahwa mereka telah mengumpulkan orang Romawi dengan kereta dari tanah Palestina, sehingga ia mengirim [[person/abu-umama-al-sudayy|Abu Umamah al-Saddi ibn Ajlan al-Bahili kepada mereka]]. Ia menangkap mereka, membunuh pemimpin besar mereka, lalu pergi. {cite:futuh-buldan-maarif-1407 p.151-152}
+## Ikhtisar
+Al-Baldhouri menceritakan bahwa [[person/yazid-ibn-abi-sufyan|Yazid ibn Abi Sufyan]] Dia mendengar bahwa pasukan Bizantium telah berkumpul di kereta di tanah Palestina. Dia mengirim pasukan melawan mereka [[person/abu-umama-al-sudayy|Abu Umamah Al-Sadai bin Ajlan Al-Buhaili]]. Mereka mengalami kekalahan telak, membunuh pemimpin mereka, lalu mundur. {cite:futuh-buldan-maarif-1407 p.151-152}
 
-## The novel of Abu Mikhnaf
-Al-Baladhuri menceritakan dari Abu Mikhnaf bahwa enam komandan Romawi turun dari kereta dalam jumlah tiga ribu, tetapi Abu Umamah mengalahkan mereka dan membunuh salah satu komandan. Kemudian ia mengikuti mereka ke Al-Dabiyyah, di mana ia mengalahkan mereka dan Muslim mengambil rampasan yang baik. {cite:futuh-buldan-maarif-1407 p.151-152}
+## The novel of Abu Makhnaf
+Al-Balduri, mengutip Abu Mikhnaf, menceritakan bahwa enam komandan Bizantium berkemah di kereta dengan tiga ribu orang. Abu Amma mengalahkan mereka dan membunuh salah satu komandan. Kemudian ia mengejar mereka hingga ke Al-Dabiyya, mengalahkan mereka di sana, dan Muslim mengambil rampasan perang. {cite:futuh-buldan-maarif-1407 p.151-152}
 
-Ia menambahkan bahwa para sheikh dari masyarakat Levant menganggapnya sebagai peristiwa paling awal bagi Muslim. Peristiwa ini berasal dari [[event/conquest-of-syria|penaklukan Suriah]], dan perkiraannya berasal dari tahun 13 H. {cite:futuh-buldan-maarif-1407 p.151-152}
+Ia menambahkan bahwa para sheikh rakyat Suriah menganggap ini sebagai pertempuran pertama bagi Muslim. Pertempuran ini sudah ada sejak [[event/conquest-of-syria|Invasi Suriah]], dan perkiraannya berasal dari tahun 13 H. {cite:futuh-buldan-maarif-1407 p.151-152}

@@ -2,11 +2,11 @@
 id: concept/zij-sabi-moon-distance-by-the-chords-of-the-parallax
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/concept/zij-sabi-moon-distance-by-the-chords-of-the-parallax.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/concept/zij-sabi-moon-distance-by-the-chords-of-the-parallax.md}
 ---
 ## Ringkasan
-Jarak bulan dihitung dalam senar: tendon dikalikan dengan titik puncak jari-jari kepala dan dibagi dengan tendon perbedaan pemandangan, sehingga bagian-bagian tersebut dipisahkan dari jarak bulan dari bumi, dengan penjumlahan tepat setiap derajat tali elevasi. {cite:zij-sabi-nallino-byblion p.128}.
+Jarak ke bulan dihitung menggunakan string: di mana akor mengalikan jarak dari titik puncak dengan jari-jari lingkaran dan membagi dengan akor variasi teoretis, sehingga jarak dibagi menjadi bagian-bagian, dengan satu menit ditambahkan untuk setiap derajat ketinggian. {cite:zij-sabi-nallino-byblion p.128}.
 
-## Perhitungan berdasarkan Pengukuran
-Al-Battani menghitung ulang dengan koreksi, mengatakan bahwa angka-angka yang dihasilkan dari perhitungan ini adalah yang mendekati apa yang ditunjukkan karya tersebut, dan ia mengaitkan jarak antara jari-jari Bumi dan jari-jari alam semesta. {cite:zij-sabi-nallino-byblion p.128}.
+## Kontrol Relatif
+Al-Battani mengulangi penilaian koreksinya dan mengatakan bahwa angka-angka yang ia berikan mendekati apa yang ditunjukkan pengamatan; ia menghubungkan jarak relatif terhadap jari-jari Bumi dan jari-jari bola. {cite:zij-sabi-nallino-byblion p.128}.

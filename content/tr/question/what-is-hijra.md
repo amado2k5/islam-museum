@@ -2,17 +2,17 @@
 id: question/what-is-hijra
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/question/what-is-hijra.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/question/what-is-hijra.md}
 ---
 
-## Kısa Cevap
-Hicret, Hz. Muhammed ve sahabelerinin milattan sonra 622 yılında Mekke'den Medine'ye göç etmesidir ve Hicri takvim de bu olaydan türemiştir.
+## Kısa cevap
+Hicra, Peygamber Muhammed ve sahabelerinin 622 yılında Mekke'den Medine'ye yaptığı göçtür. Hicri takvimi bundan hesaplanmıştır.
 
 ## Detaylı cevap
-Hicret, yani göç, Hz. Muhammed ve takipçilerinin 622 yılında Mekke'den Medine'ye göçüdür. İslam takvimi, Hicret'in girişinde de ele alındığı gibi, bu olaydan [[event/hijra|türetilmiştir]].
-[[place/medina|, şehrin]] girişinde de görüldüğü gibi, kendi örgütlenmesine sahip bir topluma dönüşmüştür.
-Yolculuğun ayrıntıları ve anlatısı tarihsel bağlamı içinde sunulmakta ve Mısır'dan Çıkış anlatısı [[event/hijra-departure|göç bağlamında ele alınmaktadır]].
+Hicra, Peygamber Muhammed ve onunla birlikte Müslümanların Mekke'den Medine'ye göçüydü. Hicre, M.S. 622 yılında gerçekleşmiş ve Hicri takvimi bundan hesaplanmıştır. Giriş [[event/hijra|Göç]] Bunu sunar.
+Bu, biyografide dönüm noktası olan bir olaydır. Bundan sonra, Müslüman toplum şehirde kendi örgütüyle bir topluluk haline geldi; örneğin [[place/medina|Şehir]] Hediyeler.
+Seyahatin ayrıntılarını ve anlatısını tarihsel bağlamında sunar. Kalkış açıklaması için bkz. [[event/hijra-departure|Göç Ayrılışı]].
 
 ## Burada bahsedilmeyenler
-Ayrıntılar ve görüş ayrılıkları ilgili maddelerde belirtilmiştir.
+Detaylar ve tutarsızlıklar ilgili maddelere eklenmiştir.

@@ -2,14 +2,14 @@
 id: concept/canon-heavy-pain
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/canon-heavy-pain.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/canon-heavy-pain.md}
 ---
 ## Özet
-Yoğun ağrının nedeni, akciğerler, böbrekler ve dalak gibi duyarsız bir organda bulunan ve ağırlığıyla aşağı doğru çekilen bir tümör ya da ağrısı duyusunu ortadan kaldıran hassas bir organdaki tümördür, örneğin mide kanseri {cite:canon-ibn-sina-print-v1 p.150}.
+Şiddetli ağrı, akciğer, böbrekler veya dalak gibi duyarsız bir organda şişlikten kaynaklanır; bu şişlik ağır şekilde çöker ve organı dalaktan çeker ya da kendi ağrısı nedeniyle duyusunu ortadan kaldıran hassas bir organdaki şişlikten, örneğin mide ağız kanserinden kaynaklanır {cite:canon-ibn-sina-print-v1 p.150}.
 
 ## duyarsız organ
-Yoğun ağrının nedeni, akciğerlere, böbreklere veya dalağa duyarsız olmayan bir organda oluşan tümördür. Tümörün ağırlığı nedeniyle aşağıya doğru çekilir ve fasya ile kılıflı organı aşağıya çeker {cite:canon-ibn-sina-print-v1 p.150}.
+Şiddetli ağrının nedeni, hissedilmeyen bir organda (örneğin akciğer, böbrekler ve dalak) şişmedir: ağırlığı şişliği aşağı çeker ve organ batırken kınından ve kılıfından çıkarır {cite:canon-ibn-sina-print-v1 p.150}.
 
-## Acı kahramanı hissi
-Ya da hassas bir organda bir tümör olabilir, ama aynı ağrı, organın ağız kanseri gibi hissini ortadan kaldırmıştır; burada ağırlık hissedilir ve ağrı vermez {cite:canon-ibn-sina-print-v1 p.150}.
+## Ağrıyı ortadan kaldıran his
+Ya da hassas bir organda şişlik vardır ve ağrı bu hissi ortadan kaldırmıştır, tıpkı ağız ve mide kanserinde olduğu gibi: ağırlık hissedilir ama ağrımaz çünkü hissi kaldırmıştır {cite:canon-ibn-sina-print-v1 p.150}.

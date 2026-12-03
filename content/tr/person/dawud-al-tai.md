@@ -2,17 +2,17 @@
 id: person/dawud-al-tai
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/dawud-al-tai.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/dawud-al-tai.md}
 ---
 ## Genel Bakış
-Davud bin Nusayr al-Ta'i, Ebu Süleyman, önde gelen Sufilerden biriydi ve Abbasi Mehdi döneminde yaşamıştır. Kökeni Horasan'dır ve Kufe'de doğmuştur. Biyografisi ölümünü 165 Hicri yılına (M.S. 781) tarihlendirir, ancak doğum yılı {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 335} belirtilmez.
+Davud bin Nusayr al-Tai, Ebu Süleyman, Abbasi Mehdi döneminde yaşamış önde gelen Sufi alimlerinden biriydi. Ailesi Horasan'dan geliyordu. Kufe'de doğdu. Ölüm yıldönümü 165 Hicri yılına denk gelir, bu da 781 M.S. ile eşdeğerdir ve doğum yılı belirtilmemiştir. {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 335}.
 
-## Biyografisi
-Bağdat'a giderek Ebu Hanifa ve diğerlerinin yanında eğitim aldı, ardından Kufe'ye döndü, halktan çekildi ve orada ölene kadar orada ibadete kendini adadı {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 335}. Ayrıca döneminin hükümdarları ve âlimleriyle de hikayeleri vardır {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 335}.
+## Kariyer
+Bağdat'a giderek Ebu Hanifa ve diğerleriyle çalıştı, ardından Kufe'ye döndü, halktan çekildi ve orada ölene kadar ibadete devam etti {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 335}. Döneminde prensler ve bilginler tarafından hakkında raporlar vardır. {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 335}.
 
 ## Hakkında neler söylendi
-Çağdaşlarından biri, biyografide adını vermeden, eğer Davut geçmiş uluslar arasında olsaydı, Yüce Tanrı'nın ona hikayesinden bir şeyler anlatacağını söylemiştir {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 335}.
+Girişte adı geçmeyen çağdaşlarından biri, Davut önceki uluslar arasında yaşasaydı, Tanrı'nın hikayesi hakkında bir şeyler anlatacağını söyledi {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 335}.
 
-## Ölümü
-Kufa'da, 781 M.S. {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 335} yılına karşılık gelen 165 Hicri'de öldü.
+## Ölüm
+Kufa'da, M.S. 781'e eşdeğer olan 165 Hicri'de öldü {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 335}.

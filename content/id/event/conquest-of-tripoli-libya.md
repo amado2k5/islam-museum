@@ -2,8 +2,8 @@
 id: event/conquest-of-tripoli-libya
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/event/conquest-of-tripoli-libya.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/event/conquest-of-tripoli-libya.md}
 ---
 ## Ikhtisar
 Al-Balduri menceritakan, berdasarkan otoritas Ali ibn Abi Talha, bahwa [[person/amr-ibn-al-as|Amr ibn al-As]] Turun di [[place/atrabulus|Tripoli]] Pada tahun 22 H, kastil itu bertempur dan kemudian disita secara paksa. Di sana, ia mengambil banyak kain Bizantium dari para pedagang, menjualnya, dan membagi harganya di antara umat Muslim. {cite:futuh-buldan-maarif-1407 p.316}

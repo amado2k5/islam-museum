@@ -2,8 +2,8 @@
 id: person/al-ghazali-abu-hamid
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-23, source: content/ar/person/al-ghazali-abu-hamid.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/al-ghazali-abu-hamid.md}
 ---
 ## Ringkasan
 Abu Hamid Muhammad ibn Muhammad al-Ghazali al-Shafi'i, dijuluki 'Hujjat al-Islam,' penulis [[work/ihya-ulum-al-din|"Kebangkitan Ilmu Agama"]] {cite:kashf-zunun-furqan p.221}. Lahir pada [[place/tus|Tus]] Pada tahun 450 H (1058 M), ayahnya memintal wol dan menjualnya. Ketika sekarat, ia mewariskannya kepada seorang sahabat Sufi {cite:shadharat-dhahab p.491} {cite:britannica-al-ghazali}. Kemudian ia melakukan perjalanan ke [[place/nishapur|Nishapur]] Jadi itu perlu [[person/imam-al-haramayn-al-juwayni|Imam Dua Masjid Suci]], dan didukung untuk mengajar di bawah reguler [[place/baghdad|Baghdad]] Tahun 484 AH {cite:shadharat-dhahab p.491} {cite:shadharat-dhahab p.492}. Kemudian ia menolak dunia dan mendedikasikan dirinya pada ibadah dan pariwisata, sehingga ia pergi ke Hijaz pada tahun 488 H dan menetap [[place/damascus|Damaskus]] Sepuluh tahun kemudian ia menulis buku-buku di mana dikatakan bahwa kebangkitan adalah salah satunya {cite:shadharat-dhahab p.492}. Lalu dia mengunjungi [[place/jerusalem|Yerusalem]] و [[place/alexandria|Alexandria]] Ia kembali ke Tus dan belajar sebentar di sistem Nishapur, lalu meninggalkannya dan kembali ke tanah kelahirannya, di mana ia membangun sebuah khanqah untuk para Sufi dan sebuah sekolah untuk pekerja {cite:shadharat-dhahab p.492}. Ia meninggal pada tanggal empat belas Jumada al-Akhirah tahun 505 H di Tabaran, tanah Tus. {cite:shadharat-dhahab p.490}.
@@ -86,3 +86,6 @@ Seorang penyelidik bermasalah «[[work/al-mustasfa|Klinik]]» Hamza ibn Zuhair H
 
 ## Dalam file referensi Biblissima
 Berkas referensi Prancis Biblissima mencatat bendera ini di bawah ID Q12166 dengan nama "Muḥammad ibn Muḥammad Abū Ḥāmid al- Ġazālī (1058-1111)," dan formatnya mencakup tahun kelahiran dan kematian sebagaimana tercantum dalam berkas. {cite:biblissima Q12166}
+
+## Dalam Ensiklopedia Konten Islam
+Kartu tersebut menyebutkan bahwa ia adalah Muhammad ibn Muhammad ibn Muhammad al-Tusi Abu Hamid al-Ghazali, dan mencatat bahwa al-Mu'tamid mencatat nisba-nya dengan zay yang ditekankan, menyebut mereka yang mencatatnya sebagai ulama juga. Kartu tersebut menyebutkan bahwa ia lahir pada tahun 450 H dan merupakan seorang sarjana prinsip usul serta ahli hukum. {cite:islamenc 108/10262}.

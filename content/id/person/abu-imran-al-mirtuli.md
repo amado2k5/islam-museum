@@ -2,14 +2,17 @@
 id: person/abu-imran-al-mirtuli
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/abu-imran-al-mirtuli.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/abu-imran-al-mirtuli.md}
 ---
 ## Ikhtisar
-Musa ibn Husayn ibn Musa ibn Imran al-Qaisi, Abu Imran, seorang pertapa yang dikenal sebagai Al-Mirtali, adalah seorang penyair Andalusia yang memiliki pengetahuan tentang tafsir, firih, dan hadits. Riwayat hidupnya di kalangan tokoh terkenal berasal dari tahun 522 H yang bertepatan dengan 1128 M hingga tahun 604 H yang setara dengan 1207 M {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 322}.
+Musa ibn Husayn ibn Musa ibn Imran al-Qaisi, Abu Imran, seorang pertapa yang dikenal sebagai Al-Mirtali, adalah seorang penyair Andalusia yang memiliki pengetahuan tentang tafsir, fiqh, dan hadits. Al-Zarkali menyebutkan tahun kelahiran dan kematiannya (522 - 604 H = 1128 - 1207 M) {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 322}.
 
-## Negara dan tempat tinggalnya
-Ia berasal dari pelabuhan Myrtle, di distrik Beja, dan tinggal di Sevilla. Ia meninggal di kota Fez dan dimakamkan di luar Bab al-Futuh {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 322}.
+## Asal dan Tempat Tinggal
+Ia berasal dari pelabuhan Ertola, sebuah distrik di Béja, tinggal di Sevilla, meninggal di kota Fez, dan dimakamkan di luar Bab al-Futuh {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 322}.
 
-## Puisi dan Prosanya
-Ia memiliki kumpulan puisi, sebagian besar tentang asketisme dan intimidasi. Di antara prosanya terdapat dua frasa yang dikutip oleh al-Zarkali: 'Tuan hatimu adalah yang memberi manfaat kepadamu,' dan siapa pun yang melemahkan lidah dan kakinya sangat menyesal {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 322}. Biografinya singkat, jadi jangan lebih dari itu.
+## Puisi dan Prosa
+Ia meninggalkan kumpulan puisi, sebagian besar didedikasikan untuk asketisme dan intimidasi. Al-Zarkali mengutip dari prosanya pepatah: "Raja hatimu adalah yang menguntungkanmu," dan perkataannya: "Siapa pun yang melembutkan lidah dan kakinya akan sangat menyesal." {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 322}.
+
+## Mencapai Tahun Kematian
+Al-Zarkali menyebutkan di pinggir biografinya bahwa Ibn al-Abbar mencatat kematiannya pada tahun 604 dalam 'Tuhfat al-Mu'adhi' dan 'al-Takmila,' dan bahwa penulis 'Al-Dhakira al-Sunniyya' menamainya Musa ibn Imran al-Murtali dan menandai kematiannya pada Safar 603. Al-Zarkali cenderung memilih tanggal ini karena hanya ia yang menentukan tempat kematian dan pemakaman. Ia menambahkan bahwa 'Sifat Jazira al-Andalus,' yang dipilih dari 'Al-Rawd al-Mu'atta', mencatat kematiannya pada tahun 591. {cite:al-aalam vol. 7 p. 322}.

@@ -2,30 +2,30 @@
 id: concept/rayhan-sulayman
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/rayhan-sulayman.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/rayhan-sulayman.md}
 ---
 
 ## Doğa
-İsfahan dağlarında bulunan, ıslak dereotu benzeri bir bitkidir ve yapraklarının marshmallow gibi, küçük sapları ağaca sarmaşık gibi kıvrılarak bitkiye benzediği söylenir. Bu konuda bazı anlaşmazlıklar olduğu anlaşılır ve ikinci görüş ise Jamsfarm adlı bitki olduğunu öne sürer; çünkü sıradan insanlar Jamma'nın Süleyman {cite:canon-ibn-sina-print-v1 p.661} olduğunu düşünür.
+İsfahan dağlarında bulunan, taze dereotu benzeri bir bitki; yapraklarının marshmallow'a benzediği ve küçük çiçeklerinin ağacı sarmaşık gibi sardığı söylenir; bir anlaşmazlık var gibi görünüyor ve ikinci görüş Jamsfaram adlı bir bitkiye atıfta bulunuyor, çünkü çoğu insan marmarın Solomon olduğunu düşünüyor {cite:canon-ibn-sina-print-v1 p.661}
 
 ## Fiiller ve Özellikler
-Nazik kurutucu {cite:canon-ibn-sina-print-v1 p.661}
+İnce ve kuru {cite:canon-ibn-sina-print-v1 p.661}
 
 ## Tümörler ve sivilceler
-Kırmızı rujun üzerine faydalı amaçlarla sirke sürülür, balgam tümörlerine uygulanır; kağıdı ve yağı balgam tümörlerine {cite:canon-ibn-sina-print-v1 p.661} uygulanır.
+Sirke ile uygulandığında, kırmızı şişliklere fayda sağlar ve flegmatik şişliklere uygulanır; burada yaprakları ve yağı flegmatik şişliklere uygulanır. {cite:canon-ibn-sina-print-v1 p.661}
 
 ## Yaralar ve yaralar
-Yaraların üzerine sirke boya {cite:canon-ibn-sina-print-v1 p.661}
+Sürünen bir ülsere sirke püskürtün {cite:canon-ibn-sina-print-v1 p.661}
 
 ## Eklem makineleri
-Gut hastalığına uygulanır ve ondan faydalanır, bu da onun özelliğidir {cite:canon-ibn-sina-print-v1 p.662}
+Gut lekeli olduğunda bundan faydalanır ve bu onun özel özelliğidir {cite:canon-ibn-sina-print-v1 p.662}
 
 ## Baş organları
-Güçten fayda sağlar {cite:canon-ibn-sina-print-v1 p.662}
+Yüz felci faydaları {cite:canon-ibn-sina-print-v1 p.662}
 
 ## Rahim, adet dönemi, fetus ve bah (kurucunun yargısı nedeniyle askıya alınmış başlıklı bir transfer)
-Kitapta gül yağının rahim ağrısına neden olabileceği belirtiliyor {cite:canon-ibn-sina-print-v1 p.662}
+Kitapta gül yağının rahim ağrısını tedavi etmek için kullanıldığı belirtilir {cite:canon-ibn-sina-print-v1 p.662}
 
 ## toksinler
-Akrep sokması {cite:canon-ibn-sina-print-v1 p.662}
+Bir akrebin sokmasına leke bırakıyor {cite:canon-ibn-sina-print-v1 p.662}

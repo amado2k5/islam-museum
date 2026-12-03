@@ -2,10 +2,18 @@
 id: person/uthman-ibn-sanad-al-basri
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/uthman-ibn-sanad-al-basri.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/uthman-ibn-sanad-al-basri.md}
 ---
 ## Ringkasan
-Badr al-Din Uthman ibn Sand al-Najdi al-Wa'ili al-Basri (1180 H/1766 M – 1242 H/1827 M) adalah seorang ahli hukum, tokoh sastra, penyair, dan sejarawan Najdi, dengan kontribusi dalam berbagai ilmu pengetahuan {cite:mawsuat-a3lam-ulama-adaba}.
+بدر الدين عثمان بن سند النجدي الوائلي البصري ⁦(1180هـ/1766م – 1242هـ/1827م)⁩ فقيه وأديب وشاعر ومؤرخ نجدي، له مشاركات في أنواع من العلوم {cite:mawsuat-a3lam-ulama-adaba}.
 
-Perlu sumber tambahan: data tidak menyebutkan tulisan-tulisannya atau gurunya.
+## عند الزركلي: «الأعلام»
+
+يسمّيه الزركلي عثمان بن سند النجدي الوائلي البصري، بدر الدين، ويؤرّخ حياته بين سنتي 1180 و1242هـ، أي 1766 و1826م، ويصفه بأنه «مؤرخ أديب، من نوابغ المتأخرين». {cite:al-aalam vol. 4 p. 206} ويقول إن أصله من عرب عنيزة، وإنه وُلد بنجد وسكن البصرة وتوفي ببغداد. {cite:al-aalam vol. 4 p. 206}
+
+ويعدّ من كتبه «الغرر في وجوه القرن الثالث عشر» مخطوط، نحا فيه منحى «سلافة العصر»، و«مطالع السعود بطيب أخبار الوالي داود» مخطوط في نحو ست مئة وبضع صفحات، ضمّنه أخبار داود باشا، أحد ولاة بغداد، من سنة 1188 إلى سنة 1242هـ، ويشير إلى أن حكم داود دام إلى أواخر سنة 1246هـ، وأن أمين المدني اختصر الكتاب وطُبع المختصر. {cite:al-aalam vol. 4 p. 206} ومنها «منظم الجوهر في مدائح حمير» مخطوط، و«نظم مغني اللبيب» مخطوط في نحو خمسة آلاف بيت، و«نظم الورقات» لإمام الحرمين مخطوط مع شرحه، و«شرح الجوهر الفريد على الجيد» مخطوط، وهو شرح قصيدة له في العروض. {cite:al-aalam vol. 4 p. 206}
+
+ومن المطبوع عنده «أصفى الموارد في أحوال الشيخ خالد النقشبندي»، و«تفهيم المتفهم، شرح تعليم المتعلم»، و«سبائك العسجد في أخبار أحمد نجل رزق الأسعد»، و«أوضح المسالك في فقه الإمام مالك» نظم فيه مختصر العمروسي. {cite:al-aalam vol. 4 p. 206} ويذكر كذلك «الغرر في جبهة بهجة البصر» مخطوط، شرح لمنظومة له سمّاها «بهجة البصر» في مصطلح الحديث، في مجلد عليه تعاليق بخطه وختامه بخطه في خزانة الرباط، و«نخبة الفكر» مخطوط، منظومة في الحديث، ومجموعة في دار الكتب المصرية تشتمل على رسائل منها «فكاهة السامر وقرة الناظر» و«نسمات السحر» و«روضة الفكر». {cite:al-aalam vol. 4 p. 206} ويقول إنه كان شاعرًا مكثرًا يعلو شعره وينحطّ. {cite:al-aalam vol. 4 p. 206}
+
+وفي هامش الترجمة أن «المسك الأذفر» يذكر وفاته سنة 1240 وقيل 1242 و1250، ويرجّح صاحبه القول الثاني، وأن «إيضاح المكنون» يجعلها سنة 1248هـ. {cite:al-aalam vol. 4 p. 206}

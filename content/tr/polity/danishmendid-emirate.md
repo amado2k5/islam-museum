@@ -2,16 +2,16 @@
 id: polity/danishmendid-emirate
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/polity/danishmendid-emirate.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/polity/danishmendid-emirate.md}
 ---
-## Özet
-Danishmand hanedanı, Kadukia'da kurulmuş bir Türk hanedanıydı. Lideri Jamshtekin ibn Danishmand, Sivas, Sezariye ve Malatya'da gücünü pekiştirdi ve Malatya'da Frankları yendi, Hassan İbrahim Hassan'a göre. {cite:tarikh-islam-hasan-ibrahim}
+## Genel Bakış
+Danimarka devleti, Kapadokya'da kurulan bir Türk hanedanı. Lideri Jamshtakin ibn Danishmand, Sivas, Sezariye ve Malatya'da otoritesini pekiştirdi ve Malatya'da Frankları mağlup etti, Hassan İbrahim Hassan'a göre. {cite:tarikh-islam-hasan-ibrahim}
 
 ## Haçlı Seferlerinde
-Yazar, haleflerinin Haçlı Seferleri'ndeki rolünü olağanüstü olarak tanımlar. Bunlar arasında 499 Hicri yılında Gazi ibn Camştekin, ardından Muhammed II ve Dhu al-Nun vardır ve Arslan ibn Ghazi'den haberdardır. {cite:tarikh-islam-hasan-ibrahim}
+Yazar, Haçlı Seferleri'ndeki yöneticilerinin rolünü olağanüstü olarak tanımlar. 499 Hicri'de Gazi ibn Camştekin'den, ardından Muhammed II, Dhu al-Nun ve Yaghi Arslan ibn Ghazi'den bahseder. {cite:tarikh-islam-hasan-ibrahim}
 
 ## Entegrasyon
-Aile, daha büyük Selçuklu komşusu Rum Selçukluları ile hızla bütünleşti. {cite:tarikh-islam-hasan-ibrahim}
+Hanedan, komşusu Büyük Selçuklular, yani Rumların Selçukluları ile hızla birleşti. {cite:tarikh-islam-hasan-ibrahim}
 
-Ek bir kaynak gerektirir: devletin kuruluş ve sona erme tarihi verilerde kaydedilmez.
+İkinci bir kaynağa ihtiyaç vardır: devletin kuruluş ve bitiş tarihleri verilerde kaydedilmez.

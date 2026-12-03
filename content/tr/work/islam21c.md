@@ -2,20 +2,20 @@
 id: work/islam21c
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/work/islam21c.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/work/islam21c.md}
 ---
 
-# İslam 21C
+# الإسلام 21C
 
 ## Özet
 
-"Islam21c" İngilizce olarak yayımlanan bir Britanya İslami web sitesidir. İnternet Arşivi'ndeki en erken anlık görüntüsü 28 Nisan 2007'de "Değişen Bir Dünya, Kararlı İslam" sloganıyla yapılmıştır. {cite:wayback-islam21c-2007}
+"إسلام21c" هو موقع إسلامي بريطاني منشور باللغة الإنجليزية. أقدم لقطة في أرشيف الإنترنت تم تسجيلها في 28 أبريل 2007، تحت شعار "عالم متغير، الإسلام المحدد". {cite:wayback-islam21c-2007}
 
 ## Kaynaklar
 
-Bu site için Wikipedia'da bir makale yoktur ve henüz hiçbir gazetecilik kaynağı hakkında bilgi edinmemiştir; bu kayıt, Internet Archive'daki en eski anlık görüntüsüne dayanmaktadır ve başka bir kaynak tarafından okunduğunda tamamlanmıştır. {cite:wayback-islam21c-2007}
+لا يوجد مقال على ويكيبيديا لهذا الموقع ولم يتم إبلاغ أي مصادر صحفية حتى الآن؛ هذا السجل مستند إلى أقدم لقطة في أرشيف الإنترنت وتم إكمالها عند قراءته من قبل مصدر آخر. {cite:wayback-islam21c-2007}
 
 ## Kaynaklar
 
-- islam21c.com tarihli internet arşiv anlık görüntüsü, 2007-04-28. {cite:wayback-islam21c-2007}
+- لقطة من أرشيف الإنترنت مؤرخة islam21c.com، 2007-04-28. {cite:wayback-islam21c-2007}

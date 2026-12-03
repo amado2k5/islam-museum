@@ -2,16 +2,16 @@
 id: event/qarmatian-hajj-attack-302
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/qarmatian-hajj-attack-302.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/event/qarmatian-hajj-attack-302.md}
 ---
-## Özet
-302 Hicri yılında, [[group/qaramita|Karmatlılar hacıların]] kervanını Akabe yakınlarında Mekke yolunda durdurdular. İbn el-Cavazi, hacıların öldürüldüğünü, istedikleri kadınları yakaladıklarını ve kervandakileri aldıklarını belirtir. {cite:muntazam-ibn-al-jawzi p. 351-352}
+## Genel Bakış
+302 Hicri yılında, bir grup [[group/qaramita|Karamatis]] Mekke yolunda Akabe'de bir hacı kervanını durdurdular. İbn el-Cevzi, hacıların öldürüldüğünü, istedikleri kadınları aldıklarını ve kervandakileri ele geçirdiklerini söylüyor. {cite:muntazam-ibn-al-jawzi p. 351-352}
 
-## Kaynağın bahsettiği
-İbn el-Cewzi'ye göre rapor kısadır. Saldırganlar Karmatlılardı ve burası 302 Hicri yılında Mekke'ye giden hac yolunda Akabe idi. {cite:muntazam-ibn-al-jawzi p. 351-352}
+## Kaynağın söyledikleri
+İbn el-Cewzi'nin anlatımı kısadır. Saldırganlar Karmatlılardı ve burası 302 Hicri yılında hacıların Mekke'ye giden yolu üzerindeki Akabe'ydi. {cite:muntazam-ibn-al-jawzi p. 351-352}
 
-Müzenin verilerindeki Gregoryen tarih Hicri yılından türetilmiştir ve daha fazla güvenilmemektedir.
+Müze verilerindeki Gregoryen tarih Hicri yılından türetilmiştir ve bundan sonra buna güvenilmemelidir.
 
-## Uyarı
-Ek bir kaynak gerekiyor: Buradaki haberler tek bir kaynaktan geliyor ve henüz başka hiçbir kaynak veya akademik görüş eklenmedi.
+## Not
+Bu rapor tek bir kaynaktan geliyor ve ek bir kaynağa ihtiyaç duyuyor. Şu ana kadar başka hiçbir kaynak veya akademik görüş eklenmedi.

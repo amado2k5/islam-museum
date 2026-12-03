@@ -2,21 +2,24 @@
 id: person/uqba-ibn-amir-al-juhani
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/uqba-ibn-amir-al-juhani.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/uqba-ibn-amir-al-juhani.md}
 ---
 
 ## Özet
-[[person/uqba-ibn-amir-al-juhani|Uqbah ibn Emir]] bin Abs al-Juhani, 'ünlü sahabe', Peygamber'den ve ondan bir grup sahabe ve takipçilerden (İbn Abbas, Ebu Umamah, Cubeyr ibn Nufayr, Ebu İdris el-Khawlani ve Mısır'dan birçok kişi) tarafından ayrıntılı olarak rivayet edilmiştir {cite:ibn-hajar-isaba p.1041}.
+[[person/uqba-ibn-amir-al-juhani|Uqba bin Amer]] İbn Abs el-Cunani, 'ünlü sahabe', Peygamber'den kapsamlı bir şekilde rivayet etti ve İbn Abbas, Ebu Umame, Cubeyr bin Nufayr, Ebu İdris el-Khawlani ve Mısır'dan birçok kişi dahil olmak üzere bir grup sahabe ve takipçisi ondan rivayet etti. {cite:ibn-hajar-isaba p.1041}.
 
 ## Ona öğret
-Ebu Sa'id bin Yunus şöyle demiştir: O, bir kasiyetçi, miras ve fıkıh konusunda bilgili, etkili, şiirsel ve yazardı. Kur'an'ın derleyicilerinden biriydi; Muşafını Mısır'da gördü, Osman'ın Muşafı'ndan farklı olarak, ve sonunda şöyle der: "Üqbe bin Emir onu kendi eliyle yazdı" {cite:ibn-hajar-isaba p.1041}.
+Ebu Said bin Yunus şöyle demiştir: O, miras ve fıkıh konusunda bilgili, etkileyici bir şiirsever, şiirsel ve yazardı. Kur'an'ın derleyicilerinden biriydi; Muşafını Osman'ın Muşafı'ndan farklı olarak Mısır'da gördü ve sonunda şöyle der: "Üqbe bin Emir onu kendi eliyle yazdı." {cite:ibn-hajar-isaba p.1041}.
 
 ## Göçmenliğe Satışı
-Sahih Muslim'de, Qays bin Ebi Hazim zinciri aracılığıyla Uqbah şöyle dedi: Allah'ın Elçisi ben koyun güderken Medine'ye geldi, onları bıraktım, sonra yanına gidip dedim ki: Bana bağlılık etti, bu yüzden göç sırasında {cite:ibn-hajar-isaba p.1041} bana bağlılık etti.
+Sahih Muslim'de, Qays ibn Ebi Hazim zinciri aracılığıyla Uqbah şöyle dedi: Allah'ın Elçisi ben koyun otarken Medine'ye geldi, onları bıraktım, sonra ona gidip dedim ki: Bana bağlılık etti, bu yüzden göç sırasında bana bağlılık etti. {cite:ibn-hajar-isaba p.1041}.
 
 ## Fetihler ve Emirlik
-Fetihlere tanıklık etti ve Şam'ın fethinde Ömer [[place/damascus|'in elçisi]] oldu, Muaviye ile birlikte Sifin'e tanıklık etti ve ardından onu Mısır'a komuta etti {cite:ibn-hajar-isaba p.1041}. Ebu Ömer el-Kindi şöyle dedi: Muaviye, Mısır'ı yönetmesinde vergilendirme ve duayı birleştirdi. Onu tahttan indirmek istediğinde, ona Rodos'u işgal etmesi için yazdı. Yola çıktığında Müslüman emirliği ele geçirdi. Uqbe'ye vardığında şöyle dedi: "Yabancılaşıp tahttan mı indirileceğim?" Bu, 47 Hicri {cite:ibn-hajar-isaba p.1041} yılıydı.
+Fetihlere tanık oldu ve Ömer'e bir fetih için elçi oldu [[place/damascus|Şam]], Muaviyah ile birlikte Siffin'e tanık oldu ve ardından Mısır'ın komutanı olarak atandı {cite:ibn-hajar-isaba p.1041}. Ebu Ömer el-Kindi şöyle dedi: Muaviye, Mısır'daki liderliğinde vergilendirme ve duanı birleştirdi. Onu devirmek istediğinde, Rodos'u işgal etmesi için ona yazdı. Yola çıktığında Müslüman emirliği ele geçirdi. Uqba'ya vardığında, "Tahttan indirilip tahttan mı indirileceğim?" dedi. Bu, 47 Hicri yılıydı. {cite:ibn-hajar-isaba p.1041}.
 
 ## Ölümü
-Sahih'te Muaviye halifeliği sırasında {cite:ibn-hajar-isaba p.1042} öldü. Ebu Zur'ah, Ubadah ibn Nasi'den Abd al-Malik halifeliği sırasında bir adam gördüğünü ve bunun Uqbah olduğu söylendiğini anlatır. Ahmed ibn Salih bunu reddeder ve şöyle der: Uqbah, Muaviye'nin halifeliği sırasında öldü, el-Vaqidi ve diğerleri de bunu bildirmiştir. Halife ibn Hayyat'ın, Emir ibn Uqbah ibn Amir'in Ali ile birlikte Nahrawan'da öldürüldüğüne dair ifadesine gelince, o başka bir adamdır. Halife, Uqbah ibn Amir'in 58 Hicri yılında {cite:ibn-hajar-isaba p.1042} öldüğünü söylemiştir.
+Muaviye'nin halifeliği sırasında Sahih'te öldü {cite:ibn-hajar-isaba p.1042}. Ebu Zur'ah, Ubadah ibn Nasi'den Abd al-Malik halifeliği sırasında bir adamın konuştuğunu gördüğünü ve bunun Uqbah olduğu söylendiğini anlatır, ancak Ahmed ibn Salih bunu reddeder ve şöyle der: Uqbah, Muaviye halifeliği sırasında öldü, el-Vaqidi ve diğerleri de bunu bildirmiştir. Halife ibn Khayyat'ın, Emir ibn Uqbah ibn Amir'in Ali ile birlikte Nahrawan'da öldürüldüğü ifadesine gelince, o başka bir adamdır. Halife, Uqbah ibn Amir'in 58 Hicri yılında öldüğünü söyledi {cite:ibn-hajar-isaba p.1042}.
+
+## İslami İçerik Ansiklopedisi'nde
+Kartta onun Juhayna'dan olduğu ve bir bilgin, etkileyici bir okuyucu, hukukçu ve önde gelen bir şair olduğu belirtilir. Mısır'ın fethine tanık oldu, Muawiya'nın halifeliğinin sonunda orada öldü ve Mokattam'a defnedildi. {cite:islamenc 108/10258}.

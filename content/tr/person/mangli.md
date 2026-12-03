@@ -2,15 +2,15 @@
 id: person/mangli
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/mangli.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/mangli.md}
 ---
 
-## Özet
-Hamadan, İsfahan, Ray ve aradaki toprakların hükümdarı Mankali. Efendisi onu öldürdükten sonra, kör olsa da yönetti. {cite:kamil-ibn-al-athir p.364-365}
+## Genel Bakış
+Mangli, Seyid Hamadan, İsfahan, Rayı ve dağ toprakları aralarında yer alır. Öğretmeni Aytagmish'i öldürdükten sonra iktidarı ele geçirmiştir. {cite:kamil-ibn-al-athir p.364-365}
 
 ## Karşılaşma
-İbn el-Athir, Halefi Divanı'nın düşmanca olduğunu belirtir. Halife el-Nasir, Özbek bin el-Behlvan ve Celaleddin el-İsmaili'den oluşan bir koalisyon ve Erbil hükümdarı Muzaffer al-Din Kukbari komutasındaki bir ordu hazırladı. {cite:kamil-ibn-al-athir p.364-365}
+İbn el-Athir, halifelik sarayının kendisine düşmanca davrandığını söyler. Halife el-Nasir, Özbekler ibn al-Bahlwan ve Celaleddin el-İsmaili ile Erbil lordu Muzaffar al-Din Kokbari komutasındaki bir ordu ile ona karşı ittifak hazırladı. {cite:kamil-ibn-al-athir p.364-365}
 
 ## Onun Sonu
-Mankali, 612 Hicri yılında Cumada'd-Avval'da kaçak bir saldırıda yenildi ve öldürüldü; bu, yaklaşık Eylül 1215 AD'ye denk geliyor ve bu tarih türemiştir. Onun Memlükleri ülkesini yönetti. {cite:kamil-ibn-al-athir p.364-365}
+Mangli, 612 Hicri yılında, yaklaşık Eylül 1215 M.S.'de Juma'at al-Ula'da kaçarken yenildi ve öldürüldü; bu tarih bu tarihten türetildi. Memlükler daha sonra topraklarını Aghlamish'in yönetimi altında ele geçirdiler. {cite:kamil-ibn-al-athir p.364-365}

@@ -2,8 +2,8 @@
 id: person/zubayr-ibn-al-awwam
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-23, source: content/ar/person/zubayr-ibn-al-awwam.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/zubayr-ibn-al-awwam.md}
 ---
 
 ## Ringkasan
@@ -63,6 +63,9 @@ Menurut al-Bukhari yang dilaporkan oleh al-Sallabi, al-Zubayr meninggalkan dua t
 
 ## Pembunuhannya
 Al-Sallabi percaya bahwa Al-Zubayr meninggalkan unta dan tidak bertarung setelah Ali menyebutnya menurut kata-kata Nabi, bahwa pejuangnya Amr ibn Jarmuz membunuhnya di Wadi al-Sibaa, dan bahwa Atikah bint Zaid memujinya dengan sebuah puisi. {cite:sallabi-ali-vol2 p. 86} {cite:sallabi-ali-vol2 p. 87}
+
+## Dalam Ensiklopedia Konten Islam
+Kartu tersebut mengidentifikasinya sebagai Abu Abdullah al-Qurashi al-Asadi, sahabat Rasul Allah dan sepupunya, salah satu dari sepuluh orang yang dikenal di Surga dan salah satu dari enam anggota Dewan Shura. Diceritakan bahwa pamannya biasa menggantungnya di tikar dan merokok di atasnya agar ia meninggalkan Islam, dengan alasan ia tidak akan pernah menyatakan dirinya sebagai kafir. Kematiannya diperkirakan pada tahun 36. {cite:islamenc 108/10172}.
 
 ## Untuk kuncup
 Al-Zubayr ibn Al-Awwam termasuk di antara para mualaf awal ke Islam, dan ibunya adalah Safiyyah, bibi dari pihak ibu Nabi. Ia adalah seorang ksatria di Badr—hanya ada dua ksatria bersama Muslim—dan di antara sepuluh orang yang menerima kabar baik menurut Sunni. Ia meninggal pada tahun 36 H setelah meninggalkan Pertempuran Unta.

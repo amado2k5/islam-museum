@@ -2,14 +2,14 @@
 id: person/urban-cannon-founder
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/urban-cannon-founder.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/urban-cannon-founder.md}
 ---
-## Özet
-Topçu üretiminde yetenekli bir Macar mühendis olan Urban, [[person/mehmed-ii|Mehmed Fatih tarafından]] Konstantinopolis'in fethine hazırlanmak üzere çağrıldı.
+## Genel Bakış
+Topların kuruculuğunda usta bir Macar mühendisi olan Urban, II. Mehmed tarafından Konstantinopolis'in işgaline hazırlık yapması için onu getirdi.
 
-## Kraliyet Topu
-Sultan onu sıcak bir şekilde karşıladı ve ona mali ve insan kaynakları sağladı; ünlü Sultan'ın topunun üstünde yüzlerce ton ağırlığı olduğu ve yüzlerce öküz gerektirdiği söylenen devasa toplar tasarladı. Fatih, bunların üretimini ve testini bizzat denetledi {cite:dawlat-uthmaniyya-salabi p. 92}.
+## Sultan'ın Topu
+Sultan onu cömertçe karşıladı ve tüm kaynakları sağladı; Urban, özellikle Sultan'ın ünlü toplarını tasarladı—kitapta ağırlığı yüzlerce ton ve yüzlerce öküz olarak kaydedilir—Mehmed ise onları bizzat denetleyip kurdu {cite:dawlat-uthmaniyya-salabi p. 92}.
 
 ## Onun Sonu
-Al-Sallabi, devasa topun kuşatmanın son döneminde yoğun kullanımı nedeniyle patladığını ve onu kullananların, özellikle Urban'ın kendisi {cite:dawlat-uthmaniyya-salabi p. 104} olduğunu bildirir.
+Pasif kayıtlar, büyük topun kuşatmanın sonlarında aşırı kullanımdan patladığını ve bunun sonucunda Orbán liderliğindeki mürettebatının öldüğünü kaydeder {cite:dawlat-uthmaniyya-salabi p. 104}.

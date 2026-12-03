@@ -2,18 +2,17 @@
 id: person/ziyad-ibn-al-habula
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/person/ziyad-ibn-al-habula.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/ziyad-ibn-al-habula.md}
 ---
+## Genel Bakış
+Ziyad ibn al-Haboula, en ünlü krallardan biri [[group/dajaima|Dajima]], Bani Djam bin Salai [[group/qudaa|El-Kaide]], Romalıların Araplar üzerinde kral olarak atadığı kişiler [[place/al-sham|Suriye]] Ghassaniyyinlerden önce {cite:mubarakpuri-raheeq p.27} {cite:muhadarat-tarikh-al-umam-al-islamiyya 1/34} {cite:tarikh-ard-al-quran 2/80-82}.
 
-## Özet
-, Romalıların Ghassanidlerden önce [[place/al-sham|Levant Araplarının başına kral olarak atadığı]], [[group/qudaa|Quda'a'lı]] Dhaja'am ibn Salih'in oğullarından olan [[group/dajaima|Dhaja'ma'nın]] en ünlü krallarından biridir {cite:mubarakpuri-raheeq p.27} {cite:muhadarat-tarikh-al-umam-al-islamiyya 1/34} {cite:tarikh-ard-al-quran 2/80-82}.
-
-## Onun zamanı
-Yazar, Daj'ama'nın dönemini MS ikinci yüzyılın başından neredeyse sonuna kadar tahmin ediyor ve yönetimlerinin, onları yenilgiye uğratan Gassanilerin gelişiyle sona erdiğini belirtiyor {cite:mubarakpuri-raheeq p.27}.
+## Zaman
+Yazar, el-Dajimah dönemini MS ikinci yüzyılın başlarından neredeyse sonuna kadar tahmin eder ve yönetimi, Gassanilerin gelişiyle sona erdi; Gasanidler onları yendiler {cite:mubarakpuri-raheeq p.27}.
 
 ## Burada bahsedilmeyenler
-Nektar, sadece adının anılmasından ibarettir; tarihçilere göre, haberine hiçbir şey eklenmemiştir.
+Nektar, adını anmaktan öteye geçmez. Raporları tarihçilerin elinde yer almaz.
 
 ## Genç ziyaretçiler için
-Ziyad, Levant'ta yaşamış eski bir Arap kralıydı ve Gassanid krallarından önce Romalılar tarafından tahta geçirilmişti.
+Ziyad, Suriye'de Romalılar tarafından Gassani krallarından önce atanan eski bir Arap kralıydı.

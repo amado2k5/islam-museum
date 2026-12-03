@@ -2,15 +2,15 @@
 id: person/dhu-al-janahayn
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/dhu-al-janahayn.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/dhu-al-janahayn.md}
 ---
 
-## Özet
-Dhu al-Jinnahyn, el-Muğira bin Şu'ba'nın elçiliğinin [[person/al-mughira-ibn-shuba|raporunda bahsettiği Nahavand'daki Pers cemaatinin kralıydı]]. {cite:muruj-al-dhahab p.618}
+## Genel Bakış
+Persleri Nahavand'da toplayan kral Dhu al-Janahayn, misyonun anlatımında al-Mas'udi tarafından anılır [[person/al-mughira-ibn-shuba|El-Muhira bin el-Şube]] Kimden. {cite:muruj-al-dhahab p.618}
 
 ## Büyükelçilik
-El-Mes'udi, nehirlerini Al-Muhira için ona elçi olarak geçtiklerini, onu kralın sevinciyle yatağına ve tacına oturttuklarını ve kralların oğullarının Saffan'da olduğunu anlatır. El-Muhira onları kızdırmak için mızrağıyla bıçakladı, ardından zıplayıp kralın yatağına oturdu. Onu çekip 'Bunu elçilerinize yapmayız.' dediler. {cite:muruj-al-dhahab p.618}
+El-Mes'udi, onları nehirlerini geçip El-Muhira'yı elçi olarak kabul etmelerini sağladığını anlatır. Majal'da tahtında ve tacında, kralların oğullarıyla birlikte Siffin'de oturdu. El-Muhira, onları kızdırmak için mızrağıyla halılarını delmeye devam etti, sonra atlayıp kralın yanına tahtına oturdu. Onu aşağı çektiler ve o dedi ki, "Elçilerinize böyle davranmıyoruz." {cite:muruj-al-dhahab p.618}
 
-## Olay
-Müslümanlar beş ya da altı kişi sızarak içeri sızdı. Al-Mas'udi'ye göre, Dhu al-Jahnayn savaşta Shahba'nın katırından düştü ve karnını yardı. {cite:muruj-al-dhahab p.619}
+## Muharebe
+Al-Mas'udi'ye göre, Müslümanlar onlara aynı anda beş ya da altı kişilik saldırı yapardı. Dhu al-Janahin savaş sırasında gri bir katırdan düştü ve karnını yardı. {cite:muruj-al-dhahab p.619}

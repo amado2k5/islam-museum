@@ -2,14 +2,14 @@
 id: concept/al-sha-r-al-munqalib-wa-al-za-id
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/concept/al-sha-r-al-munqalib-wa-al-za-id.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/concept/al-sha-r-al-munqalib-wa-al-za-id.md}
 ---
 
-## Wajah yang merawat rambut tumbuh ke dalam
+## Lima metode untuk kedipan terbalik
 
-Secara umum, merawat rambut terbalik adalah salah satu dari lima aspek: menempelkan, menyetrika, menggabungkan jarum, memendekkan kelopak mata dengan memotong dan mencabut inhibitor. (Pembuatan setiap wajah dan apa yang digunakan untuk itu tidak ditransfer) {cite:canon-ibn-sina-print-v2 p.200}
+Singkatnya, pengobatan untuk kedipan terbalik adalah salah satu dari lima metode: adhesi, menyetrika, memasang benang jarum, memotong penutup, memendekkan, dan mencegah pencabutan (keahlian setiap metode tidak diulang dan apa yang digunakan). {cite:canon-ibn-sina-print-v2 p.200}
 
-## rambut berlebih
+## Kulit berlebih
 
-Rambut berlebih disebabkan oleh kelembapan berlebihan, yaitu noda kotor yang menumpuk di kelopak mata. Pengobatannya adalah dengan memurnikan tubuh, kepala, dan mata seperti yang diketahui, lalu menggunakan kohl tajam untuk memurnikan kelopak mata, terutama jika ada robekan atau gejala humor. Jika tidak sembuh, rawat dengan mencabut dan melapisi tanamannya untuk mencegah pertumbuhan (dan nama kohl, kantong empedu, darah, dan senyawa tidak dipindahkan, dan beberapa di antaranya dikatakan Al-Qur'an tidak mengonfirmasinya) {cite:canon-ibn-sina-print-v2 p.201}
+Bulu mata yang berlebihan disebabkan oleh penumpukan banyak kelembapan buruk di kelopak mata. Pengobatannya adalah membersihkan tubuh, kepala, dan mata seperti yang diketahui, lalu menggunakan kolera akut untuk membersihkan kelopak mata, terutama pada kasus robekan atau gejala humoral; jika ini tidak berhasil, pengobatan dilakukan dengan mencabut bulu mata dengan mengaplikasikannya pada akar untuk mencegah pertumbuhan kembali (nama kolon, senyawa, dan senwanya tidak diulang, salah satunya menurut buku itu sendiri tidak dikonfirmasi oleh eksperimen tersebut). {cite:canon-ibn-sina-print-v2 p.201}

@@ -2,17 +2,17 @@
 id: event/aqra-juzjan
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/event/aqra-juzjan.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/event/aqra-juzjan.md}
 ---
-## Ringkasan
-Beberapa musuh berhasil mengejar al-Jawzjan, sehingga Al-Ahnaf [[person/al-aqra-ibn-habis|al-Aqra' ibn Habis al-Tamimi mengirim]] mereka dengan kavaleri. {cite:futuh-buldan-maarif-1407} Yang diarahkan ke sini adalah [[person/al-ahnaf-ibn-qays|al-Ahnaf ibn Qays]].
+## Ikhtisar
+Beberapa musuh melarikan diri ke Jowzjan, dan Hanafi [[person/al-aqra-ibn-habis|Al-'Aqra' ibn Habs al-Tamimi]] Melawan mereka dengan kavaleri. {cite:futuh-buldan-maarif-1407} Pengirimnya adalah [[person/al-ahnaf-ibn-qays|Al-Ahnaf ibn Qays]].
 
-## Kehendak Al-Aqra
-Al-Aqra berbicara kepada Banu Tamim, mendesak mereka untuk saling mencintai dan dipermalukan, mulai berjuang melawan perut dan bagian pribadi mereka demi mereformasi agama mereka, dan tidak menjadi ekstremis demi menerima rampasan dan jihad. {cite:futuh-buldan-maarif-1407}
+## Selamat tinggal Aqra
+Aqra berbicara kepada Banu Tamim, mendesak mereka untuk saling mencintai dan bersikap murah hati satu sama lain. Ia menyuruh mereka mulai bertarung di perut dan bagian pribadi mereka sendiri untuk mereformasi agama mereka dan tidak dirusak, agar rampasan dan perjuangan mereka demi diri mereka tetap terjaga. {cite:futuh-buldan-maarif-1407}
 
 ## Pertempuran
-Al-Aqra' bertemu musuh di [[place/juzjan|Al-Jawzjan]], yang menyebabkan pertengkaran di antara umat Muslim, lalu mereka dikalahkan, mengalahkan musuh, dan menaklukkan kota itu secara paksa. {cite:futuh-buldan-maarif-1407} Al-Baladhuri mengutip bait-bait Ibn Al-Ghurayza Al-Nahshali dalam elegi untuk pemuda yang gugur di Al-Jawzjan.
+itu bertemu musuh di [[place/juzjan|Jowzjan]]. Muslim pertama kali dipukul mundur, kemudian diserang lagi, mengalahkan musuh, dan merebut kota dengan paksa. {cite:futuh-buldan-maarif-1407} Al-Baldhuri mengutip ayat-ayat dari Ibn al-Gharida al-Nashali, meratapi para pemuda yang gugur di Jowzjan.
 
 ## Catatan
-Berita ini adalah salah satu penaklukan negara saja, dan tidak ada sejarah dalam data. Butuh sumber tambahan.
+Laporan ini hanya diterbitkan oleh "Penaklukan Negara", dan data tidak memuat tanggal. Sumber tambahan diperlukan.

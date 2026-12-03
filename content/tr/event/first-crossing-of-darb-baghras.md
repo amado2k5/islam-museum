@@ -2,17 +2,17 @@
 id: event/first-crossing-of-darb-baghras
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/first-crossing-of-darb-baghras.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/event/first-crossing-of-darb-baghras.md}
 ---
-## Özet
-Anlatıcılar, Ghras'ta ilk kimin karşılaştığı konusunda farklı görüşler bildirmektedir. Al-Baladhuri üç görüş bildirir. {cite:futuh-buldan-maarif-1407}
+## Genel Bakış
+Anlatıcılar, Baghra Geçidi'ni ilk kimin geçtiği konusunda farklı görüş bildirir. Baldhuri üç görüş sunar. {cite:futuh-buldan-maarif-1407}
 
-## Sözler
-Bazıları şöyle dedi: [[person/maysara-ibn-masruq|Maysarah ibn Masruq al-Absi]], Ebu [[person/abu-ubayda-ibn-al-jarrah|Ubeyde ibn al-Jarrah]], Gasan, Nukh ve Iyad'dan gelen Araplarla bir grup Romalıyı buluştu ve onları esir aldı. Sonra [[person/malik-al-ashtar|Malik el-Eştar el-Nakhai]] takviye olarak ona katıldı. {cite:futuh-buldan-maarif-1407}
+## Görüşler
+Bazıları şöyle dedi: [[person/maysara-ibn-masruq|Maysara bin Masraq el-Abbasi]] Gönderen [[person/abu-ubayda-ibn-al-jarrah|Ebu Ubeyde bin el-Cerrah]]. Araplar da dahil olmak üzere Gasan, Tanukh ve Iyad'dan gelen Roma ordularıyla karşılaştı ve onları yendi. Sonra [[person/malik-al-ashtar|Melokreous küllük sahibi]] Takviye olarak ona katıldım. {cite:futuh-buldan-maarif-1407}
 
-Bazıları şöyle dedi: Onu ilk durduran [[person/umayr-ibn-sad|, Cibla ibn el-Ayham meselesini ele aldığında]] Umair bin Sa'd al-Ansari oldu. {cite:futuh-buldan-maarif-1407}
+Ve diğerleri şöyle dedi: İlk geçen [[person/umayr-ibn-sad|Umair bin Saad Al-Ansari]], Cebela bin el-Ayham'ın davasını başlattığında. {cite:futuh-buldan-maarif-1407}
 
-Ebu el-Hattab el-Ezdi şöyle dedi: Ebu Ubeyde'nin yaz boyunca yağmaladığını, Musaysah ve Tarsus'tan geçip Zandah'a ulaştığını duydu. Diğerleri ise şöyle dedi: Maysarah'a döndü ve Zandah'a ulaştı. {cite:futuh-buldan-maarif-1407}
+Ebu el-Hattab el-Azdi şöyle dedi: Ebu Ubeyda'nın yazın Masisa ve Tarsus'tan geçerek bir baskın düzenlediği ve Zonda'ya ulaştığı ona ulaştı. Bir diğeri şöyle dedi: Sol elini gönderdi ve Zonda'ya ulaştı. {cite:futuh-buldan-maarif-1407}
 
-Bu olay, [[event/conquest-of-syria|Levant'ın Fethi'nin bir]] parçasıdır.
+Etkinlik, [[event/conquest-of-syria|Suriye İşgali]].

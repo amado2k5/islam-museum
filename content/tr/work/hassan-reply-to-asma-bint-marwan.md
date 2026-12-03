@@ -2,12 +2,11 @@
 id: work/hassan-reply-to-asma-bint-marwan
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/work/hassan-reply-to-asma-bint-marwan.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/work/hassan-reply-to-asma-bint-marwan.md}
 ---
+## نظرة عامة
+أربعة آيات يقولها ابن إسحاق [[person/hassan-ibn-thabit|حسن بن ثابت]] يستخدم للإجابة [[work/asma-bint-marwan-verses-against-the-ansar|أبيات أسماء بنت مروان]]. {cite:ibn-hisham-saqqa 4/286} يعادون سخرية منها إليها: بني ويل، بني الوقف والخاتمة يوضعون تحت بني الخزرج. ثم يصفون ما حدث لها: كلما طلبت الحماقة، كان يلف عليها وزوجها والموت القادم، ويضربها شاب نبيل من نسب كريم وكريم يضربها، فتلطخت بالدم المتجلط بعد هدوء الليل، دون خطيئة. {cite:ibn-hisham-saqqa 4/286} يشرح المحررون "تدريج" بأنها ملطخة بالدم، و"الحدود "ساعة من الليل". {cite:ibn-hisham-saqqa 4/286}
 
-## Özet
-İbn İshak'ın dört ayetinde Hasan [[person/hassan-ibn-thabit|ibn Tabit'in]] 'Asma bint Mervan [[work/asma-bint-marwan-verses-against-the-ansar|'ın şiirine yanıt verdiğini]] söyler. {cite:ibn-hisham-saqqa 4/286} Yazılışını değiştirir: Banu Vakil, Banu Vakif ve Hatmah, Banu Hazraj olmadan; sonra başına gelenleri anlatır: Ne zaman aptallığını çağırsa, vay halına, desteği ve ölümü yaklaşırken, asil giriş-çıkışları olan soylu bir genci salladı, bu da sakinleştikten sonra kan akıntısından akmasına neden oldu ve o günahkar değildi. {cite:ibn-hisham-saqqa 4/286} Alimler 'bulama'yı kanla lekelenme, 'gizlenmiş'i ise 'gecenin bir saati' olarak yorumlar. {cite:ibn-hisham-saqqa 4/286}
-
-## Roman İşaretleri
-- Dizeler katliamı geçmiş zamanda anlatır; İbn İshaq için hem şiirlerine bir cevap hem de ölümünün kroniğidir; ancak bağlamı, katliamdan önceki cevabı raporun [[event/killing-of-asma-bint-marwan|girişinde bir uyarı olarak gösterir]]. {cite:ibn-hisham-saqqa 4/286}
+## ملاحظات حول الإرسال
+- تصف الآيات القتل بصيغة الماضي. في رواية ابن إسحاق، هي رد على شعرها وسجل موتها، رغم أن الرواية تضع الرد قبل القتل. يذكر هذا في [[event/killing-of-asma-bint-marwan|الإدخال في الحساب]]. {cite:ibn-hisham-saqqa 4/286}

@@ -2,8 +2,8 @@
 id: person/ibn-khaldun
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-23, source: content/ar/person/ibn-khaldun.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/ibn-khaldun.md}
 ---
 ## Ringkasan
 Wali al-Din Abu Zayd Abd al-Rahman ibn Muhammad ibn Khaldun al-Hadrami, penulis «[[work/al-muqaddima|Pendahuluan]]" dan buku 'Al-Ibar', lahir di Tunis pada tahun 732 H (1332 M) dan meninggal pada 808 H (1406 M) {cite:muqaddima-ibn-khaldun p. 3} {cite:mawsuat-a3lam-ulama-adaba vol. 8 p. 407} {cite:daw-lami-jil-1992 4/145}. Surat-surat kepada Sultan [[person/abu-inan-faris|Abu Anan]] di Fez, kemudian ia ditangkap pada tahun 758 AH hingga Sultan wafat, dan setelahnya, ia diangkat sebagai sekretaris rahasia untuk saudaranya Abu Salim {cite:tarikh-ibn-khaldun-ibar p.2058-2060} {cite:daw-lami-jil-1992 4/145}. Ia menyelesaikan 'Muqaddimah' dalam lima bulan, yang terakhir pada pertengahan tahun 779 H, lalu merevisi dan melampirkan tanggal Arab dan Berber {cite:muqaddima-ibn-khaldun p.652}. Ia membuka buku dengan menyatakan bahwa seni sejarah sangat penting bagi doktrin dan penuh manfaat, serta menjadikan subjek pengetahuannya 'urbanisme,' yang berarti pertemuan manusia yang diperlukan {cite:muqaddima-ibn-khaldun p.22} {cite:muqaddima-ibn-khaldun p. 48}.
@@ -92,3 +92,6 @@ Blog OpenITI dari penulis ini menyimpan di bawah ID 0808IbnKhaldun 2 karya, term
 
 ## Dalam file referensi Biblissima
 Berkas referensi Prancis Biblissima mencatat bendera ini dengan pengenal Q16838 dengan nama «ʿAbd al-Raḥmân ibn Muḥammad Ibn H̱aldūn (1332-1406)), dan formatnya mencakup tahun kelahiran dan kematian sebagaimana tercantum dalam berkas. {cite:biblissima Q16838}
+
+## Dalam Ensiklopedia Konten Islam
+Kartu tersebut menyebutkan bahwa ia adalah Abu Zayd Abd al-Rahman ibn Muhammad ibn Khaldun al-Hadrami al-Ishbili dan lahir pada tahun 732, keturunan dari sahabat Wa'il ibn Hajar, seorang filsuf, sejarawan, dan sosiolog yang lahir pada tahun 732, berasal dari Sevilla, dan lahir serta berasal dari Tunisia {cite:islamenc 108/10306}.

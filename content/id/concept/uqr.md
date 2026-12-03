@@ -2,17 +2,20 @@
 id: concept/uqr
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/concept/uqr.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/concept/uqr.md}
 ---
 ## Ringkasan
-Dalam linguistik, 'aqr' berarti mas kawin, dan dikatakan bahwa mas kawin wanita adalah jika dia melakukan hubungan seksual dengan curiga. Dalam terminologi, untuk wanita merdeka, itu setara dengan mas kawin, dan untuk wanita budak, nilainya sepersepuluh jika dia perawan, dan setengah jika dia pakaian {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11769} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11770}.
+Dalam kamus, 'al-'aq' adalah mas kawin, terutama mas kawin yang diberikan kepada wanita yang dipaksa atau diambil sebagai budak, serta mas kawin wanita yang mendapatkannya secara keliru {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11769}.
 
-## Perbedaan antara itu dan upah
-Hadiah ini bersifat umum, sehingga digunakan dalam kontrak manfaat dan lainnya, sedangkan 'iqr' hanya digunakan untuk manfaat minor {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11770}.
+## Jumlah
+Adapun wanita merdeka, itu adalah mas kawin biasa; untuk budak, itu sepersepuluh dari nilainya jika dia masih perawan dan setengahnya jika dia bukan perawan {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11769} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11770}.
 
-## Kewajiban mas kawin
-Mas kawin wajib dalam pernikahan yang sah melalui kontrak dan penyempurnaan, dan dalam pernikahan yang tidak sah, wajib berdasarkan penyempurnaan, dan demikian pula dalam penyempurnaan dengan keraguan. Ada perbedaan pendapat apakah kewajiban yang disebutkan atau mas kawin yang setara {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11770}.
+## AJR و uqr
+AJR lebih luas dan mencakup biaya manfaat secara umum, sedangkan UQR hanya digunakan untuk kepentingan tubuh perempuan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11770}.
+
+## Kapan waktu tunggu
+Mas kawin harus dibayar dalam pernikahan yang sah sesuai kontrak dan penyelesaian, dan dalam pernikahan batal setelah selesai; mahar juga harus dibayar untuk hubungan seksual yang salah. Para ahli hukum berbeda pendapat apakah mas kawin tetap atau mas kawin tradisional yang harus dibayar {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11770}.
 
 ## Lokasi Pencarian
-Keputusan mahar dipertimbangkan dalam 'mas kawin,' dan keraguan dalam 'keraguan' {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11770}.
+Aturan mahar diatur dengan 'Muhrr', dan kesalahan diatur dengan 'shubha' {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11770}.

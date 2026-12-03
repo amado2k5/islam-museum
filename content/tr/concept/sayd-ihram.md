@@ -2,12 +2,12 @@
 id: concept/sayd-ihram
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-12-03, source: content/ar/concept/sayd-ihram.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/sayd-ihram.md}
 ---
 
 ## Özet
-Kartta avcılık, sahip olunmayan ve tanınmış bir aletle kesilemeyen vahşi bir hayvanın avlanma niyetiyle yakalanması olarak tanımlanır. Hac veya Umre için ihram halinde olan birinin, eti karada yenmesi helal olan vahşi bir hayvanı avlamasının yasak olduğu; bunu yapanın benzer bir cezaya çarptırılacağı belirtilir. Aynı hüküm, kutsal mekânlar içinde ikamet eden herkes için de geçerlidir. Dilbilimsel olarak, elde edilmesi zor bir şeyi ele geçirmek ve yakalamak olarak tanımlanır ve bu terim avlanan hayvanın kendisi için de kullanılır {cite:islamenc 105/1674}.
+Etiket, avcılığı, doğa tarafından sahip olunmayan ve geçerli bir avlanma aracı olmayan yabani bir hayvanın yakalanması olarak tanımlar. Hac veya Umre sırasında ihramda olan bir kişinin karada vahşi etçil hayvan avlamasının yasak olduğu belirtilir; eğer avlarsa, aynı şeyi yapmak zorundadır ve bu hüküm Haram'daki her sakin için aynıdır. Dilde imkansız bir şeye tutunup kazanmak olduğu belirtilir ve aynı şey avlanan hayvan için de geçerlidir. {cite:islamenc 105/1674}.
 
 ## İslami İçerik Ansiklopedisi'nde
-Kartta avcılık, sahip olunmayan ve tanınmış bir aletle kesilemeyen vahşi bir hayvanın avlanma niyetiyle yakalanması olarak tanımlanır. Hac veya Umre için ihram halinde olan birinin, eti karada yenmesi helal olan vahşi bir hayvanı avlamasının yasak olduğu; bunu yapanın benzer bir cezaya çarptırılacağı belirtilir. Aynı hüküm, kutsal mekânlar içinde ikamet eden herkes için de geçerlidir. Dilbilimsel olarak, elde edilmesi zor bir şeyi ele geçirmek ve yakalamak olarak tanımlanır ve bu terim avlanan hayvanın kendisi için de kullanılır {cite:islamenc 105/1674}.
+Etiket, avcılığı, doğa tarafından sahip olunmayan ve geçerli bir avlanma aracı olmayan yabani bir hayvanın yakalanması olarak tanımlar. Hac veya Umre sırasında ihramda olan bir kişinin karada vahşi etçil hayvan avlamasının yasak olduğu belirtilir; eğer avlarsa, aynı şeyi yapmak zorundadır ve bu hüküm Haram'daki her sakin için aynıdır. Dilde imkansız bir şeye tutunup kazanmak olduğu belirtilir ve aynı şey avlanan hayvan için de geçerlidir. {cite:islamenc 105/1674}.

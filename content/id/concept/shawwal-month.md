@@ -2,8 +2,8 @@
 id: concept/shawwal-month
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/concept/shawwal-month.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/concept/shawwal-month.md}
 ---
 ## Definisi
 Shawwal adalah salah satu bulan dalam tahun lunar, setelah Ramadan. Ini adalah bulan Idul Fitri, dan bulan pertama Haji yang disebutkan dalam kata-kata Allah dalam Surah Al-Baqarah (197): Haji adalah bulan ilmu. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.10259}
@@ -16,3 +16,6 @@ Bulan sabit Shawwal dikonfirmasi dengan menyelesaikan jumlah hari Ramadan selama
 
 ## Jika seseorang sendirian dengan visinya
 Jika seseorang hanya melihat bulan sabit Shawwal, berbuka puasa tidak diperbolehkan baginya kecuali dengan alasan yang mengizinkan, seperti perjalanan, sakit, atau menstruasi, menurut hadits Abu Huraira: Puasa adalah hari kamu berpuasa, dan berbuka puasa adalah hari kamu berbuka puasa, dan Idul Fitri adalah hari kamu mempersembahkan korban. Dan menurut hadis Aisha: berbuka puasa adalah hari ketika orang berbuka puasa. Hanafi berkata: Jika dia memutus puasa, dia harus menebus hari tanpa penebusan, dan dia tidak boleh keluar ke tempat shalat atau memerintahkan orang untuk pergi. Para Malik dan Hanbal berkata: Jika dia berada di tempat yang tidak ada kota atau komunitas di sekitarnya, dia harus berbuka puasa berdasarkan kepastian pelihatannya dan berbuka puasa. Syafi berkata: Jika seseorang melihat bulan sabit sendirian, dia harus memecahkan puasa dan menyarankan agar dirahasiakan, menurut hadits: 'Dan memutus puasa karena terlihatnya.' {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.10260}
+
+## Dalam Ensiklopedia Konten Islam
+Kartu Shawwala mendefinisikannya sebagai bulan kesepuluh antara Ramadan dan Dhu al-Qi'dah, menyatakan bahwa masuknya bulan sabit dikonfirmasi dengan melihat bulan sabit atau dengan menyelesaikan tiga puluh hari Ramadan, hari pertamanya adalah Idul Fitri, di mana salat Idul Fitri dilakukan dalam jamaah, dan waktu untuk memberikan Zakat al-Fitr berakhir di sana. Ini adalah bulan pertama Haji {cite:islamenc 105/1671}.

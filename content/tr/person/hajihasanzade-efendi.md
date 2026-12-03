@@ -2,14 +2,14 @@
 id: person/hajihasanzade-efendi
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/hajihasanzade-efendi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/hajihasanzade-efendi.md}
 ---
 ## Genel Bakış
-Muhammed bin Mustafa ibn al-Hac Hasan, Hacı Hasan Zadeh olarak bilinir, tefsir konusunda bilgili bir Hanefi hukukçusuydu ve Türk Araplaşmış alimlerden biriydi. El-Zerkali, 911 Hicri yılında, yani 1505 yılında öldüğünü belirtir, ancak doğumundan {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 99} bahsetmez.
+Muhammed bin Mustafa ibn al-Hac Hassan, Hacı Hasan Zad olarak bilinir, Kuran tefsirinde eğitim almış bir Hanefi fiqihti, el-Zerkali ise Arapça'yı benimseyen Türklerden biri olarak kabul edilir. 911 Hicri, 1505 yılında doğum yılı olmadan öldüğü belirtilir {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 99}.
 
-## Biyografisi
-Burosa ve İstanbul'da {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 99} çeşitli okullarda eğitim gördü. Sultan Muhammed Han ve oğlu Bayezid {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 99} döneminde baş yargıçtı.
+## Kariyer
+Bursa ve İstanbul'daki çeşitli dini okullarda eğitim aldı {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 99}. Sultan Muhammed Han ve oğlu Bayezid döneminde yargı görevlerinde bulundu. {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 99}.
 
 ## Eserleri
-El-Zerkali, kitapları arasında 'El-Beydevi'nin An'Suresinin Yorumu Üzerine Kenar Dairesi', 'El-Devani ile Sadr El-Şirazi Arasındaki Yargılama' ve morfoloji üzerine 'Mizan el-Tasref' {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 99} adlı eserleri belirtmiştir.
+El-Zerkili bunu, El-Devavi'nin Enam Suresi üzerine Tafsir'ine bir tefsir olarak nitelendirir; bu, El-Devani ile Sadr El-Şirazi (mahkeme) ve Mizan el-Tasrif arasında morfolojik biçimlerde bir tahkim çalışmasıdır {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 99}.

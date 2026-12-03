@@ -2,14 +2,14 @@
 id: concept/wujub-fiqh
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/concept/wujub-fiqh.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/concept/wujub-fiqh.md}
 ---
 ## Ringkasan
-Kewajiban dalam bahasa berarti pendirian dan kewajiban. Menurut para ahli hukum, tanggung jawab lebih diutamakan oleh kewajiban, sementara menurut para ahli usul, kewajiban terkait dengan tindakan pihak yang bertanggung jawab. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16623}
+Kewajiban dalam arti leksikal adalah sebuah penegasan dan kewajiban; bagi ahli hukum, ini adalah pemenuhan kewajiban oleh pemegang melalui kewajiban tersebut, sedangkan bagi para sarjana Usuli, ini adalah hubungan perintah dengan tindakan orang yang bertanggung jawab. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16623}
 
-## Kewajiban dan kewajiban
-Tuntutan adalah permintaan untuk tindakan dengan larangan untuk mengabaikan, dan kewajiban adalah tindakan orang yang berkewajiban itu sendiri. Putusan disebut afirmatif jika dikaitkan dengan hakim, dan wajib jika dikaitkan dengan orang yang bertanggung jawab. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16623} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16624}
+## Kepemimpinan dan Tugas
+Perintah (jab) adalah permintaan untuk tindakan yang mencegah pengabaian; kewajiban adalah tindakan orang itu sendiri. Keputusan disebut hijab ketika diberikan kepada legislator, dan kewajiban adalah ketika orang tersebut menjadi kecanduan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16623} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16624}
 
-## Kewajiban dan kewajiban untuk melaksanakan
-Al-Zarkashi berkata: Di antara umat Syafi tidak ada perbedaan antara kewajiban dan kewajiban membayar, tetapi mayoritas Hanafi membedakan: kewajiban adalah menanggung hutang, dan kewajiban membayar adalah meminta pembebasannya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16624}
+## Kewajiban dan kewajiban adda
+Al-Shafi al-Zarkashi tidak berbeda antara kewajiban dan kewajiban kerugian; sebagian besar Hanafi membedakan keduanya: kewajiban adalah utang yang dikenakan pada seseorang, dan kewajiban adalah tuntutan pembayaran utang tersebut. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16624}

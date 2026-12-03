@@ -2,8 +2,8 @@
 id: person/ishaq-ibn-rahwayh
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/person/ishaq-ibn-rahwayh.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/ishaq-ibn-rahwayh.md}
 ---
 
 ## Ikhtisar
@@ -17,3 +17,6 @@ Ahmad Amin menganggapnya sebagai salah satu ulama hadis terkemuka yang melakukan
 
 ## Tanggal
 Menurut Shirazi, ada dua tempat lahir: 161 H atau 166 H. Ia meninggal di Nishapur pada tahun 238 H. {cite:tabaqat-fuqaha-abbas-1981}
+
+## Dalam Ensiklopedia Konten Islam
+Kartu tersebut menyebutkan bahwa ia adalah Ishaq ibn Ibrahim al-Hanzali, putra Rahwayh al-Marwazi, seorang ahli hukum terpercaya dan istri Ahmad ibn Hanbal, lahir pada tahun 161 H. Dilaporkan dari Ahmad bahwa ia tak tertandingi di dunia, dan dari al-Darami, ia memerintah rakyat Timur {cite:islamenc 108/10328}.

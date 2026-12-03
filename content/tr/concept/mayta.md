@@ -2,8 +2,8 @@
 id: concept/mayta
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/mayta.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/mayta.md}
 ---
 ## Tanım
 Dilbilimde, burnu hayvandan ölen ölü hayvandır ve terminolojide, kesilen hayvan olmayan ölü hayvandır. Eğer insan eylemi izin verilmezse, bu bir eylem olabilir. İslam hukukunda, canlı bir hayvandan yapılmış organı ifade eder. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15349}
@@ -43,3 +43,6 @@ Leşin hayvanlara verilmesi konusunda görüş ayrılığı vardır: Hanefiler, 
 
 ## Deniz ölüleri ve çekirgeler
 Çoğunluk, ölü denizin saflığını ve yemenin caiz olduğunu savundu; 'Denizin avı ve yiyeceği sizin için şerettir' ayetini ve denizin hadisini aktardı. Çoğunluk, ölü çekirgelerin saflığını ve yiyeceklerinin yasal olduğunu, şu hadise dayanarak: 'İki ölü, iki ölü ve kan bizim için geçerli.' {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15363} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15364}
+
+## İslami İçerik Ansiklopedisi'nde
+Kartta, Şeriat metinlerinin sık sık leş ve domuz eti yemeyi yasakladığını, leşi, meşru zekat olmadan ölen her şey olarak tanımladığını, ister kesilmiş, ister kesilmiş, ister kanla değiştirilmişse, tanımlar. Balık ve çekirge şeriattan muaf tutulur ve yasağı, bir hayvan burnunun ucunda ölürse kanının damarlarında hapsolup çürümüş ve bozulmuş olduğunu söyleyerek gerekçelendirir. {cite:islamenc 114/22500}

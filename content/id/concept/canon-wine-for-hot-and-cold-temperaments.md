@@ -2,14 +2,14 @@
 id: concept/canon-wine-for-hot-and-cold-temperaments
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/concept/canon-wine-for-hot-and-cold-temperaments.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/concept/canon-wine-for-hot-and-cold-temperaments.md}
 ---
 ## Ringkasan
-Ibn Sina melaporkan dalam kategori sirup bahwa tipis putih lebih cocok untuk yang bebas, bahwa manis kental cocok untuk mereka yang menginginkan ghee dan kekuatan dengan hati-hati saat mengaplikasikannya, dan bahwa merah tua cocok untuk mereka yang memiliki temperamen dingin dan tegap {cite:canon-ibn-sina-print-v1 p.237}.
+Ibn Sina mendefinisikan jenis anggur yang cocok untuk segala temperamen: putih lembut untuk rasa pedas, manis tebal untuk yang mencari lemak dan kekuatan, dengan memperhatikan ukurannya, dan merah tua untuk suasana dingin dan dahak {cite:canon-ibn-sina-print-v1 p.237}.
 
 ## Putih tipis
-Untuk minuman, sirup putih tipis lebih cocok untuk yang bebas, tidak menyebabkan retakan, dan bahkan bisa lembap, yang dapat meredakan sakit kepala akibat gastritis {cite:canon-ibn-sina-print-v1 p.237}.
+Untuk anggur, tipe tipe putih tipis lebih cocok untuk mereka yang temperamen panas; tidak menyebabkan sakit kepala dan mungkin melembapkan, yang meredakan sakit kepala akibat gastritis {cite:canon-ibn-sina-print-v1 p.237}.
 
 ## Merah manis dan tua tebal
-Untuk sirup manis dan kental, lebih cocok bagi mereka yang menginginkan ghee dan kekuatan, dan harus berhati-hati saat menembaknya. Minuman merah tradisional lebih cocok untuk mereka yang memiliki temperamen dingin dan damai {cite:canon-ibn-sina-print-v1 p.237}.
+Anggur kental dan manis cocok untuk mereka yang ingin mendapatkan daging dan kekuatan, sambil berhati-hati menahan diri, sedangkan anggur tua cocok untuk orang yang memiliki temperamen dingin dan dahak {cite:canon-ibn-sina-print-v1 p.237}.

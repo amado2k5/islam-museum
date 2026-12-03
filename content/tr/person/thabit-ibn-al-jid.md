@@ -2,15 +2,15 @@
 id: person/thabit-ibn-al-jid
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/thabit-ibn-al-jid.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/thabit-ibn-al-jid.md}
 ---
 
 ## Özet
-Khazraj'dan [[group/khazraj|Banu Salamah'dan Ansar'dan Badri yoldaşıydı]]; Aqabah, Badr, Uhud ve Hendek'in İkinci Yemini gördü ve [[event/siege-of-taif|Nabal Thaqif'teki Taif kuşatması sırasında şehit oldu {cite:ibn-hisham-saqqa 4/129}]].
+Ansar'ın erken yoldaşı, Bani Salama'dan [[group/khazraj|Al, Khazraj]]; Akabe, Bedr, Vahdah ve Hendek'in İkinci Çağı'na tanık oldu ve şehit edildi. [[event/siege-of-taif|Taif Kuşatması]] Ayakta kalanın oklarının altında {cite:ibn-hisham-saqqa 4/129}.
 
 ## Cihadı ve Şehitliği
-Adı Tha'labah'tı ve 'Al-Jadha' lakabını almıştı; azmi ve cesareti bir palmiye ağacının gövdesi gibi olduğu için ona 'Al-Jadha' lakabı verilmiştir; Bedar, Uhud, siper ve tüm savaşlarda Banu Salamah kahramanlarının ön saflarında yer almıştır; ta ki Taif kalesinde savaşırken Hasib tarafından okla vurulana ve 8 Hicri {cite:ibn-hisham-saqqa 4/129} Şevval'de şehit olana kadar.
+Adı Thalabah'tı ve sabrı ve cesareti nedeniyle palmiye ağacının gövdesi gibi gösterdiği için "Al-Jadda" — gövde — lakabıyla tanınıyordu. Bedr, Ahud, Siper ve tüm seferlerde Banu Salama kahramanlarının öncüsüydü; ta ki Taif Kalesi Savaşı'nda oklarla vurulana ve 8 Hicri'de Şevval'de şehit olana kadar {cite:ibn-hisham-saqqa 4/129}.
 
 ## Genç ziyaretçiler için
-Medine halkından bir kahraman, Peygamber ile birlikte İslam'ın tüm erken savaşlarına tanıklık etmiş ve Taif surlarında dinini savunurken şehit edilmiştir.
+Medine'nin kahramanı, Peygamber ile tüm erken İslam savaşlarına tanıklık etmiş ve Taif surlarında dinini savunurken şehit olmuştur.

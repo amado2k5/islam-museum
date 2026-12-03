@@ -2,14 +2,14 @@
 id: event/asad-khurasan-rule
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/event/asad-khurasan-rule.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/event/asad-khurasan-rule.md}
 ---
-## Özet
-Roman, Emevi döneminde [[person/asad-ibn-abdallah-al-qasri|Asad ibn Abdullah'ın Horasan valiliğini konu almaktadır. {cite:futuh-buldan-maarif-1407}]]
+## Genel Bakış
+Rapor, karar süresini kapsamaktadır [[person/asad-ibn-abdallah-al-qasri|Asad bin Abdullah]] Emevi döneminde Horasan üzerinde. {cite:futuh-buldan-maarif-1407}
 
-## Devlet Haberleri
-Esad, Semerkant'a geldi ve Hasan ibn Abi el-Murta'yı vali olarak atadı. Türkler Semerkant'a baskınlar düzenliyorlardı, ancak Hasan kaçıyor ve onları takip etmiyordu. Rivayete göre, vaazında Türkleri lanetledi ve Semerkant halkı buna alaycı bir şekilde karşılık verdi. Esad daha sonra Nimrud dağlarına baskın düzenledi ve bunun üzerine Gurud onunla barıştı ve İslam'ı kabul etti. Ardından Hatl şehrine baskın düzenledi. [[place/balkh|Belh şehrinin inşasını]] ve hükümet binalarının oraya taşınmasını emretti. Hatl'da hiçbir şey başaramadı ve halk zorluk ve kıtlık çekti.
+## Valinin Hesapları
+Esad Semerkand'a geldi ve El-Hasan ibn Ebi Mümartah'ı onların başına atadı. Türkler Semerkand'a saldırıyordu, El-Hasan kaçıyordu ama ona katılmadı. Rivayet, vaazında onları lanetlediği ve Semerkant halkının alaycı bir şekilde karşılık verdiği söyleniyor. El-Esad Nimrud dağlarına saldırdı, onunla barış yaptı ve Müslüman oldu; sonra El-Hat'a saldırdı. Bir şehir inşasını emretti. [[place/balkh|Balkh]] Kayıtları oraya aktardı. Hatta hiçbir şey başaramadı ve insanlar zarar gördü, açlık çekti.
 
-## Nasr ibn Sayyar
-[[person/nasr-ibn-sayyar|, Nasr ibn Sayyar]] hakkında konuşmalar duydu, bu yüzden ona vurdu ve Halid'e gönderdi. Sonra Asad Horasan'dan ayrıldı ve [[person/al-hakam-ibn-awana|El-Hakam ibn Awana]] el-Kalbi'yi sorumlu bıraktı. {cite:futuh-buldan-maarif-1407}
+## Nasr bin Sayyar
+Hakkında söylenen bir haber [[person/nasr-ibn-sayyar|Nasr bin Sayyar]] Asad'a ulaştı, onu vurdu ve Halid'e gönderdi. Sonra Asad Horasan'ı ve yardımcısını terk etti [[person/al-hakam-ibn-awana|Al-Hakam ibn Awana]] Al-Kalbi. {cite:futuh-buldan-maarif-1407}

@@ -2,16 +2,16 @@
 id: concept/wilayat-al-ahd-fiqh
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
 status: draft
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/wilayat-al-ahd-fiqh.md}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/wilayat-al-ahd-fiqh.md}
 ---
 ## Özet
 
-Ahd'ın terimsel vesayeti: İmamın yaşamı boyunca, halifeliği kendisinden sonra Müslümanların imamı olacak bir kişiye bağlamıştır. Bu, İmamatlığı kurmanın yöntemlerinden biridir ve biçimi, İmam'ın yaşamı boyunca atadığı birini halef olarak ataması, "Ben ona emanet ettim" diyerek ifade etmesidir; tıpkı Ebu Bekir'in Ömer'e emanet ettiği gibi. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17897} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17898}
+Teknik anlamda varisin (diğerinin vesayeti) atanması, İmam'ın yaşamı boyunca kendisinden sonra Müslümanların İmamı olarak atanmasıdır. Bu, İmamatın kurulmasının yöntemlerinden biridir. Bu, İmam'ın bir kişiyi isimleyip: "Onu sana emanet ettim" demesiyle yapılır; bu, Ebu Bekir Ömer'in bir mektubunda belirttiği gibidir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17897}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17898}
 
-Geçerliliği için şartlar, İmamın İmamatlık koşullarını yerine getirmesi, halefi yaşamı boyunca kabul etmesi, halefliği kabul etmekte isteksiz olması ve en nitelikli İmamı aramasıdır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17898}
+Şartları: İmam İmamat niteliklerine sahip olmalıdır; belirlenen kişi İmamın yaşamı boyunca kabul etmelidir; kabul isim verildikten sonra gerçekleşmelidir; İmam en uygun kişiyi aramaya çalışmalıdır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17898}
 
-Halifeliğin birden fazla kişi için sıralı olması mümkündür; eğer birinci kişi İmam yaşamı sırasında ölürse, taht ikinciye aittir. İmam ve üçü de ölürse, halef olan kişi onu son iki kişiden başkasına emanet edebilir. Bağlılar, İmam kimseye sadakat etmemişse, ikinciden başka bir sadakat yemini edemezler. Kanun ve sözleşme halkının onayı gerekmez. İmam, bu konuyu karşılıklı danışma meselesi haline getirdi; tıpkı Ömer altı sahabe arasında olduğu gibi, tahtın varisi gibi. Danışma halkı, imamın ölümünden önce vasi ancak onun izniyle atar. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17898} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17899}
+Tahtın devri sırasıyla birden fazla kişiye geçebilir. İlk kişi İmam yaşamı sırasında ölürse, ikincisi halef olur; İmam üç kişi hayattayken vefat eder ve ilk kişi göreve başlarsa, son iki kişiden başka birini atayabilir. İmam kimseyi atamazsa, seçmenler yalnızca ikincisini seçebilir. Tahttan feragat edenlerin onayı gerekmez. İmam, Ömer altı Sahabe arasında yaptığı gibi konuyu bir grup arasında danışmaya sunarsa, etkisi atamaya benzer; danışma grubu, İmamın ölümünden önce izin verilmedikçe halef atamaz. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17898}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17899}
 
-İmam, doğru gördüğü herhangi birine halef atayabilir, ancak halef veya ona atanan kişi kabul edildikten sonra istifa ederse, görevden alınana ve başka biri bulunana kadar görevden alınmamalıdır. Hayatı biliniyorsa, yokluğunda bir halef atanması da geçerlidir. İmam, tahtın kendisiyle sona erdiği için veliaht prensin yerine geçebilir ve veliaht prens bunu başkasına devredemez, ayrıca İmam ile karşılıklı anlaşma olmadan görevden ayrılabilir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17899} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17900}
+İmam halifeliği uygun gördüğü birine bırakabilir ve vekil kabulden sonra görevden alma talebinde bulunursa, ancak görevden alındıktan ve başka bir kişi bulunduktan sonra görevden alınabilir. Yok olan kişinin atanması, hayatı biliniyorsa geçerlidir. İmam, göreve ulaştığı için atanan varisi değiştirebilir, ancak halifeyi başka birine devredemez ve kendisi ancak İmam ile anlaşma sağlanırsa terk edebilir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17899}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17900}

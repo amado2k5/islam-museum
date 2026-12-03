@@ -2,17 +2,17 @@
 id: concept/hilal-fiqh
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/hilal-fiqh.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/hilal-fiqh.md}
 ---
 ## Özet
-Dilde hilal, ayın özel bir halini ifade eder ve terminolojide, aydan ilk gecede görülür. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16552}
+Sözcüksel anlamda, hilal ayın belirli bir halini ifade eder; teknik olarak, ayın parlak kısmının ilk gecede görüldüğü ilk şeydir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16552}
 
-## Hilal Saatleri
-Kanun Koyucu, hilal aylarını insanların zamanları olarak belirlemiş, ertelenebilecek işlemleri düzenlemiş, Hac, oruç ve oruç gibi ibadet zamanlarını ve bekleme süresi, emzirme süresi ve ila'nın süresi gibi dini etkileri belirleymiştir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16552} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16553}
+## Hilal hasar gibidir
+Yasama organı, insanlara hilal zamanları belirlerdi: işlemleri, ritüelleri (Hac, oruç ve bozma) ve bekleme süreleri, emzirme dönemleri ve çekimser kalma gibi yasal etkileri olan konuları ertelemek. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16552} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16553}
 
-## İbadet ve İşlemlerin Zamanlaması
-Sadece Şeriat (kanunci) ibadet zamanını belirler, işlemlerin zamanlaması ise rızaya dayanır ve mutlak ay Hilali'ye atfedilir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16553} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16554}
+## İbadet ve işlemler
+İbadet saatlerini yalnızca yasama organı belirler; işlemlerin zamanı taraflar arasında kararlaştırılır ve koşulsuz ay ay ayı olarak kabul edilir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16553} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16554}
 
-## Hilal büyüklüğü ve küçüklüğü
-Ayın başlangıcını belirlemek için hilalın büyüklüğü veya küçüklüğü dikkate alınmaz; aksine, görülme gecesinin oğludur. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16554}
+## Hilal boyutu
+Hilalın büyüklüğü ayın başlangıcının işareti değildir; önemli olan gözlem gecesidir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16554}

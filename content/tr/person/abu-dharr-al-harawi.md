@@ -2,8 +2,8 @@
 id: person/abu-dharr-al-harawi
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/abu-dharr-al-harawi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/abu-dharr-al-harawi.md}
 ---
 ## Özet
 Ebu Zerr el-Haravi, Abd ibn Ahmed al-Ansari el-Maliki'dir, İbn al-Sammak olarak bilinir. Herat, Sarah, Balh, Merw, Basra, Bağdat, Şam ve Mısır'da hadisler dinlemiş, ardından Mekke yakınlarında yaşamıştır. {cite:nafh-tib-maqqari p.72-73}
@@ -21,5 +21,13 @@ El-Maqri, Maliki okuluna bağlılığının sebebinin, el-Daraqutni'nin Hakim Eb
 435 Hicri'de öldü, bazıları ise 434 H olduğunu söylüyor. {cite:nafh-tib-maqqari p.72-73}
 
 ## Araştırmacılar İçin Notlar
-- Sayfanın kaynağı "Nafh al-Tib"dir; ek bir kaynağa ihtiyacı vardır.
 - Ölüm tarihi aynı kaynakta tartışmalıdır ve burada henüz belirlenmemiştir.
+
+## İbn al-Imad'a göre: 'Şadharat al-Dhahab'
+İbn al-İmad, 434 Hicri yılında ölümünü Ebu Zerr el-Haravi, Abd ibn Ahmed ibn Muhammed ibn Abdullah ibn Abdullah ibn Ghafir al-Ensari olarak anar; ezberci, güvenilir Maliki hukukçusu, Mekke'de yaşar. {cite:shadharat-dhahab vol. 5 p. 164}
+
+Ebu el-Fadl bin Humairwayh ve Ebu Ömer bin Hayawayh ile onların sınıfından rivayet ettiği ve 'Sahih'i el-Ferbari'nin üç arkadaşından anlattığı belirtilir. Kitabın editörü, amaçlanan anlamın Sahih al-Bukhari olduğunu, kendisi için bir 'sözlük' derlediğini ve yetmiş sekiz yıl yaşadığını düşünür. Onu güvenilir, din konusunda bilgili ve fıkıh ile prensiplerde sezgili biri olarak tanımlar. {cite:shadharat-dhahab vol. 5 p. 164}
+
+Eklenir, teoloji bilgisini İbn el-Baqillani'den öğrendiğini ve iki Sahih'ten alıntılar derlediğini ekler. Kendi zamanında Haram'ın şeyhiydi, sonra Sarawat'ta evlendi ve her yıl Hac ayini yaparak geri dönmeye devam etti. Kitabın editörü, dipnotta "Siyar A'lam al-Nubala" ve "Nafh al-Tib"in bunları şöyle andığını belirtir: "Sonra Araplar arasında evlendi ve Sarawat'a yerleşti." {cite:shadharat-dhahab vol. 5 p. 164}
+
+Böylece, İbn al-İmad, el-Maqri'nin güvenilir, titiz, dindar ve Mekke'de yaşayan biri olduğunu belirttiği görüşüne katılır ve ölümünün 434 Hicri yılında olduğunu düşünür; bu da el-Maqri'nin alıntıladığı iki rivayetten biridir.

@@ -2,8 +2,8 @@
 id: person/zarqa-al-yamama
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/person/zarqa-al-yamama.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/zarqa-al-yamama.md}
 ---
 ## Ikhtisar
 Zarqa' al-Yamama adalah Yamama bint Mur, saudara perempuan Rabbah ibn Murr, seorang wanita bermata biru dari Jidi. Al-Mas'udi menggambarkannya sebagai tidak ada yang lebih tajam di dunia: dia melihat seorang ksatria dari tiga malam jauh {cite:muruj-al-dhahab p. 455-456}.

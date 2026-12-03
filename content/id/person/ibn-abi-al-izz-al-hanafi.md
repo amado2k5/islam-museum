@@ -2,18 +2,21 @@
 id: person/ibn-abi-al-izz-al-hanafi
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/ibn-abi-al-izz-al-hanafi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/ibn-abi-al-izz-al-hanafi.md}
 ---
 
-## Ringkasan
-Sadr al-Din Ali ibn Muhammad ibn Abi al-Izz al-Hanafi, hakim utama dan komentator tentang ajaran Tahalawi. Edisi tersebut menggambarkannya sebagai salah satu hakim utama. {cite:sharh-tahawiyya-ibn-abi-al-izz}
+## Ikhtisar
+Sadr al-Din Ali ibn Muhammad ibn Abi al-Izz al-Hanafi, hakim utama dan kafir dari ajaran al-Tahawi. Edisi tersebut menggambarkannya sebagai salah satu hakim besar. {cite:sharh-tahawiyya-ibn-abi-al-izz}
 
-## Penjelasan
-Ia adalah penulis [[work/sharh-aqida-tahawiyya|komentar atas Al-Aqidah Al-Tahawiyyah]]. {cite:sharh-tahawiyya-ibn-abi-al-izz}
+## Komentar
+Dia adalah seorang penulis [[work/sharh-aqida-tahawiyya|Komentar atas doktrin Tahawi]]. {cite:sharh-tahawiyya-ibn-abi-al-izz}
 
-## Doktrin dan Tanggal
-Garis keturunan Hanafinya telah ditetapkan dari halaman judul, dan dalam komentarnya tentang para pengikut Abu Hanifa, ia mengatakan "sahabat kita." Halaman judul edisi Dar al-Hadith dipindahkan ke tahun 731 dan 792 H, yang merupakan sumber yang sama, sehingga mereka memerlukan sumber tambahan. {cite:sharh-tahawiyya-ibn-abi-al-izz}
+## Sekolah dan Tanggal
+Ia berasal dari mazhab Hanafi melalui halaman judul, dan dalam komentarnya, ia menyebut para pengikut Abu Hanifa sebagai "sahabat kami." Halaman judul dalam edisi Dar al-Hadith disebutkan pada tahun 731 dan 792 H. Kedua tanggal ini adalah sumber dari sumber yang sama, sehingga memerlukan sumber tambahan. {cite:sharh-tahawiyya-ibn-abi-al-izz}
 
 ## Karya di blog OpenITI
-Blog OpenITI dari penulis ini menyimpan di bawah ID 0792SadrDinIbnAbiCizzAdhraci 4 karya, termasuk: Al-Ibtiba', Sharh al-Aqidah al-Tahawiyya, Tafsir Ibn Abi al-Izz, dan Al-Tanbih ala Mushkilat al-Hidayah. {cite:openiti-corpus 0792SadrDinIbnAbiCizzAdhraci}
+Koleksi OpenITI berisi 4 karya di bawah ID penulis 0792 Sadr al-Din Ibn Abi Kiz al-Idrisi, termasuk: Itbak; Qaqadah Street of Content; Tafsir; Tanbih. {cite:openiti-corpus 0792SadrDinIbnAbiCizzAdhraci}
+
+## Dalam Ensiklopedia Konten Islam
+Kartu tersebut mengidentifikasi Ibn Abi al-Izz al-Hanafi Ali ibn Ali ibn Muhammad al-Dimashqi sebagai hakim dan ahli hukum Hanafi, lahir pada tahun 731 H. Disebutkan bahwa ia diuji karena keberatannya terhadap puisi karya Ibn Aybak al-Dimashqi. Di antara karyanya adalah 'Al-Tanbih 'ala Mushkilat al-Hidayah' dan 'Al-Nur al-Lami' fima 'am'alibi fi al-Jami', yaitu Masjid Umayyah, dan kematiannya diperkirakan pada tahun 792 {cite:islamenc 108/10372}.

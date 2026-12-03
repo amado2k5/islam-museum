@@ -2,8 +2,8 @@
 id: job/sahib-al-barid
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/job/sahib-al-barid.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/job/sahib-al-barid.md}
 ---
 ## Ringkasan
 Kepala kantor pos adalah kepala departemen pos dan intelijen di negara bagian tersebut. Kata 'surat' awalnya berarti hewan yang dikirim atau kurir, tetapi kemudian menjadi berarti layanan pos itu sendiri dan surat-surat yang dibawanya. Pemilik akan menyampaikan perintah gubernur kepada para gubernur, mengembalikan laporan mereka, dan memberitahu gubernur tentang apa yang ia ketahui tentang para pekerja dan subjek. {cite:tdv-berid p.498-501}
@@ -38,3 +38,6 @@ Daftar referensi dalam entri untuk menyiapkan halaman ini tidak dibaca. Entri te
 
 ## Referensi
 - TDV İslâm Ansiklopedisi, Entri "Mail," Volume 5, Ibrahim Harakat, hlm. 498–501, Istanbul 1992. {cite:tdv-berid p.498-501}
+
+## Secara lebih rinci
+Ibn Khordadbeh dan Qudamah ibn Ja'far mencatat mekanisme ini: stasiun kereta api (dari mana nama ini berasal) setiap dua farsakh (sekitar 12 km) di Irak dan Timur, dan setiap empat farsakh (sekitar 24 km) di Levant dan Mesir, masing-masing dengan keledai dan keledai baru; surat Baghdad–Damaskus (sekitar 850 km) dapat diterima dalam 4–6 hari. Yang paling penting, pemilik pos regional menyerahkan laporannya kepada kepala kantor pos dan berita di Baghdad, bukan kepada gubernur—menulis tentang harga, kelebihan, dan keputusan langsung kepada khalifah. Al-Mansur berkata: "Seorang bangsawan di atas empat pilar: hakim yang tak berubah, kepala polisi yang teguh, pekerja sedekah yang dapat dipercaya, dan tukang pos yang menulis dengan jujur kepada saya."

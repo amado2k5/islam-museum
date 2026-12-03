@@ -2,17 +2,18 @@
 id: group/banu-amr-ibn-awf
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/group/banu-amr-ibn-awf.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/group/banu-amr-ibn-awf.md}
 ---
+
 ## Özet
-İbn İshak'ın bahsettiği, Medine'den Murarah ibn el-Rabi', 'Abbad ibn Hanif ve Khudham ibn Halid (Benu 'Ubeyd ibn Zeyd'in kolundan) dahil olmak üzere bir kabile. {cite:ibn-hisham-saqqa 4/174, 178}
+Medine halkından bir klan olan İbn İshaq Mararah bin Al-Rabi', 'Abbad bin Hana'if ve Khidr bin Khalid (Banu Ubeyd bin Zaid'in kolundan) dahil olmak üzere {cite:ibn-hisham-saqqa 4/174, 178}.
 
 ## Bu partide
-[[group/banu-ubayd-ibn-zayd|, Banu Ubeyd ibn Zeyd]], [[person/abbad-ibn-hunayf|Abbad ibn Hanif]] ve [[person/murara-ibn-al-rabi|Murarah ibn el-Rabi'nin]] kolundan [[person/khidham-ibn-khalid|Hidham ibn Halid'e]] atfediyor. {cite:ibn-hisham-saqqa 4/174, 178}
+İbn İshaq ona atfedilir [[person/khidham-ibn-khalid|Khadrim bin Khalid]], şubeden [[group/banu-ubayd-ibn-zayd|Bani Ubaid bin Zaid]], [[person/abbad-ibn-hunayf|Abbad bin Hanayef]]، و [[person/murara-ibn-al-rabi|Marara bin Al-Rabie]] {cite:ibn-hisham-saqqa 4/174, 178}.
 
 ## Kaynak ve hemşirelik notları
-- Bu sayfalardaki metinde üyelerin tamamından bahsedilmemektedir; liste, bahsedilen isimlerin kısmi bir listesidir.
+- Bu sayfalardaki metinlerde tüm üyelerin isimleri yer almıyor. Liste kısmi olup, bahsedilen isimlerden alınmıştır.
 
-## Ebu Afak ve Salim bin Omair
-Bunların arasında, sonra da Beni Ubaide'den, İbn İshak'ın riyakarlığın yıldızı olduğunu ve Peygamberi kınayan şiirler yazdığını söylediği [[person/abu-afak|Ebu Afak vardı. Bunların arasında, onun katili]], ağlayanlardan biri olan [[person/salim-ibn-umayr|Salim bin Umair de vardı]]; [[event/killing-of-abu-afak|rivayete bakınız]]. {cite:ibn-hisham-saqqa 4/284} {cite:ibn-hisham-saqqa 4/285}
+## Abu Afaq ve Salim bin Umair
+Ve ayrıca onlardan ve Banu Ubaydah'dan, [[person/abu-afak|Abu Afaq]]. İbn İshaq, ikiyüzlülüğünün ortaya çıktığını ve Peygamber'e hakaret eden ayetler yazdığını söyler. Bunlar arasında katili de vardır, [[person/salim-ibn-umayr|Salim bin Umair]], "ağlayanlardan" biri. Bak [[event/killing-of-abu-afak|Hesap]] {cite:ibn-hisham-saqqa 4/284} {cite:ibn-hisham-saqqa 4/285}.

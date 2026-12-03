@@ -2,11 +2,11 @@
 id: concept/action-by-whole-substance
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/concept/action-by-whole-substance.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/concept/action-by-whole-substance.md}
 ---
 ## Ringkasan
-Agen secara esensi adalah agen dalam bentuk spesifiknya di mana ia berada, bukan berdasarkan sikapnya. Bentuk ini muncul setelah suasana hati, bukan panas, dingin, kelembapan, atau kekeringan, tetapi menyerupai warna, bau, dan napas. Ibn Sina menyebut tindakan ini sebagai tindakan yang disebut himpunan zat, yaitu dalam bentuk tipe, bukan berdasarkan empat kualitas atau suasana hati yang muncul darinya {cite:canon-ibn-sina-print-v1 p.132}.
+Apa yang bertindak berdasarkan esensinya bertindak dalam bentuk spesifik yang membuatnya menjadi apa adanya, bukan sebagai deskripsi. Bentuk ini muncul setelah alam, bukan panas, dingin, kelembapan, atau kekeringan, melainkan menyerupai warna, bau, dan roh. Ibn Sunnah menyebut tindakan ini oleh semua zat, yaitu bentuk tipe, bukan berdasarkan empat atribut atau suasana hati yang berasal darinya {cite:canon-ibn-sina-print-v1 p.132}.
 
-## Cocok dan diasingkan
-Contohnya termasuk gaya tarik dalam magnetisme dan sifat setiap hewan serta tumbuhan yang berasal dari temperamen. Efeknya pada tubuh manusia bisa sama tepatnya dengan peony dalam menetralkan epilepsi, atau bisa kontraproduktif, seperti kekuatan destruktif esensi manusia {cite:canon-ibn-sina-print-v1 p.132}.
+## Menguntungkan dan merugikan
+Contohnya termasuk daya tarik magnetik dan sifat setiap jenis hewan dan tumbuhan yang memperoleh sifat tertentu. Pengaruhnya pada tubuh manusia bisa bermanfaat, seperti menghentikan epilepsi peoni, atau berbahaya karena kekuatan akonit yang merusak materi manusia {cite:canon-ibn-sina-print-v1 p.132}.

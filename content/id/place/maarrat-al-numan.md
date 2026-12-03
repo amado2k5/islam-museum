@@ -2,8 +2,21 @@
 id: place/maarrat-al-numan
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/place/maarrat-al-numan.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/place/maarrat-al-numan.md}
 ---
-## Dalam kamus negara Yaqut
-Yaqut mengatakan bahwa al-Nu'man dengan nama 'Ma'arrat al-Nu'man' adalah al-Nu'man ibn Bashir al-Sahabi, dan ia melewati sana, meninggal di sana, dan memiliki seorang putra di sana, sehingga ia menguburkannya dan menetap di sana, sehingga makam itu dinamai menurut namanya. Ia menyebutkan bahwa di sisi temboknya di sisi kota terdapat makam yang dikatakan sebagai makam Yusha' ibn Nun, dan pandangan yang benar adalah makam itu berada di tanah Nablus, dan di al-Ma'arrat terdapat makam Nun. Abdullah ibn Ammar ibn Yasir al-Sahabi. Hal ini dilaporkan oleh al-Baladhuri dalam karyanya 'Penaklukan Kota-kota.' Ia kemudian menganggap alasan ini lemah dan tidak bisa disebut kota seperti itu, dan ia berpikir kota ini dinamai menurut al-Nu'man, yang dijuluki Al-Sati', yang berasal dari garis keturunan Tanukh dalam Quda'a. Ia menggambarkannya sebagai kota kuno besar dan terkenal di wilayah Homs antara Aleppo dan Hama. Air mereka berasal dari sumur, dan mereka memiliki banyak zaitun dan buah ara. Di antara mereka adalah Abu al-'Ala' Ahmad ibn Abdullah ibn Sulayman al-Ma'arri, yang disebutkan dalam dua ayat. Di antara al-Ma'arrit, hakim Abu al-Qasim al-Hasan ibn Abdullah al-Tanukhi al-Ma'arri al-Hanafi, lahir di Rabi' al-Awwal tahun 349 H, melaksanakan Haji pada tahun 419 H, meninggal di lembah Mir dalam Dhu al-Qi'dah tahun itu, dipindahkan ke Madinah, dan dimakamkan di al-Baqi'. Ia menulis karya-karya, wasiat, dan puisi. {cite:mujam-al-buldan-sader-1995 5 p.156}
+
+## Kesimpulan
+Maarrat al-Nu'man adalah kota kuno yang terkenal di Levant antara Aleppo dan Hama. Kota ini dinamai menurut al-Nu'man ibn Bashir, yang meninggal di sana dan dimakamkan di sana. Tanahnya tidak memiliki air mengalir, sehingga penduduknya minum dari hujan. Kota ini kaya akan zaitun, anggur, ara, pistachio, dan kenari. Abu al-Ala al-Ma'arri muncul dari sana.
+
+## Lokasi dan latar
+Maarrat al-Nu'man muncul dalam Mu'jam al-Buldan dengan catatan lengkap yang menyebutkan garis keturunannya kepada al-Nu'man ibn Bashir dan para ulama paling terkenal yang muncul darinya. Di Nuzhat al-Mushtaq, dalam perjalanan dari Aleppo ke Hama, hanya satu hari lagi. Lokasi saat ini berada di utara Suriah, antara Aleppo dan Hama, dan nama lengkapnya adalah Ma'arrat al-Nu'man.
+
+## Dalam teks-teks
+Yaqut mengatakan di pintu masuknya: "Ini adalah kota kuno yang besar dan terkenal." {cite:mujam-al-buldan-sader-1995 5 p.155}, dan menamainya sesuai dengan al-Nu'man ibn Bashir, yang meninggal di sana dan dimakamkan di sana. Disebutkan bahwa tempat ini berasal dari wilayah Homs antara Aleppo dan Hama, dan airnya berasal dari sumur. Di sekitarnya, terdapat banyak zaitun dan buah ara. Abu al-Alaa Ahmad ibn Abdullah ibn Sulayman al-Ma'arri berkata: 'Dalam hujan Ma'arra, ia menulis puisinya tentang hujan Ma'arra {cite:mujam-al-buldan-sader-1995 5 p.155}.
+Al-Idrisi menggambarkannya dalam Ekspedisi Aleppo: "Besar dan disebut Maarrat al-Numan, yang pada dirinya sendiri besar, makmur, dan penuh dengan bangunan serta pasar." {cite:nuzhat-al-mushtaq-2002 p. 652} Ia menambahkan: "Tidak ada air mengalir atau mata air di tanahnya maupun di sisi-sisinya, dan tanahnya berpasir, sehingga penduduknya minum air hujan. Ada zaitun, kebun anggur, ara, pistachio, dan kenari {cite:nuzhat-al-mushtaq-2002 p. 652}.
+
+## Catatan untuk Penyidik
+- Urutan batas berbeda antara kedua sumber: Yaqut menempatkannya dekat Homs, dan Al-Idrisi menempatkannya di Qinnasrin; perselisihan mengenai atribusi administratif tercatat tanpa penyelesaian.
+- Ciri khas air menurut Yaqut berasal dari sumur, dan menurut al-Idrisi, artinya 'air mengalir dan bukan mata air' di bumi; kedua makna itu selaras: tidak ada sungai yang mengalir, dan minum dari sumur serta hujan.

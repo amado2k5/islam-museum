@@ -2,15 +2,15 @@
 id: event/funeral-prayer-for-the-negus
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/funeral-prayer-for-the-negus.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/event/funeral-prayer-for-the-negus.md}
 ---
 
 ## Özet
-Habeşistan kralı [[person/negus-of-aksum|Negus Ashama]], 9 Hicri yılında öldü ve Peygamber onun üzerinde uzaktan namazı {cite:mubarakpuri-raheeq ص439} kıldı.
+[[person/negus-of-aksum|Negus Ashama]], Habeşistan Kralı, 9 Hicri yılında öldü ve Peygamber, yokluğunda olanlar için duaları yönetti. {cite:mubarakpuri-raheeq p.439}
 
-## Uzaktan dua
-Negus, Habeşistan'a ilk göç edenleri sığındırmış, onlara iyi davranmış, Qureyş heyetlerinden korumuş ve Cafer ile arkadaşları aracılığıyla İslam'a geçmişti. Peygamber, ölüm ilanını duyunca halkla birlikte dışarı çıktı ve onun onuruna {cite:mubarakpuri-raheeq ص439} onun için uzaktan namazı etti.
+## Yok Olanlar İçin Dua
+Nagus, Habeşistan'a göç edenleri barınaklamış, onlara iyi davranmış ve Qureyş heyetlerinden korumuştu. Ja'far ve yoldaşları aracılığıyla Müslüman oldu. Ölüm haberi Peygamber'e ulaştığında, halkla birlikte dışarı çıktı ve onun için bir onur olarak yokluğun yanına gönderilmesini diledi. {cite:mubarakpuri-raheeq p.439}
 
 ## Genç ziyaretçiler için
-Rivayetlerde adil olarak tanımlanan, ülkesindeki ilk Müslümanları koruyan Habeşistan kralı öldü. Medine'den Peygamber, kendilerinden uzakta ölenler için özel bir dua etti.
+Habeşistan kralı, rivayetlerde adil olarak tanımlanır, öldü ve topraklarındaki ilk Müslümanları korudu. Medine'den Peygamber, kendilerinden uzakta ölenler için özel bir dua etti.

@@ -2,14 +2,14 @@
 id: event/digging-of-nahr-ibn-umar
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/event/digging-of-nahr-ibn-umar.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/event/digging-of-nahr-ibn-umar.md}
 ---
-## Özet
-El-Baladhuri, Yazid ibn el-Walid'in valisi Abdullah ibn Umar ibn Abdul Aziz'e [[place/basra|Basra halkının]] sularının tuzluluğundan şikayet etmesi üzerine İbn Umar Kanalı olarak bilinen kanalın kazıldığını anlatır. {cite:futuh-buldan-maarif-1407}
+## نظرة عامة
+يذكر البلذوري أن عبد الله بن عمر بن عبد العزيز، حاكم يزيد بن الوليد، تعرض لشكوى من قبل أهل [[place/basra|البصرة]] وبسبب رحلة مياههم، فقد تم حفر القناة المعروفة باسم قناة ابن عمر. {cite:futuh-buldan-maarif-1407}
 
-## Şikayet ve izin
-Basra halkı ona biri Basra suyu, diğeri bataklık suyu içeren iki şişe getirdi ve o da aralarındaki farkı fark etti. Dediler ki, eğer kendileri için bir kanal kazılırsa, temiz su içebilecekler. Bunun üzerine Yezid'e yazdı ve Yezid de eğer kanalın maliyeti Irak'ın gelirine ulaşırsa, o zaman bu parayı ona harcaması gerektiğini söyledi. {cite:futuh-buldan-maarif-1407}
+## الشكوى والإذن
+أحضر له أهل البصرة قارورتين، في واحدة ماء البصرة والأخرى ماء البطائحة، ورأى فرقا بينهما. قالوا إنه إذا حفر لهم قناة سيشربون ماء عذبا. كتب إلى يزيد فأجاب أنه إذا وصلت تكلفة القناة إلى ضريبة أراضي العراق فعليه إنفاقها عليها. {cite:futuh-buldan-maarif-1407}
 
-## Bakım
-İbn Ömer'in meclisindeki bir adam, harcamanın üç yüz bin veya daha fazla olacağını tahmin ettiğini söyledi. İbn Ömer ise, bu miktar Irak'ın gelirine bile ulaşsa, harcayacağını söyledi. {cite:futuh-buldan-maarif-1407}
+## التكلفة
+قال رجل في مجمع ابن عمر إنه يعتقد أن التكلفة ستصل إلى ثلاثمائة ألف أو أكثر. قال ابن عمر إنه حتى لو وصلت إلى ضريبة الأراضي في العراق، فسوف ينفقها. {cite:futuh-buldan-maarif-1407}

@@ -2,18 +2,18 @@
 id: person/jabala-ibn-al-ayham
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/jabala-ibn-al-ayham.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/jabala-ibn-al-ayham.md}
 ---
 
 ## Ringkasan
-Jibla ibn al-Ayham, raja terakhir [[polity/ghassanid-kingdom|Ghassanid]], adalah wakil Romawi atas bangsa Arab [[place/al-sham|di Levant]]; ia memeluk Islam selama masa pemerintahan Umar ibn al-Khattab {cite:mubarakpuri-raheeq p.27} {cite:muhadarat-tarikh-al-umam-al-islamiyya 1/34}.
+Jabala ibn al-Ayham, yang terakhir [[polity/ghassanid-kingdom|Al-Ghassani]] Raja-raja, yang merupakan agen Bizantium atas orang Arab [[place/al-sham|Damaskus]]. Ia memeluk Islam pada masa Umar ibn al-Khattab {cite:mubarakpuri-raheeq p.27} {cite:muhadarat-tarikh-al-umam-al-islamiyya 1/34}.
 
 ## Dalam nektar tertutup
-Ghassanid terus mendominasi Levant sebagai agen raja-raja Romawi hingga Pertempuran Yarmouk pada tahun 13 H. Raja terakhir mereka, Jibla ibn al-Ayham, memeluk Islam selama masa pemerintahan Panglima Orang Beriman, Umar ibn al-Khattab {cite:mubarakpuri-raheeq p.27} {cite:tarikh-ard-al-quran 2/80-82}.
+Ghassanid terus memerintah Suriah secara berturut-turut, bertindak sebagai agen raja-raja Bizantium, hingga Pertempuran Yarmouk pada tahun 13 H. Raja terakhir mereka, Jibala ibn al-Ayham, memeluk Islam selama masa pemerintahan pemimpin umat beriman, Umar ibn al-Khattab {cite:mubarakpuri-raheeq p.27} {cite:tarikh-ard-al-quran 2/80-82}.
 
 ## Apa yang tidak disebutkan di sini
-Kisah mundurnya Jeleh dan pengejarannya terhadap bangsa Romawi setelah serangan itu, yang diceritakan oleh Akhbari, tidak disebutkan oleh nektar; hanya penulis yang mencatat apa yang ia katakan.
+Kisah mundurnya Jabala dan pelariannya ke Bizantium setelah tamparan, seperti yang diceritakan oleh para sejarawan, tidak disebutkan dalam nektar. Hanya apa yang dikatakan penulis yang tercatat di sini.
 
 ## Untuk pengunjung muda
-Jibla, raja terakhir Ghassan; ia memeluk Islam setelah kekalahan Yarmouk pada masa kekhalifahan Umar.
+Jibal adalah raja terakhir Ghassan. Ia memeluk Islam setelah kekalahan di Yarmouk, pada masa pemerintahan Khalifah Umar.

@@ -2,14 +2,14 @@
 id: concept/jumada-months
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/concept/jumada-months.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/concept/jumada-months.md}
 ---
-## Penamaan
-Jumada al-Awwal dan Jumada al-Akhirah adalah bulan kelima dan keenam. Mereka disebut Jumada karena terjadi pada saat penamaan mereka terjadi saat air membeku akibat hujan es, dan mereka juga disebut Jumadayan. {cite:athar-baqiya-thaqafa-2008}
+## Nama
+Jamada Al-Ula dan Jamada Al-Akhara adalah bulan kelima dan keenam, dinamai berdasarkan pembekuan air selama musim dingin ketika nama-nama ini diberikan; mereka juga disebut Al-Jaza. {cite:athar-baqiya-thaqafa-2008}
 
-## Dalam biografi
-Pertempuran terjadi di Jumada al-Awwal, beberapa di antaranya disebutkan oleh para sarjana biografi, dan di Jumada al-Akhirah terjadi ekspedisi dan peristiwa, dan tidak ada kebajikan khusus untuk mereka dalam ibadah. {cite:mubarakpuri-raheeq}
+## Di Sera
+Kampanye yang dilaporkan oleh para penulis biografi berlangsung di Jumada Al-Ula, dan misi serta peristiwa terjadi di Jumada terakhir; tidak ada yang memiliki pangkat devosi tertentu. {cite:mubarakpuri-raheeq}
 
-## Keputusan mereka
-Bulan-bulan ini termasuk bulan halal di mana pertarungan dan kerja diperbolehkan, dan mereka yang ingin dapat berpuasa secara sukarela, sama seperti bulan-bulan lainnya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3}
+## Perjanjian Mereka
+Ini adalah bulan-bulan yang tidak suci di mana pertempuran dan kerja diperbolehkan, dan siapa pun yang menginginkan dapat berpuasa secara sukarela di sana seperti pada bulan-bulan lainnya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3}

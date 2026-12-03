@@ -2,14 +2,14 @@
 id: concept/dharq-fiqh
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/dharq-fiqh.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/dharq-fiqh.md}
 ---
 ## Özet
-Kuşun hikayesi. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8418}
-Et yiyen kuşların boşalması, güvercinler ve serçeler gibi çoğu hukukçuya göre saf sayılırken, Şafiilere göre kirli sayılır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8419}
-Dharq, eti yenilebilir olmayan bir şeydir; örneğin akbaba veya karga gibi, çoğunluk tarafından kirli kabul edilir ve bu, Hanefilere göre en doğru olanıdır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8420}
+Dareq kuş dışkısıdır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8418}
+Etini yiyen kuşlar, örneğin güvercinler ve serçeler ise çoğunlukla saf atık tutar; Şafiiler ise bunu saf olmayan bir atık olarak kabul ederler. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8419}
+Eti yenmeyen kuşlar, örneğin şahinler ve kargalar için ise, atıklar çoğunluk tarafından kirli kabul edilir; bu da El-Hanefiye'deki en dengeli görüştür. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8420}
 
-## Safsızlığı için affedin
-Çoğu hukukçuya göre, temkinli olmanın zorluğu nedeniyle küçük bir kısmı muaf tutulur ve küçük bir miktar genellikle değer biçilmiştir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8420}
-Hanefilere göre, giysinin dörtte birinden az hafif boşalma muaftır ve Muhammed Hanefiler arasında kaba olmaktan kirli kabul edilir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8421}
+## Muaf tutarlar
+Çoğu hukukçu, bunun küçük bir kısmını gerekçelendirir çünkü kaçınmak zordur ve neyin önemsiz sayıldığı geleneklerle belirlenir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8420}
+Hanafiler, hafif tip için giysinin dörtte birinden azını mazur görür; Muhammed aralarında onu kirli ve yoğun bulur. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8421}

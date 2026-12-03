@@ -2,11 +2,11 @@
 id: concept/zij-sabi-aspect-names-by-sign-distance
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/zij-sabi-aspect-names-by-sign-distance.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/zij-sabi-aspect-names-by-sign-distance.md}
 ---
-## Karşılığı, kare, üçgenli ve kare şeklinde
-Burç çemberi on iki burç işaretine bölünmüştür ve iletişimde kullanılan rakamlar karşılaştırma dışında dört biçimdir. Karşılık altı burç kutbundan oluşur ve iki dik açı ile yüz seksen derece ile sınırlıdır; nedeni en güçlü olarak adlandırılır. Kare ise tam tersidir, üç burç burcunu çevreler ve dik açıda doksan parçalıdır. Üçgen, dört burç burcunu çevreler, dik açıda ve yüz yirmi derece açının üçte birini çevreler. Altıgen, üçgenlemenin yarısıdır ve iki burç işareti ile altmış derecelik dik açının üçte ikisini çevreler. {cite:zij-sabi-nallino-byblion pp.198}
+## Karşıt, kare, üçlü ve altıgen
+Burç on iki burça ayrılır ve kenarlar için kullanılan ölçüler dört çekiksiz şekildir. Karşıtlık altı burç ve iki dik açı üzerinde, yüz seksen derece uzanır ve en güçlü akıl olarak adlandırılır. Kare, karşıtlığın yarısıdır; üç burç ve doksan derece dik açı boyunca uzanır. Üçlü dört burç, bir dik açı ve bir üçte bir açının yüz yirmi derece boyunca uzanır. Altıgen yarım üç dişli mızraktır, iki işaret ve üçte iki dik açının altmış derecesi boyunca uzanır. {cite:zij-sabi-nallino-byblion p.198}
 
-## Karşılaştırma ve anlamı
-Karşılaştırma, bu hesaplamadaki dört rakamla benzerlik göstermez ve bağımsız bir durum olarak belirtilmiştir. {cite:zij-sabi-nallino-byblion p.198}
+## Eşleşme ve anlamı
+Eşleştirme, diğer dört formda olduğu anlamda bir form değildir ve ayrı ayrı ele alınır. {cite:zij-sabi-nallino-byblion p.198}

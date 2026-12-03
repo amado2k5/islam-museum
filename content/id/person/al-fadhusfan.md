@@ -2,11 +2,11 @@
 id: person/al-fadhusfan
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/al-fadhusfan.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/al-fadhusfan.md}
 ---
-## Ringkasan
-Al-Fadosfan, Marzban dari Isfahan, seorang sheikh tua. Ia adalah sezaman dengan Ibn Badel, menurut Al-Baladhuri. {cite:futuh-buldan-maarif-1407}
+## Ikhtisar
+Al-Fadhhufan, marzban (gubernur militer) Isfahan, seorang pria tua. Ibn Badel adalah sezamannya, menurut al-Baladari. {cite:futuh-buldan-maarif-1407}
 
-## Rekonsiliasi
-Al-Baladhuri menceritakan bahwa ia adalah koresponden rakyat Madinah, tetapi mereka meninggalkannya. Ia berangkat bersama tiga puluh pemanah yang melarikan diri mencari Kerman untuk mengejar Bizdegerd. Ibn Badal mengejarnya dan menghadapinya, dan pukulannya mengenai pelana dan mematahkannya. Ia menawarkan perdamaian atas nama penduduk kotanya, dan ia menerima serta menyerahkan Madinah. {cite:futuh-buldan-maarif-1407}
+## Perdamaian
+Al-Baldhuri menceritakan bahwa ia adalah sekretaris bagi penduduk kota, yang mengkhianatinya. Ia pergi bersama tiga puluh pemanah yang melarikan diri menuju Kerman untuk bergabung dengan Yazdegerd. Ibn Badal mengejarnya dan menantangnya dalam pertarungan satu lawan satu; ia terkena pukulan di gagang pelana dan patah. Ia kemudian mewakili rakyatnya, menerima kota, dan menyerah. {cite:futuh-buldan-maarif-1407}

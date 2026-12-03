@@ -2,11 +2,11 @@
 id: person/taha-abd-al-baqi-surur
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/taha-abd-al-baqi-surur.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/taha-abd-al-baqi-surur.md}
 ---
 ## Genel Bakış
-Na'im ailesinden Taha ibn Abd al-Baqi Surur, Mısırlı bir araştırmacıydı. El-Zerkali onu Sufi eğilimli biri olarak tanımlamış ve İslam işleriyle ilgili dergilerde {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 232} çokça yazmıştır. 1382 Hicri yılında, yani 1962 M.S. Kahire'de ölmüştür ve kayıtta doğum yılı {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 232} belirtilmez.
+Taha ibn Abd al-Baqi Surur, Al-Nu'aym ailesinden Mısırlı bir araştırmacıydı. Al-Zarkali onun hakkında Sufizme eğilimli olduğunu ve İslam işleriyle ilgili dergilerde kapsamlı yazılar yazdığını söyler {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 232}. 1382 Hicri / 1962 yılında Kahire'de öldü; kayıtta doğum yılı belirtilmemiştir. {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 232}.
 
 ## Eserleri
-El-Zerkali, basılı kitaplarından "El-Gazali" ve "Sufi Figürleri" (her ikisi de küçük) ile "İslami Tasavvufun Figürleri Arasında", "El-Halec", "Rabia el-Adaviyya", "Muhyiddin İbn Arabi," "Ebu Ubeyde İbn el-Cerrah" ve "El-Şa'rani ve İslami Sufizm" {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 232} gibi eserlerden bahsetmiştir. Giriş kısadır, bu yüzden öğretmenlerinden veya pozisyonlarından bahsetmez.
+Yayımladığı kitaplar arasında Asma al-Zarkali 'Al-Ghazali' ve 'Al-Khashiyya al-Sufiyyah' (Sufi Figürleri) yer alır; her ikisi de küçüktür: 'İslami Teavuf Dünyasından' (en önde gelen İslami Sufizmlerden biri), 'Al-Hallaj', 'Rabi' al-'Adawiyah', 'Muhyiddin ibn al-Arabi', 'Abu Ubeyde ibn al-Jarrah' ve 'al-Sha'rani ve İslami Tafsir' (el-Şa'rani ve İslami Sufizm) bulunmaktadır. {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 232}. Giriş kısa ve herhangi bir öğretmen veya pozisyondan bahsetmiyor.

@@ -2,14 +2,14 @@
 id: person/ibn-abi-yahya-al-aslami
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/ibn-abi-yahya-al-aslami.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/ibn-abi-yahya-al-aslami.md}
 ---
 ## Genel Bakış
-İbrahim ibn Muhammed bin Ebi Yahya Sam'an al-Aslami, Ebu İshaq, hadis alimi ve Medine'de sakin biriydi; el-Zerkali onun 184 Hicri (800 M.S.) yılında öldüğünü belirtir ancak doğum yılını {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 59} belirtmez.
+İbrahim ibn Muhammed bin Abi Yahya Samanan el-Aslami, Ebu İshaq, Medine halkından bir hadis âlimiydi. El-Zerkali, doğum yılı belirtilmeden 184 Hicri 800 yılında öldüğünü belirtir {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 59}.
 
-## Biyografisi
-Gençliğinde ondan eğitim aldığı İmam el-Şafii'nin öğretmenlerinden biriydi. Ayrıca Muwatta'yı da yazdı; Al-Zarkali, bunun Malik'in Muwatta'sından {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 59} kat kat daha büyük olduğunu söylemiştir.
+## Hayatı
+Gençliğinde onu alan İmam el-Şafii'nin öğretmenlerinden biriydi. Bir ölü adam yazdı; el-Zerkali, bunun Malik'in kalesinden çok daha büyük olduğunu söylüyor {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 59}.
 
-## Bahset
-El-Zerkali, hadis âlimlerinin kendisine meydan okuyup onun bir Qadri Mu'tazili Jahmi olduğunu söylediğini belirtir. El-Rabi'den, El-Şafi'i'nin 'Suçlamadığım kişi bize anlatmıştır' dediğinde İbrahim ibn Ebi Yahya'yı kastettiğini {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 59} aktarır.
+## Eleştiri
+El-Zerkali, hadis âlimlerinin onu eleştirdiğini ve onu bir Kadiri, Mu'tazilit ve Cahmi dercisi olarak tanımladığını anlatır. Ayrıca El-Rabi'nin, El-Şafi'i'nin "Bize şüphesiz bir kişi söyledi" dediğinde İbrahim bin Ebi Yahya'yı kastettiğini de belirtir. {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 59}.

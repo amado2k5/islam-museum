@@ -2,14 +2,14 @@
 id: event/ramhurmuz-betrayal
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/ramhurmuz-betrayal.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/event/ramhurmuz-betrayal.md}
 ---
-## Özet
-Al-Baladhuri, Ebu Musa'nın Ramhormoz halkını yatıştırdığını, ardından ateşkesin bozulduğunu ve bunun üzerine [[person/abu-maryam-al-hanafi|Ebu Maryam el-Hanefi'nin onlara gönderip barıştığını]] belirtir. Sonra ihanete uğradılar ve Ebu Musa son günlerinde zorla şehri fethetti. {cite:futuh-buldan-maarif-1407}
+## Genel Bakış
+Al-Baldhouri, Ebu Musa'nın sakinlerle ateşkes yaptığını belirtiyor [[place/ramhurmuz|Ramhorms]]. Ateşkes sona erdiğinde, gönderdi [[person/abu-maryam-al-hanafi|Ebu Maryam el-Hanefi]] onlara karşı barış yapıldı. Daha sonra bu anlaşmayı ihlal ettiler ve Ebu Musa hayatının sonlarına doğru şehri zorla ele geçirdi. {cite:futuh-buldan-maarif-1407}
 
-## Kaynağın bahsettiği
-Ateşkes sekiz yüz bin ya da dokuz yüz bin dirhem içindi. Sonra [[place/ramhurmuz|Ramhormoz]] halkı ateşkesi bozdu ve nihai fetih zorla gerçekleşti. {cite:futuh-buldan-maarif-1407}
+## Kaynağın bahsettiği şey budur
+Barış sekiz yüz bin dirhem veya dokuz yüz bin için yapıldı. Daha sonra Ramhormez sakinleri anlaşmayı bozdu ve nihai fetih zorla gerçekleştirildi. {cite:futuh-buldan-maarif-1407}
 
-## Uyarı
-Ek bir kaynak gerekiyor: Buradaki haberler tek bir kaynaktan geliyor ve henüz başka hiçbir kaynak veya akademik görüş eklenmedi.
+## Not
+Bu hikaye tek bir kaynaktan geliyor ve ek bir kaynak gerektiriyor.

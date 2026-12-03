@@ -2,24 +2,24 @@
 id: concept/qinnab
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/qinnab.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/qinnab.md}
 ---
 
 ## Doğa
-Kenar notunda kenevirin Shahdanj olduğu belirtilir ve bu bağlamda, Kral el-Muzaffar Yusuf ibn Ömer ibn Ali ibn Ali ibn Rasul'un {cite:canon-ibn-sina-print-v1 p.653} Al-Mu'tamid fi al-Adwa'id al-Mufrada adlı kitabına atıfta bulunur
+Editörün notunda El-Qaynab'ın Şehdanj olduğu belirtilir ve Kral El-Muzaffar Yusuf bin Ömer ibn Ali ibn Ali ibn Rasul'un Al-Mu'ta'id fi Al-Adawiyah al-Mufradah adlı kitabına atıfta bulunur {cite:canon-ibn-sina-print-v1 p.653}
 
 ## Fiiller ve Özellikler
-Tohumları rüzgarı iter ve onları kurutur. Hazımsızlıktır, kötü karışmış ve yüksek ısınmıştır. Tohumları daha az zararlıdır ve diyabetik skingabin zararını uzaklaştırır {cite:canon-ibn-sina-print-v1 p.653}.
+Tohumları rüzgarı iter ve onları kurutur; sindirmeleri zordur ve kötü ve çok acı bir tada sahiptir; kavrulmuş tohumlar daha az zararlıdır ve tatlandırılmış Sakanjabin zararlarını uzaklaştırır. {cite:canon-ibn-sina-print-v1 p.653}
 
 ## Tümörler ve sivilceler
-Vahşi kökenlerin pişirilmesi, sıcak ve kırmızı tümörler için bir pansumandır {cite:canon-ibn-sina-print-v1 p.654}
+Yabani kökleri kaynatmak, sıcak şişkinlikler ve buğday için kompost olarak kullanılır {cite:canon-ibn-sina-print-v1 p.654}
 
 ## Baş organları
-Suyu ve yağı kulak ağrısına faydalıdır, baş yaprağının suyuyla yıkanır ve çekirdekleri yoğun ısı ve buharlaşma nedeniyle çatlar {cite:canon-ibn-sina-print-v1 p.654}
+Suyu ve yağı kulak ağrısını hafifletmeye yardımcı olur; yapraklarının suyuyla başı yıkar; ve tohumları yoğun ısı ve buharı nedeniyle baş ağrısına neden olur. {cite:canon-ibn-sina-print-v1 p.654}
 
 ## Gıda organları
-Hazımsızlık hapı mide için zararlıdır {cite:canon-ibn-sina-print-v1 p.654}
+Tohumları sindirimi zordur ve mideye zararlıdır {cite:canon-ibn-sina-print-v1 p.654}
 
 ## Rahim, adet dönemi, fetus ve bah (kurucunun yargısı nedeniyle askıya alınmış başlıklı bir transfer)
-Kitap, bir tohum büyürse meni keseceğini {cite:canon-ibn-sina-print-v1 p.654} belirtir
+Kitapta, tohumun aşırı tüketilirse meni kesildiği belirtilir {cite:canon-ibn-sina-print-v1 p.654}

@@ -2,18 +2,18 @@
 id: person/qudama-ibn-mazun
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/qudama-ibn-mazun.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/qudama-ibn-mazun.md}
 ---
 
-## Özet
-Qudamah ibn Maz'un el-Cumahi, [[person/uthman-ibn-mazun|Osman bin Maz'un'un kardeşi; kardeşiyle]] birlikte gizlice [[event/al-dawa-al-sirriyya|İslam'ı benimseyen en erken Müslümanlar arasında mühürlü nektar]] olarak kabul edilir {cite:mubarakpuri-raheeq p.76} {cite:ibn-hisham-sira 1/245-262}.
+## Genel Bakış
+Kadda bin Mazun El-Cemai, kardeş [[person/uthman-ibn-mazun|Osman bin Maz'un]]. Al-Rahi al-Muthutam, kardeşiyle birlikte Müslüman olan ilk Müslümanlardan biri olarak kabul edilir [[event/al-dawa-al-sirriyya|Gizli görev]] {cite:mubarakpuri-raheeq p.76} {cite:ibn-hisham-sira 1/245-262}.
 
-## Mühürlü nektarda
-İlk kitap neslinden sonra, en erken Müslümanlar arasında Osman ibn Maz'un ve kardeşleri Qudamah ile Abdullah vardı; İbn Hişam da bu kişiler arasında Kureyş'in {cite:mubarakpuri-raheeq p.76} {cite:ibn-hisham-sira 1/245-262} tüm soyundan kırktan fazla üye sayıyordu.
+## Mühürlü canavarda
+İlk nesli saydıktan sonra, kitapta en eski Müslümanlar arasında Osman ibn Mazun ve kardeşleri Kudma ile Abdullah'ı da belirtir; bunlar arasında İbn Hişam'ın saydığı Kurayş'ın tüm kabilelerinden kırktan fazla adam da vardır {cite:mubarakpuri-raheeq p.76} {cite:ibn-hisham-sira 1/245-262}.
 
 ## Burada bahsedilmeyenler
-Bu bölüm, İslam'a geçişinden sonraki anlatımlarından hiçbirini anmıyor; Sahabelerin kitaplarında onun göçü ve görünüşleriyle ilgili neler var ve halefinin okunup alıntı yapması için kaynak gerektirmediği konular da yer almıyor.
+Bu bölüm, İslam sonrası hayatına dair hiçbir şeyden bahsetmez. Sahabelerin kitaplarında onun göçü, mücadeleleri ve konumları hakkında söyledikleri, okunabilir ve alıntılanabilecek bir kaynak gerektirir.
 
 ## Genç ziyaretçiler için
-Qudama, İslam'ın başında, çağrı hâlâ gizliyken iki kardeşiyle birlikte İslam'ı benimsedi.
+Zirve, İslam'ın ilk günlerinde kardeşleriyle birlikte Müslüman oldu; o dönemde misyon hâlâ gizliydi.

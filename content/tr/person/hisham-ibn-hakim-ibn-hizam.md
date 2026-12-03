@@ -2,8 +2,8 @@
 id: person/hisham-ibn-hakim-ibn-hizam
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/hisham-ibn-hakim-ibn-hizam.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/hisham-ibn-hakim-ibn-hizam.md}
 ---
 ## Özet
 Hisham ibn Hakim ibn Hizam el-Kuraşi el-Esadi, bir sahabenin oğlunun sahabesi olan Ebu Ömer. Mekke'nin fethi günü İslam'ı benimsedi ve Peygamber'den rivayet etti. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6457}
@@ -19,4 +19,7 @@ Kitapta ölümünün 15 Hicri yılından sonra gerçekleştiği belirtilir ve Eb
 
 ## Yedi harfli hadiste
 
-El-Suyuti, "Kur'an yedi harfle indirilmiştir" hadisini anlatan yirmi bir sahabe arasında Hisham bin Hakim'i sayar. {cite:itqan-suyuti-calcutta-1852 p. 106} Al-Mursi'den rivayet edilir ki, Sahih'te kaydedilen Ömer ile Hisam ibn Hakim hadisleri, aralarındaki farkın yorum veya hükümlerde değil, mektupların okunmasında olduğunu ve birçok sıradan insanın yedi harfin yedi okuma anlamına geldiğini ve bunun kınanacak bir cehalet olduğunu düşündüğünü belirtir. {cite:itqan-suyuti-calcutta-1852 p. 116}
+El-Suyuti, hadisi anlatan yirmi bir sahabeden biri olarak kabul edilir: "Kur'an yedi harfle indirilmiştir." {cite:itqan-suyuti-calcutta-1852 p. 106} Al-Mursi'den rivayete göre, Sahih'te kaydedilen Ömer ile Hisham bin Hakim hadisleri, aralarındaki farkın yorum veya hükümlerde değil, mektupların okunmasında olduğunu ve birçok sıradan insanın yedi harfin anlamının yedi okumayı ifade ettiğini ve bunun kınanacak bir cehalet olduğunu düşündüğünü belirtir. {cite:itqan-suyuti-calcutta-1852 p. 116}
+
+## İslami İçerik Ansiklopedisi'nde
+Kart, Hişam bin Hakim bin Hizam el-Kuraşi el-Esadi'yi, fetih gününde İslam'ı benimseyen ve babası Hakim'den önce ölen bir yoldaş olarak tanımlar; iyiliği öğütleyip kötülüğü yasaklayanlar arasında kararlı ve görkemli bir adam olarak tanımlanır {cite:islamenc 108/10407}.

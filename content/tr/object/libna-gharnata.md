@@ -2,9 +2,20 @@
 id: object/libna-gharnata
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/object/libna-gharnata.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/object/libna-gharnata.md}
 ---
+## نظرة عامة
+لبنة مزججة تعود إلى غرناطة في الأندلس، مؤرخة نحو 1300–1400، وهي من النوع الذي استُخدم لتعليم حدود القبور في مقابر المسلمين؛ ومحفوظة في متحف فيكتوريا وألبرت بلندن برقم الحفظ C.291-1938 {cite:vam-collection}.
 
-## Özet
-Granada'dan Nasrity'den sırlı bir tuğla; yaklaşık 1300–1400 yılları arasında, geç Endülüs mimarisinden. Londra'daki Victoria ve Albert Müzesi'nde. {cite:vam-collection}
+## الوصف
+يسجّل سجل فيكتوريا وألبرت القطعة بعنوان «Decorated brick» ⁦(لبنة مزخرفة)⁩، ووصفاً موجزاً بأنها «made in Granada, Spain, about 1300-1400, tin-glazed earthenware» ⁦(مصنوعة في غرناطة، إسبانيا، نحو 1300–1400، فخّار مزجّج)⁩؛ وموضع الصنع «Granada (City)» ⁦(مدينة غرناطة)⁩؛ والفئة «Ceramics» ⁦(خزفيات)⁩ {cite:vam-collection}.
+
+ويصف الوصف المادي اللبنة بأنها من قبر، صُنعت من طين أحمر خشن، ومزخرفة على وجهيها وحافتها العليا بطينة بيضاء وزجاج شفاف فوق زخرفة بالكوبالت الأزرق. وعلى كلا الوجهين نقش عربي يكرر كلمة «العافية» — وهي مناسبة جداً للسياق الجنائزي — ويحيط بالنقش خطوط متوازية مختلفة السماكة مرسومة بالكوبالت أيضاً. وعلى الحافة العليا للّبنة زخرفة زرقاء على هيئة زجزاج. وكانت لبنات مطابقة تُصفّ جنباً إلى جنب لتحديد محيط قبر في مقبرة مالقة، وعند زوايا القبر كانت لبنتان تتداخلان؛ والقياسات: الطول 14.2 سم، والعرض 12.5 سم، والعمق 5.7 سم ⁦(السماكة)⁩ {cite:vam-collection}. والمواد المسجلة «earthenware» ⁦(فخّار)⁩، وتقنية الصنع «Tin-glazed earthenware, moulded, glazed» ⁦(فخّار مزجّج، مصبوب ومزجّج)⁩ {cite:vam-collection}.
+
+## الخلفية
+سطر الائتمان «Given by Mrs Cadell» ⁦(أُهديت من السيدة كاديل)⁩، وسنة الاقتناء 1938 {cite:vam-collection}. ويذكر تاريخ القطعة أنها عُثر عليها في مالقة خارج قلعة الجبرالفارو، ويُقال إنه حصن موريسكي يطل على المدينة من تل، ويدل موضع العثور على أنها جاءت من مقبرة المدينة الكبيرة التي امتدت بين أطراف مالقة وقلعة الجبرالفارو. وحسب مراسلات المتبرعة المحفوظة في أرشيف المتحف، عُثر على القطعة على بعد نحو 50 ياردة خارج أسوار الجبرالفارو {cite:vam-collection}.
+
+## ملاحظات للمحققين
+سجل البيانات يصنّف الكيان «tile» ⁦(بلاطة)⁩ بينما يسجّله سجل المتحف «Decorated brick» ⁦(لبنة مزخرفة)⁩ — واتُّبع سجل المتحف. كما أن وصف الكيان بالعربية ينسبها إلى غرناطة النصرية، بينما يفرّق سجل المتحف بين موضع الصنع — غرناطة — وموضع العثور — مقبرة مالقة خارج الجبرالفارو.

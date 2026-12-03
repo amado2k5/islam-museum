@@ -2,14 +2,14 @@
 id: work/interpreting-the-quran-saeed
 lang: tr
 source_lang: ar
-translators: ["Devin, translation from the Arabic, run ulama-books210-art1b"]
-status: { review: published }
-provenance: { generated_by: "Devin", model: "unknown", run: "ulama-books210-art1b", source: "content/ar/work/interpreting-the-quran-saeed.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/work/interpreting-the-quran-saeed.md}
 ---
 ## Özet
 
-*Interpreting the Qur'an: Towards a Contemporary Approach* (Kur'an'ı yorumlamak: çağdaş bir yaklaşıma doğru), Abdullah Saeed'in New York'ta Routledge tarafından yayımlanan kitabıdır; katalog kaydı onu 2005 tarihli gösterir. {cite:openlibrary-interpreting-the-quran-saeed} Kayıt, kitabın kaynakça göndermeleri ve dizin içerdiğini belirtir. {cite:openlibrary-interpreting-the-quran-saeed}
+*تفسير القرآن: نحو نهج معاصر* هو كتاب من تأليف عبد الله سعيد، نشرته دار روتليدج في نيويورك؛ سجل الكتالوج يؤرخ ذلك إلى عام 2005. {cite:openlibrary-interpreting-the-quran-saeed} يشير السجل إلى أنه يتضمن مراجع ببليوغرافية وفهرس. {cite:openlibrary-interpreting-the-quran-saeed}
 
 ## Yayın ve baskılar
 
-Bölümleri yorum tartışmasının bağlamı ve vahiy ile yorum ilişkisiyle başlar; ardından rivayete ve lafızcılığa dayalı yorum ile akla dayalı yoruma geçer. {cite:openlibrary-interpreting-the-quran-saeed} Sonraki bölümler metni okumada esnekliği, nesih ve yeniden yorumu, yaklaşık bir şey olarak anlamı, anlamın karmaşıklığını ve sosyo-tarihsel bağlamı ele alır. {cite:openlibrary-interpreting-the-quran-saeed} Kitap ahlaki-hukuki metinler ve değerler hiyerarşisiyle sona erer. {cite:openlibrary-interpreting-the-quran-saeed}
+تبدأ فصوله بسياق النقاش حول التفسير والوحي والتفسير، ثم تتحول إلى التفسير القائم على التقليد والنصوص والتفسير القائم على العقل. {cite:openlibrary-interpreting-the-quran-saeed} تتناول الفصول اللاحقة المرونة في قراءة النص، والإلغاء وإعادة التفسير، والمعنى كتقريب، وتعقيد المعنى والسياق الاجتماعي التاريخي. {cite:openlibrary-interpreting-the-quran-saeed} تختتم بنصوص أخلاقية قانونية وتسلسلا هرميا للقيم. {cite:openlibrary-interpreting-the-quran-saeed}

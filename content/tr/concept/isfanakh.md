@@ -2,15 +2,15 @@
 id: concept/isfanakh
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/isfanakh.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/isfanakh.md}
 ---
 
 ## Doğa ve Seçim
-El-İsfanakh, editörün kenar boşluğunda belirtildiği üzere Araplaştırılmış Farsça bir formu olan ıspanaktır {cite:canon-ibn-sina-print-v1 p.375}. Kitap, tanımlamaya gerek kalmadan nazikçe bahseder {cite:canon-ibn-sina-print-v1 p.375}.
+El-İsfankh ispanak anlamına gelir. Editörün kenar boşluğu tanıma atıfta bulunur ve kelimeyi Farsça Arapça metaforu olarak tanımlar {cite:canon-ibn-sina-print-v1 p.375}. Kitap, konuyu iyi bilinen bir şekilde ele alır ama herhangi bir açıklama yapmaz {cite:canon-ibn-sina-print-v1 p.375}.
 
 ## Mizaç ve Davranışlar
-İlk {cite:canon-ibn-sina-print-v1 p.375} sonunda soğuk ve nemlidir. Müshildir ve yiyeceği sarmaq {cite:canon-ibn-sina-print-v1 p.375} yiyeceğinden daha iyidir. Vücudu yıkama gücüne sahiptir, safrayı baskılar ve hatta midenin yapraklarını dökmesine neden olabilir, böylece sakinleşip sonra yenir {cite:canon-ibn-sina-print-v1 p.375}.
+İlk dersin sonunda soğuk ve nemli {cite:canon-ibn-sina-print-v1 p.375}. Bu bir müshildir ve besin değeri porselenden daha iyidir. {cite:canon-ibn-sina-print-v1 p.375}. Temizleme ve yıkama gücüne sahiptir ve safrayı baskılar; bazen mide yaprağı reddeder, bu da onu kabul edilebilir kılar ve sonra yer {cite:canon-ibn-sina-print-v1 p.375}.
 
 ## Üyelerin Faydaları
-Solunum ve göğüs organlarında: Göğüs ve sıcak akciğerler yiyecek ve kaplama olarak faydalanır {cite:canon-ibn-sina-print-v1 p.375}. Eklem makinelerinde: kanlı sırt ağrılarına yardımcı olur {cite:canon-ibn-sina-print-v1 p.375}. Çözülen organlarda: karın hassasiyeti {cite:canon-ibn-sina-print-v1 p.375}.
+Göğüs ve akciğerler: Alınmış ya da uygulanmış sıcak göğüs ve akciğer problemlerinin tedavisine yardımcı olur {cite:canon-ibn-sina-print-v1 p.375}. Eklemler: Kanla neden olduğu sırt ağrısına yardımcı olur {cite:canon-ibn-sina-print-v1 p.375}. Boşaltım organları: Bağırsak gevşeti {cite:canon-ibn-sina-print-v1 p.375}.

@@ -2,8 +2,22 @@
 id: place/hazarasp
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/place/hazarasp.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/place/hazarasp.md}
 ---
-## Özet
-Hazarasb büyük bir şehir değildir, Tahiriya Nehri'nden sonra Jayhun'un batı kıyısında yer alır. Al-Idrisi'ye göre, dağından Jayhun'a akar akan bir nehir. {cite:nuzhat-al-mushtaq-2002 p.697}
+
+## الخلاصة
+هزارسب مدينة في إقليم خوارزم على الضفة الغربية لجيحون بعد الطاهرية، نهرها يأخذ من جيحون مما يلي آمل وهي على ضفته، وبعدها بستة أميال نهر كردران خواش وعليه مدينة خواش الصغيرة.
+
+## Konum ve bağlam
+ترد في نزهة المشتاق في وصف إقليم خوارزم وما وراء النهر، ضمن أول عمالة له وهي الطاهرية من غربي النهر، تليها خيوه وكاث ومذرى والجرجانية.
+
+## Metinlerde
+يقول الإدريسي: «وخوارزم اسم الإقليم وهو منقطع عن أرض خراسان وبعيد عما وراء النهر وتحيط به المفاوز من كل جانب وهي ناحية عريضة وأعمال واسعة ومدن كثيرة فمن مدنها درغاش وتروى درغاز وهزارسب وخيوه وارد خشميين وسافردز ونزوار وكردران خواش وكردر وقرية قراتكين ومز داخقان وكاث» {cite:nuzhat-al-mushtaq-2002 p. 697}.
+ثم: «وأول عمالة خوارزم الطاهرية من غربي النهر والعمارات ممتدة بطول الجانب الغربي من نهر جيحون وليس في شرقيه عمارة وكذلك العمارة أيضا من مدينة الطاهرية إلى هزارسب وليست بكبيرة العرض» {cite:nuzhat-al-mushtaq-2002 p. 697}.
+ويتابع: «ومن هزارسب إلى سائر ما على غربي جيحون أنهار منها نهر هزارسب يأخذ من جيحون مما يلي آمل وهو كبير يحمل المراكب وهزارسب على ضفته ثم على ستة أميال من هزارسب إلى نهر يعرف بكردران خواش وهو أكبر من هزارسب ومدينة خواش عليه وهي مدينة صغيرة متحضرة عامرة ذات مزارع وبساتين وعمارات» {cite:nuzhat-al-mushtaq-2002 p. 697}.
+
+## ملاحظات للمحققين
+- خلاصة السجل تقول إن «نهر ناشع يجري منها إلى جيحون من جبلها»؛ نص الإدريسي يقول إن نهر هزارسب «يأخذ من جيحون مما يلي آمل» أي ينبع من جيحون لا يصب فيه — يحتاج الملخص إلى تصحيح.
+- إحداثيات السجل ⁦(هزاراسپ، أوزبكستان)⁩ تتفق مع موضعها في خوارزم على جيحون.

@@ -2,14 +2,14 @@
 id: event/ibn-al-ashath-end-sijistan
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/event/ibn-al-ashath-end-sijistan.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/event/ibn-al-ashath-end-sijistan.md}
 ---
-## Özet
-[[person/abd-al-rahman-ibn-muhammad-ibn-al-ashath|Abdülrahman ibn Muhammed ibn el-Eş'at]], Abdülmalik ibn Mervan ve el-Haccac'a olan bağlılığını terk ederek [[place/sijistan|Sijistan'a gitti ve]] ilişkisi orada sona erdi. Bunu el-Baladhuri rivayet etmektedir. {cite:futuh-buldan-maarif-1407}
+## Genel Bakış
+[[person/abd-al-rahman-ibn-muhammad-ibn-al-ashath|Abd al-Rahman bin Muhammed bin al-As'ath]] Abd al-Malik ibn Merwan ve el-Haccac'ın sadakatinden ayrıldı ve [[place/sijistan|Sistan]] ve ilişkisi burada sona erdi, Beldouri'ye göre. {cite:futuh-buldan-maarif-1407}
 
-## Haberler
-İbn el-Eş'at, [[person/rutbil|Ratbil ile barıştı]] ve onun yanına gitti. Ancak Ratbil, kendisine tehdit dolu bir mektup yazan el-Haccac'tan korkarak onu teslim etti. Bunun üzerine İbn el-Eş'at kendini bir dağın tepesinden, ya da rivayete göre bir çatıdan aşağı attı ve kendisine zincirlediği muhafızı da onunla birlikte düşerek öldü. Başı el-Haccac'a getirildi. {cite:futuh-buldan-maarif-1407}
+## Hesap
+İbn el-Şaath ile ateşkes yaptı [[person/rutbil|Rotbel]] Ona gittiler. Sonra Ratbil, bu konuda kendisine tehdit eden mektup yazan Al-Hacac'tan korktuğu için onu teslim etti. İbn al-Ashath bir dağdan, denir ki bir çatıdan atıldı ve onu koruyanlar zincirlenip yere düştü ve öldü. Başını Al-Hacac'a getirdi. {cite:futuh-buldan-maarif-1407}
 
-## Uzlaşma
-Salih el-Haccac, Ratbil ile yedi yıl (veya söylendiğine göre dokuz yıl) boyunca ona saldırmayacağına dair bir anlaşma yaptı; bunun şartı ise Ratbil'in bundan sonraki her yıl dokuz yüz bin dirhem değerinde mal ödemesiydi. {cite:futuh-buldan-maarif-1407}
+## Barış
+El-Haccac, Ratbil ile barış yaptı; ancak yedi yıl boyunca, yani dokuz yıl boyunca ona saldırmayacağı ve ardından yılda dokuz yüz bin dirhem mal ödemesi şartıyla barış yaptı. {cite:futuh-buldan-maarif-1407}

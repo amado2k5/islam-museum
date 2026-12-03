@@ -2,16 +2,17 @@
 id: person/hanish-al-sanani
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/hanish-al-sanani.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/hanish-al-sanani.md}
 ---
-## Özet
-Hanesh ibn Abdullah al-San'ani, Ali ile Kufe'de birlikte olan bir Tabi'i, ölümünden sonra Mısır'a döndü ve el-Maqri'nin 'Nafh al-Tib'de {cite:nafh-tib-maqqari p.314} bahsettiği gibi Mısır'a döndü.
+
+## Genel Bakış
+Haneş bin Abdullah el-San'ani, Ali ile birlikte Kufe'de olan halefi, Ali'nin öldürülmesinden sonra Mısır'a geldi ve el-Maqri'nin "Nefh al-Tib"de bahsettiği gibi, Mısırlılardan biri olarak kabul edildi. {cite:nafh-tib-maqqari p.314}.
 
 ## Görevleri
-İbn el-Zubeyr ile birlikte Abdülmelik bin Mervan'a karşı duranlar arasındaydı, ancak Abdülmelik {cite:nafh-tib-maqqari p.314} onu affetti.
+O, İbn el-Zubeyr ile birlikte Abdülmelik ibn Mervan'a karşı isyan edenler arasındaydı ve Abdülmelik onu affetti. {cite:nafh-tib-maqqari p.314}.
 
 ## Endülüs
-Endülüs'e giren üçüncü Tabi'un olduğu söylenir. Zaragoza halkı, onun orada öldüğünü ve Doğu'ya dönmediğini iddia eder; mezarı ise kutsama aramasıyla iyi bilinir {cite:nafh-tib-maqqari p.314}.
+Endülüs'e giren üçüncü halife olduğu söylenir. Zaragoza halkı, onun aralarında öldüğünü ve Doğu'ya dönmediğini, mezarının iyi bilindiğini ve bereket aradığını iddia eder. {cite:nafh-tib-maqqari p.314}.
 
-Bunlar, 'qil' ve 'yaz' şeklinde iletilen raporlardır ve ek kaynaklar gerektirir.
+Bu raporlar "sözde" ve "iddia edilen" formatlarda sunulmakta ve ek kaynaklara ihtiyaç vardır.

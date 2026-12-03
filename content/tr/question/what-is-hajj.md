@@ -2,18 +2,18 @@
 id: question/what-is-hajj
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/question/what-is-hajj.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/question/what-is-hajj.md}
 ---
 
-## Kısa Cevap
-[[concept/five-pillars|İslam'ın beş şartından]] biridir {cite:sahih-al-bukhari 8}. [[passage/quran-3-97|Al-İmran 97'de]] belirtildiği gibi, bunu yapmaya gücü yetenler için Allah'ın bir hakkıdır.
+## Kısa cevap
+Hac, Mekke'deki Kutsal Ev'i ziyaret etmek ve belirli ritüelleri gerçekleştirmek amacıyla yapılır. Bu, bunlardan biridir [[concept/five-pillars|İslam'ın beş temel direği]] {cite:sahih-al-bukhari 8}. Bu bir görevdir, yolculuğu yapabilen Tanrı'ya borçlu bir görevdir, yani [[passage/quran-3-97|Al Omran 97]].
 
 ## Detaylı cevap
-[[passage/quran-22-27|Hac Suresi'nin 27. ayeti]], insanlara Hac çağrısı yapılmasını emretmektedir. Hac ibadeti belirli günlerde yerine getirilir ve Umre'den farklıdır; Umre'nin detayları [[practice/hajj|Hac'ın giriş bölümünde bulunmaktadır]].
+[[passage/quran-22-27|Hac Suresi 27]] Halk arasında Hac duyurulmasını ister. Ritüeller belirli günlerde yapılır ve Hac Umre'den farklıdır. Detayları girişte mevcuttur. [[practice/hajj|Hac]].
 
-## Neler sorulabilir?
-- Hac, maddi gücü olanlar için ömürde bir kez farzdır; güç ise hem fiziksel hem de maddi imkanları kapsar.
+## Takip Soruları
+- Hac, yapabilenler için hayatınızda bir kez karşılaşılan bir yükümlülüktür. Kapasite, fiziksel ve maddi yetenek içerir.
 
 ## Burada bahsedilmeyenler
-Hac ibadetinin ritüelleri, esasları ve yükümlülükleri ile bunlara ilişkin farklı görüşler, daha sonra fıkıh ve biyografi kitaplarından eklenecektir.
+Hac ritüelleri, ritüelleri ve görevleri ile çevrelerindeki okullar arasındaki farklar daha sonra fıkıh kitapları ve biyografilerden eklenecektir.

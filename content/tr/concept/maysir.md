@@ -2,8 +2,8 @@
 id: concept/maysir
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/maysir.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/maysir.md}
 ---
 ## Tanım
 Dilbilimde 'al-mayssar', Arap kumarında pençeli oynanmasını ifade eder ve 'al-nadd' (zar) olarak adlandırılır, her türlü kumar olarak kabul edilir. İbn Hajar al-Makki'ye göre her türlü kumardır; al-Muhalli'ye göre ise biçimi kazanmak ile borçlu olmak arasındaki tereddüttür. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15373}
@@ -31,3 +31,6 @@ Hukukçuların çoğu, açıkça ahlaksızlık yapan günahkarları, örneğin k
 
 ## Ceza
 Koruyucu, kolaylaştırılanlar da dahil olmak üzere günahları önlemeli ve sorumlu olduğu kanıtlananları te'zir etmelidir, çünkü ta'zir, her günaha bir hadd cezası veya kefaret olmadan uygulanır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15377}
+
+## İslami İçerik Ansiklopedisi'nde
+Kolaylaştırılmış kart, insanların parasının haksız yere tüketilmesi ve büyük günahlardan biri olan kumardır; bunu zaman ve emek tüketen, ülkeyi iş ve üretimden koparan günahkar bir hobi olarak tanımlar. {cite:islamenc 114/22501}

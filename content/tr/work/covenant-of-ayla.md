@@ -2,11 +2,11 @@
 id: work/covenant-of-ayla
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/work/covenant-of-ayla.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/work/covenant-of-ayla.md}
 ---
 ## Özet
-Peygamber'in Yahna ibn Ru'bah ve Ayla halkına, onların kara ve denizdeki gemi ve araçlarına, ayrıca Levant, Yemen ve deniz halkından yanlarında olanlara yazdığı bir güvenlik mektubu; onları Allah ve Muhammed'in sorumluluğuna yükler. Burada, aralarından bir olay çıkaran herkesin servetini kendisinden alıkoymayacağı ve istedikleri suyu ya da karadan ya da denizden istedikleri bir güzergahı alıkoymalarının caiz olmadığını belirtir. {cite:ibn-hisham-saqqa 4/169}
+Peygamber'in Raba'nın oğlu Yahya'ya ve Ayla halkına — kara ve denizdeki gemileri ve kervanları, Suriye, Yemen ve kıyıdan yanlarında olanlar — için yazılmış güvenli geçiş emri; onlara Allah'ın antını ve Muhammed'in antlaşmasını verir ve suç işleyenin servetini kurtaramayacağını, geldikleri sudan ya da karadan ya da denizden alıkoyamaz diye hüküm sürer. {cite:ibn-hisham-saqqa 4/169}
 
 ## Not
-İbn İshaq kitabın metninden alıntı yapar; burada yalnızca özeti korunur, çünkü metnin tamamı alıntı sınırını (kırk kelime) aşmaktadır. {cite:ibn-hisham-saqqa 4/169}
+İbn İshaq yazılı metni alıntılamaktadır; burada yalnızca özeti korunmuştur, çünkü tam metin alıntı sınırını (kırk kelime) aşmaktadır. {cite:ibn-hisham-saqqa 4/169}

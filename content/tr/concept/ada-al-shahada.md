@@ -2,8 +2,8 @@
 id: concept/ada-al-shahada
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/ada-al-shahada.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/ada-al-shahada.md}
 ---
 ## İfade Verme Kararı
 Tanıklık etmek, T-Talak ve Bakarah suresindeki ayetlere dayanan toplu bir yükümlülüktür; bu ayetler tanıklığın kurulmasını emreder ve davet sonrası bundan vazgeçmeyi yasaklamaz. Eğer biri bunu yerine getirirse, isteği diğerlerinden kaldırılır; çünkü amaç hakları korumaktır ve bu bazı tanıklar aracılığıyla sağlanır. Herkes reddederse, hepsi günahkârdır; El-Bakarah'ın 283. ayetinde gizlenmeyi yasaklayan ve tanıklık bir güven olduğu için talep üzerine yapılmalıdır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1989}
@@ -18,3 +18,6 @@ Bazı hukukçular, hakim adil değilse ödemenin zorunlu olmadığını söylemi
 ## Nasıl yapılır: İfadeyi telaffuz et
 Tanıklık terimi, hukukçuların çoğunluğuna göre icrada değerlendirilir. Tanık şöyle der: Tanıklık fiilin türetildiği bir fiil isimidir ve başka kelimelerden türetilemeyen bir anlamı olduğu için şu ve şu şeyi kabul ettiğine tanıklık ederim. Eğer şöyle der: Biliyorum, ya da eminim, ya da biliyorum, kabul edilmez ve tanıklığı kabul edilmez. Bazı Malikilere göre, belirli bir biçim gerekmez; bunun yerine, tanığın tanıklık ettiği şeyi bildiğini gösteren şeye bağlıdır, örneğin 'Şunu gördüm ya da şunu duydum' demek ki bu en açık görüştür. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1990}
 Dayanıklılık ve performans koşulları "Sertifika" girişinde detaylandırılmıştır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1990}
+
+## İslami İçerik Ansiklopedisi'nde
+Kart, hakları koruduğu için kelimenin güvenilirliğinden gerçeğin tanıklığı olarak kabul edilir ve kişiye bildiklerini şahsen söylemek, ister işiterek, ister görmek, ister başkası tarafından anlatmak olarak tanımlanır; buna tanıklık olarak adlandırılır. {cite:islamenc 114/22451}

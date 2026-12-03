@@ -2,41 +2,44 @@
 id: person/al-darimi
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
 status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/al-darimi.md}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/al-darimi.md}
 ---
 ## Özet
-Ebu Muhammed Abdullah ibn Abdülrahman ibn el-Fadl ibn Bahram ibn Abd al-Samad al-Tamimi el-Darimi el-Samerkendi, [[place/samarqand|Semerkandlı]] bir ezberci ve Sünan el-Darimi olarak bilinen Musned [[work/sunan-al-darimi|'in yazarıdır]]. {cite:musnad-darimi-tasil-2015 p. 20} El-Suyuti, Halifelerin Tarihi'nde el-Mu'tazz döneminde öldüğünü belirtir. {cite:tarikh-khulafa-minhaj-1434 p. 559}
+أبو محمد عبد الله بن عبد الرحمن بن الفضل بن بهرام بن عبد الصمد التميمي الدارمي السمرقندي، حافظ من أهل [[place/samarqand|سمرقند]]، صاحب [[work/sunan-al-darimi|المسند]] المعروف بسنن الدارمي. {cite:musnad-darimi-tasil-2015 p. 20} ويذكر السيوطي في تاريخ الخلفاء أنه مات في أيام المعتز. {cite:tarikh-khulafa-minhaj-1434 p. 559}
 
-## Soy Geçmişi
-Al-Tamimi Tamim'e, Al-Darimi ise Banu Darim bin Malik bin Hanzala bin Zayd Manat bin Tamim'e atfedilir, Al-Sam'ani'nin dediği gibi. {cite:musnad-darimi-tasil-2015 p. 21} Mughaltay, Yahya bin Badr Al-Samarqandi'den onun "özgürleşenleri" olduğunu bildirir. {cite:musnad-darimi-tasil-2015 p. 21}
+## النسب
+التميمي نسبة إلى تميم، والدارمي نسبة إلى بني دارم بن مالك بن حنظلة بن زيد مناة بن تميم، كما يقول السمعاني. {cite:musnad-darimi-tasil-2015 p. 21} وينقل مغلطاي عن يحيى بن بدر السمرقندي أنه كان «مولى لهم». {cite:musnad-darimi-tasil-2015 p. 21}
 
-## Doğum, Erken Yaşam ve Yolculuk
-İshaq bin İbrahim el-Varrak ondan rivayet etmiştir: İbn Mübarek'in öldüğü yıl, yüz seksen birinci yılda doğdum. {cite:musnad-darimi-tasil-2015 p. 23} İbrahim bin Abdurrahman adında bir kardeşi vardı, hadis bilgisi vardı ve yanında gömüldü. {cite:musnad-darimi-tasil-2015 p. 23-24} El-Hatib onu "hadislerde gezginlerden biri ve hadisleri toplayıp ezberlediği şeklinde tanımlar." {cite:musnad-darimi-tasil-2015 p. 24} () Araştırmacılar, İbn el-Cevzi'den Usman ibn Ceble ve Muhammed ibn Salam'dan Horasan'da, Irak'ta Ubeydullah ibn Musa, Ebu Nu'eym ve Ruh'tan; Mısır'da Seyid ibn Ebi Maryam'tan; Hicaz'da el-Humaydi ve İbn Ebi Uways'ten; Levant'ta ise Muhammed ibn Yusuf el-Firyabi, Ebu el-Yaman ve Ebu Müşir'den duyduğunu bildirmiştir. {cite:musnad-darimi-tasil-2015 p. 25}
+## المولد والنشأة والرحلة
+روى عنه إسحاق بن إبراهيم الوراق قوله: ولدت في سنة مات ابن المبارك، سنة إحدى وثمانين ومئة. {cite:musnad-darimi-tasil-2015 p. 23} وكان له أخ اسمه إبراهيم بن عبد الرحمن، له معرفة بالحديث، دُفن إلى جنبه. {cite:musnad-darimi-tasil-2015 p. 23-24} ويصفه الخطيب بأنه «أحد الرحالين في الحديث والموصوفين بجمعه وحفظه». {cite:musnad-darimi-tasil-2015 p. 24} وينقل المحققون عن ابن الجوزي أنه سمع بخراسان من عثمان بن جبلة ومحمد بن سلام، وبالعراق من عبيد الله بن موسى وأبي نعيم وروح، وبمصر من سعيد بن أبي مريم، وبالحجاز من الحميدي وابن أبي أويس، وبالشام من محمد بن يوسف الفريابي وأبي اليمان وأبي مسهر. {cite:musnad-darimi-tasil-2015 p. 25}
 
-## Yaşlılar ve Öğrenciler
-Dar-al-Ta'sil'in editörleri, 'Musnad'da rivayet ettiği öğretmenlerini takip etti; iki yüz on bir şeyhi ulaştılar; bunların çoğu Muhammed bin Yusuf el-Firyabi (269 hadis), ardından Yezid ibn Harun (194 hadis) tarafından rivayet edildi. {cite:musnad-darimi-tasil-2015 p. 26} [[person/al-bukhari|El-Buhari]], 'El-Cami' dışında ondan [[person/muslim-ibn-al-hajjaj|rivayet etti; Müslim]], [[person/abu-dawud-al-sijistani|Ebu Davud]], [[person/al-tirmidhi-muhammad-ibn-isa|El-Tirmidi]], [[person/baqi-ibn-makhlad|Baqi ibn Mukhlad]] al-Andalusi, [[person/abu-zura-al-razi|Ebu Zur'ah al-Razi]], Musnad'ın rivayetçisi İsa ibn Ömer el-Samarkendi ve diğerleri de ondan rivayet etti. {cite:musnad-darimi-tasil-2015 p. 28-29}
+## الشيوخ والتلاميذ
+تتبع محققو دار التأصيل شيوخه الذين روى عنهم في «المسند» فبلغوا مئتين وأحد عشر شيخاً، أكثرهم رواية محمد بن يوسف الفريابي ⁦(269 حديثاً)⁩ ثم يزيد بن هارون ⁦(194 حديثاً)⁩. {cite:musnad-darimi-tasil-2015 p. 26} وروى عنه [[person/al-bukhari|البخاري]] في غير «الجامع»، و [[person/muslim-ibn-al-hajjaj|مسلم]]، و [[person/abu-dawud-al-sijistani|أبو داود]]، و [[person/al-tirmidhi-muhammad-ibn-isa|الترمذي]]، و [[person/baqi-ibn-makhlad|بقي بن مخلد]] الأندلسي، و [[person/abu-zura-al-razi|أبو زرعة الرازي]]، وعيسى بن عمر السمرقندي راوي «المسند» عنه، وغيرهم. {cite:musnad-darimi-tasil-2015 p. 28-29}
 
-## Bilginlerin övgüsleri
-- [[person/ahmad-ibn-hanbal|Ahmed ibn]] Hanbal: "Güvenilir ve ek"; ve ezberlemenin sadece dört Horasanlı kişiyle, el-Darimi dahil olmak üzere, olduğunu söyledi ve ona "O ustayı takip et" diyerek öğüt verdi. {cite:musnad-darimi-tasil-2015 p. 29-30}
-- Muhammed bin Beşar: Dünyanın dört ezbercisi: Ebu Zur'ah Rayy'de, Müslüman Nişapur'da, El-Darimi Semerkant'ta ve El-Buhari Buhari'de. {cite:musnad-darimi-tasil-2015 p. 31}
-- Ebu Hatim el-Razi: 'Zamanının İmamı' ve 'onları Horasan'ın alimleri arasında yerleştirdi. {cite:musnad-darimi-tasil-2015 p. 31}
-- Ebu Zur'ah al-Razi: Onu kimse tanımladı ve görmedi, sadece el-Darimi dışında tarif edilenin altında olduğunu söyledi, çünkü anlatılanların ötesinde gördü. {cite:musnad-darimi-tasil-2015 p. 31}
-- İbn Hibban: Ezberleyicilerden ve dindarlardan biriydi, kasabasında Sünnet'i açıkça ilan etti ve insanları ona çağırdı. {cite:musnad-darimi-tasil-2015 p. 32}
+## ثناء العلماء
+- [[person/ahmad-ibn-hanbal|أحمد بن حنبل]]: «ثقة وزيادة»؛ وقال إن الحفظ انتهى إلى أربعة من أهل خراسان منهم الدارمي، وأوصى به قائلاً: «عليك بذاك السيد». {cite:musnad-darimi-tasil-2015 p. 29-30}
+- محمد بن بشار: حفاظ الدنيا أربعة: أبو زرعة بالري، ومسلم بنيسابور، والدارمي بسمرقند، والبخاري ببخارى. {cite:musnad-darimi-tasil-2015 p. 31}
+- أبو حاتم الرازي: «إمام أهل زمانه»، و«أثبتهم» بين علماء خراسان. {cite:musnad-darimi-tasil-2015 p. 31}
+- أبو زرعة الرازي: ما وُصف له رجل فرآه إلا كان دون ما وُصف إلا الدارمي، فإنه رآه فوق ما وُصف. {cite:musnad-darimi-tasil-2015 p. 31}
+- ابن حبان: من الحفاظ المتقنين وأهل الورع، أظهر السنة في بلده ودعا الناس إليها. {cite:musnad-darimi-tasil-2015 p. 32}
 
-## İnanç ve doktrin
-El-Lalakai onu Sünnet imamları arasında ve Kur'an'ın yaratılmadığı, Tanrı'nın sözü olduğunu, iman artıp azaldığını söyleyenler arasında anar. El-Dhahabi, onun nitelikleri ve yüceltmeyi yorumlamayan ve inanmayanlar arasında olduğunu söyler. {cite:musnad-darimi-tasil-2015 p. 33} El-Dhahabi onun "bilginin bir taşıyıcısı, gayretli ve taklit etmeyen biri" olduğunu söyler. Araştırmacılar, Hanbali Tebakat'ta İbn Ebi Ya'la'nın anılmasının onun Ahmed'in takipçisi olduğu anlamına gelmediğini, aksine ondan rivayet edildiğini düşünür. {cite:musnad-darimi-tasil-2015 p. 33-34}
+## العقيدة والمذهب
+يذكره اللالكائي في أئمة السنة، وفيمن قالوا إن القرآن كلام الله غير مخلوق وإن الإيمان يزيد وينقص، ويقول الذهبي إنه ممن لا يتأول ويؤمن بالصفات والعلو. {cite:musnad-darimi-tasil-2015 p. 33} ويقول الذهبي إنه «كان من أوعية العلم، يجتهد ولا يقلد»، ويرى المحققون أن ذكر ابن أبي يعلى له في طبقات الحنابلة لا يعني أنه كان مقلداً لأحمد، وإنما روى عنه. {cite:musnad-darimi-tasil-2015 p. 33-34}
 
-## Yargı
-Semerkand'ı yönetti ama reddetti, bu yüzden sultan onu devralmakta ısrar etti, bir davada karar verdi ve ardından istifa etti ve affedildi. {cite:musnad-darimi-tasil-2015 p. 34}
+## القضاء
+استُقضي على سمرقند فأبى، فألحّ عليه السلطان حتى تقلّده، فقضى قضية واحدة ثم استعفى فأُعفي. {cite:musnad-darimi-tasil-2015 p. 34}
 
-## Eserleri
-Onun için bahsedilenler azdır: "El-Musnad", "Sunan" olarak adlandırılan, Ahmed bin Sayyar ve El-Hatib tarafından kendisine atfedilen ancak bulunmayan "Tefsir" ve El-Hatib tarafından ona atfedilen "El-Cami". Araştırmacılar, "mustahada ve mu'hacira orucu" ifadesinin ona atfedilmesinin yanlış bir anlama olduğunu düşünürler, çünkü bu kelime Ebu el-Faraj el-Darimi el-Şafii'ye (ö. 449 Hicri) aittir. {cite:musnad-darimi-tasil-2015 p. 35}
+## المصنفات
+ما ذُكر له قليل: «المسند» ويسمى «السنن»، و«التفسير» الذي نسبه إليه أحمد بن سيار والخطيب ولم يوقف عليه، و«الجامع» الذي نسبه إليه الخطيب؛ ويرى المحققون أن نسبة «صوم المستحاضة والمتحيرة» إليه وهم، لأنه لأبي الفرج الدارمي الشافعي ⁦(ت 449هـ)⁩. {cite:musnad-darimi-tasil-2015 p. 35}
 
-## Ölüm
+## الوفاة
 :::perspectives
-- **Sünni: Ahmed ibn Sayyar, El-Hatib tarafından düzeltilmiş, benzer şekilde Makki ibn Mahan ve İbn Hibban da öyledir**: 255 Hicri yılında, Esr namazından sonra Tarviye gününde öldü ve Araf günü, yani Cuma gününde defnedildi. Yetmiş beş yaşındaydı. {cite:musnad-darimi-tasil-2015 p. 36}
-- **Sünni: Yahya ibn Badr el-Samarqandi**: 254 H Cuma günü, Arafat gününden sonra onun için dua etti. {cite:musnad-darimi-tasil-2015 p. 36}
+- **Sunni: أحمد بن سيار، وصوّبه الخطيب، وبنحوه مكي بن ماهان وابن حبان**: توفي سنة خمس وخمسين ومئتين يوم التروية بعد العصر، ودفن يوم عرفة وكان يوم جمعة، وهو ابن خمس وسبعين سنة. {cite:musnad-darimi-tasil-2015 p. 36}
+- **Sunni: يحيى بن بدر السمرقندي**: صلّى عليه بعد الجمعة يوم عرفة سنة أربع وخمسين ومئتين. {cite:musnad-darimi-tasil-2015 p. 36}
 :::
-İshaq ibn Ahmed ibn Khalaf, [[person/al-bukhari|el-Buhari]] 'nin ölüm ilanını aldığında başını eğdiğini, toparlandığını, gözyaşlarının aktığını ve sevdiklerinin kaybı hakkında bir ayet okuduğunu anlatır. {cite:musnad-darimi-tasil-2015 p. 36}
+ويروي إسحاق بن أحمد بن خلف أن [[person/al-bukhari|البخاري]] لما ورد عليه نعيه نكّس رأسه واسترجع وسالت دموعه، وأنشد بيتاً في فقد الأحبة. {cite:musnad-darimi-tasil-2015 p. 36}
+
+## İslami İçerik Ansiklopedisi'nde
+تذكر البطاقة أنه أبو محمد عبد الله بن عبد الرحمن بن الفضل التميمي الدارمي السمرقندي الحافظ الإمام، وُلد عام 181 وكان من الحفاظ المتقنين وأهل الورع {cite:islamenc 108/10356}.

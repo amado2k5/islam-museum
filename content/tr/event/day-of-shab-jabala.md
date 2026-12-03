@@ -2,14 +2,14 @@
 id: event/day-of-shab-jabala
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/day-of-shab-jabala.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/event/day-of-shab-jabala.md}
 ---
-## Özet
-Şa'b Cibla günü, İslam'dan önceki Arap günlerinden biriydi; Banu Temim, Banu Kilab ve onun halkı arasında. [[person/laqit-ibn-zurara|Tamim ve Rabab üzerinde]] Lakit bin Zurara tarafından tanıklık edilmiştir. {cite:ansab-al-ashraf p. 30-31}
+## Genel Bakış
+Dağlarda Şabat Günü, İslam'dan kısa bir süre önce, Banu Tamim, Banu Kilab ve onların halkı arasında gerçekleşen Arap günlerinden biridir. [[person/laqit-ibn-zurara|Ben Zurara'yı buldum]] Bunu Tamim ve El-Rabab saflarında gördüm. {cite:ansab-al-ashraf p. 30-31}
 
-## Haberler
-Al-Baladhuri, 'Ensab al-Ashraf'ta bir Khosrow'un altın eyerinden yapılmış bir eyer giyerek brokardan kurutulmuş bir eyerin yanına yaklaştığını ve ilk kuruyan Arap olduğunu belirtir. Sonra [[person/shurayh-ibn-al-ahwas|Shurayh ibn al-Ahwas ile]] tartıştı ve atı onu kürekle bıçakladı, bu da onun yere düşmesine neden oldu. Eşi Dakhtnus bint al-Nu'man'ı hatırlerken öldü ve Banu Abs onu ölüyken vurdu. {cite:ansab-al-ashraf p. 30-31}
+## Hesap
+Al-Baldhuri, "Al-Assab Al-Ashraf"ta Laqit'in brokarla kaplı kahverengi bir atın üzerinde geldiğini, Khusraw'ın eyerlerinden yapılmış altın kaplamalı bir eyer giydiğini ve brokarla örtülen ilk Arap olduğunu anlatır. Sonra aralarında bir düello gerçekleşti ve [[person/shurayh-ibn-al-ahwas|Şurayh bin el-Ahvas]]. Bir Lakit atı kıyıdan düştü ve bir köpekbalığı tarafından bıçaklandı, ta ki yaralanana kadar. Eşi Daqtnus'u, al-Nu'man'ın kızını anarken öldü ve ölümünden sonra Banu Abs tarafından vuruldu. {cite:ansab-al-ashraf p. 30-31}
 
 ## Tarihçe
-Bugün için doğrulanmış bir tarih yok. {cite:ansab-al-ashraf p. 30} Ek kaynak gerekiyor.
+Bu gün için belgelenmiş bir tarih yok. Ek bir kaynak gerekiyor. {cite:ansab-al-ashraf p. 30}

@@ -2,17 +2,16 @@
 id: person/busbuhra-ibn-saluba
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/busbuhra-ibn-saluba.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/busbuhra-ibn-saluba.md}
 ---
+## Ikhtisar
+Bousbahra bin Saluba, seorang pria dari Banguia, yang disebutkan oleh Baldhouri dalam laporan perdamaiannya. {cite:futuh-buldan-maarif-1407 p.342}
 
-## Ringkasan
-Basbahri ibn Saluba adalah seorang pria dari Banqia, yang disebutkan oleh al-Baladhuri dalam berita perdamaian di negara itu. {cite:futuh-buldan-maarif-1407 p.342}
+## Perdamaian Panqia
+Al-Baldhouri menceritakan bahwa ia pergi ke [[person/jarir-ibn-abd-allah-al-bajali|Jarir bin Abdullah Al-Bajali]] Atas nama rakyat Panicia, ia meminta maaf atas pertempuran dan menawarkan perdamaian. Jarier berdamai dengannya sebagai imbalan seribu dirham dan Tyalisan. {cite:futuh-buldan-maarif-1407 p.342} lihat [[event/baniqya-sulh|Perdamaian Panqia]].
 
-## Perdamaian Banqia
-Al-Baladhuri menceritakan bahwa ia pergi kepada [[person/jarir-ibn-abd-allah-al-bajali|Jarir ibn Abdullah al-Bajali]] atas nama rakyat Banqia, sehingga ia meminta maaf atas pertempuran dan menawarkan perdamaian. Ia berdamai dengannya dengan seribu dirham dan satu tillsan. {cite:futuh-buldan-maarif-1407 p.342} Lihat [[event/baniqya-sulh|perjanjian Banqia]].
-
-Khalid menulis surat kepadanya dan mengalamatkan al-Taylsan kepada [[person/abu-bakr|Abu Bakr]], yang memberikannya kepada al-Husayn ibn Ali. {cite:futuh-buldan-maarif-1407 p.342}
+Khalid menulis surat kepadanya, dan Tayalisan mengirim ke [[person/abu-bakr|Abu Bakr]], yang memberikannya kepada Husayn ibn Ali. {cite:futuh-buldan-maarif-1407 p.342}
 
 ## Catatan
-Data tidak mencakup tahun lahir atau kematian; sumber tambahan diperlukan.
+- Data tersebut tidak mencatat tahun kelahiran atau kematian mereka, yang memerlukan sumber tambahan.

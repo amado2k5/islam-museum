@@ -2,19 +2,19 @@
 id: person/abu-l-fawaris-al-qarmati
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/abu-l-fawaris-al-qarmati.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/abu-l-fawaris-al-qarmati.md}
 ---
-## Özet
-Ebu el-Fawaris el-Karmati Kufa bölgesinden getirilen bir adamdı ve [[person/al-mutadid|Al-Mu'tadid]] onun idamını emretti. {cite:muruj-al-dhahab p. 629-630}
+## Genel Bakış
+Kufe bölgesinden gelen Abu al-Fawaris al-Qarmati, [[person/al-mutadid|saldırgan]] Öldürmeyi o emretti. {cite:muruj-al-dhahab p. 629-630}
 
-## Cezası
-Elleri ve ayakları kesildi, hizmetçinin hizmetkârının yanında çarmıha gerildi, ardından kiliselere doğru döndü. {cite:muruj-al-dhahab p. 629-630}
+## Ceza
+Elleri ve ayakları kesildi ve hizmetçi Wasif'in yanında çarmıha gerildi, ardından kilise alanına götürüldü. {cite:muruj-al-dhahab p. 629-630}
 
-## Dönüş haberi
-Halk, onu öldürmeye gelenlere kırk gün sonra döneceğini söylediği söylentilerini yaydı. İnsanlar tahtasının altında toplanıp günleri saydı ve savaştı, ta ki dağılmaya çağrılana kadar. {cite:muruj-al-dhahab p. 629-630}
+## Dönüş raporu
+Halk, cinayetine katılanlara kırk gün içinde döneceğini söylediğini kamuoyuna bildirdi. Kalabalıklar onun haçının altında toplanıp günleri saydı ve dağılmaları emredilene kadar kendi aralarında kavga ettiler. {cite:muruj-al-dhahab p. 629-630}
 
-Al-Mas'udi'nin kamuoyundan alıntıladığı ve burada doğrulamadığı şey budur.
+Bu, Al-Mas'udi'nin genel halktan anlattığı şeydir ve burada doğrulanmamıştır.
 
-## Kaynağa ihtiyaç duyulan
-Tam adı ve çağrı bilgileri ek kaynaklara ihtiyaç duyuyor.
+## Araştırmacılar İçin Notlar
+- Tam adı ve çağrı bilgileri ek kaynaklara ihtiyaç duyuyor.

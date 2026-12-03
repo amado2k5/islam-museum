@@ -2,17 +2,17 @@
 id: question/why-face-mecca-in-prayer
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-23, source: content/ar/question/why-face-mecca-in-prayer.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/question/why-face-mecca-in-prayer.md}
 ---
 
-## Kısa Cevap
-Müslümanlar, Mekke'deki Kabe'ye dua ederler; burası Kudüs'te namaz kılmak için ilk kıbleydi, Kabe'ye dönüştürülmeden önce.
+## Kısa cevap
+Müslümanlar namaz sırasında Mekke'de Kabe'ye bakarlar. İlk nama yönü Kudüs'e yöneldi, ardından Kabe'ye döndü.
 
 ## Detaylı cevap
-Müslümanlar Mekke'deki Büyük Camii'deki Kabe'ye doğru dua ederler ve bu yöne Kıble denir ve şu şekilde bilinir [[place/mecca|Mekke]].
-Geleneklere göre, ilk kıble Kudüs'e doğruydu, ardından girişte görüldüğü gibi Kabe'ye dönüştü [[place/jerusalem|Kudüs]].
-Kıble'nin namazdaki hükümlerinin ayrıntıları ve bunların nasıl belirleneceği girişte sunulmaktadır [[practice/salah|Dua]].
+Müslümanlar namaz sırasında Mekke'deki Büyük Camii'de Kabe'ye bakarlar. Bu yönelim Kıble olarak adlandırılır ve şu şekilde bilinir [[place/mecca|Mekke]].
+Geleneklere göre, ilk kıble Kudüs'e bakıyordu, sonra giriş olarak Kabe'ye dönüştürüldü [[place/jerusalem|Kudüs]] Gidiyor.
+Kıble ile ilgili namazdaki kurallar ve bunun nasıl belirleneceği girişte açıklanmıştır [[practice/salah|Dua]].
 
 ## Burada bahsedilmeyenler
-Detaylar ve anlaşmazlıklar bağlantılı girdilere eklenir.
+Detaylar ve tutarsızlıklar ilgili maddelere eklenmiştir.

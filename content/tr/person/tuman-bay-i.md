@@ -2,12 +2,18 @@
 id: person/tuman-bay-i
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/tuman-bay-i.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/tuman-bay-i.md}
 ---
 
-## Al-Adil Kralı Tuman Bey I
+## الملك العادل طومان باي الأول
 
-Adil kral Seyfeddin Tuman Bey, Kaitbay Memlükleri'nin seçkin isimlerinden biriydi. Levant'ta galip geldi, ardından Jan Balat tahttan indirildikten sonra Sultanlığa bağlılık yemini etti ve dokuz yüz altı {cite:shadharat-dhahab p. 443} yılının on sekizinci Cumada'l-Akhirah Cumartesi öğleden sonra yatağına oturdu.
+كان الملك العادل سيف الدين طومان باي من أعيان مماليك قايتباي. تغلب في الشام، ثم بُويع بالسلطنة بعد خلع جان بلاط، وجلس على السرير بعد ظهر يوم السبت ثامن عشر جمادى الآخرة سنة ست وتسعمائة {cite:shadharat-dhahab p. 443}.
 
-Levant'ta onu yendiği zamandan itibaren süresi dört ay on beş gün, dağ kalesine bağlılık yemini ettiği andan itibaren ise üç ay yirmi üç gündü. Adiliyya okulunu inşa etti ve Bab al-Nasr dışında gömdü. Sonra askerler ona saldırdı ve öldürdü {cite:shadharat-dhahab p. 443}. Kaynak, hikaye bitmeden önce 904 yılına ait biyografisini alıntıladı ve ardışık sultanlarla birlikte dolaşıma soktu.
+وكانت مدته من حين تغلبه بالشام أربعة أشهر وخمسة عشر يوماً، ومن حين بيعته بقلعة الجبل ثلاثة أشهر وثلاثة وعشرون يوماً. وبنى مدرسة العادلية وتربته خارج باب النصر. ثم هجم عليه العسكر وقتلوه {cite:shadharat-dhahab p. 443}. وقد أورد المصدر ترجمته تحت سنة أربع وتسعمائة قبل انقضاء القصة، وتداولها مع ذكر السلاطين المتعاقبين.
+
+## عند ابن العماد: «شذرات الذهب»، الطبعة المحققة
+
+يورد ابن العماد ترجمته، في طبعة محققة من الكتاب، في وفيات سنة خمس وتسعمائة، باسم الملك العادل سيف الدين طومان باي. {cite:shadharat-dhahab vol. 10 p. 39} ويقول إنه كان من أعيان مماليك قايتباي، وإنه «بويع بالسلطنة بعد خلع جان بلاط الآتي ذكره في السنة التي بعد هذه، في الشام، وجلس على السرير بعد ظهر يوم السبت ثامن عشري جمادى الآخرة من هذه السنة»، مع إحالة إلى [[person/jan-balat|جان بلاط]]. {cite:shadharat-dhahab vol. 10 pp. 39-40} والنص هنا «ثامن عشري» أي الثامن والعشرون، بينما يقرأ الموجز أعلاه، عن طبعة أخرى، «ثامن عشر» وسنة ست وتسعمائة. {cite:shadharat-dhahab vol. 10 p. 40}
+
+ويقول إن مدته من حين تغلبه بالشام أربعة أشهر وخمسة عشر يوماً، ومن حين بويع بقلعة الجبل ثلاثة أشهر وثلاثة وعشرون يوماً، وإنه بنى المدرسة العادلية وتربته خارج باب النصر، ثم هجم عليه العسكر وقتلوه، ويعزو ذلك إلى «نزهة الناظرين». {cite:shadharat-dhahab vol. 10 p. 40} وفي الكتاب نفسه، في ترجمة جان بلاط تحت سنة ست وتسعمائة، أن جان بلاط تسلطن في ضحوة يوم الاثنين ثاني ذي القعدة سنة خمس وتسعمائة، وأنه أقام نصف سنة وستة عشر يوماً، فلا يتفق وضع ترجمة طومان باي تحت سنة خمس وتسعمائة مع ذلك، ولا يفصل المتحف في الأمر. {cite:shadharat-dhahab vol. 10 p. 41}

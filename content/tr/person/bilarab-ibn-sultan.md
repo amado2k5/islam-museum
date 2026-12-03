@@ -2,11 +2,11 @@
 id: person/bilarab-ibn-sultan
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/bilarab-ibn-sultan.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/bilarab-ibn-sultan.md}
 ---
 ## Genel Bakış
-Umman'daki üçüncü Ya'aruba imamı Balarab bin Sultan bin Saif bin Malik Al-Ya'rubi. Al-Zarkali onu Ahl al-Sunnah'tan bağımsız bir okul olan İbadi mezhebine ait olarak tanımlar ve 1104 Hicri'de, yani 1693 M.S. {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 73} yılında öldüğünü belirtir.
+Belarabi bin Sultan bin Saif bin Malik Al-Ya'rubi, Umman'daki üçüncü Yarubi imamıydı. Al-Zariqili onu Sünni çoğunluktan farklı bir okul olan İbadi arasında sınıflandırdı ve 1104 Hicri 1693 yılında öldüğünü belirtti {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 73}.
 
-## Biyografisi
-Babası 1091 Hicri yılında, babasının ölüm gününde Nizwa'da ona bağlılık yemini etti ve doğru atalarının geleneklerini kararlılık ve adaletle takip etti {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 73}. Sonra kardeşi Saif bin Sultan ile arasında bir anlaşmazlık çıktı, Saif onunla savaştı ve Saif, Yabrin kalesi hariç tüm Umman'daki kaleleri ele geçirdi, kardeşi Balarab'ı kuşattı ve kuşatma sırasında Balarab'da öldü {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 73}. El-Zerkali onun bir hukukçu, edebi bir figür olduğunu ve iyi şiirlere sahip olduğunu söylemiştir {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 73}.
+## Karar
+Babası 1091 Hicri'de öldüğü gün, bir hevesle sadakat yemini etti ve doğru atalarının yollarını kararlılık ve adaletle takip etti. {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 73}. Daha sonra kardeşi Saif bin Sultan ile bir anlaşmazlık çıktı; Sabır onunla savaştı ve Umman'daki Yabrin hariç tüm kaleleri ele geçirdi; Belarbi kuşatma sırasında öldü {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 73}. Al-Zarkali, kendisinin iyi şiirler yazan bir hukukçu ve edebiyat insanı olduğunu ekliyor {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 73}.

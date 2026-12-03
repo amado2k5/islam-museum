@@ -2,11 +2,11 @@
 id: event/rumi-meets-shams-al-din-642
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/rumi-meets-shams-al-din-642.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/event/rumi-meets-shams-al-din-642.md}
 ---
 ## Özet
-30 Kasım 642 Hicri / 1244 M.S.'de Celaleddin, [[place/konya|Konya]] yollarında gezgin derviş [[person/shams-tabrizi|Şemseddin el-Tebrizi ile]] karşılaştı. Bu, hayatında dönüm noktasıydı: Şems'in baskın kişiliği ona ilahi ihtişam ve güzelliğin sırlarını ortaya çıkardı. {cite:britannica-rumi}
+30 Kasım 642/1244'te Celaleddin, Konya sokaklarında Tebriz'den gezgin derviş Şemseddin ile karşılaştı—hayatında belirleyici bir andı; çünkü Şems'in ezici kişiliği ona ilahi büyüklük ve güzelliğin sırlarını ortaya çıkardı. {cite:britannica-rumi}
 
-## Paradoks ve dönüş
-İki mistik aylarca birlikte yaşadı, Celaleddin ve takipçilerini ihmal ettiler; ta ki aralarındaki kıskançlar Şems tarafından Şubat 643 Hicri / 1246 yılında şehri terk etmeye zorlanana kadar; Celaleddin'in kalbi kesildi ve [[person/sultan-walad|Levant'tan doğan en büyük oğlu Sultan]] sonunda ona geri döndü. {cite:britannica-rumi}
+## Kalkış ve dönüş
+İki Sufi aylarca birlikte yaşadı, Celaleddin öğrencilerini ve ailesini ihmal etti, ta ki kıskançlık nedeniyle Şems'teki maiyeti Şubat 643/1246'da şehri terk edene kadar; Rumi derinden üzüldü ve sonunda en büyük oğlu Ulad Şems Sultanı'nı Suriye'den geri aldı. {cite:britannica-rumi}

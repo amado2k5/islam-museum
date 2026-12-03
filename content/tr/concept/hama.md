@@ -2,15 +2,15 @@
 id: concept/hama
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/hama.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/hama.md}
 ---
 
 ## Özet
-İslam öncesi halkın inançlarından biri, mühürlenmiş nektarın Tari ve Enfeksiyon ile birlikte kabul edildiğiydi [[concept/tiyara|: İntikamı alınmadıkça öldürülen kişinin]] bedeninde dinlenmeyeceğine ve ruhunun bir baykuşa, yani çölde uçan bir baykuşa dönüşeceğine inanırlardı; 'Yankı Yankısı' ya da 'Bana su ver, bana su ver' diyordu. İntikamını aldığında dinlenir ve dinlenirdi {cite:mubarakpuri-raheeq p.38} {cite:sahih-al-bukhari 2/851-857}.
+Hamah, mühürlü nektarda bahsedilen İslam öncesi inançlardan biridir [[concept/tiyara|Warner'ı Almak (Tiara)]] Ve enfeksiyon. Öldürülen adamın kanının intikamını alana kadar kendini rahat hissetmeyeceğine ve ruhunun önemli bir baykuş haline geleceğine, vahşi doğada uçup "Sadah, Sadah" ya da "Bırak içmeme izin ver, içmeme izin ver" diye bağıracağına inanıyorlardı. Onun için intikam alındığında, mesele çözülecek ve sona erecek {cite:mubarakpuri-raheeq p.38} {cite:sahih-al-bukhari 2/851-857}.
 
 ## Burada bahsedilmeyenler
-Hadis 'Bulaşma yoktur, tuzak yoktur, önem yoktur' ve açıklamaları girişlerde.
+Kendi girişlerinde "Bulaşıcı yok, fedhir yok, koruyucu yok" hadisi ve yorumlarını sunacak.
 
 ## Genç ziyaretçiler için
-Kurbanın ruhunun intikam arayan bir kuş olacağına inanıyorlardı, bu yüzden İslam bu inancı kaldırdı.
+Kurbanın ruhunun intikam isteyen bir kuşa dönüştüğüne inanıyorlardı. İslam bu inancı kaldırdı.

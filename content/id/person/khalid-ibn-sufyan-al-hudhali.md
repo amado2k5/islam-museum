@@ -2,13 +2,13 @@
 id: person/khalid-ibn-sufyan-al-hudhali
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/khalid-ibn-sufyan-al-hudhali.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/khalid-ibn-sufyan-al-hudhali.md}
 ---
 
-## Ringkasan
-Seorang pria dari [[group/hudhayl|Hudhayl berkata]] tentang dirinya bahwa Nabi memberitahu Abdullah ibn Anis bahwa ia mendengar orang-orang dikumpulkan untuk menyerangnya saat ia berada di pohon palem atau di 'Arna. {cite:ibn-hisham-saqqa 4/267} [[person/abdullah-ibn-unays|Abdullah ibn Anis pergi menemuinya]] sendirian dan menemukannya di padang rumput mereka mengunjungi tempat tinggal mereka. Ia menganggap dirinya sebagai milik Khuza'ah dan mengatakan bahwa ia mendengar tentang pertemuan Muhammad dan datang bersamanya. Ia berjalan bersamanya sampai Muhammad berhasil membunuhnya dengan pedang dan pergi. Ketika ia datang ke hadapan Nabi, ia memberinya [[object/staff-of-abdullah-ibn-unays|tongkat]]; lihat [[event/killing-of-khalid-ibn-sufyan-al-hudhali|laporannya]]. {cite:ibn-hisham-saqqa 4/267} {cite:ibn-hisham-saqqa 4/268}
+## Ikhtisar
+Pria dari [[group/hudhayl|Hadayel]], yang memberitahu Nabi Abdullah ibn al-Anais bahwa ia mendengar orang-orang berkumpul untuk menyerangnya saat ia berada di Nakhla atau di Orana. {cite:ibn-hisham-saqqa 4/267} [[person/abdullah-ibn-unays|Abdullah bin Ounais]] Ia pergi sendirian dan menemukan Nabi di antara sekelompok wanita yang mencari perkemahan untuk mereka. Ia mengatakan bahwa ia berasal dari Puz'ah dan telah mendengar tentang perkumpulannya melawan Muhammad, jadi ia datang untuk bergabung dengannya. Ia berjalan bersama Nabi sampai ada kesempatan, lalu membunuhnya dengan pedang dan pergi. Ketika ia datang kepada Nabi, Nabi memberinya [[object/staff-of-abdullah-ibn-unays|Staf]]. lihat [[event/killing-of-khalid-ibn-sufyan-al-hudhali|Akun]]. {cite:ibn-hisham-saqqa 4/267} {cite:ibn-hisham-saqqa 4/268}
 
 ## Tanda Baru
-- "Dengan pohon palem atau pohon palem," narator meragukan tempat itu. {cite:ibn-hisham-saqqa 4/267}
-- Deskripsinya tentang mengumpulkan orang untuk menyerang Nabi adalah apa yang 'disampaikan' Nabi, dan Ibn Ishaq tidak menceritakan apa pun darinya sendiri.
+- "Di telapak tangan atau 'orana,' pengirim curiga dengan tempat itu. {cite:ibn-hisham-saqqa 4/267}
+- Dan bahwa ia digunakan untuk mengumpulkan orang melawan Nabi itulah yang "menjangkau" Nabi; Ibn Ishaq tidak menceritakan apa pun darinya dari pihaknya.

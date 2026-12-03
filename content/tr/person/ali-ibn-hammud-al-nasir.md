@@ -2,11 +2,11 @@
 id: person/ali-ibn-hammud-al-nasir
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/ali-ibn-hammud-al-nasir.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/ali-ibn-hammud-al-nasir.md}
 ---
-## Özet
-Ali bin Hamud el-Nasir li-Din Allah, [[group/banu-hammud|Endülüs'teki Banu Hammud'un ilk halifesi]] olup, İdris el-Alavi'den gelmektedir. El-Maqri 'Nef'i Tib'de, Süleyman el-Musta'in'in Kordoba'ya girdiğinde onu destekleyen önde gelen Berberi prenslerinden biri olduğunu ve Süleyman'ın ölüm günü halifeliğin sarayında bağlılık yemini ettiğini belirtir. {cite:nafh-tib-maqqari p.518-519}
+## Genel Bakış
+Banu Hammud'un endülüs'teki ilk halifesi Ali bin Hamoud al-Nasir al-Din Allah, İdris al-Allar'ın soyundan geliyordu. Al-Maqri, Süleyman el-Musta'in Kordoba'ya girdiğinde onu destekleyen kıdemli Berberi prenslerinden biri olduğunu ve Süleyman'ın ölüm günü sarayda halife olarak sadakat kazandığını söyler. {cite:nafh-tib-maqqari p.518-519} bak [[group/banu-hammud|Bani Hamoud]].
 
-## Yargısı ve Ölümü
-Yas tutmak için oturdu ve bir grup Berberinin öldürülmesini emretti. Sonra, Endülüslülerin el-Murtada el-Mervani'ye saldırdığını öğrenince, Berberileri Kordoba halkına yönelik baskılarından kurtardı. 408 Hicri yılının ilk Zhu al-Qi'dah'ında, Banu Mervan'ın Saqlaba'sından iki çocuğu hamamda öldürdü ve bu süre yirmi bir ay altı gün sürdü. {cite:nafh-tib-maqqari p.518-519}
+## Yönetimi ve Ölümü
+Oturup şikayette bulundu ve bir grup Amazigh'in öldürülmesini emretti. Endülüslülerin Emevi el-Murtada'yı yerleştirdiği haberi ona ulaştığında, Berberilerin Cordoba halkına yönelik zulmüne göz yumdu. 408 Hicri yılının ilk Dhu el-Kaide'sinde El-Hammam'da Banu Mervan'ın genç Slavları tarafından öldürüldü ve hükümdarlığı yirmi bir ay altı gün sürdü. {cite:nafh-tib-maqqari p.518-519}

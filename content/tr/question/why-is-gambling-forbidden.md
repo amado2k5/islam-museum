@@ -2,17 +2,17 @@
 id: question/why-is-gambling-forbidden
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/question/why-is-gambling-forbidden.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/question/why-is-gambling-forbidden.md}
 ---
 
-## Kısa Cevap
-Kur'an, alkol ve kumarı, sunaklar ve bayraklarla birlikte şeytanın işinden kaynaklanan kirler olarak belirtir ve bunlardan kaçınılmasını emreder; bu, İslam'da kumarın temel yasağıdır.
+## Kısa cevap
+Kur'an, alkol ve falcıların putları ile oklarıyla kumardan bahseder, bunları şeytanın işinden kaynaklanan kirler olarak tanımlar ve bunlardan kaçınmayı emreder. Bu, İslam'da kumarın temel yasaktır.
 
 ## Detaylı cevap
-Al-Ma'idah 90 şarap [[passage/quran-5-90|ve kumardan bahseder, bunları kurbanlar ve hizmetkarlarla birlikte Şeytan'ın işinden kaynaklanan kirler olarak tanımlar ve bunlardan kaçınmanızı emreder]].
-Bu metin, alkol ve kumarı tek bir hükümde birleştiriyor; bu nedenle soru, [[concept/khamr|alkolün getirilmesiyle ilgilidir]] ve sarhoş edici maddelerin yasaklanmasını ortaya koymaktadır.
-Kumar ile benzeri işlem türleri arasındaki ayrım içtihatta incelenir ve bu giriş, işlem türlerini detaylandırmadan metni ve kökenini sunar.
+[[passage/quran-5-90|Öğretim Asistanı 90]] Şarap ve kumardan, taş heykeller ve kehanet oklarıyla birlikte, Şeytan'ın işinden kaynaklanan kirli eylemler olarak tanımlar ve bunlardan kaçınmalarını emreder.
+Bu ayet, alkol ve kumarı tek bir kural altında koyar; bu nedenle bu soru, [[concept/khamr|Şarap]], bu madde sarhoş edici maddelerin yasağını tanımlar.
+Kumar ile benzer işlem türleri arasındaki ayrım hukuk içtihatında incelenmektedir. Bu giriş, metni ve temelini tanımlar, ancak işlemlerin biçimlerini detaylandırmamaktadır.
 
 ## Burada bahsedilmeyenler
-Detaylar ve anlaşmazlıklar bağlantılı girdilere eklenir.
+Detaylar ve tutarsızlıklar ilgili maddelere eklenmiştir.

@@ -2,10 +2,10 @@
 id: person/ibn-hubayra-awn-al-din
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/ibn-hubayra-awn-al-din.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/ibn-hubayra-awn-al-din.md}
 ---
 ## Özet
-Awn al-Din ibn Hubayra: Bağdat'taki müze kayıtlarında adı geçen bakan ve hukukçu. 1105 ile 1165 {cite:biblissima Q16675} yılları arasında Biblissima kayıtlarında yer almaktadır. Müze kartında, adıyla ilişkilendirilen en ünlü şeyin 'al-Ifsah' olduğu belirtilir.
+Awn al-Din ibn Hubayrah: Bağdat Müzesi kayıtlarında bağlantılı din adamı ve bilgin. İncil, 1105 ile 1165 yılları arasında hayatını kaydeder. {cite:biblissima Q16675} Müze kartında, IFSA kayıtları onun adıyla en çok ilişkilendirilen eser olarak belirtilmektedir.
 ## Kaynaklarda
-Biblisima kayıtlarında şu isimle geçer: «Yaḥyā ibn Muḥammad Ibn Hubayrah» ve doğum ve ölüm yılları belirtilmiştir. Bu, önemli kişiler için açık bir referans kaydıdır ve hayatına dair bir anlatı içermez. Biyografisi henüz sayfadaki biyografik kitaplarda okunmamıştır, bu nedenle burada yetiştirilme tarzı, öğretmenleri veya yazıları hakkında detaylar belirtilmemiştir ve bu kitaplardan daha fazla tamamlanma beklenmektedir. {cite:biblissima Q16675}
+İncil kaydında "Yahya ibn Muhammad ibn Hubayrah" adı ve yukarıdaki iki tarih yer alır; bu açık bir referans kaydıdır ve hayatına dair bir anlatı içermez. Sayfadaki kendi ansiklopedilerindeki kaydı henüz okunmamıştır, bu yüzden yetiştirilme tarzı, öğretmenleri veya yazıları hakkında yukarıda belirtilenler dışında hiçbir detay verilmemiştir; bu kitaplar o kitaplardan eklenmelidir. {cite:biblissima Q16675}

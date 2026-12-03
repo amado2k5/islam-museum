@@ -2,8 +2,8 @@
 id: place/medina
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-23, source: content/ar/place/medina.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/place/medina.md}
 ---
 
 ## Ikhtisar
@@ -142,3 +142,6 @@ Katalog terbuka situs dunia kuno mencantumkan situs ini dengan judul 'Iathrippa'
 
 ## Dalam katalog Institut Arkeologi Jerman
 Katalog geografis Institut Arkeologi Jerman mencantumkan tempat ini dengan nomor 2043268 dengan nama pilihan "Medina," dengan referensi tertinggi dalam urutan "Saudi-Arabien," yang mengklasifikasikannya sebagai unit administratif. Di antara nama yang terdaftar adalah "Medina," "Lathrippa," dan "Yathrib." {cite:idai-gazetteer 2043268}
+
+## Dalam Ensiklopedia Konten Islam
+Kartu ini mendefinisikan kota Nabi sebagai kota Rasulullah dan tempat migrasinya, tempat ia wafat dan dimakamkan. Kota ini juga disebut Madinah, Taybah, dan Taba. Pada era pra-Islam, kota ini disebut Yathrib. Kartu ini digambarkan sebagai ibu kota Islam pertama, dari mana salah satu penaklukan terbesar dimulai. Kota ini berisi Masjid Nabi dan makamnya, serta menempatkan lokasinya di bagian barat Kerajaan Arab Saudi. {cite:islamenc 103/5310}.

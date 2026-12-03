@@ -2,25 +2,28 @@
 id: person/umm-kulthum-bint-muhammad
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-23, source: content/ar/person/umm-kulthum-bint-muhammad.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/umm-kulthum-bint-muhammad.md}
 ---
 
 ## Özet
-[[person/umm-kulthum-bint-muhammad|أم كلثوم]] بنت [[person/muhammad|النبي]]؛ تزوجها [[person/uthman-ibn-affan|عثمان]] بعد موت أختها [[person/ruqayya-bint-muhammad|رقية]] عنده {cite:ibn-hajar-isaba p.2031}.
+[[person/umm-kulthum-bint-muhammad|um Kulthum]] Kız [[person/muhammad|Peygamber]]; onunla evlenmek [[person/uthman-ibn-affan|Osman]] Kız kardeşinin ölümünden sonra [[person/ruqayya-bint-muhammad|Ruqayyah]] Var {cite:ibn-hajar-isaba p.2031}.
 
-## زواجها
-يذكر أبو عمر أن عتبة بن أبي لهب تزوجها قبل البعثة ولم يدخل عليها، فلما بُعث النبي أمره أبوه بفراقها، ثم تزوجها عثمان بعد موت رقية سنة 3هـ {cite:ibn-hajar-isaba p.2031}. ويروي ابن سعد أن ذلك كان في ربيع الأول سنة 3هـ {cite:ibn-hajar-isaba p.2032}. وروى ابن منده في إسناد غريب حديثاً في أن النبي ما زوج عثمان أم كلثوم إلا بوحي من السماء، ويقول: «غريب لا يعرف إلا بهذا الإسناد» {cite:ibn-hajar-isaba p.2032}.
+## Evliliği
+Ebu Ömer, Utbah bin Ebi Lahab'ın peygamberlikten önce onunla evlendiğini ve ona onay vermediğini belirtir. Peygamber onu gönderdiğinde, babası ona ayrılmasını emretti, ardından Uthman, Rukayye'nin 3 Hicri yılında ölümünden sonra onunla evlendi. {cite:ibn-hajar-isaba p.2031}. İbn Sa'd, bunun 3 Hicri yılında Rabi'al-Awwal'da gerçekleştiğini anlatır {cite:ibn-hajar-isaba p.2032}. İbn Mandah nadir bir rivayet zincirinde, Peygamber'in Osman'ı Ümmüm Kultum ile ancak gökten gelen bir vahiyle evlendirdiğini anlattı ve şöyle dedi: "Bu gariptir ve sadece bu aktarım zinciriyle bilinir." {cite:ibn-hajar-isaba p.2032}.
 
-## ما اختُلف فيه
-- هل هي أصغر بنات النبي أو فاطمة {cite:ibn-hajar-isaba p.2031}.
-- وقت طلاق ابني أبي لهب: ينقل ابن حجر قولاً أن عتبة وعتيبة طلقا رقية وأم كلثوم قبل الدخول حين نزلت سورة المسد، ويرجّحه على ما ذكره أبو عمر تبعاً لابن سعد من أن الزواج كان قبل البعثة، لأن زينب أكبر البنات وقد وُلدت قبل البعثة بعشر سنين {cite:ibn-hajar-isaba p.2032}.
+## Katılmadığım konular
+- O peygamberin ya da Fatima'nın en küçük kızı mı? {cite:ibn-hajar-isaba p.2031}.
+- Ebu Lahab'ın oğullarının boşanma zamanı: İbn Hajar, Utbah ve Uteybe'nin, Mesad Suresi vahy edildiğinde tamamlanmadan önce Rukayye ve Ümmü Kultüm'den boşandıklarını bildirir. Ebu Ömer'in İbn Sadat'tan sonra bahsettiği gibi, evliliğin peygamberlikten önce gerçekleştiğini söylemektense bunu tercih eder; çünkü Zeyneb kızların en büyüğüdür ve peygamberlikten on yıl önce doğmuştur {cite:ibn-hajar-isaba p.2032}.
 
 ## Ölümü
-توفيت عند عثمان في شعبان سنة 9هـ ولم تلد له {cite:ibn-hajar-isaba p.2032}. ويذكر ابن حجر عن أنس أنه رأى النبي على قبرها وعيناه تدمعان، وسأل: «فيكم أحد لم يقارف الليلة؟» فقال أبو طلحة: أنا، فقال: «انزل في قبرها» {cite:ibn-hajar-isaba p.2032}. وقال الواقدي: نزل في حفرتها علي والفضل وأسامة بن زيد {cite:ibn-hajar-isaba p.2032}.
+9 Hicri yılında Şaban'da Osman ile birlikte öldü ve onu doğurmadı {cite:ibn-hajar-isaba p.2032}. İbn Hajar, Anas'tan Peygamber'i gözleri yaşlı bir şekilde mezarında gördüğünü ve "Aranızda geceyi geçirmemiş olan var mı?" diye sorduğunu anlatır. Ebu Talha dedi ki: "Benim." O da dedi ki: "Onun mezarına git." {cite:ibn-hajar-isaba p.2032}. El-Vaqidi şöyle dedi: Ali, El-Fadl ve Usama ibn Zayd onun çukurunda kaldılar. {cite:ibn-hajar-isaba p.2032}.
 
-ويورد ابن حجر أن أسماء بنت عميس قالت إنها غسلت أم كلثوم وصفية بنت عبد المطلب، وفي رواية أخرى أن أم عطية كانت بين من غسلها {cite:ibn-hajar-isaba p.2032}.
+İbn Hajar, Asma bint Umays'in Um Kultum ve Safiyyah bint Abd al-Muttalib'i yıkadığını söylediğini ve başka bir anlatımda Um Atiyyah'ın onu yıkayanlar arasında olduğunu bildirir {cite:ibn-hajar-isaba p.2032}.
 
 
-## في فصل الزواج من خديجة ⁦(الرحيق المختوم ص61)⁩
-يرتّب الرحيق المختوم أولاد النبي من [[person/khadija|خديجة]]: القاسم ثم زينب ثم رقية وأم كلثوم وفاطمة وعبد الله، ويذكر أن البنات كلهن أدركن الإسلام فأسلمن وهاجرن، وأدركتهن الوفاة في حياته سوى فاطمة {cite:mubarakpuri-raheeq p.61} {cite:ibn-hisham-sira 1/190-191} {cite:fath-al-bari 7/507}.
+## Khadice ile Evlilik Bölümü Üzerine (Al-Raheeq Al-Makhtum, s. 61)
+Mühürlenmiş nektar, Peygamber'in oğulları tarafından [[person/khadija|Khadija]]: El-Kasim, sonra Zeynep, ardından Rukayye, Ümmü Kulthum, Fatima ve Abdullah. Tüm kızların İslam'ı benimsediği, İslam'a geçtiği ve İslam'a göç ettiği ve hayatı boyunca Fatıme hariç hayatında vefat ettiği belirtilir. {cite:mubarakpuri-raheeq p.61} {cite:ibn-hisham-sira 1/190-191} {cite:fath-al-bari 7/507}.
+
+## İslami İçerik Ansiklopedisi'nde
+Kartta, Um Kulthum bint Muhammed bin Abdullah el-Kurashiyye el-Kurashiyye'nin annesi Khadija bint Khuwaylid olduğu ve misyondan önce Utaybah ibn Abi Lahab ile evlendiği, ancak babası istediğinde onu terk ettiği ve evlenmediği belirtilir. Annesi İslam'ı kabul ettiğinde İslam'ı benimsedi, kız kardeşleriyle bağlılık etti ve Medine'ye göç etti. Peygamber, Hicre'nin üçüncü yılındaki Rabi'al-Awwal'da kız kardeşi Ruqayyah'ın ölümünden sonra onu Osman ibn Affan ile evlendirdi ve onunla birlikte Cumada'l-Ahhirah'a girdi. Annesi onu doğurmadı ve ölümü 9. yıla tarihlendirilir {cite:islamenc 108/10238}.

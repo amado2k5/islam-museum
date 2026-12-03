@@ -2,8 +2,8 @@
 id: concept/maskut-anhu
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/concept/maskut-anhu.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/maskut-anhu.md}
 ---
 ## Özet
 Yazılı bir yasak veya taahhüt olmadan sessiz. {cite:ibn-rajab-jami-ulum-hikam}
@@ -13,4 +13,4 @@ Ebu Talbe el-Haşni'nin hadisi acıyı dört türe ayırır: göz ardı edilmeme
 
 Abu Derda'dan rivayet edilir ki, kim susursa, affedilir ve Salman'dan da Tanrı'nın affettikleri arasında olduğu rivayet edilir. Onun sessizliğinde, İbn Receb'in sunduğu gibi orijinal yokluk vardır. {cite:ibn-rajab-jami-ulum-hikam}
 
-Bu, [[concept/halal-haram|Helal ve Haram]] bölümüne dayanmaktadır. {cite:ibn-rajab-jami-ulum-hikam}
+Bu, ilgili bölüme dayanmaktadır [[concept/halal-haram|Helal ve Haram]]. {cite:ibn-rajab-jami-ulum-hikam}

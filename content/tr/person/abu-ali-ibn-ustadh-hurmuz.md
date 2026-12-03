@@ -2,11 +2,11 @@
 id: person/abu-ali-ibn-ustadh-hurmuz
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/abu-ali-ibn-ustadh-hurmuz.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/abu-ali-ibn-ustadh-hurmuz.md}
 ---
-## Özet
-El-Hasan bin Ebi Ca'fer, Orduların Tuğgenerali olarak bilinen Hormoz Ebu Ali'nin öğretmeniydi; 350 Hicri yılında doğmuştur. Babası Adud el-Devle'nin başörtüsündendi, Samsam al-Dawla ve Baha' al-Dawla olarak hizmet ediyordu. {cite:muntazam-ibn-al-jawzi j.7 p.220,252}
+## Genel Bakış
+Al-Hasan ibn Abi Ca'far, Hormuz Abu Ali'nin öğretmeniydi; lakabı 'Amid al-Jawsh' idi; 350 yılında doğdu ve babası, devletin düşmanı olan Simsam al-Dawla ve Baha' al-Dawla'nın hizmetkarlarından biriydi. {cite:muntazam-ibn-al-jawzi j.7 p.220,252}
 
-## Irak Yönetimi
-Baha' al-Dawla ona Irak'ı yönetmeyi emanet etti, böylece 392 Hicri yılında, kargaşa ve süvarilerin kontrolü ele geçirdiği bir dönemde Bağdat'a geldi. Şehri sıkı ve sıkı bir şekilde kontrol etti, Sünnilerin ve Şiilerin mevsimlerde mezheplerini sergilemesini yasakladı ve Şii hukukçu İbn el-Muallim'i sürgüne gönderdi, ta ki işler yatışana ve çatışmalar yatışana kadar. 401 Hicri yılında Zulüd-Kı'dah'ta ölene kadar Irak'ın yöneticisi olarak kaldı. {cite:muntazam-ibn-al-jawzi j.7 p.220,252}
+## Irak'ın Koruyucusu
+Baha' al-Dawla ona Irak valiliğini verdi; 392'de kargaşa ortasında Bağdat'a girdi, Demir Nehir'i tırmandı, şehri kararlı ve sıkı bir şekilde korudu, mevsimlerde Sünni ve Şiilerin mezheplerini sunmasını engelledi ve Şii hukukçu İbn el-Muallim'i sürgüne gönderdi—ta ki işler yatışana ve entrikalar yatışana kadar. 401. Dhu al-Kaide dönemindeki ölümüne kadar Irak valisi olarak kaldı. {cite:muntazam-ibn-al-jawzi j.7 p.220,252}

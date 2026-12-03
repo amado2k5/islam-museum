@@ -2,11 +2,11 @@
 id: concept/idhkhir-fiqh
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/concept/idhkhir-fiqh.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/concept/idhkhir-fiqh.md}
 ---
-## Definisi
-Al-Idhkhar adalah tanaman yang harum. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.2022}
+## Makna
+Penyimpanan tanaman dengan aroma manis. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.2022}
 ## Kesimpulan Keseluruhan
-Tidak diperbolehkan menebang pohon apa pun di Haram Mekah jika pohon itu tumbuh tanpa campur tangan manusia. Pengecualian adalah menggunakan 'Idhkhar' (Batu Pelindung), yang diperbolehkan untuk memotongnya, karena Nabi membebaskannya dari kebutuhan, seperti dalam hadits yang diceritakan oleh Al-Bukhari dan Muslim dari Ibn Abbas mengenai larangan di Mekah. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.2022} Al-Abbas berkata: Kecuali Izkhr untuk perhiasan dan makam kami, berkata: "Kecuali Izkhur," dan dalam riwayat lain, "untuk makam dan rumah kami." {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.2023}
-Jika memotong dan menggunakannya diperbolehkan, maka ditetapkan bahwa itu bukan untuk parfum. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.2023} Para ahli hukum telah menyebutkan hal ini mengenai Haji, dalam bab tentang hal-hal yang dilarang dalam Haram, seperti berburu, menebang pohon, dan sejenisnya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.2023}
+Tidak diperbolehkan menebang pohon dari tempat suci di Mekah yang tumbuh tanpa tangan manusia, tetapi Idhakhar dikecualikan dan dapat ditebang karena Nabi membebaskannya demi kebutuhan, seperti yang dinyatakan dalam Al-Bukhari dan Muslim dari Ibn Abbas mengenai kesucian Mekah. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.2022} Al-Abbas berfirman: "Kecuali Idhkhir untuk para tukang emas dan makam kami," dan Nabi berkata, "Kecuali Idhkhur," dan salah satu narasi mengatakan, "Untuk makam dan rumah kami." {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.2023}
+Saat dipotong dan digunakan, sebaiknya tidak digunakan untuk parfum. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.2023} Para ahli hukum membahas hal ini dalam bab Haji, di bawah apa yang dilarang dalam Haram: berburu binatang liar, menebang pohon, dan aktivitas serupa. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.2023}

@@ -2,8 +2,8 @@
 id: group/yunusiyya
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/group/yunusiyya.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/group/yunusiyya.md}
 ---
 ## Ikhtisar
 Yunusis adalah sekte para dervish, dinamai menurut Sheikh Yunus bin Yusuf Al-Mukhariqi, dan dikenal dengan namanya. {cite:wafayat-ayan p.256-257}

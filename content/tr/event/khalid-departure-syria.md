@@ -2,8 +2,8 @@
 id: event/khalid-departure-syria
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/event/khalid-departure-syria.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/event/khalid-departure-syria.md}
 ---
 ## Genel Bakış
 Beladori raporu şunu belirtiyor ki [[person/khalid-ibn-al-walid|Halid]] Parti [[place/ayn-al-tamr|Ayn el-Tamar]] Suriye'ye gönderildi ve suçlamalar açıldı [[person/al-muthanna-ibn-haritha|Al-Muthanna bin Harthi]] Liderliğine tereddüt etmeden ve en ufak bir zayıflık belirtisi göstermeden geri döndü. {cite:futuh-buldan-maarif-1407 p.349-350}

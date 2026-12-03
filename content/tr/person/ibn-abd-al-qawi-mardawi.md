@@ -2,11 +2,11 @@
 id: person/ibn-abd-al-qawi-mardawi
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/ibn-abd-al-qawi-mardawi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/ibn-abd-al-qawi-mardawi.md}
 ---
 ## Genel Bakış
-Muhammed ibn Abdül-Kavi ibn Badran el-Mardevi el-Makdisi, Ebu Abdullah, Şemsüldin, bir Hanbali hukukçusu {cite:alam-zirikli-dar-al-ilm-2002 vol. 6 p. 214}. Nablus'un köylerinden biri olan Marda'da doğdu ve Şam'da öldü {cite:alam-zirikli-dar-al-ilm-2002 vol. 6 p. 214}. Kayıttaki tarihi 630 ile 699 Hicri arasında olup, 1232 ile 1299 M.S. yıllarına karşılık gelir {cite:alam-zirikli-dar-al-ilm-2002 vol. 6 p. 214}.
+Muhammed bin Abdül-Kavi bin Badran el-Mardevi el-Makdisi, Ebu Abdullah, Şems-Din, bir Hanbali hukukçusuydu {cite:alam-zirikli-dar-al-ilm-2002 vol. 6 p. 214}. Nablus'taki Marda köyünde doğdu, soyundan gelenler de oradan geldi ve Şam'da öldü {cite:alam-zirikli-dar-al-ilm-2002 vol. 6 p. 214}. Kayıtlarda yılları 630 ile 699 Hicri ve 1232 ile 1299 AD arasında geçer {cite:alam-zirikli-dar-al-ilm-2002 vol. 6 p. 214}.
 
 ## Eserleri
-El-Zarkali, kitapları arasında 'Knakash' (fıkıh içinde) tamamen şiir halinde olan, 'Aqd al-Fara'id wa Kanz al-Fawa'id' adıyla iki ciltlik olarak Hanbali okulunun sayılarını oluşturan ve 'Tabaqat al-Ashab' ile 'Adab-Eşab' üzerine bir kitap {cite:alam-zirikli-dar-al-ilm-2002 vol. 6 p. 214} belirtmiştir.
+Kitapları arasında, şiirde fıkıh üzerine tam bir eser olan Al-Zarkali, "Al-Istiqlal wa al-Kanz al-Fu'id" başlığı altında iki cilt halinde basılmış ve Hanbali okulunun şiir konularını sunan bir kitap; "Tabaqat al-Ash'ab" (okulun alimlerinin kuşakları) üzerine bir kitap; ve Al-Saffarini'nin yorumunu içeren "Manzumat-e-Adab" bulunmaktadır {cite:alam-zirikli-dar-al-ilm-2002 vol. 6 p. 214}.

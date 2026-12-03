@@ -2,15 +2,15 @@
 id: concept/al-flaghmuni-al-arid-li-jawhar-al-dimagh
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/al-flaghmuni-al-arid-li-jawhar-al-dimagh.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/al-flaghmuni-al-arid-li-jawhar-al-dimagh.md}
 ---
 
 ## Doğa ve İşaretler
-En yaygın görülen durum, beyni şişten çürük kandan kaynaklanır; bu durum işleri bozabilir ve retinayı bozabilir. Baş neredeyse çatlar ve çatlar, ağrı şiddetlenir, gözler çok kızarır ve yanaklar çok kızarır. Ayrıca mide kusması ve mide bulantısı da içerebilir ve baş çok alışılmadık şekilde ve rutine aykırı yatma eğilimindedir {cite:canon-ibn-sina-print-v2 p.82} {cite:canon-ibn-sina-print-v2 p.83}
+Bu genellikle beyni şişten çürümüş kandan kaynaklanır; dikenleri yarabilir ve ağı kesebilir, baş neredeyse çatlayıp bölünür, ağrı şiddetlidir, gözler çok kızarır ve şişirir, yanaklar çok kızarır. Kusma ve bulantı mide paylaşımı yoluyla ortaya çıkabilir ve kişi alışkanlık ve düzenine aykırı olarak sırt üstü yatma eğilimindedir {cite:canon-ibn-sina-print-v2 p.82} {cite:canon-ibn-sina-print-v2 p.83}
 
 ## Sonuç
-Üçüncüden daha sık öldürür, bu yüzden onu aşarsa umutluyum. Bilin ki hastalık çok zor değil; aksi takdirde bu statü ve onurlu bir üye bunu taşımazdı {cite:canon-ibn-sina-print-v2 p.83}
+Genellikle üçüncü sınıfta öldürülür ve başarılı olursa umut vardır; hastalığın çok ağır olmadığını bilin, aksi takdirde bu tutarlılık ve soyluluk üyesi buna dayanamazdı. {cite:canon-ibn-sina-print-v2 p.83}
 
 ## Tedavi
-Tedavisi, flebitlerin bulunduğu bölgeleri veya kullanım yöntemlerini yer değiştirmeden en güçlü {cite:canon-ibn-sina-print-v2 p.83} tedavidir. {cite:canon-ibn-sina-print-v2 p.83}
+Tedavisi Sarsam ve en güçlüsü {cite:canon-ibn-sina-print-v2 p.83} Kaldırma siteleri ve uygulama yöntemleri kaldırıldı. {cite:canon-ibn-sina-print-v2 p.83}

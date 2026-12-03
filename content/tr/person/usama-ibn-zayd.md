@@ -2,39 +2,42 @@
 id: person/usama-ibn-zayd
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/person/usama-ibn-zayd.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/usama-ibn-zayd.md}
 ---
 
 ## Özet
-[[person/usama-ibn-zayd|Usame ibn Zeyd]] ibn Haritha el-Kalbi, "sevilenin sevgili oğlu" olarak bilinir ve Ebu Muhammed olarak da anılır; ayrıca Ebu Zeyd olarak da anılır. Annesi [[person/umm-ayman|]], Peygamberin süt annesi Ümmü Ayman'dır {cite:ibn-hajar-isaba p.43}.
+[[person/usama-ibn-zayd|Usame bin Zaid]] İbn Haritha al-Kalbi, 'Aşk aşkın oğludur', Ebu Muhammed olarak bilinir ve aynı zamanda Ebu Zayd olarak da anılır. Annesi [[person/umm-ayman|Um Ayman]] Peygamberin Kuluçka Merkezi {cite:ibn-hajar-isaba p.43}.
 
-## Onun doğumu
-İbn Sa'd şöyle dedi: Usame İslam'a doğdu ve Peygamber yirmi yaşında vefat etti. İbn Abi Haytama şöyle dedi: On sekiz {cite:ibn-hajar-isaba p.43}.
+## Doğumu
+İbn Said şöyle dedi: Usama İslam'da doğdu ve Peygamber yirmi yaşında öldü. İbn Ebi Khaythama şöyle dedi: on sekiz yaşında {cite:ibn-hajar-isaba p.43}.
 
-## Peygamberin komuta ettiği ordu
-Peygamber onu büyük bir ordunun komutanı olarak atamıştı, fakat Peygamber yola çıkmadan önce vefat etti, bu yüzden Ebu Bekir görevi devraldı {cite:ibn-hajar-isaba p.43}.
+## Peygamberin ona emrettiği ordu
+Peygamber ona büyük bir ordu komuta etmesini emretmişti, ancak Peygamber yola çıkamadan önce öldü ve Ebu Bekir orduyu gerçekleştirdi {cite:ibn-hajar-isaba p.43}.
 
-## Omar ile olan ilişkisi
-Ömer ona saygı duydu ve onu onurlandırdı ve oğlu Abdullah bin Ömer'e {cite:ibn-hajar-isaba p.43} miras bırakmada onu tercih etti.
+## Omar ile olan durumu
+Ömer ona saygı gösterdi, onurlandırdı ve oğlu Abdullah bin Ömer'e hediye etmesini kayırdı {cite:ibn-hajar-isaba p.43}.
 
-## Çektiği sıkıntılar ve ölümü
-Usame, Osman'ın öldürülmesinden sonra iç karışıklıklardan çekildi ve Muaviye'nin halifeliğinin sonlarına doğru vefat etti. Şam'ın bir semti olan el-Mazza'da yaşadıktan sonra geri dönüp Vadi el-Kura'ya yerleşti, ardından Medine'ye taşındı ve el-Curuf'ta vefat etti. İbn Abd el-Barr, onun 54 Hicri yılında {cite:ibn-hajar-isaba p.43} öldüğünü doğruladı.
+## Çatışma ve Ölümü
+Usama, Osman öldürüldükten sonra isyandan çekildi ve Muaviye halifeliğinin sonlarında öldü. Şam'dan Mezzeh'e yerleşti, sonra geri döndü ve Vadi el-Kura'ya yerleşti, ardından Medine'ye yerleşti ve orada el-Jurf'ta öldü. İbn Abdülbar, onun 54 Hicri'de öldüğünü doğruladı {cite:ibn-hajar-isaba p.43}.
 
-## Ondan gelen anlatıcılar
-Sahabelerden Ebu Hurayra ve İbn Abbas ile kıdemli takipçilerinden Ebu Osman el-Nehdi, Ebu Veil ve diğerleri ondan rivayet etmiştir; faziletleri çoktur ve hadisleri meşhurdur {cite:ibn-hajar-isaba p.43}.
+## Anlatıcılar onun tarafındandır
+Ebu Hureyre ve İbn Abbas'ın ona rivayet ettiği sahabeler arasında, önde gelen Tabi'inler arasında Ebu Osman el-Nahdi, Ebu Va'il ve diğerleri vardı; erdemleri çoktur ve hadisleri ünlüdür {cite:ibn-hajar-isaba p.43}.
 
-## "Tanrı'dan başka kime güvenebilirsiniz ki?"
-İbn İshak, Usame'den rivayetle [[event/raid-of-ghalib-on-banu-murra|, Ghalib ibn Abdullah'ın Beni Murra diyarına yaptığı sefer]] sırasında [[person/mirdas-ibn-nahik|Mirdas ibn Nahik]] ile Ensar'dan bir adamla karşılaştığını anlatır. Adam, "Allah'tan başka ilah olmadığına şahitlik ederim" dedi ve bunun üzerine onu öldürdüler. Peygamberimize haber verdiklerinde, Peygamberimiz şöyle buyurdu: "Ey Usame, 'Allah'tan başka ilah yoktur' diyen kimseden seni kim koruyacak?" Adam bunu tekrar tekrar söyledi, ta ki Usame İslam'ının o gün başlamış olmasını ve onu öldürmemiş olmayı dileyene kadar. Usame, Allah'a bir daha böyle diyen birini öldürmeyeceğine dair yemin etti. {cite:ibn-hisham-saqqa 4/271}
+## "Allah'tan başka kimse yoktur?"
+İbn İshaq, Usama'dan fark ettiğini anlatır [[person/mirdas-ibn-nahik|Mirdas bin Nahik]] içinde [[event/raid-of-ghalib-on-banu-murra|Banu Murrah topraklarında Ghalib bin Abdullah Savaşı]] O ve Ensar'dan bir adam. Adam dedi ki: Allah'tan başka bir tanrı olmadığına şahit oluyorum. Onu öldürdüler. Peygamber onlara haber verdiğinde, dedi ki: Ey Usama, Allah'tan başka kimse yoktur? Bunu tekrarlamaya devam etti, ta ki Usama İslam'a geçişinin o gün başlamış olmasını ve onu öldürmediğini dileyene kadar; Allah'a yemin etti ki bunu söyleyen bir adamı asla öldürmeyeceğini. {cite:ibn-hisham-saqqa 4/271}
+
+## İslami İçerik Ansiklopedisi'nde
+Kartta Kalb'a atfedilir ve onu efendi, prens, Allah'ın Elçisi'nin aşkının oğlu olarak tanımlar; ayrıca Peygamber'in ona Şam'ı işgal etmek için bir ordu verdiği, bu orduda Ömer ve kıdemli sahabelerin de bulunduğu belirtilir. Peygamber ölene kadar yolculuk yapmadı, bu yüzden Ebu Bekir orduyu göndermek için acele etti {cite:islamenc 108/10219}.
 
 ## Tomurcuklar için
-Usame ibn Zeyd ibn Haritha, "sevilenin sevgili oğlu", annesi Peygamberimizin süt annesi Ümmü Ayman'dı. İslamiyet'e doğdu ve Peygamberimiz yaklaşık yirmi yaşındayken vefat etti. Peygamberimiz onu büyük bir ordunun komutanı olarak atadı, ancak yola çıkmadan önce vefat etti, bu yüzden Ebu Bekir onu onun yerine gönderdi. İç savaştan çekildi ve Hicri 54 yılında vefat etti.
+Usama ibn Zayd ibn Harithah, 'Sevgi sevginin oğludur.' Annesi Um Ayman, Peygamber'in vasisiydi. İslam'da doğdu ve Peygamber yaklaşık yirmi yaşındayken öldü; Peygamber ona büyük bir ordu komuta etmesini emretti, ancak ilerleyemeden önce öldü, ki Ebu Bekir bunu gerçekleştirdi. İsyanlardan çekildi ve 54 Hicri yılında öldü.
 
 ## Kaşifler için
-"Sevilenin sevgili oğlu" olarak bilinen Usame ibn Zeyd ibn Haritha el-Kalbi, bazı kaynaklara göre Ebu Zeyd olsa da Ebu Muhammed olarak da anılırdı. Annesi, Peygamberin süt annesi Ümmü Ayman'dı. İbn Sa'd'a göre İslam'a doğmuş ve Peygamber yirmi yaşındayken vefat etmiştir; ancak İbn Ebu Haytama on sekiz yaşında olduğunu söyler. Peygamber onu büyük bir ordunun komutanı olarak atamış, ancak yola çıkmadan önce vefat ettiği için Ebu Bekir görevini üstlenmiştir. Ömer ona büyük saygı duymuş ve ona büyük bir hürmet göstermiş, hatta maaş konusunda kendi oğlu Abdullah ibn Ömer'den bile daha fazla onu kayırmıştır. Osman'ın ölümünden sonra siyasi çekişmelerden çekilerek Şam yakınlarındaki el-Mazza'ya, ardından Vadi el-Kura'ya yerleşmiş ve sonunda İbn Abd el-Barr'a göre Hicri 54 yılında Cûruf'ta vefat etmiştir.
+Usama ibn Zayd ibn Haritha al-Kalbi, 'Al-Hubb ibn al-Hubb', Ebu Muhammed lakabını ve aynı zamanda Ebu Zayd olarak da anılırdı; annesi Peygamber'in vasisi Um Ayman'dı. İbn Sad ile birlikte İslam'da doğdu ve Peygamber yirmi yaşında öldü—İbn Ebi Khaythamah'a göre ise on sekiz yaşındaydı. Peygamber ona büyük bir ordu kurmasını emretti, ancak ilerleyemeden önce öldü ve Ebu Bekir bunu gerçekleştirdi. Ömer oğlu Abdullah bin Ömer'e saygı gösterdi, onurlandırdı ve ona lütuf verdi. Osman Üsmen'in ölümünden sonra isyanlardan çekildi, Mezzeh'e, ardından Vadi-Küra'ya yerleşti, ardından Medine'ye yerleşti ve İbn Abdülbarr zamanında 54 H. Cürf'te öldü.
 
 ## Öğrenenler İçin
-"Sevilenin sevgili oğlu" olarak bilinen Usame ibn Zeyd ibn Haritha el-Kalbi, bazı kaynaklara göre Ebu Zeyd olsa da Ebu Muhammed olarak da anılırdı. Annesi, Peygamberin süt annesi Ümmü Ayman'dı. İbn Sa'd, Usame'nin İslam'a doğduğunu ve Peygamber yirmi yaşındayken öldüğünü söylerken, İbn Ebu Haytama on sekiz yaşında olduğunu belirtmiştir. Peygamber onu büyük bir ordunun komutanı olarak atadı, ancak yola çıkmadan önce öldü, bu yüzden Ebu Bekir onu onun yerine gönderdi. Ömer ona büyük saygı duydu ve onu onurlandırdı, hatta kendi oğlu Abdullah ibn Ömer'den daha fazla maaş verdi. Usame, Osman'ın suikastından sonra iç karışıklıktan çekildi ve Muaviye'nin halifeliğinin sonlarına doğru ölümüne kadar inzivada kaldı. Şam yakınlarındaki el-Mazza'da ikamet etti, sonra geri döndü ve Vadi el-Kura'ya yerleşti. Daha sonra Medine'ye taşındı ve orada el-Curuf'ta öldü. İbn Abdülbarr, onun 54 Hicri yılında öldüğünü doğruladı.
+Usama ibn Zayd ibn Haritha al-Kalbi, 'al-Hubb'un sevgi oğlu', Ebu Muhammed lakabı ve Ebu Zayd olarak anılırdı, annesi ise Peygamber'in koruyucusu Um Eyman'dı. İbn Sa'd şöyle dedi: Usama İslam'da doğdu ve Peygamber yirmi yaşında öldü. İbn Ebi Haythama şöyle dedi: On sekiz yaşında. Peygamber ona büyük bir ordu gönderdi ve o ilerleyemeden önce öldü; bunu Ebu Bekir gerçekleştirdi. Ömer oğlu Abdullah ibn Ömer'e saygı gösterdi, onurlandırdı ve ona lütuf gösterdi. Usama, Osman öldürüldükten sonra isyanlardan çekildi ve Muaviye halifeliğinin son döneminde öldü: Şam'dan Mezzeh'e yerleşti, sonra Vadi-Qura'ya döndü, ardından Medine'ye yerleşti ve orada Cürf'te öldü. İbn Abdülbar, onun 54 Hicri yılında öldüğünü doğruladı.
 
-## Ahmed ibn Hanbel'in "Sahabelerin Faziletleri" adlı eserinde
-[[person/ahmad-ibn-hanbal|Ahmed ibn Hanbal]], [[work/fadail-al-sahaba-ahmad|Sahabelerin Faziletleri adlı]] kitabında Usame'ye ayrılan bölümü İbn Ömer'den rivayet edilen bir hadisle açar : Peygamberimiz Usame'yi bir topluluğun komutanı olarak atadı ve insanlar bu atamayı eleştirdiler. Peygamberimiz şöyle buyurdu: "Eğer onun atamasını eleştiriyorlarsa, babasının atamasını eleştirmişlerdir. Babası komutanlığa layıktı ve Peygamberimizin en sevdiği insanlar arasındaydı, bu oğlu da ondan sonra en sevdiği insanlar arasındadır." Editör, bu hadisin isnadını doğruladı {cite:fadail-sahaba-ahmad-wasi-allah-1999 p.1052}. Ayrıca Usame'nin kendisinden de rivayet eder ki, Peygamberimiz ağır hastalandığında Medine'ye indi ve yanına girdi. Peygamberimiz sustu ve konuşamıyordu, bu yüzden elini göğe kaldırdı ve sonra Usame'nin üzerine koydu ve Usame, Peygamberimizin kendisi için dua ettiğini anladı. Editör, bu hadisin isnadını sahih buldu {cite:fadail-sahaba-ahmad-wasi-allah-1999 p.1052-1053}. Ayrıca Urva ibn el-Zübeyr'den rivayet edildiğine göre, Peygamber bir hutbe verdi ve şöyle dedi: "İnsanlar, Usame'yi komutan olarak atadığım için beni kınıyorlar, tıpkı babasını ondan önce atadığım için beni kınadıkları gibi" {cite:fadail-sahaba-ahmad-wasi-allah-1999 p.1054}. Aynı bölümde, Ebu Selama ibn Abd el-Rahman, Usame'nin oğlunu gördü ve "Bu, Allah'ın Resulü'nün sevgilisinin oğludur" dedi {cite:fadail-sahaba-ahmad-wasi-allah-1999 p.1055}.
+## Ahmed ibn Hanbal'ın 'Sahabelerin Erdemleri' üzerine
+Açıyor [[person/ahmad-ibn-hanbal|Ahmed ibn Hanbal]] Bab Osama in [[work/fadail-al-sahaba-ahmad|Yoldaşların Erdemleri]] İbn Ömer'in hadislerine göre, Peygamber Usama'yı bir halkın üzerine emretmişti ve halk onun liderliğine saldırarak, liderliğine saldırdılarsa babasının liderliğine de saldırmış olduklarını söylediler. Babası iyi terbiyeli bir liderdi ve onun en çok sevdiği kişiydi, bu oğlun ise ondan sonra en sevilen kişilerden biri olduğunu söyledi. Doğrulayıcı, onun aktarım zincirini doğruladı {cite:fadail-sahaba-ahmad-wasi-allah-1999 p.1052}. Usama'nın kendisinden rivayet edilir ki, Peygamber ağır hastalandığında, Medine'ye inip sessizken ve konuşmadan ona girmiştir. Elini gökyüzüne kaldırıp omzuna koymuş ve onun için dua ettiğini fark etmiştir. Doğrulayıcının ses bir iletim zinciri vardır {cite:fadail-sahaba-ahmad-wasi-allah-1999 p.1052-1053}. Urveh bin el-Zubeyr'den rivayet edilir ki, Peygamber bir konuşma yaparak insanların Usama'nın liderliğinden onu suçladığını ve tıpkı kendisinden önceki babasının liderliğinden de sorumlu tutulduğunu söylemiştir {cite:fadail-sahaba-ahmad-wasi-allah-1999 p.1054}. Bu açıdan Ebu Selame bin Abdurrahman İbn Usama'yı gördü ve şöyle dedi: Bu, Allah'ın Resuleferi'nin sevgilisinin oğludur {cite:fadail-sahaba-ahmad-wasi-allah-1999 p.1055}.

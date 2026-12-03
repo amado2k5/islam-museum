@@ -2,11 +2,11 @@
 id: person/yazid-ibn-mazyad
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/yazid-ibn-mazyad.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/yazid-ibn-mazyad.md}
 ---
-## Özet
-Yazid ibn Mazid, Ma'n ibn Zaidah'ın el-Rukhraj'a öncüsüydü. Hariciler bizimle birlikte öldürüldüğünde, onları öldürdü ve hiçbiri hayatta kalamadı. {cite:futuh-buldan-maarif-1407}
+## Genel Bakış
+Yezid bin Mizid, Mu'in ibn Zeyda'nın öncülerini Rukh'a götürdü. Hariciler Ma'an'ı bir mevzide öldürdüğünde, Ma'an onları öldürdü ve hiçbiri kaçamadı {cite:futuh-buldan-maarif-1407}.
 
-## Sijistan
-Sonra Sijistan'ın kontrolünü üstlendi ve Araplar ile Arap olmayanlar arasında etkisi güçlendi. Bazı Araplar, kendi dilinde [[person/al-mansur|al-Mansur'a yazdığı bir mektupla onu]] kandırdı; Mansur onu görevden aldı, hapse attı ve her şeyi sattı. Sonra onunla konuştu ve onu barış şehrine götürdü; burada Hariciler köprüde karşılandı ve onlarla savaştı. Sonra Horasan'daki Yusuf el-Barm'a gitti ve yükselmeye devam etti. {cite:futuh-buldan-maarif-1407}
+## Sigistan
+Daha sonra Sigstan'ın liderliğini devraldı ve hem Araplar hem de Arap olmayanlar üzerinde etkisi sertleşti. Bazı Araplar onun adına bir mektup elde etti [[person/al-mansur|Al, Mansur]] Görevden alındı ve hapsedildi, tüm malları satıldı. Sonra çağrıldı ve barış şehrine getirildi; burada Hariciler köprüde onu karşılayıp savaştılar. Daha sonra Horasan'daki Yusuf el-Barm'a gitti ve iyi durumda kaldı {cite:futuh-buldan-maarif-1407}.

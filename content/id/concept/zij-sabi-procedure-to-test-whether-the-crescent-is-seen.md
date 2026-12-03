@@ -2,11 +2,11 @@
 id: concept/zij-sabi-procedure-to-test-whether-the-crescent-is-seen
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/concept/zij-sabi-procedure-to-test-whether-the-crescent-is-seen.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/concept/zij-sabi-procedure-to-test-whether-the-crescent-is-seen.md}
 ---
 ## Ringkasan
-Al-Battani menjelaskan metode pengujian penampakan bulan sabit: matahari dan bulan berdiri saat matahari terbenam pada hari kedua pertemuan, yaitu hari kedua puluh sembilan bulan Arab, maka posisi mereka dan tingkat perbedaan pandangan panjang dan lebar diketahui, sehingga posisi bulan yang terlihat sah. {cite:zij-sabi-nallino-byblion p.130}.
+Al-Battani menggambarkan sebuah uji untuk melihat bulan sabit atau tidak: mereka menghitung matahari dan bulan untuk waktu matahari terbenam pada hari kedua setelah konjungsi (tanggal 29 bulan Arab); kemudian posisi mereka dan perbedaan diameter dalam bujur dan garis, yang memberikan posisi bulan yang terlihat. {cite:zij-sabi-nallino-byblion p.130}.
 
 ## Langkah terakhir
-Setelah menentukan jarak yang terlihat, jarak bulan dari matahari ditentukan oleh bagian barat, kemudian dibandingkan dengan busur pengamatan yang disesuaikan. Jika sama atau lebih, bulan sabit terlihat; jika lebih kecil, maka tidak terlihat di wilayah tersebut. {cite:zij-sabi-nallino-byblion p.131}.
+Setelah jarak tampak ditentukan, jarak bulan dari matahari diambil pada bagian matahari terbenam dan dibandingkan dengan busur pengamatan yang telah dikoreksi; jika sama dengan atau melebihi busur, halo terlihat, dan jika lebih kecil, maka tidak terlihat di tempat tersebut. {cite:zij-sabi-nallino-byblion p.131}.

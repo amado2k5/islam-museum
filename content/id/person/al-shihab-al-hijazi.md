@@ -2,11 +2,11 @@
 id: person/al-shihab-al-hijazi
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/al-shihab-al-hijazi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/al-shihab-al-hijazi.md}
 ---
 ## Ringkasan
-Al-Shihab al-Hijazi, penyair terkemuka; lahir di Sha'ban pada tahun 790 H, ia mendengar tentang Al-Majd al-Hanafi dan al-Burhan al-Abnasi, dan mendapat izin dari al-Iraqi dan al-Haythami. Ia banyak memperhatikan sastra hingga menjadi yang paling unik pada zamannya. Ia menulis buku-buku sastra termasuk 'Rawd al-Adab,' 'Al-Qawa'id,' 'Maqamat,' 'Al-Tadhkirah,' dan lainnya, serta puisi, prosa, sejarah, dan buku-buku kaligrafi indah. Ia unggul dalam berbagai seni, tetapi meninggalkan semua kecuali sastra. {cite:shadharat-dhahab p. 319}
+Al-Shihab al-Hijazi, penyair brilian; lahir pada Sha'ban 790, ia belajar di bawah bimbingan Al-Majd al-Hanafi dan al-Burhan al-Abensi, dan mendapat lisensi dari al-Iraqi dan al-Haythami. Ia sangat mendedikasikan dirinya pada sastra hingga menjadi sosok unik di zamannya, menulis *Rawd al-Adab*, *Qawaid*, *Maqamat*, *Al-Takhira*, dan lainnya — puisi, prosa, sejarah, dan kaligrafi halus — unggul dalam banyak seni namun meninggalkan segalanya kecuali sastra. {cite:shadharat-dhahab p. 319}
 
-## Penciptaan dan Kematiannya
-Ia dipuji oleh para tetua karena kebiasaan membaca dan menulisnya, persahabatan yang baik, persahabatan, ucapan yang menyenangkan, dan sikap bersikapnya; ia meninggal pada bulan Ramadan tahun 875 H. {cite:shadharat-dhahab p. 319}
+## Kepribadian dan kematian
+Ia dipuji oleh Yang Maha Kuasa; ia dihadiri dengan pembacaan dan tulisan, pergaulan yang baik, pidato yang lembut, dan bebas dari kepura-puraan. Ia meninggal pada Ramadan 875. {cite:shadharat-dhahab p. 319}

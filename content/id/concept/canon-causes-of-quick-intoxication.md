@@ -2,14 +2,14 @@
 id: concept/canon-causes-of-quick-intoxication
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/concept/canon-causes-of-quick-intoxication.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/concept/canon-causes-of-quick-intoxication.md}
 ---
 ## Ringkasan
-Ibn Sina mencantumkan penyebab diabetes cepat, melihatnya sebagai kelemahan otak, humor berlebihan, minum alkohol berlebihan, kurang makan, atau manajemen yang buruk. Ia mengatakan bahwa obat untuk kepala lemah seperti mengobati flu kronis {cite:canon-ibn-sina-print-v1 p.239}.
+Ibn Sina menyebutkan penyebab keracunan cepat seperti kelemahan otak, banyak perselisihan, kekuatan anggur, kekurangan makanan, dan pola makan yang lemah, serta mengatakan bahwa apa yang terjadi dari kepala yang lemah diperlakukan seperti katar tua {cite:canon-ibn-sina-print-v1 p.239}.
 
 ## Penyebab
-Gula cepat dapat disebabkan oleh kelemahan otak atau kelebihan humor, minum alkohol berlebihan, kurang nutrisi, manajemen yang buruk, dan hal-hal terkait {cite:canon-ibn-sina-print-v1 p.239}.
+Gula cepat berasal dari otak yang lemah, dari banyak campuran di dalamnya, dari kekuatan anggur, dari kelangkaan makanan, serta dari manajemen yang buruk dan pendampingnya {cite:canon-ibn-sina-print-v1 p.239}.
 
-## Pengobatan kelemahan kepala
-Bagi mereka yang memiliki kepala lemah, pengobatan mereka adalah mengatasi hidung tersumbat kronis akibat noda yang disebutkan dalam bab tersebut, dan mereka sebaiknya hanya minum sedikit saja {cite:canon-ibn-sina-print-v1 p.239}.
+## kepala lemah
+Apa yang muncul dari kelemahan kepala dianggap seperti mayat tua, dengan perban yang disebutkan dalam bab itu, dan orang ini hanya minum sedikit {cite:canon-ibn-sina-print-v1 p.239}.

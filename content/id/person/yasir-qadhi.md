@@ -2,8 +2,8 @@
 id: person/yasir-qadhi
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-23, source: content/ar/person/yasir-qadhi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/yasir-qadhi.md}
 ---
 ## Ringkasan
 Abu Ammar Yasser Qazi adalah seorang cendekiawan dan pengkhotbah Amerika keturunan Pakistan, lahir di Houston, Texas, pada 30 Januari 1975. Ia belajar teknik kimia di University of Houston, kemudian hadis dan teologi Islam di Islamic University di Madinah, dan meraih gelar doktor dari Yale University untuk tesis tentang tulisan-tulisan Ibn Taymiyyah. Ia adalah dekan Islamic Institute in America (TISA), cendekiawan tetap di Plano Islamic Center (EPIC Mosque) di Plano, Texas, dan ketua Fiqh Council of North America. Ia dianggap sebagai salah satu ulama Muslim paling berpengaruh di Amerika Serikat dan secara rutin masuk dalam daftar 'Lima Ratus Muslim.' {cite:wikipedia-yasir-qadhi-en} {cite:wikipedia-yasir-qadhi-ar}
@@ -27,7 +27,7 @@ Bagian ini harus dibaca sebagai presentasi berbagai posisi yang dikutip dari sum
 
 **Tur Inggris 2015:** The Times melaporkan bahwa penyelenggara Charities Authority di Inggris dan Wales menghubungi tiga asosiasi Islam tentang tur 2015-nya, menuduhnya menggambarkan keputusan seperti pembunuhan dan dilempari batu sebagai bagian dari agama; artikel tersebut memperjelas kepada audiens bahwa hukuman ini hanya berlaku di masyarakat Islam dan tidak diterapkan di Barat. {cite:wikipedia-yasir-qadhi-en}
 
-**Edisi Surat dan Bacaan (2020):** Dalam wawancara dengan Mohamed Hijab pada 8 Juni 2020, Qadi mengatakan bahwa "narasi standar," mengingat perbedaan bacaan dan huruf, "memiliki lubang... Narasi standar tidak menjawab pertanyaan yang sangat mendesak" terkait hafalan Al-Qur'an. Ia kemudian menegaskan bahwa ia merujuk pada menghafal bacaan dan surat itu sendiri, bukan menghafal Al-Quran, dan menerbitkan pandangannya di bab delapan buku "Sejarah Al-Quran" karya Ridwan Karim (2024), mengusulkan apa yang ia sebut "model izin ilahi" alih-alih apa yang ia sebut "model dikte." {cite:wikipedia-yasir-qadhi-en}
+**Edisi Surat dan Bacaan (2020):** Dalam wawancara dengan Mohamed Hijab pada 8 Juni 2020, Qadi mengatakan bahwa "narasi standar," mengingat perbedaan bacaan dan huruf, "memiliki lubang"; "Narasi standar tidak menjawab pertanyaan yang sangat mendesak" terkait hafalan Al-Qur'an. Ia kemudian menegaskan bahwa ia merujuk pada menghafal bacaan dan huruf itu sendiri, bukan menghafal Al-Qur'an, dan menerbitkan pandangannya di bab delapan buku "Sejarah Al-Quran" karya Ridwan Karim (2024), mengusulkan apa yang ia sebut "model izin ilahi" alih-alih apa yang ia sebut "model dikte." {cite:wikipedia-yasir-qadhi-en}
 
 **Ancaman ISIS:** Dalam edisi April 2016 majalah Dabiq, ISIS menyatakan seorang hakim dan beberapa pengkhotbah Barat sebagai "murtad" dan mengancamnya dengan hukuman mati karena mengutuk organisasi tersebut. {cite:wikipedia-yasir-qadhi-en}
 
@@ -40,5 +40,5 @@ Di antara bukunya adalah: "Pengantar Ilmu Al-Quran" (1999), "Supplication: The M
 Jumlah pelanggan saluran YouTube-nya mencapai sekitar 732.000 dan jumlah penayangannya sekitar 128 juta, angka dari platform tanggal 23 Januari 2026, yang terus berubah. {cite:wikipedia-yasir-qadhi-en}
 
 ## Referensi
-- Sumber-sumber yang disebutkan di atas, tercatat dalam `data/source/`.
+- Sumber-sumber yang disebutkan di atas, yang tercatat dalam `data/source/`.
 - Terjemahan dan penyuntingan selanjutnya dari artikel memerlukan tinjauan berkala dengan tanggal pembaruan yang jelas.

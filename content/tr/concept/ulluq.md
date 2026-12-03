@@ -2,20 +2,20 @@
 id: concept/ulluq
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/ulluq.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/ulluq.md}
 ---
 ## Özet
-Dilbilimde 'al-'aluk' bağlanma veya salgın anlamına gelir ve hukukçulara göre bu, cinsel ilişki veya boşalma yoluyla gebeliğin gerçekleşmesini ifade eder {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11801}.
+Sözlükte ulluq, bağlanma ve istikrar anlamına gelirken, hukukçuların kullanımında ise cinsel ilişki veya gönderme yoluyla gebelik anlamına gelir {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11801}.
 
-## Yatakta asılı kalarak soy kurma
-Bir erkek, kendisinden doğan karısıyla ilişkiye girerse ve kimse onunla ilişkiye girmezse ve kadın gebelik süresi içinde doğum yaparsa, çocuk hukukçuların uzlaşmasına göre ona sahip olma hakkına sahiptir {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11802}.
+## Evlilik yatağında hamilelik yoluyla soy
+Eşiyle hamile kalabilen ve başka kimse katılmayan bir erkek, eşi hamilelik sırasında çocuk doğurduğunda, çocuk anlaşmayla ona atfedilir {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11802}.
 
-## Boşanmış kadın ve geri alınabilir boşanma
-Boşanmış kadının bağımlı olduğu soy ağacı, iki yıldan fazla sürese bile iptal edilebilir boşanma için belirlenir; çünkü saflığının uzaması mümkündür. Askıya alındığı ilişki geri alınabilir kabul edilir ve doğum geri alınabilir geri dönüşün kanıtı olarak kabul edilir {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11802}.
+## İptal edilebilir boşanma kapsamında yaşayan bir kadın
+Doğurduğu çocuk, doğum iki yıldan fazla sonra olsa bile kocasına atfedilir; çünkü temizliği ve hamileliği bütünlükte gecikmiştir; bekleme süresi boyunca cinsel ilişkiye gelince, evlilik yenilenir ve doğum dönüşün işaretidir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11802}.
 
-## Vasiyetname ve Miras Üzerindeki Etkisi
-Leeds, gebelik vasiyeti ve miras üzerinde hisseyi döllenmeye kadar vererek etkiler {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11802}.
+## Vasiyetnamelerin ve Mirasın Etkisi
+Hamilelik, fetüsün vasiyetini etkiler ve mirasın bir kısmı doğuma kadar saklanır {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11802}.
 
 ## Arama Konumları
-Soy kuralları 'soy' bölümünde incelenir ve 'Raj'a' {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11802} bölümünde geri çekilme yapılır.
+Soy soyu 'Nasab' ile ele alınır ve eşe 'Raja' olarak geri döner. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11802}.

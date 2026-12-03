@@ -2,11 +2,11 @@
 id: person/ahmad-ibn-yahya-ibn-al-hadi
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/ahmad-ibn-yahya-ibn-al-hadi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/ahmad-ibn-yahya-ibn-al-hadi.md}
 ---
-## Özet
-İbn el-İmam el-Hadi, 294 Hicri yılında ona Necran'a eşlik etti ve Banu Rabi'ah'ı rahatlatması için gönderdi, böylece onları gönderip kendisine getirdi.
+## Genel Bakış
+294 Hicri yılında kendisiyle birlikte Necran'a giden İmam el-Hadi'nin oğlu, Banu el-Rabi'ah'ı el-Rahh'tan kovmak için gönderildi ve onları babasına geri verdi.
 
 ## Detaylar
-Kitapta, Ahmed bin Yahya'nın babasıyla birlikte kuzenlerinden oluşan bir grup eşliğinde Necran yolculuğunda olduğu ve el-Hadi'nin onu Şa'ban 294 Hile Raha'ya gönderdiği belirtilir. Vardığında, halkın çatıştığını gördü, bu yüzden Banu Rabi'ah ve yanındakiler dağıtılıp el-Hadi'ye getirildi. Mektupta, babasının evinden ayrılan gruba liderlik ettiği ve bu sayfalarda onun doğum veya ölüm tarihi belirtilmediği belirtilir.
+Kitapta, Ahmed ibn Yahya'nın babasına kuzenlerinden oluşan bir grupla birlikte Necran yolculuğunda eşlik ettiğini ve el-Hadi'nin onu 294 Hicri yılında Şa'ban'daki Raah'a gönderdiğini belirtir. Varışında, her iki tarafı da savaşta bulmuş, Banu el-Rabi'yi ve yoldaşlarını püskürtmüş ve onları babasının önüne getirmiştir. Bu sayfalarda doğum veya ölüm tarihleri belirtilmez.

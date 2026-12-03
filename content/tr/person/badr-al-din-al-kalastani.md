@@ -2,11 +2,11 @@
 id: person/badr-al-din-al-kalastani
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/badr-al-din-al-kalastani.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/badr-al-din-al-kalastani.md}
 ---
 ## Özet
-Badr al-Din al-Kulistani Mısır'da gizli sekreterdi; önce kendi ülkesinde, sonra Bağdat'ta, tembelce Şam'a, ardından Mısır'a geldi ve el-Ciyubani'ye yakınlığı sayesinde biraz rahatladı. El-Ciyubani Suriye vali yardımcısı olduğunda ona katıldı ve Zahiriye'yi, el-Asadiyye şeyhliğini ve Emevi Camii başkanını öğretmeye başladı. {cite:shadharat-dhahab}
+Mısır'da biyografi yazarı olan Badr al-Din al-Kulistani, önce memleketinde, sonra Bağdat'ta, sonra bilinmeyen Şam'a, ardından Mısır'a geldi; burada al-Juwaybani'ye yakınlığı ona mütevazı bir teselli sağladı; ve el-Cüveybani Suriye'nin vesayetini üstlendiğinde onunla birlikte geldi ve ona Zahriya'nın öğretilerini, Asadiyye şeyhliğini ve Emevi caminin liderliğini öğretti. {cite:shadharat-dhahab}
 
-## Sırrı yazması
-Sonra, Sultan Halep'e gidip Link'ten Türkçe bir mektup aldığında, onu okuyacak kimse bulamadı, onu çağırdı, okudu, cevabını yazdı ve başarılı oldu. Sırrı yazmayı ona emanet edene kadar yanında kalmasını emretti—tek bir dirhemi kalmadığını, bu yüzden uyandığında tarif edilemez atlar ve servete sahip olmadan kaldığını anlattı. {cite:shadharat-dhahab}
+## Türk Mesajı
+Sultan Halep'e yürürken, Küçük Ermenistan'dan kimsenin okuyamadığı Türkçe bir mektup geldi; çağrıldı, okudu, mükemmel bir cevap yazdı ve emanet edilene kadar Sultan'ın yanında kaldı — tek bir dirhem bile olmadan uyandığını ve akşama doğru atları ve tarif edilemez bir serveti olduğunu söyledi. {cite:shadharat-dhahab}

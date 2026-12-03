@@ -2,20 +2,21 @@
 id: person/ibrahim-ibn-al-mahdi
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/ibrahim-ibn-al-mahdi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/ibrahim-ibn-al-mahdi.md}
 ---
-## Ringkasan
-Ibrahim ibn al-Mahdi bersumpah setia kepadanya sebagai khalifah di Muharram pada tahun 202 H, setelah ia dipanggil ke posisi itu pada akhir tahun 201 H. {cite:tabari-tarikh-abu-al-fadl p.555} {cite:tabari-tarikh-abu-al-fadl p.557}
 
-## Penghilangan dan hilangnya
-Pada tahun 203 H, rakyat Baghdad menggulingkannya, lalu ia menghilang. {cite:tabari-tarikh-abu-al-fadl p.570} {cite:tabari-tarikh-abu-al-fadl p.571}
+## Ikhtisar
+Ibrahim ibn al-Mahdi, yang oleh rakyat Baghdad bersumpah setia kepada kekhalifahan pada Muharram 202 H, setelah deklarasinya pada akhir 201 H. {cite:tabari-tarikh-abu-al-fadl p.555} {cite:tabari-tarikh-abu-al-fadl p.557}
 
-## Berita dari Al-Masoudi
-Al-Mas'udi menceritakan bahwa [[person/harun-al-rashid|Al-Rashid]] meminta bantuannya di Raqqa, dan terjadi lelucon di antara mereka di belakang api. {cite:muruj-al-dhahab p.350-351}
+## Evakuasi dan penyembunyian
+Pada tahun 203 H, ia digulingkan oleh rakyat Baghdad, lalu menghilang. {cite:tabari-tarikh-abu-al-fadl p.570} {cite:tabari-tarikh-abu-al-fadl p.571}
 
-Satire Al-Ma'mun [[person/abd-allah-al-mamun|]] diceritakan olehnya, di mana Syiah dan Ibn Shukla muncul sebagai Sunni, artinya ia mengaitkan hal ini dengan dirinya. {cite:muruj-al-dhahab p.399-400}
+## Laporan di Al-Masoudi
+Al-Masoudi menceritakan bahwa [[person/harun-al-rashid|Al-Rasheed]] Ia mengundangnya untuk mengunjungi Raqqa, dan mereka saling bertukar lelucon di dek kapal. {cite:muruj-al-dhahab p.350-351}
 
-Dari berita hilangnya di Baghdad, ia mencari perlindungan kepada seekor kupid hitam, yang melindunginya, dan Ibn al-Mahdi bernyanyi untuknya. {cite:muruj-al-dhahab p.425-426}
+Ia juga menceritakan satir tentang [[person/abd-allah-al-mamun|Al-Ma'mun]] melawannya, karena Syiah dan Ibn Shaklah tampak sebagai Sunni; artinya masalah ini dikaitkan kepadanya. {cite:muruj-al-dhahab p.399-400}
 
-Ini adalah berita sastra dari satu sumber, dan Anda membutuhkan sumber tambahan.
+Dari kisah hilangnya di Baghdad: ia berlindung di dalam cangkir hitam yang melindunginya, dan Ibn al-Mahdi bernyanyi untuknya. {cite:muruj-al-dhahab p.425-426}
+
+Ini adalah laporan sastra dari satu sumber, dan Anda membutuhkan sumber tambahan.

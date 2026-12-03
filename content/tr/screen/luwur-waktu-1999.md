@@ -2,12 +2,11 @@
 id: screen/luwur-waktu-1999
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/screen/luwur-waktu-1999.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/screen/luwur-waktu-1999.md}
 ---
-
-## Özet
-"Zaman Yolculuğu", 1999 yılında Endonezya'da üretilen, yönetmenliğini [[person/deddy-mizwar|None]], [[person/aldisar-syafar|None]] ve [[person/abdul-kadir|None'ın yaptığı eğitici bir televizyon dizisidir]]. Başrollerinde [[person/deddy-mizwar|None]], [[person/jourast-jordy|None]], [[person/zaskia-adya-mecca|None]], [[person/aditya-novika|None]] ve [[person/christy-jusung|None yer almaktadır]]. Bu Endonezya Ramazan dizisi, altı sezon boyunca bir bilim insanı ve çocukların bir zaman makinesi aracılığıyla zamanı ve dini keşfetmelerini konu almaktadır; nesillerdir en eski ve en popüler Endonezya dini-bilim dramalarından biridir. {cite:wikidata} {cite:imdb}
+## Genel Bakış
+"Lower Wakto", 1999 yılında yayımlanan, Endonezya'da üretilip yönetilen bir eğitim dizisidir [[person/deddy-mizwar|Hiçbir şey]], [[person/aldisar-syafar|Hiçbir şey]] و [[person/abdul-kadir|Hiçbir şey]]. En önde gelen oyuncular arasında [[person/deddy-mizwar|Hiçbir şey]], [[person/jourast-jordy|Hiçbir şey]], [[person/zaskia-adya-mecca|Hiçbir şey, hiçbir şey]], [[person/aditya-novika|Hiçbir şey]] و [[person/christy-jusung|Hiçbir şey]]. Ramazan hakkında bir Endonezya dizisi, altı sezonu kapsayan bir zaman makinesiyle zamanı ve dini keşfeden bir bilim insanı ve çocukların hikayesini anlatır; bu, bir neslin ilk ve en ünlü Endonezya bilimsel dini dramalarından biridir. {cite:wikidata} {cite:imdb}
 
 ## Bağlam ve tepki
-Eser, sergi salonu kataloğunda verileri ve harici bağlantılarıyla birlikte kayıtlıdır.
+Çalışma, verileri ve dış bağlantılarıyla birlikte projeksiyon odası dizininde listelenmiştir.

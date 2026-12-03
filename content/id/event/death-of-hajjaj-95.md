@@ -2,16 +2,16 @@
 id: event/death-of-hajjaj-95
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/event/death-of-hajjaj-95.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/event/death-of-hajjaj-95.md}
 ---
-## Ringkasan
-Al-Hajjaj ibn Yusuf [[person/al-hajjaj-ibn-yusuf|wafat]] pada tahun 95 H di Wasit pada usia lima puluh empat tahun, dan kepemimpinannya atas rakyat berlangsung selama dua puluh tahun, menurut yang disebutkan Bakr. {cite:bakr-umayyad-state-1134715 p. 245}
+## Ikhtisar
+[[person/al-hajjaj-ibn-yusuf|Al-Hajjaj bin Yusuf]] Ia meninggal pada tahun 95 AH di Wasit pada usia lima puluh empat tahun. Pemerintahannya atas rakyat berlangsung dua puluh tahun, menurut Kitab Bakr. {cite:bakr-umayyad-state-1134715 p. 245}
 
 ## Apa yang Disebutkan dalam Buku
-Buku tersebut menyatakan bahwa jumlah korban yang tewas karena kesabaran adalah seratus dua puluh ribu, tidak termasuk yang tewas dalam tentara dan perangnya. Disebutkan bahwa ia meninggal saat berada di penjara bersama lima puluh ribu pria dan tiga puluh ribu wanita. {cite:bakr-umayyad-state-1134715 p. 245-246} Ini adalah angka-angka yang dilaporkan dalam buku dan belum pernah ditinjau di tempat lain. Disebutkan bahwa setelah pembunuhan Sa'id ibn Jubayr, ia hanya hidup lima belas malam. {cite:bakr-umayyad-state-1134715 p. 243}
+Buku itu menyatakan bahwa jumlah yang tewas akibat eksekusi adalah seratus dua puluh ribu, selain mereka yang gugur dalam tentara dan perangnya. Buku itu mengatakan bahwa saat ia meninggal, ada lima puluh ribu pria dan tiga puluh ribu wanita di penjaranya. {cite:bakr-umayyad-state-1134715 p. 245-246} Ini adalah angka yang dilaporkan oleh buku tersebut, yang belum diverifikasi di tempat lain. Ia juga mengatakan bahwa ia tidak hidup lebih dari lima belas malam setelah Sa'id bin Jubayr dibunuh. {cite:bakr-umayyad-state-1134715 p. 243}
 
-## Dampak berita
-Al-Sallabi menyebutkan bahwa kabar kematiannya sampai ke Qutaybah di Shawwal tahun 95 H setelah penaklukan Al-Shash dan Farghana, dan ia berduka atas dukungan yang diterimanya darinya. {cite:salabi-umayyad-state-2020 p.94}
+## Dampak Berita
+Al-Salbi mengatakan bahwa kabar kematiannya sampai ke Qutaibah pada Shawwal 95 H, setelah penaklukan Al-Shaw dan Al-Farghana, dan ia merasa sedih atas dukungan yang diterimanya darinya. {cite:salabi-umayyad-state-2020 p.94}
 
-Tempat kematian: [[place/wasit|Wasit]].
+Tempat kematian adalah [[place/wasit|Bukankah begitu?]].

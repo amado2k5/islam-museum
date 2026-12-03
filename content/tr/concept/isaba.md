@@ -2,17 +2,17 @@
 id: concept/isaba
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/isaba.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/isaba.md}
 ---
 ## Özet
-Dilsel olarak, 'al-'asaba' 'asab' kelimesinden gelir ve sıkı bir katlanma anlamına gelir ve sarığı ile yarayı bağlayan şeyi ifade eder {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11638}.
+Sözlükte 'isaba' kelimesi, sıkı bir kısıtlama olan 'asb'den gelir; kelime sarık veya yarayı birbirine bağlayan şey için kullanılır {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11638}.
 
-## Sarıkla silme
-Haneliler ve Malikiler, ayrıntılı görüşlerine göre, Abdest sırasında sarığın silinmesine izin verdiler; El-Muhira bin Şube'nin hadisini örnek gösterdiler. Hanefiler ise sarığı silmeyi düşünmezler; bunun yerine kaldırıp başını silerler {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11638}.
+## Türban Araştırması
+Al-Mughira ibn Shu'bah'ın raporuna göre, Haneliler ve Malikler, ritüeller sırasında sarığın silinmesine izin verir; Malikler ise belirli şartlar koymuştur. Hanafiler ise sarığı silmeye izin vermez; kaldırıp başını siler {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11638}.
 
-## Sarıklı Çemberlerde Secde Etme
-Hanefiler, Malikiler ve Hanelilere göre sarık üzerine secde etmek, sadece bir bahane dışında sevilmez ve Şafiiler buna izin vermemiştir {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11638} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11639}.
+## Türban Üzerine Secde
+Sarıkın katlanması üzerine secde, Hanefi, Maliki ve Hanbalılar tarafından bir bahane olmadıkça hoşlanmaz; Şafiiler buna izin vermez {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11638} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11639}.
 
-## Yaranın neye sinirlendiği
-Yarayı bükerek kullanılan şeyler için silme önerilir; örneğin yapıştırıcı, yapıştırıcı ve izin verildiğinde ateller, ghusl veya tayammum {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11639} yerine.
+## Yarayı bağlayan şey
+Gerekli durumlarda, hukukçular yıkama veya kuru yıkama yerine bandaj, alçı veya alçı silmeye izin verir {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11639}.

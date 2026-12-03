@@ -2,9 +2,9 @@
 id: practice/mash-ala-al-khuffayn
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-23), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
 status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-23, source: content/ar/practice/mash-ala-al-khuffayn.md}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/practice/mash-ala-al-khuffayn.md}
 ---
 ## Özet
 Çorapların üstünü silmek, abdest almayı yapan kişinin ayaklarını yıkamak yerine derisini silmesi [[practice/wudu|Abdest alma]]. {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 79-81} Ve onun için bir sözleşme tutuyordu [[person/abu-dawud-al-sijistani|Abu Davud]] Arınma Kitabı üç bölümden oluşur: çorapların üzerine silmek, silme zamanlaması ve çorapların üzerine silmek. {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 79} {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 83} {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 85}
@@ -38,3 +38,6 @@ Ebu Davud, Peygamber'in çorap ve sandaletlerin üzerine sildiği El-Muğira'nı
 
 ## Burada bahsedilmeyenler
 İmamilerin deri çorapların silinmesiyle ilgili görüşü kendi kitaplarından alınmıştır ve Hanefi okulunun deri koşullarıyla ilgili detayları henüz eklenmemiştir.
+
+## İslami İçerik Ansiklopedisi'nde
+Khaf kartı, ayaklara giyilen deri veya benzeri eşyaları tanımlarken, çoraplar yün, pamuk veya benzeri malzemelerden yapılır. Ayrıca, silme işleminin tam arınmadan sonra, ayakları ayak bilekleriyle kapatarak, saf olması ve belirtilen süre içinde silinmesi, ghusl (ritüel yıkama) olmadan yapılması gerektiğini belirtir. {cite:islamenc 114/20768}

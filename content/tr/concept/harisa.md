@@ -2,20 +2,20 @@
 id: concept/harisa
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/harisa.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/harisa.md}
 ---
 
-## Özet
+## Genel Bakış
 
-Al-Harisa, cildi çizen, hafifçe yaran ve kanamayan bir çiziktir; buna 'al-khadasha' veya 'kashra' denir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6722}
+Harissa, kafada yüzeysel bir yaradır; cildi çizer ve hafifçe çatlar, kanamaz. Buna kaşıntılı yara veya pullu yara da denir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6722}
 
 ## Karar
 
-Hanefilere göre bir rivayet olan Şafi'ler ve Hanbaliler, bu durumda misilleme olmadığını, bunun yerine sabit bir düzenleme içermediği için adil bir hükümetin zorunlu olduğunu savunur. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6723}
+Şafiyyun, Hanbali ve bir Hanefi görüşü bunun tepki olmadığını ve ilahi vahiyle sabit bir miktar belirtilmediği için adil bir değerlendirmenin hak ettiğini düşünür. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6723}
 
-Hanefi okulunun görünürdeki görüşü olan Maliki ekokümü, intikamın uzunluk, genişlik ve derinlik açısından analojik olarak zorunlu olduğunu savunur. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6723}
+Malikler ve görünürdeki musluk bakışı, uzunluk, genişlik ve derinlikle ölçülen intikam gerektirir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6723}
 
-## İlgili Terimler
+## İlgili yaralar
 
-Kanlı, yoğun, uyumlu ve perioterapi konusunda bilgili Shajaj, koruyucularla adil bir hükümeti hak ettiklerini paylaşıyor. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6722}
+Kanlı, esprili, mecazi ve dönen cerrahlar, adil değerlendirme genel kuralını paylaşan cerrahlardır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6722}

@@ -2,8 +2,8 @@
 id: group/marinid-ghazis-andalus
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/group/marinid-ghazis-andalus.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/group/marinid-ghazis-andalus.md}
 ---
 ## Ikhtisar
 Mereka adalah 'Ais, keturunan Abd al-Haq ibn Abd al-Haqq dari Marnid, yang menyeberang ke al-Andalus sebagai sukarelawan untuk perang suci sejak 661, menurut Ibn Khaldun. {cite:tarikh-ibn-khaldun-ibar p.2034}

@@ -2,17 +2,17 @@
 id: person/abu-talib
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/abu-talib.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/abu-talib.md}
 ---
 
 ## Genel Bakış
-Ebu Talib, yetim [[person/muhammad|Muhammed]]'in vasisi Ebu [[person/ali-ibn-abi-talib|Ali]]'nin amcası ve Peygamber'in ölümüne kadar Mekke'ye karşı durmasını engelleyen kabilenin şeyhiydi. Kendi İslam'ına gelince, bu Sünniler ile Şiiler arasındaki en eski anlaşmazlıktır.
+Ebu Talib yetimi destekliyor [[person/muhammad|Muhammed]], ve Abu [[person/ali-ibn-abi-talib|Ali]], ve Peygamber'in ölümüne kadar Mekke'ye karşı çıkmasını engelleyen kabilenin şeyhi. İslam'ına gelince, bu Sünniler ve Şiiler arasındaki en eski anlaşmazlıktır.
 
 ## Hayatı
-İbn [[person/abd-al-muttalib|Abdül-Muttəlib]] {cite:ibn-ishaq-guillaume}, büyükbabasının ölümünden sonra Muhammed'i evine aldı, onu Levant'a ticaret yolculuklarına götürdü ve evliliğini evinde gördü. Muhammed çağrısından haberdar olunca ve Kureyş ona [[group/quraysh|karşı isyan]] ettiğinde, kaynakların Mekke'nin eski dini olarak gördüğü Ebu Talib, soyadını yeğeninin arkasında korumasından vazgeçerek [[event/boycott-of-banu-hashim|Banu Haşim]] bölgesinde {cite:ibn-ishaq-guillaume} onunla kaldı.
+Oğul [[person/abd-al-muttalib|Abdul Muttalib]] {cite:ibn-ishaq-guillaume}, büyükbabasının ölümünden sonra evine getirilen Muhammed, onu Levant'a ticaret yolculuklarına götürdü ve evliliği ev çevresinde görüldü. Muhammed çağrısının müjdesini aldığında, bu ona karşı isyan etti [[group/quraysh|Qureyş]], Ebu Talib — kaynakların Mekke'nin eski dini olarak belirttiği — klanının korumasını yeğeninin arkasına attı ve onunla kaldı [[event/boycott-of-banu-hashim|Bani Haşim Bölgesi]] {cite:ibn-ishaq-guillaume}.
 
-Yaklaşık 619 yılında, [[person/khadija|Hadica]]'nın ölümüyle aynı mevsimde, [[event/year-of-sorrow|Peygamber'in Mekke'deki statüsünün azaldığı bir acı yılı]] civarında öldü ve bu da bir sığınak arayışına yol açtı {cite:watt-1953-mecca}.
+Aynı sezonda yaklaşık 619 yılında öldü [[person/khadija|Khadija]], ve [[event/year-of-sorrow|Keder Yılı]] Bunun ardından Peygamber'in Mekke'deki statüsü daraldı ve sığınak arayışı başladı. {cite:watt-1953-mecca}.
 
 ## Etkisi
 Kalkanıyla Peygamber'in hayatta kalması sağlandı. Kalbinde ne olduğuna gelince, iki grubun aynı kanıtları farklı yorumlamalarına neden oldu.
@@ -22,19 +22,19 @@ Peygamber'in dedesi öldüğünde, amcası Ebu Talib onu evine aldı ve kırk y�
 
 
 ## Mühürlü nektardan peygamberlik ailesi hakkındaki bölüm hakkında (s. 52)
-El-Hirik el-Mektum, on Banu Abdul-Muttlib'in üçüncüsü olarak kabul edilir; El-Haris ve El-Zubeyr {cite:mubarakpuri-raheeq p.52} {cite:talqih-fuhum-ahl-al-athr p.8-9} sonrası. Kardeşi [[person/abdullah-ibn-abd-al-muttalib|Abdullah'a karşı yemin]] kadehi çıktığında ve babaları onu Kabe'ye götürüp katlettiğinde, Ebu Talib, Abdullah [[group/banu-makhzum|'ın Banu Makhzum]]'dan annesinin kardeşleri arasındaydı; ta ki Abdullah yüz deve fidye edene kadar ([[event/vow-and-lot-of-abd-al-muttalib|Abdul Muttalib'in yemini ve kurusu]]) {cite:mubarakpuri-raheeq p.52} {cite:ibn-hisham-sira 1/151-155}.
+Mühürlü nektar, on Banu Abdul Muttalib'in üçüncüsü olarak kabul edilir, Al-Harith ve Al-Zubair'den sonra {cite:mubarakpuri-raheeq p.52} {cite:talqih-fuhum-ahl-al-athr p.8-9}. Ve yemin lambası kardeşine söndüğünde [[person/abdullah-ibn-abd-al-muttalib|Abdullah]] Babaları onu Kabe'ye götürüp katletti. Ebu Talib, Abdullah'ın anne tarafından amcalarıyla birlikteydi [[group/banu-makhzum|Bani Makhzoom]] Onu engelleyenler arasında, Abdullah'ı yüz deve ile fidye bile ([[event/vow-and-lot-of-abd-al-muttalib|Abdul Muttalib'in yemini ve her şey]]) {cite:mubarakpuri-raheeq p.52} {cite:ibn-hisham-sira 1/151-155}.
 
 
 ## Yeğeninin sponsorluğu (Al-Raheeq al-Mukhtum, s. 58)
-Ölümünden önce, Abdul Muttalib [[person/abd-al-muttalib|ona babası]] Abdullah {cite:mubarakpuri-raheeq p.58} {cite:talqih-fuhum-ahl-al-athr p.7} {cite:ibn-hisham-sira 1/169} kardeşinin kardeşi olan torunu Muhammed'in himayesini emanet etti. Yeğeninin haklarını en iyi şekilde savundu, onu yetkisi altına aldı, önüne koydu ve özel bir lütuf ve takdir verdi. Kırk yılı aşkın süre boyunca onu önemsedi, korumasını sağladı, dost oldu ve onun için tartıştı ([[event/death-of-abd-al-muttalib|Abdul Muttalib'in ölümü ve Abu Talib'in himayeciliği]]) {cite:mubarakpuri-raheeq p.58}. Bu garantiye dair anlatımlar arasında, İbn Asakir'in vadi kuruyken çocuğa yağmur aradığı anlatımları da vardır ([[event/istisqa-abi-talib-bi-al-nabi|al-Istisqa']]), ve şiirlerinde yüzüne yağan beyazla {cite:mubarakpuri-raheeq p.58} {cite:mukhtasar-sirat-al-rasul-al-najdi p.15-16} buna atıfta bulunmuştur.
+Ona emanet edildi [[person/abd-al-muttalib|Abdul Muttalib]] Ölümünden önce, babası Abdullah ile kardeşi olan torunu Muhammed tarafından desteklendi {cite:mubarakpuri-raheeq p.58} {cite:talqih-fuhum-ahl-al-athr p.7} {cite:ibn-hisham-sira 1/169}. Yeğenini en iyi şekilde savundu, oğluyla birlikte onu kucakladı, onlara öncelik verdi ve saygı ile takdirle ayırt etti. Kırk yılı aşkın süre boyunca yanını değerli buldu, korumasını uzattı, dost oldu ve onun için kavga etti.[[event/death-of-abd-al-muttalib|Abdul Muttalib'in ölümü ve Abu Talib'in garantisi]]) {cite:mubarakpuri-raheeq p.58}. Bu garantiye dair anlatımlar arasında, İbn Asakir'in vadi kuru olduğunda çocuktan yağmur istediği anlatımıdır ([[event/istisqa-abi-talib-bi-al-nabi|Ascites]]), ve ona saçlarını işaret etti, yüzüne bulutlar yağdıran beyazla {cite:mubarakpuri-raheeq p.58} {cite:mukhtasar-sirat-al-rasul-al-najdi p.15-16}.
 
 
 ## Peygamber ve Ali'nin namaz kıldığını gördüğünde (El-Raheeq El-Makhutum, s. 77)
-İbn Hisham, Ebu Talib'in [[person/ali-ibn-abi-talib|gizli ziyaret günlerinde]] Peygamber ve Ali [[event/al-dawa-al-sirriyya|'nin bir kez namaz kıldığını]] gördüğünü ve bu yüzden onlarla konuştuğunu belirtti. Aydınlandığında, onlara sadık kalmalarını emretti {cite:mubarakpuri-raheeq p.77} {cite:ibn-hisham-sira 1/247}.
+İbn Hişam, Ebu Talib'in Peygamber'i gördüğünü ve [[person/ali-ibn-abi-talib|Bana]] Günde bir kez namaz kılırlar [[event/al-dawa-al-sirriyya|Gizli Çağrı]] Bunu onlarla konuştu ve konuyu netleştirdiğinde kararlı kalmalarını emretti {cite:mubarakpuri-raheeq p.77} {cite:ibn-hisham-sira 1/247}.
 
 
 ## Ölümü (The Sealed Nectar, s. 115–116)
-Peygamberliğin onuncu yılının Recep'inde vefat etti ve Kitabı tercih etti. Peygamber, ölümünde 'Allah'tan başka tanrı yoktur' demesi için davet etti, ancak o reddetti. Dualarında '[[event/death-of-abu-talib|Ebu Talib'in Ölümü]]' {cite:mubarakpuri-raheeq p.115} ve {cite:sahih-al-bukhari 1/548} ayetleri duasında inkar edildi.
+Peygamberliğin onuncu yılının Recep'inde öldü ve Kutsal Kitap'ı tercih etti. Peygamber, ölümünde 'Allah'tan başka bir tanrı yoktur' demesini istedi, ancak o reddetti. Onun için af dilemeye dair bir ayet indirildi ([[event/death-of-abu-talib|Abu Talib'in Ölümü]]) {cite:mubarakpuri-raheeq p.115} {cite:sahih-al-bukhari 1/548}.
 
 ## Özet
 Ebu Talib ibn Abdül-Muttalib bin Haşim, adı Abd Manaf, Peygamber'in amcası ve vasisiydi. Ansiklopedi materyali (imzasız olan) babasından su kaynağı ve tükürüğü miras aldığını, yani hacılara su verdiğini ve onları beslediğini belirtir. {cite:encyclopaedia-of-islam-2 vol. 1 p. 171}
@@ -47,14 +47,17 @@ Peygamber peygamberliğini ilan ettiğinde, çoğu Qureyş klanı Banu Haşim ve
 
 ## Şeyh Ömer Abdul Kafi'nin dersinden: Haklar Kitabı'nın Açıklaması
 
-Şeyh, cehennem halkı için en hafif cezanın Ebu Talib'e verileceğini, bu yüzden cehennem ateşinin en alt derecelerine yerleştirileceğini ve zihninin kaynayacağını ⁦(needs_source: رواية لم يُذكر مصدرها في الدرس)⁩ anlatır. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep04 00:58:00}
+Şeyh, cehennem halkının en hafif cezasının Ebu Talib'e verileceğini, bu yüzden cehennem ateşinin en düşük derecelerine yerleştirileceğini ve zihninin kaynayacağını söyleyen bir rivayetten bahseder ⁦(needs_source: رواية لم يُذكر مصدرها في الدرس)⁩. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep04 00:58:00}
 
 :::perspectives
 - **Ehl-sünnet: Henüz kaynağı yok**: Henüz atfedilmedi.
-- **konuşmacının görüşü (Ömer Abdelkafi)**: Şeyh, Ebu Talib'in Cehennem halkı tarafından en hafif cezayı aldığını {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep04 00:58:00} aktarır.
+- **konuşmacının görüşü (Ömer Abdelkafi)**: Şeyh, Ebu Talib'in cehennem halkı tarafından en hafif cezayı aldığını anlatır {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep04 00:58:00}.
 - **Akademik görüş: henüz kaynak yok**: لم يُنسب بعد.
 - **Diğer görüş: henüz kaynak verilmedi**: لم يُنسب بعد.
 :::
+
+## İslami İçerik Ansiklopedisi'nde
+Kartta adının Abd Manaf, kunyasının Abu Talib olduğu ve en yakın amcası, vasisi, akıl hocası, destekçisi ve Ali'nin babası olduğu belirtilir. Banu Haşim'in kahramanlarından, liderlerinden ve vaizlerinden biriydi. Kartta, İslam dışında öldüğü ve alimler arasında bir anlaşmazlık olmadığı belirtilir; ayrıca Müslüman'ın Abu Huraira'dan ölümünde anlattığı anlatıma atıfta bulunur. Bu karttaki karardır ve müze bunu belirtmez {cite:islamenc 108/10420}.
 
 ## Tomurcuklar için
 Ebu Talib, Peygamber'in amcasıydı ve büyükbabası Abdul Muttalib'in çocukken ölümünden sonra onu büyüttü. Peygamber onu çok sevdi ve Ebu Talib, yaklaşık 619 yılında ölene kadar Sünni misyonerler olan Qureyş'in verdiği zarardan onu korudu. Müslümanlar onun erdeminde hemfikir ve İslamı konusunda ayrılık içindedir.
@@ -69,4 +72,4 @@ Peygamber'in amcası Abd Manaf olan Ebu Talib ibn Abd Muttalib ibn Haşim, büy�
 Şeyh, Ebu Talib'in Peygamber'e inanmadığını ve inançsızlıkla öldüğünü, ancak onun için bir destek olduğunu söyler. Qureyş, ona ancak ölümünden sonra ulaştı, bu yüzden ölümü Kederli Yıl'da Hadica'nın ölümüyle aynı zamana denk geldi. {cite:assabile-omar-abdelkafy bustan-el-amal/ep11 00:01:30} {cite:assabile-omar-abdelkafy bustan-el-amal/ep11 00:02:00}
 
 ## Ahmed Abdel Salam'ın 'Onun İçin Dua Ediyorum' programında
-Ahmed Abdel Salam [[person/ahmed-abdussalam|]], programının on üçüncü [[work/ossali-alayh|bölümünde 'Namaz Edin' bölümünde]] Ebu Talib'in atalarının ve dedelerinin dinine göre öldüğünü ve Peygamber'in ölümünden değil, İslam'dan farklı bir şekilde öldüğü için üzüldüğünü belirtir. Ölüm hastalığı sırasında başının başında oturmuş, Kıyamet Günü'nde onunla tartışmak için tek tanrıcılığın sözüne davet etmiştir. Başındaki kötü yoldaşlar ona atalarının dininde olduğunu söylerler ve o da bu dinde ölmüştür. {cite:assabile-ahmed-abdussalam ossali-alayh/ep13 00:09:30} {cite:assabile-ahmed-abdussalam ossali-alayh/ep13 00:10:00} Bunu kötü sahabelere karşı bir uyarı olarak görür ve rehberin Allah'ın ellerinde olduğunu söyler. {cite:assabile-ahmed-abdussalam ossali-alayh/ep13 00:08:00} {cite:assabile-ahmed-abdussalam ossali-alayh/ep13 00:10:00} {cite:assabile-ahmed-abdussalam ossali-alayh/ep13 00:10:30}
+Bahsetme [[person/ahmed-abdussalam|Ahmed Abd El Salam]] Programının on üçüncü bölümünde [[work/ossali-alayh|"Onun için dua ediyorum"]] Ebu Talib'in atalarının dinine göre öldüğünü, Peygamber'in ölümünden değil İslam dışında öldüğü için üzüldüğünü ve ölüm sırasında başının yanında oturup Diriliş Günü'nde onunla tartışmak için tek tanrıcılığın sözüne davet ettiğini söylediler. Başındaki kötü yoldaşlar ona atalarının dinini takip ettiğini söylediler ve o da bu dinle öldü. {cite:assabile-ahmed-abdussalam ossali-alayh/ep13 00:09:30} {cite:assabile-ahmed-abdussalam ossali-alayh/ep13 00:10:00} Bunu kötü dostlara karşı bir uyarı olarak kullanır ve rehberliğin Tanrı'nın elinde olduğunu söyler. {cite:assabile-ahmed-abdussalam ossali-alayh/ep13 00:08:00} {cite:assabile-ahmed-abdussalam ossali-alayh/ep13 00:10:00} {cite:assabile-ahmed-abdussalam ossali-alayh/ep13 00:10:30}

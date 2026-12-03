@@ -2,14 +2,14 @@
 id: event/sanaa-rising-ahmad-ibn-mahfuz-288
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/event/sanaa-rising-ahmad-ibn-mahfuz-288.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/event/sanaa-rising-ahmad-ibn-mahfuz-288.md}
 ---
-## Ringkasan
-Setelah peristiwa di Shibam, sekelompok dari [[place/sanaa|Sana'a]] melompat bersama Ahmad ibn Mahfuz, membongkar penjara, dan mengusir [[person/ali-ibn-sulayman-ibn-al-qasim|Ali ibn Sulayman]] dari penjara. [[person/abd-al-qahir-ibn-ahmad-ibn-naim|Abd al-Qahir ibn Ahmad ibn Nu'aym {cite:sira-hadi-ila-al-haqq p.19} merebutnya]]. Teks tersebut tidak menyebutkan hari pasti lompatan, tetapi muncul setelah catatan Shibam dalam Jumada al-Akhirah tahun 288 H, yang hanya dikaitkan dengan Sunnah.
+## Ikhtisar
+Setelah peristiwa Mobilisasi Shepam dari [[place/sanaa|Sana'a]] Mawar dengan [[person/ahmad-ibn-mahfuz|Ahmed bin Mahfouz]], membongkar penjara dan memimpin [[person/ali-ibn-sulayman-ibn-al-qasim|Ali bin Suleiman]] Di luar, dan [[person/abd-al-qahir-ibn-ahmad-ibn-naim|Abd al-Qahir ibn Ahmad ibn Nu'aym]] Dia mengambil alih kota. {cite:sira-hadi-ila-al-haqq p.19} Teks ini tidak menyebutkan hari puasa, tetapi mengikuti kisah Shepam oleh Jumada II (288 H), sehingga hanya berasal dari Sunnah.
 
-## Subjek berita ini
-Ini adalah bagian halaman yang diyakini penyelidik ditambahkan ke halaman asli {cite:sira-hadi-ila-al-haqq p.20}.
+## Di mana posisi akun tersebut?
+Halaman tersebut termasuk dalam halaman yang menurut editor ditambahkan ke versi asli. {cite:sira-hadi-ila-al-haqq p.20}
 
 ## Lihat juga
-Al-Wathub sendiri diceritakan lebih rinci dalam [[event/the-rising-of-ibn-mahfuz-at-sanaa-and-ali-ibn-sulayman-leaves-for-madar-288]] {cite:sira-hadi-ila-al-haqq p.220}, di mana ia mengatakan bahwa orang yang masuk ke Sana'a adalah 'Ibn Ya'far'; museum tidak mendamaikan kedua narasi tersebut.
+Pendakian yang sama diceritakan lebih rinci dalam [[event/the-rising-of-ibn-mahfuz-at-sanaa-and-ali-ibn-sulayman-leaves-for-madar-288]] {cite:sira-hadi-ila-al-haqq p.220}, di mana pria yang dibawa ke Sana'a bernama Ibn Yafur; museum tidak menyatukan kedua catatan tersebut.

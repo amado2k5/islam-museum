@@ -2,8 +2,8 @@
 id: place/hudaybiyya
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/place/hudaybiyya.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/place/hudaybiyya.md}
 ---
 ## Ringkasan
 Hudaybiyyah terletak di perbatasan Masjid Agung di Mekah, di mana perjanjian damai dibuat antara Muslim dan Quraisy pada tahun 628 M. {cite:geonames-gazetteer}
@@ -23,3 +23,6 @@ Dalam bagian lain dari buku, Yaqut melaporkan bahwa unta betina Rasul Allah dibe
 
 ## Definisi Museum
 Catatan ini sesuai dengan Hudaybiyyah di Mu'jam al-Buldan, yang merupakan lokasi Perjanjian Hudaybiyyah. Adapun catatan yang menambahkan bahwa tempat ini dikenal sebagai wilayah Al-Shumaisi di sebelah barat Mekah dan koordinatnya perkiraan, maka diambil dari indeks geografis, bukan dari Yaqut; tidak menyebutkan Al-Shumaisi dan hanya memberikan satu tahap jarak dari Mekah.
+
+## Dalam Ensiklopedia Konten Islam
+Kartu Hudaybiyyah dikenal sebagai tempat di sebelah barat Mekah di jalan menuju Jeddah, disebut Al-Yum al-Shumaisi, sekitar 24 km dari Mekah. Kartu ini digambarkan sebagai desa kuno yang terkenal dengan penanda-penanda Haram yang mendefinisikan batas-batasnya. Kartu ini menyebutkan bahwa janji Ridwan dan Perjanjian Hudaybiyyah antara Muslim dan Quraiyah terjadi di sana dalam Dhu al-Qi'dah pada tahun keenam Hijrah. Nabi berkorban dan mengizinkan Umrah-nya di sana, setelah para musyrik mengusirnya dan kemudian kembali ke Madinah. Surah Al-Fath diturunkan di sana, dan diperbolehkan menggunakan Yaa kedua dari kata benda dengan shadda atau petir {cite:islamenc 103/5340}.

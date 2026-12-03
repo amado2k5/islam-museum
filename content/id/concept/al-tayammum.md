@@ -2,11 +2,11 @@
 id: concept/al-tayammum
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/concept/al-tayammum.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/concept/al-tayammum.md}
 ---
 ## Ringkasan
-Al-Shaarawi membaca ayat Tayammum sebagai perintah dari Allah yang memperbolehkan shalat ketika air habis, bukan hanya alternatif yang bersih. {cite:tafsir-sharawi-khawatir-scan-vol-2 p. 2256} {cite:tafsir-sharawi-khawatir-scan-vol-2 p. 2260}
+Al-Shaarawi membaca ayat Tayammum sebagai perintah dari Allah yang memperbolehkan shalat ketika air habis, bukan hanya alternatif yang bersih. {cite:tafsir-sharawi-khawatir-scan-vol-2 p. 2256}{cite:tafsir-sharawi-khawatir-scan-vol-2 p. 2260}
 
 ## Kapan mulai
 Al-Shaarawi menyebutkan bahwa tayammum terjadi ketika air hilang atau ada alasan yang mencegah penggunaannya, dan bahwa ayat tersebut menyebutkan penyakit, perjalanan, melepaskan diri, dan berhubungan dengan wanita, dan semua ini adalah kewajiban yang harus dipenuhi meskipun penyebabnya tidak terwujud. {cite:tafsir-sharawi-khawatir-scan-vol-2 p. 2260}
@@ -19,3 +19,6 @@ Al-Shaarawi menyebutkan bahwa beberapa ulama mengatakan dengan satu pukulan dan 
 
 ## Apa yang tidak ditampilkan di sini
 Tidak ada pendapat yurisprudensi yang terverifikasi mengenai rincian tayammum yang disajikan di halaman-halaman ini; hal ini memerlukan referensi khusus (needs_source).
+
+## Dalam Ensiklopedia Konten Islam
+Sebuah kartu dalam ensiklopedia mendefinisikan tayammum sebagai mengelap wajah dan tangan di Mesir hulu khusus untuk tujuan penyucian. Kartu tersebut menyebutkan bahwa alih-alih wudhu dan ghusl, tayammum wajib jika air hilang atau tidak dapat digunakan, dan bahwa tayammum adalah ciri bangsa Muhammad dan tidak dikenal di negara-negara sebelumnya. {cite:islamenc 114/20769}

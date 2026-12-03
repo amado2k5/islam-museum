@@ -2,12 +2,12 @@
 id: person/masada-ibn-hakama
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/masada-ibn-hakama.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/masada-ibn-hakama.md}
 ---
 
-## Ringkasan
-Mas'ada ibn Hikmah ibn Malik ibn Hudhayfah ibn Badr, dari Banu Badr, para bangsawan [[group/banu-fazara|Fazara]]; ia dibunuh [[person/qays-ibn-al-musakhkhar|oleh Qays ibn al-Mushir al-Ya'mari]] dalam [[event/raid-of-zayd-on-banu-fazara-and-umm-qirfa|ekspedisi kedua Zayd ibn Haritha ke Banu Fazarah]] di Wadi al-Qura. Qays menulis puisi tentang pembunuhannya yang menyebutkan pertemuannya dengan Ibn Badr dan pelariannya. {cite:ibn-hisham-saqqa 4/265} {cite:ibn-hisham-saqqa 4/266} Ia menangkap putranya Abdullah ibn Mas'ada dan membawanya kepada Nabi bersama putri um Qarfa. {cite:ibn-hisham-saqqa 4/266}
+## Ikhtisar
+Mas'ada ibn Hakam ibn Malik ibn Hudhayfah ibn Badr, dari Banu Badr, para master [[group/banu-fazara|Fazara]]. [[person/qays-ibn-al-musakhkhar|Qais bin Al-Musakkhar Al-Yamouri]] Membunuhnya di [[event/raid-of-zayd-on-banu-fazara-and-umm-qirfa|Serangan kedua oleh Zaid bin Haritha ke Bani Fazara]] di Wadi al-Qura, dan Qays menulis ayat-ayat tentang pembunuhannya, mengingat kendalinya atas Ibn Badr dan pelariannya. {cite:ibn-hisham-saqqa 4/265} {cite:ibn-hisham-saqqa 4/266} Putranya, Abdullah ibn Mas'ada, ditangkap dan dibawa kepada Nabi bersama putri um Qarfa. {cite:ibn-hisham-saqqa 4/266}
 
 ## Tanda Baru
-- Garis keturunannya lengkap adalah Ibn Ishaq, tetapi ia tidak menyebutkan apa yang terjadi pada putranya setelah kedatangannya. {cite:ibn-hisham-saqqa 4/266}
+- Ibn Ishaq menyebutkan garis keturunannya secara lengkap tetapi tidak menyebutkan apa yang terjadi pada putranya setelah kedatangannya. {cite:ibn-hisham-saqqa 4/266}

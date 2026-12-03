@@ -2,14 +2,14 @@
 id: event/siege-of-oran-1556
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/siege-of-oran-1556.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/event/siege-of-oran-1556.md}
 ---
 ## Özet
-963 Hicri / 1556 yılında Osmanlı'nın Oran'a yaptığı sefer, şehri ele geçirmedi {cite:dawlat-uthmaniyya-salabi p. 243-244}.
+963/1556'da Osmanlı'nın Oran'a karşı yürüttüğü sefer, şehre yol açmadı {cite:dawlat-uthmaniyya-salabi p. 243-244}.
 
-## Kurulum
-Osmanlı istihbaratı Saadiyalı İspanyol görüşmelerini keşfettiğinde, Sultan Süleyman Oran ve Büyük Liman'a saldırı emri verdi ve kırk gemi gönderdi; böylece Rice'ın yaklaşık yetmiş gemisi ve kırk bin askeri vardı {cite:dawlat-uthmaniyya-salabi p. 243}.
+## Hazırlık
+Osmanlı istihbaratı Saadi-İspanyol görüşmelerini ortaya çıkardıktan sonra, Süleyman Oran ve Mers el-Kabir'e saldırma emri verdi ve kırk gemi gönderdi; böylece Salih Reis'in yaklaşık yetmiş gemisi ve kırk bin adamı vardı {cite:dawlat-uthmaniyya-salabi p. 243}.
 
-## Yürüyüş ve kuşatma
-Salih Rais, [[person/salih-rais|Rajab 963 Hicri'de veba hastalığından öldü, bu yüzden Komutan Yahya planını tamamlayıp Oran'a doğru yelken açtı. Yolda, kraliyet emri Hassan Qurso Bilerbka'nın atanmasına karar verdi]] [[person/hasan-corso|. Oran ağır şekilde kuşatıldı ancak İspanya'nın sürekli takviyeleri nedeniyle açılmadı {cite:dawlat-uthmaniyya-salabi p. 243-244}]].
+## Yelken ve abluka
+[[person/salih-rais|Saleh Rice]] 963 yılında veba hastalığından öldü ve komutan Yahya planını uygulayarak Oran'a yelken açtı; bu süreçte Sultanın Şövalyeleri olarak anıldı [[person/hasan-corso|Hassan Corso]] Beilerby. Oran şiddetli şekilde kuşatıldı ancak ele geçirilmedi, bu da İspanya'dan devam eden yardıma yol açtı {cite:dawlat-uthmaniyya-salabi p. 243-244}.

@@ -2,14 +2,14 @@
 id: person/andrea-doria
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/andrea-doria.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/andrea-doria.md}
 ---
 ## Özet
-Al-Salabi tarafından tanımlanan V. Charles [[person/charles-v|döneminde Akdeniz'deki Hristiyan filosunun lideri]], Al-Salabi tarafından tanımlanmıştır {cite:dawlat-uthmaniyya-salabi p. 216}.
+Akdeniz'de yönetilen Hristiyan filosunun komutanı [[person/charles-v|V. Charles]], negatif ifadesine göre {cite:dawlat-uthmaniyya-salabi p. 216}.
 
-## Mahkumları Kandırmak
-Sultan Süleyman, [[person/sulayman-al-qanuni|İspanya'yı fethetme ve]] Khairal-Din'i Cezayir'den getirme [[person/khayr-al-din-barbarossa|kararlılığını öğrendiğinde]], İspanyol hükümetinin onları saldırıp özgürleştirme niyetini Cezayir'deki Hristiyan mahkumlar arasında yaydı. Onlar sevinç duyup isyan etti—bunun üzerine Khairal-Din onları idam etti. Al-Sallabi bunu, 940 Hicri / 1533 M.S. {cite:dawlat-uthmaniyya-salabi p. 216} yolculuğundan önce Cezayir'i güvence altına alma kamu yararı olarak gördü.
+## Mahkumların Numarası
+Duy bunu, Sultan. [[person/sulayman-al-qanuni|Süleyman]] İspanya'nın işgal edilmesi planlanıyordu ve çağrıldı [[person/khayr-al-din-barbarossa|Xeyreddin]] Cezayir'den, oradaki Hristiyan mahkumlar arasında onları kurtarmak için yaklaşan bir İspanyol saldırısı hakkında bilgi yayıldı; sevinçle isyan ettiler ve Khair al-Din onları idam etti; Al-Passabi bunu 940/1533'te ayrılmadan önce kamu yararına bir önlem olarak tanımladı {cite:dawlat-uthmaniyya-salabi p. 216}.
 
 ## Xeyreddin Yolunda
-Khair al-Din Birawazen'e ulaştığında, halkı onun ilerleyişine sevindi ve periyodik bir saldırıdan korktu, ancak bunu duyunca bu saldırıdan uzaklaştı {cite:dawlat-uthmaniyya-salabi p. 216-217}.
+Khair al-Din Preveza'ya vardığında, halkı sevindi; hem Doria saldırısından hem de korktulardı ve saldırı gelişini duyunca geri çekildiler {cite:dawlat-uthmaniyya-salabi p. 216-217}.

@@ -2,17 +2,18 @@
 id: person/ibn-shaddad-baha-al-din
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/ibn-shaddad-baha-al-din.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/ibn-shaddad-baha-al-din.md}
 ---
-## Özet
-Halep yargıcı Baha'eddin Ebu el-Mahasin Yusuf ibn Rafi' ibn Tamim el-Esadi, Şafii hukukçusu, İbn Shaddad olarak bilinir. {cite:wafayat-ayan p.77-78}
+
+## Genel Bakış
+Halep yargıcı ve İbn Shaddad olarak bilinen Şafii hukukçusu Baha'ddin Ebu el-Mahasin Yusuf ibn Rifa' ibn Tamim el-Asadi. {cite:wafayat-ayan p.77-78}
 
 ## Köken
-İbn Hallikan, 539 Hicri yılının 10 Ramazan gecesi Musul'da doğduğunu anlatır. Annesinin kardeşleri Banu Shaddad ile büyüdü ve onlara atfedildi. {cite:wafayat-ayan p.77}
+İbn Hallikan, 10 Ramazan 539 gecesi Musul'da doğduğunu anlatır. Annesinin kardeşleri Banu Shaddad tarafından büyütüldü ve onlara atfedildi. {cite:wafayat-ayan p.77}
 
-## Sıra
-Ebu Bekir Yahya bin Saanay el-Kurtubi ile on bir yıl kaldı ve onun yanında yedi okumayı, hadisi, şerfini ve tefsirini çalıştı. Kendisine kendisinden daha fazla kimsenin okumadığına dair şahitlik ettiği rivayet edilmiştir. {cite:wafayat-ayan p.77-78}
+## Eğitim
+Ebu Bekir Yahya ibn Saan el-Kurtubi on bir yıl boyunca ona katıldı ve yedi okuma, hadis, onların tefsirleri ve tefsirleri birlikte çalıştı. İbn Halikan, kimsenin onunla İbn Şeddad'dan daha fazla okumadığını şahit ettiğini anlatır. {cite:wafayat-ayan p.77-78}
 
-## Yazar
-Hacı Halife Al-Alaq Al-Dhaqi [[work/al-alaq-al-khatira|ona atfedilir]]. {cite:kashf-zunun-furqan}
+## Eserleri
+El-Hac Halife ona atfedilir [[work/al-alaq-al-khatira|Alaq Al-Khareera]] (Değerli mülk). {cite:kashf-zunun-furqan}

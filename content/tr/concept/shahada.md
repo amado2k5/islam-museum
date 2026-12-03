@@ -2,42 +2,45 @@
 id: concept/shahada
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/concept/shahada.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/shahada.md}
 ---
 
 ## Özet
-Bu iki şahitlik, Allah'tan başka ilah olmadığına ve Muhammed'in Allah'ın elçisi olduğuna dair şahitliklerdir ve Peygamberimizin "İslam beş [[concept/five-pillars|temel üzerine kurulmuştur" {cite:sahih-ibn-khuzayma p.192} sözünde ilk olarak bahsettiği şeylerdir. Bunlar İslam'ın beş şartından biridir]].
+"İki şahitlik" Allah'tan başka bir ilah olmadığına ve Muhammed'in Allah'ın Elçisi olduğuna dair tanıklıktır ve Peygamber'in "İslam beş üzerine kurulmuştur" sözünde ilk kez bahsedilenlerdir. {cite:sahih-ibn-khuzayma p.192}. Ve onlar birdir [[concept/five-pillars|İslam'ın Beş Direği]].
 
 ## Tanıklığın ifadesi ve anlamları
-İslam Ansiklopedisi, ikinci baskısında, “şahitlik etmek” fiilinin kaynağı olarak şahitliği ele alır ve anlamlarını şu şekilde sıralar: bir yerde bulunmak, yokluğun zıttı; sonra gözle görmek ve bir olaya şahit olmak; sonra gördüklerine şahitlik etmek; sonra bir şeyi doğrulamak ve genel olarak kabul etmek {cite:encyclopaedia-of-islam-2 vol. 9 p. 210}. Ansiklopedi daha sonra kelimenin kullanımlarını dört kategoriye ayırır.
+İslami Ansiklopedi, ikinci baskı, tanıklığı 'tanık' fiilinin fiil ismi olarak ele alır ve anlamları kademeli olarak şu şekilde ilerler: bir yerde varlık, yokluğun aksine; sonra bir olaya tanık olarak göz ve evrenle görmek; sonra bir kişinin gördüğünü ifade etmek; sonra genel olarak bir şeyi doğrulamak ve kabul etmek {cite:encyclopaedia-of-islam-2 vol. 9 p. 210}. Daire daha sonra kelimenin kullanımını dörde böler.
 
-## Kelimenin dört kullanımı
-İlk başta, şahitlik görülen, yani tanık olunan şey anlamına gelebilir. Daire bunu Kur'an'ın Allah'ı hem görünmeyeni hem de görüneni bilen olarak tanımlamasına bağlar {cite:encyclopaedia-of-islam-2 vol. 9 p. 210}.
+## Terimin dört kullanımı
+Öncelikle, tanıklık görülen şey, yani gözlemci anlamına gelebilir. Çember, bunu Kur'an'ın Tanrı'yı görünmeyeni bilen ve tanıklık eden olarak tanımlamasına bağlar {cite:encyclopaedia-of-islam-2 vol. 9 p. 210}.
 
-İkinci ve daha yaygın anlamı ise tanıklık etme eylemidir; burada tanık, gördüğü veya gördüğünü iddia ettiği şeyin gerçekten gerçekleştiğini beyan eder. Bölüm, Kuran'da bu kullanım örneklerine yer veriyor: borç, vasiyet, zina suçlaması ve boşanma; ve yasal terminolojinin bu noktadan kaynaklandığını belirterek okuyucuyu "tanık" maddesine, yani " [[concept/shahid|tanık"]] {cite:encyclopaedia-of-islam-2 vol. 9 p. 210} maddesine yönlendiriyor. Müzenin yargıdaki tanıklıkla ilgili kaydı [[concept/testimony-shahada|"tanıklık]] " şeklindedir.
+İkincisi, daha yaygın olanı ise tanıklık verme eylemidir; burada tanık, gördüğü veya gördüğünü iddia ettiği şeyin gerçekten gerçekleştiğini beyan eder. Daire, bu kullanımın Kur'an'daki yerlerini belirtir: borç, vasiyet, zina suçlaması ve boşanma ve hukuki dilin bu noktadan kaynaklandığını belirterek okuyucuyu tanığın kaydına yönlendirir, yani, [[concept/shahid|Tanık]] {cite:encyclopaedia-of-islam-2 vol. 9 p. 210}. Müzenin yargı ifadesi kaydı [[concept/testimony-shahada|Sertifikasyon]].
 
-Bu kaydın konusu olan üçüncü kullanım ise dini niteliktedir. Bölüm, bunun doğrudan Kur'an'dan olmadığını, ancak birkaç ayette ima edildiğini ve içindeki şahitliğin İslam inancının beyanı, yani Allah'tan başka ilah olmadığına ve Muhammed'in Allah'ın elçisi olduğuna dair beyan anlamına geldiğini belirtmektedir. Ayrıca, bu durumda bazen iki şahitliğin de söylendiğini ve [[concept/tashahhud-testimony-in-prayer|Teşehhüd]] {cite:encyclopaedia-of-islam-2 vol. 9 p. 210} {cite:encyclopaedia-of-islam-2 vol. 9 p. 211} maddesine atıfta bulunulduğunu eklemektedir.
+Bu kaydın konusu olan üçüncü kullanım ise dini bir uygulamadır. Daire, bunun doğrudan Kur'an'a ait olmadığını, birkaç ayette örtük olduğunu ve burada tanıklığın İslam inancını ilan etmek, yani Allah'tan başka bir ilah olmadığını ve Muhammed'in Allah'ın Elçisi olduğunu ilan etmek anlamına geldiğini ekler. Bazen bu durumda "iki tanıklık" denir ve girişe atıfta bulunur [[concept/tashahhud-testimony-in-prayer|Tashahhud]] {cite:encyclopaedia-of-islam-2 vol. 9 p. 210} {cite:encyclopaedia-of-islam-2 vol. 9 p. 211}.
 
-Dördüncü kullanım, üçüncüsünün bir uzantısıdır. Daire, şahitliğin İslam inancının en yüksek onay biçimini, yani İslam uğruna ölen kişinin görüntüsünü gösterebileceğini ve sahnenin iki girişine ve şehide, yani şehide ([[concept/martyr-shahid|]] {cite:encyclopaedia-of-islam-2 vol. 9 p. 211} atıfta bulunduğunu söylüyor.
+Dördüncü kullanım, üçüncünün bir uzantısıdır. Çember, tanıklığın İslam inancının en yüksek onay biçimlerini gösterebileceğini söyler; bu, İslam için ölen kişinin imgesidir ve türbenin girişlerine ve şehitlere atıfta bulunur, yani, [[concept/martyr-shahid|Şehit]] {cite:encyclopaedia-of-islam-2 vol. 9 p. 211}.
 
-## İlk tanıklık ve sözün söylenmesi
-Sözün, yani konuşulan sözün kaydında, dairenin kendisi ilgili bir okumayı kaydetmektedir. İbrahim'in soyunda kalıcı bir söz bıraktığını belirten Kur'an ayetinde, [[person/al-baydawi-abd-allah-ibn-umar|el-Baydavi de dahil olmak üzere yorumcular]], bunun çoğunlukla Tanrı'nın birliğinin teyidi anlamına geldiğini vurgulamışlardır; daire bunu ilk şahitliğe eşdeğer olarak adlandırmaktadır {cite:encyclopaedia-of-islam-2 vol. 4 p. 545}. Materyal ayrıca, İsa'nın [[person/isa-ibn-maryam|Tanrı'dan bir söz olarak tanımlanması ve]] [[concept/kalam-allah|Tanrı'nın konuşması]] sorusu da dahil olmak üzere, ilahi sözü daha geniş bir şekilde ele almaktadır; bu konular burada değil, ilgili kayıtlarda sunulmaktadır {cite:encyclopaedia-of-islam-2 vol. 4 p. 545}.
+## Kelimenin İlk Tanıklığı ve Telaffuzu
+Kelimenin girişinde, yani sözlü kelimede, aynı çember ilgili bir okumayı kaydeder. Kur'an'da, İbrahim'in kendisinden sonra kalıcı bir kelime yarattığı belirtilen ayette, yorumcular, bunlar arasında [[person/al-baydawi-abd-allah-ibn-umar|El-Baydavi]], çoğunlukla kastedilenin Tanrı'nın birliğinin bir teyidi olduğunu vurgulamak için ve Daire bunu ilk tanıklıkla eşdeğer olarak adlandırır {cite:encyclopaedia-of-islam-2 vol. 4 p. 545}. Makale ayrıca ilahi kelimeyi daha geniş bir şekilde ele alıyor ve bir açıklama da dahil olmak üzere [[person/isa-ibn-maryam|Isa]] Tanrı'dan gelen bir söz ve bir mesele olduğu [[concept/kalam-allah|Tanrı'nın sözleri]], ve bu konular kendi kayıtlarında sunulmuştur, burada değil {cite:encyclopaedia-of-islam-2 vol. 4 p. 545}.
 
-## Makalenin söylemediği şey
-Bu materyal kısa bir giriş niteliğindedir. Şahitliğin şartlarını veya bu konudaki mezhepler arasındaki ihtilafları belirtmemektedir; bu nedenle müze bu kaynak hakkında bu türden hiçbir şey kaydetmemektedir. Yukarıdaki ve aşağıdaki bölümler, inanç ve hadis kaynaklarından ve ders serisinden alınan bilgilerle bu kaydın daha fazla kanıtı niteliğindedir.
+## Makalede belirtilmeenler
+Materyal kısa bir giriştir. Tanıklık koşullarını veya okullar arasında herhangi bir anlaşmazlık belirtilmemiştir, bu nedenle müze bu kaynak hakkında hiçbir şey kaydetmemektedir. Yukarıda ve aşağıda bahsedilen bölümler inanç ve hadis kaynakları olarak kalmaktadır ve ders dizisi bu kayıt için diğer kanıtlardır.
 
-## Cebrail hadisinde
-Peygamber, Cebrail'e [[concept/islam-din|İslam'ı tanımlarken]] şöyle dedi: "Allah'a ibadet etmek ve O'na hiçbir şeyi ortak koşmamak" {cite:sahih-al-bukhari 50}.
+## Cebrail'in hadislerinde
+Peygamber bildiğinde [[concept/islam-din|İslam]] Cebrail dedi ki: "Allah'a ibadet edin ve O'na ortak olmayın." {cite:sahih-al-bukhari 50}.
 
 ## Burada bahsedilmeyenler
-İnanç kitapları, "Allah'tan başka tanrı yoktur" ifadesinin anlamı, şartları ve tek tanrıcılığın bölümleriyle ilgilenir; ve bunlar, yazarlarının sözleriyle birlikte daha sonraki bir inanç kaynakları grubuna eklenecektir ve burada sunulmamalarının nedeni, atıfta bulunulan kaynaklarda bulunmamalarıdır.
+İnanç kitapları, 'Allah'tan başka tanrı yoktur' anlamını, koşullarını ve tek tanrıcılık kategorilerini ele alır; bunlar yazarlarının ifadeleriyle birlikte daha sonraki doktrinsel kaynaklar koleksiyonunda eklenecektir, ancak burada referans verilen kaynaklardan yoksunlukları nedeniyle sunulmamıştır.
 
 ## Şeyh Ömer Abdul Kafi'ye Öğreten Kişi: Değerli Din
 
-Şeyh, imanın en yüksek dalının “Allah’tan başka ilah yoktur” sözü olduğunu ve bunların ilkinin de iman şahadeti olduğunu ve Ebu Cehl’in bunun anlamını kavradığını söylüyor {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep01 00:05:30} {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep01 00:39:00}. Sahabelerden birinin, “Allah’tan başka ilah yoktur” sözünün anlamının bir parçası olarak güvenilirliği, doğruyu söylemeyi ve yalan şahitlik etmemeyi kabul ettiğini, dolayısıyla onun için namazın güvenilirlikten ayrılamaz olduğunu belirtiyor {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep03 00:09:30}.
+Şeyh, inancın en yüksek dalının 'Allah'tan başka tanrı yoktur' sözü olduğunu, ilkinin şehitlik olduğunu ve Ebu Cahl'ın bunun anlamını anladığını söyler {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep01 00:05:30} {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep01 00:39:00}. Sahabelerden birinin güvenilirlik, doğruluk ve yanlış tanıklıktan kaçınmayı 'Allah'tan başka bir tanrı yoktur' anlamları arasında koyduğu ve onun için duanın güvenilirlikten ayrılmadığı belirtilir {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep03 00:09:30}.
 
-Şeyh, kişisel görüşüne göre, dua eden müminin “Allah’tan başka ilah yoktur” {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep06 00:15:30} ahlakını taşıdığına ve tevhid sözünün, kalbin imanla dolu olduğunun bir kanıtı olarak zorluk zamanlarında ortaya çıktığına inanmaktadır {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep11 00:17:00}.
+ويرى الشيخ، وهذا رأي شخصي له، أن المؤمن الذي يصلي يحمل أخلاق «لا إله إلا الله» {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep06 00:15:30}، وأن كلمة التوحيد تخرج عند الشدة دليلا على امتلاء القلب بالإيمان {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep11 00:17:00}.
 
 ## Oxford İslam Sözlüğü'nde
-İslam'ın şartlarına ilişkin sözlük maddesi, ilk şartın iki kısımdan oluşan iman ikrarı (şehadet) olduğunu belirtir: Birincisi, tek bir ilahi hakikate, yani tevhid inancına; ikincisi ise Allah'ın Muhammed aracılığıyla vahyedilen mesajını kabul etmeye işaret eder. Madde ayrıca, bu iki ikrarın söylenmesinin müminin daha geniş bir topluluğa, Müslüman topluluğuna (ümmete) girişini simgelediğini, İslam'ı kabul edenlerden istendiğini ve her farz namazın sonunda tekrarlandığını belirtir. {cite:oxford-dictionary-of-islam e1859}
+يعدّ مدخل القاموس عن الأركان الشهادة الركن الأول وهي شهادتان: الأولى تقرّ بالإيمان بحقيقة إلهية واحدة أي التوحيد، والثانية تقرّ بقبول رسالة الله كما أُوحيت عبر محمد. ويذكر المدخل أن النطق بها يدل على دخول المؤمن في الجماعة الأوسع أي الأمة، وأنها مطلوبة ممن يعتنق الإسلام، وأنها تُردَّد من جديد في ختام كل صلاة مفروضة. {cite:oxford-dictionary-of-islam e1859}
+
+## İslami İçerik Ansiklopedisi'nde
+تعرّف البطاقة الإسلام بأنه الاستسلام لله بالتوحيد والانقياد له بالطاعة والبراءة من الشرك وأهله، وتعرّف شهادة أن لا إله إلا الله بأنها أن يقر العبد عن اعتقاد جازم أن لا معبود بحق إلا الله فيعبده وحده، ولا تتحقق إلا بركنين هما نفي الألوهية عما سوى الله وإثبات العبادة الحقة له وحده، وتعدد لها ثمانية شروط هي العلم واليقين والإخلاص والصدق والمحبة والانقياد والقبول والكفر بما يعبد من دون الله، وتعرّف شهادة أن محمدًا رسول الله بأنها طاعته فيما أمر وتصديقه فيما أخبر واجتناب ما نهى عنه وزجر وألا يعبد الله إلا بما شرع. {cite:islamenc 114/20749} {cite:islamenc 114/20751} {cite:islamenc 114/20752} {cite:islamenc 114/20753}

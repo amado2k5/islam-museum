@@ -2,8 +2,8 @@
 id: concept/taqwa
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-23, source: content/ar/concept/taqwa.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/taqwa.md}
 ---
 ## Özet
 İbn Receb'e göre dindarlık, 'Nerede olursan ol Allah'tan kork' öğütünü açıklarken, hizmetkarın korktuğu ile arasına bir kalkan koyması ve onu buna karşı koruması olarak uyarmasıdır. Böylece, hizmetin Rab'be olan takvası, kendisi ile öfkesinden, gazabından ve cezasından korktuğu şey arasına bir kalkan koymaktır; bu da itaat ve günahlardan kaçınma eylemidir. {cite:ibn-rajab-jami-ulum-hikam p.378}
@@ -82,3 +82,6 @@ Onun için dindarlık, Allah'ın ilk ve sonuna verdiği öğüt, Peygamber'in ke
 ## El-Taberi'nin Tafsir'inde: 'Tanrı Korkusu'
 Al-Tabari, Tanrı'nın dindarları genel olarak dindarlık olarak tanımladığına inanır; bu nedenle anlamı, kabul edilmesi gereken geçerli bir argüman dışında halklarının hak ettiği bazı şeylerle sınırlı değildir. {cite:tafsir-tabari-shakir-v01 p. 234}
 Burada dindarlığın çoktanrıcılıktan kaçınmak ve kendini ikiyüzlülükten uzaklaştırmak olduğunu iddia edenlerin görüşü reddedilir, çünkü ahlaksız bir kişi çoktanrıcılıktan kaçınabilir ama dindarlar arasında olamaz. Bu konuşmacının, ahlaksızlık yapan ve dini yükümlülükleri ihmal eden birini ikiyüzlü olarak nitelendirmekte farklı olsa da, "dindarlar" anlamında doğru olabileceğini söyler; çünkü bir grup bilgin bunu yapanları ikiyüzlü olarak nitelendirirdi. {cite:tafsir-tabari-shakir-v01 p. 234}
+
+## İslami İçerik Ansiklopedisi'nde
+Kartta, Tanrı'nın hizmetkârlarına Tanrı'dan korkmalarını emrettiği ve bunu yapmaları için teşvik ettiği, bunun en zorunlu görevlerden biri ve inancın en önemli dallarından biri olduğu ve bu sayede her iki dünyada da yüksek bir statü ve başarıya ulaştığı belirtilir. {cite:islamenc 114/22396}

@@ -2,18 +2,19 @@
 id: concept/rahib-fiqh
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/concept/rahib-fiqh.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: draft
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/concept/rahib-fiqh.md}
 ---
 ## Ringkasan
-Dalam bahasa, 'rahib' berasal dari 'rahb' yang berarti 'takut,' dan merujuk pada penggunaan ibadah yang dihentikan di kalangan orang Kristen, dengan bentuk jamaknya adalah 'rahban'. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8572}
+Biarawan, dalam arti leksikal, adalah seseorang yang takut kepada Tuhan; dalam penggunaan umum, orang Kristen yang menarik diri dari dunia untuk beribadah, dan jamak adalah dua roh. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8572}
 
-## Diskriminasi dari orang lain
-Imam adalah seorang cendekiawan Kristen, para rabbi adalah cendekiawan Yahudi, dan biarawan adalah seorang pemuja yang taat. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8572} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8573}
+## Fitur
+Al-Qusay adalah sarjana Kristen, dan Ahabbar adalah ulama Yahudi; Raheeb adalah murid yang menarik diri. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8572} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8573}
 
-## Dia membunuhnya dalam jihad
-Jika biksu ikut bertarung, berbaur dengan orang, atau membantu petarung menurut pendapat mereka, diperbolehkan membunuh mereka setelah menang tanpa bantahan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8572}
-Adapun Mu'tazilites di biara mereka tanpa partisipasi, mayoritas (Hanafi, Maliki, Hanbali, dan satu narasi menurut Shafi'i) berpendapat bahwa mereka tidak boleh dibunuh, dan pandangan yang lebih jelas adalah diizinkan untuk membunuh mereka. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8572} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8573}
+## Membunuh dalam Jihad
+Jika biksu ikut bertarung, berbaur dengan orang-orang, atau membantu pejuang dengan nasihat mereka, mereka bisa dibunuh jika diambil berdasarkan kesepakatan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8572}
+Jika mereka menjauh satu sama lain dalam monakota mereka tanpa berpartisipasi, mayoritas (Hanafi, Maliki, Hanbali, dan Shafi'i memiliki satu sudut pandang) mengatakan mereka tidak dibunuh; pandangan Shafi'i yang lebih jelas memungkinkan hal ini. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8572} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8573}
 
 ## Jizya
-Pemaksaan jizya kepada para biksu menjadi bahan perdebatan, dan detailnya dapat dilihat dalam entri "Jizya." {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8573}
+Apakah biksu membayar jizya masih menjadi perdebatan; detailnya berada di bawah jizya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8573}

@@ -2,14 +2,14 @@
 id: object/staff-of-abdullah-ibn-unays
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/object/staff-of-abdullah-ibn-unays.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/object/staff-of-abdullah-ibn-unays.md}
 ---
-## Özet
-[[person/abdullah-ibn-unays|Halid bin Sufyan el-Hudhali]]'nin öldürülmesinden döndükten sonra evinde Peygamber [[event/killing-of-khalid-ibn-sufyan-al-hudhali|Abdullah bin Anis'e verilen bir]] asa. {cite:ibn-hisham-saqqa 4/268}
+## Genel Bakış
+Peygamberin verdiği bir asa [[person/abdullah-ibn-unays|Abdullah bin El-Anais]] evinde, döndükten sonra [[event/killing-of-khalid-ibn-sufyan-al-hudhali|Halid bin Sufyan el-Hadali öldürüldü]]. {cite:ibn-hisham-saqqa 4/268}
 
-## Haberler
-Peygamber ona dedi ki: Bu asa yanında tut; insanlar ona bunu sorduğunda ve o da Peygamber'e sormak için geri döndüğünde, dedi ki: "Diriliş gününde aramızda bir işaret var, çünkü o gün en küçüğük olanlar sarılacak." {cite:ibn-hisham-saqqa 4/268} İbn Anis kılıcıyla asayı vurdu ve asa, ölene kadar yanında kaldı. Sonra asayı kefenine sarmasını emretti ve hepsini gömdü. {cite:ibn-hisham-saqqa 4/268} Araştırmacılar "mutakhsarin"i, bellerinde yaslanan, yani çubuklar olarak yorumlar. {cite:ibn-hisham-saqqa 4/268}
+## Onun Hikayesi
+Peygamber ona dedi ki: "Bu asayı yanında tut." Biri ona bunu sorduğunda, Peygamber'e geri döndü ve şöyle dedi: "Bu, kıyamet gününde seninle benim aramda bir işarettir; o gün en az kişi, asaya yaslananlardır." {cite:ibn-hisham-saqqa 4/268} Sonra İbn Anis onu kılıcına bağladı ve ölene kadar yanında kaldı. Sonra onu kefenine koymasını emretti ve ikisini birlikte gömdü. {cite:ibn-hisham-saqqa 4/268} Akademisyenler, "sopalara güvenenlerin" makhsirlerin üzerinde dinlenenlerdir; makhsirler ise çubuklardır. {cite:ibn-hisham-saqqa 4/268}
 
 ## Not
-Sopaya dair hiçbir maddi iz yoktur; giriş, İbn İşak'ın anlattığı raporu korumaktadır.
+Asanın maddi bir işareti yoktur. Giriş, İbn İshaq'ın anlattığı hikayesini korur.

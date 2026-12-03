@@ -2,13 +2,12 @@
 id: person/salma-bint-attab
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/salma-bint-attab.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/salma-bint-attab.md}
 ---
-
-## Özet
-Uyaynah ibn Husn'[[person/uyayna-ibn-hisn|un Banu al-Anbar]]'a baskın [[group/banu-al-anbar|yaptığı gün bir kadın şiir okur]]; İbn İshaq onu sadece isimleriyle anar: "O gün Selma bint Attab dedi ki," ve onun için iki ayet söyler. {cite:ibn-hisham-saqqa 4/270} Bu iki ayette, 'Adi ibn Jundub'un kötülükle karşılaştığını, düşmanların her yandan kuşattığını ve onurlarının ve dedelerinin kaybolduğunu belirtir; İbn Hisham, Adi ibn Jundub'un Banu al-Anbar'dan, Al-Anbar ibn Amr ibn Tamim'den olduğunu söyler. {cite:ibn-hisham-saqqa 4/270} [[work/salma-bint-attab-verses-on-banu-al-anbar|Onun iki evine]] ve [[event/sariyya-of-uyayna-to-banu-tamim|Uyaynah seferine]] bakın.
+## Genel Bakış
+Kendisinin olduğu gün şiir yazan bir kadın [[person/uyayna-ibn-hisn|Uyayna bin Hisn]] Baskın [[group/banu-al-anbar|Bani El Anbar]]. İbn İshaq onu sadece isimleriyle anar: "Salma bint 'Atab o gün dedi ki," ve onun dizesinden iki satıra anar {cite:ibn-hisham-saqqa 4/270}. Her iki satırda da "Adi ibn Jundub"un karşılaştığı kötülükten ve düşmanların onları her yönden kuşatıp şan ve servetlerini bıraktıklarından bahseder. İbn Hisham, Adi ibn Jundub'un Banu el-Anbar'dan olduğunu ve Anbar'ın Amr ibn Tamim'in oğlu olduğunu söyler {cite:ibn-hisham-saqqa 4/270}. bak [[work/salma-bint-attab-verses-on-banu-al-anbar|Onun dizeleri]] و [[event/sariyya-of-uyayna-to-banu-tamim|Al Uyaina Seferi]].
 
 ## Roman İşaretleri
-- Tamim'e atfedilmesi, İbn İshaq'a göre metin olmayan Banu el-Anbar ağıt istasyonundan bir çıkarımdır.
-- "Al-Mahwawa" baskısının editörleri, iki dağ arasındaki alçak konumu ve "ataları" iyi şans ve şans olarak yorumlar. {cite:ibn-hisham-saqqa 4/270}
+- Tamim'e atfedilmesi, İbn İshaq'taki bir ifade değil, ağıt konusu olan Beni el-Anbar'dan bir sonuçtur.
+- Bu sayının editörleri, "Al-Mahout"u iki dağ arasında alçak bir yer olarak, "Al-Jadud"u ise şans ve şans olarak tanımlıyor {cite:ibn-hisham-saqqa 4/270}.

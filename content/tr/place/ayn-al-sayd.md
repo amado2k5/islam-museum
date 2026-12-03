@@ -2,14 +2,14 @@
 id: place/ayn-al-sayd
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/place/ayn-al-sayd.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/place/ayn-al-sayd.md}
 ---
-## Özet
-Avcılığın gözü, türünün gözlerinden biridir.
+## Genel Bakış
+Ayn el-Seyyid: el-Taff'ın kaynakları arasında bir kaynak.
 
-## İsim ve geçmişi
-Al-Baladhuri, adını balıkların içinde toplanmasından dolayı aldığını anlatır. Bu bir mammodur ve içinde bir Müslüman adamın atının bacakları oluşmuştu, bu yüzden kazdı ve su ona göründü. Onu ortaya çıkarıp arındıran insanları topladı ve geri döndü. {cite:futuh-buldan-maarif-1407 p.419}
+## Adı ve hikayesi
+Al-Baldhuri, adanın adını, balıkların orada toplanmasından dolayı aldığını anlatır. Adanın mühürlenmesi ve bir Müslüman atın bacakları yerleştirilmesi, kazması ve su ona görünmesinin sebebinin ardından ortaya çıkmak olduğunu anlatır. Adayı açıp temizlemek için bir grup insan topladı, ta ki su onarılana kadar. {cite:futuh-buldan-maarif-1407 p.419}
 
-## Sahiplik
-'Ayn, Hasan ibn Hasan ibn Ali ibn Ali ibn Ebi Talib'in soyundan satın alan İsa ibn Ali'nin mülkü oldu. O, el-Hasan ibn el-Hasan, Ümmü Kultum bint Hasan ibn Hasan ile birlikteydi. Al-Baladhuri, Muaviyet'in Hasan ibn Ali'ye bu Ayn al-Seyyid'i halifelik karşılığında başkalarıyla birlikte verdiğini belirtir. {cite:futuh-buldan-maarif-1407 p.420}
+## Sahipliği
+Pınar, Hasan ibn al-Hasan ibn Ali ibn bin Ebi Talib'in soyundan satın alan İsa ibn Ali'ye geçti. El-Hasan ibn el-Hasan'ın elinde, el-Hasan ibn el-Hasan'ın kızı Um Kulthum vardı. Al-Baldhuri, Muawiya'nın Hasan ibn Ali'ye bu 'Ayn al-Sayyid'i, diğer şeylerin yanı sıra, halifelik karşılığında verdiğini belirtir. {cite:futuh-buldan-maarif-1407 p.420}

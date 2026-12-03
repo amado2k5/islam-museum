@@ -2,15 +2,15 @@
 id: group/zawawa
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/group/zawawa.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/group/zawawa.md}
 ---
-## Ringkasan
-Zawawa berasal dari klan Katama, dan Katama adalah salah satu klan Berber terbesar. Ibn Khaldun menyebutkan bahwa tanah air mereka adalah pegunungan menjulang dan medan terjal yang mengelilingi Bejaia hingga Tadlis. {cite:tarikh-ibn-khaldun-ibar}
+## Ikhtisar
+Zawawa adalah cabang dari Katama, dan Kotama adalah salah satu cabang terbesar dari bangsa Berber. Ibn Khaldun mengatakan tanah asal mereka adalah pegunungan tinggi dan tanah terjal di sekitar Ja'iyat sampai akhirnya terdelusi. {cite:tarikh-ibn-khaldun-ibar}
 
-## Berita mereka
-Mereka memiliki banyak klan. Ibn Khaldun menggambarkan mereka sebagai orang-orang yang tangguh dan garang dalam ujian Maghreb. {cite:tarikh-ibn-khaldun-ibar}
+## Sejarah mereka
+Mereka memiliki banyak cabang. Ibn Khaldun menggambarkan mereka sebagai orang-orang yang penuh semangat dan kuat yang terlibat dalam konflik Maroko. {cite:tarikh-ibn-khaldun-ibar}
 
-Mereka bersaing dengan raja-raja Banu Hammad di Benteng, Ziriid, dan Banu Abd al-Wad. Urusan mereka di pegunungan diatur sesuai dengan cara penduduk pegunungan hingga era Ibn Khaldun. {cite:tarikh-ibn-khaldun-ibar}
+Mereka bersaing dengan raja-raja Banu Hammad di benteng, serta dengan Zurayyyin dan Banu Abd al-Wad. Urusan mereka dijalankan di pegunungan mereka dengan cara masyarakat pegunungan hingga era Ibn Khaldun. {cite:tarikh-ibn-khaldun-ibar}
 
-Butuh sumber tambahan: Al-Tawarik, dan sumber kedua selain Ibn Khaldun.
+Sumber kedua diperlukan: tanggal, dan sumber lain selain Ibn Khaldun.

@@ -2,16 +2,16 @@
 id: person/hanzala-ibn-abi-amir
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/hanzala-ibn-abi-amir.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/hanzala-ibn-abi-amir.md}
 ---
 
-## Özet
-[[person/hanzala-ibn-abi-amir|Hanzala ibn Abi Amir al-Ansari al-Awsi]], 'Al-Ghasil' olarak bilinen, [[event/battle-of-uhud|Uhud Muharebesi]] 'nde {cite:mubarakpuri-raheeq ص262} savaşanlar arasındaydı. Babası Ebu Amir, günahkar {cite:mubarakpuri-raheeq ص262} olarak adlandırılan bir keşişti.
+## Genel Bakış
+[[person/hanzala-ibn-abi-amir|Hanzala ibn Abi Amir al-Ansari al-Ussi]], "Al-Ghashir" olarak bilinen, savaşanlardan biri [[event/battle-of-uhud|Uhud Muharebesi]]. {cite:mubarakpuri-raheeq p.262}. Babası Abu Amir, "Günahkar" olarak adlandırılan bir keşişti. {cite:mubarakpuri-raheeq p.262}.
 
-## Bir Bölümde
-Hanzala yeni evliydi. Eşiyle birlikteyken savaş çığlığını duyunca kollarından çekildi ve savaşmaya başladı, safları bozarak savaş alanına ulaştı {cite:mubarakpuri-raheeq ص262}.
+## Sınırlarda
+Hanzala yeni evlenmişti. Savaş çığlığını eşiyle birlikte duyunca, kollarından çekilip savaşmaya başladı, savaş alanına ulaşana kadar safları aşmaya başladı. {cite:mubarakpuri-raheeq p.262}.
 
 ## Araştırmacılar İçin Notlar
-- Meleklerin şehitliği ve yıkanmasıyla ilgili kendisine atfedilen şeyleri henüz yerel kaynaklarda okumamıştır; bu nedenle, nektarda ve orijinal kaynaklarda gözden geçirilmeden önce burada bahsedilmemiştir.
-- Yukarıdaki bilgiler mühürlü nektardır; madde kabul edilmeden önce İbn Hişam ve İbn İshaq'ın biyografileriyle karşılaştırılmalıdır.
+- Şehitliği ve melekler tarafından yıkanmasıyla ilgili kendisine atfedilen anlatımlar henüz yerel kaynaklarda okunmamıştır; bu nedenle, burada avuç ve orijinal kaynaklarla doğrulanmadan önce bahsedilmemiştir.
+- Yukarıdaki olaylar mühürlü adamdan kaynaklanmaktadır; kayıt onayı için İbn Hişam ve İbn İshaq'ın biyografisiyle karşılaştırılmalıdır.

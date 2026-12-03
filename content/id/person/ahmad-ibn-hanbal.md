@@ -2,8 +2,8 @@
 id: person/ahmad-ibn-hanbal
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-23, source: content/ar/person/ahmad-ibn-hanbal.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/ahmad-ibn-hanbal.md}
 ---
 
 ## Ringkasan
@@ -135,3 +135,6 @@ Blog OpenITI dari penulis ini menyimpan 17 karya di bawah ID 0241IbnHanbal, term
 
 ## Dalam file referensi Biblissima
 Berkas referensi Prancis Biblissima mencatat bendera ini di bawah ID Q511 dalam bentuk nama «Aḥmad ibn Muḥammad Ibn Ḥanbal (0780-0855)», dan formatnya mencakup tahun kelahiran dan kematian sebagaimana tercantum dalam berkas. {cite:biblissima Q511}
+
+## Dalam Ensiklopedia Konten Islam
+Kartu tersebut menyebutkan bahwa Abu Abdullah al-Shaybani lahir pada tahun 164 H, dan menganggapnya sebagai salah satu Imam terkemuka dalam Islam. Al-Shafi'i melaporkan bahwa ia digambarkan sebagai Imam dalam hadis, fiqh, bahasa, Al-Qur'an, kemiskinan, asketisme, kesalehan, dan Sunnah {cite:islamenc 108/10217}.

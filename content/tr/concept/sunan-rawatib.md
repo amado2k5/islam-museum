@@ -2,8 +2,8 @@
 id: concept/sunan-rawatib
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/sunan-rawatib.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/sunan-rawatib.md}
 ---
 ## Tanım
 'rawatib'in çoğulu, 'rātibah' ('rātibah') olup, eğer sabit hale gelirse ve kalıcı olursa 'tātātib' (bir şeyin rütbeleri) kelimesinden gelir. Sünnet, onu sürdürmedeki ısrarın meşruiyeti nedeniyle 'al-rawatib' (geleneksel uygulamalar) olarak adlandırılır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9848} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9849}
@@ -65,7 +65,10 @@ Malikiler, fajr sünneti dışında gönüllü namazların yapılmadığını s�
 Hanbaliler, eksik maaşların az sayıda olan zorunlu eylemlerle telafi edildiğini; çok fazlaysa, terk edilmesinin tercih edildiğini söyler; ancak Fecr Sünneti'nde çok fazla olsa bile telafi edilirler. Eş ve işçi, zorunlu işlemlerle birlikte maaş ödeyebilmektedir çünkü onlara bağımlıdırlar. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9859}
 
 ## Ahmed Farid'in "Tekne" derslerinde
-[[work/the-boat-ahmad-farid|"El-Karib"te]] Ahmed Farid [[person/ahmad-farid|, yazılı olanlar]] hariç, gün ve gece on iki rek'et yapar; bunlar gönüllü namazların ilk örnekleridir; [[person/umm-habiba-bint-abi-sufyan|Üm Habiba hadislerinden]], kim namazlar yaparsa cennette bir ev inşa ettirir. {cite:assabile-ahmad-farid the-boat/ep10 00:01:30} {cite:assabile-ahmad-farid the-boat/ep10 00:02:00} Namaz kıldıktan sonra, kulun Allah'a yaklaşması ve O'nu sevmesi için nivaları tamamladıktan sonra onları koyar. {cite:assabile-ahmad-farid the-boat/ep10 00:01:00}
+içinde [[work/the-boat-ahmad-farid|"Tekne"]] yapmak [[person/ahmad-farid|Ahmed Farid]] Yazılı olanlar hariç, gün ve gece on iki rekât. Gönüllü namazların ilk örnekleri hadislerdendir. [[person/umm-habiba-bint-abi-sufyan|Um Habiba]] Onlara dua eden herkesin cennette bir ev inşa ettirilmesini ister. {cite:assabile-ahmad-farid the-boat/ep10 00:01:30} {cite:assabile-ahmad-farid the-boat/ep10 00:02:00} Ve zorunlu eylemleri tamamladıktan sonra, onları hizmetkârın Tanrı'ya yaklaşması ve O'nu sevmesi için eylemlere yerleştirir. {cite:assabile-ahmad-farid the-boat/ep10 00:01:00}
 
 ## Abdulrahman Mansour'un "Ailelerimiz" programında
-[[person/abd-al-rahman-mansour|Abdulrahman Mansour]], 'Ahalina' [[work/ahaleena|programında, geç çocuklukta zorunlu]] namazları kurduktan sonra gönüllü namazlara dahil edilmesini, günde on iki onaylanmış rek'ahı belirterek ve çocuğun zorunlu namazlarda yaptığı gibi kademeli ilerlemenin gerekli olduğunu belirtir. {cite:assabile-abd-al-rahman-mansour ahaleena/ep09 00:13:00} {cite:assabile-abd-al-rahman-mansour ahaleena/ep09 00:13:30} Orta çocuklukta, gönüllü namazları seviyorsa övgüyü övmeyi ödül olarak kabul eder. {cite:assabile-abd-al-rahman-mansour ahaleena/ep08 00:12:30}
+Tavsiye eder [[person/abd-al-rahman-mansour|Abd El, Rahman Mansour]] Programında [[work/ahaleena|"Ahalina"]] Zorunlu namazları kurduktan sonra, günde on iki onaylanmış rekât belirterek ve zorunlu namazlarda olduğu gibi kademeli ilerlemenin gerekli olduğunu belirterek çocuğu geç çocukluk evresine dahil etmelidir. {cite:assabile-abd-al-rahman-mansour ahaleena/ep09 00:13:00} {cite:assabile-abd-al-rahman-mansour ahaleena/ep09 00:13:30} Orta çocuklukta, gönüllü duaları seviyorsa çocuğu övmeyi ödül olarak kabul eder. {cite:assabile-abd-al-rahman-mansour ahaleena/ep08 00:12:30}
+
+## İslami İçerik Ansiklopedisi'nde
+Kart, Düzenli İşlerin Sünnetini tanımlar ve ayrıca bunları, Peygamber'in ezberlediği ve öncesinde, sonrasında veya her ikisinde gerçekleşen çoğu zorunlu eylemle bağlantılı olan onaylanmış Sünnetler olarak adlandırır. On iki rekah olarak sayılırlar, eylemin erdemleri arasında sayılır ve inancın bir dalı olarak kabul edilirler. {cite:islamenc 114/22409}

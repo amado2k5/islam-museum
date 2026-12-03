@@ -2,8 +2,8 @@
 id: concept/zafaran
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/concept/zafaran.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/concept/zafaran.md}
 ---
 
 ## Alam dan Pilihan
@@ -24,3 +24,6 @@ Organ makanan: Ini adalah cairan yang mengurangi keinginan oleh antasidnya di la
 Organ yang terguncang: Organ ini mengiritasi lambung dan mendorong buang air kecil, serta membantu kekerasan rahim meskipun minyaknya lemah. Beberapa orang mengklaim dia memberinya air saat persalinan berkepanjangan, dan dia langsung melahirkan. {cite:canon-ibn-sina-print-v1 p.464}
 Racun: Dikatakan bahwa sejumlah racun dibunuh oleh rekreasi, dan jumlahnya dihilangkan karena itu adalah kuantitas. {cite:canon-ibn-sina-print-v1 p.464}
 Al-Abdal: menggantikan lotere dan kulit sleikha, dan nisb dihilangkan karena keduanya adalah bagian. {cite:canon-ibn-sina-print-v1 p.464}
+
+## Dalam Ensiklopedia Konten Islam
+Kartu tersebut mendefinisikan saffron sebagai tanaman bawang kuning dengan aroma yang menyenangkan dan rasa khas, serta menyatakan bahwa tanaman ini digunakan untuk obat-obatan, parfum, makanan, dan pewarnaan, serta jenis liar dan musim panas {cite:islamenc 105/1667}.

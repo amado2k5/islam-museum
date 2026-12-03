@@ -2,8 +2,8 @@
 id: person/ammar-ibn-yasir
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-23, source: content/ar/person/ammar-ibn-yasir.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/ammar-ibn-yasir.md}
 ---
 Ammar ibn Yasir, seorang mantan Banu Makhzum; ia dan orang tuanya memeluk Islam dan semuanya disiksa, lalu ia meninggal [[person/yasir-ibn-amir|Ayahnya]] Dalam penyiksaan dan penusukan [[person/sumayya-bint-khayyat|Ibunya, Somaya,]] Dia adalah syahid wanita pertama dalam Islam, dan Nabi akan memberikan kabar bahagia tentang Surga saat mereka disiksa. {cite:mubarakpuri-raheeq}
 
@@ -11,6 +11,9 @@ Ia meragukan jumlahnya di antara delapan puluh tiga orang yang bermigrasi ke [[e
 
 ## Tentang Penyiksaan Keluarganya (Al-Raheeq Al-Khatoum, hlm. 90)
 Para musyrikis biasa menyingkirkan Ammar dan ayahnya [[person/yasir-ibn-amir|Yasra]] dan ibunya [[person/sumayya-bint-khayyat|Somaiya]] Kepada Al-Abtah, ketika percikan api dipanaskan, mereka akan menyiksa mereka dengan lautnya. Nabi melewati mereka dan berkata: Bersabarlah, wahai keluarga Yasir, karena tujuan kalian adalah Surga. Yasir meninggal dalam penderitaan, dan Abu Jahl menusuk wajah Sumayyah dengan tombak, dan dia meninggal. {cite:mubarakpuri-raheeq p.90}. Mereka membuat hukuman untuk Ammar menjadi berat dengan panas, batu, dan tenggelam sampai mereka setuju untuk menyebut dewa mereka sebagai paksaan, sehingga Allah mewahyukan ayat paksaan dalam dirinya {cite:mubarakpuri-raheeq p.90}.
+
+## Dalam Ensiklopedia Konten Islam
+Kartu tersebut mengidentifikasinya sebagai Abu al-Yaqzan al-Ansi al-Makki, seorang mantan Banu Makhzum, salah satu pendahulu paling awal, dan ibunya Sumayyah adalah salah satu sahabat wanita senior. Ia menyebutkan bahwa ia disiksa dengan berat demi Allah, menyaksikan Badr, dan semua pertempuran terjadi dengan Rasulullah {cite:islamenc 108/10224}.
 
 ## Untuk kuncup
 Ammar ibn Yasir, seorang mantan Banu Makhzum; ia dan orang tuanya memeluk Islam, dan ibunya Sumayyah adalah syahid pertama dalam Islam. Nabi biasa memberikan kabar bahagia tentang Surga selama masa ujian mereka.

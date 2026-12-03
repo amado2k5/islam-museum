@@ -2,16 +2,16 @@
 id: person/abu-khazim
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/abu-khazim.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/abu-khazim.md}
 ---
-## Ringkasan
-Abu Khazim adalah seorang hakim, yang disebutkan oleh Al-Suyuti dalam 'Tarikh al-Khulafa' dalam laporannya bersama [[person/al-mutadid|al-Mu'tadid]]. {cite:tarikh-khulafa-minhaj-1434 p. 576}
+## Ikhtisar
+Abu Khazim, hakim yang disebut oleh Al-Suyuti dalam "Tarikh al-Khulafa" dalam narasinya tentang [[person/al-mutadid|agresor]]. {cite:tarikh-khulafa-minhaj-1434 p. 576}
 
-## Posisinya tentang Al-Mu'tadid
-Al-Mu'tadid mengatakan kepadanya bahwa ia berutang kepada seseorang, dan para krediturnya telah membuktikan hal itu kepadanya. Abu Khazim mengatakan bahwa Panglima Orang Beriman menyebutkan apa yang ia katakan kepadanya ketika ia menirunya, dan bahwa ia mengambil masalah itu dari lehernya dan meletakkannya di pundaknya. Dan tidak diperbolehkan menilai harta seseorang bagi pengklaim kecuali dengan bukti. {cite:tarikh-khulafa-minhaj-1434 p. 576}
+## Sikapnya di depan agresor
+Khalifah mengirimkan pesan kepadanya bahwa seorang pria berutang kepadanya, dan para krediturnya telah membuktikan hal itu di hadapannya. Abu Khazim menjawab bahwa Pemimpin Orang Beriman mengingat apa yang diucapkannya saat mengangkatnya, bahwa dia telah mengambil masalah itu dari lehernya dan meletakkannya di lehernya, dan bahwa tidak diperbolehkan menilai harta penuntut kecuali berdasarkan bukti. {cite:tarikh-khulafa-minhaj-1434 p. 576}
 
-Kedua saksi menahan diri untuk tidak bersaksi karena takut, dan tidak ada yang dibayar kepada Al-Mu'tadid. {cite:tarikh-khulafa-minhaj-1434 p. 576}
+Kedua saksi menolak bersaksi karena takut dan tidak menyerahkan apa pun kepada pihak yang bermusuhan. {cite:tarikh-khulafa-minhaj-1434 p. 576}
 
-## Apa yang membutuhkan sumber
-Nama lengkap dan tanggal kematiannya memerlukan sumber tambahan.
+## Catatan untuk Peneliti
+- Nama lengkap dan tanggal kematiannya memerlukan sumber tambahan.

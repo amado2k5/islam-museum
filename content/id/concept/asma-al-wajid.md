@@ -2,12 +2,12 @@
 id: concept/asma-al-wajid
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/concept/asma-al-wajid.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/concept/asma-al-wajid.md}
 ---
 
 ## Ringkasan
-Al-Wajid: Dia yang menginginkan segala sesuatu yang diinginkan orang kaya yang tidak membutuhkan apa pun. Ini adalah nama ke-64 dalam daftar Nama-nama Terindah Allah, seperti yang disebutkan dalam hadis Abu Huraira di Al-Tirmidhi {cite:jami-al-tirmidhi}; Ibn Qayyim al-Jawziyyah mendedikasikan satu bab untuk menjelaskan nama-nama ini dalam Jala al-Afham {cite:jala-afham-ibn-qayyim}.
+Al-Wajid: Siapa yang menginginkan segalanya, yang kaya menginginkan dan tidak membutuhkan apa-apa. Ini adalah nama ke-enam puluh empat dalam daftar nama Allah yang paling indah, seperti yang disebutkan dalam hadits Abu Huraira di At-Tirmidhi {cite:jami-al-tirmidhi}; Ibn Qayyim al-Jawziyyah mendedikasikan satu bab untuk menjelaskan nama-nama ini dalam Jalal al-Afham {cite:jala-afham-ibn-qayyim}.
 
 ## Per tahun
-Ia diceritakan dalam hadits Abu Huraira: "Sesungguhnya, Allah memiliki sembilan puluh sembilan nama, seratus kecuali satu; siapa pun yang menyebutkannya akan masuk Surga" {cite:sahih-muslim}.
+Mereka menceritakan dalam hadits Abu Harira: "Allah memiliki sembilan puluh sembilan nama, seratus kecuali satu; dan siapa pun yang mengingatnya akan masuk Surga." {cite:sahih-muslim}.

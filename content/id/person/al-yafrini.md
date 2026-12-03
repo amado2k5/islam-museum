@@ -2,8 +2,8 @@
 id: person/al-yafrini
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/person/al-yafrini.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/al-yafrini.md}
 ---
 ## Ikhtisar
 Abu Zakariya Yahya ibn Ali ibn Sultan al-Yafrini, seorang ahli hukum, ahli tata bahasa, dan cendekiawan sastra, menentang Ibn Hubaysh. Ia lahir pada tahun 641 Hh dan unggul dalam bahasa Arab; di Timur, ia disebut "Gunung al-Qawa'id." {cite:nafh-tib-maqqari p.150-151}

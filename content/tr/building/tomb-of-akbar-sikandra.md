@@ -2,12 +2,12 @@
 id: building/tomb-of-akbar-sikandra
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
 status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/building/tomb-of-akbar-sikandra.md}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/building/tomb-of-akbar-sikandra.md}
 ---
-## Özet
-[[place/agra|Agra]] yakınlarındaki Skandere'de bulunan [[person/jalal-al-din-akbar|daha büyük bir]] türbe, Timurluların kendi türbesini inşa etme geleneğine göre imparator tarafından hayattayken başlatılmış ve oğlu tarafından tamamlanmıştır. {cite:brookes-gardens-of-paradise-1987 p.136}
+## Genel Bakış
+Mezar [[person/jalal-al-din-akbar|En Büyük]] Yakındaki Sikandra'da [[place/agra|Baştan çıkarma]] İmparator, Timurlu geleneğine göre hayatı boyunca özel bir mezar inşa ederek bu mezar inşa etmeye başladı ve oğlu onu tamamladı. {cite:brookes-gardens-of-paradise-1987 p.136}
 
-## yemek tarifi
-Kırmızı kumtaşından yapılmış ve mermerle süslenmiş devasa bir yapı olan bu anıt mezar, görkemli türbeyi vurgulamak için orantılı dörtgen bir bahçenin ([[concept/chaharbagh|çaharbagh) tam ortasında yer almaktadır]]. [[person/john-brookes|Brooks]], bu yapının, selefi [[building/humayun-tomb|Humayun Türbesi gibi, daha sonraki Babür mimarisini önceden haber verdiğini ve havuzları birbirine bağlayan su kanallarının dar kaldığını ancak artık daha merkezi bir plana göre yönlendirildiğini savunmaktadır. Bahçe bugün geleneksel selvi, çam ve çınar ağaçlarından ve akan suyun canlılığından yoksundur. {cite:brookes-gardens-of-paradise-1987 p.136} Giriş kapısının ince minareleri]], [[building/taj-mahal|Tac Mahal'in]] minarelerinin öncüsüdür. {cite:brookes-gardens-of-paradise-1987 p.154}
+## Açıklama
+Mermerle kaplı devasa kırmızı bir yapıdır ve dört kare halinde düzenlenmiş bir bahçede ([[concept/chaharbagh|Sharbagh]]) büyük mezarı vurgulamak için orantılı. L [[person/john-brookes|Brooks]] Boyutu, selefi gibi [[building/humayun-tomb|Humayun'un Türbesi]], Moğolların sonraki inşasının yolunu açmıştır; rezervuarlarını birbirine bağlayan su kanalları dar kalmaya devam etmekle birlikte daha güçlü bir pivot planına sahiptir. Bugün bahçe, klasik servi, çam, çatı ve akan su yaşamı yetiştiriciliğinden yoksundur. {cite:brookes-gardens-of-paradise-1987 p.136} Kapısındaki ince minareler, aşağıdakilerden önce inşa ediliyordu [[building/taj-mahal|Tac Mahal]]. {cite:brookes-gardens-of-paradise-1987 p.154}

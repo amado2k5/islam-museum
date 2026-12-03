@@ -2,11 +2,11 @@
 id: person/fakhr-al-din-ibn-al-shaykh
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/fakhr-al-din-ibn-al-shaykh.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/fakhr-al-din-ibn-al-shaykh.md}
 ---
-## Özet
-Şeyhlerin şeyhi Sadr al-Din al-Juwayni'nin oğlu, sultanlık milletvekili; mütevazı bir cumhurbaşkanı, saygın bir usta, zekâ, muhakeme, kurnazlık, cesaret ve cömertliğe sahipti. {cite:shadharat-dhahab p. 246-247}
+## Genel Bakış
+Sultanlık milletvekili Şeyh Şeyh Sadr al-Din el-Cüveyni'nin oğlu Fakhr al-Din ibn al-Sheikh; saygın bir lider, akıl, bilgelik, kurnazlık, cesaret ve cömertlik ustası. {cite:shadharat-dhahab p. 246-247}
 
 ## Hapishane ve savaşlar
-Sultan onu 40 Hicri yılında hapse attı ve ağır zorluklar yaşadı. El-Hasan'da üç yıl kaldı, sonra onu serbest bıraktı, ayrıcalıklar sağladı ve orduya götürdü; 1944'te Askalon ve Tiberya'nın fethine öncülük etti, 1947'de Franklar iktidara geldiğinde Damietta'daydı ve Mansura'da bıçaklandı, yüzüne iki kez vuruldu ve yere düştü. {cite:shadharat-dhahab p. 246-247}
+Sultan onu 640'ta hapse attı; zorluklara katlandı ve üç yıl kalede kaldı, ardından serbest bırakıldı, onurlandırıldı ve orduya alındı. 644'te Aşkelon ve Tiberya'nın fethine liderlik etti, 647'de Franklar kuşattığında Damietta'daydı ve zafer günü yüzünden iki kez bıçaklandı ve düştü. {cite:shadharat-dhahab p. 246-247}

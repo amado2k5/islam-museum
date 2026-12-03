@@ -2,13 +2,13 @@
 id: work/imamat-wuld-al-abbas
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/work/imamat-wuld-al-abbas.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/work/imamat-wuld-al-abbas.md}
 ---
-## Ringkasan
-Sebuah buku yang dikaitkan [[person/al-masudi|oleh al-Mas'udi]] dengan Amr ibn Bahr al-Jahiz berjudul 'Imamat Putra Abbas.' Perlu disebutkan bahwa al-Jahiz mengutip aliran pemikiran Rawandi, menyebutkan tindakan Abu Bakr dalam Fadak dan kisahnya dengan Fatimah, klaim warisan dari ayahnya, serta syahidnya atas suaminya, dua putra, dan um Ayman. {cite:muruj-al-dhahab p.224}
+## Ikhtisar
+Sebuah buku berjudul "Immamate Anak Abbasiyah" (Immamate Putra Abbasiyah), yang [[person/al-masudi|Al-Masoudi]] Agama ini dikaitkan dengan Amr ibn Bahr al-Jahiz. Al-Mas'udi mengatakan bahwa Al-Jahdafi berdebat dengan ajaran Rwanda, menyebutkan tindakan Abu Bakr terkait al-Fadil, perselisihannya dengan Fatimah mengenai warisan dari ayahnya, serta penyaksian kembali suaminya, dua putra, dan um Ayman sebagai saksi. {cite:muruj-al-dhahab p.224}
 
-## Pendapat Al-Masoudi tentang tujuan buku ini
-Al-Mas'udi mengatakan bahwa Al-Jahiz tidak menyusun kitab itu untuk menyelidiki argumen Rarawandi, karena itu bukan doktrin yang dimaksudnya; melainkan ia melakukannya karena hiburan dan kegembiraan. {cite:muruj-al-dhahab p.224}
+## Perspektif Al-Masoudi tentang tujuan buku ini
+Al-Mas'udi mengatakan bahwa Al-Khadhaz tidak menulis buku ini sebagai tinjauan lengkap tentang argumen Rwanda, karena itu bukan keyakinannya, dan ia melakukannya untuk hiburan dan sebagai bentuk kecerdasan. {cite:muruj-al-dhahab p.224}
 
-Ini hanya putusan Al-Masudi, dan museum tidak memverifikasinya dari sumber lain.
+Ini hanya putusan Al-Mas'udi; museum tidak memverifikasi sumber lain.

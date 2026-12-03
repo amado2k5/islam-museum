@@ -2,21 +2,21 @@
 id: person/qadi-khan
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/qadi-khan.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/qadi-khan.md}
 ---
 
-## Ringkasan
+## Ikhtisar
 
-Fakhr al-Din al-Hasan ibn Mansur ibn Abi al-Qasim Mahmoud ibn Abd al-Aziz, yang dikenal sebagai 'Qadi Khan' al-Awzjandi al-Farghani, adalah seorang ahli hukum Hanafi terkemuka yang meninggal pada tahun 592 H (1196 M). {cite:al-aalam vol. 2 p. 223}
+Fakhr al-Din al-Hasan ibn Mansur ibn Abi al-Qasim Mahmoud ibn Abd al-Aziz, yang dikenal sebagai Qadi Khan al-Awzjandi al-Farghani, adalah seorang ahli hukum Hanafi yang dianggap sebagai salah satu ulama terkemuka di sekolahnya. Ia meninggal pada tahun 592 H / 1196 M.{cite:al-aalam vol. 2 p. 223}
 
-## Rasionnya
+## Nisba
 
-Ia dikaitkan dengan Uzjend, sebuah kota di wilayah Isfahan dekat Fergana, dan dikenal sebagai Uzjandi al-Farghani. {cite:al-aalam vol. 2 p. 223}
+Monumennya karya Ozjandi merujuk pada Ozjand, sebuah tempat di wilayah Isfahan dekat Fergana, yang memberikan bagian kedua dari namanya.{cite:al-aalam vol. 2 p. 223}
 
-## Karya-karyanya
+## Karya
 
-Ia menulis "Al-Fatawa" yang dicetak dalam tiga jilid, "Al-Waqi'at," "Al-Muhadhar," dan "Sharh Adab Al-Qada" oleh Al-Khassaf." Ia juga menulis "Al-Amali," "Sharh Al-Ziyadat," dan "Sharh Al-Jami' Al-Saghir," dan ia memberi label buku-buku ini dalam bentuk naskah serta menyebutkan bahwa "Sharh Al-Jami' Al-Saghir" terbit dalam dua jilid. {cite:al-aalam vol. 2 p. 223}
+*Fatwa* (Fatwa, dalam tiga jilid) dicetak. Ia juga menulis *Al-Waq'a*, *Al-Mahadir*, dan komentar atas *Adab al-Qadi*, berupa cerita. Ia juga menyebutkan entri Al-Zarkali *Al-Amali*, yang merupakan komentar atas *Al-Ziyada*, dan komentar atas *Al-Jami' Al-Saghir*; tulisan-tulisan ini diklasifikasikan sebagai manuskrip, dan dua bagian dari naskah tersebut dicatat.{cite:al-aalam vol. 2 p. 223}
 
 ## Referensi
 

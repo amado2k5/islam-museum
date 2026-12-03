@@ -2,14 +2,14 @@
 id: work/naqd-al-nass-ali-harb
 lang: id
 source_lang: ar
-translators: ["Devin, translation from the Arabic, run ulama-books210-art5c"]
-status: { review: published }
-provenance: { generated_by: "Devin", model: "unknown", run: "ulama-books210-art5c", source: "content/ar/work/naqd-al-nass-ali-harb.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/work/naqd-al-nass-ali-harb.md}
 ---
 ## Ringkasan
 
-*Naqd an-Nashsh* (Kritik Teks) adalah buku pemikir Lebanon Ali Harb, bagian pertama serinya *an-Nashsh wa al-Haqiqah* (Teks dan Kebenaran). Edisi pertamanya terbit pada 1993 dari al-Markaz ats-Tsaqafi al-'Arabi di Beirut dan Kasablanka. {cite:archive-org-naqd-al-nass-ali-harb-1993}
+*Kritik Teks* adalah buku karya pemikir Lebanon Ali Harb, dan merupakan bagian pertama dari seri *Teks dan Kebenaran*. Edisi pertamanya diterbitkan pada tahun 1993 melalui Arab Turkifi Center di Beirut dan Casablanca. {cite:archive-org-naqd-al-nass-ali-harb-1993}
 
 ## Penerbitan dan edisi
 
-Pengantarnya berjudul "Dari kritik nalar ke kritik teks". Buku ini terdiri atas esai-esai tempat Harb membaca teks para pemikir Arab kontemporer: Hassan Hanafi, Mohammed Arkoun, Mohammed Abed al-Jabri, Sadiq Jalal al-Azm, al-Sadiq al-Nayhum, Muhammad Imarah dan Nasr Hamid Abu Zayd. Satu bab membandingkan cara Arkoun dan al-Jabri menangani teks filsafat, dan bab-bab berikutnya membahas kritik Kantian serta pertanyaan apa itu filsafat. {cite:archive-org-naqd-al-nass-ali-harb-1993}
+Pendahuluannya berjudul "Dari Kritik Akal ke Kritik Teks." Buku ini terdiri dari esai-esai di mana Harb membaca teks-teks pemikir Arab kontemporer: Hassan Hanafi, Muhammad Arkoun, Muhammad Abd al-Jabri, Sadiq Jalal al-Azm, al-Sadiq al-Nihoum, Muhammad Imara, dan Nasr Hamed Abu Zaid. Satu bab membandingkan bagaimana Arkoun dan al-Jabri menangani teks filsafat, sementara bab-bab berikutnya membahas kritik Kantian dan pertanyaan tentang apa itu filsafat. {cite:archive-org-naqd-al-nass-ali-harb-1993}

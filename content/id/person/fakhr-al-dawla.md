@@ -2,22 +2,23 @@
 id: person/fakhr-al-dawla
 lang: id
 source_lang: ar
-translators: ['Claude Haiku 5.5 (claude-haiku-5-5), machine translation, not read by a human']
-provenance: { generated_by: "Claude Code subagent (prose-gaps person translator)", model: claude-haiku-5-5, run: claude-person-14-translate, source: "ابن العماد، شذرات الذهب" }
-status: { review: published }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/fakhr-al-dawla.md}
 ---
 ## Ringkasan
-Fakhr al-Dawlah, putra Rukn al-Dawlah, seorang amir Buwaihi yang disebut oleh al-Suyuti. {cite:tarikh-khulafa-minhaj-1434 p.627}
+Fakhr al-Dawla ibn Rukn al-Dawla adalah seorang emir Buyhi yang disebutkan oleh al-Suyuti. {cite:tarikh-khulafa-minhaj-1434 p.627}
 
-## Kehidupannya
-Ayahnya memberinya Hamadzan dan al-Dinawar pada tahun 365 H. Ia wafat pada tahun 387 H. {cite:tarikh-khulafa-minhaj-1434 p.627}
+## Biografinya
+Ayahnya menunjuk Hamadan dan al-Dinawar untuknya pada tahun 365. Ia meninggal pada tahun 387. {cite:tarikh-khulafa-minhaj-1434 p.627}
 
-Putranya Rustam ditempatkan menggantikannya di al-Rayy dan wilayah sekitarnya ketika ia berusia empat tahun, dan al-Qadir memberinya gelar Majd al-Dawlah. {cite:tarikh-khulafa-minhaj-1434 p.635}
+Putranya, Rustam, membangun statusnya di Rayy dan karya-karyanya pada usia empat tahun, dan ia diberi gelar Al-Qadir Majd al-Dawla. {cite:tarikh-khulafa-minhaj-1434 p.635}
 
-Al-Dzahabi mencatat bahwa ia termasuk sembilan penguasa yang binasa secara serupa pada tahun 387 dan 388 H. {cite:tarikh-khulafa-minhaj-1434 p.635}
+Al-Dhahabi menyebutkan bahwa ia adalah salah satu dari sembilan raja yang gugur pada tahun 387 dan 388. {cite:tarikh-khulafa-minhaj-1434 p.635}
 
-## Menurut Ibnu al-Imad dalam Syadzarat al-Dzahab
-Ibnu al-Imad mencatatnya pada tahun 387 H. sebagai Fakhr al-Dawlah Ali ibn Rukn al-Dawlah al-Hasan ibn Buyah al-Daylami, sultan al-Rayy dan al-Jibal, yang wazirnya adalah al-Sahib ibn Abbad. {cite:shadharat-dhahab vol. 4 p. 466} Ia menggambarkannya sebagai raja yang gagah berani, ditaati, pengumpul harta dengan wilayah yang luas, yang hidup empat puluh enam tahun dan masa pemerintahannya empat belas tahun. {cite:shadharat-dhahab vol. 4 p. 466} Ia menyatakan bahwa al-Tha'i memberinya gelar Malik al-Ummah, bahwa ia adalah yang paling mulia di antara raja-raja Buwaihi yang masih ada, dan bahwa ia pernah berkata telah mengumpulkan untuk anak-anaknya cukup bagi mereka dan pasukan mereka selama lima belas tahun. {cite:shadharat-dhahab vol. 4 p. 466}
+## Menurut Ibn al-Imad dalam fragmen
+Ibn al-Imad menyebutnya dalam kematiannya pada tahun 387 H sebagai Fakhr al-Dawla Ali ibn Rukn al-Dawla al-Hasan ibn Buyah al-Daylami, Sultan Rayy dan daerah pegunungan, dan al-Sahib ibn Abbad adalah menterinya. {cite:shadharat-dhahab vol. 4 p. 466} Ia menggambarkan Stiles sebagai raja yang berani dan patuh, mengumpulkan kekayaan dan kerajaan luas, hidup selama empat puluh enam tahun dan memiliki empat belas tahun. {cite:shadharat-dhahab vol. 4 p. 466} Ia mengatakan bahwa Al-Ta'i memberinya gelar 'Raja Bangsa,' bahwa ia adalah raja Buyid terbesar yang masih hidup, dan bahwa ia telah mengumpulkan cukup untuk putranya serta cukup untuk pasukan mereka selama lima belas tahun. {cite:shadharat-dhahab vol. 4 p. 466}
 
-## Wafat dan harta peninggalannya
-Mengutip Syudzur al-Uqud karya Ibnu al-Jauzi, Ibnu al-Imad menyebutkan bahwa ia wafat di sebuah benteng di al-Rayy; kunci-kunci perbendaharaannya berada pada putranya yang tidak hadir, sehingga tidak ditemukan kain kafan baginya, lalu dibeli sehelai kain dari pengurus masjid di bawah benteng dan kain itu dililitkan padanya. {cite:shadharat-dhahab vol. 4 p. 466} Ia mencatat bahwa ia meninggalkan dua juta delapan ratus enam puluh lima ribu dinar, dan bahwa perbendaharaannya berisi empat belas ribu lima ratus potong permata, yakut, mutiara, balakhsy dan berlian, senilai satu juta dinar. {cite:shadharat-dhahab vol. 4 p. 466}
+## Kematian dan warisannya
+Ibn al-Imad menceritakan dari Ibn al-Jawzi dalam 'Shudhur al-Uqud' bahwa ia meninggal di sebuah benteng di Rayy, dan kunci perbendaharaan itu ada pada putranya, yang tidak hadir, sehingga ia tidak menemukan kain kafan, sehingga ia membeli pakaian dari masjid di bawah kastil dan membungkusnya dengan kain itu. {cite:shadharat-dhahab vol. 4 p. 466} Disebutkan bahwa ia meninggalkan dua ribu delapan ratus enam puluh lima ribu dinar, dan di perbendaharannya terdapat empat belas ribu lima ratus keping bernilai seribu ribu dinar permata, rubi, mutiara, balkhsh, dan berlian. {cite:shadharat-dhahab vol. 4 p. 466}
+
+Ia menambahkan bahwa para tentara tidak setuju dan bekerja padanya sampai ia beristirahat, sehingga bau bangkainya muncul, sehingga mereka tidak bisa mendekatinya, sehingga ia mengikat tali dan menyeretnya turun tangga kastil dari kejauhan hingga tali itu terpotong. {cite:shadharat-dhahab vol. 4 p. 466} Dalam warisannya, seperti yang dilaporkan dari Ibn al-Jawzi, wadah perak beratnya tiga ribu orang, perabotan tiga ribu muatan, senjata dua ribu muatan, dan perlengkapan dua ribu lima ratus muatan. {cite:shadharat-dhahab vol. 4 p. 467}

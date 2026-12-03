@@ -2,15 +2,15 @@
 id: place/dhu-al-marwa
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/place/dhu-al-marwa.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/place/dhu-al-marwa.md}
 ---
 
 ## Özet
-Mısır ve Irak'tan isyancıların, Osman'ın ölümünden yaklaşık bir buçuk ay önce yerleştiği Medine yakınlarındaki bir yer. Osman, Ali'yi onlara gönderdikten sonra beş konuda onlarla barıştı {cite:sallabi-ali-vol1 p. 163}.
+Mısır ve Irak'tan gelen isyancıların, Osman'ın suikastından yaklaşık bir buçuk ay önce kamp kurduğu şehre yakın bir yer; Osman, Ali onlara gönderildikten sonra beş konuda onlarla uzlaşmaya vardı {cite:sallabi-ali-vol1 p. 163}.
 
-## Sitede yer alıyor
-İsyancılar Zhu-merve'de yerleşti, bu yüzden Osman Ali ve başka bir adamı onlara gönderdi, Allah'ın Kitabı'nı sundu ve kabul ettiler. Osman daha sonra beş konuda onlarla barıştı {cite:sallabi-ali-vol1 p. 163-164}. "Osman'ın Zhu al-Merve'deki Eyalet Delegasyonlarıyla Barışı" girişine bakınız.
+## Yerinde etkinlik
+İsyancılar Zhu-Merve'de kamp kurdu, Osman Ali ve başka birini onlara gönderdi; Ali onlara Allah'ın Kitabı'nı sundu ve kabul ettiler. Sonra Osman onlarla beş konuda anlaşmaya vardı {cite:sallabi-ali-vol1 p. 163-164}. "Osman'ın Dhu al-Marwah'da Bölgesel Heyetlerle Barışı" (Osman Bölgesel Delegasyonlarla Dhu'l-Merve'deki Uzlaşması) başlıklı maddeye bakınız.
 
 ## Araştırmacılar İçin Notlar
-- Kitapta bu sayfalarda konumun koordinatları veya haritadaki tam konumu (needs_source) belirtilmemiştir.
+- Bu sayfalarda yazar, koordinatları veya haritadaki tam konumunu belirtmemiştir (needs_source).

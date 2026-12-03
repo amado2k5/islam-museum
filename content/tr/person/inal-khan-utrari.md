@@ -2,16 +2,17 @@
 id: person/inal-khan-utrari
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/inal-khan-utrari.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/inal-khan-utrari.md}
 ---
-## Özet
-Anial Han, Sultan Muhammed Hwarazm Şah'ın kuzeni ve Atarar'ın sahibiydi. İbn Haldun, bu haberin Tatarların Khwarazm krallığına yürüyüşünün sebebi olduğunu belirtir. {cite:tarikh-ibn-khaldun-ibar}
 
-## Çerçeveciler Tüccarlar
-Cengiz Han'ın topraklarından bazı tüccarlar geldi ve paralarını buldu. Sultan'a toprağın gözünün tüccar değil, onlar olduğunu bildirdi, bu yüzden Sultan onlara karşı dikkatli olmasını emretti. Paralarını aldı ve gizlice öldürdü. {cite:tarikh-ibn-khaldun-ibar}
+## Genel Bakış
+Inalçuq Han, Sultan Muhammed Hwarazm Şah'ın kuzeni ve Uttarar lordu. İbn Haldun, bu ilişkinin Tatarların Horazm krallığına ilerlemesinin sebebi olduğunu söyler. {cite:tarikh-ibn-khaldun-ibar}
+
+## Otrar Tüccarları
+Cengiz Han'ın topraklarından bazı tüccarlar ona gelip mallarını buldular. Sultana onların topraklarda casus oldukları, tüccar olmadıkları söylendi ve onlara karşı önlem almasını emretti. Mallarını ele geçirdi ve gizlice öldürdü. {cite:tarikh-ibn-khaldun-ibar}
 
 ## Sonuç
-Cengiz Han teslim olmasını istedi, bu da sultanı kızdırdı ve elçileri öldürdü. İbn Haldun'un anlatımına göre, bu Tatarların krallığına yürüyüşünün sebebiydi. {cite:tarikh-ibn-khaldun-ibar}
+Cengiz Han teslim olmasını istedi, bu da Sultan'ın paniklemesine ve elçileri öldürmesine neden oldu. İbn Haldun'un anlatımına göre, bu yüzden Tatarlar krallığına ilerledi. {cite:tarikh-ibn-khaldun-ibar}
 
-Sayfa numarası verilerde sabit değildir; ek bir kaynak gerektirir.
+Sayfa numarası verilerde kaydedilmemiştir. Ek bir kaynak gerektirir.

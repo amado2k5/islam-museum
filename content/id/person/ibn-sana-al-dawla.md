@@ -2,11 +2,11 @@
 id: person/ibn-sana-al-dawla
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/ibn-sana-al-dawla.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/ibn-sana-al-dawla.md}
 ---
-## Ringkasan
-Ibn Sana' al-Dawla, Ketua Hakim; ia mendengar dari Al-Khashu'i dan mempelajari hukum di bawah ayahnya, Ketua Hakim Shams al-Din, dan Fakhr al-Din ibn Asakir. Hanya sedikit yang tumbuh seperti dia dalam keberanian, kesalehan, dan perjanjiannya. {cite:shadharat-dhahab p. 299-300}
+## Ikhtisar
+Ibn Sana'a al-Dawla, ketua hakim, mendengarkan al-Khashu'i dan mempelajari hukum di bawah pemerintahan ayahnya, hakim besar Shams al-Din, dan di bawah Fakhr al-Din ibn al-Asakir — hanya sedikit yang tumbuh seperti dia dalam keberanian diri, kesalehan, dan keahlian. {cite:shadharat-dhahab p. 299-300}
 
-## Kehakiman dan Pengajarannya
-Ia mewakili ayahnya dan menunjuk sebagai wali kas negara, mengajar di Iqbali dan sekolah-sekolah lain, lalu menjadi independen dalam peradilan untuk sementara waktu, diberhentikan, dan melanjutkan mengajar di sekolah Iqbali dan Jarukhi. Ia belajar di Al-Adiliyya dan Al-Nasiriyah, menjadi yang pertama mengajar di sana. Al-Hafiz Al-Dimyati menerbitkan kamus untuknya. Al-Dhahabi berkata: Ia dipuji karena perilaku yudisial yang lembut, toleransi yang baik, dan toleransi; ia kembali dari tempat pemberontakan Halagu dan menemui kematian di Baalbek. {cite:shadharat-dhahab p. 299-300}
+## Kebijaksanaan dan ajarannya
+Ia menjadi wakil ayahnya, memegang badan Bayt al-Mal, belajar di Iqbaliya dan tempat lain, lalu memerintah secara mandiri untuk sementara waktu hingga ia diberhentikan, melanjutkan mengajar Iqbaliya dan Jurukhiyya; ia pernah belajar di Adliya Agung dan Nasiriyah—yang pertama belajar di sana—dan Hafiz al-Dimyati menyusun kamus untuknya. Al-Dhahabi menggambarkannya sebagai "berperilaku terpuji di antara para hakim, lembut di sisinya, manajer yang baik dan sabar"; setelah kembali dari Halaqa dalam keadaan sakit, ia meninggal dunia di Baalbek. {cite:shadharat-dhahab p. 299-300}

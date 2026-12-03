@@ -2,8 +2,21 @@
 id: place/farskur
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/place/farskur.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/place/farskur.md}
 ---
-## Ringkasan
-Farskor adalah desa yang beradab dengan pabrik tebu dan tanaman yang sudah mapan. Menurut Al-Idrisi, desa ini berjarak sepuluh mil dari desa sebelumnya dan lima belas mil dari Bura. {cite:nuzhat-al-mushtaq-2002 p.339}
+
+## الخلاصة
+فارسكور قرية على الضفة الشرقية لخليج دمياط من النيل، على عشرة أميال من منية العلوق وخمسة عشر إلى بورة وثلاثة عشر إلى دمياط.
+
+## Lokasi dan latar
+ترد في نزهة المشتاق ضمن طريق مدن خليج دمياط في الدلتا المصرية، بعد منية العلوق وقبل بورة ودمياط، في طول الطريق من طرخا إلى دمياط الذي يقدّره المؤلف بمائة وخمسة أميال.
+
+## في النصوص
+يقول الإدريسي: «ومن منية العلوق عشرون ميلا وهي قرية متحضرة لها معاصر قصب وغلات قائمة نامية وهي في الضفة الشرقية من الخليج ومنها إلى قرية فارسكور عشرة أميال في الضفة الشرقية من الخليج» {cite:nuzhat-al-mushtaq-2002 p. 339}.
+ويتابع: «ومن فارسكور إلى بورة وهي قرية جامعة ذات زراعات وغلات وجنات وبساتين وخيرات خمسة عشر ميلا ومن بورة إلى دمياط ثلاثة عشر ميلا فذلك من طرخا إلى ذمياط مائة ميل وخمسة أميال» {cite:nuzhat-al-mushtaq-2002 p. 339}.
+
+## ملاحظات للمحققين
+- خلاصة السجل تنسب إلى فارسكور «معاصر قصب وغلات قائمة»؛ في النص هذا الوصف لقرية منية العلوق التي تسبقها بعشرين ميلاً، وفارسكور نفسه يذكر بوصفه قرية في الضفة الشرقية بلا صفة أخرى — يحتاج ملخص السجل إلى تصحيح.
+- الإحداثيات في السجل ⁦(قرية فارسكور، الدقهلية)⁩ تتفق مع موضعها على فرع دمياط.

@@ -2,8 +2,8 @@
 id: event/mecca-springs-835
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/event/mecca-springs-835.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/event/mecca-springs-835.md}
 ---
 ## Ikhtisar
 Laporan "Golden Glass" menyebutkan bahwa sumber-sumber tersebut [[place/mecca|Mekah]] Batu ini dipindahkan pada tahun 835 H dan akhirnya mencapai kota. Cekungan Bab al-Mu'alla dipenuhi dengan air tersebut, dan air mengalir melalui Safa dan pasar malam, memberikan manfaat umum. {cite:shadharat-dhahab p. 222}

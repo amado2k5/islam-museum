@@ -2,13 +2,13 @@
 id: person/nuqaysh-bint-salim
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/nuqaysh-bint-salim.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/nuqaysh-bint-salim.md}
 ---
 ## Ringkasan
-Naqish bint Salim adalah seorang pemuja dari [[place/mecca|Mekah]], yang disebut [[person/ibn-al-jawzi|oleh Ibn al-Jawzi]] sebagai [[work/sifat-al-safwa|elit]] di antara para pemuja Mekah. {cite:sifat-al-safwa-tartusi-2012 p.402}
+Naqeesh bint Salim adalah seorang wanita religius dari [[place/mecca|Mekah]] Siapa itu [[person/ibn-al-jawzi|Ibn al-Jawzi]] daftar di antara perempuan religiusnya di [[work/sifat-al-safwa|Karakteristik elit]]. {cite:sifat-al-safwa-tartusi-2012 p.402}
 
-## Dalam Kualitas Elit
-Cerita ini diceritakan melalui Abu al-Murriq oleh seseorang yang mendengar dia berdoa di Mekah: Wahai Tuan umat manusia, Engkau telah meninggalkan apartemen, dan inilah tempat bagi mereka yang mencari perlindungan dalam pengampunan-Mu dari murka-Mu, dan dia memohon agar Dia memuaskannya dengan kehendak-Nya. {cite:sifat-al-safwa-tartusi-2012 p.402}
-Narator melihatnya di lokasi kejadian dalam Arafah, mengatakan bahwa dosa telah membebani dirinya, dan bahwa dia tidak akan pernah tertawa sampai tahu ke mana dia pergi dan ke mana rumahnya akan pergi. Ketika orang-orang pergi, dia menundukkan pipinya, berteriak, dan mengatakan bahwa hatinya tidak merasakan keputusasaan darinya. {cite:sifat-al-safwa-tartusi-2012 p.402}
-Penyelidik menyebutkan bahwa Kahala mengutip tulisan tersebut dalam 'A'lam al-Nisa' dari deskripsi elit. {cite:sifat-al-safwa-tartusi-2012 p.402}
+## Dalam deskripsi tentang Safavid
+Melalui Abu al-Muriq, ia berkata kepada seseorang yang mendengar doanya di Mekah: Wahai Tuan ciptaan, jalan panjang telah membawaku; inilah status seseorang yang memohon pengampunan dari ketidaksenanganmu — dan memohon agar matanya menyenangkan dengan kebaikan-Nya. {cite:sifat-al-safwa-tartusi-2012 p.402}
+Narator melihatnya berdiri di samping Arafa, mengatakan bahwa dosa-dosanya membebani pundaknya dan bahwa dia tidak akan menikmati tawa sampai dia tahu rumah terakhirnya dan di mana rumahnya akan berada; dan ketika orang-orang pergi, dia menempelkan pipinya dan berteriak, mengatakan dia tidak membiarkan keputusasaan atas Arafa menyentuh hatinya. {cite:sifat-al-safwa-tartusi-2012 p.402}
+Editor mencatat bahwa Kahla membawanya dari buku ini ke *dunia perempuan*. {cite:sifat-al-safwa-tartusi-2012 p.402}

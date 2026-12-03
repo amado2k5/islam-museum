@@ -2,12 +2,11 @@
 id: screen/hina-al-hubb-yatasabbah-2009
 lang: id
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-id-2026-11-23, source: content/ar/screen/hina-al-hubb-yatasabbah-2009.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/screen/hina-al-hubb-yatasabbah-2009.md}
 ---
-
-## Ringkasan
-"When Love Praises" adalah film Indonesia tahun 2009 tentang kehidupan Muslim kontemporer, disutradarai oleh [[person/chaerul-umam|None]]. Pemeran utamanya termasuk [[person/kholidi-asadil-alam|None]], [[person/oki-setiana-dewi|None]], [[person/alice-norin|Alice Noreen]], dan None [[person/andi-arsyil-rahman|. Berdasarkan novel karya Habib Rahman Shirazi tentang seorang mahasiswa Azhari yang menyeimbangkan ilmu pengetahuan, cinta]] [[person/meyda-sefira|]], dan mata pencaharian di Kairo, film Indonesia ini merupakan salah satu film religi Indonesia yang paling sukses secara komersial. {cite:wikidata} {cite:imdb}
+## Ikhtisar
+"Ketika Cinta Memuliakan Diri" adalah film tentang kehidupan Islam kontemporer, dirilis pada tahun 2009, diproduksi dan disutradarai di Indonesia [[person/chaerul-umam|Charol di depan]]. Di antara para pemain paling menonjol di dalamnya [[person/kholidi-asadil-alam|Tidak ada apa-apa]], [[person/oki-setiana-dewi|Tidak ada apa-apa]], [[person/alice-norin|Alice Noreen]], [[person/andi-arsyil-rahman|Tidak ada apa-apa]] و [[person/meyda-sefira|Tidak ada apa-apa]]. Film Indonesia yang diadaptasi dari novel Habib al-Rahman Shirazi tentang seorang mahasiswa Al-Azhar yang menyeimbangkan pengetahuan, cinta, dan kehidupan di Kairo; salah satu film keagamaan Indonesia yang paling terkenal. {cite:wikidata} {cite:imdb}
 
 ## Konteks dan penerimaan
-Karya tersebut terdaftar dalam katalog ruang pameran beserta data dan tautan eksternalnya.
+Karya ini tercantum dalam indeks ruang proyeksi beserta data dan tautan eksternalnya.

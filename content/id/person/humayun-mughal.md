@@ -2,11 +2,11 @@
 id: person/humayun-mughal
 lang: id
 source_lang: ar
-translators: ['Claude Code subagent (claude-haiku-5-5), machine translation, not read by a human']
-provenance: {generated_by: "Claude Code subagent (prose-gaps translation)", model: claude-haiku-5-5, run: prose-gaps-person-3-mt, source: "content/ar/person/humayun-mughal.md"}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/humayun-mughal.md}
 ---
 ## Ikhtisar
-Sultan Humayun ibn Babur, raja India — penyebab kematiannya adalah terjatuh dari atap; kronogram Persia untuk wafatnya berbunyi "Humayun Padshah az bam uftad" — demikian disebutkan dalam al-Nur. {cite:shadharat-dhahab p. 333-334}.
+Sultan Humayun bin Babur, Raja India — penyebab kematiannya adalah jatuh dari atap; kronik Persia tentang kematiannya berbunyi "Humayun Badshah az Bam Aftad" — seperti yang dilaporkan dalam cahaya {cite:shadharat-dhahab p. 333-334}.
 
-## Dalam Shadharat al-Dhahab
-Ibn al-Imad mencatat wafatnya Sultan Humayun ibn Babur di antara peristiwa tahun 962 H. Ia menyatakan bahwa penyebab kematiannya adalah terjatuh dari atap, dan bahwa orang yang menyusun kronogram wafatnya mengatakan dalam bahasa Persia "Humayun Padshah az bam uftad" (Raja Humayun terjatuh dari atap); ia mengambilnya dari kitab al-Nur al-Safir. {cite:shadharat-dhahab vol. 10 p. 483}
+## Dalam fragmen emas
+Ibn al-Imad mencatat kematian Sultan Humayun ibn Babur selama peristiwa tahun 962 H. Ia mengatakan penyebab kematiannya adalah jatuh dari langit-langit, dan mereka yang menulis kronogram kematiannya berkata dalam bahasa Persia, "Humayun Badshah al-Bulam Aftad" (Raja Humayun jatuh dari langit-langit); ia mengambil ini dari buku Al-Nur Al-Safir. {cite:shadharat-dhahab vol. 10 p. 483}

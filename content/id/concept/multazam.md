@@ -2,8 +2,8 @@
 id: concept/multazam
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/concept/multazam.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/concept/multazam.md}
 ---
 ## Definisi
 Al-Mulatizam adalah istilah pasif dari 'tazmiz,' yang berarti merangkulnya, yang berada di antara sudut yang berisi Batu Hitam dan pintu Ka'bah di dalam dinding Rumah, dengan lebar empat hasta. Nama ini diambil karena orang-orang memeluknya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14995}
@@ -16,3 +16,6 @@ Orang yang berkomitmen menempelkan dada dan wajahnya ke dinding rumah, meletakka
 
 ## zamannya
 Menurut Maliki, Hanbali, dan Hanafi, menurut pandangan paling benar direkomendasikan agar ia datang setelah dua unit Tawaf sebelum pergi ke Safa. Syafi'i mengatakan bahwa disarankan untuk melakukan shalat sebelum shalat, yang menurut Hanafi merupakan pendapat kedua. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14996} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14997}
+
+## Dalam Ensiklopedia Konten Islam
+Kartu ini mendefinisikan 'multazam' sebagai tempat di antara sudut tempat Batu Hitam berada dan pintu Ka'bah, dan lebarnya diperkirakan setinggi empat hasta. Kartu ini menggambarkan komitmen sebagai seseorang yang menempelkan dada dan wajah ke dinding rumah, meletakkan pipi kanannya di atasnya, membuka tangan dan tangan, serta berdoa untuk kehidupan duniawi dan akhirat. Dalam bahasa tersebut disebutkan bahwa 'al-muttazam' adalah kebutuhan yang dibuat-buat dan dinamai demikian karena orang-orang merangkulnya {cite:islamenc 105/1688}.

@@ -2,8 +2,8 @@
 id: job/muhtasib
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/job/muhtasib.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/job/muhtasib.md}
 ---
 ## Ringkasan
 Muhtasib adalah pejabat yang bertanggung jawab atas hisbah, yaitu memerintahkan kebaikan dan melarang kejahatan dalam urusan publik. Ia mengawasi pasar, timbangan, ukuran, dan harga, serta menjaga ketertiban dan moral umum. Para ahli hukum menganggap hisbah sebagai kewajiban kolektif bagi umat Muslim, dan itu adalah kewajiban khusus bagi muhtasib sebagaimana ia wajib melakukannya. {cite:tdv-hisbe}
@@ -61,3 +61,6 @@ Bagian tentang situs dan lampiran, instrumen dan catatan, pertemuan dan konferen
 
 ## Referensi
 - Ensiklopedia Islam TDV, "HISBE", جنكيز كالَك, وأ. س. بازمي أنصاري، وضياء كازيجي. {cite:tdv-hisbe}
+
+## Secara lebih rinci
+Muhtasib adalah penguasa pasar itu sendiri: ukuran dan timbangan, harga roti, daging, dan minyak, barang busuk, jalan yang terhalang, pemandian, dan moral publik — di bawah ayat memerintahkan kebaikan dan melarang kejahatan (Al Imran 104), diterapkan pada pasar. Buku-buku seni ('Hisbah' oleh Ibn Taymiyyah dan 'Nihayat al-Ratbah' oleh al-Shizari) memberinya wewenang untuk memeriksa, memperingatkan, mendenda, dan merusak — bukan cambuk atau penjara; ini untuk hakim dan penguasa. Dari pengawas pasar Umar (al-Shifa bint Abdullah atas pasar Madinah dalam narasi) hingga posisi Abbasiyah yang terkenal, muhtasib adalah pertemuan harian warga dengan otoritas moral negara.

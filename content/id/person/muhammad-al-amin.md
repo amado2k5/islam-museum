@@ -2,16 +2,16 @@
 id: person/muhammad-al-amin
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/muhammad-al-amin.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/muhammad-al-amin.md}
 ---
 
-## Ringkasan
-Muhammad al-Amin ibn Harun al-Rashid, khalifah Abbasiyah. Ia menggulingkan pada tahun 196 H, mengucapkan sumpah setia kepada saudaranya al-Ma'mun, dan tewas pada tahun 198 H. {cite:tabari-tarikh-abu-al-fadl j.8 p.428} {cite:tabari-tarikh-abu-al-fadl j.8 p.478}
+## Ikhtisar
+Muhammad al-Amin ibn Harun al-Rashid, khalifah Abbasiyah. Ia digulingkan pada tahun 196 H, mengucapkan sumpah kepada saudaranya al-Ma'mun, dan dibunuh pada tahun 198 H. {cite:tabari-tarikh-abu-al-fadl j.8 p.428} {cite:tabari-tarikh-abu-al-fadl j.8 p.478}
 
-Al-Tabari menyebutkan bahwa ia mengarahkan pasukannya untuk melawan Tahir ibn al-Husayn. {cite:tabari-tarikh-abu-al-fadl j.8 p.418}
+Al-Tabari menceritakan bahwa ia mengirim pasukannya untuk melawan Tahir ibn al-Husayn. {cite:tabari-tarikh-abu-al-fadl j.8 p.418}
 
-## Dalam deskripsi para sejarawan
-Al-Suyuti menggambarkannya sebagai salah satu pemuda terbaik dalam penampilan dan sangat kuat, serta fasih dan fasih. Dia percaya bahwa dia dikelola dengan buruk dan sangat boros. Dia menyebutkan bahwa dia adalah orang pertama yang bersumpah setia pada pembangunan lapangan sepak bola. {cite:tarikh-khulafa-minhaj-1434 p.473}
+## Dalam kata-kata para sejarawan
+Al-Ciuti menggambarkannya sebagai salah satu pemuda paling tampan, dengan kekuatan berlebihan, kefasihan, dan kefasihan yang berlebihan. Ia percaya bahwa ia mengelola urusan dengan buruk dan bersikap lunak baginya. Ia mengatakan bahwa pada awal kesetiaannya, ia memerintahkan pembangunan lapangan sepak bola. {cite:tarikh-khulafa-minhaj-1434 p.473}
 
-Al-Mas'udi menyebutkan bahwa al-Rashid menulis dua syarat antara dirinya dan saudaranya dan menggantungnya di Ka'bah pada tahun 186 H. {cite:muruj-al-dhahab p.337-341} Ketika mereka hendak menggulingkan al-Ma'mun, Abdullah ibn Hazim memohon kepadanya agar tidak menjadi khalifah pertama yang melanggar perjanjiannya, tetapi ia tidak menjawab. {cite:muruj-al-dhahab p.374-375}
+Al-Mas'udi mengatakan bahwa al-Rashid menulis dua syarat itu antara dirinya dan saudaranya dan menggantungnya di Ka'bah pada tahun 186 H. Ketika ia berniat menggulingkan al-Ma'mun, Abdullah ibn Hazim mendesaknya agar tidak menjadi khalifah pertama yang mengingkari janjinya, tetapi ia menolak. {cite:muruj-al-dhahab p.337-341} {cite:muruj-al-dhahab p.374-375}

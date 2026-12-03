@@ -2,12 +2,11 @@
 id: screen/rajm-surya-m-2009
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/screen/rajm-surya-m-2009.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/screen/rajm-surya-m-2009.md}
 ---
-
-## Ringkasan
-"Mengajam Thuraya M" adalah film tentang kehidupan kontemporer umat Muslim, dirilis pada tahun 2009, diproduksi oleh Amerika Serikat dan Iran, disutradarai [[person/cyrus-nowrasteh|oleh Sirous Norsteh]]. Aktor paling menonjolnya [[person/shohreh-aghdashloo|adalah Mehrah Aghdashloo]], [[person/mozhan-marno|Mozan Marni]], [[person/jim-caviezel|Jim Kavizel]], [[person/parviz-sayyad|None]], dan [[person/vida-ghahremani|None]]. Film Amerika-Iran tentang kisah Thuraya Monjoughari, yang secara tidak adil dituduh berzina dan dirajam di sebuah desa Iran; berdasarkan buku karya jurnalis Fereydoun Sahib Jam. {cite:wikidata} {cite:imdb}
+## Ikhtisar
+"Dirajam Suraya M." adalah film tentang kehidupan Islam kontemporer, dirilis pada tahun 2009, diproduksi di Amerika Serikat dan Iran, serta disutradarai oleh [[person/cyrus-nowrasteh|Cyrus Noraste]]. Salah satu penampil paling menonjol di dalamnya [[person/shohreh-aghdashloo|Ketenaran Aghdashlu]], [[person/mozhan-marno|Mozhan Marno]], [[person/jim-caviezel|Jim Cavezel]], [[person/parviz-sayyad|Tidak ada apa-apa]] و [[person/vida-ghahremani|Tidak ada apa-apa]]. Film Amerika-Iran tentang kisah Soraya Manoushehri, yang secara tidak adil dituduh berzina dan dirajam di sebuah desa Iran, berdasarkan buku karya jurnalis Fereydoun Sahebjam. {cite:wikidata} {cite:imdb}
 
 ## Konteks dan penerimaan
-Di antara penghargaan dan kehormatan yang terdaftar antara lain: Satellite Award untuk Aktris Terbaik – Film. {cite:wikidata}
+Di antara penghargaan dan kehormatan yang diraih untuknya adalah: Satellite Award untuk Aktris Terbaik – Film. {cite:wikidata}

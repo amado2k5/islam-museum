@@ -2,17 +2,17 @@
 id: concept/luzum-al-jamaa
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/concept/luzum-al-jamaa.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/concept/luzum-al-jamaa.md}
 ---
 ## Ringkasan
-Hadits yang disampaikan oleh Sheikh Omar Abdul Kafi membahas kebaikan dan kejahatan serta masyarakat, dan ia melihatnya sebagai gambaran masa penderitaan. {cite:assabile-omar-abdelkafy aadau-al-islam/ep01 00:10:00}
+Novel yang dipresentasikan oleh Sheikh Omar Abdul Kafi ini membahas kebaikan dan kejahatan serta masyarakat, dan ia membacanya sebagai gambaran tentang masa ujian. {cite:assabile-omar-abdelkafy aadau-al-islam/ep01 00:10:00}
 
-## Diskusi dalam laporan Sheikh
-Sheikh mengatakan hadis itu diceritakan oleh al-Bukhari. {cite:assabile-omar-abdelkafy aadau-al-islam/ep01 00:10:00} Dalam surat itu, seorang sahabat bertanya kepada Nabi tentang kejahatan setelah kebaikan, dan bertanya tentang kebaikan setelah kejahatan. {cite:assabile-omar-abdelkafy aadau-al-islam/ep01 00:10:30} ⁦(needs_source: اسم الصحابي غير واضح في النسخة الآلية.)⁩
+## Narasi yang disajikan
+Ia mengatakan kisah ini diceritakan dalam Sahih al-Bukhari. {cite:assabile-omar-abdelkafy aadau-al-islam/ep01 00:10:00} Dalam buku itu, salah satu sahabat bertanya kepada Nabi tentang kejahatan setelah kebaikan, dan tentang kebaikan setelah kejahatan. {cite:assabile-omar-abdelkafy aadau-al-islam/ep01 00:10:30} (needs_source: the Companion's name is not clear in the automatic transcript.)
 
-## Perintah yang diperlukan
-Sheikh menyebutkan bahwa Nabi menggambarkan sebuah bangsa yang mengenal beberapa dari mereka dan menyangkal mereka, serta dipanggil ke gerbang Neraka. {cite:assabile-omar-abdelkafy aadau-al-islam/ep01 00:11:00} Ia memerintahkan agar komunitas Muslim dan imam mereka dihormati. {cite:assabile-omar-abdelkafy aadau-al-islam/ep01 00:11:30}
+## Instruksi untuk kohesi
+Diceritakan bahwa Nabi menggambarkan orang-orang yang dikenal dan dibenci yang dipanggil ke gerbang Neraka. {cite:assabile-omar-abdelkafy aadau-al-islam/ep01 00:11:00} Nabi memerintahkan umat Muslim untuk berpegang teguh pada komunitas umat dan pemimpin mereka. {cite:assabile-omar-abdelkafy aadau-al-islam/ep01 00:11:30}
 
-## Penerapan terhadap waktu
-Sheikh percaya bahwa deskripsi ini berlaku untuk apa yang dialami bangsa pada zamannya. {cite:assabile-omar-abdelkafy aadau-al-islam/ep01 00:11:30}
+## Aplikasi pada zamannya
+Ia percaya deskripsi ini sesuai dengan apa yang sedang dialami bangsa di zamannya. {cite:assabile-omar-abdelkafy aadau-al-islam/ep01 00:11:30}

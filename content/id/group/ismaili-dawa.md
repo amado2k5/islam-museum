@@ -2,8 +2,8 @@
 id: group/ismaili-dawa
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/group/ismaili-dawa.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/group/ismaili-dawa.md}
 ---
 ## Ringkasan
 Ibn al-Nadim menyebutkan dalam Al-Fihrist sebuah seni independen dari sekte Ismaili, para pengkhotbahnya, dan penulisnya. {cite:fihrist-ibn-al-nadim p.673}
@@ -21,3 +21,6 @@ Ibn al-Nadim menyebutkan bahwa doktrin ini telah menurun selama sekitar dua pulu
 
 ## Nama-nama mereka menurut Ibn al-Jawzi
 Ia menyebut mereka Ismaili, Batiniyya, Qarmatian, Haramiyya, Babakiya, Muhammara, Sab'iyya, dan Talamiyyah. {cite:muntazam-ibn-al-jawzi p.111}
+
+## Dalam Ensiklopedia Konten Islam: Kartu Lain
+Dalam kartu lain, ensiklopedia mendefinisikan Ismailisme sebagai sekte yang dikaitkan dengan Ismail ibn Ja'far al-Sadiq, dan menyebutkan bahwa para pengikutnya mengatakan perlu memiliki Imam yang tak pernah salah secara eksplisit dari garis keturunan Muhammad ibn Ismail. Kartu tersebut menyebutkan bahwa Ismailisme memiliki dua sekte: satu yang diperkirakan adalah Ismail ibn Ja'far, dan satu lagi yang menjadikan cucunya Muhammad ibn Ismail sebagai imam setelah Ja'far, dan para sejarawan sepakat tentang kematian Ismail selama masa hidup ayahnya. Kartu tersebut juga mencantumkan gelar, keputusan, dan atribusi kepercayaan kuat kepada komunitas yang tidak disampaikan maupun diadopsi oleh museum. Ini adalah penyajian dari apa yang dikatakan Ensiklopedia Konten Islam dengan suara doktrin dan keagamaannya, bukan pernyataan museum, dan museum belum menambahkan presentasi akademik independen tentang topik ini. {cite:islamenc 109/10446}

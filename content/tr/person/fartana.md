@@ -2,15 +2,15 @@
 id: person/fartana
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/fartana.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/fartana.md}
 ---
 
 ## Özet
-Abdullah ibn Khatal [[person/abdullah-ibn-khatal|'ın Mekke'deki iki kızından biri]], Peygamber'in hicivini ve Kureyş'in ona karşı teşvikini söyledi; fetih gününde kanı döküldü, biri öldürüldü, diğeri kaçtı ve ona emanet edildi ve İslam'ı benimsedi {cite:ibn-hisham-saqqa 4/52-53}.
+bunlardan biri [[person/abdullah-ibn-khatal|Abdullah bin Hattab]] Mekke'de iki şarkı söyleyen kız; Peygamber'e alaycı bir şekilde şarkı söylediler ve Kurayş'ı kışkırttılar. Fetih günü kanı meşru ilan edildi — biri öldürüldü, diğeri kaçtı, güvenliğini istedi ve Müslüman oldu {cite:ibn-hisham-saqqa 4/52-53}.
 
-## Haberleri
-Peygamber, Peygamber'i {cite:ibn-hisham-saqqa 4/52} hicvederek savaşı kışkırtmalarına katıldıkları için İbn Khatal ile birlikte iki Qinaytayn'ın öldürülmesini emretti. Bunlardan biri fetih gününde öldürüldü ve sahabesi kaçtı; ta ki Peygamber ona fetih kurulduktan sonra emanet edene kadar, böylece güvende kaldı ve İslam'ı benimsedi {cite:ibn-hisham-saqqa 4/53}.
+## İlişkileri
+Peygamber, İbn Hatim ile birlikte savaşı kışkırtmaya katıldıkları için iki şarkı söyleyen kızın öldürülmesini emretti {cite:ibn-hisham-saqqa 4/52}. Onlardan biri fetih günü öldürüldü; yoldaşı, fetih tamamlandıktan sonra Peygamber'den güvenlik istediğinde kaçtı — ve Peygamber kabul etti, kadın Müslüman oldu {cite:ibn-hisham-saqqa 4/53}.
 
 ## Genç ziyaretçiler için
-Hicivli ve düşmanca şiirler söyleyen bir köle şarkıcı, fetih gününde efendisiyle birlikte cezalandırıldı ve yoldaşı kaçtı, bu yüzden yoldaşları ondan güvenlik istedi ve o da İslam'a geçti.
+Hiciv ve düşmanlık dizeleri söyleyen bir kız şarkıcı; fetih gününde efendisiyle birlikte cezalandırıldı, yoldaşı kaçtı ve halkı onun için güvenlik diledi — böylece Müslüman oldu.

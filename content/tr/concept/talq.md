@@ -2,27 +2,27 @@
 id: concept/talq
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/talq.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/talq.md}
 ---
 
 ## Doğa
-Bazıları şöyle dedi: Su vermek tehlikelidir çünkü mide parçacıklarına ve çöküklere, ayrıca boğaz ve yemek borusuna yapışır. {cite:canon-ibn-sina-print-v1 p.500}
+Bazıları, içmenin tehlikeli olduğunu çünkü mide kıvrımlarına, boğaza ve boğaz suyuna yapıştığını belirtir. Editörün kenar boşlukları, İbn el-Baytar'dan alıntı yaparak, onu vurulduğunda küçük tabaklara eriyen parlak bir taş olarak tanımlar ve cam yerine banyo lambası olarak kullanılmıştır. {cite:canon-ibn-sina-print-v1 p.500}
 
 ## Baskı
-İlkinde soğuk, ikincisinde kuru. {cite:canon-ibn-sina-print-v1 p.500}
+Birinci dereceden soğuk, ikinci dereceye kadar kuru. {cite:canon-ibn-sina-print-v1 p.500}
 
 ## Özellikler
-Kalsinasyon daha güçlü ve naziktir. {cite:canon-ibn-sina-print-v1 p.500}
+Sinterlenmiş şekil daha güçlü ve pürüzsüzdür. {cite:canon-ibn-sina-print-v1 p.500}
 
 ## Fiiller ve Özellikler
-Bu, kanı kilitleyen bir tutucudur, Pavlus ve diğerlerinin iddia ettiği gibi, salkımda daha fazla kurutmak için kullanılır ve ateş sadece kurnazlıkla yakar. {cite:canon-ibn-sina-print-v1 p.500}
+Büzücüdür ve kanı önler. Paul ve diğerlerinin iddia ettiği gibi tüy alma macununda kullanılır, bu yüzden daha da kurur; ateş sadece yenilikle yakar. {cite:canon-ibn-sina-print-v1 p.500}
 
 ## Göğüs organları
-Başlangıçta meme tümörleri, beyin tümörleri, kulak arkası ve tüm yumuşak etler için faydalıdır. {cite:canon-ibn-sina-print-v1 p.501}
+Şişlik başlangıcında göğüslerin, testislerin, kulakların arkasında ve yumuşak etin geri kalanının şişmesine yardımcı olur. {cite:canon-ibn-sina-print-v1 p.501}
 
-## Jetting organları
-Kan şişliğini planlayıcının dilindeki sıvıyla hapseder. {cite:canon-ibn-sina-print-v1 p.501}
+## solunum organları
+Planlayıcının dilindeki suyla kan tükürmek yasaktır. {cite:canon-ibn-sina-print-v1 p.501}
 
 ## Üyelerin Tartışılması
-Rahim ve anüsten kanı tutar ve dizanteri yıkanan kişi için su ve bir kaplama olarak faydalıdır. Rahim ile ilgili olanlar kitapta belirtilmiş ve buna göre işaretlenmiştir. {cite:canon-ibn-sina-print-v1 p.501}
+Rahim ve anüsten kanı hapseder ve dizanteri tedavisine yardımcı olur. Yıkanmış taş içecek ve kompres olarak kullanılır. Rahim listesi, başlıklı kitap içindir. {cite:canon-ibn-sina-print-v1 p.501}

@@ -2,11 +2,11 @@
 id: event/nuwayri-nasiriyya-698
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/event/nuwayri-nasiriyya-698.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/event/nuwayri-nasiriyya-698.md}
 ---
 ## Ringkasan
-Dalam peristiwa tahun 698 H, Al-Nuwayri untuk pertama kalinya—setelah mencatat kelahirannya—menyebutkan bahwa ia dimasukkan ke dalam diwan pribadi Kairo dan pendiriannya di mazhab Nasiriyah, yang dibuka oleh Raja Al-Adil Kitbagha dan kemudian direbut oleh Al-Nasir Muhammad ibn Qalawun setelah kembali ke Raja {cite:encyclopaedia-of-islam-2 vol. 8 p. 157}.
+Dalam peristiwa tahun 698/1298, Al-Nuwayri untuk pertama kalinya menyebutkan — setelah kelahirannya tercatat — pendaftarannya di Diwan Al-Hasas di Kairo dan rumahnya di Sekolah Nasiriyah, yang dibuka oleh Raja Al-Adil sebagai buku kecil dan diperoleh oleh Al-Nasir Muhammad ibn Qalawun saat ia kembali berkuasa {cite:encyclopaedia-of-islam-2 vol. 8 p. 157}.
 
-## Sekolah dan Dana Abadi
-Al-Nuwairi menguraikan aliran Nasiriyah, mengutip teks wakafnya, dan secara terbuka mengkritik penjaga wakaf Tawashi, Shuja' al-Din Anbar al-Lala, pendidik Sultan, menuduhnya melakukan penggelapan dan menuntut pengembalian sebagian dana yang terutang kepada masyarakat sekolah — keberanian yang disebutkan dalam Kamus Islam sebagai bagian dari penjelasannya tentang pendapatnya {cite:encyclopaedia-of-islam-2 vol. 8 pp. 157-158}.
+## Sekolah dan dana abadinya
+Ia menggambarkan Nasiriyah secara panjang lebar dan mereproduksi teks wakafnya, secara terbuka mengkritik direkturnya, Tushi Shujauddin Anbar Lala, guru Sultan, menuduhnya melakukan penggelapan dan menuntut pengembalian dana yang terutang kepada staf sekolah — sebuah keberanian yang ditunjukkan oleh Ensiklopedia Islam sebagai tanda kepercayaan dirinya {cite:encyclopaedia-of-islam-2 vol. 8 pp. 157-158}.

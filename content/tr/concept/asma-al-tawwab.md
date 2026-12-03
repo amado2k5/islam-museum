@@ -2,15 +2,20 @@
 id: concept/asma-al-tawwab
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/asma-al-tawwab.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/asma-al-tawwab.md}
 ---
 
 ## Özet
-El-Tevveb (El-Tevvab): Tövbe etmeye gelen kullarının tövbesini kabul eden, kaç kere dönerlerse dönsünler. El-Tirmidiy'nin {cite:jami-al-tirmidhi} Ebu Hureyre'nin hadislerinde bahsedilen Allah'ın En Güzel İsimleri listesinde 80. isimdir. İbn Kayyim el-Cevziyyah, bu isimleri açıklamak için 'Cela' el-Afham {cite:jala-afham-ibn-qayyim} adlı eserinde bir bölüm ayırmıştır.
+El-Tevveb (El-Tevvab): Kaç kere dönse dönsün tövbe eden kulunun tövbesini kabul eden kişi. El-Tirmidi {cite:jami-al-tirmidhi} Ebu Hureyre'nin hadislerinde bahsedilen Allah'ın en güzel isimleri listesinde sekseninci sıradadır. İbn Kayyim el-Cevziyyah bu isimleri 'Jalla' al-Faham ile açıklamıştır {cite:jala-afham-ibn-qayyim} Eserinde şu başlıklı bir bölüm ayırdı:
 
 ## Kur'an'da
-İsim, şu dizelerde geçer: [[passage/quran-2-128|2:128]], [[passage/quran-2-160|2:160]], [[passage/quran-2-37|2:37]], [[passage/quran-2-54|2:54]], [[passage/quran-9-104|9:104]], [[passage/quran-9-118|9:118]].
+İsim aşağıdaki satırlarda yer almaktadır: [[passage/quran-2-128|2:128]], [[passage/quran-2-160|2:160]], [[passage/quran-2-37|2:37]], [[passage/quran-2-54|2:54]], [[passage/quran-9-104|9:104]], [[passage/quran-9-118|9:118]].
 
-## Yıllık
-Ebu Hureyre'nin hadisinde rivayet edilir: "Gerçekten Allah'ın doksan dokuz adı vardır, biri hariç yüzler; kim sayarsa cennete girer" {cite:sahih-muslim}.
+## yıllık
+Ebu Hureyre'nin hadisinde şöyle rivayet edilir: "Allah'ın doksan dokuz adı vardır, bir isim hariç, yüzlerce; kim sayarsa, cennete girer." {cite:sahih-muslim}.
+
+## İslami İçerik Ansiklopedisi'nde
+Kartta 'Tevveb (Tövbe') adı bir hizmetkârı tövbe etmeye yönlendiren ve sonra ondan kabul eden kişi olarak tanımlanır. Ayrıca El-Hattabi, İbn Teymiyye, İbn El-Kayyim ve El-Seydi'den alıntılar yapar ve bunun Allah'ın yerleşik isimleri arasında olduğunu söyler, ancak Güzel İsimler hakkında yazanların çoğu bunu anmıştır {cite:islamenc 104/1566}.
+
+Kur'an'da adı geçen yerler arasında şu şekilde anılmaktadır: [[passage/quran-2-37|2:37]]، [[passage/quran-2-160|2:160]]، [[passage/quran-9-104|9:104]] {cite:islamenc 104/1566}.

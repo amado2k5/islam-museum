@@ -2,20 +2,20 @@
 id: person/ashinas-al-turki
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/ashinas-al-turki.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/ashinas-al-turki.md}
 ---
-## Özet
-Ashnas al-Turki, el-Mu'tasim'in özgür kalınanı. {cite:futuh-buldan-maarif-1407}
+## Genel Bakış
+Ashinas Al-Turki, Al-Mu'tasim'in meslektaşı. {cite:futuh-buldan-maarif-1407}
 
 ## Al-Baladhuri'de
-Al-Mu'tasim ona El-Reşid'in sarayını Katil ile emanet etti. Sonra onu, Rukh Fairuz gibi komutanlardan gizlice kendisiyle birlikte toplananların arasına yerleştirdi. {cite:futuh-buldan-maarif-1407}
+Al-Mu'tasim ona El-Katul'daki Reşid Sarayı'nı verdi. Daha sonra komutanlarıyla birlikte Samarra'daki Karkh Fayruz'da yerleşti. {cite:futuh-buldan-maarif-1407}
 
-## Al-Suyuti'de
-Al-Suyuti, al-Wathiq'in onu 228 Hicri yılında sultanlığın varisi olarak atadığını, ona iki mücevherli atkı ve mücevherli bir taç taktığını belirtir. Al-Suyuti şöyle der: "Ve bence o, bir sultanın yerine geçen ilk halifeydi." {cite:tarikh-khulafa-minhaj-1434 p.529}
+## Soyuti içinde
+Al-Suwaiti, el-Veytik'in onu 228 Hicri yılında devletin sultanı olarak atadığını, iki mücevher süslü atkı ve mücevherlerle süslenmiş bir taç taktığını söyler. Şöyle diyor: "Sanırım o, bir sultanı atayan ilk halife idi." {cite:tarikh-khulafa-minhaj-1434 p.529}
 
-## El-Masoudi'de
-El-Mutasim ve Türk yoldaşları, Karkh Samarra olarak bilinen yerden geçti. {cite:muruj-al-dhahab p.445}
+## El-Mesudi'de
+Al-Masoudi, Al-Mu'tasim ve Türk yoldaşlarının ona Karkh Samarra olarak bilinen yeri verdiğini söyler. {cite:muruj-al-dhahab p.445}
 
 ## Notlar
-- Üç kaynak, her biri bir kenara çekilmiş; Al-Suyuti'nin anlatımı gözden geçirilmeli, çünkü varlığın verilerinde Al-Baladhuri'nin anlatımıyla birleşmiştir. Ek bir kaynağa ihtiyaç vardır.
+- Her biri bir yönünü sunan üç kaynak. Ciuti raporunun gözden geçirilmesi gerekebilir; kuruluşun verileri Al-Baldouri'nin verileriyle birleştirildi. Ek bir kaynağa ihtiyaç var.

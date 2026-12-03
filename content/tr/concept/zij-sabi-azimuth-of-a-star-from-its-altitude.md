@@ -2,11 +2,11 @@
 id: concept/zij-sabi-azimuth-of-a-star-from-its-altitude
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/zij-sabi-azimuth-of-a-star-from-its-altitude.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/zij-sabi-azimuth-of-a-star-from-its-altitude.md}
 ---
 ## Özet
-Yirmi üçüncü bölüm, herhangi bir gezegenin yüksekliği ve astronomi içindeki konumuna göre azimutu belirlemeyi ele alır. O zamanki gezegenin yüksekliğini, gün ortalamasından uzaklığını ve enlemini tanımlar, ardından yükseklik koradyan bölümünde tanımlanan yolu takip eder; değişiklikle sadece gezegenin gündüz ortalamasından uzaklığı kullanılır, güneşin derece eğimi yerine gezegenin gündüz ortalamasından uzaklığı kullanılır. {cite:zij-sabi-nallino-byblion p.57}.
+23. bölüm, herhangi bir yıldızın yüksekliğinden ve küre üzerindeki konumundan yönünü bularak başlar. Yıldızın o zamanki irtifası, ekvatora olan mesafesi, yerin enlemi ve önceki bölümde gösterilen yükseklik yönü rotası değişmeden bulunur; ancak güneşin derecesi yerine yıldızın ekvatora olan mesafesi kullanılır. {cite:zij-sabi-nallino-byblion p.57}.
 
 ## Ay ve Gezegenler için Kullanımı
-Ayın azimutu adlandırılacaksa, bu isimlendirilmesi günün ortalamasından görünür uzaklığına göre yapılmalıdır; böylece niteliği yükseklik çemberinde ve ufuk çemberinden istenen her gezegen için doğru olur. Böylece, güneş ve tüm yıldızların yatay yönü birleşir. {cite:zij-sabi-nallino-byblion p.58}.
+Ay'ın tavandaki yönelimi gerekiyorsa, ekvatordan görünür bir mesafede yapılır; böylece yükseklik çemberindeki dönüşümü uygun olur ve ufuk çemberinden çekmek isteyen herhangi bir yıldız için de uygundur. Bu şekilde, azimütten tek bir ayrım güneşe ve tüm yıldızlara hizmet eder. {cite:zij-sabi-nallino-byblion p.58}.

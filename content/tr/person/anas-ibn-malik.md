@@ -2,30 +2,33 @@
 id: person/anas-ibn-malik
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/anas-ibn-malik.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/anas-ibn-malik.md}
 ---
 
 ## Özet
-[[person/anas-ibn-malik|Anas ibn Malik]] ibn al-Nadr al-Ansari al-Khazraci, Ebu Hamza, 'Allah'ın Resulü'nün hizmetkarı ve ondan sık sık rivayet edenlerden biri' {cite:ibn-hajar-isaba p.100}.
+[[person/anas-ibn-malik|Anas bin Malik]] İbn el-Nadir el-Ensari el-Hazraci, Ebu Hamza, 'Allah'ın Resulü'nün hizmetkarı ve ondan sık sık rivayet edenlerden biri' {cite:ibn-hajar-isaba p.100}.
 
 ## Peygamberin hizmeti
-Kendisinden gerçek olarak şöyle dediği rivayet edilir: "Peygamber Ben on yaşındayken Medine'ye geldi," ve annesi [[person/umm-sulaym|Um Süleym]], Peygamber'e geldiğinde onu Peygamber'e getirip: "Bu senin hizmetinde olan genç Anas," demiş, bu yüzden kabul etmişti. Peygamber ona "Ebu Hamza" lakabını vermiş, bir semur ile kaçmış, şaka yapmış, ona şöyle demiştir: "Ey iki kulaklı" {cite:ibn-hajar-isaba p.100}. El-Tirmidî, Ebu Eliyye'den rivayet ederken Ebu Halde ona "Peygamber'den Anas duyuyor musun?" dedi. Ebu Hildeh şöyle dedi: "Ona on yıl hizmet etti ve Peygamber onun için dua etti" {cite:ibn-hajar-isaba p.100}.
+Kendisinden gerçek olarak şöyle dediği aktarılır: "Peygamber Medine'ye ben on yaşındayken geldi," ve annesi [[person/umm-sulaym|um Salim]] Peygamber geldiğinde, 'Bu Anas sana hizmet eden bir çocuk' dedi, Peygamber onu öptü ve Peygamber ona 'Ebu Hamza' lakabını vererek kaçtı ve şaka yaptı, sonra ona: 'Ey kulaklı olan.' dedi. {cite:ibn-hajar-isaba p.100}. El-Tirmidi, Ebu Haldeh ona "Anas Peygamber'den haber aldı mı?" diye sorduğunda rivayet etti. Ebu Tirmidi, "On yıl boyunca ona hizmet etti ve Peygamber onun için dua etti." dedi. {cite:ibn-hajar-isaba p.100}.
 
 ## Badr
-Muhammed bin Abdullah el-Ensari, Anasa'nın Peygamber [[event/battle-of-badr|ile birlikte genç bir hizmetkârıyken Bedir'e]] gittiğini ve ona soranlara şöyle dediğini rivayet eder: "Bedir'den nerede yoktun? Annen yok mu?" İbn Hajar, onun Badr arasında anmadığını çünkü savaşacak yaşta olmadığını belirtir {cite:ibn-hajar-isaba p.100}.
+Muhammed ibn Abdullah el-Ensari, Anasa'nın Peygamber ile dışarı çıktığını rivayet eder. [[event/battle-of-badr|Badr]] O, onun hizmetkarıydı ve kendisine soranlara şöyle dedi: "Ve annesiz Bedr'den nerede yoktum?" İbn Hajar, onun Bedr'in arasında anmadığını çünkü savaşacak yaşta olmadığını belirtir {cite:ibn-hajar-isaba p.100}.
 
 ## onun için dua ediyordu
-Rivayetlerde Um Süleym'in şöyle dediği rivayet edilir: "Ey Allah'ın Elçisi, Anas için Allah'a dua et," ve o da şöyle dedi: "Ey Allah, onun mal-varlığını ve çocuklarını artır ve onu bereketle." Anas şöyle dedi: "Oğullarım hariç kendi kalbimden yüz yirmi beş gömdüm, toprağım yılda iki kez meyve verir" {cite:ibn-hajar-isaba p.101}. Cefer bin Süleyman'ın Tebit'ten rivayetinde: "Ve onu cennete al," Anas şöyle der: "İkisini gördüm, üçüncüsünü umuyorum" {cite:ibn-hajar-isaba p.101}.
+Rivayetlerde Um Süleym'in şöyle dediği rivayet edilir: "Ey Allah'ın Elçisi, Anas için Allah'tan dua et," ve o da şöyle dedi: "Ey Allah, onun mal-ruhunu ve çocuklarını artır ve onu bunlarla kutsa." Anas şöyle dedi: "Kendi kökenimden bir tane gömdüm, oğullarım hariç yüz yirmi beş tane gömdüm, toprağım yılda iki kez meyve verir." {cite:ibn-hajar-isaba p.101}. Ja'far ibn Sulayman'ın Thabit'ten rivayetinde: "Ve onu cennete kabul et," Anas şöyle der: "İkisini gördüm, üçüncüsünü umuyorum." {cite:ibn-hajar-isaba p.101}.
 
 ## Peygamberden sonra
-Peygamber'den sonra Medine'de kaldı, ardından fetihlere tanık oldu, sonra [[place/basra|Basra'ya]] yerleşti ve orada öldü {cite:ibn-hajar-isaba p.101}. Ali ibn al-Madini şöyle demiştir: Sahabelerin sonuncusu Basra'da öldü {cite:ibn-hajar-isaba p.101}. El-Buhari, Musa ibn Anas'tan Peygamber ile sekiz savaşta sefer yaptığını rivayet etmiştir {cite:ibn-hajar-isaba p.101}.
+Peygamber'den sonra Medine'ye yerleşti, ardından fetihlere tanık oldu ve yerleşti [[place/basra|Basra]] Ve o da içinde öldü. {cite:ibn-hajar-isaba p.101}. Ali ibn al-Madini şöyle dedi: Sahabelerin sonuncusu Basra'da ölecekti {cite:ibn-hajar-isaba p.101}. El-Buhari, Musa ibn Anas'tan Peygamber ile sekiz savaşta sefer yaptığını söylemiştir {cite:ibn-hajar-isaba p.101}.
 
 ## Peygamber'in etkileri hakkında anlatılanlar
-İbn al-Sakan Tebit'ten Anas'ın şöyle dediğini anlatır: "Bu, Allah'ın Resuelinin saçından bir tüydür; dilimin altına koy," ve bu yüzden dilinin altındayken gömdü {cite:ibn-hajar-isaba p.101}.
+İbn el-Sakan Tebit'ten Anas'ın şöyle dediğini rivayet eder: "Bu, Allah'ın Resulü'nün saçından bir tüydür, dilimin altına koy," ve bu yüzden dilinin altına gömdü {cite:ibn-hajar-isaba p.101}.
 
 ## Ölümü
-Ölüm yılı konusunda anlaşmazlık vardır: Şuayb ibn al-Habhab şöyle demiştir: 90 H., Said ibn 'Afir, al-Haytham ibn 'Adi, Mu'tamir ise 91 Hicri demiştir. Abdullah ibn Zayd al-Hudhali, İbn Sa'd'ın el-Vaqidi'den rivayetine göre 92. yılda oradaydı. Ebu Nu'eym el-Kufi, el-Medeynî ve Halife şöyle demiştir: 93 H.M. Madaini ve Halife yaşının yüz üç yıl olduğunu, aksi söylenmiştir {cite:ibn-hajar-isaba p.101}.
+Ölüm yılı konusunda anlaşmazlık vardır: Şuayb bin el-Habhab şöyle demiştir: 90. yıl; Said ibn 'Ifir, al-Haytham ibn 'Adi ve Mu'tamir: 91. yıl; Abdullah ibn Zayd al-Hudhali ise 92'de el-Vakidi'den İbn Sa'd'ın rivayetinde oradaydı. Ebu Nu'eym el-Kufi, el-Mada'ini ve Halife şöyle demiştir: 93 yaşında. El-Mada'ini ve Halife onun yüz üç yaşında olduğunu eklemiş, aksi yönde söylenmiştir {cite:ibn-hajar-isaba p.101}.
+
+## İslami İçerik Ansiklopedisi'nde
+Kartta kunya'sı Abu Hamza veya Abu Thumama olarak anılmaktadır, onu Hazraj'dan Al-Najjar'a atfeder, Basra yapar, en sık hadis anlatıcıları arasında sayılır ve Basra'da ölen son sahabeler arasında sayılır. Tanrı'nın Elçisi'ne hizmet etmiş ve çocukken onunla birlikte Bedir'e gitmiştir. Ebu Bekir, Umar'a danıştıktan sonra onu sadaka meselesinde Bahreyn'e göndermiştir; Umar onu bilge ve yazılı olarak tanımlamıştır. Ölümü 93 yılına tarihlenmektedir {cite:islamenc 108/10139}.
 
 ## Tomurcuklar için
 Bir soylu sahabe, Peygamber'in gençliğinde Medine'de on yıl boyunca hizmet etti ve onun arkadaşlığı, iyiliği ve iyi hadislerinden öğrendik.

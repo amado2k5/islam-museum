@@ -2,23 +2,23 @@
 id: concept/bardi
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/concept/bardi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/concept/bardi.md}
 ---
 
 ## Alam dan Pilihan
-Ia dikenal luas, dan dari situ dibuat qirtaṣ yang lebih kuat daripada qirṣāṇa, dan mārāḥrīq lebih kering daripada keduanya {cite:canon-ibn-sina-print-v1 p.410}. Di pinggirannya, ini adalah tanaman yang menyerupai pohon palem yang menjadi bahan alas tersebut.
+Alat ini sudah dikenal luas dan dibuat menjadi kertas; memiliki kekuatan kertas, dan bentuk yang terbakar lebih mengering {cite:canon-ibn-sina-print-v1 p.410}. Catatan kaki editor menunjukkan bahwa tanaman ini mirip palem, dari mana tikar dibuat.
 
 ## Temperamen dan Tindakan
-Dingin kering {cite:canon-ibn-sina-print-v1 p.410}.
+Dingin dan kering {cite:canon-ibn-sina-print-v1 p.410}.
 
 ## Manfaat oleh Anggota
-Tindakan: Membantu mengatasi pendarahan, dan abunya mencegahnya {cite:canon-ibn-sina-print-v1 p.410}.
+Tindakan: membantu mengurangi pendarahan, abu menghentikannya {cite:canon-ibn-sina-print-v1 p.410}.
 
-Luka dan tukak lambung: Obat ini diaplikasikan pada luka lunak dan menyembuhkannya, dapat direndam dalam cuka dan dikeringkan, serta masuk ke fistula serta semua luka perifer dan bedah {cite:canon-ibn-sina-print-v1 p.410}.
+Luka dan tukak lambung: Semprot pada luka segar dan tutup; dapat direndam dalam cuka dan dikeringkan; digunakan untuk mengobati fistula dan semua luka serta luka yang merayap. {cite:canon-ibn-sina-print-v1 p.410}.
 
-Organ kepala: abu bermanfaat untuk mulut {cite:canon-ibn-sina-print-v1 p.411}.
+Kepala: Abu membantu mengobati borok mulut {cite:canon-ibn-sina-print-v1 p.411}.
 
-Organ napas: abu menjebak bengkak dalam darah {cite:canon-ibn-sina-print-v1 p.411}.
+Pernapasan: abu menghalangi darah yang meludah {cite:canon-ibn-sina-print-v1 p.411}.
 
-Goyangkan anggota tubuh: diambil dan dibungkus dengan rami lalu dibiarkan kering, lalu diletakkan di atas wasir untuk menguntungkannya {cite:canon-ibn-sina-print-v1 p.411}.
+Organ ekskretori: diambil, dibungkus dengan linen, dibiarkan kering, lalu ditumpuk dan dibantu {cite:canon-ibn-sina-print-v1 p.411}.

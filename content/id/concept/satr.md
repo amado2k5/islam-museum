@@ -2,8 +2,8 @@
 id: concept/satr
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-23, source: content/ar/concept/satr.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/concept/satr.md}
 ---
 ## Ringkasan
 Penyembunyian seorang Muslim adalah tindakan membantu saudara, dan dalam hadis ke-36 Abu Huraira, pasal keempat puluh enam dari Empat Puluh: "Siapa pun yang menyembunyikan seorang Muslim, Allah akan menyembunyikannya di dunia ini dan akhirat." {cite:ibn-rajab-jami-ulum-hikam p.731}
@@ -25,3 +25,6 @@ Ia menceritakan tentang [[person/husayn-ibn-ali|Al-Hussein bin Ali]] Jawabannya 
 
 ## Dari program 'Taman Harapan' oleh Omar Abdelkafi
 Sheikh menceritakan sebuah kisah dari kisah Israel: Tuhan menahan hujan dari anak-anak Israel. Musa memanggil-Nya, dan dikatakan kepadanya: Di antara mereka ada orang yang tidak taat yang tidak membiarkan hujan turun sampai hujan turun. Tidak ada yang keluar karena takut akan aib. Kemudian hujan turun. Ketika Musa bertanya, dia diberitahu bahwa orang yang tidak taat itu bertobat, jadi dia meminta untuk membimbingnya agar bisa belajar darinya. Dia diberitahu: "Tutupi saat dia berdosa dan bongkar dia saat dia bertobat?" ⁦(needs_source: من القصص الإسرائيلية كما يرويها الشيخ)⁩. {cite:assabile-omar-abdelkafy bustan-el-amal/ep16 00:05:00} {cite:assabile-omar-abdelkafy bustan-el-amal/ep16 00:05:30} {cite:assabile-omar-abdelkafy bustan-el-amal/ep16 00:06:00} {cite:assabile-omar-abdelkafy bustan-el-amal/ep16 00:06:30} {cite:assabile-omar-abdelkafy bustan-el-amal/ep16 00:07:00} Ia memuji Allah bahwa dosa tidak beraroma, dan ia menyebutkan doa Abu Bakr agar Allah tidak mengungkapkannya pada Hari Kiamat, serta hadits tentang orang bangkrut yang datang dengan salat dan puasa sambil menghina orang ini dan menghabiskan harta mereka, lalu dilemparkan ke dalam Api. Ia juga menyebutkan doa yang diajarkan kepadanya oleh para ulama lebih dari empat puluh tahun lalu: 'Ampuni aku atas apa yang ada antara aku dan kamu, ampunilah aku, dan apa yang ada antara aku dan para hamba, maka menanggunglah akibatnya dariku.' {cite:assabile-omar-abdelkafy bustan-el-amal/ep16 00:07:30} {cite:assabile-omar-abdelkafy bustan-el-amal/ep16 00:08:00} {cite:assabile-omar-abdelkafy bustan-el-amal/ep16 00:08:30} {cite:assabile-omar-abdelkafy bustan-el-amal/ep16 00:09:00} {cite:assabile-omar-abdelkafy bustan-el-amal/ep16 00:09:30}
+
+## Dalam Ensiklopedia Konten Islam
+Kartu tersebut menyebutkan bahwa salah satu kebajikan terbesar adalah seorang Muslim menyembunyikan saudara-saudaranya dari kesalahan dan dosa mereka serta apa yang merugikan mereka dengan terpapar kesalahan tersebut. Kartu ini mendefinisikan hakikat sebenarnya dari penyembunyian adalah menutupi kesalahan seorang Muslim dan menyembunyikan kesalahan serta kesalahan yang terlepas dari telinga dan mata orang lain. {cite:islamenc 114/22454}

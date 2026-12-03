@@ -2,12 +2,12 @@
 id: person/abd-al-majid-taliqani
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
 status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/abd-al-majid-taliqani.md}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/abd-al-majid-taliqani.md}
 ---
 ## Ringkasan
-Abdul Majid Taleghani adalah seorang kaligrafer Iran yang dikenang oleh Maryam Ekhtiyar di antara para maestro besar [[concept/shikasta-script|aksara Shakshata]] ('aksara yang rusak'), yang menandainya antara tahun 1737 hingga sekitar 1771 M. {cite:ekhtiar-how-to-read-islamic-calligraphy-2018 p. 49}
+Abdul Majid Talqani adalah seorang kaligrafer Iran bernama Maryam, salah satu maestro besar. [[concept/shikasta-script|Shicasta]] ("Broken"), berasal dari tahun 1737 hingga sekitar 1771. {cite:ekhtiar-how-to-read-islamic-calligraphy-2018 p. 49}
 
-## Misinya di Museum
-Di Museum Metropolitan, sebuah surat Shaksta yang ditandatangani atas namanya dan bertanggal 1176 H/1763 M berisi delapan baris, enam di antaranya ditulis miring dan dua horizontal di bagian bawah. Dengan komposisi yang tidak biasa, naik dan tumpang tindih kata-kata di akhir setiap baris, ciri khas Shaksta muncul, serta aliran huruf menurun dan aliran teks di halaman meningkatkan nilai pembentukannya. {cite:ekhtiar-how-to-read-islamic-calligraphy-2018 p. 49}
+## Misinya di Metropolitan
+Metropolitan membawa surat dalam aksara Chicasta yang ditandatangani olehnya dan bertanggal 1176 H/1763 M: delapan baris, enam diagonal dan dua horizontal di bawah. Struktur yang tidak biasa, kemiringan ke atas, dan tumpukan kata di akhir setiap baris memperlihatkan ciri khas Chicasta, sementara kemiringan huruf yang jatuh dan aliran udara teks memperkuat komposisinya. {cite:ekhtiar-how-to-read-islamic-calligraphy-2018 p. 49}

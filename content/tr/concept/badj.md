@@ -2,21 +2,21 @@
 id: concept/badj
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/badj.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/badj.md}
 ---
 ## Özet
-BADJ, İslam döneminden {cite:encyclopaedia-of-islam-2 vol. 1 p. 917} gelen Farsça bäsh kelimesinin Araplaştırılmış halidir.
-Bazh u säw ifadesi nadir değildir; bazh-i rüm ifadesi, Doğu Roma İmparatorluğu yöneticilerinin zafer kazanan Perslere ödediği haraç ve tazminatları ifade etmek için kullanılır {cite:encyclopaedia-of-islam-2 vol. 1 p. 917}.
-Gazneli şairi Bahråmi bash kelimesini kullanırken, on beşinci yüzyıl şairi Babā Fighäni bădi {cite:encyclopaedia-of-islam-2 vol. 1 p. 917} kelimesini kullanır.
-Bäshbän, bazhkh ah ve bäzhdăr kelimeleri, uygulanan ücretler veya gümrükler {cite:encyclopaedia-of-islam-2 vol. 1 p. 917} arzusu anlamına gelir.
-Burhăn-i Kați kitabında, terimin para ve hediyeler ile ondalık vergiler ve gümrük vergilerinin anlamları için kullanıldığı belirtilir {cite:encyclopaedia-of-islam-2 vol. 1 p. 917}.
-Kelime, Türkler arasında yaygın bir finansal terim haline gelmiştir çünkü birçok Türk devleti Pers bölgesinde kurulmuştur, başta Gazneviler ve Selçuklular ile başlamıştır ve Selçuklu yönetimi Samani ve Gazneli geleneklerini korumuştur {cite:encyclopaedia-of-islam-2 vol. 1 p. 917}.
-Farsça, Selçuklular ve İlhanlılar yönetimi altında Anadolu'da resmi dil olmuştur {cite:encyclopaedia-of-islam-2 vol. 1 p. 917}.
-Belgeler, kelimenin çeşitli vergi türlerine ve genel olarak vergiye atıfta bulunmak için kullanıldığını göstermektedir {cite:encyclopaedia-of-islam-2 vol. 1 p. 917}.
-Nasir al-Din al-Tusi, siyaset ve finans konusundaki görüşlerini içeren bir mektubu İlhanlı Abäkă'ya {cite:encyclopaedia-of-islam-2 vol. 1 p. 917} sundu.
-Yaltkaya, terimi gümrük vergileri olarak belirsiz bir metinde çevirir {cite:encyclopaedia-of-islam-2 vol. 1 p. 917}.
-Minorsky, bu bağlamda bahsedilen bådi'nin, kervan yolları ve göllerde barış ve güvenliği sağlamak için İlhanlı topraklarında uygulanan vandari veya gezgin koruma vergisi olması gerektiğini açıklar {cite:encyclopaedia-of-islam-2 vol. 1 p. 917}.
-Kelime, Gazan {cite:encyclopaedia-of-islam-2 vol. 1 p. 917} tarım reformları tartışılırken üçte bir vergisini ifade etmek için de kullanılır.
-Yasama metinleri böyle bir kelimenin anlamını tanımlamak için daha faydalıdır, ancak Ak Koyünlü ile ilgili en eski ilgili metinler orijinal halleriyle bize ulaşmamıştır {cite:encyclopaedia-of-islam-2 vol. 1 p. 917}.
-I. H. bu yasaları ilk kez tartıştı {cite:encyclopaedia-of-islam-2 vol. 1 p. 917}.
+Rozet, İslam döneminden kalma Farsça bash kelimesinin Arapça formudur. {cite:encyclopaedia-of-islam-2 vol. 1 p. 917}.
+Bazh u säw ifadesi nadir değildir; bazh-i rüm terimi, Doğu Roma İmparatorluğu yöneticilerinin zafer kazanan Perslere ödediği haraç ve tazminatı ifade etmek için kullanılır {cite:encyclopaedia-of-islam-2 vol. 1 p. 917}.
+Şair Al-Haznawi Bahromi Paşı'nı kullanırken, on beşinci şair Papa Vigani Al-Badi'yi kullanır {cite:encyclopaedia-of-islam-2 vol. 1 p. 917}.
+bäshbän, bazhkh ah ve bäzhdăr kelimeleri, gümrük vergileri veya gümrük vergileri uygulama arzusu olarak açıklanır {cite:encyclopaedia-of-islam-2 vol. 1 p. 917}.
+Burhan Katsi'de, terimin para ve hediyeler için de kullanıldığı, ayrıca ondalık ve gümrük vergileri anlamına geldiği belirtilir {cite:encyclopaedia-of-islam-2 vol. 1 p. 917}.
+Kelime, artık Türkler arasında teknik ve finansal bir terim haline gelmiştir çünkü Pers bölgesinde Gazneliler ve Selçuklularla başlayan birkaç Türk devleti kurulmuş ve Saldiyuk yönetimi Samaniler ve Gaznelilerin geleneklerini korumuştur {cite:encyclopaedia-of-islam-2 vol. 1 p. 917}.
+Selçuk ve İlhanlık dönemlerinde Anadolu'nun resmi dili Farsçaydı {cite:encyclopaedia-of-islam-2 vol. 1 p. 917}.
+Belgeler, kelimenin genel olarak vergiler için kullanılmasının yanı sıra çeşitli vergi türlerini de kapsayan bir kelime olduğunu göstermektedir {cite:encyclopaedia-of-islam-2 vol. 1 p. 917}.
+Nasir al-Din Tusi, siyaset ve finans konusundaki görüşlerini içeren mektupları İlhanlık Abka'ya sundu {cite:encyclopaedia-of-islam-2 vol. 1 p. 917}.
+Yaltakaya, terimi gizemli bir pasajda gümrük vergileri olarak çevirir {cite:encyclopaedia-of-islam-2 vol. 1 p. 917}.
+Minorski, bağlamda bahsedilen kurumun, kervan yolları ve göllerde barış ve güvenliği sağlamak için Alkhanid Dominyonları'nda uygulanan Yolcu Koruma Vergisi veya Vandari olması gerektiğini gösterir {cite:encyclopaedia-of-islam-2 vol. 1 p. 917}.
+Kelime, Ghazan'daki tarım reformları tartışılırken üçte bir vergisini de ifade etmek için kullanılır {cite:encyclopaedia-of-islam-2 vol. 1 p. 917}.
+Yasama metinleri bu kelimenin anlamını belirlemede daha faydalıdır, ancak Ak Quinlo'daki en eski ilgili metinler orijinal halleriyle dahil edilmemiştir {cite:encyclopaedia-of-islam-2 vol. 1 p. 917}.
+Bu yasalar ilk olarak E. H. tarafından tartışılmıştır. {cite:encyclopaedia-of-islam-2 vol. 1 p. 917}.

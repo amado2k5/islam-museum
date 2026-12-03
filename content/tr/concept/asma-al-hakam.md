@@ -2,8 +2,8 @@
 id: concept/asma-al-hakam
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-02, source: content/ar/concept/asma-al-hakam.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/asma-al-hakam.md}
 ---
 
 ## Özet
@@ -14,3 +14,8 @@ Bu isim aşağıdaki dizelerde geçer: [[passage/quran-12-40|12:40]], [[passage/
 
 ## Yıllık
 Ebu Harira'nın hadislerinde rivayet ettiler: "Allah'ın doksan dokuz adı vardır, biri hariç yüz; ve onları hatırlayan cennete girer." {cite:sahih-muslim}.
+
+## İslami İçerik Ansiklopedisi'nde
+Kart, "El-Hakam" adı, her şeyde yetkili olan, istediği gibi yöneten ve kulları arasında hakikat ve adaletle hüküm veren kişi olarak tanımlanır. Ayrıca El-Hattabi, İbn Teymiyye, İbn El-Kayyim ve El-Seydi'den sözler de aktarılır. Ayrıca, en güzel isimlerde düşman olan bir grup âlimin olduğu belirtilir; bunlar arasında El-Kurtubi, İbn Teymiyye, İbn Ekayım, İbn Vezir, İbn Hacer, El-Seydi ve El-Uthaymin gibi isimler yer alır {cite:islamenc 104/1586}.
+
+Kur'an'da adı geçen yerler arasında şu şekilde anılmaktadır: [[passage/quran-6-114|6:114]] {cite:islamenc 104/1586}.

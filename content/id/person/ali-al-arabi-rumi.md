@@ -2,14 +2,14 @@
 id: person/ali-al-arabi-rumi
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/ali-al-arabi-rumi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/ali-al-arabi-rumi.md}
 ---
 
-## Mulla Aladdin Ali Al-Arabi
+## الملا علاء الدين علي العربي
 
-Mulla Alaa al-Din Ali al-Arabi berasal dari wilayah Aleppo, di mana ia belajar di bawah para ulamanya, kemudian datang ke tanah Romawi dan belajar di bawah Mulla al-Kurani — dan diceritakan bahwa Mulla al-Kurani pernah berkata kepadanya, 'Engkau adalah guru mulia bagiku sebelum Mubarak Shah al-Manqqi' — kemudian ia bergabung dengan pelayanan Mulla Khidr Bey ibn Jalal al-Din dan memperoleh banyak ilmu darinya {cite:shadharat-dhahab p. 421}.
+جاء الملا علاء الدين علي العربي أصلا من منطقة حلب، حيث درس مع علمائها. ثم ذهب إلى الأناضول ودرس مع ملا الكوراني. ويقال إن الكوراني قال له ذات مرة: "بالنسبة لي أنت مثل الشريف السيد لمبارك شاه المنطقي." ثم دخل في خدمة الملا خضر بيك بن جلال الدين وتعلم منه الكثير {cite:shadharat-dhahab p. 421}.
 
-Ia menjadi asisten pengajar di sekolah Dar al-Hadith di Edirne, di mana ia menulis catatan pinggir tentang penjelasan agama. Ia kemudian berpindah sekolah hingga akhirnya menempuh sekolah di kota Magnisa, di mana ia mendedikasikan diri pada pengetahuan tertinggi dan juga metode Sufi, menggabungkan kepemimpinan pengetahuan dan praktik. Ia biasa mengasingkan diri di pengasingan Arbaeen. Konon ia tinggal di gunung di sana saat musim panas, dan seorang budak perempuan dari beberapa desa mengunjunginya dan berkata, "Aku mencium bau kotoran darimu." Imam memeriksa pakaiannya tetapi tidak menemukan apa-apa. Ketika ia ingin duduk, sebuah surat dari Sheikh Badr al-Din ibn Qadi Samawa jatuh dari pelukannya. Mullah melihatnya dan menemukan sesuatu yang bertentangan dengan konsensus, berkata, "Angin yang disebutkan berasal dari surat ini," lalu memerintahkan agar surat itu dibakar {cite:shadharat-dhahab p. 421-422}.
+أصبح مكررا للدروس في مدرسة دار الحديث في أدرنة، حيث كتب شروحات على تفسير العقيدة. ثم تنقل بين المدارس حتى تولى إدارة واحدة في مدينة ماجنسيا. كرس نفسه بشدة للتعلم واتبع الطريق الصوفي، جامعا بين سلطة المعرفة والممارسة. كان يتراجع إلى العزلة لمدة أربعين يوما في كل مرة. يقال إنه كان يعيش في الصيف على تل هناك. زارته خادمة إمام قرية، فقال لها: "أشم رائحة النجاسة عليك." فتش الإمام ملابسه ولم يجد شيئا. عندما جلس، سقط كتيب من حضنه، ملاحظات روحية للشيخ بدر الدين بن قاضي ساماونا. قرأه الملا علا الدين، ووجد فيه آراء تتعارض مع الإجماع، وقال: "الريح التي حملت هذا الكتيب كانت سبب ذلك." أمر بحرقه {cite:shadharat-dhahab p. 421-422}.
 
-Kemudian ia menjadi mufti di Konstantinopel hingga meninggal di sana pada tahun 901. Ia adalah seorang yang terpelajar, dikenal karena tafsirannya, tinggi, berjanggut panjang dan sangat temperamental, sampai-sampai ia duduk untuk pelajaran di hari-hari musim dingin dengan kepala terbuka. Ia memiliki kenangan yang mendalam yang terdengar dari kejauhan, sehingga suara hatinya melebihi suaranya sendiri. Ia menulis catatan pinggir pada empat pengantar dan menjadi yang pertama mengisinya dengan {cite:shadharat-dhahab p. 422}.
+ثم أصبح مفتا في القسطنطينية حتى توفي هناك عام 901. كان عالما متعلما وبارزا، معروفا بتفسيره الطويل على القرآن، بلحية طويلة وبنية قوية جدا. في الشتاء كان يجلس للدروس ورأسه مكشوف. كان لديه ذكرى صادقة لله يمكن سماعها من بعيد، حتى أن صوت قلبه يغطي صوته. كتب شروحات على المقدمات الأربع وكان أول من كتب شروحات عليها {cite:shadharat-dhahab p. 422}.

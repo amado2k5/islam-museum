@@ -2,12 +2,17 @@
 id: concept/asma-al-muqtadir
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/asma-al-muqtadir.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/asma-al-muqtadir.md}
 ---
 
 ## Özet
-El-Muktadir: O'nun emrini yerine getiren Mükemmel Yetenek. El-Tirmidi'nin {cite:jami-al-tirmidhi} Ebu Hureyre'nin hadislerinde bahsedilen Allah'ın En Güzel İsimleri listesinde 70. isimdir; İbn Kayyim el-Cevziyyah bu isimleri açıklamak için 'Cela' el-Afham'da {cite:jala-afham-ibn-qayyim} bir bölüm ayırmıştır.
+El-Muktadir: Fermanını yerine getiren Tam Yetenekli Kişi. El-Tirmidi'ye göre Ebu Huraira hadislerinde adı geçen Allah'ın En Güzel İsimleri listesinde 70. isimdir {cite:jami-al-tirmidhi}; İbn Qayyim al-Jawziyyah, bu isimleri anlayışların açıklığa kavuşturulmasında açıklamak için bir bölüm ayırdı {cite:jala-afham-ibn-qayyim}.
 
 ## Yıllık
-Ebu Hureyre'nin hadisinde rivayet edilir: "Gerçekten Allah'ın doksan dokuz adı vardır, biri hariç yüzler; kim sayarsa cennete girer" {cite:sahih-muslim}.
+Ebu Hureyre'nin hadisinde şöyle geçmektedir: "Gerçekten Allah'ın doksan dokuz adı vardır, biri hariç yüz; kim sayarsa cennete girer." {cite:sahih-muslim}.
+
+## İslami İçerik Ansiklopedisi'nde
+Kart, 'Al-Muqtadir' adını hiçbir şeyin elinden alamayacağı tam güce sahip olarak tanımlar. El-Zajcaj, El-Halimi ve El-Hattabi hakkında ifadeler verir ve En Güzel İsimler'de bir grup alimin onun düşmanı olduğunu belirtir; bunlar arasında Sufyan bin Uyaynah, El-Hattabi, İbn Mandah, El-Halimi, El-Bayhaki, İbn Hazm, El-Esfahani, İbn El-Arabi, El-Qurtubi, İbn El-Vazir, İbn Hacer, El-Uthaymin ve El-Hamud gibi isimler yer alır {cite:islamenc 104/1602}.
+
+Kur'an'da adı geçen yerler arasında şu şekilde anılmaktadır: [[passage/quran-54-42|54:42]] {cite:islamenc 104/1602}.

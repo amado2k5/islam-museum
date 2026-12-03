@@ -2,13 +2,16 @@
 id: person/abd-al-rahman-ibn-samura
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/abd-al-rahman-ibn-samura.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/abd-al-rahman-ibn-samura.md}
 ---
-## Ringkasan
-Abd al-Rahman ibn Samra ibn Habib ibn Abd Shams diangkat [[person/abd-allah-ibn-amir|sebagai gubernur oleh Ibn Amir]] [[place/sijistan|dari Sijistan]]. {cite:futuh-buldan-maarif-1407}
+## Ikhtisar
+Abdul Rahman bin Samura bin Habib bin Abd Shams, Sang Penolong [[place/sijistan|Sistan]] Oleh [[person/abd-allah-ibn-amir|Putra seorang Pangeran]]. {cite:futuh-buldan-maarif-1407}
 
 ## Penaklukannya
-Al-Baladhuri menceritakan bahwa ia mengepung marzban Zaranj pada hari Idul Fitri mereka, berdamai dengannya dengan dua ribu dirham dan dua ribu dirham. Kemudian ia pergi ke Kish dari pihak India dan ke tanah Daur, mengepung mereka di Jabal ez-Zor, dan berdamai dengan mereka. {cite:futuh-buldan-maarif-1407}
+Al-Baldhuri mengatakan ia mengepung marzban Zranj pada hari Idul Fitri mereka dan berdamai dengannya dengan imbalan dua juta dirham dan dua ribu budak. Ia kemudian pergi ke Kush di pihak India, ke tanah desa, mengepung mereka di Gunung Zawar, dan berdamai dengan mereka. {cite:futuh-buldan-maarif-1407}
 
-Dalam narasi, ia masuk ke zour, sebuah patung emas dengan dua rubi, memotong tangannya, mengambil dua rubi itu, dan mengatakan kepada marzban bahwa ia ingin mengajarinya bahwa patung itu tidak berbahaya maupun menguntungkan. Ia menaklukkan Bast dan Zabul melalui perjanjian. {cite:futuh-buldan-maarif-1407}
+Narasi mengatakan ia memasuki Al-Zawar, sebuah patung emas dengan mata rubi; ia memotong tangannya dan mengambil rubi itu, mengatakan kepada marziban bahwa ia ingin menunjukkan bahwa patung itu tidak merugikan maupun menguntungkan. Boust dan Zabul menyerang dengan sebuah perjanjian. {cite:futuh-buldan-maarif-1407}
+
+## Dalam Ensiklopedia Konten Islam
+Kartu tersebut menyebutkan bahwa namanya pada era pra-Islam adalah Abd al-Kilal, yang dinamai Abdul Rahman oleh Nabi. Ia memeluk Islam pada hari penaklukan Mekah, menyaksikan Pertempuran Mu'tah, dan menetap di Basra. Ia termasuk di antara para komandan dan gubernur, menaklukkan Sijistan, Kabul, dan lainnya, lalu memerintah Sijistan dan menyerbu Khorasan. Ia kemudian kembali ke Basra dan meninggal di sana pada tahun 50 {cite:islamenc 108/10207}.

@@ -2,13 +2,13 @@
 id: event/murad-iii-sadid-alliance-offer-988
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/murad-iii-sadid-alliance-offer-988.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/event/murad-iii-sadid-alliance-offer-988.md}
 ---
-## Özet
-El-Sallabi, İspanya'nın 988 Hicri / 1580 M.S. yılında Portekiz topraklarını ilhak ettiğinde, Sultan [[person/murad-iii-uthmani|Murad III'ün]] İspanyollara karşı Saadia devletiyle bir askeri ittifak önerdiğini, ona bir filo ve asker sağladığını belirtir. {cite:dawlat-uthmaniyya-salabi p.270}
+## Genel Bakış
+Al-Selbi, İspanya'nın 988 Hicri (1580 M.S.) yılında Portekiz topraklarını ilhak ettiğinde, [[person/murad-iii-uthmani|III. Murad]] İspanyollara karşı Saadian devletiyle bir filo ve asker sağlayarak askeri ittifak önerdi. {cite:dawlat-uthmaniyya-salabi p.270}
 
 ## İki mektup
-Murad, 988 Hicri Rajab'ında (Eylül 1580) iki mesaj gönderdi. El-Sallabi, Kastilya Kralı'nın Portekiz Sultanlığı'nı ele geçirmesi haberinin sultana ulaştığını ve içinde İslami coşku uyandırdığını bildirir. İki krallık arasında Kabe'ye bağlanacak bir antlaşma çağrısında bulundu. Endülüs'ü fethetmek için üç yüz sultanlık kargası ve bir Osmanlı ordusu göndermeyi teklif etti. {cite:dawlat-uthmaniyya-salabi p.270}
+Murad, Rajab 988 Hicri'de (Eylül 1580) iki mektup gönderdi. Al-Selbi, Kastilya Kralı'nın Portekiz Sultanlığı'nı ele geçirmesi haberinin Sultan'a ulaştığını ve onun İslami coşkusunu ateşlediğini söyler. Kabe ile ilgili olarak iki krallık arasında bir antlaşma yapılmasını istedi. Eğer bu yapılırsa, üç yüz imparatorluk gemisi ve bir Osmanlı ordusunu Endülüs topraklarına saldırmak için göndermeyi teklif etti. {cite:dawlat-uthmaniyya-salabi p.270}
 
-Verilerde Saadi cevabından bahsedilmiyor. Ek bir kaynak gerekiyor.
+Veriler, ek bir kaynağa ihtiyaç duyan Saadis'ten bir yanıt sağlamamaktadır.

@@ -2,15 +2,15 @@
 id: event/said-bukhara-host
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/event/said-bukhara-host.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/event/said-bukhara-host.md}
 ---
-## Özet
-El-Baladhuri'ye göre, Mu'aviye, [[person/said-ibn-uthman|Sa'id ibn Uthman ibn Affan'ı]] Horasan valisi olarak atadı ve o da ordusuyla nehri geçen ilk kişi oldu. [[person/rufay-abu-al-aliya|Rafi' Abu al-'Aliya al-Riyahi de onunla birlikteydi]]. {cite:futuh-buldan-maarif-1407}
+## Genel Bakış
+Al-Baldhouri, Muawiya'nın bir göz olduğunu söyler [[person/said-ibn-uthman|Saeed bin Osman bin Affan]] Horasan'ı geçip nehri geçti ve kuvvetleriyle bunu yapan ilk kişi oldu. [[person/rufay-abu-al-aliya|Rafai Abu Al-Alia Al-Rihi]] O onunla birlikteydi. {cite:futuh-buldan-maarif-1407}
 
-## Buhara'daki toplantı
-[[person/khatun-of-bukhara|Hatun nehri geçme noktasına]] ulaştığında, ona barış getirdi. Bunun üzerine Soğdiana halkı, Türkler, Kaş ve Nasaf, yüz yirmi bin adamla Said'e doğru ilerlediler ve Buhara'da buluştular [[place/bukhara|]]. Hatun haraç ödediğine pişman olmuş ve antlaşmayı bozmuştu. {cite:futuh-buldan-maarif-1407}
+## Buhara'da Toplantı
+Ne zaman [[person/khatun-of-bukhara|hanımefendi]] Nehri geçtiğini öğrendiğimde ona bir barış teklifi gönderdim. Sonra Sogdlar, Türkler, Kuş halkı ve Half yüz yirmi bin kişiyle Said'e karşı geldiler ve [[place/bukhara|Buhari]]. Khatun, haraç vermekten ve antlaşmayı bozmaktan pişmandı. {cite:futuh-buldan-maarif-1407}
 
-Abdül-Sa'id, o kalabalığın içindekilerden bazılarıyla geri çekildi ve geri kalanlar yenilgiye uğradı. Bunun üzerine Hatun yeminini bozdu ve barışı yeniledi, Sa'id de Buhara şehrine girdi. {cite:futuh-buldan-maarif-1407}
+Abd, toplantılarda bazı kişilerle birlikte Said'den çekildi, diğerleri ise kırıldı. Hatun yemin etti ve barışı sağladı, Said ise Buhara'ya girdi. {cite:futuh-buldan-maarif-1407}
 
-Al-Baladhuri'nin rivayet ettiği sayı (yüz yirmi bin) olup, ek bir kaynağa ihtiyaç duymaktadır.
+Yüz yirmi bin sayısı, Al-Baladhouri'nin anlattığı şeklidir ve ek bir kaynak gerektirir.

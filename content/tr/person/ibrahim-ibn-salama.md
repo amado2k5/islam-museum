@@ -2,14 +2,14 @@
 id: person/ibrahim-ibn-salama
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/ibrahim-ibn-salama.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/ibrahim-ibn-salama.md}
 ---
 
-## Özet
-İbrahim bin Salamah, Horasan'daki vaizlerden biriydi. Al-Baladhuri, 'Futuh al-Buldan'da el-Hurnak' hakkındaki tartışmasında ondan bahseder. {cite:futuh-buldan-maarif-1407 p.404}
+## Genel Bakış
+İbrahim ibn Salama, Horasan'daki misyonerlerden (vaizlerden) biridir. Al-Baldhuri, *Futuh al-Buldan*'da el-Khawanaq hakkında anlatırken ondan bahseder. {cite:futuh-buldan-maarif-1407 p.404}
 
 ## Al-Baladhuri'de
-El-Baladhuri'ye göre, 'kutsanmış halde' hurungu kesti. El-Memun ve el-Mu'tasim halifeliği sırasında barış şehrinin hakimi olan Abdurrahman bin İshak'ın büyükbabasıydı ve el-Rabab'ın özgür bir kasabı. Ebu Abbas halifeliği sırasında el-Hurnak'ın kubbesini kurdu; bu kubbe daha önce var değildi. {cite:futuh-buldan-maarif-1407 p.404}
+Al-Baldhuri, Harnak'ın kendisine "kutsanmış devlet" döneminde verildiğini söyler. O, el-Memun ve el-Mutaşim halifeliği döneminde Barış şehrinde (Bağdat) Abdülrahman bin İshaq el-Kadi'nin büyükbabasıydı; rababın bir ajanıydı. Ebu Abbas halifeliği sırasında, öncesinde kubbe olmadığı zamanlarda el-Hwarnak'ın kubbesini inşa ettiği söylenir. {cite:futuh-buldan-maarif-1407 p.404}
 
-Verilerde ölüm yılı belirtilmemektedir. Ek bir kaynağa ihtiyaç vardır.
+Veriler ölüm yılını kaydetmemektedir. Ek bir kaynağa ihtiyaç vardır.

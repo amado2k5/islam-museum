@@ -2,13 +2,14 @@
 id: person/mujir-al-din-tashtakin
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/mujir-al-din-tashtakin.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/mujir-al-din-tashtakin.md}
 ---
-## Özet
-Irak hacının komutanı Mujireddin Taşkin. İbn el-Athir, 583 Hicri yılında Hac el-Şam valisi Şemeddin bin el-Mukaddam'ın Arafat'tan kendisinden önce yayılmasını yasakladığını belirtir. {cite:kamil-ibn-al-athir p. 162-163}
 
-## Arafat Olayı
-İbn el-Mukaddam onu uyarmak için durmadı. Yoldaşlarıyla birlikte iki mızrakla üzerine, ardından sıradan insanlardan ve açgözlü Iraklı hacılardan oluşan büyük bir grup geldi. Hac el-Şam'a saldırdılar, bir grubu öldürdüler, serveti yağmaladılar ve o günden itibaren Mina'da ölen İbn el-Muqaddam'ı ağır şekilde yaraladılar. {cite:kamil-ibn-al-athir p. 162-163}
+## Genel Bakış
+Irak hacıların komutanı Mujireddin Taştakin. İbn el-Athir, Suriye hacılarının komutanı Şemseddin bin el-Kadem'in, 583 Hicri yılında Arafat'tan ayrılmasını engellediğini söyler. {cite:kamil-ibn-al-athir p. 162-163}
 
-İbn el-Athir, Taştekin'in ihmal ettiklerini telafi etmek için İbn el-Mukaddam'ı çadırına götürdüğünü belirtir. {cite:kamil-ibn-al-athir p. 162-163}
+## Arafat'ın Olayları
+Mukaddam'ın oğlu eşini durdurmadı. Taştekin, yoldaşlarıyla birlikte yola çıktı, ardından büyük bir sivil kalabalık ve Iraklı hacıların destekçileri geldi. Suriyeli hacılara saldırdılar, birkaçını öldürdüler, mallarını yağmaladılar ve Mukaddam'ın oğlunu ağır şekilde yaraladılar, o da aynı gün limanda öldü. {cite:kamil-ibn-al-athir p. 162-163}
+
+İbn el-Athir, Taştekin'in İbn Mukaddam'ı çadırına götürerek ona bakmak ve haklarını ihmal ettiklerini telafi etmek için aldığını söyler. {cite:kamil-ibn-al-athir p. 162-163}

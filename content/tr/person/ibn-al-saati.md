@@ -2,11 +2,11 @@
 id: person/ibn-al-saati
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/person/ibn-al-saati.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/ibn-al-saati.md}
 ---
 ## Özet
-İbn el-Sa'ati, belagatli şair Baha' el-Din Ali ibn Muhammed ibn Rüştam; İbn Hallikan şöyle demiştir: İki ciltlik, tamamen üstün olduğu bir şiir külliyatı ve Nil parçaları adını verdiği, şu güzel bölümü içeren zarif bir başka eseri vardır: “Dalların ipliğindeki çiğ, nemli bir inci gibidir, esinti dokunur ve düşer * Ve kuş okur ve dere bir sayfadır ve rüzgar yazar ve aşk damlar.” {cite:shadharat-dhahab}
+Parlak şair Baha'eddin Ali ibn Muhammed ibn Rustam; İbn Hallikan, iki cildi kusursuz bir hassasiyetle dolduran bir diwanı olduğunu ve *Maqta'al-Nil* adlı hassas bir cildi olduğunu söyler — ondan kesin bir bölümde: 'Çi, dallarda ıslak inciler gibi dikilir ve esinti sallanır, düşer; kuş şöyle der: 'Dere bir sayfadır, rüzgar yazar ve tutku kesilir.' {cite:shadharat-dhahab}
 
-## Ölümü
-Kahire'deki oğlu ona babasının 604 yılında Ramazan ayının yirmi üçüncü Perşembe günü Kahire'de öldüğünü ve elli bir yaşında, altı ay ve on iki günlükken Al-Muqattam'ın eteğine gömüldüğünü bildirdi. {cite:shadharat-dhahab}
+## Ölüm
+Oğlu Kahire'de, babasının Perşembe günü, Ramazan 604'ün yirmi üçüncü günü, Muqtem'in eteğine gömülü olarak, elli bir yıl, altı ay ve on iki gün yaşında öldüğünü anlattı. {cite:shadharat-dhahab}

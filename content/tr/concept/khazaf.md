@@ -2,23 +2,23 @@
 id: concept/khazaf
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/khazaf.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/khazaf.md}
 ---
 ## Fiiller ve Özellikler
-Vakumlu kurutucu, özellikle tandoor porselen, en yumuşak seramik ıstakoz porselen ve çıtçıt yapısındaki karolar {cite:canon-ibn-sina-print-v1 p.711}
+Kurutma ve temizleme, özellikle fırın çömlekleri, en hassas olanı yengeç seramikleridir ve çatı kiremitleri kum torbası niteliğindedir {cite:canon-ibn-sina-print-v1 p.711}
 
 ## Süslemeler
-Melazma ve çilleri gideren kuru yengeç seramikleri {cite:canon-ibn-sina-print-v1 p.711}
+Deniz yengecindeki çömlekler kurutur ve çilleri ile lekeleri giderir {cite:canon-ibn-sina-print-v1 p.711}
 
 ## Tümörler ve sivilceler
-Domuzlarda kiroti olarak seramik malzemeden yapılır ve bu da ona fayda sağlar {cite:canon-ibn-sina-print-v1 p.711}
+Scrofola için çömlekçiden tahıllar yapar ve fayda sağlar. {cite:canon-ibn-sina-print-v1 p.711}
 
 ## Yaralar ve yaralar
-Porselenden yapılan merhem oldukça aşındırıcıdır, ülserlere karşı faydalıdır ve özellikle yengeç porseleni {cite:canon-ibn-sina-print-v1 p.711} kabuğu giderir
+Çömlekten yapılan merhem iyileştirmede güçlüdür, ülserlere fayda sağlar ve özellikle deniz yengeci çömlekleri olmak üzere çekirge giderir {cite:canon-ibn-sina-print-v1 p.711}
 
 ## Göz organları
-Kitap, ezilmiş Çin porseleninin kronik sedef hastalığını giderdiğini, kazılmış tuzlu yengeç porseleninin acı otlar için faydalı olduğunu ve ülser iyileşmesinden ara sıra oluşan beyazları uzaklaştırdığını belirtir; karıştırma yöntemleri bırakılmıştır {cite:canon-ibn-sina-print-v1 p.711}
+Kitapta, Al-Adair'in Çin çömleklerinin öğütülerek kronik gamzeleri kaldırdığı ve deniz yengeci çömlekçisinin çıkarılan tuzla müre fayda sağladığı ve iyileştirici ülserlerden kaynaklanan beyazlığı giderdiği belirtilir; karıştırma yöntemleri bırakılmıştır {cite:canon-ibn-sina-print-v1 p.711}
 
 ## Eklem makineleri
-Tandoor porselen kaplama gut {cite:canon-ibn-sina-print-v1 p.711}
+Gut hastalığına fırında çömlek uygulayın {cite:canon-ibn-sina-print-v1 p.711}
