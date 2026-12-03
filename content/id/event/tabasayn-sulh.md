@@ -2,16 +2,16 @@
 id: event/tabasayn-sulh
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/event/tabasayn-sulh.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/event/tabasayn-sulh.md}
 ---
-## Ringkasan
-Abu Musa al-Ash'ari mengarahkan Abdullah ibn Badil ibn Warqa' al-Khuza'i sebagai seorang prajurit, sehingga ia datang ke Kerman dan maju hingga mencapai [[place/al-tabasayn|dua]] benteng. Benteng-benteng itu adalah benteng, satu disebut Tabas dan satu lagi pendamping, berisi pohon palem yang merupakan gerbang menuju Khorasan. [[person/abdallah-ibn-budayl|Ibn Badil merebut]] rampasan tersebut. {cite:futuh-buldan-maarif-1407}
+## Ikhtisar
+Abu Musa al-Ash'ari mengirim [[person/abdallah-ibn-budayl|Abdullah bin Badail Al-Khazai]] sebagai penyerang. Dia datang ke Kerman dan melanjutkan sampai mencapai [[place/al-tabasayn|Tabasin]]. Kedua benteng ini, satu disebut Tabat dan satu lagi Qaran, memiliki pohon palem, dan mereka adalah gerbang menuju Khorasan. Ibn Badal mengambil rampasan di sana. {cite:futuh-buldan-maarif-1407}
 
-## Rekonsiliasi
-Sekelompok orang dari al-Tabsein datang kepada Umar ibn al-Khattab dan mendamaikannya dengan enam puluh ribu, atau dikatakan tujuh puluh lima ribu, lalu menulis surat kepada mereka. {cite:futuh-buldan-maarif-1407}
+## Perdamaian
+Beberapa orang Al-Tabasin datang kepada Umar ibn Al-Khattab dan berdamai dengannya dengan imbalan enam puluh ribu, atau dikatakan tujuh puluh lima ribu, lalu menulis surat kepada mereka. {cite:futuh-buldan-maarif-1407}
 
-## Novel lain
-Al-Baladhuri menyebutkan bahwa Ibn Badal mungkin bermigrasi dari Isfahan secara mandiri. {cite:futuh-buldan-maarif-1407}
+## Akun lain
+Al-Baldhuri mengatakan bahwa Ibn Badal mungkin memulai dari Isfahan atas inisiatifnya sendiri. {cite:futuh-buldan-maarif-1407}
 
-Diperlukan sumber tambahan untuk menentukan tanggal.
+Sumber kedua diperlukan untuk menentukan tanggal.
