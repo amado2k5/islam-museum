@@ -2,12 +2,12 @@
 id: person/hassan-ibn-milla
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/hassan-ibn-milla.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/hassan-ibn-milla.md}
 ---
 
-## Özet
-Dhubaib [[group/banu-dubayb|' den Jutham'dan]] Rifa'ah ibn Zayd [[person/rifaa-ibn-zayd-al-judhami|grubu geldi]] ; baskından [[person/dihya-al-kalbi|önce Dihyah al-Kalbi'ye]] eşlik etti ve ona Kitabın Anası'nı öğretti. {cite:ibn-hisham-saqqa 4/261} Zayd bin Harithah'ın ordusu halkla geldiğinde, o bir konuşmacıydı ve Dhubayb'a doğru atla gitti ve diğerlerine kardeşi Anif'in dilinden korkarak konuşmamalarını tavsiye ettiler. Zaýd'a dedi ki: Biz Müslüman bir halkız ve ona Kitap'ın Anası'nı okudu, bu yüzden onlarla konuşmayı kesti. {cite:ibn-hisham-saqqa 4/262} Rifa'ah'a giden oydu ve ona dedi ki: Sen keçi sağıyorsun ve Jadham'ın kadınları esaret. Rifa'ah Peygamber'e gitti. {cite:ibn-hisham-saqqa 4/263}
+## Genel Bakış
+Kim o? [[group/banu-dubayb|Ayı]] Klan, akrabalar [[person/rifaa-ibn-zayd-al-judhami|Rifaa bin Zaid]] Yahuda'dan. Eşlik eden [[person/dihya-al-kalbi|El-Kalbi Kurbanı]] Onlara yapılan baskından önce, Kitabın Annesi Dahya ona öğretti. {cite:ibn-hisham-saqqa 4/261} Zayd bin Harithah'ın ordusu halka indiğinde, Dhubayb'ın süvarilerinin sözcüsüydü. Kendi aralarında, kardeşi Anif'in dilinden korkarak başka kimsenin konuşmayacağına karar verdiler. Zeyd'e: "Biz bir Müslüman halkız," dedi ve Kitap'ın Annesi onu karşıladı, Zayd ise onlardan çekildi. {cite:ibn-hisham-saqqa 4/262} O da Rebecca'ya gidip ona, "Sen keçi sağıyorsun, Yahuda kadınları esaret gibi," dedi, böylece Rebeath peygambere doğru gitti. {cite:ibn-hisham-saqqa 4/263}
 
 ## Roman İşaretleri
-- "İbn Hisam şöyle dedi: Hayyan ibn Millah da söylenir." {cite:ibn-hisham-saqqa 4/261}
+- "İbn Hisam şöyle dedi: Hayyan ibn Mulla'nın da söylendiği söylenir." {cite:ibn-hisham-saqqa 4/261}

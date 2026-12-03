@@ -2,8 +2,8 @@
 id: person/bustam-ibn-qays
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/bustam-ibn-qays.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/bustam-ibn-qays.md}
 ---
 ## Genel Bakış
 Bastam bin Qays bin Mas'ud Al-Shaybani (Sahabelerin babasının evreni), Dhu al-Jidyan olarak bilinir, bir usta [[group/banu-shayban|Bani Shaiban]] İslam öncesi dönemde. {cite:kamil-ibn-al-athir p.461}

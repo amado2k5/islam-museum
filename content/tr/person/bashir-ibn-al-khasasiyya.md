@@ -2,10 +2,22 @@
 id: person/bashir-ibn-al-khasasiyya
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/bashir-ibn-al-khasasiyya.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/bashir-ibn-al-khasasiyya.md}
 ---
 
-## Beşir bin El-Hassasiya
+## بشير بن الخصاصية
 
-Beşîr bin Ma'bad, İbn Yezid bin Ma'ad ibn Dbab ibn Saba', yani İbn al-Khasasiyah'ın bir sahabeydi denir. Adı Zahma'ydı, bu yüzden Peygamber ona Beşîr adını verdi. Peygamber'den rivayet etti, Bashir bin Nahik, Jari ibn Kulayb ve diğerleri ondan rivayet etti. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5495}
+بشير بن معبد، وقيل ابن يزيد بن معد بن ضباب بن سبع، المعروف بابن الخصاصية، صحابي. وكان اسمه زحما فسماه النبي بشيرا. روى عن النبي، وروى عنه بشير بن نهيك وجرى بن كليب وغيرهما. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5495}
+
+## عند ابن الأثير: «أسد الغابة»
+
+يقول ابن الأثير إن بشيراً هو المعروف بابن الخصاصية، وإنهم اختلفوا في نسبه فقالوا: بشير بن يزيد بن معبد بن ضباب بن سبع، وقيل: بشير بن معبد بن شراحيل بن سبع بن ضباري بن سدوس بن شيبان بن ذهل بن ثعلبة بن عكابة بن صعب بن علي بن بكر بن وائل. {cite:usd-ghaba vol. 1 p. 229} وكان اسمه زحماً، فسماه رسول الله بشيراً. {cite:usd-ghaba vol. 1 p. 229} ويورد ابن الأثير بإسناده خبراً عن ديسم السدوسي عن بشير بن الخصاصية أنه أتى النبي فسماه بشيراً، وإنما قيل له ابن الخصاصية نسبة إلى أمه، في قولهم. {cite:usd-ghaba vol. 1 pp. 229-230}
+
+وينقل عن هشام الكلبي أن سدوس بن شيبان ولد ثعلبة وضباريا، وأمهما الخصاصية من الأزد، وأن الوافد إلى النبي بشير بن الخصاصية نسب إلى جدته هذه. {cite:usd-ghaba vol. 1 p. 230} وهو ممن سكن البصرة، وروى عنه بشير بن نهيك وجري بن كليب وليلى امرأة بشير وغيرهم. {cite:usd-ghaba vol. 1 p. 230} وروى عن النبي أحاديث صالحة، وهو من المهاجرين من ربيعة. {cite:usd-ghaba vol. 1 p. 230}
+
+وروى عنه أبو المثنى العبدي أنه قال: أتيت رسول الله أبايعه، فسألني أتشهد أن لا إله إلا الله وأن محمداً عبده ورسوله، وتصوم رمضان، وتحج البيت، وتؤدي الزكاة، وتجاهد في سبيل الله؟ فقلت إن الزكاة لا أملك لها إلا عشر ذود هن رسل أهلي وحمولتهن، وإن الجهاد يزعمون أن من ولى فيه فقد باء بغضب من الله، وإني أخاف إن حضرني قتال أن تجبن نفسي وأكره الموت. {cite:usd-ghaba vol. 1 p. 230} فقبض رسول الله يده ثم حركها وقال: لا صدقة ولا جهاد فبم تدخل الجنة؟ فبايعه عليهن كلهن. {cite:usd-ghaba vol. 1 p. 230}
+
+ويذكر ابن الأثير أن أبا المثنى العبدي هو موثر بن عفارة، وأن الخصاصية منسوبة إلى خصاصة، واسمه إلاءة مثل خلافة، ابن عمرو بن كعب بن الغطريف الأصغر، من الأزد. {cite:usd-ghaba vol. 1 p. 230} ويقول إن الثلاثة، أي المؤلفين الثلاثة الذين يعتمد عليهم، أخرجوا ترجمته. {cite:usd-ghaba vol. 1 p. 230}
+
+ويختلف ما سبق في الموجز من ضبط النسب عن ترتيب ابن الأثير: فهو يذكر «بشير بن يزيد بن معبد بن ضباب بن سبع»، ويذكر القول الثاني «بشير بن معبد بن شراحيل بن سبع».

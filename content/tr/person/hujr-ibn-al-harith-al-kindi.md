@@ -2,16 +2,17 @@
 id: person/hujr-ibn-al-harith-al-kindi
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/person/hujr-ibn-al-harith-al-kindi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/hujr-ibn-al-harith-al-kindi.md}
 ---
-## Özet
-[[person/al-harith-ibn-amr-al-kindi|al-Harith'in]] en büyük oğlu ve şair Imru' al-Qays'ın babası. Kinda'dan [[group/kinda|]]. {cite:kamil-ibn-al-athir p.382-383}
 
-## kraliçe
-İbn el-Athir, babasının kendisini Beni Asad ibn Huzeyme, Gatafan ve Kinanah kabilelerinin başına yönetici olarak atadığını ve onlardan kendisine ödül ve haraç verdiğini belirtir. {cite:kamil-ibn-al-athir p.382-383}
+## Genel Bakış
+Hujr ibn al-Harith ibn Amr al-Kindi, Ebu Amr el-Kais, en büyük oğlu [[person/al-harith-ibn-amr-al-kindi|Al-Harith bin Amr Al-Kindi]] Ve şair Amru el-Kais'in babası. O, onlardan biriydi [[group/kinda|Bir nevi]]. {cite:kamil-ibn-al-athir p.382-383}
 
-## Onun Cinayeti
-Vergi tahsildarlarını gönderdiğinde, Beni Esad onun elçilerini kovdu. Bunun üzerine onlara karşı yürüdü, liderlerini yakaladı, mallarını yağmaladı ve Ubeyd ibn el-Abras da dahil olmak üzere bir grup soyluyu hapse attı. Sonra onların kahini Evf ibn Rabi'ah kehanette bulundu, bunun üzerine çadırında ona saldırdılar ve Hucer babasını öldürdüğü için Alba' ibn el-Harith el-Kahili onu öldürdü. Kays ve Kinanah onun ganimetlerini yağmaladılar. {cite:kamil-ibn-al-athir p.382-383}
+## Bilgelik
+İbn el-Athir, babasının onu Banu Asad bin Houzayma, Ghatfan ve Kinana'nın valisi olarak atadığını ve onlardan ödül ve haraç verdiğini anlatır. {cite:kamil-ibn-al-athir p.382-383}
 
-Kayıtlarımızdaki kardeşleri şunlardır: [[person/shurahbil-ibn-al-harith|Şerabil bin El-Harith]] ve [[person/salama-ibn-al-harith-al-taghlibi|Salama bin El-Harith]]. {cite:kamil-ibn-al-athir}
+## Cinayet
+Vergi tahsildarı gönderildiğinde, Banu Asad elçilerini kovdu. Onlara karşı yürüdü, liderlerini esir aldı, mallarına el koydu ve Ubeyd ibn al-Abras da dahil olmak üzere soylularından bir grubu hapse attı. Sonra kahin Awf ibn Rabi'ah'ın kehanet ettiği için çadırında ona saldırdı, Alba ibn al-Harit al-Kahili'yi öldürdü ve babasının taşını öldürdü. Qays ve Kinana onun ganimetlerini yağmaladı. {cite:kamil-ibn-al-athir p.382-383}
+
+Kardeşleri, verilerimize göre, [[person/shurahbil-ibn-al-harith|Şerhabil bin el-Harit]] و [[person/salama-ibn-al-harith-al-taghlibi|Salama ibn al-Haris el-Taghlibi]]. {cite:kamil-ibn-al-athir}

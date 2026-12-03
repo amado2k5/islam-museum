@@ -2,18 +2,17 @@
 id: person/chaghatay-ibn-genghis
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/chaghatay-ibn-genghis.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/chaghatay-ibn-genghis.md}
 ---
-
-## Özet
-İbn Haldun'un 'Kaday' olarak adlandırdığı Ciftay ibn Cengiz [[person/genghis-khan|Han, Cengiz Han]]'ın oğlu ve Coçi'nin [[person/jochi-ibn-genghis|kardeşidir]]. {cite:tarikh-ibn-khaldun-ibar p.1536}
+## Genel Bakış
+İbn Haldun'un "Kadai" olarak adlandırdığı Şahtay ibn Cengiz Han, [[person/genghis-khan|Cengiz Han]] ve kardeşi [[person/jochi-ibn-genghis|Gucci]]. {cite:tarikh-ibn-khaldun-ibar p.1536}
 
 ## Krallıklardaki payı
-Babası onu Aykur, Semerkant, Buhara ve Transoksiya toprakları arasında atadı. {cite:tarikh-ibn-khaldun-ibar p.1536}
+Babası ona Uygur toprakları, Semerkant, Buhara'dan güney Nuqra arasındaki topraklara emanet etti. {cite:tarikh-ibn-khaldun-ibar p.1536}
 
 ## Ölümünden sonra
-İbn Haldun, onun emirlerini yerine getirmeden öldüğünü bildirir, bu yüzden Mankuqan, oğullarını nehrin ötesindeki oğullarını Cengiz Han'ın vasiyetini babalarına imzalamaları için atadı. Kral onun ardından Semerkand'a ve onun işlerine yerleşti. {cite:tarikh-ibn-khaldun-ibar p.1536}
+İbn Haldun, onun ilişkisini bitirmeden öldüğünü anlatır; bu yüzden Mengu Timur, oğullarını nehrin ötesindeki atalar ve Cengiz Han'ın babalarından mirasını idam eder. Krallık, Semerkant ve çevresindeki soyundan gelenlerde kaldı. {cite:tarikh-ibn-khaldun-ibar p.1536}
 
-## Not
-Veriler doğum ve ölüm yıllarını içermemektedir; ek bir kaynağa ihtiyaç vardır.
+## Notlar
+- Veriler doğum ve ölüm yıllarını kaydetmiyor, bu da ek bir kaynak gerektiriyor.

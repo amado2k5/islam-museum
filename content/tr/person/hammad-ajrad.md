@@ -2,15 +2,16 @@
 id: person/hammad-ajrad
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/hammad-ajrad.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/hammad-ajrad.md}
 ---
-## Özet
-Hammad Ajrad, İran özgürlükçüleri arasında doğmuş bir şairdi ve Musul'da Yahya ibn Muhammed ibn Sul için yazarlık yaptı {cite:duha-islam p.138-139}.
 
-## Sapkınlık suçlaması
-Sapkınlıkla kötü şöhret kazandı. Ahmad Amin, 'Duha al-Islam'da Ebu Nuwas'tan alıntı yapar; Hammad'ın şiirleri nedeniyle kendisini sapkınlıkla suçladığını düşündüğünü ve hafirlerin hapishanesine hapsedilip onu onların imamları arasında bulduğunu belirtir {cite:duha-islam p.138-139}.
+## Genel Bakış
+Wilayah (Arapça konuşan, Arap doğumlu olmayan) kuşağından bir şair olan Hammad al-Ajrad, Perslerin ajanlarından biriydi. Musul'da Yahya ibn Muhammed bin Sul'un sekreteriydi. {cite:duha-islam p.138-139}.
 
-Al-Mas'udi'den rivayete göre, Mani ve Daisan kitaplarını Farsça ve Pehlevi'den Arapçaya çevirenler arasında yer almıştır. Al-Mansur'un Muhammed bin Ebi el-Abbas ile birlikte Basra'da sapkınlar ve el-Majan {cite:duha-islam p.149} tarafından toplananlar arasındaydı.
+## Sapkınlık suçlamaları
+Sapkınlıkla tanınıyordu. Ahmed Amin, "Duha al-Islam" adlı eserinde, Hammad'ın ayetlerinin yozlaşması nedeniyle sapkınlıkla suçlandığına inanan Abu Nuwas'ın sözlerini aktardı; ta ki sapkınlar hapishanesine hapsedilip liderleri arasında bulunana kadar. {cite:duha-islam p.138-139}.
 
-Bu haber ikincil bir kaynaktan geliyor ve ek bir kaynağa ihtiyaç duyuyor.
+Al-Mas'udi'den ayrıca Hammad'ın Mani ve Disan kitaplarını Farsça ve Pehlevi'den Arapçaya çevirenler arasında olduğu bildirildi. Al-Mansur'un Muhammed bin Ebi el-Abbas ile bir araya getirdiği kişiler arasında Basra'daki sapkınlar ve yozlaşmış kişiler de vardı. {cite:duha-islam p.149}.
+
+Bu raporlar ikincil bir kaynaktan gelir ve ek bir kaynak gerektirir.

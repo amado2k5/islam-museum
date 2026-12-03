@@ -2,21 +2,21 @@
 id: person/fatima-bint-abi-hubaysh
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
 status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/person/fatima-bint-abi-hubaysh.md}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/fatima-bint-abi-hubaysh.md}
 ---
 ## Özet
-Fatıma bint Ebu Hubeyş, Peygamberimizin kadın sahabelerinden biriydi. Onunla ilgili en meşhur rivayet, [[concept/istihada|uzun süren adet kanamasından muzdarip olması]] ve Peygamberimize kanıyla ilgili hükmü sormasıdır. Bu rivayet, [[work/sunan-abi-dawud|Sünen Ebu Davud'da bu konu hakkındaki temel hadislerden biri olmuştur]]. {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 139} {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 141}
+Fatimah bint Abi Hubaysh, Peygamber'in bir sahabiydi ve en çok şöyle anılır: [[concept/istihada|Mishadha]] Peygamber'e kanı üzerindeki hükmü sordu ve hadisi bu bölümün temellerinden biri oldu. [[work/sunan-abi-dawud|Sunan Abi Davud]]. {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 139} {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 141}
 
 ## Onun konuşması
-- Hişam ibn Urva'nın babasından, o da Aişe'den rivayet ettiğine göre [[person/aisha|]]: Fatıma geldi ve dedi ki: "Ben uzun süren kanamalar yaşayan ve temizlenmeyen bir kadınım, namaz kılmayı bırakmalı mıyım?" Hişam ibn Urva şöyle buyurdu: "Bu sadece bir damar akıntısıdır, adet kanaması değildir. Adet kanaması başlayınca namazı bırak, bitince de..." {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 141}
-- Mündhir ibn Muğire'nin [[person/urwa-ibn-al-zubayr|Urve ibn Zübeyr'den rivayetine göre]], kadın Peygamberimize kanamadan şikayet ettiğini söylemiş ve Peygamberimiz şöyle buyurmuştur: "Bu sadece bir damardır, adet döneminiz geldiğinde namaz kılmayın, adet döneminiz bittiğinde ise temizlenin ve adet döneminiz ile bir sonraki adet dönemi arasında namaz kılın." {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 139}
-- Suhayl ibn Abi Salih'in, el-Zuhri'den, o da Urve'den rivayet ettiğine göre, Asma'ya -ya da Asma'nın rivayetine göre- Peygamber'den rica etmesini emrettiği, bunun üzerine Peygamber'in ona, eskiden oturduğu günlerde oturmasını ve sonra gusül abdesti almasını emrettiği söylenmiştir. {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 140}
-- [[person/umm-salama|Ümmü Seleme'nin]] kanayan kadın hakkındaki hadisinde, Eyyub'dan rivayetle onun adını zikrettiğini belirtir. {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 139}
+- Hisham ibn Urwah'ın babasından anlattığı anlatımda [[person/aisha|Aisha]]: Fatimah geldi ve dedi ki: Ben regl olan ve saf olmayan bir kadınım. Naazı atlamalı mıyım? Dedi ki: "O sadece terdir, adet değil. Yani adet geldiğinde namaz çağrılır ve ben yüzümü döndüğümde." {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 141}
+- Ve El-Mundhir bin El-Muhira'nın anlatımında [[person/urwa-ibn-al-zubayr|Urva bin el-Zubeyr]] Kadın, Peygamber'e kan hakkında şikayet ettiğini söyledi, o da şöyle dedi: "Bu sadece terdir. Bak, okunanlar geldiğinde dua etme. Eğer okuman geçerse, kendini arındır, sonra okumalar arasında dua et." {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 139}
+- Urve'den al-Zuhri'den Suhail ibn Abi Salih rivayetinde, Asma' Asma'ya — ya da Asma' onun tarafından emredilmiş olduğunu rivayet etmiş — Peygamber'e sormasını emretmiş, bu yüzden Asma'nın oturduğu günlerde oturmasını ve ardından ghusl yapmasını emretmiştir. {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 140}
+- Ebu Davud, Hammad ibn Zayd'in bir hadiste onu Ayyub'dan adlandırdığını belirtir [[person/umm-salama|um Salama]] Kan döken kadın hakkında. {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 139}
 
-## Hukuk bilimi üzerine yaptığı konuşma
-[[person/abu-sulayman-al-khattabi|El-Hattabî, bu sözün, adet kanamasının başlangıcını ve sonunu gösteren, bazen koyu ve kalın kanlı, bazen de ince ve parlak kanlı bir kadının kanını ayırt edebilen bir kadın için geçerli olan hükme işaret ettiğine]] inanmaktadır. Peygamberin, adet kanamasının başlangıcını ve sonunu belirli bir işaretle tanımamış olsaydı, ona bunu söylemeyeceğini savunmaktadır. {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 143} Tefsirci, El-Suyuti'den alıntı yaparak, onu Peygamber zamanında düzensiz kanaması olan dokuz kadından ilki olarak anmaktadır. {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 139}
+## Fıkıh'taki hadisi
+görüyor [[person/abu-sulayman-al-khattabi|El-Hattabi]] Hadisleri, kanı farklı olan bir kadının hükümüdür ve kalın, siyah bir adet görür; bu dönem regl dönemini gösterir, ardından nazik ve parlak bir adet görür, bu da onun geri çekilme noktasıdır. Peygamber bunu ona ancak onun dönüp döndüğünü bir işaretle bildiğinde söylemiştir. {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 143} Yorumcu, El-Suyuti'yi alıntılayarak bunu Peygamber zamanında dokuz adet döngüsünden ilki olarak anıyor. {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 139}
 
 ## Burada bahsedilmeyenler
-Onun soy ağacının tamamı, İslam'ı kabul edişi, evliliği ve ölümü bu bölümde belirtilmemiştir; bunlar Sahabelerin kitaplarından tamamlanmıştır.
+Bu bölümde onun tam soyu, İslam, evliliği ve ölümü belirtilmemiştir; kendisi Sahabelerin kitaplarından tamamlanmıştır.

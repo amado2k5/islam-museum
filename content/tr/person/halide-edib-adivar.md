@@ -2,8 +2,8 @@
 id: person/halide-edib-adivar
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/halide-edib-adivar.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/halide-edib-adivar.md}
 ---
 ## Özet
 Khalida Adib Adevar (11 Haziran 1884 – 9 Ocak 1964), modern Türk edebiyatı ve Türk ulusal hareketinin en önde gelen figürlerinden biri olan Türk romancı, yazar, öğretmen, milliyetçi ve feminist düşünürdü. {cite:wikipedia-halide-edib-adivar-en} {cite:wikipedia-halide-edib-adivar-ar}
@@ -59,7 +59,7 @@ Araştırmacı Keith David Watneborough, motivasyonlar ne olursa olsun, Antora y
 
 Makalede, Antwera'daki St. Joseph Koleji'nin başrahibi Emil Joban'ın 1947'de Ermeni yetimlerin "İslam'a geçtiklerini, sünnet edildiklerini ve vaftiz isimlerinin baş harflerini koruyan yeni Arap veya Türk isimleri verildiğini" söylediği ve Amerikan Kızılhaçı'nın (1918) Ermeni veya Kürt çocukların kökenlerine dair herhangi bir izin kasıtlı olarak silindiğini belirten bir raporu aktardığı aktarıldı. {cite:wikipedia-halide-edib-adivar-en}
 
-Buna karşılık, 21 Ekim 1918'de Khalida Adib, 'Waqt' gazetesinde katliamları kınayan bir makale yazdı: 'Masum Ermeni nüfusunu katlettik... Ve Orta Çağ'a ait yöntemlerle Ermenileri yok etmeye çalıştık.' Makale, Alman tarihçi Helmar Kaiser'in Türk milliyetçiliğinin sahibini katil yapmadığını ve Khalida Adib'in Ermenilerin asimilasyonunu desteklediğini ancak herhangi bir öldürmeye şiddetle karşı olduğunu söylediğini aktarıyor. {cite:wikipedia-halide-edib-adivar-en}
+Buna karşılık, 21 Ekim 1918'de Khalida Adib, 'Waqt' gazetesinde katliamları kınayan bir makale yazdı: 'Masum Ermeni nüfusunu katlettik,' 've Orta Çağ'a kadar uzanan yöntemlerle Ermenileri yok etmeye çalıştık.' Makale, Alman tarihçi Helmar Kaiser'in Türk milliyetçiliğinin sahibini katil yapmadığını ve Khalida Adib'in Ermenilerin asimilasyonunu desteklediğini ancak herhangi bir öldürmeye şiddetle karşı olduğunu söylediğini aktarıyor. {cite:wikipedia-halide-edib-adivar-en}
 
 Makalede alıntılanan diğer araştırmacılar, Selim Drengel ve Shushan Khachatrian, aramaya dair kendi anlatımının tartışmalı olduğunu ve Dringel'in onu Antora'daki Türkleşme ve İslamlaşma projesinde şahsen yer aldığını düşündüğünü düşünüyor; tarihçisi Hulia Adak ise pozisyonunun zamanla evrildiğini, 1920'lerde "savunmacı cumhuriyetçi anlatı"yı benimsediğini ve Ermenilere olanları "karşılıklı cinayetler" olarak haklı çıkardığını düşünüyor. {cite:wikipedia-halide-edib-adivar-en}
 

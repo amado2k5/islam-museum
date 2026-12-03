@@ -2,21 +2,21 @@
 id: person/hubar-ibn-al-aswad
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/hubar-ibn-al-aswad.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/hubar-ibn-al-aswad.md}
 ---
 
 ## Özet
-[[person/hubar-ibn-al-aswad|Hibar ibn al-Aswad]] ibn al-Muttalib ibn Asad ibn Abd al-Uzza ibn Qusay al-Qurashi al-Asadi. Annesi Fakhta bint Amir ibn Qarzah al-Qushayriyyah, annesinin kardeşleri ise Ebu Vahb el-Makhzumiyan'ın {cite:ibn-hajar-isaba p.1536} oğulları Hazn ve Hubayrah'tı.
+[[person/hubar-ibn-al-aswad|Habar ibn el-Asvad]] İbn el-Muttalib ibn Asad ibn Abd al-Uzza ibn Qusay al-Qurashi al-Asadi, annesi Fakhta bint Amir ibn Qarzah al-Qushayriyyah, annesinin kardeşleri ise Hazn ve Hubayrah'tı; onlar Abu Wahb al-Makhzumiyan'ın oğullarıydı {cite:ibn-hajar-isaba p.1536}.
 
 ## Zeynep Olayı
-İbn Hajar, kendisini yakma emrinin sebebinin İbn İshaq'ın biyografide belirttiği şey olduğunu belirtir: Hubara'nın, [[person/zaynab-bint-muhammad|Peygamber'in kızı Zeyneb'i bıçakladığını, kocası Ebu asas bin Rabi'yi Medine'ye gönderdiğinde ve onun kürtaj yapıldığını belirtir. "Hikaye biyografide iyi bilinir" {cite:ibn-hajar-isaba p.1536}]].
+İbn Hajar, onu yakılma emrinin sebebinin, İbn İshaq'ın biyografisinde Hibara Nakhs olarak bahsettiği şey olduğunu belirtir [[person/zaynab-bint-muhammad|Zeynep]] Peygamber'in kızı, kocası Ebu al-As ibn al-Rabi'yi Medine'ye gönderdiğinde kürtaj edildi ve 'bu hikaye biyografide iyi bilinir.' {cite:ibn-hajar-isaba p.1536}.
 
 ## Siparişi yakma ve kopyalama
-İbn İshak, Ebu Hureyre'den Peygamber'in onlara bir görev gönderdiğini anlattı ve şöyle dedi: "Eğer Habbar ibn al-Aswad ve Nafi'bin Kays'ta başarılı olursanız, onları ateşle yakın." Ertesi gün onlara şöyle dedi: "Size bu iki adamı yakmanızı emretmiştim... Sonra gördüm ki, Allah'tan başka kimse ateşle cezalandırılmamalıdır" {cite:ibn-hajar-isaba p.1536}. İbn Hajar bu rivayeti, zincirinde bilinmeyen Ebu İshaq al-Dawsi'nin ve el-Buhari, Ebu Davud, el-Tirmidi ve el-Nasa'i'ye göre Leyt'in yolunda Habar veya onun sahabesinden {cite:ibn-hajar-isaba p.1536} bahsetmediğini söyleyerek takip eder.
+İbn İshaq, Ebu Hureyre'den Peygamber'in aralarına bir görev gönderdiğini rivayet etti ve sonra şöyle dedi: "Eğer Habbar ibn al-Aswad ve Nafi' ibn Kays'ı yenerseniz, onları ateşle yakın." Ertesi gün onlara şöyle dedi: "Bu iki adamı yakmanızı emretmiştim." "Sonra gördüm ki, Allah'tan başka kimse ateşle cezalandırılmamalıdır." {cite:ibn-hajar-isaba p.1536}. İbn Hajar bu rivayeti, zincirinin bilinmeyen Ebu İshaq al-Dawsi'yi içerdiğini ve el-Buhari, Ebu Davud, el-Tirmidi ve el-Nasa'i'ye göre el-Leyt zincirinin Habber veya onun yoldaşından bahsetmediğini belirterek izler {cite:ibn-hajar-isaba p.1536}.
 
 ## İslamı
-İbn Hajar, Medine'ye göç ettiğini söyleyenlere, ancak Mekke'nin fethinden [[place/al-jirana|sonra Al-Ca'ranah'ta İslam'a geçtiğini]] belirtir. Al-Zubeyr ibn Bakkar, Medine'ye döndüğünde hakaret etmeye başladıklarını ve bunu Peygamber'e "Sana hakaret edenlere lanet olsun" diyerek söylediğini ve bunun da onu durdurduğunu {cite:ibn-hajar-isaba p.1536} anlatır. El-Vaqidi, İslam'a geçişini babasından büyükbabasından {cite:ibn-hajar-isaba p.1536} babasından aldığı anlatımını anlatmıştır ().
+İbn Hacer, Medine'ye göç ettiğini söyleyenlere sadece İslam'a geçtiğini söyleyerek yanıt verir [[place/al-jirana|Al-Ja'rana]] Mekke'nin fethinden sonra ve El-Zübeyr bin Bakkar, İslam'a geçip Medine'ye geldiğinde ona hakaret etmeye başladıklarını söyledi. Bunu Peygamber'e söyledi ve o da: "Sana hakaret edenlere lanet olsun," dedi, böylece onu durdurdular. {cite:ibn-hajar-isaba p.1536}. El-Vaqidi, İslam'ını babasından ve büyükbabasından Cubeyr bin Mut'im aracılığıyla anlattı; Peygamber'in Ce'ranah'tan ayrılışında, {cite:ibn-hajar-isaba p.1536}.
 
 ## Diğer Haberler
-Hac sonunda Ömer'den, Efa ile Merve arasında {cite:ibn-hajar-isaba p.1537} evin etrafında dolaşması emredildiğine dair rivayet edilmiştir. İbn Hajar, İslam öncesi dönemde Tuveyt'e ve oğlu Ali ibn Habar'a {cite:ibn-hajar-isaba p.1537} hitap ettiği şiirlerinden bahsetmiştir.
+Hac sonunda Ömer'den rivayet edilmişti ki, ona evi dolaşması ve Safa ile Merve arasında dolaşması emredilmiştir {cite:ibn-hajar-isaba p.1537}. İbn Hajar, İslam öncesi dönemde Tuveyt'e hitap ettiği şiirlerinden ve oğlu Ali ibn Habar'dan bahsetmiştir {cite:ibn-hajar-isaba p.1537}.

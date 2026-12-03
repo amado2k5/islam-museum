@@ -2,12 +2,12 @@
 id: person/fatima-bint-muhammad-ibn-al-munkadir
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/fatima-bint-muhammad-ibn-al-munkadir.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/fatima-bint-muhammad-ibn-al-munkadir.md}
 ---
 ## Özet
-Fatimah bint Muhammed bin el-Munkadir, [[place/medina|Medine'den bir ibadet]] edendir ve takipçi [[person/muhammad-ibn-al-munkadir|Muhammed ibn el-Munkadir]]'in kızıdır. İbn al-Jawzi [[person/ibn-al-jawzi|, onu]] Medine'nin [[work/sifat-al-safwa|tanınmış]] ibadet edenleri arasında ikinci olarak anar. {cite:sifat-al-safwa-tartusi-2012 p.370-371}
+Fatima bint Muhammed ibn el-Munkadir, dindar bir kadındı [[place/medina|Şehir]], Halife'nin kızı [[person/muhammad-ibn-al-munkadir|Muhammed bin el-Munkadir]] Kim o? [[person/ibn-al-jawzi|İbn el-Cavazi]] şehirdeki tanınmış dini kadınlar arasında ikinci sırada yer alır. [[work/sifat-al-safwa|Elitin özellikleri]]. {cite:sifat-al-safwa-tartusi-2012 p.370-371}
 
-## Elitlerin Niteliklerinde
-İbrahim bin Müslim el-Kuraşi'den rivayet edilir ki, gündüzünü oruç tutardı ve gece çöktüğünde üzgün bir sesle seslendi: Gece sakinleşti, karanlık karıştı, her sevgili sevgilisine sığındı ve o yalnız başına, ateşten kurtarması için Allah'a dua etti. {cite:sifat-al-safwa-tartusi-2012 p.370-371}
-Araştırmacı, El-Bayhaqi'nin bunu 'Şuab el-İman'da belirttiğini belirtiyor. {cite:sifat-al-safwa-tartusi-2012 p.370-371}
+## Safevilerin tanımında
+İbrahim bin Muslim El-Kuraşi'den anılır ki, günlerini oruç tutarak geçirir, gece çöktüğünde ise hüzünlü bir sesle seslenmiştir: Gece sakinleşti, karanlık karıştı ve her sevgili sevgilisine gitti—yalnızlığında Allah'tan onu ateşten kurtarmasını diledi. {cite:sifat-al-safwa-tartusi-2012 p.370-371}
+Editör, Al-Bayhaqi'nin *Sha'ab al-Iman*'da bunu belirttiğini belirtiyor. {cite:sifat-al-safwa-tartusi-2012 p.370-371}
