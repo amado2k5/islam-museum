@@ -2,10 +2,16 @@
 id: person/mohamed-djait
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/mohamed-djait.md}
+translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+provenance: { generated_by: "Claude Code subagent (prose-gaps drafter)", model: claude-sonnet-5-5, run: prose-gaps-vast-49, source: "al-Zirikli, al-A'lam, vol. 6 p. 110" }
 ---
-## Ringkasan
-Muhammad ibn Hamouda ibn Ahmad ibn Uthman Ju'ait, Abu Abdullah: Mufti Tunisia, salah satu ahli hukum Maliki, memegang jabatan fatwa pada tahun 1331 H dan tetap menjabat hingga wafat pada 1337 H (1918 M). {cite:al-aalam v.6 p.110}
+## Overview
+Muhammad ibn Hamuda ibn Ahmad ibn Uthman Ju'ayt (written Djait in French), Abu Abd Allah, was the mufti of Tunis and a Maliki jurist. He lived from 1268 to 1337 AH (1852 to 1918 CE). {cite:al-aalam vol. 6 p. 110}
 
-Di antara bukunya adalah 'Marginalia on Al-Tanqih' dalam bidang yurisprudensi dalam dua jilid, dan ia menulis 'Biografi Cendekiawan Tunisia.' Ia menulis puisi dalam koleksinya, sebagian besar adalah pujian nubuat. {cite:al-aalam v.6 p.110}
+## Office of mufti
+He took the post of mufti in 1331 AH and held it until his death. {cite:al-aalam vol. 6 p. 110}
+
+## Writings
+- A printed gloss on *al-Tanqih*, on jurisprudence, in two volumes. {cite:al-aalam vol. 6 p. 110}
+- A work on the biographies of the scholars of Tunis. {cite:al-aalam vol. 6 p. 110}
+- A diwan of verse, mostly in praise of the Prophet. {cite:al-aalam vol. 6 p. 110}

@@ -8,31 +8,19 @@ names:
 gender: male
 roles: [jurist, theologian]
 traditions: [sunni]
-died: { edtf: "1331", calendar: julian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
 summary:
-  ar: "فقيه حنفي من بخارى، من علماء الحنفية في عصره، وتوفي سنة 1331م."
-  en: "Hanafi jurist from Bukhara; died 1331 CE (the printed Hijri year does not match and is not recorded)."
-  fr: "Juriste hanafite de Boukhara ; mort en 1331 ap. J.-C. (l’année hégirienne imprimée ne concorde pas et n’est pas consignée)."
-  es: "Jurista hanafi de Bujará; falleció en 1331 d. C. (el año Hijri impreso no coincide y no está registrado)."
-  ur: "بخارا سے حنفی فقیہ؛ وفات 1331 عیسوی ⁦(مطبوعہ ہجری سال میل نہیں کھاتا اور درج نہیں ہے)⁩۔"
-  tr: "Buhara'lı bir Hanefi hukukçu, zamanının önde gelen Hanefi alimlerinden biri olup, 1331 yılında vefat etmiştir."
-  id: "Seorang ahli hukum Hanafi dari Bukhara, salah satu ulama Hanafi pada zamannya, yang meninggal pada tahun 1331 M."
+  ar: "عبد العزيز بن أحمد بن محمد، علاء الدين البخاري، فقيه حنفي من علماء الأصول ومن أهل بخارى، صاحب «كشف الأسرار» شرح أصول البزدوي؛ توفي سنة 730هـ ⁦(1330م)⁩ عند الزركلي و1331م عند موسوعة أعلام العلماء والأدباء."
+  en: "Abd al-Aziz ibn Ahmad ibn Muhammad, Ala al-Din al-Bukhari, a Hanafi jurist and scholar of legal theory from Bukhara, author of Kashf al-Asrar, a commentary on al-Bazdawi's Usul; died 730 AH (1330 CE) according to al-Zirikli, 1331 CE according to Mawsuat A'lam al-Ulama wa-al-Udaba."
 wings: [people]
 themes: [scripture-and-its-sciences]
 periods: [period/mongol-post-mongol]
 regions: [persia-central-asia]
 story_roles:
   - { role: jurist, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
-sources: [source/mawsuat-a3lam-ulama-adaba]
+sources: [source/mawsuat-a3lam-ulama-adaba, source/al-aalam]
 status:
   review: published
   completeness: 3
-provenance:
-  layer: "own-research"
-  source: "موسوعة أعلام العلماء والأدباء ⁦(أليكسو/دار الجيل 2004)⁩ ج3 ص214"
-  generated_by: "Devin (SWE-2 Medium)"
-  model: "SWE-2 Medium"
-  run: prose-fill-persons-batch51
 occupations:
   - job: job/faqih
     kind: secondary
@@ -46,3 +34,10 @@ occupations:
     sources: [source/mawsuat-a3lam-ulama-adaba]
 relations:
   - { type: lived_in, target: place/bukhara, note: "Place association from the person's nisba/name ⁦(البخاري)⁩; denotes association, not proven residence.", sources: [source/mawsuat-a3lam-ulama-adaba], confidence: low }
+died: { edtf: "1330", hijri: "0730", calendar: gregorian, precision: year, status: tradition, note: "al-Zirikli prints 730 AH = 1330 CE; Mawsuat A'lam al-Ulama wa-al-Udaba gives 1331 CE, which 730 AH (ending autumn 1330) cannot match.", sources: [source/al-aalam] }
+provenance:
+  layer: own-research
+  source: "al-Zirikli, al-A'lam, vol. 4 p. 13 (entry read in the OpenITI/Shamela text); Mawsuat A'lam al-Ulama wa-al-Udaba"
+  generated_by: "Claude Code subagent (prose-gaps drafter)"
+  model: claude-sonnet-5-5
+  run: prose-gaps-vast-50

@@ -2,21 +2,18 @@ id: person/musa-ibn-yahya
 class: person
 label: { ar: "موسى بن يحيى البرمكي", en: "Musa ibn Yahya al-Barmaki", es: "Musa ibn Yahya al-Barmaki", fr: "Musa ibn Yahya al-Barmaki", ur: "موسیٰ بن یحییٰ البرمکی" }
 summary:
-  ar: "موسى بن يحيى بن خالد بن برمك؛ خلفه غسان بن عباد على ثغر السند فقتل بالة ملك الشرقي وقد بذل له خمس مائة ألف درهم على أن يستبقيه وأثر أثراً حسناً ومات سنة ٢١٥ وخلفه ابنه عمران."
-  en: "Musa ibn Yahya ibn Khalid ibn Barmak; Ghassan's successor on the thaghr — he slew Bala king of al-Sharqi past his five-hundred-thousand ransom, ruled well, and died in 215h."
-  es: "Musa ibn Yahya ibn Khalid ibn Barmak; sucesor de Ghassan en el thaghr: mató a Bala, rey de al-Sharqi, tras haber pagado un rescate de quinientos mil, gobernó bien y murió en el año 215 de la Hégira."
-  fr: "Musa ibn Yahya ibn Khalid ibn Barmak; successeur de Ghassan sur le thaghr — il tua Bala, roi d'al-Sharqi, au-delà de sa rançon de cinq cent mille, gouverna bien et mourut en 215 h."
-  ur: "موسیٰ بن یحییٰ بن خالد بن برمک۔ غسان کا جانشین طاغر پر - اس نے الشرقی کے بادشاہ بالا کو اس کے پانچ لاکھ فدیے سے پہلے قتل کر دیا، اچھی طرح حکومت کی اور 215ھ میں وفات پائی۔"
-  tr: "Musa ibn Yahya ibn Halid ibn Barmak; yerine Senad sınırında Ghassan ibn Abbad geçti ve burada Bala Malik al-Sharqi'yi öldürdü. Onu tutması için beş yüz bin dirhem teklif etti ve iyi bir miras bıraktı. 215 Hicri'de öldü ve yerine oğlu İmran geçti."
-  id: "Musa ibn Yahya ibn Khalid ibn Barmak; ia digantikan oleh Ghassan ibn Abbad di perbatasan Sanad, di mana ia membunuh Bala Malik al-Sharqi. Ia menawarkan lima ratus ribu dirham untuk menjaganya, dan ia meninggalkan warisan yang baik. Ia meninggal pada tahun 215 H, dan digantikan oleh putranya Imran."
+  ar: "موسى بن يحيى بن خالد بن برمك، أمير السند من رجال الدولة العباسية، ولاه المأمون ثغر السند وكان قبل ذلك مع غسان بن عباد، وقتل الراجه بالا، وحسنت سيرته، وخلفه ابنه عمران؛ توفي سنة 215هـ عند البلاذري و221هـ عند الزركلي."
+  en: "Musa ibn Yahya ibn Khalid ibn Barmak, emir of Sind among the men of the Abbasid state; al-Ma'mun gave him the frontier of Sind after he had served with Ghassan ibn Abbad; he killed Raja Bala, governed well and was succeeded by his son Imran; he died in 215 AH (al-Baladhuri) or 221 AH (al-Zirikli)."
 periods: [period/abbasid-early]
 wings: [people]
-sources: [source/futuh-buldan-maarif-1407]
+sources: [source/futuh-buldan-maarif-1407, source/al-aalam]
 status: { review: draft, completeness: 1 }
-provenance:
-  layer: own-research
-  generated_by: "Devin (SWE-2 High)"
-  extraction_flow: "Apple Vision OCR -> manual extraction"
-  source: "source/futuh-buldan-maarif-1407, the record's own cited sources, read by Apple Vision OCR and extracted by hand (extraction_flow); the page was not recorded. Field added 13 Nov 2026 (audit run): the record had no provenance.source and failed cite-check"
 relations:
   - { type: lived_in, target: place/sind, confidence: low, note: "The only place named in the record; specific residence or role there is assumed from context but not separately documented.", sources: [source/futuh-buldan-maarif-1407] }
+died: { edtf: "836", hijri: "0221", calendar: gregorian, precision: year, status: tradition, note: "al-Zirikli gives 221 AH (836 CE); al-Baladhuri, on the earlier card, gives 215 AH.", sources: [source/al-aalam, source/futuh-buldan-maarif-1407] }
+provenance:
+  layer: own-research
+  source: "al-Baladhuri, Futuh al-Buldan (Mu'assasat al-Ma'arif ed.); al-Zirikli, al-A'lam, vol. 7 p. 331"
+  generated_by: "Claude Code subagent (prose-gaps drafter)"
+  model: claude-sonnet-5-5
+  run: prose-gaps-vast-49

@@ -9,27 +9,25 @@ label:
 roles: [scholar]
 gender: male
 summary:
-  ar: "بطاقة أولية لرضي الدين الطبري؛ لم تُراجع ترجمته على الصفحة بعد."
-  en: "Draft card for Radi al-Din al-Tabari; the entry is not yet checked on the page."
-  es: "Ficha preliminar para Radi al-Din al-Tabari; la entrada aún no ha sido revisada en la página."
-  fr: "Fiche de brouillon pour Radi al-Din al-Tabari; l'entrée n'est pas encore cochée sur la page."
-  ur: "ردی الدین الطبری کے لیے کارڈ کا مسودہ؛ صفحہ پر اندراج ابھی تک چیک نہیں کیا گیا ہے۔"
-  tr: "Radi al-Din al-Tabari'nin ön kartı; biyografisi henüz sayfada incelenmemiştir."
-  id: "Kartu awal oleh Radi al-Din al-Tabari; biografinya belum ditinjau di halaman tersebut."
+  ar: "إبراهيم بن محمد بن إبراهيم، أبو أحمد، رضي الدين الطبري ⁦(636–722هـ / 1239–1322م)⁩: شيخ مكة في عصره وإمام المقام الشريف بها، من علماء الشافعية، له «المنتخب في علم الحديث» و«تساعيات» وفهرست لمروياته، وقال الذهبي إنه حدث أزيد من خمسين سنة."
+  en: "Ibrahim ibn Muhammad ibn Ibrahim, Abu Ahmad, Radi al-Din al-Tabari (636-722 AH / 1239-1322 CE): shaykh of Mecca in his time and imam of the noble Maqam there, a Shafi'i scholar, author of al-Muntakhab fi Ilm al-Hadith, tusa'iyyat and a catalogue of his transmissions; al-Dhahabi said he taught hadith for more than fifty years."
 wings: [people]
-regions: [persia-central-asia]
+regions: [arabia]
 periods: [period/crusades-ayyubid-mamluk]
 relations:
   - { type: born_in, target: place/mecca, sources: [source/wikidata], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q5806)" }
+  - { type: lived_in, target: place/mecca, sources: [source/al-aalam] }
 sources: [source/al-aalam]
 external_ids:
   wikidata: Q27988448
+status:
+  review: published
+  completeness: 3
+born: { edtf: "1239", hijri: "0636", calendar: gregorian, precision: year, status: tradition, sources: [source/al-aalam] }
+died: { edtf: "1322", hijri: "0722", calendar: gregorian, precision: year, status: tradition, sources: [source/al-aalam] }
 provenance:
   layer: own-research
-  source: "Wikidata candidate; entry not yet read on the page in a book source"
-  generated_by: "Devin (SWE-2 High)"
-  model: "SWE-2 High"
-  run: wikidata-import-wave2
-status:
-  review: draft
-  completeness: 1
+  source: "al-Zirikli, al-A'lam, vol. 1 p. 63 (entry read in the OpenITI/Shamela text)"
+  generated_by: "Claude Code subagent (prose-gaps drafter)"
+  model: claude-sonnet-5-5
+  run: prose-gaps-vast-50

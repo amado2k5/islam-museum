@@ -27,7 +27,7 @@ import vast_sync as v  # noqa: E402
 
 HARVEST = os.environ.get("HARVEST", "/Volumes/exmicroSD/islam-museum-harvest")
 STATE = os.path.join(HARVEST, "prose-gaps", "vast-monitor-state.json")
-MIN_START = 40      # orders waiting for a stopped server before it is started again
+MIN_START = {"vast": 1, "vast2": 40}   # orders waiting for a stopped server before it is started again (the A6000 gets few, long orders: harvest, transcription)
 IDLE_TICKS = 2      # consecutive empty checks (about 6 minutes) before a stop is advised
 REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
@@ -68,6 +68,7 @@ def main():
     a = ap.parse_args()
     running = {s for s in a.running.split(",") if s}
     state = json.load(open(STATE)) if os.path.exists(STATE) else {}
+    json.dump({"a6000": "up" if "vast" in running else "down", "time": time.strftime("%H:%M:%S")}, open(os.path.join(HARVEST, "prose-gaps", "vast-route.json"), "w"))
     v.sync()
     counts = {s: len(v.pending(s)) for s in v.SERVERS}
     prepared = []
@@ -83,7 +84,7 @@ def main():
             advice = "STOP" if st["idle"] >= IDLE_TICKS else ("PREPARE" if counts[s] == 0 else "none")
         else:
             st["idle"] = 0
-            advice = "START" if counts[s] >= MIN_START else "stay stopped"
+            advice = "START" if counts[s] >= MIN_START.get(s, 40) else "stay stopped"
         age, gpu = heartbeat(s)
         res[s] = {"waiting": counts[s], "idle_ticks": st["idle"], "heartbeat_age_min": age, "gpu": gpu, "console": "running" if s in running else "stopped", "advice": advice}
         state[s] = st

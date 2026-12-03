@@ -9,27 +9,26 @@ label:
 roles: [scholar]
 gender: male
 summary:
-  ar: "بطاقة أولية لأبي عبد الله محمد الشاطبي، محدث ومتكلم القرن الثالث عشر، توفي سنة ١٢٧٤م؛ تذكره معاجم الأعلام ولم تُراجع ترجمته على الصفحة بعد."
-  en: "Draft card for Abu Abdallah Muhammad al-Shatibi, the thirteenth-century muhaddith and theologian, d. 1274; the biographical entry is not yet checked on the page."
-  es: "Ficha preliminar de Abu Abdallah Muhammad al-Shatibi, el muhaddith y teólogo del siglo XIII, fallecido en 1274; la entrada biográfica aún no ha sido revisada en la página."
-  fr: "Fiche de projet pour Abu Abdallah Muhammad al-Shatibi, le muhaddith et théologien du XIIIe siècle, mort en 1274; la notice biographique n'est pas encore vérifiée sur la page."
-  ur: "تیرھویں صدی کے محدث اور ماہر الہیات ابو عبد اللہ محمد الشاطبی کے لیے ڈرافٹ کارڈ۔ 1274; سوانح عمری کے اندراج کو ابھی تک صفحہ پر چیک نہیں کیا گیا ہے۔"
-  tr: "13. yüzyılın hadis âlimi ve ilahiyatçısı Ebu Abdullah Muhammed el-Şatibi'nin ön kartı; kendisi önemli kişilerin sözlükleriyle anılmakta ve biyografisi henüz sayfada incelenmemiştir."
-  id: "Kartu pendahuluan Abu Abdullah Muhammad al-Shatibi, seorang ulama hadis dan teolog abad ke-13, yang meninggal pada tahun 1274 M; ia dikenang oleh kamus-kamus tokoh-tokoh terkemuka, dan biografinya belum pernah ditinjau di halaman tersebut."
+  ar: "محمد بن سليمان بن محمد المعافري، أبو عبد الله، ويقال له ابن أبي الربيع، عالم بالقراءات مولده بشاطبة ⁦(585–672هـ / 1189–1274م)⁩، تفقه وروى الحديث في الأندلس والشام والحجاز ومصر، وانقطع للعبادة في الإسكندرية وتوفي بها، من كتبه «اللمعة الجامعة» في التفسير."
+  en: "Muhammad ibn Sulayman ibn Muhammad al-Mu'afiri, Abu Abd Allah, also called Ibn Abi al-Rabi' (585-672 AH / 1189-1274 CE), a scholar of the Qur'anic readings born at Shatiba (Xativa), who studied law and transmitted hadith in al-Andalus, the Levant, the Hijaz and Egypt, devoted himself to worship in Alexandria and died there; his books include al-Lum'a al-Jami'a on exegesis."
 wings: [people]
 regions: [andalus-europe]
 periods: [period/crusades-ayyubid-mamluk]
 sources: [source/al-aalam]
 external_ids:
   wikidata: Q12178090
+status:
+  review: published
+  completeness: 3
+born: { edtf: "1189", hijri: "0585", calendar: gregorian, precision: year, status: tradition, sources: [source/al-aalam] }
+died: { edtf: "1274", hijri: "0672", calendar: gregorian, precision: year, status: tradition, sources: [source/al-aalam] }
+relations:
+  - { type: born_in, target: place/shatiba, sources: [source/al-aalam] }
+  - { type: died_in, target: place/alexandria, sources: [source/al-aalam] }
+  - { type: traveled_to, target: place/hijaz, sources: [source/al-aalam] }
 provenance:
   layer: own-research
-  source: "Wikidata candidate; book source: al-Zirikli, al-A'lam — entry not yet read on the page"
-  generated_by: "Devin (SWE-2 High)"
-  model: "SWE-2 High"
-  run: wikidata-import-0066
-status:
-  review: draft
-  completeness: 1
-relations:
-  - { type: lived_in, target: place/shatiba, confidence: low, note: "Association inferred from the nisba 'الشاطبي'; specific birthplace or residence is not individually documented.", sources: [source/al-aalam] }
+  source: "al-Zirikli, al-A'lam, vol. 6 p. 150 (entry read in the OpenITI/Shamela text)"
+  generated_by: "Claude Code subagent (prose-gaps drafter)"
+  model: claude-sonnet-5-5
+  run: prose-gaps-vast-49

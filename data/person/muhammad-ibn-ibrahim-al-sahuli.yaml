@@ -9,30 +9,25 @@ label:
 roles: [scholar, poet, writer]
 gender: male
 summary:
-  ar: "بطاقة أولية لمحمد بن إبراهيم السحولي، العالم والشاعر اليمني، توفي سنة ١٦٩٨م؛ تذكره كتب التراجم ولم تُراجع ترجمته على الصفحة بعد."
-  en: "Draft card for Muhammad ibn Ibrahim al-Sahuli, the Yemeni scholar and poet, d. 1698; the biographical entry is not yet checked on the page."
-  es: "Ficha de borrador para Muhammad ibn Ibrahim al-Sahuli, el erudito y poeta yemení, fallecido en 1698; la entrada biográfica aún no ha sido revisada en la página."
-  fr: "Fiche de candidature pour Muhammad ibn Ibrahim al-Sahuli, érudit et poète yéménite, mort en 1698; la notice biographique n'est pas encore vérifiée sur la page."
-  ur: "یمنی عالم اور شاعر محمد بن ابراہیم السہولی کے لیے کارڈ کا مسودہ، ڈی۔ 1698; سوانح عمری کے اندراج کو ابھی تک صفحہ پر چیک نہیں کیا گیا ہے۔"
-  tr: "1698 yılında ölen Yemenli alim ve şair Muhammed bin İbrahim El-Sahuli'nin ön kartı; biyografik kitaplarda kendisinden bahsedilse de, biyografisi henüz sayfada incelenmemiştir."
-  id: "Kartu pendahuluan Muhammad bin Ibrahim Al-Sahuli, ulama dan penyair Yaman, yang meninggal pada tahun 1698 M; buku biografi menyebutnya, tetapi biografinya belum diulas di halaman tersebut."
+  ar: "محمد بن إبراهيم بن يحيى بن محمد السحولي، أديب يمني ولد ونشأ في صنعاء وتولى الخطابة في رداع وتوفي بها سنة 1109هـ ⁦(1697م)⁩، وله «أسلاك الدرر» ومنظومة في نسب الإمام محمد بن الحسن بن القاسم."
+  en: "Muhammad ibn Ibrahim ibn Yahya ibn Muhammad al-Sahuli, a Yemeni man of letters born and raised at Sanaa, preacher at Rada', where he died in 1109 AH (1697 CE); author of Aslak al-Durar and a verse composition on the lineage of Imam Muhammad ibn al-Hasan ibn al-Qasim."
 wings: [people]
 regions: [arabia]
 periods: [period/gunpowder-empires]
-relations:
-  - { type: born_in, target: place/tarim, sources: [source/wikidata], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q1014010)" }
-  - { type: died_in, target: place/mecca, sources: [source/wikidata], confidence: medium, note: "Wikidata P20 place of death (Wikidata Q5806)" }
-  - { type: buried_in, target: place/jannat-al-mualla, sources: [source/wikidata], confidence: medium, note: "Wikidata P119 place of burial (Wikidata Q42004)" }
 sources: [source/al-aalam, source/wikidata]
 external_ids:
   wikidata: Q88096870
   viaf: "8594501"
+status:
+  review: published
+  completeness: 3
+died: { edtf: "1697", hijri: "1109", calendar: gregorian, precision: year, status: tradition, sources: [source/al-aalam] }
+relations:
+  - { type: born_in, target: place/sanaa, sources: [source/al-aalam] }
+  - { type: died_in, target: place/radaa, sources: [source/al-aalam] }
 provenance:
   layer: own-research
-  source: "Wikidata candidate; book source: al-Zirikli, al-A'lam — entry not yet read on the page"
-  generated_by: "Devin (SWE-2 High)"
-  model: "SWE-2 High"
-  run: wikidata-import-0088
-status:
-  review: draft
-  completeness: 1
+  source: "al-Zirikli, al-A'lam, vol. 5 p. 304 (entry read in the OpenITI/Shamela text)"
+  generated_by: "Claude Code subagent (prose-gaps drafter)"
+  model: claude-sonnet-5-5
+  run: prose-gaps-vast-49

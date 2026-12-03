@@ -9,28 +9,17 @@ label:
 roles: [amir, poet]
 gender: male
 summary:
-  ar: "بطاقة أولية لموسى بن علي الحرفوش، الأمير الشاعر من أسرة حرفوش في بعلبك والبقاع، توفي سنة ١٦٠٨م؛ تذكره كتب التراجم ولم تُراجع ترجمته على الصفحة بعد."
-  en: "Draft card for Musa ibn Ali al-Harfush, the emir and poet of the Harfush family of Baalbek and the Biqa', d. 1608; the biographical entry is not yet checked on the page."
-  es: "Ficha de borrador para Musa ibn Ali al-Harfush, emir y poeta de la familia Harfush de Baalbek y Biqa', fallecido en 1608; la entrada biográfica aún no ha sido revisada en la página."
-  fr: "Fiche de projet pour Musa ibn Ali al-Harfush, l'émir et poète de la famille Harfush de Baalbek et de la Biqa', mort en 1608; la notice biographique n'est pas encore vérifiée sur la page."
-  ur: "موسیٰ ابن علی الحرفوش کے لیے کارڈ کا مسودہ، بعلبک اور بیقا کے ہرفش خاندان کے امیر اور شاعر، ڈی۔ 1608; سوانح عمری کے اندراج کو ابھی تک صفحہ پر چیک نہیں کیا گیا ہے۔"
-  tr: "Baalbek ve Bekaa'daki Harfoush ailesinden prens-şair Musa ibn Ali al-Harfuş'un ön kartı ve 1608 yılında ölmüştür; biyografik kitaplarda kendisinden bahsedilir ve biyografisi henüz sayfada incelenmemiştir."
-  id: "Kartu pendahuluan Musa ibn Ali al-Harfoush, pangeran-penyair dari keluarga Harfoush di Baalbek dan Bekaa, yang meninggal pada tahun 1608 M; buku biografi menyebutkannya dan biografinya belum diulas di halaman."
+  ar: "موسى بن علي بن موسى الحرفوشي، أمير بعلبك وأطرافها، خلف أباه بعد مقتله سنة 1002هـ، وعزله علي ابن جانبولاذ في فتنته وهو بدمشق فمرض بها وتوفي سنة 1016هـ ⁦(1607م)⁩."
+  en: "Musa ibn Ali ibn Musa al-Harfushi, emir of Baalbek and its surroundings, who succeeded his father after the father's killing in 1002 AH, was removed by Ali ibn Janbulad during his rising while he was at Damascus, and died there in 1016 AH (1607 CE)."
 wings: [people]
 regions: [levant-iraq]
 periods: [period/gunpowder-empires]
 sources: [source/al-aalam]
 external_ids:
   wikidata: Q16119682
-provenance:
-  layer: own-research
-  source: "Wikidata candidate; book source: al-Zirikli, al-A'lam — entry not yet read on the page"
-  generated_by: "Devin (SWE-2 High)"
-  model: "SWE-2 High"
-  run: wikidata-import-0082
 status:
-  review: draft
-  completeness: 1
+  review: published
+  completeness: 3
 occupations:
   - job: job/emir
     kind: primary
@@ -42,5 +31,13 @@ occupations:
     status: historical
     note: "merge-map link from role 'poet', Job Browser linking wave"
     sources: [source/al-aalam]
+died: { edtf: "1607", hijri: "1016", calendar: gregorian, precision: year, status: tradition, note: "al-Zirikli prints 1016 AH = 1607 CE; the earlier card said 1608.", sources: [source/al-aalam] }
 relations:
-  - { type: lived_in, target: place/baalbek, confidence: low, note: "The only place named in the record; specific residence or role there is assumed from context but not separately documented.", sources: [source/al-aalam] }
+  - { type: ruler_of, target: place/baalbek, sources: [source/al-aalam] }
+  - { type: died_in, target: place/damascus, sources: [source/al-aalam] }
+provenance:
+  layer: own-research
+  source: "al-Zirikli, al-A'lam, vol. 7 p. 326 (entry read in the OpenITI/Shamela text)"
+  generated_by: "Claude Code subagent (prose-gaps drafter)"
+  model: claude-sonnet-5-5
+  run: prose-gaps-vast-49

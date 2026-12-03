@@ -6,16 +6,11 @@ label:
   es: "Muhammad Subay' al-Dhahabi"
   fr: "Muhammad Subay' al-Dhahabi"
   ur: "محمد سبی الذہبی"
-roles: [scholar]
+roles: [jurist]
 gender: male
 summary:
-  ar: "بطاقة أولية لمحمد سبيع الذهبي؛ لم تُراجع ترجمته على الصفحة بعد."
-  en: "Draft card for Muhammad Subay' al-Dhahabi; the entry is not yet checked on the page."
-  es: "Ficha preliminar para Muhammad Subay' al-Dhahabi; la entrada aún no ha sido revisada en la página."
-  fr: "Fiche de conscription de Muhammad Subay' al-Dhahabi; l'inscription n'est pas encore cochée sur la page."
-  ur: "محمد سبی الذہبی کے لیے ڈرافٹ کارڈ؛ صفحہ پر اندراج ابھی تک چیک نہیں کیا گیا ہے۔"
-  tr: "Mohamed Sebi Al-Dhahabi için ön hazırlık kartı; çevirisi henüz sayfada incelenmedi."
-  id: "Kartu awal untuk Mohamed Sebi Al-Dhahabi; terjemahannya belum ditinjau di halaman tersebut."
+  ar: "محمد بن سبيع بن يحيى الذهبي، فقيه حنبلي وشيخ الحنابلة بمصر، صاحب «الأقوال المرضية» في الفقه الذي فرغ من تأليفه سنة 1338هـ؛ توفي بعد ذلك ⁦(بعد 1920م)⁩."
+  en: "Muhammad ibn Subay' ibn Yahya al-Dhahabi, a Hanbali jurist and shaykh of the Hanbalis in Egypt, author of al-Aqwal al-Mardiyya on jurisprudence, completed in 1338 AH; he died after that date (after 1920 CE)."
 wings: [people]
 regions: [arabia]
 periods: [period/contemporary-era]
@@ -24,12 +19,13 @@ relations:
 sources: [source/al-aalam]
 external_ids:
   wikidata: Q105636311
+status:
+  review: published
+  completeness: 3
+died: { edtf: "1920~", hijri: "1338~", calendar: gregorian, precision: year, status: tradition, derived: true, note: "al-Zirikli prints 'after 1338 AH = after 1920 CE' and names no year; the book was completed in 1338 AH.", sources: [source/al-aalam] }
 provenance:
   layer: own-research
-  source: "Wikidata candidate; entry not yet read on the page in a book source"
-  generated_by: "Devin (SWE-2 High)"
-  model: "SWE-2 High"
-  run: wikidata-import-wave2
-status:
-  review: draft
-  completeness: 1
+  source: "al-Zirikli, al-A'lam, vol. 6 p. 136 (entry read in the OpenITI/Shamela text)"
+  generated_by: "Claude Code subagent (prose-gaps drafter)"
+  model: claude-sonnet-5-5
+  run: prose-gaps-vast-49
