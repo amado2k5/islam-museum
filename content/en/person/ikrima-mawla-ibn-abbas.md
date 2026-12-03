@@ -28,6 +28,17 @@ Ibn Hajar cites Kashif al-Dhahabi: he narrated from his master Ibn Abbas, from A
 ## Note on his death year
 The death date is disputed: Muruj al-Dhahab gives 105 AH, al-Taqrib "104, and it was said later", and Kashif al-Dhahabi "106, and it was said 107". All three reports stand on record with their disagreement. {cite:muruj-al-dhahab p.376-377}{cite:taqrib-al-tahdhib p.437}
 
+## In al-Zirikli's al-A'lam
+Ikrima ibn Abd Allah al-Barbari al-Madani, Abu Abd Allah, was a client (mawla) of Abd Allah ibn Abbas and a Follower (tabii). He lived from 25 to 105 AH (645 to 723 CE) and was reckoned among the most learned of people in tafsir and the maghazi. {cite:al-aalam vol. 4 p. 244}
+
+He travelled through many lands, and about three hundred men related from him, among them more than seventy Followers. {cite:al-aalam vol. 4 p. 244}
+
+Al-Zirikli says he went to Najda al-Haruri and stayed with him six months, after which he transmitted according to Najda's opinion; that he went out to the Maghrib, where people took from him the view of the [[group/sufriyya|Sufriyya]]; and that he returned to Medina, where the governor sought him and he kept out of his sight until he died. In the extracted text the name Najda is spelled without its final letter, "Najd". {cite:al-aalam vol. 4 p. 244}
+
+He died at Medina on the same day as the poet Kuthayyir Azza, so that it was said: the most learned of men and the most poetic of men have died. {cite:al-aalam vol. 4 p. 244}
+
+The museum also held a second record under the name Ikrima al-Barbari (the Berber, after his origin). It was merged into this page on 3 December 2026 because both entries describe one man, the mawla of Ibn Abbas who died in 105 AH, and its old id still leads here. Al-Zirikli gives his birth as 25 AH (645 CE) and his death as 105 AH (723 CE); the death year agrees with al-Mas'udi and differs from Ibn Hajar's and al-Dhahabi's Kashif, as noted above. {cite:al-aalam vol. 4 p. 244}
+
 ## In al-Dhahabi's Mizan al-I'tidal
 [[person/al-dhahabi|Al-Dhahabi]] opens his entry in [[work/mizan-al-itidal|Mizan al-I'tidal]] by saying that Ikrima, client of Ibn Abbas, was "one of the vessels of knowledge; he was criticised for his opinion, not for his memory, and was accused of the Kharijite view". {cite:mizan-itidal-bijawi-v3 p. 93} He notes that a group declared him trustworthy, that [[person/al-bukhari|al-Bukhari]] relied on him, that [[person/muslim-ibn-al-hajjaj|Muslim]] avoided him and cited him only a little, paired with others, and that [[person/malik-ibn-anas|Malik]] turned away from him except in one or two hadiths. {cite:mizan-itidal-bijawi-v3 p. 93}
 

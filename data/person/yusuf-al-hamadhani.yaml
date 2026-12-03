@@ -1,8 +1,10 @@
 id: person/yusuf-al-hamadhani
-aliases: [person/yusuf-al-hamdani, person/abu-yaqub-al-hamadhani]   # the same person filed twice; merged 13 Nov 2026 (audit S7), the id still resolves
+aliases: [person/yusuf-al-hamdani, person/abu-yaqub-al-hamadhani, person/ibn-wahra-al-hamadhani]   # the same person filed twice; merged 13 Nov 2026 (audit S7) and again 3 Dec 2026 (Ibn Wahra, the same man), the ids still resolve
 class: person
-label: { ar: "يوسف الهمذاني" }
+label: { ar: "يوسف الهمذاني", en: "Yusuf ibn Wahra al-Hamadhani" }
 names:
+  - { value: "يوسف بن وهرة الهمذاني", kind: alternate }
+  - { value: "Yusuf ibn Wahra al-Hamadhani", kind: alternate }
   - { value: "يوسف بن أيوب بن يوسف بن الحسين بن وهرة أبو يعقوب الهمذاني", kind: full }
   - {kind: alternate, value: يوسف الهمداني}
   - {kind: alternate, value: Yusuf al-Hamdani}
@@ -10,7 +12,7 @@ names:
   - {kind: alternate, value: أبو يعقوب الهمذاني}
   - {kind: alternate, value: Abu Ya'qub al-Hamadhani}
 gender: male
-roles: [jurist, sufi]
+roles: [jurist, sufi, preacher]
 born: { edtf: "1048~", hijri: "0440", calendar: julian, precision: year, status: debated, derived: true, note: "مولده تقديراً لا تحقيقاً سنة أربعين أو إحدى وأربعين وأربعمائة ببوزنجرد قرية من قرى همذان مما يلي الري {cite:wafayat-ayan p. 80}." }
 died: { edtf: "1140~", hijri: "0535", calendar: julian, precision: month, status: tradition, derived: true, note: "أدركته منيته بباميين بين هراة وبغشور في شهر ربيع الأول سنة ٥٣٥هـ ودفن ثم نقل بعد ذلك إلى مرو {cite:wafayat-ayan p. 80}." }
 summary:
@@ -25,6 +27,9 @@ wings: [people]
 periods: [period/buyid-seljuk-fatimid-era]
 regions: [persia-central-asia, levant-iraq]
 relations:
+  - { type: lived_in, target: place/baghdad, sources: [source/wafayat-ayan], note: "Studied there under al-Shirazi and preached at the Nizamiyya (Ibn Khallikan)." }
+  - { type: lived_in, target: place/merv, sources: [source/wafayat-ayan] }
+  - { type: lived_in, target: place/herat, sources: [source/wafayat-ayan] }
   - { type: student_of, target: person/abu-ishaq-al-shirazi, sources: [source/wafayat-ayan] }
   - { type: born_in, target: place/hamadan, sources: [source/wafayat-ayan] }
   - { type: died_in, target: place/merv, sources: [source/wafayat-ayan] }

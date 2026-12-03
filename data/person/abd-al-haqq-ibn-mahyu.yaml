@@ -1,5 +1,9 @@
 id: person/abd-al-haqq-ibn-mahyu
+aliases: [person/abd-al-haqq-i-marinid]   # the same man (Abd al-Haqq ibn Mahyu, founder of the Marinid state, d. 614 AH) filed twice; merged 3 Dec 2026, the old id still resolves
 class: person
+names:
+  - { value: "عبد الحق الأول المريني", kind: alternate }
+  - { value: "Abd al-Haqq I al-Marini", kind: alternate }
 label:
   ar: عبد الحق بن محيو
   en: Abd al-Haqq ibn Mahyu
@@ -23,15 +27,22 @@ died:
   precision: year
   status: tradition
   derived: true
-  note: هلك في الحرب سنة 614هـ مع ابنه إدريس؛ التحويل مشتق.
+  note: "هلك في الحرب سنة 614هـ مع ابنه إدريس عند ابن خلدون؛ والتحويل مشتق. وقرأ السجل المضموم في الأعلام للزركلي 614هـ، ونص الترجمة المقروء لهذه الصفحة لا يذكر سنة وفاة؛ وويكي بيانات Q2820902 يوافق على 1217م ⁦(قراءة 13 نوفمبر 2026، دون مرجع)⁩."
   sources:
   - source/tarikh-ibn-khaldun-ibar
+  - source/alam-zirikli-dar-al-ilm-2002
+  - source/wikidata
+born: { edtf: "1147", hijri: "0542", calendar: gregorian, precision: year, derived: false, note: "al-Zirikli, al-A'lam, vol. 3 p. 282, prints 542 AH = 1147 CE (from the merged record).", sources: [source/alam-zirikli-dar-al-ilm-2002] }
+external_ids:
+  wikidata: Q2820902
 wings: [people]
 periods: [period/crusades-ayyubid-mamluk]
 regions: [maghreb]
 sources:
 - source/tarikh-ibn-khaldun-ibar
 - source/al-aalam
+- source/alam-zirikli-dar-al-ilm-2002
+- source/bosworth-new-islamic-dynasties-1996
 provenance:
   layer: own-research
   source: ابن خلدون، العبر — أمارة عبد الحق بن محيو، ص1903-1904 ⁦(طبعة هيليوبوليس)⁩
