@@ -2,13 +2,14 @@
 id: event/paderborn-pact-160
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/paderborn-pact-160.md}
 ---
 ## خلاصہ
-سنہ 160ھ، یعنی 777ء میں برشلونہ اور جیرونڈا کے حاکم [[person/sulayman-ibn-yaqzan-al-arabi|سلیمان بن یقظان الاعرابی]] نے بادربورن میں [[person/charlemagne-malik-al-ifranj|شارلمان]] سے رابطہ کیا۔ {cite:tarikh-dawla-abbasiyya-taqqush p.80-82}
+سال 160 ہجری میں، جو 777 عیسوی کے برابر ہے، اس نے رابطہ کیا [[person/sulayman-ibn-yaqzan-al-arabi|سلیمان بن یقزان العرابی]] والی آف بارسلونا اور جیرانڈا ان شارلی مین ⁦([[person/charlemagne-malik-al-ifranj|شارلیمان]])⁩ پیڈربورن میں۔ {cite:tarikh-dawla-abbasiyya-taqqush p.80-82}
 
 ## منصوبہ
-یہ کام [[person/husayn-ibn-yahya-al-ansari|حسین بن یحییٰ الانصاری]] سرقسطہ کے حاکم اور [[person/abd-al-rahman-ibn-habib-al-fihri|عبد الرحمن بن حبیب الفہری]] کے ساتھ سمجھوتے سے، اور خلیفہ مہدی کی حوصلہ افزائی سے ہوا۔ منصوبہ یہ تھا کہ شارلمان پیرینیز کے پہاڑ عبور کر کے سرقسطہ پہنچے اور اعرابی اسے وہ شہر سونپ دے، جبکہ فہری مغرب سے بڑھ کر مرسیہ میں اترے۔ یوں عبد الرحمن الداخل کو گھیرے میں لے لیا جائے اور علاقے کے عباسی حکومت کے تابع ہونے کا اعلان کیا جائے۔ {cite:tarikh-dawla-abbasiyya-taqqush p.80-82}
+یہ اس بات پر اتفاق رائے سے کیا گیا تھا کہ [[person/husayn-ibn-yahya-al-ansari|حسین بن یحییٰ الانصاری]] زاراگوزا کے گورنر، اور [[person/abd-al-rahman-ibn-habib-al-fihri|عبدالرحمن بن حبیب الفہری]]، خلیفہ المہدی کی حوصلہ افزائی سے۔ منصوبہ یہ تھا کہ چارلی مین پیرینیز عبور کر کے زاراگوزا پہنچے، جسے بدو حوالے کریں گے، جبکہ الفہری مراکش سے آگے بڑھے گا اور مرسیہ میں اترے گا۔ وہ عبد الرحمن الدخیل کا محاصرہ کرے گا اور ملک کو عباسیوں کے تحت قرار دے گا۔ {cite:tarikh-dawla-abbasiyya-taqqush p.80-82}
 
 ## ناکامی
-عبد الرحمن الداخل نے فہری پر اچانک حملہ کر کے اسے ختم کر دیا، اور انصاری نے سرقسطہ کے دروازے کارولنجی فوج کے سامنے بند کر دیے۔ شارلمان کو جرمنی میں سیکسنز کی بغاوت کی خبر ملی تو وہ 162ھ، یعنی 779ء میں واپس لوٹ گیا۔ یہ حملہ ناکام رہا، جیسے عباسی بھی اندلس کو دوبارہ حاصل نہ کر سکے۔ {cite:tarikh-dawla-abbasiyya-taqqush p.80-82}
+عبدالرحمن نے الخلف الفہر کو حیران کر دیا، جس نے اسے قتل کر دیا، اور انصاری نے زاراگوزا کے دروازے کارولنجیوں کے لیے بند کر دیے۔ چارلی مین نے سنا کہ ساکسن جرمنی میں بغاوت کر رہے ہیں، اس لیے وہ 162 ہجری ⁦(779 عیسوی)⁩ میں واپس آیا۔ یہ حملہ ناکام رہا، جیسا کہ عباسیوں نے بھی ناکام رہا، الاندلس کو واپس لینے میں۔ {cite:tarikh-dawla-abbasiyya-taqqush p.80-82}

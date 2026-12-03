@@ -2,16 +2,17 @@
 id: event/prophets-mosque-lightning-886
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/prophets-mosque-lightning-886.md}
 ---
 ## خلاصہ
-886 ہجری کے رمضان میں مسجد نبوی پر بجلی گری اور اس کی چنگاریوں سے آگ لگ گئی، جیسا کہ ابن العماد نے «شذرات الذهب» میں بیان کیا ہے۔ {cite:shadharat-dhahab p. 343-344}
+رمضان 886 ہجری میں حضرت نبی کی مسجد پر بجلی گری اور اس کی چنگاریاں جل گئیں، جیسا کہ ابن العماد نے *شذہراۃ الذهب* میں بیان کیا ہے۔ {cite:shadharat-dhahab p. 343-344}
 
 ## نقصانات
-مسجد کی چھت، اس کے گودام، کتابوں کی الماریاں اور ربعات جل گئے، اور اس کے محرابوں اور ستونوں میں سے بہت تھوڑا باقی رہا۔ {cite:shadharat-dhahab p. 343-344}
+مسجد کی چھت، اس کے ذخیرہ خانے، کتابوں کی الماریاں، اور اسکرین اسکرینز، جل گئیں، اور اس کے کئی محرابیں اور ستون باقی رہ گئے۔ {cite:shadharat-dhahab p. 343-344}
 
-## اس پر کہی گئی بات
-مصنف دو شعر نقل کرتے ہیں جو کسی نے کہے، جن میں کہا گیا ہے کہ آگ نے اس جگہ کو ان ہاتھوں سے پاک کر دیا جنہیں روافض نے چھوا تھا۔ یہ بات کہنے والے کی اپنی ہے، اور ماخذ اس کے لیے کوئی دلیل پیش نہیں کرتا۔ {cite:shadharat-dhahab p. 343-344}
+## اس کے بارے میں کیا کہا گیا
+مصنف اپنی ہی تصنیف سے دو اشعار نقل کرتا ہے، جن میں سے ایک میں کہا گیا ہے کہ آگ کہیں صاف کی گئی تھی جہاں رافیدی کے ہاتھوں چھوا گیا تھا۔ یہ مصنف کا نقطہ نظر ہے، اور ماخذ اس کا کوئی ثبوت فراہم نہیں کرتا۔ {cite:shadharat-dhahab p. 343-344}
 
 ## اسی سال
-ماخذ بتاتا ہے کہ اسی سال محرم کی سترہ تاریخ کو مکہ میں ایک زبردست زلزلہ آیا، جس جیسا کبھی سنا نہیں گیا۔ {cite:shadharat-dhahab p. 343-344}
+ذرائع نے بتایا کہ اسی سال محرم کی سترہ تاریخ کو مکہ میں ایک زبردست زلزلہ آیا، جو اپنی موجودگی میں بے مثال تھا۔ {cite:shadharat-dhahab p. 343-344}

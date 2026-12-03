@@ -2,12 +2,13 @@
 id: event/tayyi-hajj-raid-289
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/tayyi-hajj-raid-289.md}
 ---
-## خلاصہ
-سیوطی بیان کرتے ہیں کہ 287 ہجری میں قبیلہ طے نے عراقی قافلے پر حملہ کیا تاکہ اسے لوٹ لے۔ قافلے کے امیر ابو الاغر خلیفہ بن المبارک نے ایک دن اور ایک رات ان سے جنگ کی، قبائل عرب کے امیر صالح مارے گئے، اور ان کی قوم کے بہت سے لوگ قید ہوئے۔ حجاج قیدیوں اور نیزوں پر لٹکے ہوئے سروں کے ساتھ واپس آئے۔ {cite:tarikh-khulafa-minhaj-1434 p.575-576}
+## جائزہ
+السیوطی کا کہنا ہے کہ الطائی نے 287 ہجری میں عراقی زائرین کے قافلے کے خلاف بغاوت کی تاکہ اسے قبضے میں لے سکے۔ قافلے کے سردار، ابو الاغہر، خلیفہ ابن المبارک، نے ایک دن اور رات لڑائی کی؛ [[person/salih-ibn-madrak|صالح، امیر عربوں]]، وہ مارا گیا اور اس کے بہت سے لوگ گرفتار ہو گئے۔ الحجاج نے قیدیوں اور نیزوں کے سر لے آئے۔ {cite:tarikh-khulafa-minhaj-1434 p.575-576}
 
-## 289 ہجری کا حملہ
-289 ہجری میں طے کے لوگ اپنے امیر [[person/salih-ibn-madrak|صالح بن مدرک]] کی قیادت میں اٹھ کھڑے ہوئے اور عراقی قافلے کو لوٹ لیا۔ حجاج کا ایک ہزار مثقال کے برابر مال چلا گیا۔ {cite:tarikh-khulafa-minhaj-1434 p.575-576}
+## چڑھائی 289
+سن 289 ہجری میں، تائی قوم اپنے امیر کے زیر اقتدار آ گئی۔ [[person/salih-ibn-madrak|صالح بن مراد]] انہوں نے عراقی قافلے کو لوٹا۔ زائرین نے ایک ملین متقل مالیت کا سامان کھو دیا۔ {cite:tarikh-khulafa-minhaj-1434 p.575-576}
 
-پہلے واقعے میں قافلے کے امیر [[person/abu-al-agharr|ابو الاغر]] تھے۔ سیوطی کی عبارت میں «سنۃ سبع» ہے، اور اس کی تاریخ کے تعین کے لیے کسی اضافی ماخذ کی ضرورت ہے۔
+[[person/abu-al-agharr|ابو الاغر]] پہلے کیس میں وہ قافلے کا رہنما تھا۔ ال-سیوتی کے متن میں "ساتواں سال" لکھا ہے، اور معاہدے کی وضاحت کے لیے اضافی ماخذ درکار ہے۔

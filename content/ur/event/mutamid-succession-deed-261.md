@@ -2,13 +2,14 @@
 id: event/mutamid-succession-deed-261
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/mutamid-succession-deed-261.md}
 ---
-## خلاصہ
-سن 261 ہجری میں خلیفہ [[person/al-mutamid|معتمد]] نے اپنے بیٹے جعفر المفوض إلى الله کے حق میں ولی عہدی کی بیعت لی، اور اس کے بعد اپنے بھائی [[person/abu-ahmad-al-muwaffaq|موفق]] طلحہ کے لیے۔ {cite:tarikh-khulafa-minhaj-1434 p.565}
+## جائزہ
+سن 261 ہجری میں، خلیفہ [[person/al-mutamid|تسلیم شدہ]] اس نے وفاداری کا عہد کیا کہ وہ اپنے بیٹے جعفر، جسے 'خدا کے سوا نمائندہ' کہا جاتا ہے، اپنا وارث بنائے گا، اور اس کے بعد بھائی بنائے گا [[person/abu-ahmad-al-muwaffaq|کے مطابق]] طلحہ۔ {cite:tarikh-khulafa-minhaj-1434 p.565}
 
-## علاقوں کی تقسیم
-اس نے اپنے بیٹے کو مغرب، شام، جزیرہ اور آرمینیہ کی ولایت دی، اور اپنے بھائی کو مشرق، عراق، بغداد، حجاز، یمن، فارس، اصفہان، ری، خراسان، طبرستان، سجستان اور سند کی ولایت سونپی۔ دونوں میں سے ہر ایک کو دو جھنڈے دیے: ایک سفید اور ایک سیاہ۔ {cite:tarikh-khulafa-minhaj-1434 p.565}
+## صوبوں کی تقسیم
+انہوں نے اپنے بیٹے کو مراکش، شام، جزیرہ نما عرب، اور آرمینیا پر مقرر کیا۔ انہوں نے اپنے بھائی کو مشرق، عراق، بغداد، حجاب، یمن، فارس، اصفہان، ری، خراسان، تبرستان، سیستان اور سندھ پر مقرر کیا۔ انہوں نے ہر ایک کو دو جھنڈے دیے، سفید اور سیاہ۔ {cite:tarikh-khulafa-minhaj-1434 p.565}
 
-## شرط
-اس نے یہ شرط رکھی کہ اگر اسے کچھ ہو جائے تو اقتدار اس کے بھائی کو ملے گا، بشرطیکہ اس کا بیٹا ابھی بالغ نہ ہوا ہو۔ اس نے عہد نامہ لکھ کر قاضی القضاة ابن ابی الشوارب کے ہاتھ بھیجا تاکہ وہ اسے کعبہ میں لٹکا دیں۔ {cite:tarikh-khulafa-minhaj-1434 p.565}
+## حیثیت
+انہوں نے فیصلہ کیا کہ اگر ان کے ساتھ کچھ ہوا تو معاملہ ان کے بھائی کو منتقل ہو جائے گا اگر ان کا بیٹا بالغ نہ ہو سکا۔ انہوں نے دستاویز لکھی اور مرکزی جج بن ابی الشریف کے پاس کعبہ میں پھانسی کے لیے بھیج دی۔ {cite:tarikh-khulafa-minhaj-1434 p.565}

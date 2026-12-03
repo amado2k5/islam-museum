@@ -2,15 +2,16 @@
 id: event/qatr-al-nada-marriage
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/qatr-al-nada-marriage.md}
 ---
-## خلاصہ
-سنہ 282 ہجری میں [[person/khumarawayh|خمارویہ]] بن احمد بن طولون کی بیٹی [[person/qatr-al-nada|قطر الندیٰ]] کو خلیفہ [[person/al-mutadid|المعتضد]] کے ہاں رخصت کیا گیا۔ ربیع الاول میں ان کے پاس گئے، اور سیوطی ذکر کرتے ہیں کہ ان کے جہیز میں چار ہزار جواہرات والی تکے اور دس صندوق جواہر تھے۔ {cite:tarikh-khulafa-minhaj-1434 p. 574}
+## جائزہ
+سال 282 ہجری [[person/qatr-al-nada|قطر النداء]]، بیٹی [[person/khumarawayh|شرابی]] ابن احمد ابن طولون، خلیفہ کو منتقل کیا گیا [[person/al-mutadid|حملہ آور]]. انہوں نے اسے ربیع الاول میں داخل کیا، اور السیوتی کہتی ہیں کہ ان کے جہیز میں چار ہزار جواہرات والے کنگن اور دس ڈبے قیمتی پتھروں کے شامل تھے۔ {cite:tarikh-khulafa-minhaj-1434 p. 574}
 
-## ماخذ کا بیان
-ماخذ سیوطی کی «تاریخ الخلفاء» ہے۔ اس میں ہے کہ دلہن قطر الندیٰ تھیں، دولہا المعتضد تھے، اور ان کے والد خمارویہ تھے۔ {cite:tarikh-khulafa-minhaj-1434 p. 574}
+## ماخذ کیا کہتا ہے
+ماخذ "خلافت کی تاریخ" از السیوتی ہے۔ دلہن کا ذکر ندا محل میں ہے، دولہا کا نام المعتدید ہے، اور اس کے والد کا نام خمراوی ہے۔ {cite:tarikh-khulafa-minhaj-1434 p. 574}
 
-میوزیم کے ڈیٹا میں اس تقریب یا اس کے سیاسی اثر کی کوئی اور تفصیل درج نہیں۔
+میوزیم کے بیانات میں جشن یا اس کے سیاسی اثرات کے بارے میں مزید تفصیلات موجود نہیں ہیں۔
 
-## تنبیہ
-اس کے لیے اضافی ماخذ درکار ہے: یہ خبر یہاں ایک ہی ماخذ سے ہے، اور ابھی دوسرے ماخذ یا تعلیمی رائے شامل نہیں کی گئی۔
+## نوٹ
+یہ رپورٹ ایک ہی ماخذ سے آئی ہے اور اس کے لیے ایک اضافی ماخذ کی ضرورت ہے۔

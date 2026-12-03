@@ -1,12 +1,13 @@
 ---
-id: "event/qarmatians-take-zabid-in-safar-297-ah-and-hold-it-for-seven-days"
+id: event/qarmatians-take-zabid-in-safar-297-ah-and-hold-it-for-seven-days
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/qarmatians-take-zabid-in-safar-297-ah-and-hold-it-for-seven-days.md}
 ---
 
-## خلاصہ
-صفر 297ھ میں قرمطی اور ابن ذی الطوق المذیخرہ سے زبید کی طرف بڑھتے ہیں، ابن حاج کو شکست دیتے ہیں، شہر کو تاراج کرتے ہیں اور سات دن قیام کے بعد المذیخرہ واپس جاتے ہیں۔
+## جائزہ
+سفر 297 ہجری میں، قرمتیان اور ابن ذی التووق المذاہیرہ سے زبید کی طرف بڑھے، ابن الحجاج کو شکست دی، شہر کو لوٹا اور سات دن تک اس پر قابض رہے، پھر المتذہیرہ واپس چلے گئے۔
 
 ## تفصیل
-کتاب کے مطابق قرامطہ نے ابن حاج کو شکست دی جو المہجم کی طرف بھاگ گیا، زبید کو تاراج کیا اور بڑی تعداد میں لوگ قتل کیے۔ مصنف کو پہنچنے والی خبر کے مطابق پینتیس ہزار عورتیں قیدی بنائی گئیں۔ وہ سات دن ٹھہرے اور المذیخرہ واپس گئے، اور احمد بن علی کو زبید میں چھوڑ گئے، جسے ابن حاج نے نکال دیا۔ قیدیوں کی یہ تعداد مصنف کی اپنی روایت ہے اور کسی دوسرے ماخذ سے تصدیق شدہ نہیں۔
+کتاب میں کہا گیا ہے کہ قریش نے ابن الحجاج کو شکست دی، جو مہاجم کی طرف فرار ہو گیا۔ انہوں نے زبید کو لوٹا اور ان میں سے بڑی تعداد کو قتل کر دیا۔ مصنف کے مطابق، جیسا کہ بتایا گیا ہے، پینتیس ہزار خواتین کو گرفتار کیا گیا۔ وہ سات دن رکی اور پھر المتاضیہ واپس چلی گئیں، احمد ابن علی کو زبید میں چھوڑ کر، جہاں ابن الحجاج نے انہیں نکال دیا۔ قیدی کردار مصنف کا بیان ہے اور اس کی تصدیق ثانوی ماخذ سے نہیں ہو سکتی۔

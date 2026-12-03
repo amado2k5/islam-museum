@@ -2,15 +2,16 @@
 id: event/sulh-ayla
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/sulh-ayla.md}
 ---
-## خلاصہ
-بلاذری کے مطابق [[place/ayla|ایلہ]] کے حاکم [[person/yuhanna-ibn-rubah|یوحنا بن رؤبہ]] تبوک میں نبی کریم کے پاس آئے اور آپ نے ان سے جزیہ پر صلح کی۔ {cite:futuh-buldan-maarif-1407}
+## جائزہ
+البلدری کہتے ہیں کہ [[person/yuhanna-ibn-rubah|روبا کے بیٹے جان]], سید [[place/ayla|ایلا]] جب نبی تبوک میں تھے تو ان کے پاس آئے اور بیلٹ ٹیکس کے بارے میں ان سے معاہدہ کیا۔ {cite:futuh-buldan-maarif-1407}
 
-## صلح
-ان پر اپنے علاقے کے ہر بالغ مرد کی طرف سے سالانہ ایک دینار مقرر ہوا، جو کل تین سو دینار بنتا تھا۔ ان کی شرط یہ تھی کہ وہ وہاں سے گزرنے والے مسلمانوں کی مہمان نوازی کریں گے۔ [[person/muhammad|نبی کریم]] نے ان کے لیے ایک تحریر لکھی کہ ان کی حفاظت کی جائے گی اور ان پر ظلم سے روکا جائے گا۔ {cite:futuh-buldan-maarif-1407}
+## امن
+انہوں نے اپنی زمین کے ہر آزاد بالغ پر سالانہ ایک دینار عائد کیا، جو تین سو دینار کے برابر تھا۔ انہوں نے شرط رکھی کہ ان کے پاس سے گزرنے والے کسی بھی مسلمان کو مہمان نوازی فراہم کی جائے۔ یہ [[person/muhammad|نبی]] میں نے انہیں ایک خط لکھا جس میں ان کی حفاظت اور دفاع کی ضرورت پر زور دیا۔ {cite:futuh-buldan-maarif-1407}
 
 ## اس کے بعد
-طلحہ الایلی سے روایت ہے کہ عمر بن عبدالعزیز نے اہل ایلہ پر تین سو سے زیادہ کچھ نہیں بڑھایا۔ {cite:futuh-buldan-maarif-1407}
+طلعت العیلی سے روایت آتی ہے کہ عمر بن عبدالعزیز نے آیلا کے لوگوں میں تین سو سے زیادہ اضافہ نہیں کیا۔ {cite:futuh-buldan-maarif-1407}
 
-یہ صلح [[event/expedition-to-tabuk|غزوۂ تبوک]] کا حصہ ہے اور [[concept/jizya|جزیہ]] کے تصور سے متعلق ہے۔ تاریخ غزوے کی تاریخ سے اخذ کی گئی ہے۔
+امن کا حصہ ہے [[event/expedition-to-tabuk|تبوک مشن]], اور کا تعلق اس کے تصور سے ہے [[concept/jizya|پول ٹیکس]]. یہ تاریخ مشن کی تاریخ سے لی گئی ہے۔

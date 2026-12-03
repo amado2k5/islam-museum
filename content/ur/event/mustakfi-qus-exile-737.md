@@ -2,8 +2,8 @@
 id: event/mustakfi-qus-exile-737
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/mustakfi-qus-exile-737.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/mustakfi-qus-exile-737.md}
 ---
 ## جائزہ
 736 ہجری میں، خلیفہ کے درمیان تنازعہ شروع ہوا [[person/al-mustakfi-billah|مصطفی]] اور سلطان [[person/al-nasir-muhammad-ibn-qalawun|الناصر محمد بن قلاون]]. خلیفہ کو گرفتار کر کے ایک مینار میں قید کر دیا گیا، اور کسی سے ملاقات کرنے سے روکا گیا۔ {cite:tarikh-khulafa-minhaj-1434 p.736,739}

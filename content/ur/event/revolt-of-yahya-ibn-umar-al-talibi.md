@@ -2,10 +2,11 @@
 id: event/revolt-of-yahya-ibn-umar-al-talibi
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/revolt-of-yahya-ibn-umar-al-talibi.md}
 ---
-## خلاصہ
-سنہ 250ھ میں یحییٰ بن عمر الطالبی ظاہر ہوئے اور کوفہ میں داخل ہوئے، پھر قتل کر دیے گئے۔ {cite:tabari-tarikh-abu-al-fadl j.9 p.266} {cite:tabari-tarikh-abu-al-fadl j.9 p.268} {cite:tabari-tarikh-abu-al-fadl j.9 p.270} طبری نے اسی مقام پر حسن بن زید العلوی کے ظہور کا بھی ذکر کیا۔ {cite:tabari-tarikh-abu-al-fadl j.9 p.271}
+## جائزہ
+250 ہجری میں، یحییٰ ابن عمر الطالبی نمودار ہوئے اور کوفہ میں داخل ہوئے، پھر قتل کر دیے گئے۔ {cite:tabari-tarikh-abu-al-fadl j.9 p.266} {cite:tabari-tarikh-abu-al-fadl j.9 p.268} {cite:tabari-tarikh-abu-al-fadl j.9 p.270} اسی جگہ الطبری نے الحسن ابن زید العلوی کی ظاہری شکل کا ذکر کیا ہے۔ {cite:tabari-tarikh-abu-al-fadl j.9 p.271}
 
-## مسعودی کے ہاں
-مسعودی ذکر کرتے ہیں کہ ان کے معاملے کی ابتدا خون ریزی سے باز رہنے، لوگوں کے مال سے پرہیز اور عدل کے اظہار سے ہوئی۔ پھر وہ قتل ہوئے، ان کا سر بغداد لایا گیا اور نصب کیا گیا، تو لوگ چیخ اٹھے۔ ابو ہاشم الجعفری نے محمد بن طاہر سے کہا کہ وہ ایک شخص کے قتل پر مبارک باد کے مستحق ہیں، جس کے بارے میں اگر رسول اللہ زندہ ہوتے تو ان کی تعزیت کرتے۔ مسعودی کے مطابق ان کے ظہور کا سبب وہ ذلت تھی جو ان پر آئی اور متوکل اور ترکوں کی طرف سے سرد مہری تھی۔ {cite:muruj-al-dhahab p. 530-531}
+## المسعودی ناول
+المسعودی کہتے ہیں کہ ان کا تعلق خونریزی اور لوگوں کی جائیداد پر داغ لگانے سے خود پر قابو پانے سے شروع ہوا، اور انہوں نے انصاف دکھایا۔ پھر انہیں قتل کر دیا گیا، ان کا سر بغداد کی طرف اٹھایا گیا، اور انہیں پھنسایا گیا، اور لوگ چیخنے لگے۔ ابو ہاشم الجعفری نے محمد ابن طاہر سے کہا کہ وہ ایک شخص کے قتل پر خوش ہیں۔ اگر رسول اللہ زندہ ہوتے تو وہ تعزیت کرتے۔ المسعودی کہتے ہیں کہ ان کی بغاوت ان کی ذلت اور المتوکل اور ترکوں کی حقارت کی وجہ سے ہوئی۔ {cite:muruj-al-dhahab p. 530-531}
