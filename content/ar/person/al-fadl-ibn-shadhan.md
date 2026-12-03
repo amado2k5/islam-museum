@@ -1,12 +1,12 @@
 ---
 id: person/al-fadl-ibn-shadhan
 lang: ar
-source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/al-fadl-ibn-shadhan.md}
+source_lang: ar
+translators: []
+provenance: { generated_by: "Claude Code subagent (prose-gaps verifier)", model: claude-sonnet-5-5, run: prose-gaps-vast-42, source: "الزركلي، الأعلام، ج5 ص149" }
 ---
 ## نظرة عامة
-هذا إمامي وهو شيعي، عالم، والإدخال مذكور كما ذكره الزركلي: الفضل بن شاذان بن الخليل، أبو محمد الأزدي النصابوري، عالم لاهوت وأحد فقهاء الإمامية؛ توفي في 260ه 874 م، ولا يذكر سنة ميلاد {cite:alam-zirikli-dar-al-ilm-2002 vol. 5 p. 149}.
+هذا عالم إمامي، أي من الشيعة، والترجمة تُعرض كما أوردها الزركلي: الفضل بن شاذان بن الخليل، أبو محمد الأزدي النيسابوري، عالم بالكلام ومن فقهاء الإمامية؛ توفي سنة 260هـ الموافقة 874م، ولا يذكر الزركلي سنة ولادته. {cite:alam-zirikli-dar-al-ilm-2002 vol. 5 p. 149}
 
-## أعماله
-يقول الزركلي إن لديه حوالي 180 كتابا، من بينها "الرضا على ابن كرم"، "الايمان"، "مهنة الإسلام"، "الرضا على الدميغة الثنوية"، "الرضا على الغولات"، "التوحيد" و"الرضا على البطنية والقرمية" {cite:alam-zirikli-dar-al-ilm-2002 vol. 5 p. 149}.
+## مؤلفاته
+يقول الزركلي إن له نحو 180 كتاباً، منها «الرد على ابن كرام» و«الإيمان» و«محنة الإسلام» و«الرد على الدامغة الثنوية» و«الرد على الغلاة» و«التوحيد» و«الرد على الباطنية والقرامطة». {cite:alam-zirikli-dar-al-ilm-2002 vol. 5 p. 149}

@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 مصدره [[work/sahih-al-bukhari|صحيح البخاري]]. يذكر [[event/battle-of-uhud|غزوة أحد]]، و[[person/jabir-ibn-abdullah|جابر بن عبد الله]]، و[[place/uhud|جبل أحد]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/sahih-al-bukhari|صحيح البخاري]]، ومرجعه في سجلاته 1343. {cite:sahih-al-bukhari 1343} ويصنفه سجل المتحف بأنه حديث أو أثر. {cite:sahih-al-bukhari 1343} ونصه في سجل المتحف مقروء آليا من نسخة مصورة للكتاب. {cite:sahih-al-bukhari 1343}

@@ -1,19 +1,20 @@
 ---
 id: person/al-fath-ibn-khaqan
 lang: ar
-source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/al-fath-ibn-khaqan.md}
+source_lang: ar
+translators: []
+provenance: { generated_by: "Claude Code subagent (prose-gaps verifier)", model: claude-sonnet-5-5, run: prose-gaps-vast-42, source: "الزركلي، الأعلام، ج5 ص133؛ المسعودي، مروج الذهب؛ السيوطي، تاريخ الخلفاء" }
 ---
 ## نظرة عامة
-فتح بن خاقان، وزير [[person/al-mutawakkil|المتوكل]]. {cite:tarikh-khulafa-minhaj-1434 p.544}
+الفتح بن خاقان، وزير [[person/al-mutawakkil|المتوكل]]. {cite:tarikh-khulafa-minhaj-1434 p.544}
 
-## مقتل
-قتل مع المتوكل في ليلة مقتل المتوكل، على يد خمسة أتراك، في الخامس من شوال عام 247 ه. {cite:tarikh-khulafa-minhaj-1434 p.544}
+## مقتله
+قُتل مع المتوكل في ليلة مقتله على يد خمسة من الأتراك، في الخامس من شوال سنة 247هـ. {cite:tarikh-khulafa-minhaj-1434 p.544}
 
-يروي المسعودي أنه عندما هاجم الباقر والأتراك المتوكل، تفرق الحاضرون، ولم يبق أحد ليدافع عنه سواه. {cite:muruj-al-dhahab p.506}
+يروي المسعودي أن باغر والأتراك لما هجموا على المتوكل تطاير الحاضرون ولم يبق في المجلس غيره يمانعهم، حتى بعجه واحد منهم بالسيف وهو صابر، ثم طرح بنفسه على المتوكل فماتا جميعاً. {cite:muruj-al-dhahab p.506}
 
-## تقرير آخر
-يقول المسعودي إنه هو والمتوكل اختلف في تفسير آية، فأرسل المتوكل المبارك إلى حاكم البصرة، محمد بن القاسم الهاشمي. {cite:muruj-al-dhahab p.476}
+## خبر آخر
+يذكر المسعودي أنه نازع المتوكل في تأويل آية، فبعث المتوكل بالمبرد إلى عامل البصرة محمد بن القاسم الهاشمي. {cite:muruj-al-dhahab p.476}
 
-حياته قبل الوزير تحتاج إلى مصدر إضافي.
+## عند الزركلي
+يذكر الزركلي وفاته سنة 247هـ الموافقة 861م، واسمه الفتح بن خاقان بن أحمد بن غرطوج، أبو محمد؛ ويصفه بأنه أديب شاعر فصيح، في نهاية الفطنة والذكاء، فارسي الأصل من أبناء الملوك. اتخذه المتوكل العباسي أخاً له واستوزره وجعل له إمارة الشام على أن ينيب عنه، وكان يقدمه على جميع أهله وولده. واجتمعت له خزانة كتب حافلة من أعظم الخزائن، وألف كتاباً سماه «اختلاف الملوك» وكتاباً في «الصيد والجوارح» وكتاب «الروضة والزهر». وقتل مع المتوكل. ويضيف الزركلي أنه غير الفتح بن محمد صاحب «القلائد». {cite:al-aalam vol. 5 p. 133}

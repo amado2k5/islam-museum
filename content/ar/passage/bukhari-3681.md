@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 مصدره [[work/sahih-al-bukhari|صحيح البخاري]]. يذكر [[person/umar-ibn-al-khattab|عمر بن الخطاب]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/sahih-al-bukhari|صحيح البخاري]]، ومرجعه في سجلاته 3681. {cite:sahih-al-bukhari 3681} ويصنفه سجل المتحف بأنه حديث أو أثر. {cite:sahih-al-bukhari 3681} ونصه في سجل المتحف مقروء آليا من نسخة مصورة للكتاب. {cite:sahih-al-bukhari 3681}

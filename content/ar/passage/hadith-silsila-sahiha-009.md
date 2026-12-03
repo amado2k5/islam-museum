@@ -1,0 +1,8 @@
+---
+id: passage/hadith-silsila-sahiha-009
+lang: ar
+source_lang: ar
+translators: []
+---
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/silsilat-al-ahadith-al-sahiha|سلسلة الأحاديث الصحيحة وشيء من فقهها وفوائدها]]، ومرجعه في سجلاته 762. {cite:silsila-sahiha-maarif-v1 762} ويصنفه سجل المتحف بأنه مقطع من كتاب. {cite:silsila-sahiha-maarif-v1 762}

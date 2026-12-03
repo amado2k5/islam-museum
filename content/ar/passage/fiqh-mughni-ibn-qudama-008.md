@@ -1,0 +1,8 @@
+---
+id: passage/fiqh-mughni-ibn-qudama-008
+lang: ar
+source_lang: ar
+translators: []
+---
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/al-mughni|المغني]]، ومرجعه في سجلاته 876. {cite:mughni-ibn-qudama 876} ويصنفه سجل المتحف بأنه مقطع من كتاب. {cite:mughni-ibn-qudama 876}

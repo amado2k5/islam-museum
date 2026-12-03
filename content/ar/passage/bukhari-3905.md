@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 مصدره [[work/sahih-al-bukhari|صحيح البخاري]]. يذكر [[event/hijra-departure|ليلة الخروج في الهجرة]]، و[[event/hijra|الهجرة النبوية]]، و[[person/abu-bakr|أبو بكر الصديق]]، و[[person/aisha|عائشة بنت أبي بكر]]، و[[person/muhammad|محمد]]، و[[place/medina|المدينة المنورة]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/sahih-al-bukhari|صحيح البخاري]]، ومرجعه في سجلاته 3905. {cite:sahih-al-bukhari 3905} ويصنفه سجل المتحف بأنه حديث أو أثر. {cite:sahih-al-bukhari 3905} ونصه في سجل المتحف مقروء آليا من نسخة مصورة للكتاب. {cite:sahih-al-bukhari 3905}

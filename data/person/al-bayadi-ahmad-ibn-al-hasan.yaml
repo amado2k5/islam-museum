@@ -3,10 +3,12 @@ class: person
 label: { ar: "البياضي أحمد بن الحسن", en: "Al-Bayadi, Ahmad ibn al-Hasan", fr: "Al-Bayadi, Ahmad ibn al-Hasan", es: "Al-Bayadi, Ahmad ibn al-Hasan", ur: "البیادی، احمد بن الحسن" }
 names:
   - { kind: full, lang: ar, value: "كمال الدين أحمد بن الحسن بن يوسف البياضي الرومي الحنفي" }
+  - { kind: alternate, lang: ar, value: "أحمد بن حسن بن سنان الدين البياضي" }
 gender: male
 roles: [scholar]
 traditions: [sunni]
-died: { edtf: "1687", hijri: "1098", calendar: julian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
+born: { edtf: "1634", hijri: "1044", calendar: julian, precision: year, status: tradition, sources: [source/al-aalam] }
+died: { edtf: "1687", hijri: "1098", calendar: julian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba, source/al-aalam] }
 summary:
   ar: "عالم حنفي من أصول رومية، ينتسب إلى بسنا، ولقب بكمال الدين."
   en: "A Hanafi scholar of Rumi origin, linked to Bosnia, known as Kamal al-Din."
@@ -21,7 +23,7 @@ periods: [period/gunpowder-empires]
 regions: [anatolia-balkans]
 story_roles:
   - { role: scholar, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
-sources: [source/mawsuat-a3lam-ulama-adaba]
+sources: [source/mawsuat-a3lam-ulama-adaba, source/al-aalam]
 status:
   review: published
   completeness: 3

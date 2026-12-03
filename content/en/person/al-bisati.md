@@ -1,9 +1,18 @@
 ---
 id: person/al-bisati
 lang: en
-source_lang: fr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-02, source: content/fr/person/al-bisati.md}
+source_lang: ar
+translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+provenance: { generated_by: "Claude Code subagent (prose-gaps verifier)", model: claude-sonnet-5-5, run: prose-gaps-vast-41, source: "Ibn al-Imad, Shadharat al-Dhahab, vol. 9 pp. 356-357" }
 ---
-## Shams al-Din al-Bisati
-The great judge Shams al-Din al-Bisati, a Maliki grammarian born in jumada I 760 H in Bassat, settled in Egypt, where he studied many disciplines. A remarkable student from his youth, he gained a growing reputation and excelled in the rational sciences, Arabic grammar, rhetoric, eloquence, and the two foundations of jurisprudence; he wrote on these subjects and on jurisprudence. He lived for a long time in hardship, sleeping on reed covers. Then his fortune changed: he was appointed to teach Maliki law at the college of Jamal al-Din al-Ustadar, then to head the mausoleum of al-Malik al-Nasir, then to teach at the Barquqiyya and the Shaykhuniyya. He replaced his cousin as judge and, in 823 H, was appointed chief justice of Egypt. He held this position for twenty years without ever being dismissed. He had heard al-Taqi al-Baghdadi and others, but paid them little attention. His works include "al-Mughni" in jurisprudence, "Shifa' al-Ghalil" on Sheikh Khalil's abridgment, a commentary on Ibn al-Hajib's Far'i, a gloss on al-Mutawwal, glosses on al-Matali's commentary by al-Qutb, a gloss on al-Mawaqif by al-Adud, notes on al-Tawali' by al-Baydawi, and an introduction to the foundations of religion. Several eminent scholars of the time studied under him, including Sheikh and Imam al-Shamni and the chief judge Muhyi al-Din al-Maliki, judge of Mecca. He died of colic on 12 Ramadan 842 H, and heavy rain fell after his burial. He died in Cairo {cite:shadharat-dhahab p. 245-246}.
+## Overview
+Ibn al-Imad lists, among the deaths of 842 AH, the chief judge Shams al-Din Abu Abd Allah Muhammad ibn Ahmad ibn Uthman ibn Nu'aym ibn Muhammad ibn Hasan ibn Ghannam al-Bisati, a Maliki and a grammarian. {cite:shadharat-dhahab vol. 9 pp. 356-357}
+
+## Life
+Quoting al-Suyuti, Ibn al-Imad says that he was born in Jumada I 760 AH at Bisat and moved to Egypt, where he worked a great deal in several disciplines. He was the prodigy among the students in his youth, his affair became known and his fame spread, and he excelled in the rational sciences, Arabic, rhetoric (ma'ani and bayan) and the two usul; he wrote on these and on law. {cite:shadharat-dhahab vol. 9 p. 357} He lived for a long time in hardship, so that he slept on cane husks. Then his fortune turned: he was appointed to teach the Malikis at the school of Jamal al-Din the Ustadar, then shaykh of the tomb of al-Malik al-Nasir, then teacher at the Barquqiyya and the Shaykhuniyya, and he deputised in judging for his cousin. {cite:shadharat-dhahab vol. 9 p. 357} He became judge in Egypt in 823 AH and held the post for twenty years without being dismissed. {cite:shadharat-dhahab vol. 9 p. 357} He had heard hadith from al-Taqi al-Baghdadi and others but paid it little attention. {cite:shadharat-dhahab vol. 9 p. 357}
+
+## Works and students
+His works include al-Mughni on law; Shifa' al-Ghalil, an abridgement of Khalil; a commentary on Ibn al-Hajib's Far'i; a gloss on al-Mutawwal; a gloss on al-Qutb's commentary on al-Matali'; a gloss on al-Adud's al-Mawaqif; notes on al-Baydawi's al-Tawali'; and an introduction to the foundations of religion. {cite:shadharat-dhahab vol. 9 p. 357} A group of leading scholars of the age studied under him, among them the imam al-Shumunni and the chief judge Muhyi al-Din al-Maliki, judge of Mecca. {cite:shadharat-dhahab vol. 9 p. 357}
+
+## Death
+He died of colic on the twelfth of Ramadan, and heavy rain fell after his burial; Ibn al-Imad adds that his death was at Cairo. {cite:shadharat-dhahab vol. 9 p. 357}

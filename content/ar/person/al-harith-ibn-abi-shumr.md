@@ -1,14 +1,17 @@
 ---
 id: person/al-harith-ibn-abi-shumr
 lang: ar
-source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/al-harith-ibn-abi-shumr.md}
+source_lang: ar
+translators: []
+provenance: { generated_by: "Claude Code subagent (prose-gaps verifier)", model: claude-sonnet-5-5, run: prose-gaps-vast-42, source: "الزركلي، الأعلام، ج2 ص155؛ المسعودي، مروج الذهب" }
 ---
 ## نظرة عامة
-الحارث بن أبي شمر الغساني، الذي كان حكمه على سوريا في ذلك الوقت [[person/muhammad|محمد بن عبد الله]] أرسل عندما دعاه النبي إلى الإسلام، حسب "مروج الذهب". {cite:muruj-al-dhahab p.426-427}
+الحارث بن أبي شمر الغساني، كان ملكه على الشام حين بعث النبي محمد بن عبد الله، كما في «مروج الذهب». {cite:muruj-al-dhahab p.426-427}
 
-## زيارة حسن
-[[person/hassan-ibn-thabit|حسن بن ثابت]] زاره في سوريا، وكان النعمان بن المنذر، ملك اللحمي في الحيرة، منافسه. قال له حسن إنه سمع أنه يفضل النعمان عليه، فأعطى الحارث ردا معروفا يستند إلى قوله إن مؤخرة عنقه أفضل من وجه النعمان. يصف المسعودي الرواية بأنها مشهورة. {cite:muruj-al-dhahab p.426-427}
+## زيارة حسان
+ذكر عدة من الإخباريين أن [[person/hassan-ibn-thabit|حسان بن ثابت]] الأنصاري زار الحارث بالشام، وكان النعمان بن المنذر اللخمي ملك الحيرة يساميه. فقال له الحارث: يا ابن الفريعة، لقد نبئت أنك تفضل النعمان علي، فقال حسان: وكيف أفضله عليك، فوالله لقفاك أحسن من وجهه. فقال الحارث إن هذا لا يسمع إلا في شعر، فأنشد حسان أبياتاً في ذلك. {cite:muruj-al-dhahab p.426-427}
 
-انظر أيضا [[person/al-harith-ibn-abi-shamir|الحارث بن أبي شامير العراج]]. هل هما شخص واحد؟ هذا يحتاج إلى مصدر إضافي.
+انظر أيضاً [[person/al-harith-ibn-abi-shamir|الحارث بن أبي شمر الأعرج]]. هل هما شخص واحد؟ هذا يحتاج إلى مصدر إضافي.
+
+## عند الزركلي
+للزركلي ترجمة للحارث بن أبي شمر الغساني، سنيه من ⁦(مجهولة)⁩ إلى 8هـ الموافقة 630م. ويقول إنه من أمراء غسان في أطراف الشام، كانت إقامته بغوطة دمشق، وأدرك الإسلام فأرسل إليه النبي كتاباً مع شجاع بن وهب، ومات في عام فتح مكة. {cite:al-aalam vol. 2 p. 155} ويوافق هذا قول المسعودي إن ملكه كان حين بعث النبي. وتاريخ وفاة هذا السجل، 628م، مأخوذ من مصدر آخر ⁦(7هـ)⁩، وفي صفحة [[person/al-harith-ibn-abi-shamir|الحارث بن أبي شمر]] أخبار أخرى لا يذكرها الزركلي في ترجمته.
