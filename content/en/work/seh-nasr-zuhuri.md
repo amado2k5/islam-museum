@@ -2,21 +2,15 @@
 id: work/seh-nasr-zuhuri
 lang: en
 source_lang: ar
-translators: ["Claude Code (OCR-harvest worker I), claude-opus-5-5"]
-status:
-  review: published
-provenance:
-  generated_by: "Claude Code (OCR-harvest worker I)"
-  model: claude-opus-5-5
-  run: ocr-harvest-2026-11-04
-  source: "source/zebrowski-deccani-painting-1983 scan pp. 67, 68, 69, 155"
-  translator_of: content/ar/work/seh-nasr-zuhuri.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/seh-nasr-zuhuri.md}
 ---
-## Summary
-The Seh Nasr is [[person/zuhuri|Zuhuri]]'s major work at Bijapur: a trilogy of the Nauras, a Persian preface to the sultan's [[work/kitab-i-nauras|Urdu book]] of the same name; the Gulzar-i Ibrahim (The Rose Garden of Abraham); and the Khwan-i Khalil (The Table of the Friend of God). The first two praise the sultan's character and accomplishments; the third gives valuable information on his courtiers. {cite:zebrowski-deccani-painting-1983 p. 67}
+## Ringkasan
+Karya "Three Prose" [[person/zuhuri|tampak]] The Greatest in Bijapur: Trilogi dari 'Nawras,' pengantar bahasa Persia untuk [[work/kitab-i-nauras|Kitab Sultan Urdu]] Dengan nama yang sama, 'Gulzar Ibrahim' (Rawdat Ibrahim), dan 'Juan Khalil' (Meja Hebron). Dua yang pertama memuji karakter dan bakat Sultan, sementara yang ketiga memberikan informasi berharga tentang para pria di istananya. {cite:zebrowski-deccani-painting-1983 p. 67}
 
-## Content
-In the Nauras Zuhuri presents [[person/ibrahim-adil-shah-ii|Ibrahim]] as a skilled musician, painter and calligrapher and a tireless patron who sent messengers across the world for skilled men and built at Nauraspur, a suburb of Bijapur, a residence for musicians. The Gulzar-i Ibrahim lists his nine virtues, borrowing the story of Abraham for whom the fire became a garden; the Khwan-i Khalil likens the court to the Friend's table and names six courtiers: the chief minister Shah Nawaz Khan, a mathematician; the poet Malik Qumi; the calligrapher Hazrat Shah Khalilullah; the painter [[person/farrukh-husain|Farrukh Husain]]; the wit Mullah Haidar Zehri; and Zuhuri himself. {cite:zebrowski-deccani-painting-1983 p. 68}
+## Dijamin
+Dalam 'Seagull' yang menggambarkan penampilan saya [[person/ibrahim-adil-shah-ii|Ibrahim]] Seorang musisi, fotografer, dan kaligrafer yang terampil dan tanpa lelah memelihara seni, ia mengirim utusannya ke seluruh dunia mencari keahlian, dan membangun rumah untuk musisi di Nurspur, sebuah pinggiran kota Bijapur. Gulzar Ibrahim menyebutkan sembilan kebajikannya, meminjam kisah Ibrahim Sang Sahabat Tuhan, yang bagi siapa api menjadi taman. Ia membandingkan istana dengan meja Hebron, menyebut enam orangnya: wazir Shah Nawaz Khan sang atlet, penyair Malik Qummi, kaligrafer Hazrat Shah Khalilullah, dan fotografer [[person/farrukh-husain|Farkh Hussein]], dan Mulla Haidar Zuhri yang cerdas, serta Zahouri sendiri. {cite:zebrowski-deccani-painting-1983 p. 68}
 
-## Value for art history
-Mark Zebrowski notes that Deccani literature, like its painting, is idealised and gives little factual data, the Khwan-i Khalil praising in metaphor rather than recording. {cite:zebrowski-deccani-painting-1983 p. 155} Yet from Zuhuri's lines on Farrukh Husain he infers that the painter led the royal workshop and that some painters in Islamic India held very high standing. {cite:zebrowski-deccani-painting-1983 p. 69}
+## Nilainya bagi sejarah seni
+Mark Zabrowski mencatat bahwa sastra Dicken, seperti citra Dicken, bersifat idealis dan hampir tidak menyajikan fakta, dan bahwa Juan Khalil memuji metafora daripada sejarah faktual. {cite:zebrowski-deccani-painting-1983 p. 155} Namun, dari deskripsi Zuhuri tentang Farkh Hussain disimpulkan bahwa ia adalah profesor di studio kerajaan, dan status beberapa fotografer di India Islam sangat tinggi. {cite:zebrowski-deccani-painting-1983 p. 69}

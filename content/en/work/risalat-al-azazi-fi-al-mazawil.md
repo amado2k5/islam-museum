@@ -2,20 +2,14 @@
 id: work/risalat-al-azazi-fi-al-mazawil
 lang: en
 source_lang: ar
-translators: ["Claude Code (OCR-harvest worker I), claude-opus-5-5"]
-status:
-  review: published
-provenance:
-  generated_by: "Claude Code (OCR-harvest worker I)"
-  model: claude-opus-5-5
-  run: ocr-harvest-2026-11-04
-  source: "source/bibalex-azhar-astronomy-manuscripts-2006 scan pp. 18, 19"
-  translator_of: content/ar/work/risalat-al-azazi-fi-al-mazawil.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/risalat-al-azazi-fi-al-mazawil.md}
 ---
-## Summary
-The Bibliotheca Alexandrina book calls this one of the late works in the history of astronomy, written as an accessible guide to the lines of *fadl al-da'ir* (hour-angle) and the afternoon-prayer arcs; it has an introduction, two chapters and a conclusion, the first section explaining how to derive the azimuths of *fadl al-da'ir* with the almucantar quadrant. {cite:bibalex-azhar-astronomy-manuscripts-2006 p. 18}
+## Ringkasan
+Bibliotheca Alexandrina menyatakan bahwa risalah ini adalah salah satu karya terbaru dalam astronomi, dirancang agar mendekati aksara Fadl al-Dair dan lengkungan era tersebut. Buku ini mencakup pengantar, dua bab, dan penutup. Bab pertamanya membahas ekstraksi jumlah Fadl al-Dair dalam Quadra' al-Maqntir. {cite:bibalex-azhar-astronomy-manuscripts-2006 p. 18}
 
-## Contents
-- It gives a practical method for making the instrument called *basita* with a needle housing (compass), used according to the book to find the qibla direction of towns. {cite:bibalex-azhar-astronomy-manuscripts-2006 p. 18} {cite:bibalex-azhar-astronomy-manuscripts-2006 p. 19}
-- The author says he made a practical test of the line in 1282 AH; the treatise includes tables, among them the circle drawn around an instrument to give correct mihrab directions. {cite:bibalex-azhar-astronomy-manuscripts-2006 p. 18}
-- The Azhar copy (no. 497/71517) was copied by Ali Mayyas al-Shafi'i al-Bayyumi al-Ahmadi in 1302 AH, 19 folios. {cite:bibalex-azhar-astronomy-manuscripts-2006 p. 18}
+## Isinya
+- Buku ini memuat metode praktis untuk membuat mesin 'bastisa' dengan bezel jarum (kompas), dan menurut buku, digunakan untuk mengidentifikasi ceruk negara. {cite:bibalex-azhar-astronomy-manuscripts-2006 p. 18} {cite:bibalex-azhar-astronomy-manuscripts-2006 p. 19}
+- Penulis menyebutkan bahwa ia melakukan eksperimen praktis untuk mengamati aksara pada tahun 1282 H, yang mencakup tabel seperti lingkaran yang digambar mengelilingi salah satu instrumen untuk menentukan orientasi mihrab yang benar. {cite:bibalex-azhar-astronomy-manuscripts-2006 p. 18}
+- Salinan Al-Azhar (No. 497/71517) disalin oleh Ali Mayas al-Shafi'i al-Bayoumi al-Ahmadi pada tahun 1302 H, dalam 19 folio. {cite:bibalex-azhar-astronomy-manuscripts-2006 p. 18}

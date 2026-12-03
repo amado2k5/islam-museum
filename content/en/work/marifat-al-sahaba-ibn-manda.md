@@ -2,9 +2,10 @@
 id: work/marifat-al-sahaba-ibn-manda
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/marifat-al-sahaba-ibn-manda.md}
 ---
-## Overview
-Abu Bakr Ibn Manda al-Isfahani's book on the names of the Companions. It is the earliest of the four works on knowing the Companions. {cite:kashf-zunun-furqan p.398}
+## Ringkasan
+Kitab Abu Bakr ibn Manda al-Isfahani tentang nama-nama Para Sahabat. Ini adalah buku tertua dari empat buku yang disusun tentang pengetahuan para Sahabat. {cite:kashf-zunun-furqan p.398}
 
-Abu Musa al-Madini added a supplement to it. Ibn al-Athir surveyed it in "Usd al-Ghaba" and gave it the mark (d). {cite:kashf-zunun-furqan p.398}
+Abu Musa al-Madini ditambahkan ke dalamnya, dan Ibn al-Athir menyelidikinya dalam 'Asad al-Ghabah' dan memberinya tanda (D). {cite:kashf-zunun-furqan p.398}

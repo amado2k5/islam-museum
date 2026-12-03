@@ -2,13 +2,14 @@
 id: work/letter-of-musaylima-to-the-prophet
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/letter-of-musaylima-to-the-prophet.md}
 ---
 ## Overview
-A short letter that [[person/musaylima|Musaylima]] sent to the Prophet with two messengers at the end of the tenth year AH. See [[event/musaylimas-letter-and-the-prophets-reply|Musaylima's letter and the Prophet's reply]]. {cite:ibn-hisham-saqqa 4/247}
+SMS [[person/musaylima|Musaylimah]] Ia dikirim kepada Nabi bersama dua utusan pada akhir tahun kesepuluh H. Lihat [[event/musaylimas-letter-and-the-prophets-reply|Surat Musaylimah dan Jawaban Nabi]]. {cite:ibn-hisham-saqqa 4/247}
 
-## Its text
-"From Musaylima, Messenger of God, to Muhammad, Messenger of God: peace be upon you. To proceed: I have been made a partner with you in the matter, and to us is half the earth and to Quraysh is half the earth; but Quraysh are a people who transgress." {cite:ibn-hisham-saqqa 4/247}
+## Teks
+"Dari Musaylimah, Rasulullah, kepada Muhammad, Rasulullah: Salam sejahtera ke atas kamu. Saya lanjutkan: Engkau telah menjadikan saya mitra dalam hal ini, dan kami memiliki setengah tanah, dan Quraisy memiliki setengah tanah; tetapi Quraisy adalah bangsa yang korup." {cite:ibn-hisham-saqqa 4/247}
 
-## The reply
-The Prophet replied: "From Muhammad, Messenger of God, to Musaylima the liar: peace be upon whoever follows the guidance. To proceed: the earth belongs to God; He gives it as an inheritance to whomever of His servants He wills, and the final outcome is for the God-fearing." {cite:ibn-hisham-saqqa 4/247} The book "Al-Rahiq al-Makhtum" gives the letter and the reply in much the same words. {cite:mubarakpuri-raheeq p.452}
+## Balas
+Nabi menjawab: "Dari Muhammad, Rasulullah, kepada Musaylimah si Pembohong: Salam sejahtera atas mereka yang mengikuti petunjuk. Mari kita mulai: Tanah ini milik Allah; Dia memberikannya sebagai warisan kepada siapa pun yang Dia kehendaki di antara hamba-Nya, dan siapa pun yang Dia kehendaki, hasil akhirnya adalah bagi pertapa itu." {cite:ibn-hisham-saqqa 4/247} Buku "The Sealed Man" menyampaikan pesan dan tanggapan dengan kata-kata yang sangat mirip. {cite:mubarakpuri-raheeq p.452}

@@ -2,18 +2,12 @@
 id: work/risala-fi-dairat-al-muaddil
 lang: en
 source_lang: ar
-translators: ["Claude Code (OCR-harvest worker I), claude-opus-5-5"]
-status:
-  review: published
-provenance:
-  generated_by: "Claude Code (OCR-harvest worker I)"
-  model: claude-opus-5-5
-  run: ocr-harvest-2026-11-04
-  source: "source/bibalex-azhar-astronomy-manuscripts-2006 scan pp. 24, 25"
-  translator_of: content/ar/work/risala-fi-dairat-al-muaddil.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/risala-fi-dairat-al-muaddil.md}
 ---
-## Summary
-*Risala fi da'irat al-mu'addil* (al-Azhar Library no. 533/88225) by Abd al-Aziz al-Wafa'i concerns an instrument he devised in the fifteenth century, which according to the book astronomers class as a multi-purpose instrument; its name literally means "the equatorial circle". {cite:bibalex-azhar-astronomy-manuscripts-2006 p. 24} {cite:bibalex-azhar-astronomy-manuscripts-2006 p. 25}
+## Ringkasan
+"Risalah tentang Lingkaran Setara" (Perpustakaan Al-Azhar No. 533/88225) oleh Abdul Aziz Al-Wafa'i, dalam sebuah perangkat yang ditemukan pada abad kelima belas M, yang menurut buku tersebut diklasifikasikan oleh para astronom sebagai "instrumen astronomi" atau instrumen serbaguna, yang secara harfiah berarti "lingkaran ekuator." {cite:bibalex-azhar-astronomy-manuscripts-2006 p. 24} {cite:bibalex-azhar-astronomy-manuscripts-2006 p. 25}
 
-## The instrument
-It consists of a semicircular frame fixed at the ends of its diameter to a horizontal base, which can be set parallel to the celestial equator at any latitude, with a sighting device mounted radially on the frame, so that the hour-angle of any body whose declination is less than the obliquity of the ecliptic can be measured; the base carries lines giving the qibla for different places. {cite:bibalex-azhar-astronomy-manuscripts-2006 p. 25} It attracted commentaries, among them *al-Mufassal fi da'irat al-mu'addil* by Abu al-Fath al-Sufi al-Misri. {cite:bibalex-azhar-astronomy-manuscripts-2006 p. 25} The Azhar copy, from the "Turkish gifts" collection, has five folios. {cite:bibalex-azhar-astronomy-manuscripts-2006 p. 25}
+## Mesin
+Alat ini terdiri dari inkubator setengah lingkaran yang dipasang di kedua ujung diameternya pada dasar horizontal, yang dapat ditempatkan sejajar dengan khatulistiwa langit di setiap lintang manapun, dan perangkat bidik optik yang dipasang pada inkubator, memungkinkan sudut objek dengan inklinasi kurang dari kemiringan zodiak diukur, dengan garis-garis di dasarnya mengarah ke Qibla di lokasi berbeda. {cite:bibalex-azhar-astronomy-manuscripts-2006 p. 25} Ia memiliki komentar, termasuk 'Al-Mufassal fi Da'ir al-Mu'adal' oleh Abu al-Fath al-Sufi al-Masri. {cite:bibalex-azhar-astronomy-manuscripts-2006 p. 25} Dan salinan Perpustakaan Mahdat Turki karya Al-Azhar, dalam lima folio. {cite:bibalex-azhar-astronomy-manuscripts-2006 p. 25}

@@ -2,21 +2,22 @@
 id: work/lamaat-al-tanqih-sharh-mishkat
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/lamaat-al-tanqih-sharh-mishkat.md}
 ---
-## Summary
-*Lam'at al-tanqih fi sharh Mishkat al-masabih* is a commentary by Abd al-Haq al-Dihlawi al-Hanafi (d. 1052 AH) on *Mishkat al-masabih* of al-Khatib al-Tibrizi ([[person/abd-al-haqq-dihlawi|his biography]]). {cite:lamaat-tanqih-dar-al-nawader-vol9 p. 1}
+## Ringkasan
+"Lum'at al-Tanqih fi Sharh Mishkat al-Masabih" oleh Abd al-Haq al-Dihlawi al-Hanafi (wafat 1052 H), yang merupakan komentar atas "Mishkat al-Masabih" oleh al-Khatib al-Tabrizi ([[person/abd-al-haqq-dihlawi|Terjemahannya]]). {cite:lamaat-tanqih-dar-al-nawader-vol9 p. 1}
 
-## Volume nine
-Volume nine covers several chapters of the *Mishkat*. They include a section on miracles (scan page 494), a section on the "tajrid" (abstraction) figure (page 551), and sections on Qur'anic verses, such as "The Book of God is a rope stretched from heaven to earth" (page 708). On pages 775 and 780 the commentary turns to the writing down of revelation and to the Prophet's letter to the polytheists of Mecca. {cite:lamaat-tanqih-dar-al-nawader-vol9 p. 494}, {cite:lamaat-tanqih-dar-al-nawader-vol9 p. 551}, {cite:lamaat-tanqih-dar-al-nawader-vol9 p. 708}, {cite:lamaat-tanqih-dar-al-nawader-vol9 p. 775}
+## Volume Sembilan
+Jilid kesembilan mencakup berbagai bab Mishkat, termasuk bab tentang mukjizat di halaman 494, bab tentang abstraksi pada halaman 551, dan bab tentang ayat-ayat Kitab seperti "Kitab Allah adalah tali yang direntangkan dari langit ke bumi" pada halaman 708. Pada halaman 775 dan 780, komentar berhenti pada penulisan wahyu dan tulisan Nabi kepada para politeis di Mekah. {cite:lamaat-tanqih-dar-al-nawader-vol9 p. 494}، {cite:lamaat-tanqih-dar-al-nawader-vol9 p. 551}، {cite:lamaat-tanqih-dar-al-nawader-vol9 p. 708}، {cite:lamaat-tanqih-dar-al-nawader-vol9 p. 775}
 
-## Edition
-The volume was published by Dar al-Nawader in Damascus. The title page says it was printed at the expense of Shaykh Sultan ibn Zayed Al Nahyan, representative of the ruler of the United Arab Emirates. The copyright pages give the publisher's offices in Damascus, Beirut, Kuwait and Tunis. {cite:lamaat-tanqih-dar-al-nawader-vol9 p. 1}, {cite:lamaat-tanqih-dar-al-nawader-vol9 p. 4}
+## Temperament
+Buku ini dicetak oleh Dar Al-Nawadir di Damaskus, dan halaman judul menyatakan bahwa volume tersebut dicetak dengan biaya Yang Mulia Sheikh Sultan bin Zayed Al Nahyan, Perwakilan Yang Mulia di Uni Emirat Arab. Halaman hak bertuliskan nama dan pusat rumah. {cite:lamaat-tanqih-dar-al-nawader-vol9 p. 1}، {cite:lamaat-tanqih-dar-al-nawader-vol9 p. 4}
 
-## A later study of the book
-A study by Sayyid Abd al-Majid al-Ghawri in *al-Hadith*, a refereed journal, no. 11 (Ramadan 1437 AH / June 2016), introduces Abd al-Haq al-Dihlawi and his works, then studies the *Lam'at* as hadith scholarship. {cite:al-hadith-journal-11-ghawri-2016 p. 1}
+## Studi Kontemporer tentang Buku
+Majalah Al-Hadith, edisi 11 (Ramadan 1437 AH / Juni 2016 M), menerbitkan studi oleh Sayyid Abdul Majid Al-Ghouri tentang Abdul Haq Al-Dihlawi dan bukunya "Glimmers of Tanqih," memperkenalkan penulis, kemudian meninjau karya-karyanya, dan kemudian mempelajari buku dari perspektif keahlian hadis. {cite:al-hadith-journal-11-ghawri-2016 p. 1}
 
-The study says that al-Dihlawi was born in Delhi in Muharram 958 AH (January 1551), was raised there under the religious upbringing of his father Sayf al-Din, and died in Delhi on 21 Rabi' I 1052 AH, aged about ninety-four. {cite:al-hadith-journal-11-ghawri-2016 p. 2}, {cite:al-hadith-journal-11-ghawri-2016 p. 6}
+Studi tersebut menyebutkan bahwa al-Dihlawi lahir pada Muharram 958 H (Januari 1551 M) di Delhi, tempat ia dibesarkan secara religius oleh ayahnya Saif al-Din, dan bahwa ia meninggal pada 21 Rabi al-Awwal 1052 H di Delhi pada usia sekitar sembilan puluh empat tahun. {cite:al-hadith-journal-11-ghawri-2016 p. 2}، {cite:al-hadith-journal-11-ghawri-2016 p. 6}
 
-## A note on the source
-The editors' names on the title page are not legible in the OCR and are not recorded. The author's birth year is hard to read on the title page and has not been converted; it needs checking against the printed book. Page numbers are scan pages. {cite:lamaat-tanqih-dar-al-nawader-vol9 p. 1}
+## Catatan tentang sumber
+Nama-nama editor di halaman judul tidak dapat dibaca dalam OCR dan belum dicatat. Tahun lahir penulis sulit dibaca di halaman judul, sehingga tidak dihitung sebagai transliterasi dan memerlukan konfirmasi dari buku cetak. Nomor halaman adalah nomor halaman yang dipindai. {cite:lamaat-tanqih-dar-al-nawader-vol9 p. 1}

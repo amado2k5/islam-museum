@@ -2,10 +2,11 @@
 id: work/salma-bint-attab-verses-on-banu-al-anbar
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/salma-bint-attab-verses-on-banu-al-anbar.md}
 ---
 ## Overview
-Two verses that Ibn Ishaq gives after the account of the captivity of [[group/banu-al-anbar|Banu al-Anbar]] in [[event/sariyya-of-uyayna-to-banu-tamim|the expedition of Uyayna ibn Hisn]], in the words of [[person/salma-bint-attab|Salma bint Attab]]. {cite:ibn-hisham-saqqa 4/270} Their sense is that Adi ibn Jundub, a clan of Banu al-Anbar in Ibn Hisham's account, fell into a steep and dangerous pit of trouble, and that enemies surrounded him from every side while his honour and his fortune were absent from him. {cite:ibn-hisham-saqqa 4/270} The museum gives the sense here rather than the text; the text is read in the edition.
+Dua ayat yang disampaikan oleh Ibn Ishaq setelah menceritakan masa penawanan [[group/banu-al-anbar|Bani Al Anbar]] dalam [[event/sariyya-of-uyayna-to-banu-tamim|Misi Uyayna bin Hisn]], dalam kata-kata [[person/salma-bint-attab|Salma bint Attab]]. {cite:ibn-hisham-saqqa 4/270} Ia percaya bahwa Uday ibn Jundub, salah satu suku Banu Anbar menurut catatan Ibn Hisham, terjerumus ke dalam lubang masalah yang parah dan berbahaya, dan bahwa musuh-musuh mengelilinginya dari segala arah sementara kehormatan dan kekayaannya hilang. {cite:ibn-hisham-saqqa 4/270} Di sini, museum memberikan makna alih-alih teks; teks dibaca dalam edisi.
 
-## In context
-The two verses come between a list of those of Banu al-Anbar who were killed and taken captive, and the verses of [[person/farazdaq|al-Farazdaq]] that Ibn Hisham gives about [[person/al-aqra-ibn-habis|al-Aqra ibn Habis]] and his release of the captives. The first is a lament for the defeated, and the second is praise for the intercessor. {cite:ibn-hisham-saqqa 4/270}
+## Dalam konteks
+Kedua ayat tersebut berada di antara daftar orang yang dibunuh dan ditangkap dari Banu Anbar, dan di antara bait-bait tersebut [[person/farazdaq|Al-Farazdaq]] Yang disebutkan oleh Ibn Hisham [[person/al-aqra-ibn-habis|Al-Aqraa bin Habis]] Dan pembebasan tahanan. Yang pertama adalah elegi untuk yang kalah, dan yang kedua adalah pujian untuk perantara. {cite:ibn-hisham-saqqa 4/270}
