@@ -2,19 +2,19 @@
 id: work/al-sullam-al-munawraq
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/work/al-sullam-al-munawraq.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/work/al-sullam-al-munawraq.md}
 ---
 
 ## Résumé
-Al-Sullam al-Munawraq dans la science de la logique par Abd al-Rahman al-Akhdari (d. 983 H) — un poème didactique de cent quarante-quatre lignes rajaz rassemblant les divisions du discours, le simple et le composé, les conceptions et les assentiments, les syllogismes et les preuves ; le premier texte de logique des écoles {cite:al-mutun-al-ilmiyya-azhar} {cite:al-aalam}.
+Al-Sulam Al-Manaqaq fi 'Ilm al-Mantiq d'Abd al-Rahman al-Akhdari (mort en 983 H) — Poésie pédagogique de cent quarante vers, combinant la division du langage, simple et composé, concepts et accords, syllabes et démonstrations ; le premier texte logique pour les écoles {cite:al-mutun-al-ilmiyya-azhar} {cite:al-aalam}.
 
-## L'auteur
-المؤلف: الأخضري المالكي الجزائري صاحب متن الآجرومية المشهور? لا — الآجرومية لابن آجروم، والأخضري صاحب السلم ومتن مذهب مالك.
+## Auteur
+Auteur : Al-Akhdari al-Maliki al-Jaza'iri, auteur du célèbre texte al-Ajurrumiyyah ? Non. — al-Ajurrumiyyah d'Ibn Ajurrum, et al-Akhdari, auteur des textes scolaires d'al-Sulam et Malik.
 
-## Commentaires et enseignement
-عليه شروح منها شرح المؤلف وشرح الدمنهوري وشرح الملاوان {cite:al-mutun-al-ilmiyya-azhar}.
+## Commentaire et enseignement
+Il a des commentaires incluant le commentaire de l'auteur, le commentaire d'Al-Damanhouri et celui de Malawan. {cite:al-mutun-al-ilmiyya-azhar}.
 
 ## Pour les jeunes visiteurs
-Al-Sullam al-Munawraq est le manuel de base de la logique classique.
+La véritable rationalité est une preuve aniniste en logique classique.
 

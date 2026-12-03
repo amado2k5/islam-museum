@@ -2,27 +2,27 @@
 id: work/allah-wal-insan
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
 status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/work/allah-wal-insan.md}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/work/allah-wal-insan.md}
 ---
 ## Résumé
-Allah wa-l-Insan (« Dieu et l’Homme ») est un livre de [[person/mostafa-mahmoud|Mostafa Mahmoud]], publié sous le numéro 113 de la série Kutub li-l-Jami' par Dar al-Jumhuriyya en mars 1957, et illustré par l’artiste Jamal Kamil. {cite:mm-allah-wal-insan-1957 p. 1} {cite:mm-allah-wal-insan-1957 p. 3} {cite:mm-allah-wal-insan-1957 p. 4} C’est l’un de ses premiers ouvrages et il figure en tête de la liste de ses œuvres dans Rihlati min al-Shakk ila al-Iman. {cite:mm-rihla-min-al-shakk-maarif p. 91}
+« Dieu et l'homme » est un livre [[person/mostafa-mahmoud|Mostafa Mahmoud]] Le numéro 113 de la série « Livres pour tous » a été publié par Al-Gomhuria Publishers en mars 1957, illustré par l'artiste Gamal Kamel. {cite:mm-allah-wal-insan-1957 p. 1} {cite:mm-allah-wal-insan-1957 p. 3} {cite:mm-allah-wal-insan-1957 p. 4} C'est l'un de ses premiers livres, et dans sa liste d'œuvres dans « Mon voyage du doute à la foi », il figure en tête de liste. {cite:mm-rihla-min-al-shakk-maarif p. 91}
 
-## La page « Cet auteur »
-Une page en préface présente l'auteur : son diplôme de médecine obtenu à Qasr al-Aini en 1953, son activité d'écrivain depuis 1947, son travail de journaliste et son analyse du « problème des religions » dans Rose al-Yusuf. {cite:mm-allah-wal-insan-1957 p. 5} L'ouvrage est introduit par l'idée que, selon l'auteur, le véritable problème de sa génération est « son problème avec elle-même », qu'elle a brisé « ses vieilles lampes » sans en avoir encore allumé de nouvelles, et que « la foi est nécessaire… mais en quoi devons-nous croire ? » est la question à laquelle le livre répond. {cite:mm-allah-wal-insan-1957 p. 5}
+## Page « Cet auteur »
+Une page au début du livre présente l'auteur : son diplôme de la faculté de médecine Kasr Al-Ainy en 1953, l'écriture de nouvelles depuis 1947, son travail dans les journaux et sa discussion des « questions religieuses » dans l'œuvre de Rose Al-Youssef. {cite:mm-allah-wal-insan-1957 p. 5} Le livre poursuit en disant que l'auteur pense que le véritable problème de la génération est « son propre problème », qu'ils ont brisé la « vieille lampe » et n'ont pas fabriqué de nouvelle lampe, et que « la foi est nécessaire mais en quoi croyons-nous ? » C'est la question à laquelle répond ce livre. {cite:mm-allah-wal-insan-1957 p. 5}
 
-## Préface : « Tout change »
-Mostafa Mahmoud ouvre son livre en affirmant que rien ne dure, pas même les idéaux tels que la beauté, la vérité et la bonté, et donne des exemples : la vente d'esclaves, jadis un droit légitime et désormais caduc ; le déclin du pouvoir des cardinaux et des papes ; le roi, passé de « géant qui règne » à simple exécutant ; la femme, jadis « symbole du diable », désormais « complément de l'homme » ; et la loi, qui considère maintenant le criminel comme un malade. {cite:mm-allah-wal-insan-1957 p. 7} {cite:mm-allah-wal-insan-1957 p. 8} Il explique avoir tenté, dans cet ouvrage, de réexaminer « tous nos problèmes » et de passer l'héritage intellectuel « au travers d'un tamis à larges mailles afin que le corrompu passe et que le sain subsiste », dans un voyage « joyeux et affranchi des lourds débris de la philosophie ». {cite:mm-allah-wal-insan-1957 p. 9}
+## Introduction : « Tous les changements arrivent »
+Mustafa Mahmoud ouvre ce livre en affirmant qu'il ne reste rien, pas même les idéaux les plus élevés tels que la beauté, la vérité et la bonté, donnant des exemples : la vente d'esclaves, qui était un droit légitime mais devint plus tard invalide ; le pouvoir diminué des cardinaux et papes ; des rois qui sont passés de « géants régnants » à quelqu'un qui « s'installe » ; des femmes devenues des « symboles de Satan » et devenues « demi-compléments des hommes » ; ainsi que des lois qui considèrent désormais les criminels comme des patients. {cite:mm-allah-wal-insan-1957 p. 7} {cite:mm-allah-wal-insan-1957 p. 8} Il a déclaré que dans le livre, il avait essayé d'aborder « tous nos problèmes à nouveau » et présenté l'héritage intellectuel hérité « dans un grand filtre afin que les corrompus tombent et que le bien demeure », dans un voyage « plein de libre jeu face au lourd fardeau de la philosophie ». {cite:mm-allah-wal-insan-1957 p. 9}
 
 :::perspectives
-- **Point de vue de l'auteur dans cet ouvrage (opinion, 1957).** Il soutient que les valeurs et les jugements évoluent avec le temps et que tout est sujet à discussion et à révision. {cite:mm-allah-wal-insan-1957 p. 8} {cite:mm-allah-wal-insan-1957 p. 9}
-- **Révision ultérieure de l'auteur.** Dans [[work/rihlati-min-al-shakk-ila-al-iman|Rihlati min al-Shakk ila al-Iman]], il relate avoir traversé des phases matérialistes et panthéistes avant d'atteindre « l'idée islamique complète de Dieu ». {cite:mm-rihla-min-al-shakk-maarif p. 9} {cite:mm-rihla-min-al-shakk-maarif p. 14}
-- **Non inclus ici :** les réactions des universitaires au livre, l’histoire de sa réception et le point de vue académique ; non encore documentés par une source définie.
+- **L'opinion de l'auteur sur ce livre (Opinion, 1957).** Il estime que les valeurs et les jugements changent avec le temps, et que tout est ouvert à la discussion et à la révision. {cite:mm-allah-wal-insan-1957 p. 8} {cite:mm-allah-wal-insan-1957 p. 9}
+- **L'auteur lui-même le critique plus tard.** C'est le récit dans [[work/rihlati-min-al-shakk-ila-al-iman|« Mon voyage du doute à la foi »]] Il traversa les étapes de la perspective matérialiste et de l'unité de l'existence avant d'atteindre « l'idée islamique complète de Dieu ». {cite:mm-rihla-min-al-shakk-maarif p. 9} {cite:mm-rihla-min-al-shakk-maarif p. 14}
+- **Ce qui n'est pas mentionné ici :** Les réponses des chercheurs à ce livre, sa date d'acceptation et les avis académiques n'ont pas été documentés avec des sources connues.
 :::
 
 ## Pour les jeunes visiteurs
-Mostafa Mahmoud a écrit ce livre dans sa jeunesse, posant de nombreuses questions sur la vie et les valeurs. Bien des années plus tard, il a écrit un autre livre relatant l'évolution de ses idées et sa conversion.
+Mustafa Mahmoud a écrit ce livre alors qu'il était encore jeune et a soulevé de nombreuses questions sur la vie et les valeurs. Après des années, il a écrit un autre livre qui raconte comment son esprit a changé et comment il a atteint la foi.
 
-## Notes pour les chercheurs
-- Dans ce lot, seules la couverture, la page d'introduction et la préface ont été lues.
+## Note aux chercheurs
+- Les pages de couverture, l'introduction et l'introduction ne sont lues que dans ce lot.

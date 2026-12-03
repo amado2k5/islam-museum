@@ -2,29 +2,29 @@
 id: work/badai-al-sanai
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/work/badai-al-sanai.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/work/badai-al-sanai.md}
 ---
 ## Résumé
 
-Bada'i' al-Sana'i' fi Tartib al-Shara'i' est un livre de droit [[group/hanafi-madhhab|Hanafi d']] [[person/ala-al-din-al-kasani|Ala' al-Din Abu Bakr ibn Mas'ud al-Kasani]] (mort en 587 H). {cite:badai-sanai-ilmiyya-v1 p.1} {cite:badai-sanai-ilmiyya-v1 p.76}
+« Bada'i' al-Sana'i' fi Tartib al-Shara'i » est un livre sur le droit [[group/hanafi-madhhab|Robinet]] Le [[person/ala-al-din-al-kasani|Aladdin Abu Bakr bin Masoud Al-Kasani]] (décédé en 587 H). {cite:badai-sanai-ilmiyya-v1 p.1} {cite:badai-sanai-ilmiyya-v1 p.76}
 
-## Préface de l'auteur et titre
+## Introduction à l'auteur et raison du nom
 
-Al-Kasani ouvre sa préface en affirmant qu'après la connaissance de Dieu et de Ses attributs, aucune connaissance n'est plus noble que la loi, la connaissance du licite et de l'illicite, ainsi que des règles, et qu'elle ne peut être acquise par la seule raison, sans le secours de la révélation. {cite:badai-sanai-ilmiyya-v1 p.87} Il poursuit en indiquant que leurs maîtres ont beaucoup écrit sur ce sujet, et que tous leurs écrits étaient utiles, mais qu'ils n'ont pas suivi d'ordre systématique, à l'exception de son maître [[person/ala-al-din-al-samarqandi|Ala' al-Din al-Samarqandi]], qu'il a suivi. En effet, le but de l'écriture est de rendre le but accessible, ce qui requiert l'ordre nécessaire à la pratique et à la sagesse : examiner les divisions et les sections des questions et les déduire de leurs règles et principes. {cite:badai-sanai-ilmiyya-v1 p.88} {cite:badai-sanai-ilmiyya-v1 p.89} Il rassembla donc le corpus de lois « organisé selon un ordre systématique et une composition raisonnée », avec des preuves claires et des arguments solides, et le nomma Bada'i' al-Sana'i' fi Tartib al-Shara'i', « merveilles d'art dans l'organisation des lois », car il le considérait comme un art merveilleux et un ordre admirable, de sorte que le nom corresponde à la chose nommée. {cite:badai-sanai-ilmiyya-v1 p.89}
+Al-Kasani commence son introduction en affirmant qu'il n'existe pas d'autre connaissance que la connaissance de Dieu et de ses attributs plus honorable que le fiqh, la connaissance de ce qui est valide et invalide, des lois et des décisions, et qu'il n'y a aucun moyen de Le connaître avec la raison pure sans l'aide de l'ouïe. {cite:badai-sanai-ilmiyya-v1 p.87} Il déclara ensuite que les œuvres de leurs cheikhs dans cet art étaient nombreuses, et que tous en bénéficiaient, mais qu'ils ne prêtaient aucune attention aux arrangements, sauf à leurs maîtres [[person/ala-al-din-al-samarqandi|Alaa al-Din al-Samarqandi]], il suit donc un exemple, car le but de la classification est de faciliter l'accomplissement de ce qui est nécessaire, et cela ne peut être fait que dans l'ordre exigé par l'habileté et la sagesse : en examinant les sections et chapitres de l'édition et en les extrayant selon leurs règles et principes. {cite:badai-sanai-ilmiyya-v1 p.88} {cite:badai-sanai-ilmiyya-v1 p.89} Il recueillait des sentences tirées de jurisprudence « réglementées dans l'ordre industriel et la composition juridique », avec des preuves claires et des points forts, et les nomma « Bada'i' al-Sana'i' fi Tartib al-Shara'i » car, selon lui, c'était un métier extraordinaire et un arrangement extraordinaire, conformément à son nom. {cite:badai-sanai-ilmiyya-v1 p.89}
 
-## Sa méthode dans les chapitres
+## Le chemin passe par la porte
 
-Cet ordre indique dès la première page : « La discussion de ce livre repose en principe sur deux points : premièrement, la définition de la pureté ; deuxièmement, ses sortes », chaque point étant ensuite divisé en ses parties. {cite:badai-sanai-ilmiyya-v1 p.90}
+Cette disposition apparaît au début du livre : « La discussion dans ce livre apparaît initialement à deux endroits : l'un sur l'interprétation de la pureté, et l'autre sur l'explication de ses types », puis chaque section est divisée en ses propres sections. {cite:badai-sanai-ilmiyya-v1 p.90}
 
-## Sa relation avec Tuhfat al-Fuqaha'
+## Sa relation avec les chefs-d'œuvre des experts juridiques
 
-Les éditeurs estiment qu'al-Bada'i' n'est pas un commentaire au sens habituel du terme : il ne reprend pas le texte d' [[work/tuhfat-al-fuqaha|al-Tuhfa]] pour l'expliquer phrase par phrase, comme l'ont fait al-Sarakhsi dans son Mabsut sur al-Kafi ou Ibn al-Humam sur al-Hidaya, et il ne respecte pas non plus l'ordre des livres ou des chapitres d'al-Tuhfa ; il réorganise le contenu tout en conservant la formulation d'al-Tuhfa, de sorte qu'un chercheur retrouve al-Tuhfa mot pour mot dans al-Bada'i', mais dans un ordre différent. {cite:badai-sanai-ilmiyya-v1 p.77} Ils affirment qu'al-Kasani s'est principalement appuyé sur al-Tuhfa pour sa formulation, et que le lien entre les deux est bien connu, voire proverbial : « il expliqua son Tuhfa et épousa sa fille », comme dans Kashf al-Zunun. {cite:badai-sanai-ilmiyya-v1 p.77} {cite:badai-sanai-ilmiyya-v1 p.78}
+Les chercheurs estiment qu'Al-Bada'i n'est pas un commentaire comme d'habitude, car il ne tire pas le texte de «[[work/tuhfat-al-fuqaha|Chef-d'œuvre]]» est expliqué phrase par phrase, comme l'a fait al-Sarakhsi dans Mabsatuta sur 'Al-Kafi' et Ibn al-Humam sur al-Hidayah. Il ne suit pas l'organisation de Tuhfa ni dans ses livres ni dans ses chapitres, mais les organise dans un nouvel ordre tout en conservant les mots de Tuhfa, afin que le chercheur puisse trouver Tuhfa dans Al-Bada'i dans un ordre différent. {cite:badai-sanai-ilmiyya-v1 p.77} On dit qu'Al-Kasani s'est principalement appuyé sur Al-Tuhfa dans ses formulations, et que la relation entre eux est connue jusqu'à ce qu'elle devienne par exemple : « Il a expliqué sa Tuhfa et épousé sa fille », citant Kashf al-Zunun. {cite:badai-sanai-ilmiyya-v1 p.77} {cite:badai-sanai-ilmiyya-v1 p.78}
 
-## L'édition au musée
+## Édition au musée
 
-Volume 1, édité par Ali Muhammad Mu'awwad et Adil Ahmad Abd al-Mawjud, Dar al-Kutub al-Ilmiyya, Beyrouth, deuxième édition 1424 H / 2003. {cite:badai-sanai-ilmiyya-v1 p.2} Les éditeurs ont utilisé neuf manuscrits de la Bibliothèque nationale égyptienne et deux éditions imprimées antérieures, l'imprimerie Khanji et l'édition Maktabat al-Qahira ; ils ont retracé les versets et les hadiths, donné des notices sur les personnes et commenté les mots rares ainsi que certaines questions juridiques et théoriques. {cite:badai-sanai-ilmiyya-v1 p.78} {cite:badai-sanai-ilmiyya-v1 p.79}
+Le premier volume, édité par Ali Muhammad Muawad et Adel Ahmad Abdul Mawjood, Dar Al-Kutub Al-Ilmiyya, Beyrouth, Deuxième édition 1424 H / 2003 AD. {cite:badai-sanai-ilmiyya-v1 p.2} Les chercheurs se sont appuyés sur neuf exemplaires manuscrits de la Bibliothèque nationale d'Égypte, ainsi que sur deux éditions précédentes : Al-Khanji Press et édition de la Bibliothèque du Caire. Ils ont extrait des vers et des hadiths, traduit des personnalités importantes, commenté des sujets rares et commenté plusieurs questions fondamentales et fondées sur la jurisprudence. {cite:badai-sanai-ilmiyya-v1 p.78} {cite:badai-sanai-ilmiyya-v1 p.79}
 
-## Non traité ici
+## Ce qui n'est pas mentionné ici
 
-Le texte du Livre de la Pureté et des chapitres suivants n'a pas été lu dans ce groupe.
+Il n'a pas lu le texte du Livre de la Purification ni ce qui s'est passé ensuite dans ce recueil.

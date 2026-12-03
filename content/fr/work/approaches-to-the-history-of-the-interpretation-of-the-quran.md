@@ -2,14 +2,14 @@
 id: work/approaches-to-the-history-of-the-interpretation-of-the-quran
 lang: fr
 source_lang: en
-translators: ["Devin, translation from the English, run ulama-books210-art1a"]
-status: { review: published }
-provenance: { generated_by: "Devin", model: "unknown", run: "ulama-books210-art1a", source: "content/en/work/approaches-to-the-history-of-the-interpretation-of-the-quran.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/work/approaches-to-the-history-of-the-interpretation-of-the-quran.md}
 ---
 ## Résumé
 
-*Approaches to the History of the Interpretation of the Qur'an* est un ouvrage collectif en anglais dirigé par Andrew Rippin. {cite:openlibrary-approaches-interpretation-quran-1988} Ses chapitres sont des versions revues et augmentées de communications présentées à un colloque sur l'histoire de l'interprétation du Coran, tenu à l'université de Calgary en avril 1985. {cite:openlibrary-approaches-interpretation-quran-1988} Le catalogue de la Bibliothèque du Congrès le classe sous l'histoire de la critique et de l'interprétation du Coran. {cite:openlibrary-approaches-interpretation-quran-1988}
+*Approches dans l'histoire de l'interprétation coranique* est un volume collectif en anglais édité par Andrew Ribin. {cite:openlibrary-approaches-interpretation-quran-1988} Les chapitres sont des versions révisées et enrichies d'articles présentés pour la première fois lors d'une conférence sur l'histoire de l'interprétation coranique, tenue à l'Université de Calgary en avril 1985. {cite:openlibrary-approaches-interpretation-quran-1988} La Bibliothèque du Congrès classe l'Index du Coran dans l'Histoire de la critique et de l'interprétation coranique. {cite:openlibrary-approaches-interpretation-quran-1988}
 
 ## Publication et éditions
 
-Clarendon Press, chez Oxford University Press, l'a publié à Oxford et New York en 1988, en 334 pages, avec références bibliographiques et index. {cite:openlibrary-approaches-interpretation-quran-1988}
+Clarendon Publishing, affilié à Oxford University Press, a publié ce livre à Oxford et à New York en 1988, avec 334 pages, avec références bibliographiques et index. {cite:openlibrary-approaches-interpretation-quran-1988}

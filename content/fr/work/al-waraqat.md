@@ -2,19 +2,19 @@
 id: work/al-waraqat
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/work/al-waraqat.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/work/al-waraqat.md}
 ---
 
 ## Résumé
-Al-Waraqat in usul al-fiqh de l'Imam al-Haramayn al-Juwayni (mort en 478 H) — une introduction de deux pages rassemblant les rubriques de la théorie juridique : divisions, commandement et interdiction, le général et le spécifique, l'ambigu et le clarifié, l'abrogation, le consensus, les rapports, l'analogie, l'ijtihad, le taqlid, l'ordre des preuves et la fatwa ; le premier texte usul du programme {cite:al-mutun-al-ilmiyya-azhar} {cite:al-aalam}.
+Al-Waraqat fi Usul al-Fiqh de l'imam al-Haramayn al-Juwayni (mort en 478 H) est une courte œuvre en prose qui compile les chapitres de l'Usul al-Fiqh en deux volumes : Parties, Commandements, Interdictions, General and Specific, General, Clarified, Apparent, Interpreted, Actions, Maqsud, Canceled, Canceled, Ijma, Ijtihad, Taqlid, Artib al-Dalail, Fatwa et Fatwa ; les premiers textes d'Usul comme leçon {cite:al-mutun-al-ilmiyya-azhar} {cite:al-aalam}.
 
-## L'auteur
-المؤلف: عبد الملك الجويني إمام الحرمين شيخ الشافعية في عصره.
+## Auteur
+Auteur : Abdul Malik Al-Juwayni, imam des Deux Mosquées Saintes, cheikh Shafi'i à son époque.
 
-## Commentaires et enseignement
-Est-ce que vous avez besoin d'aide pour faire face à votre problème? لا — ونظمه العمريطي والفضالي {cite:al-mutun-al-ilmiyya-azhar}.
+## Explication et leçons
+Ce livre contient de nombreux commentaires, les plus célèbres étant Sharh al-Sharwani et Ibn al-Farkah, compilés par Ibn Hajar et Ibn Taj al-Din al-Subki ? Non — et composé par al-Umariti et al-Fadali {cite:al-mutun-al-ilmiyya-azhar}.
 
 ## Pour les jeunes visiteurs
-Al-Waraqat est le premier texte d'usul al-fiqh pour débutants dans la plupart des cercles d'études.
+Al-Waraqat est le premier livre sur les principes juridiques étudié par des débutants dans divers domaines de connaissance.
 

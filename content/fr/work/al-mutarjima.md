@@ -2,11 +2,11 @@
 id: work/al-mutarjima
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/work/al-mutarjima.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/work/al-mutarjima.md}
 ---
-## Vue d'ensemble
-Le roman de Leila Aboulela (1999) : Sammar, une veuve soudanaise vivant à Londres et dans l’Aberdeenshire, tiraillée entre sa foi et son amie orientaliste Rae, entre deux prières. {cite:wikidata}
+## Résumé
+Le roman « Layla Abu Laila » (1999) ; une veuve soudanaise à Londres et dans l'Aberdeenshire, entre sa foi et son amie orientaliste, entre deux prières et deux prières. {cite:wikidata}
 
-## Héritage
-Premier roman en anglais à faire d'une femme musulmane soudanaise un centre spirituel plutôt qu'un sujet ethnographique ; Aboulela a fondé une nouvelle voix arabo-anglaise. {cite:wikidata}
+## Impact
+Le premier roman en anglais à placer une femme musulmane soudanaise au centre spirituel, et non à un thème ethnographique ; Abu Laila a construit une nouvelle voix arabo-anglaise. {cite:wikidata}

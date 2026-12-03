@@ -2,18 +2,18 @@
 id: work/dalail-al-nubuwwa-bayhaqi
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/work/dalail-al-nubuwwa-bayhaqi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/work/dalail-al-nubuwwa-bayhaqi.md}
 ---
 
 ## Résumé
-Le Dalail al-Nubuwwa est l'une des œuvres du maître du hadith chaféite Abu Bakr al-Bayhaqi de Nishapur (mort en 458 H). Al-Subki le mentionne dans son Tabaqat parmi les compositions d'al-Bayhaqi, à propos desquelles il écrit : « Quant au Livre de la Croyance, au Livre des Preuves de la Prophétie, au Livre des Branches de la Foi, au Livre des Mérites d'al-Shafi'i et au Grand Livre des Prières, je jure qu'aucun d'eux n'a son équivalent » {cite:tabaqat-shafiiyya-subki p.13}.
+Dala'il al-Nubuwwah tiré de l'œuvre d'Abu Bakr al-Bayhaqi al-Nisaburi (mort en 458 H), érudit hafiz Shafi'i ; al-Subki le mentionna dans son Tabaqat parmi Tananiq al-Bayhaqi al-Bayhaqi, où il déclara : « Quant au Livre de la Foi, au Livre de Dala'il al-Nubuwwah, au Livre de Shu'ab al-Iman, au Livre de la Vertu d'al-Shafi'i et au Livre de la Grande Supplication, je jure qu'aucun n'a d'équivalent. » {cite:tabaqat-shafiiyya-subki p.13}.
 
-## Sa réputation auprès des érudits
-Les compositions d'Al-Bayhaqi, selon le rapport d'al-Subki, atteignirent mille livrets, un nombre inégalé ; et al-Dhahabi — tel que transmis là-bas — affirma que la portée des hadiths d'al-Bayhaqi n'était pas vaste mais bénie dans son rendement grâce à son habileté, et que l'Imam al-Haramayn a dit : « chaque Shafi'i a une dette envers al-Shafi'i, sauf al-Bayhaqi — c'est al-Shafi'i qui lui doit quelque chose, pour ses œuvres défendant son école et ses déclarations » {cite:tabaqat-shafiiyya-subki p.13}.
+## Son statut parmi les érudits
+Les compositions d'Al-Bayhaqi atteignirent mille volumes inégalés par quiconque d'autre. Al-Dhahabi considéra — comme rapporté — que le cercle des hadiths d'Al-Bayhaqi n'était pas vaste, mais béni dans sa narration grâce à son excellent détachement de gestion, et que l'imam al-Haramayn déclara : « Il n'y a pas de Shafi'i sauf Al-Bayhaqi qui a de la bonté dans son cou, sauf Al-Bayhaqi, car il a une distinction particulière par rapport à Al-Shafi'i pour ses écrits qui soutiennent sa secte et ses déclarations. » {cite:tabaqat-shafiiyya-subki p.13}.
 
 ## Pour les jeunes visiteurs
-Le Dalail al-Nubuwwa est un livre dans lequel al-Bayhaqi a rassemblé les récits démontrant la prophétie de Muhammad et ses signes.
+Dala'il al-Nubuwwwah est un livre dans lequel al-Bayhaqi compile des rapports qui montrent la prophétie de Muhammad et ses signes.
 
-## Notes de recherche
-- Texte tiré de Tabaqat al-Shafi'iyya al-Kubra d'al-Subki (copie de récolte AAlexandrina-150846), pp. 12-14, la tarjama d'al-Bayhaqi ; l'affirmation de la carte concernant une division interne en sept parties attend confirmation du texte du livre lui-même (l'extraction `seerah/dalail-nubuwwa-bayhaqi/311Pdf219` est sur le disque dur, pas encore examinée).
+## Note aux chercheurs
+- Texte de la classe principale de Shafi'i par Al-Subki (exemplaire d'Al-Hasad AAlexandrina-150846) pp. 12-14 — Biographie d'Al-Bayhaqi ; division interne du livre en sept parties Cette carte nécessite l'authentification du texte du livre lui-même (extrait) `seerah/dalail-nubuwwa-bayhaqi/311Pdf219` Déjà sur disque et pas encore critiqué).

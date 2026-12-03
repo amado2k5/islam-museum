@@ -2,19 +2,19 @@
 id: work/al-jazariyya
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/work/al-jazariyya.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/work/al-jazariyya.md}
 ---
 
 ## Résumé
-Al-Muqaddima al-Jazariyya en tajwid par Shams al-Din Ibn al-Jazari (d. 833 H) — environ cent sept lignes rajaz, appelées 'al-Muwqidda' ; il rassemble les points d'articulation et les qualités des lettres, les règles de récitation et le rasm, le texte standard pour les maîtres du tajwid {cite:al-mutun-al-ilmiyya-azhar} {cite:al-aalam}.
+Le livre Al-Muqaddimah al-Jazariyya fi al-Tajweed de Shams al-Din ibn al-Jazari (mort en 833 H) — environ cent sept vers rajaz appelés « Al-Muqaddah » ; ce livre rassemble les points de prononciation et les attributs des lettres, les règles de lecture et l'orthographe, des textes standards d'experts tajweed. {cite:al-mutun-al-ilmiyya-azhar} {cite:al-aalam}.
 
-## L'auteur
-المؤلف: ابن الجزري شيخ القراء في عصره وصاحب النشر في القراءات العشر.
+## Auteur
+Auteur : Ibn al-Jazari, maître de la lecture de son époque et auteur de publications en dix lectures.
 
-## Commentaires et enseignement
-عليها شروح كثيرة منها شرح الجزري نفسه وشرح زكريا الأنصاري وشرح الشيخ عبد الفتاح القاضي {cite:al-mutun-al-ilmiyya-azhar}.
+## Commentaire et enseignement
+Le livre contient de nombreux commentaires, dont le commentaire d'Al-Jazari lui-même, celui de Zakariya Al-Ansari, et celui de Sheikh Abdul Fattah Al-Qadi. {cite:al-mutun-al-ilmiyya-azhar}.
 
 ## Pour les jeunes visiteurs
-Al-Jazariyya est le principal poème tajwid que les spécialistes mémorisent après Tuhfat al-Atfal.
+Le boucher est le poème Tajawi le plus important mémorisé par les érudits après le salut des Atrib.
 

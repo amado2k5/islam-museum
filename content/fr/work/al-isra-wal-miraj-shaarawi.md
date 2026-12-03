@@ -2,18 +2,18 @@
 id: work/al-isra-wal-miraj-shaarawi
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/work/al-isra-wal-miraj-shaarawi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/work/al-isra-wal-miraj-shaarawi.md}
 ---
 
 ## Résumé
-Al-Isra' wa'l-Mi'raj est un livre de Muhammad Mutawalli al-Sha'rawi, publié par Dar al-Jeel (Beyrouth) en 2003, présentant l'événement dans le cadre de la da'wa : il s'agit, selon ses propres termes, d'« un événement capital parmi les événements de l'appel islamique — précédé par l'envoi du Prophète et suivi par l'Hégire », les trois événements que l'appel a traversés {cite:al-isra-wal-miraj-dar-al-jeel-2003 p.5} {cite:al-isra-wal-miraj-dar-al-jeel-2003 p.6}.
+Al-Isra wa al-Mi'raj est un livre du cheikh Muhammad Metwally Al-Shaarawi, publié par Dar Al-Jeel (Beyrouth) en 2003. Le livre présente l'événement dans le contexte d'un appel : pour lui, c'est « un grand événement de l'appel de l'islam, précédé d'une mission et suivi d'une migration » — trois événements vécus par la mission {cite:al-isra-wal-miraj-dar-al-jeel-2003 p.5} {cite:al-isra-wal-miraj-dar-al-jeel-2003 p.6}.
 
-## La structure du livre
-Al-Sha'rawi commence par la sourate al-Isra' et son premier verset, puis développe son propos sur la place de La Mecque et des Quraysh en Arabie et les trois étapes de l'appel : la conviction du Prophète lui-même, la persuasion de ses proches et l'avertissement de toute la région. Il aborde également la double protection d'Abu Talib à l'extérieur et de Khadija au foyer, préparant ainsi le terrain pour l'événement au moment critique {cite:al-isra-wal-miraj-dar-al-jeel-2003 p.7} {cite:al-isra-wal-miraj-dar-al-jeel-2003 p.8} {cite:al-isra-wal-miraj-dar-al-jeel-2003 p.9}. Dans le corps du livre, il distingue l'Isra', établie par un texte explicite, du Mi'raj, établi par l'obligation implicite ; il présente les deux étapes du voyage : le Buraq jusqu'à Bayt al-Maqdis, puis l'ascension vers le ciel le plus bas ; il rapporte ce que certaines narrations rapportent du Prophète assistant au châtiment des pécheurs. et se termine sur le point que la prière a été prescrite dans le Mi'raj {cite:al-isra-wal-miraj-dar-al-jeel-2003 p.40} {cite:al-isra-wal-miraj-dar-al-jeel-2003 p.49} {cite:al-isra-wal-miraj-dar-al-jeel-2003 p.74} {cite:al-isra-wal-miraj-dar-al-jeel-2003 p.86}.
+## Structure du livre
+Al-Shaarawi s'ouvre sur la sourate Al-Isra et son premier verset, puis établit les lieux de La Mecque et de Quraysh dans la péninsule arabique ainsi que trois étapes de mission — la foi du Prophète lui-même, la persuasion de ses tribus les plus proches et les avertissements sur la mer — ainsi que la protection d'Abu Talib à l'étranger et de Khadijah à la maison, préparant ainsi le terrain aux événements en temps de souffrance {cite:al-isra-wal-miraj-dar-al-jeel-2003 p.7} {cite:al-isra-wal-miraj-dar-al-jeel-2003 p.8} {cite:al-isra-wal-miraj-dar-al-jeel-2003 p.9}. Dans le texte du livre, il distingue Isra (Isra), établi par des textes explicites, et Mi'raj (Mi'raj), déterminé par la signification de l'engagement, et il présente deux navires — Buraq vers Jérusalem, puis Mi'raj vers le ciel le plus bas — et ce qui est mentionné dans plusieurs récits sur la punition pour ceux qui péchent, et conclut en affirmant que la prière est obligatoire pendant le Mi'raj {cite:al-isra-wal-miraj-dar-al-jeel-2003 p.40} {cite:al-isra-wal-miraj-dar-al-jeel-2003 p.49} {cite:al-isra-wal-miraj-dar-al-jeel-2003 p.74} {cite:al-isra-wal-miraj-dar-al-jeel-2003 p.86}.
 
 ## Pour les jeunes visiteurs
-Il s'agit d'un livre écrit par le cheikh al-Sha'rawi sur le voyage nocturne et l'ascension, expliquant comment celui-ci s'est interposé entre la mission du Prophète et son émigration à Médine.
+C'est un livre écrit par le cheikh Al-Shaarawi sur le voyage Isra et Mi'raj, où il explique comment l'événement s'est produit entre la mission du Prophète et sa migration vers Médine.
 
-## Notes de recherche
-- Texte de l'édition Dar al-Jeel 2003 extrait lors de la campagne de récolte (`sharawi/out/lionsunna-isra-miraj`); la collation des chapitres ultérieurs par rapport à l'édition Azhar répertoriée sur la fiche est toujours en attente.
+## Note aux chercheurs
+- Ce texte est tiré de l'édition 2003 de Dar Al-Jeel extraite du disque de récolte (`sharawi/out/lionsunna-isra-miraj`); les chapitres suivants, examinés et comparés avec la copie Al-Azhar incluse dans la carte, ne sont pas encore terminés.

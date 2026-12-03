@@ -2,23 +2,23 @@
 id: work/al-mawsua-al-fiqhiyya-al-kuwaitiyya
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/work/al-mawsua-al-fiqhiyya-al-kuwaitiyya.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/work/al-mawsua-al-fiqhiyya-al-kuwaitiyya.md}
 ---
 ## Résumé
-L'Encyclopédie juridique koweïtienne est une encyclopédie moderne de jurisprudence publiée par le ministère des Awqaf et des Affaires islamiques du Koweït. Elle classe les termes juridiques par ordre alphabétique, expose pour chaque question les différentes positions jurisprudentielles et leurs arguments, et couvre l'héritage jurisprudentiel jusqu'au XIIIe siècle de l'Hégire. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1326} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1331}
+« Encyclopédie de jurisprudence du Koweït » est une encyclopédie de jurisprudence contemporaine publiée par le ministère de l'Awqaf et des Affaires islamiques au Koweït. Cette encyclopédie repose sur un ordre alphabétique de la terminologie jurisprudentielle, présente diverses tendances jurisprudentielles ainsi que leurs éléments de preuve et couvre l'héritage jurisprudentiel jusqu'au XIIIe siècle H. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1326} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1331}
 
-## Qu'est-ce que l'encyclopédie ici ?
-L'introduction définit l'encyclopédie comme un ouvrage regroupant les informations d'une ou plusieurs sciences, présentées sous des rubriques communément admises, dans un ordre précis et dans un style simplifié, avec les sources citées. Son organisation de base repose sur les termes usuels de la jurisprudence. L'introduction la distingue des recueils et des traités volumineux qui ne prennent pas les termes comme fondement de la recherche. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1326}
+## C'est quoi une encyclopédie ici ?
+L'introduction définit une encyclopédie comme un livre complet contenant une ou plusieurs informations scientifiques, présentées sous des titres reconnus dans un certain ordre et un style simplifié, avec des informations attribuées à ses références ; et son organisation repose sur des termes couramment utilisés en jurisprudence. L'introduction la distingue des blogs et des ouvrages longs qui n'utilisent pas la terminologie comme base de recherche. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1326}
 
-## Ce que cela inclut et exclut
-L'introduction précise que l'encyclopédie présente une formulation moderne de l'héritage de la jurisprudence islamique jusqu'au XIIIe siècle de l'Hégire. Elle exclut les codifications, qu'elles soient positives (car elles ne relèvent pas de la jurisprudence islamique) ou législatives (car elles reposent généralement sur un raisonnement indépendant récent), ainsi que les préférences personnelles et les débats sectaires. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1331}
+## Ce qui est inclus et ce qui n'est pas inclus
+L'introduction indique que cette encyclopédie contient des formulations contemporaines sur l'héritage de la jurisprudence islamique jusqu'au XIIIe siècle de l'A.H. Cette encyclopédie exclut la codification, à la fois positiviste car elle n'est pas une jurisprudence islamique et la jurisprudence de la charia, car elle s'appuie souvent sur l'ijtihad moderne ; elle exclut également les préférences personnelles et les discussions sectaires. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1331}
 
-## La manière dont cela présente les choses
-Une question est présentée en énumérant ses différentes opinions. La position majoritaire des juristes est indiquée en premier, suivie des points de vue des quatre écoles qui la partagent, et les positions des premières générations sont mentionnées lorsqu'elles sont connues. L'introduction précise que cette méthode est difficile pour les auteurs et qu'elle permet au lecteur de saisir les points d'accord et de désaccord. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1341}
+## Méthode d'affichage
+Cette édition est présentée en résumant divers avis, en présentant les approches adoptées par la plupart des experts juridiques, en suivant chaque approche selon la jurisprudence des quatre écoles, et en se référant aux écoles disponibles auprès des premiers chercheurs. L'introduction note que cette méthode est difficile pour ce livre et permet aux lecteurs de comprendre les points d'accord et de désaccord. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1341}
 
-## La copie dans les archives
-Le fichier ici présent est une copie numérique au format Nur Book. Son nom indique « Partie 3 sur 45 », mais la page de titre du document numérisé mentionne « Partie 1 » et fait référence à une seconde édition. L’édition, le numéro de la partie et le nombre de parties n’ont pas été vérifiés ; l’entrée n’est donc pas rattachée à une édition particulière tant que ces informations n’auront pas été vérifiées. L’éditeur est celui indiqué sur la page de mentions légales : le Ministère des Awqaf et des Affaires islamiques du Koweït. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.2} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5}
+## Copie archivée
+Le fichier stocké est une copie numérique au format Noor Book. Le nom du fichier est écrit « Volume 3 sur 45 », mais la page de titre de la page numérisée indique « Partie Un » et mentionne la deuxième édition. L'édition, le numéro de section ou le numéro de volume n'ont pas été vérifiés, et l'entrée n'est pas liée à une édition spécifique tant qu'elle n'a pas été vérifiée. L'éditeur est indiqué sur la page de publication : Ministère de l'Awqaf et des Affaires islamiques, Koweït. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.2} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.4} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5}
 
-## Note
-Cette encyclopédie n'est pas l'autre exemplaire numérique conservé au musée sous le nom d'« Encyclopédie juridique » (la version complète), dont la page de titre attribue la paternité à Durar al-Sunniyya. Seules l'introduction et les premiers articles sont présentés ici.
+## Notes
+Cette encyclopédie diffère des autres versions numériques conservées dans les musées sous le nom d'« Encyclopédie de jurisprudence complète », dont la page de titre la relie à Al-Durar al-Saniyya. Les pages lues ici ne sont que des introductions et la première entrée.

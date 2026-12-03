@@ -2,8 +2,8 @@
 id: work/al-istibsar
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/work/al-istibsar.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/work/al-istibsar.md}
 ---
-## Vue d'ensemble
-« Al-Istibsar » (La Vision), ouvrage d’al-Mas’udi [[person/al-masudi|sur]] les doctrines des adeptes des religions et des sectes. Il y fait référence à propos de la foi d’Abd al-Muttalib, en parallèle avec son livre « Al-Maqalat fi Usul al-Diyanat ». {cite:muruj-al-dhahab p. 447}
+## Résumé
+« Al-Istibsar » est un livre d'Al-Mas'udi ([[person/al-masudi|Al-Masoudi]]) dans l'article sur les communautés religieuses et de croyance. Il l'a consulté au sujet de la foi d'Abdul Muttalib, ainsi que de son livre « Articles sur les fondements des religions ». {cite:muruj-al-dhahab p. 447}
