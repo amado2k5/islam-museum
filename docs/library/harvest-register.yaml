@@ -31925,6 +31925,20 @@ websites:
     prs:
     - 8387
   # END websites:place-photographs
+  # BEGIN websites:islamenc
+  - id: web-islamenc
+    title: موسوعة المحتوى الإسلامي (islamenc.com), encyclopedia cards
+    site_url: https://islamenc.com/ar/enc-cards
+    licence: all rights reserved (footer); no licence or terms page (read 2 Dec 2026) — facts-only, card text never republished
+    lane: islamenc
+    completion: claimed
+    state: card sitemap read 2 Dec 2026 (2,756 Arabic card URLs, equal to the hub total); card pages being acquired on the Mac into sources/islamenc/raw/ar/ (resumable); see sources/islamenc/REPORT.md for what is on disk
+    pages:
+    - {url: 'https://islamenc.com/ar/enc-cards', taken: 'hub of twelve encyclopedias, 2,756 Arabic cards by the site''s counts; to be saved as sources/islamenc/raw/ar/ with manifest.jsonl and cards.tsv', date: '2026-12-02', lane: islamenc, state: claimed}
+    unverified:
+    - operator
+    - card_counts
+  # END websites:islamenc
   # END websites
 
 datasets:

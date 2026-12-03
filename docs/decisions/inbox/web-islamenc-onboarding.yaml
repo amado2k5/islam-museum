@@ -1,0 +1,15 @@
+id: web-islamenc-onboarding
+lane: "islamenc"
+class: "process"
+modality: "website"
+question: "Should the encyclopedia cards of islamenc.com (موسوعة المحتوى الإسلامي, twelve Arabic sets, 2,756 cards) be registered as a citable family, and on what terms?"
+options:
+  - "Register as a facts-only citable family (layer copyrighted-reference), cite by card"
+  - "Pointer tier only: use the reference lines as leads, cite only the classical works"
+  - "Do not register"
+evidence:
+  - "Founder's request in chat, 2 December 2026: harvest https://islamenc.com/ar/enc-cards (the authorisation for the harvest)."
+  - "Read from the raw pages on 2 December 2026: robots.txt allows everything except search and two test pages and welcomes AI crawlers; the card sitemap lists exactly 2,756 cards, equal to the hub's total; each card has a stable numeric id and a reference line naming classical works with volume and page."
+  - "Weak points: the About page names no operator; footer says all rights reserved; no licence or terms page; cards are short tertiary summaries."
+proposed_action: "Register as a facts-only family (cite by card, nothing verbatim beyond 40 words); read and cite the classical works where the museum holds them; opinion rulings (enc/102, enc-cards/110) indexed and held for the founder; hard-block and sect/religion rules apply to every card. The weak operator criterion is recorded in the source's reliability_note."
+source: "islamenc-harvest subagent, 2026-12-02"
