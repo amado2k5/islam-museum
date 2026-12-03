@@ -2,51 +2,49 @@
 id: person/mirza-kalich-beg
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/mirza-kalich-beg.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/mirza-kalich-beg.md}
 ---
-## Vue d'ensemble
-Mirza Kalich Beg (4 octobre 1853 – 3 juillet 1929), également écrit Mirza Qaleech Baig, était un érudit sindhi et homme de lettres originaire d'Hyderabad, Sindh, crédité d'environ 457 livres en huit langues réparties dans 43 disciplines — parmi les plus vastes œuvres de la littérature sindhi — ainsi que du premier roman sindhi. {cite:wikipedia-mirza-kalich-beg-en} {cite:wikipedia-mirza-kalich-beg-ur}
+## Résumé
+Mirza Qaleech Beg (4 octobre 1853 – 3 juillet 1929) était un érudit et une figure littéraire sindhi originaire de Hyderabad, Sindh. Il est considéré comme l'un des écrivains sindhis les plus prolifiques, ayant écrit et traduit environ 457 livres en huit langues et 43 domaines scientifiques. Il fut le premier romancier sindhi. {cite:wikipedia-mirza-kalich-beg-en} {cite:wikipedia-mirza-kalich-beg-ur}
 
-Il servit trente ans dans le service judiciaire de l'Inde britannique, prenant sa retraite en 1910 en tant que collecteur adjoint, et le gouvernement britannique de l'Inde lui conféra le titre de Shams-ul-Ulama, « Soleil des érudits », pour ses services érudits et littéraires. {cite:wikipedia-mirza-kalich-beg-ur}
+Il servit dans l'appareil judiciaire du gouvernement britannique des Indes pendant trente ans jusqu'à sa retraite en 1910 avec le grade d'inspecteur adjoint, et le gouvernement lui décerna le titre de « Soleil des Érudits » en reconnaissance de ses contributions érudites et littéraires. {cite:wikipedia-mirza-kalich-beg-ur}
 
-## Famille et jeunesse
-Il est né à Tando Thoro, sur la rive du canal de Phuleli à Hyderabad, dans ce qui était alors l'Inde britannique et aujourd'hui le Sindh, au Pakistan. {cite:wikipedia-mirza-kalich-beg-en}
+## Famille et enfance
+Il est né à Tandu Thoru, sur les rives du canal Filili à Hyderabad, dans la région connue sous le nom d'Inde britannique, aujourd'hui le Sindh, au Pakistan. {cite:wikipedia-mirza-kalich-beg-en}
 
-Selon son autobiographie, comme le rapporte l'article anglais, son père Fredunbeg était un Géorgien né à Tbilissi, réduit en esclavage lorsqu'il était enfant pendant les conflits avec la dynastie Qajar et offert par les souverains Qajar aux émirs Talpur du Sindh à l'âge de dix ans ; l'article en ourdou ajoute qu'il fut vendu à Mirza Khusro Beg, qui l'emmena au Sindh, le libéra et éduqua, puis le maria à sa fille. {cite:wikipedia-mirza-kalich-beg-en} {cite:wikipedia-mirza-kalich-beg-ur}
+Dans son autobiographie, rapportée dans l'article britannique, il raconta que son père, Faridan Beg, était un Géorgien originaire de Tbilissi, captura un garçon en conflit avec l'État qajar, et le vendit ou le donna aux princes de Talpur, rois du Sindh, à l'âge de dix ans ; Des articles en ourdou rapportaient qu'il avait été vendu à Mirza Khusro Beg, qui l'emmena au Sindh, le libéra, l'éduqua et épousa sa fille. {cite:wikipedia-mirza-kalich-beg-en} {cite:wikipedia-mirza-kalich-beg-ur}
 
-Après la chute du règne Talpur et la prise du Sindh par les Britanniques, la famille s'installa en périphérie d'Hyderabad, où Mirza Kalich naquit en 1853. {cite:wikipedia-mirza-kalich-beg-ur}
+Après la chute du règne de Talpur et l'établissement de la domination britannique au Sindh, la famille s'installa en périphérie d'Hyderabad, où Mirza Qaleech naquit en 1853. {cite:wikipedia-mirza-kalich-beg-ur}
 
-Sa date de naissance porte un mystère documenté : l'article sindhi cite son autobiographie datant sa propre naissance au 4 Muharram 1270 H, qui correspond au 7 octobre 1853, et mentionne également une variante du 7 octobre 1850 ; les articles en anglais et en ourdou ainsi que Wikidata indiquent le 4 octobre 1853, ce que ce document suit. {cite:wikipedia-mirza-kalich-beg-sd} {cite:wikipedia-mirza-kalich-beg-en} {cite:wikidata-mirza-kalich-beg}
-
-L'origine géorgienne de la famille est le sujet du livre de 2005 A Georgian Saga : From the Caucasus to the Indus, écrit par sa descendante Meherafroze Mirza Habib, vice-présidente de l'All Pakistan Women's Association. {cite:wikipedia-mirza-kalich-beg-en}
+Concernant sa date de naissance, il existe un débat selon lequel l'article sindhi cite son autobiographie : il indique lui-même sa date de naissance comme étant le 4 Muharram 1270 H, correspondant au 7 octobre 1853 apr. J.-C., et cite également un récit la situant comme le 7 octobre 1850 ; les articles en anglais et en ourdou ainsi que Wikidata datent du 4 octobre 1853, ce qui est une suite du musée. {cite:wikipedia-mirza-kalich-beg-sd} {cite:wikipedia-mirza-kalich-beg-en} {cite:wikidata-mirza-kalich-beg}
 
 ## Éducation et service
-Il a reçu sa première éducation dans un maktab, puis a fréquenté le Government High School d'Hyderabad et le Elphinstone College de Bombay. {cite:wikipedia-mirza-kalich-beg-ur}
+Il reçut sa première éducation au Maktab (école coranique), puis s'inscrivit au lycée public à Hyderabad, puis au collège Elphinstone à Bombay. {cite:wikipedia-mirza-kalich-beg-ur}
 
-De retour au Sindh, il réussit l'examen judiciaire et fut affecté comme mukhtarkar à Shikarpur ; il gravit les échelons et prit sa retraite en 1910 comme prélèveur adjoint après trente ans sous le Raj britannique. {cite:wikipedia-mirza-kalich-beg-ur}
+Il retourna au Sindh, réussit l'examen judiciaire et fut nommé Mukhtarkara (fonctionnaire judiciaire) à Shakarpur, où il gravit les échelons jusqu'à sa retraite en 1910 avec le grade de sous-collecteur après trente ans de service dans l'Empire britannique. {cite:wikipedia-mirza-kalich-beg-ur}
 
 ## Œuvres
-L'article en anglais compte 457 livres dans 43 disciplines « incluant chimie, physique, biologie, zoologie, sciences végétales, littérature sindhi et anthropologie », en huit langues, dont le sindhi, le persan, l'arabe et l'anglais, et affirme qu'il connaissait 25 langues. {cite:wikipedia-mirza-kalich-beg-en}
+L'article en anglais indique qu'il a écrit 457 livres dans 43 sciences, « incluant chimie, physique, biologie, zoologie, botanique, littérature sindhi et anthropologie », dans huit langues, dont le sindhi, le persan, l'arabe et l'anglais, et qu'il parle couramment 25 langues. {cite:wikipedia-mirza-kalich-beg-en}
 
-L'article en ourdou mentionne les huit langues comme étant l'arabe, le baloutchi, l'anglais, le persan, le sindhi, le saraiki, le turc et l'ourdou, ainsi que les domaines comme l'histoire, les études latifiques, la poésie, la littérature jeunesse, la critique et la science, entre autres. {cite:wikipedia-mirza-kalich-beg-ur}
+L'article en ourdou ajoute que les huit langues de son livre sont l'arabe, le baloutchi, l'anglais, le persan, le sindhi, le saraiki, le turc et l'ourdou, et inclut également l'histoire, le latifiyat (l'étude du Shah Abdul Latif), la poésie, la littérature jeunesse, la critique, la science, et d'autres. {cite:wikipedia-mirza-kalich-beg-ur}
 
-Parmi ses œuvres les plus connues :
+Parmi ses œuvres célèbres :
 
-- **Zeenat**, le premier roman sindhi, et **Khurshid**, parmi les premières pièces sindhis. {cite:wikipedia-mirza-kalich-beg-ur}
-- Le **Chach Nama**, l'ancienne histoire perse de la conquête du Sindh, qu'il fut le premier à traduire du persan vers l'anglais. {cite:wikipedia-mirza-kalich-beg-ur}
-- Ses études sur **Shah Abdul Latif Bhittai** — la vie du saint-poète, sa poésie et le Lughat-i Latifi — que l'article en ourdou constitue une contribution majeure à la littérature sindhi et marqua le début de la critique littéraire en sindhi ; il a également traduit en sindhi nombre des pièces de Shakespeare. {cite:wikipedia-mirza-kalich-beg-ur}
-- **Sao Pan Karo Pano** (« Feuille verte ou feuille noire »), son autobiographie. {cite:wikipedia-mirza-kalich-beg-en} {cite:wikipedia-mirza-kalich-beg-sd}
-- **Alamat-ul-Quran** (« Signes du Coran »), **Maqalat-ul-Hikmat**, **Dilaram**, le **Diwan-i Qaleech**, **Tuhfat-un-Niswan** (récits de 36 femmes célèbres d'Arabie, de Perse, d'Inde et du Sindh), ainsi que de nombreux livres pour enfants. {cite:wikipedia-mirza-kalich-beg-en} {cite:wikipedia-mirza-kalich-beg-ur}
+- **Zeenat**, le premier roman sindhi, et **Khurshid** comptent parmi les premiers drames sindhis. {cite:wikipedia-mirza-kalich-beg-ur}
+- Traduction de **Chaj Nama**, une histoire perse ancienne de la conquête du Sindh, du persan vers l'anglais, et il fut le premier à la traduire. {cite:wikipedia-mirza-kalich-beg-ur}
+- Son étude de **Shah Abdul Latif Al-Bahtai** : sa biographie, son commentaire sur sa poésie et « Lughat Latifi ». Les articles en ourdou considèrent ses œuvres sur Shah Abdul Latif comme l'une de ses plus grandes contributions à la littérature sindhi et à la critique littéraire précoce qui s'y retrouve. Il traduisit également de nombreuses pièces de Shakespeare en sindhi. {cite:wikipedia-mirza-kalich-beg-ur}
+- **Sao Pen Caro Penu** (« Feuille verte ou feuille noire »), sa biographie. {cite:wikipedia-mirza-kalich-beg-en} {cite:wikipedia-mirza-kalich-beg-sd}
+- **Discours coranique**, **Maqalat al-Hikmah**, **Dalaram**, **Diwan Qleij**, **Tuhfat al-Nisa** (biographies de 36 femmes célèbres d'origine arabe, non arabe, indienne et du Sindh), ainsi que de nombreux livres pour enfants. {cite:wikipedia-mirza-kalich-beg-en} {cite:wikipedia-mirza-kalich-beg-ur}
 
-## Croyance et affiliation
-Cette section rapporte ce que les sources rapportent, sans verdict du musée.
+## Confiance et sentiment d'appartenance
+Aucune source n'est utilisée mentionnant son école de pensée jurisprudentielle, et Wikidata ne mentionne pas du tout sa religion ; car être écrivain sur des sujets islamiques — comme « Les signes du Coran » et la biographie de Shah Abdul Latif — n'est pas un témoignage sectaire, ni sa religion d'origine familiale, si bien que ses croyances restent non classifiées dans les archives muséales. {cite:wikidata-mirza-kalich-beg} {cite:wikipedia-mirza-kalich-beg-en}
 
-Aucune des sources n'a nommé une école pour lui, et Wikidata ne mentionne aucune religion pour lui. Le fait qu'il ait écrit sur des sujets islamiques — Alamat-ul-Coran et sur Shah Abdul Latif — est de l'auteur, pas une attestation scolaire, et rien n'est déduit de l'origine de sa famille non plus ; son dossier maintient donc son école non classifiée. {cite:wikidata-mirza-kalich-beg} {cite:wikipedia-mirza-kalich-beg-en}
+## Mort et impact
+Il mourut le 3 juillet 1929 à Tandu Thoro, Hyderabad, son lieu de naissance. {cite:wikipedia-mirza-kalich-beg-ur} {cite:wikidata-mirza-kalich-beg}
 
-## Décès
-Il mourut le 3 juillet 1929 à Tando Thoro, Hyderabad — le lieu de sa naissance. {cite:wikipedia-mirza-kalich-beg-ur} {cite:wikidata-mirza-kalich-beg}
+L'étude de cette famille géorgienne est spécialisée dans le livre « A Georgian Epop : From the Caucasus to the Indus » (2005) de sa petite-fille Mehrafroz Mirza Habib, vice-présidente de l'Association des femmes du Pakistan, et un article en anglais la présente également. {cite:wikipedia-mirza-kalich-beg-en}
 
 ## Références
-- Article Wikipédia anglais « Mirza Qaleech Baig » (révision 1379403577) ; Article Wikipédia en ourdou (révision 10058517) ; Article Wikipédia sindhi (révision 373133) ; Item Wikidata Q6874881 (trouvé par recherche nommée dans l'API Wikidata et vérifié par instance d'humain et correspondant aux dates de naissance et de décès, puisqu'il n'est pas lié depuis les propriétés de la page de l'article en anglais).
-- À sa naissance : le 4 octobre 1853 (suivi) contre le 7 octobre 1853 par la conversion de sa propre hijri datant (4 Muharram 1270 H) et d'une variante du 7 octobre 1850, toutes deux dans l'article sindhi.
+- Article Wikipédia en anglais « Mirza Qaleech Baig » (critique 1379403577) ; Article Wikipédia en ourdou (10058517 critique) ; Article Wikipédia en sindhi (critique 373133) ; Q6874881 élément Wikidata (trouvé par recherche nommée sur l'interface Wikidata et vérifié en correspondant des humains ainsi que par dates de naissance et de décès, car ils ne sont pas liés aux articles anglais en tant que caractéristiques de page).
+- À sa date de naissance : 4 octobre 1853 (date courante), comparée au 7 octobre 1853, selon la date hijrie auto-enregistrée (4 Muharram 1270 H) et le récit du 7 octobre 1850, tous deux dans la chaîne de transmission (articles documentaires).

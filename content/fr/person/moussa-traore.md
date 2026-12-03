@@ -2,30 +2,30 @@
 id: person/moussa-traore
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/moussa-traore.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/moussa-traore.md}
 ---
 
 # Moussa Traoré
 
-Moussa Traoré (25 septembre 1936 – 15 septembre 2020) était un officier militaire et homme politique malien qui renversa Modibo Keïta en 1968 et fut le deuxième président du Mali de 1968 à 1991. {cite:wikipedia-moussa-traore-en} {cite:wikidata-moussa-traore}
+Moussa Traoré (25 septembre 1936 – 15 septembre 2020) était un officier et homme politique mallien qui a renversé Modibo Keita en 1968 et est devenu le deuxième président du Mali de 1968 à 1991. {cite:wikipedia-moussa-traore-en} {cite:wikidata-moussa-traore}
 
-## Le coup d'État de 1968
+## La Révolution de 1968
 
-Traoré est né à Kayes, alors au Soudan français, et a servi dans l'armée malienne à partir de 1960. {cite:wikipedia-moussa-traore-en} {cite:wikidata-moussa-traore} En tant que lieutenant, il a dirigé l'éviction militaire du président Modibo Keïta lors du coup d'État du 19 novembre 1968, puis a servi comme chef de l'État. {cite:wikipedia-moussa-traore-en}
+Traoré est né à Kayes, alors le Soudan français, et a servi dans l'armée du Mali depuis 1960. {cite:wikipedia-moussa-traore-en} {cite:wikidata-moussa-traore} Il devint complice lorsqu'il mena le renversement militaire du président Modibo Keita lors du coup d'État du 19 novembre 1968, puis devint chef de l'État. {cite:wikipedia-moussa-traore-en}
 
-## Règle
+## Verdict
 
-Traoré gouverna le Mali pendant plus de vingt ans, d'abord par l'armée puis par son parti UDPM, et ses forces menèrent la guerre de la bande d'Agacher et affrontèrent la rébellion touareg qui débuta en 1990. {cite:wikipedia-moussa-traore-en} En mars 1991, il fut renversé par des protestations populaires et un nouveau coup d'État mené par Amadou Toumani Touré. {cite:wikipedia-moussa-traore-en}
+Traoré a gouverné le Mali pendant plus de deux décennies, d'abord par l'intermédiaire de l'armée puis de son propre parti. Ses forces ont combattu lors de la guerre de la ceinture d'Agacher et ont affronté une rébellion touareg qui a débuté en 1990. {cite:wikipedia-moussa-traore-en} En mars 1991, il fut renversé par des protestations populaires et un autre coup d'État mené par Amadou Toumani Touré. {cite:wikipedia-moussa-traore-en}
 
-## Procès, grâce et mort
+## Épreuves, pardon et mort
 
-Traoré a été jugé et condamné à mort pour le meurtre de manifestants — environ 300 sont morts — et en 1999, il a de nouveau été condamné à mort avec son épouse Mariam pour crimes économiques, détournement de fonds publics ; sa peine a été commuée en prison à vie. {cite:wikipedia-moussa-traore-en} Peu avant de quitter ses fonctions, le 29 mai 2002, le président Alpha Oumar Konaré a gracié le couple au nom de la réconciliation nationale. {cite:wikipedia-moussa-traore-en} Traoré est décédé à Bamako le 15 septembre 2020. {cite:wikipedia-moussa-traore-en} {cite:wikidata-moussa-traore}
+Traoré a été jugé et condamné à mort pour avoir tué des manifestants — le nombre de morts est estimé à trois cents — et en 1999, il a de nouveau été condamné à mort avec son épouse Mariam pour crimes économiques et détournement de fonds publics, avant que sa peine ne soit commuée en réclusion à perpétuité. {cite:wikipedia-moussa-traore-en} Peu avant de quitter ses fonctions, le 29 mai 2002, le président Alpha Omar Konaré a gracié lui et son épouse par souci de réconciliation nationale. {cite:wikipedia-moussa-traore-en} Traoré est décédé à Bamako le 15 septembre 2020. {cite:wikipedia-moussa-traore-en} {cite:wikidata-moussa-traore}
 
-## Une note au registre
+## Notes dans les notes
 
-Ni le texte anglais ni le texte de l'article arabe ne mentionnent quoi que ce soit sur la religion de Traoré ; les articles le classent sous la catégorie des musulmans maliens, et Wikidata retient les valeurs Islam et Islam sunnite sur son seul article. {cite:wikipedia-moussa-traore-en} {cite:wikipedia-moussa-traore-ar} {cite:wikidata-moussa-traore} Les documents et un seul élément structuré ne attestent pas d'école, si bien que le musée indique sa foi comme inconnue et conserve la lecture sunnite dans le fichier de données.
+Les articles en anglais ou en arabe ne mentionnent rien dans leurs textes concernant la religion de Traoré ; les deux articles le classent parmi les musulmans maliens, et Wikidata regroupe les valeurs « Islam » et « Islam sunnite » dans un seul élément. {cite:wikipedia-moussa-traore-en} {cite:wikipedia-moussa-traore-ar} {cite:wikidata-moussa-traore} La classification et un élément structurel ne prouvent pas la doctrine, si bien que le musée enregistre sa religion comme « inconnue » et conserve les relevés de l'année dans des fichiers de données.
 
-## Sources
+## Références
 
-- Les entités sources définies citées ci-dessus, enregistrées dans `data/source/`.
+- Les entités sources mentionnées ci-dessus sont listées dans `data/source/`.

@@ -2,8 +2,8 @@
 id: person/masud-kurtis
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/masud-kurtis.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/masud-kurtis.md}
 ---
-## Vue d'ensemble
-Masud Kurtis (né en 1985 à Skopje, Macédoine) est un interprète de nasheed qui a combiné le chant arabe et balkanique. Il est connu pour le nasheed « Burda » et l'album « Salam » (2010), sorti chez Awakening Records. {cite:wikidata}
+## Aperçu
+Masoud Kurtis (né en 1985 à Skopje, Macédoine) est un chanteur qui compose de la musique entre les performances arabes et balkaniques, et il est célèbre pour l'hymne national « Barda » et son album « Salam » (2010), publié chez Awakening Records. {cite:wikidata}

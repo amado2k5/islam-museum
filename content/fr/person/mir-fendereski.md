@@ -2,34 +2,34 @@
 id: person/mir-fendereski
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/mir-fendereski.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/mir-fendereski.md}
 ---
 
-# Mir Fendereski
+# Mir de Fender
 
-Sayyid Amir Abu'l-Qasim ibn Mirza Beg, connu sous le nom de Mir Fendereski (v. 1562/63–1640), était un philosophe, mystique et poète de l'Ispahan safavide. Sa famille était composée de sayyids d'Astarabad dans la région de Gorgan ; son grand-père Mir Sadr al-Din possédait des domaines à Findirisk, le village que son nom conserve, et son père Mirza Beg était courtisan du Shah Abbas Ier.
+Sayyid Amir Abu al-Qasim ibn Mirza Beyk, connu sous le nom de Mir Fenderski (vers 1562/63–1640 apr. J.-C.), était un philosophe, mystique et poète de l'époque safavide d'Ispahan. Sa famille faisait partie des nobles d'Astarabad dans le district de Jurjan ; son grand-père Mir Sadr al-Din possédait des terres à Fendersk, un village préservé par sa lignée, et son père, Mirza Bey, était fonctionnaire de cour sous le Shah Abbas Ier.
 
-## Vie
+## Sa vie
 
-Il est probablement né en 970/1562-63 — la tradition biographique situe sa naissance à Findirisk, tandis que l'Encyclopaedia Iranica soutient qu'il pourrait être né à l'est de la Perse, peut-être à Mashad. Après des études préliminaires à la maison, il étudia la philosophie à Qazvin et Ispahan ; la tradition désigne son maître comme Allama Chalabi Beg Tabrizi, bien que Iranica avertisse qu'on ne sait rien de certain de ses maîtres. Il s'installa à Ispahan, où il enseigna *Shifāʾ* et *Qānūn* d'Avicenne, et évolua dans le cercle de Mir Damad et Shaykh Baha'i — le milieu qu'Henry Corbin appelait l'École d'Ispahan.
+Il est très probablement né en 970 H / 1562-63 apr. J.-C. ; les livres biographiques situent sa naissance à Fendersk, tandis que l'Encyclopédie iranienne mentionne qu'il pourrait être né dans l'est de la Perse, possiblement à Mashhad. Après ses premières leçons dans sa ville natale, il étudia la philosophie à Qazvin et Ispahan, et les biographes qualifient son maître de l'érudit Jalabi Bey al-Tabrizi, bien que l'Encyclopédie iranienne avertisse que rien n'est certain concernant ses maîtres. Il s'installa à Ispahan, étudia « Al-Shifa » et « Canon » d'Ibn Sina, et vécut avec Mir Damad et les cheikhs baha'is dans un environnement qu'Henry Corbin appela « l'école d'Ispahan ».
 
-Indépendant d'esprit et impatient face à l'imitation, il voyagea à plusieurs reprises en Inde moghole — en 1606 avec le poète Awhadi Balyani, de nouveau en 1627, et en 1636, lorsqu'il fut présenté à Shah Jahan. Il mourut à Ispahan en 1050/1640, léguant sa bibliothèque à Shah Safi, et fut enterré au cimetière de Takht-e Fulad, dans la tombe connue sous le nom de Tikyih-yi Mir ; une lecture manuscrite de 1639 pour sa mort est également conservée.
+Il était un penseur indépendant et évitait l'imitation, voyageant souvent en Inde moghole : en 1606 ap. J.-C. avec le poète Ohadi al-Balyani, puis en 1627 ap. J.-C., et enfin en 1636 apr. J.-C., où il vint à Shah Jahan. Il mourut à Ispahan en 1050 H / 1640 apr. J.-C., légua sa bibliothèque à Shah Safi, et fut enterré au cimetière de Takht Fulad dans le mausolée connu sous le nom de Tekyeh Mir ; un récit indique également que sa mort eut lieu en 1639 apr. J.-C.
 
-## Enseignement et Inde
+## Enseignement en Inde
 
-Ses élèves attestés — Agha Husayn Khwansari, Mirza Rafi'a Na'ini, Rajab Ali Tabrizi et Muhammad Baqir Sabzavari — ont poursuivi l'enseignement d'Avicennan à la génération suivante. Certaines listes ultérieures mentionnent également Mulla Sadra parmi ses élèves, mais Sadra ne le mentionne jamais, et l'article d'Iranica sur Sadra traite l'histoire comme apocryphe ; aucune telle relation n'est mentionnée ici.
+Parmi ses élèves figuraient Agha Hussein al-Khansari, Mirza Rafia al-Naini, Rajab Ali al-Tabriz et Muhammad Baqir al-Sabzwari, qui transmis les enseignements d'Ibn Sina à la génération suivante. La liste suivante mentionne également Mulla Sadra parmi ses élèves, mais Sadra ne le mentionne pas dans son livre. L'article de l'Encyclopédie iranienne sur Sadra considère l'histoire comme inventée ; ce lien n'a pas été prouvé ici.
 
-L'Inde marqua sa pensée. Il annota la traduction persane de Panipati du *Laghu-Yoga-Vāsiṣṭhā*, compila un glossaire de ses termes sanskrits et en fit des choix qui mettent côte à côte les vers mystiques hindous et islamiques. Le *Dabistān al-Madhāhib* l'associe au cercle d'Azar Kaywan et rapporte qu'il ne ferait de mal à aucun animal — raison invoquée pour laquelle il n'accomplit jamais le Hajj, car cela aurait nécessité un sacrifice. Les anecdotes se souviennent de ses vêtements en feutre, de sa compagnie de gens ordinaires, et du lion qui s'était jadis promené dans son assemblée alors qu'il restait immobile.
+L'Inde laissa une empreinte dans ses pensées : il commenta la traduction persane de « Lighu Yoga Vaishitha », compila un dictionnaire de termes sanskrits et fit des choix combinant la poésie hindoue et la poésie soufie islamique. « Dabstan-e al-Madhahib » le relie au cercle d'Azar Kiwan et raconte qu'il n'a jamais fait de mal aux animaux, raison pour laquelle il n'a jamais pratiqué le Hajj car il a dû être abattu. Le folklore se souvient de lui pour ses vêtements de Labad et ses rencontres avec des gens ordinaires, ainsi que pour les lions qui entraient autrefois dans ses rassemblements sans bouger.
 
-## Œuvres et réflexion
+## Ses œuvres et réflexions
 
-Péripatétique aux penchants mystiques, il argumenta dans un traité sur *badāʾ* — la doctrine imami selon laquelle Dieu peut abroger un décret antérieur — à partir de récits des imams contre le rejet de celui-ci par Nasir al-Din Tusi. Son œuvre la plus connue, la *Ṣenāʿiya*, couvre les arts et professions d'une société idéale dans une hiérarchie qui s'élève du forgeron au philosophe, lisant la politique à travers l'analogie du corps. Un traité de cinq chapitres sur le mouvement défend le Mousseur immuable contre les formes platoniciennes, et une épître contre les illuminationnistes nie la gradation dans les essences. Sa *qaṣīda* philosophique, écrite en imitation de Nasir Khusraw, suscita des commentaires érudits pendant des siècles.
+Il était un péripatétique aux tendances soufies ; il a mené des recherches dans un traité sur « al-Bida » — le principe imami selon lequel Dieu pouvait annuler les décrets antérieurs — citant les récits des imams contre le rejet de Nasir al-Din al-Tusi. Son œuvre célèbre fut le « Traité industriel », qui organisait la profession et la profession de la société idéale sur l'échelle de l'ascension de forgeron à philosophe, interprétant le système de gouvernement comme une comparaison du corps. Un auteur de cinq chapitres de ce mouvement défendait le premier motif contre les idéaux platoniciens, tandis qu'un autre traité rejetait le doute d'essence comme réponse aux Illuminati. Quant à ses poèmes philosophiques, écrits en imitation de Nasir Khusraw, ils ont été expliqués scientifiquement pendant des siècles.
 
-## Foi
+## Secte
 
-Son affiliation est documentée comme chiite imami (douzième) : l'entrée de Golha le décrit comme un « mystique, philosophe et poète imami », et Iranica relate à la fois son *badāʾ* traité et sa place dans *Aʿyān al-shiʿa*, le dictionnaire biographique des notables chiites. Le registre des données indique explicitement la cartographie ; les données structurées n'ont pas été utilisées.
+Son affiliation est documentée sous le nom de Shia Imami (Douze chiites) : une entrée de Gulha le qualifie d'« Imam soufi, philosophe et poète d'Imamani ». L'Encyclopédie iranienne note sa lettre au début et la mentionne dans « A'yan al-Shi'a », un dictionnaire biographique des figures chiites. La fiche de données mentionne explicitement ce lien et n'utilise pas de données structurées.
 
-## Sources et méthode
+## Sources et méthodologie
 
-Cette page repose sur l'Encyclopaedia Iranica (Sajjad H. Rizvi), l'entrée biographique de Golha, ainsi que les articles Wikipédia en anglais, persan et arabe, tous lus intégralement et enregistrés comme sources de l'entité ; *al-Aʿlām* d'al-Zirikli est conservé comme un pointeur non lu. Les lectures contestées — le lieu de naissance, la lecture du décès de 1639, le pupillage de Mulla Sadra — sont énoncés plutôt que lissés.
+Cette page est basée sur l'Encyclopédie de l'Iran (Sajjad Razavi), ses entrées et les articles concernant les Wikipédias anglaise, persane et arabe. Toutes ont été lues en entier et les sources notées pour les cartes ; « Al-A'lam » d'Al-Zarkali contient un index illisible. Quant aux lectures contestées — son lieu de naissance, son certificat de mort en 1639 et les conseils de Mulla Sadra — elles sont formulées telles quelles, sans orthographe.

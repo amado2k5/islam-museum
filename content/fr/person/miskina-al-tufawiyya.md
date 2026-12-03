@@ -2,17 +2,17 @@
 id: person/miskina-al-tufawiyya
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/miskina-al-tufawiyya.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/miskina-al-tufawiyya.md}
 ---
 ## Résumé
-Miskina al-Tufawiyya fait partie des ascètes de [[place/basra|Bassorah]] à [[work/sifat-al-safwa|Sifat al-Safwa]] (n° 611) ; elle faisait partie de celles qui restaient constamment fidèles à des cercles de souvenir. {cite:sifat-al-safwa-tartusi-2012 p.716}
+Compassion pour Al-Tafawiya de la part d'Abdat [[place/basra|Bassorah]] dans [[work/sifat-al-safwa|Caractéristique d'élite]] (Biographie 611), et elle fait partie de ceux qui rasent régulièrement la gorge des hommes (hommes). {cite:sifat-al-safwa-tartusi-2012 p.716}
 
-## Le rassemblement d'Isa ibn Zadhan
-D'Ammar al-Rahib : elle assistait avec eux au rassemblement d'Isa ibn Zadhan à [[place/al-ubulla|al-Ubulla]], descendant de Bassorah expressément pour y parvenir. {cite:sifat-al-safwa-tartusi-2012 p.716}
+## Le concile de Jésus, fils de Zadhan,
+On raconte qu'Ammar Al-Raheb assistait aux réunions d'Isa bin Zadhan avec eux dans [[place/al-ubulla|Abla]], descendant de Bassorah jusqu'à ce qu'ils viennent à lui avec une intention claire. {cite:sifat-al-safwa-tartusi-2012 p.716}
 
-## Le rêve
-Ammar raconte qu'il l'a vue en rêve après sa mort et l'a accueillie ; elle a dit : « La pauvreté (maskana) est partie et la plus grande richesse est arrivée », et que tout le Paradis lui avait été ouvert pour aller où elle le voulait ; lorsqu'il lui demanda par quoi ? Elle répondit : « Par les rassemblements de la mémoire et de la patience dans la vérité. » Il lui demanda des nouvelles d'Isa ibn Zadhan et elle décrivit l'honneur qu'il avait reçu — Isa ayant jeûné jusqu'à ce qu'il soit courbé et que sa voix faide. {cite:sifat-al-safwa-tartusi-2012 p.716}
+## Vision
+Ammar raconta qu'il l'avait vu en rêve après sa mort et l'avait accueilli. Il a dit : La souffrance a disparu, et la plus grande richesse est venue. Il mentionna que le Paradis lui avait été donné pour qu'il reste où il voudrait. Quand il demanda : Qu'est-ce que c'est ? Il répondit : Avec la bonne rencontre de souvenirs et de patience. Il demanda des nouvelles d'Isa ibn Zadhan, et il raconta ce qu'il avait honoré. Isa jeûna jusqu'à ce qu'il s'incline et sa voix soit coupée. {cite:sifat-al-safwa-tartusi-2012 p.716}
 
 ## Pour les jeunes visiteurs
-Miskina était une femme de Bassorah qui aimait les rassemblements pour se souvenir de Dieu, et voyageait depuis sa ville pour assister aux leçons d'un bon enseignant.
+Une pauvre femme de Bassorah a adoré la réunion commémorative du Seigneur et a quitté sa ville pour suivre les cours avec un véritable professeur.

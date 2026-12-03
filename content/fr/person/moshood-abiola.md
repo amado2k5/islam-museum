@@ -2,27 +2,27 @@
 id: person/moshood-abiola
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-20), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate documents, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-20, source: content/en/person/moshood-abiola.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/moshood-abiola.md}
 ---
 
-# Moshood Abiola
+# Mashoud Abiola
 
-Moshood Kashimawo Olawale Abiola (24 août 1937 – 7 juillet 1998) était un magnat des affaires, éditeur et homme politique nigérian originaire d'Abeokuta. Il a bâti un vaste empire commercial, travaillé pour ITT et fondé le groupe de presse Concord, devenant ainsi l'un des hommes les plus riches d'Afrique {cite:wikipedia-moshood-abiola-en} {cite:wikidata-moshood-abiola}.
+Mashood Kashimawo Olawale Abiola (24 août 1937 – 7 juillet 1998) était un homme d'affaires, éditeur et homme politique nigérian originaire d'Abeokuta. Il a construit un vaste empire commercial, travaillé chez ITT et fondé le groupe de journaux Concord, devenant l'un des hommes les plus riches d'Afrique {cite:wikipedia-moshood-abiola-en} {cite:wikidata-moshood-abiola}. (Il n'a aucun article en arabe ou en ourdou sur Wikipédia ; ce texte a été rédigé à partir d'articles anglais et de Wikidata.)
 
-## L'élection du 12 juin
+## Élection du 12 juin
 
-Candidat du Parti social-démocrate avec Baba Gana Kingibe comme colistier, Abiola s'est présenté à l'élection présidentielle du 12 juin 1993 et a battu Bashir Tofa du Congrès national républicain, remportant même la victoire dans l'État d'origine de son adversaire, Kano. Les observateurs nationaux et internationaux ont qualifié cette élection de la plus libre et la plus équitable du Nigeria, mais le président militaire, Ibrahim Babangida, a annulé les résultats avant leur proclamation, provoquant une crise politique {cite:wikipedia-moshood-abiola-en}.
+Abiola s'est présenté à la présidence au nom du Parti social-démocrate et de Babagana Kengibe comme colistier, battant Bashir Tufa, le candidat du Congrès national du Parti républicain, lors des élections du 12 juin 1993 et remportant même le mandat de son rival à Kano. Des observateurs locaux et internationaux ont qualifié l'élection de la plus chaude et la plus équitable de l'histoire du Nigeria, mais le président militaire Ibrahim Babangida annula les résultats avant qu'ils ne soient finalisés, provoquant une crise politique {cite:wikipedia-moshood-abiola-en}.
 
-## Détention et mort
+## Arrestation et décès
 
-En juin 1994, Abiola se proclama président légitime et fut arrêté et détenu par le régime de Sani Abacha. Son épouse, Kudirat, figure de proue de la lutte pour le rétablissement de son mandat, fut assassinée en 1996. Abiola mourut en détention à Abuja le 7 juillet 1998, à la veille de sa libération prévue {cite:wikipedia-moshood-abiola-en} {cite:wikidata-moshood-abiola}. En 2018, le président Muhammadu Buhari lui a décerné à titre posthume le titre de Grand Commandeur de l'Ordre de la République fédérale — un honneur normalement réservé aux chefs d'État — et a déplacé la Journée de la démocratie du Nigéria au 12 juin en son honneur {cite:wikipedia-moshood-abiola-en}.
+En juin 1994, Abiola se déclara président légitime et fut arrêté par les autorités Sani Abasha. Sa femme, Qadiret, une des principales partisans de sa victoire, fut assassinée en 1996. Abiola mourut en détention à Abuja le 7 juillet 1998, exactement la nuit avant sa libération tant attendue {cite:wikipedia-moshood-abiola-en} {cite:wikidata-moshood-abiola}. En 2018, le président Muhammadu Buhari lui a décerné à titre posthume l'Ordre du Commandeur suprême de la République fédérale, une médaille généralement réservée aux chefs d'État, et a désigné le 12 juin comme Journée de la démocratie du Nigeria en son honneur {cite:wikipedia-moshood-abiola-en}.
 
-## L'affiliation, comme l'attestent les sources,
+## Affiliations par source
 
-L'article en anglais qualifie Abiola de « musulman du Sud », mentionne son appartenance à la société Ansar-Ud-Deen, son soutien, par le biais du Concordat national, à des causes islamiques, notamment la création d'une cour d'appel de la charia dans le sud-ouest, et le titre de Baba Adinni du Yorubaland qui lui a été conféré par des religieux musulmans en 1984. L'appartenance à une société musulmane, le soutien public à des causes islamiques et un titre religieux relèvent de l'association, de l'activité et de l'honneur, et non de l'affiliation à une école de pensée ; Wikidata ne mentionne que l'islam, et aucune source n'indique de madhhab. Son affiliation reste donc inconnue. {cite:wikipedia-moshood-abiola-en} {cite:wikidata-moshood-abiola}.
+Des articles en anglais décrivent Abiola comme un « musulman du Sud », mentionnant son appartenance à l'Association Ansar al-Din, et son journal « Concord » soutient diverses causes islamiques, notamment la création de la Cour d'appel de la charia dans le Sud-Ouest, l'adhésion du Nigeria à l'Organisation de la coopération islamique, et le titre « Baba Adini Europaland » qui lui a été attribué par des religieux musulmans en 1984 {cite:wikipedia-moshood-abiola-en}. Cependant, l'appartenance à des associations islamiques, le soutien public aux causes islamiques et les titres honorifiques sont des affiliations, des activités et des honneurs, et non des désignations sectaires ; Wikidata suffit à donner la valeur de « l'islam », et il n'existe aucune source mentionnant le courant jurisprudentiel. Par conséquent, le dossier ne mentionne pas d'affiliation. {cite:wikipedia-moshood-abiola-en} {cite:wikidata-moshood-abiola}.
 
 ## Sources
 
-- Les entités sources définies citées ci-dessus, enregistrées dans `data/source/`.
-- Les révisions de cet article doivent être datées et doivent mentionner la source qui a modifié chaque fait.
+- Les entités sources mentionnées ci-dessus sont listées dans `data/source/`.
+- Chaque critique de cet article est datée et cite des sources ayant modifié chaque incident.

@@ -2,25 +2,25 @@
 id: person/moutasem-al-hameedi
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/moutasem-al-hameedi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/moutasem-al-hameedi.md}
 ---
-# Moutasem Al-Hameedi
+# Moatasem Al-Humaidi
 
 ## Résumé
-Moutasem Al-Hameedi est un conférencier et auteur islamique dont les conférences enregistrées circulent largement en anglais. La série de podcasts de Muslim Central portant son nom diffuse ses conférences depuis 2015 et compte plusieurs centaines d'épisodes, tandis qu'Islamway recense un autre corpus de ses leçons enregistrées. {cite:listennotes-moutasem-al-hameedi} {cite:islamway-moutasem-al-hameedi}
+Moatasem Al-Humaidi est un conférencier et écrivain islamique dont les enregistrements de conférences sont largement diffusés en anglais. La série de podcasts Muslim Central utilise son nom dans ses conférences depuis 2015, atteignant des centaines d'épisodes, et IslamWeb inscrit d'autres collections de ses leçons enregistrées. {cite:listennotes-moutasem-al-hameedi} {cite:islamway-moutasem-al-hameedi}
 
-## Études et publications
-Sa biographie publiée indique qu'il a étudié auprès d'étudiants éminents d'al-Albani : Mashhoor Hasan (hadith et principes de jurisprudence), Hussain al-Awaaysha (jurisprudence et bonnes manières), Abu Suhaib, imam au Wise Islamic Centre au Royaume-Uni, Ayman as-Saadiq (grammaire et morphologie arabes) et Malik Sha'ban (credo et commentaire du Coran). Son travail de dawah, comme le mentionne la biographie, comprend des fonctions d'imam et de chargé de cours à la mosquée Ibn Taymiyyah à Londres et au Call to Islam Islamic Center à Luton, des conférences sur l'islam dans des universités et écoles britanniques, ainsi que l'animation d'émissions télévisées et de séries de conférences sur Huda TV. {cite:listennotes-moutasem-al-hameedi}
+## Éducation et position
+Sa biographie publiée mentionne qu'il a étudié sous la direction d'étudiants éminents d'Al-Albani : Mashhoor Hassan (Hadith et Principes du Fiqh), Hussein Al-Awasheh (Jurisprudence et Éthique), Abu Suhaib, imam au Wise Islamic Center en Angleterre, Ayman al-Sadiq (grammaire et morphologie) et Malik Shaaban (Credo et Tafsir). Ses activités missionnaires, telles que mentionnées dans la biographie, comprenaient : servir comme imam et conférencier à la mosquée Ibn Taymiyyah à Londres et au Da'wah Center for Islam à Luton, donner des conférences sur l'islam dans des universités et des écoles anglaises, ainsi que l'animation d'émissions télévisées et de séries de conférences sur la chaîne Huda. {cite:listennotes-moutasem-al-hameedi}
 
-## Écrits
-Il est l'auteur de Reach the Sweetness of Prayer, publié par Tertib Publishing en Malaisie en 2019. {cite:tadabburbooks-moutasem-al-hameedi}
+## Ses œuvres
+Parmi ses livres figure « Atteindre la douceur de la prière », publié par Arritz en Malaisie en 2019. {cite:tadabburbooks-moutasem-al-hameedi}
 
 ## Positions et foi
-Lisez cette section comme le rapport des sources, pas comme une décision d'un musée.
+Lisez cette section comme une présentation de ce que disent les sources, et non comme un jugement du musée.
 
-Aucune source consultée ne lui désigne personnellement une école juridique ou une affiliation théologique. Sa biographie mentionne ses enseignants, et les enseignants ne constituent pas une attestation scolaire. Sa foi est donc enregistrée comme inconnue. {cite:listennotes-moutasem-al-hameedi}
+Il n'existe aucune source qui examine le nom de l'école de jurisprudence ni son affiliation doctrinale personnelle avec celle-ci. Sa biographie mentionne ses enseignants, et les professeurs ne sont pas des documentaires sur l'école. Il consigne donc sa foi anonymement. {cite:listennotes-moutasem-al-hameedi}
 
 ## Références
-- Les sources nommées par identifiant ci-dessus, enregistrées sous `data/source/`.
-- Les traductions ultérieures et les amendements de cet article seront examinés périodiquement avec des dates explicites.
+- Les sources mentionnées ci-dessus peuvent être identifiées et sont listées dans `data/source/`.
+- Les traductions et corrections ultérieures de cet article nécessitent une révision périodique avec des dates claires.
