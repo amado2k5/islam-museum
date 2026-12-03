@@ -2,14 +2,21 @@
 id: group/aaoifi
 lang: ur
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/group/aaoifi.md}
 ---
 
-## خلاصہ
-اسلامی مالیاتی اداروں کی اکاؤنٹنگ و آڈٹ تنظیم بحرین میں قائم غیر منافع بخش ادارہ ہے، جو اسلامی مالیاتی اداروں کے لیے شرعی معیار بنانے اور فروغ دینے کے لیے قائم ہوا۔ {cite:wikipedia-aaoifi-en}
+## موجز
+هيئة المحاسبة والمراجعة للمؤسسات المالية الإسلامية ⁦(أيوفي)⁩ منظمة غير ربحية مقرها البحرين، أُنشئت لوضع المعايير الشرعية للمؤسسات المالية الإسلامية والمشاركين فيها والصناعة كلها وتعزيزها. {cite:wikipedia-aaoifi-en} وتنظم برامج للتطوير المهني، منها برنامج المحاسب القانوني الإسلامي وبرنامج التدقيق الجنائي. {cite:wikipedia-aaoifi-en}
 
-## تاسیس اور اثر
-یہ 26 فروری 1990 کو الجزائر میں دستخط شدہ معاہدے سے قائم ہوا اور 27 مارچ 1991 کو بحرین میں رجسٹر ہوا؛ 45 سے زیادہ ملکوں سے اس کے ارکان ہیں۔ {cite:wikipedia-aaoifi-en} بحرین، اردن، قطر، سوڈان اور دیگر جگہوں پر اس کے معیار نافذ ہیں، اور ملائیشیا، پاکستان اور سعودی عرب سمیت کئی ملکوں نے ان سے ماخوذ رہنما اصول جاری کیے ہیں۔ {cite:wikipedia-aaoifi-en}
+## التأسيس
+أُنشئت باتفاقية التأسيس التي وقّعتها مؤسسات مالية إسلامية في الجزائر العاصمة في 26 فبراير 1990، ثم سُجّلت في البحرين في 27 مارس 1991. {cite:wikipedia-aaoifi-en} ولها أعضاء من أكثر من 45 بلدا، منهم بنوك مركزية ومؤسسات مالية إسلامية. {cite:wikipedia-aaoifi-en}
 
-## حوالہ جات
-- انگریزی ویکیپیڈیا، «Accounting and Auditing Organization for Islamic Financial Institutions»، نظرِ ثانی 1383303015۔ {cite:wikipedia-aaoifi-en}
+## أثر معاييرها
+تُطبَّق معاييرها في البحرين ومركز دبي المالي العالمي والأردن ولبنان وقطر والسودان وسوريا، وأصدرت الجهات المختصة في أستراليا وإندونيسيا وماليزيا وباكستان والسعودية وجنوب أفريقيا إرشادات مستمدة منها. {cite:wikipedia-aaoifi-en}
+
+## البنية
+تضم جمعية عامة، ومجلس أمناء، ومجلسا لمعايير المحاسبة والمراجعة، كل منهما من خمسة عشر عضوا غير متفرغين، ولجنة شرعية، ولجنة تنفيذية، وأمينا عاما متفرغا يرأس الأمانة العامة. {cite:wikipedia-aaoifi-en}
+
+## المراجع
+- ويكيبيديا الإنجليزية، «Accounting and Auditing Organization for Islamic Financial Institutions»، المراجعة 1383303015. {cite:wikipedia-aaoifi-en}

@@ -2,15 +2,16 @@
 id: group/banu-salama-tawghzut
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/group/banu-salama-tawghzut.md}
 ---
-## خلاصہ
-بنو سلامہ جبل ونشریش میں تاوغزوت کے قلعے کے مالک تھے۔ ان کے سردار بنو یدللتن تھے جو توجین کی شاخوں میں سے تھے، اور یہ سب سے زیادہ طاقتور اور تعداد میں سب سے بڑے تھے۔ {cite:tarikh-ibn-khaldun-ibar}
+## جائزہ
+بنو سلامہ، ماؤنٹ وانشریش کے توغزوت قلعے کے سردار۔ ان کے سردار توجن کی یدالاتھن شاخ سے تھے، اور وہ سب سے زیادہ طاقتور اور تعداد میں تھے۔ {cite:tarikh-ibn-khaldun-ibar}
 
 ## رہائش
-انہوں نے بنو قاضی اور بنو مادون کے بعد الجعبات اور تاوغزوت میں ڈیرے ڈالے۔ {cite:tarikh-ibn-khaldun-ibar}
+انہوں نے جعبت میں سکونت اختیار کی اور بنی قاضی اور بنو مڈواد کے بعد حملہ کیا۔ {cite:tarikh-ibn-khaldun-ibar}
 
-## ان کی خبریں
-ان میں سے کچھ نے خوارج کی دعوت کی طرف میلان ظاہر کیا۔ جب ان کے سردار نصر بن عمر بن عثمان نے تلمسان پر قبضہ کیا تو انہوں نے ان کی بیعت کی، اور انہوں نے عدی بن سلطان اور ان کی قوم سے جنگ کی، تو انجام انہی کے حق میں رہا۔ {cite:tarikh-ibn-khaldun-ibar}
+## ان کی تاریخ
+کچھ نے خوارجیوں کے مشن میں ہمدردی ظاہر کی۔ ان کے رہنما نصر ابن عمر بن عثمان بن مسعود بن بو زید بن خالد بن عبدالرحمن تھے، جنہوں نے تلمسان پر قبضہ کرتے وقت ان کے وفاداری کا مظاہرہ کیا۔ انہوں نے عدی ابن سلطان اور اس کے لوگوں سے لڑائی کی، اور نتیجہ ان کے حق میں نکلا۔ {cite:tarikh-ibn-khaldun-ibar}
 
-ان کی حکومت تاوغزوت میں ابو زیان بن السلطان ابو سعید اور بنو مرین کے فتنوں کے زمانے تک قائم رہی، اور سنہ 783 ہجری تک۔ {cite:tarikh-ibn-khaldun-ibar}
+طغزوت پر ان کی حکمرانی ابو زیان بن سلطان ابو سعید کے دور اور 783 ہجری میں مارین قبائل کے تنازعات تک جاری رہی۔ {cite:tarikh-ibn-khaldun-ibar}

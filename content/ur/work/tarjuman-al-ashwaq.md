@@ -2,11 +2,11 @@
 id: work/tarjuman-al-ashwaq
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/work/tarjuman-al-ashwaq.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/work/tarjuman-al-ashwaq.md}
 ---
-## خلاصہ
-"ترجم الرحبت"، ایک شعری مجموعہ جسے محی الدین ابن عربی نے تصنیف کیا۔ دارالمعاریفہ کی جانب سے بیروت (2005) کے عنوان سے "دیوان ترجمن الاشواق" کے عنوان سے شائع ہوا۔ {cite:diwan-tarjuman-al-ashwaq-dar-marefah-2005 p.1}. ایڈیشن مجموعے کا آغاز ایسے اشعار سے کرتا ہے جن میں شاعر کہتا ہے کہ وہ عرب نسل کا ہے اور عربوں سے محبت کرتا ہے {cite:diwan-tarjuman-al-ashwaq-dar-marefah-2005 p.6}.
+## موجز
+"ترجم الرغبات"، مجموعة شعرية من تأليف محي الدين بن عربي. نشرت بواسطة دار المعرفة في بيروت (2005) تحت عنوان "ديوان ترجومان الأشواق" {cite:diwan-tarjuman-al-ashwaq-dar-marefah-2005 p.1}. تفتتح الطبعة المجموعة بأبيات يقول فيها الشاعر إنه من أصل عربي ويحب العرب {cite:diwan-tarjuman-al-ashwaq-dar-marefah-2005 p.6}.
 
-## ایڈیشن کے بارے میں نوٹ
-گروپ کا عنوان اور اس شخص کا نام جس نے ایڈیشن کو دوبارہ شائع کیا، اسے آپٹیکل کریکٹر ریکگنیشن (OCR) کے ذریعے دھندلے انداز میں پڑھا جاتا ہے، اس لیے ابھی تک ان پر ثانوی ماخذ سے انحصار نہیں کیا گیا۔ یہاں کی گئی آیات صرف ایڈیشن کے آغاز کے طور پر بیان کی گئی ہیں، اور ان میں سے کسی کو بھی اس اندراج میں منتقل نہیں کیا گیا۔
+## ملاحظة حول الطبعة
+يتم قراءة عنوان المجموعة واسم الشخص الذي أعد الطبعة بواسطة التعرف البصري على الحروف (OCR) بشكل مشوش، لذا لم يتم الاعتماد عليهما بعد من مصدر ثان. توصف الأبيات هنا فقط كبداية للطبعة، ولم يتم نقل أي منها إلى هذا الإدخال بأي منها.

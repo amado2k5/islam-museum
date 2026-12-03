@@ -2,29 +2,29 @@
 id: work/thimar-al-maqasid
 lang: ur
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate documents)', model: google-translate, run: gt-docs-ur-2026-12-03, source: content/ar/work/thimar-al-maqasid.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/work/thimar-al-maqasid.md}
 ---
-## خلاصہ
-"مسجدوں کے تذکرہ میں نیتوں کے پھل" ایک کتاب ہے جس کا ذکر الزرقلی نے [[person/yusuf-ibn-al-hasan-ibn-al-mibrad|یوسف ابن المبرد کی کتابوں میں سے "الاعلام" میں کیا]] ہے اور اس نے اس کے عنوان کے بعد حرف "ت" رکھا ہے، یعنی یہ چھپی ہوئی ہے۔ {cite:al-aalam vol. 8 p. 226}
+## موجز
+«ثمار المقاصد في ذكر المساجد» كتاب يذكره الزركلي في «الأعلام» بين كتب [[person/yusuf-ibn-al-hasan-ibn-al-mibrad|يوسف ابن المبرد]]، ويضع بعد عنوانه الحرف «ط»، أي أنه مطبوع. {cite:al-aalam vol. 8 p. 226}
 
-الزرکلی "الاعلام" کے تعارف میں اپنی علامتوں کی وضاحت کرتے ہیں: "ت" کا مطلب مطبوعہ اور "خ" کا مطلب ہے مخطوطہ۔ {cite:al-aalam front matter, key to the signs}
+ويشرح الزركلي رموزه في مقدمة «الأعلام»: «ط» تعني مطبوعاً و«خ» تعني مخطوطاً. {cite:al-aalam front matter, key to the signs}
 
 ## مصنف
-الزرکلی نے "ابن المبارد" کے اندراج میں اس کا ترجمہ کیا ہے: یوسف بن حسن بن احمد بن حسن، سن 840 سے 909 ہجری تک، 1436 سے 1503 عیسوی کے مطابق۔ {cite:al-aalam vol. 8 p. 225}
+يترجم له الزركلي في مادة «ابن المبرد»: يوسف بن حسن بن أحمد بن حسن، من سنة 840 إلى سنة 909 هـ، الموافقة 1436 إلى 1503 م. {cite:al-aalam vol. 8 p. 225}
 
-اس کا نام اس طرح مکمل ہوا: ابن عبد الہادی الصالحی، جمال الدین۔ {cite:al-aalam vol. 8 p. 225}
+ويتمّ الاسم عنده: ابن عبد الهادي الصالحي، جمال الدين. {cite:al-aalam vol. 8 p. 225}
 
-وہ اسے دمشق کے الصالحیہ ضلع سے تعلق رکھنے والے حنبلی مکتب فقہ کے ایک متعلم اور ہمہ گیر عالم کے طور پر بیان کرتے ہیں۔ {cite:al-aalam vol. 8 p. 225}
+ويصفه بأنه علّامة متفنّن من فقهاء الحنابلة، من أهل الصالحية بدمشق. {cite:al-aalam vol. 8 p. 225}
 
-## یہ کتاب ان کی تخلیقات میں درج ہے۔
-الزرکلی نے ابن المبارد کی کتابوں میں "ثمر المقاصد فی ذکر المساجد" کا ذکر کیا ہے اور اس پر "ت" کا حرف لگایا ہے۔ {cite:al-aalam vol. 8 p. 226}
+## الكتاب في ثبت مؤلفاته
+يذكر الزركلي «ثمار المقاصد في ذكر المساجد» بين كتب ابن المبرد، وقد وسمه بالحرف «ط». {cite:al-aalam vol. 8 p. 226}
 
-فہرست میں اس سے پہلے "خانوں کو جاننے کے لیے امداد" ہے اور اس میں حرف "T" بھی ہے۔ {cite:al-aalam vol. 8 p. 226}
+ويسبقه في القائمة «الإعانات على معرفة الخانات» وعليه الحرف «ط» أيضاً. {cite:al-aalam vol. 8 p. 226}
 
-ان کا کہنا ہے کہ جن کو وہ اپنی مخطوطی کتابیں کہتے ہیں ان میں سے اکثر دمشق میں ظاہریہ لائبریری میں مصنف کے ہاتھ کی تحریر میں محفوظ ہیں۔ {cite:al-aalam vol. 8 p. 226}
+ويقول إن معظم ما سمّاه من كتبه المخطوطة محفوظ بخط المؤلف في الظاهرية بدمشق. {cite:al-aalam vol. 8 p. 226}
 
-## جدید دور میں شائع ہوا۔
-اسد طلاس کے مضمون میں، الزرکلی نے اسے ایک ڈاکٹر آف لٹریچر کے طور پر بیان کیا ہے، جو حلب میں پیدا ہوا اور فوت ہوا۔ {cite:al-aalam vol. 6 p. 33}
+## نشره في العصر الحديث
+وفي مادة أسعد طلس يصفه الزركلي بأنه دكتور في الأدب من أهل حلب مولداً ووفاة. {cite:al-aalam vol. 6 p. 33}
 
-ان کا کہنا ہے کہ اس نے کچھ پرانے نسخے شائع کیے، جن میں ابن عبد الہادی کی "مسجدوں کا ذکر کرنے میں نیت کے پھل" بھی شامل ہے۔ {cite:al-aalam vol. 6 p. 33}
+ويقول إنه نشر بعض المخطوطات القديمة، منها «ثمار المقاصد في ذكر المساجد» لابن عبد الهادي. {cite:al-aalam vol. 6 p. 33}

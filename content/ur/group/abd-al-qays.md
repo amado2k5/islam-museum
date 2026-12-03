@@ -2,13 +2,14 @@
 id: group/abd-al-qays
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/group/abd-al-qays.md}
 ---
-## خلاصہ
-[[place/bahrayn|بحرین]] میں ربیعہ کا ایک قبیلہ۔ ابن اسحاق [[person/al-jarud-al-abdi|جارود]] کو «اخا عبد القیس» کہتے ہیں۔ {cite:ibn-hisham-saqqa 4/221}
+## نظرة عامة
+قبيلة من الربيعة في [[place/bahrayn|البحرين]]; ابن إسحاق يدعو [[person/al-jarud-al-abdi|الجارود]] "أخ عبد القيس". {cite:ibn-hisham-saqqa 4/221}
 
-## ابن ہشام کی سیرت میں
-جارود [[event/delegation-of-abd-al-qays|وفد عبد القیس]] کے ساتھ نبی کے پاس آئے، وہ مسلمان ہوئے اور ان کے ساتھی بھی۔ {cite:ibn-hisham-saqqa 4/221} نبی کی وفات کے بعد قبیلے کے جو لوگ مسلمان ہوئے تھے وہ [[person/al-gharur-ibn-al-mundhir|غرور بن منذر]] کے ساتھ اپنے پرانے دین کی طرف لوٹ گئے، تو جارود اٹھے اور انہیں اسلام کی طرف بلایا۔ {cite:ibn-hisham-saqqa 4/222} نبی نے فتح مکہ سے پہلے [[person/al-ala-ibn-al-hadrami|علاء بن حضرمی]] کو [[person/al-mundhir-ibn-sawa|منذر بن ساوی العبدی]] کی طرف بھیجا تھا، وہ مسلمان ہو گئے، اور علاء بحرین پر نبی کے امیر تھے۔ {cite:ibn-hisham-saqqa 4/222}
+## في سيرة ابن هشام
+الجارود جاء معهم [[event/delegation-of-abd-al-qays|وفد عبد القيس]] واعتنق النبي الإسلام، وأصحابه اعتنقوه أيضا. {cite:ibn-hisham-saqqa 4/221} عندما توفي النبي، عاد من القبيلة الذين اعتنقوا دينهم السابق تحت حكم [[person/al-gharur-ibn-al-mundhir|الغغر بن المنذر]]; وقف الجارود ودعاهم للعودة إلى الإسلام. {cite:ibn-hisham-saqqa 4/222} قبل فتح مكة، أرسله النبي [[person/al-ala-ibn-al-hadrami|العلاء بن الحضرمي]] إلى [[person/al-mundhir-ibn-sawa|المنذر بن سوى العبدي]]، الذي اعتنق الإسلام؛ كان العلاء واليا للنبي على البحرين. {cite:ibn-hisham-saqqa 4/222}
 
-## یہاں جو بیان نہیں ہوا
-ان کا پہلا وفد 5 ہجری میں اشج العصری کی قیادت میں آیا تھا، جنہوں نے الرحیق المختوم اور صحیحین سے شربت کے بارے میں سوال کیا۔ {cite:mubarakpuri-raheeq p.445}
+## ما لم يُذكر هنا
+وفدهم الأول في سنة 5 ه، مع العحج الأسري، وأسئلتهم حول المشروبات كما هو مسجل في الرحيق المختوم والصحيحين. {cite:mubarakpuri-raheeq p.445}

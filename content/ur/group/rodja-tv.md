@@ -2,18 +2,19 @@
 id: group/rodja-tv
 lang: ur
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/group/rodja-tv.md}
 ---
-## Summary
-Rodja TV is an Indonesian dawah television channel launched in 2009, the television arm of the Radio Rodja network of Cileungsi, Bogor, run by the Cahaya Sunnah foundation (Yayasan Cahaya Sunnah). The network began as a community radio station in 2005 and broadcasts Qur'an recitation, hadith study and lectures in the Ahlus Sunnah wal Jama'ah frame — RODJA abbreviates Radio Dakwah Ahlussunnah wal Jamaah, and its slogan is "Menebar Cahaya Sunnah", spreading the light of the Sunna. Its YouTube channel counted about 578 thousand subscribers by vidIQ's count read on 3 November 2026, a dated platform figure. {cite:appkk-radio-rodja-overview} {cite:youtube-rodjatv}
+## خلاصہ
+روڈگا ٹی وی ایک انڈونیشین دعوت ٹیلی ویژن چینل ہے جو 2009 میں شروع ہوا۔ یہ روڈگا ریڈیو نیٹ ورک کا ٹیلی ویژن شاخ ہے جو چلونگسی، بوگور میں واقع ہے اور اسے جہایا فاؤنڈیشن ⁦(یایاسان جہایا صنعا)⁩ کے زیر انتظام چلایا جاتا ہے۔ نیٹ ورک نے 2005 میں کمیونٹی ریڈیو شروع کیا، جو اہل السنت والجماعة کے دائرہ کار میں قرآن کی تلاوت، حدیث اور لیکچرز نشر کرتا تھا؛ نام 'روجہ' 'اہل السنہ والجماعة دعوہ ریڈیو' کا مخفف ہے، اور اس کا نعرہ ہے 'سنت کی روشنی پھیلانا'۔ اس کے یوٹیوب چینل کے سبسکرائبرز کی تعداد تقریبا 578,000 تک پہنچ گئی جو 3 نومبر 2026 کو پڑھے گئے vidIQ میٹر کے مطابق تھی، جو معارک پلیٹ فارم کا نمبر ہے۔ {cite:appkk-radio-rodja-overview} {cite:youtube-rodjatv}
 
-## From radio to television
-Radio Rodja began with experimental community FM broadcasts in Cileungsi in early 2005 and was officially launched in 2007 on 756 AM. {cite:appkk-radio-rodja-overview} Rodja TV followed in 2009 as an internet-streaming channel, and from 2011 the network's television output also went out by satellite; the radio and television studios share a complex on Jalan Pahlawan, Kampung Tengah, Cileungsi, beside Masjid Al-Barkah, and the radio signal is relayed by partner stations across Indonesia. {cite:appkk-radio-rodja-overview} A 2016 academic study of Salafi media counts Radio Rodja among the most important Salafi stations in Indonesia and records that Rodja Radio and Rodja TV operated under the management of KPMI, the Indonesian Muslim Entrepreneurs Community. {cite:archipel-salafi-dakwah-radio}
+## ریڈیو سے ٹیلی ویژن تک
+ریڈیو روڈگا نے 2005 کے اوائل میں چلونگسی میں ایک کمیونٹی ریڈیو اسٹیشن کے طور پر ایف ایم پر پائلٹ نشریات شروع کی، اور 2007 میں 756 AM فریکوئنسی پر باضابطہ طور پر لانچ کیا گیا۔ {cite:appkk-radio-rodja-overview} پھر 2009 میں، روڈگا ٹی وی کو آن لائن چینل کے طور پر لانچ کیا گیا، اور 2011 سے نیٹ ورک کی ٹیلی ویژن پروڈکشن سیٹلائٹ کے ذریعے بھی نشر کی جا رہی ہے؛ ریڈیو اور ٹیلی ویژن اسٹوڈیوز جالان بہلاوان، کامپونگ ٹینگاہ، چلونگسی میں ایک کمپلیکس شیئر کرتے ہیں، جو البرکہ مسجد کے ساتھ ہے، اور ریڈیو سگنل انڈونیشیا بھر کے شراکت دار اسٹیشنز کے ذریعے نشر کیا جاتا ہے۔ {cite:appkk-radio-rodja-overview} 2016 میں سلفی میڈیا کی جانب سے شائع ہونے والی ایک علمی تحقیق میں ریڈیو روڈگا کو انڈونیشیا کے سب سے اہم سلفی اسٹیشنز میں شمار کیا گیا ہے، اور نوٹ کیا گیا ہے کہ روڈگا ریڈیو اور روڈگا ٹی وی انڈونیشیا کی مسلم کاروباری برادری KPMI کے انتظام کے تحت کام کرتے تھے۔ {cite:archipel-salafi-dakwah-radio}
 
-## Content and orientation
-The channel's schedule is built around Qur'an recitation, hadith lessons and recorded lectures by its regular teachers, among them Abu Yahya Badrusalam, whose lessons are recorded at Masjid Al-Barkah in the Rodja complex. Academic studies of Indonesian dawah media treat Rodja as a Salafi broadcaster; the museum records this as the network's documented orientation, stated factually, and not as a ruling on any individual associated with it. {cite:archipel-salafi-dakwah-radio} {cite:appkk-radio-rodja-overview}
+## مواد اور سمت
+چینل کا شیڈول قرآن کی تلاوت، حدیث کے اسباق، اور اس کے مستقل اساتذہ کے ریکارڈ شدہ لیکچرز پر مبنی ہے، جن میں ابو یحییٰ بدر السلام بھی شامل ہیں، جن کے اسباق الباراکہ مسجد کے اندر رجہ کمپلیکس میں ریکارڈ کیے جاتے ہیں۔ روجہ میں انڈونیشین دعوہ میڈیا پر علمی مطالعات کو سلفی نشریاتی ذریعہ کے طور پر لیا جاتا ہے؛ میوزیم اسے نیٹ ورک کی دستاویزی سمت کے طور پر ریکارڈ کرتا ہے، جو معروضی طور پر حوالہ دیا گیا ہے، نہ کہ کسی فرد پر فیصلہ کے طور پر۔ {cite:archipel-salafi-dakwah-radio} {cite:appkk-radio-rodja-overview}
 
-## References
-- Radio Rodja 2017 app listing, station overview, as read on 4 November 2026. {cite:appkk-radio-rodja-overview}
-- Sunny Lie, "Salafi Dakwah Radio: A Contest for Religious Authority", Archipel 91 (2016), as read on 4 November 2026. {cite:archipel-salafi-dakwah-radio}
-- Rodja TV, YouTube channel (@rodjatv), checked 4 November 2026. {cite:youtube-rodjatv}
+## حوالہ جات
+- 'ریڈیو روڈگا 2017' ایپ کی فہرست، اسٹیشن کا جائزہ، جیسا کہ 4 نومبر 2026 کو پڑھا گیا۔ {cite:appkk-radio-rodja-overview}
+- سانی لی، "سلفی دعوت ریڈیو: مذہبی اتھارٹی کے لیے جدوجہد،" آرکیپیلاگو 91 (2016)، جیسا کہ 4 نومبر 2026 کو پڑھا گیا۔ {cite:archipel-salafi-dakwah-radio}
+- روڈجا ٹی وی، یوٹیوب چینل (@rodjatv)، 4 نومبر 2026 کو چیک کیا گیا۔ {cite:youtube-rodjatv}

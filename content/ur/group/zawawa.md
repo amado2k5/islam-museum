@@ -2,14 +2,15 @@
 id: group/zawawa
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/group/zawawa.md}
 ---
-## خلاصہ
-زواوہ کتامہ کے بطون میں سے ہیں، اور کتامہ بربروں کے سب سے بڑے بطون میں سے ہے۔ ابن خلدون بیان کرتے ہیں کہ ان کے مساکن بجایہ سے تدلس تک بلند پہاڑوں اور دشوار گزار راستوں میں تھے۔ {cite:tarikh-ibn-khaldun-ibar}
+## جائزہ
+زواوا کٹاما کی ایک شاخ ہے، اور کوٹاما بربروں کی سب سے بڑی شاخوں میں سے ایک ہے۔ ابن خلدون کہتے ہیں کہ ان کے وطن جعت کے ارد گرد بلند پہاڑ اور کھردرے علاقے تھے، یہاں تک کہ وہ دھوکہ کھا گیا۔ {cite:tarikh-ibn-khaldun-ibar}
 
-## ان کے واقعات
-ان کے بہت سے بطون ہیں۔ ابن خلدون انہیں مغرب کے فتنوں میں سخت جنگجو اور نہایت بہادر لوگ قرار دیتے ہیں۔ {cite:tarikh-ibn-khaldun-ibar}
+## ان کی تاریخ
+ان کی کئی شاخیں ہیں۔ ابن خلدون انہیں مراکش کے تنازعات میں پرجوش اور مضبوط افراد کے طور پر بیان کرتے ہیں۔ {cite:tarikh-ibn-khaldun-ibar}
 
-انہوں نے قلعہ میں بنو حماد کے بادشاہوں، زیریوں اور بنو عبد الواد سے کشمکش کی۔ ان کا معاملہ اپنے پہاڑوں میں پہاڑی لوگوں کے طریقے پر قائم رہا، یہاں تک کہ ابن خلدون کا زمانہ آ گیا۔ {cite:tarikh-ibn-khaldun-ibar}
+انہوں نے قلعے میں بنی حماد کے بادشاہوں سے مقابلہ کیا، اور زرین اور بنو عبد الواد کے ساتھ بھی۔ ان کے معاملات پہاڑوں میں پہاڑی قوموں کے انداز میں چلائے جاتے تھے، یہاں تک کہ ابن خلدون کے دور تک۔ {cite:tarikh-ibn-khaldun-ibar}
 
-مزید ماخذ کی ضرورت ہے: تواریخ، اور ابن خلدون کے علاوہ کوئی دوسرا ماخذ۔
+دوسرا ماخذ درکار ہے: تاریخیں، اور ابن خلدون کے علاوہ ایک اور ماخذ۔
