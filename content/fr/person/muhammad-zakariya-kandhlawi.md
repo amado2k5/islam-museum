@@ -2,32 +2,32 @@
 id: person/muhammad-zakariya-kandhlawi
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/muhammad-zakariya-kandhlawi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/muhammad-zakariya-kandhlawi.md}
 ---
 
-# Muhammad Zakariya Kandhlawi
+# Mohamed Zakaria Al-Kandhlawi
 
 ## Résumé
 
-Muhammad Zakariya Kandhlawi (2 février 1898 – 24 mai 1982) était un érudit indien des hadiths de Kandhla, Shaykh al-Hadith de Mazahir Uloom Saharanpur et le neveu de Muhammad Ilyas Kandhlawi, le fondateur du Tablighi Jamaat. {cite:wikipedia-muhammad-zakariya-kandhlawi-en} {cite:wikipedia-muhammad-zakariya-kandhlawi-ur} Le début de l'article en anglais le qualifie de spécialiste sunnite des hadiths de l'école Deobandi ; son Fada'il-e-A'mal devint le programme du Tablighi Jamaat. {cite:wikipedia-muhammad-zakariya-kandhlawi-en} {cite:wikipedia-muhammad-zakariya-kandhlawi-ur}
+Muhammad Zakaria Al-Kandhlawi Al-Madani (2 février 1898 – 24 mai 1982) était un érudit indien des hadiths originaire de Kandhala, cheikh des hadiths dans la Manifestation de la connaissance de Saharanpur, et neveu de Muhammad Ilyas Al-Kandhlawi, fondateur du groupe Tabligh.{cite:wikipedia-muhammad-zakariya-kandhlawi-ar}{cite:wikipedia-muhammad-zakariya-kandhlawi-ur} Des articles en anglais le décrivaient initialement comme un érudit sunnite des hadiths hanafites issus de l'école Deobandi, et son livre « Fada'il A'mal » devint une figure de référence dans le groupe des Tablighs.{cite:wikipedia-muhammad-zakariya-kandhlawi-en}{cite:wikipedia-muhammad-zakariya-kandhlawi-ur}
 
-## Jeunesse et formation
+## Enfance et éducation
 
-Il est né à Kandhla le 11 Ramadan 1315 H (2 février 1898), fils unique de Muhammad Yahya Kandhlawi ; le modèle d'âge de l'article en anglais correspond au 3 février et Wikidata indique également les 3 et 12 février. {cite:wikipedia-muhammad-zakariya-kandhlawi-en} {cite:wikipedia-muhammad-zakariya-kandhlawi-ar} {cite:wikidata-muhammad-zakariya-kandhlawi} À deux ans, il déménagea à Gangoh, où son père vivait avec Rashid Ahmad Gangohi, et en 1910 il partit avec son père à Saharanpur pour étudier Mazahir Uloom, où il étudia les collections de hadiths sous la direction de son père et, en 1916, relut Sahih al-Bukhari et Jami' al-Tirmidhi sous Khalil Ahmad Saharanpuri, qu'il assista au commentaire de Badhl al-Majhud. {cite:wikipedia-muhammad-zakariya-kandhlawi-en} {cite:wikipedia-muhammad-zakariya-kandhlawi-ar}
+Il est né à Kandehla, onze nuits avant le Ramadan en 1315 h / 2 février 1898, fils unique de Muhammad Yahya Al-Kandalawi ; le modèle d'âge dans l'article anglais compte comme le 3 février, et Wikidata indique également les 3 et 12 février.{cite:wikipedia-muhammad-zakariya-kandhlawi-ar}{cite:wikipedia-muhammad-zakariya-kandhlawi-en}{cite:wikidata-muhammad-zakariya-kandhlawi} Il fut emmené enfant à Kankuh, où son père vivait avec Rashid Ahmad al-Kankuhi. Puis, en 1328 H, il s'installa avec son père à Saharanpur pour étudier les sciences, où il étudia les livres de hadith sous la direction de son père, puis étudia Sahih al-Bukhari et Sunan al-Tirmidhi sous Khalil Ahmad al-Saharanpuri en 1334 H., et l'aida à rédiger « Badhl al-Majhud », un commentaire sur Sunan Abi Dawood.{cite:wikipedia-muhammad-zakariya-kandhlawi-ar}{cite:wikipedia-muhammad-zakariya-kandhlawi-en}
 
-## Bay'ah et khilafah
+## Les promesses et leur succession
 
-En 1333 H (1915), il donna la bay'ah de la main de Khalil Ahmad Saharanpuri, le prenant comme guide spirituel. {cite:wikipedia-muhammad-zakariya-kandhlawi-en} L'article arabe indique qu'il resta fidèle à son shaykh Khalil Ahmad, qui lui accorda un ijaza général et en fit son khalifa, et l'article anglais rapporte que son shaykh lui conféra la khilafah en quatre silsilas — Chishtiyya, Suhrawardiyya, Qadiriyya et Naqshbandiyya. {cite:wikipedia-muhammad-zakariya-kandhlawi-ar} {cite:wikipedia-muhammad-zakariya-kandhlawi-en}
+Il prêta allégeance en 1333 H (1915 ap. J.-C.) par Khalil Ahmad Al-Saharnafouri, faisant de lui son guide spirituel.{cite:wikipedia-muhammad-zakariya-kandhlawi-en} Les articles arabes mentionnent qu'il était loyal envers son maître Khalil Ahmad, qui lui accorda une licence générale et le remplaça. Les articles anglais mentionnent que son maître lui accorda un califat en quatre ordres : Jashti, Suhrawardiyyy, Qadiriyya et Naqshbandiyya.{cite:wikipedia-muhammad-zakariya-kandhlawi-ar}{cite:wikipedia-muhammad-zakariya-kandhlawi-en}
 
-## Enseignement et œuvres
+## Enseignement et publication
 
-Il fut nommé enseignant à Mazahir Uloom en 1916 à dix-huit ans, passa à enseigner les livres de dawrah des hadiths, et enseigna à Sahih al-Bukhari en entier seize fois avant que les cataractes ne mettent fin à son enseignement en 1968. {cite:wikipedia-muhammad-zakariya-kandhlawi-en} Ses œuvres incluent Awjaz al-Masalik, son commentaire en six volumes sur Muwatta de Malik, Khasa'il-i Nabawi, et la série Faza'il, dont Fada'il-e-A'mal est une lecture obligatoire dans le Tablighi Jamaat ; ses essais sont décrits, dans le profil Oxford cité dans l'article, comme une lecture obligatoire pour les membres du mouvement. {cite:wikipedia-muhammad-zakariya-kandhlawi-en} Il a soutenu le Tablighi Jamaat fondé par son oncle tout au long de sa vie. {cite:wikipedia-muhammad-zakariya-kandhlawi-en} {cite:wikipedia-muhammad-zakariya-kandhlawi-ur}
+Il fut nommé enseignant dans le domaine des sciences en 1916, à l'âge de dix-huit ans, se déforma à enseigner des livres dans les cours de Hadith et étudia le Sahih al-Bukhari en entier seize fois avant que ses douleurs oculaires (cataractes) ne cessent d'enseigner en 1968.{cite:wikipedia-muhammad-zakariya-kandhlawi-en} Parmi ses œuvres figurent « Awjaz al-Masalik », une explication en six volumes de Muwatta Malik, « Caractéristiques de la prophétie », et la série « Fada'il », qui devint plus tard « Fada'il A'mal », parmi lesquelles figurent les lectures obligatoires dans la congrégation prêchière.{cite:wikipedia-muhammad-zakariya-kandhlawi-en} Tout au long de sa vie, il a soutenu le groupe Tabligh fondé par son oncle.{cite:wikipedia-muhammad-zakariya-kandhlawi-ur}
 
-## Décès
+## Sa mort
 
-Il tomba malade à Médine le 16 mai 1982 et y mourut le 24 mai 1982 ; son corps fut enterré le même jour à Jannat al-Baqi, près de l'enclos de la famille du Prophète, comme il l'avait souhaité. {cite:wikipedia-muhammad-zakariya-kandhlawi-en} Wikidata indique également une valeur de décès du 24 mai 1983, que le récit détaillé de l'article ne confirme pas. {cite:wikidata-muhammad-zakariya-kandhlawi}
+Il tomba malade à Médine le 16 mai 1982 et y mourut le 24 mai 1982. Il fut enterré le même jour à Jannat al-Baqi', près de la clôture de la Maison du Prophète, selon sa recommandation.{cite:wikipedia-muhammad-zakariya-kandhlawi-en} Wikidata indique également la date de décès comme étant le 24 mai 1983, ce qui n'est pas étayé par le récit détaillé de l'article.{cite:wikidata-muhammad-zakariya-kandhlawi}
 
 ## Références
 
-{{cite:wikipedia-muhammad-zakariya-kandhlawi-en}} {{cite:wikipedia-muhammad-zakariya-kandhlawi-ur}} {{cite:wikipedia-muhammad-zakariya-kandhlawi-ar}} {{cite:wikidata-muhammad-zakariya-kandhlawi}}
+{{cite:wikipedia-muhammad-zakariya-kandhlawi-ar}} {{cite:wikipedia-muhammad-zakariya-kandhlawi-en}} {{cite:wikipedia-muhammad-zakariya-kandhlawi-ur}} {{cite:wikidata-muhammad-zakariya-kandhlawi}}

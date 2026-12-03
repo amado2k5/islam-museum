@@ -2,33 +2,33 @@
 id: person/muhammad-bazmool
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/muhammad-bazmool.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/muhammad-bazmool.md}
 ---
 ## Résumé
-Muhammad ibn Umar ibn Salim Bazmool est un érudit saoudien né à La Mecque. Il est professeur au département du Livre et de la Sunna au Collège de Da'wa et Usul al-Din, Université Um al-Qura, et sa spécialisation est les sciences du Coran et des Hadiths. {cite:shamela-muhammad-bazmool} {cite:almrj3-muhammad-bazmool}
+Muhammad bin Omar bin Salim Bazmoul était un érudit saoudien né à La Mecque. Il est professeur au département de Coran et de Sunna au Collège de Da'wah et de Fondamentaux de la Religion à l'Université Um Al-Qura, spécialisé en sciences coraniques et hadithiques ainsi qu'en sciences scientifiques. {cite:shamela-muhammad-bazmool} {cite:almrj3-muhammad-bazmool}
 
-Aucune source consultée ne publie de date de naissance pour lui ; la biographie d'Al-Mrj3 indique que sa date de naissance n'est pas précisée et qu'il est dans la soixantaine, donc aucune date de naissance n'est enregistrée ici. {cite:almrj3-muhammad-bazmool}
+Les sources disponibles ne publient pas sa date de naissance ; la traduction sur le site de référence indique que sa date de naissance n'est pas mentionnée et qu'il a une soixantaine d'années, donc aucune date de naissance n'est enregistrée ici. {cite:almrj3-muhammad-bazmool}
 
 ## Carrière
-Bazmool a obtenu ses diplômes de premier et de troisième cycle à l'Université Um al-Qura ; sa thèse de master portait sur le hadith Mudtarib, et son doctorat était un takhrij (traçage des sources) des hadiths de l'Al-Mu'jam al-Awsat d'al-Tabarani. {cite:shamela-muhammad-bazmool} {cite:almrj3-muhammad-bazmool}
+Bazmoul a obtenu ses diplômes universitaires et de troisième cycle à l'Université Um Al-Qura, et sa thèse de maîtrise portait sur Hadith perturbé, ainsi que sa thèse de doctorat sur l'authentification du hadith Al-Mu'jam Al-Awsat par Al-Tabarani. {cite:shamela-muhammad-bazmool} {cite:almrj3-muhammad-bazmool}
 
-À Um al-Qura, il occupa des postes académiques et administratifs : chef par intérim du département de Qira'at, vice-doyen par intérim du Collège de Da'wa et Usul al-Din pour les affaires académiques, et directeur du Centre pour la renaissance du patrimoine islamique, avant de s'installer comme professeur au département du Livre et de la Sunna. {cite:shamela-muhammad-bazmool}
+Il a occupé des postes académiques et administratifs à l'Université Um Al-Qura : il a été vice-doyen du département de récitation du Coran, vice-doyen de la Faculté de Da'wah et des Fondations religieuses pour les affaires éducatives, et directeur du Centre pour la renaissance du patrimoine islamique, avant de s'installer comme professeur au département d'Al-Coran et de la Sunnah. {cite:shamela-muhammad-bazmool}
 
-Il voyage hors du Royaume lors de tournées de dawah, donnant des cours et des conférences dans des centres et des mosquées. {cite:almrj3-muhammad-bazmool}
+Il voyagea en mission hors du Royaume, donnant des cours et des conférences dans des centres et des mosquées. {cite:almrj3-muhammad-bazmool}
 
-Lors de la saison du Hajj de 1443 H (2022), le Grand Mufti du Royaume lui confia, parmi plusieurs érudits, la mission de répondre aux questions des pèlerins, en sa qualité de commissaire d'ifta pour la région de La Mecque. {cite:sanews-muhammad-bazmool}
+Pendant la saison du Hajj de 1443 H (2022 ap. J.-C.), le Grand Mufti du Royaume, accompagné de plusieurs cheikhs, lui confia la mission de répondre aux questions des pèlerins, en sa qualité de commissaire de la fatwa dans la région de La Mecque. {cite:sanews-muhammad-bazmool}
 
 ## Œuvres
-Ses livres publiés et listés sur sa page d'auteur sur Al-Daleel Online incluent « Akhlaq al-Tabib al-Muslim » (L'éthique du médecin musulman), « Ithaf al-Anam bi-Sharh al-Sunna wa-Ahkamiha Tamaman », « Is'af al-Hayran bi-Fihris Ma'ani al-Qur'an », « Laysa min Usul al-Fiqh », « Laysa min Manhaj al-Salaf », « Al-Amn Mas'uliyyat al-Jami » et « Al-Yusr wa'l-Samaha fi'l-Islam ». {cite:aldaleelonline-muhammad-bazmool}
+Parmi ses œuvres publiées listées sur sa page d'auteur sur le site Al-Daleel Online figurent : « L'éthique des médecins musulmans », « Ithaf al-Anam bi Sharh al-Sunnah wa Ahkamha al-Katmal », « Is'af al-Confeir bi Fihris Ma'ani al-Qur'an », « Cela n'est pas dérivé des principes de la Firisprudence », « Pas de la méthodologie Salaf », « La sécurité est la responsabilité de chacun » et « La facilité et la tolérance en islam ». {cite:aldaleelonline-muhammad-bazmool}
 
-Ses leçons et conférences circulent en audio et vidéo sur les chaînes et plateformes de dawah, et son compte Twitter, qu'il a rejoint en décembre 2012, comptait plus de 37 000 abonnés selon la biographie d'Al-Mrj3 publiée en janvier 2025 — des chiffres de la plateforme enregistrés avec leur date. {cite:almrj3-muhammad-bazmool}
+Ses leçons ainsi que ses cours audio et vidéo sont publiés sur les chaînes et plateformes de Da'wah. Il possède un compte Twitter qu'il a fusionné en décembre 2012, et ses abonnés ont dépassé 37 000 selon une traduction de référence publiée en janvier 2025, qui est le numéro de plateforme avec une date précise. {cite:almrj3-muhammad-bazmool}
 
-## Positions et critiques
-Cette section expose ce que rapportent les sources ; ce n'est pas un verdict du musée.
+## Position et critiques
+Cette section doit être lue comme une présentation de ce que disent les sources, et non comme un jugement du musée.
 
-Les sources arabes le présentent comme un érudit des sciences du Coran et des Hadiths, occupé de l'enseignement universitaire, de l'ifta et de la dawah, et ses livres et articles portent sur la Sunna et ses décisions, la théorie juridique et l'éthique professionnelle. {cite:aldaleelonline-muhammad-bazmool} {cite:almrj3-muhammad-bazmool} Aucune couverture critique indépendante de lui n'a été trouvée dans les sources consultées, et le musée ne consigne que ce que les sources enregistrées établissent. {cite:almrj3-muhammad-bazmool}
+Les sources arabes le décrivent comme un érudit des sciences coraniques et des hadiths, impliqué dans l'enseignement universitaire, la publication de fatwas et l'enseignement des études religieuses. Ses livres et articles tournent autour de la Sunna et de ses décisions, des principes de jurisprudence et de l'étiquette professionnelle. {cite:aldaleelonline-muhammad-bazmool} {cite:almrj3-muhammad-bazmool} Les sources consultées n'ont pas pu trouver une couverture critique indépendante à ce sujet, si bien que le musée s'est limité à présenter ce qui avait été confirmé par les sources enregistrées. {cite:almrj3-muhammad-bazmool}
 
 ## Références
-- Son CV sur sa page d'auteur sur Al-Maktaba al-Shamela ; sa biographie sur Al-Mrj3 (janvier 2025) ; sa page d'auteur sur Al-Daleel Online ; et le reportage Saudi News sur les commissions de l'ifta du Hajj 1443 H (30 juin 2022) ; tous vérifiés le 25 octobre 2026.
-- Les sources sont définies en `data/source/`.
+- Son CV se trouve sur la page de l'auteur à la Bibliothèque complète, sa biographie sur le site Marja' (janvier 2025), la page de l'auteur sur Al-Daleel Online, ainsi que les nouvelles de « Saudi News » concernant l'obligation d'une fatwa pour le Hajj 1443 H (30 juin 2022) ; toutes ont été vérifiées le 25 octobre 2026.
+- Source définie dans `data/source/`.

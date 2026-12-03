@@ -2,14 +2,14 @@
 id: person/muhanna-ibn-sultan-al-yaarubi
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/muhanna-ibn-sultan-al-yaarubi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/muhanna-ibn-sultan-al-yaarubi.md}
 ---
 ## Vue d'ensemble
-Muhanna ibn Sultan ibn Majid ibn Mubarak ibn Bil'arab (Bil'arab est aussi appelé Abu al-Arab), de la lignée Ya'rubi, fut le sixième des imams Ya'rubi d'Oman. Al-Zirikli indique sa mort en 1133 H, 1720 ap. J.-C., sans année de naissance {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 316}.
+Muhanna bin Sultan bin Majid bin Mubarak bin Belarabi (également appelé Abu al-Arab), issu de la lignée Yarubi, fut le sixième imam Yarubi à Oman. Al-Zarkali mourut en 1133 H, 1720 apr. J.-C., sans connaître son année de naissance {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 316}.
 
-## Son imamat
-Il reçut le serment d'allégeance au fort d'al-Hazm après la mort du sultan ibn Sayf ; al-Zirikli cite 1131 H à ce moment-là et affirme que le peuple vivait en sécurité à son époque {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 316}.
+## Le pays
+Il prêta serment d'allégeance à la forteresse d'Al-Hazim après la mort de Sultan bin Saif ; Al-Zarkali mentionne l'année 1131 H à cette époque et affirme que des gens vivaient en toute sécurité de son vivant {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 316}.
 
-## La révolte de Ya'rub ibn Bil'arab
-Ya'rub ibn Bil'arab ibn Sultan se souleva contre lui, appelant à l'imamat de Sayf ibn Sultan ibn Sayf, dont la mort d'al-Zirikli date de 1155 H. Muhanna ne tint pas bon, et Ya'rub le captura et le tua {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 316}.
+## Pemberontakan Yaqub ibn Belarbi
+Yaqub ibn Balarabi ibn Sultan se révolta contre lui et invoqua la prêtrise de Saif ibn Sultan ibn Saif, mort à al-Zarkali en 1155 H. Al-Muhanna ne put tenir sa position, si bien que Yaqub le captura et le tua {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 316}.

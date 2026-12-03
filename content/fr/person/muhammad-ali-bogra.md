@@ -2,28 +2,28 @@
 id: person/muhammad-ali-bogra
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/muhammad-ali-bogra.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/muhammad-ali-bogra.md}
 ---
 
-# Mohammad Ali Bogra
+# Mohamed Ali Bughra
 
 ## Résumé
 
-Mohammad Ali Bogra (19 octobre 1909 – 23 janvier 1963) était un homme politique et diplomate pakistanais qui fut le troisième Premier ministre du Pakistan de 1953 à 1955. {cite:wikipedia-muhammad-ali-bogra-en} Rappelé de Washington pour succéder à Khawaja Nazimuddin, il est reconnu pour la formule Bogra, sa proposition constitutionnelle de partage du pouvoir entre les deux ailes pakistanaises et pour la politique de l'Unité unique qui fusionna les provinces occidentales. {cite:wikipedia-muhammad-ali-bogra-en}
+Muhammad Ali Bogra (19 octobre 1909 – 23 janvier 1963) était un homme politique et diplomate pakistanais, troisième Premier ministre du Pakistan de 1953 à 1955.{cite:wikipedia-muhammad-ali-bogra-ar} Il fut convoqué depuis Washington pour remplacer Khwaja Nazimuddin et devint célèbre pour la constitution de la « formule Bogra » ainsi que pour la politique intégrée qui incorporait la région de l'aile occidentale.{cite:wikipedia-muhammad-ali-bogra-en}
 
-## Jeunesse et formation
+## Enfance et éducation
 
-Il est né le 19 octobre 1909 à Backergunge, aujourd'hui Barisal, dans une famille aristocratique connue sous le nom de Nawabs de Dhanbari ; son père, Altaf Ali Chowdhury, était vice-président de la faction du Bengale oriental de la Ligue musulmane, et son grand-père Nawab Ali Chowdhury fut le premier musulman bengali nommé ministre. {cite:wikipedia-muhammad-ali-bogra-en} Il a été éduqué au Presidency College de l'Université de Calcutta et est entré en politique sur la tribune de la Ligue musulmane, siégeant dans le cabinet bengale de H. S. Suhrawardy dans les années 1940. {cite:wikipedia-muhammad-ali-bogra-en}
+Il est né le 19 octobre 1909 à Bhakgang, aujourd'hui Parisal, dans la famille aristocratique du Nawab Dhanbari ; son père Altaf Ali Chowdhury était le chef adjoint de la section de la Ligue musulmane au Bengale oriental, et son grand-père, Nawab Ali Chaudhary, fut le premier musulman bengali nommé ministre.{cite:wikipedia-muhammad-ali-bogra-en} Il étudia au Presidency College de l'Université de Calcutta et entra en politique depuis la tribune de la Ligue musulmane, servant sous le gouvernement de Hussain Shaheed Suhrawardy au Bengale dans les années 1940.{cite:wikipedia-muhammad-ali-bogra-en}
 
-## Carrière diplomatique et politique
+## Sa carrière diplomatique et politique
 
-Après l'indépendance du Pakistan en 1947, il entra dans le service diplomatique, servant comme ambassadeur en Birmanie (1948), haut-commissaire au Canada (1949–1952) et deux fois ambassadeur aux États-Unis. {cite:wikipedia-muhammad-ali-bogra-en} En avril 1953, le gouverneur général Ghulam Muhammad le nomma Premier ministre en remplacement de Khawaja Nazimuddin, et il devint également président de la Ligue musulmane ; son gouvernement fut destitué en 1955 et il démissionna au profit de son ministre des Finances Chaudhry Muhammad Ali. {cite:wikipedia-muhammad-ali-bogra-en} Il fut ensuite ambassadeur au Japon (1959–1962) puis ministre des Affaires étrangères en 1962–63. {cite:wikipedia-muhammad-ali-bogra-en} Concernant sa religion, les sources sont limitées : la boîte d'information de l'article en ourdou indique l'islam chiite, mais aucun texte d'article dans aucune langue ne mentionne une école pour lui, et Wikidata ne donne que l'islam. {cite:wikipedia-muhammad-ali-bogra-ur} {cite:wikidata-muhammad-ali-bogra}
+Après l'indépendance du Pakistan en 1947, il rejoignit le corps diplomatique et fut ambassadeur en Birmanie (1948), haut-commissaire au Canada (1949–1952) et ambassadeur aux États-Unis à deux reprises.{cite:wikipedia-muhammad-ali-bogra-en} En avril 1953, le gouverneur général Ghulam Muhammad le nomma Premier ministre, remplaçant Khawaja Nazimuddin, et il devint également chef de la Ligue musulmane ; son gouvernement fut destitué en 1955, et il démissionna en faveur de son ministre des finances, Chaudhry Muhammad Ali.{cite:wikipedia-muhammad-ali-bogra-en} Il a ensuite été ambassadeur au Japon (1959–1962) puis ministre des Affaires étrangères de 1962 à 1963.{cite:wikipedia-muhammad-ali-bogra-en} Quant à la religion, les sources sont très limitées : la boîte d'information de l'article en ourdou mentionne « l'islam chiite », mais ne mentionne aucun texte dans aucune langue comme doctrine, et Wikidata ne fournit que l'islam.{cite:wikipedia-muhammad-ali-bogra-ur}{cite:wikidata-muhammad-ali-bogra}
 
-## Décès
+## Sa mort
 
-Il mourut le 23 janvier 1963 à Dacca et fut enterré au palais du Nawab à Bogra. {cite:wikipedia-muhammad-ali-bogra-en} {cite:wikidata-muhammad-ali-bogra}
+Il mourut le 23 janvier 1963 à Dhaka et fut enterré au palais du Nawab à Bogra.{cite:wikipedia-muhammad-ali-bogra-en}{cite:wikidata-muhammad-ali-bogra}
 
 ## Références
 
-{{cite:wikipedia-muhammad-ali-bogra-en}} {{cite:wikipedia-muhammad-ali-bogra-ur}} {{cite:wikipedia-muhammad-ali-bogra-ar}} {{cite:wikidata-muhammad-ali-bogra}}
+{{cite:wikipedia-muhammad-ali-bogra-ar}} {{cite:wikipedia-muhammad-ali-bogra-en}} {{cite:wikipedia-muhammad-ali-bogra-ur}} {{cite:wikidata-muhammad-ali-bogra}}

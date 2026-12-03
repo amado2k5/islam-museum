@@ -2,20 +2,20 @@
 id: person/muhammad-tahir-nasrabadi
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/muhammad-tahir-nasrabadi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/muhammad-tahir-nasrabadi.md}
 ---
 
 ## Résumé
 
-Mirza Muhammad Tahir Nasrabadi (né en 1027 H / 1618 apr. J.-C., vivant en 1088 H / 1677–78 apr. J.-C.) était un littérateur et poète de Nasrabad, Ispahan, auteur du Tazkirat al-Shu'ara connu sous le nom de Tazkira-ye Nasrabadi, un dictionnaire biographique d'environ mille poètes de l'époque safavide, dédié au Shah Soliman Ier. Des poètes d'Iran, de Transoxiane et d'Inde correspondaient avec lui et lui envoyaient leurs vers, et Saib Tabrizi fut le plus célèbre de ses associés. La date de sa mort n'est pas enregistrée. {cite:wikipedia-muhammad-tahir-nasrabadi-fa} {cite:wikipedia-tazkera-ye-taher-e-nasrabadi-en}
+Mirza Muhammad Taher Nasrabadi (né en 1027 H / 1618 ap. J.-C., vécut en 1088 H / 1677–1678 apr. J.-C.) était une figure littéraire et poète originaire de Nasrabad, Ispahan, auteur de « Tazkirat al-Shu'ara » connu sous le nom de Tazkirat Nasrabadi, un dictionnaire biographique d'environ mille poètes de l'ère safavide rédigé en cadeau pour le Shah Soliman Ier. Il était souvent invité à correspondre avec des poètes d'Iran, de Transoxiane et d'Inde, et Saeb al-Tabrizi fut sa connaissance la plus célèbre. La date de sa mort est inconnue.{cite:wikipedia-muhammad-tahir-nasrabadi-fa}{cite:wikipedia-tazkera-ye-taher-e-nasrabadi-en}
 
-## Une vie parmi les poètes
+## La vie parmi les poètes
 
-Nasrabadi venait d'une famille renommée et respectée de Nasrabad, un district d'Ispahan, et y reçut une certaine éducation. Il voyagea — à La Mecque, aux cités-sanctuaires et à Mashhad — et construisit une vaste correspondance : des poètes d'Iran, de Transoxiane, des terres ottomanes et de l'Inde lui envoyèrent leurs poèmes, et il fut un associé du poète le plus éminent de l'époque, Saib Tabrizi. Sa propre plume produisit plus que la célèbre Tazkira : un traité intitulé Mir'at al-Kamal, une sélection de vers de Saib, une sélection du Shahnameh, et un mesnevi d'amour, Gul-i Rana. {cite:wikipedia-muhammad-tahir-nasrabadi-fa}
+Nasrabadi venait d'une famille célèbre et respectée de Nasrabad, un district d'Ispahan, où il reçut son éducation. Il voyagea — à La Mecque, dans les villes de Mashhad et à Mashhad — et construisit un vaste réseau de correspondance : des poètes d'Iran, de Transoxiane, des terres ottomanes et d'Inde lui envoyaient leurs poèmes, et il était une connaissance de Saeb al-Tabrizi, le poète le plus en vue de l'époque. Ses écrits ne se limitèrent pas à des mémoires célèbres : il écrivit le traité « Miroir de la perfection », choisi parmi le Diwan Saib, choisi parmi le Shahnameh, et composa un ghazal masnavi intitulé « Kul Rana ».{cite:wikipedia-muhammad-tahir-nasrabadi-fa}
 
-## La Tazkira
+## Le Ticket
 
-Le Tazkirat al-Shu'ara, le Tazkira-ye Nasrabadi, est l'un des principaux témoignages de la vie littéraire persane sous les Safavides tardifs : brèves biographies d'environ mille poètes, parmi lesquels des souverains et princes d'Iran et d'Inde, et même le père et le grand-père de l'auteur. Le livre cartographie le monde littéraire du persan en trois parties — l'Iran, le Turan et l'Inde — et a été dédié au shah régnant, Soliman Ier. La recherche moderne l'a maintenu en circulation : des éditions critiques sont parues à Téhéran, une traduction anglaise par Arash Karimpour a été publiée en 2024, et une traduction en ourdou existe. {cite:wikipedia-tazkera-ye-taher-e-nasrabadi-en}
+Les Notes du Poète, connues sous le nom de Carnet Nasrabadi, constituent l'un des documents les plus importants de la vie littéraire persane à la fin de l'ère safavide : brèves biographies d'environ mille poètes, dont des rois et princes d'Iran et d'Inde, ainsi que du père et du grand-père de l'auteur. Ce livre reconstitue le monde de la littérature en langue persane en trois parties — Iran, Turan et Inde — et est dédié au souverain Shah Soliman Ier. Les études modernes ont conservé ce livre en version imprimée : une édition critique a été publiée à Téhéran, une traduction anglaise d'Arash Karimpur en 2024, et une traduction en ourdou.{cite:wikipedia-tazkera-ye-taher-e-nasrabadi-en}
 
-Concernant sa fin, les sources ne précisent qu'il était vivant en 1088 H (1677–78 apr. J.-C.) ; aucune date de décès n'est enregistrée, et les dates 1630–1700 parfois associées à lui sont attestées pour aucun article lu. {cite:wikipedia-muhammad-tahir-nasrabadi-fa} {cite:wikidata-muhammad-tahir-nasrabadi}
+Quant à sa mort, les sources ne la mentionnent pas, sauf qu'il était encore vivant en 1088 H (1677–1678 AD) ; aucune date de décès n'est enregistrée, et les années 1630–1700, parfois liées à lui, ne sont documentées dans aucun article écrit.{cite:wikipedia-muhammad-tahir-nasrabadi-fa}{cite:wikidata-muhammad-tahir-nasrabadi}

@@ -2,27 +2,27 @@
 id: person/muhammad-bin-shams-el-din
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/muhammad-bin-shams-el-din.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/muhammad-bin-shams-el-din.md}
 ---
 ## Résumé
-Muhammad Bin Shams El-Din est un prédicateur syrien résidant en Allemagne, propriétaire d'une chaîne YouTube principale diffusant ses leçons de credo, de hadith et de fiqh ainsi que de ses diffusions de discussions en direct, et fondateur de la plateforme Talib al-Ilm ainsi que de l'école en ligne Shams al-Din pour les sciences islamiques. {cite:youtube-mshmsdin}
+Mohammed bin Shams al-Din est un prédicateur syrien vivant en Allemagne, propriétaire d'une importante chaîne YouTube qui publie des leçons sur ses credos, hadiths et fijeri, ainsi que ses émissions de dialogues, et fondateur de la plateforme « Talib al-Ilm » et de l'École des sciences de la charia « Shams al-Din » sur internet. {cite:youtube-mshmsdin}
 
-Al-Siyar, une encyclopédie des personnalités contemporaines écrite par ses critiques, rapporte qu'il est né dans la province de Deir ez-Zor, dans l'est de la Syrie, en 1988 (1408 H) — « on dit aussi, vers 1989 » — et que son ancien nom était Muhammad al-Sulayman. {cite:alsiyar-muhammad-bin-shams-el-din} Une biographie publiée par Aelm Al-Najah indique son origine comme l'Euphrate Jazira dans le nord-est de la Syrie, sa tribu sous celui d'al-Baggara, et une licence en charia, et note qu'aucune donnée publiée précise n'existe sur sa date de naissance. {cite:aelmalnjah-muhammad-bin-shams-el-din}
+L'Encyclopédie des personnalités contemporaines (Al-Siyar) — une encyclopédie rédigée par ses détracteurs — indique qu'il est né dans le gouvernorat de Deir ez-Zor, dans l'est de la Syrie, en 1988 apr. J.-C. (1408 H), et qu'il aurait été vers 1989 apr. J.-C., et que son ancien nom était Muhammad Al-Solimman. {cite:alsiyar-muhammad-bin-shams-el-din} Une traduction publiée sur le site Alam Al-Najah indique que son origine provient de l'île de l'Euphrate dans le nord-est de la Syrie, qu'il est issu de la tribu Baqara, qu'il est titulaire d'un diplôme en charia, et note qu'aucune donnée définitive n'a été publiée concernant sa date de naissance. {cite:aelmalnjah-muhammad-bin-shams-el-din}
 
 ## Carrière
-Il est connu essentiellement grâce à son écran : sa chaîne YouTube principale publie ses leçons et ses streams en direct, dans lesquels il aborde des questions de croyance, de fiqh et de hadith, répond à ses adversaires, et certaines de ses leçons enregistrées ont dépassé les deux millions de vues. {cite:youtube-mshmsdin}
+Muhammad ibn Shams al-Din est surtout connu pour son écran : sa chaîne YouTube principale diffuse des leçons et des émissions en direct où il discute des questions de croyance, de jurisprudence et de hadith, tout en répondant à ses adversaires. Certaines des leçons enregistrées qu'il présente ont dépassé les deux millions de vues. {cite:youtube-mshmsdin}
 
-Parallèlement à la chaîne principale, il gère des chaînes de réponses savantes, de courts extraits et d'audio, ainsi qu'une chaîne appelée Kashf al-Talbis ; son site officiel (mshmsdin.com) regroupe ses liens de comptes officiels, parmi lesquels ses chaînes Telegram, la plateforme Talib al-Ilm et l'École Shams al-Din pour les sciences islamiques. {cite:youtube-mshmsdin}
+En plus de la chaîne principale, ils gèrent des chaînes pour les réponses scientifiques, les courts extraits, l'audio, ainsi que la chaîne « Kashf al-Talbees ». Son site officiel (mshmsdin.com) collecte des liens vers ses comptes officiels, notamment la chaîne Telegram, la plateforme « Talib al-Ilm » et l'École des sciences de la charia « Shams al-Din ». {cite:youtube-mshmsdin}
 
 ## Œuvres
-Ses travaux publiés sont l'enseignement numérique : séries de leçons sur le Credo, le Hadith et le Fiqh, parmi lesquelles une série enseignant les principes de l'islam dès le début, une série « Histoire des sectes » et une série « Personnalités », ainsi que des débats et dialogues en direct avec des opposants de diverses écoles et confessions. {cite:youtube-mshmsdin}
+Ses ouvrages publiés portent sur l'éducation numérique : une série de leçons sur les credo, les hadiths et les fijeri, incluant une série qui enseigne les principes islamiques dès le début, une série sur l'histoire des sectes, et une série sur la « Personnalité », avec débats et dialogues avec des opposants issus de diverses sectes et orientations. {cite:youtube-mshmsdin}
 
-## Positions et critiques
-Cette section expose ce que rapportent les sources ; ce n'est pas un verdict du musée.
+## Position et critiques
+Cette section doit être lue comme une présentation de ce que disent les sources, et non comme un jugement du musée.
 
-Dans sa description de chaîne, il se présente comme « un musulman sur la voie d'Ahl al-Athar, n'appartenant à aucune secte ni groupe » — sa propre auto-présentation. {cite:youtube-mshmsdin} La biographie d'Aelm Al-Najah donne à son madhhab « Ahl al-Sunna wa'l-Jama'a », une étiquette d'affiliation générique, et non le nom d'une école de droit. {cite:aelmalnjah-muhammad-bin-shams-el-din} À cet égard, Al-Siyar le classe sous ce qu'il appelle « al-Haddadiyya al-jadida » (le néo-Haddadiyya) et l'accuse d'avoir dirigé ses attaques contre les principaux imams de la tradition, les qualifiant d'innovateurs et d'incroyants ; que la classification et l'accusation sont la position de ses auteurs, rapportée comme telle, et non un fait convenu. {cite:alsiyar-muhammad-bin-shams-el-din} Parce que les sources divergent de cette manière, aucune école n'est enregistrée à son nom dans les données du musée.
+Il s'est décrit lui-même en décrivant sa chaîne comme « un musulman qui suit les traces d'Ahl al-Athar qui n'est affilié à aucune secte ou groupe », ce qui est sa présentation. {cite:youtube-mshmsdin} Une biographie publiée dans Alam Al-Najah indique que son école était « Ahl al-Sunnah wa al-Jama'ah », qui est une description générale d'affiliation du nom de la faculté de droit. {cite:aelmalnjah-muhammad-bin-shams-el-din} Au lieu de cela, l'Encyclopédie de la Biographie le classe dans ce qu'on appelle le « Nouveau Forgeron » et l'accuse d'avoir dirigé sa flèche vers les grands prêtres qui ont hérité de l'innovation et du takfir ; c'est la classification et l'accusation de ses adversaires présentées par l'Encyclopédie comme sa position, et non comme un fait connu. {cite:alsiyar-muhammad-bin-shams-el-din} Pour cette variante, aucune doctrine spécifique n'est enregistrée dans les données muséales.
 
 ## Références
-- Sa chaîne YouTube principale (@MShmsDin) et sa page officielle de liens ; sa biographie dans l'encyclopédie Al-Siyar (alsiyar.com), une source d'opposants ainsi indiquée ; et sa biographie sur le site Aelm Al-Najah.
-- Les sources sont définies en `data/source/`.
+- Sa chaîne YouTube principale (@MShmsDin) et sa page officielle ; sa traduction dans l'Encyclopédie des personnages contemporains (alsiyar.com), qui est une source concurrente lue comme telle ; ainsi que sa traduction sur le site web d'Alam Al-Najah.
+- Source définie dans `data/source/`.

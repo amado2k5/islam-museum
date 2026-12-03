@@ -2,29 +2,29 @@
 id: person/muhammadu-attahiru-ii
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/muhammadu-attahiru-ii.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/muhammadu-attahiru-ii.md}
 ---
 
-# Muhammadu Attahiru II
+# Mohammed Taher II
 
 ## Résumé
 
-Muhammadu Attahiru II (décédé en 1915) fut le treizième sultan du califat de Sokoto, régnant de 1903 à 1915. Arrière-petit-fils d'Usman dan Fodio, fondateur du califat, et fils du quatrième sultan, Ali Babba bin Bello, il fut nommé sultan par les Britanniques après leur conquête de Sokoto, devenant ainsi le premier sultan de la période coloniale. Aucune source consultée ne mentionne l'année de sa naissance. {cite:wikipedia-muhammadu-attahiru-ii-en} {cite:wikidata-muhammadu-attahiru-ii}
+Mehmed al-Tahir II (mort en 1915) fut le treizième sultan du calife Sokto en Afrique de l'Ouest, régnant de 1903 à 1915. Il était le petit-fils d'Osman ben Foudi, le fondateur du califat, et le fils du quatrième sultan, Ali Baba bin Balu. Les Britanniques le nommèrent sultan après leur occupation de Sokto, faisant de lui le premier sultan durant l'ère coloniale. Il n'existe aucune source mentionnant son année de naissance.{cite:wikipedia-muhammadu-attahiru-ii-en}{cite:wikidata-muhammadu-attahiru-ii}
 
 ## Nomination
 
-À la mort du onzième sultan, Abdur Rahman Atiku, en 1902, Attahiru II fut le principal challenger à la candidature de Muhammadu Attahiru Ier, qui fut choisi à sa place. Après avoir perdu cette sélection, on affirme qu'Attahiru II se désintéressa largement des affaires du califat. En 1903, les forces britanniques conquirent Sokoto, et Attahiru Ier fuya la ville avec de nombreux partisans. Le commandant Frederick Lugard nomma Muhammadu Attahiru II nouveau sultan de Sokoto le 21 mars 1903 — mais retira en même temps une grande partie du pouvoir politique à la fonction de sultan. {cite:wikipedia-muhammadu-attahiru-ii-en}
+Après la mort du onzième sultan Abdur Rahman Atiku en 1902, Tahir II devint le principal rival de Muhammad Tahir Ier pour la candidature, si bien que Tahir I fut choisi pour le remplacer. On raconte qu'après avoir perdu cette élection, Tahir II se désintéressa largement des affaires du califat. En 1903, les forces britanniques occupèrent Soctu, et Tahir Ier fuya la ville avec nombre de ses partisans. Le commandant Frederick Lugard nomma Muhammad Al-Tahir II nouveau sultan de Soccto le 21 mars 1903, mais en même temps, il révoqua la majeure partie du pouvoir politique du sultan.{cite:wikipedia-muhammadu-attahiru-ii-en}
 
-## Règne sous domination coloniale
+## Son gouvernement était sous domination coloniale
 
-Son règne consistait à équilibrer son besoin de servir le peuple qu'il gouvernait et de satisfaire les autorités coloniales britanniques. En 1906, une rébellion mahdiste éclata près de Sokoto, dans le village de Satiru. Des éléments de la Force frontalière royale d'Afrique de l'Ouest furent envoyés pour la réprimer ; à l'annonce de la nouvelle, Attahiru envoya une force mixte de 300 cavaliers et fantassins de Sokoto, dirigée par Mallam Isa, pour les rejoindre. La force combinée réprima la rébellion, que l'article décrit comme le dernier cas de résistance armée à la domination britannique dans la région. Il régna jusqu'à sa mort en 1915, à Sokoto selon l'infobox et Wikidata de l'article, et fut remplacé par Muhammadu Maiturare. {cite:wikipedia-muhammadu-attahiru-ii-en} {cite:wikidata-muhammadu-attahiru-ii}
+Son règne reposait sur un équilibre entre servir son peuple et apaiser l'autorité coloniale britannique. En 1906, une rébellion mahdis éclata près de Sekto, dans le village de Satero, envoyant des membres de la Force frontalière de l'Afrique de l'Ouest pour l'écraser ; lorsque Al-Tahir apprit la nouvelle, il envoya une force mixte de trois cents cavaliers et fantassins Sukto dirigés par Malam Isa pour les rejoindre. Les deux forces réussirent à réprimer la rébellion ensemble, et l'article décrit cela comme la dernière résistance armée contre la domination britannique dans la région. Son règne dura jusqu'à sa mort en 1915, à Sukto selon l'article infobox et Wikidata, et il fut remplacé par Muhammad Maitorari.{cite:wikipedia-muhammadu-attahiru-ii-en}{cite:wikidata-muhammadu-attahiru-ii}
 
 ## Ce que les sources ne disent pas
 
-Les sources identifient Attahiru II par sa descendance et sa fonction : arrière-petit-fils du fondateur, fils d'un sultan, treizième sultan lui-même. Ni l'article anglais ni Wikidata ne mentionnent personnellement d'école, de madhhab ou de branche pour lui, et Wikidata n'a aucune valeur religieuse pour lui. La descendance d'Usman dan Fodio et de la fonction du sultan est lignée et fonction, qui ne témoignent jamais d'école, si bien que sa foi est enregistrée comme inconnue dans les archives. {cite:wikipedia-muhammadu-attahiru-ii-en} {cite:wikidata-muhammadu-attahiru-ii}
+Les sources identifient Tahir II en fonction de la lignée et de la position : petit-fils du petit-fils du fondateur, fils du sultan, et treizième sultan lui-même. Ni l'article anglais ni Wikidata ne mentionnent spécifiquement les sectes, écoles ou branches, et Wikidata n'attribue pas non plus une valeur religieuse à ses éléments. La lignée d'Uthman ibn Fudi et la position de sultan sont lignées et positions, qui n'indiquent pas l'existence d'une école, si bien que ses croyances sont consignées dans le registre des données comme inconnues.{cite:wikipedia-muhammadu-attahiru-ii-en}{cite:wikidata-muhammadu-attahiru-ii}
 
 ## Sources
 
-- Les entités sources définies citées ci-dessus, enregistrées dans `data/source/`.
-- Les révisions de cet article doivent être datées et doivent indiquer la source qui a modifié chaque fait.
+- Entités issues de la source définie ci-dessus, listées dans `data/source/`.
+- Cette révision de l'article doit être datée et citer la source qui a modifié chaque incident.

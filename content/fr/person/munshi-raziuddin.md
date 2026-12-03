@@ -2,32 +2,32 @@
 id: person/munshi-raziuddin
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/munshi-raziuddin.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/munshi-raziuddin.md}
 ---
 
-# Munshi Raziuddin
+# Munshi Radi al-Din
 
 ## Résumé
 
-Munshi Raziuddin Ahmed Khan (1912 – 2003) était un qawwal pakistanais, musicien classique et érudit de la célèbre Gharana Qawwal Bachon ka de Delhi, et le père des qawwals [[person/fareed-ayaz|Fareed]] Ayaz et Abu Muhammad. {cite:wikipedia-munshi-raziuddin-en} {cite:wikidata-munshi-raziuddin}
+Munshi Raziuddin Ahmad Khan (1912 – 2003) était un qawwal, musicien classique et chercheur musical originaire du Pakistan, issu de la célèbre famille « Qawwal Bachan Ka Gharana » de Delhi, ainsi que le père de Qawwalin. [[person/fareed-ayaz|Farid Ayaz]] Dan Abu Muhammad. {cite:wikipedia-munshi-raziuddin-en} {cite:wikidata-munshi-raziuddin}
 
 ## Carrière
 
-Il chanta d'abord à la cour du Nizam d'Hyderabad avec son cousin, le qawwal Bahauddin Khan, puis déménagea à Karachi après la chute d'Hyderabad en 1948. En 1956, il forma un parti avec ses cousins Bahauddin et Manzoor Ahmed Niazi qui dura jusqu'en 1966, puis dirigea son propre parti jusqu'à sa mort en 2003. {cite:wikipedia-munshi-raziuddin-en}
+Il a d'abord chanté au palais Nizam à Hyderabad avec son cousin Qawal Bahauddin Khan, puis a déménagé à Karachi après la chute d'Hyderabad en 1948. En 1956, il a formé un groupe avec son cousin Bahauddin et Manzoor Ahmed Niazi, qui a duré jusqu'en 1966, puis a continué à se produire en solo avec son groupe jusqu'à sa mort en 2003. {cite:wikipedia-munshi-raziuddin-en}
 
-Il forma ses fils Fareed Ayaz, Abu Muhammad, Ghulam Akram et Ali Akbar ainsi que plusieurs neveux, et fut remplacé par Fareed Ayaz et Abu Muhammad. L'héritage qawwali de Karachi perdure dans un petit quartier de Saddar connu sous le nom de « Qawwali Gali », où une rue porte son nom. {cite:wikipedia-munshi-raziuddin-en}
+Ses fils enseignèrent à Farid Ayaz, Abu Muhammad, Ghulam Akram, Ali Akbar et à ses neveux, suivis de Farid Ayaz et Abu Muhammad. L'héritage Qawwali à Karachi existe toujours dans un petit quartier connu sous le nom de « Qawwali Gali » à Sadr, dont une rue porte son nom. {cite:wikipedia-munshi-raziuddin-en}
 
-## Palmarès
+## Récompenses
 
-Le président du Pakistan lui décerna la [[award/pride-of-performance|Fierté de la Performance]] en 1967 pour sa contribution à la musique soufie. {cite:wikipedia-munshi-raziuddin-en}
+Réception des médailles [[award/pride-of-performance|Bonne performance]] du président du Pakistan en 1967 en reconnaissance de ses contributions à la musique soufie. {cite:wikipedia-munshi-raziuddin-en}
 
 ## Empreinte
 
-Wikidata a listé des articles le concernant dans deux éditions Wikipédia (anglais et ourdou) le 6 novembre 2026. {cite:wikidata-munshi-raziuddin}
+Il dispose de deux articles sur Wikipédia (anglais et ourdou) selon Wikidata au 6 novembre 2026. {cite:wikidata-munshi-raziuddin}
 
 ## Références
 
-- Article Wikipédia en anglais, révision du 14 octobre 2026. {cite:wikipedia-munshi-raziuddin-en}
+- Article Wikipédia en anglais, examiné le 14 octobre 2026. {cite:wikipedia-munshi-raziuddin-en}
 
-- Wikidata item Q6809428. {cite:wikidata-munshi-raziuddin}
+- Wikidata Q6809428 élément. {cite:wikidata-munshi-raziuddin}
