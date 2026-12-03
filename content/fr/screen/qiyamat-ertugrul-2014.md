@@ -2,11 +2,11 @@
 id: screen/qiyamat-ertugrul-2014
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/screen/qiyamat-ertugrul-2014.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/screen/qiyamat-ertugrul-2014.md}
 ---
 ## Vue d'ensemble
-« Diriliş : Ertuğrul » est une série dramatique historique sortie en 2014, produite en Turquie, réalisée par [[person/metin-gunay|Metin Günay]]. Parmi ses principaux acteurs figurent [[person/engin-altan-duzyatan|Engin Altan Düzyatan]], [[person/serdar-gokhan|Serdar Gökhan]], [[person/hulya-darcan|Hülya Darcan]], [[person/didem-balcin|Didem Balçın]] et [[person/kaan-tasaner|Kaan Taşaner]]. Une série turque sur Ertuğrul ibn Suleyman Shah, père d'Osman, fondateur de l'État ottoman ; elle s'est largement répandue dans le monde arabe, au Pakistan, en Inde et en Asie du Sud grâce au doublage et à la diffusion. {cite:wikidata} {cite:imdb}
+« Derelis : Ertugrul » est une série dramatique historique sortie en 2014, produite en Turquie et réalisée par [[person/metin-gunay|Metin Gunay]]. Parmi les acteurs les plus en vue [[person/engin-altan-duzyatan|Engin Altan Dozyatan]], [[person/serdar-gokhan|Sardar Jokhan]], [[person/hulya-darcan|Hulya Darkan]], [[person/didem-balcin|Didem Balchin]] و [[person/kaan-tasaner|Kan Tashaner]]. Une série turque sur Ertugrul ibn Suleiman Shah, père d'Osman, fondateur de l'Empire ottoman ; la série s'est largement répandue dans le monde arabe, le Pakistan, l'Inde et l'Asie du Sud grâce au doublage et à la distribution. {cite:wikidata} {cite:imdb}
 
 ## Contexte et réception
-Cette œuvre traite d' [[person/ertugrul-ghazi|Ertuğrul]], [[place/anatolia|de l'Anatolie]], ainsi [[period/mongol-post-mongol|que de l'ère mongole et au-delà]].
+Cet ouvrage traite [[person/ertugrul-ghazi|Ertugrul]], [[place/anatolia|D'Anatolie]], jika [[period/mongol-post-mongol|Seulement à partir de l'ère mongole]].

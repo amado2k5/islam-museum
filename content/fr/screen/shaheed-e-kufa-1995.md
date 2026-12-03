@@ -2,11 +2,11 @@
 id: screen/shaheed-e-kufa-1995
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/screen/shaheed-e-kufa-1995.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/screen/shaheed-e-kufa-1995.md}
 ---
 ## Vue d'ensemble
-« Shahid-e-Kufa » est une série dramatique historique sortie en 1995, produite en Iran et réalisée par [[person/davood-mir-bagheri|Davood Mirbagheri]]. Parmi ses principaux acteurs figurent [[person/dariush-arjmand|Dariush Arjmand]], [[person/mehdi-fathi|None]], [[person/behzad-farahani|Behzad Farahani]], [[person/vishka-asayesh|Vishka Asayesh]] et [[person/jamshid-mashayekhi|Jamshid Mashayekhi]]. Une série iranienne de Davood Mirbagheri sur Ali ibn Abi Talib, de la promesse du Prophète au califat jusqu'à son martyre dans le sanctuaire de Koufa ; la plus grande production iranienne sur la vie de l'Imam, qui le représente avec un visage visible. {cite:wikidata} {cite:imdb}
+« Le Martyr de Koufa » est une série dramatique historique sortie en 1995, produite en Iran et réalisée par [[person/davood-mir-bagheri|Davood Mirbagheri]]. L'un des interprètes les plus en vue [[person/dariush-arjmand|Darius Argemond]], [[person/mehdi-fathi|Rien]], [[person/behzad-farahani|Behzad Farhani]], [[person/vishka-asayesh|Vishka Asayš]] و [[person/jamshid-mashayekhi|Jamshid Moshaikhi]]. Une série iranienne de Dawood Mirbagheri sur Ali ibn Abi Talib, de la promesse du calife du Prophète à son martyre au sanctuaire de Koufa ; La plus grande œuvre iranienne sur la vie de l'Imam, clairement représentée. {cite:wikidata} {cite:imdb}
 
 ## Contexte et réception
-Cette œuvre traite d'[[person/ali-ibn-abi-talib|Ali ibn Abi Talib]], [[place/medina|de Médine]], [[place/kufa|de Koufa]] et [[period/rashidun|de l'ère des califes bien guidés]]. Elle ne montre pas le Prophète en personne.
+Cet ouvrage traite [[person/ali-ibn-abi-talib|Ali ibn Abi Talib]], [[place/medina|Kota]], [[place/kufa|Kufa]]، و [[period/rashidun|L'ère des califes bien guidés]]. Le Prophète n'est pas apparu personnellement.

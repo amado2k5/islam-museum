@@ -2,11 +2,12 @@
 id: source/mujam-ma-istaajam-bakri
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/source/mujam-ma-istaajam-bakri.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/source/mujam-ma-istaajam-bakri.md}
 ---
-## Vue d'ensemble
-Mu'jam ma Ista'jam min Asma' al-Bilad wa al-Mawadi' d'al-Bakri (d. 487 H), dictionnaire géographique des noms de lieux, édition Wustenfeld, Göttingen, 1876 ap. J.-C., en arabe. Les numéros indiqués sont les numéros de page du scanner pour cette copie. Source primaire, livre, en arabe.
+
+## Aperçu
+« Dictionnaire des noms des pays et des lieux » — Al-Bakri, Wustenfeld, Göttingen. Source primaire — livre — en arabe. Dictionnaire géographique des noms de pays et de lieux par Al-Bakri (décédé en 487 H), édition Westenfeld 1876 apr. J.-C., en arabe. Les numéros mentionnés sont les numéros de page du scanner manuscrit.
 
 ## Dépendance à celui-ci
-Cette source est citée dans 2 archives muséales. (Accès libre.)
+Cette source est citée dans 2 notes du musée. (Accès libre).

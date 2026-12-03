@@ -2,29 +2,29 @@
 id: question/where-was-the-garden-of-adam
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/question/where-was-the-garden-of-adam.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/question/where-was-the-garden-of-adam.md}
 ---
 ## Résumé
-Dans son commentaire sur le verset d'al-Baqara concernant [[person/adam|Adam]] et sa femme installés dans le jardin, [[person/fakhr-al-din-al-razi|Fakhr al-Din al-Razi]] consacre une question à savoir où se trouvait ce jardin : sur terre ou au ciel, et si c'était au ciel, s'il était la demeure de la récompense ou un autre jardin. Il expose quatre vues. {cite:mafatih-al-ghayb-dar-al-fikr-1401-j3 p.3} {cite:mafatih-al-ghayb-dar-al-fikr-1401-j3 p.4} Cette entrée les donne telles qu'il les rapporte, sans verdict ; sur le paradis en général, voir [[concept/jannah|Jannah]].
+Dans l'interprétation des versets de logement [[person/adam|Adam]] et l'épouse de la sourate d'Al-Baqarah, conclut-elle [[person/fakhr-al-din-al-razi|Fakhr al-Din al-Razi]] Une question sur l'emplacement de ce paradis : est-il sur terre ou au paradis, et si oui, est-ce un lieu de divertissement ou un autre paradis ? Il a avancé quatre opinions. {cite:mafatih-al-ghayb-dar-al-fikr-1401-j3 p.3} {cite:mafatih-al-ghayb-dar-al-fikr-1401-j3 p.4} Cette entrée présente les déclarations telles qu'elles ont été notifiées, sans poids ; et le Comité dans son ensemble considère [[concept/jannah|Le paradis]].
 
-## Sur terre
-Abu al-Qasim al-Balkhi et Abu Muslim al-Isfahani disaient qu'elle était sur terre, interprétant le « descendre » comme un passage d'un endroit à un autre, et argumentèrent : si c'était le Jardin de l'éternité, la tromperie d'Iblis n'aurait pas pu atteindre Adam ; quiconque y entre ne le quitte pas ; Iblis, une fois maudit, n'aurait pas pu atteindre le Jardin de l'éternité ; les joies de la demeure de la récompense ne s'arrêtent pas ; La sagesse de Dieu ne commencerait pas la création dans un jardin de récompense éternelle sans aucune obligation ; et Dieu créa Adam sur terre sans aucune mention de l'avoir transféré au ciel, ce qui, étant une si grande faveur, aurait mérité d'être mentionné. {cite:mafatih-al-ghayb-dar-al-fikr-1401-j3 p.3} {cite:mafatih-al-ghayb-dar-al-fikr-1401-j3 p.4} Les éditeurs de l'imprimerie Dar al-Fikr notent qu'al-Razi ne qualifie pas cette opinion de premier plan. {cite:mafatih-al-ghayb-dar-al-fikr-1401-j3 p.4}
+## Au sol
+Abu al-Qasim al-Balkhi et Abu Muslim al-Isfahani disent qu'elle existe sur terre, et ils associent cette descente au fait de se déplacer d'un endroit à un autre, argumentant contre divers arguments : que si c'était le paradis éternel, Adam ne serait pas trompé par Satan ; que quiconque y entre ne partira jamais ; qu'après la malédiction de Satan, il ne peut atteindre le paradis éternel ; que le bonheur de la demeure de la récompense ne périt jamais ; qu'il n'est pas permis dans la sagesse de Dieu que la création commence au ciel où Il les immortalise sans obligation ; que Dieu a créé Adam sur terre sans mentionner son transfert au ciel, et que s'Il l'avait ému, cela serait plus digne d'être mentionné en raison de la grandeur de cette bénédiction. {cite:mafatih-al-ghayb-dar-al-fikr-1401-j3 p.3} {cite:mafatih-al-ghayb-dar-al-fikr-1401-j3 p.4} Les rédacteurs de l'édition de Dar al-Fikr soulignent qu'al-Razi n'a pas mentionné cette déclaration comme la première. {cite:mafatih-al-ghayb-dar-al-fikr-1401-j3 p.4}
 
-## Dans le septième ciel
-Al-Jubba'i disait qu'elle était dans le septième ciel, argumentant à partir du commandement d'en descendre : la première descente était du septième ciel au premier, la seconde du ciel à la terre. {cite:mafatih-al-ghayb-dar-al-fikr-1401-j3 p.4}
+## Qu'il est au septième ciel
+Al-Juba'i dit qu'il était dans le septième ciel, et il utilisa le commandement d'en descendre comme preuve, alors il plaça la première descente du septième ciel au premier ciel, et la seconde du ciel à la terre. {cite:mafatih-al-ghayb-dar-al-fikr-1401-j3 p.4}
 
-## La demeure de la récompense
-La troisième vision, partagée par la plupart de l'école d'al-Razi, est qu'il s'agissait de la demeure de la récompense : l'article défini dans « le Jardin » ne peut pas signifier chaque jardin, puisque vivre dans tous les jardins est impossible, il doit donc faire référence au Jardin connu, et le Jardin connu parmi les musulmans est la demeure de la récompense. {cite:mafatih-al-ghayb-dar-al-fikr-1401-j3 p.4}
+## C'était une maison de cadeaux
+La troisième opinion est que la majorité des compagnons d'al-Razi affirmaient que c'était une cachette de récompense ; les preuves montrent que défini et « lam » dans le « Paradis » ne sont généralement pas avantageux, car habiter tout le Paradis est impossible, donc il faut être dirigé vers un lieu coutumier, et le Paradis célèbre parmi les musulmans est le lieu d'existence. {cite:mafatih-al-ghayb-dar-al-fikr-1401-j3 p.4}
 
-## Suspension du jugement
-La quatrième vision est que toutes sont possibles et que les preuves transmises sont faibles et contradictoires, il faut donc suspendre le jugement et ne pas décider. {cite:mafatih-al-ghayb-dar-al-fikr-1401-j3 p.4}
+## Arrête
+La quatrième opinion est que tout peut arriver, mais les preuves présentées sont faibles et contradictoires, donc elles doivent être arrêtées et les preuves concluantes abandonnées. {cite:mafatih-al-ghayb-dar-al-fikr-1401-j3 p.4}
 
-## Désaccord et opinions
+## Divergences d'opinion et d'opinion
 :::perspectives
-- **Sunnite : la majeure partie de l'école d'al-Razi (« nos compagnons »)** : c'était la demeure de la récompense, puisque le « Jardin » défini désigne la personne connue {cite:mafatih-al-ghayb-dar-al-fikr-1401-j3 p.4}.
-- **Autre point de vue : une quatrième vision non nommée** : toutes sont possibles et les preuves sont contradictoires, donc le jugement est suspendu {cite:mafatih-al-ghayb-dar-al-fikr-1401-j3 p.4}.
-- **Autre vue : Abu al-Qasim al-Balkhi et Abu Muslim al-Isfahani** : un jardin sur terre ; la descente était un déplacement d'un endroit à un autre {cite:mafatih-al-ghayb-dar-al-fikr-1401-j3 p.3} {cite:mafatih-al-ghayb-dar-al-fikr-1401-j3 p.4}.
-- **Autre vue : al-Jubba'i** : dans le septième ciel {cite:mafatih-al-ghayb-dar-al-fikr-1401-j3 p.4}.
-- **Pas encore donné ici** : les points de vue des spécialistes des hadiths et des études académiques sur la question n'ont pas encore été ajoutés ; les livres ultérieurs les fourniront.
+- **Ahl al-Sunnah : La majorité des compagnons Al-Razi (« nos compagnons »)** : C'est l'endroit où sont préparées les récompenses, car le « Paradis » connu fait référence à la coutume {cite:mafatih-al-ghayb-dar-al-fikr-1401-j3 p.4}.
+- **Autre opinion : Quatrième opinion dont l'auteur n'est pas nommé** : Tout est possible et les preuves se contredisent, alors arrêtez {cite:mafatih-al-ghayb-dar-al-fikr-1401-j3 p.4}.
+- **Autre opinion : Abu al-Qasim al-Balkhi et Abu Muslim al-Isfahani** : Le paradis sur terre, et la descente, c'est une transition d'un endroit à un autre. {cite:mafatih-al-ghayb-dar-al-fikr-1401-j3 p.3} {cite:mafatih-al-ghayb-dar-al-fikr-1401-j3 p.4}.
+- **Autre opinion : Contribuable** : Dans le septième paradis {cite:mafatih-al-ghayb-dar-al-fikr-1401-j3 p.4}.
+- **Ce qui n'est pas mentionné ici** : Aucune déclaration de spécialistes du hadith ou d'études universitaires sur ce sujet n'a été ajoutée ; les livres futurs les ajouteront.
 :::
