@@ -2,11 +2,11 @@
 id: event/nuwayri-flogged-710
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/nuwayri-flogged-710.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/nuwayri-flogged-710.md}
 ---
 ## Résumé
-Ibn Abbada, wakil al-khass, avait désigné al-Nuwayri comme son adjoint à la Nasiriyya, à la Mansuriyya et ailleurs, lui permettant ainsi d’être présenté au sultan et d’échanger avec lui sur les affaires en cours ; mais, pris d’orgueil, il se permit de tenir des propos peu flatteurs à l’égard d’Ibn Abbada. Le sultan n’intervint pas pour le réprimander, mais le livra à Ibn Abbada, qui fit le punir sévèrement et confisquer ses biens ; peu de temps après, il fut envoyé en Syrie {cite:suluk-maqrizi p. 91} {cite:encyclopaedia-of-islam-2 vol. 8 p. 158}.
+Ibn Ubadah, l'agent d'al-Khas, nomma al-Nuwayri comme son adjoint à Nasiriyah, Manzariyyah et d'autres. Le sultan entra et étudia les affaires avec lui ; avec arrogance, il parla indirectement d'Ibn Ubadah. Le sultan n'entrava pas le gouvernement mais le remit et donna le pouvoir à Ibn Ubadah, qui le frappa alors sévèrement et confisqua ses richesses ; peu après, il fut envoyé en Syrie {cite:suluk-maqrizi p. 91} {cite:encyclopaedia-of-islam-2 vol. 8 p. 158}.
 
-## Une page silencieuse
-Al-Nuwayri ne fait jamais allusion à cet incident dans ses écrits, mentionnant uniquement son transfert à Tripoli. Quant à Ibn Abbada, décédé cette même année, il lui consacre une brève et sobre nécrologie, consacrant plus d’espace à son successeur qu’au défunt {cite:encyclopaedia-of-islam-2 vol. 8 p. 158}.
+## Page silencieuse
+Al-Nuwayri n'a jamais laissé entendre ce désastre dans son travail, mais n'a mentionné que son déménagement à Tripoli — et Ibn Ubadah, décédé la même année, a dédié une nécrologie sèche et concise à parler davantage du calife que du défunt {cite:encyclopaedia-of-islam-2 vol. 8 p. 158}.

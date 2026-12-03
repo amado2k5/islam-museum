@@ -2,13 +2,13 @@
 id: event/plague-839
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/plague-839.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/plague-839.md}
 ---
 ## Résumé
-Ibn al-Imad, dans *Shadharat al-Dhahab*, fait état d’une large vague de peste pour l’année 839 H. Elle a commencé avec une grande épidémie de peste en Perse qui a duré quatre mois, puis l’épidémie s’est propagée au pays d’Oman. {cite:shadharat-dhahab}
+Ibn al-Imad relate dans *Shadhara al-Dhahab* une vague généralisée de peste en 839 H. Cette vague commença par une grande peste en Perse qui dura quatre mois, puis la peste se propagea jusqu'à la terre d'Oman. {cite:shadharat-dhahab}
 
-## Propagation
-La peste s’est propagée à Herat, et la source indique qu’il aurait été rapporté qu’y sont morts huit cent mille personnes. L’épidémie s’est ensuite propagée dans tout le Yémen, ainsi qu’aux terres des Berbères et d’Abyssinie. {cite:shadharat-dhahab}
+## Répartition
+L'épidémie s'est propagée à Hérat, et des sources affirment que huit cent mille personnes y sont mortes. L'épidémie s'est ensuite propagée à travers le Yémen, la région berbère et l'Abyssinie. {cite:shadharat-dhahab}
 
-La date de l’événement est dérivée de l’année du calendrier hégirien. La source citée ici n’indique pas de page spécifique ; une source supplémentaire est nécessaire.
+La date de l'événement est tirée de l'année hijri. Les sources citées ici ne mentionnent pas de pages spécifiques ; des sources supplémentaires sont nécessaires.

@@ -2,20 +2,20 @@
 id: event/mongol-eruption-617
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/event/mongol-eruption-617.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/mongol-eruption-617.md}
 ---
-## Vue d'ensemble
-En 617 de l'Hégire, les Mongols firent leur apparition en terres d'Islam. Il s'agissait d'un peuple turc de grande taille, établi dans les montagnes du Tamghaj, du côté de la Chine, comme le mentionne Ibn al-Athir dans son ouvrage « al-Kamil ». {cite:kamil-ibn-al-athir p. 399-401}
+## Résumé
+En 617 H, les Tatars apparurent sur les terres islamiques, et ils étaient un grand type de Turcs dont la résidence se trouvait dans les monts Tamghaj près de la Chine. C'est ainsi qu'Ibn al-Athir les décrivit dans « Al-Kamil ». {cite:kamil-ibn-al-athir p. 399-401}
 
-## Ibn al-Athir à propos de l'événement
-Ibn al-Athir raconte qu'il a longtemps évité d'évoquer cet événement, tant il était saisi d'admiration. Il le considère comme le grand événement qui précédait des jours et des nuits stériles, et affirme que les actes de Nabuchodonosor envers les Enfants d'Israël sont incomparables. Il s'agit là de l'opinion d'Ibn al-Athir lui-même, et non de celle du musée. {cite:kamil-ibn-al-athir p. 399-401}
+## Les paroles d'Ibn al-Ahir à propos de l'événement
+Ibn al-Athir mentionna qu'il resta des années pour éviter de raconter leur histoire en signe de respect envers lui. Il considérait comme un grand événement que des jours et des nuits aussi stériles soient un grand événement. Il a dit que ce que Bakhtaneser avait fait aux Enfants d'Israël n'était pas comparable à lui. C'était sa décision, pas celle du musée. {cite:kamil-ibn-al-athir p. 399-401}
 
-## Leur marche
-Selon Ibn al-Athir, ils partirent des confins de la Chine et se dirigèrent vers le Turkestan, Kashgar et Balasaghun, puis au-delà du fleuve jusqu'à Samarcande et Boukhara. Un groupe traversa le Khorasan, puis al-Rayy, Hamadhan et les terres des Jibal jusqu'aux confins de l'Irak, puis l'Azerbaïdjan et Arran. Ils atteignirent le Derbent de Shirvan, les terres des Lan et des Lakz, et les Qipchaq, en moins d'un an. {cite:kamil-ibn-al-athir p. 399-401}
+## Leur parcours
+Selon Ibn al-Athir, ils quittèrent les périphéries de la Chine et se dirigèrent vers le Turkestan, Kashgar et Plasagun, puis traversèrent les rivières, Samarcande et Boukhara. Un groupe de personnes traversa vers le Khorasan, puis Rayy, Hamadan, puis les terres montagneuses vers l'Irak, puis l'Azerbaïdjan et l'Aran. Ils atteignirent Darbend-Shirwan, les régions de Laan, Laaz et Kabchak en moins d'un an. {cite:kamil-ibn-al-athir p. 399-401}
 
-## Leurs coutumes et les raisons de leur succès
-Ibn al-Athir décrit comment ils n'eurent pas besoin de provisions, car ils possédaient leurs moutons, leurs bœufs et leurs chevaux. Il rapporte qu'ils se prosternèrent devant le soleil levant et n'interdisaient l'accès à aucun animal. Il explique leur succès en disant que [[person/muhammad-khwarazmshah|Muhammad, Khwarezm Shah]], avait conquis ces terres et éliminé leurs rois ; sa défaite laissa donc sans défense ni défenseur. Il mentionne [[person/genghis-khan|Gengis Khan]] au cours de ce récit. {cite:kamil-ibn-al-athir p. 399-401}
+## Leurs habitudes et les raisons de leur autonomisation
+Ibn al-Athir décrivit qu'ils n'avaient pas besoin de mira car ils avaient des moutons, des vaches et des chevaux. Il mentionna qu'ils se prosternaient devant le soleil au lever du soleil et ne prenaient rien des animaux. Il expliqua leur capacité par [[person/muhammad-khwarazmshah|Khwarezm Shah Muhammad]] Il avait pris le contrôle du territoire et détruit ses rois, mais lorsqu'il fut vaincu, il ne restait plus ni barrière ni protecteur. Il montra [[person/genghis-khan|Gengis Khan]] Dans le contexte de cette nouvelle. {cite:kamil-ibn-al-athir p. 399-401}
 
-## Date
-617 H, avec un équivalent grégorien (vers 1220 apr. J.-C.) qui en est dérivé. {cite:kamil-ibn-al-athir p. 399}
+## Histoire
+En 617 H, et durant la période grégorienne correspondante (vers 1220 apr. J.-C.), une transformation dérivée eut lieu en provenance. {cite:kamil-ibn-al-athir p. 399}

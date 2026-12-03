@@ -2,14 +2,14 @@
 id: event/mamun-campaign-in-rum-218
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/mamun-campaign-in-rum-218.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/mamun-campaign-in-rum-218.md}
 ---
 ## Vue d'ensemble
-Al-Mas’udi rapporte que [[person/abd-allah-al-mamun|al-Ma’mun]] fit un raid sur le territoire des Byzantins en 218 H, après avoir commencé la construction de la forteresse d’al-Tuwana à l’entrée du défilé, du côté de Tarse. {cite:muruj-al-dhahab p.434-435}
+Al-Masoudi a raconté que [[person/abd-allah-al-mamun|Al-Ma'mun]] Il envahit le territoire byzantin en 218 H, après que la construction de la forteresse d'Al-Tuwana eut commencé à l'estuaire, sur le côté faisant face à Tarse. {cite:muruj-al-dhahab p.434-435}
 
-## L’envoyé du roi byzantin
-Le roi byzantin envoya un émissaire accompagné d’une lettre lui offrant le choix entre le remboursement de ses dépenses, la libération de tous les captifs musulmans ou la reconstruction de ce que le christianisme avait détruit. Al-Ma’mun effectua deux rak’as de prière et demanda à Dieu de le guider, puis renvoya les trois propositions et déclara qu’il n’y avait entre lui et le roi que l’épée. {cite:muruj-al-dhahab p.434-435}
+## Envoyé du roi byzantin
+Le roi byzantin envoya des émissaires avec des messages lui donnant le choix de payer ses dépenses, de libérer chaque prisonnier musulman ou de reconstruire ce qui avait été détruit par le christianisme. Al-Ma'mun pria deux unités de prière et demanda conseil à Dieu, puis répéta ces trois conditions, disant qu'il n'y avait rien entre lui et le roi à part l'épée. {cite:muruj-al-dhahab p.434-435}
 
-## Conquêtes et décès
-Il conquit quinze forteresses, puis établit son camp près de la source d’al-Badidun, où il mourut. {cite:muruj-al-dhahab p.434-435}
+## Conquête et mort
+Il captura quinze forteresses, puis campa à la source bédouine, où il mourut. {cite:muruj-al-dhahab p.434-435}

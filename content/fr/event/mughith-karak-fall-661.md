@@ -2,17 +2,17 @@
 id: event/mughith-karak-fall-661
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/mughith-karak-fall-661.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/mughith-karak-fall-661.md}
 ---
-## Vue d'ensemble
-Le “Shadharat al-Dhahab” rapporte que al-Zahir Baybars se rendit en Syrie et qu’il réussit à amener le seigneur de Karak, le roi al-Mughith, à se rendre, après l’avoir dupé. C’est la dernière fois qu’on l’a vu. {cite:shadharat-dhahab p. 305}
+## Résumé
+« Shadharat al-Dhahab » mentionne qu'al-Zahir Baybars se rendit au Levant et trompa le souverain de Karak, le roi al-Mughith, jusqu'à ce qu'il s'y installe, qui fut son règne. {cite:shadharat-dhahab p. 305}
 
-## La source indique la raison suivante :
-Ibn al-Imad affirme qu’al-Mughith avait écrit à Hulagu, lui promettant de lui livrer l’Égypte, et qu’il lui avait demandé vingt mille cavaliers. Baybars fit découvrir ces lettres en Égypte et les fit lire aux érudits, qui décidèrent qu’il ne fallait pas épargner cet homme. {cite:shadharat-dhahab p. 305}
+## Raisons de l'incident selon les sources
+Ibn al-Imad déclara qu'al-Mughith avait écrit une lettre à Hulagu pour s'emparer de l'Égypte pour lui et lui avait demandé vingt mille cavaliers. Baybars emmena son livre en Égypte et le lut aux savants, qui lui émissèrent des fatwas pour ne pas garder ses actes secrets. {cite:shadharat-dhahab p. 305}
 
-## Ce qui n’est pas traité ici :
-Les données disponibles ne précisent pas les circonstances exactes de la disparition d’al-Mughith, ni le point de vue d’autres sources concernant les accusations portées contre lui. Une source supplémentaire est nécessaire.
+## Ce qui n'est pas mentionné ici
+Les données n'expliquent pas clairement comment l'affaire relative à l'aide s'est terminée, ni les avis d'autres sources concernant les allégations. Cela nécessite des sources supplémentaires.
 
-## Date :
-Les données disponibles situent l’événement au début des années 660 H (vers 1262 apr. J.-C.), mais il s’agit d’une date dérivée et incertaine. Une deuxième source est nécessaire. {cite:shadharat-dhahab p. 305}
+## Histoire
+Les données de date sont estimées au début des années 1960, vers 662 H (environ 1263 apr. J.-C.), ce qui constitue une transformation dérivée et incertaine. Une seconde source est nécessaire. {cite:shadharat-dhahab p. 305}

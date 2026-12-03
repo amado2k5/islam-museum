@@ -2,14 +2,14 @@
 id: event/muawiya-prayer-belly
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/muawiya-prayer-belly.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/muawiya-prayer-belly.md}
 ---
 ## Vue d'ensemble
-Al-Baladhuri rapporte dans son ouvrage intitulé « Futuh al-Buldan » que [[person/muawiya-ibn-abi-sufyan|Mu’awiya]] était le secrétaire de [[person/muhammad|le Prophète]] au moment de la conquête. Un jour, le Prophète l’invita à partager son repas, mais il tarda à venir. Le Prophète dit alors : « Que Dieu ne satisfasse pas son ventre. » {cite:futuh-buldan-maarif-1407}
+Al-Baldhouri raconte dans « La Conquête de l'État » que [[person/muawiya-ibn-abi-sufyan|Muawiya]] Écrit pour [[person/muhammad|Le Prophète]] En l'année de la conquête. Un jour, le Prophète l'appela pendant qu'il mangeait, mais il était en retard, alors le Prophète dit : « Qu'Allah ne satisfasse pas son estomac. » {cite:futuh-buldan-maarif-1407}
 
-## L’effet de la prière
-Mu’awiya affirmait que la prière du Messager de Dieu l’avait rattrapé. Selon ce récit, il avait l’habitude de prendre sept repas par jour, parfois plus, parfois moins. {cite:futuh-buldan-maarif-1407}
+## L'impact de la prière
+Muawiya disait souvent : La prière du Prophète a pris le dessus sur moi. Selon ce récit, il mangeait sept fois par jour, parfois plus, parfois moins. {cite:futuh-buldan-maarif-1407}
 
-## Ce qui n’est pas traité ici
-Les données présentées ne comprennent ni la chaîne de transmission du récit, ni le numéro de page où il apparaît, ni l’avis des spécialistes des hadiths à son sujet. Une source supplémentaire est nécessaire pour compléter ces informations.
+## Ce qui n'est pas mentionné ici
+Ces données n'incluent pas une série de rapports, de numéros de page ni les points de vue des spécialistes des hadiths qui y sont contenus. Cela nécessite des sources supplémentaires.

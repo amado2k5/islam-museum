@@ -2,11 +2,11 @@
 id: event/mawardi-jawali-envoy-434
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/mawardi-jawali-envoy-434.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/mawardi-jawali-envoy-434.md}
 ---
 ## Résumé
-En 434 H, le Jawali fut ouvert au début du mois de Muharram, et le roi [[person/jalal-al-dawla|Jalal al-Dawla]] envoya des hommes pour empêcher les serviteurs du calife d’y accéder et s’emparer de ce qu’ils avaient amassé. Cela pesa lourdement sur le calife [[person/al-qaim-bi-amr-illah|al-Qa’im]], et une lettre officielle fut adressée à Jalal al-Dawla, avec [[person/al-mawardi|al-Mawardi]] comme messager {cite:muntazam-ibn-al-jawzi j.8 p.455-456}.
+En 434 H, Al-Jawali fut investi au début de Muharram, et le roi [[person/jalal-al-dawla|Jalal al-Dawla]] Il envoya des hommes pour empêcher les serviteurs du calife d'entrer et de s'emparer de ce qu'ils avaient rassemblé. Cela devint un fardeau pour le calife [[person/al-qaim-bi-amr-illah|Al-Qaïdam]], et son mémorandum fut envoyé à Jalal al-Dawla en même temps que [[person/al-mawardi|Al-Mufaradi]] Crosssoul {cite:muntazam-ibn-al-jawzi j.8 p.455-456}.
 
-## Cette lettre officielle
-Al-Mawardi rapporte : « La lettre officielle partit du calife et c’est moi qui en fus le messager. » Elle reproche à Jalal al-Dawla de s’être détourné de ses témoins et de ne plus respecter ses engagements, et affirme que le fait de s’opposer à la collecte des fonds du Jawali, après que celle-ci ait été confiée aux agents, constitue un reniement de ses promesses {cite:muntazam-ibn-al-jawzi j.8 p.455-456}. L’EI2 indique qu’il s’agit de sa troisième mission sur les quatre qu’il a effectuées {cite:encyclopaedia-of-islam-2 vol. 6 p. 896}.
+## Décret
+Al-Muradi déclara : « La constitution vient du calife, et je suis le messager. » Il condamna la lettre pour son témoignage et son respect de son serment, et estima que refuser de récupérer al-Jouli après l'avoir remis aux agents signifiait annuler la promesse qu'il avait faite {cite:muntazam-ibn-al-jawzi j.8 p.455-456}. EI2 considère ces missions comme la troisième de ses quatre missions {cite:encyclopaedia-of-islam-2 vol. 6 p. 896}.

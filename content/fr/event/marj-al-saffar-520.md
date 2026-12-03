@@ -2,16 +2,16 @@
 id: event/marj-al-saffar-520
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/marj-al-saffar-520.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/marj-al-saffar-520.md}
 ---
 ## Vue d'ensemble
-La bataille de Marj al-Saffar eut lieu vers la fin de 520 H, opposant les Francs à l’Atabeg Tughtakin de Damas. {cite:tarikh-ibn-khaldun-ibar}
+La bataille de Marj al-Safar eut lieu à la fin de l'an 520 H entre les Francs et l'Atabeg Taghtakin de Damas. {cite:tarikh-ibn-khaldun-ibar}
 
 ## La bataille
-Les rois et les commandants francs s’assemblèrent, marchèrent sur Damas et campèrent à Marj al-Saffar. Tughtakin fit appel aux Turkmènes de Diyar Bakr pour obtenir de l’aide et confia la direction de Damas à son fils, Buri. Il fut ensuite désarçonné, les musulmans furent mis en déroute et la cavalerie franque les poursuivit. {cite:tarikh-ibn-khaldun-ibar}
+Les rois et chefs francs se rassemblèrent, marchèrent jusqu'à Damas et dressèrent leurs tentes sur les plaines de Safar. Teghtakin demanda de l'aide au Turkmène Diyarbakir et laissa son fils Buri diriger Damas. Il tomba alors de son cheval, vainquit les musulmans et fut poursuivi par la cavalerie franque. {cite:tarikh-ibn-khaldun-ibar}
 
-## La fin
-Les soldats turkmènes à pied firent preuve de courage et combattirent jusqu’à la mort ; ils tuèrent les soldats francs à pied et pillèrent leur camp. Les cavaliers revinrent et constatèrent que leur camp avait été pillé et que leur infanterie avait été décimée. {cite:tarikh-ibn-khaldun-ibar}
+## Fin
+Les soldats turkmènes résistèrent fermement au combat et combattirent jusqu'à la mort ; ils tuèrent des soldats francs et pillèrent leurs camps. La cavalerie revint et trouva leur camp submergé par le pillage et l'infanterie tuée. {cite:tarikh-ibn-khaldun-ibar}
 
-La date du calendrier grégorien est dérivée de la date du calendrier hégirien.
+L'histoire de la période grégorienne trouve son origine dans le calendrier hijri.

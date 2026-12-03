@@ -2,14 +2,14 @@
 id: event/man-ibn-zaida-sijistan
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/man-ibn-zaida-sijistan.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/man-ibn-zaida-sijistan.md}
 ---
 ## Vue d'ensemble
-Al-Baladhuri rapporte que al-Mansur nomma [[person/man-ibn-zaida|Ma’n ibn Za’ida]] gouverneur de Sistan. Ma’n écrivit à [[person/rutbil|Rutbil]] lui ordonnant de payer le tribut qu’il avait accepté de verser à al-Hajjaj. {cite:futuh-buldan-maarif-1407}
+Al-Baldhouri a raconté qu'Al-Mansur est un œil. [[person/man-ibn-zaida|De la part de bin Zada]] à propos de Sistan. M'an a écrit à [[person/rutbil|Rotbel]] Il ordonna à Izuku de payer le jizya, qu'il accepta de payer aux pèlerins. {cite:futuh-buldan-maarif-1407}
 
-## La campagne
-Rutbil envoya des chameaux, des tentes turques et des esclaves, et exagéra leur valeur, ce qui irrita Ma’n qui marcha alors sur al-Rukhkh, avec [[person/yazid-ibn-mazyad|Yazid ibn Mazyad]] à la tête de son avant-garde. Il constata que Rutbil s’était rendu à [[place/zabulistan|Zabulistan]], qu’il prit alors, capturant de nombreux prisonniers, environ trente mille. {cite:futuh-buldan-maarif-1407}
+## Campagne
+Ils envoyèrent des chameaux, des tentes turques et des esclaves, augmentant ainsi leur valeur. Ma'an, en colère, marcha vers Rukh, avec [[person/yazid-ibn-mazyad|Yazid bin Mazid]] À l'avant-garde de ses pionniers. Il découvrit que Rotbil allait à [[place/zabulistan|Zabulistan]], il la captura, captura de nombreux prisonniers, et captura environ trente mille. {cite:futuh-buldan-maarif-1407}
 
 ## Mawand
-[[person/mawand|Mawand]], le lieutenant de Rutbil, demanda un sauf-conduit, à condition qu’il puisse être conduit devant le commandeur des croyants. Ma’n y consentit et l’envoya à Bagdad avec cinq mille de ses guerriers. Al-Mansur l’accueillit avec honneur et lui accorda une pension. {cite:futuh-buldan-maarif-1407}
+[[person/mawand|Mawand]], le député de Ratbil demanda l'autorisation de la sécurité à condition qu'il le conduise au commandant des fidèles. Ma'n accepta et l'envoya à Bagdad avec cinq mille de leurs combattants. Al-Mansur le respecta et lui accorda un salaire. {cite:futuh-buldan-maarif-1407}

@@ -2,13 +2,13 @@
 id: event/plague-of-basra-258
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/plague-of-basra-258.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/plague-of-basra-258.md}
 ---
 ## Résumé
-En 258 H, une épidémie de peste est apparue à al-Ahwaz et en Irak, et s’est propagée jusqu’aux frontières de Fayd, comme le rapporte Ibn al-Jawzi dans *al-Muntazam*. {cite:muntazam-ibn-al-jawzi p. 100}
+En 258 H, une épidémie de peste apparut à Ahwaz et en Irak et se propagea jusqu'à la frontière de la Fid, comme le rapporte Ibn al-Jawzi dans *Al-Muntadim*. {cite:muntazam-ibn-al-jawzi p. 100}
 
-## Son impact
-La source indique que le nombre de décès quotidiens à Bagdad se situait entre cinq cents et six cents. À Basra, il y a eu une importante « hadda », un effondrement de bâtiments, qui a entraîné la destruction d’une grande partie de la ville, et plus de vingt mille personnes y sont mortes. {cite:muntazam-ibn-al-jawzi p. 100}
+## Son influence
+La source a indiqué que le bilan quotidien des morts à Bagdad variait entre cinq cents et six cents. À Bassorah, il y a eu un important « Hoda », un effondrement de bâtiments qui a détruit une grande partie de la ville et tué plus de vingt mille personnes. {cite:muntazam-ibn-al-jawzi p. 100}
 
-Ces chiffres proviennent uniquement du récit d’Ibn al-Jawzi et nécessitent une source supplémentaire.
+Ces chiffres sont uniquement tirés du récit d'Ibn al-Jawzi et nécessitent des sources supplémentaires.

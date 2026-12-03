@@ -2,20 +2,20 @@
 id: event/medina-fire-654
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/event/medina-fire-654.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/medina-fire-654.md}
 ---
-## Vue d'ensemble
-En Jumada al-Akhira 654 H, un grand incendie se déclara à Harra, près [[place/medina|de Médine]]. Al-Suyuti rapporte la description qu'en fait Abu Shama, et Ibn al-Imad, dans son ouvrage « Shadharat al-Dhahab », en donne un récit similaire. {cite:tarikh-khulafa-minhaj-1434 p. 709-710} {cite:shadharat-dhahab p. 271-272}
+## Résumé
+À Jumada al-Akhirah en 654 H, un grand incendie s'est déclaré à Al-Harrah près de [[place/medina|Ville]]. Al-Suyuti a raconté sa description depuis Abu Shama, et Ibn al-Imad a mentionné un rapport similaire dans « Shadharat al-Dhahab ». {cite:tarikh-khulafa-minhaj-1434 p. 709-710} {cite:shadharat-dhahab p. 271-272}
 
-## Description d'Abu Shama
-Al-Suyuti rapporte d'Abu Shama une lettre qui lui parvint de Médine. Celle-ci relate qu'un grand bruit, suivi d'un tremblement de terre, se produisit dans la nuit du mercredi 3 Jumada al-Akhira et se poursuivit jusqu'au 5 du mois. Un incendie se déclara alors à Harra, près de Quraysa, et était visible depuis les maisons de Médine. Des ruisseaux s'écoulaient jusqu'à la vallée de Shazha, des étincelles jaillissaient comme un palais, et sa lumière était perceptible depuis La Mecque. Les gens se rassemblèrent au tombeau sacré, implorant le pardon et se repentant, et ce, pendant plus d'un mois. {cite:tarikh-khulafa-minhaj-1434 p. 709-710}
+## Description d'Abi Shama
+Al-Suyuti envoya une lettre d'Abu Shama, qu'il reçut de Médine. Il est mentionné qu'un grand grondement suivi d'un tremblement de terre eut lieu mercredi soir, le troisième jour de Jumada al-Akhirah, et se poursuivit jusqu'au cinquième jour de ce mois-là. Puis un feu s'alluma à Al-Harrah près de Quraiza, visible depuis des maisons de la ville. Wadi coula de là jusqu'à Wadi Shaza, des étincelles volant comme des palais, et sa lumière était visible depuis La Mecque. Les gens se rassemblaient devant des tombes nobles, demandant pardon et repentance, ce qui dura plus d'un mois. {cite:tarikh-khulafa-minhaj-1434 p. 709-710}
 
-## Le jugement d'Al-Dhahabi
-Al-Suyuti rapporte qu'al-Dhahabi a dit que le récit de cet incendie est largement répandu. Il y voyait l'accomplissement du hadith : « L'Heure ne viendra pas avant qu'un feu ne jaillisse du pays du Hedjaz et n'illumine le cou des chameaux à Busra », et il a noté que plusieurs personnes présentes à Busra ont vu le cou des chameaux illuminé par ce feu. {cite:tarikh-khulafa-minhaj-1434 p. 709-710}
+## Ucapan Al-Dhahabi
+Al-Suyuti cita Al-Dhahabi en disant que la question du feu est mutawatir. Il y trouva l'authenticité du hadith : « L'heure ne sera pas déterminée tant que le feu ne sortira pas du pays du Hijaz pour éclairer le cou d'un chameau en Bosra », et mentionne que plus d'une personne à Bosra a vu le cou d'un chameau dans sa lumière. {cite:tarikh-khulafa-minhaj-1434 p. 709-710}
 
-## Le récit de « Shadharat al-Dhahab »
-Ibn al-Imad rapporte que le feu persista plusieurs jours, voire trois mois selon certains, et que les femmes de Médine se préparèrent à traverser à sa lueur. Il apparut dans la vallée d'Uhayleen, à l'est de Harra, et se propagea vers le nord, consumant pierres et montagnes, mais épargnant les arbres. Il raconte que le seigneur de Médine, Munif ibn Shabaha, envoya deux hommes en mission de renseignement. Il précise que le feu bloqua la vallée de Shazha par une pierre coulée, retenant ainsi les eaux jusqu'à ce que celles-ci finissent par déborder en 690 AH. {cite:shadharat-dhahab p. 271-272}
+## Le roman « Fragment d'or »
+Ibn al-Imad mentionna que l'incendie dura plusieurs jours, ou peut-être trois mois, et que les femmes de la ville pleurèrent sous sa lumière. L'incendie émergea de la vallée d'Ahilin, à l'est d'al-Harrah, et se propagea vers le nord, dévorant rochers et montagnes mais pas les arbres. On raconte que le propriétaire de la ville, Munif ibn Shabha, envoya deux hommes pour apporter des nouvelles de l'incendie. On raconte que l'incendie bloqua Wadi Shadha avec des pierres coulées, piégeant l'eau derrière lui, puis la brisa en 690 H. {cite:shadharat-dhahab p. 271-272}
 
-## Date
-Jumada al-Akhira 654 H, avec un équivalent grégorien (vers 1256 apr. J.-C.) qui en est dérivé. {cite:tarikh-khulafa-minhaj-1434 p. 710}
+## Histoire
+Jumada al-Akhirah 654 H, et l'équivalent grégorien (vers 1256 apr. J.-C.), est une transformation dérivée. {cite:tarikh-khulafa-minhaj-1434 p. 710}

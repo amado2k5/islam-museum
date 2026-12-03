@@ -2,16 +2,16 @@
 id: event/man-ibn-zaida-forgery
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/man-ibn-zaida-forgery.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/man-ibn-zaida-forgery.md}
 ---
 ## Vue d'ensemble
-Al-Baladhuri rapporte que [[person/man-ibn-zaida|Ma’n ibn Za’ida]] fit graver le sceau du calife sous le règne de [[person/umar-ibn-al-khattab|Umar]], et qu’il en obtint des fonds grâce aux impôts fonciers de Kufa. {cite:futuh-buldan-maarif-1407}
+Al-Balduri a raconté que [[person/man-ibn-zaida|De la part de bin Zada]] L'inscription du sceau du calife à l'époque [[person/umar-ibn-al-khattab|Âge]], générant ainsi des revenus grâce aux taxes foncières de Kufa. {cite:futuh-buldan-maarif-1407}
 
-## Emprisonnement et fuite
-Umar écrivit à [[person/al-mughira-ibn-shuba|al-Mughira ibn Shu’ba]] pour qu’il exécute ses ordres, et Ma’n fut emprisonné. Il ourdit un plan pour s’échapper : il fit demander à sa famille sa chamelle et son esclave, et s’enfuit pendant la nuit jusqu’à ce qu’il atteigne Umar, qui réveillait les fidèles pour la prière de l’aube. Il lui dit qu’il était venu se repentir. {cite:futuh-buldan-maarif-1407}
+## Prisons et évasions
+Omar a écrit à [[person/al-mughira-ibn-shuba|Al-Mughira ibn al-Shu'bah]] pour exécuter ses ordres, et il emprisonna Ma'an. Il prévoyait de partir : il envoya une lettre à sa famille pour qu'elle amène ses chameaux et ses serviteurs, et partit de nuit jusqu'à atteindre Umar, qui réveillait ceux qui priaient la nuit pour la prière de l'aube. Il dit qu'il était venu à Ma'an avec regret. {cite:futuh-buldan-maarif-1407}
 
-## La décision d’Umar
-Umar consulta la population. L’un dit qu’il fallait lui couper la main ; l’autre qu’il fallait le crucifier. [[person/ali-ibn-abi-talib|Ali]] affirma qu’un homme qui ment est puni dans sa propre joie. Umar le fit fouetter et l’emprisonna, puis, après un certain temps, il revint sur sa décision, partagea l’argent avec lui et le relâcha. {cite:futuh-buldan-maarif-1407}
+## Ce qu'Omar a décidé
+Umar consulta le peuple. L'un dit : Coupez-lui la main ; un autre dit : Crucifiez-le. [[person/ali-ibn-abi-talib|Ali]] Il a dit qu'un menteur est puni dans son propre bonheur. Omar le bat et l'emprisonne, puis au bout d'un moment reconsidére, lui distribue de l'argent et est libéré. {cite:futuh-buldan-maarif-1407}
 
-Le lieu où se déroule l’événement est [[place/kufa|Kufa]].
+L'emplacement dans les données d'événements est [[place/kufa|Kufa]].

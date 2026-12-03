@@ -2,11 +2,11 @@
 id: event/majid-bin-said-accedes-in-zanzibar
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/majid-bin-said-accedes-in-zanzibar.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/majid-bin-said-accedes-in-zanzibar.md}
 ---
 ## Résumé
-Lorsque son père, [[person/said-bin-sultan|Said bin Sultan]], est décédé le 19 octobre 1856, [[person/majid-bin-said|Majid bin Said]] est devenu sultan de l’empire omanais, dont la capitale était [[place/zanzibar|Zanzibar]]. {cite:wikipedia-majid-bin-said-en}
+[[person/majid-bin-said|Majid bin Saeed]] Le sultan de l'Empire d'Oman devint sa capitale [[place/zanzibar|Zanzibar]], quand son père était encore [[person/said-bin-sultan|Saeed bin Sultan]] Il mourut le 19 octobre 1856. {cite:wikipedia-majid-bin-said-en}
 
-## Une succession contestée
-Majid avait déjà été le représentant de son père à Zanzibar. Selon l’article anglais, Said est décédé en mer ce jour-là et a été enterré au cimetière de Makusurani, à Zanzibar. {cite:wikipedia-said-bin-sultan-en} {cite:britannica-said-ibn-sultan} La succession a été contestée : le frère aîné, Thuwaini, a pris le contrôle de Mascate et d’Oman et a revendiqué l’ensemble de l’héritage. {cite:wikipedia-majid-bin-said-en} Selon Britannica, le testament de Said divisait les territoires entre Majid, à Zanzibar, et Thuwaini, à Mascate et en Oman. {cite:britannica-said-ibn-sultan}
+## Le califat contesté
+Majid avait auparavant servi comme adjoint de son père à Zanzibar. Said est mort en mer ce jour-là, et un article en anglais relate l'inhumation au cimetière Makusorani à Zanzibar. {cite:wikipedia-said-bin-sultan-en} {cite:britannica-said-ibn-sultan} Le califat fut contesté : le frère aîné de Thuwaini prit Moscate et Oman et revendiqua l'ensemble de l'héritage. {cite:wikipedia-majid-bin-said-en} Britannica a indiqué que le testament de Said divisait le territoire entre Majid à Zanzibar et Thuwaini à Mascate et Oman. {cite:britannica-said-ibn-sultan}

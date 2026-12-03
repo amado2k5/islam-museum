@@ -2,16 +2,16 @@
 id: event/muqanna-revolt
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/muqanna-revolt.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/muqanna-revolt.md}
 ---
 ## Vue d'ensemble
-Le soulèvement d’al-Muqanna', le Khurasani, a eu lieu sous le règne d’al-Mahdi, entre 159 et 161 H, dans la région de Merv. Selon la présentation de Taqqush, il s’agissait d’une extension des soulèvements de Sunbadh et des Rawandiyya, et d’une continuation du souvenir d’Abu Muslim. {cite:tarikh-dawla-abbasiyya-taqqush p.79}
+La rébellion des Khorasani d'Al-Muqna'ah eut lieu sous le règne d'al-Mahdi entre 159 et 161 H dans la région d'Al-Marw. Comme le décrit Taqsh, cette rébellion était une extension des rébellions Sanbid et Al-Ruwandiya et une continuation de la mémoire d'Abu Muslim. {cite:tarikh-dawla-abbasiyya-taqqush p.79}
 
-## Propagation
-Une foule nombreuse le suivit à Bukhara et en Soghdiane. Ses partisans, appelés les Mubayyida, se répandirent dans les régions de Kush et de Nasaf et lancèrent des raids contre les zones sécurisées. {cite:tarikh-dawla-abbasiyya-taqqush p.79}
+## Répartition
+Il fut suivi par de grandes foules à Boukhara et en Sogdia. Ses partisans, connus sous le nom de Mabida, se répandirent dans les régions du Kosh et du Nasaf et attaquèrent des zones sûres. {cite:tarikh-dawla-abbasiyya-taqqush p.79}
 
-## La fin
-[[person/said-al-harashi|Sa’id al-Harashi]] les vainquit et les anéantit. La source indique que [[person/al-muqanna|al-Muqanna’]] s’est immolé par le feu avant d’être capturé. {cite:tarikh-dawla-abbasiyya-taqqush p.79}
+## Fin
+[[person/said-al-harashi|Saeed Al-Harshi]] Je les ai vaincus et détruits. La source dit que [[person/al-muqanna|Al-Muqannah]] Il s'est mis le feu lui-même avant d'être arrêté. {cite:tarikh-dawla-abbasiyya-taqqush p.79}
 
-La date du calendrier grégorien est dérivée de la date du calendrier hégirien, et cet événement nécessite une source supplémentaire.
+L'histoire de la période grégorienne trouve son origine dans le calendrier hijri, et cet événement nécessite des sources supplémentaires.

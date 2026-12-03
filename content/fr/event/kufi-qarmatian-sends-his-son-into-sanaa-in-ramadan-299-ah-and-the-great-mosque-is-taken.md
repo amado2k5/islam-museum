@@ -2,12 +2,12 @@
 id: event/kufi-qarmatian-sends-his-son-into-sanaa-in-ramadan-299-ah-and-the-great-mosque-is-taken
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/kufi-qarmatian-sends-his-son-into-sanaa-in-ramadan-299-ah-and-the-great-mosque-is-taken.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/kufi-qarmatian-sends-his-son-into-sanaa-in-ramadan-299-ah-and-the-great-mosque-is-taken.md}
 ---
 
 ## Vue d'ensemble
-Ibn al-Fadl conclut la paix avec le Kufi et renvoie le fils de ce dernier avec lui. Le groupe entre à Sanaa le lundi, neuf jours après le début du Ramadan 299 H, et prend le contrôle de la Grande Mosquée. L’auteur relate des événements qui se sont déroulés en cet endroit et qu’il condamne, mais il ne les décrit ici qu’en termes généraux.
+Ibn al-Fadl fit la paix avec al-Kufi et envoya Ibn al-Kufi avec lui. Le groupe entra à Sanaa lundi, la neuvième nuit du Ramadan 299 H, et captura la Grande Mosquée. L'auteur rapporte les actions de ses bourreaux là-bas, qui ne sont mentionnées ici que de manière générale.
 
 ## Détails
-Ibn al-Fadl s’éloigne de son compagnon, le Kufi, qui n’a pas réussi à prendre le dessus sur lui dans sa forteresse. Ils échangent des lettres, parviennent à un accord et le Kufi lui confie son fils. Le groupe entre à Sanaa le lundi, neuf jours après le début du Ramadan 299 H, alors qu’al-Aqra’i et quelques hommes de Sanaa se trouvent dans la ville. Ils ne font aucune résistance et prennent le contrôle de la Grande Mosquée. Une note présente dans l’édition imprimée identifie le Kufi comme étant al-Mansur Abu al-Qasim al-Hasan ibn Faraj ibn Hawshab ibn Zadan al-Kufi, qui était venu au Yémen avec Ali ibn al-Fadl, et cite l’ouvrage Iftitah al-Da’wa d’al-Qadi al-Nu’man. Cette source n’a pas vérifié cette référence. La phrase concernant la forteresse est concise, et le texte se limite donc à ce qui y est explicitement indiqué.
+Ibn al-Fadl se retira de son ami Al-Kufi, qui ne put le vaincre dans sa forteresse. Ils correspondaient, restèrent en contact, et Al-Kufi envoya son fils avec lui. L'équipe entra à Sanaa lundi, après neuf nuits de Ramadan 299 H, alors qu'Al-Aqri et quelques personnes de Sana'a étaient à Médine. Ils n'ont ni résisté ni saisi de la Grande Mosquée. Les archives dans l'édition imprimée de Kufi mentionnent qu'il s'agissait d'Al-Mansur Abu Al-Qasim Al-Hasan ibn Faraj ibn Hawshab ibn Zadan Al-Kufi, venu au Yémen avec Ali ibn Al-Fadl et cité le livre de Hakim Al-Nu'man « Fattah Al-Da'wah ». Ce paquet ne vérifie pas la citation. La phrase concernant la forteresse est brève, donc l'entrée ne précise clairement que ce qui est écrit sur cette page.

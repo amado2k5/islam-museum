@@ -2,12 +2,12 @@
 id: event/mosque-at-thaat-burned-with-the-people-inside-in-dhu-al-hijja-293-ah
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/mosque-at-thaat-burned-with-the-people-inside-in-dhu-al-hijja-293-ah.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/mosque-at-thaat-burned-with-the-people-inside-in-dhu-al-hijja-293-ah.md}
 ---
 
 ## Vue d'ensemble
-Le livre indique que la mosquée de Tha’at a été incendiée avec les hommes, les femmes et les enfants qui s’y trouvaient, neuf nuits après le début du mois de Dhu al-Hijja 293 H, et attribue cet incendie à al-Qarmati et à ses partisans.
+Le livre indique que la mosquée de Tha'a'at fut incendiée à l'intérieur par des hommes, des femmes et des enfants neuf nuits après Dhu al-Hijjah 293 H, et que l'incendie est associé aux Qarmatiens et à leurs partisans.
 
-## Détail
-Cela achève le récit qui avait commencé à la page précédente. Après la mort d’Abu al-Ashira Ahmad ibn Muhammad ibn al-Ruwaya à Tha’at, les habitants se réfugient dans la mosquée, et le livre indique que le bâtiment a été incendié avec ceux qui s’y trouvaient, hommes, femmes et enfants. La date indiquée est celle de neuf nuits après le début du mois de Dhu al-Hijja 293 H, et l’incendie est attribué à al-Qarmati et aux Qarmatiens. L’auteur écrit du point de vue d’al-Hadi, il s’agit donc de son récit des événements du côté adverse. Les dates utilisées dans le livre sont des dates de l’ère hégirienne.
+## Détails
+Cela complète le récit qui avait commencé à la page précédente. Après l'assassinat d'Abu al-Ashira Ahmad ibn Muhammad ibn al-Rawa'ah à Tha'at, les gens se sont retirés vers la mosquée, et le livre mentionne que le bâtiment a été incendié en même temps que ceux à l'intérieur — hommes, femmes et enfants. La date indique les neuf nuits de Dhu al-Hijjah 293 H et attribue l'incendie aux Qarmatiens et Qarmatiens. L'auteur écrit sous la direction d'al-Hadi, c'est donc le récit pour l'autre partie. Ces dates sont les dates hijriennes du livre lui-même.

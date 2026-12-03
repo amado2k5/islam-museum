@@ -2,11 +2,11 @@
 id: event/nuwayri-karak-709
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/nuwayri-karak-709.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/nuwayri-karak-709.md}
 ---
 ## Résumé
-Le sultan al-Nasir Muhammad ibn Qalawun, lassé par la tutelle des plus hauts émirs, abdiqua en 708 H et s’installa comme gouverneur d’al-Karak, tandis que Baybars al-Jashankir prenait le pouvoir au Caire ; cinq mois plus tard, l’homme fidèle aux anciens régimes, al-Nuwayri, le rejoignit à al-Karak, en Rabi’ II 709 (septembre 1309), et ne revint au Caire qu’avec le sultan, lorsque celui-ci reprit le pouvoir à la fin du Ramadan 709 {cite:encyclopaedia-of-islam-2 vol. 8 pp. 157-158}.
+Le sultan al-Nasir Muhammad ibn Qalawun, lassé de la supervision des grands princes, abdiqua en 708 et se nomma gouverneur de Karak, tandis que Baybars al-Jashankar prit le pouvoir au Caire ; cinq mois plus tard, il rejoignit Muwali Nuwayri à Karak le Rabi' al-Thani 709 (septembre 1309) et ne retourna au Caire avec le sultan que lorsqu'il retrouva le trône à la fin du Ramadan 709 {cite:encyclopaedia-of-islam-2 vol. 8 pp. 157-158}.
 
-## Une loyauté récompensée
-L’Encyclopédie de l’Islam considère ceci comme l’une des plus belles qualités de son caractère : il soutint al-Nasir pendant la brève période de règne de Baybars II, le considérant comme le seul sultan légitime — et il en fut récompensé après le rétablissement du pouvoir, lorsque le steward du sultan, Ibn Abbada, l’intégra au service direct du souverain {cite:encyclopaedia-of-islam-2 vol. 8 p. 158}.
+## La loyauté a été rétablie
+Cette encyclopédie islamique est l'un des points les plus clairs de son caractère : il soutint al-Nasir pendant le règne de Piper II, le considérant comme le seul sultan légitime — et cette bonté fut récompensée après la restauration, lorsque le tuteur du sultan Ibn Ubada le fit servir étroitement le roi {cite:encyclopaedia-of-islam-2 vol. 8 p. 158}.

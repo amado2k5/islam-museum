@@ -2,14 +2,14 @@
 id: event/plague-819
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/plague-819.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/plague-819.md}
 ---
 ## Résumé
-Ibn al-Imad rapporte que l’année 819 H a commencé alors que la famine et la peste étaient toujours présentes en Égypte et à Tripoli. {cite:shadharat-dhahab p.142}
+Ibn al-Imad mentionne que l'an 819 H a commencé alors que la famine et les pestes se produisaient encore en Égypte et à Tripoli. {cite:shadharat-dhahab p.142}
 
-## Pertes
-On raconte que dix mille personnes sont mortes à Tripoli en dix jours. La peste s’est ensuite largement propagée à travers les terres, au point qu’il est dit que seuls quelques habitants d’Ispahan ont survécu. On raconte également que les habitants de Fès ont compté ceux qui sont morts parmi eux au cours d’un seul mois, et leur nombre s’élevait à trente-six mille. {cite:shadharat-dhahab p.142}
+## Inconvénients
+On dit que dix mille personnes moururent à Tripoli en l'espace de dix jours. La peste se répandit largement dans tout le pays, si bien qu'on dit que seuls quelques habitants d'Ispahan restaient. On dit aussi que la population de Fès comptait parmi eux en un mois, totalisant trente-six mille. {cite:shadharat-dhahab p.142}
 
-## Un autre récit datant de cette année
-La même année, le sultan ordonna aux prédicateurs, lorsqu’ils en arrivaient à la prière pour lui, de descendre d’une marche sur le minbar, par courtoisie, afin que le nom de Dieu et celui de Son Messager occupent une place plus élevée que le sien. Ils s’y conformèrent et cette pratique a perduré. {cite:shadharat-dhahab p.142}
+## Autres rapports cette année
+La même année, le sultan ordonna aux prédicateurs, lorsqu'ils prièrent pour lui, de descendre d'un pas de la chaire en signe de courtoisie afin que le nom d'Allah et de Son Messager ait un statut supérieur au sien. Ils le firent, et ce système continua. {cite:shadharat-dhahab p.142}
