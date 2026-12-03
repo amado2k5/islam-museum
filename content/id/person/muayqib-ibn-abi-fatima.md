@@ -2,17 +2,20 @@
 id: person/muayqib-ibn-abi-fatima
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/muayqib-ibn-abi-fatima.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/muayqib-ibn-abi-fatima.md}
 ---
 ## Ringkasan
-Ia bermigrasi ke Abyssinia dan tiba dengan kedua kapal; ia adalah bendahara Umar ibn al-Khattab atas kas Muslim, dan ia terkait dengan keluarga Sa'id ibn al-As. {cite:ibn-hisham-saqqa 4/4}
+Ia bermigrasi ke Abyssinia dengan kedua kapal tersebut; ia menjadi penjaga Umar ibn al-Khattab atas kas Muslim, dan ikatannya adalah dengan keluarga Sa'id ibn al-As. {cite:ibn-hisham-saqqa 4/4}
 
 ## Dalam bab migran Ethiopia
-Ibn Ishaq menyebutnya sebagai anggota keempat dari empat anggota Banu Abd Shams dalam kedua kapal tersebut. {cite:ibn-hisham-saqqa 4/4} Ia menggambarkannya sebagai bendahara Umar ibn al-Khattab atas kas Muslim, dan bahwa ia adalah 'keluarga Sa'id ibn al-As,' yang berarti dalam kesetiaan atau hubungan mereka. Ia mengungkapkan kitab tersebut dalam preposisi dan tidak menambahkan lebih banyak. {cite:ibn-hisham-saqqa 4/4}
+Ibn Ishaq menobatkannya sebagai orang keempat dari empat orang Banu Abd Shams di dua kapal tersebut. {cite:ibn-hisham-saqqa 4/4} Ia menggambarkan dirinya sebagai penjaga Umar ibn al-Khattab atas kas Muslim, dan sebagai "untuk rumah Sa'id ibn al-As" — yaitu, dalam hubungan atau hukuman mereka; kitab tersebut menyatakan hal ini dengan preposisi dan tidak menyebutkan lebih banyak. {cite:ibn-hisham-saqqa 4/4}
 
 ## Suku
-Menurut Ibn Ishaq, ia menelusuri garis keturunannya ke Banu [[group/banu-abd-shams|Abd Shams]] {cite:ibn-hisham-saqqa 4/4}
+Menurut Ibn Ishaq, ia termasuk dalam [[group/banu-abd-shams|Bani Abd Shams]] {cite:ibn-hisham-saqqa 4/4}
 
 ## Sumber dan catatan keperawatan
-- Sifat hubungannya dengan keluarga Sa'id ibn al-As (sekutu ibu Mawla) tidak secara eksplisit disebutkan; kami tidak mengandalkannya.
+- Sifat hubungannya dengan rumah Sa'id ibn al-As (sekutu atau agen) tidak disebutkan dalam teks; kami tidak mengasumsikan hal itu.
+
+## Dalam Ensiklopedia Konten Islam
+Kartu tersebut menyebutkan bahwa Dawsi telah lama memeluk Islam di Mekah dan bermigrasi ke Abyssinia selama migrasi kedua, kemudian ke Madinah. Ia adalah wali Segel Nabi, dan Abu Bakr mengangkatnya sebagai kepala kas {cite:islamenc 108/10269}.

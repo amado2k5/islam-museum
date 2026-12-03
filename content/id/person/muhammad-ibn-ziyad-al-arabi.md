@@ -2,13 +2,14 @@
 id: person/muhammad-ibn-ziyad-al-arabi
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/muhammad-ibn-ziyad-al-arabi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/muhammad-ibn-ziyad-al-arabi.md}
 ---
-## Ringkasan
-Muhammad ibn Ziyad al-A'rabi adalah seorang ahli bahasa. Al-Suyuti menyebutnya dalam sebuah laporan bersama Khalifah [[person/abd-allah-al-mamun|al-Ma'mun]]. {cite:tarikh-khulafa-minhaj-1434 p. 501-502}
 
-## Berita Putri Tariq
-Al-Ma'mun bertanya tentang 'putri-putri Tariq' dalam puisi Hind bint Utbah, tetapi ia tidak mengetahui garis keturunannya. Al-Ma'mun menjelaskan bahwa ia menginginkan bintang itu dan menganggapnya sebagai milik Tariq karena kecantikannya. Ia berkata kepadanya: 'Manfaat, wahai Panglima Orang Beriman.' Kemudian Al-Ma'mun memberinya sepotong amber yang sedang diputar di tangannya, dan ia menjualnya seharga lima ribu dirham. {cite:tarikh-khulafa-minhaj-1434 p. 501-502}
+## Ikhtisar
+Muhammad ibn Ziyad al-A'rabi, seorang ahli bahasa. Al-Suyuti menyebutnya dalam sebuah laporan tentang khalifah [[person/abd-allah-al-mamun|Al-Ma'mun]]. {cite:tarikh-khulafa-minhaj-1434 p. 501-502}
 
-Tahun kematian dan rincian garis keturunannya: butuh sumber tambahan.
+## Putri-putri Tariq
+Al-Ma'mun bertanya tentang "putri-putri Tariq" dalam ayat-ayat Al-Hind bint Utbah, dan ia tidak mengetahui garis keturunannya. Al-Ma'mun menjelaskan bahwa ia bermaksud bintang dan mengaku memiliki hubungan keluarga dengannya karena kecantikannya. Muhammad berkata: "Poin yang berguna, wahai Pemimpin Orang Beriman." Kemudian Al-Ma'mun memberinya sepotong kuning yang sedang dipintal di tangannya, dan ia menjualnya seharga lima ribu dirham. {cite:tarikh-khulafa-minhaj-1434 p. 501-502}
+
+Tahun kematiannya dan rincian garis keturunannya memerlukan sumber tambahan.
