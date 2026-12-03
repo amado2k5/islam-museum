@@ -1,0 +1,9 @@
+question: "Faithful Urdu translations of the children's and scholars' reading sections exceed the word caps of edu/levels.yaml (80, 160, 300) in 18 sections, while every Arabic original is within its cap. Should the Urdu sections be cut, or should Urdu get a word allowance for the same text?"
+class: "rule-calibration"
+lane: "translation"
+options: ["give Urdu a word factor of 1.6 in edu/levels.yaml (limits 128, 256, 480), read by the validator", "shorten the Urdu sections by hand until they fit", "drop the over-long Urdu sections"]
+evidence: ["validate run of 3 December 2026 (16 GB heap): 18 errors '... has N words; the <level> level allows at most M', all in content/ur", "measured over every page with the section in both ar and ur: Urdu/Arabic word ratio median 1.57 (sprouts, 281 pages), 1.46 (explorers, 281), 1.46 (scholars, 305); 90th percentile 1.73 to 1.91; no Arabic section over its cap", "worst Urdu cases: 476/300 scholars (1.59 x), 228/160 explorers (1.43 x), 86/80 sprouts", "AGENTS.md golden set (dec-20261108-188): if a rule would rule out an existing entity, the rule is wrong", "founder rule of 3 December 2026: translations are made only on the Windows laptop, so a hand-shortened Urdu text would be new Urdu prose outside that path"]
+proposed_action: "add word_factor: {ur: 1.6} to edu/levels.yaml and have the validator multiply the cap by it; other languages keep factor 1 until a measurement shows otherwise"
+verdict: "word factor for Urdu (applied in the pull request that fixes the 69 validate errors of 3 December 2026)"
+reversibility: "fully reversible: remove word_factor from edu/levels.yaml"
+notes: "Decided by the extraction-job Claude session (claude-opus-5-5) acting under the founder's delegation of 8 November 2026; the reading-level intent (length of what a child reads) is unchanged, only the unit of measure is corrected for Urdu."

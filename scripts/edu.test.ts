@@ -6,6 +6,7 @@ import { execSync } from "node:child_process";
 import { existsSync, readFileSync, readdirSync } from "node:fs";
 import { parse } from "yaml";
 import { loadPacks } from "../site/src/lib/packs.ts";
+import { levelWordLimit } from "./validate";
 
 // Site libs (facts, homework, where, packs) read .cache/graph.json; the CI test job runs `npm test`
 // without the build, so compile the graph once here when it is missing.
@@ -217,6 +218,12 @@ describe("education: leveled reading (E2 step 2)", () => {
   const H = { ar: ["للبراعم", "للمستكشفين", "للدارسين"], en: ["For Sprouts", "For Explorers", "For Scholars"], ur: ["کونپلوں کے لیے", "مہم جوؤں کے لیے", "طالبِ علم کے لیے"], fr: ["Pour les Petits", "Pour les Explorateurs", "Pour les Chercheurs"] } as const;
   const full = (id: string, texts: Record<string, [string, string, string]>) => Object.entries(texts).map(([l, t]) => proseOf(id, l, `## x\nbody\n\n## ${H[l as "ar"][0]}\n${t[0]}\n\n## ${H[l as "ar"][1]}\n${t[1]}\n\n## ${H[l as "ar"][2]}\n${t[2]}\n`));
   const ok = { ar: ["نص قصير.", "نص أطول قليلًا.", "نص للدارسين."], en: ["Short.", "A bit longer.", "For scholars."], ur: ["مختصر۔", "تھوڑا لمبا۔", "طالبِ علم کے لیے۔"] } as Record<string, [string, string, string]>;
+
+  it("Urdu gets its measured word factor (1.6), every other language the plain cap", () => {
+    const [sprouts, explorers, scholars] = levels();
+    expect([sprouts, explorers, scholars].map((l) => levelWordLimit(l, "ur"))).toEqual([128, 256, 480]);
+    for (const lang of ["ar", "en", "fr"]) expect([sprouts, explorers, scholars].map((l) => levelWordLimit(l, lang))).toEqual([80, 160, 300]);
+  });
 
   it("three levels in band order with ar/en/ur headings and the plan's word caps (80, 160, 300)", () => {
     const l = levels();

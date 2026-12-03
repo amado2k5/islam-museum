@@ -104,7 +104,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 
 کاغذ پر رہیں، اپنی آنکھیں یا آلات سورج کی طرف نہ موڑیں، اور اونچائی پر اسکین نہ کریں۔ پھر میوزیم سے سوال کریں: کیا میں مطلوبہ آلہ دیکھ رہا ہوں یا قریبی آلے کی تصویر؟ یہاں تصویر قریبی آلے کی ہے، اور اس کا دھاگہ بحال کیا گیا ہے؛ لیکن پورا چوتھائی حصہ نمائش شدہ متون اور تحقیق کے قابل مطالعہ تعارف سے معلوم ہے۔ مشابہ اشیاء میں فرق کرنا دریافت کی مہارت ہے، کہانی کی کمی نہیں۔ {cite:commons-front-quadrant description} {cite:tdv-ibn-shatir-dizer instruments}.
 
-## حوالہ جات
+## مراجع
 
 - کنگ، مکمل سوانح عمری پڑھنے کے قابل ہے، خاص طور پر آلات اور استقبال {cite:king-ibn-shatir-bea instruments-and-reception}.
 - ڈیزائر، سازوں اور کمپوزیشن کے حصے، خاص طور پر چھٹا کام {cite:tdv-ibn-shatir-dizer instruments-and-work6}.
