@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 مصدره [[work/sahih-al-bukhari|صحيح البخاري]]. يذكر [[person/abu-bakr|أبو بكر الصديق]]، و[[person/aisha|عائشة بنت أبي بكر]]، و[[person/hafsa|حفصة بنت عمر]]، و[[person/muhammad|محمد]]، و[[event/death-of-the-prophet|وفاة النبي]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/sahih-al-bukhari|صحيح البخاري]]، ومرجعه في سجلاته 716. {cite:sahih-al-bukhari 716} ويصنفه سجل المتحف بأنه حديث أو أثر. {cite:sahih-al-bukhari 716} ونصه في سجل المتحف مقروء آليا من نسخة مصورة للكتاب. {cite:sahih-al-bukhari 716}

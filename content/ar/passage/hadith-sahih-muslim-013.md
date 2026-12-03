@@ -1,0 +1,8 @@
+---
+id: passage/hadith-sahih-muslim-013
+lang: ar
+source_lang: ar
+translators: []
+---
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/sahih-muslim|صحيح مسلم]]، ومرجعه في سجلاته 401. {cite:sahih-muslim 401} ويصنفه سجل المتحف بأنه مقطع من كتاب. {cite:sahih-muslim 401}

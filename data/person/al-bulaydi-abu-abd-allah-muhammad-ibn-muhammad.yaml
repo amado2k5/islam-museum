@@ -5,6 +5,7 @@ names:
   - { kind: full, lang: ar, value: "أبو عبد الله محمد بن محمد البليدي" }
   - { kind: kunya, lang: ar, value: "أبو عبد الله" }
   - { kind: nisba, lang: ar, value: "البليدي" }
+  - { kind: alternate, lang: ar, value: "محمد بن محمد بن محمد الحسني التونسي المالكي البليدي" }
 gender: male
 roles: [scholar]
 traditions: [sunni]
@@ -24,7 +25,7 @@ periods: [period/gunpowder-empires]
 regions: [maghreb]
 story_roles:
   - { role: scholar, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
-sources: [source/mawsuat-a3lam-ulama-adaba]
+sources: [source/mawsuat-a3lam-ulama-adaba, source/al-aalam]
 status:
   review: published
   completeness: 3
@@ -36,3 +37,5 @@ provenance:
   run: prose-fill-persons-batch51
 relations:
   - { type: lived_in, target: place/algiers, note: "Place association from the person's nisba/name ⁦(جزائري)⁩; denotes association, not proven residence.", sources: [source/mawsuat-a3lam-ulama-adaba], confidence: low }
+  - { type: lived_in, target: place/cairo, note: "Al-Zirikli, al-A'lam vol. 7 p. 68: settled in Cairo and died there.", sources: [source/al-aalam] }
+  - { type: died_in, target: place/cairo, note: "Al-Zirikli, al-A'lam vol. 7 p. 68.", sources: [source/al-aalam] }

@@ -1,0 +1,8 @@
+---
+id: passage/fiqh-mudawwana-002
+lang: ar
+source_lang: ar
+translators: []
+---
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/al-mudawwana-al-kubra|المدونة الكبرى]]، ومرجعه في سجلاته 51. {cite:al-mudawwana-al-kubra 51} ويصنفه سجل المتحف بأنه مقطع من كتاب. {cite:al-mudawwana-al-kubra 51}

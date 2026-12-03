@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 مصدره [[work/sahih-al-bukhari|صحيح البخاري]]. يذكر [[event/saqifa|اجتماع السقيفة]]، و[[place/saqifat-bani-saida|سقيفة بني ساعدة]]، و[[person/umar-ibn-al-khattab|عمر بن الخطاب]]، و[[person/abu-bakr|أبو بكر الصديق]]، و[[person/sad-ibn-ubada|سعد بن عبادة]]، و[[group/ansar|الأنصار]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/sahih-al-bukhari|صحيح البخاري]]، ومرجعه في سجلاته 2462. {cite:sahih-al-bukhari 2462} ويصنفه سجل المتحف بأنه حديث أو أثر. {cite:sahih-al-bukhari 2462} ونصه في سجل المتحف مقروء آليا من نسخة مصورة للكتاب. {cite:sahih-al-bukhari 2462}

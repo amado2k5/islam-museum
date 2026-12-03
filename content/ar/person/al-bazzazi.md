@@ -1,12 +1,12 @@
 ---
 id: person/al-bazzazi
 lang: ar
-source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/person/al-bazzazi.md}
+source_lang: ar
+translators: []
+provenance: { generated_by: "Claude Code subagent (prose-gaps verifier)", model: claude-sonnet-5-5, run: prose-gaps-vast-41, source: "al-Zirikli, al-A'lam, vol. 7 p. 45" }
 ---
 ## نظرة عامة
-محمد بن محمد بن شهاب بن يوسف الكردري البراقني الخوارزمي، المعروف باسم البزازي، كان فقها حنفي. جاءت عائلته من كردار في منطقة خوارزم. سافر في أراضي القرم والبلغار، وأدى الحج وأصبح مشهورا. النص المطبوع يذكر وفاته في عام 827 ه، 1424 م، ولا يذكر سنة الميلاد {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 45}.
+محمد بن محمد بن شهاب بن يوسف الكردري البريقيني الخوارزمي، المشهور بالبزازي، فقيه حنفي أصله من كردر في جهات خوارزم. تنقّل في بلاد القرم والبلغار، وحجّ، واشتهر. ويذكر الزركلي وفاته سنة 827هـ ⁦(1424م)⁩ ولا يذكر سنة ميلاده. {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 45}
 
-## أعماله
-يقول الزرقلي إنه كان يعطي فتوى يعلن فيها تيمور ⁦(تيمورلن)⁩ كفرا؛ وهذا ما تشير إليه في المدخل. تشمل كتبه 'الجامع الواجيز'، المطبوع في مجلدين، والفتاوى في فقه الحنفية؛ 'المناقب الكردرية'، المطبوع، عن حياة الإمام أبو حنيفة؛ 'مختسر في بيان تفسيرة الأحكام'، بمخطوطة؛ و'ادب القداة'، بمخطوطة {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 45}.
+## مؤلفاته
+يقول الزركلي إنه كان يفتي بكفر تيمورلنك. {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 45} ومن كتبه «الجامع الوجيز» مطبوع في مجلدين، وهو فتاوى في فقه الحنفية؛ و«المناقب الكردرية» مطبوع، في سيرة الإمام أبي حنيفة؛ و«مختصر في بيان تعريفات الأحكام» مخطوط؛ و«آداب القضاء» مخطوط. {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 45}

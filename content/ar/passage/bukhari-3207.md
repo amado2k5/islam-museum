@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 مصدره [[work/sahih-al-bukhari|صحيح البخاري]]. يذكر [[event/isra-and-miraj|الإسراء والمعراج]]، و[[event/shaqq-al-sadr|حادثة شق الصدر]]، و[[person/anas-ibn-malik|أنس بن مالك]]، و[[place/mecca|مكة المكرمة]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/sahih-al-bukhari|صحيح البخاري]]، ومرجعه في سجلاته 3207. {cite:sahih-al-bukhari 3207} ويصنفه سجل المتحف بأنه حديث أو أثر. {cite:sahih-al-bukhari 3207} ونصه في سجل المتحف مقروء آليا من نسخة مصورة للكتاب. {cite:sahih-al-bukhari 3207}

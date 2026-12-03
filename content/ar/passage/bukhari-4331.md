@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 مصدره [[work/sahih-al-bukhari|صحيح البخاري]]. يذكر [[group/ansar|الأنصار]]، و[[event/distribution-of-hunayn-spoils|قسمة غنائم حنين وعطايا المؤلفة بالجعرانة]]، و[[person/anas-ibn-malik|أنس بن مالك]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/sahih-al-bukhari|صحيح البخاري]]، ومرجعه في سجلاته 4331. {cite:sahih-al-bukhari 4331} ويصنفه سجل المتحف بأنه حديث أو أثر. {cite:sahih-al-bukhari 4331} ونصه في سجل المتحف مقروء آليا من نسخة مصورة للكتاب. {cite:sahih-al-bukhari 4331}

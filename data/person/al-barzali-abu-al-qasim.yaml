@@ -6,8 +6,8 @@ names:
 gender: male
 roles: [jurist]
 traditions: [sunni]
-born: { edtf: "1339", hijri: "0741", calendar: julian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
-died: { edtf: "1439", hijri: "0844", calendar: julian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
+born: { edtf: "1340", hijri: "0741", calendar: julian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
+died: { edtf: "1440", hijri: "0844", calendar: julian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
 summary:
   ar: "فقيه تونس وإمامها، صاحب «الديوان الكبير» في الفقه، ولد بالقيروان وسكن تونس."
   en: "The jurist and leading scholar of Tunis, author of the large legal compendium al-Diwan al-Kabir. Born in Kairouan and lived in Tunis."
@@ -22,7 +22,7 @@ periods: [period/gunpowder-empires]
 regions: [maghreb]
 story_roles:
   - { role: jurist, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
-sources: [source/mawsuat-a3lam-ulama-adaba]
+sources: [source/mawsuat-a3lam-ulama-adaba, source/al-aalam]
 status:
   review: published
   completeness: 3

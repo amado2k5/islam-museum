@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 مصدره [[work/sahih-al-bukhari|صحيح البخاري]]. يذكر [[person/kaab-ibn-malik|كعب بن مالك الأنصاري]]، و[[event/the-three-left-behind|الثلاثة الذين خُلّفوا بعد تبوك]]، و[[event/expedition-to-tabuk|غزوة تبوك]]، و[[person/abdullah-ibn-kaab-ibn-malik|عبد الله بن كعب بن مالك]].
+
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/sahih-al-bukhari|صحيح البخاري]]، ومرجعه في سجلاته 4418. {cite:sahih-al-bukhari 4418} ويصنفه سجل المتحف بأنه حديث أو أثر. {cite:sahih-al-bukhari 4418} ونصه في سجل المتحف مقروء آليا من نسخة مصورة للكتاب. {cite:sahih-al-bukhari 4418}

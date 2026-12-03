@@ -3,6 +3,7 @@ id: person/al-abraqawhi-ahmad
 lang: ar
 source_lang: ar
 translators: []
+provenance: { generated_by: "Claude Code subagent (prose-gaps verifier)", model: claude-sonnet-5-5, run: prose-gaps-vast-40, source: "Ibn al-Imad, Shadharat al-Dhahab, vol. 8 p. 9" }
 ---
 
 ## موجز
@@ -10,3 +11,8 @@ translators: []
 
 ## التواريخ
 وُلد سنة 615هـ ⁦(1218م)⁩ وتوفي سنة 701هـ ⁦(1301م)⁩. {cite:mawsuat-a3lam-ulama-adaba p.175-178}
+
+## عند ابن العماد
+يذكر ابن العماد في وفيات سنة 701هـ «مسند الوقت» أبا المعالي أحمد بن إسحاق بن محمد بن المؤيد الأبرقوهي، ويضبط النسبة بفتح الهمزة والموحدة وسكون الراء وضم القاف وبالهاء، نسبة إلى أبرقوه، ويصفها بأنها بلدة بأصبهان. {cite:shadharat-dhahab vol. 8 p. 9} ويقول إنه حدث عن الفتح بن عبد السلام وابن صرما وابن أبي لقمة والفخر بن تيمية، وتفرد بأشياء، وكان مقرئاً صالحاً متواضعاً فاضلاً، وإنه توفي بمكة في عشري ذي الحجة. {cite:shadharat-dhahab vol. 8 p. 9}
+
+وتختلف هذه الرواية عن ملخص الصفحة المأخوذ من «الموسوعة»، وفيه أن أبرقوه في فارس وأنه توفي في مصر؛ وتورد الصفحة القولين كما وردا.

@@ -1,0 +1,8 @@
+---
+id: passage/geography-khitat-maqrizi-007
+lang: ar
+source_lang: ar
+translators: []
+---
+## التعريف بالمقطع
+هذا المقطع مسجل في المتحف من [[work/al-khitat-al-maqrizi|الخطط المقريزية — المواعظ والاعتبار بذكر الخطط والآثار]]، ومرجعه في سجلاته 275. {cite:khitat-maqrizi-1998 275} ويصنفه سجل المتحف بأنه مقطع من كتاب. {cite:khitat-maqrizi-1998 275}
