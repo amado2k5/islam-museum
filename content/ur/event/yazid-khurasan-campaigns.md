@@ -2,13 +2,14 @@
 id: event/yazid-khurasan-campaigns
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/yazid-khurasan-campaigns.md}
 ---
-## خلاصہ
-[[person/yazid-ibn-al-muhallab|یزید بن المہلب]] نے خراسان میں اپنے والد المہلب کی جگہ لی اور بہت سی مہمات کیں۔ ان کے بعد حجاج نے ان کے بھائی [[person/al-mufaddal-ibn-al-muhallab|المفضل بن المہلب]] کو والی بنایا۔ {cite:futuh-buldan-maarif-1407}
+## نظرة عامة
+[[person/yazid-ibn-al-muhallab|يزيد بن المحلوب]] خلف والده المحلبين في خراسان وشن العديد من الحملات. بعده عين الحجاج أخاه [[person/al-mufaddal-ibn-al-muhallab|المفدل بن المحل]]. {cite:futuh-buldan-maarif-1407}
 
-## یزید کی مہمات
-البتم [[person/mukhallad-ibn-yazid|مخلد بن یزید]] کے ہاتھ پر فتح ہوا۔ ابن الاشعث کی شکست کے بعد [[person/abd-al-rahman-ibn-al-abbas|عبد الرحمن بن العباس]] ہرات پہنچے، تو انہوں نے [[person/al-ruqad-al-mutakki|الرقاد المتکی]] کو قتل کیا اور خراج وصول کیا۔ یزید ان کی طرف بڑھے اور لڑائی ہوئی، انہیں شکست دی، اور حکم دیا کہ ان کے تعاقب سے رک جائیں، اور ہاشمی سند کی طرف جا نکلے۔ یزید نے خوارزم پر حملہ کیا اور قیدی پکڑے، تو لشکر نے قیدیوں کے کپڑے پہن لیے اور سردی سے مر گئے۔ {cite:futuh-buldan-maarif-1407}
+## حملات يزيد
+تم الاستيلاء على الباتم بواسطة [[person/mukhallad-ibn-yazid|مخلاد بن يزيد]]. [[person/abd-al-rahman-ibn-al-abbas|عبد الرحمن بن العباس]] ذهب إلى هرات بعد هزيمة ابن العاشث، وقتل [[person/al-ruqad-al-mutakki|الرقاد المطكي]] وجمع ضريبة الأرض. سار يزيد ضده، قاتلوا وهزمهم وأمر بعدم مطاردتهم؛ ذهب الهاشمي إلى السند. غزى يزيد خوارزم وأسر أسرى، وارتدى الجنود ملابس الأسرى وماتوا من البرد. {cite:futuh-buldan-maarif-1407}
 
-## المفضل کی ولایت
-المفضل نے بادغیس کو فتح کیا، جب وہ بغاوت کر چکا تھا، اور جو غنیمت ملی وہ لوگوں میں تقسیم کی۔ {cite:futuh-buldan-maarif-1407}
+## حكم المفضل
+احتل بادغيس بعد أن تمرد، وأخذ غنائم وقسمها بين الناس. {cite:futuh-buldan-maarif-1407}
