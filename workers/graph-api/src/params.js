@@ -72,6 +72,7 @@ export const RELATION_GROUPS = {
   teacher_student: ["student_of"],
   authored_commented: ["authored", "commentary_on", "translation_of", "issued", "delivered", "composed"],
   refuted_debated: ["critic_of", "debated_with", "responded_to", "opposed", "condemned"],
+  influence: ["influenced", "relies_on", "agrees_with"],
   cited_in: ["mentions", "about", "relies_on", "wrote_about", "basis_for", "rules_on"],
   located_in: ["born_in", "died_in", "buried_in", "lived_in", "traveled_to", "located_in", "occurred_at", "made_in"],
   family: ["child_of", "spouse_of", "sibling_of"],
@@ -108,7 +109,7 @@ export function relationTypes(names, vocab, param = "relTypes") {
     if (vocab.predicates[name]) out.add(name);
     else if (byInverse[name]) out.add(byInverse[name]);
     else if (RELATION_GROUPS[name]) for (const p of RELATION_GROUPS[name]) { if (vocab.predicates[p]) out.add(p); }
-    else throw new BadRequest(`"${param}": "${raw}" is not a relation the graph has. Use a predicate of schema/predicates.yaml (student_of, authored, …) or a group (${Object.keys(RELATION_GROUPS).slice(0, 7).join(", ")}).`, param);
+    else throw new BadRequest(`"${param}": "${raw}" is not a relation the graph has. Use a predicate of schema/predicates.yaml (student_of, authored, …) or a group (${Object.keys(RELATION_GROUPS).slice(0, 8).join(", ")}).`, param);
   }
   return [...out].map((p) => p.toUpperCase());
 }

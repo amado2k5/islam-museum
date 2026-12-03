@@ -31,6 +31,7 @@ test("relations are named from the vocabulary: predicates, inverse names, groups
   assert.deepEqual(P.relationTypes(["teacher_of"], VOCAB), ["STUDENT_OF"], "an inverse name means the same stored edge");
   assert.deepEqual(P.relationTypes(["STUDIED_UNDER", "taught"], VOCAB), ["STUDENT_OF"]);
   assert.deepEqual(P.relationTypes(["teacher-student", "cited_in"], VOCAB).sort(), ["ABOUT", "MENTIONS", "STUDENT_OF"]);
+  assert.deepEqual(P.relationTypes(["influence"], VOCAB), ["INFLUENCED"], "a group keeps only the predicates the graph has");
   for (const bad of ["knows", "STUDENT_OF|AUTHORED", "student_of]-(x)", "has_holder", "has_perspective"]) assert.throws(() => P.relationTypes([bad], VOCAB), P.BadRequest, bad);
 });
 

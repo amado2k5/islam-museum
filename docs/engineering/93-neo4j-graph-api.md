@@ -152,7 +152,7 @@ All `GET`, all with `lang` (`ar` default, `en`, `ur`, `tr`, `id`, `fr`, `es`); a
 | `/v1/graph/export` | `slugs` or `queryHash`, `format` (`json-ld`, `graphml`, `csv`, `bibtex`), `part` | a selection for a scholar's own tools |
 | `POST /v1/graph/mcp` | JSON-RPC | the same as six MCP tools (protocol 2026-07-28, and the 2025 handshake revisions) |
 
-- **`relTypes`** takes predicates (`student_of`, `authored`, …), their inverse names, the groups `teacher_student`, `authored_commented`, `refuted_debated`, `cited_in`, `located_in`, `family`, `affiliation`, and the relationship names of the original specification (`STUDIED_UNDER`, `COMMENTED_ON`, …), each mapped to registered predicates.
+- **`relTypes`** takes predicates (`student_of`, `authored`, …), their inverse names, the groups `teacher_student`, `authored_commented`, `refuted_debated`, `influence`, `cited_in`, `located_in`, `family`, `affiliation`, and the relationship names of the original specification (`STUDIED_UNDER`, `COMMENTED_ON`, …), each mapped to registered predicates.
 - **`path`** first looks for a road through relations that tie two records together; only if there is none within the hop limit does it accept "a work that mentions both", and it says which it found (`strength`).
 - **`excludeUnverified`** keeps relations that carry their own source and passes through no wanted stub.
 - **`scholarly_chain`** follows only teaching, authorship, commentary, translation, response and influence, and drops a teacher-student link whose teacher was born after the student died.

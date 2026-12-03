@@ -48,7 +48,7 @@ export const TOOLS = [
     inputSchema: { type: "object", properties: {
       slug: idProp("The record at the centre"),
       depth: { type: "integer", minimum: 1, maximum: 3, default: 1 },
-      relTypes: { type: "array", items: { type: "string" }, description: "Relations to follow: predicates (student_of, authored, born_in, …) or groups (teacher_student, authored_commented, refuted_debated, cited_in, located_in, family, affiliation). Default: all." },
+      relTypes: { type: "array", items: { type: "string" }, description: "Relations to follow: predicates (student_of, authored, born_in, …) or groups (teacher_student, authored_commented, refuted_debated, influence, cited_in, located_in, family, affiliation). Default: all." },
       nodeTypes: { type: "array", items: { type: "string" }, description: "Classes to keep (person, work, group, concept, place, …). Default: all." },
       minYearAH: { type: "integer", minimum: 1, maximum: 1600 }, maxYearAH: { type: "integer", minimum: 1, maximum: 1600 },
       limit: { type: "integer", minimum: 10, maximum: 300, default: 40, description: "Most records to return." }, lang: langProp,
