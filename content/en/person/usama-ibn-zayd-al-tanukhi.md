@@ -2,12 +2,13 @@
 id: person/usama-ibn-zayd-al-tanukhi
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/usama-ibn-zayd-al-tanukhi.md}
 ---
 ## Overview
-Usama ibn Zayd al-Tanukhi, in charge of the land tax of Egypt in the time of Sulayman ibn Abd al-Malik. He is not the Companion Usama ibn Zayd {cite:salabi-umayyad-state-2020 p.202}.
+Osama bin Zaid Al-Tanukhi, bertanggung jawab atas pajak tanah di Mesir pada masa pemerintahan Sulayman bin Abd al-Malik. Bukan sahabat Usama bin Zayd {cite:salabi-umayyad-state-2020 p.202}.
 
-## Dismissal and return
-The book describes him as tyrannical and oppressive, cutting off hands in punishments without the conditions for amputation being met. Umar ibn Abd al-Aziz dismissed him and ordered him imprisoned, one year in Egypt and one year in Palestine. Then Yazid ibn Abd al-Malik restored him to his office after Umar's death {cite:salabi-umayyad-state-2020 p.202}.
+## Bab dan Kembali
+Buku itu menggambarkannya sebagai tiran dan penindas, memotong tangannya sebagai hukuman tanpa memenuhi syarat amputasi. Umar ibn Abd al-Aziz memecatnya dan memerintahkan penahanannya, satu tahun di Mesir dan satu tahun di Palestina. Kemudian Yazid ibn Abd al-Malik mengembalikannya ke posisinya setelah kematian Umar {cite:salabi-umayyad-state-2020 p.202}.
 
-The book also mentions him among the governors whose financial authority was separated from their administrative authority {cite:salabi-umayyad-state-2020 p.435-436}.
+Buku ini juga menyebutkan dia di antara penguasa yang otoritas keuangannya terpisah dari otoritas administratif mereka {cite:salabi-umayyad-state-2020 p.435-436}.

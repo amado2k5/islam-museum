@@ -2,13 +2,14 @@
 id: person/yahya-al-ubaydili
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/yahya-al-ubaydili.md}
 ---
 ## Overview
-Yahya ibn al-Hasan ibn Ja'far al-Hujja ibn Ubayd Allah al-A'raj ibn al-Husayn al-Asghar ibn Zayn al-Abidin al-Sajjad, Abu al-Husayn al-Ubaydili al-Aqiqi, is described by al-Zirikli as a genealogist and historian {cite:alam-zirikli-dar-al-ilm-2002 vol. 8 pp. 140-141}. Al-Zirikli prints his years as 214 AH (829 CE) to 277 AH (890 CE) {cite:alam-zirikli-dar-al-ilm-2002 vol. 8 pp. 140-141}.
+Yahya ibn al-Hasan ibn Ja'far al-Hujjah ibn Ubayd Allah al-'Arraj ibn al-Husayn al-Asghar ibn Zayn al-Abidin al-Sajjad, Abu al-Husayn al-Ubaydili al-'Aqiqi, yang digambarkan oleh al-Zarkali sebagai ahli silsilah dan sejarawan {cite:alam-zirikli-dar-al-ilm-2002 vol. 8 pp. 140-141}. Al-Zarkali mencetak tahun-tahunnya dari 214 H (829 M) hingga 277 H (890 M) {cite:alam-zirikli-dar-al-ilm-2002 vol. 8 pp. 140-141}.
 
 ## Life
-Al-Zirikli says he was from the people of Medina, born there, and that he died at Mecca {cite:alam-zirikli-dar-al-ilm-2002 vol. 8 pp. 140-141}. He adds that it was said he was the first to compose genealogies of the Talibids {cite:alam-zirikli-dar-al-ilm-2002 vol. 8 pp. 140-141}.
+Al-Zarkali mengatakan bahwa ia berasal dari Madinah, lahir di sana, dan meninggal di Mekah. {cite:alam-zirikli-dar-al-ilm-2002 vol. 8 pp. 140-141}. Ia menambahkan bahwa dikatakan bahwa ia adalah orang pertama yang menulis catatan silsilah Talibiyyyin {cite:alam-zirikli-dar-al-ilm-2002 vol. 8 pp. 140-141}.
 
-## Works
-Among his books al-Zirikli names Akhbar al-Madina and Ansab Al Abi Talib {cite:alam-zirikli-dar-al-ilm-2002 vol. 8 pp. 140-141}.
+## Karya
+Di antara bukunya adalah Asma' al-Zarkali, berita Madinah, dan Abu Talib yang paling sesuai {cite:alam-zirikli-dar-al-ilm-2002 vol. 8 pp. 140-141}.

@@ -2,30 +2,31 @@
 id: person/umar-hayat-khan-tiwana
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/umar-hayat-khan-tiwana.md}
 ---
-## Summary
-Major General Nawab Sir Umar Hayat Khan Tiwana (5 October 1874 – 24 March 1944) was a soldier of the Indian Empire, one of the largest landholders in the Punjab, and an elected member of the Council of State of India. He served in the Somaliland, Tibet, First World War and Third Anglo-Afghan War campaigns, acted as honorary aide-de-camp to three British kings, and was the father of Malik Khizar Hayat Tiwana, the last Premier of the undivided Punjab. No Arabic or Urdu Wikipedia article exists for him; this account is written from the English article and the Wikidata item. {cite:wikipedia-umar-hayat-khan-tiwana-en} {cite:wikidata-umar-hayat-khan-tiwana}
+## Ringkasan
+Mayor Jenderal Kehormatan Nawab Sarir Umar Hayat Khan Tiwana (5 Oktober 1874 – 24 Maret 1944) adalah seorang tentara dan pemilik tanah dari Punjab di India Britania, salah satu pemilik tanah terbesar di wilayah tersebut. Ia bertugas dalam kampanye Somalia, Tibet, Perang Dunia, dan Perang Dunia III. Ia adalah asisten kehormatan bagi tiga raja Inggris dan duduk di Parlemen India, Dewan Negara, dan Majelis Legislatif Punjab. Ia adalah ayah dari Raja Khidr Hayat Tiwana, Perdana Menteri terakhir Punjab yang bersatu. Tidak ada artikel atau informasi berbahasa Arab tentang dirinya di Wikipedia; teks ini ditulis dari artikel bahasa Inggris dan elemen Wikidata. {cite:wikipedia-umar-hayat-khan-tiwana-en} {cite:wikidata-umar-hayat-khan-tiwana}
 
-## Background and early life
-He was born at Megha, Jhawarian, in the Punjab, the son of Sir Malik Sahib Khan Tiwana; his family, from Khushab, were part of the Rajput Tiwana family of Shahpur. He was educated at Aitchison Chiefs College, Lahore, between 1888 and 1893. The Wikidata item gives his birth year as 1875 at year precision; the English article, on its cited references, gives 5 October 1874, and that reading is followed here. {cite:wikipedia-umar-hayat-khan-tiwana-en} {cite:wikidata-umar-hayat-khan-tiwana}
+## Kehidupan Awal dan Pendidikan
+Ia lahir di Megha dekat Jhawaris di Punjab, putra Malik Sahib Khan Tiwana, dari keluarga Tiwana Shahpuri yang berasal dari keturunan kayu. Ia belajar di Aitchison College of Chiefs di Lahore antara tahun 1888 dan 1893. Elemen Wikidata mencantumkan tahun kelahirannya sebagai 1875 dengan hanya tahun pasti, sementara artikel bahasa Inggris, berdasarkan referensinya, menyebutkan 5 Oktober 1874, yang berikut di sini. {cite:wikipedia-umar-hayat-khan-tiwana-en} {cite:wikidata-umar-hayat-khan-tiwana}
 
-## Military service
-He served in the Somaliland War of 1902–1904, receiving the Jidballi medal and clasp, in the British expedition to Tibet of 1903–1904, for which he was mentioned in despatches, in the European theatre of the First World War between 1914 and 1915, during which he was mentioned in despatches a further six times, and then in the Third Anglo-Afghan War. He was attached to the 18th King George's Own Lancers and later the 19th. He acted as honorary aide-de-camp to George V, Edward VIII and George VI, and rose through honorary ranks to honorary major general in 1935. {cite:wikipedia-umar-hayat-khan-tiwana-en}
+## Dinas Militer
+Ia bertugas dalam Perang Anglo-Somaliland 1902–1904, memperoleh Ordo Jadbali dan Mashkaba-nya, dalam kampanye Inggris ke Tibet 1903–1904, di mana ia disebutkan dalam misi, dan di Teater Eropa Perang Dunia I (1914–1915), di mana ia disebutkan enam kali lagi, dan kemudian dalam Perang Afghanistan Ketiga. Ia ditugaskan ke Divisi Kavaleri ke-18 dan kemudian ke-19 di bawah Raja George V, dan menjabat sebagai asisten kehormatan Raja George V, Edward VIII, dan George VI. Ia dipromosikan ke pangkat kehormatan menjadi Mayor Kehormatan pada tahun 1935. {cite:wikipedia-umar-hayat-khan-tiwana-en}
 
-## Public life
-In 1907 he became an attaché to the Amir of Afghanistan, Habibullah Khan, and he served as a member of the Governor-General of India's Imperial Council from 1910 to 1944. At the Delhi Durbar of 1911 he acted as Assistant Herald to the Delhi Herald Extraordinary. In December 1913 he was elected one of the seventeen officers of the All-India Muslim League at its seventh session at Agra, and he was instrumental in ensuring ex-servicemen were enfranchised in the Montagu–Chelmsford Reforms of 1919. He was a member of the Council of the Secretary of State for India from 1924 to 1934, an elected member of the Council of State, and a member of the Punjab Legislative Council for two terms. {cite:wikipedia-umar-hayat-khan-tiwana-en}
+## Kehidupan Publik
+Pada tahun 1907, ia menjadi atase Emir Afghanistan, Habibullah Khan, dan menjabat sebagai anggota Dewan Gubernur Jenderal India dari tahun 1910 hingga 1944. Di pengadilan Delhi pada tahun 1911, ia bekerja sebagai asisten penelepon luar biasa Delhi. Pada Desember 1913, ia terpilih sebagai salah satu pejabat Liga Muslim India ketujuh belas dalam sesi ketujuhnya di Agra, dan berperan dalam memberikan hak suara kepada mantan personel militer dalam reformasi Montagu–Chelmsford tahun 1919. Ia menjadi anggota Dewan Menteri Negara untuk Urusan India 1924–1934, anggota terpilih Dewan Negara, dan anggota Majelis Legislatif Punjab selama dua periode. {cite:wikipedia-umar-hayat-khan-tiwana-en}
 
-A court deposition of 1924, quoted in the article, describes him as a zamindar of forty-eight thousand bighas at Shahpur and Rawalpindi and an honorary magistrate of the first class. {cite:wikipedia-umar-hayat-khan-tiwana-en}
+Ia adalah seorang zamindar dengan sekitar empat puluh delapan ribu beigha di Shahpur dan Rawalbandi, serta hakim kehormatan kelas satu, seperti yang dijelaskan dalam pernyataan yudisial tahun 1924 yang dikutip dalam artikel tersebut. {cite:wikipedia-umar-hayat-khan-tiwana-en}
 
-## London years and the O'Dwyer v. Nair case
-From 1929 to 1934 he spent most of his time in London, joining the Carlton Club and becoming president of the British Falconers' Club; he is credited with taking the talented chess player Sultan Khan to London and promoting his career there. Choudhry Rahmat Ali was a regular guest at his London residence, and his "Now or Never" Pakistan declaration was partly penned there. {cite:wikipedia-umar-hayat-khan-tiwana-en}
+## Tahun-tahun London dan Kasus O'Dwyer v. Nair
+Dari tahun 1929 hingga 1934, ia menghabiskan sebagian besar waktunya di London, di mana ia bergabung dengan Carlton Club yang konservatif dan menjadi presiden British Falconers' Club. Ia dikenal membawa pemain catur berbakat Sultan Khan ke London dan mensponsori kariernya di sana. Chaudhry Rahmat Ali adalah tamu tetap di rumahnya di London, dan sebagian iklannya 'Pakistan' ('Sekarang atau Tidak Pernah') ditulis di kediaman tersebut. {cite:wikipedia-umar-hayat-khan-tiwana-en}
 
-In 1924 he appeared as a significant witness in the O'Dwyer v. Nair libel case in the High Court in London, which concerned the Amritsar massacre, the Punjab disturbances of 1919 and alleged recruiting abuses. He stated that there had been a recruiting quota of one third of all villagers of military age, and admitted under cross-examination that "white" and "black" books had listed village headmen who met recruitment targets and those who did not. O'Dwyer won the case. {cite:wikipedia-umar-hayat-khan-tiwana-en}
+Pada tahun 1924, ia menjadi saksi penting dalam kasus pencemaran nama baik 'O'Dwyer v. Nair' di hadapan Pengadilan Tinggi London, terkait dengan pembantaian Amritsar, kerusuhan Punjab tahun 1919, dan tuduhan penyalahgunaan perekrutan. Ia bersaksi bahwa kuota perekrutan hanya sepertiga dari usia prajurit di desa, dan ia mengakui adanya 'White Book' dan 'Black Book' untuk kepala desa. O'Dwyer memenangkan kasus tersebut. {cite:wikipedia-umar-hayat-khan-tiwana-en}
 
-## Death and family
-He died on 24 March 1944 at the Kalra Estate, Jhawarian. His son Malik Khizar Hayat Tiwana went on to become the last Premier of the Punjab. {cite:wikipedia-umar-hayat-khan-tiwana-en}
+## Kematian dan keluarga
+Ia meninggal pada 24 Maret 1944 di perkebunan Kalra di Jahawdian. Putranya, Malik Khidr Hayat Tiwana, menjadi Perdana Menteri terakhir Punjab. {cite:wikipedia-umar-hayat-khan-tiwana-en}
 
-## Sources
-- The defined source entities cited above, recorded in `data/source/`.
-- Revisions of this article must be dated, and must name the source that changed each fact.
+## Referensi
+- Entitas sumber yang disebutkan di atas, terdaftar di `data/source/`.
+- Ulasan artikel ini harus diberi tanggal dan disebutkan sumber yang mengubah setiap insiden.

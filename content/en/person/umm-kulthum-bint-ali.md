@@ -2,20 +2,24 @@
 id: person/umm-kulthum-bint-ali
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/umm-kulthum-bint-ali.md}
 ---
 
-## Summary
-[[person/umm-kulthum-bint-ali|Umm Kulthum]] bint [[person/ali-ibn-abi-talib|Ali ibn Abi Talib]] al-Hashimiyya; her mother [[person/fatima|Fatima]] bint the Prophet. She was born in the Prophet's time — Abu Umar said: before the Prophet's death {cite:ibn-hajar-isaba p. 2033}.
+## Ringkasan
+[[person/umm-kulthum-bint-ali|um Kulthum]] Gadis [[person/ali-ibn-abi-talib|Ali ibn Abi Talib]] Al-Hashimiyya, ibunya [[person/fatima|Fatima]] Putri Nabi, lahir pada zaman Nabi, dan Abu Umar berkata: Dia lahir sebelum kematian Nabi {cite:ibn-hajar-isaba p.2033}.
 
-## Umar's marriage to her
-Ibn Hajar mentions, from Ibn Abi Umar al-Maqdisi from Sufyan from Amr from Muhammad ibn Ali, that [[person/umar-ibn-al-khattab|Umar]] asked Ali for his daughter Umm Kulthum's hand; Ali mentioned her youth, and it was said to him "he turned you away — go back to him" — so Ali said: "I will send her to you; if you are pleased, she is your wife", and sent her to him {cite:ibn-hajar-isaba p. 2033}. Ibn Wahb said, from Abd al-Rahman ibn Zayd ibn Aslam from his father from his grandfather: Umar married Umm Kulthum on a dower of forty thousand {cite:ibn-hajar-isaba p. 2033}. In Ibn Sa'd's account from Ja'far ibn Muhammad from his father: Umar asked Ali for her, and Ali said "I have held my daughters for Ja'far's sons" — Umar said: "marry her to me" {cite:ibn-hajar-isaba p. 2034}.
+## Pernikahan Omar dengannya
+Ibn Hajar menceritakan dari Ibn Abi Umar al-Maqdisi dari Sufyan dari Amr dari Muhammad ibn Ali bahwa [[person/umar-ibn-al-khattab|usia]] Ia melamar Ali kepada putrinya, um Kulthum, yang menyebutkan usia mudanya. Ia diberitahu: "Ia mengembalikanmu, jadi ulangi." Ali berkata: "Aku akan mengirimnya kepadamu, dan jika kau setuju, dia adalah istrimu." Ia mengirimnya kepadanya {cite:ibn-hajar-isaba p.2033}. Ibn Wahb menceritakan dari Abd al-Rahman ibn Zayd ibn Aslam dari ayahnya dari kakeknya: Umar menikah dengan um Kulthum dengan mas kawin empat puluh ribu. {cite:ibn-hajar-isaba p.2033}. Dalam riwayat Ibn Sa'd dari Ja'far ibn Muhammad dari ayahnya, Umar melamar Ali, dan Ali berkata: "Aku hanya mempercayakan putri-putriku kepada Banu Ja'far." Umar berkata: "Nikahkan dia denganku." {cite:ibn-hajar-isaba p.2034}.
 
-## Her children
-Al-Zubayr said: she bore Umar his two children Zayd and Ruqayya; Umm Kulthum and her son died on one day — Zayd had been struck in a fight between Banu Adi: he had gone out to make peace between them and a man wounded him in the darkness, not knowing him; he lived some days, and his mother was ill, so they died on one day {cite:ibn-hajar-isaba p. 2033}.
+## Putranya
+Al-Zubayr berkata: Dia melahirkan dua putra Umar, Zayd dan Ruqayyah, dan um Kulthum meninggal dan putranya meninggal dalam satu hari; Zayd terluka dalam perang antara Banu Adi, jadi dia pergi untuk mendamaikan mereka, tetapi seorang pria yang tidak mengenalnya tewas dalam kegelapan. Dia hidup selama beberapa hari, dan ibunya sakit dan mereka meninggal dalam satu hari {cite:ibn-hajar-isaba p.2033}.
 
-## After Umar
-Ibn Hajar mentions, from Abu Bishr al-Dawlabi in al-Dhuriyya al-Tahira from al-Hasan ibn al-Hasan ibn Ali, that when Umm Kulthum was widowed from Umar her brothers al-Hasan and al-Husayn entered on her offering her a matter; Ali told her God had put her affair in her hand, and if she wished he would put it in his. She said: "father, I am a woman who wants what women want, and I love to have something of this world" — he said: "this is the work of these two" — and swore not to speak to either of them until she complied. They attended to her affair and asked her, and she complied, and Awf ibn Ja'far ibn Abi Talib married her {cite:ibn-hajar-isaba p. 2033}. Al-Daraqutni mentions in al-Ikhwa that Awf died leaving her, his brother Muhammad married her, then died, and his brother [[person/abdullah-ibn-jafar|Abdullah ibn Ja'far]] married her and she died in his keeping {cite:ibn-hajar-isaba p. 2034}. Ibn Sa'd mentions the like, saying she used to say: "I am shy before Asma' bint Umays — her two sons died while married to me, and I fear for the third"; she died with him, having borne children to none of them {cite:ibn-hajar-isaba p. 2034}.
+## Setelah Omar
+Ibn Hajar menceritakan dari Abu Bishr al-Dulabi dalam 'Al-Dhariyah al-Tahira' dari al-Hasan ibn Hasan ibn Ali bahwa ketika um Kulthum menjadi janda dari Umar, saudara-saudaranya Hasan dan al-Husayn datang kepadanya dan menyerahkan sebuah perkara. Ali memberitahunya bahwa Tuhan telah menyerahkan urusannya ke tangannya, dan jika dia mau, dia akan mengambilnya ke tangan-Nya. Dia berkata: 'Bapa, aku adalah wanita yang menginginkan apa yang diinginkan wanita dan ingin terpisah dari dunia.' Dia berkata: 'Ini adalah pekerjaan dua orang ini.' Dia bersumpah tidak akan berbicara dengan salah satu dari mereka sampai dia melakukannya. Mereka mengambil perkaranya dan bertanya, dan dia melakukannya, sehingga Awf ibn Ja'far ibn Abi Talib menikahinya {cite:ibn-hajar-isaba p.2033}. Al-Daraqutni menyebutkan dalam 'Al-Ikhwa' bahwa Awfa meninggal karena dia dan saudaranya Muhammad menikahinya, kemudian meninggal karena dia dan saudaranya menikah dengannya [[person/abdullah-ibn-jafar|Abdullah bin Jaafar]] Jadi dia mati bersama dia. {cite:ibn-hajar-isaba p.2034}. Ibn Sa'd menyebutkan hal serupa, mengatakan bahwa dia biasa berkata: "Aku malu di hadapan Asma bint Umays. Dua putranya mati bersamaku, jadi aku takut untuk yang ketiga." Dia tewas di hadapannya dan tidak melahirkan satu pun dari mereka {cite:ibn-hajar-isaba p.2034}.
 
-## Not covered here
-This entry presents what is in al-Isaba alone; this marriage has other accounts and views in other sources, to be added in a later batch attributed to their holders, Sunni first then others.
+## Apa yang tidak disebutkan di sini
+Pendahuluan ini hanya menyajikan apa yang ada dalam "Al-Isaba"; dalam pernikahan ini, terdapat narasi dan pendapat lain dalam sumber lain, dan akan ditambahkan dalam kumpulan berikutnya yang dikaitkan dengan penulisnya, pertama Sunni, kemudian lainnya.
+
+## Pernikahannya dengan Omar
+Buku tersebut menyebutkan bahwa [[person/umar-ibn-al-khattab|usia]] Siapa yang bertunangan dengan Bint Ali? [[person/fatima|Fatima]] Ali berkata kepadanya: 'Aku sudah melakukannya.' Kemudian Umar berkata kepada para emigran: 'Tinggalkan aku sendiri.' {cite:sallabi-ali-vol1 p.150}. Rincian insiden di [[event/umar-marries-umm-kulthum-bint-ali|Pernikahan Omar dengan um Kulthum]].

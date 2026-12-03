@@ -2,44 +2,45 @@
 id: person/wadi-annuar
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/wadi-annuar.md}
 ---
 
-# Wadi Annuar
+# Wadi Anwar
 
-## Summary
+## Ringkasan
 
-Mohammad Wadi Annuar bin Ayub (born 20 September 1983), known as Ustaz Wadi Annuar, is a Malaysian youth-focused preacher who specialised in Shariah and Arabic in Damascus and founded Akademi Darul Ilmi in Sungai Petani, Kedah. {cite:source/wikipedia-wadi-annuar-ms} {cite:source/wikipedia-wadi-annuar-en} ISEAS analysis in October 2026 counted 3.4 million TikTok and 1.3 million Instagram followers for him, and his "Ride Dakwah Anak Muda" event in Alor Setar drew some 40,000 participants in September 2026. {cite:source/fulcrum-wadi-annuar-rdam-2026}
+Mohammed Wadi Anwar bin Ayyub (lahir 20 September 1983) adalah seorang pengkhotbah pemuda Malaysia, dikenal sebagai Profesor Wadi Anwar. Ia mengkhususkan diri dalam Syariah dan bahasa Arab di Damaskus serta mendirikan Akademi Dar Al-Alami di Songhai Betani, Negara Bagian Kedah. {cite:source/wikipedia-wadi-annuar-ms} {cite:source/wikipedia-wadi-annuar-en} Pengikutnya di TikTok mencapai 3,4 juta dan di Instagram 1,3 juta menurut analisis dari ISEAS Institute pada Oktober 2026, dan acara 'Youth Invitation Ride' di AllStar mengumpulkan sekitar 40.000 peserta pada September 2026. {cite:source/fulcrum-wadi-annuar-rdam-2026}
 
-## Early life and education
+## Kehidupan Awal dan Pendidikan
 
-Wadi Annuar was born in Sungai Petani, Kedah, in northern Malaysia, and studied at local religious schools including Sekolah Menengah Agama Tarbiah al-Nasihin and Maktab Mahmud in Alor Setar. {cite:source/wikipedia-wadi-annuar-ms} In 2001 he travelled to Syria and specialised in Shariah and Arabic at the Al Fatah Islamic Institute in Damascus. {cite:source/wikipedia-wadi-annuar-ms} {cite:source/wikipedia-wadi-annuar-en}
+Wadi Anwar lahir di Songhai Betani di negara bagian Kedah, Malaysia utara, dan belajar di sekolah agama setempat, termasuk sekolah menengah agama 'Tarbiyah Al-Nasihin' dan kantor Mahmood di Alur Star. {cite:source/wikipedia-wadi-annuar-ms} Ia melakukan perjalanan ke Suriah pada tahun 2001 untuk mengambil spesialisasi dalam Syariah dan bahasa Arab di Institut Islam Al-Fath di Damaskus. {cite:source/wikipedia-wadi-annuar-ms} {cite:source/wikipedia-wadi-annuar-en}
 
-## Beginnings and career
+## Awal Mula dan Karier
 
-He began as a teacher in private religious schools and a travelling lecturer, then in 2016 founded Maahad Tahfiz al-Annuar, a Qur'an-memorisation school in Taman Ria, Sungai Petani, which he led until 2018. {cite:source/wikipedia-wadi-annuar-ms} He went on to found Akademi Darul Ilmi in Sungai Petani, which he chairs, founded the NGO Pertubuhan Khidmat Ummah in 2021, and became chief executive of Dakwah Global Sdn. Bhd. in 2022. {cite:source/wikipedia-wadi-annuar-ms} {cite:source/wikipedia-wadi-annuar-en} He holds preaching accreditation (tauliah) from the religious authorities of Kedah, Penang, Perak, Selangor and most other Malaysian states. {cite:source/wikipedia-wadi-annuar-ms}
+Wadi Anwar memulai pekerjaannya sebagai guru di sekolah agama swasta dan sebagai dosen keliling, kemudian pada tahun 2016 mendirikan 'Institut Al-Anwar untuk Menghafal Al-Qur'an' di Taman Ria, kota Sungai Betani, dan mengelolanya hingga tahun 2018. {cite:source/wikipedia-wadi-annuar-ms} Kemudian ia mendirikan Akademi Dar Al-Elmi di Sungai Betani dan memimpin dewan direksinya. Pada tahun 2021, ia mendirikan LSM 'Service of the Nation,' dan pada tahun 2022 ia menjadi CEO Da'wah Global. {cite:source/wikipedia-wadi-annuar-ms} {cite:source/wikipedia-wadi-annuar-en} Ia memegang lisensi pendidikan agama (Tawliya) dari otoritas agama di Kedah, Penang, Perak, Selangor, dan hampir seluruh negara bagian Malaysia. {cite:source/wikipedia-wadi-annuar-ms}
 
-## Programmes and works
+## Program dan Bisnis
 
-Wadi Annuar appeared as a panellist on TV3's Al-Kuliyyah and presented religious series including Semusim Di Barzakh on TV Al-Hijrah, the 29-episode Figura Akhir Zaman on RTM, Akhir Dunia on Astro Oasis and Riwayat Akhir Zaman. {cite:source/wikipedia-wadi-annuar-ms} His short sermons circulating on the platforms centre on the signs of the end times and the lives of the Companions; the Kosmo newspaper wrote in 2022 that his moving sermons bring listeners to tears. {cite:source/wikipedia-wadi-annuar-ms} He has lectured abroad in Singapore, Britain, Thailand, Brunei, Australia and Japan, among other countries. {cite:source/wikipedia-wadi-annuar-ms}
+Wadi Anwar tampil sebagai anggota panel diskusi di program "Al-Kilya" di TV3, dan membawakan program keagamaan termasuk "Season in the Isthmus" di TV Al-Ahija, "Characters of the End of Time" di RTM dalam 29 episode, "The End of the World" di Astro Oasis, dan "Novels of the End of Time." {cite:source/wikipedia-wadi-annuar-ms} Khotbah-khotbah singkatnya yang tersebar di platform berputar pada tanda-tanda Jam dan kehidupan para Companions, dan surat kabar Cosmo menulis pada tahun 2022 bahwa khotbah-khotbahnya yang mengharukan membuat pendengar menangis. {cite:source/wikipedia-wadi-annuar-ms} Ia telah memberikan kuliah di luar Malaysia di Singapura, Inggris, Thailand, Brunei, Australia, Jepang, dan lainnya. {cite:source/wikipedia-wadi-annuar-ms}
 
 ## Projects and initiatives
 
-With ESR Motor, Wadi Annuar launched Ride Dakwah Anak Muda ("Youth Dawah Ride"), an initiative aimed at the young motorbike riders known in Malaysia as "mat motor", begun at the initiative of Ustaz Ahmad Yusof. {cite:source/fulcrum-wadi-annuar-rdam-2026} Its main gathering on 19 September 2026 in Alor Setar had to move from Akademi Darul Ilmi to Stadium Sultan Abdul Halim as attendance reached some 40,000, mostly young people, for talks, congregational prayer and football. {cite:source/fulcrum-wadi-annuar-rdam-2026}
+Wadi Anwar, bersama ESR Motor, meluncurkan inisiatif 'Ride Dakwah Anak Muda' yang menargetkan segmen sepeda motor remaja yang dikenal di Malaysia sebagai 'Matt Motor,' yang diprakarsai oleh Bapak Ahmed Yusuf. {cite:source/fulcrum-wadi-annuar-rdam-2026} Acara utamanya diadakan pada 19 September 2026 di Alor Star, pindah dari Akademi Dar Al-Alami ke Stadion Sultan Abdel Halim karena jumlah pengunjung yang besar mencapai sekitar 40.000 orang, sebagian besar adalah anak muda. Acara ini mencakup khotbah agama, doa bersama, dan kegiatan olahraga. {cite:source/fulcrum-wadi-annuar-rdam-2026}
 
-## Positions and criticism
+## Posisi dan Kritik
 
-What follows are positions attributed to their sources, not verdicts of the museum. ISEAS's study of Malaysia's celebrity ustazahs notes researchers counting Wadi Annuar among the preachers who openly supported the PAS–Perikatan Nasional alliance at the fifteenth general election and urged voters to follow them. {cite:source/iseas-perspective-2025-81-ustazahs}
+Berikut adalah posisi yang dikaitkan dengan sumbernya, bukan penilaian yang diambil oleh museum. Analisis Institut ISEAS terhadap pengkhotbah perempuan terkenal menyatakan bahwa para peneliti yang menentang Wadi Anwar termasuk di antara pengkhotbah yang secara terbuka mendukung aliansi 'Brikatan Nacional' dan partai BAS dalam pemilihan umum kelima belas dan mendorong pemilih untuk mengikuti mereka. {cite:source/iseas-perspective-2025-81-ustazahs}
 
-## Books
+## Publikasi
 
-His book Andai Umat Ini Seperti Umar Al-Khattab ("If Only This Ummah Were Like Umar al-Khattab") was published by PTS Publishing House in 2019. {cite:source/wikipedia-wadi-annuar-ms}
+Wadi Anwar adalah penulis buku 'Andai Umat Ini Seperti Umar Al-Khattab, yang diterbitkan oleh PTS pada tahun 2019. {cite:source/wikipedia-wadi-annuar-ms}
 
-## Influence and audience
+## Dampak dan Audiens
 
-Wadi Annuar was named a Dakwah Icon of YADIM (the Islamic Dawah Foundation of Malaysia) for 2021–2022 and received an Islamic Motivator of the Year award in 2024. {cite:source/wikipedia-wadi-annuar-ms} His dated platform figures: 3.4 million TikTok and 1.3 million Instagram followers per Fulcrum's October 2026 analysis, with the English article recording 1.2 million Instagram followers at the end of December 2024. {cite:source/fulcrum-wadi-annuar-rdam-2026} {cite:source/wikipedia-wadi-annuar-en}
+Wadi Anwar terpilih sebagai "Ikon Da'wah" oleh Yadim Foundation (Malaysian Islamic Dawah Foundation) untuk tahun 2021–2022, dan menerima penghargaan "Islamic Motivator of the Year" pada tahun 2024. {cite:source/wikipedia-wadi-annuar-ms} Berdasarkan angka platform yang sudah usang: 3,4 juta pengikut di TikTok dan 1,3 juta di Instagram menurut analisis Fulcrum pada Oktober 2026, halaman Instagram-nya memiliki 1,2 juta pengikut pada akhir Desember 2024, menurut artikel berbahasa Inggris tersebut. {cite:source/fulcrum-wadi-annuar-rdam-2026} {cite:source/wikipedia-wadi-annuar-en}
 
-## References
+## Referensi
 
 - {cite:source/wikipedia-wadi-annuar-ms}
 - {cite:source/wikipedia-wadi-annuar-en}

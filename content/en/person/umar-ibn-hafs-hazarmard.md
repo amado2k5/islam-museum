@@ -2,10 +2,11 @@
 id: person/umar-ibn-hafs-hazarmard
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/umar-ibn-hafs-hazarmard.md}
 ---
 ## Overview
-Umar ibn Hafs ibn Uthman ibn Qabisa ibn Abi Safra al-Atiki. [[person/al-mansur|al-Mansur]] appointed him over Ifriqiya after the dismissal of Muhammad ibn al-Ash'ath {cite:futuh-buldan-maarif-1407 p.322}.
+Umar ibn Hafs ibn Uthman ibn Qubaysa ibn Abi Safra al-Atqi. [[person/al-mansur|Al, Mansur]] Mata matanya terhadap Ifriqiya setelah pemecatan Muhammad bin Al-Ashath {cite:futuh-buldan-maarif-1407 p.322}.
 
-## Ifriqiya
-According to al-Baladhuri, he entered Ifriqiya and campaigned from it as far as the farthest lands of the Berbers, and built al-Abbasiyya. al-Mansur was full of admiration for him. Then Abu Khatim the Ibadi fought him, and he was martyred with a group of his household {cite:futuh-buldan-maarif-1407 p.325-326}. See [[event/martyrdom-of-umar-ibn-hafs|the death of Umar ibn Hafs]]. His year of death is derived and approximate, around 150 AH {cite:futuh-buldan-maarif-1407 p.326}.
+## Afrika
+Menurut al-Balduri, ia memasuki Afrika dan melancarkan kampanye dari sana untuk mengusir bangsa Berber jauh serta membangun Abbasidisme. Al-Mansur sangat mengaguminya. Kemudian Abu Khatim al-Ibadi melawannya, dan ia gugur bersama sekelompok keluarganya {cite:futuh-buldan-maarif-1407 p.325-326}. lihat [[event/martyrdom-of-umar-ibn-hafs|Kematian Umar ibn Hafs]]. Tahun kematiannya ditentukan dan mendekati sekitar 150 AH {cite:futuh-buldan-maarif-1407 p.326}.

@@ -1,16 +1,16 @@
 ---
 id: person/uwaymir-al-ajlani
 lang: en
-source_lang: tr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-en-2026-12-01, source: content/tr/person/uwaymir-al-ajlani.md}
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/uwaymir-al-ajlani.md}
 ---
 
-## Abstract
-[[group/ansar|Ansar]] Uwaymir al-Ajlani, a companion from the Bani'Ajlan branch of his tribe; After the Prophet returned from Tabuk, in the 9th year of the Hijri calendar, {cite:mubarakpuri-raheeq ص439} between himself and his wife [[event/lian-between-uwaymir-and-his-wife|swearing an oath of curse]].
+## Ringkasan
+[[group/ansar|pendukung]] Ouimir Al-Ajlani, seorang sahabat dari cabang Bani Ajlan sukunya, setelah Nabi kembali dari Tabuk pada tahun kesembilan kalender Hijriah, {cite:mubarakpuri-raheeq ص439} Antara dia dan istrinya [[event/lian-between-uwaymir-and-his-wife|Dia mengucapkan sumpah kutukan.]].
 
-## The incident of cursing
-The stepman expelled his wife from the house, and as a result, both cursed each other in the presence of the Prophet with oaths mentioned in Surah An-Nur in the Qur'an, upon which the Prophet separated them {cite:mubarakpuri-raheeq ص439}.
+## Insiden penghinaan
+Suami mengusir istrinya dari rumah, dan akibatnya, mereka saling mengutuk di hadapan Nabi dengan nama yang disebutkan dalam Surah An-Nur dalam Al-Qur'an, sehingga Nabi memisahkan mereka {cite:mubarakpuri-raheeq ص439}.
 
 ## For young visitors
-Awaimer accused his wife in the presence of the Prophet; upon this, the Prophet applied the li'an (mutual curse) ruling mentioned in the Qur'an and then separated them.
+Oweimer menuduh istrinya di hadapan Nabi; sesuai dengan itu, Nabi menerapkan aturan kutukan bersama yang disebutkan dalam Al-Qur'an dan kemudian memisahkan mereka.

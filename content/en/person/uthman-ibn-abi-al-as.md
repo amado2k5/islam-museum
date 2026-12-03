@@ -2,17 +2,21 @@
 id: person/uthman-ibn-abi-al-as
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/uthman-ibn-abi-al-as.md}
 ---
 
-## Summary
-The youngest of the six men of the Thaqif delegation in the year 9 AH, and the most eager to learn the Qur'an. The Prophet appointed him over his people, and he kept them firm in Islam on the day of the apostasy. {cite:mubarakpuri-raheeq p.448-449}.
+## Ringkasan
+Yang termuda dari enam orang dalam delegasi Thaqif berada di tahun 9 H, dan ia sangat ingin mempelajari Al-Qur'an. Nabi memerintahkan beliau atas umatnya dan membuat mereka teguh dalam Islam pada hari murtad. {cite:mubarakpuri-raheeq ص448-449}.
 
-## His story
-Uthman ibn Abi al-As was the youngest of the Thaqif delegation of six. {cite:mubarakpuri-raheeq p.448} The delegation used to go out to the Prophet and leave Uthman behind with their baggage. When they came back, he would go to the Prophet, ask him to recite the Qur'an to him, and ask him about the religion. If he found the Prophet asleep, he went to Abu Bakr for the same purpose. {cite:mubarakpuri-raheeq p.448}. The Prophet appointed him over Thaqif because he was the most eager among them to understand Islam and to learn religion and the Qur'an. {cite:mubarakpuri-raheeq p.448}. Al-Mubarakfuri notes that he was among the greatest blessings to his people in the time of the apostasy: when Thaqif resolved to apostatize, he said, “O people of Thaqif, you were the last of the people to accept Islam, so do not be the first to abandon it.” They refused to apostatize and held firm in Islam. {cite:mubarakpuri-raheeq p.448-449}.
+## Pengalaman
+Uthman ibn Abi al-As adalah kepala delegasi Thaqif pada usia enam tahun {cite:mubarakpuri-raheeq ص448}. Delegasi akan pergi kepada Nabi dan mengikuti Utsman di kemah-kemah mereka. Ketika mereka kembali, mereka akan berbalik kepada Nabi, membaca Al-Qur'an kepadanya, dan menanyakan tentang agama. Jika dia menemukan Nabi sedang tidur, dia akan berbalik kepada Abu Bakr untuk tujuan yang sama {cite:mubarakpuri-raheeq ص448}. Nabi memerintahkan beliau menjadi Takhwa karena beliau adalah yang paling bersemangat di antara mereka untuk memahami Islam dan mempelajari agama serta Al-Qur'an {cite:mubarakpuri-raheeq ص448}. Al-Mubarakfuri menyebutkan bahwa ia adalah salah satu berkah terbesar bagi umatnya selama masa murtad, seperti yang ia katakan kepada Thaqif ketika ia memutuskan untuk murtad: Wahai umat Thaqif, kalian adalah yang terakhir memeluk Islam, jadi janganlah yang pertama murtad dan tetap teguh dalam Islam {cite:mubarakpuri-raheeq ص448-449}.
 
-## For young visitors
-A young man in the Thaqif delegation taught himself the Qur'an every day. The Prophet made him leader of his people, and he reminded them of Islam, and they stood firm in it.
+## Untuk pengunjung muda
+Seorang pemuda dalam delegasi Thaqif yang belajar Al-Qur'an sendiri setiap hari, maka Nabi menjadikannya pemimpin umatnya, mengingatkan mereka tentang Islam, dan mereka tetap teguh di dalamnya.
 
-## In Ibn Hisham's Sira
-The Prophet appointed him over the Thaqif delegation because he was the most eager among them to understand Islam and learn the Qur'an, after Abu Bakr had recommended him. {cite:ibn-hisham-saqqa 4/185} When he sent him to them, the Prophet advised him: “Be lenient in the prayer, and judge people by the weakest among them, for among them are the old, the young, the weak, and the people with needs.” {cite:ibn-hisham-saqqa 4/186} See [[event/delegation-of-thaqif|the delegation of Thaqif]].
+## Dalam biografi Ibn Hisham
+Nabi menugaskannya untuk memimpin delegasi dari Takharah karena dia adalah yang paling bersemangat di antara mereka untuk memahami Islam dan mempelajari Al-Qur'an, setelah Abu Bakr menunjuknya. {cite:ibn-hisham-saqqa 4/185} Nabi menasihatinya ketika mengirimnya kepada mereka: "Melampaui batas dalam doa, dan yang paling mampu adalah yang lemah, karena di antara mereka ada yang tua, muda, lemah, dan yang membutuhkan." {cite:ibn-hisham-saqqa 4/186} lihat [[event/delegation-of-thaqif|Delegasi budaya]].
+
+## In the Encyclopedia of Islamic Content
+Kartu tersebut menyebutkan bahwa ia adalah seorang Thaqafi yang merupakan bagian dari delegasi Thaqif yang datang ke Madinah dan memeluk Islam, dan bahwa Nabi mengangkatnya sebagai pemimpin Taif, sehingga kehidupan Nabi dan kekhalifahan Abu Bakr berlanjut di sana. {cite:islamenc 108/10254}.
