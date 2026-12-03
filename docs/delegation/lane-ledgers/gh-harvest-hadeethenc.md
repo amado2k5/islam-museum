@@ -2,3 +2,4 @@
 - 2026-12-02 | gh-harvest-hadith-prose-2 | 12 passages given Arabic prose from HadeethEnc 4303, 65877, 65193, 6093, 4811, 3689, 3435, 3503, 66388, 66349, 66372, 66220 (v1.8.0)
 - 2026-12-02 | gh-harvest-hadith-prose-3 | 6 passages given Arabic prose from HadeethEnc 65905, 3293, 65790, 4314, 65238, 65854 (v1.8.0)
 - 2026-12-02 | gh-harvest-hadith-prose-4 | 8 passages given Arabic prose from HadeethEnc 11289, 66027, 10019, 65918, 58217, 65594, 66044, 65199 (v1.8.0)
+- 2026-12-02 | gh-harvest-hadith-prose-5 | 7 passages given Arabic prose from HadeethEnc 4193, 4558, 3732, 3284, 10948, 4242, 65413 (v1.8.0)

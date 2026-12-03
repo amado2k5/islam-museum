@@ -9,8 +9,8 @@ label:
 roles: [scholar]
 gender: male
 summary:
-  ar: "بطاقة أولية لإسحاق بن الفرات؛ لم تُراجع ترجمته على الصفحة بعد."
-  en: "Draft card for Ishaq ibn al-Furat; the entry is not yet checked on the page."
+  ar: "إسحاق بن الفرات أبو نعيم التجيبي، قاضي ديار مصر وصاحب مالك؛ قال الشافعي إنه ما رأى بمصر أعلم باختلاف الناس منه، وروى عن حميد بن هانئ والليث بن سعد؛ يذكره ابن العماد في وفيات سنة 204هـ {cite:shadharat-dhahab vol. 3 p. 24}."
+  en: "Ishaq ibn al-Furat, Abu Nu'aym al-Tujibi, qadi of the Egyptian lands and a companion of Malik; al-Shafi'i said he had seen no one in Egypt more knowledgeable about people's differences; he narrated from Humayd ibn Hani' and al-Layth ibn Sa'd; Ibn al-Imad records him under 204 AH {cite:shadharat-dhahab vol. 3 p. 24}."
   es: "Ficha preliminar para Ishaq ibn al-Furat; la entrada aún no ha sido revisada en la página."
   fr: "Fiche de candidature pour Ishaq ibn al-Furat; l'entrée n'est pas encore cochée sur la page."
   ur: "اسحاق بن الفرات کے لیے ڈرافٹ کارڈ؛ صفحہ پر اندراج ابھی تک چیک نہیں کیا گیا ہے۔"
@@ -23,7 +23,7 @@ born: { edtf: "753", calendar: gregorian, precision: year, derived: true, note: 
 died: { edtf: "819", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Husn al-Muhadara / al-Suyuti" }
 relations:
   - { type: lived_in, target: place/al-furat-city, confidence: low, note: "Associated with الفرات per the record's own summary text; relation type pending review.", sources: [source/al-aalam] }
-sources: [source/al-aalam]
+sources: [source/al-aalam, source/shadharat-dhahab]
 external_ids:
   wikidata: Q107014908
 provenance:
