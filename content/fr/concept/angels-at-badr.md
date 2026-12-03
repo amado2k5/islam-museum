@@ -2,54 +2,50 @@
 id: concept/angels-at-badr
 lang: fr
 source_lang: en
-translation_of: ar@969c903859ecc3ef98e785e8959d448c306d03c0
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-concept-02-13
-  source: content/en/concept/angels-at-badr.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/angels-at-badr.md}
 ---
-## Vue d’ensemble
-Le Coran évoque le renfort des anges le jour de Badr. [[person/rashid-rida|Rida]] présente dans son commentaire des versets [[passage/quran-8-9|9 d’al-Anfal]] à [[passage/quran-8-14|14]] le désaccord des exégètes : les anges ont-ils combattu, ou leur renfort était-il une bonne nouvelle destinée à affermir les cœurs ? {cite:tafsir-manar-v09 p.512}
+
+## Vue d'ensemble
+Le Coran parle du renforcement des anges le jour de Badr, et [[person/rashid-rida|Attraction]] Présente dans son tafsir de [[passage/quran-8-9|Al-Anfal 9]] à [[passage/quran-8-14|14]] Le désaccord des exégètes : Les anges se sont-ils battus, ou bien leur renforcement a-t-il été une bonne nouvelle et un renforcement de cœurs ? {cite:tafsir-manar-v09 p.512}
 
 ## Dans le Coran
-- [[passage/quran-8-9|Al-Anfal, verset 9]] : en réponse à l’appel au secours des croyants, Dieu leur annonce à Badr le renfort de mille anges qui se suivent en rangs {cite:tanzil-quran}.
-- [[passage/quran-8-12|Al-Anfal, verset 12]] : Dieu fait savoir aux anges qu’il est avec eux, leur demande d’affermir les croyants et annonce qu’il jettera l’effroi dans le cœur de ceux qui ne croient pas {cite:tanzil-quran}.
-- [[passage/quran-8-56|Al-Anfal, verset 56]] : ce renvoi s’inscrit dans le contexte de la guerre, où les non-croyants dépensent leurs biens pour détourner du chemin de Dieu {cite:tanzil-quran}.
-- [[passage/quran-3-123|Al 'Imran, verset 123]], [[passage/quran-3-124|Al 'Imran, verset 124]] et [[passage/quran-3-125|Al 'Imran, verset 125]] : ces versets rappellent l’aide de Dieu à Badr alors que les croyants étaient faibles et évoquent la promesse du renfort de trois mille anges envoyés d’en haut {cite:tanzil-quran}.
+- [[passage/quran-8-9|Al-Anfal 9]] — dans celui-ci, le renfort à Badr avec mille anges {cite:tanzil-quran}.
+- [[passage/quran-8-12|Al-Anfal 12]] — en ce stade que Dieu a révélé aux anges qu'Il était avec eux {cite:tanzil-quran}.
+- [[passage/quran-8-56|Al-Anfal 56]]: « ceux qui ne croient dépensent leur richesse pour se débarrasser du chemin de Dieu... » — dans le contexte de la guerre {cite:tanzil-quran}.
+- [[passage/quran-3-123|Al 'Imran 123]], [[passage/quran-3-124|Al 'Imran 124]], et [[passage/quran-3-125|Al 'Imran 125]] — en eux la promesse de renforcement avec les trois mille {cite:tanzil-quran}.
 
 ## Dans les hadiths
-- Dans un récit d’al-Bukhari qui décrit la journée de Badr, on lit : « Dieu vous a envoyé mille anges en renfort » {cite:sahih-al-bukhari}.
-- Un autre hadith d’al-Bukhari évoque le petit nombre aperçu par ceux à qui il s’adresse et rapporte que les anges sont descendus le jour de Badr {cite:sahih-al-bukhari}.
-- Dans un récit de Muslim, le Prophète parle des anges le jour de Badr {cite:sahih-muslim}.
-- Dans certaines versions du hadith, le narrateur rapporte que Gabriel est venu à lui avec Michel {cite:jami-al-tirmidhi}.
+- Dans un récit d'al-Boukhari, sur la description du jour de Badr, « Dieu t'a renforcé avec mille anges » {cite:sahih-al-bukhari}.
+- Dans le hadith « Vous avez vu peu... » dans lequel les anges descendirent le jour de Badr {cite:sahih-al-bukhari}.
+- Dans un récit de Muslim, le Prophète a dit « les anges le jour de Badr... » {cite:sahih-muslim}.
+- Dans le hadith « Jibril est venu à moi avec Mika'il... » dans certaines narrations {cite:jami-al-tirmidhi}.
 
-## L’avis des savants qui ont examiné la question
-Rida rapporte que ces savants tenaient pour certain que les anges n’avaient pas combattu le jour de Badr. À leurs yeux, les paroles de Dieu dans [[passage/quran-8-10|Al-Anfal, verset 10]], qui présentent le renfort comme une bonne nouvelle et un apaisement pour les cœurs, vont dans ce sens. Rida estime que toute la sourate s’adresse aux croyants et que la révélation faite aux anges n’y est évoquée qu’incidemment. {cite:tafsir-manar-v09 p.512}
+## Le point de vue des chercheurs en quête
+Rida mentionne que les érudits de la recherche étaient certains que les anges ne combattirent pas le jour de Badr, et que la parole de Dieu en [[passage/quran-8-10|Al-Anfal 10]] Le fait que le renforcement soit une bonne nouvelle et une réassurance pour les cœurs le montre. Il soutient que l'adresse de l'ensemble de la sourate est adressée aux croyants, et que la mention de la révélation aux anges est venue de façon inédite. {cite:tafsir-manar-v09 p.512}
 
-## L’interprétation par l’inspiration
-Rida rapporte un autre avis : Dieu aurait ordonné aux anges de transmettre un sens au cœur des croyants par inspiration, de même que Satan y insinue ses suggestions. Rida répond à la difficulté en distinguant l’annonce du renfort de la révélation de la sourate : la première avait précédé le combat et le Prophète en avait informé ses compagnons, tandis que la sourate a été révélée après le combat pour rappeler ce bienfait. {cite:tafsir-manar-v09 p.512}
+## L'interprétation de l'inspiration
+Rida mentionne une autre vision : que Dieu a ordonné aux anges de donner du sens au cœur des croyants par inspiration, tout comme Satan lance des chuchotements. Il répond à la difficulté en notant que la sourate a été révélée après le combat, parce que la bonne nouvelle du renforcement lui est venue et que le Prophète en a informé ses compagnons, si bien que la révélation de la sourate était un rappel de cette faveur. {cite:tafsir-manar-v09 p.512}
 
-## Les récits où les anges combattent
-Rida rapporte d’al-Alusi et d’autres une interprétation selon laquelle le verset signifie que les anges ont combattu. Il dit qu’Ibn Jarir n’a ni retenu ni cité ces récits. Il précise qu’Ibn Kathir n’en a cité que la parole d’al-Rabi' ibn Anas sur les marques des anges tués. Rida observe que ce récit n’a pas de chaîne de transmission et que l’interprétation selon laquelle les anges ont combattu contredit le texte coranique, qui présente le renfort comme une bonne nouvelle. {cite:tafsir-manar-v09 p.512} {cite:tafsir-manar-v09 p.513}
+## Les rapports des anges se battant
+Rida relate d'al-Alusi et d'autres une interprétation du verset comme celle des anges combattant, et dit qu'Ibn Jarir ne s'est pas tourné vers ces rapports ni ne les a mentionnés. Il mentionne qu'Ibn Kathir n'en a cité que la parole d'al-Rabi' ibn Anas sur les marques des anges tués, et Rida commente que ce rapport n'a aucune chaîne, et que l'interprétation du verset comme les anges se battant contredit le texte coranique en faisant du renfort une bonne nouvelle. {cite:tafsir-manar-v09 p.512} {cite:tafsir-manar-v09 p.513}
 
 ## Ibn Abbas et la scène de Badr
-Rida précise que le récit sur le combat des anges attribué à [[person/abdullah-ibn-abbas|Ibn Abbas]] est mursal, sans chaîne de transmission sur laquelle fonder un argument. Ibn Abbas n’a pas assisté à Badr, du fait de son jeune âge : les récits qu’il en fait sont donc mursal, même s’ils figurent dans le Sahih. {cite:tafsir-manar-v09 p.513}
+Rida mentionne que ce qui est attribué à [[person/abdullah-ibn-abbas|Ibn Abbas]] à propos des anges qui se battent est un récit mursal sans chaîne sur lequel repose un argument, et qu'Ibn Abbas n'a pas assisté à Badr en raison de sa jeunesse, si bien que ses récits à ce sujet sont mursaux même s'ils se trouvent dans le Sahih. {cite:tafsir-manar-v09 p.513}
 
-## Chez les exégètes
-Ibn Kathir explique que les anges venus en renfort sont ceux qui sont descendus pour affermir les croyants et leur prêter assistance. Il indique qu’ils étaient trois mille à Badr {cite:tafsir-ibn-kathir}. Selon al-Qurtubi, le terme mardifin dans [[passage/quran-8-9|Al-Anfal, verset 9]] désigne les anges qui ont suivi ceux à qui le verset s’adresse {cite:mufhim-qurtubi-v7}.
+## Avec les exégètes
+Ibn Kathir détaille que les anges du renfort sont ceux qui sont descendus pour fortifier les croyants et les aider, et mentionne que leur nombre à Badr était de trois mille {cite:tafsir-ibn-kathir}. Al-Qurtubi considère que le « mardifin » dans [[passage/quran-8-9|Al-Anfal 9]] sont les anges qui t'ont suivi {cite:mufhim-qurtubi-v7}.
 
-## Ont-ils combattu ou seulement affermi les croyants ?
-- **L’avis le plus connu** : ils sont descendus pour apporter renfort et victoire et ont affermi les croyants ; un récit rapporte qu’ils ont combattu {cite:tafsir-ibn-kathir}.
-- **Un autre avis** : ils n’ont pas combattu à Badr, mais ont seulement affermi les croyants {cite:tafsir-manar-v09}.
-- L’idée de base dans le tafsir est qu’ils sont descendus pour apporter aide et victoire {cite:tafsir-ibn-kathir}.
+## Se battraient-ils ou ne faisaient-ils que se renforcer ?
+- **La vision la plus connue** : ils descendaient pour renforcer et remporter la victoire, renforcer les croyants, et il y a une narration selon laquelle ils se sont battus {cite:tafsir-ibn-kathir}.
+- **Autre point de vue** : ils n'ont pas combattu à Badr mais n'ont fait que renforcer les croyants {cite:tafsir-manar-v09}.
+- Le principe en tafsir est qu'ils sont descendus pour obtenir de l'aide et de la victoire {cite:tafsir-ibn-kathir}.
 
 ## Notes pour les chercheurs
-- « Les anges de Badr » est une désignation conventionnelle ; le Coran les appelle simplement « anges » dans [[passage/quran-8-9|Al-Anfal, verset 9]] {cite:tanzil-quran}.
-- Ce passage indique que le renfort venait de Dieu, non des musulmans {cite:tafsir-ibn-kathir}.
-- La page des [[concept/malaikat-al-imdad|anges envoyés en renfort]] traite d’un sujet connexe.
-- La [[event/badr-battle-day|bataille de Badr]] a sa propre page.
+- « Anges de Badr » est un nom technique ; le Coran les appelle « anges » dans [[passage/quran-8-9|Al-Anfal 9]] {cite:tanzil-quran}.
+- Il y a la preuve que le renforcement venait de Dieu, et non des musulmans {cite:tafsir-ibn-kathir}.
+- Leur compagnon sur ce sujet est [[concept/malaikat-al-imdad|Les anges du renforcement]] sur sa page.
+- La bataille elle-même a sa propre page à [[event/badr-battle-day|la bataille de Badr]].
 
-## Ce qui n’est pas abordé ici
-Le point de vue universitaire sur ces récits n’a pas encore été ajouté, pas plus qu’un point de vue non sunnite, s’il en existe un. La [[event/battle-of-badr|bataille de Badr]] a sa propre page. {cite:tafsir-manar-v09 p.513}
+## Ce qui n'a pas été mentionné ici
+L'avis académique sur ces rapports n'a pas encore été ajouté, ni une opinion non sunnite si elle existe. La bataille elle-même a sa propre page à [[event/battle-of-badr|la bataille de Badr]]. {cite:tafsir-manar-v09 p.513}

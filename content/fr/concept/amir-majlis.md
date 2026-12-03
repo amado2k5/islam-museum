@@ -2,16 +2,12 @@
 id: concept/amir-majlis
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-concept-02-12
-  source: content/en/concept/amir-majlis.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/amir-majlis.md}
 ---
 
-## Fonction seldjoukide
-L’amir majlis, maître des audiences ou des cérémonies, était l’un des plus hauts dignitaires des Seldjoukides d’Asie Mineure. {cite:encyclopaedia-of-islam-2 vol. 1 p. 467}
+## Fonctions seldjoukides
+L'émir du Concile, maître des réunions ou cérémonies, était l'une des figures les plus prestigieuses parmi les Seldjoukides d'Asie Mineure. {cite:encyclopaedia-of-islam-2 vol. 1 p. 467}
 
-## Fonction mamelouke
-Dans le royaume mamelouk, l’amir majlis avait la charge des médecins, des oculistes et autres praticiens semblables. Les sources n’expliquent pas pourquoi cette tâche était attachée à ce rang. Au début de la période mamelouke, ce rang se situait au-dessus de celui de l’amir silah, mais ni l’un ni l’autre n’avait grande importance ; à la période circassienne, l’amir majlis, inférieur à l’amir silah, était le troisième des plus hauts amirs du royaume. {cite:encyclopaedia-of-islam-2 vol. 1 p. 467}
+## La fonction des Mamelouks
+Dans le royaume mamelouk, le conseil du prince était responsable des médecins, des ophtalmologistes et d'autres praticiens similaires. Les sources n'expliquent pas pourquoi ce rôle était associé à ce rang. Au début de la période mamelouke, ce rang était supérieur à celui d'émir des armes, mais aucun n'était très important ; durant la période circassienne, le Conseil d'Émir, qui était inférieur au prince Salaha, était le troisième prince le plus élevé du royaume. {cite:encyclopaedia-of-islam-2 vol. 1 p. 467}

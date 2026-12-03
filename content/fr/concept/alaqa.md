@@ -2,22 +2,17 @@
 id: concept/alaqa
 lang: fr
 source_lang: en
-translation_of: ar@21f8223c7b27b6573177ee9226d454351b52060f
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-concept-02-10
-  source: content/en/concept/alaqa.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/alaqa.md}
 ---
-## Vue d’ensemble
-Dans le lexique, alaqa désigne du sang épais coagulé, ou du sang qui se coagule avant de sécher. C’est un stade de l’embryon à partir duquel se développe le morceau de chair et qui suit celui de la goutte de semence {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11791}.
+## Résumé
+Dans le dictionnaire, « alqa » désigne un sang épais et coagulé ou du sang qui s'agglutine avant de sécher. C'est l'étape du fœtus où la masse de chair se développe, suivie d'une goutte de spermatozoïde {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11791}.
 
-## Provoquer la perte du caillot
-Les malékites, les chaféites et les hanbalites tiennent pour interdit de provoquer la perte du caillot. Les hanafites permettent d’interrompre une grossesse avant cent vingt jours, sous certaines conditions qu’ils exposent ; certains interprètent cette permission comme limitée aux cas de nécessité {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11791} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11792}.
+## Cause la perte des amas
+Maliki, Shafi'i et Hanbal considèrent que perdre un AVC est interdit. Hanafi autorise une fausse couche avant cent vingt jours sous certaines conditions ; certains considèrent cela limité à la nécessité {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11791} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11792}.
 
-## La ghurra et ses effets
-La majorité n’exige pas de ghurra en cas de perte du caillot ; les malékites en exigent une. La majorité ne considère pas que la femme est en état de lochies, contrairement aux malékites ; le délai d’attente prend alors fin {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11792}.
+## Ghura et son impact
+La majorité n'a pas besoin d'une vache pour perdre une masse ; cependant, Maliki n'en a pas besoin. La majorité ne considère pas que les femmes aient des saignements après l'accouchement, tandis que Maliki le considère ainsi, et la période d'attente s'achève ainsi. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11792}.
 
-## Pour aller plus loin
-Les règles de la ghurra sont traitées sous « ghurra », les lochies sous « nifas » et le délai d’attente sous « idda » {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11792}.
+## Rechercher l'emplacement
+La règle du ghura est traitée avec de la « colle », les saignements après l'accouchement sont inférieurs au « post-partum », et la période d'attente est inférieure à « iddah ». {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11792}.

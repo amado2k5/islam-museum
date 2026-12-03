@@ -2,87 +2,86 @@
 id: concept/al-sidq-truthfulness
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-concept-02-05
-  source: content/en/concept/al-sidq-truthfulness.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/al-sidq-truthfulness.md}
 ---
-## Vue d’ensemble
-Dans son récit, Ka’b dit avoir été sauvé par sa véracité au moment où il savait que rien d’autre ne le sauverait. Il considérait le fait d’avoir dit la vérité au Prophète comme le plus grand bienfait reçu après l’islam. {cite:ibn-hisham-saqqa 4/177, 180-181}
+## Résumé
+Dans le récit de Ka'b, il fut sauvé par la vérité lorsqu'il comprit qu'il ne pouvait être sauvé que par la vérité, et que son honnêteté envers le Prophète était considérée comme la plus grande bénédiction après l'islam. {cite:ibn-hisham-saqqa 4/177, 180-181}
 
-## Dans le récit
-[[event/kaab-tells-the-prophet-the-truth|Sa véracité]] et ce qui s’ensuivit, puis [[event/kaab-offers-his-wealth-and-vows-truthfulness|son vœu]]. {cite:ibn-hisham-saqqa 4/177, 180-181}
+## Dans le roman
+[[event/kaab-tells-the-prophet-the-truth|Charité]] Et ce qui se passe ensuite ; puis [[event/kaab-offers-his-wealth-and-vows-truthfulness|serment]]. {cite:ibn-hisham-saqqa 4/177, 180-181}
 
 ## Notes
-- Cette page rapporte ce que Ka’b a dit de lui-même ; un traitement général de la question éthique demanderait d’autres sources (needs_source).
+- La page transmet ce que Kaab dit de lui-même ; le traitement éthique général nécessite d'autres sources (needs_source).
 
-## Dans la série Al Fawzu Al Moubeen
-Dans le deuxième épisode, le cheikh dit que le Prophète réprouvait le mensonge et aimait la parole véridique. Il reproche à certains de mentir jusque dans les actes d’adoration. Il donne l’exemple du takbir d’ouverture de la prière, prononcé sans prêter attention à son sens. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep02 00:13:00}
+## D'une nette série de victoires
+Le cheikh Omar Abdul Kafi a déclaré dans le deuxième épisode que le Prophète détestait les mensonges et aimait la vérité, critiquant le fait que beaucoup de gens mentent même dans le culte. Il a donné l'exemple du Takbir Ihram, récité par les fidèles sans en réfléchir le sens. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep02 00:13:00}
 
-Il raconte l’histoire d’un homme qui se cacha sous un tas de fibres de palmier pour échapper à des gens qui voulaient le tuer. Quand ses poursuivants l’interrogèrent, il leur répondit sans mentir, si bien qu’ils le prirent pour un fou et le laissèrent. Le cheikh se sert de ce récit pour illustrer le mérite de la parole véridique. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep02 00:15:00} (needs_source: anecdote-unsourced)
+Le cheikh raconta l'histoire d'un homme qui s'est caché sous un tas de fibres et s'est enfui de ceux qui voulaient le tuer. Quand les poursuivants lui ont demandé, il a répondu honnêtement, alors ils ont cru qu'il était fou et l'ont laissé tomber. Cette histoire est confirmée par la vérité du hadith. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep02 00:15:00} (needs_source: anecdote-unsourced)
 
-Selon lui, la personne qui s’en tient à la vérité est inscrite auprès de Dieu comme véridique (siddiq), tandis que celle qui ment jusqu’à en prendre l’habitude est inscrite comme menteuse. Il présente la personne véridique comme étant en accord avec elle-même et évoque, dans le même passage, un hadith sans en nommer le rapporteur. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep02 00:18:30}
+Le cheikh croyait qu'une personne qui s'attache à la vérité est enregistrée comme une personne juste devant Dieu, et que quiconque ment jusqu'à mentir à répétition est écrit comme menteur. Il décrit une personne véritique comme égale à elle-même et fait référence aux hadiths sans mentionner le narrateur. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep02 00:18:30}
 
-Il prend l’exemple d’un menteur invétéré qui, interrogé sur le prix d’une montre, donne un prix faux et change de version à chaque réunion. À force de mentir, conclut-il, on est inscrit comme menteur. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep02 00:19:00}
+Il a donné l'exemple d'un menteur qui a demandé le prix d'une heure, puis a menti à ce sujet, puis a changé son mensonge à chaque lot, concluant que les mensonges répétés enregistraient le propriétaire comme un menteur. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep02 00:19:00}
 
-Il critique les responsables qui promettent des promotions à leur personnel sans tenir parole et estime que c’est là une promesse de Satan. Il conclut en disant que le musulman est véridique dans ses paroles ; la transcription de ce passage est en grande partie brouillée. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep02 00:14:30} (needs_source: garbled-passage)
+Sheikh a critiqué les managers qui promettaient des promotions aux employés mais ne les tenaient pas, considérait cela comme une promesse satanique, et concluait en disant qu'un musulman est honnête dans sa parole ; la majeure partie de cette partie est confuse dans sa formulation. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep02 00:14:30} (needs_source: garbled-passage)
 
-Il préfère un langage clair au langage affecté des réunions, avec ses rapports, ses stratégies et ses cadres de travail que l’auditeur peine à suivre. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep02 00:24:00}
+Sheikh estime qu'une expression claire est plus importante que le langage complexe des réunions, plutôt que les rapports, stratégies et cadres totalement incompréhensibles de l'auditeur. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep02 00:24:00}
 
-Il raconte qu’une entreprise de sécurité a reçu en entretien de jeunes candidats musulmans et non musulmans et les a interrogés sur leur consommation d’alcool. Un candidat a répondu sans mentir et a été engagé, car la sécurité exige de la véracité. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep07 00:39:00} (needs_source: anecdote-unnamed)
+Sheikh a parlé d'une société de sécurité visitée par des jeunes musulmans et d'autres, qui s'est renseignée sur la consommation d'alcool. Un candidat a répondu honnêtement, et l'entreprise l'a acceptée, car la sécurité exige de l'honnêteté. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep07 00:39:00} (needs_source: anecdote-unnamed)
 
 :::perspectives
-- **Point de vue sunnite : pas encore documenté** : pas encore documenté.
-- **Point de vue de l’intervenant (Omar Abdelkafy)** : Il estime qu’une promesse de promotion non tenue par un responsable est une promesse de Satan. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep02 00:14:30} (needs_source: garbled-passage)
-- **Point de vue universitaire : pas encore documenté** : pas encore documenté.
-- **Autre point de vue : pas encore documenté** : pas encore documenté.
+- **Ahl al-Sunnah : Source non mentionnée** : Non attribuée.
+- **point de vue de l'orateur (Omar Abdelkafy)** : Sheikh pense que les promesses des entraîneurs de promotion puis de succession sont des promesses sataniques. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep02 00:14:30} (needs_source: garbled-passage)
+- **Vue académique : pas encore déterminée** : لم يُنسب بعد.
+- **Autre apparition : source non encore déterminée** : لم يُنسب بعد.
 :::
 
-## Dans les leçons de tafsir du cheikh Omar Abdelkafy (épisode 6)
-Le cheikh dit que le mensonge rend l’être humain confus et tendu en ce monde. Il affirme que le menteur mobilise sept zones de son cerveau pour étayer son mensonge, puis doit s’en souvenir et veiller à ce qu’il concorde avec le suivant, alors qu’une personne véridique ne mobiliserait que trois zones (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep06 00:43:00}.
+## Extrait de la leçon du cheikh Omar Abdel Kafi : interprétation coranique (Épisode 6)
+Cheikh a dit que les mensonges provoquent confusion et tension dans le monde, affirmant que les menteurs utilisent sept zones de leur cerveau pour confirmer leurs mensonges, puis doivent les retenir et les associer au mensonge suivant, tandis que les mensonges honnêtes n'occupent que trois zones (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep06 00:43:00}.
 
-Le cheikh rapporte un hadith selon lequel le mensonge mène à la perversité et la perversité au Feu, et selon lequel un homme persiste à mentir jusqu’à être inscrit auprès de Dieu comme menteur. Il prie Dieu de nous rendre véridiques dans nos paroles, nos actes et notre travail {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep06 00:43:30}. Il explique que les propos futiles (laghw) sont ce qu’une personne sensée laisse de côté pour ne pas y perdre son temps {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep06 00:43:30}.
+Cheikh a narré un hadith selon lequel mentir entraîne l'immoralité et le mal mène au Feu, et qu'une personne continue de mentir jusqu'à ce qu'elle soit enregistrée comme menteuse devant Dieu, priant Dieu pour que nous soyons honnêtes dans nos mots, nos actions et nos actes {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep06 00:43:30}. Il a expliqué que le bavardage inutile est quelque chose qu'une personne rationnelle annulerait de son compte sans perdre son temps {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep06 00:43:30}.
 
-## Dans la série Al Naba Al Safi : les degrés de la véracité
-Selon le cheikh, la véracité a plusieurs degrés : d’abord dans la parole, puis dans l’intention, dans la résolution, dans l’accomplissement et enfin dans l’ensemble de la vie religieuse : la prière, la zakat, le jeûne, les liens de parenté et le refus de la médisance, de l’envie et de la haine. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep20 00:27:00}
-Il dit que la véracité commence dans la parole, s’étend ensuite à l’intention, à la résolution et à l’accomplissement, et que c’est Dieu qui rend véridiques ceux qui le sont. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep20 00:33:00}
-Il estime que la sincérité de l’intention importe autant que la véracité de la parole. Rendre visite à un malade pour s’attirer les bonnes grâces de quelqu’un n’est pas, selon lui, faire preuve de sincérité. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep20 00:23:00}
-Il dit que la véracité doit être exempte de tout défaut dans la croyance, de tout doute quant à la subsistance et de tout défaut dans les actes, et que l’on ne doit pas douter de Celui qui pourvoit à la subsistance. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep20 00:41:00}
+## Extrait de la série Pure Spring : Levels of Honesty
+Cheikh a dit que l'honnêteté a des niveaux : l'honnêteté dans la parole, puis l'intention, puis la détermination, puis la loyauté, et enfin dans toutes les religions — prière, aumône, jeûne, maintien des liens familiaux et évitement de la calomnie, de l'envie et de la haine. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep20 00:27:00}
+Il disait que la vérité commence par les mots, puis se développe en intention, détermination et fidélité, et que c'est Dieu qui rend la vérité vraie. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep20 00:33:00}
+Il croyait que l'honnêteté dans l'intention n'était pas moins que l'honnêteté dans la parole, et que rendre visite aux patients pour obtenir le soutien de quelqu'un n'était pas de l'honnêteté. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep20 00:23:00}
+Il a dit que la vérité doit être exempte de toute manque de foi, de doute dans la vie ou de manque d'actes, et qu'il ne faut pas douter de la survie de la vie. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep20 00:41:00}
 
-## La définition de la véracité dans l’enseignement du cheikh
-Le cheikh définit la véritable véracité comme le fait de dire la vérité au moment où un mensonge semble la seule issue. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep17 00:19:30}
-Il dit qu’être véridique dans l’épreuve, c’est dire la vérité quand un mensonge semble la seule issue, et que Dieu récompense les véridiques. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep20 00:40:00}
-Il rapporte un propos selon lequel la véracité mène à la droiture et la personne véridique est inscrite comme telle, et donne Marie et Abu Bakr en exemple. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep17 00:17:00}
-Il rapporte un propos selon lequel la véracité mène à la droiture, la droiture au Paradis et celui qui persiste à mentir est inscrit comme menteur. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep20 00:21:30}
-Il raconte l’histoire d’un homme détenu que le souverain voulait libérer. L’homme s’en tint à la vérité et ne nia pas sa faute ; il fut libéré parce qu’il avait dit la vérité. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep20 00:20:30}
+## Définition de la vérité selon le cheikh
+Sheikh définit la véritable honnêteté comme le fait que quelqu'un dit la vérité alors que mentir semble être la seule issue. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep17 00:19:30}
+Il a dit que la vérité en temps de difficulté consiste à dire la vérité lorsque le mensonge semble être la voie à la sortie, et que Dieu récompense ceux qui sont véridiques. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep20 00:40:00}
+Il a également mentionné que la vérité mène à la vérité, et que les corrects écrivent correctement, mentionnant par exemple Maryam et Abu Bakr. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep17 00:17:00}
+Dans le hadith, il est mentionné que la vérité mène à la vérité, et la vérité mène au paradis, et quiconque continue de mentir est écrit comme un menteur. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep20 00:21:30}
+Le cheikh raconta l'histoire d'un homme emprisonné qui voulait être libéré par le souverain, mais il insista pour dire la vérité et ne nia pas ses péchés, donc il fut libéré parce qu'il était honnête. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep20 00:20:30}
 
-## Le mensonge et ses effets
-Le cheikh dit que la langue consigne chaque parole. Il critique ceux qui distinguent des mensonges blancs, rouges et verts, et insiste sur le fait qu’un mensonge reste un mensonge. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep18 00:27:00}
-Selon l’intervenant, un menteur dérobe à autrui son jugement comme un voleur lui dérobe son argent. Il tourne en dérision les affirmations exagérées sur le temps qu’il fait et sur les prix. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep20 00:21:00}
-Il rapporte un propos selon lequel le mensonge se répandra au point qu’une personne digne de confiance se fera rare dans un clan. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep20 00:18:30}
-Il rapporte un propos selon lequel le mensonge mène à la perversité, et la perversité au Feu. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep17 00:18:30}
-Il critique les mensonges sans nécessité, comme le fait de mentir sur le prix d’un article. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep20 00:33:30}
-Il dit que lorsque le mensonge devient courant entre conjoints, voisins, employeurs et travailleurs, toute la communauté en pâtit. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep20 00:45:30}
-Il conseille à qui a pris de l’argent grâce à un mensonge de le rendre si possible et, si cela ne l’est pas, de s’en remettre à Dieu. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep20 00:43:00}
+## Mensonges et leurs conséquences
+Cheikh a dit que la langue enregistre chaque mot, critiquant ceux qui divisent les mensonges en blanc, rouge et vert, affirmant que les mensonges sont des mensonges. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep18 00:27:00}
+Cheikh pense que les menteurs volent votre esprit tout comme les voleurs volent votre richesse, et qu'ils critiquent trop lorsqu'ils invoquent les conditions météorologiques et les prix. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep20 00:21:00}
+Il a été récemment mentionné que des mensonges se sont répandus parmi les gens jusqu'à ce que les personnes dignes de confiance deviennent rares au sein de la tribu. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep20 00:18:30}
+Dans le hadith, il est mentionné que mentir mène à l'immoralité, et que l'immoralité mène au feu. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep17 00:18:30}
+Le cheikh a critiqué les mensonges inutiles, comme mentir sur le prix d'une commodité. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep20 00:33:30}
+Il a déclaré que si les mensonges augmentent dans les transactions entre partenaires, voisins, employeurs et travailleurs, cela nuit à la société dans son ensemble. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep20 00:45:30}
+Il conseillait à quiconque prend de l'argent en mentant de le rendre si possible ; sinon, laisse l'affaire à Allah. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep20 00:43:00}
 
-## Le point de vue de l’intervenant : mentir pour préserver la paix et la vie
-Le cheikh aborde le mensonge dans deux cas : celui d’un conjoint qui fait l’éloge de l’autre pour préserver leur affection, et, à titre d’exception, celui où l’on ment pour préserver la vie. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep20 00:34:00} {cite:assabile-omar-abdelkafy al-naba-al-safi/ep20 00:34:30}
+## L'opinion du cheikh : Mentir pour préserver l'amour et la vie
+Sheikh parle du mensonge à deux endroits : qu'un couple félicite l'autre pour avoir conservé son affection, et que quelqu'un ment pour assurer sa survie comme exception. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep20 00:34:00} {cite:assabile-omar-abdelkafy al-naba-al-safi/ep20 00:34:30}
 :::perspectives
-- **Point de vue sunnite (pas encore documenté)** : La position sunnite sur cette question n’est pas encore documentée.
-- **Point de vue de l’intervenant (opinion personnelle)** : Selon le cheikh, un conjoint peut mentir en faisant l’éloge de l’autre pour préserver leur affection. Mentir pour préserver la vie est, à ses yeux, une exception dans laquelle on ne devrait prononcer que de bonnes paroles. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep20 00:34:00} {cite:assabile-omar-abdelkafy al-naba-al-safi/ep20 00:34:30}
-- **Points de vue universitaires ou autres (pas encore documentés)** : Les points de vue universitaires et autres sur cette question ne sont pas encore documentés.
+- **Ahl al-Sunnah (sans source)** : La position d'Ahl al-Sunnah sur cette question n'a pas été expliquée.
+- **Opinion du cheikh Omar Abdel Kafi (Opinion personnelle)** : Le cheikh estime qu'il est permis de féliciter le mari auprès de sa femme pour avoir conservé son affection, et que mentir pour la vie est une exception lorsque seules des paroles gentilles sont prononcées. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep20 00:34:00} {cite:assabile-omar-abdelkafy al-naba-al-safi/ep20 00:34:30}
+- **Opinions académiques ou autres (non encore attribuées)** : Les opinions académiques et autres n'ont pas été attribuées.
 :::
 
-## Le point de vue de l’intervenant : la véracité dans le travail et l’adoration
-Le cheikh dit que la communauté devrait faire preuve de véracité dans le travail et dans l’adoration, dans les petites choses comme dans les grandes. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep20 00:45:00}
-Il critique les employés et les responsables qui travaillent sans sincérité et dit que la condition de la nation changerait si chacun faisait preuve de sincérité. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep16 00:20:30}
-Il résume ces qualités en un ensemble de principes : la véracité dans la parole, l’honnêteté dans le travail, la sincérité de l’intention, la fiabilité et le fait de ne manger que ce qui est licite. Il rappelle que les prophètes ont reçu l’ordre de manger de bonnes choses et demande si ces qualités deviennent une règle de conduite. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep21 00:36:30}
+## L'opinion du cheikh : Honnêteté dans les actes et le culte
+Le cheikh a dit que la nation doit être sincère dans son travail et son culte, jeunes comme âgés. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep20 00:45:00}
+Sheikh a critiqué les employés et les responsables qui travaillent sans sincérité, affirmant que la situation du pays changerait si les gens étaient honnêtes. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep16 00:20:30}
+Le Cheikh résume les qualités dans le cadre suivant : honnêteté dans la parole, honnêteté dans les actions, sincérité d'intention, confiance et consommation d'aliments légitimes. Il mentionne que le messager ordonne de manger de bonnes choses et demande si ces traits constituent une manière d'agir. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep21 00:36:30}
 
-## Dans l’émission « Ahl al-Janna » de Mustafa Hosny
-[[person/mustafa-hosny|Mustafa Hosny]] consacre le septième épisode de son émission [[work/ahl-al-jannah|« Les gens du Paradis » (Ahl al-Janna)]] à la personne véridique et au menteur. Il définit la première comme celle qui choisit la vérité pour atteindre son but, alors même qu’un mensonge lui aurait été utile. {cite:assabile-mustafa-hosny ahl-al-jannah/ep07 00:02:30} Il présente [[person/kaab-ibn-malik|Ka’b ibn Malik]] comme l’un des Compagnons les plus connus pour leur véracité : il ne partit pas pour Tabuk alors qu’il possédait deux montures ; l’expédition se fit par grande chaleur et sur environ mille kilomètres, selon Hosny. Les hypocrites avancèrent de faux prétextes, tandis que Ka’b dit au Prophète que, devant tout autre homme en ce monde, il aurait pu échapper au blâme en invoquant une excuse, car il savait argumenter, mais qu’il ne mentirait pas. {cite:assabile-mustafa-hosny ahl-al-jannah/ep07 00:04:00} {cite:assabile-mustafa-hosny ahl-al-jannah/ep07 00:04:30} {cite:assabile-mustafa-hosny ahl-al-jannah/ep07 00:05:00} Il raconte qu’Abu Sufyan, alors polythéiste, répondit sans mentir au sujet du Prophète devant le grand personnage des Romains. Abu Sufyan dit qu’il aurait menti s’il n’avait eu honte qu’on rapporte de lui un mensonge. {cite:assabile-mustafa-hosny ahl-al-jannah/ep07 00:15:00} Hosny dit avoir suivi dans sa jeunesse, une dizaine d’années auparavant, un cours de vente où il a appris que le monde recherche la crédibilité. Il propose une « feuille des mensonges » : noter chaque jour ses mensonges pendant une semaine, puis en réduire le nombre jusqu’à ce que la feuille soit vide. {cite:assabile-mustafa-hosny ahl-al-jannah/ep07 00:17:00} {cite:assabile-mustafa-hosny ahl-al-jannah/ep07 00:24:00}
+## Programme de Mostafa Hosni « Peuple du Paradis »
+il attribue [[person/mustafa-hosny|Mostafa Hosni]] Épisode sept de l'émission [[work/ahl-al-jannah|« Peuple du Ciel »]] Parce qu'honnête, menteur et honnête sont définis comme quelqu'un qui choisit la vérité pour obtenir ce qu'il veut, même si mentir est son mode de vie. {cite:assabile-mustafa-hosny ahl-al-jannah/ep07 00:02:30} et fabrique [[person/kaab-ibn-malik|B bin Malik]] Parmi les compagnons honnêtes les plus célèbres : il quitta Tabuk lorsqu'il avait deux montures. La bataille dans la chaleur s'étendit sur environ mille kilomètres, comme il le disait, et les hypocrites demandèrent la permission de mentir. Quant à lui-même, il dit au Prophète que s'il était avec d'autres venus du monde, il fuirait sa colère au motif qu'il se disputait souvent, mais qu'il ne mentirait pas. {cite:assabile-mustafa-hosny ahl-al-jannah/ep07 00:04:00} {cite:assabile-mustafa-hosny ahl-al-jannah/ep07 00:04:30} {cite:assabile-mustafa-hosny ahl-al-jannah/ep07 00:05:00} On raconte qu'Abu Sufyan, polythéiste, fut honnête dans sa réponse au sujet du Prophète devant la grande nation romaine, disant que n'eut pas été pour l'humilité influencée par des mensonges, il aurait menti. {cite:assabile-mustafa-hosny ahl-al-jannah/ep07 00:15:00} Il a dit avoir suivi un cours de vente il y a environ dix ans, quand il était jeune, où il avait appris que le monde recherche la crédibilité, et il a suggéré une « feuille de mensonges » : compter ses mensonges chaque jour pendant une semaine puis les réduire à une feuille blanche. {cite:assabile-mustafa-hosny ahl-al-jannah/ep07 00:17:00} {cite:assabile-mustafa-hosny ahl-al-jannah/ep07 00:24:00}
 
-## Dans les leçons Sharh Ketab Al-Fawaed du cheikh Omar Abdelkafy (épisode 9)
+## Extrait de la leçon du cheikh Omar Abdul Kafi : Explication du Livre des Bénéfices (Épisode 9)
 
-Le cheikh dit que le mensonge mène à la perversité et la perversité au Feu, tandis que la véracité et la droiture mènent au Paradis, et que celui qui fabrique des hadiths attribués au Prophète est parmi les plus grands menteurs. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep9 00:00:00} {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep9 00:00:30} ⁦(needs_source: the recording wording is partly garbled)⁩
+Le cheikh mentionna que mentir mène à la dépravation et au mal du Feu, et que la vérité et la vérité mènent au Paradis, et que ceux qui compilent des hadiths contre le Prophète comptent parmi les plus trompeurs. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep09 00:00:00} {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep09 00:00:30} ⁦(needs_source: صياغة التسجيل مضطربة)⁩
+
+## Dans l'Encyclopédie du contenu islamique
+La carte de vérité est une grande vertu de l'éthique islamique et une branche de la foi qui purifie l'âme, et elle est définie comme le récit de quelque chose tel qu'il est, et que c'est l'opposé d'un mensonge. {cite:islamenc 114/22397}

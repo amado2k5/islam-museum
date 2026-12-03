@@ -2,19 +2,15 @@
 id: concept/armak
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-concept-02-15
-  source: content/en/concept/armak.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/armak.md}
 ---
 
-## Nature et choix
-L’armak est un bois odorant du Yémen, dont la couleur ressemble à celle de la cannelle {cite:canon-ibn-sina-print-v1 p.373}.
+## Nature et sélection
+Armac est un bois parfumé originaire du Yémen, d'une couleur similaire à celle de la cannelle {cite:canon-ibn-sina-print-v1 p.373}.
 
 ## Tempérament et actions
-Le livre ne lui attribue aucun tempérament dans cette entrée ; ses actions sont énumérées ci-dessous selon les organes {cite:canon-ibn-sina-print-v1 p.373}.
+Ce livre n'attribue aucun caractère à cette publication ; ses actions sont listées selon les organes ci-dessous {cite:canon-ibn-sina-print-v1 p.373}.
 
-## Usages selon les organes
-Beauté : il adoucit l’haleine {cite:canon-ibn-sina-print-v1 p.373}. Tuméfactions et pustules : il est bénéfique contre les tuméfactions chaudes {cite:canon-ibn-sina-print-v1 p.373}. Plaies et ulcères : il est bénéfique contre les ulcères qui s’étendent, les dessèche sans brûler et empêche la chair de pourrir {cite:canon-ibn-sina-print-v1 p.373}. Tête : il fortifie le cerveau, affermit les gencives et est bénéfique contre les maladies de la bouche {cite:canon-ibn-sina-print-v1 p.373}. Yeux : consommé, il est bénéfique contre l’ophtalmie {cite:canon-ibn-sina-print-v1 p.373}. Poitrine : il fortifie le cœur {cite:canon-ibn-sina-print-v1 p.373}. Organes excréteurs : il resserre les intestins {cite:canon-ibn-sina-print-v1 p.373}.
+## Utilisations par l'orgue
+Beauté : Donne un souffle incroyable {cite:canon-ibn-sina-print-v1 p.373}. Gonflement et acné : aider à surmonter le gonflement par la chaleur {cite:canon-ibn-sina-print-v1 p.373}. Plaies et ulcères d'estomac : Ce médicament aide à propager les ulcères gastriques, les assèche sans brûler et empêche la détérioration de la viande. {cite:canon-ibn-sina-print-v1 p.373}. Tête : renforce le cerveau, serre les gencives et aide à traiter les maladies bucco-dentaires {cite:canon-ibn-sina-print-v1 p.373}. Yeux : comestibles, aide à traiter les yeux {cite:canon-ibn-sina-print-v1 p.373}. Thorax : renforce le cœur {cite:canon-ibn-sina-print-v1 p.373}. Sortie de fluide : connexion des intestins {cite:canon-ibn-sina-print-v1 p.373}.

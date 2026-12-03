@@ -2,21 +2,17 @@
 id: concept/asb-al-fahl
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-concept-03
-  source: content/en/concept/asb-al-fahl.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/asb-al-fahl.md}
 ---
 ## Résumé
-Dans le lexique, asb désigne l’accouplement de l’étalon, c’est-à-dire la saillie d’une femelle ; il peut aussi désigner son sperme ou la rémunération de la saillie {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11600}.
+Dans le dictionnaire, asb est l'accouplement de la femelle mère, c'est-à-dire la femelle de phoque ; cela peut aussi désigner le sperme ou les coûts d'accouplement {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11600}.
 
-## Vente du service d’un étalon
-Les juristes s’accordent à ne pas permettre la vente du service d’un étalon, en raison de l’interdiction prophétique ; ils expliquent que le service n’existe pas encore à la conclusion du contrat {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11601}.
+## Vente de services de haras
+Les experts juridiques s'accordent à dire que la vente de services de bull n'est pas autorisée en raison de prohibitions prophétiques, et ils expliquent que ce service n'existait pas au moment de la signature du contrat {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11601}.
 
-## Location d’un étalon pour la saillie
-La majorité des hanafites, l’avis jugé le plus solide chez les chaféites et la position de base hanbalite l’interdisent {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11601}. Les malikites l’autorisent pour une durée ou un nombre de fois déterminés, mais non jusqu’à la conception de la femelle ; les hanbalites l’autorisent en cas de besoin lorsque personne ne fournit le service gratuitement {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11602}.
+## Louer un cheval pour le mariage
+La majorité des hanafites, qui constituent l'opinion la plus respectée parmi les Shafi'is et la position principale des Hanbali, interdisent cela {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11601}. La famille Malili autorise cela pour une certaine période ou une durée limitée, mais pas avant que la femme ne soit enceinte ; Hanbal ne l'autorise que lorsque personne ne fournit gratuitement le service {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11602}.
 
-## Pour approfondir
-La location est traitée sous « ijara » {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11602}.
+## Rechercher l'emplacement
+L'emploi est régi par les « salaires » {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11602}.

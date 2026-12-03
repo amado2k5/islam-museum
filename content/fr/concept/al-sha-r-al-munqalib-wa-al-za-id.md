@@ -2,18 +2,14 @@
 id: concept/al-sha-r-al-munqalib-wa-al-za-id
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-concept-02-04
-  source: content/en/concept/al-sha-r-al-munqalib-wa-al-za-id.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/al-sha-r-al-munqalib-wa-al-za-id.md}
 ---
 
-## Les cinq moyens pour le cil retourné
+## Cinq méthodes pour le clignotement inversé
 
-En somme, le traitement du cil retourné relève de l’un de cinq moyens : l’adhérence, la cautérisation, le passage d’un fil avec l’aiguille, le raccourcissement de la paupière par incision, et l’empêchement de l’épilation (l’art de chaque moyen et ce qu’on y emploie ne sont pas reproduits) {cite:canon-ibn-sina-print-v2 p.200}
+En résumé, le traitement du clignotement inversé est l'une des cinq méthodes suivantes : adhésion, repassage, aiguille à filage, coupe du couvercle, raccourciment et prévention du retrait (l'expertise de chaque méthode n'est pas répétée et ce qui est utilisé). {cite:canon-ibn-sina-print-v2 p.200}
 
-## Le cil surnuméraire
+## Excès de peau
 
-Le cil surnuméraire naît d’une abondante humidité putride qui s’amasse dans les paupières. Son traitement consiste à purifier le corps, la tête et l’œil selon ce qui est connu, puis à employer les collyres âcres qui purifient la paupière, surtout lorsqu’il y a larmoiement ou un symptôme humoral ; si cela ne suffit pas, on le traite par l’épilation avec une application sur la racine qui empêche la repousse (les noms des collyres, des noix de galle, des sangs et des composés ne sont pas reproduits, parmi lesquels un dont le livre lui-même dit que l’expérience ne l’a pas confirmé) {cite:canon-ibn-sina-print-v2 p.201}
+Les cils excessifs sont causés par l'accumulation d'une grande quantité d'humidité mauvaise dans les paupières. Le traitement consiste à nettoyer le corps, la tête et les yeux comme on l'appelle, puis utiliser le choléra aigu pour nettoyer les paupières, en particulier en cas de larmoiement ou de symptômes humoraux ; si cela ne fonctionne pas, le traitement consiste à arracher les cils en les appliquant sur les racines pour éviter la repousse (les noms du côlon, des composés et des senwas ne sont pas répétés, dont l'un, selon le livre lui-même, n'a pas été confirmé par l'expérience). {cite:canon-ibn-sina-print-v2 p.201}

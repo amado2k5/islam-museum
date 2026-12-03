@@ -2,25 +2,21 @@
 id: concept/alusis
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-concept-02-11
-  source: content/en/concept/alusis.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/alusis.md}
 ---
 
 ## Nature
-Certains prétendaient que les habitants du Tabaristan appellent l’alusis barbaham. La plante ressemble en tout à l’ortie, sauf que sa feuille est plus lisse et dégage, lorsqu’on la frotte, une très mauvaise odeur. Elle porte de fines fleurs et de petits fruits pourpres et pousserait, dit-on, dans les marais salants, au bord des routes et dans les ruines {cite:canon-ibn-sina-print-v1 p.621}
+Certaines personnes affirment que le peuple du Tabaristan appelait Aloysis barbham ; cette plante ressemble à l'ortie à tous égards, sauf que ses feuilles sont plus douces que celles d'ortie et, lorsqu'on la frotte, dégage une odeur très désagréable ; elle possède de belles fleurs et de petits fruits violets. On dit qu'elle pousse dans les marais salants, sur les routes et en ruines {cite:canon-ibn-sina-print-v1 p.621}
 
-## Actions et propriétés
-On lui attribue la vertu de dissoudre les indurations {cite:canon-ibn-sina-print-v1 p.621}
+## Verbes et propriétés
+Son pouvoir fait fondre la violence {cite:canon-ibn-sina-print-v1 p.621}
 
 ## Plaies et ulcères
-Elle est réputée utile contre les ulcères malins et rongeants {cite:canon-ibn-sina-print-v1 p.621}
+Bénéfique pour les ulcères malins et la nutrition {cite:canon-ibn-sina-print-v1 p.621}
 
-## Tumeurs et pustules
-On lui prête, en cataplasme tiède, une action contre les tumeurs cancéreuses, les écrouelles et d’autres tuméfactions {cite:canon-ibn-sina-print-v1 p.621}
+## Gonflements et pustules
+Utile comme compresse tiède pour les ongles pour le gonflement du cancer, le scroocula et d'autres gonflements {cite:canon-ibn-sina-print-v1 p.621}
 
-## Organes de la tête
-On attribue aux feuilles et aux tiges une vertu contre les tuméfactions derrière l’oreille et celles des amygdales {cite:canon-ibn-sina-print-v1 p.621}
+## Orgue de tête
+La solidité des feuilles et des tiges est très bénéfique pour le gonflement derrière les oreilles et les amygdales {cite:canon-ibn-sina-print-v1 p.621}

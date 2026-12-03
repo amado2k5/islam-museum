@@ -2,16 +2,12 @@
 id: concept/alamat-al-subat-min-al-ratuba-wa-al-balgham
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-concept-02-09
-  source: content/en/concept/alamat-al-subat-min-al-ratuba-wa-al-balgham.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/alamat-al-subat-min-al-ratuba-wa-al-balgham.md}
 ---
 
-## L’humidité simple
-Selon Ibn Sina, un coma dû à l’humidité simple se reconnaît à l’absence des signes du sang et de la pesanteur du flegme. {cite:canon-ibn-sina-print-v2 p.92}
+## Humidité modérée
+Selon Ibn Sina, le coma se distingue par une humidité modérée grâce à l'absence de marques de sang et au poids du mucus. {cite:canon-ibn-sina-print-v2 p.92}
 
-## Le flegme
-Le coma dû au flegme se reconnaît à la réplétion et à l’indigestion qui l’ont précédé, à l’abondance des boissons, à un pouls mou, ample et ondulant, à la profondeur et à la lourdeur du coma, à la blancheur du visage, de l’œil et de la langue, à la pesanteur de la tête, à la rougeur des paupières et à la froideur au toucher. Le régime antérieur, l’âge, le pays et d’autres indices du même ordre aident aussi à le reconnaître. {cite:canon-ibn-sina-print-v2 p.92}
+## Lenteur
+Un coma à cuetus se définit par la complétude et la digestion qui le précèdent, la quantité de boisson, un pouls doux, large et ondulé, la profondeur et la gravité du coma, le blancur du visage, des yeux et de la langue, le poids de la tête, la rougeur des paupières et la froideur au toucher. Les preuves antérieures aident également à identifier les habitudes alimentaires précédentes, l'âge, le pays et d'autres indicateurs similaires. {cite:canon-ibn-sina-print-v2 p.92}

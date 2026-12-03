@@ -2,27 +2,23 @@
 id: concept/al-wasiyya
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-concept-02-08
-  source: content/en/concept/al-wasiyya.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/al-wasiyya.md}
 ---
 ## Résumé
-Al-Sha’rawi traite le legs dans le cadre du droit successoral. Le verset le mentionne avant la dette ; dans l’exécution, la dette est réglée en premier parce qu’elle a un créancier qui la réclame. Il dit que l’islam a limité le legs au tiers afin que les héritiers ne soient pas lésés. {cite:tafsir-sharawi-khawatir-scan-vol-2 p. 2029}
+Al-Shaarawi aborde les testaments dans le contexte de l'héritage : le testament est mentionné dans le verset précédant la dette, et la dette est exécutée en premier parce qu'elle comporte un droit. Il croit que l'islam fixe la limite des testaments jusqu'à un tiers afin de ne pas nuire aux héritiers. {cite:tafsir-sharawi-khawatir-scan-vol-2 p. 2029}
 
-## L’ordre du legs et de la dette
-Il dit que le legs est nommé en premier dans le verset par sollicitude à son égard, puisque personne ne le réclame, alors qu’une dette a son créancier. Dans l’exécution, la dette passe en premier parce qu’elle est une obligation due, tandis que le legs est un don. {cite:tafsir-sharawi-khawatir-scan-vol-2 p. 2029}{cite:tafsir-sharawi-khawatir-scan-vol-2 p. 2033}
+## Ordre des testaments et des dettes
+Al-Shaarawi affirme qu'un testament est mentionné avant une dette dans un verset pour la maintenir, car il n'a aucun droit, tandis que la dette comporte des exigences qui exigent son droit. En pratique, la dette est priorisée parce qu'elle constitue un droit à la dette, et un testament est une contribution. {cite:tafsir-sharawi-khawatir-scan-vol-2 p. 2029}{cite:tafsir-sharawi-khawatir-scan-vol-2 p. 2033}
 
-## Le tiers et l’interdiction de nuire
-Il affirme que l’islam a fixé le legs au tiers afin que les héritiers ne soient pas lésés, et que les mots « sans nuire » signifient que le testateur ne doit pas avoir l’intention de porter préjudice à ses héritiers. {cite:tafsir-sharawi-khawatir-scan-vol-2 p. 2033}{cite:tafsir-sharawi-khawatir-scan-vol-2 p. 2034}
+## Une limite d'un tiers et aucun danger
+Al-Shaarawi mentionne que l'islam limite les testaments à seulement un tiers afin qu'aucun préjudice ne subisse les héritiers, et l'expression « inoffensif » signifie que le testateur n'a pas l'intention de nuire aux héritiers. {cite:tafsir-sharawi-khawatir-scan-vol-2 p. 2033}{cite:tafsir-sharawi-khawatir-scan-vol-2 p. 2034}
 
-## Une dette fictive
-Il décrit un homme qui reconnaît une dette inexistante afin de priver certains de ses proches. Un tribunal peut l’exécuter, dit-il, mais cela ne l’acquitte pas devant Dieu. {cite:tafsir-sharawi-khawatir-scan-vol-2 p. 2034}{cite:tafsir-sharawi-khawatir-scan-vol-2 p. 2035}
+## Fausse religion
+Al-Shaarawi a décrit le cas de quelqu'un qui a reconnu une dette injuste et a ainsi confisqué l'héritage de certains proches, et a dit que la décision du tribunal pouvait être confirmée par lui, mais qu'elle n'absolvait pas le propriétaire devant Dieu. {cite:tafsir-sharawi-khawatir-scan-vol-2 p. 2034}{cite:tafsir-sharawi-khawatir-scan-vol-2 p. 2035}
 
-## Non vérifié ici
-Aucune lecture académique de la limite du tiers ni de l’ordre d’exécution n’est exposée dans cette partie ; il en faut une, tirée d’une source nommée (needs_source).
+## Ce qui n'est pas montré ici
+Il n'existe pas d'avis académique sur la limite d'un tiers ou l'ordre de mise en œuvre présenté dans cette section ; cela nécessite des références spécifiques (needs_source).
 
-## Dans le programme al-Munjiyat d’Omar Abdelkafy
-Omar Abdelkafy exhorte à rédiger un testament, en disant qu’il ne concerne pas seulement l’argent : on doit y écrire qui lavera le défunt, qui l’enveloppera de son linceul et qui dirigera la prière sur lui ; il conclut par l’avertissement que celui qui le modifie après l’avoir entendu porte le péché de cette modification. {cite:assabile-omar-abdelkafy al-manjeyat/ep07 00:15:30} {cite:assabile-omar-abdelkafy al-manjeyat/ep07 00:16:00} {cite:assabile-omar-abdelkafy al-manjeyat/ep07 00:16:30}
+## Extrait du programme Al-Manjiyat (Omar Abdelkafi)
+Omar Abd al-Kafi encouragea la rédaction de testaments, affirmant que cela ne concernait pas seulement la richesse, mais incluait aussi qui les lavait, qui les couvrait et qui priait pour cela. Il conclut que quiconque le modifiait après l'avoir entendu n'était qu'un péché pour ceux qui le remplaçaient. {cite:assabile-omar-abdelkafy al-manjeyat/ep07 00:15:30} {cite:assabile-omar-abdelkafy al-manjeyat/ep07 00:16:00} {cite:assabile-omar-abdelkafy al-manjeyat/ep07 00:16:30}

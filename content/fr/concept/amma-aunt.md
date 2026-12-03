@@ -2,21 +2,17 @@
 id: concept/amma-aunt
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-concept-02-12
-  source: content/en/concept/amma-aunt.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/amma-aunt.md}
 ---
 ## Résumé
-’Amma désigne la sœur du père, et le mot couvre aussi la sœur du grand-père {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11844}.
+« Amma fait référence à la sœur du père, et ce mot couvre aussi la sœur du grand-père » {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11844}.
 
 ## Mariage
-Le mariage avec une tante est interdit par le sang et par l’allaitement, et une femme ne peut être épousée conjointement avec sa tante {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11844}.
+Le mariage avec une tante est interdit par le sang et l'allaitement, et une femme ne peut pas se marier conjointement avec sa tante {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11844}.
 
-## Héritage, garde et entretien
-Son héritage dépend de la question de savoir si les parents éloignés héritent ; son droit de garde vient après ceux qui ont un droit prioritaire ; son entretien fait l’objet d’un désaccord entre les écoles {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11844} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11845}.
+## Héritage, soins et pension alimentaire
+Son héritage dépend de l'héritage ou non de parents éloignés ; ses droits de garde viennent après ceux qui ont des droits prioritaires ; son maintien fait l'objet de désaccords entre écoles {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11844} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11845}.
 
 ## Pour aller plus loin
-La garde est traitée sous « hadana », l’entretien sous « nafaqa », et l’héritage sous « irth » {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11845}.
+La garde est traitée sous la « hadana, la pension alimentaire sous la « nafaqa » et l'héritage sous la « irth » {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11845}.

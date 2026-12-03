@@ -2,26 +2,21 @@
 id: concept/aliyun
 lang: fr
 source_lang: en
-translation_of: ar@cd9fd249a1bb564c4a700507f65d128619028314
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-concept-02-10
-  source: content/en/concept/aliyun.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/aliyun.md}
 ---
 
 ## Nature
-Certains l’appellent aliyun et d’autres alariyun. Les deux noms dérivent du caillage du lait, car la plante le fait cailler comme la présure. Ses feuilles et ses tiges ressemblent à celles de la plante appelée harinan ; sa floraison est blanche, tirant sur le jaune, fine, dense, abondante et agréablement parfumée. Elle pousse dans les fourrés et les bosquets. {cite:canon-ibn-sina-print-v1 p.621}
+Certaines personnes l'appellent Aliyun et d'autres Alarion, et les deux noms proviennent du congélation du lait car ils s'agglutinent comme des bouffons ; c'est une plante aux feuilles et brindilles, semblables aux feuilles et brindilles d'une plante appelée Harinan, produisant des fleurs blanches généralement jaunes, tendres, denses, riches et parfumées, qui poussent dans les arbustes et les vergers fruitiers {cite:canon-ibn-sina-print-v1 p.621}
 
-## Actions et propriétés
-Selon le livre, sa fleur, appliquée en cataplasme, est bénéfique en cas de jaillissement de sang. {cite:canon-ibn-sina-print-v1 p.621}
+## Verbes et propriétés
+Ses fleurs, utilisées comme compresses, sont bénéfiques contre les caillots sanguins {cite:canon-ibn-sina-print-v1 p.621}
 
 ## Plaies et ulcères
-De même, sa fleur et sa feuille seraient bénéfiques contre les brûlures dues au feu. {cite:canon-ibn-sina-print-v1 p.621}
+Ainsi que les bienfaits des fleurs et des feuilles brûlées par le feu {cite:canon-ibn-sina-print-v1 p.621}
 
 ## Articulations
-On la mêle parfois à un onguent de cire à l’huile de rose, que l’on tempère avec du sel jusqu’à ce qu’il blanchisse. Elle serait alors bénéfique contre la lassitude et les douleurs de l’épuisement. {cite:canon-ibn-sina-print-v1 p.621}
+Parfois mélangée à une pommade à base de cire à base d'huile de rose et du sel ajouté pour la blanchir, ce qui soulage la fatigue et la douleur liée à la fatigue {cite:canon-ibn-sina-print-v1 p.621}
 
-## Matrice, règles et désir (mention signalée du livre, réservée à la décision du fondateur)
-Le livre indique que sa racine réveille le désir de rapports sexuels. {cite:canon-ibn-sina-print-v1 p.621}
+## Utérus, menstruations et désir (étiqueté liste de livres, réservé pour la décision du fondateur)
+Ce livre mentionne ses racines dans l'excitation du désir sexuel {cite:canon-ibn-sina-print-v1 p.621}

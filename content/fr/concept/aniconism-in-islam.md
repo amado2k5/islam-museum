@@ -2,13 +2,17 @@
 id: concept/aniconism-in-islam
 lang: fr
 source_lang: en
-translation_of: ar@518d80ba0bb573c794d102d3a33f255257f1b6a8
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-concept-02-13
-  source: content/en/concept/aniconism-in-islam.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/aniconism-in-islam.md}
 ---
-## Vue d’ensemble
-Dans l’art islamique officiel, notamment dans le cadre du culte, on évite de représenter les êtres vivants. Ce principe a orienté l’évolution de l’art islamique vers la calligraphie et l’ornement. {cite:wikidata}
+## Vue d'ensemble
+L'entrée TDV İslâm Ansiklopedisi RESİM de Tuncay Başoğlu, dans le volume 34, traite de l'image et de la création d'images dans la langue et dans le droit. {cite:tdv-resim-aniconism RESİM} Il définit le resim comme une forme faite de ligne ou de peinture sur une surface plane de papier, de tissu ou de bois, et nomme son créateur ressâm. {cite:tdv-resim-aniconism RESİM} Il est dit que l'arabe classique utilisait davantage sûret et tasvîr que resim pour une image et pour la création d'images. {cite:tdv-resim-aniconism RESİM} Elle soutient que les religions divines considéraient généralement négativement la fabrication d'images et de statues, et que cela était étroitement lié à l'objectif de prévenir l'idolâtrie. {cite:tdv-resim-aniconism RESİM}
+
+## L'image entre texte et droit
+L'entrée rapporte qu'Ibn Abbas affirme que l'idolâtrie a commencé dans l'histoire humaine lorsque des statues ont été construites pour garder vivante la mémoire de personnes connues pour leurs bonnes actions. {cite:tdv-resim-aniconism RESİM} Il note que l'iconoclasme byzantin entre 726 et 843 ne permettait que des images d'objets inanimés tels que la croix et l'ornement végétal. {cite:tdv-resim-aniconism RESİM} Il est dit que le Prophète ordonna que les idoles à l'intérieur de la Ka'ba soient brisées et retirées après la conquête de La Mecque. {cite:tdv-resim-aniconism RESİM} Il qualifie le rapport qu'il a laissé une image de Jésus et Marie de faible, et dit que cela entre en conflit avec les rapports solides ainsi qu'avec sa position contre l'idolâtrie. {cite:tdv-resim-aniconism RESİM}
+
+## Les positions des juristes
+La majorité des érudits classiques considéraient la création d'images et de statues d'humains et d'animaux interdite, tout en permettant les plantes et les objets inanimés. {cite:tdv-resim-aniconism RESİM} Ils autorisaient des images d'humains et d'animaux sans tête, ou sur un tapis ou un coussin, non traités avec respect. {cite:tdv-resim-aniconism RESİM} Certains chercheurs, anciens et modernes, ont soutenu que les images et statues d'êtres vivants ne sont pas interdites, citant les mentions coraniques des statues de Salomon et de Jésus fabriquant un oiseau en argile, qui sont rapportées sans désapprobation. {cite:tdv-resim-aniconism RESİM} La majorité, qui estimait que ces versets ne pouvaient servir de preuve d'autorisation, répondit que le mot tamathil dans le verset sur Salomon pouvait signifier des statues de choses inanimées et que l'acte de Jésus était un miracle propre à un prophète. {cite:tdv-resim-aniconism RESİM} L'entrée rapporte une discussion moderne sur la photographie, l'opinion dominante étant qu'elle est permise parce qu'une photographie ne peut être comparée à un dessin. {cite:tdv-resim-aniconism RESİM}
+
+## L'effet de l'interdiction sur l'art
+L'entrée rapporte la vision orientaliste selon laquelle la prohibition est née d'une influence iconoclaste juive, chrétienne ou byzantine à partir de la fin du IIe ou du VIIIe siècle. {cite:tdv-resim-aniconism RESİM} L'entrée elle-même critique cette vision : elle juge plus raisonnable d'attribuer l'iconoclasme byzantin aux chrétiens, perdant du terrain et du territoire devant les musulmans, étant influencés par eux, et elle indique que les rapports montrent que les Compagnons ont veillé à ne pas inclure d'images d'êtres vivants dans leurs bâtiments, villes et biens. {cite:tdv-resim-aniconism RESİM} Elle affirme que l'interdiction a orienté l'art musulman vers [[concept/islamic-calligraphy|Calligraphie islamique]], illumination et marblé. {cite:tdv-resim-aniconism RESİM}

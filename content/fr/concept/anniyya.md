@@ -2,18 +2,14 @@
 id: concept/anniyya
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-concept-02-13
-  source: content/en/concept/anniyya.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/anniyya.md}
 ---
-## Vue d’ensemble
-Anniyya est un terme abstrait formé à partir de la conjonction 'an ou 'anna, « que ». C’est la traduction littérale du to hoti esti d’Aristote, « le fait qu’une chose est », autrement dit son « fait d’être ». {cite:encyclopaedia-of-islam-2 vol. 1 p. 537}
+## Vue d'ensemble
+Le mot « ani » est simplement un terme dérivé de la combinaison de « an » ou « i », qui signifie « cela », une traduction littérale de l'expression d'Aristote « que ça existe », ce qui signifie que quelque chose existe, et son équivalent est ce qui est. {cite:encyclopaedia-of-islam-2 vol. 1 p. 537}
 
-## Chez Aristote et dans les traductions arabes
-Aristote emploie le terme dans les Seconds Analytiques (II, 1), où sa distinction entre le fait qu’une chose est et ce qu’elle est se trouve à l’origine du débat ultérieur sur l’existentia et l’essentia. Dans la philosophie musulmane, le sens principal d’anniyya est existentia : l’existence réelle d’un individu, par opposition à l’essentia, sa nature, appelée mahiyya (quidditas). Dans le Maqasid al-falasifa, al-Ghazali emploie les deux termes pour exposer la doctrine selon laquelle, en Dieu, l’existence et l’essence ne font qu’un. Anniyya a également servi à désigner l’être non existentiel : la traduction arabe du livre IX de la Métaphysique l’emploie pour rendre l’être du vrai et du faux ; dans la Théologie d’Aristote, d’inspiration néoplatonicienne, ainsi que dans le Liber de causis, la catégorie de l’être est rendue par anniyya et l’identité par huwiyya. {cite:encyclopaedia-of-islam-2 vol. 1 p. 537-538}
+## Selon Aristote et la traduction arabe
+Aristote utilisa ce terme dans sa « Seconde Analyse » (II.1), et la différence réside entre l'existence d'un objet et la question de savoir quelle est l'origine de la prochaine discussion sur l'existence et l'essence. Sa signification la plus importante pour les philosophes musulmans est l'existence réelle d'un objet particulier, par opposition à l'essence. Al-Ghazali utilisa ces deux termes dans « Maqasid al-Falasifah » pour expliquer leur doctrine de l'unité de l'existence et de l'essence en Dieu. L'éternité est également utilisée pour l'existence qui n'existe pas : la traduction de « Métaphysique » (Neuvième Livre) exprime l'existence de la vérité et du faux, et dans « L'Éthologie d'Aristote » et le « Livre de la Pure Bonté », le concept d'existence est traduit par égoïsme, et l'identité comme identité. {cite:encyclopaedia-of-islam-2 vol. 1 p. 537-538}
 
-## Dérivations
-La dérivation fantaisiste d’anniyya à partir d’ana, « je », proposée par certains mystiques persans et des chercheurs modernes, ne tient pas sur le plan grammatical. Avicenne emploie souvent le terme, qui ne figure toutefois ni dans le Tahafut d’al-Ghazali ni dans le Tahafut al-tahafut d’Averroès. {cite:encyclopaedia-of-islam-2 vol. 1 p. 538}
+## Déclin
+La dérivation imaginaire de « moi » à partir de « je », telle qu'elle l'affirment certains mystiques persans et certains chercheurs européens modernes, est grammaticalement incorrecte. Ibn Sina utilisait souvent ce terme, mais il n'apparaît pas dans « L'Incohérence des philosophes » d'Al-Ghazali ni dans « L'Incohérence de l'incohérence » d'Ibn Rushd. {cite:encyclopaedia-of-islam-2 vol. 1 p. 538}

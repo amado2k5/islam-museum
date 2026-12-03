@@ -2,15 +2,11 @@
 id: concept/asbab-al-ikhtilaj
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-concept-03
-  source: content/en/concept/asbab-al-ikhtilaj.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/asbab-al-ikhtilaj.md}
 ---
-## Faculté, matière et événements psychiques
-Les causes de l’ikhtilaj sont une faculté refroidie et une matière humide ; l’ikhtilaj naît souvent d’événements psychiques, surtout la joie, mais aussi le chagrin, la colère et d’autres états semblables, car le mouvement de l’esprit peut dissoudre les matières en vents {cite:canon-ibn-sina-print-v2 p.160}
+## Activités du corps professoral, matières et spiritualité
+La cause du mélange réside dans le pouvoir refroidisseur et les substances humidifiantes ; le mélange découle souvent d'événements psychologiques, notamment d'excitation, mais aussi de tristesse, de colère et de situations similaires, car le mouvement de l'esprit peut dissoudre la matière emportée par le vent {cite:canon-ibn-sina-print-v2 p.160}
 
-## Ce qu’il annonce
-Généralisé à tout le corps, il annonce l’apoplexie ou le tétanos ; persistant aux tempes, il annonce la mélancolie ; persistant au visage, il annonce la paralysie faciale ; et le tressaillement de la paupière peut être suivi d’un gonflement du diaphragme, dont il constitue une des conséquences {cite:canon-ibn-sina-print-v2 p.160}
+## Ce qui a été annoncé
+Si le corps vieillit, cela indique un AVC ou un tétanos ; persistant dans les tempes, indiquant une dépression ; persistant au niveau du visage, et indiquant une paralysie faciale ; les tressaillements des paupières peuvent être suivis d'un gonflement du diaphragme, qui en est l'une des conséquences {cite:canon-ibn-sina-print-v2 p.160}

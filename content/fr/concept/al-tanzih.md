@@ -2,24 +2,23 @@
 id: concept/al-tanzih
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-concept-02-06
-  source: content/en/concept/al-tanzih.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/al-tanzih.md}
 ---
-## Vue d’ensemble
-Al-Sha'rawi soutient que Dieu ne ressemble en rien à ses créatures, ni par son essence, ni par ses attributs, ni par ses actes. Cela exclut aussi qu’il ait une descendance. {cite:tafsir-sharawi-khawatir-scan-pp-501-1000 p.547}
+## Résumé
+Al-Shaarawi affirme qu'Allah est exempt de la similitude de Sa création en essence, en attributs et en actions, y compris la transcendance de la lignée. {cite:tafsir-sharawi-khawatir-scan-pp-501-1000 p.547}
 
-## L’argument du besoin
-On cherche à avoir un fils, dit al-Sha'rawi, pour perpétuer son espèce, pour avoir une aide ou pour assurer sa vie. Dieu est vivant de toute éternité et n’a aucun de ces besoins. Le monde n’ayant pas changé avec le fils allégué, Dieu n’en tire aucun surcroît de perfection. {cite:tafsir-sharawi-khawatir-scan-pp-501-1000 p.547} {cite:tafsir-sharawi-khawatir-scan-pp-501-1000 p.548}
+## Hajja Hajjah
+Al-Shaarawi croyait que les enfants sont enlevés pour la survie de l'espèce, pour aider ou assurer la vie. Dieu vit pour toujours et n'a pas besoin de tout cela, et l'univers ne change pas avec l'existence du supposé enfant, donc Dieu n'améliore pas la perfection de l'enfant. {cite:tafsir-sharawi-khawatir-scan-pp-501-1000 p.547} {cite:tafsir-sharawi-khawatir-scan-pp-501-1000 p.548}
 
-## Une créature ou un dieu
-Un fils serait soit une créature, et ne serait donc pas un dieu, soit un dieu, et il y aurait alors plusieurs dieux. Puisque tout ce qui est dans les cieux et sur la terre appartient à Dieu, il ne peut avoir de fils de même nature que lui : celui qui crée ne produit rien de même nature que lui-même. {cite:tafsir-sharawi-khawatir-scan-pp-501-1000 p.547} {cite:tafsir-sharawi-khawatir-scan-pp-501-1000 p.548}
+## Le garçon est une créature ou un dieu
+Al-Shaarawi a dit que si un enfant est créé, il n'est pas un dieu, et s'il est un dieu, alors les dieux sont trois, pas un seul. Il a soutenu que la propriété par Dieu de tout ce qui se trouve dans les cieux et sur la terre est contraire à celle d'un tel enfant, car l'acteur n'a rien de ce genre. {cite:tafsir-sharawi-khawatir-scan-pp-501-1000 p.547} {cite:tafsir-sharawi-khawatir-scan-pp-501-1000 p.548}
 
-## Limites de cette section
-Cette section ne présente que le point de vue d’al-Sha'rawi, d’après ces pages. Les réponses classiques des exégètes et des théologiens, les travaux universitaires sur l’histoire de cette affirmation chez les Gens du Livre et les autres points de vue n’y figurent pas encore.
+## Limitations de ce lot
+Cette section ne présente que les déclarations d'Al-Shaarawi dans ces pages, ainsi que les avis des commentateurs et théologiens qui rejettent l'attribution des enfants à Dieu, ainsi que des opinions académiques sur l'histoire de l'attribution parmi les Peuples du Livre, et d'autres opinions qui n'ont pas été incluses. {cite:tafsir-sharawi-khawatir-scan-pp-501-1000 p.548}
 
-## Dans The Oxford Dictionary of Islam
-Le tanzih, doctrine de la transcendance divine, tient Dieu pour absolument singulier, sans ressemblance avec quoi que ce soit de créé. Il fonde le rejet de l’anthropomorphisme. La notice rapporte la lecture soufie : le croyant doit se défaire de toute image et de toute notion préalable de Dieu pour que l’expérience mystique puisse le lui dévoiler. Liée au tawhid, cette doctrine a nourri au XVIIIe siècle un mouvement soufi vers l’union avec l’esprit de Muhammad plutôt qu’avec Dieu, l’union de deux êtres dissemblables étant jugée impossible. Certains mystiques antérieurs avaient néanmoins admis une telle communion en raison du rapport entre Créateur et créature. {cite:oxford-dictionary-of-islam e2333}
+## Dans le Oxford Dictionary of Islam
+La transcendance, la doctrine de la transcendance de Dieu, fait de Dieu un seul sans égal, différent de tout ce qui a été créé ; c'est le fondement de l'interdiction d'égaliser les choses. L'introduction mentionne une lecture soufie : les croyants doivent se libérer de toute image et conception antérieures de Dieu afin d'être exprimés par des goûts subtils. Étroitement lié au monothéisme, ce credo déclencha la tendance soufie du XVIIIe siècle à s'unir à l'esprit de Muhammad plutôt qu'à Dieu — car il était impossible d'unir le différent en eux-mêmes — bien que certains soufis précoces aient permis une telle unité pour la relation exclusive entre le Créateur et le créé. {cite:oxford-dictionary-of-islam e2333}
+
+## Dans l'Encyclopédie du contenu islamique
+La carte précise dans sa brève définition : « Éviter le conjoint et les parents est une condition indispensable à l'unité, à la perfection et à la richesse de Dieu. » {cite:islamenc 115/35803}
