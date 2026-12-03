@@ -2,17 +2,18 @@
 id: listing/ziraat-katilim
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/listing/ziraat-katilim.md}
 ---
 
-## Summary
-Ziraat Katılım is a public participation bank in Turkey, founded on 12 May 2015 and owned by the Turkey Wealth Fund. {cite:wikipedia-ziraat-katilim-en} It belongs to the Ziraat Finance Group, which includes Turkey's largest bank by branches and assets. {cite:wikipedia-ziraat-katilim-en}
+## Ringkasan
+Visit Katılım adalah bank publik di Turki, didirikan pada 12 Mei 2015, dan dimiliki oleh Turkish Wealth Fund. {cite:wikipedia-ziraat-katilim-en} Bank ini termasuk dalam Zraat Financial Group, yang mencakup bank terbesar di Turki dalam hal cabang dan aset. {cite:wikipedia-ziraat-katilim-en}
 
-## Opening
-Its official opening ceremony was held on 29 May 2015 with the President of Turkey, and the first account was opened for President Erdoğan. {cite:wikipedia-ziraat-katilim-en}
+## Pembukaan
+Upacara pembukaan resmi diadakan pada 29 Mei 2015 bersama Presiden Turki, dan rekening pertama dibuka untuk Presiden Erdoğan. {cite:wikipedia-ziraat-katilim-en}
 
-## Licences
-It holds Islamic banking licences for profit-and-loss sharing, consumer finance and credit cards. {cite:wikipedia-ziraat-katilim-en}
+## Lisensi
+Mereka memegang lisensi perbankan Islam untuk pembagian keuntungan dan rugi, pembiayaan konsumen, dan kartu kredit. {cite:wikipedia-ziraat-katilim-en}
 
-## References
-- English Wikipedia, "Ziraat Katılım", revision 1326530333. {cite:wikipedia-ziraat-katilim-en}
+## Referensi
+- Wikipedia Bahasa Inggris, "Visit Catillium," 1326530333 ulasan. {cite:wikipedia-ziraat-katilim-en}

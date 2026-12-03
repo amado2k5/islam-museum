@@ -2,21 +2,21 @@
 id: object/qasa-sahn-hindi
 lang: en
 source_lang: ar
-translators: ["Devin subagent (prose-gaps object-24), draft translation"]
-status: { review: draft }
-provenance: { generated_by: "Devin subagent (prose-gaps object-24)", model: "Devin", run: devin-object-24, source: "Footed Bowl and Plate, India, first half 18th c.; Metropolitan Museum of Art 2000.490a,b; Met Open Access API" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/object/qasa-sahn-hindi.md}
 ---
 ## Overview
-A footed glass bowl with a plate, decorated with fired silver and gold, from India, dated to the first half of the 18th century; held in the Metropolitan Museum of Art, New York, under accession 2000.490a, b {cite:met-open-access}.
+Sebuah wadah kaca dengan cuping dan pelat, dihiasi dengan perak terbakar dan emas, dari India, bertanggal 'paruh pertama abad ke-18'; disimpan di Metropolitan Museum of Art di New York dengan nomor pelestarian 2000.490a, b {cite:met-open-access}.
 
 ## Description
-The Met record titles the piece "Footed Bowl and Plate", gives its objectName "Bowl and dish", classification "Glass" — not "Ceramics" — department "Islamic Art", date "first half 18th century" and country "India" {cite:met-open-access}.
+Metropolitan Register mencatat karya ini sebagai "Footed Bowl and Plate," jenisnya adalah "Bowl and dish," klasifikasinya adalah "Kaca" bukan "Keramik," bagiannya adalah "Seni Islam," tanggalnya "paruh pertama abad ke-18," dan negaranya adalah "India" (India) {cite:met-open-access}.
 
-The medium reads "Glass, opalescent white; blown, bowl with applied stem and blown applied foot, fired silver and gold decoration"; the dimensions are "Bowl - H. 4 3/4 in. (12.1 cm) W. 8 in. (20.3 cm); Dish - Diam. 10 in. (25.4 cm)" {cite:met-open-access}.
+Bahan dicatat sebagai 'Kaca, putih opalesen; ditiup, mangkuk dengan batang yang diaplikasikan dan kaki yang ditiup, hiasan perak dan emas yang dipanggang'; dan ukurannya adalah 'Mangkuk - T. 4 3/4 in. (12,1 cm) W. 8 in. (20,3 cm); Piring - Diameter 10 in. (25,4 cm) » (Mangkuk: tinggi 4 3/4 inci (12,1 cm) dan lebar 8 inci (20,3 cm); mangkuk: diameter 10 inci (25,4 cm)) {cite:met-open-access}.
 
-## Background
-The credit line reads "Purchase, Cynthia Hazen Polsky and Leon B. Polsky Fund and The Annenberg Foundation Gift, 2000" and the repository is "Metropolitan Museum of Art, New York, NY" {cite:met-open-access}. The only recorded tag is "Flowers" {cite:met-open-access}.
+## Latar Belakang
+Baris dedikasi "Purchase, Cynthia Hazen Polsky and Leon B. Polsky Fund and The Annenberg Foundation Gift, 2000" (pembelian, Cynthia Hazen Polsky Fund and Leon B. Polsky Fund dan The Annenberg Foundation gift, 2000), dan referensi museum "Metropolitan Museum of Art, New York, NY" (Metropolitan Museum of Art, New York) {cite:met-open-access}. Satu-satunya hashtag yang terdaftar adalah "Bunga" {cite:met-open-access}.
 
 ## Curatorial notes
-- Source read: the museum's open-access record for object 2000.490a, b via its API.
-- **Classification note:** the data record's `kind` is `glass`, matching the Met's "Glass" typing; the piece is not ceramic although it is filed among the bowls. The museum record exposes no object description and no maker name.
+- Sumber yang dapat dibaca: Rekor Open Museum untuk karya 2000.490a, b melalui API.
+- **Catatan Klasifikasi:** Klasifikasi `kind` Di log data `glass` (Kaca) sesuai dengan Register Metropolitan "Kaca"; karya ini bukan keramik meskipun kotak ada di Folder Gerabah. Catatan museum tidak memuat deskripsi narasi atau nama pembuatnya.

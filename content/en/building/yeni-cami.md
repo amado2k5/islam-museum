@@ -2,21 +2,22 @@
 id: building/yeni-cami
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/building/yeni-cami.md}
 ---
 
 ## Summary
-Yeni Cami — more correctly the New Mosque of the Valide Sultan — dominates Eminönü at the old-city end of the Galata Bridge; it was built in two phases some six decades apart, each sponsored by a valide sultan {cite:freely-ottoman-architecture-2011 p.349}.
+Masjid Baru (Masjid Yeni) — yang lebih tepat disebut Masjid Baru Ibu Sultan — mengendalikan lingkungan Aminonu di ujung Jembatan Galata; dibangun dalam dua tahap yang dipisahkan sekitar enam dekade, disponsori oleh dua ibu Sultan yang berbeda {cite:freely-ottoman-architecture-2011 p.349}.
 
-## Two building campaigns
-The first phase began in 1597 under valide sultan Safiye, mother of Mehmet III, who appointed Davut Ağa as architect, succeeded after his death by Dalğıç Ahmet Çavuş until 1603; Safiye meanwhile expropriated and demolished site buildings — including a Karaite Jewish quarter (its people resettled at Hasköy) and the old Venetian concession — while Saray factions criticised the enormous cost {cite:freely-ottoman-architecture-2011 p.350}. Mehmet III died in December 1603, Safiye was relegated to the Old Palace, and work stopped; the half-built mosque decayed for more than half a century until valide sultan Turhan Hadice, mother of Mehmet IV, visited the ruins in 1661 and resolved to rebuild it. Completed in 1665, it was dedicated on 31 October in a ceremony attended by the sultan, grand vezir Köprülü Fazıl Ahmet Pasha and the French ambassador {cite:freely-ottoman-architecture-2011 p.351-352}.
+## Fase Konstruksi
+Fase pertama dimulai pada tahun 1597 M di bawah dukungan ibu Sultan Safiya, ibu Mehmed III, yang menunjuk Dawud Agha sebagai arsitek dan setelah kematiannya digantikan oleh Dalghaj Ahmed Jawush hingga tahun 1603 M; Safiya mulai menyita dan merobohkan bangunan untuk memperluas lokasi masjid — termasuk kawasan Yahudi (dari Quraisy yang pindah ke Haskoy) dan konsesi Venesia lama — dan beberapa orang di istana mengkritik pengeluaran besarnya {cite:freely-ottoman-architecture-2011 p.350}. Mehmed III meninggal pada Desember 1603, sehingga Safiya diasingkan ke prasasti lama, dan pekerjaan dihentikan. Pembangunan tetap setengah jadi dan mundur selama lebih dari setengah abad sampai Sultan Turkhan Khadija, ibu Mehmed IV, datang pada tahun 1661 M, melihat reruntuhan tersebut, dan memutuskan untuk membangunnya kembali; bangunan ini selesai pada tahun 1665 M dan diresmikan dalam sebuah upacara yang dihadiri oleh Sultan, Wazir Agung Koprulu Fadil Ahmed Pasha, dan duta besar Prancis {cite:freely-ottoman-architecture-2011 p.351-352}.
 
-## Mosque and dependencies
-The mosque's plan replicates Sinan's Şehzade: cruciform with semidomes on both axes, corner cupolas, octagonal turrets over the four great piers, and a dome 17.5 metres across rising 36 metres {cite:freely-ottoman-architecture-2011 p.353}. Dependencies include the Mısır Çarşısı (Spice Bazaar) — so named because endowed with Cairo imposts — the founder's türbe holding Turhan Hadice, Mehmet IV and five later sultans, a sebil, Ahmet III's 1725 library, and the muvakkithane that Mahmut II converted in 1813 into the mosque astronomer's house for regulating prayer times {cite:freely-ottoman-architecture-2011 p.354-356}.
+## Masjid dan aneks-aneksnya
+Denah masjid ini adalah replika Masjid Shahzadeh Sinan: sebuah salib dengan setengah kubah di sumbu, empat kubah kecil di sudut-sudutnya, delapan menara di atas penyangga, dan kubah dengan diameter 17,5 meter serta tinggi 36 meter. {cite:freely-ottoman-architecture-2011 p.353}. Di antara afiliasi perguruan tinggi ini adalah: Souq Misr (Pasar Rempah) — dinamai karena dibebankan pajak Kairo — dan tanah institusi yang mencakup Torkhan Khadija, putranya Mehmed IV, lima sultan berikutnya, sebuah sabil, perpustakaan Ahmed III pada tahun 1725, dan bangunan Mowafaqit yang diubah Mahmoud II pada tahun 1813 menjadi rumah tambang yang mengatur waktu salat {cite:freely-ottoman-architecture-2011 p.354-356}.
 
 ## For young visitors
-The "New Mosque" isn't new: a powerful sultana started it in 1597, it sat half-built for sixty years, then another sultana finished it — and beside it still sits the famous Spice Bazaar.
+'Masjid Baru' bukanlah hal baru: dibangun oleh seorang sultan kuat pada tahun 1597 dan setengah dari bangunannya berhenti selama enam puluh tahun hingga sultana lain menyelesaikannya — dan kini menjadi pasar rempah yang terkenal.
 
 ## Curatorial notes
-- Source read: Freely, *A History of Ottoman Architecture* (2011), pp. 349–356 (Yeni Cami chapter: history, courtyard, interior, Spice Bazaar, türbe, sebil).
-- Record created in this batch.
+- Sumber bacaan: Freely, A History of Ottoman Architecture (2011), hlm. 349-356 (Bab: Yeni Cami: History, Courtyard, Interior, Souq Misr, Turba, Al-Sabeel).
+- Sebuah kartu dibuat dalam batch ini.

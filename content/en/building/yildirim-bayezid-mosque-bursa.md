@@ -2,18 +2,19 @@
 id: building/yildirim-bayezid-mosque-bursa
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/building/yildirim-bayezid-mosque-bursa.md}
 ---
 
 ## Summary
-The imperial külliye of Yıldırım Beyazit Cami was built in 1390–6 by Beyazid I on a hilltop east of Bursa's centre {cite:freely-ottoman-architecture-2011 p.56}. Badly damaged in the 1855 earthquake and repaired in 1878 and 1948, it lost both minarets — one in 1855 and one in 1949 — whose bases remain at the north-east and north-west corners {cite:freely-ottoman-architecture-2011 p.56}. Of the original külliye only the mosque, one of the two medreses and the türbe survive {cite:freely-ottoman-architecture-2011 p.56}.
+Yildirim Bayezid College dibangun antara tahun 1390–1396 M di sebuah bukit di sebelah timur pusat Bursa {cite:freely-ottoman-architecture-2011 p.56}. Menara ini rusak parah akibat gempa tahun 1855 dan diperbaiki dua kali pada tahun 1878 dan 1948. Dua menara masjidnya — satu dalam gempa dan satu lagi pada tahun 1949 — hilang, dan dasarnya tetap berada di sudut utara {cite:freely-ottoman-architecture-2011 p.56}. Saat ini, hanya masjid, salah satu dari dua sekolah, dan tanah yang tersisa dari perguruan tinggi asli. {cite:freely-ottoman-architecture-2011 p.56}.
 
-## Architecture
-The façade is handsome marble and cut stone; a five-domed porch leads through a domed vestibule to a cross-axial interior flanked by zaviyes with flat-topped cross-vaults, fireplaces and storage niches {cite:freely-ottoman-architecture-2011 p.56}. The main eyvan is framed by a 'Bursa arch' — a shallow bow-flattened arch like a drawn Turkish bow — the first appearance of this form in Ottoman architecture after Seljuk precedents {cite:freely-ottoman-architecture-2011 p.56}. Below the mosque stand the medrese with its twenty cells and the domed-cube türbe; Beyazit was buried there only in 1406, when his son Çelebi Mehmet recovered his remains {cite:freely-ottoman-architecture-2011 p.57}.
+## Arsitektur
+Fasad masjid terbuat dari marmer dan batu potong mengkilap, didahului oleh arcade berkubah lima sisi, dan denah interiornya bergaya iwan tegak lurus dengan dua sudut (Darwish Corner) dengan kubah bersilang datar dan perapian {cite:freely-ottoman-architecture-2011 p.56}. Iwan utama dibingkai oleh 'lengkungan Bursa'—lengkungan rendah dan datar di bagian atas yang menyerupai lengkungan pemanah Turki yang tegang—menandai kemunculan pertama lengkungan ini dalam arsitektur Ottoman setelah contoh Seljuk {cite:freely-ottoman-architecture-2011 p.56}. Di utara masjid terdapat sekolah dua puluh ruangan dan tanah kubus berkubah; Bayezid baru dimakamkan di sana pada tahun 1406 M, ketika putranya Çelebi Mehmet mengembalikan jenazahnya ke Bursa {cite:freely-ottoman-architecture-2011 p.57}.
 
 ## For young visitors
-The mosque of Sultan 'Thunderbolt' lost its minarets in an earthquake and a fire — and it introduced a new arch named after its city, Bursa.
+Masjid Sultan 'Al-Sa'iqa' kehilangan menara-menaranya akibat gempa bumi dan kebakaran, dan muncul jenis lengkungan baru di sana, dinamai sesuai kota miliknya, Bursa.
 
 ## Curatorial notes
-- Source read: Freely, *A History of Ottoman Architecture* (2011), pp. 56–57 (Yıldırım Beyazit Cami).
-- Record created in this batch.
+- المصدر المقروء: Freely, A History of Ottoman Architecture (2011)، ص56-57 (Yıldırım Beyazit Cami).
+- Sebuah kartu dibuat dalam batch ini.

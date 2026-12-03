@@ -2,21 +2,15 @@
 id: object/anonymous-baghdad-quran
 lang: en
 source_lang: ar
-translators: ["Claude Code (OCR-harvest worker I), claude-opus-5-5"]
-status:
-  review: published
-provenance:
-  generated_by: "Claude Code (OCR-harvest worker I)"
-  model: claude-opus-5-5
-  run: ocr-harvest-2026-11-04
-  source: "source/ekhtiar-how-to-read-islamic-calligraphy-2018 scan pp. 26, 37"
-  translator_of: content/ar/object/anonymous-baghdad-quran.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/object/anonymous-baghdad-quran.md}
 ---
-## Summary
-The "Anonymous Baghdad Qur'an" is the name given to a large thirty-part Qur'an produced at [[place/baghdad|Baghdad]] in 707 AH/1307–8 CE; The Met holds its colophon folio, written in [[concept/muhaqqaq-script|muhaqqaq]]. {cite:ekhtiar-how-to-read-islamic-calligraphy-2018 p. 37}
+## Ringkasan
+"Mushaf Baghdad yang Tidak Dikenal" adalah nama yang diberikan untuk sebuah Al-Qur'an besar dalam tiga puluh jilid yang selesai pada tahun [[place/baghdad|Baghdad]] pada tahun 707 H / 1307–1308 M, dan di Museum Metropolitan terdapat segelnya yang terukir dengan [[concept/muhaqqaq-script|Penyelidik]]. {cite:ekhtiar-how-to-read-islamic-calligraphy-2018 p. 37}
 
-## Its makers
-The calligrapher was [[person/ahmad-al-suhrawardi|Ahmad ibn al-Suhrawardi al-Bakri]], pupil of [[person/yaqut-al-mustasimi|Yaqut al-Musta'simi]], known for many luxurious Qur'ans and for designing inscriptions for buildings in Baghdad; this is his best-known work. The illuminator was Muhammad ibn Aybak ibn Abdallah. {cite:ekhtiar-how-to-read-islamic-calligraphy-2018 p. 37} Maryam Ekhtiar names Ahmad ibn al-Suhrawardi as the most notable of Yaqut's pupils and the colophon, which carries his name, as a fine example of his hand. {cite:ekhtiar-how-to-read-islamic-calligraphy-2018 p. 26}
+## Pembuat
+Penulis [[person/ahmad-al-suhrawardi|Ahmad ibn al-Suhrawardi al-Bakri]], mahasiswa [[person/yaqut-al-mustasimi|Yaqut al-Musta'simi]], dikenal karena menyalin banyak Al-Qur'an yang indah dan merancang prasasti untuk bangunan di Baghdad, dan Al-Qur'an ini adalah karya terkenalnya. Sekolahnya adalah Muhammad ibn Aybak ibn Abdullah. {cite:ekhtiar-how-to-read-islamic-calligraphy-2018 p. 37} Maryam menganggap pilihan Ahmad ibn al-Suhrawardi sebagai yang paling menonjol di jalur mereka adalah Yaqut, dan menggambarkan kesimpulan itu sebagai contoh tulisan tangannya yang indah, dengan namanya di dalamnya. {cite:ekhtiar-how-to-read-islamic-calligraphy-2018 p. 26}
 
-## Patron
-Made under the [[polity/ilkhanate|Ilkhanids]], the lavish Qur'an was, the author suggests, possibly commissioned by the ruler or a statesman of the time — perhaps the sultan (she names [[person/ghazan-khan|Ghazan]] and Uljaitu) or one of his viziers, possibly [[person/rashid-al-din-hamadani|Rashid al-Din]]; hence it remains "anonymous". {cite:ekhtiar-how-to-read-islamic-calligraphy-2018 p. 37}
+## Siapa pun yang memesannya
+Ketika itu tercapai dalam perjanjian [[polity/ilkhanate|Al-Ilkhani]], penulis menyarankan bahwa perintah ini diperintahkan oleh penguasa pada masa itu atau seorang negarawan, mungkin Sultan (dan disebutkan [[person/ghazan-khan|Ghazan]] dan Oljeitu) atau salah satu menterinya, dan mungkin [[person/rashid-al-din-hamadani|Rashid al-Din]]; oleh karena itu namanya tetap "The Unknown." {cite:ekhtiar-how-to-read-islamic-calligraphy-2018 p. 37}

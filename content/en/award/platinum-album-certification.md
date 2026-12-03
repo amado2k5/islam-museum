@@ -2,14 +2,15 @@
 id: award/platinum-album-certification
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/award/platinum-album-certification.md}
 ---
 
-## Summary
-A platinum album certification is a sales certification given by record companies or a country's music-industry body to an album that reached a set sales threshold there, in as many degrees as there are thresholds (platinum once, or many times over). The museum uses this general record to file each album's certification among its honours with the territory, the certifying body and the date as the sources state them. {cite:wikipedia-thank-you-allah-en}
+## Ringkasan
+Sertifikat Album Platinum adalah sertifikat penjualan yang diberikan oleh perusahaan rekaman atau badan industri musik di suatu negara untuk album yang telah mencapai ambang penjualan tertentu, dengan beberapa peringkat (platinum sekali, atau beberapa kali). Museum menggunakan register publik ini untuk mencatat sertifikat setiap album di bagian penghargaan dengan negara, entitas pemberi, dan tanggal yang disebutkan dalam sumber. {cite:wikipedia-thank-you-allah-en}
 
-## How the museum records it
-The sales figures behind a certification are attributed to whoever announced them, not fixed museum facts: [[work/thank-you-allah-maher-zain|Thank You Allah]], for example, was certified eight times platinum in Malaysia by January 2011, which the Arabic article credits to Warner Music Malaysia, and twenty times in Indonesia by June 2016 with sales above 300,000 copies, according to press reports cited by the English article. {cite:wikipedia-thank-you-allah-en} {cite:wikipedia-thank-you-allah-ar}
+## Bagaimana museum mencatatnya
+Angka penjualan di balik sertifikat tersebut adalah angka yang dikaitkan dengan orang yang mengumumkannya, bukan fakta yang dibuktikan oleh museum: album [[work/thank-you-allah-maher-zain|"Terima kasih, ya Tuhan."]] Sebagai contoh, pada Januari 2011, delapan sertifikasi platinum diterima di Malaysia, yang menurut artikel Arab tersebut diberikan kepada Warner Music Malaysia, dan dua puluh di Indonesia pada Juni 2016, dengan penjualan melebihi 300.000 kopi, menurut laporan pers yang dikutip oleh artikel berbahasa Inggris tersebut. {cite:wikipedia-thank-you-allah-en} {cite:wikipedia-thank-you-allah-ar}
 
-## References
-- The English and Arabic Wikipedia articles on the album Thank You Allah. {cite:wikipedia-thank-you-allah-en} {cite:wikipedia-thank-you-allah-ar}
+## Referensi
+- Artikel Wikipedia bahasa Inggris dan Arab tentang album "Thank You, O God." {cite:wikipedia-thank-you-allah-en} {cite:wikipedia-thank-you-allah-ar}

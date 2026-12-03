@@ -2,21 +2,15 @@
 id: object/iskandar-sultan-miscellany-bl-add-27261
 lang: en
 source_lang: ar
-translators: ["Claude Code (OCR-harvest worker I), claude-opus-5-5"]
-status:
-  review: published
-provenance:
-  generated_by: "Claude Code (OCR-harvest worker I)"
-  model: claude-opus-5-5
-  run: ocr-harvest-2026-11-04
-  source: "source/titley-persian-miniature-painting-1983 scan pp. 222–224, 233"
-  translator_of: content/ar/object/iskandar-sultan-miscellany-bl-add-27261.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/object/iskandar-sultan-miscellany-bl-add-27261.md}
 ---
-## Summary
-The Iskandar Sultan miscellany is a small-format manuscript made for him at [[place/shiraz|Shiraz]] around 1410–11, when his academy was at its height; it is in the British Library as Add. 27261. {cite:titley-persian-miniature-painting-1983 p. 222} {cite:titley-persian-miniature-painting-1983 p. 233} Norah Titley says Iskandar Sultan's illuminators were then unsurpassed in inventive design and in the use of colour and gold. {cite:titley-persian-miniature-painting-1983 p. 233}
+## Ringkasan
+Koleksi Iskandar Sultan adalah naskah kecil yang dibuat untuknya pada tahun [[place/shiraz|Shiraz]] Sekitar tahun 1410–1411 M, ketika koleksinya mencapai puncaknya, karya ini disimpan di Perpustakaan Inggris di bawah Add. 27261. {cite:titley-persian-miniature-painting-1983 p. 222} {cite:titley-persian-miniature-painting-1983 p. 233} Nora Titley mengatakan bahwa figur dekoratif Iskender Sultan pada masa itu belum tertandingi dalam desain, warna, dan emas. {cite:titley-persian-miniature-painting-1983 p. 233}
 
-## Its borders
-The borders of some pages hold small, lightly painted drawings of subjects from the Shahnama and Nizami — warriors fighting, Khusraw watching Shirin — far outnumbered by varied geometric and arabesque motifs. {cite:titley-persian-miniature-painting-1983 p. 224} Among them is what is probably the earliest example of the [[concept/waqwaq-arabesque|waqwaq arabesque]], with human and animal heads on its tendrils. {cite:titley-persian-miniature-painting-1983 p. 224} {cite:titley-persian-miniature-painting-1983 p. 233} Every folio has a triangular "thumbpiece" of different design, and a deep maroon favoured by Iskandar Sultan's illuminators runs through its decoration. {cite:titley-persian-miniature-painting-1983 p. 233}
+## Catatan kaki
+Di pinggir beberapa halaman, terdapat ilustrasi kecil berwarna terang dari tema Shahnameh dan puisi Nizami, menggambarkan para pejuang bertarung dan kehilangan pengawasan atas Shireen, yang dilampaui oleh berbagai desain geometris dan hiasan pavil. {cite:titley-persian-miniature-painting-1983 p. 224} Dan buku ini berisi contoh yang kemungkinan merupakan contoh tertua dari [[concept/waqwaq-arabesque|Lapisan Pelindung]] cabangnya membawa kepala manusia dan hewan. {cite:titley-persian-miniature-painting-1983 p. 224} {cite:titley-persian-miniature-painting-1983 p. 233} Setiap daun memiliki tanda 'ibu jari' segitiga dengan desain berbeda, didominasi oleh warna marun tua yang saya sukai oleh para desainer Iskander Sultan. {cite:titley-persian-miniature-painting-1983 p. 233}
 
-## Its place in a chain
-Compositions from the [[object/khamsa-khvaju-kirmani-bl-add-18113|Khvaju Kirmani manuscript]] (1396) recur in this miscellany, and its own compositions in turn served as models throughout the fifteenth century, in a chain running from Baghdad to Shiraz and Herat. {cite:titley-persian-miniature-painting-1983 p. 222} {cite:titley-persian-miniature-painting-1983 p. 223}
+## Lokasinya dalam seri
+Kombinasi dari manuskrip diulang dalam koleksi ini [[object/khamsa-khvaju-kirmani-bl-add-18113|Khajoo Kermani]] (1396 M), yang kemudian menjadi model sepanjang abad kelima belas, dalam rangkaian yang membentang dari Baghdad hingga Shiraz dan Herat. {cite:titley-persian-miniature-painting-1983 p. 222} {cite:titley-persian-miniature-painting-1983 p. 223}

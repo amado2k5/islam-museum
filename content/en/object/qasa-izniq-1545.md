@@ -2,23 +2,23 @@
 id: object/qasa-izniq-1545
 lang: en
 source_lang: ar
-translators: ["Devin subagent (prose-gaps object-24), draft translation"]
-status: { review: draft }
-provenance: { generated_by: "Devin subagent (prose-gaps object-24)", model: "Devin", run: devin-object-24, source: "Bowl, Iznik, ca. 1545–1550; Victoria and Albert Museum C.1979-1910; V&A Collections API" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/object/qasa-izniq-1545.md}
 ---
 ## Overview
-A large hemispherical basin of fritware from Iznik in Ottoman Turkey, dated ca. 1545–1550; held in the Victoria and Albert Museum, London, under accession C.1979-1910 {cite:vam-collection}.
+Sebuah fritware cekungan dalam dari Iznik di Turki Ottoman, bertanggal sekitar 1545–1550; disimpan di Museum Victoria dan Albert di London dengan nomor pelestarian sekitar 1979-1910 {cite:vam-collection}.
 
 ## Description
-The V&A record types the object "Bowl", dates its production "ca. 1545-1550", gives its place of origin "Iznik", styles "Iznik" and "Ottoman", and categories "Islam" and "Ceramics" {cite:vam-collection}.
+Museum Victoria dan Albert mencatat karya ini dalam tipe sebagai 'Mangkuk' (pot), tanggal pembuatannya (sekitar 1545–1550) (sekitar 1545–1550), tempat asalnya sebagai 'Iznik' (Iznik), gayanya sebagai 'Iznik' dan 'Ottoman' (Ottoman), serta klasifikasinya sebagai 'Islam' dan 'Keramik' (keramik). {cite:vam-collection}.
 
-Materials and techniques read "Fritware, underglaze polychrome painted in green and blue, glazed" {cite:vam-collection}. The physical description reads: "Footed bowl, fritware, decorated with polychrome underglaze painting, with patterns based on the standard Iznik repertoire of four flowers (tulips, carnations, roses and hyacinths). The use of purple but not red fixes the date of this piece to the 1540s." {cite:vam-collection}
+Bahan dan teknik dicatat sebagai 'Fritware, underglaze polychrome yang dicat hijau dan biru, diglasir' (Fritware, dicat di bawah glasir dengan berbagai warna hijau dan biru, diglasir). {cite:vam-collection}. Bidang fisik menggambarkan karya ini sebagai "Mangkuk berkaki, fritware, dihiasi dengan lukisan underglaze polikrom, dengan pola berdasarkan repertoar standar Iznik yang terdiri dari empat bunga (tulip, anyelir, mawar, dan hyacinth). Penggunaan ungu namun bukan merah menetapkan tanggal karya ini pada tahun 1540-an." (Sebuah wadah dengan cengkeh, gorengan, dihiasi dengan lukisan glasir berwarna-warni, dengan desain pada koleksi standar Iznik yang terdiri dari empat bunga (tulip, anyelir, mawar, dan melati); penggunaan ungu inframerah membuktikan tanggal karya ini pada tahun 1650-an) {cite:vam-collection}.
 
-Dimensions are recorded as height 27 cm and diameter 43.2 cm {cite:vam-collection}.
+Dimensi dicatat sebagai tinggi 27 cm dan diameter 43,2 cm {cite:vam-collection}.
 
-## Background
-The summary description states that large hemispherical basins from Iznik are among the finest examples of Islamic pottery, and recounts that in the mid-15th century potters at Iznik specialised in earthenware imitations of Chinese blue-and-white porcelain before turning to fritware under Sultan Mehmet the Conqueror; the historical context notes that the piece pre-dates the introduction of relief red to the Iznik palette {cite:vam-collection}. The brief description reads "Basin, fritware, with floral decoration, Turkey, Iznik, ca. 1545-1550." {cite:vam-collection}. The credit line is the Salting Bequest {cite:vam-collection}.
+## Latar Belakang
+Ringkasan deskriptif menyebutkan bahwa wadah hemisfer besar dari Iznik adalah salah satu contoh terbaik tembikar Islam, dan menceritakan bahwa perangkap Iznik pada pertengahan abad ke-15 meniru porselen Cina biru dan putih di lantai sebelum diubah menjadi cuaca bebas pada masa pemerintahan Sultan Mehmed Sang Penakluk; konteks sejarah mencatat bahwa karya ini sudah ada sebelum diperkenalkannya relief merah pada lukisan Iznik {cite:vam-collection}. Dan untuk membaca deskripsi singkat "Basin, fritware, dengan hiasan bunga, Turki, Iznik, sekitar 1545–1550." (Wadah dalam, fritware, dengan dekorasi bunga, Turki, Iznik, sekitar 1545–1550) {cite:vam-collection}. Prasasti dedikasi "Salting Bequest" (Hadiah Warisan Salting) {cite:vam-collection}.
 
 ## Curatorial notes
-- Source read: the museum's open-access record for object O86668 (accession C.1979-1910) via its API.
-- The museum's claim that purple-without-red fixes the date in the 1540s is presented as the museum's dating rationale, not as an independent judgement.
+- Sumber yang dapat dibaca: Catatan Open Museum tentang plot C.1979-1910 (referensi O86668) melalui API.
+- Deskripsi museum menyatakan bahwa ungu inframerah mengonfirmasi tanggal tahun 1950-an; teks menyampaikan apresiasi ini sebagai pengamatan museum, bukan penilaian definitif.

@@ -2,59 +2,60 @@
 id: job/shaykh-al-islam
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/job/shaykh-al-islam.md}
 ---
-## Summary
-The Shaykh al-Islam was the title of the highest scholar in the Ottoman ilmiye, the religious-scholarly hierarchy. It became attached to the office of mufti of Istanbul. The holder gave fatwas on religious, political and administrative questions, took part in appointing scholars, judges and muftis, sat in the consultative councils, and issued fatwas in crises, including fatwas for deposing sultans. The office was abolished in 1924 together with the caliphate. {cite:tdv-seyhulislam}
+## Ringkasan
+Shaykh al-Islam adalah gelar ulama tertinggi dalam organisasi ilmiah Ottoman yang dikenal sebagai Almiyya, dan ia terkait dengan jabatan Mufti Istanbul. Ia mengeluarkan fatwa tentang urusan agama, politik, dan administrasi, berpartisipasi dalam penunjukan ulama, hakim, dan mufti, menghadiri dewan penasihat, dan mengeluarkan fatwa dalam krisis, termasuk fatwa untuk pemecatan sultan. Jabatan ini dihapuskan pada tahun 1924 dengan masa khalifah. {cite:tdv-seyhulislam}
 
-## Origins
-From the second half of the tenth century (fourth century AH), the phrase Shaykh al-Islam was an honorific for leading scholars and Sufis, and it came to mean the senior scholar and head of the scholars. In the eleventh century the Shafi'is of Khurasan called their leader by this title. In Safavid Iran it became the title of the head of the religious court. {cite:tdv-seyhulislam}
+## Aset
+Frasa 'Sheikh al-Islam' menjadi kehormatan pada paruh kedua abad keempat H (abad kesepuluh M), kemudian berarti 'ulama tertua dan pemimpinnya.' Pada abad kesebelas, para Shafi'i Khorasan dikenal dengan gelar ini. Di Iran Safawi, gelar ini menjadi untuk kepala pengadilan agama. {cite:tdv-seyhulislam}
 
-## The Ottoman office
-The Ottoman office is traditionally dated to 828 AH (1425 CE), when Molla Fenari was appointed mufti of Bursa. The entry warns against identifying that appointment with the great institution of the sixteenth century. The title was used for the mufti of Istanbul, and its weight grew with the political and bureaucratic changes of the early sixteenth century. {cite:tdv-seyhulislam}
+## Kemunculan Posisi Ottoman
+Awal posisi Ottoman secara tradisional dikaitkan dengan tahun 828 H (1425 M), ketika Mullah Fanari diangkat sebagai Mufti Bursa. Namun, ensiklopedia memperingatkan agar tidak menyamakan ini dengan institusi utama abad keenam belas, karena gelar ini tidak digunakan untuk Bursa melainkan untuk Mufti Istanbul, dan perannya berkembang seiring perubahan politik dan birokrasi pada awal abad keenam belas. {cite:tdv-seyhulislam}
 
-The entry says that the Fatih Kanunname was the first official document to name the Shaykh al-Islam head of the scholars. In the mid-sixteenth century the appointment of senior judges and professors passed to him from the kazaskers. {cite:tdv-seyhulislam}
+Ensiklopedia tersebut menyebutkan bahwa Kode Fateh adalah dokumen resmi pertama yang menganggap Sheikh al-Islam sebagai ulama utama. Pada pertengahan abad ke-16, pengangkatan hakim dan guru berpangkat tinggi dialihkan ke sana, setelah sebelumnya wilayah ini menjadi wilayah Kazaskar. {cite:tdv-seyhulislam}
 
-## Appointment and tenure
-In the sixteenth century a holder was appointed on the grand vizier's proposal with the sultan's approval, and the move from kazasker of Rumelia to the office became normal. Over five centuries 131 muftis and Shaykhs al-Islam served, with an average of about three and a half years. Tenures in the seventeenth and eighteenth centuries were usually one or two years. {cite:tdv-seyhulislam}
+## Penunjukan dan Durasi
+Pada abad keenam belas, pengangkatan dilakukan atas usulan Grand Vizier dan persetujuan Sultan dari kalangan sarjana ternama dan terkenal, dan transisi dari Kazaskar Rumeli ke posisi tersebut terasa familiar. Selama lima abad, 131 mufti dan sheikh Islam menjabat di posisi tersebut, dengan rata-rata sekitar tiga setengah tahun. Pada abad ketujuh belas dan kedelapan belas, masa jabatannya biasanya satu atau dua tahun. {cite:tdv-seyhulislam}
 
-Dismissal was the heaviest penalty for scholars. Dismissal was notified by a chavush sent to the holder. In exceptional cases some Shaykhs al-Islam were executed, for reasons that included causing corruption and meddling in politics. {cite:tdv-seyhulislam}
+Hukuman paling berat bagi ulama adalah pemecatan dan pengasingan, dan pemecatan dilaporkan dengan mengirim Jawish. Beberapa ulama Islam dieksekusi dalam kasus-kasus luar biasa, karena alasan seperti korupsi dan campur tangan politik, seperti yang disebutkan dalam ensiklopedia. {cite:tdv-seyhulislam}
 
-## Notable holders
-**Ebussuud Efendi** was among the longest-serving holders, about thirty years in office. His general fatwas were reasoned and explained, and he was the first to be appointed directly from the post of Rumelia kazasker. {cite:tdv-seyhulislam}
+## Sheikh Terkemuka
+**Abu al-Saud Effendi** adalah salah satu sheikh Islam yang paling lama menjabat, bertahan di sana sekitar tiga puluh tahun. Fatwa umumnya sangat beralasan dan dijelaskan, dan ia adalah yang pertama diangkat langsung dari Kazakir Rumeli. {cite:tdv-seyhulislam}
 
-**Civizade Muhyiddin Mehmed Efendi** (d. 954 AH / 1547 CE) was the first shaykh al-islam to be dismissed, after the assembled scholars under Suleiman judged his fatwas wrong. In the seventeenth century **Hocazade Mehmed Efendi** fought with the grand viziers to keep the scholarly ranks and appointments in the office's hands. {cite:tdv-seyhulislam}
+**Jifi Zadeh Muhyiddin Muhammad Effendi** (wafat 954 H / 1547 M) adalah sheikh Islam pertama yang digulingkan setelah para ulama yang berkumpul di hadapan Sultan Suleiman melakukan kesalahan. Pada abad ketujuh belas, **Khwaja Zadeh Muhammad Effendi** terlibat konflik dengan para menteri untuk menjaga pangkat dan penunjukan ulama di tangan jabatan tersebut. {cite:tdv-seyhulislam}
 
-The entry takes **Molla Fenari** as the conventional start of the office, but the contemporary chronicles do not call him Shaykh al-Islam, so his appointment remains open to question. {cite:tdv-seyhulislam}
+Adapun **Mulla Fanari**, secara historis ia dianggap sebagai awal dari posisi tersebut, namun sumber kontemporer belum menyebutnya Sheikh al-Islam, sehingga penunjukan ini masih menjadi pertimbangan. {cite:tdv-seyhulislam}
 
-## Fatwas
-The office's main work was fatwa on questions of religion, politics and administration, according to Hanafi law in particular. The fatwas were written by fatwa clerks, and the Shaykh al-Islam wrote the answer and signed it. {cite:tdv-seyhulislam}
+## Fatwa
+Peran terpenting Shaykh al-Islam adalah mengeluarkan fatwa terkait urusan agama, politik, dan administratif yang ditanyakan tentangnya, terutama menurut yurisprudensi Hanafi. Fatwa ditulis oleh para pengurus fatwa, yang akan menulis dan menandatanganinya. {cite:tdv-seyhulislam}
 
-The most serious were deposition fatwas (*hal‘*), issued in crises with the agreement of the military and the scholars. The entry cites examples: the deposition of Sultan Ibrahim, of Abdulaziz and Murad V, the fatwas of the First World War, and the fatwa for the deposition of Vahdettin. The entry notes that the legal basis of many of these is disputed, because they were issued for short-term political aims. {cite:tdv-seyhulislam}
+Salah satu fatwa paling berbahaya adalah "Fatwa Pemecatan" (hal'), yang dikeluarkan saat krisis bekerja sama antara militer dan cendekiawan. Ensiklopedia mencantumkan contoh seperti: pemecatan Sultan Ibrahim, pemecatan Abdulaziz dan Murad V, fatwa Perang Dunia I, dan fatwa pemecatan Muhammad Wahid al-Din. Ensiklopedia ini menganggap legitimasi banyak fatwa tersebut diperdebatkan, karena fatwa tersebut dikeluarkan untuk tujuan politik sementara. {cite:tdv-seyhulislam}
 
-## Administration
-The holder took part in appointing judges, professors and muftis. From the seventeenth century the Shaykh al-Islam also sent the recommendation (*işaret-i aliyye*) for senior posts such as chief physician, chief astrologer and the sheikhs of dervish lodges. In the eighteenth century these appointments passed through several offices before reaching the sultan. {cite:tdv-seyhulislam}
+## Administrasi
+Sheikh al-Islam berperan dalam menunjuk hakim, guru, dan mufti, dan sejak abad ketujuh belas, ia mulai merekomendasikan (tanda tinggi) untuk menunjuk dokter senior, ahli astrologi, dan sheikh tekyeh. Penunjukan ini pada abad kedelapan belas ditinjau oleh beberapa otoritas sebelum mencapai sultan. Hal ini memengaruhi keseimbangan antara Wazir Agung dan para cendekiawan. {cite:tdv-seyhulislam}
 
-He supervised the examinations for scholarly ranks (*ruus*), and the appointment of provincial and district muftis. After the Balkan states became independent, the patents of the muftis of Greece and Bulgaria were still issued by the Shaykh al-Islam in Istanbul after 1913. {cite:tdv-seyhulislam}
+Ia mengawasi ujian pangkat sarjana (Rusia) dan mengangkat mufti dari provinsi dan distrik di negara bagian tersebut. Setelah negara-negara Balkan meraih kemerdekaan, publikasi Mufti Yunani dan Bulgaria diterbitkan oleh Sheikh al-Islam di Istanbul setelah tahun 1913. {cite:tdv-seyhulislam}
 
-## Consultation and politics
-The Shaykh al-Islam sat in the consultative councils of the eighteenth and nineteenth centuries, as its strongest member, and the councils sometimes met in his house. In 1826 he issued two fatwas on the organisation of the new army: one on the need for military training, the other on the punishment of deserters. The entry says the decision to grant Greece independence in 1830 rested on a fatwa of the Shaykh al-Islam. {cite:tdv-seyhulislam}
+## Saran dan Kebijakan
+Sheikh al-Islam menghadiri dewan penasihat pada abad kedelapan belas dan kesembilan belas, merupakan salah satu anggota terkuat mereka, dan kadang-kadang diadakan di rumahnya. Pada tahun 1826, ia mengeluarkan dua fatwa yang mengorganisasi tentara baru: satu memerlukan pelatihan militer dan satu lagi mengenai hukuman bagi pembelot. Ensiklopedia tersebut menjelaskan bahwa keputusan kemerdekaan Yunani pada tahun 1830 didasarkan pada fatwa Shaykh al-Islam. {cite:tdv-seyhulislam}
 
-His political role depended on circumstances. Military groups often drew him in, and his fatwas were used to give legitimacy to revolts and to depositions. {cite:tdv-seyhulislam}
+Peran politiknya terkait dengan keadaan, karena faksi militer sebagian besar berbondong-bondong kepadanya, dan fatwa-fatnya digunakan untuk melegitimasi revolusi serta menggulingkan sultan. {cite:tdv-seyhulislam}
 
-## Pay and standing
-The Shaykh al-Islam was among the highest-paid officials. He had a salary and an assignment of revenue from particular places (*arpalık*). In the seventeenth and eighteenth centuries he also received income from the endowments he supervised, gifts, and fees for appointments. After leaving office he received a pension or an assignment, and often sent a deputy from the scholars to collect it. {cite:tdv-seyhulislam}
+## Pendapatan dan Status
+Shaykh al-Islam termasuk pejabat berpenghasilan tertinggi. Ia menerima gaji dan hibah dari pendapatan tempat-tempat tertentu yang disebut 'arpalık,' dan pada abad ketujuh belas dan kedelapan belas, ia menerima dari dana abadi yang ia awasi, serta dari hadiah dan biaya. Setelah pensiun dari jabatan tersebut, ia diberikan gaji atau hibah yang akan dikumpulkan oleh wakil para ulama. {cite:tdv-seyhulislam}
 
-He was treated with special ceremony. He wore a white scholars' turban, and at ceremonies a white robe (*ferve-i beyzâ*) lined with sable. The grand vizier visited him at both festivals or when he was ill. The sultan addressed him as *efendi dâimiz*. A holder who was also tutor to the sultan was called *câmiu'r-riyâseteyn*. {cite:tdv-seyhulislam}
+Ia diperlakukan dengan upacara khusus, mengenakan sorban putih seperti biasanya, dan selama upacara ia mengenakan 'bulu putih' (ferve-i beyzâ) yang dilapisi dengan sable sable. Grand Vizier akan mengunjunginya pada hari Idul Fitri atau saat sakit, dan Sultan akan memanggilnya 'Effendi Permanen Kami,' dan siapa pun yang menggabungkan pengajaran untuk Sultan dan sheikhdom dijuluki 'Masjid Dua Realitas.' {cite:tdv-seyhulislam}
 
-## Ceremony and place
-The Shaykh al-Islam attended the great ceremonies, including the investing of a new sultan with the sword, and presided over the funerals of senior scholars. After the Janissaries were abolished in 1826 the seat of the office moved to the Bab-ı Meşihat. {cite:tdv-seyhulislam}
+## Tempat dan Protokol
+Sheikh al-Islam menghadiri perayaan besar, termasuk upacara pedang Sultan setelah naik tahta, dan ia mengawasi pemakaman para ulama senior. Setelah penghapusan Janissari pada tahun 1826, pusat jabatan dipindahkan ke 'Bab al-Sheikhdom.' {cite:tdv-seyhulislam}
 
-## End
-The office was abolished in 1924 with the caliphate. Its successor ministry was abolished, and the Directorate of Religious Affairs was set up in its place. {cite:tdv-seyhulislam}
+## Tamat
+Jabatan ini dihapuskan pada tahun 1924 dengan dihapuskan kekhalifahan, karena kabinet yang menggantikannya dihapuskan dan Kepresidenan Urusan Agama dibentuk. {cite:tdv-seyhulislam}
 
 ## Not yet covered
-The sections on place, tools, registers, gatherings and the image are not yet written. They need sources not read for this record. Holders the entry names beyond the four recorded here are not yet added, because the museum does not have person records for them. The second wave adds them.
+Bagian-bagian tempat, alat, catatan, pertemuan, dan foto belum ditulis. Mereka membutuhkan sumber yang belum dibaca untuk catatan ini. Nama-nama sheikh Islam yang tersisa, beberapa di antaranya ditunjuk secara nama, belum ditambahkan, karena museum membutuhkan catatan pribadi mereka terlebih dahulu, dan mereka akan ditambahkan pada gelombang kedua.
 
-## References
-- TDV İslâm Ansiklopedisi, "ŞEYHÜLİSLÂM", Mehmet İpşirli, vol. 39, pp. 91–96. {cite:tdv-seyhulislam p.91-96}
+## Referensi
+- TDV Ensiklopedia Islam, "SHEIKH al-Islam", Muhammad al-Fajr, 39, hlm. 91–96. {cite:tdv-seyhulislam p.91-96}

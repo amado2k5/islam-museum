@@ -2,24 +2,24 @@
 id: object/qindil-aydakin
 lang: en
 source_lang: ar
-translators: ["Devin subagent (prose-gaps object-25), draft translation"]
-status: { review: draft }
-provenance: { generated_by: "Devin subagent (prose-gaps object-25)", model: "Devin", run: devin-object-25, source: "Mosque Lamp for the Mausoleum of Amir Aydakin al-'Ala'i al-Bunduqdar, shortly after 1285; Metropolitan Museum of Art 17.190.985; Met Open Access API" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/object/qindil-aydakin.md}
 ---
 ## Overview
-A glass mosque lamp made for the mausoleum of Amir Aydakin al-'Ala'i al-Bunduqdar, dated "shortly after 1285" and attributed to Egypt ("probably Cairo"); held in the Metropolitan Museum of Art under accession 17.190.985 {cite:met-open-access}.
+Lentera kaca masjid yang dibuat untuk mausoleum Amir Aydakin al-'Ala'i al-Bunduqdar, bertanggal 'tak lama setelah 1285' (sekitar 1285), yang dikaitkan dengan Mesir (kemungkinan Kairo); disimpan di Museum Seni Metropolitan dengan nomor pelestarian 17.190.985 {cite:met-open-access}.
 
 ## Description
-The Met record titles the piece "Mosque Lamp for the Mausoleum of Amir Aydakin al-'Ala'i al-Bunduqdar", types it "Mosque lamp", and classifies it "Glass" {cite:met-open-access}.
+Daftar Metropolitan mencatat karya ini sebagai 'Lampu Masjid untuk Mausoleum Amir Aydakin al-'Ala'i al-Bunduqdar' (Lentera Masjid untuk Mausoleum Pangeran Aydakin al-Ala'i al-Bunduqdar), jenisnya adalah 'Lampu Masjid' (lentera masjid), dan klasifikasinya adalah 'Kaca' (kaca). {cite:met-open-access}.
 
-It dates the lamp "shortly after 1285" and gives the geography fields city "probably Cairo", country "Egypt". The medium is "Glass; blown, folded foot, applied handles, enameled, and gilded" {cite:met-open-access}.
+Bangunan ini bertanggal oleh museum 'tak lama setelah tahun 1285' (sekitar 1285), dan geografinya mencatat kota 'kemungkinan Kairo' dan negara 'Mesir' (Mesir) {cite:met-open-access}. Teknologinya adalah «Kaca; ditiup, kaki terlipat, gagang yang dipasang, dilapisi enamel, dan dilapisi emas» (kaca tiup, dasar lipat, gagang terpasang, kamuflase dan emas) {cite:met-open-access}.
 
-Measurements are recorded as "H. 10 3/8 in. (26.4 cm) Diam. of rim 8 1/4 in. (21 cm)" {cite:met-open-access}.
+Pengukuran dicatat sebagai "H. 10 3/8 in. (26,4 cm) Diameter tepi 8 1/4 in. (21 cm) (Tinggi: 10 3/8 inci, setara 26,4 cm; diameter tepi: 8 1/4 inci, ekuivalen 21 cm) {cite:met-open-access}.
 
-## Background
-The credit line reads "Gift of J. Pierpont Morgan, 1917"; the accession year is 1917. The record is flagged a highlight ("isHighlight True") and tagged "Arabic" {cite:met-open-access}.
+## Latar Belakang
+Baris kredit dalam Metropolitan Register adalah "Hadiah J. Pierpont Morgan, 1917" (hadiah dari J. Pierpont Morgan, 1917), tahun akuisisi, 1917; karya ini diberi label "isHighlight True" dan diberi label "Arabic" (Arab) {cite:met-open-access}.
 
 ## Curatorial notes
-- Source read: the museum's open-access record for object 17.190.985 via its API.
-- The hedge "probably Cairo" is the museum's own wording; the prose keeps it.
-- The museum title ties the lamp to the mausoleum of Amir Aydakin; the data record read here adds no further detail about the figure or the tomb's history.
+- Sumber yang dapat dibaca: Metropolitan Open Registry untuk blok 17.190.985 melalui API.
+- Pelestarian "kemungkinan Kairo" (kemungkinan Kairo) tercatat di museum itu sendiri; prosa yang melestarikan bangunan tersebut.
+- Alamat museum menghubungkan lentera tersebut dengan makam Pangeran Idkin; log data yang dapat dibaca tidak menambahkan detail tentang kepribadian atau sejarah makam tersebut.
