@@ -2,9 +2,17 @@
 id: object/al-sanjak-al-sharif
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/object/al-sanjak-al-sharif.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/object/al-sanjak-al-sharif.md}
 ---
+## Ikhtisar
+Sanjak yang mulia adalah peninggalan penting Nabi, yang disimpan di Departemen Situs Suci di Istana Topkapi; dan tradisi tiruan yang paling terkenal adalah rantai hitam yang disebut 'Aqab,' yang menurut sumber dibuat dari kain wol jubah Aisha dan diwariskan kepada Ottoman selama penaklukan tanah Mamluk {cite:tdv-sancak-i-serif}. Bendera ini menemani tentara Ottoman dalam banyak kampanye dan upacara {cite:tdv-sancak-i-serif}.
 
-## Ringkasan
-Panji tersebut, yang dianggap sebagai panji Nabi, disimpan di Tob Kapi dan dibawa bersama tentara Ottoman selama adegan perang dan ziarah. {cite:wikidata}
+## Deskripsi
+Pada masa Nabi, terdapat beberapa panji putih, kuning, hitam, merah, dan warna lainnya, yang paling terkenal adalah panji hitam bernama Aqab {cite:tdv-sancak-i-serif}. Setelah kemenangan Ottoman di Marj Dabiq pada tahun 1516, gelar-gelar tersebut jatuh ke tangan mereka, dan setelah Pertempuran Ridaniya pada tahun 1517, gelar-gelar tersebut ditinggalkan di Mesir; menurut catatan yang paling mungkin, gelar-gelar tersebut dikirim ke Istanbul oleh Bey Mesir Khair Bey sebelum kampanye Suleiman di Rhodes pada tahun 1522. Setelah kampanye itu, ia tidak kembali ke Mesir tetapi tetap ditempatkan di Istana Topkapi {cite:tdv-sancak-i-serif}. Setelah berulang kali aus, panji-panji lain menggantikannya. Pada awal abad ketujuh belas, tiga bendera Sanjak Sharif baru dibuat dari sisa-sisa mereka, bersama dengan potongan atlas merah yang tertulis nama sepuluh misionaris {cite:tdv-sancak-i-serif}.
+
+## Latar Belakang
+Panji ini dihormati sebagai kenangan berharga tentang Nabi dan sarana berkat serta kemenangan: bendera ini menemani Suleiman dalam kampanye Rhodes dan kampanye Jerman pada tahun 1532, dan panji baru pertama dari tiga bendera dipimpin oleh Sultan sendiri, seperti kampanye Whitin pada tahun 1621, kampanye Rivan pada tahun 1635, dan Baghdad pada tahun 1638 {cite:tdv-sancak-i-serif}. Dalam Pertempuran Hagwa pada 26 Oktober 1596, Sultan Mehmed III memerintahkan penaklukan Sanjak bangsawan pada saat paling krusial dalam pertempuran untuk mencegah runtuhnya tentara; ia menggambarkannya sebagai miniatur dari beberapa sanjak hijau yang dikirimkan, dan juga diminta dalam perang Ottoman dan Iran tahun 1733 dan 1743 untuk meningkatkan moral {cite:tdv-sancak-i-serif}.
+
+Tempat ini menjadi sumber moral dan semangat yang besar, tetapi juga berbahaya: hampir jatuh ke tangan musuh selama pengepungan Wina pada tahun 1683, dan sebuah spanduk yang jatuh dari Grand Vizier Kara Mustafa Pasha di Katedral St. Peter di Roma dipajang sebagai rampasan, meskipun sejarawan Mersegli melihat bahwa itu bukan Sanjak yang mulia {cite:tdv-sancak-i-serif}. Judul aslinya telah aus hingga menjadi debu dan remah-remah yang diawetkan dalam kantong atlas hijau di dalam kotak perak di tempat yang sama, yaitu ruang 'Burning of Happiness'. Tiga bendera pertama yang terbuat dari sisa-sisa mereka disimpan di ruangan yang sama, dan dua lainnya berada di lemari Diwan {cite:tdv-sancak-i-serif}. Kepresidenan Istana Nasional mencatat bahwa Ruang Suci telah menjadi tempat bagi dunia Turki dan Islam yang tak ternilai selama 507 tahun, termasuk jubah, pedang, surat, janggut, jejak kaki, pedang khalifah dan sahabat, kunci Ka'bah, kotak Batu Hitam, dan kotak sanjak suci tempat debu diangkat selama restorasi {cite:milli-saraylar-haber}.
