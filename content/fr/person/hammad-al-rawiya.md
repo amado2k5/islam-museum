@@ -2,14 +2,14 @@
 id: person/hammad-al-rawiya
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/hammad-al-rawiya.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/hammad-al-rawiya.md}
 ---
 
 ## Vue d'ensemble
-Hammad al-Rawiya, un transmetteur de poésie. Al-Mas'udi relate son récit de Layla al-Akhyaliyya et la repentance de Tawba ibn al-Humayyir. {cite:muruj-al-dhahab p.131-132}.
+Hammad al-Rawiyya, orateur de poésie. Al-Mas'udi raconta son histoire à partir de Layla al-Akhiliyyah et la repentance de Tubah ibn al-Humayyr. {cite:muruj-al-dhahab p.131-132}.
 
 ## Le récit
-On rapporte que le mari de Layla lui fit jurer qu'elle descendrait dans la tombe de Tawba. Elle descendit en pleurs et le salua. La tombe s'ouvrit alors pour révéler un oiseau semblable à une colombe blanche ; elle se frappa la poitrine et tomba morte, et fut enterrée à côté de sa tombe. {cite:muruj-al-dhahab p.131-132}.
+On raconte que le mari de Layla lui fit jurer qu'il descendrait au tombeau du repentir. Il descendit en pleurs et l'accueillit. Puis le tombeau fut ouvert et révéla un oiseau ressemblant à une colombe blanche ; l'oiseau frappa sa poitrine, tomba mort, puis fut enterré à côté de sa tombe. {cite:muruj-al-dhahab p.131-132}.
 
-Il s'agit d'un récit donné sur l'autorité de son émetteur, et al-Mas'udi ne le présente pas comme un rapport certain.
+Le roman est présenté sur la base de l'autorité de son expéditeur, et Al-Mas'udi ne le présente pas comme un rapport spécial.

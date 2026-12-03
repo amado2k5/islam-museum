@@ -2,20 +2,23 @@
 id: person/hamzah-al-kufi
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/hamzah-al-kufi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/hamzah-al-kufi.md}
 ---
 
 ## Résumé
-Hamza ibn Habib al-Zayyat al-Qari », Abu Umara al-Kufi al-Taymi, leur client — lecteur de Koufa et l'un des sept qurras canoniques ; un ascète véridique (Saduq Zahid) selon le jugement des critiques rijal, de la septième couche, mort en 156 ou 158 H après être né en 80 H {cite:taqrib-al-tahdhib p.165}.
+Hamza ibn Habib al-Zayyat, le lecteur, Abu 'Amara al-Kufi al-Taymi, leur ancien, lecteur de Koufa et l'un des sept lecteurs, un ascète honnête parmi les érudits critiques et authentiques depuis la septième génération. Il mourut en 156 H et naquit en 80 H. {cite:taqrib-al-tahdhib p.165}.
 
-## Son entrée à Taqrib al-Tahdhib
-Ibn Hajar écrit : Hamza ibn Habib al-Zayyat al-Qari', Abu Umara al-Kufi al-Taymi, leur client : véritable, ascète, parfois errant, de la septième couche ; il mourut l'an six ou huit-huit cinquante cent ans, et naquit en l'an quatre-vingts {cite:taqrib-al-tahdhib p.165}. Dans le Kashif dhahabiti annexé au Taqrib : il récita à plusieurs maîtres et entendit Talha ibn Musarrif et Habib ibn Abi Tabit ; Yahya ibn Adam et Hajjaj al-A'war transmettent de lui ; Ibn Ma'in le déclara digne de confiance {cite:taqrib-al-tahdhib p.165}.
+## Sa biographie dans Taqrib al-Tahdhib
+Ibn Hajar dit : Hamza ibn Habib al-Zayyat, le lecteur, Abu 'Amara al-Kufi al-Taymi, celui qui fut libéré : juste, ascète ou possiblement tort, depuis la septième année de cette année-là, est mort en l'an cinquante-six ou cinquante-huit, et est né en l'an quatre-vingt {cite:taqrib-al-tahdhib p.165}. Et dans Kashif al-Dhahabi al-Mudhil à propos des estimations : Il lut plusieurs sources, entendit Talhah ibn Musarrif et Habib ibn Abi Thabit, et de lui Yahya ibn Adam et Hajjaj al-A'war, et Ibn Ma'in le crut {cite:taqrib-al-tahdhib p.165}.
 
-## Pour les visiteurs plus jeunes
-Hamza al-Zayyat al-Kufi était un célèbre récitateur de Kufa dont les lecteurs lui prirent jusqu'à ce que cela devienne l'une des lectures transmises ; aux côtés de son imamat dans la récitation, il était un ascète et une autorité fiable pour les érudits des hadiths.
+## Pour les jeunes visiteurs
+Hamza al-Zayyat al-Kufi était un lecteur célèbre issu de la communauté de Kufa. Les gens apprissaient sa récitation auprès de lui, ce qui en fit l'une des lectures mutawatir. Outre son leadership, il était un ascète digne de confiance selon les érudits des hadiths.
 
-## Notes pour les chercheurs
-- Entrée de Taqrib al-Tahdhib t. 1518 (Majmu'at al-Kutub scan, p. 165) ; l'épithète « al-Qari » et sa place parmi les lecteurs sont explicites dans le texte lui-même.
-- Deux rapports d'années de décès : 156 ou 158 H ; naissance en 80 H selon le texte.
-- « Saduq, ascétique, parfois errant » est la propre notation du Taqrib ; L'authentification d'Ibn Ma'in provient de Kashif al-Dhahabi, sur la même longueur d'onde.
+## Note aux chercheurs
+- Sa biographie dans Taqrib al-Tahdhib, décédée en 1518 (Book Collection Survey, p. 165) ; le titre « Al-Qari » et son implication en tant qu'auteur de la récitation sont explicitement mentionnés dans le même texte.
+- Il existe deux récits de sa mort : en l'an cinquante-six ou cinquante-huit cents (156 H/158 H) ; sa naissance a eu lieu en l'an 80 H selon le texte.
+- « Saduq Zahid, peut-être une illusion », le texte approximatif dans son titre ; authentifié par Ibn Ma'in de Kashif al-Dhahabi sur la même page.
+
+## Dans l'Encyclopédie du contenu islamique
+La carte l'identifiait comme Hamza ibn Habib al-Zayyat, Abu Amara al-Taymi, leur client à Koufa, imam exemplaire et expert en récitation. Il est né en 1980. Il avait l'habitude d'apporter de l'huile de Koufa à Helwan, puis d'y apporter du fromage et des noix. Il est décrit comme très dévot et respecté comme l'imam du Livre d'Allah. {cite:islamenc 108/10290}.

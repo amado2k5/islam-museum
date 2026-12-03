@@ -2,28 +2,28 @@
 id: person/frederic-kanoute
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/frederic-kanoute.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/frederic-kanoute.md}
 ---
 
-# Frédéric Kanouté
+# Frédéric Canutet
 
 ## Résumé
 
-Frédéric Kanouté est un footballeur mallien retraité, né à Sainte-Foy-lès-Lyon, en France, en 1977. {cite:wikipedia-frederic-kanoute-en} Attaquant, il a brillé pour Séville en Espagne et a été nommé Footballeur africain de l'année 2007, le premier joueur né hors d'Afrique à remporter ce prix. {cite:wikipedia-frederic-kanoute-en} Les sources documentent sa conversion à l'islam et sa pratique dévote, mais ne lui donnent aucun nom d'école, si bien que ses archives indiquent sa foi comme inconnue. {cite:wikipedia-frederic-kanoute-fr} {cite:wikidata-frederic-kanoute}
+Frédéric Kanotet est un ancien footballeur malien né à Saint-Foy-les-Lyon, en France, en 1977. {cite:wikipedia-frederic-kanoute-en} Un attaquant qui a brillé avec le club espagnol Séville et a remporté le titre de Joueur africain de l'année en 2007 — le premier joueur né hors d'Afrique à le décerner. {cite:wikipedia-frederic-kanoute-en} Des sources documentent sa conversion à l'islam et ses pratiques religieuses, mais ne le mentionnent pas comme secte, si bien que son dossier de données indique sa religion comme « inconnue ». {cite:wikipedia-frederic-kanoute-fr}{cite:wikidata-frederic-kanoute}
 
 ## Carrière en club
 
-Kanouté est passé par Lyon, a joué en Angleterre pour West Ham United et Tottenham Hotspur, puis a rejoint Séville en 2005, où il a remporté deux Coupes UEFA consécutives en 2006 et 2007 et inscrit 137 buts en 290 matchs sur sept saisons. {cite:wikipedia-frederic-kanoute-en} Il a terminé sa carrière par une saison à Beijing Guoan en Chine, prenant sa retraite en 2013. {cite:wikipedia-frederic-kanoute-en}
+Kanouté a débuté à Lyon, a joué pour West Ham United et Tottenham Hotspur en Angleterre, puis a rejoint Séville en 2005, remportant la Coupe UEFA deux fois de suite (2006 et 2007) et marquant 137 buts en 290 matchs sur sept saisons. {cite:wikipedia-frederic-kanoute-en} Il a terminé sa carrière chez Beijing Guoan en Chine et a pris sa retraite en 2013. {cite:wikipedia-frederic-kanoute-en}
 
-## Mali
+## C'est à moi
 
-Kanouté a représenté le Mali, le pays d'origine de son père, au niveau international, notamment à la Coupe d'Afrique des Nations, et a ensuite fondé une fondation caritative œuvrant auprès des orphelins au Mali. {cite:wikipedia-frederic-kanoute-en}
+Kanoté a représenté l'équipe nationale du Mali, le pays natal de son père, a participé avec elle à la Coupe d'Afrique des Nations, puis a fondé une association caritative travaillant auprès des orphelins au Mali. {cite:wikipedia-frederic-kanoute-en}
 
-## Foi dans les sources
+## La religion dans les sources
 
-L'article français, citant une interview, indique que Kanouté s'est converti à l'islam à vingt ans, et qu'une partie de sa famille, dont son père, est musulmane tandis qu'une autre partie est chrétienne. {cite:wikipedia-frederic-kanoute-fr} Le texte de l'article en anglais ne fait aucune déclaration sur sa religion ; il rapporte sa pratique — refuser de porter le nom d'un sponsor de jeu sur sa chemise, payer plus de 700 000 dollars de son propre argent en 2007 pour acheter la mosquée de Séville dont les locaux devaient être vendus, aider à réunir plus d'un million de dollars pour une mosquée à Séville, et jeûner pendant le Ramadan — et ses catégories le classent parmi les musulmans français et maliens ainsi que les convertis à l'islam. {cite:wikipedia-frederic-kanoute-en} L'article arabe ne parle pas de sa religion, et Wikidata présente sa religion simplement comme l'islam. {cite:wikipedia-frederic-kanoute-ar} {cite:wikidata-frederic-kanoute} Un rapport de conversion, une pratique documentée et des dépôts de catégories ne sont pas deux sources nommant une école, donc son dossier indique que sa foi est inconnue. {cite:wikipedia-frederic-kanoute-fr}
+L'article français, citant une interview avec lui, affirmait que Canoutet s'était converti à l'islam à vingt ans, et que certains membres de sa famille — dont son père — étaient musulmans et d'autres chrétiens. {cite:wikipedia-frederic-kanoute-fr} L'article en anglais ne précisait pas explicitement sa religion ; mais décrivait plutôt ses pratiques — refus de porter les noms de sponsors de jeux sur ses vêtements, payer plus de 700 000 dollars de son propre argent en 2007 pour acheter la mosquée de Séville menacée de vente, aider à réunir plus d'un million de dollars pour construire une mosquée à Séville, jeûner pendant le Ramadan — et le classer parmi les musulmans en France, au Mali et les convertis musulmans. {cite:wikipedia-frederic-kanoute-en} L'article arabe ne mentionne pas sa religion, et les wikipédiens désignent sa religion comme « islam » en termes généraux. {cite:wikipedia-frederic-kanoute-ar}{cite:wikidata-frederic-kanoute} Les rapports sur la conversion, les pratiques documentées et les classifications ne sont pas des sources mentionnant une secte, donc le dossier indique que sa religion est inconnue. {cite:wikipedia-frederic-kanoute-fr}
 
 ## Sources
-- Les entités sources définies citées ci-dessus, enregistrées dans `data/source/`.
-- Les révisions de cet article doivent être datées et doivent indiquer la source qui a modifié chaque fait.
+- Les entités sources mentionnées ci-dessus sont listées dans `data/source/`.
+- Cette révision de l'article doit être datée et citer la source qui a modifié chaque incident.

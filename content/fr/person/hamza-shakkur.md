@@ -2,40 +2,40 @@
 id: person/hamza-shakkur
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/hamza-shakkur.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/hamza-shakkur.md}
 ---
 
-# Hamza Shakkur
+# Hamza Shakur
 
 ## Résumé
 
-Hamza Shakkur (1944 – 4 février 2009) était l'un des principaux munshids syriens de la fin du XXe siècle, surnommé « le shaykh des munshids », chanteur de la [[building/umayyad-mosque|mosquée omeyyade]] de Damas et président de la ligue syrienne des munshids. {cite:wikipedia-hamza-shakkur-ar} {cite:wikidata-hamza-shakkur}
+Hamza Shakour (1944 – 4 février 2009) fut l'un des chanteurs syriens les plus importants de la seconde moitié du XXe siècle, surnommé Sheikh Singing, et était un chanteur. [[building/umayyad-mosque|Mosquée omeyyade]] à Damas et président de l'Association des chanteurs en Syrie. {cite:wikipedia-hamza-shakkur-ar} {cite:wikidata-hamza-shakkur}
 
-## Jeunesse
+## Origine
 
-Il est né en 1944 dans le quartier al-Qaboun à [[place/damascus|Damas]]. Son père, muezzin à la grande mosquée du quartier, l'emmena à la mosquée et aux loges soufies — la Rashidiyya, la Hashimiyya, la Rifa'iyya, la Sa'diyya et la Naqshbandiyya. Il apprit l'adhan à dix ans ; Le cheikh Muhammad Hamza al-Qabuni découvrit sa voix et lui enseigna le tajwid, l'arabe, la poésie et l'improvisation, puis il rejoignit l'ensemble du cheikh Sa'id Farhat, qui lui enseigna les arts de l'inshad et de la composition. {cite:wikipedia-hamza-shakkur-ar}
+Il est né dans le quartier de Qaboun cette année-là [[place/damascus|Damas]] En 1944, son père devint muezzin à la mosquée Al-Hay Al-Kabir, l'accompagnant à la mosquée, et il fréquenta la zawiya soufie avec lui lorsqu'il était enfant : Rashidiyya, Hashimiyya, Rifa'iyya, Sa'diyya et Naqshbandi. Il apprit l'adhan à l'âge de dix ans, et le cheikh Muhammad Hamza Al-Qabouni découvrit son talent, lui enseignant le Tajweed, l'arabe, la poésie et l'improvisation. Il rejoignit ensuite le groupe du cheikh Saeed Farhat, qui lui enseigna l'art du chant et de la composition. {cite:wikipedia-hamza-shakkur-ar}
 
-## Munshid et athlète
+## Le chanteur et l'athlète
 
-En 1958, il enregistra pour la première fois des supplications pour la télévision, ainsi qu'un hymne national lors de l'union avec l'Égypte. À partir de 1960, il se consacra à la culturisme et à l'haltérophilie, remportant le titre de Damas en 1963 et le titre syrien en 1966, avant d'être nommé chanteur de l'ensemble Omeyya du ministère de la Culture, en tournée en Europe. À partir de 1974, il présida la ligue syrienne des munshids, qui comprenait Tawfiq al-Munajjid, Sulayman Dawud et Sa'id Farhat. {cite:wikipedia-hamza-shakkur-ar}
+En 1958, il enregistra sa première prière et supplication télévisées, ainsi que l'hymne national durant la période d'unité. En 1960, il commença à pratiquer le culturisme et l'haltérophilie, remportant le championnat de Damas en 1963 et le championnat syrien en 1966, puis fut nommé chanteur du groupe Omeyya affilié au ministère de la Culture et voyagea avec eux en Europe. Il dirigea l'Association des chanteurs en Syrie depuis 1974, qui comprenait Tawfiq Al-Munajjid, Suleiman Dawood et Said Farhat. {cite:wikipedia-hamza-shakkur-ar}
 
-## Ensemble Al-Kindi
+## Al-Kindi Band
 
-En 1983, il fonda un ensemble de chansons religieuses à l'initiative du musicien français Julien Weiss, venu à Damas, qui avait embrassé l'islam et prit le nom de Jalal al-Din Weiss ; il fut nommé Al-Kindi en l'honneur du philosophe [[person/al-kindi|Ya'qub ibn Ishaq al-Kindi]]. Shakkur lui fit construire un programme soufi damascéen renouvelé tous les trois ans, et l'ensemble fit une tournée de l'Inde aux États-Unis avec des chansons et la cérémonie Mevlevi. {cite:wikipedia-hamza-shakkur-ar}
+En 1983, il a fondé un groupe de chant religieux à l'initiative de l'artiste français Julien Weiss, venu à Damas et adopté l'islam, et nommé Jalaluddin Weiss, nommé « Al-Kindi » d'après le philosophe [[person/al-kindi|Yaqub bin Ishaq al-Kindi]]. Il fonda un programme soufi issu de l'héritage de Damas qui changeait tous les trois ans, voyageant à travers le monde, de l'Inde aux États-Unis, avec des chants royaux et des peintures. {cite:wikipedia-hamza-shakkur-ar}
 
-À partir de 2001, il a donné plusieurs concerts avec le père Elias Zahlaoui pour promouvoir la fraternité musulmane-chrétienne, et a participé à des festivals internationaux. {cite:wikipedia-hamza-shakkur-ar}
+Depuis 2001, il a donné plusieurs concerts avec le pasteur Elias Zahlawi pour renforcer la fraternité islamo-chrétienne et a participé à des festivals internationaux. {cite:wikipedia-hamza-shakkur-ar}
 
 ## Décès
 
-Il est décédé le 4 février 2009, à l'âge de 65 ans. {cite:wikipedia-hamza-shakkur-ar} {cite:wikidata-hamza-shakkur}
+Il est décédé le 4 février 2009, à l'âge de soixante-cinq ans. {cite:wikipedia-hamza-shakkur-ar} {cite:wikidata-hamza-shakkur}
 
 ## Empreinte
 
-Wikidata a listé un article sur lui uniquement sur Wikipédia en arabe le 6 novembre 2026. {cite:wikidata-hamza-shakkur}
+Il a publié un article sur Wikipédia uniquement en arabe selon Wikidata au 6 novembre 2026. {cite:wikidata-hamza-shakkur}
 
 ## Références
 
-- Article Wikipédia en arabe, révision du 15 mars 2023. {cite:wikipedia-hamza-shakkur-ar}
+- Article de Wikipédia en arabe, recensé le 15 mars 2023. {cite:wikipedia-hamza-shakkur-ar}
 
-- Wikidata item Q12208840. {cite:wikidata-hamza-shakkur}
+- Elemen Wikidata Q12208840. {cite:wikidata-hamza-shakkur}

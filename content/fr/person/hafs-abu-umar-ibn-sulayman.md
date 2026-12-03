@@ -2,18 +2,20 @@
 id: person/hafs-abu-umar-ibn-sulayman
 lang: fr
 source_lang: en
-translators: ['Claude (claude-fable-5-2), draft translation']
-provenance: {generated_by: 'Claude Code subagent (spanish lane, records the document services could not return intact)', model: claude-fable-5-2, run: claude-fr-2026-11-19, source: content/en/person/hafs-abu-umar-ibn-sulayman.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/hafs-abu-umar-ibn-sulayman.md}
 ---
+## Résumé
+Abu Umar Hafs ibn Sulayman ibn al-Mughira al-Asadi al-Kufi, l'un des célèbres narrateurs d'Asim ibn Abi al-Najud, l'un des sept lecteurs de Koufa, et lecteur de Koufa {cite:mawsuat-a3lam-ulama-adaba p.62}.
 
-## Vue d'ensemble
-Abu Umar Hafs ibn Sulayman ibn al-Mughira al-Asadi al-Kufi, l'un des transmetteurs bien connus d'Asim ibn Abi al-Najud, l'un des Sept Lecteurs, et lecteur de Kufa. {cite:mawsuat-a3lam-ulama-adaba p.62}.
+## Sa biographie
+L'encyclopédie le décrit comme une personne digne de confiance, fidèle à sa lecture. Il est mentionné qu'il est né en 90 H (709 AD) et est mort en 180 H (796 AD). {cite:mawsuat-a3lam-ulama-adaba p.62}.
 
-## Sa vie
-L'encyclopédie le décrit comme un récitateur digne de confiance et précis. Elle indique qu'il naquit en 90 H (709 apr. J.-C.) et mourut en 180 H (796 apr. J.-C.). {cite:mawsuat-a3lam-ulama-adaba p.62}.
+Le reste de sa biographie nécessite des sources supplémentaires.
 
-Le reste de sa vie requiert une source supplémentaire.
+## Chaîne de transmission et lecture par Ibn al-Jazari
 
-## Chaîne et lecture dans al-Nashr d'Ibn al-Jazari
+Ibn al-Jazari l'appelait Hafs ibn Sulayman ibn al-Mughira al-Asadi al-Kufi al-Ghadiri al-Bazzaz, et il est mentionné qu'il prononçait [[person/asim-ibn-abi-al-najud|Acidulé]] Avec [[person/shuba-abu-bakr-ibn-ayyash|Abu Bakr Sha'ba]]. {cite:nashr-dahman-damascus-1345-v1 p. 165} Il mourut en 180 H selon la bonne opinion, et naquit en 90 H. Il était le compagnon le plus érudit dans la récitation d'Asim et de son beau-fils, son gendre. {cite:nashr-dahman-damascus-1345-v1 p. 166} Il cite également Yahya ibn Ma'in : l'histoire authentique issue de la récitation d'Asim est celle de Hafs, et la déclaration d'Ibn al-Manadi selon laquelle les premiers érudits le considéraient meilleur en mémorisation qu'Ibn Ayyash et le décrivaient comme précis dans les lettres qu'il récitait à Asim, et qu'il fut le lecteur le plus fiable parmi les humains pendant des siècles. Al-Dhahabi déclara : Concernant la récitation, il est digne de confiance et digne de confiance, contrairement à son cas dans les hadiths. {cite:nashr-dahman-damascus-1345-v1 p. 167} Parmi ses compagnons figuraient Ubayd ibn al-Sabah, mort en 235 H, l'un des compagnons les plus éminents et les plus fidèles de Hafs selon al-Dani, ainsi qu'Amr ibn al-Sabah, décédé en 221 H. Plus d'une personne prétend être le frère d'Ubayd. {cite:nashr-dahman-damascus-1345-v1 p. 167}
 
-Ibn al-Jazari le nomme Hafs ibn Sulayman ibn al-Mughira al-Asadi al-Kufi al-Ghadhiri al-Bazzaz, et dit qu'il lut auprès de [[person/asim-ibn-abi-al-najud|'Asim]] en même temps qu'[[person/shuba-abu-bakr-ibn-ayyash|Abu Bakr Shu'ba]]. {cite:nashr-dahman-damascus-1345-v1 p. 165} Il mourut en 180 H selon l'avis juste et naquit en 90 ; il était le plus savant des compagnons de 'Asim dans la lecture de 'Asim, et son beau-fils, le fils de sa femme. {cite:nashr-dahman-damascus-1345-v1 p. 166} Ibn al-Jazari cite Yahya ibn Ma'in, selon qui la transmission juste de la lecture de 'Asim est celle de Hafs, Ibn al-Munadi, selon qui les premiers savants le plaçaient au-dessus d'Ibn 'Ayyash pour la mémoire et le décrivaient comme exact dans les lettres qu'il lut à 'Asim et comme ayant longtemps enseigné aux gens, et al-Dhahabi, selon qui il est, dans la lecture, fiable, ferme et exact, à la différence de son rang dans le hadith. {cite:nashr-dahman-damascus-1345-v1 p. 167} Parmi ses compagnons figuraient 'Ubayd ibn al-Sabbah (m. 235), qu'al-Dani compte parmi les plus éminents et les plus exacts des compagnons de Hafs, et 'Amr ibn al-Sabbah (m. 221), que plusieurs disent être le frère de 'Ubayd. {cite:nashr-dahman-damascus-1345-v1 p. 167}
+## Dans l'Encyclopédie du contenu islamique
+La carte l'identifiait comme Hafs ibn Sulayman ibn al-Mughira al-Asadi en raison de la loyauté d'Abu Umar, connu sous le nom de Hafi. Il est né en 90 H. Il s'installa à Bagdad et vécut à La Mecque. Il était le compagnon le plus érudit d'Asim dans ses lectures, et il était son beau-père, c'est-à-dire le fils de sa femme. Par sa méthode, il prononça les peuples de l'Orient. Il est mentionné qu'il mourut en 180. {cite:islamenc 108/10289}

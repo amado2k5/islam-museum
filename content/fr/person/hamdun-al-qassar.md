@@ -2,14 +2,14 @@
 id: person/hamdun-al-qassar
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
 status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/hamdun-al-qassar.md}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/hamdun-al-qassar.md}
 ---
-## Vue d'ensemble
-Hamdun ibn Ahmad ibn 'Imara al-Qassar al-Naysaburi, Abu Salih, était un soufi, le cheikh du Peuple du Blâme (ahl al-malama) à Nishapur, d'où se propagea la voie de Malamati ; il était également un érudit-juriste de l'école Thawri et avait sa propre voie spirituelle. Il mourut en 271 H (884 ap. J.-C.). {cite:al-aalam v.2 p.274}
+## Résumé
+Hamdun ibn Ahmad ibn Amara al-Qassar al-Nisaburi, Abu Salih : soufi, était le cheikh des responsables à Nishapur, d'où se propagea la doctrine de l'erreur. Il était un érudit et un juriste qui suivait l'école révolutionnaire et avait une méthode particulière. Il mourut en 271 H (884 ap. J.-C.). {cite:al-aalam v.2 p.274}
 
-De ses paroles : « Celui d'entre vous qui peut éviter d'être aveugle à ses propres défauts, qu'il le fasse. » {cite:al-aalam v.2 p.274}
+D'après ses mots : « Quiconque parmi vous ne peut être aveugle à ses propres défauts, qu'il le fasse. » {cite:al-aalam v.2 p.274}
 
-## In al-Risala al-Qushayriyya
-Dans [[work/al-risala-al-qushayriyya|al-Risala al-Qushayriyya]], al-Qushayri mentionne Abu Salih Hamdun ibn Ahmad ibn 'Umara al-Qassar : un homme de Nishapur « d'où la voie de la Malamatiyya s'est répandue à Nishapur », compagnon de Salm al-Barusi et d'Abu Turab al-Nakhshabi, mort en 271 H. {cite:risala-qushayriyya-minhaj-2017 p. 152} Parmi les dictons qu'il cite : demandé quand un homme peut parler aux gens, il répondit, quand il lui incombe d'accomplir l'une des obligations de Dieu dans sa connaissance, ou lorsqu'il craint la ruine d'une personne lors d'une innovation dont il espère que Dieu le sauvera ; et : quiconque se croit supérieur à celui du Pharaon a fait preuve d'arrogance. {cite:risala-qushayriyya-minhaj-2017 p. 152} Il raconte qu'un ami de Hamdun est mort alors qu'il était assis à sa tête, et que Hamdun éteignit la lampe, disant : jusqu'à présent, l'huile lui appartenait ; dorénavant, elle appartient aux héritiers. {cite:risala-qushayriyya-minhaj-2017 p. 153}
+## Dans le Traité de Qushayriyya
+Al-Qushayri est traduit dans [[work/al-risala-al-qushayriyya|Surat Qushayri]] par Abu Salih Hamdun ibn Ahmad ibn 'Amara al-Qassar, qui disait qu'il était Nishapuri, 'de qui les enseignements malamatiques se propagèrent à Nishapur.' Il accompagna Salma al-Barusi et Abu Turab al-Nakhshabi, et mourut en 271 H. {cite:risala-qushayriyya-minhaj-2017 p. 152} Parmi ses déclarations figurait qu'on lui demandait quand quelqu'un était autorisé à parler aux autres, et il répondit : S'il est tenu d'accomplir le devoir d'Allah dans sa connaissance, ou craint la destruction de quelqu'un dans une innovation, il espère qu'Allah le sauvera ; et ses paroles : Quiconque pense que son âme est meilleure que celle du Pharaon a montré de l'orgueil. {cite:risala-qushayriyya-minhaj-2017 p. 152} On raconte qu'un de ses amis est mort alors qu'il était dans ses pensées, alors il a éteint la lampe et dit : Jusqu'à ce moment-là, l'huile lui appartenait, et à partir de ce moment-là, elle appartenait aux héritiers. {cite:risala-qushayriyya-minhaj-2017 p. 153}
