@@ -2,8 +2,8 @@
 id: concept/ant-in-hadith
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/ant-in-hadith.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/ant-in-hadith.md}
 ---
 ## خلاصہ
 نبی نے ابو داؤد میں ابن عباس کی ایک رپورٹ کے مطابق چار اقسام کی مخلوقات کو مارنے سے منع کیا: چیونٹی، شہد کی مکھی، آوارہ باز، اور چیخ، جیسا کہ فقہاء نے بیان کیا ہے {cite:sunan-abi-dawud}.

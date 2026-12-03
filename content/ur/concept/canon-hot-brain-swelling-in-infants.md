@@ -2,13 +2,14 @@
 id: concept/canon-hot-brain-swelling-in-infants
 lang: ur
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/canon-hot-brain-swelling-in-infants.md}
 ---
 ## خلاصہ
-ابن سینا بچوں کے دماغ میں ہونے والی ایک گرم سوجن کا ذکر کرتے ہیں جسے وہ عطاس کہتے ہیں؛ اس کا درد اکثر آنکھ اور حلق تک پہنچتا ہے اور چہرہ زرد ہو جاتا ہے، اور علاج چھلکوں، رسوں اور تیلوں سے دماغ کو ٹھنڈا اور تر کرنا ہے {cite:canon-ibn-sina-print-v1 p.215}۔
+ابن سنت نے شیر خوار بچوں کے دماغ میں ایک گرم سوجن کا ذکر کیا ہے، جسے وہ 'العوتا' کہتے ہیں؛ درد اکثر آنکھوں اور گلے تک پہنچتا ہے، چہرہ پیلا ہو جاتا ہے، اور اس کا علاج دماغ کو چھلکوں، رسوں اور تیلوں سے ٹھنڈا اور مرطوب کر کے کیا جاتا ہے {cite:canon-ibn-sina-print-v1 p.215}.
 
 ## علامات
-بچوں کے دماغ میں ایک گرم سوجن ہو سکتی ہے جسے عطاس کہتے ہیں، اس کا درد اکثر آنکھ اور حلق تک پہنچتا ہے اور چہرہ زرد پڑ جاتا ہے {cite:canon-ibn-sina-print-v1 p.215}۔
+بچے ایک گرم سوجن محسوس کر سکتے ہیں جسے الوتاس کہا جاتا ہے، جو اکثر آنکھوں اور گلے تک پہنچتی ہے، اور ان کا چہرہ پیلا ہو جاتا ہے {cite:canon-ibn-sina-print-v1 p.215}.
 
 ## علاج
-تب اس کے دماغ کو ٹھنڈا اور تر کیا جائے کدو اور کھیرے کے چھلکوں، عنب الثعلب کے پانی اور خصوصاً بقلۃ الحمقاء کے رس سے، گلاب کے تیل میں تھوڑا سرکہ ملا کر، اور انڈے کی زردی گلاب کے تیل کے ساتھ، اور ان میں سے ہر ایک کو مسلسل بدلتے رہیں {cite:canon-ibn-sina-print-v1 p.215}۔
+پھر دماغ کو کدو اور کھیرے کے چھلکے، نائٹ شیڈ پانی، خاص طور پر پورسلین جوس، گلاب کے تیل اور تھوڑے سرکہ کے ساتھ، اور انڈے کی زردی گلاب کے تیل سے ٹھنڈا اور نم کرنا چاہیے، تاکہ آمیزہ کو ہمیشہ ایک گلاب سے دوسرے میں تبدیل کیا جائے {cite:canon-ibn-sina-print-v1 p.215}.

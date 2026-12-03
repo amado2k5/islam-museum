@@ -2,8 +2,8 @@
 id: concept/awqat-al-salat
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/awqat-al-salat.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/awqat-al-salat.md}
 ---
 ## تعریف
 وقت کسی خاص معاملے کے لیے ایک مقررہ وقت ہے۔ نماز کے اوقات وہ اوقات ہیں جو قانون ساز انہیں بطور اجرا انجام دینے کے لیے مقرر کرتا ہے، اس لیے وقت ان کی ذمہ داری کی وجہ ہے؛ یہ وقت شروع ہونے سے پہلے درست نہیں ہوتے، اور وقت ختم ہونے کے بعد پورا کیے جاتے ہیں۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3666}
@@ -34,3 +34,6 @@ provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align l
 
 ## کون کبھی کبھی نہیں پاتا
 حنفی قطبی علاقوں کے باشندوں کے بارے میں مختلف ہیں؛ کچھ ہر نماز کا وقت قریب ترین زمین کی پیمائش سے اندازہ لگاتے ہیں، جبکہ دیگر ان نمازوں کو مستثنیٰ قرار دیتے ہیں جن سے وہ وقت نہیں پا سکے۔ مالکیوں اور شافعیوں نے قریبی زمین میں غروب ہونے کا وقت اندازہ لگایا تھا۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3684}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3685}
+
+## اسلامی مواد کے انسائیکلوپیڈیا میں
+کارڈ میں لکھا ہے کہ وقت داخل کرنا نماز کے لیے شرط ہے اور تحریری نمازیں محدود اوقات میں واجب ہیں، جو طلوع آفتاب سے طلوع آفتاب تک شروع ہو رہی ہیں۔ اس میں لکھا ہے کہ اصل اصول یہ ہے کہ نماز ہر وقت جائز ہے، لیکن اسلامی قانون میں نماز فجر کے بعد سے لے کر سورج کے نیزے کی بلندی تک طلوع ہونے تک، اور جب سورج آسمان کے وسط میں طلوع ہوتا ہے اور غروب ہونے تک، جو کہ حرامت کا سب سے کم وقت ہے، ممنوع ہے، نماز عصر سے لے کر غروب آفتاب تک، جو سب سے طویل ہے۔ {cite:islamenc 114/20774} {cite:islamenc 114/20782}

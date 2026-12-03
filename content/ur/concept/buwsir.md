@@ -2,28 +2,29 @@
 id: concept/buwsir
 lang: ur
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/buwsir.md}
 ---
 
 ## ماہیت اور انتخاب
-بوصیر۔ حاشیے کے مطابق یہ مغربی بربشکہ یا آذان الدب ہے {cite:canon-ibn-sina-print-v1 p.401}۔
+بوسیر۔ مدیر کے حاشیے میں بتایا گیا ہے کہ یہ مراکشی بارباشکا ہے، یعنی ریچھ کے کان {cite:canon-ibn-sina-print-v1 p.401}.
 
 ## مزاج اور افعال
-تحلیل کرنے والا، خاص طور پر سنہری پھول والی قسم، اور اعتدال سے صاف کرنے والا {cite:canon-ibn-sina-print-v1 p.401}۔
+پگھلتا ہے، خاص طور پر سنہری گلابی قسم کا، اور معتدل صفائی کرتا ہے {cite:canon-ibn-sina-print-v1 p.401}.
 
 ## اعضاء کے مطابق فوائد
-زینت: اس کی جنگلی قسم، جس کا سنہری پھول بالوں کو سرخ کرتا ہے {cite:canon-ibn-sina-print-v1 p.401}۔
+سجاوٹ: جنگلی قسم جس میں سنہری پھول ہوتا ہے جو اس کے بالوں کو سرخ کر دیتا ہے {cite:canon-ibn-sina-print-v1 p.401}.
 
-ورم اور پھنسیاں: اس کے پتے کا جوشاندہ ورموں میں مفید ہے {cite:canon-ibn-sina-print-v1 p.401}۔
+سوجن اور دانے: پتے کو ابالنے سے سوجن کم ہوتی ہے {cite:canon-ibn-sina-print-v1 p.401}.
 
-زخم اور چھالے: شہد کے ساتھ لگانے سے زخموں اور چھالوں میں آرام آتا ہے {cite:canon-ibn-sina-print-v1 p.401}۔
+زخم اور زخم: زخموں اور زخموں پر شہد لگائیں {cite:canon-ibn-sina-print-v1 p.401}.
 
-جوڑ: جوشاندہ پٹھوں کے ٹوٹنے اور چوٹ میں مفید ہے {cite:canon-ibn-sina-print-v1 p.401}۔
+جوڑ: ابالنا پٹھوں کے زخموں میں مدد دیتا ہے {cite:canon-ibn-sina-print-v1 p.401}.
 
-سر: جوشاندے کے کلی کرنے سے دانت کے درد میں آرام آتا ہے {cite:canon-ibn-sina-print-v1 p.401}۔
+سر: ابال کر غرارے کرنا دانت کے درد میں مدد دیتا ہے {cite:canon-ibn-sina-print-v1 p.401}.
 
-آنکھ: اس کا جوشاندہ گرم آشوبِ چشم میں مفید ہے {cite:canon-ibn-sina-print-v1 p.401}۔
+آنکھیں: ابالنا گرم آنکھوں کو صاف کرنے میں مدد دیتا ہے {cite:canon-ibn-sina-print-v1 p.401}.
 
-سانس کے اعضا: اس کا جوشاندہ پرانی کھانسی میں مفید ہے {cite:canon-ibn-sina-print-v1 p.401}۔
+سانس کے اعضاء: محلول ابالنے سے دائمی کھانسی میں مدد ملتی ہے {cite:canon-ibn-sina-print-v1 p.401}.
 
-اخراج کے اعضا: سفید پتوں اور کالے پتوں والی دونوں قسمیں اسہال میں مفید ہیں {cite:canon-ibn-sina-print-v1 p.401}۔
+فضلہ اعضاء: سفید قسم اور سیاہ پتے دست میں مدد دیتے ہیں {cite:canon-ibn-sina-print-v1 p.401}.

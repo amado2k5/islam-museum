@@ -2,13 +2,14 @@
 id: concept/canon-pulse-of-the-two-sides-and-the-nature-of-pulsation
 lang: ur
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/canon-pulse-of-the-two-sides-and-the-nature-of-pulsation.md}
 ---
 ## خلاصہ
-ابن سینا ایک ہی شخص کے دونوں پہلوؤں کی نبض کے فرق سے استدلال کرتے ہیں کہ پھیلنا اور سمٹنا خود شریان کے جوہر کا فعل ہے {cite:canon-ibn-sina-print-v1 p.177}۔
+ایک شخص کی افقی نبض کے فرق سے، ابن سنت دلیل دیتے ہیں کہ پھیلاؤ اور سکڑاؤ شریان کی اصل میں شامل ہیں {cite:canon-ibn-sina-print-v1 p.177}.
 
-## دونوں پہلوؤں کا اختلاف
-ایک ہی شخص کو یہ پیش آ سکتا ہے کہ اس کے دونوں پہلوؤں کا مزاج مختلف ہو، ایک ٹھنڈا اور دوسرا گرم، تو دونوں پہلوؤں کی نبضیں اس اختلاف کے ساتھ مختلف ہوتی ہیں جو گرمی اور سردی پیدا کرتی ہے، گرم پہلو کی نبض گرم مزاج کی اور ٹھنڈے پہلو کی ٹھنڈے مزاج کی {cite:canon-ibn-sina-print-v1 p.177}۔
+## دو مختلف پہلو
+ایک شخص دونوں طرف مختلف موڈ محسوس کر سکتا ہے—ایک طرف سرد ہے اور دوسری طرف گرم، اس لیے دونوں طرف کی نبضیں حرارت اور سردی کی ضرورت کے مطابق مختلف ہوتی ہیں۔ گرم طرف کی دھڑکن گرم طرف کی دھڑکن ہوتی ہے، اور سرد طرف سرد دھڑکن ہوتی ہے۔ {cite:canon-ibn-sina-print-v1 p.177}.
 
-## اس سے کیا ثابت ہوتا ہے
-اس سے معلوم ہوتا ہے کہ نبض کا پھیلنا اور سمٹنا دل سے مد و جزر کی صورت میں نہیں بلکہ خود شریان کے جوہر کے پھیلنے اور سمٹنے کی صورت میں ہے {cite:canon-ibn-sina-print-v1 p.177}۔
+## یہ کیا دکھاتا ہے
+اس سے یہ سمجھا جاتا ہے کہ دل کی دھڑکن اس کے پھیلاؤ اور سکڑاؤ میں دل کی گردش یا بہاؤ نہیں بلکہ شریان کے مواد کا پھیلاؤ اور سکڑاؤ ہے {cite:canon-ibn-sina-print-v1 p.177}.

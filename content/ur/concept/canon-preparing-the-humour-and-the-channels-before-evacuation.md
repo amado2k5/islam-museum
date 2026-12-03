@@ -2,10 +2,11 @@
 id: concept/canon-preparing-the-humour-and-the-channels-before-evacuation
 lang: ur
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/canon-preparing-the-humour-and-the-channels-before-evacuation.md}
 ---
 ## خلاصہ
-ابن سینا مشورہ دیتے ہیں کہ اسہال اور قے سے پہلے جس خلط کو نکالنا ہو اسے لطیف کیا جائے اور راستے کشادہ اور کھلے کیے جائیں تو بدن تھکن سے بچتا ہے، اور قوی دوا سے پہلے طبیعت کو نرمی اور آسانی سے جواب دینے کا عادی بنانا کامیاب تدبیروں میں شمار کرتے ہیں {cite:canon-ibn-sina-print-v1 p.277}۔
+ابن سینا مشورہ دیتے ہیں کہ پاکیزگی اور قے سے پہلے پسینہ خارج کیا جائے اور نالیاں پھیلانی چاہئیں تاکہ جسم کو تھکن سے بچایا جا سکے۔ وہ آسان اور فوری ردعمل کی عادت کو کامیاب اقدامات میں شمار کرتے ہیں {cite:canon-ibn-sina-print-v1 p.277}.
 
 ## تیاری
-اسہال اور قے سے پہلے جس خلط کو نکالنا ہو اسے لطیف کرنا اور راستوں کو کشادہ اور کھولنا ضروری ہے کیونکہ اس سے بدن تھکن سے بچتا ہے۔ قوی دوا سے پہلے طبیعت کو نرمی اور مطلوبہ اسہال یا قے پر آسانی سے آمادگی کا عادی بنانا کامیاب تدبیروں میں سے ہے۔ جن کے ہائپوکونڈریم دبلے ہوں ان کے لیے اسہال اور قے دشوار، تھکا دینے والے اور خطرناک ہیں {cite:canon-ibn-sina-print-v1 p.277}۔
+صفائی اور قے کرنے سے پہلے، خارج ہونے والے پسینہ کو پتلا کرنا چاہیے اور نالیوں کو پھیلا کر کھولنا چاہیے، کیونکہ اس سے جسم تھکاوٹ سے بچتا ہے۔ قدرت کے عادی ہونا، مضبوط دوا سے پہلے، نرمی اور مطلوبہ صفائی یا قے پر آسان ردعمل کامیاب اقدامات میں سے ایک ہے۔ صفائی اور قے کرنا مشکل، تھکا دینے والا اور خطرناک ہے ان لوگوں کے لیے جو جنون-جبری فضلہ کا شکار ہوتے ہیں۔ {cite:canon-ibn-sina-print-v1 p.277}.

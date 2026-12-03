@@ -2,8 +2,8 @@
 id: concept/asma-al-fattah
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/concept/asma-al-fattah.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/asma-al-fattah.md}
 ---
 
 ## خلاصہ
@@ -14,3 +14,8 @@ provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align l
 
 ## سنت میں
 انہوں نے ابو حریرہ کی حدیث میں روایت کی: "اللہ کے انوے نام ہیں، سو کے سوا ایک کے؛ اور جو انہیں یاد کرے گا وہ جنت میں جائے گا۔" {cite:sahih-muslim}.
+
+## اسلامی مواد کے انسائیکلوپیڈیا میں
+یہ کارڈ نام 'الفتاح' کو اس شخص کے طور پر بیان کرتا ہے جو اپنے بندوں میں اپنے قانونی، مہلک اور سزا دینے والے احکاموں کے مطابق فیصلہ کرتا ہے، ان کے لیے اپنی رحمت اور رزق کے دروازے کھولتا ہے، اور انہیں دنیا اور آخرت میں فتح عطا کرتا ہے۔ اس میں ابن جریر، الخطابی اور السعدی کا بھی حوالہ دیا گیا ہے، اور کہا گیا ہے کہ یہ اللہ تعالیٰ کے معروف ناموں میں شامل ہے، حالانکہ زیادہ تر لوگ جو سب سے خوبصورت ناموں کے بارے میں لکھتے ہیں، ان کا ذکر کرتے ہیں {cite:islamenc 104/1558}.
+
+قرآن میں اس نام کے مقامات میں ذکر کیا گیا ہے: [[passage/quran-34-26|34:26]] {cite:islamenc 104/1558}.

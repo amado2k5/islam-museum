@@ -2,8 +2,8 @@
 id: concept/asma-al-raqib
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/concept/asma-al-raqib.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/asma-al-raqib.md}
 ---
 
 ## خلاصہ
@@ -14,3 +14,8 @@ provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align l
 
 ## سنت میں
 انہوں نے ابو حریرہ کی حدیث میں روایت کی: "اللہ کے انوے نام ہیں، سو کے سوا ایک کے؛ اور جو انہیں یاد کرے گا وہ جنت میں جائے گا۔" {cite:sahih-muslim}.
+
+## اسلامی مواد کے انسائیکلوپیڈیا میں
+یہ کارڈ نام "الرقیب" کو ہر چیز کا جاننے والا، رازوں اور ضمیر کا گواہ قرار دیتا ہے، اس لیے اس سے کوئی راز یا نجی چیز پوشیدہ نہیں ہے۔ یہ نام ابن جریر، الزجاج، ابن تیمیہ اور السعدی سے منتقل ہوتا ہے، اور کہا جاتا ہے کہ یہ ان ناموں میں شامل ہے جن پر اختلاف ہے، اگرچہ بعض علماء ان کے دشمن ہیں جو سب سے خوبصورت ناموں میں ہیں۔ ان میں الخطبی، ابن مندہ، الحلمی، البیحقی، الاصفہانی، ابن العربی، القرطوبی، ابن القییم، ابن الوزير، ابن حجر، السعیدی، العثیمین، الحمود، اور الشربسی شامل ہیں۔ {cite:islamenc 104/1573}.
+
+قرآن میں اس نام کے مقامات میں ذکر کیا گیا ہے: [[passage/quran-4-1|4:1]]، [[passage/quran-5-117|5:117]]، [[passage/quran-33-52|33:52]] {cite:islamenc 104/1573}.

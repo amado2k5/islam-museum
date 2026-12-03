@@ -2,8 +2,8 @@
 id: concept/asma-al-wahid
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/concept/asma-al-wahid.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/asma-al-wahid.md}
 ---
 
 ## خلاصہ
@@ -14,3 +14,10 @@ provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align l
 
 ## سنت میں
 انہوں نے ابو حریرہ کی حدیث میں روایت کی: "اللہ کے انوے نام ہیں، سو کے سوا ایک کے؛ اور جو انہیں یاد کرے گا وہ جنت میں جائے گا۔" {cite:sahih-muslim}.
+
+## اسلامی مواد کے انسائیکلوپیڈیا میں
+یہ کارڈ نام "الواحد - الاحد" کو اس کے طور پر بیان کرتا ہے جو اپنی ربوط، الوہیت، ناموں اور صفات میں تمام کمالات رکھتا ہے، اس لیے وہ ان میں شریک نہیں ہوتا۔ اس میں ابن تیمیہ، ابن القائم، اور سعدی کا حوالہ دیا گیا ہے، اور کہا گیا ہے کہ یہ اللہ تعالیٰ کے مقررہ ناموں میں شامل ہے، حالانکہ خوبصورت ناموں کے بارے میں لکھنے والوں میں سے زیادہ تر نے اس کا ذکر کیا {cite:islamenc 104/1554}.
+
+قرآن میں اس نام کے مقامات میں ذکر کیا گیا ہے: [[passage/quran-40-16|40:16]]، [[passage/quran-14-48|14:48]] {cite:islamenc 104/1554}.
+
+یہ کارڈ نام "الوحد" کو اس کے طور پر بیان کرتا ہے جو اپنی ذات، صفات اور اعمال میں تمام کمالات رکھتا ہے، اور ان میں سے کسی میں شریک نہیں۔ یہ کتاب ابن تیمیہ، ابن القیم اور السعدی کے اقوال بھی بیان کرتا ہے {cite:islamenc 104/36282}.

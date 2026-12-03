@@ -2,8 +2,8 @@
 id: concept/asma-al-hadi
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/concept/asma-al-hadi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/asma-al-hadi.md}
 ---
 
 ## جائزہ
@@ -14,3 +14,8 @@ provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align l
 
 ## لوگوں کی زندگیوں میں
 سیرہ میں رہنمائی کے مظاہروں میں سلمان فارسی کا سچائی کی تلاش کا سفر ہے—زرتشتیت سے عیسائیت تک—یہاں تک کہ خدا نے انہیں مدینہ میں اسلام کے لیے بچایا۔ {cite:mubarakpuri-raheeq}
+
+## اسلامی مواد کے انسائیکلوپیڈیا میں
+کارڈ میں نام "الہادی" کو اس طرح بیان کیا گیا ہے کہ وہ اپنے بندوں کو ہر اس چیز کی طرف رہنمائی کرتا ہے جو ان کے فائدے میں ہو، جو انہیں نقصان پہنچاتی ہے اسے دور رکھتا ہے، اور جسے چاہے رہنمائی کی طرف رہنمائی کرتا ہے۔ اس میں حلمی، ابن تیمیہ، ابن القییم، اور السعادی کے اقتباسات بھی شامل ہیں۔ اس میں یہ بھی کہا گیا ہے کہ علماء کا ایک گروہ ان کے دشمن ہے سب سے خوبصورت ناموں میں، جن میں جعفر الصادق، سفیان بن عینہ، الخطبی، ابن مندہ، الحلمی، البیحقی، ابن العربی، القرطوبی، ابن الوزير، ابن حجر، اور السعدی شامل ہیں {cite:islamenc 104/1556}.
+
+قرآن میں اس نام کے مقامات میں ذکر کیا گیا ہے: [[passage/quran-25-31|25:31]]، [[passage/quran-22-54|22:54]] {cite:islamenc 104/1556}.

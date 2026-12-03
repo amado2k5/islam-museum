@@ -2,8 +2,8 @@
 id: concept/asma-al-ali
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/concept/asma-al-ali.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/asma-al-ali.md}
 ---
 
 ## خلاصہ
@@ -14,3 +14,12 @@ provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align l
 
 ## سنت میں
 انہوں نے ابو حریرہ کی حدیث میں روایت کی: "اللہ کے انوے نام ہیں، سو کے سوا ایک کے؛ اور جو انہیں یاد کرے گا وہ جنت میں جائے گا۔" {cite:sahih-muslim}.
+
+## اسلامی مواد کے انسائیکلوپیڈیا میں
+کارڈ میں "الاعلیٰ - الاعلیٰ المتعل" کے ناموں کی تعریف ایسی ہے جو ہر پہلو میں اللہ کے لیے بلند ہونے کے تمام معانی کی تصدیق کرتے ہیں: جوہر کی بلندی، مرتبے کی بلندی، اور ظلم کی بلندی۔ یہ اس کے معنی کے بارے میں ابن تیمیہ، ابن القییم، اور السعدی کا حوالہ دیتا ہے، اور کہا جاتا ہے کہ یہ اللہ تعالیٰ کے قائم شدہ ناموں میں شامل ہے، حالانکہ خوبصورت ناموں کے بارے میں لکھنے والوں میں سے زیادہ تر نے اس کا ذکر کیا {cite:islamenc 104/1567}.
+
+قرآن میں اس نام کے مقامات میں ذکر کیا گیا ہے: [[passage/quran-2-255|2:255]]، [[passage/quran-22-62|22:62]]، [[passage/quran-40-12|40:12]]، [[passage/quran-87-1|87:1]]، [[passage/quran-92-20|92:20]]، [[passage/quran-13-9|13:9]] {cite:islamenc 104/1567}.
+
+یہ کارڈ نام 'العلہ' کو ایک ایسا نام قرار دیتا ہے جو ہر پہلو میں اللہ کے لیے بلند ہونے کے تمام معانی کی تصدیق کی نشاندہی کرتا ہے: خود کی بلندی، مرتبے کی بلندی، اور ظلم کی بلندی۔ اس میں ابن تیمیہ، ابن القیم، اور سعدی کے الفاظ بھی اس کے معنی کے حوالے سے حوالہ دیے گئے ہیں۔ {cite:islamenc 104/36279}.
+
+یہ کارڈ نام 'علی' کو اس شخص کے طور پر بیان کرتا ہے جو ہر لحاظ سے مطلق بلندی رکھتا ہو: بلند رتبہ، غلامی، اور خود برتری۔ یہ اس کے معنی کے بارے میں ابن تیمیہ، ابن القیم، اور السعدی سے بھی اقوال منتقل کرتا ہے۔ {cite:islamenc 104/36280}.

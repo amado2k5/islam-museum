@@ -2,14 +2,15 @@
 id: concept/arnab-bahri
 lang: ur
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/arnab-bahri.md}
 ---
 
 ## ماہیت اور انتخاب
-ایک سرخی مائل خول دار جانور، جس کے اندر کے حصوں میں دانت کے پتوں جیسی چیزیں ہیں {cite:canon-ibn-sina-print-v1 p.377}۔ کتاب اسے ارنب بحری کے نام سے الگ درج کرتی ہے، اور یہ اس خشکی کے خرگوش سے الگ ہے جو الف کے باب میں پہلے آ چکا ہے {cite:canon-ibn-sina-print-v1 p.377}۔
+ایک جانور جس کا خول سرخ مائل ہوتا ہے، جس کے اندرونی حصے دانتوں کے پتوں سے مشابہت رکھتے ہیں {cite:canon-ibn-sina-print-v1 p.377}. کتاب میں اس کا ذکر سمندری خرگوش ⁦(ریبٹ بحری)⁩ کے طور پر کیا گیا ہے، جو اس جنگلی خرگوش ⁦(ریبٹ بیری)⁩ سے الگ ہے جو پہلے حرف الف کے تحت ظاہر ہوا تھا {cite:canon-ibn-sina-print-v1 p.377}.
 
 ## مزاج اور افعال
-اس اندراج میں کتاب مزاج بیان نہیں کرتی؛ اس کا خون گرم بتایا گیا ہے {cite:canon-ibn-sina-print-v1 p.378}۔
+کتاب اس کلاس میں اسے کوئی کردار نہیں دیتی؛ کہا جاتا ہے کہ اس کا خون گرم ہے {cite:canon-ibn-sina-print-v1 p.378}.
 
 ## اعضاء کے مطابق فوائد
-زینت: اس کا خون گرم ہے اور جھائیوں اور برص کو صاف کرتا ہے؛ جلا ہوا سر، خاص طور پر ریچھ اور سانپ کی چربی کے ساتھ، گنجے پن میں بال اگاتا ہے؛ اور پورا ہی لیپ کیا جائے تو بال اتار دیتا ہے {cite:canon-ibn-sina-print-v1 p.378}۔ آنکھ: لیپ اور کحل کے طور پر بینائی صاف کرتا ہے {cite:canon-ibn-sina-print-v1 p.378}۔ زہر: اسے زہریلی دواؤں میں شمار کیا گیا ہے، جو پھیپھڑے میں زخم کر کے مارتی ہے {cite:canon-ibn-sina-print-v1 p.378}۔
+اونٹ: اس کا خون گرم ہوتا ہے اور جھائیاں اور وائٹلیگو دور کرتا ہے؛ اس کا جلتا ہوا سر خاص طور پر ریچھ اور سانپ کے تیل سے بالوں کو الوپیشیا میں بڑھاتا ہے؛ اور جب مکمل طور پر ڈھانپ دیا جاتا ہے تو بال ہٹا دیتا ہے {cite:canon-ibn-sina-print-v1 p.378}. آنکھیں: کمپریس اور زعفران کی صورت میں بینائی کو صاف کرتی ہے {cite:canon-ibn-sina-print-v1 p.378}. زہر: زہریلی ادویات سمجھی جاتی ہیں اور پھیپھڑوں کے زخموں کے ذریعے ماری جاتی ہیں {cite:canon-ibn-sina-print-v1 p.378}.
