@@ -27,7 +27,7 @@ Peygamberimiz, İbn Ömer'in huzurunda Ebu Bekir'e şöyle buyurdu: "Sen benim k
 İbn el-Athir rivayet etti ki, müşriklerden biri Peygamberi boğarak neredeyse öldürüyordu. Bunun üzerine Ebu Bekir öne çıktı, omzundan tuttu ve onu iterek uzaklaştırdı ve şöyle dedi: "Bir adamı 'Rabbim Allah' dediği için öldürür müydünüz?" {cite:usd-al-ghaba ص706}.
 
 ## On İncilci
-Abdülrahman ibn Avf rivayet etti ki, Peygamber şöyle buyurdu: “Ebu Bekir cennettedir, Ömer de cennettedir…” ve on {cite:usd-al-ghaba ص706} saydı.
+Abdülrahman ibn Avf rivayet etti ki, Peygamber şöyle buyurdu: “Ebu Bekir cennettedir, Ömer de cennettedir” ve on {cite:usd-al-ghaba ص706} saydı.
 
 ## Peygamberden sonraki fazileti
 İbn Ömer rivayet etti ki, insanlar Peygamberin ümmetin en iyisi olduğunu, sonra Ebu Bekir'in, sonra da Ömer'in geldiğini söylerlerdi {cite:usd-al-ghaba ص707}. Şabi, İbn Abbas'tan rivayetle, onun İslam'ı ilk kabul eden kişi olduğunu söyledi {cite:usd-al-ghaba ص703}. Ebu Salih rivayet etti ki, Ömer, kendisinden önce Ebu Bekir'i tercih edene vurduktan sonra şöyle bir hutbe verdi: "Şüphesiz bu ümmetin Peygamberinden sonra en iyisi Ebu Bekir'dir" {cite:usd-al-ghaba ص708}.
