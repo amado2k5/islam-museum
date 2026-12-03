@@ -99,8 +99,8 @@ def build(limit):
     wd = os.path.join(BR, "to-vast", "work")
     texts, orders = {}, []
     for c in cands:
-        if os.path.exists(os.path.join(wd, c["oid"] + ".json")):
-            continue
+        if os.path.exists(os.path.join(wd, c["oid"] + ".json")) or os.path.exists(os.path.join(BR, "to-vast2", "work", c["oid"] + ".json")):
+            continue  # already queued (the balancer moves orders to the second server)
         d = X.record(c["id"])
         if not d:
             continue

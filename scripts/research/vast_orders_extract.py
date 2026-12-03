@@ -381,7 +381,7 @@ def gate(f, text_file, hits):
 
 def ingest(prefix):
     wd = os.path.join(BR, "to-vast", "work")
-    files = sorted(glob.glob(os.path.join(wd, f"{prefix}-ext__*.json")))
+    files = sorted(glob.glob(os.path.join(wd, f"{prefix}-ext__*.json")) + glob.glob(os.path.join(BR, "to-vast2", "work", f"{prefix}-ext__*.json")))  # the balancer moves orders to the second server
     rows, summary = [], []
     allfacts = {}
     for of in files:
@@ -389,6 +389,8 @@ def ingest(prefix):
         rf = os.path.join(RES, os.path.basename(of))
         if not os.path.exists(rf):
             rf = os.path.join(BR, "from-vast", "results", os.path.basename(of))
+        if not os.path.exists(rf):
+            rf = os.path.join(BR, "from-vast2", "results", os.path.basename(of))
         if not os.path.exists(rf):
             summary.append((order["record"], "waiting", 0, 0, 0))
             continue

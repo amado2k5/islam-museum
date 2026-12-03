@@ -16,6 +16,7 @@ open a new block on top with the new version and today's date.
 ## v3.2.0 — 2026-12-03
 
 ### Added
+- Prose-filling tooling: an identity step (a rented GPU server decides, with a verbatim quote, whether a book entry is about the same man as a museum record) and an idle monitor for the rented servers; together with the extraction job they produced about 100 person dossiers from al-A'lam and Wafayat al-A'yan. Why it matters: more thin person pages can be filled from sources the museum already holds.
 - A file-name safety check (`scripts/check-filenames.ts`) now runs in `npm run validate`, in the pre-commit hook and in both landers: no path may use a Windows device name (nul, aux, con, com1, lpt1 and the rest), an illegal character, a trailing dot or space, an over-long name, a macOS metadata file, or differ from a neighbour only by case. A shared `safe_slug()` (Python and TypeScript) gives reserved real-world names a qualifier and keeps the plain id as an alias. This stops a repeat of the `nul` problem for the Windows translation laptop.
 
 ### Fixed
