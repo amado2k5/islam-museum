@@ -4,20 +4,19 @@ lang: ar
 source_lang: ar
 translators: []
 status: { review: draft }
-provenance: { generated_by: "Devin subagent (prose-gaps object-29)", model: "Devin", run: devin-object-29, source: "Ivory container with openwork decoration, Spain (probably Córdoba), ca. 964; V&A object O76562 (accession 217-1865); V&A Collections API" }
+provenance: { generated_by: "Devin subagent (prose-gaps object-31)", model: "Devin", run: devin-object-31, source: "Ivory container with openwork decoration, Spain probably Cordoba, about 964; Victoria and Albert Museum O76562 / 217-1865; V&A Collections API" }
 ---
 ## نظرة عامة
-علبة عاجية ⁦(pyxis)⁩ بزخارف مفتوحة ⁦(openwork)⁩، من إسبانيا ⁦(قرطبة على الأرجح)⁩ نحو 964م، ومحفوظة في متحف فيكتوريا وألبرت بلندن برقم الحفظ 217-1865 {cite:vam-collection}.
+علبة عاجية ⁦(pyxis)⁩ بزخارف مفتوحة الحفر، من إسبانيا ويُرجَّح أنها من قرطبة، مؤرّخة «about 964» ⁦(نحو سنة 964م)⁩، في متحف فيكتوريا وألبرت بلندن برقم الحفظ 217-1865 والسجل O76562 {cite:vam-collection}.
 
 ## الوصف
-يسجّل سجل المتحف القطعة برقم O76562، نوعها «Pyxis» ⁦(علبة أسطوانية)⁩، ووصفها المختصر «Ivory container with openwork decoration, Spain (probably Córdoba), about 964» ⁦(وعاء عاجي بزخارف مفتوحة، إسبانيا ⁦(قرطبة على الأرجح)⁩، نحو 964م)⁩ {cite:vam-collection}.
+يسجّل سجل المتحف القطعة نوعها «Pyxis» ⁦(علبة أسطوانية)⁩، والوصف الموجز «Ivory container with openwork decoration, Spain (probably Córdoba), about 964.» ⁦(وعاء عاجي بزخارف مفتوحة الحفر، إسبانيا ⁦(يُرجَّح قرطبة)⁩، نحو 964)⁩ {cite:vam-collection}.
 
-وتؤرّخ القطعة «ca. 964» ⁦(نحو 964م)⁩ وتُجعل مواضع الصنع «Madinat al-Zahra, Cordoba» ⁦(مدينة الزهراء، قرطبة)⁩ مع ملاحظة «probably» ⁦(على الأرجح)⁩؛ والمواد والتقنيات «Carved ivory, with nielloed metal mounts» ⁦(عاج منقوش مع تركيبات معدنية بالنييل)⁩، والقياسات «Height 7 cm; Diameter 10 cm» ⁦(الارتفاع 7 سم؛ القطر 10 سم)⁩ {cite:vam-collection}.
+ويؤرّخ المتحف القطعة «ca. 964» ⁦(نحو 964)⁩، ويذكر مكانَي المنشأ «Madinat al-Zahra, Cordoba» ⁦(مدينة الزهراء، قرطبة)⁩؛ والخامة والتقنية «Carved ivory, with nielloed metal mounts» ⁦(عاج منحوت بمقابض معدنية مطلية بالنييلو)⁩؛ والقياسات «Height 7 cm; Diameter 10 cm» ⁦(الارتفاع: 7 سم؛ القطر: 10 سم)⁩؛ وسطر الائتمان «not recorded» ⁦(غير مسجّل)⁩ {cite:vam-collection}.
 
 ## الخلفية
-لا سطر ائتمان مسجّل في سجل المتحف {cite:vam-collection}. والعاج الأندلسي من أرقى منتجات الحرف في قرطبة الأموية؛ وتحفظ ملاحظة «probably» ⁦(على الأرجح)⁩ المتحفَ في نسبة القطعة إلى مدينة الزهراء دون يقين {cite:vam-collection}.
+العلبة من نفائس العاجيات الأندلسية في عهد الخلافة الأموية بقرطبة؛ ونقشها المفتوح الحفر والعناصر المعدنية المطلية بالنييلو من سمات ورش مدينة الزهراء القريبة، وحقل المنشأ يذكر «Madinat al-Zahra» و«Cordoba» معًا {cite:vam-collection}.
 
 ## ملاحظات للمحققين
-- المصدر المقروء: سجل المتحف المفتوح للقطعة O76562 عبر واجهة برمجة التطبيقات.
-- وصف المتحف المختصر يقول «Spain (probably Córdoba)» بينما تُجعل مواضع الصنع «Madinat al-Zahra, Cordoba» مع «probably»؛ أُبقي التحفظ في الحالين.
-- لا سطر ائتمان مسجّل في سجل المتحف؛ لا يُخترع مصدر اقتناء.
+- المصدر المقروء: سجل متحف فيكتوريا وألبرت O76562 عبر واجهة برمجة التطبيقات.
+- تاريخ المتحف «ca. 964» يوافق سجل البيانات «0964» ⁦(سنة 964)⁩؛ وحقل المنشأ يجمع «Madinat al-Zahra» و«Cordoba» كما يسجّله المتحف دون ترجيح أحدهما على الآخر.

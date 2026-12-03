@@ -168,6 +168,31 @@ open a new block on top with the new version and today's date.
 - 25 passage pages written or extended in Arabic by a deterministic generator from each record's own fields (tiers: A 0, B 0, C 25, D 0): collection or work, number or reference, book name, the grades of the named graders where the hadith-api record is confirmed, and for records without such a record only the work, reference and source the record already carries. No hadith wording or title is quoted.
 - 25 passage pages written or extended in Arabic by a deterministic generator from each record's own fields (tiers: A 0, B 0, C 25, D 0): collection or work, number or reference, book name, the grades of the named graders where the hadith-api record is confirmed, and for records without such a record only the work, reference and source the record already carries. No hadith wording or title is quoted.
 - 25 passage pages written or extended in Arabic by a deterministic generator from each record's own fields (tiers: A 0, B 0, C 25, D 0): collection or work, number or reference, book name, the grades of the named graders where the hadith-api record is confirmed, and for records without such a record only the work, reference and source the record already carries. No hadith wording or title is quoted.
+- Object packet 31 — 19 objects drafted from museum records: an illustrated
+    folio of al-Jazari's Elephant Clock, probably Syria or Iraq, dated 715
+    AH/1315 CE (Met 57.51.23), a rectangular carved wooden ceiling, Egyptian
+    or Spanish 15th century (V&A O297459 / FWK.LOST.838-2007), Ilkhanid
+    Baghdad folios on Khusrau Parviz and Nushirwan from a Shahnama, c.
+    1299 (Cleveland 1944.480), the Anhalt Medallion Carpet of Iran, probably
+    first half 16th century (Met 46.128), a Kubachi fritware dish, Caucasus
+    or northern Iran, c. 1600 (Cleveland 1915.595), a Safavid Iranian
+    engraved-brass astrolabe, 1600–1700 (V&A O138837 / 419-1876), the
+    "Bellini" carpet of Turkey, 16th–17th century (Met 22.100.114), an
+    Iznik dish of two birds among flowering plants, ca. 1575–90 (Met
+    59.69.1), the Sword of Aurangzeb, Mughal ca. 1680 (V&A O158364 /
+    IS.218&A-1964), an Abbasid Basra dish with splashes of green, 830–900
+    (Cleveland 1915.304), a Deccan gauntlet sword with a Solingen blade,
+    first quarter 17th century (V&A O158360 / 3327 IS), an openwork ivory
+    pyxis of Madinat al-Zahra, ca. 964 (V&A O76562 / 217-1865), the Five
+    Medallion Carpet of probably Cairo, ca. 1500 (Met 1970.105), an Iznik
+    dish with grape bunches, 1550–1570 (V&A O85935 / 716-1902), a mid-16th
+    century silk lampas (kemha) fragment, probably Istanbul (Met 52.20.22),
+    Ukaydir's gold-laced brocade qaba' as a textual attestation in Ibn
+    Hisham's Sira (gap dossier — book attestation, not a museum object), a
+    Shah Jahan Album leaf of 1627–28 (Met 55.121.10.24), a carved painted
+    and gilded Spanish wooden ceiling of the 16th century (Met 56.234.35),
+    and a Safavid Isfahan sketch of a young man with Persian calligraphy,
+    1630–50 (Cleveland 1925.132).
 - Object packet 30 — 20 objects drafted from museum records: a large Iznik
     dish with artichokes, Turkey, Ottoman period, c. 1535–40 (Cleveland
     1995.17), a blue stamped glass coin weight of one dirham from the
@@ -207,6 +232,11 @@ open a new block on top with the new version and today's date.
 - **The projection, the sync and the Worker are pinned by 78 tests.** `scripts/graph/projection.test.ts` (26, in `npm test`): labels, languages, years, provenance, one relation per fact, perspectives, stable hashes, the capacity thresholds and the priority subgraph, the sync's plan, its mass-delete guard and its environment stamp, the credentials-file reader. `workers/graph-api/test/` (52, `node --test`): parameters refused by name, statements that take nothing from a caller's text, a check that the Worker has exactly one write, both MCP protocol eras, the four export formats, and ten live tests that run the Worker's code against a real database (skipped without one): the two benchmark connections of the specification (al-Shafi'i and Ahmad ibn Hanbal, one cited step; al-Farabi and Ibn Sina, a chain of learning), a bounded and repeatable neighbourhood, the century filter, cited viewpoints, a closed JSON-LD document and an agent's two-call lookup. All ten pass against the local mirror and against the UAT AuraDB instance.
 
 ## v3.1.0 — 2026-11-30
+### Added
+- **70 more machine-translated pages join the museum (3 December 2026).** English, Spanish, French, Indonesian, Turkish and Urdu pages produced by Google Translate documents (drafts, not read by a human) are added beside their originals after passing the number, citation, honorific and ellipsis checks.
+- **22 more machine-translated pages join the museum (3 December 2026).** Pages in English, Spanish, French, Indonesian, Turkish and Urdu translated by Google Translate documents (draft, not read by a human) now sit beside their Arabic or English originals, after passing the number, citation, honorific and ellipsis checks.
+### Fixed
+- **Machine-translation import accepts numbers spelled in words (3 December 2026).** The translation importer now accepts a page when the translator writes a digit for a number the source spells in words (the nineties becomes 1990) as long as no number of the source is lost or changed, and it records Word for Windows correctly in a page's provenance. Pages whose digits are lost or altered are still rejected.
 ### Added
 - 25 passage pages written or extended in Arabic by a deterministic generator from each record's own fields (tiers: A 0, B 0, C 25, D 0): collection or work, number or reference, book name, the grades of the named graders where the hadith-api record is confirmed, and for records without such a record only the work, reference and source the record already carries. No hadith wording or title is quoted.
 - 25 passage pages written or extended in Arabic by a deterministic generator from each record's own fields (tiers: A 0, B 0, C 25, D 0): collection or work, number or reference, book name, the grades of the named graders where the hadith-api record is confirmed, and for records without such a record only the work, reference and source the record already carries. No hadith wording or title is quoted.
