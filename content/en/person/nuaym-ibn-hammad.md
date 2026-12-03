@@ -2,14 +2,15 @@
 id: person/nuaym-ibn-hammad
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/nuaym-ibn-hammad.md}
 ---
 
 ## Overview
-Nu'aym ibn Hammad, a narrator in the chain of the hadith "None of you truly believes until his desire follows what I have brought," which is the forty-first hadith of the Forty {cite:ibn-rajab-jami-ulum-hikam p.824-825}.
+Naeem bin Hammad, narator dalam seri hadis: "Tidak ada dari kalian yang benar-benar percaya sampai dia mengikuti keinginannya yang membawanya," yang merupakan hadis keempat puluh satu dari empat puluh tahun {cite:ibn-rajab-jami-ulum-hikam p.824-825}.
 
-## Place in the chain
-He stands between Abd al-Wahhab al-Thaqafi, Abd al-Rahman ibn Hatim al-Muradi, and Ibn Warra {cite:ibn-rajab-jami-ulum-hikam p.824-825}.
+## Status dalam Seri
+Berdiri di antara Abdul Wahhab al-Thakafi, Abd al-Rahman ibn Hatim al-Muradi, dan Ibn Wara'ah {cite:ibn-rajab-jami-ulum-hikam p.824-825}.
 
-## Dispute over the hadith
-The hafiz Abu Musa al-Madini said: this hadith is disputed on the authority of Nu'aym, and it has been said that in it he reported "Some of our shaykhs told us, Hisham or someone else told us." Ibn Rajab said: its authentication is very far-fetched on several grounds, among them that Nu'aym alone transmitted it {cite:ibn-rajab-jami-ulum-hikam p.824-825}.
+## Perselisihan tentang Hadis
+Hafiz Abu Musa al-Madini berkata: Hadis ini diperdebatkan tentang Nu'aym, dan dikatakan bahwa ia berkata, "Beberapa guru kami memberitahu kami, Hisham atau orang lain." Ibn Rajab berkata: Keaslian hadis sangat tidak pasti karena beberapa alasan, termasuk karena hanya Na'im yang meneruskannya {cite:ibn-rajab-jami-ulum-hikam p.824-825}.

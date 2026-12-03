@@ -2,9 +2,10 @@
 id: person/rabia-al-ray
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/rabia-al-ray.md}
 ---
-## Overview
-Rabi'a ibn Farrukh al-Taymi by clientage, the Medinan Abu 'Uthman, known as Rabi'a al-Ra'y, was an imam, hafiz, jurist and mujtahid; his discernment in ra'y earned him his name. He was generous, spending forty thousand dinars on his fellows, and when al-Saffah came to Medina and offered him money he declined it. He died in 136 AH (753 CE). {cite:al-aalam v.3 p.16}
+## Ringkasan
+Rabi'ah ibn Farukh al-Taymi dengan kesetiaan, al-Madani, Abu Uthman, yang dikenal sebagai Rabi'ah al-Ra'i: seorang imam, penghafal, ahli hukum, dan ahli hukum, dengan pendapat yang tajam, sehingga memberinya gelar 'Faqih'. Ia termasuk di antara yang dermawan, menghabiskan empat puluh ribu dinar untuk saudara-saudaranya. Ketika al-Saffah tiba di Madinah, ia memesan uang untuknya, tetapi ia tidak menerimanya. Ia meninggal pada tahun 136 H (753 M). {cite:al-aalam v.3 p.16}
 
-Ibn al-Majishun said: I never saw anyone with a firmer grasp of the Sunna than Rabi'a. He was the fatwa-man of Medina, and it was through him that Imam Malik took his fiqh. He died at al-Hashimiyya in the Anbar lands. {cite:al-aalam v.3 p.16}
+Ibn al-Majshun berkata: Saya belum pernah melihat ada yang lebih menghafal Sunnah daripada Rabi'ah, dan dialah yang mengeluarkan fatwa di Madinah, dan Imam Malik belajar fiksi darinya. Ia meninggal di Hashimite di tanah Anbar. {cite:al-aalam v.3 p.16}

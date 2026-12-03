@@ -2,29 +2,30 @@
 id: person/qazi-said-qumi
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/qazi-said-qumi.md}
 ---
 
-# Qadi Sa'id Qumi
+# Hakim Saeed Qummi
 
-Muhammad-Sa'id ibn Muhammad-Mofid Qumi (1640–after 1696), known as Qadi Sa'id and by the affectionate title Hakim Kuchak, "the Little Sage", was a philosopher, jurist, mystic, poet and physician of Safavid Qom.
+Muhammad Saeed bin Muhammad Mufid Qummi (1640–setelah 1696 M), dikenal sebagai Qadi Saeed dan bergelar 'Hakim Kojak,' yang berarti Sang Bijak Kecil, adalah seorang filsuf, ahli hukum, mistikus, penyair, dan dokter dari zaman Safavid Qom.
 
-## Life
+## Kehidupannya
 
-He was born in Qom on 10 Dhu'l-Qa'da 1049 / 3 March 1640. His father, himself a scholar-physician, taught him medicine and philosophy. In philosophy he studied under Rajab Ali Tabrizi, a pupil of Mir Fendereski's circle; in the religious sciences under Fayz Kashani; and — the sources add, though WikiNoor notes the point is disputed — under Abd al-Razzaq Lahiji. He served as qadi of Qom, the office his name preserves, and as its shaykh al-Islam. Summoned to Isfahan by Shah Abbas II, he became a court physician and tutor to the courtiers and led the royal Friday prayer, before returning to Qom to teach and write for the rest of a long life.
+Ia lahir di Qom pada tanggal sepuluh Dhu al-Qi'dah 1049 H, yang bertepatan dengan 3 Maret 1640 M. Ayahnya adalah seorang cendekiawan dan dokter yang mengajarinya kedokteran dan filsafat. Ia belajar kebijaksanaan dari Rajab Ali al-Tabrizi dari lingkaran murid Mir Fenderski, dan ilmu agama dari Fayd al-Kashani. Sumber-sumber menambahkan Abdul Razzaq al-Lahiji—meskipun Wiki Noor mencatat bahwa muridnya menjadi bahan perdebatan. Ia menjabat sebagai hakim Qom, posisi yang namanya tetap dipertahankan olehnya, dan menjadi sheikh Islam di sana. Shah Abbas II mengundangnya ke Isfahan, di mana ia menjadi dokter istana, guru bagi anak buahnya, dan pemimpin shalat Jumat kerajaan. Ia kemudian kembali ke Qom untuk belajar dan menulis musik sepanjang sisa hidupnya yang panjang.
 
-His death date is unsettled, and the record preserves the readings rather than choosing silently: the older biographical tradition gives 1103 AH (the stub's 1692), the English article 18 Ramadan 1691, and the Persian article only "between 1100 and 1107 AH" at Qom. Encyclopaedia Iranica shows that he completed the third volume of his great commentary on 18 Ramadan 1107 / 20 April 1696, so he died after that date; his grave in Qom stands at the start of Chaharmardan street, near the shrine of Ali ibn Babawayh. His sons Sadr al-Din Muhammad Sharif and Abu Talib Sharif were scholars of Qom after him.
+Tanggal kematiannya tidak pasti, dan kartu tersebut menyimpan bacaan tersebut alih-alih memilih secara diam-diam: biografi lama mencatat 1103 H (yang pada kartu utama adalah 1692 M), artikel Inggris menyebutkan 18 Ramadan 1691 M, dan versi Persia cukup dengan 'antara 1100 dan 1107 H' di Qom. Ensiklopedia Iran menunjukkan bahwa ia menyelesaikan volume ketiga komentar utamanya pada 18 Ramadan 1107 H, yang sesuai dengan 20 April 1696 M, dan dengan demikian meninggal setelah tanggal tersebut; makamnya berada di Qom di awal Jalan Chaharmardan, dekat makam Ali ibn Babawayh. Dua putranya, Sadr al-Din Muhammad Sharif dan Abu Talib Sharif, adalah ulama Qom setelah beliau.
 
-## Works and thought
+## Karya dan Pemikirannya
 
-His fame rests on the *Sharh Kitab al-Tawhid*: a vast commentary on the *Book of Divine Unity* of Ibn Babawayh (al-Saduq), the Imami traditionist, of which three volumes survive. In it he defended an uncompromising transcendence: God's essence is unknowable, and His attributes are neither simply identical with the essence nor other than it — the traditional Twelver position, held against the identification of essence and attributes taught in the school of Mulla Sadra. He likewise rejected Sadra's theory of substantial motion, accused him of sometimes failing the truth of monotheism, and defended the mystical monotheism of Ibn Arabi, whom he quoted constantly. A Persian treatise, *Kalid-i bihisht* ("The Key of Paradise"), argues the equivocalness of being in Tabrizi's line; his commentary on forty hadith reached the twenty-eighth; and he translated his teacher Tabrizi's Persian work on philosophy into Arabic as *al-Burhan al-qati' wa'l-nur al-sati'*. He also wrote the *Asrar al-salah* on the inner meanings of prayer, glosses on Aristotle's *Logic* and on the commentary to the *Isharat*, and a divan of poetry.
+Ketenarannya didasarkan pada "Penjelasan Kitab Monoteisme": sebuah komentar utama atas "Kitab Monoteisme" oleh Ibn Babawayh (al-Saduq), ulama hadis Imani, yang masih tersisa tiga jilidnya. Dalam karya itu, ia membela transendensinya yang tak kenal kompromi: esensi Tuhan tidak diketahui, dan sifat-sifatnya bukanlah esensi yang identik dari esensi atau apa pun — sikap tradisional Dua Belas Negara menentang kesatuan esensi dan atribut dalam aliran Mulla Sadra. Ia juga menolak teori gerakan esensial Sadra dan menuduhnya kadang-kadang gagal memahami kebenaran monoteisme, serta membela monoteisme Sufi menurut Ibn Arabi, yang sering mengutipnya. Ia menulis dalam bahasa Persia "Kalid Behesht" (Kunci Surga) tentang Pertanyaan tentang Keberadaan menurut metode Tabrizi, mengomentari empat puluh hadis hingga abad ke-28, dan menerjemahkan buku gurunya Al-Tabrizi Farsi tentang kebijaksanaan ke dalam bahasa Arab berjudul "Bukti Menentukan dan Cahaya Terang." Ia juga menulis "Rahasia Doa" tentang cara kerja dalam doa, catatan tentang logika dan komentar Aristoteles tentang tanda-tanda, serta kumpulan puisi.
 
-An earlier stub of this record repeated a claim that he studied under Mir Fendereski; no text read supports it, and the chronology forbids it — Fendereski died in 1640, the year Qumi was born — so the claim is recorded here only as refused.
+Kartu awal untuk catatan ini mengulangi klaim bahwa ia belajar di bawah bimbingan Mir Fenderski; tidak ada teks yang dapat dibaca yang mendukungnya, dan urutan kronologis menghalanginya—Fenderski meninggal pada tahun 1640, tahun kelahirannya—dan hanya disebutkan di sini sebagai penolakan.
 
-## Faith
+## sekte
 
-His affiliation is documented as Twelver (Imami) Shi'a on the texts' own wording: Iranica introduces him as a "Shiʿite philosopher, jurist, and mystic" and calls his theological position "traditional Twelver Shiʿite"; the Persian article names him a Shi'a marjaʿ and traditionist; WikiNoor counts him among the Imami scholars of the Safavid age.
+Afiliasinya didokumentasikan sebagai Syiah Dua Belas (Imami) dalam teks sumber yang sama: Ensiklopedia Iran menggambarkannya sebagai 'filsuf, ahli hukum, dan mistik Syiah' serta menggambarkan sikap teologisnya sebagai 'Syiah Dua Belas tradisional'; artikel Persia menyebutnya sebagai otoritas agama Syiah dan ulama hadits; dan Wiki Noor menganggapnya sebagai salah satu ulama Imami pada era Safawi.
 
-## Sources and method
+## Sumber dan Metodologi
 
-This page rests on Encyclopaedia Iranica (Sajjad H. Rizvi), the English and Persian Wikipedia articles and the WikiNoor entry, read in full and registered as the entity's sources; al-Zirikli's *al-Aʿlām* is retained as an unread pointer. The death-date readings are all stated in the data record.
+Halaman ini didasarkan pada Ensiklopedia Iran (Sajjad Razavi), artikel Wikipedia bahasa Inggris dan Persia, serta entri Wiki Noor. Halaman ini telah dibaca sepenuhnya dan sumber untuk kartu tersebut dicatat; "Al-A'lam" karya Al-Zarkali menyimpan indeks yang tidak terbaca. Semua pembacaan tanggal kematian dicatat dalam kartu data.

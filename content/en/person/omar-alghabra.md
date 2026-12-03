@@ -2,30 +2,31 @@
 id: person/omar-alghabra
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/omar-alghabra.md}
 ---
 
-# Omar Alghabra
+# Omar Al-Ghabra
 
-## Summary
+## Ringkasan
 
-Omar Alghabra (born 24 October 1969) is a Saudi-born Syrian-Canadian engineer and Liberal politician.{cite:wikipedia-omar-alghabra-en} He represented Mississauga—Erindale in the House of Commons from 2006 to 2008 and Mississauga Centre from 2015 to 2025.{cite:wikipedia-omar-alghabra-en} He served as Canada's minister of transport from 12 January 2021 to 26 July 2023.{cite:wikipedia-omar-alghabra-en}
+Omar Al-Ghabra (lahir 24 Oktober 1969) adalah seorang insinyur dan politisi Liberal asal Suriah asal Kanada, lahir di Arab Saudi.{cite:wikipedia-omar-alghabra-en} Ia mewakili distrik Mississauga–Erendale di Dewan Perwakilan Kanada dari tahun 2006 hingga 2008, kemudian distrik Mississauga Central dari tahun 2015 hingga 2025.{cite:wikipedia-omar-alghabra-en} Ia menjabat sebagai Menteri Transportasi Kanada dari 12 Januari 2021 hingga 26 Juli 2023.{cite:wikipedia-omar-alghabra-en}
 
 ## Career
 
-Alghabra was born in Al-Khobar, Saudi Arabia, to a Syrian family; his father, an architect, had moved the family to Saudi Arabia in 1968.{cite:wikipedia-omar-alghabra-en} He moved to Toronto at the age of nineteen to attend school, completed a Bachelor of Engineering at Ryerson Polytechnical Institute, and later earned a Master of Business Administration at York University.{cite:wikipedia-omar-alghabra-en} He worked at Ainsworth Inc. and then at General Electric as a Six Sigma Black Belt in the industrial service business.{cite:wikipedia-omar-alghabra-en} He was president of the Canadian Arab Federation in 2004–2005.{cite:wikipedia-omar-alghabra-en}
+Al-Ghabra lahir di kota Al-Khobar di Kerajaan Arab Saudi dari keluarga Suriah; ayahnya adalah seorang arsitek yang pindah bersama keluarganya ke Arab Saudi pada tahun 1968.{cite:wikipedia-omar-alghabra-en} Ia pindah ke Toronto pada usia sembilan belas tahun untuk belajar, menyelesaikan gelar Bachelor of Engineering di Ryerson Institute of Polytechnic Technology, lalu meraih gelar MBA dari York University.{cite:wikipedia-omar-alghabra-en} Ia bekerja di Ainsworth dan kemudian di General Electric sebagai ahli metodologi Six Sigma di sektor jasa industri.{cite:wikipedia-omar-alghabra-en} Ia menjabat sebagai presiden Federasi Arab Kanada dari tahun 2004 hingga 2005.{cite:wikipedia-omar-alghabra-en}
 
-Alghabra entered federal politics in the 2006 election, winning Mississauga—Erindale after leaving General Electric to run.{cite:wikipedia-omar-alghabra-en} He lost the seat in 2008 and again in the 2011 election, and returned to Parliament in 2015 in the new riding of Mississauga Centre.{cite:wikipedia-omar-alghabra-en} He served as a parliamentary secretary from 2015 to 2019 — for consular affairs, for international trade diversification, and to the prime minister and the deputy prime minister.{cite:wikipedia-omar-alghabra-en} On 12 January 2021 he was appointed minister of transport; the Arabic article notes that he was the first Canadian of Syrian origin to hold a cabinet portfolio.{cite:wikipedia-omar-alghabra-ar} On 25 July 2023 he announced that he was stepping down from cabinet and would not run in the 2025 election.{cite:wikipedia-omar-alghabra-en} In January 2025 he travelled to the Middle East with International Development Minister Ahmed Hussen for meetings on Syria and the region after the fall of the Assad regime.{cite:wikipedia-omar-alghabra-en}
+Al-Ghabra memasuki politik federal pada pemilihan 2006, memenangkan distrik Mississauga–Arenadale setelah meninggalkan pekerjaannya di General Electric untuk mencalonkan diri.{cite:wikipedia-omar-alghabra-en} Ia kehilangan kursinya dalam pemilihan tahun 2008 dan kemudian pada tahun 2011, dan kembali ke parlemen pada tahun 2015 untuk distrik Mississauga tengah yang baru.{cite:wikipedia-omar-alghabra-en} Antara tahun 2015 dan 2019, ia memegang posisi sekretaris parlemen: untuk urusan konsuler, kemudian untuk diversifikasi perdagangan internasional, dan kemudian untuk perdana menteri dan wakil perdana menteri.{cite:wikipedia-omar-alghabra-en} Pada 12 Januari 2021, Perdana Menteri Justin Trudeau mengangkatnya sebagai Menteri Transportasi, menjadikannya sebagai orang Kanada keturunan Suriah pertama yang memegang portofolio menteri di pemerintahan Kanada.{cite:wikipedia-omar-alghabra-ar} Pada 25 Juli 2023, ia mengumumkan pengunduran dirinya dari pemerintahan dan tidak mencalonkan diri dalam pemilihan 2025.{cite:wikipedia-omar-alghabra-en} Pada Januari 2025, ia melakukan tur ke Timur Tengah ditemani oleh Menteri Pembangunan Internasional, Ahmed Hussein, untuk membahas perkembangan regional setelah jatuhnya rezim Assad.{cite:wikipedia-omar-alghabra-en}
 
-## Works
+## Karya
 
-As parliamentary secretary for consular affairs, Alghabra oversaw a file of some 250,000 cases and worked with the families of the victims of Ukraine International Airlines Flight PS752, shot down in January 2020.{cite:wikipedia-omar-alghabra-en} As minister of transport he held the portfolio through the transport sector's pandemic-era crisis and its recovery.{cite:wikipedia-omar-alghabra-en}
+Sebagai sekretaris parlemen untuk urusan konsuler, Al-Ghabra mengawasi berkas yang melibatkan sekitar 250.000 kasus dan bekerja sama dengan keluarga korban penerbangan Ukrainian Airlines (penerbangan PS752) yang ditembak jatuh pada Januari 2020.{cite:wikipedia-omar-alghabra-en} Sebagai Menteri Transportasi, ia memegang portofolio tersebut selama krisis sektor transportasi selama pandemi dan pemulihan berikutnya.{cite:wikipedia-omar-alghabra-en}
 
-## Positions and criticism
+## Posisi dan Kritik
 
-The judgements in this section belong to their sources, not to the museum. After the 2017 parliamentary motion condemning Islamophobia, amid death threats directed at Muslim MPs, Alghabra stated that his primary concern was for his staff, who processed the threatening messages.{cite:wikipedia-omar-alghabra-en} In 2018 a senator invoked his Saudi birthplace to question his judgement during a diplomatic dispute between Canada and Saudi Arabia, an episode The Globe and Mail later described as a slur against "a mild-mannered Muslim MP".{cite:wikipedia-omar-alghabra-en}
+Pendapat dan penilaian dalam bagian ini dikaitkan dengan sumbernya sendiri dan bukan yang diadopsi oleh museum. Setelah usulan parlemen tahun 2017 yang mengutuk Islamofobia, dan di tengah ancaman pembunuhan yang diarahkan kepada anggota parlemen Muslim, Al-Ghabra menyatakan bahwa perhatian utamanya adalah timnya yang menangani surat-surat tersebut.{cite:wikipedia-omar-alghabra-en} Pada tahun 2018, seorang senator menggunakan tempat kelahirannya di Arab Saudi untuk menantang pemerintahannya selama sengketa diplomatik antara Kanada dan Arab Saudi, sebuah insiden yang kemudian digambarkan oleh The Globe and Mail sebagai penghinaan terhadap seorang "anggota parlemen Muslim yang pendiam."{cite:wikipedia-omar-alghabra-en}
 
-## Sources
+## Referensi
 
 - {cite:wikipedia-omar-alghabra-en}
 - {cite:wikipedia-omar-alghabra-ar}

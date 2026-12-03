@@ -2,44 +2,45 @@
 id: person/nouman-ali-khan
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/nouman-ali-khan.md}
 ---
-## Summary
-Nouman Ali Khan is an American Muslim speaker of Pakistani Punjabi descent, born in East Berlin in 1978, and the founder of the Bayyinah Institute for Arabic and Qur'anic Studies in Irving, Texas. He became known for lectures on the Qur'an and classical Arabic that spread widely online, and for speaking about the challenges facing Muslim communities in the United States. The Royal Islamic Strategic Studies Centre in Jordan included him in The Muslim 500, its list of the world's most influential Muslims. {cite:wikipedia-nouman-ali-khan-en} {cite:wikipedia-nouman-ali-khan-ar}
+## Ringkasan
+Noman Ali Khan adalah seorang pengkhotbah dan pengkhotbah Amerika keturunan Punjabi Pakistan, lahir di Berlin Timur pada tahun 1978. Ia adalah pendiri Beina Institute for Arabic and Quranic Studies di Irving, Texas. Ia dikenal publik karena kuliahnya tentang interpretasi Al-Qur'an dan bahasa Arab klasik, yang tersebar luas secara daring, serta diskusinya yang sering tentang tantangan yang dihadapi komunitas Muslim di Amerika Serikat. Ia termasuk dalam '500 Muslim Teratas' di antara '500 Muslim Teratas' di dunia. {cite:wikipedia-nouman-ali-khan-en} {cite:wikipedia-nouman-ali-khan-ar}
 
-He chose the name "Bayyinah" — an Arabic adjective meaning "that which is clear in itself" — for his institute, to reflect his goal of making the Qur'an directly comprehensible to Muslims. {cite:wikipedia-nouman-ali-khan-en}
+Ia memilih nama 'Bayina' untuk institutnya, sebuah istilah Arab yang berarti sesuatu yang jelas tersendiri, mencerminkan tujuannya menjadikan Al-Qur'an sebagai pemahaman langsung bagi umat Muslim. {cite:wikipedia-nouman-ali-khan-en}
 
-## Early life and education
-He was born in East Berlin to a Pakistani Punjabi family and spent his preschool years there. His father moved to work at the Pakistan Embassy in Riyadh, and Khan attended the Pakistan Embassy School from second through eighth grade, before the family moved to New York while he was a teenager. {cite:wikipedia-nouman-ali-khan-en} {cite:wikipedia-nouman-ali-khan-ar}
+## Kehidupan Awal dan Pendidikan
+Ia lahir di Berlin Timur dari keluarga Punjabi Pakistan dan menghabiskan masa prasekolahnya di sana. Ayahnya pindah untuk bekerja di kedutaan Pakistan di Riyadh, di mana Khan bersekolah di kedutaan Pakistan dari kelas dua hingga delapan, lalu keluarganya pindah ke New York saat ia masih remaja. {cite:wikipedia-nouman-ali-khan-en} {cite:wikipedia-nouman-ali-khan-ar}
 
-The English article recounts that in his youth he drifted from faith and briefly identified as an atheist. His return began when a fellow college student who offered him a ride stopped to pray and Khan joined him, and when he attended nightly Qur'an-translation lectures at Taraweeh prayers given by the visiting Pakistani scholar Dr. Abdus Samee — a turning point that led him to learn classical Arabic in order to study the Qur'an in its original language. {cite:wikipedia-nouman-ali-khan-en}
+Artikel berbahasa Inggris tersebut menceritakan bahwa saat muda, ia mengalami fase ketika ia menjauh dari iman dan menggambarkan dirinya sebagai ateis. Kemudian ia mulai kembali ke religiusitas ketika ia berdoa bersama rekan universitas yang menawarkan untuk menyampaikan doa, dan ketika ia mengikuti pelajaran terjemahan Al-Qur'an selama shalat Taraweeh yang disampaikan oleh ulama Pakistan yang berkunjung, Dr. Abdul Samee. Ini menjadi titik balik yang membawanya belajar Bahasa Arab Standar Modern untuk mempelajari Al-Quran dalam bahasa aslinya. {cite:wikipedia-nouman-ali-khan-en}
 
-## Career and the Bayyinah Institute
-Before religious education, Khan worked in information technology. He taught Arabic at Nassau Community College until 2006, when he began working full-time on Bayyinah. {cite:wikipedia-nouman-ali-khan-en} {cite:wikipedia-nouman-ali-khan-ar}
+## Institut Al-Masira dan Bina
+Sebelum mendedikasikan dirinya pada pendidikan agama, Khan bekerja di bidang teknologi informasi, kemudian belajar bahasa Arab di Nassau Community College hingga tahun 2006, ketika ia mulai bekerja penuh waktu di Bina Institute. {cite:wikipedia-nouman-ali-khan-en} {cite:wikipedia-nouman-ali-khan-ar}
 
-He founded the Bayyinah Institute for Arabic and Qur'anic Studies in 2006, based in Irving, Texas. The sources report that he has taught over 10,000 students through the institute's seminars and programs, and that the institute operates without reliance on fundraising, describing itself as financially self-sustaining through program fees. {cite:wikipedia-nouman-ali-khan-en}
+Ia mendirikan Baina Institute for Arabic and Quranic Studies pada tahun 2006, yang berkantor pusat di Irving, Texas. Sumber menyatakan bahwa ia mengajar lebih dari sepuluh ribu mahasiswa melalui seminar dan program institut tersebut, dan institut tersebut beroperasi tanpa bergantung pada penggalangan dana, dengan menggambarkan dirinya sebagai mandiri secara finansial dalam biaya programnya. {cite:wikipedia-nouman-ali-khan-en}
 
-Khan has spoken publicly about the challenges facing American Muslim communities, including the shortage of American-born imams: having visited roughly 150 mosques across the country, he noted that most lacked a full-time imam, and described Bayyinah's role in training future religious leaders to fill that gap. He has also addressed the generational challenge, noting that foreign-born imams may connect with older congregants but struggle to reach younger American-born Muslims. {cite:wikipedia-nouman-ali-khan-en}
+Khan berbicara secara terbuka tentang tantangan yang dihadapi komunitas Muslim Amerika, termasuk kekurangan imam yang lahir di Amerika; setelah mengunjungi sekitar 150 masjid di negara itu, ia menyadari bahwa sebagian besar masjid tersebut kekurangan imam yang berdedikasi dan melihat peran institutnya sebagai melatih calon pemimpin agama untuk mengisi kekurangan ini. Ia juga membahas kesenjangan antara imam yang berkomunikasi dengan jamaah senior dan merasa sulit menjangkau anak muda yang lahir di Amerika. {cite:wikipedia-nouman-ali-khan-en}
 
-## Books
-His books include *Divine Speech: Exploring Qur'an as Literature* (Bayyinah Publishing, 2016), *Revive Your Heart: Putting Life in Perspective* (Kube Publishing, 2017), and the *Arabic With Husna* course books published by his institute. {cite:wikipedia-nouman-ali-khan-en} {cite:wikipedia-nouman-ali-khan-ar}
+## Publikasi
+Di antara bukunya adalah: "Divine Speech: Exploring the Qur'an as Literature" (Divine Speech, Bina Publications, 2016), "Revive Your Heart: Putting Life in Its Perspective" (Revive Your Heart, Cube Publishing, 2017), dan seri edukasi "Arabic with Hosni" yang diterbitkan oleh institutnya. {cite:wikipedia-nouman-ali-khan-en} {cite:wikipedia-nouman-ali-khan-ar}
 
-## Perspectives and criticism
-This section sets out different positions as reported in the sources. It is not a verdict by the museum.
+## Posisi dan Kritik
+Bagian ini harus dibaca sebagai presentasi berbagai posisi yang dikutip dari sumber, bukan sebagai penilaian oleh museum.
 
-**The 2017 allegations.** In early 2017, a panel of four Muslim clerics began investigating reports about Khan's conduct with women. Their written summary, obtained by BuzzFeed News, found that Khan had used his religious celebrity to groom female admirers into "secret sham marriages" — relationships with no legal standing that in some cases "culminated in sex" — that he lied to the women about his marital status, sent sexually suggestive messages, and, when confronted, attempted to buy their silence through payments or threatened them. Khan had agreed to cease public speaking and undergo counselling, but the panel found he broke the agreement, resumed speaking and contacting women, and had his attorney threaten lawsuits against the mediators. {cite:wikipedia-nouman-ali-khan-en}
+**Tuduhan pada 2017:** Pada awal 2017, sebuah komite yang terdiri dari empat ulama Muslim mulai menyelidiki laporan tentang perilaku Khan terhadap perempuan. Ringkasan tertulis yang diperoleh oleh BuzzFeed News menyimpulkan bahwa ia menggunakan ketenaran agamanya untuk menarik pengagum perempuan ke dalam "pernikahan palsu rahasia" yang tidak memiliki status hukum, beberapa di antaranya berakhir dengan hubungan seksual, bahwa ia berbohong kepada perempuan tentang status pernikahannya, mengirim pesan sugestif, dan ketika dihadapkan, ia mencoba membeli keheningan mereka dengan uang atau mengancam mereka. Khan telah setuju untuk menghentikan pidato di depan umum dan menjalani konseling psikologis, namun komite menemukan bahwa ia telah melanggar kesepakatan dan melanjutkan khotbah serta komunikasi. {cite:wikipedia-nouman-ali-khan-en}
 
-The matter became public in September 2017, when Omer M. Mozaffar, a Muslim chaplain who had separately been mediating between Khan and his accusers, posted that Khan had "confessed inappropriate interactions with various women." A second panel of six Muslim clerics and academics conducted a separate inquiry and affirmed that Khan had "engaged in conduct unbecoming of any believer, much less someone who teaches about the Holy Qur'an," adding that they "unequivocally recognize and support survivors of abuse who are often silenced in our communities." {cite:wikipedia-nouman-ali-khan-en}
+Masalah ini menjadi publik pada September 2017 ketika Omar Muzaffar, seorang pemimpin agama Muslim yang secara terpisah menjadi mediator antara Khan dan para penuduhnya, menerbitkan bahwa Khan "mengaku melakukan interaksi yang tidak pantas dengan beberapa wanita." Panel kedua yang terdiri dari enam ulama dan akademisi melakukan investigasi terpisah yang mendukung temuan tersebut, menyatakan bahwa Khan "melakukan perilaku yang tidak pantas bagi siapa pun yang beriman, apalagi seseorang yang mengenal Al-Qur'an," dan bahwa mereka "secara tegas mengakui serta mendukung penyintas pelecehan yang sering diam di komunitas kita." {cite:wikipedia-nouman-ali-khan-en}
 
-**Khan's response.** Khan acknowledged contact with women but called the conversations "between consenting adults," saying he was seeking to remarry after his divorce. His attorney called the allegations "unfounded and clearly driven by a damaging motive." {cite:wikipedia-nouman-ali-khan-en}
+**Tanggapan Khan:** Khan mengakui telah menghubungi perempuan tetapi menggambarkan percakapan itu sebagai "antara orang dewasa yang saling setuju," mengatakan ia ingin menikah lagi setelah perceraian, sementara pengacaranya menggambarkan tuduhan tersebut sebagai "tidak berdasar dan jelas bermotif kerugian." {cite:wikipedia-nouman-ali-khan-en}
 
-**The Irving mosque case (2018).** A 2018 report by Facing Abuse in Community Environments (FACE) found that Khan, while board president of the Islamic Center of Irving, had discouraged a woman from reporting sexual abuse by the mosque's imam, Zia Ul-Haq Sheikh, advising her to seek mental-health services and warning that disclosure would harm Sheikh's reputation. Khan stepped down from the board shortly after Sheikh's resignation. {cite:wikipedia-nouman-ali-khan-en}
+**Kasus Masjid Irving (2018):** Sebuah laporan dari organisasi 'Combating Abuse in Community Environments' (FACE) menemukan bahwa saat memimpin dewan Islamic Center di Irving, Khan menghalangi seorang wanita melaporkan pelecehan seksual oleh imam masjid Zia-ul-Haq Sheikh, menyarankan agar ia mencari layanan kesehatan mental, dan memperingatkan bahwa mengungkapkannya akan merusak reputasi imam tersebut. Khan mengundurkan diri dari dewan tak lama setelah imam tersebut mengundurkan diri. {cite:wikipedia-nouman-ali-khan-en}
 
-The controversy prompted broader discussion in American Muslim communities about accountability for religious leaders. Ingrid Mattson, an Islamic studies professor and former president of the Islamic Society of North America who participated in one of the inquiries, noted that most Muslim institutions have "so little oversight of the religious leadership" and lack accessible mechanisms for reporting violations. {cite:wikipedia-nouman-ali-khan-en}
+Kasus ini memicu perdebatan yang lebih luas di komunitas Muslim Amerika tentang pertanggungjawaban para pemimpin agama; Ingrid Mattson, profesor studi Islam dan mantan presiden Asosiasi Islam Amerika Utara yang berpartisipasi dalam salah satu penyelidikan, mencatat bahwa sebagian besar institusi Muslim "sangat sedikit mengawasi kepemimpinan agama" dan tidak memiliki mekanisme pelaporan yang dapat diakses. {cite:wikipedia-nouman-ali-khan-en}
 
-## Reach
-The Bayyinah Institute's YouTube channel had about 2.8 million subscribers and about 326.7 million views — platform figures dated 29 May 2026, which change constantly, so the museum records them only with their date. {cite:wikipedia-nouman-ali-khan-en}
+## Dampak dan Audiens
+Jumlah pelanggan saluran YouTube Bina Institute mencapai sekitar 2,8 juta, dengan sekitar 326,7 juta penayangan. Ini adalah angka platform tertanggal 29 Mei 2026, yang terus berubah, dan museum hanya mengonfirmasi dengan tanggalnya. {cite:wikipedia-nouman-ali-khan-en}
 
-## Sources
-- The defined source entities cited above, recorded in `data/source/`.
-- Revisions of this article must be dated, and must name the source that changed each fact.
+## Referensi
+- Sumber-sumber yang disebutkan di atas, yang tercatat dalam `data/source/`.
+- Terjemahan dan penyuntingan selanjutnya dari artikel memerlukan tinjauan berkala dengan tanggal pembaruan yang jelas.

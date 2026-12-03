@@ -2,17 +2,18 @@
 id: person/rached-ghannouchi
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/rached-ghannouchi.md}
 ---
 
 # Rached Ghannouchi
 
-Rached Ghannouchi (born 22 June 1941) is a Tunisian politician and thinker, co-founder of the Ennahda Movement and its leader. He was born Rashid al-Khriji at El Hamma in the province of Gabès in southern Tunisia, took a certificate at Zaytouna University in 1962, then studied agriculture in Cairo in 1964 before leaving for Syria after Tunisian students were expelled, graduating in philosophy from the University of Damascus in 1968. {cite:source/wikipedia-rached-ghannouchi-en} {cite:source/wikipedia-rached-ghannouchi-ar}
+Rached Ghannouchi (lahir 22 Juni 1941) adalah seorang politikus dan pemikir Tunisia, salah satu pendiri Gerakan Ennahda, serta pemimpinnya. Ia lahir dengan nama Rached Al-Khuraiji di El Hamma, Gubernur Gabes, Tunisia selatan, dan memperoleh sertifikat kelayakan dari Universitas Zitouna pada tahun 1962. Ia kemudian belajar pertanian di Kairo pada tahun 1964 sebelum pindah ke Suriah setelah pengusiran mahasiswa Tunisia. Ia lulus jurusan filsafat dari Universitas Damaskus pada tahun 1968. {cite:source/wikipedia-rached-ghannouchi-en} {cite:source/wikipedia-rached-ghannouchi-ar}
 
-## Political career
+## Karier politiknya
 
-With Abdelfattah Mourou and others he founded the Islamic Tendency Movement in April 1981; he was arrested that July and spent eleven years in prison at Bizerte, where he wrote Al-Hurriyat al-'Ammah (Public Freedoms in the Islamic State), and where he was tortured. Released in 1984, he was sentenced to life imprisonment in 1987, released again in 1988, and went into exile in the United Kingdom, where he remained for twenty-two years until he returned to Tunisia on 30 January 2011 after the Jasmine Revolution. He has been president of the Ennahda Movement since November 1991, was named to the Time 100 list of the world's most influential people in 2012, and received the Chatham House Prize that year jointly with Moncef Marzouki. He was elected Speaker of the Assembly of the Representatives of the People on 13 November 2019 and held the office until President Kais Saied's exceptional measures of 25 July 2021. {cite:source/wikipedia-rached-ghannouchi-en} {cite:source/wikipedia-rached-ghannouchi-ar}
+Ia mendirikan Gerakan Tren Islam pada April 1981 bersama Abdel Fattah Moro dan lainnya. Ia ditangkap pada Juli tahun yang sama dan menghabiskan sebelas tahun di penjara Borj El Roumi di Bizerte, di mana ia menulis bukunya 'Kebebasan Publik di Negara Islam.' Ia dibebaskan pada tahun 1984 dan dijatuhi hukuman penjara seumur hidup pada tahun 1987, kemudian dibebaskan pada tahun 1988 dan pergi ke pengasingan di Inggris, di mana ia tinggal selama dua puluh dua tahun hingga kembali ke Tunisia pada 30 Januari 2011, setelah Revolusi Melati. Ghannouchi menjadi kepala Gerakan Ennahda pada November 1991, terpilih dalam daftar 100 orang paling berpengaruh dunia oleh Time pada tahun 2012, dan dianugerahi Penghargaan Chatham House pada tahun yang sama bersama Moncef Marzouki. Ia terpilih sebagai Ketua Majelis Perwakilan Rakyat pada 13 November 2019, dan tetap menjabat hingga langkah luar biasa Presiden Kais Saied pada 25 Juli 2021. {cite:source/wikipedia-rached-ghannouchi-en} {cite:source/wikipedia-rached-ghannouchi-ar}
 
-## Imprisonment in his later years
+## Penahanannya di tahun-tahun terakhir
 
-Ghannouchi was arrested in 2023 under President Saied, and prison sentences followed one after another: three years in February 2024, fourteen years in July 2025, an extension to twenty-two years in January 2026, and life imprisonment on 2 June 2026; the articles still record him as living. {cite:source/wikipedia-rached-ghannouchi-en}
+Ghannouchi ditangkap pada tahun 2023 selama masa jabatan Presiden Kais Saied, dan ia dijatuhi hukuman penjara dalam beberapa kasus berturut-turut: tiga tahun pada Februari 2024, lalu empat belas tahun pada Juli 2025, kemudian hukumannya diperpanjang menjadi dua puluh dua tahun pada Januari 2026, dan ia dijatuhi hukuman penjara seumur hidup pada 2 Juni 2026, yang masih dicatat dalam artikel tersebut masih hidup. {cite:source/wikipedia-rached-ghannouchi-en}

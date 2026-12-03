@@ -2,25 +2,26 @@
 id: person/nihat-hatipoglu
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/nihat-hatipoglu.md}
 ---
-## Summary
-Nihat Hatipoğlu (full name Mehmet Nihat Hatipoğlu) is a Turkish theologian, academic and television presenter, born in Hazro, Diyarbakır, on 11 May 1955. A professor of hadith, he served as founding rector of Gaziantep Islam Science and Technology University from 2019 to 2023, and is known to a mass audience for the Ramadan religious programmes he has presented on Turkish television for two decades. {cite:wikipedia-nihat-hatipoglu-tr} {cite:wikipedia-nihat-hatipoglu-en}
+## Ringkasan
+Nihad Hatipoğlu (nama lengkap Muhammad Nihad Hatipoğlu) adalah seorang teolog, akademisi, dan pembawa acara televisi Turki, lahir di Hazru, provinsi Diyarbakır, pada 11 Mei 1955. Ia adalah profesor Hadis dan pernah menjabat sebagai presiden Universitas Gaziantep untuk Islam, Ilmu Pengetahuan, dan Teknologi sejak didirikan antara tahun 2019 dan 2023. Ia dikenal luas atas program keagamaan Ramadan yang ia bawakan di televisi Turki selama dua dekade. {cite:wikipedia-nihat-hatipoglu-tr} {cite:wikipedia-nihat-hatipoglu-en}
 
-## Early life and education
-Hatipoğlu was born in Hazro, the son of Haydar and Muzaffer Hatipoğlu, and completed his primary schooling in Siirt and Malatya. In 1975 he graduated from both Uşak Imam Hatip High School and Uşak High School, and in 1981 from the Faculty of Theology at Ankara University. At the same faculty he took his doctorate in the hadith department with a study of the role of hadith in understanding the Qur'an, became associate professor in 2000 and full professor in 2012. In 1985–1987 he studied Arabic in Egypt. {cite:wikipedia-nihat-hatipoglu-tr}
+## Kehidupan Awal dan Pendidikan
+Khatiboglu lahir di Hazru, putra dari Heydar dan Muzaffar Khatiboglu, dan menyelesaikan pendidikan dasarnya di Saard dan Malatya. Pada tahun 1975, ia lulus dari Uşak Imam Khatib High School dan Uşak High School, dan pada tahun 1981, ia lulus dari Fakultas Teologi di Universitas Ankara. Di fakultas yang sama, ia meraih gelar doktor di Departemen Hadis dengan studi tentang peran hadis dalam memahami Al-Qur'an, menjadi associate professor pada tahun 2000 dan profesor pada tahun 2012. Ia belajar bahasa Arab di Mesir antara tahun 1985 dan 1987. {cite:wikipedia-nihat-hatipoglu-tr}
 
 ## Career
-Hatipoğlu taught in the hadith department of Dicle University's theology faculty and served as an expert on the Religious Affairs High Council of the Diyanet. On 11 March 2017 he was appointed to the Council of Higher Education (YÖK). On 18 January 2019 President Recep Tayyip Erdoğan appointed him founding rector of the newly established Gaziantep Islam Science and Technology University; he left the post in March 2023. {cite:wikipedia-nihat-hatipoglu-tr}
+Hatipoğlu belajar di Departemen Hadis di Fakultas Teologi Universitas Dicle dan bekerja sebagai ahli di Dewan Tertinggi Urusan Keagamaan di Direktorat Urusan Agama (Diyant). Pada 11 Maret 2017, ia diangkat sebagai anggota Dewan Pendidikan Tinggi (YÖK). Pada 18 Januari 2019, Presiden Recep Tayyip Erdoğan mengangkatnya sebagai presiden pendiri Universitas Islam, Ilmu Pengetahuan, dan Teknologi Gaziantep yang baru didirikan; ia meninggalkan jabatannya pada Maret 2023. {cite:wikipedia-nihat-hatipoglu-tr}
 
-His television career began with five years of programmes on Kanal A; he presented Ramadan sahur programmes on Flash TV in 2004 and Star TV in 2005, then Star TV's Dosta Doğru and its Ramadan iftar and sahur programmes from 2005 to 2010. His weekly programmes continue on ATV, his programmes are syndicated to many Turkish radio stations, and he gives conference series in Turkey and abroad. His articles have appeared in many magazines. {cite:wikipedia-nihat-hatipoglu-tr}
+Karier televisinya dimulai dengan lima tahun program di Channel A, menyiarkan program Ramadan Suhoor di Flash pada 2004 dan di Screens pada 2005, kemudian program "To the Friend" serta program Ramadan Iftar dan Suhoor di Channel antara 2005 dan 2010. Program mingguannya terus disiarkan di ATV, disiarkan di banyak stasiun radio Turki, dan ia memiliki seri kuliah di Turki dan luar negeri, dengan artikel-artikelnya diterbitkan di berbagai majalah. {cite:wikipedia-nihat-hatipoglu-tr}
 
-## Positions and criticism
-This section sets out episodes as reported in the sources; it is not a verdict by the museum. In 2014 claims circulated that Hatipoğlu received 600,000 lira a month from ATV and lived in a villa with a pool; he denied both, saying he had lived in the same house in Keçiören for twenty years. The same year the Atheism Association filed a criminal complaint over a remark he made on air about atheists; the prosecutor's office dismissed the case, finding the remarks addressed ideas rather than persons. In May 2019 his on-air conversion of a 13-year-old Armenian Christian boy during an iftar programme drew criticism over child rights; he said the family had given permission, while the family said the boy had stopped by the outdoor programme with friends to eat. In March 2021 it emerged that, as rector, he was simultaneously acting dean of his university's four faculties, which was reported critically in the press. {cite:wikipedia-nihat-hatipoglu-tr}
+## Posisi dan Kritik
+Bagian ini menyajikan fakta seperti yang dilaporkan oleh sumber dan bukan penilaian museum. Pada tahun 2014, muncul tuduhan bahwa Khatiyoglu menerima 600.000 lira per bulan dari ATV dan tinggal di vila dengan kolam renang; ia membantah kedua klaim tersebut, mengatakan bahwa ia telah tinggal di rumah yang sama di Kçoren selama dua puluh tahun. Pada tahun yang sama, Asosiasi Ateis Turki mengajukan pengaduan pidana atas pernyataan yang ia buat secara langsung di udara tentang ateis; jaksa menolak klaim tersebut, dengan alasan bahwa pernyataannya ditujukan kepada ide, bukan individu. Pada Mei 2019, konversi seorang anak laki-laki Kristen Armenia berusia tiga belas tahun ke Islam selama program iftar memicu kritik terkait hak-hak anak; ia mengatakan keluarga anak itu telah memberikan izin, sementara keluarga mengatakan anak itu mengikuti program luar ruangan bersama teman-temannya untuk makan. Pada Maret 2021, terungkap bahwa ia bertindak sebagai dekan di keempat fakultas universitasnya secara bersamaan selama masa kepresidenannya, dan pers mengkritik hal ini. {cite:wikipedia-nihat-hatipoglu-tr}
 
-## Books
-His many books include İnsanlığın Geleceği ve İslam (1988), İslami Davetin İlkeleri (1988), Kur'an-ı Kerim'in Anlaşılmasında Hadislerin Rolü (1999), Hz. Peygamberle İslam'ı Doğru Anlamak (2006), Dört Halife (2010), Allah'ı Bildiğimi Sanırdım (2011) and Hz. Peygamber ile Kur'an'ı Doğru Anlamak (2015). {cite:wikipedia-nihat-hatipoglu-tr}
+## Publikasi
+Di antara banyak bukunya adalah: "Masa Depan Kemanusiaan dan Islam" (1988), "Prinsip-prinsip Misi Islam" (1988), "Peran Hadis dalam Memahami Al-Qur'an" (1999), "Memahami Islam dengan Benar dengan Nabi" (2006), "Empat Khalifah" (2010), "Saya Dulu Berpikir Saya Mengenal Tuhan" (2011), dan "Memahami Al-Qur'an dengan Benar bersama Nabi" (2015). {cite:wikipedia-nihat-hatipoglu-tr}
 
-## References
-- Turkish Wikipedia, "Nihat Hatipoğlu", as read on 4 November 2026. {cite:wikipedia-nihat-hatipoglu-tr}
-- English Wikipedia, "Nihat Hatipoğlu", as read on 4 November 2026. {cite:wikipedia-nihat-hatipoglu-en}
+## Referensi
+- Wikipedia Turki, "Nihat Hatipoğlu," diakses pada 4 November 2026. {cite:wikipedia-nihat-hatipoglu-tr}
+- Wikipedia bahasa Inggris, "Nihat Hatipoğlu," diakses pada 4 November 2026. {cite:wikipedia-nihat-hatipoglu-en}
