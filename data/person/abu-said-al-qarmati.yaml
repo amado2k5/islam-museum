@@ -17,9 +17,9 @@ provenance:
   source: "تاريخ الخلفاء للسيوطي ⁦(ط المنهاج 1434هـ/2013م)⁩ ص 569–576"
   generated_by: "Devin (SWE-2 High) from Apple Vision OCR"
   run: lib-tarikh-khulafa-batch-32
-sources: [source/muntazam-ibn-al-jawzi, source/tarikh-khulafa-minhaj-1434]
+sources: [source/muntazam-ibn-al-jawzi, source/tarikh-khulafa-minhaj-1434, source/al-aalam, source/shadharat-dhahab]
 status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 High)" }
 born: { edtf: "855~", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: EI2 (Abu Sa'id al-Jannabi)" }
-died: { edtf: "913", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: EI2 (Abu Sa'id al-Jannabi)" }
+died: { edtf: "913", hijri: "0301", calendar: gregorian, precision: year, derived: true, note: "al-Zirikli, al-A'lam vol. 2 p. 185: died 301 AH, equated by him with 914 CE; Ibn al-Imad lists the death among the events of 301 AH {cite:shadharat-dhahab vol. 4 p. 9}.", sources: [source/al-aalam, source/shadharat-dhahab] }
 relations:
   - { type: lived_in, target: place/al-qatif, note: "From text: من أهل القرى ثم صار إلى القطيف و", sources: [source/muntazam-ibn-al-jawzi, source/tarikh-khulafa-minhaj-1434], confidence: low }

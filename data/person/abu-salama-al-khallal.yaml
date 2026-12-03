@@ -23,7 +23,7 @@ periods:
 - period/abbasid-early
 regions:
 - levant-iraq
-died: { edtf: "750", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Tabari" }
+died: { edtf: "750", hijri: "0132", calendar: gregorian, precision: year, derived: true, note: "Ibn Khallikan: killed four months after al-Saffah's accession in 132 AH, and another book gives Rajab 132 {cite:wafayat-ayan vol. 2 p. 196}; al-Zirikli: died 132 AH, equated by him with 750 CE {cite:al-aalam vol. 2 p. 263}; Ibn al-Imad places the killing under the heading of 133 AH {cite:shadharat-dhahab vol. 2 p. 150}.", sources: [source/wafayat-ayan, source/al-aalam, source/shadharat-dhahab] }
 relations:
 - type: participated_in
   target: event/abbasid-dawa-in-khurasan
@@ -36,6 +36,10 @@ relations:
   - source/akhbar-tiwal-amir
 sources: &id001
 - source/muruj-al-dhahab
+- source/akhbar-tiwal-amir
+- source/wafayat-ayan
+- source/al-aalam
+- source/shadharat-dhahab
 provenance:
   layer: own-research
   source: الأخبار الطوال للدينوري ⁦(تحقيق عامر)⁩ ص 334، 358–359، 370

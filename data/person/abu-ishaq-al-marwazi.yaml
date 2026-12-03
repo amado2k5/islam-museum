@@ -19,7 +19,7 @@ summary:
 wings: [people]
 regions: [persia-central-asia]
 periods: [period/abbasid-fragmentation]
-sources: [source/al-aalam, source/wafayat-ayan]
+sources: [source/al-aalam, source/wafayat-ayan, source/shadharat-dhahab]
 external_ids:
   wikidata: Q12177689
 provenance:
@@ -32,6 +32,7 @@ status:
   review: published
   completeness: 1
 born: { edtf: "883", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Shirazi, Tabaqat al-Fuqaha; al-Dhahabi, Siyar" }
-died: { edtf: "951", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Shirazi, Tabaqat al-Fuqaha; al-Dhahabi, Siyar Confirmed on 13 November 2026 against Wikidata Q12177689 (P570, a statement with a reference), item revision 2517994070.", sources: [source/wikidata] }
+died: { edtf: "951", hijri: "0340", calendar: gregorian, precision: year, derived: true, note: "Ibn Khallikan: died in Egypt when nine nights of Rajab 340 AH had passed {cite:wafayat-ayan vol. 1 p. 27}; Ibn al-Imad lists the death among the events of 340 AH {cite:shadharat-dhahab vol. 4 p. 217}. Confirmed on 13 November 2026 against Wikidata Q12177689 (P570, a statement with a reference), item revision 2517994070.", sources: [source/wafayat-ayan, source/shadharat-dhahab, source/wikidata] }
 relations:
-  - { type: lived_in, target: place/merv, note: "Place association from the person's nisba/name ⁦(المروزي)⁩; denotes association, not proven residence.", sources: [source/al-aalam], confidence: low }
+  - { type: lived_in, target: place/baghdad, note: "Ibn Khallikan, Wafayat al-A'yan vol. 1 p. 27: stayed a long time in Baghdad teaching and giving opinions.", sources: [source/wafayat-ayan], confidence: high }
+  - { type: died_in, target: place/misr, note: "Ibn Khallikan, Wafayat al-A'yan vol. 1 p. 27: went to Egypt late in life and died there.", sources: [source/wafayat-ayan], confidence: high }
