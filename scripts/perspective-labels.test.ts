@@ -17,14 +17,6 @@ describe("prose perspective labels", () => {
   it.each(["Point de vue académique", "Point de vue chiite", "academic", "Shia", "غير سني", "antisunnite", "Point de vue non sunnite", "Perspective non-sunnite", "Perspective non‑sunnite"])("rejects a non-Sunni lead label %s", (label) => {
     expect(prosePerspectiveIssues(block(label, "Point de vue sunnite"))).toEqual([expect.objectContaining({ level: "error" })]);
   });
-  // Urdu spells the word with its own ye (U+06CC). The pages translated in Word on 3 December 2026 wrote the label
-  // that way and were refused as "not starting with the Sunni entry".
-  it.each(["سنی", "سنی: احمد ابن سیار", "سنّی", "اہلِ سنت", "اہل سنت", "اہل السنت والجماعت", "اہل السنة، حنفی: ابو یوسف", "اهل السنة: ابھی تک ماخذ نہیں ملا", "اہل السنۃ \u2066(ابھی ماخذ نہیں)\u2069", "اہل السنہ \u2066(میوزیم فریم)\u2069", "اہل السنۃ کا موقف"])("accepts the Urdu Sunni lead label %s", (label) => {
-    expect(prosePerspectiveIssues(block(label, "علمی نقطۂ نظر", "شیعہ"))).toEqual([]);
-  });
-  it.each(["غیر سنی", "شیعہ", "علمی نقطۂ نظر", "غیر اہلِ سنت"])("rejects an Urdu lead label that is not the Sunni one: %s", (label) => {
-    expect(prosePerspectiveIssues(block(label, "سنی"))).toEqual([expect.objectContaining({ level: "error" })]);
-  });
   it("accepts empty prose and an empty perspective block", () => {
     expect(prosePerspectiveIssues("")).toEqual([]);
     expect(prosePerspectiveIssues(block())).toEqual([]);

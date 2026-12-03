@@ -26,11 +26,7 @@ export function prosePerspectiveIssues(body: string): Omit<Issue, "file">[] {
     const spanishSunni = labels.length > 0 && /(?<![\p{L}])sunn?í(?:es)?(?![\p{L}])/u.test(labels[0]) && !/(?<![\p{L}])no[\s\-‐‑]+sunn?í/u.test(labels[0]);
     const turkishSunni = labels.length > 0 && /sünn[ei]/iu.test(labels[0]);
     const indonesianSunni = labels.length > 0 && /(?<![\p{L}])(?:sunnah|ahl[\s\-‐‑]?(?:al[\s\-‐‑]?)?sunnah|ahlussunnah)(?![\p{L}])/iu.test(labels[0]);
-    // Urdu spells the same words with its own letters (ye ی, he ہ, ۃ), without the hamza and sometimes with a zer,
-    // and says "اہلِ سنت" beside "اہل السنۃ". Fold those to the Arabic letters before looking for the Sunni label.
-    const urduFolded = labels.length > 0 ? labels[0].replace(/[\u064B-\u0652\u0670]/g, "").replace(/[أإآ]/g, "ا").replace(/[ہەھ]/g, "ه").replace(/ۃ/g, "ة").replace(/ی/g, "ي") : "";
-    const urduSunni = /^سني/u.test(urduFolded) || /(?<!غير\s)اهل\s*(?:ال)?سن(?:ة|ه|ت)/u.test(urduFolded);
-    if (labels.length && !(labels[0].startsWith("sunni") || labels[0].includes("أهل السنة") || labels[0].startsWith("سني") || frenchSunni || spanishSunni || turkishSunni || indonesianSunni || urduSunni)) {
+    if (labels.length && !(labels[0].startsWith("sunni") || labels[0].includes("أهل السنة") || labels[0].startsWith("سني") || frenchSunni || spanishSunni || turkishSunni || indonesianSunni)) {
       issues.push({ level: "error", msg: "the perspectives block must start with the Sunni entry (docs/scope.md)" });
     }
   }

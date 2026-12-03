@@ -62,7 +62,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 
 آپ یہ تجربہ دوبارہ کر سکتے ہیں، ہیپ کا سائز تبدیل کر کے، پھر نوٹ کریں جب تخمینہ سنگل کاؤنٹ سے زیادہ مفید ہو جائے۔
 
-## مراجع
+## حوالہ جات
 - [[source/lestrange-baghdad-1900|Baghdad During the Abbasid Caliphate — Le Strange1900]]
 - [[source/tdv-bagdat-duri|Bagdat — Abd al-Aziz al-Duri, TDV]]
 - [[source/baladhuri-hitti-1916|The Origins of the Islamic State (Hitti trans.)]]
