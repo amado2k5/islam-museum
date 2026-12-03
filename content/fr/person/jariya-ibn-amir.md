@@ -2,15 +2,15 @@
 id: person/jariya-ibn-amir
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/jariya-ibn-amir.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/jariya-ibn-amir.md}
 ---
 ## Résumé
-L'un des douze hommes qui construisirent la mosquée de Dirar selon Ibn Ishaq ; sa lignée : Ibn Ishaq ne mentionna pas son clan à ce moment-là. {cite:ibn-hisham-saqqa 4/174}
+L'un des douze personnes qui ont construit la mosquée Durar selon Ibn Ishaq ; sa lignée est Ibn Ishaq, mais son clan n'était pas mentionné à cette époque. {cite:ibn-hisham-saqqa 4/174}
 
-## Dans la mosquée de Dirar
-Ibn Ishaq le mentionne dans la liste de ceux qui ont construit la mosquée que le Prophète ordonna de démolir à son retour de Tabuk. {cite:ibn-hisham-saqqa 4/174} Il nomme avec lui ses fils Mujammi' ibn Jariya et Zayd ibn Jariya. {cite:ibn-hisham-saqqa 4/174}
+## À la mosquée Dirar
+Ibn Ishaq le mentionne dans la liste des fondateurs de mosquées que le Prophète ordonna de détruire après leur retour de Tabuk. {cite:ibn-hisham-saqqa 4/174} Il nomma également ses fils Al-Majma' bin Jarya et Zaid bin Jaria. {cite:ibn-hisham-saqqa 4/174}
 
 ## Notes de source et marqueurs de doute
-- Ibn Ishaq ne mentionne rien ici de cet homme au-delà de son nom et de sa descendance parmi les douze.
-- La description du groupe dans le livre comme « hypocrites » n'est pas ici attachée à cet homme en particulier ; la descente du vers les couvre tous ensemble (p. 174).
+- Ibn Ishaq ne mentionne ici rien à propos de cet homme, si ce n'est son nom et sa lignée parmi les douze personnes.
+- La description dans le livre du groupe comme « hypocrites » n'est pas spécifiquement liée à cet homme ; les attributions du verset couvrent tout dans son ensemble (p. 174).

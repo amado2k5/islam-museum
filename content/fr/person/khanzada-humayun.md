@@ -2,12 +2,12 @@
 id: person/khanzada-humayun
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
 status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/khanzada-humayun.md}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/khanzada-humayun.md}
 ---
 ## Résumé
-Khanzada Humayun était l'épouse de [[person/husayn-nizam-shah-i|Husain Nizam Shah]] I d'Ahmadnagar ; la [[work/tarif-i-husain-shahi|Tarif-i Husain Shahi]] loue ses vertus aux côtés des siennes, et elle fut régente après sa mort (1565–69). Après de violents affrontements avec Bijapur, elle devint impopulaire, et son [[person/murtaza-nizam-shah-i|fils Murtaza]], influencé par son tuteur, l'emprisonna dans le fort Shivner en 1569. Mark Zebrowski note que peu de femmes détenaient un tel pouvoir politique dans l'Inde médiévale. {cite:zebrowski-deccani-painting-1983 p. 16}
+Khwanzeh Humayoun, épouse [[person/husayn-nizam-shah-i|Husayn Nizam Shah I]] L'auteur Ahmadnagar décrit [[work/tarif-i-husain-shahi|« Definisi Hossein Shahi »]] Les vertus qu'elle possédait appartenaient à son mari, et elle prit la position de régente après la mort de celui-ci (1565–1569 ap. J.-C.). Après de violents affrontements avec Bijapur, elle perdit en popularité et son fils l'emprisonna [[person/murtaza-nizam-shah-i|apostat]], sous l'influence de son maître, au fort Schionner en 1569. Mark Zaborowski disait que peu de femmes atteignaient un tel pouvoir politique dans l'Inde médiévale. {cite:zebrowski-deccani-painting-1983 p. 16}
 
-## Ses images
-Elle apparaît dans six des douze tableaux de Tarif, vêtue d'un sari orange, partageant le trône du sultan ; pour l'auteure, ces peintures constituent un témoignage visuel de son ascension et de sa chute — peintes en 1565 à l'apogée de son pouvoir, sa silhouette rayée des scènes de cour en 1569, probablement sur ordre de son fils. {cite:zebrowski-deccani-painting-1983 p. 17}
+## Photo
+Dans six des douze peintures « Ta'r'if », il apparaît vêtu d'un sari orange, assis à côté du sultan sur le trône. L'auteur considère ces images comme des témoignages visuels de son ascension et de sa chute : il fut peint en 1565 ap. J.-C., à l'apogée de son pouvoir, puis son image fut retirée de la scène du palais en 1569, très probablement sur ordre de son fils. {cite:zebrowski-deccani-painting-1983 p. 17}

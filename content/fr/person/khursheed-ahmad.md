@@ -2,40 +2,40 @@
 id: person/khursheed-ahmad
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/khursheed-ahmad.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/khursheed-ahmad.md}
 ---
 
-# Khursheed Ahmad
+# Khurshid Ahmed
 
 ## Résumé
 
-Alhaj Khursheed Ahmad (1er janvier 1956 – 30 août 2007) était un récitateur de naat pakistanais qui a commencé lorsqu'il était enfant et qui, à sa mort, avait chanté des milliers de naats, non seulement en ourdou mais aussi en pendjabi, saraiki, pachto et sindhi. {cite:wikipedia-khursheed-ahmad-en} {cite:wikidata-khursheed-ahmad}
+Hajj Khurshid Ahmed (1er janvier 1956 – 30 août 2007) était un érudit respecté originaire du Pakistan qui a commencé à chanter des éloges funèbres dès son plus jeune âge et a chanté des milliers d'éloges funèbres jusqu'à sa mort, non seulement en ourdou mais aussi en pendjabi, en saraiki, pachto et sindhi. {cite:wikipedia-khursheed-ahmad-en} {cite:wikidata-khursheed-ahmad}
 
-## Jeunesse
+## Origine
 
-Il est né à Rahim Yar Khan dans le Pendjab, de parents ayant émigré de Mandrella, près de Jaipur, Rajasthan. En 1973, il a déménagé à Karachi et a rejoint Radio Pakistan comme dactylographe, remportant cette année-là la première place lors d'une compétition naat au Dow Medical College. {cite:wikipedia-khursheed-ahmad-en}
+Il est né à Rahim Yar Khan, au Pendjab, de parents ayant émigré de Mandela près de Jaipur, Rajasthan. En 1973, il a déménagé à Karachi et a rejoint Pakistan Radio comme machine à écrire, remportant la première place la même année lors d'un concours de composition au Dow Medical College. {cite:wikipedia-khursheed-ahmad-en}
 
 ## Carrière
 
-Il a appris l'entraînement vocal et l'art du naat auprès d'Ustad Ishaq Nizami, et Mehdi Zaheer l'a initié à la radio en tant que naat khawan ; il a commencé en 1968. En 1978, la télévision pakistanaise a organisé sa première compétition de naat, au niveau Sindh puis national, et il a remporté la première place dans les deux compétitions. {cite:wikipedia-khursheed-ahmad-en}
+Il a étudié la formation vocale et l'art na'at auprès du professeur Ishaq Nizami, et a été initié à la radio par Mehdi Zahir en tant que chanteur na'at à partir de 1968. En 1978, la télévision pakistanaise a organisé la première compétition na't, au niveau provincial au Sindh puis au Pakistan, où il a remporté la première place dans les deux compétitions. {cite:wikipedia-khursheed-ahmad-en}
 
-Ses naats les plus connus incluent « Zameen-o-Zaman Tumhare Liye », qui lui valut un nom, « Yeh Sab Tumhara Karam Hai Hai Aaqa », « Koi Saleeqa Hai Arzoo Ka », « Mehboob Ki Mehfil Ko Mehboob Sajatey Hain » et « Meray Dil Mein Hai Yaad-e-Muhammad ». Il fut le premier naat khawan pakistanais à réciter dans le monde — aux États-Unis, au Japon, en Suisse, au Yémen, en France, au Bangladesh, au Koweït, au Canada — et il a également récité à l'Assemblée nationale du Pakistan avant l'ouverture d'une session. {cite:wikipedia-khursheed-ahmad-en}
+Parmi ses célèbres euphories figuraient « Zaman wa zaman li kalema », qui accéléra sa renommée, « C'est toute votre bonté, Monsieur », « Il y a une sorte de désir », « La rencontre de l'aimé orné de l'aimé » et « Dans mon cœur se trouve la mémoire de Muhammad ». Il fut le premier lecteur pakistanais de naat au monde, aux États-Unis, au Japon, en Suisse, au Yémen, en France, au Bangladesh, au Koweït et au Canada, et il a également lu à l'Assemblée nationale pakistanaise avant l'ouverture de sa session. {cite:wikipedia-khursheed-ahmad-en}
 
-## Palmarès
+## Récompenses
 
-Il a reçu le prix Nigar et, en 1996, la [[award/pride-of-performance|Fierté de la Performance]] du gouvernement pakistanais. {cite:wikipedia-khursheed-ahmad-en}
+Il reçut le prix et la médaille Nakar [[award/pride-of-performance|Bonne performance]] du gouvernement pakistanais en 1996. {cite:wikipedia-khursheed-ahmad-en}
 
 ## Décès
 
-De retour à Karachi après un mehfil-e-milad à Faisalabad, il a développé des problèmes de tension artérielle et a été transporté à l'hôpital ; après une semaine de traitement et d'opération, il est décédé d'une hémorragie cérébrale le 30 août 2007, comme l'a rapporté Dawn. Il a été prié à la mosquée Rahmania sur Tariq Road après la prière du vendredi et enterré à côté du sanctuaire d'Abdullah Shah Ghazi ; de nombreux naat khawans, dont [[person/waheed-zafar-qasmi|Qari Waheed Zafar Qasmi]], y ont assisté. Son fils Hasan Khursheed et son frère Shafiq Ahmad sont également des naat khawans. {cite:wikipedia-khursheed-ahmad-en} {cite:wikidata-khursheed-ahmad}
+Il est revenu à Karachi après une cérémonie de naissance à Faisalabad, où il a souffert de troubles de la tension artérielle et a été transporté à l'hôpital. Après une semaine de traitement et d'opération, il est décédé d'une hémorragie cérébrale le 30 août 2007, selon le journal Dawn. Des prières funéraires ont eu lieu pour lui à la mosquée Al-Rahmaniya sur la rue Tariq après vendredi, et il a été enterré à côté de la tombe d'Abdullah Shah Ghazi. Ses funérailles ont été présentées par des dignitaires éminents, notamment [[person/waheed-zafar-qasmi|Pembaka Wahid Zafar Qasmi]]. Son fils Hassan Khorshid et son frère Shafiq Ahmed sont également décrits comme chanteurs. {cite:wikipedia-khursheed-ahmad-en} {cite:wikidata-khursheed-ahmad}
 
 ## Empreinte
 
-Wikidata a listé des articles le concernant dans quatre éditions Wikipédia le 6 novembre 2026 : arabe, bengali, anglais et ourdou. {cite:wikidata-khursheed-ahmad}
+Il a des articles dans quatre éditions de Wikipédia selon Wikidata au 6 novembre 2026 : arabe, bengali, anglais et ourdou. {cite:wikidata-khursheed-ahmad}
 
 ## Références
 
-- Article Wikipédia en anglais, révision du 20 juillet 2026. {cite:wikipedia-khursheed-ahmad-en}
+- Article Wikipédia en anglais, révisé le 20 juillet 2026. {cite:wikipedia-khursheed-ahmad-en}
 
-- Élément Wikidata Q6403132. {cite:wikidata-khursheed-ahmad}
+- Un Wikidata Q6403132. {cite:wikidata-khursheed-ahmad}

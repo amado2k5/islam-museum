@@ -2,42 +2,42 @@
 id: person/kani-karaca
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/kani-karaca.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/kani-karaca.md}
 ---
 
-# Kani Karaca
+# Kani Qaraja
 
 ## Résumé
 
-Kâni Karaca (1930 – 29 mai 2004) était un chanteur turc de hafiz et de mevlid, considéré comme le dernier représentant de la tradition d'Istanbul de récitation du Coran. Maître de l'improvisation, il interprétait, en dehors de la forme de chant, le Coran, le mevlid, le kaside, la gazel, l'adhan et le semai. {cite:wikipedia-kani-karaca-tr} {cite:wikidata-kani-karaca}
+Kani Karağe (1930 – 29 mai 2004) était un mémoriseur turc et Moldkhwan, considéré comme le dernier représentant de la tradition de la récitation d'Istanbul. Il était un expert en improvisation, se produisant en dehors des formats musicaux du Coran, du Mawlid, de la qasida, du ghazal, de l'adhan et du Sama'i. {cite:wikipedia-kani-karaca-tr} {cite:wikidata-kani-karaca}
 
-## Jeunesse
+## Origine
 
-Il est né dans le village d'Adalı, dans le district de Karataş à Adana, de Durmuş Ali et Zeynep, et a perdu la vue lorsqu'il était enfant ; l'article cite une interview de 2016 avec son fils, qui a déclaré qu'un remède populaire laissé trop longtemps dans ses yeux les avait endommagés. Son père est décédé alors qu'il était petit et une tante l'a élevé. {cite:wikipedia-kani-karaca-tr}
+Il est né dans le village d'Adali, dans le district de Karataş, à Adana, de son père Durmuş Ali et de sa mère Zeynab. Il a perdu la vue lorsqu'il était enfant ; l'article citait la déclaration de son fils en 2016 selon laquelle des drogues populaires lui avaient longtemps été placées dans les yeux et les abîmaient. Son père est décédé alors qu'il était enfant, donc sa tante s'est occupée de lui. {cite:wikipedia-kani-karaca-tr}
 
-Il est venu au Coran et à la musique à six ou sept ans, a mémorisé le Coran avec son maître, l'imam du village, terminant à neuf ans avec Ali Efendi, et était admiré pour ses lectures de mukabele ; il a commencé sa formation théorique avec Abdi Efendi et a donné des concerts dans plusieurs clubs turcs. {cite:wikipedia-kani-karaca-tr}
+Il a étudié le Coran et la musique en sixième ou septième année, a mémorisé le Coran auprès de son maître, l'imam du village, et l'a terminé à l'âge de neuf ans sous la direction d'Ali Effendi. Les gens ont été impressionnés par son entretien (la lecture finale). Il a ensuite commencé ses études théoriques avec Abdi Effendi et s'est mis à chanter dans plusieurs clubs turcs. {cite:wikipedia-kani-karaca-tr}
 
-## À Istanbul
+## Depuis Istanbul
 
-Il arriva à [[place/istanbul|Istanbul]] en 1950, travailla un temps avec Sadettin Kaynak sur le style et les manières, puis poursuivit ses études de musique religieuse en tant qu'élève du célèbre hafiz Ali Üsküdarlı, imam et prédicateur de la mosquée Yeraltı, dont le style façonna profondément le sien. Parmi ses professeurs figuraient également Halil Nuri Poyraz et Sadettin Heper. {cite:wikipedia-kani-karaca-tr}
+Soumettre à [[place/istanbul|Istanbul]] En 1950, il travailla brièvement avec Saad al-Din Qaynak, étudiant le style et la méthode, puis poursuivit ses études de musique religieuse en tant qu'élève de Hafiz Ali Üsküdarli, imam et prédicateur de la mosquée Yaralti, profondément influencé par son style. Parmi ses professeurs figuraient Khalil Nuri Bouraz et Saadeddine Heber. {cite:wikipedia-kani-karaca-tr}
 
-De la fin des années 1950 jusqu'à sa mort en 2004, il a produit des œuvres couvrant de nombreux genres de la musique turque à travers des programmes radiophoniques, des concerts, des enseignements de kudüm et des récitations de mevlid, et il a occupé une place indispensable lors des commémorations de [[person/jalal-al-din-rumi|Mevlana Jalal al-Din Rumi]]. {cite:wikipedia-kani-karaca-tr}
+De la fin des années 1950 jusqu'à sa mort en 2004, il a interprété des œuvres dans divers styles musicaux turcs lors d'émissions de radio, de concerts, d'événements pédagogiques et de lectures de Mawlid, et a joué un rôle important lors des célébrations d'anniversaire de Mawlana [[person/jalal-al-din-rumi|Jalal al-Din al-Rumi]]. {cite:wikipedia-kani-karaca-tr}
 
 ## Enregistrements
 
-Parmi ses enregistrements figurent « Qur'an-ı Kerim » (EMI, 2001), « Takbir, durak, naat ve salawatlar » (EMI, 2001), « Mevlid » (Kalan), « Aşk İle » sur les formes de musique religieuse turque (2002, livre et deux CD), « Şevk-u Tarab » (Kalan, 1999), « Destegül » (2000), « Mevlana Dede Efendi » (Kalan, 2005) ainsi qu'un disque de musique classique ottomane avec Kudsi Erguner. {cite:wikipedia-kani-karaca-tr}
+Parmi ses enregistrements : « Saint Coran » (EMI, 2001), « Takbeer, Durak, Na'at et Doa » (EMI, 2001), « Naissance » (Kalan), « Eshq İle » sur les schémas de musique religieuse turque (2002, livre et deux disques), « Longing for Music » (Kalan, 1999), « Dusta Gul » (2000), « Mawlana Dede Efendi » (Kalan, 2005), ainsi que des enregistrements de musique classique ottomane avec Qudsi Ergüner. {cite:wikipedia-kani-karaca-tr}
 
 ## Décès
 
-Il est décédé à Istanbul le 29 mai 2004 et a été inhumé au cimetière des martyrs d'Edirnekapı. {cite:wikipedia-kani-karaca-tr} {cite:wikidata-kani-karaca}
+Il est décédé à Istanbul le 29 mai 2004 et a été enterré au cimetière des martyrs d'Edirnekapi. {cite:wikipedia-kani-karaca-tr} {cite:wikidata-kani-karaca}
 
 ## Empreinte
 
-Wikidata a listé des articles le concernant dans quatre éditions Wikipédia le 6 novembre 2026 : allemand, anglais, turc et ourdou. {cite:wikidata-kani-karaca}
+Il compte des articles dans quatre éditions de Wikipédia selon Wikidata au 6 novembre 2026 : allemand, anglais, turc et ourdou. {cite:wikidata-kani-karaca}
 
 ## Références
 
-- Article Wikipédia turc, révision du 11 octobre 2026. {cite:wikipedia-kani-karaca-tr}
+- Article Wikipédia turc, examiné le 11 octobre 2026. {cite:wikipedia-kani-karaca-tr}
 
-- Wikidata item Q1723751. {cite:wikidata-kani-karaca}
+- Un élément Q1723751 Wikidata. {cite:wikidata-kani-karaca}

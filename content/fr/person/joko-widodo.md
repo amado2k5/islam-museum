@@ -2,24 +2,24 @@
 id: person/joko-widodo
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/joko-widodo.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/joko-widodo.md}
 ---
 ## Résumé
-Joko Widodo (né en 1961), connu mononyme sous le nom de Jokowi, est un homme politique indonésien qui a été le septième président de l'Indonésie de 2014 à 2024. Homme d'affaires de meubles originaire de Surakarta, devenu maire de la ville puis gouverneur de Jakarta, il fut le premier président indonésien à venir de l'extérieur de l'élite politique et militaire, et son style informel et décontracté — la visite blusukan — a transformé la campagne politique indonésienne. {cite:wikipedia-joko-widodo-en} {cite:wikidata-joko-widodo}
+Joko Widodo (né en 1961), connu sous le même nom de « Jokowi », est un homme politique indonésien qui a été le septième président de l'Indonésie de 2014 à 2024. C'est un entrepreneur du mobilier originaire de Surakarta, devenu maire de sa ville puis gouverneur de Jakarta, ainsi que le premier président indonésien issu de l'élite politique et militaire. Son style populaire sur le terrain a changé la manière dont les campagnes politiques étaient menées en Indonésie. {cite:wikipedia-joko-widodo-ar} {cite:wikidata-joko-widodo}
 
-## Jeunesse et affaires
-Il est né Mulyono le 21 juin 1961 à Surakarta, dans le Java central, aîné de quatre enfants d'un marchand de bois ; la famille était pauvre et a un moment donné expulsée des logements en bord de rivière. Le nom Joko Widodo a remplacé Mulyono après une maladie infantile, selon la coutume javanaise de renommer un enfant malade. Il a étudié le génie forestier à l'Université Gadjah Mada, dont il a obtenu son diplôme en 1985, a travaillé à Aceh, puis a fondé sa propre entreprise de meubles à Surakarta, devenant un exportateur prospère. {cite:wikipedia-joko-widodo-en}
+## Jeunesse et œuvres
+Bassem Molino est né le 21 juin 1961 à Surakarta, Java central, l'aîné de quatre frères et sœurs qui étaient commerçants de bois ; sa famille était pauvre et a été expulsée d'une maison au bord de la rivière. Bassem Molino a changé de nom pour Joko Widodo après une maladie durant son enfance, suivant la coutume javanaise de nommer les enfants malades. Il a étudié le génie forestier à l'Université Gadjah Mada et a obtenu son diplôme en 1985, a travaillé à Aceh, puis a construit une usine de meubles à Surakarta qui est ensuite devenue une banque prospère. {cite:wikipedia-joko-widodo-en}
 
-## Maire et gouverneur
-Candidat au Parti démocratique de lutte indonésien (PDI-P), il a été maire de Surakarta de 2005 à 2012, attirant l'attention nationale pour avoir relocalisé les vendeurs ambulants par la négociation, relancé les espaces publics et insisté sur un engagement direct avec les habitants. En 2012, il a remporté le poste de gouverneur de Jakarta avec Basuki Tjahaja Purnama comme adjoint, et en deux ans dans la capitale, il a lancé des cartes de santé et d'éducation subventionnées et relancé des projets de transport bloqués. {cite:wikipedia-joko-widodo-en} {cite:wikipedia-joko-widodo-ar}
+## Maires et gouverneurs
+Il a remporté la mairie de Surakarta de 2005 à 2012 pour le Parti de lutte démocratique indonésien, attirant l'attention nationale en négociant avec les vendeurs ambulants plutôt qu'en négociant avec la violence, en redonnant vie aux espaces publics et en exigeant une communication directe avec les habitants. En 2012, il a remporté le siège de Jakarta avec Basuki Tejajapurnama comme adjoint, a lancé des cartes de santé et d'éducation subventionnées en moins de deux ans et a continué les projets de transport bloqués. {cite:wikipedia-joko-widodo-en} {cite:wikipedia-joko-widodo-ar}
 
-## Président
-Nommé par le PDI-P, il a battu de justesse Prabowo Subianto lors de l'élection présidentielle de 2014 et a prêté serment le 20 octobre 2014 ; il a de nouveau battu Prabowo en 2019, avec le spécialiste Ma'ruf Amin comme vice-président. Sa décennie au pouvoir s'est concentrée sur les infrastructures — routes à péage, ports, barrages et la construction précoce de la nouvelle capitale, Nusantara, au Kalimantan — ainsi que sur le nationalisme maritime et des ressources. Il a quitté ses fonctions le 20 octobre 2024, lorsque Prabowo lui a succédé. {cite:wikipedia-joko-widodo-en}
+## Présidence
+Son parti l'a désigné, battant de justesse Prabowo Subianto lors des élections de 2014, prêtant serment le 20 octobre 2014, puis battant à nouveau Prabowo en 2019 avec Al-Alam Maarouf Amin comme vice-président. Son mandat s'est concentré sur les infrastructures — autoroutes, ports, barrages et le début de la construction de la nouvelle capitale Nusantara au Kalimantan — ainsi que sur le nationalisme maritime et les ressources. Il a quitté ce poste le 20 octobre 2024 et a été remplacé par Prabowo. {cite:wikipedia-joko-widodo-en}
 
-## Foi
-Son identité musulmane est de fait public — The Economist, cité dans l'article en anglais, le qualifie de « musulman mais globalement laïc dans sa vision », et The Muslim 500 l'a listé parmi les musulmans les plus influents au monde — mais aucune des sources enregistrées ici ne nomme une école pour lui, si bien que le musée indique sa foi comme inconnue plutôt qu'en déduisant. {cite:wikipedia-joko-widodo-en} {cite:wikidata-joko-widodo}
+## Religion
+Son identité musulmane est documentée publiquement — The Economist, rapporté dans un article en anglais, le décrit comme « musulman mais généralement laïque », et le classe parmi les musulmans les plus influents du monde dans le livre « Les Cinq Cents Musulmans » — mais aucune source enregistrée ici ne le qualifie de secte, si bien que le musée liste sa religion comme « inconnue » et n'en tire aucune conclusion. {cite:wikipedia-joko-widodo-en} {cite:wikidata-joko-widodo}
 
 ## Sources
-- Les entités sources définies citées ci-dessus, enregistrées dans `data/source/`.
-- Les révisions de cet article doivent être datées et doivent indiquer la source qui a modifié chaque fait.
+- Les entités sources mentionnées ci-dessus sont listées dans `data/source/`.
+- Cette critique d'article doit être datée et citée comme source ayant modifié chaque incident.

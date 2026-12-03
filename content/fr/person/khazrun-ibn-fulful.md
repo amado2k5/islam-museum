@@ -2,12 +2,12 @@
 id: person/khazrun-ibn-fulful
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/khazrun-ibn-fulful.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/khazrun-ibn-fulful.md}
 ---
 
 ## Vue d'ensemble
-Khazrun ibn Fulful al-Maghrawi, l'un des rois des Maghrawa. Lorsque les affaires des Zanata se sont intensifiées dans le Maghrib et qu'elles sont passées sous l'obéissance du calife al-Hakam al-Mustansir à al-Andalus, il marcha sur Sijilmasa en 366 H. {cite:tarikh-ibn-khaldun-ibar}
+Khazrun ibn Filfel al-Maghribi, l'un des rois du Maghreb. Lorsque les affaires de Zānata au Maroc devinrent de plus en plus tendues et qu'elles étaient sous le commandement du calife al-Hakam al-Mustansir à al-Andalus, il se dirigea vers Sijilmasa en 366 H. {cite:tarikh-ibn-khaldun-ibar}
 
-## Sijilmasa
-Abu Muhammad al-Mu'tazz billah, émir des Banu Wasul, vint à sa rencontre, et Khazrun le vainquit et le tua, s'emparant de ses terres et de ses réserves. Il envoya sa tête à Cordoue avec la lettre de victoire, et avec cela l'état des Banu Wasul à Sijilmasa prit fin. {cite:tarikh-ibn-khaldun-ibar}
+## Sigielmasa
+Abu Muhammad al-Mu'tazz Billah, prince de Banu Wasat, sortit pour l'affronter, vainquit et tua Khazrun, puis s'empara de ses terres et réserves. Il envoya sa tête à Cordoue avec un message de victoire, mettant ainsi fin à la situation des Banu al-Wasl à Sijilmasa. {cite:tarikh-ibn-khaldun-ibar}
