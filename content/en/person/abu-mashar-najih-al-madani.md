@@ -1,11 +1,12 @@
 ---
 id: person/abu-mashar-najih-al-madani
 lang: en
-source_lang: en
-translators: []
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/abu-mashar-najih-al-madani.md}
 ---
-## Overview
-Abu Ma'shar Najih b. Abd al-Rahman al-Sindi al-Madani was a slave from the Yaman, possibly of Indian parentage, who was freed and lived in Medina. The encyclopaedia's entry, signed by J. Horovitz and F. Rosenthal, calls him a rather weak hadith scholar, but famous as the author of the Kitab al-Maghazi. Numerous fragments of it are preserved by al-Waqidi and Ibn Sa'd. {cite:encyclopaedia-of-islam-2 vol. 1 p. 159}
+## Summary
+Abu Ma'shar Najih ibn Abd al-Rahman al-Sindi al-Madani was a slave from Yemen, and perhaps his father was from India, then he was freed and lived in Medina. The entry is signed by J. Horowitz and Rosenthal, and the entry considers him a weak narrator in hadith but is famous for the book Al-Maghazi, which Al-Waqidi and Ibn Sa'd memorized. {cite:encyclopaedia-of-islam-2 vol. 1 p. 159}
 
 ## Medina and Baghdad
-Among his authorities he names Nafi', the freedman of Ibn 'Umar, Muhammad b. Ka'b al-Qurazi and other Medinese scholars. In 160/776-7 he left Medina and remained in Baghdad until his death in Ramadan (?) 170/787, where he enjoyed the favour of several members of the 'Abbasid court. Al-Tabari took from him information on biblical history, on the life of Muhammad, and in particular a chronology that runs down to the year of his death. {cite:encyclopaedia-of-islam-2 vol. 1 p. 159}
+Among his teachers were Nafi', the freedman of Ibn Umar, Muhammad ibn Ka'b al-Quradhi, and other scholars of Medina. In 160 AH / 776-777 AD, he left Medina and lived in Baghdad until his death in Ramadan (?) 170 AH / 787 AD, and he enjoyed the sympathy of some Abbasid court officials. Al-Tabari received information from him about biblical history and the biography of the Prophet, especially chronological sequences extending up to the year of his death. {cite:encyclopaedia-of-islam-2 vol. 1 p. 159}
