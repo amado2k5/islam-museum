@@ -2,36 +2,32 @@
 id: person/abdelaziz-al-karaouri
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-person-01
-  source: content/en/person/abdelaziz-al-karaouri.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/abdelaziz-al-karaouri.md}
 ---
 
-# Abdelaziz al-Karaouri
+# Abdulaziz Al-Karaani
 
 ## Résumé
 
-Abdelaziz al-Karaouri (mort le 31 mai 2025) était un juriste, imam et récitant marocain de Casablanca, connu pour sa voix recueillie et sa récitation soignée, qui forma de nombreux mémorisateurs du Coran et étudiants en sciences religieuses. {cite:wikipedia-abdelaziz-al-karaouri-ar} {cite:wikidata-abdelaziz-al-karaouri}
+Abdelaziz Al-Karaani (décédé le 31 mai 2025) était un juriste, imam et récitateur marocain originaire de Casablanca, connu pour sa voix humble et sa maîtrise de la récitation, et il en est sorti diplômé avec un grand nombre de mémoriseurs du Coran et d'étudiants en connaissances. {cite:wikipedia-abdelaziz-al-karaouri-ar} {cite:wikidata-abdelaziz-al-karaouri}
 
 ## Carrière
 
-Né et élevé dans le quartier de Derb al-Fuqara à Casablanca, il mémorisa le Coran dans sa jeunesse. Il dirigea la prière aux mosquées al-Tawba et al-Taysir, puis à la mosquée al-Qadi Iyad de Sidi Maârouf, qui attirait de grandes assemblées pour les tarawih. {cite:wikipedia-abdelaziz-al-karaouri-ar}
+Il est né et a grandi à Casablanca, dans le quartier Derb al-Fuqara, et a achevé l'apprentissage par cœur du Coran dans sa jeunesse. Il dirigeait les prières dans les mosquées Al-Tawbah et Al-Taysir, puis à la mosquée Qadi Ayyad dans le quartier de Sidi Maarouf, réputée pour sa grande fréquentation des prières de Taraweeh. {cite:wikipedia-abdelaziz-al-karaouri-ar}
 
-Il travailla aussi comme cadre éducatif dans une école privée à partir de 1999 et fut actif dans les associations coraniques et la vie religieuse au Maroc. L'article indique que, jeune homme, il chantait dans les salles de mariage, et qu'il y renonça à la fin des années 1990 pour se consacrer au Coran. {cite:wikipedia-abdelaziz-al-karaouri-ar}
+Il a également travaillé comme membre du personnel pédagogique dans une école privée depuis 1999 et a participé aux associations coraniques et aux activités religieuses au Maroc. L'article mentionne que, dans sa jeunesse, il était proche du monde du chant, chantant dans des salles de mariage, puis l'a quitté à la fin des années 1990 pour se consacrer au service du Coran. {cite:wikipedia-abdelaziz-al-karaouri-ar}
 
-## Mort
+## Décès
 
-Il mourut le 31 mai 2025 après une longue maladie, un cancer, dans une clinique privée de Bouskoura près de Casablanca ; la prière funéraire à la mosquée al-Qadi Iyad réunit une grande foule de fidèles et de savants, et il fut inhumé au cimetière de Sidi Mas'ud. {cite:wikipedia-abdelaziz-al-karaouri-ar} {cite:wikidata-abdelaziz-al-karaouri}
+Il est décédé le 31 mai 2025, après une longue lutte contre le cancer dans une clinique privée à Bouskoura, près de Casablanca. La prière funéraire a eu lieu à la mosquée Cadi Ayyad en présence d'une grande foule de fidèles et d'érudits, et il a été enterré au cimetière de Sidi Massoud. {cite:wikipedia-abdelaziz-al-karaouri-ar} {cite:wikidata-abdelaziz-al-karaouri}
 
 ## Empreinte
 
-Wikidata ne recensait le 6 novembre 2026 qu'un article sur lui, dans Wikipédia en arabe. {cite:wikidata-abdelaziz-al-karaouri}
+Il a publié un article uniquement sur Wikipédia en arabe selon Wikidata du 6 novembre 2026. {cite:wikidata-abdelaziz-al-karaouri}
 
 ## Références
 
-- Article de Wikipédia en arabe, révision du 2 novembre 2026. {cite:wikipedia-abdelaziz-al-karaouri-ar}
+- Article Wikipédia arabe, révision du 2 novembre 2026. {cite:wikipedia-abdelaziz-al-karaouri-ar}
 
 - Élément Wikidata Q134954937. {cite:wikidata-abdelaziz-al-karaouri}

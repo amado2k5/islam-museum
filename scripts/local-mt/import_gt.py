@@ -18,6 +18,7 @@ import yaml
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from translate import BROKEN, FIXED_HEADINGS, HONORIFIC, LEVELED, ROOT, check, protect, restore  # noqa: E402
+import blocked  # noqa: E402
 
 REC = re.compile(r"^\s*#{3,4}\s*(\d+)\s*#{3,4}\s*$")
 ERA = {"es": [(r"(\d) (?:AH|d\. ?H\.|A\.H\.)(?!\w)", r"\1 H"), (r"(\d) (?:BCE|a\. ?e\. ?c\.|AEC)(?!\w)", r"\1 a. C."), (r"(\d) (?:CE|e\. ?c\.|EC)(?!\w)", r"\1 d. C.")],
@@ -177,6 +178,7 @@ def main():
     plain_pair = (a.src == "en" and lang in ("es", "fr"))  # the pair the lane began with: its own checks and fixed headings
     fixed = FIXED_HEADINGS[lang] if plain_pair else heading_map(a.src, lang)
     taken = set(l.strip() for l in open(a.taken, encoding="utf-8")) if a.taken and os.path.exists(a.taken) else set()
+    ready = {}  # record id -> (target, file text, translated body, source words): passed every check, not yet written
     with open(a.log, "a", encoding="utf-8") as lg:
         def note(event, ident, **kw):
             tally[kw.get("reason", event).split(":")[0]] += 1
@@ -274,15 +276,24 @@ def main():
                                      "model": who[1], "run": f"{who[3]}-{lang}-{a.date}", "source": f"content/{a.src}/{ident}.md"}
                 text = "---\n" + yaml.safe_dump(new, allow_unicode=True, sort_keys=False, width=10000, default_flow_style=None).rstrip("\n") + "\n---\n" + tr_body
                 if not text.endswith("\n"): text += "\n"
-                os.makedirs(os.path.dirname(target), exist_ok=True)
-                with open(target + ".tmp", "w", encoding="utf-8") as f: f.write(text)
-                os.replace(target + ".tmp", target)
-                note("ok", ident, words=len(body.split())); last_ok = n
+                ready[ident] = (target, text, tr_body, len(body.split())); last_ok = n  # written below, after the blocked-organisation scan
             except ValueError as e:
                 note("failed", ident, reason=str(e)[:200])
                 if a.engine == "word" and str(e) == "looks untranslated": english.append((n, ident))  # judged after the loop
                 else:
                     with open(a.log + ".failed", "a", encoding="utf-8") as ff: ff.write(f"{ident}\t{e}\n")
+        # Hard block (AGENTS.md): a translator can turn ordinary Arabic into a blocked group's name («القاعدة» -> "Al-Qaeda").
+        # One scan for the whole file, with the validator's patterns and exceptions; a hit refuses the record. Fails closed.
+        hits = blocked.scan({ident: v[1] for ident, v in ready.items()})  # the whole file, as scripts/check-extremism.ts reads it
+        with open(a.log + ".failed", "a", encoding="utf-8") as ff:
+            for ident, (target, text, _, words) in ready.items():
+                if ident in hits:
+                    reason = f"{blocked.REASON}: {'; '.join(hits[ident])}"[:200]
+                    note("failed", ident, reason=reason); ff.write(f"{ident}\t{reason}\n"); continue
+                os.makedirs(os.path.dirname(target), exist_ok=True)
+                with open(target + ".tmp", "w", encoding="utf-8") as f: f.write(text)
+                os.replace(target + ".tmp", target)
+                note("ok", ident, words=words)
     # Word leaves the tail of a long file in English: those records go into a later file. A record left in English
     # BEFORE the last translated one was reached by Word and still reads as English: that one has failed.
     with open(a.log + ".failed", "a", encoding="utf-8") as ff:

@@ -2,19 +2,15 @@
 id: person/abdullah-ibn-abi-bakr
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-person-01
-  source: content/en/person/abdullah-ibn-abi-bakr.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/abdullah-ibn-abi-bakr.md}
 ---
 
 ## Résumé
-Abdullah ibn Abi Bakr, les yeux du renseignement pour le Prophète et son père durant les nuits de la [[event/ghar-thawr|grotte]] {cite:sahih-al-bukhari}.
+Abdullah ibn Abi Bakr, Yeux de sagesse sur le Prophète et son père dans la nuit [[event/ghar-thawr|Grotte]] {cite:sahih-al-bukhari}.
 
-## Son rôle
-Sa sœur [[person/aisha|Aïcha]] le décrivit comme « un jeune homme à l'esprit vif et prompt à saisir » ; il passait la nuit avec eux dans la grotte, puis s'esquivait avant l'aube et paraissait parmi les Quraych à La Mecque comme s'il y avait dormi — il ne surprenait aucun complot ourdi contre eux sans le mémoriser et le leur apporter à la tombée de la nuit {cite:mubarakpuri-raheeq p. 165}. [[person/amir-ibn-fuhayra|Amir ibn Fuhayra]] le suivait avec ses moutons pour effacer ses traces {cite:mubarakpuri-raheeq p. 165}.
+## Cours
+Sa sœur [[person/aisha|Aisha]] Il était décrit comme « un jeune homme vif d'esprit et vif d'esprit » ; il passa la nuit avec eux dans la grotte, puis partit avant l'aube et apparut parmi les Quraysh de La Mecque en tant que personne qui y dormait—il n'entendit rien d'un complot contre eux, mais il la mémorisa et les y amena lorsque la nuit tomba {cite:mubarakpuri-raheeq p. 165}. [[person/amir-ibn-fuhayra|Amir bin Fuhayrah]] Il le suivait autrefois avec un trou pour effacer ses traces. {cite:mubarakpuri-raheeq p. 165}.
 
-## Après l'hégire
-Après l'hégire, il conduisit à Médine la maisonnée de son père, dont Aïcha {cite:mubarakpuri-raheeq p. 173} {cite:zad-al-maad}. Il fut tué à al-Ta'if dans la guerre d'Ibn al-Zubayr, selon le récit bien connu {cite:tabaqat-ibn-sad}.
+## Après la migration
+Après la migration, il conduisit la famille de son père à Médine, parmi lesquels se trouvait Aïcha {cite:mubarakpuri-raheeq p. 173} {cite:zad-al-maad}. Il fut tué à Taïf pendant la guerre d'Ibn al-Zubayr, selon le récit bien connu {cite:tabaqat-ibn-sad}.

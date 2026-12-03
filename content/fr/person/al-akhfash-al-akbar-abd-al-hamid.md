@@ -2,20 +2,16 @@
 id: person/al-akhfash-al-akbar-abd-al-hamid
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-person-04
-  source: content/en/person/al-akhfash-al-akbar-abd-al-hamid.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/al-akhfash-al-akbar-abd-al-hamid.md}
 ---
-## Présentation
-Abu al-Khattab Abd al-Hamid ibn Abd al-Majid al-Akhfash al-Akbar, grammairien de Bassora et l’un des premiers grammairiens. {cite:mawsuat-a3lam-ulama-adaba}
+## Résumé
+Abu al-Khattab Abdul Hamid ibn Abdul Majid al-Akhfash al-Akbar était un grammairien bassorah et l'un des premiers grammairis. {cite:mawsuat-a3lam-ulama-adaba}
 
-## Transmission
-Sibawayh et d’autres transmirent d’après lui. {cite:mawsuat-a3lam-ulama-adaba}
+## Le roman
+Sibawayh et d'autres ont raconté son passage. {cite:mawsuat-a3lam-ulama-adaba}
 
-Les données ne consignent pas ses dates de naissance ou de mort, qui nécessitent une source supplémentaire.
+Il faut une source supplémentaire : les données ne mentionnent ni sa date de naissance ni sa mort.
 
-## Le récit de l’Encyclopédie de l’Islam
-Dans son article d’index sur al-Akhfash (« nyctalope » ou « dépourvu de cils »), l’Encyclopédie de l’Islam (2e éd.) recense plusieurs grammairiens portant ce surnom. Le premier est Abu al-Khattab Abd al-Hamid ibn Abd al-Majid, mort en 177 H/793. Il fut élève d’Abu Amr ibn al-Ala’. Il aurait été le premier à accompagner les poèmes anciens d’un commentaire interlinéaire et recueillit de nombreux termes dialectaux. Ses principaux élèves furent Sibawayh, Abu Zayd, Abu Ubayda et al-Asma’i. {cite:encyclopaedia-of-islam-2 vol. 1 p. 343}
+## Récit de l'Encyclopédie de l'Islam
+L'Encyclopédie de l'Islam (deuxième édition), dans l'entrée d'index sur « Al-Akhfash », indique que le titre (signifiant « celui qui ne peut pas voir la nuit » ou « celui qui n'a pas de cils ») était un titre réservé à plusieurs grammairisiens, dont le plus important était Abu al-Khattab Abd al-Hamid ibn Abd al-Majid, décédé en 177 H / 793 apr. J.-C. Il était un élève d'Abu Amr ibn al-Ala'. Il est raconté qu'il fut le premier à fournir un commentaire entre les lignes sur des poèmes anciens et à recueillir de nombreux mots dialectaux. Parmi ses élèves les plus éminents figuraient Sibawayh, Abu Zayd, Abu Ubaidah et al-Asma'i. {cite:encyclopaedia-of-islam-2 vol. 1 p. 343}

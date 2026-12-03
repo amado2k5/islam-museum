@@ -28,6 +28,8 @@ const PATHS: Record<string, string> = {
   papermill: "M6 3h9l3 3v15H6zM15 3v3h3M9 11h6M9 14h6M9 17h4",
   mill: "M4 20V10h8v10M12 14a5 5 0 1 0 10 0a5 5 0 0 0-10 0M17 9v10M12 14h10M4 10l4-4l4 4",
   undo: "M9 7L4 12l5 5M4 12h10a5 5 0 0 1 0 10h-2",
+  collapse: "M15 6l-6 6l6 6",
+  expand: "M9 6l6 6l-6 6",
   plan: "M4 4h16v16H4zM4 9.3h16M4 14.6h16M9.3 4v16M14.6 4v16",
   help: "M12 3a9 9 0 1 0 0 18a9 9 0 0 0 0-18M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.4-1 .9-1 1.7M12 16.5v.5",
   overview: "M12 3l3 6l6 3l-6 3l-3 6l-3-6l-6-3l6-3z",

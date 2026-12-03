@@ -2,55 +2,61 @@
 id: person/aboflah
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-person-02-b03
-  source: content/en/person/aboflah.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/aboflah.md}
 ---
-## Résumé
-Hassan Suleiman, connu en ligne sous le nom d'AboFlah, est un créateur de contenus koweïtien d'origine somalienne né en 1998 — l'un des youtubeurs les plus suivis du monde arabe et un recordman des diffusions en direct caritatives ; The Muslim 500 le compte parmi les créateurs influents. {cite:muslim500-aboflah} {cite:wikipedia-aboflah}
+## Vue d'ensemble
+Hassan Suleiman, connu électroniquement sous le nom d'« Abu Fella », est un créateur de contenu koweïtien d'origine somalienne né en 1998 — l'une des chaînes YouTube arabes les plus abonnées et un diffuseur caritatif record ; il est considéré par les musulmans comme l'un des cinq cents influenceurs et athlètes. {cite:muslim500-aboflah} {cite:wikipedia-aboflah}
 
 ## Carrière
-Il commença à publier des contenus de jeux et d'humour en 2016, devenant l'une des chaînes arabophones les plus suivies de YouTube avec des dizaines de millions d'abonnés sur l'ensemble des plateformes, autour des jeux, des défis et des cascades. {cite:wikipedia-aboflah}
+Le contenu des jeux et de la comédie a commencé à être mis en ligne en 2016, et il est devenu l'une des chaînes arabes les plus abonnées sur YouTube, avec des dizaines de millions d'abonnés sur toutes plateformes, se concentrant sur les jeux, les défis et les jeux dangereux. {cite:wikipedia-aboflah}
 
-## Records caritatifs
-Ses diffusions marathon en direct au profit des réfugiés — dont une campagne de 2021 avec le HCR qui réunit des millions de dollars et établit un record Guinness de la plus longue diffusion continue ⁦(plus de 11 jours)⁩ — ont fait de lui une référence de la philanthropie portée par les créateurs dans la région. {cite:wikipedia-aboflah}
+## Nombres de bonté
+Sa diffusion marathonique de l'aide aux réfugiés — y compris la campagne de 2021 avec le HCR qui a levé des millions de dollars et établi un record Guinness pour la plus longue diffusion continue (plus de 11 jours) — l'a rendu synonyme de charité dirigée par des créateurs de contenu de la région. {cite:wikipedia-aboflah}
 
-## Profil
-Il a été mis à l'honneur lors d'événements de jeux et de créateurs à Dubaï, a reçu des distinctions régionales d'influenceur, et il est souvent cité comme le jeune créateur numérique arabe le plus influent. {cite:wikipedia-aboflah}
+## Fréquentation
+Il est apparu lors d'événements et créateurs de contenu vidéo à Dubaï, a reçu des prix régionaux d'influenceurs, et est fréquemment cité comme le jeune créateur de contenu numérique arabe le plus influent. {cite:wikipedia-aboflah}
 
-## Évaluation
-On lui attribue d'avoir converti une audience de divertissement en action caritative organisée à une échelle sans précédent sur les réseaux sociaux arabes ; le musée rapporte ces évaluations en les attribuant, sans verdict. {cite:wikipedia-aboflah} {cite:muslim500-aboflah}
-
-
-## Diffusion et ampleur
-Ses diffusions en direct de jeux et caritatives — dont des diffusions marathon reconnues par le Guinness — ont fait de lui le youtubeur arabophone comptant le plus d'abonnés, avec des dizaines de millions d'abonnés et des milliards de vues. {cite:wikipedia-aboflah}
-
-## Campagnes caritatives
-Il a mené d'importantes collectes de fonds en direct pour la cause des réfugiés — des campagnes avec le HCR et des ONG qui ont réuni des millions de dollars — et a bâti son image autour de l'orientation de l'attention de son public vers l'aide. {cite:wikipedia-aboflah}
-
-## Reconnaissance
-Il détient des records Guinness de durée de diffusion et figure régulièrement parmi les créateurs les plus influents des médias arabes, une position reflétée dans la couverture des marques et des reconnaissances officielles. {cite:wikipedia-aboflah} {cite:muslim500-aboflah}
-
-## Origines
-Né Hassan Suleiman au Koweït en 1998 dans une famille palestino-irakienne, il commença à diffuser des jeux au début des années 2010 — bâtissant une chaîne devenue la plus importante présence arabophone sur YouTube. {cite:wikipedia-aboflah}
-
-## Le record du marathon
-Ses diffusions marathon record — des diffusions caritatives de plus de cent heures reconnues par le Guinness — ont fait de sa chaîne un phénomène que la presse décrit comme la plus grande opération de diffusion en direct en arabe. {cite:wikipedia-aboflah}
-
-## Le modèle caritatif
-Ses campagnes — des collectes de fonds en direct pour la cause des réfugiés qui ont réuni des millions avec le HCR et des ONG — ont bâti un modèle de philanthropie des créateurs que la couverture de l'économie des créateurs arabes considère comme pionnier. {cite:wikipedia-aboflah} {cite:muslim500-aboflah}
-
-## Le modèle de la diffusion en direct
-La carrière d'AboFlah repose sur la diffusion en direct : des émissions de jeux et caritatives — dont des diffusions marathon de plus de cent heures reconnues par le Guinness — qui ont fait de sa chaîne la plus grande opération de diffusion en direct en arabe et de lui le youtubeur arabophone comptant le plus d'abonnés. Ses campagnes de collecte de fonds pour la cause des réfugiés avec le HCR et des ONG — des diffusions qui ont réuni des millions de dollars — ont bâti un modèle de philanthropie des créateurs que la couverture de l'économie des créateurs arabes considère comme pionnier. {cite:wikipedia-aboflah}
-
-## La liste du Muslim 500
-The Muslim 500 le compte parmi les musulmans les plus influents des médias, citant sa place de youtubeur arabophone comptant le plus d'abonnés et son rôle dans la création du modèle de collecte de fonds en direct pour la cause des réfugiés. {cite:muslim500-aboflah}
+## Appréciation
+On lui attribue la transformation du divertissement en un acte caritatif sans précédent dans les médias arabes ; le musée présente les estimations telles qu'elles sont attribuées sans jugement. {cite:wikipedia-aboflah} {cite:muslim500-aboflah}
 
 
+## Diffusion et volume
+Grâce à ses retransmissions en direct de matchs et de bonté—y compris un marathon reconnue par Guinness—il est devenu le YouTuber arabophone le plus abonné, avec des dizaines de millions d'abonnés et des milliards de vues. {cite:wikipedia-aboflah}
 
-## Place dans son domaine
+## Campagnes de bonne volonté
+Il a mené d'importantes campagnes de collecte de fonds en direct pour des causes de réfugiés — campagnes avec le HCR et des organisations ayant récolté des millions de dollars — et a construit sa marque en tournant l'attention de son public vers l'aide humanitaire. {cite:wikipedia-aboflah}
 
-Dans le contenu en direct, AboFlah est le youtubeur arabophone comptant le plus d'abonnés et détenteur d'un record Guinness de diffusion marathon — une position qui explique l'ampleur de l'attention publique que sa carrière a suscitée. La liste du Muslim 500 place AboFlah parmi les musulmans les plus influents de la génération actuelle dans ce domaine, ce qui reflète à la fois la taille de l'audience que son travail atteint et la mesure dans laquelle cette figure en est venue à le représenter au-delà des cercles spécialisés. {cite:muslim500-aboflah}
+## Distinctions
+Il détient les records Guinness de durée de diffusion et figure régulièrement parmi les créateurs les plus influents des médias arabes, un statut reflété par la couverture de la marque et la reconnaissance officielle. {cite:wikipedia-aboflah} {cite:muslim500-aboflah}
+
+## Actifs
+Hassan Suleiman est né au Koweït en 1998 dans une famille palestino-irakienne et a commencé à diffuser des matchs au début des années 2010 — créant une chaîne qui a développé la plus grande présence en langue arabe sur YouTube. {cite:wikipedia-aboflah}
+
+## Numéro du marathon
+Avec son marathon de diffusion en direct — avec une bonne diffusion de plus d'une centaine d'heures reconnue par Guinness — elle a transformé sa chaîne en un phénomène décrit par la couverture médiatique comme la plus grande diffusion en direct en arabe. {cite:wikipedia-aboflah}
+
+## Le modèle de la bonté
+Ses campagnes — des collectes de fonds en direct pour des causes de réfugiés qui ont levé des millions auprès du HCR et d'organisations — ont construit un modèle d'efficacité créative alors qu'il couvre l'économie créative arabe entrepreneuriale. {cite:wikipedia-aboflah} {cite:muslim500-aboflah}
+
+## Modèle de diffusion en direct
+La carrière d'Abu Falah s'est construite sur la diffusion en direct : avec des jeux et du bienfait — dont une retransmission marathon reconnue par Guinness avec plus de cent heures — a transformé sa chaîne en la plus grande diffusion en direct en arabe et a fait de lui le YouTuber arabophone le plus abonné. Les campagnes de collecte de fonds pour les questions des réfugiés auprès du HCR et d'organisations — avec des émissions qui ont permis de récolter des millions de dollars — ont construit un modèle d'efficacité créative qui couvre l'économie créative arabe entrepreneuriale. {cite:wikipedia-aboflah}
+
+## Liste des 500 musulmans
+Muslim 500 le classe parmi les musulmans les plus influents dans les médias, citant son site comme le YouTuber arabe le plus abonné et son rôle dans la construction d'un modèle de collecte de fonds en direct pour les questions des réfugiés. {cite:muslim500-aboflah}
+
+
+
+## Statut dans le domaine
+
+Abu Falah figure parmi les contenus diffusés en direct comme le YouTubeur le plus arabophone et détenteur du record Guinness de la diffusion de marathons — un site qui explique le niveau d'attention du public suscité par la marche. L'inclusion de Muslim 500 place Abu Falah parmi les musulmans les plus influents de la génération actuelle dans ce domaine, reflétant la taille du public atteint par l'œuvre et la mesure dans laquelle le personnage est devenu une représentation en dehors des cercles spécialisés. {cite:muslim500-aboflah}
+
+
+## Héritage et impact
+
+Aujourd'hui, le nom d'Abu Falah figure parmi les figures musulmanes qui ont façonné les caractéristiques du contenu diffusé en direct ces dernières décennies ; son travail et sa visibilité se sont accumulés jusqu'à ce qu'il devienne une référence largement utilisée auprès du grand public, pas seulement des spécialistes. La sélection de lui dans sa liste des musulmans les plus influents par Muslim500 reflète cette position, puisque la liste se base sur l'impact global de la personnalité dans leur domaine plutôt que sur un critère unique. {cite:muslim500-aboflah}
+
+
+## Echo auprès d'un public plus large
+
+Ce qui frappe dans le parcours d'Abu Falah, c'est que son impact s'est étendu au-delà du public des contenus spécialisés en direct vers des cercles plus larges ; son nom a été mentionné dans la couverture médiatique publique chaque fois que le domaine s'est développé et s'élargit. Cela rend le fait de le mentionner parmi les figures les plus influentes de Muslim 500 cohérent avec les chiffres et les bilans suivants. {cite:muslim500-aboflah}

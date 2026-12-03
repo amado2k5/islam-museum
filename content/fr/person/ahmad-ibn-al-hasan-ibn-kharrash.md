@@ -2,21 +2,17 @@
 id: person/ahmad-ibn-al-hasan-ibn-kharrash
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-person-03
-  source: content/en/person/ahmad-ibn-al-hasan-ibn-kharrash.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/ahmad-ibn-al-hasan-ibn-kharrash.md}
 ---
-## Présentation
-Ahmad ibn al-Hasan ibn Kharrash, Abu Ja'far al-Baghdadi, hafiz et spécialiste du hadith, compte parmi les hommes dont Muslim et al-Tirmidhi consignent les hadiths, selon les codes placés en tête de notice {cite:siyar-alam-nubala-ideas-house ص752}.
+## Vue d'ensemble
+Ahmad ibn al-Hasan ibn al-Kharsh, Abu Ja'far al-Baghdadi, mémorisateur et érudit des hadiths, fait partie des hommes dont les hadiths sont consignés par Muslim et al-Tirmidhi selon les symboles figurant dans l'introduction de l'entrée {cite:siyar-alam-nubala-ideas-house ص752}.
 
-## Maîtres et élèves
-Il transmit d'après Abd al-Rahman ibn Mahdi, Wahb ibn Jarir, Shababa, Abd al-Samad ibn Abd al-Warith et leur génération {cite:siyar-alam-nubala-ideas-house ص753}. Muslim et al-Tirmidhi transmirent d'après lui dans leurs livres, ainsi que Muhammad ibn Harun ibn al-Mujadar, Abu al-Abbas ibn al-Sarraj et d'autres {cite:siyar-alam-nubala-ideas-house ص753}.
+## Enseignants et élèves
+Il raconta des extraits d'Abdul Rahman ibn Mahdi, Wahb ibn Jarir, Shababa, Abd al-Samad ibn Abd al-Warith, et de leurs générations {cite:siyar-alam-nubala-ideas-house ص753}. Muslim et al-Tirmidhi ont raconté de lui dans leurs livres, ainsi que Muhammad ibn Harun ibn al-Majr, Abu al-Abbas ibn al-Siraj, et d'autres {cite:siyar-alam-nubala-ideas-house ص753}.
 
-## Jugements des critiques
-Al-Dhahabi le dit fiable {cite:siyar-alam-nubala-ideas-house ص753}.
+## Ce que les critiques ont dit
+Al-Dhahabi dit : Il était digne de confiance {cite:siyar-alam-nubala-ideas-house ص753}.
 
-## Mort
-Il mourut en 242 H. Al-Dhahabi lui donne d'abord environ soixante-dix ans, puis se corrige : soixante ans moins vingt jours ; il rapporte que son fils l'entendit le dire une heure avant sa mort {cite:siyar-alam-nubala-ideas-house ص753}.
+## Sa mort
+Il mourut en l'an 242 H. Al-Dhahabi dit d'abord qu'il avait environ soixante-dix ans, puis se corrige : soixante ans moins vingt jours, et mentionne que son fils l'a entendu dire cela une heure avant sa mort {cite:siyar-alam-nubala-ideas-house ص753}.

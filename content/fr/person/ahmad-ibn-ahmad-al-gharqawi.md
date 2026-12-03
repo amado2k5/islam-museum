@@ -2,12 +2,8 @@
 id: person/ahmad-ibn-ahmad-al-gharqawi
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-person-03
-  source: content/en/person/ahmad-ibn-ahmad-al-gharqawi.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/ahmad-ibn-ahmad-al-gharqawi.md}
 ---
 ## Résumé
-Juriste malikite d'al-Fayyum, versé dans plusieurs sciences et connu comme al-Gharqawi ; ses œuvres comprennent un traité sur le khullu dans les fondations pieuses, Kashf al-Niqab sur des questions de certaines sourates, al-Qawl al-Tamm sur les étapes d'Adam et Husn al-Suluk sur les mœurs des rois. L'année de mort imprimée est 1101 ou 1069 H. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.7842}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.7843}
+Un juriste malien ayant participé à certaines sciences, connu sous le nom d'al-Ghiraqawi, de Fayoum ; parmi ses œuvres figurent « Risala sur la question de l'isolement des dotations », « Dévoiler le voile et fuir certains aspects des drogues » (questions sur certains chapitres du Coran), « Al-Qawl al-Tamim fi Atwar Adam » et « Bonne conduite dans la connaissance de l'étiquette des rois et des rois ». L'édition imprimée mentionne sa mort en 1101 ou 1069 H. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.7842}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.7843}

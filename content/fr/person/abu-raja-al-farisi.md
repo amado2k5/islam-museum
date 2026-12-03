@@ -2,18 +2,14 @@
 id: person/abu-raja-al-farisi
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-person-02-b23
-  source: content/en/person/abu-raja-al-farisi.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/abu-raja-al-farisi.md}
 ---
 ## Vue d'ensemble
-Abu Raja al-Farisi, narrateur qui rapporte de son père, d'après son grand-père, un récit de la bataille d'al-Qadisiyya dans les « Futuh al-Buldan » d'al-Baladhuri. {cite:futuh-buldan-maarif-1407 p.362}
+Abu Rajaa al-Farsi est un narrateur qui narre, de son père et de son grand-père, un récit de la bataille d'al-Qadisiyyah dans « Futuh al-Buldan » d'al-Baladuri. {cite:futuh-buldan-maarif-1407 p.362}
 
-## Le récit
-Il rapporte que son grand-père était présent à al-Qadisiyya alors qu'il était encore mage, et que quand les Arabes tiraient des flèches sur les Perses, les Perses criaient « duk duk », c'est-à-dire les fuseaux, et qu'ensuite ces fuseaux défirent leur affaire. Le récit décrit la force des archers musulmans et la faiblesse des flèches persanes. {cite:futuh-buldan-maarif-1407 p.362}
+## Le rapport
+On raconte que son grand-père était présent à Al-Qadisiyyah alors qu'il était encore Magique, et que lorsque les Arabes tirèrent des flèches sur les Perses, ceux-ci crièrent « Duk Duk », signifiant fuseus, et ces fuseaux ouvrirent alors leur relation. Le rapport décrit la force des archers musulmans et la faiblesse des flèches perses. {cite:futuh-buldan-maarif-1407 p.362}
 
 ## Notes pour les chercheurs
-- Les données ne donnent ni le nom d'Abu Raja ni celui de son grand-père ; une seconde source est nécessaire.
+- Les données ne mentionnent ni le nom d'Abu Raja ni celui de son grand-père ; une seconde source est nécessaire.

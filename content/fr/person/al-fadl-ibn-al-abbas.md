@@ -2,18 +2,21 @@
 id: person/al-fadl-ibn-al-abbas
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-person-04
-  source: content/en/person/al-fadl-ibn-al-abbas.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/al-fadl-ibn-al-abbas.md}
 ---
-## Résumé
-Cousin du Prophète qui monta en croupe derrière lui d’al-Muzdalifa à Mina pendant le pèlerinage d’Adieu, l’aida à marcher durant sa dernière maladie et tourna son corps lors du lavage {cite:mubarakpuri-raheeq pp. 461-471}.
 
-## Son récit
-Le Prophète porta al-Fadl ibn al-Abbas derrière lui d’al-Muzdalifa à Mina après y avoir passé la nuit du Sacrifice {cite:mubarakpuri-raheeq p. 461; sahih-muslim}. Durant la dernière maladie du Prophète, celui-ci marcha entre al-Fadl et Ali ibn Abi Talib, qui le soutinrent jusqu’à la maison d’Aïcha {cite:mubarakpuri-raheeq p. 465}. Lors du dernier sermon en chaire, un homme dit : tu me dois trois dirhams — et le Prophète dit : donne-les-lui, Fadl {cite:mubarakpuri-raheeq p. 466}. Al-Fadl était avec al-Abbas et Qutham pour tourner le corps du Prophète pendant le lavage, tandis qu’Usama et Shaqran versaient l’eau et qu’Ali le lavait {cite:mubarakpuri-raheeq p. 471}.
+## Résumé
+Le cousin du Prophète, qui l'accompagna d'Arafah à Muzdalifah lors du Pèlerinage d'Adieu, l'aida à marcher lors de sa dernière maladie, et tourna son corps lors du bain rituel {cite:mubarakpuri-raheeq ص461-471}.
+
+## Expérience
+Le prophète al-Fadl ibn al-Abbas le suivit de Muzdalifah à Mina après avoir passé la nuit la nuit du sacrifice {cite:mubarakpuri-raheeq ص461؛ sahih-muslim}. Pendant la dernière maladie du Prophète, il marcha entre Al-Fadl et Ali ibn Abi Talib, qui l'aida jusqu'à la maison d'Aïcha. {cite:mubarakpuri-raheeq ص465}. Un homme dit dans son dernier sermon à la chaire : J'ai trois dirhams avec toi. Le Prophète dit : Donne-les, ô vertu {cite:mubarakpuri-raheeq ص466}. Al-Fadl était avec Al-Abbas et Qutham qui retournèrent le corps du Prophète en le lavant, et Usama et Shaqran versèrent de l'eau et Ali le lava. {cite:mubarakpuri-raheeq ص471}.
+
+## Sa mort
+Les récits divergent concernant sa mort : Ibn Sa'd mentionne qu'il mourut dans la région du Jourdain pendant la peste d'Amwas en l'an 18 H, sous le califat d'Umar {cite:tabaqat-ibn-sad}, et fut suivi par al-Waqidi, al-Zubayr et Ibn Abi Hatim. Ibn al-Sakan rapporta qu'il fut tué le jour d'Ajnadayn durant le califat d'Abu Bakr. Dans Asad al-Ghabah, il existe deux autres opinions : Marj al-Safar ou Ajnadayn en 13 H, ou al-Yarmouk en 15 H. {cite:usd-ghaba}. Ibn Hajar transmit depuis Al-Isti'ab qu'il avait été tué le jour d'Al-Yamamah en l'an 15 H, suivi par Ibn Fathun indiquant qu'Al-Yamamah était en l'an 11 ou 12 H. Puis Ibn Hajar déclara que la déclaration d'Al-Waqidi (Amwas) est la source fiable {cite:ibn-hajar-isaba}. Le musée note la date 18 H comme point de désaccord.
 
 ## Pour les jeunes visiteurs
-Cousin du Prophète qui monta derrière lui sur le chameau pendant le pèlerinage, l’aida dans sa maladie et fut avec sa famille lors du lavage de son corps avant l’enterrement.
+Le cousin du Prophète qui le suivait sur le chameau pendant le Hajj, l'aida à traiter sa maladie, et était avec sa famille pendant son lavage avant l'enterrement.
+
+## Dans l'Encyclopédie du contenu islamique
+La carte mentionne que ses kunyas étaient Abu Muhammad et Abu Abdallah, qu'il était le cousin du Messager de Dieu, le fils aîné d'Abbas, et qu'Abbas était connu sous sa kunya. Il fut également témoin de la conquête de La Mecque en l'an 8 H et de la conquête de Hunayn, et fut parmi ceux qui restèrent fermement aux côtés du Prophète parmi sa famille et ses compagnons là-bas. {cite:islamenc 108/10234}.

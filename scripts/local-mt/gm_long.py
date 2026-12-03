@@ -14,6 +14,7 @@ import yaml
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from translate import BROKEN, FIXED_HEADINGS, LEVELED, ROOT, check, protect, queue, restore  # noqa: E402
+import blocked  # noqa: E402
 
 ap = argparse.ArgumentParser(); ap.add_argument("cmd", choices=["next", "add", "status"]); ap.add_argument("--lang", required=True, choices=["es", "fr"])
 ap.add_argument("--words", type=int, default=8000); ap.add_argument("--min-record", type=int, default=5000); ap.add_argument("--txt", default="")
@@ -96,6 +97,8 @@ def finish(st):
     new["provenance"] = {"generated_by": f"scripts/local-mt/gm_long.py (spanish lane, long record in parts: {' and '.join(label[e] for e in used)}, managed by Claude Code)", "model": " / ".join(model[e] for e in used), "run": f"{'-'.join(used)}-long-{L}-{date}", "source": f"content/en/{ident}.md"}
     target = os.path.join(ROOT, "content", L, ident + ".md"); os.makedirs(os.path.dirname(target), exist_ok=True)
     text = "---\n" + yaml.safe_dump(new, allow_unicode=True, sort_keys=False, width=10000, default_flow_style=None).rstrip("\n") + "\n---\n" + body
+    problem = blocked.problem(ident, text)  # hard block (AGENTS.md): a translator can turn ordinary words into a blocked group's name
+    if problem: return problem
     open(target, "w", encoding="utf-8").write(text if text.endswith("\n") else text + "\n"); return None
 
 

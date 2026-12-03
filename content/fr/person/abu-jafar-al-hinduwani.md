@@ -2,21 +2,17 @@
 id: person/abu-jafar-al-hinduwani
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-person-02-b18
-  source: content/en/person/abu-jafar-al-hinduwani.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/abu-jafar-al-hinduwani.md}
 ---
 ## Vue d'ensemble
-Muhammad ibn Abdallah ibn Muhammad, Abu Ja'far al-Balkhi al-Hinduwani. Ibn al-Imad le range dans les Shadharat al-Dhahab parmi ceux qui moururent en 362 H, année qui correspond à environ 972 et 973 ap. J.-C. (conversion dérivée) {cite:shadharat-dhahab vol. 4 p. 328}.
+Muhammad ibn Abdullah ibn Muhammad, Abu Ja'far al-Balkhi al-Hindawani. Ibn al-Imad le mentionne dans la « Shadharat al-Dhahab » parmi ceux qui moururent en 362 H, une année correspondant aux alentours de 972 et 973 AD, avec une transformation dérivée. {cite:shadharat-dhahab vol. 4 p. 328}
 
-## Son surnom et son savoir
-Ibn al-Imad dit qu'en raison de son habileté en jurisprudence on l'appelait le Petit Abu Hanifa {cite:shadharat-dhahab vol. 4 p. 329}. Il transmit des hadiths de Muhammad ibn Aqil al-Balkhi et d'autres {cite:shadharat-dhahab vol. 4 p. 329}.
+## Son titre et ses connaissances
+Ibn al-Imad affirme qu'en raison de son expertise en jurisprudence, il fut appelé Abu Hanifa al-Saghir, et il narra des hadiths de Muhammad ibn Aqil al-Balkhi et d'autres. {cite:shadharat-dhahab vol. 4 p. 329}
 
-## Mort et rang
-Selon Ibn al-Imad, il mourut à Boukhara et était le shaykh de ces contrées en son temps {cite:shadharat-dhahab vol. 4 p. 329}.
+## Sa mort et son statut
+Ibn al-Imad mentionne qu'il mourut à Boukhara et qu'il était le cheikh de cette terre à son époque. {cite:shadharat-dhahab vol. 4 p. 329}
 
-## Sa nisba
-Ibn al-Imad donne la vocalisation d'al-Hinduwani (ha avec kasra, dal avec damma) et dit que la nisba renvoie à Bab Hinduwan, un quartier de Balkh {cite:shadharat-dhahab vol. 4 p. 329}.
+## Son ratio
+Ibn al-Imad écrit correctement « al-Hindwani » avec une kasra sur le « ha » et une damma sur le hamma, et dit que cela est attribué à Bab Hindwan, un district du Balkh. {cite:shadharat-dhahab vol. 4 p. 329}

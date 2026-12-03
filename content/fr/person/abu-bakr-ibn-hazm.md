@@ -2,22 +2,18 @@
 id: person/abu-bakr-ibn-hazm
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-person-02-b14
-  source: content/en/person/abu-bakr-ibn-hazm.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/abu-bakr-ibn-hazm.md}
 ---
-## Vue d'ensemble
-Abu Bakr ibn Hazm fut gouverneur de Médine au temps d'[[person/umar-ibn-abd-al-aziz|Umar ibn Abd al-Aziz]]. Le calife lui écrivit pour lui demander de recueillir les hadiths du Prophète et de les mettre par écrit. {cite:umayyad-birth-to-fall-2006 p.169} {cite:umayyad-birth-to-fall-2006 p.172}
+## Résumé
+Abu Bakr ibn Hazm fut gouverneur de Médine durant le règne de [[person/umar-ibn-abd-al-aziz|Omar ben Abdulaziz]]. Le calife lui écrivit pour demander la collecte et la documentation des hadiths du Prophète. {cite:umayyad-birth-to-fall-2006 p.169} {cite:umayyad-birth-to-fall-2006 p.172}
 
-## La lettre de collecte
-Al-Salabi dit qu'Umar lui écrivit, alors qu'il était gouverneur de Médine, de rassembler ce qu'il y avait des hadiths du Messager de Dieu et de la Sunna vivante, ainsi que les hadiths d'Amra bint Abd al-Rahman, et de les écrire, de crainte que le savoir ne se perde et que ses gens ne meurent. Il leur ordonna de lui recopier la lettre du Prophète sur l'aumône. {cite:salabi-umayyad-state-2020 p.297-301}
+## Le Livre de la Collection
+Al-Sallabi mentionne qu'Umar, alors qu'il était gouverneur de Médine, lui écrivit pour recueillir les hadiths du Messager de Dieu, une Sunnah passée, et les hadiths d'Umarah bint Abd al-Rahman, et pour les consigner, craignant la perte des leçons et celle de sa famille. Il ordonna que le livre du Prophète sur la charité soit copié pour lui. {cite:salabi-umayyad-state-2020 p.297-301}
 
-Le livre « Histoire de l'État omeyyade » dit que le calife écrivit dans le même sens aux gouverneurs des provinces, et que ce fut sous son califat (99–101 H). {cite:umayyad-birth-to-fall-2006 p.172}
+Le livre « Histoire de l'État omeyyade » mentionne que le calife écrivit également aux gouverneurs provinciaux à ce sujet, et que cela eut lieu durant son califat (99–101 H). {cite:umayyad-birth-to-fall-2006 p.172}
 
-## Gouvernorat et judicature
-Al-Salabi dit qu'il fut gouverneur de Médine puis son cadi, que son traitement était de trois cents dinars par mois, et qu'il était le plus savant des gens de son temps en matière de jugement. {cite:salabi-umayyad-state-2020 p.387-388}
+## L'Émirat et la justice
+Al-Sallabi mentionne qu'il fut gouverneur de Médine puis juge de sa ville, que sa subsistance était de trois cents dinars par mois, et qu'il était le juge le plus érudit de son époque. {cite:salabi-umayyad-state-2020 p.387-388}
 
-Ce qui n'est pas traité ici : son nom complet et ses dates de naissance et de mort. Cela demande une source supplémentaire.
+Sauf mention ici : nom complet, date de naissance et décès. Besoin d'une source supplémentaire.

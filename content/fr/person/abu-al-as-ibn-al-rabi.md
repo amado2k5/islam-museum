@@ -2,24 +2,24 @@
 id: person/abu-al-as-ibn-al-rabi
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-person-02-b05
-  source: content/en/person/abu-al-as-ibn-al-rabi.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/abu-al-as-ibn-al-rabi.md}
 ---
-## Vue d'ensemble
-[[person/abu-al-as-ibn-al-rabi|Abu al-As ibn al-Rabi']] ibn Abd al-Uzza ibn Abd Shams al-Abshami ; sa mère était Hala bint Khuwaylid, et son surnom était « le petit d'al-Batha' ». Al-Zubayr ibn Bakkar dit qu'on l'appelait « le digne de confiance » avant l'islam. {cite:ibn-hajar-isaba p.1714} Son nom est discuté : on dit Luqayt (comme le dirent Mus'ab al-Zubayri, al-Fallas, al-Ala'i et al-Hakim, et comme le préféra al-Baladhuri), on dit Hashim, et on dit Muhashsham ; Ibn Mandah rapporte qu'on disait Yasir, et Ibn Hajar y voit une altération de « Yasim ». {cite:ibn-hajar-isaba p.1714}
+
+## Résumé
+[[person/abu-al-as-ibn-al-rabi|Abu al-As ibn al-Rabi']] Ibn Abd al-Uzza ibn Abd Shams al-Abshami, sa mère s'appelait Hala bint Khuwaylid, et son surnom était « Jaru al-Batha ». Al-Zubayr ibn Bakkar déclara : Il était appelé « al-Amin » {cite:ibn-hajar-isaba p.1714}. Il y a des désaccords sur son nom, car il est dit Laqit (dit par Mus'ab al-Zubayri, al-Falas, al-Ala'i, al-Hakim et d'autres, et il était préféré par al-Baladhuri), et il est dit Hishim et également appelé Muhasham. Ibn Mandah a raconté qu'il s'agissait de Yasir, et Ibn Hajar pense qu'il s'agit d'une déformation de « Yasem » {cite:ibn-hajar-isaba p.1714}.
 
 ## Avant l'islam
-Avant la mission, selon Zubayr d'après son oncle Mus'ab, il était un frère pour le Prophète selon certains savants, il fréquentait souvent sa maison, et il était marié à [[person/zaynab-bint-muhammad|Zaynab]], fille aînée du Prophète ; il n'embrassa l'islam qu'après l'Hégire. {cite:ibn-hajar-isaba p.1714} Ibn Ishaq dit qu'il comptait parmi les hommes de La Mecque réputés pour leur richesse, leur probité et leur commerce. {cite:ibn-hajar-isaba p.1715}
+Avant la mission, selon ce qu'Al-Zubayr a dit à propos de son oncle Mus'ab, il était « un frère du Messager de Dieu », selon certains érudits, et il s'évanouissait fréquemment chez lui, « et sa fille le maria ». [[person/zaynab-bint-muhammad|Zainab]] Il était l'aînée de ses filles », et il n'a été convenu qu'il se convertit à l'islam avant l'époque de l'Héjra {cite:ibn-hajar-isaba p.1714}. Ibn Ishaq dit : Parmi les hommes de La Mecque se trouvaient les hommes comptés en richesse, en fiabilité et en commerce {cite:ibn-hajar-isaba p.1715}.
 
-## Badr et sa captivité
-Ibn Hajar rapporte d'Ibn Ishaq qu'il combattit à [[event/battle-of-badr|Badr]] avec les polythéistes et fut capturé avec ceux qui le furent. Lorsque les gens de La Mecque envoyèrent racheter leurs captifs, Zaynab envoya un collier que Khadija lui avait donné en la conduisant chez Abu al-As. Le Prophète fut très ému pour elle, et dit aux musulmans : « Si vous jugez bon de libérer son captif et de lui rendre son collier », et ils le firent, à condition qu'il la laisse partir à Médine, ce qu'il fit. {cite:ibn-hajar-isaba p.1715} Ibn Ishaq dit que l'homme qui le captura à Badr était Abd Allah ibn Jubayr ibn al-Nu'man ; al-Waqidi rapporte que ce fut Khirash ibn al-Simma, et que son frère Amr ibn al-Rabi' vint le racheter. {cite:ibn-hajar-isaba p.1715}
+## Badr et les familles
+Ibn Hajar mentionne d'Ibn Ishaq qu'il en a été témoin [[event/battle-of-badr|Badra]] avec les polythéistes et captura ceux qu'il captura. Lorsque le peuple de La Mecque envoya pour rançonner leurs captifs, Zaynab envoya un collier pour elle, que Khadijah avait donné à Abu al-As. Le Prophète la traita avec beaucoup de tendresse et dit aux musulmans : « Si vous décidez de la libérer captive et de lui rendre son collier », ils acceptèrent, et il stipula qu'il l'envoie à Médine, ce qu'il fit {cite:ibn-hajar-isaba p.1715}. Ibn Ishaq mentionna que celui qu'il captura le jour de Badr était Abdullah ibn Jubayr ibn al-Nu'man, et al-Waqidi raconta qu'il était Kharash ibn al-Sammah, et que son frère Amr ibn al-Rabi' vint le rançonner {cite:ibn-hajar-isaba p.1715}.
 
-## La seconde captivité et sa conversion
-Dans le récit d'Ibn Ishaq, il vint plus tard avec une caravane de Quraysh, et les musulmans le capturèrent et prirent ce qu'il avait ; Zaynab lui accorda sa protection, il retourna donc à La Mecque, rendit les dépôts à leurs propriétaires, puis émigra à Médine en musulman, et le Prophète lui rendit sa fille. {cite:ibn-hajar-isaba p.1715} Musa ibn Uqba rapporte que celui qui le captura la seconde fois fut Abu Basir al-Thaqafi et les musulmans qui étaient avec lui, lorsqu'ils s'installèrent sur la côte pour couper la route aux marchands de Quraysh pendant la trêve entre al-Hudaybiyya et la conquête. {cite:ibn-hajar-isaba p.1715}
+## La Seconde Dynastie et son Islam
+Selon le récit d'Ibn Ishaq, il se rendit plus tard au chameau Quraysh, capturé par les musulmans, et prit ce qu'il avait. Zaynab le prit comme refuge, il retourna donc à La Mecque, rendit les gisements à son peuple, puis migra à Médine en tant que musulman. Le Prophète lui rendit sa fille {cite:ibn-hajar-isaba p.1715}. Musa ibn Uqbah mentionna que celui qui le captura une seconde fois fut Abu Basir al-Thaqafi et ses compagnons musulmans, lorsqu'ils restèrent sur la côte, bloquant la route vers les marchands Quraysh lors de la trêve entre Hudaybiyyah et la conquête. {cite:ibn-hajar-isaba p.1715}.
 
-## À examiner
-C'est une notice aux récits divergents entre ce qu'al-Hakim rapporte d'al-Sha'bi et ce que mentionne Ibn Ishaq ; leurs détails figurent dans la section des points de vue ci-dessous, et elle provient de la seule « Isaba », à laquelle aucune autre source n'a encore été ajoutée.
+## Pour la vérification
+Il s'agit d'une entrée dans laquelle il existe des récits divergents entre ce qu'Al-Hakim a raconté d'Al-Sha'bi et ce qu'Ibn Ishaq a mentionné ; leurs détails se trouvent dans la section des opinions ci-dessous, et elle provient uniquement d'Al-Isabah et aucune autre source n'a encore été ajoutée.
+
+## Dans l'Encyclopédie du contenu islamique
+La carte mentionne qu'il est Qurashi Abshami, gendre du Messager de Dieu, mari de sa fille Zainab, et père d'Umamah, que le Prophète portait dans ses prières. Son nom était Laqit, et certains disent le contraire. Sa mère était Hala bint Khuwaylid, sœur de Khadijah, et elle fait référence aux louanges du Prophète à son égard. {cite:islamenc 108/10235}.

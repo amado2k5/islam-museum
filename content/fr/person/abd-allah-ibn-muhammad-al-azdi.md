@@ -2,18 +2,13 @@
 id: person/abd-allah-ibn-muhammad-al-azdi
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-person-01
-  source: content/en/person/abd-allah-ibn-muhammad-al-azdi.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/abd-allah-ibn-muhammad-al-azdi.md}
 ---
-
 ## Vue d'ensemble
-Abu Abd al-Rahman Abd Allah ibn Muhammad al-Azdi, maître d'Abu Dawud et d'[[person/al-nasai|al-Nasa'i]]. Al-Suyuti rapporte qu'il fut amené enchaîné devant [[person/al-wathiq|al-Wathiq]] pendant la Mihna. {cite:tarikh-khulafa-minhaj-1434 p. 531}
+Abu Abd al-Rahman Abdullah ibn Muhammad al-Azdi, le maître d'Abu Dawood et [[person/al-nasai|Femmes]]. Al-Suyuti raconte qu'il fut amené à [[person/al-wathiq|Al-Wathiq]] Enchaînés tout au long du mois. {cite:tarikh-khulafa-minhaj-1434 p. 531}
 
 ## Le récit
-Al-Suyuti dit qu'il demanda à Ibn Abi Du'ad : le Prophète connaissait-il la doctrine à laquelle ils appelaient les gens, ou ne la connaissait-il pas ? Ibn Abi Du'ad dit : il la connaissait. Il dit : alors il lui aurait suffi de ne pas y appeler les gens, mais cela te suffit-il ? Ils restèrent interdits, et al-Wathiq rit et ordonna qu'on lui donne trois cents dinars et qu'on le renvoie dans son pays. Al-Suyuti dit qu'al-Wathiq n'éprouva plus personne après cela, et qu'il prit Ibn Abi Du'ad en aversion à partir de ce jour. {cite:tarikh-khulafa-minhaj-1434 p. 531}
+Al-Suyuti dit qu'il demanda à Ibn Abi Da'd : Le Prophète connaissait-il la déclaration à laquelle ils appelaient les gens, ou ne le savait-il pas ? Ibn Abi Da'd répondit : Il le savait. Il dit : Si il suffit de ne pas inviter les gens chez lui, est-ce suffisant pour lui ? Ils furent choqués, et Al-Wathiq rit et ordonna qu'on lui remette trois cents dinars et qu'on lui ramène sur sa terre. Al-Suyuti dit qu'Al-Wathiq n'a plus testé personne après cela, et qu'Ibn Abi Da'd ne l'aimait plus depuis ce jour-là. {cite:tarikh-khulafa-minhaj-1434 p. 531}
 
-Le récit vient d'al-Suyuti seul ; une seconde source est nécessaire.
+Le rapport provient uniquement de SEAOTI ; une seconde source est nécessaire.

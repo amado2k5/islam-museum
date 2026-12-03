@@ -2,10 +2,20 @@
 id: place/rostov-on-don
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ["Devin subagent (prose-gaps place-45), draft translation"]
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps place-45)", model: "Devin", run: devin-place-45, source: "place record from open data; dossier with no textual facts" }
 ---
-## Overview
-Rostov-on-Don is recorded by the German Archaeological Institute as a populated place, within Russia. {cite:idai-gazetteer 2095672}
 
-## In the iDAI.gazetteer
-The iDAI.gazetteer of the German Archaeological Institute lists this place under no. 2095672 with the preferred name «Rostov-na-Donu», classed as a populated place; its parent in the hierarchy is Russia. Among the names it records are «Ростов», «Ростів», «顿河畔罗斯托夫», and it links the place to GeoNames no. 501175. {cite:idai-gazetteer 2095672}
+## Summary
+Rostov-on-Don is a city in southern Russia and the administrative centre of Rostov Oblast; it was founded in 1749, after the entire period covered by the Arabic geographical and historical texts.
+
+## Setting and context
+The city is registered in southern Russia on the Don river with locality coordinates (47.2225, 39.71) from an open data item.
+
+## In the texts
+No medieval Arabic name and no attestation occur for the city in the checked texts; its founding postdates the Arabic sources covered by this museum, and it is absent from the checked geographies and histories.
+
+## Curatorial notes
+- The dossier yielded no facts; the record rests on an open data item.
+- The modern city is supported by the open reference alone; no Arabic text mentions it, and the prose is limited to what the record establishes with the gap disclosed.

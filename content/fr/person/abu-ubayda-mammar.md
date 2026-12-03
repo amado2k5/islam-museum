@@ -2,17 +2,29 @@
 id: person/abu-ubayda-mammar
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-person-03
-  source: content/en/person/abu-ubayda-mammar.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/abu-ubayda-mammar.md}
 ---
 ## Vue d'ensemble
-Abu Ubayda Mammar ibn al-Muthanna était grammairien et client des Banu Taym ibn Murra ibn Ka'b ibn Lu'ayy. {cite:muruj-al-dhahab p.199}
+Abu Ubaidah Muammar ibn al-Muthanna, grammairien, affranchi de la famille Al Taym ibn Murrah ibn Ka'b ibn Lu'ayy. {cite:muruj-al-dhahab p.199}
 
-## Le Livre de l'Unique
-Al-Mas'udi dit qu'on lui attribuait le Livre de l'Unique, sur les qualités et les défauts des Arabes. Le livre est attribué aux orateurs d'une dispute lors d'une séance de Hisham : al-Abrash al-Kalbi, al-Abbas ibn al-Walid, Khalid ibn Muslima al-Makhzumi et al-Nadr ibn Maryam al-Himyari. Un autre récit l'attribue à quelqu'un d'autre, de la Shu'ubiyya. {cite:muruj-al-dhahab p.199}
+## Le Livre de l'Unité
+Al-Mas'udi affirme qu'il a été dit qu'Abu Ubaidah a rédigé « Le Livre de l'unité dans les vertus et les fautes des Arabes » au nom de ceux qui se disputaient au conseil de Hisham, à savoir Al-Abrash Al-Kalbi, Al-Abbas ibn Al-Walid, Khalid ibn Maslamah Al-Makhzumi et Al-Nadr ibn Maryam Al-Himyari, en leur attribuant cette réputation, « ou à d'autres Shu'ubiyyah ». {cite:muruj-al-dhahab p.199}
 
-L'attribution du livre est discutée dans la source elle-même.
+L'attribution du livre à lui fait l'objet de contestations dans la même source.
+
+## Chez Ibn al-Imad
+
+Ibn al-Imad mentionne sa mort en l'an 210 H ou l'année précédente, comme le confirment Ibn al-Jawzi et Ibn Nasir al-Din, qui l'appellent Abu Ubaidah Muammar ibn al-Muthanna al-Taymi al-Basri, linguiste, érudit et auteur d'écrits. Il dit qu'il a raconté des extraits de Hisham ibn Urwah et d'Abu Amr ibn al-Ala, et qu'il était l'un des réceptacles de la connaissance. {cite:shadharat-dhahab vol. 3 p. 50} Ibn Nasir al-Din raconte qu'al-Bukhari a raconté de lui dans l'interprétation du Coran certaines de ses langues, et qu'il était un mémoriseur de sciences et un imam dans ses œuvres. Al-Daraqutni a dit : « Il n'y a rien qui cloche chez lui, sauf qu'il est accusé de certaines opinions des Khawarij. » {cite:shadharat-dhahab vol. 3 p. 50} Ibn al-Ahdal raconte qu'il mourut en l'an 209 H, qu'il était un Taymi issu du Taymi de Quraysh en loyauté, et que malgré l'accumulation de nombreuses sciences de sa discipline, il fut critiqué pour avoir suivi l'opinion des Kharijites ; cette accusation fut transmise par l'auteur telle qu'elle en a été rapportée et n'est pas détaillée dans le Musée. {cite:shadharat-dhahab vol. 3 p. 50}
+
+Il est mentionné par Ibn al-Ahdal que ses œuvres comptent environ deux cents œuvres, qu'al-Rashid lui en lut quelques-unes, et qu'Abu Nuwas dit : « Al-Asma'i était un rossignol dans une cage, Abu Ubaidah était un homme de savoir, et derrière al-Ahmar il rassembla le savoir des gens et les comprenait. » Il expliqua cela en disant qu'al-Asma'i était éloquent et que Muammar était mal articulé. {cite:shadharat-dhahab vol. 3 p. 50} On raconte qu'il assista à une hospitalité pour Musa ibn Abd al-Rahman al-Hilali, et que le bouillon tomba sur son vêtement. Musa s'excusa et lui dit : « Ne t'inquiète pas, ton bouillon ne fait pas de mal », ce qui signifie qu'il n'a pas de graisse. {cite:shadharat-dhahab vol. 3 p. 50}
+
+Il est l'auteur du « Livre des Métaphores », et la raison de sa compilation fut qu'on lui a demandé ce qu'il avait été question sur la comparaison mentionnée dans [[passage/quran-37-65|Sourate As-Saffat, verset 65]], et on lui a dit que les promesses et les avertissements ne se font qu'avec ce qu'il sait, et cela n'est pas connu. Il a dit que les Arabes étaient appelés selon leurs paroles, comme la célèbre déclaration d'Imru' al-Qais dans son verset à propos des « crocs des ogres », et que les goules ne les voyaient jamais, mais qu'ils étaient terrifiés. {cite:shadharat-dhahab vol. 3 pp. 50-51} Il ajoute qu'il eut des débats avec al-Asma'i, et que parmi ceux qui étudièrent sous sa direction se trouvait Abu Ubayd al-Qasim ibn Salam. {cite:shadharat-dhahab vol. 3 p. 51}
+
+## Chez Ibn al-Imad
+
+Ibn al-Imad mentionne sa mort en l'an 210 H ou l'année précédente, comme le confirment Ibn al-Jawzi et Ibn Nasir al-Din, qui l'appellent Abu Ubaidah Muammar ibn al-Muthanna al-Taymi al-Basri, linguiste, érudit et auteur d'écrits. Il dit qu'il a raconté des extraits de Hisham ibn Urwah et d'Abu Amr ibn al-Ala, et qu'il était l'un des réceptacles de la connaissance. {cite:shadharat-dhahab vol. 3 p. 50} Ibn Nasir al-Din raconte qu'al-Bukhari a raconté de lui dans l'interprétation du Coran certaines de ses langues, et qu'il était un mémoriseur de sciences et un imam dans ses œuvres. Al-Daraqutni a dit : « Il n'y a rien qui cloche chez lui, sauf qu'il est accusé de certaines opinions des Khawarij. » {cite:shadharat-dhahab vol. 3 p. 50} Ibn al-Ahdal raconte qu'il mourut en l'an 209 H, qu'il était un Taymi issu du Taymi de Quraysh en loyauté, et que malgré l'accumulation de nombreuses sciences de sa discipline, il fut critiqué pour avoir suivi l'opinion des Kharijites ; cette accusation fut transmise par l'auteur telle qu'elle en a été rapportée et n'est pas détaillée dans le Musée. {cite:shadharat-dhahab vol. 3 p. 50}
+
+Il est mentionné par Ibn al-Ahdal que ses œuvres comptent environ deux cents œuvres, qu'al-Rashid lui en lut quelques-unes, et qu'Abu Nuwas dit : « Al-Asma'i était un rossignol dans une cage, Abu Ubaidah était un homme de savoir, et derrière al-Ahmar il rassembla le savoir des gens et les comprenait. » Il expliqua cela en disant qu'al-Asma'i était éloquent et que Muammar était mal articulé. {cite:shadharat-dhahab vol. 3 p. 50} On raconte qu'il assista à une hospitalité pour Musa ibn Abd al-Rahman al-Hilali, et que le bouillon tomba sur son vêtement. Musa s'excusa et lui dit : « Ne t'inquiète pas, ton bouillon ne fait pas de mal », ce qui signifie qu'il n'a pas de graisse. {cite:shadharat-dhahab vol. 3 p. 50}
+
+Il est l'auteur du « Livre des Métaphores », et la raison de sa compilation fut qu'on lui a demandé ce qu'il avait été question sur la comparaison mentionnée dans [[passage/quran-37-65|Sourate As-Saffat, verset 65]], et on lui a dit que les promesses et les avertissements ne se font qu'avec ce qu'il sait, et cela n'est pas connu. Il a dit que les Arabes étaient appelés selon leurs paroles, comme la célèbre déclaration d'Imru' al-Qais dans son verset à propos des « crocs des ogres », et que les goules ne les voyaient jamais, mais qu'ils étaient terrifiés. {cite:shadharat-dhahab vol. 3 pp. 50-51} Il ajoute qu'il eut des débats avec al-Asma'i, et que parmi ceux qui étudièrent sous sa direction se trouvait Abu Ubayd al-Qasim ibn Salam. {cite:shadharat-dhahab vol. 3 p. 51}

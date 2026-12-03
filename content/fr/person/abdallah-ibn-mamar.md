@@ -2,16 +2,10 @@
 id: person/abdallah-ibn-mamar
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-person-01
-  source: content/en/person/abdallah-ibn-mamar.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/abdallah-ibn-mamar.md}
 ---
+## Résumé
+Abdullah bin Muammar Al-Yashkuri l'a nommé [[person/yazid-ibn-al-muhallab|Yazid ibn al-Muhallab]] Sur Dehstan et le Biasan en quatre mille {cite:futuh-buldan-maarif-1407}.
 
-## Vue d'ensemble
-Abd Allah ibn Ma'mar al-Yashkuri, nommé par [[person/yazid-ibn-al-muhallab|Yazid ibn al-Muhallab]] sur le Dihastan et al-Bayasan avec quatre mille hommes. {cite:futuh-buldan-maarif-1407}
-
-## Sa mort
-Le récit dit que l'isbahbadh écrivit au marzban de tuer les Arabes qui se trouvaient parmi ses gens ; ils tuèrent donc Abd Allah et ses hommes, surpris dans leurs demeures ([[event/hayyan-ispahbadh-treaty|le traité de Hayyan et de l'isbahbadh]]). {cite:futuh-buldan-maarif-1407}
+La narration mentionne qu'Al-Asbahbad écrivit aux Marzban pour tuer ceux des Arabes qui étaient avec lui, si bien qu'Abdallah et ceux qui étaient avec lui furent tués alors qu'ils pillaient leurs maisons ([[event/hayyan-ispahbadh-treaty|Réconciliation de Hayyan Al-Asbahdhdh]]) {cite:futuh-buldan-maarif-1407}.

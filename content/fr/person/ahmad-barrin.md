@@ -2,36 +2,40 @@
 id: person/ahmad-barrin
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-person-03
-  source: content/en/person/ahmad-barrin.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/ahmad-barrin.md}
 ---
-# Ahmad Barrin
+
+# Ahmed Breen
 
 ## Résumé
-Le cheikh Ahmad Barrin (1939 – 1er juillet 2015) était un chanteur religieux et munshid égyptien, connu comme porteur du patrimoine populaire de Haute-Égypte. {cite:wikipedia-ahmad-barrin-ar} {cite:wikidata-ahmad-barrin}
 
-## Enfance
-Né à Salwa Bahari dans le gouvernorat d'[[place/aswan|Assouan]], au sein d'une famille de la tribu Ja'afira, il était aveugle et surmonta ce handicap par son intelligence et sa mémoire. Il étudia au kuttab d'un village voisin puis obtint dans les années 1960 une licence de la faculté de théologie d'al-Azhar. {cite:wikipedia-ahmad-barrin-ar}
+Cheikh Ahmed Breen (1939 – 1er juillet 2015) était un chanteur religieux égyptien, connu pour avoir narré l'héritage folklorique en Haute-Égypte. {cite:wikipedia-ahmad-barrin-ar} {cite:wikidata-ahmad-barrin}
+
+## Origine
+
+Il est né dans le village de Salwa Bahri, dans le gouvernorat [[place/aswan|Assouan]] Il appartenait à une famille appartenant à la tribu Jaafra. Il était aveugle, mais il a surmonté cela grâce à son intelligence et à sa mémoire agude. Il a étudié dans la bibliothèque d'un village voisin et a obtenu une licence à la Faculté des fondamentaux de la religion de l'Université Al-Azhar dans les années 1960. {cite:wikipedia-ahmad-barrin-ar}
 
 ## Carrière
-Établi à al-Dayr près d'[[place/esna|Esna]], il devint célèbre pour l'inshad, les chants de louange en dialecte saïdi et la récitation d'épopées populaires. Il mettait les poèmes en musique au daff, au riqq et au baz, et improvisait lors de célébrations nationales comme la révolution du 23 juillet ou la guerre d'Octobre. {cite:wikipedia-ahmad-barrin-ar}
 
-Son mawwal associait louange du [[person/muhammad|Prophète]] et propos sur le monde, leçons de vie et récits des prophètes. L'article dit qu'il chantait aussi lors de soirées coptes, fréquentait le mawlid de la Vierge à Assiout et que musulmans et chrétiens de Louxor, d'Assouan et de Qena assistèrent à ses funérailles. Parmi ses œuvres les plus connues figurent « Moïse et al-Khidr » et « Ya Hamam Betnouh Leih » ; le générique de la série « Wahat al-Ghurub » reprend ses vers et son improvisation. {cite:wikipedia-ahmad-barrin-ar}
+Il s'installa dans le village d'Al-Deir B [[place/esna|Esna]], et sa réputation se répandit pour chanter et louer dans le dialecte de la Haute-Égypte et pour narrer des biographies populaires. Il utilisait le tambourin, les percussions et le buzzer pour composer des poèmes, et improvisa lors d'occasions nationales telles que la Révolution du 23 juillet et la guerre d'octobre. {cite:wikipedia-ahmad-barrin-ar}
 
-## Avec Muhammad al-Agouz
-Il travailla avec son neveu, le munshid Muhammad al-Agouz, sur des pièces comme « Le Navire » et « Farsh wa Ghata » ; des années plus tard, al-Agouz partit de son côté au Caire, jusqu'à sa mort accidentelle en avril 2010. {cite:wikipedia-ahmad-barrin-ar}
+Son style de mawwal populaire se distinguait par un mélange d'éloges [[person/muhammad|Le Prophète]] Parlant du monde, des sermons de vie et des histoires des prophètes, l'article mentionne qu'il célébrait également les nuits coptes et qu'il était un invité régulier à la naissance de la Vierge Marie à Asyut, et que ses funérailles furent assistées par des musulmans et des chrétiens de Louxor, Assouan et Qena. Parmi ses œuvres les plus célèbres figurent « Notre Maître Moïse et les Verts » et « Ô Pigeons Mourn Why », et il composa et improvisa la poésie thématique de la série « Sunset Oasis ». {cite:wikipedia-ahmad-barrin-ar}
 
-## Mort
-Il mourut à al-Dayr le 1er juillet 2015. {cite:wikipedia-ahmad-barrin-ar} {cite:wikidata-ahmad-barrin}
+## Avec l'ancien Mohammed
 
-## Présence documentaire
-Au 6 novembre 2026, Wikidata ne répertoriait à son sujet qu'un article dans Wikipédia en arabe. {cite:wikidata-ahmad-barrin}
+Il a collaboré avec son neveu, le chanteur Mohamed Al-Ajouz, sur des œuvres telles que « Al-Safina » et « Brush and Gha », puis Al-Agouz s'est séparé de lui après des années et a déménagé au Caire jusqu'à sa mort dans un accident en avril 2010. {cite:wikipedia-ahmad-barrin-ar}
+
+## Décès
+
+Il mourut le 1er juillet 2015 au monastère. {cite:wikipedia-ahmad-barrin-ar} {cite:wikidata-ahmad-barrin}
+
+## Empreinte
+
+Il a publié un article uniquement sur Wikipédia en arabe selon Wikidata du 6 novembre 2026. {cite:wikidata-ahmad-barrin}
 
 ## Références
-- Article de Wikipédia en arabe, révision du 7 mars 2026. {cite:wikipedia-ahmad-barrin-ar}
+
+- Article de Wikipédia en arabe, recensé le 7 mars 2026. {cite:wikipedia-ahmad-barrin-ar}
 
 - Élément Wikidata Q133521186. {cite:wikidata-ahmad-barrin}

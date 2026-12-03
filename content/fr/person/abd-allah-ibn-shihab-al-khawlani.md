@@ -2,13 +2,8 @@
 id: person/abd-allah-ibn-shihab-al-khawlani
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-person-01
-  source: content/en/person/abd-allah-ibn-shihab-al-khawlani.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/abd-allah-ibn-shihab-al-khawlani.md}
 ---
-
 ## Résumé
-Suivant de Koufa, Abu al-Jazl ; il transmit d'Umar ibn al-Khattab et d'Aisha ; al-Sha'bi et Khaythama ibn Abd al-Rahman transmirent de lui ; Ibn Khaldun le jugea fiable ; il mourut avant 75 H selon l'imprimé. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.7841}
+Le Tabi'i Kufa, Abu al-Jazl, narré d'après Umar ibn al-Khattab et Aïcha, et narré de lui par al-Sha'bi et Khaythama ibn Abd al-Rahman, et authentifié par Ibn Khalfun. Il mourut avant l'an 75 H selon l'édition imprimée. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.7841}

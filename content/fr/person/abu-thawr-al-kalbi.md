@@ -2,20 +2,19 @@
 id: person/abu-thawr-al-kalbi
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-person-03
-  source: content/en/person/abu-thawr-al-kalbi.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/abu-thawr-al-kalbi.md}
 ---
-## Vue d'ensemble
-Abu Thawr al-Kalbi, Ibrahim ibn Khalid al-Kalbi, était un juriste mort en 240 H. {cite:muruj-al-dhahab p.497}
+## Résumé
+Abu Thawr al-Kalbi est Ibrahim ibn Khalid al-Kalbi, le juriste, décédé en l'an 240 H. {cite:muruj-al-dhahab p.497}
 
 ## Ce que l'on sait de lui
-Les données du musée indiquent qu'il apprit le droit auprès d'[[person/al-shafii|al-Shafi'i]] et qu'il mourut en 240 H selon al-Shirazi dans « Tabaqat al-Fuqaha ». {cite:tabaqat-fuqaha-abbas-1981 p.49}
+Les données du musée mentionnent qu'il s'est spécialisé en jurisprudence sur [[person/al-shafii|Al-Shafi'i]], et qu'il mourut en 240 H selon Shirazi à Tabaqat al-Fuqaha. {cite:tabaqat-fuqaha-abbas-1981 p.49}
 
-Son éducation, ses œuvres et son école ne sont pas détaillées ici et nécessitent une source supplémentaire.
+Sauf mention ici : son éducation, ses écrits et sa doctrine ; une source supplémentaire est nécessaire.
 
-## Dans Tabaqat al-Shafi'iyya al-Kubra de Taj al-Din al-Subki (édition al-Husayniyya)
-Ibrahim b. Khalid b. al-Yaman, Abu Thawr al-Kalbi de Bagdad, était un éminent compagnon d'al-Shafi'i. Il commença par la méthode du ra'y des Irakiens, puis s'attacha à al-Shafi'i à son arrivée à Bagdad et se tourna vers le hadith. Ahmad b. Hanbal dit : « Je le connais attaché à la sunna depuis cinquante ans ; à mes yeux, il est de la trempe de Sufyan al-Thawri », et al-Nasa'i le qualifia d'« un des juristes, digne de confiance ». Il mourut en safar 240 H {cite:tabaqat-shafiiyya-subki j.1 p.228}.
+## Dans « Les grandes classes de la Shafi'iyyah — Taj al-Din al-Subki (Al-Hussainiya Press) »
+Ibrahim ibn Khalid ibn al-Yaman, Abu Thawr al-Kalbi al-Baghdadi, un vénérable imam et l'un des grands compagnons d'al-Shafi'i. Au début, il suivait l'école d'opinion du peuple irakien, mais lorsque al-Shafi'i arriva à Bagdad, il s'opposa et revint aux hadiths. Ahmad ibn Hanbal déclara : « Je le connais dans la Sunna depuis cinquante ans, et il est avec moi dans l'abattoir de Sufyan al-Thawri. » Lorsqu'on lui posait une question, il répondait à l'interrogateur : Demandez aux juristes, demandez à Abu Thawr. Al-Nasa'i répondit : Il est l'un des juristes, digne de confiance, et digne de confiance. Il mourut à Safar en l'an deux cent quarante {cite:tabaqat-shafiiyya-subki j.1 p.228}.
+
+## Dans l'Encyclopédie du contenu islamique
+La carte indique qu'il s'agit d'Ibrahim ibn Khalid ibn Abi al-Yaman al-Kalbi al-Baghdadi, connu sous le nom d'Abu Thawr, et Abu Abdullah, un juriste digne de confiance né en l'an 170. {cite:islamenc 108/10313}.

@@ -2,26 +2,26 @@
 id: person/ahmed-asmat-abdel-meguid
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/ahmed-asmat-abdel-meguid.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/ahmed-asmat-abdel-meguid.md}
 ---
-# Ahmed Asmat Abdel-Meguid
+# Ahmed Esmat Abdel Meguid
 
 ## Résumé
-Ahmed Asmat Abdel-Meguid (22 mars 1923 – 21 décembre 2013) était un diplomate égyptien : ambassadeur en France, ministre des Affaires étrangères d'Égypte de 1984 à 1991, et cinquième secrétaire général de la Ligue arabe de 1991 à 2001. Il n'existe aucun article Wikipédia en ourdou à son sujet ; la page ourdou de ce musée est rédigée à partir des articles en anglais et en arabe. {cite:wikipedia-ahmed-asmat-abdel-meguid-en} {cite:wikipedia-ahmed-asmat-abdel-meguid-ar}
+Ahmed Ismat Abdel Meguid (22 mars 1923 – 21 décembre 2013) était un diplomate égyptien : ambassadeur d'Égypte en France, puis ministre des Affaires étrangères de 1984 à 1991, puis cinquième secrétaire général de la Ligue arabe de 1991 à 2001. Il n'existe aucun article à son sujet sur la Wikipédia en ourdou ; la page du musée en ourdou est rédigée à partir des articles en anglais et en arabe. {cite:wikipedia-ahmed-asmat-abdel-meguid-en} {cite:wikipedia-ahmed-asmat-abdel-meguid-ar}
 
 ## Jeunesse et début de carrière
-Il est né à Alexandrie en mars 1923 et a étudié à l'Université d'Alexandrie puis à l'Université de Paris, où il a obtenu un doctorat en droit international. Jeune diplomate, il fit partie de la délégation égyptienne qui négocia avec la France en 1957 la reprise des relations rompues par la guerre de Suez, parvenant ainsi à l'accord de Zurich. Il fut ensuite ambassadeur d'Égypte en France. L'article arabe rapporte que son père, Muhammad Fahmi Abdel-Meguid, fonda l'association caritative islamique Mowasat à Alexandrie — un fait concernant sa famille, mentionné ici comme contexte. {cite:wikipedia-ahmed-asmat-abdel-meguid-en} {cite:wikipedia-ahmed-asmat-abdel-meguid-ar}
+Il est né à Alexandrie en mars 1923 et a étudié à l'Université d'Alexandrie puis à l'Université de Paris, où il a obtenu un doctorat en droit international. Il a participé, jeune homme, à la délégation égyptienne qui négocia avec les Français en 1957 pour reprendre les relations rompues après l'agression tripartite, menant à l'Accord de Zurich. Il fut ensuite ambassadeur d'Égypte en France. L'article arabe mentionne que son père, Mohamed Fahmy Abdel Meguid, a fondé l'Association caritative islamique Mouwasat à Alexandrie, et qu'il possède une statue devant l'entrée de l'hôpital Al-Mouwasat à l'est de la ville — un événement lié à sa famille et consigné ici comme toile de fond. {cite:wikipedia-ahmed-asmat-abdel-meguid-en} {cite:wikipedia-ahmed-asmat-abdel-meguid-ar}
 
-## Ministre des Affaires étrangères et Secrétaire général
-Il devint ministre des Affaires étrangères le 17 juillet 1984 sous le président Hosni Moubarak, servant sous trois premiers ministres. Le 1er juin 1991, il succéda au Tunisien Chedli Klibi en tant que secrétaire général de la Ligue arabe, fonction qu'il occupa pendant une décennie couvrant les suites de la guerre du Golfe. Le 1er juin 2001, il fut remplacé dans ses deux grandes fonctions par le même homme, Amr Moussa. {cite:wikipedia-ahmed-asmat-abdel-meguid-en}
+## Le ministre des Affaires étrangères puis le Secrétaire général
+Il devint ministre des Affaires étrangères le 17 juillet 1984, sous le mandat du président Hosni Moubarak, et resta en poste sous trois premiers ministres. Le 1er juin 1991, il succéda au Tunisien Chadhli Kleibi comme secrétaire général de la Ligue arabe, et un contrat resta en place couvrant les suites de la guerre du Golfe. Le 1er juin 2001, il fut remplacé à ses deux postes supérieurs par le même homme : Amr Moussa. {cite:wikipedia-ahmed-asmat-abdel-meguid-en}
 
-## Décès
-Il est décédé au Caire le samedi 21 décembre 2013, à l'âge de 90 ans ; ses funérailles ont eu lieu le lendemain. {cite:wikipedia-ahmed-asmat-abdel-meguid-en} {cite:wikipedia-ahmed-asmat-abdel-meguid-ar}
+## Sa mort
+Il est décédé au Caire le samedi 21 décembre 2013, à l'âge de quatre-vingt-dix ans, et ses funérailles ont eu lieu le lendemain. {cite:wikipedia-ahmed-asmat-abdel-meguid-en} {cite:wikipedia-ahmed-asmat-abdel-meguid-ar}
 
-## La religion, telle que les sources la donnent
-Aucun des deux articles, ni dans le texte ni dans l'infobox, ne fait de déclaration sur sa propre religion ; le détail de l'article arabe concernant l'association caritative de son père est lié aux origines familiales. La seule attestation existe est une seule valeur structurée sur son élément Wikidata, l'islam en général. Selon la règle de ce musée — une seule valeur structurée ne témoigne jamais d'une foi — sa foi est enregistrée comme inconnue, et cette lecture est conservée dans son dossier de données pour la décision du fondateur. {cite:wikidata-ahmed-asmat-abdel-meguid}
+## Sa religion, comme le lui indiquent les sources
+Ni l'article, ni le texte ni la boîte d'information ne dit quoi que ce soit sur sa religion ; l'article arabe détaille l'association caritative de son père avec un milieu familial. Le seul témoignage n'est qu'une seule valeur organisée dans l'élément Wikidata : l'islam en général. Selon ce musée — une seule valeur organisée ne témoigne jamais de la religion — son dossier religieux est « inconnu », et la lecture a été enregistrée dans son fichier de données en attendant la décision du fondateur. {cite:wikidata-ahmed-asmat-abdel-meguid}
 
 ## Sources
-- Les entités sources définies citées ci-dessus, enregistrées dans `data/source/`.
-- Les révisions de cet article doivent être datées et doivent indiquer la source qui a modifié chaque fait.
+- Entités sources identifiées citées ci-dessus, enregistrées dans `data/source/`.
+- Les modifications de cet article doivent être datées et indiquer la source qui a modifié chaque incident.

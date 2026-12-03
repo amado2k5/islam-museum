@@ -2,30 +2,26 @@
 id: person/abd-al-rahman-al-jabarti
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-person-01
-  source: content/en/person/abd-al-rahman-al-jabarti.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/abd-al-rahman-al-jabarti.md}
 ---
-
 ## Résumé
-Abd al-Rahman ibn Hasan al-Jabarti al-Aqili al-Zayla'i al-Hanafi al-Khalwati était un historien égyptien qui consigna les événements de l'Égypte et les vies de ses hommes à la fin de l'époque mamelouke-ottomane, au temps de l'expédition française et au début du règne de Muhammad Ali, dans ses [[work/ajaib-al-athar|Aja'ib al-athar fi al-tarajim wa-l-akhbar]]. {cite:mawsuat-a3lam-ulama-adaba} {cite:ajaib-al-athar-moreh-2013-v1 p.13} Il était le fils de [[person/hassan-al-jabarti|Hasan al-Jabarti]], juriste hanafite et mathématicien, et hérita de sa bibliothèque. {cite:ajaib-al-athar-moreh-2013-v1 p.15}
+Abdul Rahman bin Hassan Al-Jabarti Al-Aqili Al-Zaili Al-Zayli Al-Hanafi Al-Khalouti était un historien égyptien qui documenta les événements en Égypte et les biographies de ses hommes à la fin de l'ère mamelouk ottomane, la campagne française et le début du règne de Muhammad Ali, dans son livre [[work/ajaib-al-athar|Merveilles des antiquités dans les biographies et l'actualité]]. {cite:mawsuat-a3lam-ulama-adaba} {cite:ajaib-al-athar-moreh-2013-v1 p.13} Il est le fils de [[person/hassan-al-jabarti|Hassan Al-Jabarti]] Le juriste hanafite et mathématicien hérita de sa bibliothèque. {cite:ajaib-al-athar-moreh-2013-v1 p.15}
 
-## Maîtres et sources
-Dans sa jeunesse, il fréquenta son maître [[person/murtada-al-zabidi|Murtada al-Zabidi]] et étudia auprès de lui ; al-Zabidi écrivit dans son dictionnaire qu'al-Jabarti « a compilé une histoire de son temps où se trouvent d'excellentes choses » et qu'il l'avait aidé pour certaines biographies. Après la mort d'al-Zabidi en 1791, al-Jabarti acheta ses papiers à sa veuve ; al-Muradi écrivit de Damas pour demander ce qui avait été réuni, mais mourut peu après, si bien que les biographies que lui et son maître avaient rassemblées restèrent entre ses mains. {cite:ajaib-al-athar-moreh-2013-v1 p.14} {cite:ajaib-al-athar-moreh-2013-v1 p.15}
+## Ses enseignants et son expropriation
+Il doit y avoir un Sheikha dans sa jeunesse [[person/murtada-al-zabidi|Murtada Al-Zubaidi]] Il lui lit, et Al-Zabidi le mentionna dans son dictionnaire qu'« il avait compilé une histoire de son époque dans laquelle il mentionnait de nouvelles choses », et qu'il l'aidait à rédiger quelques biographies. Après la mort d'Al-Zabidi en 1791 apr. J.-C., Al-Jabarti acheta ses papiers à sa veuve, et Al-Muradi lui écrivit depuis Damas pour lui demander ce qu'il avait rassemblé. Puis Al-Muradi mourut, et les biographies qu'il et son maître avaient recueillies restèrent en sa possession. {cite:ajaib-al-athar-moreh-2013-v1 p.14} {cite:ajaib-al-athar-moreh-2013-v1 p.15}
 
 ## Ses œuvres historiques
-Il écrivit d'abord sur la période des Français en Égypte, puis le Mazhar al-taqdis, qui condamnait les Français et louait les Ottomans, ouvrage bien accueilli dont on ordonna la traduction en turc ; il se sentit ensuite poussé « par un élan propre » à écrire sa grande histoire, puisant dans le Mazhar al-taqdis pour sa troisième partie et révisant sa position après avoir vu l'oppression exercée par les troupes ottomanes. {cite:ajaib-al-athar-moreh-2013-v1 p.17} {cite:ajaib-al-athar-moreh-2013-v1 p.18} Son éditeur Shmuel Moreh estime qu'il chercha les causes de la supériorité de l'Europe et de la faiblesse des Mamelouks et des Ottomans face à elle, et qu'il critiqua ce qu'il tenait pour des injustices des Mamelouks, des Ottomans, des Français et de Muhammad Ali. {cite:ajaib-al-athar-moreh-2013-v1 p.19}
+Il écrivit d'abord pendant le séjour de François en Égypte, puis « L'Apparition de la sanctification », critiquant les Français et louant les Ottomans, ce qui gagna en popularité et fut ordonné traduit en turc. Il ressentit alors « une motivation de sa part » pour écrire sa grande histoire, s'appuyant donc sur « L'Apparition de la sanctification » dans la troisième partie, reconsidérant sa position après avoir été témoin de l'oppression des soldats ottomans. {cite:ajaib-al-athar-moreh-2013-v1 p.17} {cite:ajaib-al-athar-moreh-2013-v1 p.18} Son chercheur Shmuel Moret estime qu'il a tenté de comprendre les raisons de la supériorité de l'Europe et des palais des Mamelouks et des Ottomans à son sujet, et qu'il a critiqué ce qu'il considérait comme une injustice de la part des Mamelouks, des Ottomans, des Français et de Muhammad Ali. {cite:ajaib-al-athar-moreh-2013-v1 p.19}
 
-## Ses dernières années
-Il poursuivit la quatrième partie jusqu'au meurtre de son fils Khalil dans la nuit du 27 ramadan 1237, après quoi il perdit la vue et n'écrivit plus ; mais il vérifia une copie que le copiste Ahmad ibn Hasan al-Rashidi lui lut « du début à la fin » le samedi 14 rabi' I 1240. {cite:ajaib-al-athar-moreh-2013-v1 p.18} {cite:ajaib-al-athar-moreh-2013-v1 p.23}
+## Ses derniers jours
+La quatrième partie continua jusqu'à ce que son fils Khalil soit tué dans la nuit du 27 Ramadan 1237 H, ce qui le fit perdre la vue et ne plus continuer à écrire, mais il examina une copie lue par le scribe Ahmad ibn Hasan al-Rashidi « du début à la fin » le samedi 14 Rabi' al-Awwal 1240 H. {cite:ajaib-al-athar-moreh-2013-v1 p.18} {cite:ajaib-al-athar-moreh-2013-v1 p.23}
 
-## L'année de sa mort
-L'année de sa mort est disputée :
-- La Mawsu'at a'lam al-ulama' wa-l-udaba' donne sa vie comme 1167-1237 H. {cite:mawsuat-a3lam-ulama-adaba}
-- Jurji Zaydan, David Ayalon et d'autres s'appuyèrent sur la note du copiste de 1240 (« sous les yeux et aux oreilles de son auteur, que Dieu prolonge sa vie ») et placèrent sa mort en 1240. {cite:ajaib-al-athar-moreh-2013-v1 p.18}
-- Ahmad ibn Muhammad al-Hadrawi, citant Amin Efendi al-Hulwani de Médine, dit qu'il devint aveugle après avoir écrit son livre, continua d'enseigner à al-Azhar, et mourut en 1241, inhumé à al-Mujawirin. {cite:ajaib-al-athar-moreh-2013-v1 p.27}
-- Moreh privilégie le 24 ramadan 1240, qu'il déduit du document du tribunal de la charia daté du 27 ramadan 1240 confirmant ses enfants Mahfuz et Aman et les deux enfants de leur frère assassiné Khalil comme administrateurs de ses fondations pieuses, une telle confirmation suivant d'ordinaire les trois jours de condoléances. {cite:ajaib-al-athar-moreh-2013-v1 p.27} {cite:ajaib-al-athar-moreh-2013-v1 p.28}
-Moreh note que les copistes n'ont pas consigné l'année de sa mort et qu'il n'a trouvé aucune élégie composée pour lui par son ami Hasan al-Attar. {cite:ajaib-al-athar-moreh-2013-v1 p.26} {cite:ajaib-al-athar-moreh-2013-v1 p.27}
+## Année de décès
+Il y a un désaccord sur l'année de sa mort :
+- Selon l'Encyclopédie des notables des érudits et des lettrés, il vécut de 1167 à 1237 H. {cite:mawsuat-a3lam-ulama-adaba}
+- Jurji Zaidan, David Ayalon et d'autres adoptèrent l'expression « Le scribe » en 1240 H (« À la vue et à l'oreille de son auteur, que Dieu accorde l'existence avec la durée de sa vie ») et situèrent sa mort en 1240 H. {cite:ajaib-al-athar-moreh-2013-v1 p.18}
+- Ahmad ibn Muhammad al-Hadrawi, citant Amin Effendi al-Halwani al-Madani, mentionna qu'il devint aveugle après avoir écrit son livre et qu'il continua à étudier à Al-Azhar jusqu'à sa mort en 1241 H, avant d'être enterré dans la région voisine. {cite:ajaib-al-athar-moreh-2013-v1 p.27}
+- Moret suggère qu'il mourut le 24 Ramadan 1240 H, d'après un document de la cour de la charia daté du 27 Ramadan 1240 H, qui accordait la tutelle de ses fils Mahfouz, Aman, et de leurs deux fils, le frère assassiné Khalil, sur ses dotations, puisqu'une telle déclaration est généralement émise après trois jours de condoléances. {cite:ajaib-al-athar-moreh-2013-v1 p.27} {cite:ajaib-al-athar-moreh-2013-v1 p.28}
+Moret note que les scribes n'ont pas mentionné l'année de sa mort, et qu'aucun éloge funèbre ne fut trouvé pour lui de la part de son ami Hassan Al-Attar. {cite:ajaib-al-athar-moreh-2013-v1 p.26} {cite:ajaib-al-athar-moreh-2013-v1 p.27}
