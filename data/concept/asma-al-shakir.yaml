@@ -1,0 +1,27 @@
+class: concept
+id: concept/asma-al-shakir
+kind: divine-name
+label:
+  ar: "الشاكر"
+  en: "ash-Shakir — The Appreciative"
+  ur: "الشاكر"
+  fr: "ash-Shakir"
+  es: "ash-Shakir"
+  tr: "ash-Shakir"
+  id: "ash-Shakir"
+name_meta:
+  transliteration: "ash-Shakir"
+  enumeration: [other]
+summary:
+  ar: "الشاكر: اسم من أسماء الله تعالى، عرّفته بطاقة موسوعة المحتوى الإسلامي بأنه الذي يثني على من يطيعه ويمدحه ويثيبه على طاعته فوق ما يستحق {cite:islamenc 104/1596}."
+  en: "ash-Shakir, The Appreciative: a name of God. The islamenc.com card for it (104/1596) reads it as the Appreciative: the One who praises those who obey Him and rewards their obedience beyond what it deserves. {cite:islamenc 104/1596}"
+relations:
+  - { type: part_of, target: concept/asma-allah-al-husna, sources: [source/islamenc] }
+sources: [source/islamenc]
+status: { review: draft, completeness: 1, generated_by: "Claude (claude-sonnet-5-5), lane islamenc, 3 December 2026" }
+provenance:
+  generated_by: "Claude (claude-sonnet-5-5), subagent islamenc-harvest, Claude Code"
+  model: claude-sonnet-5-5
+  run: islamenc-104
+  layer: own-research
+  source: "islamenc.com card enc/104/1596 read from the saved page on 3 December 2026; meaning restated in the museum's own words; Arabic and English only, other languages to follow in the bulk translation stage"

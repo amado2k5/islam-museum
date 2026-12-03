@@ -7,7 +7,7 @@ import type { Node } from "../../../scripts/build-graph";
 
 /** The 99 divine-name records, ordered by their `order` field (Tirmidhi enumeration 1–99). */
 export const asmaNodes: Node[] = realNodes
-  .filter((n) => n.class === "concept" && n.data.kind === "divine-name")
+  .filter((n) => n.class === "concept" && n.data.kind === "divine-name" && (n.data.name_meta?.enumeration ?? []).some((e: string) => e !== "other"))
   .sort((a, b) => (a.data.order ?? 0) - (b.data.order ?? 0));
 
 export const asmaBySlug = new Map(asmaNodes.map((n) => [n.slug, n]));

@@ -1,0 +1,27 @@
+class: concept
+id: concept/asma-al-naseer
+kind: divine-name
+label:
+  ar: "النصير"
+  en: "an-Nasir (an-Naseer) — The Helper"
+  ur: "النصير"
+  fr: "an-Nasir (an-Naseer)"
+  es: "an-Nasir (an-Naseer)"
+  tr: "an-Nasir (an-Naseer)"
+  id: "an-Nasir (an-Naseer)"
+name_meta:
+  transliteration: "an-Nasir (an-Naseer)"
+  enumeration: [other]
+summary:
+  ar: "النصير: اسم من أسماء الله تعالى، عرّفته بطاقة موسوعة المحتوى الإسلامي بأنه الذي ينصر عباده المؤمنين ويعينهم {cite:islamenc 104/1610}."
+  en: "an-Nasir (an-Naseer), The Helper: a name of God. The islamenc.com card for it (104/1610) reads it as the Helper: He gives victory to the believers among His servants and aids them. {cite:islamenc 104/1610}"
+relations:
+  - { type: part_of, target: concept/asma-allah-al-husna, sources: [source/islamenc] }
+sources: [source/islamenc]
+status: { review: draft, completeness: 1, generated_by: "Claude (claude-sonnet-5-5), lane islamenc, 3 December 2026" }
+provenance:
+  generated_by: "Claude (claude-sonnet-5-5), subagent islamenc-harvest, Claude Code"
+  model: claude-sonnet-5-5
+  run: islamenc-104
+  layer: own-research
+  source: "islamenc.com card enc/104/1610 read from the saved page on 3 December 2026; meaning restated in the museum's own words; Arabic and English only, other languages to follow in the bulk translation stage"

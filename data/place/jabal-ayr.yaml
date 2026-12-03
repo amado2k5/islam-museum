@@ -19,7 +19,7 @@ relations:
   - { type: related_to, target: concept/haram-al-madina, note: "الحد الجنوبي للحرم في أكثر الروايات", sources: [source/samhudi-wafa-al-wafa] }
   - { type: located_in, target: place/medina, note: "في جهة قبلتها قرب ذي الحليفة", sources: [source/samhudi-wafa-al-wafa] }
 external_ids: { wikidata: "Q12204887" }
-sources: [source/samhudi-wafa-al-wafa, source/wikidata]
+sources: [source/samhudi-wafa-al-wafa, source/wikidata, source/islamenc]
 provenance:
   layer: own-research
   source: "وفاء الوفاء للسمهودي ⁦(ط محيي الدين عبد الحميد)⁩ ص 105"

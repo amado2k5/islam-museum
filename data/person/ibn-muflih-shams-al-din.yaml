@@ -1,0 +1,19 @@
+id: person/ibn-muflih-shams-al-din
+class: person
+label: { ar: "ابن مفلح شمس الدين", en: "Ibn Muflih (Shams al-Din)", ur: "ابن مفلح شمس الدين", fr: "Ibn Muflih (Shams al-Din)", es: "Ibn Muflih (Shams al-Din)", tr: "Ibn Muflih (Shams al-Din)", id: "Ibn Muflih (Shams al-Din)" }
+names:
+  - { kind: full, lang: ar, value: "ابن مفلح شمس الدين" }
+summary:
+  ar: "تعرّف البطاقة ابن مفلح شمس الدين أبا عبد الله محمد بن مفلح بن محمد المقدسي بأنه فقيه حنبلي ولد عام 708 وحضر عند ابن تيمية ونقل عنه كثيرًا {cite:islamenc 108/10399}."
+  en: "Ibn Muflih (Shams al-Din): Hanbali jurist, student of Ibn Taymiyya, as the islamenc.com card for this person (108/10399) describes. {cite:islamenc 108/10399}"
+traditions: [sunni]
+roles: [jurist]
+wings: [people]
+sources: [source/islamenc]
+status: { review: draft, completeness: 1, generated_by: "Claude (claude-sonnet-5-5), lane islamenc, 3 December 2026" }
+provenance:
+  generated_by: "Claude (claude-sonnet-5-5), subagent islamenc-harvest, Claude Code"
+  model: claude-sonnet-5-5
+  run: islamenc-108
+  layer: own-research
+  source: "islamenc.com card enc/108/10399 read from the saved page on 3 December 2026; facts restated in the museum's own words; dates are given in the text (no structured date fields yet); Arabic and English only, other languages to follow in the bulk translation stage"

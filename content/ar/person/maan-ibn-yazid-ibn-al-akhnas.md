@@ -13,3 +13,6 @@ provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align l
 
 ## تاريخ الوفاة
 تذكر الموسوعة أنه توفي في عام 54 ه، وتؤكد ذلك بعلامة استفهام. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6455}
+
+## في موسوعة المحتوى الإسلامي
+تعرّف البطاقة معن بن يزيد بن الأخنس بن حبيب السلمي بأنه صحابي شهد فتح مصر ودمشق وقُتل في معركة مرج راهط {cite:islamenc 108/10404}.

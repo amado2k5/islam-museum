@@ -1,0 +1,19 @@
+id: person/ibn-duwayyan
+class: person
+label: { ar: "ابن ضويان إبراهيم بن محمد", en: "Ibn Duwayyan (Ibrahim ibn Muhammad)", ur: "ابن ضويان إبراهيم بن محمد", fr: "Ibn Duwayyan (Ibrahim ibn Muhammad)", es: "Ibn Duwayyan (Ibrahim ibn Muhammad)", tr: "Ibn Duwayyan (Ibrahim ibn Muhammad)", id: "Ibn Duwayyan (Ibrahim ibn Muhammad)" }
+names:
+  - { kind: full, lang: ar, value: "ابن ضويان إبراهيم بن محمد" }
+summary:
+  ar: "تعرّف البطاقة ابن ضويان إبراهيم بن محمد بن سالم من بني زيد سكان شقراء بنجد بأنه فقيه حنبلي ولد عام 1275 وله علم بالأنساب واشتغال بالتأريخ {cite:islamenc 108/10314}."
+  en: "Ibn Duwayyan (Ibrahim ibn Muhammad): Hanbali jurist of Najd, author of Manar al-Sabil, as the islamenc.com card for this person (108/10314) describes. {cite:islamenc 108/10314}"
+traditions: [sunni]
+roles: [jurist, qadi]
+wings: [people]
+sources: [source/islamenc]
+status: { review: draft, completeness: 1, generated_by: "Claude (claude-sonnet-5-5), lane islamenc, 3 December 2026" }
+provenance:
+  generated_by: "Claude (claude-sonnet-5-5), subagent islamenc-harvest, Claude Code"
+  model: claude-sonnet-5-5
+  run: islamenc-108
+  layer: own-research
+  source: "islamenc.com card enc/108/10314 read from the saved page on 3 December 2026; facts restated in the museum's own words; dates are given in the text (no structured date fields yet); Arabic and English only, other languages to follow in the bulk translation stage"

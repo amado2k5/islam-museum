@@ -1,0 +1,18 @@
+class: place
+id: place/al-hada-mecca
+kind: site
+label: { ar: "الهدأة", en: "al-Hada'a (between Usfan and Mecca)", ur: "الهدأة", fr: "al-Hada'a", es: "al-Hada'a", tr: "al-Hada'a", id: "al-Hada'a" }
+summary:
+  ar: "تعرّف البطاقة الهدأة بأنها موضع بين عسفان ومكة {cite:islamenc 103/5351}."
+  en: "al-Hada'a: a place between Usfan and Mecca linked to the expedition of al-Raji', as the islamenc.com card for it (103/5351) describes it. {cite:islamenc 103/5351}"
+wings: [place]
+periods: [period/prophetic-era]
+regions: [arabia]
+sources: [source/islamenc]
+status: { review: draft, completeness: 1, generated_by: "Claude (claude-sonnet-5-5), lane islamenc, 3 December 2026" }
+provenance:
+  generated_by: "Claude (claude-sonnet-5-5), subagent islamenc-harvest, Claude Code"
+  model: claude-sonnet-5-5
+  run: islamenc-103
+  layer: own-research
+  source: "islamenc.com card enc/103/5351 read from the saved page on 3 December 2026; facts restated in the museum's own words, rulings and merit claims on the card not carried over; no coordinates (the card gives none); Arabic and English only, other languages to follow in the bulk translation stage"

@@ -41,7 +41,7 @@ relations:
   - { type: authored, target: work/tarikh-islam-dhahabi, sources: [source/tarikh-islam-dhahabi] }
   - { type: participated_in, target: event/death-al-dhahabi-748, role: "المتوفَّى", sources: [source/durar-kamina-jil-1993, source/encyclopaedia-of-islam-2] }
   - { type: died_in, target: place/damascus, sources: [source/tdv-zehebi] }
-sources: [source/al-aalam, source/durar-kamina-jil-1993, source/encyclopaedia-of-islam-2, source/mizan-itidal-azimabadi-v1, source/mizan-itidal-azimabadi-v2, source/mizan-itidal-bijawi-v3, source/wikidata, source/openiti-corpus, source/tdv-zehebi]
+sources: [source/al-aalam, source/durar-kamina-jil-1993, source/encyclopaedia-of-islam-2, source/mizan-itidal-azimabadi-v1, source/mizan-itidal-azimabadi-v2, source/mizan-itidal-bijawi-v3, source/wikidata, source/openiti-corpus, source/tdv-zehebi, source/islamenc]
 external_ids:
   wikidata: Q293554
   viaf: "90043051"

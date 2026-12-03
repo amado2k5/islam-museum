@@ -1,0 +1,18 @@
+class: place
+id: place/bir-mauna
+kind: site
+label: { ar: "بئر معونة", en: "Bir Ma'una", ur: "بئر معونة", fr: "Bir Ma'una", es: "Bir Ma'una", tr: "Bir Ma'una", id: "Bir Ma'una" }
+summary:
+  ar: "تعرّف البطاقة بئر معونة بأنها بئر قديمة غرب محافظة مهد الذهب جنوب بلدة الضميرية {cite:islamenc 103/5356}."
+  en: "Bir Ma'una: an old well west of Mahd al-Dhahab, where a group of Qur'an reciters among the Companions were killed in Safar of year 4, as the islamenc.com card for it (103/5356) describes it. {cite:islamenc 103/5356}"
+wings: [place]
+periods: [period/prophetic-era]
+regions: [arabia]
+sources: [source/islamenc]
+status: { review: draft, completeness: 1, generated_by: "Claude (claude-sonnet-5-5), lane islamenc, 3 December 2026" }
+provenance:
+  generated_by: "Claude (claude-sonnet-5-5), subagent islamenc-harvest, Claude Code"
+  model: claude-sonnet-5-5
+  run: islamenc-103
+  layer: own-research
+  source: "islamenc.com card enc/103/5356 read from the saved page on 3 December 2026; facts restated in the museum's own words, rulings and merit claims on the card not carried over; no coordinates (the card gives none); Arabic and English only, other languages to follow in the bulk translation stage"

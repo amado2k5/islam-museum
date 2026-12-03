@@ -15,7 +15,7 @@ died: { edtf: "767", calendar: gregorian, precision: year, derived: true, note: 
 relations:
   - { type: lived_in, target: place/al-is, confidence: low, note: "Associated with العيص per the record's own summary text; relation type pending review.", sources: [source/fihrist-ibn-al-nadim] }
 external_ids: { wikidata: "Q5984216", viaf: "15170124" }
-sources: [source/fihrist-ibn-al-nadim, source/qiraat-inda-al-tabari-thesis-umm-al-qura, source/wikidata]
+sources: [source/fihrist-ibn-al-nadim, source/qiraat-inda-al-tabari-thesis-umm-al-qura, source/wikidata, source/islamenc]
 status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 High)" }
 provenance:
   layer: own-research

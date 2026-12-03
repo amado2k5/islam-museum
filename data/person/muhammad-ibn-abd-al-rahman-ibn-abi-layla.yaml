@@ -22,7 +22,7 @@ relations:
   - { type: died_in, target: place/dujail, sources: [source/wikidata], confidence: medium, note: "Wikidata P20 place of death (Wikidata Q988430)" }
 external_ids: { wikidata: "Q28715060" }
 sensitivity: contested
-sources: [source/tabaqat-fuqaha-abbas-1981, source/kitab-al-umm-wafa-v8, source/mizan-itidal-bijawi-v3]
+sources: [source/tabaqat-fuqaha-abbas-1981, source/kitab-al-umm-wafa-v8, source/mizan-itidal-bijawi-v3, source/islamenc]
 provenance:
   mizan_section: "Claude Code (OCR-harvest worker F), claude-opus-5-5, run ocr-harvest-2026-11-04: mizan-itidal-bijawi-v3 printed pp. 613–616 (entry 7825)"
   layer: "own-research"

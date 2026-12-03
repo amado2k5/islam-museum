@@ -1,0 +1,19 @@
+id: person/ibn-adi-al-jurjani
+class: person
+label: { ar: "ابن عدي الجرجاني", en: "Ibn Adi al-Jurjani", ur: "ابن عدي الجرجاني", fr: "Ibn Adi al-Jurjani", es: "Ibn Adi al-Jurjani", tr: "Ibn Adi al-Jurjani", id: "Ibn Adi al-Jurjani" }
+names:
+  - { kind: full, lang: ar, value: "ابن عدي الجرجاني" }
+summary:
+  ar: "تعرّف البطاقة ابن عدي أبا أحمد عبد الله بن عدي الجرجاني {cite:islamenc 108/10358}."
+  en: "Ibn Adi al-Jurjani: hadith critic, author of al-Kamil fi Du'afa' al-Rijal, as the islamenc.com card for this person (108/10358) describes. {cite:islamenc 108/10358}"
+traditions: [sunni]
+roles: [scholar]
+wings: [people]
+sources: [source/islamenc]
+status: { review: draft, completeness: 1, generated_by: "Claude (claude-sonnet-5-5), lane islamenc, 3 December 2026" }
+provenance:
+  generated_by: "Claude (claude-sonnet-5-5), subagent islamenc-harvest, Claude Code"
+  model: claude-sonnet-5-5
+  run: islamenc-108
+  layer: own-research
+  source: "islamenc.com card enc/108/10358 read from the saved page on 3 December 2026; facts restated in the museum's own words; dates are given in the text (no structured date fields yet); Arabic and English only, other languages to follow in the bulk translation stage"

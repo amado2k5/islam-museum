@@ -26,7 +26,7 @@ relations:
   - { type: died_in, target: place/damascus, confidence: medium, note: "al-Zirikli, al-A'lam, vol. 5 p. 326: he died on the outskirts of Damascus", sources: [source/wikidata, source/alam-zirikli-dar-al-ilm-2002] }
   - { type: student_of, target: person/ibn-taymiyya, confidence: high, note: "al-Zirikli, al-A'lam, vol. 5 p. 326: he took from Ibn Taymiyya and al-Dhahabi and others", sources: [source/alam-zirikli-dar-al-ilm-2002] }
   - { type: student_of, target: person/al-dhahabi, confidence: high, note: "al-Zirikli, al-A'lam, vol. 5 p. 326", sources: [source/alam-zirikli-dar-al-ilm-2002] }
-sources: [source/shadharat-dhahab, source/alam-zirikli-dar-al-ilm-2002]
+sources: [source/shadharat-dhahab, source/alam-zirikli-dar-al-ilm-2002, source/islamenc]
 external_ids:
   wikidata: Q12240197
 provenance:

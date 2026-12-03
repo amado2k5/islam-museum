@@ -1,0 +1,27 @@
+class: concept
+id: concept/asma-al-rafiq
+kind: divine-name
+label:
+  ar: "الرفيق"
+  en: "ar-Rafiq — The Gentle"
+  ur: "الرفيق"
+  fr: "ar-Rafiq"
+  es: "ar-Rafiq"
+  tr: "ar-Rafiq"
+  id: "ar-Rafiq"
+name_meta:
+  transliteration: "ar-Rafiq"
+  enumeration: [other]
+summary:
+  ar: "الرفيق: اسم من أسماء الله تعالى، عرّفته بطاقة موسوعة المحتوى الإسلامي بأنه المتأني في الأمور المتدرج فيها، الذي لا يعجل بعقوبة العصاة {cite:islamenc 104/1628}."
+  en: "ar-Rafiq, The Gentle: a name of God. The islamenc.com card for it (104/1628) reads it as the Gentle: unhurried and gradual in His dealings, He does not rush to punish the disobedient. {cite:islamenc 104/1628}"
+relations:
+  - { type: part_of, target: concept/asma-allah-al-husna, sources: [source/islamenc] }
+sources: [source/islamenc]
+status: { review: draft, completeness: 1, generated_by: "Claude (claude-sonnet-5-5), lane islamenc, 3 December 2026" }
+provenance:
+  generated_by: "Claude (claude-sonnet-5-5), subagent islamenc-harvest, Claude Code"
+  model: claude-sonnet-5-5
+  run: islamenc-104
+  layer: own-research
+  source: "islamenc.com card enc/104/1628 read from the saved page on 3 December 2026; meaning restated in the museum's own words; Arabic and English only, other languages to follow in the bulk translation stage"

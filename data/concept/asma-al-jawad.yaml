@@ -1,0 +1,27 @@
+class: concept
+id: concept/asma-al-jawad
+kind: divine-name
+label:
+  ar: "الجواد"
+  en: "al-Jawad — The Most Generous"
+  ur: "الجواد"
+  fr: "al-Jawad"
+  es: "al-Jawad"
+  tr: "al-Jawad"
+  id: "al-Jawad"
+name_meta:
+  transliteration: "al-Jawad"
+  enumeration: [other]
+summary:
+  ar: "الجواد: اسم من أسماء الله تعالى، عرّفته بطاقة موسوعة المحتوى الإسلامي بأنه كثير العطاء الذي عمّ بعطائه جميع الكائنات {cite:islamenc 104/1631}."
+  en: "al-Jawad, The Most Generous: a name of God. The islamenc.com card for it (104/1631) reads it as the Most Generous: great in giving, His giving reaches all that exists. {cite:islamenc 104/1631}"
+relations:
+  - { type: part_of, target: concept/asma-allah-al-husna, sources: [source/islamenc] }
+sources: [source/islamenc]
+status: { review: draft, completeness: 1, generated_by: "Claude (claude-sonnet-5-5), lane islamenc, 3 December 2026" }
+provenance:
+  generated_by: "Claude (claude-sonnet-5-5), subagent islamenc-harvest, Claude Code"
+  model: claude-sonnet-5-5
+  run: islamenc-104
+  layer: own-research
+  source: "islamenc.com card enc/104/1631 read from the saved page on 3 December 2026; meaning restated in the museum's own words; Arabic and English only, other languages to follow in the bulk translation stage"

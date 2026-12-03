@@ -1,0 +1,27 @@
+class: concept
+id: concept/asma-al-muhsin
+kind: divine-name
+label:
+  ar: "المحسن"
+  en: "al-Muhsin — The Doer of Good"
+  ur: "المحسن"
+  fr: "al-Muhsin"
+  es: "al-Muhsin"
+  tr: "al-Muhsin"
+  id: "al-Muhsin"
+name_meta:
+  transliteration: "al-Muhsin"
+  enumeration: [other]
+summary:
+  ar: "المحسن: اسم من أسماء الله تعالى، عرّفته بطاقة موسوعة المحتوى الإسلامي بأنه المتفضل على عباده بأصناف النعم الظاهرة والباطنة {cite:islamenc 104/1619}."
+  en: "al-Muhsin, The Doer of Good: a name of God. The islamenc.com card for it (104/1619) reads it as the Doer of Good: He is gracious to His servants with every kind of outward and inward blessing. {cite:islamenc 104/1619}"
+relations:
+  - { type: part_of, target: concept/asma-allah-al-husna, sources: [source/islamenc] }
+sources: [source/islamenc]
+status: { review: draft, completeness: 1, generated_by: "Claude (claude-sonnet-5-5), lane islamenc, 3 December 2026" }
+provenance:
+  generated_by: "Claude (claude-sonnet-5-5), subagent islamenc-harvest, Claude Code"
+  model: claude-sonnet-5-5
+  run: islamenc-104
+  layer: own-research
+  source: "islamenc.com card enc/104/1619 read from the saved page on 3 December 2026; meaning restated in the museum's own words; Arabic and English only, other languages to follow in the bulk translation stage"

@@ -1,0 +1,19 @@
+id: person/abdullah-ibn-abi-awfa
+class: person
+label: { ar: "عبد الله بن أبي أوفى", en: "Abdullah ibn Abi Awfa", ur: "عبد الله بن أبي أوفى", fr: "Abdullah ibn Abi Awfa", es: "Abdullah ibn Abi Awfa", tr: "Abdullah ibn Abi Awfa", id: "Abdullah ibn Abi Awfa" }
+names:
+  - { kind: full, lang: ar, value: "عبد الله بن أبي أوفى" }
+summary:
+  ar: "تعرّف البطاقة عبد الله بن أبي أوفى علقمة بن خالد بن الحارث الخزاعي بأنه صحابي من أهل بيعة الرضوان وخاتمة من مات بالكوفة من الصحابة {cite:islamenc 108/10248}."
+  en: "Abdullah ibn Abi Awfa: Companion of the Prophet, of the pledge of al-Ridwan, last of the Companions to die in Kufa, as the islamenc.com card for this person (108/10248) describes. {cite:islamenc 108/10248}"
+traditions: [sunni]
+roles: [companion]
+wings: [people]
+sources: [source/islamenc]
+status: { review: draft, completeness: 1, generated_by: "Claude (claude-sonnet-5-5), lane islamenc, 3 December 2026" }
+provenance:
+  generated_by: "Claude (claude-sonnet-5-5), subagent islamenc-harvest, Claude Code"
+  model: claude-sonnet-5-5
+  run: islamenc-108
+  layer: own-research
+  source: "islamenc.com card enc/108/10248 read from the saved page on 3 December 2026; facts restated in the museum's own words; dates are given in the text (no structured date fields yet); Arabic and English only, other languages to follow in the bulk translation stage"
