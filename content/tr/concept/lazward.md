@@ -2,27 +2,27 @@
 id: concept/lazward
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/lazward.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/lazward.md}
 ---
 
 ## Doğa ve Seçim
-Gücü altın çubuklara benzer ve biraz daha zayıftır. Kenarda ise azurit {cite:canon-ibn-sina-print-v1 p.538}.
+Dayanıklılığı altın kaynakla ilgili, biraz daha zayıftır. Editörün notunda azarit taşı olarak adlandırılır. {cite:canon-ibn-sina-print-v1 p.538}.
 
 ## Baskı
-İkinci {cite:canon-ibn-sina-print-v1 p.538} sıcak.
+İkinci sınıfta sıcak, üçüncü sınıfta kuru {cite:canon-ibn-sina-print-v1 p.538}.
 
 ## Fiiller ve Özellikler
-Hafif keskinlik ve kramp ile güçlü çürümüş ve parlak bir döküntü vardır, yanma ve ülserasyon {cite:canon-ibn-sina-print-v1 p.538} vardır.
+Keskinlik, keskin ve hafif bir tutuş ile batma, çürüme ve dezenfekte edici bir güce sahiptir, ayrıca yanar ve ülserlere yatkındır. {cite:canon-ibn-sina-print-v1 p.538}.
 
 ## Süslemeler
-Siğiller düşer {cite:canon-ibn-sina-print-v1 p.538}.
+siğillerin dökülmesine neden olur {cite:canon-ibn-sina-print-v1 p.538}.
 
 ## Göz organları
-Labiaları iyileştirir ve büyütür; bunun özelliklerinden kaynaklandığı söylenir ve saç bitkisinin iyi büyümesini engelleyen kötü humorları dışarı attığı söylenir {cite:canon-ibn-sina-print-v1 p.538}.
+Göz kapaklarının kenarlarını iyileştirir ve kalınlaştırır; bunun bir özelliği olduğu söylenir ve ayrıca saç büyümesini iyi engelleyen kötü humorların atılmasından kaynaklandığı da söylenir {cite:canon-ibn-sina-print-v1 p.538}.
 
 ## Göğüs ve solunum organları
-Bohr'dan faydalıdır {cite:canon-ibn-sina-print-v1 p.538}.
+Nefes darlığına yardımcı olur {cite:canon-ibn-sina-print-v1 p.538}.
 
 ## Üyelerin Tartışılması
-Idrar söktürücü diürler üretir, içmek ve dayanıklılığı için iyidir, siyah otları kolaylaştırır ve herhangi bir kan karışımı kalınlığa sahiptir ve böbrek ağrısına {cite:canon-ibn-sina-print-v1 p.538} iyi gelir.
+İster sarhoş olun ister tereddütlü olun, idrara çıkmayı iyi destekler, kara safra ve yoğun kanla karışan her şeyi giderir ve böbrek ağrısına yardımcı olur {cite:canon-ibn-sina-print-v1 p.538}.

@@ -2,14 +2,14 @@
 id: concept/mabadi-ilaj-al-khadar
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/mabadi-ilaj-al-khadar.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/mabadi-ilaj-al-khadar.md}
 ---
-## Titreme tedavisinin ölçülmesi
-Tedavi özellikle titremeler için yapılır, ancak kan kaynaklı ve dolu damarlar, damar şişliği, vücut ağırlığı, uyku hali, yüz ve gözlerde kızarıklık ve diğer faktörleri gösteriyorsa, şiddetli reddetme yapılmalıdır; çünkü çoğu durumda uyuşukluğu tek başına giderir, ayrıca yiyeceklerin doğru yönetimi ve kurutması da sağlanır {cite:canon-ibn-sina-print-v2 p.159}
+## Titreme tedavisinin ölçülmesi hakkında
+Tedavi, titremelerde uygulananla aynıdır; ancak uyuşma baskın olduğunda ve tamamlanma belirtileri ortaya çıktığında—tam damarlar, damar şişmesi, vücut ağırlığı, uyku hali, yüz ve göz kızarıklığı—gülün tamamen alınması gereklidir; çünkü genellikle sadece uyuşukluğu giderir, sistem düzeltilir ve yiyeceğin kurutulması gerekir {cite:canon-ibn-sina-print-v2 p.159}
 
-## Sadece pozisyonu değil, ilkeyi ele almak
-Bir uzuvda uyuşukluk soğuk algınlığı veya başka bir nedenle ortaya çıkarsa, sinir prensibi sadece bölgeyi tedavi etmekle sınırlı kalmamalı, aynı zamanda içinden geçen sinirin (koterizasyon bölgesi taşımaz) ve sinir prensibini {cite:canon-ibn-sina-print-v2 p.160} tedavi etmelidir.
+## Sadece leke değil, orijinal noktayı tedavi etmek
+Bir organda önceki veya kazara bir nedenle—örneğin sinir kaynağını etkileyen soğuk algınlığı—uyuşma ortaya çıktığında, tedavi şu noktada durmamalıdır: sinirin ona ulaşan kökü (koterizasyon bölgesini taşımayan) tedavi edilir ve kök sinir de tedavi edilir {cite:canon-ibn-sina-print-v2 p.160}
 
-## Üye Sporlar
-Uyuşukluğun faydalı tedavilerinden biri, o organı egzersiz yapmak ve sürekli hareket ettirmektir {cite:canon-ibn-sina-print-v2 p.160}
+## organ egzersizi
+Uyuşma için faydalı tedavilerden biri bu organı çalıştırmak ve hareket ettirmektir. {cite:canon-ibn-sina-print-v2 p.160}

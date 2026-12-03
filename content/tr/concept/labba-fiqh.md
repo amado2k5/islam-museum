@@ -2,12 +2,12 @@
 id: concept/labba-fiqh
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/labba-fiqh.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/labba-fiqh.md}
 ---
 ## Özet
-Dilde 'lab' göğsün ortası ve kolyeyi ifade eder ve kolyenin yeri göğüsten gelir. Çoğulu 'labat' ve 'labab'dır; terminolojide 'manhaar' göğüsten gelir; boyun tabanı ile göğüs arasındaki bel kısmıdır {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13566}.
+Sözlükte, 'laba' sandığın merkezi ve kolyenin bulunduğu yerdir; çoğulu 'labat' veya 'lebab'dır. Hukukta, boyun tabanı ile göğüs arasındaki boşluk olan göğüste kesim yeridir {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13566}.
 
-## Genel karar: Çekirdekte katliam
-Çoğu fıkhihi, deve kesiminde sünnetin seçildiği anda labbenin kesilmesiyle sağlandığını savunur ve Mina'daki cevabında Ebu Huraira'nın hadisini alıntılamışlardır; bu hadis İbn Abdülhadisi tarafından zayıflatılmış {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13566}. Hanafilere göre kesimin gerçekliği, labbedeki damarları kesmek, Malikilere göre ise boğaz ve wadjan kesilmese bile labbeyi ölüme götüren bir bıçakla saplamaktır {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13566}. Ayrıntılı açıklama kurbanlar hakkındaki maddede {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13566}.
+## Genel karar: Kolostrumda kesim
+Çoğu hukukçu, ritüel deve kesiminde Sünnet'in mümkün olduğunda devenin dudaklarını bıçaklamak olduğuna inanır; Mina'da yapılan bir çağrıda ritüelin boğazda ve ette olduğu Ebu Huraira'nın raporunu aktarırlar; bu rapor İbn Abdülhadi tarafından çok zayıf olarak tanımlanmıştır {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13566}. Hanefiler için gerçek ateş, kolostrumdaki damarları kesmektir; sahipleri için ise kolostrumu itmek, boğaz ve damarları kesmeden bile ölüme yol açar {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13566}. Kesimle ilgili detaylar girişte yer alıyor. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13566}.
 
