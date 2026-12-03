@@ -2,14 +2,15 @@
 id: person/muhammad-v-nasrid
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/muhammad-v-nasrid.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/muhammad-v-nasrid.md}
 ---
-## Özet
-Banu el-Ahmar'dan [[polity/emirate-of-granada|Granada]] Sultanı Muhammed V olarak bilinen Ebu Abdullah Muhammed bin Yusuf bin Nasr [[person/yusuf-i-nasrid|. Babası Ebu el-Haccac Yusuf']] un yerine geçti, ardından tahttan indirildi ve Fez'e sığındı, 763 H yılında krallığını geri aldı. {cite:tarikh-ibn-khaldun-ibar}
 
-## Kaldırma ve Geri Dönüş
-İbn Haldun, babasının ölümünden sonra atandığını, ancak özgür bırakılan kölesi Ridwan'ın onu tuttuğunu ve tahttan indirilene kadar hüküm sürdüğünü anlatır. Fes'e katılarak Marinidler topraklarında sınandı. Daha sonra 763 Hicri yılında krallığını geri aldı. {cite:tarikh-ibn-khaldun-ibar}
+## Genel Bakış
+Ebu Abdullah Muhammed bin Yusuf bin Nasr, Muhammed V olarak bilinir, Sultan [[polity/emirate-of-granada|Granada]] Banu el-Ahmar'dan. Babası arkasında [[person/yusuf-i-nasrid|Abu al-Hajcaj Yusuf]], ardından tahttan indirildi ve Fez'e gitti; burada 763 Hicri'de iktidarı yeniden kazandı. {cite:tarikh-ibn-khaldun-ibar}
+
+## Depozito ve İade
+İbn Haldun, babasının ölümünden sonra kendini ilan ettiğini, ancak efendisi Ridwan'ın onu kısıtlamalar altında tuttuğunu ve tahttan indirilene kadar dağınık yönetimlerle hüküm sürdüğünü anlatır. Banu Marin topraklarındaki Fes'e kaçtı ve orada bir sınavdan geçti. Daha sonra 763 Hicri'de krallığını geri aldı. {cite:tarikh-ibn-khaldun-ibar}
 
 ## Dönüşünden sonra
-Kaynak, el-Endülüs'ün ona boyun eğdiğini ve Ahmar hanedanının medeniyet ve kral açısından en büyük kralı olduğunu belirtir. Bu, İbn Haldun'un hükmüdür. {cite:tarikh-ibn-khaldun-ibar}
+Kaynak, Endülüs'ün ona boyun eğdiğini ve Alhamra'nın efendisi olarak tanınana kadar olduğunu, Ahmar oğulları arasında inşaat ve krallıkta en büyüğü olduğunu söyler. Bu, İbn Haldun'un hükümüdür. {cite:tarikh-ibn-khaldun-ibar}

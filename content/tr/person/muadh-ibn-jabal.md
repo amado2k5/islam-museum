@@ -2,19 +2,19 @@
 id: person/muadh-ibn-jabal
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/muadh-ibn-jabal.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/muadh-ibn-jabal.md}
 ---
 
 ## Genel Bakış
 Muadh bin Jabal, Akeba'da Peygamber'e itaat eden bir Medinalı gençti—ve geleneksel olarak neyin yasal ve yasak olduğu konusunda ulusun en bilgili adamı olarak kabul edilirdi.
 
 ## Hayatı
-Hazraj [[group/khazraj|'dan genç bir]] adam olan Khazraj, [[event/pledges-of-aqaba|621 yılında İkinci Akabe]]'nin Yemini'nde İslam'ı benimsedi ve yaklaşık on sekiz yaşındaydı {cite:ibn-sad-tabaqat-bewley}. [[event/battle-of-badr|Bedr]]'i ve ardından gelen yılları gördü.
+çocuk [[group/khazraj|Khazraj]], İslam içinde [[event/pledges-of-aqaba|Akabe'nin İkinci Yemin Kitabı]] 621 yılında yaklaşık on sekiz yaşındaydı {cite:ibn-sad-tabaqat-bewley}. Tanık [[event/battle-of-badr|Badra]] ve sonraki yıllarda şehir hayatını tamamladı.
 
-Sonundan önce Peygamber onu Yemen'e gönderdi — İslam'ı öğretmesi, sadaka toplaması ve insanlar arasında yargılaması için {cite:ibn-ishaq-guillaume}. Rivayet onların vedasını korur: Ona ne karar verdiğini sordu. Dedi ki, "Allah'ın Kitabı ile; bulamazsam, Resulünün Sünneti ile; bulamazsam fikrimi kazanmaya çalışırım" — bu ifade fehh okullarında hâlâ anlatılır {cite:ibn-sad-tabaqat-bewley}.
+Ve sonundan önce Peygamber onu Yemen'e gönderdi — İslam'ı öğretmesi, sadaka toplaması ve insanların arasında harcama yapması. {cite:ibn-ishaq-guillaume}. Rivayet onların vedasını korur: Ona ne karar verdiğini sordu. Şöyle dedi: "Allah'ın Kitabı doğrultusunda; bulamazsam, O Resulu'nun Sünneti ile; bulamazsam kendi fikrim için çabalarım." — Fıkıh okullarının hâlâ anlattığı bir ifade {cite:ibn-sad-tabaqat-bewley}.
 
-Medine'ye döndü ve ardından ordularıyla birlikte Levant'a gitti; burada 639 yılında Amwas Vebası sırasında {cite:ibn-sad-tabaqat-bewley} hayatını kaybetti.
+Medine'ye döndü ve ardından ordularıyla birlikte Levant'a gitti; burada 639 yılında Amwas vebası sırasında öldü. {cite:ibn-sad-tabaqat-bewley}.
 
 ## Etkisi
 Peygamber'e verdiği yanıt — Sünnet ve İctihad kitabı — İslam fıhhihi temel yapısı haline geldi: her metinde "hüküm kaynakları" bölümünü bulun.
@@ -23,13 +23,16 @@ Peygamber'e verdiği yanıt — Sünnet ve İctihad kitabı — İslam fıhhihi 
 Peygamber Muadh gençken tüm bir ülkeyi eğitmek üzere gönderildi — ve yargılama konusundaki cevabı, günümüzde Müslümanlar tarafından incelenen bir kural haline geldi.
 
 ## İbn Hişam'ın biyografisinde
-Peygamber'in Himyar krallarına yazdığı [[work/letter-to-the-kings-of-himyar|mektupta kendisi]] elçilerinin lideri olarak anılır: "Ve onların lideri Mu'ad ibn Jabal'dır, bu yüzden ancak memnun oldukları için dönerler." {cite:ibn-hisham-saqqa 4/236} İbn İshak, Abdullah ibn Eebbekir Peygamber'in kendisini gönderdiğinde verdiği öğütleri aktarır: 'Kolay ol, sert olma,' 'İyi müjde ver ve yüz çevirme' ve Kitap Ahlâhı ona cennetin anahtarı hakkında sorduklarında cevabı [[event/mission-of-muadh-to-yemen|Muadh'ın Yemen'e gönderilmesini]] görmektir. {cite:ibn-hisham-saqqa 4/237}
+Buna o diyor. [[work/letter-to-the-kings-of-himyar|Peygamberin Kitabı Himyar Krallarına]] Elçilerine bir lider olarak: "Ve liderleri Mu'ad bin Jabal'a da öyle ki, sadece isteyerek dönerler." {cite:ibn-hisham-saqqa 4/236} İbn İshak, Abdullah bin Ebi Bekir Peygamber'in kendisine gönderildiğinde verdiği öğüdü rivayet eder: İşleri kolay ve zor olmayan yap, müjdeler ver ve onları terk etme. Kitap Ahlâhı'nın cennetin anahtarı sorulduğunda cevabı şudur: bakınız [[event/mission-of-muadh-to-yemen|Muadh Yemen'e gönderildi]]. {cite:ibn-hisham-saqqa 4/237}
 
 ## Şeyh Ömer Abdul Kafi'ye Öğreten Kişi: Değerli Din
 
-Şeyh, Peygamber'in Mu'adh'ın kendisiyle o kadar dolu bir iman sahibi olduğunu ve kalbinin doymadığını anlattığını rivayet eder {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep02 00:07:00}.
+Şeyh, Peygamber'in Muadh'ın kendisiyle o kadar dolu bir iman sahibi olduğunu ve kalbinin gitmediğini anlatır. {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep02 00:07:00}.
 
-Şeyh, Muadh bin Jabal'ın Pers'ten döndüğünde Allah'ın Elçisi'ne eğildiğini ve Şeyhin, bir kişinin yalnızca Allah'a boyun eğdiğini, bunun müminin gururu olduğunu bizzat savunduğunu belirtir {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep06 01:08:30}.
+Şeyh, Muadh bin Jabal'ın Pers'ten döndüğünde Allah'ın Elçisi önünde eğildiğini ve Şeyh'in şahsen bir kişinin yalnızca Allah'a boyun eğdiğini ve bunun müminin gururu olduğunu belirtir {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep06 01:08:30}.
+## İslami İçerik Ansiklopedisi'nde
+Kartta, onun Khazraji'nin bir Ansarisi olduğu belirtilir; onu hukukçuların lideri, alimlerin hazinesi ve neyin yasal, neyin yasadışı olduğunu en bilgili olarak tanımlar. Akabe, Bedr ve tüm savaşlara tanık olmuştur. Sabır, alçakgönüllülük ve cömertlik konusunda en iyi genç destekçiler arasındaydı. Ayrıca birçok hadisin erdemlerinden bahsettiği de belirtilir {cite:islamenc 108/10266}.
+
 ## Tomurcuklar için
 Mu'adh bin Jabal, Ensar'dan genç bir adamdı; genç yaşta İslam'ı benimsedi ve en bilgili sahabelerden biri olana kadar Kur'an'ı sevdi. Peygamber onu öğretmen olarak Yemen'e gönderdi ve genç yaşta vebadan ölene kadar Levant'taki fetihlere katıldı.
 
@@ -40,7 +43,7 @@ Ensar'dan Mu'adh ibn Cebel bin Amr al-Awsi al-Khazraji, İkinci Akeba Yemin sır
 Muadh ibn Cebel ibn Amr al-Awsi al-Khazraji, bilgide en tanınmış Ensar'lardan biriydi. Genç yaşta Akabah'ın İkinci Yemini sırasında İslam'ı benimsedi ve en genç şahitlerinden biriydi. Bedr, Uhud ve tüm şahitlere tanıklık etti, Peygamber'in döneminde vahiy yazıcıları ve Kur'an'ı derleyenler arasındaydı. Bilgideki statüsü tanındı: Peygamber, milletine neyin zalim neyin hariç olduğunu öğrettiğini söyledi ve Peygamber ona bunu emretti Sana'a halkına ve çevresindekilere öğretti. Yemen'e öğretmen, yargıç ve toplayıcı olarak gönderildi; burada emirliğinde eğitim aldı ve yargıladı. Ünlü biyografiler onun misyonundan ve gece namazları hakkında raporlarından bahseder. Fetihler sırasında, Levant'ın büyük alimleri ve liderleri arasındaydı. 18 Hicri civarında Amwas vebası sırasında öldü ve Ürdün'de bir vadide defnedildi. El-Tabeket'in kitapları biyografisi, eserleri ve erdemleri hakkında ayrıntılı olarak bahseder.
 
 ## Abdulrahman Mansour'un "Ailelerimiz" programında
-[[person/abd-al-rahman-mansour|Abdulrahman Mansour Muadh]], 'Ahalalina' [[work/ahaleena|programında iki kez]] sevgi ifadesi örneği verir: Peygamber'in ona sevdiğini söylediğini, buna göre böldüğünü. {cite:assabile-abd-al-rahman-mansour ahaleena/ep03 00:11:30} {cite:assabile-abd-al-rahman-mansour ahaleena/ep05 00:10:30} {cite:assabile-abd-al-rahman-mansour ahaleena/ep05 00:11:00} Bir kişiye üniversite profesörü veya şeyhi tarafından onu sevdiğini söylerse sevinir, peki nasıl olur? Bunu, bir babanın oğluna olan sevgisini ilan etmesi için temel oluşturur. {cite:assabile-abd-al-rahman-mansour ahaleena/ep03 00:12:00} {cite:assabile-abd-al-rahman-mansour ahaleena/ep05 00:11:00}
+Bahsetme [[person/abd-al-rahman-mansour|Abd El, Rahman Mansour]] Mu'adha programında iki kez [[work/ahaleena|"Ahalina"]] Açıkça sevgiyi ifade etmenin bir örneği: Peygamber ona onu sevdiğini söyledi, buna göre bölündü. {cite:assabile-abd-al-rahman-mansour ahaleena/ep03 00:11:30} {cite:assabile-abd-al-rahman-mansour ahaleena/ep05 00:10:30} {cite:assabile-abd-al-rahman-mansour ahaleena/ep05 00:11:00} Bir kişiye üniversite profesörü ya da şeyhi tarafından sevinçle uçup gideceğini söyler, peki nasıl olur ki? Bunu, bir babanın oğluna aşkını ilan etmesi için temel oluşturur. {cite:assabile-abd-al-rahman-mansour ahaleena/ep03 00:12:00} {cite:assabile-abd-al-rahman-mansour ahaleena/ep05 00:11:00}
 
 ## Şeyh Ömer Abdul Kafi'nin dersinden: Kıymetler Kitabı'nın Açıklaması (7. Bölüm)
 
@@ -48,4 +51,4 @@ Muadh ibn Cebel ibn Amr al-Awsi al-Khazraji, bilgide en tanınmış Ensar'lardan
 
 ## El-Suyuti, Al-Jami'in'de ve mektup anlatıcıları arasında bunu belirtmiştir
 
-El-Suyuti, Al-Buhari'den alıntı yapar; Enes bin Malik, Mu'adh bin Cebel'i Peygamber'in zamanında Kur'an'ı derleyen dört Ensar arasında, Ubeyy ibn Ka'b, Zayd ibn Tabit ve Abu Zayd ile birlikte saymıştır. Daha sonra Al-Mazari'nin bu sayımın gerçek bir sayım sağlamadığı görüşünü sunar. {cite:itqan-suyuti-calcutta-1852 p. 167} Al-Suyuti, Mu'adh'ı 'Kur'an yedi harfle indirilmiştir' hadisini rivayet eden yirmi bir sahabe arasında sayar. {cite:itqan-suyuti-calcutta-1852 p. 106}
+Al-Suyuti, Al-Buhari'den alıntı yapar; Anas ibn Malik, Peygamber'in zamanında Kur'an'ı derleyen dört Ensar arasında Muadh ibn Jabal'ı, Ubeyy ibn Ka'b, Zayd ibn Thabit ve Abu Zayd ile birlikte saymıştır. Daha sonra Al-Mazari'nin bu sayımın gerçek bir sayım sağlamadığı görüşünü sunar. {cite:itqan-suyuti-calcutta-1852 p. 167} El-Suyuti, hadisi anlatan yirmi bir sahabe arasında Mu'ad olarak kabul edilir: "Kur'an yedi harfle indirilmiştir." {cite:itqan-suyuti-calcutta-1852 p. 106}

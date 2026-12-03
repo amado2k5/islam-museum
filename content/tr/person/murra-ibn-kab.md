@@ -2,16 +2,16 @@
 id: person/murra-ibn-kab
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/murra-ibn-kab.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/murra-ibn-kab.md}
 ---
 
 ## Özet
-Abu Kilab, Teym, Yaliq; Ka'b ile Kalab arasında uzlaşmış soy bağları ve Banu Teym'in kolu Teym-Murrah'tan, Ebu Bekir el-Siddiq ve Talha bin Ubeyd Allah {cite:mubarakpuri-raheeq p.48} {cite:ibn-hisham-sira 1/1-4} {cite:isaba} arasında uzlaşmış bir bağdır.
+Kilab, Tayyim ve Celak'ın babası; Ka'b ile Kilab arasındaki anlaşmalı soy bağında bir bağ — Teym-bin Murra'dan. Banu Teym' ailesi Abu Bakr ve Talha bin Ubayd Allah'tan türemiştir {cite:mubarakpuri-raheeq p.48} {cite:ibn-hisham-sira 1/1-4} {cite:isaba}.
 
-## Soy ağacındaki yeri
-Allah, Murrah ibn Ka'b'ın soyundan gelenlerde, Peygamber'in evi ile el-Siddiq'in evinde birleştirdi: Peygamber'in Qusey'den atası Banu Kilab ibn Murrah ve Ebu Bekir {cite:isaba} atası Banu Teymem bin Murrah'ın {cite:ansab-al-ashraf}.
+## Soy içindeki statüsü
+Murra'nın soyunda, Tanrı Peygamber'in evini hakikat eviyle ilişkilendirirdi: Banu Kilab ibn Mursi, Peygamber'i Mississippi boyunca tutarken, Banu Taym ibn Mura Ebu Bekir'i taşıdı. {cite:isaba} {cite:ansab-al-ashraf}.
 
 ## Genç ziyaretçiler için
-Murrah ibn Ka'b, soybilim alimleri tarafından kabul edilen yeminde Peygamber'in atalarından biridir; bu yemin, Adnan'dan Abdullah ibn Abd al-Muttalib'e kadar uzanır.
+Mara ibn Ka'b, soybilimciler tarafından kabul edilen soy hattının bir kısmında, Adnan'dan Abdullah ibn Abd al-Muttalib'e kadar olan Peygamber'in atalarından biridir.
 

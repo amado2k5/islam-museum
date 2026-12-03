@@ -2,14 +2,16 @@
 id: person/muhammad-farid
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/muhammad-farid.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/muhammad-farid.md}
 ---
-## Özet
-Muhammed Farid Bey (1867–1919), Mısır'da Ulusal Parti'nin lideriydi. Kahire'de doğdu ve Al-Alsun ile Hukuk okullarında eğitim aldı. {cite:al-aalam}
 
-Temyiz Başsavcısı oldu, ardından avukatlık yaptı ve kamu hizmetine kendini adadı. Mustafa Kamel'in Avrupa seyahatlerinin çoğunda ona eşlik etti ve ölümünden sonra 1908'de Ulusal Parti başkanı seçildi. {cite:al-aalam}
+## نظرة عامة
+محمد فريد بك ⁦(1867–1919 م)⁩، رئيس الحزب الوطني في مصر. ولد في القاهرة ودرس في كليات اللغات والقانون. {cite:al-aalam}
 
-Mısır'ın bağımsızlığı için geniş çapta seyahat etti, Cenevre'de öldü ve cesedi Kahire'ye nakledildi. Al-Zarkali, tüm servetini ülkesi için harcadığını belirtir. {cite:al-aalam}
+## المسيرة المهنية
+شغل منصب نائب في محكمة الاستئناف، ثم مارس المحاماة، وكرس نفسه للخدمة العامة. رافق مصطفى كامل في العديد من رحلاته إلى أوروبا، وانتخب رئيسا للحزب الوطني في عام 1908 ميلادي بعد وفاته. {cite:al-aalam}
 
-Kitapları arasında 'Osmanlı Yüksek Devleti Tarihi', 'Al-Bahja al-Tawfiqiya fi Tarikh al-Akhila al-Khediviyah' ve ilk bölümü yayımlanan 'Romalıların Tarihi' bulunmaktadır. {cite:al-aalam}
+سافر كثيرا في سبيل استقلال مصر، وتوفي في جنيف؛ ونقل جثمانه إلى القاهرة. يقول الزرقلي إنه أنفق كل ثروته في خدمة وطنه. {cite:al-aalam}
+
+من بين كتبه *تاريخ الدولة العثمانية الرفيعة*، *البهجة التوفيقية في تاريخ العصر الخديوية*، و*تاريخ الرومان*، الذي طبع منه المجلد الأول. {cite:al-aalam}

@@ -2,15 +2,15 @@
 id: person/mubariz-al-din-muhammad-muzaffar
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/mubariz-al-din-muhammad-muzaffar.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/mubariz-al-din-muhammad-muzaffar.md}
 ---
 
-## Özet
-Mübariz el-Din Muhammed bin el-Muzaffar el-Yazdi, İbn Haldun tarafından gerçek Muzaffar hanedanının kurucusu olarak tanımlanır. Kirman ve çevresini fethetti, ardından Pers'e göz koydu. {cite:tarikh-ibn-khaldun-ibar}
+## Genel Bakış
+Mübarekeddin Muhammed bin el-Muzaffar el-Zadi, İbn Haldun'un küçük Muzaffar krallığının gerçek kurucusu olarak tanımladığı kişi. Kerman'ı ve çevresini fethetti, ardından İran'ı arzuladı. {cite:tarikh-ibn-khaldun-ibar}
 
 ## Fars
-Yeğeni Ebu İshak, Emir Şeyh, Şiraz'ın önemli adamlarından Şerif'i öldürdü, bu yüzden Mübarezeddin ona karşı çıktı ve şehre yürüdü. Kasaba halkı, Emir Şeyh'ten tiksindikleri için ona yöneldi ve o tahtın kontrolünü ele geçirdi. Ebu İshaq İsfahan'a kaçtı, onu takip etti ve şehri yönetti, ardından onu yakalayıp Şerif'e intikam olarak öldürdü. {cite:tarikh-ibn-khaldun-ibar}
+Yeğeni Ebu İshaq, Şiraz'ın soylularından Emir el-Şeyh öldürüldü. Mübariz el-Din buna itiraz etti ve Medine'ye doğru yöneldi. Medine halkı, Emir Şeyh'i sevmedikleri için ona daha yakın oldu, bu yüzden o da Medine'nin koltuğunda oturdu. Ebu İshaq İsfahan'a kaçtı; Mübarek onu takip etti, şehri ele geçirdi ve ardından Şerif'e karşı intikam olarak yakalayıp öldürdü. {cite:tarikh-ibn-khaldun-ibar}
 
 ## Çocukları
-Dört oğlu vardı: Şah Veli, Mahmud, Şuca ve Ahmed; onlar ondan sonra hüküm sürdüler, ardından Timur onların soyundan gelenleri ortadan kaldırdı. {cite:tarikh-ibn-khaldun-ibar}
+Dört oğlu vardı: Şah Vali, Mahmud, Şuca ve ondan sonra hüküm süren Ahmed. Sonra Timur onların soyunu kökünden söktü. {cite:tarikh-ibn-khaldun-ibar}

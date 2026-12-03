@@ -2,18 +2,18 @@
 id: person/muhammad-ibn-abd-al-malik-al-zayyat
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/muhammad-ibn-abd-al-malik-al-zayyat.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/muhammad-ibn-abd-al-malik-al-zayyat.md}
 ---
 
-## Genel Bakış
-Mohamed bin Abdul Malik Al-Ziyada, Bakan [[person/al-mutasim-abi-ishaq|Al-Mu'tasim]]. {cite:tarikh-khulafa-minhaj-1434 p.526-527}
+## نظرة عامة
+محمد بن عبد الملك الزيادة، وزير [[person/al-mutasim-abi-ishaq|المعتصم]]. {cite:tarikh-khulafa-minhaj-1434 p.526-527}
 
-## ağıt
-Al-Suyuti, Al-Mu'tasim'in ölümünde yas tuttuğunu ve ağıtlarında taziyeler ve tebrikler harmanladığını belirtir. {cite:tarikh-khulafa-minhaj-1434 p.526-527}
+## مرثيه
+يقول السيوتي إنه نعى المعتصم عند وفاته، مزيجا بين العزاء والتهنئة في مرثيه. {cite:tarikh-khulafa-minhaj-1434 p.526-527}
 
-## Sapkınlık suçlaması
-İbn el-Nadim, onun sapkın (sapkın) olduğu söylendiğini ve onu sapkınlıkla suçlanan krallar ve soylular arasında saydığını söyler. Bu, müzenin hüküm vermesi değil, İbn el-Nadim'e atfedilen bir görüştür. {cite:fihrist-ibn-al-nadim p.473}
+## اتهام الهرطقة
+يقول ابن النديم إنه قيل إنه كان هرطقة ⁦(زندق)⁩، ويعتبره من بين الملوك والنبلاء الذين اتهموا بالهرطقة. هذا رأي ينسب إلى ابن النديم، وليس حكم المتحف. {cite:fihrist-ibn-al-nadim p.473}
 
-## Ailesi
-Oğulları arasında Ahmed ibn Muhammed bin Abd al-Malik al-Zayyat, soyundan ise İbn Vahmiyya'nın yoldaşı ve kitaplarının taşıyıcısı olan Ebu Talib Ahmed ibn al-Hüseyin vardı. {cite:fihrist-ibn-al-nadim p.433}
+## عائلته
+ومن أبنائه كان أحمد بن محمد بن عبد الملك الزييات، ومن نسله أبو طالب أحمد بن الحسين، رفيق ابن وهمية وناقل كتبه منه. {cite:fihrist-ibn-al-nadim p.433}

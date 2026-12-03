@@ -2,11 +2,11 @@
 id: person/muhammad-ibn-qasim-al-ghazzi
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/muhammad-ibn-qasim-al-ghazzi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/muhammad-ibn-qasim-al-ghazzi.md}
 ---
 ## Genel Bakış
-Muhammed bin Kasım bin Muhammed ibn Muhammed, Ebu Abdullah, Şemseddin el-Gazi, İbn Kasım ve İbn el-Gharabili olarak bilinen, bir Şafii hukukçusuydu. Gazze'de doğup büyümüş, orada ve Kahire'de eğitim görmüş, Kahire'de ikamet etmiş ve Ezher'de ve başka yerlerde görev almıştır {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 pp. 5-6}. Önemli figürleri 859 ve 918 H.S. yıllarında, yani 1455 ve 1512 yıllarında {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 pp. 5-6} vermiştir.
+Muhammed ibn Kasım bin Muhammed bin Muhammed, Ebu Abdullah, Şemseddin el-Gazi, İbn Kasım ve İbn el-Gharabili olarak bilinen, bir Şafii hukukçusuydu. Gazze'de doğup büyüdü, orada ve Kahire'de eğitim gördü, Kahire'ye yerleşti ve Ezher'de ve diğer yerlerde görev aldı {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 pp. 5-6}. Bilgin, yıllarını 859 ile 918 Hicri yılları arasında, yani 1455'ten 1512 M.S. arasında vermektedir. {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 pp. 5-6}.
 
 ## Eserleri
-El-Zerkali, "Fath al-Qarib al-Mujib fi Sharh Alfaz al-Taqrib" adlı kitaplarından, İbn Qasım'ın Abu Şuca'nın metnine yaptığı yorum olarak bilinir; El-Azhariyya'da Erafil Taftazani'nin Arap morfolojisi üzerine yorumunu yorumladığı "Morfolojinin Açıklaması Üzerine Kenar Kenarları"nı {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 pp. 5-6} belirtmiştir.
+El-Zerkali, Ebu Şuca'nın metninde Tafsir İbn Kasım adıyla yayımlanan "Fath al-Gharib fi al-Sharq al-Faz al-Takhrib"den bahseder; ve Al-Ezher Kütüphanesi'nde bulunan bir el yazmasında morfoloji yorumuna dair bir yorumdan; ayrıca El-Nasfi'nin inancının yorumuna dair bir el yazmasında El-Khayali'nin yorumuna dair bir yorumdan bahseder {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 pp. 5-6}.
