@@ -2,11 +2,11 @@
 id: person/ibn-al-anmati-ismail
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/ibn-al-anmati-ismail.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/ibn-al-anmati-ismail.md}
 ---
 ## Résumé
-Le hafiz Taqi al-Din Abu'l-Tahir Isma'il b. 'Abdallah b. 'Abd al-Muhsin al-Misri al-Shafi'i, connu sous le nom d'Ibn al-Anmati ; 'Umar b. al-Hajib disait qu'il était un imam, digne de confiance, un hafiz distingué de large transmission avec le fiqh, l'adab, la poésie et l'histoire des hommes. {cite:shadharat-dhahab}
+Hafiz Taqi al-Din Abu al-Tahir Ismail ibn Abdullah ibn Abd al-Muhsin al-Masri al-Shafi'i, connu sous le nom d'Ibn al-Anmati ; Umar ibn al-Hajib déclara qu'il était un imam, digne de confiance et un mémorisateur éminent largement répandu dans la littérature, la poésie et l'histoire humaine aux Fidji. {cite:shadharat-dhahab}
 
-## Sa poursuite
-Ibn al-Bukhari déclara : né en 570, il travailla depuis l'enfance, étudia le fiqh, enseigna l'adab, entendit beaucoup, vint à Damas en 593, fit le hajj en 601 et vint avec la caravane — un homme d'une grande détermination, d'une assiduité, d'une connaissance complète, de mémoire, d'éloquence, d'une compréhension rapide et d'une maîtrise du vers et de la prose, sans égal à son époque. {cite:shadharat-dhahab}
+## Efforts
+Ibn al-Bukhari déclara : Il est né en 570, a travaillé depuis l'enfance, a étudié le droit, la littérature, entendu beaucoup d'informations, est venu à Damas en 593, a accompli le Hajj en 601, et est venu avec une caravane — un homme d'une grande détermination, d'une grande diligence, d'une connaissance complète, d'une mémoire et d'une éloquence, d'une compréhension rapide et d'une maîtrise de la poésie et de la prose, inégalée à son époque. {cite:shadharat-dhahab}

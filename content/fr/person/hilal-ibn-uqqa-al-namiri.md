@@ -2,11 +2,10 @@
 id: person/hilal-ibn-uqqa-al-namiri
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/hilal-ibn-uqqa-al-namiri.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/hilal-ibn-uqqa-al-namiri.md}
 ---
+## Résumé
+Hilal ibn Uqqa ibn Qays ibn al-Bishr al-Nimri. Al-Baladhuri mentionna qu'il s'était rassemblé pour Khalid et combattit avec al-Nimr ibn Saqit à Ain al-Tamr ([[event/siege-of-ayn-al-tamr|Siège d'Ain al-Tamar]]). Khalid l'a capturé, l'a tué et l'a crucifié. {cite:futuh-buldan-maarif-1407}
 
-## Vue d'ensemble
-Hilal ibn Uqqa ibn Qays ibn al-Bishr al-Namiri. Al-Baladhuri rapporte qu'il était à la tête du Namir sous Ibn Saqit à Ayn al-Tamr, et qu'il rassembla des hommes pour Khalid et le combattit ([[event/siege-of-ayn-al-tamr|le siège d'Ayn al-Tamr]]). Khalid le vainquit, le tua et le crucifia. {cite:futuh-buldan-maarif-1407}
-
-Al-Baladhuri, citant Ibn al-Kalbi, rapporte que l'homme responsable d'eux ce jour-là était Uqqa ibn Qays ibn al-Bishr lui-même. Sa mort est datée de 12 H ; la conversion au calendrier grégorien est dérivée. {cite:futuh-buldan-maarif-1407}
+Al-Baladhuri cite Ibn al-Kalbi selon lequel l'adversaire à cette époque était Uqqa ibn Qays ibn al-Bishr lui-même. On estime que sa mort eut lieu en 12 H, et la conversion au grégorien était une copie. {cite:futuh-buldan-maarif-1407}

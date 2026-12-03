@@ -2,11 +2,11 @@
 id: person/ibn-al-assar
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/ibn-al-assar.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/ibn-al-assar.md}
 ---
 ## Résumé
-Abu'l-Hasan 'Ali b. 'Abd al-Rahim b. al-Hasan b. 'Abd al-Malik, connu sous le nom d'Ibn al-'Assar le philologue ; il étudia l'adab sous al-Sharif Abu'l-Sa'adat Ibn al-Shajari et Abu Mansur Ibn al-Jawaliqi, excella dans son art et enseigna au peuple pendant un certain temps, puis se rendit en Égypte où rencontra Abu Muhammad Ibn Burri et al-Muwaffaq b. al-Khallal, secrétaire de la chancellerie. {cite:wafayat-ayan}
+Abu al-Hasan Ali ibn Abd al-Rahim ibn al-Hasan ibn Abd al-Malik, connu sous le nom d'Ibn al-'Asr al-Lughawi, étudia la littérature sous la direction des nobles Abu al-Sa'da ibn al-Shajari et Abu Mansur ibn al-Jawalqi. Il excella en art et enseigna aux gens pendant un certain temps, puis se rendit en Égypte où rencontra Abu Muhammad ibn Bari et al-Muwafaq ibn al-Khallal, secrétaire du conseil. {cite:wafayat-ayan}
 
-## Son scénario
-Il connaissait généralement le diwan d'Abu'l-Tayyib al-Mutanabbi et, par transmission, copiait les raretés du Khorassan, de la Syrie et de l'Égypte, et écrivit dans sa main de nombreux recueils d'adab et de poésie arabe — son style était parfait et les gens se disputaient son script et le faisaient des enchères élevées. {cite:wafayat-ayan}
+## Texte
+Il est connu pour le Diwan d'Abu al-Tayyib al-Mutanabbi en général et par transmission, copiant des copies rares du Khorasan, de Syrie et d'Égypte, ainsi qu'écrivant à la main de nombreux livres de littérature et de poésie arabes — son style était bon, et les gens se disputaient ses textes et les présentaient à un haut niveau. {cite:wafayat-ayan}

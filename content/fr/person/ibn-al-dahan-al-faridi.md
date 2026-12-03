@@ -2,11 +2,11 @@
 id: person/ibn-al-dahan-al-faridi
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/ibn-al-dahan-al-faridi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/ibn-al-dahan-al-faridi.md}
 ---
 ## Résumé
-Abu Shuja' Muhammad b. 'Ali b. Shu'ayb, connu sous le nom d'Ibn al-Dahan, titré Fakhr al-Din — le maître faraid bagdadi, comptant et abad ; il quitta Bagdad pour Mossoul, fréquenta le vizir Jamal al-Din al-Isfahani, puis entra au service du sultan Salah al-Din qui lui donna le diwan de Mayyafariqin ; il entra à Damas, voyagea en Égypte en 586, revint et fit de Damas son foyer. {cite:wafayat-ayan}
+Abu Shuja' Muhammad ibn Ali ibn Shu'ayb, connu sous le nom d'Ibn al-Dahhan, fut surnommé Fakhr al-Din — chevalier, comptable et écrivain de Baghdadi ; il quitta Bagdad pour Mossoul, rendant hommage au vizir Jamal al-Din al-Isfahani, puis entra au service du sultan Salah al-Din, qui lui donna le titre de Diwan Miafriqi ; il entra à Damas, voyagea en Égypte en 586, puis revint et fit de Damas sa maison. {cite:wafayat-ayan}
 
 ## Œuvres
-Il dispose des tables faraid, un délicat *Gharib al-hadith* en seize volumes, et une histoire rassemblée ; sa belle poésie fut louangée par Ibn al-Mustawfi dans l'histoire d'Irbil et par al-'Imad al-Katib dans la Kharida. {cite:wafayat-ayan}
+Il compila des tableaux uniques, un livre précis de *hadiths rares* en seize volumes, ainsi qu'une histoire compilée ; il loua Ibn al-Mustawfi pour sa poésie remarquable sur l'histoire d'Erbil et d'Al-Imad al-Katib à Al-Khurdah. {cite:wafayat-ayan}

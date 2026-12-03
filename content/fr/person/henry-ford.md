@@ -2,13 +2,13 @@
 id: person/henry-ford
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/henry-ford.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/henry-ford.md}
 ---
 ## Résumé
-Tareq al-Suwaidan présente Henry Ford comme l'homme derrière la révolution de la chaîne de montage de 1908, fondée sur le principe de [[concept/taqsim-al-amal|la division du travail]], qui a produit une grande révolution dans l'industrie {cite:assabile-tareq-al-suwaidan administrative-processus-abilities/ep01 00:25:00}.
+Tariq Al-Suwaidan présenta Henry Ford comme le pionnier de la révolution de la chaîne de montage en 1908, sur la base de ce principe [[concept/taqsim-al-amal|Division du travail]], déclenchant ainsi une révolution majeure dans le monde industriel {cite:assabile-tareq-al-suwaidan administrative-processus-abilities/ep01 00:25:00}.
 
-## La chaîne de montage
-Al-Suwaidan raconte que les voitures étaient autrefois assemblées par des ouvriers déplaçant un châssis fixe ; Ford a inventé une ligne mobile sur laquelle le châssis se déplace tandis que les ouvriers de chaque côté ajoutent chacun une pièce jusqu'à ce que la voiture soit terminée {cite:assabile-tareq-al-suwaidan administrative-processus-abilities/ep01 00:25:30}.
-Il dit que la file d'attente met environ deux jours pour achever une voiture, et qu'environ dix-huit mille personnes participent à la fabrication d'une seule voiture (needs_source: the figures are the speaker's, unchecked) {cite:assabile-tareq-al-suwaidan administrative-processus-abilities/ep01 00:27:00}.
-Il ajoute que 60 à 70 % de la fabrication automobile est désormais réalisée par des robots plutôt que par des personnes (needs_source) {cite:assabile-tareq-al-suwaidan administrative-processus-abilities/ep01 00:26:30}.
+## Chaîne de montage
+Al-Suwaidan a raconté que la voiture était en cours d'assemblage pendant que les ouvriers se déplaçaient autour du châssis fixe, si bien que Ford a créé une ligne mobile où le châssis bouge, avec des ouvriers des deux côtés ajoutant des pièces jusqu'à ce que la voiture soit terminée {cite:assabile-tareq-al-suwaidan administrative-processus-abilities/ep01 00:25:30}.
+Il a expliqué que la file d'attente a pris environ deux jours pour être achevée de la voiture, et qu'environ dix-huit mille personnes ont participé à la fabrication d'une seule voiture ⁦(needs_source: رقمان من حديث المحاضر، لم يُتحقق منهما)⁩ {cite:assabile-tareq-al-suwaidan administrative-processus-abilities/ep01 00:27:00}.
+Il convient de mentionner que 60 à 70 % de la production automobile actuelle est réalisée par des robots, pas par des humains. (needs_source) {cite:assabile-tareq-al-suwaidan administrative-processus-abilities/ep01 00:26:30}.

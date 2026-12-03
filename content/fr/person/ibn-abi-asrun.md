@@ -2,11 +2,11 @@
 id: person/ibn-abi-asrun
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/ibn-abi-asrun.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/ibn-abi-asrun.md}
 ---
 ## Résumé
-Abu Sa'd 'Abdallah b. Abi'l-Sari Muhammad b. Hibat Allah b. Muthir b. 'Ali b. Abi 'Asrun al-Tamimi, Hadathi alors de Mossoul — Sharaf al-Din Ibn Abi 'Asrun ; juriste shafi'i parmi les juristes notables et vertueux de son époque, il étudia sous la direction de Qadi al-Murtada al-Shahrazuri, As'ad al-Mayhani et Abu'l-Fath Ibn Burhan, et enseigna à Mossoul, Alep et dans la zawiya occidentale de la mosquée omeyyade de Damas. {cite:wafayat-ayan}
+Abu Saad Abdullah ibn Abi al-Sari Muhammad ibn Haybat Allah ibn Muthirhir ibn Ali ibn Abi Asrun al-Tamimi, érudit des hadiths de l'époque originaire de Mossoul — Sharaf al-Din ibn Abi Asran ; juriste shafi'i parmi les juristes les plus éminents de son époque, étudia sous la direction des juges al-Murtada al-Shahrazuri, As'ad al-Mihani et Abu al-Fath ibn Burhan, et étudia à Mossoul, Alep et dans la zawiya occidentale de la mosquée de Damas. {cite:wafayat-ayan}
 
-## Bureaux
-Il occupa la fonction de juge à Sinjar, Nisibis et Harran, puis à Damas en 573 ; nommé à la tête de la Syrie, il engagna l'estime de Nur al-Din et lui fit construire des madrasas à Alep, Hama, Homs et Baalbek ; il rédigea *Safwat al-madhhab* de *Nihayat al-matlab*. {cite:wafayat-ayan}
+## Bureau
+Il servit comme juge à Sinjar, Nusaybis et Harran, puis à Damas en 573 ; il fut nommé gouverneur de Syrie, ce qui attira le respect de Nur al-Din et construisit pour lui des écoles à Alep, Hama, Homs et Baalbek ; et écrivit *Safwat al-Mudhahdib* de *Nahyat al-Matlab*. {cite:wafayat-ayan}
