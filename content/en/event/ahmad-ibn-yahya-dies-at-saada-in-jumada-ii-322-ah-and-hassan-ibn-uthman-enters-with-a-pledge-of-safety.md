@@ -1,12 +1,13 @@
 ---
-id: "event/ahmad-ibn-yahya-dies-at-saada-in-jumada-ii-322-ah-and-hassan-ibn-uthman-enters-with-a-pledge-of-safety"
+id: event/ahmad-ibn-yahya-dies-at-saada-in-jumada-ii-322-ah-and-hassan-ibn-uthman-enters-with-a-pledge-of-safety
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/ahmad-ibn-yahya-dies-at-saada-in-jumada-ii-322-ah-and-hassan-ibn-uthman-enters-with-a-pledge-of-safety.md}
 ---
 
 ## Overview
-Ahmad ibn Yahya dies at Sa'da in Jumada II 322 AH, and Hassan ibn Uthman enters the town and grants its people safety.
+Ahmad ibn Yahya meninggal di Sa'd di Jumada al-Thani 322 H, dan Hasan ibn Uthman memasuki Madinah dan memberikan keselamatan kepada rakyatnya.
 
 ## Detail
-Ahmad returns to Sa'da on Sunday, eight nights into Jumada II 322 AH, stays nine days, and dies on Wednesday forenoon, eighteen nights into the month. The Alawis leave Sa'da and scatter among the Khawlan sub-tribes, who honour them. Hassan ibn Uthman enters Sa'da on Thursday, four nights before the end of Jumada II, grants safety to its people, and does not harm any Alawi or his womenfolk, as the book reports.
+Ahmad kembali ke Sa'ad pada hari Minggu, delapan malam setelah Jumada al-Thani 322 H, tinggal selama sembilan hari, dan meninggal pada hari Rabu sebelum tengah hari, delapan belas malam setelah bulan tersebut. Orang Alawit meninggalkan Sa'ad dan menetap di antara suku Khalfan yang menghormati mereka. Hassan bin Uthman memasuki Sa'ad pada hari Kamis, empat malam sebelum akhir Jumada al-Thani, memberikan perlindungan kepada rakyatnya, dan tidak menyakiti Alawite atau istri mereka, seperti yang disebutkan dalam buku.

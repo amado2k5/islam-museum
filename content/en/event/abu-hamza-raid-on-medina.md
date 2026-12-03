@@ -2,14 +2,15 @@
 id: event/abu-hamza-raid-on-medina
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/abu-hamza-raid-on-medina.md}
 ---
 ## Overview
-al-Tabari reports that in 130 AH the battle of the Kharijite Abu Hamza took place at Qudayd, and then he entered Medina. {cite:tabari-tarikh-abu-al-fadl j.7 p.393} {cite:tabari-tarikh-abu-al-fadl j.7 p.394}
+Al-Tabari menyebutkan bahwa pada tahun 130 H, pertempuran Kharij Abu Hamza terjadi di Quddid, lalu ia memasuki Madinah. {cite:tabari-tarikh-abu-al-fadl j.7 p.393} {cite:tabari-tarikh-abu-al-fadl j.7 p.394}
 
-He had met Abd Allah ibn Yahya, known as Talib al-Haqq, in 128 AH. {cite:tabari-tarikh-abu-al-fadl j.7 p.348}
+Ia bertemu Abdullah ibn Yahya, yang dikenal sebagai Talib al-Haqq, pada tahun 128 H. {cite:tabari-tarikh-abu-al-fadl j.7 p.348}
 
-Needs an additional source: the date comes from al-Tabari's index alone, and the data holds no details of the battle.
+Membutuhkan sumber tambahan: tanggal hanya diambil dari indeks al-Tabari, dan data tidak memuat rincian tentang pertempuran.
 
 ## In Khalifa ibn Khayyat
-[[person/khalifa-ibn-khayyat|Khalifa ibn Khayyat]] places the battle of Qudayd in the year 130: the people of Medina met Abu Hamza at Qudayd on Thursday the ninth of Safar and were routed; he then gives a roll of those killed at Qudayd. {cite:tarikh-khalifa-umari-1985 p. 391} {cite:tarikh-khalifa-umari-1985 p. 392} {cite:tarikh-khalifa-umari-1985 p. 393}
+[[person/khalifa-ibn-khayyat|Khalifa bin Al-Khayyat]] Pertempuran Al-Qadir berlatar tahun 130: Rakyat Madinah bertemu Abu Hamza di Al-Qadir pada hari Kamis, tanggal sembilan Safar, dan mereka kalah; ia kemudian menyerahkan daftar korban di Quddid. {cite:tarikh-khalifa-umari-1985 p. 391} {cite:tarikh-khalifa-umari-1985 p. 392} {cite:tarikh-khalifa-umari-1985 p. 393}

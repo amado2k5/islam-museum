@@ -2,11 +2,12 @@
 id: event/abdallah-ibn-al-khattab-asks-al-hadi-to-march-on-tihama-and-for-reinforcements-294
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/abdallah-ibn-al-khattab-asks-al-hadi-to-march-on-tihama-and-for-reinforcements-294.md}
 ---
 
 ## Overview
-Once affairs in Najran were settled, Abdallah ibn al-Khattab al-Hakami asked al-Hadi to march on Tihama and for reinforcements. The imam sent horsemen and foot soldiers, and wrote to Muhammad ibn Ubaydallah to send him the force he had.
+Setelah situasi di Najran stabil, Abdullah ibn al-Khattab al-Hakami meminta al-Hadi untuk maju menuju Tihama dan meminta bala bantuan. Imam mengirim pasukan kavaleri dan infanteri serta menulis surat kepada Muhammad ibn Ubaydullah untuk mengirimkan pasukan yang dimilikinya.
 
 ## Detail
-The book says Abdallah ibn al-Khattab al-Hakami asked al-Hadi to march toward Tihama and for reinforcements. The imam sent many horsemen and foot soldiers, and he wrote to Abu Ja'far Muhammad ibn Ubaydallah al-Alawi, who sent Ibn al-Khattab the force he had with him.
+Kitab tersebut menyatakan bahwa Abdullah ibn al-Khattab al-Hakami meminta al-Hadi untuk bergerak menuju Tihama dan meminta bala bantuan. Imam mengirim banyak prajurit kavaleri dan infanteri serta menulis surat kepada Abu Ja'far Muhammad ibn Ubaydullah al-Alawi, yang kemudian mengirim Ibn al-Khattab dengan pasukan yang dimilikinya.

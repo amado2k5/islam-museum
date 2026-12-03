@@ -2,10 +2,11 @@
 id: concept/zij-sabi-arc-of-vision-of-the-crescent
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/zij-sabi-arc-of-vision-of-the-crescent.md}
 ---
-## Summary
-Al-Battani sets the arc of vision from the equator at about ten and a half and a third parts when the Sun is at its nearest and the Moon at its farthest, and at about thirteen and a third parts in the opposite case. He says this arc is clear in the climes with the reckoning. {cite:zij-sabi-nallino-byblion p.130}.
+## Ringkasan
+Al-Batani mendefinisikan busur pengamatan dari khatulistiwa sebagai sekitar sepersepuluh setengah sepertiga ketika matahari berada di posisi terdekat dan bulan di titik terjauh, dan sekitar tiga belas sepertiga dalam kasus sebaliknya. Ia mengatakan busur ini jelas di iklim saat dihitung. {cite:zij-sabi-nallino-byblion p.130}.
 
-## The figure and the ratio
-He shows that if the interval between the Sun and the Moon is ten and a half and a third parts of equatorial time, and the Moon's distance from the Sun in parts of the zodiac is thirteen and a third, the Moon is at the place of sighting, unless the state of the air changes it. {cite:zij-sabi-nallino-byblion p.133}.
+## Jumlah dan persentase
+Tampaknya jika jarak antara matahari dan bulan adalah sepuluh setengah sepertiga waktu ekuator, dan jarak antara bulan dan matahari di beberapa bagian zodiak adalah tiga belas sepertiga, maka bulan berada di posisi yang terlihat kecuali kondisi udara mengubahnya. {cite:zij-sabi-nallino-byblion p.133}.

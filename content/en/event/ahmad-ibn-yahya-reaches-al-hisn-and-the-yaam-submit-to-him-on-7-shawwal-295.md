@@ -2,11 +2,12 @@
 id: event/ahmad-ibn-yahya-reaches-al-hisn-and-the-yaam-submit-to-him-on-7-shawwal-295
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/ahmad-ibn-yahya-reaches-al-hisn-and-the-yaam-submit-to-him-on-7-shawwal-295.md}
 ---
 
 ## Overview
-On 7 Shawwal 295 al-Hadi sent his son Ahmad ibn Yahya ahead with three hundred foot and twenty horse, and ordered him to take position at al-Hisn. The Ya'am came to him in submission and he granted them safety, settling the affairs of Hamdan before al-Hadi arrived.
+Pada 7 Shawwal 295, al-Hadi mengirim putranya Ahmad ibn Yahya dengan tiga ratus infanteri dan dua puluh penunggang kuda, memerintahkannya untuk menetap di benteng. Al-Ya'am datang kepadanya dengan tunduk, memberikan keselamatan, dan menyelesaikan urusan Hamdan sebelum al-Hadi tiba.
 
 ## Detail
-The book says that al-Hadi at once ordered the prince Ahmad ibn Yahya, with three hundred foot and twenty horsemen, to go ahead of him and take position at al-Hisn. This was on 7 Shawwal 295 AH. Ahmad and Ali ibn Muhammad went out and reached the village of al-Hisn. When the Ya'am saw this, they came with their obedience to Abu al-Hasan Ahmad ibn al-Hadi, who granted them safety and settled the affairs of Hamdan for al-Hadi's coming.
+Kitab tersebut menyebutkan bahwa al-Hadi segera memerintahkan Pangeran Ahmad ibn Yahya dengan tiga ratus infanteri dan dua puluh penunggang kuda untuk maju di depannya dan mengambil posisi di al-Hasan. Ini terjadi pada 7 Shawwal tahun 295 H. Ahmad dan Ali ibn Muhammad berangkat dan tiba di desa al-Hasan. Ketika Ya'am melihat hal ini, mereka datang sebagai taat kepada Abu al-Hasan Ahmad ibn al-Hadi, yang memberikan perlindungan dan menyelesaikan urusan Hamdan untuk kedatangan al-Hadi.

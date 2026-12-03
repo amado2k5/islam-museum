@@ -2,10 +2,11 @@
 id: concept/zij-sabi-moon-eclipse-moments-refined-by-iteration
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/zij-sabi-moon-eclipse-moments-refined-by-iteration.md}
 ---
-## The repeated step
-Once the corrected moments are known the steps are repeated. The latitude motion for both moments is taken, the Moon's latitude is subtracted from it, and the difference between the half-radii and the latitude is found. The result is divided by the Moon's motion to give a corrected time. When the second and third differences agree the moments are right; if not, a fraction of an hour is added or taken away and the comparison is repeated until the place is correct. {cite:zij-sabi-nallino-byblion pp.153-154}
+## Langkah berulang
+Setelah momen yang dikoreksi diketahui, langkah-langkah tersebut diulang. Gerak lintang dari kedua momen diambil, lintang bulan dikurangi, dan perbedaan antara jari-jari dan lintang ditemukan. Hasilnya dibagi dengan gerakan bulan untuk memberikan waktu yang dikoreksi. Ketika perbedaan kedua dan ketiga sepakat bahwa momen-momen tersebut benar; jika tidak, sebagian jam dijumlahkan atau dikurangi, dan perbandingan diulang hingga posisi benar. {cite:zij-sabi-nallino-byblion pp.153-154}
 
-## What the repetition is for
-The text says that the difference between the three parallaxes is corrected by the table and that additions and subtractions are reckoned in the hour, a sixth and a half-sixth. This is all detail on the previous step. {cite:zij-sabi-nallino-byblion pp.153-154}
+## Apa tujuan pengulangan?
+Teks mengatakan bahwa selisih antara tiga perbedaan teoritikus tersebut dikoreksi oleh tabel, dan bahwa penjumlahan serta pengurangan dihitung dalam jam, yaitu satu per enam setengah. Semua ini dijelaskan secara rinci pada langkah sebelumnya. {cite:zij-sabi-nallino-byblion pp.153-154}

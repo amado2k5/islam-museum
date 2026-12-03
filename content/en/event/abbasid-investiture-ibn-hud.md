@@ -2,12 +2,13 @@
 id: event/abbasid-investiture-ibn-hud
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/abbasid-investiture-ibn-hud.md}
 ---
 ## Overview
-al-Maqqari, in "Nafh al-Tib", reports that Ibn Hud rose against the Almohads, seized al-Andalus, and called for the Abbasid caliph. He mentions that most rulers of that time acknowledged his authority. {cite:nafh-tib-maqqari p. 319-321}
+Al-Maqri menyebutkan dalam "Nafh al-Tib" bahwa Ibn Hud memberontak melawan Almohad, merebut al-Andalus, dan memanggil khalifah Abbasiyah. Disebutkan bahwa sebagian besar penguasa pada masa itu mengakui otoritasnya. {cite:nafh-tib-maqqari p. 319-321}
 
-## The letter of appointment and congratulation
-An Abbasid letter from Baghdad, granting Ibn Hud the governorship of al-Andalus, reached [[person/ibn-hud-al-judhami|Ibn Hud]]. Abu al-Mutarrif, judge of Shatiba, congratulated him with a letter describing the Abbasid robes of honour and what of them had been displayed to people's eyes. It concludes that the Abbasid state was prayed for in the lands of al-Andalus. {cite:nafh-tib-maqqari p. 319-321}
+## Surat Pengangkatan dan Ucapan Selamat
+Sebuah surat Abbasiyah tiba dari Baghdad yang memberikan Ibn Hud kekuasaan al-Andalus. [[person/ibn-hud-al-judhami|Ibn Hud]]. Abu al-Tarif, hakim Shatibah, mengucapkan selamat kepadanya dengan surat yang menggambarkan jubah kehormatan Abbasiyah dan apa yang telah dilihat mata rakyat di hadapannya. Ia menyimpulkan bahwa negara Abbasiyah sedang dipanggil ke sana di tanah al-Andalus. {cite:nafh-tib-maqqari p. 319-321}
 
-Needs an additional source: the date of about 626 AH is taken from the context of the revolt; the conversion is derived.
+Perlu sumber tambahan: Tanggal sekitar 626 H diambil dari konteks revolusi; konversi itu diturunkan.

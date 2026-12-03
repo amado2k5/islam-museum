@@ -2,10 +2,11 @@
 id: concept/zij-sabi-the-ascendant-from-a-stars-turning
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/zij-sabi-the-ascendant-from-a-stars-turning.md}
 ---
-## Summary
-Al-Battani finds the ascendant by adding the part of the sphere that has turned since the star's rising to the rising times against the part that rises with the star in the clime; with the result he finds the ascendant and midheaven by the earlier procedure. Another way takes the returned arc and subtracts it from the rising times of the part culminating with the star in the right sphere when the star is on the east side, and adds it when on the west. {cite:zij-sabi-nallino-byblion pp.55-56}.
+## Ringkasan
+Selimut naik ditemukan dengan menambahkan bagian bola yang telah terbalik sejak bintang naik ke waktu naik versus bagian yang naik bersama bintang dalam iklim; akibatnya, langit naik dan tengah ditemukan dengan prosedur sebelumnya. Metode lain mengambil busur balik dan menguranginya dari waktu naik ke bagian yang mencapai bintang di bola kanan saat bintang berada di sisi timur, dan menambahkannya saat berada di barat. {cite:zij-sabi-nallino-byblion pp.55-56}.
 
-## What the measurement is for
-This completes the aim with which the chapter began, to derive the ascendant and midheaven from the measurement of a single star without a measurement of the Sun. {cite:zij-sabi-nallino-byblion p.56}.
+## Apa tujuan pengukuran?
+Ini melengkapi tujuan awal bab tersebut, yaitu untuk menurunkan titik tengah naik dan langit dari mengukur satu bintang tanpa mengukur matahari. {cite:zij-sabi-nallino-byblion p.56}.

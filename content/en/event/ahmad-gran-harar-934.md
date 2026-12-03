@@ -2,15 +2,16 @@
 id: event/ahmad-gran-harar-934
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/ahmad-gran-harar-934.md}
 ---
 ## Overview
-"Shadharat al-Dhahab" reports that in 934 AH Imam Ahmad, known as al-Jarad (the Locust), took the city of Harar in the land of Abyssinia. {cite:shadharat-dhahab p. 617}
+"Shadrat al-Dhahab" menyebutkan bahwa pada tahun 934 H, Imam Ahmad, yang dikenal sebagai Locust, merebut kota Harar di Abyssinia. {cite:shadharat-dhahab p. 617}
 
 ## The conquest
-The power of Harar weakened and could not resist him, and Imam Ahmad's standing kept growing. He conquered many lands of Abyssinia and persisted in jihad and raiding. {cite:shadharat-dhahab p. 617}
+Kekuatan Harar melemah dan ia tak mampu melawan, dan posisi Imam Ahmad terus tumbuh. Ia menyerbu banyak wilayah Ethiopia dan melanjutkan jihad serta serangan. {cite:shadharat-dhahab p. 617}
 
-The author adds that it was said his conquests resembled only those of the Companions. This description is attributed to the "Shadharat", not to the museum. {cite:shadharat-dhahab p. 617}
+Penulis menambahkan bahwa dikatakan bahwa penaklukannya hanya mirip dengan para Sahabat. Deskripsi ini dikaitkan dengan "Shadararat" dan bukan museum. {cite:shadharat-dhahab p. 617}
 
 ## Notes
-The Gregorian date is derived from 934 AH, and it needs an additional source.
+Sejarah Gregorian berasal dari tahun 934 H dan memerlukan sumber tambahan.
