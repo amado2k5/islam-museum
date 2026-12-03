@@ -2,17 +2,18 @@
 id: concept/alsagh
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/alsagh.md}
 ---
-## Definition
-Alsagh is one who has a speech defect, a stammer that turns a letter into another, such as r into l or g, or s into th. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3315} Related terms are al-art, one who merges one letter into another, al-thaththa'a, one who repeats the taa, and al-fafa'a, one who repeats the fa. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3315}
+## Definisi
+Kata 'al-sāgh' adalah bahasa seseorang yang memiliki 'lāghā', dan 'al-lāṣṣṭa' adalah pegangan dalam bahasa sampai 'ra' berubah menjadi lama atau ghina, atau 'sīn thā' dan sejenisnya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3315} Kata terkait: 'art', yaitu yang menggabungkan huruf ke dalam huruf; 'thatha' adalah yang mengulang 't'; dan 'fa'a' adalah yang mengulang 'fa'. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3315}
 
-## Rulings
-- The defect is a fault in a prayer leader. The majority count the speaker with the illiterate in leading prayer, so a fluent person may not follow him, but he may lead others with the same defect. Some Malikis and the Hanbali judge al-Qadi hold his leading valid with dislike. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3315}
-- The Shafi'is require, for a speech-defective person to lead another with the same defect, that the defect fall on one word only. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3315}
-- Some jurists forbid following one who swaps one letter for another. Ibn Taymiyya gives two views on swapping the dad. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3315}
-- In a compensation for injury that causes the defect, the diya is reckoned in proportion to the defect; if the injury prevents speech altogether, some jurists hold the full diya due. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3316}
-- The defect may affect divorce, as when a man says "tali" for "talaq" by mistake. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3316}
+## Kesimpulan Keseluruhan
+- 'al-thaqah' adalah atribut yang kurang dari imam dalam shalat. Mayoritas berpendapat bahwa 'al-thaq' dikaitkan dengan orang buta huruf dalam imam, sehingga mencegah orang yang benar mengikutinya, dan diperbolehkan bagi imam untuk memimpin shalat yang sama. Mazhab Maliki, dan hakim dari Hanbali, berpendapat bahwa imamatnya sah, meskipun tidak disukai. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3315}
+- Shafi'i menetapkan bahwa untuk keabsahan imaat sengatan itu, kemiripan lipstik harus dalam satu kata. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3315}
+- Di antara para ahli hukum ada yang melarang meniru al-'althaq, yang menggantikan huruf dengan huruf, dan Ibn Taymiyyah mengatakan kedua arah dengan mengganti 'd'. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3315}
+- Dalam kasus kejahatan yang melibatkan cadel, bagian ligamen dalam uang darah harus diperhatikan, dan menurut beberapa ahli hukum, uang darah penuh harus dibayar jika kejahatan tersebut menghalangi bicara. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3316}
+- Tamparan dalam perceraian, seperti suami berkata kepada istrinya, "Kamu bersinar" bukan "bercerai." {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3316}
 
-## See also
-The entry on compulsion (إكراه) is cross-referenced for the term إلجاء. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3316}
+## lihat
+(Refuge) Lihat: (paksaan). {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3316}

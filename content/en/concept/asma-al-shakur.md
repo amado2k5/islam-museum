@@ -2,14 +2,18 @@
 id: concept/asma-al-shakur
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/asma-al-shakur.md}
 ---
 
-## Overview
-ash-Shakur — The Appreciative. It is name number 35 in the enumeration of God's most beautiful names in the hadith of Abu Hurayra at al-Tirmidhi {cite:jami-al-tirmidhi}; Ibn Qayyim al-Jawziyya devoted a chapter of Jala' al-Afham to explaining these names {cite:jala-afham-ibn-qayyim}.
+## Ringkasan
+Al-Shakur: orang yang membalas sedikit dengan banyak. Ini adalah nama ke-35 dalam daftar Nama Terindah Allah, yang disebutkan dalam hadis Abu Huraira oleh Al-Tirmidhi. {cite:jami-al-tirmidhi}; Ibn Qayyim al-Jawziyyah mendedikasikan sebuah bab untuk menjelaskan nama-nama ini dalam klarifikasi pemahaman {cite:jala-afham-ibn-qayyim}.
 
 ## In the Qur'an
-The name occurs in the Qur'an, among them: [[passage/quran-34-13|34:13]].
+Nama ini muncul dalam ayat-ayat, termasuk: [[passage/quran-34-13|34:13]].
 
-## In the Sunna
-Abu Hurayra reports: 'God has ninety-nine names — a hundred less one; whoever enumerates them enters Paradise' {cite:sahih-muslim}.
+## Per tahun
+Disebutkan dalam hadits Abu Huraira: "Sesungguhnya, Allah memiliki sembilan puluh sembilan nama, seratus kecuali satu; siapa pun yang menyebutkannya akan masuk Surga." {cite:sahih-muslim}.
+
+## In the Encyclopedia of Islamic Content
+Kartu ini mendefinisikan nama "Al-Shakur" sebagai orang yang berterima kasih atas perbuatan kecil, memberi hadiah yang melimpah dan mengampuni banyak kesalahan. Kartu ini mengutip dari Al-Khattabi, Ibn Taymiyyah, dan Ibn Al-Qayyim, yang menyatakan bahwa nama ini termasuk nama yang mapan dari Allah Yang Maha Kuasa, meskipun sebagian besar penulis tentang Nama-nama Indah menyebutkannya {cite:islamenc 104/1595}.

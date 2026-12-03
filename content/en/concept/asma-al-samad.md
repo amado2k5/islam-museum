@@ -1,16 +1,19 @@
 ---
 id: concept/asma-al-samad
 lang: en
-source_lang: id
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-en-2026-12-02, source: content/id/concept/asma-al-samad.md}
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/asma-al-samad.md}
 ---
 
-## Summary
-As-Samad: which is meant in the completeness of His attributes. This is the number 68 in the list of the Most Beautiful Names of Allah, as mentioned in the hadith of Abu Huraira by Al-Tirmidhi {cite:jami-al-tirmidhi}; Ibn Qayyim al-Jawziyyah dedicates a chapter to explaining these names in Jala al-Afham {cite:jala-afham-ibn-qayyim}.
+## Ringkasan
+As-Samad: Dia yang merujuk pada kesempurnaan sifat-sifat-Nya. Ini adalah angka 68 dalam daftar nama-nama terindah Allah, seperti yang disebutkan dalam hadits Abu Huraira dari Al-Tirmidhi {cite:jami-al-tirmidhi}; Ibn Qayyim al-Jawziyyah mendedikasikan satu bab untuk menjelaskan nama-nama ini dalam Jalal al-Afham {cite:jala-afham-ibn-qayyim}.
 
 ## In the Qur'an
-This name appears in verses, including: [[passage/quran-112-2|2:112]].
+Nama ini muncul dalam ayat-ayat, termasuk: [[passage/quran-112-2|2:112]].
 
-## Per year
-He is narrated in the hadith of Abu Huraira: "Indeed, Allah has ninety-nine names, one hundred except one; whoever mentions them will enter Paradise." {cite:sahih-muslim}.
+## Per tahun
+Mereka menceritakan dalam hadits Abu Harira: "Allah memiliki sembilan puluh sembilan nama, seratus kecuali satu; dan siapa pun yang mengingatnya akan masuk Surga." {cite:sahih-muslim}.
+
+## In the Encyclopedia of Islamic Content
+Kartu tersebut mendefinisikan nama 'As-Samad' sebagai Guru Sempurna dan Agung, yang menjadi tempat semua makhluk bergantung pada setiap kebutuhan karena keinginan dan kekaguman. Kartu ini mengutip Ibn Taymiyyah, Ibn al-Qayyim, dan Sa'di tentang maknanya, menyatakan bahwa ia termasuk di antara nama-nama yang mapan dari Allah Yang Maha Kuasa, meskipun sebagian besar penulis tentang Nama-nama Terindah menyebutnya {cite:islamenc 104/1555}.

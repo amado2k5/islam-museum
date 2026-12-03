@@ -2,17 +2,18 @@
 id: concept/bahman
 lang: en
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/bahman.md}
 ---
 
 ## Nature and selection
-Dried, twisted and wrinkled woody pieces of root, in two kinds, white and red {cite:canon-ibn-sina-print-v1 p.387}. The heading is damaged in the scan, and the drug is identified from the editor's note, which likens it to a thick radish root cut and dried before use {cite:canon-ibn-sina-print-v1 p.388}.
+Stek akar kayu kering, terpelintir, dan berkerut dengan dua jenis, putih dan merah {cite:canon-ibn-sina-print-v1 p.387}. Alamatnya rusak dalam pemindaian, dan obat tersebut diidentifikasi dari catatan editor yang menyerupai akar lobak tebal yang dipotong dan dikeringkan sebelum digunakan {cite:canon-ibn-sina-print-v1 p.388}.
 
 ## Temperament and actions
-Hot and dry in the second degree {cite:canon-ibn-sina-print-v1 p.387}. It fattens {cite:canon-ibn-sina-print-v1 p.387}.
+Kelas dua panas dan kering {cite:canon-ibn-sina-print-v1 p.387}. meningkatkan obesitas {cite:canon-ibn-sina-print-v1 p.387}.
 
 ## Uses by organ
-Chest: it strengthens the heart very much and helps palpitation {cite:canon-ibn-sina-print-v1 p.387}. Excretory organs: the book says it increases semen clearly. This is the book's statement on sexual vigour and is recorded as written {cite:canon-ibn-sina-print-v1 p.387}.
+Dada: Memperkuat jantung secara signifikan dan membantu mengatasi palpitasi {cite:canon-ibn-sina-print-v1 p.387}. Excrete: Buku itu jelas mengatakan bahwa itu meningkatkan sperma. Ini adalah pernyataan buku tentang potensi seksual dan tercatat seperti yang tertulis {cite:canon-ibn-sina-print-v1 p.387}.
 
-## Substitutes
-Its substitute is one of the same kind, and the book also names a second substitute, the todari. The proportions are not given here {cite:canon-ibn-sina-print-v1 p.387}.
+## Pemain Cadangan
+Alternatifnya sejenis, karena buku menyebutkan alternatif kedua, yaitu Todari. Garis keturunan tidak disebutkan di sini {cite:canon-ibn-sina-print-v1 p.387}.

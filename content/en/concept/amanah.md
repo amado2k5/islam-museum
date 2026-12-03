@@ -2,67 +2,68 @@
 id: concept/amanah
 lang: en
 source_lang: ar
-translators: ["Claude (Haiku 5.5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/amanah.md}
 ---
-## Summary
-On the debt verse, Sha'rawi sets trust between taking on an obligation and discharging it. He holds that faith preserves trust, but cannot guarantee the circumstances of repayment, so documentation helps {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1225} {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1226}.
+## Ringkasan
+Al-Shaarawi menyajikan kepercayaan dalam ayat agama antara ketahanan dan pelaksanaan, dan percaya bahwa iman menjaga kepercayaan tetapi tidak menjamin kondisi pelaksanaan, sehingga dokumentasi menjadi bantuan. {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1225} {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1226}.
 
-## Pledge and trust
-He says a pledge taken during travel is a safeguard like writing and witnessing at home, and that trust does not abolish generosity and giving {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1225}.
+## Hipotek dan Trust
+Al-Shaarawi menyebutkan bahwa hipotek yang diterima selama perjalanan adalah bentuk perlindungan seperti menulis dan menyatakan status tinggal, dan bahwa kepercayaan tidak menghilangkan kesatria dan altruisme {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1225}.
 
-## The trust offered
-He reads the trust offered to the heavens, the earth and the mountains as the power of choice. They refused to carry it because they are subjected, and the human bore it with his capacity to choose, and is wrongdoing and ignorant if he fails in it {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1226} {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1227}.
+## Sekretariat yang Ditampilkan
+Al-Shaarawi menjelaskan kepercayaan yang diberikan kepada langit, bumi, dan gunung sebagai kehendak bebas. Ia bersikeras agar mereka memikulnya karena mereka subjektif, dan manusia membawanya dengan sepenuh kemampuan memilih, yang tidak adil dan bodoh jika tidak terpenuhi. {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1226} {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1227}.
 
 ## Not yet checked
-This reading of the Al-Ahzab verse is Sha'rawi's and has not been checked against the tafsir books. The academic view and any non-Sunni view have not been checked.
+Interpretasi Ayat al-Ahzab ini dibaca oleh Al-Shaarawi, dan belum pernah diulas dalam buku tafsir, opini akademis, atau siapa pun selain Ahl al-Sunnah.
 
-## From the series Al Fawzu Al Moubeen
+## Dari rangkaian kemenangan jelas
 
-The Sheikh says that the Prophet loved the fulfilment of trusts, and that the first of them is keeping secrets; he illustrates this with money left with a friend and returned on time {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep02 00:22:00}. He lists the forms of trust in the eye, the ear, the sight and the tongue, and asks whether a Muslim has kept what he was charged with: prayer, zakat, gentleness towards Muslims, kindness to the young and respect for scholars {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep02 00:25:00}. He extends trust to action, word, gatherings and lowering the gaze, and mentions a hadith describing the people of Paradise as chaste and gentle, without naming its narrator {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep02 00:26:30}. He holds that precision with public money is a form of fulfilling trust, and that word, glance, gathering, honour, homes, religion and the Qur'an are all trusts {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep02 00:29:30}.
+Sheikh mengatakan bahwa Nabi senang memenuhi perjanjian, dan yang pertama adalah menyimpan rahasia. Ia memberikan contoh uang yang dipercayakan kepada seorang teman yang dikembalikan pada waktu yang ditentukan {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep02 00:22:00}. Ia menyebutkan bentuk-bentuk kepercayaan pada mata, pendengaran, penglihatan, dan lidah, serta bertanya apakah seorang Muslim telah memenuhi kewajiban shalat, zakat, kebaikan kepada Muslim, belas kasih kepada kaum muda, dan penghormatan kepada para ulama {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep02 00:25:00}. Ia memperluas kepercayaan pada tindakan, kata-kata, pertemuan, dan menundukkan pandangan, serta menyebutkan hadits yang menggambarkan umat Surga sebagai kesucian dan kelembutan, tanpa menyebutkan naratornya {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep02 00:26:30}. Ia percaya bahwa akurasi dana publik adalah bagian dari memenuhi kepercayaan, dan bahwa firman, pandangan, dewan, kehormatan, rumah, agama, dan Al-Qur'an adalah amanah {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep02 00:29:30}.
 
-A caller asked whether trust has become spoil. The Sheikh answered that the authentic collections list among the signs of the Hour that trust becomes spoil and zakat a fine, and he mentioned a number of other signs that the recording does not make clear (needs_source: number of signs) {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep02 00:42:00}. He holds that the trust of work and office is spoiled when an employee sees his post as a means of enrichment, and that salvation requires treating trust as a great responsibility {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep02 00:42:30}.
+Salah satu penelepon ditanya apakah trust telah menjadi rampasan, yang dijawab Sheikh bahwa koleksi asli menyebutkan salah satu tanda saat trust menjadi rampasan, dan zakat adalah denda, dan dia menyebutkan beberapa tanda yang tidak jelas dalam rekaman (needs_source: number of signs) {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep02 00:42:00}. Ia percaya bahwa sekretariat menjadi korup ketika karyawan melihat posisinya sebagai sarana pengayaan, dan bahwa bertahan hidup membutuhkan tanggung jawab besar terhadap sekretariat {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep02 00:42:30}.
 
-He lists further forms of trust: word, judgement, office, money, worship, people's secrets, neighbourhood and the manners of the road. He holds that losing them makes a Muslim hostile to non-Muslims because of their religion {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep02 00:43:00}. He says that people of the dhimma have rights and duties, and that treating trust as spoil pushes away from faith, while fulfilling it, by keeping secrets and otherwise, is beloved to God (needs_source: figures garbled) {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep02 00:44:30}. He concludes that trust is a burden and a charge, not spoil {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep02 00:47:30}.
+Ia menyebutkan bentuk kepercayaan lain: ucapan, pemerintahan, fungsi, kekayaan, ibadah, rahasia masyarakat, lingkungan sekitar, dan etika jalan, dan percaya bahwa mengabaikannya membuat Muslim menjadi bermusuhan terhadap non-Muslim karena agama mereka {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep02 00:43:00}. Ia mengatakan bahwa umat perjanjian memiliki hak dan kewajiban, dan bahwa menganggap kepercayaan sebagai keuntungan menjauhkan diri dari iman, dan memenuhinya dengan menyimpan rahasia dan hal-hal lain adalah hal yang dicintai Allah (needs_source: figures garbled) {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep02 00:44:30}. Ia menyimpulkan bahwa trust itu adalah denda dan penugasan, bukan rampasan. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep02 00:47:30}.
 
-He says that money and self are a trust held by a person; he asks who wastes them on the forbidden, such as drugs and sins, and calls for spending God's bounty in obedience {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep10 00:10:30}. He transmits a saying attributed to Abu Dhar, that people were like a rose with no thorn and then became thorns with no rose, and criticises the disorder and decline of manners he sees in markets and malls (needs_source: saying-attributed-unsourced) {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep07 00:47:00}.
+Sheikh percaya bahwa kekayaan dan kehidupan adalah kepercayaan bagi manusia, sehingga ia mempertanyakan mereka yang menyia-nyiakan kekayaan itu untuk hal-hal terlarang seperti narkoba dan dosa, serta menyerukan agar berkat diarahkan menjadi ketaatan kepada Tuhan {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep10 00:10:30}. Ia mengutip pepatah yang dikaitkan dengan Abu Dharr: bahwa manusia seperti mawar tanpa duri, lalu menjadi duri tanpa mawar. Ia mengkritik apa yang ia lihat sebagai kekacauan dan moral yang menurun di pasar dan mal (needs_source: saying-attributed-unsourced) {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep07 00:47:00}.
 
 :::perspectives
-- **Sunni view: not yet sourced**: not yet sourced.
-- **speaker's view (Omar Abdelkafy)**: He says that losing trust makes a Muslim hostile to non-Muslims because of their religion, and that people of the dhimma have rights and duties {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep02 00:43:00} {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep02 00:44:30}.
-- **academic view: not yet sourced**: not yet sourced.
-- **other view: not yet sourced**: not yet sourced.
+- **Ahl al-Sunnah: Belum disebutkan sumbernya**: Belum diatribusikan.
+- **Pandangan pembicara (Omar Abdelkafy)**: Sheikh percaya bahwa membuang-buang kepercayaan menyebabkan seorang Muslim menjadi bermusuhan terhadap non-Muslim karena agama mereka, dan mengatakan bahwa orang-orang dhimmi memiliki hak dan kewajiban {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep02 00:43:00} {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep02 00:44:30}.
+- **Pandangan akademik: belum ditentukan**: لم يُنسب بعد.
+- **Tampilan lain: belum ditentukan sumber**: لم يُنسب بعد.
 :::
 
-## From the series Al Naba Al Safi: speech as a trust
-The Sheikh cites a saying that a single word can weigh a person down or lift him up, and treats speech as a trust that is weighed. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:00:30}
-He warns that the tongue can bring its owner to ruin, and he treats false witness and false oaths as grave. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep03 00:18:00}
+## Dari seri Pure Spring: The Word is a Trust
+Sheikh menyebutkan hadits di mana satu kata dapat membebani atau membuat pemiliknya tertekan, menjadikan ucapan sebagai kepercayaan yang berbobot. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:00:30}
+Ia memperingatkan bahwa lidah dapat membawa kehancuran bagi pemiliknya dan memuliakan kesaksian palsu serta sumpah palsu. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep03 00:18:00}
 
-## Secrets, homes and gatherings
-The Sheikh cites a saying that among the gravest betrayals is a spouse telling the other's private matters to outsiders, and he says that this applies to husbands as much as to wives. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep09 00:22:00}
-He holds that homes and gatherings have their secrets, and that a person should not carry the news of a gathering outside it. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep09 00:23:00}
-He advises a husband to guard his wife's secrets and honour, and to be cheerful at home rather than frowning over his work. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep15 00:21:30}
-He says that what is shared in a gathering is a trust, and that only useful knowledge may be repeated. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep20 00:07:30}
-He cites a saying that among the greatest betrayals is a husband confiding a secret to his wife and her spreading it, and he gives the wives of Noah and Lot as examples of betraying secrets. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep20 00:08:00}
-The speaker's view is that people should be left to worship God and live as they choose, and that interrogating people about their private matters pushes them to lie. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep20 00:09:30}
+## Rahasia, Rumah, dan Pertemuan
+Sang Sheikh menyebutkan hadits di mana salah satu pengkhianatan paling berat adalah salah satu pasangan mengungkapkan rahasia yang lain kepada yang lain, dan ia mengatakan hal ini berlaku untuk suami sama seperti halnya istri. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep09 00:22:00}
+Ia percaya bahwa rumah dan pertemuan memiliki rahasia, dan seseorang tidak boleh menyebarkan berita tentang pertemuan tersebut di luar rumah tersebut. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep09 00:23:00}
+Suami disarankan untuk menjaga rahasia dan kehormatan istrinya, bersikap ceria di rumah, dan tidak mengerutkan dahi karena pekerjaannya. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep15 00:21:30}
+Ia mengatakan bahwa apa yang dikatakan di dewan adalah sebuah trust, dan apa yang dikembalikan darinya hanyalah apa yang berisi pengetahuan yang berguna. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep20 00:07:30}
+Disebutkan dalam hadits bahwa salah satu pengkhianatan terbesar adalah seorang suami diam-diam mengungkapkan rahasia kepada istrinya, dan ia mengutip istri Nuh dan Lot sebagai contoh mengungkapkan rahasia. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep20 00:08:00}
+Sheikh percaya bahwa orang-orang dibiarkan menyembah Tuhan dan hidup sesuai keinginan mereka, dan bahwa menyelidiki rahasia mereka mendorong mereka untuk berbohong. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep20 00:09:30}
 
-## Trust in office
-The Sheikh recounts that Umar sent away a man who sought office, and later found him on all fours with his children on his back. Umar said that one who is not merciful at home cannot be merciful to the public (needs_source: the anecdote is not sourced in the recording). {cite:assabile-omar-abdelkafy al-naba-al-safi/ep02 00:05:30}
-He recounts that Umar ibn Abd al-Aziz, on taking office, asked people not to praise him or approach him with flattery. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep20 00:13:00}
-He says that zakat is a duty, that the trust also covers office and administration, and that a manager is answerable for those under him. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep20 00:12:30}
-He says that blessings and office depart from rulers who do not fear God or who use their position for their own gain, and that the rights of the weak must be restored. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep20 00:14:30}
-He cites a saying that the loss of trust is a sign of the Hour, and says that trust is wider than the keeping of money. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep20 00:03:00}
-He recounts a saying about one who lost his trust and is thrown into a pit of the Fire at the bridge. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep20 00:17:00}
-He says that provision comes from God and not from a department or a salary office, and cites a verse (sura not named) that provision is in heaven. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep23 00:18:00}
-The speaker's view is that the trust of the media is among the greatest trusts. Those who run it should invite people who keep nations safe, avoid stirring up sects, and unite rather than divide. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:40:00}
+## Sekretariat di Negara
+Sheikh menceritakan bahwa Umar menolak seorang pria yang meminta perwalian, tetapi kemudian menemukannya di rumah empat dengan anak-anaknya di punggungnya, mengatakan bahwa siapa pun yang tidak menunjukkan belas kasihan di rumahnya tidak memiliki belas kasihan kepada orang yang berada dalam pengawasannya ⁦(needs_source: الحكاية لم تُسند في التسجيل)⁩. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep02 00:05:30}
+Disebutkan bahwa ketika Umar ibn Abd al-Aziz menjabat, ia meminta orang untuk tidak memujinya atau mendekatinya dengan penuh pujian. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep20 00:13:00}
+Ia mengatakan bahwa zakat adalah kewajiban, bahwa sekretariat mencakup otoritas dan administrasi, dan bahwa manajer bertanggung jawab atas mereka yang berada di bawah asuhannya. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep20 00:12:30}
+Ia mengatakan bahwa berkat dan kepemimpinan dicabut dari penguasa yang tidak takut kepada Tuhan atau menggunakan posisi mereka untuk kepentingan sendiri, dan hak-hak orang lemah harus dipenuhi. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep20 00:14:30}
+Baru-baru ini dia menyebutkan bahwa kehilangan kepercayaan adalah tanda saat ini, dan dia mengatakan bahwa kepercayaan itu lebih luas daripada sekadar mempertahankan uang. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep20 00:03:00}
+Ada sebuah hadits tentang seseorang yang kehilangan kepercayaan dan jatuh ke dalam lubang api dekat jembatan. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep20 00:17:00}
+Ia mengatakan bahwa makanan berasal dari Allah, bukan dari jabatan gaji atau jabatan, dengan mengutip ayat (tanpa menyebutkan surat) yang menunjukkan bahwa makanan ada di langit. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep23 00:18:00}
+Sheikh percaya bahwa kepercayaan media adalah salah satu kepercayaan terbesar, dan mereka yang bertanggung jawab harus mengajak mereka yang melindungi tanah air, menghindari menimbulkan perpecahan, dan bersatu daripada terpecah. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:40:00}
 
-## Trust in worship
-He cites a verse (sura not named) about the trust offered to the heavens, the earth and the mountains, which declined to carry it, and which humans took up. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep20 00:03:30}
-He explains the trust as worship of God, by keeping His commands and avoiding His prohibitions, and says that the heavens and the earth said they came in obedience without being ordered. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep20 00:04:00}
-He says that acts of worship such as ablution and humility in prayer are trusts. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep20 00:05:00}
+## Kepercayaan dalam Ibadah
+Sheikh mengutip ayat tersebut (tanpa menyebutkan surah) mengenai penyerahan kepercayaan kepada langit, bumi, dan gunung, tetapi ia bersikeras agar manusia memikulnya dan manusia yang memikulnya. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep20 00:03:30}
+Ia menafsirkan kepercayaan sebagai penyembahan kepada Allah dengan menaati perintah-Nya dan menghindari larangan-Nya, serta mengatakan bahwa langit dan bumi berkata mereka datang dengan sukarela tanpa diperintah. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep20 00:04:00}
+Ia percaya bahwa tindakan ibadah, seperti kemurnian dan kerendahan hati dalam doa, adalah kepercayaan. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep20 00:05:00}
 
-## Trust of self and property
-He says that the believer is responsible for upholding and practising his religion, and that everything given to him is a trust. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep12 00:08:00}
-He says that when God takes a part of the body, the believer who sees the owner's right to take should not grieve. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep12 00:08:30}
-He cites a saying that a people who do not keep God's blessings close will lose them, and that once lost they rarely return. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep16 00:16:00}
-He says that keeping people's money, secrets and honour makes a person safe, and that a Muslim is one from whose tongue and hands people are safe. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep20 00:17:30}
-He recounts that Jabir's wife returned a deposit to its owners the same morning, and he praises her faith (needs_source: the story is not sourced in the recording, and part of the account is unclear). {cite:assabile-omar-abdelkafy al-naba-al-safi/ep24 00:18:00}
+## Kejujuran dalam diri sendiri dan uang
+Sheikh mengatakan bahwa orang beriman bertanggung jawab untuk melestarikan dan mendirikan agamanya, dan bahwa segala sesuatu yang diberikan kepadanya adalah sebuah kepercayaan. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep12 00:08:00}
+Ia berkata: Jika Allah mengambil sesuatu dari tubuh, orang percaya yang melihat hak pemilik untuk mengambil tidak berduka. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep12 00:08:30}
+Disebutkan dalam hadits bahwa mereka yang tidak menyimpan berkah Tuhan bersamanya kehilangan berkat itu, dan apa yang hilang jarang kembali. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep16 00:16:00}
+Ia mengatakan bahwa menjaga kepercayaan orang terhadap kekayaan, rahasia, dan kehormatan membuat seseorang aman, dan bahwa Muslim adalah orang yang lidah dan tangannya aman. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep20 00:17:30}
+Dikatakan bahwa istri Jaber mengembalikan deposit kepada pemiliknya pagi itu juga, dan ia memuji imannya ⁦(needs_source: القصة لم تُسند في التسجيل، وجزء من الرواية غير واضح)⁩. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep24 00:18:00}

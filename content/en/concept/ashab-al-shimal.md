@@ -2,7 +2,8 @@
 id: concept/ashab-al-shimal
 lang: en
 source_lang: ar
-translators: [Devin (SWE-2 Flash), draft translation]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/ashab-al-shimal.md}
 ---
-## Summary
-The People of the Left are mentioned in Qur'an and Sunnah as those given their book in their left hands on the Day of Resurrection, entering fire. They are among the people of fire, whom God is not pleased with, who disbelieved and did evil deeds.
+## Ringkasan
+Orang-orang Utara disebutkan dalam Al-Qur'an dan Sunnah: mereka yang akan diberikan Kitab Suci dengan lipatan kiri pada Hari Kebangkitan, mereka akan masuk ke dalam Api. Disebutkan bahwa Kitab mereka akan dibawa kepada mereka dengan tangan kiri sementara mereka akan masuk ke dalam Api. Disebutkan bahwa Orang-orang Utara termasuk di antara umat Api, bahwa Allah tidak berkenan kepada mereka, dan bahwa mereka termasuk di antara mereka yang kafir dan berbuat jahat. {cite:tanzil-quran} {cite:sahih-al-bukhari} {cite:sahih-muslim}

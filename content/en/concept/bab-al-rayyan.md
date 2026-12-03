@@ -2,11 +2,12 @@
 id: concept/bab-al-rayyan
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/bab-al-rayyan.md}
 ---
 
 ## Overview
-Bab al-Rayyan is one of the eight gates of Paradise, reserved by God for the fasting, whom no one rivals through it. It is named from al-rayy — satiety of drink, the opposite of thirst — a pointer to the fasters' thirst in this world {cite:sharh-sahih-muslim-al-nawawi}.
+Bab al-Rayan adalah salah satu dari delapan gerbang sebuah komite yang ditunjuk oleh Tuhan untuk berpuasa, dan tidak ada yang bisa bersaing dengannya melalui komite tersebut. Nama ini disebut 'Ra'i' — yang berarti kenyang untuk minum, berbeda dengan kehausan — merujuk pada dahaga mereka yang berpuasa di dunia ini {cite:sharh-sahih-muslim-al-nawawi}.
 
-## In the Sunnah
-In the two Sahihs, from Sahl ibn Sa'd, the Prophet said: «In Paradise there is a gate called al-Rayyan; the fasting enter through it on the Day of Resurrection and none but they enter it. It is said: where are the fasting? They rise, and none but they enter; when they have entered, it is shut and none enters after them» {cite:sahih-al-bukhari}.
+## Per tahun
+Dalam dua Sahih, dari Sahl ibn Sa'd, Nabi berkata: "Di Surga, ada sebuah gerbang bernama Al-Rayyan; puasa masuk pada Hari Kebangkitan, dan hanya mereka yang masuk. Dia berkata: Di mana puasa? Mereka naik, dan hanya mereka yang masuk; dan ketika mereka masuk, pintu itu tertutup dan tidak ada yang masuk setelah mereka." {cite:sahih-al-bukhari}.

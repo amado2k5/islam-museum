@@ -2,19 +2,20 @@
 id: concept/azmat-al-thaqafa-al-shabab
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/azmat-al-thaqafa-al-shabab.md}
 ---
 
-# The youth cultural crisis
+# Krisis budaya di kalangan pemuda
 
-## The episode and the votes
-The 'Al-Wasatiyya' episode debated the youth cultural crisis — whether there is a real decline and whether satellites and the internet caused it {cite:assabile-tareq-al-suwaidan al-wassitiya/ep18 00:01:00} {cite:assabile-tareq-al-suwaidan al-wassitiya/ep18 00:01:30}. Seventy-one percent voted that the youth suffer a real cultural crisis; {cite:assabile-tareq-al-suwaidan al-wassitiya/ep18 00:06:00} and they split on the tools' effect: 47% saw culture weakened after satellites and the internet, 43% saw it improved {cite:assabile-tareq-al-suwaidan al-wassitiya/ep18 00:35:30}.
+## Episode dan pemungutan suara
+Episode "Moderation" membahas krisis budaya di kalangan pemuda — apakah ada penurunan nyata dan apakah saluran satelit serta internet menyebabkannya. {cite:assabile-tareq-al-suwaidan al-wassitiya/ep18 00:01:00} {cite:assabile-tareq-al-suwaidan al-wassitiya/ep18 00:01:30}. 71% memilih bahwa kaum muda sedang mengalami krisis budaya yang nyata; {cite:assabile-tareq-al-suwaidan al-wassitiya/ep18 00:06:00} Mereka dibagi berdasarkan alat: 47% percaya budaya melemah setelah saluran satelit dan internet, dan 43% melihatnya membaik {cite:assabile-tareq-al-suwaidan al-wassitiya/ep18 00:35:30}.
 
-## Figures on reading and screens
-From the episode's figures: only 4% of girls read books against 96% magazines (a Saudi study); {cite:assabile-tareq-al-suwaidan al-wassitiya/ep18 00:31:30} and the youth spend 3-4 hours before television and another 3-4 before the internet — 6-8 hours daily {cite:assabile-tareq-al-suwaidan al-wassitiya/ep18 00:39:30}.
+## Membaca angka dan layar
+Dari angka episode: hanya 4% anak perempuan yang membaca buku dibandingkan 96% majalah (studi dari Arab Saudi); {cite:assabile-tareq-al-suwaidan al-wassitiya/ep18 00:31:30} Anak muda menghabiskan 3-4 jam di depan TV dan 3-4 jam di depan internet — 6-8 jam setiap hari {cite:assabile-tareq-al-suwaidan al-wassitiya/ep18 00:39:30}.
 
-## The tools are the symptom, not the cause
-Panelists held that satellites and the internet are tools that reveal the crisis rather than make it, and the real question is 'which culture do we want?' across the domains of faith, the material, thought and society {cite:assabile-tareq-al-suwaidan al-wassitiya/ep18 00:41:30} {cite:assabile-tareq-al-suwaidan al-wassitiya/ep18 00:42:00}. They stressed the entertainment novel is a legitimate gateway to habituating youth to reading {cite:assabile-tareq-al-suwaidan al-wassitiya/ep18 00:31:00}.
+## Cara adalah kontradiktif, bukan cacat
+Para narasumber melihat bahwa saluran satelit dan internet adalah alat yang mengungkap krisis, bukan menciptakannya, dan pertanyaan sebenarnya adalah, "Budaya seperti apa yang kita inginkan?" di bidang iman, materialisme, pemikiran, dan masyarakat {cite:assabile-tareq-al-suwaidan al-wassitiya/ep18 00:41:30} {cite:assabile-tareq-al-suwaidan al-wassitiya/ep18 00:42:00}. Mereka menekankan bahwa novel yang menghibur ini adalah pendekatan yang sah untuk menanamkan kecintaan pada anak muda dalam membaca {cite:assabile-tareq-al-suwaidan al-wassitiya/ep18 00:31:00}.
 
-## Reform starts with education
-Thirty percent voted for reforming the education system and its institutions — teacher, material, the hidden curriculum and the student — against only 7% for the intellectuals and thinkers {cite:assabile-tareq-al-suwaidan al-wassitiya/ep18 00:51:30} {cite:assabile-tareq-al-suwaidan al-wassitiya/ep18 00:59:00}.
+## Reformasi dimulai dengan pendidikan
+30% memilih untuk reformasi sistem pendidikan dan institusinya — guru, mata pelajaran, kurikulum tersembunyi, dan siswa — dibandingkan hanya 7% untuk intelektual dan pemikir {cite:assabile-tareq-al-suwaidan al-wassitiya/ep18 00:51:30} {cite:assabile-tareq-al-suwaidan al-wassitiya/ep18 00:59:00}.
