@@ -1,0 +1,68 @@
+name: Sync Neo4j from git
+
+# Keeps the Neo4j projection in step with the graph in git (docs/engineering/93-neo4j-graph-api.md).
+#
+# By hand (Actions tab, "Run workflow"): choose the environment (uat or production), the mode and the commit.
+# Production is synced only this way, by the founder, normally right after a production deploy of the site and
+# from the same commit, so the graph API never names a record whose page is not live yet.
+#
+# On a push to main that changes the graph (records, the predicate registry, class names, or the sync itself):
+# UAT is synced, incrementally, when the repository variable NEO4J_AUTOSYNC_UAT is "true". The variable is the
+# founder's switch: unset, a push syncs nothing. A sync writes to Neo4j only; it publishes nothing to Cloudflare.
+on:
+  push:
+    branches: [main]
+    paths:
+      - "data/**"
+      - "schema/predicates.yaml"
+      - "i18n/*.yaml"
+      - "scripts/graph/**"
+      - "scripts/build-graph.ts"
+      - "scripts/lib.ts"
+  workflow_dispatch:
+    inputs:
+      environment:
+        description: "Which instance to sync"
+        required: true
+        type: choice
+        options: [uat, production]
+        default: uat
+      mode:
+        description: "incremental: write only what changed. full_reconcile: rewrite every node and edge, and apply the schema."
+        required: true
+        type: choice
+        options: [incremental, full_reconcile]
+        default: incremental
+      ref:
+        description: "The commit, tag or branch to sync from"
+        required: false
+        type: string
+        default: main
+
+permissions:
+  contents: read
+
+# One sync per instance at a time. A newer run waits for the one in flight (a sync is never cut off half way), and
+# GitHub keeps only the newest waiting run, so a burst of pushes ends in one sync of the latest commit.
+concurrency:
+  group: neo4j-sync-${{ github.event_name == 'push' && 'uat' || inputs.environment }}
+  cancel-in-progress: false
+
+jobs:
+  uat-on-push:
+    if: github.event_name == 'push' && vars.NEO4J_AUTOSYNC_UAT == 'true'
+    uses: ./.github/workflows/neo4j-sync-env.yml
+    with:
+      environment: uat
+      mode: incremental
+      ref: ${{ github.sha }}
+    secrets: inherit
+
+  by-hand:
+    if: github.event_name == 'workflow_dispatch'
+    uses: ./.github/workflows/neo4j-sync-env.yml
+    with:
+      environment: ${{ inputs.environment }}
+      mode: ${{ inputs.mode }}
+      ref: ${{ inputs.ref }}
+    secrets: inherit

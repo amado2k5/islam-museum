@@ -210,12 +210,17 @@ export function repoStats(): { commits: number; pulls: number } | null {
   } catch { return null; }
 }
 
-export function compile(): Compiled {
+/**
+ * `prose: false` leaves the prose files unread (every node's `prose` stays empty, and `coverage.proseByLang` counts
+ * nothing). For a reader that needs the records and their edges only: the Neo4j projection (scripts/graph/) is
+ * compiled on every push, and seven languages of prose are most of the compiler's time and memory.
+ */
+export function compile(opts: { prose?: boolean } = {}): Compiled {
   const predicates = loadPredicates();
   const loaded = loadEntities();
   const entities = loaded.map((x) => x.entity);
   const stubs = loadStubs();
-  const prose = loadProse();
+  const prose = opts.prose === false ? [] : loadProse();
   const g = new MultiDirectedGraph();
   const nodes = new Map<string, Node>();
   const dates = gitDates(ROOT, ["data", "content"]);

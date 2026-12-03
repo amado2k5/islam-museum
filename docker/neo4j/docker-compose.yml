@@ -1,0 +1,36 @@
+# Local mirror of the museum's Neo4j projection (docs/engineering/93-neo4j-graph-api.md).
+#
+# The same Neo4j line AuraDB runs (calendar versions), Community edition, with APOC. It costs nothing and holds no
+# secret worth keeping: the password below is a local development value, the ports are bound to this machine only,
+# and the data it holds is the public graph of this repository. Schema changes and the sync are tried here before
+# they reach an Aura instance, and the graph API Worker's tests run against it (workers/graph-api/test).
+#
+#   docker compose -f docker/neo4j/docker-compose.yml up -d --wait
+#   npm run neo4j:sync -- --env-file docker/neo4j/local.env --mode full_reconcile
+#   docker compose -f docker/neo4j/docker-compose.yml down        # add -v to drop the data
+services:
+  neo4j:
+    image: neo4j:2026.10.2-community
+    container_name: islam-museum-neo4j
+    ports:
+      - "127.0.0.1:7474:7474" # HTTP: Browser and the Query API (/db/neo4j/query/v2)
+      - "127.0.0.1:7687:7687" # Bolt
+    environment:
+      NEO4J_AUTH: neo4j/islam-museum-local
+      NEO4J_PLUGINS: '["apoc"]'
+      # Sized like the smallest Aura instance, so a query that is slow here is slow there.
+      NEO4J_server_memory_heap_initial__size: 512m
+      NEO4J_server_memory_heap_max__size: 1G
+      NEO4J_server_memory_pagecache_size: 512m
+      NEO4J_dbms_security_procedures_unrestricted: "apoc.*"
+    volumes:
+      - neo4j-data:/data
+    healthcheck:
+      test: ["CMD-SHELL", "wget -q -O /dev/null http://localhost:7474 || exit 1"]
+      interval: 5s
+      timeout: 5s
+      retries: 40
+      start_period: 20s
+
+volumes:
+  neo4j-data:
