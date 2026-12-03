@@ -2,26 +2,26 @@
 id: person/atif-mian
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/atif-mian.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/atif-mian.md}
 ---
 ## Résumé
-Atif Rehman Mian est un économiste pakistano-américain, né le 28 juin 1975, qui occupe les fonctions de professeur John H. Laporte Jr. de 1967 en économie, politique publique et finance à l'Université de Princeton et directeur du Centre Julis-Rabinowitz pour la politique publique et la finance à la Princeton School of Public and International Affairs. Son travail étudie les liens entre la finance et la macroéconomie. Le Fonds monétaire international l'a désigné en 2014 parmi vingt-cinq jeunes économistes susceptibles de façonner la pensée économique mondiale, et il a reçu une bourse Guggenheim et a été élu membre de la Société d'Économétrie en 2021. {cite:wikipedia-atif-mian-en} {cite:wikidata-atif-mian}
+Atef Rehman est un économiste pakistanais-américain, né le 28 juin 1975, titulaire de la chaire John H. LaPorte Jr. (promotion 1967), professeur d'économie, de politique publique et de finance à l'Université de Princeton, et dirige également le Centre Jules-Rabinovich pour la politique publique et les finances à la Princeton School of Public and International Affairs. Ses recherches étudient la relation entre finance et macroéconomie. En 2014, le Fonds monétaire international l'a sélectionné parmi vingt-cinq jeunes économistes censés façonner la pensée économique mondiale, il a reçu une bourse Guggenheim et a été élu membre de la Société d'Économétrie en 2021. {cite:wikipedia-atif-mian-en} {cite:wikidata-atif-mian}
 
-En septembre 2018, le Premier ministre Imran Khan a nommé Mian — décrit dans le texte de l'article comme « un musulman ahmadi » — au Conseil consultatif économique pakistanais. Des groupes opposés à la représentation gouvernementale des minorités religieuses ont fait campagne contre cette nomination, et il a été invité à démissionner une semaine plus tard. Deux collègues, Asim Ijaz Khwaja et Imran Rasul, ont démissionné du conseil en signe de protestation, et cette destitution a suscité la condamnation des économistes du monde entier, notamment une lettre ouverte signée par des économistes de premier plan et des lauréats du prix Nobel ; The Economist et le Financial Times ont également critiqué cette décision. {cite:wikipedia-atif-mian-en} {cite:wikipedia-atif-mian-ur}
+En septembre 2018, le Premier ministre pakistanais Imran Khan a nommé Mian — que dans l'article qualifie de « musulman ahmadi » — au Conseil consultatif économique pakistanais. Des groupes d'opposition représentant les minorités religieuses au sein du gouvernement ont lancé une campagne contre cette nomination et ont demandé sa démission après une semaine. Deux autres membres, Asim Ijaz Khawaja et Imran Rasool, ont démissionné du conseil en signe de protestation, et des économistes du monde entier ont condamné son renvoi dans une lettre ouverte signée par des économistes éminents et des lauréats du prix Nobel, décision ayant également été critiquée par The Economist et Financial Times. {cite:wikipedia-atif-mian-en} {cite:wikipedia-atif-mian-ur}
 
-## Jeunesse et formation
-Mian est né au Pakistan de parents ahmadis qui étaient médecins gouvernementaux, et il a grandi et reçu la majeure partie de sa première éducation au Pakistan. À dix-sept ans, il a obtenu une bourse au Massachusetts Institute of Technology, où il a commencé en ingénierie puis s'est orienté vers les mathématiques et l'informatique avant de se tourner vers l'économie. Il a obtenu sa licence en 1996, a brièvement fréquenté Princeton, puis est retourné au MIT pour obtenir son doctorat en 2001 avec une thèse sur la banque et la gouvernance. {cite:wikipedia-atif-mian-en}
+## Jeunesse et éducation
+Mian est né au Pakistan de parents ahmadis qui travaillaient comme médecins gouvernementaux, et il a grandi et reçu la majeure partie de sa première éducation au Pakistan. À dix-sept ans, il a obtenu une bourse pour étudier au Massachusetts Institute of Technology, où il a commencé à étudier l'ingénierie puis a poursuivi les études en mathématiques et en informatique avant de finalement choisir l'économie. Il a obtenu sa licence en 1996, s'est brièvement inscrit à Princeton, puis est retourné à l'institut pour obtenir un doctorat en 2001 avec une thèse sur la banque et la gouvernance. {cite:wikipedia-atif-mian-en}
 
 ## Carrière
-Avant Princeton, Mian a enseigné à la Booth School of Business de l'Université de Chicago et à l'Université de Californie à Berkeley. Ses recherches examinent comment la finance et la dette façonnent l'économie réelle, et il est une voix de premier plan sur le rôle de la dette des ménages en période de récession. {cite:wikipedia-atif-mian-en}
+Avant Princeton, Mian a étudié à la Booth School of Business de l'Université de Chicago et à l'Université de Californie à Berkeley. Son travail explore comment la finance et la dette façonnent l'économie réelle, et il est l'une des voix majeures sur le rôle de la dette des ménages en période de récession. {cite:wikipedia-atif-mian-en}
 
-## Écriture
-Avec Amir Sufi, il a écrit House of Debt (University of Chicago Press, 2014), qui soutenait que la Grande Récession était causée par la dette des ménages plutôt que par des banques en faillite, comme l'avaient diagnostiqué les administrations Bush et Obama. Le livre a été présélectionné pour le Financial Times Business Book of the Year et a remporté le prix Gordon J. Laing de l'University of Chicago Press. {cite:wikipedia-atif-mian-en}
+## Ses œuvres
+Il a coécrit avec Amir Sofi le livre House of Debt (University of Chicago Press, 2014), qui soutenait que la Grande Récession était causée par la dette des ménages, et non par les défauts bancaires diagnostiqués par les administrations Bush et Obama. Le livre a été finaliste pour le prix des écrivains économiques de l'année du Financial Times et a remporté le Gordon J. Ling Award de l'University of Chicago Press. {cite:wikipedia-atif-mian-en}
 
 ## Vie personnelle
-Mian a épousé sa femme Ayesha, qu'il connaissait depuis l'enfance, vers 1999 ; ils ont trois enfants. {cite:wikipedia-atif-mian-en}
+Mian s'est marié vers 1999 avec sa femme, Aisha, qu'il connaissait depuis l'enfance, et ils ont trois enfants. {cite:wikipedia-atif-mian-en}
 
 ## Sources
-- Les entités sources définies citées ci-dessus, enregistrées dans `data/source/`.
-- Les révisions de cet article doivent être datées et doivent indiquer la source qui a modifié chaque fait.
+- Les entités sources mentionnées ci-dessus sont listées dans `data/source/`.
+- Cette révision de l'article doit être datée et citer la source qui a modifié chaque incident.

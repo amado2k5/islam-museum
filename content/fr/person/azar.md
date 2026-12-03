@@ -2,12 +2,12 @@
 id: person/azar
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/azar.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/azar.md}
 ---
 
-## Le nom dans le Coran
-Azar est le nom communément accepté du père d'Abraham. Le verset en question (Coran 6:74) montre Abraham dire à son père « Azar » : « Prends-tu les idoles comme dieux ? », et Azar est donc pris comme nom propre en opposition à « père ». Certains commentateurs, conscients que le nom du père était Terah, expliquèrent Azar comme une exclamation de dégoût, un épithète abusif, ou le nom d'une idole. La majorité considérait qu'il s'agissait du nom du père d'Abraham, soit d'un second nom pour Terah, comme Israël l'était pour Jacob, soit d'un titre. Il est de toute façon reconnu comme un mot étranger et listé parmi les mu'arrabat du Coran. {cite:encyclopaedia-of-islam-2 vol. 1 p. 859}
+## Noms dans le Coran
+Azar est le nom communément accepté pour le père d'Abraham. Dans un verset apparenté (Al-An'am 74), Abraham dit à son père « Azar » : Considérez-vous les idoles comme des dieux ? Azar est traité comme un nom spécial, pas comme le mot « père ». Certains commentateurs, sachant que le nom du père est Terah, interprètent Azar comme une exclamation ou une description d'erreur, ou le nom d'une idole. L'opinion dominante est que c'est le nom de mon père Abraham, qu'il s'agisse d'un second nom pour Terah, car Israël est le titre, ou le titre de Jacob. Quoi qu'il en soit, c'est un mot étranger et un nom qui a été immortalisé dans le Coran. {cite:encyclopaedia-of-islam-2 vol. 1 p. 859}
 
-## Son origine probable
-Il ne fait guère de doute qu'il s'agit d'une déformation de l'hébreu Éléazar, nom du fidèle serviteur d'Abraham dans l'histoire de la Genèse, qui, à mesure que l'histoire parvint à Muhammad, fut confondue avec celle de son père. {cite:encyclopaedia-of-islam-2 vol. 1 p. 859}
+## Origines possibles
+Il ne fait aucun doute qu'il s'agit d'une déviation du mot hébreu « Lazare », nom du fidèle serviteur d'Abraham dans l'histoire de la Genèse, qui est venu à Muhammad et a été confus quant au nom de son père. {cite:encyclopaedia-of-islam-2 vol. 1 p. 859}
