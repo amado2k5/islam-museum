@@ -2,24 +2,24 @@
 id: group/kahlan
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/group/kahlan.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/group/kahlan.md}
 ---
 
 ## Résumé
-Kahlan est l'une des deux grandes tribus de [[group/qahtan|Qahtan]], aux côtés [[group/himyar|des Himyar]]. Ses clans les plus connus sont [[group/banu-hamdan|Hamdan]], Anmar, [[group/tayy|Tayy']], [[group/madhhij|Madhhij]], [[group/kinda|Kinda]], [[group/banu-lakhm|Lakhm]], [[group/judham|Judham]], [[group/al-azd|Azd]], les Aws et les Khazraj, ainsi que les fils de Jafna, rois de Syrie {cite:mubarakpuri-raheeq p.16} {cite:muhadarat-tarikh-al-umam-al-islamiyya 1/11-13}
+Les Kahlan sont l'une des deux principales tribus [[group/qahtan|Qahtan]] Avec [[group/himyar|Âne]]; Estomac le plus célèbre [[group/banu-hamdan|Hamedan]] et Anmar ainsi que [[group/tayy|Mauvais]] و [[group/madhhij|Madhya Pradesh]] و [[group/kinda|Un peu comme ça]] و [[group/banu-lakhm|Lakham]] و [[group/judham|Lèpre]] و [[group/al-azd|Azd]] Et Aws, Khazraj, et les fils de Jafna, rois du Levant. {cite:mubarakpuri-raheeq p.16} {cite:muhadarat-tarikh-al-umam-al-islamiyya 1/11-13}.
 
-## Leur départ du Yémen
-Les clans de Kahlan quittèrent le Yémen et se propagèrent à travers la péninsule. La plupart d'entre eux émigrèrent peu avant [[event/flood-of-al-aram|le Déluge d'al-Arim]], lorsque leur commerce échoua {cite:mubarakpuri-raheeq p.16} L'auteur soutient que la rivalité entre les clans de Kahlan et ceux de Himyar conduisit au départ de Kahlan, comme en témoigne le fait que Himyar resta au Yémen tandis que Kahlan partit {cite:mubarakpuri-raheeq p.17}
+## Évacuation du Yémen
+La tribu Kahlan a migré du Yémen et s'est répandue à travers l'île, la majeure partie de sa migration ayant eu lieu avant [[event/flood-of-al-aram|Déluge d'arbres]] Quand leur commerce échoue {cite:mubarakpuri-raheeq p.16}. L'auteur estime que la rivalité entre le clan Kahlan et le clan Himyar a conduit à l'évacuation de Kahlan, comme en témoigne la présence continue de Himyar parallèlement à l'évacuation de Khahlan {cite:mubarakpuri-raheeq p.17}.
 
-## Les quatre groupes d'émigrants
-L'auteur divise les clans émigrés de Kahlan en quatre groupes {cite:mubarakpuri-raheeq p.17} {cite:qalb-jazirat-al-arab p.231-235}:
-- [[group/al-azd|Azd]] : ils émigrèrent sur l'avis de leur chef [[person/imran-ibn-amr|Imran ibn Amr Muzayqiya]], et se dispersèrent après leur voyage. Certains se rendirent au Hijaz et à Médine (Tha'laba et ses fils, les Aws et les Khazraj), d'autres à La Mecque (Harith ibn Amr, qui est Khuza'a), certains à Oman (Imran), d'autres à Tihama (Azd Shanu'a), et certains encore en Syrie (Jafna, père des Ghassanides) {cite:mubarakpuri-raheeq p.17}
-- Lakhm et Judham : parmi les Lakhmis se trouvait Nasr ibn Rabi'a, père des rois Manadhira d'al-Hira {cite:mubarakpuri-raheeq p.17}
-- Banu Tayy' : après l'Azd, ils sont partis vers le nord et ont colonisé les deux montagnes [[place/aja-and-salma|Aja et Salma]] {cite:mubarakpuri-raheeq p.17}
-- Un peu : ils ont colonisé Bahreïn, puis Hadramawt, puis Najd, et là ils ont formé un gouvernement de grande prestige qui a rapidement péri {cite:mubarakpuri-raheeq p.17}
+## Quatre catégories de migrants
+L'auteur divise les migrants issus du clan Kahlan en quatre catégories. {cite:mubarakpuri-raheeq p.17} {cite:qalb-jazirat-al-arab p.231-235}:
+- [[group/al-azd|Azd]]: Ils migrent selon l'avis de leur maître [[person/imran-ibn-amr|Imran bin Amr Mazakiyah]], donc après avoir déménagé au Hijaz et à Médine (Thalabah et ses fils Aws et Khazraj), à La Mecque (Haritha ibn Amr, également connu sous le nom de Khuza'a), à Oman (Imran), à Tihamah (Azd Shanu'ah) et au Levant (Jafna Abu al-Ghassanah) {cite:mubarakpuri-raheeq p.17}.
+- Lakhm et lèpre : Parmi les Lakhmiyyin se trouve Nasr ibn Rabi'ah, le père des rois Nadhira à Al-Hirah. {cite:mubarakpuri-raheeq p.17}.
+- Banu Tayy : Ils ont déménagé vers le nord après Al-Azd et se sont installés sur ces deux montagnes. [[place/aja-and-salma|Viens me dire bonjour.]] {cite:mubarakpuri-raheeq p.17}.
+- Assez petit : Ils s'installèrent à Bahreïn, puis à Hadramout, puis à Najda, et y formèrent un grand gouvernement, qui disparut rapidement {cite:mubarakpuri-raheeq p.17}.
 
-Il ajoute qu'une tribu des Himyar, bien que sa descendance de lui soit contestée, à savoir [[group/qudaa|Qudaa]], a quitté le Yémen et s'est installée dans le désert d'al-Samawa à la lisière de l'Irak {cite:mubarakpuri-raheeq p.17} Il note le large désaccord entre les sources sur les dates et les causes de ces migrations {cite:mubarakpuri-raheeq p.17}
+Il ajouta qu'une tribu de Himyar, qui avait des différends dans leur lignée avec lui, était [[group/qudaa|Quda'a]], il quitta le Yémen et s'installa dans le désert de Samawah, en périphérie de l'Irak {cite:mubarakpuri-raheeq p.17}. Il a souligné des différences significatives dans les sources durant cette période migratoire et leurs causes {cite:mubarakpuri-raheeq p.17}.
 
 ## Pour les jeunes visiteurs
-Kahlan est une grande tribu du Yémen. Ses fils sont partis en émigration, et d'eux sont sorties de nombreuses tribus de Médine, de La Mecque et de Syrie.
+Les Kahlan sont une grande tribu originaire du Yémen ; ses membres ont migré et de nombreuses tribus ont déménagé vers Médine, La Mecque et le Levant.

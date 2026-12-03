@@ -2,11 +2,11 @@
 id: work/thalj-pamuk
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/work/thalj-pamuk.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/work/thalj-pamuk.md}
 ---
-## Vue d'ensemble
-Le roman d'Orhan Pamuk (2004) : le poète Ka revient d'exil dans la ville frontalière de Kars, au milieu d'un coup d'État, d'une pièce de théâtre et d'une enquête sur les suicides de femmes voilées, tandis que la neige recouvre tout. {cite:wikidata}
+## Résumé
+roman Orhan Pamuk (2004) ; le poète revient de son exil à la ville frontalière de Kars au milieu de troubles dramatiques et d'une enquête sur la mort d'une femme voilée qui s'est suicidée, couverte de neige sur tout. {cite:wikidata}
 
-## Héritage
-Parmi les romans les plus politiques de Pamuk, celui-ci interroge la laïcité et l'islam dans la Turquie moderne, deux ans avant l'obtention du prix Nobel. {cite:wikidata}
+## Impact
+L'un des romans les plus politiquement chargés de Pamuk est qu'il aborde la laïcité et l'islam dans la Turquie moderne deux ans avant le prix Nobel. {cite:wikidata}

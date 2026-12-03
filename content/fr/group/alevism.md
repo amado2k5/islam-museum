@@ -2,14 +2,14 @@
 id: group/alevism
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/group/alevism.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/group/alevism.md}
 ---
 
 ## Vue d'ensemble
-L'alevisme est un courant religieux-culturel anatolien centré sur la dévotion à Ali et aux lignées de saints ahl al-bayt, ocak et à l'assemblée cem {cite:dressler-writing-religion-2013}.
+L'alaouïsme est un mouvement religieux et culturel anatolien centré sur le culte d'Ali et d'Ahl al-Bayt, la lignée des saints Ojak ainsi que l'Association des Valeurs {cite:dressler-writing-religion-2013}.
 
 ## Perspectives
-- **Classification sunnite :** les courants liés à l'extrémisme concernant Ali — dont les Nusayriyya — sont classés parmi les ghulat dans l'hérésiographie de Shahrastani {cite:milal-nihal-shahrastani}.
-- **Académique :** « Alévisme » est une catégorie consolidée dans le contexte républicain de la fin de l'Ottoman et du Turc sur les couches de loyauté Qizilbash et de lignée sainte {cite:dressler-writing-religion-2013}.
-- **Auto-description :** le chemin d'Ali — dévotion à l'ahl al-bayt à travers les lignées héréditaires d'ocak et le cem, pas la mosquée {cite:dressler-writing-religion-2013}.
+- **Classification sunnite :** Les courants associés à l'extrémisme lié à Ali — y compris Nusayri — sont classés parmi les goules de la bid'ah sahristanaise {cite:milal-nihal-shahrastani}.
+- **Académique :** « Alawi » est une catégorie établie dans le contexte de la fin de la République ottomane et de la République turque autour de la loyauté des Qizilbash et de la classe de lignée des saints {cite:dressler-writing-religion-2013}.
+- **Auto-description :** Ali Street — Dévotion à Ahl al-Bayt à travers les lignées Ujjak et Jim transmises de génération en génération, pas aux mosquées {cite:dressler-writing-religion-2013}.

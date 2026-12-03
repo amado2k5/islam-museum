@@ -2,18 +2,18 @@
 id: group/banu-sulaym
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/group/banu-sulaym.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/group/banu-sulaym.md}
 ---
 
 ## Vue d'ensemble
-Les Banu Sulaym sont une tribu Mudari de Qays Aylan, de [[group/mudar-ibn-nizar|Mudar]]. Le Nectar Scellé les compte parmi les branches des Qays avec les Hawazin et les Ghatafan. {cite:mubarakpuri-raheeq p.21} {cite:muhadarat-tarikh-al-umam-al-islamiyya 1/14-15}
+Bani Sulaym était la tribu Medriya de Qais Aylan, originaire [[group/mudar-ibn-nizar|Orbite]]. Ils récoltaient le nectar de phoque de la branche Qais avec Hawazin et Qatafan. {cite:mubarakpuri-raheeq p.21} {cite:muhadarat-tarikh-al-umam-al-islamiyya 1/14-15}
 
-## Demeures avant l'islam
-Les Banu Sulaym vivaient près [[place/medina|de Médine]], de Wadi al-Qura à [[place/khaybar|Khaybar]], à l'est de Médine, jusqu'à la frontière des deux montagnes, et jusqu'au champ de lave. {cite:mubarakpuri-raheeq p.22} {cite:muhadarat-tarikh-al-umam-al-islamiyya 1/15-16}
+## Logement préislamique
+Bani Sulaym vivait à proximité [[place/medina|Ville]], de Wadi Al-Qura à [[place/khaybar|Khyber]], à l'est de la ville, jusqu'à la limite de deux montagnes, et jusqu'aux champs de lave. {cite:mubarakpuri-raheeq p.22} {cite:muhadarat-tarikh-al-umam-al-islamiyya 1/15-16}
 
-## Non couvert ici
-Les expéditions du Prophète contre les Banu Sulaym (al-Kudr et d'autres), ainsi que la migration des Banu Sulaym vers l'Ifriqiya à des époques ultérieures, sont présentées dans leurs propres entrées. Voir [[event/expedition-of-al-kudr|l'expédition d'al-Kudr]].
+## Ce qui n'est pas mentionné ici
+La campagne du Prophète contre les Banu Sulaym (Al-Qadr et d'autres), ainsi que la migration des Banu Sulaym vers l'Ifriqiya durant la période suivante, sont présentées dans des entrées séparées. Voir [[event/expedition-of-al-kudr|Mission du destin]].
 
 ## Pour les jeunes visiteurs
-Les Banu Sulaym étaient une grande tribu qui vivait à l'est de Médine, dans la terre de la plaine volcanique de lave.
+Les Banu Sulaym sont une grande tribu vivant à l'est de Médine, sur des plaines volcaniques de lave.

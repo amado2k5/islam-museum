@@ -2,17 +2,17 @@
 id: group/banu-abd-al-ashhal
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/group/banu-abd-al-ashhal.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/group/banu-abd-al-ashhal.md}
 ---
 ## Vue d'ensemble
-Une branche d'[[group/al-aws|al-Aws]] : Banu Abd al-Ashhal ibn Jusham ibn al-Harith ibn al-Khazraj al-Asghar. {cite:samhudi-wafa-al-wafa p.202-204}
+Branches de [[group/al-aws|The Aws]]: Banu Abd al-Azhar ibn Jasham ibn al-Harith ibn al-Khazraj al-Asghar. {cite:samhudi-wafa-al-wafa p.202-204}
 
-## Leurs maisons à Médine
-Ils s'installèrent au sud de la maison des Banu Zafar, à la lisière de la Harra orientale à [[place/medina|Médine]]. {cite:samhudi-wafa-al-wafa p.202-204} Ils construisirent des maisons fortifiées (utum) appelées « Waqim », qui appartenaient à Hudayr ibn Simak, et le district en tira son nom, ainsi qu'un autre appelé « al-Ra'al », nommé d'après un rocher, la mère des Banu Abd al-Ashhal. {cite:samhudi-wafa-al-wafa p.202-204}
+## Leur maison en ville
+Ils s'installèrent dans leurs foyers au sud de Beit Bani Dhafar, en périphérie de l'est de Harra [[place/medina|Ville]]. {cite:samhudi-wafa-al-wafa p.202-204} Ils construisirent des maisons fortifiées appelées « Al-Waqim », appartenant à Hudayr ibn Samak, et la région prit son nom de là, ainsi qu'une autre nommée « Al-Ra'al », nommée d'après Sakhra, la mère de Banu Abd al-Ashhal. {cite:samhudi-wafa-al-wafa p.202-204}
 
-## La guerre avec Banu Haritha
-Il y eut une guerre entre eux et [[group/banu-haritha-al-aws|Banu Haritha]], au cours de laquelle ils les chassèrent de la maison partagée, et ils déplacèrent vers une autre partie de Yathrib. Al-Samhudi mentionne qu'ils prirent part au [[event/yawm-buath|jour de Bu'ath]]. {cite:samhudi-wafa-al-wafa p.202-204}
+## Guerre contre Bani Haritha
+Il y avait une guerre entre eux et [[group/banu-haritha-al-aws|Banu Haritha]], où ils les expulsèrent de la maison qu'ils partageaient, et il déménagea dans une autre partie de Yathrib. Al-Samhudi mentionna qu'ils participaient à [[event/yawm-buath|Hari Bouath]]. {cite:samhudi-wafa-al-wafa p.202-204}
 
-## Leur rang parmi les maisons Ansar
-En raison de l'excellence du rapport solide, ils sont deuxièmes parmi les maisons des Ansar. {cite:sahih-al-bukhari 3807}
+## Leur statut parmi les familles soutenantes
+En matière d'excellence en reportage audio, ils se classent deuxièmes parmi les familles Ansar. {cite:sahih-al-bukhari 3807}

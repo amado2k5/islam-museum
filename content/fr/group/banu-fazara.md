@@ -2,12 +2,12 @@
 id: group/banu-fazara
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/group/banu-fazara.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/group/banu-fazara.md}
 ---
 
 ## Vue d'ensemble
-Une tribu de [[group/ghatafan|Ghatafan]], dont les chefs étaient les Banu Badr. Ibn Ishaq les mentionne dans [[event/raid-of-zayd-on-banu-fazara-and-umm-qirfa|l'expédition de Zayd ibn Haritha]] : Zayd les rencontra à Wadi al-Qura, certains de ses compagnons furent touchés et il fut emporté blessé. Il jura de ne pas se laver d'un état d'impureté majeure tant qu'il ne les aurait pas pillés, alors le Prophète l'envoya contre eux, et il les tua à Wadi al-Qura. [[person/umm-qirfa|um Qirfa]] et [[person/masada-ibn-hakama|Masada ibn Hakama]] furent tués. {cite:ibn-hisham-saqqa 4/265} {cite:ibn-hisham-saqqa 4/266} Parmi les Fazara se trouvait [[person/uyayna-ibn-hisn|Uyayna ibn Hisn]], qu'Ibn Ishaq mentionne dans d'autres délégations et expéditions. {cite:ibn-hisham-saqqa 4/269}
+Tribu [[group/ghatafan|Ghetvan]], et les chefs des Banu Badr en faisaient partie. Ibn Ishaq les mentionna dans [[event/raid-of-zayd-on-banu-fazara-and-umm-qirfa|Kampanye Zaid ibn Haritha]]: Zayd les rencontra à Wadi al-Qura, battit plusieurs de ses compagnons et transporta un homme blessé. Il jura de ne pas purifier la terre lourde avant qu'elle ne les attaque, alors le Prophète l'envoya contre eux et les tua à Wadi al-Qura. [[person/umm-qirfa|Euh Cannelle]] و [[person/masada-ibn-hakama|Masada Ben Hikma]] Ils ont été tués. {cite:ibn-hisham-saqqa 4/265} {cite:ibn-hisham-saqqa 4/266} Parmi les Vaszaras figurent [[person/uyayna-ibn-hisn|Uyayna bin Hussein]], que Ibn Ishaq mentionna dans d'autres missions et missions. {cite:ibn-hisham-saqqa 4/269}
 
-## Flags sources
-- Leur place parmi les Ghatafan est connue dans les livres de généalogie, et n'est pas lue dans ces pages (needs_source).
+## Chiffres sources
+- Leur statut parmi les Ghatvans est connu à travers des livres généalogiques et n'est pas lu dans ces pages (needs_source).

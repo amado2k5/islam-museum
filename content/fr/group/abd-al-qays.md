@@ -2,14 +2,14 @@
 id: group/abd-al-qays
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/group/abd-al-qays.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/group/abd-al-qays.md}
 ---
 ## Vue d'ensemble
-Une tribu de Rabi'a à [[place/bahrayn|Bahreïn]] ; Ibn Ishaq appelle [[person/al-jarud-al-abdi|al-Jarud]] « frère d'Abd al-Qays ». {cite:ibn-hisham-saqqa 4/221}
+Les tribus d'Al-Rabi'ah en [[place/bahrayn|Bahreïn]]; Ibn Ishaq berdoa [[person/al-jarud-al-abdi|Al Jaroud]] « Frère Abdul Qais. » {cite:ibn-hisham-saqqa 4/221}
 
 ## Dans la biographie d'Ibn Hisham
-al-Jarud vint avec [[event/delegation-of-abd-al-qays|la délégation d'Abd al-Qays]] auprès du Prophète, embrassa l'islam, et ses compagnons l'adoptèrent aussi. {cite:ibn-hisham-saqqa 4/221} Lorsque le Prophète mourut, ceux de la tribu qui s'étaient convertis retournèrent à leur ancienne religion sous [[person/al-gharur-ibn-al-mundhir|al-Gharur ibn al-Mundhir]] ; al-Jarud se leva et les rappela à l'islam. {cite:ibn-hisham-saqqa 4/222} Avant la conquête de La Mecque, le Prophète avait envoyé [[person/al-ala-ibn-al-hadrami|al-Ala ibn al-Hadrami]] à [[person/al-mundhir-ibn-sawa|al-Mundhir ibn Sawa al-Abdi]], qui embrassait l'islam ; al-Ala était le gouverneur du Prophète sur Bahreïn. {cite:ibn-hisham-saqqa 4/222}
+Al-Jaroud les rejoignit [[event/delegation-of-abd-al-qays|Delegasi Abd al-Qais]] Le Prophète a embrassé l'islam, et ses compagnons ont également adopté l'islam. {cite:ibn-hisham-saqqa 4/221} Lorsque le Prophète mourut, il revint de la tribu qui avait embrassé leur ancienne religion sous le règne [[person/al-gharur-ibn-al-mundhir|Al-Ghaghr ibn al-Mundhir]]; Al-Jaroud se leva et les invita à retourner à l'islam. {cite:ibn-hisham-saqqa 4/222} Avant la conquête de La Mecque, le Prophète l'a envoyé [[person/al-ala-ibn-al-hadrami|Al-Alaa bin Al-Hadrami]] Le [[person/al-mundhir-ibn-sawa|Al-Mundhir bin Sawa Al-Abdi]], qui a embrassé l'islam ; Al-Alaa était le gouverneur du Prophète à Bahreïn. {cite:ibn-hisham-saqqa 4/222}
 
-## Non couvert ici
-Leur première délégation, en l'an 5 H, avec al-Ashajj al-Asri, et leurs questions sur les boissons, telles qu'enregistrées dans Le Nectar Scellé et les deux Sahihs. {cite:mubarakpuri-raheeq p.445}
+## Ce qui n'est pas mentionné ici
+Leur première délégation eut lieu lors de la 5e année de l'AH, avec des pèlerinages familiaux et leurs demandes concernant les boissons enregistrées dans le nectar scellé et deux Sahih. {cite:mubarakpuri-raheeq p.445}

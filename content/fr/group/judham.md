@@ -2,17 +2,18 @@
 id: group/judham
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/group/judham.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/group/judham.md}
 ---
-## Vue d'ensemble
-Judham est une tribu yéménite dont le Nectar Scellé compte parmi les branches les plus connues de [[group/kahlan|Kahlan]], avec Hamdan, Anmar, Tayy, Madhhij, Kinda, Lakhm et al-Azd. {cite:mubarakpuri-raheeq p.16} L'auteur fait de Lakhm et Judham le second groupe d'émigrants issus des branches de Kahlan, et note que parmi les Lakhmides se trouvait Nasr ibn Rabi'a, père des rois des Munadhira à al-Hira. {cite:mubarakpuri-raheeq p.17} {cite:qalb-jazirat-al-arab p.231-235}
 
-## Non couvert ici
-Le Nectar Scellé ne détaille pas les demeures de Judham ni leur histoire à l'époque préislamique. D'autres sources les mentionnent dans l'alliance d'Héraclius à la bataille de Mu'ta (voir [[event/battle-of-mutah|Mu'ta]]), parmi lesquelles [[person/farwa-ibn-amr-al-judhami|Farwa ibn Amr al-Judhami]].
+## Résumé
+La lèpre est une tribu yéménite considérée comme le nectar clos l'estomac le plus célèbre [[group/kahlan|Kahlan]] Avec Hamdan, Anmar, Tayy, Madhhij, Kinda, Lakhm et Al-Azd {cite:mubarakpuri-raheeq p.16}. L'auteur considère Lakhm et Dhamm comme le deuxième groupe d'immigrants issus du clan Kahlan, et mentionne que parmi Lakhmi se trouvait Nasr ibn Rabi'ah, le père des rois nazitistes d'Al-Hirah. {cite:mubarakpuri-raheeq p.17} {cite:qalb-jazirat-al-arab p.231-235}.
+
+## Ce qui n'est pas mentionné ici
+Nectar ne sépare pas les habitations de la lèpre ni leurs rapports à l'époque préislamique ; d'autres sources le mentionnent dans le traité d'Héraclius le jour de Mu'tah (voir [[event/battle-of-mutah|Muttate]]), y compris [[person/farwa-ibn-amr-al-judhami|Farwah bin Amr Al-Judhami]].
 
 ## Pour les jeunes visiteurs
-Les Judham sont une tribu qui a quitté le Yémen avec de nombreuses autres tribus et s'est installée près des terres syriennes.
+Les Jadham sont une tribu qui a quitté le Yémen avec de nombreuses tribus et s'est installée près du Levant.
 
 ## Dans la biographie d'Ibn Hisham
-Ibn Ishaq relate [[event/raid-of-zayd-on-judham|l'expédition de Zayd ibn Haritha contre Judham]], après [[person/rifaa-ibn-zayd-al-judhami|que Rifa'a ibn Zayd]] eut embrassé l'islam et vint auprès de son peuple avec la lettre du Prophète. Al-Hunayd ibn Aws des Banu al-Dubayb attaqua Dihya al-Kalbi, et certains Dubayb sauvèrent ce qui avait été pris. Puis Zayd vint et attaqua les habitants d'al-Fadafid, tuant et prenant des captifs. Une délégation d'entre eux se rendit au Prophète avec la lettre de Rifa'a, qui envoya Ali pour rendre ce qui avait été pris. {cite:ibn-hisham-saqqa 4/261} {cite:ibn-hisham-saqqa 4/264} Dans le pays de Judham se trouve l'eau d' [[place/al-salsal|al-Salsal]], d'après [[event/expedition-of-dhat-al-salasil|laquelle l'expédition de Dhat al-Salasil]] a été nommée. {cite:ibn-hisham-saqqa 4/272}
+Ibn Ishaq menceritakan [[event/raid-of-zayd-on-judham|La bataille de Zaid ibn Haritha Jadham]] Après l'islam [[person/rifaa-ibn-zayd-al-judhami|Rifa'a bin Zaid]] Il arriva avec une lettre du Prophète à son peuple : Al-Hunaid ibn Aws de Banu Al-Dhubayb attaqua Dihyat Al-Kalbi, mais un groupe d'Al-Dhubayb le sauva. Puis Zayd vint et attaqua le peuple avec Al-Fadfaz, les tuant et capturant. Une délégation parmi eux vint voir le Prophète avec une lettre de Rifa'a, et Ali envoya Ali lui rendre ce qu'il avait pris. {cite:ibn-hisham-saqqa 4/261} {cite:ibn-hisham-saqqa 4/264} Et dans le pays de la lèpre [[place/al-salsal|Chaîne]] nommé d'après [[event/expedition-of-dhat-al-salasil|La bataille de Dhat al-Salasil]]. {cite:ibn-hisham-saqqa 4/272}
