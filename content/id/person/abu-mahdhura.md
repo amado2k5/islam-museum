@@ -2,25 +2,19 @@
 id: person/abu-mahdhura
 lang: id
 source_lang: ar
-translators: ['Claude Code subagent (claude-haiku-5-5), machine translation, not read by a human']
-status:
-  review: published
-provenance:
-  generated_by: "Claude Code subagent (prose-gaps translation)"
-  model: claude-haiku-5-5
-  run: prose-gaps-translate-claude-person-9
-  source: "content/ar/person/abu-mahdhura.md"
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/abu-mahdhura.md}
 ---
-
 ## Ringkasan
-Seorang sahabat dari penduduk Mekah, dan ia adalah seorang muazin. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5143}
+Seorang teman dari Mekah, dan dia adalah seorang muezzin. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5143}
 
-## Riwayat dan adzan
-Ia meriwayatkan dari Nabi. Yang meriwayatkan darinya adalah putranya Abdul Malik, cucunya Abdul Aziz, Abdullah bin Ubaidillah bin Abi Mulaikah, dan lainnya. Nabi menugaskannya sebagai muazin di Mekah pada hari Fathu Mekah. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5143}
+## Novel dan Adhan
+Ia menceritakan dari Nabi, dan putranya Abd al-Malik, cucunya Abd al-Aziz, Abdullah ibn Ubayd Allah ibn Abi Mulaykah, dan lainnya menceritakan darinya. Nabi menunjuknya untuk memanggil adhan di Mekah pada hari penaklukan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5143}
 
-## Biografinya dalam al-A'lam
-az-Zirikli menulis biografi Aus bin Ma'ir al-Jumahi, yang masyhur dengan kuniahnya Abu Mahdzurah; ia menetapkan wafatnya pada tahun 59 H (679 M), dan menyebutnya muazin pertama dalam Islam. Ia dari suku Quraisy, dan ibunya dari Khuza'ah. Az-Zirikli menyebutkan bahwa para ulama berbeda pendapat tentang namanya dan nama ayahnya. {cite:al-aalam vol. 2 p. 31}
+## Terjemahannya di media
+Al-Zarkali menerjemahkan Aws ibn Mu'ayr al-Jumahi, yang dikenal dengan kunya Abu Mahdhura, dan mencatat kematiannya pada tahun 59 H (679 M), menyebutnya muezzin pertama dalam Islam. Dia adalah Quraishi, ibunya dari Khuza'a, dan disebutkan bahwa para ulama berbeda pendapat mengenai namanya dan nama ayahnya. {cite:al-aalam vol. 2 p. 31} Ia mengatakan bahwa ia memeluk Islam setelah Hunayn, dan bahwa panggilan salat sebelum itu adalah undangan bagi orang untuk shalat tanpa dasar yang layak. Ia juga melaporkan suara yang tidak selaras terdengar di Al-Ja'ranah mengejeknya, sehingga Rasulullah menyukai suara Abu Mahdhura dan mengundangnya ke Islam, maka ia memeluk Islam. {cite:al-aalam vol. 2 p. 31}
 
-Ia menyebutkan bahwa Abu Mahdzurah masuk Islam setelah Hunain, dan bahwa azan sebelumnya adalah seruan kepada orang-orang untuk shalat tanpa kaidah tertentu. Ia mengisahkan tentang suara sumbang yang terdengar di Ji'ranah, yang ditirunya dengan olok-olok. Maka Rasulullah menyukai suara Abu Mahdzurah dan mengajaknya masuk Islam, lalu ia pun masuk Islam. {cite:al-aalam vol. 2 p. 31}
+Disebutkan bahwa ketika ia mempelajari panggilan shalat, Nabi menunjuknya sebagai muezzin khusus, dan ia meminta untuk menjadi muizin Mekah, yang ia lakukan. Adhan itu tetap bersama anak-anaknya dan anak-anak saudaranya untuk sementara waktu, dan hadits diceritakan darinya. {cite:al-aalam vol. 2 p. 31}
 
-Ia menyebutkan bahwa ketika Abu Mahdzurah telah mempelajari azan, Nabi menjadikannya muazin khusus baginya; bahwa ia meminta agar menjadi muazin Mekah, lalu hal itu terlaksana; bahwa azan tetap berada pada keturunannya dan keturunan saudaranya untuk beberapa waktu; dan bahwa beberapa hadis telah diriwayatkan darinya. {cite:al-aalam vol. 2 p. 31}
+## Dalam Ensiklopedia Konten Islam
+Kartu tersebut menyatakan bahwa namanya dan nama ayahnya berbeda, dan bahwa ia adalah seorang Quraisy dari Banu Jumah. Ia memeluk Islam setelah Pertempuran Hunayn ketika Rasulullah menghargai suaranya dan mengundangnya ke Islam. Ia mempelajari panggilan salat langsung darinya, menjadikannya muezin di Mekah. Hadits telah diceritakan darinya, dan ia wafat pada tahun 59 H {cite:islamenc 108/10140}.

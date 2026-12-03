@@ -2,8 +2,8 @@
 id: person/abu-musa-al-ashari
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-23, source: content/ar/person/abu-musa-al-ashari.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/abu-musa-al-ashari.md}
 ---
 ## Ringkasan
 Abu Musa al-Ash'ari adalah Abdullah ibn Qays al-Ash'ari, seorang sahabat dari Ash'ari, sekutu keluarga Utbah ibn Rabi'ah ibn Abd Shams. Ia termasuk di antara mereka yang dibawa oleh dua kapal dari Abyssinia ke Nabi di Khaybar, lihat [[event/return-of-abyssinian-emigrants|Kembalinya Migran Abyssinia]]. {cite:ibn-hisham-saqqa}
@@ -15,6 +15,9 @@ Al-Mas'udi melaporkan bahwa sebelum Siffin, dikatakan bahwa bangsa ini masih aka
 
 ## Kepemimpinannya atas Kufa (dari buku Al-Sallabi)
 Ali menyetujuinya sebagai gubernur Kufa setelah ia mengambil sumpah setia dari rakyatnya {cite:sallabi-ali-vol1 p. 345}. Buku itu menyebutkan bahwa Abu Musa condong ke arah rekonsiliasi, dan ketika mereka berkonsultasi dengannya tentang keluar, ia berkata kepada rakyat Kufa: "Adapun jalan akhirat, adalah berdiri teguh, dan jalan dunia ini adalah pergi." {cite:sallabi-ali-vol1 p. 346}. Beberapa cerita menyebutkan bahwa al-Ashtar mengusir Abu Musa dari istana Kufa, dan bahwa Ali menunjuk Qardah ibn Ka'b al-Ansari sebagai penggantinya seperti yang disebutkan dalam teks. Buku ini menyajikan kisah-kisah ini tanpa kesimpulan yang pasti {cite:sallabi-ali-vol1 p. 346}.
+
+## Dalam Ensiklopedia Konten Islam
+Kartu tersebut menyatakan bahwa namanya Abdullah ibn Qays, dan bahwa ia telah lama memeluk Islam di Mekah, bermigrasi ke Abyssinia, menceritakan banyak hadits, dan merupakan seorang ahli hukum yang taat dan memahami hadis. Kartu ini merujuk pada doa Nabi untuk pengampunan dalam kedua Sahih. {cite:islamenc 108/10250}.
 
 ## Untuk kuncup
 Seorang sahabat yang dihormati dari Yaman, ia memiliki suara yang indah dalam membaca Al-Qur'an dan bijaksana dalam mengajarkan orang tentang kebaikan dan keadilan.

@@ -2,13 +2,13 @@
 id: person/abu-thabit-amir-zayyanid
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/abu-thabit-amir-zayyanid.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/abu-thabit-amir-zayyanid.md}
 ---
-## Ringkasan
-Abu Thabit Amir ibn Abd al-Rahman ibn Abi Yahya ibn Yaghmurasan dari keluarga Zayan. Saudaranya Abu Sa'id ikut serta dalam merebut kembali kerajaan Tlemcen. {cite:tarikh-ibn-khaldun-ibar}
+## Ikhtisar
+Abu Thabit Amir bin Abd al-Rahman bin Abi Yahya bin Yaghmersan, dari Wangsa Zayan. Ia berpartisipasi bersama saudaranya Abu Sa'id dalam pemulihan Kerajaan Tlemcen. {cite:tarikh-ibn-khaldun-ibar}
 
-## Biografinya
-Ibn Khaldun menyebutkan bahwa hal ini terjadi setelah bencana Kairouan pada tahun 748 H. Al-Nasir, putra Sultan Abu Anan, bertemu dengannya dalam perang yang terkenal karena peristiwa-peristiwa yang dilakukannya. Ia dan saudaranya Maghrawa bertempur dan merebut tanah mereka. Kemudian Hafsid menangkapnya di wilayah Bejaia, dan keponakannya Abu Hamu Musa melarikan diri dari antara mereka dan melarikan diri ke Tunis. Hubungannya berakhir ketika Sultan Abu Anan merebut Tlemcen dan kerajaan mereka berakhir di sana. {cite:tarikh-ibn-khaldun-ibar}
+## Karier Profesionalnya
+Ibn Khaldun mengatakan hal ini terjadi setelah bencana Kairouan pada tahun 748 H. Ia bertemu Al-Nasir, putra Sultan Abu Anan, dalam perang yang membuat kampanyenya terkenal. Ia dan saudaranya bertempur melawan Magharawa dan merebut tanah mereka. Kemudian Hafsid menangkapnya di wilayah Baja'a, tetapi keponakannya Abu Hamu Musa berhasil melarikan diri di antara mereka dan tiba di Tunisia. Hubungannya berakhir ketika Sultan Abu Anan merebut Tlemcen, dan kerajaan mereka di sana berakhir. {cite:tarikh-ibn-khaldun-ibar}
 
-Kota ini terhubung dengan [[polity/zayyanid-tlemcen|negara Banu Ziyan di Tlemcen]].
+Halaman ini milik [[polity/zayyanid-tlemcen|Tlemcen Negara Bagian Zayani]].

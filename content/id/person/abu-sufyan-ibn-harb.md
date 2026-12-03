@@ -2,8 +2,8 @@
 id: person/abu-sufyan-ibn-harb
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-23, source: content/ar/person/abu-sufyan-ibn-harb.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/abu-sufyan-ibn-harb.md}
 ---
 
 ## Ikhtisar
@@ -52,6 +52,9 @@ Sang Sheikh menceritakan bahwa Hind bint Utbah mengeluh kepada Nabi bahwa Abu Su
 Sheikh menyebutkan dalam konteks Pertempuran Badr bahwa Abu Sufyan mengambil rute lain dengan unta dan berhasil melakukannya, sementara Abu Jahl pergi ke Badr {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep10 00:03:30}.
 
 Terdengar di tempat lain bahwa Abu Sufyan memanggil para pria di kamp politeis untuk menanyakan nama dan suku mereka, yang meningkatkan kecurigaan di antara mereka {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep10 00:16:30}. Disebutkan bahwa Hudhayfah sedekat mungkin dengan Abu Sufyan seperti tusukan tombak, sehingga ia meninggalkannya karena Nabi menasihatinya agar tidak melakukan apa pun kepada mereka {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep10 00:17:00}.
+## Dalam Ensiklopedia Konten Islam
+Kartu tersebut menyebutkan bahwa ia adalah Sakhr ibn Harb ibn Umayyah ibn Abd Shams al-Qurashi al-Umayyad, kunya Abu Sufyan, dan Abu Hanzala. Ia lahir sepuluh tahun sebelum Tahun Gajah, memeluk Islam pada tahun penaklukan, menyaksikan Hunayna dan Taif, dan termasuk di antara mereka yang mendamaikan hati mereka {cite:islamenc 108/10200}.
+
 ## Untuk kuncup
 Abu Sufyan Sakhr ibn Harb adalah salah satu pemimpin Quraisy yang memimpin karavan dan pasukan mereka melawan Muslim di Badr dan Parit. Ia memeluk Islam saat penaklukan Mekah, dan bertempur bersama Muslim di Hunayn dan Taif. Ia diangkat di Yarmouk dan meninggal di Madinah sebagai sheikh senior.
 
