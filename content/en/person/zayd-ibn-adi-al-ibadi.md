@@ -2,13 +2,14 @@
 id: person/zayd-ibn-adi-al-ibadi
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/zayd-ibn-adi-al-ibadi.md}
 ---
 ## Overview
-Zayd ibn Adi al-Ibadi, author of the denunciation that he arranged before Khusraw against [[person/al-numan-ibn-al-mundhir|al-Nu'man ibn al-Mundhir]], king of [[place/al-hira|al-Hira]]. Khusraw became angry with al-Nu'man and sent for him. al-Nu'man deposited his family and property with [[person/hani-ibn-masud|Hani ibn Mas'ud]], then went to Khusraw, who imprisoned him until he died {cite:mubarakpuri-raheeq p.26} {cite:muhadarat-tarikh-al-umam-al-islamiyya 1/29-32}. That was the first link in the chain that ended in [[event/battle-of-dhu-qar|the day of Dhu Qar]] {cite:mubarakpuri-raheeq p.26}.
+Zaid ibn 'Adi al-Ibadi, penulis retorika yang ditulis sebelum Khosrow menentang [[person/al-numan-ibn-al-mundhir|Al-Nu'man ibn al-Mundhir]], raja [[place/al-hira|Kebingungan]]. Al-Khusraw marah kepada Al-Nu'man dan mengirim surat kepadanya. Al-Nu'man mempercayakan keluarga dan harta bendanya kepada [[person/hani-ibn-masud|Hani bin Masoud]] Kemudian ia pergi ke Khosrow, yang memenjarakannya hingga kematiannya {cite:mubarakpuri-raheeq p.26} {cite:muhadarat-tarikh-al-umam-al-islamiyya 1/29-32}. Itu adalah episode pertama dalam seri yang berakhir dengan [[event/battle-of-dhu-qar|Hari penuh rasa]] {cite:mubarakpuri-raheeq p.26}.
 
-## What is not covered here
-al-Raheeq does not give the content of the denunciation or its motive (the killing of al-Nu'man's father Adi ibn Zayd, in the account of the narrators). Only what the book says is recorded here.
+## Apa yang tidak disebutkan di sini
+Nektar tidak menyebutkan isi atau motif panggilan tersebut (pembunuhan ayah al-Nu'man, Uday ibn Zayd, dalam catatan narator). Hanya apa yang dikatakan dalam buku yang tercatat di sini.
 
 ## For young visitors
-Zayd was a man of the court of Khusraw who denounced the king of al-Hira, and Khusraw imprisoned him until he died.
+Zaid berasal dari istana Khosrow yang mengutuk raja Hirah, memenjarakannya hingga kematiannya.

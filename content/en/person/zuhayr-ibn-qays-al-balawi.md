@@ -2,10 +2,11 @@
 id: person/zuhayr-ibn-qays-al-balawi
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/zuhayr-ibn-qays-al-balawi.md}
 ---
 ## Overview
-Zuhayr ibn Qays al-Balawi, whom Abd al-Aziz ibn Marwan appointed over Ifriqiya. He conquered Tutas and then withdrew to Barqa. When he learned that a group of the Byzantines had come out of their ships and were spreading corruption, he went against them with a light cavalry, and he and those with him were killed as martyrs. They were buried there, and their graves are called the graves of the martyrs {cite:futuh-buldan-maarif-1407}.
+Zuhayr ibn Qays al-Balawi, yang diangkat Abd al-Aziz ibn Marwan sebagai komandan Afrika. Ia menyerbu Tuta lalu mundur ke Cyrenaica. Ketika ia mengetahui bahwa sekelompok orang Bizantium meninggalkan kapal mereka dan menyebarkan korupsi, ia menyerang mereka dengan senjata kavaleri ringan dan membunuh dirinya serta mereka sebagai martir. Mereka dimakamkan di sana, dan makam mereka disebut Makam Para Martir {cite:futuh-buldan-maarif-1407}.
 
-## The modern account
-al-Salabi reports that his martyrdom was in a battle with the Byzantines at Darna in eastern Libya in the year 71 AH, and that Abd al-Malik then sent an army under Hassan ibn al-Nu'man {cite:salabi-umayyad-state-2020 p.58}. See [[event/zuhayr-martyrdom-barqa|the martyrdom of Zuhayr at Barqa]].
+## Modern Novel
+Al-Salbi menyebutkan bahwa ia menjadi martir dalam pertempuran melawan Bizantium di Darna, Libya timur pada tahun 71 H, dan bahwa Abd al-Malik mengirim pasukan yang dipimpin oleh Hasan ibn al-Nu'man {cite:salabi-umayyad-state-2020 p.58}. lihat [[event/zuhayr-martyrdom-barqa|Kemartiran Zuhair di Barqa]].

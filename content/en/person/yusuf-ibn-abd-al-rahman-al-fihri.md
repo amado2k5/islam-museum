@@ -2,10 +2,11 @@
 id: person/yusuf-ibn-abd-al-rahman-al-fihri
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/yusuf-ibn-abd-al-rahman-al-fihri.md}
 ---
 ## Overview
-Yusuf ibn Abd al-Rahman al-Fihri, the last governor of al-Andalus before Abd al-Rahman I. The army of al-Andalus agreed that the amirate should pass between the Mudar and the Yemenis, a year for each side. The Mudar presented him in the year 129 AH, and the matter was set right for him for a year at Cordoba {cite:nafh-tib-maqqari p.274}.
+Yusuf ibn Abd al-Rahman al-Fihri, penguasa terakhir al-Andalus sebelum Abd al-Rahman I. Tentara Andalusia sepakat bahwa pangeran akan melewati antara Al-Madar dan orang Yaman, selama satu tahun untuk masing-masing pihak. Dar memperkenalkannya pada tahun 129 H, dan masalah itu diperbaiki untuknya selama setahun di Cordoba {cite:nafh-tib-maqqari p.274}.
 
-## The Yemeni turn
-When the Yemenis came at their appointed time, trusting in their covenant, he attacked them at their place of encampment at Shaqanda, one of the villages of Cordoba, with the help of Sumayl ibn Hatim and the Qays. He massacred them and held power over al-Andalus until Abd al-Rahman I came {cite:nafh-tib-maqqari p.274}.
+## Transformasi Yaman
+Ketika orang Yaman tiba pada waktu yang ditentukan, yakin dengan janji mereka, mereka menyerang mereka di kamp mereka di Shaqandah, salah satu desa di Qartan, dengan bantuan Samail ibn Hatim dan Al-Qais. Ia membantai mereka dan mempertahankan otoritas atas al-Andalus hingga Abd al-Rahman I datang {cite:nafh-tib-maqqari p.274}.

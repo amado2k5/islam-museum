@@ -2,10 +2,11 @@
 id: person/yahya-ii-hafsid
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/yahya-ii-hafsid.md}
 ---
 ## Overview
-Yahya, titled al-Wathiq billah, son of Muhammad al-Mustansir billah ibn Yahya ibn Abd al-Wahid ibn Abi Hafs, was one of the kings of the Hafsid state at Tunis. Al-Zirikli gives his death as 679 AH, 1280 CE, and prints zero for the year of birth, meaning it is not known {cite:alam-zirikli-dar-al-ilm-2002 vol. 8 p. 165}.
+Yahya, yang dijuluki Al-Wathiq Billah, putra Muhammad Al-Mustansir Billah ibn Yahya ibn Abd al-Wahid ibn Abi Hafs, adalah salah satu raja dinasti Hafsid di Tunisia. Al-Zarkili menyebutkan kematiannya pada tahun 679 H / 1280 M, dan tahun kelahirannya dicetak nol, artinya ia tidak diketahui {cite:alam-zirikli-dar-al-ilm-2002 vol. 8 p. 165}.
 
 ## Life
-The oath was taken to him after his father's death in 675 AH; he removed grievances and wrongs, released prisoners and was lavish in payments to the army {cite:alam-zirikli-dar-al-ilm-2002 vol. 8 p. 165}. His uncle Ibrahim ibn Yahya rose against him and he stood down in 678 AH; his uncle then had him arrested and slaughtered him together with his sons {cite:alam-zirikli-dar-al-ilm-2002 vol. 8 p. 165}. Al-Zirikli adds that he came to be known afterwards as al-Makhlu, the deposed {cite:alam-zirikli-dar-al-ilm-2002 vol. 8 p. 165}.
+Ia dilantik setelah kematian ayahnya pada tahun 675 H. Ia menghapus keluhan dan kesalahan, membebaskan tawanan, dan dengan murah hati menyumbang kepada tentara {cite:alam-zirikli-dar-al-ilm-2002 vol. 8 p. 165}. Pamannya Ibrahim ibn Yahya memberontak melawannya dan mundur pada tahun 678 H. Kemudian pamannya menangkapnya dan membantunya bersama anak-anaknya {cite:alam-zirikli-dar-al-ilm-2002 vol. 8 p. 165}. Al-Zarkali menambahkan bahwa ia kemudian dikenal sebagai yang digulingkan, yang digulingkan {cite:alam-zirikli-dar-al-ilm-2002 vol. 8 p. 165}.

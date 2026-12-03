@@ -2,60 +2,62 @@
 id: person/yaqub
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/yaqub.md}
 ---
-## Overview
-Ya'qub ibn Ishaq ibn Ibrahim, Abu al-Asbat and father of Yusuf. He is among the prophets mentioned in the Qur'an, as the museum's data records {cite:sahih-al-bukhari 3382}.
+## Ringkasan
+Yaqub ibn Ishaq ibn Ibrahim, bapak suku-suku dan ayah Yusuf. Ia adalah salah satu nabi yang disebutkan dalam Al-Qur'an, menurut data museum. {cite:sahih-al-bukhari 3382}
 
-## Lineage
-He is the son of [[person/ishaq|Ishaq]]. al-Bukhari mentions him in the prophetic chain with the words: "the generous son of the generous son of the generous son of the generous" {cite:sahih-al-bukhari 3382}.
+## Persentase
+Dia adalah putra dari [[person/ishaq|Isaac]]. Al-Bukhari menyebutnya dalam Rantai Nabi dengan mengatakan: "Anak bangsawan dari bangsawan adalah putra dari anak bangsawan bangsawan." {cite:sahih-al-bukhari 3382}
 
 ## Notes
-- Linking him to the verses of the Qur'an needs an additional source.
+- Menghubungkan ke ayat-ayat Al-Qur'an memerlukan sumber tambahan.
 
-## From Sheikh Omar Abdelkafy's lectures: The loss of Yusuf and grief
 
-He recounts that Ya'qub lost Yusuf through the plot of his other sons, and that when he lost another son he still did not despair of God's mercy (the verse number is not given). {cite:assabile-omar-abdelkafy al-naba-al-safi/ep08 00:29:30}
+## Siapa yang mengajarkan Sheikh Omar Abdelkafi: Kehilangan Yusuf dan Kesedihan
 
-He cites a verse in which Ya'qub says that he complains of his grief only to God (the surah is not named). {cite:assabile-omar-abdelkafy al-naba-al-safi/ep13 00:10:00}
+Sheikh menceritakan bahwa Yakub kehilangan Yusuf melalui intrik anak-anaknya yang lain, dan ketika ia kehilangan putra lain, ia tidak putus asa atas belas kasihan Tuhan (nomor ayat tidak disebutkan). {cite:assabile-omar-abdelkafy al-naba-al-safi/ep08 00:29:30}
 
-He says that Ya'qub's grief was mixed with anger, and he cites the verse in which Ya'qub laments Yusuf (the surah is not named), and says that the brothers' words were not truthful (needs_source). {cite:assabile-omar-abdelkafy al-naba-al-safi/ep13 00:13:30}
+Sheikh menyebutkan sebuah ayat di mana Yaqub mengatakan bahwa ia hanya mengeluh atas kesedihannya kepada Tuhan (surah tersebut tidak disebutkan). {cite:assabile-omar-abdelkafy al-naba-al-safi/ep13 00:10:00}
 
-He recounts Ya'qub's words of grief and anger towards his sons over Yusuf, in Qur'anic phrasing (the surah is not named) (needs_source). {cite:assabile-omar-abdelkafy al-naba-al-safi/ep24 00:04:30}
+Sheikh menyebutkan bahwa kesedihan Yakub bercampur dengan kemarahan, menyebutkan ayat di mana Yakub meratapi Yusuf (surah tidak disebutkan), dan mengatakan bahwa kata-kata saudara itu tidak benar. (needs_source). {cite:assabile-omar-abdelkafy al-naba-al-safi/ep13 00:13:30}
 
-## From Sheikh Omar Abdelkafy's lectures: Hope and patience
+Sheikh menceritakan kata-kata Yakub, yang mengungkapkan kesedihan dan kemarahan terhadap anak-anaknya karena Yusuf, dalam frasa Al-Qur'an yang tidak menyebutkan surat. (needs_source). {cite:assabile-omar-abdelkafy al-naba-al-safi/ep24 00:04:30}
 
-He cites a verse about the patience of Ya'qub, and says that it means patience that is free of complaint (the surah is not named). {cite:assabile-omar-abdelkafy al-naba-al-safi/ep14 00:45:00}
+## Siapa yang mengajarkan Sheikh Omar Abdelkafi: Harapan dan Kesabaran
 
-He says that Ya'qub hoped for God's mercy and was answered, and that a person cannot know where good lies, so he should be patient. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep22 00:13:00}
+Sheikh menyebutkan sebuah ayat tentang kesabaran Yakub, mengatakan bahwa yang dimaksud adalah kesabaran tanpa keluhan (surah tidak disebutkan). {cite:assabile-omar-abdelkafy al-naba-al-safi/ep14 00:45:00}
 
-He says that Ya'qub knew God would save Yusuf, and that his hope returned when he lost his second son, until the dream was fulfilled. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep23 00:31:00}
+Sheikh berkata: Yaqub berharap akan rahmat Tuhan, maka aku menjawab. Seseorang tidak tahu di mana letak kebaikan, jadi dia harus bersabar. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep22 00:13:00}
 
-He says that Ya'qub told his sons not to despair of God's mercy. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep08 00:30:00}
+Sang sheikh mengatakan bahwa Yakub tahu bahwa Tuhan akan menyelamatkan Yusuf, dan harapannya kembali ketika ia kehilangan putra keduanya, hingga penglihatan itu menjadi kenyataan. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep23 00:31:00}
 
-## From Sheikh Omar Abdelkafy's lectures: From loss to reunion
+Sheikh menyebutkan bahwa Yakub memberitahu anak-anaknya untuk tidak putus asa atas belas kasihan Tuhan. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep08 00:30:00}
 
-He says that Ya'qub doubted his sons' account that a wolf had eaten Yusuf, because the shirt was not torn; they then brought a shirt stained with blood, and he said that criminals always leave traces, attributing this to criminologists (needs_source). {cite:assabile-omar-abdelkafy al-naba-al-safi/ep22 00:08:00}
+## Dari pelajaran Sheikh Omar Abdelkafi: Dari kekalahan menuju reuni
 
-He reflects that Ya'qub lost his second son, Benjamin, and was left to grieve. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep22 00:10:00}
+Sheikh menyebutkan bahwa Yaqub meragukan kisah putranya bahwa serigala memakan Yusuf karena kemeja itu tidak robek. Kemudian mereka membawa kemeja berdarah, mengatakan bahwa penjahat harus meninggalkan jejak, dan mengaitkan hal ini dengan para ahli kriminologi (needs_source). {cite:assabile-omar-abdelkafy al-naba-al-safi/ep22 00:08:00}
 
-He recounts that Ya'qub lost Yusuf for years and was then reunited with him, and he takes this as an example of God's wisdom in what He withholds. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep23 00:14:00}
+Yang lebih tua merenungkan kehilangan putra kedua Yakub, Benjamin, dan ia tetap berduka. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep22 00:10:00}
 
-He recounts Yusuf's rise in Egypt and Ya'qub bowing before him, as the fulfilment of an earlier vision (the surah is not named). {cite:assabile-omar-abdelkafy al-naba-al-safi/ep23 00:14:30}
+Sheikh menceritakan bahwa Yakub kehilangan Yusuf selama bertahun-tahun dan kemudian bertemu dengannya, menjadikan ini contoh kebijaksanaan Tuhan dalam apa yang Dia larang. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep23 00:14:00}
+
+Sheikh menceritakan kenaikan Yusuf ke Mesir dan sujud Yakub kepadanya, sebagai pemenuhan dari visi sebelumnya (surah tidak disebutkan). {cite:assabile-omar-abdelkafy al-naba-al-safi/ep23 00:14:30}
 
 ## From Omar Abdelkafy's series on the Hikam of Ibn Ata Allah
-Omar Abdelkafy speaks of Ya'qub's patience in what befell him through his two sons, mentions the shirt being brought and cast over his face, and asks how Ya'qub dealt with the trial. {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep04 00:51:30} {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep04 00:52:00}
+Omar Abdelkafi membicarakan kesabaran Yakub atas apa yang terjadi pada kedua putranya, menyebutkan kedatangan kemeja dan lemparan di wajahnya, serta bertanya bagaimana Yakub memperlakukan persidangan tersebut. {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep04 00:51:30} {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep04 00:52:00}
 
-## From Omar Abdelkafy's series on the Hikam of Ibn Ata Allah (2)
-The Sheikh says that Ya'qub showed Yusuf a special love and a distinct standing before his brothers, and draws the lesson that fathers should not favour one child over another. {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep13 00:16:30} {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep13 00:19:00} {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep13 00:19:30}
+## Dari seri Penjelasan Al-Hikmat Al-Atatiyya (Omar Abdul Kafi) (2)
+Sheikh mengatakan bahwa Yakub menunjukkan kasih khusus kepada Yusuf dan status khusus di antara saudara-saudaranya, dan dari sini ia menyimpulkan bahwa ayah tidak seharusnya lebih memilih satu anak laki-laki daripada yang lain. {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep13 00:16:30} {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep13 00:19:00} {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep13 00:19:30}
 
 ## From Omar Abdelkafy's programme Wa Nafsin wa ma Sawwaha
-The Sheikh draws an educational lesson from the story of Ya'qub and Yusuf: when Yusuf's brothers saw their father's love for Yusuf and his brother, they tried to kill him and threw him into the well, thinking they would end his love in their father's heart, but it only increased until his eyes went white with grief; he holds that a father whose heart is taken by love for one child should not show it, because it stirs the jealousy of the others. {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep04 00:06:00} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep04 00:06:30} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep04 00:07:00} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep04 00:07:30}
+Sang sheikh mengambil gambaran edukatif dari kisah Yakub dan Yusuf: ketika saudara-saudara Yusuf melihat cinta ayah mereka kepada Yusuf dan saudaranya, mereka mencoba membunuhnya dan melemparkannya ke dalam sumur, mengira mereka mengakhiri cintanya kepada ayahnya. Hal ini justru menambah cintanya hingga matanya memutih karena kesedihan. Ia percaya bahwa ketika seorang ayah mencintai putra yang hatinya sendiri, ia tidak menunjukkannya, karena hal itu menimbulkan kecemburuan dari saudara-saudaranya. {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep04 00:06:00} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep04 00:06:30} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep04 00:07:00} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep04 00:07:30}
 
 ## From Omar Abdelkafy's programme Bustan al-Amal
-At the opening of 'Bustan al-Amal' the Sheikh cites Ya'qub's words to his sons: go and seek news of Yusuf and his brother, and do not despair of God's mercy, as an example that the believer does not despair. {cite:assabile-omar-abdelkafy bustan-el-amal/ep01 00:06:00} {cite:assabile-omar-abdelkafy bustan-el-amal/ep01 00:06:30}
+Sheikh mengutip pada pembukaan "Taman Harapan" kata-kata Yakub kepada anak-anaknya: Pergilah dan rasakan Yusuf dan saudaranya, tetapi jangan putus asa pada Roh Allah, sebuah contoh yang tidak pernah putus asa oleh orang percaya. {cite:assabile-omar-abdelkafy bustan-el-amal/ep01 00:06:00} {cite:assabile-omar-abdelkafy bustan-el-amal/ep01 00:06:30}
 
-## In Ahmad Farid's lessons 'The Boat'
-In [[work/the-boat-ahmad-farid|'The Boat']] [[person/ahmad-farid|Ahmad Farid]] offers Jacob as the example of faith as consolation in calamity. {cite:assabile-ahmad-farid the-boat/ep04 00:04:30} He describes how Jacob loved his son [[person/yusuf|Joseph]], and how, when Joseph's brothers asked to take him out to play, he excused himself twice: first that their taking him would grieve him, then that he feared a wolf would eat him while they were heedless. {cite:assabile-ahmad-farid the-boat/ep04 00:04:30} He asks how Jacob could have borne so long a separation with beautiful patience had God not made him patient through faith. {cite:assabile-ahmad-farid the-boat/ep04 00:05:00}
+## Dalam pelajaran Ahmed Farid "The Boat"
+dalam [[work/the-boat-ahmad-farid|"Perahu"]] dia menyerang [[person/ahmad-farid|Ahmed Farid]] Yakub adalah contoh iman yang membuatnya menemukan penghiburan di saat-saat kesulitan. {cite:assabile-ahmad-farid the-boat/ep04 00:04:30} Ia menggambarkan bagaimana ia mencintai putranya [[person/yusuf|Yousef]], dan bagaimana ia meminta maaf dua kali ketika saudara-saudara Joseph meminta izin untuk pergi bermain bersama mereka: pertama, karena kepergian mereka membuatnya sedih, dan kedua, karena serigala itu takut padanya saat mereka tidak peduli. {cite:assabile-ahmad-farid the-boat/ep04 00:04:30} Ia bertanya bagaimana ia bertahan dalam masa panjang ini dengan kesabaran yang indah jika Tuhan tidak memberinya kesabaran melalui iman. {cite:assabile-ahmad-farid the-boat/ep04 00:05:00}
 
-On [[passage/quran-2-40|verse 40]], al-Tabari says Jacob was called Israel, meaning God's servant and chosen one, and "Children of Israel" are his descendants. {cite:tafsir-tabari-shakir-v01 p. 553}
+Dan dalam [[passage/quran-2-40|Ayat 40]] Al-Tabari menyebutkan bahwa Yakub disebut Israel, yang berarti hamba dan yang terpilih, dan bahwa 'Anak-anak Israel' adalah putranya. {cite:tafsir-tabari-shakir-v01 p. 553}

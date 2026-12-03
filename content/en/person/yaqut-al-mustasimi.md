@@ -2,24 +2,18 @@
 id: person/yaqut-al-mustasimi
 lang: en
 source_lang: ar
-translators: ["Claude Code (OCR-harvest worker I), claude-opus-5-5"]
-status:
-  review: published
-provenance:
-  generated_by: "Claude Code (OCR-harvest worker I)"
-  model: claude-opus-5-5
-  run: ocr-harvest-2026-11-04
-  source: "source/blair-islamic-calligraphy-2006 scan pp. 282, 283, 333; source/shadharat-dhahab p. 774"
-  translator_of: content/ar/person/yaqut-al-mustasimi.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/yaqut-al-mustasimi.md}
 ---
 ## Overview
-Yaqut al-Musta'simi, the Baghdadi scribe-adib, al-Musta'sim's mamluk — the last to head the munasab script school, writing in Ibn al-Bawwab's manner {cite:shadharat-dhahab p. 774}.
+Yaqut al-Musta'simi adalah penulis dan tokoh sastra Baghdadi dari Mamluk al-Musta'sim; orang terakhir yang memegang kepemimpinan naskah yang diatribusikan, dan ia menulis dengan gaya Ibn al-Bawwab. {cite:shadharat-dhahab p. 774}.
 
-## His life according to Sheila Blair
-[[person/sheila-blair|Sheila Blair]] calls Abu'l-Majd Jamal al-Din Yaqut the important calligrapher of his age, later regarded as one of the most famous of all time, and notes that few details of his life are certain and much is legend. He was born in the first or second decade of the thirteenth century, probably at [[place/amasya|Amasya]] in Anatolia, and was likely a convert, since he signed simply Yaqut ibn Abdallah, a genealogy that fits his name ("ruby"), common for a slave. Brought as a boy to [[place/baghdad|Baghdad]], he served the last Abbasid caliph, [[person/al-mustasim-billah|al-Musta'sim billah]], whence his epithet. {cite:blair-islamic-calligraphy-2006 p. 282}
+## Biografinya bersama Sheila Blair
+katanya [[person/sheila-blair|Sheila Blair]] Abu al-Majd Jamal al-Din Yaqut adalah kaligrafer terpenting pada masanya dan kemudian dianggap sebagai salah satu kaligrafer paling terkenal sepanjang masa, meskipun sedikit detail tentang kehidupannya yang ditetapkan, dan banyak di antaranya terjalin dari cerita. Ia lahir pada dekade pertama atau kedua abad ketiga belas, kemungkinan besar pada [[place/amasya|Amasiya]] di Anatolia, dan dipercaya bahwa ia memeluk Islam karena biasa menandatangani 'Yaqut ibn Abdullah,' garis keturunan yang sesuai dengan nama umum 'Yaqut' di kalangan budak. Ia dibawa saat masih anak-anak ke [[place/baghdad|Baghdad]] Ia melayani khalifah Abbasiyah terakhir [[person/al-mustasim-billah|Al-Mustasim Billah]] Itu dikaitkan dengan dirinya. {cite:blair-islamic-calligraphy-2006 p. 282}
 
-## In Baghdad after 1258
-He studied calligraphy with [[person/safi-al-din-al-urmawi|Safi al-Din Abd al-Mu'min al-Urmawi]] and, like [[person/ibn-muqla|Ibn Muqla]], became a secretary in the Abbasid chancery. After Hulegu took Baghdad in 1258 he stayed, and his career flourished under Mongol patronage; he was friendly with [[person/ata-malik-al-juwayni|Ata-Malik al-Juvayni]], historian and governor of the city for the Mongols, and taught calligraphy to Juvayni's sons and to his brother Shams al-Din, head of the chancery. Like [[person/ibn-al-bawwab|Ibn al-Bawwab]] he was a librarian, at the [[building/mustansiriyya-madrasa|Mustansiriyya Madrasa]] under the historian [[person/ibn-al-fuwati|Ibn al-Fuwati]]. The most convincing death dates are 697 or 698 (1297–9), and all sources agree he was buried in Baghdad near the tomb of [[person/ahmad-ibn-hanbal|Ahmad ibn Hanbal]]. {cite:blair-islamic-calligraphy-2006 p. 282}
+## Di Baghdad setelah 1258
+Belajar kaligrafi di [[person/safi-al-din-al-urmawi|Safi al-Din Abd al-Mu'min al-Armawi]], dan menjadi seperti [[person/ibn-muqla|Ibn Muqla]] Ia adalah seorang juru tulis dalam Diwan Abbasiyah. Setelah Hulagu merebut Baghdad pada tahun 1258 M, ia tetap tinggal di sana dan pekerjaannya di bawah asuhan Mongol berkembang pesat; ia adalah teman dari [[person/ata-malik-al-juwayni|Atta Malak Al-Juwaini]] Sejarawan dan gubernur kota bagi bangsa Mongol, mengajarkan kaligrafi kepada putra-putranya, dan saudaranya Shams al-Din, pemilik Diwan. Ia adalah contoh [[person/ibn-al-bawwab|Anak penjaga pintu]] Pemilik buku, bekerja di [[building/mustansiriyya-madrasa|Sekolah Al-Mustansiriya]] Di bawah pengawasan Sejarawan [[person/ibn-al-fuwati|Ibn al-Futi]]. Tanggal kematiannya yang paling mungkin adalah 697 atau 698 H (1297–1299 M), dan sumber sepakat bahwa ia dimakamkan di Baghdad dekat sebuah makam [[person/ahmad-ibn-hanbal|Ahmad ibn Hanbal]]. {cite:blair-islamic-calligraphy-2006 p. 282}
 
-## The difficulty of knowing his hand
-Blair warns that textual descriptions of his style are brief and metaphorical: [[person/dust-muhammad-haravi|Dust Muhammad]], in his album preface of 951/1544, credits him with perfecting the round naskh developed by Ibn Muqla. Because of his prestige, many manuscripts and specimens bear his signature, authentic and otherwise, and no scholar has yet established a method for telling genuine work from later fakes. His three main followers in Iraq were [[person/ahmad-al-suhrawardi|Ahmad al-Suhrawardi]], Arghun al-Kamili and Nasrallah Tabib; another pupil, [[person/ibn-al-wahid|Ibn al-Wahid]], carried the Six Pens to Cairo. {cite:blair-islamic-calligraphy-2006 p. 282} {cite:blair-islamic-calligraphy-2006 p. 283} {cite:blair-islamic-calligraphy-2006 p. 333} {cite:blair-islamic-calligraphy-2006 p. 386}
+## Kesulitan mengetahui rencananya
+Blair mencatat bahwa deskripsi tekstual dari naskahnya secara metaforis ringkas: F [[person/dust-muhammad-haravi|Dost Mohammad]] Dalam pengantar karya sulapannya (951 H / 1544 M), ia diakui telah menguasai manuskrip melingkar yang dibuat oleh Ibn Muqla. Karena ketenarannya, banyak Al-Qur'an dan manuskrip yang menandatanganinya, termasuk yang asli dan lainnya, dan belum ada yang menetapkan metode yang membedakan yang asli dari yang dipalsukan. Pengikutnya yang paling menonjol di Irak adalah tiga: [[person/ahmad-al-suhrawardi|Ahmed Al-Suhrawardi]] dan Arghun al-Kamli, Nasrallah al-Tabib, serta di antara muridnya [[person/ibn-al-wahid|anak tunggal]] yang membawa enam pena itu ke Kairo. {cite:blair-islamic-calligraphy-2006 p. 282} {cite:blair-islamic-calligraphy-2006 p. 283} {cite:blair-islamic-calligraphy-2006 p. 333} {cite:blair-islamic-calligraphy-2006 p. 386}

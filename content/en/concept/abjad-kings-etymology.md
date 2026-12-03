@@ -2,12 +2,13 @@
 id: concept/abjad-kings-etymology
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/abjad-kings-etymology.md}
 ---
 ## Overview
-Al-Masudi relates that the letters of the abjad, twenty-nine in number, on which the reckoning of letter values (hisab al-jummal) is based, are named after the kings of the people of Shu'ayb, of the Banu al-Mahd ibn Jundal ibn Ya'sub ibn Madyan. {cite:muruj-al-dhahab p.459}
+Al-Mas'udi menceritakan bahwa surat-surat Abjad, yang berisi dua puluh sembilan huruf dan didasarkan pada perhitungan nilai huruf (jumlah dari jumlah tersebut), dinamai menurut raja-raja suku Shu'ayb dari Banu al-Mahd ibn Jandal ibn Yasab ibn Midian. {cite:muruj-al-dhahab p.459}
 
-## The names
-Abjad was king of Mecca and its surroundings in the Hijaz. Hawwaz and Hutti were two kings in the land of Wajj, which is the land of al-Ta'if and the parts of Najd joined to it. Kalaman, Sa'fas and Qarashat were kings of Midian, and it is said they were in the land of Egypt. {cite:muruj-al-dhahab p.459}
+## Nama-nama
+Abjad adalah raja Mekah dan sekitarnya di Hijaz. Hawaz, Hati, dan Hati, adalah dua raja di tanah Al-Waj, yang merupakan tanah Taif dan bagian Najd yang menggabungkannya. Kalman, Safa, dan Qarashat adalah raja Midian, dan dikatakan mereka berada di tanah Mesir. {cite:muruj-al-dhahab p.459}
 
-Al-Masudi notes that there are other accounts of the letters besides this one, which the records here do not set out.
+Al-Mas'udi menunjukkan bahwa ada catatan lain tentang surat-surat tersebut selain yang ini, yang tidak dijelaskan dalam catatan di sini.

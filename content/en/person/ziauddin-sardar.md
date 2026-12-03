@@ -2,16 +2,17 @@
 id: person/ziauddin-sardar
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ziauddin-sardar.md}
 ---
-## Summary
-Ziauddin Sardar (born 31 October 1951) is a British-Pakistani scholar, writer, cultural critic and public intellectual who specialises in Muslim thought. Prospect magazine named him one of Britain's top 100 public intellectuals, and The Independent called him 'Britain's own Muslim polymath'. {cite:wikipedia-ziauddin-sardar-en} {cite:wikidata-ziauddin-sardar}
+## Ringkasan
+Ziauddin Sardar (lahir 31 Oktober 1951) adalah seorang peneliti, penulis, dan kritikus budaya asal Pakistan asal Inggris yang mengkhususkan diri dalam pemikiran Muslim. Majalah Prospect menempatkannya di antara 100 intelektual publik terbaik di Inggris, dan The Independent menyebutnya sebagai "Ensiklopedia Muslim Inggris." {cite:wikipedia-ziauddin-sardar-en} {cite:wikidata-ziauddin-sardar}
 
-## Early life and education
-He was born in Dipalpur, Punjab, Pakistan, and was educated and brought up in Britain. He read physics and then information science at City University, London. {cite:wikipedia-ziauddin-sardar-en}
+## Kehidupan Awal dan Pendidikan
+Ia lahir di Depalpur, Punjab, Pakistan, dan dididik serta dibesarkan di Inggris. Ia belajar fisika dan kemudian ilmu informasi di City University of London. {cite:wikipedia-ziauddin-sardar-en}
 
 ## Career
-He spent five years at King Abdul Aziz University in Jeddah, where he became an authority on the Hajj, then returned to work as Middle East correspondent of Nature and New Scientist, joined London Weekend Television in 1982, and was among the founders of Inquiry, a magazine of Muslim ideas and policy. He edited the journal Futures from 1999, launched the quarterly Critical Muslim in 2012, established the Center for Postnormal Policy and Futures Studies in 2014, and was appointed director of the International Institute of Futures Studies at the International Islamic University Malaysia in 2025. He has written and edited more than sixty books. {cite:wikipedia-ziauddin-sardar-en}
+Ia bekerja selama lima tahun di Universitas King Abdulaziz di Jeddah, di mana ia menjadi referensi dalam urusan Haji, lalu kembali sebagai koresponden untuk majalah Nature dan New Scientist, bergabung dengan London Weekend TV pada tahun 1982, dan ikut mendirikan majalah 'Enquire.' Ia telah mengedit majalah 'Futures' sejak 1999, meluncurkan 'Critical Muslim' pada tahun 2012, dan telah menulis serta mengedit lebih dari enam puluh buku. {cite:wikipedia-ziauddin-sardar-en}
 
-## Sources
-- The defined source entities cited above, recorded in `data/source/`.
+## Referensi
+- Sumber-sumber yang disebutkan di atas, yang tercatat dalam `data/source/`.
