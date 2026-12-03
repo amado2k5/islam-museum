@@ -2,10 +2,12 @@
 id: source/usd-al-ghaba
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/source/usd-al-ghaba.md}
 ---
-## Overview
-Usd al-Ghaba fi Ma'rifat al-Sahaba by Ibn al-Athir, Dar Ibn Hazm, Beirut, 1st edition 1433 AH / 2012 CE. Primary source, book, in Arabic. A biographical dictionary of the Companions by Izz al-Din Ibn al-Athir (d. 630 AH), arranged alphabetically, gathering earlier material with chains and criticism. The edition used here is Dar Ibn Hazm, Beirut, 1st edition 1433 AH / 2012 CE, from a photographic copy in the local repository; page numbers are those of the printed book.
+
+## Ikhtisar
+"Singa Hutan dalam Pengetahuan Para Pendamping" — Ibn al-Athir, Dar ibn Hazm, Beirut (Edisi Pertama 1433 H / 2012 M). Sumber Primer — Buku — dalam bahasa Arab. Kamus Biografi Para Sahabat oleh Izz al-Din Ibn al-Athir (wafat 630 H), disusun secara alfabetis, menggabungkan apa yang mendahuluinya dengan rantai transmisi dan kritik; edisi yang didukung di sini: Dar Ibn Hazm, Beirut, Edisi Pertama 1433 H / 2012 M, dari fotokopi di repositori lokal, dengan nomor pada halaman cetak.
 
 ## Reliance on it
-This source is cited in 3 museum records.
+Sumber ini dikutip dalam 3 catatan museum.
