@@ -2,14 +2,14 @@
 id: work/les-croisades-vues-par-les-arabes
 lang: id
 source_lang: ar
-translators: ["Devin, translation from the Arabic, run ulama-books210-art3a"]
-status: { review: published }
-provenance: { generated_by: "Devin", model: "unknown", run: "ulama-books210-art3a", source: "content/ar/work/les-croisades-vues-par-les-arabes.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/work/les-croisades-vues-par-les-arabes.md}
 ---
 ## Ringkasan
 
-*Les croisades vues par les Arabes* adalah buku berbahasa Prancis karya Amin Maalouf yang terbit pada 1983. Terjemahan Inggris Jon Rothschild, *The Crusades Through Arab Eyes*, terbit di London oleh Al Saqi pada 1984 dan di New York oleh Schocken pada 1985, dan edisi Arabnya terbit di Beirut oleh Dar al-Farabi pada 1993. {cite:openlibrary-croisades-vues-par-les-arabes} {cite:encyclopedia-com-amin-maalouf}
+*Rasa Ingin Tahu Orang Arab* adalah sebuah buku dalam bahasa Prancis yang ditulis oleh Amin Maalouf, diterbitkan pada tahun 1983. Diterjemahkan oleh John Rothschild, bahasa Inggris: *The Crusades Through Arab Eyes*, diterbitkan di London oleh Dar Al-Saqi pada tahun 1984 dan di New York oleh Shoken pada tahun 1985, serta edisi Arab oleh Dar Al-Farabi di Beirut pada tahun 1993. {cite:openlibrary-croisades-vues-par-les-arabes} {cite:encyclopedia-com-amin-maalouf}
 
 ## Penerbitan dan edisi
 
-Deskripsi penerbit untuk terjemahan Inggrisnya menyebut Maalouf memakai karya sekitar dua puluh penulis kronik Arab yang sezaman dengan Perang Salib, saksi mata dan sering pelaku peristiwa, menuturkan ulang kisah mereka dengan gaya mereka sendiri, dan menelusuri dua abad yang menentukan dalam sejarah Timur Tengah. {cite:archive-org-crusades-through-arab-eyes}
+Deskripsi penerbit tentang terjemahan bahasa Inggris menyatakan bahwa Maalouf mendasarkan karyanya pada karya dua puluh sejarawan Arab kontemporer tentang Perang Salib, yang merupakan saksi mata dan sering kali berpartisipasi dalam peristiwa tersebut, serta menceritakan kembali kisah mereka dengan gaya mereka sendiri dan menelusuri dua abad penting sejarah Timur Tengah. {cite:archive-org-crusades-through-arab-eyes}
