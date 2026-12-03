@@ -2,12 +2,14 @@
 id: person/qabisa-ibn-dhuayb
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/qabisa-ibn-dhuayb.md}
 ---
-## خلاصہ
-قبیصہ بن ذؤیب بن عمرو خزاعی، مدینہ کے باشندے۔ شیرازی کہتے ہیں کہ ابو الزناد نے انہیں مدینہ کے چار فقہاء میں شمار کیا، ان کے ساتھ سعید بن المسیب، عبد الملک بن مروان اور عروہ بن زبیر بھی تھے {cite:salabi-umayyad-state-2020 p.33-36}۔
 
-ماخذ انہیں عبد الملک کا وزیر، مشیر، اور سفر و حضر میں ساتھی بتاتا ہے۔ انہوں نے عبد العزیز بن مروان کو ولی عہدی سے ہٹانے کی مخالفت کی، سعید بن المسیب کو کوڑے لگنے کے بعد ان کے معاملے میں سفارش کی، اور زہری کو عبد الملک کے قریب کیا {cite:salabi-umayyad-state-2020 p.33-36}۔
+## جائزہ
+القبسا بن زعیب بن عمرو الخزائی، مدینہ سے۔ الشیرازی کہتے ہیں کہ ابو الزینه نے انہیں مدینہ کے چار فقہاء میں شمار کیا، جن میں سعید بن المسیب، عبدالملک بن مروان اور عوراہ بن الزبیر بھی شامل تھے۔ {cite:salabi-umayyad-state-2020 p.33-36}
+
+کتاب میں انہیں عبدالملک کے سفروں اور وطن میں وزیر، مشیر اور قریبی ساتھی کے طور پر بیان کیا گیا ہے۔ انہوں نے عبدالعزیز ابن مروان کو خلافت سے ہٹانے کی مخالفت کی، سعید ابن المسیب کی شکست کے بعد ان کے حق میں مداخلت کی، اور الزهری کو عبدالملک سے لایا۔ {cite:salabi-umayyad-state-2020 p.33-36}
 
 ## وفات
-شیرازی بیان کرتے ہیں کہ یحییٰ نے کہا کہ ان کی وفات 87 ہجری میں ہوئی، جبکہ واقدی کے مطابق 86 ہجری میں شام میں ہوئی {cite:tabaqat-fuqaha-abbas-1981}۔ صلابی ان کی وفات 86 ہجری بتاتے ہیں، ایک قول 87 اور ایک قول 88 ہجری کا بھی ہے {cite:salabi-umayyad-state-2020 p.33-36}۔
+الشیرازی نے ذکر کیا کہ یحییٰ نے کہا کہ وہ 87 ہجری میں فوت ہوا، اور الوقیدی نے 86 ہجری میں شام میں۔ {cite:tabaqat-fuqaha-abbas-1981} منفی سال 86 ہجری، 87، یا 88 ہجری کے طور پر دیا گیا ہے۔ {cite:salabi-umayyad-state-2020 p.33-36}
