@@ -1,13 +1,13 @@
 ---
 id: concept/inha
 lang: en
-source_lang: fr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/concept/inha.md}
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/inha.md}
 ---
-## Definition
-Inha lexically means to inform and report, as in "I have informed the sovereign of this matter," and also to complete and end. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3567}
+## Definisi
+Kata "dia" secara harfiah berarti pelaporan dan pelaporan, seperti dalam "Saya telah memberitahu Raja tentang masalah ini," serta penyelesaian dan pengakhiran teks. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3567}
 
-## On trial
-The Malikites and Shafi'is use it to refer to informing another judge of their own decision so that they can enforce it, or of what has been submitted to a judge before a decision is rendered, as a request heard, so that the other judge can complete it. This can be done in person, by letter, or before two witnesses. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3567}
-- Details are addressed in the sections relating to the application and the judgment. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3567}
+## Dalam Persidangan
+Malikis dan Shafi'i menggunakan ini untuk merujuk pada pemberitahuan kepada hakim lain tentang keputusan mereka sendiri agar dapat dilaksanakan, atau apa yang disampaikan kepada hakim sebelum keputusan dikeluarkan, sebagai permintaan untuk dipertimbangkan agar hakim lain dapat menyelesaikannya. Hal ini dapat dilakukan secara langsung, melalui pidato, atau di depan dua saksi. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3567}
+- Rincian dibahas dalam bagian yang berkaitan dengan permohonan dan putusan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3567}

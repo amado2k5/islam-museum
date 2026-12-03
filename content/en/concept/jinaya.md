@@ -2,22 +2,20 @@
 id: concept/jinaya
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5, draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/jinaya.md}
 ---
 
-## Overview
+## Ringkasan
 
-In fiqh a jinaya is any forbidden act against a person, body or property. The encyclopedia divides it into killing, injuries short of killing, and offences against what is life in one respect and not another, such as the unborn child. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6518} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6519}
+Dalam yurisprudensi, kejahatan adalah tindakan terlarang yang dilakukan terhadap seseorang, tubuh, atau properti. Ensiklopedia membaginya menjadi kejahatan terhadap kehidupan (pembunuhan), kejahatan terhadap yang kurang dari kehidupan, dan kejahatan terhadap kehidupan tanpa wajah, seperti janin. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6518} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6519}
 
-## Killing
+## Pembunuhan
+Pembunuhan dibagi menurut niat yang disengaja menjadi sengaja, semi-sengaja, dan kecelakaan, dan menurut Hanafi, mereka menambahkan apa yang dilakukan dalam proses kesalahan dan pembunuhan karena sebab. Pembunuhan sengaja mengakibatkan pembunuhan sengaja, dosa, dan kehilangan warisan dari pembunuh. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6519} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6520}
 
-Killing is classed by intent as intentional, quasi-intentional or accidental; the Hanafis add two further categories. Intentional killing brings retaliation (qisas), sin, and loss of inheritance for the killer. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6519} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6520}
+## Di bawah diri
+Pembalasan (qisa) diperlukan untuk kasus yang kurang dari nyawa dengan memotong anggota tubuh, melukai, atau sengaja menghilangkan manfaat, dan kesamaan diperlukan pada tempat dan manfaat, serta dianggap sebagai kesempurnaan dan keabsahan anggota tubuh. Putusan bervariasi mengenai yang dijelaskan, Hashem, yang diturunkan, dan pengikut. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6523} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6527} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6539}
 
-## Injuries short of killing
-
-Retaliation for injuries requires intent and equivalence of the organ and of its use, and the rules differ for wounds to the head and face, to the teeth, to the breasts and to the male organ. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6523} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6527} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6539}
-
-## Blood-money and compensation
-
-Fixed sums apply to the loss of limbs, including fingers and teeth, and to certain head wounds; where no sum is fixed, a discretionary award (hukuma) is due. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6542} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6543} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6544}
+## Uang darah dan uang
+Diyah diperkirakan berdasarkan penampilan anggota tubuh, termasuk jari dan gigi, serta apa yang ditetapkan oleh Syariah untuk tengkorak, dan jika tidak ada penentuan seperti itu, maka ada pemerintahan yang adil. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6542} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6543} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6544}
 

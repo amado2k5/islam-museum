@@ -2,11 +2,12 @@
 id: concept/iltimas
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/iltimas.md}
 ---
-## Definition
-Iltimas is seeking in the lexical sense; its frequentative form means seeking again and again. In the technical sense it is a request between equals, where the one who asks and the one asked are on the same footing. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3314}
+## Definisi
+Eltimas adalah pencarian dalam arti leksikal; bentuk berulangnya berarti pencarian berulang. Secara teknis, ini adalah permintaan antara yang sama, di mana baik peminta maupun peminta berada di tempat yang sama. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3314}
 
-## Ruling
-- Asked for: such as seeking the crescent of Ramadan, which is obligatory for the Hanafis and recommended for most jurists; seeking water before tayammum, which is obligatory; and seeking the Night of Power in night prayer, which is recommended. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3314}
-- Forbidden: when the thing sought is forbidden by the Law, such as seeking wine or any other prohibited thing. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3314}
+## Putusan
+- Diperlukan untuk: seperti mencari bulan sabit Ramadan, yang wajib menurut Hanafi dan direkomendasikan oleh sebagian besar ahli hukum; meminta air sebelum tayammum, yang wajib; dan meminta malam otoritas dalam shalat malam, yang direkomendasikan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3314}
+- Muharram: Ketika barang yang diminta dilarang menurut Syariah, seperti meminta alkohol atau hal terlarang lainnya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3314}

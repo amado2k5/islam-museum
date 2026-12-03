@@ -2,15 +2,16 @@
 id: concept/janah
 lang: en
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/janah.md}
 ---
 
 ## Nature and selection
-A bird's wing. The best is the chicken's wing; goose wings are easy to digest {cite:canon-ibn-sina-print-v1 p.426}.
+Sayap burung. Yang terbaik adalah sayap ayam; sayap angsa mudah dicerna {cite:canon-ibn-sina-print-v1 p.426}.
 
 ## Temperament and actions
-Actions: the wing is lighter as food because of much movement and exercise, and heavier because of the meat in it and its nearness to the heart {cite:canon-ibn-sina-print-v1 p.426}.
+Kata kerja: Sayap lebih ringan seperti makanan karena banyak gerakan dan olahraga, dan lebih berat karena daging di dalamnya dan kedekatannya dengan jantung {cite:canon-ibn-sina-print-v1 p.426}.
 
 ## Uses by organ
-Swellings and pustules: it is said that the feathers of the dove's wing, mixed with the same amount of henbane, burnt and crushed, and put into bread like salt, dissolve scrofulous swellings of the neck without the knife; the same when put back on the bread {cite:canon-ibn-sina-print-v1 p.427}.
-Excretory organs: it is said that the bread made so loosens the bowels and purges greatly {cite:canon-ibn-sina-print-v1 p.427}.
+Pembengkakan dan jerawat: Dikatakan bahwa bulu sayap merpati, dicampur dengan jumlah ornamen yang sama, dibakar dan diperes, lalu diletakkan di roti seperti garam, melarutkan bengkak kasar di leher tanpa pisau; hal yang sama berlaku saat diaplikasikan lagi pada roti {cite:canon-ibn-sina-print-v1 p.427}.
+Mengeluarkan organ: Roti yang dibuat dengan cara ini dikatakan dapat melonggarkan usus dan membersihkannya secara signifikan {cite:canon-ibn-sina-print-v1 p.427}.
