@@ -2,27 +2,27 @@
 id: person/ali-ibn-sahl-al-isfahani
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
 status: {review: draft}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/ali-ibn-sahl-al-isfahani.md}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/ali-ibn-sahl-al-isfahani.md}
 ---
 ## Résumé
-Abu al-Hasan Ali ibn Sahl al-Isfahani al-Sufi, un érudit uni à Dieu et préservé dans la vertu, qui se disciplina jusqu'à la finir, passa des jours sans nourriture et passa des nuits debout. [[person/abu-nuaym-al-asbahani-ahmad|Abu Nu'aym]] lui remet un avis dans [[work/hilyat-al-awliya|Hilyat al-Awliya]] (numéro imprimé 687, pages 404 et 405). {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/404}
+Abu al-Hasan Ali ibn Sahl al-Isfahani le soufi, un encreur enraciné dans la vertu, lutta pour se perfectionner, s'abstenant de manger pendant des jours et restant éveillé tard dans la nuit. Biographie de lui [[person/abu-nuaym-al-asbahani-ahmad|Abu Naeem]] Dans "[[work/hilyat-al-awliya|Ornement pour saint]]» (Biographie imprimée 687) aux pages 404 et 405 du tome dix. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/404}
 
-## Sa discipline
-Abu Hamid Ahmad ibn Rustam, cité comme source, affirme qu'Ali fut parmi ceux aidés à s'opposer au soi. Il avait été élevé dans le luxe et le confort, et sa discipline l'avait raffiné ; elle l'empêchait parfois de manger pendant vingt jours, période durant laquelle il restait debout toute la nuit. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/404}
+## Son combat
+Abu Hamid Ahmad ibn Rustam racontait qu'Ali faisait partie de ceux qui soutenaient le renoncement de soi, car sa discipline le purifiait après avoir grandi dans les bénédictions et le luxe. Cela l'a peut-être empêché de manger pendant vingt jours, période durant laquelle il passait la nuit debout ailleurs. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/404}
 
-## Jugement et témoins
-Il est rapporté, par l'intermédiaire d'Abu Abd Allah Ahmad ibn Ishaq al-Shammar, qu'il n'a jamais soumis une affaire à jugement sauf avec un tuteur et deux témoins. La phrase comporte des mots flous dans le scan, si bien que sa formulation complète n'est pas donnée. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/404}
+## Procès et témoignages
+Il est raconté par Abu Abdullah Ahmad ibn Ishaq al-Shammar qu'il a entendu Ali ibn Sahl dire : Je n'ai jamais été médiateur sauf avec mon urine et deux témoins ; dans cette phrase, il y a des mots flous dans les enquêtes qui ne sont pas rapportés en détail. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/404}
 
-## Le rêve
-Il raconte que le désir l'a submergé tôt sur son chemin, le distrayant de la nourriture et du travail, et dans une somnolence il s'est aperçu entrer au Paradis. Il vit un grand palais élevé, censé appartenir à Muhammad ibn Yusuf (la figure imprimée en 686), puis un autre palais dans lequel on lui dit : ceci est le vôtre, Abu al-Hasan. Une femme dont la lumière surpassait tout apparut, puis se détourna en disant qu'il ne les désirait pas. Il entendit alors une voix récitant un vers, qu'il prit comme lui adressé ; ce vers n'est pas cité ici. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/404}
+## Vision
+On dit que le désir le submergea au début de ses affaires, détournant son attention de la nourriture et du travail. Dans son sommeil, il vit qu'il était entré au Paradis, et il vit un grand palais élevé censé appartenir à Muhammad ibn Yusuf, puis un autre palais où on lui dit : « Pour toi, ô Abu al-Hasan. » Puis une femme lui apparut, dont le visage lumineux dissimulait tout, et la femme se retourna, disant qu'elle ne les voulait pas. Puis il entendit une voix récitant un verset de poésie dont les mots ne sont pas cités ici. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/404}
 
-## Sa lettre à al-Junayd
-Ali ibn Harun, compagnon d'Abu al-Qasim al-Junayd, raconte qu'il lut une lettre qu'Ali ibn Sahl écrivit à al-Junayd, qui s'ouvre par une longue prière pour le succès, l'union avec Dieu et la satisfaction. La lettre n'est pas donnée en entier. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/405}
+## Sa lettre à Al-Junaid
+Ali ibn Harun, compagnon d'Abu al-Qasim al-Junayd, rapporta qu'il avait lu le livre d'Ali ibn Sahl à al-Junayd, qui contenait une grande prière pour la réussite, l'unité et la satisfaction, mais il ne poursuivit pas l'intégralité du livre. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/405}
 
-## Sa mort
-Son fils raconte qu'il entendit des compagnons d'Ali ibn Sahl dire qu'il avait l'habitude de dire : ma mort ne sera pas comme la tienne, à cause de maux et de maux ; elle viendra par un appel qui sera répondu. Le premier mot de cette phrase est flou dans le scan, et n'est pas lu ici. Un jour, assis parmi une compagnie, il dit : à votre service, et tomba mort. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/405}
+## Tue-le
+Son fils raconta qu'il avait entendu les compagnons Ali ibn Sahl dire qu'il avait l'habitude de dire : Ma mort n'est pas comme la vôtre due à la maladie et à la maladie, mais à cause du sang (le mot n'est pas clair dans l'omission) et d'une réponse. Un jour, assis en groupe, il dit : « Labbayk », et il tomba morte. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/405}
 
-## Un rapport d'Anas
-Il relate, par l'intermédiaire de Sulayman ibn Ahmad, d'Ali ibn Sahl al-Sufi al-Ispahani, d'Ibn Mahdi, d'Ali ibn Salih, d'al-Qasim, de Humayd al-Tawil, d'Anas, un rapport sur l'aide à son frère, qu'il soit oppresseur ou opprimé ; aider un oppresseur signifie le retenir de l'oppression. La formulation n'est pas donnée ici. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/405}
+## Hadith d'Anas
+Cette histoire est racontée par Sulayman ibn Ahmad, par Ali ibn Sahl al-Sufi al-Isfahani, par Ibn Mahdi, par Ali ibn Salih, par al-Qasim, par Humayd al-Tawil, par Anas, un hadith sur un frère qui soutient qu'il soit oppresseur ou opprimé, et qui soutient l'oppresseur en l'empêchant de commettre des erreurs. Ses paroles ne sont pas citées ici. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/405}

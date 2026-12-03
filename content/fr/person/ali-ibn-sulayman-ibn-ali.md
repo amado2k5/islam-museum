@@ -2,22 +2,22 @@
 id: person/ali-ibn-sulayman-ibn-ali
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/ali-ibn-sulayman-ibn-ali.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/ali-ibn-sulayman-ibn-ali.md}
 ---
-## Vue d'ensemble
-Ali ibn Sulayman ibn Ali ibn Abd Allah ibn al-Abbas, de la famille abbaside. Al-Baladhuri le mentionne comme gouverneur d'al-Jazira et de Qinnasrin. {cite:futuh-buldan-maarif-1407}
+## Résumé
+Ali ibn Sulayman ibn Ali ibn Abdullah ibn al-Abbas, issu de la famille abbasside. Al-Baladhuri le désignait comme gouverneur de Jazira et de Qasrine. {cite:futuh-buldan-maarif-1407}
 
-## La ville d'al-Hadath
-Il construisit la ville d'al-Hadath en briques de boue, et elle fut nommée al-Muhammadiyya. Al-Mahdi mourut en 169 H, alors qu'ils venaient tout juste de la terminer, c'est pourquoi on l'appelle aussi al-Mahdiyya et al-Hamdiyya. Les données relient cela à [[event/founding-of-al-hadath|la fondation d'al-Hadath]]. {cite:futuh-buldan-maarif-1407}
+## Ville des événements
+Il fonda la ville de Hadath au Liban, qui fut nommée Al-Muhammadiyah. Al-Mahdi mourut après l'achèvement de la construction en 169 H ; cette ville est également connue sous les noms d'Al-Mahdia et Al-Hamdiyah. Il relia ces données à [[event/founding-of-al-hadath|Création de l'événement]]. {cite:futuh-buldan-maarif-1407}
 
-Al-Baladhuri rapporte d'Abu al-Khattab qu'il y assigna quatre mille personnes et les y installa, et que deux mille hommes y furent transférés depuis Malatya, Shamshat, Samisat, Kaysum, Duluk et Ra'ban. {cite:futuh-buldan-maarif-1407}
+Al-Baladhuri raconta d'Abu Al-Khattab qu'il y avait nommé quatre mille personnes, qu'il les stationna, et qu'il amena deux mille personnes de Malatya, Mashmat, Sumisat, Kisum, Duluk et Ra'ban. {cite:futuh-buldan-maarif-1407}
 
-## Al-Raqqa
-Il était venu auparavant comme gouverneur d'al-Jazira, et il déplaça les marchés d'al-Raqqa vers l'espace ouvert entre al-Raqqa et al-Rafiqa (voir [[event/founding-of-rafiqa|la fondation d'al-Rafiqa]]). {cite:futuh-buldan-maarif-1407}
+## Raqqa
+Auparavant, il était arrivé sur l'île en tant que gouverneur, déplaçant le marché de Raqqa vers l'espace entre Raqqa et Rafqa (voir [[event/founding-of-rafiqa|La création d'al-Rafiqa]]). {cite:futuh-buldan-maarif-1407}
 
-## Son renvoi
-Al-Hadi le congédia et nomma Muhammad ibn Ibrahim à sa place. {cite:futuh-buldan-maarif-1407}
+## Isolement
+Il fut renversé par Musa al-Hadi et remplacé par Muhammad ibn Ibrahim. {cite:futuh-buldan-maarif-1407}
 
-## Notes pour les chercheurs
-- Les informations proviennent uniquement de « Futuh al-Buldan » (pages 247 et 268 selon les données de la source), et nécessitent une source supplémentaire.
+## Note aux chercheurs
+- Informations uniquement provenant de « Futuh al-Buldan » (pp. 247, 268 selon les sources) ; des sources supplémentaires sont nécessaires.

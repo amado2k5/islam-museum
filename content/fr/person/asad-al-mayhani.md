@@ -2,11 +2,11 @@
 id: person/asad-al-mayhani
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/asad-al-mayhani.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/asad-al-mayhani.md}
 ---
 ## Vue d'ensemble
-Le savant Majd al-Din As'ad b. Abi'l-Nasr al-Mayhani — de Mihna, un village près de Tus entre Sarakhs et Abiward — auteur de la Ta'liqa ; il a lu le fiqh à Marw, son excellence s'est répandue et sa renommée a parcouru, il a dirigé à deux reprises la Nizamiyya de Bagdad et formé de nombreux élèves ; une intelligence ardente formée sous Abu'l-Muzaffar al-Sam'ani et al-Muwaffaq al-Harawi, et un homme de religion et de scrupulosité. {cite:shadharat-dhahab p. 560}
+Le savant Majd al-Din As'ad ibn Abi al-Nasr al-Mihani — originaire de Mahna, un village près de Tus entre Sarakhs et Abi Yurd — l'auteur d'al-Tula ; il étudia le droit à Marw, son excellence et sa renommée se répandirent, il dirigea deux fois le gouvernement de Bagdad et forma de nombreux étudiants ; une intelligence ardente formée par Abu al-Muzaffar al-Samani et al-Muwafaq al-Harawi, et c'était une personne religieuse et méticuleuse. {cite:shadharat-dhahab p. 560}
 
 ## Son dernier voyage
-Né à Mihna en 461, il voyagea à Ghazna et devint célèbre dans ces régions, puis vint à Bagdad où les gens profitèrent de lui et de sa méthode khilaf ; envoyé de Bagdad comme envoyé à Hamadan, il y mourut en 527. {cite:shadharat-dhahab p. 560}
+Il naquit à Muhna en 461, voyagea à Ghazni, devint célèbre là-bas, puis vint à Bagdad où les gens profitèrent de lui et de son approche de type califat ; il fut envoyé de Bagdad comme envoyé à Hamadan, où il mourut en 527. {cite:shadharat-dhahab p. 560}

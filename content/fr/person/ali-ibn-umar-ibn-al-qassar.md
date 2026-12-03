@@ -2,8 +2,8 @@
 id: person/ali-ibn-umar-ibn-al-qassar
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/ali-ibn-umar-ibn-al-qassar.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/ali-ibn-umar-ibn-al-qassar.md}
 ---
 ## Résumé
-Ali ibn Umar ibn Ahmad, Abu al-Hasan al-Baghdadi, connu sous le nom d'Ibn al-Qassar, un juriste malichis, usuli et hafiz. Il étudia avec Abu Bakr al-Abhari et Ali ibn al-Fadl al-Suri ; Abu Dharr al-Harawi, Abd al-Ghani al-Hafiz et Abd al-Wahhab enseignèrent sous sa direction. Al-Khatib al-Baghdadi le qualifia de fiable. Son livre sur les questions contestées est le plus vaste de l'école. Le texte imprimé ne donne ici aucune date de décès. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13357}
+Ali ibn Umar ibn Ahmad, Abu al-Hasan al-Baghdadi ibn al-Qassar, était un juriste mailli, mémorisateur d'udal et mémorisateur. Il étudia le droit sous la direction d'Abu Bakr al-Abhari et d'Ali ibn al-Fadl al-Suri. Il fut également étudié par Abu Dharr al-Harawi, Abd al-Ghani al-Hafiz, Abd al-Wahhab et Muhammad ibn Amrus. Il fut autorisé par al-Khatib al-Baghdadi. Il écrivit également un livre sur des différends que Malikis ignorait comme étant plus grands que les siens. (? - Le livre ne mentionne pas la date de décès). {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13357}
