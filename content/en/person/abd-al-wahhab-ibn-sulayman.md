@@ -2,13 +2,17 @@
 id: person/abd-al-wahhab-ibn-sulayman
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/abd-al-wahhab-ibn-sulayman.md}
 ---
 ## Overview
-Abd al-Wahhab ibn Sulayman ibn Ali ibn Mushrif al-Tamimi al-Najdi was a Hanbali jurist, whom al-Zirikli lists in al-A'lam under the heading Ibn Mushrif. He gives his death as 1153 AH, 1740 CE, and prints a zero for the year of birth, meaning it is unknown {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 182}.
 
-## Life
-He came from al-Uyayna in Najd and held its judgeship, then moved from there to Huraymila {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 182}. Al-Zirikli names him as the father of Muhammad ibn Abd al-Wahhab, whom he calls the imam of the Hanbalis of Najd {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 182}.
+Abdul Wahhab ibn Sulayman ibn Ali ibn Mushrif al-Tamimi al-Najdi was a Hanbali jurist, mentioned by al-Zarkali in 'Al-A'lam' in a biography titled 'Ibn Mushrif.' He mentions his death in 1153 AH, corresponding to 1740 AD, and prints a zero in place of the year of birth, meaning it is unknown. {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 182}
 
-## Writings
-He left writings on some questions of jurisprudence {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 182}.
+## His Biography
+
+He was from the people of 'Uyaynah in Najd, and he was appointed as its judge, then moved from there to Harimla. {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 182} Al-Zarkali calls him the father of Muhammad ibn Abd al-Wahhab, and describes him as the Imam of the Hanbali Najd. {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 182}
+
+## His writings
+
+He left writings on some jurisprudential issues. {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 182}

@@ -2,31 +2,32 @@
 id: person/abdul-aleem-siddiqui
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/abdul-aleem-siddiqui.md}
 ---
 
-# Abdul Aleem Siddiqi
+# Abd El, Alim Siddiq
 
 ## Summary
 
-Muhammad Abdul Aleem Siddiqi (3 April 1892 – 22 August 1954) belonged to the Barelvi movement of Sunni Islam; he was an Islamic scholar and a spiritual master of the Qadiri order, a student of Ahmed Raza Khan Barelvi and the co-founder of the World Muslim Congress.{cite:wikipedia-abdul-aleem-siddiqui-en} The Arabic article records his spiritual development under the guidance of Maulana Ahmed Raza Khan.{cite:wikipedia-abdul-aleem-siddiqui-ar} His son was Shah Ahmad Noorani; no record for the son exists in the museum yet, so the relationship is stated in prose only.
+Muhammad Abdul Alim Siddiqui (April 3, 1892, in Meerut, India – August 22, 1954, in Medina) belonged to the Barelvi movement in Sunni Islam. He was an Islamic scholar, a spiritual guide in the Qadiriyya order, and a student of Ahmad Raza Khan Barilvi, as described in the English article.{cite:wikipedia-abdul-aleem-siddiqui-en} The Arabic article mentions his spiritual development under the guidance of Mawlana Ahmad Raza Khan.{cite:wikipedia-abdul-aleem-siddiqui-ar} He is the father of Shah Ahmad Noorani, and there is still no record of the son in the museum, so the relationship is mentioned only in the text.
 
-## Early life and education
+## His Upbringing and Education
 
-He was born on 3 April 1892 into a reputed scholarly family of Meerut; his father, Maulana Abdul Hakeem Siddiqi, was a mujtahid of his time and a descendant of Abu Bakr al-Siddiq.{cite:wikipedia-abdul-aleem-siddiqui-en} Reportedly he had completed memorisation of the Qur'an before the age of four and obtained his advanced Islamic studies degree, the Dars-e-Nizami, at sixteen; he obtained a BA in comparative religion and an LLB from Meerut College, and is said to have mastered thirteen languages.{cite:wikipedia-abdul-aleem-siddiqui-en} The Urdu article pairs his birth with 15 Ramadan 1310 AH, a Hijri pairing that does not convert to 3 April 1892; the Arabic article's own birth category gives 1309 AH, the year of the conversion.{cite:wikipedia-abdul-aleem-siddiqui-ur}{cite:wikipedia-abdul-aleem-siddiqui-ar}
+He was born into a noble scholarly family in Meerut, and his father, Mawlana Abdul Hakim Siddiqui, was a mujtahid in his time, descendant of Abu Bakr Al-Siddiq. It is said that he completed memorizing the Quran before the age of four and obtained his advanced academic certificate (formal studies) at sixteen, then earned a bachelor's degree in comparative religion and law from Merot College, mastering thirteen languages.{cite:wikipedia-abdul-aleem-siddiqui-ar} The Urdu article reads his birth as 15 Ramadan 1310 AH, which is an Hijri conjunction that does not correspond to April 3, 1892; and the Arabic article classifies the year of birth as 1309 AH, which is the correct year of conversion.{cite:wikipedia-abdul-aleem-siddiqui-ur}{cite:wikipedia-abdul-aleem-siddiqui-ar}
 
-## Bay'ah and khilafat
+## His Pledge and Succession
 
-He became a mureed of Imam Ahmed Raza Khan Barelvi in the Qadiriyya Razviya order and got his khilafat from him; he also received khilafat from Maulana Shah Abdul Aleem Siddiqi's contemporary Syed Zafaruddin Sha Bihari and from Mufti Didar Ali Shah Alwari for various chains.{cite:wikipedia-abdul-aleem-siddiqui-en} His name is connected to the development of the Bahawalpur Central Jamia Mosque in Pakistan, and he translated the first two chapters of the Qur'an into English with Syed Manzooruddin in 1950.{cite:wikipedia-abdul-aleem-siddiqui-en}
+He took the pledge of allegiance from Ahmad Raza Khan al-Barilvi, became his disciple in the Qadiriyya Razavi order, and obtained his caliphate. He also received spiritual ijazah from Sayyid Zafar al-Din Shah al-Bahari and Mufti of Didar Ali Shah al-Alwari in various chains.{cite:wikipedia-abdul-aleem-siddiqui-en} His name is associated with the development of the central Bahawalpur University mosque in Pakistan, and he translated the first two parts of the Quran into English with Syed Manzuruddin in 1950.{cite:wikipedia-abdul-aleem-siddiqui-en}
 
-## Missionary work
+## His Missionary Activities
 
-For over forty years he travelled propagating Islam in all parts of the world; in 1918 he visited East and South Africa, and in 1932 he founded the Malay Muslim missionary association in Singapore — the Arabic article calls it the All-Malaya Muslim Missionary Society — and built the first mosque in Singapore, the Abdul Aleem Siddique Mosque.{cite:wikipedia-abdul-aleem-siddiqui-ar} He visited Trinidad in 1933 and again in 1950 with his son Shah Ahmad Noorani, and arrived in Canada in 1939; in 1950 he launched the World Islamic Mission in Trinidad, and in 1948 and the years following he joined delegations for Pakistan at the United Nations and elsewhere and visited Japan, Indonesia, Malaysia, Sri Lanka and Nepal.{cite:wikipedia-abdul-aleem-siddiqui-en}{cite:wikipedia-abdul-aleem-siddiqui-ur}
+He traveled for more than forty years as a missionary of Islam around the world; in 1918 he visited East and South Africa, founded the All Malay Islamic Tabligh Society in Singapore in 1932, and built its first mosque, the Abdul Aleem Siddique Mosque; visited Trinidad twice (1933 and 1950) and Canada in 1939; launched the World Islamic Mission in Trinidad in 1950; accompanied Pakistani delegations to the United Nations from 1948; and visited Japan, Indonesia, Malaysia, Sri Lanka, and Nepal.{cite:wikipedia-abdul-aleem-siddiqui-ar}{cite:wikipedia-abdul-aleem-siddiqui-en}{cite:wikipedia-abdul-aleem-siddiqui-ur}
 
-## Death
+## His Death
 
-He died in Medina, Saudi Arabia, on 22 August 1954, and was buried in Jannat al-Baqi, the graveyard where many relatives and companions of the Prophet Muhammad are buried.{cite:wikipedia-abdul-aleem-siddiqui-en} The Arabic article dates his death to 22 Dhu al-Hijjah 1373 AH and records that he was buried in Baqi near the tomb of Uthman ibn Affan and the mothers of the believers.{cite:wikipedia-abdul-aleem-siddiqui-ar}
+He died in Medina on August 22, 1954, and was buried in Jannat al-Baqi', where many of the Prophet Muhammad's family and companions are buried.{cite:wikipedia-abdul-aleem-siddiqui-en} The Arabic article dates his death to 22 Dhu al-Hijjah 1373 AH and mentions that he was buried in Al-Baqi' near the grave of Uthman ibn Affan and the Mothers of the Believers.{cite:wikipedia-abdul-aleem-siddiqui-ar}
 
 ## References
 
-{{cite:wikipedia-abdul-aleem-siddiqui-en}} {{cite:wikipedia-abdul-aleem-siddiqui-ar}} {{cite:wikipedia-abdul-aleem-siddiqui-ur}} {{cite:wikidata-abdul-aleem-siddiqui}}
+{{cite:wikipedia-abdul-aleem-siddiqui-ar}} {{cite:wikipedia-abdul-aleem-siddiqui-en}} {{cite:wikipedia-abdul-aleem-siddiqui-ur}} {{cite:wikidata-abdul-aleem-siddiqui}}

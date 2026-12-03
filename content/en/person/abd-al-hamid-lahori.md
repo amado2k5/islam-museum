@@ -1,13 +1,13 @@
 ---
 id: person/abd-al-hamid-lahori
 lang: en
-source_lang: fr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/person/abd-al-hamid-lahori.md}
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/abd-al-hamid-lahori.md}
 ---
 
 ## Summary
-Abd al-Hamid Lahori wrote the most famous [[work/padshahnama-lahori|Padshah-nama]], the official biography of [[person/shah-jahan-mughal|Shah Jahan]] the illustrated copy of which is located at [[object/windsor-padshahnama|Windsor]]. He used for his first part the Padshah-nama of Muhammad Amin Qazwini, completed in 1646, so that, notes Milo Cleveland Beach, he could not have begun his text before that date. {cite:beach-grand-mogul-1978 p. 76}
+Abdul Hamid Lahouri wrote the most famous books [[work/padshahnama-lahori|Badshah Nama]], the official biography of [[person/shah-jahan-mughal|Shah Jahan]] The photocopy is located in [[object/windsor-padshahnama|Windsor]]. In its first part, he used the book of Badshah Muhammad Amin Qazwini, completed in 1646, so that Milo Cleveland Beach notes that he could not have started his text before that date. {cite:beach-grand-mogul-1978 p. 76}
 
 ## According to its text
-Beach cites his description of Shah Jahan's throne for the eighth year of the reign to show that contemporary accounts differ on the number and material of his columns, although all agree on peacocks. {cite:beach-grand-mogul-1978 p. 78}
+Picch cites his description of Shah Jahan's throne in the eighth year of his reign to show that contemporary accounts differ in the number and content of his articles, although everyone agrees on the peacocks. {cite:beach-grand-mogul-1978 p. 78}
