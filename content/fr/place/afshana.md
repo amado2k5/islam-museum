@@ -2,16 +2,16 @@
 id: place/afshana
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/place/afshana.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/place/afshana.md}
 ---
 ## Vue d'ensemble
-Afshana : un village près de [[place/bukhara|Boukhara]], où est né [[person/ibn-sina|Ibn Sina]].
+Afshana : un village voisin [[place/bukhara|Bukhari]], où [[person/ibn-sina|Enfant de l'année]] Né.
 
-Une source supplémentaire est nécessaire : les données de localisation ne comportent pas d’indication de source pour cette information.
+Des sources supplémentaires sont nécessaires : les données de localisation ne disposent pas de sources pour ces informations.
 
-## Dans le Mu'jam al-buldan de Yaqut
+## Dans Mu'jam al-buldan de Yaqut
 
-Yaqut donne le nom avec une fatha sur le hamza, un sukun sur le fa, une fatha sur le shin avec un point, et un nun et un ha à la fin. Il situe Afshana parmi les villages de Boukhara. {cite:mujam-al-buldan-sader-1995 1 p.231}
+Yaqut donne des noms avec fatha en hamza, fruit-pain en alpha, fatha aux pieds avec des points, et dernière religieuse et al-h. Il place Afshna parmi les villages de Boukhara. {cite:mujam-al-buldan-sader-1995 1 p.231}
 
-L'entrée de Yaqut est très brève. Il ne donne aucune autre description du village ; les détails concernant la naissance d'Ibn Sina proviennent donc du document existant et de ses sources, et non de Yaqut lui-même. {cite:mujam-al-buldan-sader-1995 1 p.231}
+L'entrée de Yaqut est très brève. Aucune description supplémentaire du village n'est donnée, donc les détails de la naissance d'un enfant d'un an proviennent des documents existants et de leurs propres sources, et non de Yaqt. {cite:mujam-al-buldan-sader-1995 1 p.231}

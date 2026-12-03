@@ -2,16 +2,16 @@
 id: place/abyssinia
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/place/abyssinia.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/place/abyssinia.md}
 ---
 ## Vue d'ensemble
-Abyssinie (Axoum) : le royaume au-delà de la mer Rouge ; occupant du Yémen à deux reprises, auteur de la campagne des éléphants, et plus tard refuge des émigrants musulmans.
+Abyssinie (Axum) : Le royaume au-delà de la mer Rouge ; Le Yémen fut occupé deux fois, auteur de la Campagne des éléphants, et devint plus tard un refuge pour les immigrants musulmans.
 
-## L'endroit
-Les Abyssins occupèrent d'abord le Yémen en 340 apr. J.-C., exploitant la rivalité entre Hamdan et Himyar, et leur occupation dura jusqu'en 378 apr. J.-C. {cite:tafhim-al-quran}.
+## Localisation
+L'Abyssinie occupa d'abord le Yémen en 340 apr. J.-C., profitant de la rivalité entre Hamdan et Himyar, et leur occupation se poursuivit jusqu'en 378 apr. J.-C. {cite:tafhim-al-quran}.
 
-Ils l'occupèrent à nouveau en 525 après J.-C. avec soixante-dix mille soldats sous le commandement d'Aryat et une flotte romaine ; parmi leurs gouverneurs se trouvait Abraha, auteur de la campagne des éléphants contre La Mecque {cite:mubarakpuri-raheeq}.
+Ils la reprirent ensuite en 525 apr. J.-C. avec soixante-dix mille soldats sous commandement aryen et une flotte romaine ; parmi leurs souverains se trouvait Ibraha, auteur de la Campagne des éléphants contre La Mecque {cite:mubarakpuri-raheeq}.
 
 ## Pour les jeunes visiteurs
-L'Abyssinie est un grand royaume africain situé face au Yémen ; elle a régné sur le Yémen pendant un certain temps, et c'est de là que provient la célèbre campagne des éléphants.
+L'Abyssinie était un grand royaume africain face au Yémen ; elle gouverna le Yémen pendant un certain temps, et c'est grâce à ce royaume que naquit la célèbre Campagne des éléphants.

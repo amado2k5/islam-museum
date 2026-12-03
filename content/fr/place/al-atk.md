@@ -2,15 +2,15 @@
 id: place/al-atk
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/place/al-atk.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/place/al-atk.md}
 ---
 
-## Cours et affluents
-Al-'Atk est une vallée du district de Nadid, la plus septentrionale de celles qui traversent la paroi ouest de l'escarpement de Tuwayk. C'est un véritable oued sujet à de fortes crues lors de pluies abondantes. Sa source se situe dans la plaine à l'ouest de Tuwayk, près de l'oasis d'al-Kasab, et elle sépare le district de Sudayt au nord de celui d'al-Mahmal au sud. Elle fend l'escarpement de Tuwayk par un étroit passage, et les vallées d'Urat, de Thadik, de la vallée principale de Sudayr, d'Ushayra et d'al-Hisy s'y jettent. {cite:encyclopaedia-of-islam-2 vol. 1 p. 796}
+## Rivières et affluents
+Al-Atak est une vallée de Nafud, la vallée la plus complète qui traverse la limite ouest des falaises de Tuwaiq au nord. C'est une véritable vallée qui déborde fortement chaque fois que de fortes pluies surviennent. Sa source se trouve dans les basses terres à l'ouest de Tuwaiq, près de l'oasis d'Al-Kasb, séparant la région de Sudair au nord et celle d'Al-Mahmal au sud. Les falaises de Tuwaiq sont divisées par une bande étroite, traversée par les vallées de l'Arit et de la Thadik, la vallée principale du Sudair, la vallée de l'Ashira et la vallée d'Al-Hasi. {cite:encyclopaedia-of-islam-2 vol. 1 p. 796}
 
-## Les puits de Hafar al-'Atk
-Près de l'extrémité de la vallée, à Rawdat al-Tanhah, juste à l'ouest des sables d'al-Dahna, se trouvent les puits d'eau douce de Hafar al-'Atk, plus d'une douzaine, tous revêtus de pierre et d'une profondeur d'environ 40 mètres. Chaque puits porte son propre nom, et ils marquent l'extrémité occidentale de Darb al-Kunhuri, un sentier désertique bien tracé partant d'al-Jubayl (Aynayn) sur la côte du Golfe. La tradition populaire veut que les premiers puits aient été creusés par les chefs des Banu Khalid. {cite:encyclopaedia-of-islam-2 vol. 1 p. 796}
+## Puits de forage Al-Atak
+Au bord de la vallée, à Rawdat Al-Tanha, à l'ouest des sables de la Dahna, se trouvent plus de dix puits Al-Atak, tous bordés de pierres, chacun d'environ 40 mètres de profondeur. Chaque puits porte son propre nom, et ces puits représentent l'extrémité ouest de Darb al-Kanhauri, une route désertique creusée depuis Jubail (Al-Ainain) sur la côte du golfe. La tradition populaire raconte que ce premier puits fut creusé par les chefs de la tribu Bani Khalid. {cite:encyclopaedia-of-islam-2 vol. 1 p. 796}
 
 ## Tribus et noms
-La vallée se situe sur le territoire des tribus de Subay' et d'al-Subul. En été, plusieurs milliers de Bédouins peuvent se rassembler à Hafar al-'Atk. Les membres de ces tribus prononcent le nom Satts, tandis que d'autres Bédouins de Nadid disent Catsh, l'associant à 'atsha, « qui a beaucoup de buissons et d'arbres ». La forme écrite Batn al-'Atk apparaît chez al-Hamdani, et Ibn Bishr mentionne al-'Atk et Hafar al-'Atk. {cite:encyclopaedia-of-islam-2 vol. 1 p. 796}
+Cette vallée était sous la juridiction des tribus Sabei' et Al-Saboul. En été, plusieurs milliers de Bédouins se rassemblaient à la carrière d'Al-Atak. Les fils des deux tribus prononçaient le nom « Sits », tandis que d'autres Bédouins de Nafud prononçaient « Ketch », ce qui le liait à « Atsha », signifiant arbres abondants et épines. Le nom écrit « Batn Al-Atak » apparaît dans Al-Hamdani, et Ibn Bishr mentionne Al-Atak et Hafar Al-Atak. {cite:encyclopaedia-of-islam-2 vol. 1 p. 796}

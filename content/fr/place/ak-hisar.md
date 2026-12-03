@@ -2,12 +2,11 @@
 id: place/ak-hisar
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/place/ak-hisar.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/place/ak-hisar.md}
 ---
-
 ## Résumé
-Ak Hisar, « Château Blanc », désigne plusieurs lieux et donne son nom à de nombreux auteurs. Le plus connu est le château de Bosnie, où travaillaient des érudits et des juges de l'époque ottomane.
+Aq Hisar, qui signifie « Château Blanc », est le nom de plusieurs lieux et est associé à plusieurs auteurs. Le plus célèbre est le château en Bosnie, où travaillaient des chercheurs et juges de l'époque ottomane. {cite:encyclopaedia-of-islam-2 vol. 1 p. 331}
 
-## Compte de l'Encyclopédie de l'Islam
-L'Encyclopédie de l'Islam (2e éd.), article signé K. Süssheim et J. Schacht, décrit Ak Hisar comme le lieu de naissance de plusieurs auteurs originaires d'une localité portant ce nom. En Bosnie, la forteresse était appelée le « Château Blanc ». C'est là que Muhammad b. Badr al-Din, connu sous le nom d'al-Munshi al-Rumi, commença son célèbre commentaire du Coran, Nazil al-tanzil, en 981/1574 et l'acheva en 999/1590, le dédiant au sultan Murad III. Hasan Kafi fut cadi dans sa ville natale pendant plus de vingt ans et participa à la campagne d'Eger en 1595 ; il écrivit un traité sur le bon gouvernement et le Rawdat al-jinan sur la foi. {cite:encyclopaedia-of-islam-2 vol. 1 p. 331}
+## Récit de l'Encyclopédie de l'Islam
+L'Encyclopédie de l'Islam (deuxième édition) décrit dans un article signé par K. Zuschheim et J. Shacht Aq Hisar comme étant associé à plusieurs auteurs provenant de lieux portant ce nom. En Bosnie, ce château est appelé le « Château Blanc », et Muhammad ibn Badr al-Din, connu sous le nom d'Al-Munshi al-Rumi, commença le tafsir avec « Nuzul al-Tanzil » en 981 H/1574 ap. J.-C., l'acheva en 999 H/1590 ap. J.-C., puis le remit au sultan Murad III. Hassan Kafi servit comme juge dans sa ville pendant plus de vingt ans, participa à la campagne d'Eger en 1004 H/1595 ap. J.-C., et rédigea des traités sur la gouvernance rationnelle ainsi que le traité « Rawdat al-Jinan » sur les croyances. {cite:encyclopaedia-of-islam-2 vol. 1 p. 331}

@@ -2,13 +2,13 @@
 id: place/al-taylasan
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/place/al-taylasan.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/place/al-taylasan.md}
 ---
 ## Vue d'ensemble
-al-Taylasan : une région des montagnes de Daylam. Kathir ibn Shihab l’envahit avec al-Babar ; c’était l’un des lieux de raid accessibles au gouverneur d’al-Rayy. {cite:futuh-buldan-maarif-1407}
+Al-Tilsan : une région des monts Daylam. Cette zone fut attaquée par Kathir ibn Shihab ainsi qu'Al-Babur ; c'était l'un des sites d'attaque accessibles aux souverains ra'is. {cite:futuh-buldan-maarif-1407}
 
-Une source supplémentaire est nécessaire : les données saisies n’indiquent pas le numéro de page.
+Des sources supplémentaires sont nécessaires : les données d'entrée ne fournissent pas de numéros de page.
 
-## Dans le Mu'jam al-Buldan de Yaqut
-Yaqut donne l'orthographe du nom lettre par lettre, cite al-Layth concernant la voyelle de sa forme, et cite al-Asma'i selon lequel il s'agit d'un mot persan arabisé dont l'original est talashan. {cite:mujam-al-buldan-sader-1995 4 p.56} Il précise que Taylasan est une vaste région comprenant de nombreuses villes et de nombreux habitants, située entre les districts des Daylam et des Khazars, conquise par al-Walid ibn Uqba en l'an 35 de l'Hégire. {cite:mujam-al-buldan-sader-1995 4 p.56}
+## Dans Mu'jam al-Buldan de Yaqut
+Yaqut a écrit une lettre comme nom, et Al-Laith en a cité la prononciation, citant Al-Asma'i en disant qu'il s'agit d'un mot persan immortalisé depuis Talshan. {cite:mujam-al-buldan-sader-1995 4 p.56} Il a dit que Tilsan était une vaste région avec de nombreuses villes et habitants, y compris les régions de Daylam et de Khazar, qui furent conquises par al-Walid ibn Uqbah en 35 H. {cite:mujam-al-buldan-sader-1995 4 p.56}

@@ -2,11 +2,11 @@
 id: event/yesil-cami-bursa-1412
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/yesil-cami-bursa-1412.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/yesil-cami-bursa-1412.md}
 ---
-## Vue d'ensemble
-Çelebi Mehmet fit construire la mosquée verte (Yeşil Cami) en 1412 apr. J.-C., l’année avant qu’il ne devienne le seul souverain sous le nom de Mehmed I ; Hacı Ivaz Pasha en fut l’architecte. {cite:freely-ottoman-architecture-2011 p. 45}
+## Résumé
+Muhammad Çelebi ordonna la construction de la Mosquée Verte (Mosquée Yashil) en 1412 apr. J.-C., avant de devenir le seul souverain l'année suivante sous le nom de sultan Muhammad Ier, dont l'architecte fut Haji Awad Pacha. {cite:freely-ottoman-architecture-2011 p. 45}
 
-## Les travaux furent achevés après sa mort
-La mosquée était inachevée lorsque Mehmed I mourut en 1421, et les travaux de décoration se poursuivirent pendant encore quatre ans ; son mausolée — le Yeşil Türbe — se dresse sur la colline qui surplombe la mosquée, formant une haute structure octogonale. {cite:freely-ottoman-architecture-2011 p. 45-47}
+## Règlement après la mort
+La mosquée n'était pas encore achevée lorsque Muhammad Ier mourut en 1421 apr. J.-C., si bien que les travaux de décoration se poursuivirent pendant quatre années supplémentaires ; son mausolée — le Mausolée Vert (Yashil Turbeh) — se dresse au sommet de la colline faisant face à la mosquée, une haute structure octogonale. {cite:freely-ottoman-architecture-2011 p. 45-47}

@@ -2,11 +2,11 @@
 id: event/zubayr-tomb-basra-386
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/zubayr-tomb-basra-386.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/zubayr-tomb-basra-386.md}
 ---
 ## Résumé
-En Muharram 386 H, les habitants de [[place/basra|Bassora]] rapportèrent avoir découvert une ancienne tombe dans laquelle ils avaient trouvé un corps frais, vêtu de ses habits et portant son épée. On affirma qu’il s’agissait de [[person/zubayr-ibn-al-awwam|al-Zubayr ibn al-ʿAwwam]]. {cite:muntazam-ibn-al-jawzi j.7 p.185}
+À Muharram 386 H, la population [[place/basra|Bassorah]] Il rapporta qu'ils avaient trouvé une vieille tombe où ils avaient trouvé de nouveaux corps, vêtus de vêtements et portant leurs épées. On dit que c'était [[person/zubayr-ibn-al-awwam|Al-Zubair bin Al-Awwam]]. {cite:muntazam-ibn-al-jawzi j.7 p.185}
 
 ## La scène
-Le corps fut extrait, enveloppé dans un linceul et enterré à al-Mirbad, entre les deux chemins. L’émir y fit construire une structure et transforma le site en mosquée ; on y installa des lampes, du matériel, des tapis et des piliers, ainsi que des gardiens et des responsables, et on y fit des donations pieuses (awqaf). {cite:muntazam-ibn-al-jawzi j.7 p.185}
+Sa tombe fut de nouveau fouillée, enveloppée de linceuls et enterrée dans le linceul situé entre les deux rues. Le prince y fit construire un bâtiment et transforma le site en mosquée ; des lampes, du matériel, des tapis et des colonnes furent installés, en plus de gardes et d'officiers, et des dons religieux (waqf) y furent faits. {cite:muntazam-ibn-al-jawzi j.7 p.185}

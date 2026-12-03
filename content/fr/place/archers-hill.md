@@ -2,13 +2,16 @@
 id: place/archers-hill
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/place/archers-hill.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/place/archers-hill.md}
 ---
 ## Résumé
-Jabal al-Rumat (la colline des archers) est une colline située au sud-est du camp musulman d'Uhud, où le Prophète avait posté cinquante archers sous les ordres d'Abd Allah ibn Jubayr al-Ansari afin d'empêcher la cavalerie mecquoise de déborder l'armée. {cite:mubarakpuri-raheeq p. 255}
+Le mont Al-Rimah est une colline située au sud-est du camp musulman d'Uhud. Le Prophète a chargé cinquante archers de le protéger sous la direction d'Abdullah ibn Jubayr al-Ansari afin d'empêcher les cavaliers polythéistes de l'entourer. {cite:mubarakpuri-raheeq p. 255}
 
 ## Détails
-Avant la bataille d'Uhud, le Prophète posta une compagnie de cinquante archers chevronnés sur une colline de la rive nord du Wadi Qanat — plus tard connu sous le nom de Jabal al-Rumat — au sud-est du camp musulman, à environ cent cinquante mètres de la position de l'armée, sous le commandement d'Abd Allah ibn Jubayr ibn al-Nu'man al-Ansari. {cite:mubarakpuri-raheeq p. 255}
+Avant la bataille d'Uhud, le Prophète stationna un peloton d'archers expérimentés composé de cinquante combattants sur une montagne située à la limite nord du Wadi Qana, qui devint plus tard connue sous le nom de Jabal al-Rimah, à environ cent cinquante mètres au sud-est du camp musulman, et remit le commandement à Abdullah ibn Jubayr ibn al-Nu'man al-Ansari. {cite:mubarakpuri-raheeq p. 255}
 
-Leur mission était de protéger le flanc contre les mouvements de la cavalerie quraychite : le Prophète leur ordonna de repousser les chevaux à l’aide de flèches afin que les idolâtres ne puissent pas attaquer les musulmans par derrière, que la journée leur soit favorable ou défavorable. Ils s’acquittèrent d’abord de leur tâche, repoussant la cavalerie à coups de flèches, mais lorsque la bataille sembla gagnée, la plupart d’entre eux abandonnèrent la colline, et les cavaliers de Khalid ibn al-Walid la franchirent et fondirent sur les musulmans par derrière. {cite:mubarakpuri-raheeq}
+Leur mission était de protéger les ailes contre le siège de la cavalerie des Quraysh, et le Prophète leur ordonna d'offrir des chevaux aux nobles afin que les polythéistes ne viennent pas derrière les musulmans, que ce soit en cercles ou contre eux. Ce peloton joua son rôle au début de la bataille, inondant la cavalerie jusqu'à l'échec de leur attaque. La plupart quittèrent ensuite la montagne le jour où la victoire fut annulée, pensant que la bataille était terminée, alors les cavaliers de Khalid ibn al-Walid commencèrent à charger par derrière. {cite:mubarakpuri-raheeq}
+
+## Dans l'Encyclopédie du contenu islamique
+La carte « Aynayn » l'identifie comme une petite montagne près du mont Uhud au nord de la mosquée du Prophète, d'environ vingt mètres de haut. Cette carte est également appelée Mont de l'Archer selon les compagnons qui conseillèrent au Prophète de rester au sommet. La bataille d'Uhud eut lieu la troisième année après la Hijrah, et il fut précisé que la règle à cette époque était de visiter les tombes des martyrs d'Uhud sans effectuer le pèlerinage du Hajj. {cite:islamenc 103/5372}

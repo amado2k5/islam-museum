@@ -2,8 +2,23 @@
 id: place/al-ahsa-banu-mamar-yemen
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/place/al-ahsa-banu-mamar-yemen.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/place/al-ahsa-banu-mamar-yemen.md}
 ---
-## Vue d'ensemble
-Al-Ahsa est un lieu appartenant aux [[group/banu-mamar-hamdan|Banu Ma'mar]] où [[person/al-hadi-yahya-al-rassi|al-Hadi]] se rendit un samedi après son séjour à [[place/khiwan|Khiwan]] {cite:sira-hadi-ila-al-haqq p.134}, en raison d'un groupe d'entre eux, « une douzaine d'hommes ou plus », qui semaient le trouble et bloquaient les routes ; il campa alors à [[place/hawth-yemen|Hawth]] et leur envoya des messagers {cite:sira-hadi-ila-al-haqq p.134} {cite:sira-hadi-ila-al-haqq p.135}. L'index du livre mentionne « al-Ahsa » à la page 134, mais le livre ne donne aucune coordonnée. Voir [[event/al-hadi-and-the-wrongdoers-of-banu-mamar-at-al-ahsa-and-the-first-days-at-hawth-286]].
+
+## Résumé
+Al-Ahsa est un lieu des Banu Ma'mar de Hamdan ; al-Hadi s'y arrêta un samedi de Rajab 286 H en provenance de Khiwan, car des blessures avaient été échangées parmi ses habitants avant qu'il ne parte pour Najran, il envoya donc son fils Abu al-Qasim auprès d'eux.
+
+## Localisation et contexte
+Il apparaît dans le Sirat al-Hadi ila al-Haqq lors de sa marche de Khiwan vers Najran ; après al-Ahsa, le livre se poursuit vers la ville voisine de Hawth.
+
+## Dans les textes
+L'auteur écrit : « Samedi, il partit jusqu'à s'arrêter dans un lieu de Banu Ma'mar appelé al-Ahsa — ses habitants avaient échangé des blessures entre eux avant qu'il ne parte à Najran — alors il envoya son fils Abu al-Qasim chez eux, les emmena et les amena à al-Hadi pour régler leurs droits les uns avec les autres, et emprisonna le malfaiteur » {cite:sira-hadi-ila-al-haqq p.134}.
+Il décrit les habitants du lieu : « Ils étaient une douzaine d'hommes ; ils corrompaient les arrangements d'al-Hadi en chemin vers la vérité, s'asseyaient sur les routes et s'emparaient des faibles, tandis que le reste de leurs membres de la tribu Banu Ma'mar étaient des auditeurs obéissants d'al-Hadi » {cite:sira-hadi-ila-al-haqq p.134}.
+
+## Notes de conservation
+- Source : Sirat al-Hadi ila al-Haqq, éd. Suhayl Zakkar, Beyrouth : Dar al-Fikr ; les numéros de page sont des pages imprimées.
+- « ليحتان » dans le texte de scan est une forme déformée ; le sens apparent est « régler/plaider leur cause » — non corrigée dans la citation.
+- Les coordonnées du registre (16,2236, 43,9557) sont approximatives, dans le district d''Amran — le centre de Banu Ma'mar ; al-Ahsa elle-même n'est pas fixe.
+- Le résumé des archives note que le livre « fait référence à la voisine Hawth » ; ce détail n'a pas été utilisé dans les textes car l'extrait lu s'arrête à la page 134.
