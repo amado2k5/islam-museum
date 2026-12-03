@@ -2,69 +2,63 @@
 id: person/ali-al-mirghani
 lang: fr
 source_lang: en
-translation_of: ar@c6f77d06483283148ac866f578874c99376cb919
-translators:
-- Devin (OPUS-MT), draft translation
-provenance:
-  generated_by: Devin
-  model: Helsinki-NLP/opus-mt-tc-big-en-fr@6e06286
-  run: fr-corpus-person-05-24
-  source: content/en/person/ali-al-mirghani.md and localized fields from data/person/ali-al-mirghani.yaml
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/ali-al-mirghani.md}
 ---
-## Présentation
-Sayyid Ali al-Mirghani (1873-1968) était un chef religieux et politique soudanais, chef de la famille Maraghna, qui dirigeait l'ordre soufi Khatmiyya en Égypte, au Soudan et en Érythrée ; À la mort de son frère Ahmed en 1928, il devint le chef religieux et politique de la famille, et le resta jusqu'à sa propre mort quarante ans plus tard. {cite:wikipedia-ali-al-mirghani-ar} {cite:wikipedia-ali-al-mirghani-en}
+## Résumé
+Sayyid Ali Al-Mirghani (1873-1968) était un leader religieux et politique du Soudan, chef de la famille Maragna, connu pour avoir dirigé l'ordre soufi Khatmiyya en Égypte, au Soudan et en Érythrée. Après la mort de son frère Ahmed en 1928, il devint le chef religieux et politique de la famille et de l'ordre jusqu'à sa mort. {cite:wikipedia-ali-al-mirghani-ar} {cite:wikipedia-ali-al-mirghani-en}
 
-Sa direction reposait d'abord sur une longue alliance avec le gouvernement anglo-égyptien contre l'État mahdiste, puis sur son leadership du camp "Unité de la vallée du Nil" qui favorisait l'union avec l'Égypte contre le camp Ansar d'Abd al-Rahman al-Mahdi ; quand il a rompu avec Ismail al-Azhari, il a fondé le Parti démocratique du peuple en 1956 et a mis fin au gouvernement d'al-Azhari. {cite:wikipedia-ali-al-mirghani-en} {cite:wikipedia-ali-al-mirghani-ca}
+Son leadership reposait sur une longue alliance avec le gouvernement anglo-égyptien contre l'État du Mahdi, d'abord contre les Mahdis, puis diriga la faction « Union de la vallée du Nil », qui soutenait l'unité avec l'Égypte contre la faction Ansar dirigée par Abd al-Rahman al-Mahdi. Lorsqu'il fut en désaccord avec Ismail al-Azhari, il fonda le Parti démocratique populaire en 1956 et renversa son gouvernement. {cite:wikipedia-ali-al-mirghani-en} {cite:wikipedia-ali-al-mirghani-ca}
 
-## Enfance et éducation
-Ali al-Mirghani est né en 1873, selon l’article anglais et Wikidata – l’article arabe doute de l’année elle-même, mentionnant 1870 et 1880 et préférant environ 1879, car un rapport de renseignement estimait son âge à onze ans en 1890 – dans la famille Maraghna fondée par son ancêtre Muhammad Uthman al-Mirghani al-Khatim, fondateur de la Khatmiyya, dont la famille s’était installée à Kassala andaki  ; Sa mère, de la tribu berbère des Anqariab, mourut à l'âge de sept ans. {cite:wikipedia-ali-al-mirghani-en} {cite:wikipedia-ali-al-mirghani-ar} {cite:wikidata-ali-al-mirghani}
+## Jeunesse et éducation
+Ali al-Mirghani est né en 1873 selon les articles anglais et Wikidata — et l'article arabe doute de la même année, mentionnant 1870 et 1880 et enquêtant vers 1879 car les rapports de renseignement estimaient qu'il avait onze ans en 1890 — il venait de la famille Maraghna fondée par son arrière-grand-père Muhammad Othman al-Mirghani al-Khattam, fondateur de l'ordre Khatmiyya, qui s'installa à Kassala et Suakin ; sa mère était issue de la tribu berbère Anqryab et mourut à l'âge de sept ans. {cite:wikipedia-ali-al-mirghani-en} {cite:wikipedia-ali-al-mirghani-ar} {cite:wikidata-ali-al-mirghani}
 
-En 1881, il s'installe avec son père Muhammad Uthman à Kassala, où il fréquente l'école primaire jusqu'à la bataille de Kassala entre les Ansar mahdistes et les troupes italiennes. Il partit ensuite pour Massawa et Suakin avec son père, et à Suakin étudia le fiqh auprès de son oncle, Muhammad Uthman Taj al-Sir al-Mirghani. {cite:wikipedia-ali-al-mirghani-en}
+En 1881, il déménagea avec son père Muhammad Othman à Kassala, où il vécut et fréquenta l'école primaire jusqu'à la bataille de Kassala entre les partisans de Mahdi et les forces italiennes. Il alla ensuite à Maswawa, puis à Suakin avec son père, où il étudia le droit auprès de son oncle Muhammad Othman Taj Al-Sir Al-Mirghani. {cite:wikipedia-ali-al-mirghani-en}
 
-Pendant ce temps, son père se rend en Égypte pour trouver du soutien contre l'État mahdiste, mais y meurt le 15 janvier 1886, et sa tombe au Caire devient un sanctuaire soufi. {cite:wikipedia-ali-al-mirghani-en} {cite:wikipedia-ali-al-mirghani-ar}
+Pendant ce temps, son père se rendit en Égypte chercher du soutien contre Mahdia, où il mourut le 15 janvier 1886, et sa tombe au Caire devint une tombe soufie. {cite:wikipedia-ali-al-mirghani-en} {cite:wikipedia-ali-al-mirghani-ar}
 
-## Soins égyptiens et britanniques
-La famille a bénéficié de l'attention des services de renseignement et du gouvernement anglo-égyptien : Holder Smith, directeur de la Direction de la mer Rouge, a écrit au Sirdar que "l'ordre Khatmiyya a toujours une forte présence au Soudan, et ce garçon devrait être utile au gouvernement". {cite:wikipedia-ali-al-mirghani-en} {cite:wikipedia-ali-al-mirghani-ar}
+## Sponsors égyptiens et britanniques
+La famille attira l'attention des services de renseignement et du gouvernement anglo-égyptien ; le directeur de la Direction de la mer Rouge, Holder Smith, écrivit à Sardar : « La méthode Khutami a toujours une forte présence au Soudan, et on espère que cet enfant sera bénéfique pour le gouvernement. » {cite:wikipedia-ali-al-mirghani-en} {cite:wikipedia-ali-al-mirghani-ar}
 
-Le gouvernement a organisé des allocations financières pour la famille, à dépenser sur les disciples, les successeurs et les membres de la famille ; le chef de la famille, Muhammad Uthman Taj al-Sir, a reçu la plus grande part, qui est passée après lui à Ali al-Mirghani. {cite:wikipedia-ali-al-mirghani-en} {cite:wikipedia-ali-al-mirghani-ar}
+Le gouvernement organisa l'allocation des fonds destinés à la famille à utiliser pour les fidèles, les califes et les membres de la famille. La plus grande partie fut donnée au chef de la famille, Muhammad Othman Taj al-Sir, qui la remit ensuite à Ali al-Mirghani. {cite:wikipedia-ali-al-mirghani-en} {cite:wikipedia-ali-al-mirghani-ar}
 
-Son oncle a été encouragé à l'envoyer au Caire, où il est resté cinq ans, visitant al-Azhar et élargissant sa lecture et son apprentissage, bien qu'il n'en ait pas pris de diplôme officiel. {cite:wikipedia-ali-al-mirghani-en} {cite:wikipedia-ali-al-mirghani-ar}
+Il encouragea son oncle à l'envoyer au Caire, où il resta cinq ans, période durant laquelle il étudia à Al-Azhar et approfondit ses connaissances et ses lectures, mais il ne reçut pas de diplôme officiel de sa part. {cite:wikipedia-ali-al-mirghani-en} {cite:wikipedia-ali-al-mirghani-ar}
 
-L'historien Abu Salim, comme le rapporte l'article arabe, soutient que les rumeurs d'al-Mirghani ayant été un officier du renseignement, et de son retour avec l'armée conquérante, ne sont que de simples rumeurs. {cite:wikipedia-ali-al-mirghani-ar}
+L'historien Abu Salim — comme rapporté par des articles arabes — soutient que les rumeurs sur al-Mirghani comme officier du renseignement et son retour dans l'Armée de Conquête n'étaient que de simples rumeurs. {cite:wikipedia-ali-al-mirghani-ar}
 
-## Le leadership et la rivalité avec les Ansar
-Alors que le mahdisme déclinait dans l’est du Soudan après la chute de Tokar en 1891, puis de Kassala, Ali retourna à Suakin, s’installa à Kassala, puis à Khartoum en 1901 – trois ans après l’occupation anglo-égyptienne – et fit son quartier général à Khartoum Bahri. {cite:wikipedia-ali-al-mirghani-en}
+## Leadership et conflit avec Ansar
+Le mahdisme commença à décliner dans l'est du Soudan après la chute de Tokar en 1891, puis à Kassala. Ali al-Mirghani retourna à Suakin, puis déménagea à Kassala, puis à Khartoum en 1901, après trois ans d'occupation anglo-égyptienne, et fit de Khartoum le statut de Bahri. {cite:wikipedia-ali-al-mirghani-en}
 
-Lui et le reste de la Maraghna ont coopéré avec les Britanniques et ont été récompensés par la facilitation de ses demandes, des subventions continues, une position sociale et politique de premier plan, la famille a divisé les régions du Soudan entre eux, et les régions sous la direction d'Ali étaient berbères, Dongola, Wadi Halfa, Khartoum et Kordofan, tandis que le gouvernement a également accordé des terres, y compris les terres de la famille sur le Gash à Kassala. {cite:wikipedia-ali-al-mirghani-en} {cite:wikipedia-ali-al-mirghani-ar}
+Lui et d'autres Maraghna coopérèrent avec les Britanniques, qui furent récompensés en facilitant ses demandes, en continuant leur aide et en acquérant un statut social et politique de premier plan. La famille restaura et agrandit son territoire, diffusant ses méthodes. Le territoire soudanais fut divisé entre les membres de la famille, leurs zones de commandement étant : Berbère, Dongola, Wadi Halfa, Khartoum et Kordofan. Le gouvernement lui accorda des terres, dont les terres d'Al-Qash à Kassala. {cite:wikipedia-ali-al-mirghani-en} {cite:wikipedia-ali-al-mirghani-ar}
 
-Il a été décoré : Compagnon de l'Ordre de Saint-Michel et Saint-Georges en 1900, Chevalier Commandeur du même ordre en 1916, et Chevalier Commandeur de l'Ordre royal de Victoria en 1919. {cite:wikipedia-ali-al-mirghani-en}
+Il reçut les médailles suivantes : Compagnon de l'Ordre de Saint-Michel et Saint-Georges en 1900, Commandeur d'un Chevalier du même ordre en 1916, et Commandeur d'un Chevalier de l'Ordre royal de Victoria en 1919. {cite:wikipedia-ali-al-mirghani-en}
 
-À la mort de son frère Sayyid Ahmed al-Mirghani en 1928 – le gouvernement ayant soutenu Ali dans leur dispute sur la succession – il devint le chef religieux et politique de la famille, en rivalité avec la secte Ansar dirigée par Sayyid Abd al-Rahman al-Mahdi  ; L'hostilité entre les mahdistes et les Khatmiyya est restée féroce. {cite:wikipedia-ali-al-mirghani-en} {cite:wikipedia-ali-al-mirghani-ar}
+Après la mort de son frère Sayyid Ahmad al-Mirghani en 1928 — et le soutien du gouvernement à Ali dans son différend sur le leadership — il devint le chef religieux et politique de la famille, rivalisant avec la secte Ansar dirigée par Sayyid Abd al-Rahman al-Mahdi, et l'hostilité entre les Mahdis et les Khatmiyyya resta vive. {cite:wikipedia-ali-al-mirghani-en} {cite:wikipedia-ali-al-mirghani-ar}
 
-Al-Mirghani était aux côtés du gouvernement à toutes les occasions  : il l’a soutenu pendant la Première Guerre mondiale et a combattu la propagande turque qui faisait le commerce de la position de la Turquie en tant que califat islamique  ; il a contribué à marginaliser Ali Dinar, sultan du Darfour, en signant une lettre rédigée par les services de renseignement en son nom appelant Dinar à retirer ses forces, ce qui a permis l’invasion britannique du Darfour en 1916  ; Il a contacté Hussein bin Ali, roi du Hejaz, et l'a réconcilié avec Muhammad ibn Ali al-Idrisi, et a participé à la coordination de la révolte arabe avec Reginald Wingate. {cite:wikipedia-ali-al-mirghani-en} {cite:wikipedia-ali-al-mirghani-ar}
+Al-Mirghani répondit en soutenant toujours le gouvernement : soutint pendant la Première Guerre mondiale, s'opposant à la propagande turque fondée sur le statut de califat islamique de la Turquie, aidant à limiter Ali Dinar, sultan du Darfour, et signant une lettre rédigée par les services de renseignement en son nom appelant au retrait de ses troupes de la frontière, ouvrant la voie à l'invasion du Darfour en 1916. Il contacta le charif Hussein bin Ali, roi du Hedjaz, le réconcilia avec Muhammad ben Ali Al-Idrisi et participa à la coordination de la rébellion arabe aux côtés de Reginald Wingate. {cite:wikipedia-ali-al-mirghani-en} {cite:wikipedia-ali-al-mirghani-ar}
 
-Il s'oppose à la révolution de 1919 en Égypte dans un mémorandum publié avec plusieurs dirigeants politiques soudanais et condamne la révolution du drapeau blanc soudanais de 1924. {cite:wikipedia-ali-al-mirghani-en}
+Il s'opposa à la révolution de 1919 en Égypte et prit parti pour la Grande-Bretagne par un mémorandum signé avec des dirigeants politiques soudanais, condamnant la rébellion de la Brigade blanche au Soudan en 1924. {cite:wikipedia-ali-al-mirghani-en}
 
-## De l'unité de la vallée du Nil à l'indépendance
-Après la création du Graduates' Club en 1918, il s'est rapproché de ses membres et a promu l'idée de "l'unité de la vallée du Nil" - union avec l'Égypte sous la couronne égyptienne, soulignant les liens culturels et géographiques des deux nations et craignant la domination des Ansars ; Cela a conduit au parti Ashiqqa (frères) en 1943, qui est devenu le Parti national unioniste en 1952, tandis que Abd al-Rahman al-Mahdi a promu le « Soudan pour les Soudanais » et a fondé le Parti Umma en 1945. {cite:wikipedia-ali-al-mirghani-en}
+## De l'unité de la vallée à l'indépendance
+Après la fondation du Club des diplômés en 1918, il se rapprocha de ses membres et prit l'idée de « l'unité de la vallée du Nil », appelant à l'union avec l'Égypte sous la couronne égyptienne, également motivé par sa crainte du régime des Ansar. En conséquence, le Parti des Frères fut formé en 1943, puis le Parti unioniste national en 1952, tandis qu'Abdul Rahman al-Mahdi promeut le slogan « Soudan pour les Soudanais » et fonda le Parti Umma en 1945. {cite:wikipedia-ali-al-mirghani-en}
 
-Le NUP pro-égyptien boycotta les élections de l'Assemblée législative de 1948, puis remporta les élections législatives de 1953, mais son chef Ismail al-Azhari se déplaça pour soutenir l'indépendance soudanaise, qui fut déclarée le 1er janvier 1956. {cite:wikipedia-ali-al-mirghani-en}
+Le Parti unioniste national, pro-Égyptien, boycotta les élections du conseil législatif de 1948, puis remporta les élections parlementaires de 1953, mais son leader Ismail al-Azhari passa à soutenir l'indépendance, ce qui fut annoncé le 1er janvier 1956. {cite:wikipedia-ali-al-mirghani-en}
 
-## Le Parti démocratique populaire et ses dernières années
-Les divisions internes entre la faction al-Azhari et la Khatmiyya – principalement autour des politiques laïques d’al-Azhari – ont produit une scission en juin 1956, la Khatmiyya fondant le Parti démocratique populaire sous la direction d’Ali al-Mirghani  ; le PDP et l'Umma évincent al-Azhari, dont le successeur Abdallah Khalil a remis le pouvoir au général Ibrahim Abboud le 17 novembre 1958, et Abboud a interdit toutes les parties. {cite:wikipedia-ali-al-mirghani-en} {cite:wikipedia-ali-al-mirghani-ca}
+## Le Parti démocratique populaire et les dernières années
+Les différends entre la faction azhari et l'ordre Khatmiyya, notamment au sujet des politiques laïques d'Azhari, conduisirent à une scission en juin 1956 lorsque Khatmiyya fonda le Parti démocratique populaire dirigé par Ali al-Mirghani. Ce parti s'allia au Parti Umma et renversa le Parti Azhari, remplacé par Abdullah Khalil, qui organisa un coup d'État contre lui-même le 17 novembre 1958 et remit le pouvoir au général Ibrahim Abboud, qui interdit tous les partis. {cite:wikipedia-ali-al-mirghani-en} {cite:wikipedia-ali-al-mirghani-ca}
 
-En 1967, le PDP a été réunifié avec le Parti national unioniste en tant que Parti unioniste démocratique, dans une décision prise à la maison d'al-Mirghani, selon l'article catalan. {cite:wikipedia-ali-al-mirghani-ca}
+En 1967, le Parti démocratique populaire se réunit avec le Parti unioniste national pour devenir le Parti unioniste démocratique, et la décision fut prise dans la même Maison de Merghani, selon des articles catalans. {cite:wikipedia-ali-al-mirghani-ca}
 
-## Religion et affiliation
-Le musée enregistre la valeur soufie pour lui, sur la base documentée de sa direction de l'ordre Khatmiyya lui-même : le plomb de l'article anglais le nomme "le défunt chef de la Khatmiyya, un ordre soufi" ; le chef de l'article arabe nomme la direction de sa famille "la tarika soufie Khatmiyya" et en fait son chef ; L'article catalan l'appelle chef de la tarika Khatmiyya du Soudan. Il s’agit d’attestations indépendantes de l’affiliation elle-même – sa direction de l’ordre – et non d’une inférence de sa descendance de son fondateur, qui est le contexte familial et n’est pas la base. {cite:wikipedia-ali-al-mirghani-en} {cite:wikipedia-ali-al-mirghani-ar} {cite:wikipedia-ali-al-mirghani-ca}
+## Religion et sentiment d'appartenance
+Le musée consigne ses valeurs « soufies » bien documentées, notamment son leadership de l'ordre des Khatmiyya lui-même : l'article anglais le décrit au sommet comme « le chef de la défunte Khatmiyya, un ordre soufi connu en Égypte, au Soudan et en Érythrée ». L'article arabe décrit sa famille comme étant connue comme « dirigeant l'ordre soufi des Khatmiyya » et en faisant son chef, et l'article catalan le qualifie de chef de l'ordre Khatmiyya au Soudan ; c'est un témoignage indépendant de sa propre propriété — sa direction de l'ordre — et non basé sur sa lignée depuis son fondateur, car la lignée est un milieu familial qui ne peut pas se construire seul. {cite:wikipedia-ali-al-mirghani-en} {cite:wikipedia-ali-al-mirghani-ar} {cite:wikipedia-ali-al-mirghani-ca}
 
-Aucune source ne nomme un madhhab pour lui, donc aucune valeur solaire n'est enregistrée ; Wikidata ne porte aucune déclaration de religion pour lui. {cite:wikidata-ali-al-mirghani}
+Aucune source ne mentionne son école de jurisprudence, donc aucune valeur sunnite n'est enregistrée pour lui ; et Wikidata n'inclut même pas de déclarations religieuses pour lui. {cite:wikidata-ali-al-mirghani}
 
-La longue généalogie Husayni que l’article arabe établit pour la famille, attribuée à al-Zabidi et al-Jabarti, ainsi que les doutes soulevés contre elle, est une revendication de lignée rapportée par les sources ; Ce n'est pas une attestation d'une école et rien dans son dossier ne repose sur elle. {cite:wikipedia-ali-al-mirghani-ar}
+Quant à la longue lignée de la famille Husayni mentionnée dans l'article arabe avec une chaîne à al-Zubaidi et al-Jabarti, ainsi qu'aux doutes qui en découlent, ce sont des affirmations de lignée racontées par des sources, et non des preuves d'une école de pensée, et il n'existe aucune preuve prouvée à son encontre dans leurs archives. {cite:wikipedia-ali-al-mirghani-ar}
 
-## Mort
-Al-Mirghani, atteint d ' une maladie rénale, est décédé après une opération chirurgicale le 21 février 1968 à Hillat Khojali, Khartoum Bahri, où il avait vécu, et a été enterré dans sa mosquée de Khartoum Bahri ; Son fils Mohamed Osman al-Mirghani lui succède à la tête de la Khatmiyya et du Parti démocratique populaire. {cite:wikipedia-ali-al-mirghani-en} {cite:wikipedia-ali-al-mirghani-ar}
+## Sa mort
+Al-Mirghani souffrit d'une maladie rénale et mourut après une opération le 21 février 1968 à Hilla Khojali à Khartoum Bahri, où il résidait. Il fut enterré dans sa mosquée à Khartoum Bahri, et fut remplacé par son fils Muhammad Othman Al-Mirghani en tant que leader de Khatmiya et du Parti démocratique populaire. {cite:wikipedia-ali-al-mirghani-en} {cite:wikipedia-ali-al-mirghani-ar}
 
 ## Références
-- Article Wikipédia en anglais sur Ali al-Mirghani (révision 1360431323) ; Article Wikipedia en arabe « علي الميرغني » (révision 76674234) ; Article Wikipedia en catalan (révision 38700046) ; Élément de Wikidata Q11279401.
-- Conflits enregistrés : année de naissance (1873 dans l'article anglais et Wikidata ; l'article arabe préfère environ 1879 sur l'estimation d'âge d'un rapport de renseignement) ; lieu de naissance (Massawa dans Wikidata et "Masawa" dans l'article anglais ; Masawi île en arabe) ; l'année Kassala est tombé au gouvernement (1894 dans l'article anglais ; 1896 en arabe).
+- Article Wikipédia en anglais sur Ali Al-Mirghani (critique 1360431323) ; Article Wikipédia en arabe « Ali Al-Mirghani » (critique 76674234) ; Article Wikipédia catalan (critique 38700046) ; Élément Wikidata Q11279401.
+- Disputes enregistrées : année de naissance (1873 en anglais et Wikidata ; article arabe mentionné autour de 1879 sur la base de rapports de renseignement) ; lieu de naissance (Maswaa dans Wikidata et « Masawa » en anglais, Jazira Masawi en arabe) ; année de l'accession de Kassala au gouvernement (1894 en anglais, 1896 en arabe).

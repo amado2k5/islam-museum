@@ -2,23 +2,17 @@
 id: person/al-zubayr-ibn-adi
 lang: fr
 source_lang: en
-translation_of: ar@a4257e7141b4046aac2b131082caed7d7d39a256
-translators:
-- Devin (OPUS-MT), draft translation
-provenance:
-  generated_by: Devin
-  model: Helsinki-NLP/opus-mt-tc-big-en-fr@6e06286
-  run: fr-corpus-person-05-22
-  source: content/en/person/al-zubayr-ibn-adi.md and localized fields from data/person/al-zubayr-ibn-adi.yaml
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/al-zubayr-ibn-adi.md}
 ---
-## Présentation
-Al-Zubayr ibn Adi, Abu Adi al-Hamdani al-Yami al-Kufi, est appelé par al-Dhahabi le grand savant, le fiable, et juge de Rayy {cite:siyar-alam-nubala-ideas-house ص1711}. Le signe imprimé avec son entrée montre que son hadith est dans les six livres canoniques {cite:siyar-alam-nubala-ideas-house ص1711}.
+## Vue d'ensemble
+Al-Zubayr ibn al-'Adhi, Abu 'Adi al-Hamdani al-Yami al-Kufi, est mentionné par al-Dhahabi comme un érudit et un grand juge digne de confiance dans les prairies {cite:siyar-alam-nubala-ideas-house ص1711}. La marque imprimée avec son contenu montre que son hadith figure dans six livres ecclésiatiques {cite:siyar-alam-nubala-ideas-house ص1711}.
 
-## Enseignants et étudiants
-Il a raconté d'Anas ibn Malik, Abu Wa'il Shaqiq, al-Harith et d'autres, et Malik ibn Mighwal, Mis'ar, Sufyan al-Thawri, Bishr ibn al-Husayn et d'autres raconté de lui {cite:siyar-alam-nubala-ideas-house ص1711}.
+## Enseignants et élèves
+Narré par Anas ibn Malik, Abu Wail Shaqiq, Al-Harith et d'autres, ainsi que par Malik ibn Mighwal, Masir, Sufyan al-Thawri, Bishr ibn al-Husayn et d'autres tirés de ses récits {cite:siyar-alam-nubala-ideas-house ص1711}.
 
 ## Ce que disent les critiques
-Ahmad l'appelait fiable, et c'était un homme de mérite et de la Sunna {cite:siyar-alam-nubala-ideas-house ص1711}. Al-Ijli a dit qu'il était fiable et ferme, parmi les compagnons d'Ibrahim al-Nakha'i, et que quand il était avec Qutayba al-Bahili, Ibrahim lui a dit de craindre Dieu et de ne pas être tué avec Qutayba {cite:siyar-alam-nubala-ideas-house ص1711}.
+Ahmed le décrivait comme une personne digne de confiance, et c'était un homme de service ainsi qu'un sunnah {cite:siyar-alam-nubala-ideas-house ص1711}. Al-Ajli disait qu'il était digne de confiance et inémouvant parmi les compagnons d'Ibrahim al-Nakha'i, et qu'avec Qutaibah al-Buhaili, Ibrahim lui ordonna de craindre Dieu et de ne pas être tué avec Qutaibah {cite:siyar-alam-nubala-ideas-house ص1711}.
 
 ## Sa mort
-Il est dit qu'il est mort en 131 de l’hégire {cite:siyar-alam-nubala-ideas-house ص1711}.
+On dit qu'il mourut en 131 H {cite:siyar-alam-nubala-ideas-house ص1711}.

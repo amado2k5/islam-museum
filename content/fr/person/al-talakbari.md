@@ -2,16 +2,10 @@
 id: person/al-talakbari
 lang: fr
 source_lang: en
-translation_of: ar@fed2be444bbb101e0e89062a8cba7dbfdf8a309e
-translators:
-- Devin (OPUS-MT), draft translation
-provenance:
-  generated_by: Devin
-  model: Helsinki-NLP/opus-mt-tc-big-en-fr@6e06286
-  run: fr-corpus-person-05-18
-  source: content/en/person/al-talakbari.md and localized fields from data/person/al-talakbari.yaml
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/al-talakbari.md}
 ---
-## Présentation
-Harun ibn Musa ibn Ahmad al-Shaybani al-Tal'ukbari, Abu Muhammad, est répertorié par al-Zirikli parmi les transmetteurs de hadith pour l'Imamiyya, ajoutant que sa transmission est contestée parmi les sunnites. Il était de Tal 'Ukbara près de Bagdad et est mort en 385 de l’hégire (995 de notre ère). {cite:al-aalam v.8 p.63}
+## Résumé
+Harun ibn Musa ibn Ahmad al-Shaybani al-Tal'akbari, Abu Muhammad : Al-Zurayqi l'appela l'un des narrateurs des hadiths parmi les Imamiyyah, et il déclara que son récit fut critiqué par les sunnites. Il venait de Tell Akbara, près de Bagdad, et mourut en 385 H (995 AD). {cite:al-aalam v.8 p.63}
 
-Il a écrit des livres, parmi eux al-Jawami' sur les sciences religieuses. {cite:al-aalam v.8 p.63}
+Il écrivit des livres, dont « Al-Jami » en études religieuses. {cite:al-aalam v.8 p.63}

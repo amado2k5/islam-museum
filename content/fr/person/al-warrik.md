@@ -2,18 +2,12 @@
 id: person/al-warrik
 lang: fr
 source_lang: en
-translation_of: ar@f22b655f792599944b2bf13a1ade690074f07f93
-translators:
-- Devin (OPUS-MT), draft translation
-provenance:
-  generated_by: Devin
-  model: Helsinki-NLP/opus-mt-tc-big-en-fr@6e06286
-  run: fr-corpus-person-05-20
-  source: content/en/person/al-warrik.md and localized fields from data/person/al-warrik.yaml
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/al-warrik.md}
 ---
 
-## Date et travail
-Al-Warrik était un poète persan. Ethé a donné sa mort en 527 de l’hégire (1132-33) ou 524 de l’hégire (1130), mais Mirza Muhammad Qazwini a montré dans le Chahar Maqala (p. 175 et suiv.) qu'il est certainement mort avant 465 de l’hégire (1072-3). Son Diwan contient des panégyriques sur Tughanshah b. Alp Arslan, gouverneur de Herat (pas, comme on le dit souvent, de Nichapour), et sur Amiranshah, fils de Kawurd, le premier sultan Saljuq de Kirman. {cite:encyclopaedia-of-islam-2 vol. 1 p. 876}
+## Histoire et Diwan
+Al-Warik était un poète perse. Ithih affirme avec certitude qu'il est mort en 527 H (1132-1133 ap. J.-C.) ou 524 H (1130 ap. J.-C.), mais Muhammad al-Qazwini affirme dans « Jahar Maqala » (p. 175 et suivants) qu'il mourut avant 465 H (1072-1073 ap. J.-C.). Son diwan inclut des louanges pour Tughan Shah ibn Alp Arslan, gouverneur d'Hérat (et non gouverneur de Nishapur comme c'est souvent le cas), et pour Amiranshah ibn Kawward, le premier Seldjoukide de Kerman. {cite:encyclopaedia-of-islam-2 vol. 1 p. 876}
 
-## Style et attributions
-Ses versets incluent des qasidas et des qitas remarquables. Il excelle dans la poésie descriptive, mais est parfois exagéré dans les louanges et non exempt de comparaisons farfelues et affectées. L'entrée trouve improbable qu'il soit l'auteur du Sindbad-nama et d'un livre obscène, l'Altiyya wa-Shalfiyya, que Hajji Khalifa et d'autres lui attribuent. {cite:encyclopaedia-of-islam-2 vol. 1 p. 876-877}
+## Style et personnel
+Dans sa poésie, il possède d'excellentes œuvres et œuvres, ainsi qu'une maîtrise de la description, mais exagère parfois excessivement et n'évite pas les métaphores lointaines et complexes. L'article considère comme impossible d'attribuer « Le nom de Sindbad » et un livre obscène intitulé « Al-Tayya wa al-Shalfiya », comme l'ont dit Haji Khalifa et d'autres. {cite:encyclopaedia-of-islam-2 vol. 1 p. 876-877}
