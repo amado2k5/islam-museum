@@ -2,13 +2,13 @@
 id: person/amr-ibn-al-aswad-abu-iyad-al-anasi
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/amr-ibn-al-aswad-abu-iyad-al-anasi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/amr-ibn-al-aswad-abu-iyad-al-anasi.md}
 ---
 ## Özet
-Amr ibn al-Aswad Abu 'Iyad al-'Ansi, aynı zamanda al-Hamdani olarak da bilinir, bir Şamlı, bir Tabi'i. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8519}
-Amr ibn Mas'ud, Mu'ad ibn Jabal, Ubadah ibn al-Samit, Abdullah ibn Amr ibn al-As, Abu Huraira ve Aisha'dan rivayet etti. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8519}
-Mücahid, Halid ibn Ma'dan ve Şurayh ibn Ubeyd ondan rivayet ettiler. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8519}
+Amr ibn al-Aswad Abu Iyad al-Ansi, diğer adıyla al-Hamdani, Şam'dandı ve onun yerine geçti. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8519}
+Amr ibn Mas'ud, Mu'adh ibn Jabal, Ubadah ibn al-Sumayt, Abdullah ibn Amr ibn al-As, Abu Huraira ve Aisha'dan alıntılar inceledi. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8519}
+Mücahid, Halid bin Ma'adin ve Şerif ibn Ubeyd ondan rivayet etti. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8519}
 
-## Bilim İnsanlarının Görüşleri
-İbn Hibban, kendisinin Şam halkının ibadet edenleri ve münzevileri arasında olduğunu söyledi; İbn Sa'd güvenilir olduğunu ancak hadislerde az konuştuğunu söyledi; İbn Abd al-Barr ise oybirliğiyle onun güvenilir alimler arasında olduğunu kabul etti. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8519} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8520}
+## Bilginlerin onun hakkında söyledikleri
+İbn Hibban onu Suriye'de çiftçi ve münzevi olarak tanımlarken, İbn Sad güvenilir ve nadiren akraba biri olarak tanımladı. İbn Abd al-Barr, alimlerin onun en güvenilir alimler arasında olduğunu kabul ettiğini belirtti. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8519} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8520}

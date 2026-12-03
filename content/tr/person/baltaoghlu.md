@@ -2,14 +2,14 @@
 id: person/baltaoghlu
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/baltaoghlu.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/baltaoghlu.md}
 ---
-## Özet
-Baltaoğlu, 857 Hicri / 1453 yılında Konstantinopolis kuşatması sırasında Osmanlı filosunun komutanı.
+## نظرة عامة
+بلطا أوغلو، قائد الأسطول العثماني في حصار القسطنطينية عام 857/1453.
 
-## deniz muharebesi
-Avrupa gemileri Körfez'e ulaşmaya çalıştığında, [[person/mehmed-ii|fatih ona]] şöyle dedi: "Ya bu gemileri ele geçir ya da batır, başarısız olursan bize sağ salim dönme." Çabalarına rağmen gemileri onları durduramadı {cite:dawlat-uthmaniyya-salabi p. 97}.
+## معركة البحر
+عندما حاولت السفن الأوروبية الوصول إلى الخليج، أرسل له محمد رسالة: 'خذ تلك السفن أو اغرقها — وإذا فشلت، لا تعد إلي حيا.' لم يستطع أسطوله إيقافهم رغم الجهود الكبيرة {cite:dawlat-uthmaniyya-salabi p. 97}.
 
-## İzolasyon
-Sultan öfkelendi, onu görevden aldı, korkaklıkla şiddetle suçladı, bunun üzerine Baltaoğlu yaralı gözünden sarığın kenarını çıkardı ve şöyle dedi: "Ölümü kesin bir delilikle karşılıyorum, ama böyle bir suçlamayla ölmek bana acı veriyor." Fatih kendini affettirdiğini anladı, bu yüzden görevden alınmasını kabul etti ve Hamza Paşa'yı {cite:dawlat-uthmaniyya-salabi p. 97} atadı.
+## الإقالة
+قام السلطان الغاضب بفصله ووبخه باعتباره جبانا؛ رفع بلتاوغلو حافة عمامته عن عينه المصابة قائلا: 'أنا أواجه الموت بثبات — لكن يحزنني أن أموت تحت مثل هذا الاتهام.' رأى محمد أن الرجل لديه عذر كاف، فاكتفى بالفصل، ووضع حمزة باشا في مكانه {cite:dawlat-uthmaniyya-salabi p. 97}.

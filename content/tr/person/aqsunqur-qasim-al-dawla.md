@@ -2,8 +2,8 @@
 id: person/aqsunqur-qasim-al-dawla
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/aqsunqur-qasim-al-dawla.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/aqsunqur-qasim-al-dawla.md}
 ---
 ## Genel Bakış
 Aksanqur, Kasım el-Devle, Halep Sultanı Malik Şah'ın prensi ve Nureddin el-Adil'in büyükbabasıydı. Malik Şah'ın ölümünden sonra çocukları küçüktü ve ona itaat edildi. Sonra [[person/tutush|Totosh]] Halep'in kontrolünü ele geçirdi, adamları güçlendi ve Tutush onu Halep'ten sadece birkaç lig uzaklıkta karşıladı. {cite:tarikh-ibn-khaldun-ibar}

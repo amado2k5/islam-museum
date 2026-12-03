@@ -2,11 +2,11 @@
 id: person/ali-ibn-abi-jafar-al-alawi
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/person/ali-ibn-abi-jafar-al-alawi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/ali-ibn-abi-jafar-al-alawi.md}
 ---
-## Özet
-[[person/muhammad-ibn-abd-al-malik-ibn-ghitrif-al-wadii|El-Vadi’i’nin şiirine]] cevap veren kişidir {cite:sira-hadi-ila-al-haqq p.288}.
+## Genel Bakış
+"Ali ibn Abi Ca'fer el-Alavi" kitapta bir şiire yanıt veren adamdır [[person/muhammad-ibn-abd-al-malik-ibn-ghitrif-al-wadii|Vadi]] {cite:sira-hadi-ila-al-haqq p.288}.
 
 ## Detaylar
-Şiiri 288. sayfadan 290. sayfanın başına kadar uzanır ve burada evi, onun bir rüyaya ve edebiyata dönüşümünü ve el-Hadi'ye olan bağlılığını anlatır. Hamdan'ın Ka'b'ına hitap ederek, onların din ve erdemde ortakları olduğunu belirtir {cite:sira-hadi-ila-al-haqq p.288} {cite:sira-hadi-ila-al-haqq p.289} {cite:sira-hadi-ila-al-haqq p.290}. "Al-Alavi" olarak tanımlanır, yani Ali ile akraba olan kişi anlamına gelir ve kitapta bunun ötesinde soyundan bahsedilmez. Babasının künyesi "Ebu Cafer", kitapta [[person/abu-jafar-muhammad-ibn-ubaydallah-al-abbasi|Muhammed ibn Ubeyd Allah'ın künyesiyle aynıdır]], bu nedenle şairin [[person/ali-ibn-muhammad-ibn-ubaydallah-al-abbasi|Ali ibn Muhammed ibn Ubeyd Allah olması muhtemeldir]]. Bununla birlikte, kitapta Ebu Cafer adlı biri için Ali adında iki oğuldan bahsedilir ve müze bu bağlantıyı ne kurar ne de reddeder. [[event/ali-ibn-abi-jafar-al-alawi-answers-the-poem-of-the-wadii-292|Etkinliğe bakın]].
+Şiiri, 288. sayfadan 290. sayfanın üstüne kadar uzanır; ikamet eden, hoşgörü ve nezakete bağlılığı, rehbere bağlılığı ve Hamdan'daki Ka'b'ı din ve ayrıcalıkta ortakları olarak hitap ettiği anlatılır. {cite:sira-hadi-ila-al-haqq p.288} {cite:sira-hadi-ila-al-haqq p.289} {cite:sira-hadi-ila-al-haqq p.290}. Adı "Al-Alawi"dir, bu da Ali'nin soyundan gelir ve kitapta başka bir soy bilgisi verilmez. Babası "Abu Ja'far"ın kozmolojisi kozmolojidir [[person/abu-jafar-muhammad-ibn-ubaydallah-al-abbasi|Muhammed bin Ubeydullah]] Kitapta, yani şair büyük ihtimalle [[person/ali-ibn-muhammad-ibn-ubaydallah-al-abbasi|Ali bin Muhammed bin Ubeydullah]]; Ancak kitap, Abu Ja'far adında bir adamın iki oğlu Ali'den bahseder ve müze iki kaydı birbirine bağlamaz ve bu bağlantıyı dışlamaz. Bkz. [[event/ali-ibn-abi-jafar-al-alawi-answers-the-poem-of-the-wadii-292|Etkinlik]].

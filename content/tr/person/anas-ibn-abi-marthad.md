@@ -2,15 +2,15 @@
 id: person/anas-ibn-abi-marthad
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/anas-ibn-abi-marthad.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/anas-ibn-abi-marthad.md}
 ---
 
 ## Özet
-Banu Ghani'den bir yoldaş olan Anas ibn Abi Murtad el-Ganavi; [[event/battle-of-hunayn|8 Hicri {cite:mubarakpuri-raheeq ص415} yılında Şevval]]'deki Hunayn Muharebesi'nden önceki gece Müslüman kampını korumak için gönüllü oldu.
+Banu el-Gani'nin yoldaşlarından biri olan Anas bin Abi Murtad el-Ghanavi, bir gece önce İslami kampı korumak için gönüllü oldu. [[event/battle-of-hunayn|Haneen Misyonu]] Shawwal'da, sekizinci yıl AH. {cite:mubarakpuri-raheeq p. 415}.
 
 ## Nostalji gece bekçisi
-Peygamber Mekke'den Huneyn'e giderken ve gözleri Hawazin ile Thaqif'in servetleri, kadınları ve servetleriyle buluşma haberiyle ona geldiğinde, gülümsedi ve şöyle dedi: "Yarın Müslümanlar için savaş ganimeti, İnşallah." O gece Anas ibn Ebi Murtad el-Ganavi {cite:mubarakpuri-raheeq ص415؛ sunan-abi-dawud} gönüllü olarak nöbet tuttu.
+Peygamber Mekke'den Hunayn'a doğru yola çıktığında ve gözcüleri Hawazin ile Thaqif'in servetlerini, kadınlarını ve sürülerini topladıklarını haber getirdiğinde, gülümsedi ve şöyle dedi: "Bunlar yarın Müslümanların ganimetleridir, İnşallah" — Anas ibn Abi Murtad al-Ghanawi o gece nöbet tutmak için gönüllü oldu {cite:mubarakpuri-raheeq p. 415; sunan-abi-dawud}.
 
 ## Genç ziyaretçiler için
-Anas, büyük bir savaş öncesinde Müslüman kampını bütün gece koruyan cesur bir yoldaştı ve ordu onun uykusu sayesinde güvenle uyuyordu.
+Anas, büyük bir savaş öncesinde Müslüman kampını bütün gece boyunca koruyan cesur bir yoldaştı; ordu onun koruması sayesinde güvenle uyuyordu.

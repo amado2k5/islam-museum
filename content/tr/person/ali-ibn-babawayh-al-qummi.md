@@ -2,11 +2,11 @@
 id: person/ali-ibn-babawayh-al-qummi
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/ali-ibn-babawayh-al-qummi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/ali-ibn-babawayh-al-qummi.md}
 ---
 ## Genel Bakış
-Ali ibn al-Hüseyin ibn Musa ibn Babavey, Ebu el-Hasan el-Kummi, el-Zerkali tarafından kendi döneminde Kum imamlarının şeyhi olarak tanımlanmıştır. Müzenin ana yapısı olmayan İmamiyye okulunun önde gelen figürlerinden biriydi ve bu nedenle bu unvan el-Zerkali'ye atfedilmiştir. Kum'daki doğumu ve ölümü; el-Zerkali, 329 H yılında, yani 941 M.S. yılında öldüğünü belirtir, ancak doğum yılını {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 277} belirtmez.
+Ali ibn el-Hüseyin ibn Musa ibn Babawiye, Ebu el-Hasan el-Kammi, el-Zerkali tarafından kendi döneminde Kum imamlarının şeyhi olarak tanımlanmıştır. İmam alim geleneği (On İki Şii) müzenin ana çerçevesi değildir, bu nedenle bu tanım el-Zerkali'ye atfedilir. Kum'da doğmuş ve ölmüştür; el-Zerkali onun 329 Hicri 941 yılında öldüğünden bahseder, ancak doğum yılını belirtmez {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 277}.
 
 ## Eserleri
-El-Zerkali, tek tanrılılık, İmamat ve tefsir üzerine kitapları arasında ve Şeriat üzerine bir el yazması incelemesini belirtmiştir, sonra şöyle demiştir ve diğerleri {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 277}.
+El-Zerkili, bir el yazmasında ilahi birlik, İmamatlık, Kur'an yorumu ve "Şeriat" yasaları üzerine bir risale üzerine kitaplardan bahseder; başka kitapların da olduğunu ekler {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 277}.

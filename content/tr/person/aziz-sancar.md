@@ -2,8 +2,8 @@
 id: person/aziz-sancar
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/aziz-sancar.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/aziz-sancar.md}
 ---
 ## Özet
 Aziz Sinjar, 8 Eylül 1946'da Türkiye'nin güneydoğusundaki Mardin iline bağlı Savur ilçesinde doğan Türk-Amerikalı bir biyokimyagerdir. Doktor olarak eğitim aldı ve ardından hayatını hücrelerin hasar görmüş DNA'yı nasıl onardığını incelemeye, bakterilerde ve ardından insanlarda nükleotid rezeksiyon onarımı mekanizmalarını açıklamaya adadı. 2015 yılında Thomas Lindahl ve Paul Modrić ile birlikte DNA onarımı üzerine mekanik çalışmaları nedeniyle Kimya Nobel Ödülü'nü ortak kazandı ve Orhan Pamuk'tan sonra Nobel Ödülü'nü alan ikinci Türk oldu. {cite:nobelprize-aziz-sancar-facts} {cite:wikipedia-aziz-sancar-en}
@@ -22,7 +22,7 @@ Mezun olduktan sonra, İngilizce makaleye göre yaklaşık bir buçuk yıl Savur
 ## Pozisyonlar ve Eleştiriler
 Bu bölüm, müzenin bir yargısı olarak değil, kaynaklardan alıntılanan çeşitli görüşlerin sunumu olarak okunmalıdır.
 
-**Etnik Köken Tartışması:** Ödül verildikten sonra sosyal medya kökenlerini sorguladı. Kuzeni Matt, ailenin Arap olduğunu ve Arapça'nın ana dili olduğunu söylerken, Sinjar BBC'ye şöyle dedi: "Onlara Arapça ya da Kürtçe konuşmadığımı ve Türk olduğumu söyledim... Ben Türküm, hepsi bu," ancak başka bir röportajda ailesiyle Arapça konuştuğunu belirtti. {cite:wikipedia-aziz-sancar-en}
+**Etnik Köken Tartışması:** Ödül verildikten sonra sosyal medya kökenlerini sorguladı. Kuzeni Mattat ailenin Arap olduğunu ve Arapça'nın ana dili olduğunu söyledi, Sinjar ise BBC'ye şöyle dedi: "Onlara Arapça ya da Kürtçe konuşmadığımı ve Türk olduğumu söyledim"; "Ben Türküm, hepsi bu," ancak başka bir röportajda ailesiyle Arapça konuştuğunu belirtti. {cite:wikipedia-aziz-sancar-en}
 
 **Siyaset ve Gençlik:** İngilizce makale, İstanbul'daki üniversite yıllarında milliyetçi aşırılık yanlısı 'Gri Kurtlar' örgütüne dahil olduğunu, Sinjar'ın ise gençliğinde 'idealist' (Olkogu) olduğunu ancak örgütün faaliyetlerine katılmadığını ve Türk birliği fikrini ılımlı şekilde desteklediğini belirtiyor. 2021'de Türk Devletler Konseyi'nde onur konuğu olarak 'Türk Dünyasının Bilgisi ve Ulusal Rönesansı' başlıklı bir konuşma yaptı. {cite:wikipedia-aziz-sancar-en}
 
@@ -32,7 +32,7 @@ Bu bölüm, müzenin bir yargısı olarak değil, kaynaklardan alıntılanan çe
 1978'de Dallas'taki doktora çalışmaları sırasında tanıştığı Gün Bowles Sinjar ile evlendi. Ayrıca Kuzey Carolina Üniversitesi'nde biyokimya ve biyofizik profesörüdür. Birlikte Aziz ve Gun Sinjar Vakfı'nı kurdular ve 2008'de Chapel Hill'de Türk öğrenciler için kültür merkezi ve konutlar sunan 'Türk Evi'ni satın aldılar. Türkiye, Amerika Birleşik Devletleri ve 2025'te vatandaşlık aldığı Kuzey Kıbrıs Türk Cumhuriyeti vatandaşlığına sahiptir. Ödülleri arasında 1984'te Genç Araştırmacılar için Cumhurbaşkanı Ödülü, 1995'te Tobitak Bilim Ödülü (Türk kaynaklarından 1997'de), 2007'de Vehbi Koç Ödülü ve 2025'te Turksui örgütünden Türk Kültür Elçisi Madalyası bulunmaktadır. {cite:wikipedia-aziz-sancar-en} {cite:wikipedia-aziz-sancar-ar}
 
 ## Kaynaklar
-- Yukarıda belirtilen kaynaklar `data/source/`.
+- Yukarıda atıfta bulunulan ve kaydedilen kaynaklar `data/source/`.
 - Bu kayıtta hiçbir Wikidata tanımlayıcısı veya kaynağı kaydedilmedi: Wikidata, bu doğrulama sırasında (24 Ekim 2026) açmaya çalışırken 403 hatası ile yanıt verdi, sayıyı tahmin etmedi; doğrulama sırasında hemen eklendi.
 - Kaynaklar Tobitak Bilim Ödülü yılı açısından farklılık gösteriyor: İngilizce makale infobox ve Tobitak listesi 1995 diyor, Türkçe Wikipedia ve Kyrenia Üniversitesi sayfası ise 1997 diyor; bu makale 1995'te kabul edilmiş ve farkı belirtmiştir. Ayrıca Savur'da doktorluk süresi açısından da farklılık göstermektedir: İngilizce makalede bir buçuk yıl, Nobel web sitesindeki biyografisinde yaklaşık iki yıl ve diğer özellikler; bu makale bunları birlikte kaydetmiştir.
 - Makalenin sonraki çevirileri ve düzenlemeleri, net güncelleme tarihleriyle periyodik olarak gözden geçirilmelidir.

@@ -2,17 +2,17 @@
 id: person/ali-al-baridi
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/ali-al-baridi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/ali-al-baridi.md}
 ---
-## Özet
+## Genel Bakış
 Ebu el-Hüseyin Ali bin Muhammed el-Buraidi, Ebu Abdullah el-Buraidi'nin kardeşi. {cite:kamil-ibn-al-athir p.137}
 
-## Al-Suyuti'de
-330 Hicri'de ayrıldı, halife ve İbn Ra'iq onunla savaşmaya çıktı, ancak yenildiler ve Musul'a kaçtılar, Bağdat ve halifeliğin ikametgahı yağmalandı. Sonra Seyf-al-Dawla onu el-Mada'in yakınlarında yendi, bu yüzden Wasit'e döndü ve ardından Basra'ya çekildi. {cite:tarikh-khulafa-minhaj-1434 p.609}
+## Soyuti içinde
+330 H.C. yılında isyan etti ve halife ile İbn Ra'iq ona karşı isyan etti; ikisi de yenildi ve Musul'a kaçtı. Bağdat ve halifelik sarayı yağmalandı. Sonra Seyf-el-Devle onu Mada'in yakınlarında yendi, bu yüzden Wasit'e döndü ve ardından Basra'ya kaçtı. {cite:tarikh-khulafa-minhaj-1434 p.609}
 
-## El-Masoudi'de
-Basra'daki Buraidilerin düzeni el-Muttaki günlerinde yoğunlaştı, bu yüzden gemilerin binmesini engellediler. Orduları su ve karada büyüdü. {cite:muruj-al-dhahab p.691}
+## El-Mesudi'de
+Basra'daki Buraidilerin işleri el-Mutaqi döneminde güçlendi; teknelerin nehir yukarısına doğru seyretmesini engellediler ve orduları hem suda hem de karada büyüdü. {cite:muruj-al-dhahab p.691}
 
-## İbn el-Athir'e göre
-Kardeşi onu Ahwaz'ın işlerini vaaz etmesi için Bağdat'a gönderdi. İbn Muqla'yı ziyaret ettiğinde ona yirmi bin dinar verdi, böylece Ebu Abdullah Ahvaz'ı takip etti, Sous ve Gandisappur hariç. {cite:kamil-ibn-al-athir p.137}
+## İbn el-Athir'de
+Kardeşi, onu Ahwaz yerine onun adına vaazı vermek üzere Bağdat'a gönderdi. İbn Muqalla vezir olduğunda ona yirmi bin dinar teklif edildi ve Ebu Abdullah, Sous ve Jundisapur ile birlikte Ahwaz'ın başına atandı. {cite:kamil-ibn-al-athir p.137}
