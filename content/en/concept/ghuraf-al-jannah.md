@@ -2,11 +2,12 @@
 id: concept/ghuraf-al-jannah
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/ghuraf-al-jannah.md}
 ---
 
 ## Overview
-The chambers are lofty dwellings in Paradise given to the patient: «those are recompensed with the chamber for what they patiently endured, and are greeted therein with greeting and peace», and «the godfearing have chambers above which are built chambers, beneath which rivers run — the promise of God; God does not fail the tryst» {cite:tanzil-quran}.
+Kamar-kamar adalah tempat tinggal tinggi di Surga yang diberikan kepada orang benar: "Dia diberi hadiah dengan sebuah kamar atas apa yang telah kalian tanggung dengan sabar, dan mereka disambut di sana dengan sambutan dan kedamaian," dan "Sebab orang benar adalah kamar yang dibangun di atas sungai-sungai—janji Allah; Allah tidak mengecewakan janji." {cite:tanzil-quran}.
 
-## In the Sunnah
-In Sahih al-Bukhari, from Abu Hurayra, the Prophet said: «In Paradise there is a chamber whose outside shows from within and whose inside shows from without — God prepared it for whoever fed food, spoke gently, kept up fasting, and prayed at night while the people slept» {cite:sahih-al-bukhari}.
+## Per tahun
+Dalam Sahih al-Bukhari dari Abu Huraira, Nabi berkata: "Di Surga, ada sebuah ruangan yang muncul dari luar dan dari dalam dari luar — Allah telah menyiapkannya bagi mereka yang memberi makan, berbicara dengan baik, berpuasa, dan berdoa di malam hari saat orang tidur." {cite:sahih-al-bukhari}.

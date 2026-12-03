@@ -2,21 +2,22 @@
 id: concept/habl-al-habalah
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/habl-al-habalah.md}
 ---
 
-## Summary
+## Ringkasan
 
-Habl al-habala is, in the lexicon, the young in a she-camel's womb, and in the technical sense the offspring of an offspring. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6789}
+Dalam kamus, tali yang menyengat adalah anak di dalam rahim sebuah kalimat, dan secara teknis adalah keturunan dari keturunan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6789}
 
-## Meaning
+## Makna
 
-Habl is the verbal noun of a female animal conceiving. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6789}
+Hubble adalah nama harfiah untuk hewan betina yang membawa anak. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6789}
 
-## Ruling on sale
+## Putusan Penjualan
 
-The jurists agree that selling habl al-habala is forbidden and the contract void, following the hadith of Ibn Umar. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6790}
+Para ahli hukum sepakat bahwa menjual tali dilarang dan kontrak tersebut batal, menurut hadits Ibn Umar. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6790}
 
-## What is forbidden
+## Apa yang dilarang
 
-The jurists differ on the forbidden sense. The Hanafis, and one Shafi'i view, read it as selling what the young will bear after it is born, an unknown item that cannot be delivered. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6790} The Malikis and Shafi'is read it as selling a camel for a deferred price until a she-camel gives birth and the next one in her womb does too, a sale to an unknown term. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6790}
+Para ahli hukum berbeda pendapat mengenai makna yang dilarang. Hanafi, dan salah satu pendapat Shafi'i, memahaminya sebagai penjualan apa yang akan dibawa anak-anak setelah lahir, yang merupakan komoditas yang tidak diketahui dan tidak dapat dikirimkan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6790} Para ulama Maliki dan Shafi'i menafsirkan ini sebagai penjualan unta dengan harga tertunda sampai unta betina melahirkan dan unta berikutnya juga melahirkan di dalam rahimnya, yang merupakan penjualan dengan harga yang tidak diketahui. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6790}

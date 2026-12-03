@@ -2,16 +2,20 @@
 id: concept/ghulul
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/ghulul.md}
 ---
 
-## Summary
-A legal and ethical ruling in Islam's laws of war: an absolute prohibition on any taking or concealing of spoil wealth before its just division among the army; the Prophet stressed it at [[place/al-jirana|al-Ji'rana]], warning against even thread and needle {cite:ibn-hisham-saqqa 4/135}.
+## Ringkasan
+Aturan agama dan moral dalam hukum perang Islam yang benar-benar melarang segala bentuk penyitaan atau penyembunyian rampasan sebelum pembagian yang adil di antara tentara; Nabi menekankan hal ini dengan [[place/al-jirana|Al-Ja'rana]] Peringatan terhadap penjahit dan penjahit {cite:ibn-hisham-saqqa 4/135}.
 
-## The scene of the hair-tuft and the warning
-Amr ibn Shu'ayb related that when the people crowded upon the Prophet at al-Ji'rana asking for the fay', he leaned against a camel, took a tuft of hair from its hump between two fingers and raised it, saying: "People, by God I have nothing of your fay' — not even this hair-tuft — save the fifth, and the fifth is returned to you. Hand over thread and needle, for ghulul is upon its people a disgrace, a fire and a shame on the Day of Resurrection" {cite:ibn-hisham-saqqa 4/135}.
+## Adegan jarum dan peringatan
+Amr ibn Shu'ayb menceritakan bahwa ketika orang-orang mengerumuni Nabi dengan Ja'ranah meminta unta (unta dari unta), ia mengambil sepotong punuknya di antara jarinya dan mengangkatnya, berkata: "Wahai umat manusia, demi Allah, aku tidak ada urusan dengan kalian maupun rambut ini kecuali seperlima, dan rambut kelima dikembalikan kepadamu; maka bayarlah penjahit dan penjahit, karena perampok akan menjadi aib, api, dan obor bagi umatnya pada Hari Kebangkitan." {cite:ibn-hisham-saqqa 4/135}.
 
-A man of the Ansar came with a ball of spun camel hair and said: "I took this to mend my camel's pack-saddle." The Prophet said: "What was mine and Banu Abd al-Muttalib's is yours." The man said: "If it has reached this, I have no need of it" — and threw it down {cite:ibn-hisham-saqqa 4/135}.
+Seorang pria dari Ansar datang dengan mantel rambut yang dipintal dan berkata: Aku mengambil ini untuk diikat dengan selempang untaku. Nabi berkata: "Adapun apa yang menjadi milikku dan anakku Abdul Muttalib, itu milikmu." Pria itu berkata: "Tapi jika ini cukup, aku tidak membutuhkannya dan membuangnya {cite:ibn-hisham-saqqa 4/135}.
 
-## For young visitors
-The Prophet taught his army complete honesty in distributing wealth, and stressed that no soldier may secretly take anything of the spoils — even a thread and a needle — to guarantee full justice for all.
+## Untuk pengunjung muda
+Nabi mengajarkan kejujuran penuh dalam membagikan kekayaan dan menegaskan bahwa tidak ada tentara yang boleh diam-diam mengambil rampasan perang, bahkan jika itu berupa benang atau jarum, demi memastikan keadilan penuh bagi semua.
+
+## Dari buku Zidan Qaadat: hlm. 83–164 dari file PDF (Public Money in the Context of the Book)
+Penggelapan dana publik adalah kejahatan besar yang dapat dihukum oleh Tuhan dan umat manusia, karena dampaknya memengaruhi kepentingan publik dan saluran kebaikan seperti masjid, sekolah, dan institusi {cite:qadan-manhaj-iqtisad-quran p. 120}. Suap dan konsumsi uang orang secara tidak adil dianggap sebagai bentuk penyimpangan uang {cite:qadan-manhaj-iqtisad-quran p. 141}.

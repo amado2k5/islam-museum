@@ -2,19 +2,20 @@
 id: concept/ghaliya
 lang: en
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/ghaliya.md}
 ---
 ## Nature
-A known drug; the editor's note says it is a compound drug {cite:canon-ibn-sina-print-v1 p.727}
+Obat yang sudah terkenal; catatan editor mengatakan ini adalah obat majemuk. {cite:canon-ibn-sina-print-v1 p.727}
 
 ## Swellings and pustules
-It softens hard swellings {cite:canon-ibn-sina-print-v1 p.727}
+Meredakan pembengkakan parah {cite:canon-ibn-sina-print-v1 p.727}
 
-## Organs of the head
-It is dripped into the aching ear, and smelling it benefits the epileptic and revives him, and likewise the maskut; it calms cold headache, and when some of it is put in the drink (sharab) it intoxicates {cite:canon-ibn-sina-print-v1 p.727}
+## Organ kepala
+Cairan ini menetes ke telinga yang sakit, aromanya bermanfaat dan menghidupkan kembali epilepsi, begitu juga dengan mask; obat ini menenangkan sakit kepala dingin, dan ketika ditambahkan ke minuman (sirup), ia memabukkan {cite:canon-ibn-sina-print-v1 p.727}
 
 ## Organs of the chest
-Smelling ghaliya gladdens the heart {cite:canon-ibn-sina-print-v1 p.727}
+Aroma berharga yang membuat hati bahagia {cite:canon-ibn-sina-print-v1 p.727}
 
-## Womb, menses and conception (labelled book listing, held for the founder's ruling)
-It is beneficial for cold pains of the womb and for its hard and phlegmatic swellings, it promotes the menses, it brings down the womb that is suffocated or tilted, cleanses it and prepares it greatly for conception; a report attributed to the book, without recommendation {cite:canon-ibn-sina-print-v1 p.727}
+## Rahim, menstruasi, dan kehamilan (menyimpan daftar buku berjudul dan menyimpannya untuk aturan pendiri)
+Bermanfaat untuk nyeri rahim dingin dan pembengkakan keras serta frematik; mendukung siklus menstruasi, mengurangi rahim yang tercekik atau miring, memurnikannya, dan sangat mempersiapkannya untuk ovulasi; laporan yang dikaitkan dengan buku ini, tanpa rekomendasi {cite:canon-ibn-sina-print-v1 p.727}
