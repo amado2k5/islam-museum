@@ -2,15 +2,12 @@
 id: person/abu-bakr-ibn-abi-sadan
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-person-02-b13
-  source: content/en/person/abu-bakr-ibn-abi-sadan.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/abu-bakr-ibn-abi-sadan.md}
 ---
 ## Résumé
-Abu Bakr Ahmad ibn Muhammad ibn Abi Sa'dan était d'origine bagdadienne. [[person/abu-nuaym-al-asbahani-ahmad|Abu Nu'aym]] lui consacre la notice 650 de la [[work/hilyat-al-awliya|Hilyat al-Awliya]], parmi les gnostiques dont il dit avoir connu l'époque. Il le décrit comme éloquent et clair dans son discours, figure de premier plan des sciences du droit qui suivait l'école d'[[person/al-shafii|al-Shafi'i]], et voix claire sur le savoir de ceux qui se vouent à la pratique et à l'adoration. Il rapporte qu'Ibn Abi Sa'dan vécut un temps à [[place/tarsus|Tarse]] et fut envoyé en ambassade auprès des Byzantins en raison de son rang et de son éloquence. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/377}
+Abu Bakr Ahmad ibn Muhammad ibn Abi Sa'dan, originaire de Bagdad. Biographie de lui [[person/abu-nuaym-al-asbahani-ahmad|Abu Naeem]] Dans "[[work/hilyat-al-awliya|L'ornement des saints]]" (Biographie 650) parmi les mystiques dont il dit avoir rencontré l'époque. Il le décrit comme un homme de parole et d'éloquence, l'une des figures éminentes des sciences islamiques, et qu'il avait adopté une école de pensée [[person/al-shafii|Al-Shafi'i]], et il a un discours clair sur la connaissance de l'action et du culte par le peuple. Il est mentionné qu'il a vécu en [[place/tarsus|Tarse]] pendant un temps, envoya ensuite un envoyé aux Romains pour améliorer son état et clarifier son état. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/377}
 
-## Paroles
-Abu al-Qasim al-Razi rapporte sa parole : quiconque agit selon le savoir de la transmission hérite du savoir de la compréhension, quiconque agit selon le savoir de la compréhension hérite du savoir de l'observance, et quiconque agit selon le savoir de l'observance est guidé vers la voie de la vérité. Muhammad ibn Ibrahim l'entendit dire que celui qui entend par l'oreille répète, que celui qui entend par le cœur en tire leçon, et que celui qui agit selon ce qu'il sait est guidé et guide. Il dit aussi que le premier bien accordé à l'âme est l'esprit, puis le savoir pour lui montrer sa juste voie, puis l'intelligence pour diriger à la fois le savoir et l'âme. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/377}
+## D'après ses mots
+Abu al-Qasim al-Razi raconte de lui que quiconque pratique la science de la narration hérite de la connaissance, quiconque agit dans la science de la connaissance hérite de la connaissance du soin, et quiconque agit selon la science de la soin est un guide sur le chemin de la vérité. Muhammad ibn Ibrahim l'entendit dire : Celui qui entend de son oreille raconte, celui qui entend de son cœur admoneste, et quiconque agit selon ce qu'il sait est guidé et guidé. Il a une affirmation selon laquelle la première chose allouée à l'âme du bien, c'est l'âme, puis la connaissance pour la guider vers sa sagesse, puis l'intellect pour pointer vers la connaissance et l'âme. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/377}

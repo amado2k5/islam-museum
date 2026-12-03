@@ -2,21 +2,18 @@
 id: person/abu-al-suud-afandi
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-person-02-b09
-  source: content/en/person/abu-al-suud-afandi.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/abu-al-suud-afandi.md}
 ---
-## Vue d'ensemble
-Abu al-Su'ud Muhammad ibn Muhammad ibn Mustafa al-Imadi al-Iskilibi, mufti de l'État ottoman, connu sous le nom de Khoja Chelebi. Il est l'auteur du commentaire « Irshad al-Aql al-Salim », et fut si célèbre qu'on l'appela « le prédicateur des commentateurs ». {cite:kashf-zunun-furqan p.348-349}
 
-## Dans le Sicill-i Osmani de Mehmed Süreyya
-Dans le [[work/sicill-i-osmani|Sicill-i Osmani]], [[person/mehmed-sureyya|Mehmed Süreyya]] consacre une notice à Ebussuud Mehmed el-İmadi Efendi, fils de Mustafa du village de Müderris (İskilip). {cite:sicill-i-osmani vol. 2 PDF p. 105} Il rapporte qu'il naquit le 17 Safar 896 (30 décembre 1490), devint professeur de madrasa en 922, cadi de Bursa en Shawwal 932, cadi d'Istanbul en Rabi' al-Akhir 940, juge militaire (*kazasker*) de Roumélie en Rabi' al-Awwal 944, et, depuis ce poste, shaykh al-Islam en Sha'ban 955 (septembre 1548). {cite:sicill-i-osmani vol. 2 PDF p. 105}
+## Résumé
+Abu al-Saud Muhammad ibn Muhammad ibn Mustafa al-Imadi al-Isklabi, Mufti de l'Empire ottoman, connu sous le nom de Khoja Jalabi. Auteur du tafsir « Irshad al-Aql al-Salim », et devint célèbre jusqu'à ce qu'on le qualifie de prédicateur des commentateurs. {cite:kashf-zunun-furqan p.348-349}.
 
-Il mourut le 5 Jumada al-Ula 983 (12 août 1575) à 87 ans, après avoir été shaykh al-Islam pendant 27 ans et 9 mois, avec 51 ans de fonctions judiciaires au total. {cite:sicill-i-osmani vol. 2 PDF p. 105} Muhyi al-Din Sinan Efendi dirigea sa prière funéraire ; il fut enterré sur la route d'Eyüp, à l'emplacement de son école, et les savants des deux villes saintes prièrent pour lui en absence lorsqu'ils apprirent sa mort. {cite:sicill-i-osmani vol. 2 PDF p. 105}
+## Dans « Ottoman Record » de Muhammad Thuraya
+Il traduit [[person/mehmed-sureyya|Mohammed Thuraya]] dans [[work/sicill-i-osmani|Historique ottoman]] Par Abu al-Saud Muhammad al-Imadi Effendi, fils de Mustafa, le maître de l'Asklebi (Müderriskoylü). {cite:sicill-i-osmani vol. 2 PDF p. 105} Il est mentionné qu'il est né le 17 Safar 896 H (30 décembre 1490), est devenu enseignant en 922 H, et a servi comme juge de Bursa à Shawwal 932 H, puis juge d'Istanbul à Rabi' al-Thani en 940 H, puis comme juge d'al-Askar à Rumeli en Rabi' al-Awwal 944 H, et de là est devenu cheikh al-Islam en Sha'ban 955 H (septembre 1548 AD). {cite:sicill-i-osmani vol. 2 PDF p. 105}
 
-Süreyya dit qu'il appliqua pleinement le *kanun* ottoman en accord avec la charia, et qu'il était célèbre pour avoir rendu 1 413 fatwas en un jour et 1 412 un autre jour. {cite:sicill-i-osmani vol. 2 PDF p. 105} Il note que la pension du shaykh al-Islam fut portée de son temps de 200 akçe à 500, avec 100 de plus lorsqu'il acheva son commentaire du Coran. {cite:sicill-i-osmani vol. 2 PDF p. 105} Il juge ce commentaire, l'[[work/irshad-al-aql-al-salim|Irshad al-Aql al-Salim]], plus estimé que celui d'al-Baydawi et que le *Kashshaf*, et rapporte que deux exemplaires furent envoyés aux villes saintes avec permission pour les étudiants de les copier. {cite:sicill-i-osmani vol. 2 PDF p. 105} Il mentionne sa controverse avec Civizade sur les fondations pieuses en numéraire, que Civizade jugeait devoir être abolies selon la charia. {cite:sicill-i-osmani vol. 2 PDF p. 105}
+Il mourut le 5 Jumada al-Awwal 983 H (12 août 1575 après J.-C.) à l'âge de 87 ans. Son mandat de cheikh musulman fut de 27 ans et 9 mois, et son mandat judiciaire total fut de 51 ans. {cite:sicill-i-osmani vol. 2 PDF p. 105} Muhyiddin Sinan Effendi dirigea la prière funéraire sur lui, et il fut enterré sur l'avenue Abu Ayyub près de son bureau. Les érudits des Deux Saintes Mosquées prièrent la prière d'absentéisme lorsqu'ils apprirent sa mort. {cite:sicill-i-osmani vol. 2 PDF p. 105}
 
-**Dates divergentes.** Le Sicill donne sa naissance en Safar 896 et sa mort en Jumada al-Ula 983, tandis que les *Shadharat al-Dhahab* donnent sa naissance en 898 et sa mort au début de Jumada al-Ula 982. {cite:sicill-i-osmani vol. 2 PDF p. 105} {cite:shadharat-dhahab} Les deux sont conservées.
+Thuraya affirme qu'il appliquait les lois ottomanes à la charia avec une application appropriée, et qu'il devint célèbre pour avoir émis 1413 fatwas un jour et 1412 un autre. {cite:sicill-i-osmani vol. 2 PDF p. 105} Il est mentionné que le salaire du cheikhdomat islamique de son époque fut relevé de 200 aqqah à 500, puis augmenté de cent aqqah à l'achèvement de son tafsir. {cite:sicill-i-osmani vol. 2 PDF p. 105} Thuraya voit que son interprétation, qui est [[work/irshad-al-aql-al-salim|Guidance d'un esprit sain]], il fut accepté par les habitants des tafsirs d'Al-Baydawi et d'Al-Kashshaf, et que deux copies furent envoyées aux Deux Mosquées Saintes, les étudiants étant autorisés à les copier. {cite:sicill-i-osmani vol. 2 PDF p. 105} Il mentionne son différend avec Joyzadeh concernant les dotations d'argent, estimant qu'elles devaient être annulées conformément à la loi islamique. {cite:sicill-i-osmani vol. 2 PDF p. 105}
+
+**Différences de dates.** Dans le « Registre ottoman », sa naissance fut en Safar 896 et sa mort en Jumada al-Awwal 983, et dans « Shadharat al-Dhahab », il naquit en 898 et mourut au début de Jumada al-Awwal 982. {cite:sicill-i-osmani vol. 2 PDF p. 105} {cite:shadharat-dhahab} Les deux colons restent enregistrés.

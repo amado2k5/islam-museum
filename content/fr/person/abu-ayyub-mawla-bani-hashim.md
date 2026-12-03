@@ -2,15 +2,12 @@
 id: person/abu-ayyub-mawla-bani-hashim
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-person-02-b12
-  source: content/en/person/abu-ayyub-mawla-bani-hashim.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/abu-ayyub-mawla-bani-hashim.md}
 ---
 ## Résumé
-Abu Ayyub, client des Banu Hashim, fréquenta des adorateurs sages et apprit d'eux le temps du retour et l'au-delà. [[person/abu-nuaym-al-asbahani-ahmad|Abu Nu'aym]] lui consacre la notice 488 du dixième volume de la [[work/hilyat-al-awliya|Hilyat al-Awliya]], à la page 137. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/137}
+Abu Ayyub, l'affranchi des Banu Hashim, accompagna les sages parmi les serviteurs et prit d'eux la période de la Résurrection et de la Résurrection. Biographie de lui [[person/abu-nuaym-al-asbahani-ahmad|Abu Naeem]] Dans la dixième partie de "[[work/hilyat-al-awliya|L'ornement des saints]]» (biographie 488) à la page 137. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/137}
 
-## Paroles sur le monde et sur le labeur
-Abu Bakr ibn Ubayd rapporte d'Abu Ayyub une parole de certains hommes : quiconque regarde le monde avec l'œil de l'exhortation, l'effacement de la vue de son cœur est à la mesure de cette insouciance. La phrase suivante est peu lisible dans le scan, et le passage que l'édition marque entre crochets comme un ajout tiré d'un autre manuscrit n'est pas rendu ici. Il disait : garde-toi de préférer l'aisance et de pencher vers le confort, car le labeur est de deux sortes : la pensée douloureuse, et le travail des membres. Les savants de ce monde et les savants de l'au-delà se sont tous deux dépensés dans le labeur à côté de l'aisance ; ne t'écarte donc d'aucun des deux groupes ; le groupe qui mérite d'être suivi est celui dont les œuvres sont pour l'au-delà. Ceux qui recherchèrent ce qui est auprès de leur Seigneur se livrèrent à une pensée douloureuse persévérante et à un lourd travail du corps. Si tu cherches leur voie, rassemble ton souci afin que ton esprit soit présent et parcoure le royaume des cieux et de la terre. La structure du cœur est telle qu'elle ne l'empêche pas de combattre son ennemi, et l'ennemi n'est pas incapable de le combattre. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/137}
+## Les dictons dans le monde et la fraude
+Abu Bakr ibn Ubayd raconte d'Abu Ayyub la phrase de certains d'entre eux : Quiconque regarde le monde avec l'œil d'une leçon aura l'obscurité dans la vue de son cœur au point de cette insouciance. La phrase de la phrase suivante est floue dans le scannage et figure entre crochets dans l'édition d'une autre version non incluse ici. Il disait autrefois : Méfiez-vous de préférer l'affection et l'inclination au trivialisme, car les accusations sont de deux types : l'une est la contemplation douloureuse, l'autre la fatigue des membres du corps. Le peuple de ce monde et les érudits de l'au-delà se sont investis dans l'accusation par désir, donc ne vous écartez pas des deux groupes, et faites en sorte que le premier vous suive dans les actes de l'au-delà. Quiconque cherche ce qui est avec son Seigneur doit se consacrer assidûment à la pensée douloureuse et commencer le travail acharné avec ses membres. Et si tu cherches leur chemin, rassemble tes inquiétudes afin que ton esprit puisse se préparer et errer dans le royaume des cieux et de la terre. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/137}

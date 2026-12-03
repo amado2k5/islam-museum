@@ -2,12 +2,8 @@
 id: person/abu-al-barakat-al-madaini
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-person-02-b05
-  source: content/en/person/abu-al-barakat-al-madaini.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/abu-al-barakat-al-madaini.md}
 ---
 ## Résumé
-Juriste et homme de lettres hanafite, de la famille Madaini ; auteur d'ouvrages de littérature (né en 570 et mort en 667 H selon l'imprimé). {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.7833}
+Juriste hanafite et figure littéraire, descendant d'Al-Madaini, auteur d'ouvrages littéraires (mort en 667 H, né en 570 H selon l'édition imprimée). {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.7833}

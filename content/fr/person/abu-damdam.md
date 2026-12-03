@@ -2,15 +2,11 @@
 id: person/abu-damdam
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-person-02-b15
-  source: content/en/person/abu-damdam.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/abu-damdam.md}
 ---
 ## Vue d'ensemble
-Abu Damdam est le héros d'un recueil d'anecdotes déjà cité au dixième siècle. On lui attribue toutes sortes de remarques sottes, et surtout des décisions comiques sur des points de droit, comme celles attribuées plus tard à Karakush. La notice est signée par J. Horovitz. {cite:encyclopaedia-of-islam-2 vol. 1 p. 132}
+Abu Damdam est le héros d'un recueil de récits déjà cités au Xe siècle. Toutes sortes de déclarations naïves lui sont attribuées, notamment des jugements comiques en matière juridique, comme ceux plus tard attribués à Karakosh. Site web : site web de J. Horowitz. {cite:encyclopaedia-of-islam-2 vol. 1 p. 132}
 
 ## Identité
-L'encyclopédie dit qu'Abu Damdam est probablement le même qu'un dévot qui, avant ou du vivant de Muhammad, offrit sa bonne réputation aux serviteurs de Dieu à la place de l'impôt des pauvres. Renoncer à sa réputation parmi les hommes pouvait facilement se lire comme une invitation à présenter le dévot comme le sot type. Un porteur plus tardif du même nom passe pour avoir eu une vaste connaissance de la poésie ancienne, mais l'article ne peut dire s'il s'agit de la même personne. {cite:encyclopaedia-of-islam-2 vol. 1 p. 132}
+L'encyclopédie affirme qu'Abu Damdam pourrait être le même adorateur qui, avant ou pendant la vie de Muhammad, offrit sa bonne réputation au lieu de payer un tribut aux pauvres aux serviteurs de Dieu. L'abandon de la réputation d'une personne auprès des gens peut facilement être interprété comme une invitation à présenter le disciple comme un imbécile typique. Elle est attribuée à un porteur ultérieur du même nom qui possédait une vaste connaissance de la poésie ancienne, mais l'article ne peut déterminer s'il s'agissait de la même personne. {cite:encyclopaedia-of-islam-2 vol. 1 p. 132}
