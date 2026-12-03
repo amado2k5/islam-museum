@@ -2,12 +2,12 @@
 id: person/hazim-al-hanafi
 lang: en
 source_lang: ar
-translators: ["Claude Code, claude-fable-5-2, translation"]
-status: { review: draft }
-provenance: { generated_by: "Claude Code", model: claude-fable-5-2, run: microsd-books-b56, source: "حلية الأولياء ⁦(دار الكتب العلمية 1988)⁩ 10/140" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/hazim-al-hanafi.md}
 ---
-## Summary
-Hazim al-Hanafi was overcome in the presence of remembrance, and his head was bound from wounds. [[person/abu-nuaym-al-asbahani-ahmad|Abu Nu'aym]] gives him a notice in the tenth volume of [[work/hilyat-al-awliya|Hilyat al-Awliya]], printed number 494, sequence 495, on page 140. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/140}
+## Ringkasan
+Hazem Al-Hanafi terharu oleh kenangan itu dan mengikat kepalanya dari luka-lukanya. [[person/abu-nuaym-al-asbahani-ahmad|Abu Ya]] Dia memberinya pemberitahuan di volume sepuluh [[work/hilyat-al-awliya|Al-Awliyah Halliyat]], nomor cetak 494, nomor seri 495, pada halaman 140. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/140}
 
-## What Khalid ibn al-Safar saw
-Khalid ibn al-Safar relates that when Hazim al-Hanafi remembered God while beside a wall, he struck his head against the wall until it bled. He saw Hazim's head bound with a cloth, and saw him with Sulaym the reciter. A man came to Sulaym to recite to him, and Sulaym said: get up, let us go, for Hazim beside the wall does not hear the Qur'an, so he strikes his head against the wall. The report gives no further explanation of the practice. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/140}
+## Apa yang dilihat Khalid ibn al-Saffar
+Khalid ibn al-Safar menceritakan bahwa ketika Hazim al-Hanafi mengingat Tuhan di samping tembok, ia membenturkan kepalanya ke dinding hingga berdarah. Ia melihat kepala Hazim diikat pada kain dan melihat Hazim bersama Sulaym sang pembaca. Seorang pria datang kepada Sulaym untuk membacakan kepadanya, dan Sulaym berkata: Bangunlah, ayo pergi, karena Hazim berada di samping tembok tidak mendengarkan Al-Qur'an, maka ia membenturkan kepalanya ke dinding. Cerita tidak memberikan penjelasan lebih lanjut tentang adat tersebut. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/140}

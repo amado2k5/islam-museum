@@ -2,42 +2,43 @@
 id: person/ibn-al-athir-diya-al-din
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibn-al-athir-diya-al-din.md}
 ---
 
-## Overview
-[[person/ibn-al-athir-diya-al-din|Ibn al-Athir Diya' al-Din]], Abu al-Fath Nasr Allah ibn Muhammad ibn Abd al-Karim al-Shaybani al-Jazari, one of the men of rhetoric, criticism and letters in the seventh century AH. He worked in the chancery at Mosul, and is the author of *al-Mathal al-Sa'ir fi Adab al-Katib wa al-Sha'ir* (The Current Proverb on the Literary Craft of the Writer and the Poet). {cite:mawsuat-a3lam-ulama-adaba p.281-283}
+## Ringkasan
+[[person/ibn-al-athir-diya-al-din|Ibn al-Athir Diaa al-Din]] Abu al-Fath Nasrallah ibn Muhammad ibn Abd al-Karim al-Shaybani al-Jazari, seorang tokoh retorika, kritik, dan sastra pada abad ketujuh. Ia bekerja di Diwan Penulisan di Mosul dan menulis buku 'Al-Mathal al-Sa'ir fi Adab al-Katib wa al-Sha'ir' {cite:mawsuat-a3lam-ulama-adaba ص281-283}.
 
-## Birth and death
-He was born in Jazirat ibn Umar, in the lands of Mosul, on Thursday the twentieth of Sha'ban 558 AH, corresponding to 1162 CE. He died in Baghdad in 637 AH (1239 CE) while on his way there as an envoy of the lord of Mosul. {cite:mawsuat-a3lam-ulama-adaba p.281}
+## Kelahiran dan kematiannya
+Ia lahir di Pulau Ibn Umar di wilayah Mosul pada hari Kamis, tanggal dua puluh Sha'ban 558 H, yang bertepatan dengan tahun 1162 M, dan meninggal di Baghdad pada tahun 637 H (1239 M) saat dalam perjalanan ke sana sebagai utusan dari penguasa Mosul {cite:mawsuat-a3lam-ulama-adaba ص281}.
 
-## His brothers
-He had two brothers: Majd al-Din Abu al-Sa'adat al-Mubarak, who held the chancery of correspondence and the vizierate, and Izz al-Din Ibn al-Athir the historian, author of *al-Kamil fi al-Tarikh* and *Usd al-Ghaba fi Ma'rifat al-Sahaba* (The Lion's Thicket: Knowledge of the Companions). {cite:mawsuat-a3lam-ulama-adaba p.281}
+## Saudara-saudaranya
+Ia memiliki saudara laki-laki: Majd al-Din Abu al-Sa'adat al-Mubarak, yang memegang Diwan Sastra dan kementerian; serta Izz al-Din Ibn al-Athir, sejarawan dan penulis 'Al-Kamil fi al-Tarikh' dan 'Asad al-Ghabah fi Ma'rifat al-Sahabah' {cite:mawsuat-a3lam-ulama-adaba ص281}.
 
-## His education
-He had his first lessons in al-Jazira, then completed them in Mosul after moving there with his father. He memorised the Qur'an, read the commentary of al-Zamakhshari and other books in it, and took a particular interest in the Prophetic hadith, to the point that he compiled a book of more than three thousand reports about the Prophet, which he mentions in his book *al-Washy al-Marqum*. {cite:mawsuat-a3lam-ulama-adaba p.281}
+## Pendidikannya
+Ia menerima pelajaran pertamanya di Al-Jazeera, lalu menyelesaikannya di Mosul setelah pindah ke sana bersama ayahnya. Ia menghafal Al-Qur'an, membaca Tafsir Al-Zamakhshari dan kitab-kitab lain di dalamnya, serta mendedikasikan diri pada Hadis Nabi hingga ia menyusun sebuah kitab berisi lebih dari tiga ribu laporan dari Nabi, yang ia sebutkan dalam bukunya "Al-Wushi Al-Marqum" {cite:mawsuat-a3lam-ulama-adaba ص281}.
 
-He then read in jurisprudence and the principles of law, and in language, grammar, rhetoric and literature. In *al-Mathal al-Sa'ir* he names books he had read, among them works by Abu Ali al-Farisi, al-Mubarrad, Ibn Jinni, al-Maydani, al-Jawaliqi, al-Isfahani and al-Hariri, as well as the Hamasa anthology and the Luzumiyyat. {cite:mawsuat-a3lam-ulama-adaba p.281-282}
+Kemudian ia mempelajari hukum dan prinsip-prinsip, serta bahasa, tata bahasa, retorika, dan sastra. Ia menyebutkan dalam buku-buku "Al-Mathal al-Sa'ir" yang dibacanya, termasuk buku-buku karya Abu Ali al-Farisi, Al-Mubarrad, Ibn Jinni, Al-Maydani, Al-Jawaliqi, Al-Isfahani, Al-Hariri, Diwan Hamasa, dan Al-Luzumiyat {cite:mawsuat-a3lam-ulama-adaba ص281-282}.
 
-Among his direct teachers in Mosul were al-Imad Muhammad ibn Yunus al-Mawsili, Ibn al-Dahhan Sa'id ibn al-Mubarak, the second Ibn al-Dahhan Yahya ibn Sa'id, and Ibn al-Mustawfi. {cite:mawsuat-a3lam-ulama-adaba p.282}
+Di antara guru-gurunya yang langsung di Mosul: Jenderal Muhammad ibn Yunus al-Mawsili, Ibn al-Dahhan Saeed ibn al-Mubarak, Ibn al-Dahhan II Yahya ibn Sa'id, dan Ibn al-Mustawfi {cite:mawsuat-a3lam-ulama-adaba ص282}.
 
-## His service and career
-He travelled to Syria in 587 AH and joined the service of Salah al-Din al-Ayyubi when he was 29. Al-Afdal ibn Salah al-Din then asked for him to be attached to his service in Damascus. He later returned to Mosul and joined the service of Nur al-Din Arslan Shah I in 589 AH. {cite:mawsuat-a3lam-ulama-adaba p.282}
+## Karya dan Pelayanannya
+Ia melakukan perjalanan ke Levant pada tahun 587 H dan bergabung dengan pelayanan Salah al-Din al-Ayyubi pada usia 29 tahun, kemudian al-Afdal ibn Salah al-Din meminta untuk bergabung dengannya dalam pelayanannya di Damaskus. Ia kemudian kembali ke Mosul dan bergabung dalam pelayanan Nur al-Din Arslan Shah I pada tahun 589 H {cite:mawsuat-a3lam-ulama-adaba ص282}.
 
-He visited Egypt in 596 AH, and noted there that its people were devoted to the poetry of al-Mutanabbi above all others. {cite:mawsuat-a3lam-ulama-adaba p.282} He then moved between Aleppo, Irbil and Sinjar, and returned to Mosul in 618 AH. He settled there for nineteen years working in the chancery, and it was there that he wrote his best-known book, *al-Mathal al-Sa'ir*. {cite:mawsuat-a3lam-ulama-adaba p.282}
+Ia mengunjungi Mesir pada tahun 596 H, menyebutkan bahwa rakyatnya sangat setia pada puisi Al-Mutanabbi dan tidak lebih dari itu {cite:mawsuat-a3lam-ulama-adaba ص282}. Ia kemudian berpindah antara Aleppo, Erbil, dan Sinjar, lalu kembali ke Mosul pada tahun 618 H dan menetap di sana selama sembilan belas tahun, bekerja di Diwan al-Insha, di mana ia menulis 'Al-Muthal al-Sa'ir' selama seribu bulan {cite:mawsuat-a3lam-ulama-adaba ص282}.
 
-## His works
-- *al-Mathal al-Sa'ir fi Adab al-Katib wa al-Sha'ir*, his best-known book, written in Mosul. {cite:mawsuat-a3lam-ulama-adaba p.282}
-- *Mukhtarat Shi'riyya* (Poetic Selections), a single volume of poetry by Abu Tammam, al-Buhturi, Dik al-Jinn and al-Mutanabbi. Ibn Khallikan mentions it and says that memorising it is useful. {cite:mawsuat-a3lam-ulama-adaba p.283}
-- *Mu'nis al-Wahda* (The Companion of Solitude), selections from major poets, with attention to the forms of simile. Its attribution to him is doubtful. {cite:mawsuat-a3lam-ulama-adaba p.283}
-- *Tuhfat al-Aja'ib wa Turfat al-Gharaʾib* (The Gift of Wonders and the Rarity of Strange Things), a collection of verse and prose on the sights of the cosmos. Its attribution to him is doubtful, and some have preferred to attribute it to his brother Izz al-Din. {cite:mawsuat-a3lam-ulama-adaba p.283}
-- *al-Jami' al-Kabir fi Sina'atay al-Manzum wa al-Manthur* (The Great Compendium on the Crafts of Verse and Prose), edited by Mustafa Jawad and Jamil Sa'id. {cite:mawsuat-a3lam-ulama-adaba p.283}
+## Karya-karyanya
+- "Al-Mathal Al-Sa'ir fi Adab Al-Katib wal-Sha'ar," buku terkenalnya, ditulis di Mosul {cite:mawsuat-a3lam-ulama-adaba ص282}.
+- "Puisi Terpilih," kumpulan puisi oleh Abu Tammam, Al-Buhturi, Dik Al-Jinn, dan Al-Mutanabbi dalam satu jilid, disebutkan oleh Ibn Khallikan dan mengatakan bahwa menghafalnya sangat bermanfaat. {cite:mawsuat-a3lam-ulama-adaba ص283}.
+- "The Companion of Unity," karya-karya pilihan dari penyair besar, dan ia fokus pada struktur simile, meskipun atribusinya diragukan {cite:mawsuat-a3lam-ulama-adaba ص283}.
+- "Tuhfat al-Ajaib wa Farfat al-Ghara'ib," kumpulan puisi dan prosa yang menggambarkan adegan-adegan di alam semesta, dengan keraguan tentang atribusinya kepadanya, dan beberapa orang lebih memilih atribusinya kepada saudaranya Izzeddine {cite:mawsuat-a3lam-ulama-adaba ص283}.
+- "Masjid Agung dalam Karya Puisi dan Prosa," disunting oleh Mustafa Jawad dan Jamil Said {cite:mawsuat-a3lam-ulama-adaba ص283}.
 
-## For young visitors
-Diya' al-Din Ibn al-Athir was a man of letters and a writer from Mosul. He lived in the seventh century AH, worked in the chancery and served several princes and sultans. His best-known book is *al-Mathal al-Sa'ir*, on the craft of writing and poetry.
+## Untuk pengunjung muda
+Diya' al-Din Ibn al-Athir adalah seorang penulis dan penulis dari Mosul, yang hidup pada abad ketujuh H, bekerja di Diwan al-Ish', dan melayani sejumlah pangeran dan sultan. Buku terkenalnya adalah 'Al-Mathal al-Sa'ir' dalam seni menulis dan puisi.
 
-## Notes for researchers
-- The entry is based on the first volume of the *Mawsu'at A'lam al-Ulama' wa al-Udaba'* (pp. 281–283), a secondary reference. We have not yet checked *al-Mathal al-Sa'ir* itself or Ibn Khallikan, and both should be checked before the dates and details are relied on.
-- The encyclopaedia gives his birth as 20 Sha'ban 558 AH and its Gregorian equivalent as 1162 CE. The printed text reads "5.58", which we have read as 558 after comparing it with the CE date.
-- The attribution of *Tuhfat al-Aja'ib* and *Mu'nis al-Wahda* to him is doubtful in the encyclopaedia, and we have not relied on them as evidence of his works beyond this caveat.
-- The entry on his brother Izz al-Din Ibn al-Athir the historian (author of *al-Kamil* and *Usd al-Ghaba*) is a separate page, not yet written.
+## Catatan untuk Peneliti
+- Materi ini didasarkan pada Ensiklopedia Sarjana dan Sastrawan Terkenal (Volume Satu, hlm. 281–283) dan merupakan referensi sekunder; kami belum merujuk pada "Pepatah Bergerak" itu sendiri, maupun Ibn Khallikan, dan kami berharap hal ini sebelum mengandalkan tanggal dan rincian.
+- Ensiklopedia menyebutkan bahwa ia lahir pada 20 Sha'ban 558 H, dan tanggalnya 1162 M; teks cetaknya adalah '5.58', yang kita baca sebagai 558 setelah dicocokkan dengan kalender Gregorian.
+- Mengaitkan 'Tuhfat al-Aja'ib' dan 'Mu'nas al-Wahda' kepadanya diragukan menurut ensiklopedia; kami tidak mengandalkan mereka untuk membuktikan karyanya kecuali dengan catatan ini.
+- Biografi saudaranya Izz al-Din ibn al-Athir, seorang sejarawan (penulis 'Al-Kamil' dan 'Singa Hutan'), adalah entri independen dalam buku ini, dan belum pernah ditulis.

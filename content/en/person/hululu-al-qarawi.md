@@ -2,13 +2,13 @@
 id: person/hululu-al-qarawi
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/hululu-al-qarawi.md}
 ---
+## Ringkasan
+Ahmad ibn Abd al-Rahman ibn Musa ibn Abd al-Haq al-Yazlitani, yang dikenal sebagai Hululu al-Qarawi, adalah seorang ahli hukum Maliki dari Kairouan. Asal-usulnya berasal dari Yazlitan. {cite:mawsuat-a3lam-ulama-adaba}
 
-## Overview
-Ahmad ibn Abd al-Rahman ibn Musa ibn Abd al-Haqq al-Yazlitnani, known as Hululu al-Qarawi, a Maliki jurist from Kairouan. His origin was in Yazlitan. {cite:mawsuat-a3lam-ulama-adaba}
+## Tahun-tahun hidupnya
+Ensiklopedia menyebutkan kelahirannya sekitar tahun 815 H (1412 M) dan kematiannya sekitar 898 H (1492 M), dan dianggap sebagai catatan warisan namun belum dikonfirmasi. {cite:mawsuat-a3lam-ulama-adaba}
 
-## His dates
-The encyclopaedia gives his birth as around 815 AH (1412 CE) and his death as around 898 AH (1492 CE), and it treats this as an inherited report rather than a certain one. {cite:mawsuat-a3lam-ulama-adaba}
-
-An additional source is needed: the dates come from a single source, and the data does not record his works.
+Membutuhkan sumber tambahan: tanggal dari satu sumber, dan data tidak menyebutkan publikasinya.

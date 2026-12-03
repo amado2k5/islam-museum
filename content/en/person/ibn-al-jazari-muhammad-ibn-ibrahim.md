@@ -2,8 +2,9 @@
 id: person/ibn-al-jazari-muhammad-ibn-ibrahim
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibn-al-jazari-muhammad-ibn-ibrahim.md}
 ---
 
-## Overview
-Shams al-Din Abu Abdallah Muhammad ibn Ibrahim ibn Abi Bakr al-Jazari. He originated from Jazirat ibn Umar, and the encyclopaedia describes him as one of the leading figures in the readings of the Qur'an and in hadith in his age. He was born in 658 AH (1259 CE) and died in 739 AH (1338 CE). {cite:mawsuat-a3lam-ulama-adaba}
+## Ringkasan
+Shams al-Din Abu Abdullah Muhammad ibn Ibrahim ibn Abi Bakr al-Jazari. Asal-usulnya berasal dari pulau Ibn Umar, dan ensiklopedia menggambarkannya sebagai salah satu bacaan dan hadis Al-Qur'an terkemuka pada zamannya. Ia lahir pada tahun 658 H (1259 M) dan meninggal pada 739 H (1338 M). {cite:mawsuat-a3lam-ulama-adaba}

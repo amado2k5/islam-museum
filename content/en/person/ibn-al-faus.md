@@ -2,10 +2,11 @@
 id: person/ibn-al-faus
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibn-al-faus.md}
 ---
 ## Overview
-Ibn al-Fa'us, Abu'l-Hasan 'Ali b. al-Mubarak of Baghdad — Hanbali, cobbler, ascetic; he preached on Fridays and people held him in conviction for his piety, austerity and sincerity; he transmitted from the qadi Abu Ya'la and others, and Abu'l-Mu'ayyad al-Ansari heard from him. {cite:shadharat-dhahab p. 544}
+Ibn al-Fawus, Abu al-Hasan Ali ibn Mubarak dari Baghdad — Hanbali, Ahadhi, pertapa — ia biasa berkhotbah pada hari Jumat dan dianggap oleh masyarakat karena kesalehan, kesederhanaan, dan ketulusannya; ia diteruskan oleh Qadi Abu Ya'la dan lainnya, dan Abu al-Mu'in al-Ansari mendengar kabarnya. {cite:shadharat-dhahab p. 544}
 
-## His ways and death
-In his dictation session he would have the water-carrier brought and sip from it to make those present think him not fasting — though he usually was. He died on the night of Saturday 19 Shawwal 521; the prayer over him next day at the palace mosque was a witnessed day, he was buried near Imam Ahmad's grave, the markets of Baghdad closed, and the common folk of Baghdad cried at his funeral, "this is a Sunni, Hanbali day." {cite:shadharat-dhahab p. 544}
+## Ketukan dan Kematiannya
+Pada sesi dikte, ia membawa pembawa air dan menyeruput dari sana agar para hadirin mengira ia tidak berpuasa—meskipun biasanya ia melakukannya. Ia meninggal pada malam Sabtu, 19 Shawwal 521; doa untuknya keesokan harinya diadakan di Masjid Qasr pada Hari Saksi, dan ia dimakamkan di dekat makam Imam Ahmad. Pasar-pasar Baghdad ditutup, dan masyarakat umum bersorak di pemakamannya, berkata: "Ini adalah hari Hanbali Sunni." {cite:shadharat-dhahab p. 544}

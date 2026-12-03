@@ -2,18 +2,22 @@
 id: person/ibn-al-mulaqqin
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibn-al-mulaqqin.md}
 ---
-## Summary
-Siraj al-Din Abu Hafs 'Umar ibn 'Ali ibn Ahmad al-Ansari, Andalusi by origin then Cairene — known as Ibn al-Mulaqqin — was among Egypt's hafizes and muhaddiths of the eighth Hijri century. Born at Cairo on Saturday 14 Rabi' I 723, he died on 6 Rabi' I 804 {cite:shadharat-dhahab 7/44-45}.
-## Upbringing
-His father Nur al-Din left al-Andalus for the land of the Turks, taught its people the Qur'an and prospered, then settled at Cairo and died while the boy was one year old. His mother's new husband — Sharaf al-Din 'Isa al-Maghribi, the Qur'an repetition-teacher of the Tulunid mosque — raised him, gave him his famous name, and taught him the Qur'an then the 'Umda {cite:shadharat-dhahab 7/44} {cite:durar-kamina-jil-1993 dhayl p. 121}.
-## Study and teaching
-He heard Abu l-Fath Ibn Sayyid al-Nas, al-Mashtuli, Ibn al-Is'ardi and the circle of Ibn 'Abd al-Da'im, and graduated in hadith under Zayn al-Din al-Rahbi and 'Ala' al-Din Mughaltay. In 777 he travelled to Damascus, heard the last pupils of al-Fakhr Ibn al-Bukhari, gave fatwas and taught; Taj al-Din al-Subki wrote a commendation on his Sharh al-Minhaj {cite:shadharat-dhahab 7/44} {cite:durar-kamina-jil-1993 dhayl pp. 121-122}.
-## Ordeal and authorship
-In 780 he was tried in the Barquq–Baraka affair, jailed in the stable and released through the intercession of Akmal al-Din al-Babarti and Siraj al-Din al-Bulqini, never entering the judicial deputyship again. He stayed home and composed near three hundred works; most burned shortly before his death, among them his twenty-volume Sharh on al-Bukhari {cite:durar-kamina-jil-1993 dhayl pp. 122-123}.
-## Death
-His state changed at the end and his son Nur al-Din 'Ali confined him until he died on 6 Rabi' I 804 at Cairo, buried beside his father in the hawsh of the Sufis outside Bab al-Nasr {cite:shadharat-dhahab 7/45}.
+## Ringkasan
+Siraj al-Din Abu Hafs Umar ibn Ali ibn Ahmad ibn Muhammad ibn Abdullah al-Ansari al-Andalusi, kemudian al-Qahiri al-Shafi'i, dikenal sebagai Ibn al-Mulqan, adalah salah satu penghafal dan ulama hadis Mesir pada abad kedelapan H; ia lahir di Kairo pada hari Sabtu, tanggal keempat belas Rabi' al-Awwal, 723 H, dan meninggal pada tanggal enam Rabi' al-Awwal, 804 H. {cite:shadharat-dhahab 7/44-45}.
+## Asal Usul
+Ayahnya, Nur al-Din, melakukan perjalanan dari al-Andalus ke tanah orang Turki, di mana orang-orang membaca Al-Qur'an, yang memberinya kekayaan. Kemudian ia membawanya ke Kairo dan menetap di sana. Ia meninggal saat anak itu berusia satu tahun; suami ibunya, Sheikh Sharaf al-Din Isa al-Maghribi—pembaca Al-Qur'an di Masjid Tulani—menikahi ibunya dan membesarkannya, dan ia dikenal sebagai Ibn al-Mullaq, dan ia membacakan Al-Qur'an kepadanya, yang saat itu menjadi kepala {cite:shadharat-dhahab 7/44} {cite:durar-kamina-jil-1993 dhayl p. 121}.
+## Permintaan dan Pengajaran
+Ia mendengar dari Abu al-Fath ibn Sayyid al-Nas, al-Mashtuli, Ibn al-Is'ardi, dan para sahabat Ibn Abd al-Da'im. Ia lulus dalam hadits bersama Zayn al-Din al-Rahbi dan Alaa al-Din Mughaltai. Ia melakukan perjalanan ke Damaskus pada tahun 777 H, di mana ia belajar dari para sahabat al-Fakhr ibn al-Bukhari yang lebih akhir, unggul, mengeluarkan fatwa, dan mengajar. Taj al-Din al-Subki menulis komentar atas komentar tentang al-Minhaj {cite:shadharat-dhahab 7/44} {cite:durar-kamina-jil-1993 dhayl pp. 121-122}.
+## Ujian dan Klasifikasi
+Ia diuji pada tahun 780 AH dalam kasus Barquq dan Pangeran Baraka, dipenjara di kandang kuda dan dibebaskan melalui perantaraan Akmal al-Din al-Babarti dan Siraj al-Din al-Balqini, dan tidak masuk ke penuntutan setelah itu. Ia tetap di rumah dan mendedikasikan diri untuk bekerja dan menulis sampai karyanya mencapai sekitar tiga ratus, sebagian besar dibakar tak lama sebelum kematiannya, termasuk komentarnya tentang al-Bukhari dalam dua puluh volume. {cite:durar-kamina-jil-1993 dhayl pp. 122-123}.
+## Kematiannya
+Kondisinya berubah di kehidupan setelah mati, sehingga putranya Nur al-Din Ali menahannya hingga ia meninggal pada tanggal enam Rabi al-Awwal tahun 804 H di Kairo, dan dimakamkan bersama ayahnya di halaman Sufi di luar Bab al-Nasr {cite:shadharat-dhahab 7/45}.
 
 ## In the Biblissima authority file
-The French Biblissima authority file records this person under the identifier Q106028 with the name form «ʿUmar ibn ʿAlī Sirāǧ al-Dīn Abū Ḥafṣ Ibn al-Mulaqqin (1323-1401)», the form including the years of birth and death as the file gives them. {cite:biblissima Q106028}
+Berkas referensi Prancis Biblissima mencatat bendera ini di bawah pengenal Q106028 dalam bentuk nama "ʿUmar ibn ʿAlī Sirāǧ al-Dīn Abū Ḥafṣ Ibn al-Mulaqqin (1323-1401)," dan formatnya mencakup tahun kelahiran dan kematian sebagaimana tercantum dalam berkas. {cite:biblissima Q106028}
+
+## In the Encyclopedia of Islamic Content
+Kartu tersebut menyebutkan bahwa ia adalah Abu Hafs Umar ibn Ali ibn Ahmad al-Ansari al-Shafi'i, dikenal sebagai Ibn al-Mulqin, seorang ulama hadis Mesir dan ahli hukum yang tinggal di rumah, kelahiran, dan kematian, lahir pada tahun 723 {cite:islamenc 108/10339}.

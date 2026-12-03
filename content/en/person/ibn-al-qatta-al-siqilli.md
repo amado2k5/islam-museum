@@ -2,10 +2,11 @@
 id: person/ibn-al-qatta-al-siqilli
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibn-al-qatta-al-siqilli.md}
 ---
-## Summary
-Abu'l-Qasim 'Ali b. Ja'far b. 'Ali b. Muhammad b. 'Abdallah b. al-Husayn al-Shantarini al-Sa'di, known as Ibn al-Qatta' — Sicilian by birth, Egyptian by home and death, the philologist; one of the imams of adab, especially lugha. {cite:wafayat-ayan}
+## Ringkasan
+Abu al-Qasim Ali ibn Ja'far ibn Ali ibn Ali ibn Muhammad ibn Abdullah ibn al-Husayn al-Shantirini al-Sa'di, dikenal sebagai Ibn al-Qatta — awalnya berasal dari Sisilia, Mesir dalam tanah air dan kematian, seorang ahli bahasa; salah satu sarjana keadilan terkemuka, terutama dalam bahasa. {cite:wafayat-ayan}
 
-## Works and departure
-His works: the *Kitab al-Af'al* — finer than Ibn al-Qutiyya's — *Abniyat al-asma'*, *al-Durra al-khatira* on the island's chosen poets, and *Lamh al-malh* gathering Andalusi poets, with a fine arud too; he left Sicily when the Franks neared its mastery and reached Egypt around 450. {cite:wafayat-ayan}
+## Bisnis dan Keberangkatan
+Karya-karyanya: *Kitab al-'Af'l* — Al-Ajmal min Ibn al-Qatiyya — *Abniyat al-Asaba*, *Mutiara Berbahaya* tentang penyair terpilih dari Jazira, dan *Lam al-Milh* yang mengumpulkan penyair Andalusia, bersama dengan 'Arud' yang luar biasa juga; ia meninggalkan Sisilia ketika bangsa Frank mendekati kendali mereka dan tiba di Mesir sekitar tahun 450. {cite:wafayat-ayan}

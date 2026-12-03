@@ -2,12 +2,13 @@
 id: person/ibn-al-badhish-al-gharnati
 lang: en
 source_lang: ar
-translators: ["Claude Code (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibn-al-badhish-al-gharnati.md}
 ---
 ## Overview
 
-Abu Ja'far Ahmad ibn 'Ali ibn Ahmad ibn Khalaf al-Ansari al-Gharnati, the preacher known as Ibn al-Badhish. He died in Granada in Jumada II 540 AH. {cite:nashr-dahman-damascus-1345-v1 p. 97}
+Abu Ja'far Ahmad ibn Ali ibn Ahmad ibn Khalaf al-Ansari al-Gharnati, seorang pendakwah yang dikenal sebagai Ibn al-Badash. Ia meninggal di Granada di Jumada al-Thani pada tahun 540 H. {cite:nashr-dahman-damascus-1345-v1 p. 97}
 
-## His book
+## Tulisannya
 
-Ibn al-Jazari calls him an imam and hadith master and lists his al-Iqna' fi al-Qira'at al-Sab', saying he read the whole Qur'an to Abu al-Ma'ali ibn al-Labban in line with its contents, and he then gives chains back to the author by way of Abu Hayyan and Abu Ja'far ibn al-Zubayr. {cite:nashr-dahman-damascus-1345-v1 p. 97} Elsewhere he argues that books such as al-Iqna', al-Kamil and al-Talkhis have long been used in the chains and licences of the readers without objection from anyone, because the reading is a followed tradition. {cite:nashr-dahman-damascus-1345-v1 p. 45}
+Ibn al-Jazari menyebutnya sebagai guru hadis dan menyebutkan bukunya Al-Iqna' fi al-Qir'ah al-Sabahiyah, mengatakan bahwa ia membaca seluruh Al-Qur'an karya Abu al-Ma'ali ibn al-Labban sesuai dengan isinya, lalu mengembalikan pembatasan tersebut kepada penulis melalui Abu Hayyan dan Abu Ja'far ibn al-Zubayr. {cite:nashr-dahman-damascus-1345-v1 p. 97} Di tempat lain, ia berpendapat bahwa buku seperti Al-Iqna, Al-Kumail, dan Al-Talkhs telah lama digunakan untuk membatasi dan melisensikan pembaca tanpa keberatan dari siapa pun, karena membaca adalah tradisi yang dipraktikkan. {cite:nashr-dahman-damascus-1345-v1 p. 45}

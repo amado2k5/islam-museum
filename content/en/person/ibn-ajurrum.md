@@ -2,13 +2,14 @@
 id: person/ibn-ajurrum
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibn-ajurrum.md}
 ---
 ## Overview
-Muhammad ibn Muhammad ibn Dawud al-Sanhaji, Abu Abd Allah, known as Ibn Ajurrum, was a grammarian famous for his treatise «al-Ajurrumiyya», which is printed and has been commented on by many {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 33}. He was born and died in Fez {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 33}.
+Muhammad ibn Muhammad ibn Dawud al-Sanhaji, Abu Abdullah, yang dikenal sebagai Ibn Ajurum, adalah seorang ahli tata bahasa terkenal atas risalahnya 'Al-Ajramiyyah,' yang dicetak dan dikomentari oleh banyak orang. {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 33}. Ia lahir dan meninggal di Fez {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 33}.
 
-## Works
-He wrote «Fara'id al-Ma'ani fi Sharh Hirz al-Amani», known as the commentary on al-Shatibiyya; two volumes of it, the first and the second, which al-Zirikli thinks may be in his own hand, are in the library at Rabat {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 33}. The entry adds that he had other works and arjuzas {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 33}.
+## Karya
+Ia menulis 'Fried al-Ma'ani fi al-Sharq Harz al-Amani,' yang dikenal sebagai Sharh al-Shatibiyyah; ini adalah dua jilid, pertama dan kedua. Al-Zarqali percaya bahwa buku-buku itu mungkin ditulis dengan tulisan tangannya sendiri di Perpustakaan Rabat {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 33}. Entri tersebut menambahkan bahwa ia memiliki karya dan aransemen lain. {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 33}.
 
-## Dates
-Al-A'lam gives his birth as 672 AH, equal to 1273 CE, and his death as 723 AH, equal to 1323 CE, in Fez {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 33}.
+## Tanggal
+Al-Allam mengumumkan kelahirannya pada tahun 672 H, yaitu 1273 M, dan kematiannya pada 723 H, yaitu 1323 M, di Fez {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 33}.

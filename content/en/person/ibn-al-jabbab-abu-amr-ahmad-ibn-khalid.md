@@ -2,8 +2,9 @@
 id: person/ibn-al-jabbab-abu-amr-ahmad-ibn-khalid
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibn-al-jabbab-abu-amr-ahmad-ibn-khalid.md}
 ---
 
-## Overview
-Abu Amr Ahmad ibn Khalid ibn Yazid ibn al-Jabbab al-Jayyani al-Qurtubi. He was of Jaén origin and settled in Córdoba. He was born in 246 AH (860 CE) and died in 322 AH (933 CE). {cite:mawsuat-a3lam-ulama-adaba}
+## Ringkasan
+Abu Umar Ahmad ibn Khalid ibn Yazid ibn al-Jabab al-Jiyani al-Qurtubi. Berasal dari Jiani, tinggal di Cordoba. Ia lahir pada tahun 246 H (860 M) dan meninggal pada 322 H (933 M). {cite:mawsuat-a3lam-ulama-adaba}
