@@ -2,18 +2,18 @@
 id: work/yt-5rtivnstqxi
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-23, source: content/ar/work/yt-5rtivnstqxi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/work/yt-5rtivnstqxi.md}
 ---
 
-## Abstrak
-Pidato pada malam tanggal dua puluh tujuh Ramadan di London, diselingi dengan pembacaan dan refleksi tentang Hari Penghakiman. Yang dikatakan hanyalah pernyataan pembicara, yang dikutip sesuai waktu, dan angka yang disebutkannya tidak akurat.
+## Ringkasan
+Hadis doa malam dari Mufti Ismail bin Musa dari Anda pada malam kedua puluh tujuh Ramadan di London, dengan pembacaan dan refleksi pada Hari Penghakiman. Setiap poin adalah narasi pribadinya, dikutip secara kronologis; angkanya ditandai sebagai tidak diawasi.
 
 ## Kuliah berlangsung menit demi menit
-- Ia merenungkan Hari Penghakiman ketika bumi dan gunung-gunung terguncang. {cite:youtube-muftimenkofficial 5rTiVnsTQXI 00:37:14}
-- Ia mengatakan bahwa Tuhan tahu bahwa seseorang tidak tahan berdoa sepanjang malam, jadi Ia mengizinkan seseorang untuk mengucapkan apa pun yang mungkin. {cite:youtube-muftimenkofficial 5rTiVnsTQXI 00:38:35}
-- Agama ini mendorong untuk mendirikan doa, memberikan zakat, dan berbelanja di jalan Allah. {cite:youtube-muftimenkofficial 5rTiVnsTQXI 00:39:04}
+- Ia merenungkan Hari Penghakiman, ketika bumi dan gunung akan bergetar. {cite:youtube-muftimenkofficial 5rTiVnsTQXI 00:37:14}
+- Tuhan berkata bahwa orang tidak bisa menyelesaikan seluruh doa malam, jadi Dia mengizinkan mereka mengucapkan apa yang mudah. {cite:youtube-muftimenkofficial 5rTiVnsTQXI 00:38:35}
+- Buku ini mendorong untuk menegakkan doa, memberikan zakat, dan meminjamkan kepada Tuhan. {cite:youtube-muftimenkofficial 5rTiVnsTQXI 00:39:04}
 
 ## Dia tidak pergi
-- Angka dan usia yang disebutkan oleh dosen berasal dari pernyataannya, dan belum dibandingkan dengan sumber.
-- Bagian yang salah dimuat oleh autotext dihilangkan.
+- Nomor dan usia dalam registrasi adalah milik mereka dan tidak diverifikasi berdasarkan sumber manapun.
+- Bagian yang rusak oleh AutoText telah dihapus.

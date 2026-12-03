@@ -2,13 +2,13 @@
 id: group/bajila
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/group/bajila.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/group/bajila.md}
 ---
-## Ringkasan
-Bajilah adalah suku yang bermigrasi ke Yaman. Menurut Al-Mas'udi, Bajilah dan Khath'am adalah keturunan Anmar ibn Nizar ibn Ma'ad, seperti yang dikatakan. {cite:muruj-al-dhahab p. 431}
+## Ikhtisar
+Bajilah adalah suku yang condong ke Yaman. Menurut Al-Mas'udi, dikatakan bahwa Bajilah dan Khatham berasal dari Anwar bin Nizar bin Ma'ad. {cite:muruj-al-dhahab p. 431}
 
-Orang-orang berbeda pendapat tentang mereka: beberapa dari mereka terkait dengan Yaman, dan beberapa menjadikan mereka keturunan Anmar, yang bermigrasi ke Yaman setelah saudaranya Mudar dicukil di matanya. {cite:muruj-al-dhahab p. 431}
+Orang-orang berbeda pendapat tentang hal ini. Beberapa menganggap mereka orang Yaman, sementara yang lain menganggap mereka keturunan Anmars yang bermigrasi ke Yaman setelah menggulingkan saudara mereka Madar. {cite:muruj-al-dhahab p. 431}
 
 ## Dalam biografi Ibn Hisham
-Ibn Hisham menyebutkan bahwa "Qays Kabba dari Bujila" datang kepada Nabi dalam keadaan sakit, dan ia mengizinkan mereka untuk divaksinasi. Setelah mereka pulih, mereka membunuh gembanya di sebelah kiri dan mengambil vaksin. [[person/kurz-ibn-jabir-al-fihri|Karaz ibn Jabir memanggil mereka]] dan mereka dihukum; lihat [[event/sariyya-of-kurz-ibn-jabir-against-the-killers-of-yasar|laporan dan]] pandangannya. {cite:ibn-hisham-saqqa 4/290}
+Ibn Hisham menyebutkan bahwa "Qays Kibbeh Bajila" datang kepada Nabi dalam keadaan sakit, sehingga ia mengizinkan mereka menggunakan unta susunya. Setelah mereka pulih, mereka membunuh gembanya Yasar dan mengusir unta itu. [[person/kurz-ibn-jabir-al-fihri|Kurz bin Jaber]] Aku mengejar mereka, dan mereka dihukum. Lihat [[event/sariyya-of-kurz-ibn-jabir-against-the-killers-of-yasar|Narasi dan Kesamaan]]. {cite:ibn-hisham-saqqa 4/290}
