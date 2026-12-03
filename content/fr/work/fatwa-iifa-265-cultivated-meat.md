@@ -2,22 +2,22 @@
 id: work/fatwa-iifa-265-cultivated-meat
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/work/fatwa-iifa-265-cultivated-meat.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/work/fatwa-iifa-265-cultivated-meat.md}
 ---
 
 ## Résumé
 
-Résolution collective de l'Académie internationale de jurisprudence islamique (Fiqh) autorisant la consommation et la commercialisation de viande d'élevage sous six conditions. {cite:iifa resolution 265}
+Une décision collective de l'Académie internationale de Fiqh islamique autorise la consommation et la commercialisation de viande cultivée selon six règlements. {cite:iifa resolution 265}
 
-## Le sujet
+## Arbre de décision
 
-Le conseil de l'Académie a examiné les recherches et les délibérations sur la viande cultivée ainsi que la décision concernant sa consommation et sa commercialisation. {cite:iifa resolution 265}
+Le Conseil Complexe examine les recherches et considérations liées à la viande cultivée, aux décisions de consommation et à la commercialisation. {cite:iifa resolution 265}
 
-## Ce que l'Académie a résolu
+## Ce que la Chambre a décidé
 
-L'Académie a réaffirmé sa résolution 198 (4/21) relative à la transformation, la dilution et les additifs dans les aliments et les médicaments, ainsi que sa résolution 94 (2/10) relative au clonage humain. {cite:iifa resolution 265} Elle a défini la viande cultivée comme un aliment fabriqué à partir de cellules généralement prélevées sur un animal vivant et cultivées en laboratoire pendant plusieurs semaines avec des nutriments tels que le glucose, des vitamines et des sels minéraux ; on l'appelle également viande cultivée en laboratoire ou viande propre. {cite:iifa resolution 265} Elle a autorisé sa consommation et sa commercialisation sous certaines conditions : les cellules doivent provenir d'un animal licite à la consommation, vivant ou abattu rituellement ; elles ne doivent pas être cultivées dans un milieu interdit tel que du sang répandu, et aucun ingrédient interdit tel que la gélatine de porc ne doit y être ajouté ; l'ensemble du processus doit être réalisé sous la supervision d'une autorité compétente ; le produit final doit être propre à la consommation et sans danger ; il doit compléter la viande animale et non la remplacer ; et les entreprises doivent communiquer aux consommateurs les informations nécessaires, sous le contrôle d'organismes de surveillance. {cite:iifa resolution 265}
+L'Académie a confirmé la décision n° 198 (21/04) relative à l'impossibilité de consommer et d'ajouter des additifs dans les denrées alimentaires et les médicaments, ainsi que la décision n° 94 (10/2) sur le clonage humain. {cite:iifa resolution 265} La viande cultivée est définie comme une nourriture composée principalement de cellules prélevées principalement sur des animaux vivants puis cultivées en laboratoire pendant des semaines avec des nutriments ajoutés tels que du sucre, des vitamines et du sel. On l'appelle aussi viande cultivée en laboratoire ou viande propre. {cite:iifa resolution 265} La consommation et la commercialisation de ces cellules sont autorisées dans les conditions suivantes : que les cellules soient prélevées sur des animaux autorisés à être consommés, vivants ou abattus, conformément au zakat islamique ; que les cellules ne doivent pas se développer dans des environnements interdits tels que du sang légèrement calmé, et qu'aucune substance interdite telle que la gélatine porcine ne soit ajoutée ; que toute l'élevage soit effectué sous la supervision d'autorités compétentes et dignes de confiance ; que le produit soit comestible et inoffensif ; que le produit soit fourni en même temps que de la viande animale sans substituts ; que l'entreprise doit divulguer les informations nécessaires aux consommateurs ; et que l'autorité de contrôle vérifie sa conformité. {cite:iifa resolution 265}
 
-## À propos de ce disque
+## À propos de ce record
 
-L'Académie internationale de jurisprudence islamique (IIQ), organe de l'Organisation de la coopération islamique, a adopté cette résolution (n° 265) lors de sa 26e session à Doha (6-10 Dhu al-Qa'da 1446, soit du 4 au 8 mai 2025) et l'a publiée sur iifa-aifi.org. {cite:iifa resolution 265} Le musée conserve ce texte comme document historique attribué à l'organisme ou au savant qui l'a émis ; il n'émet aucune décision juridique propre.
+L'Académie internationale de Fiqh islamique, affiliée à l'Organisation de la coopération islamique, a publié cette résolution n° 265 lors de sa 26e session à Doha (6–10 Dhu al-Qi'dah 1446 H, correspondant au 4–8 mai 2025), et l'a publiée sur son site internet iifa-aifi.org. {cite:iifa resolution 265} Le musée consigne ce texte comme un document historique attribué à son auteur et n'émet pas de fatwa.

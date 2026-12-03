@@ -2,22 +2,22 @@
 id: work/fatwa-binbaz-acting-on-weak-hadith
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/work/fatwa-binbaz-acting-on-weak-hadith.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/work/fatwa-binbaz-acting-on-weak-hadith.md}
 ---
 
 ## Résumé
 
-Une brève question sur la conduite à tenir face à un hadith faible, à laquelle [[person/abd-al-aziz-ibn-baz|Ibn Baz]] a répondu que le terme « faible » recouvre des degrés ayant des règles différentes. {cite:binbaz fatwa 1014}
+Une brève question sur l'action basée sur un hadith faible, où [[person/ibn-baz-abd-al-aziz|Ibn Baz]] Il a répondu que « faible » inclut des valeurs qui ont des règles différentes. {cite:binbaz fatwa 1014}
 
 ## La question
 
-L'auteur de la question a demandé si l'on pouvait se fonder sur un hadith faible. {cite:binbaz fatwa 1014}
+Le questionneur a demandé s'il était possible d'agir sur la base d'un hadith faible. {cite:binbaz fatwa 1014}
 
 ## La réponse
 
-Ibn Baz a classé les récits jugés faibles en plusieurs catégories. {cite:binbaz fatwa 1014} Un récit hasan, avec une bonne chaîne de transmission, est, selon lui, suivi. {cite:binbaz fatwa 1014} Un récit très faible n'est pas suivi. {cite:binbaz fatwa 1014} Il a cité comme exemples de faiblesse grave la présence d'un menteur dans la chaîne, d'un narrateur à la mémoire défaillante ou d'une rupture dans la chaîne. {cite:binbaz fatwa 1014}
+Ibn Baz divise les rapports décrits comme faibles en plusieurs types. {cite:binbaz fatwa 1014} À son avis, un bon rapport avec une bonne chaîne est en cours de mise en œuvre. {cite:binbaz fatwa 1014} Les rapports très faibles restent sans suivi. {cite:binbaz fatwa 1014} Par exemple, une faiblesse sévère, un menteur enchaîné, un narrateur avec une très mauvaise mémoire, ou une chaîne brisée. {cite:binbaz fatwa 1014}
 
-## À propos de ce disque
+## À propos de ce record
 
-La réponse est publiée sur binbaz.org.sa, le site officiel consacré à l'héritage d'Ibn Baz, sous la référence de fatwa 1014 dans la série al-Jami al-Kabir. {cite:binbaz fatwa 1014} Le musée enregistre cette réponse comme un texte historique attribué à son auteur ; il n'émet aucune décision juridique propre.
+La réponse fut publiée sur binbaz.org.sa, le site officiel hérité d'Ibn Baz, sous le titre de Fatwa 1014 dans la série Al-Jami' Al-Kabir. {cite:binbaz fatwa 1014} Le musée consigne cette réponse comme un texte historique attribué à son auteur ; aucun verdict précis n'a été rendu à son sujet.
