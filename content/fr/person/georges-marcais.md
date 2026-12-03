@@ -2,14 +2,14 @@
 id: person/georges-marcais
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
 status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/georges-marcais.md}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/georges-marcais.md}
 ---
 ## Résumé
-Georges Marçais écrivit *Les poteries et faïences de Bougie* (Constantine 1916), troisième partie de sa série *Contribution à l'étude de la céramique musulmane*. {cite:marcais-poteries-faiences-bougie-1916 p. 1} Il y fait référence à ses études antérieures de la poterie et de la faïence de la Qal'a des Banu Hammad et à son livre *Les Arabes en Berbérie*. {cite:marcais-poteries-faiences-bougie-1916 p. 6} {cite:marcais-poteries-faiences-bougie-1916 p. 10} {cite:marcais-poteries-faiences-bougie-1916 p. 30}
+Georges Marcé est l'auteur de « Pottery and Ceramics Bejaia » (Constantine, 1916), la troisième partie de la série « Contributions à l'étude de la céramique islamique. » {cite:marcais-poteries-faiences-bougie-1916 p. 1} Dans ce livre, il faisait référence à des études antérieures sur la poterie et la céramique du château de Bani Hammad, ainsi qu'à son ouvrage « Les Arabes au pays des Berbères ». {cite:marcais-poteries-faiences-bougie-1916 p. 6} {cite:marcais-poteries-faiences-bougie-1916 p. 10} {cite:marcais-poteries-faiences-bougie-1916 p. 30}
 
-## Méthode
-- Il oppose Bougie au Qal'a des Banu Hammad : la poterie du Qal'a est solidement datée car la ville est née, a grandi et perdu de son importance en moins d'un siècle et n'a jamais repris le jour, tandis que Bougie était un port tenu par de nombreux maîtres et toujours en contact avec la Méditerranée, si bien que ses fragments proviennent d'origines variées. {cite:marcais-poteries-faiences-bougie-1916 p. 9} {cite:marcais-poteries-faiences-bougie-1916 p. 10}
-- Il n'applique donc pas sa méthode Qal'a mais étudie chaque groupe séparément par forme, technique et décoration, le compare avec des céramiques étrangères et présente ses hypothèses comme des hypothèses. {cite:marcais-poteries-faiences-bougie-1916 p. 10}
-- Il appelle à des fouilles méthodiques dans la ville. {cite:marcais-poteries-faiences-bougie-1916 p. 9}
+## Méthodologie
+- Une comparaison est faite entre Bejaia et la forteresse de Beni Hammad : les céramiques de la forteresse sont clairement usées car la ville a vu le jour, a grandi et perdu son importance en moins d'un siècle et n'a pas encore été détruite. Quant à Bejaia, c'est un port visité consécutivement par de nombreuses parties et toujours relié à la mer Méditerranée, ses ruines proviennent donc de diverses origines. {cite:marcais-poteries-faiences-bougie-1916 p. 9} {cite:marcais-poteries-faiences-bougie-1916 p. 10}
+- Il ne suivit donc pas ses propres méthodes dans le château ; au contraire, il étudia chaque groupe séparément, ainsi que leurs formes, techniques et décorations, les compara à des céramiques étrangères et présenta ses hypothèses comme des hypothèses. {cite:marcais-poteries-faiences-bougie-1916 p. 10}
+- Cette loi exigeait des fouilles systématiques dans la ville. {cite:marcais-poteries-faiences-bougie-1916 p. 9}

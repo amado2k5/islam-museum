@@ -2,14 +2,13 @@
 id: person/harun-ibn-khumarawayh
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/harun-ibn-khumarawayh.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/harun-ibn-khumarawayh.md}
 ---
+## Résumé
+Harun ibn Khumarawayh, frère de l'armée de Ben Khumarawayh. Al-Mas'udi mentionne qu'il fut affecté en Égypte en 283 H, lorsqu'il captura une armée après une émeute qui causa la mort d'Ali ibn Ahmad al-Mardani. Les soldats détestaient les troupes qui amenaient leur servante Najah, connue sous le nom de Tulunun. {cite:muruj-al-dhahab p.620}
 
-## Vue d'ensemble
-Harun ibn Khumarawayh, frère de Jaysh ibn Khumarawayh. Al-Mas'udi rapporte qu'il fut installé à la place de son frère sur l'Égypte en 283 H, lorsque Jaysh fut arrêté après une émeute au cours de laquelle Ali ibn Ahmad al-Mardani fut tué. Les soldats avaient ressenti de la rancune envers la promotion par Jaysh de sa servante Najah, connue sous le nom d'al-Tulunī. {cite:muruj-al-dhahab p.620}
+## Di Ibn al-Jawzi
+Ibn al-Jawzi mentionna qu'ils l'avaient forcé à s'asseoir après que son frère eut tué l'armée en 282 H, et il fut décidé qu'il serait amené chaque année au trésor d'al-Mu'tady avec mille cinq cent mille mille dinars. Lorsque al-Mouktafi prit ses fonctions, il fut démis et nommé Ahmad ibn Sulayman al-Wathiqi, prenant la richesse de la famille Tulun, qui était leur dernier choix. {cite:muntazam-ibn-al-jawzi p.155}
 
-## In Ibn al-Jawzi
-Ibn al-Jawzi rapporte qu'après la mort de son frère Jaysh en 282 H, ils le firent asseoir, et il fut convenu qu'un million de cinq cent mille dinars seraient acheminés chaque année au trésor d'al-Mu'tadid. Lorsque al-Muktafi accéda au pouvoir, il le destituit et nomma Ahmad ibn Sulayman al-Wathiqi, qui prit la richesse de la maison de Tulun, ce qui mit fin à leurs affaires. {cite:muntazam-ibn-al-jawzi p.155}
-
-Les deux sources diffèrent quant à l'année (282 H et 283 H) et sur la manière dont elles décrivent les événements ; elles ne sont pas conciliées ici.
+Il existe des différences entre les deux sources concernant les années (282 H et 283 H) et les méthodes de description de ces événements, et elles ne sont pas séparées ici.

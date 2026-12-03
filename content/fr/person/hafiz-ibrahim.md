@@ -2,26 +2,22 @@
 id: person/hafiz-ibrahim
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/hafiz-ibrahim.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/hafiz-ibrahim.md}
 ---
-# Hafiz Ibrahim
+# Hafez Ibrahim
 
 ## Résumé
-Mohamed Hafez Ibrahim (1872–1932) était un poète égyptien surnommé le « Poète du Nil », et parfois le « Poète du peuple », en raison de son engagement politique envers les pauvres. Sa poésie abordait les préoccupations des Égyptiens ordinaires — droits des femmes, pauvreté, éducation — et critiquait l'Empire britannique et l'occupation étrangère. {cite:wikipedia-hafiz-ibrahim-en} {cite:wikipedia-hafiz-ibrahim-ar}
+Mohamed Hafez Ibrahim (1872–1932) était un poète égyptien célèbre. Ahmed Shawqi le surnomma le « Poète du Nil » et aussi le « Poète du Peuple » en raison de son engagement politique dans la lutte des pauvres. Ses poèmes portaient sur les préoccupations de la société égyptienne : droits des femmes, pauvreté, éducation, et critiques de l'Empire britannique et de l'occupation étrangère. {cite:wikipedia-hafiz-ibrahim-ar} {cite:wikipedia-hafiz-ibrahim-en} Il fut l'un des poètes qui relancèrent la poésie arabe classique dans la seconde moitié du XIXe siècle, préservant la prosodie et la rime tout en exprimant de nouvelles idées et sentiments. {cite:wikipedia-hafiz-ibrahim-en}
 
-Il fut l'un des poètes égyptiens qui relancèrent la poésie arabe classique dans la seconde moitié du XIXe siècle, conservant le système classique de mètre et de rimes tout en écrivant sur de nouvelles idées et sentiments. {cite:wikipedia-hafiz-ibrahim-en}
-
-## Jeunesse
-Il naquit le 24 février 1872 à Dayrut dans l'État d'Asiyut, sur un bateau amarré sur le Nil selon l'article arabe ; son père était ingénieur égyptien et sa mère turque. L'année n'est pas entièrement définie : l'introduction de l'article en anglais couvre 1871–1932 et Wikidata indique une valeur de naissance précise de 1871 à côté de la date exacte, si bien que le musée note l'année telle qu'elle est débattue. {cite:wikipedia-hafiz-ibrahim-en} {cite:wikipedia-hafiz-ibrahim-ar} {cite:wikidata-hafiz-ibrahim} Après la mort de son père, alors qu'il avait quatre ans, il fut élevé à Tanta puis au Caire sous la protection de son oncle maternel, et effectua sa scolarité entre les deux villes. {cite:wikipedia-hafiz-ibrahim-en} {cite:wikipedia-hafiz-ibrahim-ar}
+## Son enfance
+Il est né le 24 février 1872 (14 Dhu al-Hijjah 1288 H) sur un navire amarré sur le Nil près de Deirut dans le gouvernorat d'Assiout, d'un père ingénieur égyptien et d'une mère turque. Son année de naissance n'est pas entièrement certaine : des articles anglais cadrent sa vie entre 1871 et 1932, et Wikidata indique sa naissance comme 1871 ainsi que la date exacte, ce que les archives du musée contestent. {cite:wikipedia-hafiz-ibrahim-ar} {cite:wikipedia-hafiz-ibrahim-en} {cite:wikidata-hafiz-ibrahim} Son père mourut alors qu'il avait quatre ans, il grandit donc orphelin sous la garde de son oncle entre Tanta et Le Caire. Il reçut son éducation primaire à Tanta puis acheva ensuite ses études secondaires au Caire. {cite:wikipedia-hafiz-ibrahim-ar} {cite:wikipedia-hafiz-ibrahim-en}
 
 ## Carrière
-En 1888, il entra à l'Académie militaire et en sortit diplômé trois ans plus tard avec le grade de lieutenant. Nommé par le ministère de l'Intérieur, il fut déployé au Soudan en 1896 dans le cadre de la campagne égyptienne au Soudan ; là, lui et plusieurs collègues participèrent à une protestation contre les mauvais traitements infligés aux Soudanais, et il fut traduit en cour martiale et renvoyé en Égypte. {cite:wikipedia-hafiz-ibrahim-en}
+Il entra à l'académie militaire en 1888 et en sortit diplômé de lieutenant après trois ans. Il fut nommé au ministère de l'Intérieur et envoyé au Soudan en 1896 dans le cadre de la campagne égyptienne contre le Soudan. Là, il participa avec ses camarades aux protestations contre les mauvais traitements du peuple soudanais, fut jugé militairement et retourna en Égypte. {cite:wikipedia-hafiz-ibrahim-en} En 1911, il devint chef du département de littérature à la Bibliothèque nationale égyptienne, et le ministre de l'Éducation lui donna le titre de « Bek », qui stabilisa sa situation financière. Il rejoignit le cercle des disciples de poètes tels qu'Ahmed Shawqi et Mahmoud Sami Al-Baroudi. {cite:wikipedia-hafiz-ibrahim-en} {cite:wikipedia-hafiz-ibrahim-ar}
 
-En 1911, il fut nommé chef de la section littéraire de Dar al-Kutub, la Bibliothèque nationale égyptienne, et le ministre de l'Éducation lui décerna le titre de « Bey », ce qui lui assura une stabilité financière. Il rejoignit le cercle des poètes néoclassiques autour d'Ahmad Shawqi et Mahmoud Sami el-Baroudi. {cite:wikipedia-hafiz-ibrahim-en} {cite:wikipedia-hafiz-ibrahim-ar}
+## Ses œuvres
+Parmi ses poèmes figurent « L'Égypte parle d'elle-même », « Ils te conduisent avec du sang sur le sang » et « Ô Seigneur et mon prêtre ». Parmi ses poèmes en prose figure « La Nuit de la prétention » dans la critique sociale. Il devint célèbre pour avoir traduit en arabe le roman « Les Misérables » de Victor Hugo en 1903. {cite:wikipedia-hafiz-ibrahim-ar} {cite:wikipedia-hafiz-ibrahim-en}
 
-## Œuvres
-Parmi ses poèmes figurent « Masr tatakallam 'an nafsiha » (L'Égypte parle d'elle-même) et « Albasuka al-dima' fawq al-dima » (Ils t'ont habillé de sang sur sang). En prose, il écrivit Layali Satih, une œuvre de critique sociale. Il est également connu pour sa traduction arabe des Misérables de Victor Hugo, publiée en 1903. {cite:wikipedia-hafiz-ibrahim-en} {cite:wikipedia-hafiz-ibrahim-ar}
-
-## Décès
-Il mourut au Caire le 21 juin 1932 et fut enterré dans les cimetières de Sayyida Nafisa. Wikidata indique une date de décès alternative du 31 juillet 1932, qui entre en conflit avec les trois articles et n'est pas suivie. {cite:wikipedia-hafiz-ibrahim-en} {cite:wikipedia-hafiz-ibrahim-ar} {cite:wikidata-hafiz-ibrahim} Une statue de son hommage réalisée par Faruq Ibrahim se dresse sur l'île de Gezira au Caire. {cite:wikipedia-hafiz-ibrahim-en}
+## Sa mort
+Il mourut au Caire le 21 juin 1932 et fut enterré au cimetière de Sayyida Nafisa. Wikidata donne une date alternative de décès au 31 juillet 1932, ce qui contredit les trois articles, si bien qu'elle n'est pas suivie. {cite:wikipedia-hafiz-ibrahim-ar} {cite:wikipedia-hafiz-ibrahim-en} {cite:wikidata-hafiz-ibrahim} Il possède également une statue de Farouk Ibrahim sur l'île de Zamalek au Caire. {cite:wikipedia-hafiz-ibrahim-en}

@@ -2,14 +2,13 @@
 id: person/hamdan-khoja
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/hamdan-khoja.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/hamdan-khoja.md}
 ---
+## Résumé
+Hamdan bin Othman Khoja venait d'une famille prestigieuse, d'une connaissance et d'une participation politique dans le pays de Dey au Maroc, et il écrivit sur la politique et les systèmes {cite:mawsuat-a3lam-ulama-adaba p.551}.
 
-## Vue d'ensemble
-Hamdan ibn Uthman Khoja, issu d'une famille influente, érudite et impliquée politiquement dans la régence du Dey au Maroc, et écrivain sur la politique et l'administration. {cite:mawsuat-a3lam-ulama-adaba p.551}.
+## Histoire
+L'encyclopédie indique qu'il est né vers 1128 H (1715 ap. J.-C.) et est décédé en 1258 H (1842 apr. J.-C.). {cite:mawsuat-a3lam-ulama-adaba p.551}.
 
-## Sa vie
-L'encyclopédie indique qu'il est né vers 1128 H (1715 apr. J.-C.) et est mort en 1258 H (1842 apr. J.-C.). {cite:mawsuat-a3lam-ulama-adaba p.551}.
-
-Les détails de ses articles et de ses œuvres nécessitent une source supplémentaire.
+Les détails de sa position et de ses écrits nécessitent des sources supplémentaires.

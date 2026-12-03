@@ -2,34 +2,37 @@
 id: person/hakim-ibn-hizam
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/hakim-ibn-hizam.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/hakim-ibn-hizam.md}
 ---
 
 ## Résumé
-[[person/hakim-ibn-hizam|Hakim ibn Hizam]] ibn Khuwaylid al-Asadi al-Qurashi, neveu de [[person/khadija|Khadija]], épouse du [[person/muhammad|Prophète]]. Il était connu sous le nom de kunya Abu Khalid, et il possède un hadith dans les Six Livres {cite:ibn-hajar-isaba p.337}.
+[[person/hakim-ibn-hizam|Hakim bin Hizam]] Bin Khuwaylid Al-Asadi Al-Qurashi, keponakanku [[person/khadija|Khadija]] Couple [[person/muhammad|Le Prophète]], et il est connu sous le nom d'Abu Khalid, et il a des hadiths en six livres {cite:ibn-hajar-isaba p.337}.
 
-## Sa jeunesse
-Musa ibn Uqba rapporte d'Abu Habiba, client d'al-Zubayr, que Hakim a dit : « Je suis né treize ans avant l'éléphant. » Il a aussi dit qu'il était assez âgé pour comprendre quand Abd al-Muttalib voulait sacrifier son fils Abdallah. Al-Waqidi ajoute que cela s'est produit cinq ans avant la naissance du Prophète {cite:ibn-hajar-isaba p.337}. Son père fut tué lors de la guerre du Fijar, dont Hakim fut témoin, et al-Zubayr ibn Bakkar raconte qu'il est né à l'intérieur de la Ka'ba {cite:ibn-hajar-isaba p.337}. Il tenait la rifada, faisait le bien et conservait des liens de parenté, et il était érudit dans les généalogies et l'histoire de Quraysh {cite:ibn-hajar-isaba p.337}.
+## Son enfance
+Musa ibn Uqbah raconta, d'après Abu Habibah, l'ancien d'al-Zubayr, qu'un homme sage avait dit : « Je suis né treize ans avant l'éléphant », et qu'il était raisonnable lorsqu'Abdul Muttalib voulait tuer son fils Abdallah. Al-Waqidi ajouta que cela s'était produit cinq ans avant la naissance du Prophète {cite:ibn-hajar-isaba p.337}. Son père mourut à la bataille d'Al-Fajar, dont assista Hakim. Al-Zubayr ibn Bakkar raconta qu'il était né à l'intérieur de la Ka'bah {cite:ibn-hajar-isaba p.337}. Il était généreux, accomplissait de bonnes actions et maintenait des liens familiaux. Il faisait partie des spécialistes de la généalogie et des récits des Quraysh {cite:ibn-hajar-isaba p.337}.
 
-## Son lien avec le Prophète et son islam
-Il était un ami du Prophète avant la mission, et le Prophète l'aimait et le chérit après cela. Mais son islam arriva tard, pas avant l'année de la conquête. Le Prophète dit : « Quiconque entre dans la maison de Hakim ibn Hizam est en sécurité » {cite:ibn-hajar-isaba p.337}. Il avait combattu à [[event/battle-of-badr|Badr]] aux côtés des incroyants et s'était enfui, donc chaque fois qu'il prêtait serment sincèrement, il disait : « Par Celui qui m'a sauvé le jour de Badr » {cite:ibn-hajar-isaba p.337}.
+## Sa relation avec le Prophète et l'islam
+Il fut un compagnon du Prophète avant la mission, l'aimant et l'aimant ensuite, mais sa conversion à l'islam fut retardée jusqu'à l'année de la conquête. Le Prophète dit : « Quiconque entre dans la maison de Hakim ibn Hizam est en sécurité. » {cite:ibn-hajar-isaba p.337}. Il avait été témoin [[event/battle-of-badr|Badra]] Il était avec les mécréants et fut sauvé. Quand il tendait la main droite, il disait : « Et Il m'a sauvé le jour de Badr. » {cite:ibn-hajar-isaba p.337}.
 
-Il faisait partie [[concept/al-muallafa-qulubuhum|de ceux dont le cœur fut conquis]]. Il fréquenta [[event/battle-of-hunayn|Hunayn]] et reçut cent chameaux issus de son butin, puis son islam devint solide {cite:ibn-hajar-isaba p.337}. Dans le Sahih, il interrogea le Prophète sur les choses qu'il faisait dans la Jahiliyya : y avait-il une récompense pour celles-ci ? Le Prophète dit : « Tu as embrassé l'islam avec le bien qui t'avait précédé » {cite:ibn-hajar-isaba p.337}.
+Et cela vient de [[concept/al-muallafa-qulubuhum|Ça apaise leurs cœurs]], et en témoignant [[event/battle-of-hunayn|Nous nous manquons]] On lui donna cent chameaux issus de sa confiscation, puis il accepta l'islam {cite:ibn-hajar-isaba p.337}. Dans un récit authentique, il demanda au Prophète ce qu'il faisait à l'époque préislamique : a-t-il reçu une quelconque récompense pour cela ? Il a dit : « Vous avez accepté l'islam comme quelque chose qui vous a été fait passer pour vous. » {cite:ibn-hajar-isaba p.337}.
 
-## Dar al-Nadwa
-Le Dar al-Nadwa (voir [[event/plot-of-dar-al-nadwa|le complot du Dar al-Nadwa]]) était entre ses mains. Il le vendit à Mu'awiya pour cent mille dirhams. Quand Ibn al-Zubayr le blâma, il dit : « Neveu, avec lui j'ai acheté une maison au paradis », et il donna tous les dirhams en charité {cite:ibn-hajar-isaba p.337}.
+## Dar Al-Nadwa
+Bâtiment du Symposium (voir [[event/plot-of-dar-al-nadwa|Conspiration de la maison du symposium]]) de sa main et la vendit à Muawiyah pour cent mille dirhams. Ibn al-Zubayr l'humilia et lui dit : « Ô mon neveu, j'ai acheté une maison au paradis avec ça », et donna tous les dirhams en guise de charité {cite:ibn-hajar-isaba p.337}.
 
 ## Sa mort
-Il vécut cent vingt ans, dont la moitié dans la Jahiliyya et l'autre moitié dans l'islam {cite:ibn-hajar-isaba p.337}. L'année de sa mort est contestée : cinquante, ou « année quatre » (comme le dit l'édition imprimée), ou cinquante-huit, ou soixante {cite:ibn-hajar-isaba p.337}. Al-Bukhari dit dans al-Tarikh qu'il mourut en l'an soixante, à l'âge de cent vingt {cite:ibn-hajar-isaba p.337}.
+Il vécut cent vingt ans, la moitié à l'époque préislamique et l'autre moitié à l'islam {cite:ibn-hajar-isaba p.337}. Il existe une divergence d'opinion concernant l'année de sa mort : cinquante, et on dit qu'il s'agit de la « quatrième année » (comme indiqué dans l'édition), cinquante-huit et soixante ans {cite:ibn-hajar-isaba p.337}. Al-Bukhari déclara dans « Al-Tarikh » : Il mourut en l'an soixante à l'âge de cent vingt ans {cite:ibn-hajar-isaba p.337}.
 
 
-## Lors du siège (al-Raheeq al-Makhtum p.110)
-Il portait autrefois du blé à sa [[person/khadija|tante Khadija]] dans le Shi'b, mais [[person/abu-jahl|Abu Jahl]] le confronta. [[person/abu-al-bakhtari-ibn-hisham|Abu al-Bakhtari]] intervint et lui permit de le porter {cite:mubarakpuri-raheeq p.110}.
+## Dans Siege (The Sealed Nectar, p. 110)
+Il apportait le blé à sa tante [[person/khadija|Khadija]] parmi les gens, jusqu'à ce qu'il soit exposé à [[person/abu-jahl|Abu Jahl]] Alors il est intervenu [[person/abu-al-bakhtari-ibn-hisham|Abu al-Bakhtari]] Et laissez-le le porter {cite:mubarakpuri-raheeq p.110}.
 
 
-## À Badr (al-Raheeq al-Makhtum pp.213, 215)
-Il ne buvait pas dans la citerne des musulmans, et il ne fut donc pas tué. Après sa conversion, chaque fois qu'il prêtait serment sincèrement, il disait : « Non, par Celui qui m'a sauvé du jour de Badr. » Il offrit à Utba qu'il ramènerait le peuple et porterait l'argent sanglant de son allié, mais Abu Jahl refusa ([[event/badr-battle-day|le jour de Badr]]) {cite:mubarakpuri-raheeq p.213} {cite:mubarakpuri-raheeq p.215}.
+## À propos de Badr (Al-Raheeq Al-Makhtum, pp. 213, 215)
+Il ne buva pas du bassin musulman et ne fut pas tué. Après s'être converti à l'islam, lorsqu'il se raidit sur son côté droit, il dit : Non, par Celui qui m'a sauvé du Jour de Badr. Il offrit à Utbah de revenir avec le peuple et d'apporter l'argent du sang de ses alliés, mais Abu Jahl n'accepta pas ([[event/badr-battle-day|Jour Badr]]) {cite:mubarakpuri-raheeq p.213} {cite:mubarakpuri-raheeq p.215}.
 
-## Les bons d'al-Jar
-Ibn Abd al-Hakam rapporte d'Urwa ibn al-Zubayr que Hakim ibn Hizam acheta des bons pour la nourriture d [[place/al-jar|'al-Jar]] pour cent mille dirhams et en fit cent mille bénéfices ; Umar lui dit qu'il avait vendu avant de prendre possession et qu'une telle vente n'était pas valable, et Hakim répondit qu'il ne pouvait pas la défaire car les biens étaient dispersés, mais donna son capital et ses bénéfices en aumône. {cite:futuh-misr-amir-1999 p. 223} {cite:futuh-misr-amir-1999 p. 224} Dans le rapport de Malik depuis Nafi', Umar annula la vente et déclara : « Ne vendez pas la nourriture que vous avez achetée tant que vous n'en aurez pas pris pleinement possession. » {cite:futuh-misr-amir-1999 p. 224}
+## Loi sur les voisins
+Ibn Abd al-Hakam raconta d'Urwah ibn al-Zubayr que Hakim ibn Hizam avait acheté à Sukuk [[place/al-jar|Voisins]] Cent mille dirhams et il en a tiré un profit. Umar a déclaré qu'il avait vendu avant de le recevoir et que la vente était nulle. Le juge a dit qu'il ne pouvait pas le restituer car il avait été distribué, mais que le capital et le bénéfice étaient des œuvres caritatives. {cite:futuh-misr-amir-1999 p. 223} {cite:futuh-misr-amir-1999 p. 224} Dans la narration de Malik tirée de Nafi', Umar rejette la vente et dit : Ne vendez pas la nourriture que vous achetez tant que vous ne l'avez pas remplie. {cite:futuh-misr-amir-1999 p. 224}
+
+## Dans l'Encyclopédie du contenu islamique
+La carte le lie à Banu Asad, l'un des chefs Quraysh, et mentionne qu'il était un compagnon du Prophète avant et après la mission, mais que sa conversion à l'islam fut retardée jusqu'à l'année de la conquête. La carte relate ses questions sur ses actions durant la période préislamique et la réponse du Prophète selon laquelle il avait embrassé l'islam pour le bien passé, et relate sa mort en 54 {cite:islamenc 108/10164}.

@@ -2,17 +2,17 @@
 id: person/galiaskar-kamal
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/galiaskar-kamal.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/galiaskar-kamal.md}
 ---
 ## Résumé
 
-# Galiyaskar Kamal
+# Necklace Lotus
 
-Ğaliäsğar Kamal (Galiaskar Kamal ; 6 janvier 1879 – 16 juin 1933) était un écrivain, dramaturge et auteur tatar, considéré comme le fondateur du théâtre tatare moderne et un classique de la littérature tatare. Il est né à Kazan dans une famille d'artisan de fourrure, a passé une partie de son enfance dans le village de sa mère à Nizhnyaya Masra, et a étudié dans les madrasas kazaniennes Ğosmaniyä et Möxämmädiyä de 1889 à 1897, aux côtés d'une école municipale russe. {cite:wikipedia-galiaskar-kamal-en} {cite:wikipedia-galiaskar-kamal-ru}
+Galyaskar Kamal (Galyaskar Kemal ; 6 janvier 1879 – 16 juin 1933) était un écrivain et dramaturge tatar, considéré comme le fondateur du théâtre tatare moderne et des œuvres littéraires classiques tatares. Il est né à Kazan dans une famille d'artisans de fourrure, a passé une partie de son enfance dans le village de sa mère, Nizhnyaya Masra, et a étudié aux écoles Gusmaniya et Mukhmadiya de Kazan entre 1889 et 1897, ainsi que dans les écoles urbaines russes.{cite:wikipedia-galiaskar-kamal-en}{cite:wikipedia-galiaskar-kamal-ru}
 
-Sa première pièce, « La Jeunesse malchansée », fut publiée en 1900, et l'histoire du théâtre tatare se compte à travers la mise en scène de sa pièce « Le Pitoyable ». Il travailla activement dans la troupe Säyyär à la fois comme acteur et dramaturge, et après 1905, impressionné par la première révolution russe, son écriture s'élargit avec des pièces telles que « Le Premier Théâtre » et « La Faillite ». {cite:wikipedia-galiaskar-kamal-en}
+Sa première pièce, « Le jeune homme malchanceux », fut publiée en 1900, et il est considéré comme faisant partie de l'histoire du théâtre tatar à travers sa pièce « Le Misérable ». Il travailla activement au sein du groupe Sayar en tant qu'acteur et dramaturge, et après 1905, influencé par la Première Révolution russe, son écriture se développa avec des pièces telles que « Le Premier Théâtre » et « Le Broqué ».{cite:wikipedia-galiaskar-kamal-en}
 
-En juin 1923, il reçut le titre de Héros du Travail, puis peu après celui de Dramaturge populaire de la RSSA tatare. Il mourut à Kazan en 1933 et fut enterré au cimetière de Bratskoye de la ville. Le principal théâtre tatar de Kazan, le Théâtre académique tatar, porte aujourd'hui son nom. {cite:wikipedia-galiaskar-kamal-ru} {cite:wikipedia-galiaskar-kamal-tt}
+En juin 1923, il reçut le titre de héros de l'œuvre, et peu après le titre d'écrivain de drame populaire de la République autonome tatare soviétique. Il mourut à Kazan en 1933 et fut enterré au cimetière Pratskoy de la ville. Le principal théâtre académique tatar de Kazan porte encore aujourd'hui son nom.{cite:wikipedia-galiaskar-kamal-ru}{cite:wikipedia-galiaskar-kamal-tt}
 
-Les sources indiquent sa naissance sous une double date, le 25 décembre 1878 selon le calendrier julien, ici indiquée comme le 6 janvier 1879 ; pour sa mort, la boîte d'information de l'article russe, l'article tatar et Wikidata s'accordent sur le 16 juin 1933, tandis que le début de l'article russe indique le 8 juin, un cas hors norme non suivi. Aucune des sources ne mentionne une religion ou une école pour lui — aucun article n'a de champ religieux et Wikidata n'a aucune valeur religieuse — et son enseignement à la madrasa est constitué de formation, pas d'attestation, si bien que sa foi est enregistrée comme inconnue.
+Les sources mentionnent sa naissance dans une date doublée, le 25 décembre 1878, selon le calendrier julien, qui ici est enregistré comme étant le 6 janvier 1879 ; concernant sa mort, l'infobox de l'article russe, l'article tatar et Wikidata s'accordent sur le 16 juin 1933, tandis que l'introduction de l'article russe fait référence au 8 juin, une exception non suivie. Aucune source ne mentionne sa religion ou son école — aucun article ne traite de la religion et Wikidata n'a aucune signification religieuse — et son éducation dans une école religieuse est une formation, pas une documentation, si bien que sa foi est enregistrée comme inconnue.

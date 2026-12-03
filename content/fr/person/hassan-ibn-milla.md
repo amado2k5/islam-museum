@@ -2,12 +2,12 @@
 id: person/hassan-ibn-milla
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/hassan-ibn-milla.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/hassan-ibn-milla.md}
 ---
 
 ## Vue d'ensemble
-Du clan [[group/banu-dubayb|Dubayb]], parent de [[person/rifaa-ibn-zayd-al-judhami|Rifa'a ibn Zayd]] de Judham. Il accompagna [[person/dihya-al-kalbi|Dihya al-Kalbi]] avant le raid contre eux, et Dihya lui enseigna um al-Kitab. {cite:ibn-hisham-saqqa 4/261} Lorsque l'armée de Zayd ibn Haritha descendit sur le peuple, il fut le porte-parole des cavaliers de Dubayb. Ils convinrent entre eux que personne d'autre que lui ne devait parler, par crainte de la langue de son frère Unayf. Il dit à Zayd : « Nous sommes un peuple musulman », et il lui récita um al-Kitab, et Zayd se retint d'eux. {cite:ibn-hisham-saqqa 4/262} C'est aussi lui qui se rendit à Rifa'a et lui dit : « Tu es assis à traire des chèvres tandis que les femmes de Judham sont captives », et Rifa'a se rendit au Prophète. {cite:ibn-hisham-saqqa 4/263}
+Qui est-ce ? [[group/banu-dubayb|Bear]] Clans, parents [[person/rifaa-ibn-zayd-al-judhami|Rifaa bin Zaid]] De Judah. Accompagné de [[person/dihya-al-kalbi|Victimes d'Al-Kalbi]] Avant l'attaque contre eux, et Dahya, la Mère des Livres, lui avait appris. {cite:ibn-hisham-saqqa 4/261} Lorsque les forces de Zayd ibn Harithah attaquèrent le peuple, il devint le porte-parole de la cavalerie de Dhubayb. Ils convinrent que personne ne parlerait à part lui, craignant la langue de son frère Anif. Il dit à Zayd : « Nous sommes une nation musulmane », et la Mère du Livre le rencontra, et Zayd se retira d'eux. {cite:ibn-hisham-saqqa 4/262} Il monta aussi à cheval jusqu'à Rebecca et lui dit : « Tu restes assise à traire les chèvres pendant que les femmes de Juda deviennent captives », alors Rébeath monta le cheval jusqu'au prophète. {cite:ibn-hisham-saqqa 4/263}
 
-## Marques du rapport
-- « Ibn Hisham dit : on dit aussi Hayyan ibn Milla. » {cite:ibn-hisham-saqqa 4/261}
+## Nouvelle enseigne
+- « Ibn Hisham dit : On dit aussi que Hayyan ibn Mulla est également prononcé. » {cite:ibn-hisham-saqqa 4/261}

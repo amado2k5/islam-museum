@@ -2,14 +2,14 @@
 id: person/harqus-ibn-zuhayr
 lang: fr
 source_lang: en
-translators: ['Claude (claude-fable-5-2), draft translation']
-provenance: {generated_by: 'Claude Code subagent (spanish lane, records the document services could not return intact)', model: claude-fable-5-2, run: claude-fr-2026-11-19, source: content/en/person/harqus-ibn-zuhayr.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/harqus-ibn-zuhayr.md}
 ---
 ## Résumé
-[[person/harqus-ibn-zuhayr|Hurqus ibn Zuhayr al-Sa'di]] fut l'un des chefs rebelles à Bassora au temps de [[event/battle-of-the-camel|la bataille du Chameau]], puis devint l'un des chefs des [[event/battle-of-nahrawan|kharijites]] et fut tué à al-Nahrawan. {cite:sallabi-ali-vol2 p. 177}
+[[person/harqus-ibn-zuhayr|Harqis bin Zuhair Al-Saadi]] Il était l'un des chefs rebelles à Bassorah à cette époque [[event/battle-of-the-camel|Bataille de chameaux]], et devint plus tard l'un des chefs [[event/battle-of-nahrawan|Kharijit]] Il mourut à Nahrawan. {cite:sallabi-ali-vol2 p. 177}
 
-## À Bassora
-Al-Sallabi rapporte qu'[[person/al-qaqa-ibn-amr|al-Qa'qa' ibn Amr]] dit à Talha et à al-Zubayr que six cents des meurtriers d'Uthman qui se trouvaient à Bassora furent tous tués, sauf Hurqus ibn Zuhayr al-Sa'di, qui se réfugia auprès de ses parents des Banu Sa'd. {cite:sallabi-ali-vol2 p. 51} Dans la lettre d'A'isha aux gens de Syrie, telle que la cite al-Sallabi, Hurqus ibn Zuhayr seul échappa à la mort parmi les meurtriers d'Uthman à Bassora. {cite:sallabi-ali-vol2 p. 44}
+## À Bassorah
+Le négatif indique que [[person/al-qaqa-ibn-amr|Al-Qaqa bin Amr]] Al-Taliha et Al-Zubayr rapportèrent que six cents meurtriers d'Uthman à Bassorah moururent tous, à l'exception de Harqas ibn Zuhair al-Sa'di, qui chercha refuge auprès de ses proches à Banu Sa'd. {cite:sallabi-ali-vol2 p. 51} Dans la lettre d'Aïcha au peuple syrien, citée par Al-Naslibi, Harqas ibn Zuhayr survécut à une mort solitaire parmi les tueurs d'Uthman à Bassorah. {cite:sallabi-ali-vol2 p. 44}
 
-## À al-Nahrawan
-Al-Sallabi mentionne que Hurqus ibn Zuhayr fut l'un des commandants des kharijites à al-Nahrawan, notant qu'il commandait l'infanterie de leur armée et qu'il y fut tué en l'an 38 H. {cite:sallabi-ali-vol2 p. 177}
+## Par Nahrawan
+Al-Salbi mentionna que Harqas ibn Zuhayr était l'un des chefs kharijites à Nahrawan, notant qu'il commandait de l'infanterie dans leur armée et y mourut en 38 H. {cite:sallabi-ali-vol2 p. 177}

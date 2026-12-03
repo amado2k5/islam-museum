@@ -2,11 +2,11 @@
 id: person/hassan-al-damistani
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/hassan-al-damistani.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/hassan-al-damistani.md}
 ---
 ## Vue d'ensemble
-Hasan ibn Muhammad ibn Ali ibn Khalaf al-Damistani était un érudit imami, c'est-à-dire l'un des érudits de l'Imamiyya. Il venait de Damistan, l'un des villages de Bahreïn, s'installa de là à al-Qatif et y mourut. Le texte imprimé indique sa mort en 1181 H, 1767 ap. J.-C., sans année de naissance {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 220}.
+Hasan ibn Muhammad ibn Ali ibn Khalaf al-Damstani était un érudit imami, ce qui signifie l'un des érudits imamiyyah. Il venait de Damastan, l'un des villages de Bahreïn, et de là s'installa à Qatif, où il mourut. Le texte imprimé mentionne sa mort en 1181 h / 1767 ap. J.-C., mais ne mentionne pas son année de naissance {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 220}.
 
-## Ses livres
-Al-Zirikli nomme « Intikhab al-Jayyid min Tanbihat al-Sayyid », en manuscrit, sur la clarification des narrateurs d'« al-Tahdhib » et d'un « Diwan shi'r », en manuscrit, à Bagdad {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 220}. L'entrée dans al-A'lam est courte et n'en dit rien de plus.
+## Livres
+Al-Zarkali l'a qualifié de « Le bon choix de la louange du Sayyid » dans un manuscrit, après avoir expliqué le narrateur de « Al-Tahdib » et de « Diwan Shir » dans le manuscrit de Bagdad {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 220}. L'entrée dans l'étiquette est brève et n'indique rien de plus.
