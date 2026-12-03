@@ -2,14 +2,14 @@
 id: work/interpreting-the-quran-saeed
 lang: fr
 source_lang: en
-translators: ["Devin, translation from the English, run ulama-books210-art1b"]
-status: { review: published }
-provenance: { generated_by: "Devin", model: "unknown", run: "ulama-books210-art1b", source: "content/en/work/interpreting-the-quran-saeed.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/work/interpreting-the-quran-saeed.md}
 ---
 ## Résumé
 
-*Interpreting the Qur'an: Towards a Contemporary Approach* est un livre d'Abdullah Saeed, publié par Routledge à New York ; la notice de catalogue le date de 2005. {cite:openlibrary-interpreting-the-quran-saeed} La notice indique qu'il comprend des références bibliographiques et un index. {cite:openlibrary-interpreting-the-quran-saeed}
+*Interprétation coranique : Vers une approche contemporaine* est un livre écrit par Abdullah Saeed, publié par Routledge à New York ; son catalogue le liste ainsi jusqu'en 2005. {cite:openlibrary-interpreting-the-quran-saeed} Le document indique que le document comprend des références bibliographiques et des index. {cite:openlibrary-interpreting-the-quran-saeed}
 
 ## Publication et éditions
 
-Ses chapitres commencent par le contexte du débat sur l'interprétation et par le rapport entre révélation et interprétation, puis passent à l'interprétation fondée sur la tradition et le textualisme et à l'interprétation fondée sur la raison. {cite:openlibrary-interpreting-the-quran-saeed} Les chapitres suivants traitent de la souplesse dans la lecture du texte, de l'abrogation et de la réinterprétation, du sens comme approximation, de la complexité du sens et du contexte socio-historique. {cite:openlibrary-interpreting-the-quran-saeed} Il se termine par les textes éthico-juridiques et une hiérarchie des valeurs. {cite:openlibrary-interpreting-the-quran-saeed}
+Les chapitres commencent par le contexte des discussions sur l'interprétation, la révélation et l'interprétation, puis passent à des interprétations fondées sur la tradition, les textes et les interprétations fondées sur l'intellectuel. {cite:openlibrary-interpreting-the-quran-saeed} Les chapitres suivants abordent la flexibilité dans la lecture, l'annulation et la réinterprétation des textes, le sens comme estimation, ainsi que la complexité du sens et du contexte socio-historique. {cite:openlibrary-interpreting-the-quran-saeed} Le livre se conclut par un texte sur l'éthique juridique et la hiérarchie établie des valeurs. {cite:openlibrary-interpreting-the-quran-saeed}

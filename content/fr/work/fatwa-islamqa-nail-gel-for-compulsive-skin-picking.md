@@ -2,22 +2,22 @@
 id: work/fatwa-islamqa-nail-gel-for-compulsive-skin-picking
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/work/fatwa-islamqa-nail-gel-for-compulsive-skin-picking.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/work/fatwa-islamqa-nail-gel-for-compulsive-skin-picking.md}
 ---
 
 ## Résumé
 
-Une question portait sur le maintien d'une couche de gel sur les ongles pendant les ablutions afin de prévenir le grattage compulsif de la peau ; IslamQA a autorisé le fait de s'essuyer dessus tant que le besoin se fait sentir. {cite:islamqa answer 643018}
+La question concernant le maintien de la couche de gel sur les ongles pendant le wudus pour éviter l'ablation forcée de la peau a été résolue par des sites islamiques lors d'une séance de questions-réponses sur la faisabilité de l'extraire par nécessité. {cite:islamqa answer 643018}
 
 ## La question
 
-La personne qui a posé la question a déclaré qu'elle se grattait compulsivement les ongles depuis des années, jusqu'à provoquer des saignements, des infections et des plaies. {cite:islamqa answer 643018} Une couche protectrice de gel, a-t-elle expliqué, atténue considérablement cette habitude, mais elle y retombe dès qu'on lui retire le gel. Elle précise qu'elle ne le porte pas par ornement. {cite:islamqa answer 643018} Elle a demandé si ce besoin thérapeutique était reconnu et justifiait le maintien du gel pendant les ablutions et la prière. {cite:islamqa answer 643018}
+La femme a mentionné qu'elle souffrait pendant des années de comportements compulsifs où elle arrachait la peau autour de ses ongles, provoquant des saignements, de l'inflammation et des plaies. {cite:islamqa answer 643018} Il a mentionné que la couche de gel protecteur réduit considérablement ce comportement, revenant à cette couche une fois retirée, et n'est pas utilisée pour la décoration. {cite:islamqa answer 643018} Il a demandé : S'agit-il d'un besoin thérapeutique qui permet au gel de rester utilisé pendant l'ablution et la supplication ? {cite:islamqa answer 643018}
 
 ## La réponse
 
-IslamQA a répondu que la règle consiste à retirer tout ce qui empêche l'eau d'atteindre les ongles. {cite:islamqa answer 643018} Il a précisé que si le gel est nécessaire pour prévenir ce dommage et qu'aucune alternative appropriée n'est disponible, il peut être conservé et essuyé, par analogie avec la règle concernant une attelle, aussi longtemps que nécessaire. {cite:islamqa answer 643018} Il lui a conseillé de se faire soigner pour cette compulsion. {cite:islamqa answer 643018}
+Le site a répondu que la version originale retirait ce qui empêchait l'eau d'atteindre les clous. {cite:islamqa answer 643018} Il décida que si un gel était nécessaire pour prévenir ces dommages et qu'il n'y avait pas d'alternative adaptée, le gel pouvait être stocké et essuyé dessus, selon la règle du gypse, tant que le besoin demeurait. {cite:islamqa answer 643018} Il suggère que Penelope cherche un traitement pour ce comportement compulsif. {cite:islamqa answer 643018}
 
-## À propos de ce disque
+## À propos de ce record
 
-IslamQA a publié cette réponse sous le numéro 643018, en date du 18 Jumada al-Ula 1448 (29 octobre 2026). {cite:islamqa answer 643018} Le musée enregistre cette réponse comme un texte historique attribué à son auteur ; il n’émet aucune décision propre.
+Le site islamique Q&A a publié cette réponse avec le numéro 643018 daté du 18 Jumada al-Awwal 1448 (29 octobre 2026). {cite:islamqa answer 643018} Le musée consigne cette réponse comme un texte historique attribué à son auteur et n'émet pas de fatwa.

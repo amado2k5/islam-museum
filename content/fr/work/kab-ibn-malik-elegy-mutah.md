@@ -2,12 +2,12 @@
 id: work/kab-ibn-malik-elegy-mutah
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/work/kab-ibn-malik-elegy-mutah.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/work/kab-ibn-malik-elegy-mutah.md}
 ---
-## Vue d'ensemble
-Une qasida de [[person/kaab-ibn-malik|Ka'b ibn Malik al-Ansari]] déplorant le martyre de Mu'ta et décrivant sa patience et son courage dans la voie de Dieu. Ibn Ishaq la transmet dans son récit de la bataille de Mu'ta. {cite:ibn-hisham-saqqa}
+## Résumé
+Un poème de Ka'b ibn Malik al-Ansari ([[person/kaab-ibn-malik|B bin Malik]]) où il pleura les martyrs de Mu'tah et décrivit leur patience et leur courage dans la voie d'Allah. Ibn Ishaq a raconté cela dans le contexte de sa discussion sur la bataille de Mu'tah. {cite:ibn-hisham-saqqa}
 
-La qasida mentionne [[person/jafar-ibn-abi-talib|Ja'far ibn Abi Talib]], [[person/zayd-ibn-haritha|Zayd ibn Haritha]] et [[person/abd-allah-ibn-rawaha|Abdullah ibn Rawaha]]. {cite:ibn-hisham-saqqa}
+Souviens-toi du poème [[person/jafar-ibn-abi-talib|Ja'far ibn Abi Talib]] و [[person/zayd-ibn-haritha|Zaid bin Haritha]] و [[person/abd-allah-ibn-rawaha|Abdullah bin Rawaha]]. {cite:ibn-hisham-saqqa}
 
-Son attribution à Ka'b n'ayant pas été confirmée par une autre source, elle est ici consignée comme une transmission d'Ibn Ishaq. Le musée ne reproduit pas le texte des versets.
+Son attribution au Ka'b n'a pas été vérifiée par d'autres sources ; ici, elle est consignée comme le récit d'Ibn Ishaq. Le musée n'a pas envoyé les textes de ces versets.

@@ -2,14 +2,14 @@
 id: work/hazar-afsan
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/work/hazar-afsan.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/work/hazar-afsan.md}
 ---
 ## Vue d'ensemble
-Un livre persan dont le titre signifie « Mille fables ». Selon Ibn al-Nadim, il s'agit du premier livre composé sous forme de contes (asmar). {cite:fihrist-ibn-al-nadim p. 422-423}
+Un livre en persan intitulé « Mille histoires ». Selon Ibn al-Nadim, c'est le premier livre écrit dans le style du récit (Asmar). {cite:fihrist-ibn-al-nadim p. 422-423}
 
-## L'histoire-cadre
-Ibn al-Nadim rapporte qu'un roi perse faisait tuer sa femme le lendemain de leur nuit ensemble. Il épousa ensuite Shahrazad. Celle-ci se mit à lui parler, mais interrompait son récit à la fin de la nuit. Il la garda donc en vie jusqu'à ce qu'elle lui donne un fils ; elle lui révéla alors sa ruse, et il se laissa séduire. Ibn al-Nadim rapporte également une autre version, selon laquelle le livre aurait été composé pour Humanay, fille de Bahman. {cite:fihrist-ibn-al-nadim p. 422-423}
+## Histoire cadre
+Ibn al-Nadim mentionne qu'un roi perse tua sa femme le lendemain avec elle. Puis il épousa Shéhérazade. Il commença à lui parler et mit fin à l'histoire à la fin de la nuit, alors il garda Shéhérazade en vie jusqu'à ce qu'elle donne naissance à un fils ; puis il lui raconta son plan, et il pencha dans cette direction. Ibn al-Nadim raconta également une autre histoire selon laquelle le livre avait été écrit pour Humanay, fille de Bahman. {cite:fihrist-ibn-al-nadim p. 422-423}
 
-## Le jugement d'Ibn al-Nadim
-Ibn al-Nadim affirme l'avoir vu en entier à plusieurs reprises et l'a jugé comme un ouvrage aux propos « insipides et froids ». Il s'agit là de l'avis d'Ibn al-Nadim, et non de celui du musée. {cite:fihrist-ibn-al-nadim p. 422-423}
+## Le règne d'Ibn al-Nadim
+Ibn al-Nadim a dit avoir vu tout cela plusieurs fois, et son évaluation était qu'il s'agissait d'un livre de hadith « froid et vague ». C'est l'évaluation d'Ibn al-Nadim, pas celle du musée. {cite:fihrist-ibn-al-nadim p. 422-423}

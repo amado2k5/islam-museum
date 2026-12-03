@@ -2,11 +2,11 @@
 id: work/frankinshtayn-fi-baghdad
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/work/frankinshtayn-fi-baghdad.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/work/frankinshtayn-fi-baghdad.md}
 ---
-## Vue d'ensemble
-Le roman d'Ahmed Saadawi (2013), lauréat du Booker arabe : Hadi al-Attak rassemble les restes des victimes des attentats de Bagdad en un seul être, qui se relève et venge chaque partie de ses assassins, et ne s'arrête jamais. {cite:wikidata}
+## Résumé
+le roman d'Ahmed Saadawi (2013), un roman arabe lauréat du Booker Prize ; Hadi Al-Attak a rassemblé les restes des victimes de l'attentat à Bagdad en une seule entité, a vengé toutes les parties de son meurtrier, puis n'a jamais cessé. {cite:wikidata}
 
-## Héritage
-Premier roman irakien à remporter le Booker Prize et à être traduit en anglais, il aborde la violence de la guerre sectaire à Bagdad à travers le prisme du fantastique noir. {cite:wikidata}
+## Impact
+Le premier roman irakien à remporter le prix Booker et à être traduit en anglais ; J'ai lu la violence de la guerre sectaire à Bagdad à travers le prisme de la fantaisie noire. {cite:wikidata}

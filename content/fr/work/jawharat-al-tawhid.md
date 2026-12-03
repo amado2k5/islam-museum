@@ -2,19 +2,19 @@
 id: work/jawharat-al-tawhid
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-fr-2026-12-01, source: content/en/work/jawharat-al-tawhid.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/work/jawharat-al-tawhid.md}
 ---
 
 ## Résumé
-Jawhārat al-Tawhid d'Ibrahim al-Laqani al-Maliki (m. 1041 Hijri) est un poème composé de cent quarante-quatre vers dans le mètre rajaz ; ils disent que les fondements de la foi en la divinité, la prophétie et l'audibilité auditive ; Al-Azharis {cite:al-mutun-al-ilmiyya-azhar} {cite:al-aalam} L'école est un texte funéraire.
+Le poème d'Ibrahim al-Laqani al-Maliki (mort en 1041 H) se compose de cent quarante vers dans le mètre al-Rajaz ; ce poème énonce les fondements de la foi en la divinité, la prophétie et l'ouïe ; Azhari. {cite:al-mutun-al-ilmiyya-azhar} {cite:al-aalam} L'école est la moitié de ma tombe.
 
 ## Auteur
-Auteur : Al-Laqani Maliki Azhari, érudit du XIe siècle.
+Auteur : érudit du XIe siècle Al-Laqani Al-Maliki Azhari.
 
-## Explications et leçon
-L'interprétation par l'auteur de « Hidayat al-Mureed » et de son fils Abd al-Salam al-Luqani et d'al-Bajuri {cite:al-mutun-al-ilmiyya-azhar} commentaires.
+## Explication et leçons
+L'interprétation de l'auteur de « Hidayat al-Murid et son fils Abd al-Salam al-Laqani et al-Bajuri. » {cite:al-mutun-al-ilmiyya-azhar} Commentaire.
 
 ## Pour les jeunes visiteurs
-Le Joyau de l'Onethéisme est un poème qui préserve les fondements de la foi dans les enseignements d'Al-Azhar et du cercle.
+Permata Dewi Tunggal est un poème qui défend le fondement de la foi dans les enseignements d'Al-Azhar et du Cercle.
 

@@ -2,11 +2,11 @@
 id: work/ghadat-karbala
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/work/ghadat-karbala.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/work/ghadat-karbala.md}
 ---
-## Vue d'ensemble
-Le roman de Jurji Zaydan (1901) : son premier roman historique du début de la période islamique, oscillant entre histoire et amour sur le sol irakien après les événements d’al-Taff (Karbala). {cite:wikidata}
+## Résumé
+le roman de Jurji Zaidan (1901 apr. J.-C.) ; son premier roman historique arabe de l'époque islamique ancienne, oscillant entre histoire et amour en Irak après la bataille d'Al-Taff. {cite:wikidata}
 
-## Héritage
-L'un des romans de Zaydan qui a fondé le roman historique arabe ; un écrivain chrétien syrien qui a écrit l'histoire islamique dans le langage de la littérature. {cite:wikidata}
+## Impact
+Parmi les romans de Zidan qui ont établi l'art du récit arabe historique figure un écrivain chrétien syrien qui a écrit l'histoire islamique en langage littéraire. {cite:wikidata}

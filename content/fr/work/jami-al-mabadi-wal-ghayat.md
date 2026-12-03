@@ -2,15 +2,14 @@
 id: work/jami-al-mabadi-wal-ghayat
 lang: fr
 source_lang: en
-translators: ['Claude (claude-fable-5-2), draft translation']
-status:
-  review: published
-provenance: {generated_by: 'Claude Code subagent (spanish lane, records the document services could not return intact)', model: claude-fable-5-2, run: claude-fr-2026-11-19, source: content/en/work/jami-al-mabadi-wal-ghayat.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/work/jami-al-mabadi-wal-ghayat.md}
 ---
 ## Résumé
-La bibliothèque d'al-Azhar conserve deux traités tirés du *Jami' al-mabadi' wal-ghayat* d'Abu Ali al-Marrakushi, intitulés « sur l'usage de la *safiha zarqaliyya* (la plaque universelle d'al-Zarqali) » (n° 28/7657). {cite:bibalex-azhar-astronomy-manuscripts-2006 p. 16} L'ouvrage compte 130 chapitres, et le livre de la Bibliotheca Alexandrina le qualifie d'ouvrage spécialisé pionnier sur les instruments d'observation, qui a fortement influencé les astronomes d'Égypte et de Syrie. {cite:bibalex-azhar-astronomy-manuscripts-2006 p. 16}
+Dans la bibliothèque Al-Azhar, on trouve deux traités de « Jami » al-Mabadiyat wa al-Ghayat d'Abu Ali al-Marrakushi intitulés « Sur les œuvres avec la plaque Zarqaliyya » (n° 28/7657). {cite:bibalex-azhar-astronomy-manuscripts-2006 p. 16} Cette œuvre comprend 130 chapitres et est décrite par la Bibliotheca Alexandrina comme l'une des principales travaux académiques en observation instrumentale, qui ont eu une grande influence sur les astronomes d'Égypte et du Levant. {cite:bibalex-azhar-astronomy-manuscripts-2006 p. 16}
 
-## Contenu
-- Le livre le compte parmi les ouvrages les plus importants sur la théorie des cadrans solaires dans la phase tardive de l'astronomie islamique ; il est illustré de diagrammes et se concentre sur les méthodes de construction plutôt que sur la théorie. {cite:bibalex-azhar-astronomy-manuscripts-2006 p. 17}
-- Il traite des cadrans solaires horizontaux et verticaux et, selon le livre, contient le premier emploi de lignes pour les heures égales, jamais utilisées par les Grecs, et se sert des propriétés des sections coniques pour décrire les arcs zodiacaux. {cite:bibalex-azhar-astronomy-manuscripts-2006 p. 17}
-- L'exemplaire d'al-Azhar compte 24 feuillets. {cite:bibalex-azhar-astronomy-manuscripts-2006 p. 17}
+## Garanti
+- Ce livre est considéré comme l'un des ouvrages les plus importants sur la théorie du muzzula aux derniers stades de l'astronomie islamique. Le livre est orné d'illustrations et repose davantage sur des descriptions de la méthode de création que sur une expansion théorique. {cite:bibalex-azhar-astronomy-manuscripts-2006 p. 17}
+- Il a discuté des exercices horizontaux et verticaux, et selon le livre, ce fut la première utilisation de lignes indiquant la même horloge qui n'était pas utilisée par les Grecs, ainsi que l'utilisation du segment conique pour représenter l'arc zodiaque. {cite:bibalex-azhar-astronomy-manuscripts-2006 p. 17}
+- Un exemplaire d'Al-Azhar en 24 pages. {cite:bibalex-azhar-astronomy-manuscripts-2006 p. 17}
