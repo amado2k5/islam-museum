@@ -1,12 +1,13 @@
 ---
-id: "event/factions-in-saada-turn-on-ahmad-ibn-yahya-and-hassan-ibn-uthman-is-invited-from-gharq-in-322-ah"
+id: event/factions-in-saada-turn-on-ahmad-ibn-yahya-and-hassan-ibn-uthman-is-invited-from-gharq-in-322-ah
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/factions-in-saada-turn-on-ahmad-ibn-yahya-and-hassan-ibn-uthman-is-invited-from-gharq-in-322-ah.md}
 ---
 
-## خلاصہ
-صعدہ کے فتنے میں لوگ احمد بن یحییٰ سے پھر جاتے ہیں، اور 322ھ میں غرق سے حسان بن عثمان کو بلایا جاتا ہے۔
+## جائزہ
+سعدہ میں ایک جھگڑے نے لوگوں کو احمد ابن یحییٰ سے دور کر دیا، اور حسن ابن عثمان کا نام 322 ہجری میں ڈوبنے کے بعد رکھا گیا۔
 
 ## تفصیل
-322ھ کے آغاز میں صعدہ میں کئی گروہوں کے درمیان فتنہ ہوتا ہے، اور صنعاء کے لوگ ان میں سے ایک کا ساتھ دیتے ہیں۔ احمد بن یحییٰ اپنے گھر میں بیٹھ جاتے ہیں اور دوسرے ان کے خلاف ہو جاتے ہیں۔ وہ غرق میں مقیم حسان بن عثمان بن احمد بن یعفر کو خط لکھ کر بلاتے ہیں۔ وہ جبل برط جاتا ہے، اپنے ساتھ کا مال دیتا ہے اور اسی سال ربیع الآخر میں نجران میں بنی الحارث تک پہنچتا ہے۔ اصل متن میں یہاں خالی جگہ ہے جس کی حاشیے میں وضاحت ہے۔ گروہوں کے نام عربی میں چھپے ہوئے انداز میں ہیں، اردو میں انہیں نہیں دہرایا گیا۔
+322 ہجری کے اوائل میں، سعد میں کئی گروہوں کے درمیان تنازعہ شروع ہوا؛ صنعاء کے لوگ ان میں سے ایک کے ساتھ کھڑے ہو گئے۔ احمد ابن یحییٰ اپنے گھر میں رہا، جبکہ دوسرے اس کے خلاف ہو گئے۔ انہوں نے حسن بن عثمان بن احمد بن یفور کو خط لکھا، جو ڈوبنے کی حالت میں تھا، اور اسے دعوت دی۔ وہ جبل بارات گیا، اپنے پاس موجود رقم تقسیم کی، اور اس سال کے ربیع الثانی میں نجران کے بنی الحارث پہنچا۔ اصل متن میں اس مقام پر ایک خلا موجود ہے، جیسا کہ مدیر نے بتایا۔ دھڑے عربی میں طباعت کے طور پر ذکر کیے گئے تھے؛ انہیں انگریزی یا اردو میں دہرایا نہیں گیا۔

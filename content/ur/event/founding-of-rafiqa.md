@@ -2,13 +2,14 @@
 id: event/founding-of-rafiqa
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/founding-of-rafiqa.md}
 ---
-## خلاصہ
-بلاذری کہتے ہیں کہ الرافقہ کا کوئی قدیم آثار نہیں، اور [[person/al-mansur|منصور]] نے اسے سنہ 155 ہجری میں اپنے بغداد والے شہر کے نمونے پر بسایا۔ انھوں نے یہاں خراسان کے لشکریوں کو ٹھہرایا۔ {cite:futuh-buldan-maarif-1407 p.247}
+## جائزہ
+البلدوری کہتے ہیں کہ رفقا کے پاس کوئی قدیم باقیات نہیں تھیں، اور یہ کہ [[person/al-mansur|ال، منصور]] انہوں نے اسے 155 ہجری میں بغداد کے اپنے شہر کے انداز میں تعمیر کیا۔ انہوں نے خراسان سے فوجیں وہاں تعینات کیں۔ {cite:futuh-buldan-maarif-1407 p.247}
 
 ## تکمیل
-تعمیر کا کام [[person/al-mahdi|مہدی]] کے ہاتھوں ہوا جب وہ ولی عہد تھے۔ پھر [[person/harun-al-rashid|ہارون الرشید]] نے یہاں کے محلات بنوائے۔ رقہ اور الرافقہ کے درمیان کھیتوں کا میدان تھا، تو علی بن سلیمان نے رقہ کے بازار یہاں منتقل کیے، اور رشید نے بازاروں میں اضافہ کیا۔ {cite:futuh-buldan-maarif-1407 p.247}
+سنک کے نیچے تعمیرات جاری رہی [[person/al-mahdi|مہدی]] جب تک وہ عہد کا وارث ہو۔ پھر [[person/harun-al-rashid|الرشید]] انہوں نے اس کے محل تعمیر کیے۔ رقہ اور رفقا کے درمیان کھلے کھیتوں کا علاقہ تھا، اور علی بن سلیمان نے رقہ کے بازار وہاں منتقل کیے، اور الرشید نے بازاروں کو بڑھایا۔ {cite:futuh-buldan-maarif-1407 p.247}
 
-## ہشام کی رصافہ
-[[person/hisham-ibn-abd-al-malik|ہشام بن عبدالملک]] کی رصافہ کے بارے میں بتایا گیا ہے کہ اس سے پہلے وہاں زیتونہ میں قیام ہوا۔ خلافت کے قیام کے بعد اس کی جاگیر زبیدہ بنت جعفر کو ملی، جنھوں نے وہاں منسوب قطیعہ بنایا۔ {cite:futuh-buldan-maarif-1407}
+## ہشام رسفا
+جہاں تک روزاوا کا تعلق ہے [[person/hisham-ibn-abd-al-malik|ہشام بن عبد الملک]]، جو پہلے الزیتونة میں رک چکی تھی۔ ریاست کے قیام کے بعد، اس کی جائیدادیں زبیدہ بنت جعفر کی ملکیت بن گئیں، اور انہوں نے وہاں وہ حوض تعمیر کیا جو ان کے نام سے منسوب تھا۔ {cite:futuh-buldan-maarif-1407}

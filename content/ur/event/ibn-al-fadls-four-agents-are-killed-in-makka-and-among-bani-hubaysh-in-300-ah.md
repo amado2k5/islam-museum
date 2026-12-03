@@ -1,12 +1,13 @@
 ---
-id: "event/ibn-al-fadls-four-agents-are-killed-in-makka-and-among-bani-hubaysh-in-300-ah"
+id: event/ibn-al-fadls-four-agents-are-killed-in-makka-and-among-bani-hubaysh-in-300-ah
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/ibn-al-fadls-four-agents-are-killed-in-makka-and-among-bani-hubaysh-in-300-ah.md}
 ---
 
-## خلاصہ
-ابن فضل دو آدمی مکہ اور دو بنی حبیش کے علاقے میں بھیجتا ہے۔ چاروں مارے جاتے ہیں، جن میں سے دو کو مکہ میں کوڑے مار کر ہلاک کیا جاتا ہے اور سولی دی جاتی ہے، 300ھ۔
+## جائزہ
+ابن الفضل دو آدمیوں کو مکہ بھیجتا ہے اور دو کو بنی حبش کی سرزمین پر۔ چاروں مارے جاتے ہیں؛ ان میں سے دو کو 300 ہجری میں مکہ میں کوڑے مار کر مصلوب کیا گیا۔
 
 ## تفصیل
-ابن فضل محمد بن درہم الجیشانی اور حسن بن ابی الملاحف الصنمانی کو مکہ بھیجتا ہے۔ عج بن حاج انہیں پکڑ کر کوڑے مار کر ہلاک کرتا ہے اور پھر سولی دیتا ہے، اور مصنف اس پر اللہ کا شکر ادا کرتے ہیں۔ وہ عبد الرحمن بن درہم اور ابن ہارون کو بنی حبیش کے علاقے میں بھیجتا ہے تاکہ وہاں کے لوگوں میں فساد پھیلائیں؛ دونوں قتل ہو جاتے ہیں۔ کتاب میں مقام کا نام مکہ لکھا ہے، اور اس ریکارڈ میں اسے مقدس شہر کے ساتھ نہیں جوڑا گیا۔
+ابن الفضل محمد ابن درهم الجشانی اور حسن ابن ابی المتلحیہ السنمانی کو مکہ بھیجتے ہیں۔ ایک شخص جس کا نام آج ابن حج ہے، انہیں پکڑ کر مار دیتا ہے، مصلوب کرتا ہے، اور مصنف اس کے لیے ان کا شکریہ ادا کرتا ہے۔ عبدالرحمن ابن درہم اور ابن ہارون کو بھی بنی حبیش کی سرزمین بھیجا جاتا ہے تاکہ وہاں کے لوگوں میں فساد بھڑکایا جا سکے؛ دونوں کو قتل کر دیا جاتا ہے۔ یہ جگہ مکہ کے نام سے چھپی ہوئی ہے، اور اس کلپ میں واضح نہیں کیا گیا کہ آیا یہ مقدس شہر کی طرف اشارہ کرتی ہے یا نہیں۔

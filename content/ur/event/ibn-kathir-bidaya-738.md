@@ -2,8 +2,8 @@
 id: event/ibn-kathir-bidaya-738
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/ibn-kathir-bidaya-738.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/ibn-kathir-bidaya-738.md}
 ---
 ## خلاصہ
 ابن کثیر نے تفسیر، تاریخ اور شافعی طبقہ جمع کیے؛ انہوں نے البخاری پر احکام اور تفسیر پر ایک بڑی نامکمل کتاب شروع کی؛ انہوں نے عدلت التنبیح کے احادیث اور ابن الحاجب کے اختصار پر بھی تنقید کی؛ اور ابن صلاح کے احادیث کو علمی حدیث کے طور پر اپنے اضافوں کے ساتھ خلاصہ کیا {cite:durar-kamina-jil-1993 1/374}.

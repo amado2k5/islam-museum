@@ -2,15 +2,16 @@
 id: event/fars-joint-conquests
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/fars-joint-conquests.md}
 ---
-## خلاصہ
-[[person/abu-musa-al-ashari|ابو موسیٰ الاشعری]] اور [[person/uthman-ibn-abi-al-as|عثمان بن ابی العاص]] نے عمر کی خلافت کے آخری دور میں مل کر [[place/fars|فارس]] کے علاقوں میں ارجان، شیراز اور سینیز فتح کیے۔ {cite:futuh-buldan-maarif-1407}
+## جائزہ
+عمر کی خلافت کے اختتام پر، [[person/abu-musa-al-ashari|ابو موسیٰ الاشاراری]] و [[person/uthman-ibn-abi-al-as|عثمان ابن ابی العاص]] انہوں نے آراجن، شیراز، اور سینیس کو جمع کیا اور حملہ کیا [[place/fars|فارس]]. {cite:futuh-buldan-maarif-1407}
 
-## ارجان اور شیراز
-ارجان انہوں نے جزیہ اور خراج پر صلح سے فتح کیا۔ شیراز، جو اردشیر خرہ کی سرزمین میں سے ہے، انہوں نے فتح کیا اس شرط پر کہ اہلِ شہر ذمی ہوں گے اور خراج ادا کریں گے، سوائے ان کے جو وہاں سے نکل جانا چاہیں، اور نہ انہیں قتل کیا جائے گا نہ غلام بنایا جائے گا۔ {cite:futuh-buldan-maarif-1407}
+## اراگان اور شیراز
+انہوں نے اراگان پر معاہدے، پول ٹیکس اور زمین کے ٹیکس کے ذریعے قبضہ کیا۔ انہوں نے شیراز پر قبضہ کیا، جو اردشیر خورہ کی زمین کا حصہ ہے، اس شرط پر کہ وہاں کے لوگ ٹیکس دینے والے شہریوں کے طور پر محفوظ رہیں، سوائے ان کے جو جانا چاہتے ہیں، اور انہیں قتل یا غلام نہ بنایا جائے۔ {cite:futuh-buldan-maarif-1407}
 
-## سینیز اور دیگر علاقے
-انہوں نے سینیز فتح کیا اور اس کے باشندوں کو زمین آباد کرنے کے لیے رہنے دیا۔ عثمان نے حصنِ جنابا امان کے ساتھ فتح کیا، اور جرا، کازرون اور النوبندجان بھی۔ {cite:futuh-buldan-maarif-1407}
+## سینس وغیرہ۔
+انہوں نے سینس پر حملہ کیا اور اس کے لوگوں کو زمین پر کاشت کرنے کے لیے چھوڑ دیا۔ عثمان نے جانابہ کے قلعے کے ساتھ ساتھ جراح، کزارون، اور نوبندجان کو بھی محفوظ طریقے سے فتح کر لیا۔ {cite:futuh-buldan-maarif-1407}
 
-[[person/harim-ibn-hayyan|ہرم بن حیان العبدی]] نے قلعہ شبیر کو محاصرے اور لڑائی کے بعد زبردستی فتح کیا۔ {cite:futuh-buldan-maarif-1407}
+[[person/harim-ibn-hayyan|حاریم بن حیان العابدی]] انہوں نے محاصرے اور لڑائیوں کے بعد شوابر کے قلعے پر زبردستی قبضہ کر لیا۔ {cite:futuh-buldan-maarif-1407}

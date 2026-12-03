@@ -2,12 +2,13 @@
 id: event/harun-ransoms-and-conquests
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/harun-ransoms-and-conquests.md}
 ---
-## خلاصہ
-سیوطی ذکر کرتے ہیں کہ [[person/harun-al-rashid|الرشید]] نے سنہ 189ھ میں رومیوں سے قیدیوں کا تبادلہ کیا یہاں تک کہ ان کی سلطنتوں میں کوئی مسلمان قیدی باقی نہ رہا {cite:tarikh-khulafa-minhaj-1434 p.463}۔
+## جائزہ
+السیوتی نے ذکر کیا کہ [[person/harun-al-rashid|الرشید]] رومیوں نے 189 ہجری میں تاوان دیا، تاکہ ان کی زمینوں میں کوئی مسلمان قیدی نہ رہ سکے۔ {cite:tarikh-khulafa-minhaj-1434 p.463}
 
-## سنہ 190ھ کی فتوحات
-سنہ 190ھ میں ہرقلہ فتح ہوا اور اس کے لشکر رومی علاقے میں پھیل گئے۔ شراحیل بن معن بن زائدہ نے الصقالبہ کا قلعہ فتح کیا، اور یزید بن مخلد نے ملقونیہ فتح کیا۔ [[person/humayd-ibn-mayuq|حمید بن معیوف]] قبرص کی طرف گئے، وہاں انہوں نے عمارتیں ڈھائیں اور جلائیں، اور وہاں کے لوگوں میں سے سولہ ہزار کو قیدی بنایا {cite:tarikh-khulafa-minhaj-1434 p.463}۔
+## سال 190 ہجری کی فتوحات
+190 ہجری میں، اس نے ہراکلیا پر قبضہ کیا اور اپنی فوجیں رومی علاقے میں بھیج دیں۔ شارہیل ابن معین ابن زیدہ نے سلاو قلعہ فتح کیا، اور یزید ابن مخلاد نے ملکونیہ پر قبضہ کیا۔ [[person/humayd-ibn-mayuq|حمود بن میواق]] وہ قبرص گیا، اسے تباہ اور جلا دیا، اور اس کے سولہ ہزار لوگوں کو لے گیا۔ {cite:tarikh-khulafa-minhaj-1434 p.463}
 
-اس خبر کے لیے اضافی ماخذ درکار ہے: یہ خبر ایک ہی مآخذ پر مبنی ہے، اور عیسوی تاریخ میں تبدیلی اخذ شدہ ہے۔
+ایک اضافی ماخذ کی ضرورت ہے: ناول ایک ہی ماخذ پر مبنی ہے، اور گریگورین تبدیلی ماخوذ ہے۔

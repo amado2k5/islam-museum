@@ -2,12 +2,13 @@
 id: event/ismail-berber-dawah
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/ismail-berber-dawah.md}
 ---
-## خلاصہ
-بلاذری بیان کرتے ہیں کہ اسماعیل بن عبد اللہ بن ابی المہاجر، جو [[person/umar-ibn-abd-al-aziz|عمر بن عبد العزیز]] کے دورِ خلافت میں مغرب کے والی تھے، نے بربروں کو اسلام کی دعوت دی۔ {cite:futuh-buldan-maarif-1407 p.323}
+## جائزہ
+البلدھوری کا ذکر ہے کہ اسماعیل ابن عبداللہ بن ابی المہاجر، جو خلافت کے دور میں مراکش کا حکمران تھا [[person/umar-ibn-abd-al-aziz|عمر بن عبدالعزیز]]، بربروں کو اسلام کی طرف بلایا۔ {cite:futuh-buldan-maarif-1407 p.323}
 
-## خبر
-عمر نے مغرب کی ولایت [[person/ismail-ibn-abdallah-ibn-abi-al-muhajir|اسماعیل بن عبداللہ]] کو سونپی، جو بنو مخزوم کے آزاد کردہ غلام تھے، اور انہوں نے اچھی سیرت کے ساتھ حکومت کی۔ انہوں نے [[group/berbers|بربروں]] کو اسلام کی دعوت دی۔ عمر نے ان کی طرف اس بارے میں کئی خطوط لکھے، جو اسماعیل نے علاقوں میں ان کے سامنے پڑھے۔ بلاذری کہتے ہیں کہ اس کے بعد مغرب میں اسلام غالب آ گیا۔ {cite:futuh-buldan-maarif-1407 p.323}
+## اکاؤنٹ
+عمر نے مراکش کی تقرری کی [[person/ismail-ibn-abdallah-ibn-abi-al-muhajir|اسماعیل بن عبداللہ]]، وہ بنو مخزم کا ایجنٹ تھا، جو اچھی حکمرانی کرتا تھا۔ وہ کال کرتا تھا [[group/berbers|بربر]] اسلام کے لیے۔ عمر نے اس موضوع پر انہیں خطوط لکھے، اور اسماعیل نے انہیں الحیا میں پڑھ کر سنایا۔ البلدھوری کہتے ہیں کہ بعد میں مراکش میں اسلام غالب آیا۔ {cite:futuh-buldan-maarif-1407 p.323}
 
-تاریخ تقریبی ہے، 717 اور 720 عیسوی کے درمیان، اور اس کی تبدیلی اخذ کردہ ہے۔
+یہ تاریخ تقریبا 717 سے 720 عیسوی کے درمیان ہے، اور تبدیلی کی بنیاد رکھی گئی۔

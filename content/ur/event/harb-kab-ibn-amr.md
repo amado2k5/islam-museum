@@ -2,15 +2,16 @@
 id: event/harb-kab-ibn-amr
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/harb-kab-ibn-amr.md}
 ---
-## خلاصہ
-ابن الاثیر کے مطابق یہ جنگ اوس کے بنی جحجبا اور خزرج کے بنی مازن بن النجار کے درمیان ہوئی {cite:kamil-ibn-al-athir p.488-489}۔
+## جائزہ
+ابن الاثیر کے مطابق بنی جہجبہ ⁦(العوس سے)⁩ اور "الخزرج" کے بنی مازن بن النجار کے درمیان جنگ۔ {cite:kamil-ibn-al-athir p.488-489}
 
 ## سبب
-کعب بن عمرو المازنی نے بنی سالم کی ایک عورت سے شادی کی تھی اور وہ اس کے پاس آتا جاتا تھا۔ بنی جحجبا کے سردار [[person/uhayha-ibn-al-julah|احیحہ بن الجلاح]] نے ایک جماعت کو حکم دیا کہ اس کی گھات لگائیں، اور انہوں نے اسے قتل کر دیا {cite:kamil-ibn-al-athir p.488-489}۔
+کعب بن عمرو المزینی نے بنی سلیم کی ایک خاتون سے شادی کی تھی اور اس سے ملنے آتے تھے۔ [[person/uhayha-ibn-al-julah|بن الجولا کے محلے]]، بنو جہجبہ کے آقا نے اس کے انتظار میں ایک گروہ بھیجا اور اسے قتل کر دیا۔ {cite:kamil-ibn-al-athir p.488-489}
 
 ## لڑائی
-مقتول کے بھائی عاصم بن عمرو نے اپنی قوم کو تیار کیا اور بنی جحجبا کو جنگ کا اعلان کر دیا۔ دونوں فریق الرحابہ میں آمنے سامنے ہوئے اور شدید لڑائی ہوئی، پھر بنی جحجبا شکست کھا گئے اور ان کے ساتھ احیحہ بھی بھاگ گیا۔ عاصم نے احیحہ کو اس وقت جا لیا جب وہ اپنے قلعے میں داخل ہو چکا تھا، اس پر تیر مارا اور اس کے ایک بھائی کو قتل کیا {cite:kamil-ibn-al-athir p.488-489}۔
+مقتول کے بھائی عاصم ابن عمرو نے اپنے لوگوں کے ساتھ تیاری کی اور بنی جہجابہ کو جنگ کے بارے میں آگاہ کیا۔ وہ الرحبہ میں ملے اور شدید لڑائی کی؛ الججابہ شکست کھا گئی، اور احیحہ ان کے ساتھ فرار ہو گئی۔ عاصم نے احیہہ کو اس کے قلعے میں داخل ہوتے ہوئے پکڑ لیا، اسے تیر سے مارا اور اس کے ایک بھائی کو قتل کر دیا۔ {cite:kamil-ibn-al-athir p.488-489}
 
-دونوں فریق [[group/al-aws|اوس]] اور [[group/al-khazraj|خزرج]] تھے۔
+دونوں فریق یہ تھے [[group/al-aws|دی اوز]] و [[group/al-khazraj|ال، خزراج]].

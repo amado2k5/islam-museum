@@ -2,15 +2,16 @@
 id: event/khalid-kills-ukaydir
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/khalid-kills-ukaydir.md}
 ---
-## خلاصہ
-البلاذری بیان کرتے ہیں کہ نبی کی وفات کے بعد اکیدر نے زکوٰۃ روک دی اور عہد توڑ دیا، پھر [[place/dumat-al-jandal|دومۃ الجندل]] سے نکل کر حیرہ جا پہنچا۔ [[person/abu-bakr|ابو بکر]] نے [[person/khalid-ibn-al-walid|خالد]] کو اس کی طرف بھیجا، تو [[person/ukaydir-ibn-abd-al-malik|اکیدر]] قتل ہوا اور دومہ فتح ہو گیا۔ {cite:futuh-buldan-maarif-1407 p.83-84}
+## جائزہ
+البلدری روایت کرتے ہیں کہ القائدیر نے پیغمبر کی وفات کے بعد صدقہ روک لیا اور اپنا عہد توڑ دیا۔ وہ چلے گئے [[place/dumat-al-jandal|دامت الجندل]] اور وہ بھی اس الجھن میں شامل ہو گیا۔ [[person/abu-bakr|ابو بکر]] بھیجیں [[person/khalid-ibn-al-walid|خالد]] اس کے خلاف؛ خالد قلعت [[person/ukaydir-ibn-abd-al-malik|اوگادیر]] اور اس نے دوما پر حملہ کیا۔ {cite:futuh-buldan-maarif-1407 p.83-84}
 
 ## پس منظر
-اکیدر نے حیرہ میں ایک عمارت بنائی جس کا نام دومہ رکھا، دومۃ الجندل کے نام پر۔ اس کے بھائی حریث بن عبد الملک نے اسلام قبول کیا تو جو کچھ ان کے قبضے میں تھا وہ انہیں سونپ دیا گیا۔ {cite:futuh-buldan-maarif-1407 p.83-84}
+عقدار نے الحیرہ میں ایک عمارت تعمیر کی جسے دوما کہا جاتا ہے، جو دومات الجندل کے نام پر رکھی گئی۔ ان کے بھائی حارث ابن عبد الملک نے جو کچھ تھا اس کے ساتھ اسلام قبول کیا، اور وہ اسے سونپ دیا گیا۔ {cite:futuh-buldan-maarif-1407 p.83-84}
 
-## واقدی کی روایت
-واقدی کے مطابق خالد عراق سے شام جاتے ہوئے دومۃ الجندل سے گزرے، اسے فتح کیا اور کچھ قیدی پکڑے، جن میں لیلیٰ بنت الجودی الغسانی بھی تھیں، جن سے بعد میں عبد الرحمن بن ابی بکر نے شادی کی۔ {cite:futuh-buldan-maarif-1407 p.83-84}
+## الواقدی کا ناول
+الوقدی کے بیان میں، خالد عراق سے شام جاتے ہوئے دومات الجندل کے پاس سے گزرا، اسے گرفتار کیا، اور قیدیوں کو گرفتار کیا، جن میں لیلیٰ بنت الجوادی الغسانی بھی شامل تھیں، جن سے بعد میں عبد الرحمن ابن ابی بکر نے شادی کی۔ {cite:futuh-buldan-maarif-1407 p.83-84}
 
-یہ واقعہ تقریباً 12ھ کا ہے، اور یہ تاریخ روایت میں بیان ہونے والی واقعات کی ترتیب سے اخذ کی گئی ہے۔
+تاریخ تقریبا سال 12 ہجری ہے، جو کہانی میں واقعات کی ترتیب سے ماخوذ ہے۔
