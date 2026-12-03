@@ -2,12 +2,12 @@
 id: concept/suhuf-al-amal
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/concept/suhuf-al-amal.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/concept/suhuf-al-amal.md}
 ---
 
-## Ringkasan
-Koran adalah buku perbuatan yang dilestarikan oleh penulis terhormat; pada Hari Kebangkitan, surat kabar akan diterbitkan, "pada hari di mana catatan mereka akan diterbitkan," dan setiap jiwa akan diberikan bukunya {cite:tafsir-ibn-kathir}.
+## Ikhtisar
+Gulungan adalah catatan perbuatan yang disimpan oleh juru tulis bangsawan pada hari diterbitkan dan setiap jiwa diberikan catatannya sendiri {cite:tafsir-ibn-kathir}.
 
 ## Dalam teks-teks
-Al-Qur'an menyebutkan tempat-tempat di mana Kitab dibawa: dengan tangan kanan, maka perhitungan menjadi mudah, dan dengan sukacita, berbalik kepada keluarga, [[passage/quran-84-7|ayat-ayat Surah Al-Inshiqaq]], dengan kiri atau belakang punggung, di mana ia memanggil pembakaran dan berdoa [[passage/quran-84-10|untuk hari berikutnya]]. ayat tentang setiap orang membaca catatannya dan menjadi penghisab dirinya di hari kiamat ([[passage/quran-17-14|ayat membaca Kitab]] {cite:tafsir-ibn-kathir}. Dalam hadits, ketika orang beriman diberikan Kitab, ia menyangkal apa yang terkandung di dalamnya dan kemudian mengakuinya {cite:sahih-al-bukhari}.
+Al-Qur'an menyebutkan metode mencatat: di tangan kanan, perhitungan yang mudah, dan pengembalian yang penuh sukacita [[passage/quran-84-7|Ayat-ayat Surah Al-Inshiqaq]]; Di kiri atau di belakang belakang, teriakan kehancuran dan api [[passage/quran-84-10|Berikut]]; Dan ayat itu tentang setiap orang yang membaca catatannya dan menghitung untuk dirinya sendiri dalam sehari [[passage/quran-17-14|Klip yang membaca rekaman]] {cite:tafsir-ibn-kathir}. Dalam hadits, orang mukmin pertama-tama menyangkal apa yang ada dalam catatannya, lalu mengakuinya {cite:sahih-al-bukhari}.

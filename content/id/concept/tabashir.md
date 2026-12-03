@@ -2,33 +2,33 @@
 id: concept/tabashir
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/concept/tabashir.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/concept/tabashir.md}
 ---
 
 ## Alam
-Ini adalah akar dari qana tusuk, yang dikatakan terbakar karena gesekan tepinya saat angin meniupnya, dan ini terjadi di India. {cite:canon-ibn-sina-print-v1 p.498}
+Akar dari alang-alang berlubang, yang dikatakan terbakar karena ujungnya saling bergesekan saat angin menerimanya; ini terjadi di tanah India. {cite:canon-ibn-sina-print-v1 p.498}
 
 ## Percetakan
-Dinginkan yang kedua, keringkan yang ketiga. {cite:canon-ibn-sina-print-v1 p.498}
+Dingin dari derajat kedua dan kering dari derajat ketiga. {cite:canon-ibn-sina-print-v1 p.498}
 
 ## Kata kerja dan Properti
-Ia mengalami kontraksi dan tolak, dan sedikit larut. Ia mendinginkannya lebih dan melarutkannya dengan sedikit kepahitan; dari pelarutan dan kontraksinya, menjadi sangat kering, dan menjadi senyawa kekuatan seperti mawar. {cite:canon-ibn-sina-print-v1 p.498}
+Ia memiliki astringen dan pengusir, serta sedikit daya larut. Dinginnya lebih kuat, dan pelarutannya berasal dari sedikit kepahitan di dalamnya; melalui pelarutan dan astringen, kekeringannya meningkat kekuatannya. Kekuatannya tercampur, seperti mawar. {cite:canon-ibn-sina-print-v1 p.498}
 
 ## Organ kepala
-Ia mendapat keuntungan dari kastil, dan juga dari kebiadaban. {cite:canon-ibn-sina-print-v1 p.498}
+Kastil membantu, dan membantu negara bagian yang disebut "Tawahosh" dalam buku, yang berarti teror atau kesedihan. {cite:canon-ibn-sina-print-v1 p.498}
 
 ## Organ mata
-Obat ini bermanfaat untuk tumor mata panas. {cite:canon-ibn-sina-print-v1 p.498}
+Membantu meredakan pembengkakan mata yang panas. {cite:canon-ibn-sina-print-v1 p.498}
 
 ## Organ dada
-Obat ini memperkuat jantung dan mendapat manfaat dari palpitasi panas. {cite:canon-ibn-sina-print-v1 p.498}
+Obat ini memperkuat jantung dan membantu mengatasi palpitasi panas. {cite:canon-ibn-sina-print-v1 p.498}
 
-## Organ makanan
-Obat ini bermanfaat untuk rasa haus, muntah, gastritis, dan kelemahan, serta mencegah empedu mengalir ke dalamnya. {cite:canon-ibn-sina-print-v1 p.498}
+## organ pencernaan
+Obat ini membantu mengatasi haus, muntah, gastritis, dan kelemahan, serta mencegah empedu mengalir ke lambung. {cite:canon-ibn-sina-print-v1 p.498}
 
 ## Membahas Anggota
-Mencegah pencampuran empedu. {cite:canon-ibn-sina-print-v1 p.498}
+Mencegah rasa humor kuning. {cite:canon-ibn-sina-print-v1 p.498}
 
 ## Diet
-Mencegah diet berat. {cite:canon-ibn-sina-print-v1 p.498}
+Mencegah demam tinggi. {cite:canon-ibn-sina-print-v1 p.498}

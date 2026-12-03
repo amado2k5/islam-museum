@@ -2,30 +2,30 @@
 id: concept/shaqurus
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/concept/shaqurus.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/concept/shaqurus.md}
 ---
 
 ## Kata kerja dan Properti
-Ia memiliki kekuatan panas, jusnya diserap untuk rasa sakit {cite:canon-ibn-sina-print-v1 p.683}
+Ia memiliki kekuatan panas, dan jusnya diminum karena rasa sakit. {cite:canon-ibn-sina-print-v1 p.683}
 
 ## Ornamen
-Sirup lembut yang dilapisi vitiligo {cite:canon-ibn-sina-print-v1 p.683}
+Bentuk barunya diaplikasikan bersama sirup pada vitiligo. {cite:canon-ibn-sina-print-v1 p.683}
 
-## luka
-Obat ini menempel pada luka kronis dan menyebarkannya pada daging berlebih {cite:canon-ibn-sina-print-v1 p.683}
+## tukak lambung
+Menutup tukak kronis dan menutupi dengan daging yang membanggakan {cite:canon-ibn-sina-print-v1 p.683}
 
 ## Mesin sambungan
-Dilapisi cuka pada asam urat, dan dibuat dari itu sebagai bentuk salib untuk mengatasi rasa sakit karena kekakuan {cite:canon-ibn-sina-print-v1 p.683}
+Obat ini diaplikasikan dengan cuka untuk asam urat, dan digunakan sebagai pil untuk mengobati nyeri punggung. {cite:canon-ibn-sina-print-v1 p.683}
 
 ## Organ dada
-Dibuat dengan makanan manis untuk membantu batuk {cite:canon-ibn-sina-print-v1 p.683}
+Lynctus untuk batuk dibuat dengan bahan manis {cite:canon-ibn-sina-print-v1 p.683}
 
 ## Organ makanan
-Minumlah bersama Adromali untuk meredakan perih perut, dan biarkan buku dalam jumlah {cite:canon-ibn-sina-print-v1 p.683}
+Diberikan bersama Adromali untuk astringen lambung; buku menyebutkan berat badan, tetapi tidak ada di sini {cite:canon-ibn-sina-print-v1 p.683}
 
 ## Membahas Anggota
-Adromali diberikan untuk disentri dan disuria {cite:canon-ibn-sina-print-v1 p.683}
+Obat ini diberikan bersama Adromali untuk pengobatan disentri dan kesulitan buang air kecil {cite:canon-ibn-sina-print-v1 p.683}
 
 ## Rahim, menstruasi, janin, dan bah (transfer berjudul, ditangguhkan atas penilaian pendiri)
-Buku tersebut menyebutkan bahwa jika wanita mentolerirnya, menstruasi akan perlahan dibalik, seperti yang dikatakan {cite:canon-ibn-sina-print-v1 p.683}
+Buku tersebut menyebutkan bahwa ketika wanita menggunakannya sebagai senyawa, mereka secara lembut memicu menstruasi, seperti yang disebutkan {cite:canon-ibn-sina-print-v1 p.683}

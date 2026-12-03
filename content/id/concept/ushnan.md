@@ -2,15 +2,15 @@
 id: concept/ushnan
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/concept/ushnan.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/concept/ushnan.md}
 ---
 
 ## Alam dan Pilihan
-Jenisnya, yang paling lembut berwarna putih, disebut burung, dan salah satunya berwarna hijau {cite:canon-ibn-sina-print-v1 p.361}.
+Jenisnya: putih, disebut kotoran burung gereja; yang paling tajam adalah hijau {cite:canon-ibn-sina-print-v1 p.361}.
 
 ## Temperamen dan Tindakan
-Evakuasi seorang pria yang hancur {cite:canon-ibn-sina-print-v1 p.361}.
+Membersihkan, membersihkan, dan membuka kunci {cite:canon-ibn-sina-print-v1 p.361}.
 
 ## Manfaat oleh Anggota
-Pada bagian organ pelepasan: Obat ini menyebabkan kesulitan buang air kecil seberat setengah dirham. Buku menyebutkan bahwa sebagian menyebabkan anak jatuh hidup atau mati, dan menyebabkan menstruasi, dalam jumlah yang disebutkan, yang disebutkan dalam buku dan tidak direkomendasikan {cite:canon-ibn-sina-print-v1 p.361}. Ini memudahkan air istisaqa {cite:canon-ibn-sina-print-v1 p.361}. Mengenai racun: buku menyebutkan bahwa sebagian dari racun membunuh dalam jumlah besar, dan asap hijau darinya diusir oleh hama {cite:canon-ibn-sina-print-v1 p.361}.
+Organ ekskretal: berat yang diukur kecil mengurangi kesulitan buang air kecil. Buku tersebut menyatakan bahwa jumlah yang lebih besar mengeluarkan janin, baik hidup maupun mati, dan menyebabkan menstruasi, dengan langkah pencegahan; ini adalah daftar buku, bukan rekomendasi. Ini juga membantu mengatasi jenis kehilangan air {cite:canon-ibn-sina-print-v1 p.361}. Racun: Buku ini menyatakan bahwa sebagian besar racun tersebut adalah racun mematikan, dan asap hijau mengusir hama. {cite:canon-ibn-sina-print-v1 p.361}.
