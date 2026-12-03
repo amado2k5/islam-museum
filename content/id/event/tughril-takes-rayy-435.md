@@ -2,8 +2,8 @@
 id: event/tughril-takes-rayy-435
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-id-2026-12-01, source: content/ar/event/tughril-takes-rayy-435.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/event/tughril-takes-rayy-435.md}
 ---
 ## Ringkasan
 Pada tahun 435 H, Tughril Beg, pemimpin Seljuk, merebut kota Ray. Pasukannya mengalami kerugian besar di sana setelah pertempuran dan penjarahan, menyisakan hanya sekitar 3.000 orang di kota itu {cite:shadharat-dhahab p. 254}.

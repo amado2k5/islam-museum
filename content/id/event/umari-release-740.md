@@ -2,12 +2,12 @@
 id: event/umari-release-740
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/event/umari-release-740.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/event/umari-release-740.md}
 ---
 
 ## Ringkasan
-Ibn Fadlallah mengangkat cerita dari penjaranya yang meminta pembebasan seorang pria yang tangannya dipotong atas tuduhan memalsukan tanda tangan dan penahanan. Al-Nasir menanyakan tentang dirinya tetapi tidak menemukan siapa pun yang tahu ceritanya, sehingga mereka berkata: Tanyakan pada Ahmad ibn Fadlallah. Dia diceritakan secara rinci, dan Al-Nasir memerintahkan pembebasannya di Rabi' al-Thani pada tahun 740 H, memanggilnya, dan memanggilnya untuk memberi nasihat {cite:durar-kamina-jil-1993 1/332-333}.
+Dari penjara, Ibn Fadlallah mengajukan petisi terhadap seorang pria yang tangannya terputus karena dugaan memorandum palsu; ketika Al-Nasir menanyakan tentang pria itu dan tidak ada yang bisa menjelaskan kondisinya, mereka berkata: 'Tanyakan pada Ahmad ibn Fadlallah,' yang menjelaskan cerita itu secara rinci — sehingga Sultan memerintahkan pembebasan mereka pada Rabi' al-Thani 740 (Oktober-November 1339), lalu memanggilnya dan mengikatnya dengan seorang pengacara setia {cite:durar-kamina-jil-1993 1/332-333}.
 
 ## Detail
-Ahmad ibn Fadlallah memberitahu Sultan tentang kisah rinci pria itu, sehingga Al-Nasir memerintahkan pembebasan mereka semua dan memanggil Ibn Fadlallah serta meminta nasihat darinya. Ia kembali ke Al-Na'mah setelah dua tahun isolasi dan penahanan {cite:durar-kamina-jil-1993 1/332-333}.
+Ahmad ibn Fadlallah menceritakan kisah lengkap pria itu kepada Sultan; al-Nasir memerintahkan pembebasannya dan memanggilnya kembali ke al-Ridha, mengharuskannya memberikan nasihat yang tulus — sebuah kembalinya rahmat setelah dua tahun dipecat dan dipenjara {cite:durar-kamina-jil-1993 1/332-333}.

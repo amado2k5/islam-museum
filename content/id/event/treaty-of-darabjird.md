@@ -2,13 +2,13 @@
 id: event/treaty-of-darabjird
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/event/treaty-of-darabjird.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/event/treaty-of-darabjird.md}
 ---
-## Ringkasan
-Uthman ibn Abi al-As [[person/uthman-ibn-abi-al-as|membuat kontrak]] dengan al-Harbadh di [[place/darabjird|Darabjerd]], dan Shadrwan adalah pengetahuan dan agama mereka. Al-Harbadh berdamai dengannya berdasarkan uang yang dibayarkan, dan dengan syarat rakyatnya seperti yang lain yang tanahnya ditaklukkan oleh rakyat Persia. {cite:futuh-buldan-maarif-1407}
+## Ikhtisar
+Gencatan senjata yang disepakati oleh [[person/uthman-ibn-abi-al-as|Uthman ibn Abi al-As]] Dengan Horbod di dalam [[place/darabjird|Darabgird]], yang menjadi pusat pengetahuan dan agama mereka. Horbudh berdamai dengannya sebagai imbalan atas uang yang dibayarkannya, dengan syarat rakyatnya diperlakukan seperti orang Persia lain yang tanahnya telah ditaklukkan. {cite:futuh-buldan-maarif-1407}
 
-## Setelah rekonsiliasi
-Sekelompok orang berkumpul di wilayah Jahram, tetapi Uthman mengusir mereka dan menaklukkan tanahnya, kemudian ia datang ke Fasa dan para pemimpinnya berdamai dengannya seperti halnya Perjanjian Darabjerd. Dilaporkan bahwa Al-Harbadh juga berdamai dengan mereka. {cite:futuh-buldan-maarif-1407}
+## Setelah perdamaian
+Sekelompok besar berkumpul di wilayah Jahrum; Uthman membubarkan mereka dan mengambil tanahnya. Kemudian ia datang ke Fasa, dan pemimpinnya berdamai dengannya dengan syarat yang sama seperti Darabgird. Dikatakan bahwa Harbud juga berdamai dengannya. {cite:futuh-buldan-maarif-1407}
 
-Sumber tambahan diperlukan: tanggal dan jumlah tidak disebutkan dalam data entitas.
+Tanggal dan total tidak disebutkan dalam data entitas ini dan memerlukan sumber tambahan.

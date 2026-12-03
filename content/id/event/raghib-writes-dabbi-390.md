@@ -2,12 +2,12 @@
 id: event/raghib-writes-dabbi-390
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/event/raghib-writes-dabbi-390.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/event/raghib-writes-dabbi-390.md}
 ---
 
-## Ringkasan
-[[person/al-raghib-al-isfahani|Al-Raghib]] menyebutkan dalam karyanya penerus Sahib ibn Abbad dalam pelayanan Abu al-Abbas al-Dubai (wafat 399 H / 1008 M), bertentangan dengan kebiasaannya, dengan menyebut gelar lengkapnya; dari penamaan tepat ini, sejarawannya dalam 'Ensiklopedia Islam' menyimpulkan bahwa ia menulis pada periode yang sama dengan kementerian Dubai, dengan sebagian besar karyanya terjadi sekitar tahun 385 H dan 399 H {cite:encyclopaedia-of-islam-2 vol. 8 pp. 389-390}.
+## Ikhtisar
+Dalam karyanya [[person/al-raghib-al-isfahani|Al-Gharib]] Penerus Ibn Abbad dalam wazir, Abu al-Abbas al-Dubaiy (meninggal 399/1008), sangat disebutkan dalam judul lengkapnya; dari akurasi ini, biografinya dalam EI2 menunjukkan bahwa ia mungkin menulis selama periode Wazi al-Dubai, menempatkan sebagian besar karyanya kira-kira antara tahun 385 dan 399 {cite:encyclopaedia-of-islam-2 vol. 8 pp. 389-390}.
 
-## Seorang penulis menulis pada masa para pendeta
-Sumber tidak membuktikan bahwa al-Raghib menghubungi atau mengangkat menteri tersebut dengan cara apa pun, tetapi buku-bukunya tetap seperti pada masanya: eklektik sastra, yurisprudensi, dan etika yang menggabungkan kefasihan dan kebijaksanaan, sama seperti Dewan Sahib yang menggabungkan penulisan dan pelayanan {cite:encyclopaedia-of-islam-2 vol. 8 pp. 389-390}.
+## Seorang penulis, penulis di era para pendeta
+Tidak ada sumber yang menyatakan bahwa Al-Raghib terkait dengan menteri atau memegang posisi apapun, tetapi bukunya berbentuk sesuai dengan era mereka: pilihan sastra, hukum, dan etika yang menggabungkan kefasihan dan kebijaksanaan, serta menghubungkan lingkaran pemilik pena dengan menteri {cite:encyclopaedia-of-islam-2 vol. 8 pp. 389-390}.

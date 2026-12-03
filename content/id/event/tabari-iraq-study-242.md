@@ -2,11 +2,11 @@
 id: event/tabari-iraq-study-242
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/event/tabari-iraq-study-242.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/event/tabari-iraq-study-242.md}
 ---
-## Ringkasan
-Al-Tabari pindah dari Rayy ke [[place/baghdad|Baghdad]] saat usianya di bawah tujuh belas tahun, berharap belajar di bawah Ahmad ibn Hanbal, tetapi ia meninggal saat kematiannya. Ia kemudian pergi ke wilayah hitam Irak pada tahun 242 H / 856-857 M, di mana ia belajar di bawah bimbingan ulama [[place/wasit|dari Wasit]], [[place/basra|Basra]], dan [[place/kufa|Kufa]] seperti Muhammad ibn Abd al-A'la al-San'ani, Muhammad ibn Bashar Bandar, dan Abu Kurayb. Ia kemudian kembali ke Baghdad kurang dari dua tahun dan tinggal di sana selama delapan tahun {cite:encyclopaedia-of-islam-2 vol. 10 p. 21}.
+## Ikhtisar
+Al-Tabari pergi dari Rayy ke Baghdad sebelum berusia tujuh belas tahun, berharap belajar dengan Ahmad ibn Hanbal—harapan yang terhenti karena kematian Ibn Hanbal. Pada tahun 242/856-7, ia pindah ke Irak selatan, di mana ia belajar dengan para ulama terkemuka dari wilayah tengah, Basra, dan Kufa—termasuk Muhammad ibn Abd al-'Ala al-San'ani, Muhammad ibn Bashar (al-Bandar), dan Abu Kurayb—lalu kembali ke Baghdad selama dua tahun lagi selama delapan tahun lagi {cite:encyclopaedia-of-islam-2 vol. 10 p. 21}.
 
-## Anak menteri, guru
-Selama periode ini, ia dipercayakan untuk mendidik Ibn Ubayd Allah ibn Yahya ibn Khaqan, menteri al-Mutawakkil, antara tahun 244 H / 858-859 M dan 248 H, yang membuka pintu kepemimpinan baginya jika ia menginginkan {cite:encyclopaedia-of-islam-2 vol. 10 p. 21}.
+## Seorang guru untuk anak seorang pendeta
+Selama periode ini, ia diangkat menjadi guru bagi Ibn Ubayd Allah ibn Yahya ibn Khaqan, menteri al-Mutawakkil, antara tahun 244/858-248 dan 248—posisi yang bisa membuka jalan menuju posisi tersebut jika ia menginginkan {cite:encyclopaedia-of-islam-2 vol. 10 p. 21}.

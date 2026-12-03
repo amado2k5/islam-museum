@@ -2,16 +2,16 @@
 id: event/tasm-jadis-destruction
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/event/tasm-jadis-destruction.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/event/tasm-jadis-destruction.md}
 ---
-## Ringkasan
-Al-Baladhuri menyebutkan bahwa Tasma menetap di antara Yaman dan Al-Yamamah, dan Jadis menetap di tempat [[place/al-yamama|Al-Yamamah]], yang dikenal sebagai Jawa. Terjadi perang di antara mereka di mana Jadis lebih hancur daripada Tasm, sampai-sampai dikatakan, "Wahai Tasm, aku tidak bertemu Jadis." {cite:ansab-al-ashraf p.8}
+## Ikhtisar
+Al-Baldhuri menceritakan bahwa Tsam menetap di antara Yaman dan Al-Yamama, dan Al-Jadis menetap di [[place/al-yamama|Al Yamamah]] Dia dikenal sebagai Jao. Ada perang di antara mereka di mana Jadis menghancurkan sebagian besar Tasem, sampai aku diberitahu: "Ya Tasem, aku tidak bertemu denganmu di tangan Jadis!" {cite:ansab-al-ashraf p.8}
 
 ## Akhir mereka
-Sisa Tasm bergabung dengan Jadis di Al-Yamama. Taba' dari Yaman berangkat, dan Abd Kallal ibn Mathub tiba, membunuh Tasman dan Jadis di Al-Yamamah. Ia menyalib seorang wanita dari Jadis bernama Al-Yamama bint Mar di gerbang Jaw, yang menjadi nama Jaws. {cite:ansab-al-ashraf p.8}
+Sisa Tasm bergabung dengan Al-Jadis di Al-Yamamah. Kemudian ia datang ke Tuba dari Yaman, dan Abd al-Qawl ibn Mathub datang, dan Tasem serta Jadis dibunuh di Al-Yamamah. Ia ditemui oleh seorang wanita dari Jadis bernama Al-Yamanah, putri Al-Murr, di Bab Jaw, dan Jaw dinamai menurut namanya. {cite:ansab-al-ashraf p.8}
 
-## Novel lain
-Dikatakan bahwa Jadis ditolak khara yang ada padanya, sehingga dia mengambil Tasm sebagai dosa mereka. {cite:ansab-al-ashraf p.8}
+## Akun lain
+Dikatakan bahwa Jadis menolak upeti yang terutang kepada mereka, sehingga Sam disita karena kesalahan mereka. {cite:ansab-al-ashraf p.8}
 
-Tidak ada tanggal yang diverifikasi untuk acara tersebut, dan tanggal tersebut berasal dari masa para Pengikut. {cite:ansab-al-ashraf p.8}
+Belum ada tanggal pasti untuk peristiwa ini, dan ini termasuk dalam laporan terkait waktu dokter. {cite:ansab-al-ashraf p.8}
