@@ -2,18 +2,12 @@
 id: person/akbar-shah-husaini
 lang: ur
 source_lang: ar
-translators: ["Claude Code (OCR-harvest worker I), claude-opus-5-5"]
-status:
- review: published
-provenance:
- generated_by: "Claude Code (OCR-harvest worker I)"
- model: claude-opus-5-5
- run: ocr-harvest-2026-11-04
- source: "source/zebrowski-deccani-painting-1983 scan pp. 174, 186"
- translator_of: content/ar/person/akbar-shah-husaini.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/akbar-shah-husaini.md}
 ---
 ## خلاصہ
-اکبر شاہ حسینی، بزرگ [[person/shah-raju|شاہ راجو]] کے بیٹے، کو مارک زیبروسکی ایک صوفی شاعر، ہندو فلسفہ و ادب کے پرجوش طالب علم اور سلطان [[person/abul-hasan-qutb-shah|ابو الحسن]] کے گہرے دوست بتاتے ہیں۔ انہوں نے ہندو کتابیں فارسی میں ترجمہ کیں اور سنسکرت اور دوسری ہندوستانی زبانوں میں رسائل لکھے۔ {cite:zebrowski-deccani-painting-1983 p. 186}
+اکبر شاہ حسینی، ولی کا بیٹا [[person/shah-raju|شاہ راجو]]، مارک زیبرووسکی نے انہیں صوفی شاعر، ہندو فلسفہ و ادب کے پرجوش طالب علم، اور سلطان کے قریبی دوست کے طور پر بیان کیا [[person/abul-hasan-qutb-shah|ابو الحسن]]. انہوں نے ہندو کتابوں کا فارسی میں ترجمہ کیا اور سنسکرت اور دیگر بھارتی زبانوں میں مقالے لکھے۔ {cite:zebrowski-deccani-painting-1983 p. 186}
 
-## ابو الحسن کے دور میں
-مصنف کا خیال ہے کہ ابو الحسن کے دور میں ہندو اثر کا عروج — تیلگو برہمن مادنا کی وزارت اور فرامین کا فارسی کے ساتھ تیلگو ترجمے میں جاری ہونا — اکبر شاہ حسینی کے ہم آہنگی پسند اثر کا عکس ہو سکتا ہے؛ یہ مصنف کی رائے ہے۔ {cite:zebrowski-deccani-painting-1983 p. 186} ان کی دو شبیہیں باقی ہیں، جن میں رحیم خان کے دستخط والی «اکبر شاہ حسینی دعاؤں کی کتاب پڑھتے ہوئے» ہے۔ {cite:zebrowski-deccani-painting-1983 p. 174} {cite:zebrowski-deccani-painting-1983 p. 186}
+## ابو الحسن کے دور حکومت میں
+مصنف تجویز کرتا ہے کہ ابو الحسن کی قیادت میں ہندو اثر و رسوخ کا بڑھنا — تیلگو مدن کی برہمن وزارت اور فارسی میں فارمنز کی تلگو ترجمہ کے ساتھ اشاعت — شاید اکبر شاہ حسینی کے آزادی بخش اثرات کی عکاسی کرتا ہے؛ یہ مصنف کا اندازہ ہے۔ {cite:zebrowski-deccani-painting-1983 p. 186} ان کی دو تصاویر، جن میں اکبر شاہ حسینی بھی شامل ہیں جو کتاب نماز پڑھ رہے ہیں، اب بھی رحیم خان کے دستخط شدہ ہیں۔ {cite:zebrowski-deccani-painting-1983 p. 174} {cite:zebrowski-deccani-painting-1983 p. 186}

@@ -2,8 +2,8 @@
 id: person/al-mughith-umar-ibn-al-adil
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/al-mughith-umar-ibn-al-adil.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/al-mughith-umar-ibn-al-adil.md}
 ---
 ## جائزہ
 المقتثث عمر بن الملك العادل سیف الدین ابو بکر ابن ایوب؛ وہ قلعے میں رہتے ہوئے کم عمر تھے۔ جب وہ منصوره پہنچے تو اپنے کزن بادشاہ معظم ترانشاہ کے ساتھ رہے — اور انہیں کرک، شوبک اور ان کے علاقے عطا کیے گئے، اور اب وہ ان کا بادشاہ ہیں۔ {cite:wafayat-ayan}
