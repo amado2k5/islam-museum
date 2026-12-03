@@ -2,11 +2,11 @@
 id: place/budapest
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/place/budapest.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/place/budapest.md}
 ---
 ## Vue d'ensemble
-Budapest est la capitale et la plus grande ville de Hongrie. Elle ne figure pas dans les deux volumes du Mu'jam al-buldan de Yaqut consultés pour ce musée ; cette page se fonde donc uniquement sur les informations du répertoire géographique allemand.
+Budapest est la capitale et la plus grande ville de Hongrie. Cette page n'est pas répertoriée dans le volume du Complexe des pays Liaquat lu par ce musée, cette page s'appuie donc uniquement sur ce qui est consigné dans les archives allemandes.
 
 ## Dans le iDAI.gazetteer
-Le répertoire iDAI de l'Institut archéologique allemand recense ce lieu sous le numéro 2061547 comme une localité, sous le nom privilégié de « Budapest ». Son répertoire parent est « Ostungarn ». Il mentionne des noms en anglais, allemand, latin (« Aquincum ») et grec, ainsi qu'en arabe sous la forme « بودابست ». Il associe ce lieu à GeoNames (n° 3054643), à l'identifiant Arachne (474) et à la notice d'autorité de la Bibliothèque nationale allemande (4008684-7). {cite:idai-gazetteer 2061547}
+iDAI.gazetteer de l'Institut archéologique allemand répertorie ce lieu sous le numéro 2061547 comme lieu habité, avec le nom choisi « Budapest ». Le nom parent dans la hiérarchie est un registre nommé « Ostungarn ». Ce registre enregistre des noms en anglais, allemand, latin (« Aquincum ») et grec, ainsi qu'en arabe sous la forme « Budapest », reliant ce lieu au numéro de geom 3054643, à l'identifiant de lieu d'Arakny 474, ainsi qu'aux archives de la Bibliothèque nationale allemande 4008684-7. {cite:idai-gazetteer 2061547}

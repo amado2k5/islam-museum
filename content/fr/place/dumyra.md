@@ -2,10 +2,20 @@
 id: place/dumyra
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/place/dumyra.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/place/dumyra.md}
 ---
-## Vue d'ensemble
-Damiette est une petite ville où l'on fabrique des vêtements de qualité qui sont ensuite expédiés dans les régions environnantes. De nombreux artisans y travaillent et des marchands s'y rendent. Elle se situe à dix milles de l'endroit précédent. {cite:nuzhat-al-mushtaq-2002 p.339}
 
-Il faut une source supplémentaire pour corriger l'emplacement précédent et la localisation de la ville.
+## Résumé
+Dumyra est une petite ville située dans le creux du golfe, sur l'une des branches orientales du Nil, où l'on fabrique de la fine toile envoyée dans de nombreuses régions, avec de nombreux artisans et marchands qui vont et viennent.
+
+## Localisation et contexte
+Dumyra apparaît à Nuzhat al-Mushtaq sur la route d'al-Idrisi le long des branches orientales du Nil ; elle se trouve à dix miles en aval du point précédent et se trouve dans le creux du golfe.
+
+## Dans les textes
+Al-Idrisi écrit : « Jusqu'à la ville de Dumayra, dix miles ; c'est dans le creux du golfe, une petite ville où l'on fabrique de la fine toile qui est envoyée dans de nombreuses terres, avec de nombreux artisans et marchands qui vont et viennent, achètent et vendent » {cite:nuzhat-al-mushtaq-2002 p. 339}.
+
+## Notes de conservation
+- Les mots scannés « غرني الخليج » et « البسلاد » sont déformés ; ils sont lus respectivement comme « dans le creux du golfe » et « les terres », et le contexte géographique les confirme.
+- Les coordonnées du document sont approximatives, en Haute-Égypte.

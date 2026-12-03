@@ -2,12 +2,12 @@
 id: place/burujird
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/place/burujird.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/place/burujird.md}
 ---
 ## Vue d'ensemble
-Burujird : une ville plus grande et en meilleur état que Ramman, selon al-Idrisi. Densément bâtie, elle sert de point de départ pour le transport de marchandises vers Karaj et d’autres destinations. Elle se situe à environ 39 kilomètres de Ramman. {cite:nuzhat-al-mushtaq-2002 p.675}
+Borogid : une ville plus grande que Raman et en meilleur état, selon Al-Idrisi. La ville était solidement construite, et des marchandises y étaient transportées jusqu'à Karaj et ailleurs. La ville était située à environ vingt-quatre miles de Raman. {cite:nuzhat-al-mushtaq-2002 p.675}
 
-## Dans le Mu'jam al-buldan de Yaqut
+## Dans Mu'jam al-buldan de Yaqut
 
-Yaqut décrit Burujird comme une ville située entre Hamadhan et Karaj, à dix-huit farsakhs de Hamadhan et dix de Karaj. Elle était considérée comme un village jusqu'à ce que Hamula, vizir de la maison d'Abu Dulaf, y établisse une chaire et en fasse sa résidence lorsque son pouvoir s'étendit dans les montagnes. C'est une ville fertile et riche en produits agricoles, dont les fruits étaient exportés vers Karaj et d'autres régions ; on y cultive également du safran. Il rapporte des vers de poètes qui se moquaient de la bassesse de ses habitants, mais il ne les cite pas ici. {cite:mujam-al-buldan-sader-1995 1 p.404}
+Yaqut Borougird le décrit comme une ville située entre Hamadan et Karaj, à dix-huit farsakhs de Hamadan et dix de Karaj. Le village était considéré comme un village jusqu'à ce que Hamula, le vizir de la maison d'Abu Dulf, y érige une chaire et en fasse sa résidence lorsque son pouvoir grandit dans les montagnes. La ville était fertile et riche en récoltes, et ses fruits étaient transportés à Karaj et ailleurs ; le safran y poussait. Il relate des vers de poètes qui se moquaient de ses habitants pour leurs champs, qui ne sont pas cités ici. {cite:mujam-al-buldan-sader-1995 1 p.404}

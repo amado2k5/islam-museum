@@ -2,12 +2,12 @@
 id: place/ayvalik
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/place/ayvalik.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/place/ayvalik.md}
 ---
 
-## Nom et paramètres
-Ayvalık (en grec Kydonia) est une petite ville de la côte égéenne de l'Anatolie occidentale. Elle se situe sur une péninsule du golfe d'Edremit, face à l'île de Mytilène (Midilli). C'est le chef-lieu du kaza du même nom, dans le vilayet de Balıkesir. En 1945, elle comptait 13 650 habitants ; V. Cuinet en recensait 20 974 à la fin du XIXe siècle, une population majoritairement orthodoxe grecque. Un petit archipel du golfe, les Yunt Adaları, était connu dans l'Antiquité sous le nom d'Hekatonnesoi. {cite:encyclopaedia-of-islam-2 vol. 1 p. 841}
+## Nom et localisation
+Aywalek, dont le nom grec est Kidonia, est une petite ville sur la côte égéenne dans l'ouest de l'Anatolie. La ville est située sur une péninsule dans le golfe d'Adremit, en face de l'île de Mytilène (Midli). La ville est la capitale du district nommé d'après la province de Balkesir. Sa population était de 13 650 habitants en 1945, et Koeni estimait sa population à 20 974 à la fin du XIXe siècle, principalement grecque orthodoxe. Un petit groupe d'îles dans cette baie, appelé Yunt Adalari, était connu dans l'Antiquité sous le nom de Hekatonisoi. {cite:encyclopaedia-of-islam-2 vol. 1 p. 841}
 
-## Destruction et échange de populations
-Ayvalık fut entièrement détruite lors de la guerre d'indépendance grecque (1236/1821), mais elle retrouva rapidement sa prospérité. Aux termes de l'accord turco-grec du 30 janvier 1923 relatif à l'échange des minorités, la population grecque, qui constituait la majeure partie des habitants, quitta la ville ; elle fut remplacée par des Turcs de retour de Midilli, de Crète et de Macédoine. Aujourd'hui, la population est entièrement turque et musulmane. {cite:encyclopaedia-of-islam-2 vol. 1 p. 841}
+## Destruction et échange de population
+Ayvalk fut entièrement détruite lors de la guerre d'indépendance grecque (1236 H/1821 ap. J.-C.), mais prospéra rapidement à nouveau. Selon l'accord entre la Turquie et la Grèce du 30 janvier 1923 concernant les échanges de minorités, la majorité grecque quitta la région et fut remplacée par des Turcs revenant de Medalli, de Crète et de Macédoine. Actuellement, la population est entièrement turque musulmane. {cite:encyclopaedia-of-islam-2 vol. 1 p. 841}

@@ -2,8 +2,22 @@
 id: place/daramarsha
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/place/daramarsha.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/place/daramarsha.md}
 ---
-## Vue d'ensemble
-Daramarsha : une île ronde et sablonneuse, parsemée de nombreuses bases et villages, et dotée de ports abrités et habités. Al-Idrisi rapporte que sa première partie, de l’embouchure du fleuve jusqu’à la ville d’al-Sayla, située à gauche de l’explorateur, mesure vingt-cinq milles. {cite:nuzhat-al-mushtaq-2002 p.949}
+
+## Résumé
+Dar Marsha est une île ronde et sablonneuse comprenant quatre principales villes, de nombreux villages et des postes abrité habités ; de la rivière Alba jusqu'à l'embouchure de l'île s'étendent sur soixante miles, et la première de ses caractéristiques, de l'embouchure de l'île jusqu'à la ville d'al-Sayla à gauche de l'entrée, fait vingt-cinq miles.
+
+## Localisation et contexte
+Il apparaît dans Nuzhat al-Mushtaq dans la description des îles ; une île ronde sablonneuse habitée par des villes, villages et mouillages protégés, à soixante miles de la rivière Alba et vingt-cinq miles de son embouchure jusqu'à la ville d'al-Sayla.
+
+## Dans les textes
+Al-Idrisi écrit : « De la rivière Alba jusqu'à l'embouchure de l'île appelée Dar Marsha, il y a soixante miles » {cite:nuzhat-al-mushtaq-2002 p. 949}.
+À propos de l'île elle-même : « L'île de Dar Marsha est elle-même de forme ronde et sablonneuse ; elle compte parmi les villes quatre principales villes, de nombreux villages et des postes abrité habités ; le premier d'entre eux, de l'embouchure de l'île jusqu'à la ville d'al-Sayla à gauche de l'entrée, fait vingt-cinq miles » {cite:nuzhat-al-mushtaq-2002 p. 949}.
+
+## Notes de conservation
+- Source : Nuzhat al-Mushtaq, édition 2002 du Caire, texte OCR du scan ; les numéros de page sont des indices de scan.
+- Les documents l'identifient à Dar al-Marsa, la station navale sur la côte carthagène d'al-Andalus, la plaçant parmi les terres d'al-Andalus ; le texte d'al-Idrisi la situe parmi les îles éloignées de la rivière Alba — la position doit être vérifiée avant d'en faire confiance.
+- « Maras mustuwara ma'mura » se lit comme des mouillages ou postes abrités, habités.
