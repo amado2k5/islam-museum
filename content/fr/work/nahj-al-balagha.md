@@ -2,13 +2,13 @@
 id: work/nahj-al-balagha
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/work/nahj-al-balagha.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/work/nahj-al-balagha.md}
 ---
 ## Vue d'ensemble
-Recueil des paroles et des hadiths d'Ali ibn Abi Talib, choisis parmi les plus célèbres. {cite:shadharat-dhahab p.264-265}
+Un recueil des paroles d'Ali ibn Abi Talib et de ses paroles choisies. {cite:shadharat-dhahab p.264-265}
 
-## Le différend concernant son compilateur
-Les savants divergent à ce sujet. Certains attribuent la compilation à al-Sharif al-Radi, d'autres à al-Sharif al-Murtada. D'autres encore affirment qu'il ne s'agit pas d'un discours d'Ali et que celui qui l'a compilé et lui a attribué en est en réalité l'auteur. Ibn Khallikan et Ibn al-Imad rapportent ces divergences d'opinions. {cite:shadharat-dhahab p.264-265}
+## Différends concernant le traducteur
+Les chercheurs divergent d'opinion sur cette question. On dit que cette œuvre fut composée par al-Sharif al-Radi, et qu'elle aurait été composée par al-Sharif al-Murtada. On dit aussi qu'elle ne provient pas de Khattab Ali, et que la personne qui l'a composée et associée est celle qui l'a écrite. Ibn Khallikan et Ibn al-Imad mentionnent cette opinion comme point de controverse. {cite:shadharat-dhahab p.264-265}
 
-Ce qui n'est pas exposé ici : la position des études modernes et celle des chiites quant à son attribution. Une source supplémentaire est nécessaire.
+Ce qui n'est pas mentionné ici : la position des études modernes et les attitudes chiites à leur égard. Des sources supplémentaires sont nécessaires.

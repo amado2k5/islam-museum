@@ -2,20 +2,20 @@
 id: work/mirqat-al-mafatih
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/work/mirqat-al-mafatih.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/work/mirqat-al-mafatih.md}
 ---
 ## Résumé
-*Mirqat al-mafatih sharh Mishkat al-masabih* est le commentaire d'Ali ibn Sultan Muhammad al-Qari (mort en 1014 H) sur le *Mishkat al-masabih* d'al-Khatib al-Tibrizi ([[person/ali-al-qari|sa biographie]]). Pour chaque hadith, il en donne le texte, en explique le sens et rapporte les avis des savants. {cite:mirqat-al-mafatih-dar-kitab-vol7 p. 5}
+« Mirqat al-Mafatih Sharh Mishkat al-Masabih » par Ali bin Sultan Muhammad al-Qari (mort en 1014 H) ([[person/ali-al-qari|Traduction]]). Un commentaire sur « Mishkat al-Masabih » par Al-Khatib al-Tabrizi, dans lequel chaque hadith est mentionné puis expliqué ses mots, significations et déclarations des savants. {cite:mirqat-al-mafatih-dar-kitab-vol7 p. 5}
 
-## Volume sept
-Le septième volume du Dar al-Kitab al-Islami s'ouvre sur le livre de l'affranchissement : le chapitre sur l'affranchissement d'un homme ou d'une femme (voir page 7), le chapitre sur l'affranchissement d'un esclave détenu en copropriété et le rachat d'un parent (page 11), le chapitre sur les serments et les vœux (page 26), un chapitre sur les vœux (page 38) et le chapitre sur les causes d'exonération de responsabilité en cas de préjudice (page 93). {cite:mirqat-al-mafatih-dar-kitab-vol7 p. 7}, {cite:mirqat-al-mafatih-dar-kitab-vol7 p. 11}, {cite:mirqat-al-mafatih-dar-kitab-vol7 p. 26}, {cite:mirqat-al-mafatih-dar-kitab-vol7 p. 38}, {cite:mirqat-al-mafatih-dar-kitab-vol7 p. 93}
+## Partie Sept
+Le septième volume de Dar al-Kitab al-Islami commence par le Livre de l'émancipation, un chapitre sur l'émancipation des hommes et des femmes, puis un chapitre sur l'émancipation conjointe des esclaves (page 11), ensuite un chapitre sur la foi et les serments (page 26), un chapitre sur les serments (page 38), et enfin un chapitre sur les crimes injustifiés (page 93). {cite:mirqat-al-mafatih-dar-kitab-vol7 p. 7}، {cite:mirqat-al-mafatih-dar-kitab-vol7 p. 11}، {cite:mirqat-al-mafatih-dar-kitab-vol7 p. 26}، {cite:mirqat-al-mafatih-dar-kitab-vol7 p. 38}، {cite:mirqat-al-mafatih-dar-kitab-vol7 p. 93}
 
-## Volume onze
-Le volume onze du Dar al-Kitab al-Islami s'ouvre sur le chapitre consacré au commencement de la création et aux prophètes (page 6), le chapitre sur les vertus du Maître des Messagers (page 47) et le chapitre sur la révélation et la fin du parcours prophétique (page 54). {cite:mirqat-al-mafatih-dar-kitab-vol11 p. 6}, {cite:mirqat-al-mafatih-dar-kitab-vol11 p. 47}, {cite:mirqat-al-mafatih-dar-kitab-vol11 p. 54}
+## Section Onze
+Le onzième volume de Dar al-Kitab al-Islami commence par un chapitre sur le commencement de la création et la nomination des prophètes, paix sur eux (page 6), puis le chapitre sur la vertu de l'Enseignant des Messagers (page 47), et enfin le chapitre sur l'Apocalypse et la découpe du chemin prophétique (page 54). {cite:mirqat-al-mafatih-dar-kitab-vol11 p. 6}، {cite:mirqat-al-mafatih-dar-kitab-vol11 p. 47}، {cite:mirqat-al-mafatih-dar-kitab-vol11 p. 54}
 
-## L'édition Jamal Itani
-Dans l'édition du cheikh Jamal Itani, les chapitres sont lus à partir du Coran. Ils comprennent le chapitre sur l'étiquette de la récitation et l'étude du Coran (page 71), le chapitre sur les variantes de lecture et le recueil du Coran (page 89), et le chapitre sur l'invocation de Dieu et le rapprochement avec Lui (page 137). Le premier chapitre de la partie lisible traite de l'ascension du Prophète (page 31). {cite:mirqat-al-mafatih-jamal-itani-2019 p. 31}, {cite:mirqat-al-mafatih-jamal-itani-2019 p. 71}, {cite:mirqat-al-mafatih-jamal-itani-2019 p. 89}, {cite:mirqat-al-mafatih-jamal-itani-2019 p. 137}
+## Édition Jamal Aitani
+Dans l'édition de Sheikh Jamal Aitani, les chapitres lus commencent par les vertus du Coran : le chapitre sur l'étiquette de la lecture et les leçons du Coran (page 71), le chapitre sur les différences de récitation et l'organisation du Coran (page 89), puis le chapitre sur le souvenir d'Allah le Tout-Puissant et le rapprochement de Lui (page 137). Le premier chapitre de cette édition est L'Ascension du Prophète (page 31). {cite:mirqat-al-mafatih-jamal-itani-2019 p. 31}، {cite:mirqat-al-mafatih-jamal-itani-2019 p. 71}، {cite:mirqat-al-mafatih-jamal-itani-2019 p. 89}، {cite:mirqat-al-mafatih-jamal-itani-2019 p. 137}
 
-## Note sur la source
-Les trois volumes sont imprimés séparément. Le numéro de volume de l'édition Itani ne se lit pas sur sa page de titre. Les numéros de page correspondent aux numéros de numérisation. {cite:mirqat-al-mafatih-jamal-itani-2019 p. 5}
+## Notes sur les sources
+Les trois volumes sont des copies de différentes éditions, et le numéro de volume de l'édition de Jamal Aitani n'est pas lu sur la page de titre. Et le numéro de page correspond à la page d'enquête. {cite:mirqat-al-mafatih-jamal-itani-2019 p. 5}

@@ -2,18 +2,18 @@
 id: work/nisa-hawl-alrasul
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/work/nisa-hawl-alrasul.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/work/nisa-hawl-alrasul.md}
 ---
 ## Vue d'ensemble
-Un ouvrage en un seul volume regroupant biographies et récits, qui relate dans un style narratif simplifié la vie des femmes ayant côtoyé le Prophète. Il a été préparé par Muhammad Ali al-Qutb, Muhammad Umar al-Da'uq et Ahmad Abd al-Jawad al-Dumi. {cite:nisa-hawl-alrasul}
+Un livre en un volume contenant des biographies et des histoires, racontant la vie des femmes autour du Prophète dans un style narratif simplifié. Compilé par Muhammad Ali Al-Qutb, Muhammad Omar Al-Da'a et Ahmed Abdul Jawad Al-Doumi. {cite:nisa-hawl-alrasul}
 
-## Ses sections
-Le livre comporte cinq sections, dans cet ordre :
-- Les mères du Messager (pp. 11–34) : Amina, Halima, Umm Ayman et Fatima bint Asad.
-- Les épouses du Messager (pp. 35–178) : ses treize épouses et Marie la Copte.
-- Femmes ayant vécu à l’époque du Messager (pp. 179–388) : vingt-cinq Compagnes.
-- Les filles du Messager (pp. 389–438) : ses quatre filles.
-- Les petites-filles du Messager (pp. 439–461) : trois de ses petites-filles.
+## Ses parties
+Le livre se compose de cinq parties, classées dans l'ordre suivant :
+- Les mères du Prophète (pp. 11–34) : Amina, Halima, um Ayman et Fatimah bint Asad.
+- Les épouses de l'Apôtre (pp. 35–178) : Ses treize épouses et Marie la Coptte.
+- Femmes vivant à l'époque du Prophète (pp. 179–388) : Vingt-cinq compagnons.
+- Les Filles du Prophète (pp. 389–438) : Ses quatre filles.
+- Les petits-enfants du Prophète (pp. 439–461) : Ses trois petits-enfants.
 
 Vient ensuite la table des matières (pp. 462–464). {cite:nisa-hawl-alrasul}

@@ -2,15 +2,15 @@
 id: work/kitab-al-matar-ibn-abi-al-dunya
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
 status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/work/kitab-al-matar-ibn-abi-al-dunya.md}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/work/kitab-al-matar-ibn-abi-al-dunya.md}
 ---
 ## Résumé
-« Kitab al-Matar wa-l-ra'd wa-l-barq wa-l-rih » (« Le Livre de la Pluie, du Tonnerre, de l'Éclair et du Vent ») d' [[person/ibn-abi-l-dunya|Ibn Abi al-Dunya]], qui vécut de 208 à 281 H selon Brockelmann, est cité à plusieurs reprises par [[person/al-suyuti|al-Suyuti]] dans les nombreux chapitres d' [[work/al-haya-al-saniyya-suyuti|al-Hay'a al-saniyya]] consacrés à la pluie, aux nuages, au tonnerre et à l'éclair. {cite:heinen-islamic-cosmology p. 62}
+« Livre de la pluie, du tonnerre, de la foudre et du vent » par [[person/ibn-abi-l-dunya|Fils du père du monde]], qui, selon Brockelmann, a vécu de 208 à 281 H, cité de [[person/al-suyuti|Al-Suyuti]] À plusieurs reprises, dans de nombreux chapitres, il a dédié à [[work/al-haya-al-saniyya-suyuti|Autorité dentaire]] Pour la pluie, les nuages, le tonnerre et le tonnerre. {cite:heinen-islamic-cosmology p. 62}
 
-## Manuscrit
-Ce livre est très rare ; Heinen a utilisé un exemplaire de la bibliothèque de Köprülü (n° 388/3, ff. 49v–74r), apparemment copié en 563 H, qu’il croyait être le seul existant. {cite:heinen-islamic-cosmology p. 62}
+## Sa version
+Ce livre est rare, et Heinen en a adopté un exemplaire à la bibliothèque Koprilli (n° 388/3, folio 49v–74v), qui semble avoir été copié en 563 H et est considéré comme le seul exemplaire survivant. {cite:heinen-islamic-cosmology p. 62}
 
-## Personnage
-Heinen remarque qu'al-Suyuti a passé sous silence les grands maîtres météorologiques contemporains d'Ibn Abi al-Dunya, tels qu'al-Kindi et Ibn Qutayba, préférant Ibn Abi al-Dunya car ce dernier ne s'intéressait aux phénomènes naturels que dans la mesure où ils s'étaient intégrés à la tradition religieuse de la communauté musulmane. {cite:heinen-islamic-cosmology p. 63} C'est là que réside, pour Heinen, l'originalité de cet ouvrage : il préserve des éléments du savoir météorologique des premières générations musulmanes, ainsi que l'attitude du Prophète en période de sécheresse, d'orage et de tonnerre. {cite:heinen-islamic-cosmology p. 63}
+## Sa nature
+Heinen note qu'Al-Suyuti a laissé derrière lui les plus grands érudits des traditions Anwa et alaouites de l'époque d'Ibn Abi Dunya, tels qu'Al-Kindi et Ibn Qutaybah, et a choisi Ibn Abi Dunya parce qu'il accordait peu d'attention aux phénomènes naturels, sauf dans la mesure où ils faisaient partie intégrante de l'héritage religieux de la communauté islamique. {cite:heinen-islamic-cosmology p. 63} Ainsi, selon Heinen, son authenticité réside dans le fait qu'elle préserve des éléments des connaissances de la première génération musulmane sur les phénomènes météorologiques, et qu'elle conserve l'attitude prophétique lors des sécheresses, des orages et lors de l'entendement du tonnerre. {cite:heinen-islamic-cosmology p. 63}

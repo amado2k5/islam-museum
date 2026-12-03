@@ -2,11 +2,11 @@
 id: work/one-minute-manager-meets-the-monkey
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/work/one-minute-manager-meets-the-monkey.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/work/one-minute-manager-meets-the-monkey.md}
 ---
 ## Résumé
-Le manager d'une minute rencontre le singe, un ouvrage commun de Kenneth Blanchard et William Oncken sur la théorie de la délégation connue sous le nom de lois du singe {cite:assabile-tareq-al-suwaidan administrative-processus-abilities/ep03 00:28:30}.
-## Son histoire de publication telle que racontée par al-Suwaidan
-Al-Suwaidan affirme qu'Oncken a publié l'idée sous forme d'article dans la Harvard Business Review, puis l'a transformée en livre que tous les éditeurs ont refusé ; il a appliqué la règle « si vous ne pouvez pas réussir seul, rattachez-vous à quelqu'un qui a du succès » et s'est adressé à Blanchard du Manager Minute, qui a écrit une préface de trois pages indiquant qu'il n'avait rien écrit d'autre du livre ; il a été publié sous les deux noms, s'est répandu, a rendu son véritable auteur célèbre et a été transformé en film {cite:assabile-tareq-al-suwaidan administrative-processus-abilities/ep03 00:21:30} {cite:assabile-tareq-al-suwaidan administrative-processus-abilities/ep03 00:28:00} {cite:assabile-tareq-al-suwaidan administrative-processus-abilities/ep03 00:29:00}.
-Son contenu est celui des « lois du singe » : le singe est l'étape suivante dans tout travail ; voir [[concept/qawanin-al-qurud]] {cite:assabile-tareq-al-suwaidan administrative-processus-abilities/ep03 00:29:30}.
+Le livre « The One Minute Manager Meets the Monkey » est un travail conjoint de Ken Blanchard et William Onken sur la théorie de la délégation connue sous le nom de loi du singe {cite:assabile-tareq-al-suwaidan administrative-processus-abilities/ep03 00:28:30}.
+## L'histoire de sa poitrine telle que racontée par Al-Suwaidan
+Al-Suwaidan a expliqué qu'Onken avait publié son idée sous forme d'article dans la Harvard Business Review, puis l'avait transformée en un livre qu'il proposait aux éditeurs, qui l'ont tous rejeté ; il a appliqué la règle : « Si vous ne pouvez pas réussir seul, restez fidèle à celle qui a réussi. » Il s'est tourné vers Blanchard, auteur de « The Manager in One Minute », qui a écrit une introduction de trois pages affirmant qu'il n'avait rien écrit d'autre que le livre. Le livre a été publié à leur nom, distribué, et l'auteur original est devenu célèbre avant d'être adapté au cinéma {cite:assabile-tareq-al-suwaidan administrative-processus-abilities/ep03 00:21:30} {cite:assabile-tareq-al-suwaidan administrative-processus-abilities/ep03 00:28:00} {cite:assabile-tareq-al-suwaidan administrative-processus-abilities/ep03 00:29:00}.
+Le thème est « La Loi du singe » : les singes sont l'étape suivante de chaque œuvre ; voir [[concept/qawanin-al-qurud]] {cite:assabile-tareq-al-suwaidan administrative-processus-abilities/ep03 00:29:30}.

@@ -2,14 +2,14 @@
 id: work/kitab-al-wahida
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/work/kitab-al-wahida.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/work/kitab-al-wahida.md}
 ---
 ## Vue d'ensemble
-Un livre sur les vertus et les vices des Arabes, présentant à chaque tribu sa propre conception de ce qui n'est pas partagé avec les autres. {cite:muruj-al-dhahab p.199}
+Un livre sur les vertus et les vices des Arabes, donnant à chaque tribu son propre traitement de ce qui n'était pas partagé avec les autres. {cite:muruj-al-dhahab p.199}
 
-## Pourquoi cela a-t-il été écrit ?
-Al-Mas'udi lie sa composition à une discussion tenue dans l'assemblée d'Hisham ibn Abd al-Malik, entre al-Abrash al-Kalbi, al-Abbas ibn al-Walid, Khalid ibn Muslima al-Makhzumi et al-Nadr ibn Maryam al-Himyari, sur les vertus et les vices de Qahtan et Nizar. {cite:muruj-al-dhahab p.199}
+## Pourquoi écris-tu
+Al-Mas'udi relia sa formation aux discussions qui eurent lieu dans le complexe de Hisham ibn Abd al-Malik, entre Al-Abrash Al-Kalbi, Al-Abbas ibn Al-Walid, Khalid ibn Maslamah Al-Makhzumi et Al-Nader ibn Maryam Al-Himyari concernant les vertus et les faiblesses d'Al-Qahtan et d'Al-Nizar. {cite:muruj-al-dhahab p.199}
 
-## L'auteur
-Il existe deux versions concernant l'auteur de ce livre. Selon une première version, il aurait été composé par Abu Ubayda Ma'mar ibn al-Muthanna, selon leurs propres termes ; selon une autre version, il aurait été composé par un autre membre de la Shu'ubiyya. {cite:muruj-al-dhahab p.199}
+## Auteur
+Il y a deux notes concernant la composition de ce livre. On dit qu'Abu Ubaidah Muammar ibn al-Muthanna l'a écrit avec leurs propres mots, et que d'autres membres des deux Sha'biyyin l'ont écrit. {cite:muruj-al-dhahab p.199}

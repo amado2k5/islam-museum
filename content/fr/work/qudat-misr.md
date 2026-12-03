@@ -2,12 +2,12 @@
 id: work/qudat-misr
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/work/qudat-misr.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/work/qudat-misr.md}
 ---
-## Vue d'ensemble
-"Akhbar Qudat Misr" (Rapports sur les juges d'Égypte) par Abu Umar Muhammad ibn Yusuf al-Kindi, qui fut le premier à rassembler leurs rapports, jusqu'à l'an 246 AH. {cite:kashf-zunun-furqan p. 253}
+## Résumé
+Le livre « Akhbar Qudat Misr » d'Abu Umar Muhammad ibn Yusuf al-Kindi, le premier à compiler leurs rapports, jusqu'en l'an 246 H. {cite:kashf-zunun-furqan p. 253}
 
-Ibn Zulaq al-Misri, Abu Muhammad Hasan ibn Ibrahim (mort en 387 H), a ensuite ajouté une suite. Il a commencé avec le juge Bakkar et s'est terminé avec Muhammad ibn al-Nu'man à Rajab 386 AH. {cite:kashf-zunun-furqan p. 253}
+Puis Ibn Zulaq al-Masri, Abu Muhammad Hasan ibn Ibrahim (mort en 387 H) furent ajoutés à lui. Il commença avec Qadi Bakkar et termina avec Muhammad ibn al-Nu'man à Rajab en 386 H. {cite:kashf-zunun-furqan p. 253}
 
-Le hafiz Ibn Hajar y a également ajouté une suite, un grand volume qu'il a appelé [[work/raf-al-isr-qudat-misr|Raf al-Isr an Qudat Misr]]. {cite:kashf-zunun-furqan p. 253}
+Également jointe par Hafiz Ibn Hajar dans un grand volume intitulé [[work/raf-al-isr-qudat-misr|Retrait des charges contre le juge égyptien]]. {cite:kashf-zunun-furqan p. 253}

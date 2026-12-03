@@ -2,22 +2,22 @@
 id: work/lamaat-al-tanqih-sharh-mishkat
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/work/lamaat-al-tanqih-sharh-mishkat.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/work/lamaat-al-tanqih-sharh-mishkat.md}
 ---
 ## Résumé
-*Lam'at al-tanqih fi sharh Mishkat al-masabih* est un commentaire d'Abd al-Haq al-Dihlawi al-Hanafi (mort en 1052 H) sur *Mishkat al-masabih* d'al-Khatib al-Tibrizi ([[person/abd-al-haqq-dihlawi|sa biographie]]). {cite:lamaat-tanqih-dar-al-nawader-vol9 p. 1}
+« Lum'at al-Tanqih fi Sharh Mishkat al-Masabih » d'Abd al-Haq al-Dihlawi al-Hanafi (mort en 1052 H), qui est un commentaire sur « Mishkat al-Masabih » d'al-Khatib al-Tabrizi ([[person/abd-al-haqq-dihlawi|Traduction]]). {cite:lamaat-tanqih-dar-al-nawader-vol9 p. 1}
 
-## Volume neuf
-Le neuvième volume traite de plusieurs chapitres de la *Mishkat*. Il comprend une section sur les miracles (voir page 494), une section sur la figure de la « tajrid » (abstraction) (page 551) et des sections sur des versets coraniques, tels que : « Le Livre de Dieu est une corde tendue du ciel à la terre » (page 708). Aux pages 775 et 780, le commentaire aborde la mise par écrit de la révélation et la lettre du Prophète aux polythéistes de La Mecque. {cite:lamaat-tanqih-dar-al-nawader-vol9 p. 494}, {cite:lamaat-tanqih-dar-al-nawader-vol9 p. 551}, {cite:lamaat-tanqih-dar-al-nawader-vol9 p. 708}, {cite:lamaat-tanqih-dar-al-nawader-vol9 p. 775}
+## Volume Sembilan
+Le neuvième volume comprend divers chapitres sur les Mischites, notamment le chapitre sur les miracles à la page 494, le chapitre sur l'abstraction à la page 551, et des chapitres sur des versets bibliques tels que « Le Livre d'Allah est une corde tendue des cieux à la terre » à la page 708. Aux pages 775 et 780, le commentaire s'arrête sur l'écriture de l'Apocalypse et sur les écrits du Prophète aux polythéistes de La Mecque. {cite:lamaat-tanqih-dar-al-nawader-vol9 p. 494}، {cite:lamaat-tanqih-dar-al-nawader-vol9 p. 551}، {cite:lamaat-tanqih-dar-al-nawader-vol9 p. 708}، {cite:lamaat-tanqih-dar-al-nawader-vol9 p. 775}
 
-## Édition
-L'ouvrage a été publié par Dar al-Nawader à Damas. La page de titre indique qu'il a été imprimé aux frais du cheikh Sultan ibn Zayed Al Nahyan, représentant du souverain des Émirats arabes unis. Les pages de copyright mentionnent les bureaux de l'éditeur à Damas, Beyrouth, Koweït et Tunis. {cite:lamaat-tanqih-dar-al-nawader-vol9 p. 1}, {cite:lamaat-tanqih-dar-al-nawader-vol9 p. 4}
+## Tempérament
+Ce livre a été imprimé par Dar Al-Nawadir à Damas, et la page de titre indique que le volume a été imprimé aux frais de Son Altesse le cheikh Sultan bin Zayed Al Nahyan, représentant de Sa Majesté aux Émirats arabes unis. La page de titre contient le nom et le centre de la maison. {cite:lamaat-tanqih-dar-al-nawader-vol9 p. 1}، {cite:lamaat-tanqih-dar-al-nawader-vol9 p. 4}
 
-## Une étude ultérieure du livre
-Une étude de Sayyid Abd al-Majid al-Ghawri, parue dans la revue à comité de lecture *al-Hadith*, n° 11 (Ramadan 1437 H / juin 2016), présente Abd al-Haq al-Dihlawi et ses œuvres, puis étudie les *Lam'at* en tant qu'érudition du hadith. {cite:al-hadith-journal-11-ghawri-2016 p. 1}
+## Études contemporaines sur les livres
+La revue Al-Hadith, numéro 11 (Ramadan 1437 H / juin 2016 AD), a publié une étude de Sayyid Abdul Abdul Majid Al-Ghouri sur Abdul Haq Al-Dihlawi et son livre « Glignotements du Tanqih », introduisant l'auteur, puis passant en revue ses œuvres, puis étudiant le livre du point de vue de l'expertise en hadith. {cite:al-hadith-journal-11-ghawri-2016 p. 1}
 
-L'étude indique qu'al-Dihlawi est né à Delhi en Muharram 958 H (janvier 1551), y a été élevé dans la religion par son père Sayf al-Din et est décédé à Delhi le 21 Rabi' I 1052 H, à l'âge d'environ quatre-vingt-quatorze ans. {cite:al-hadith-journal-11-ghawri-2016 p. 2}, {cite:al-hadith-journal-11-ghawri-2016 p. 6}
+L'étude indique qu'al-Dihlawi est né à Muharram 958 H (janvier 1551 apr. J.-C.) à Delhi, où il a été élevé religieusement par son père Saif al-Din, et qu'il est décédé le 21 Rabbi al-Awwal 1052 H à Delhi à l'âge d'environ quatre-vingt-quatorze ans. {cite:al-hadith-journal-11-ghawri-2016 p. 2}، {cite:al-hadith-journal-11-ghawri-2016 p. 6}
 
-## Note sur la source
-Les noms des éditeurs figurant sur la page de titre sont illisibles après la reconnaissance optique de caractères (OCR) et n'ont donc pas été enregistrés. L'année de naissance de l'auteur est difficilement lisible sur la page de titre et n'a pas été convertie ; elle doit être vérifiée dans l'ouvrage imprimé. La pagination correspond aux numéros de page issus de la numérisation. {cite:lamaat-tanqih-dar-al-nawader-vol9 p. 1}
+## Notes sur les sources
+Les noms des éditeurs sur la page de titre ne peuvent pas être lus en OCR et n'ont pas été enregistrés. L'année de naissance de l'auteur est difficile à lire sur la page de titre, elle n'est donc pas considérée comme une translittération et nécessite une confirmation via le livre imprimé. Le numéro de page est le numéro de page qui est scanné. {cite:lamaat-tanqih-dar-al-nawader-vol9 p. 1}
