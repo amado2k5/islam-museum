@@ -1,0 +1,17 @@
+id: group/islamenc-answer-service
+class: group
+kind: institution
+label: { ar: "خدمة الأسئلة والأجوبة في موسوعة المحتوى الإسلامي", en: "Islamic Content Encyclopedia answer service (islamenc.com)" }
+summary:
+  ar: "قسم الأسئلة والأجوبة في موقع موسوعة المحتوى الإسلامي، ولم تذكر صفحات الموقع جهة مشغلة معلومة، وتنسب الأجوبة إلى الموسوعة نفسها لا إلى عالم أو مجمع مسمى. {cite:islamenc 102/26011}"
+  en: "The question-and-answer section of the Islamic Content Encyclopedia (islamenc.com). The site names no operating body, and its answers are attributed to the encyclopedia itself, not to a named scholar or council. {cite:islamenc 102/26011}"
+wings: [words]
+regions: [global]
+sources: [source/islamenc]
+status: { review: draft, completeness: 1, generated_by: "Claude (claude-sonnet-5-5), lane islamenc, 3 December 2026" }
+provenance:
+  generated_by: "Claude (claude-sonnet-5-5), subagent islamenc-harvest, Claude Code"
+  model: claude-sonnet-5-5
+  run: islamenc-fatwa
+  layer: own-research
+  source: "islamenc.com cards enc/102 and enc-cards/110 read from the saved pages on 3 December 2026; the site's About page names no operator (read 2 December 2026)"
