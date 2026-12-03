@@ -2,13 +2,14 @@
 id: person/prithviraj-chauhan
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/prithviraj-chauhan.md}
 ---
 
 ## Overview
-King of India, lord of Ajmer. Modern sources know him as Prithviraj Chauhan. According to Ibn al-Athir, he defeated [[person/shihab-al-din-ghuri|Shihab al-Din al-Ghuri]] in 583 AH. {cite:kamil-ibn-al-athir p.221-222}
+Raja India, penguasa Ajmer. Sumber modern menyebutnya sebagai Prithviraj Chauhan. Menurut Ibn al-Athir, ia dikalahkan [[person/shihab-al-din-ghuri|Shihab al-Din al-Ghuri]] Pada tahun 583 H. {cite:kamil-ibn-al-athir p.221-222}
 
-## The capture
-Ibn al-Athir reports that Shihab al-Din returned in 588 AH, and the king pursued him for four stages, until the Muslims surrounded him at night without his knowing it. When dawn came they attacked him from every side, and he stood on his elephant until he was captured. {cite:kamil-ibn-al-athir p.221-222}
+## Penangkapan
+Ibn al-Athir menceritakan bahwa Shihab al-Din kembali pada tahun 588 H, dan raja mengejarnya selama empat tahap hingga Muslim mengepungnya pada malam hari tanpa sepengetahuannya. Saat fajar, mereka menyerangnya dari segala arah, dan dia berdiri di atas gajahnya sampai ditangkap. {cite:kamil-ibn-al-athir p.221-222}
 
-It is related that Shihab al-Din asked him what he would have done had he captured him, and he said that he had prepared a golden shackle. Ajmer was then taken and granted as an iqta to Qutb al-Din Aybak, and the king of India was killed in 588 AH. {cite:kamil-ibn-al-athir p.222}
+Diceritakan bahwa Shihab al-Din bertanya apa yang akan ia lakukan jika ia menangkapnya, dan ia mengatakan telah menyiapkan pena emas. Kemudian ia mengambil Ajmer dan memberikannya sebagai Ekta kepada Qutb al-Din Aybak, dan raja India dibunuh pada tahun 588 H. {cite:kamil-ibn-al-athir p.222}

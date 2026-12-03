@@ -2,12 +2,13 @@
 id: person/nuqaysh-bint-salim
 lang: en
 source_lang: ar
-translators: ["Claude Code (OCR-harvest worker E), claude-opus-5-5"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/nuqaysh-bint-salim.md}
 ---
-## Summary
-Nuqaysh bint Salim was a devout woman of [[place/mecca|Mecca]] whom [[person/ibn-al-jawzi|Ibn al-Jawzi]] lists among its devout women in [[work/sifat-al-safwa|Sifat al-Safwa]]. {cite:sifat-al-safwa-tartusi-2012 p.402}
+## Ringkasan
+Naqeesh bint Salim adalah seorang wanita religius dari [[place/mecca|Mekah]] Siapa itu [[person/ibn-al-jawzi|Ibn al-Jawzi]] daftar di antara perempuan religiusnya di [[work/sifat-al-safwa|Karakteristik elit]]. {cite:sifat-al-safwa-tartusi-2012 p.402}
 
-## In Sifat al-Safwa
-Through Abu al-Muwarriq he reports from someone who heard her in Mecca praying: O Master of creation, the long road has brought me; this is the station of one who seeks refuge in Your pardon from Your displeasure — and asking Him to delight her eye with His good pleasure. {cite:sifat-al-safwa-tartusi-2012 p.402}
-The narrator saw her at the standing at Arafa saying that her sins weighed on her and that she would never enjoy laughter until she knew her final abode and where her dwelling would be; when the people departed she laid her cheek down, cried out, and said she had not let despair of Him touch her heart. {cite:sifat-al-safwa-tartusi-2012 p.402}
-The editor notes that Kahhala took her from this book into *A'lam al-Nisa'*. {cite:sifat-al-safwa-tartusi-2012 p.402}
+## Dalam deskripsi tentang Safavid
+Melalui Abu al-Muriq, ia berkata kepada seseorang yang mendengar doanya di Mekah: Wahai Tuan ciptaan, jalan panjang telah membawaku; inilah status seseorang yang memohon pengampunan dari ketidaksenanganmu — dan memohon agar matanya menyenangkan dengan kebaikan-Nya. {cite:sifat-al-safwa-tartusi-2012 p.402}
+Narator melihatnya berdiri di samping Arafa, mengatakan bahwa dosa-dosanya membebani pundaknya dan bahwa dia tidak akan menikmati tawa sampai dia tahu rumah terakhirnya dan di mana rumahnya akan berada; dan ketika orang-orang pergi, dia menempelkan pipinya dan berteriak, mengatakan dia tidak membiarkan keputusasaan atas Arafa menyentuh hatinya. {cite:sifat-al-safwa-tartusi-2012 p.402}
+Editor mencatat bahwa Kahla membawanya dari buku ini ke *dunia perempuan*. {cite:sifat-al-safwa-tartusi-2012 p.402}

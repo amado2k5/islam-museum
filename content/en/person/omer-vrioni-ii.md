@@ -2,42 +2,43 @@
 id: person/omer-vrioni-ii
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/omer-vrioni-ii.md}
 ---
-## Overview
-Omer Pasha Vrioni II (1839–1928) was an Albanian politician and landowner, the last great bey of the Vrioni house of Fier and a notable of Ottoman and early independent Albania: he took part in the League of Prizren in 1878, supported Albanian schooling, hosted Ismail Qemali's caravan on the eve of the Declaration of Independence, and sat on the Albanian High Council of Regency as the representative of the Bektashi community from December 1921. {cite:wikipedia-omer-vrioni-ii-en} {cite:wikipedia-omer-vrioni-ii-sq}
+## Ringkasan
+Omar Pasha Freioni II (1839-1928) adalah seorang politikus dan pemilik tanah Albania, Bey senior terakhir Freionni di Vier dan salah satu tokoh terkemuka Albania selama Kekaisaran Ottoman dan kemerdekaan. Ia berpartisipasi dalam Liga Prizren pada tahun 1878, mendukung proyek pendidikan Albania, menjadi tuan rumah meja Ismail Kemal pada malam sebelum deklarasi kemerdekaan, dan menjabat sebagai anggota Dewan Kabupaten Albania mewakili komunitas Bektashi sejak Desember 1921. {cite:wikipedia-omer-vrioni-ii-en} {cite:wikipedia-omer-vrioni-ii-sq}
 
-## A note on the name
-This record is for Omer Vrioni "II" (1839–1928), distinguished from his grandfather and namesake Omer Vrioni (d. 1828), the Ottoman commander of the Greek War of Independence at Alamana, Gravia and the sieges of Missolonghi: the Albanian- and Turkish-language articles published under the plain name "Omer Vrioni" belong to the elder, while this man's articles carry the numeral "II", and the two men's Wikidata items are likewise separate. {cite:wikipedia-omer-vrioni-ii-sq} {cite:wikipedia-omer-vrioni-ii-en} {cite:wikidata-omer-vrioni-ii}
+## Peringatan nama
+Catatan ini membedakan Omar Freioni "II" (1839-1928) dari kakek dan pembawanya bernama Omar Freioni (meninggal 1828), komandan Ottoman yang bertempur dalam Perang Kemerdekaan Yunani di Alamana, Gravia, dan pengepungan Messolonghi: artikel yang diterbitkan dengan nama "Omar Freionni" saja di Wikipedia bahasa Albania dan Turki termasuk yang terbesar, sementara artikel pria tersebut memuat nomor "kedua"-nya, dan dua elemen Wikidata terpisah untuk kedua pria tersebut juga terpisah. {cite:wikipedia-omer-vrioni-ii-sq} {cite:wikipedia-omer-vrioni-ii-en} {cite:wikidata-omer-vrioni-ii}
 
-## Family and early life
-Omer Vrioni belonged to the House of Vrioni; the Albanian article names him a son of Kahreman Pasha Vrioni and of Gjylje Hanëm of Neim Bey Alizoti, and Wikidata gives his residence as Fier (Mallakastër). {cite:wikipedia-omer-vrioni-ii-sq} {cite:wikidata-omer-vrioni-ii}
+## Kehidupan Awal dan Keluarga
+Omar Freioni berasal dari Wangsa Freionni, putra Kahraman Pasha Freionni dan Giulieh Hanem, putri Naeem Bey Alizoti, seperti yang disebutkan dalam artikel Albania, dan Wikidata mengaitkannya dengan tanah air Vier (Mellokastra). {cite:wikipedia-omer-vrioni-ii-sq} {cite:wikidata-omer-vrioni-ii}
 
-In his early years he served as a chamberlain (kamerlan) of Sultan Abdülaziz. {cite:wikipedia-omer-vrioni-ii-sq}
+Pada masa mudanya, ia menjabat sebagai chamberlain (camerlan) untuk Sultan Abdulaziz. {cite:wikipedia-omer-vrioni-ii-sq}
 
-## Fier: who founded it?
-All the sources tie Omer Vrioni and his house to the foundation and building of modern Fier, but they divide on whether the founder was Omer or his father, as in the legend of the town's foundation: the English, Turkish and French articles say he founded Fier in 1864 "together with his son Kahreman Pasha Vrioni" — while dating that same Kahreman 1889–1955, which is impossible for a co-founder of 1864 — whereas the Albanian article makes his father Kahreman Pasha the founder in the 1860s and credits Omer with developing and rebuilding the town to a modern plan in 1877 and building its konak, mosque, hammam and workshop; the museum sets out both versions attributed, without a verdict. {cite:wikipedia-omer-vrioni-ii-en} {cite:wikipedia-omer-vrioni-ii-fr} {cite:wikipedia-omer-vrioni-ii-sq}
+## Feyer: Siapa yang mendirikan kota ini?
+Sumber-sumber sepakat tentang hubungan Omar Feruni dan rumahnya dengan pendirian dan perkembangan Fier modern, tetapi berbeda dalam mengaitkan pendirian dengan dirinya atau ayahnya, seperti dalam legenda pendirian kota ini: artikel Inggris, Turki, dan Prancis mengatakan ia mendirikannya pada tahun 1864 bersama putranya Kahraman Pasha Freuni—meskipun mereka juga mencatat tanggal putra Kahraman sebagai 1889-1955, yang tidak mungkin bagi mereka yang berpartisipasi dalam pendirian pada tahun 1864—sementara artikel Albania menyatakan bahwa pendirinya adalah ayahnya Kahraman Pasha pada tahun 1860-an, dan bahwa Omar mengembangkan kota dan membangunnya kembali dengan rencana modern pada tahun 1877, lalu membangun konsulat, masjid, pemandian, dan bengkel di sana. Museum menampilkan kedua catatan tersebut secara tidak mungkin. {cite:wikipedia-omer-vrioni-ii-en} {cite:wikipedia-omer-vrioni-ii-fr} {cite:wikipedia-omer-vrioni-ii-sq}
 
-## The League of Prizren and arrest
-Omer Vrioni took part in the League of Prizren of 1878, signed the Andrássy memorandum, and pledged 3,000 armed men for the country's defence. {cite:wikipedia-omer-vrioni-ii-sq}
+## Liga Prizren dan Penangkapan
+Omar Freioni berpartisipasi dalam Liga Prizren pada tahun 1878, menandatangani Memorandum Andrásy dan berjanji akan menyediakan tiga ribu orang bersenjata untuk mempertahankan negara. {cite:wikipedia-omer-vrioni-ii-sq}
 
-In 1882 he was arrested at Preveza and deported to the Dardanelles (Çanakkale); the Albanian article dates his detention at the Çanakkale fortress to November 1883. {cite:wikipedia-omer-vrioni-ii-en} {cite:wikipedia-omer-vrioni-ii-sq}
+Pada tahun 1882, ia ditangkap di Preveza dan diasingkan ke Dardanelles (Çanakkale); artikel Albania menyatakan bahwa ia ditahan di Kastil Çanakkale hingga November 1883. {cite:wikipedia-omer-vrioni-ii-en} {cite:wikipedia-omer-vrioni-ii-sq}
 
-## Schools and the eve of independence
-Omer Vrioni was among the financial contributors to the Albanian Normal School of Elbasan, opened on 1 December 1909; under his care Fier was drawn into the new network of roads and buildings, and the photographers of the Marubi and Kristo Shuli studios were received in the town. {cite:wikipedia-omer-vrioni-ii-sq}
+## Sekolah dan menjelang kemerdekaan
+Omar Freoni adalah salah satu penyumbang keuangan untuk Sekolah Reguler Albania di Elbasan, yang dibuka pada 1 Desember 1909. Selama masa jabatannya, Veyer memperkenalkan jaringan jalan dan bangunan baru, dan kota menyambut fotografer Marupi dan Christo Choli. {cite:wikipedia-omer-vrioni-ii-sq}
 
-On 25 November 1912 Ismail Qemali's caravan stopped for lunch at Omer Vrioni's konak in Fier on its way to Vlorë, where independence was declared three days later; his son Sami Bey Vrioni was among the delegates of the founding Vlorë Assembly, and after independence Omer supported Prince Wied against the Central Albania peasant uprising. {cite:wikipedia-omer-vrioni-ii-sq} {cite:wikipedia-omer-vrioni-ii-en}
+Pada 25 November 1912, karavan Ismail Kemal berhenti untuk makan siang di istana Omar Frionni di Fier dalam perjalanan ke Vłura untuk mendeklarasikan kemerdekaan Albania tiga hari kemudian. Putranya, Sami Bek Fryoni, adalah delegasi dari Asosiasi pendiri Vlırı. Setelah kemerdekaan, Omar mendukung Pangeran Fid melawan revolusi Albania Tengah. {cite:wikipedia-omer-vrioni-ii-sq} {cite:wikipedia-omer-vrioni-ii-en}
 
-## The Regency Council and the Bektashi seat
-Omer Vrioni was elected a member of the Albanian High Council of Regency in December 1921 as representative of the Bektashi community — the Albanian article says he replaced Aqif Pasha Elbasani as representative of the Bektashi element, and the Turkish article likewise calls him representative of the Bektashi sect — and his seat is given to March 1922, the Albanian article dating his resignation to 3 October 1922 on the forming of Xhafer Ypi's second government, resigned in opposition to Ahmet Zogu; he was the oldest of the politicians who sat on that council. {cite:wikipedia-omer-vrioni-ii-en} {cite:wikipedia-omer-vrioni-ii-sq} {cite:wikipedia-omer-vrioni-ii-tr}
+## Dewan Pengawasan dan kursi Bektashi
+Omar Freyoni terpilih sebagai anggota Dewan Perwalian Albania pada Desember 1921 mewakili komunitas Bektashi — artikel Albania menyatakan ia menggantikan Akif Pasha Elbasani dalam mewakili unsur Bektash, dan pasal Turki menyatakan ia mewakili komunitas Bektashi — dan posisinya kosong hingga Maret 1922 (Albania mengingat pengunduran dirinya pada 3 Oktober 1922), menjadikannya politisi tertua yang duduk di dewan perwalian tersebut. {cite:wikipedia-omer-vrioni-ii-en} {cite:wikipedia-omer-vrioni-ii-sq} {cite:wikipedia-omer-vrioni-ii-tr}
 
-The French article alone also lists him as "Prime Minister of Albania: December 1921 – January 1922", an office no other article credits him with and which Wikidata's position statement does not carry; it is recorded here as the French article's claim only. {cite:wikipedia-omer-vrioni-ii-fr}
+Artikel Prancis saja mencantumkan posisinya sebagai "Perdana Menteri Albania: Desember 1921 – Januari 1922," yang tidak disebutkan dalam artikel lain dan tidak sesuai dengan pernyataan Wikidata tentang posisinya; di sini ia hanya dikaitkan dengan artikel Prancis saja. {cite:wikipedia-omer-vrioni-ii-fr}
 
-The sufi segment in his data rests on the Bektashi affiliation attested by those three independent sources (English, Albanian, Turkish) as set out above; no source names a Sunni law school for him. {cite:wikipedia-omer-vrioni-ii-en} {cite:wikipedia-omer-vrioni-ii-sq} {cite:wikipedia-omer-vrioni-ii-tr}
+Nilai klasifikasi Sufi dalam datanya didasarkan pada afiliasi Bestahhi, yang didokumentasikan oleh tiga sertifikat independen (Inggris, Albania, dan Turki), seperti yang telah dijelaskannya, dan tidak ada sumber dengan yurisprudensi Sunni yang disebutkan. {cite:wikipedia-omer-vrioni-ii-en} {cite:wikipedia-omer-vrioni-ii-sq} {cite:wikipedia-omer-vrioni-ii-tr}
 
 ## Death
-Omer Vrioni died in 1928; the Albanian article places his death at Fier. {cite:wikipedia-omer-vrioni-ii-sq} {cite:wikipedia-omer-vrioni-ii-en}
+Omar Freuni meninggal pada tahun 1928, dan artikel Albania menyebutkan tempat kematiannya di Vier. {cite:wikipedia-omer-vrioni-ii-sq} {cite:wikipedia-omer-vrioni-ii-en}
 
-## References
-- English Wikipedia article on Omer Vrioni II (revision 1359543421); Albanian Wikipedia article "Omer pashë Vrioni II" (revision 2995398); Turkish Wikipedia article (revision 36547947); French Wikipedia article (revision 209172341); Wikidata item Q719844.
-- Recorded conflicts: the founding of Fier and the direction of Omer's descent from Kahreman (see the section above); the end of his Regency membership (March 1922 against October 1922); the premiership of 1921–22 in the French article alone. Disambiguation: the Albanian and Turkish articles under the plain name "Omer Vrioni" belong to the elder (d. 1828).
+## Referensi
+- Artikel Wikipedia bahasa Inggris tentang Omar Freioni II (ulasan 1359543421); artikel Wikipedia bahasa Albania "Omar Pasha Freioni II" (ulasan 2995398); artikel Wikipedia Turki (ulasan 36547947); artikel Wikipedia Prancis (ulasan 209172341); elemen Wikidata Q719844.
+- Sengketa yang tercatat: pendirian garis keturunan Vier dan Omar dari Kahraman (lihat paragraf di atas); akhir keanggotaan Dewan Regency (Maret 1922 versus Oktober 1922); masa jabatan perdana menteri 1921-1922 hanya di Prancis. Perbedaan dari kakek: artikel Albania dan Turki dengan nama "Omar Freionni" hanya milik yang tertua (meninggal 1828).

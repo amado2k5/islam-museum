@@ -2,20 +2,21 @@
 id: person/prajogo-pangestu
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/prajogo-pangestu.md}
 ---
 
 ## Summary
 
-Prajogo Pangestu (born Phang Djoen Phen, 13 May 1944) is an Indonesian billionaire businessman and philanthropist of Hakka Chinese descent, founder of the Barito Pacific Group, which works in forestry, petrochemicals, oil and gas, coal, gold mining and geothermal energy, and whom Forbes counts the wealthiest person in Southeast Asia {cite:wikipedia-prajogo-pangestu-en} {cite:wikipedia-prajogo-pangestu-zh}.
+Prajugo Bangistu (lahir dengan nama Fang Dguin Fen, 13 Mei 1944) adalah seorang miliarder, pengusaha, dan dermawan Indonesia yang berasal dari Hakka Tionghoa. Ia adalah pendiri Pareto Pacific Group, yang beroperasi di bidang kehutanan, petrokimia, minyak, gas, batu bara, pertambangan emas, dan energi panas bumi. Forbes menganggapnya sebagai orang terkaya di Asia Tenggara {cite:wikipedia-prajogo-pangestu-en} {cite:wikipedia-prajogo-pangestu-zh}.
 
-## Life
+## Kehidupannya
 
-Pangestu was born on 13 May 1944 in Bengkayang, West Kalimantan, into a Hakka family from Guangdong — the Chinese article names the ancestral home as Shanwei — attended Chinese schools in Indonesia, and moved to Jakarta in 1965 {cite:wikipedia-prajogo-pangestu-en} {cite:wikipedia-prajogo-pangestu-zh}.
+Bangistu lahir pada 13 Mei 1944 di Bangkayang, Kalimantan Barat, dalam keluarga Haka Guangdong — artikel Tionghoa menyebut tanah leluhur Shanui — dan belajar di sekolah-sekolah Tionghoa di Indonesia sebelum pindah ke Jakarta pada tahun 1965 {cite:wikipedia-prajogo-pangestu-en} {cite:wikipedia-prajogo-pangestu-zh}.
 
-## Work
+## Karya-karyanya
 
-In 1970 Pangestu joined Burhan Uray's timber company, the Djajanti Group, and became general manager of PT Nusantara in 1976; he left in 1977 to start his own business {cite:wikipedia-prajogo-pangestu-en} {cite:wikipedia-prajogo-pangestu-zh}. His PT Barito Pacific Timber was the largest company listed on the Jakarta Stock Exchange in 1993, and the group rebranded as Barito Pacific in 2007 as it diversified into petrochemicals through Chandra Asri and geothermal energy through Star Energy; in March 2022 his Singapore-based Green Era bought BCPG's 33.33 percent of Star Energy for $440 million, giving him full control {cite:wikipedia-prajogo-pangestu-en} {cite:wikipedia-prajogo-pangestu-zh}. President Joko Widodo awarded him the Bintang Jasa Utama on 13 August 2019, and with his wife he founded the Bakti Barito Foundation, the group's philanthropy arm for environmental, social, educational and community programmes {cite:wikipedia-prajogo-pangestu-id}. No prose text read for this record names a faith for Pangestu himself — the only namings are conflicting biodata and list filings (Christian in one profile, Confucian in a Wikipedia list), which settle nothing — so his faith is recorded as unknown {cite:wikipedia-prajogo-pangestu-en} {cite:wikipedia-prajogo-pangestu-id} {cite:wikipedia-prajogo-pangestu-zh} {cite:wikidata-prajogo-pangestu}.
+Pada tahun 1970, Pangisto bergabung dengan Burhan Urai Wood Company, Grup Djajanti, dan menjadi Manajer Umum Nusantara pada tahun 1976; ia meninggalkan perusahaan tersebut pada tahun 1977 untuk memulai bisnisnya sendiri {cite:wikipedia-prajogo-pangestu-en} {cite:wikipedia-prajogo-pangestu-zh}. Perusahaannya, Pareto Pacific Timber, menjadi perusahaan terbesar yang terdaftar di Bursa Efek Jakarta pada tahun 1993, dan grup ini berganti nama menjadi Pareto Pacific pada tahun 2007, mendiversifikasi ke petrokimia melalui Chandra Asri dan energi panas bumi melalui Star Energy; pada Maret 2022, perusahaannya di Singapura, Green Era, membeli saham BCBG sebesar 33,33 persen di Star Energy seharga $440 juta, sehingga memperoleh kendali penuh {cite:wikipedia-prajogo-pangestu-en} {cite:wikipedia-prajogo-pangestu-zh}. Presiden Joko Widodo menganugerahkan Ordo Bintang Layanan Utama kepadanya pada 13 Agustus 2019, dan bersama istrinya, ia mendirikan Pakti Barreto Foundation, cabang amal dari kelompok tersebut untuk program lingkungan, sosial, pendidikan, dan komunitas {cite:wikipedia-prajogo-pangestu-id}. Tidak ada teks yang banyak dibacakan dalam catatan ini yang menyebutkan agama Pangisto sendiri — satu-satunya label adalah pengenal dan daftar yang bertentangan (Kristen dalam profil saya, Konfusianisme dalam daftar Wikipedia) yang tidak menyelesaikan apa pun — sehingga catatan agamanya tidak diketahui {cite:wikipedia-prajogo-pangestu-en} {cite:wikipedia-prajogo-pangestu-id} {cite:wikipedia-prajogo-pangestu-zh} {cite:wikidata-prajogo-pangestu}.
 
 ## Sources
 

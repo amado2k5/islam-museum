@@ -1,16 +1,16 @@
 ---
 id: person/nowroz-khan
 lang: en
-source_lang: fr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/person/nowroz-khan.md}
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/nowroz-khan.md}
 ---
 
-Nawab Nauroz (Nowroz) Khan — Dada Nowroz, "grandfather Nowroz," to the Baloch — was the chief of the Zarakzai (Zehri) tribe of Jhalawan, in the Kalat Khanate, and the leader of the Baloch insurgency of 1958–60. His year of birth is not known with certainty: the beginning of the English article says "1868?", its text only indicates he was born somewhere in the 1860s or 1870s, and Wikidata lists 1874, the year listed in its archives. What is certain is that in 1958, he was an old man, the most important tribal figure in his country, leading a mostly nomadic people in the mountains of Jhalawan. {cite:wikipedia-nowroz-khan-en} {cite:wikidata-nowroz-khan}
+Nawab Nowruz (Nowruz) Khan — Dada Nowruz, "leluhur Nowruz" dari suku Baloch — adalah pemimpin suku Zarzakzai (Zuhri) di Jahalwan di Khanat Kalat, dan pemimpin pemberontakan Baloch pada tahun 1958–60. Tahun kelahirannya yang pasti tidak diketahui: awal artikel dalam bahasa Inggris mengatakan "1868?", dan teksnya hanya menunjukkan bahwa ia lahir pada tahun 1860-an atau 1870-an, dan Wikidata mencantumkan 1874, tahun yang tercantum dalam arsipnya. Yang pasti adalah bahwa pada tahun 1958, ia adalah seorang pria tua, tokoh suku terpenting di negaranya, memimpin masyarakat yang sebagian besar nomaden di Pegunungan Jahalwan. {cite:wikipedia-nowroz-khan-en} {cite:wikidata-nowroz-khan}
 
-His rise stemmed from the grievances left by Kalat's accession to Pakistan in 1948 and the dissolution of the Baloch states into the Single Unit of West Pakistan in 1955. When the Pakistani government arrested the Khan of Kalat, Ahmad Yar Khan, in October 1958, Nowroz Khan distanced himself. His group engaged in several fierce skirmishes with the forces led by Lieutenant Colonel Tikka Khan. {cite:wikipedia-nowroz-khan-en}
+Kenaikannya berasal dari keluhan yang ditinggalkan oleh aneksasi Kalat ke Pakistan pada tahun 1948 dan pembubaran negara-negara Baloch menjadi Pakistan Barat yang bersatu pada tahun 1955. Ketika pemerintah Pakistan menangkap Khan Kalat Ahmad Yar Khan pada Oktober 1958, Nawroz Khan mundur. Kelompoknya terlibat dalam beberapa bentrokan sengit dengan pasukan yang dipimpin oleh Letnan Kolonel Teka Khan. {cite:wikipedia-nowroz-khan-en}
 
-The end of the insurgency is the story Balochistan remembers. Tikka Khan sent Nowroz a copy of the Quran, asking him to negotiate a truce for the sake of the Quran, and Nowroz agreed to surrender on May 15, 1959, in exchange for amnesty. When he came down from the hills, he was arrested, accompanied by about 150 of his supporters, including his sons and nephews. On July 15, 1960, seven of the leaders were hanged in Hyderabad prison. Nowroz himself was spared execution because of his age; he died in Kohlu prison in 1964. {cite:wikipedia-nowroz-khan-en} {cite:wikidata-nowroz-khan}
+Akhir dari pemberontakan adalah kisah yang diingat oleh Balochistan. Tika Khan mengirimkan salinan Al-Quran kepada Nowruz, memintanya untuk bernegosiasi gencatan senjata untuk Al-Qur'an, dan Nawroz setuju untuk menyerah pada 15 Mei 1959, sebagai imbalan atas amnesti. Ketika ia turun dari pegunungan, ia ditangkap bersama sekitar 150 pendukungnya, termasuk putra dan keponakannya. Pada 15 Juli 1960, tujuh pemimpin digantung di penjara Hyderabad. Nawroz sendiri lolos dari eksekusi karena usianya; ia meninggal di penjara Kohlu pada tahun 1964. {cite:wikipedia-nowroz-khan-en} {cite:wikidata-nowroz-khan}
 
 ## Sources
 - {cite:wikipedia-nowroz-khan-en}

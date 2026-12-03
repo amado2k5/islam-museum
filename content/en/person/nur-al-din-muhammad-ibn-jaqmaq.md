@@ -2,10 +2,11 @@
 id: person/nur-al-din-muhammad-ibn-jaqmaq
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/nur-al-din-muhammad-ibn-jaqmaq.md}
 ---
 ## Overview
-Nur al-Din Abu'l-Ma'ali Muhammad, son of Sultan al-Zahir Jaqmaq; born in Rajab 816, he read the Qur'an and gave himself to learning, memorising books and excelling quickly, keeping close to Shaykh Sa'd al-Din Ibn al-Dayri before the judgeship and studying under al-Kafiyaji among others — a lover of knowledge and of scholars. {cite:shadharat-dhahab p. 261}
+Nur al-Din Abu al-Ma'ali Muhammad, putra Sultan al-Zahir Jaqmaq; lahir pada Rajab 816, ia membaca Al-Qur'an dan mendedikasikan diri untuk belajar, menghafal buku, dan cepat berprestasi, menjaga kedekatannya dengan Sheikh Saad al-Din ibn al-Diri di hadapan penguasa dan belajar di bawah bimbingan al-Kayviaji dan lainnya—seorang pecinta ilmu pengetahuan dan ulama. {cite:shadharat-dhahab p. 261}
 
-## His death
-He held the emirate shortly after his father's accession, sitting at the head of the left wing; consumption struck him, and he died of a bowel complaint in Cairo on Sunday night 12 Dhu'l-Hijja 847. {cite:shadharat-dhahab p. 261}
+## Kematiannya
+Ia mengambil alih emirat tak lama setelah ayahnya naik tahta, duduk di kepala sayap kiri; ia tertular tuberkulosis dan meninggal karena masalah usus di Kairo pada malam Minggu, 12 Dhu al-Jijah 847. {cite:shadharat-dhahab p. 261}

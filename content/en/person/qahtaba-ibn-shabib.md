@@ -2,13 +2,14 @@
 id: person/qahtaba-ibn-shabib
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/qahtaba-ibn-shabib.md}
 ---
 
 ## Overview
-Qahtaba ibn Shabib al-Ta'i. al-Tabari mentions his death in 132 AH. {cite:tabari-tarikh-abu-al-fadl j.7 p.412}
+Qahtabah ibn Shabib al-. Al-Tabari menyebutkan kematiannya pada tahun 132 H. {cite:tabari-tarikh-abu-al-fadl j.7 p.412}
 
-The museum's data contain nothing beyond this; his biography needs an additional source.
+Data museum tidak melampaui itu; biografinya membutuhkan sumber tambahan.
 
 ## In al-Dinawari
-[[person/abu-hanifa-al-dinawari|Al-Dinawari]] says Qahtaba was among those who met Abu Muslim in the prison at Wasit, and the second man in Khurasan to wear black. {cite:akhbar-tiwal-amir p. 337} {cite:akhbar-tiwal-amir p. 339} He then marched west: Tus, Jurjan, Rayy, Isfahan, Nihawand and Hulwan. {cite:akhbar-tiwal-amir p. 364} He camped between Baghdad and al-Anbar before Baghdad was built, when it was a village with a monthly market. {cite:akhbar-tiwal-amir p. 368} Facing Ibn Hubayra on the Euphrates, he ordered the horses into the water with himself in front, and disappeared; some people claim his horse plunged and he drowned. {cite:akhbar-tiwal-amir p. 369}
+[[person/abu-hanifa-al-dinawari|Al-Danawari]] Ia mengatakan bahwa Al-Qahtabi termasuk di antara mereka yang bertemu Abu Muslim di penjara Wasit dan merupakan orang kedua di Khorasan yang mengenakan pakaian hitam. {cite:akhbar-tiwal-amir p. 337} {cite:akhbar-tiwal-amir p. 339} Kemudian ia melakukan perjalanan ke barat: Tus, Gorjan, Rey, Isfahan, Nihavand, dan Hlon. {cite:akhbar-tiwal-amir p. 364} Ia biasa berkemah di antara Baghdad dan Anbar sebelum Baghdad dibangun, ketika Baghdad masih merupakan desa dengan pasar bulanan. {cite:akhbar-tiwal-amir p. 368} Di depan Ibn Hubayra di Sungai Efrat, ia memerintahkan kuda-kuda itu turun ke air saat ia berada di garis depan, lalu menghilang; beberapa orang mengklaim kudanya jatuh dan tenggelam. {cite:akhbar-tiwal-amir p. 369}

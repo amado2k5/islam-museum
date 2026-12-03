@@ -2,39 +2,40 @@
 id: person/omar-al-qazabri
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/omar-al-qazabri.md}
 ---
 
-# Omar al-Qazabri
+# Omar Al-Qazabri
 
 ## Summary
 
-Omar al-Qazabri (born 4 August 1974) is a Moroccan reciter and imam, imam of the [[building/hassan-ii-mosque|Hassan II Mosque]] in Casablanca since Ramadan 2005 and preacher at the city's al-Nasim mosque. {cite:wikipedia-omar-al-qazabri-ar} {cite:wikidata-omar-al-qazabri}
+Omar Al-Qazabri (lahir 4 Agustus 1974) adalah seorang pembawa reciter dan imam dari Maroko, seorang imam [[building/hassan-ii-mosque|Masjid Hassan II]] di Casablanca sejak Ramadan 2005, dan pengkhotbah Masjid Al-Naseem di kota yang sama. {cite:wikipedia-omar-al-qazabri-ar} {cite:wikidata-omar-al-qazabri}
 
-## Early life
+## Asal Usul
 
-He learned the Qur'an as a boy from his father, Ahmad al-Qazabri, a scholar of [[place/marrakesh|Marrakesh]], completing it at eleven; in an interview with Iqraa TV he says his father left the greatest mark on his life. He took his secondary certificate in traditional education at the Ibn Yusuf school in Marrakesh. {cite:wikipedia-omar-al-qazabri-ar}
+Ia menerima Al-Qur'an sejak usia muda dari ayahnya Ahmad Al-Qazabari, salah satu ulama [[place/marrakesh|Marrakech]], dan menyelesaikannya pada usia sebelas tahun, dan dalam sebuah wawancara dengan saluran Iqra, ia mengatakan bahwa ayahnya meninggalkan dampak terbesar dalam hidupnya. Ia memperoleh pendidikan menengah dalam pendidikan tradisional dari Sekolah Ibn Yusuf di Marrakech. {cite:wikipedia-omar-al-qazabri-ar}
 
-## In Saudi Arabia
+## Di Arab Saudi
 
-After his father's death he went to Saudi Arabia at the invitation of Abd al-Rahman Nasif, owner of one of the largest private libraries in [[place/jeddah|Jeddah]], who had heard him recite in Casablanca and hosted him for five years. He attended classes at the Islamic Institute in Mecca in 1997, led the dawn prayer at the al-Mi'mar mosque in Jeddah and taught tajwid, the readings and tafsir, led the evening prayers and tarawih at the al-Jami'a mosque, and read with teachers including Mahmud Isma'il of al-Azhar and the Mauritanian Shaykh al-Fah. {cite:wikipedia-omar-al-qazabri-ar}
+Setelah ayahnya meninggal, ia melakukan perjalanan ke Arab Saudi atas undangan Abdulrahman Naseef, pemilik salah satu perpustakaan swasta terbesar di [[place/jeddah|Jeddah]], yang mendengarnya membaca di Casablanca, mengaguminya, dan menjamu selama lima tahun. Ia mengikuti kelas di Institut Islam di Mekah pada tahun 1997, memimpin shalat subuh di Masjid Al-Ma'mar di Jeddah, memberikan pelajaran Tajweed, pembacaan Al-Qur'an, dan tafsir. Ia memimpin shalat Maghrib, Isha, dan Taraweeh di masjid universitas, serta belajar di bawah para sheikh termasuk Mahmoud Ismail, seorang ulama dari Al-Azhar, dan sheikh Mauritania yang terkemuka. {cite:wikipedia-omar-al-qazabri-ar}
 
-## Back in Morocco
+## Kembali ke Maroko
 
-On his return he preached and led prayers at the Bab al-Rayyan mosque in Casablanca's Ulfa district, where worshippers filled the mosque and the surrounding streets. After the Casablanca bombings of 16 May 2003 he was asked to stop leading prayers there, and the following year he was invited to lead prayers at the Ibn Baz mosque in Mecca. {cite:wikipedia-omar-al-qazabri-ar}
+Ia kembali dan mengambil peran sebagai pengkhotbah dan imam di Masjid Bab Al-Rayan di lingkungan Al-Ulfa, Casablanca, di mana shalatnya memenuhi masjid dan jalan-jalan sekitarnya. Setelah bom Casablanca pada 16 Mei 2003, ia diminta untuk berhenti memimpin shalat di sana, dan tahun berikutnya ia diundang memimpin Masjid Ibn Baz di Mekah. {cite:wikipedia-omar-al-qazabri-ar}
 
-About three months after his marriage a representative of Morocco's Ministry of Awqaf told him he had been chosen as imam of the Hassan II Mosque, and he began there in Ramadan 2005. He also completed the ten readings in Cairo with Ahmad Isa al-Ma'sarawi, head of Egypt's Quran recitation authority. {cite:wikipedia-omar-al-qazabri-ar}
+Sekitar tiga bulan setelah menikah, seorang perwakilan dari Kementerian Wakaf Maroko menghubunginya untuk memberitahukan pemilihannya memimpin Masjid Hassan II, sehingga ia mulai memimpin di sana pada Ramadan 2005. Ia juga mengadakan kursus di Kairo di mana ia menyelesaikan sepuluh bacaan di bawah Ahmed Issa Al-Masrawi, sheikh pusat bacaan Mesir. {cite:wikipedia-omar-al-qazabri-ar}
 
-## In Europe
+## Di Eropa
 
-With the Hassan II Foundation for Moroccans Abroad he travelled to Germany to open a mosque at Offenbach near Frankfurt, and then spent some twenty days in France, opening a conference on [[person/muhammad|the Prophet]] and giving a lecture titled 'His character was the Qur'an'. {cite:wikipedia-omar-al-qazabri-ar}
+Ia melakukan perjalanan ke Jerman di bawah naungan Hassan II Foundation for Moroccans Residing Abroad untuk membuka masjid di Offenbach dekat Frankfurt, kemudian ke Prancis selama sekitar dua puluh hari, di mana ia mengadakan konferensi tentang [[person/muhammad|Sang Nabi]] Ia menyampaikan kuliah berjudul "Al-Qur'an Adalah Ciptaan-Nya." {cite:wikipedia-omar-al-qazabri-ar}
 
 ## Footprint
 
-Wikidata listed articles on him in two Wikipedia editions (Arabic and Urdu) on 6 November 2026. {cite:wikidata-omar-al-qazabri}
+Ia memiliki dua artikel Wikipedia (Arab dan Urdu) menurut Wikidata pada 6 November 2026. {cite:wikidata-omar-al-qazabri}
 
-## References
+## Referensi
 
-- Arabic Wikipedia article, revision of 5 November 2026. {cite:wikipedia-omar-al-qazabri-ar}
+- Artikel Wikipedia Arab, ditinjau 5 November 2026. {cite:wikipedia-omar-al-qazabri-ar}
 
-- Wikidata item Q12228390. {cite:wikidata-omar-al-qazabri}
+- Elemen Wikidata Q12228390. {cite:wikidata-omar-al-qazabri}

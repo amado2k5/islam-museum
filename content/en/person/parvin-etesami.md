@@ -2,25 +2,26 @@
 id: person/parvin-etesami
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/parvin-etesami.md}
 ---
 
-# Parvin E'tesami
+# Parvin Etesami
 
-Parvin E'tesami (1907–1941), born Rakhshandeh E'tesami, was an Iranian poet counted the most famous woman poet of Iran, whose short life produced a Divan that holds a permanent place in Persian literature. {cite:wikipedia-parvin-etesami-en}{cite:wikipedia-parvin-etesami-fa}
+Parvin E'tesami (1907–1941), yang nama aslinya adalah Rakhshandeh E'tesami, adalah seorang penyair Iran yang dianggap sebagai salah satu penyair paling terkenal di Iran. Ia meninggalkan sebuah kumpulan singkat yang tetap memiliki tempat abadi dalam sastra Persia. {cite:wikipedia-parvin-etesami-fa}{cite:wikipedia-parvin-etesami-en}
 
 ## Life
 
-She was born at Tabriz on 16 March 1907 — the English article gives 17 March, a split the museum's record discloses — daughter of the journalist and man of letters Yussef E'tesami, and grew up in Tehran, trained by her father in Arabic and classical Persian literature. She graduated from the Iran Bethel school in 1924, declined an invitation to tutor the Pahlavi queen, and in 1934 married a cousin of her father, a marriage dissolved after ten weeks. She declined a state medal in 1936 and worked for some months at the library of Tehran's Teacher Training College before dying of typhoid fever at Tehran on 4 April 1941 — Iranica and Wikidata give 5 April — and was buried beside her father at Qom. {cite:wikipedia-parvin-etesami-en}{cite:iranica-parvin-etesami}
+Dia lahir di Tabriz pada 16 Maret 1907 — dan artikel bahasa Inggris menyebutkan 17 Maret, perbedaan yang tercatat dalam catatan museum — dia adalah putri jurnalis dan penulis Yousef E'tesami, dibesarkan di Teheran, dan belajar sastra Arab serta Persia klasik dari ayahnya. Dia lulus dari Sekolah Iran Beit El pada tahun 1924, menolak undangan untuk mengajar ratu istana Pahlavi, dan pada tahun 1934 menikah dengan sepupu ayahnya dan berpisah setelah sepuluh minggu. Dia menolak medali resmi pada tahun 1936, bekerja berbulan-bulan di perpustakaan Rumah Guru di Teheran, lalu meninggal karena demam tifoid di Teheran pada 4 April 1941 — Iranica dan Wikidata menyediakan 5 April — dan dimakamkan di samping ayahnya di Qom. {cite:wikipedia-parvin-etesami-fa}{cite:iranica-parvin-etesami}
 
-## Poetry
+## Rambutnya
 
-Her Divan, first published in 1935 with an introduction by Mohammad-Taqi Bahar and enlarged after her death to 209 compositions and 5,606 distiches, follows classical forms. Its largest share is the monazara, the debate poem, alongside fables and anecdotes in which animals, objects and abstractions argue over ethics, knowledge, social justice and the dignity of the poor; "Safar-e ashk" (Journey of a tear) is counted among the finest Persian lyrics. {cite:wikipedia-parvin-etesami-en}{cite:iranica-parvin-etesami}
+Kumpulan puisinya pertama kali diterbitkan pada tahun 1935 dengan pengantar oleh Muhammad Taqi Bahar, dan kemudian diterbitkan dalam versi yang diperluas setelah kematiannya dengan 209 puisi dan 5.606 bait dalam bentuk klasik. Bab terbesarnya adalah puisi 'Debat' dan kisah simbolik, di mana hewan, benda, dan objek abstrak berdialog tentang etika, ilmu pengetahuan, keadilan sosial, dan martabat orang miskin; puisinya 'Safar Ashk' (Perjalanan Air Mata) dianggap sebagai salah satu puisi cinta Persia terbaik. {cite:wikipedia-parvin-etesami-fa}{cite:iranica-parvin-etesami}
 
-## Affiliation
+## Memiliki
 
-Her affiliation is recorded as unknown. Neither Wikipedia article states her religion, Iranica's entry names no affiliation, and Wikidata carries no religion value; the religious and moral themes of the verse are repertoire, not attestation. {cite:wikipedia-parvin-etesami-en}{cite:wikipedia-parvin-etesami-fa}{cite:iranica-parvin-etesami}{cite:wikidata-parvin-etesami}
+Catatan afiliasinya tidak diketahui. Sebuah artikel Wikipedia tidak menyebutkan agamanya, entri Iranica tidak menyebutkan afiliasi apapun, dan Wikidata tidak memiliki nilai bagi agama; dan isi keagamaan serta moral dalam puisinya adalah produk sastra, bukan kesaksian. {cite:wikipedia-parvin-etesami-en}{cite:wikipedia-parvin-etesami-fa}{cite:iranica-parvin-etesami}{cite:wikidata-parvin-etesami}
 
 ## Sources
 
-This entry is built from the cited source records in the museum's source registry (data/source/). Facts are stated only as the cited sources give them; where a source is silent, the entry is silent.
+Artikel ini didasarkan pada catatan sumber yang dikutip dalam catatan sumber museum (data/sumber/). Fakta hanya disebutkan sebagai sumber yang dikutip; jika sumber tidak disebutkan, artikel tetap diam.

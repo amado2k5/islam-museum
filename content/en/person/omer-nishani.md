@@ -2,42 +2,41 @@
 id: person/omer-nishani
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/omer-nishani.md}
 ---
-## Overview
-Omer Nishani (5 February 1887 – 26 May 1954) was an Albanian medical doctor and political figure: foreign minister of the People's Republic of Albania from October 1944 to March 1946 and first Chairman of the Presidium of the People's Assembly — thereby the country's first head of state — from 16 March 1946 to 1 August 1953, a post he held without membership of the ruling Party of Labour. {cite:wikipedia-omer-nishani-ar} {cite:wikipedia-omer-nishani-en}
+## Ringkasan
+Omar Nishani (5 Februari 1887 – 26 Mei 1954) adalah seorang dokter dan politisi Albania yang memainkan peran besar dalam perjuangan melawan Raja Ahmet Zogu dan kemudian dalam perjuangan melawan pendudukan fasis. Ia menjabat sebagai Menteri Luar Negeri Republik Rakyat Albania dari Oktober 1944 hingga Maret 1946, kemudian sebagai Ketua Presidium Majelis Rakyat dari 16 Maret 1946 hingga 1 Agustus 1953. Ia adalah kepala negara pertama Republik Rakyat Albania tanpa menjadi anggota Partai Buruh yang berkuasa. {cite:wikipedia-omer-nishani-ar} {cite:wikipedia-omer-nishani-en}
 
-His career ran through three struggles: against Ahmet Zogu (later King Zog) in the 1920s and 1930s, against the fascist occupation in 1942–44, and in the building of the post-war republic. {cite:wikipedia-omer-nishani-en}
+## Asal Usul dan Kedokteran
+Nishani lahir di Gironkaster, provinsi Yanina di Ottoman, dan saudaranya Bisu adalah seorang guru yang menganggap Anwar Khoja muda sebagai salah satu muridnya. {cite:wikipedia-omer-nishani-en}
 
-## Early life and medicine
-Nishani was born in Gjirokastër in the Janina Vilayet of the Ottoman Empire; his brother Beso was a teacher whose pupils included the young Enver Hoxha, also a Gjirokastër native. {cite:wikipedia-omer-nishani-en}
+Ia belajar kedokteran di Istanbul dan lulus tanpa menjalankan satu profesi pun: ia bekerja sebagai dokter di Wina, dan dari tahun 1915 hingga 1918 sebagai dokter kota di Balsh, kemudian di Rumah Sakit Tirana sejak 1920, dan kemudian sebagai dokter untuk pemerintah kota Durrës pada tahun 1923-1924. Setelah dinas militer, ia bertugas sebagai dokter di batalion Gürokäster dan di Flora pada tahun 1914, serta dikirim ke klinik di Wina. {cite:wikipedia-omer-nishani-en} {cite:wikipedia-omer-nishani-sq}
 
-He studied medicine in Istanbul, graduating but not practising it as his sole profession: he worked as a physician in Vienna, as municipal physician at Ballsh from 1915 to 1918, at the Tirana hospital from 1920, and as physician to the Durrës municipality in 1923–24, after wartime service as battalion physician at Gjirokastër and Vlorë in 1914 and a government posting to the Vienna clinics. {cite:wikipedia-omer-nishani-en} {cite:wikipedia-omer-nishani-sq}
+## Melawan Zogo: Revolusi dan Pengasingan
+Pada awal 1924, ia ikut serta dalam upaya pembunuhan terhadap Ahmed Zogu di parlemen, ditangkap selama dua minggu, lalu mendukung Revolusi Juni yang dipimpin Van Noy, yang menggulingkan rezim konservatif. Ia ikut serta dalam persidangan Zogo secara in absentia; ketika pemerintahan runtuh pada Desember 1924, ia melarikan diri ke luar negeri. {cite:wikipedia-omer-nishani-en} {cite:wikipedia-omer-nishani-sq}
 
-## Against Zog: revolution and exile
-In early 1924 he took part in an assassination attempt on Ahmet Zogu in parliament and was imprisoned for two weeks; he then supported Fan S. Noli's June Revolution, which overthrew the conservative order backed by Zogu, and sat in the trial held against Zogu in absentia; when that government fell in December 1924 he fled abroad. {cite:wikipedia-omer-nishani-en} {cite:wikipedia-omer-nishani-sq}
+Pada tahun 1925, ia termasuk pendiri 'Konare' (Komite Revolusioner Nasional), organisasi yang menentang Zugu dan didukung oleh Komunis Internasional. Bersama komunis Albania Halim Jilo, ia mengelola surat kabar 'Liria Kompetara' (Kebebasan Nasional) di Jenewa dari tahun 1925 hingga 1932. Ia kemudian menetap di Wina dan menikah dengan seorang wanita Austria, Rozeveta von Völler, dijatuhi hukuman mati secara in absentia di Albania, dan menghabiskan tahun 1933-1939 dalam pengasingan politik di Zanti, Yunani. {cite:wikipedia-omer-nishani-en} {cite:wikipedia-omer-nishani-sq}
 
-In 1925 he co-founded KONARE, the anti-Zog, Comintern-backed National Revolutionary Committee, and ran its Geneva newspaper "Liria Kombëtare" (National Freedom) with the Albanian Communist Halim Xhelo from 1925 to 1932; he settled in Vienna, married the Austrian Rozvita von Woler, and was sentenced to death in absentia in Albania, spending 1933–1939 as a political emigrant on Zante in Greece. {cite:wikipedia-omer-nishani-en} {cite:wikipedia-omer-nishani-sq}
+## Kepulangan, Pendudukan, dan Perang Pembebasan
+Setelah invasi Italia ke Albania pada tahun 1939, ia kembali ke negara itu dan awalnya bergabung dengan Dewan Negara dalam Pemerintahan Kerjasama, langkah yang kemudian ia katakan kepada Enver Hoxha bahwa ia harus tinggal bersama istrinya dan mendukung istrinya, dan ia menyesalinya, menganggapnya sebagai kesalahan. Dalam percakapan yang sama, ia menambahkan bahwa ia bukan komunis tetapi tinggal bersama kaum komunis dan bekerja bersama mereka, sehingga ia menghormati mereka dan menghormatinya. {cite:wikipedia-omer-nishani-en}
 
-## Return, occupation and the liberation war
-After the Italian invasion of 1939 Nishani returned and at first joined the collaborationist government's Council of State; he told Hoxha afterwards that he had done so because he had nothing to live on and a wife to keep, that he regarded the involvement as a mistake, and — in the same conversation — that "I am not a communist, but I have lived and worked with them, I have respected them and they have respected me". {cite:wikipedia-omer-nishani-en}
+Ia bergabung dengan Gerakan Pembebasan Nasional saat didirikan pada September 1942, menjadi ketua Komite Tetap Dewan Umum Pembebasan Nasional pada September 1943, dan pada Konferensi Permet pada Mei 1944, ia menjadi presiden Dewan Pembebasan Nasional Anti-Fasis dan pejabat urusan luar negerinya. Ia bekerja di pegunungan bersama perlawanan hingga pembebasan negara. {cite:wikipedia-omer-nishani-en} {cite:wikipedia-omer-nishani-de}
 
-He joined the National Liberation Movement on its formation in September 1942, became Chairman of the Standing Committee of the National Liberation General Council in September 1943, and at the Congress of Përmet in May 1944 Chairman of the Anti-Fascist National Liberation Council in charge of foreign affairs, working in the mountains with the resistance until the country was liberated. {cite:wikipedia-omer-nishani-en} {cite:wikipedia-omer-nishani-de}
+## Kepala Negara
+Pada 11 Januari 1946, ia menjadi presiden Majelis Konstituante, yang pada 16 Maret menjadi Majelis Rakyat Republik Rakyat Albania, dan menjabat sebagai kepala negara hingga tahun 1953. Ia bukan anggota Partai Buruh yang berkuasa dan mewakili Albania dalam konsultasi Sekutu di Paris tahun 1947. {cite:wikipedia-omer-nishani-en} {cite:wikipedia-omer-nishani-de} {cite:wikipedia-omer-nishani-ar}
 
-## Head of state
-On 11 January 1946 he became Chairman of the Constituent Assembly, which on 16 March was transformed into the People's Assembly of the People's Republic of Albania, and he served as the first Chairman of its Presidium — the head of state — until 1953, though not a member of the ruling Party of Labour; in 1947 he represented Albania at an Allied consultation in Paris. {cite:wikipedia-omer-nishani-en} {cite:wikipedia-omer-nishani-de} {cite:wikipedia-omer-nishani-ar}
+Pada tahun 1952, saudaranya Basim ditangkap atas tuduhan 'propaganda melawan pemerintahan rakyat,' dan laporan pers pada masa itu menyatakan bahwa istrinya terpisah darinya dan ditempatkan di bawah tahanan rumah, dan Nishani sendiri hampir menjadi tahanan. {cite:wikipedia-omer-nishani-en}
 
-In 1952 his brother Besim was arrested for "propaganda against the people's government", and contemporary press reports said that his wife had been forced to leave the presidential palace to live under house arrest and that Nishani himself was virtually a prisoner. {cite:wikipedia-omer-nishani-en}
+## Pengunduran diri dan kematian
+Secara resmi, Nishani meminta pengunduran dirinya pada 24 Juli 1953 karena alasan kesehatan, dan artikel Arab menggambarkan hal itu dipaksakan kepadanya. Ia digantikan oleh Hakshi Lishi pada 1 Agustus. {cite:wikipedia-omer-nishani-en} {cite:wikipedia-omer-nishani-ar}
 
-## Resignation and death
-Officially, Nishani requested to resign on 24 July 1953 for health reasons — the Arabic article describes the resignation as forced — and he was succeeded by Haxhi Lleshi on 1 August. {cite:wikipedia-omer-nishani-en} {cite:wikipedia-omer-nishani-ar}
+Ia meninggal di Tirana pada 26 Mei 1954 — dan artikel berbahasa Albania secara tidak sengaja dicetak di bagian depan pada tahun 1956, sementara isinya, bersama sumber lain, sesuai dengan tahun 1954. {cite:wikipedia-omer-nishani-en} {cite:wikipedia-omer-nishani-sq} {cite:wikidata-omer-nishani}
 
-He died at Tirana on 26 May 1954; the Albanian article's lead misprints the year as 1956, while its body and every other source give 1954. {cite:wikipedia-omer-nishani-en} {cite:wikipedia-omer-nishani-sq} {cite:wikidata-omer-nishani}
+Adapun keadaan kematian, sumber memperdebatkannya, dan museum menyajikannya apa adanya tanpa putusan: menurut berkas dari Kementerian Dalam Negeri Albania, autopsi tersebut diakhiri sebagai bunuh diri, artikel Jerman menyebutkan ia bunuh diri pada tahun 1954, sementara artikel Albania menyatakan ia meninggal akibat dua peluru di dekat jantung, yang ia laporkan sebagai bunuh diri, dan kesaksian mengatakan ia dibunuh oleh putra sulungnya, Pisa; artikel Arab menyebutkan bahwa laporan selanjutnya menunjukkan ia ditembak. {cite:wikipedia-omer-nishani-en} {cite:wikipedia-omer-nishani-de} {cite:wikipedia-omer-nishani-sq} {cite:wikipedia-omer-nishani-ar}
 
-The circumstances of his death are reported in conflict, and the museum sets them out attributed, without a verdict: according to a dossier of the Albanian Ministry of Interior, the autopsy on his body concluded that he committed suicide, and the German article likewise gives suicide; the Albanian article reports two gunshot wounds near the heart, officially reported as suicide, against testimony that he was killed by the eldest son of M. Peza; the Arabic article notes that later reports indicate he was shot. {cite:wikipedia-omer-nishani-en} {cite:wikipedia-omer-nishani-de} {cite:wikipedia-omer-nishani-sq} {cite:wikipedia-omer-nishani-ar}
+Surat kabar "Zéri e Popolit" dan "Bashkemi" mengumumkan kematiannya secara singkat, mencatat penyakit serius. Pada 13 Oktober 1989, Rumah Sakit Gironkástür dinamai menurut namanya, dan pada tahun 1988, kumpulan artikel dan pidatonya berjudul "Untuk Albania Rakyat" diterbitkan. {cite:wikipedia-omer-nishani-sq} {cite:wikipedia-omer-nishani-en}
 
-The dailies "Zëri i Popullit" and "Bashkimi" announced his death very briefly, ascribing it to a grave illness; on 13 October 1989 the Gjirokastër hospital was named after him, and in 1988 a compilation of his articles and speeches from the socialist period was published under the title "Për Shqipërinë e popullit" (For the People's Albania). {cite:wikipedia-omer-nishani-sq} {cite:wikipedia-omer-nishani-en}
-
-## References
-- English Wikipedia article on Omer Nishani (revision 1379238549); Albanian Wikipedia article (revision 2858271); German Wikipedia article (revision 247250851); Arabic Wikipedia article «عمر النيشاني» (revision 76476949); Wikidata item Q560630.
-- Recorded conflicts: the death year in the Albanian article's lead (1956) against its body and all other sources (1954); the circumstances of his death, set out attributed above; the end of his Council of State service under the occupation (January 1944 in the Albanian article).
+## Referensi
+- Artikel Wikipedia bahasa Inggris tentang Omar Nishani (ulasan 1379238549); artikel Wikipedia bahasa Albania (ulasan 2858271); artikel Wikipedia Jerman (ulasan 247250851); artikel Wikipedia bahasa Arab "Omar Nishani" (ulasan 76476949); elemen Wikidata Q560630.
+- Sengketa yang tercatat: tahun kematian di awal pasal Albania (1956), penghilangan dari isi dan sumber lain (1954); keadaan kematian yang diperdebatkan seperti yang dijelaskan di atas; akhir masa tugasnya di Dewan Negara selama pendudukan (Januari 1944 dalam bahasa Albania, dan awal awal pemisahan dalam bahasa Inggris).

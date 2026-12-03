@@ -2,13 +2,14 @@
 id: person/qalender-celebi
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/qalender-celebi.md}
 ---
-## Summary
-Qalender Çelebi, leader of the rising in Konya and Maraş under [[person/sulayman-al-qanuni|Süleyman]] {cite:dawlat-uthmaniyya-salabi p. 200-201}.
+## Ringkasan
+Qalandar Çelebi, pemimpin pemberontakan di Konya dan Marash, di bawah pemerintahan [[person/sulayman-al-qanuni|Solomon]] {cite:dawlat-uthmaniyya-salabi p. 200-201}.
 
-## The rising
-Al-Salabi puts thirty thousand followers at his back, and quotes 'some historians' that he made killing a Sunni Muslim and assaulting a Sunni woman a claim to the greatest reward — a saying the book attributes to the historians rather than asserts itself {cite:dawlat-uthmaniyya-salabi p. 200-201}.
+## Pemberontakan
+Pasif itu mendukungnya dengan tiga puluh ribu pengikut, dan 'beberapa sejarawan' mengutipnya sebagai klaim pembunuhan seorang Muslim Sunni dan penyerangan terhadap seorang wanita Sunni sebagai klaim hadiah terbesar—klaim yang penulis atribusikan kepada sejarawan daripada mengonfirmasi diri mereka sendiri {cite:dawlat-uthmaniyya-salabi p. 200-201}.
 
-## The end
-Bahram Pasha, sent to suppress him, was killed by the rebels; then Grand Vizier [[person/ibrahim-pasha-franji|Ibrahim Pasha]]'s stratagem won over some of Qalender's men, his forces dwindled, and he was defeated and killed {cite:dawlat-uthmaniyya-salabi p. 201}.
+## Tamat
+Bahram Pasha, yang dikirim untuk menindasnya, dibunuh oleh para pemberontak; pada saat itu, ia menjabat sebagai Wazir Agung [[person/ibrahim-pasha-franji|Ibrahim Pasha]] Rencana Callender memenangkan beberapa pasukan Callender, pasukannya menyusut, dan ia dikalahkan serta dibunuh {cite:dawlat-uthmaniyya-salabi p. 201}.

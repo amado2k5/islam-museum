@@ -2,9 +2,10 @@
 id: person/qara-sinan
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/qara-sinan.md}
 ---
-## Overview
-Yusuf ibn Abd al-Malik ibn Abd al-Ghafur al-Rumi, known as Qara Sinan, was a Turkish Hanafi jurist, one of their scholars in the days of Sultan Mehmed the Conqueror; he died in 852 AH (1448 CE). {cite:al-aalam v.8 p.241}
+## Ringkasan
+Yusuf ibn Abd al-Malik ibn Abd al-Ghafur al-Rumi, yang dikenal dengan julukannya Sinan: seorang ahli hukum Hanafi Turki, salah satu ulama mereka pada masa pemerintahan Sultan Muhammad Sang Penakluk, meninggal pada tahun 852 H (1448 M). {cite:al-aalam v.8 p.241}
 
-He wrote in Arabic: al-Safiyya, a commentary on al-Shafiya in morphology; al-Madbut, a gloss on al-Maqsud likewise on morphology; Zayn al-Manar, a commentary on al-Nasafi's Manar al-Anwar on usul; a commentary on al-Jaghamini's al-Mulakhkhas on astronomy; and Ruh al-Arwah, a commentary on Marah al-Arwah. {cite:al-aalam v.8 p.241}
+Ia menulis karya-karya Arab, termasuk "Al-Safiyya fi Sharh al-Shafiya" tentang morfologi, "Al-Dubbib" sebagai komentar marginal tentang morfologi juga, "Zain al-Manar fi Sharh Manar al-Anwar" oleh al-Nasafi dalam al-Usul, "Sharh al-Mulkhis oleh al-Jaghmini" tentang al-Hayyah, dan "Ruh al-Arwah bi Sharh Marah al-Arwah." {cite:al-aalam v.8 p.241}
