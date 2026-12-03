@@ -2,9 +2,9 @@
 id: person/buraydah-ibn-al-husayb
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-23), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
 status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-23, source: content/ar/person/buraydah-ibn-al-husayb.md}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/buraydah-ibn-al-husayb.md}
 ---
 ## Özet
 Buraidah bin El-Hüseyb bin Abdullah bin El-Harith bin El-Araj bin Saad bin Razzah bin Adi bin Sahm bin Mazin bin El-Harith bin Salaman bin [[group/aslam|İslam]] İbn Afsa ibn Haritha ibn Amr ibn Amir. Onun Ebu Abdullah, Ebu Sahl, Ebu Hüseyb, Ebu Sasan ve ünlü Ebu Abdullah olarak kunyaları konusunda anlaşmazlıklar vardır. {cite:istiab-alam-2002 p. 94}
@@ -22,3 +22,6 @@ Uhud'dan sonra Peygamber'e geldi ve onunla birlikte sahnelerine tanık oldu, tan
 
 ## Ölümü
 Öldü [[place/merv|Merv]] Bir kadında [[person/yazid-ibn-muawiya|Yezid bin Muaviye]], ve oğlu orada kaldı. {cite:istiab-alam-2002 p. 94} İbn Sa'd şöyle dedi: 63 Hicri yılında öldü. {cite:ibn-hajar-isaba p. 141} El-Buhari, Merve halkından Abdullah ibn Muslim el-Sulami'den 'Al-Tarikh' adlı eserinde Abdullah ibn Burayde'nin şöyle dediğini duyduğunu anlatmıştır: Babam Merv'de öldü, mezarı Yassin'dedir, o, hadise dayanarak Doğu halkının lideri ve ışığıdır: 'Sahabelerim arasında bir kasabada ölen herkes, Kıyamet Günü'nde onların lideri ve ışığı olacaktır.' Doğrulayıcı, rivayet zincirinin zayıf olduğunu söyledi. {cite:istiab-alam-2002 p. 94}
+
+## İslami İçerik Ansiklopedisi'nde
+Kartta Aslam'a atfedilir ve İbn al-Sakan'dan, Peygamber Ghamaym'de göçmen olarak yanından geçerken İslam'a geçtiği bildirilir. Başka bir ifadede ise Peygamber'in Bedr'den döndükten sonra din değiştirmesi, Basra'yı fethettikten sonra yerleştiği ve 63 Hicri yılında öldüğü belirtilir {cite:islamenc 108/10145}.

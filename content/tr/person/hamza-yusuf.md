@@ -2,8 +2,8 @@
 id: person/hamza-yusuf
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-23, source: content/ar/person/hamza-yusuf.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/hamza-yusuf.md}
 ---
 ## Özet
 Hamza Youssef (doğum adıyla Mark Hanson, 1958), İngilizce makalede "Yeni İslami Gelenekçiliği"nin öncüsü olarak tanımlanan Amerikalı bir Müslüman akademisyendir ve İslami bilimleri ile klasik eğitim müfredatlarını dünya çapında yaymıştır. {cite:wikipedia-hamza-yusuf-en}
@@ -45,7 +45,7 @@ Bu bölüm, kaynaklarda kendisine atfedilen pozisyonları sunar, müzeden bir ya
 
 Kendisi, BAE'de bulunan ve Abdullah bin Bayyah'ın başkanlık ettiği Küresel Rehberlik ve Yenilenme Merkezi ile Müslüman Topluluklarda Barışı Teşvik Forumu'nun başkan yardımcısıdır. Forum, makalede belirtildiği gibi, BAE hükümetiyle yakın bağları, Arap Baharı'ndan bu yana otoriter liderlere verdiği destek ve Abraham Anlaşmaları'nı desteklemesi nedeniyle geniş çapta tartışmalara yol açtı. 2023'te Toronto'daki RIS konferansında yaptığı konuşmada Youssef, forumun açıklamalarının kişisel görüşlerini yansıttığını reddetti ve "normalleşmenin hiçbir zaman destekçisi olmadığını" söyledi. {cite:wikipedia-hamza-yusuf-en}
 
-11 Eylül saldırılarını "basitçe söylemek gerekirse, kitlesel bir katliam eylemi" olarak kınadı ve "İslam kaçırdı... O uçakta masum bir kurbanı" dedi; "Ortak Söz" mesajının ve örgütün ilkelerini çürüten IŞİD lideri Ebu Bekir el-Bağdadi'ye yazılan açık mektubun imzacılarından biri. {cite:wikipedia-hamza-yusuf-en}
+11 Eylül saldırılarını "basitçe söylemek gerekirse kitlesel bir katliam eylemi" olarak kınadı ve "İslam kaçırıldı"; "o uçakta masum bir kurban" olduğunu söyledi; "Ortak Söz" mesajının ve örgütün ilkelerini çürüten açık mektubun imzacılarındandı. {cite:wikipedia-hamza-yusuf-en}
 
 2011'de verdiği bir röportajda, anayasal monarşinin demokrasiden daha güçlü olduğunu savundu ve artık tam anlamıyla dolu olan kralın zenginler gibi yozlaştırmadığını savundu. {cite:wikipedia-hamza-yusuf-en}
 

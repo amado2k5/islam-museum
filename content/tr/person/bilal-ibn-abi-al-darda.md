@@ -2,17 +2,17 @@
 id: person/bilal-ibn-abi-al-darda
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/bilal-ibn-abi-al-darda.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/bilal-ibn-abi-al-darda.md}
 ---
 ## Genel Bakış
-Bilal bin Ebi el-Derde el-Ensari babasından ve Ümmü Derda'dan rivayet etmiştir. Ebu Müşir, {cite:siyar-alam-nubala-ideas-house ص1242} yılında Umm derdere'l-Sügre'den daha yaşlı olduğunu söylemiştir. El-Buhari ise onun Şam'ın valisi olduğunu {cite:siyar-alam-nubala-ideas-house ص1242} belirtmiştir.
+Bilal ibn Ebi el-Derde el-Ensari, babasından ve Ümmüderde'den rivayet etmiş, Ebu Müşir ise onun Ümmüderde Genç'ten daha yaşlı olduğunu söylemiştir. {cite:siyar-alam-nubala-ideas-house ص1242}. El-Buhari ona Levant Prensi der {cite:siyar-alam-nubala-ideas-house ص1242}.
 
 ## Öğretmenleri ve öğrencileri
-Babası ve Ümmü Derde'den {cite:siyar-alam-nubala-ideas-house ص1242} rivayet etti. Halid bin Muhammed el-Safafi, Hümayd ibn Müslim, İbrahim ibn Ebi Ablah, Hariz ibn Osman ve Ebu Bekir bin Ebi Maryam {cite:siyar-alam-nubala-ideas-house ص1242} ondan rivayet ettiler.
+Babası ve Darda'nın annesinden anlattı {cite:siyar-alam-nubala-ideas-house ص1242}. Halid bin Muhammed el-Tekafi, Hamva ibn Müslim, İbrahim ibn Ebi Abla, Harit ibn Osman ve Ebu Bekir bin Ebi Maryam ondan rivayet ettiler. {cite:siyar-alam-nubala-ideas-house ص1242}.
 
-## Yargı ve Emirlik
-Sa'id bin Abd al-Aziz, el-Nu'man bin Beşir'den sonra yargıç olarak atandığını, ancak Abdülmelik onu halef olarak atadığında, Ebu İdris el-Khawlani {cite:siyar-alam-nubala-ideas-house ص1242} tarafından görevden alındığını söyledi. El-Dhahabi, biyografisinin kaynakları arasında yargıçların raporlarını, İbn Asakir'in tarihini ve el-Tahdhib el-Tahdhib'in {cite:siyar-alam-nubala-ideas-house ص1242} iyileştirilmesini belirtti.
+## Yargıç ve hükümdar
+Saeed bin Abdulaziz, iktidarı Al-Nu'man bin Al-Beşir'den sonra devraldığını ve Abd al-Malik halife olunca yerine Abu İdris Al-Khawlani'yi getirdiğini söylüyor {cite:siyar-alam-nubala-ideas-house ص1242}. El-Dhahabi kaynakları arasında Kudat raporları, İbn Asakir'in tarihi ve Tahdib'in iyileştirilmesini belirtir {cite:siyar-alam-nubala-ideas-house ص1242}.
 
 ## Ölümü
-Abu Ubayd, doksan üçüncü {cite:siyar-alam-nubala-ideas-house ص1242} yılında öldüğünü söyledi.
+Ebu Ubeyd, 93 Hicri yılında öldüğünü söyledi {cite:siyar-alam-nubala-ideas-house ص1242}.

@@ -2,8 +2,8 @@
 id: person/husayn-ibn-ali
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-23, source: content/ar/person/husayn-ibn-ali.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/husayn-ibn-ali.md}
 ---
 
 ## Genel Bakış
@@ -92,6 +92,9 @@ Kitapta, Hüseyin'in 61 Hicri yılında, Kerbelada, Muharrem'de Aşura gününde
 Şeyh, Al-Husayn bin Ali'nin telaffuzunda ghin'e yakın bir 'ra' olduğunu belirtir ve bunu Fransızca 'ra' telaffuzuna benzetir. (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:45:00}.
 
 Peygamber'in bu yüzden onunla oynadığını ve yaklaşık dört yaşında olduğunu, bu yüzden amcası Musa'dan miras aldığı bir aslan olduğunu ve hadisi Rabbinin onu Kutsal Vadi'ye çağırdığı Musa'ya bağladığını anlatır (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:45:30}.
+
+## İslami İçerik Ansiklopedisi'nde
+Kartta, kunyasının Ebu Abdullah olduğu ve Fatimah al-Zehra'nın oğlu olduğu belirtilir. 4 Hicri yılında Medine'de doğmuş ve Peygamberlik Evi'nde büyümüştür. Hadis, Hasan ve Hüseyin'i cennet gençliğinin efendileri olarak tanımlar ve 61 Hicri yılında Yezid bin Muaviye döneminde öldürüldüğü ve ona şehit torunu denir. {cite:islamenc 108/10159}.
 
 ## Tomurcuklar için
 Peygamber'in en küçük torunu, Fatima ve Ali'nin oğlu El-Hüseyin, yaklaşık 626 yılında Medine'de doğdu. Haksız gördüğü ama reddettiği bir hükümdarı kabul ederse ona güvenlik teklif edildi. 680 yılında Kerbela'da öldü ve milyonlarca insan her yıl onun seçimini hatırlıyor.

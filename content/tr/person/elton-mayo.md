@@ -2,12 +2,12 @@
 id: person/elton-mayo
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/elton-mayo.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/elton-mayo.md}
 ---
 ## Özet
-Tariq Al-Suwaidan, Elton Mayo'yu Taylor'ın paranın insanların tek amacı olduğu teorisini çürüten doktor olarak sunar; insanların takdir, güvenlik ve aidiyet gibi sosyal çıkarları olduğunu öne sürer; bu kavrama Y {cite:assabile-tareq-al-suwaidan administrative-processus-abilities/ep01 00:31:00} teorisi denir.
+Tarek Al-Suwaidan Elton Mayo'yu bir doktor olarak sunar; Taylor'ın paranın insanın tek amacı olduğu iddiasını reddeder; bunun yerine insanların sosyal ihtiyaçları olduğunu—takdir edilme, güvenlik ve aidiyet—olduğunu savunur; bu da Teori Y olarak bilinir. {cite:assabile-tareq-al-suwaidan administrative-processus-abilities/ep01 00:31:00}.
 
-## İnsan sosyal bir varlıktır
-Al-Suwaidan gösteriyor ki, Mayo insanlarda paradan daha önemli şeyler olduğunu söylemiş, bu yüzden Taylor'da "insan maddi bir varlıktır" ilkesine karşılık "insan sosyal bir varlıktır" ilkesi başlamış ve fabrika yöneticileri insan tarafı, motivasyon ve sadakate önem vermeye başlamıştır {cite:assabile-tareq-al-suwaidan administrative-processus-abilities/ep01 00:31:30}.
-Al-Suwaidan, Mayo'nun Maslow {cite:assabile-tareq-al-suwaidan administrative-processus-abilities/ep01 00:32:00} öncesinde yönetimde sosyal dönüşümün sorumlusu olarak anılabileceğine inanıyor.
+## İnsan sosyal bir varlık olarak
+Al-Suwaidan, Mayo'nun insanlar için paradan daha önemli şeylerin var olduğuna inandığını, bu yüzden "insan sosyal bir varlık olarak" ilkesinin Taylor'ın "insanı maddi bir varlık olarak" ilkesinin karşısında ortaya çıkardığını ve fabrika yöneticilerinin insan yönü, motivasyonu ve sadakatine önem vermeye başladığını açıklar {cite:assabile-tareq-al-suwaidan administrative-processus-abilities/ep01 00:31:30}.
+Onun görüşüne göre, Mayo, yönetimde toplumsal dönüşümün Maslow'dan önce izlenebildiği kişidir {cite:assabile-tareq-al-suwaidan administrative-processus-abilities/ep01 00:32:00}.

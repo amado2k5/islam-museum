@@ -2,24 +2,27 @@
 id: person/fatima-bint-qays
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/fatima-bint-qays.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/fatima-bint-qays.md}
 ---
 
 ## Özet
-[[person/fatima-bint-qays|Fatimah bint Qays]] ibn Khalid al-Qurashiyah al-Fihri, ondan büyük olan el-Dahhak ibn Qays'ın kız kardeşiydi ve annesi Banu Kinana'dan {cite:ibn-hajar-isaba p.1938} Umaymah bint Rabi'ah'tı.
+[[person/fatima-bint-qays|Fatima bint Qais]] Ibn Halid el-Kurashiyye el-Fihriya, ondan büyük olan el-Dahhak bin Kays'ın kız kardeşiydi ve annesi Banu Kinana'dan Umeyme bint Rabi'ah'tı {cite:ibn-hajar-isaba p.1938}.
 
 ## Göçü ve Evliliği
-Ebu Ömer şöyle dedi: O, ilk göçmenlerden biriydi, güzelliğe ve zekaya sahipti. Ebu Bekir bin Hafs el-Makhzumi ile birlikteydi, o da ondan boşandı ve ondan sonra Usama bin Zayd {cite:ibn-hajar-isaba p.1938} ile evlendi.
+Ebu Ömer şöyle dedi: O, ilk göçmenlerden biriydi, güzelliğe ve zekaya sahipti. Ebu Bekir bin Hafs el-Makhzumi ile birlikteydi, o da ondan boşandı ve ondan sonra Usama ibn Zayd ile evlendi {cite:ibn-hajar-isaba p.1938}.
 
 ## Nafaka Haberleri
-İbn Hajar, bu durumun Sahih'te kocasının vekilinden nafaka talep ettiğinde duyulduğunu belirtir. Peygamber şöyle der: "Şerik'in annesine saldırganlık yaptı," ardından şöyle dedi: "Um Maktum'un oğluna." Evlilik teklif ettiğinde, Usama ibn Zayd olarak anmıştır ki bu iyi bilinen bir hikayedir {cite:ibn-hajar-isaba p.1938}.
+İbn Hajar, bu durumun Sahih'te kocasının vekilinden nafaka talep ettiğinde öğrendiğini belirtir. Peygamber şöyle der: 'Um Şerik ile sınırı aştı,' sonra şöyle dedi: 'Um Maktum'un oğlunda.' Evlilik teklif ettiğinde, ona Usama ibn Zayd demiştir, bu iyi bilinen bir hikayedir {cite:ibn-hajar-isaba p.1938}.
 
 ## casusluk
-Al-Jassasa'nın hikayesini uzun ve ayrıntılı olarak anlattı; Al-Sha'bi tarafından Kufa'ya geldiğinde kardeşi, yani valisine {cite:ibn-hajar-isaba p.1938} anlatıldı.
+Jassasa'nın hikayesini uzun uzun anlattı ve sadece uzun süre anlatıldı. Al-Shaabi, Kufa'ya geldiğinde onu kardeşine, yani prensesine anlattı {cite:ibn-hajar-isaba p.1938}.
 
 ## Evi ve Şura Konseyi
-Ebu Ömer şöyle dedi: Sümer öldürüldüğünde Şura halkı onun evinde toplandı. Söylendiğine göre, Süme'nin El-Dahhak'tan {cite:ibn-hajar-isaba p.1938} on yaş büyük olduğu söylenirdi.
+Ebu Ömer şöyle dedi: Ömer öldürüldüğünde Şura Konseyi halkı onun evinde toplandı. Söylendiği gibi, El-Dahhak'tan on yaş büyüktü {cite:ibn-hajar-isaba p.1938}.
 
 ## Başka bir sahiple karışıklık
-İbn Hajar, Abu Hubaysh'in kızı olduğu söylenen başka bir 'Fatimah bint Qays' hakkında kısa bir biyografi sunar; ancak Abu Hubaysh'in adı Kais {cite:ibn-hajar-isaba p.1938}.
+İbn Hajar, Ebu Hubaysh'ın kızı olduğu söylenen başka bir 'Fatimah bint Kays'ın kısa biyografisini verir ve Abu Hubaysh'in adının Kays olduğunu belirtir {cite:ibn-hajar-isaba p.1938}.
+
+## İslami İçerik Ansiklopedisi'nde
+Kartta Fatimah bint Qays al-Fihriya'nın Fatimah bint Qays ibn Halid el-Ekber ibn Vahb ve el-Dahhak ibn Kays'ın kız kardeşi olduğu belirtilir. Onu, Peygamber'den hadisleri rivayet eden soylu bir sahabe olarak tanımlar ve Muaviye halifeliği sırasında öldüğünü belirtir {cite:islamenc 108/10233}.

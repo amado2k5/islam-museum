@@ -2,13 +2,14 @@
 id: person/hormizd-i-ibn-shapur
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/hormizd-i-ibn-shapur.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/hormizd-i-ibn-shapur.md}
 ---
-## Özet
-Hormizd bin Sabor, Sasani Fars Perslerinin kralıydı. Al-Tabari, onu 'Hormizd Kralı ibn Sabour'un Bahsi' başlığıyla anmıştır. {cite:tabari-tarikh-abu-al-fadl j.2 p.51}
 
-El-Taberi, bu bağlamda krallığının Sünnileri ve raporları hakkında söylenenleri anlatır. Yönetiminin ayrıntıları için ek bir kaynağa ihtiyacı vardır.
+## Genel Bakış
+Hormizd ibn Shapur, Sasani Perslerinin kralı. Al-Tabari, onu "Hormizd ibn Shapur'un Saltanatı" başlığıyla anar. {cite:tabari-tarikh-abu-al-fadl j.2 p.51}
+
+Bu aşamada el-Taberi, yıllarca süren yönetimi ve ilişkileri hakkında söylenenleri sunuyor. Hükümetine dair ayrıntılar ek kaynaklar gerektiriyor.
 
 ## Al-Dinawari'de
-El-Dinawari, [[person/abu-hanifa-al-dinawari|Hormizd bin Sabour'un Mani'yi yendiğini, onu soyup bağladığını ve Gundisapur kapısında astığını belirtir. Bugün hâlâ Bab Mani olarak adlandırılır. Yoldaşlarını kovaladı, öldürdü ve otuz yıl hüküm sürdü. {cite:akhbar-tiwal-amir p. 47} Editör, dipnotta Mani'nin Bahram'ın saltanatı sırasında öldürüldüğünü belirtir. {cite:akhbar-tiwal-amir p. 47}]]
+[[person/abu-hanifa-al-dinawari|Al-Danawari]] Shapur'un oğlu Hormizd'in Mani'yi yakaladığını, derisini yüzdüğünü, samanla doldurduğunu ve Gondaisapur Kapısı'nda (hala Mani Kapısı olarak adlandırılan) astığını, takipçilerini takip edip öldürdüğünü ve otuz yıl hüküm sürdüğünü söyler. {cite:akhbar-tiwal-amir p. 47} Editör, bir kenarda Mané'nin Bahram'ın saltanatı sırasında idam edildiğini belirtir. {cite:akhbar-tiwal-amir p. 47}

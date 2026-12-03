@@ -2,14 +2,14 @@
 id: person/candarli-halil-pasha
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/candarli-halil-pasha.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/candarli-halil-pasha.md}
 ---
-## Özet
-Konstantinopolis kuşatması sırasında Fatih Mehmed [[person/mehmed-ii|'in veziri ve Jandarli ailesinin son büyük lideri]] olan Genç Halil Paşa el-Jandarli.
+## Genel Bakış
+Kandarli Halil Paşa Genç, Konstantinopolis kuşatması sırasında II. Mehmed'in bakanı ve Kandari ailesinin son büyük bakanı.
 
 ## Abluka konusundaki tutumu
-Al-Sallabi, Sultan'ı şehri ele geçirmeden vazgeçirmeye ve halkını uzlaştırmaya ikna etmeye çalışan danışmanların başında olduğunu {cite:dawlat-uthmaniyya-salabi p. 98} ve Şura Konseyi'ni geri çekilmeye çağırdığını, kan dökmemeye çağırdığını, Hristiyan Avrupa'nın öfkesine karşı uyarıda bulunduğunu bildirir {cite:dawlat-uthmaniyya-salabi p. 105}.
+Al-Selbi, sultanı şehri terk etmeye ve halkıyla yerleşmeye ikna etmeye çalışan danışmanlar arasında olduğunu anlatır. {cite:dawlat-uthmaniyya-salabi p. 98}, savaş konseyinde çekilme çağrısı yapan — kan dökülmeyecek ve Hristiyan Avrupa'nın gazabına karşı dikkatli olun. {cite:dawlat-uthmaniyya-salabi p. 105}.
 
 ## Suçlama
-Kitapta, Bizanslılarla işbirliği yapmakla ve onları kandırmaya çalışmakla suçlandığı belirtilir; [[person/zagan-pasha|Zognoush Paşa]] ise konsilde {cite:dawlat-uthmaniyya-salabi p. 105} sert bir şekilde yanıt vermiştir—bu suçlama, Al-Sallabinin tarihî kitaplardan alıntıladığı iddia edilir, ancak onun görüşüne göre kesin bir yargı olarak değildir.
+Kitapta Bizanslılarla işbirliği yapmakla ve kararlılığı bastırmakla suçlandığı belirtilir—ve Zaganos Paşa konsilde ona sert bir şekilde karşılık verdi {cite:dawlat-uthmaniyya-salabi p. 105}. Bu, kayıtlardan olumsuz bir suçlama olarak iletilmiş bir suçlamadır, kesin bir karar değildir.

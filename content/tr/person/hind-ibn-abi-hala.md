@@ -2,15 +2,15 @@
 id: person/hind-ibn-abi-hala
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/hind-ibn-abi-hala.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/hind-ibn-abi-hala.md}
 ---
 
 ## Özet
-Peygamber'in üvey babası Ebu Hala'dan İbn [[person/khadija|Hatice bint Khuwaylid]], onun nitelikleri ve meclisi hakkında en ünlü tanım olarak alıntılanmıştır {cite:mubarakpuri-raheeq ص486}.
+Oğul [[person/khadija|Khadija bint Khuwaylid]] Peygamber el-Taqi'nin oğlu olan kocası Ebu Hala'dan; kendisinden boyu ve oturma düzeniyle ilgili en ünlü tanımlarından birini miras almıştır {cite:mubarakpuri-raheeq p. 486}.
 
-## Deneyim
-Hind bin Abi Hala, Peygamber'den önce Khadice'nin oğluydu ve onun evinde büyüdü {cite:zad-al-maad}. Ondan Peygamber'in karakteri ve toplanışı hakkında uzun bir anlatım yaptı; bunu Şama'il kitaplarında ezberledi: Sürekli hüzünlü olurdu, sürekli düşünceliydi, hiç dinlenmezdi, gereksiz konuşmazdı, sessizdi, konuşmalarını kelimeleriyle açtı ve bitirdi, aşırı ve eksik olmadan kısa ve net konuştu {cite:mubarakpuri-raheeq ص486؛ jami-al-tirmidhi}.
+## Onun Anlatısı
+Hind ibn Abi Hala, Hadijah'ın oğlu, Peygamber'in huzurundaydı ve onun evinde büyüdü {cite:zad-al-maad}. Peygamber'in kişiliği ve Peygamberlerin kitaplarında korunan pozisyonlar hakkında uzun bir anlatım yaptı: Her zaman endişelerle bağlantılıydı, hep düşüncedeydi; dinlenmezdi ve asla ihtiyaç duymadan konuşmazdı; uzun sessizlik içinde konuşmayı en dolu kelimelerle açar ve kapatır, eksiklik veya eksiklik olmadan kapsamlı, kesin bir konuşma yapardı {cite:mubarakpuri-raheeq p. 486; jami-al-tirmidhi}.
 
 ## Genç ziyaretçiler için
-Peygamber'in üvey babası, insanlara nasıl oturup konuştuğunu anlatırdı; görünüşünün ve karakterinin en ince detaylarını sayesinde tarihi korurdu.
+Peygamber'in evlatlık oğlu, insanlara nasıl oturup konuştuğunu anlattı — tarih onun kişiliğinin ve kişiliğinin en ince detaylarını onun aracılığıyla korudu.

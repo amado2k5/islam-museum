@@ -2,17 +2,16 @@
 id: person/busbuhra-ibn-saluba
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/busbuhra-ibn-saluba.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/busbuhra-ibn-saluba.md}
 ---
+## Genel Bakış
+Baldhouri'nin barış raporunda bahsettiği Banguia'lı Bousbahra bin Saluba. {cite:futuh-buldan-maarif-1407 p.342}
 
-## Özet
-Basbahri bin Saluba, Banqia'dan bir adamdı ve al-Baladhuri tarafından barış haberlerinde bahsedilmiştir. {cite:futuh-buldan-maarif-1407 p.342}
+## Barış Panqia
+Al-Baldhouri, dışarı çıktığını anlatıyor [[person/jarir-ibn-abd-allah-al-bajali|Jarir bin Abdullah Al-Bajali]] Panicia halkı adına savaştığı için özür diledi ve barış teklif etti. Jarier, bin dirhem ve Tyalisan karşılığında onunla barış yaptı. {cite:futuh-buldan-maarif-1407 p.342} bak [[event/baniqya-sulh|Barış Panqia]].
 
-## Banqia Barışı
-El-Baladhuri, Banqia halkı adına [[person/jarir-ibn-abd-allah-al-bajali|Jarir ibn Abdullah el-Bajali'ye]] gittiğini, savaştığı için özür dilediğini ve barış teklif ettiğini anlatır. Onunla bin dirhem ve bir tillsan karşılığında barış yaptı. {cite:futuh-buldan-maarif-1407 p.342} [[event/baniqya-sulh|Bkz. Banqia antlaşması]].
+Halid ona bir mektup yazdı ve Tayalisan [[person/abu-bakr|Ebu Bekir]], o da onu Hüseyin bin Ali'ye verdi. {cite:futuh-buldan-maarif-1407 p.342}
 
-Halid ona bir mektup yazdı ve el-Teylsan'ı Ebu [[person/abu-bakr|Bekir]]'e hitaben yazdı; o da mektubu el-Hüseyin bin Ali'ye hediye etti. {cite:futuh-buldan-maarif-1407 p.342}
-
-## Not
-Veriler doğum veya ölüm yılını içermemektedir; ek bir kaynağa ihtiyaç vardır.
+## Notlar
+- Veriler, doğum veya ölüm yıllarını kaydetmiyor, bu da ek bir kaynak gerektiriyor.

@@ -2,11 +2,11 @@
 id: person/bardawil-al-ifranji
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/bardawil-al-ifranji.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/bardawil-al-ifranji.md}
 ---
 ## Özet
-Kudüs, Akka, Yafa ve Levant kıyısındaki birkaç toprak hükümdarı Bardawil al-Afranji, bu toprakları Müslümanlardan alan kişiydi; onları almak için Mısır'a gitti, ancak çiftliğe gönderildi, girdi, yaktı, camileri ve camilerini yaktı, engelli bir adamı ve kızını öldürdü, kızını göğsünden katletti. {cite:wafayat-ayan}
+بلدوين الفريني، سيد القدس وعكا ويافا وعدة مدن على ساحل سوريا — الذي أخذ تلك الأراضي من المسلمين؛ استهدف مصر للاستيلاء عليها، وضرب الفرامة، ودخلها، وأحرقها ومسجدها ومساجدها، وقتل شعبها، وقتل رجلا أعرجا وذبح ابنته على صدره. {cite:wafayat-ayan}
 
-## Onun Sonu
-Hastayken oradan ayrıldı, Arish'e ulaşmadan önce yolda öldü. Yoldaşları karnını yarıp dolgusunu oraya attılar, ki bu madde günümüze kadar hazırlanmıştır. Cesedini bırakıp kemikleriyle birlikte gömdüler; ve Sham yolunda kumun ortasında bulunan Sarkha Bardawil ona atfedilir, oraya atılan taşlar ve insanlar der ki: bu. {cite:wafayat-ayan}
+## نهايته
+تركه مريضا وتوفي على الطريق قبل أن يصل إلى العريش؛ رفاقه قطعوا بطنه وألقوا أحشائه هناك — ولا يزال رائحته لا تزال حتى اليوم — وحملت جثته ليدفنها بعظامه؛ وسميت سرخة بالدوين في وسط الرمال على الطريق السوري باسمه، وعن الحجارة التي ألقيتها هناك يقول الناس. {cite:wafayat-ayan}

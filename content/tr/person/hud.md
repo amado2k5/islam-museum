@@ -2,23 +2,26 @@
 id: person/hud
 lang: tr
 source_lang: ar
-translators: ['Claude Code subagent (claude-haiku-5-5), machine translation, not read by a human']
-provenance: { generated_by: "Claude Code subagent (prose-gaps translation)", model: claude-haiku-5-5, run: prose-gaps-person-g-mt-c, source: "content/ar/person/hud.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/hud.md}
 ---
 ## Özet
-Hûd, İslâmî kaynaklarda adı geçen bir peygamberdir. Bu sayfa, anılan kaynakların onun nesebi, kavminin yurdu ve yaşı hakkında söylediklerini bir araya getirir.
+Hud, İslami kaynaklarda bahsedilen bir peygamberdir ve bu sayfa, atıf yapılan kaynakların onun soyu, halkının toprağı ve yaşı hakkında söylediklerini derler.
 
-## Nesep
-İbn Kesîr'in *el-Bidâye ve'n-Nihâye* adlı eserinin İslamweb kütüphanesinde yayımlanan «Kıssatü Hûd» bölümü, onun nesebini şöyle verir: Hûd b. Şâlih b. Arfahşed b. Sâm b. Nûh. Ayrıca Hûd'un Âbir b. Şâlih b. Sâm b. Nûh olduğunun da söylendiğini, ve Hûd b. Abdullah b. Rebâh b. el-Cârûd b. Âd b. Avs b. İrem b. Sâm b. Nûh olduğunun söylendiğini aktarır; bu görüşü İbn Cerîr'e nispet eder. {cite:islamweb-qissat-hud ج1 ص282}
-Türk İslâm Ansiklopedisi, İslâmî rivayetlerin nesebi konusunda farklı haberler bulunduğunu, bunların genellikle nesebi Âd b. Avs b. İrem b. Sâm b. Nûh'a kadar çıkardığını ve onun bazen Âbir'in kendisi, bazen de Âbir'in oğlu sayıldığını belirtir. {cite:tdv-hud s.v. HÛD}
+## Yüzde
+İbn Ketir'in "Hud'un Hikayesi" bölümünde İslam Web kütüphanesinde yayımlanan Al-Bidaya wa'l-Nihaya adlı kitabında kendisi şu şekilde listeler: Hud ibn Şalikh ibn Arfakhşad ibn Şem ibn Nuh. Huda'nın Abir ibn Şalikh ibn Şem ibn Nuh olduğu söylenir ve şöyle denir: Hud ibn Abdullah ibn Rabah ibn al-Jarud ibn 'Ad ibn Aws ibn İram ibn Şem ibn Nuh ve bu ifade İbn Cerir'e atfedilir. {cite:islamweb-qissat-hud ج1 ص282}
+Türk İslam Ansiklopedisi, İslami anlatımların soyundan farklı olduğunu ve çoğunlukla onu 'Ad ibn Aws ibn İram bin Şem ibn Nuh'a kadar takip ettiğini, bazen kendisini yoldan geçen biri olarak gördüğünü, bazen de oğlu olarak gördüğünü belirtir. {cite:tdv-hud s.v. HÛD}
 
-## Kavmi ve yurtları
-Aynı bölüm, kendisine gönderildiği Âd kavmi hakkında, onların Ahkâf'ta yaşayan Araplar olduğunu, Ahkâf'ın kum dağları olarak tarif edildiğini ve Yemen'de, Umman ile Hadramevt arasında, Şihr denilen denize bakan bir arazide bulunduğunu söyler. {cite:islamweb-qissat-hud ج1 ص282}
-Türk İslâm Ansiklopedisi, Kur'an'a göre Âd kavminin, Hûd'un gönderildiği Ahkâf bölgesinde yaşadığını söyler ([[passage/quran-46-21|Kur'an 46:21]]). {cite:tdv-hud s.v. HÛD}
+## Halkı ve ülkesi
+Gönderildiği 'Ad' ile ilgili aynı bölümde, onların Arap oldukları ve Umman ile Hadramaut'tan, denize bakan Al-Shahr adlı bir toprakta yaşadıkları belirtiliyor. {cite:islamweb-qissat-hud ج1 ص282}
+Türk İslam Ansiklopedisi, Kur'an'a göre 'Ad' halkının Hud'un gönderildiği Ahqaf bölgesinde yaşadığını belirtir ([[passage/quran-46-21|Kur'an 46:21]]). {cite:tdv-hud s.v. HÛD}
 
-## Ömrü
-Türk İslâm Ansiklopedisi, «HÛD» maddesinde onun yüz elli yıl yaşadığından söz eder ve bunu Sa'lebî'nin *Arâisü'l-Mecâlis* adlı eserine dayandırır. {cite:tdv-hud s.v. HÛD}
+## Yaşı
+Türk İslam Ansiklopedisi'nin 'Hud' maddesindeki maddesinde yüz elli yıl yaşadığını belirtir ve bunu Al-Thalabi'nin 'Majlis Gelinleri'ne atfeder. {cite:tdv-hud s.v. HÛD}
 
 ## Kaynaklar
-- [[source/islamweb-qissat-hud|el-Bidâye ve'n-Nihâye, Kıssatü Hûd, İbn Kesîr (İslamweb kütüphanesi)]]
+- [[source/islamweb-qissat-hud|El-Bidaya ve el-Nihayya, Hud'un Hikayesi, İbn Ketir (İslam Web Kütüphanesi)]]
 - [[source/tdv-hud|HÛD — TDV İslâm Ansiklopedisi]]
+
+## İslami İçerik Ansiklopedisi'nde
+Kartta Huda'nın peygamber Hud olduğu, Arpshadh'ın oğlu Arpshadh'ın oğlu ve Nuh'un oğlu Şem'in oğlu olduğu belirtilir. Kendisinin Abir bin Shalikh olduğu ve İbn Cerir'in Hud bin Abdullah bin Rabah bin Al-Jarud bin 'Ad olarak da anıldığı belirtilir. Ayrıca onun Ad kabilesinden olduğu ve Yemen'deki kum dağları olan Al-Ahqaf'ta yaşayan Arap kabilesinden olduğu belirtilir. Onların vadisi Muhayth olarak adlandırılır ve genellikle büyük sütunlu çadırlarda yaşarlardı. Tanrı onlara Hud'u göndererek yalnızca Allah'a ibadet etmeleri ve başkalarına ibadetten vazgeçmeleri için davet etti {cite:islamenc 108/10408}.
