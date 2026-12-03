@@ -1,0 +1,13 @@
+id: gh-harvest-pro-muslim-questions-clone
+lane: "gh-harvest"
+class: "process"
+modality: "dataset"
+question: "The brief had the Pro Muslim question bank (github.com/Younes12345698/pro-muslim-questions) cloned. Its LICENSE and NOTICE say all rights reserved: no bulk copy, no mirror, no use in any dataset or AI training set, no translation or adaptation. Should the local clone (1.9 MB, on the harvest microSD, outside git) be deleted?"
+options:
+  - "Delete the clone and keep only the inventory note (index and field names)"
+  - "Keep the clone unread on the drive for the register's sake"
+evidence:
+  - "LICENSE and NOTICE.md of the repository, read 2 Dec 2026: public visibility is not a licence; the only permitted use is the app's automatic retrieval."
+  - "Only index.json and the field names were read; no question text was read or copied; nothing is used."
+proposed_action: "Delete the local clone after the founder's go-ahead; nothing from this repository enters data/ or content/."
+source: "gh-harvest subagent, 2026-12-02"

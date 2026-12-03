@@ -14,4 +14,7 @@ Al-Maqri menceritakan bahwa Al-Nasir berdedikasi pada pembangunan hingga ia memb
 
 Al-Maqri mengatakan bahwa Al-Nasir marah kepada Al-Mundhir dan bersumpah untuk tidak memimpin salat Jumat di belakangnya, tetapi ia menolak mengusirnya ketika putranya meminta penghakiman, dengan alasan ia malu di hadapan Tuhan karena kehilangan seorang pendeta seperti dirinya dalam kesalehan dan ketulusan. {cite:nafh-tib-maqqari p. 606-607}
 
-Catatan: Museum memiliki pintu masuk lain untuk orang ini, [[person/mundhir-ibn-said-al-balluti|Mundhir bin Saeed Al-Balouti]], dan keduanya harus ditinjau untuk penggabungan.
+## Kedatangan utusan Konstantinopel pada 336 H
+Mundhir ibn Sa'id al-Baluti, hakim Cordoba dan oratornya pada masa pemerintahan al-Nasir. Al-Maqri menceritakan bahwa al-Nasir merayakan kedatangan utusan penguasa Konstantinopel pada tahun 336 H, dan memerintahkan para pengkhotbah untuk menyampaikan khotbah, tetapi mereka gagap. Mundhir berdiri tanpa persiapan, memberikan pidato, dan membacakan puisi panjang yang ia improvisasi sendiri. {cite:nafh-tib-maqqari p. 401}
+
+Al-Maqri mengatakan bahwa orang-orang terkagum dengan statusnya, dan Al-Nasir mengaguminya dan kemudian mengangkatnya sebagai hakim. Ia menambahkan bahwa khotbahnya pada hari itu tercantum dalam kitab-kitab Ibn Hayyan dan lainnya. {cite:nafh-tib-maqqari p. 401}

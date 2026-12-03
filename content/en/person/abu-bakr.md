@@ -25,7 +25,7 @@ The Prophet said to Abu Bakr, according to Ibn Umar: "You are my brother and my 
 Ibn al-Athir relates that one of the polytheists choked the Prophet until he nearly killed him, and Abu Bakr came, seized his shoulder and pushed him away, and said: "Will you kill a man because he says: my Lord is God?" {cite:usd-al-ghaba p.706}
 
 ## The ten promised Paradise
-Abd al-Rahman ibn Awf relates that the Prophet said: "Abu Bakr is in Paradise, and Umar is in Paradise..." and he counted ten. {cite:usd-al-ghaba p.706}
+Abd al-Rahman ibn Awf relates that the Prophet said: "Abu Bakr is in Paradise, and Umar is in Paradise" and he counted ten. {cite:usd-al-ghaba p.706}
 
 ## His merit after the Prophet
 Ibn Umar relates that the people used to say that the best of the community was the Prophet, then Abu Bakr, then Umar. {cite:usd-al-ghaba p.707} Al-Sha'bi relates from Ibn Abbas that he was the first to accept Islam. {cite:usd-al-ghaba p.703} Abu Salih relates that Umar beat the man who preferred anyone to Abu Bakr, then preached: "Lo, the best of this community after its prophet is Abu Bakr." {cite:usd-al-ghaba p.708}

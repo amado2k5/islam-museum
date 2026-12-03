@@ -1,0 +1,13 @@
+id: gh-harvest-external-id-hadeethenc
+lane: "gh-harvest"
+class: "schema"
+modality: "website"
+question: "May schema/external-id-patterns.yaml gain a key hadeethenc (pattern ^[0-9]+$, url https://hadeethenc.com/ar/browse/hadith/{id}) so a museum hadith passage can carry the HadeethEnc number of the same hadith?"
+options:
+  - "Add the key (as surahapp, biblissima and althurayya were added by their registrations)"
+  - "Do not add it: cite {cite:hadeethenc <id> v<version>} in sources and prose only"
+evidence:
+  - "A hadith can match two museum passages (a Bukhari and a Muslim narration) and the validator's external-id duplicate check keys on key and value, so one id on two passages may need a many-to-one exception."
+  - "Schema changes need an approved proposal (docs/ai-change-gates.md); this registration does not make the change."
+proposed_action: "Hold; use the cite form until the founder decides."
+source: "gh-harvest subagent, 2026-12-02"

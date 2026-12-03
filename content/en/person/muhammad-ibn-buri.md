@@ -5,4 +5,4 @@ source_lang: ar
 translators: [ai]
 ---
 ## Summary
-Jamal al-Din Muhammad ibn Buri, emir of Damascus, took the emirate after his brother Mahmud was killed in 533; his rule lasted ten months. He died in Sha'ban 534, and Abaq succeeded him. {cite:shadharat-dhahab p. 583, 586}
+Jamal al-Din Muhammad ibn Buri, emir of Damascus, governed Damascus for ten months. He died in Sha'ban 534, and his son Abaq was set up after him. {cite:shadharat-dhahab p. 583, 586}

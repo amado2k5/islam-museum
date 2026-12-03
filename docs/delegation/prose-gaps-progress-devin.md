@@ -540,3 +540,7 @@ devin-place-7 (train 12, PR 8864)
 - 2026-12-02 packet devin-building-11: 15 entities, 7 languages, landed PR 8883 (train 17; first Gemini-leads research-route building packet; companion sources landed PR 8872).
 - - 2026-12-02 packet devin-place-9: 20 entities, languages ar,en drafted (five-language machine translation pending).
 - 2026-12-02 packet devin-place-9: 20 entities, 7 languages, landed PR 8889 (train 18).
+- 2026-12-02 packet devin-object-9: 15 entities, 7 languages, verified (verifier 14cfc7db PASS-WITH-FIXES; substance fixes applied) — landing.
+- 2026-12-02 packet devin-object-9: 15 entities, 7 languages, landed PR 8895 (train 19).
+- 2026-12-02 packet devin-place-10: 18 entities, 7 languages, verified (verifier c00b9976 FAIL->fixed) — landing.
+- 2026-12-02 packets devin-building-12-sources + devin-building-12-sources-b: 28 source records (split for 25-entity limit) for packet devin-building-12; verified (verifier e408e406 PASS-WITH-FIXES) — landing.

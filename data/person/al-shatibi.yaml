@@ -1,8 +1,10 @@
 id: person/al-shatibi
 class: person
+aliases: [person/al-shatibi-ibn-firruh]   # the same Abu al-Qasim al-Qasim ibn Firruh al-Shatibi (d. 590 AH, author of Hirz al-Amani) filed twice (Ibn Khallikan and a Wikidata candidate card); merged 2 Dec 2026 on a research decision, the old id still resolves; the other Wikidata item Q11916381 is the same man
 tags: [qiraat-browser, qiraat-people, qiraat-readers, qiraat-readings, tajwid-browser, tajwid-qurra, tajwid-mutun]
 label: { ar: "الشاطبي", en: "al-Shatibi", fr: "al-Shatibi", es: "al-Shatibi", ur: "الشاطبی" }
 died: { edtf: "1194", hijri: "0590", calendar: julian, precision: day, status: tradition, derived: true, note: "توفي يوم الأحد بعد صلاة العصر الثامن والعشرين من جمادى الآخرة سنة تسعين وخمسمائة ودفن يوم الاثنين في تربة القاضي الفاضل بالقرافة الصغرى؛ قال ابن خلكان: زرت قبره مراراً {cite:wafayat-ayan}." }
+born: { edtf: "1144", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Dhahabi (Qurra), confirmed on 13 November 2026 against Wikidata Q11916381 (P569, a statement with a reference), item revision 2556805614 (carried from the merged duplicate record).", sources: [source/wikidata] }
 summary:
   ar: "الشيخ الشاطئي أبو محمد وأبو القاسم القاسم بن فيرة بن خلف بن أحمد الرعيني الشاطبي الضرير المقرئ؛ صاحب القصيدة التي سماها «حرز الأماني ووجه التهاني» في القراءات وعدتها ألف ومائة وثلاثة وسبعون بيتاً ولقد أبدع فيها كل الإبداع وهي عمدة قراء هذا الزمان في نقلهم فقلّ من يشتغل بالقراءات إلا ويقدم عليها ويحفظها وهي مشتملة على رموز عجيبة وإشارات خفية لطيفة؛ وكان عالماً بكتاب الله قراءة وتفسيراً وبالحديث مبرزاً فيه وكان إذا قُرئ عليه صحيح البخاري ومسلم والموطأ تُصحح النسخ من حفظه ويُملي النكت على المواضع المحتاج إليها وكان أوحداً في النحو عارفاً بمارونه حسن القاصد خليلاً في قوله وفعله؛ قرأ القراءات على أبي عبد الله محمد بن علي بن محمد بن أبي العاص الفرّي المقري وأبي الحسن علي بن محمد بن هذيل الأندلسي {cite:wafayat-ayan}."
   en: "Al-Shatibi (d. 590) — the blind master of the qira'at; author of Hirz al-Amani wa-Wajh al-Tahani ('al-Shatibiyya'), the 1,173-verse poem that became the standard reference for all students of the readings; manuscripts of Bukhari, Muslim and the Muwatta were corrected against his memory; Ibn Khallikan visited his grave repeatedly {cite:wafayat-ayan}."
@@ -12,6 +14,7 @@ summary:
   tr: "Şeyh Al-Şati'i Ebu Muhammed ve Ebu El-Kasım El-Kasım bin Fira bin Halef bin Ahmed El-Ra'ini El-Şatibi, kör ve şiirci; şiirin yazarı \"Dilekler Hazinesi ve Tebriklerin Yüzü\" olarak adlandırmıştır. Şiiri bin yüz yetmiş üç ayet olarak saymıştır. Bu ayette üstün başarı göstermiştir ve bu dönemin okunanlarının başlıca okumasıdır. Çok az kişi okumaları koruyup ezberlemeden yapar. Okumalar harika semboller ve ince, ince göndermeler içerir. O, Allah'ın Kitabı'nı okuma ve yorumlama konusunda bilgiliydi, hadislerde ise öne çıktı ve ona gerçek bir şekilde okunduğunda, El-Buhari, Müslüman ve El-Muvatta'nın ezberinden doğru kopyaları ve gerekli yerlere nüansları dikte eder. Dilbilgisi konusunda tek kişi, Marunah'ta bilgili ve sözleri ile eylemlerinde iyi bir kasıtlı yoldaştı; okumaları Ebu Abdullah Muhammed ibn Muhammed ibn Ebi el-As el-Fari el-Maqri ve Ebu el-Hasan Ali ibn Muhammed ibn Hudhayl al-Andalusi {cite:wafayat-ayan} altında çalıştı."
   id: "Sheikh Al-Shati'i Abu Muhammad dan Abu Al-Qasim Al-Qasim bin Fira bin Khalaf bin Ahmad Al-Ra'ini Al-Shatibi, si buta dan pembaca; penulis puisi yang ia sebut \"Harta Karun Harapan dan Wajah Ucapan Selamat\" dalam pembacaan. Ia menghitungnya sebagai seribu tujuh puluh tiga ayat. Ia unggul dalam hal itu, dan ini adalah bacaan utama para pembaca pada masa itu. Hanya sedikit yang terlibat dalam pembacaan tanpa melestarikan dan menghafalnya. Puisi tersebut memuat simbol-simbol yang menakjubkan dan referensi yang halus dan halus. Ia memahami Kitab Allah dalam pembacaan dan penafsiran, dan dalam Hadis ia menonjol, dan ketika dibacakan secara otentik, Salinan yang benar dari hafalan Al-Bukhari, Muslim, dan Al-Muwatta dan mendikte nuansa ke tempat-tempat yang diperlukan. Ia satu-satunya yang memahami tata bahasa, menguasai Marunah, dan merupakan teman yang baik dalam kata-kata dan tindakannya; ia mempelajari bacaan di bawah Abu Abdullah Muhammad ibn Ali ibn Muhammad ibn Abi al-As al-Fari al-Maqri dan Abu al-Hasan Ali ibn Muhammad ibn Hudhayl al-Andalusi {cite:wafayat-ayan}."
 gender: male
+roles: [scholar]
 wings: [people]
 periods: [period/crusades-ayyubid-mamluk]
 provenance:
@@ -21,7 +24,7 @@ provenance:
   model: "SWE-2 Flash High"
   run: prose-fill-persons-batch50
 external_ids: { wikidata: "Q2621743", viaf: "88033962" }
-sources: [source/wafayat-ayan, source/wikidata]
+sources: [source/wafayat-ayan, source/wikidata, source/shadharat-dhahab]
 status: { review: published, completeness: 3 }
 relations:
   - { type: lived_in, target: place/bukhara, note: "Place association from the person's nisba/name ⁦(البخاري)⁩; denotes association, not proven residence.", sources: [source/wafayat-ayan], confidence: low }

@@ -26,7 +26,7 @@ El Profeta dijo a Abu Bakr, según Ibn Umar: «Eres mi hermano y mi compañero e
 Ibn al-Athir relata que uno de los politeístas estranguló al Profeta hasta casi matarlo, y Abu Bakr llegó, lo agarró por el hombro y lo apartó de un empujón, y dijo: «¿Vais a matar a un hombre porque dice: mi Señor es Dios?» {cite:usd-al-ghaba p.706}
 
 ## Los diez a quienes se prometió el Paraíso
-Abd al-Rahman ibn Awf relata que el Profeta dijo: «Abu Bakr está en el Paraíso, y Umar está en el Paraíso...» y contó diez. {cite:usd-al-ghaba p.706}
+Abd al-Rahman ibn Awf relata que el Profeta dijo: «Abu Bakr está en el Paraíso, y Umar está en el Paraíso» y contó diez. {cite:usd-al-ghaba p.706}
 
 ## Su mérito tras el Profeta
 Ibn Umar relata que la gente solía decir que el mejor de la comunidad era el Profeta, luego Abu Bakr, luego Umar. {cite:usd-al-ghaba p.707} Al-Sha'bi relata, por Ibn Abbas, que fue el primero en aceptar el islam. {cite:usd-al-ghaba p.703} Abu Salih relata que Umar golpeó al hombre que prefería a cualquiera sobre Abu Bakr, y luego predicó: «Sabed que el mejor de esta comunidad después de su profeta es Abu Bakr». {cite:usd-al-ghaba p.708}

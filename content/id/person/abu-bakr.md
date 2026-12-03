@@ -27,7 +27,7 @@ Nabi berkata kepada Abu Bakr di Ibn Umar: "Engkau adalah saudara dan sahabatku d
 Ibn al-Athir menceritakan bahwa salah satu penganut musyrik mencekik Nabi hingga hampir membunuhnya. Abu Bakr maju, meraih bahunya, dan mendorongnya pergi, sambil berkata: "Apakah engkau akan membunuh orang yang berkata, 'Tuhanku adalah Allah?'" {cite:usd-al-ghaba ص706}.
 
 ## Sepuluh Misionaris
-Abd al-Rahman ibn Awf menceritakan bahwa Nabi berfirman: "Abu Bakr ada di Surga, dan Umar di Surga..." Ia berjanji sepuluh {cite:usd-al-ghaba ص706}.
+Abd al-Rahman ibn Awf menceritakan bahwa Nabi berfirman: "Abu Bakr ada di Surga, dan Umar di Surga" Ia berjanji sepuluh {cite:usd-al-ghaba ص706}.
 
 ## Kebajikan setelah nabi
 Ibn Umar menceritakan bahwa orang-orang dulu mengatakan bahwa Nabi adalah yang terbaik di seluruh bangsa, lalu Abu Bakr, lalu Umar {cite:usd-al-ghaba ص707}. Al-Sha'bi menceritakan dari Ibn Abbas bahwa ia adalah yang pertama memeluk Islam {cite:usd-al-ghaba ص703}. Abu Salih menceritakan bahwa Umar adalah semacam kebaikan dibandingkan Abu Bakr, lalu ia menyampaikan khotbah berkata: "Sesungguhnya, yang terbaik dari bangsa ini setelah nabinya adalah Abu Bakr" {cite:usd-al-ghaba ص708}.

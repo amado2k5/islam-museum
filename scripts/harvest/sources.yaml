@@ -1815,4 +1815,15 @@ sources:
       note: 'cite by card as {cite:islamenc <n>/<card id>}; nothing verbatim beyond 40-word quotes; operator of the site not established; founder authorised the harvest 2 Dec 2026'
     status: enabled
 
+  hadeethenc:
+    name: HadeethEnc.com, Encyclopedia of Translated Prophetic Hadiths (Arabic edition, 72 languages)
+    url: https://hadeethenc.com/ar/home
+    licence: "reuse allowed without modification, naming HadeethEnc.com, with the version number kept (terms read on the English home page, 2 Dec 2026); the museum republishes nothing: facts and its own words, never more than a 40-word quotation"
+    layer: copyrighted-reference
+    method: "read from the unchanged public mirror github.com/Younes12345698/hadeethenc-mirror (Excel files and API objects as published; version 1.8.0 Arabic, updated 14 Oct 2026), with my own scripts (python3 -I) in the harvest workspace; the site's API (https://hadeethenc.com/api/v1/) was called once to confirm the mirror; no further calls"
+    limits:
+      pause_seconds: 2
+      note: "cite as {cite:hadeethenc <id> v<version>}; grade and takhrij are the encyclopedia's own and are attributed to it; hadith wording comes from the registered hadith sources, never from here; opinion rulings are not taken"
+    status: enabled
+
 workspace: /Volumes/exmicroSD/islam-museum-harvest (symlinked from ~/islam-museum-harvest)
