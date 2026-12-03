@@ -2,16 +2,17 @@
 id: concept/istighna-billah
 lang: ur
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/istighna-billah.md}
 ---
 ## خلاصہ
-شیخ اللہ پر استغناء اور کسی چیز سے بے نیازی کے فرق کو واضح کرتے ہیں۔ ان کے نزدیک پہلا حقیقی استغناء اور حقیقی ایمان ہے، جب کہ دوسرا اس چیز سے زہد ہے۔ {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep05 01:23:30}
+شیخ خدا میں خود کفالت اور کسی چیز سے آزادی میں فرق کرتے ہیں۔ پہلا، جیسا کہ وہ کہتے ہیں، حقیقی خود کفالت اور حقیقی ایمان ہے، جبکہ دوسرا اس چیز کی طرف ریاضت ہے۔ {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep05 01:23:30}
 
-## جب لوگ دنیا میں مشغول ہوں
-شیخ کہتے ہیں کہ جب لوگ دنیا میں مشغول ہوں، جیسے تعمیر، جاہ و منصب یا سماجی مقام میں، تو مومن کو اللہ میں مشغول ہونا چاہیے، اور جب لوگ دنیا پر بے نیاز ہو جائیں تو انسان کو اللہ پر بے نیاز ہونا چاہیے۔ {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep05 01:23:00} {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep05 01:24:00}
+## جب لوگ دنیاوی معاملات میں خود کفیل ہوں
+شیخ کہتے ہیں کہ جب لوگ دنیا، تعمیر، مرتبہ، یا سماجی حیثیت میں مصروف ہوتے ہیں تو مومن کو خدا کے بارے میں فکر مند ہونا چاہیے، اور جب لوگ دنیا میں خود کفیل ہوں تو انسان کو خدا میں خود کفیل ہونا چاہیے۔ {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep05 01:23:00} {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep05 01:24:00}
 
-## پہلی علامت: اللہ کے سوا کسی سے نہ ڈرنا
-شیخ کہتے ہیں کہ اللہ پر استغناء کی پہلی علامت یہ ہے کہ انسان اللہ کے سوا کسی سے نہ ڈرے، اور مخلوق کا خوف اس بات کی دلیل ہے کہ اللہ پر استغناء حاصل نہیں ہوا۔ {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep05 01:24:30} {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep05 01:26:00}
+## پہلا نشان: صرف اللہ کا خوف
+شیخ کہتے ہیں کہ خدا میں خود کفالت کی پہلی علامت یہ ہے کہ انسان صرف خدا سے ڈرتا ہے، اور مخلوق سے خوف ظاہر کرتا ہے کہ خدا میں خود کفالت حاصل نہیں ہوئی۔ {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep05 01:24:30} {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep05 01:26:00}
 
-## دوسری علامت: اللہ کے ہاتھ کی چیز
-شیخ کہتے ہیں کہ دوسری علامت یہ ہے کہ انسان اپنے ہاتھ کی چیز کے بجائے اللہ کے ہاتھ کی چیز پر بھروسا کرے۔ {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep05 01:28:00}
+## دوسرا نشان: خدا کے ہاتھ میں کیا ہے
+شیخ کہتے ہیں کہ دوسرا نشان اس بات پر منحصر ہے کہ خدا کے ہاتھ میں کیا ہے، نہ کہ اس شخص کے ہاتھ میں۔ {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep05 01:28:00}

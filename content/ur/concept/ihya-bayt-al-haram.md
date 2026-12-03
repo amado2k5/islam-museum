@@ -2,8 +2,8 @@
 id: concept/ihya-bayt-al-haram
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/ihya-bayt-al-haram.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/ihya-bayt-al-haram.md}
 ---
 ## تعریف
 ایوان مقدس۔ لفظ 'احیا' کا مطلب ہے کسی چیز کو زندہ کرنا؛ فقہاء کے لیے، خدا کے گھر کو زندہ کرنا اس کا مطلب ہے کہ اسے حج کے دوران آباد رکھا جائے، اور بعض میں عمرہ بھی شامل ہے، جو ایک ایسی جگہ کی مانند ہے جو جانداروں سے بھری ہوتی ہے اور مردوں کے ساتھ نظر انداز کی جاتی ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1879}
