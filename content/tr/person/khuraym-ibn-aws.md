@@ -2,12 +2,12 @@
 id: person/khuraym-ibn-aws
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/khuraym-ibn-aws.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/khuraym-ibn-aws.md}
 ---
 
-## Özet
-Huram ibn Av ibn Haritha ibn Lam el-Tay. El-Baladhuri Peygamber'e şöyle dediğini rivayet eder: Eğer Allah sana karışıklık verirse, bana Baqayla'nın {cite:futuh-buldan-maarif-1407} bir kızını ver.
+## Genel Bakış
+Khuraim bin Aws ibn Haritha ibn Lam al-Tai. Al-Baldhuri, Peygamber'e şöyle dediğini rivayet eder: "Eğer Allah sana El-Hirah üzerinde zafer verirse, bana Baqila'nın kızını ver." {cite:futuh-buldan-maarif-1407}
 
 ## Karışıklığı açın
-Halid [[event/conquest-of-al-hira|el-Hirah halkıyla barıştığında]], Huram onu andı, Bashir bin Sa'd ve Muhammed ibn Maslamah el-Ensariyyah onun lehine tanıklık etti. Halid onu yerleşimden dışladı ve kendisine geri verdi. Ailesi onu bin dirhem karşılığında satın aldı ve yaşlıydı. Ona şöyle denir: Onu indirimli sattım. O da dedi ki: On yüzü geçmeyeceğini sanıyordum. Başka bir rivayette, soru soran Rabi'ah'tan bir adamdır ve ilk kişi Al-Baladhuri tarafından belirlenmiştir {cite:futuh-buldan-maarif-1407}.
+Halid halkla barış yaptığında [[event/conquest-of-al-hira|Karışıklık]] Khuraim bunu ona söyledi ve iki Ensari adamı Beşîr ibn Sa'id ile Muhammed ibn Maslamah onun lehine ifade verdi. Halid onu selamdan affetti ve kendisine teslim etti. Halkı onu bin dirheme satın aldı ve yaşlı bir kadındı. Ona: "Değerini düşürdüm." denildi. Dedi ki: "Hiçbir miktarın binin üzerinde olabileceğini düşünmemiştim." Başka bir raporda sorgu yapanın Rabi'ahlı bir adam olduğu söyleniyor, ancak ilki Balduri'de daha yerleşiktir. {cite:futuh-buldan-maarif-1407}

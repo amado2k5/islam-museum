@@ -2,10 +2,24 @@
 id: person/jamil-ibn-abdallah-al-udhri
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/jamil-ibn-abdallah-al-udhri.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/jamil-ibn-abdallah-al-udhri.md}
 ---
 ## Özet
 Cemil bin Abdullah bin Muammer El-Adhri, Jamil Buthayna olarak bilinir. Al-Mas'udi, Buthayna'daki şiirlerinden bir satır alıntılayarak "ruhlar zorunlu askerlerdir" doktrinini göstermiştir; ruh, yaratılmadan önce kendi ruhuna bağlanmıştır. {cite:muruj-al-dhahab p. 360}
 
-Müzenin verilerinde başka bir bilgi bulunmamaktadır ve ek bir kaynağa ihtiyaç vardır.
+## İbn Khallikan'a göre: 'Wafayat al-A'yan'
+
+İbn Hallikan, "Cemil Buthayna"da onun hakkında Abu Amr Cemil ibn Abdullah ibn Muammar ibn Sabah ibn Hubyan ibn Hann ibn Rabi'ah ibn Haram ibn Sabah ibn Abd ibn Kathir ibn Adhra ibn Sa'd ibn Hudaym ibn Zayd ibn Layth ibn Sud ibn Aslam ibn al-Haf ibn Quda'ah adıyla yazar; ünlü şair, Buthina'nın yoldaşı ve Arapların aşıklarından biridir. Çocukken onu sevdiğini söyler. Büyüdüğünde, onun konuşmalarını reddeder, onun hakkında şiir okur ve gizlice ona gelirdi; evleri Wadi al-Qura idi. Şiir koleksiyonu iyi bilinir, bu yüzden hiçbirini anmaya gerek yoktur. {cite:wafayat-ayan vol. 1 p. 366}
+
+İbn Asakir'den 'Tarih Dimashq'ta ona şöyle denilmiştir: Kur'an'ı okursan, şiirden sana dönerim. Anas ibn Malik'in ona, Allah'ın Elçi'nin 'Şiirde hikmet vardır' dediğini bildirdiğini söyledi. {cite:wafayat-ayan vol. 1 p. 366} Jumil ve Buthaina her ikisinin de Banu Udhra'dan oldukları, Buthayna'nın Um Abd al-Malik'in kunya'sı olduğu ve Banu Udhra arasında güzellik ve sevginin büyük olduğu belirtilir. Bir Udhra Bedevi'nin halkı hakkında sorulduğu bir söz anlatır ve şöyle demiştir: Severlerse ölen insanlardır. Onu duyan bir köle kız şöyle dedi: Bu Udhra ve Kabe'nin Efendisidir. {cite:wafayat-ayan vol. 1 p. 366}
+
+'Al-Aghani'nin yazarından, Kathir Azza'nın güzel bir anlatıcı, Cemil ise Hudbah ibn Khasram'ın anlatıcısı, Hadbah'ın ise El-Hutay'ah'ın anlatıcısı olduğu ve El-Hutay'ah'ın Zuhayr ibn Ebi Sulma ile oğlu Ka'b'ın anlatıcısı olduğu anlatılır. {cite:wafayat-ayan vol. 1 pp. 366-367} Daha sonra şiirlerinden parçalar da dahil eder; Tayma'nın Layla hanedanı hakkında dizeler de var; bazı kişilerin bunları 'Majnun Leyla ama onun değil' şiirinde kullandığını, ancak birçok kişinin şiirinin Araplar arasında en güzel şiir olduğunu çünkü içindeki şiirler olduğunu söyler. {cite:wafayat-ayan vol. 1 p. 367}
+
+Kathir, Jamila ile tanışma hikayesini anlatır; Jamil ondan Buthaina ile randevu ayarlamasını istemiştir ve Kahir, Abu Buthaina dinlerken dizeler okur. Onun cevabından 'Dumat' zamanını öğrenir ve Jamila'ya haber verir. Şafak sökene kadar orada toplanırlar ve Kathir daha iyi bir buluşma görmediğini söyler. {cite:wafayat-ayan vol. 1 pp. 368-369} Daha sonra İbn Asakir'in İbn Anbari'den söylediği güzel ve başkaları tarafından da anlatılan ayetleri aktarır. {cite:wafayat-ayan vol. 1 pp. 369-370}
+
+Sonra Yargıç Harun ibn Abdullah'ın şöyle dediğini belirtir: Cemil bin Muammer, Abdulaziz bin Mervan'a onu övmek için Mısır'a geldi. Baba izin verdi, övgülerini dinledi, ödülünü verdi ve Bothayna'ya olan sevgisini sordu. Halkıyla konuşmaya söz verdi, kalmasını emretti ve ona bir ikametgah verdi. Orada sadece kısa bir süre kaldı, ta ki seksen iki yılında orada ölene kadar. {cite:wafayat-ayan vol. 1 p. 370}
+
+Abbas ibn Sahl Al-Sa'idi'den Al-Zubayr ibn Bakkar'dan, hastalığı sırasında kendini teslim ederken Cemil'e döndüğünü anlatır. Cemil ona şöyle dedi: Hiç şarap içmemiş, zina etmemiş, kimseyi öldürmemiş ve Allah'tan başka bir tanrı olmadığını şahit eden bir adam hakkında ne dersin? Abbas dedi ki: Sanırım hayatta kaldı ve cennet için umuyorum. O kim? Dedi ki: Benim. Abbas dedi ki: Yirmi yıl boyunca Buthayna'ya tutunurken teslim olmadığını düşünüyorum. Cemil, bu dünyanın son gününde şüpheden ona elini sürmediğine yemin etti, bu yüzden ölene kadar kaldılar. {cite:wafayat-ayan vol. 1 p. 370} İbn Hallikan ise Muhammed bin Ahmed ibn Cafer el-Ahvazi'nin Cemil'in Mısır'da öldüğü hastalıktan hastalandığını söylediğini ve bu hikayeyi anlattığını, ardından 'Allah doğru olanı en iyi bilir' dediğini ekler; bu hikaye, ilk anlatıcının Şam'daki kliniği ve Mısır'da Ahvazi ile birlikte geçirdiğini belirtir. {cite:wafayat-ayan vol. 1 p. 370}
+
+"Al-Aghani"de El-Esma'i hakkında ne olduğunu söyler: Mısır'da ölüm yaklaşırken güzel bir kişiye tanık olan bir adam ona bunu söyledi, bu yüzden onun için dua etti ve ölüm haberini Buthaina'nın grubuna kendisine emanet edilen şekilde iletmesini ve bunu kendisinin yaptığını söyledi. Buthaina çıktı ve eğer doğruysa onu öldürdüğünü, yalan söylüyorsa onu ifşa ettiğini söyledi. Jamil'in kıyafetlerini görünce bağırdı ve yüzünü kapattı, mahalledeki kadınlar onunla birlikte toplanıp ağladılar, ta ki şok olana kadar. Adam, o gün kimsenin bu kadar ağladığını ve ağladığını görmediğini söyledi. {cite:wafayat-ayan vol. 1 pp. 370-371}

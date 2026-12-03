@@ -2,8 +2,8 @@
 id: person/imam-shamil
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/imam-shamil.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/imam-shamil.md}
 ---
 ## Özet
 İmam Şamil (26 Haziran 1797 – 1871), Kafkasya İmametliği'nin üçüncü imamı, Kafkasya Savaşı sırasında Kuzey Kafkasya'nın Rus İmparatorluğu'na karşı direnişinin siyasi, askeri ve manevi lideri ve Nakşidi Sufi tarikatında bir şeyhti; kendisine 'Kafkasya Kartalı' lakabı verilmiştir. {cite:wikipedia-imam-shamil-en} {cite:britannica-shamil}
@@ -40,7 +40,7 @@ Hacı Murad'ın Ruslardan ayrılıp 1841'de onlara katılmasıyla gücü arttı;
 ## Son Yıllar
 Yakalandıktan sonra Şamil, Çar II. Alexander ile görüşmek üzere Saint Petersburg'a gönderildi, ardından Moskova yakınlarındaki Kaluga'ya sürgün edildi. İklimden şikayet eden Şamil, Aralık 1868'de Kiev'e taşınmasına izin verildi; burada Alexandrovskaya Caddesi'nde bir saray verildi ve 'sıkı ama yük olmayan' bir denetim altında yaşadı. Lüks yaşam tarzı ona uygun görünüyordu; bu, Kiev'den yazdığı mektuplarla da kanıtlanıyordu. {cite:wikipedia-imam-shamil-en}
 
-1859'da oğullarından birine şöyle yazdı: "Mutlak hükümdar Tanrı'nın isteğiyle, inanmayanların eline düştüm... Ve büyük imparator beni buraya yerleştirdi... Halılar ve her türlü gereklilikle geniş bir yüksek evde" — İngilizce makalede de belirtildiği gibi. {cite:wikipedia-imam-shamil-en}
+1859'da oğullarından birine şöyle yazdı: "Mutlak hükümdar Tanrı'nın isteğiyle, inanmayanların eline düştüm"; "Büyük imparator beni buraya yerleştirdi"; "Halılar ve her türlü gereklilikle dolu yüksek bir evde"—İngilizce makalede de belirtildiği gibi. {cite:wikipedia-imam-shamil-en}
 
 1869'da Mekke'ye hac yolculuğu yapmasına izin verildi: Kiev'den Odessa'ya seyahat etti, ardından İstanbul'a yelken açtı; burada Sultan Abdülaziz onu karşıladı ve Topkapı Sarayı'nda misafir olarak kaldı. Mekke'de Emir Abdelkader Al-Cazairi ile tanıştı ve hac sırasında konuştular. {cite:wikipedia-imam-shamil-en}
 

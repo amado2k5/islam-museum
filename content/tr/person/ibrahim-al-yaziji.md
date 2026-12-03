@@ -2,8 +2,8 @@
 id: person/ibrahim-al-yaziji
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/ibrahim-al-yaziji.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/ibrahim-al-yaziji.md}
 ---
 # İbrahim El-Yazji
 
@@ -17,7 +17,7 @@ Beyrut'ta, babasının ünlü Lübnanlı şair Nassif Al-Yazji olduğu bilgili b
 İngilizce makaleye göre, en ünlü entelektüel bağlılıklarından biri, "Dil ile birleşenler arasında Arapça'yı din üzerinde kimlik bağı olarak savunmak"tı; bu, Yasser Süleyman'ın ifadesiyle, yaşamı boyunca "açık ve ünlü" savunduğu rönesans döneminin sosyal ve politik projesiydi. En önemli pratik yeniliklerinden biri, Arap harflerinin şekillerini yaklaşık 300'den 60'a kadar basitleştirmekti; ta ki bu harfler Latin harflerine yaklaşana kadar ve bu da Arap daktilosunun oluşumuna katkıda bulundu. {cite:wikipedia-ibrahim-al-yaziji-en}
 
 ## Güncel atasözü
-Khair al-Din al-Zarkali şöyle dedi: "Edebiyat ve dil bilgini," ve Umar Rida Kahhala ise: "Edebi bir figür, bir dilbilimci." dedi. Muhammad Rashid Rida, Arapça makalede belirtildiği gibi, "Levant'ın Hristiyan yazarları arasında en üst düzeylerden biriydi ve Arapça dilindeki özeni ve araştırmalarıyla tanınıyordu... Ve halkı onun statüsüne saygı duyuyor," ardından hayranlığı, kibri ve kibirinden şikayet etti. Arapça makalede ayrıca kaynak belirtilmeden Mason örgütüne ait olduğu söylendiği belirtiliyor. {cite:wikipedia-ibrahim-al-yaziji-ar}
+Hayreddin el-Zarkali şöyle dedi: "Edebiyat ve dil bilgini," ve Ömer Rida Kahala ise: "Bir edebi figür, bir dilbilimci." dedi. Muhammed Reşid Rida, Arapça makalede belirtildiği gibi, "Levant'taki Hristiyan yazarların en üst sıralarından biriydi ve Arapça dilindeki özeni ve araştırmalarıyla tanınıyordu"; "ve halkı onun statüsüne saygı duyuyor," ardından hayranlığı, kibir ve kibirinden şikayet etti. Arapça makalede ayrıca kaynak belirtilmeden Masonik örgüte ait olduğu söyleniyor. {cite:wikipedia-ibrahim-al-yaziji-ar}
 
 ## Dini hakkında bir not
 Hiçbir metin İbrahim el-Yazji'yi dini aidiyet olarak açıkça belirtmemektedir. İngilizce makaledeki tek kilise ifadesi babasına atıfta bulunur: Nassif, Homs'tan bir kraliyet Katolik ailesinde doğmuştur — bir aile çerçevesi, oğul hakkında bir ifade değil. Tek kişisel tanım, Arapça makalede alıntılanan Rashid Rida'ya aittir; burada onu "Levant'ın ilk Hristiyan yazarları sınıfı" olarak görür — tek bir metinde çağdaş bir konuşma. İncil'in çevirisi Cizvitler tarafından sipariş edilmiştir ve eser aidiyetin bir tanıklığı değildir; seküler Arap kimliği çağrısı onun politikasını tanımlar, aidiyet ya da inkâr değil. Tek yapısalcı Wikidata'nın değeri olan "İslam", aileyle ilgili her metin kaynağıyla çelişir ve yanlış ele alınır. Aile gözetimiyle verilen tek kişisel tanıklık, Mai Ziadeh ve Suleiman al-Bustani vakalarında 'bilinmeyen' olarak kabul edilen ifadedir; bu yüzden burada dinini 'bilinmeyen' olarak kaydetmiş, her iki okumayı ezberleyip konuyu kurucuya karar için havale etmiştir. {cite:wikipedia-ibrahim-al-yaziji-en} {cite:wikipedia-ibrahim-al-yaziji-ar} {cite:wikidata-ibrahim-al-yaziji}
