@@ -2,15 +2,24 @@
 id: person/abu-bakr-ibn-abd-al-baqi
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-person-02-b13
-  source: content/en/person/abu-bakr-ibn-abd-al-baqi.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/abu-bakr-ibn-abd-al-baqi.md}
 ---
 ## Vue d'ensemble
-Abu Bakr Muhammad ibn 'Abd al-Baqi al-Ansari, cadi du maristan ; son grand-père était 'Amr ibn Ka'b ibn Malik al-Ansari. Il entendit beaucoup et présenta le hadith avec ses isnads ; al-'Allaf écrivit dans son histoire 'Umrani : « je n'ai jamais vu son pareil — jaloux de la vérité, ne disant rien d'autre » ; il était juriste shafi'ite et poète prolifique qui, selon son propre récit, avait travaillé quatre copies sur l'arithmétique et la géométrie. {cite:shadharat-dhahab p.586-587}
+Muhammad ibn Abd al-Baqi ibn Muhammad al-Ansari al-Ka'bi, Abu Bakr, connu sous le nom de Qadi du Maristan, était un érudit du droit de l'héritage et de l'arithmétique et écrivit des ouvrages à leur sujet. Al-Zirikli indique sa naissance en 442 H et sa mort en 535 H, qu'il rend en 1050 et 1141 ap. J.-C., et affirme qu'il naquit et mourut à Bagdad et séjourna quelque temps à La Mecque {cite:al-aalam vol. 6 p. 183}. Ibn al-Imad affirme que sa lignée rejoint Ka'b ibn Malik al-Ansari, l'un des trois qui restèrent derrière, et l'appelle le qadi al-Ansari al-Baghdadi, le Hanbali, le vendeur de tissu, le musnid d'Irak. {cite:shadharat-dhahab vol. 6 p. 177}
 
-## L'histoire des perles
-Il rapporta que sa mère acheta un collier de perles pour deux mille dinars, et il dit qu'aucune paire de perles n'y valait cent dirhams — examiné, le collier se révéla exactement tel — et il fut éprouvé avec le Livre de l'optique et le Manuel des joailliers jusqu'à ce que les gens s'en remettent à lui dans ces sciences. Né le 10 Safar 442, il mourut le vendredi 2 Rajab 535, à quatre-vingt-treize ans. {cite:shadharat-dhahab p.586-587}
+## Apprentissage et transmission
+Ibn al-Imad raconte qu'il a fréquenté Abu Ishaq al-Barmaki, qu'il a entendu Ali ibn Isa al-Baqillani, Abu Muhammad al-Jawhari, Abu al-Tayyib al-Tabari et d'autres, étudié le droit sous la direction du qadi Abu Ya'la, excellé en arithmétique et géométrie, partagé de nombreuses sciences, et que le sommet de la chaîne de transmission de son époque lui revenait. {cite:shadharat-dhahab vol. 6 p. 177} Un mashyakha de ses maîtres, en cinq parties, fut compilé pour lui, selon al-Zirikli. {cite:al-aalam vol. 6 p. 183}
+
+Ibn al-Imad cite le Dhayl Tabaqat al-Hanabila d'Ibn Rajab : il est né le mardi 10 de Safar 442, a mémorisé le Coran à l'âge de sept ans, étudié la loi de l'héritage, l'arithmétique, l'algèbre, al-muqabala et la géométrie, y a excellé, écrit à leur sujet et témoigné devant al-Damghani. Il cite Ibn al-Sam'ani disant qu'il avait parlé bien et doucement, qu'il n'avait vu personne de plus complet dans les arts, et qu'il l'avait entendu dire qu'il se repentait de toutes les connaissances qu'il avait acquises, sauf le hadith et leur connaissance. {cite:shadharat-dhahab vol. 6 p. 178} Ibn al-Khashshab est cité comme disant qu'il fut honnête, ferme dans sa transmission et prudent, et Ibn Nasir affirmant qu'il ne restait plus personne après lui pour prendre sa place dans son apprentissage. {cite:shadharat-dhahab vol. 6 p. 179}
+
+Ibn al-Imad donne aussi sa phrase selon laquelle celui qui sert les encriers, servira les chaires, et lui attribue deux vers conseillant de garder sa langue sur trois choses : l'âge, la richesse et l'école. {cite:shadharat-dhahab vol. 6 p. 177}
+
+## Captivité parmi les Byzantins
+Ibn al-Sam'ani raconte qu'il l'entendit dire que les Byzantins l'avaient capturé et qu'il était resté prisonnier pendant un an et demi, dont cinq mois avec un collier au cou et des chaînes aux mains et aux pieds ; qu'ils lui avaient demandé de dire quelque chose sur le Messie, ce qu'il refusa ; et qu'il apprit l'écriture byzantine en prison. {cite:shadharat-dhahab vol. 6 p. 178} Al-Zirikli mentionne la même captivité et note une étude en allemand de sa vie et de son œuvre par l'orientaliste suisse Suter. {cite:al-aalam vol. 6 p. 183}
+
+## L'histoire du collier
+Ibn al-Imad raconte d'Ibn Abi al-Fawaris qu'il entendit le qadi dire qu'en séjournant près de La Mecque, il fut frappé de faim et trouva un sac de soie contenant un collier de perles ; il trouva alors un vieil homme appelant pour le collier avec cinq cents dinars à celui qui le rendrait, et le rendit et refusa l'or. Il dit qu'il avait quitté La Mecque par mer, que le navire s'était brisé, qu'il avait atteint une île sur un morceau d'épave, enseigné à ses habitants le Coran et l'écriture et gagné beaucoup d'argent ; ils l'ont ensuite marié à une orpheline, et il a vu le même collier à son cou, son père étant le vieil homme qui priait pour que Dieu le réunisse avec celui qui le lui rendait afin qu'il puisse le marier à sa fille. Il dit avoir hérité du collier après sa mort et celle de leurs deux fils et l'avoir vendu pour cent mille dinars. {cite:shadharat-dhahab vol. 6 pp. 179-181} Après l'histoire, Ibn al-Imad cite Ibn Rajab selon lequel un cadeau pour la restitution d'une fiducie ne peut être accepté que dans l'intention de le rembourser. {cite:shadharat-dhahab vol. 6 p. 181}
+
+## Sa mort
+Ibn al-Imad affirme qu'il est mort à Rajab 535 H, à l'âge de quatre-vingt-treize ans et cinq mois. {cite:shadharat-dhahab vol. 6 p. 177} Il cite Ibn al-Jawzi disant que deux astrologues présents à sa naissance ont convenu que sa vie durerait cinquante-deux ans, et qu'il a dit : « et voilà que j'ai dépassé quatre-vingt-dix ans ». {cite:shadharat-dhahab vol. 6 pp. 178-179} Ibn al-Jawzi dit qu'il l'a vu après quatre-vingt-treize ans, les sens vigoureux et l'esprit stable, qu'avant sa mort il a demandé qu'on creuse sa tombe plus profondément que d'habitude et que deux versets de la sourate Sad y soient inscrits, et que pendant trois jours avant sa mort, il n'a cessé de réciter le Coran, jusqu'à ce qu'il soit décédé le mercredi 2 de Rajab, et soit enterré à Bab Harb aux côtés de son père, près de Bishr al-Hafi. {cite:shadharat-dhahab vol. 6 p. 179}
