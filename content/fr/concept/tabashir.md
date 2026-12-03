@@ -2,33 +2,33 @@
 id: concept/tabashir
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/concept/tabashir.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/tabashir.md}
 ---
 
 ## Nature
-Les racines de la canne perforée, réputées brûler parce que leurs pointes se frottent lorsque le vent les traverse ; cela se produit en Inde. {cite:canon-ibn-sina-print-v1 p.498}
+Les racines des roseaux sont creuses, et on dit qu'elles brûlent parce que leurs extrémités se frottent les unes contre les autres lorsque le vent les touche ; cela se produit dans le sol indien. {cite:canon-ibn-sina-print-v1 p.498}
 
 ## Tempérament
-Froid au deuxième degré et sec au troisième. {cite:canon-ibn-sina-print-v1 p.498}
+Froid au deuxième degré et sec au troisième degré. {cite:canon-ibn-sina-print-v1 p.498}
 
-## Actions et propriétés
-Il possède de l'astringence et de l'expulsion, ainsi qu'un peu de pouvoir de dissolution. Son refroidissement est plus fort, et sa dissolution vient d'une légère amertume en son sein ; à travers sa dissolution et son astringence, son séchage devient fort. Ses pouvoirs sont mêlés, comme une rose. {cite:canon-ibn-sina-print-v1 p.498}
+## Verbes et propriétés
+Il contient des astringents et des répulsifs, ainsi qu'une légère solubilité. Son froid est plus fort, et sa dissolution résulte d'une légère amertume en son sein ; par la dissolution et l'astringant, sa sécheresse augmente en intensité. Sa force est mixte, comme celle d'une rose. {cite:canon-ibn-sina-print-v1 p.498}
 
-## Organes de la tête
-Elle aide la muguette, et elle aide l'état que le livre appelle tawahhush, une peur ou une mélancolie. {cite:canon-ibn-sina-print-v1 p.498}
+## Orgue de tête
+Le château aide, et aide l'État appelé « Tawahosh » dans le livre, ce qui signifie terreur ou chagrin. {cite:canon-ibn-sina-print-v1 p.498}
 
-## Organes de l'œil
-Il aide à provoquer les gonflements chauds de l'œil. {cite:canon-ibn-sina-print-v1 p.498}
+## Organes oculaires
+Aide à soulager le gonflement des yeux brûlants. {cite:canon-ibn-sina-print-v1 p.498}
 
 ## Organes du thorax
-Cela renforce le cœur et aide à la palpitation chaude. {cite:canon-ibn-sina-print-v1 p.498}
+Ce médicament renforce le cœur et aide à soulager les palpitations chaudes. {cite:canon-ibn-sina-print-v1 p.498}
 
-## Organes de digestion
-Elle aide contre la soif, les vomissements et l'inflammation de l'estomac ainsi que sa faiblesse, et empêche la bile jaune de s'écouler dans l'estomac. {cite:canon-ibn-sina-print-v1 p.498}
+## organe digestif
+Ce médicament aide à soulager la soif, les vomissements, la gastrite et la faiblesse, ainsi qu'à empêcher l'écoulement de bile dans l'estomac. {cite:canon-ibn-sina-print-v1 p.498}
 
 ## Organes excréteurs
-Il empêche l'humour jaune. {cite:canon-ibn-sina-print-v1 p.498}
+Empêche l'humour jaune. {cite:canon-ibn-sina-print-v1 p.498}
 
 ## Fièvres
-Il prévient les fièvres aiguës. {cite:canon-ibn-sina-print-v1 p.498}
+Ça évite la forte fièvre. {cite:canon-ibn-sina-print-v1 p.498}

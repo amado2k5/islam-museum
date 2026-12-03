@@ -2,29 +2,29 @@
 id: concept/tacrid-allusion
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/concept/tacrid-allusion.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/tacrid-allusion.md}
 ---
-## Vue d'ensemble
-Ta'rid est une allusion, l'opposé d'une affirmation simple : un discours qui peut porter le sens voulu ou un autre. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5412}
+## Résumé
+Explicite, c'est-à-dire des énoncés qui peuvent avoir des significations intentionnelles et d'autres. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5412}
 
-## Une demande en mariage voilée à une veuve
-Une demande en mariage voilée à une femme pendant la période d'attente de la mort de son mari est légale par accord, selon le verset de la sourate de la Vache concernant l'allusion à une demande en mariage à une femme (verset 235). {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5413}
+## Faire d'Iftar la fiancée d'une femme en attente de la mort
+Il est permis d'impliquer une femme qui attend ('iddah) afin que la femme qui attend meure par consensus, comme Allah le dit dans la sourate Al-Baqarah (verset 235) à propos de saluer les femmes. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5413}
 
-## Une demande en mariage voilée à une femme divorcée
-La plupart des juristes l'accordent à une femme divorcée de façon irrévocable pendant sa période d'attente ; les Malikis, la vision Shafii plus connue, et une vision hanbali le permettent, tandis que la vision Shafii, moins connue, et l'une d'Ahmad l'interdisent. Les Hanafis l'interdisent à toute femme en instance de divorce, et lient sa légalité à la possibilité ou non de quitter sa maison. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5413}
+## Présentation des sermons 'Iddah qui ne s'appliquent pas rétroactivement
+La majorité des juristes l'autorisent pour l'opinion la plus claire ou la plus connue, selon Malikis et Shafi'i dans l'opinion la plus claire et Hanbali, tandis que Shafi'i et l'une des opinions d'Ahmad l'interdisent, tandis que Hanafi l'interdisent à toute femme en attente de divorce, liant sa permissibilité à l'éligibilité à être libérée de la période d'attente. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5413}
 
-## Exemples
-Comme « tu es belle ; qui en trouverait quelqu'un comme toi ? » et d'autres phrases similaires. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5413}
+## Paroles prononcées dans les sermons
+Comme dire : Tu es belle, et qui pourrait trouver quelqu'un comme toi ? Et ainsi de suite. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5413}
 
-## Allusion à la calomnie
-Pour les Malikis, celui qui fait allusion à la calomnie est puni par le hadd si le contexte le confirme, tandis qu'un père n'est pas ainsi puni pour son enfant ; une vision d'Ahmad est d'accord. Les Hanafis disciplinent sans le hadd, pour le doute. Les Shafiis considèrent que c'est de la calomnie uniquement s'il le pensait et que la formulation peut la supporter. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5414}
+## Exposition par l'élégance
+Selon Malik, une personne est limitée par la diffamation si elle est comprise par les preuves, et un père ne limite pas son enfant, ce qui est l'une des opinions d'Ahmad. Les hanafites ne le limitent pas sans doute. Shafi'i ne considère pas cela comme une calomnie à moins qu'il ne le veuille et que ses paroles ne le tolèrent, et certains disent que c'est une métaphore. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5414}
 
-## Allusion à un poursuivant musulman
-Il est permis de faire allusion à un musulman pour tuer celui qui vient le ramener dans la demeure de l'incrédulité, comme la parole d'Umar à Abu Jandal : « le sang de l'un d'eux est le sang d'un chien ». {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5414}
+## Tuer un étudiant par un musulman
+Il est permis d'exposer un musulman à l'assassinat de quiconque vient exiger qu'il le ramène dans le pays de l'incrédulité, comme Umar l'a dit à Abu Jandal : « Le sang de l'un d'eux n'est que le sang d'un chien. » {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5414}
 
-## Allusion à un confesseur pour rétracter
-Dans la vision plus sasine des Shafii, le juge peut faire allusion à un homme confessant pour se rétracter, comme dans le vol « peut-être l'avez-vous pris sans gardien » ; les Hanafis et les Hanbalis le recommandent, sur la base de Ma'iz. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5414} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5415}
+## Exposition au quartier général après le retour
+Selon les Shafi'i de l'école Sahih, les juges sont autorisés à retirer leurs aves, par exemple en disant lors du vol : « Peut-être l'as-tu pris sans protection. » Selon Hanafi et Hanbali, cette confession est recommandée sur la base du hadith des chèvres. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5414} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5415}
 
-## Référence
-L'allusion est prise en compte par le mariage, les périodes d'attente, les pénalités, les trêves et les serments. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5415}
+## Références
+L'exposition est mentionnée dans le mariage, les périodes d'attente, le hudud, les cessez-le-feu et les serments. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5415}

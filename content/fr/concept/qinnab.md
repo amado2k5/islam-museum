@@ -2,24 +2,24 @@
 id: concept/qinnab
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/concept/qinnab.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/qinnab.md}
 ---
 
 ## Nature
-La note de la rédaction indique que qinnab est shahdanaj, et fait référence au livre al-Mu'tamad fi al-adwiya al-mufrada d'al-Malik al-Muzaffar Yusuf ibn Umar ibn Ali ibn Rasul {cite:canon-ibn-sina-print-v1 p.653}
+Les notes de la rédaction indiquent qu'Al-Qaynab est Shahdanj, et font référence au livre Al-Mu'ta'id fi Al-Adawiyah al-Mufradah du roi Al-Muzaffar Yusuf ibn Umar ibn Ali ibn Rasul {cite:canon-ibn-sina-print-v1 p.653}
 
-## Actions et propriétés
-Sa graine chasse les vents et sèche ; elle est difficile à digérer, de mauvaise humeur et fortement chauffée ; la graine torréfiée est moins nocive, et le sakanjabin sucré en repousse les dommages {cite:canon-ibn-sina-print-v1 p.653}
+## Verbes et propriétés
+Les graines résistent au vent et les assèchent ; sont difficiles à digérer, ont un goût désagréable et sont très chaudes ; les graines grillées sont moins dangereuses, et le doux Sakanjabin résiste à ce danger. {cite:canon-ibn-sina-print-v1 p.653}
 
 ## Gonflements et pustules
-Une décoction des racines de la variété sauvage est une cataplasme pour les gonflements chauds et l'érysipèle {cite:canon-ibn-sina-print-v1 p.654}
+Faire bouillir les racines sauvages des variétés est utilisé comme compost pour le gonflement de la chaleur et pour le blé {cite:canon-ibn-sina-print-v1 p.654}
 
-## Organes de la tête
-Son jus et son huile sont bénéfiques contre la douleur aux oreilles ; la tête est lavée avec le jus de sa feuille ; et sa graine provoque des maux de tête à cause de sa forte chaleur et de sa vapeur {cite:canon-ibn-sina-print-v1 p.654}
+## Orgue de tête
+Son jus et son huile aident à soulager les douleurs d'oreille ; il lave la tête avec son jus de feuille ; et ses graines provoquent des maux de tête à cause de leur chaleur intense et de sa vapeur. {cite:canon-ibn-sina-print-v1 p.654}
 
-## Digestion et organes de nutrition
-Sa graine est difficile à digérer et mauvaise pour l'estomac {cite:canon-ibn-sina-print-v1 p.654}
+## Organes d'alimentation
+Les graines sont difficiles à digérer et nuisibles à l'estomac {cite:canon-ibn-sina-print-v1 p.654}
 
 ## Utérus, menstruation, fœtus et désir (étiqueté liste de livres, conservée pour la décision du fondateur)
-Le livre indique que sa graine, si elle est largement absorbée, coupe le sperme {cite:canon-ibn-sina-print-v1 p.654}
+Le livre mentionne que ses graines, si elles sont consommées en excès, coupent le sperme {cite:canon-ibn-sina-print-v1 p.654}

@@ -2,13 +2,13 @@
 id: concept/saltanat-al-kawakib
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/concept/saltanat-al-kawakib.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/saltanat-al-kawakib.md}
 ---
 ## Vue d'ensemble
-Selon al-Masudi, les astronomes parlèrent de la fin du monde, de son déclin et de son retour à neuf. Ils disaient que le sultan de cette époque appartenait à la Vierge (*al-sunbula*), qui dure sept mille ans, l'âge de ce monde humain, et que Jupiter l'aida dans sa gouvernance. {cite:muruj-al-dhahab p.522}
+Selon Al-Maswadi, les astronomes parlent de la fin du monde, de son déclin et du retour du monde. Ils disent que le souverain de cette époque vient de la Vierge (*Sunbula*), qui a duré sept mille ans, c'est-à-dire l'âge de ce monde humain, et que Jupiter l'a aidé à le maîtriser. {cite:muruj-al-dhahab p.522}
 
-## Le cycle du monde
-Leur récit de la fin du monde est que la planète gouvernante complète sa distance par ses pouvoirs accomplit à plusieurs reprises, et lorsqu'elle l'atteint, l'annihilation et la décomposition tombent. Lorsque les planètes terminent leurs cours et leurs révolutions, la gouvernance revient au premier d'entre eux, et les personnes et formes de chaque monde reviennent avec la convergence des affaires, et ainsi l'affaire du monde se poursuit à l'infini. {cite:muruj-al-dhahab p.522}
+## Tournoi mondial
+L'histoire de la fin du monde est que la planète dominante parcourt la distance complète avec sa puissance à plusieurs reprises, et lorsque cela se produit, la planète sombre dans la destruction et le déclin. Lorsque les planètes terminent leurs trajectoires et leurs cycles, la gouvernance revient à ses débuts, et les humains et les formes reviennent dans chaque monde avec la matière accumulée, de sorte que les affaires mondiales continuent éternellement. {cite:muruj-al-dhahab p.522}
 
-Ils affirmaient que le sultanat du Bélier dure douze mille ans, et le sultanat du Taureau onze mille ans. {cite:muruj-al-dhahab p.522}
+Ils affirment que le Sultanat du Bélier a duré douze mille ans, et que le Sultanat du Taureau a duré onze mille ans. {cite:muruj-al-dhahab p.522}

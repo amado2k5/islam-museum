@@ -2,18 +2,18 @@
 id: concept/qaqula
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/concept/qaqula.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/qaqula.md}
 ---
 
 ## Nature
-Il y en a de grands et de petits. Les grands sont comme une petite noix, noirs, qui s'effritent d'un grain blanc qui pique la langue comme du cubeb et dégage un parfum ; les petits ont une forme semblable au clou de girofle et sont également parfumés. L'éditeur note dans une note de bas de page qu'il s'agit de cardamome {cite:canon-ibn-sina-print-v1 pp.642-643}
+Il y en a de grands et de petits. Les grands ressemblent à de petites noix, noires, broyées à partir de graines blanches qui piquent la langue comme des cubes et dégagent un parfum ; les petites ressemblent aussi aux clous de girofle par leur forme et leur arôme. L'éditeur note en marge qu'il s'agit de la cardamome {cite:canon-ibn-sina-print-v1 pp.642-643}
 
 ## Tempérament
-Chaud et sec au troisième degré {cite:canon-ibn-sina-print-v1 p.643}
+Classe trois chaude et sèche {cite:canon-ibn-sina-print-v1 p.643}
 
-## Actions et propriétés
-Avec son chauffage, il présente de l'astringance, surtout celle qui comporte un calice, et surtout le calice lui-même {cite:canon-ibn-sina-print-v1 p.643}.
+## Verbes et propriétés
+Lorsqu'il est chauffé, le gobelet présente une adhérence, surtout le type de coupe, en particulier le gobelet. {cite:canon-ibn-sina-print-v1 p.643}
 
-## Digestion et organes de nutrition
-Avec l'eau de mastic et de deux grenades, il bénéficie des vomissements et des nausées, et renforce l'estomac {cite:canon-ibn-sina-print-v1 p.643}
+## Organes d'alimentation
+Avec de l'eau mastic et deux grenades, ce remède est bénéfique contre les vomissements et les nausées, ainsi qu'en renforçant l'estomac. {cite:canon-ibn-sina-print-v1 p.643}

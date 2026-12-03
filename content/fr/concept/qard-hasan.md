@@ -2,43 +2,43 @@
 id: concept/qard-hasan
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/concept/qard-hasan.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/qard-hasan.md}
 ---
 ## Résumé
-Sur al-Baqara 245, Sha'rawi soutient que dépenser pour la cause de Dieu est un prêt à Dieu. Il prend un bon prêt pour être un prêt fait avec de l'argent légal, et dit que sa récompense est multipliée par la mesure de Dieu, et non par la nôtre {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1040} {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1041}.
+Al-Shaarawi, selon ses mots dans Al-Baqarah 245, présente que dépenser selon la voie d'Allah est un prêt à Allah. Il croit qu'un bon prêt vient d'une richesse légitime, et que sa récompense est multipliée par la mesure d'Allah, pas par nous {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1040} {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1041}.
 
-## Pourquoi cela s'appelle-t-il un prêt
-Sha'rawi dit que le mot « prêt » signifie mordre un morceau avec les dents. Dieu utilise ce mot parce qu'Il sait combien il est difficile pour une personne de se séparer de la richesse. Le prêteur remet l'argent en espérant en obtenir son remboursement, et Dieu s'engage à le rembourser plusieurs fois {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1040}.
+## Pourquoi cela s'appelle-t-il un prêt ?
+Al-Shaarawi disait que, dans le langage, « prêt » signifie mordre quelque chose avec un croc, et Dieu appelait cela « prêt » parce qu'Il savait combien il était difficile de prendre de l'argent de soi-même. Le prêteur donnait son argent en espérant le rembourser, et Dieu était responsable du remboursement multiplié {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1040}.
 
-## À qui le prêt est accordé
-Sha'rawi dit que donner à une personne dans le besoin est en fait un prêt à Dieu, puisque Dieu appelle chaque serviteur à l'existence et entreprend sa provision. En dépensant pour la cause, dit-il, le donneur donne directement à Dieu, non pas à une personne nommée mais à la cause générale {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1040}.
+## Qui l'a prêté
+Al-Shaarawi disait que celui qui donne à quelqu'un dans le besoin est comme s'il avait prêté à Dieu, car Dieu est Celui qui appelle chaque serviteur à l'existence et gère sa subsistance, et dépenser des fonds pour le jihad est directement pour Dieu car Il ne donne à personne mais donne la dette publique {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1040}.
 
-## Le bon prêt et la charité
-Il affirme que le bon prêt provient de l'argent légal, et cite le dicton d'une femme qui a donné en charité à partir de gains illicites : si seulement elle n'avait ni péché ni donné {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1041}. Il rapporte l'opinion selon laquelle la récompense du prêt est supérieure à celle de la charité, car la charité est donnée une fois et se perd, tandis que le prêt maintient l'identité attachée et chaque acte de patience apporte une bonne action. Il ne nomme pas qui partage cette opinion {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1041}.
+## Prêts à intérêts bons et caritatifs
+Al-Shaarawi mentionne qu'un bon prêt vient d'une richesse légitime, et que leur déclaration : J'espère qu'il ne commet pas d'adultère ni ne fait de charité, s'applique aux femmes qui font de la charité à partir de richesses illégitimes. {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1041}. Il a affirmé que la récompense pour emprunter est supérieure aux actes, car les actes sont donnés d'un seul coup, tandis que les prêts sont attachés à l'âme, donc les bonnes actions sont répétées patiemment, et parce que l'emprunteur n'a besoin que {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1041}. Al-Shaarawi n'associe cette déclaration à aucun orateur en particulier.
 
-## Dépenser à partir de ce que Dieu a donné
-Sur al-Baqara 254, il soutient que l'on dépense à partir de la provision de Dieu : l'esprit, les membres et la matière appartiennent tous à Dieu, et les pauvres pourront un jour devenir eux-mêmes {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1083}. Il distingue directement les biens utilisés du prix, qui n'est pas utilisé directement, et dit que l'or ne nourrit pas les affamés {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1084}. Il dit ensuite que ce jour-là, il n'y a ni vente, ni amitié étroite, ni intercession sauf par la permission de Dieu, donc les dépenses doivent passer avant cela {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1085}.
+## Dépenses provenant des moyens de subsistance
+En 254 Al-Baqarah, Al-Shaarawi croit que les dépenses font partie de la provision de Dieu, que les humains agissent avec l'intellect créé par Allah et Ses membres, et que la matière est créée pour Dieu. Il n'a pas ce qu'il dépense uniquement et doit se souvenir que la pauvreté peut l'abattre {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1083}. Il distingue les marchandises, qui en tirent directement avantage, et les prix, qui sont indirectement bénéfiques, en affirmant que l'or ne satisfait pas les affamés {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1084}. Puis il a expliqué que le jour de la Résurrection, il n'y aura ni vente, ni amour pur, ni intercession sauf avec la permission d'Allah, donc la dépense est obligatoire avant cela. {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1085}.
 
 ## Pas encore vérifié
-Ce sont là les lectures de Sha'rawi. La discussion des juristes classiques et des exégètes sur le bon prêt, la vision académique et toute vision non sunnite n'a pas été vérifiée, donc aucune ne leur est attribuée.
+C'est la lecture d'Al-Shaarawi, et il ne passe en revue ni jurisprudence ni interprétations classiques concernant la signification des bons prêts, ni les opinions académiques, ni aucune autre opinion que l'Ahl al-Sunnah. Rien n'est attribué à qui que ce soit, sauf au Coran.
 
-## Prêter à Dieu et la richesse en tant que prêt
-Le cheikh cite un verset sur le fait de prêter un bon prêt à Dieu, et mentionne un hadith dans lequel un ange appelle chaque jour pour un retour pour celui qui donne et une perte pour celui qui refuse. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep16 00:29:30}
-Il dit que les érudits appelaient le monde un prêt à rembourser, comme un livre emprunté, et que Dieu nous prête notre vie, notre richesse et notre santé. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep12 00:07:30}
-Il dit que Dieu possède la santé et la richesse d'une personne pour un temps, et qu'une personne qui croit vraiment en la propriété de Dieu le dit. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep12 00:12:30}
-Il dit que la richesse est prêtée puis rendue, qu'elle passe entre les gens, et que quiconque respecte une personne uniquement pour sa richesse ne la respecte pas. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep17 00:13:00}
+## Prêter à Dieu et l'argent est nu
+Le cheikh cita un verset sur le fait de prêter de bons prêts à Dieu, et mentionna un hadith où un ange appelle quotidiennement ceux qui remboursent les dépenses et ceux qui subissent les pertes. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep16 00:29:30}
+Cheikh a dit que les érudits considèrent le monde comme un prêt remboursé comme un livre emprunté, et que Dieu nous accorde longévité, richesse et santé. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep12 00:07:30}
+Il a dit que Dieu a la santé humaine et la richesse comme biens temporaires, et quiconque croit vraiment en la souveraineté de Dieu l'a dit. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep12 00:12:30}
+Il a dit que l'argent est emprunté, remboursé, et échangé entre les gens, et quiconque respecte quelqu'un simplement parce que son argent ne le respecte pas. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep17 00:13:00}
 
-## Le point de vue de l'orateur : acheter auprès de Dieu
-Le cheikh cite un verset affirmant que Dieu a acheté aux croyants eux-mêmes et leur richesse en échange du paradis, et qualifie cela de question sérieuse de propriété. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep12 00:13:00}
-Il dit qu'une vente implique deux faces, demande comment Dieu pourrait racheter ce qu'Il a donné, et soutient que cela nécessite une explication. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep12 00:13:30}
+## L'opinion du cheikh : La vente est entre les mains d'Allah
+Cheikh a cité un verset affirmant que Dieu achète la vie et la richesse des croyants en échange du Paradis, décrivant cela comme une question sérieuse de propriété. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep12 00:13:00}
+Il a dit que les ventes nécessitent deux parties, et il s'est demandé comment Dieu pouvait acheter ce qu'Il avait donné, croyant que cela nécessitait une clarification. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep12 00:13:30}
 
-## Abu al-Dahdah
-Le cheikh raconte la réaction d'Abu al-Dahdah lorsque le verset sur le bon prêt fut révélé : il donna son jardin et y fit sortir sa famille (needs_source: the account of the story is not sourced in the recording). {cite:assabile-omar-abdelkafy al-naba-al-safi/ep12 00:15:30}
+## Abu Dahdah
+Le cheikh raconta la réponse d'Abu al-Dahdah lorsque le verset relatant à un prêt de bonté fut révélé, mentionnant qu'il avait donné de la charité dans son jardin et avait déménagé sa famille de là-bas ⁦(needs_source: رواية القصة لم تُسنَد في التسجيل)⁩. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep12 00:15:30}
 
-## Une somme mensuelle
-Le cheikh décrit la résolution de réserver une somme mensuelle pour les proches et les dettes, petites mais constantes. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep20 00:25:00}
-Il donne l'exemple de mettre de côté cent sur un salaire de deux mille chaque mois, et affirme que c'est une véritable résolution (needs_source: the figures in the example are not sourced in the recording). {cite:assabile-omar-abdelkafy al-naba-al-safi/ep20 00:25:30}
+## allocation mensuelle
+Le cheikh a décrit sa détermination à allouer une certaine somme d'argent mensuel à des proches et à des dettes, petites mais liées. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep20 00:25:00}
+Il a donné l'exemple de cent déductions sur un salaire de deux mille chaque mois, et a déclaré que c'était une décision sincère ⁦(needs_source: الأرقام في المثال لم تُسنَد في التسجيل)⁩. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep20 00:25:30}
 
 ## Principes du commerce et du prêt avec Dieu
-Le cheikh dit que le principe du commerce avec Dieu est l'amour pour Lui, puis l'amour pour le Prophète, puis l'attente de Sa récompense. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep12 00:37:30}
+Le cheikh a dit que le principe du commerce avec Dieu est de L'aimer, puis d'aimer le Prophète, puis d'attendre Sa récompense. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep12 00:37:30}

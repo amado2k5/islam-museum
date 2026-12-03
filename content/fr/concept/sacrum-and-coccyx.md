@@ -2,14 +2,14 @@
 id: concept/sacrum-and-coccyx
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/concept/sacrum-and-coccyx.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/sacrum-and-coccyx.md}
 ---
 ## Résumé
-Ibn Sina fait des os du sacrum trois vértèbres, les plus serrés et solidement articulés des vertèbres, et construit le coccyx à partir de trois vertèbres cartilagineuses sans processus {cite:canon-ibn-sina-print-v1 p.52}.
+Ibn Sina a divisé l'os sacré en trois, la plus dense et la plus rigide parmi les vertèbres, et a construit le coccyx à partir de trois cartilages sans chirurgie. {cite:canon-ibn-sina-print-v1 p.52}.
 
-## Le sacrum
-Les os du sacrum (ajuz) sont trois. Ce sont les plus ajustés des vertèbres, les plus fermes dans l'articulation et les plus larges dans les ailes, et ressemblent aux os lombaires. Le nerf sort par des trous qui ne sont pas exactement sur les côtés, de sorte que l'articulation de la hanche ne les entasse pas ; ils sont placés beaucoup plus en avant, vers l'avant et l'arrière {cite:canon-ibn-sina-print-v1 p.52}.
+## déficit
+L'os sacré (sacrum) se compose de trois os. Ils sont les plus proches de la colonne vertébrale, les plus rigides aux articulations, les plus larges aux ailes, et ressemblent à l'os lombaire. Ces nerfs s'étendent par une ouverture qui n'est pas exactement sur les côtés, de sorte que l'articulation de la hanche ne se contracte pas avec eux ; ces nerfs sont beaucoup plus solides, se déplaçant vers l'avant et vers l'arrière {cite:canon-ibn-sina-print-v1 p.52}.
 
-## Le coccyx
-Le coccyx (usus) est composé de trois vertèbres cartilagineuses sans processus. Ses nerfs se développent par des trous communs, comme dans le cou en raison de sa petite taille ; à l'extrémité du troisième un seul nerf en sort {cite:canon-ibn-sina-print-v1 p.52}.
+## coccyx
+Le coccyx (intestin) se compose de trois colonnes vertébrales de cartilage sans chirurgie. Ses nerfs se développent par des ouvertures communes, comme dans le cou, en raison de leur petite taille ; à la fin du trimestre, un nerf en sort {cite:canon-ibn-sina-print-v1 p.52}.
