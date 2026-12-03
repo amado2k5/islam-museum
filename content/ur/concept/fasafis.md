@@ -2,23 +2,24 @@
 id: concept/fasafis
 lang: ur
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/fasafis.md}
 ---
 
 ## ماہیت
-چیچڑی جیسا جانور جو شام میں معروف ہے اور بستروں میں ہوتا ہے، اور ایسا لگتا ہے کہ یہی ہمارے ہاں انحل کہلانے والا ہے۔ مدقق کے حاشیے میں ہے کہ فسافس کھٹمل ہے {cite:canon-ibn-sina-print-v1 p.635}۔
+ایک جانور جیسے ٹک، جو شام میں جانا جاتا ہے، خاندان میں ہے اور ہمارے درمیان اسے جھنڈ کے نام سے جانا جاتا ہے۔ ایڈیٹر کے مارجن میں لکھا ہے کہ واساویس ایک بیڈ بگ ہے {cite:canon-ibn-sina-print-v1 p.635}
 
 ## سینے کے اعضاء
-کہا گیا ہے کہ سرکے یا شراب کے ساتھ پیا جائے تو حلق سے جونک کو نکالتا ہے {cite:canon-ibn-sina-print-v1 p.635}۔
+کہا جاتا ہے کہ جب آپ اسے سرکہ یا شراب کے ساتھ پیتے ہیں تو جونک گلے سے نکلتی ہے۔ {cite:canon-ibn-sina-print-v1 p.635}
 
 ## اخراجی اعضاء
-کہا گیا ہے کہ پیس کر پیشاب کی نالی کے سوراخ میں رکھا جائے تو پیشاب کی دشواری دور کرتا ہے {cite:canon-ibn-sina-print-v1 p.635}۔
+کہا جاتا ہے کہ اسے پیشاب کی نالی کے سوراخ میں رکھا جاتا ہے تاکہ پیشاب کرنے میں دشواری کو دور کیا جا سکے {cite:canon-ibn-sina-print-v1 p.635}
 
 ## رحم، حیض، جنین اور باہ ⁦(کتاب کی منقول فہرست، بانی کے فیصلے کے لیے موقوف)⁩
-کتاب بتاتی ہے کہ سونگھے جائیں تو رحم کے گھٹنے میں نافع ہیں اور ہوش دلاتے ہیں {cite:canon-ibn-sina-print-v1 p.635}۔
+کتاب میں ذکر ہے کہ اس کی خوشبو رحم کے دم گھٹنے اور دوبارہ انفیکشن کے لیے فائدہ مند ہے {cite:canon-ibn-sina-print-v1 p.635}
 
 ## بخار
-کہا گیا ہے کہ باقلے میں رکھ کر چوتھیا بخار کے چڑھنے سے پہلے نگلا جائے تو نافع ہے {cite:canon-ibn-sina-print-v1 p.635}۔
+کہا جاتا ہے کہ وہ ایک چوڑی گولی ڈال کر نگل لیتا ہے اس سے پہلے کہ گوارٹن بخار غالب آ جائے۔ {cite:canon-ibn-sina-print-v1 p.635}
 
-## زہر اور ڈنک
-کہا گیا ہے کہ باقلے کے بغیر نگلا جائے تو زہریلے جانوروں کے ڈنک میں نافع ہے {cite:canon-ibn-sina-print-v1 p.635}۔
+## زہریلے مادے
+کہا جاتا ہے کہ جب اسے بغیر بینز کے نگلا جائے تو اسے کیڑوں کے کاٹنے سے فائدہ ہوتا ہے {cite:canon-ibn-sina-print-v1 p.635}

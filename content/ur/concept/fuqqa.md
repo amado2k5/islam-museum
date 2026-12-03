@@ -2,26 +2,27 @@
 id: concept/fuqqa
 lang: ur
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/fuqqa.md}
 ---
 
 ## ماہیت
-معروف ہے {cite:canon-ibn-sina-print-v1 p.637}۔
+معروف {cite:canon-ibn-sina-print-v1 p.637}
 
 ## انتخاب
-بہترین وہ ہے جو میدے کی روٹی، پودینے اور اجوائن سے بنے، کیونکہ پکی روٹی سے بنا ہوا بے خمیری گندھے آٹے کی روٹی سے بنے ہوئے جیسا نہیں {cite:canon-ibn-sina-print-v1 p.637}۔
+سب سے بہترین وہ ہے جو نفیس آٹے کی روٹی سے بنایا جاتا ہے جس میں پودینے اور اجوائن شامل ہوتے ہیں، کیونکہ بیکڈ روٹی سے بنائی گئی روٹی وہ بغیر خمیر والے آٹے کی روٹی جیسی نہیں ہوتی {cite:canon-ibn-sina-print-v1 p.637}
 
-## افعال اور خواص
-ہوا بھرنے والا، ناقص اخلاط پیدا کرنے والا اور بُری غذا ہے، اور جانداروں کے اعضاء کو اس کا نقصان ایسا ہے کہ ہاتھی دانت اس میں بھگویا جائے تو نرم ہو کر کام کرنا آسان ہو جاتا ہے؛ میدے کی روٹی، اجوائن اور پودینے سے بنا ہوا اچھا کیموس دیتا ہے اور گرم مزاج والوں کے بہت موافق ہے {cite:canon-ibn-sina-print-v1 p.637}۔
+## افعال اور خصوصیات
+یہ طوفانی ہوتی ہے، خراب آمیزش، خراب خوراک پیدا کرتی ہے، اور جانداروں کے اعضاء کو اس حد تک نقصان پہنچاتی ہے کہ اس میں بھیگی ہوئی ہاتھی دانت نرم ہو جاتی ہے اور استعمال میں آسان ہو جاتی ہے؛ صاف شدہ روٹی، اجوائن، اور پودینے سے بنی قسم میں اچھی چٹنی ہوتی ہے اور یہ تیز مزاج رکھنے والوں کے لیے موزوں ہوتی ہے۔ {cite:canon-ibn-sina-print-v1 p.637}
 
 ## جوڑ
-اعصاب کو بہت نقصان دیتا ہے {cite:canon-ibn-sina-print-v1 p.637}۔
+یہ اعصاب کو شدید نقصان پہنچاتا ہے {cite:canon-ibn-sina-print-v1 p.637}
 
 ## سر کے اعضاء
-دماغ کے پردوں کو نقصان دیتا ہے {cite:canon-ibn-sina-print-v1 p.637}۔
+دماغی جھلیوں کو نقصان پہنچاتا ہے {cite:canon-ibn-sina-print-v1 p.637}
 
-## نظامِ ہضم اور غذا کے اعضاء
-میدے سے بنا ہوا گرم معدے کے لیے اچھا ہے {cite:canon-ibn-sina-print-v1 p.637}۔
+## خوراک کے اعضاء
+ریفائنڈ روٹی سے بنی قسم معدے کی حرارت کے لیے فائدہ مند ہے {cite:canon-ibn-sina-print-v1 p.637}
 
 ## اخراجی اعضاء
-جو سے بنا ہوا پیشاب جاری کرتا اور گردوں اور مثانے کو نقصان دیتا ہے {cite:canon-ibn-sina-print-v1 p.637}۔
+جو کی قسم پیشاب کو بڑھاتی ہے اور گردوں اور مثانے کو نقصان پہنچاتی ہے {cite:canon-ibn-sina-print-v1 p.637}

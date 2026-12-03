@@ -2,13 +2,14 @@
 id: concept/canon-what-pain-brings-about
 lang: ur
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/canon-what-pain-brings-about.md}
 ---
 ## خلاصہ
-بائیسویں فصل میں ابن سینا کہتے ہیں کہ درد قوت کو ڈھیلا کرتا ہے اور اعضا کو ان کے مخصوص افعال سے روکتا ہے، اور عضو کو پہلے گرم کر کے آخر میں ٹھنڈا کر سکتا ہے، اس سبب سے کہ وہ روح اور حیات میں سے جو کچھ گھلاتا اور شکست دیتا ہے {cite:canon-ibn-sina-print-v1 p.151}۔
+باب 22 میں، ابن سینا کہتے ہیں کہ درد طاقت کو کمزور کرتا ہے اور اعضاء کو ان کے صحیح کام کرنے سے روکتا ہے؛ یہ پہلے کسی عضو کو گرم کر سکتا ہے اور پھر روح اور زندگی کو تحلیل کر کے اسے ٹھنڈا کر سکتا ہے {cite:canon-ibn-sina-print-v1 p.151}.
 
-## قوت کا ڈھیلا ہونا
-درد قوت کو ڈھیلا کرتا اور اعضا کو ان کے مخصوص افعال سے روکتا ہے، یہاں تک کہ سانس لینے والے کو سانس سے روک دے یا اس کا فعل بگاڑ دے یا اسے ٹوٹا ہوا یا بار بار بنا دے، یعنی عموماً غیر طبعی راہ پر ڈال دے {cite:canon-ibn-sina-print-v1 p.151}۔
+## طاقت کی تخفیف
+درد طاقت کو کم کرتا ہے اور اعضاء کو ان کے معمول کے افعال انجام دینے سے روکتا ہے، یہاں تک کہ یہ سانس لینے والے شخص کو سانس لینے سے روکتا ہے، اس کے افعال میں رکاوٹ بنتا ہے، یا انہیں ٹوٹا ہوا یا دہرایا جاتا ہے، جس سے وہ اپنے قدرتی راستے سے ہٹ جاتے ہیں {cite:canon-ibn-sina-print-v1 p.151}.
 
-## پہلے گرمی پھر ٹھنڈک
-وہ عضو کو پہلے گرم کر سکتا ہے اور آخر میں ٹھنڈا، اس سبب سے کہ وہ جو کچھ گھلاتا اور روح اور حیات میں سے شکست دیتا ہے {cite:canon-ibn-sina-print-v1 p.151}۔
+## گرم کریں پھر ٹھنڈا کریں
+عضو کو ابتدا میں گرم کیا جا سکتا ہے اور پھر بعد میں ٹھنڈا کیا جا سکتا ہے، جو روح اور زندگی کو تحلیل کر کے ختم کر دیتا ہے {cite:canon-ibn-sina-print-v1 p.151}.
