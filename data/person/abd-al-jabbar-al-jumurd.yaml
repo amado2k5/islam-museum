@@ -4,10 +4,10 @@ label: { ar: "عبد الجبار الجومرد", en: "Abd al-Jabbar al-Jumurd"
 names:
   - { kind: full, lang: ar, value: "عبد الجبار بن محمد شيت الجومرد" }
 gender: male
-roles: [historian]
+roles: [historian, politician]
 traditions: [sunni]
 born: { edtf: "1909", hijri: "1328", calendar: gregorian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
-died: { edtf: "1971", hijri: "1390", calendar: gregorian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
+died: { edtf: "1971", hijri: "1390", calendar: gregorian, precision: year, status: tradition, note: "al-Zirikli, al-A'lam vol. 3 p. 274, prints 1392 AH = 1972 CE, and adds in a footnote that the report of his death circulated while years passed without the press mentioning it {cite:al-aalam vol. 3 p. 274}; the year 1971 is kept from the earlier source and the two are not reconciled here.", sources: [source/mawsuat-a3lam-ulama-adaba, source/al-aalam] }
 summary:
   ar: "مؤرخ عراقي من مواليد الموصل، نشأ في بيت علم."
   en: "An Iraqi historian born in Mosul in 1909, raised in a learned household."
@@ -22,7 +22,7 @@ periods: [period/contemporary-era]
 regions: [levant-iraq]
 story_roles:
   - { role: historian, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
-sources: [source/mawsuat-a3lam-ulama-adaba]
+sources: [source/mawsuat-a3lam-ulama-adaba, source/al-aalam]
 status:
   review: published
   completeness: 3

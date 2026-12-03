@@ -17,9 +17,12 @@ provenance:
   generated_by: "Claude Haiku 5.5"
   model: claude-haiku-5-5
   run: mawsua-w06-52
-sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3]
+sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3, source/al-aalam]
 status: { review: draft, completeness: 1, generated_by: "Claude Haiku 5.5; appendix biography read on pp.10355-10356; footnote citations omitted; printed folios not checked against page images" }
-born: { edtf: "1816", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-A'lam (al-Zirikli: 1232–1308 AH)" }
-died: { edtf: "1891", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-A'lam (al-Zirikli: 1232–1308 AH)" }
+born: { edtf: "1818", hijri: "1233", calendar: gregorian, precision: year, status: tradition, derived: true, note: "al-Zirikli, al-A'lam vol. 4 p. 32 prints 1223-1308 AH = 1818-1891 CE {cite:al-aalam vol. 4 p. 32}; 1818 CE falls in 1233 AH, the year the Kuwaiti Encyclopaedia of Fiqh heading gives, as this record's own summary reports it {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.10355}, so 1223 reads as a slip. An earlier pass gave 1816 and attributed 1232 AH to al-A'lam, which its text does not support.", sources: [source/al-aalam, source/fiqh-mawsua-kuwaitiyya-noor-v3] }
+died: { edtf: "1891", hijri: "1308", calendar: gregorian, precision: year, status: tradition, derived: true, note: "al-Zirikli, al-A'lam vol. 4 p. 32: 1308 AH = 1891 CE; died in Mecca {cite:al-aalam vol. 4 p. 32}.", sources: [source/al-aalam] }
 relations:
   - { type: lived_in, target: place/damascus, note: "From text: of Damascus", sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3], confidence: low }
+  - { type: born_in, target: place/tripoli-al-sham, confidence: high, note: "Born and educated in Tripoli in Syria. {cite:al-aalam vol. 4 p. 32}", sources: [source/al-aalam] }
+  - { type: died_in, target: place/mecca, confidence: high, note: "Retired to worship in Mecca and died there. {cite:al-aalam vol. 4 p. 32}", sources: [source/al-aalam] }
+  - { type: lived_in, target: place/sanaa, confidence: medium, note: "Served as president of the court of appeal in the province of Sana'a. {cite:al-aalam vol. 4 p. 32}", sources: [source/al-aalam] }

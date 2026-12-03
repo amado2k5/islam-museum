@@ -1,15 +1,15 @@
 ---
 id: person/abd-al-haqq-dihlawi
 lang: ar
-source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/abd-al-haqq-dihlawi.md}
+source_lang: ar
+translators: []
+provenance: { generated_by: "Claude Code subagent (prose-gaps person)", model: claude-sonnet-5-5, run: prose-gaps-vast-23, source: "الزركلي، الأعلام، ج3 ص280؛ الزركلي، الأعلام، ج3 ص281" }
 ---
 ## نظرة عامة
-عبد الحق بن سيف الدين الدهلوي كان فقها حنفيا من دلهي في الهند، ووفقا للزركلي كان محدثا للهند في عصره. يؤرخ الزركلي ميلاده إلى 959 ه ووفاته إلى 1052 ه، أي 1552 و1642 م كما طبعت {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 280}.
+عبد الحق بن سيف الدين الدهلوي: فقيه حنفي من أهل دهلي في الهند، كان محدّث الهند في عصره بحسب الزركلي. يذكر الزركلي ولادته سنة 959هـ ووفاته سنة 1052هـ، ويقابلهما بالميلادي 1552 و1642م. {cite:al-aalam vol. 3 p. 280}
 
-## الحياة
-أقام أربع سنوات بالقرب من الملاذين النبيلين وأخذ من علمائهما {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 281}.
+## حياته
+جاور في الحرمين الشريفين أربع سنوات وأخذ عن علمائهما. {cite:al-aalam vol. 3 p. 281}
 
-## الأعمال
-يقول الزركلي إن كتاباته وصلت إلى مئة مجلد بالعربية والفارسية. من بينها مقدمة عن مصطلحات الحديث مطبوعة بالعربية، وثباط مخطوطة تسرد فيه معلميه وسلاسل نقلهم {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 281}.
+## مصنفاته
+قيل إن مصنفاته بلغت مئة مجلد بالعربية والفارسية، منها «مقدمة في مصطلح الحديث» مطبوعة بالعربية، و«ثبت» مخطوط في مشايخه وأسانيده عنهم. {cite:al-aalam vol. 3 p. 281}

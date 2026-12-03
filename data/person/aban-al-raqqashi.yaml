@@ -9,8 +9,9 @@ summary:
   ur: "ابان الرقاشی - جس نے کلیلہ و دمنہ کا ترجمہ آیت میں کیا"
   tr: "Aban ibn Abd al-Hamid ibn Laheq ibn Ufayr al-Raqashi, üretken bir şairdi ve şiirlerinin çoğu kafiyeli beyitler halindeydi. Kalila ve Dimna kitabını şiire çevirdi. {cite:fihrist-ibn-al-nadim s. 423,182}."
   id: "Aban ibn Abd al-Hamid ibn Laheq ibn Ufayr al-Raqashi adalah seorang penyair yang produktif, dan sebagian besar puisinya berupa bait berima. Ia menerjemahkan buku Kalila wa Dimna ke dalam bentuk puisi. {cite:fihrist-ibn-al-nadim p. 423,182}."
+roles: [poet]
 wings: [people]
-sources: [source/fihrist-ibn-al-nadim]
+sources: [source/fihrist-ibn-al-nadim, source/al-aalam]
 status:
   review: published
   completeness: 3
@@ -20,6 +21,7 @@ provenance:
   generated_by: "Devin (SWE-2 Medium)"
   model: "SWE-2 Medium"
   run: prose-fill-persons-batch16
-died: { edtf: "815~", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Tarikh Baghdad (al-Khatib al-Baghdadi); al-A'lam (al-Zirikli: d. c. 200 AH)" }
+died: { edtf: "0815", hijri: "0200", calendar: julian, precision: year, status: tradition, derived: true, note: "al-Zirikli, al-A'lam vol. 1 p. 27: d. 200 AH = 815 CE {cite:al-aalam vol. 1 p. 27}. An earlier date-enrichment pass also cited Tarikh Baghdad (al-Khatib al-Baghdadi).", sources: [source/al-aalam] }
 relations:
-  - { type: lived_in, target: place/raqqa, note: "Nisba al-Raqqashi indicates association with Raqqa; residence not separately attested.", sources: [source/fihrist-ibn-al-nadim], confidence: low }
+  - { type: lived_in, target: place/basra, confidence: medium, note: "Al-Zirikli calls him a poet of the people of Basra. {cite:al-aalam vol. 1 p. 27}", sources: [source/al-aalam] }
+  - { type: lived_in, target: place/baghdad, confidence: medium, note: "He moved to Baghdad and attached himself to the Barmakids. {cite:al-aalam vol. 1 p. 27}", sources: [source/al-aalam] }

@@ -1,6 +1,9 @@
 id: person/abd-al-hamid-ibn-abd-al-rahman-ibn-zayd-ibn-al-khattab
 class: person
 label: { ar: "عبد الحميد بن عبد الرحمن بن زيد بن الخطاب", en: "Abd al-Hamid ibn Abd al-Rahman ibn Zayd ibn al-Khattab", fr: "Abd al-Hamid ibn Abd al-Rahman ibn Zayd ibn al-Khattab", es: "Abd al-Hamid ibn Abd al-Rahman ibn Zayd ibn al-Khattab", ur: "عبد الحمید بن عبد الرحمن بن زید ابن الخطاب" }
+names:
+  - { kind: full, lang: ar, value: "عبد الحميد بن عبد الرحمن بن زيد بن الخطاب" }
+  - { kind: kunya, lang: ar, value: "أبو عمر" }
 gender: male
 roles: [emir]
 summary:
@@ -13,13 +16,13 @@ summary:
   id: "Umar bin Abdul Aziz mengangkatnya sebagai gubernur Kufa, dan buku tersebut menggambarkannya sebagai imam yang terpercaya, pangeran yang adil, dengan sedikit riwayat tetapi memiliki kedudukan yang tinggi. Ia wafat pada tahun 115 H {cite:salabi-umayyad-state-2020 p.387}."
 wings: [people]
 periods: [period/umayyad]
-sources: [source/salabi-umayyad-state-2020]
+sources: [source/salabi-umayyad-state-2020, source/al-aalam]
 provenance:
   layer: own-research
   source: "salabi-umayyad-state-2020 p. 387"
   generated_by: "Claude (Haiku 5.5, subagent)"
 status: { review: draft, completeness: 1, generated_by: "en label draft (Claude Haiku 5.5, batch 1); Claude (subagent), extracted from salabi-umayyad-state-2020 p. 387; the book cites Siyar A'lam al-Nubala' for the description" }
-died: { edtf: "733~", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Tahdhib al-Kamal (al-Mizzi: governor of Kufa under Umar II" }
+died: { edtf: "733~", hijri: "0115~", calendar: gregorian, precision: year, status: tradition, derived: true, note: "al-Zirikli, al-A'lam vol. 3 p. 286-287: d. about 115 AH = about 733 CE, at Harran in the caliphate of Hisham {cite:al-aalam vol. 3 p. 286} {cite:al-aalam vol. 3 p. 287}; al-Salabi gives 115 AH {cite:salabi-umayyad-state-2020 p.387}. An earlier date-enrichment pass cited Tahdhib al-Kamal (al-Mizzi).", sources: [source/al-aalam, source/salabi-umayyad-state-2020] }
 occupations:
   - job: job/emir
     kind: primary
@@ -28,3 +31,4 @@ occupations:
     sources: [source/salabi-umayyad-state-2020]
 relations:
   - { type: ruler_of, target: place/kufa, note: "From text: amir of Kufa. The", sources: [source/salabi-umayyad-state-2020] }
+  - { type: died_in, target: place/harran, confidence: high, note: "Died at Harran in the caliphate of Hisham. {cite:al-aalam vol. 3 p. 287}", sources: [source/al-aalam] }
