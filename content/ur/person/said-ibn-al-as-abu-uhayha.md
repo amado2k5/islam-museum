@@ -2,16 +2,17 @@
 id: person/said-ibn-al-as-abu-uhayha
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/said-ibn-al-as-abu-uhayha.md}
 ---
 ## خلاصہ
-ابو خالد، عمرو اور ابان کی کنیت۔ وہ طائف کے علاقے میں ظریبہ کے مقام پر اپنے مال کے پاس فوت ہوئے۔ ابن اسحاق نے ان کے بیٹے عمرو کے لیے کہے گئے چند اشعار نقل کیے ہیں۔ {cite:ibn-hisham-saqqa 4/4}
+ابو خالد، عمرو، اور آبان کی کائناتیات۔ وہ طائف کے علاقے میں اپنی جائیداد کے قریب ایک باڑ میں وفات پا گئے۔ ابن اسحاق نے اپنے بیٹے عمرو کے لیے کچھ اشعار نقل کیے۔ {cite:ibn-hisham-saqqa 4/4}
 
 ## حبشہ کی ہجرت کے باب میں
-ابن اسحاق نے انہیں عمرو بن سعید کا والد شمار کیا اور ان کی طرف وہ اشعار منسوب کیے جو انہوں نے اپنے بیٹے عمرو کے لیے کہے تھے۔ {cite:ibn-hisham-saqqa 4/4} انہوں نے کہا کہ وہ طائف کے علاقے میں ظریبہ کے مقام پر اپنے مال کے پاس فوت ہوئے۔ {cite:ibn-hisham-saqqa 4/4}
+ابن اسحاق نے انہیں عمرو ابن سعید کا والد سمجھا اور ان کے بیٹے عمرو کے لیے لکھے گئے اشعار ان سے منسوب کیے۔ {cite:ibn-hisham-saqqa 4/4} انہوں نے کہا کہ وہ طائف کے علاقے میں اپنی جائیداد کے قریب زریبا میں انتقال کر گئے۔ {cite:ibn-hisham-saqqa 4/4}
 
 ## قبیلہ
-ابن اسحاق کے مطابق ان کا تعلق [[group/banu-abd-shams|بنو عبد شمس]] سے ہے۔ {cite:ibn-hisham-saqqa 4/4}
+ابن اسحاق کے مطابق، ان کا تعلق [[group/banu-abd-shams|بنی عبد شمس]] جی ہاں، یہ ہے۔ {cite:ibn-hisham-saqqa 4/4}
 
-## ماخذ اور روایت کے بارے میں نوٹس
-- مقام کا نام «الظُّرَیبہ» صفحہ 4 کی تصویر کے مطابق لکھا گیا ہے؛ اس دفعہ میں اس کے محلِ وقوع کی تحقیق نہیں کی گئی۔
+## اصل اور روایت پر نوٹس
+- اس جگہ کا نام 'دی پین' صفحہ 4 کی تصویر کے مطابق لکھا گیا ہے؛ لیکن اس بار اس کی جگہ کی تحقیقات نہیں کی گئیں۔

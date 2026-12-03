@@ -2,11 +2,12 @@
 id: person/salma-bint-attab
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/salma-bint-attab.md}
 ---
-## خلاصہ
-یہ ایک خاتون تھیں جنہوں نے اس دن شعر کہا جب [[person/uyayna-ibn-hisn|عیینہ بن حصن]] نے [[group/banu-al-anbar|بنو العنبر]] پر چھاپہ مارا۔ ابن اسحاق انہیں صرف ان کے نام سے ذکر کرتے ہیں: «پس اس دن سلمیٰ بنت عتاب نے کہا»، اور وہ ان کے دو شعر نقل کرتے ہیں۔ {cite:ibn-hisham-saqqa 4/270} ان اشعار میں وہ بیان کرتی ہیں کہ "عدی بن جندب" کو کیسی تکلیف پہنچی، اور دشمن ہر طرف سے ان کے گرد آ گئے اور ان کی عزت و خوش بختی ان سے جاتی رہی۔ ابن ہشام کہتے ہیں کہ عدی بن جندب بنو العنبر سے تھے، اور العنبر، عمرو بن تمیم کے بیٹے تھے۔ {cite:ibn-hisham-saqqa 4/270} دیکھیں [[work/salma-bint-attab-verses-on-banu-al-anbar|ان کے اشعار]] اور [[event/sariyya-of-uyayna-to-banu-tamim|عیینہ کی سریہ]]۔
+## نظرة عامة
+امرأة ألفت الشعر في اليوم الذي كان فيه [[person/uyayna-ibn-hisn|عيينة بن حصن]] داهم [[group/banu-al-anbar|بني الأنبار]]. ابن إسحاق يذكرها باسمها فقط: "قالت سلمى بنت عطاب في ذلك اليوم"، ويذكر سطرين من أساطها {cite:ibn-hisham-saqqa 4/270}. في السطرين تتحدث عن الشر الذي واجهه "عدي بن جندب"، وأن الأعداء حاصرهم من كل جانب وتركهم مجدهم وثروتهم. يقول ابن هشام إن عدي بن جنداب كان من بني الأنبار، والأنبار كان ابن عمرو بن تميم {cite:ibn-hisham-saqqa 4/270}. انظر [[work/salma-bint-attab-verses-on-banu-al-anbar|أبياتها]] و [[event/sariyya-of-uyayna-to-banu-tamim|حملة العيينة]].
 
-## روایت کی علامات
-- ان کا تعلق بنو تمیم سے ہونا ایک استنباط ہے جو بنو العنبر کے مرثیے کے مقام سے نکالا گیا ہے، ابن اسحاق کے متن میں اس کی صراحت نہیں۔
-- "المہواۃ" کے محققین نے اس لفظ کی وضاحت دو پہاڑوں کے درمیان کی نیچی جگہ سے کی ہے، اور "الجدود" کی وضاحت خوش بختی اور اقبال سے کی ہے۔ {cite:ibn-hisham-saqqa 4/270}
+## علامات الرواية
+- نسبها إلى تميم هو استنتاج من موضوع الرثاء، بني الأنبار، وليس بيانا في ابن إسحاق.
+- يشرح محررو هذا العدد "المحوت" كمكان منخفض بين جبلين، و"الجدود" بأنه حظ جيد وحظ {cite:ibn-hisham-saqqa 4/270}.

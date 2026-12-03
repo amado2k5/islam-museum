@@ -2,8 +2,8 @@
 id: person/sakkut-al-barghawati
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/sakkut-al-barghawati.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/sakkut-al-barghawati.md}
 ---
 ## جائزہ
 برغواتی، خادم ⁦(حاجب)⁩ کی خاموشی۔ وہ شیخ حداد کا غلام تھا، جو بنی حمود کا موکل تھا، جسے حداد نے برغوتہ کے قیدیوں سے خریدا تھا۔ پھر وہ علی بن حمود کے پاس چلا گیا، یہاں تک کہ علی ان کے معاملات میں آزاد ہو گیا۔ اس نے طنجہ اور سیوتا کو اپنی حکمرانی کا مرکز بنایا، اور غمارا کے قبائل اس کی اطاعت کرتے تھے {cite:tarikh-ibn-khaldun-ibar}.

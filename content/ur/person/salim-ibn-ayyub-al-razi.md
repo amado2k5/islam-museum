@@ -2,12 +2,13 @@
 id: person/salim-ibn-ayyub-al-razi
 lang: ur
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/salim-ibn-ayyub-al-razi.md}
 ---
-## تعارف
-سلیم بن ایوب بن سلیم، امام شیخ الاسلام ابو الفتح رازی شافعی، پانچویں صدی کے حفاظ میں سے؛ تقریباً ۳۶۶ھ میں پیدا ہوئے۔ {cite:siyar-alam-nubala-ideas-house p.1889}
+## نظرة عامة
+سليم بن أيوب بن سليم، الإمام والشيخ الإسلامي أبو الفتح الرازي الشافعي، مذكر القرن الخامس، ولد حوالي عام 366 ه. {cite:siyar-alam-nubala-ideas-house p.1889}
 
-## سفر اور مقام
-انہوں نے محمد بن عبدالملک جعفی، محمد بن جعفر تمیمی، حافظ احمد بن محمد بن بصیر رازی، ابن ابی حاتم کے دو ساتھیوں، ابو الحسین احمد بن فارس لغوی اور ابو احمد فرضی سے روایت کی اور استاد ابو حامد اسفراینی سے فقہ حاصل کی؛ شام میں مرابط رہ کر ثواب کی نیت سے علم پھیلایا۔ {cite:siyar-alam-nubala-ideas-house p.1889}
+## الرحلات والمكانة
+رواى من محمد بن عبد الملك الجوفعي، محمد بن جعفر التميمي، حافظ أحمد بن محمد بن البصور الرازي، ورفيقان ابن أبي حاتم، أبو الحسين أحمد بن فارس المعجم، وأبو أحمد الفرادي، وأخذ فقه من السيد أبو حامد الإسفرايني؛ استقر في سوريا كعبد حدودي ينشر المعرفة على أمل الحصول على أجر. {cite:siyar-alam-nubala-ideas-house p.1889}
 
-ان سے خطیب بغدادی، کتانی، نصر مقدسی اور دیگر نے روایت کی؛ نصیب نے انہیں ثقہ، فقیہ، مقری اور محدث کہا۔ ۴۴۷ھ میں وفات پائی۔ {cite:siyar-alam-nubala-ideas-house p.1889}
+روا عنه الخطيب البغدادي، الكتاني، نصر المقدسي وغيرهم؛ وصفه النصيب بأنه جدير بالثقة، فقيه، معلم التلاوة وتقليدي. توفي في عام 447 ه. {cite:siyar-alam-nubala-ideas-house p.1889}
