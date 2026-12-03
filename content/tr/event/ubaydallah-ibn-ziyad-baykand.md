@@ -2,13 +2,13 @@
 id: event/ubaydallah-ibn-ziyad-baykand
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/ubaydallah-ibn-ziyad-baykand.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/event/ubaydallah-ibn-ziyad-baykand.md}
 ---
-## Özet
-Al-Baladhuri, Ziyad'ın ölümünden sonra Muaviye'nin yirmi beş [[person/ubayd-allah-ibn-ziyad|yaşındayken Ubayd Allah ibn]] Ziyad'ı Horasan'ın başına atadığını belirtir. Yirmi dört binde nehri geçip [[place/baykand|Beykand'a]] gelmiştir. {cite:futuh-buldan-maarif-1407}
+## Genel Bakış
+Al-Baldhouri, Ziyad'ın ölümünden sonra Muawiya'nın [[person/ubayd-allah-ibn-ziyad|Ubeyd Allah bin Ziyad]] Yirmi beş yaşında Horasan'ı geçti. Yirmi dört bin adamla nehri geçti ve ulaştı. [[place/baykand|Arka uç]]. {cite:futuh-buldan-maarif-1407}
 
 ## Kampanya
-Hatun [[person/khatun-of-bukhara|]] Buhara'daydı, bu yüzden Türklere sığındı, ancak Müslümanlar onları yendi. Sonra barış ve güvenlik aradı, bu yüzden Türkler bin bin dolar için barıştı. Medine'ye girdi ve Ramdin ile Bikund'u fethetti. Ayrıca Saghaniyyin'i fethettiği, Buhara'nın halkından bir grupla birlikte Basra'yı getirdiği ve onlara dayattığı söylenir. {cite:futuh-buldan-maarif-1407}
+The [[person/khatun-of-bukhara|hanımefendi]] O Buhara'daydı; Türkler yardım istedi, fakat Müslümanlar onları yendi. Sonra o barış ve güvenlik istedi, bu yüzden onunla bir milyonluk barış anlaşması yaptı, Medine'ye girdi ve Ramazan ile Beykandı aldı. Rivayete göre, iki Saghaniyyin'i de aldı, bir grup Buharanla birlikte Basra'ya geldi ve onlara maaşlarını dağıttı. {cite:futuh-buldan-maarif-1407}
 
-Ek bir kaynak gerekir: tarih verilerde belirtilmemiştir.
+İkinci bir kaynağa ihtiyaç vardır; verilerde tarih belirtilmemiştir.

@@ -2,15 +2,15 @@
 id: event/shayatin-turned-servants-from-hanifiyya
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/shayatin-turned-servants-from-hanifiyya.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/event/shayatin-turned-servants-from-hanifiyya.md}
 ---
 
 ## Hikaye
-Müslüman, Peygamber'den Rabbinin bugün şöyle dediğini rivayet etti: 'Gerçekten Rabbim, bugün öğrettiklerimden bilmediğiniz şeyleri size öğretmemi emretti. Verdiğim her mal yasal hizmettir. Gerçekten de hepsini doğru kullar olarak yarattım. Gerçekten şeytanlar onlara geldiler, onları dinlerinden uzaklaştırdılar, onlara izin verdiklerimi yasakladılar ve benim yetkili indirmediğim şeyleri Benimle birleştirmelerini emrettiler. {cite:sahih-muslim} [[passage/muslim-2865|Müslüman 2865]].
+Müslüman, Peygamber'den rivayet eder ki, Rabbi bugün şöyle demiştir: Rabbim bana, bugün bana öğrettiklerini bilmediğiniz şeyleri öğretmemi emretmiştir — bir hizmetkara verdiğim tüm servet yasaldır — ve tüm kullarımı doğru yaptım; fakat Şeytan onlara gelip dinlerinden fayda sağladı, benim izin verdiğim şeyleri yasakladı ve benim gönderdiğim yetki olmadan Benimle iş birliği yapmalarını emretti {cite:sahih-muslim} [[passage/muslim-2865|Müslüman 2865]].
 
 ## Anlamı
-Bu kutsal hadiste, insanların tek tanrılı olmak üzere yaratıldığı ve şeytanların onları dinlerinden uzaklaştırdığı, yasal olanı yasak olanla değiştirdiği ve çoktanrıcılığı getirdiği belirtilir {cite:sahih-muslim}.
+Bu hadiste insanlar tek tanrılılık üzerine dik bir şekilde yaratılmış, şeytanlar ise onları dinlerinden saptıran, hukuki olanları yasa dışı olanlarla değiştiren ve ortakları önceliklendiren kişilerdi {cite:sahih-muslim}.
 
 ## Notlar
-Sahih Müslüman'daki kutsal hadislerden; Şeytanlar ve Cin Tarayıcısı tarafından Şeytanlar ve Cin bölümü {cite:sahih-muslim} tarafından sunulmuştur.
+Sahih Muslim'ın Kudüs hadislerinden; cinler ve şeytanlar tarayıcısı bunu şeytanlar bölümünde gösterir {cite:sahih-muslim}.
