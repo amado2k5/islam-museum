@@ -2,8 +2,8 @@
 id: concept/miyah
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/concept/miyah.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/concept/miyah.md}
 ---
 ## Definisi dan istilah terkait
 Dalam bahasa, air adalah bentuk jamak dari air, sebuah benda cair lembut yang membawa kehidupan setiap makhluk hidup, dan hamza di dalamnya digantikan oleh 'ha'. Air terhubung dengan pemurnian, karena air adalah sarana untuk itu. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15321} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15322}
@@ -52,3 +52,6 @@ Jika wadah berisi air murni bercampur dengan wadah air yang tidak murni dan masa
 
 ## Menyiram tanaman dengan air yang tidak murni
 Hanafi, Maliki, Shafi'i, dan Ibn Aqil dari Hanbal berpendapat bahwa tanaman yang diairi dengan air tidak murni adalah murni, dan buahnya dicuci jika terpengaruh oleh air yang tidak murni. Mazhab Hanbali menegaskan bahwa tanaman dan buah yang diairi dengan kotoran atau dipupuk dengan itu dilarang. Mereka mengutip laporan Ibn Abbas mengenai penyewaan tanah, asalkan tidak dipupuk dengan keperawanan orang. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15346}
+
+## Dalam Ensiklopedia Konten Islam
+Label ini membagi air menjadi dua kategori: pemurnian yang berlaku untuk pemurnian baik saat diciptakan, seperti air hujan, sungai, laut, atau dicampur dengan zat murni yang tidak menguasai atau menghilangkan namanya; dan air yang tidak murni dan tidak sah digunakan, artinya berubah warna, bau, atau rasa karena ketidakmurnian. {cite:islamenc 114/20762}

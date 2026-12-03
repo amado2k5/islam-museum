@@ -2,9 +2,20 @@
 id: concept/mamluk-carpets
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/concept/mamluk-carpets.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/concept/mamluk-carpets.md}
 ---
-
 ## Ringkasan
-Karpet Mamluk di Mesir pada abad kelima belas dan keenam belas, dengan simpul geometris di tengah, termasuk di antara jenis karpet Islam terbaik. {cite:wikidata}
+Entri "HALI" dalam Ensiklopedia Islam Turki (TDV), yang ditulis oleh Nabi Bozqurat, menampilkan karpet Mamluk dalam sebuah segmen. {cite:tdv-hali-carpet web entry} Perlu disebutkan bahwa Mesir merupakan salah satu wilayah penting dalam penenun karpet pada abad ke-15, dan tenun karpet berkembang pesat sejak pertengahan masa tersebut pada era [[polity/mamluk-sultanate|Negara Mamluk]]. {cite:tdv-hali-carpet web entry} Ia menambahkan bahwa di istana Fatimiyah, terdapat karpet yang warnanya berubah seiring cahaya, seperti bunglon, dan karpet itu disebut 'Qalamoni' karena ciri khas ini. {cite:tdv-hali-carpet web entry}
+
+## Material dan Desain
+Ia menggambarkannya sebagai wol yang sangat lembut yang diputar ke arah 'S', dengan warna terang: merah, hijau, biru, dan jarang kuning. {cite:tdv-hali-carpet web entry} Desain utamanya menampilkan medali yang saling terhubung yang terbuat dari dekorasi geometris konsentris: segitiga, persegi panjang, segi delapan, dan bintang. {cite:tdv-hali-carpet web entry} Biasanya tenun medium dan persegi, dengan bagian yang lebih panjang di mana medali diulang sesuai dengan panjang. {cite:tdv-hali-carpet web entry} Karpet dengan ukuran tidak biasa adalah barang tenun khusus. {cite:tdv-hali-carpet web entry} Karya ini sering muncul dalam lukisan Eropa, dan sumber Barat kadang-kadang menyebutnya sebagai 'Karpet Damaskus.' {cite:tdv-hali-carpet web entry}
+
+## Dari Kairo ke Istanbul
+Setelah penaklukan Mesir pada tahun 1517, mereka diperintahkan untuk memproduksi penenun dan wol yang diwarnai untuk tenun. {cite:tdv-hali-carpet web entry} Ia percaya bahwa tenunan karpet pada era Mamluk memiliki kualitas dekoratif tersendiri, dan Ottoman mendapat manfaat darinya. {cite:tdv-hali-carpet web entry} Ia menyebutkan sebuah dekret kepada gubernur Ottoman Mesir menjelang akhir abad ke-16, yang meminta sepuluh penenun yang membawa nama mereka dan tiga puluh kuintal benang berwarna. {cite:tdv-hali-carpet web entry} Kemudian, di Anatolia, karpet ditenun dengan gaya Mamluk dengan motif Arabesque, yang disebut 'karpet Mesir.' {cite:tdv-hali-carpet web entry}
+
+## Permadani Simonetti
+Di Metropolitan Museum di New York, terdapat karpet Mamluk dengan nomor inventaris 1970.105, yang bertanggal di pintu masuk Museum Without Borders sekitar tahun 905 AH / 1500 M. {cite:mwnf-simonetti-carpet web entry} Dia bilang itu terjalin di dalamnya [[place/cairo|Kairo]] Menjelang akhir pemerintahan Mamluk atau tak lama setelah Ottoman merebut kota ini pada tahun 1517. {cite:mwnf-simonetti-carpet web entry} Ia percaya bahwa wol yang dipotong ke arah 'S', yang jarang terjadi di luar Mesir, menunjukkan produksi Mamluk, meskipun sejarah pasti tenunan tidak diketahui. {cite:mwnf-simonetti-carpet web entry} Lima bidangnya menjadikannya salah satu karpet terbesar dari jenis ini. {cite:mwnf-simonetti-carpet web entry} Ia menambahkan bahwa karpet Mamluk memiliki dekorasi seperti bunga berdaun tiga, pohon cemara, dan tanaman papirus yang menyerupai payung kecil. {cite:mwnf-simonetti-carpet web entry} Karpet semacam ini memiliki peran penting dalam perdagangan Mediterania dan telah muncul dalam lukisan Venesia sejak abad ke-16. {cite:mwnf-simonetti-carpet web entry}
+
+## Apa yang disebutkan oleh kedua sumber tersebut dan apa yang tidak disebutkan
+Bagian pengantar Turki tentang Mamluk membahas tenun karpet di Mesir, tanpa menggambarkan karpet spesifik maupun menyebutkan sultan atau harga. {cite:tdv-hali-carpet web entry} Ia mengatakan bahwa hanya potongan besar yang langka yang sampai ke pasar, dan ia tidak menggambarkan karpet-karpet ini sebagai jenis karpet Islam yang paling otentik. {cite:tdv-hali-carpet web entry} Pintu masuk Museum Without Borders menampilkan satu karpet, kemungkinan berasal dari Kairo, dengan tanggal pembuatannya yang tepat. {cite:mwnf-simonetti-carpet web entry}

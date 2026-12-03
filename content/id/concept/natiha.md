@@ -2,13 +2,13 @@
 id: concept/natiha
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/concept/natiha.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/concept/natiha.md}
 ---
 ## Ringkasan
-Tukang daging adalah seseorang yang membantai orang lain dengan tanduknya dan mati. Ia juga dibagi dengan yang dicekik, yang dipukuli, dan yang terdegradasi karena ia mati, tanpa zakat, dan setiap pantat mati, begitu juga sebaliknya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15761}
+Kita sampai pada seekor hewan yang berinkarnasi hingga mati dengan tanduk orang lain. Dia berbagi dengan hewan yang tercekik, dipukuli, dan jatuh seperti mayat yang secara hukum belum disembelih, dan setiap hewan yang robek adalah mayat, tapi bukan sebaliknya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15761}
 
-## Kesimpulan Keseluruhan
-Butting adalah mayat yang tidak murni dan dilarang dimakan menurut teks Surah Al-Ma'idah. Ini mengecualikan apa yang telah diwujudkan sementara ia memiliki kehidupan yang stabil dan cerdas menurut Syariah. Zakat hukum adalah mengiris leher dan esofagus dengan spesifikasi tertentu. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15762}
-Detailnya ada dalam istilah 'mati.' {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15762}
+## Putusan
+Hewan yang terluka adalah mayat yang tidak murni yang dilarang dimakan menurut ayat-ayat Surah Al-Ma'idah. Pengecualian adalah hewan dengan kehidupan stabil yang secara hukum disembelih dengan memotong trakea dan menyembelihnya menggunakan alat tajam. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15762}
+Bangkai tersebut diproses sepenuhnya di bawah asupannya sendiri. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15762}
 

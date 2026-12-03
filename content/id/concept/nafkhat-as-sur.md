@@ -2,15 +2,15 @@
 id: concept/nafkhat-as-sur
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/concept/nafkhat-as-sur.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/concept/nafkhat-as-sur.md}
 ---
 
-## Ringkasan
-Meniup terompet adalah salah satu bab dalam Hari Penghakiman; disebutkan dalam Sunnah bahwa meniup adalah dua tiupan: tiupan kejutan dan tiupan kebangkitan {cite:sahih-muslim}.
+## Ikhtisar
+Tiupan terompet membuka Hari Penghakiman dalam sumber Sunni: pukulan kagum pertama dan pukulan kedua renaisans {cite:sahih-muslim}.
 
 ## Dalam teks-teks
-Al-Qur'an menggambarkan hari tiupan terompet sebagai hari di mana siapa pun yang di surga dan siapa pun di bumi akan terguncang kecuali siapa yang Allah kehendaki. Kemudian akan ditiup lagi, dan lihatlah, mereka akan berdiri dan melihat [[passage/quran-39-68|ayat yang menyebutkan dua tiupan]] {cite:tafsir-ibn-kathir}. Dalam hadits itu, terdapat empat puluh tiupan di antara dua tiupan itu, dan Allah menurunkan air dari langit sehingga manusia tumbuh seperti kol tumbuh {cite:sahih-muslim}. Dan Israfil, raja terompet, siap meniup {cite:tafsir-ibn-kathir}.
+Al-Qur'an menggambarkan Hari Ledakan: Barangsiapa yang ada di langit dan bumi akan kehilangan kesadarannya kecuali yang Allah kehendaki, maka akan ditiup lagi dan mereka akan berdiri menyaksikan [[passage/quran-39-68|Rumah dua pemogokan]] {cite:tafsir-ibn-kathir}. Hadits menempatkan empat puluh di antara dua pukulan tersebut, dan Allah mengirimkan hujan yang tumbuh seperti bibit {cite:sahih-muslim}. Israfil adalah pemilik terompet, dan dia sudah siap siaga {cite:tafsir-ibn-kathir}.
 
 ## Dalam doktrin
-Dua pukulan menurut Sunni adalah kenyataan saat ini: yang pertama adalah kematian mereka yang tersisa, dan yang kedua adalah kebangkitan ciptaan oleh Tuhan Alam {cite:aqida-tahawiyya}.
+Dua pukulan tersebut adalah peristiwa nyata hari ini dalam doktrin Sunnah: siapa yang tetap menjadi yang mati dari yang pertama; dan dalam yang kedua, penciptaan berdiri di hadapan Tuhan segala alam {cite:aqida-tahawiyya}.

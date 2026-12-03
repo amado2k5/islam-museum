@@ -2,8 +2,8 @@
 id: concept/namimah
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/concept/namimah.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/concept/namimah.md}
 ---
 ## Ringkasan
 Dalam linguistik, gosip adalah upaya di antara orang untuk menimbulkan perselisihan, dan dalam terminologi, ini adalah perpindahan ucapan dari penutur ke pembicara lain dalam bentuk korupsi. Menurut para ahli hukum, ini adalah dosa besar yang dilarang oleh Al-Qur'an, Sunnah, dan konsensus. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16201} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16202}
@@ -26,23 +26,23 @@ Pertama: Jangan percaya, karena gosip itu adalah orang berdosa dan tidak akan me
 
 ## Dari pelajaran Sheikh Omar Abdul Kafi: Penafsiran Al-Qur'an (Episode 5)
 
-Sheikh menyarankan agar tidak menjadi tukang gosip, karena tidak ada yang suka bergosip, dan ia bertanya kepada pendengarnya apakah ada yang menyukai seseorang yang menyampaikan ucapan {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep05 00:16:30}.
+Sang Sheikh menyarankan untuk tidak menjadi tukang gosip, karena tidak ada yang suka gosip, dan ia bertanya kepada pendengarnya apakah ada yang menyukai seseorang yang menyampaikan kata-kata itu {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep05 00:16:30}.
 
-Sheikh menggambarkan seorang karyawan yang menyampaikan semua yang dikatakan di kantor kepada manajer dalam hitungan menit, membuat semua orang di kantor curiga padanya {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep05 00:17:00}.
+Sheikh menggambarkan seorang karyawan yang menyampaikan semua yang dikatakan di kantor kepada manajer dalam hitungan menit, membuat semua orang di kantor waspada terhadapnya {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep05 00:17:00}.
 
-Sheikh menceritakan bahwa umat Musa mengeluh tentang hujan yang berhenti, sehingga Tuhan memberitahu Musa bahwa di antara mereka ada orang yang tidak taat yang mencegah air turun, dan Dia tidak akan menurunkannya sampai air itu keluar (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep05 00:17:30}.
+Sheikh menceritakan bahwa umat Musa mengeluh tentang hujan yang berhenti, sehingga Tuhan memberitahu Musa bahwa di antara mereka ada seorang pendosa yang mencegah air turun, dan bahwa ia tidak akan menurunkannya sampai air keluar (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep05 00:17:30}.
 
-Ia melanjutkan bahwa Musa mengulangi permintaan agar orang yang tidak taat tidak keluar, sehingga gerbang surga terbuka dengan air, dan ia terkejut lalu bertanya kepada Tuhan-nya bagaimana air akan turun, tetapi yang tidak taat tidak keluar (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep05 00:18:00}.
+Ia melanjutkan bahwa Musa mengulangi permintaan agar pendosa tidak keluar, sehingga gerbang surga terbuka dengan air, dan ia terkejut lalu bertanya kepada Tuhannya bagaimana air akan turun, tetapi pendosa itu tidak keluar (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep05 00:18:00}.
 
-Dia berkata bahwa Allah menjawabnya bahwa orang itu bertobat antara dirinya dan Tuhan-Nya. Musa ingin mengenal orang yang bertobat agar dia bisa belajar darinya. Allah berkata, Dia menyembunyikannya saat dia berdosa, agar Dia tidak mengungkapkannya saat dia bertobat. Dia melarang gosip, jadi dia bukan seorang gosip (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep05 00:18:30}.
+Dia mengatakan bahwa Tuhan menjawab bahwa orang itu telah bertobat antara dirinya dan Tuhannya. Musa ingin mengenal orang yang bertobat agar dia bisa belajar darinya. Tuhan berkata, Dia menyembunyikannya saat dia berdosa, agar Dia tidak mengungkapkannya saat dia bertobat, dan Dia melarang gosip, jadi dia bukan seorang gosip (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep05 00:18:30}.
 
-Sheikh percaya bahwa menyampaikan kata-kata untuk menyakiti orang adalah karakter yang harus dihilangkan, dan ketika seorang mukmin melihat dosa, ia membenci dosa itu dan tidak membenci pendosa sebagai pribadi {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep05 00:19:00}.
+Sheikh percaya bahwa menyampaikan kata-kata untuk menyakiti orang adalah karakter yang harus dihilangkan, dan ketika seorang mukmin melihat dosa, ia membenci dosa itu dan tidak membenci pemiliknya sebagai pribadi {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep05 00:19:00}.
 
 ## Siapa yang mengajarkan Sheikh Omar Abdul Kafi: Agama Berharga
 
-Sheikh percaya, dan ini adalah pendapat pribadinya, bahwa setiap orang ditanya tentang apa yang dia katakan, bertanya-tanya apakah dia menyadari bahwa kita akan bertanggung jawab atas semua ini, dan dia menyebutkan gosip yang disebarkan omongan itu di antara orang dalam bentuk gosip ⁦(needs_source: الأمثلة)⁩ {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep07 00:55:00}. Dia menceritakan bahwa Sa'd berdoa melawan siapa pun yang menyebarkan kebohongan tentangnya, berkata: Jika dia benar, bongkar dia; dan jika dia berbohong, tunjukkan ayat ⁦(needs_source: تفاصيل الواقعة)⁩ {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep09 00:40:00}.
+Sheikh percaya, dan ini adalah pendapat pribadinya, bahwa setiap orang bertanya apa yang mereka katakan dan bertanya-tanya apakah kita sadar kita akan bertanggung jawab atas semua ini, dan ia menyebutkan gosip yang disebabkan oleh ucapan di antara orang-orang ⁦(needs_source: الأمثلة)⁩ {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep07 00:55:00}. Diceritakan bahwa Sa'd berdoa melawan siapa pun yang menyebarkan kebohongan tentangnya, dengan berkata: Jika dia benar, bongkar dia; dan jika dia berbohong, tunjukkan padaku ayat tentang dia ⁦(needs_source: تفاصيل الواقعة)⁩ {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep09 00:40:00}.
 
-Sheikh percaya, dan ini adalah pendapat pribadinya, bahwa fitnah, ejekan, dan distorsi adalah penderitaan yang membuat hati melekat pada Tuhan saja {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep06 00:39:30}.
+Sheikh, dan ini adalah pendapat pribadinya, percaya bahwa fitnah, ejekan, dan distorsi adalah penderitaan yang membuat hati melekat pada Tuhan saja {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep06 00:39:30}.
 
 ## Gosip dalam pelajaran Sheikh Omar Abdul Kafi
 Sheikh mengatakan bahwa para sarjana kami menyarankan untuk menjaga lidah, dan gosip serta cacian menumbuhkan kebencian dan iri di antara kerabat, tetangga, dan kolega. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:01:30}
@@ -56,3 +56,6 @@ Sheikh mengkritik mereka yang mengumpulkan berita dari rekan kerja dan atasannya
 
 ## Pendapat Sheikh: Berbicara tentang yang absen
 Sheikh mengundang mereka yang berbicara secara tidak hadir untuk berdoa untuknya, mengatakan bahwa doa-doa ini tercatat di antara perbuatan baik para pemohon. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep15 00:26:30}
+
+## Dalam Ensiklopedia Konten Islam
+Kartu gosip didefinisikan sebagai penyampaian kata-kata orang satu sama lain dengan cara yang menyebabkan korupsi di antara mereka sendiri. Kartu gosip juga mengungkapkan apa yang tidak disukai untuk diungkapkan, baik melalui ucapan, tulisan, simbol, atau gerakan. Kartu ini disebutkan bahwa kecamannya disebutkan dalam Al-Qur'an dan dalam bahasa Nabi. {cite:islamenc 114/22505}

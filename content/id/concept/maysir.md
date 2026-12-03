@@ -2,8 +2,8 @@
 id: concept/maysir
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/concept/maysir.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/concept/maysir.md}
 ---
 ## Definisi
 Dalam linguistik, 'al-mayssar' merujuk pada perjudian Arab dengan cakar, dan disebut 'al-nadd' (dadu), dan dikatakan sebagai perjudian apa pun. Menurut Ibn Hajar al-Makki, ini adalah perjudian dalam bentuk apa pun, dan menurut al-Muhalli, bentuknya adalah keraguan antara mendapatkan dan berhutang. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15373}
@@ -31,3 +31,6 @@ Mayoritas ahli hukum tidak suka menyapa pendosa yang secara terbuka melakukan ke
 
 ## Hukuman
 Penjaga harus mencegah dosa, termasuk yang difasilitasi, dan ia harus ta'zir kepada mereka yang terbukti memimpin, karena ta'zir berlaku untuk setiap dosa tanpa hukuman hadd atau penebusan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15377}
+
+## Dalam Ensiklopedia Konten Islam
+Kartu yang difasilitasi adalah judi, yaitu konsumsi uang orang secara tidak adil dan salah satu dosa besar, menggambarkannya sebagai hobi berdosa yang menghabiskan waktu dan tenaga serta mengganggu negara dari pekerjaan dan produksi. {cite:islamenc 114/22501}
