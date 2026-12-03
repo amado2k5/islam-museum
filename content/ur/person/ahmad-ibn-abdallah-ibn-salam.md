@@ -2,12 +2,13 @@
 id: person/ahmad-ibn-abdallah-ibn-salam
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/ahmad-ibn-abdallah-ibn-salam.md}
 ---
-## خلاصہ
-احمد بن عبداللہ بن سلام، خلیفہ [[person/harun-al-rashid|ہارون الرشید]] کے آزاد کردہ غلام، جنھیں ابن النديم نے «الفہرست» میں مترجم کے طور پر ذکر کیا ہے۔ {cite:fihrist-ibn-al-nadim p. 51-53}
+## جائزہ
+احمد بن عبداللہ بن سلام، خلیفہ کے ایجنٹوں میں سے ایک [[person/harun-al-rashid|ہارون الرشید]]. ابن الندیم نے ان کا ذکر "الفرست" میں بطور مترجم کیا ہے۔ {cite:fihrist-ibn-al-nadim p. 51-53}
 
-## ترجمہ
-ابن النديم بیان کرتے ہیں کہ انھوں نے صابئہ ابراہیمیہ سے «کتاب الحنفاء» ترجمہ کی، اور اس کا ابتدائی حصہ، صحیفے، توراۃ، انجیل، انبیا اور حواریوں کی کتابیں عبرانی، یونانی اور صابئی زبان سے عربی میں ترجمہ کیں۔ وہ ان کے ترجمے کو لفظ بہ لفظ کہتے ہیں، جس میں انھوں نے عبارت کی خوبصورتی یا آرائش کا اہتمام نہیں کیا، تحریف کے اندیشے سے۔ {cite:fihrist-ibn-al-nadim p. 51-53}
+## تراجم
+ابن الندیم کہتے ہیں کہ انہوں نے "کتاب راستباز" کو ابراہیم کے صابیوں سے ترجمہ کیا، جس کے آغاز میں، طوماریں، تورات، انجیل، اور انبیاء و شاگردوں کی کتابیں عبرانی، یونانی اور صابی زبانوں سے عربی میں ترجمہ کی گئیں۔ وہ اپنے ترجمے کو لفظ بہ لفظ بیان کرتے ہیں، بغیر کسی صفائی یا آرائش کے، تاکہ بگاڑ کے خوف سے کیا جا سکے۔ {cite:fihrist-ibn-al-nadim p. 51-53}
 
-یہاں جو ذکر نہیں: ان کی پیدائش اور وفات کے سال، جن کے لیے ایک اضافی ماخذ درکار ہے۔
+ان کی پیدائش اور وفات کے سال یہاں واضح نہیں کیے گئے اور اضافی ذرائع کی ضرورت ہے۔

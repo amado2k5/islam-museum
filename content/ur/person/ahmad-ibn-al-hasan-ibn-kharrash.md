@@ -2,16 +2,17 @@
 id: person/ahmad-ibn-al-hasan-ibn-kharrash
 lang: ur
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/ahmad-ibn-al-hasan-ibn-kharrash.md}
 ---
 ## جائزہ
-احمد بن حسن بن خراش، ابو جعفر بغدادی، حافظ اور محدث؛ ترجمے کے اوپر دیے گئے رموز کے مطابق ان سے مسلم اور ترمذی نے روایت لی {cite:siyar-alam-nubala-ideas-house ص752}۔
+احمد ابن الحسن ابن الخرش، ابو جعفر البغدادی، جو حدیث کے حفظ کرنے والے اور عالم تھے، ان شخصیات میں شامل ہیں جن کے احادیث مسلم اور الترمذی نے اندراج کے مقدمے میں علامات کے مطابق درج کیے ہیں {cite:siyar-alam-nubala-ideas-house ص752}.
 
-## اساتذہ اور تلامذہ
-انہوں نے عبدالرحمن بن مہدی، وہب بن جریر، شبابہ، عبدالصمد بن عبدالوارث اور ان کے طبقے سے روایت کی {cite:siyar-alam-nubala-ideas-house ص753}۔ ان سے مسلم اور ترمذی نے اپنی کتابوں میں، نیز محمد بن ہارون بن مجدر، ابو العباس بن سراج اور دوسروں نے روایت کی {cite:siyar-alam-nubala-ideas-house ص753}۔
+## ان کے اساتذہ اور طلبہ
+انہوں نے عبدالرحمن ابن مہدی، وہب ابن جریر، شبابہ، عبدالصمد ابن عبد الوارث، اور ان کی نسلوں سے روایت کی {cite:siyar-alam-nubala-ideas-house ص753}. مسلم اور ترمذی نے اپنی کتابوں میں ان سے روایت کی، نیز محمد بن ہارون بن المجر، ابو العباس ابن السراج اور دیگر {cite:siyar-alam-nubala-ideas-house ص753}.
 
-## ناقدین کی رائے
-ذہبی کہتے ہیں: وہ ثقہ تھے {cite:siyar-alam-nubala-ideas-house ص753}۔
+## ناقدین نے کیا کہا
+الذاہبی کہتے ہیں: وہ قابل اعتماد تھے {cite:siyar-alam-nubala-ideas-house ص753}.
 
 ## وفات
-ان کی وفات دو سو بیالیس ہجری میں ہوئی۔ ذہبی پہلے کہتے ہیں کہ وہ ستر کے قریب تھے، پھر اصلاح کرتے ہیں کہ ساٹھ سال میں بیس دن کم، اور بتاتے ہیں کہ ان کے بیٹے نے انہیں وفات سے ایک گھڑی پہلے یہی کہتے سنا {cite:siyar-alam-nubala-ideas-house ص753}۔
+وہ سال 242 ہجری میں وفات پا گئے۔ الذاہبی پہلے کہتے ہیں کہ ان کی عمر تقریبا ستر سال تھی، پھر اپنی غلطی درست کرتے ہیں: ساٹھ سال منفی بیس دن، اور ذکر کرتے ہیں کہ ان کے بیٹے نے یہ بات ان کی موت سے ایک گھنٹہ پہلے سنی {cite:siyar-alam-nubala-ideas-house ص753}.

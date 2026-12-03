@@ -2,8 +2,8 @@
 id: person/ahmad-al-wattasi
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/ahmad-al-wattasi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/ahmad-al-wattasi.md}
 ---
 ## خلاصہ
 واٹیشینز کے بادشاہ کو شکست ہوئی [[event/battle-bir-uqba-943|عقبہ کنواں]] 943/1536 میں {cite:dawlat-uthmaniyya-salabi p. 221}.
@@ -13,3 +13,11 @@ provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align l
 
 ## پرتگال کی طرف
 شکست کے بعد انہوں نے پرتگال کے ساتھ گیارہ سالہ معاہدہ کیا، جس کے تحت مراکشیوں کو عسل، طنجہ اور قصر الاصغر کے ارد گرد فاس کے بادشاہ کے اختیار میں رکھا گیا، وہاں واتاس کے شہریوں کو ہتھیاروں اور اسمگلنگ کے علاوہ تجارت کی اجازت دی گئی، اور عثمانی یا فرانسیسی جہازوں سے مراکشیوں سے حاصل شدہ مال غنیمت کی خریداری پر پابندی لگا دی گئی {cite:dawlat-uthmaniyya-salabi p. 221-222}.
+
+## الزرکلی کے ہاں
+
+الزرکلی اپنی سوانح حیات احمد ابن محمد ابن محمد الوتسی، ابو العباس کے نام سے لکھتے ہیں، جو فاس کے بنی وتاس کے بادشاہوں میں سے ایک تھے، اور ان کی وفات کو 956 ہجری ⁦(1549 عیسوی کے بعد)⁩ کے بعد بیان کرتے ہیں بغیر ان کی پیدائش کا ذکر کیے۔ {cite:al-aalam vol. 1 p. 233} وہ کہتے ہیں کہ وہ گورنری سے پہلے فاس میں مقیم تھے، اور انہوں نے اپنے چچا علی ابن محمد کے خلاف بغاوت کی، 932 ہجری کے آخر میں انہیں معزول کر کے فاس کا تخت سنبھالا۔ {cite:al-aalam vol. 1 p. 233}
+
+تقریبا 940 ہجری قمری میں، مراکش کے سعدیوں نے اتفاق کیا کہ وہ تدلہ کو سوس کے پاس رکھیں گے، اور واطسیوں کو وسطی مغرب میں تدلہ ملے گا۔ پھر 942 ہجری میں دونوں فریقوں کے درمیان ایک جنگ ہوئی، جس میں وطاسی شکست کھا گئے، اور ابو العباس فاس واپس چلا گیا، جو پچھلے پیراگراف سے ایک سال پہلے بیر عقبہ کی جنگ ⁦(943 ہجری)⁩ کا ذکر تھا۔ {cite:al-aalam vol. 1 p. 233} 943 ہجری میں، انہوں نے پرتگال، شہر صافی کے ساتھ تین سالہ امن معاہدہ کیا، اور سعدیوں کے خلاف لڑائی کے لیے خود کو وقف کیا۔ پچھلے پیراگراف میں پرتگال کے ساتھ گیارہ سالہ معاہدے کا ذکر ہے جو اسیلہ، طنجہ اور کسار صغیر کے بارے میں تھا۔ {cite:al-aalam vol. 1 p. 233}
+
+سعدیوں، جن کی قیادت سلطان محمد الشیخ کر رہے تھے، جنہیں مہدی کہا جاتا تھا، واپس آئے اور 956 ہجری میں جنگ اور محاصرے کے بعد فاس پر حملہ کیا اور وہاں داخل ہو گئے۔ سلطان ابو العباس کو گرفتار کر کے مراکش لے جایا گیا، جہاں وہ قید میں رہے یہاں تک کہ ان کا انتقال ہوا؛ کہا جاتا ہے کہ انہیں درع بھیجا گیا اور قتل کر دیا گیا۔ {cite:al-aalam vol. 1 p. 233}

@@ -2,13 +2,26 @@
 id: person/ahmad-ibn-mubarak-al-lamti
 lang: ur
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/ahmad-ibn-mubarak-al-lamti.md}
 ---
 
-## موجز
+## خلاصہ
 
-ابو العباس احمد بن مبارک السجلماسی اللمطی ⁦(1090–1156ھ / 1679–1743ء)⁩ سجلماسہ سے تعلق رکھنے والے مغربی مالکی فقیہ تھے۔{cite:wikipedia-ahmad-ibn-mubarak-al-lamti-ar}{cite:wikipedia-ahmad-ibn-mubarak-al-lamti-en} 1698ء میں خاندان سمیت فاس گئے، قرویین میں پڑھا اور اجازہ پایا، پھر صوفی شیخ عبد العزیز الدباغ کے شاگرد و مصاحب بنے اور ان کے اقوال «الابریز» میں جمع کیے۔{cite:wikipedia-ahmad-ibn-mubarak-al-lamti-en}{cite:wikipedia-ahmad-ibn-mubarak-al-lamti-ar}
+ابو العباس احمد ابن مبارک ابن محمد بن علی بن مبارک الجلال الماسی اللامتی ⁦(1090–1156 ہجری / 1679–1743 عیسوی)⁩ ایک مراکشی مالکی فقیہ تھے جو سجلماسہ سے تعلق رکھتے تھے۔{cite:wikipedia-ahmad-ibn-mubarak-al-lamti-ar}{cite:wikipedia-ahmad-ibn-mubarak-al-lamti-en} وہ 1698 میں اپنے خاندان کے ساتھ فاس منتقل ہو گئے، جہاں انہوں نے القراوین میں تعلیم حاصل کی اور لائسنس حاصل کیا۔ اس کے بعد انہوں نے صوفی عبدالعزیز الدباغ کے تحت تعلیم حاصل کی اور ان کے ساتھ تعلیم حاصل کی، اور ان کی تحریریں کتاب 'الابریز' میں مرتب کیں، جو ان کا سب سے مشہور کام بن گئی۔{cite:wikipedia-ahmad-ibn-mubarak-al-lamti-en}{cite:wikipedia-ahmad-ibn-mubarak-al-lamti-ar}
 
-## زندگی اور کام
+## اصل اور طلب
 
-فاس میں پانچ شیوخ سے تعلیم حاصل کی جن کے نام عربی مقالہ دیتا ہے؛ الدباغ کی وفات ⁦(1718–1719ء)⁩ کے بعد الابریز لکھی جو صوفی مناقب کی مشہور کتاب بنی اور جس کا اثر انڈونیشیا تک پہنچا۔{cite:wikipedia-ahmad-ibn-mubarak-al-lamti-ar}{cite:wikipedia-ahmad-ibn-mubarak-al-lamti-en} اصول و فقہ میں مزید تصانیف بھی چھوڑیں۔ آخری عمر میں زاہدانہ زندگی گزاری؛ 19 جمادی الاول 1156ھ کو فاس میں وفات پائی — انگریزی مقالہ 1742ء کہتا ہے — اور باب الفتوح میں اپنے شیخ کے پہلو میں دفن ہوئے۔{cite:wikipedia-ahmad-ibn-mubarak-al-lamti-ar}{cite:wikipedia-ahmad-ibn-mubarak-al-lamti-en}
+اللامتی 1679 میں سیجلماسہ میں پیدا ہوئے، اور 1698 میں اپنے خاندان کے ساتھ علم کی تلاش میں فاس منتقل ہو گئے۔ انہوں نے یونیورسٹی القروین میں تعلیم حاصل کی، مالکی مکتب کو اپنایا، اور ایک لائسنس حاصل کیا جس نے انہیں فاس میں عالم کے طور پر اہل بنایا۔{cite:wikipedia-ahmad-ibn-mubarak-al-lamti-en} ان کے پانچ اساتذہ، جن کا ذکر عربی مضمون میں کیا گیا ہے: محمد ابن عبدالقادر الفاسی، محمد ابن احمد القسانتینی، احمد ابن علی الجراندی الاندلسی الفاسی، جج عبد القادر بوخریس الکمیلی، اور علی ابن احمد الحریشی۔{cite:wikipedia-ahmad-ibn-mubarak-al-lamti-ar}
+
+## ٹینر اور ابریز ایسوسی ایشنز
+
+اللامتی فاس کے مضافات میں ریٹائر ہو گئے، جہاں ان کی ملاقات صوفی عبدالعزیز الدباغ سے ہوئی، جو ان کے شاگرد اور ساتھی بنے، اور ان سے صوفی ازم کے عقائد اور ادب سیکھے۔{cite:wikipedia-ahmad-ibn-mubarak-al-lamti-en} جب الدباغ 1718–1719 میں وفات پا گئے، تو اللمطی نے 'الابریز من کلام العارف باللہ سیدی عبدالعزیز الدباغ' لکھی، جس میں انہوں نے لیکچرز، روایات اور معجزات مرتب کیے۔ یہ کتاب پھیل گئی اور انڈونیشیا پہنچی، جہاں اسے قرآن کی انڈونیشی تفسیر میں نقل کیا گیا۔{cite:wikipedia-ahmad-ibn-mubarak-al-lamti-en}{cite:wikipedia-ahmad-ibn-mubarak-al-lamti-ar}
+
+## اشاعتیں
+
+"الابریز" کے ساتھ ساتھ، ان کا عربی مضمون بھی ہے: "کشف اللب ان المسائل الخمس"، "روشنی افهام"، "شرح المحلی علا جامع الجومی"، "رضا التشدة فی مسائیل التقلد"، "تحریر مسائیل القابول"، "مقالات الصباح فی بیان ہل بنو موزاب"، اور "المقلاء الوافیہ فی شہر القصیدہ الدالیہ"۔{cite:wikipedia-ahmad-ibn-mubarak-al-lamti-ar} ان کے شاگردوں میں احمد بن حمدون الطاہری، الحسن بن رحل المعانی، اور محمد بن طالب بن سودا التودی شامل تھے۔{cite:wikipedia-ahmad-ibn-mubarak-al-lamti-ar}
+
+## وفات
+
+اللامتی نے اپنے آخری سال ایک زاہد اور دنیا و اس کے حکمرانوں کے ناقد کے طور پر گزارے۔ وہ جمعہ کی رات، 19 جمعہ الاول 1156 ہجری کو وفات پا گئے — انگریزی مضمون میں سال 1742 کا ذکر ہے — اور انہیں فاس کے مشرق میں باب الفتوح قبرستان میں اپنے استاد الدباغ کے ساتھ دفن کیا گیا، اور ان کی قبروں پر ایک گنبد بنایا گیا جو مزار بن گیا۔{cite:wikipedia-ahmad-ibn-mubarak-al-lamti-ar}{cite:wikipedia-ahmad-ibn-mubarak-al-lamti-en}
