@@ -6,7 +6,7 @@ translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/abu-tahir-al-qarmati.md}
 ---
 ## Özet
-Ebu Tahir Süleyman el-Karmati, [[person/abu-said-al-qarmati|Abi Sa'id el-Karmati]]'nin oğlu, Mekke'deki hacılara saldırısı ve Kara Taş'ın kalesiyle ünlüydü. {cite:tarikh-khulafa-minhaj-1434 p.592-593}
+Ebu Tahir Süleyman el-Karmati, [[person/abu-said-al-jannabi|Abi Sa'id el-Karmati]]'nin oğlu, Mekke'deki hacılara saldırısı ve Kara Taş'ın kalesiyle ünlüydü. {cite:tarikh-khulafa-minhaj-1434 p.592-593}
 
 ## Mekke'ye Saldırı
 Al-Suyuti, on yedinci yılın Tarviye gününde Kutsal Camii'deki hacı kervanına saldırdığını, hacıları öldürdüğünü ve ölüleri Zamzam'a attığını belirtir. Kara Taş'ı bir iğneyle kırıp çıkardı ve taş yirmi yıldan fazla bir süre boyunca onlarla kaldı ve El-Muti'nin halifeliği altında yeniden kuruldu. {cite:tarikh-khulafa-minhaj-1434 p.592-593}

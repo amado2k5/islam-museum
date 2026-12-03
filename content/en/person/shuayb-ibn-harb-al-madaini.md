@@ -28,3 +28,13 @@ He used to say: whoever wants the world should prepare for humiliation. When he 
 He quotes Sari al-Saqati that four people in the world worked themselves to seek the lawful so that only the lawful entered their bellies: Wuhayb ibn al-Ward, Shu'ayb ibn Harb, Yusuf ibn Asbat and Sulayman al-Khawwas. He reports from Shu'ayb that he saw the Prophet in a dream with Abu Bakr and Umar; he came forward and the Prophet said, "Make room for him, for he is a memoriser of the Book of God." Shu'ayb said: in ten days I ate one meal and drank one drink. {cite:wafayat-ayan vol. 2 p. 471}
 
 He was trustworthy and reliable and died at Mecca in 199 AH. {cite:wafayat-ayan vol. 2 p. 471}
+
+## In al-Dhahabi and Ibn al-Imad
+### Overview
+Shu'ayb ibn Harb, the exemplary ascetic imam and shaykh al-Islam Abu Salih al-Mada'ini, a permanent devotee in Mecca of Khurasani stock; he narrated from Isma'il ibn Muslim al-'Abdi, 'Ikrima ibn 'Ammar, Mis'ar ibn Kidam, Shu'ba, Aban ibn 'Abdallah al-Bajali, Sakhr ibn Juwayriyya, Hariz ibn 'Uthman, al-Hasan ibn 'Umara, Sufyan and others. He died in 196 or 197 AH. {cite:siyar-alam-nubala-ideas-house p.1988}
+
+### In Ibn al-Imad: Shadharat al-Dhahab
+
+Ibn al-Imad lists him among the deaths of the year 197 AH as Shu'ayb ibn Harb al-Mada'ini, the ascetic, one of the scholars of hadith, and says that he narrated from Malik ibn Mighwal and his generation. {cite:shadharat-dhahab vol. 2 p. 457}
+
+He quotes al-Tayyib ibn Ismail: "We went in to him and he had built himself a hut, and he had dry bread, which he soaked and ate, and he was skin and bone." The word "soaked" is an addition between brackets that the editor took from al-Dhahabi's al-Ibar. Ahmad ibn Hanbal said: he drove himself hard in scrupulousness. {cite:shadharat-dhahab vol. 2 p. 457}

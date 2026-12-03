@@ -1,5 +1,9 @@
 id: person/abu-said-al-jannabi
 class: person
+aliases: [person/abu-said-al-qarmati]   # the same man (al-Hasan ibn Bahram, killed 301 AH) filed twice; merged 3 Dec 2026 on a research decision (the same man filed twice), the old id still resolves
+names:
+  - { kind: alternate, lang: ar, value: "أبو سعيد القرمطي" }
+  - { kind: alternate, lang: en, value: "Abu Sa'id al-Qarmati" }
 label:
   ar: "أبو سعيد الجنابي"
   en: "Abu Sa'id al-Jannabi"
@@ -19,7 +23,7 @@ summary:
 wings: [people]
 regions: [arabia]
 periods: [period/abbasid-early]
-sources: [source/bosworth-new-islamic-dynasties-1996, source/wikidata, source/al-aalam]
+sources: [source/bosworth-new-islamic-dynasties-1996, source/wikidata, source/al-aalam, source/muntazam-ibn-al-jawzi, source/tarikh-khulafa-minhaj-1434, source/shadharat-dhahab]
 external_ids:
   wikidata: Q288260
   viaf: "51160848410608210001"
@@ -36,3 +40,4 @@ born: { edtf: "855~", calendar: gregorian, precision: year, derived: true, note:
 died: { edtf: "0913/0914", hijri: "0301", calendar: julian, precision: year, derived: true, note: "al-Zirikli (al-A'lam) gives 301 AH = 914 CE; Wikidata gives 913; 301 AH runs from August 913 to July 914 (Julian), so both fit. Date-enrichment pass; source: EI2; al-Zirikli (al-A'lam) Confirmed on 13 November 2026 against Wikidata Q288260 (P570, a statement with a reference), item revision 2553925077.", sources: [source/wikidata] }
 relations:
   - { type: lived_in, target: place/bahrayn, note: "From text: of Bahrayn", sources: [source/bosworth-new-islamic-dynasties-1996], confidence: low }
+  - { type: lived_in, target: place/al-qatif, note: "Ibn al-Jawzi, al-Muntazam p. 310 (as cited on the merged record): he went on to al-Qatif.", sources: [source/muntazam-ibn-al-jawzi, source/tarikh-khulafa-minhaj-1434], confidence: low }

@@ -10,7 +10,7 @@ provenance:
   source: content/en/person/abu-tahir-al-qarmati.md
 ---
 ## Vue d'ensemble
-Abu Tahir Sulayman al-Qarmati était le fils d'[[person/abu-said-al-qarmati|Abu Said al-Qarmati]]. Il devint connu pour son attaque contre les pèlerins à La Mecque et pour s'être emparé de la Pierre noire. {cite:tarikh-khulafa-minhaj-1434 p.592-593}
+Abu Tahir Sulayman al-Qarmati était le fils d'[[person/abu-said-al-jannabi|Abu Said al-Qarmati]]. Il devint connu pour son attaque contre les pèlerins à La Mecque et pour s'être emparé de la Pierre noire. {cite:tarikh-khulafa-minhaj-1434 p.592-593}
 
 ## L'attaque de La Mecque
 Al-Suyuti rapporte qu'il attaqua la caravane des pèlerins dans la Mosquée sacrée le jour de Tarwiya en 317 H. Il tua les pèlerins et jeta les morts dans le puits de Zamzam. Il brisa la Pierre noire avec une masse et l'arracha ; elle resta chez eux plus de vingt ans, jusqu'à sa restitution sous le califat d'al-Muti. {cite:tarikh-khulafa-minhaj-1434 p.592-593}

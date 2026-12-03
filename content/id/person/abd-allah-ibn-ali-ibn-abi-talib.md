@@ -8,6 +8,4 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 ## Ringkasan
 
-Seorang sahabat, Ibn Ali ibn Abi Talib.
-
-{cite:al-aalam}
+Putra Ali bin Abi Thalib. Museum tidak mencatat sumber yang menjadikannya Sahabat, sehingga ia tidak dicantumkan di antara para Sahabat di sini sampai sebuah sumber dibaca secara penuh.

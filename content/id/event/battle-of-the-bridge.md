@@ -11,7 +11,7 @@ Hari Jembatan, yang juga disebut "Hari Qas al-Natif," adalah pertempuran antara 
 ## Alur Pertempuran
 Abu Ubaid memerintahkan pembangunan jembatan, dan masyarakat Banqiya membantunya. Kemudian Muslim menyeberang dan menemukan Dhu al-Hajib dengan empat ribu gajah bersenjata berat atau lebih, bertarung sengit, dan Muslim sering terluka. {cite:futuh-buldan-maarif-1407 p.351-352}
 
-[[person/salit-ibn-qays|Sulayt ibn Qays]] menyebutkan Abu Ubaid bahwa ia melarangnya memotong jembatan dan bertarung sampai ia tewas. Kemudian Abu Ubaid memukul belalai gajah, dan [[person/abu-muhjan-al-thaqafi|Abu Muhjan al-Thaqafi]] memukul kakinya, membunuh Abu Ubaid. Konon gajah itu diberkati oleh belalainya. {cite:futuh-buldan-maarif-1407 p.351-352}
+[[person/salit-ibn-qays|Sulayt ibn Qays]] menyebutkan Abu Ubaid bahwa ia melarangnya memotong jembatan dan bertarung sampai ia tewas. Kemudian Abu Ubaid memukul belalai gajah, dan [[person/abu-mihjan-al-thaqafi|Abu Muhjan al-Thaqafi]] memukul kakinya, membunuh Abu Ubaid. Konon gajah itu diberkati oleh belalainya. {cite:futuh-buldan-maarif-1407 p.351-352}
 
 ## Setelah kematiannya
 Jenderal itu membawa saudaranya Al-Hakam dan dibunuh, kemudian putranya Jabr dibunuh. Kemudian [[person/al-muthanna-ibn-haritha|Al-Muthanna ibn Haritha menangkapnya]] selama satu jam dan pergi bersama rakyat. {cite:futuh-buldan-maarif-1407 p.351-352}
