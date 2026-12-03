@@ -2,11 +2,14 @@
 id: place/muzdalifa
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-23, source: content/ar/place/muzdalifa.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/place/muzdalifa.md}
 ---
 ## Ringkasan
 Muzdalifah terletak di antara Arafah dan [[place/mina|Mona]]. Para peziarah menginap di sana pada malam pengorbanan. {cite:geonames-gazetteer}
+
+## Dalam Ensiklopedia Konten Islam
+Kartu tersebut menyebutkan bahwa Muzdalifah terletak di antara Mina dan Arafat, di tenggara Masjid Agung, dan merupakan situs ketiga yang dilalui para peziarah serta berisi Masjid Suci. Para peziarah tinggal di sana hingga pagi hari Idul Fitri, lalu berangkat ke Mina {cite:islamenc 103/5326}.
 
 ## Untuk kuncup
 Muzdalifah adalah tempat di antara Arafat dan Mina, tempat para peziarah bermalam pada malam pengorbanan.
