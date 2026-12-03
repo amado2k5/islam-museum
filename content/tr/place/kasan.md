@@ -2,12 +2,12 @@
 id: place/kasan
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/place/kasan.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/place/kasan.md}
 ---
-## Özet
-Kasan, Fergana'da bir kasabadır ve halk Kaşnan der. Salih bin Müsmülim el-Behili tarafından fethedildi, ardından halkı isyan etti ve son [[person/nuh-ibn-asad|fetheten Nuh bin]] Esad, el-Mansur halifeliği sırasında gerçekleşti. {cite:futuh-buldan-maarif-1407}
+## Genel Bakış
+Kasan, Fargana'nın topraklarıdır; sıradan insanlar bunun Qishnaan olduğunu söyler. Salih ibn Muslim el-Buhaili burayı işgal etti, sonra halkı sözünü tutmadı. O burayı işgal eden son kişi oldu [[person/nuh-ibn-asad|Nuh ibn Asad]], El-Mansur halifeliği sırasında. {cite:futuh-buldan-maarif-1407}
 
 ## Ülkeler sözlüğünde
 
-Yaqut, Kasan'ı bolca bol, geniş meydanlar ve güzel çevrelerle dolu bir şehir olarak belirtir; nehrin ötesinde, Türklerin hakimiyeti nedeniyle harap olmuştur. Bir grup hukukçu ve bilgin, soylarını buraya atfeder. Al-Hazmi'nin de Kasan'ı İsfahan'ın bir alt bölgesi olarak bildiği ve bazı alimlerin soyundan geldiğini düşündükleri belirtilir. {cite:mujam-al-buldan-sader-1995 4 p.295}
+Yaqub, Kasan'ı bir zamanlar nehrin arkasında, Türk topraklarında zengin olan, bahçeleri, geniş meydanları ve güzel topraklarıyla zengin, ancak Türkler tarafından kontrol altına alındığında yok edilen bir şehir olarak tanımlar. Birçok hukukçu ve âlim soyundan gelmiştir. Ayrıca El-Hazmi'nin İsfahan yakınlarında başka bir Kassa bölgesini bildiğini ve soyunu soran bir bilginin ailesinin bu köyden olduğuna inandığını ekler. {cite:mujam-al-buldan-sader-1995 4 p.295}

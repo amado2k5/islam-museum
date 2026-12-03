@@ -2,8 +2,23 @@
 id: place/hauran
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/place/hauran.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/place/hauran.md}
 ---
-## Yaqut'un ülkeler sözlüğünde
-Yaqut, Hauran adını bir fetha ile kaydeder ve muhtemelen 'Har Hahur'dan gelmiş olabilir; 'Tepelerden sonraki hurilerden Allah'a sığınırız' ifadesini belirtir; bu, eklendikten sonra azalma anlamına gelir. {cite:mujam-al-buldan-sader-1995 2 p.317} Burayı, Kıble tarafında Şam'ın geniş bir bölgesi olarak tanımlar; birçok köy, çiftlik ve köy Arap evi olarak kalmıştır ve şiirlerinde sıkça anılır. Ana şehri Bosra'dır. {cite:mujam-al-buldan-sader-1995 2 p.317} Umar ibn al-Khattab'ın Alqama ibn 'Alatha'yı Hauran'dan atadığı ve şair Al-Hutay'ah'ın ona geldiği belirtilir. Mezarından insanlar ayrıldıktan sonra gelmiş, Yaqut'tan okuduğu ayetlerle onu övmüştür. {cite:mujam-al-buldan-sader-1995 2 p.317} Tha'lab'dan bildirildiğine göre, Levant halkı her Kura'yı asker olarak adlandırır. {cite:mujam-al-buldan-sader-1995 2 p.318} Hauran'ın Şam'dan önce fethedildiğini söyler: Halid Bosra'ya vardığında Müslümanlar toplanmış, barış içinde fethetmiş ve Hauran topraklarına yayılmıştır. Adhra'at hükümdarı, Bosra halkının üzerinde anlaştığı barışa benzer bir barış aramak için onlara gelmiştir. {cite:mujam-al-buldan-sader-1995 2 p.318} Levantlı keşiş İbrahim ibn Eyyub el-Hurani, ona adil olduğunu atfetmiş ve onu doğru biri olarak tanımlamıştır. El-Velid bin Müslüm ve Muda ibn İsa'dan rivayet etmiştir. {cite:mujam-al-buldan-sader-1995 2 p.318} Huran'ın Nejd'de suyun adı olduğunu ekler; Nasr ise bunun Yamama ile Mekke arasında olduğunu düşündüğünü bildirmiştir. {cite:mujam-al-buldan-sader-1995 2 p.318}
+
+## الخلاصة
+حوران كورة واسعة من أعمال دمشق من جهة القبلة، ذات قرى كثيرة ومزارع وحرار، وما زالت منازل العرب التي يكثر ذكرها في الشعر الجاهلي والإسلامي، وقصبتها بصرى، وفُتحت قبل دمشق.
+
+## Konum ve bağlam
+ترد حوران في معجم البلدان بوصف إقليمي كامل يذكر حدودها وفضلها وأشعار من ذكرها، وتاريخ فتحها في عهد الفتوحات. موضعها جنوب دمشق في أرض البثنية، وقصبتها بصرى.
+
+## Metinlerde
+يقول ياقوت: «وحوران: كورة واسعة من أعمال دمشق من جهة» القبلة، ذات قرى كثيرة ومزارع وحرار، وما زالت منازل العرب، وذكرها في {cite:mujam-al-buldan-sader-1995 2 p.316}.
+ويذكر من شعرائها: «القبلة، ذات قرى كثيرة ومزارع وحرار، وما زالت منازل العرب، وذكرها في» شعر امرئ القيس وجرير، ورثاء الحطيئة الشهير الموجه إليها، ويذكر أن عمر بن الخطاب ولى عليها علقمة بن علاثة {cite:mujam-al-buldan-sader-1995 2 p.316}.
+ويذكر فتحها: «صولح عليه أهل بصرى، وقد نسب إلى حوران قوم من أهل العلم» {cite:mujam-al-buldan-sader-1995 2 p.317}.
+
+## ملاحظات للمحققين
+- السجل يلخصها بأنها «جبل في سوريا» بينما ياقوت يجعلها كورة ⁦(إقليماً إدارياً)⁩ واسعة من أعمال دمشق؛ الخلاف في تصنيفها موثّق دون حسم — الأرجح أن السجل اختصرها على اسمها الجغرافي.
+- ياقوت ينسب إليها أشعار امرئ القيس وجرير، ويذكر أن عمر بن الخطاب ولى عليها علقمة بن علاثة، وأنها فُتحت قبل دمشق؛ هذه التفاصيل من نص المدخل المقروء.
+- «حرار» في النص هي حقول الحمم البركانية، وهي من معالم المنطقة الجغرافية.

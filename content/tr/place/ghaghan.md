@@ -2,8 +2,22 @@
 id: place/ghaghan
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/place/ghaghan.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/place/ghaghan.md}
 ---
-## Özet
-Gagan, kendisine atfedilen bir göl üzerinde yer alan bir şehirdir; burada ipek giysiler yapılır ve Türk tüccarlar buradan çok miktarda üretirler. Al-Idrisi'ye göre, Qarantia'dan altı aşama uzaklıktadır. {cite:nuzhat-al-mushtaq-2002 p.708}
+
+## الخلاصة
+غاغان مدينة على البحيرة المنسوبة إليها، بين الغرب وقرنطية ست مراحل، حسنة كثيرة الخيرات دارة البركات، بها طراز لعمل ثياب الحرير ومعمل للوبر، يتجهز تجار الترك منها بالكثير إلى سائر بلاد الأراك.
+
+## Konum ve bağlam
+ترد في نزهة المشتاق في وصف مدن الكيماكية والتراك ممن وراء نهر جيحون، على بحيرة كبيرة تسمى بحيرة غاغان طولها فيما يحكى ستة أيام في عرض يوم ونصف، وتقع قرنطية وسراوس ودموريا على ضفافها ومجارٍ مياهه.
+
+## Metinlerde
+يقول الإدريسي عن قرنطية: «وهي على بحيرة كبيرة تسمى بجيرة غاغان وطولها فيما يحكى ستة أيام في عرض يوم ونصف» {cite:nuzhat-al-mushtaq-2002 p. 708}.
+ويصف المدينة: «وهذه البحيرة المنسوبة إلى غاغان عليها من جهة المغرب مدينة غاغان وبينها وبين قرنطية ست مراحل وغاغان مدينة حسنة كثيرة الخيرات دارة البركات وبها طراز لعمل ثياب الحرير ويتخذ بها من ثياب الوبر كل غريبة وتجار الترك يتجهزون بها منها بالكثير إلى سار بلاد الأراك» {cite:nuzhat-al-mushtaq-2002 p. 708}.
+ومن سراوس إلى غاغان جنوباً ثلاثة أيام {cite:nuzhat-al-mushtaq-2002 p. 709}.
+ويذكر طريق الماء: من بنجار إلى قرية دهراة على ضفة البحيرة حيث المراكب الحمالة، ثم الإبحار إلى غاغان أو قرنطية أو سراوس أو دموريا {cite:nuzhat-al-mushtaq-2002 p. 709}.
+
+## ملاحظات للمحققين
+- إحداثيات السجل تقريبية في وادي تشو/إسسيك كول بقرغيزستان؛ النص يضع غاغان على بحيرة غاغان بين قرنطية وسراوس في بلاد الكيماكية والتراك.

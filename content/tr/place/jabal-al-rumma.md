@@ -2,16 +2,16 @@
 id: place/jabal-al-rumma
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/place/jabal-al-rumma.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/place/jabal-al-rumma.md}
 ---
-## Özet
-[[place/uhud|Uhud'daki Müslüman kampının güneydoğusunda]] ve ordu karargahına yaklaşık 150 metre mesafede, Vadi Kanat'ın güney kıyısında bulunan küçük bir dağdır. {cite:mubarakpuri-raheeq p.255}
+## Genel Bakış
+Cebel-Rumah (Cebel-Eyn), Vadi El-Kanun'un güney kıyısında, İslami kampın güneydoğusunda yer alan küçük bir dağdır [[place/uhud|Pazar]], ordu karargahından yaklaşık yüz elli metre uzaklıkta. {cite:mubarakpuri-raheeq p.255}
 
-## Savaşta oynadığı rol
-Peygamber, Müslümanların sol kanadını müşrik süvarilerden korumak için Abdullah ibn Cübeyr'i dağda elli okçudan oluşan bir birliğin komutanı olarak atadı. {cite:mubarakpuri-raheeq p.255} Bu konum iki olayla ilişkilidir: [[event/uhud-deployment|Uhud'da ordunun seferber edilmesi]] ve [[event/uhud-archers-mistake|okçuların hatası]].
+## Savaştaki rolü
+Peygamber, Abdullah ibn Jubayr'ı dağda elli okçunun komutanı olarak atadı; böylece Müslümanların sol kanadını putperest şövalyelerden korumak üzere görevlendi. {cite:mubarakpuri-raheeq p.255} Site iki etkinliğe bağlıdır: [[event/uhud-deployment|Ehud'daki ordu konuşlandırması]] و [[event/uhud-archers-mistake|Nişancı Hatası]].
 
 ## İsim
-Dağ, Peygamberimiz zamanında Jabal Aynayn olarak biliniyordu ve daha sonra Jabal al-Rumah (Okçular Dağı) olarak anıldı. {cite:mubarakpuri-raheeq p.255}
+Peygamber zamanında dağ Ayn Dağı olarak bilinirken, daha sonra Rimah Dağı olarak anılmıştır. {cite:mubarakpuri-raheeq p.255}
 
-Ek kaynak gereklidir: Konum koordinatları yaklaşık değerlerdir ve kesin olarak tanımlanmamıştır.
+Ek kaynak gereklidir: saha koordinatları yaklaşık ve doğru şekilde sabitlenmemiştir.

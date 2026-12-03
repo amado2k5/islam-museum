@@ -2,8 +2,21 @@
 id: place/hasran
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/place/hasran.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/place/hasran.md}
 ---
-## Özet
-Hasran Adası, bir dağ ve küçük bir taze nehir akan geniş bir adadır; toprakları insanların ve hayvanların yediği şeyleri yetiştirir. Al-İdrisi, adanın zengin olduğunu belirtir. {cite:nuzhat-al-mushtaq-2002 p.218}
+
+## الخلاصة
+جزيرة حسران أرض واسعة في البحر الغربي، فيها جبل عال يسكن سفحه ناس سمر قصار لحاهم تبلغ ركبهم، وطعامهم مما تنبته الأرض من الحشيش وموافق النبات، ولهم نهر صغير عذب يجري من تحت الجبل.
+
+## Konum ve bağlam
+ترد في نزهة المشتاق في وصف جزر البحر الغربي، في سياق كلام على أهل جزيرة قبله يحاربون الدواب البحرية؛ ويليها جزيرة الغور ثم جزيرة المستشكين.
+
+## Metinlerde
+يقول الإدريسي: «ومنها جزيرة حسران وهي أرض واسعة وفيها جبل عال في سفحه ناس سمر قصار ولهم لحى تبلغ ركبهم ووجوههم عراض ولهم آذان كبيرة وطعامهم وعيشهم مما تنبته الأرض هناك من الحشيش وموافق النبات مثل ما تأكله البهائم وعندهم نهر صغير عذب يجري من تحت الجبل» {cite:nuzhat-al-mushtaq-2002 p. 218}.
+ويصف ما يليها: «وفيها جزيرة الغور وهي كبيرة الطول والعرنص كثيرة الأعشاب والنبات وفيها أنهار وغدران وآجام تأوي إليها حمر وبقر لها قرون طوال جدا وفيه جزيرة المستشكين يذكر أنها جزيرة عامرة فيها جبال وأنهار وأشجار وثمار وزروع وعلى المدينة حصن عال» {cite:nuzhat-al-mushtaq-2002 p. 218}.
+
+## ملاحظات للمحققين
+- خلاصة السجل تقول إن الإدريسي «يذكر أنها جزيرة عامرة»؛ وصف «عامرة» في النص لجزيرة المستشكين المجاورة لا لحسران — يحتاج الملخص إلى تصحيح.
+- إحداثيات السجل تقريبية في أرخبيل فرسان/دهلك/البحر الأحمر الجنوبي؛ النص يضعها ضمن جزر البحر الغربي.

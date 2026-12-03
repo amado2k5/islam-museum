@@ -2,8 +2,24 @@
 id: place/haditha
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/place/haditha.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/place/haditha.md}
 ---
-## Yaqut'un ülkeler sözlüğünde
-Mu'jam al-Buldan'da, bu sayfanın konumuna karşılık gelen 'Al-Haditha' adında birkaç madde vardır; bunlar arasında 'Haditha al-Furat' (yani 'Hadisha al-Nura' da vardır. Yaqut, buranın Anbar'dan bir farsakh olduğunu ve Fırat Nehri'nin ortasında, suyla çevrili bir tahkimatlı kalesi olduğunu söyler. {cite:mujam-al-buldan-sader-1995 2 p.230} Ahmed ibn Yahya ibn Jabir'den rivayet edilir ki, Ömer ibn el-Hattab döneminde Kufa valiliği sırasında, Ammar ibn Yasir Fırat Nehri'nin üstüne yerleşmek için bir ordu göndermiş, Ebu Medlaj el-Temimi komutasında fethetmek ve Fırat üzerinde hadisi inşa etmekle görevlidir. {cite:mujam-al-buldan-sader-1995 2 p.230} Ona atfedilen bir grup vardır; bunlar arasında Enbar'dan farsakh olan Haditha al-Nura'da yaşayan ve Malik ibn Anas, Sufyan ibn 'Uyaynah ve diğerlerini duyan Suwayd ibn Sa'id ibn al-Harawi al-Hadhani de vardır. Müslüman, Sahih'inde ondan rivayet etmiştir. Yaqut, eleştirmenler arasında farklı görüşler olduğunu belirterek, 240 Hicri yılında Şevval'de yüz yaşında öldüğünü ve kör olduğunu belirtir. {cite:mujam-al-buldan-sader-1995 2 p.230} {cite:mujam-al-buldan-sader-1995 2 p.231}
+
+## الخلاصة
+حديثة الموصل بلدة على الجانب الشرقي لدجلة قرب الزاب الأعلى، يقال إن اسمها تعريب نوكرد، وكانت في الأثر قصبة كورة الموصل فعاد مروان بن محمد الحمار ففتحها وأعمرها؛ وهناك حديثة أخرى على الفرات قرب الأنبار.
+
+## Konum ve bağlam
+ترد حديثة في معجم البلدان بمدخل يجمع اسماً واحداً لبلدتين: حديثة الموصل على دجلة قرب الزاب الأعلى، وحديثة الفرات قرب الأنبار. السجل المعتمد بلدة الحديثة العراقية على دجلة.
+
+## Metinlerde
+يقول ياقوت: «وهي بليدة كانت على دجلة بالجانب الشرقي قرب الزاب الأعلى، وفي بعض» الآثار أن حديثة الموصل كانت قصبة كورة الموصل الموجودة الآن {cite:mujam-al-buldan-sader-1995 2 p.229}.
+ويكمل: «الآثار أن حديثة الموصل كانت هي قصبة كورة الموصل الموجودة الآن وإنما» أحدثها مروان بن محمد الحمار، وقال حمزة بن الحميد: الحديثة تعريب نوكرد {cite:mujam-al-buldan-sader-1995 2 p.229}.
+ويذكر الثانية: «أحدثها مروان بن محمد الحمار، وقال حمزة بن الحميد: الحديثة تعريب نوكرد،» وكانت مدينة قديمة خربت فعاد مروان فأعمرها {cite:mujam-al-buldan-sader-1995 2 p.229}.
+
+## ملاحظات للمحققين
+- ياقوت يجمع في مدخل واحد بلدتين: حديثة الموصل على دجلة قرب الزاب الأعلى، وحديثة الفرات على الفرات على فرسخ من الأنبار يحيط بها الماء ولها قلعة حصينة؛ التمييز بينهما في السجل ضروري.
+- «حديثة تعريب نوكرد» قول منقول عن حمزة بن الحميد ضمن أقوال كثيرة في أصل الاسم، لا حقيقة مؤكدة.
+- السجل يذكر بلدة الحديثة الحالية في العراق؛ النص المقروء يؤيد الموضع على دجلة قرب الزاب الأعلى.
+- لم يُقرأ نص ياقوت كاملاً في هذه الجولة؛ المدخل فيه تفاصيل إضافية لم تُستخرج.

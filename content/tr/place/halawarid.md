@@ -2,8 +2,22 @@
 id: place/halawarid
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/place/halawarid.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/place/halawarid.md}
 ---
-## Özet
-Halavard, pazarları olan zengin ve güzel bir şehirdir, konumu güzeldir ve bölgesi muhteşemdir, mimarisi çamur ve çamurdan yapılmış ve Al-Idrisi'ye göre birçok güzel arazi ona bağlıdır. {cite:nuzhat-al-mushtaq-2002 p.488}
+
+## الخلاصة
+هلاورد مدينة عامرة حسنة فيها أسواق وتجارات داخل وخارج، من مدن الوخش في عمل الختل والوخش على جيحون وراء النهر.
+
+## Konum ve bağlam
+ترد في نزهة المشتاق في أول كور ما وراء نهر جيحون، وهي الختل والوخش المجموعتان في عمل واحد بين نهر جرياب ونهر وخشاب؛ ومن مدن الوخش هلاورد ولاوكند، ومن مدن الختل كاربنك وتمليات وحلبك وسكندرة ومنك وانديجاراغ وفارغر ورستاق بيك.
+
+## Metinlerde
+يقول الإدريسي: «وأول كورة على جيحون مما وراء النهر الختل والوخش وهما كورتان غير أنهما مجموعتان في عمل واحد ومكانهما هو بين نهر جرياب ونهر وخشاب فمدن الوخش هلاورد ولاوكند ومدن الختل كاربنك وتمليات وهلبك وسكندرة ومنك وانديجاراغ وفارغر ورستاق بيك» {cite:nuzhat-al-mushtaq-2002 p. 487}.
+ويصفها: «ومدينة هلاورد مدينة عامرة حسنة فيها أسواق وتجارات وداخل وخارج وكذلك مدينة لاوكند مثلها في الكبر والأسواق والتجارات» {cite:nuzhat-al-mushtaq-2002 p. 488}.
+ومن معبر آرهن — وهي مدينة صغيرة — إلى هلاورد مرحلتان، ومن المعبر إلى حلبك مرحلتان {cite:nuzhat-al-mushtaq-2002 p. 488}.
+
+## ملاحظات للمحققين
+- خلاصة السجل تنسب إلى هلاورد «بناء بالطين والجيار» و«رقعة رائعة» وبساتين؛ في النص هذه الصفات لمدينة حلبك المجاورة لا لهلاورد — يحتاج الملخص إلى تصحيح.
+- إحداثيات السجل ⁦(هلاورد/حلبوك، طاجيكستان)⁩ تتفق مع موضعها في الوخش من أعمال خُتَّال.

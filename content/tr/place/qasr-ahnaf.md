@@ -2,14 +2,16 @@
 id: place/qasr-ahnaf
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/place/qasr-ahnaf.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/place/qasr-ahnaf.md}
 ---
-## Özet
-Qasr Ahnaf, [[place/marw|Marw]] al-Rudh'un şehirlerinden biridir; Balkh yolu [[place/balkh|üzerinde]] bir sahne olarak yer alır ve bu yol on beş mil uzaklıktadır. Al-Idrisi'ye göre, hareketli bir pazarı, akan susu, meyve bahçeleri ve birçok meyvesi olan küçük bir şehirdir. {cite:nuzhat-al-mushtaq-2002 p. 477}
+## Genel Bakış
+Qasr Ahnaf şehirler arasında kabul edilir [[place/marw|Maru]] nehirler, yolda sadece bir aşama uzaklıkta [[place/balkh|Balkh]], el-İdrisi burayı on beş mil olarak belirtir. Canlı bir pazarı, akan suyu, bahçeleri ve bol meyveleri olan küçük bir kasabadır. {cite:nuzhat-al-mushtaq-2002 p. 477}
 
-## Mahalle
-Küçük kasabalarından biri, Qasr Ahnaf'a on iki mil uzaklıkta bulunan Dazah'dır. Meyve, meyve bahçeleri, bağlar ve binalar vardır ve Merv Nehri tarafından ikiye bölünür; aralarında bir köprü bulunur. {cite:nuzhat-al-mushtaq-2002 p. 478}
+## Komşular
+Bölgedeki küçük kasabalardan biri, Qasr Ahnaf'a on iki mil uzaklıktaki Diza da vardır. Meyve, bahçe, bağ ve binalardan oluşur ve Maru Nehri tarafından iki bölüme ayrılır ve iki yarısı arasında bir köprü bulunur. {cite:nuzhat-al-mushtaq-2002 p. 478}
 
 ## Bölgede
-Al-Idrisi daha sonra iki talaqı tanımlar ve şehrde Marw al-Rudh yakınlarında büyük bir şehir olduğunu, akan suyun, bağlı binaların ve az sayıda meyve bahçesinin çamurdan inşa edildiğini, havanın Marw al-Rudh'dan daha temiz olduğunu ve Marw al-Rudh ile arasında yetmiş iki mil olduğunu belirtir. {cite:nuzhat-al-mushtaq-2002 p. 478}
+Al-Idrisi, Marw al-Rawd büyüklüğünde büyük bir şehir olan Al-Talaqan'ı tanımlamaya devam eder; akan suyu, sürekli binaları ve az sayıda bahçesi vardır. Topraktan inşa edilmiştir, havası Marw al-Rawd'dan daha sağlıklıdır ve Marw al-Rawd'a yetmiş iki mil uzaklıktadır. {cite:nuzhat-al-mushtaq-2002 p. 478}
+
+Veri özetinde toprak duvardan bahsediliyor; 477. sayfadaki OCR kelimeyi belirsiz okuyor ve bu nedenle varlık iddiayı tekrarlamıyor.
