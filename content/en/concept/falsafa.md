@@ -2,14 +2,18 @@
 id: concept/falsafa
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/falsafa.md}
 ---
-## Overview
-Philosophy in Islamic civilisation. The data here present two examples from Zirikli's *al-A'lam*: Ibn Bajja and Ibn Rushd. {cite:al-aalam}
+## Summary
+Philosophy in Islamic Civilization. The data here presents two examples from Al-Zarkali's book "Al-A'lam": Ibn Bajjah and Ibn Rushd. {cite:al-aalam}
 
-## From al-A'lam
-Zirikli mentions Ibn Bajja among the philosophers of Islam, and as one ascribed to the school of the sages. {cite:al-aalam p.868}
+## Notable People
+Al-Zarkali mentions Ibn Bajjah as one of the philosophers of Islam and attributed to the school of the sages. {cite:al-aalam p.868}
 
-Ibn Rushd devoted himself to the words of Aristotle, translated him into Arabic, and wrote about fifty books on him. {cite:al-aalam p.849}
+Ibn Rushd paid attention to Aristotle's words, translated them into Arabic, and authored about fifty books on them. {cite:al-aalam p.849}
 
-The subject needs a further source to define philosophy and its history.
+The subject needs an additional source to define philosophy and its history.
+
+## In the Encyclopedia of Islamic Content
+The card says that philosophy was originally defined as the study of primary principles and the rational interpretation of knowledge, and that its purpose is the search for truth. It is divided into four parts: geometry and arithmetic, logic, theology, and naturalism. It says in language that the word is Greek compound meaning wisdom. The card views philosophers critically from a Sunni-Salafi perspective, describing philosophy as prioritizing reason over revelation, a judgment attributed to it and not adopted by the museum {cite:islamenc 109/10477}.

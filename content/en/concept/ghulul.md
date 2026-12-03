@@ -2,16 +2,20 @@
 id: concept/ghulul
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/ghulul.md}
 ---
 
 ## Summary
-A legal and ethical ruling in Islam's laws of war: an absolute prohibition on any taking or concealing of spoil wealth before its just division among the army; the Prophet stressed it at [[place/al-jirana|al-Ji'rana]], warning against even thread and needle {cite:ibn-hisham-saqqa 4/135}.
+A religious and moral ruling in Islamic war laws that absolutely forbids any seizure or concealment of spoils before their fair division among the army; the Prophet emphasized this by [[place/al-jirana|Al-Ja'rana]] Warning against the tailor and the tailor {cite:ibn-hisham-saqqa 4/135}.
 
-## The scene of the hair-tuft and the warning
-Amr ibn Shu'ayb related that when the people crowded upon the Prophet at al-Ji'rana asking for the fay', he leaned against a camel, took a tuft of hair from its hump between two fingers and raised it, saying: "People, by God I have nothing of your fay' — not even this hair-tuft — save the fifth, and the fifth is returned to you. Hand over thread and needle, for ghulul is upon its people a disgrace, a fire and a shame on the Day of Resurrection" {cite:ibn-hisham-saqqa 4/135}.
+## The scene of the needle and the warning
+Amr ibn Shu'ayb narrated that when people crowded the Prophet with the Ja'ranah asking for the camel (the camel of the camel), he took a piece of its hump between his fingers and lifted it, saying: "O people, by Allah, I have nothing to do with you nor this hair except one-fifth, and the fifth is returned to you; so pay the tailor and the seamstress, for the robber will be a disgrace, fire, and a torch for its people on the Day of Resurrection." {cite:ibn-hisham-saqqa 4/135}.
 
-A man of the Ansar came with a ball of spun camel hair and said: "I took this to mend my camel's pack-saddle." The Prophet said: "What was mine and Banu Abd al-Muttalib's is yours." The man said: "If it has reached this, I have no need of it" — and threw it down {cite:ibn-hisham-saqqa 4/135}.
+A man from the Ansar came with a spun coat of hair and said: I took this to fix with the sash of my camel. The Prophet said: "As for what is mine and my son Abdul Muttalib, it is yours." The man said: But if this is enough, I have no need for it and threw it away {cite:ibn-hisham-saqqa 4/135}.
 
 ## For young visitors
-The Prophet taught his army complete honesty in distributing wealth, and stressed that no soldier may secretly take anything of the spoils — even a thread and a needle — to guarantee full justice for all.
+The Prophet taught his army complete honesty in distributing wealth and affirmed that no soldier should secretly take any spoils of war, even if it was a thread or a needle, to ensure complete justice for all.
+
+## From Zidan Qaadat's book: pp. 83–164 from PDF file (Public Money in the Context of the Book)
+The embezzlement of public funds is a major crime punishable by God and mankind, because its impact affects public interests and channels of goodness such as mosques, schools, and institutes {cite:qadan-manhaj-iqtisad-quran p. 120}. Bribery and wrongfully consuming people's money are considered forms of deviation in money {cite:qadan-manhaj-iqtisad-quran p. 141}.

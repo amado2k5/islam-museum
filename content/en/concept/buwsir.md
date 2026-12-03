@@ -2,28 +2,29 @@
 id: concept/buwsir
 lang: en
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/buwsir.md}
 ---
 
 ## Nature and selection
-Buwsir. The editor's footnote gives it as the Maghribi barbashka, or bear's ears {cite:canon-ibn-sina-print-v1 p.401}.
+Bousir. The editor's footnote indicates that it is the Moroccan Barbashka, or the bear's ears {cite:canon-ibn-sina-print-v1 p.401}.
 
 ## Temperament and actions
-Dissolving, especially the golden-flowered kind, and it cleanses moderately {cite:canon-ibn-sina-print-v1 p.401}.
+Melts, especially the golden pink type, and cleans moderately {cite:canon-ibn-sina-print-v1 p.401}.
 
 ## Uses by organ
-Adornment: the wild kind with its golden flower reddens hair {cite:canon-ibn-sina-print-v1 p.401}.
+Decoration: The wild type with a golden flower that reddens its hair {cite:canon-ibn-sina-print-v1 p.401}.
 
-Swellings and pustules: a decoction of its leaf helps swellings {cite:canon-ibn-sina-print-v1 p.401}.
+Swelling and pimples: boiling its leaf helps with swelling {cite:canon-ibn-sina-print-v1 p.401}.
 
-Wounds and ulcers: applied with honey to sores and wounds {cite:canon-ibn-sina-print-v1 p.401}.
+Wounds and ulcers: Apply honey to sores and wounds {cite:canon-ibn-sina-print-v1 p.401}.
 
-Joints: a decoction helps bruising of the muscles {cite:canon-ibn-sina-print-v1 p.401}.
+Joints: Boiling helps with muscle bruising {cite:canon-ibn-sina-print-v1 p.401}.
 
-Head: a gargle with the decoction helps toothache {cite:canon-ibn-sina-print-v1 p.401}.
+Head: Gargling with boiling helps with toothache {cite:canon-ibn-sina-print-v1 p.401}.
 
-Eyes: its decoction helps hot ophthalmia {cite:canon-ibn-sina-print-v1 p.401}.
+Eyes: Boiling helps clean hot eyes {cite:canon-ibn-sina-print-v1 p.401}.
 
-Breath organs: its decoction helps chronic cough {cite:canon-ibn-sina-print-v1 p.401}.
+Respiratory organs: boiling the solution helps with chronic cough {cite:canon-ibn-sina-print-v1 p.401}.
 
-Excretory organs: the white-leaved and black-leaved kinds help diarrhoea {cite:canon-ibn-sina-print-v1 p.401}.
+Excrete organs: white type and black leaves help diarrhea {cite:canon-ibn-sina-print-v1 p.401}.

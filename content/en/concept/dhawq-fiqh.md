@@ -2,16 +2,17 @@
 id: concept/dhawq-fiqh
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/dhawq-fiqh.md}
 ---
 ## Summary
-Dhawq is perceiving the taste of a thing through the moisture spread on the nerve over the tongue; it is one of the five senses. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8501}
+Dulaq is the perception of the taste of something through the moisture spread on the supraginal nerve; it is one of the five senses. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8501}
 
 ## Fasting
-Tasting food does not break the fast unless it reaches the body inside, though it is better avoided. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8501}
+Tasting food only breaks the fast if it reaches the inner body, although it is better to avoid it. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8501}
 
-## Injury to the taste
-A full diya is due for injury that takes away taste, by agreement; the schools differ on retaliation. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8501}
+## Graft injury
+A full amount is due for a loss of taste injury, according to the agreement; schools differ in retaliation. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8501}
 
-## Oaths about tasting
-One who swears not to taste food or drink and then eats or drinks breaks the oath; one who swears not to eat or drink and then tastes does not, because all eating is tasting but not every tasting is eating. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8501}
+## Covenants on Tasting
+Whoever swears not to taste food or drink and then eats or drinks breaks the oath; and whoever swears not to eat or drink but not to taste it, because all food is tasting but not all tasting is eating. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8501}

@@ -2,17 +2,18 @@
 id: concept/dimagh
 lang: en
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/dimagh.md}
 ---
 
-## Selection and temperament
-The best are bird brains, especially those of mountain birds; among four-footed animals, the camel's brain and then the calf's {cite:canon-ibn-sina-print-v1 p.436}. Temperament: cold and moist {cite:canon-ibn-sina-print-v1 p.437}.
+## Selection and Temperament
+The best of these are bird brains, especially those of mountain birds; among four-legged animals, the camel's brain is then the calf's {cite:canon-ibn-sina-print-v1 p.436}. Temperament: Cool and humid {cite:canon-ibn-sina-print-v1 p.437}.
 
-## Actions
-It generates phlegm and thick humours {cite:canon-ibn-sina-print-v1 p.437}.
+## Verbs and Properties
+Produces thick phlegm and confusion {cite:canon-ibn-sina-print-v1 p.437}.
 
 ## Uses by organ
-Head: the chicken brain helps a membrane nosebleed; a camel brain, dried and given with wine vinegar, helps epilepsy {cite:canon-ibn-sina-print-v1 p.437}.
-Food: it is heavy in digestion, causes nausea, dulls appetite, must be eaten with spices, and clings to the stomach {cite:canon-ibn-sina-print-v1 p.437}.
-Excretory organs: it softens the belly; duck brain is among the remedies for swellings of the anus {cite:canon-ibn-sina-print-v1 p.437}.
-Poisons: brains are good for poisons drunk and for animal bites when eaten {cite:canon-ibn-sina-print-v1 p.437}.
+Head: chicken brain helps with nosebleeds of the membrane; Camel brain, dried and given with wine vinegar, helps treat epilepsy {cite:canon-ibn-sina-print-v1 p.437}.
+Food: contains heavy digestion, causes nausea, reduces appetite, should be consumed with spices, and adheres to the stomach {cite:canon-ibn-sina-print-v1 p.437}.
+Excrete organs: Abdominal softening; duck brain is one of the treatments for anal swelling {cite:canon-ibn-sina-print-v1 p.437}.
+Poisons: The brain is beneficial for toxins when intoxicated and for animal bites when consumed {cite:canon-ibn-sina-print-v1 p.437}.

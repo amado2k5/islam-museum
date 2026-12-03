@@ -2,10 +2,11 @@
 id: concept/canon-sensitive-organs-and-harsh-drugs
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/canon-sensitive-organs-and-harsh-drugs.md}
 ---
 ## Summary
-Ibn Sina adds a third way of weighing an organ's strength, the keenness or dullness of its sense: in keenly sensitive nervous organs he avoids drugs of bad quality, biting or harmful, such as the spurges, and he lists three classes of drug to be shunned {cite:canon-ibn-sina-print-v1 p.270}.
+Ibn Sina adds a third method to measure the strength of the organ, which is sharpness or inactivity, meaning: in highly sensitive nervous organs, he avoids drugs of poor quality, whether organic or harmful, such as small pills, and mentions three categories of drugs to avoid {cite:canon-ibn-sina-print-v1 p.270}.
 
-## The three classes
-The drugs to be shunned are of three classes: dissolvers, those that cool in potency, and those with opposing qualities such as verdigris, white lead, burnt copper and the like. With this the account of choosing a drug by the nature of the organ ends {cite:canon-ibn-sina-print-v1 p.270}.
+## The three categories
+Medications to avoid are divided into three categories: solutes, those that cool in strength, and those with conflicting properties such as greens, white lead, burnt copper, and the like. Thus, the calculation of drug selection is finalized based on the nature of the organ {cite:canon-ibn-sina-print-v1 p.270}.

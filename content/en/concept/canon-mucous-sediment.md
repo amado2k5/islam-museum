@@ -2,10 +2,11 @@
 id: concept/canon-mucous-sediment
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/canon-mucous-sediment.md}
 ---
 ## Summary
-Ibn Sina says mucous sediment shows thick, raw humour and may be a crisis pushed out through the urinary organs, and he warns against being fooled by what looks like praiseworthy sediment when it is not the time of maturation. {cite:canon-ibn-sina-print-v1 p.195}.
+Ibn Sina says that mucus deposits present dense and raw options and may be a crisis pushing through the urinary organs, and he warns against choking on what appears to be commendable deposits when the time for maturity is not coming. {cite:canon-ibn-sina-print-v1 p.195}.
 
 ## What it shows
-Mucous sediment shows thick raw matter, either abundant in the body or driven from the urinary organs as a crisis, as in sciatica and joint pain; lightness after it is the sign. It may become fine and thin and be taken for praiseworthy sediment, so one is not to be misled by its look in illness when the time and signs of maturation are absent; it may also show strong cold in the kidney's temperament. {cite:canon-ibn-sina-print-v1 p.195}.
+Mucus deposits show dense raw material, either abundant in the body or expelled from the urinary organs as a crisis, as in sciatica and joint pain; lightness after being a sign. They may become soft and delicate and are considered commendable deposits, so you should not mislead the appearance of illness when the duration and signs of maturity are missing; a strong coldness may also appear in the kidneys' mood. {cite:canon-ibn-sina-print-v1 p.195}.
