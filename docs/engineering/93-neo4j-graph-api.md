@@ -56,7 +56,7 @@ npm run neo4j:sync -- --env-file <file> --audit                   # what the dat
 ```
 
 - **Connection**: `NEO4J_URI`, `NEO4J_USERNAME`, `NEO4J_PASSWORD`, `NEO4J_DATABASE`, from the environment or from `--env-file`. The credentials file Aura offers for download has exactly these keys. An Aura database is named after its instance, not `neo4j`.
-- **Memory**: the compile fits in an 8 GB heap (about 9 GB resident, four to five minutes on 90,000 records, without prose); the workflow gives it 12 GB. On a machine whose npm configuration sets `node-options`, an exported `NODE_OPTIONS` is ignored by `npm run`: set `npm_config_node_options` instead.
+- **Memory**: the compile fits in an 8 GB heap (about 9 GB resident, four to five minutes on 90,000 records, without prose); the workflow gives it 12 GB. The repository's `.npmrc` sets `node-options`, and npm puts that in `NODE_OPTIONS` for every script it runs, over an exported `NODE_OPTIONS`: to give a run more, set `npm_config_node_options`.
 - **Incremental**: every node stores the hash of its row and the hash of its outgoing edges. A run reads the hashes, writes the nodes whose row changed, rewrites the edges of the records whose outgoing side changed, and deletes what left git. Nothing changed: nothing written (about ten seconds after the compile).
 - **Safe to repeat**: edges are MERGEd on a key and stamped with the run; a rewritten record's edges without the stamp are pruned. A run that stops half way is finished by the next.
 - **Mass-delete guard**: a run that would delete more than 2% of the database (and more than 50 nodes) stops before deleting. `--allow-mass-delete` is the deliberate override.

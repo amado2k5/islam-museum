@@ -79,7 +79,9 @@ jobs:
           ENVIRONMENT: ${{ inputs.environment }}
           MODE: ${{ inputs.mode }}
           # The compiler holds ninety thousand records in memory (scripts/build-graph.ts, without their prose).
-          NODE_OPTIONS: --max-old-space-size=12288
+          # Set through npm's own variable: the repository's .npmrc sets node-options, and npm puts that in
+          # NODE_OPTIONS for every script it runs, over whatever NODE_OPTIONS a step sets.
+          npm_config_node_options: --max-old-space-size=12288
         run: npm run neo4j:sync -- --mode "$MODE" --environment "$ENVIRONMENT" --report neo4j-sync-report.json
       - name: Keep the capacity report
         if: steps.gate.outputs.run == 'true' && always()
