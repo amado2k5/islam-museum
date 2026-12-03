@@ -1,12 +1,20 @@
 ---
 id: person/ahmad-ibn-ismail-al-taliqani
 lang: ar
-source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/ahmad-ibn-ismail-al-taliqani.md}
+source_lang: ar
+translators: []
+provenance: { generated_by: "Claude Code subagent (prose-gaps verifier)", model: claude-sonnet-5-5, run: prose-gaps-vast-38, source: "الزركلي، الأعلام، ج1 ص96-97؛ ابن العماد، شذرات الذهب، ج6 ص492-493" }
 ---
 ## نظرة عامة
-أحمد بن إسماعيل بن يوسف الطالباني، الراضي الدين القزويني، كان واعظا وعالما في الحديث، من قزوين بالولادة والوفاة {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 pp. 96-97}. أقام لفترة في بغداد ودرس في النظامية، وكان إما في فقه الشافعي {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 pp. 96-97}. يذكر العلام ميلاده ووفاته في عام 512 ه ⁦(1118 م)⁩ و590 ه ⁦(1194 م)⁩ {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 pp. 96-97}.
+
+أحمد بن إسماعيل بن يوسف الطالقاني، رضي الدين، واعظ عالم بالحديث، من أهل قزوين مولداً ووفاة. {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 pp. 96-97} أقام زمناً في بغداد ودرس بالنظامية، وكان إماماً في فقه الشافعية. {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 pp. 96-97} ويجعل الزركلي حياته بين 512 و590 هـ ⁦(1118–1194 م)⁩. {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 pp. 96-97}
 
 ## أعماله
-كتب "التبيان في مسائيل القرآن"، حيث رد على الهولوية والجهمية، و"تاريخ الأصعب صواعة الصابل" بخط في تشيستر بيتي تحت الرقم 3557 {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 pp. 96-97}.
+
+له «التبيان في مسائل القرآن» رد به على الحلولية والجهمية، و«تعريف الأصحاب سواء السبيل» ⁦(مخطوط)⁩ في مكتبة شستربتي برقم 3557. {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 pp. 96-97} ويذكر الزركلي في الحاشية أن «هدية العارفين» يجعل ولادته سنة 511 ووفاته سنة 589 هـ. {cite:al-aalam vol. 1 p. 97}
+
+## عند ابن العماد
+
+يذكره ابن العماد في حوادث سنة 590 هـ باسم القزويني العلامة رضي الدين أبي الخير أحمد بن إسماعيل بن يوسف الطالقاني، الفقيه الشافعي الواعظ، ويقول إنه ولد سنة 512 هـ وتفقه على الفقيه ملكداذ العمركي، وقرأ بالروايات على إبراهيم بن عبد الملك القزويني، وفاق الأقران. {cite:shadharat-dhahab vol. 6 p. 492} وسمع من الفراوي وزاهر ⁦(الشحامي)⁩ وخلق، ثم قدم بغداد قبل الستين فدرس بها ووعظ، ثم قدمها قبل السبعين ودرس بالنظامية، وكان إماماً في المذهب والخلاف والأصول والتفسير والوعظ، وروى كتباً كباراً، وراج كلامه على الناس لحسن سمته وحلاوة منطقه وكثرة محفوظاته. {cite:shadharat-dhahab vol. 6 p. 493}
+
+ويقول إنه رجع إلى قزوين سنة 580 هـ ولزم العبادة إلى أن مات في المحرم. {cite:shadharat-dhahab vol. 6 p. 493} وينقل عن ابن قاضي شهبة أنه صنف كتاباً في مسائل القرآن ردّاً على الحلولية والجهمية، يسميه «البيان»، وأنه صار رئيس الأصحاب، وكان يتكلم يوماً ويتكلم ابن الجوزي يوماً، ويحضر الخليفة من وراء الأستار. {cite:shadharat-dhahab vol. 6 p. 493}

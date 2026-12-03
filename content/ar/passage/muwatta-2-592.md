@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-02-janaza|الموطأ، كتاب الجنائز]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/muhammad|محمد]]، و[[person/umm-atiyya|أم عطية الأنصارية]]، و[[person/muhammad-ibn-sirin|محمد بن سيرين]]، و[[person/ayyub-al-sakhtiyani|أيوب السختياني]]، و[[person/zaynab-bint-muhammad|زينب بنت محمد]]، و[[person/al-bukhari|محمد بن إسماعيل البخاري]]، و[[person/ibn-abd-al-barr|ابن عبد البر]]. ويُبنى عليه في أبواب [[practice/ghusl-al-mayyit|ghusl al mayyit]].
+
+## في موسوعة المحتوى الإسلامي
+تصنف موسوعة المحتوى الإسلامي هذا الحديث وتذكر موضوعاته في الأبواب الآتية: الفقه، الجنائز، غسل الميت. وتذكر البطاقة في تخريجه: متفق عليه. وتصفه بقولها: حديث صحيح. {cite:islamenc 101/8435}

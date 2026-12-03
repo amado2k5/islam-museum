@@ -3,7 +3,7 @@ class: person
 label: { ar: "عفيف الدين التلمساني", en: "Afif al-Din al-Tilimsani", fr: "Afif al-Din al-Tilimsani", es: "Afif al-Din al-Tilimsani", ur: "عفیف الدین التلمسانی" }
 names:
   - { value: "التلمساني عفيف الدين سليمان بن علي بن عبد الله بن علي", kind: full }
-born: { edtf: "1213~", hijri: "0610~", calendar: julian, precision: year, status: tradition, derived: true, note: "توفي وله ثمانون سنة {cite:shadharat-dhahab p. 720}." }
+born: { edtf: "1213", hijri: "0610", calendar: julian, precision: year, status: tradition, derived: true, note: "610 هـ = 1213م في الأعلام ج3 ص130؛ وفي الشذرات أنه توفي وله ثمانون سنة {cite:shadharat-dhahab p. 720}.", sources: [source/al-aalam, source/shadharat-dhahab] }
 died: { edtf: "1291-07~", hijri: "0690-07-05", calendar: julian, precision: day, status: tradition, derived: true, note: "توفي في خامس رجب وله ثمانون سنة {cite:shadharat-dhahab p. 720}." }
 summary:
   ar: "الأديب الشاعر، من عظماء الطائفة القائلين بالوحدة المطلقة — كما يقدمه المصدر السني الذي يصفه بأنه من زنادقة الصوفية وينقل عنه اتهامات عظيمة ثم يقر أنه لم يثبت عنهم شيء من ذلك بطريق معتبر؛ أثنى عليه ابن سبعين وفضله على شيخه القونوي، وله شرح أسماء الله الحسنى وشرح مواقف النفاري وشرح النصوص وديوان شعر؛ قال ابن الفاشوشة الكتبي إنه دخل عليه يوم مات فقال: من عرف الله كيف يخاف، والله مذ عرفته ما خفته وأنا فرحان بلقائه {cite:shadharat-dhahab p. 720-722}."
@@ -23,8 +23,10 @@ faith:
     basis: tradition
 relations:
   - { type: lived_in, target: place/tlemcen, note: "Place association from the person's nisba/name ⁦(التلمساني)⁩; denotes association, not proven residence.", sources: [source/shadharat-dhahab], confidence: low }
+  - { type: lived_in, target: place/damascus, note: "تنقل في بلاد الروم وسكن دمشق ⁦(الأعلام ج3 ص130)⁩.", sources: [source/al-aalam], confidence: high }
+  - { type: died_in, target: place/damascus, note: "مات في دمشق ⁦(الأعلام ج3 ص130)⁩.", sources: [source/al-aalam], confidence: high }
 external_ids: { wikidata: "Q12190298", viaf: "57002160" }
-sources: [source/shadharat-dhahab, source/wikidata]
+sources: [source/shadharat-dhahab, source/wikidata, source/al-aalam]
 status:
   review: published
   completeness: 3

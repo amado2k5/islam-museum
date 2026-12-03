@@ -19,8 +19,8 @@ summary:
 wings: [people]
 regions: [levant-iraq]
 periods: [period/abbasid-early]
-died: { edtf: "0895~", precision: year, status: tradition, derived: true }
-sources: [source/al-aalam, source/wikidata, source/alam-zirikli-dar-al-ilm-2002]
+died: { edtf: "0894~", hijri: "0281~", calendar: julian, precision: year, status: tradition, derived: true, note: "280 AH (893 CE) في الأعلام ج3 ص320؛ 281 AH في جمادى الآخرة في شذرات الذهب ج3 ص332.", sources: [source/al-aalam, source/shadharat-dhahab] }
+sources: [source/al-aalam, source/wikidata, source/alam-zirikli-dar-al-ilm-2002, source/shadharat-dhahab]
 external_ids:
   wikidata: Q16118107
   viaf: "100625700"

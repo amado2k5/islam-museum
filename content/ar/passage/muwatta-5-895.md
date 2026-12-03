@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-05-itikaf|الموطأ، كتاب الاعتكاف]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/muhammad|محمد]]، و[[person/malik-ibn-anas|مالك بن أنس]]، و[[person/nafi-mawla-ibn-umar|nafi mawla ibn umar]]، و[[person/abdullah-ibn-umar|عبد الله بن عمر بن الخطاب]]، و[[person/ibn-abd-al-barr|ابن عبد البر]]. ويُبنى عليه في أبواب [[concept/laylat-al-qadr|ليلة القدر وألف شهر]].
+
+## في موسوعة المحتوى الإسلامي
+تصنف موسوعة المحتوى الإسلامي هذا الحديث وتذكر موضوعاته في الأبواب الآتية: الفقه، الصيام، العشر الأواخر من رمضان. وتذكر البطاقة في تخريجه: متفق عليه. وتصفه بقولها: حديث صحيح. {cite:islamenc 101/7997}

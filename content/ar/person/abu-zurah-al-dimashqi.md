@@ -3,13 +3,19 @@ id: person/abu-zurah-al-dimashqi
 lang: ar
 source_lang: en
 translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/abu-zurah-al-dimashqi.md}
+provenance: { generated_by: "Claude Code subagent (prose-gaps verifier)", model: claude-sonnet-5-5, run: prose-gaps-vast-37, source: "الزركلي، الأعلام، ج3 ص320؛ ابن العماد، شذرات الذهب، ج3 ص332" }
 ---
 ## نظرة عامة
-عبد الرحمن بن عمرو بن عبد الله بن صفوان النصري، أبو زورة الدمشقي، كان، حسب كلمات الزركلي، من أبرز المرجعين في عصره في الحديث ومعرفة روايه {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 320}. يطبع الزركلي وفاته في 280ه ه، 893 م، ولا يذكر سنة الميلاد {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 320}.
+عبد الرحمن بن عمرو بن عبد الله بن صفوان النصري، أبو زرعة الدمشقي، كان في قول الزركلي من أئمة زمانه في الحديث ورجاله. {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 320} ويثبت الزركلي وفاته سنة 280هـ ⁦(893م)⁩، ولا يذكر سنة المولد. {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 320}
 
-## الحياة
-كان من دمشق وتوفي هناك {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 320}.
+## حياته
+كان من أهل دمشق، وتوفي بها. {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 320}
 
-## الأعمال
-كتب كتابا عن التاريخ وعيوب الرواة؛ الجزء الأول لا يزال محفوظا في مخطوطة في مجموعة فاتح في إسطنبول، العدد 4250، وكتب الميماني عنه أنه صالح للنشر؛ كما ترك أسئلة حول الحديث والفقه في عدة أجزاء {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 320}.
+## أعماله
+صنّف كتاباً في «التاريخ وعلل الرجال»؛ جزؤه الأول مخطوط في خزانة الفاتح باستانبول، رقم 4250، ويقول الزركلي إن الميمني كتب عنه: صالح للنشر. وله «مسائل» في الحديث والفقه في أجزاء. {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 320}
+
+## عند ابن العماد
+
+يذكر ابن العماد في «شذرات الذهب» في وفيات سنة 281هـ الإمام أبا زرعة عبد الرحمن بن عمرو النصري الدمشقي الحافظ، ويقول إنه توفي في جمادى الآخرة. {cite:shadharat-dhahab vol. 3 p. 332} ويقول إنه سمع أبا مسهر وأبا نعيم وطبقتهما وصنّف التصانيف، وكان محدّث الشام في زمانه، وينقل عن ابن ناصر الدين قوله: «علم، حافظ، ثبت». {cite:shadharat-dhahab vol. 3 p. 332}
+
+وتختلف سنة الوفاة بين الزركلي ⁦(280هـ)⁩ وابن العماد ⁦(281هـ)⁩، ولذلك حُدّدت سنة الوفاة في بيانات المتحف بالتقريب مع ذكر القولين.

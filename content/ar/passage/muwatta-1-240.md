@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-01-salat|الموطأ، كتاب الصلاة]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/umar-ibn-al-khattab|عمر بن الخطاب]]، و[[person/abd-al-rahman-ibn-abd-al-qari|abd al rahman ibn abd al qari]]، و[[person/urwa-ibn-al-zubayr|عروة بن الزبير]]، و[[person/muhammad-ibn-shihab-al-zuhri|محمد بن شهاب الزهري]]، و[[building/prophets-mosque|المسجد النبوي]]. ويُبنى عليه في أبواب [[practice/salah|الصلاة]].
+
+## في موسوعة المحتوى الإسلامي
+تصنف موسوعة المحتوى الإسلامي هذا الحديث وتذكر موضوعاته في الأبواب الآتية: الفقه، الصلاة، صفة الصلاة؛ الفقه، الصلاة، أذكار الصلاة؛ الصلاة، أركان الصلاة؛ الصلاة، صفة الصلاة. وتذكر البطاقة في تخريجه: متفق عليه. وتصفه بقولها: حديث صحيح. {cite:islamenc 101/8183}

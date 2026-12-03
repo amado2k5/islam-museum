@@ -2,10 +2,11 @@
 id: person/al-amir-husayn-hafsi
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+provenance: { generated_by: "Claude Code subagent (prose-gaps verifier)", model: claude-sonnet-5-5, run: prose-gaps-vast-39, source: "Ibn al-Imad, Shadharat al-Dhahab, vol. 9 p. 335" }
 ---
 ## Summary
-al-Amir Husayn, son of the Hafsid ruler Abu Faris — an aspiring rebel, captured and killed in 839 AH {cite:shadharat-dhahab p. 230}.
+Al-Amir Husayn, son of the Amir of the Muslims Abu Faris al-Hafsi, described by Ibn Hajar as the learned imam, mufti and amir, son of an amir; he died in 839 AH, killed after he wanted to rise in revolt. {cite:shadharat-dhahab vol. 9 p. 335}
 
 ## Details
-Quoting Ibn Hajar, Ibn al-'Imad calls al-Amir Husayn ibn Amir al-Muslimin Abi Faris al-Hafsi "the imam, the polymath, the mufti, the amir son of the amir." After his brother had been established on the throne of the Maghreb, Husayn sought to rise in revolt; he was overpowered and killed together with two of his brothers, and the calamity of his death was felt deeply because he had been a virtuous, clever debater {cite:shadharat-dhahab p. 230}. The Hafsids then ruled Tunis and the central Maghreb, and the princes of the house contested the throne among themselves, so this prince perished in the struggle despite being son and heir of the ruling amir {cite:shadharat-dhahab p. 230}. His biography joins scholarship and rule: Ibn Hajar counts him a learned mufti while also an amir's son — a common combination in Maghribi ruling houses whose princes studied the sciences alongside politics {cite:shadharat-dhahab p. 230}.
+Ibn al-Imad lists al-Amir Husayn ibn Amir al-Muslimin Abu Faris al-Hafsi among the deaths of 839 AH and quotes Ibn Hajar's words on him: the imam, the learned scholar, the mufti, the amir, son of an amir. {cite:shadharat-dhahab vol. 9 p. 335} He then says that when Husayn's brother died in the previous year, the brother's son was installed in the kingdom, that is, the kingdom of the Maghrib; Husayn then wanted to rebel, was seized and killed, and two of his brothers were killed too. {cite:shadharat-dhahab vol. 9 p. 335} The text says that the calamity of the killing of Husayn was great, because he was virtuous, a debater and quick-witted. {cite:shadharat-dhahab vol. 9 p. 335}

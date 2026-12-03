@@ -18,8 +18,9 @@ provenance:
   generated_by: "Devin (SWE-2 Flash High)"
   model: "SWE-2 Flash High"
   run: prose-fill-persons-batch49
-sources: [source/kamil-ibn-al-athir, source/tarikh-khulafa-minhaj-1434, source/muruj-al-dhahab, source/muntazam-ibn-al-jawzi]
+sources: [source/kamil-ibn-al-athir, source/tarikh-khulafa-minhaj-1434, source/muruj-al-dhahab, source/muntazam-ibn-al-jawzi, source/al-aalam]
 status: { review: published, completeness: 3 }
+born: { edtf: "861", hijri: "0247", calendar: gregorian, precision: year, status: tradition, derived: true, note: "al-Zirikli, al-A'lam vol. 3 p. 259: 247 AH = 861 CE.", sources: [source/al-aalam] }
 died: { edtf: "908", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Tabari" }
 relations:
   - { type: lived_in, target: place/baghdad, note: "Al-Muqtadir's vizier; killed in the 296 deposition coup at Baghdad.", sources: [source/tarikh-khulafa-minhaj-1434, source/muntazam-ibn-al-jawzi, source/muruj-al-dhahab], confidence: medium }

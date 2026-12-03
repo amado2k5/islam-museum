@@ -3,13 +3,13 @@ id: person/ahmad-al-baali
 lang: ar
 source_lang: en
 translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/ahmad-al-baali.md}
+provenance: { generated_by: "Claude Code subagent (prose-gaps verifier)", model: claude-sonnet-5-5, run: prose-gaps-vast-37, source: "الزركلي، الأعلام، ج1 ص162" }
 ---
 ## نظرة عامة
-أحمد بن عبد الله بن أحمد الحلبي البالي كان عالم رياضيات حنبلي وعالم في قانون الميراث {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 162}. يطبع الزركلي ميلاده في 1108 ه 1697 م، ووفاته 1189 ه 1775 م {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 162}.
+أحمد بن عبد الله بن أحمد الحلبي البعلي، رياضي عالم بالفرائض، حنبلي {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 162}. ويثبت الزركلي ولادته سنة 1108هـ ⁦(1697م)⁩ ووفاته سنة 1189هـ ⁦(1775م)⁩ {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 162}.
 
-## الحياة
-جاءت عائلته من حلب، لكنه ولد ونشأ وتعلم في دمشق، وأصبح معروفا في بعلبك، ومن هنا جاء اسمه البالي {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 162}. تولى منصب مفتي الحنبلي في دمشق عام 1182 ه {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 162}. كان يكسب رزقه بنسج نوع من القماش يسمى الدجة، وقام بالحج، ودرس في المدينة، وتوفي في دمشق {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 162}.
+## حياته
+أصله من حلب، ومولده ومنشؤه ودراسته في دمشق، واشتهر في بعلبك ونُسب إليها {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 162}. وتولى إفتاء الحنابلة بدمشق سنة 1182هـ {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 162}. وكان يأكل من كسبه في حياكة «الألدجة»، وحجّ ودرّس في المدينة المنورة، وتوفي بدمشق {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 162}.
 
-## الأعمال
-كتب كتبا في الحساب والميراث والفقه، من بينها منيعة الرائد للشرح أمدت كل فريد، في مخطوطة في مجموعة الجاويش في بيروت {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 162}.
+## أعماله
+صنّف كتباً في الحساب والفرائض والفقه، منها «منية الرائض لشرح عمدة كل فارض» ⁦(مخطوط)⁩ في خزانة الجاويش ببيروت {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 162}.

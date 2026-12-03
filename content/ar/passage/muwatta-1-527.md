@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-01-salat|الموطأ، كتاب الصلاة]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/muhammad|محمد]]، و[[person/abu-hurayra|أبو هريرة]]، و[[person/abu-abdallah-al-aghar|abu abdallah al aghar]]، و[[person/zayd-ibn-rabah|zayd ibn rabah]]، و[[person/ubaydallah-ibn-abi-abdallah-al-aghar|ubaydallah ibn abi abdallah al aghar]]، و[[building/prophets-mosque|المسجد النبوي]]، و[[building/masjid-al-haram|المسجد الحرام]]، و[[place/medina|المدينة المنورة]]. ويُبنى عليه في أبواب [[practice/salah|الصلاة]].
+
+## في موسوعة المحتوى الإسلامي
+تصنف موسوعة المحتوى الإسلامي هذا الحديث وتذكر موضوعاته في الأبواب الآتية: الفقه، الحج والعمرة، أحكام المسجد الحرام والمسجد النبوي؛ الفقه، الصلاة، أحكام المساجد؛ أحكام المساجد، أحكام المسجد الحرام؛ أحكام المساجد، أحكام المسجد النبوي. وتذكر البطاقة في تخريجه: متفق عليه. وتصفه بقولها: حديث صحيح. {cite:islamenc 101/8656}

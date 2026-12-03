@@ -3,6 +3,7 @@ class: person
 label: { ar: "أحمد الوطاسي", en: "Ahmad al-Wattasi", fr: "Ahmad al-Wattasi", es: "Ahmad al-Wattasi", ur: "احمد الوطاسی" }
 names:
   - { kind: full, lang: ar, value: "أحمد الوطاسي" }
+  - { kind: full, lang: ar, value: "أحمد بن محمد بن محمد الوطاسي، أبو العباس" }
 gender: male
 roles: [ruler]
 summary:
@@ -16,11 +17,11 @@ summary:
 wings: [people]
 periods: [period/gunpowder-empires]
 regions: [maghreb]
-died: { edtf: "1549", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Jadhwat al-Iqtibas" }
+died: { edtf: "1549/..", calendar: gregorian, precision: year, derived: true, note: "Al-Zirikli, al-A'lam, vol. 1 p. 233: died after 956 AH (after 1549 CE), no exact year; the earlier exact year 1549 is replaced by an open lower bound.", sources: [source/al-aalam] }
 relations:
-  - { type: lived_in, target: place/anatolia, note: "From text: Ottoman (nationality adjective); broad association, flagged for review.", sources: [source/dawlat-uthmaniyya-salabi], confidence: low }
+  - { type: lived_in, target: place/fez, note: "Lived in Fez before taking power (al-Zirikli, vol. 1 p. 233); the earlier edge to Anatolia rested on the adjective Ottoman in a book about the Ottomans, not on any residence of his.", sources: [source/al-aalam], confidence: high }
   - { type: ruled_over, target: polity/wattasid-dynasty, sources: [source/dawlat-uthmaniyya-salabi] }
-sources: [source/dawlat-uthmaniyya-salabi]
+sources: [source/dawlat-uthmaniyya-salabi, source/al-aalam]
 provenance:
   layer: own-research
   source: "الدولة العثمانية لعلي محمد الصلابي ⁦(ط1 1421)⁩ ص 221-222"

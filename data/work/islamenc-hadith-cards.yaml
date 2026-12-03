@@ -1,0 +1,17 @@
+id: work/islamenc-hadith-cards
+class: work
+kind: online-library
+label: { ar: "بطاقات الحديث في موسوعة المحتوى الإسلامي", en: "Hadith cards of the Islamic Content Encyclopedia (enc/101)" }
+summary:
+  ar: "مجموعة من نحو ألف وثمانين بطاقة حديثية في موسوعة المحتوى الإسلامي، وفي أغلبها نص الحديث وتصنيفه الموضوعي وعزوه إلى مصدره ودرجته، وبعض البطاقات لا يذكر إلا نص الحديث. {cite:islamenc 101/7913}"
+  en: "A set of about 1,080 hadith cards in the Islamic Content Encyclopedia; most cards give the hadith, its topic classification, its source line and its grading; some give only the short text. {cite:islamenc 101/7913}"
+wings: [words]
+languages: [ar]
+sources: [source/islamenc]
+status: { review: draft, completeness: 1, generated_by: "Claude (claude-sonnet-5-5), lane islamenc, 3 December 2026" }
+provenance:
+  generated_by: "Claude (claude-sonnet-5-5), subagent islamenc-harvest, Claude Code"
+  model: claude-sonnet-5-5
+  run: islamenc-hadith-new
+  layer: own-research
+  source: "islamenc.com enc/101 cards read from the saved pages on 3 December 2026"

@@ -6,8 +6,8 @@ names:
 gender: male
 roles: [muhaddith, historian, mystic]
 traditions: [sunni]
-born: { edtf: "1005", hijri: "0396", calendar: julian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba, source/encyclopaedia-of-islam-2] }
-died: { edtf: "1088", hijri: "0481", calendar: julian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
+born: { edtf: "1006", hijri: "0396", calendar: julian, precision: year, status: tradition, derived: true, note: "al-Zirikli, al-A'lam vol. 4 p. 122: 396 AH = 1006 CE (Sha'ban 396 falls in 1006); the Encyclopaedia of Islam entry as printed gives 4 May 1005 for 2 Sha'ban 396.", sources: [source/mawsuat-a3lam-ulama-adaba, source/encyclopaedia-of-islam-2, source/al-aalam] }
+died: { edtf: "1089", hijri: "0481", calendar: julian, precision: year, status: tradition, derived: true, note: "al-Zirikli, al-A'lam vol. 4 p. 122: 481 AH = 1089 CE; the Encyclopaedia of Islam entry gives 22 Dhu al-Hijja 481 = 8 March 1089; Ibn al-Imad, Shadharat al-Dhahab vol. 5 p. 349: Dhu al-Hijja 481, at eighty years and some months. The earlier value 1088 is replaced.", sources: [source/mawsuat-a3lam-ulama-adaba, source/al-aalam, source/encyclopaedia-of-islam-2, source/shadharat-dhahab] }
 summary:
   ar: "حافظ ومؤرخ ومحدث وصوفي ومفسر من هراة، حنبلي المذهب، ينتسب إلى أبي أيوب الأنصاري."
   en: "A memorizer, historian, hadith scholar, Sufi and Qur'an commentator from Herat, a Hanbali who traced his lineage to Abu Ayyub al-Ansari."
@@ -23,7 +23,7 @@ regions: [persia-central-asia]
 story_roles:
   - { role: scholar, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
 external_ids: { wikidata: "Q558205", viaf: "19703891" }
-sources: [source/mawsuat-a3lam-ulama-adaba, source/wikidata]
+sources: [source/mawsuat-a3lam-ulama-adaba, source/wikidata, source/al-aalam, source/shadharat-dhahab, source/encyclopaedia-of-islam-2]
 importance: 2
 status:
   review: published
@@ -41,4 +41,6 @@ occupations:
     note: "bootstrap from roles, 1 Nov 2026 merge map; dates, places and kind to be read in the Phase 3 sweep"
     sources: [source/mawsuat-a3lam-ulama-adaba]
 relations:
-  - { type: lived_in, target: place/medina, note: "Place association from the person's nisba/name ⁦(الأنصاري)⁩; denotes association, not proven residence.", sources: [source/mawsuat-a3lam-ulama-adaba], confidence: low }
+  - { type: born_in, target: place/herat, note: "Encyclopaedia of Islam, 2nd ed., vol. 1 p. 539: born at Kuhandiz, the citadel of Harat.", sources: [source/encyclopaedia-of-islam-2], confidence: medium }
+  - { type: lived_in, target: place/herat, note: "Encyclopaedia of Islam, 2nd ed., vol. 1 p. 539: settled at Harat and taught there.", sources: [source/encyclopaedia-of-islam-2], confidence: medium }
+  - { type: died_in, target: place/herat, note: "Encyclopaedia of Islam, 2nd ed., vol. 1 p. 539: died in his birthplace.", sources: [source/encyclopaedia-of-islam-2], confidence: medium }

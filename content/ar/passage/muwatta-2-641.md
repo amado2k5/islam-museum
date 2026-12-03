@@ -10,3 +10,6 @@ translators: []
 
 ## موضعه في المتحف
 يندرج في [[passage/muwatta-kitab-02-janaza|الموطأ، كتاب الجنائز]]. مصدره [[work/muwatta-malik|الموطأ]]. يذكر [[person/muhammad|محمد]]، و[[person/abdullah-ibn-umar|عبد الله بن عمر بن الخطاب]]، و[[person/nafi-mawla-ibn-umar|nafi mawla ibn umar]]، و[[person/al-bukhari|محمد بن إسماعيل البخاري]]. ويُبنى عليه في أبواب [[concept/adhab-al-qabr|adhab al qabr]]، و[[concept/akhira|الآخرة: القبر والبعث والحساب]].
+
+## في موسوعة المحتوى الإسلامي
+تصنف موسوعة المحتوى الإسلامي هذا الحديث وتذكر موضوعاته في الأبواب الآتية: العقيدة، الإيمان باليوم الآخر، أشراط الساعة. وتذكر البطاقة في تخريجه: متفق عليه. وتصفه بقولها: حديث صحيح. {cite:islamenc 101/8265}

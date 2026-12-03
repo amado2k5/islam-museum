@@ -26,6 +26,7 @@ ap.add_argument("--home", default="/Volumes/exmicroSD/islam-museum-local-mt", he
 ap.add_argument("--ids-file", default="", help="build from these ids (first column) instead of the queue")
 ap.add_argument("--scheme", default="link", help="tags | num (10-digit numbers: 80… citation, 81…/82… link start/end) | link (numeric citations, link labels as Word hyperlinks); several, comma-separated, put each record in once per scheme (to compare them)")
 ap.add_argument("--name", default="")
+ap.add_argument("--replace", action="store_true", help="also build ids whose target file exists (stale translations are replaced wholesale; the importer must write to another --out)")
 ap.add_argument("--src", default="en", choices=["en", "ar"], help="source language of the file (ar: comparison tests only; the lane translates from English)")
 ap.add_argument("--leveled", action="store_true", help="include reading-level records (For Sprouts/Explorers/Scholars)")
 a = ap.parse_args()
@@ -92,7 +93,7 @@ if a.ids_file:
     seen, ids = set(), []
     for l in open(a.ids_file, encoding="utf-8"):
         i = l.split("\t")[0].strip()
-        if i and i not in seen and i not in skip and (a.lang == "both" or not os.path.exists(os.path.join(ROOT, "content", a.lang, i + ".md"))): seen.add(i); ids.append(i)
+        if i and i not in seen and i not in skip and (a.lang == "both" or a.replace or not os.path.exists(os.path.join(ROOT, "content", a.lang, i + ".md"))): seen.add(i); ids.append(i)
 elif a.lang == "both":
     def ids_of(f): return set(l.split("\t")[0].strip() for l in open(f, encoding="utf-8")) if os.path.exists(f) else set()
     es = list(queue("es", [], ids_of(f"{a.home}/logs/gt-es.log.failed")))

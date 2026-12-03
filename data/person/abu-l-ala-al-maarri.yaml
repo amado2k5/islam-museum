@@ -16,11 +16,13 @@ roles: [poet, scholar, writer]
 wings: [people]
 periods: [period/buyid-seljuk-fatimid-era]
 regions: [levant-iraq]
-born: { edtf: "0973-12~", hijri: "0363-03-17", calendar: julian, precision: day, status: tradition, derived: true, note: "الجمعة 17 ربيع الأول 363هـ بالمعرة {cite:shadharat-dhahab p. 288}", sources: [source/shadharat-dhahab] }
+born: { edtf: "0973-12~", hijri: "0363-03", calendar: julian, precision: month, status: tradition, derived: true, note: "ولد يوم الجمعة عند مغيب الشمس في ربيع الأول 363هـ بالمعرة؛ يوم الشهر مختلف فيه بين الشذرات ⁦(سابع عشري)⁩ ووفيات الأعيان ⁦(لثلاث بقين)⁩ {cite:shadharat-dhahab p. 288}", sources: [source/shadharat-dhahab, source/wafayat-ayan, source/al-aalam] }
 died: { edtf: "1057~", hijri: "0449~", calendar: julian, precision: year, status: tradition, derived: true, note: "449هـ {cite:shadharat-dhahab p. 288}", sources: [source/shadharat-dhahab] }
 external_ids: { openiti: "0449AbuCalaMacarri" }
-sources: [source/shadharat-dhahab, source/openiti-corpus]
+sources: [source/shadharat-dhahab, source/openiti-corpus, source/wafayat-ayan, source/al-aalam]
 status: { review: draft, completeness: 2, generated_by: "Devin (SWE-2 High)" }
 relations:
   - { type: lived_in, target: place/maarrat-al-numan, note: "The poet-philosopher of Ma'arra, 'prisoner of two gaols' — his house and his sight; he entered Baghdad twice and returned to Ma'arra.", sources: [source/shadharat-dhahab], confidence: high }
   - { type: traveled_to, target: place/baghdad, note: "Entered Baghdad twice and returned to Ma'arra.", sources: [source/shadharat-dhahab], confidence: medium }
+  - { type: born_in, target: place/maarrat-al-numan, note: "ولد ومات في معرة النعمان ⁦(الأعلام ج1 ص157)⁩.", sources: [source/al-aalam], confidence: high }
+  - { type: died_in, target: place/maarrat-al-numan, note: "ولد ومات في معرة النعمان ⁦(الأعلام ج1 ص157)⁩؛ وفي وفيات الأعيان أنه توفي بالمعرة.", sources: [source/al-aalam, source/wafayat-ayan], confidence: high }
