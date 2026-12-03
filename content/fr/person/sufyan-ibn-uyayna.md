@@ -2,14 +2,17 @@
 id: person/sufyan-ibn-uyayna
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/sufyan-ibn-uyayna.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/sufyan-ibn-uyayna.md}
 ---
-## Vue d'ensemble
-Sufyan ibn Uyayna al-Makki, juriste et traditionniste du Hijaz au IIe siècle AH. Ibn al-Nadim dit qu'il était al-Hilali, et qu'il mourut en l'an 198 H. Il était juriste, aucun de ses livres n'est connu, mais on entend parler de lui, et il possède une exégèse bien connue {cite:fihrist-ibn-al-nadim p.316}.
+## Résumé
+Sufyan ibn 'Uyaynah al-Makki était un juriste et un érudit des hadiths originaire du Hijaz au IIe siècle de l'A.H. Ibn al-Nadim mentionna qu'il était al-Hilali, qu'il mourut en 198 de l'État de l'Hégie, et qu'il était un juriste. On ne sait pas qu'il possédait un livre, mais n'en entendit que des nouvelles, et il possède un célèbre tafsir. {cite:fihrist-ibn-al-nadim p.316}
 
-## Son avis juridique sur le peuple chypriote
-al-Baladhuri rapporte qu'Abd al-Malik ibn Salih lui écrivit pour demander un avis juridique sur le peuple chypriote. Il répondit qu'il ne connaissait aucun peuple avec lequel Dieu avait conclu un pacte et qui l'avait rompu, qu'il ne serait pas permis de tuer, sauf le peuple de La Mecque, à qui il avait fait preuve de grâce. Il expliqua que leur violation avait été destinée à aider leurs alliés contre les alliés du Prophète de Khuza'a. Il mentionne également le peuple de Najran, qui avait été tenu de ne pas prendre l'usure ; lorsqu'ils l'ont prise, Umar a jugé qu'ils devaient être expulsés. Le résumé du rapport est que quiconque rompt un pacte n'a aucune protection. Pour en savoir plus, voir [[event/fuqaha-consulta-on-cyprus|la consultation des juristes sur Chypre]] {cite:futuh-buldan-maarif-1407 p.212-213}.
+## Fatwa concernant le peuple chypriote
+Al-Baladhuri raconte qu'Abd al-Malik ibn Salih lui écrivit pour demander une fatwa concernant le peuple chypriote, et il répondit qu'il ignorait qu'Allah avait conclu un traité avec une nation qui violait le traité, sauf que tuer les tuer était permis, sauf pour le peuple de La Mecque, qu'ils appréciaient. Il expliqua que leur violation était leur soutien à leurs alliés comparé aux alliés du Prophète issus de Khuza'a. Il mentionna le problème du peuple de Najran et leur ordonna de ne pas consommer l'usure, si bien qu'Umar ordonna contre eux lorsqu'ils l'expulsèrent en l'expulsant. Le résumé dans la narration est que quiconque viole le traité n'a aucune dette. Pour plus de détails, voir [[event/fuqaha-consulta-on-cyprus|Référendum sur les experts juridiques à Chypre]]. {cite:futuh-buldan-maarif-1407 p.212-213}
 
-## Le rapport d'al-Mas'udi
-al-Mas'udi transmet de lui le récit d'al-Fudayl ibn Iyad avec al-Rashid, et son refus de la bourse d'argent {cite:muruj-al-dhahab p.341-342}.
+## Romans Al-Mas'udi
+Al-Mas'udi rapporta de lui des rapports sur al-Fudayl ibn 'Iyad avec al-Rashid et sa démission de Badra. {cite:muruj-al-dhahab p.341-342}
+
+## Dans l'Encyclopédie du contenu islamique
+La carte l'identifie comme Abu Muhammad al-Hilali, un esclave affranchi à Koufa, érudit des hadiths et juriste né en 107 H à Kufa, vivant à La Mecque et décédé là-bas en 198 H. La carte le décrit comme un érudit des hadiths de la Grande Mosquée de La Mecque, un mémoriseur digne de confiance doté d'une vaste connaissance. La carte cite également Al-Shafi'i selon lequel sans Malik et Sufyan, la connaissance du Hijaz aurait été perdue, et il est mentionné qu'il a pratiqué le Hajj pendant soixante-dix ans {cite:islamenc 108/10188}.

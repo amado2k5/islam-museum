@@ -2,13 +2,13 @@
 id: person/sulaym-ibn-isa-al-hanafi
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/sulaym-ibn-isa-al-hanafi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/sulaym-ibn-isa-al-hanafi.md}
 ---
 ## Vue d'ensemble
 
-Abu 'Isa Sulaym ibn 'Isa ibn Sulaym ibn 'Amir ibn Ghalib al-Hanafi de Koufa fut un élève de [[person/hamza-al-zayyat|Hamza al-Zayyat]] et transmetteur de sa lecture. Il mourut en 188 H, ou 187 selon un autre rapport. {cite:nashr-dahman-damascus-1345-v1 p. 177}
+Abu Isa Salim ibn Isa ibn Sulaym ibn Amir ibn Ghalib al-Hanafi de Koufa était un élève de [[person/hamza-al-zayyat|Hamza Al-Ziyada]] Et il prononça sa récitation. Il mourut en 188 H, ou 187 selon d'autres rapports. {cite:nashr-dahman-damascus-1345-v1 p. 177}
 
-## Sa position auprès de Hamza
+## Sa position avec Hamza
 
-Ibn al-Jazari le qualifie d'imam de la lecture, exact, vérificateur rigoureux et habile, le plus proche des compagnons de Hamza et celui qui s'accrochait le plus fermement à ses lettres, et celui qui lui succéda dans la conduite de la lecture. {cite:nashr-dahman-damascus-1345-v1 p. 177} Il rapporte que Yahya ibn 'Abd al-Malik raconte que lorsqu'ils lisaient à Hamza et que Sulaym entra, Hamza leur dit de faire attention et d'être stables, car Sulaym était arrivé. {cite:nashr-dahman-damascus-1345-v1 p. 177} De Sulaym, la lecture passa à [[person/khallad-ibn-khalid-al-sayrafi|Khallad]] et [[person/khalaf-ibn-hisham|Khalaf]]. {cite:nashr-dahman-damascus-1345-v1 p. 175}
+Ibn al-Jazari le décrivit comme un imam qui lisait, avec précision, précision et habileté, le plus proche ami de Hamza et le plus fidèle à son message, qui lui succéda plus tard dans la conduite de la récitation. {cite:nashr-dahman-damascus-1345-v1 p. 177} Il est rapporté que Yahya ibn Abd al-Malik dit que lorsqu'ils lissaient la récitation à Hamza et que Salim entra, Hamza leur dit d'être prudents et fermes, car Salim était arrivé. {cite:nashr-dahman-damascus-1345-v1 p. 177} De Salim, la lecture a été transférée à [[person/khallad-ibn-khalid-al-sayrafi|Khalad]] و [[person/khalaf-ibn-hisham|Derrière]]. {cite:nashr-dahman-damascus-1345-v1 p. 175}

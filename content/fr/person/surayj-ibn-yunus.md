@@ -2,11 +2,11 @@
 id: person/surayj-ibn-yunus
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/surayj-ibn-yunus.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/surayj-ibn-yunus.md}
 ---
 ## Vue d'ensemble
-Surayj ibn Yunus ibn Ibrahim, l'imam, exemplaire et hafiz Abu al-Harith al-Marwazi alors de Bagdad ; il racontait des extraits d'Isma'il ibn Ja'far, Hushaym ibn Bashir, 'Abbad ibn 'Abbad, Yusuf ibn al-Majishun et leurs pairs, tandis que musulman, al-Bukhari, par intermédiaires, al-Nasa'i, Baqi ibn Makhlad, Abu Zur'a, Abu'l-Qasim al-Baghawi et bien d'autres en ont raconté son histoire. Ahmad ibn Hanbal le qualifia d'« homme de bien », et Salih Jazara de « très digne de confiance, de fidèle ». {cite:siyar-alam-nubala-ideas-house p.1771}
+Surayj ibn Yunus ibn Ibrahim, imam, modèle et mémoriseur d'Abu al-Harith al-Marwazi à cette époque à Bagdad ; il racontait des extraits d'Ismail ibn Ja'far, Hishaym ibn al-Bashir, Abd ibn 'Abbad, Yusuf ibn al-Mujashin, et autres, tandis que Muslim et Bukhari racontent de lui par l'intermédiaire des intermédiaires al-Nasa'i, Baqi ibn Mukhlad, Abu al-Zawra, Abu al-Qasim al-Baqawi et bien d'autres. Ahmad ibn Hanbal le décrivit comme « un homme véritable », et que le véritable meurtrier était « digne de confiance et obéissant ». {cite:siyar-alam-nubala-ideas-house p.1771}
 
-## Debout
-Al-Dhahabi affirme que Surayj était l'un des imams vénérateurs, un homme d'état spirituel et un chef de la Sunna. Al-Bukhari date sa mort à Rabi' Ier, 235 H. {cite:siyar-alam-nubala-ideas-house p.1771}
+## Situation
+Al-Dhahabi a dit qu'Al-Sarij était l'un des imams dévots, une figure spirituelle et le chef de la Sunnah. Al-Bukhari estima sa mort comme étant celle de Rabi' al-Awwal en 235 H. {cite:siyar-alam-nubala-ideas-house p.1771}

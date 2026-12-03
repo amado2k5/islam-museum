@@ -2,22 +2,22 @@
 id: person/subhan-quli-khan
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/subhan-quli-khan.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/subhan-quli-khan.md}
 ---
 
 ## Résumé
 
-Subhan Quli Khan (1625-1702) fut le sixième khan de Boukhara de la dynastie ashtarkhanide (janide) ; il régna sur Balkh de 1651 à 1680, et lorsque son frère Abdulaziz Khan renonça au trône en sa faveur en 1681, la khutba fut lue en son nom dans les mosquées de Boukhara le 2 février 1681, et il régna sur le Khanat de Boukhara jusqu'à sa mort. {cite:wikipedia-subhan-quli-khan-en} {cite:wikipedia-subhan-quli-khan-ru}
+Subhan Quli Khan (1625–1702) fut le sixième khan de Boukhara issu de la dynastie ashtarkhanide (janidide). Il régna sur Balkh de 1651 à 1680, puis son frère Abdul Aziz Khan abdiqua à sa volonté en 1681. Il prononça des sermons dans les mosquées de Boukhara le 2 février 1681 et gouverna le Khanat de Boukhara jusqu'à sa mort.{cite:wikipedia-subhan-quli-khan-en}{cite:wikipedia-subhan-quli-khan-ru}
 
-## Règne et guerres
+## Gouvernement et guerre
 
-Durant ses années à Balkh, le khanat subit de multiples pillages des dirigeants de Khwarazm, Abu al-Ghazi et Anusha Khan, jusqu'à ce qu'en 1687 Subhan Quli vainquit les forces khwarazmiennes et, en 1688, plaça son propre candidat, Shahniyaz, sur le trône de Khiva. {cite:wikipedia-subhan-quli-khan-ru} Avec la détérioration de l'économie, les contradictions internes s'accentuant et le séparatisme croissant des tribus ouzbèks, il ne maintint l'État uni qu'avec beaucoup de difficulté. {cite:wikipedia-subhan-quli-khan-en} Il échangea ses ambassades avec l'empereur moghol Aurangzeb, qui en 1685 envoya son émir Zabardast Khan avec des cadeaux incluant des éléphants vivants, ainsi qu'avec le sultan ottoman Ahmed II, qui en 1691 envoya son confident Mustafa Çavuş avec des chevaux arabes, des pierres précieuses et des tissus. {cite:wikipedia-subhan-quli-khan-ru}
+Sous le règne de Balkh, le khanat fut à plusieurs reprises ciblé par des dirigeants khwarezmiens Abu al-Ghazi et Anusha Khan, jusqu'à ce que Subhan Quli vainc les forces khwarazmiennes en 1687 et nomme son candidat Shahniaz au trône de Khiva en 1688.{cite:wikipedia-subhan-quli-khan-ru} Avec la dégradation des conditions économiques, l'aggravation des conflits internes et les tendances séparatistes au sein de la tribu ouzbèke, il devint très difficile de contrôler le pays.{cite:wikipedia-subhan-quli-khan-en} Il échangea des ambassadeurs avec l'empereur mongol Aurangzeb, qui en 1685 envoya des cadeaux au prince Dzarab Khan, dont un éléphant vivant, ainsi qu'avec le sultan ottoman Ahmed II, qui en 1691 envoya son envoyé Mustafa Çavush avec des cadeaux de chevaux arabes, de pierres précieuses et de tissu.{cite:wikipedia-subhan-quli-khan-ru}
 
-## Apprentissage et construction
+## Science et développement urbain
 
-Subhan Quli Khan fut lui-même l'auteur d'ouvrages sur la médecine et l'astrologie ; il avait des connaissances en médecine et pratiquait lui-même la guérison, et son Ihya at-tibb Subhani, écrit en turc d'Asie centrale, décrit les maladies, leur reconnaissance et leur traitement — un exemplaire manuscrit est conservé dans une bibliothèque à Budapest — tandis que son traité astronomique traitait des phases de la lune et du choix des heures heureuses. {cite:wikipedia-subhan-quli-khan-en} {cite:wikipedia-subhan-quli-khan-ru} Il composa également de la poésie sous le pseudonyme Nishoni. {cite:wikipedia-subhan-quli-khan-ru} Sous son règne, des madrasas furent construites à Boukhara et Balkh, ainsi que l'hôpital Dor-ush-Shifo à Boukhara. {cite:wikipedia-subhan-quli-khan-en}
+Subhan Quli Khan lui-même était écrivain en médecine et en astronomie, compétent en médecine, et pratiquait sa propre médecine ; son livre « Reviving Medicine Subhani » a été écrit en turc d'Asie centrale, qui décrit, diagnostique et traite les maladies. Un exemplaire du manuscrit se trouve à la bibliothèque de Budapest, et il a écrit des traités d'astronomie sur les phases de la lune et la sélection des heures heureuses.{cite:wikipedia-subhan-quli-khan-en}{cite:wikipedia-subhan-quli-khan-ru} Il écrivait de la poésie sous la plume « Nichoni ».{cite:wikipedia-subhan-quli-khan-ru} Durant son règne, des écoles furent construites à Boukhara et à Balkh, ainsi que l'hôpital Dar al-Shifa à Boukhara.{cite:wikipedia-subhan-quli-khan-en}
 
 ## Décès
 
-Subhan Quli Khan mourut à Boukhara — l'article russe indique le 14 septembre 1702 — et fut enterré près de la tombe de Bahauddin Naqshband ; son successeur fut son fils Ubaydullah Khan II. {cite:wikipedia-subhan-quli-khan-ru} Le penseur Ahmad Donish (1827-1897) le comptait parmi les « rénovateurs du siècle » par les règnes desquels il proposa de diviser l'histoire de l'Asie centrale en époques. {cite:wikipedia-subhan-quli-khan-en}
+Subhan Quli Khan mourut à Boukhara — les articles russes le mentionnent comme le 14 septembre 1702 — et fut enterré près du tombeau de Baha' al-Din Naqshband, qui fut remplacé par son fils Ubaydullah Khan II.{cite:wikipedia-subhan-quli-khan-ru} Le penseur Ahmet Düneş (1827–1897) le considérait comme l'un de ceux qui proposaient de diviser l'histoire de l'Asie centrale en une époque portant leur nom, parmi les « réformateurs des siècles ».{cite:wikipedia-subhan-quli-khan-en}

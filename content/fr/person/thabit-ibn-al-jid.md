@@ -2,15 +2,15 @@
 id: person/thabit-ibn-al-jid
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/thabit-ibn-al-jid.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/thabit-ibn-al-jid.md}
 ---
 
 ## Résumé
-Compagnon Badri des Ansar, des Banu Salama du [[group/khazraj|Khazraj]] ; il assista à la seconde promesse d'Aqaba, Badr, Uhud et de la Fosse, et fut martyre lors du [[event/siege-of-taif|siège de Ta'if]] sous les flèches de Thaqif {cite:ibn-hisham-saqqa 4/129}.
+Un ami précoce des Ansar, originaire de Bani Salama [[group/khazraj|Al, Khazraj]]; Il fut témoin de la seconde ère d'Aqaba, Badr, Wahdah et Parit, et devint un martyr en [[event/siege-of-taif|Siège de Taïf]] Sous la flèche de l'homme debout {cite:ibn-hisham-saqqa 4/129}.
 
-## Son jihad et son martyre
-Il s'appelle Tha'laba, et il était connu sous l'épithète « al-Jidh » — le Tronc — pour sa ténacité et son courage comme le tronc d'un palmier. Il fut à l'avant-garde des héros de Banu Salama lors des batailles de Badr, Uhud, la Tranchée et toutes les campagnes, jusqu'à ce qu'il soit touché par une pluie de flèches combattant à la forteresse de Ta'if et martyrisé à Shawwal de l'an 8 H {cite:ibn-hisham-saqqa 4/129}.
+## Le Jihad et son martyre
+Il s'appelait Thalabah, et il était connu sous le surnom « Al-Jadda » — le tronc de l'arbre — en raison de sa patience et de son courage, comme le tronc d'un palmier. Il fut à l'avant-garde des héros Banu Salama lors des batailles de Badr, Ahud, de la Tranchée et de toutes les campagnes, jusqu'à ce qu'il soit touché par une flèche lors de la bataille de la forteresse de Taif et devienne martyr à Shawwal en l'an 8 H {cite:ibn-hisham-saqqa 4/129}.
 
 ## Pour les jeunes visiteurs
-Un héros de Médine qui a été témoin de toutes les premières batailles de l'islam contre le Prophète, et qui a été martyrisé en défendant sa foi aux murs de Ta'if.
+Les héros de Médine furent témoins de toutes les premières batailles islamiques contre le Prophète et devinrent des martyrs défendant leur religion au mur de Taïf.

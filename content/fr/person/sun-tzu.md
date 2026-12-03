@@ -2,13 +2,13 @@
 id: person/sun-tzu
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/sun-tzu.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/sun-tzu.md}
 ---
 ## Résumé
-Tareq al-Suwaidan présente Sun Tzu, dans son récit de l'histoire du management, comme l'auteur du plus ancien livre encore conservé sur le sujet, [[work/fann-al-harb|L'Art de la]] guerre {cite:assabile-tareq-al-suwaidan administrative-processus-abilities/ep01 00:08:00}.
+Tariq Al-Suwaidan a introduit Sun Tzu dans le contexte de l'histoire du management comme l'auteur du plus ancien livre encore entre les mains de personnes dans ce domaine, à savoir [[work/fann-al-harb|« L'Art de la Guerre »]] {cite:assabile-tareq-al-suwaidan administrative-processus-abilities/ep01 00:08:00}.
 
 ## Son livre dans le contexte du management
-Al-Suwaidan affirme que les estimations situent l'écriture de L'Art de la guerre environ trois mille ans avant l'ère commune, et que le livre est traduit et en version imprimée (needs_source: the date is the speaker's figure, unchecked) {cite:assabile-tareq-al-suwaidan administrative-processus-abilities/ep01 00:08:00}.
-Il explique que le livre est au fond de l'armée, enseignant au commandant comment diriger son armée et gérer ses adversaires, avec des règles mêlant tromperie et bonne administration {cite:assabile-tareq-al-suwaidan administrative-processus-abilities/ep01 00:08:30}.
-À ses yeux, une grande partie du développement humain avait une base militaire, et des livres modernes de gestion comme L'Art de la guerre en affaires ont reconstruit cette ancienne base {cite:assabile-tareq-al-suwaidan administrative-processus-abilities/ep01 00:09:00}.
+Al-Suwaidan mentionne que l'écriture estimée de « L'Art de la guerre » remonte à environ trois mille ans avant Jésus-Christ, et que ce livre a été traduit et est disponible sur le marché ⁦(needs_source: التقدير الزمني كما نطق به المحاضر، ولم يُتحقق منه)⁩ {cite:assabile-tareq-al-suwaidan administrative-processus-abilities/ep01 00:08:00}.
+Il expliqua que le livre était à l'origine un ouvrage militaire, enseignant aux commandants militaires comment gérer leurs troupes et affronter leurs adversaires, et contenait des règles trompeuses qui étaient parfaitement gérées {cite:assabile-tareq-al-suwaidan administrative-processus-abilities/ep01 00:08:30}.
+Al-Suwaidan pensait qu'une grande partie du développement humain était essentiellement militaire, et que les livres modernes sur l'administration, tels que « L'art de la guerre dans les affaires », avaient reconstruit ces origines anciennes {cite:assabile-tareq-al-suwaidan administrative-processus-abilities/ep01 00:09:00}.

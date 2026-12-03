@@ -2,18 +2,18 @@
 id: person/sultan-ali-mashhadi
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
 status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/sultan-ali-mashhadi.md}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/sultan-ali-mashhadi.md}
 ---
 ## Résumé
-Selon [[person/sheila-blair|Sheila Blair]], [[concept/nastaliq-script|le nasta'liq]] atteignit sa forme classique sous la direction du sultan Ali Mashhadi, un élève d'Azhar ou de l'un des disciples d'Azhar. Orphelin jeune, il passa la majeure partie de sa longue carrière (vers 1453–1520) à [[place/herat|Hérat]] à travailler pour les grands bibliophiles de la cour timouride, le souverain [[person/husayn-bayqarah|Husayn Bayqara]] et son compagnon de bienfaisance [[person/alishir-navai|Ali Shir Nava'i]]. {cite:blair-islamic-calligraphy-2006 p. 320}
+Selon [[person/sheila-blair|Sheila Blair]] Telling [[concept/nastaliq-script|Al-Nastaliq]] Son portrait classique fut réalisé par le sultan Ali al-Mashhadi, un élève d'Ashir ou l'un de ses élèves. Il fut orphelin dès son plus jeune âge et passa la majeure partie de sa longue vie à travailler (vers 1453–1520) à [[place/herat|Herat]] Pour les grands amoureux de livres au palais de Timor : [[person/husayn-bayqarah|Sultan Hussein Bayqra]] Journée du ballonnement [[person/alishir-navai|Ali Sher Nava'i]]. {cite:blair-islamic-calligraphy-2006 p. 320}
 
-## Son traité
-En 1514, après s'être retiré à [[place/mashhad|Mashhad]], il écrivit un traité en vers sur la calligraphie que Qadi Ahmad incorpora dans son histoire des calligraphes et peintres ; il contient à la fois des informations pratiques et autobiographiques et montre l'étroite association entre la discipline religieuse et la pratique de la calligraphie. {cite:blair-islamic-calligraphy-2006 p. 320}
+## Le message est approprié
+en 1514, après sa retraite en [[place/mashhad|Scène]], il écrivit un traité de calligraphie que Hakim Ahmed inclut dans l'histoire des calligraphes et photographes, contenant des informations pratiques et sa biographie, tout en montrant la relation étroite entre les disciplines religieuses et la pratique de la calligraphie. {cite:blair-islamic-calligraphy-2006 p. 320}
 
-## Le Mantiq al-Tayr
-Parmi ses plus beaux manuscrits figure un exemplaire du [[person/farid-al-din-attar|Mantiq al-Tayr de Farid al-Din Attar]], achevé le 1er Jumada I 892/25 avril 1487, que Blair juge comme étant les plus beaux exemplaires de luxe réalisés à cette époque. Chaque page comporte vingt-deux lignes en quatre colonnes ; Alif, sans crochet, est légèrement incliné vers la droite ; sa main est plus spacieuse et délicate que celle de son prédécesseur Ja'far Baysunghuri, allongeant des traits tels que celui du kaf pour guider l'œil et faisant grimper les extrémités de rimes au-dessus du vers. Il laissa de la place pour huit tableaux presque pleine page et étira le texte précédent en cadres diagonales de sorte que chaque tableau soit encadré par les vers qu'il illustre. Blair décrit son écriture comme un équilibre délicat entre fluidité et discipline — les qualités évoquées dans son propre traité. {cite:blair-islamic-calligraphy-2006 p. 4} {cite:blair-islamic-calligraphy-2006 p. 321}
+## « Logique des oiseaux »
+L'une des meilleures œuvres qu'il a écrites fut la version « Logic of the Bird » de [[person/farid-al-din-attar|Farid al-Din al-Attar]] Le livre fut achevé le 1er Jumada al-Awwal 892 H / 25 avril 1487 apr. J.-C., et Blair le considérait comme la plus belle copie de luxe réalisée du livre de cette époque. Chaque page contient vingt-deux vers répartis en quatre colonnes ; un alife sans tête, légèrement incliné vers la droite, et l'écriture est plus large et plus fine que sa prédécesseure Ja'far al-Baysangri, prolongeant certaines lettres comme la forme de « k » pour orienter l'œil sur la page, et mettant en valeur la rime en relevant les extrémités du trait d'union. Il laisse des espaces dans le texte pour huit cases qui remplissent presque la page, et prolonge les cases précédentes avec des barres pour encadrer l'image avec les lignes qui la dépètent. Blair décrit son écriture comme un équilibre entre fluidité et discipline, qualités qu'il mentionne dans ses lettres. {cite:blair-islamic-calligraphy-2006 p. 4} {cite:blair-islamic-calligraphy-2006 p. 321}
 
-## Héritage
-Blair note que le nasta'liq des maîtres timourides tels que le sultan Ali resta le modèle, et que le style oriental plus fluide qu'il canonisa supplanta d'autres styles. {cite:blair-islamic-calligraphy-2006 p. 326} {cite:blair-islamic-calligraphy-2006 p. 470}
+## L'impact
+Blair a déclaré que nous pouvons suivre les enseignants timourides comme le sultan Ali comme modèle à suivre, et que le style oriental plus simple qu'il a codifié a remplacé d'autres styles. {cite:blair-islamic-calligraphy-2006 p. 326} {cite:blair-islamic-calligraphy-2006 p. 470}

@@ -2,15 +2,15 @@
 id: person/suri-ibn-husayn-ghuri
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/suri-ibn-husayn-ghuri.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/suri-ibn-husayn-ghuri.md}
 ---
 ## Vue d'ensemble
-Shuri ibn Husayn, roi de Ghour. Il monta sur le trône après la mort de son frère Muhammad ibn Husayn, et il fut crucifié à la porte de [[place/ghazna|Ghazna]] en l'an 544 H {cite:tarikh-ibn-khaldun-ibar}.
+Shuri ibn Hussein, roi de Ghor. Il monta sur le trône après la mort de son frère Muhammad ibn Hussein, et fut crucifié à la porte [[place/ghazna|Ghazni]] En l'an 544 H {cite:tarikh-ibn-khaldun-ibar}.
 
-## Vengeance et Ghazna
-Ibn Khaldun rapporte que son frère Muhammad s'était rangé du côté d'Arslan dans ses querelles avec Bahram Shah, et que Bahram l'emprisonna et le tua. Shuri décida de se venger et marcha vers Ghazna en l'an 543 H {cite:tarikh-ibn-khaldun-ibar}.
+## La vengeance et Ghazni
+Ibn Khaldun mentionna que son frère Muhammad prit parti pour Arslan dans le conflit avec Bahram Shah, si bien que Bahram l'emprisonna et le tua. Shura décida de se venger et marcha vers Ghazni en 543 H {cite:tarikh-ibn-khaldun-ibar}.
 
-L'armée de Ghazna le déserta pour Bahram Shah. Il fut vaincu, et Bahram le captura. Bahram entra à Ghazna à Muharram de l'an 544 H, et Shuri fut crucifiée à sa porte {cite:tarikh-ibn-khaldun-ibar}.
+L'armée de Ghazni le laissa à Bahram Shah. Il fut vaincu et capturé par Bahram. Bahram entra à Ghazni en 544 H et crucifia Shuri à sa porte. {cite:tarikh-ibn-khaldun-ibar}.
 
-Son autre frère, [[person/ala-al-din-husayn-ghuri|Ala' al-Din Husayn]], prit ensuite sa revanche pour eux deux. Il est le seigneur de l'[[polity/ghurid-dynasty|État Ghuride]] dans les données du musée. La date de décès de l'Ère Commune est dérivée, et nécessite une source supplémentaire.
+Son autre frère, [[person/ala-al-din-husayn-ghuri|Aladdin Hussein]], puis il se vengea d'eux deux. Il était un maître [[polity/ghurid-dynasty|État d'Al-Ghuri]] Dans les données muséales. Les dates de décès proviennent de l'ère commune et nécessitent des sources supplémentaires.

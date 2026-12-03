@@ -2,13 +2,13 @@
 id: person/tulayb-ibn-umayr
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/tulayb-ibn-umayr.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/tulayb-ibn-umayr.md}
 ---
 ## Vue d'ensemble
-Tulayb ibn Umayr, connu sous le kunya Abu Adi, un Mecquois des Banu Abd Manaf. Sa mère était Arwa bint al-Muttalib, tante du Prophète {cite:futuh-buldan-maarif-1407 p.156}.
+Tulaib ibn Umar, connu sous le nom de Kuniya Abu 'Adi, était une Mecque originaire de Banu Abd Manaf. Sa mère était Arwa bint al-Muttalib, la tante du Prophète. {cite:futuh-buldan-maarif-1407 p.156}.
 
-## Ajnadayn
-Il fut tué comme martyr à la [[event/battle-of-ajnadayn|bataille d'Ajnadayn]]. Al-Baladhuri rapporte qu'un non-Arabe le défia et le frappa d'un coup qui lui sectionna la main droite, si bien que son épée tomba avec sa main. Puis il tomba sur lui et le tua {cite:futuh-buldan-maarif-1407 p.156-157}.
+## Agnadyne
+Il fut martyrisé le [[event/battle-of-ajnadayn|Bataille d'Agnadain]]. Al-Baldhari raconta qu'un non-Arabe l'a défié et l'a frappé d'un coup qui lui a entaillé la main droite, faisant tomber son épée dans sa main. Puis il l'a capturé et tué {cite:futuh-buldan-maarif-1407 p.156-157}.
 
-al-Baladhuri rapporte que cela s'est produit lundi, douze nuits avant la fin de Jumada al-Ula de l'an 13 H. La conversion à l'Ère commune est dérivée {cite:futuh-buldan-maarif-1407 p.156-157}.
+Al-Baldhari a mentionné que cela s'était produit un lundi, douze nuits avant la fin de Jumada al-Ula en l'an 13 H. La transition vers l'Ère partagée a été révélée {cite:futuh-buldan-maarif-1407 p.156-157}.

@@ -2,15 +2,15 @@
 id: person/sulayman-ibn-tarkhan-al-taymi
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/sulayman-ibn-tarkhan-al-taymi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/sulayman-ibn-tarkhan-al-taymi.md}
 ---
 ## Vue d'ensemble
-Abu al-Mu'tamir Sulayman ibn Tarkhan al-Taymi, traditionniste de Bassorah. Il a raconté à partir du Compagnon Anas ibn Malik et de plusieurs Successeurs {cite:mawsuat-a3lam-ulama-adaba}.
+Abu al-Mutamir Sulayman ibn Tarkhan al-Tamimi, un traditionaliste originaire de Bassorah. Il raconta le témoignage du compagnon Anas ibn Malik et de plusieurs califes {cite:mawsuat-a3lam-ulama-adaba}.
 
-## Dates
-Il est né en 46 H (666 apr. J.-C.) et est décédé en 143 H (760 apr. J.-C.), selon l'encyclopédie Mawsu'at A'lam al-Ulama' wa al-Udaba' {cite:mawsuat-a3lam-ulama-adaba}.
+## Date
+Il est né en 46 H (666 AD) et est décédé en 143 H (760 AD) selon l'Encyclopédie des Érudits et des Générations. {cite:mawsuat-a3lam-ulama-adaba}.
 
-## Dans al-Sira al-Nabawiyya al-Sahiha d'al-Umari
-[[person/akram-diya-al-umari|Akram Diya' al-Umari]] le cite parmi les pionniers de l'écriture de siras : Sulayman ibn Tarkhan al-Taymi (d. 143 H), « un érudit de hadith digne de confiance des Successeurs », considéré parmi les critiques des narrateurs, auteur d'un livre *al-Sira al-Sahiha* perdu à l'exception d'une partie ; Ibn Hajar vit sa sira. {cite:sahih-sira-umari-ulum-hikam-1994 p.56}
+## Dans le livre Al-Umari, Biographie de la prophétie authentique
+[[person/akram-diya-al-umari|Akram Diaa Al-Omari]] Il est mentionné comme l'un des pionniers de l'écriture biographique : Sulayman ibn Tarkhan al-Taymi (mort en 143 H), un « érudit de confiance en hadith pour les califes », considéré comme l'un des narrateurs, critiques et auteur du livre *Biographie authentique*, qui manque sauf en partie ; Ibn Hajar a vu sa biographie. {cite:sahih-sira-umari-ulum-hikam-1994 p.56}
 
