@@ -2,17 +2,20 @@
 id: person/muhammad-ibn-sirin
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/muhammad-ibn-sirin.md}
 ---
+## Ringkasan
+Muhammad ibn Sirin adalah salah satu Tabi'in. Menurut al-Baladhuri: dia adalah putra dari [[person/sirin-father-of-ibn-sirin|Sirine]] yang diasingkan di Gereja Ain al-Tamar bersama saudara-saudaranya Yahya, Anas, dan Ma'bad, dan ia adalah yang tertua di antara mereka. Mereka setia [[person/anas-ibn-malik|Anas bin Malik]] Al-Ansari. {cite:futuh-buldan-maarif-1407}
 
-## Overview
-Muhammad ibn Sirin, one of the Successors. Al-Baladhuri says that he is the son of [[person/sirin-father-of-ibn-sirin|Sirin]], who was taken captive in the church of Ayn al-Tamr with his brothers Yahya, Anas and Ma'bad, and that he was the eldest of them. They were clients of [[person/anas-ibn-malik|Anas ibn Malik]] al-Ansari. {cite:futuh-buldan-maarif-1407}
+Dan di Almasoudi ia meninggal setelah [[person/al-hasan-al-basri|Al-Hassan Al-Basri]] Seratus malam, pada tahun 110 H, pada usia delapan puluh satu tahun. Putra Sirin adalah lima saudara, semuanya menceritakan Sunnah. {cite:muruj-al-dhahab p.192}
 
-Al-Mas'udi says that he died a hundred nights after [[person/al-hasan-al-basri|al-Hasan al-Basri]], in 110 AH, aged eighty-one. The children of Sirin were five brothers, all of whom transmitted the Sunan. {cite:muruj-al-dhahab p.192}
+Adapun al-Shirazi, ia menyebutkan bahwa ia meninggal pada tahun 110 H pada usia tujuh puluh tujuh tahun. Perselisihan tentang usianya tercatat di sini dan tidak lebih baik. {cite:tabaqat-fuqaha-abbas-1981 p.47}
 
-Al-Shirazi says that he died in 110 AH at the age of seventy-seven. The disagreement about his age is recorded here and not decided. {cite:tabaqat-fuqaha-abbas-1981 p.47}
-
-Al-Salabi says that al-Hasan al-Basri preferred him over others. He relates that Amr ibn Dinar said he had not seen the like of Tawus, and Ayyub al-Sakhtiyani replied that if Ibn Sirin had seen him he would not have said so. {cite:salabi-umayyad-state-2020 p.282-283}
+Al-Sallabi menyebutkan bahwa Al-Hasan al-Basri dulu lebih memberinya keistimewaan daripada yang lain. Ia menceritakan bahwa Amr ibn Dinar mengatakan ia belum pernah melihat orang seperti Tawus, yang dijawab oleh Ayyub al-Sakhtiyani bahwa jika Ibn Sirin melihatnya, ia tidak akan mengatakan hal itu. {cite:salabi-umayyad-state-2020 p.282-283}
 
 ## From Omar Abdelkafy's programme Wa Nafsin wa ma Sawwaha
-Omar Abdelkafy relates that Malik asked Ibn Sirin about a dream in which the angel of death pointed with five fingers, and that Ibn Sirin interpreted it as the five things only God knows (needs_source: the story as the Sheikh tells it; a meeting of the two is not established). {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep26 00:06:00} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep26 00:06:30} See: [[concept/ghayb|the unseen]].
+Omar Abd al-Kafi menceritakan bahwa Malik bertanya kepada Ibn Sirin tentang sebuah penglihatan di mana ia melihat Malaikat Maut menunjuk dengan lima jarinya, yang pertama adalah lima yang hanya diketahui Tuhan ⁦(needs_source: القصة كما رواها الشيخ، والتقاء الرجلين غير ثابت)⁩. {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep26 00:06:00} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep26 00:06:30} Lihat: [[concept/ghayb|Yang tak terlihat]].
+
+## In the Encyclopedia of Islamic Content
+Kartu tersebut mengidentifikasinya sebagai Abu Bakr al-Basri, seorang Tabi'i, seorang imam dalam penafsiran penglihatan, dan menyebutkan bahwa ayahnya Sirin adalah budak Anas ibn Malik, yang membebaskannya, dan bahwa ia lahir dua tahun sebelum kekhalifahan Umar, dan bahwa buku tentang penafsiran mimpi yang dikaitkan dengannya tidak otentik {cite:islamenc 108/10261}.

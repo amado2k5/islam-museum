@@ -2,17 +2,18 @@
 id: person/muhammad-al-samarqandi-munshi
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/muhammad-al-samarqandi-munshi.md}
 ---
 
-## Summary
+## Ringkasan
 
-Sayyid Shihab al-Din Muhammad ibn al-Sayyid al-Sadid al-Samarqandi al-Husayni, the secretary. He was among the excellent scholars of his age. {cite:shadharat-dhahab p. 435}.
+Sayyid Shihab al-Din Muhammad bin Sayyid al-Sadad al-Samarqandi al-Husayni, sekretaris. Ia adalah salah satu ulama terkemuka pada zamannya. {cite:shadharat-dhahab p. 435}.
 
-## Five languages
+## Lima bahasa
 
-He wrote in five languages: Arabic, Turkish, Persian, Tokharian and Uzbek, and composed and recited in them. He had memorised the Qur'an and was precise in many matters of etiquette. He took hadith from Sayyid Abu al-Fadl al-Madani, Shihab al-Din al-Husayni and al-Ajiz al-Samarqandi. {cite:shadharat-dhahab p. 435}.
+Ia menulis dalam lima bahasa: Arab, Turki, Persia, Tokarian, dan Uzbek, serta menulis dan membacakannya. Ia menghafal Al-Qur'an dan sangat teliti dalam banyak hal sastra. Ia mempelajari hadits dari Sayyid Abu al-Fadl al-Madani, Shihab al-Din al-Husayni, dan al-Aziz al-Samarqandi. {cite:shadharat-dhahab p. 435}.
 
-## Library and death
+## Perpustakaan dan Kematian
 
-His library exceeded a thousand and ninety books, and a hundred copies of hadith. He read widely, admired what was good, and lectured to students of knowledge. He died on the night of Thursday, the ninth of Muharram 996 AH, in the town of Hayyan. {cite:shadharat-dhahab p. 435}.
+Perpustakaannya memiliki lebih dari seribu sembilan puluh buku dan seratus eksemplar hadits. Ia banyak membaca, mengagumi hal-hal baik, dan memberikan kuliah kepada para pelajar ilmu. Ia meninggal dunia pada malam Kamis, tanggal sembilan Muharram 996 H, di kota Hayyan. {cite:shadharat-dhahab p. 435}.

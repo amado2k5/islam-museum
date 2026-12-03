@@ -2,13 +2,14 @@
 id: person/muadh-al-harra
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/muadh-al-harra.md}
 ---
 ## Overview
-Mu'adh ibn Muslim al-Harra', Abu Muslim, was a long-lived man of letters who also wrote verse, from the people of Kufa. Al-Zirikli gives his death as 187 AH, 803 CE, and no year of birth {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 258}.
+Muadh ibn Muslim al-Hurra, Abu Muslim, adalah seorang tokoh sastra besar yang juga menulis puisi dari masyarakat Kufa. Al-Zarkali menyebutkan kematiannya pada tahun 187 H (803 M), bukan tahun kelahirannya {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 258}.
 
-## His name and writings
-He was called al-Harra' because he sold the Harawi cloths that came from the city of Herat. He wrote books on grammar, which are lost, and many reports about him with his contemporaries are recorded {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 258}.
+## Nama dan Tulisannya
+Ia disebut Al-Hira karena menjual kain Harawis yang berasal dari kota Herat. Ia menulis buku tentang aturan linguistik yang telah hilang, dan banyak laporan tentangnya tercatat bersama rekan-rekannya {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 258}.
 
-## What was said of him
-Al-Zirikli records that Sahl ibn Abi Ghalib al-Khazraji composed verses about him, among them a line telling anyone who passes Mu'adh to say that time itself has grown weary of the length of his life {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 258}.
+## Apa yang dikatakan tentang dia
+Al-Zarkili menyebutkan bahwa Sahil ibn Abi Ghalib al-Khazraji menulis seribu ayat tentangnya, termasuk satu baris yang memerintahkan mereka yang lewat Mu'adh untuk mengatakan bahwa waktu itu sendiri telah lelah dengan seluruh hidupnya {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 258}.

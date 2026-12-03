@@ -2,21 +2,22 @@
 id: person/muhammad-ayyub
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/muhammad-ayyub.md}
 ---
 
-# Muhammad Ayyub
+# Mohamed Ayoub
 
 ## Summary
 
-Muhammad Ayyub (1952–2016) was a Saudi reciter and scholar of Rohingya origin, imam of the Prophet's Mosque in Medina from 1990 to 1997 and again for the Ramadan prayers of 2015, and a member of the tafsir faculty at the Islamic University of Madinah. {cite:wikipedia-muhammad-ayyub-en}{cite:wikipedia-muhammad-ayyub-ar}
+Mohammed Ayoub (1952–2016) adalah seorang pembaca dan ulama Saudi keturunan Arakan Rohingya, Imam Masjid Nabi antara tahun 1990 dan 1997 serta selama shalat Ramadan tahun 2015, serta anggota fakultas Tafsir di Universitas Islam Madinah. {cite:wikipedia-muhammad-ayyub-ar}{cite:wikipedia-muhammad-ayyub-en}
 
-## Life and imamate
+## Kehidupan dan Imamate
 
-He was born in Mecca in 1952 (1372 AH) to a family from Arakan in Burma whose men were scholars; his father had fled persecution there and worked in Mecca's scribes' market. He memorised the Qur'an in 1965 under Khalil al-Qari and took a doctorate in tafsir from the Islamic University of Madinah, where he taught in the College of the Qur'an and was repeatedly deputed to teach in Pakistan. {cite:wikipedia-muhammad-ayyub-ar}{cite:wikipedia-muhammad-ayyub-en}
+Ia lahir di Mekah pada tahun 1952 (1372 H) dalam keluarga asal Arakan, Burma, yang para prianya adalah ulama; ayahnya melarikan diri dari penganiayaan di sana dan bekerja di pasar juru tulis di Mekah. Ia menghafal Al-Qur'an pada tahun 1965 di bawah bimbingan Khalil al-Qari, meraih gelar PhD dalam penafsiran Al-Qur'an dari Universitas Islam Madinah, mengajar di College of the Qur'an di sana, dan berulang kali dikirim untuk mengajar di Pakistan. {cite:wikipedia-muhammad-ayyub-ar}{cite:wikipedia-muhammad-ayyub-en}
 
-In 1990 he was appointed imam of the Prophet's Mosque, leading there until 1997 and recording the mosque's first complete recitation for its radio station; he returned to lead the Ramadan Tarawih and Tahajjud prayers in 2015. {cite:wikipedia-muhammad-ayyub-en}{cite:wikipedia-muhammad-ayyub-ar}
+Pada tahun 1990, ia diangkat menjadi Imam Masjid Nabi, memimpin shalat di sana hingga tahun 1997, merekam Al-Qur'an lengkap pertama untuk radio masjid, dan kembali memimpin shalat Taraweeh dan Tahajjud selama Ramadan 2015. {cite:wikipedia-muhammad-ayyub-ar}{cite:wikipedia-muhammad-ayyub-en}
 
 ## Death and legacy
 
-He died in Medina on 16 April 2016 (9 Rajab 1437); the funeral prayer was held at the Prophet's Mosque and he was buried in al-Baqi cemetery. {cite:wikipedia-muhammad-ayyub-en}{cite:wikipedia-muhammad-ayyub-ar}{cite:wikidata-muhammad-ayyub}
+Ia meninggal di Madinah pada 16 April 2016 (9 Rajab 1437 H), dan shalat pemakaman diadakan di Masjid Nabi dan dimakamkan di pemakaman Al-Baqi'. {cite:wikipedia-muhammad-ayyub-ar}{cite:wikipedia-muhammad-ayyub-en}{cite:wikidata-muhammad-ayyub}

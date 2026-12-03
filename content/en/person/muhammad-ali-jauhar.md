@@ -2,38 +2,39 @@
 id: person/muhammad-ali-jauhar
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/muhammad-ali-jauhar.md}
 ---
 
-# Muhammad Ali Jauhar
+# Muhammad Ali Jawhar
 
-Mohammad Ali Jauhar (10 December 1878 – 4 January 1931) was an Indian politician, activist, journalist and poet, a co-founder of the All-India Muslim League and of Jamia Millia Islamia, and a leading figure of the Khilafat movement {cite:wikipedia-muhammad-ali-jauhar-en}. He was the younger brother of Shaukat Ali {cite:wikipedia-shaukat-ali-en}.
+Muhammad Ali Johar (10 Desember 1878 – 4 Januari 1931) adalah seorang politikus, aktivis, jurnalis, dan penyair India, salah satu pendiri Liga Muslim India Seluruh dan Universitas Islam Millia, serta salah satu pemimpin paling terkemuka dari Gerakan Khilafa {cite:wikipedia-muhammad-ali-jauhar-en}. Dia adalah adik dari Shawkat Ali {cite:wikipedia-shaukat-ali-en}.
 
-## Early life and education
+## Masa kecil dan pendidikannya
 
-He was born at Rampur in 1878 into a wealthy family with roots in Najibabad; his father Abdul Ali Khan died when he was five, and his mother Abadi Bano Begum, known as Bi Amman, drove her sons' education and their later struggle {cite:wikipedia-muhammad-ali-jauhar-en}. He attended Aligarh Muslim University and Allahabad University, then moved to England in 1898 to study modern history at Lincoln College, Oxford {cite:wikipedia-muhammad-ali-jauhar-en}{cite:wikipedia-muhammad-ali-jauhar-ar}. On his return he served as education director of Rampur state and then in the Baroda civil service, writing for major British and Indian newspapers {cite:wikipedia-muhammad-ali-jauhar-en}.
+Ia lahir di Rampur pada tahun 1878 dalam keluarga kaya yang berasal dari Najibabad; ayahnya, Abdul Ali Khan, meninggal saat ia berusia lima tahun, dan ibunya, Abadi Banu Begum, yang dikenal sebagai Bi Aman, adalah kekuatan pendorong di balik pendidikan dan perjuangan anak-anaknya {cite:wikipedia-muhammad-ali-jauhar-en}. Ia mendaftar di Alikara Islamic University dan Allahabad University, lalu pindah ke Inggris pada tahun 1898 untuk belajar sejarah modern di Lincoln College, Oxford {cite:wikipedia-muhammad-ali-jauhar-en}{cite:wikipedia-muhammad-ali-jauhar-ar}. Setelah kembali, ia bekerja sebagai Direktur Pendidikan di negara bagian Rampur dan kemudian di layanan sipil Baroda, menulis untuk surat kabar utama Inggris dan India {cite:wikipedia-muhammad-ali-jauhar-en}.
 
-## Journalism
+## Pers Beliau
 
-He launched the English weekly The Comrade in Calcutta in 1911, which quickly gained international circulation and influence; moving to Delhi in 1912, he launched the Urdu daily Hamdard in 1913 {cite:wikipedia-muhammad-ali-jauhar-en}. The Urdu biography notes that his prose was read eagerly inside and outside India, and that Hamdard became a byword for fearless expression {cite:wikipedia-muhammad-ali-jauhar-ur}. He worked to expand the Muhammadan Anglo-Oriental College at Aligarh and co-founded Jamia Millia Islamia in 1920 {cite:wikipedia-muhammad-ali-jauhar-en}.
+Ia menerbitkan mingguan berbahasa Inggris 'Comrede' di Calcutta pada tahun 1911, yang dengan cepat meraih popularitas dan pengaruh internasional; ia pindah ke Delhi pada tahun 1912 dan menerbitkan harian Urdu 'Hamdard' pada tahun 1913 {cite:wikipedia-muhammad-ali-jauhar-en}. Biografi Urdu menyebutkan bahwa prosanya dibaca dengan penuh semangat baik di dalam maupun di luar India, dan bahwa 'Hamdard' menjadi peribahasa untuk ekspresi berani {cite:wikipedia-muhammad-ali-jauhar-ur}. Ia bekerja memperluas Perguruan Tinggi Mohammedan Anglo-Timur di Alikra dan berpartisipasi dalam pendirian Universitas Islam Nasional pada tahun 1920 {cite:wikipedia-muhammad-ali-jauhar-en}.
 
-## Khilafat and Congress
+## Khalifah dan Konferensi
 
-He attended the founding meeting of the All-India Muslim League at Dacca in 1906 and served as its president in 1918, remaining active in it until 1928 {cite:wikipedia-muhammad-ali-jauhar-en}. In 1919 he travelled with the League's delegation to England over the future of the Ottoman caliphate; the British rejection of the demands led to the Khilafat committee and movement {cite:wikipedia-muhammad-ali-jauhar-en}. In 1921 he built a broad coalition with Shaukat Ali, Abul Kalam Azad, Hakim Ajmal Khan, Mukhtar Ahmed Ansari and Gandhi; he was arrested and imprisoned for two years for a speech at the Khilafat Conference, and punished again with two and a half years in Karachi central jail {cite:wikipedia-muhammad-ali-jauhar-en}. He was elected president of the Indian National Congress in 1923, but his tenure lasted only a few months amid disagreements over the ending of the Non-Cooperation Movement {cite:wikipedia-muhammad-ali-jauhar-en}.
+Ia menghadiri pertemuan pendirian All India Islamic League di Dhaka pada tahun 1906, menjabat sebagai presiden pada tahun 1918, dan tetap aktif hingga tahun 1928 {cite:wikipedia-muhammad-ali-jauhar-en}. Pada tahun 1919, ia melakukan perjalanan bersama delegasi Liga ke Inggris mengenai masa depan Kekhalifahan Ottoman; penolakan Inggris terhadap tuntutan tersebut menyebabkan pembentukan dan pergerakan komite suksesi {cite:wikipedia-muhammad-ali-jauhar-en}. Pada tahun 1921, ia membentuk koalisi luas dengan Shaukat Ali, Abu Kalam Azad, Hakim Ajmal Khan, Mukhtar Ahmad Ansari, dan Gandhi; ia ditangkap dan dipenjara selama dua tahun karena pidato di Kongres Khilafa, dan kembali dihukum dua setengah tahun di Penjara Pusat Karachi {cite:wikipedia-muhammad-ali-jauhar-en}. Ia terpilih sebagai presiden Indian National Congress pada tahun 1923, namun masa kepresidenannya hanya berlangsung beberapa bulan di tengah perbedaan pendapat mengenai mengakhiri Gerakan Non-Cooperation {cite:wikipedia-muhammad-ali-jauhar-en}.
 
-Disillusioned by the collapse of the Khilafat movement, he restarted Hamdard, left Congress, opposed the Nehru Report and supported Jinnah's Fourteen Points {cite:wikipedia-muhammad-ali-jauhar-en}.
+Runtuhnya Gerakan Khilafat mengecewakannya, sehingga ia menerbitkan ulang 'Hamdard,' meninggalkan konferensi, menentang laporan Nehru, dan mendukung poin-poin Paviliun Empat Belas {cite:wikipedia-muhammad-ali-jauhar-en}.
 
-## London, death and burial
+## London, Kematian dan Pemakamannya
 
-Sick with diabetes and weakened by his imprisonments, he attended the first Round Table Conference in London in 1930; his reported words to the British government were that he would not return to India alive unless the country was set free: "I would prefer to die in a foreign country so long as it is a free country, and if you do not give us freedom in India, you will have to give me a grave here." {cite:wikipedia-muhammad-ali-jauhar-en} He died of a stroke in London on 4 January 1931 and was buried in Jerusalem, in the Khatuniyya Madrasa near the Dome of the Rock, by the choice of his relatives, friends and admirers {cite:wikipedia-muhammad-ali-jauhar-en}{cite:wikipedia-muhammad-ali-jauhar-ur}.
+Ia sakit diabetes dan melemah akibat penjara, sehingga ia menghadiri Konferensi Meja Bundar pertama di London pada tahun 1930; ia mengatakan kepada pemerintah Inggris bahwa ia tidak akan kembali ke India hidup-hidup kecuali ia dibebaskan, lebih memilih mati di negara asing selama negara itu bebas {cite:wikipedia-muhammad-ali-jauhar-en}. Ia meninggal karena stroke di London pada 4 Januari 1931, dan dimakamkan di Yerusalem, di Sekolah Khatuniya dekat Kubah Batu, yang dipilih oleh kerabat, teman, dan pengagumnya {cite:wikipedia-muhammad-ali-jauhar-en}{cite:wikipedia-muhammad-ali-jauhar-ur}.
 
-## Faith, as the sources attest it
+## Sekolah ini sebagaimana dibuktikan oleh sumber-sumber
 
-The articles present a Muslim political leader whose cause was the defence of the caliphate and of India's Muslims: the Arabic article calls him an Indian Muslim leader, politician, journalist and poet {cite:wikipedia-muhammad-ali-jauhar-ar}, and the English and Arabic infoboxes give his religion as Islam {cite:wikipedia-muhammad-ali-jauhar-en}{cite:wikipedia-muhammad-ali-jauhar-ar}; Wikidata gives Islam only {cite:wikidata-muhammad-ali-jauhar}. No source read names a legal school, order or branch for him, and the museum's data record says so.
+Artikel-artikel tersebut menampilkan seorang pemimpin politik Muslim yang tujuannya adalah membela Khalifah dan Muslim India: artikel berbahasa Arab menggambarkannya sebagai pemimpin Muslim India, politisi, jurnalis, dan penyair {cite:wikipedia-muhammad-ali-jauhar-ar}, dan menyediakan infobox untuk artikel berbahasa Inggris dan Arab: Agamanya adalah Islam {cite:wikipedia-muhammad-ali-jauhar-en}{cite:wikipedia-muhammad-ali-jauhar-ar} dan hanya memberikan Wikidata tentang Islam {cite:wikidata-muhammad-ali-jauhar}. Tidak ada sumber yang melek huruf yang menyebutkan sekolah, metode, atau sekte yurisprudensi untuk itu, dan catatan museum secara eksplisit menyatakan hal ini.
 
-He also wrote Urdu poetry under the pen name Jauhar; the Urdu article quotes his ghazals and poems in a mujahid spirit {cite:wikipedia-muhammad-ali-jauhar-ur}. India Post and Pakistan Post both issued commemorative stamps for him in 1978, and universities, colleges and neighbourhoods in India, Pakistan and Bangladesh carry his name {cite:wikipedia-muhammad-ali-jauhar-en}.
+Ia juga menulis puisi Urdu dengan nama 'Jawhar' al-Qalami; artikel dalam bahasa Urdu menyajikan puisi cinta dan puisinya dalam semangat mujahid. {cite:wikipedia-muhammad-ali-jauhar-ur}. India Post dan Pakistan Post menerbitkan perangko peringatan untuknya pada tahun 1978, yang memuat namanya di universitas, perguruan tinggi, dan lingkungan di India, Pakistan, dan Bangladesh {cite:wikipedia-muhammad-ali-jauhar-en}.
 
 ## Sources
 
-- The defined source entities cited above, recorded in `data/source/`.
-- Revisions of this article must be dated, and must name the source that changed each fact.
+- Entitas sumber daya yang didefinisikan di atas, terdaftar di `data/source/`.
+- Revisi artikel ini harus diberi tanggal dan menyebutkan sumber yang mengubah setiap fakta.

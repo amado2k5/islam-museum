@@ -2,15 +2,16 @@
 id: person/muhammad-ibn-abdallah-al-qummi
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/muhammad-ibn-abdallah-al-qummi.md}
 ---
 
 ## Overview
-Muhammad ibn Abdallah al-Qummi, a governor whom al-Mutawakkil appointed over the mines of Egypt, the Qulzum, the road to the Hijaz and the pilgrims of Egypt. {cite:futuh-buldan-maarif-1407}
+Muhammad ibn Abdullah al-Qummi, gubernur yang ditunjuk oleh al-Mutawakkil atas tambang-tambang Mesir, Qilazm, jalur Hejaz, dan para peziarah Mesir. {cite:futuh-buldan-maarif-1407}
 
-## War with the Buja
-Al-Baladhuri says that he fought the Buja with a small number of men. He hung bells on his horses, their camels took fright, and their king was killed. In 241 AH he made peace with his successor on a tribute and an annual payment. He is the commander of [[event/al-qummi-buja-war|al-Qummi's war with the Buja]]. {cite:futuh-buldan-maarif-1407}
+## Perang dengan puja
+Al-Baldhuri mengatakan ia membunuh Puja dengan sejumlah kecil orang. Ia menggantungkan lonceng di kudanya, menakuti unta mereka, dan membunuh raja mereka. Pada tahun 241 H, ia berdamai dengan khalifahnya dengan upeti dan pembayaran tahunan. Ia adalah seorang komandan [[event/al-qummi-buja-war|Perang Puncak Banteng]]. {cite:futuh-buldan-maarif-1407}
 
-In the report of al-Maqrizi he returned to Baghdad with their king, Ali Baba. Then Sa'd the servant appointed him over the Buja and the road to Mecca; he camped at Aswan and died there. {cite:futuh-buldan-maarif-1407}
+Menurut laporan Al-Maqrizi, ia kembali ke Baghdad bersama raja mereka Ali Baba. Kemudian Saad Al-Khadim menunjuknya melewati jalan Buja dan Mekah; ia berkemah di Aswan dan meninggal di sana. {cite:futuh-buldan-maarif-1407}
 
-His approximate date of death (around 843 CE) is derived.
+Perkiraan tanggal kematiannya (sekitar 843 M) diturunkan.

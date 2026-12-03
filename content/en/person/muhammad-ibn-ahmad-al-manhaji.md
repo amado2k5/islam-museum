@@ -2,7 +2,8 @@
 id: person/muhammad-ibn-ahmad-al-manhaji
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/muhammad-ibn-ahmad-al-manhaji.md}
 ---
-## Summary
-Muhammad ibn Ahmad ibn Ali ibn Abd al-Khaliq, Shams al-Din, al-Asyuti then al-Qahiri, a Shafi'i jurist and man of letters, called al-Manhaji. Born in Asyut, he learned the Qur'an by heart under Sa'd al-Din al-Wajiyy, and studied fiqh with al-Zaki al-Maydumi and al-Badr ibn al-Khallal. The dates as printed are 880 to 813 H, given as printed. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13367}
+## Ringkasan
+Muhammad ibn Ahmad ibn Ali ibn Abd al-Khaliq, Shams al-Din, al-Asyuti, kemudian al-Qahiri al-Shafi'i al-Minhaji, seorang ahli hukum dan tokoh sastra, lahir di Assiut, menghafal Al-Quran di bawah bimbingan Sa'd al-Din al-Waji, dan mempelajari fiksi di bawah bimbingan al-Zaki al-Maidumi, Ibn Abd al-Rahim, dan al-Badr ibn al-Khallal. (880-813 H, sebagaimana diterbitkan). {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13367}

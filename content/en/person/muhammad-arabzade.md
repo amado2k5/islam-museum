@@ -2,13 +2,14 @@
 id: person/muhammad-arabzade
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/muhammad-arabzade.md}
 ---
 ## Overview
-Muhammad ibn Muhammad, known as Arabzade, was a Hanafi jurist of Rum (the Ottoman lands) who wrote verse and books in Arabic. Al-Zirikli gives his birth as 919 AH, 1513 CE, and his death as 969 AH, 1562 CE {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 59}.
+Muhammad ibn Muhammad, yang dikenal sebagai Arabzad, adalah seorang ahli hukum Hanafi dari Rum (tanah Ottoman). Ia menulis puisi dan buku dalam bahasa Arab. Al-Zarkali mengumumkan kelahirannya pada tahun 919 H, 1513 M, dan kematiannya pada tahun 969 H, 1562 M {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 59}.
 
 ## Life
-He taught in Bursa and then in Istanbul. The shaykh al-Islam became angry with him, and he was beaten and banished to Bursa for two years; he was then pardoned and restored to teaching {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 59}. He was next appointed judge in Cairo and went to sea; when the ship passed Rhodes some of its passengers drowned, and he was among them {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 59}.
+Ia belajar di Bursa dan kemudian di Istanbul. Sheikh Islam marah padanya, sehingga ia dipukuli dan diasingkan ke Bursa selama dua tahun; kemudian ia diampuni dan kembali mengajar {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 59}. Ia kemudian diangkat sebagai hakim di Kairo dan berlayar; ketika kapal Rhodes lewat, beberapa penumpangnya tenggelam, dan ia termasuk di antara mereka {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 59}.
 
-## Works
-He wrote glosses on several books, among them a gloss on al-Hidaya in law, in manuscript in the library of Ashir, and a gloss on Anwar al-tanzil, in manuscript in Baghdad, of 353 folios {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 59}.
+## Karya
+Ia menulis komentar pada beberapa buku, termasuk komentar tentang panduan hukum, naskah di perpustakaan Asher, dan komentar atas Anwar al-Tanazil, manuskrip di Baghdad, terdiri dari 353 folio {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 59}.

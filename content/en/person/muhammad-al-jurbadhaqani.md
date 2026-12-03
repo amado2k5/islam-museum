@@ -2,12 +2,12 @@
 id: person/muhammad-al-jurbadhaqani
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/muhammad-al-jurbadhaqani.md}
 ---
+## Ringkasan
+Abu Abdullah Muhammad ibn al-Hasan al-Jarbadqani adalah seorang ahli bahasa Shafi'i, tokoh sastra, dan ahli hukum, lahir di Jarbadqan. {cite:mawsuat-a3lam-ulama-adaba p.175}
 
-## Overview
-Abu Abdallah Muhammad ibn al-Hasan al-Jurbadhaqani, a philologist, man of letters and Shafi'i jurist, born in Jurbadhaqan. {cite:mawsuat-a3lam-ulama-adaba p.175}
+Ensiklopedia menyebutkan kelahirannya pada tahun 321 H (sekitar 933 M) dan kematiannya pada 382 H (sekitar 990 M). {cite:mawsuat-a3lam-ulama-adaba p.175}
 
-The encyclopaedia gives his birth as 321 AH (around 933 CE) and his death as 382 AH (around 990 CE). {cite:mawsuat-a3lam-ulama-adaba p.175}
-
-The detail of his teachers and works needs an additional source.
+Rincian tentang guru-gurunya dan klasifikasinya memerlukan sumber tambahan.

@@ -2,10 +2,10 @@
 id: person/muhammad-ibn-sulayman-al-katib
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/muhammad-ibn-sulayman-al-katib.md}
 ---
+## Ringkasan
+Muhammad bin Suleiman Al-Katib dari tanah Mudar di Raqqa. Dia yang membuatnya [[person/ahmad-ibn-tulun|Ahmed bin Tulun]] di Mesir, kemudian ia menolaknya, sehingga ia bergabung dengan Baghdad, menjadi juru tulis militer dan salah satu komandan terbesar [[person/al-muqtafi-billah|Cukup]]. {cite:tarikh-ibn-khaldun-ibar p.1100}
 
-## Overview
-Muhammad ibn Sulayman al-Katib, from the lands of Mudar in Raqqa. [[person/ahmad-ibn-tulun|Ahmad ibn Tulun]] raised him in Egypt and then turned against him, so he went to Baghdad, where he became secretary of the army and one of the greatest commanders of [[person/al-muqtafi-billah|al-Muktafi]]. {cite:tarikh-ibn-khaldun-ibar p.1100}
-
-When the state of the Banu Tulun failed and the Qaramita ravaged Syria, al-Muktafi sent him with the armies. He defeated the Qaramita and captured the lord of al-Shama, then took over Syria and entered Egypt. He defeated [[person/harun-ibn-khumarawayh|Harun ibn Khumarawayh]], shackled the Banu Tulun and sent them to Baghdad. The estates that Ahmad ibn Tulun had built were burned, and Fustat was plundered in 292 AH. In this way he was the one who brought about the change of the Tulunid state ([[event/fall-of-tulunids-292|the fall of the Tulunids]]). {cite:tarikh-ibn-khaldun-ibar p.1100}
+Ketika negara Banu Tulun gagal dan Qarmatian menghancurkan Levant, al-Muktafi mengirimnya bersama pasukannya. Ia mengalahkan Qarmatian dan menangkap penguasa Sham, lalu merebut Levant dan masuk ke Mesir. Ia dikalahkan [[person/harun-ibn-khumarawayh|Harun ibn Khumarawayh]], dan ia mengikat Banu Tulun dan menugaskan mereka ke Baghdad. Benteng yang dibangun oleh Ahmad ibn Tulun dibakar, dan Fustat dijarah pada tahun 292 H. Dengan demikian, dialah yang bertanggung jawab mengubah negara Banu Tulun ([[event/fall-of-tulunids-292|Kejatuhan Orang Tuline]]). {cite:tarikh-ibn-khaldun-ibar p.1100}
