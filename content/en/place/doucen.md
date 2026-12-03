@@ -2,10 +2,20 @@
 id: place/doucen
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ["Devin subagent (prose-gaps place-42), draft translation"]
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps place-42)", model: "Devin", run: devin-place-42, source: "Wikidata Q3037852 and Pleiades 334540; no text in the checked corpus" }
 ---
-## Overview
-Pleiades says only that this is an ancient place cited in the Barrington Atlas, map 34, square D3, under the name «Doucen». {cite:pleiades 334540}
 
-## In the Pleiades gazetteer
-Pleiades, the open gazetteer of ancient places, it lists this place under the title «Doucen» (Pleiades no. 334540), classed as a fort, with activity attested from 30 BCE to 640 CE. It records no separate names. {cite:pleiades 334540}
+## Summary
+Doucen is a town in Algeria; it has no attestation in the medieval Arabic sources checked for this packet, so the page rests on the gazetteer records carried in the museum record.
+
+## Setting and context
+The museum record lists the place as a town in Algeria with approximate coordinates (34.5975, 5.1031) from Wikidata; the fact file is empty — the packet search found "al-Dusan" only once, inside the verb "tadwsunu" meaning to pass over, not the town.
+
+## In the texts
+No medieval Arabic text in the fact file. The Pleiades gazetteer lists the place under number 334540 {cite:pleiades 334540}, and the museum record identifies it with Wikidata item Q3037852 {cite:wikidata Q3037852}.
+
+## Curatorial notes
+- The fact file is entirely empty; no Arabic name or transliteration is documented in the checked sources.
+- The coordinates are a representative point from Wikidata needing human verification.
