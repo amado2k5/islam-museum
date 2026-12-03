@@ -569,3 +569,4 @@ devin-place-7 (train 12, PR 8864)
 - - 2026-12-03 packet devin-object-20: 15 entities; ar/en drafted; fr/es/ur/tr/id translation debt per founder 2-Dec rule (stubs remain in repo).
 - - 2026-12-03 packet devin-object-22: 15 entities; ar/en drafted; fr/es/ur/tr/id translation debt per founder 2-Dec rule (stubs remain in repo).
 - - 2026-12-03 packet devin-object-23: 15 entities; ar/en drafted; fr/es/ur/tr/id translation debt per founder 2-Dec rule (stubs remain in repo).
+- - 2026-12-03 packet devin-place-18: 20 entities, languages ar,en (drafted ar/en; five-language machine translation pending).
