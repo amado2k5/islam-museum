@@ -2,16 +2,17 @@
 id: person/saken-seifullin
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/saken-seifullin.md}
 ---
 ## Summary
 
-# Saken Seifullin
+# resident of Sevolin
 
-Saken Seifullin (born Saduaqas; 15 October 1894 – 25 April 1938) was a Kazakh poet and writer, a pioneer and founder of modern Kazakh literature, and a statesman of the early Soviet Kazakh republics. He was born in a nomadic settlement in Akmolinsk Uezd, in what is today Karaganda Region, studied in a Russian-Kazakh school at the Spassk brass works and at Aqmola, taught Russian at a Muslim madrasa, and in 1913 entered the Omsk teaching seminary, where his first article appeared in the journal Ay Qap.{cite:wikipedia-saken-seifullin-en}{cite:wikipedia-saken-seifullin-ru}
+Sevolin (born Sadoqaqas; October 15, 1894 – April 25, 1938) was a Kazakh poet and writer, a pioneer and founder of modern Kazakh literature, and a statesman in the early Soviet republics of Kazakhstan. He was born in a Bedouin settlement in the Akmolinsk region, in what is now the Karaganda region, studied at a Russian-Kazakh school in the copper factories in Sabask and Akmola, and studied Russian at an Islamic school. In 1913, he enrolled in the Omsk Educational Institute, where he published his first article in the magazine iKab.{cite:wikipedia-saken-seifullin-en}{cite:wikipedia-saken-seifullin-ru}
 
-In 1914 he helped head the Kazakh youth society Bırlık (Unity) at Omsk and published his first book of poetry, "Past Days"; in 1917 he founded the society Jas Qazaq (Young Kazakh). After the October Revolution he was elected to the Aqmola soviet and appointed people's commissar of education, was admitted to the Communist Party in February 1918, survived arrest by the Whites and Kolchak's "death carriage", and rose to chair the Council of People's Commissars of the Kirghiz ASSR. He founded and first headed the Union of Writers of Kazakhstan.{cite:wikipedia-saken-seifullin-en}{cite:wikipedia-saken-seifullin-ru}
+In 1914, he helped chair the Kazakh Youth Association Birlik (Unity) in Omsk and published his first poetry book titled "Days Past"; in 1917, he founded the Jas Kazakh Association (Kazakh Youth). After the October Revolution, he was elected in the Alkmola Soviet Union and appointed People's Commissar for Education. He was accepted into the Communist Party in February 1918, survived the arrest of the whites and Kolchak's "death carriage," and rose to chair the People's Commissars Council of the Kyrgyz Soviet Autonomous Republic. He founded and first chaired the Union of Writers of Kazakhstan.{cite:wikipedia-saken-seifullin-en}{cite:wikipedia-saken-seifullin-ru}
 
-Seifullin was arrested by the NKVD and executed at Almaty on 25 April 1938, deemed a threat to society and a nationalist; he was posthumously rehabilitated in 1957. Wikidata also carries a stray death value of the year 1939, which is not followed.{cite:wikipedia-saken-seifullin-en}{cite:wikipedia-saken-seifullin-ru}{cite:wikidata-saken-seifullin}
+Sivolin was arrested by the NKVD and executed in Almaty on April 25, 1938, and was considered a threat to society and nationalism; he was rehabilitated after his death in 1957. Wikidata also carries a sporadic death value for 1939, which did not follow.{cite:wikipedia-saken-seifullin-en}{cite:wikipedia-saken-seifullin-ru}{cite:wikidata-saken-seifullin}
 
-On faith, Wikidata gives his religion as Islam in general — a single structured value naming no school — while no article text names a school or affiliation for him: the English article's categories "Kazakhstani Muslims" and "Muslim socialists" are filings, his pre-revolution post teaching Russian at a madrasa is a job, and his party membership is politics, which by itself does not engage the atheist bar — so his faith is recorded as unknown.
+Regarding faith, Wikidata gives his religion as Islam in general — the value of a single organization that does not mention any school — while no article text mentions a school or affiliation: the English article categories "Kazakh Muslims" and "Muslim socialists" are file files, his pre-revolutionary position teaching Russian at a religious school is a job, and his party membership is politics, which itself does not participate in the atheist bar association — so his faith is recorded as unknown.

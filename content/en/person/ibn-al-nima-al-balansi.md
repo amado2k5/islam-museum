@@ -2,10 +2,11 @@
 id: person/ibn-al-nima-al-balansi
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibn-al-nima-al-balansi.md}
 ---
 ## Summary
-Abu'l-Hasan Ibn al-Ni'ma 'Ali b. 'Abdallah b. Khalaf al-Ansari al-Andalusi, then of Valencia — one of the great signs; he transmitted from Abu 'Ali Ibn Sukkara and his tier and led Valencia in iqra', fiqh, hadith and grammar — a scholar, memoriser of fiqh, the tafsirs and the meanings of traditions, foremost in the science of the tongue, eloquent, articulate, scrupulous, revered, gentle — headship of fatwa and iqra' ended with him. {cite:shadharat-dhahab}
+Abu al-Hasan ibn al-Ni'mah Ali ibn Abdullah ibn Khalaf al-Ansari al-Andalusi, who was then from Valencia — one of the great scholars; he was transmitted from Abu Ali ibn Sukra and his class, and led Valencia in recitation, jurisprudence, hadith, and grammar — a scholar and memorizer of jurisprudence, interpretations, and the meanings of traditions, especially linguistics, eloquent, eloquent, precise, respected, and gentle — the leadership of fatwa and recitation ended with him. {cite:shadharat-dhahab}
 
-## Seal of the scholars
-He composed a great commentary on the Sunan of al-Nasa'i reaching the utmost — the last of eastern al-Andalus's scholars; he died in Ramadan 567 in his eighties. {cite:shadharat-dhahab}
+## Scholars sealed
+He wrote a great commentary on Sinan al-Nasa'i until he reached the utmost — the last scholar of Eastern Andalusia; he died in Ramadan in the year 567 at the age of eighties. {cite:shadharat-dhahab}

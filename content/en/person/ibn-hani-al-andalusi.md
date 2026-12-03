@@ -2,11 +2,11 @@
 id: person/ibn-hani-al-andalusi
 lang: en
 source_lang: ar
-translators:
-  - ai:swe-2
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibn-hani-al-andalusi.md}
 ---
 ## Summary
-Abu'l-Qasim Muhammad ibn Hani' al-Azdi al-Andalusi, the famous poet; born and raised in Seville, memorising the verse and lore of the Arabs and attached to Seville's ruler; accused of the philosophers' creed, the king advised him to disappear — he left for the Maghreb, met Jawhar the Commander and praised him, then travelled on to Ja'far and Yahya, the sons of 'Ali, at al-Masila. {cite:wafayat-ayan}
+Abu al-Qasim Muhammad ibn Hani al-Azdi al-Andalusi, the famous poet; born and raised in Seville, he memorized Arab poetry and legends and was connected to the ruler of Seville; the king accused him of philosophers' doctrine and advised him to go into hiding—so he left for the Maghreb, met the essence of the leader, praised him, and then traveled to Jaafar and Yahya, sons of Ali, in M'sila. {cite:wafayat-ayan}
 
-## At al-Mu'izz's court
-Word of him reached al-Mu'izz ibn al-Mansur al-'Ubaydi, who summoned and favoured him; he escorted him toward Egypt, then turned back for his family, stopped at Barqa, and was killed there; his panegyrics on al-Mu'izz are many and fine. {cite:wafayat-ayan}
+## In the court of goats
+News about him reached Al-Mu'izz ibn Al-Mansur Al-Ubaidi, who summoned him and favored him; he accompanied him to Egypt, then returned to his family, stopped in Cyrenaica, and was killed there. His praise for Al-Mu'izz is abundant and beautiful. {cite:wafayat-ayan}

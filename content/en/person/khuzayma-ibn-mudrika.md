@@ -2,15 +2,16 @@
 id: person/khuzayma-ibn-mudrika
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/khuzayma-ibn-mudrika.md}
 ---
 
 ## Summary
-Father of Kinana, Asad, Amr and Awn; from Kinana descend the prophetic Quraysh and Banu Kinana, and from Asad ibn Khuzayma the tribe of Banu Asad ibn Khuzayma {cite:mubarakpuri-raheeq p.48} {cite:tarikh-al-tabari}.
+Kinana's father, Asad, Amr, and Awn; from Kinana descend the prophets, Quraysh, and Banu Kinana, and from Asad bin Khuzaymah comes the tribe of Banu Asad bin Khuzaymah. {cite:mubarakpuri-raheeq p.48} {cite:tarikh-al-tabari}.
 
-## His place in the lineage
-His son Kinana is the ancestor at whom the Quraysh genealogies meet; Banu Asad ibn Khuzayma are famous clans for poetry and generosity, and Banu Amr ibn Khuzayma another Qaysi clan {cite:tarikh-al-tabari} {cite:ansab-al-ashraf}.
+## His status in the lineage
+His son Kinana is the ancestor in whom the Qurayshi lineage meets: Banu Asad ibn Khuzaymah, one of the famous tribes for poetry and generosity, and Banu Amr ibn Khuzaymah from the other Qaysiyyah tribe {cite:tarikh-al-tabari} {cite:ansab-al-ashraf}.
 
-## For younger visitors
-Khuzayma ibn Mudrika is one of the Prophet's ancestors in the part of the lineage the genealogists agree on, from Adnan down to Abdullah ibn Abd al-Muttalib.
+## For young visitors
+Khuzaymah ibn Mudrikah is one of the Prophet's ancestors in the part of the lineage agreed upon by genealogists, from Adnan to Abdullah ibn Abd al-Muttalib.
 
