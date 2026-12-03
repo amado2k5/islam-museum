@@ -2,17 +2,17 @@
 id: person/urwa-ibn-abd-al-uzza
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/urwa-ibn-abd-al-uzza.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/urwa-ibn-abd-al-uzza.md}
 ---
 ## Ringkasan
-Dari Banu Adi ibn Ka'b, ia bermigrasi ke Abyssinia dan meninggal di sana. {cite:ibn-hisham-saqqa 4/9}
+Dari Banu Adi ibn Ka'b; ia bermigrasi ke Abyssinia dan meninggal di sana. {cite:ibn-hisham-saqqa 4/9}
 
 ## Dalam bab migran Ethiopia
-Ibn Ishaq menyebutnya di antara Banu 'Adi dari para emigran Abyssinia lainnya,' dan mengatakan bahwa ia meninggal di tanah Abyssinia. {cite:ibn-hisham-saqqa 4/9} Ia menghitungnya sebagai salah satu dari dua yang gugur, dan ia dihitung sebagai 'Uday ibn Nadhlah di antara tujuh yang gugur.' {cite:ibn-hisham-saqqa 4/10}
+Ibn Ishaq menyebutnya di antara Banu Adi di antara "sisa emigran Abyssinia," mengatakan bahwa ia tewas di tanah Abyssinia. {cite:ibn-hisham-saqqa 4/9} Ia menyebutnya lagi di antara para mayat — ia dan 'Adi ibn Nadla di antara tujuh yang meninggal. {cite:ibn-hisham-saqqa 4/10}
 
 ## Suku
-Menurut Ibn Ishaq, ia menelusuri garis keturunannya ke Banu [[group/banu-adi|Adi ibn Ka'b]] {cite:ibn-hisham-saqqa 4/9}
+Menurut Ibn Ishaq, ia termasuk dalam [[group/banu-adi|Bani Uday bin Kaab]] {cite:ibn-hisham-saqqa 4/9}
 
 ## Sumber dan catatan keperawatan
-- Pembacaan mekanis menghilangkan beberapa huruf silsilahnya; ia mengonfirmasi garis keturunan dari gambar halaman hlm. 9 (Abdul Uzza ibn Harthan ibn Awf ibn Ubayd ibn Uwaij).
+- OCR menghapus beberapa huruf dari garis keturunannya; garis keturunan tersebut ditetapkan dari gambar di halaman 9 (Abdul Azza bin Harthan bin Awf bin Ubayd bin Uwaij).

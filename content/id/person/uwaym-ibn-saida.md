@@ -2,12 +2,22 @@
 id: person/uwaym-ibn-saida
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/uwaym-ibn-saida.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/uwaym-ibn-saida.md}
 ---
 
 ## Ringkasan
-Di antara para Ansar, Abu Bakr, Umar, dan Abu Ubaidah bertemu dalam perjalanan ke Saqifa dengan Ma'n ibn 'Adi, dan mereka menyebutkan kepada mereka apa yang telah disepakati oleh umat; inilah yang diungkapkan Ibn Ishaq tentang ayat tentang orang yang suka menyucikan diri, dan Nabi berkata tentang itu: 'Yang unggul di antara mereka.' {cite:ibn-hisham-saqqa 4/307} Lihat [[event/saqifa|Saqifah]].
+من الأنصار؛ لقي أبا بكر وعمر وأبا عبيدة في طريقهم إلى السقيفة مع معن بن عدي، فذكرا لهم ما اجتمع عليه القوم؛ وهو الذي نزل فيه عند ابن إسحاق قوله تعالى في رجال يحبون أن يتطهروا، والنبي قال فيه: نعم المرء منهم. {cite:ibn-hisham-saqqa 4/307} انظر [[event/saqifa|السقيفة]].
 
 ## Tanda Baru
-- Ini diceritakan oleh Ibn Ishaq dari Al-Zuhri dari Urwah ibn Al-Zubayr. {cite:ibn-hisham-saqqa 4/307}
+- يروي ذلك ابن إسحاق عن الزهري عن عروة بن الزبير. {cite:ibn-hisham-saqqa 4/307}
+
+## عند ابن الأثير: «أسد الغابة»
+
+يذكر ابن الأثير نسبه عويم بن ساعدة بن عائش بن قيس بن النعمان بن زيد بن أمية بن مالك بن عوف بن عمرو بن عوف بن مالك بن الأوس الأنصاري الأوسي. {cite:usd-ghaba vol. 4 p. 15} وينقل عن [[person/ibn-ishaq|ابن إسحاق]] أنه عويم بن ساعدة بن صلعجة، من بلي بن عمرو بن الحاف بن قضاعة، حليف لبني أمية بن زيد، وعن ابن الكلبي أن أصله من بلي. {cite:usd-ghaba vol. 4 p. 15} ويرى ابن الأثير أن قول ابن منده «عويم بن ساعدة بن حابس» تصحيف وأن الصواب «عائش». {cite:usd-ghaba vol. 4 p. 16}
+
+ويقول إنه شهد العقبتين جميعًا في قول [[person/al-waqidi|الواقدي]]، وقال غيره إنه شهد [[event/second-pledge-of-aqaba|العقبة الثانية]] مع السبعين، وروى العدوي عن ابن القداح أنه شهد العقبات الثلاث، وهي عنده الأولى لثمانية والثانية لاثني عشر والثالثة لسبعين. {cite:usd-ghaba vol. 4 p. 15-16} وآخى النبي بينه وبين [[person/hatib-ibn-abi-baltaa|حاطب بن أبي بلتعة]]، وشهد بدرًا وأحدًا والخندق والمشاهد كلها. {cite:usd-ghaba vol. 4 p. 16}
+
+ويسوق حديثًا يُروى من طريقه أن النبي أتى أهل [[building/masjid-quba|مسجد قباء]] فقال إن الله أحسن الثناء عليهم في الطهور، وسألهم عنه، فقالوا إن لهم جيرانًا من اليهود كانوا يغسلون أدبارهم من الغائط، ففعلوا مثلهم. {cite:usd-ghaba vol. 4 p. 16}
+
+وينقل عن أبي عمر أنه توفي في حياة النبي، وقيل مات في خلافة [[person/umar-ibn-al-khattab|عمر بن الخطاب]] وهو ابن خمس أو ست وستين سنة، ويصحّح ابن الأثير هذا القول الثاني لأن له أثرًا في بيعة أبي بكر الصديق. {cite:usd-ghaba vol. 4 p. 16} وتروي ابنته عبيدة أن عمر وقف على قبره فقال إنه لا يستطيع أحد من أهل الأرض أن يقول إنه خير من صاحب هذا القبر، وإن النبي ما نصب راية إلا وعويم تحت ظلها. {cite:usd-ghaba vol. 4 p. 16}

@@ -2,17 +2,17 @@
 id: person/wahb-ibn-masarra
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/wahb-ibn-masarra.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/wahb-ibn-masarra.md}
 ---
 ## Ringkasan
-Wahb ibn Masarrah ibn Mufarrij ibn Hakim, Abu al-Hazm, adalah seorang ahli hukum Maliki dari al-Andalus, yang dikaitkan dengan Wadi al-Hijarah. Ia adalah seorang ahli hukum, ulama hadis, penghafal, dan ulama para narator. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6457}
+وهب بن مسارة، أبو الحازم، كان فقها المالكي في الأندلس، سمي على اسم وادي الجراحة، وهي مدينة هناك. كان فقها، وناقلا للحديث، وحفيزا، وخبيرا في نقل الأحاديث. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6457}
 
 ## Guru dan muridnya
-Ia mendengar di Cordoba dari Ibn Waddah, Ubayd Allah, Ahmad ibn Ibrahim al-Fardi, Ahmad ibn Khalid, Muhammad ibn Qasim, Qasim ibn Asbagh, dan lainnya. Abu Muhammad al-Qulay'i, Abd al-Rahim ibn al-'Ajwuz, dan lainnya menceritakan darinya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6457}
+في قرطبة سمع من ابن وضح، وعبيد الله، وأحمد بن إبراهيم الفرادي، وأحمد بن خالد، ومحمد بن قاسم، وقاسم بن عسباغ، وغيرهم. نقل منه أبو محمد القليعي وعبد الرحيم بن العجوز. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6457}
 
-## Statusnya
-Ibn Farhun menggambarkannya sebagai Imam yang dapat dipercaya dan dapat dipercaya, dan ia datang kepadanya selama hidupnya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6457}
+## الوضع
+وصفه ابن فرهون بأنه إمام موثوق وجدير بالثقة، وفي حياته كان الناس يسافرون إليه للعلم. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6457}
 
-## Diklasifikasikan dan Meninggal
-Di antara karyanya adalah "Sunnah, Penegasan Takdir, dan Penglihatan." Buku ini mengonfirmasi kematiannya pada tahun 346 H. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6457}
+## العمل والوفاة
+عمله المدرج هو «السنة وتأكيد القدر والرؤية». يذكر الكتاب وفاته في عام 346 ه. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6457}

@@ -2,14 +2,14 @@
 id: person/umara-al-yamani
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/umara-al-yamani.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/umara-al-yamani.md}
 ---
-## Ringkasan
-Amara ibn Abi al-Hasan al-Yamani adalah seorang penyair yang tinggal di Mesir dan disalibkan [[person/salah-al-din-yusuf-ibn-ayyub|oleh Salah al-Din]] pada tanggal kedua Ramadan tahun 569 H. {cite:kamil-ibn-al-athir p.52-54}
+## Ikhtisar
+Amara ibn Abi al-Hasan al-Yamani adalah seorang penyair yang tinggal di Mesir. [[person/salah-al-din-yusuf-ibn-ayyub|Salah al-Din]] Penyalibannya pada tanggal kedua Ramadan tahun 569 H {cite:kamil-ibn-al-athir p.52-54}.
 
 ## Penyebutan Yaman
-Ibn al-Athir menceritakan bahwa ia murah hati kepada Turanshah untuk mengunjungi Yaman dan menceritakan tanah itu kepadanya, yang semakin meningkatkan keinginannya akan tanah itu. {cite:kamil-ibn-al-athir p.52-54}
+Ibn al-Athir menceritakan bahwa ia memberikan kesan baik pada Turanshah, karena ia menggambarkan tanah Yaman kepadanya, yang semakin meningkatkan keinginannya akan hal itu {cite:kamil-ibn-al-athir p.52-54}.
 
-## Konspirasi
-Ia menjadi salah satu pilar konspirasi untuk mengembalikan negara Alawi, di mana diputuskan untuk memanggil bangsa Franka. Zain al-Din Ali ibn Naja mengungkapkannya kepada Salah al-Din, yang menangkap dan menyalibkan para pemimpin, dan ia termasuk di antara mereka. Lihat [[event/fatimid-restoration-plot-569|konspirasi untuk mengembalikan negara Alawit]]. {cite:kamil-ibn-al-athir p.52-54}
+## Cerita
+Ia menjadi salah satu pilar konspirasi untuk mengembalikan negara Alid, di mana diputuskan untuk memanggil bangsa Frank. Zain al-Din Ali ibn Naja mengungkapkan hal ini kepada Salah al-Din, yang kemudian menangkap dan menyalibkan para pemimpin, termasuk Amra. Lihat [[event/fatimid-restoration-plot-569|Konspirasi untuk mengembalikan negara Fatimiyah]] {cite:kamil-ibn-al-athir p.52-54}.
