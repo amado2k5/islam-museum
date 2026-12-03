@@ -1,8 +1,11 @@
 id: person/abu-hamid-al-marwarudhi
 class: person
+aliases: [person/abu-hamid-al-marwazi]   # Ibn Khallikan: the nisba to Marwarrudh is al-Marwarrudhi and also al-Marwazi, one man (d. 362 AH) filed twice; merged 3 Dec 2026 on a research decision (the same man filed twice), the old id still resolves
 label: { ar: "القاضي أبو حامد المروروذي أحمد بن عامر بن بشر", en: "Qadi Abu Hamid al-Marwarudhi, Ahmad ibn Amir ibn Bishr", fr: "Le cadi Abu Hamid al-Marwarudhi, Ahmad ibn Amir ibn Bishr", es: "Qadi Abu Hamid al-Marwarudhi, Ahmad ibn Amir ibn Bishr", ur: "قادی ابو حامد المروضی، احمد بن عامر بن بشر" }
 names:
   - { kind: full, lang: ar, value: "أبو حامد أحمد بن عامر بن بشر المروروذي" }
+  - { kind: alternate, lang: ar, value: "أبو حامد المروزي" }
+  - { kind: alternate, lang: en, value: "Abu Hamid al-Marwazi" }
 gender: male
 roles: [jurist, scholar]
 traditions: [sunni]
@@ -21,7 +24,7 @@ relations:
   - { type: died_in, target: place/marw-al-rudh, note: "al-Zirikli, al-A'lam vol. 1 p. 142: died in his home town, to which his nisba refers.", sources: [source/al-aalam], confidence: medium }
   - { type: lived_in, target: place/basra, note: "From text: settled in Basra", sources: [source/tabaqat-fuqaha-abbas-1981] }
   - { type: student_of, target: person/abu-ishaq-ibrahim-al-marwazi, role: "صاحب أبي إسحاق المروزي ⁦(PDF ص60)⁩", sources: [source/tabaqat-fuqaha-abbas-1981] }
-sources: [source/tabaqat-fuqaha-abbas-1981, source/wafayat-ayan, source/al-aalam, source/shadharat-dhahab]
+sources: [source/tabaqat-fuqaha-abbas-1981, source/wafayat-ayan, source/al-aalam, source/shadharat-dhahab, source/wikidata]
 provenance:
   layer: "own-research"
   source: "طبقات الفقهاء ⁦(تحقيق إحسان عباس)⁩ PDF ص59–61"
@@ -37,3 +40,7 @@ occupations:
     status: historical
     note: "bootstrap from roles, 1 Nov 2026 merge map; dates, places and kind to be read in the Phase 3 sweep"
     sources: [source/tabaqat-fuqaha-abbas-1981]
+regions: [persia-central-asia]
+periods: [period/abbasid-fragmentation]
+external_ids:
+  wikidata: Q12192865

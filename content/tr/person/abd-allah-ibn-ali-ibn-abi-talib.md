@@ -8,6 +8,4 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 ## Özet
 
-Bir yoldaş, İbn Ali bin Abi Talib.
-
-{cite:al-aalam}
+Ali bin Ebu Talib'in oğlu. Müzede onu sahabi yapan bir kaynak kayıtlı değildir; bu yüzden bir kaynak tam okunana kadar burada sahabeler arasında sayılmaz.

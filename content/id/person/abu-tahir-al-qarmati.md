@@ -6,7 +6,7 @@ translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/abu-tahir-al-qarmati.md}
 ---
 ## Ringkasan
-Abu Tahir Sulayman al-Qarmati, putra [[person/abu-said-al-qarmati|Abi Sa'id al-Qarmati]], terkenal karena serangannya terhadap para peziarah di Mekah dan pertahanannya atas Batu Hitam. {cite:tarikh-khulafa-minhaj-1434 p.592-593}
+Abu Tahir Sulayman al-Qarmati, putra [[person/abu-said-al-jannabi|Abi Sa'id al-Qarmati]], terkenal karena serangannya terhadap para peziarah di Mekah dan pertahanannya atas Batu Hitam. {cite:tarikh-khulafa-minhaj-1434 p.592-593}
 
 ## Serangan ke Mekah
 Al-Suyuti menyebutkan bahwa ia menyerang karavan peziarah di Masjid Suci pada hari Tarwiyyah tahun ketujuh belas, membunuh para peziarah dan melemparkan mayat ke Zamzam. Ia memecahkan Batu Hitam dengan jarum dan mencabutnya, dan batu itu tetap bersama mereka selama lebih dari dua puluh tahun hingga dipulihkan di bawah kekhalifahan Al-Muti'. {cite:tarikh-khulafa-minhaj-1434 p.592-593}

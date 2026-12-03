@@ -1,15 +1,17 @@
 id: person/abu-ishaq-ibrahim-al-marwazi
 class: person
+aliases: [person/abu-ishaq-al-marwazi]   # the same Shafi'i jurist (d. 340 AH) filed twice; merged 3 Dec 2026 on a research decision (the same man filed twice), the old id still resolves
 label: { ar: "أبو إسحاق المروزي إبراهيم بن أحمد", en: "Abu Ishaq Ibrahim ibn Ahmad al-Marwazi", fr: "Abu Ishaq Ibrahim ibn Ahmad al-Marwazi", es: "Abu Ishaq Ibrahim ibn Ahmad al-Marwazi", ur: "ابو اسحاق ابراہیم بن احمد المروازی" }
 names:
   - { kind: full, lang: ar, value: "أبو إسحاق إبراهيم بن أحمد المروزي" }
 gender: male
 roles: [jurist, scholar]
 traditions: [sunni]
-died: { hijri: "0340", edtf: "0951~", calendar: julian, precision: year, status: tradition, derived: true, note: "الشيرازي: مات بمصر سنة 340هـ ⁦(PDF ص59)⁩؛ يذكر الشيرازي أن «المختصر» المشروح هو مختصر المزني ⁦(حاشية 4)⁩.", sources: [source/tabaqat-fuqaha-abbas-1981] }
+died: { hijri: "0340", edtf: "0951~", calendar: julian, precision: year, status: tradition, derived: true, note: "الشيرازي: مات بمصر سنة 340هـ ⁦(PDF ص59)⁩؛ يذكر الشيرازي أن «المختصر» المشروح هو مختصر المزني ⁦(حاشية 4)⁩.", sources: [source/tabaqat-fuqaha-abbas-1981, source/wafayat-ayan] }
+born: { edtf: "883", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Shirazi, Tabaqat al-Fuqaha; al-Dhahabi, Siyar (carried from the merged record)." }
 summary:
   ar: "أبو إسحاق إبراهيم بن أحمد المروزي، صاحب أبي العباس ابن سريج. انتهت إليه الرياسة في العلم ببغداد، وشرح «المختصر» {cite:tabaqat-fuqaha-abbas-1981 p. 59}، وصنّف الأصول، وأخذ عنه الأئمة، وانتشر الفقه عن أصحابه في البلاد، وخرج إلى مصر ومات بها سنة أربعين وثلاثمائة {cite:tabaqat-fuqaha-abbas-1981 p. 59}."
-  en: "Abu Ishaq Ibrahim ibn Ahmad al-Marwazi, companion of Abu l-Abbas Ibn Surayj. Leadership in learning at Baghdad came to him; he commented on the Mukhtasar {cite:tabaqat-fuqaha-abbas-1981 p. 59}, wrote on usul, and the imams took from him, while fiqh spread from his companions through the lands; he went to Egypt and died there in the year 340 {cite:tabaqat-fuqaha-abbas-1981 p. 59}."
+  en: "Abu Ishaq Ibrahim ibn Ahmad ibn Ishaq al-Marwazi, imam of his age in fatwa and teaching, buried near the tomb of al-Shafi'i in Egypt {cite:wafayat-ayan vol. 1 p. 27}; companion of Abu l-Abbas Ibn Surayj. Leadership in learning at Baghdad came to him; he commented on the Mukhtasar {cite:tabaqat-fuqaha-abbas-1981 p. 59}, wrote on usul, and the imams took from him, while fiqh spread from his companions through the lands; he went to Egypt and died there in the year 340 {cite:tabaqat-fuqaha-abbas-1981 p. 59}."
   fr: "Abu Ishaq Ibrahim ibn Ahmad al-Marwazi, compagnon d'Abu l-Abbas Ibn Surayj. La direction du savoir à Bagdad lui revint ; il commenta le Mukhtasar {cite:tabaqat-fuqaha-abbas-1981 p. 59}, écrivit sur les usul, et les imams prirent de lui, tandis que le fiqh se répandit par ses compagnons à travers les pays ; il alla en Égypte et y mourut en l'an 340 {cite:tabaqat-fuqaha-abbas-1981 p. 59}."
   es: "Abu Ishaq Ibrahim ibn Ahmad al-Marwazi, compañero de Abu l-Abbas Ibn Surayj. El liderazgo en el saber en Bagdad recayó sobre él; comentó sobre el Mukhtasar {cite:tabaqat-fuqaha-abbas-1981 p. 59}, escribió sobre usul, y los imanes aprendieron de él, mientras que el fiqh se extendió por todas las tierras a través de sus compañeros; fue a Egipto y murió allí en el año 340 {cite:tabaqat-fuqaha-abbas-1981 p. 59}."
   ur: "ابو اسحاق ابراہیم بن احمد المروازی، ابو العباس ابن سریج کے ساتھی۔ بغداد میں علم کی قیادت اس کے پاس آئی۔ انہوں نے مختار نامہ پر تبصرہ کیا {cite:tabaqat-fuqaha-abbas-1981 p. 59}، اصول پر لکھا، اور ائمہ نے اس سے لیا، جب کہ فقہ اپنے اصحاب سے زمینوں میں پھیلی۔ وہ مصر گئے اور وہاں سن 340 میں وفات پائی۔ 59}۔"
@@ -19,7 +21,14 @@ wings: [people]
 relations:
   - { type: traveled_to, target: place/misr, note: "From text: went to Egypt", sources: [source/tabaqat-fuqaha-abbas-1981] }
   - { type: student_of, target: person/ahmad-ibn-umar-ibn-surayj, role: "صاحب أبي العباس ابن سريج ⁦(PDF ص59)⁩", sources: [source/tabaqat-fuqaha-abbas-1981] }
-sources: [source/tabaqat-fuqaha-abbas-1981, source/wafayat-ayan, source/shadharat-dhahab]
+  - { type: lived_in, target: place/baghdad, note: "Ibn Khallikan, Wafayat al-A'yan vol. 1 p. 27: stayed a long time in Baghdad teaching and giving opinions.", sources: [source/wafayat-ayan], confidence: high }
+  - { type: died_in, target: place/misr, note: "Ibn Khallikan, Wafayat al-A'yan vol. 1 p. 27: he went to Egypt late in life and died there, buried near the tomb of al-Shafi'i.", sources: [source/wafayat-ayan] }
+  - { type: lived_in, target: place/merv, note: "Place association from the person's nisba (al-Marwazi); denotes association, not proven residence.", sources: [source/al-aalam], confidence: low }
+sources: [source/tabaqat-fuqaha-abbas-1981, source/al-aalam, source/wafayat-ayan, source/shadharat-dhahab, source/wikidata]
+regions: [persia-central-asia]
+periods: [period/abbasid-fragmentation]
+external_ids:
+  wikidata: Q12177689
 provenance:
   layer: "own-research"
   source: "طبقات الفقهاء ⁦(تحقيق إحسان عباس)⁩ PDF ص59–61"

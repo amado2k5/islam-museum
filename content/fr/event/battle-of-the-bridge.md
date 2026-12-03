@@ -15,7 +15,7 @@ La bataille du Pont, appelée aussi « la journée de Qass al-Natif », fut livr
 ## Le déroulement de la bataille
 Abu Ubayd ordonna de construire le pont, et les gens de Baniqya l'aidèrent. Puis les musulmans traversèrent et rencontrèrent Dhu al-Hajib avec quatre mille hommes cuirassés, avec un éléphant ou davantage. Ils combattirent avec un grand acharnement, et les musulmans reçurent de nombreuses blessures. {cite:futuh-buldan-maarif-1407 p.351-352}
 
-[[person/salit-ibn-qays|Sulayt ibn Qays]] rappela à Abu Ubayd qu'il lui avait interdit de couper le pont, et il combattit jusqu'à être tué. Puis Abu Ubayd frappa la trompe de l'éléphant, et [[person/abu-muhjan-al-thaqafi|Abu Mihjan al-Thaqafi]] frappa sa jambe, et Abu Ubayd fut tué. On dit que l'éléphant s'agenouilla sur lui. {cite:futuh-buldan-maarif-1407 p.351-352}
+[[person/salit-ibn-qays|Sulayt ibn Qays]] rappela à Abu Ubayd qu'il lui avait interdit de couper le pont, et il combattit jusqu'à être tué. Puis Abu Ubayd frappa la trompe de l'éléphant, et [[person/abu-mihjan-al-thaqafi|Abu Mihjan al-Thaqafi]] frappa sa jambe, et Abu Ubayd fut tué. On dit que l'éléphant s'agenouilla sur lui. {cite:futuh-buldan-maarif-1407 p.351-352}
 
 ## Après sa mort
 Son frère al-Hakam prit la bannière et fut tué, puis son fils Jabr fut tué. Puis [[person/al-muthanna-ibn-haritha|al-Muthanna ibn Haritha]] la prit un moment et se retira avec les gens. {cite:futuh-buldan-maarif-1407 p.351-352}

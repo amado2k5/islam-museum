@@ -11,7 +11,7 @@ Köprü Günü, aynı zamanda "Qas al-Natif Günü" olarak da adlandırılır, [
 ## Muharebenin Seyri
 Ebu Ubaid köprünün inşasını emretti ve Banqiya halkı ona yardım etti. Sonra Müslümanlar geçti ve Dhu al-Hacib'i dört bin veya daha fazla ağır silahlı fil ile şiddetle savaşırken buldular ve Müslümanlar sık sık yaralandı. {cite:futuh-buldan-maarif-1407 p.351-352}
 
-[[person/salit-ibn-qays|Sulayt bin Kays]], Ebu Übeyid'e köprüyü kesmesini yasakladığını ve öldürülene kadar savaştığını söyledi. Sonra Ebu Ubeyd filin hortumuna vurdu ve [[person/abu-muhjan-al-thaqafi|Ebu Mühen el-Tekafi]] filin bacağına vurdu, Ebu Übeyid'i öldürdü. Filin fil tarafından kutsandığı söylenir. {cite:futuh-buldan-maarif-1407 p.351-352}
+[[person/salit-ibn-qays|Sulayt bin Kays]], Ebu Übeyid'e köprüyü kesmesini yasakladığını ve öldürülene kadar savaştığını söyledi. Sonra Ebu Ubeyd filin hortumuna vurdu ve [[person/abu-mihjan-al-thaqafi|Ebu Mühen el-Tekafi]] filin bacağına vurdu, Ebu Übeyid'i öldürdü. Filin fil tarafından kutsandığı söylenir. {cite:futuh-buldan-maarif-1407 p.351-352}
 
 ## Ölümünden sonra
 General kardeşi Al-Hakam'ı aldı ve öldürüldü, ardından oğlu Jabr öldürüldü. Sonra [[person/al-muthanna-ibn-haritha|Al-Muthanna ibn Haritha onu]] bir saat boyunca yakaladı ve halkla birlikte gitti. {cite:futuh-buldan-maarif-1407 p.351-352}

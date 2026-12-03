@@ -16,7 +16,7 @@ regions: [arabia]
 date:
   start: { edtf: "0899~", hijri: "0286", calendar: julian, precision: year, status: tradition, derived: true, note: "286؛ التحويل مشتق {cite:tarikh-khulafa-minhaj-1434 p. 575}." }
 relations:
-  - { type: had_participant, target: person/abu-said-al-qarmati, role: "الخارج", sources: [source/tarikh-khulafa-minhaj-1434] }
+  - { type: had_participant, target: person/abu-said-al-jannabi, role: "الخارج", sources: [source/tarikh-khulafa-minhaj-1434] }
   - { type: during_reign, target: person/al-mutadid, sources: [source/tarikh-khulafa-minhaj-1434] }
 provenance:
   layer: own-research

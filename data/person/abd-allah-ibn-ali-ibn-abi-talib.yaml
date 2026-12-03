@@ -1,12 +1,11 @@
 id: person/abd-allah-ibn-ali-ibn-abi-talib
 class: person
 label:
-  ar: "عبد الله بن علي بن أبي طالب"
-  en: "Abd Allah ibn Ali ibn Abi Talib"
-  fr: "Abd Allah ibn Ali ibn Abi Talib"
-  ur: "عبد الله بن علي بن أبي طالب"
-  es: "Abd Allah ibn Ali ibn Abi Talib"
-roles: [companion]
+  ar: "ابن علي بن أبي طالب. لا يسجّل المتحف له صحبةً، فلا مصدر في بياناته يثبتها."
+  en: "A son of Ali ibn Abi Talib. No source in the museum records him as a Companion."
+  fr: "Fils d'Ali ibn Abi Talib. Aucune source du musée n'en fait un Compagnon."
+  ur: "علی بن ابی طالب کے بیٹے۔ عجائب گھر کے کسی ماخذ میں انہیں صحابی درج نہیں کیا گیا۔"
+  es: "Hijo de Ali ibn Abi Talib. Ninguna fuente del museo lo registra como Compañero."
 gender: male
 summary:
   ar: "صحابي، ابن علي بن أبي طالب."
@@ -14,8 +13,8 @@ summary:
   fr: "Compagnon, fils d'Ali ibn Abi Talib."
   ur: "صحابی، علی بن ابی طالب کے فرزند۔"
   es: "Un Compañero, hijo de Ali ibn Abi Talib."
-  tr: "Peygamberin sahabelerinden biri, Ali ibn Abi Talib'in oğlu."
-  id: "Seorang sahabat Nabi, putra Ali bin Abi Talib."
+  tr: "Ali bin Ebu Talib'in oğlu. Müzedeki hiçbir kaynak onu sahabi olarak kaydetmez."
+  id: "Putra Ali bin Abi Thalib. Tidak ada sumber di museum yang mencatatnya sebagai Sahabat."
 wings: [people]
 regions: [arabia]
 periods: [period/umayyad]
@@ -23,7 +22,6 @@ sources: [source/al-aalam]
 died: { edtf: "680", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Maqatil al-Talibiyyin (al-Isfahani: killed at Karbala 61 AH) Agrees with Wikidata Q5670300 (P570, a statement without a reference), item revision 2540862807, read on 13 November 2026.", sources: [source/wikidata] }
 relations:
  - { type: lived_in, target: place/jazirat-al-arab, note: "Only the record-level region (arabia) is attested; broad-region edge flagged for review.", sources: [source/al-aalam], confidence: low }
- - { type: member_of, target: group/sahaba, sources: [source/al-aalam]}
 external_ids:
   wikidata: Q5670300
 provenance:

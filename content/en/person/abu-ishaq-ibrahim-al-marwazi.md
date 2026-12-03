@@ -16,7 +16,6 @@ He went to Egypt and died there in 340 AH; the Gregorian conversion is derived. 
 
 ## Notes for researchers
 - His date of birth requires an additional source.
-- This page and the page of [[person/abu-ishaq-al-marwazi|Abu Ishaq al-Marwazi]] concern the same man and have been left separate.
 
 ## In Ibn Khallikan: Wafayat al-A'yan
 Ibn Khallikan names him Abu Ishaq Ibrahim ibn Ahmad ibn Ishaq al-Marwazi, the Shafi'i jurist, imam of his age in legal opinion and teaching; he says he took fiqh from Abu al-Abbas ibn Surayj and excelled in it, that leadership in Iraq passed to him after Ibn Surayj, and that he wrote many books and a commentary on al-Muzani's Mukhtasar. {cite:wafayat-ayan vol. 1 p. 27} He stayed a long time in Baghdad teaching and giving opinions, many students came out of his circle, and the Darb al-Marwazi in Baghdad is named after him. {cite:wafayat-ayan vol. 1 p. 27} Late in life he went to Egypt and died there when nine nights of Rajab had passed in 340 AH, and was buried near the tomb of Imam al-Shafi'i; another report says he died after the evening prayer on the night of Saturday, when eleven nights of Rajab had passed, of that year. {cite:wafayat-ayan vol. 1 p. 27}

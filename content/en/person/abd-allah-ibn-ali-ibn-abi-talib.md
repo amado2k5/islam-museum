@@ -13,6 +13,4 @@ provenance:
 ---
 ## Summary
 
-A Companion, a son of Ali ibn Abi Talib.
-
-{cite:al-aalam}
+A son of Ali ibn Abi Talib. The museum records no source that makes him a Companion, so he is not listed among the Companions here until a source is read in full.

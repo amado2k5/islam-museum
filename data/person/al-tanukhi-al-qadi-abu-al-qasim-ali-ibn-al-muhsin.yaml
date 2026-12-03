@@ -1,5 +1,6 @@
 id: person/al-tanukhi-al-qadi-abu-al-qasim-ali-ibn-al-muhsin
 class: person
+aliases: [person/ali-ibn-al-muhsin-al-tanukhi]   # the same judge, son of Abu Ali al-Muhassin; filed twice (the twin had 1048 CE), merged 3 Dec 2026 on a research decision (the same man filed twice), the old id still resolves
 label: { ar: "التنوخي القاضي أبو القاسم علي بن المحسن", en: "al-Tanukhi al-Qadi Abu al-Qasim Ali ibn al-Muhsin", fr: "al-Tanukhi al-Qadi Abu al-Qasim Ali ibn al-Muhsin", es: "al-Tanukhi al-Qadi Abu al-Qasim Ali ibn al-Muhsin", ur: "التنوخی القادی ابو القاسم علی ابن المحسن" }
 names:
   - { kind: full, lang: ar, value: "أبو القاسم علي بن المحسن التنوخي" }
@@ -9,15 +10,15 @@ gender: male
 roles: [jurist]
 traditions: [sunni]
 born: { edtf: "0975", hijri: "0365", calendar: julian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
-died: { edtf: "1081", hijri: "0474", calendar: julian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
+died: { edtf: "1055", hijri: "0447", calendar: julian, precision: year, status: tradition, derived: true, note: "Ibn Khallikan, Wafayat al-A'yan vol. 4 p. 161: died on the first of Muharram 447 AH, born in mid-Sha'ban 365 AH at Basra; al-Zirikli, al-A'lam vol. 4 p. 322, gives 355-447. The encyclopedia's 474 AH is a transposition of 447.", sources: [source/wafayat-ayan, source/al-aalam, source/mawsuat-a3lam-ulama-adaba] }
 summary:
-  ar: "القاضي أبو القاسم علي بن المحسن التنوخي، صحب أبا العلاء المعري وأخذ عنه كثيراً، وتوفي سنة 474هـ ⁦(1081م)⁩."
-  en: "Judge Abu al-Qasim Ali ibn al-Muhsin al-Tanukhi, companion and pupil of Abu al-Ala al-Ma'arri; died 474 AH (1081 CE)."
-  fr: "Juge Abu al-Qasim Ali ibn al-Muhsin al-Tanukhi, compagnon et élève d'Abu al-Ala al-Ma'arri ; décédé 474 de l’hégire (1081 de notre ère)."
-  es: "el juez Abu al-Qasim Ali ibn al-Muhsin al-Tanukhi, compañero y alumno de Abu al-Ala al-Ma'arri; murió en 474 d. H. (1081 d. C.)."
-  ur: "جج ابو القاسم علی ابن المحسن التنوخی، ابو العلا المعری کے ساتھی اور شاگرد؛ وفات 474ھ ⁦(1081ء)⁩۔"
-  tr: "Hakim Ebu el-Kasım Ali bin el-Muhsin el-Tanukhi, Ebu el-Ala' el-Ma'arri'ye eşlik etti ve ondan çok şey öğrendi, ardından 474 Hicri yılında (1081 M) öldü."
-  id: "Hakim Abu al-Qasim Ali ibn al-Muhsin al-Tanukhi menemani Abu al-Ala' al-Ma'arri dan belajar banyak darinya, serta wafat pada tahun 474 H (1081 M)."
+  ar: "القاضي أبو القاسم علي بن المحسن التنوخي، صحب أبا العلاء المعري وأخذ عنه كثيراً، وتوفي سنة 447هـ ⁦(1055م)⁩."
+  en: "Judge Abu al-Qasim Ali ibn al-Muhsin al-Tanukhi, companion and pupil of Abu al-Ala al-Ma'arri; died 447 AH (1055 CE)."
+  fr: "Juge Abu al-Qasim Ali ibn al-Muhsin al-Tanukhi, compagnon et élève d'Abu al-Ala al-Ma'arri ; décédé 447 de l’hégire (1055 de notre ère)."
+  es: "el juez Abu al-Qasim Ali ibn al-Muhsin al-Tanukhi, compañero y alumno de Abu al-Ala al-Ma'arri; murió en 447 d. H. (1055 d. C.)."
+  ur: "جج ابو القاسم علی ابن المحسن التنوخی، ابو العلا المعری کے ساتھی اور شاگرد؛ وفات 447ھ ⁦(1055ء)⁩۔"
+  tr: "Hakim Ebu el-Kasım Ali bin el-Muhsin el-Tanukhi, Ebu el-Ala' el-Ma'arri'ye eşlik etti ve ondan çok şey öğrendi, ardından 447 Hicri yılında (1055 M) öldü."
+  id: "Hakim Abu al-Qasim Ali ibn al-Muhsin al-Tanukhi menemani Abu al-Ala' al-Ma'arri dan belajar banyak darinya, serta wafat pada tahun 447 H (1055 M)."
 wings: [people]
 themes: [literature, development-of-law-theology-institutions]
 periods: [period/buyid-seljuk-fatimid-era]
@@ -26,7 +27,8 @@ story_roles:
   - { role: jurist, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
 relations:
   - { type: traveled_to, target: place/maarrat-al-numan, note: "Companion and pupil of Abu al-Ala al-Ma'arri at Ma'arra.", sources: [source/mawsuat-a3lam-ulama-adaba], confidence: medium }
-sources: [source/mawsuat-a3lam-ulama-adaba]
+  - { type: child_of, target: person/abu-ali-al-muhassin-al-tanukhi, note: "Ibn Khallikan: his son Abu al-Qasim Ali ibn al-Muhsin; al-Tha'alibi mentioned father and son in one chapter.", sources: [source/wafayat-ayan] }
+sources: [source/mawsuat-a3lam-ulama-adaba, source/wafayat-ayan, source/al-aalam, source/shadharat-dhahab]
 status:
   review: published
   completeness: 3
