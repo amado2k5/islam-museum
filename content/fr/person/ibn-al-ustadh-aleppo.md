@@ -2,11 +2,11 @@
 id: person/ibn-al-ustadh-aleppo
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/ibn-al-ustadh-aleppo.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/ibn-al-ustadh-aleppo.md}
 ---
 ## Résumé
-Ibn al-Ustadh, qadi d'Alep ; il travailla au madhhab et excella dans les sciences et les hadiths, donna des fatwas, enseigna et occupa la fonction de juge d'Alep sous les dynasties Nasiri et Zahiri ; al-Dhahabi disait qu'il était un cèen digne, profondément révératif, rassemblé de vertus. {cite:shadharat-dhahab p. 534-535}
+Ibn al-Ustadh, le juge d'Alep ; il travailla dans l'école de pensée et excella en sciences et en hadith, émettant des fatwas, enseignant et prenant le pouvoir à Alep sous la domination des deux tribus al-Nusayri et al-Zahiri ; al-Dhahabi déclara qu'il était une figure respectée, très estimée et uni dans la vertu. {cite:shadharat-dhahab p. 534-535}
 
-## Son remake perdu
-Parmi ses œuvres figurait un commentaire sur le Wasit d'environ dix volumes, dont presque rien ne subsiste — apparemment perdu lors de la calamité tatare d'Alep, au cours de laquelle il perdit richesse et famille ; al-Subki a dit qu'il a des notes marginales sur les fatwas d'Ibn al-Salah, montrant une grande excellence et une solide maîtrise du madhhab. {cite:shadharat-dhahab p. 534-535}
+## Commentaires concernant les commentaires manquants
+Parmi ses œuvres figurent des commentaires sur la section centrale d'environ dix volumes, qui subsistent à peine — apparemment il fut perdu lors du désastre tatare à Alep, où il perdit sa fortune et sa famille ; al-Subki a dit qu'il possède une note marginale sur la fatwa d'Ibn Salah qui témoigne d'une grande excellence et d'une bonne compréhension de la secte. {cite:shadharat-dhahab p. 534-535}

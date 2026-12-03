@@ -2,11 +2,11 @@
 id: person/ibn-al-taj-baghdadi
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/ibn-al-taj-baghdadi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/ibn-al-taj-baghdadi.md}
 ---
 ## Résumé
-Al-'Ala' Ibn al-Taj al-Baghdadi, imam shafi'i, muhaddith, exact et abondant — musnide de Bagdad à son époque ; né en 793, il y entendit al-Hasani et al-Qasri, dans sa jeunesse Abu Hurayra Ibn al-Dhahabi, et au Caire et Damas une troupe. {cite:shadharat-dhahab}
+Al-Alaa ibn Taj al-Baghdadi, imam Shafi'i, érudit du hadith, le précis et l'abondant — une figure magnifique de Bagdad à son époque ; né en 793 H, il étudia sous la direction d'Al-Hasani et d'Al-Qusri, dans sa jeunesse auprès d'Abu Huraira ibn Al-Dhahabi, et au Caire et Damas auprès d'un groupe. {cite:shadharat-dhahab}
 
-## Sa position
-Un homme juste, bon, préférant les affaires de l'au-delà, abondant en transmission, constant dans les dévotions, attaché à la session d'iqra', très respecté pour son enseignement et sa fatwa, dirigeant une troupe dans de nombreux arts — ils l'appelaient le Muqri' ; al-Dhahabi disait qu'il était illustre ; il mourut en 867 et fut enterré au cimetière de Bab Nasr. {cite:shadharat-dhahab}
+## Son statut
+Un homme juste qui préférait l'au-delà, riche en transmission, fidèle dans son culte, lié aux séances de lecture, très respecté dans l'enseignement et la délivrance de fatwas, et dirigeant des groupes dans de nombreux arts — ils l'appelaient al-Mqari ; al-Dhahabi disait qu'il était célèbre ; il mourut en 867 et fut enterré au cimetière de Bab Nasr. {cite:shadharat-dhahab}

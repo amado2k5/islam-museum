@@ -2,17 +2,20 @@
 id: person/ibn-badran
 lang: fr
 source_lang: en
-translators: ['Claude Code subagent (claude-haiku-5-5), machine translation, not read by a human']
-provenance: {generated_by: "Claude Code subagent (prose-gaps translation)", model: claude-haiku-5-5, run: prose-gaps-person-mt-b, source: "content/en/person/ibn-badran.md"}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/ibn-badran.md}
 ---
 
 ## Résumé
-Abd al-Qadir ibn Mustafa ibn Abd al-Rahim ibn Muhammad, connu sous le nom d'Ibn Badran, auteur d'al-Madkhal ila madhhab al-Imam Ahmad ibn Hanbal. {cite:madkhal-ibn-badran-turki p. 13} Il rédigea le brouillon du livre en Jumada al-Ula 1338 AH à Damas, à l'école d'Abdullah Pacha al-Azem. {cite:madkhal-ibn-badran-turki p. 13} Il mourut à Damas en Rabi' al-Thani 1346 AH, et le livre fut imprimé après sa mort. {cite:madkhal-ibn-badran-turki p. 13}
+Abdul Qadir ibn Mustafa ibn Abd al-Rahim ibn Muhammad, connu sous le nom d'Ibn Badran, est l'auteur du livre « Al-Madkhal ila Madhhab al-Imam Ahmad ibn Hanbal » {cite:madkhal-ibn-badran-turki p.13}. Il rédigea le brouillon du livre à Jumada al-Awwal 1338 H à Damas, à l'école Abdullah Pacha al-Azm {cite:madkhal-ibn-badran-turki p.13}. Il mourut à Damas dans le mois de Rabi' al-Thani en 1346 H, et le livre fut imprimé à titre posthume {cite:madkhal-ibn-badran-turki p.13}.
 
-## Dans l'al-A'lam d'al-Zirikli
-Al-Zirikli le nomme Abd al-Qadir ibn Ahmad ibn Mustafa ibn Abd al-Rahim ibn Muhammad Badran et donne sa mort en 1346 AH (1927 EC). {cite:al-aalam vol. 4 p. 37} Il le décrit comme un juriste hanbalite et usuli, versé dans la littérature et l'histoire, qui écrivait aussi des vers ; il naquit à Duma, près de Damas, et vécut et mourut à Damas. {cite:al-aalam vol. 4 p. 37}
+## Dans al-A'lam d'al-Zirikli
+Al-Zarkali le nomma Abdul Qadir bin Ahmad bin Mustafa bin Abdul Rahim bin Muhammad Badran, et il enregistra sa mort en 1346 H (1927 ap. J.-C.). {cite:al-aalam vol. 4 p. 37} Il décrivit Ethan comme un juriste hanbali de principe et de grande connaissance en littérature et en histoire, poète né à Dumat près de Damas, qui y vécut et y mourut. {cite:al-aalam vol. 4 p. 37}
 
-Il dit qu'il était salafi en matière de croyance, qu'il avait une inclination philosophique, qu'il était agréable en société, qu'il fuyait l'ostentation et se contentait du strict nécessaire. {cite:al-aalam vol. 4 p. 37} Sa vue faiblit avant l'âge mûr et il fut frappé de paralysie dans ses dernières années ; il fut nommé mufti des Hanbalites. {cite:al-aalam vol. 4 p. 37} Pendant un temps il s'adonna à la recherche de ce qui subsistait des anciens bâtiments de Damas ; il empruntait parfois une échelle de bois qu'il portait lui-même pour lire une inscription sur un mur. {cite:al-aalam vol. 4 p. 37} Il visita le Maghreb et composa un poème en hamza préférant les paysages de l'Orient. {cite:al-aalam vol. 4 p. 37}
+Il a dit qu'il est salafiste en religion, qu'il a des tendances philosophiques, qu'il est poli, qu'il n'aime pas les apparences et qu'il se contente de sa subsistance. {cite:al-aalam vol. 4 p. 37} Sa vision s'affaiblit avant la vieillesse et il subit un AVC dans ses dernières années, ce qui le nomma officiel religieux hanbali. {cite:al-aalam vol. 4 p. 37} Il passa du temps à chercher des antiquités dans les anciens bâtiments de Damas, empruntant parfois des escaliers en bois pour les porter à la main afin de pouvoir lire les inscriptions sur les murs. {cite:al-aalam vol. 4 p. 37} Il visita le Maroc et écrivit le poème de Hamziyya louant les vues orientales. {cite:al-aalam vol. 4 p. 37}
 
-## Ouvrages
-Al-Zirikli cite parmi ses écrits al-Madkhal ila Madhhab al-Imam Ahmad ibn Hanbal, imprimé, et un commentaire en deux volumes de la Rawdat al-Nazir d'Ibn Qudama sur les fondements du droit. {cite:al-aalam vol. 4 p. 37} On compte aussi le Tahdhib Tarikh Ibn Asakir, dont sept des treize parties ont été imprimées, le reste demeurant manuscrit. {cite:al-aalam vol. 4 p. 37} D'autres sont al-Athar al-Dimashqiyya wa-al-Ma'ahid al-Ilmiyya, une histoire, et Munadamat al-Atlal wa-Musamarat al-Khayal, sur les anciens lieux d'enseignement religieux de la Syrie. {cite:al-aalam vol. 4 p. 37}
+## Ses œuvres
+Al-Zarkali mentionne parmi ses œuvres « Al-Madkhal ila Madhhab al-Imam Ahmad ibn Hanbal » en imprimés, et « Sharh Rawdat al-Nazir d'Ibn Qudamah » en deux volumes consacrés aux principes. {cite:al-aalam vol. 4 p. 37} Parmi eux figure le « Tahdhib Tarikh Ibn Aakir », qui fut imprimé en sept volumes contenant treize volumes, les autres étant des manuscrits. {cite:al-aalam vol. 4 p. 37} Parmi eux figurent « Archéologie et l'Institut scientifique de Damas » en histoire, et « Collecter des ruines et jouer avec l'imagination » dans les anciens instituts religieux du Levant. {cite:al-aalam vol. 4 p. 37}
+
+## Dans l'Encyclopédie du contenu islamique
+La carte identifie Ibn Badran Abdul Qadir ibn Ahmad ibn Mustafa al-Dimashqi al-Dumi comme un juriste hanbali de principe, le décrivant comme un salafiste porteur de valeurs philosophiques, compétent en littérature et en histoire, et poète. La carte indique également qu'il consacra du temps à la recherche d'antiquités dans les anciens bâtiments de Damas, marquant sa mort en 1346 {cite:islamenc 108/10418}.

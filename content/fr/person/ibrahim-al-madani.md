@@ -2,38 +2,38 @@
 id: person/ibrahim-al-madani
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/ibrahim-al-madani.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/ibrahim-al-madani.md}
 ---
 
-# Ibrahim ibn Adil al-Madani
+# Ibrahim bin Adel Al-Madani
 
 ## Résumé
 
-Ibrahim ibn Adil ibn Hamza al-Madani (1974 – 21 septembre 2026) était un muezzin saoudien et enseignant, muezzin de la [[building/masjid-al-haram|mosquée al-Haram]] de 2018 jusqu'à sa mort. {cite:wikipedia-ibrahim-al-madani-ar} {cite:wikipedia-list-of-muezzins-of-the-two-holy-mosques-ar}
+Ibrahim bin Adel bin Hamza Al-Madani (1974 – 21 septembre 2026) était un muezzinn saoudien et enseignant, l'un des muezzins [[building/masjid-al-haram|Grande Mosquée]] De 2018 jusqu'à sa mort. {cite:wikipedia-ibrahim-al-madani-ar} {cite:wikipedia-list-of-muezzins-of-the-two-holy-mosques-ar}
 
-## Jeunesse
+## Origine
 
-Il est né à [[place/medina|Médine]] en 1974 dans un foyer religieux, formé avant tout par son grand-père, un hafiz du Coran ; il a étudié les sciences coraniques et obtenu un diplôme universitaire en études coraniques. {cite:wikipedia-ibrahim-al-madani-ar}
+Né le [[place/medina|Medina]] En 1974, il a grandi dans une famille religieuse, et son grand-père, mémoriseur du Coran, l'a profondément influencé. Il a étudié les sciences coraniques et obtenu un diplôme universitaire en études coraniques. {cite:wikipedia-ibrahim-al-madani-ar}
 
-À quinze ans, il commença à appeler l'adhan de sa mosquée de quartier à Médine, alternant tour de rôle avec trois voisins jusqu'à sa fin de l'université ; après une pause pendant qu'il enseignait en dehors de la ville, il revint en 1428 H/2007 comme muezzin de la mosquée Maddah à Médine, où il demeura jusqu'à son déménagement au Haram. {cite:wikipedia-ibrahim-al-madani-ar}
+Il commença à appeler l'adhan le quinze à la mosquée autour de Médine, alternant avec trois de ses voisins jusqu'à l'achèvement de ses études universitaires. Il fit ensuite une pause dans l'enseignement hors de la ville et revint en 1428 H/2007 ap. J.-C. comme muezzin à la mosquée Al-Maddah à Médine jusqu'à son déménagement vers le Haram. {cite:wikipedia-ibrahim-al-madani-ar}
 
-## À la mosquée al-Haram
+## À la Grande Mosquée
 
-Il a été officiellement nommé muezzin de la mosquée al-Haram le 14 mai 2018 dans un groupe de nouveaux muezzins et y a donné son premier adhan le mardi 6 Ramadan 1439 H, devenant l'un des quelque vingt-quatre muezzins principaux, dont six partagent les cinq appels quotidiens et l'appel de la première aube chaque jour. {cite:wikipedia-ibrahim-al-madani-ar} {cite:wikipedia-list-of-muezzins-of-the-two-holy-mosques-ar}
+Il a été officiellement nommé muezzin à la Grande Mosquée le 14 mai 2018, dans le cadre du nouveau groupe de muezzins, et son premier appel à la prière a été lancé le mardi 6 Ramadan 1439 H, devenant l'un des quelque vingt-quatre muezzins principaux, dont six se relayaient chaque jour pour cinq prières quotidiennes et le premier appel à la prière Fajr. {cite:wikipedia-ibrahim-al-madani-ar} {cite:wikipedia-list-of-muezzins-of-the-two-holy-mosques-ar}
 
-Sa charge était l'adhan de l'aube et le takbirat, et il servait de relayer (muballigh), répétant les appels et mouvements de l'imam à la congrégation pendant la prière. {cite:wikipedia-ibrahim-al-madani-ar}
+Sa tâche est d'élever l'appel à la prière et au takbir du Fajr, et il participe à la transmission du message, à savoir le takbir de l'imam et ses mouvements, à la congrégation pendant la prière. {cite:wikipedia-ibrahim-al-madani-ar}
 
 ## Décès
 
-Il mourut avant l'aube le lundi 10 Rabi' II 1448, le 21 septembre 2026, à l'âge d'environ 51 ans ; il fut prié après la prière de l'après-midi à la mosquée al-Haram et inhumé au cimetière al-Ma'la à [[place/mecca|La Mecque]]. {cite:wikipedia-ibrahim-al-madani-ar}
+Il est décédé avant l'aube lundi 10 Rabi' al-Thani 1448 H, qui coïncide avec le 21 septembre 2026, à environ cinquante et un ans. La prière funéraire a eu lieu après la prière d'Asr à la Grande Mosquée, et il a été enterré au cimetière Al-Ma'la le [[place/mecca|La Mecque]]. {cite:wikipedia-ibrahim-al-madani-ar}
 
 ## Empreinte
 
-Un article sur lui n'existait sur Wikipédia en arabe que le 6 novembre 2026. {cite:wikipedia-ibrahim-al-madani-ar}
+Il a publié un article sur la Wikipédia en arabe en date du 6 novembre 2026. {cite:wikipedia-ibrahim-al-madani-ar}
 
 ## Références
 
-- Article Wikipédia en arabe, révision du 19 octobre 2026. {cite:wikipedia-ibrahim-al-madani-ar}
+- Article Wikipédia en arabe, révisé le 19 octobre 2026. {cite:wikipedia-ibrahim-al-madani-ar}
 
-- Liste des muezzins des Deux Saintes Mosquées, révision du 23 septembre 2026. {cite:wikipedia-list-of-muezzins-of-the-two-holy-mosques-ar}
+- Liste des Muezzins des Deux Saintes Mosquées, révisée, 23 septembre 2026. {cite:wikipedia-list-of-muezzins-of-the-two-holy-mosques-ar}

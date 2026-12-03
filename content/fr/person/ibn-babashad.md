@@ -2,11 +2,11 @@
 id: person/ibn-babashad
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/ibn-babashad.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/ibn-babashad.md}
 ---
 ## Résumé
-Abu'l-Hasan Tahir ibn Ahmad ibn Babashadh, bijoutier-grammairien et auteur égyptien ; il entra à Bagdad dans le commerce de pierres précieuses et apprit auprès de ses érudits, puis servit 'Amr à la chancellerie — aucun travail de katib ne serait transmis tant qu'il n'avait pas été examiné, avec une allocation à son sujet. {cite:wafayat-ayan}
+Abu al-Hasan Tahir ibn Ahmad ibn Bashad, orfèvre, grammairien et écrivain al-Masri ; il entra à Bagdad pour échanger des pierres précieuses et apprendre auprès des érudits, puis servit Amr dans le diwan — et le travail d'un scribe n'était envoyé qu'après avoir été examiné par une personne désignée. {cite:wafayat-ayan}
 
-## Sa renonciation et ses œuvres
-Puis il renonça au monde, quitta le service, fut satisfait de Dieu, et sa maison fut couverte de toit — la bonté le suivit jusqu'à sa mort ; parmi ses œuvres figurent le Muqaddima et son commentaire, un commentaire sur le Jumal, un commentaire sur l'Uul d'Ibn al-Sarraj, ainsi que des brouillons inachevés à sa mort d'environ quinze volumes ; on dit qu'il mourut en tombant d'un toit ; son origine était Daylam, et Babashadh est un mot persan signifiant « fils du bon homme ». {cite:wafayat-ayan}
+## Ses œuvres et œuvres
+Puis il abandonna le savoir, abandonna le service, fut satisfait de Dieu et couvrit sa famille — et la bonté le suivit jusqu'à sa mort. Parmi ses œuvres figurent son introduction et explication, un commentaire sur les chameaux, un commentaire sur les origines d'Ibn al-Sarraj, et près de quinze manuscrits incomplets au moment de sa mort ; on dit qu'il mourut en tombant d'un toit ; son origine est Dilam, et Babashad est un mot persan signifiant « fils des justes ». {cite:wafayat-ayan}

@@ -2,11 +2,11 @@
 id: person/ibn-al-saadat-al-masudi
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/ibn-al-saadat-al-masudi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/ibn-al-saadat-al-masudi.md}
 ---
 ## Résumé
-Abu 'Abdallah Muhammad b. Abi'l-Sa'adat 'Abd al-Rahman b. Muhammad b. Mas'ud, Taj al-Din Ibn al-Sa'adat connu sous le nom d'al-Muhadhdhabi ; le juriste shafi'i, soufi, adib du Khourasan et Marw al-Rudh — il se consacra à la Maqamat haririenne et les commenta longuement, englobant leur intention comme nul ne l'avait fait aucune, aboutissant à cinq grands volumes qu'aucun commentateur de ce livre n'atteignit ni la moitié de celui-ci, une œuvre célèbre et abondante. {cite:wafayat-ayan}
+Abu Abdullah Muhammad ibn Abi al-Sa'da Abd al-Rahman ibn Muhammad ibn Mas'ud, Taj al-Din ibn al-Sa'adat, connu comme érudit des hadiths ; un shafi'i, soufi, érudit littéraire du Khorasan, et Maru al-Rawd — se consacra au sutra et l'expliqua en détail, y compris ses intentions jamais réalisées auparavant, jusqu'à atteindre cinq volumes majeurs jamais consultés par aucun commentateur, dont pas la moitié n'avait jamais été réalisée par un commentateur. C'est une œuvre célèbre et abondante. {cite:wafayat-ayan}
 
-## Son séjour
-Il habita Damas dans le khanqah de Sumsatiyya, avec des gens qui lui praient des œuvres ; lorsque Salah al-Din entra à Alep en 579, il prit dans sa bibliothèque. {cite:wafayat-ayan}
+## Sa résidence
+Il vécut à Damas, dans le Khanqah de Sumistie, avec ceux qui le lui avaient pris ; et lorsque Salah al-Din entra à Alep en 579, il le prit de sa bibliothèque. {cite:wafayat-ayan}

@@ -2,11 +2,11 @@
 id: person/ibn-thabit-al-muqri
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-fr-2026-12-02, source: content/en/person/ibn-thabit-al-muqri.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/ibn-thabit-al-muqri.md}
 ---
 ## Résumé
-Al-Husayn ibn Ali ibn Thabit, Abu Abd Allah al-Muqri (m. 378 H), récitateur aveugle et auteur du poème sur les lectures des sept. {cite:muntazam-ibn-al-jawzi j.7 p.146}
+Al-Husayn ibn Ali ibn Thabit, Abu Abdullah al-Maqri (mort en 378 H), lecteur aveugle et auteur du poème « Sept Récitations ». {cite:muntazam-ibn-al-jawzi j.7 p.146}
 
-## Le hafiz aveugle
-Il était né aveugle et était mémoriseur. Il assista à la session d'Ibn al-Anbari et mémorisa ce qui y était dicté. Il est l'auteur du poème sur les lectures des sept, qu'il composa du vivant d'al-Naqqash; al-Naqqash et les shaykhs de son époque en furent impressionnés. Il était spirituel et élégantement vêtu. Il mourut au Ramadan de l'an 378 H. {cite:muntazam-ibn-al-jawzi j.7 p.146}
+## Hafiz al-A'am
+Il est né aveugle et a mémorisé ses souvenirs. Il assistait aux réunions d'Ibn al-Anbari et mémorisa ce qui y était écrit. Il fut l'auteur d'un poème sur sept lectures qu'il composa durant la vie d'Al-Naqqash ; ces poèmes furent admirés par Al-Naqqash et les cheikhs de son époque. Il était intelligent et gracieux dans sa tenue. Il mourut au mois de Ramadan en l'an 378 H. {cite:muntazam-ibn-al-jawzi j.7 p.146}
