@@ -135,9 +135,12 @@ The static API answers "what is this record and what is next to it". A second, q
 | `/v1/graph/neighborhood?slug=&depth=` | The records within 1 to 3 hops, typed edges, a count by Hijri century; filters `relTypes`, `nodeTypes`, `minYearAH`, `maxYearAH` |
 | `/v1/graph/path?from=&to=` | The shortest recorded connection as ordered steps; `mode=shortest`, `all_shortest` or `scholarly_chain`; `excludeUnverified` |
 | `/v1/graph/lineage?scholar=` | A scholar's teachers and students, level by level |
+| `/v1/graph/backbone?limit=` | The records with the most relations to one another (100 to 3,000) and those relations: the graph at a glance; `nodeTypes`, `relTypes`, `includeMentions` |
+| `/v1/graph/shape` | What the graph is made of: records by class, relations by type from class to class, dated records by Hijri century |
 | `/v1/graph/lexicon-bridge?termSlug=` (or `root=`) | A term, and the texts, schools and scholars around it |
 | `/v1/graph/viewpoints?topicSlug=` | Every recorded position on a contested matter, attributed and cited, with its holders; no verdict |
 | `/v1/graph/export?slugs=&format=` | A selection as `json-ld`, `graphml`, `csv` or `bibtex` |
+| `/v1/graph/files/<queryHash>.graphml` (or `.jsonld`, `.csv`, `.bib`) | The same export at an address that ends in its format, for programs that open a graph by its address |
 | `POST /v1/graph/mcp` | The same as Model Context Protocol tools (Streamable HTTP, protocol 2026-07-28 and the 2025 handshake revisions) |
 
 Every answer takes `lang` (`ar`, `en`, `ur`, `tr`, `id`, `fr`, `es`), names the sources of each record and relation and resolves them under `citations`, states the commit it was synced from, and is CC0. A record's full fields and its prose stay where they are: `/api/v1/<class>/<slug>.json` and the page. Reference and operations: [`docs/engineering/93-neo4j-graph-api.md`](../engineering/93-neo4j-graph-api.md). To run it yourself: `docker/neo4j/docker-compose.yml` and `npm run neo4j:sync`.

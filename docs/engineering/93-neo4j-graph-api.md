@@ -56,7 +56,7 @@ npm run neo4j:sync -- --env-file <file> --audit                   # what the dat
 ```
 
 - **Connection**: `NEO4J_URI`, `NEO4J_USERNAME`, `NEO4J_PASSWORD`, `NEO4J_DATABASE`, from the environment or from `--env-file`. The credentials file Aura offers for download has exactly these keys. An Aura database is named after its instance, not `neo4j`.
-- **Memory**: the compile needs `NODE_OPTIONS=--max-old-space-size=12288` (about 9 GB and four to five minutes on 90,000 records, without prose).
+- **Memory**: the compile fits in an 8 GB heap (about 9 GB resident, four to five minutes on 90,000 records, without prose); the workflow gives it 12 GB. The repository's `.npmrc` sets `node-options`, and npm puts that in `NODE_OPTIONS` for every script it runs, over an exported `NODE_OPTIONS`: to give a run more, set `npm_config_node_options`.
 - **Incremental**: every node stores the hash of its row and the hash of its outgoing edges. A run reads the hashes, writes the nodes whose row changed, rewrites the edges of the records whose outgoing side changed, and deletes what left git. Nothing changed: nothing written (about ten seconds after the compile).
 - **Safe to repeat**: edges are MERGEd on a key and stamped with the run; a rewritten record's edges without the stamp are pruned. A run that stops half way is finished by the next.
 - **Mass-delete guard**: a run that would delete more than 2% of the database (and more than 50 nodes) stops before deleting. `--allow-mass-delete` is the deliberate override.
@@ -127,7 +127,7 @@ docker compose -f docker/neo4j/docker-compose.yml up -d --wait
 ```
 
 ```bash
-NODE_OPTIONS=--max-old-space-size=12288 npm run neo4j:sync -- --env-file docker/neo4j/local.env --mode full_reconcile
+npm run neo4j:sync -- --env-file docker/neo4j/local.env --mode full_reconcile
 ```
 
 ```bash
@@ -147,15 +147,21 @@ All `GET`, all with `lang` (`ar` default, `en`, `ur`, `tr`, `id`, `fr`, `es`); a
 | `/v1/graph/neighborhood` | `slug`, `depth` 1–3, `relTypes`, `nodeTypes`, `minYearAH`, `maxYearAH`, `includeUndated`, `limit` ≤ 300, `detail` | nodes with their hop, typed edges, a count by Hijri century |
 | `/v1/graph/path` | `from`, `to`, `maxHops` 1–6, `mode` (`shortest`, `all_shortest`, `scholarly_chain`), `excludeUnverified`, `relTypes` | ordered steps, each a relation with its sources |
 | `/v1/graph/lineage` | `scholar`, `direction`, `depth` 1–3 | teachers and students, level by level |
+| `/v1/graph/backbone` | `limit` 100–3000 (1000), `nodeTypes`, `relTypes`, `includeMentions` | the records with the most relations to one another (`ties`), and those relations: the graph at a glance |
+| `/v1/graph/shape` | | what the graph is made of: records by class, relations by type from class to class, dated records by Hijri century |
 | `/v1/graph/lexicon-bridge` | `termSlug` or `root`, `depth` 1–4 | a term, and the texts, schools and scholars around it |
 | `/v1/graph/viewpoints` | `topicSlug` | every recorded position, attributed and cited, with its holders; no verdict |
 | `/v1/graph/export` | `slugs` or `queryHash`, `format` (`json-ld`, `graphml`, `csv`, `bibtex`), `part` | a selection for a scholar's own tools |
+| `/v1/graph/files/<queryHash>.<ext>` | `ext` is `graphml`, `jsonld`, `csv` or `bib` | the same export at an address that ends in its format, for programs that read the format from the address (Gephi Lite) |
 | `POST /v1/graph/mcp` | JSON-RPC | the same as six MCP tools (protocol 2026-07-28, and the 2025 handshake revisions) |
 
 - **`relTypes`** takes predicates (`student_of`, `authored`, …), their inverse names, the groups `teacher_student`, `authored_commented`, `refuted_debated`, `influence`, `cited_in`, `located_in`, `family`, `affiliation`, and the relationship names of the original specification (`STUDIED_UNDER`, `COMMENTED_ON`, …), each mapped to registered predicates.
 - **`path`** first looks for a road through relations that tie two records together; only if there is none within the hop limit does it accept "a work that mentions both", and it says which it found (`strength`).
 - **`excludeUnverified`** keeps relations that carry their own source and passes through no wanted stub.
 - **`scholarly_chain`** follows only teaching, authorship, commentary, translation, response and influence, and drops a teacher-student link whose teacher was born after the student died.
+- **`backbone`** ranks a record by the relations this picture can draw (of the asked types, to records of the asked classes), not by everything on record about it; relations that only mention are left out unless `includeMentions=true`; verses, sources and media are left out unless asked for in `nodeTypes`. It is one pass over the relations (about 60,000 without mentions): 3 to 5 seconds on the local mirror while this Mac was heavily loaded, then served from the edge cache until the next sync. A stored count per record would make it an index read; that is a change to the projection, not done here.
+- **`shape`** is three counts over the whole database with no parameters, asked once per sync.
+- **A `queryHash`** from `neighborhood`, `path`, `lineage`, `lexicon-bridge` or `backbone` can be exported.
 - **`root`** is a search of record names, not a morphological analysis of the Arabic root: the museum has no per-root dictionary entries yet, and the answer says so.
 
 ## 10. Where this differs from the original specification, and why
@@ -180,3 +186,72 @@ All `GET`, all with `lang` (`ar` default, `en`, `ur`, `tr`, `id`, `fr`, `es`); a
 - Every statement is fixed text in `cypher.js`; values travel as parameters; the two things ever written into a statement (a hop count, relationship type names) are checked against a range and against the vocabulary, and again against a pattern. `workers/graph-api/test/cypher.test.mjs` fails if the Worker gains a second write.
 - The database's own error text is never passed to a caller.
 - The content rules of `AGENTS.md` are enforced where content is written (the validator, before a record reaches `main`); the projection adds no text of its own.
+
+## 12. The workbench: The Living Archive
+
+`/[lang]/graph/workbench/` (`site/src/pages/[lang]/graph/workbench/index.astro`), in seven languages, linked from the Connections explorer (`/[lang]/graph/`). Built 3 December 2026; like the service it calls, **not live until deployed**.
+
+- **Static part** (read without JavaScript, indexed by search): what the workbench is for, and the five curated exhibits of `site/src/data/workbench-presets.json`, each with links to its records' own pages.
+- **The workbench** (`site/public/shell/workbench.js`, `workbench.css`; plain files, not bundled, loaded by this page only): hidden until `GET /v1/graph/health` answers `ok`. If it does not, the page says so and points at the Connections explorer, which works from static files. So the site can be deployed before the Worker.
+- **What it calls:** only the address in the page's `data-api` attribute, `https://api.islam.museum/v1/graph` (in UAT the site Worker's host rewrite makes it the UAT API host). No credentials, no referrer, no cookie, nothing stored on the device; the view's state is in the page address. `scripts/workbench.test.ts` pins all of that.
+- **Three questions:** a record's neighbourhood (1 to 3 hops), a road between two records (shortest, every shortest, a chain of learning; optionally only links with their own source), a term's surroundings. A fourth, the recorded positions on a contested matter, opens from an address (`?mode=viewpoints&topic=<id>`).
+- **Four views of the same answer:** the network (tree, clusters or rings), the chain of evidence (each step a placard with its citation), journeys on the map (a person's places of birth, residence, travel and death, joined), and a sortable table, which is also the keyboard and screen-reader reading of the network.
+- **Working on the graph:** filters by kind of record, relation group and Hijri century (a histogram of what is loaded, and the two ends of the span); double-click or "Show one more hop" to grow from a record without moving what is placed; the record's menu (right click, long press, or the Actions list in the reading panel): make it the centre, pin, hide, hide its branch, find a road from here, copy a citation.
+- **Export:** PNG and SVG of the canvas with a footer (licence, address, commit), and JSON-LD, GraphML, CSV and BibTeX of the visible records through `/v1/graph/export`. "Copy a link to this view" copies the address, which holds the whole state.
+- **The five libraries** are vendored unmodified from the npm registry (3 December 2026), loaded from this site only when the network is first drawn, about 813 KB before compression:
+
+| File under `site/public/vendor/` | npm package and version | File in the package | Licence | Bytes | SHA-256 |
+|---|---|---|---|---|---|
+| `cytoscape-3.35.0.min.js` | `cytoscape@3.35.0` | `dist/cytoscape.min.js` | MIT | 442,752 | `71fa9ebec21a7ca2c40cff6aacc30d1f6464e363662ad4b2c197e1adc770cd94` |
+| `cytoscape-dagre-4.1.0.min.js` | `cytoscape-dagre@4.1.0` | `dist/cytoscape-dagre.min.js` | MIT | 45,684 | `001b3542c717f2084177aa58b73879986c2d2406017fa63968980677c056f279` |
+| `layout-base-2.0.1.js` | `layout-base@2.0.1` | `layout-base.js` | MIT | 147,958 | `ec15ab5df9af3f20708f4faab994accf91cda71848cd5bb10a23432cc50b6745` |
+| `cose-base-2.2.0.js` | `cose-base@2.2.0` | `cose-base.js` | MIT | 118,906 | `7cae9509bd36235a63a85e71c8d9fa2cd0bc1d0c1ecc5b5a737976f39d040ddf` |
+| `cytoscape-fcose-2.2.0.js` | `cytoscape-fcose@2.2.0` | `cytoscape-fcose.js` | MIT | 57,239 | `4b1cab218d74996aa59cd8473f9239cc6398b8c1774d84d7e59ad9a68959cb57` |
+
+**To run it locally** (three terminals, or the two temporary entries described in the pull request): the mirror (section 8), the Worker (`cd workers/graph-api && npx wrangler dev -c wrangler.toml --local --port 8799`), the site (`cd site && NODE_OPTIONS=--max-old-space-size=12288 npx astro dev --port 4323`), then `http://localhost:4323/en/graph/workbench/?api=http://127.0.0.1:8799/v1/graph`. The `?api=` override is honoured only on a page served from `localhost` and only for a local `/v1/graph` address.
+
+**Held until the service is live** (`docs/delegation/neo4j-graph-api-proposal.md` section 4): the chip on record pages, the link from perspectives blocks, `llms.txt` and the OpenAPI description, and a header menu entry.
+
+## 13. Views of the graph
+
+`/[lang]/graph/views/` (hub) and one page per view under it (`site/src/pages/[lang]/graph/views/`), in the museum's seven languages, linked from the landing page's Explore cards, the Connections explorer and the workbench. Built 3 December 2026 at the founder's request for the open-source visualisation tools that fit the graph service; like the service, **not live until deployed**.
+
+| Page | What it draws | Asks | Drawn with |
+|---|---|---|---|
+| `views/3d/` | a record and its neighbours as a cloud that can be turned and entered; lights run along a relation that carries its own source | `neighborhood` | 3d-force-graph (three.js inside) |
+| `views/timeline/` | a scholar, the teachers before and the students after, each life across its Hijri years, with a Gregorian ruler; a tie the dates contradict is drawn in broken red | `lineage` | D3 |
+| `views/matrix/` | a neighbourhood as a grid of who is tied to whom, coloured by family of relation, ordered by kind, connections, century or name | `neighborhood` | D3 |
+| `views/shape/` | the kinds of record on a ring with bands as wide as the relations between them; dated records by Hijri century | `shape` | D3 |
+| `views/galaxy/` | the records with the most ties to one another, all at once; find a name and fly to it | `backbone` | Sigma.js and Graphology for the drawing, D3 for the arrangement |
+| `views/tools/` | static: Gephi Lite, the file formats, running the graph in your own Neo4j, MCP, the libraries and their licences | | |
+
+- **One script, one stylesheet** (`site/public/shell/graph-views.js`, `graph-views.css`; plain files, loaded by these pages only), on the workbench's rules: the drawing is hidden until `GET /v1/graph/health` answers `ok`; the only address called is the page's `data-api`; no credentials, referrer, cookie or storage; the view's state is in the page address. Each page says in plain HTML what the view is for, how to read it and what it does not show, and that part is indexed by search.
+- **Every drawing has the same content as a table** under it. The two drawings that are one picture (3D and the whole graph) carry a text label; the others are SVG a keyboard can step through.
+- **Take it with you:** under each drawing, GraphML, JSON-LD and CSV of exactly what is drawn (`/v1/graph/files/<queryHash>.<ext>`), and **Open in Gephi Lite**, which opens `https://lite.gephi.org/?file=<that GraphML address>` in a new tab. Gephi Lite (GPL-3.0, a separate site) loads the file from the graph service, which answers any origin. It is a link the reader chooses to follow, not something the page loads.
+- **Names on the whole-graph view are drawn by the page**, on a layer of its own, with the browser's text drawing. Sigma 4 draws a name letter by letter, which leaves Arabic and Urdu unjoined; it is given no names at all.
+- **Right to left:** the line of years runs right to left in Arabic and Urdu, the grid puts its row names on the right, and a count in brackets is isolated so the brackets keep their side.
+- **The libraries** are vendored unmodified from the npm registry (3 December 2026) and loaded from this site only when a view first draws:
+
+| File under `site/public/vendor/` | npm package and version | File in the package | Licence | Bytes | SHA-256 |
+|---|---|---|---|---|---|
+| `3d-force-graph-1.80.3.min.js` | `3d-force-graph@1.80.3` | `dist/3d-force-graph.min.js` | MIT | 1,494,849 | `fd64043e151d161e2d88dcd6caeddabf55a314ee8b98f64f0db5d9d02596f634` |
+| `d3-7.9.2.min.js` | `d3@7.9.2` | `dist/d3.min.js` | ISC | 280,622 | `912111098ea99503a6f4967361d2bbdc9dbf58cf9c678c8e27e5b02d1a07f0c1` |
+| `sigma-4.0.6.min.js` | `sigma@4.0.6` | `dist/sigma.min.js` | MIT | 393,874 | `4c7a2b7e717393717ffac2dd8736e92d77aeafae39ac40a9c4a83c5f78d1d4d0` |
+| `graphology-0.26.0.umd.min.js` | `graphology@0.26.0` | `dist/graphology.umd.min.js` | MIT | 73,629 | `dc337efa23903f61e064c8e7e7f93a429e6855dccfc2458802b4ed30c621c087` |
+
+**What was looked at and why it is or is not used** (read on 3 December 2026 from Neo4j's own guide to visualisation tools, the npm registry and each project's pages):
+
+| Tool | Licence | Decision |
+|---|---|---|
+| Cytoscape.js, D3, Sigma.js with Graphology, 3d-force-graph | MIT, ISC, MIT, MIT | Used. Neo4j's guide calls these "embeddable libraries without direct Neo4j connection": the page is fed by an API in front of the database, which is the museum's design |
+| Gephi Lite | GPL-3.0 | Linked, not embedded: it opens a GraphML file by its address. The site's content policy does not allow framing another site, and a link needs none |
+| vis-network, AntV G6, Vivagraph, Memgraph Orb, Reagraph | Apache-2.0 or MIT, MIT, BSD-3-Clause, Apache-2.0, Apache-2.0 | Not used: each draws the node-and-link picture the workbench already has (Reagraph also needs React) |
+| cosmos.gl (`@cosmos.gl/graph`) | MIT | Not used yet. It draws on the graphics card and suits tens of thousands of points; the whole-graph view shows at most 3,000 |
+| Cosmograph (`@cosmograph/cosmos`) | CC BY-NC 4.0 | Not used: licensed for non-commercial use only, which is not an open-source licence |
+| Neo4j Visualization Library (NVL) | Neo4j's own licence | Not used: free with Neo4j products, not open source |
+| neovis.js, Popoto | Apache-2.0, GPL-3.0 | Not used on the site: both connect the visitor's browser to the database with a login. neovis.js was last published in May 2023 |
+| Neo4j Browser, Bloom, NeoDash | GPL-3.0, commercial, Apache-2.0 | Not on the site: standalone tools that log in to a database. They work against a reader's own copy (section 8), and the tools page says how |
+
+**Checked on 3 December 2026** against the compiled pages (a production compile of the landing page, the Connections explorer, the workbench, the hub and the six view pages in seven languages: 70 pages) and the local graph service: 79 scripted browser runs passed (five views × seven languages × desktop 1440×900 and phone 390×844, one interaction each; the hub, the tools page and the landing card in seven languages; one run without JavaScript; one with the service unreachable). Clicking a point on the whole-graph view and in 3D was tried by hand in a real browser, because the headless one does not read Sigma's click detection reliably. `scripts/graph-views.test.ts` (15 tests) pins the promises above.
+
+**Not checked:** the pages against a deployed service; phones and tablets other than by screen size; screen readers by ear. **Not translated:** the `views` strings of `i18n/{ur,fr,es,tr,id}.yaml` are still the English text, under the founder's rule of 3 December 2026 that translation is done on the translation laptop; the pages work in those languages with English labels until then.

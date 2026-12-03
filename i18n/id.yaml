@@ -13254,3 +13254,250 @@ tanmiya:
       title: 'Institusi-institusi'
       desc: 'Akademi, jaringan waralaba, portal fatwa, dan saluran tempat metode ini diajarkan dan diperdebatkan di dunia Muslim.'
     curated: 'Catatan pilihan'
+workbench:
+  title: "Jaringan Pengetahuan"
+  nav: "Jaringan Pengetahuan"
+  lede: "Telusuri bagaimana catatan museum saling terhubung: guru dan murid seorang ulama, jalur antara dua orang, sebuah istilah beserta teks yang memakainya. Setiap tautan menyebut sumbernya."
+  static_note: "Bengkel di bawah memerlukan JavaScript dan layanan jaringan museum. Tanpa keduanya, halaman ini tetap menampilkan pameran pilihan, dan penjelajah koneksi menggambar tetangga catatan mana pun dari berkas statis."
+  offline: "Layanan jaringan tidak menjawab saat ini. Penjelajah koneksi tetap berfungsi tanpanya."
+  open_constellation: "Buka penjelajah koneksi"
+  presets_title: "Pameran pilihan"
+  preset_open: "Buka pameran ini"
+  preset_records: "Catatan dalam pameran ini"
+  mode: "Apa yang dicari"
+  mode_explore: "Jelajahi sekitarnya"
+  mode_trace: "Telusuri sebuah hubungan"
+  mode_term: "Ikuti sebuah istilah"
+  root_label: "Catatan di pusat"
+  from_label: "Dari"
+  to_label: "Ke"
+  term_label: "Istilah atau konsep"
+  search_placeholder: "Sebuah nama, misalnya al-Syafi'i"
+  suggestions: "Catatan yang cocok"
+  depth: "Langkah"
+  max_hops: "Jalur terpanjang, dalam langkah"
+  path_mode: "Jenis jalur"
+  path_shortest: "Terpendek"
+  path_all: "Semua jalur terpendek"
+  path_scholarly: "Rantai sanad"
+  verified_only: "Hanya tautan yang memiliki sumbernya sendiri"
+  go: "Tampilkan"
+  filters: "Penyaring"
+  classes: "Jenis catatan"
+  relations: "Hubungan"
+  rel_teacher_student: "Guru dan murid"
+  rel_authored_commented: "Karangan dan syarah"
+  rel_refuted_debated: "Bantahan dan debat"
+  rel_influence: Pengaruh
+  rel_cited_in: "Disebut dalam teks"
+  rel_located_in: "Tempat"
+  rel_family: "Keluarga"
+  rel_affiliation: "Mazhab dan kelompok"
+  century: "Abad Hijriah"
+  century_from: "Dari abad"
+  century_to: "Sampai abad"
+  century_span: "Abad {from} sampai abad {to} H"
+  undated: "Catatan tanpa tanggal"
+  view: "Tampilan"
+  view_network: "Jaringan"
+  view_chain: "Rantai bukti"
+  view_map: "Perjalanan di peta"
+  view_table: "Tabel"
+  layout: "Tata letak"
+  layout_tree: "Pohon"
+  layout_force: "Gugus"
+  layout_rings: "Cincin"
+  canvas_label: "Jaringan catatan yang saling terhubung. Tampilan Tabel memuat daftar catatan dan tautan yang sama."
+  inspector: "Panel baca"
+  inspector_empty: "Pilih sebuah catatan atau tautan untuk membacanya di sini."
+  open_entry: "Buka halaman lengkap catatan di museum"
+  sources: "Sumber"
+  no_sources: "Tidak ada sumber yang tertulis pada tautan ini sendiri; tautan ini bersandar pada sumber catatannya."
+  dates: "Tanggal"
+  ah: "H"
+  ce: "M"
+  ah_derived: "Tahun Hijriah dikonversi dari tanggal Masehi"
+  century_n: "Abad {n} H"
+  degree: "Hubungan tercatat"
+  stub: "Catatan yang dicari, belum ada halamannya"
+  actions: "Tindakan"
+  expand: "Tampilkan satu langkah lagi"
+  set_root: "Jadikan pusat"
+  pin: "Sematkan di tempat"
+  unpin: "Lepaskan"
+  hide: "Sembunyikan"
+  prune: "Sembunyikan cabangnya"
+  path_from: "Cari jalur dari sini"
+  copy_citation: "Salin kutipan"
+  copied: "Tersalin"
+  export: "Ekspor"
+  export_png: "Gambar (PNG)"
+  export_svg: "Gambar vektor (SVG)"
+  export_jsonld: "Data terhubung (JSON-LD)"
+  export_graphml: "Berkas jaringan (GraphML)"
+  export_csv: "Tabel (CSV)"
+  export_bibtex: "Sumber (BibTeX)"
+  share: "Salin tautan tampilan ini"
+  reset: "Mulai dari awal"
+  show_hidden: "Tampilkan {n} yang tersembunyi"
+  loading: "Memuat…"
+  failed: "Jaringan tidak dapat dimuat. Coba lagi sebentar lagi."
+  not_found: "Tidak ada catatan dengan nama itu. Coba ejaan lain, atau pengenal seperti person/al-shafii."
+  no_path: "Tidak ada hubungan tercatat dalam {n} langkah. Jaringan memuat apa yang dinyatakan sumber-sumbernya sejauh ini."
+  path_found: "{n} langkah"
+  strength_direct: "Hubungan langsung"
+  strength_mention: "Terhubung lewat karya yang menyebut keduanya"
+  step: "Langkah {n}"
+  truncated: "Catatan dengan hubungan terbanyak ditampilkan lebih dulu. Persempit penyaring untuk melihat yang lain."
+  counts: "{nodes} catatan, {edges} tautan"
+  table_records: "Catatan"
+  table_links: "Tautan"
+  table_record: "Catatan"
+  table_kind: "Jenis"
+  table_century: "Abad (H)"
+  table_degree: "Hubungan"
+  table_from: "Dari"
+  table_relation: "Hubungan"
+  table_to: "Ke"
+  table_sources: "Sumber"
+  map_none: "Tidak ada catatan di sini yang memiliki tempat berkoordinat."
+  map_legend: "Garis menghubungkan seorang tokoh dengan tempat kelahiran, tempat tinggal, perjalanan, dan wafatnya yang tercatat."
+  watermark: "islam.museum · data CC0 · sumber di alamat di bawah"
+  graph_from: "Jaringan menurut commit {commit}"
+  trace_bar: "Telusuri silsilah dan hubungan"
+  trace_find: "Cari hubungan dengan…"
+  viewpoints_network: "Lihat para ulama di balik pendapat ini"
+  viewpoints_title: "Pendapat tercatat"
+  viewpoints_note: "Setiap pendapat ditampilkan seperti yang dinyatakan catatan, dengan penisbatan dan sumber. Museum tidak memberi putusan."
+  holders: "Dipegang oleh"
+  tradition: Tradisi
+  close: "Tutup"
+  menu: "Menu catatan ini"
+# The strings of the graph views (/<lang>/graph/views/) below are still in English here: translation is done on the
+# translation laptop (founder's rule of 3 December 2026), and this block waits for it.
+views:
+  title: Views of the graph
+  nav: Graph views
+  lede: "One graph, read several ways: turned in three dimensions, laid along the centuries, set out as a grid, seen whole, and counted by what it is made of."
+  hub_note: "Each view needs JavaScript and the museum's graph service. Without them this page still says what each view is for, and the Connections explorer draws any record's neighbours from static files."
+  offline: "The graph service is not answering right now. The Connections explorer works without it."
+  open_constellation: Open the Connections explorer
+  open_view: Open this view
+  built_with: Drawn with
+  all_views: All views of the graph
+  what: What you are looking at
+  how: How to use it
+  limits: What it does not show
+  limits_body: "The graph holds what the museum's sources state so far, and most records are drafts written with AI help that no human editor has read yet. A missing line means no relation is on record, not that there was none."
+  workbench_title: The Living Archive
+  workbench_lede: "The research workbench: neighbourhoods, the road between two records, recorded positions, a map, a table and exports."
+  v3d_title: The constellation in three dimensions
+  v3d_lede: "A record and its neighbours as a cloud of points you can turn, enter and fly through."
+  v3d_what: "Each point is a record, coloured by its kind and sized by the number of relations it has on record. Each line is a relation, coloured by its family; small lights travel along a line, from its first record to its second, when the relation carries its own source."
+  v3d_how: "Drag to turn the cloud, scroll or pinch to move closer, drag with the right button to slide. Click a point to read its record; from the card you can make it the centre. Click a line to read the relation."
+  timeline_title: Generations on the line of years
+  timeline_lede: "A scholar, the teachers before and the students after, each drawn across the Hijri years of a life."
+  timeline_what: "Each bar runs from a birth to a death in Hijri years; the second ruler gives the Gregorian years. Where only one of the two dates is on record, a diamond stands at that year. Curves join a teacher to a student. A curve is drawn in broken red when the dates on record would have the teacher born after the student died: a place to go back to the sources."
+  timeline_how: "Choose a scholar and how many generations to draw, then Show. Click a bar to read the record and light its ties; from the card you can make that scholar the centre."
+  matrix_title: The grid of relations
+  matrix_lede: "A record's neighbourhood as a table of who is tied to whom, for when a drawing of lines would be a knot."
+  matrix_what: "The rows and the columns are the same records. A filled square says that the record of its row has a relation to the record of its column, and its colour is the family of the relation: learning, writing, dispute, influence, place, kinship, belonging, or mention."
+  matrix_how: "Choose a record, then order the grid by kind, by number of connections, by century or by name. Point at a square to read the relation, and click it to keep it in the panel. Click a name to read the record."
+  shape_title: The shape of the graph
+  shape_lede: "What the museum's graph is made of: how many records of each kind, how the kinds are tied to one another, and how the dated records fall across the Hijri centuries."
+  shape_what: "On the ring, each arc is a kind of record, and a band from one kind to another is as wide as the number of relations between them. The bars count the dated records of each Hijri century by kind. Every number is counted from the database on the day of its last sync."
+  shape_how: "Click an arc to read a kind's numbers and its busiest relations. Click a band to list the relations between two kinds. The table under the drawing has every kind of record and every kind of relation."
+  shape_card: Choose an arc or a band to read its numbers here.
+  galaxy_title: The graph at a glance
+  galaxy_lede: "The best-connected records of the museum and the relations among them, all at once."
+  galaxy_what: "Each point is one of the records with the most relations on record, and each line is a relation between two of the records shown. It is a picture of what the museum has recorded most about, not a ranking of importance. Relations that only say one record mentions another are left out unless you ask for them."
+  galaxy_how: "Scroll or pinch to move closer, and names appear. Point at a record to see its ties alone; click it to read it. To fly to a record that is on the map, type its name in the Find box and press Show."
+  tools_title: Take the graph into your own tools
+  tools_lede: "Open any view in Gephi Lite, download it in open formats, load the whole graph into your own Neo4j, or let an AI agent ask it."
+  tools_gephi_h: Open a view in Gephi Lite
+  tools_gephi: "Gephi Lite is a free, open-source network tool that runs in the browser. Every view of the graph has an Open in Gephi Lite button: it opens Gephi Lite in a new tab and hands it the address of the view as a GraphML file, which Gephi Lite loads from the museum's graph service. There you can run layouts, measure centrality, colour by any field and export an image."
+  tools_files_h: Download a view
+  tools_files: "Under every drawing are the same records and relations as files: GraphML for Gephi, Cytoscape and yEd; JSON-LD for linked-data tools; CSV for a spreadsheet. The workbench adds BibTeX for the sources, and PNG and SVG pictures. Each file names its licence, CC0, and the commit of the graph it came from."
+  tools_neo4j_h: Run the whole graph in your own Neo4j
+  tools_neo4j: "The museum's database is a copy of the graph kept in git, and the repository holds everything needed to make your own: a Docker file for a local Neo4j and the script that loads it. With your own copy you can write Cypher freely and use tools that connect straight to a database, such as Neo4j Browser, Bloom, NeoDash or neovis.js. The museum's public service does not accept Cypher and has no database login to give out."
+  tools_mcp_h: Let an AI agent ask the graph
+  tools_mcp: "The graph service is also a Model Context Protocol server with six read-only tools: find a record, read a neighbourhood, find the connection between two records, trace a scholar's teachers and students, follow a term, and compare recorded positions. Every answer carries the sources the records name."
+  tools_libs_h: The open-source libraries behind these pages
+  tools_libs: "Every drawing on these pages is made by an open-source library that receives its data from the graph service, never from the database directly."
+  tools_not_h: Tools we looked at and do not use here
+  tools_not: "Neo4j's own visualisation library, NVL, is free to use with Neo4j but is not open source. neovis.js and Popoto connect a visitor's browser straight to the database with a login, which a public page must not hold. Cosmograph is licensed for non-commercial use only; its open core, cosmos.gl, is under the MIT licence and remains an option for a larger map."
+  tools_repo: The repository
+  tools_guide: The developer guide
+  library: Library
+  licence: Licence
+  used_for: Used for
+  record: Record
+  scholar: Scholar
+  find: Find on the map
+  search_placeholder: "A name, for example al-Shafi'i"
+  suggestions: Records that match
+  hops: Hops
+  generations: Generations
+  size: Records to show
+  with_mentions: Include relations that only mention
+  order: Order
+  order_kind: By kind
+  order_degree: By connections
+  order_century: By century
+  order_name: By name
+  go: Show
+  spin: Turn slowly
+  stop: Stop turning
+  loading: Loading…
+  laying_out: "Arranging {n} records…"
+  failed: The graph could not be loaded. Try again in a moment.
+  not_found: "No record of that name. Try another spelling, or an id such as person/al-shafii."
+  not_on_map: "That name is not among the records on the map. Show more records, or open it in the workbench."
+  no_webgl: "This browser cannot draw in three dimensions. The table below lists the same records and relations."
+  counts: "{nodes} records, {edges} relations"
+  truncated: "The best-connected records are shown first."
+  none_dated: "None of these records has a year on record. The table below lists them."
+  undated: "{n} without a year on record"
+  card_empty: Choose a point to read its record here.
+  open_entry: Open the full museum entry
+  make_centre: Make it the centre
+  open_workbench: Open in the workbench
+  connections: Connections on record
+  century_n: "Century {n} AH"
+  century_head: Century (AH)
+  ah: AH
+  ce: CE
+  died_short: d.
+  legend_life: A life, from birth to death
+  anachronism: "The dates on record would have the teacher born after the student died"
+  relation: Relation
+  from: From
+  to: To
+  has_source: This relation carries its own source.
+  no_source: "No source is written on this relation itself; it rests on the sources of its record."
+  table_title: The same as a table
+  table_records: Records
+  table_relations: Relations
+  kind: Kind
+  kinds: Kinds of record
+  wanted: Wanted, no page yet
+  count: Count
+  other: Other kinds
+  records_n: "{n} records"
+  stubs_n: "{n} wanted records with no page yet"
+  relations_n: "{n} relations"
+  shape_counts: "{records} records of {classes} kinds, {relations} relations of {types} types"
+  between: "Between {a} and {b}"
+  per_century: Dated records by Hijri century
+  relation_types: Kinds of relation
+  export: Take it with you
+  export_graphml: Network file (GraphML)
+  export_jsonld: Linked data (JSON-LD)
+  export_csv: Table (CSV)
+  gephi: Open in Gephi Lite
+  gephi_note: "Gephi Lite is a free, open-source network tool that runs in the browser. It opens in a new tab and loads this view from the museum's graph service."
+  graph_from: "Graph as of commit {commit}"
+  canvas_label: "Drawing of connected records. The table below lists the same records and relations."
+  rel_other: Other relations
+  home_title: See the graph
+  home_lede: "Turn it in three dimensions, lay it along the centuries, or trace how two scholars are connected."

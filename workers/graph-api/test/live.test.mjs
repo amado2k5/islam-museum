@@ -124,6 +124,47 @@ test("MCP: an agent finds a record by its Arabic name and traces a connection in
   assert.equal(missing.isError, true);
 });
 
+test("the backbone is the best-connected records, joined only to each other, and never by a mere mention", { skip }, async () => {
+  const started = Date.now();
+  const { res, body } = await get("backbone?limit=1000&lang=en");
+  assert.equal(res.status, 200);
+  assert.equal(body.counts.nodes, 1000);
+  assert.ok(body.counts.edges > 1500, `the best-connected thousand are joined by ${body.counts.edges} relations`);
+  const ids = new Set(body.nodes.map((n) => n.id));
+  assert.equal(ids.size, 1000);
+  for (const e of body.edges) { assert.ok(ids.has(e.from) && ids.has(e.to), `${e.from} ${e.type} ${e.to}`); assert.ok(!["mentions", "about", "related_to"].includes(e.type), e.type); assert.ok(body.relations[e.type], e.type); }
+  for (const n of body.nodes) { assert.ok(!["passage", "source", "media"].includes(n.class), n.id); assert.ok(n.label, n.id); assert.ok(!n.stub, n.id); }
+  const ties = body.nodes.map((n) => n.ties);
+  assert.deepEqual(ties, [...ties].sort((a, b) => b - a), "in order of the ties drawn");
+  const joined = new Set(body.edges.flatMap((e) => [e.from, e.to]));
+  assert.ok(joined.size > 700, `${joined.size} of the thousand are joined to another on the map (the rest have their ties to records outside it)`);
+  const again = await get("backbone?limit=1000&lang=en");
+  assert.deepEqual(again.body.edges, body.edges, "the same request returns the same picture");
+  console.log(`  backbone: 1000 records, ${body.counts.edges} relations, ${JSON.stringify(body).length} bytes, ${Date.now() - started} ms for two requests`);
+  const people = (await get("backbone?limit=300&nodeTypes=person&relTypes=teacher_student&lang=ar")).body;
+  assert.ok(people.nodes.every((n) => n.class === "person"));
+  assert.ok(people.edges.every((e) => e.type === "student_of"));
+  const file = await handleRequest(new Request(`https://api.islam.museum/v1/graph/files/${people.queryHash}.graphml`), env, {});
+  assert.equal(file.status, 200);
+  assert.match(await file.text(), /<graphml[\s\S]*<edge /);
+});
+
+test("the shape of the graph adds up to what the database holds", { skip }, async () => {
+  const started = Date.now();
+  const { res, body } = await get("shape?lang=en");
+  assert.equal(res.status, 200);
+  const health = (await get("health")).body;
+  assert.ok(body.counts.classes >= 20, `${body.counts.classes} classes`);
+  assert.ok(body.counts.records + body.counts.stubs <= health.counts.nodes && body.counts.records + body.counts.stubs > health.counts.nodes - 5000, "records and stubs are the nodes, less the positions and the bookkeeping");
+  assert.ok(body.counts.relations <= health.counts.relationships && body.counts.relations > health.counts.relationships - 10000, "relations between records are the relationships, less the structural links of the positions");
+  assert.equal(body.relations.reduce((a, r) => a + r.count, 0), body.counts.relations);
+  assert.equal(body.types.reduce((a, t) => a + t.count, 0), body.counts.relations);
+  for (const c of body.classes) assert.ok(c.label && c.records >= 0, c.class);
+  for (const r of body.relations) assert.ok(r.label && r.count > 0, r.type);
+  assert.ok(body.centuries.every((c) => c.century_ah >= 1 && c.century_ah <= 16 && c.records > 0));
+  console.log(`  shape: ${body.counts.classes} classes, ${body.counts.records} records, ${body.counts.stubs} stubs, ${body.counts.relation_types} relation types, ${body.counts.relations} relations, ${body.relations.length} class-to-class rows, ${Date.now() - started} ms`);
+});
+
 test("the keep-alive write reaches the database", { skip }, async () => {
   const r = await heartbeat(env);
   assert.equal(r.ok, true);
