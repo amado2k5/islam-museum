@@ -2,14 +2,14 @@
 id: person/umm-talq
 lang: ur
 source_lang: ar
-translators: ["Claude Code (OCR-harvest worker E), claude-opus-5-5, translation"]
-provenance: { generated_by: "Claude Code (OCR-harvest worker E)", model: claude-opus-5-5, run: ocr-harvest-2026-11-04, source: "source/sifat-al-safwa-tartusi-2012 p.713" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/umm-talq.md}
 ---
 ## خلاصہ
-ام طلق [[place/basra|بصرہ]] کی ایک عابدہ تھیں جن کا ذکر ابن الجوزی نے [[work/sifat-al-safwa|صفۃ الصفوہ]] میں کیا ہے۔ {cite:sifat-al-safwa-tartusi-2012 p.713}
+ام تالیک ایک مذہبی خاتون تھیں [[place/basra|بصرہ]] ابن الجوزی کی جانب سے ریکارڈ کیا گیا [[work/sifat-al-safwa|اشرافیہ کی خصوصیات]]. {cite:sifat-al-safwa-tartusi-2012 p.713}
 
-## عبادت اور اقوال
-وہ شعبہ بن دخان سے روایت کرتے ہیں کہ وہ ہر دن رات چار سو رکعتیں پڑھتیں اور جتنا اللہ چاہتا قرآن پڑھتیں، اور عاصم جحدری سے ان کے اقوال: «جب سے اللہ نے مجھے اپنے نفس پر اختیار دیا، میں نے اسے اس کی خواہش نہیں دی»، اور «نفس بادشاہ ہے اگر تم اس کے پیچھے چلو، اور غلام ہے اگر تم اسے تھکاؤ»۔ {cite:sifat-al-safwa-tartusi-2012 p.713} سفیان بن عیینہ سے کہ انہوں نے اپنے بیٹے طلق سے کہا: «قرآن میں تمہاری آواز کتنی خوبصورت ہے — کاش یہ قیامت کے دن تم پر وبال نہ بنے»، تو وہ اتنا روئے کہ بے ہوش ہو گئے۔ {cite:sifat-al-safwa-tartusi-2012 p.713}
+## اس کی عبادت اور پسندیدگیاں
+شعیبہ بن دخان سے روایت آتی ہے کہ وہ ہر دن اور رات چار سو رکعہ نماز پڑھتی تھیں، قرآن کی تلاوت خدا کی مرضی کے مطابق پڑھتی تھیں۔ عاصم الجہدری سے ان کے الفاظ: "میں نے خود کو وہ نہیں دیا جس کی میں خواہش کرتی تھی جب سے اللہ نے مجھے اس پر اختیار دیا ہے،" اور "روح بادشاہ ہے اگر میں اس کی پیروی کروں، اور جب میں اسے تسلی دوں تو خادم ہے۔" {cite:sifat-al-safwa-tartusi-2012 p.713} سفیان ابن عینہ سے انہوں نے اپنے بیٹے طلا سے کہا: 'قرآن میں تمہاری آواز کتنی خوبصورت ہے—قیامت کے دن تم پر بوجھ نہیں پڑے گی۔' وہ روتے ہوئے بے ہوش ہو گئے۔ {cite:sifat-al-safwa-tartusi-2012 p.713}
 
-## ننھے زائرین کے لیے
-بصرہ کی ایک عابدہ جو بہت نماز پڑھتیں اور کہتیں کہ اگر تم نفس کی ہر خواہش مانو تو وہ تمہارا مالک بن جاتا ہے۔
+## نوجوان زائرین کے لیے
+بصرہ کی ایک مذہبی خاتون بہت دعا کرتی تھیں اور کہتی تھیں کہ اگر آپ جو چاہیں اطاعت کریں تو خود آپ کا مالک بن جاتا ہے۔

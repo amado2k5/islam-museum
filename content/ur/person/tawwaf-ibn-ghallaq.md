@@ -2,16 +2,15 @@
 id: person/tawwaf-ibn-ghallaq
 lang: ur
 source_lang: ar
-translators: ["Claude Opus 5.5 (claude-opus-5-5)"]
-status:
- review: published
-provenance: { generated_by: "Claude Code (OCR-harvest worker L)", model: claude-opus-5-5, run: ocr-harvest-2026-11-04, source: "alam-zirikli-1927-v2 PDF p. 52; translated from the Arabic page" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/tawwaf-ibn-ghallaq.md}
 ---
-## موجز
-طواف بن غلاق، «الاعلام» کے پہلے ایڈیشن کے مطابق، [[place/basra|بصرہ]] میں خروج کرنے والوں ⁦([[group/khawarij|خوارج]])⁩ کے سرداروں میں سے تھے۔ {cite:alam-zirikli-1927-v2 p. 52} زرکلی انہیں بہادر، متقی اور پرہیزگار کہتے ہیں — یہ زرکلی کا اپنا وصف ہے۔ {cite:alam-zirikli-1927-v2 p. 52}
+## خلاصہ
+طواف بن غلاق باغی رہنماؤں میں سے ایک تھے ⁦([[group/khawarij|خوارجی]])⁩ میں [[place/basra|بصرہ]]، علم کے پہلے ایڈیشن میں ان کی شرکت کے مطابق۔ {cite:alam-zirikli-1927-v2 p. 52} الزرقیلی انہیں بہادر، مذہبی اور دقیق قرار دیتے ہیں—یہ وصف خود الزرقیلی نے بیان کیا تھا۔ {cite:alam-zirikli-1927-v2 p. 52}
 
-## خروج اور قتل
-زرکلی کہتے ہیں کہ انہوں نے عبد القیس کے ستر آدمیوں کے ساتھ [[person/ubayd-allah-ibn-ziyad|عبید اللہ بن زیاد]] کے خلاف خروج کیا؛ عبید اللہ نے ان کے مقابلے کے لیے فوج بھیجی جس پر طواف غالب آئے اور بصرہ میں داخل ہوئے؛ اہلِ بصرہ نے لشکر کے ساتھ ان سے جنگ کی، ان کے اکثر ساتھی مارے گئے، اور وہ قتل کر کے سولی پر چڑھائے گئے۔ {cite:alam-zirikli-1927-v2 p. 52}
+## بغاوت اور موت
+الزرقالی کہتے ہیں کہ انہوں نے ان کے خلاف حملہ کیا [[person/ubayd-allah-ibn-ziyad|عبید اللہ بن زیاد]] عبدالقیس کے ستر آدمیوں کے ساتھ، عبید اللہ نے اس کے خلاف فوج بھیجی، جسے الطواف نے شکست دی اور بصرہ میں داخل ہو گیا؛ اس کے لوگ اس کے ساتھ مل کر اس سے لڑے، اس کے زیادہ تر سپاہیوں کو مار ڈالا اور اسے قتل اور صلیب پر چڑھا دیا۔ {cite:alam-zirikli-1927-v2 p. 52}
 
-## جو یہاں ذکر نہیں ہوا
-ترجمے کے سرنامے میں خروج کا سال او سی آر میں واضح نہیں، اور دوسری تواریخ اور کتبِ فرق میں ان کے بارے میں جو ہے وہ یہاں نہیں دیا گیا۔
+## یہاں کیا بات نہیں کی گئی
+اس کے داخلی راستے پر چڑھنے کا سال OCR میں واضح نہیں ہے، اور تاریخیں اور بدعات اس کے بارے میں کیا کہتی ہیں یہاں ذکر نہیں کی گئی۔
