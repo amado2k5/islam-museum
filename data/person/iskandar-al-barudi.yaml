@@ -6,8 +6,8 @@ names:
 gender: male
 roles: [physician, writer, scholar]
 traditions: [sunni]
-born: { edtf: "1856", hijri: "1273", calendar: gregorian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
-died: { edtf: "1921", hijri: "1340", calendar: gregorian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
+born: { edtf: "1856", hijri: "1273", calendar: gregorian, precision: year, status: tradition, note: "Born in Sidon; al-Zirikli gives 1272 AH for the same Gregorian year (al-A'lam vol. 1 p. 304).", sources: [source/mawsuat-a3lam-ulama-adaba, source/al-aalam] }
+died: { edtf: "1921", hijri: "1340", calendar: gregorian, precision: year, status: tradition, note: "Died at Suq al-Gharb, Lebanon; al-Zirikli gives 1339 AH for the same Gregorian year (al-A'lam vol. 1 p. 304).", sources: [source/mawsuat-a3lam-ulama-adaba, source/al-aalam] }
 summary:
   ar: "طبيب وأديب وصحفي ومربٍّ من لبنان، عمل في التربية والتعليم، وفي سلك القضاء."
   en: "A Lebanese physician, man of letters, journalist and educator, who worked in teaching and in the judiciary."
@@ -24,7 +24,7 @@ story_roles:
   - { role: physician, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
 relations:
   - { type: lived_in, target: place/lebanon, confidence: low, note: "Associated with لبنان per the record's own summary text; relation type pending review.", sources: [source/mawsuat-a3lam-ulama-adaba] }
-sources: [source/mawsuat-a3lam-ulama-adaba]
+sources: [source/mawsuat-a3lam-ulama-adaba, source/al-aalam]
 status:
   review: published
   completeness: 3

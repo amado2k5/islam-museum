@@ -28,9 +28,9 @@ occupations:
     note: "merge-map link from role 'jurist', Job Browser linking wave 43"
     sources: [source/shadharat-dhahab, source/wikidata, source/biblissima]
 relations:
-  - { type: born_in, target: place/aleppo, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
-  - { type: died_in, target: place/istanbul, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
-sources: [source/shadharat-dhahab, source/wikidata, source/biblissima]
+  - { type: born_in, target: place/aleppo, confidence: medium, note: "From Aleppo, where he studied first (al-A'lam vol. 1 p. 66; Shadharat al-Dhahab vol. 10 p. 444); also Wikidata.", sources: [source/al-aalam, source/shadharat-dhahab, source/wikidata] }
+  - { type: died_in, target: place/istanbul, confidence: high, note: "Settled and died in Constantinople (al-A'lam vol. 1 pp. 66-67; Shadharat al-Dhahab vol. 10 p. 444); also Wikidata.", sources: [source/al-aalam, source/shadharat-dhahab, source/wikidata] }
+sources: [source/shadharat-dhahab, source/al-aalam, source/wikidata, source/biblissima]
 external_ids:
   wikidata: Q4195341
   viaf: "44293423"
