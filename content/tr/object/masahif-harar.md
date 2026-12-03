@@ -2,9 +2,15 @@
 id: object/masahif-harar
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/object/masahif-harar.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/object/masahif-harar.md}
 ---
+## Genel Bakış
+"Harar Kur'anları", en azından on üçüncü yüzyıldan beri Afrika Boynuzu'ndaki İslami eğitimin önemli merkezlerinden biri olan Harar'da on sekizinci yüzyılın son on yıllarında üretilen bir Kur'an el yazmasıdır; şu anda Princeton Üniversitesi Kütüphanesi koleksiyonunda korunan ve 2022'de edinilen el yazması, daha sonra Hassan bin Adjou tarafından annesi Fatima Chachou onuruna Dieu'da hediye edildiği bir vakıf notuyla tanınmaktadır. {cite:journal18-mirza-harar}. 33 × 23 cm ölçüsündedir ve sayfa başına 15 satır Kur'an metni içeren tek bir cilttir. {cite:journal18-mirza-harar}.
 
-## Özet
-Etiyopya'nın Harar dilinde Afrika alfabesiyle yazılmış eski Kur'anlar; Afrika Boynuzu'ndaki İslam'ın derinliğinin bir kanıtı. {cite:wikidata}
+## Açıklama
+Harar Emirliği döneminde (1056/1647–1292/1887), on yedinci yüzyıl sonları ile on dokuzuncu yüzyıl sonları arasında Harar'da yüzlerce, hatta binlerce el yazması üretildi; bunların çoğu dini olup Arapça veya Arari dilinde yazılmıştır—Arap alfabesiyle yazılmış yerel bir dil—ve bunların birçoğu Etiyopya'da camilerde, mezarlarda, aile koleksiyonlarında ve müzelerde hâlâ bulunmakta, diğerleri ise dünya çapında koleksiyonlarda yayılmıştır {cite:journal18-mirza-harar}. Doğrusal, dekoratif ve fiziksel boyutlarında, Hassan Ben Adojou'nun el yazması, Harar'da bilimsel çevreler için üretilen 18. yüzyıl sonlarında hazırlanmış el yazmalarının modeliyle eşleşmektedir: Friuli'den Valentino Galvani suyu izleri taşıyan iki tür çizgili İtalyan kağıdına kopyalanmıştır {cite:journal18-mirza-harar}.
+
+## Arka Plan
+Geniş kenar boşlukları ve ayırt edici metin düzeniyle tek cildin kapsamlı biçimlendirmesini akademik bir okuyucu kitlesi için geliştirdi: eşik sayfası, düzeni Fıtihe Suresi ve Bekarah'ın ilk ayetlerini kesin bir bileşimde içeren bölümlere ayırır, çeşitli sabit okumalar altında her surenin ayetleri ve kelimeleri hakkında bilgiler ve kırmızı ve siyah renkte kenar notlarıyla dolu geniş kenar boşlukları okuma farklılıklarını genişletir; ilk sayfalar, on ikinci yüzyılda El-Şatibi'nin Kur'an okumalarına dair referans bilgilerini tekrar eder ve el yazmasını Tanrı'nın sözlerini ve O'nun okuma araçlarını sunan tek ciltlik bir ders kitabına dönüştürür {cite:journal18-mirza-harar}. Şu anda Harrar'ın el yazmalarından sadece bir başka örnek bilinmektedir: 20. yüzyıldan önce Afrika Boynuzu'ndan ayrıldığı bilinen bir başka örnek: Shawwal 1162 Hicri'de / Eylül-Ekim 1749'da Hac Saad bin Adish tarafından kopyalanan ve Nisan 1839'da Zanzibar'a ulaşan bir el yazması Kur'an {cite:journal18-mirza-harar}. Çizgili kağıtta Friuli'den Valentino Galvani Water'ın filigranları — 'Tri Color' işareti ve V.G. harfleri — yer alıyor ve bu tür kağıtların en eski tarihli örneği 1788 tarihli bir Etiyopya el yazmasındadır; bu el yazması, Halili Kur'an'ın en az dört sahibinin 1813 ile 1873 yılları arasında olduğunu ve bunların birkaçı Umman ile bağlantılı olduğunu belirtir {cite:journal18-mirza-harar}.
