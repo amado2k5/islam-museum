@@ -2,24 +2,21 @@
 id: building/qaytbay-complex-cairo
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-building-13
-  source: content/en/building/qaytbay-complex-cairo.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/building/qaytbay-complex-cairo.md}
 ---
-## Vue d’ensemble
-Le complexe funéraire d’[[person/qaytbay|al-Ashraf Qaytbay]] (1472–1474), au sud du [[place/eastern-cemetery-cairo|Cimetière oriental]], aujourd’hui quartier densément habité, est pour Yeomans un chef-d’œuvre parmi les mieux proportionnés et exécutés de son époque ; composition et plan inspirèrent [[building/emir-qurqumas-complex|Qurqumas]]. {cite:yeomans-islamic-cairo-2006 p.219}
+## Résumé
+Complexe [[person/qaytbay|Ashraf Qaitbay]] Al-Funèbres (1472-1474 M) de selatan [[place/eastern-cemetery-cairo|Cimetière de l'Est]], dans le quartier résidentiel densément peuplé d'aujourd'hui, Yumanz est considéré comme un chef-d'œuvre architectural et l'un des plus beaux bâtiments de son époque en termes de lignée et d'artisanat, et sa conception ainsi que son aménagement sont inspirés par un complexe [[building/emir-qurqumas-complex|Qarqamas]] Après ça. {cite:yeomans-islamic-cairo-2006 p.219}
 
-## Façade
-Le portail nord-est est entre minaret à droite et [[concept/sabil-kuttab|sabil-kuttab]] à gauche ; des marches mènent à sa coiffe trilobée de muqarnas et sa voûte d’arêtes incrustée d’ablaq kaléidoscopique de pierres terre cuite et biscuit. Sur base carrée, le minaret a trois fûts : octogone à niches carénées, fût d’entrelacs étoilés, pavillon à huit colonnes et fleuron bulbeux. Le sabil-kuttab équilibre pleins et vides, lourdes grilles de bronze en bas, fins moucharabiehs des arcades hautes sous avant-toits en porte-à-faux peints et dorés dedans. Pour Yeomans, les fenêtres jusqu’au mausolée forment un chef-d’œuvre de proportions, couronné de fleurs de lys. {cite:yeomans-islamic-cairo-2006 p.219} {cite:yeomans-islamic-cairo-2006 p.219} {cite:yeomans-islamic-cairo-2006 p.221} {cite:yeomans-islamic-cairo-2006 p.221}
+## Interface
+La porte du côté nord-est est entourée d'une tour à droite et [[concept/sabil-kuttab|Routes et livres]] À gauche ; elle monte par des escaliers et possède un couvercle à trois couches avec un muqarna et un plafond croisé avec une incrustation brillante semblable à un kakalogramme, avec des pierres et biscuits couleur argile grillées. {cite:yeomans-islamic-cairo-2006 p.219} La tour est située sur une base carrée avec trois colonnes : une tour octogonale avec des niches courbes, une tige avec des inscriptions en étoiles, un gibet de huit colonnes et un sommet rond. {cite:yeomans-islamic-cairo-2006 p.219} La fontaine et le livre sont équilibrés, solides et creux : de lourdes fenêtres en bronze en bas, de délicate mashrabiya dans l'étagère, sous le plafond en bois saisissant peint en or à l'intérieur. {cite:yeomans-islamic-cairo-2006 p.221} Yomanz considère l'agencement des fenêtres du sabil au dôme comme une leçon de proportion, avec un baldaquin en forme de fleur de lys. {cite:yeomans-islamic-cairo-2006 p.221}
 
-## Coupole
-Elle s’élève sur des rinceaux ondulants aux angles de transition ; entrelacs étoilés et arabesques mêlés innovent selon Yeomans, les coupoles antérieures n’ayant que géométrie. Pour Behrens-Abouseif, le dessin se conçoit à vol d’oiseau : étoile à seize pointes au sommet couvrant la moitié haute, prolongée en étoiles irrégulières à dix-sept pointes vers la base ; les arabesques masquent les irrégularités. {cite:yeomans-islamic-cairo-2006 p.221} {cite:yeomans-islamic-cairo-2006 p.221} {cite:yeomans-islamic-cairo-2006 p.222}
+## Dôme
+Ce dôme repose sur un rouleau ondulé au coin de la zone de transition, couvert de motifs étoilés entremêlés d'arabesque. L'introduction de l'arabesque est considérée comme une innovation, car auparavant, seule la coupole était géométrique. {cite:yeomans-islamic-cairo-2006 p.221} Behrens Abu Saif analyse ce motif comme une image prise du haut de la vue : une étoile à seize pointes centrées au sommet du dôme en recouvre le sommet, avec des lignes allongées formant une rangée irrégulière d'étoiles à dix-sept pointes pointant vers la base, avec des arabesques remplissant l'espace pour dissimuler les irrégularités. {cite:yeomans-islamic-cairo-2006 p.221} {cite:yeomans-islamic-cairo-2006 p.222}
 
-## Madrasa
-L’intérieur cruciforme suit la [[concept/qaa|qa’a]] : durqa’a encaissée sous lanterne octogonale, deux iwans inégaux sous arcs en fer à cheval, le grand salle de prière, latéraux en hautes niches étroites. Superbe toiture peinte et dorée : figures étoilées à quatorze côtés, huit médaillons d’arabesques, médaillon calligraphique central, sur sol de marbre polychrome à cercles entrelacés et chevrons. Le mihrab a perdu son marbre mais subsiste le minbar originel, l’un des plus beaux, égal à l’autre de Qaytbay au Victoria and Albert Museum. {cite:yeomans-islamic-cairo-2006 p.222} {cite:yeomans-islamic-cairo-2006 p.222} {cite:yeomans-islamic-cairo-2006 p.223}
+## École
+À l'intérieur de l'école, un guerrier sous la forme de [[concept/qaa|Hall]], avec une basse salle au centre avec un toit octogonal en forme de lanterne, entourée de deux iwan inégaux à arcs sur piédestal, le plus grand étant la salle de prière, et de deux iwan lacatéraux en forme de niches étroites et hautes. {cite:yeomans-islamic-cairo-2006 p.222} Le plafond est doré et peint avec un luxe extraordinaire, et la lanterne présente des motifs d'étoiles avec quatorze formes latérales et huit coupes arabesquesques, un plafond central avec des inscriptions, et le sol est en marbre coloré avec des cercles entrelacés et des décorations brisées. {cite:yeomans-islamic-cairo-2006 p.222} Le mihrab en marbre a été retiré, mais la chaire d'origine subsiste, l'une des meilleures de l'époque, comparable aux autres chaires de Qaitbay du Victoria and Albert Museum. {cite:yeomans-islamic-cairo-2006 p.223}
 
 ## Complexe multifonctionnel
-Outre mosquée, mausolée et madrasa, il comprenait maq’ad, loggia de réception au deuxième niveau issue de l’habitat, logements soufis et rab’ au-dessus des magasins d’une wakala. {cite:yeomans-islamic-cairo-2006 p.224}
+Le complexe comprenait, avec la mosquée, le dôme et l'école, un banc, notamment l'arcade de réception au deuxième étage, issue du bâtiment résidentiel, la résidence des soufis, ainsi qu'un quartier d'entrepôt au-dessus de l'agent. {cite:yeomans-islamic-cairo-2006 p.224}

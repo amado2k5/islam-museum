@@ -2,20 +2,16 @@
 id: building/qasr-qubadh-basra
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-building-12
-  source: content/en/building/qasr-qubadh-basra.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/building/qasr-qubadh-basra.md}
 ---
-## Vue d’ensemble
-Palais de [[place/basra|Bassora]], dit de Qubadh et d’al-Hajjaj. {cite:umari-masalik-1924 p. 248}
+## Vue d'ensemble
+Palais à [[place/basra|Bassorah]], connu sous les noms de Qasr Al-Qabad et Qasr Al-Hajjaj. {cite:umari-masalik-1924 p. 248}
 
 ## Histoire
-Avant le tracé de la ville, les rois sassanides y résidaient pour la chasse et la cavalerie en partait vers les parcs de plaisance. Ruiné, il fut rebâti par [[person/al-hajjaj-ibn-yusuf|al-Hajjaj]], dont il prit le nom. {cite:umari-masalik-1924 p. 248}
+Avant la construction de la ville, elle était la résidence des rois sassanides lors de la chasse, et les chevaliers allaient sur leurs terres pour s'amuser. Puis la ville fut détruite jusqu'à ce que [[person/al-hajjaj-ibn-yusuf|Pèlerins]] Il l'a reconstruit et a pris ce nom. {cite:umari-masalik-1924 p. 248}
 
-## Joute de vantardise
-La célèbre joute entre Jarir et al-Farazdaq y eut lieu : al-Hajjaj leur demanda de venir vêtus comme leurs pères avant l’islam. {cite:umari-masalik-1924 p. 248}
+## Un concours fier
+Une bataille célèbre eut lieu entre Jarir et Al-Farazdaq, lorsque des pèlerins leur ordonnèrent de venir le voir vêtus des vêtements de leurs ancêtres à l'époque de l'ignorance. {cite:umari-masalik-1924 p. 248}
 
-Al-Farazdaq mit brocart et soie et s’assit sous une coupole. Jarir prit cotte de mailles, épée et lance, accompagné de quarante cavaliers des Banu Yarbu’. {cite:umari-masalik-1924 p. 248}
+Al-Farazdaq portait du brocart et de la soie et s'asseyait au sommet du dôme. Garir portait une armure en chaîne, était attaché par une épée, portait une lance, et arriva avec quarante cavaliers de la tribu Yarbu. {cite:umari-masalik-1924 p. 248}

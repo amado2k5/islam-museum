@@ -2,18 +2,15 @@
 id: building/nila-gumbad-delhi
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-building-11
-  source: content/en/building/nila-gumbad-delhi.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/building/nila-gumbad-delhi.md}
 ---
-## Vue d’ensemble
-Nila Gumbad (« coupole bleue ») se dresse juste hors de l’angle sud-est de l’enceinte du [[building/humayun-tomb|tombeau de Humayun]], dominant le chemin de fer. Carré à angles chanfreinés, à quatre baies ouvertes sans mihrab, il porte une coupole simple moins qu’hémisphérique sur tambour cylindrique. Son nom vient du carrelage surtout bleu qui le couvrait, presque intact au nord, motifs géométriques verts, bleus, jaunes et blancs. {cite:nath-history-of-mughal-architecture-1-1982 p. 197} {cite:nath-history-of-mughal-architecture-1-1982 p. 197}
+## Vue d'ensemble
+Nila Gonbad (« Dôme Bleu ») est un mausolée situé dans le coin sud-est, à l'extérieur de la place [[building/humayun-tomb|Maqam Humayun]] Directement ce dôme fait face aux voies ferrées, avec des protuberances carrées inclinées à ses coins, recouvert par un seul dôme inférieur à un dôme hémisphérique au niveau du col cylindrique, et les quatre portes s'ouvrent sans mihrab. {cite:nath-history-of-mughal-architecture-1-1982 p. 197} Le nom fut choisi parce que le Qishani bleu le recouvrait, et la majeure partie restait sur la façade nord avec des couleurs verte, bleue, jaune et blanche, en particulier le bleu, avec des formes géométriques. {cite:nath-history-of-mughal-architecture-1-1982 p. 197}
 
-## Intérieur et coupole
-La salle est artificiellement divisée en deux étages ; ses arcs ont d’audacieux médaillons de stuc à arabesques, et l’intrados une belle arabesque incisée surtout bleue et rouge profond, entourée de huit panneaux tels des lustres colorés. La coupole de brique se fond dans le tambour sur le soubassement de moellons : Nath y voit l’évolution future de la coupole bulbeuse. Une assise de briques de pierre rouge finement taillées contraste à la naissance ; le revêtement bleu de toute la coupole s’est largement détaché. {cite:nath-history-of-mughal-architecture-1-1982 p. 197} {cite:nath-history-of-mughal-architecture-1-1982 p. 198} {cite:nath-history-of-mughal-architecture-1-1982 p. 198} {cite:nath-history-of-mughal-architecture-1-1982 p. 198}
+## À l'intérieur et à l'intérieur
+La salle intérieure est artificiellement divisée en deux couches, avec des rosettes en plâtre qui dépassent de leurs arcs, et à l'intérieur du dôme se trouve de magnifiques plâtres décorés d'incrustations, principalement bleu et rouge foncé, entourés de huit panneaux ressemblant à des lustres. {cite:nath-history-of-mughal-architecture-1-1982 p. 197} {cite:nath-history-of-mughal-architecture-1-1982 p. 198} Le dôme est fait de briques sur la structure à ordures, et il pénètre dans le cou et le cou à l'intérieur. Nath pense que ce dôme rond est originaire d'ici. {cite:nath-history-of-mughal-architecture-1-1982 p. 198} À la base du dôme, on trouve des rangées de briques rouges polies créant un contraste de couleurs, et tout le dôme est recouvert de tuiles bleues, dont la plupart se sont détachées. {cite:nath-history-of-mughal-architecture-1-1982 p. 198}
 
-## Attribution et date
-Ni pierre tombale ni inscription persane. La tradition l’attribue à Fahim Khan, serviteur d’Abd al-Rahim Khan-i Khanan sous Jahangir ; Nath juge cela sans fondement : coupole simple, stuc incisé, carreaux et absence de pierre de taille indiquent une date bien antérieure, vers 1560. {cite:nath-history-of-mughal-architecture-1-1982 p. 198}
+## Lignée et datation
+Le bâtiment ne présente aucune preuve ni inscription persane, et est couramment attribué à Fahim Khan, le serviteur d'Abdul Rahim Khan Khanan à l'époque de Jahangir. Nath considérait cela comme une erreur infondée, et son seul dôme, décoré de plâtre et de plâtre sculptés, ainsi que l'absence de pierres, indiquent que le dôme est bien plus ancien, estimé vers 1560. {cite:nath-history-of-mughal-architecture-1-1982 p. 198}

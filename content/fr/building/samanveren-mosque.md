@@ -2,15 +2,12 @@
 id: building/samanveren-mosque
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-building-14
-  source: content/en/building/samanveren-mosque.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/building/samanveren-mosque.md}
 ---
-## Vue d’ensemble
-Samanveren Camii, « mosquée de l’Inspecteur de la paille », est au-dessus d’Ağızlıkçı Sokağı à Istanbul ; fondée par Sinan Ağa, inspecteur de la paille sous Mehmet le Conquérant, d’où le nom. {cite:freely-ottoman-architecture-2011 pp.130-131}
+
+## Vue d'ensemble
+La mosquée Samanferin Kami, appelée la « mosquée de l'inspecteur de paille », est située sur la colline au-dessus d'Agzlikı Sokağı à Istanbul ; elle a été construite par un homme nommé Sinan Agha, qui était officier de paille à l'époque de Mehmed le Conquérant, d'où son nom {cite:freely-ottoman-architecture-2011 pp.130-131}.
 
 ## Architecture
-Édifice pittoresque de brique et pierre, restes du minaret originel ornés de briques en feuilles ; l’actuel, à loggia d’arcades du muezzin au lieu d’un şerefe, vient d’une restauration moderne. La mosquée est à l’étage sur rez-de-chaussée voûté, presque jumelle de Timurtaş Camii voisine ; toutes deux du temps de Fatih, dates précises inconnues. {cite:freely-ottoman-architecture-2011 p.131} {cite:freely-ottoman-architecture-2011 pp.131-132}
+C'est un vieux bâtiment en brique et pierre orné d'une décoration exotique en briques semblable à des feuilles sur les vestiges du mausolée d'origine ; la tour actuelle, qui a remplacé la loggia en arc du muezzin, fait partie de la restauration moderne {cite:freely-ottoman-architecture-2011 p.131}. La mosquée elle-même est située au premier étage, au-dessus d'un rez-de-chaussée à dôme, et est jumelle de la mosquée adjacente de Teymurtaş ; toutes deux datent de l'époque de Fatih, bien que la date exacte soit inconnue {cite:freely-ottoman-architecture-2011 pp.131-132}.

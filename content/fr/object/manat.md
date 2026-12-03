@@ -2,21 +2,17 @@
 id: object/manat
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-object-11
-  source: content/en/object/manat.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/object/manat.md}
 ---
 ## Résumé
-Manat est l’une des plus anciennes idoles des Arabes dans le récit d’al-Raheeq al-Makhtum. Elle se dressait à al-Mushallal, sur la côte de la mer Rouge près de [[place/qudayd|Qudayd]], et comptait, avec [[object/al-lat|al-Lat]] et [[object/al-uzza|al-Uzza]], parmi leurs plus grandes idoles {cite:mubarakpuri-raheeq p.35} {cite:mukhtasar-sirat-al-rasul p.12}.
+Manat est considérée comme l'une des plus anciennes statues arabes du roman « Le Nectar scellé ». Cette statue est située dans une cascade, sur la côte de la mer Rouge près de [[place/qudayd|plus long]], et coopérant avec [[object/al-lat|Latt]] و [[object/al-uzza|Aspirant]] Il est l'un de leurs plus grands idoles {cite:mubarakpuri-raheeq p.35} {cite:mukhtasar-sirat-al-rasul p.12}.
 
-## L’ordre des idoles
-L’auteur note que Manat comptait parmi leurs plus anciennes idoles. Ils adoptèrent ensuite al-Lat à Taïf, puis al-Uzza à Wadi Nakhla. L’association de partenaires à Dieu et les idoles se multiplièrent alors dans toutes les parties du Hedjaz, jusqu’à ce que chaque tribu ait une idole, puis chaque maison {cite:mubarakpuri-raheeq p.35}. Les rites de son culte sont traités dans [[concept/ibadat-al-asnam-jahiliyya|Le culte des idoles dans la Jahiliyya]].
+## Selon l'ordre de la statue
+L'auteur montre que l'une de leurs plus anciennes statues est Manat. Puis ils capturèrent Taif, puis prirent Al-'Azza dans le Wadi Nakhla. Puis le polythéisme se multiplia et les idoles augmentèrent dans toutes les parties du Hijaz, jusqu'à ce que chaque tribu ait une statue, puis chaque maison {cite:mubarakpuri-raheeq p.35}. Ses rituels de culte sont couverts par [[concept/ibadat-al-asnam-jahiliyya|L'idolâtrie à l'époque préislamique]].
 
-## Ce qui n’est pas traité ici
-La vénération des Aws et des Khazraj pour Manat, et sa démolition à ses entrées après la conquête.
+## Ce qui n'est pas mentionné ici
+Il vénéra al-Aws et Khazraj jusqu'à Lamnat, et les détruisit à l'entrée après la conquête.
 
 ## Pour les jeunes visiteurs
-Manat est une ancienne idole de la côte maritime entre La Mecque et Médine, que certains Arabes adoraient avant l’Islam.
+Manat est une statue ancienne située sur la côte entre La Mecque et Médine, et certains Arabes la vénéraient avant l'islam.

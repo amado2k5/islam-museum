@@ -2,12 +2,12 @@
 id: building/turbe-of-idris-baba
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
 status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-fr-2026-12-01, source: content/en/building/turbe-of-idris-baba.md}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/building/turbe-of-idris-baba.md}
 ---
 ## Vue d'ensemble
-La tombe d'İdris Baba se dresse à l'extérieur des murs de Pécs, dans un petit bois de la rue Nyár, au nord-ouest de la ville, sur le site d'un ancien cimetière musulman ; elle est octogonale, à dôme et en brique, l'une des deux tombes Bektashi encore existantes en Hongrie, aux côtés de celle de [[person/gul-baba|Gül Baba]]. {cite:yilmaz-ottoman-architecture-hungary-2024 p. 121} L'historien İbrahim Peçevi écrivit d'une conversation avec İdris Baba en 1591, et Evliya Çelebi le mentionne dans son récit de Pécs en 1663. {cite:yilmaz-ottoman-architecture-hungary-2024 p. 121}
+La tombe d'Idris Baba se trouve à l'extérieur du mur de la plage, dans une petite forêt de la rue Niyar, au nord-ouest de la ville, sur le site d'un ancien cimetière musulman ; cette tombe est de forme octogonale, à dôme et en brique, et fait partie des deux tombes Bektashi restantes en Hongrie, ainsi qu'une tombe [[person/gul-baba|Giant Chin]]. {cite:yilmaz-ottoman-architecture-hungary-2024 p. 121} L'historien Ibrahim Bečevi écrivit à propos d'une conversation avec Idris Baba en 1591, et Evlie Ħelebi en fit mention dans son roman sur Peć en 1663. {cite:yilmaz-ottoman-architecture-hungary-2024 p. 121}
 
 ## Histoire
-Après 1693, la tombe devint une chapelle, une abside étant ajoutée à la place d'une de ses fenêtres ; restaurée dans les années 1960 en tant que tombe, elle est ouverte aux visiteurs, et le musée Gül Baba abrite une figure symbolique d'İdris Baba. {cite:yilmaz-ottoman-architecture-hungary-2024 p. 121}
+Après 1693, la tombe devint une chapelle, et une abside fut ajoutée pour remplacer l'une de ses fenêtres ; la tombe fut restaurée dans les années 1960 en tant que tombe, ouverte aux visiteurs, et le musée Gülbaba abrite la figure symbolique d'Idris Baba. {cite:yilmaz-ottoman-architecture-hungary-2024 p. 121}
