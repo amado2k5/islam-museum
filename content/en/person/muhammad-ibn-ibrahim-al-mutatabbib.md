@@ -2,10 +2,11 @@
 id: person/muhammad-ibn-ibrahim-al-mutatabbib
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/muhammad-ibn-ibrahim-al-mutatabbib.md}
 ---
 
-## Overview
-Muhammad ibn Ibrahim al-Mutatabbib, private physician to the Ottoman sultan Ahmed I, who ascended the throne in 1603 CE. He died in 1029 AH (1620 CE). {cite:mawsuat-a3lam-ulama-adaba}
+## Summary
+Muhammad bin Ibrahim al-Muttabib was the personal physician of the Ottoman Sultan Ahmed I, who ascended the throne in 1603 AD. He died in 1029 AH (1620 AD). {cite:mawsuat-a3lam-ulama-adaba}
 
-The data need an additional source for his life and his works.
+It requires an additional source for his biography and writings.

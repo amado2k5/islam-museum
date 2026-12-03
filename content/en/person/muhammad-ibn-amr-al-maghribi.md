@@ -2,21 +2,21 @@
 id: person/muhammad-ibn-amr-al-maghribi
 lang: en
 source_lang: ar
-translators: ["Claude Code, claude-fable-5-2, translation"]
-status: { review: draft }
-provenance: { generated_by: "Claude Code", model: claude-fable-5-2, run: microsd-books-b44, source: "حلية الأولياء (دار الكتب العلمية 1988) 10/128-130" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/muhammad-ibn-amr-al-maghribi.md}
 ---
 ## Summary
-Muhammad ibn Amr al-Maghribi. [[person/abu-nuaym-al-asbahani-ahmad|Abu Nu'aym]] gives him notice 471 in the tenth volume of [[work/hilyat-al-awliya|Hilyat al-Awliya]]; he describes him as devoted to worship with the sight of his Object of worship, pure of sharing in the meals of eaters, and absent from them. The notice runs from page 128 to the start of page 130. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/128-130}
+Muhammad bin Amr al-Maghribi. He is a biography of [[person/abu-nuaym-al-asbahani-ahmad|Abu Naeem]] In the tenth part of "[[work/hilyat-al-awliya|The ornament of the saints]]" (Translation 471), describing him as having worshipped by seeing his idol, pure from sharing with those who were fed, absent from them. The biography extends from page 128 to the beginning of page 130. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/128-130}
 
-## Abu Zur'a's report
-Ishaq ibn Ahmad al-Farisi relates: I heard Abu Zur'a say that eighteen days would pass over Muhammad ibn Amr al-Maghribi without his tasting food or drink, and that he had not seen anyone in Egypt more upright than him. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/128}
+## At Abu Zur'ah
+Ishaq ibn Ahmad al-Farsi narrated to him: I heard Abu Zur'ah say: He used to come to Muhammad ibn Amr al-Maghribi for eighteen days without tasting food or drink; I have not seen anyone better than him in Egypt. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/128}
 
-## His eating in Ramadan
-The report says that Muhammad ibn Amr ate two meals in Ramadan without strain; the sentence that follows is cut off in the scan and is not recorded here. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/128}
+## Eat it in Ramadan
+The narration mentions that Muhammad ibn Amr used to eat two meals in Ramadan without affectation, and the following sentence is excluded from the scanning and is not confirmed here. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/128}
 
-## The hadith about Moses and the people in God's shade
-He transmits a hadith from Abu Idris Ha'idh Allah that Moses said: my Lord, who is in Your shade on a day when there is no shade but Yours? He said: those who remember Me and love one another for My majesty; they are in My shade on a day when there is no shade but Mine. He said: my Lord, who are Your chosen among Your servants? He said: everyone whose heart is God-fearing and whose hands are clean, who does not come to a relative, walks gently and speaks rightly, and whose mountains move while he does not. He said: my Lord, who dwells in Your holy enclosure? He said: those whose eyes do not look at adultery, who do not put usury into their wealth nor take bribes in their judgement, with truth in their hearts and truth on their tongues; they dwell in My holy enclosure. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/129}
+## The Hadith of Moses about the People of the Shadow of God
+It is narrated from Abu Idris, may Allah protect us, that Moses said: "My Lord, who is in Your shade on the Day when there is no shade except You?" He said: "Those who remember Me and love one another in My majesty, those are in My shade on the Day when there is no shade except My shade." He said: "O Lord, who among Your servants is the purest of Your servants?" He said: "Every pious heart, pure in hands, does not come to a relative, walks lightly, and speaks rightly. Mountains move away but do not disappear." He said: "O Lord, who dwells in the hollow of Jerusalem with You?" He said: "Those whose eyes do not look at adultery, do not place usury in their wealth, and do not take bribes in their judgment, have truth in their hearts and truthful tongues on their tongues, those will dwell in the sacred fold." {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/129}
 
-## The hadith of Aisha about the light
-Muhammad ibn Amr relates from Aisha that the Prophet slept beside her, then woke; she felt lonely for him and heard him pray; she performed ablution and prayed behind him; he prayed as long as God willed; a light came until the whole house was lit, then it went; then a light came stronger still, so that if a mustard seed had been in my house I would have picked it up; then the Prophet turned away. She asked: O Messenger of God, what was this light you saw? He said: did you see it, Aisha? She said: yes. He said: I asked my Lord for my community and He gave me a third of them; I praised and thanked Him; then I asked for the rest and He gave me a second third; I praised and thanked Him; then I asked for the third third and He gave it; I praised and thanked Him. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/130}
+## Aisha's Hadith in Light
+Muhammad ibn Amr narrates from Aisha who said: The Messenger of Allah slept beside me and then woke up. I felt lonely for him and heard him praying, so I performed ablution and prayed behind him. The night lasted as long as Allah willed. Then a light came that illuminated the entire house, then he left. Then a light stronger than that came, even if mustard was in my house, I would have picked it up. Then the Messenger of Allah left, and she said: O Messenger of Allah, what is this light that you saw? He said: And you saw it, Aisha? She said: Yes. He said: I asked my Lord in my nation and He gave me a third of them, so I praised and thanked Him. Then I asked him for the rest, and He gave me the second third, so I praised and thanked him. Then I asked him for the third third, and He gave it to me, so I praised Him and thanked Him. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/130}

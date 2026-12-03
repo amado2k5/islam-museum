@@ -2,9 +2,14 @@
 id: person/ibn-awad
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibn-awad.md}
 ---
-## Overview
-Abd al-Rahman ibn 'Awad was a Hijazi judge, born and died at Yanbu' in 1293 AH (1876 CE). He studied at al-Azhar, took his fiqh in the Hanafi school and travelled to Jaghbub, then held the judgeship of Yanbu' from 1280 AH until his death. {cite:al-aalam v.3 p.320}
+## Summary
+Abdul Rahman bin Awad, a Hijazi judge, born and died in Yanbu, died in 1293 AH (1876 AD). {cite:al-aalam vol. 3 p. 321}
 
-Al-Zirikli heard from members of the Al 'Awad in the Hijaz that he left writings. {cite:al-aalam v.3 p.320}
+## His Education and Judgment
+He studied at Al-Azhar, studied Hanafi jurisprudence, and traveled to Jaghbub. He was appointed judge of Yanbu in 1280 AH and remained there until his death. {cite:al-aalam vol. 3 p. 321}
+
+## His Works
+Al-Zarkali mentions that he heard from some of the Al-Awad family in the Hijaz that he had writings, and he does not name any of them. {cite:al-aalam vol. 3 p. 321}

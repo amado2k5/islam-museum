@@ -2,14 +2,14 @@
 id: person/khalaf-al-ahmar
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/khalaf-al-ahmar.md}
 ---
+## Summary
+Khalaf bin Hayyan bin Muharraz Al-Ahmar was a narrator and linguist from Basra, known for memorizing Arabic poetry and narrating {cite:mawsuat-a3lam-ulama-adaba p. 338-339}.
 
-## Overview
-Khalaf ibn Hayyan ibn Mihraz al-Ahmar, a transmitter and philologist from Basra, known for his memorisation and transmission of Arabic poetry. {cite:mawsuat-a3lam-ulama-adaba p. 338-339}
+## His Life
+He was born around the year 115 AH (733 AD) and died in 180 AH (796 AD) {cite:mawsuat-a3lam-ulama-adaba p. 338-339}.
 
-## Life
-He was born around 115 AH (733 CE) and died in 180 AH (796 CE). {cite:mawsuat-a3lam-ulama-adaba p. 338-339}
-
-## What is not stated here
-The data do not record his teachers or his pupils. It needs an additional source.
+## What is not mentioned here
+The data does not include his teachers or his disciples. He needs an additional source.

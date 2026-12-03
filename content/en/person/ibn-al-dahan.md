@@ -2,10 +2,11 @@
 id: person/ibn-al-dahan
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibn-al-dahan.md}
 ---
 ## Summary
-Abu Muhammad Sa'id b. al-Mubarak b. 'Ali b. 'Abdallah, known as Ibn al-Dahan the Baghdadi grammarian; he heard hadith from Abu'l-Qasim Hibat Allah b. al-Husayn and Abu Ghalib Ahmad b. al-Hasan b. al-Minhal — the imam of his age in grammar. {cite:wafayat-ayan}
+Abu Muhammad Saeed ibn Mubarak ibn Ali ibn Abdullah, known as Ibn al-Dadhan al-Lughdai al-Lughdi; he heard hadith from Abu al-Qasim Hibatullah ibn al-Husayn and Abu Ghalib Ahmad ibn al-Hasan ibn al-Manhal — the imam in the rules of religious studies in his era. {cite:wafayat-ayan}
 
 ## Works
-His works: a commentary on *al-Idah wa'l-takmil* in forty-three volumes, the *Fusul al-kubra* and *Fusul al-sughra*, his commentary on Ibn Jinni's *al-Luma'* called *al-Ghurra*, *al-'Arud*, *al-Durus fi'l-nahw*, *al-Risala al-Sa'idiyya* on kalam principles, and *Zad al-ma'askar wa-zahr al-riyad* in seven volumes. {cite:wafayat-ayan}
+His works: commentary on *Al-'idah wa al-Takamul* in forty-three volumes, *Chapters of Majority* and *Chapters of Lesson*, and his commentary on *Al-Lum'ah* by Ibn Jinni called *Al-Ghurrah*, *Al-'Arud*, *Al-Asr fi al-Nahd*, *Al-Risalah Al-Sa'idiyya* on the principles of theology, *Zad al-Ma'kar and Al-Zahra al-Riyadh* in seven volumes. {cite:wafayat-ayan}
