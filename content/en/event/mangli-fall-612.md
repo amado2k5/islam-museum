@@ -2,13 +2,14 @@
 id: event/mangli-fall-612
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/mangli-fall-612.md}
 ---
 ## Overview
-Ibn al-Athir relates that in Jumada al-Ula 612 AH [[person/mangli|Mangli]], lord of Hamadhan, Isfahan and al-Rayy, was defeated and killed while fleeing. {cite:kamil-ibn-al-athir p.364-365}
+Ibn al-Athir menceritakan bahwa pada hari Jumat Al-Ula 612 H [[person/mangli|Mangali]] Sayyid Hamadan, Isfahan dan Rayy, dikalahkan dan dibunuh saat kematiannya. {cite:kamil-ibn-al-athir p.364-365}
 
-## Background
-Mangli had taken the lands and killed Ayatghamish, and the caliph's court found fault with him for it. The caliph urged Uzbek ibn al-Bahlawan, lord of Azerbaijan, to fight him, and sent an army whose commander was Muzaffar al-Din Sunqur. He ordered [[person/muzaffar-al-din-kokburi|Muzaffar al-Din Kokburi]], lord of Irbil, to be commander of all the armies. {cite:kamil-ibn-al-athir p.364-365}
+## Latar Belakang
+Orang Mongol merebut tanah tersebut dan membunuh Ayagghamish, dan istana khalifah menyalahkannya atas hal itu. Khalifah Uzbekistan mendesak Ibn al-Bahlwan, penguasa Azerbaijan, untuk bertempur bersamanya dan mengirim pasukan yang dipimpin oleh Muzaffar al-Din Sunkur. Ia memerintahkan hal ini [[person/muzaffar-al-din-kokburi|Muzaffaruddin Kokburi]], Sayyid Erbil, untuk menjadi komandan semua pasukan. {cite:kamil-ibn-al-athir p.364-365}
 
 ## The battle
-Mangli took refuge in the mountains, and the caliph's army ran short of supplies. Then he camped with his army, attacked Uzbek and defeated him. On the next day he came down with all his army, and they fought very fiercely; Mangli was routed, fled and was killed. {cite:kamil-ibn-al-athir p.364-365}
+Mangli berlindung di pegunungan, dan pasukan khalifah kehabisan persediaan. Ia kemudian berkemah bersama pasukannya, menyerang orang Uzbek, dan mengalahkan mereka. Keesokan harinya, ia tenggelam bersama seluruh pasukannya, dan mereka bertempur dengan ganas; Mangli dikalahkan, melarikan diri, dan tewas. {cite:kamil-ibn-al-athir p.364-365}

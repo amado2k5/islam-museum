@@ -1,12 +1,13 @@
 ---
-id: "event/qarmatians-enter-sanaa-in-rajab-294-ah-and-hold-it-for-three-years"
+id: event/qarmatians-enter-sanaa-in-rajab-294-ah-and-hold-it-for-three-years
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/qarmatians-enter-sanaa-in-rajab-294-ah-and-hold-it-for-three-years.md}
 ---
 
 ## Overview
-On Saturday, the first of Rajab 294 AH, the Qarmatians enter Sanaa and sack it, killing those in the houses of the Alawis and others. They hold the city for three years less eleven days.
+Pada hari Sabtu, tanggal pertama Rajab 294 H, orang Qarmatia memasuki Sana'a, menjarahnya, dan membunuh mereka yang tinggal di rumah Alawit dan lainnya. Mereka menguasai kota itu selama tiga tahun dikurangi sebelas hari.
 
 ## Detail
-The book describes a sack in which the Qarmatians killed everyone found in the houses of the Alawis and others, and took large spoils. It says they held Sanaa and its districts for three years less eleven days, destroying the city, and that a sickness then killed a great number of them. Asad and Ibn Kayyala went to Qadam and Jarrah to Ghathr. The book's own Hijri dates are given as printed.
+Buku tersebut menggambarkan penjarahan di mana Qarmatian membunuh semua orang yang ditemukan di rumah Alawit dan lainnya, serta mengambil rampasan besar. Dikatakan mereka menguasai Sana'a dan sekitarnya selama tiga tahun dikurangi sebelas hari, menghancurkan kota, lalu membunuh banyak Marda. Asad dan Ibn Kayali pergi ke Qadam dan Jarrah ke Ghathr. Sebutkan tanggal kitab Hijriyah saat dicetak.

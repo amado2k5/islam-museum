@@ -1,12 +1,12 @@
 ---
 id: event/mutah-halt-at-maan
 lang: en
-source_lang: fr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/event/mutah-halt-at-maan.md}
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/mutah-halt-at-maan.md}
 ---
 ## Overview
-Mu'tah's army camped at [[place/maan|Mom]], in Syrian territory, as part of [[event/battle-of-mutah|the battle of Mu'tah]]. They were informed that Heraclius had descended to Mab, in the region of al-Balqa', with one hundred thousand Romans, and that similar troops had joined him from Lakhm, Judham, al-Qayn, Bahra', and Bali. {cite:ibn-hisham-saqqa}
+Aku berkemah tentara keras kepala di [[place/maan|Ibuku]], di wilayah Suriah, sebagai bagian dari [[event/battle-of-mutah|Pertempuran Mutah]]. Mereka melaporkan bahwa Heraclius telah mendarat di Map di wilayah Balqa bersama seratus ribu orang Romawi, dan pasukan serupa telah bergabung dengannya dari Lachem, Yehudham, Al-Qin, Buhra, dan Bali. {cite:ibn-hisham-saqqa}
 
-## The speech
-For two days, the soldiers hesitated about the possibility of requesting reinforcements. [[person/abd-allah-ibn-rawaha|Abd Allah ibn Rawaha]] encouraged and exhorted them to continue on their path in order to obtain one of the two good things: victory or martyrdom. {cite:ibn-hisham-saqqa}
+## Pidato
+Para tentara ragu selama dua hari tentang kemungkinan meminta bala bantuan. [[person/abd-allah-ibn-rawaha|Abdullah bin Al-Rawaha]] Dorong dan dorong mereka untuk terus melanjutkan jalan mereka demi mencapai salah satu dari dua hal baik: kemenangan atau martir. {cite:ibn-hisham-saqqa}

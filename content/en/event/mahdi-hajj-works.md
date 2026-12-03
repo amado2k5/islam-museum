@@ -2,10 +2,11 @@
 id: event/mahdi-hajj-works
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/mahdi-hajj-works.md}
 ---
 ## Overview
-Al-Suyuti says that in 161 AH [[person/al-mahdi|al-Mahdi]] ordered the road to Mecca to be built up, and he built palaces on it and made cisterns. He ordered that screens be removed from the mosques of Islam and that the pulpits be shortened to the size of the Prophet's pulpit. {cite:tarikh-khulafa-minhaj-1434 p.442}
+Al-Suyuti mengatakan bahwa pada tahun 161 H [[person/al-mahdi|Mahdi]] Ia memerintahkan pembangunan jalan menuju Mekah, membangun istana di atasnya, dan membangun waduk. Ia memerintahkan penghapusan layar dari masjid-masjid Islam dan pengurangan mimbar menjadi sebesar mimbar Nabi. {cite:tarikh-khulafa-minhaj-1434 p.442}
 
-## His pilgrimage in 160 AH
-Al-Mahdi performed the pilgrimage in 160 AH, and the keepers of the Ka'ba told him that they feared its collapse from the many curtains on it. He ordered them stripped, and kept only his own covering. Snow was carried to Mecca for him, and al-Suyuti quotes al-Dhahabi saying that this had never been arranged for any king. {cite:tarikh-khulafa-minhaj-1434 p.442}
+## Argumennya pada tahun 160 AH
+Al-Mahdi melaksanakan Haji pada tahun 160 H, dan para penjaga Ka'bah mengatakan bahwa mereka takut salju itu runtuh karena banyaknya tirai di atasnya. Ia memerintahkan agar salju itu dilepas dan tetap menutupi dirinya sendiri. Ia membawa salju ke Mekah demi dirinya, dan Al-Suyuti melaporkan bahwa Al-Dhahabi mengatakan hal itu tidak diatur untuk raja mana pun. {cite:tarikh-khulafa-minhaj-1434 p.442}

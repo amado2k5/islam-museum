@@ -2,13 +2,14 @@
 id: event/plague-819
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/plague-819.md}
 ---
-## Summary
-Ibn al-Imad reports that the year 819 AH began while famine and plague were still present in Egypt and Tripoli. {cite:shadharat-dhahab p.142}
+## Ringkasan
+Ibn al-Imad menyebutkan bahwa tahun 819 H dimulai saat kelaparan dan wabah masih terjadi di Mesir dan Tripoli. {cite:shadharat-dhahab p.142}
 
-## Losses
-It is said that ten thousand souls died in Tripoli in ten days. The plague spread widely through the lands, to the point that it is said only a few of the people of Isfahan were left. It is also said that the people of Fez counted those who died among them in a single month, and they were thirty-six thousand. {cite:shadharat-dhahab p.142}
+## Kerugian
+Dikatakan bahwa sepuluh ribu jiwa meninggal di Tripoli dalam waktu sepuluh hari. Wabah tersebut menyebar luas ke seluruh negeri, sehingga dikatakan hanya sedikit orang Isfahan yang tersisa. Juga dikatakan bahwa penduduk Fez berjumlah di antara mereka dalam satu bulan, berjumlah tiga puluh enam ribu. {cite:shadharat-dhahab p.142}
 
-## Another report from the year
-In the same year the sultan ordered the preachers, when they reached the prayer for him, to step down one step from the pulpit out of courtesy, so that the name of God and His Messenger would stand in a higher place than his own name. They did so, and the practice continued. {cite:shadharat-dhahab p.142}
+## Laporan lain tahun ini
+Pada tahun yang sama, Sultan memerintahkan para pengkhotbah, ketika mereka sampai di doa untuknya, untuk turun satu anak tangga dari mimbar sebagai bentuk sopan santun agar nama Allah dan Rasul-Nya memiliki status yang lebih tinggi darinya. Mereka melakukannya, dan sistem ini terus berlanjut. {cite:shadharat-dhahab p.142}

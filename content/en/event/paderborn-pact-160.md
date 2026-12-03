@@ -2,13 +2,14 @@
 id: event/paderborn-pact-160
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/paderborn-pact-160.md}
 ---
-## Summary
-In 160 AH, corresponding to 777 CE, [[person/sulayman-ibn-yaqzan-al-arabi|Sulayman ibn Yaqzan al-Arabi]], governor of Barcelona and Girona, contacted [[person/charlemagne-malik-al-ifranj|Charlemagne]] at Paderborn. {cite:tarikh-dawla-abbasiyya-taqqush p.80-82}
+## Ringkasan
+Pada tahun 160 H, yang bertepatan dengan 777 M, ia menghubungi [[person/sulayman-ibn-yaqzan-al-arabi|Suleiman bin Yaqzan Al-A'rabi]] Wali Barcelona dan Giranda di Charlemagne ([[person/charlemagne-malik-al-ifranj|Charlemagne]]) di Paderborn. {cite:tarikh-dawla-abbasiyya-taqqush p.80-82}
 
-## The plan
-This was arranged in understanding with [[person/husayn-ibn-yahya-al-ansari|Husayn ibn Yahya al-Ansari]], governor of Zaragoza, and [[person/abd-al-rahman-ibn-habib-al-fihri|Abd al-Rahman ibn Habib al-Fihri]], and with the encouragement of the caliph al-Mahdi. The plan was for Charlemagne to cross the Pyrenees to Zaragoza, which al-Arabi would hand over to him, while al-Fihri advanced from the Maghrib and camped at Murcia. Abd al-Rahman al-Dakhil would thus be encircled, and the country would declare its submission to Abbasid rule. {cite:tarikh-dawla-abbasiyya-taqqush p.80-82}
+## Rencana
+Hal ini dilakukan dengan kesepakatan [[person/husayn-ibn-yahya-al-ansari|Hussein bin Yahya Al-Ansari]] Gubernur Zaragoza, dan [[person/abd-al-rahman-ibn-habib-al-fihri|Abd al-Rahman bin Habib al-Fihri]], didorong oleh Khalifah al-Mahdi. Rencananya adalah Charlemagne menyeberangi Pegunungan Pyrenees ke Zaragoza, yang akan diserahkan oleh Badui, sementara Al-Fahri maju dari Maroko dan mendarat di Murcia. Ia akan mengepung Abd al-Rahman al-Dakhil dan menyatakan negara itu berada di bawah pemerintahan Abbasiyah. {cite:tarikh-dawla-abbasiyya-taqqush p.80-82}
 
-## The failure
-Abd al-Rahman al-Dakhil surprised al-Fihri and destroyed him, and al-Ansari closed the gates of Zaragoza against the Carolingians. When Charlemagne learned that the Saxons had risen in revolt in Germany, he returned in 162 AH, corresponding to 779 CE. The invasion failed, just as the Abbasids had failed to recover al-Andalus. {cite:tarikh-dawla-abbasiyya-taqqush p.80-82}
+## Kegagalan
+Abd al-Rahman mengejutkan al-Dakhil al-Fihr, yang membunuhnya, dan Ansari menutup gerbang Zaragoza bagi Karoling. Charlemagne mendengar tentang pemberontakan Saxon di Jerman, sehingga ia kembali pada tahun 162 H (779 M). Invasi itu gagal, begitu juga Abbasiyah, dalam merebut kembali al-Andalus. {cite:tarikh-dawla-abbasiyya-taqqush p.80-82}

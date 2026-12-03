@@ -2,14 +2,15 @@
 id: event/lian-between-uwaymir-and-his-wife
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/lian-between-uwaymir-and-his-wife.md}
 ---
 
-## Summary
-The mutual oath of cursing (li'an) occurred between [[person/uwaymir-al-ajlani|Uwaymir al-Ajlani]] and his wife after the Prophet's return from Tabuk in year 9 AH {cite:mubarakpuri-raheeq p. 439}.
+## Ringkasan
+Bagian kutukan bersama (Lian) terjadi di antara [[person/uwaymir-al-ajlani|Ouimir Al-Ajlani]] Dan istrinya setelah Nabi kembali dari Tabuk pada tahun 9 H {cite:mubarakpuri-raheeq p. 439}.
 
 ## The account
-Uwaymir accused his wife, and the two swore the mutual oaths before the Prophet by the procedure the Qur'an legislated in Sura al-Nur; then he separated them — among the first applications of the li'an ruling {cite:mubarakpuri-raheeq p. 439}.
+Owaimir menuduh istrinya, dan keduanya saling mengucapkan sumpah di hadapan Nabi sesuai dengan prosedur yang ditetapkan dalam Al-Qur'an dalam Surah An-Nur; kemudian mereka dipisahkan — salah satu penerapan awal dari pemerintahan orang yang tidak berhukum hukum sebelumnya. {cite:mubarakpuri-raheeq p. 439}.
 
 ## For young visitors
-A man accused his wife before the Prophet, who conducted between them the li'an procedure the Qur'an legislated, then separated them without wronging either.
+Seorang pria menuduh istrinya di hadapan Nabi, yang menjalankan prosedur lunak yang ditetapkan Al-Qur'an di antara mereka, lalu memisahkan mereka tanpa menyakiti salah satu dari mereka.

@@ -1,15 +1,15 @@
 ---
 id: event/mecca-springs-835
 lang: en
-source_lang: fr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/event/mecca-springs-835.md}
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/mecca-springs-835.md}
 ---
 ## Overview
-The "Shadharat al-Dhahab" reports that the sources of [[place/mecca|Mecca]] were transported in 835 H and eventually reached the city. The basins of Bab al-Mu'alla were filled thanks to them, and water flowed through al-Safa and the night market, thus offering a general benefit. {cite:shadharat-dhahab p. 222}
+Laporan "Golden Glass" menyebutkan bahwa sumber-sumber tersebut [[place/mecca|Mekah]] Batu ini dipindahkan pada tahun 835 H dan akhirnya mencapai kota. Cekungan Bab al-Mu'alla dipenuhi dengan air tersebut, dan air mengalir melalui Safa dan pasar malam, memberikan manfaat umum. {cite:shadharat-dhahab p. 222}
 
-## What the source indicates
-The data do not specify who brought these sources, where the water came from, or what the cost was. It is therefore necessary to consult an additional source.
+## Apa yang dimaksud oleh sumber
+Data tidak menyebutkan siapa yang membawa sumber tersebut, dari mana air berasal, atau berapa biayanya. Oleh karena itu, perlu merujuk pada sumber tambahan.
 
-## Date
-835 H, which corresponds, according to an estimate, to a date between 1431 and 1432 AD. {cite:shadharat-dhahab p. 222}.
+## Sejarah
+Tahun 835 H, yang diperkirakan berhubungan dengan tanggal antara 1431 dan 1432 M. {cite:shadharat-dhahab p. 222}.

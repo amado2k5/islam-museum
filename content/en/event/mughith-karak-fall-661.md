@@ -2,16 +2,17 @@
 id: event/mughith-karak-fall-661
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/mughith-karak-fall-661.md}
 ---
-## Overview
-The "Shadharat al-Dhahab" relates that al-Zahir Baybars went out to Syria and tricked the lord of Karak, the king al-Mughith, until he came down to him, and that this was the last time he was seen. {cite:shadharat-dhahab p. 305}
+## Ringkasan
+"Shadharat al-Dhahab" menyebutkan bahwa al-Zahir Baybars pergi ke Levant dan menipu penguasa Karak, Raja al-Mughith, hingga ia menetap di sana, yang merupakan masa pemerintahannya. {cite:shadharat-dhahab p. 305}
 
-## The cause according to the source
-Ibn al-Imad says that al-Mughith had written to Hulagu agreeing that he would take Egypt for him, and had asked him for twenty thousand horsemen. Baybars brought out his letters in Egypt and read them to the scholars, who ruled that such a man should not be spared. {cite:shadharat-dhahab p. 305}
+## Alasan kejadian menurut sumber
+Ibn al-Imad mengatakan bahwa al-Mughith telah menulis surat kepada Hulagu untuk merebut Mesir untuknya dan meminta dua puluh ribu penunggang kuda darinya. Baybars membawa bukunya ke Mesir dan membacakannya kepada para cendekiawan, yang mengeluarkan fatwa agar tidak menyimpan perbuatannya. {cite:shadharat-dhahab p. 305}
 
-## What is not covered here
-The data does not say exactly how al-Mughith's end came about, nor the view of other sources on the accusation. This needs an additional source.
+## Apa yang tidak disebutkan di sini
+Data tidak menjelaskan secara pasti bagaimana kasus bantuan berakhir, maupun pendapat sumber lain mengenai tuduhan tersebut. Ini memerlukan sumber tambahan.
 
-## Date
-The data dates the event to the early sixties, that is about 662 AH (around 1263 CE), a derived and uncertain date. A second source is needed. {cite:shadharat-dhahab p. 305}
+## Sejarah
+Data tanggal diperkirakan berasal dari awal 1960-an, sekitar 662 AH (sekitar 1263 M), yang merupakan transformasi turunan dan tidak pasti. Sumber kedua diperlukan. {cite:shadharat-dhahab p. 305}

@@ -1,12 +1,12 @@
 ---
 id: event/konya-jimri-karamanid-675
 lang: en
-source_lang: fr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/event/konya-jimri-karamanid-675.md}
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/konya-jimri-karamanid-675.md}
 ---
-## Summary
-Between 675 and 677/1277-78, the Karamanids of Western Taurus temporarily occupied Konya and installed a so-called Seljuk sultan named Jimri there. {cite:encyclopaedia-of-islam-2 vol. 5.1 pp. 287-288}
+## Ringkasan
+Antara tahun 675 dan 677/1277-78, Karamanid di Kepulauan Taur Barat sempat menduduki Konya dan menempatkan apa yang disebut Sultan Seljuk bernama Jamri di sana. {cite:encyclopaedia-of-islam-2 vol. 5.1 pp. 287-288}
 
-## First sign of decline
-This event marked the beginning of the gradual shift of political centers away from Konya, as the Mongol protectorate was established over Seljuk Anatolia and the peripheral Turkmen principalities gained importance at the expense of the capital; the city nevertheless retained cultural and religious vitality, as evidenced by the waqfs and constructions commissioned by Karamanid princes and dignitaries. {cite:encyclopaedia-of-islam-2 vol. 5.1 p. 288}
+## Tanda pertama mundur
+Peristiwa ini menandai awal pergeseran bertahap pusat politik dari Konya, karena protektorat Mongol di Anatolia didirikan oleh Seljuk dan kerajaan Turkmen pinggiran menjadi penting dengan mengorbankan ibu kota; meski demikian, kota ini tetap mempertahankan vitalitas budaya dan agamanya, seperti yang dibuktikan oleh wakaf dan pembangunan yang dipesan oleh pangeran Karamanid dan tokoh-tokoh terkemuka. {cite:encyclopaedia-of-islam-2 vol. 5.1 p. 288}

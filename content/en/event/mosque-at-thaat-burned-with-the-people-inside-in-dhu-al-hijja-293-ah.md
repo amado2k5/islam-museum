@@ -1,12 +1,13 @@
 ---
-id: "event/mosque-at-thaat-burned-with-the-people-inside-in-dhu-al-hijja-293-ah"
+id: event/mosque-at-thaat-burned-with-the-people-inside-in-dhu-al-hijja-293-ah
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/mosque-at-thaat-burned-with-the-people-inside-in-dhu-al-hijja-293-ah.md}
 ---
 
 ## Overview
-The book says the mosque at Tha'at was set on fire with the men, women and children inside, nine nights into Dhu al-Hijja 293 AH, and attributes the burning to the Qarmatian and his followers.
+Kitab tersebut menyatakan bahwa masjid di Tha'a'at dibakar di dalam oleh pria, wanita, dan anak-anak sembilan malam setelah Dhu al-Hijjah 293 H, dan pembakaran tersebut dikaitkan dengan Qarmatian dan pengikutnya.
 
 ## Detail
-This completes the account that begins on the previous page. After Abu al-Ashira Ahmad ibn Muhammad ibn al-Ruwaya is killed at Tha'at, the people withdraw into the mosque, and the book says the building was set on fire with those inside, men, women and children. It gives the date as nine nights into Dhu al-Hijja 293 AH and attributes the burning to al-Qarmati and the Qarmatians. The author writes from al-Hadi's side, so this is his account of the other side. Dates are the book's own Hijri dates.
+Ini melengkapi narasi yang dimulai di halaman sebelumnya. Setelah pembunuhan Abu al-Ashira Ahmad ibn Muhammad ibn al-Rawa'ah di Tha'at, orang-orang mundur ke masjid, dan buku menyebutkan bangunan itu dibakar bersama dengan mereka yang di dalamnya—pria, wanita, dan anak-anak. Tanggal tersebut mencantumkan sembilan malam Dhu al-Hijjah 293 H dan mengaitkan pembakaran itu kepada Qarmatian dan Qarmatian. Penulis menulis dari arah al-Hadi, jadi ini adalah narasinya untuk pihak lain. Tanggal-tanggal tersebut adalah tanggal Hijriyah dari kitab itu sendiri.
