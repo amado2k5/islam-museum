@@ -2,19 +2,19 @@
 id: work/al-rahbiyya
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/work/al-rahbiyya.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/work/al-rahbiyya.md}
 ---
 
 ## Ringkasan
-Al-Rahbiyyah fi 'Ilm al-Fara'id: Abu Bakr al-Rahbi menyusun karya-karya Abd al-Rahman ibn Muhammad al-Shafi'i (wafat setelah 571 H) dalam sekitar dua ratus lima belas bait dalam meter Basit; teks warisan paling terkenal dengan banyak komentar {cite:al-mutun-al-ilmiyya-azhar} {cite:al-aalam}.
+Al-Rahbiyyah dalam Ilmu Firaun: Abu Bakr Al-Rahbi menyusun karya-karya yang terdiri dari sekitar dua ratus lima belas bait dengan gaya sederhana; ini adalah teks warisan paling terkenal yang memuat banyak penjelasan {cite:al-mutun-al-ilmiyya-azhar} {cite:al-aalam}.
 
 ## Penulis
-Penulis: Al-Rahbi Shafi'i, sebuah aliran Shafi'i dari masyarakat Levant.
+Penulis: Al-Rahbi Al-Shafi'i adalah aliran Shafi'i dari masyarakat Levant.
 
 ## Penjelasan dan Pelajaran
-Buku ini memuat komentar Al-Qarafi, Al-Shanqeeti, dan Ibn Hajar? Tidak — buku ini memuat komentar dari para Shafi'i yang kemudian, dan merupakan sumber utama pelajaran tentang warisan {cite:al-mutun-al-ilmiyya-azhar}.
+Dokumen ini mencakup tafsir al-Karafi, al-Shanqiti, dan Ibn Hajar. Tidak — mencakup tafhid Shafi'i yang lebih baru, yang merupakan sumber utama untuk studi warisan {cite:al-mutun-al-ilmiyya-azhar}.
 
 ## Untuk pengunjung muda
-Al-Rahbiyyah adalah puisi yang mempertahankan aturan warisan dalam gaya mazhab Shafi'i.
+Al-Rahbiyyah adalah puisi yang mempertahankan aturan warisan dalam gaya mazhab Syafi'i.
 

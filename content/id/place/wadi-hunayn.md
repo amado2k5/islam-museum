@@ -2,15 +2,18 @@
 id: place/wadi-hunayn
 lang: id
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-id-2026-11-23, source: content/ar/place/wadi-hunayn.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/place/wadi-hunayn.md}
 ---
 
 ## Ringkasan
-Lembah yang luas di lembah Tihama antara Mekah dan Taif, dekat Dhi al-Majaz; lembah ini berisi jalur pegunungan dan jalur sempit di mana suku-suku [[group/hawazin|Hawazin]] bersembunyi untuk menyergap pasukan Muslim dalam [[event/battle-of-hunayn|Pertempuran Hunayn]] pada bulan Syawal tahun 8 H {cite:ibn-hisham-saqqa 4/84-86}.
+Lembah luas di antara lembah-lembah Tihama antara Mekah dan Taif dekat Dhu al-Majaz; lembah dan gunung-gunung sempitnya menyembunyikan penyergapan itu. [[group/hawazin|Hawazeen]] Suku Muslim yang mendirikan tentara Muslim pada [[event/battle-of-hunayn|Misi Haneen]] Di Shawwal 8 AH {cite:ibn-hisham-saqqa 4/84-86}.
 
 ## Topografinya
-Sahabat Jabir ibn Abdullah menggambarkannya sebagai “sebuah lembah di lembah Tihama, sebuah lembah yang dalam dan terjal, yang kami turuni dengan curam” {cite:ibn-hisham-saqqa 4/85}. Medannya yang terjal dan pintu masuknya yang sempit menjadikannya lokasi yang cocok untuk penyergapan mendadak yang dilakukan oleh para pemanah Hawazin di pagi hari {cite:ibn-hisham-saqqa 4/85-86}.
+Kamerad Jaber bin Abdullah menggambarkannya sebagai "lembah dari lembah-lembah Tihama, berlubang dan curam — kami biasa terus turun ke dalamnya." {cite:ibn-hisham-saqqa 4/85}. Medan yang terjal dan pintu masuk yang sempit menjadi lokasi yang cocok untuk penyergapan mendadak yang dilakukan oleh pemanah Hawazin pada pagi hari {cite:ibn-hisham-saqqa 4/85-86}.
 
 ## Untuk pengunjung muda
-Sebuah lembah gurun yang landai di antara pegunungan, tempat para pejuang Hawazin bersembunyi di antara bebatuan untuk menyergap pasukan sebelum kaum Muslim dapat berkumpul dan meraih kemenangan.
+Lembah gurun menurun di antara pegunungan tempat para pejuang Hawadhin bersembunyi di antara bebatuan untuk mengejutkan pasukan — sebelum umat Muslim berkumpul dan menang.
+
+## Dalam Ensiklopedia Konten Islam
+Kartu ini memperkenalkan Hanina sebagai sebuah lembah di desa Al-Shara'i Al-Ulya di timur laut Mekah. Kartu ini menyebutkan bahwa namanya muncul dalam Al-Qur'an dalam Surah At-Tawbah, dan bahwa Pertempuran Hunayn terjadi di sana pada tahun kedelapan setelah penaklukan Mekah, dan bahwa penduduknya saat ini berasal dari Ashraf dan Hudhayl {cite:islamenc 103/5331}.
