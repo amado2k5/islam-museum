@@ -80,6 +80,7 @@ open a new block on top with the new version and today's date.
 
 ## v3.1.0 — 2026-11-30
 ### Added
+- **70 more machine-translated pages join the museum (3 December 2026).** English, Spanish, French, Indonesian, Turkish and Urdu pages produced by Google Translate documents (drafts, not read by a human) are added beside their originals after passing the number, citation, honorific and ellipsis checks.
 - **22 more machine-translated pages join the museum (3 December 2026).** Pages in English, Spanish, French, Indonesian, Turkish and Urdu translated by Google Translate documents (draft, not read by a human) now sit beside their Arabic or English originals, after passing the number, citation, honorific and ellipsis checks.
 ### Fixed
 - **Machine-translation import accepts numbers spelled in words (3 December 2026).** The translation importer now accepts a page when the translator writes a digit for a number the source spells in words (the nineties becomes 1990) as long as no number of the source is lost or changed, and it records Word for Windows correctly in a page's provenance. Pages whose digits are lost or altered are still rejected.
