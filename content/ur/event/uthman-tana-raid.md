@@ -2,17 +2,18 @@
 id: event/uthman-tana-raid
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/uthman-tana-raid.md}
 ---
-## خلاصہ
-بلاذری بیان کرتے ہیں کہ [[person/umar-ibn-al-khattab|عمر]] نے 15 ہجری میں [[person/uthman-ibn-abi-al-as|عثمان بن ابی العاص الثقفی]] کو بحرین اور عمان کا والی بنایا، اور انہوں نے [[place/tana|تانہ]] کی طرف ایک لشکر بھیجا۔ {cite:futuh-buldan-maarif-1407}
+## جائزہ
+البلدوری بیان کرتے ہیں کہ [[person/umar-ibn-al-khattab|عمر]] مخصوص [[person/uthman-ibn-abi-al-as|عثمان ابن ابی العاص الثقافی]] سن 15 ہجری میں بحرین اور عمان پر حملہ کیا، اور ایک فوج بھیجی [[place/tana|تانا]]. {cite:futuh-buldan-maarif-1407}
 
-## مہمات
-عثمان نے اپنے بھائی [[person/al-hakam-ibn-abi-al-as|حکم]] کو بحرین بھیجا اور خود عمان روانہ ہوئے۔ پھر انہوں نے تانہ کی طرف ایک لشکر بھیجا، اور واپسی کے بعد عمر کو اس کی اطلاع لکھی۔ {cite:futuh-buldan-maarif-1407}
+## چھاپے
+عثمان نے اپنے بھائی کو بھیجا [[person/al-hakam-ibn-abi-al-as|فیصلہ]] بحرین گیا اور خود عمان گیا۔ پھر اس نے تنہ کو فوج بھیجی اور واپسی پر عمر کو خط لکھا۔ {cite:futuh-buldan-maarif-1407}
 
-حکم کو بروص کی طرف بھیجا گیا، اور ان کے دوسرے بھائی [[person/al-mughira-ibn-abi-al-as|مغیرہ]] کو دیبل کی خلیج کی طرف، جہاں دشمن سے سامنا ہوا اور انہوں نے فتح پائی۔ {cite:futuh-buldan-maarif-1407}
+حکمرانوں کو باروس اور اس کے دوسرے بھائی کے پاس بھیج دو [[person/al-mughira-ibn-abi-al-as|المغریبہ]] ڈے بولز ٹیبل پر، جہاں اس نے دشمن سے ملاقات کی اور جیت گیا۔ {cite:futuh-buldan-maarif-1407}
 
-## عمر کا جواب
-عمر نے لکھا: اے ثقیف کے بھائی، تم نے لکڑی پر کیڑے اٹھا لیے ہیں ⁦(یعنی جلد بازی کی)⁩، اور قسم کھائی کہ اگر لشکر کو نقصان پہنچتا تو وہ اپنی قوم سے ویسا ہی بدلہ لیتے۔ {cite:futuh-buldan-maarif-1407}
+## ریڈ عمر
+عمر نے لکھا: "میرے بھائی الصقیف، میں لکڑیوں کا ایک گٹھا لکڑیوں کے ساتھ اٹھائے ہوئے تھا،" اور قسم کھائی کہ اگر فوج پر حملہ ہوا تو وہ اپنے قبیلے سے بھی وہی لے گا جو ان کے قبیلے پر تھا۔ {cite:futuh-buldan-maarif-1407}
 
-صفحات کے نمبر ڈیٹا میں درج نہیں، اس کے لیے کسی اضافی ماخذ کی ضرورت ہے۔
+صفحہ نمبر ڈیٹا میں موجود نہیں ہوتے اور اضافی ماخذ کی ضرورت ہوتی ہے۔

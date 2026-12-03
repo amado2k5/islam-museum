@@ -2,12 +2,13 @@
 id: event/zindiq-hadith-sifters
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/zindiq-hadith-sifters.md}
 ---
-## خلاصہ
-تاریخ کی کتابیں بیان کرتی ہیں کہ [[person/harun-al-rashid|ہارون الرشید]] نے ایک زندیق کو پکڑا اور اس کی گردن اڑانے کا حکم دیا۔ {cite:tarikh-khulafa-minhaj-1434 p.467}
+## نظرة عامة
+تروي الكتب التاريخية أن [[person/harun-al-rashid|هارون الرشيد]] قبض على مهرطق ⁦(زندق)⁩ وأمر بضرب رقبته. {cite:tarikh-khulafa-minhaj-1434 p.467}
 
-## مکالمہ
-زندیق نے ان سے پوچھا کہ اسے کیوں قتل کیا جا رہا ہے، تو الرشید نے جواب دیا کہ وہ بندوں کو اس سے راحت دے رہے ہیں۔ زندیق نے کہا کہ اس نے رسول اللہ کی طرف منسوب ایک ہزار حدیثیں گھڑ دی ہیں جن میں سے ایک حرف بھی آپ نے نہیں فرمایا۔ الرشید نے جواب دیا کہ ابو اسحاق الفزاری اور عبداللہ بن المبارک ان کو چھانیں گے اور ایک ایک حرف الگ کر دیں گے۔ {cite:tarikh-khulafa-minhaj-1434 p.467}
+## الحوار
+سأله البدقي لماذا يقتل، فأجاب الرشيد بأنه سيحرر خدام الله منه. قال الهرطقي إنه زور ألف حديث عن رسول الله لم ينطق بأي حرف. أجاب الرشيد أن أبو إسحاق الفزاري وعبد الله بن مبارك يفحصانها، ويخرجونها حرفا حرفيا. {cite:tarikh-khulafa-minhaj-1434 p.467}
 
-یہ خبر [[concept/ittisal-al-isnad|اتصالِ اسناد]] اور حدیث کو گھڑنے سے بچانے کے موضوع سے متعلق ہے۔ یہ روایت سیوطی کی ہے، اور اس کی سند کے لیے اضافی ماخذ درکار ہے۔
+يرتبط التقرير بموضوع [[concept/ittisal-al-isnad|استمرارية السلسلة]] وحماية الحديث من التزوير. هذا تقرير السيوتي، وصحة سلسلته تحتاج إلى مصدر إضافي.

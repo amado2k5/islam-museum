@@ -2,8 +2,8 @@
 id: place/arshdhuna
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/place/arshdhuna.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/place/arshdhuna.md}
 ---
 ## خلاصہ
 الادریسی کے مطابق، یہ مالاگا اور قرطبہ کے درمیان ایک شہر تھا۔ یہ علاقہ اور انتیگرا دو شہر تھے جو انتقارا کے ساتھ تنازعات کی وجہ سے خالی تھے، اور ابن ابی عامر کے دور حکومت میں ان کی بہت اہمیت تھی۔ {cite:nuzhat-al-mushtaq-2002 p.570}
