@@ -2,8 +2,8 @@
 id: place/al-safa
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-23, source: content/ar/place/al-safa.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/place/al-safa.md}
 ---
 
 ## Özet
@@ -17,3 +17,6 @@ Kitap dağı ya da çevreleme ve çaba alanlarını anlatmaz; onun kararlarıyla
 
 ## Genç ziyaretçiler için
 El-Safa, Kabe yakınlarında küçük bir dağdır. Peygamber ona tırmandı ve Mekke halkını mesajını dinlemeye çağırdı.
+
+## İslami İçerik Ansiklopedisi'nde
+Kartta, El-Safa'nın Mekke'deki Kabe'nin doğusunda küçük bir dağ olduğu, Hac veya Umre'deki Seyi ayinin başladığı, adının Kur'an'da geçtiği, Hacer ve oğlu İsmail'in hikayesine tanıklık ettiği ve 1375 Hicri Yıl'da Suudi genişlemesiyle Ebu Kubeys Dağı ile bağlantılı olduğu belirtilir {cite:islamenc 103/5313}.

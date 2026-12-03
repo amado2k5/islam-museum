@@ -2,23 +2,23 @@
 id: place/badr
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/place/badr.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/place/badr.md}
 ---
 
 ## Genel Bakış
 Medine'nin güneybatısında, Hecaz bölgesinde bir kasaba, 624 yılında Badr Savaşı'nın gerçekleştiği kuyular yakınında.
 
 ## Konum
-Yaklaşık koordinatları 23,77 K ve 38,79 E {cite:geonames-gazetteer}'dir.
+Yaklaşık koordinatları 23,77 K ve 38,79 D'dir. {cite:geonames-gazetteer}.
 
 ## Müzede
 Müzenin bu yerle ilgili materyalleri şunları içerir: orada gerçekleşen olaylar: 4, Orada ölenler: 5.
 
 ### Orada gerçekleşen olaylar
-- [[event/battle-of-badr|Büyük Badr Muharebesi]] (624 MS)
-- [[event/badr-duel|Badr Muharebesi]] (624 MS)
-- [[event/expedition-of-badr-al-mawida|Badr al-Maw'id Muharebesi]] (MS 626)
+- [[event/battle-of-badr|Büyük Badr Muharebesi]] ⁦(624م)⁩
+- [[event/badr-duel|Badr Düellosu]] ⁦(624م)⁩
+- [[event/expedition-of-badr-al-mawida|Badr al-Maw'id Muharebesi]] ⁦(626م)⁩
 - [[event/badr-qulayb|El-Kuleyb — Badr'da ölü müşriklərin defnedilmesi]]
 
 ### İçinde ölenler
@@ -41,7 +41,10 @@ Badr, Medine'nin güneybatısında, Hecaz bölgesinde, 624 yılında Badr Savaş
 Badr, Medine'nin güneybatısında, Hidaz'da bir kasabadır; 624 yılında Badr Savaşı'nın gerçekleştiği kuyuların yakınındadır; yaklaşık koordinatları 23.77°K ve 38.79°D'dir. Müzenin bu yerle ilgili materyalleri arasında orada gerçekleşen olaylar — dört — ve orada ölenler — beş: Büyük Badr Savaşı (624), Badr Muharebesi (624), Vaat Edilen Badr Savaşı (626) ve Bedr'de öldürülen müşriklərin defnedilmesi olan El-Kaleeb.
 
 ## Ülkeler sözlüğünde
-Yaqut, Badr'a cam hakkında dilsel sözleriyle başlar: kökeni doluluktur. Ona göre, " [[place/mecca|Mekke]] ile [[place/medina|Medine arasında]], Wadi al-Safra'nın altında, gece boyunca deniz kıyısı olan komşu ile arasında bilinen bir sudur"; Badr ibn Yakhlid ibn al-Nadr ibn ibn Nadr ibn Kinana'ya atfedildiği söylenir. Ayrıca, burayı yerleşen ve adını alan Banu Damrah'tan bir adam olduğu da söylenir. Al-Zubayr ibn Bakkar, Qureysh'in oğlu Badr'ın, kutsanmış savaşın yapıldığı yerin Bedr'den adını aldığını söylemiştir çünkü burayı kazmıştır {cite:mujam-al-buldan-sader-1995 1 p.357}. Ve onun vahyettiği ünlü savaş da vardır Allah, Hicra'nın ikinci yılında Ramazan ayında İslam'ı ona getirdi. El-Esvad bin el-Müttəlib el--'Ama'nın hikayesini ve Kureyş'in öldürülmeleri üzerine ağıtını anlatır—bu haber anlatıcısından iletilir—ve ayrıca Bedr ile Medine arasında yedi savaş olduğu da belirtilir: ordu sınırı, Abdu sınırı, Mergah sınırı, ayrılanın yükü, o sınırın yükü, Mu'la'nın yükü ve El-Athil'in gömülü. Ayrıca Bedr el-Mev'id, Bedr el-Killat ve birinci ile ikinci Bedir'in aynı yerde olduğu da belirtilir. Buna tanık olan tüm sahabeler Bedr'e {cite:mujam-al-buldan-sader-1995 1 p.358} atfedilir.
+Yaqut, Badr'a cam hakkındaki dilsel ifadeleriyle açar: kökeni doluluktur. Ona göre, "aralarındaki iyi bilinen bir sudur. [[place/mecca|Mekke]] و [[place/medina|Şehir]] Wadi al-Safra'nın altında, gece vakti komşu deniz kıyısı olan deniz kıyısı arasında.' Kendisinin Badr ibn Yakhlid ibn al-Nadr ibn Kinana'ya atfedildiği söylenir. Banu Damrah'tan bir adam olduğu ve buraya yerleştiği ve onun adını aldığı söylenir. Al-Zubayr ibn Bakkar, Kureyş'in oğlu Badr'ın, kutsanmış savaşın gerçekleştiği yerdeki Bedr'in adını aldığını çünkü onu kazdığını söylemiştir {cite:mujam-al-buldan-sader-1995 1 p.357}. Ayrıca, Allah'ın Hicre'nin ikinci yılı olan Ramazan ayında İslam'ı vahyettiği ünlü olaydır. Kör El-Esvad bin el-Muttəlib'in hikayesini ve Kureyş'in öldürülenler üzerine ağıtını anlar — bu hikaye anlatıcısından aktarılmıştır — ardından Bedr ile Medine arasında yedi savaş olduğu belirtilir: Ordu Hamamı sınırı, Abbud sınırı, Mergah sınırı, İşten Alınanların yükü, Dhat Eczal yükü, Mu'la sınırı ve El-Athil yükü. Ayrıca Vadin Bedir, Savaş Badir, birinci ve ikinci Bedir aynı yerde yer alır ve buna tanık olan tüm sahabelerin Bedr'e atfedilir {cite:mujam-al-buldan-sader-1995 1 p.358}.
 
 ## Müzenin Tanımı
 Kartın dolunayı, olayın gerçekleştiği sudur — Yaqut'un kendisinin konumu, adı verilmeden, girişteki son sahne. Müze, Yaqut'un ifadesi değil, kartların iki noktası olan Badr (23.77, 38.79) ve Medina (24.4686, 39.6142) arasındaki mesafeyi ölçtü; bu mesafe, 6371.0088 kilometre yarıçaplı bir küre üzerinde kesilmiş ceplerle 114.2 kilometreye ulaştı; aralarındaki "yedi ozan" ise vardı.
+
+## İslami İçerik Ansiklopedisi'nde
+Badr kartı, burayı Medine'nin batısında, Hircel'den sonraki ikinci yılın on yedinci Ramazan'ında Badr Savaşı'nın gerçekleştiği ünlü bir kuyunun yeri olarak tanımlar. Kart, burayı İslam'da müşrikləri ile Müslümanlar arasındaki ilk savaş olarak tanımlar ve Kriter Günü olarak adlandırır. Adının Kur'an'da geçtiğini ve bugün Medine'nin güneybatısında, yaklaşık 150 km uzaklıktaki Badr Valiliği'nde bulunduğunu belirtir {cite:islamenc 103/5330}.

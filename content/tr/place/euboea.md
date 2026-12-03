@@ -2,11 +2,11 @@
 id: place/euboea
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/place/euboea.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/place/euboea.md}
 ---
-## Özet
-Wabia, Yunanistan'da bir adadır ve müze, 38.5 enlem ve 24 boylamında temsil edici bir noktaya sahip olarak kaydetmiştir; ayrıca Endülüs ve Avrupa bölgesinde sınıflandırılmıştır. {cite:wikidata} {cite:geonames-gazetteer} Bu sayfa henüz adanın kendisi hakkında güvenilir bir kaynaktan alınan bir anlatı içermemektedir.
+## Genel Bakış
+Eupoya bir Yunan adasıdır; müze, temsil noktasını yaklaşık 38,5 derece kuzey ve 24 derece doğu olarak kaydetmiş ve Avrupa bölgesi içinde sınıflandırmıştır. {cite:wikidata} {cite:geonames-gazetteer} Bu sayfa, bu turu okuyan bir kaynaktan adanın kendisiyle ilgili henüz bir açıklama içermemektedir.
 
 ## Numisma'da
-Noumisma Madeni Paralar Endeksi bu girişi "euboea" kavramıyla ilişkilendirir ve veri noktasında 108 darphane veya türleri onu bir bölge, yani basıcı bölge olarak belirtir, darphane veya ihraççı değil, diğer altı kavramı ise daha geniş bir kavram olarak tanımlar. {cite:nomisma euboea}
+Numisma'nın parasal sözlüğü bu girişi 'Eupoya' kavramıyla ilişkilendirir ve sonunda, bölge olarak adlandırılan 108 madeni para veya para türünü kaydeder; yani darphane veya basıcı otorite yerine bir basım bölgesi olarak adlandırılır; 6 diğer Numisma kavramı ise bunu daha geniş bir terim olarak adlandırır. {cite:nomisma euboea}

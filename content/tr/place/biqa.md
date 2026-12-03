@@ -2,15 +2,15 @@
 id: place/biqa
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/place/biqa.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/place/biqa.md}
 ---
-## Özet
-Bekaa, Baalbek, Homs ve Şam arasında geniş bir topraktır. Yaqut, Topraklar Sözlüğü'nde Baqaa Kalb olarak bahseder. {cite:mujam-al-buldan-sader-1995 1 p.470}
+## Genel Bakış
+Bekaa, Yaqub'un Baqaa Kalb adlı arazi kompleksinde tanımladığı Baalbek, Homs ve Şam arasındaki geniş topraklardır. {cite:mujam-al-buldan-sader-1995 1 p.470}
 
 ## Ülkeler sözlüğünde
-Yaqut, ismi 'Baqaa'nın 'Baqa'a'nın çoğulu olduğunu söyleyerek açıklar ve Baalbek, Homs ve Şam arasında çok köylü ve bol akan suyu olan Şam yakınlarında Baqaa Kalb adlı bir yerin bulunduğunu belirtir. {cite:mujam-al-buldan-sader-1995 1 p.470}
+Yaqub, ismi 'spot' kelimesinin çoğulu olarak açıklar; bu kelime bir arazi parçasıdır ve Beqaa Kalb adında bir yerin Şam yakınlarında olduğunu söyler: Baalbek, Homs ve Şam arasında, birçok köyü ve bol tatlı suyu bulunan geniş bir toprak. {cite:mujam-al-buldan-sader-1995 1 p.470}
 
-Bu suyun çoğunun bir dağdan çıkan ve 'kavanoz pınarı' denilen bir kaynaktan içildiği belirtilir. Bu Bekaa'da Peygamber İlyas'ın türbesinin olduğunu ve bunun Yaqut'un o alandaki manzarası olduğunu söyler. {cite:mujam-al-buldan-sader-1995 1 p.470}
+Bu mülklerdeki içme suyunun çoğunun Ain al-Jar adlı bir dağdan doğan bir kaynaktan geldiğini ve peygamber İlyas (İlyas) türbesinin bu Bekaa'i bölgesinde bulunduğunu söyler; bu ifade kendi yargısını yansıtır. {cite:mujam-al-buldan-sader-1995 1 p.470}
 
-Yaqut bu makalede tarih veya mimari detaylardan bahsetmedi, bunun yerine yeri, sularını ve tapınağını belirtti. {cite:mujam-al-buldan-sader-1995 1 p.470}
+Girişte yerleşimle ilgili tarihler veya detaylar belirtilmez; yeri, suları ve anıt mezarı belirtilmiştir. {cite:mujam-al-buldan-sader-1995 1 p.470}
