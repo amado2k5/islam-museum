@@ -1,12 +1,13 @@
 ---
 id: person/abu-al-shatha-al-ajdaji
 lang: en
-source_lang: en
-translators: ["Claude Code (claude-haiku-5-5)"]
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/abu-al-shatha-al-ajdaji.md}
 ---
 
 ## Summary
-Abu 'l-Sha'tha' 'Abd Allah b. Ru'ba al-Ajdaji was a poet of the Tamim tribe who lived mainly in Basra. He wrote almost exclusively in the rajaz metre, and his son Ru'ba was also a poet.
+Abu al-Sha'tha Abdullah ibn Ru'bah al-Ajdji was a poet from Tamim, who spent most of his life in Basra. He composed rajaz almost alone, and his son Ru'bah was also a poet.
 
 ## Encyclopaedia of Islam account
-The Encyclopaedia of Islam (2nd ed.) says he was probably born in the caliphate of 'Uthman (23–35/644–656) and died in 97 (about 715). Little is known of his life, except that he had to joust with his Kufan rival Abu 'l-Nadim al-'Idli. His poetry is marked by the constant and exclusive use of the rajaz metre, a very rich vocabulary, and a laborious construction. His urjuzas, which can run to 229 lines, follow the model of the pre-Islamic qasida: a nasib, descriptions of the desert and its animals, and a panegyric of a man, of himself or of his tribe. He praised eminent men such as Yazid b. Mu'awiya, 'Abd al-'Aziz b. Marwan, Bishr b. Marwan, Sulayman b. 'Abd al-Malik, al-Hajjaj b. Yusuf, 'Umar b. 'Ubayd Allah b. Ma'mar and Mus'ab b. al-Zubayr. He never cultivated satire or elegy. The critics praise his verbal richness, though they note an excessive use of alliteration. {cite:encyclopaedia-of-islam-2 vol. 1 p. 226}
+The Islamic Encyclopedia (second edition) mentions that he was probably born during the caliphate of Uthman (23–35 AH / 644–656 AD), and died in 97 AH (around 715 AD). It is not known from his life except that he rivaled his Kufan rival Abu al-Nada al-'Ajli. His poetry is based solely on rajaz, his vocabulary is rich, and his structure is elaborate. His poems resemble pre-Islamic poems in their structure: Naseeb, then descriptions of the desert and its animals, then praises a man, the poet himself, or his tribe, and one of them contains 229 verses. He praised Yazid ibn Muawiya, Abd al-Aziz ibn Marwan, Bishr ibn Marwan, Sulayman ibn Abd al-Malik, al-Hajjaj ibn Yusuf, Umar ibn Ubayd Allah ibn Mu'ammar, and Mus'ab ibn al-Zubayr. He did not compose satire or elegy. Critics praise the richness of his words, but they criticize him for excessive parody. {cite:encyclopaedia-of-islam-2 vol. 1 p. 226}

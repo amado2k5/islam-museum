@@ -1,14 +1,15 @@
 ---
 id: person/baha-al-din-al-amili
 lang: en
-source_lang: en
-translators: ["Claude Code (claude-haiku-5-5)"]
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/baha-al-din-al-amili.md}
 ---
 ## Overview
-Baha' al-Din al-'Amili, known as al-Bahai, was Muhammad b. Husayn, born in 953/1547 and dead in 1030/1621, an author of works in Arabic and Persian on many subjects. {cite:encyclopaedia-of-islam-2 vol. 1 p. 458}
+Baha' al-Din al-Amili, known as the Baha'i, was Muhammad ibn Husayn, born in 953/1547 and died in 1030/1621, a writer in both Arabic and Persian on various subjects. {cite:encyclopaedia-of-islam-2 vol. 1 p. 458}
 
 ## Career
-He came from Jabal 'Amila in Syria, migrated to Persia and obtained an honoured place at the court of Shah 'Abbas. {cite:encyclopaedia-of-islam-2 vol. 1 p. 458}
+He came from Jabal Amila in Syria, migrated to Persia, and attained a distinguished position in Shah Abbas's court. {cite:encyclopaedia-of-islam-2 vol. 1 p. 458}
 
 ## Works
-His best-known work is the anthology al-Kashkul ("the beggar's bowl"), often printed in the East. He also wrote an exposition of Shi'i fiqh in Persian, the Jami'-i 'Abbasi, and works on astronomy and mathematics. As a Persian poet he is known for the mathnawi Nan u-halwa, which Ethe considered a kind of introduction to the Mathnawi of Jalal al-Din Rumi, and a second mathnawi, Shir u-shakar. {cite:encyclopaedia-of-islam-2 vol. 1 p. 458}
+His most famous works are the selections of the Kashkul ("The Beggar's Bowl"), which are mostly printed in the East. He also wrote a commentary on Shiite jurisprudence in Persian, the Abbasid Mosques, and works on astronomy and mathematics. As a Persian poet, he became famous for the Masnavi Naan al-Halawa, which Ethi considered a kind of introduction to the Mathanai by Jalal al-Din Rumi, and the second Masnavi, Shir al-Shukr. {cite:encyclopaedia-of-islam-2 vol. 1 p. 458}

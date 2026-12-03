@@ -2,25 +2,26 @@
 id: person/ahmad-ibn-mubarak-al-lamti
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ahmad-ibn-mubarak-al-lamti.md}
 ---
 
 ## Summary
 
-Abu al-Abbas Ahmad ibn Mubarak al-Sijilmasi al-Lamti (1090–1156 AH / 1679–1743 CE) was a Moroccan Maliki jurist from Sijilmasa.{cite:wikipedia-ahmad-ibn-mubarak-al-lamti-ar}{cite:wikipedia-ahmad-ibn-mubarak-al-lamti-en} He moved with his family to Fez in 1698, studied at al-Qarawiyyin and received his ijaza, then became the disciple and close companion of the Sufi master Abd al-Aziz al-Dabbagh and collected his words in the al-Ibriz, his most famous work.{cite:wikipedia-ahmad-ibn-mubarak-al-lamti-en}{cite:wikipedia-ahmad-ibn-mubarak-al-lamti-ar}
+Abu al-Abbas Ahmad ibn Mubarak ibn Muhammad ibn Ali ibn Mubarak al-Sijilmasi al-Lamti (1090–1156 AH / 1679–1743 AD) was a Moroccan Maliki jurist from Sijilmasa.{cite:wikipedia-ahmad-ibn-mubarak-al-lamti-ar}{cite:wikipedia-ahmad-ibn-mubarak-al-lamti-en} He moved with his family to Fez in 1698, where he studied at Al-Qarawiyyin and obtained his license. He then studied under the Sufi Abdul Aziz al-Dabbagh and studied with him, compiling his writings in the book 'Al-Ibriz,' which became his most famous work.{cite:wikipedia-ahmad-ibn-mubarak-al-lamti-en}{cite:wikipedia-ahmad-ibn-mubarak-al-lamti-ar}
 
-## Upbringing and studies
+## Origin and Demand
 
-Al-Lamti was born at Sijilmasa in 1679 and moved with his family to Fez in 1698 to further his education; there he studied at the University of al-Qarawiyyin, adopted the Maliki school of thought and received an ijaza certifying him as a scholar of Fez.{cite:wikipedia-ahmad-ibn-mubarak-al-lamti-en} The Arabic article names his five teachers: Muhammad ibn Abd al-Qadir al-Fasi, Muhammad ibn Ahmad al-Qusantini, Ahmad ibn Ali al-Jarandi al-Andalusi al-Fasi, the qadi Abd al-Qadir Bukhariṣ al-Kamili, and Ali ibn Ahmad al-Harishi.{cite:wikipedia-ahmad-ibn-mubarak-al-lamti-ar}
+Al-Lamti was born in Sijilmasa in 1679, and moved with his family to Fez in 1698 in pursuit of knowledge. He studied at the University of Al-Qarawiyyin, adopted the Maliki school, and obtained a license that qualified him as a scholar in Fez.{cite:wikipedia-ahmad-ibn-mubarak-al-lamti-en} His five teachers, whom the Arabic article refers to: Muhammad ibn Abd al-Qadir al-Fasi, Muhammad ibn Ahmad al-Qusantini, Ahmad ibn Ali al-Jarandi al-Andalusi al-Fasi, Judge Abd al-Qadir Boukhreis al-Kamili, and Ali ibn Ahmad al-Hurayshi.{cite:wikipedia-ahmad-ibn-mubarak-al-lamti-ar}
 
-## With al-Dabbagh: the al-Ibriz
+## Tanner-and-Abreez Associations
 
-Al-Lamti withdrew to the outskirts of Fez and met the Sufi mystic Abd al-Aziz al-Dabbagh, becoming his disciple and student and learning the doctrines and disciplines of Sufism under him.{cite:wikipedia-ahmad-ibn-mubarak-al-lamti-en} When al-Dabbagh died in 1718–1719, al-Lamti wrote the al-Ibriz min Kalam al-'Arif bi-Allah Sayyidi 'Abd al-'Aziz al-Dabbagh, "The Pure Gold in the Words of Sayyidi Abd al-Aziz al-Dabbagh", compiling his teacher's lectures, narrations and the miracles he had witnessed; the work spread widely and its influence reached Indonesia, where it was adapted into a Qur'an commentary for Javanese audiences.{cite:wikipedia-ahmad-ibn-mubarak-al-lamti-en}{cite:wikipedia-ahmad-ibn-mubarak-al-lamti-ar}
+Al-Lamti retired to the outskirts of Fez, where he met the Sufi Abdul Aziz al-Dabbagh, who became his student and companion, learning from him the doctrines and literature of Sufism.{cite:wikipedia-ahmad-ibn-mubarak-al-lamti-en} When al-Dabbagh died in 1718–1719, al-Lamti wrote 'Al-Ibriz min Kalam al-'Arif Billah Sidi Abdul Aziz al-Dabbagh,' compiling lectures, narrations, and miracles he witnessed. The book spread and reached Indonesia, where it was quoted in an Indonesian interpretation of the Quran.{cite:wikipedia-ahmad-ibn-mubarak-al-lamti-en}{cite:wikipedia-ahmad-ibn-mubarak-al-lamti-ar}
 
-## Works
+## Publications
 
-Besides the al-Ibriz, the Arabic article lists his Kashf al-labs 'an al-masa'il al-khams, Inarat al-afham, a commentary on al-Mahalli's commentary on the Jam' al-jawami', Radd al-tashdid fi mas'alat al-taqlid, Tahrir mas'alat al-qabul, Maqalat al-sawab on the people of the Mzab, and al-Maqala al-wafiya on the Daliyya ode.{cite:wikipedia-ahmad-ibn-mubarak-al-lamti-ar} His students included Ahmad ibn Hamdun al-Tahiri, al-Hasan ibn Rahhal al-Ma'dani and Muhammad ibn al-Talib ibn Suda al-Tawudi.{cite:wikipedia-ahmad-ibn-mubarak-al-lamti-ar}
+Alongside "Al-Ibriz," his Arabic article is titled: "Kashf al-Libs 'an al-Masa'il al-Khams," "Enlightening Al-Afham," "Sharh al-Mahalli 'ala Jam' al-Jawami'," "Radd al-Tashda fi Masa'il al-Taqlid," "Tahrir Masa'il al-Qabool," "Maqalat al-Sawab fi Bayan Hal Banu Muzab," and "Al-Maqala al-Wafiya fi Sharh al-Qasida al-Daliah."{cite:wikipedia-ahmad-ibn-mubarak-al-lamti-ar} Among his students were Ahmad bin Hamdoun Al-Tahiri, Al-Hasan bin Rahal Al-Ma'dani, and Muhammad bin Al-Talib bin Souda Al-Tawdi.{cite:wikipedia-ahmad-ibn-mubarak-al-lamti-ar}
 
-## Death
+## His Death
 
-He lived an ascetic life in his final years, critical of worldly life and of rulers, and died on the night of Friday, 19 Jumada I 1156 AH — the English article gives the year 1742 — and was buried in the Bab al-Futuh cemetery in eastern Fez beside his teacher al-Dabbagh, under a pyramidal-roofed mausoleum that became a place of pilgrimage.{cite:wikipedia-ahmad-ibn-mubarak-al-lamti-ar}{cite:wikipedia-ahmad-ibn-mubarak-al-lamti-en}
+Al-Lamti spent his final years as an ascetic and critic of the world and its rulers. He died on the night of Friday, 19 Jumada al-Awwal 1156 AH — the English article mentions the year 1742 — and was buried in the Bab al-Futuh cemetery east of Fez next to his teacher al-Dabbagh, and a dome was built over their graves that became a shrine.{cite:wikipedia-ahmad-ibn-mubarak-al-lamti-ar}{cite:wikipedia-ahmad-ibn-mubarak-al-lamti-en}

@@ -2,21 +2,15 @@
 id: person/abu-al-hasan-nadir-al-zaman
 lang: en
 source_lang: ar
-translators: ["Claude Code (OCR-harvest worker I), claude-opus-5-5"]
-status:
-  review: published
-provenance:
-  generated_by: "Claude Code (OCR-harvest worker I)"
-  model: claude-opus-5-5
-  run: ocr-harvest-2026-11-04
-  source: "source/beach-grand-mogul-1978 scan pp. 84, 85"
-  translator_of: content/ar/person/abu-al-hasan-nadir-al-zaman.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/abu-al-hasan-nadir-al-zaman.md}
 ---
 ## Summary
-In his [[work/tuzuk-i-jahangiri|memoirs]] for 1618, [[person/jahangir-mughal|Jahangir]] wrote that Abu'l Hasan the painter, titled Nadir al-Zaman, had drawn his accession as the frontispiece of the Jahangir-nama; that he had no rival or equal in his day; that there was no comparison between him and his father [[person/aqa-riza-jahangiri|Aqa Riza]]; and that the emperor had reared him until his art reached this rank. No other painter received such homage. {cite:beach-grand-mogul-1978 p. 84}
+To write [[person/jahangir-mughal|Jahangir]] in [[work/tuzuk-i-jahangiri|His memoirs]] In 1618 AD, Abu al-Hasan al-Musawwar, nicknamed 'Nader al-Zaman,' painted a portrait of him as the opening of the 'Jahangirnama,' and that he was unparalleled in his time, and that his father [[person/aqa-riza-jahangiri|Mr. Reza]] It cannot be compared to him, and he was the one who raised him until his art reached this level. No other photographer has received such praise. {cite:beach-grand-mogul-1978 p. 84}
 
-## What we know
-A drawing of St John after an engraving by Albrecht Dürer, made by Abu'l Hasan in 1009 AH/1600–1601 "in my thirteenth year", dates his birth to 997 AH/1588–89. A portrait of him by [[person/daulat-painter|Daulat]] in the margins of the [[object/muraqqa-e-gulshan|Gulshan Album]] shows that he was left-handed. This is more than we know of any other major Mughal painter; the rest comes from his paintings. {cite:beach-grand-mogul-1978 p. 84}
+## What we know about him
+Abu al-Hasan painted in 1009 AH / 1600–1601 AD a copy of an inscription of Saint John about Albrecht Dürer "in the thirteenth year," dating his birth to 997 AH / 1588–1589 AD. His image is mentioned in the marginal notes [[object/muraqqa-e-gulshan|Patchwork of Golshan]] with a brush [[person/daulat-painter|Government]] He was left-handed. This is what we know most about a great Mongol painter; the rest is from his paintings. {cite:beach-grand-mogul-1978 p. 84}
 
-## Style
-His earliest fully mature work is a page in the British Library Anwar-i-Suhaili finished in 1610, signed humbly "dust of the threshold of Riza", beside pages by his father; already his lines follow the texture and fall of cloth rather than serve surface pattern, and his faces are individual and expressive. {cite:beach-grand-mogul-1978 p. 84} He used European prints for shading, and his later works are notable for mass and dark shadowed backgrounds. {cite:beach-grand-mogul-1978 p. 84} {cite:beach-grand-mogul-1978 p. 85} An Infant Prince (Shah Shuja) follows an English portrait type brought by Sir Thomas Roe in 1615. {cite:beach-grand-mogul-1978 p. 85} Milo Cleveland Beach counts his portraits among the most penetrating in Mughal art and finds no evidence that he painted beyond the first years of [[person/shah-jahan-mughal|Shah Jahan]]'s reign. {cite:beach-grand-mogul-1978 p. 85}
+## His Style
+His earliest mature works is a page in "Anwar Suhaili," completed in 1610 AD, in the British Library, signed modestly as "Dust of the Threshold of Reza," alongside pages by his father; in it, his lines trace the fabric weaving and falling instead of being a pretext for superficial engraving, and its faces are individual, expressive. {cite:beach-grand-mogul-1978 p. 84} He benefited from European prints in shading, and his later works are characterized by mass and shaded backgrounds. {cite:beach-grand-mogul-1978 p. 84} {cite:beach-grand-mogul-1978 p. 85} Among his works is "Infant Prince" (Shah Shoja), based on an English portrait created by Sir Thomas Rowe in 1615. {cite:beach-grand-mogul-1978 p. 85} Milo Cleveland Beach considers his portraits among the most executed in Mongol art, and that there is no evidence that he was painted after the early years of the [[person/shah-jahan-mughal|Shah Jahan]]. {cite:beach-grand-mogul-1978 p. 85}

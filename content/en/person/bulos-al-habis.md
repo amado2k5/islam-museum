@@ -2,10 +2,11 @@
 id: person/bulos-al-habis
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/bulos-al-habis.md}
 ---
 ## Summary
-Bulus al-Habis, the monk-katib; he dwelt in a cave on Mount Helwan near Cairo — it was said he chanced upon al-Hakim's treasure and shared it with the poor and respectable of every community, till his fame spread; he answered the confiscators for a vast sum, six hundred thousand dinars, apart from what he gave the poor. {cite:wafayat-ayan}
+Paul the Habs, the scribe monk, lived in a cave on Mount Helwan near Cairo—it is said that he came across the wise man's treasure and shared it with the poor and respected in every society, until his fame spread; he would respond to the confiscators with a huge sum of six hundred thousand dinars, in addition to what he gave to the poor. {cite:wafayat-ayan}
 
-## His interrogation
-The sultan summoned him, treated him kindly and asked for the money; he fenced and evaded, and when he wearied the sultan he was pressed and tortured until he died — confessing nothing. He was carried dead from the citadel and cast at the Qarafa gate; he had eaten nothing of that money nor worn it, and nothing of it appeared in his estate. {cite:wafayat-ayan}
+## Interrogation
+The sultan summoned him, treated him kindly, and asked for money; he traveled and fled, and when the sultan exhausted him, he was pressured and tortured until he died—without confessing anything. He was carried dead from the fortress and thrown at the Qarafa gate; he did not eat any of that money, did not wear it, and nothing appeared of it in his possessions. {cite:wafayat-ayan}

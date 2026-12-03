@@ -2,15 +2,15 @@
 id: person/ahmad-ibn-muawiya-al-furyani
 lang: en
 source_lang: ar
-translators: ["Claude Code, claude-fable-5-2, translation"]
-status: { review: draft }
-provenance: { generated_by: "Claude Code", model: claude-fable-5-2, run: microsd-books-b98, source: "حلية الأولياء (دار الكتب العلمية 1988) 10/394-396" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ahmad-ibn-muawiya-al-furyani.md}
 ---
 ## Summary
-Ahmad ibn Mu'awiya ibn al-Hudhayl, Abu Ja'far al-Furyani, and his brother al-Hudhayl ibn Mu'awiya were excellent in worship and in following the path of the substitutes and the friends of God; they heard hadith from the companions of al-Thawri and from al-Husayn ibn Hafs and others. [[person/abu-nuaym-al-asbahani-ahmad|Abu Nu'aym]] gives him a notice in the tenth volume of [[work/hilyat-al-awliya|Hilyat al-Awliya]], printed number 676, sequence 677, on pages 394 to 396. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/394} {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/396}
+Ahmad ibn Muawiyah ibn al-Hudhayl Abu Ja'far al-Faryani, and his brother al-Hudhayl ibn Muawiyah, was distinguished in worship, following, and following the path of the elders and saints. He heard hadith from the companions of al-Thawri, al-Husayn ibn Hafs, and others. Biography of him [[person/abu-nuaym-al-asbahani-ahmad|Abu Naeem]] In the tenth part of "[[work/hilyat-al-awliya|The ornament of the saints]]» (Printed biography 676) on pages 394 and 395, sequenced 677. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/394} {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/395}
 
-## Reports of the followers and the ascetics
-He relates from Ibrahim al-Taymi his saying that a month or two would pass over him without his eating anything. He relates from Mutarrif ibn al-Shikhkhir: whoever purifies, purity is made his; whoever mixes, mixing is made his. He relates from Yahya ibn Abi Sa'id that of two brothers in Islam, one who is known and one who is not, the better is the one who is not known, since it is as his state is. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/395} {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/396}
+## News of the Followers and Ascetics
+It is narrated from Ibrahim al-Taymi that when a month or two months come upon him, he does not feed anything. He also narrates from Muṣṭīrī (ṣṭāṭāṭīr) his saying: Whoever purifies is pure for him, and whoever mixes is mixed. He narrates from Yahya ibn Abi Sa'id the saying of two brothers in Islam, one known and the other unknown: the best of them is the one who is unknown except one like his own condition. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/395} {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/396}
 
-## Reports on conduct and remembrance
-He transmits, through a chain from Ibn Mandah, reports from 'Aisha on the prohibition of insulting the dead and on counsel for one who misbehaved in the mosque, and on much seeking of forgiveness in one's record. The wording of these reports is not given here. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/395}
+## News of Literature and Prohibition
+The narration from Aisha narrates hadiths forbidding cursing the dead, guiding those who do evil in the mosque, and frequently seeking forgiveness in the journal, although their wording is not quoted here. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/395}

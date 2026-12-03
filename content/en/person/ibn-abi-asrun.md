@@ -2,10 +2,11 @@
 id: person/ibn-abi-asrun
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibn-abi-asrun.md}
 ---
 ## Summary
-Abu Sa'd 'Abdallah b. Abi'l-Sari Muhammad b. Hibat Allah b. Muthir b. 'Ali b. Abi 'Asrun al-Tamimi, Hadathi then of Mosul — Sharaf al-Din Ibn Abi 'Asrun; the Shafi'i jurist among the notables of jurists and the virtuous of his age, he studied under Qadi al-Murtada al-Shahrazuri, As'ad al-Mayhani and Abu'l-Fath Ibn Burhan, and taught at Mosul, Aleppo and the western zawiya of Damascus's Umayyad Mosque. {cite:wafayat-ayan}
+Abu Saad Abdullah ibn Abi al-Sari Muhammad ibn Haybat Allah ibn Muthirhir ibn Ali ibn Abi Asrun al-Tamimi, a hadith scholar at that time from Mosul — Sharaf al-Din ibn Abi Asran; a Shafi'i jurist among the most prominent jurists of his time, studied under the judge of al-Murtada al-Shahrazuri, As'ad al-Mihani, and Abu al-Fath ibn Burhan, and studied in Mosul, Aleppo, and the western zawiya of the Damascus mosque. {cite:wafayat-ayan}
 
 ## Offices
-He held the judgeship at Sinjar, Nisibis and Harran, then Damascus in 573; appointed over Syria he rose in Nur al-Din's esteem and built him madrasas at Aleppo, Hama, Homs and Baalbek; he authored *Safwat al-madhhab* from *Nihayat al-matlab*. {cite:wafayat-ayan}
+He held the position of judge in Sinjar, Nusaybis, and Harran, then Damascus in 573; he was appointed governor of Syria, elevating Nur al-Din's esteem and building schools for him in Aleppo, Hama, Homs, and Baalbek; and authored *Safwat al-Mudhahdib* from *Nahyat al-Matlab*. {cite:wafayat-ayan}
