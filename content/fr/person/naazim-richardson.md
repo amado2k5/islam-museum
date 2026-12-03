@@ -2,34 +2,34 @@
 id: person/naazim-richardson
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/naazim-richardson.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/naazim-richardson.md}
 ---
 
-# Naazim Richardson
+# Nazem Richardson
 
 ## Résumé
 
-Naazim Richardson (26 novembre 1965 – 24 juillet 2020) était un entraîneur de boxe américain originaire de Philadelphie, surtout connu pour avoir entraîné Bernard Hopkins et « Sugar » Shane Mosley. {cite:wikipedia-naazim-richardson-en} {cite:wikidata-naazim-richardson}
-L'article de Wikipédia en anglais le décrit comme un musulman fervent, souvent reconnu comme « Frère » Naazim. {cite:wikipedia-naazim-richardson-en}
+Nazem Richardson (26 novembre 1965 – 24 juillet 2020) était un entraîneur de boxe américain originaire de Philadelphie, surtout connu pour avoir entraîné Bernard Hopkins et Shane Mosley.{cite:wikipedia-naazim-richardson-en}{cite:wikidata-naazim-richardson}
+L'article de Wikipédia en anglais le décrit comme un musulman fervent, et il est appelé « Frère Nazim ».{cite:wikipedia-naazim-richardson-en}
 
-## Carrière
+## Jeunesse et début de carrière
 
-Richardson a grandi à Philadelphie, a quitté la maison à quatorze ans et a été emprisonné à l'adolescence ; Le New York Times a écrit que la boxe l'avait arraché des rues du nord de Philadelphie et lui avait donné énergie et sens. {cite:wikipedia-naazim-richardson-en}
-Il était entraîneur principal au Concrete Jungle Gym à Philadelphie et dans d'autres salles de la ville, et travailla un temps sous la direction de l'entraîneur Bouie Fisher ; son fils Rock Allen était boxeur avant un accident de voiture. {cite:wikipedia-naazim-richardson-en}
-En 2007, il a subi un AVC qui l'a temporairement empêché de marcher ou de parler, puis il est retourné à la boxe comme entraîneur. {cite:wikipedia-naazim-richardson-en}
-À son retour, il devint l'entraîneur de Shane Mosley pour trois combats majeurs : la victoire contre Antonio Margarito et les défaites contre Floyd Mayweather Jr. et Manny Pacquiao. {cite:wikipedia-naazim-richardson-en}
-Avant le combat Mosley–Margarito en janvier 2009, Richardson a attrapé des jointures en plâtre dans les bandages de Margarito, ce qui a entraîné une suspension d'un an de Margarito de la boxe. {cite:wikipedia-naazim-richardson-en}
-Parmi les autres combattants qu'il a entraînés ou conseillés figurent Steve Cunningham, son neveu Karl Dargan, Badr Hari, Yusaf Mack et Sergio Martinez. {cite:wikipedia-naazim-richardson-en}
+Richardson a grandi à Philadelphie, a quitté la maison de ses parents à quatorze ans et a été emprisonné à l'adolescence. Le New York Times a indiqué que la boxe l'avait sorti des rues du nord de Philadelphie et lui avait donné énergie et sens.{cite:wikipedia-naazim-richardson-en}
+Il a travaillé comme entraîneur principal à Concrete Jungle à Philadelphie et dans d'autres salles de sport de la ville, a travaillé un temps sous la direction de l'entraîneur Bowie Fisher, et son fils Rock Allen était boxeur avant d'être impliqué dans un accident de voiture.{cite:wikipedia-naazim-richardson-en}
+En 2007, il a subi un AVC qui l'a temporairement empêché de marcher ou de parler, puis il est retourné à la boxe en tant qu'entraîneur.{cite:wikipedia-naazim-richardson-en}
+Après son retour, il est devenu l'entraîneur de 'Sugar' Shane Moseley lors de trois combats majeurs : sa victoire contre Antonio Margarito, et ses deux défaites contre Floyd Mayweather Jr. et Manny Pacquiao.{cite:wikipedia-naazim-richardson-en}
+Avant le combat Mosley vs. Margarito en janvier 2009, Richardson a trouvé un morceau dur de plâtre dans la bobine de main de Margarito, ce qui l'a empêché de boxer pendant une année entière.{cite:wikipedia-naazim-richardson-en}
+Parmi les boxeurs qu'il entraînait ou entraînait dans leur camp figuraient Steve Cunningham et ses proches Carl Dargan, Badr Hari, Yusuf Mack et Sergio Martinez.{cite:wikipedia-naazim-richardson-en}
 
-## Positions et critiques
+## Position et critiques
 
-Cette section expose différentes positions telles qu'elles sont rapportées dans les sources. Ce n'est pas un verdict du musée.
-L'article anglais mentionne une fois la religion de Richardson : « Musulman fervent, Richardson était souvent reconnu comme 'Frère' Naazim. » {cite:wikipedia-naazim-richardson-en}
-Wikidata attribue sa religion à l'islam, de manière générique, sans nommer aucune école. {cite:wikidata-naazim-richardson}
-Parce que le fait d'être décrit comme dévot et appelé par un titre religieux n'est pas une attestation d'une école, son école est mentionnée dans les données du musée comme inconnue. {cite:wikipedia-naazim-richardson-en} {cite:wikidata-naazim-richardson}
+Cette section doit être lue comme une présentation de la position citée par des sources, et non comme une évaluation muséale.
+L'article en anglais mentionne la religion de Richardson à un endroit : « Un musulman dévot, connu sous le nom de 'Frère' Nazim. »{cite:wikipedia-naazim-richardson-en}
+Les wikipédiens attribuent à cette religion « l'islam » sous une forme générale sans mentionner aucune secte.{cite:wikidata-naazim-richardson}
+Et parce que la description de la religiosité et l'appel à des titres religieux ne constituent pas la preuve de l'existence d'une secte, la doctrine est consignée dans les données muséales comme « inconnue ».{cite:wikipedia-naazim-richardson-en}{cite:wikidata-naazim-richardson}
 
 ## Références
 
-- Naazim Richardson — Wikipédia{cite:wikipedia-naazim-richardson-en} en anglais
-- Naazim Richardson — Wikidata Q6956684{cite:wikidata-naazim-richardson}
+- Nazem Richardson — Wikipédia en anglais{cite:wikipedia-naazim-richardson-en}
+- Nazem Richardson — Wikidata Q6956684{cite:wikidata-naazim-richardson}

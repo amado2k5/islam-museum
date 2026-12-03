@@ -2,27 +2,27 @@
 id: person/murtala-muhammed
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/murtala-muhammed.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/murtala-muhammed.md}
 ---
 
 # Murtala Muhammad
 
-Murtala Ramat Muhammed (8 novembre 1938 – 13 février 1976) était un officier militaire nigérian et le quatrième chef d'État du Nigeria. Né à Kano, il s'est formé à l'Académie militaire royale de Sandhurst, a servi au Congo et a accédé au grade de brigadier général en 1971, à l'âge de 33 {cite:wikipedia-murtala-muhammed-en} {cite:wikidata-murtala-muhammed}.
+Murtala Ramat Mohammed (8 novembre 1938 – 13 février 1976) était un officier nigérian et le quatrième président du Nigeria. Il est né à Kano, s'est formé à l'Académie militaire de Sandhurst, a servi au Congo et a atteint le grade de général de brigade en 1971 à l'âge de trente-trois ans {cite:wikipedia-murtala-muhammed-en} {cite:wikidata-murtala-muhammed}.
 
-## Guerre civile et chemin vers le pouvoir
+## Guerre civile et route vers le pouvoir
 
-Pendant la guerre civile nigériane, il commanda la deuxième division d'infanterie. Il joua un rôle de premier plan dans le contre-coup d'État du 29 juillet 1966, devint commissaire fédéral aux communications en 1974, et le 29 juillet 1975, dirigea le coup d'État qui renversa le régime de Yakubu Gowon, devenant chef de l'État {cite:wikipedia-murtala-muhammed-en}.
+Mohammed dirigea la deuxième division d'infanterie pendant la guerre civile nigériane, devint l'un des chefs du contre-coup d'État le 29 juillet 1966, puis devint commissaire fédéral aux communications en 1974. Puis, le 29 juillet 1975, il dirigea le coup d'État qui renversa le régime de Jacob Gowon, devenant chef de l'État {cite:wikipedia-murtala-muhammed-en}.
 
-## Règne et assassinat
+## Jugement et meurtre
 
-Murtala gouverna avec une concentration de pouvoir inégalée par aucun dirigeant nigérian avant ou depuis, maintint le Nigeria dans le Mouvement des non-alignés et soutenait les mouvements de libération africains, notamment en Angola. Le 13 février 1976, il fut assassiné à Lagos lors de la tentative de coup d'État ratée menée par le lieutenant-colonel Bukar Suka Dimka, lorsque sa voiture fut prise en embuscade alors qu'il se rendait à son bureau à Dodan Barracks {cite:wikipedia-murtala-muhammed-en} {cite:wikipedia-murtala-muhammed-ar}. L'aéroport international de Lagos porte désormais son nom.
+Mohammed gouverna avec une concentration de pouvoir jamais avant ni après les dirigeants nigérians, maintenant le Nigeria au sein du Mouvement des non-alignés et soutenant le mouvement de libération africaine, notamment en Angola. Le 13 février 1976, il fut assassiné à Lagos lors d'une tentative de coup d'État ratée menée par le lieutenant-colonel Buka Soka Dimka, lorsque sa voiture fut prise en embuscade alors qu'il se rendait à son bureau dans la caserne Dudan {cite:wikipedia-murtala-muhammed-en} {cite:wikipedia-murtala-muhammed-ar}. L'aéroport international de Lagos porte encore son nom aujourd'hui.
 
-## Affiliation, comme l'attestent les sources
+## Affiliations par source
 
-L'article anglais cite Africa Confidential qualifiant personnellement Muhammed de « musulman du nord originaire de Kano » ; son détail concernant la famille de son père — une lignée de juges en chef de Kano érudite en jurisprudence islamique — relève d'un contexte familial. L'ébauche en arabe ne dit rien sur sa religion, Wikidata ne donne que l'islam, et aucune source n'évoque une école. Le document maintient donc son affiliation inconnue {cite:wikipedia-murtala-muhammed-en} {cite:wikipedia-murtala-muhammed-ar} {cite:wikidata-murtala-muhammed}.
+L'article en anglais citant le magazine « Africa Confidential » cite Muhammad comme le « musulman du nord de Kano » ; quant à mentionner la famille de son père — une lignée de juges légitimes qui comprennent la jurisprudence de Kano — il s'agit d'un contexte familial, pas d'un témoignage personnel. Le court article arabe ne mentionne pas sa religion, et Wikidata suffit à donner la valeur « islam » et ne cite pas la source comme une secte. Par conséquent, la note ne mentionne pas son affiliation {cite:wikipedia-murtala-muhammed-en} {cite:wikipedia-murtala-muhammed-ar} {cite:wikidata-murtala-muhammed}.
 
 ## Sources
 
-- Les entités sources définies citées ci-dessus, enregistrées dans `data/source/`.
-- Les révisions de cet article doivent être datées et doivent indiquer la source qui a modifié chaque fait.
+- Les entités sources mentionnées ci-dessus sont listées dans `data/source/`.
+- Chaque critique de cet article est datée et cite des sources ayant modifié chaque incident.

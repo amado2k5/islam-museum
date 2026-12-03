@@ -2,18 +2,18 @@
 id: person/musa-ibn-uqba
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/musa-ibn-uqba.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/musa-ibn-uqba.md}
 ---
-## En bref
-Musa b. Uqba, le mémoriseur al-Asadi de Médine, client de la famille d'al-Zubayr b. al-Awwam ; il entendit Um Khalid bint Khalid al-Muhabbiyya, Urwa, Salim, Abu Salama b. Abd al-Rahman, al-A'raj, et un groupe, et compila le Maghazi. {cite:tazkirat-al-huffaz j.1 p.143-144}
+## Résumé
+Musa ibn Uqbah, al-Asadi al-Madani al-Hafiz, ancienne famille d'al-Zubayr ibn al-Awwam ; il entendit um Khalid bint al-Mahabiyyah, Urwah, Salma, Abu Salamah ibn Abd al-Rahman, al-A'raj et son groupe, et écrivit « Al-Maghazi ». {cite:tazkirat-al-huffaz j.1 p.143-144}
 
-## Transmission et le Maghazi
-Ibn Jurayj, Malik, Ibn Uyayna, Hammad b. Isma'il, Ibn al-Mubarak, Abu Damra, Muhammad b. Fudayl et d'autres ont raconté à partir de lui ; al-Waqidi a dit « Musa était mufti et juriste », Ahmad b. Hanbal dit « tu dois avoir le maghazi de Musa b. Uqba, car ils sont fiables », et al-Dhahabi lut le Maghazi de Musa à Mezza sous Abu Nahr al-Farisi. {cite:tazkirat-al-huffaz j.1 p.144}
+## Romans et leur Maghaziyah
+Ibn Jurayj, Malik, Ibn Uyaynah, Hammad ibn Ismail, Ibn al-Mubarak, Abu Dumrah, Muhammad ibn Fudayl et Khalq racontèrent de lui ; al-Waqidi dit : « Musa était mufti et juriste », et Ahmad ibn Hanbal déclara : « Vous devez suivre l'expédition de Musa ibn Uqbah, car ils sont dignes de confiance. » Al-Dhahabi récita également l'expédition de Musa à Al-Mazzeh sous Abu Nahr al-Farisi. {cite:tazkirat-al-huffaz j.1 p.144}
 
 ## Sa mort
-Il mourut en 141 H. {cite:tazkirat-al-huffaz j.1 p.144}
+Il mourut en l'an cent quarante et un. {cite:tazkirat-al-huffaz j.1 p.144}
 
-## Dans al-Sira al-Nabawiyya al-Sahiha d'al-Umari
-[[person/akram-diya-al-umari|Akram Diya' al-Umari]] le décrit (m. 140 H) comme « un érudit de hadith digne de confiance, un élève d'al-Zuhri », et cite les louanges de Malik pour son livre de campagnes comme le plus solide, Yahya ibn Ma'in « le livre de Musa ibn Uqba d'al-Zuhri est l'un des plus solides de ces livres », et celui d'al-Shafi'i « il n'y a rien de plus solide dans les campagnes que le livre de Musa ibn Uqba, malgré sa petite taille et son absence de la plupart de ce que l'on trouve dans les livres des autres ». {cite:sahih-sira-umari-ulum-hikam-1994 p.55} Il cite al-Dhahabi en disant qu'il remplit un volume de taille modeste, « pour la plupart solide, avec de bons rapports mursals, mais bref et nécessitant une explication et un complétion supplémentaires », et note qu'Ibn Hajar l'a vu et avait une licence pour le transmettre. {cite:sahih-sira-umari-ulum-hikam-1994 p.56} Il soutient que les livres de hadith soutiennent les biographies d'Ibn Ishaq et de Musa ibn Uqba dans la plupart des aspects de la sira. {cite:sahih-sira-umari-ulum-hikam-1994 p.41}
+## Dans la « Biographie de la prophétie authentique » d'Al-Omari
+Explication [[person/akram-diya-al-umari|Akram Diaa Al-Omari]] Il (mort en 140 H) était un « érudit de hadith digne de confiance parmi les élèves d'al-Zuhri ». Il cita également les louanges de l'imam Malik pour son livre sur Maghazi et sa déclaration selon laquelle il s'agissait de l'expédition la plus authentique, ainsi que la déclaration de Yahya ibn Ma'in : « Le livre de Musa ibn Uqbah d'al-Zuhri est l'un des plus authentiques de ces livres », et al-Shafi'i'i : « Il n'y a pas de livre plus authentique à Maghazi que celui de Musa ibn Uqbah, même s'il est de petite taille et que rien n'est le plus souvent mentionné dans d'autres livres. » {cite:sahih-sira-umari-ulum-hikam-1994 p.55} Al-Dhahabi affirme que ce livre est dans un volume relativement petit : « La plupart sont authentiques et bien rapportés, mais concis et nécessitent une explication et une continuation supplémentaires », et il est mentionné qu'Ibn Hajar l'a examiné et a le droit de le narrer avec permission. {cite:sahih-sira-umari-ulum-hikam-1994 p.56} Il estimait que les livres de hadith soutiennent ce que l'on trouve dans les biographies d'Ibn Ishaq et de Musa ibn Uqbah dans la plupart des aspects de cette biographie. {cite:sahih-sira-umari-ulum-hikam-1994 p.41}
 

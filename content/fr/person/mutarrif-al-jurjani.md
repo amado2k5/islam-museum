@@ -2,16 +2,16 @@
 id: person/mutarrif-al-jurjani
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/mutarrif-al-jurjani.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/mutarrif-al-jurjani.md}
 ---
 
 ## Vue d'ensemble
-Mutarrif al-Jurjani, ministre d'Asfar ibn Shiruya, qui était appelé « le Président ». Al-Mas'udi relate le récit de son projet de collecter de l'argent. {cite:muruj-al-dhahab p.722-724}
+Mutref al-Jurjani, ministre d'Asfar ben Shirouya, que l'on appelle le « président ». Al-Masoudi a raconté son projet de collecte de fonds. {cite:muruj-al-dhahab p.722-724}
 
-## Le plan d'argent
-Il conseilla à Asfar de flatter le souverain du Khorasan et de le tenter par de l'argent et par l'établissement de cet appel. {cite:muruj-al-dhahab p.722-724}
+## Plan d'argent
+Il conseilla Asfar, qui devait féliciter le gouverneur du Khorasan, le persuader par de l'argent et établir la mission. {cite:muruj-al-dhahab p.722-724}
 
-Le souverain du Khorasan fit de l'argent une condition, et un dinar fut prélevé sur chaque chef, musulman, dhimmi ou étranger confondu. De grandes sommes furent rassemblées, et après l'envoi du montant convenu, un million de dinars et plus restaient. {cite:muruj-al-dhahab p.722-724}
+Le gouverneur du Khorasan fit de l'argent une condition et imposa un dinar à chaque tête, qu'elle soit musulmane, dhimmi ou étrangère. Une somme importante fut collectée, et après le paiement convenu, un million de dinars ou plus restait. {cite:muruj-al-dhahab p.722-724}
 
-Lorsque Mardawij prit le contrôle de l'armée, il convoqua Mutarrif et lui extorqua de l'argent. {cite:muruj-al-dhahab p.722-724}
+Lorsque Murdoj prit le commandement de l'armée, il appela Mutreef et lui prit de l'argent. {cite:muruj-al-dhahab p.722-724}

@@ -2,8 +2,8 @@
 id: person/nasir-al-din-al-laqani
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/nasir-al-din-al-laqani.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/nasir-al-din-al-laqani.md}
 ---
 ## Résumé
-Muhammad ibn Hasan al-Laqani, Nasir al-Din, Abu Abd Allah, d'Égypte, juriste maillique et usuli. Après la mort de son frère Shams al-Din, la direction de l'enseignement en Égypte lui revint, et il fut consulté depuis toutes les régions. Il rédigea des gloses sur al-Tawdih et une glosse sur le commentaire d'al-Mahalli sur Jam' al-jawami'. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1641}
+Muhammad ibn Hasan al-Laqani, Nasir al-Din, Abu Abdullah d'Égypte, juriste makiki et érudit usul, prit la direction de la science en Égypte après la mort de son frère Al-Shams al-Laqani, et sollicita l'avis religieux d'autres régions. Il rédigea une note en marge pour clarification et une note annexe sur le commentaire d'Al-Mahalla sur Jam' al-Jawami. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1641}

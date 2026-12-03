@@ -2,35 +2,35 @@
 id: person/mustafa-khan-shefta
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/mustafa-khan-shefta.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/mustafa-khan-shefta.md}
 ---
 
 # Mustafa Khan Shefta
 
-Nawab Mustafa Khan Shefta (1809–1869) était un poète et critique ourdou de Delhi, contemporain de Mirza Ghalib, dont les pseudonymes étaient Shefta et Hasrati {cite:wikipedia-mustafa-khan-shefta-en}. Il appartenait à une famille éminente de propriétaires terriens de Pathans hindoustanis bangash, possédant des domaines à Palwal à Gurgaon et à Jehangirabad à Meerut, et des liens de parenté avec les Nawabs de Farrukhabad {cite:wikipedia-mustafa-khan-shefta-en}.
+Nawab Mustafa Khan Shifta (1809–1869) était un poète et critique ourdou originaire de Delhi, contemporain de Mirza Ghalib, dont les inspirations poétiques furent « Shifta » et « Hassati » {cite:wikipedia-mustafa-khan-shefta-ar}. Il venait d'une famille de propriétaires terriens influente de la tribu indienne Bangash, et ses terres comprenaient Jagir Palwal à Gurgaon et Jahangirabad à Meerut {cite:wikipedia-mustafa-khan-shefta-ar}.
 
-## L'éducation et le cercle de Delhi
+## Son éducation et le cercle littéraire de Delhi
 
-Ses premiers professeurs comprenaient Mian ji Maal Maal et Haji Muhammad Nur Naqshbandi, et il commença à composer de la poésie à l'adolescence {cite:wikipedia-mustafa-khan-shefta-en}. Il devint un membre éminent du cercle littéraire de Delhi, qui comprenait Ghalib, Zauq et Momin Khan Momin, et sa maison était connue comme un lieu de mushairas et un centre d'activité poétique et de mécénat {cite:wikipedia-mustafa-khan-shefta-en}. Il chercha une correction poétique (islah) pour ses propres vers ourdous de Momin, et pour ses vers persan de Ghalib {cite:wikipedia-mustafa-khan-shefta-en}. L'article en ourdou ajoute que c'est Shefta qui présenta le jeune Altaf Hussain Hali à Ghalib {cite:wikipedia-mustafa-khan-shefta-ur}.
+Il reçut sa première éducation auprès de professeurs renommés, dont Mian Ji Mal Mal et Hajj Muhammad Noor Naqshbandi, et commença à écrire de la poésie à l'adolescence {cite:wikipedia-mustafa-khan-shefta-ar}. Il devint un membre éminent des cercles littéraires de Delhi, qui comprenaient Ghalib, Zaqqa et Moamen Khan Momin. Sa maison était connue comme un centre de rencontres poétiques et un centre d'activité et de mécénat poétique {cite:wikipedia-mustafa-khan-shefta-ar}. Il chercha à réformer sa poésie ourdoue auprès de Mo'min, et pour sa poésie persane auprès de Ghalib {cite:wikipedia-mustafa-khan-shefta-ar}. Un article en ourdou mentionne que c'est lui qui a présenté le jeune Altaf Hussein Hali à Ghalib {cite:wikipedia-mustafa-khan-shefta-ur}.
 
-Il était particulièrement proche de Ghalib, le soutenant en tant qu'ami et mécène, l'aidant en cas de besoin et lui rendant visite en prison lorsqu'il avait des ennuis avec les autorités {cite:wikipedia-mustafa-khan-shefta-en}.
+Il était très proche de Ghalib, un ami et aidant, l'aidant quand il en avait besoin et lui rendant visite en prison lorsque Ghalib avait des ennuis avec les autorités {cite:wikipedia-mustafa-khan-shefta-ar}.
 
-## La rébellion de 1857 et ses conséquences
+## La Révolution de 1857 et ses conséquences
 
-Après la rébellion de 1857, les Britanniques l'arrêtèrent sous suspicion d'implication avec les rebelles, en raison de ses liens étroits avec Bahadur Shah Zafar et de ses relations avec Walidad Khan et son beau-père, le général Ismail Beg Hamadani {cite:wikipedia-mustafa-khan-shefta-en}. Il fut condamné à sept ans de prison et ses domaines furent saisis, dont la moitié n'étant restituée en appel {cite:wikipedia-mustafa-khan-shefta-en}. L'article en ourdou rapporte que sa grande bibliothèque de Delhi fut pillée et incendiée lors de l'insurrection, et que sa peine fut annulée et qu'une pension fut fixée sur l'intercession du Nawab Siddiq Hasan Khan {cite:wikipedia-mustafa-khan-shefta-ur}. La prison où il était détenu fut ensuite achetée par son fils Nawab Ishaq Khan, et la maison familiale connue sous le nom de château Mustafa fut construite sur place, conservant la pièce d'origine dans son design {cite:wikipedia-mustafa-khan-shefta-en}.
+Après la révolution de 1857, les Britanniques l'arrêtèrent soupçonnés d'être impliqué dans une rébellion en raison de sa proximité avec Bahadur Shah Zafar et de ses prières adressées à Pulidad Khan et à son gendre, le commandant Ismail Beg Hamdani. Il fut condamné à sept ans de prison, ses biens confisqués, et seulement la moitié fut récupérée après appel {cite:wikipedia-mustafa-khan-shefta-ar}. Un article en ourdou mentionne que sa grande bibliothèque à Delhi fut pillée et incendiée pendant la révolution, que sa peine fut révoquée, et qu'il obtint sa retraite grâce à la médiation du Nawab Siddiq Hasan Khan {cite:wikipedia-mustafa-khan-shefta-ur}. Son fils, Nawab Ishaq Khan, acheta plus tard la prison où il était détenu, fit construire la maison familiale historique connue sous le nom de Qalaat Mustafa comme successeur, et y intégra l'espace original de la prison {cite:wikipedia-mustafa-khan-shefta-ar}.
 
-## Écrits et parcours du Hajj
+## Ses écrits et ses voyages de pèlerinage
 
-Sa poésie avait un caractère romantique, et son écriture fut largement louée pour sa simplicité, sa clarté et sa pureté de diction {cite:wikipedia-mustafa-khan-shefta-en}. Parmi ses admirateurs figuraient Ghalib et Hali, qui reconnurent en vers sa dette envers l'enseignement de Shefta {cite:wikipedia-mustafa-khan-shefta-en}. En prose, il écrivit une histoire précoce de la poésie ourdoue, Gulshan-e-be-khaar (« Le jardin sans épines ») {cite:wikipedia-mustafa-khan-shefta-en}.
+Sa poésie a un ton romantique, et son écriture a reçu de nombreux éloges pour sa simplicité, sa clarté et la clarté du langage. Il était admiré par Ghalib et Hali, qui reconnaissaient son excellence en poésie {cite:wikipedia-mustafa-khan-shefta-ar}. Il écrivit l'histoire ancienne de la poésie ourdoue en prose intitulée « Gulshan Bi Khar » (Le jardin sans épines) {cite:wikipedia-mustafa-khan-shefta-ar}.
 
-À la mi-vie, il accomplit le pèlerinage du Hajj, au cours duquel son navire fit naufrage sur une île inhabitée et lui et ses compagnons de route furent secourus après plusieurs semaines ; il relata le voyage dans un bref récit {cite:wikipedia-mustafa-khan-shefta-en}. Après le Hajj, selon les sources, il devint plus religieux et son écriture devint spirituelle et abstémie {cite:wikipedia-mustafa-khan-shefta-en}. Aucune source lue pour ce document ne mentionne une école ou un ordre légal pour lui : l'un de ses maîtres portait un nom naqshbandi, qui est une affiliation d'enseignant et non un nom attesté {cite:wikipedia-mustafa-khan-shefta-en}{cite:wikidata-mustafa-khan-shefta}.
+À l'âge mûr, il fit le pèlerinage, mais son navire s'écrasa sur une île inhabitée, et lui et ses amis furent secourus quelques semaines plus tard, consignant le voyage dans une nouvelle {cite:wikipedia-mustafa-khan-shefta-ar}. Après le pèlerinage, il devint plus religieux et ses écrits devinrent spirituels et simples, tandis que les sources le mentionnent {cite:wikipedia-mustafa-khan-shefta-ar}. Aucune source lisant ce document ne mentionne une quelconque doctrine ou méthode : l'un des enseignants s'appelait Naqshbandi, et l'affiliation de l'enseignant ne prouve pas l'affiliation de l'élève {cite:wikipedia-mustafa-khan-shefta-ar}{cite:wikidata-mustafa-khan-shefta}.
 
 ## Décès et famille
 
-Il mourut en 1869 dans sa résidence de Kucha Chelaan, Delhi, et fut enterré dans le cimetière familial près du sanctuaire Nizamuddin {cite:wikipedia-mustafa-khan-shefta-en}. Son fils Nawab Ishaq Khan devint une figure de proue du mouvement d'Aligarh, et son petit-fils Nawab Mohammad Ismail Khan un homme politique influent de la Ligue musulmane et signataire de la première constitution indienne {cite:wikipedia-mustafa-khan-shefta-en}.
+Il mourut en 1869 à sa résidence de Kocha Chelan, Delhi, et fut enterré dans le cimetière familial près du sanctuaire de Nizamuddin {cite:wikipedia-mustafa-khan-shefta-ar}. Son fils, Nawab Ishaq Khan, devint une figure importante du mouvement Ali Kara, et son petit-fils, Nawab Muhammad Ismail Khan, devint un homme politique éminent de la Ligue musulmane de toute l'Inde ainsi que le signataire de la première constitution indienne {cite:wikipedia-mustafa-khan-shefta-ar}.
 
 ## Sources
 
-- Les entités sources définies citées ci-dessus, enregistrées dans `data/source/`.
-- Les révisions de cet article doivent être datées et doivent indiquer la source qui a modifié chaque fait.
+- Les entités sources mentionnées ci-dessus sont listées dans `data/source/`.
+- Cette révision de l'article doit être datée et citer la source qui a modifié chaque incident.

@@ -2,8 +2,8 @@
 id: person/mutar-al-warraq
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/mutar-al-warraq.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/mutar-al-warraq.md}
 ---
 ## Résumé
-Mutar ibn Tahman, Abu Raja al-Khurasani, qui s'installa à Bassorah ; un érudit ouvrier qui rédigeait des copies du Coran et était habile à cet exercice. Il raconta des extraits d'Anas ibn Malik, al-Hasan, Ibn Buraydah, Shahr ibn Hawshab et Bakr ibn Abd Allah ; Shu'ba, al-Husayn ibn Waqid, Ibrahim ibn Tahman, Hammad ibn Salama et Hammad ibn Zayd en ont raconté d'après lui. Al-Ijli le qualifie de Basran véritable, et Ibn Sa'd affirme qu'il y avait une faiblesse dans son hadith {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13762-13763}. Le livre indique sa mort en 129 H.
+Matar al-Warraq ibn Tahman, Abu Raja' al-Khurasani, résident de Bassorah, fut l'un des érudits actifs qui écrivaient et maîtrisaient le Coran. Il racontait des passages d'Anas ibn Malik, al-Hasan, Ibn Buraydah, Shahr ibn Hawshab, Bakr ibn Abdullah et d'autres, et narra de lui Shu'bah, al-Husayn ibn Waqid, Ibrahim ibn Tahman, Hammad ibn Salamah, Hammad ibn Zayd, et d'autres. Al-Ajli Basri disait qu'il était honnête, et Ibn Sa'd disait qu'il avait des faiblesses dans les hadiths {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13762-13763}. Sa date de décès est mentionnée dans le livre (?-129 H).

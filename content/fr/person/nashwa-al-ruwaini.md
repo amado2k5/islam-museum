@@ -2,51 +2,61 @@
 id: person/nashwa-al-ruwaini
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/nashwa-al-ruwaini.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/nashwa-al-ruwaini.md}
 ---
-## Résumé
-Nashwa Al Ruwaini est une productrice et entrepreneure médiatique égypto-qatarienne, fondatrice et PDG du groupe Pyramedia ; Le Muslim 500 la classe parmi les figures médiatiques influentes. {cite:muslim500-nashwa-al-ruwaini} {cite:wikipedia-nashwa-al-ruwaini}
+## Aperçu
+Nashwa Al-Ruwaini est un producteur et entrepreneur médiatique égypto-qatari, fondateur et PDG du groupe Pyramidia ; Muslim le considère comme un influenceur médiatique de cinq cents personnes. {cite:muslim500-nashwa-al-ruwaini} {cite:wikipedia-nashwa-al-ruwaini}
 
 ## Carrière
-Elle a travaillé dans la télévision égyptienne et du Golfe avant de fonder Pyramedia dans les années 1990, en faisant l'une des principales sociétés de production et de conseil médiatique au Moyen-Orient, avec son siège à Dubaï. {cite:wikipedia-nashwa-al-ruwaini}
+Il a travaillé dans la télévision égyptienne et du Golfe avant de fonder Pyramidia dans les années 1990, puis en a fait l'une des plus grandes sociétés de production médiatique et de conseil au Moyen-Orient, avec son siège à Dubaï. {cite:wikipedia-nashwa-al-ruwaini}
 
-## Productions
-Pyramedia a produit et présenté certains des formats les plus regardés de la télévision arabe — notamment les concours de talents liés à Arab Idol, les concours de poésie Poète et Prince des Poètes du million sur Abu Dhabi TV — apportant des formats de divertissement à grande échelle aux publics panarabes. {cite:wikipedia-nashwa-al-ruwaini}
+## Production
+Pyramidia a produit et présenté certains des formats les plus regardés de la télévision arabe — notamment des émissions de talents accompagnant des Arabes bien-aimés, ainsi que les concours « Poète du million » et « Prince des Poètes » sur Abou Dhabi TV — apportant divers formats de divertissement à un large public arabe. {cite:wikipedia-nashwa-al-ruwaini}
 
-## Profil
-Régulièrement classée parmi les femmes les plus influentes des médias et des affaires arabes par la presse économique régionale, elle siège aux jurys de l'industrie médiatique et intervient sur les industries du contenu arabe. {cite:wikipedia-nashwa-al-ruwaini}
+## Présence
+Elle figure régulièrement parmi les femmes arabes les plus fortes dans le journalisme médiatique et économique, siège aux jurés de l'industrie et s'exprime sur l'industrie du contenu arabe. {cite:wikipedia-nashwa-al-ruwaini}
 
-## Évaluation
-On lui attribue la professionnalisme de la production télévisuelle arabe à l'échelle régionale et le modèle de la magnate médiatique féminine du Golfe ; le musée rapporte des évaluations attribuées, sans verdict. {cite:wikipedia-nashwa-al-ruwaini} {cite:muslim500-nashwa-al-ruwaini}
-
-
-## Pyramedia
-Sa société Pyramedia produit des formats arabes à grande échelle — les premiers spectacles de talents panarabes et les formats de téléréalité de marque — et elle la dirige en tant que directrice générale depuis sa fondation, devenant un point de référence pour la production télévisuelle arabe. {cite:wikipedia-nashwa-al-ruwaini}
-
-## Émission Nashwa
-Son talk-show éponyme Nashwa sur Dubaï TV a été diffusé pendant des années comme un vecteur très populaire pour les questions sociales et culturelles, étendant son influence de la production à la présentation. {cite:wikipedia-nashwa-al-ruwaini}
-
-## Reconnaissance
-Elle figure régulièrement parmi les femmes arabes les plus influentes des médias — y compris dans les classements Forbes pour le Moyen-Orient — et siège à des jurys et conseils consultatifs à travers la radiodiffusion régionale. {cite:wikipedia-nashwa-al-ruwaini} {cite:muslim500-nashwa-al-ruwaini}
-
-## Origines
-Née en Égypte et élevée entre Le Caire et le Golfe, elle a étudié la communication et évolué dans la production télévisuelle régionale avant de fonder Pyramedia à Abou Dhabi en 1998 — l'une des premières sociétés de production arabes indépendantes de grande envergure. {cite:wikipedia-nashwa-al-ruwaini}
-
-## Le pionnier du format
-Ses productions — des premiers formats pan-arabes et téléréalité — sont créditées d'avoir construit la version régionale des formats globaux, faisant d'elle une figure centrale dans la commercialisation du contenu télévisuel arabe. {cite:wikipedia-nashwa-al-ruwaini}
-
-## Le spectacle Nashwa
-Son talk-show éponyme a été diffusé à Dubaï TV comme vecteur de débat social, étendant son rôle public de productrice à présentatrice et faisant d'elle un visage reconnaissable aux côtés de sa réputation de dirigeante. {cite:wikipedia-nashwa-al-ruwaini} {cite:muslim500-nashwa-al-ruwaini}
-
-## Le pionnier de la production
-La création de Pyramedia à Abou Dhabi par Nashwa Al-Ruwaini en 1998 a créé l'une des premières sociétés de production arabes indépendantes de grande envergure : un vecteur pour les premiers spectacles de talents panarabes et les formats de téléréalité de marque qui ont construit la version régionale des formats mondiaux. Son talk-show éponyme Nashwa sur Dubaï TV a été diffusé pendant des années comme vecteur de débat social, étendant son rôle public de productrice à présentatrice et faisant d'elle un visage reconnaissable parallèlement à sa réputation de dirigeante. {cite:wikipedia-nashwa-al-ruwaini}
-
-## La liste des 500 musulmans
-Le Muslim 500 la classe parmi les musulmans les plus influents des médias, citant son rôle de pionnière de la production télévisuelle arabe et sa place parmi les femmes les plus influentes des médias arabes dans le classement Forbes sur le Moyen-Orient. {cite:muslim500-nashwa-al-ruwaini}
+## Appréciation
+Elle est reconnue pour son professionnalisme dans la production télévisuelle arabe au niveau régional et comme un modèle de référence pour les femmes du Golfe ; le musée expose des estimations données sans évaluation. {cite:wikipedia-nashwa-al-ruwaini} {cite:muslim500-nashwa-al-ruwaini}
 
 
+## Pyramidia
+Sa société, Pyramidia, produit un format arabe large — le premier spectacle de talents arabe complet et format de téléréalité étiqueté — et est dirigée par un directeur exécutif depuis sa création, devenant une référence pour la production télévisuelle arabe. {cite:wikipedia-nashwa-al-ruwaini}
 
-## Debout sur le terrain
+## Programme Nashwa
+L'émission intitulée « Nashwa » sur Dubai TV a obtenu de très bonnes audiences sur des questions sociales et culturelles ces dernières années, étendant son influence de la production à la présentation. {cite:wikipedia-nashwa-al-ruwaini}
 
-Dans la production télévisuelle, Nashwa Al-Ruwaini est le fondateur de Pyramedia et un pionnier des formats de téléréalité panarabes — une position qui explique l'ampleur de l'attention publique que cette carrière a attirée. La liste des 500 musulmans place Nashwa Al-Ruwaini parmi les musulmans les plus influents de la génération actuelle dans ce domaine, reflétant à la fois la taille du public atteint par l'œuvre et la mesure dans laquelle la figure l'a représentée au-delà des cercles spécialisés. {cite:muslim500-nashwa-al-ruwaini}
+## Récompenses
+Elle figure régulièrement parmi les femmes arabes les plus influentes dans les médias — y compris dans le classement Forbes pour le Moyen-Orient — et siège au jury et au conseil consultatif via les émissions régionales. {cite:wikipedia-nashwa-al-ruwaini} {cite:muslim500-nashwa-al-ruwaini}
+
+## Actifs
+Il est né en Égypte et a grandi entre Le Caire et le Golfe, a étudié la communication et a évolué dans la production télévisuelle régionale avant de fonder Pyramidia à Abou Dhabi en 1998 — l'une des premières grandes sociétés de production arabes indépendantes. {cite:wikipedia-nashwa-al-ruwaini}
+
+## Formule Hatching
+Il a reconnu sa production — le format des talents arabes et la réalité globale précoce — comme faisant partie intégrante du développement des versions régionales du format mondial, faisant de lui une figure centrale dans la marchandisation du contenu télévisuel arabe. {cite:wikipedia-nashwa-al-ruwaini}
+
+## Programme Nashwa
+L'émission intitulée His Name on Dubai TV s'est transformée en plateforme de débat social, élargissant son rôle public de producteur à animateur, faisant de lui une figure bien connue aux côtés de sa réputation de dirigeant. {cite:wikipedia-nashwa-al-ruwaini} {cite:muslim500-nashwa-al-ruwaini}
+
+## Chef de production
+Nashwa Al-Ruwaini a fondé Pyramidia à Abou Dhabi en 1998 pour créer l'une des premières grandes sociétés de production arabes indépendantes : une plateforme pour les premiers spectacles de talents arabes complets et des formats de téléréalité distinctifs qui ont construit des versions régionales du format mondial. L'émission intitulée « Nashwa » sur Dubaï TV a traversé des années de controverses sociales complexes, élargissant son rôle public de producteur à présentateur et en faisant un visage reconnu parallèlement à sa réputation de dirigeant. {cite:wikipedia-nashwa-al-ruwaini}
+
+## Liste des 500 musulmans
+Muslim 500 la classe parmi les musulmans les plus influents dans les médias, citant son rôle de pionnière dans la production télévisuelle arabe et son rôle de l'une des femmes les plus influentes des médias arabes selon le classement Forbes Middle East. {cite:muslim500-nashwa-al-ruwaini}
+
+
+
+## Statut dans le domaine
+
+Nashwa Al-Ruwaini figure parmi les productions télévisées de la Fondation Pyramidia et figure parmi les pionniers des formats de réalité arabe complets — une position qui explique le niveau d'attention du public que cette carrière a reçu. L'inclusion de Muslim 500 place Nashwa Al-Ruwaini parmi les musulmans les plus influents de la génération actuelle dans ce domaine, reflétant le large public atteint par cette œuvre et la mesure dans laquelle ce personnage se situe en dehors du cercle restreint. {cite:muslim500-nashwa-al-ruwaini}
+
+
+## Héritage et impact
+
+Aujourd'hui, le nom de Nashwa Al-Ruwaini figure parmi les figures musulmanes qui ont façonné les films de production télévisée ces dernières décennies ; son travail et sa visibilité ont pris de l'ampleur au point qu'elle est devenue une référence largement utilisée auprès du grand public, et pas seulement des spécialistes. La sélection des 500 musulmans musulmans les plus influents reflète cette position, puisque la liste se base sur l'impact global de la personnalité dans son domaine, et non sur un critère unique. {cite:muslim500-nashwa-al-ruwaini}
+
+
+## Échos dans un public plus large
+
+Ce qui ressort dans le parcours de Nashwa Al-Ruwaini, c'est son impact au-delà des audiences spécialisées de la production télévisuelle vers un cercle plus large ; son nom a commencé à être mentionné dans la couverture médiatique publique à chaque fois que le domaine s'est développé et a évolué. Cela a rendu son inclusion comme l'une des figures les plus influentes du Muslim 500 cohérente avec les figures et témoins ultérieurs. {cite:muslim500-nashwa-al-ruwaini}

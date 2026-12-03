@@ -2,14 +2,14 @@
 id: person/nasir-al-dawla
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/nasir-al-dawla.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/nasir-al-dawla.md}
 ---
 
 ## Vue d'ensemble
-al-Hasan ibn Abd Allah ibn Hamdan reçut le titre de « Nasir al-Dawla » du calife lorsque Ibn Ra'iq fut tué par trahison à Tikrit en 330 H, et il prit sa place {cite:tarikh-khulafa-minhaj-1434 p.609-610}.
+Le calife Hasan bin Abdallah bin Hamdan reçut le titre de « Nasir al-Dawla » lorsque Ibn Ra'iq fut tué pour trahison à Tikrit en 330 H, et il lui succéda {cite:tarikh-khulafa-minhaj-1434 p.609-610}.
 
-## Confrontation avec Tuzun
-Il partit avec une grande armée de Bédouins et de Kurdes pour combattre Tuzun, mais lui et al-Muttaqi furent vaincus et fuirent d'Akbara vers Mossoul puis vers Nasibin {cite:tarikh-khulafa-minhaj-1434 p.609-610}.
+## Bataille contre Tuzun
+Il partit avec une grande armée de Bédouins et de Kurdes pour combattre Tuzun, mais lui et Al-Muttaqi furent vaincus et fuirent d'Akbara vers Mossoul puis vers Nisibib {cite:tarikh-khulafa-minhaj-1434 p.609-610}.
 
-al-Mas'udi rapporte qu'al-Muttaqi et son frère Sayf al-Dawla correspondirent avec lui pour l'aider et le sauver de la domination de Tuzun, à condition que le pouvoir leur soit délégué {cite:muruj-al-dhahab p.691-692}.
+Al-Mas'udi mentionne qu'Al-Muttaqi et son frère Sayf al-Dawla l'ont contacté pour l'aider et le sauver de la domination tawzon, à condition qu'il leur délègue le pouvoir {cite:muruj-al-dhahab p.691-692}.
