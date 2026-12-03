@@ -2,13 +2,14 @@
 id: person/harthama-ibn-arfaja
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/harthama-ibn-arfaja.md}
 ---
 
-## خلاصہ
-ہرثمہ بن عرفجہ بارقی، خلافتِ راشدہ کے دور کے ایک قائد۔ بلاذری «فتوح البلدان» میں ذکر کرتے ہیں کہ وہ پہلے شخص تھے جنہوں نے [[place/mosul|موصل]] کی حد بندی کی، وہاں عربوں کو آباد کیا اور اسے شہر بنایا، اور عمر نے عتبہ بن فرقد کی معزولی کے بعد انہیں یہ ولایت سونپی۔ ابن درید کے ہاں یہ نام «عرفجہ بن ہرثمہ» بھی آتا ہے {cite:futuh-buldan-maarif-1407}۔
+## جائزہ
+حرثامہ ابن عرفہ البرائیقی، راشدین دور کے رہنما۔ البلدری نے "زمینوں کی فتوحات" میں ذکر کیا کہ وہ سب سے پہلے قائم کرنے والے تھے [[place/mosul|موصل]] عربوں نے وہاں سکونت اختیار کی، اسے محافظوں کا شہر بنایا، اور عمر نے اسے عتبہ ابن فارقاد کی برطرفی کے بعد وہاں مقرر کیا۔ ابن درید میں یہ نام "عرفہ ابن حرثمہ" کے طور پر آتا ہے۔ {cite:futuh-buldan-maarif-1407}
 
-## موصل کو شہر بنانا
-ہرثمہ کو موصل میں ایک قلعہ، نصرانیوں کے کچھ گرجے، چند گھر اور یہودیوں کا ایک محلہ ملا۔ انہوں نے عربوں کو ان گھروں میں اتارا، ان کے لیے زمینیں ناپیں اور جامع مسجد تعمیر کی {cite:futuh-buldan-maarif-1407}۔ کہا گیا ہے کہ وہ پہلے حدیثہ میں اترے، وہاں شہر آباد کیا اور اس کی حد بندی کی، پھر موصل گئے {cite:futuh-buldan-maarif-1407}۔
+## موصل کو ایک گارزن سٹی کے طور پر قائم کرنا
+ہرتھاما نے موصل میں ایک قلعہ، عیسائیوں کے لیے ایک چرچ، کچھ گھر، اور یہودیوں کا ایک چوتھائی حصہ دریافت کیا۔ عرب اپنے گھروں میں آباد ہوئے، اپنے پلاٹ ترتیب دیے، اور اجتماعی مسجد تعمیر کی۔ {cite:futuh-buldan-maarif-1407} یہ بھی کہا جاتا ہے کہ انہوں نے سب سے پہلے حداتھا کو آباد کیا اور موصل سے پہلے اسے ایک گارڈ شہر بنایا۔ {cite:futuh-buldan-maarif-1407}
 
-وہ [[event/conquest-of-mosul|موصل کی فتح]] میں شریک تھے۔
+حصہ لیں [[event/conquest-of-mosul|موصل کی فتح]].

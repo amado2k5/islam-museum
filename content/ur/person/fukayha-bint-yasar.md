@@ -2,17 +2,17 @@
 id: person/fukayha-bint-yasar
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/fukayha-bint-yasar.md}
 ---
-
 ## خلاصہ
-حطاب بن حارث جمحی کی اہلیہ، جو حبشہ کی طرف ہجرت کر گئیں اور وہاں ان کے شوہر کی وفات کے بعد دونوں کشتیوں میں سے ایک میں واپس آئیں {cite:ibn-hisham-saqqa 4/8}۔
+حتاب ابن الحارث الجماعی کی بیوی؛ وہ حبشہ ہجرت کر گئیں اور اپنے شوہر کی وفات کے بعد وہاں دو جہازوں میں سے ایک پر واپس آئیں۔ {cite:ibn-hisham-saqqa 4/8}
 
 ## حبشہ کی ہجرت کے باب میں
-ابن اسحاق نے انہیں حطاب بن حارث کی اہلیہ کے طور پر ذکر کیا اور کہا کہ وہ دونوں کشتیوں میں سے ایک میں آئیں {cite:ibn-hisham-saqqa 4/7} {cite:ibn-hisham-saqqa 4/8}۔ خواتین کی فہرست میں انہوں نے انہیں «غرائب العرب» کے تحت برکۃ بنتِ یسار کے ساتھ شمار کیا {cite:ibn-hisham-saqqa 4/11}۔
+ابن اسحاق نے اس کی بیوی کا نام حطب ابن الحارث رکھا اور کہا کہ وہ دونوں جہازوں میں سے ایک پر آئی تھی۔ {cite:ibn-hisham-saqqa 4/7} {cite:ibn-hisham-saqqa 4/8} وہ اسے خواتین میں "نایاب عربوں" میں شامل سمجھتے ہیں جو باراکہ بنت یاسر کے ساتھ ہیں۔ {cite:ibn-hisham-saqqa 4/11}
 
 ## قبیلہ
-ابن اسحاق کے مطابق ان کا تعلق [[group/banu-jumah|بنو جمح]] سے ہے {cite:ibn-hisham-saqqa 4/8}۔
+ابن اسحاق کے مطابق، یہ [[group/banu-jumah|بنی جمعہ]] {cite:ibn-hisham-saqqa 4/8}
 
-## ماخذ کے بارے میں نوٹس اور تشکیک
-- خواتین کی فہرست ⁦(صفحہ 11)⁩ میں «فکیہہ بنت یسار» اور «برکہ بنت یسار» ساتھ ساتھ آئے ہیں؛ متن یہ نہیں بتاتا کہ دونوں بہنیں ہیں، اور برکہ ⁦(صفحہ 6)⁩ کو «ابو سفیان بن حرب کی آزاد کردہ» کہا گیا ہے، اس لیے ان کے درمیان رشتے داری کا یقین نہیں کیا جا سکتا۔
+## ماخذ اور نرسنگ نوٹس
+- صفحہ 11 پر خواتین کی فہرست میں "فکایت بنت یسار" اور "برکہ بنت یسار" کا ساتھ ساتھ ذکر ہے؛ متن میں یہ ذکر نہیں کہ وہ بہنیں تھیں، اور صفحہ 6 پر برکہ "ابو سفیان ابن حرب کی مدیر" — اس لیے ہم ان کے درمیان کسی رشتہ داری کی تصدیق نہیں کرتے۔

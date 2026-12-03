@@ -2,17 +2,21 @@
 id: person/ibn-abi-al-izz-al-hanafi
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/ibn-abi-al-izz-al-hanafi.md}
 ---
 
-## خلاصہ
-صدر الدین علی بن محمد ابن ابی العز الحنفی، قاضی القضاة اور «العقیدۃ الطحاویۃ» کے شارح۔ اس طبع میں انہیں قاضی القضاۃ میں شمار کیا گیا ہے۔ {cite:sharh-tahawiyya-ibn-abi-al-izz}
+## جائزہ
+صدر الدین علی ابن محمد بن ابی العز الحنفی، الطحاوی کے عقیدے کے بڑے قاضی اور کافر۔ ایڈیشن انہیں عظیم ججاؤں میں سے ایک قرار دیتا ہے۔ {cite:sharh-tahawiyya-ibn-abi-al-izz}
 
-## شرح
-وہ [[work/sharh-aqida-tahawiyya|شرح العقیدہ الطحاویہ]] کے مصنف ہیں۔ {cite:sharh-tahawiyya-ibn-abi-al-izz}
+## تبصرہ
+وہ ایک مصنف ہیں [[work/sharh-aqida-tahawiyya|تہاوی کے عقیدے پر تبصرہ]]. {cite:sharh-tahawiyya-ibn-abi-al-izz}
 
-## مسلک اور تاریخیں
-ان کا حنفی ہونا عنوانی صفحہ سے ثابت ہے، اور وہ اپنی شرح میں ابوحنیفہ کے پیروکاروں کو «اصحابنا» کہتے ہیں۔ دارالحدیث کی طبع کے عنوانی صفحے پر سات سو اکتیس اور سات سو بانوے ہجری کے سال درج ہیں، اور یہ ایک ہی ماخذ ہے، اس لیے ان کے لیے اضافی ماخذ درکار ہے۔ {cite:sharh-tahawiyya-ibn-abi-al-izz}
+## اسکول اور تاریخیں
+وہ عنوان صفحے کے ذریعے حنفی مکتب سے تعلق رکھتے ہیں، اور اپنی تفسیر میں ابو حنیفہ کے پیروکاروں کو "ہمارے صحابہ" کہتے ہیں۔ دار الحدیث ایڈیشن میں عنوان صفحہ 731 اور 792 ہجری میں ذکر ہے۔ یہ دونوں تاریخیں ایک ہی ماخذ سے ماخوذ ہیں، اس لیے انہیں ایک اضافی ماخذ کی ضرورت ہے۔ {cite:sharh-tahawiyya-ibn-abi-al-izz}
 
 ## OpenITI مجموعے میں تصانیف
-OpenITI مجموعہ اس مصنف کے لیے شناخت 0792SadrDinIbnAbiCizzAdhraci کے تحت 4 تصانیف رکھتا ہے، جن میں یہ شامل ہیں: الاتباع، شرح العقيدة الطحاوية، تفسير ابن أبي العز، التنبيه على مشكلات الهداية۔ {cite:openiti-corpus 0792SadrDinIbnAbiCizzAdhraci}
+اوپن آئی ٹی آئی مجموعہ میں مصنف نمبر 0792 صدر الدین ابن ابی کیز الادریسی کے تحت 4 تصانیف شامل ہیں، جن میں شامل ہیں: اتبک؛ ققادہ اسٹریٹ آف کانٹینٹ؛ تفسیر؛ تنبیہ۔ {cite:openiti-corpus 0792SadrDinIbnAbiCizzAdhraci}
+
+## اسلامی مواد کے انسائیکلوپیڈیا میں
+اس کارڈ میں ابن ابی العز الحنفی علی ابن علی بن محمد الدمشقی کو حنفی قاضی اور فقیہ کے طور پر شناخت کیا گیا ہے، جو 731 ہجری میں پیدا ہوئے۔ ذکر ہے کہ انہیں ابن ایبک الدمشقی کی ایک نظم پر اعتراض کی وجہ سے آزمایا گیا۔ ان کے کاموں میں 'التنبیہ اعلیٰ مشکلہ الہدایہ' اور 'النور اللامی فما 'عمعذرت فی الجامع' یعنی مسجد اموی شامل ہیں، اور ان کی وفات 792 میں منسوب کی گئی ہے {cite:islamenc 108/10372}.

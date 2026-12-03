@@ -2,13 +2,14 @@
 id: person/hajihasanzade-efendi
 lang: ur
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/hajihasanzade-efendi.md}
 ---
 ## جائزہ
-محمد بن مصطفیٰ ابن الحاج حسن، حاجی حسن زادہ کے نام سے معروف، حنفی فقیہ اور تفسیر کے عالم تھے؛ زرکلی انہیں ان ترکوں میں شمار کرتے ہیں جنہوں نے عربی اپنائی۔ وہ وفات 911ھ بمطابق 1505ء بتاتے ہیں اور ولادت کا سال نہیں دیتے {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 99}۔
+محمد ابن مصطفیٰ ابن الحاج حسن، جنہیں حاجی حسن زاد کے نام سے جانا جاتا ہے، ایک حنفی فقیہ تھے جنہوں نے قرآن کی تفسیر میں تعلیم حاصل کی، اور الزرکلی کو ان ترکوں میں شمار کیا جاتا ہے جنہوں نے عربی اپنایا۔ ان کا ذکر ہے کہ وہ 911 ہجری، 1505 عیسوی میں وفات پا گئے، بغیر کسی سال پیدائش کے {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 99}.
 
-## سیرت
-انہوں نے بروصہ اور استنبول کے کئی مدارس میں تدریس کی {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 99}۔ سلطان محمد خان اور ان کے بیٹے بایزید کے عہد میں قضا کے منصب پر رہے {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 99}۔
+## کیریئر
+انہوں نے برسا اور استنبول کے کئی مذہبی اسکولوں میں تعلیم حاصل کی {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 99}. انہوں نے سلطان محمد خان اور ان کے بیٹے بایزید کے دور حکومت میں عدالتی عہدے سنبھالے۔ {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 99}.
 
 ## تصانیف
-زرکلی ان کی کتابوں میں بیضاوی کی تفسیر کے سورۂ انعام والے حصے پر حاشیہ، دوانی اور صدر شیرازی کے درمیان «محاکمہ»، اور صرف میں «میزان التصریف» کا ذکر کرتے ہیں {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 99}۔
+الزرقیلی اسے البیداوی کے تفسیر سورۃ الانعم پر تفسیر قرار دیتے ہیں؛ یہ الدوانی اور الصدر الشیرازی ⁦(دربار)⁩ اور میزان التصرف کے درمیان ایک ثالثی کا کام ہے، جو صرفی شکلوں میں ہے {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 99}.
