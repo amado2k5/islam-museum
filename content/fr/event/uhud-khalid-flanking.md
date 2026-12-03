@@ -2,18 +2,18 @@
 id: event/uhud-khalid-flanking
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/uhud-khalid-flanking.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/uhud-khalid-flanking.md}
 ---
 ## Vue d'ensemble
-Lorsque les arrières des musulmans furent laissés sans archers, [[person/khalid-ibn-al-walid|Khalid ibn al-Walid]] fit rapidement volte-face et rejoignit l’arrière de l’armée musulmane à [[place/uhud|Uhud]]. {cite:mubarakpuri-raheeq p.264}
+Quand j'ai quitté l'arrière du musulman sans archer, [[person/khalid-ibn-al-walid|Khalid ibn al-Walid]] Il fit rapidement demi-tour jusqu'à atteindre l'arrière des troupes musulmanes à [[place/uhud|Dimanche]]. {cite:mubarakpuri-raheeq p.264}
 
-## Le mouvement de contournement
-Khalid détruisit [[person/abd-allah-ibn-jubayr|Abd Allah ibn Jubayr]] et ses neuf compagnons sur la montagne, puis attaqua les musulmans par l’arrière. {cite:mubarakpuri-raheeq p.264}
+## Emballage
+Khaled Dammar [[person/abd-allah-ibn-jubayr|Abdullah bin Jubair]] Puis neuf de ses compagnons se précipitèrent vers la montagne, attaquant Muslim par derrière. {cite:mubarakpuri-raheeq p.264}
 
-## Le retour des idolâtres
-Les idolâtres entendirent le cri des cavaliers de Khalid et se retournèrent contre les musulmans. Une femme nommée Amra bint Alqama al-Harithiyya releva la bannière tombée des idolâtres, et les idolâtres s’y rassemblèrent. {cite:mubarakpuri-raheeq p.264}
+## Le Retour de l'Est
+Les polythéistes entendirent les cris des cavaliers de Khalid et se retournèrent contre les musulmans. Une femme nommée Umari bint al-Qama al-Harithiyya leva la bannière polythéiste, et les polythéistes se rassemblèrent autour d'elle. {cite:mubarakpuri-raheeq p.264}
 
-Les musulmans se retrouvèrent pris en étau entre les cavaliers de Khalid, qui les attaquaient par l’arrière, et l’armée des Quraysh, qui revenait à l’avant. {cite:mubarakpuri-raheeq p.264}
+Les musulmans étaient positionnés entre la cavalerie de Khalid par l'arrière et les forces Quraysh en retraite de la ligne de front. {cite:mubarakpuri-raheeq p.264}
 
-Cet événement fait partie de [[event/battle-of-uhud|la bataille d’Uhud]]. Il se déroula juste après le départ des archers de leur position, le 7 de Shawwal 3 H, selon al-Mubarakfuri. {cite:mubarakpuri-raheeq p.264}
+Cet événement fait partie de [[event/battle-of-uhud|Bataille d'Uhud]]. La bataille eut lieu immédiatement après que les archers eurent quitté leurs positions, le septième jour de Shawwal AH, 3 H, selon Al-Mubarakfri. {cite:mubarakpuri-raheeq p.264}

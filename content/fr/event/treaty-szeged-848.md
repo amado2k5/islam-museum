@@ -2,10 +2,10 @@
 id: event/treaty-szeged-848
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/event/treaty-szeged-848.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/treaty-szeged-848.md}
 ---
 ## Résumé
-Le traité de Szeged – une paix de dix ans conclue en juillet 848/1444 après que Hunyadi eut vaincu les Ottomans à deux reprises en 846/1442, les forçant à intenter un procès. Murad II céda la Serbie à Georges Branković et la Valachie à la Hongrie, et racheta son gendre, le commandant de l'armée Mahmud Çelebi, pour soixante mille ducats {cite:dawlat-uthmaniyya-salabi p. 80}.
+le traité de Szgáden ; une paix de dix ans conclue en juillet 848 H / 1444 AD après que le commandant hongrois Jean Henyadi eut infligé deux défaites écrasantes aux Ottomans en 846 H / 1442 AD, les forçant à rechercher la paix. Le sultan Murad II abdiqua de Serbie et reconnut George Branković comme leur prince, et la Valachie devint la Hongrie. Son gendre Mahmud Çelebi, commandant de l'armée ottomane, récupéra soixante mille duchés {cite:dawlat-uthmaniyya-salabi p. 80}.
 
-Rédigé en ottoman et en hongrois, ce traité fut prêté sous serment par Ladislas sur l'Évangile et par Murad sur le Coran. L'ouvrage relate comment le cardinal Cesarini et le pape Eugène IV prêchèrent son annulation – un traité conclu sans l'aval du pape étant nul – et comment la violation de ce traité par la coalition mena directement à Varna {cite:dawlat-uthmaniyya-salabi p. 81-82}.
+Ce traité fut rédigé en ottoman et en hongrois, et Ladislas de Hongrie prêta serment à l'Évangile, et le sultan Murad jura au Coran d'obéir à ses termes avec honneur et honneur. Le livre mentionne que le cardinal Césarini et le pape Eugène IV demandèrent aux chrétiens de l'annuler, au motif que le traité avait été conclu sans l'autorisation du pape, violant ainsi sa décision, et ce fut la bataille de Warren {cite:dawlat-uthmaniyya-salabi p. 81-82}.

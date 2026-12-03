@@ -2,18 +2,18 @@
 id: event/rain-at-al-hijr-after-the-prophets-prayer
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/event/rain-at-al-hijr-after-the-prophets-prayer.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/rain-at-al-hijr-after-the-prophets-prayer.md}
 ---
 ## Résumé
-Le peuple se réveilla sans eau et s'en plaignit au Prophète ; celui-ci pria, Dieu envoya un nuage et il plut jusqu'à ce que le peuple ait bu à satiété et puisé l'eau dont il avait besoin. Selon la version de Mahmud ibn Labid, un homme connu pour son hypocrisie aurait dit en voyant cela : « Un nuage passager. » {cite:ibn-hisham-saqqa 4/165-166}
+Ces gens ont perdu l'eau avec eux, alors ils se plaignèrent auprès du Prophète, alors il pria et Allah envoya des nuages jusqu'à ce que le peuple soit rassasié et que leurs besoins en eau soient comblés. Dans le récit de Mahmoud ibn Labid, un homme connu comme un hypocrite dit : quand il le vit : le nuage qui passe. {cite:ibn-hisham-saqqa 4/165-166}
 
-## Le compte
-Lorsque les gens se réveillèrent sans eau, ils s'en plaignirent au Prophète ; celui-ci pria, et Dieu envoya une nuée qui fit pleuvoir jusqu'à ce que les gens aient bu à leur soif et emportèrent l'eau dont ils avaient besoin. {cite:ibn-hisham-saqqa 4/165}
+## Le roman
+Quand le matin arriva et que les gens n'apportèrent pas d'eau, ils se plaignirent au Prophète, alors il pria, et Allah envoya des nuages qui descendirent jusqu'à ce que les gens soient desséchés et que leurs besoins en eau soient comblés. {cite:ibn-hisham-saqqa 4/165}
 
-Ibn Ishaq rapporte d'après Asim ibn Umar ibn Qatada, d'après Mahmud ibn Labid, d'après des hommes de Banu Abd al-Ashhal, que les gens connaissaient l'hypocrisie qui régnait parmi eux — un homme la connaissait chez son frère, son père, son oncle et son clan — et pourtant certains en protégeaient les autres. {cite:ibn-hisham-saqqa 4/166}
+Ibn Ishaq raconta, d'après Asim ibn Umar ibn Qatadah, par Mahmoud ibn Labid, par le peuple de Banu Abd al-Ashhal, que les gens reconnaissaient l'hypocrisie parmi eux ; un homme la reconnut auprès de son frère, de son père, de son oncle et de sa famille, puis certains s'accusèrent mutuellement. {cite:ibn-hisham-saqqa 4/166}
 
-Mahmud rapporte qu'un hypocrite, bien connu pour cela, a dit, lorsque le nuage s'est mis à pleuvoir — en réponse à quelqu'un qui lui demandait « y a-t-il quelque chose au-delà de cela ? » — : un nuage passager. {cite:ibn-hisham-saqqa 4/166}
+Mahmoud a raconté d'un homme connu pour son hypocrisie : Quand les nuages descendent, en réponse à quelqu'un qui a demandé : « Y a-t-il quelque chose après ça ? », les nuages passent. {cite:ibn-hisham-saqqa 4/166}
 
-## Signes de faiblesse et de doute
-- Le jugement d'hypocrisie sur l'homme est énoncé par le narrateur (Mahmud ibn Labid, d'après les hommes de Banu Abd al-Ashhal) ; le texte ne nomme pas l'homme (p. 166).
+## Marqueurs de faiblesse et de doute
+- Juger quelqu'un comme hypocrite repose sur les paroles du narrateur (Mahmoud ibn Labid du peuple Banu Abd al-Ashhal) ; le texte ne mentionne pas le nom de cet homme (p. 166).

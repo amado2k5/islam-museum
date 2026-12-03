@@ -2,20 +2,20 @@
 id: event/ushr-kharaj-oscillation
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/ushr-kharaj-oscillation.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/ushr-kharaj-oscillation.md}
 ---
 ## Vue d'ensemble
-Al-Baladhuri décrit des terres situées sur l’Euphrate dont le statut passait de la dîme à l’impôt foncier, et ce sous différents gouverneurs, jusqu’à ce qu’al-Mahdi en fasse toutes des terres affectées à la zakat. {cite:futuh-buldan-maarif-1407}
+Al-Baldhuri décrivit les terres le long de l'Euphrate, qui alternaient entre dîmes et taxes foncières dans plusieurs provinces, jusqu'à ce que le Mahdi les rende toutes des terres charitables. {cite:futuh-buldan-maarif-1407}
 
-## De quelles terres s’agit-il ?
-Il s’agit des terres dont les habitants se sont convertis à l’islam lors de l’arrivée des musulmans, ainsi que des terres qui sont passées des mains de leurs anciens propriétaires aux musulmans par le biais de dons, et qui sont devenues des terres soumises à la dîme après avoir été soumises à l’impôt foncier. {cite:futuh-buldan-maarif-1407}
+## N'importe quelle terre
+C'est une terre dont les habitants ont accepté l'islam lorsque les musulmans sont entrés, des terres tombées des mains de leur peuple aux musulmans en cadeau, et qui sont devenues terres de dîme après être devenues soumises à la taxation foncière. {cite:futuh-buldan-maarif-1407}
 
-## Voici la séquence des événements :
-- al-Hajjaj les a rétablies au statut d’impôt foncier.
-- Umar ibn Abd al-Aziz les a rétablies au statut de zakat.
-- Umar ibn Hubayra les a rétablies au statut d’impôt foncier.
-- Hisham ibn Abd al-Malik en a rétablies certaines au statut de zakat.
-- al-Mahdi en a fait toutes des terres affectées à la zakat. {cite:futuh-buldan-maarif-1407}
+## Ordre
+- Les pèlerins les renvoyèrent à la taxe foncière.
+- Umar ibn Abd al-Aziz les rendit à la charité.
+- Umar ibn Hubayra les rendit aux taxes foncières.
+- Hisham ibn Abd al-Malik en rendit certains à titre caritatif.
+- Mahdi les a tous poussés à accomplir de bonnes actions. {cite:futuh-buldan-maarif-1407}
 
-Les dates et les numéros de page précis ne figurent pas dans les données et nécessitent une source supplémentaire.
+La date et le numéro de page spécifiés ne figurent pas dans les données et nécessitent des sources supplémentaires.

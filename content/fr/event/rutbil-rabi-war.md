@@ -2,13 +2,13 @@
 id: event/rutbil-rabi-war
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/rutbil-rabi-war.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/rutbil-rabi-war.md}
 ---
 ## Vue d'ensemble
-Dans le récit d’al-Baladhuri, Kabul Shah rassembla des forces contre les musulmans et chassa ceux qui se trouvaient parmi eux à Kaboul. [[person/rutbil|Rutbil]] arriva et prit le contrôle de Zabulistan et de Rukhkh jusqu’à atteindre Bust. {cite:futuh-buldan-maarif-1407}
+Selon les archives de Balduri, le Chah de Kaboul rassembla ses forces contre les musulmans et expulsa ceux qui se trouvaient à Kaboul. [[person/rutbil|Rotbel]] Il arrive et vainc Zapolestan et Rukh jusqu'à atteindre Post. {cite:futuh-buldan-maarif-1407}
 
-## Les combats
-[[person/al-rabi-ibn-ziyad-al-harithi|al-Rabi ibn Ziyad]] partit avec ses hommes et affronta Rutbil à Bust, où il le vainquit. Il le poursuivit jusqu’à Rukhkh, où il l’engagea à nouveau dans une bataille, puis continua son avancée et prit possession des territoires d’al-Dawar. {cite:futuh-buldan-maarif-1407}
+## Bataille
+[[person/al-rabi-ibn-ziyad-al-harithi|Al-Rabi' bin Ziyad]] Il alla avec le peuple, combattit Ratbil à Post et le vainquit. Il le suivit jusqu'à ce que Rokh s'y batte à ses côtés, puis s'empara des terres du village. {cite:futuh-buldan-maarif-1407}
 
-Les données désignent [[person/kabul-shah|Kabul Shah]] comme celui qui a chassé les musulmans de Kaboul. L’histoire de cette guerre n’est pas consignée dans les données et nécessite une source supplémentaire.
+Nom des données [[person/kabul-shah|Kabul Shah]] Comme l'un des musulmans expulsés de Kaboul. L'histoire de cette guerre n'est pas consignée dans les données et nécessite des sources supplémentaires.

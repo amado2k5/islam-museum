@@ -2,15 +2,15 @@
 id: event/walid-welfare-decrees
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/walid-welfare-decrees.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/walid-welfare-decrees.md}
 ---
 ## Vue d'ensemble
-Selon al-Suyuti, [[person/al-walid-ibn-abd-al-malik|al-Walid ibn Abd al-Malik]] a soutenu le djihad durant son règne, et de grandes conquêtes ont été réalisées sous son califat. Il le décrit comme un tyran oppresseur ; il s’agit du jugement d’al-Suyuti, et non du musée. {cite:tarikh-khulafa-minhaj-1434 p.367}
+Al-Suyuti a dit que [[person/al-walid-ibn-abd-al-malik|Al-Walid bin Abd al-Malik]] Il soutint la Guerre sainte durant son âge d'or et réalisa de grandes conquêtes durant son califat. Il la décrivit comme un tyran oppresseur ; c'était le règne de Suyuti, non celui du gouvernement du musée. {cite:tarikh-khulafa-minhaj-1434 p.367}
 
-## Ce qu’il a imposé pour les plus faibles
-- Il a fait circoncire les orphelins et a désigné des enseignants pour eux.
-- Il a désigné des assistants pour les personnes handicapées et des guides pour les aveugles.
-- Il a accordé des allocations aux juristes, aux pauvres et aux plus faibles, leur a interdit de mendier auprès des gens, et leur a imposé ce qui leur suffirait. {cite:tarikh-khulafa-minhaj-1434 p.367}
+## Ce qu'il a imposé aux faibles
+- Il circoncisait les orphelins et leur assignait des enseignants.
+- Des compagnons sont désignés pour les personnes handicapées et des guides pour les personnes malvoyantes.
+- Il attribue aux juristes, aux pauvres et aux faibles, les empêche de mendier auprès des autres et leur impose des exigences considérables. {cite:tarikh-khulafa-minhaj-1434 p.367}
 
-Cette information remonte à son califat (86–96 H), et cette conversion en découle.
+L'histoire durant son califat (86–96 H) et la conversion religieuse furent également développées.

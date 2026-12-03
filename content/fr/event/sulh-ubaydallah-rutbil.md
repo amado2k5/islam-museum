@@ -2,13 +2,13 @@
 id: event/sulh-ubaydallah-rutbil
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/sulh-ubaydallah-rutbil.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/sulh-ubaydallah-rutbil.md}
 ---
 ## Vue d'ensemble
-Ziyad ibn Abi Sufyan destitua al-Rabi ibn Ziyad al-Harithi et nomma [[person/ubaydallah-ibn-abi-bakra|Ubayd Allah ibn Abi Bakra]] à la tête du Sistan. Il mena une expédition militaire jusqu’à Zaran, et [[person/rutbil|Rutbil]] lui envoya des émissaires pour lui demander la paix pour ses terres et celles de Kaboul, moyennant un million et deux cent mille [unités monétaires]. {cite:futuh-buldan-maarif-1407}
+Ziyad bin Abi Sufyan a limogé Al-Rabi' bin Ziyad Al-Harthi et a nommé [[person/ubaydallah-ibn-abi-bakra|Ubayd Allah ibn Abi Bakra]] À Sistan. C'était la grotte de Zaran, et [[person/rutbil|Rotbel]] Il lui envoya une lettre demandant la paix sur ses terres et sur celles de Kaboul en échange d'un million deux cent mille roupies. {cite:futuh-buldan-maarif-1407}
 
-## La paix fut conclue
-Ubayd Allah accepta, et Rutbil lui demanda de réduire le montant à deux cent mille [unités monétaires], ce qu’il fit. La paix fut donc conclue pour un million de dirhams. Ubayd Allah se rendit ensuite auprès de Ziyad pour l’informer, et Ziyad confirma la paix. Ubayd Allah retourna au Sistan et y resta jusqu’à la mort de Ziyad. {cite:futuh-buldan-maarif-1407}
+## Compléter la paix
+Ubayd Allah accepta et Ratbil lui demanda de payer deux cent mille, ce qu'il accepta, et la paix fut conclue avec un million de dirhams. Puis Ubayd Allah alla voir Ziyad et l'informa, et Ziyad confirma la paix. Ubayd Allah retourna au Sistan et y resta jusqu'à la mort de Ziyad. {cite:futuh-buldan-maarif-1407}
 
-Il est nécessaire de vérifier la date à l’aide d’une deuxième source.
+L'histoire a besoin d'une source secondaire.

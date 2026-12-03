@@ -2,16 +2,16 @@
 id: event/umar-last-hajj-ali-deputy-medina
 lang: fr
 source_lang: en
-translators: ['Claude (claude-fable-5-2), draft translation']
-provenance: {generated_by: 'Claude Code subagent (spanish lane, records the document services could not return intact)', model: claude-fable-5-2, run: claude-fr-2026-11-19, source: content/en/event/umar-last-hajj-ali-deputy-medina.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/umar-last-hajj-ali-deputy-medina.md}
 ---
 
 ## Résumé
-Le dernier pèlerinage qu'[[person/umar-ibn-al-khattab|Umar]] conduisit pour les gens eut lieu en l'an 23 H ; il y conduisit les Mères des croyants et leurs tuteurs devant lesquels elles ne se voilaient pas, et il nomma [[person/ali-ibn-abi-talib|Ali ibn Abi Talib]] son lieutenant sur [[place/medina|Médine]] {cite:sallabi-ali-vol1 p.146}.
+Le dernier voyage du Hajj [[person/umar-ibn-al-khattab|Âge]] Il guida le peuple en l'an 23 de l'État de l'Hégire, où il guida devant eux les Mères des Croyants et leur volonté inébranlable, et nomma [[person/ali-ibn-abi-talib|Ali ibn Abi Talib]] Son adjoint [[place/medina|Ville]] {cite:sallabi-ali-vol1 p.146}.
 
-## Sa désignation comme lieutenant pendant les campagnes
-Le livre note qu'Ali était le premier conseiller d'Umar et qu'Umar le nomma plusieurs fois son lieutenant sur Médine, notamment lorsqu'il campa à al-Jabiya après que le commandant romain Artabun lui eut écrit que le conquérant était un homme dont le nom comptait trois lettres ; Amr ibn al-As comprit qu'il s'agissait d'Umar, il convoqua donc les gens, et Umar nomma Ali son lieutenant {cite:sallabi-ali-vol1 p.146}.
+## Sa nomination comme adjoint pendant la campagne
+Le livre mentionne qu'Ali fut le premier conseiller d'Umar et qu'Umar le nomma à plusieurs reprises son adjoint à la ville, notamment lorsqu'il installa son camp à Al-Jabiya après que le commandant romain Artabon lui eut écrit que le conquérant était un homme nommé Trois sourates ; Amr ibn al-As comprit qu'il était Umar, convoqua le peuple et nomma Umar Ali comme son adjoint {cite:sallabi-ali-vol1 p.146}.
 
-## Notes pour les chercheurs
-- Le livre mentionne l'année mais ne mentionne pas le mois du pèlerinage.
-- Les détails de la désignation d'un lieutenant par Umar à al-Jabiya sont transmis d'après al-Muntazam d'Ibn al-Jawzi, comme l'indique le livre.
+## Note aux chercheurs
+- Le Coran mentionne la Sunna mais ne mentionne pas le mois du Hajj.
+- Les détails de la nomination d'Umar comme représentant à Al-Jabiyyah sont transmis d'Al-Muntazam via Ibn al-Jawzi, comme indiqué dans ce livre.

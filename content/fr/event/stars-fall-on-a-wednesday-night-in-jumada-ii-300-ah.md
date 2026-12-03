@@ -2,12 +2,12 @@
 id: event/stars-fall-on-a-wednesday-night-in-jumada-ii-300-ah
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/stars-fall-on-a-wednesday-night-in-jumada-ii-300-ah.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/stars-fall-on-a-wednesday-night-in-jumada-ii-300-ah.md}
 ---
 
 ## Vue d'ensemble
-Les étoiles se dispersent dans le ciel de la nuit de mercredi, huit jours avant la fin de Jumada II de cette année-là, et le phénomène se répète si souvent que les gens commencent à s’inquiéter.
+Les étoiles se sont répandues dans le ciel nocturne mercredi, huit jours avant la fin de Jumada al-Thani cette année-là, et ce phénomène s'est produit si souvent que les gens ont commencé à s'inquiéter.
 
-## Détail
-Le livre mentionne une pluie d’étoiles dans une note intitulée « la chute des étoiles », qui date de la nuit de mercredi, huit jours avant la fin de Jumada II de la même année, et précise que le phénomène s’est répété jusqu’à ce que les gens s’alarment. L’année est déduite des événements précédents datant de 300 H ; cette information n’est toutefois pas explicitement mentionnée dans la phrase elle-même.
+## Détails
+Le livre mentionne des pluies de météores dans un disque intitulé « Shooting Star », qui a commencé mercredi soir, huit jours avant la fin du deuxième vendredi de la même année, et indique que ce phénomène a continué jusqu'à ce que les gens paniquent. Il conclut la Sunnah à partir d'événements antérieurs remontant à 300 H. Cependant, cette information n'est pas explicitement mentionnée dans la phrase elle-même.

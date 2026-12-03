@@ -2,16 +2,16 @@
 id: event/sunni-judiciary-egypt-566
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/event/sunni-judiciary-egypt-566.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/sunni-judiciary-egypt-566.md}
 ---
 ## Vue d'ensemble
-En 566 H [[person/salah-al-din-yusuf-ibn-ayyub|Saladin]] fit démolir en Égypte la Maison du Secours, résidence du chef de la police où étaient détenus ceux qu'il souhaitait emprisonner, et la transforma en madrasa pour les chaféites. Il fit également construire la Maison de la Justice, également destinée aux chaféites. {cite:kamil-ibn-al-athir p.32}
+En 566 H [[person/salah-al-din-yusuf-ibn-ayyub|Salah al-Din]] En Égypte, la maison du chef de la police, appelée la Maison de l'Aide, fut détruite, là où furent construits ceux qui voulaient les emprisonner, et elle fut établie comme école pour les Shafi'i. Il fit également construire la Maison de Justice comme école pour les chiites. {cite:kamil-ibn-al-athir p.32}
 
-## Le pouvoir judiciaire
-Ibn al-Athir rapporte que Saladin destitua les juges égyptiens, qui étaient chiites, et nomma un juge chaféite pour l'Égypte. Il établit ensuite des juges chaféites dans tous les pays, le vingtième jour de Jumada al-Akhira. {cite:kamil-ibn-al-athir p.32}
+## Pouvoir judiciaire
+Ibn al-Athir raconta que Salah al-Din destituit le juge égyptien d'origine chiite et nomma un juge Sharh sur l'Égypte. Il nomma ensuite Shafi'i souverain de toutes les terres le vingtième jour de Jumada al-Ahir. {cite:kamil-ibn-al-athir p.32}
 
-## Les madrasas
-Taqi al-Din Umar, neveu de Saladin, acheta les maisons d'al-Izz en Égypte et les transforma en madrasa pour les chaféites. {cite:kamil-ibn-al-athir p.32}
+## École religieuse
+Taqi al-Din Umar, neveu de Salah al-Din, acheta Mazan al-'Izz en Égypte et le fit construire comme école pour les Shafi'is. {cite:kamil-ibn-al-athir p.32}
 
-La date grégorienne est dérivée de la date hégirienne.
+L'histoire de la période grégorienne trouve son origine dans le calendrier hijri.

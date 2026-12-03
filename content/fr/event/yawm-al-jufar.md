@@ -2,15 +2,15 @@
 id: event/yawm-al-jufar
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/yawm-al-jufar.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/yawm-al-jufar.md}
 ---
 ## Vue d'ensemble
-La journée d’al-Jufar, également appelée al-Saylam en raison du grand nombre de personnes y ayant péri, est relatée par Ibn al-Athir parmi les journées des Arabes précédant l’Islam. {cite:kamil-ibn-al-athir p. 466}
+Le Jour de Jafr, également connu sous le nom d'Al-Silam en raison des nombreuses pertes qu'il cause, a été narré par Ibn al-Athir de la période arabe précédant l'islam. {cite:kamil-ibn-al-athir p. 466}
 
-## Les événements
-À la date anniversaire de la journée d’al-Nisar, les Arabes qui y avaient participé se réunirent avec leurs chefs, et ils se retrouvèrent à al-Jufar. [[group/banu-tamim|La tribu de Tamim]] tint bon, et les combats s’intensifièrent parmi les [[group/banu-amir-ibn-sasaa|Banu Amir]], en particulier parmi les Banu Amr ibn Tamim. {cite:kamil-ibn-al-athir p. 466}
+## Que s'est-il passé
+À l'occasion de la commémoration de la Journée des vainqueurs, les Arabes témoins de cela se sont rassemblés avec leurs dirigeants et se sont rassemblés à Al-Jafar. [[group/banu-tamim|Tamim]] Corrigé, et le nombre de kills augmenta parmi [[group/banu-amir-ibn-sasaa|Bani Amir]], notamment parmi Banu Amr ibn Tamim. {cite:kamil-ibn-al-athir p. 466}
 
-Ibn al-Athir rapporte que Malik ibn Ka’b, connu sous le nom de Jawwab Qanab al-Ir, s’enfuit avec ses deux épouses. Il cite un poème de Bishr ibn Abi Khazim à propos du groupe de Tamim. {cite:kamil-ibn-al-athir p. 466}
+Ibn al-Athir a dit que Malik ibn Ka'b, connu comme la réponse à « Qnab al-'Ar », s'était enfui de ses épouses. Il cita le poème de Bishr ibn Abi Khazim du groupe tamim. {cite:kamil-ibn-al-athir p. 466}
 
-Ce qui n’est pas traité ici : le nombre de morts. La date est approximative.
+Ce qui n'est pas abordé ici : le nombre de décès. La date estimée.

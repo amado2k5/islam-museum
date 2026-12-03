@@ -2,13 +2,13 @@
 id: event/turkmen-kurd-fitna-581
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/turkmen-kurd-fitna-581.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/turkmen-kurd-fitna-581.md}
 ---
 ## Vue d'ensemble
-Ibn al-Athir rapporte qu’en 581 H, une querelle éclata entre les Turkmènes et les Kurdes dans la région d’al-Jazira, à Mossoul, à Diyar Bakr, à Khilat, en Syrie, à Shahrazur et en Azerbaïdjan. Elle dura plusieurs années, de nombreuses personnes y furent tuées et les routes furent coupées. {cite:kamil-ibn-al-athir p.136}
+Ibn al-Athir a déclaré qu'en 581 H, des conflits éclatarent entre Turkmènes et Kurdes à Jazira, Mossoul, Diyarbakir, Al-Khalat, Syrie, Shahrazur et Azerbaïdjan. Ce conflit dura plusieurs années, durant lesquelles de nombreuses personnes moururent et les routes furent bloquées. {cite:kamil-ibn-al-athir p.136}
 
-## Les causes et les conséquences
-Il raconte qu’une femme turkmène s’est mariée et que le cortège nuptial passa devant une forteresse où résidait la tribu kurde des Zuzan, dont les membres demandèrent à participer aux festivités, mais leur demande fut rejetée ; le seigneur de la forteresse tua alors le marié. C’est ainsi que la querelle éclata. {cite:kamil-ibn-al-athir p.136}
+## Causes et fin
+On raconte qu'une femme turkmène s'est mariée, et que le mariage a eu lieu dans la forteresse kurde de Zuzan, dont les habitants ont demandé une fête et ont refusé ; le souverain du château a été tué pendant son appui. Un conflit éclata alors. {cite:kamil-ibn-al-athir p.136}
 
-Elle prit fin lorsque Mujahid al-Din Qaymaz rassembla les chefs des deux groupes, négocia la paix entre eux et leur offrit des vêtements d’honneur ainsi qu’une somme d’argent. {cite:kamil-ibn-al-athir p.136}
+L'événement prit fin lorsque Mujahid al-Din al-Qaymaz rassembla les chefs des deux groupes, fit la paix entre eux et leur remit des robes d'honneur et de l'argent. {cite:kamil-ibn-al-athir p.136}

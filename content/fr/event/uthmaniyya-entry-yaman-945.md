@@ -2,19 +2,19 @@
 id: event/uthmaniyya-entry-yaman-945
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/event/uthmaniyya-entry-yaman-945.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/uthmaniyya-entry-yaman-945.md}
 ---
-## Vue d'ensemble
-Al-Salabi décrit l'entrée des Ottomans au Yémen, en commençant par la soumission du souverain mamelouk puis la campagne de Sulayman Pacha en 945 H / 1538 CE. {cite:dawlat-uthmaniyya-salabi p.191-192}
+## Résumé
+Al-Salabi décrit l'entrée ottomane au Yémen, commençant par la loyauté des souverains mamelouks, puis la campagne de Salman Pacha en 945 H / 1538 AD. {cite:dawlat-uthmaniyya-salabi p.191-192}
 
-## Le début
-Après la défaite des Mamelouks, le souverain mamelouk du Yémen, Iskandar, envoya une délégation au sultan Selim pour lui déclarer sa soumission, et celui-ci le laissa à son poste. Le contrôle ottoman fut d'abord faible en raison des rivalités entre les commandants, de l'influence de l'imamat zaïdite dans les montagnes et de la menace portugaise sur les côtes. {cite:dawlat-uthmaniyya-salabi p.191-192}
+## Le Commencement
+Après la défaite des Mamelouks, le souverain mamelouk du Yémen, Iskandar, envoya une délégation au sultan Selim pour déclarer sa loyauté, mais celui-ci conserva sa position. Le contrôle ottoman fut initialement faible en raison des conflits de leadership, de l'influence du sacerdoce zaïdi dans les montagnes et des menaces portugaises le long de la côte. {cite:dawlat-uthmaniyya-salabi p.191-192}
 
-## La campagne
-Le sultan Soliman lança la campagne de Soliman le Pacha albanais, avec soixante-quatorze navires et vingt mille combattants. Son objectif était d'occuper [[place/aden|Aden]] et de fermer le détroit de Bab el-Mandeb aux navires portugais. {cite:dawlat-uthmaniyya-salabi p.191-192}
+## Campagne
+Le sultan Soliman envoya la campagne de Salman Pacha al-Arnaouti, impliquant 74 navires et vingt mille avions de chasse. L'objectif était d'occuper Aden et de fermer Bab al-Mandab aux navires portugais. {cite:dawlat-uthmaniyya-salabi p.191-192}
 
-Les Ottomans entrèrent à Aden en 946 H / 1539 apr. J.-C., à Taïz en 952 H / 1545 apr. J.-C., et [[place/sanaa|Sanaa]] tomba en 954 H / 1547 CE. Soliman s'empara des ports du Hadramaout, tels qu'al-Shihr et al-Mukalla, puis de la côte abyssinienne, de Suakin et de Massawa en 964 H / 1557 CE. {cite:dawlat-uthmaniyya-salabi p.191-192}
+L'entrée ottomane [[place/aden|Aden]] en 946 H / 1539 ap. J.-C., et à Taiz en 952 H / 1545 apr. J.-C., et la ville tomba [[place/sanaa|Sana'a]] En 954 H / 1547 AD, Salman captura les ports de Hadramaut tels qu'Al-Shihr et Mukalla, puis les côtes d'Abyssinie, Suakin et Maswa en 964 H / 1557 AD. {cite:dawlat-uthmaniyya-salabi p.191-192}
 
-## Après
-Durant la période de soumission (1538-1635), le Yémen demeura disputé entre les Ottomans et les imams zaïdites. Al-Salabi soutient que les Ottomans n'y exercèrent jamais un contrôle réel. {cite:dawlat-uthmaniyya-salabi p.191-192}
+## Après ça
+Le Yémen resta disputé durant la période de la conquête (1538-1635 apr. J.-C.) entre les Ottomans et les prêtres zaydites. Al-Salabi estimait que les Ottomans ne garantissaient pas un contrôle réel. {cite:dawlat-uthmaniyya-salabi p.191-192}

@@ -2,12 +2,12 @@
 id: event/umari-release-740
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/umari-release-740.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/umari-release-740.md}
 ---
 
 ## Résumé
-En prison, Ibn Fadl Allah présenta une requête en faveur d’un homme à qui la main avait été coupée, suite à une prétendue falsification d’un rescrit ; lorsque al-Nasir s’enquit de son sort et qu’aucun ne put expliquer l’affaire, on lui répondit : « interrogez Ahmad ibn Fadl Allah », qui exposa l’histoire en détail. Suite à cela, le sultan ordonna la libération des deux hommes, en Rabi’ II 740 (octobre-novembre 1339), puis il fit les convoquer et les engagea à lui fournir des conseils loyaux {cite:durar-kamina-jil-1993 1/332-333}.
+Depuis la prison, Ibn Fadlallah adressa une pétition à un homme dont la main avait été coupée à cause d'un mémorandum présumé falsifié ; lorsque Al-Nasir demanda des nouvelles de cet homme et que personne ne put expliquer son état, ils répondirent : « Demandez à Ahmad ibn Fadlallah », qui expliqua l'histoire en détail — alors le sultan ordonna leur libération le jour de Rabi' al-Thani 740 (octobre-novembre 1339), puis le convoqua et le lia à un avocat loyal {cite:durar-kamina-jil-1993 1/332-333}.
 
 ## Détails
-Ahmad ibn Fadl Allah raconta l’histoire complète de l’homme au sultan ; al-Nasir ordonna leur libération et les fit rappeler à sa faveur, les engageant à lui fournir des conseils sincères — un retour en grâce après deux années d’exclusion et d’emprisonnement {cite:durar-kamina-jil-1993 1/332-333}.
+Ahmad ibn Fadlallah raconta au sultan toute l'histoire de cet homme ; al-Nasir ordonna sa libération et le rappela auprès d'al-Ridha, exigeant qu'il lui donne un conseil sincère — un retour de miséricorde après deux ans de renvoi et d'emprisonnement {cite:durar-kamina-jil-1993 1/332-333}.
