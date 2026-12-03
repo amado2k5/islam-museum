@@ -2,19 +2,23 @@
 id: work/one-maher-zain
 lang: ur
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/work/one-maher-zain.md}
 ---
 
 ## خلاصہ
-«وَن» سویڈش گلوکار [[person/maher-zain|ماہر زین]] کا تیسرا اسٹوڈیو البم ہے، جو [[listing/awakening-records|اویکننگ ریکارڈز]] نے 6 جون 2016 کو [[work/forgive-me-maher-zain|«فارگیو می»]] کے چار سال بعد جاری کیا۔ {cite:wikipedia-one-maher-zain-en} {cite:wikidata-one-maher-zain} عربی مضمون کے مطابق اجرا رمضان کے پہلے دن ہوا اور انگریزی، عربی اور ترکی تین ایڈیشن آئے۔ {cite:wikipedia-one-maher-zain-ar}
+"ون" سویڈش گلوکارہ کا تیسرا اسٹوڈیو البم ہے [[person/maher-zain|ماہر زین]]، جاری کردہ [[listing/awakening-records|اویکننگ ریکارڈنگز]] 6 جون 2016 کو، اپنے البم کے بعد [[work/forgive-me-maher-zain|"معاف کر دو"]] چار سال پہلے، اور اسے ماہر زین نے براء خرجی کے ساتھ پروڈیوس کیا تھا۔ {cite:wikipedia-one-maher-zain-en} {cite:wikipedia-one-maher-zain-ar} {cite:wikidata-one-maher-zain} عربی مضمون میں ذکر ہے کہ اس کی اشاعت رمضان کے پہلے دن کے ساتھ ہوا، اور اس کے تین ورژن ہیں: انگریزی 6 جون، عربی 9 جون، اور ترکی 16 جون کو۔ {cite:wikipedia-one-maher-zain-ar}
 
-## عنوان اور گیت
-عنوان ایک رب، ایک انسانیت اور ایک دنیا کی طرف اشارہ ہے۔ {cite:wikipedia-one-maher-zain-ar} پندرہ گیتوں میں «دی پاور»، «مدینہ»، «پیس بی اپان یو»، [[person/atif-aslam|عاطف اسلم]] کے ساتھ «آئی ایم الائیو»، مراکشی روایتی «اللہ یا مولانا»، شادی کا گیت «ربی یبارک» اور «اُمّتی» شامل ہیں۔ {cite:wikipedia-one-maher-zain-en} {cite:wikipedia-one-maher-zain-ar}
+## نام اور اس کے اجرا کے وقت کیا کہا گیا
+عربی مضمون میں کہا گیا ہے کہ البم کا موضوع "ایک" ہے: ایک خدا، ایک انسانیت، اور ایک دنیا، جو یاد دہانی ہے کہ لوگ، چاہے ان کی اصل اور ثقافت کچھ بھی ہو، ایک اصل ہیں۔ {cite:wikipedia-one-maher-zain-ar} اس نے اپنی ریلیز کے دن ماہر زین کا حوالہ دیا کہ ان چار سالوں میں دنیا بھر میں کئی کنسرٹس ہوئے ہیں جو البم کے بولوں، دھنوں اور انداز سے متاثر ہیں۔ کمپنی کے ڈائریکٹر بارا خریجی نے کہا کہ ان کے کام کو ایک خدا، ایک دنیا، اور ایک انسانیت پر یقین ہے، اور یہ البم ان کا سب سے بڑا منصوبہ ہے۔ {cite:wikipedia-one-maher-zain-ar}
 
-## ویڈیوز
-«دی پاور» جنوبی افریقہ میں اور «آئی ایم الائیو» بھارت میں عاطف اسلم کے ساتھ فلمائی گئی۔ {cite:wikipedia-one-maher-zain-ar}
+## گانے
+انگریزی ورژن میں پندرہ گانے شامل ہیں: "القوا" گروپ اماکاکونو وی سنتو کے ساتھ، "دی سٹی"، "السلام ہو تم پر"، عصام کمال کے ساتھ "اے گڈ ڈے"، "ٹو مائی سائیڈ"، "جناح"، اور "آنا ہے" کے ساتھ [[person/atif-aslam|عاطف اسلم]]، اور 'اللہ یا مولانا'، مراکشی ورثے کا گانا، 'اللہ برکت دے'، ایک شادی کا گانا؛ 'سچی محبت'، 'فارگیٹ واٹ ہیپنڈ'، 'محبت کا راستہ' مصطفیٰ ججالی کے ساتھ، 'قریب منک'، 'یما ما'، اور 'امتی'۔ {cite:wikipedia-one-maher-zain-en} {cite:wikipedia-one-maher-zain-ar} ان میں سے زیادہ تر ماہر زین نے براء خرائیجی اور پیڈی ڈالتن کے ساتھ مل کر لکھے، اور احمد الیافی اور سیف فاضل نے عربی مخطوطات لکھے، جن میں خلیجی بولی میں "تدرون" بھی شامل ہے۔ {cite:wikipedia-one-maher-zain-en} {cite:wikipedia-one-maher-zain-ar} عربی مضمون میں ذکر ہے کہ البم کے بہت کم گانے خدا یا نبی کا ذکر کرنے سے پاک ہیں۔ {cite:wikipedia-one-maher-zain-ar}
 
-## مراجع
-- انگریزی ویکیپیڈیا، نظرِ ثانی 1338033986۔ {cite:wikipedia-one-maher-zain-en}
-- عربی ویکیپیڈیا «واحد»، نظرِ ثانی 75509399۔ {cite:wikipedia-one-maher-zain-ar}
-- ویکی ڈیٹا Q24773483۔ {cite:wikidata-one-maher-zain}
+## فوٹوگرافرز
+"القوى" جنوبی افریقہ میں فلمایا گیا اور مئی 2016 میں عربی اور انگریزی میں ریلیز ہوا، پھر "پیس بی اپون یو" 27 مئی کو، جس میں ماہر زین نے بلیک اینڈ وائٹ میں پیانو بجایا، اور اسے انڈونیشین زبان میں دوبارہ ریکارڈ کیا گیا۔ پھر "دی روڈ آف لو" تین زبانوں میں، "آنا ہے" 9 ستمبر 2016 کو بھارت میں عاطف اسلم کے ساتھ فلمایا گیا، اور "قرب منک" 11 دسمبر 2016 کو۔ {cite:wikipedia-one-maher-zain-en} {cite:wikipedia-one-maher-zain-ar}
+
+## حوالہ جات
+- البم کے بارے میں انگریزی ویکیپیڈیا مضمون، نظرثانی 1338033986 12 فروری 2026 کو۔ {cite:wikipedia-one-maher-zain-en}
+- عربی ویکیپیڈیا مضمون "واحد ⁦(البم)⁩"، 75509399 15 جون 2026 کو جائزہ لیا گیا۔ {cite:wikipedia-one-maher-zain-ar}
+- ویکی ڈیٹا آئٹم Q24773483۔ {cite:wikidata-one-maher-zain}

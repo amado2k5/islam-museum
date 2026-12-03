@@ -2,21 +2,15 @@
 id: work/seh-nasr-zuhuri
 lang: ur
 source_lang: ar
-translators: ["Claude Code (OCR-harvest worker I), claude-opus-5-5"]
-status:
-  review: published
-provenance:
-  generated_by: "Claude Code (OCR-harvest worker I)"
-  model: claude-opus-5-5
-  run: ocr-harvest-2026-11-04
-  source: "source/zebrowski-deccani-painting-1983 scan pp. 67, 68, 69, 155"
-  translator_of: content/ar/work/seh-nasr-zuhuri.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/work/seh-nasr-zuhuri.md}
 ---
-## خلاصہ
-«سہ نثر» بیجاپور میں [[person/zuhuri|ظہوری]] کا بڑا کام ہے: تین رسائل — نورس، جو سلطان کی اسی نام کی [[work/kitab-i-nauras|اردو کتاب]] کا فارسی دیباچہ ہے؛ گلزارِ ابراہیم؛ اور خوانِ خلیل۔ پہلے دو سلطان کے اخلاق و کمالات کی مدح ہیں؛ تیسرا ان کے درباریوں کے بارے میں قیمتی معلومات دیتا ہے۔ {cite:zebrowski-deccani-painting-1983 p. 67}
+## موجز
+«سه نثر» عمل [[person/zuhuri|ظهوري]] الأكبر في بيجاپور: ثلاثية من «نورس»، وهي مقدمة فارسية لـ [[work/kitab-i-nauras|كتاب السلطان الأردي]] بالاسم نفسه، و«گلزار إبراهيم» ⁦(روضة إبراهيم)⁩، و«خوان خليل» ⁦(مائدة الخليل)⁩. يمدح الأولان خلق السلطان ومواهبه، ويقدّم الثالث معلومات ثمينة عن رجال بلاطه. {cite:zebrowski-deccani-painting-1983 p. 67}
 
-## مشمولات
-نورس میں ظہوری [[person/ibrahim-adil-shah-ii|ابراہیم]] کو ماہر موسیقار، مصور اور خطاط اور فنون کا انتھک سرپرست دکھاتے ہیں جو دنیا بھر میں ہنرمندوں کی تلاش میں قاصد بھیجتے اور جنہوں نے بیجاپور کے نواح نورس پور میں موسیقاروں کے لیے عمارت بنائی۔ گلزارِ ابراہیم ان کی نو خوبیاں گنواتی ہے، ابراہیم خلیل کے قصے سے استعارہ لے کر جن کے لیے آگ گلزار بن گئی؛ خوانِ خلیل دربار کو خلیل کے دسترخوان سے تشبیہ دے کر چھ درباریوں کا ذکر کرتی ہے: وزیر شاہ نواز خان ریاضی دان، شاعر ملک قمی، خطاط حضرت شاہ خلیل اللہ، مصور [[person/farrukh-husain|فرخ حسین]]، ظریف ملا حیدر زہری، اور خود ظہوری۔ {cite:zebrowski-deccani-painting-1983 p. 68}
+## مضمونه
+في «نورس» يصف ظهوري [[person/ibrahim-adil-shah-ii|إبراهيم]] موسيقيًا ومصورًا وخطاطًا ماهرًا لا يكلّ عن رعاية الفنون، يبعث رسله في العالم بحثًا عن المهرة، وبنى في نورسپور، ضاحية بيجاپور، دارًا للموسيقيين. ويعدد «گلزار إبراهيم» فضائله التسع، مستعيرًا قصة إبراهيم الخليل الذي صارت له النار روضة، ويشبّه «خوان خليل» البلاط بمائدة الخليل، فيذكر ستة من رجاله: الوزير شاه نواز خان الرياضي، والشاعر ملك قمي، والخطاط حضرت شاه خليل الله، والمصور [[person/farrukh-husain|فرخ حسين]]، والظريف ملا حيدر زهري، وظهوري نفسه. {cite:zebrowski-deccani-painting-1983 p. 68}
 
-## تاریخِ فن کے لیے قدر
-مارک زیبروسکی کہتے ہیں کہ دکنی ادب، دکنی مصوری کی طرح، مثالی ہے اور کم ہی حقائق دیتا ہے، اور خوانِ خلیل واقعات درج کرنے کے بجائے استعارے میں مدح کرتی ہے۔ {cite:zebrowski-deccani-painting-1983 p. 155} پھر بھی فرخ حسین پر ظہوری کی سطروں سے وہ نتیجہ نکالتے ہیں کہ وہ شاہی کارخانے کے استاد تھے اور اسلامی ہند میں بعض مصوروں کا مرتبہ بہت بلند تھا۔ {cite:zebrowski-deccani-painting-1983 p. 69}
+## قيمته للتاريخ الفني
+يلاحظ مارك زبروفسكي أن الأدب الدكني، كالتصوير الدكني، مثالي لا يكاد يقدم وقائع، وأن «خوان خليل» يمدح بلغة مجازية بدل التاريخ الوقائعي. {cite:zebrowski-deccani-painting-1983 p. 155} لكنه يستخرج من وصف ظهوري لفرخ حسين أنه كان أستاذ المرسم الملكي، وأن مكانة بعض المصورين في الهند الإسلامية كانت رفيعة جدًا. {cite:zebrowski-deccani-painting-1983 p. 69}

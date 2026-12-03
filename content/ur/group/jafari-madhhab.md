@@ -2,8 +2,8 @@
 id: group/jafari-madhhab
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/group/jafari-madhhab.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/group/jafari-madhhab.md}
 ---
 
 ## جائزہ
@@ -13,3 +13,6 @@ provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align l
 - **سنی درجہ بندی:** امامی بدعتیں اور ان کی شاخیں—جن میں وہ بھی شامل ہیں جو جعفر میں رکیں—معاشرے کے فرقوں میں شامل ہیں {cite:milal-nihal-shahrastani}.
 - **علمی:** بارہویں شیعہ ازت کا فقہی مکتبہ اپنے اصول بنیاد پرستی اور اتفاق رائے کے ساتھ {cite:momen-1985}.
 - **بارہ امامی خود بصیرت:** اہل بیت مکتب کی فقہ جو الباقر اور جعفر سے منتقل ہوئی {cite:momen-1985}.
+
+## اسلامی مواد کے انسائیکلوپیڈیا میں
+کارڈ میں ذکر ہے کہ جعفری امامی شیعہ فرقوں میں شامل ہیں، جنہیں بارہ عشری شیعہ بھی کہا جاتا ہے، اور ان کی نسل جعفر الصادق سے ملتی ہے، جو ان کے چھٹے امام تھے۔ ان کے عقائد میں بارہ اماموں کی معصومیت اور تقیہ پر ایمان شامل ہیں۔ کارڈ میں انہیں جعفر الصادق سے منسوب کرنے کا دعویٰ بیان کیا گیا ہے۔ اس میں زبان میں لکھا ہے کہ جعفری جعفر ابن محمد صادق سے منسوب ہیں {cite:islamenc 109/10449}. یہ کارڈ اس گروپ پر تنقیدی سنی سلفی نقطہ نظر سے جاری کردہ فیصلوں کی بنیاد پر حکمرانی کرتا ہے؛ یہ کارڈ کو منسوب کیا جاتا ہے اور میوزیم نے اسے اپنایا نہیں، اور یہاں رپورٹ نہیں کیا جاتا۔ {cite:islamenc 109/10449}

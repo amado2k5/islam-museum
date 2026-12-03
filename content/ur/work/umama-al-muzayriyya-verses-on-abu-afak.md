@@ -2,10 +2,11 @@
 id: work/umama-al-muzayriyya-verses-on-abu-afak
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/work/umama-al-muzayriyya-verses-on-abu-afak.md}
 ---
-## موجز
-دو شعر جو ابن اسحاق [[event/killing-of-abu-afak|ابو عفک کے قتل]] کے بعد [[person/umama-al-muzayriyya|امامہ مزیریہ]] کی زبانی لاتے ہیں۔ {cite:ibn-hisham-saqqa 4/285} ان میں وہ [[person/abu-afak|ابو عفک]] کو مخاطب کرتی ہیں کہ وہ اللہ کے دین کو جھٹلاتا ہے، حالانکہ احمد نامی آدمی سچا ہے۔ وہ قسم کھاتی ہیں کہ اس کے جنم دینے والے نے بُرا جنم دیا، پھر کہتی ہیں کہ حنیف، جو محققین کے نزدیک مسلمان ہیں، نے رات کے آخری حصے میں اسے نیزہ مارا، تو اسے اپنی بڑی عمر کے باوجود اسے قبول کرنا ہوگا۔ {cite:ibn-hisham-saqqa 4/285} ان اشعار کا مفہوم یہاں پیش کیا گیا ہے، اور متن ایڈیشن میں پڑھا جا سکتا ہے۔
+## نظرة عامة
+آيتان يقدمهما ابن إسحاق بعد ذلك [[event/killing-of-abu-afak|مقتل أبو عفاق]]، بكلمات [[person/umama-al-muzayriyya|أممة الموزيرية]]. {cite:ibn-hisham-saqqa 4/285} فيها، تتحدث عنها [[person/abu-afak|أبو عفاق]]: ينكر دين الله والرجل الأكثر مدحا؛ وتقسم بمن أنجبه أن ما حمله كان شرا؛ ثم تقول إن حنيف، المسلم كما يشرح المحررون، ضربه في نهاية الليل برمح، فليأخذه رغم شيخوخته. {cite:ibn-hisham-saqqa 4/285} المعنى معطى هنا؛ النص يقرأ في الطبعة.
 
-## عجائب گھر میں
-سیرت میں شاذ ہی ایسا ہوتا ہے کہ قتل کے انجام کا بیان کسی شاعرہ کی زبان سے کیا جائے؛ یہ دونوں شعر وہی موقف لاتے ہیں جو اس خبر کو راوی کے ہاں پڑھنے کے لیے مطلوب ہے: نیزہ جھٹلانے کی سزا ہے۔ {cite:ibn-hisham-saqqa 4/285}
+## في المتحف
+نادرا ما تروى في السيرة الذاتية عواقب القتل بكلمات شاعرة. يحمل القطعتان الموقف الذي يراد أن الرواية تقرأ به: الرمح هو ثمن الإنكار. {cite:ibn-hisham-saqqa 4/285}
