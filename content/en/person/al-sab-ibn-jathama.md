@@ -2,11 +2,14 @@
 id: person/al-sab-ibn-jathama
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-sab-ibn-jathama.md}
+translators: []
+provenance: { generated_by: "Claude Code subagent (prose-gaps assembler)", model: claude-sonnet-5-5, run: prose-gaps-vast-47, source: "al-Zirikli, al-A'lam, vol. 3 p. 204; Kuwaiti Encyclopaedia of Fiqh (earlier text)" }
 ---
-## Ringkasan
-Al-Sa'b ibn Juthama ibn Qays ibn Rabi'ah al-Laythi adalah sahabat di antara para Arab pemberani, yang menyaksikan peristiwa tersebut pada masa kenabian dan menghadiri penaklukan Istakhr dan Persia. Kitab ini menceritakan hadits yang memuji keberaniannya pada hari Hunayn, dan memuat hadits dalam Sahih. Kitab ini menyebutkan kematiannya sekitar tahun 25 H. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6806}
+## Overview
+Al-Sa'b ibn Jathama ibn Qays ibn Rabi'a al-Laythi, a Companion known for his bravery. He took part in the battles of the Prophet's time and was present at the conquests of Istakhr and Fars. The book reports a hadith in which the Prophet praises his courage at Hunayn, and says he has narrations in the Sahih collections. It gives his death as about 25 AH. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6806}
 
-## In the Encyclopedia of Islamic Content
-Kartu tersebut menyatakan bahwa ia adalah Laithi, sekutu Quraisy, yang dulu menetap bersama Waddan, dan bahwa Nabi adalah saudara di antara ia dan Awf ibn Malik, dan kematiannya diperkirakan sekitar tahun 25 {cite:islamenc 108/10196}.
+## In al-Zirikli's al-A'lam
+Al-Zirikli has an entry for al-Sa'b ibn Jathama ibn Qays al-Laythi (died about 25 AH, about 646 CE, as he prints it) and describes him as a Companion, one of their brave men. He witnessed the events of the age of the Prophet and was present at the conquest of Istakhr and Fars. In the hadith of the day of Hunayn the saying is recorded: "Had it not been for al-Sa'b ibn Jathama, the horses would have been disgraced." He died in the caliphate of Uthman, and it is also said before it. He has narrations in the Sahih collections. {cite:al-aalam vol. 3 p. 204}
+
+## Notes for researchers
+- Al-Zirikli's death date is "about 25 AH", in the caliphate of Uthman or, some say, before it. The museum's record carries an approximate date derived from al-Isaba, and the question stays open.

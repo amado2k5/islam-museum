@@ -9,8 +9,8 @@ label:
 roles: [poet]
 gender: male
 summary:
-  ar: "بطاقة أولية لبهاء الدين السنجاري، شاعر وفقيه عراقي القرن الثالث عشر، توفي سنة ١٢٢٥م؛ تذكره معاجم الأعلام ولم تُراجع ترجمته على الصفحة بعد."
-  en: "Draft card for Baha' al-Din al-Sinjari, the thirteenth-century Iraqi poet and jurist, d. 1225; the biographical entry is not yet checked on the page."
+  ar: "أبو السعادات أسعد بن يحيى بن موسى السلمي السنجاري، الفقيه الشافعي الشاعر المنعوت بالبهاء؛ غلب عليه الشعر فخدم به الملوك وطاف البلاد، وله ديوان في مجلد كبير بخزانة التربة الأشرفية بدمشق؛ ولد سنة 533هـ وتوفي بسنجار في أوائل سنة 622هـ {cite:wafayat-ayan vol. 1 p. 217}."
+  en: "Abu al-Sa'adat Asad ibn Yahya ibn Musa al-Sulami al-Sinjari, the Shafi'i jurist and poet entitled al-Baha', whom poetry came to dominate; he served kings with it and travelled widely, and a diwan of his is in the library of the Ashrafiyya mausoleum in Damascus; born 533 AH, he died at Sinjar in early 622 AH {cite:wafayat-ayan vol. 1 p. 217}."
   es: "Ficha de borrador para Baha' al-Din al-Sinjari, poeta y jurista iraquí del siglo XIII, fallecido en 1225; la entrada biográfica aún no ha sido revisada en la página."
   fr: "Fiche de candidature pour Baha' al-Din al-Sinjari, poète et juriste irakien du XIIIe siècle, mort en 1225; la notice biographique n'est pas encore vérifiée sur la page."
   ur: "تیرھویں صدی کے عراقی شاعر اور فقیہ بہاء الدین السنجاری کے لیے ڈرافٹ کارڈ۔ 1225; سوانح عمری کے اندراج کو ابھی تک صفحہ پر چیک نہیں کیا گیا ہے۔"
@@ -21,7 +21,8 @@ regions: [levant-iraq]
 periods: [period/crusades-ayyubid-mamluk]
 relations:
   - { type: born_in, target: place/iraq, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
-sources: [source/al-aalam]
+  - { type: died_in, target: place/sinjar, note: "Ibn Khallikan vol. 1 p. 217: he died at Sinjar in early 622 AH.", sources: [source/wafayat-ayan], confidence: high }
+sources: [source/al-aalam, source/wafayat-ayan]
 external_ids:
   wikidata: Q27665674
 provenance:
@@ -33,3 +34,9 @@ provenance:
 status:
   review: draft
   completeness: 1
+names:
+  - { kind: full, lang: ar, value: "أسعد بن يحيى بن موسى بن منصور السلمي السنجاري" }
+  - { kind: kunya, lang: ar, value: "أبو السعادات" }
+  - { kind: laqab, lang: ar, value: "البهاء" }
+born: { edtf: "1138", hijri: "0533", calendar: julian, precision: year, status: tradition, derived: true, note: "وكانت ولادته سنة ثلاث وثلاثين وخمسمائة {cite:wafayat-ayan vol. 1 p. 217}.", sources: [source/wafayat-ayan] }
+died: { edtf: "1225", hijri: "0622", calendar: julian, precision: year, status: tradition, derived: true, note: "وتوفي في أوائل سنة اثنتين وعشرين وستمائة بسنجار {cite:wafayat-ayan vol. 1 p. 217}.", sources: [source/wafayat-ayan] }

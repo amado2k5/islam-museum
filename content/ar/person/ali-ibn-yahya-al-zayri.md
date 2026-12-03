@@ -1,12 +1,17 @@
 ---
 id: person/ali-ibn-yahya-al-zayri
 lang: ar
-source_lang: id
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-ar-2026-12-02, source: content/id/person/ali-ibn-yahya-al-zayri.md}
+source_lang: ar
+translators: []
+provenance: { generated_by: "Claude Code subagent (prose-gaps assembler)", model: claude-sonnet-5-5, run: prose-gaps-vast-47, source: "al-Zirikli, al-A'lam, vol. 5 p. 32" }
 ---
 ## موجز
 علي بن يحيى بن تميم السنهاجي الزيري، حاكم إفريقية؛ عينه والده حاكما له. عندما توفي والده، اجتمع نبلاء بلاده حول رسالة كتبوها له يأمره بالحضور فورا. وصل عند الظهر في اليوم الثاني من عيد الفطر وجلس أمام الناس صباح الجمعة، 13 ذو الحجة، وقبلوا الإمارة. {cite:wafayat-ayan}
 
 ## سيرته الذاتية
 استمرت شؤونه حتى وفاته يوم الثلاثاء، وبعدها أوكل إلى ابنه الحسن بن علي. {cite:wafayat-ayan}
+
+## في «الأعلام» للزركلي
+يترجم الزركلي لعلي بن يحيى بن تميم بن المعز الصنهاجي ⁦(000 - 515هـ = 000 - 1121م)⁩، صاحب إفريقية. ويذكر أنه وليها بعد وفاة أبيه سنة 509هـ وكان في سفاقس، فقدم المهدية في اليوم الثاني وأقام فيها. وكانت تونس في يد أحد الأمراء فاستردها علي منه. {cite:al-aalam vol. 5 p. 32}
+
+وتوالت الفتن بينه وبين الأعراب، فكانت حاله معهم كحال أبيه وجده من قبله. واشتد ما بينه وبين روجر الثاني صاحب صقلية، فأعدّ عدّته ليهاجم صقلية، فعاجلته المنية. ويصفه الزركلي بأنه كان شجاعاً حازماً. {cite:al-aalam vol. 5 p. 32}

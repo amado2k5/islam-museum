@@ -26,7 +26,7 @@ provenance:
   generated_by: "Claude Haiku 5.5"
   model: claude-haiku-5-5
   run: mawsua-w09-60
-sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3]
+sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3, source/al-aalam]
 status:
   review: draft
   completeness: 1
@@ -38,4 +38,8 @@ occupations:
     note: "bootstrap from roles, 1 Nov 2026 merge map; dates, places and kind to be read in the Phase 3 sweep"
     sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3]
 relations:
-  - { type: lived_in, target: place/silves, note: "From text: تفقه على ابن النجار الحنبلي وابن الشلبي", sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3] }
+  - { type: born_in, target: place/cairo, note: "al-Zirikli, al-A'lam vol. 5 p. 12: born, raised and died in Cairo.", sources: [source/al-aalam], confidence: high }
+  - { type: died_in, target: place/cairo, note: "al-Zirikli, al-A'lam vol. 5 p. 12.", sources: [source/al-aalam], confidence: high }
+  - { type: lived_in, target: place/cairo, note: "al-Zirikli, al-A'lam vol. 5 p. 12.", sources: [source/al-aalam], confidence: high }
+born: { edtf: "1514", hijri: "0920", calendar: julian, precision: year, status: tradition, derived: true, note: "920 - 1004 AH = 1514 - 1596 CE as printed by al-Zirikli, al-A'lam vol. 5 p. 12.", sources: [source/al-aalam] }
+died: { edtf: "1596", hijri: "1004", calendar: julian, precision: year, status: tradition, derived: true, note: "Died in Cairo; al-Zirikli, al-A'lam vol. 5 p. 12; the Kuwaiti encyclopaedia of fiqh also gives 1004 AH.", sources: [source/al-aalam, source/fiqh-mawsua-kuwaitiyya-noor-v3] }

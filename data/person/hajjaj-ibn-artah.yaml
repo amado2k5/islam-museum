@@ -7,11 +7,11 @@ label:
   es: "Hajjaj ibn Artah"
   fr: "Hajjaj ibn Artah"
   ur: "حجاج بن ارطہ"
-roles: [scholar]
+roles: [scholar, qadi, muhaddith]
 gender: male
 summary:
-  ar: "حجاج بن أرطاة بن ثور النخعي ⁦(ت 145هـ)⁩، قاضٍ من أهل الكوفة من حفاظ الحديث؛ استُفتي وعمره ست عشرة سنة وولّي قضاء البصرة، وتوفي بخراسان."
-  en: "Hajjaj ibn Artah b. Thawr al-Nakha'i (d. 145 AH), a Kufan qadi and hadith memorizer; he gave fatwas at sixteen, governed the judiciary of Basra, and died in Khurasan."
+  ar: "الحجاج بن أرطاة بن ثور النخعي ⁦(ت 145هـ)⁩، قاضٍ من أهل الكوفة من رواة الحديث وحفاظه؛ استُفتي وعمره ست عشرة سنة وولي قضاء البصرة، وتوفي بخراسان أو بالري {cite:al-aalam vol. 2 p. 168}."
+  en: "Hajjaj ibn Artah b. Thawr al-Nakha'i (d. 145 AH), a Kufan qadi and hadith narrator and memoriser; he was asked for legal opinions at sixteen, became judge of Basra, and died in Khurasan or at al-Rayy {cite:al-aalam vol. 2 p. 168}."
   es: "Hajjaj ibn Artah b. Thawr al-Nakha'i (m. 145 AH), cadí kufan y memorizador de hadices; pronunció fatwas a los dieciséis años, gobernó el poder judicial de Basora y murió en Khurasan."
   fr: "Hajjaj ibn Artah b. Thawr al-Nakha'i (mort en 145 AH), un Kufan qadi et mémorisateur de hadiths; il a donné des fatwas à seize ans, a gouverné le système judiciaire de Bassorah et est mort au Khurasan."
   ur: "حجاج بن ارطہ ثور النخعی ⁦(متوفی 145ھ)⁩، ایک کوفان قاضی اور حافظ حدیث؛ اس نے سولہ سال کی عمر میں فتویٰ دیا، بصرہ کی عدلیہ پر حکومت کی اور خراسان میں وفات پائی۔"
@@ -20,7 +20,7 @@ summary:
 wings: [people]
 regions: [levant-iraq]
 periods: [period/abbasid-early]
-died: { edtf: "762", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Siyar A'lam al-Nubala Confirmed on 13 November 2026 against Wikidata Q107380598 (P570, a statement with a reference), item revision 2533512118.", sources: [source/wikidata] }
+died: { edtf: "762", hijri: "0145", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Siyar A'lam al-Nubala Confirmed on 13 November 2026 against Wikidata Q107380598 (P570, a statement with a reference), item revision 2533512118.", sources: [source/wikidata, source/al-aalam] }
 relations:
   - { type: lived_in, target: place/kufa, confidence: low, note: "Associated with الكوفة per the record's own summary text; relation type pending review.", sources: [source/al-aalam] }
   - {note: 'From text: travelled to Rayy', sources: [source/futuh-buldan-maarif-1407], target: place/rayy, type: traveled_to}
