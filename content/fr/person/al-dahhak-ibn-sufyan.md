@@ -2,18 +2,15 @@
 id: person/al-dahhak-ibn-sufyan
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-person-04
-  source: content/en/person/al-dahhak-ibn-sufyan.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/al-dahhak-ibn-sufyan.md}
 ---
-## Résumé
-Al-Dahhak ibn Sufyan al-Kilabi, Compagnon des [[group/banu-kilab|Banu Kilab]] ; le Prophète le chargea des aumônes de son peuple lors de l’envoi des collecteurs d’aumônes de l’an 9 H {cite:mubarakpuri-raheeq p. 424}.
 
-## Le détachement des Banu Kilab
-Lorsque les siens refusèrent de répondre à l’islam et combattirent, le Prophète le plaça à la tête d’[[event/sariyya-of-al-dahhak-to-banu-kilab|un détachement envoyé contre eux]] en rabi’ al-awwal de l’an 9 H ; les musulmans les mirent en déroute et tuèrent un homme {cite:mubarakpuri-raheeq p. 426}.
+## Résumé
+Al-Zahaq bin Sufyan Al-Kilabi fut un compagnon et [[group/banu-kilab|Bano Club]] Ils l'étaient. Le prophète Muhammad nomma ceux qui collectent la charité en l'an 9 H lorsqu'ils partirent collecter l'aumône auprès de leur peuple. {cite:mubarakpuri-raheeq ص424}
+
+## Chiens de Saria Labano
+Lorsque leur nation refusa d'accepter l'islam et se batta, il se rendit à Rabi' al-Awwal 9 H [[event/sariyya-of-al-dahhak-to-banu-kilab|colonne unique]] Il fut nommé commandant et envoyé auprès d'eux. Les musulmans les vainquirent, et l'un d'eux fut tué. {cite:mubarakpuri-raheeq ص426}
 
 ## Pour les jeunes visiteurs
-Al-Dahhak était un homme des Banu Kilab devenu musulman ; le Prophète l’envoya d’abord appeler les siens, puis, lorsqu’ils combattirent, il commanda le détachement et l’emporta.
+Al-Zahaq était un homme de Banu Kilab qui se convertit à l'islam. Le Prophète les envoya d'abord inviter son peuple, et lorsqu'ils combattèrent, il dirigea les Syriaques et remporta la victoire.

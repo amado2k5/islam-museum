@@ -2,17 +2,13 @@
 id: person/al-ayzar-ibn-hurayth
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-person-04
-  source: content/en/person/al-ayzar-ibn-hurayth.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/al-ayzar-ibn-hurayth.md}
 ---
-## Présentation
-Al-Ayzar ibn Hurayth, narrateur de Kufa. Les données du musée ne conservent rien de lui au-delà de son récit chez al-Baladhuri, qui contient un autre barème des impôts d’Umar sur les terres d’al-Sawad. {cite:futuh-buldan-maarif-1407 p.376-377}
+## Vue d'ensemble
+Al-Ezer bin Harith, le narrateur de Kufan. Les données du musée ne conservent rien à son sujet, sauf son rapport dans Al-Balduri, qui contient un tableau alternatif des taxes Omar sur la terre des Noirs. {cite:futuh-buldan-maarif-1407 p.376-377}
 
-## Le barème qu’il rapporte
-Le barème impose deux dirhams et deux jaribs sur un jarib de blé, un dirham et un jarib sur un jarib d’orge, dix dirhams sur un jarib de vignes, autant sur un jarib de luzerne et cinq dirhams sur un jarib de coton. Il impose un dirham sur un palmier persan et un dirham sur un palmier dagla. {cite:futuh-buldan-maarif-1407 p.376-377}
+## Le tableau qui illustre
+La table est placée sur un acre de blé, deux dirhams et deux vases, sur un dirham et un pot d'orge, sur dix dirhams, sur un sabre de vignobles, sur un sabre de luzerne et sur un sabre de coton cinq dirhams. Sur un palmier persan, un dirham est placé, et sur un palmier daghla un dirham. {cite:futuh-buldan-maarif-1407 p.376-377}
 
-Son année de mort et sa vie ne sont pas consignées et nécessitent une source supplémentaire.
+L'année de sa mort et de sa vie n'est pas enregistrée, et une source supplémentaire est nécessaire.

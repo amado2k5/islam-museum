@@ -2,26 +2,23 @@
 id: person/aktham-ibn-sayfi
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-person-04
-  source: content/en/person/aktham-ibn-sayfi.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/aktham-ibn-sayfi.md}
 ---
-## Résumé
-Aktham ibn Sayfi al-Tamimi, connu dans la tradition littéraire comme le sage des Arabes de la Jahiliyya et l’un des hommes de grande longévité (mu’ammarun) ; il vécut jusqu’à l’avènement de l’islam, partit vers Médine avec cent membres de son peuple en quête de l’islam et mourut en chemin vers 630 ap. J.-C. sans rencontrer le Prophète {cite:nihayat-al-arab-nuwayri-vol3-scan p.11}.
 
-## Dans Nihayat al-Arab
-La notice marginale d’al-Nuwayri décrit Aktham ibn Sayfi comme le sage des Arabes préislamiques et l’un des mu’ammarun : il vécut jusqu’à l’époque islamique et se dirigea vers Médine avec cent membres de son peuple qui souhaitaient devenir musulmans, mourant en chemin sans voir le Prophète {cite:nihayat-al-arab-nuwayri-vol3-scan p.11}. Le livre cite plusieurs de ses paroles proverbiales, dont « Si tu commets une injustice, crains la vengeance, car l’injustice ne te rapporte que son semblable » et « La prudence consiste à penser du mal des gens » {cite:nihayat-al-arab-nuwayri-vol3-scan p.11} {cite:nihayat-al-arab-nuwayri-vol3-scan p.15}.
+## Résumé
+Aktham ibn Saifi al-Tamimi, connu parmi les figures littéraires comme le sage des Arabes à l'époque préislamique et l'un des peuples de longue vie, embrassa l'islam et se rendit à Médine avec une centaine de ses habitants qui voulaient l'islam, mais il mourut en chemin vers l'an 630 après J.-C. et ne vit pas le Prophète {cite:nihayat-al-arab-nuwayri-vol3-scan p.11}.
+
+## À la fin de la nuit
+Al-Nuwayri est connu en marge du « Nihayat al-Arab » Aktham ben Saïfi comme l'homme sage des Arabes à l'ère préislamique et l'un des peuples de longue vie. Il embrassa l'islam et se rendit à Médine avec une centaine de ses proches qui voulaient l'islam, mais il mourut en chemin et ne vit pas le Prophète. {cite:nihayat-al-arab-nuwayri-vol3-scan p.11}. Le livre présente plusieurs de ses exemples les plus connus, notamment l'expression : « Si vous êtes lésés, méfiez-vous de la victoire, car l'injustice ne vous rapporte que par vos actes », et sa phrase : « La fermeté est la mauvaise supposition des gens. » {cite:nihayat-al-arab-nuwayri-vol3-scan p.11} {cite:nihayat-al-arab-nuwayri-vol3-scan p.15}.
 
 ## Pour les jeunes visiteurs
-Aktham ibn Sayfi était un célèbre sage arabe préislamique dont la sagesse devint proverbiale ; il partit pour Médine afin d’embrasser l’islam, mais mourut en chemin.
+Aktham ibn Saifi était un célèbre sage arabe avant l'islam. Sa sagesse était bien connue. Il émigra à Médine mais mourut en chemin, ne rencontrant jamais le Prophète.
 
-## Notes de recherche
-- La notice marginale est elle-même tirée d’al-A’lam d’al-Zirikli dans l’édition numérisée ; l’année de mort est peu lisible dans l’OCR (apparemment 630 ap. J.-C.) et devrait être vérifiée sur l’image de la page avant d’être tenue pour acquise.
+## Notes pour les chercheurs
+- Sa définition dans la marge est citée dans la copie tirée de « Al-A'lam » d'Al-Zarkali, et l'année de sa mort dans l'OCR est ambiguë (elle semble dater de 630 après J.-C.) ; l'image est examinée à l'examen avant que la date ne soit adoptée.
 
-## Le récit de l’Encyclopédie de l’Islam
-L’Encyclopédie de l’Islam (2e éd.) décrit Aktham comme un juge de la jahiliyya du clan d’Usayyid, branche de la tribu de Tamim. Sa biographie est surtout constituée de récits légendaires : de nombreuses traditions évoquent des rois et chefs qui envoyaient solliciter ses conseils. Les paroles qui lui sont attribuées portent sur la vie, l’amitié, la conduite, la vertu et les femmes ; la personnalité qui s’en dégage peut être comparée à celle de Luqman, auquel certaines de ces mêmes paroles sont attribuées dans d’autres traditions. Il est célèbre comme l’un des mu’ammarin, hommes réputés avoir vécu très longtemps. {cite:encyclopaedia-of-islam-2 vol. 1 p. 367}
+## Récit de l'Encyclopédie de l'Islam
+L'Encyclopédie de l'Islam (Deuxième édition) décrit Aktham ibn Saifi comme un juge de l'ère préislamique issu des Banu Asid, une branche de Tamim. La majeure partie de sa biographie est légendaire, et de nombreux rapports indiquent que des rois et chefs l'ont envoyé pour demander conseil. Le jugement qui lui est attribué porte sur la vie, l'amitié, la conduite, la vertu et les femmes, et compare sa personnalité telle qu'elle est reflétée dans ce jugement à celle de Luqman, certains de ces jugements lui étant attribués dans d'autres récits. Il est célèbre parmi les érudits de l'Antiquité. {cite:encyclopaedia-of-islam-2 vol. 1 p. 367}
 
-La tradition musulmane tente de le relier au Prophète et souligne qu’Aktham approuvait l’islam. On dit même qu’il exhorta son peuple à embrasser l’islam et mourut en martyr en se rendant auprès du Prophète, mais l’article considère ces traditions comme assurément apocryphes. Des descendants d’Aktham auraient vécu à al-Kufa, dont le cadi Yahya ibn Aktham. {cite:encyclopaedia-of-islam-2 vol. 1 p. 367}
+Les récits islamiques tentent de le relier au Prophète, confirmant qu'il embrassa l'islam. On dit même qu'il a encouragé son peuple à l'adopter et qu'il est mort martyr en chemin vers le Prophète. Cependant, les documents montrent que ces récits sont sans aucun doute infiltrés. On dit qu'il avait des descendants à Koufa, parmi lesquels le juge Yahya ibn Aktham. {cite:encyclopaedia-of-islam-2 vol. 1 p. 367}

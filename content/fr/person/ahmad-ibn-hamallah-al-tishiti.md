@@ -2,14 +2,10 @@
 id: person/ahmad-ibn-hamallah-al-tishiti
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-person-03
-  source: content/en/person/ahmad-ibn-hamallah-al-tishiti.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/ahmad-ibn-hamallah-al-tishiti.md}
 ---
-## Présentation
-Ahmad ibn Hamallah al-Tishitti, savant soufi mauritanien, est connu par sa nisba renvoyant à Tichitt, sa patrie. Sa lignée remonte au chérif Ahmad. Il naquit en 1695 ap. J.-C. (1107 H) et mourut en 1755 ap. J.-C. (1169 H). {cite:mawsuat-a3lam-ulama-adaba}
+## Résumé
+Ahmed bin Hama Allah Tichiti était un érudit soufi mauritanien, célèbre pour sa lignée originaire de sa terre natale Tichit, et sa lignée remonte à Sharif Ahmad. Il est né en 1695 apr. J.-C. (1107 H) et est décédé en 1755 apr. J.-C. (1169 H). {cite:mawsuat-a3lam-ulama-adaba}
 
-Les deux dates sont enregistrées comme dates rapportées et nécessitent une source supplémentaire. Le reste de sa vie nécessite une source supplémentaire.
+Les deux dates sont enregistrées comme étant rapportées et nécessitent des sources supplémentaires. Ce qui découle de sa biographie nécessite une source supplémentaire.

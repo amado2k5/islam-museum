@@ -2,18 +2,14 @@
 id: person/abu-ishaq-al-saffar-al-bukhari
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-person-02-b18
-  source: content/en/person/abu-ishaq-al-saffar-al-bukhari.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/abu-ishaq-al-saffar-al-bukhari.md}
 ---
 ## Vue d'ensemble
-Ibrahim ibn Ismail ibn Ahmad, Abu Ishaq, Rukn al-Islam al-Bukhari al-Saffar, était un juriste hanafite et ascète appelé al-Zahid al-Saffar. Al-Zirikli donne sa mort en 534 H, 1139 ap. J.-C., et laisse l'année de naissance à zéro {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 pp. 32–33}.
+Ibrahim ibn Ismail ibn Ahmad, Abu Ishaq, pilier de l'Islam al-Bukhari al-Saffar, un juriste hanafite et ascète appelé « al-Zahid ». Al-Zarkali mentionne sa mort en 534 H, correspondant à 1139 apr. J.-C., mais ne mentionne pas son année de naissance. {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 pp. 32–33}
 
-## Carrière
-Il était de Boukhara et y mourut ; il était sévère pour freiner les sultans, et le sultan Sanjar le bannit à Marw {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 pp. 32–33}.
+## Sa biographie
+Il était originaire de Boukhara et y mourut. Il se montra sévère dans la répression des sultans, et le sultan Sanjar l'exila à Marw. {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 pp. 32–33}
 
-## Ouvrages
-Ses écrits comprennent le Kitab al-Sunna wa-l-jama'a et le Talkhis al-adilla li-qawa'id al-tawhid, ce dernier en manuscrit dans le fonds des Awqaf de Bagdad, numéro 5233, et à al-Azhar, numéro 3316 {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 pp. 32–33}.
+## Ses œuvres
+Parmi ses œuvres figurent « Kitab al-Sunnah wa al-Jama'ah » et « Talkhis al-Adilah lil-Qawa'id al-Tawhid », le deuxième manuscrit de l'Awqaf de Bagdad sous le numéro 5233 et dans Al-Azhar numéro 3316. {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 pp. 32–33}

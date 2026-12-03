@@ -2,20 +2,17 @@
 id: person/abu-mahriz-al-tufawi
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-person-02-b20
-  source: content/en/person/abu-mahriz-al-tufawi.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/abu-mahriz-al-tufawi.md}
 ---
 ## Résumé
-Abu Mahriz al-Tufawi était assidu dans l'effort, et connut la génération antérieure. [[person/abu-nuaym-al-asbahani-ahmad|Abu Nu'aym]] lui consacre la notice 491 dans le dixième volume de la [[work/hilyat-al-awliya|Hilyat al-Awliya]], aux pages 138 et 139. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/138}
+Abu Muharraz al-Tafawi, qui retroussa ses manches lors de la lutte et rejoignit les pionniers dans la délégation. Il est une biographie de [[person/abu-nuaym-al-asbahani-ahmad|Abu Naeem]] Dans la dixième partie de "[[work/hilyat-al-awliya|L'ornement des saints]]» (Traduction 491) aux pages 138 et 139. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/138}
 
-## Les clairvoyants et le monde
-Muhammad ibn al-Husayn al-Barjalani rapporte, par Awn ibn Hamara, la parole d'Abu Mahriz : les clairvoyants ont le rang le plus haut dans les deux demeures ; ils recherchèrent la hauteur par de hautes œuvres, et surent qu'une chose ne s'atteint que par plus qu'elle, si bien qu'ils donnèrent le plus qu'ils avaient, et pour Dieu donnèrent leurs âmes dans l'espoir du repos auprès de Lui et du soulagement en un jour où celui qui cherche n'est pas déçu. Il dit ensuite : les gens furent absorbés par le monde et n'en obtinrent rien de plus que leur part, et se détournèrent de l'au-delà et de son but, tandis que les serviteurs espèrent sauver leurs propres âmes. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/138}
+## Des gens de perspicacité et le monde
+Muhammad ibn al-Husayn al-Barjalani raconte, d'Awn ibn Hamara, d'Abu Muharraz, qu'il a dit : « Il n'y a personne qui ait le rang le plus élevé des deux maisons ; ils cherchaient l'élévation par des actes nobles, et ils savaient que rien ne pouvait être atteint autrement que par plus que cela. Ils donnèrent donc le plus de ce qu'ils avaient, et accordèrent à Allah le plaisir d'un réconfort avec Lui et d'un soulagement un jour où le chercheur ne faiblit pas. » Puis il dit : Les gens étaient accablés par ce monde et ne l'atteignaient pas au-delà de leur portion, se détournaient de l'Au-delà et le cherchaient, et les serviteurs espéraient leur salut. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/138}
 
-## Une seconde parole : le gardien des pensées et des souffles
-[[person/abu-nuaym-al-asbahani-ahmad|Abu Nu'aym]] lui consacre une seconde notice dans le dixième volume de la [[work/hilyat-al-awliya|Hilyat al-Awliya]], numéro imprimé 525 et rang 526, aux pages 158 et 159. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/158} {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/159}
+## Autre dicton : le gardien des pensées et des souffles
+traduis-le pour lui [[person/abu-nuaym-al-asbahani-ahmad|Abu Naeem]] Encore dans la dixième partie de "[[work/hilyat-al-awliya|L'ornement des saints]]» (Biographie imprimée 525) aux pages 158 et 159, séquencées 526. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/158} {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/159}
 
-Abu Bakr ibn Ubayd rapporte de Muhammad ibn al-Husayn al-Barjalani, d'après Awn ibn Hamara, qu'Abu Mahriz al-Tufawi dit : [le début ne figure pas dans la numérisation ; le texte reprend sur une formule d'avertissement] bienheureux les justes qui M'ont obéi parmi Mes créatures, qui M'ont donné le regard de leurs cœurs dans le contentement, et M'ont montré dans leur for intérieur la véracité et la constance ; bienheureux sont-ils ; ce qu'ils ont auprès de Moi en récompense quand ils viennent à Moi de leurs tombes : la lumière court devant eux, les anges les entourent, jusqu'à ce que Je leur donne ce qu'ils espèrent de Ma miséricorde. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/159}
+Abu Bakr ibn Ubayd raconte, de Muhammad ibn al-Husayn al-Barjalani, d'Awn ibn Hamara, qu'Abu Muharraz al-Tafawi dit : « Sois avare avec toi. » Bénis les justes qui m'ont obéi parmi ma création ; ils m'ont fait apparaître de leur cœur pour être content, et m'ont montré de leur conscience la véracité et la droiture. Bénis soient eux, car ils n'ont aucune récompense de Moi lorsqu'ils viennent à moi de leurs tombes ; la lumière se déplace devant eux, et les anges les entourent, afin que je puisse leur transmettre ce qu'ils espèrent de ma miséricorde. La discussion commença en scannant avec la phrase « et il est radin avec vous » après que la page eut été déplacée, et son début n'apparaît pas et n'est pas établi. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/159}

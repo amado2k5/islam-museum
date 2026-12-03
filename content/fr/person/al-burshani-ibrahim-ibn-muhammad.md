@@ -2,14 +2,10 @@
 id: person/al-burshani-ibrahim-ibn-muhammad
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-person-04
-  source: content/en/person/al-burshani-ibrahim-ibn-muhammad.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/al-burshani-ibrahim-ibn-muhammad.md}
 ---
-## Présentation
-Abu Ishaq Ibrahim ibn Muhammad ibn Mas’ud al-Ansari al-Burshani, juriste, philologue et expert des successions et de l’arithmétique, de Wadi Ash en al-Andalus. Il reçut le savoir des principaux savants de son temps. {cite:mawsuat-a3lam-ulama-adaba}
+## Résumé
+Abu Ishaq Ibrahim ibn Muhammad ibn Mas'ud al-Ansari al-Barshani était un juriste, linguiste et érudit de l'héritage et de l'arithmétique, issu du peuple de Wadi Ashi dans l'al-Andalus. Il étudia auprès des principaux érudits de son époque. {cite:mawsuat-a3lam-ulama-adaba}
 
-L’encyclopédie situe sa naissance en 806 H (1403 ap. J.-C.) et sa mort en 888 H (1483 ap. J.-C.). {cite:mawsuat-a3lam-ulama-adaba}
+Il est né en 806 H (1403 AD) et est décédé en 888 H (1483 AD) selon l'encyclopédie. {cite:mawsuat-a3lam-ulama-adaba}

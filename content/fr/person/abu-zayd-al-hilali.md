@@ -2,15 +2,12 @@
 id: person/abu-zayd-al-hilali
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-person-03
-  source: content/en/person/abu-zayd-al-hilali.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/abu-zayd-al-hilali.md}
 ---
+
 ## Résumé
-Abu Zayd est le héros légendaire des récits des Banu Hilal, cycle d'épopées tribales arabes sur la migration des tribus hilaliennes au Maghreb. Il y est fils de Rizq, souverain du Bilad al-Sarw, et de Khadra', fille du chérif de La Mecque. Il n'est pas connu comme personnage historique.
+Abu Zayd est un héros légendaire dans la biographie de Banu Hilal, qui est le cycle des épopées tribales arabes sur la migration des tribus Hilal vers le Maghreb. Dans la biographie, il est Ibn Rizq, le souverain du pays de Sar, et Khadra bint Sharif de La Mecque. Il n'est pas historiquement connu.
 
 ## Récit de l'Encyclopédie de l'Islam
-L'Encyclopédie de l'Islam (2e éd.) décrit Abu Zayd comme ayant la peau noire et dit que son nom initial était Barakat. Après diverses aventures en Arabie, il alla avec les siens au Maghreb, où l'autre grand personnage des récits, Diyab (ou Dhi'ab), l'assassina par traîtrise. Abu Zayd fut ensuite vengé par la mort de Diyab. L'article note qu'aucun document n'a encore été trouvé établissant son historicité et renvoie à l'article sur les Banu Hilal pour les détails et la bibliographie. {cite:encyclopaedia-of-islam-2 vol. 1 p. 186}
+L'Encyclopédie islamique (deuxième édition) décrit Abu Zayd comme ayant la peau foncée et précise que son nom d'origine était Barakat. Après de multiples aventures dans la péninsule arabique, il se rendit avec son peuple au Maroc, où il fut traîtresse tué par l'autre personnage principal des biographies, Diab (ou Diab), puis le venga en tuant Diab. L'article indique qu'aucune preuve documentaire n'a encore été trouvée prouvant qu'Abu Zayd est une figure historique, et se réfère à l'article de Bani Hilal pour obtenir des détails et des références. {cite:encyclopaedia-of-islam-2 vol. 1 p. 186}

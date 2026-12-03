@@ -2,18 +2,14 @@
 id: person/abu-kabir-al-hudhali
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-person-02-b19
-  source: content/en/person/abu-kabir-al-hudhali.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/abu-kabir-al-hudhali.md}
 ---
-## Vue d'ensemble
-Abu Kabir al-Hudhali était un poète arabe ancien de la tribu des Hudhayl, le deuxième plus grand poète de la tribu après Abu Dhu'ayb. La notice non signée de l'Encyclopaedia of Islam (2e éd.) dit qu'il appartenait aux Banu Sa'd, ou selon certains aux Banu Djurayb. Son vrai nom est donné sous plusieurs formes, mais il fut toujours connu par sa kunya. Il fleurit dans la seconde moitié du sixième siècle et au début du septième. {cite:encyclopaedia-of-islam-2 vol. 1 p. 149}
+## Résumé
+Abu Kabir al-Hudhali était un poète préislamique issu de la tribu Hudhayl, et après Abu Dhu'ayb, il fut le deuxième poète parmi eux. Le matériel encyclopédique (non signé) indique qu'il était originaire de Banu Sa'd, et certains disent de Banu Jurayb, et qu'il était célèbre pour sa kunyah. Il vécut dans la seconde moitié du VIe siècle apr. J.-C. et au début du VIIe siècle. {cite:encyclopaedia-of-islam-2 vol. 1 p. 149}
 
-## L'histoire de Ta'abbata Sharran
-Certains commentateurs, dont al-Tibrizi sur la Hamasa, disent qu'Abu Kabir épousa la mère de Ta'abbata Sharran, et que le beau-fils en fut mécontent, si bien que la mère lui conseilla de tuer Abu Kabir, et qu'il échoua à cause de sa bravoure. L'article juge cette histoire guère vraie, et y voit une tentative d'expliquer les vers de la Hamasa où Abu Kabir loue un compagnon d'armes. D'autres versions inversent les rôles. L'article accorde aussi peu de crédit à l'histoire selon laquelle Ta'abbata Sharran était son compagnon constant, puisque sa tribu était toujours en conflit avec les Fahm. {cite:encyclopaedia-of-islam-2 vol. 1 p. 149}
+## Une histoire d'intentionnalité maléfique
+Certains commentateurs, dont Al-Tabrizi dans son article sur Al-Hamasa, mentionnent qu'Abu Kabir a mal épousé Um Taabtah, si bien que son fils s'est mis en colère contre le mari de sa mère et lui a conseillé de le tuer, mais il a échoué à cause de son courage. L'encyclopédie considère cette histoire comme fausse et comme une tentative d'interpréter les versets du Hamasa dans lesquels Abu Kabir décrit un camarade comme une arme idéale. {cite:encyclopaedia-of-islam-2 vol. 1 p. 149}
 
-## Les poèmes
-D'après le contenu de ses poèmes, l'article le classe fermement parmi les poètes jahilites. Son diwan, édité et traduit pour la première fois par F. Bajraktarevic, compte quatre longues qasidas et dix-neuf courts fragments, pour la plupart attribués à tort, tous dans le mètre kamil. Les critiques arabes le placent haut ; al-Ma'arri admire certains de ses vers, et 'Awf b. Muhallim l'appela le plus grand poète des Hudhayl. {cite:encyclopaedia-of-islam-2 vol. 1 p. 150}
+## Sa poésie
+Selon sa poésie, l'article le classe sans aucun doute comme un poète préislamique. Sa collection, éditée et d'abord traduite par F. Bayraktarivich, se compose de quatre longs poèmes et de 19 courts textes, dont la plupart lui sont attribués à tort, tous au mètre d'Al-Kamil. Les critiques arabes élèvent sa stature, si bien qu'Al-Ma'arri loue certains de ses vers, et Awf ibn Muhallim a dit qu'il est le plus poétique de Hudhayl. {cite:encyclopaedia-of-islam-2 vol. 1 p. 150}

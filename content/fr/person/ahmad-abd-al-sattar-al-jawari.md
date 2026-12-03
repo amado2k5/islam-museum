@@ -2,14 +2,10 @@
 id: person/ahmad-abd-al-sattar-al-jawari
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-person-03
-  source: content/en/person/ahmad-abd-al-sattar-al-jawari.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/ahmad-abd-al-sattar-al-jawari.md}
 ---
-## Présentation
-Ahmad Abd al-Sattar al-Jawari, savant irakien né à al-Karkh, à Bagdad, et titulaire d'un doctorat. Il comptait parmi les grands spécialistes du patrimoine arabe. {cite:mawsuat-a3lam-ulama-adaba}
+## Résumé
+Ahmed Abdul Sattar Al-Jawari était un érudit irakien né à Karkh, Bagdad, qui obtint son doctorat. Il fut l'une des figures les plus éminentes travaillant dans l'héritage arabe. {cite:mawsuat-a3lam-ulama-adaba}
 
-Les données du musée donnent sa naissance en 1341 H (1922 ap. J.-C.) et sa mort en 1408 H (1988 ap. J.-C.) d'après cette seule source ; elles nécessitent donc une source supplémentaire. {cite:mawsuat-a3lam-ulama-adaba}
+Les données du musée mentionnent sa naissance en 1341 H (1922 AD) et sa mort en 1408 H (1988 AD) uniquement grâce à cette source, une source supplémentaire étant nécessaire. {cite:mawsuat-a3lam-ulama-adaba}
