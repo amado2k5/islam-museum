@@ -2,36 +2,32 @@
 id: person/abdul-aleem-siddiqui
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-person-01
-  source: content/en/person/abdul-aleem-siddiqui.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/abdul-aleem-siddiqui.md}
 ---
 
-# Abdul Aleem Siddiqi
+# Abd El, Alim Siddiq
 
 ## Résumé
 
-Muhammad Abdul Aleem Siddiqi (3 avril 1892 – 22 août 1954) appartenait au mouvement barelvi de l'islam sunnite ; savant musulman et maître spirituel de l'ordre qadiri, il fut l'élève d'Ahmed Raza Khan Barelvi et le cofondateur du Congrès musulman mondial.{cite:wikipedia-abdul-aleem-siddiqui-en} L'article arabe consigne sa formation spirituelle sous la direction de Maulana Ahmed Raza Khan.{cite:wikipedia-abdul-aleem-siddiqui-ar} Son fils était Shah Ahmad Noorani ; aucune fiche n'existe encore pour le fils dans le musée, si bien que la relation n'est énoncée qu'en prose.
+Muhammad Abdul Alim Siddiqui (3 avril 1892, à Meerut, Inde – 22 août 1954, à Médine) appartenait au mouvement Barelvi dans l'islam sunnite. Il était un érudit islamique, un guide spirituel dans l'ordre Qadiriyya, et un élève d'Ahmad Raza Khan Barilvi, comme décrit dans l'article en anglais.{cite:wikipedia-abdul-aleem-siddiqui-en} L'article arabe mentionne son développement spirituel sous la direction de Mawlana Ahmad Raza Khan.{cite:wikipedia-abdul-aleem-siddiqui-ar} Il est le père du Shah Ahmad Noorani, et il n'existe toujours aucune trace du fils au musée, si bien que la relation n'est mentionnée que dans le texte.
 
-## Jeunesse et formation
+## Son éducation et son éducation
 
-Il naquit le 3 avril 1892 dans une famille savante réputée de Meerut ; son père, Maulana Abdul Hakeem Siddiqi, était un mujtahid de son temps et un descendant d'Abu Bakr al-Siddiq.{cite:wikipedia-abdul-aleem-siddiqui-en} Il aurait achevé la mémorisation du Coran avant l'âge de quatre ans et obtenu à seize ans son diplôme d'études islamiques supérieures, le Dars-e-Nizami ; il obtint une licence en religion comparée et une licence en droit au Meerut College, et aurait maîtrisé treize langues.{cite:wikipedia-abdul-aleem-siddiqui-en} L'article ourdou associe sa naissance au 15 ramadan 1310 H, une correspondance hégirienne qui ne se convertit pas en 3 avril 1892 ; la catégorie de naissance de l'article arabe donne 1309 H, l'année de la conversion.{cite:wikipedia-abdul-aleem-siddiqui-ur}{cite:wikipedia-abdul-aleem-siddiqui-ar}
+Il est né dans une noble famille érudit à Meerut, et son père, Mawlana Abdul Hakim Siddiqui, était mujtahid à son époque, descendant d'Abu Bakr Al-Siddiq. On raconte qu'il a terminé la mémorisation du Coran avant l'âge de quatre ans et obtenu son certificat académique avancé (études formelles) à seize ans, puis a obtenu une licence en religion comparée et droit au Merot College, maîtrisant treize langues.{cite:wikipedia-abdul-aleem-siddiqui-ar} L'article en ourdou indique sa naissance comme le 15 Ramadan 1310 H, ce qui est une conjonction hijrie qui ne correspond pas au 3 avril 1892 ; et l'article arabe classe l'année de naissance comme 1309 H, qui est l'année correcte de conversion.{cite:wikipedia-abdul-aleem-siddiqui-ur}{cite:wikipedia-abdul-aleem-siddiqui-ar}
 
-## Bay'a et khilafa
+## Son engagement et sa succession
 
-Il devint murid de l'imam Ahmed Raza Khan Barelvi dans l'ordre Qadiriyya Razviya et reçut de lui sa khilafa ; il reçut aussi la khilafa de Syed Zafaruddin Sha Bihari, contemporain de Maulana Shah Abdul Aleem Siddiqi, et de Mufti Didar Ali Shah Alwari pour diverses chaînes.{cite:wikipedia-abdul-aleem-siddiqui-en} Son nom est lié à l'aménagement de la grande mosquée centrale de Bahawalpur au Pakistan, et il traduisit en anglais les deux premières sourates du Coran avec Syed Manzooruddin en 1950.{cite:wikipedia-abdul-aleem-siddiqui-en}
+Il prit le serment d'allégeance d'Ahmad Raza Khan al-Barilvi, devint son disciple dans l'ordre Qadiriyya Razavi et obtint son califat. Il reçut également l'ijazah spirituel de Sayyid Zafar al-Din Shah al-Bahari et le mufti de Didar Ali Shah al-Alwari dans diverses chaînes.{cite:wikipedia-abdul-aleem-siddiqui-en} Son nom est lié au développement de la mosquée centrale de l'Université de Bahawalpur au Pakistan, et il traduisit les deux premières parties du Coran en anglais avec Syed Manzuruddin en 1950.{cite:wikipedia-abdul-aleem-siddiqui-en}
 
-## Action missionnaire
+## Ses activités missionnaires
 
-Pendant plus de quarante ans, il voyagea pour propager l'islam dans toutes les parties du monde ; en 1918, il visita l'Afrique de l'Est et l'Afrique australe, et en 1932 il fonda à Singapour l'association missionnaire musulmane malaise — que l'article arabe appelle All-Malaya Muslim Missionary Society — et construisit la première mosquée de Singapour, la mosquée Abdul Aleem Siddique.{cite:wikipedia-abdul-aleem-siddiqui-ar} Il se rendit à Trinité en 1933 puis en 1950 avec son fils Shah Ahmad Noorani, et arriva au Canada en 1939 ; en 1950, il lança la World Islamic Mission à Trinité, et en 1948 et les années suivantes il participa à des délégations du Pakistan aux Nations unies et ailleurs et visita le Japon, l'Indonésie, la Malaisie, Sri Lanka et le Népal.{cite:wikipedia-abdul-aleem-siddiqui-en}{cite:wikipedia-abdul-aleem-siddiqui-ur}
+Il voyagea pendant plus de quarante ans en tant que missionnaire de l'islam à travers le monde ; en 1918, il visita l'Afrique de l'Est et du Sud, fonda la Société Tabligh islamique malaise à Singapour en 1932, et construisit sa première mosquée, la mosquée Abdul Aleem Siddique ; visita Trinité à deux reprises (1933 et 1950) et le Canada en 1939 ; lança la Mission islamique mondiale à Trinité en 1950 ; accompagna des délégations pakistanaises aux Nations Unies à partir de 1948 ; et visita le Japon, l'Indonésie, la Malaisie, le Sri Lanka et le Népal.{cite:wikipedia-abdul-aleem-siddiqui-ar}{cite:wikipedia-abdul-aleem-siddiqui-en}{cite:wikipedia-abdul-aleem-siddiqui-ur}
 
-## Mort
+## Sa mort
 
-Il mourut à Médine, en Arabie saoudite, le 22 août 1954, et fut inhumé à Jannat al-Baqi, le cimetière où reposent de nombreux proches et compagnons du Prophète Muhammad.{cite:wikipedia-abdul-aleem-siddiqui-en} L'article arabe date sa mort du 22 dhou al-hijja 1373 H et rapporte qu'il fut inhumé à al-Baqi près de la tombe d'Uthman ibn Affan et des mères des croyants.{cite:wikipedia-abdul-aleem-siddiqui-ar}
+Il mourut à Médine le 22 août 1954 et fut enterré à Jannat al-Baqi', où sont enterrés de nombreux membres de la famille et compagnons du prophète Muhammad.{cite:wikipedia-abdul-aleem-siddiqui-en} L'article arabe date sa mort au 22 Dhu al-Hijjah 1373 H et mentionne qu'il fut enterré à Al-Baqi' près de la tombe d'Uthman ibn Affan et des Mères des Croyants.{cite:wikipedia-abdul-aleem-siddiqui-ar}
 
 ## Références
 
-{{cite:wikipedia-abdul-aleem-siddiqui-en}} {{cite:wikipedia-abdul-aleem-siddiqui-ar}} {{cite:wikipedia-abdul-aleem-siddiqui-ur}} {{cite:wikidata-abdul-aleem-siddiqui}}
+{{cite:wikipedia-abdul-aleem-siddiqui-ar}} {{cite:wikipedia-abdul-aleem-siddiqui-en}} {{cite:wikipedia-abdul-aleem-siddiqui-ur}} {{cite:wikidata-abdul-aleem-siddiqui}}

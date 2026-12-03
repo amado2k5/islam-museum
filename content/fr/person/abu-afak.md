@@ -2,16 +2,12 @@
 id: person/abu-afak
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-person-02-b04
-  source: content/en/person/abu-afak.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/abu-afak.md}
 ---
 ## Vue d'ensemble
-Un homme des [[group/banu-amr-ibn-awf|Banu Amr ibn Awf]], puis des Banu Ubayda, qu'Ibn Ishaq ne nomme que par sa kunya. {cite:ibn-hisham-saqqa 4/284} Il dit que son hypocrisie « se montra » lorsqu'al-Harith ibn Suwayd ibn al-Samit fut tué, et qu'il composa des [[work/abu-afak-verses-against-the-prophet|vers]] où il évoque la fidélité des fils de Qayla à leurs engagements, et dit qu'un cavalier vint à eux et divisa leur assemblée. {cite:ibn-hisham-saqqa 4/285} Le Prophète dit : « Qui me débarrassera de ce méchant homme ? » [[person/salim-ibn-umayr|Salim ibn Umayr]] sortit et le tua ; voir [[event/killing-of-abu-afak|le récit et ses parallèles]]. {cite:ibn-hisham-saqqa 4/285} Dans les vers d'[[person/umama-al-muzayriyya|Umama al-Muzayriyya]], il est dit qu'il fut frappé à la fin de la nuit « dans son grand âge ». {cite:ibn-hisham-saqqa 4/285}
+Homme de [[group/banu-amr-ibn-awf|Bani Amr bin Awf]], puis de Banu Ubaydah, que seul Ibn Ishaq appelle « Al-Kuniyah ». {cite:ibn-hisham-saqqa 4/284} Il affirme que son hypocrisie « est devenue évidente » lorsqu'il a tué Al-Harith ibn Al-Suwaid ibn Al-Samit, et a écrit [[work/abu-afak-verses-against-the-prophet|Vers]] Il mentionne la loyauté des fils de Qila envers leurs alliances, et qu'un chevalier vint les voir et divisa leur réunion. {cite:ibn-hisham-saqqa 4/285} Le prophète dit : « Qui me sauvera de ce malin ? » [[person/salim-ibn-umayr|Salim bin Umair]] Je suis sorti et je l'ai tué ; tu vois [[event/killing-of-abu-afak|Récit et similitudes]]. {cite:ibn-hisham-saqqa 4/285} En vers [[person/umama-al-muzayriyya|Nation mozirienne]] On raconte qu'il a été poignardé à la fin de la nuit « dans sa vieillesse ». {cite:ibn-hisham-saqqa 4/285}
 
-## Caractères du récit
-- La qualification d'hypocrite vient des mots d'Ibn Ishaq, tandis que la qualification de « méchant » est attribuée au Prophète dans le récit ; le récit n'a pas de chaîne.
-- Son grand âge est déduit du vers d'Umama, et non d'une biographie de lui.
+## Signes romaniques
+- La description de l'hypocrite est dérivée des paroles d'Ibn Ishaq, tandis que la description du « mal » est attribuée au Prophète dans le rapport ; il n'y a pas de chaîne de narration.
+- Sa vieillesse est déduite de la poésie d'Umamah, et non de son autobiographie.

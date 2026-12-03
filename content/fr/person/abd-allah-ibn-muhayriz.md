@@ -2,26 +2,23 @@
 id: person/abd-allah-ibn-muhayriz
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-person-01
-  source: content/en/person/abd-allah-ibn-muhayriz.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/abd-allah-ibn-muhayriz.md}
 ---
 
 ## Résumé
-Abd Allah ibn Muhayriz al-Jumahi al-Qurashi de Syrie, à qui Damra donne la kunya Abu Muhayriz, a une notice dans le [[work/al-tarikh-al-kabir|al-Tarikh al-Kabir]] d'al-Bukhari : il entendit [[person/abu-mahdhura|Abu Mahdhura]] et [[person/abu-said-al-khudri|Abu Sa'id al-Khudri]], et [[person/muhammad-ibn-shihab-al-zuhri|al-Zuhri]], Muhammad ibn Yahya ibn Habban, [[person/makhul-al-dimashqi|Makhul]] et son fils Abd al-Rahman l'entendirent ; al-Hasan rapporta de Damra qu'il mourut sous le règne d'[[person/al-walid-ibn-abd-al-malik|al-Walid ibn Abd al-Malik]]. {cite:tarikh-kabir-hyderabad-3-1 p. 193}
+Abdullah ibn Muhairiz al-Jumahi al-Qurashi al-Shami, surnommé Damrah Abu Muhairiz, traduit par al-Bukhari dans «[[work/al-tarikh-al-kabir|La Grande Histoire]]» : Entendu [[person/abu-mahdhura|Aba Mahzoura]] و [[person/abu-said-al-khudri|Abu Saeed Al-Khudri]], et j'ai eu de ses nouvelles [[person/muhammad-ibn-shihab-al-zuhri|Syphilis]] Et Muhammad bin Yahya bin Hibban et [[person/makhul-al-dimashqi|Alcoolique]] et son fils Abd al-Rahman. Al-Hasan a dit à propos de Damrah : Il est mort dans l'État de [[person/al-walid-ibn-abd-al-malik|Al-Walid bin Abd al-Malik]]. {cite:tarikh-kabir-hyderabad-3-1 p. 193}
 
-## Orphelin sous la garde d'Abu Mahdhura
-Al-Bukhari rapporte par Ibn Jurayj d'Abd al-Aziz ibn Abd al-Malik qu'Ibn Muhayriz était orphelin sous la garde d'Abu Mahdhura lorsque celui-ci l'équipa pour la Syrie, et qu'il dit : mon oncle, je pars pour la Syrie et je crains qu'on ne m'interroge sur ton appel à la prière — parle-m'en donc. Les éditeurs notent qu'al-Nasa'i donne le hadith en entier par Hajjaj d'Ibn Jurayj. {cite:tarikh-kabir-hyderabad-3-1 p. 194}
+## Un orphelin sur les genoux de mon père est méfiant
+Al-Bukhari raconte par l'intermédiaire d'Ibn Jurayj d'Abdul Aziz ibn Abd al-Malik qu'Ibn Muhairiz était orphelin dans le Hajr d'Abu Mahdhura lorsqu'il le prépara pour le Levant. Il lui dit : « Oncle, je vais en Syrie et j'ai peur de te demander à propos de ton appel à la prière, alors informe-moi. » Les authentificateurs soulignent qu'al-Nasa'i a narré le hadith en entier à travers le Hajjaj d'Ibn Jurayj. {cite:tarikh-kabir-hyderabad-3-1 p. 194}
 
-## Le récit de Mu'adh et d'Umar
-Al-Bukhari donne aussi, par Makhul d'Ibn Muhayriz, un récit selon lequel [[person/muadh-ibn-jabal|Mu'adh]] annonça à [[person/umar-ibn-al-khattab|Umar]] une suite d'événements à venir : la prospérité de [[place/jerusalem|Jérusalem]] est la ruine de Yathrib, et la venue de la grande bataille est la conquête de [[place/constantinople|Constantinople]] ; puis Mu'adh frappa l'épaule d'Umar et dit : c'est vrai. {cite:tarikh-kabir-hyderabad-3-1 p. 193}
+## Les nouvelles de Muadh et Omar
+Al-Bukhari raconte également des extraits de Makhool, d'Ibn Muhairiz depuis [[person/muadh-ibn-jabal|Moaz]] qu'il l'a dit [[person/umar-ibn-al-khattab|Âge]] Mots dans la séquence des événements : Imran [[place/jerusalem|Jérusalem]] La destruction de Yathrib et la présence de l'épopée Fatah [[place/constantinople|Constantinople]] Puis Mu'adh frappa l'épaule d'Umar et dit : Il a rattrapé son retard. {cite:tarikh-kabir-hyderabad-3-1 p. 193}
 
-## Son renoncement dans al-Zuhd
-[[person/ahmad-ibn-hanbal|Ahmad ibn Hanbal]] réunit des récits sur lui dans al-Zuhd. Il entra dans la boutique d'un marchand d'étoffes pour acheter quelque chose, et un homme dit au vendeur : sais-tu qui est-ce ? C'est Ibn Muhayriz — et il se leva et dit : nous sommes venus acheter avec nos dirhams, non avec notre religion. {cite:zuhd-ahmad-dkim-1983 p. 460} Un homme lui tint compagnie à l'arrière-garde en territoire byzantin, et lorsque l'homme fut sur le point de le quitter, Ibn Muhayriz lui conseilla : si tu peux connaître sans être connu, fais-le ; si tu peux interroger sans être interrogé, fais-le ; et si tu peux aller vers les autres sans que les autres viennent vers toi, fais-le. {cite:zuhd-ahmad-dkim-1983 p. 468} {cite:zuhd-ahmad-dkim-1983 p. 469}
+## L'ascétisme dans le livre
+il collectionne [[person/ahmad-ibn-hanbal|Ahmad ibn Hanbal]] Dans « Al-Zuhd », il y a des rapports à son sujet, notamment qu'il est entré à Bazzaz pour acheter quelque chose, et qu'un homme a dit au vendeur : Reconnais-tu ça ? C'est Ibn Muhairiz. Il s'est levé et a dit : Nous sommes venus seulement pour acheter avec nos dirhams, pas avec notre religion. {cite:zuhd-ahmad-dkim-1983 p. 460} Un homme l'accompagna dans l'armée dans le pays des Romains. Quand cet homme voulut se séparer de lui, Ibn Muhairiz lui conseilla : Si tu peux savoir mais ne pas savoir, alors fais-le ; si tu demandes mais ne le fais pas ; si tu marches mais ne marches pas vers toi, fais-le. {cite:zuhd-ahmad-dkim-1983 p. 468} {cite:zuhd-ahmad-dkim-1983 p. 469}
 
-Parmi ses paroles rapportées là : qui marche devant son père a manqué à son devoir envers lui, à moins qu'il ne passe devant pour écarter de son chemin quelque chose de nuisible ; et qui appelle son père par son nom ou sa kunya a manqué à son devoir, à moins qu'il ne dise « père ». {cite:zuhd-ahmad-dkim-1983 p. 469} Il apportait à [[person/abd-al-malik-ibn-marwan|Abd al-Malik]] une lettre de conseil, la lui faisait lire et ne la lui laissait pas en main ; il se fâchait quand on le louait en face ; il disait : je préférerais avoir la lèpre sur la peau que porter un vêtement de soie ; et al-Awza'i rapporta de quelqu'un qui l'avait entendu que quiconque monte la garde une nuit dans le chemin de Dieu gagne un qirat pour chaque personne et chaque animal. {cite:zuhd-ahmad-dkim-1983 p. 469}
+Et d'après sa phrase : Quiconque marche devant son père a fait 'a'q' sauf pour enlever le mal de son chemin, et quiconque appelle son père par son nom ou kunya a fait 'a'q' sauf pour dire : 'Ô père.' {cite:zuhd-ahmad-dkim-1983 p. 469} Et il venait souvent [[person/abd-al-malik-ibn-marwan|Abd al-Malik]] Il le lui lisait avec des conseils sans le laisser dans sa main. Lorsqu'il était loué, il montrait de la colère. Il disait souvent : « Avoir une lèpre dans ma peau m'est plus aimé que de porter un vêtement de soie. » Al-Awza'i raconta, de ceux qui l'entendaient, que celui qui veille une nuit sur le chemin d'Allah aura de chaque personne et de chaque animal un carat. {cite:zuhd-ahmad-dkim-1983 p. 469}
 
-Ahmad rapporte qu'Abd al-Malik lui envoya une esclave, sur quoi il quitta sa maison et refusa d'y entrer ; lorsqu'on dit à Abd al-Malik qu'il avait chassé Ibn Muhayriz de sa propre demeure, il la fit chercher et la reprit. {cite:zuhd-ahmad-dkim-1983 p. 469} {cite:zuhd-ahmad-dkim-1983 p. 470} En campagne, la dépense qu'il préférait était le fourrage des montures. {cite:zuhd-ahmad-dkim-1983 p. 470}
+Ahmad raconte qu'Abd al-Malik lui envoya une esclave, mais qu'il quitta sa maison et n'entra pas. Lorsque l'on annonça à Abd al-Malik qu'il avait exilé Ibn Muhairiz de sa maison, il envoya un messager et la prit avec lui. {cite:zuhd-ahmad-dkim-1983 p. 469} {cite:zuhd-ahmad-dkim-1983 p. 470} Quand il partit à la guerre, le fourrage animal était son soutien préféré. {cite:zuhd-ahmad-dkim-1983 p. 470}
