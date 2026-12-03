@@ -2,29 +2,30 @@
 id: person/hussain-salafi
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/hussain-salafi.md}
 ---
-## Overview
-Hussain Salafi is a preacher who delivers his sermons and lectures in the Malayalam language through his official YouTube channel, whose description presents its content as "authentic Islamic content in the Malayalam language" by "Sheikh Hussain Salafi, a renowned Islamic scholar and educator". {cite:youtube-hussain-salafi}
+## Ringkasan
+Hussain Salafi adalah seorang pengkhotbah dan pengkhotbah yang menyampaikan khotbah dan kuliahnya dalam bahasa Malayalam melalui saluran YouTube resminya. Saluran ini menggambarkan kontennya sebagai "konten Islam otentik dalam bahasa Malayalam," yang disajikan oleh "Sheikh Hussain Salafi" sebagai "seorang ulama dan guru Islam terkenal." {cite:youtube-hussain-salafi}
 
-He preaches the Friday sermon at Masjid al-Aziz in Sharjah, United Arab Emirates, has recorded sermons at Masjid ur-Rahman in Sharjah as well, and has lectures recorded in the emirate of Ras Al Khaimah dating back to at least 2017. {cite:youtube-hussain-salafi} {cite:proelite-hussain-salafi}
+Ia menyampaikan khotbah setiap hari Jumat di Masjid Al Aziz di Sharjah, Uni Emirat Arab, dan telah merekam khotbah di Masjid Al Rahman di Sharjah juga, serta merekam kuliah di Emirat Ras Al Khaimah sejak setidaknya tahun 2017. {cite:youtube-hussain-salafi} {cite:proelite-hussain-salafi}
 
-His channel had about 301,000 subscribers as of October 2026, a platform figure that changes constantly. {cite:youtube-hussain-salafi}
+Jumlah pelanggan salurannya mencapai sekitar 301.000 menurut data platform pada Oktober 2026, angka yang terus berubah. {cite:youtube-hussain-salafi}
 
-## Career and work
-His output is built on weekly Friday sermons and lecture series, including a series explaining Riyad as-Salihin, lessons on Surat al-Kahf, and a series titled "Paraloka Viswasam" on belief in the hereafter, alongside short daily clips on worship and conduct. {cite:youtube-hussain-salafi}
+## Karier dan Karya
+Isinya dibangun dari khotbah Jumat mingguan dan pelajaran beruntun, termasuk seri yang menjelaskan 'Riyad al-Salihin,' pelajaran tentang Surah Al-Kahf, dan seri berjudul 'Praluka Viswasam,' yang membahas iman pada akhirat, bersama klip harian singkat tentang ibadah dan perilaku. {cite:youtube-hussain-salafi}
 
-The channel's oldest recordings date to about 2015 and include sermons and lectures delivered in Sharjah, Ras Al Khaimah and other places in the Emirates. {cite:youtube-hussain-salafi}
+Rekaman awal saluran ini berasal dari sekitar tahun 2015 dan mencakup pidato serta kuliah yang disampaikan di Sharjah, Ras Al Khaimah, dan lokasi lain di UEA. {cite:youtube-hussain-salafi}
 
-The organisers of the PROFeLITE 2026 professionals' conference presented him as a speaker in his capacity as "Khatheeb, Masjid Azeez, Sharjah", documenting his preaching role outside his own channel. {cite:proelite-hussain-salafi}
+Ia diperkenalkan oleh penyelenggara Konferensi Profesional 'Profile Light 2026' sebagai 'Pengkhotbah Masjid Al-Aziz, Sharjah,' yang mendokumentasikan pekerjaannya sebagai pengkhotbah dari luar salurannya. {cite:proelite-hussain-salafi}
 
-## Positions and criticism
-This section should be read as a presentation of different positions reported by the sources, not as a verdict of the museum on them.
+## Posisi dan Kritik
+Bagian ini harus dibaca sebagai presentasi situasi yang dikutip dalam sumber, bukan sebagai penilaian dari museum.
 
-His content is marked by argument within Kerala's Muslim landscape: the published titles of his lectures show exchanges with traditional bodies such as Samastha (the association of Ahl al-Sunna scholars of Kerala, in its successive generations) and criticism of practices he counts as innovations, such as some forms of Mawlid celebration and seeking help from saints — positions he presents as a call to unadulterated monotheism. {cite:youtube-hussain-salafi}
+Isinya menjadi pusat perdebatan dalam dunia Islam di Kerala: judul kuliah yang diterbitkannya menunjukkan respons bersama dengan badan tradisional seperti 'Samsta' (Asosiasi Ulama Sunni di seluruh Kerala lintas generasi), dan kritik terhadap praktik yang ia anggap sesat, seperti beberapa bentuk perayaan kelahiran dan mencari bantuan dari para wali—posisi yang ia sampaikan sebagai seruan untuk monoteisme yang tidak murni seperti yang ia sampaikan. {cite:youtube-hussain-salafi}
 
-His channel presents itself with keywords such as "SunniIslam", "AhleSunnahWalJamaah" and "Salafism"; these are self-descriptions of school and orientation, not independent attestation, and the museum therefore records no school for him. {cite:youtube-hussain-salafi}
+Saluran mereka sendiri menyajikan definisinya dengan istilah seperti "SunniIslam," "AhleSunnahWalJamaah," dan "Salafisme" dalam kata kuncinya, yang merupakan istilah yang mendefinisikan diri sendiri untuk sekolah dan arah yang tidak berarti sertifikasi independen, sehingga museum tidak mendaftarkan sekte apapun untuk hal tersebut. {cite:youtube-hussain-salafi}
 
-## References
-- The defined sources cited above, registered in `data/source/`.
-- Later translations and edits of this article need periodic review with clear update dates.
+## Referensi
+- Sumber-sumber yang disebutkan di atas, yang tercatat dalam `data/source/`.
+- Terjemahan dan penyuntingan selanjutnya dari artikel memerlukan tinjauan berkala dengan tanggal pembaruan yang jelas.

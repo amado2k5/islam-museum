@@ -2,12 +2,13 @@
 id: person/al-muhajir-ibn-abi-umayya
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-muhajir-ibn-abi-umayya.md}
 ---
 ## Overview
-Al-Muhajir ibn Abi Umayya ibn al-Mughira al-Makhzumi, a Companion and one of the Prophet's governors over Yemen, as al-Baladhuri mentions. The reports differ about his governorship. Some say the Prophet appointed him over Sana'a and he died while governing it. Others say that Abu Bakr appointed him. Hisham ibn al-Kalbi and al-Haytham ibn Adi say that the Prophet appointed him over Kinda and al-Sadaf. {cite:futuh-buldan-maarif-1407}
+Al-Muhajir ibn Abi Umayyah ibn al-Mughira al-Makhzumi, salah satu sahabat Nabi dan salah satu penguasa Yaman, seperti yang disebutkan oleh al-Balduri. Laporan mengenai pemerintahannya berbeda-beda. Beberapa mengatakan Nabi mengangkatnya sebagai pengganti Sana'a dan wafat selama masa pemerintahannya. Yang lain mengatakan Abu Bakr yang mengangkatnya. Hisham ibn al-Kalbi dan al-Haytham ibn 'Adi mengatakan Nabi mengangkatnya ke Kinda dan al-Duff. {cite:futuh-buldan-maarif-1407}
 
-## In the Ridda wars
-His name appears in Abu Bakr's letter among the commanders of the Ridda wars in Yemen. {cite:futuh-buldan-maarif-1407} The data record his role as governor of Sana'a when al-Aswad al-Ansi rose against him, within [[event/dispatch-of-sadaqa-collectors|the dispatch of the collectors of the alms]]. {cite:ibn-hisham-saqqa}
+## Dalam perang kepuasan
+Namanya muncul dalam surat Abu Bakr di antara para pemimpin perang Reza di Yaman. {cite:futuh-buldan-maarif-1407} Data tersebut mencatat perannya sebagai gubernur Sana'a ketika Singa Al-Ansi memberontak melawannya, di dalam [[event/dispatch-of-sadaqa-collectors|Mengirim pengumpul sedekah]]. {cite:ibn-hisham-saqqa}
 
-The date of his death is not set out here and needs an additional source.
+Tanggal kematiannya tidak disebutkan di sini dan memerlukan referensi tambahan.

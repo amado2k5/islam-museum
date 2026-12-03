@@ -2,10 +2,11 @@
 id: person/hibat-allah-ibn-makula
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/hibat-allah-ibn-makula.md}
 ---
 ## Overview
-Hibat Allah Ibn Makula, vizier many times to Jalal al-Dawla Abu Tahir, a memoriser of the Qur'an versed in poetry and chronicles; in Rabi' II 427 he was seized and handed to al-Murtada at Dar al-Malika, where he fell ill and was despaired of. {cite:muntazam-ibn-al-jawzi j.8 p.431,445}
+Hibat Allah ibn Makula, seorang wazir berkali-kali Jalal al-Dawla Abu Tahir, seorang hafal Al-Quran yang mahir dalam puisi dan catatan; dalam Rabi' al-Thani 427 H, ia ditangkap dan dikirim ke al-Murtada di istana ratu, di mana ia jatuh sakit dan kehilangan harapan bagi mereka. {cite:muntazam-ibn-al-jawzi j.8 p.431,445}
 
-## His brother's defence
-The caliph corresponded about his brother the chief qadi Abu 'Abdallah Ibn Makula, who defended and protected him, while the Turks' situation nearly reached the point of handing him over or an irreparable breach — until the caliph wrote to the hajib, "the matter has gone too far in casting off our watchfulness and dropping our dignity"; and Hibat was strangled in Jumada II 429. {cite:muntazam-ibn-al-jawzi j.8 p.431,445}
+## Pembelaan saudaranya
+Khalifah berkorespondensi dengan saudaranya, hakim tertinggi Abu Abdullah ibn Makula, yang membela dan melindunginya, sementara situasi orang Turki hampir mencapai titik penyerahan atau kehancuran yang tak dapat diperbaiki — hingga khalifah menulis kepada al-Hajib: "Masalah ini telah melampaui batas dengan meninggalkan kewaspadaan kami dan kehilangan martabat kami"; dan Hibat dicekik dalam Jumada al-Thani tahun 429. {cite:muntazam-ibn-al-jawzi j.8 p.431,445}

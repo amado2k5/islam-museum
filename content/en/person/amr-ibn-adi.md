@@ -2,14 +2,15 @@
 id: person/amr-ibn-adi
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/amr-ibn-adi.md}
 ---
 
-## Summary
-Amr ibn Adi ibn Nasr al-Lakhmi was the first of the Lakhmid kings over [[place/al-hira|al-Hira]]. He governed it after the death of [[person/jadhima-al-abrash|Jadhima]], in the reign of Kisra Sabur ibn Ardashir {cite:mubarakpuri-raheeq p. 26} {cite:muhadarat-tarikh-al-umam-al-islamiyya 1/29-32}.
+## Ringkasan
+Amr ibn Adi ibn Nasr al-Khami adalah raja pertama Lakhmi. [[place/al-hira|Kebingungan]]. Pemerintahannya setelah kematian [[person/jadhima-al-abrash|Jadima]], selama masa pemerintahan Khosrow Sabour ibn Ardashir {cite:mubarakpuri-raheeq p. 26} {cite:muhadarat-tarikh-al-umam-al-islamiyya 1/29-32}.
 
-## His house
-Nasr ibn Rabi'a, his grandfather, was the father of the Mundhir kings of al-Hira among the Lakhm, from the clans of [[group/kahlan|Kahlan]] that migrated from Yemen {cite:mubarakpuri-raheeq p. 17}. Lakhmid kings then succeeded one another over al-Hira until the time of Qubadh ibn Firuz {cite:mubarakpuri-raheeq p. 26}. See [[polity/lakhmid-kingdom|the Lakhmid kingdom of al-Hira]].
+## rumahnya
+Nasr ibn Rabi'ah, kakeknya, adalah ayah dari para raja Al-Mandir di Al-Hirah, di antara Kakhm, dari klan-klan tersebut [[group/kahlan|Kahlan]] Mereka yang bermigrasi dari Yaman {cite:mubarakpuri-raheeq p. 17}. Kemudian raja-raja Lakhmid saling menggantikan di Al-Hirah hingga masa Qubad ibn Fairuz {cite:mubarakpuri-raheeq p. 26}. lihat [[polity/lakhmid-kingdom|Kerajaan Al-Hirah Al-Lukma]].
 
 ## For young visitors
-Amr ibn Adi was the first king of the house of Lakhm in al-Hira. From his line, the Arab kings who ruled for Persia succeeded one another for centuries.
+Amr ibn Adi adalah raja pertama Betlehem di Al-Hirah. Dari garis keturunannya, ia menggantikan raja-raja Arab yang memerintah Persia selama berabad-abad.

@@ -2,16 +2,17 @@
 id: person/ali-ibn-muhammad-al-ashmuni
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ali-ibn-muhammad-al-ashmuni.md}
 ---
 ## Overview
-Ali ibn Muhammad ibn Isa ibn Yusuf al-Ashmuni al-Qahiri, a Shafi'i jurist of Cairo. {cite:mawsuat-a3lam-ulama-adaba}
+Ali ibn Muhammad ibn Isa ibn Yusuf al-Ashmuni al-Qahiri adalah seorang ahli hukum Shafi'i di Kairo. {cite:mawsuat-a3lam-ulama-adaba}
 
-## His learning
-The "Encyclopaedia of Notable Scholars and Men of Letters" says that he memorised al-Nawawi's "al-Minhaj", al-Subki's "Jam' al-Jawami'", and Ibn Malik's "al-Khulasa al-Alfiyya". He took from a number of the shaykhs of his age. {cite:mawsuat-a3lam-ulama-adaba}
+## Ajari dia
+"Ensiklopedia Cendekiawan Terkemuka dan Orang-Orang Cendeki" menyatakan bahwa ia menghafal "Al-Minhaj" karya Al-Nawawi, "Jami' Al-Jawami" karya Al-Subki, dan "Al-Khalsaa Al-Aliyyah" karya Ibn Malik. Ia terinspirasi oleh beberapa sheikh pada zamannya. {cite:mawsuat-a3lam-ulama-adaba}
 
-## His dates
-The encyclopaedia estimates his birth around 1435 CE and his death around 1524 CE. {cite:mawsuat-a3lam-ulama-adaba}
+## Penunjukannya
+Ensiklopedia memperkirakan kelahirannya sekitar tahun 1435 M dan kematiannya sekitar tahun 1524 M. {cite:mawsuat-a3lam-ulama-adaba}
 
-## Notes for researchers
-- The encyclopaedia is a secondary reference and the dates are approximate; they need an additional source.
+## Catatan untuk Peneliti
+- Ensiklopedia ini merupakan referensi sekunder dan tanggalnya bersifat perkiraan; sumber tambahan diperlukan.

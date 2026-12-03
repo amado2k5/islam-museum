@@ -2,15 +2,16 @@
 id: person/maryam-amir
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/maryam-amir.md}
 ---
 # Maryam Amir
 
-## Summary
-Maryam Amir (full name Maryam Amirebrahimi) is an American educator, lecturer and hafiza, the creator of Qariah: The Women Quran Reciters App, which gathers recitations by women from around the world. Her lectures circulate through her own YouTube channel, @themaryamamir. {cite:youtube-themaryamamir} {cite:mcceastbay-maryam-amir-bio} {cite:uspto-qariah-trademark}
+## Ringkasan
+Maryam Amir (nama lengkap Maryam Amir Ebrahimi) adalah seorang guru, dosen, dan penghafal Al-Qur'an asal Amerika, serta pencipta aplikasi "Qari'ah," yang mengumpulkan pembacaan dari para pembaca Al-Qur'an perempuan dari seluruh dunia. Kuliahnya disiarkan di saluran YouTube-nya. {cite:youtube-themaryamamir} {cite:mcceastbay-maryam-amir-bio} {cite:uspto-qariah-trademark}
 
-## Education
-Amir received her master's in Education from UCLA, where her research concerned mentorship rooted in Critical Race Theory for urban high school students of colour; she also holds a bachelor's in Child and Adolescent Development from San Jose State University and a second bachelor's in Islamic Studies from Al-Azhar University. She memorised the Quran and spent some fifteen years studying in Egypt and researching Quranic exegesis, Islamic jurisprudence, Prophetic narrations and women's rights within Islamic law. {cite:mcceastbay-maryam-amir-bio}
+## Pendidikannya
+Amir meraih gelar Magister Pendidikan dari University of California, Los Angeles, dengan fokus pada dampak konseling terhadap siswa sekolah menengah. Ia meraih gelar sarjana perkembangan anak dan remaja dari San Jose State University serta gelar sarjana kedua dalam studi Islam dari Al-Azhar University. Ia menghafal Al-Quran dan menghabiskan sekitar lima belas tahun belajar di Mesir, meneliti tafsir, jurisprudensi, hadis nabi, dan hak-hak perempuan dalam Syariah. {cite:mcceastbay-maryam-amir-bio}
 
-## Work
-She created Qariah, a free app on Google Play and the Apple stores that collects women Quran reciters, whose absence from the usual platforms she had felt in her own memorisation; the QARIAH trademark is registered under her full name. She hosts the Quran Champions series on Islam Channel, has taught with institutes including SWISS, Hikmah and AlMaghrib, and has been interviewed by the BBC, NPR and CBS. She lectures internationally — including Jerusalem, Mecca, Medina, Stockholm, London and Toronto — on spiritual connection, identity and women's studies, and holds a second-degree black belt in Tae Kwon Do. {cite:mcceastbay-maryam-amir-bio} {cite:uspto-qariah-trademark}
+## Karya-karyanya
+Dia menciptakan aplikasi gratis "Qari'ah" di Google dan Apple stores, yang mengumpulkan para pembaca Al-Qur'an perempuan setelah menyadari suara mereka menghilang dari platform biasa saat menghafal. Dia membawakan serial "Quran Heroes" di Islam Channel, belajar di institusi seperti Swiss, Hikma, dan Maroko, serta diwawancarai oleh BBC, National Public Radio, dan CBS. Dia memberikan kuliah internasional tentang topik terkait koneksi spiritual, identitas, studi perempuan, dan memegang sabuk hitam tingkat dua dalam taekwondo. {cite:mcceastbay-maryam-amir-bio} {cite:uspto-qariah-trademark}

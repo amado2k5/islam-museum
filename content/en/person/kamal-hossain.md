@@ -2,19 +2,20 @@
 id: person/kamal-hossain
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/kamal-hossain.md}
 ---
-## Summary
-Kamal Hossain (born 20 April 1937) is a Bangladeshi jurist and politician, a principal drafter of the Constitution of Bangladesh of 1972 and widely styled the father of that constitution. He served as law minister (1972–1973) and foreign minister (1973–1975) in the first governments of independent Bangladesh, later founded the Gano Forum party, and led the Jatiya Oikya Front opposition coalition into the 2018 election. He retired from active politics in October 2023 and remains his party's emeritus president. {cite:wikipedia-kamal-hossain-en}
+## Ringkasan
+Kamal Hussain (lahir 20 April 1937) adalah seorang pengacara dan politisi Bangladesh, salah satu penyusun Konstitusi Bangladesh 1972 yang paling menonjol, sampai-sampai dijuluki Bapak Konstitusi. Ia menjabat sebagai Menteri Hukum (1972–1973) dan kemudian Menteri Luar Negeri (1973–1975) dalam pemerintahan independen pertama Bangladesh. Ia kemudian mendirikan partai Ganu Forum, memimpin koalisi oposisi United Patriotic Front dalam pemilihan 2018, pensiun dari politik praktis pada Oktober 2023, dan tetap menjadi presiden kehormatan partainya. {cite:wikipedia-kamal-hossain-en}
 
-## Early life and education
-Hossain was born at Calcutta on 20 April 1937. His family claimed descent from Ali, and his father, Ahmed Hossain, was an early Bengali Muslim physician in Calcutta. The family moved to Dhaka in 1949, after Partition. He studied law at Oxford, where he later taught constitutional and international law at Queen's College (1957–1959), and he also taught at the University of Dhaka (1962–1967). {cite:wikipedia-kamal-hossain-en}
+## Masa kecil dan pendidikannya
+Hussain lahir di Calcutta pada 20 April 1937. Keluarganya menelusuri garis keturunan ke Ali, dan ayahnya, Ahmed Hussain, adalah salah satu dokter Muslim Bengali pertama di Calcutta. Keluarga tersebut pindah ke Dhaka pada tahun 1949 setelah pemisahan. Ia belajar hukum di Oxford dan kemudian mempelajari hukum konstitusi dan internasional di Queen's College (1957–1959), serta di University of Dhaka (1962–1967). {cite:wikipedia-kamal-hossain-en}
 
-## Independence and the constitution
-A close associate of Sheikh Mujibur Rahman, Hossain was elected to the Pakistan National Assembly in 1970 and became a leading negotiator of the Awami League during the crisis of 1971. After independence he chaired the committee that drafted Bangladesh's first constitution, adopted in 1972, and served as the country's first law minister and then as foreign minister, representing the new state abroad in its first years. {cite:wikipedia-kamal-hossain-en}
+## Kemerdekaan dan Konstitusi
+Hussain dekat dengan Sheikh Mujibur Rahman, terpilih sebagai anggota Majelis Nasional Pakistan pada tahun 1970, dan merupakan salah satu negosiator paling menonjol Awami League selama krisis tahun 1971. Setelah kemerdekaan, ia memimpin komite yang merancang konstitusi pertama Bangladesh, yang diadopsi pada tahun 1972, dan memegang kementerian hukum pertama negara itu, kemudian menteri luar negeri, mewakili negara baru di luar negeri pada tahun-tahun awalnya. {cite:wikipedia-kamal-hossain-en}
 
-## Later career
-After the upheavals of 1975 Hossain returned to law, building one of Dhaka's leading chambers and arguing major constitutional cases, while remaining a public voice on constitutionalism. In 1992 he founded the Gano Forum. In 2018, at eighty-one, he fronted the Jatiya Oikya Front, an opposition alliance that brought together parties across the spectrum against the ruling Awami League. Press coverage of that campaign habitually described him as an icon of secular democracy and the conscience of the nation. {cite:wikipedia-kamal-hossain-en} {cite:wikipedia-kamal-hossain-ar}
+## Karier selanjutnya
+Setelah kerusuhan tahun 1975, Hussain kembali ke dunia hukum, mendirikan salah satu kantor terbesar di Dhaka, menangani kasus konstitusional besar, dan tetap menjadi suara publik dalam masalah konstitusional. Pada tahun 1992, ia mendirikan partai Forum Gano. Pada tahun 2018, di usia delapan puluh satu tahun, ia memimpin United National Front, aliansi oposisi yang mempertemukan partai-partai dari berbagai partai melawan Liga Awami yang berkuasa. Ia membela Abdul Hamid Khan Bhashani di pengadilan dalam kasus yang memerintahkan kehadirannya di pengadilan. {cite:wikipedia-kamal-hossain-en} {cite:wikipedia-kamal-hossain-ar}
 
-## Retirement
-In October 2023 Hossain stepped back from active politics and was elected emeritus president of the Gano Forum. He married Hameeda Hossain in 1963; his daughters include the civil-rights lawyer Sara Hossain. He is a living person, and this entry records only well-sourced public facts. {cite:wikipedia-kamal-hossain-en}
+## Pensiun
+Pada Oktober 2023, Hussein menjauh dari politik praktis dan terpilih sebagai presiden kehormatan Gano Forum. Ia menikah dengan Hamida Hussein pada tahun 1963, dan salah satu putrinya adalah pengacara hak asasi manusia Sarah Hussein. Ia adalah orang yang masih hidup, sehingga entri ini hanya dapat dibuktikan oleh fakta umum yang terdokumentasi. {cite:wikipedia-kamal-hossain-en}

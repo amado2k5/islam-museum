@@ -2,8 +2,9 @@
 id: person/ibn-abi-al-ahwas-al-husayn
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibn-abi-al-ahwas-al-husayn.md}
 ---
 
-## Overview
-Al-Husayn ibn Abd al-Aziz ibn Muhammad ibn Abi al-Ahwas al-Qurashi al-Fihri, known as Ibn al-Nazir. A reciter, Qur'an commentator, transmitter of hadith and scholar of Arabic. He was born in Jaén in 603 AH (1206 CE), settled in Granada, and died in 699 AH (1299 CE). {cite:mawsuat-a3lam-ulama-adaba p.350}
+## Ringkasan
+Al-Husayn ibn Abd al-Aziz ibn Muhammad ibn Abi al-Ahwas al-Qurashi al-Fihri, dikenal sebagai Ibn al-Nazir. Seorang pembaca, penafsir, ulama hadis, dan ulama bahasa Arab. Ia lahir di Bidjian (603 H / 1206 M), menetap di Granada, dan meninggal pada 699 H (1299 M). {cite:mawsuat-a3lam-ulama-adaba p.350}

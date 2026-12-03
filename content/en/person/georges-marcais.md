@@ -2,20 +2,14 @@
 id: person/georges-marcais
 lang: en
 source_lang: ar
-translators: ["Claude Code (OCR-harvest worker I), claude-opus-5-5"]
-status:
-  review: published
-provenance:
-  generated_by: "Claude Code (OCR-harvest worker I)"
-  model: claude-opus-5-5
-  run: ocr-harvest-2026-11-04
-  source: "source/marcais-poteries-faiences-bougie-1916 scan pp. 1, 6, 9, 10, 30"
-  translator_of: content/ar/person/georges-marcais.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/georges-marcais.md}
 ---
-## Summary
-Georges Marçais wrote *Les poteries et faïences de Bougie* (Constantine 1916), part III of his series *Contribution à l'étude de la céramique musulmane*. {cite:marcais-poteries-faiences-bougie-1916 p. 1} In it he refers to his earlier study of the pottery and faience of the Qal'a of the Banu Hammad and to his book *Les Arabes en Berbérie*. {cite:marcais-poteries-faiences-bougie-1916 p. 6} {cite:marcais-poteries-faiences-bougie-1916 p. 10} {cite:marcais-poteries-faiences-bougie-1916 p. 30}
+## Ringkasan
+Georges Marcé adalah penulis 'Tembikar dan Keramik Bejaia' (Constantine, 1916), bagian ketiga dari seri 'Kontribusi untuk Studi Keramik Islam.' {cite:marcais-poteries-faiences-bougie-1916 p. 1} Dalam buku itu, ia merujuk pada studi sebelumnya tentang tembikar dan keramik Kastil Bani Hammad, serta bukunya 'The Arabs in the Land of the Berbers.' {cite:marcais-poteries-faiences-bougie-1916 p. 6} {cite:marcais-poteries-faiences-bougie-1916 p. 10} {cite:marcais-poteries-faiences-bougie-1916 p. 30}
 
-## Method
-- He contrasts Bougie with the Qal'a of the Banu Hammad: the Qal'a's pottery is securely dated because the town was born, grew and lost its importance in less than a century and never rose again, whereas Bougie was a port held by many masters and always in contact with the Mediterranean, so its fragments come from varied origins. {cite:marcais-poteries-faiences-bougie-1916 p. 9} {cite:marcais-poteries-faiences-bougie-1916 p. 10}
-- He therefore does not apply his Qal'a method but studies each group separately by form, technique and decoration, compares it with foreign ceramics, and presents his hypotheses as hypotheses. {cite:marcais-poteries-faiences-bougie-1916 p. 10}
-- He calls for methodical excavations in the town. {cite:marcais-poteries-faiences-bougie-1916 p. 9}
+## Metodologi
+- Perbandingan dibuat antara Bejaia dan benteng Beni Hammad: Keramik benteng ini jelas sudah usang karena kota ini berasal, tumbuh, dan kehilangan pentingnya dalam waktu kurang dari satu abad dan belum hancur. Adapun Bejaia, ini adalah pelabuhan yang telah dikunjungi oleh banyak pihak secara berturut-turut dan selalu terhubung dengan Laut Mediterania, sehingga reruntuhannya berasal dari berbagai asal. {cite:marcais-poteries-faiences-bougie-1916 p. 9} {cite:marcais-poteries-faiences-bougie-1916 p. 10}
+- Oleh karena itu, ia tidak mengikuti metodenya sendiri di kastil; sebaliknya, ia mempelajari setiap kelompok secara terpisah beserta bentuk, teknik, dan dekorasinya, membandingkannya dengan keramik asing, dan menyajikan hipotesisnya sebagai hipotesis. {cite:marcais-poteries-faiences-bougie-1916 p. 10}
+- Undang-undang ini menyerukan penggalian sistematis di kota. {cite:marcais-poteries-faiences-bougie-1916 p. 9}

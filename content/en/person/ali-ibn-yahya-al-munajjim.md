@@ -2,15 +2,16 @@
 id: person/ali-ibn-yahya-al-munajjim
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ali-ibn-yahya-al-munajjim.md}
 ---
 ## Overview
-Ali ibn Yahya al-Munajjim, of the Banu al-Munajjim. Al-Mas'udi relates a report that Ali himself told. {cite:muruj-al-dhahab p.521-522}
+Ali ibn Yahya al-Munjajjim dari Banu al-Munjajm. Al-Mas'udi menceritakan sebuah narasi yang diceritakan oleh Ali sendiri. {cite:muruj-al-dhahab p.521-522}
 
-## His story with al-Muntasir
-Al-Muntasir saw him sad about an estate he wanted to buy, whose price he had no money for, which was thirty thousand dirhams less ten. The caliph signalled to his servant, who went to his house with a mule carrying two bags, and the price was paid. Al-Muntasir never wrote a letter against him until death separated them. {cite:muruj-al-dhahab p.521-522}
+## Kisahnya bersama Al-Muntasir
+Al-Muntasir melihat bahwa ia sedih atas sebuah properti yang ingin dibeli, tetapi ia tidak memiliki uang untuk itu, yaitu tiga puluh ribu dirham dikurangi sepuluh. Khalifah menunjuk kepada pelayannya, yang pulang dengan seekor keledai membawa dua tas dan membayar harga tersebut. Al-Muntasir tidak menulis surat terhadapnya sampai kematian memisahkan mereka. {cite:muruj-al-dhahab p.521-522}
 
-Ali said: "I have never seen anyone more generous in deeds without boasting than him." {cite:muruj-al-dhahab p.521-522}
+Ali berkata, "Saya belum pernah melihat orang yang lebih murah hati dalam pekerjaan tanpa membanggakannya." {cite:muruj-al-dhahab p.521-522}
 
-## Notes for researchers
-- The report comes from "Muruj al-Dhahab" alone and needs an additional source.
+## Catatan untuk Peneliti
+- Laporan ini hanya diterbitkan oleh "Muruj Al-Dhahab" dan memerlukan sumber tambahan.

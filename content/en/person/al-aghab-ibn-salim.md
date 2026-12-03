@@ -2,12 +2,13 @@
 id: person/al-aghab-ibn-salim
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-aghab-ibn-salim.md}
 ---
 ## Overview
-Al-Aghlab ibn Salim from the people of Marw al-Rudh, who came from Khurasan with the Abbasid black-clad supporters, according to al-Baladhuri. Al-Hadi appointed him over the Maghrib. {cite:futuh-buldan-maarif-1407 p.326}
+Al-Aghlab ibn Sulaym was from Marw al-Rawd, who came from Khurasan with the supporters of the Abbasids, according to al-Baldari. Al-Hadi appointed him over Morocco. {cite:futuh-buldan-maarif-1407 p.326}
 
-## His killing
-Hurayth, from the frontier army of Tunis, besieged him in Kairouan. He went out to fight him. An arrow struck him in the battle and he fell dead while his companions did not know of his wound, so he was called "al-Aghlab the martyr". {cite:futuh-buldan-maarif-1407 p.326}
+## Murder
+He was besieged by Horaith, from the Tunisian border army, in Kairouan. He went out to fight him. He was struck by an arrow in battle and fell dead while his comrades were unaware of his wound, so he was called "the martyred Uglab." {cite:futuh-buldan-maarif-1407 p.326}
 
-His death was in the governorship of al-Hadi, around 786 CE; the Gregorian date is derived. For details, see [[event/death-of-al-aghab|the killing of al-Aghlab]].
+His death occurred during al-Hadi's rule around 786 AD; Gregorian history was derived. For details, see [[event/death-of-al-aghab|Killing the Occupants]].

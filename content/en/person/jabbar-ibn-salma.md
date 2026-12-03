@@ -2,10 +2,10 @@
 id: person/jabbar-ibn-salma
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/jabbar-ibn-salma.md}
 ---
+## Ringkasan
+Jabbar bin Salma bin Malik bin Ja'far Al-Amiri, dari Banu Amir ([[group/banu-amir-ibn-sasaa|Banu Amir bin Sa'sa'ah]]). [eos]Ibn Ishaq named him one of the leaders of the three delegations of Banu Amir to the Prophet in the year 9 AH, along with [[person/amir-ibn-al-tufayl|Amer bin Al-Tufail]] و [[person/arbad-ibn-qays|Irbid ibn Qais]]. {cite:ibn-hisham-saqqa}
 
-## Overview
-Jabbar ibn Salma ibn Malik ibn Ja'far al-Amiri, of the Banu Amir ([[group/banu-amir-ibn-sasaa|Banu Amir ibn Sa'sa'a]]). Ibn Ishaq names him as one of the three chiefs of the delegation of the Banu Amir to the Prophet in 9 AH, together with [[person/amir-ibn-al-tufayl|Amir ibn al-Tufayl]] and [[person/arbad-ibn-qays|Arbad ibn Qays]]. {cite:ibn-hisham-saqqa}
-
-The book does not give him a role in [[event/assassination-attempt-of-amir-and-arbad|the plot of Amir and Arbad]], nor any report after it. {cite:ibn-hisham-saqqa}
+Buku ini tidak disebutkan memiliki peran dalam [[event/assassination-attempt-of-amir-and-arbad|Konspirasi Amer dan Irbid]] Dan tidak ada kabar setelah itu. {cite:ibn-hisham-saqqa}

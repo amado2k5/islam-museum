@@ -2,11 +2,12 @@
 id: person/musaddad-ibn-musarhad
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/musaddad-ibn-musarhad.md}
 ---
 
 ## Overview
-Musaddad ibn Musarhad wrote to the imam Ahmad ibn Hanbal asking him to write to him the Sunna of the Messenger of God, when the matter of the trial over saying that the Qur'an was created and what people disagreed on had become unclear to him. {cite:madkhal-ibn-badran-turki p.52}
+Mus'ad ibn Musarrhad menulis kepada Imam Ahmad ibn Hanbal, meminta agar ia menulis Sunnah Rasulullah untuknya, pada saat subjek ujian menjadi klaim bahwa Al-Qur'an diciptakan dan orang-orang tidak sepakat tentang hal itu masih belum jelas. {cite:madkhal-ibn-badran-turki p.52}
 
-## Ahmad's reply
-Ahmad, when the letter arrived, said that he wept, and that its bearer claimed he had spent great wealth on knowledge and yet did not find his way to the Sunna of the Messenger of God. {cite:madkhal-ibn-badran-turki p.52} Ahmad wrote him a letter counselling him to fear God, to keep to the Sunna and the community, and ordering him not to prefer anything to the Qur'an. {cite:madkhal-ibn-badran-turki p.53}
+## Ahmed menjawab
+Ketika pesan itu tiba, Ahmed mengatakan ia menangis, dan pembawanya mengklaim telah menghabiskan banyak kekayaan untuk ilmu pengetahuan, namun ia belum menemukan jalan menuju Sunnah Rasulullah. {cite:madkhal-ibn-badran-turki p.52} Ahmad menulis surat kepadanya yang menasihatinya untuk takut kepada Tuhan, mematuhi Sunnah dan komunitas, serta mengajarkannya agar tidak mengutamakan apa pun daripada Al-Qur'an. {cite:madkhal-ibn-badran-turki p.53}

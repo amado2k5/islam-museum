@@ -1,12 +1,13 @@
 ---
 id: person/azar
 lang: en
-source_lang: en
-translators: ["Claude Code (claude-haiku-5-5)"]
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/azar.md}
 ---
 
-## The name in the Qur'an
-Azar is the commonly accepted name of Abraham's father. The verse in question (Qur'an 6:74) has Abraham say to his father "Azar": "Dost thou take idols as gods?", and so Azar is taken as a proper name in apposition to "father". Some commentators, aware that the father's name was Terah, explained Azar as an exclamation of disgust, an abusive epithet, or the name of an idol. The majority held that it is the name of Abraham's father, either a second name for Terah, as Israel was for Jacob, or a title. It is in any case recognised as a foreign word and listed among the mu'arrabat of the Qur'an. {cite:encyclopaedia-of-islam-2 vol. 1 p. 859}
+## Nama dalam Al-Qur'an
+Azar adalah nama yang umum diterima untuk ayah Abraham. Dalam ayat terkait (Al-An'am 74), Abraham berkata kepada ayahnya 'Azar': Apakah kamu menganggap berhala sebagai dewa? Azar diperlakukan sebagai nama khusus, bukan kata 'ayah.' Beberapa komentator, mengetahui bahwa nama ayah adalah Terah, menafsirkan Azar sebagai seruan atau deskripsi kesalahan, atau nama sebuah berhala. Pendapat yang berlaku adalah bahwa itu adalah nama ayah saya Abraham, entah nama kedua untuk Terah, karena Israel adalah gelar Yakub, atau gelar. Bagaimanapun, itu adalah kata asing dan nama yang telah diarabadikan dalam Al-Qur'an. {cite:encyclopaedia-of-islam-2 vol. 1 p. 859}
 
-## Its probable origin
-There is little doubt that it is a deformation of the Hebrew Eleazar, the name of Abraham's faithful servant in the Genesis story, which, as the story came to Muhammad, was mistaken for the name of his father. {cite:encyclopaedia-of-islam-2 vol. 1 p. 859}
+## Kemungkinan Asal-usulnya
+Tidak diragukan lagi bahwa ini adalah penyimpangan dari kata Ibrani 'Lazarus,' nama hamba setia Abraham dalam kisah Kejadian, yang sampai kepada Muhammad dan bingung tentang nama ayahnya. {cite:encyclopaedia-of-islam-2 vol. 1 p. 859}

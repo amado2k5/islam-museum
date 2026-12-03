@@ -2,32 +2,33 @@
 id: person/hussein-mwinyi
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/hussein-mwinyi.md}
 ---
 
-# Hussein Mwinyi
+# Hussein Mweini
 
-Hussein Ali Mwinyi is a Tanzanian politician and physician who has been the eighth president of Zanzibar since 3 November 2020, after winning the 2020 Zanzibar election. He is the son of Ali Hassan Mwinyi, the former president of Tanzania. {cite:wikipedia-hussein-mwinyi-en} {cite:wikidata-hussein-mwinyi}
+Hussein Ali Mweni adalah seorang politisi dan dokter Tanzania, dan ia telah menjadi presiden kedelapan Zanzibar sejak 3 November 2020, setelah memenangkan pemilihan Zanzibar 2020. Ia adalah putra Ali Hassan Mweni, mantan presiden Tanzania. {cite:wikipedia-hussein-mwinyi-en} {cite:wikidata-hussein-mwinyi}
 
-## Early life and career
+## Kehidupan Awal dan Karier
 
-Mwinyi was born on 23 December 1966 on Unguja, Zanzibar. {cite:wikipedia-hussein-mwinyi-en} {cite:wikipedia-hussein-mwinyi-ar} He trained as a physician, taking a medical degree at Marmara University and a PhD at Hammersmith Hospital, and practised at Muhimbili Hospital (1993–1995) and at Hubert Kairuki Memorial University (1998–2000). {cite:wikipedia-hussein-mwinyi-en}
+Moini lahir pada 23 Desember 1966 di Unguja, Zanzibar. {cite:wikipedia-hussein-mwinyi-en} {cite:wikipedia-hussein-mwinyi-ar} Ia menempuh pendidikan sebagai dokter, meraih gelar kedokteran dari Universitas Marmara dan gelar doktor dari Rumah Sakit Hammersmith, serta bekerja di Rumah Sakit Mohimbili (1993–1995) dan Universitas Memorial Hubert Kairoki (1998–2000). {cite:wikipedia-hussein-mwinyi-en}
 
-He entered parliament for Mkuranga in 2000 and moved to the Kwahani seat in 2005, holding it until 2020. In government he was deputy minister of health (2000–2005), minister of state for union affairs (2006–2008), minister of defence and national service (2008–2012 and again 2014–2020), and minister of health and social welfare between those defence terms (2012–2014). {cite:wikipedia-hussein-mwinyi-en}
+Ia masuk parlemen untuk Makuranga pada tahun 2000, kemudian pindah ke daerah pemilihan Kohani pada tahun 2005, di mana ia tetap hingga 2020. Ia menjabat sebagai Wakil Menteri Kesehatan (2000–2005), Menteri Negara untuk Urusan Persatuan (2006–2008), Menteri Pertahanan dan Dinas Nasional (2008–2012 dan kembali 2014–2020), serta Menteri Kesehatan dan Kesejahteraan Sosial antara dua masa jabatannya di Pertahanan (2012–2014). {cite:wikipedia-hussein-mwinyi-en}
 
-## Presidency
+## Kepresidenan
 
-Mwinyi joined the race for the Zanzibar presidency in June 2020 and won the CCM nomination with 78.65 percent of the National Executive Committee vote. In the general election of 28 October 2020 he defeated fourteen candidates with 76.27 percent of the vote. The opposition candidate Seif Sharif Hamad attempted to organise protests against the result and was arrested, and the United States government described the simultaneous Tanzanian election as carrying "credible allegations" of fabricated results; the Zanzibar Electoral Commission said the Zanzibar poll had been carried out peacefully. {cite:wikipedia-hussein-mwinyi-en} {cite:wikipedia-hussein-mwinyi-ar}
+Mweni mengikuti pemilihan presiden Zanzibar pada Juni 2020 dan memenangkan nominasi Partai Revolusioner (CCM) dengan 78,65 persen suara dari Komite Eksekutif Nasional. Dalam pemilihan umum tanggal 28 Oktober 2020, ia mengalahkan empat belas kandidat dengan 76,27 persen suara. Kandidat oposisi Saif Sharif Hamad mencoba mengorganisir protes menentang hasil tersebut namun ditangkap, dan pemerintah AS menggambarkan pemilihan simultan di Tanzania sebagai didasarkan pada "tuduhan kredibel" penipuan, sementara Komisi Pemilihan Zanzibar mengatakan pemungutan suara di Zanzibar berlangsung damai. {cite:wikipedia-hussein-mwinyi-en} {cite:wikipedia-hussein-mwinyi-ar}
 
-On the campaign trail Mwinyi promised a crackdown on corruption, saying crooked public servants should be extremely intimidated. Under his administration the Zanzibar Anti-corruption and Economic Crimes Authority prosecuted 289 cases, and he was noted as the first president of Zanzibar to visit the authority's office since its establishment in 2012. {cite:wikipedia-hussein-mwinyi-en}
+Mwinyi berjanji dalam kampanyenya untuk memerangi korupsi, mengatakan bahwa karyawan korup harus sangat takut. Selama masa jabatannya, Otoritas Anti-Korupsi dan Kejahatan Ekonomi Zanzibar menangani 289 kasus, dan dicatat bahwa ia adalah presiden Zanzibar pertama yang mengunjungi kantor pusat Otoritas sejak didirikan pada 2012. {cite:wikipedia-hussein-mwinyi-en}
 
-For development he created Zanzibar's first Ministry of Blue Economy and Fisheries, and in January 2022 the government allocated 149 billion Tanzanian shillings to the blue economy; his administration also expanded trading permits to thousands of small businesses. {cite:wikipedia-hussein-mwinyi-en} He was the first African head of state to join the UN's HeForShe alliance and was named the HeForShe 2021 Champion by UN Women Tanzania; in his first year he removed the possibility of bail for all sexual offences. {cite:wikipedia-hussein-mwinyi-en}
+Dalam pengembangan, ia mendirikan Kementerian Ekonomi Biru dan Perikanan pertama di Zanzibar, dan pada Januari 2022, pemerintah mengalokasikan 149 miliar shilling Tanzania untuk ekonomi biru, serta pemerintahannya memperluas izin perdagangan untuk ribuan usaha kecil. {cite:wikipedia-hussein-mwinyi-en} Ia adalah kepala negara Afrika pertama yang bergabung dengan koalisi 'He for She' Perserikatan Bangsa-Bangsa, dan dinobatkan sebagai juara 'He for She' tahun 2021 oleh UN Women di Tanzania, dan pada tahun pertamanya, ia menghapus kemungkinan jaminan untuk semua kejahatan pelecehan seksual. {cite:wikipedia-hussein-mwinyi-en}
 
-## Note on the record
+## Catatan tentang Dokumentasi
 
-No source names a religious school for Mwinyi. Wikidata gives his religion as Islam with no branch — a single structured value — and no article text states his religion: the English, Arabic and Urdu articles carry only category filings (Tanzanian Muslims), and the Urdu stub derives from the English article. {cite:wikidata-hussein-mwinyi} {cite:wikipedia-hussein-mwinyi-en} {cite:wikipedia-hussein-mwinyi-ar} {cite:wikipedia-hussein-mwinyi-ur} His faith is therefore recorded as unknown, as his father's is.
+Tidak ada sumber yang menyebutkan sekolah agama untuk Mweni. Wikidata menyebutkan agamanya Islam tanpa cabang—satu nilai struktural—dan tidak menyebutkan teks apapun dari artikel agamanya: artikel dalam bahasa Inggris, Arab, dan Urdu hanya memuat kategori (Muslim Tanzania), dan artikel singkat dalam bahasa Urdu berasal dari artikel bahasa Inggris. {cite:wikidata-hussein-mwinyi} {cite:wikipedia-hussein-mwinyi-en} {cite:wikipedia-hussein-mwinyi-ar} {cite:wikipedia-hussein-mwinyi-ur} Oleh karena itu, agamanya dicatat secara anonim, begitu juga dengan ayahnya.
 
-His predecessor as president of Zanzibar, Ali Mohamed Shein, has no record in the museum, so no succession relation is written; the relations written are his parentage — he is the son of Ali Hassan Mwinyi, whose record exists — and his birth on Unguja. {cite:wikipedia-hussein-mwinyi-en} {cite:wikidata-hussein-mwinyi}
+Pendahulunya dalam jabatan presiden Zanzibar, Ali Muhammad Shin, tidak terdokumentasi di museum, sehingga tidak ada hubungan suksesi yang tercatat; dua hubungan tertulis tersebut adalah garis keturunannya — ia adalah putra Ali Hassan Mweni, yang dokumentasinya masih ada — dan kelahirannya di Ongwaja. {cite:wikipedia-hussein-mwinyi-en} {cite:wikidata-hussein-mwinyi}
 
 ## Sources
 

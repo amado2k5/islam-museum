@@ -2,20 +2,21 @@
 id: person/metin-gurak
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/metin-gurak.md}
 ---
 
 ## Summary
 
-Metin Gürak (born 1960) is a Turkish general who served as the 31st Chief of the General Staff from August 2023 to August 2025 {cite:wikipedia-metin-gurak-en} {cite:wikipedia-metin-gurak-ar}.
+Metin Gürak (lahir 1960) adalah seorang komandan militer Turki yang menjabat sebagai Kepala Staf Umum dari 31 Agustus 2023 hingga Agustus 2025. {cite:wikipedia-metin-gurak-en} {cite:wikipedia-metin-gurak-ar}.
 
-## Life
+## Kehidupannya
 
-Gürak was born on 20 August 1960 in Kızıltepe, Mardin, into a Turkmen family that had emigrated from Mosul {cite:wikipedia-metin-gurak-en} {cite:wikipedia-metin-gurak-tr}. He graduated from the Turkish Military Academy in 1981, the Artillery and Missile School in 1982 and the Army Aviation School in 1985, qualifying as an army aviator, and completed the staff officer course in 1990 {cite:wikipedia-metin-gurak-en} {cite:wikipedia-metin-gurak-ar}.
+Gurak lahir pada 20 Agustus 1960 di Kızıltepe, Mardin, dari keluarga Turkmen yang telah bermigrasi dari Mosul {cite:wikipedia-metin-gurak-en} {cite:wikipedia-metin-gurak-tr}. Ia lulus dari Akademi Militer Turki pada tahun 1981, Sekolah Artileri dan Rudal pada tahun 1982, dan Sekolah Penerbangan Angkatan Darat pada tahun 1985, menjadi pilot darat, dan menyelesaikan Kursus Perwira Staf pada tahun 1990. {cite:wikipedia-metin-gurak-en} {cite:wikipedia-metin-gurak-ar}.
 
-## Work
+## Karya-karyanya
 
-Gürak served as deputy military attaché in Egypt (1993-1995), held headquarters posts, and as a brigadier general commanded the 2nd Armored Brigade and then the General Staff's communication department, giving the armed forces' weekly briefings during the Ergenekon and Sledgehammer trials {cite:wikipedia-metin-gurak-en} {cite:wikipedia-metin-gurak-ar}. Promoted major general in 2010, he was dean of the Military Academy and commanded army aviation; as lieutenant general he commanded the 4th Corps and the Training and Doctrine Command and was chief of staff of the Land Forces, then deputy chief of the General Staff (2018-2020) {cite:wikipedia-metin-gurak-en}. On the night of the 15 July 2016 coup attempt he acted on orders to halt tank movements and ground army aircraft {cite:wikipedia-metin-gurak-ar}. Promoted general in 2020, he commanded the Second Army until 16 August 2023, when he succeeded Yaşar Güler as the 31st Chief of the General Staff, a post he held until August 2025 {cite:wikipedia-metin-gurak-en} {cite:wikipedia-metin-gurak-ar}. No text read for this record names a faith for Gürak himself, so his faith is recorded as unknown {cite:wikipedia-metin-gurak-en} {cite:wikipedia-metin-gurak-tr} {cite:wikipedia-metin-gurak-ar} {cite:wikidata-metin-gurak}.
+Gurak menjabat sebagai Asisten Atase Militer di Mesir (1993–1995) dan memegang posisi kepemimpinan, memimpin dengan pangkat Brigadir Jenderal Brigade Lapis Baja Kedua dan kemudian Departemen Komunikasi di Staf Umum, memberikan pengarahan mingguan kepada angkatan bersenjata selama persidangan Ergenecon dan Operasi Hammer {cite:wikipedia-metin-gurak-en} {cite:wikipedia-metin-gurak-ar}. Ia dipromosikan menjadi Mayor Jenderal pada tahun 2010, menjadi Dekan Akademi Militer dan Komandan Penerbangan Angkatan Darat; dengan pangkat Letnan Jenderal, ia memimpin Korps Keempat, Komando Pelatihan dan Doktrin, serta Kepala Staf Pasukan Darat, kemudian Wakil Kepala Staf Umum (2018–2020) {cite:wikipedia-metin-gurak-en}. Pada malam upaya kudeta 15 Juli 2016, perintah dilaksanakan untuk menghentikan pergerakan tank dan mencegah pesawat angkatan darat lepas landas {cite:wikipedia-metin-gurak-ar}. Ia dipromosikan menjadi Letnan Jenderal pada tahun 2020 dan memimpin Angkatan Darat Kedua hingga 16 Agustus 2023, ketika ia menggantikan Yachar Güler sebagai Kepala Staf Umum ke-31, dan tetap menjabat hingga Agustus 2025 {cite:wikipedia-metin-gurak-en} {cite:wikipedia-metin-gurak-ar}. Tidak ada teks yang dibaca dari catatan ini yang menyebut Görürak sendiri sebagai agama, sehingga catatan agamanya tidak diketahui {cite:wikipedia-metin-gurak-en} {cite:wikipedia-metin-gurak-tr} {cite:wikipedia-metin-gurak-ar} {cite:wikidata-metin-gurak}.
 
 ## Sources
 

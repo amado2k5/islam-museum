@@ -2,11 +2,12 @@
 id: person/mustafa-al-ghalayini
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/mustafa-al-ghalayini.md}
 ---
-## Overview
-Mustafa ibn Muhammad Salim al-Ghalayini was a poet and one of the preaching littérateurs, a member of the Arab Academy of Damascus, born and died at Beirut in 1364 AH (1944 CE). He studied there and in Egypt, and in 1320 AH became a pupil of Shaykh Muhammad 'Abduh. {cite:al-aalam v.7 p.244}
+## Ringkasan
+Mustafa bin Muhammad Salim Al-Ghalayini: Penyair, salah satu orator, dan anggota Akademi Ilmiah Arab. Ia lahir dan meninggal di Beirut pada tahun 1364 H (1944 M). Ia belajar di sana dan di Mesir, serta belajar di bawah Sheikh Muhammad Abduh pada tahun 1320 H. {cite:al-aalam v.7 p.244}
 
-Under the Ottoman constitution he published the magazine al-Nibras in Beirut for two years, taught Arabic at the Sultaniyya school for four, and was appointed preacher to the Ottoman Fourth Army in the First World War, marching with it from Damascus across the desert to the Suez Canal by Ismailiyya and witnessing the battle and the rout. After the war he volunteered in the Arab army at Damascus; arrested on a charge of complicity in the killing of As'ad Bey, the interior director, in 1922, he was released and went to Transjordan, where its amir Sharif Abd Allah charged him with teaching his two sons. He then returned to Beirut, was made head of its Islamic council and shari'a judge until his death. {cite:al-aalam v.7 p.244}
+Ia menerbitkan majalah "Al-Nibras" di Beirut selama dua tahun ketika konstitusi Ottoman dibentuk, bekerja sebagai guru bahasa Arab di Sekolah Kesultanan selama empat tahun, dan diangkat sebagai orator untuk Tentara Ottoman Keempat selama Perang Umum Pertama, menemaninya dari Damaskus ke Terusan Suez dan menghadiri pertempuran. Setelah perang, ia menjadi sukarelawan untuk Tentara Arab Damaskus dan ditangkap atas tuduhan terlibat dalam pembunuhan As'ad Bey, Direktur Dalam Negeri pada tahun 1922. Ia dibebaskan dan kemudian dipindahkan ke timur Yordania, di mana pangerannya, Sharif Abdullah, mempercayakannya untuk mendidik kedua putranya. Ia kemudian kembali ke Beirut, di mana ia diangkat sebagai presiden Dewan Islam dan hakim Syariah hingga wafat. {cite:al-aalam v.7 p.244}
 
-His books include Nazarat fi-l-Lugha wa-l-Adab; 'Idhat al-Nashi'in; Lubab al-Khiyar fi Sirat al-Nabi al-Mukhtar, abridged from his Khiyar al-Maqul fi Sirat al-Rasul; and al-Islam Ruh al-Madaniyya answering Cromer. {cite:al-aalam v.7 p.244}
+Di antara bukunya adalah "Views on Language and Literature," "Sermon for the Young," dan "The Essence of Choice in the Biography of the Chosen Prophet," yang ia ringkas dari bukunya "The Choice of Speech in the Biography of the Prophet," dan "Islam: The Spirit of Medination," sebagai tanggapan kepada Cromer. {cite:al-aalam v.7 p.244}

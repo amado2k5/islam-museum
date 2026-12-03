@@ -2,15 +2,16 @@
 id: person/jinan-yousef
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/jinan-yousef.md}
 ---
-# Jinan Yousef
+# Jinan Youssef
 
-## Summary
-Jinan Yousef is a writer and teacher whose work centres on the names of Allah. She is a Senior Fellow at the Yaqeen Institute for Islamic Research, where her page lists seventeen articles, papers and programme episodes, and she teaches and writes on connecting to Allah through knowing Him by His names. {cite:yaqeen-jinan-yousef} {cite:theretreat-jinan-yousef}
+## Ringkasan
+Janan Youssef adalah seorang penulis dan guru yang karyanya berpusat pada Nama-nama Indah Allah. Dia adalah peneliti senior di Yaqeen Institute for Islamic Research, di mana halamannya mencakup tujuh belas artikel, makalah, dan seminarnya, serta dia mengajar dan menulis tentang menghubungkan dengan Allah melalui pengetahuan-Nya tentang nama-Nya. {cite:yaqeen-jinan-yousef} {cite:theretreat-jinan-yousef}
 
-## Background
-She is a graduate of law from the London School of Economics and Political Science (LSE) and UC Berkeley, with a special emphasis on international law, and holds a PhD. She studied at Cambridge Islamic College and currently studies tafsir and hadith at Al-Salam Institute. {cite:salamoccasions-99-names-journal} {cite:theretreat-jinan-yousef}
+## Masa kecilnya
+Ia lulus dari bidang hukum dari London School of Economics and Political Science dan University of California, Berkeley, dengan spesialisasi hukum internasional, dan meraih gelar doktor. Ia belajar di Cambridge Islamic College dan saat ini mengajar Tafsir dan Hadis di Institute for Peace. {cite:salamoccasions-99-names-journal} {cite:theretreat-jinan-yousef}
 
-## Writing and teaching
-She has been an author for over a decade. Her books are Reflecting on the Names of Allah (Al-Buruj Press, 2020) and the 99 Names of Allah guided journal (Towards Faith, 3rd edition 2023), a memorisation and reflection journal built around the names. She is a course instructor for Al Buruj Press, teaches classes on the names of Allah for SWISS online, and is a lecturer and writer for Tawasaw Institute. She has also led women's retreats, including a July 2025 sisters' Umrah retreat and a weekend intensive on the names of Allah in Jeddah. {cite:theretreat-jinan-yousef} {cite:salamoccasions-99-names-journal} {cite:yaqeen-jinan-yousef}
+## Menulis dan mengajar
+Ia telah menulis selama lebih dari satu dekade. Buku-bukunya meliputi 'Meditasi tentang Nama-nama Allah' (Dar Al Burouj, 2020) dan buku catatan berpemandu 'The Beautiful Names of Allah' (edisi ketiga, 2023), sebuah buku catatan untuk menghafal dan merenungkan Nama-nama tersebut. Ia adalah guru kursus di Dar Al Burouj, mengajar pelajaran tentang Nama-nama Allah untuk Suez Institute secara daring, dan merupakan dosen serta penulis di Tawaswa Institute. Ia juga memimpin perjalanan perempuan, termasuk perjalanan Umrah untuk saudari pada Juli 2025 dan kursus intensif tentang Nama-nama Allah di Jeddah. {cite:theretreat-jinan-yousef} {cite:salamoccasions-99-names-journal} {cite:yaqeen-jinan-yousef}

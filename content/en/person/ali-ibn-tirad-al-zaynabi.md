@@ -2,10 +2,11 @@
 id: person/ali-ibn-tirad-al-zaynabi
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ali-ibn-tirad-al-zaynabi.md}
 ---
-## Summary
-The great vizier Abu'l-Qasim 'Ali b. Tirad al-Zaynabi; vizier to al-Mustarshid and al-Muqtafi, who heard hadith from his uncle Abu Nasr al-Zaynabi and Abu'l-Qasim Ibn al-Basri — a majestic, noble front of complete eminence, profound, keen of sight, possessed of judgement, cunning and daring. {cite:shadharat-dhahab p. 597}
+## Ringkasan
+Menteri besar Abu al-Qasim Ali ibn Tirad al-Zainabi; menteri pembimbing dan pengikut, yang mendengar hadits dari pamannya Abu Nasr al-Zaynabi dan Abu al-Qasim ibn al-Basri — sebuah perbatasan yang megah dan mulia dengan sosok penuh, mendalam, peka, bijaksana, cerdas, dan berani. {cite:shadharat-dhahab p. 597}
 
-## The investiture and the fall
-He bore the burdens of al-Muqtafi's bay'a and the deposition of al-Rashid in a single day, at which people marvelled; when al-Muqtafi turned on him and resolved to seize him, he took refuge in Sultan Mas'ud's palace, then escaped, kept to his house and devoted himself to worship and good works until he died in Ramadan 538. {cite:shadharat-dhahab p. 597}
+## Pemasangan dan Musim Gugur
+Ia memikul beban menjual Al-Muqtafi dan menggulingkan Al-Rashid dalam satu hari, yang menyenangkan rakyat; ketika Al-Muqtafi berbalik melawannya dan memutuskan untuk menangkapnya, ia berlindung di istana Sultan Mas'ud, lalu melarikan diri, tinggal di rumah, mendedikasikan diri untuk beribadah dan melakukan perbuatan benar hingga ia wafat pada Ramadan 538. {cite:shadharat-dhahab p. 597}

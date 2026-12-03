@@ -2,12 +2,12 @@
 id: person/muhammad-al-jazuli-al-sumalali
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/muhammad-al-jazuli-al-sumalali.md}
 ---
+## Ringkasan
+Abu Abdullah Muhammad ibn Abd al-Rahman al-Jazuli al-Samlali berasal dari Pegunungan Sous di Maroko, dan ia adalah penulis 'Dala'il al-Khayrat' yang terkenal karena mengirimkan berkah kepada Nabi. {cite:mawsuat-a3lam-ulama-adaba p.272}
 
-## Overview
-Abu Abdallah Muhammad ibn Abd al-Rahman al-Jazuli al-Sumalali, from the Sus mountains of Morocco, author of the well-known *Dala'il al-Khayrat* (Guides to Goodness) on prayers upon the Prophet. {cite:mawsuat-a3lam-ulama-adaba p.272}
+Ia meninggal pada tahun 870 H (sekitar tahun 1465 M). Ensiklopedia mengklasifikasikannya di antara para Sufi dan ulama, dengan menyebutkan gelar wali. {cite:mawsuat-a3lam-ulama-adaba p.272}
 
-He died in 870 AH (around 1465 CE). The encyclopaedia classes him among the Sufis and the scholars, and attributes to him the quality of sainthood. {cite:mawsuat-a3lam-ulama-adaba p.272}
-
-His year of birth and the details of his life are not recorded in the museum's data, and need an additional source.
+Tahun kelahiran dan rincian biografinya tidak tercatat dalam data museum dan memerlukan sumber tambahan.

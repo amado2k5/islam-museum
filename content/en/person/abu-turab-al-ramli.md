@@ -2,12 +2,12 @@
 id: person/abu-turab-al-ramli
 lang: en
 source_lang: ar
-translators: ["Claude Code, claude-fable-5-2, translation"]
-status: { review: draft }
-provenance: { generated_by: "Claude Code", model: claude-fable-5-2, run: microsd-books-b74, source: "حلية الأولياء (دار الكتب العلمية 1988) 10/164-165" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/abu-turab-al-ramli.md}
 ---
 ## Summary
-Abu Turab al-Ramli. [[person/abu-nuaym-al-asbahani-ahmad|Abu Nu'aym]] gives him a notice in the tenth volume of [[work/hilyat-al-awliya|Hilyat al-Awliya]], printed number 539, sequence 540, on pages 164 and 165. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/164} {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/165}
+Abu Turab Al-Ramli. He translates [[person/abu-nuaym-al-asbahani-ahmad|Abu Naeem]] In the tenth part of "[[work/hilyat-al-awliya|The ornament of the saints]]» (Printed biography 539) on pages 164 and 165, sequenced 540. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/164} {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/165}
 
-## The kite and the roast in Ramla
-Muhammad ibn al-Husayn relates from Abd Allah ibn Muhammad al-Razi that Abu Turab al-Ramli left Mecca one year and told his companions: you take the main road, and I will take the road to Tabuk. They said: the heat is severe. He said: it must be so; but when you enter Ramla, stay with my friend. They entered Ramla and stayed with him; he roasted four pieces of meat for them, and when they were set before them a kite came and took one piece. They said: it was not our provision; and they ate the rest. Two days later Abu Turab came out of the desert, and they asked whether he had found anything on the road. He said: no, except one day a kite threw down a piece of hot roast. They said: we have eaten from it, for it was from us; the kite took it from our table. Abu Turab said: thus was the truth. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/165}
+## The Kitten and the Sand
+Muhammad ibn al-Husayn narrates from Abdullah ibn Muhammad al-Razi that he heard that Abu Turab al-Ramli left Mecca a year ago, so he said to his companions: Take the road you by the road until I take the road to Tabuk. They said: The heat is intense. He said: It is necessary, but when you enter Ramla, stay at so-and-so a friend of mine. They entered Ramla and stayed with him, and he grilled four pieces of meat for them. When it was placed before them, the swift came and took a piece of it. They said: It was not our livelihood, so we ate the rest. After two days, Abu Turab left the al-Mafazzah, and they asked: Did you find anything on the road? He said: No, except for a day like this when a kite threw a hot grilled piece of meat. They said to him: We have fed from it, for it is from our side the kite took it. Abu Turab said: That is the truth. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/165}

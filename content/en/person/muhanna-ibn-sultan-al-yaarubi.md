@@ -2,13 +2,14 @@
 id: person/muhanna-ibn-sultan-al-yaarubi
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/muhanna-ibn-sultan-al-yaarubi.md}
 ---
 ## Overview
-Muhanna ibn Sultan ibn Majid ibn Mubarak ibn Bil'arab (Bil'arab is also called Abu al-Arab), of the Ya'rubi line, was the sixth of the Ya'rubi imams of Oman. Al-Zirikli gives his death as 1133 AH, 1720 CE, and no year of birth {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 316}.
+Muhanna bin Sultan bin Majid bin Mubarak bin Belarabi (juga disebut Abu al-Arab), dari garis keturunan Yarubi, adalah imam Yarubi keenam di Oman. Al-Zarkali meninggal pada tahun 1133 H, 1720 M, tanpa mengetahui tahun kelahirannya {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 316}.
 
-## His imamate
-He was given the oath of allegiance at the fort of al-Hazm after the death of Sultan ibn Sayf; al-Zirikli names 1131 AH at this point, and says the people lived in security in his days {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 316}.
+## Negaranya
+Ia bersumpah setia di Benteng Al-Hazim setelah kematian Sultan bin Saif; Al-Zarkali menyebutkan tahun 1131 H pada masa itu, dan mengatakan bahwa orang-orang hidup aman pada masa kehidupannya {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 316}.
 
-## The revolt of Ya'rub ibn Bil'arab
-Ya'rub ibn Bil'arab ibn Sultan rose against him, calling for the imamate of Sayf ibn Sultan ibn Sayf, whose death al-Zirikli dates to 1155 AH. Muhanna did not hold his ground, and Ya'rub seized him and killed him {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 316}.
+## Pemberontakan Yaqub ibn Belarbi
+Yaqub ibn Balarabi ibn Sultan memberontak melawannya dan menyerukan imamat Saif ibn Sultan ibn Saif, yang telah meninggal di al-Zarkali pada tahun 1155 H. Al-Muhanna tidak mampu bertahan di posisinya, sehingga Yaqub menangkap dan membunuhnya {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 316}.

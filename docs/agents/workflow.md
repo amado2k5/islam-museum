@@ -34,6 +34,15 @@ _Origin: founder decision of 11 October 2026 that several sessions work in paral
 - Never lower a validation rule, skip a test, delete a failing check or add a guard (`if (!x) continue`) that hides bad data. Fix the data, or write a request (`docs/requests/<lane>-<topic>.md`) for a schema or script change: do not edit `schema/` or `scripts/` outside the lane that owns them.
 - Never chain checks and a push with `;`. Use `&&`: `npm run validate && npm test && git push ...`. A failing test must stop the push.
 
+### Reserved file names (founder instruction of the laptop lane, 3 Dec 2026)
+
+Windows refuses a file named after a device, with or without an extension, so `data/place/nul.yaml` and the seven `content/<lang>/place/nul.md` files broke every plain Windows checkout. The rule, in every path of the repository:
+
+- no CON, PRN, AUX, NUL, COM0-COM9, LPT0-LPT9 (also COM and LPT with a superscript digit), in any case, as a folder or as the base name before any extension;
+- no `< > : " | ? * \` or control character; no name ending in a dot or a space; no path over 240 characters or name over 255 bytes; no `.DS_Store` or `._*`; no two names in one folder that differ only by case or Unicode normalisation.
+
+How it is held: `npm run validate` runs `scripts/check-filenames.ts` over `git ls-files` (it never reads a file); the pre-commit hook (`.githooks/pre-commit`, active after `git config core.hooksPath .githooks`) runs it with `--staged`; `scripts/research/land_train.py` refuses a packet with an offending path (`--paths`) and `scripts/research/pr_land.py` stops before the push (`git diff --name-only origin/main...HEAD`). When a real-world name is reserved, build the id with `safe_slug()` (`scripts/research/safe_slug.py`, mirrored in `scripts/lib/safe-slug.ts`): a reserved slug gets a qualifier (`nul` becomes `nul-lamta` when you supply it, `con` becomes `con-x` by default) and the plain id stays in the entity's `aliases`. The site turns every alias into a redirect (`docs/site/README.md`), so the old URL keeps working; an alias is only text inside the file, never a file name.
+
 ## 4. Commit and push often
 
 Work can be lost if an agent runs out of credit or time, so push small validated commits frequently (after about every 10 entities and at the end of every batch). Since 22 October 2026 `main` accepts pull requests only: a repository ruleset ("main: pull requests only") blocks direct pushes, force-pushes and branch deletion, with no bypass for anyone. You open the pull request and merge it yourself; no review is required. The sequence, every time:

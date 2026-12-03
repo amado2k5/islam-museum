@@ -2,11 +2,12 @@
 id: person/ibn-al-ahmar-ismail-ibn-yusuf
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibn-al-ahmar-ismail-ibn-yusuf.md}
 ---
 
-## Overview
-Isma'il ibn Yusuf ibn Muhammad al-Nasri, an Andalusian man of letters and historian from the Banu Nasr of Granada. He lived after leaving Granada with his father, first in Bejaia and then in [[place/fez|Fez]]. {cite:mawsuat-a3lam-ulama-adaba p.335-337}
+## Ringkasan
+Ismail ibn Yusuf ibn Muhammad al-Nasri, seorang penulis dan sejarawan Andalusia dari Banu Nasr di Granada. Setelah meninggalkannya, ia tinggal bersama ayahnya di Bejaia dan kemudian di [[place/fez|Fez]]. {cite:mawsuat-a3lam-ulama-adaba p.335-337}
 
-## Dates
-The encyclopaedia gives his birth as around 1324 CE and his death as 807 AH (1404 CE). {cite:mawsuat-a3lam-ulama-adaba p.335-337} These two dates come from one source, so they need an additional source.
+## Sejarahnya
+Ensiklopedia menyebutkan kelahirannya sekitar tahun 1324 M dan kematiannya pada tahun 807 H (1404 M). {cite:mawsuat-a3lam-ulama-adaba p.335-337} Kedua tanggal berasal dari sumber yang sama, dan diperlukan sumber tambahan.

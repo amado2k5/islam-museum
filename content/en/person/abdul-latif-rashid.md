@@ -2,24 +2,25 @@
 id: person/abdul-latif-rashid
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/abdul-latif-rashid.md}
 ---
-# Abdul Latif Rashid
+# Abd al-Latif Rashid
 
-Abdul Latif Jamal Rashid (born 10 August 1944), also known by the Kurdish name Letif Reshid, is an Iraqi Kurdish politician who served as the ninth president of Iraq, from October 2022 to April 2026, in succession to Barham Salih. {cite:wikipedia-abdul-latif-rashid-en} {cite:wikipedia-abdul-latif-rashid-ar}
+Abdul Latif Jamal Rashid (born August 10, 1944), known in Kurdish as 'Latif Rashid' (Latif Rashid), is an Iraqi Kurdish politician who served as President of the Republic of Iraq from October 9, 2022, to April 2026, succeeding Barham Salih. {cite:wikipedia-abdul-latif-rashid-ar} {cite:wikipedia-abdul-latif-rashid-en}
 
-## Early life and career
-Rashid was born in Sulaymaniyah in the Kingdom of Iraq and studied engineering in the United Kingdom, at the University of Liverpool and the University of Manchester; he is a chartered engineer and a fellow of the Institution of Civil Engineers. He worked as a senior project manager for the UN Food and Agriculture Organization in Yemen and Saudi Arabia and as a freelance consultant on irrigation and drainage. He began his political career in the 1960s in the Kurdistan Democratic Party, later became a leading figure of the Patriotic Union of Kurdistan (PUK), its representative and spokesman in the United Kingdom from 1986, and in 1992 was elected vice president of the Iraqi National Congress. He is married to Shanaz Ibrahim Ahmed, daughter of the poet Ibrahim Ahmed, and is a brother-in-law of Jalal Talabani. {cite:wikipedia-abdul-latif-rashid-en} {cite:wikipedia-abdul-latif-rashid-ur}
+## His Early Life and Career
+Rashid was born in Sulaymaniyah, Iraq, and studied engineering in Britain at the Universities of Manchester and Liverpool; he is a certified civil engineer and a fellow of the Institute of Civil Engineers. He worked as a senior project manager for the Food and Agriculture Organization of the United Nations in Yemen and Saudi Arabia, and as a consultant on irrigation and drainage projects. He began his political career in the 1960s in the Kurdistan Democratic Party, then became one of the leaders of the Patriotic Union of Kurdistan and its representative and spokesperson in Britain from 1986, and was elected deputy president of the Iraqi National Congress in 1992. He is married to Shanaz Ibrahim Ahmed, daughter of the poet Ibrahim Ahmed, and son-in-law of Jalal Talabani. {cite:wikipedia-abdul-latif-rashid-en} {cite:wikipedia-abdul-latif-rashid-ur}
 
-## Minister and adviser
-From September 2003 to December 2010 Rashid was Minister of Water Resources through the interim, transitional and elected governments, responsible for irrigation, water supply, hydropower, flood control and marsh restoration. From 2010 he served as a senior adviser to the president. {cite:wikipedia-abdul-latif-rashid-en}
+## The Minister and the Advisor
+Rachid held the Ministry of Water Resources from September 2003 to December 2010 in successive transitional and elected governments, responsible for irrigation, water supply, hydropower, flood control, and marsh restoration. From 2010, he served as a senior advisor to the president. {cite:wikipedia-abdul-latif-rashid-en}
 
 ## Presidency
-Under Iraq's power-sharing convention, by which a Kurd is elected president, Rashid was elected on 13 October 2022 and took office on 17 October, replacing Barham Salih after a two-round parliamentary vote, and at once appointed Mohammed Shia' Al Sudani as prime minister-designate, ending a year of deadlock. In January 2025 he sued the prime minister and the finance minister to compel the uninterrupted payment of Kurdistan Region civil servants' salaries. His term ended in April 2026, when Nizar Amidi succeeded him; the English and Arabic articles differ by a day on the term's start and end dates. {cite:wikipedia-abdul-latif-rashid-en} {cite:wikipedia-abdul-latif-rashid-ar}
+According to Iraqi political custom, which requires electing a Kurdish as president, Rashid was elected on October 13, 2022, and assumed office on October 17, succeeding Barham Salih after two rounds of parliamentary voting, and immediately appointed Mohammed Shia' Al Sudani as acting president, ending a year of deadlock. In January 2025, he filed a lawsuit against the Prime Minister and the Minister of Finance to compel the government to pay the salaries of Kurdistan Region employees without interruption. His term ended in April 2026 when he was succeeded by Nizar Amidi; the English and Arabic articles differ by one day at the beginning and end. {cite:wikipedia-abdul-latif-rashid-en} {cite:wikipedia-abdul-latif-rashid-ar}
 
 ## Religion
-His faith is recorded as unknown. The Arabic article's infobox gives his religion as Islam of the Sunni tradition and Wikidata carries the same single value, but these are one source family; the articles' Sunni category filings do not count, and no article text names his school. {cite:wikipedia-abdul-latif-rashid-ar} {cite:wikidata-abdul-latif-rashid}
+Records his religion as unknown. The Arabic article infobox gives the field of religion as "Islam, Ahl al-Sunnah wal-Jama'ah" and it carries the same Sunni Wikidata entry, which are a single source family; article categories under Sunni Iraqi Muslims are not counted, and no article text names its sect. {cite:wikipedia-abdul-latif-rashid-ar} {cite:wikidata-abdul-latif-rashid}
 
-## Sources
-- The defined source entities cited above, recorded in `data/source/`.
-- Revisions of this article must be dated, and must name the source that changed each fact.
+## References
+- The sources cited above, which are recorded in `data/source/`.
+- Subsequent translations and edits of the article require periodic review with clear update dates.

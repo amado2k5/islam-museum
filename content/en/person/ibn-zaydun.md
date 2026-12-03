@@ -2,14 +2,15 @@
 id: person/ibn-zaydun
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibn-zaydun.md}
 ---
 
 ## Overview
-Abu al-Walid Ahmad ibn Abdallah Ibn Zaydun al-Andalusi al-Makhzumi, a poet and one of the notables of Córdoba. {cite:nafh-tib-maqqari p.209-210}
+Abu al-Walid Ahmad ibn Abdullah ibn Zaydun al-Andalusi al-Makhzumi, adalah seorang penyair dan salah satu tokoh terkemuka di Cordoba. {cite:nafh-tib-maqqari p.209-210}
 
-## Wallada, daughter of al-Mustakfi
-Al-Maqqari says that he loved [[person/wallada-bint-al-mustakfi|Wallada, daughter of al-Mustakfi]], and composed poems and fragments for her. When it became clear to her that he inclined toward her black slave-girl, she wrote to him: "If you were fair in love between us, you would not have desired my slave-girl." She gave him the nickname al-Musaddas (the hexagon). {cite:nafh-tib-maqqari p.209-210}
+## Kelahiran, putri Al-Mustakfi
+Al-Maqri mengatakan bahwa dia dulu mencintai [[person/wallada-bint-al-mustakfi|Kelahiran, putri Al-Mustakfi]], dan menulis puisi serta kutipan darinya. Ketika dia menyadari bahwa dia tertarik pada budak hitamnya, dia menulis kepadanya: "Jika aku cantik dalam cinta antara kita, aku tidak akan menginginkan budakku." Dia menjulukinya 'Six-Gun.' {cite:nafh-tib-maqqari p.209-210}
 
-## Among the house of Abbad
-He presented the first apple of the season to al-Mu'tadid, the father of al-Mu'tamid. {cite:nafh-tib-maqqari p.209-210}
+## Antara Keluarga Abbad
+Ia memberikan apel pertama musim itu kepada Al-Mu'taad, ayah dari tanggungan tersebut. {cite:nafh-tib-maqqari p.209-210}

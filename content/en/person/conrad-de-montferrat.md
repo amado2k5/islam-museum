@@ -2,18 +2,19 @@
 id: person/conrad-de-montferrat
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/conrad-de-montferrat.md}
 ---
 ## Overview
-Conrad, Marquis of Tyre, a Frankish prince among the commanders of the Crusades. Ibn al-Athir described him as the greatest of the devils of the Franks, and he was killed on 13 Rabi al-Akhir 588 AH. {cite:kamil-ibn-al-athir p.213}
+Conrad, Marquis Tyre, seorang pangeran Franka dan salah satu pemimpin Perang Salib. Ibn al-Athir menggambarkannya sebagai iblis terbesar bangsa Franka, dan ia dibunuh pada 13 Rabi' al-Akhir 588 H. {cite:kamil-ibn-al-athir p.213}
 
-## His killing
-Ibn al-Athir relates that two Batinites in the dress of monks, sent by the chief of the Isma'ilis Sinan, killed him. They had attended the lord of Sidon and Ibn Birzan for six months until these trusted them. {cite:kamil-ibn-al-athir p.213}
+## Pembunuhan
+Ibn al-Athir menceritakan bahwa dua patini yang berpakaian seperti biksu, dikirim oleh kepala suku Ismaili Sinan, membunuhnya. Mereka melayani Sayyid Sidon dan Ibn Berzan selama enam bulan sampai mereka mempercayai mereka. {cite:kamil-ibn-al-athir p.213}
 
-They wounded him after the invitation of the bishop of Tyre, and then one of them finished killing him in the church where he had taken refuge. {cite:kamil-ibn-al-athir p.214}
+Mereka melukainya setelah diundang oleh Uskup Tyre, lalu seseorang akhirnya membunuhnya di gereja tempat dia berlindung. {cite:kamil-ibn-al-athir p.214}
 
-## Attribution of the killing
-Ibn al-Athir mentions that the Franks blamed the killing on the king of England, so that he could be sole king of the coast. {cite:kamil-ibn-al-athir p.214}
+## tingkat kejahatan
+Ibn al-Athir menyebutkan bahwa bangsa Frank menyalahkan Raja Inggris atas pembunuhan itu agar ia menjadi satu-satunya raja di pesisir tersebut. {cite:kamil-ibn-al-athir p.214}
 
 ## Notes
-- The Gregorian date of death (about 28 April 1192 CE) is derived from the Hijri date by calculation.
+- Tanggal kematian Gregorian (sekitar 28 April 1192 M) berasal dari kalender Hijriyah menurut perhitungan.

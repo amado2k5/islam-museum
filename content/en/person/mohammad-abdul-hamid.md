@@ -2,26 +2,27 @@
 id: person/mohammad-abdul-hamid
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/mohammad-abdul-hamid.md}
 ---
 ## Summary
-Mohammad Abdul Hamid (born 1 January 1944) is a Bangladeshi retired politician and lawyer who served as president of Bangladesh from 2013 to 2023, the longest tenure in the office's history. A lifelong Awami League man, he was elected to parliament seven times and served as speaker of the Jatiya Sangsad in 2001 and from 2009 to 2013 before succeeding Zillur Rahman as president. {cite:wikipedia-mohammad-abdul-hamid-en} {cite:wikipedia-mohammad-abdul-hamid-ar}
+Mohammad Abdul Hamid (lahir 1 Januari 1944) adalah seorang politikus dan pengacara Bangladesh yang telah pensiun dan menjabat sebagai Presiden Bangladesh dari tahun 2013 hingga 2023, menjadikannya masa jabatan presiden terpanjang dalam sejarah negara tersebut. Ia adalah veteran Liga Awami, terpilih sebagai anggota parlemen sebanyak tujuh kali, dan menjabat sebagai Ketua Majelis Nasional (Jatiya Sangsad) pada tahun 2001 serta dari 2009 hingga 2013 sebelum menggantikan Zilur Rahman sebagai presiden. {cite:wikipedia-mohammad-abdul-hamid-ar} {cite:wikipedia-mohammad-abdul-hamid-en}
 
-## Early life and education
-Hamid was born at Kamalpur village, Mithamain Upazila, Kishoreganj District, to Mohammad Tayebuddin and Tomiza Khatun. (The Arabic article's infobox gives Dhaka as his birthplace; its own lead, like the English article, gives Kamalpur, and the structured value is not followed.) He was educated at Bhairab K.B. Pilot High School and Gurudayal Government College in Kishoreganj, took an LL.B. from Central Law College, and practised as an advocate at the Kishoreganj bar, whose association he presided over five times. {cite:wikipedia-mohammad-abdul-hamid-en} {cite:wikipedia-mohammad-abdul-hamid-ar}
+## Kehidupan Awal dan Pendidikan
+Abdul Hamid lahir di desa Kamalpur di Upazila Methamin di distrik Kishoregang, dari ayahnya Muhammad Tayyibuddin dan ibunya Tamiz Khatun. (Kotak info artikel Arab mencantumkan Dhaka sebagai tempat kelahirannya; teksnya, seperti artikel bahasa Inggris, mencantumkan Kamalpur, sehingga nilai strukturalnya tidak diikuti di sini.) Ia belajar di Bhairap Secondary School dan Government Gurudayal College di Kishoregang, meraih gelar hukum dari Central Law College, berpraktik hukum di pengadilan Kishoregang, dan memimpin asosiasi pengacara lima kali. {cite:wikipedia-mohammad-abdul-hamid-en} {cite:wikipedia-mohammad-abdul-hamid-ar}
 
 ## Political career
-He joined student politics with the East Pakistan Chhatra League in 1959 and the Awami League in 1969, was elected to the National Assembly in 1970 — its youngest member — and organised for the Liberation War in Kishoreganj. After independence he was elected to parliament in 1973 and again in 1986, 1991, 1996, 2001 and 2008, was imprisoned after the coup of 15 August 1975 until 1978, and held the deputy speakership from 1996 to 2001 and the deputy leadership of the opposition from 2001 to 2006. He received the Independence Award in 2013 for his contribution to the Liberation War. {cite:wikipedia-mohammad-abdul-hamid-en}
+Abdul Hamid bergabung dengan politik mahasiswa di Asosiasi Mahasiswa Pakistan Timur pada tahun 1959 dan Awami League pada tahun 1969. Ia terpilih menjadi anggota Majelis Nasional pada tahun 1970, menjadi anggota termuda, dan terorganisir mendukung perang kemerdekaan di Kishoregang. Setelah kemerdekaan, ia terpilih menjadi anggota parlemen pada tahun 1973, kemudian pada tahun 1986, 1991, 1996, 2001, dan 2008. Ia dipenjara setelah kudeta 15 Agustus 1975 hingga tahun 1978, dan menjabat sebagai wakil ketua parlemen dari tahun 1996 hingga 2001 serta wakil pemimpin oposisi dari tahun 2001 hingga 2006. Ia menerima Penghargaan Kemerdekaan pada tahun 2013 atas kontribusinya dalam perang kemerdekaan. {cite:wikipedia-mohammad-abdul-hamid-en}
 
-## Presidency
-As speaker, Hamid became acting president on 14 March 2013 when President Zillur Rahman was hospitalised in Singapore; Rahman died six days later. Hamid was elected unopposed on 22 April 2013 and sworn in on 24 April. He was re-elected in 2018, the first Bangladeshi president to win a second term, and served ten years and forty-one days in all, until Mohammed Shahabuddin succeeded him on 24 April 2023. The article notes his simple lifestyle at the Bangabhaban, his popular, humorous speeches as chancellor of the universities, and the criticism that he signed controversial bills of the Hasina governments and commuted some serious sentences. {cite:wikipedia-mohammad-abdul-hamid-en}
+## Kepresidenan
+Sebagai Ketua Parlemen, Abdul Hamid menjadi presiden sementara pada 14 Maret 2013, ketika Presiden Zelour Rahman dipindahkan ke rumah sakit di Singapura, di mana ia meninggal enam hari kemudian. Abdul Hamid terpilih tanpa lawan pada 22 April 2013, dan dilantik pada 24 April. Ia terpilih kembali pada 2018, menjadi presiden Bangladesh pertama yang menjabat masa jabatan kedua, menjabat total sepuluh tahun empat puluh satu hari hingga digantikan oleh Muhammad Shahabuddin pada 24 April 2023. Artikel tersebut menyebutkan gaya hidupnya yang sederhana di istana presiden, popularitas pidatonya yang cerdas sebagai rektor universitas, dan kritik yang diarahkan kepadanya karena menandatangani undang-undang kontroversial dari pemerintahan yang baik dan mengurangi hukuman dalam kasus serius. {cite:wikipedia-mohammad-abdul-hamid-en}
 
-## After the presidency
-On leaving office Hamid announced his retirement from active politics. After the July Revolution of 2024 he was named in cases filed against figures of the former government, including a murder case, and his house was vandalised in February 2025. His departure for medical treatment in Thailand on 8 May 2025 caused a public controversy; he returned on 9 June 2025, and the government stated that no innocent person would be prosecuted. These post-presidency events are reported here as the article recounts them; the charges are allegations, not findings. {cite:wikipedia-mohammad-abdul-hamid-en}
+## Setelah Masa Kepresidenan
+Setelah meninggalkan jabatan, Abdul Hamid mengumumkan pensiun dari politik aktif. Setelah revolusi Juli 2024, namanya muncul dalam kasus-kasus terhadap tokoh-tokoh rezim sebelumnya, termasuk kasus pembunuhan dan penghancuran rumahnya pada Februari 2025. Kepergiannya ke Thailand untuk perawatan pada 8 Mei 2025 memicu kontroversi publik; ia kembali pada 9 Juni 2025, dan pemerintah menyatakan bahwa tidak ada orang tak bersalah yang akan dituntut. Peristiwa-peristiwa ini diceritakan seperti yang diceritakan dalam artikel, dan tuduhan yang terkandung di dalamnya adalah tuduhan, bukan putusan. {cite:wikipedia-mohammad-abdul-hamid-en}
 
 ## Personal life
-Hamid has been married to Rashida Hamid since 1964; they have three sons and one daughter, among them Rejwan Ahammad Taufiq, a former member of parliament for Kishoreganj-4. {cite:wikipedia-mohammad-abdul-hamid-en}
+Abdel Hamid menikah dengan Rashida Hamid pada tahun 1964, dan mereka memiliki tiga putra dan seorang putri, termasuk Ridwan Ahmed Tawfiq, mantan anggota parlemen untuk Kishoregang-4. {cite:wikipedia-mohammad-abdul-hamid-en}
 
 ## Sources
-- The defined source entities cited above, recorded in `data/source/`.
-- Revisions of this article must be dated, and must name the source that changed each fact.
+- Entitas dari sumber yang disebutkan di atas, dan tercantum dalam `data/source/`.
+- Ulasan artikel ini harus diberi tanggal dan disebutkan sumber yang mengubah setiap insiden.

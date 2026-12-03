@@ -1,5 +1,5 @@
 ---
-id: place/nul
+id: place/nul-lamta
 lang: id
 source_lang: ar
 translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']

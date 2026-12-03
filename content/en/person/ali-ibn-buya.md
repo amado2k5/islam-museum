@@ -2,12 +2,13 @@
 id: person/ali-ibn-buya
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ali-ibn-buya.md}
 ---
 ## Overview
-Imad al-Dawla Ali ibn Buya, the eldest of the Buyid brothers. Al-Suyuti relates that he was the son of a poor fisherman, and became a commander under Mardawij. Then he became independent, defeated the caliph's deputy Muhammad ibn Yaqut, and seized Fars in 322 AH. He agreed with al-Radi to hold what he held for eight hundred million dirhams a year, and then delayed paying the money. {cite:tarikh-khulafa-minhaj-1434 p.598,603}
+Imad al-Dawla Ali ibn Buyah, saudara tertua Buyid. Al-Suyuti menceritakan bahwa ia adalah putra seorang nelayan miskin dan menjadi komandan di bawah kepemimpinan Mardawiyya. Ia kemudian merdeka, mengalahkan wakil Khalifah Muhammad ibn Ya'qub, dan merebut Persia pada tahun 322 H. Ia sepakat dengan al-Radi untuk mempertahankan apa yang dimilikinya sebagai imbalan delapan ratus juta dirham setiap tahun, lalu menunda pembayaran tersebut. {cite:tarikh-khulafa-minhaj-1434 p.598,603}
 
-## Title and death
-Al-Mustakfi gave him the title "Imad al-Dawla" when his brother Ahmad entered Baghdad. {cite:tarikh-khulafa-minhaj-1434 p.613} In 338 AH Mu'izz al-Dawla asked al-Muti' to add his brother Imad al-Dawla to him, and Imad al-Dawla died the same year. {cite:tarikh-khulafa-minhaj-1434 p.616}
+## Gelar dan Kematian
+Al-Mustakfi memberinya gelar "Imad al-Dawla" ketika saudaranya Ahmad masuk ke Baghdad. {cite:tarikh-khulafa-minhaj-1434 p.613} Pada tahun 338 H, Mu'izz al-Dawla meminta al-Mu'ti'i untuk menambahkan saudaranya Imad al-Dawla kepadanya, dan Imad al-Dawla meninggal pada tahun yang sama. {cite:tarikh-khulafa-minhaj-1434 p.616}
 
-Ibn al-Athir gives his death at Shiraz in Jumada al-Akhira 338 AH. {cite:kamil-ibn-al-athir p.366}
+Ibn al-Athir menyebutkan kematiannya di Shiraz pada Jumat terakhir tahun 338 H. {cite:kamil-ibn-al-athir p.366}

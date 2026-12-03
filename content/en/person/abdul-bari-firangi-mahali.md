@@ -2,32 +2,33 @@
 id: person/abdul-bari-firangi-mahali
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/abdul-bari-firangi-mahali.md}
 ---
 
-# Abdul Bari Firangi Mahali
+# Abd El Bari El, Frangi Local
 
-Abdul Bari Firangi Mahali (12 April 1878 – 19 January 1926) was an Indian Muslim scholar and writer of Firangi Mahal in Lucknow who authored 111 books {cite:wikipedia-abdul-bari-firangi-mahali-en}. The Urdu biography pairs his birth date itself: 10 Rabi' al-thani 1295 AH, a Friday, corresponding to 12 April 1878, born at Firangi Mahal {cite:wikipedia-abdul-bari-firangi-mahali-ur}. His family's ancestors had moved from Sihali in Barabanki district to Firangi Mahal around 1692 {cite:wikipedia-abdul-bari-firangi-mahali-en}.
+Abdul Bari Al-Franji Mahli (April 12, 1878 – January 19, 1926) was an Indian Muslim scholar and writer from the Franji Mahal in Lucknow, authored 111 books. {cite:wikipedia-abdul-bari-firangi-mahali-en}. The Urdu biography links the exact date of his birth: 10 Rabi' al-Thani 1295 AH, on Friday, April 12, 1878, born in Franji Mahal {cite:wikipedia-abdul-bari-firangi-mahali-ur}. His family ancestors had moved from Sahali in the Parabanki district to Franji Mahal around the year 1692 {cite:wikipedia-abdul-bari-firangi-mahali-en}.
 
-## Formation and the Sufi path
+## His Formation and Sufi Method
 
-The Arabic biography records that he studied under Shaykh Abd al-Baqi al-Firangi Mahali, travelled to the Haramayn and to Baghdad, where he studied hadith and jurisprudence, and worked as an assistant professor at Pune in 1916 {cite:wikipedia-abdul-bari-firangi-mahali-ar}. The Urdu biography states that he entered the Qadiriyya order as a disciple of Shah Abdul Razzaq Hansvi and received authorisation and succession in all the orders, and that he was among the close friends of Haji Waris Ali Shah {cite:wikipedia-abdul-bari-firangi-mahali-ur}.
+The Arabic biography mentions that he studied under Sheikh Abdul Baqi Al-Franji Mahli, traveled to the Two Holy Mosques and Baghdad, where he studied hadith and jurisprudence, and worked as an assistant professor in the city of Pune in 1916 {cite:wikipedia-abdul-bari-firangi-mahali-ar}. The Urdu biography mentions that he entered the Qadiriyya order as a disciple of Shah Abdul Razzaq Al-Hansawi, obtained authorization and caliphate in all orders, and that he was a close friend of Haji Warith Ali Shah {cite:wikipedia-abdul-bari-firangi-mahali-ur}.
 
-## Politics
+## His Political Activity
 
-During the First World War he asked the Sultan of Turkey to support Britain or remain out of the war; on 26 January 1919 he presided over a protest meeting in Lucknow against the British attitude towards Muslims, and he was highly active in the Khilafat movement {cite:wikipedia-abdul-bari-firangi-mahali-en}. The Urdu biography records that he issued a fatwa of jihad against the British government, and that he raised his voice against the demolition of the graves of the Companions and the elders of the faith {cite:wikipedia-abdul-bari-firangi-mahali-ur}. He preached Hindu-Muslim unity, especially during the Khilafat agitation, was an associate of Mahatma Gandhi, and on other occasions urged Muslims not to sacrifice cows out of respect for Hindus {cite:wikipedia-abdul-bari-firangi-mahali-en}.
+During World War I, he asked the Sultan of Turkey to support Britain or stay out of the war; on January 26, 1919, he chaired a protest meeting in Lucknow against the British stance towards Muslims and was very active in the Khilafa movement {cite:wikipedia-abdul-bari-firangi-mahali-en}. The Urdu biography mentions that he issued a fatwa declaring jihad against the British government and raised his voice in protest against the demolition of the graves of the Companions and prominent religious figures {cite:wikipedia-abdul-bari-firangi-mahali-ur}. He called for unity between Hindus and Muslims, especially during the Khilafat movement, was close to Mahatma Gandhi, and on other occasions urged Muslims not to slaughter cows out of respect for Hindus {cite:wikipedia-abdul-bari-firangi-mahali-en}.
 
-## Institutions and books
+## His Institutions and Books
 
-In his opposition to Western education he founded the Madarsa-i-Nizamia in Lucknow; he set up the Anjuman-i-Khuddam-i-Kabba in 1914 to prevent the desecration of Muslim holy places; and he was a founder member of Darul Musannefin, the Shibli Academy (1915–1916), and of Jamia Millia Islamia in 1920 {cite:wikipedia-abdul-bari-firangi-mahali-en}{cite:wikipedia-abdul-bari-firangi-mahali-ar}. His 111 books ranged across hadith, exegesis, jurisprudence, legal theory, inheritance law, logic, philosophy, grammar, biography and the Sufi path {cite:wikipedia-abdul-bari-firangi-mahali-ur}.
+Opposed to Western education, he founded a formal school in Lakhno; founded the Association of Servants of the Kaaba in 1914 to prevent desecration of Islamic holy sites; and was a founding member of the House of Scholars, Shibli Academy (1915–1916), and the Millia Islamic University in 1920. {cite:wikipedia-abdul-bari-firangi-mahali-en}{cite:wikipedia-abdul-bari-firangi-mahali-ar}. His 111 books extended to hadith, exegesis, jurisprudence, principles of jurisprudence, inheritance, logic, philosophy, grammar, biography, and Sufism {cite:wikipedia-abdul-bari-firangi-mahali-ur}.
 
-## Faith, as the sources attest it
+## The school as attested by the sources
 
-No article read names a legal school for Abdul Bari himself: the English article's infobox gives his religion as Islam only {cite:wikipedia-abdul-bari-firangi-mahali-en}, the Arabic article calls him a Muslim scholar {cite:wikipedia-abdul-bari-firangi-mahali-ar}, and Wikidata likewise gives Islam only {cite:wikidata-abdul-bari-firangi-mahali}. His Sufi discipleship under Shah Abdul Razzaq Hansvi is attested in the Urdu article's text, as set out above {cite:wikipedia-abdul-bari-firangi-mahali-ur}. The museum records his faith as unattested at the two-source bar and preserves the discipleship attestation in the data record.
+Do not call any read article a jurisprudential school of Abdul Bari himself: the English article infobox gives his religion only Islam {cite:wikipedia-abdul-bari-firangi-mahali-en}, and the Arabic article describes him as a Muslim scholar {cite:wikipedia-abdul-bari-firangi-mahali-ar}, and Wikidata only gives Islam as well {cite:wikidata-abdul-bari-firangi-mahali}. As for his Sufi discipleship under Shah Abdul Razzaq Al-Hansawi, this is attested to by the Urdu article in its contents as previously mentioned {cite:wikipedia-abdul-bari-firangi-mahali-ur}. The museum records its doctrine as unrecognized at the level of exporters and keeps the apprenticeship certificate in the data register.
 
-He died on 19 January 1926, a date the Urdu biography pairs as 4 Rajab 1344 AH {cite:wikipedia-abdul-bari-firangi-mahali-ur}; the English article and Wikidata give only the year {cite:wikipedia-abdul-bari-firangi-mahali-en}.
+He died on January 19, 1926, a date that is associated with the Urdu biography on 4 Rajab 1344 AH {cite:wikipedia-abdul-bari-firangi-mahali-ur}; as for the English article and Wikidata, they only give the year {cite:wikipedia-abdul-bari-firangi-mahali-en}.
 
 ## Sources
 
-- The defined source entities cited above, recorded in `data/source/`.
-- Revisions of this article must be dated, and must name the source that changed each fact.
+- The above-mentioned defined resource entities, registered in `data/source/`.
+- Revisions to this article must be dated and name the source that changed each fact.

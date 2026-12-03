@@ -2,14 +2,15 @@
 id: person/abdullah-ibn-zayd-ibn-asim
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/abdullah-ibn-zayd-ibn-asim.md}
 ---
 ## Overview
-An Ansari of the Banu Mabdhul of the Banu al-Najjar. He is the brother of [[person/habib-ibn-zayd|Habib ibn Zayd]], whose hands and feet [[person/musaylima|Musaylima]] cut off, and their mother was [[person/nusayba-bint-kab|Nusayba bint Ka'b]]. {cite:futuh-buldan-maarif-1407}
+Ansari from Banu Mubadhul from Banu Najjar. He is the brother of [[person/habib-ibn-zayd|Habib bin Zaid]], whose hand and feet [[person/musaylima|Musaylimah]] Their relationship was cut off, and their mother [[person/nusayba-bint-kab|Naseeba bint Kaab]]. {cite:futuh-buldan-maarif-1407}
 
-He attended [[event/battle-of-yamama|the Battle of al-Yamama]], and his mother was wounded there while fighting. {cite:futuh-buldan-maarif-1407}
+Attend [[event/battle-of-yamama|Battle of Al Yamamah]], and his mother was injured there during the fighting. {cite:futuh-buldan-maarif-1407}
 
-Al-Baladhuri says that some transmitters said that he fought Musaylima in the Garden of Death, but this is the view of some, not an agreed one. {cite:futuh-buldan-maarif-1407}
+Al-Baldhuri says that some messengers said he killed Musaylimah in the Garden of Death, but this is the opinion of some and is not agreed upon. {cite:futuh-buldan-maarif-1407}
 
-## The call to prayer at the start of the Hijra (Sealed Nectar, p. 185)
-The book says that the call to prayer was prescribed at the start of the Hijra, and that the story of the vision of Abd Allah ibn Zayd ibn Abd Rabbih in this is well known, related by al-Tirmidhi, Abu Dawud, Ahmad and Ibn Khuzayma. {cite:mubarakpuri-raheeq p.185}
+## The Adhan at the Beginning of the Hijra (Hareeq Khatum, p. 185)
+The book states that the call to prayer was established at the beginning of the Hijra, and that the story of seeing Abdullah ibn Zayd ibn Abd al-Rabbi in this era is well known, narrated by al-Tirmidhi, Abu Dawood, Ahmad, and Ibn Khuzaymah. {cite:mubarakpuri-raheeq p.185}

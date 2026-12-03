@@ -2,20 +2,21 @@
 id: person/mohammed-bin-abdulrahman-al-thani
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/mohammed-bin-abdulrahman-al-thani.md}
 ---
 
 ## Summary
 
-Mohammed bin Abdulrahman Al Thani (born 1980) is a Qatari politician who has been Prime Minister of Qatar since March 2023 and Minister of Foreign Affairs since 2016 {cite:wikipedia-mohammed-bin-abdulrahman-al-thani-en} {cite:wikipedia-mohammed-bin-abdulrahman-al-thani-ar}.
+Mohammed bin Abdulrahman Al Thani (lahir 1980) adalah seorang politikus Qatar yang telah menjabat sebagai Perdana Menteri sejak Maret 2023 dan Menteri Luar Negeri sejak 2016 {cite:wikipedia-mohammed-bin-abdulrahman-al-thani-en} {cite:wikipedia-mohammed-bin-abdulrahman-al-thani-ar}.
 
-## Life
+## Kehidupannya
 
-Mohammed bin Abdulrahman bin Jassim Al Thani was born and grew up in Doha, and is a member of the ruling House of Thani {cite:wikipedia-mohammed-bin-abdulrahman-al-thani-en} {cite:wikipedia-mohammed-bin-abdulrahman-al-thani-ar}. He graduated in economics and business administration from Qatar University in 2003 {cite:wikipedia-mohammed-bin-abdulrahman-al-thani-en} {cite:wikipedia-mohammed-bin-abdulrahman-al-thani-ar}.
+Mohammed bin Abdulrahman bin Jassim Al Thani lahir dan besar di Doha, dan ia adalah anggota keluarga penguasa Al Thani {cite:wikipedia-mohammed-bin-abdulrahman-al-thani-en} {cite:wikipedia-mohammed-bin-abdulrahman-al-thani-ar}. Ia meraih gelar sarjana Ekonomi dan Administrasi Bisnis dari Universitas Qatar pada tahun 2003. {cite:wikipedia-mohammed-bin-abdulrahman-al-thani-en} {cite:wikipedia-mohammed-bin-abdulrahman-al-thani-ar}.
 
-## Work
+## Karya-karyanya
 
-Al Thani began as an economic researcher at the Supreme Council for Family Affairs in 2003 and directed its economic affairs until 2009, then led the enterprise-support and public-private partnership work at the Ministry of Business and Trade, helping establish Enterprise Qatar {cite:wikipedia-mohammed-bin-abdulrahman-al-thani-en}. He joined the foreign ministry in 2013 as assistant minister for international cooperation, chaired the Qatar Fund for Development from 2014 to 2024, and became foreign minister on 27 January 2016 {cite:wikipedia-mohammed-bin-abdulrahman-al-thani-en} {cite:wikipedia-mohammed-bin-abdulrahman-al-thani-ar}. He was made deputy prime minister in November 2017 and chaired the Qatar Investment Authority from 2018 to 2023 {cite:wikipedia-mohammed-bin-abdulrahman-al-thani-en}. On 7 March 2023, on Khalid bin Khalifa Al Thani's resignation, he was sworn in as Prime Minister while keeping the foreign ministry {cite:wikipedia-mohammed-bin-abdulrahman-al-thani-en} {cite:wikipedia-mohammed-bin-abdulrahman-al-thani-ar}. No text read for this record names a faith for Al Thani himself - his membership of the ruling house is dynastic context, not attestation - so his faith is recorded as unknown {cite:wikipedia-mohammed-bin-abdulrahman-al-thani-en} {cite:wikipedia-mohammed-bin-abdulrahman-al-thani-ar} {cite:wikipedia-mohammed-bin-abdulrahman-al-thani-ur} {cite:wikidata-mohammed-bin-abdulrahman-al-thani}.
+Al Thani memulai sebagai peneliti ekonomi di Dewan Tertinggi untuk Urusan Keluarga pada tahun 2003 dan mengelola urusan ekonominya hingga tahun 2009. Kemudian ia mendukung usaha kecil dan menengah serta kemitraan di Kementerian Bisnis dan Perdagangan serta berkontribusi pada pendirian Qatar Enterprises. {cite:wikipedia-mohammed-bin-abdulrahman-al-thani-en}. Ia bergabung dengan Kementerian Luar Negeri pada tahun 2013 sebagai Asisten Menteri untuk Urusan Kerja Sama Internasional, memimpin Qatar Development Fund dari 2014 hingga 2024, dan menjadi Menteri Luar Negeri pada 27 Januari 2016. {cite:wikipedia-mohammed-bin-abdulrahman-al-thani-en} {cite:wikipedia-mohammed-bin-abdulrahman-al-thani-ar}. Ia diangkat sebagai Wakil Perdana Menteri pada November 2017 dan memimpin Otoritas Investasi Qatar dari 2018 hingga 2023 {cite:wikipedia-mohammed-bin-abdulrahman-al-thani-en}. Pada 7 Maret 2023, dengan pengunduran diri Khalid bin Khalifa Al Thani, ia mengucapkan sumpah sebagai Perdana Menteri sambil tetap menjabat sebagai Menteri Luar Negeri {cite:wikipedia-mohammed-bin-abdulrahman-al-thani-en} {cite:wikipedia-mohammed-bin-abdulrahman-al-thani-ar}. Tidak ada teks yang dibaca dari catatan ini yang menyebut keluarga Al Thani sebagai agama yang sama — keanggotaannya dalam keluarga penguasa adalah konteks dinasti, bukan kesaksian — sehingga catatan agamanya tidak diketahui {cite:wikipedia-mohammed-bin-abdulrahman-al-thani-en} {cite:wikipedia-mohammed-bin-abdulrahman-al-thani-ar} {cite:wikipedia-mohammed-bin-abdulrahman-al-thani-ur} {cite:wikidata-mohammed-bin-abdulrahman-al-thani}.
 
 ## Sources
 

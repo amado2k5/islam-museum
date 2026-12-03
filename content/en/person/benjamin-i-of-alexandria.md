@@ -2,10 +2,11 @@
 id: person/benjamin-i-of-alexandria
 lang: en
 source_lang: ar
-translators: ["Claude Opus 5.5 (claude-opus-5-5)"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/benjamin-i-of-alexandria.md}
 ---
 ## Overview
-Ibn Abd al-Hakam reports, from elders of Egypt other than Sa'id ibn Ufayr, that there was at Alexandria a bishop of the Copts called Abu Binyamin. When he heard that [[person/amr-ibn-al-as|Amr ibn al-As]] had come to Egypt he wrote to the Copts that the Romans would have no more rule and their kingdom was ended, and told them to go out to meet Amr. It is said that the Copts at [[place/al-farama|al-Farama]] were Amr's helpers that day. {cite:futuh-misr-amir-1999 p. 86}
+Ibn Abd al-Hakam, salah satu sheikh Mesir selain Said ibn Afir, menyebutkan bahwa ada seorang uskup Koptik di Alexandria bernama Abu Benjamin. Ketika ia mendengar hal ini [[person/amr-ibn-al-as|Amr ibn al-As]] Setelah tiba di Mesir, ia menulis kepada orang Koptik bahwa orang Romawi tidak akan lagi berkuasa dan kerajaan mereka telah berakhir, dan ia meminta mereka untuk pergi menemui Amr. Dikatakan bahwa orang Koptik di [[place/al-farama|Penggiling]] Mereka adalah asisten Amr hari itu. {cite:futuh-misr-amir-1999 p. 86}
 
-## In the editor's note
-The editor identifies him as the chief bishop of the Copts at Alexandria and cites John of Nikiu for his flight from Alexandria and his return under a safe-conduct written by Amr. This is the editor's note, not Ibn Abd al-Hakam's text. {cite:futuh-misr-amir-1999 p. 86}
+## Dalam catatan editor
+Editor mengidentifikasinya sebagai Uskup Tinggi Koptik di Alexandria dan mengutip John dari Nicoy atas pelariannya dari Alexandria dan kepulangannya dengan izin aman yang ditulis oleh Amr. Ini adalah catatan editor, bukan teks Ibn Abd al-Hakam. {cite:futuh-misr-amir-1999 p. 86}

@@ -1,5 +1,5 @@
 ---
-id: place/nul
+id: place/nul-lamta
 lang: fr
 source_lang: en
 translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']

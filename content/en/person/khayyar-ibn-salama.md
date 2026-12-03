@@ -2,7 +2,8 @@
 id: person/khayyar-ibn-salama
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/khayyar-ibn-salama.md}
 ---
-## Summary
-Khayyar ibn Salama, Abu Ziyad, counted among the Syrians; he narrated from Aisha and was narrated from by Khalid ibn Ma'dan. Ibn Hibban lists him among the reliable narrators. Abu Dawud and al-Nasa'i record one report from him, on onions. Dates not given in the book. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13345}
+## Ringkasan
+Khiyar ibn Salamah, Abu Ziyad, is considered among the Syrians. He narrated from Aisha, and Khalid ibn Ma'dan narrated from him. Ibn Hibban mentioned him in trustworthy accounts, and Abu Dawood and An-Nasa'i narrated from him the same hadith that he asked Aisha about onions. [eos](??) [eos]. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13345}

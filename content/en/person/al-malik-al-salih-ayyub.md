@@ -2,24 +2,25 @@
 id: person/al-malik-al-salih-ayyub
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-malik-al-salih-ayyub.md}
 ---
-## Overview
-Al-Malik al-Salih Najm al-Din Ayyub ibn al-Kamil, an Ayyubid sultan of Egypt. He took it after his brother al-Adil when he was deposed {cite:tarikh-khulafa-minhaj-1434 p. 705,709}.
+## Ringkasan
+Al-Malik Al-Salih Najm al-Din Ayyub ibn al-Kamil, sultan Ayyubiyah di Mesir. Ia memerintah setelah saudaranya al-Adil ketika ia digulingkan. {cite:tarikh-khulafa-minhaj-1434 p. 705,709}
 
-## According to al-Maqrizi
-Al-Maqrizi says that al-Malik al-Salih founded al-Salihiyya at the edge of the sands between Egypt and Syria in 644 AH, and built palaces, a mosque and a market there, so that the armies would have a camp when they came out of the desert {cite:khitat-maqrizi-1998 p.558}.
+## Di Al-Maqrizi
+Al-Maqrizi menyebutkan bahwa Raja Al-Salih mengukir Al-Salihiyah di awal Al-Raml antara Mesir dan Levant pada tahun 644 H, dan membangun istana, masjid, serta pasar di sana sebagai basis bagi tentara ketika mereka meninggalkan pasir. {cite:khitat-maqrizi-1998 p.558}
 
-He says that he built the citadel of al-Rawda and moved into it from the Citadel, and that he endowed the al-Salihiyya madrasas between the two palaces in Cairo, with four teaching posts for the Shafi'i, Hanafi, Maliki and Hanbali schools {cite:khitat-maqrizi-1998 p.1912}.
+Disebutkan bahwa ia membangun Benteng Al-Rawda dan pindah dari Kastil Al-Jabal, mendirikan sekolah Al-Salihiya di antara dua istana Kairo, dan mendirikan empat kelas di sana untuk sekolah Shafi'i, Hanafi, Maliki, dan Hanbali. {cite:khitat-maqrizi-1998 p.1912}
 
-He says that the Franks landed at Damietta in Safar 647 AH, and that he died at al-Mansura, facing them, on Sunday, 14 Sha'ban. His wife Shajar al-Durr, mother of his son Khalil, concealed his death and summoned his son Turan Shah {cite:khitat-maqrizi-1998 p.1912}.
+Disebutkan bahwa bangsa Frank menetap di Damietta pada Safar tahun 647 H, dan ia meninggal di wilayah Mansoura yang berseberangan dengan mereka pada hari Minggu, tanggal empat belas Sha'ban. Ibu putranya, Shajarat al-Durr, menyembunyikan kematiannya dan memanggil putranya Turan Shah. {cite:khitat-maqrizi-1998 p.1912}
 
-## According to al-Suyuti and Ibn al-Imad
-Al-Suyuti says that he died on the night of mid-Sha'ban 647 AH while the Franks had taken Damietta, and that his concubine Shajar al-Durr hid his death {cite:tarikh-khulafa-minhaj-1434 p. 705,709}.
+## Bersama Al-Suyuti dan Ibn Al-Imad
+Al-Suyuti menceritakan bahwa ia meninggal pada malam pertengahan Sha'ban tahun 647 H, saat bangsa Franka merebut Damietta, dan bahwa budak perempuannya, Shajar al-Durr, menyembunyikan kematiannya. {cite:tarikh-khulafa-minhaj-1434 p. 705,709}
 
-Ibn al-Imad adds that he was at al-Mansura and was angry with its people for leaving Damietta, until he hanged sixty of their notables, and that his death was kept secret for days until his son al-Mu'azzam Turan Shah arrived {cite:shadharat-dhahab p. 246}.
+Ibn al-Imad menambahkan bahwa ia menentang Mansura dan marah kepada rakyatnya karena meninggalkan Damietta hingga enam puluh tokoh mereka digantung, dan kematiannya dirahasiakan selama beberapa hari hingga putra besarnya, Turan Shah, datang. {cite:shadharat-dhahab p. 246}
 
-Ibn al-Imad says he was born in 603 AH in Cairo, and that his father made him sultan of Amid, Harran, Sinjar and the fortress of Kifa. He describes him as of great dignity and majestic awe {cite:shadharat-dhahab p. 246}.
+Disebutkan bahwa ia lahir pada tahun 603 AH di Kairo, dan bahwa ayahnya memerintah Amed, Harran, Sinjar, dan benteng Kifa, menggambarkannya sebagai sosok yang sangat dihormati dan bermartabat. {cite:shadharat-dhahab p. 246}
 
-## In Yeomans: the madrasa, Rawda and the Mamluks
-Al-Salih built the [[building/al-madrasa-al-salihiyya-cairo|Salihiyya madrasa]] (1242), the first in Egypt for all four schools, on part of the Fatimid eastern palace. {cite:yeomans-islamic-cairo-2006 p.116} In 1239-1244 he left the Citadel and built the [[building/rawda-citadel|Rawda citadel]] as his seat of government and barracks for a thousand Mamluks known as the Bahriyya. {cite:yeomans-islamic-cairo-2006 p.118} Yeomans sees his living beside his Mamluks as a sign of trust; they became the elite of the Egyptian army, and his victories in Palestine, in alliance with the Khwarazmians, owed much to his officer [[person/baybars|al-Zahir Baybars]]. {cite:yeomans-islamic-cairo-2006 p.119} When Louis IX landed at Damietta in 1248 and advanced to Mansura, al-Salih was dying, and his widow [[person/shajar-al-durr|Shajar al-Durr]] concealed his death until his son Turan Shah arrived. {cite:yeomans-islamic-cairo-2006 p.119} {cite:yeomans-islamic-cairo-2006 p.120} She added his mausoleum to his madrasa in 1249. {cite:yeomans-islamic-cairo-2006 p.118}
+## Di Yomanz: Sekolah, Taman Kanak-kanak, dan Mamluk
+Bani al-Saleh [[building/al-madrasa-al-salihiyya-cairo|Sekolah Al-Salihiyah]] (1242 M), sekolah pertama di Mesir untuk empat aliran pemikiran, di sebagian istana Fatimiyah timur. {cite:yeomans-islamic-cairo-2006 p.116} Antara tahun 1239 dan 1244 M, ia meninggalkan kastil dan membangun [[building/rawda-citadel|Kastil Al-Rawda]] Tempat ini berfungsi sebagai pusat kekuasaan dan barak bagi seribu Mamluk yang dikenal sebagai angkatan laut. {cite:yeomans-islamic-cairo-2006 p.118} Yumans percaya bahwa kediamannya di dekat Mamluk adalah bukti kepercayaannya kepada mereka, bahwa mereka telah menjadi elit tentara Mesir, dan bahwa kemenangannya di Palestina melalui aliansinya dengan Khwarazmiyya berkat perwiranya [[person/baybars|Al-Zahir Baybars]] Sebagian besar. {cite:yeomans-islamic-cairo-2006 p.119} Ketika Louis IX mendarat di Damietta pada tahun 1248 M dan berbaris ke Mansoura, Al-Salih sedang sekarat, dan jandanya dibungkam [[person/shajar-al-durr|Shajar al-Durr]] Kematiannya hingga putranya, Turan Shah, diperkenalkan. {cite:yeomans-islamic-cairo-2006 p.119} {cite:yeomans-islamic-cairo-2006 p.120} Shajar al-Durr menambahkan kubahnya ke sekolahnya pada tahun 1249 M. {cite:yeomans-islamic-cairo-2006 p.118}

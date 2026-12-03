@@ -2,14 +2,15 @@
 id: person/muslim-ibn-quraysh
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/muslim-ibn-quraysh.md}
 ---
 
 ## Overview
-Abu al-Makarim Muslim ibn Quraysh ibn Badran al-Uqayli, whose title was Sharaf al-Dawla, the last of the strong [[group/banu-uqayl|Banu Uqayl]] emirs. He is the son of [[person/quraysh-ibn-badran|Quraysh ibn Badran]]. {cite:muntazam-ibn-al-jawzi}
+Abu al-Mukarim Muslim ibn Quraysh ibn Badran al-'Uqaili, yang merupakan gelar Sharaf al-Dawla, yang terakhir dari para penguasa [[group/banu-uqayl|Bani Aqil]] Para pangeran. Dia adalah putra dari [[person/quraysh-ibn-badran|Quraysh ibn Badran]]. {cite:muntazam-ibn-al-jawzi}
 
 ## Aleppo
-He took Aleppo in 472 AH and wrote to Sultan Malikshah a document in which he bore witness against himself that he would pay three hundred thousand dinars every year to the sultan's treasury, and the sultan agreed. {cite:muntazam-ibn-al-jawzi j.8 p.323}
+Ia merebut Aleppo pada tahun 472 H dan menulis dokumen kepada Sultan Malikshah di mana ia secara pribadi bersaksi bahwa ia akan membayar tiga ratus ribu dinar setiap tahun ke kas Sultan, dan Sultan setuju. {cite:muntazam-ibn-al-jawzi j.8 p.323}
 
-## An attempt on his life
-In 474 AH two servants entered the bathhouse on him in disguise. His companions reached him while he was near death, and he survived, and the two servants were killed. In the report of Abd al-Malik ibn Hamdan, one servant attacked him, and his people broke the door and took him out dead. He later caught the servant after some days, cut out his tongue and killed him. {cite:muntazam-ibn-al-jawzi j.8 p.331}
+## Upaya pembunuhan
+Pada tahun 474 H, dua pelayan masuk ke pemandian dengan menyamar. Rekan-rekannya sampai padanya saat ia hampir meninggal, selamat dari para pelayan, dan membunuh pelayan tersebut. Dalam laporan Abd al-Malik ibn Hamdan, salah satu pelayan menyerangnya, sehingga anak buahnya memecahkan pintu dan membawanya keluar dalam keadaan mati. Kemudian, setelah beberapa hari, pelayan itu ditangkap, lidahnya dipotong, dan ia dibunuh. {cite:muntazam-ibn-al-jawzi j.8 p.331}

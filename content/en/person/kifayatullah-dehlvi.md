@@ -2,36 +2,37 @@
 id: person/kifayatullah-dehlvi
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/kifayatullah-dehlvi.md}
 ---
 
-# Kifayatullah Dehlvi
+# Kifayat Allah Al-Dehlawi
 
-Kifayatullah Dehlvi (1875 – 31 December 1952), known as Mufti Kifayatullah, was an Indian Islamic scholar and Hanafi jurist who was regarded as the Grand Mufti of India {cite:wikipedia-kifayatullah-dehlvi-en}. He served as second rector of Madrasa Aminia in Delhi, was appointed interim president of Jamiat Ulama-e-Hind on its foundation in 1919, and became its second president after the death of Mahmud Hasan Deobandi, holding the presidency until 1940 {cite:wikipedia-kifayatullah-dehlvi-en}.
+Kifayatullah Dehlawi (1875 – 31 Desember 1952), dikenal sebagai Mufti Kifayatullah, adalah seorang ulama Islam India dan ahli hukum Hanafi, yang dianggap sebagai Mufti Agung India {cite:wikipedia-kifayatullah-dehlvi-en}. Ia menjabat sebagai kepala sekolah kedua Aminya School di Delhi dan diangkat sebagai presiden sementara Association of Indian Scholars saat didirikan pada tahun 1919. Ia kemudian menjadi presiden kedua setelah kematian Mahmood Hassan Deobandi, dan tetap menjabat hingga tahun 1940 {cite:wikipedia-kifayatullah-dehlvi-en}.
 
-## Early life and education
+## Masa kecil dan pendidikannya
 
-He was born at Shahjahanpur in present-day Uttar Pradesh in 1875, into a family that had moved there from Bhopal; his father Inayatullah was poor, and the young Kifayatullah covered his own study expenses by weaving and selling caps {cite:wikipedia-kifayatullah-dehlvi-en}. The Urdu biography pairs his birth year itself: 1292 AH with 1875 {cite:wikipedia-kifayatullah-dehlvi-ur}. He began at a local maktab, continued at Madrasa Azeeziya and at Madrasa Shahi in Moradabad, and enrolled at Darul Uloom Deoband in 1895, completing his studies in 1898 at the age of twenty-two with the highest marks in his examinations {cite:wikipedia-kifayatullah-dehlvi-en}. The Arabic biography names his teachers as Abd al-Ali al-Miruthi, Khalil Ahmad Saharanpuri and Mahmud Hasan Deobandi {cite:wikipedia-kifayatullah-dehlvi-ar}, and the Urdu biography's teacher list likewise includes Mahmud Hasan {cite:wikipedia-kifayatullah-dehlvi-ur}.
+Ia lahir di Shah Jahanpur, yang sekarang menjadi Uttar Pradesh pada tahun 1875, dalam keluarga yang pindah dari Bhopal ke sana; ayahnya, Inayatullah, miskin, sehingga anak laki-laki Kifayatullah menutupi biaya pendidikannya dengan merajut dan menjual tudung {cite:wikipedia-kifayatullah-dehlvi-en}. Biografi Urdu menghubungkan tahun kelahirannya: 1292 AH dengan 1875 {cite:wikipedia-kifayatullah-dehlvi-ur}. Ia memulai di sekolah lokal, kemudian pindah ke Azizia School dan kemudian Shahi School di Moradabad. Ia bergabung dengan Darul Uloom Deoband pada tahun 1895 dan menyelesaikan studinya pada tahun 1898 pada usia dua puluh dua tahun dengan nilai tertinggi {cite:wikipedia-kifayatullah-dehlvi-en}. Ia menyebutkan biografi Arab dari guru-gurunya Abdul Ali Al-Mirthi, Khalil Ahmed Al-Saharnafouri, dan Mahmoud Hassan Deobandi {cite:wikipedia-kifayatullah-dehlvi-ar}, dan daftar para sheikh biografi Urdu juga menyebutkan Mahmoud Hassan {cite:wikipedia-kifayatullah-dehlvi-ur}.
 
-## Teaching and fatwas
+## Pengajaran dan penerbitan fatwa
 
-After graduating he taught at Madrasa Ainul Ilm in Shahjahanpur, where he also began answering fatwas and founded the monthly Al Burhan against Qadiani beliefs {cite:wikipedia-kifayatullah-dehlvi-en}. He then moved to Delhi as a teacher at Madrasa Aminia, implemented reforms in its curriculum, founded a debating assembly for the students, and in time became the madrasa's rector {cite:wikipedia-kifayatullah-dehlvi-en}. Over some fifty years he answered hundreds of thousands of fatwas, prized for their concision and their carefully written evidence; the courts of law preferred his rulings in religious cases, and his collected fatwas were published as Kifayat al-Mufti {cite:wikipedia-kifayatullah-dehlvi-en}{cite:wikipedia-kifayatullah-dehlvi-ar}.
+Setelah lulus, ia belajar di Sekolah Ain al-Ilm di Shah Jahanpur, di mana ia mulai menanggapi fatwa dan mendirikan majalah bulanan 'Al-Burhan' sebagai respons terhadap kepercayaan Qadiani {cite:wikipedia-kifayatullah-dehlvi-en}. Kemudian ia pindah ke Delhi sebagai guru di Amniya School, di mana ia meningkatkan kurikulumnya, membentuk dewan debat siswa, dan akhirnya menjadi direkturnya {cite:wikipedia-kifayatullah-dehlvi-en}. Selama lima puluh tahun, ia menanggapi ratusan ribu fatwa, yang dikenal karena keringkasannya dan pengumpulan bukti. Pengadilan lebih memilih putusannya dalam kasus agama, dan fatwa-fatwanya dikumpulkan dalam 'Kifayat al-Mufti' {cite:wikipedia-kifayatullah-dehlvi-en}{cite:wikipedia-kifayatullah-dehlvi-ar}.
 
-## Jamiat Ulama-e-Hind and public life
+## Asosiasi Cendekiawan India dan Kehidupan Publik
 
-He was appointed the first, interim president of Jamiat Ulama-e-Hind at its foundation in November 1919, and after Mahmud Hasan Deobandi's death became its second president on 6 September 1921, serving until 7 June 1940 {cite:wikipedia-kifayatullah-dehlvi-en}. He was a founding member of Jamia Millia Islamia, New Delhi, sitting on its foundation committee under Mahmud Hasan {cite:wikipedia-kifayatullah-dehlvi-en}. He drafted a fatwa recommending a boycott of British goods that was signed by around five hundred Muslim scholars {cite:wikipedia-kifayatullah-dehlvi-en}.
+Ia diangkat sebagai presiden interim pertama Asosiasi Cendekiawan India saat didirikan pada November 1919, dan setelah kematian Mahmood Hassan Deobandi, ia menjadi presiden kedua pada 6 September 1921, dan menjabat hingga 7 Juni 1940 {cite:wikipedia-kifayatullah-dehlvi-en}. Ia adalah anggota pendiri Millia Islamic University di New Delhi dan anggota komite pendirinya di bawah pengawasan Mahmood Hassan {cite:wikipedia-kifayatullah-dehlvi-en}. Ia menyusun fatwa yang menyerukan boikot barang-barang Inggris, yang ditandatangani oleh sekitar lima ratus ulama Muslim. {cite:wikipedia-kifayatullah-dehlvi-en}.
 
-## Faith, as the sources attest it
+## Sekolah ini sebagaimana dibuktikan oleh sumber-sumber
 
-The English article's lead describes him in text as a Hanafi jurist {cite:wikipedia-kifayatullah-dehlvi-en}, the Urdu article's lead does the same {cite:wikipedia-kifayatullah-dehlvi-ur}, and the Arabic biography carries al-Hanafi in his lineage {cite:wikipedia-kifayatullah-dehlvi-ar}. The English article's infobox gives his denomination as Sunni, his jurisprudence as Hanafi and his creed as Maturidi {cite:wikipedia-kifayatullah-dehlvi-en}; Wikidata records his religion as Islam only {cite:wikidata-kifayatullah-dehlvi}. The museum's data record sets out exactly how these attestations combine, and what rests on the infobox alone.
+Pendahuluan artikel berbahasa Inggris menggambarkannya sebagai seorang ahli hukum Hanafi {cite:wikipedia-kifayatullah-dehlvi-en}, dan pengantar artikel Urdu menggambarkannya seperti itu {cite:wikipedia-kifayatullah-dehlvi-ur}, dan garis keturunannya adalah 'Hanafi' dalam garis keturunannya dalam biografi Arab. {cite:wikipedia-kifayatullah-dehlvi-ar}. Infobox artikel bahasa Inggris mencantumkan sekte Sunni-nya, sekolah hukum Hanafi, dan kredo Maturidi-nya {cite:wikipedia-kifayatullah-dehlvi-en}; tetapi Wikidata mencatat agamanya hanya Islam {cite:wikidata-kifayatullah-dehlvi}. Log data museum secara akurat menunjukkan bagaimana sertifikat-sertifikat ini digabungkan dan apa yang hanya didasarkan pada kotak informasi.
 
-## Works
+## Karya-karyanya
 
-His best-known publication is Ta'limul Islam, four volumes of questions and answers in simple language for children and adults; his fatwas form Kifayat al-Mufti, and his early Arabic poem Raudur Rayyaahin appeared in 1909 {cite:wikipedia-kifayatullah-dehlvi-en}.
+Buku terkenalnya adalah 'Pendidikan Islam,' empat jilid tanya jawab dalam bahasa mudah untuk anak-anak maupun orang dewasa; fatwa yang dikumpulkannya termasuk 'Kifayat al-Mufti,' dan puisi Arab awalnya 'Rawd al-Rayahin' (Taman Bunga), yang diterbitkan pada tahun 1909. {cite:wikipedia-kifayatullah-dehlvi-en}.
 
-In his final years he withdrew from politics; he died of a liver illness on 31 December 1952 — a date the Urdu biography pairs as 13 Rabi' al-thani 1372 AH {cite:wikipedia-kifayatullah-dehlvi-ur} — and was buried at Mehrauli in Delhi near Qutbuddin Bakhtiar Kaki, his funeral attended by a hundred thousand people {cite:wikipedia-kifayatullah-dehlvi-en}.
+Di tahun-tahun terakhirnya, ia pensiun dari dunia politik; ia meninggal karena penyakit hati pada 31 Desember 1952—tanggal yang menurut biografi Urdu adalah 13 Rabi' al-Thani 1372 AH {cite:wikipedia-kifayatullah-dehlvi-ur} — Ia dimakamkan di Maharawli, Delhi, dekat Qutb al-Din Bakhtiar Kaki, dan pemakamannya dihadiri seratus ribu orang {cite:wikipedia-kifayatullah-dehlvi-en}.
 
 ## Sources
 
-- The defined source entities cited above, recorded in `data/source/`.
-- Revisions of this article must be dated, and must name the source that changed each fact.
+- Entitas sumber daya yang didefinisikan di atas, terdaftar di `data/source/`.
+- Revisi artikel ini harus diberi tanggal dan menyebutkan sumber yang mengubah setiap fakta.

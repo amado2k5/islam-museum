@@ -2,10 +2,12 @@
 id: person/al-abili-muhammad-ibn-ibrahim
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-abili-muhammad-ibn-ibrahim.md}
 ---
-## Overview
-Abu Abd Allah Muhammad ibn Ibrahim al-Abili, a Maghribi scholar of logic and the rational sciences. Ibn Khaldun attended him in Tunis and studied under him. {cite:mawsuat-a3lam-ulama-adaba p.22}
+
+## Summary
+Abu Abdullah Muhammad ibn Ibrahim al-Abli was a Moroccan scholar from the field of logic and rational sciences. Ibn Khaldun studied with him in Tunisia. {cite:mawsuat-a3lam-ulama-adaba p.22}
 
 ## Dates
-He was born in 681 AH (1282 CE) and died in 757 AH (1356 CE). {cite:mawsuat-a3lam-ulama-adaba p.22}
+He was born in 681 AH (1282 AD) and died in 757 AH (1356 AD). {cite:mawsuat-a3lam-ulama-adaba p.22}

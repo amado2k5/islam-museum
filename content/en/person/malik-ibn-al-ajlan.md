@@ -2,14 +2,15 @@
 id: person/malik-ibn-al-ajlan
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/malik-ibn-al-ajlan.md}
 ---
 
 ## Overview
-Malik ibn al-Ajlan al-Salimi al-Khazraji, of the [[group/al-khazraj|Khazraj]], who lived in [[place/medina|Yathrib]] before Islam. {cite:kamil-ibn-al-athir p.487-488}
+Malik bin Al-Ajlan Al-Sulaymi Al-Khazraji, dari [[group/al-khazraj|Khazraj]], yang tinggal di [[place/medina|Yathrib]] Sebelum Islam. {cite:kamil-ibn-al-athir p.487-488}
 
-## The killing of al-Futayyun
-Ibn al-Athir relates that when his sister was given in marriage, she told him that she would go in to al-Futayyun the Jew before her husband. Malik went in to him and killed him, and then fled to Syria. {cite:kamil-ibn-al-athir p.487-488}
+## Pembunuhan Para Takdir
+Ibn al-Athir menceritakan bahwa ketika saudara perempuannya menikah, ia mengatakan akan masuk ke desa Yahudi Petayoun sebelum suaminya. Malik masuk dan membunuhnya, lalu melarikan diri ke Suriah. {cite:kamil-ibn-al-athir p.487-488}
 
-## His legacy
-Abu Jubayla al-Khazraji sought refuge with him, and swore that he would not touch perfume until he had humbled the Jews of Yathrib. Ibn al-Athir counts the killing of al-Futayyun as the first victory of the Ansar over Medina. {cite:kamil-ibn-al-athir p.487-488}
+## Legacy
+Abu Jubayla al-Khazraji mencari perlindungan kepadanya dan bersumpah tidak akan menyentuh parfum itu sampai orang Yahudi Yathrib dipermalukan. Ibn al-Athir menganggap pembunuhan orang Fatinit sebagai kemenangan pertama bagi Ansar atas kota tersebut. {cite:kamil-ibn-al-athir p.487-488}

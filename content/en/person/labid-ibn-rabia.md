@@ -2,24 +2,25 @@
 id: person/labid-ibn-rabia
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/labid-ibn-rabia.md}
 ---
 
-## Overview
-[[person/labid-ibn-rabia|Labid ibn Rabi'a al-Kilabi al-Ja'fari]], Abu Aqil, "the well-known poet". {cite:ibn-hajar-isaba p.1297} Al-Marzubani in his dictionary describes him as a brave knight, a poet and generous, who composed poetry for a long time in the pre-Islamic period and then became Muslim. {cite:ibn-hajar-isaba p.1298}
+## Ringkasan
+[[person/labid-ibn-rabia|Labid ibn Rabi'ah]] Al-Kilabi Al-Ja'fari, Abu Aqil, "Penyair Terkenal" {cite:ibn-hajar-isaba p.1297}. Al-Marzubani menggambarkannya dalam kamusnya sebagai seorang ksatria, penyair, dan penyair yang sangat berani, yang menulis puisi pada era pra-Islam untuk waktu yang lama dan kemudian memeluk Islam {cite:ibn-hajar-isaba p.1298}.
 
-## His Islam and his poetry
-When [[person/umar-ibn-al-khattab|Umar]] wrote to his governor in Kufa to ask Labid and al-Aghlab al-Ajli what they had composed of poetry in Islam, Labid said: "God has replaced poetry for me with the chapters of the Cow and the Family of Imran." Umar increased his stipend. {cite:ibn-hajar-isaba p.1298} It is said that he composed in Islam only one verse, and there is disagreement about which. {cite:ibn-hajar-isaba p.1298} It is established that the Prophet said that the truest word a poet ever said was a word of Labid's. {cite:ibn-hajar-isaba p.1298}
+## Islam dan Puisinya
+ketika ia menulis [[person/umar-ibn-al-khattab|usia]] kepada gubernurnya di Kufa untuk menanyakan kepada Labid dan Al-Aghlab Al-'Ajli tentang puisi apa yang mereka bawa ke Islam. Labid berkata: Tuhan telah menggantikan saya dengan puisi Surah Al-Baqarah dan Al-Imran, sehingga Umar meningkatkan kemurahan hatinya {cite:ibn-hajar-isaba p.1298}. Dikatakan bahwa ia hanya mengucapkan satu ayat dalam Islam, dan ada perbedaan pendapat mengenai spesifikasinya {cite:ibn-hajar-isaba p.1298}. Terbukti bahwa nabi berkata bahwa firman paling benar yang diucapkan penyair adalah firman Labid {cite:ibn-hajar-isaba p.1298}.
 
-## The attribution of verses
-Abu Umar says that a verse some attribute to him is not his, but belongs to Qurada ibn Nafatha; and that his poem beginning "Surely all things other than God are vain" shows in some of its verses that he composed it in Islam. Ibn Hajar objects that it is the poem he recited to Quraysh before his Islam, in the well-known story of [[person/uthman-ibn-mazun|Uthman ibn Maz'un]] in the biography. {cite:ibn-hajar-isaba p.1298}
+## rasio ayat
+Abu Umar menyebutkan bahwa sebuah ayat yang oleh sebagian orang dikaitkan dengannya bukanlah miliknya, melainkan kepada Qarda ibn Nafatha, dan puisinya, yang dimulai dengan "Sesungguhnya, segala sesuatu kecuali Allah adalah palsu," beberapa ayatnya menunjukkan bahwa ia menulisnya dalam Islam; Ibn Hajar melanjutkan dengan mengatakan bahwa puisi itu adalah puisi yang ia bacakan untuk Quraisy sebelum ia masuk Islam dalam sebuah cerita [[person/uthman-ibn-mazun|Othman bin Maz'oon]] Terkenal dalam biografi {cite:ibn-hajar-isaba p.1298}.
 
-## His death and age
-The views on this question are many in *al-Isaba*. We present them in the section on the views at the top of the page.
+## Kematian dan Usianya
+Ada banyak pendapat mengenai masalah ini terkait kejadian tersebut; kami menyajikannya yang tersusun di bagian opini di bagian atas halaman.
 
-## His elegy for his brother Arbad
-Ibn Ishaq relates that [[person/arbad-ibn-qays|Arbad ibn Qays]] was Labid's brother on their mother's side, and gives six elegies by him after [[event/death-of-arbad-ibn-qays|his death by lightning]] on his return from the delegation of the Banu Amir. See [[work/labid-elegies-for-arbad|Labid's elegies for Arbad]]. {cite:ibn-hisham-saqqa 4/215} {cite:ibn-hisham-saqqa 4/219}
+## Eleginya adalah saudaranya Irbid
+Ibn Ishaq menyebutkan bahwa [[person/arbad-ibn-qays|Irbid ibn Qais]] Ia adalah saudara laki-laki dari pihak ibu Labid, dan ia juga menyebutkan enam elegi di dalamnya. [[event/death-of-arbad-ibn-qays|Kematiannya akibat sambaran petir]] Setelah kembali dari delegasi Bani Amer; lihat [[work/labid-elegies-for-arbad|Ratapan Labid di Irbid]]. {cite:ibn-hisham-saqqa 4/215} {cite:ibn-hisham-saqqa 4/219}
 
-## From Sheikh Omar Abdelkafy's Tafsir lectures (episode 10)
+## Dari pelajaran Sheikh Omar Abdul Kafi: Penafsiran Al-Qur'an (Episode 10)
 
-The Sheikh distinguishes the speech of God from human speech as the difference between God and His creation, and mentions the Companion Labid ibn Rabi'a, author of a mu'allaqa, who held back from poetry after his Islam {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:24:00}. He says his ode is among the greatest seven poems in Arab history and was hung on the Kaaba, and that the Prophet asked Labid, 'Where is your poetry?' (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:24:30}. He relates that Labid said that after hearing the Qur'an he could not compose poetry, because his language felt shallow beside it, and that verse no longer ran on his tongue except like the creeping of ants {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:30:00}.
+Sheikh membedakan antara ucapan Allah dan ucapan manusia sebagai perbedaan antara Allah dan ciptaan-Nya, menyebut sahabat Labid ibn Rabi'ah, penulis Mu'allaqa, dan bahwa ia menahan diri dari puisi setelah memeluk Islam {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:24:00}. Disebutkan bahwa Mu'allaqa adalah salah satu dari tujuh puisi terbesar dalam sejarah Arab dan bahwa puisi itu digantung di Ka'bah, dan Nabi bertanya kepada Labid: Di mana puisimu? (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:24:30}. Diceritakan bahwa Labida mengatakan bahwa setelah mendengar Al-Qur'an, ia tidak bisa menulis puisi karena bahasanya dangkal di hadapannya, dan puisi itu tidak lagi mengalir di lidahnya kecuali seperti sengatan semut {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:30:00}.

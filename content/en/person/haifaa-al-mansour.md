@@ -2,26 +2,27 @@
 id: person/haifaa-al-mansour
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/haifaa-al-mansour.md}
 ---
 ## Summary
-Haifaa al-Mansour (born 10 August 1974) is a Saudi Arabian film director, one of the country's best-known and one of its first female filmmakers. {cite:wikipedia-haifaa-al-mansour-en} Her feature debut Wadjda (2012) was the first full-length feature shot entirely in Saudi Arabia. {cite:wikipedia-haifaa-al-mansour-en} No source read for this record names a school or affiliation for her personally, and her faith is recorded as unknown in her data record. {cite:wikipedia-haifaa-al-mansour-en}
+Haifa Al-Mansour (lahir 10 Agustus 1974) adalah seorang sutradara asal Saudi, salah satu sutradara paling terkenal di negaranya dan di antara para pelopor. {cite:wikipedia-haifaa-al-mansour-en} Film fitur pertamanya, "Oujda" (2012), adalah film fitur pertama yang sepenuhnya diambil di Arab Saudi. {cite:wikipedia-haifaa-al-mansour-en} Tidak ada sumber yang membaca register ini yang menyebutkan sekolah atau afiliasi pribadi dengannya, dan agamanya tercatat sebagai "tidak diketahui" dalam register datanya. {cite:wikipedia-haifaa-al-mansour-en}
 
-## Early life and education
-She is the eighth of twelve children of Abdul Rahman Mansour, a poet and lawyer, and grew up in Al-Hasa. {cite:wikipedia-haifaa-al-mansour-en} Her family was liberal and non-traditional: the children were allowed music, books, magazines, television and films at a time when cinemas were banned in Saudi Arabia, from 1983 until the ban was lifted in 2018. {cite:wikipedia-haifaa-al-mansour-en} With her father's encouragement she studied comparative literature at the American University in Cairo, worked at an oil company and taught English, and later completed a master's degree in film studies at the University of Sydney. {cite:wikipedia-haifaa-al-mansour-en}
+## Kehidupan Awal dan Pendidikan
+Ia adalah anak kedelapan dari dua belas bersaudara penyair dan pengacara Abdul Rahman Al-Mansour, dan ia tumbuh besar di Al-Ahsa. {cite:wikipedia-haifaa-al-mansour-en} Keluarganya liberal dan tidak konvensional: anak-anak diizinkan bermain musik, buku, majalah, televisi, dan film pada masa ketika bioskop dilarang di Arab Saudi dari tahun 1983 hingga larangan dicabut pada tahun 2018. {cite:wikipedia-haifaa-al-mansour-en} Dengan dorongan ayahnya, ia belajar sastra perbandingan di American University di Kairo, bekerja di sebuah perusahaan minyak, belajar bahasa Inggris, dan kemudian menyelesaikan gelar master studi film di University of Sydney. {cite:wikipedia-haifaa-al-mansour-en}
 
-## First films
-She began with three shorts — Who?, The Bitter Journey and The Only Way Out, the last winning prizes in the United Arab Emirates and the Netherlands — and the documentary Women Without Shadows, on the hidden lives of women in the Gulf Arab states, which won the Golden Dagger for Best Documentary at the Muscat Film Festival. {cite:wikipedia-haifaa-al-mansour-en}
+## Film-film awalnya
+Film ini dimulai dengan tiga film pendek — "Who?", "The Bitter Departure," dan "Me and the Other," yang memenangkan penghargaan di UEA dan Belanda — serta film dokumenter "Women Without a Shadow" tentang kehidupan tersembunyi perempuan Arab Teluk, yang memenangkan Golden Dagger untuk Dokumenter Terbaik di Muscat Festival. {cite:wikipedia-haifaa-al-mansour-en}
 
-## Wadjda
-Wadjda, which she wrote and directed, premiered at the 2012 Venice Film Festival; it tells of a 10-year-old girl in suburban Riyadh who dreams of owning and riding a green bicycle. {cite:wikipedia-haifaa-al-mansour-en} Because of the segregation of men and women, she directed much of it from a small van with a monitor and a walkie-talkie. {cite:wikipedia-haifaa-al-mansour-en} The film, backed by Rotana, was selected as Saudi Arabia's entry for Best Foreign Language Film at the Academy Awards, the first time Saudi Arabia had submitted a film. {cite:wikipedia-haifaa-al-mansour-en}
+## Oujda
+Pertunjukan "Oujda," yang ia tulis dan sutradarai, tayang perdana di Festival Venesia tahun 2012; cerita ini menceritakan kisah seorang gadis berusia sepuluh tahun di pinggiran Riyadh yang bermimpi memiliki dan mengendarai sepeda hijau. {cite:wikipedia-haifaa-al-mansour-en} Karena perbedaan antara pria dan wanita, banyak dari mereka dikeluarkan dari truk kecil dengan layar dan perangkat radio. {cite:wikipedia-haifaa-al-mansour-en} Film ini, yang didukung oleh Rotana, terpilih sebagai nominasi untuk Arab Saudi untuk Oscar Film Berbahasa Asing Terbaik, menandai pertama kalinya Arab Saudi mengirimkan sebuah film. {cite:wikipedia-haifaa-al-mansour-en}
 
-## Reception and criticism
-She did not intend her work to focus on women's issues but found them too important not to address, and both Who? and Women Without Shadows deal with the custom of the abaya. {cite:wikipedia-haifaa-al-mansour-en} The English article records that she received hate mail and criticism for being unreligious, which she denies, and praise from Saudis for encouraging discussion of topics usually considered taboo. {cite:wikipedia-haifaa-al-mansour-en} That denial names no affiliation, and it is recorded here as she is reported to have made it, without any school being inferred for her. {cite:wikipedia-haifaa-al-mansour-en}
+## Resepsi dan Kritik
+Ia tidak bermaksud karyanya berfokus pada isu perempuan, tetapi ia merasa terlalu penting untuk ditinggalkan, dan "Siapa?" serta "Perempuan Tanpa Bayangan" biasanya membahas abaya. {cite:wikipedia-haifaa-al-mansour-en} Artikel berbahasa Inggris menyebutkan bahwa dia menerima pesan kebencian dan kritik bahwa dia tidak religius, yang dia bantah, serta pujian dari orang Saudi karena mendorong diskusi tentang topik yang biasanya dianggap tabu. {cite:wikipedia-haifaa-al-mansour-en} Penolakan ini tidak disebut sebagai kepunyaan, dan tercatat di sini seperti yang dikutip, tanpa menyimpulkan aliran pemikiran apapun. {cite:wikipedia-haifaa-al-mansour-en}
 
-## Later work
-Her Mary Shelley premiered at the 2017 Toronto International Film Festival, followed by Nappily Ever After (2018) and The Perfect Candidate (2019), the first feature supported by the new Saudi Film Council. {cite:wikipedia-haifaa-al-mansour-en} She served on the Un Certain Regard jury at Cannes in 2015 and received a Crystal Award at Davos in 2019 for her leadership in cultural transformation in the Arab world. {cite:wikipedia-haifaa-al-mansour-en} She lives in California with her husband, the American diplomat Bradley Niemann, and their two children. {cite:wikipedia-haifaa-al-mansour-en}
+## Karya-karya Selanjutnya
+"Mary Shelley" tayang perdana di Toronto Festival pada tahun 2017, diikuti oleh "Always Happy" (2018) dan "The Perfect Candidate" (2019), film pertama yang didukung oleh New Saudi Film Council. {cite:wikipedia-haifaa-al-mansour-en} Ia menjadi anggota juri untuk "A Certain Look" di Cannes pada tahun 2015 dan memenangkan Crystal Prize di Davos pada tahun 2019 atas kepemimpinannya dalam transformasi budaya di dunia Arab. {cite:wikipedia-haifaa-al-mansour-en} Dia tinggal di California bersama suaminya, diplomat Amerika Bradley Nieman, dan dua anak mereka. {cite:wikipedia-haifaa-al-mansour-en}
 
 ## Sources
-- The defined source entities cited above, recorded in `data/source/`.
-- Revisions of this article must be dated, and must name the source that changed each fact.
+- Entitas sumber yang disebutkan di atas, terdaftar di `data/source/`.
+- Revisi artikel ini harus diberi tanggal dan menyebutkan sumber yang mengubah setiap insiden.

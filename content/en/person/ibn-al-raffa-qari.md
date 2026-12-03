@@ -2,10 +2,11 @@
 id: person/ibn-al-raffa-qari
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibn-al-raffa-qari.md}
 ---
 ## Overview
-Abu'l-Husayn Ibn al-Raffa' the Reader, pupil of Abu'l-Hasan Ibn al-Khashshab; sweet-voiced and excellent in recitation, among the finest readers of his time together with Abu 'Abdallah Ibn al-Dajjaji. {cite:muntazam-ibn-al-jawzi j.7 p.227-228}
+Abu al-Husayn ibn al-Rafa sang pembaca perkata, murid Abu al-Hasan ibn al-Khashab; ia memiliki suara yang lembut dan luar biasa dalam pembacaan, dan termasuk di antara pembaca terbaik pada zamannya bersama Abu Abdullah ibn al-Dajaji. {cite:muntazam-ibn-al-jawzi j.7 p.227-228}
 
-## The affair of al-Usayfir
-In 94 [sic: i.e. the fourth century] al-Usayfir al-Muntafiqi held up the hajj caravan; the two readers entered to him and he granted them the pilgrims' gifts and monies, over a thousand thousand dinars; and when Abu'l-Husayn b. Buwayh reached Baghdad he took the pair and set them for the tarawih prayer, alternating the lead — and people grew eager for tarawih because of them. {cite:muntazam-ibn-al-jawzi j.7 p.227-228}
+## Kasus Burung
+Pada tahun 94 [yaitu, abad keempat], al-Asifir al-Muntafiqi mengangkat gerobak ziarah; para pembaca masuk dan memberikan hadiah serta uang kepada para peziarah, lebih dari seribu ribu dinar; dan ketika Abu al-Husayn ibn Buyah tiba di Baghdad, ia membawa pasangan itu dan mengatur mereka untuk shalat Taraweeh, bergantian antara kepala — dan orang-orang menjadi sangat antusias untuk Tarawih karena mereka. {cite:muntazam-ibn-al-jawzi j.7 p.227-228}

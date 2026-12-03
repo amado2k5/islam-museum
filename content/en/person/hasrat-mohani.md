@@ -2,32 +2,33 @@
 id: person/hasrat-mohani
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/hasrat-mohani.md}
 ---
 
-# Hasrat Mohani
+# Aku menyesal Mohani
 
-Syed Fazl-ul-Hasan (1875 – 13 May 1951), known by his pen name Hasrat Mohani, was an Indian independence activist and one of the best-loved Urdu poets of his century {cite:wikipedia-hasrat-mohani-en}. He was the first person to demand complete independence for India, at the Ahmedabad session of Congress in 1921, and he coined the slogan "Inquilab Zindabad" {cite:wikipedia-hasrat-mohani-en}{cite:wikipedia-hasrat-mohani-ar}.
+Syed Fazl Al-Hassan (1875 – 13 Mei 1951), yang dikenal dengan nama pena 'Hasrat Mohani', adalah seorang aktivis kemerdekaan India dan salah satu penyair Urdu paling terkemuka pada masanya. {cite:wikipedia-hasrat-mohani-ar}. Ia adalah orang pertama yang menuntut kemerdekaan penuh India pada sesi Konferensi Ahmedabad tahun 1921, dan merupakan penulis slogan 'Hidup Kudeta {cite:wikipedia-hasrat-mohani-ar}{cite:wikipedia-hasrat-mohani-en}.
 
-## Early life and education
+## Kehidupan Awal dan Pendidikan
 
-He was born at Mohan, a town in Unnao district; "Mohani" refers to Mohan, and his ancestors had migrated from Nishapur in Iran {cite:wikipedia-hasrat-mohani-en}. His birth date is contested in every direction: the English article gives 1 January 1875 while warning that many books give 1880 or 1881 {cite:wikipedia-hasrat-mohani-en}, the Urdu article gives 4 October 1875 {cite:wikipedia-hasrat-mohani-ur}, and the Arabic article gives 14 October 1878 {cite:wikipedia-hasrat-mohani-ar}. He topped his school examinations in mathematics, studied at the Muhammadan Anglo-Oriental College at Aligarh — from which he was expelled three times for criticising the British — and took his BA in 1903 {cite:wikipedia-hasrat-mohani-en}. His teachers in poetry were Tasleem Lucknawi and Naseem Dehlvi {cite:wikipedia-hasrat-mohani-en}.
+Ia lahir di Mohan, distrik Unaw; dan 'Mohani' berasal dari Mohan, dan leluhurnya telah bermigrasi dari Nishapur di Iran {cite:wikipedia-hasrat-mohani-en}. Tanggal lahirnya diperdebatkan di segala arah: bahasa Inggris menyatakan 1 Januari 1875, memperingatkan bahwa banyak buku menyebutkan tahun 1880 dan 1881 {cite:wikipedia-hasrat-mohani-en}, dan Urdu memberikan 4 Oktober 1875 {cite:wikipedia-hasrat-mohani-ur}, dan Arab menyatakan 14 Oktober 1878 {cite:wikipedia-hasrat-mohani-ar}. Ia unggul dalam ujian matematika sekolahnya, belajar di Anglo-Eastern Mohammedan College di Alikra—dari mana ia dikeluarkan tiga kali karena mengkritik Inggris—dan meraih gelar sarjana pada tahun 1903. Guru-gurunya dalam puisi adalah Tasleem Lakhnavi dan Naseem Dehlawi {cite:wikipedia-hasrat-mohani-en}.
 
-## Poetry and the press
+## Puisi dan Jurnalisme
 
-From 1903 he published the magazine Urdu-e-Mualla {cite:wikipedia-hasrat-mohani-en}. His works include the Kulliyat-e-Hasrat Mohani, a commentary on Ghalib's poetry, Nukaat-e-Sukhan and Mushahidaat-e-Zindaan, his observations in prison {cite:wikipedia-hasrat-mohani-en}. His ghazal "Chupke Chupke Raat Din" became famous across the subcontinent, and he also wrote verses expressing deep love for Krishna and often went to Mathura for Janmashtami {cite:wikipedia-hasrat-mohani-en}.
+Sejak tahun 1903, ia menerbitkan majalah 'Urdu Ma'la' {cite:wikipedia-hasrat-mohani-en}. Di antara karyanya adalah 'Kulliyat-e-Hasrat Mohani' dan komentarnya atas puisi Ghalib, 'Nuqat-e-Sokhan,' serta 'Pengamatan Penjara.' Ghazalnya 'Chupke Chupke Raat Dan' menjadi terkenal di seluruh anak benua, dan ia juga menulis bait cinta kepada Krishna serta biasa pergi ke Mathura saat festival Janmashtami {cite:wikipedia-hasrat-mohani-en}.
 
-## Politics
+## Politik
 
-He belonged to the Congress for many years and to the Muslim League, whose president he was in 1919 {cite:wikipedia-hasrat-mohani-en}. He was jailed repeatedly, first in 1903, and campaigned until complete independence became Congress policy {cite:wikipedia-hasrat-mohani-en}. He was among the founders of the Communist Party of India; his Kanpur house was a centre of preparation for the first all-India Communist conference of December 1925, whose reception committee he chaired {cite:wikipedia-hasrat-mohani-en}. He opposed the Partition of India, resigned from the League when the partition plan was declared in June 1947, chose to remain in India to represent its remaining Muslims, and sat in the Constituent Assembly — though he never signed the constitution {cite:wikipedia-hasrat-mohani-en}.
+Ia bergabung dengan konferensi tersebut selama bertahun-tahun dan Liga Islam, yang ia pimpin pada tahun 1919. {cite:wikipedia-hasrat-mohani-ar}. Ia dipenjara berulang kali, mulai tahun 1903, dan melanjutkan kampanye untuk kemerdekaan penuh hingga Kongres mengadopsi kebijakan {cite:wikipedia-hasrat-mohani-en}. Ia adalah salah satu pendiri Partai Komunis India; rumahnya di Kanpur menjadi pusat persiapan untuk Kongres Komunis Seluruh India pertama pada Desember 1925, dan ia memimpin panitia penerimaannya {cite:wikipedia-hasrat-mohani-en}. Ia menentang pembagian India, mengundurkan diri dari Liga ketika rencana pembagian diumumkan pada Juni 1947, memilih tetap tinggal di India mewakili umat Muslim yang tersisa, dan duduk di Majelis Konstituante, meskipun ia tidak pernah menandatangani konstitusi {cite:wikipedia-hasrat-mohani-en}.
 
-## Faith, as the sources attest it
+## Agama sebagaimana dibuktikan oleh sumber
 
-The English article calls him personally "a religious practicing Muslim" who led a simple life, stayed in mosques rather than official residences when in Delhi, and performed Hajj several times {cite:wikipedia-hasrat-mohani-en}. No article names a school for him, and Wikidata records his religion as Islam only {cite:wikidata-hasrat-mohani}. His communism was a political commitment, recorded above as politics; the museum's data record leaves his school unknown and sets out the evidence exactly.
+Artikel berbahasa Inggris menggambarkan pria itu sebagai "Muslim taat yang taat" yang menjalani hidup sederhana, tinggal di masjid bukan di kediaman resmi saat berada di Delhi, dan beberapa kali melakukan Haji {cite:wikipedia-hasrat-mohani-en}. Tidak ada artikel yang menyebutnya sekte, dan Wikidata hanya menyebut agamanya sebagai "Islam" {cite:wikidata-hasrat-mohani}. Komunismenya adalah komitmen politik yang telah dicatat di atas sebagai gantinya; catatan museum menjaga doktrinnya tetap tidak diketahui sambil menyajikan bukti apa adanya.
 
-He died on 13 May 1951 at Lucknow {cite:wikipedia-hasrat-mohani-en}{cite:wikipedia-hasrat-mohani-ur}. A Hasrat Mohani Memorial Library and Hall stand in Karachi, and India Post issued a commemorative stamp for him in 2014 {cite:wikipedia-hasrat-mohani-en}.
+Ia meninggal pada 13 Mei 1951 di Lucknow {cite:wikipedia-hasrat-mohani-en}{cite:wikipedia-hasrat-mohani-ur}. Ia memiliki perpustakaan dan aula peringatan di Karachi, dan India menerbitkan perangko peringatan untuknya pada tahun 2014 {cite:wikipedia-hasrat-mohani-en}.
 
 ## Sources
 
-- The defined source entities cited above, recorded in `data/source/`.
-- Revisions of this article must be dated, and must name the source that changed each fact.
+- Entitas sumber yang disebutkan di atas, terdaftar di `data/source/`.
+- Revisi artikel ini harus diberi tanggal dan menyebutkan sumber yang mengubah setiap insiden.

@@ -2,27 +2,28 @@
 id: person/khalid-al-musleh
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/khalid-al-musleh.md}
 ---
 
-## Summary
+## Ringkasan
 
-Khalid ibn Abdullah ibn Muhammad Al-Musleh (born 1385 AH / 1965 CE) is a Saudi scholar and professor of fiqh at the College of Sharia of Qassim University, born in Mecca, a close student and companion of Muhammad ibn Salih Al-Uthaymeen, mufti on Al-Resalah channel's Yastaftunak programme, with an official YouTube channel (@almosleh) carrying his lessons and fatwas. {cite:wikipedia-khalid-al-musleh-ar} {cite:youtube-almosleh}
+Khalid bin Abdullah bin Muhammad Al-Musleh (lahir 1385 H / 1965 M) adalah seorang cendekiawan Saudi dan profesor hukum di College of Sharia Universitas Qassim. Ia lahir di Mekah dan merupakan salah satu murid dan sahabat paling terkemuka Muhammad bin Salih Al-Uthaymeen. Ia mengeluarkan fatwa di program 'Yastatounk' di saluran Al-Ritosay, dan memiliki saluran YouTube resmi (@almosleh) yang memuat pelajaran dan fatwa-nya. {cite:wikipedia-khalid-al-musleh-ar} {cite:youtube-almosleh}
 
 ## Career
 
-Al-Musleh began studying under Muhammad ibn Salih Al-Uthaymeen in 1403 AH, accompanied him constantly from 1408 AH until his death, married his daughter in 1407 AH, and was one of three men Al-Uthaymeen appointed to teach in his circle; he also read under Abd Allah al-Bassam, Ali ibn Muhammad al-Zamil and Abd Allah al-Falih, and benefited from Ibn Baz and Al-Albani through questions and correspondence. {cite:wikipedia-khalid-al-musleh-ar} He first studied information systems at the King Fahd University of Petroleum and Minerals, then sharia at Imam University's Qassim branch; his master's thesis treated purchase incentives and their rulings in Islamic fiqh, and his doctorate examined his teacher Ibn Uthaymeen's fiqh in an empirical study. {cite:wikipedia-khalid-al-musleh-ar} He served as imam and khatib of the al-Olaya Mosque in Unaizah, then as professor of fiqh at Qassim University, and the article lists him as a member of Muslim World League bodies including its scientific-miracles commission, its fiqh academy and the board of the International University of Khatam al-Mursalin. {cite:wikipedia-khalid-al-musleh-ar}
+Al-Muslih mulai mencari ilmu di bawah Muhammad bin Salih al-Uthaymeen pada tahun 1403 H, tinggal bersamanya dari tahun 1408 H hingga kematiannya, menikahi putrinya pada tahun 1407 H, dan menjadi salah satu dari tiga orang yang ditunjuk al-Uthaymeen untuk mengajar di lingkarannya. Ia juga belajar di bawah bimbingan Abdullah al-Bassam, Ali ibn Muhammad al-Zamil, dan Abdullah al-Falih, serta mendapat manfaat dari Ibn Baz dan al-Albani melalui pertanyaan dan korespondensi. {cite:wikipedia-khalid-al-musleh-ar} Al-Muslih belajar Sistem Informasi di Universitas Minyak dan Mineral King Fahd, kemudian Syariah di cabang Universitas Imam Muhammad bin Saud di Qassim. Tesis masternya berjudul 'Insentif Pilihan untuk Pembelian dan Putusannya dalam Hukum Islam,' dan tesis doktoralnya tentang yurisprudensi gurunya Ibn Uthaymeen, sebuah studi lapangan. {cite:wikipedia-khalid-al-musleh-ar} Al-Musleh bekerja sebagai imam dan pengkhotbah di Masjid Al-Olaya di Unaizah, kemudian sebagai profesor hukum di College of Sharia di Universitas Qassim, dan sebagai anggota badan-badan yang berafiliasi dengan Muslim World League, termasuk Komite Keajaiban Ilmiah, Akademi Fiqh, dan Dewan Pengawas Universitas Internasional Khatam al-Mursaleen, menurut artikel tersebut. {cite:wikipedia-khalid-al-musleh-ar}
 
-## Works
+## Karya
 
-His books include Genetically Modified Foods: A Sharia View, Gifts of Workers and Employees, Rulings of Mourning, commentaries on Al-Aqida al-Wasitiyya, Al-Aqida al-Tahawiyya and Al-Waraqat in usul al-fiqh, Harvest of the Pulpits, and proposed solutions to the white-lands problem. {cite:wikipedia-khalid-al-musleh-ar} He appears as mufti on Al-Resalah channel's Yastaftunak programme, and his lessons and fatwas are published on his official YouTube channel, whose video descriptions point to it and to his official website almosleh.com. {cite:wikipedia-khalid-al-musleh-ar} {cite:youtube-almosleh}
+Di antara karya-karya Al-Muslih adalah: "Makanan yang Dimodifikasi Secara Genetika: Perspektif Syariah," "Hadiah untuk Pekerja dan Karyawan," "Putusan Berkabung," komentar atas "Kredo Al-Wasitiyyah," "Kredo Al-Tahawiyyah," "Makalah dalam Prinsip Yurisprudensi," "Memanen mimbar," dan "Solusi yang Diusulkan untuk Menyelesaikan Masalah Tanah Putih." {cite:wikipedia-khalid-al-musleh-ar} Ia memiliki kehadiran televisi sebagai mufti di program "They Ask You" di saluran Al-Resalah, dan ia memiliki pelajaran serta fatwa yang dipublikasikan di saluran YouTube resminya, yang merujuk deskripsi klip-klipnya kepadanya dan situs web resminya almosleh.com. {cite:wikipedia-khalid-al-musleh-ar} {cite:youtube-almosleh}
 
-## Views and criticism
+## Posisi dan Kritik
 
-This section reports what the sources attribute to him; the museum adopts no verdict. The single article available records no prominent criticism of him and no well-known controversy; nothing is added beyond it. His school of law is not recorded in this entry, because the article names none for him and Wikidata records only his religion as Islam. {cite:wikipedia-khalid-al-musleh-ar} {cite:wikidata-khalid-al-musleh}
+Bagian ini menyajikan apa yang sumber-sumber atribusikan kepada penulis biografi, tanpa museum mengambil penilaian terhadapnya; sumber yang tersedia di sini adalah satu esai biografi yang tidak menyajikan kritik yang ditujukan kepadanya atau perdebatan terkenal tentangnya, sehingga tidak menambah apa yang terkandung di dalamnya. Dicatat bahwa afiliasi intelektualnya tidak tercatat dalam catatan ini sebagai aliran pemikiran yurisprudensi, karena artikel tersebut tidak menyebutkan aliran pemikirannya, dan Wikidata hanya menyebutkan agamanya Islam tanpa rincian lebih lanjut. {cite:wikipedia-khalid-al-musleh-ar} {cite:wikidata-khalid-al-musleh}
 
-## References
+## Referensi
 
-- Arabic Wikipedia article «خالد المصلح», revision 75830813.
-- Wikidata item Q12210031.
-- Khalid Al-Musleh's official YouTube channel (@almosleh).
+- Artikel Wikipedia Arab "Khaled Al-Muslih," 75830813 ulasan.
+- Elemen Wikidata Q12210031.
+- Saluran YouTube resmi Khaled Al-Musleh (@almosleh).

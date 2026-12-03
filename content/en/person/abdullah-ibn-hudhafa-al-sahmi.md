@@ -2,19 +2,23 @@
 id: person/abdullah-ibn-hudhafa-al-sahmi
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/abdullah-ibn-hudhafa-al-sahmi.md}
 ---
 ## Summary
-Of Banu Sahm, he emigrated to Abyssinia. Ibn Ishaq describes him as the envoy of the Messenger of God to Khosrow {cite:ibn-hisham-saqqa 4/8}.
+From Banu Sahm, he migrated to Abyssinia; Ibn Ishaq describes him as the Messenger of God to Khosrow. {cite:ibn-hisham-saqqa 4/8}
 
-## In the chapter on the emigration to Abyssinia
-Ibn Ishaq mentioned him among Banu Sahm, and described him as "the envoy of the Messenger of God to Khosrow" {cite:ibn-hisham-saqqa 4/8}. The book does not give the details of his mission here. They are reviewed in the chapter on the Prophet's envoys to the kings (p.254-255, a later batch).
+## In the Abyssinian emigrants chapter
+Ibn Ishaq mentioned him in Banu Sahm and described him as "the Messenger of God to Khosrow." {cite:ibn-hisham-saqqa 4/8} The book does not present the details of his letter here; a retreat in the chapter on the Prophet's messengers to kings (pp. 254-255, later edition).
 
 ## Tribe
-According to Ibn Ishaq, he belongs to [[group/banu-sahm|Banu Sahm]] {cite:ibn-hisham-saqqa 4/8}.
+According to Ibn Ishaq, he is attributed to [[group/banu-sahm|Bani Sahm]] {cite:ibn-hisham-saqqa 4/8}
 
-## His humour in the expedition of Alqama
-Ibn Hisham relates from Abu Sa'id al-Khudri that Alqama ibn Mujazziz appointed him over a group of his army, and "he had a sense of humour". He lit a fire, took an oath of hearing and obedience from the people, and then commanded them to leap into it. When they were about to, he said: "Sit down, I was only joking with you." When the Prophet heard of it, he said: "Whoever commands you to disobedience, do not obey him." See [[event/sariyya-of-alqama-to-jeddah|the expedition]] {cite:ibn-hisham-saqqa 4/289}.
+## His joke in the secret of Alqama
+Ibn Hisham narrates from Abu Sa'id al-Khudri that Alqama ibn Mujazz appointed him over a group of his army, "and it was a joke." He lit a fire and made the people listen and obey, then resolved to persevere. When they became obedient, he said: Sit down, for I was only laughing with you. When the Prophet heard this, he said: Whoever commands you to commit a sin among them, do not obey him; see [[event/sariyya-of-alqama-to-jeddah|Confidentiality]]. {cite:ibn-hisham-saqqa 4/289}
 
 ## From Omar Abdelkafy's programme Bustan al-Amal
-The Sheikh relates that Abdullah ibn Hudhafa al-Sahmi was taken prisoner with some Companions, and the Byzantine king offered him half his kingdom to become Christian; he refused, and was threatened with a cauldron of boiling oil into which two prisoners were thrown until their flesh melted; then Abdullah agreed to kiss the king's head on condition that all the prisoners be freed, and when they returned to Medina Umar rose and kissed his head, and the Companions followed. {cite:assabile-omar-abdelkafy bustan-el-amal/ep15 00:03:30} {cite:assabile-omar-abdelkafy bustan-el-amal/ep15 00:04:00} {cite:assabile-omar-abdelkafy bustan-el-amal/ep15 00:05:00} {cite:assabile-omar-abdelkafy bustan-el-amal/ep15 00:05:30}
+The sheikh narrates that Abdullah ibn Hudhafah al-Sahmi captured some companions, and the king of the Byzantines offered to convert to Christianity and share his kingdom, but he refused. He threatened him with a pot of boiling oil, into which two prisoners were thrown until their flesh melted. Then Abdullah agreed to kiss the king's head on condition that all the captives be released. When they returned to Medina, Umar stood up, kissed his head, and the companions followed him. {cite:assabile-omar-abdelkafy bustan-el-amal/ep15 00:03:30} {cite:assabile-omar-abdelkafy bustan-el-amal/ep15 00:04:00} {cite:assabile-omar-abdelkafy bustan-el-amal/ep15 00:05:00} {cite:assabile-omar-abdelkafy bustan-el-amal/ep15 00:05:30}
+
+## In the Encyclopedia of Islamic Content
+The card mentions that he was one of the earliest Quraysh and is said to have witnessed Badr. It is mentioned from his virtues that he was in the army Umar sent to the Byzantines, where he was captured and offered Christianity in exchange for the King of Brum sharing his rule with him {cite:islamenc 108/10278}.

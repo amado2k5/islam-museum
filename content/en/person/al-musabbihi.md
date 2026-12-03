@@ -2,10 +2,11 @@
 id: person/al-musabbihi
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-musabbihi.md}
 ---
 ## Overview
-The amir al-Mukhtar 'Izz al-Mulk Muhammad b. 'Ubaydallah b. al-Qasim b. Ahmad al-Musabbihi, katib; he was in the service of al-Hakim bi-Amr Allah, lord of Egypt, in 397 and headed the diwan of arrangement. {cite:wafayat-ayan}
+Emir Mukhtar adalah kehormatan bagi Raja Muhammad ibn Ubayd Allah ibn al-Qasim ibn Ahmad al-Masbahi, seorang juru tulis; ia melayani orang bijak Amr Allah, Tuhan Mesir, pada tahun 397 dan memimpin Diwan al-Artijar. {cite:wafayat-ayan}
 
-## His history
-The historian — author of the great Tarikh on Egypt's affairs: its governors, amirs, scholars and caliphs, its markets, majalis and prices, in thirteen thousand folios whose substance makes all else dispensable; his other works include al-Talwih, al-Tasrih, al-Gharq, al-Sharq, al-Ta'am, al-Idam, Darak al-baghya, Qisas al-anbiya', al-Mafatiha, al-Manakiha and al-Amthila li'l-duwal al-muqbila; he elegised his father the chief qadi 'Ubaydallah in verses. {cite:wafayat-ayan}
+## Sejarahnya
+Sejarawan — penulis sejarah besar tentang urusan Mesir: penguasa, pangeran, cendekiawan dan khalifah, pasarnya, wilayahnya, dan harganya, dalam tiga belas ribu halaman yang isinya membuat segala sesuatu yang lain tidak diperlukan; karya-karya lainnya meliputi Al-Tawih, Al-Tasiriyah, tenggelam, Timur, makanan, Idam, gendarmerie, pembalasan para Nabi, Mafatihah, pernikahan, dan contoh fungsi berikut; ayahnya juga menerima gelar Qaed Ubayd Allah dalam bentuk ayat. {cite:wafayat-ayan}

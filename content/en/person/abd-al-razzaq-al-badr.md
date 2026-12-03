@@ -2,28 +2,29 @@
 id: person/abd-al-razzaq-al-badr
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/abd-al-razzaq-al-badr.md}
 ---
 
 ## Summary
 
-Abd al-Razzaq ibn Abd al-Muhsin Al-Badr (born 22 Dhu al-Qa'da 1382 AH / 16 April 1963 CE) is a Saudi scholar born in al-Zulfi, a professor in the Aqidah department of the Islamic University of Madinah who also teaches in the Prophet's Mosque, son of the scholar Abd al-Muhsin Al-Abbad, and author of many works on the names of God, supplication and remembrance. {cite:wikipedia-abd-al-razzaq-al-badr-ar} {cite:wikidata-abd-al-razzaq-al-badr} His YouTube channel (@sheikhalbadr) carries his lessons; the English article recorded 226,000 subscribers for it at a June 2026 update, a dated platform figure. {cite:wikipedia-abd-al-razzaq-al-badr-en} {cite:youtube-sheikhalbadr}
+Abdul Razzaq bin Abdul Mohsen Al-Badr (born 22 Dhu al-Qi'dah 1382 AH / 16 April 1963 AD) is a Saudi scholar born in Zulfi, a professor in the Creed Department at the Islamic University of Medina, teaching at the Prophet's Mosque. He is the son of the scholar Abdul Mohsen Al-Abbad and authored many works on the Most Beautiful Names of Allah, supplications, and remembrances. {cite:wikipedia-abd-al-razzaq-al-badr-ar} {cite:wikidata-abd-al-razzaq-al-badr} He has a YouTube channel (@sheikhalbadr) that publishes his lessons. The English article recorded 226,000 subscribers in the June 2026 update, which is a dated number of posts. {cite:wikipedia-abd-al-razzaq-al-badr-en} {cite:youtube-sheikhalbadr}
 
 ## Career
 
-Al-Badr took all his degrees at the Islamic University of Madinah: a bachelor's in sharia, a master's in creed with a thesis on Abd al-Rahman al-Sa'di's efforts in establishing the creed, and a doctorate in creed with a thesis on the increase and decrease of faith and the ruling on the exception clause in it. {cite:wikipedia-abd-al-razzaq-al-badr-ar} He studied under his father Abd al-Muhsin Al-Abbad, and under Abd Allah al-Ghunayman and Ali Nasir Faqihi, as the article reports from Midad and Al-Shamela. {cite:wikipedia-abd-al-razzaq-al-badr-ar} He teaches in the university's Aqidah department and in the Prophet's Mosque, and his lessons and sermons are published through his official website al-badr.net and his YouTube channel. {cite:wikipedia-abd-al-razzaq-al-badr-ar} {cite:youtube-sheikhalbadr}
+Al-Badr obtained his degrees from the Islamic University of Madinah: a Bachelor's degree in Sharia, a Master's in Creed with a thesis on Abdulrahman Al-Saadi's efforts in establishing creed, and a PhD in Creed with a thesis titled "The Increase and Decrease of Faith and the Ruling on Exceptions in It." {cite:wikipedia-abd-al-razzaq-al-badr-ar} He studied under his father Abdul Mohsen Al-Abbad, Abdullah Al-Ghunayman, and Ali Nasser Faqihi, according to the article, citing the Al-Madad Encyclopedia and Al-Shamila Library. {cite:wikipedia-abd-al-razzaq-al-badr-ar} He works as a professor in the Department of Creed at the Islamic University and teaches at the Prophet's Mosque. His lessons and sermons are published on his official website al-badr.net and his YouTube channel. {cite:wikipedia-abd-al-razzaq-al-badr-ar} {cite:youtube-sheikhalbadr}
 
 ## Works
 
-His works include Fiqh of the Most Beautiful Names of God, Fiqh of Supplications and Remembrances, Hajj and the Refinement of Souls, A Study of Malik's Report on Istiwa, Al-Hawqala: Its Meaning, Virtues and Doctrinal Significance, Studies in the Everlasting Good Deeds, Al-Tuhfa al-Saniyya (a commentary on Ibn Abi Dawud's Ha'iyya), Remembrances of Purity and Prayer, A Commentary on Abu Dawud's Hashiya, Hadiths on Reforming Hearts, Hadiths on Faith, Hadiths on Character, Tadhkirat al-Mu'tasi (a commentary on Abd al-Ghani al-Maqdisi's creed) and a commentary on The Six Principles. {cite:wikipedia-abd-al-razzaq-al-badr-ar}
+Among Al-Badr's works are: "Jurisprudence of the Beautiful Names of Allah," "Jurisprudence of Supplications and Remembrances," "Hajj and Refinement of Souls," "A Study of Malik's Influence on Statuarism," "Al-Hawqalah: Its Concept, Virtues, and Doctrinal Significance," "Studies in the Lasting Righteous Ones," "Al-Tuhfa al-Sunniyyah, Explanation of Ibn Abi Dawood's Hayya," "Remembrances of Purity and Prayer," "Commentary on the Marginal Notes of Abu Dawood," "Hadiths of Islah al-Qulub," "Hadiths of Faith," "Hadiths of Morals," "Tadhkirat al-Mu'tasi, Explanation of the Creed of Abd al-Ghani al-Maqdisi," and "Explanation of the Six Principles." {cite:wikipedia-abd-al-razzaq-al-badr-ar}
 
-## Views and criticism
+## Positions and Criticism
 
-This section reports what the sources attribute to him; the museum adopts no verdict. The Arabic article describes him, in its own wording, as one of the notables of Ahl al-Sunna wa'l-Jama'a, and assigns him — on a single citation to the Mosannefat directory — to the Hanbali school and the Athari creed; the English article gives denomination Sunni and jurisprudence Hanbali. {cite:wikipedia-abd-al-razzaq-al-badr-ar} {cite:wikipedia-abd-al-razzaq-al-badr-en} This record registers no school for him, because the attribution rests on infoboxes of one source family, while Wikidata records only his religion as Islam. {cite:wikidata-abd-al-razzaq-al-badr}
+This section presents what sources attribute to the biography, without the museum adopting a judgment on it. The Arabic article describes him as one of the prominent figures of Ahl al-Sunnah wa al-Jama'ah, in its formulation, and attributes him—with a single reference to the Encyclopedia of Works—to the Hanbali school and the ancient creed, while the English article attributes him to the Sunnis in general and the Hanbali jurisprudence. {cite:wikipedia-abd-al-razzaq-al-badr-ar} {cite:wikipedia-abd-al-razzaq-al-badr-en} This record did not record a doctrine of his, because the attribution appears in the same source family infoboxes, and Wikidata only mentioned his religion as Islam. {cite:wikidata-abd-al-razzaq-al-badr}
 
 ## References
 
-- Arabic Wikipedia article «عبد الرزاق البدر», revision 76361814.
-- English Wikipedia article "Abdur-Razzaq al-Badr", revision 1367842885.
-- Wikidata item Q20426344.
-- Abd al-Razzaq Al-Badr's YouTube channel (@sheikhalbadr).
+- Arabic Wikipedia article "Abdul Razzaq Al-Badr," reviewed 76361814.
+- English Wikipedia article "Abdur-Razzaq al-Badr," 1367842885 review.
+- Wikidata element Q20426344.
+- Sheikh Abdul Razzaq Al-Badr's YouTube channel (@sheikhalbadr).

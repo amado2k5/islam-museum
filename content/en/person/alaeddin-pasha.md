@@ -2,9 +2,10 @@
 id: person/alaeddin-pasha
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/alaeddin-pasha.md}
 ---
-## Summary
-Alaeddin Pasha, son of Osman and brother of Sultan Orhan — a scholar of the shari'a and Islamic letters in al-Sallabi's account, and the originator of the 'new army' idea: a standing corps of captives raised on Islamic training, which Orhan adopted and implemented {cite:dawlat-uthmaniyya-salabi p. 54-55}.
+## Ringkasan
+Aladdin Ali bin Osman, saudara Sultan Orhan. Al-Salabi menyebutkan bahwa ia adalah seorang ulama hukum dan etika Islam, dan ia adalah pencetus ide pembentukan tentara baru (Yenigeri) ketika ia mengusulkan kepada saudaranya pembentukan tentara reguler yang terdiri dari tawanan dan tawanan yang akan menerima pendidikan Islam dan dilatih untuk perang. Orhan condong mendukung gagasan tersebut dan melaksanakannya {cite:dawlat-uthmaniyya-salabi p. 54-55}.
 
-The book credits the brothers' joint ordering of the young state — its judiciary and the continuing education of its youth — among the reasons the Ottomans could rise again from the ruins of Ankara {cite:dawlat-uthmaniyya-salabi p. 72}.
+Buku ini mengaitkan kepada rezim Orhan dan saudaranya Aladdin, keterampilan mereka dalam mengelola negara baru, mengelola peradilan, dan pendidikan berkelanjutan sebagai faktor-faktor yang menyebabkan kebangkitan negara Ottoman di antara reruntuhan bencana Ankara {cite:dawlat-uthmaniyya-salabi p. 72}.

@@ -2,13 +2,14 @@
 id: person/al-rabi-ibn-anas
 lang: en
 source_lang: ar
-translators: ["Claude Code (OCR-harvest worker B), claude-opus-5-5"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-rabi-ibn-anas.md}
 ---
-## Summary
-Al-Rabi' ibn Anas al-Bakri of Basra and Khurasan was one of the exegetes among the Successors; he transmitted from [[person/abu-al-aliya-al-riyahi|Abu al-Aliya]] and [[person/al-hasan-al-basri|al-Hasan al-Basri]] and died in 139 AH, as Ahmad Khalid Babakr notes from al-Jarh wa-l-Ta'dil and Tahdhib al-Tahdhib. {cite:qiraat-inda-al-tabari-thesis-umm-al-qura p.49}
+## Ringkasan
+Al-Rabi' ibn Anas al-Bakri dari Basra dan Khurasan termasuk di antara para penafsir di antara para khalifah; dilaporkan dari [[person/abu-al-aliya-al-riyahi|Abu Al-Alya]] و [[person/al-hasan-al-basri|Al-Hassan Al-Basri]] Ia meninggal pada tahun 139 H, seperti yang disebutkan Ahmad Khalid Babiker dari luka, gantungan, dan pengasahan kesempurnaan. {cite:qiraat-inda-al-tabari-thesis-umm-al-qura p.49}
 
-## His commentary in al-Tabari's Jami' al-Bayan
-The thesis says al-Rabi' ibn Anas's commentary left a clear mark on [[person/al-tabari|al-Tabari]]'s, and that al-Tabari used it through Ammar ibn al-Hasan, from Abd Allah ibn Abi Ja'far, from his father, from al-Rabi' ibn Anas. {cite:qiraat-inda-al-tabari-thesis-umm-al-qura p.49}
+## Penjelasannya dalam buku Jami' al-Bayan karya al-Tabari
+Tesis tersebut menyatakan bahwa interpretasi Al-Rabi' ibn Anas meninggalkan dampak yang jelas pada [[person/al-tabari|al-Tabari]] Al-Tabari menggunakannya melalui Ammar ibn al-Hasan, dari Abdullah ibn Abi Ja'far, dari ayahnya dari al-Rabi' ibn Nas. {cite:qiraat-inda-al-tabari-thesis-umm-al-qura p.49}
 
-## Notes for researchers
-- The biography here comes from the thesis's footnote alone; the original card drew on al-Zirikli's al-A'lam.
+## Catatan untuk Peneliti
+- Biografi di sini hanya diambil dari catatan kaki tesis; kartu aslinya didasarkan pada buku Al-Zarkili 'Al-Ilm' (Ilmu Al-Zarkili).

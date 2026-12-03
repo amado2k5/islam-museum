@@ -2,7 +2,8 @@
 id: person/al-thaqafi-al-jayyani-muhammad-ibn-al-hasan
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-thaqafi-al-jayyani-muhammad-ibn-al-hasan.md}
 ---
-## Overview
-Muhammad ibn al-Hasan al-Thaqafi al-Asimi al-Jayyani, a preacher, reciter, hadith scholar and man of letters from Jayyan in al-Andalus. He moved among the southern cities of al-Andalus. He was born in 570 AH (1174 CE) and died in 663 AH (1264 CE). {cite:mawsuat-a3lam-ulama-adaba p.831}
+## Ringkasan
+Muhammad ibn al-Hasan al-Thaqafi al-Asmi al-Jiyani, seorang pengkhotbah, pembaca hadis, dan tokoh sastra dari Jiyan di al-Andalus. Ia melakukan perjalanan ke kota-kota selatan al-Andalus. Ia lahir pada tahun 570 H (1174 M) dan meninggal pada 663 H (1264 M). {cite:mawsuat-a3lam-ulama-adaba p.831}

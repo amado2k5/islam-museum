@@ -2,23 +2,24 @@
 id: person/ahmad-shah-qajar
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ahmad-shah-qajar.md}
 ---
 
 # Ahmad Shah Qajar
 
 ## Summary
-Ahmad Shah Qajar (21 January 1898 – 21 February 1930) was the seventh and last shah of the Qajar dynasty, reigning from 16 July 1909 until the dynasty's deposition on 31 October 1925. Placed on the throne as a child after his father Mohammad Ali Shah was deposed by the constitutionalists, he reigned under regents, through the First World War occupation of his country and the 1921 coup that brought Reza Khan to power, and spent his last years in Europe attempting in vain to hold his crown. {cite:wikipedia-ahmad-shah-qajar-en} {cite:iranica-ahmad-shah-qajar}
+Ahmad Shah Qajar (January 21, 1898 – February 21, 1930) was the seventh and last Shah of the Qajar dynasty, ruling from July 16, 1909, until his deposition on October 31, 1925. He ascended the throne as a child after the constitutionalists deposed his father, Muhammad Ali Shah, and ruled under regency. During the occupation of his country during World War I and the 1921 coup that brought Reza Khan to power, he spent his final years in Europe trying in vain to retain his crown. {cite:wikipedia-ahmad-shah-qajar-en} {cite:iranica-ahmad-shah-qajar}
 
-## Accession and regency
-He was born at Tabriz, the son of Mohammad Ali Shah and Malekeh Jahan. When the constitutionalists deposed his father in July 1909, the parliament placed the boy on the throne — eleven years old by the English article's count, twelve by the Encyclopaedia Iranica's — under the regency first of Azod-al-molk and then of Naser-al-molk. He was crowned on 21 July 1914, days before the outbreak of the First World War, in which Iran declared neutrality and was occupied anyway. {cite:wikipedia-ahmad-shah-qajar-en} {cite:iranica-ahmad-shah-qajar}
+## His Sitting and Guardianship
+He was born in Tabriz, son of Mohammad Ali Shah and Queen Jahan. When the constitutionalists deposed his father in July 1909, the parliament installed the boy on the throne—on the eleventh according to the English article, and on the twelfth according to the Encyclopaedia Iranica—under the guardianship of Azud al-Mulk first and then Nasir al-Malik. He was crowned on July 21, 1914, just days before the outbreak of World War I, in which Iran declared neutrality and nevertheless occupied it. {cite:wikipedia-ahmad-shah-qajar-en} {cite:iranica-ahmad-shah-qajar}
 
-## The end of the dynasty
-His government accepted the Anglo-Persian Agreement of 1919, which the Majlis never ratified; the coup of February 1921 made Reza Khan first commander and then prime minister, and real power passed to him. Ahmad Shah left Iran on 5 November 1923 and did not return. From Paris he tried to turn the anti-republican agitation of 1924 against Reza Khan, wiring instructions to suppress the republican movement and then a vote of no confidence in the prime minister, but he would not himself sail for home. On 31 October 1925 the Majlis voted to depose the Qajars — eighty deputies for, twenty abstaining, five against — and on 12 December a constituent assembly conferred the crown on Reza Shah and barred any Qajar from the throne for ever. {cite:iranica-ahmad-shah-qajar} {cite:wikipedia-ahmad-shah-qajar-en}
+## End of the Family
+His government accepted the Anglo-Persian Agreement of 1919, which was never ratified by the council; the February coup of 1921 made Reza Khan leader and then prime minister, transferring actual power to him. Ahmad Shah left Iran on November 5, 1923, and did not return. He tried from Paris to direct the anti-republican unrest in 1924 against Reza Khan, sending orders to suppress the republican movement and then a vote of no confidence in the prime minister, but he did not personally sail back to his homeland. On October 31, 1925, the council voted to depose the Qajars—eighty deputies in favor, twenty abstentions, and five against—and on December 12, the Constituent Assembly granted the crown to Reza Shah and deprived any Qajar of the throne forever. {cite:iranica-ahmad-shah-qajar} {cite:wikipedia-ahmad-shah-qajar-en}
 
-## Death
-The deposed shah settled permanently in France. He died on 21 February 1930 at Neuilly-sur-Seine — the English article says of influenza, at the American Hospital of Paris — at the age of thirty-two, leaving, by French newspaper reports, a considerable fortune; as his will directed, he was buried in the family crypt at Karbala. {cite:wikipedia-ahmad-shah-qajar-en} {cite:iranica-ahmad-shah-qajar} {cite:wikidata-ahmad-shah-qajar}
+## His Death
+The deposed Shah settled permanently in France. He died on February 21, 1930, in Neuilly-sur-Seine — according to the English article about influenza, at the American Hospital in Paris — at the age of thirty-two, leaving behind, according to French newspaper reports, a considerable fortune; he was buried, as he had willed, in the family crypt in Karbala. {cite:wikipedia-ahmad-shah-qajar-en} {cite:iranica-ahmad-shah-qajar} {cite:wikidata-ahmad-shah-qajar}
 
 ## Sources
-- The defined source entities cited above, recorded in `data/source/`.
-- Revisions of this article must be dated, and must name the source that changed each fact.
+- The above-mentioned defined resource entities, registered in `data/source/`.
+- Revisions to this article must be dated and name the source that changed each incident.

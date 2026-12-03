@@ -2,19 +2,23 @@
 id: person/al-mansur-ibn-abi-amir
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-mansur-ibn-abi-amir.md}
 ---
-## Overview
-Muhammad ibn Abi Amir, whom the caliph al-Hakam al-Mustansir moved from the judgeship to the vizierate. After al-Hakam's death he came to dominate his son Hisham al-Mu'ayyad. {cite:tarikh-ibn-khaldun-ibar p. 993-994}
+## Ringkasan
+Muhammad ibn Abi Amir dipindahkan oleh Al-Hakam Al-Mustansir dari pengadilan ke wazir. Setelah kematian Al-Hakam, putranya Hisham Al-Mu'ayyad menang {cite:tarikh-ibn-khaldun-ibar p. 993-994}.
 
-## Power
-He kept Hisham out of sight and prevented the viziers from reaching him except rarely. He summoned men of the Zanata and the Berbers from the Adwa and formed troops from them, advanced them and put the men of the Arabs behind them in rank. He built for himself a city he called al-Zahira. {cite:tarikh-ibn-khaldun-ibar p. 993-994}
+## Otoritas
+Hisham ditahan dan para menteri jarang dicegah untuk mencapainya. Ia memanggil orang-orang dari Zenata dan para barbar dari Al-Adwa, mengatur tentara dari mereka, dan memimpin mereka serta pria Arab lainnya keluar dari barisan mereka {cite:tarikh-ibn-khaldun-ibar p. 993-994}. Dan ia membangun sebuah kota yang ia sebut Al-Zahira {cite:tarikh-ibn-khaldun-ibar p. 993-994}.
 
-## Campaigns
-Ibn Khaldun says that he undertook fifty-two raids in which no banner of his was broken. Al-Maqqari counts them as fifty-six raids in all the days of his rule. {cite:nafh-tib-maqqari p. 434, 452} Al-Maqqari also relates his meeting with a monk at the tomb of Bashnat Ya'qub, and that he ordered that the monk be left alone. {cite:nafh-tib-maqqari p. 434, 452}
+## Invasi
+Ibn Khaldun menyebutkan bahwa ia menaklukkan lima puluh dua pertempuran di mana panjinya tidak dipecahkan. {cite:tarikh-ibn-khaldun-ibar p. 993-994}. Adapun Al-Maqri, ia menghitungnya sebagai lima puluh enam pertempuran sepanjang sisa masa pemerintahannya {cite:nafh-tib-maqqari p. 434, 452}. Al-Maqri menceritakan kisah bertemu seorang biksu di makam Bishnet Yaqub, sehingga ia memerintahkannya untuk berhenti {cite:nafh-tib-maqqari p. 434, 452}.
 
 ## Death
-According to Ibn Khaldun he died in 384 AH at the city of Salim on his way back from a raid. According to al-Maqqari it was in 394 AH at the same place, and he was buried there. {cite:nafh-tib-maqqari p. 434, 452} The difference between the two accounts of the year remains, and needs an additional source.
+Menurut Ibn Khaldun, ia meninggal pada tahun 384 H di kota Salem saat kembali dari pertempuran {cite:tarikh-ibn-khaldun-ibar p. 993-994}. Dan di Al-Maqri, pada tahun 394 H, di tempat yang sama, dan ia dimakamkan di sana {cite:nafh-tib-maqqari p. 434, 452}. Perbedaan antara dua narasi dalam Sunnah ini ada dan memerlukan sumber tambahan.
 
-## Notes for researchers
-- The summary of the data attributes the two differing numbers of raids and the two years of death to their sources.
+## Catatan untuk Peneliti
+- Dalam ringkasan data, jumlah penggerebekan dan tahun kematian berbeda antara kedua sumber tersebut, dan kami telah mengonfirmasi bahwa mereka diatribusikan.
+
+## In the Encyclopedia of Islamic Content
+Kartu tersebut mengidentifikasi al-Mansur ibn Abi Amir Muhammad ibn Abdullah al-Ma'afiri al-Qahtani sebagai Emir al-Andalus pada masa pemerintahan Mu'ayyad Umayyah. Ia lahir pada tahun 326 H, berasal dari Algeciras. Disebutkan bahwa ia memastikan tanah tetap tenang bagi ibu al-Mu'ayyad ketika al-Mustansir meninggal dan putranya masih muda. Pemerintahannya berlangsung selama 26 tahun, di mana ia menaklukkan tanah bangsa Franka dalam 56 kampanye di mana pasukannya tidak dikalahkan. Panggilan ke mimbar ditujukan untuk al-Mu'ayyad dan raja untuk Ibn Abi Amir. Kematiannya diperkirakan pada tahun 392 {cite:islamenc 108/10388}.

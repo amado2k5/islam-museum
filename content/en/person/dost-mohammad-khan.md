@@ -2,26 +2,27 @@
 id: person/dost-mohammad-khan
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/dost-mohammad-khan.md}
 ---
-## Summary
-Dost Mohammad Khan Barakzai (23 December 1792 – 9 June 1863) was the founder of the Barakzai dynasty and Emir of Afghanistan from 1826 to 1839 and again from 1843 until his death. The English article gives his birth year as 1792; the Arabic article and the older English tradition give 1793, and the variant is recorded in the data file. {cite:wikipedia-dost-mohammad-khan-en} {cite:wikipedia-dost-mohammad-khan-ar}
+## Ringkasan
+Dost Muhammad Khan Barakzai (23 Desember 1792 – 9 Juni 1863) adalah pendiri dinasti Barakzai dan Emir Afghanistan dari tahun 1826 hingga 1839, kemudian dari tahun 1843 hingga kematiannya. Artikel berbahasa Inggris mencantumkan tahun kelahirannya sebagai 1792; sedangkan artikel Arab dan Novel Bahasa Inggris Kuno mencantumkan tahun 1793, dan perbedaan tersebut tercatat dalam file data. {cite:wikipedia-dost-mohammad-khan-en} {cite:wikipedia-dost-mohammad-khan-ar}
 
-By the end of his reign he had united the separate principalities of Kabul, Kandahar and Herat into a single Afghan state, a feat the article compares to the work of Ahmad Shah Durrani. {cite:wikipedia-dost-mohammad-khan-en}
+Pada akhir masa pemerintahannya, ia menyatukan emirat terpisah—Kabul, Kandahar, dan Herat—menjadi satu negara Afghanistan, sebuah pencapaian yang dibandingkan artikel tersebut dengan karya Ahmad Shah al-Durrani. {cite:wikipedia-dost-mohammad-khan-en}
 
-## Rise and first reign
-He was the eleventh son of Payandah Khan, chief of the Barakzai Pashtuns, who was killed by the Durrani king Zaman Shah. After the fall of the Durrani dynasty he established himself at Kabul in 1826, first as Sardar of Kabul; in 1834, having defeated the exiled Durrani king Shah Shujah's attempt to return, he took the title of Emir, with the style Amir al-Mu'minin, Commander of the Faithful. In March 1823 the Afghans had already lost the Peshawar valley to Ranjit Singh's Sikh army at Nowshera. {cite:wikipedia-dost-mohammad-khan-en}
+## Kenaikan dan masa jabatan pertamanya
+Ia adalah putra kesebelas dari Bainda Khan, kepala suku Pashtun Barakzai, yang dibunuh oleh raja Durrani, Zaman Shah. Setelah jatuhnya negara Durrani, ia pertama kali menetap di Kabul pada tahun 1826; kemudian pada tahun 1834, setelah menangkis upaya kembali dari Raja Shuja Shah yang digulingkan, ia mengambil gelar Amir dengan gelar Komandan Kaum Beriman. Bangsa Afghanistan telah kehilangan Lembah Peshawar kepada pasukan Sikh Ranjit Singh dalam Pertempuran Nowshera pada Maret 1823. {cite:wikipedia-dost-mohammad-khan-en}
 
-His search for a balance between British India, Persia and Russia ended in the First Anglo-Afghan War: the British deposed him in 1839 and restored Shah Shujah, and in 1840 he surrendered and was exiled to India, at Mussoorie and then Calcutta. {cite:wikipedia-dost-mohammad-khan-en} {cite:wikipedia-dost-mohammad-khan-ar}
+Perjuangannya untuk menyeimbangkan India Inggris, Persia, dan Rusia berakhir dengan Perang Anglo-Afghan Pertama: Inggris menggulingkannya pada tahun 1839 dan mengembalikan Shuja Shah, menyerah pada tahun 1840, dan diasingkan ke India, di Mururi dan kemudian Calcutta. {cite:wikipedia-dost-mohammad-khan-en} {cite:wikipedia-dost-mohammad-khan-ar}
 
-## Restoration and unification
-The Afghan rising of 1841–42, led in Kabul by his son Wazir Akbar Khan, destroyed the British position, and Dost Mohammad was released and restored to the throne in April 1843. He reached a working agreement with the British in 1855, retook Kandahar, and in May 1863 captured Herat, the last of the great principalities. {cite:wikipedia-dost-mohammad-khan-en} {cite:wikipedia-dost-mohammad-khan-ur}
+## Restorasi dan Konsolidasi
+Pemberontakan Afghanistan 1841-1842, yang dipimpin oleh putranya Wazir Akbar Khan di Kabul, menyebabkan runtuhnya posisi Inggris, yang menyebabkan pembebasan Dost Muhammad dan perebutan kembali tahta pada April 1843. Ia mencapai kesepakatan praktis dengan Inggris pada tahun 1855, merebut kembali Kandahar, dan pada Mei 1863 menaklukkan Herat, emirat besar terakhir. {cite:wikipedia-dost-mohammad-khan-en} {cite:wikipedia-dost-mohammad-khan-ur}
 
-He died at Herat on 9 June 1863, days after taking the city, and was buried there at the Shrine of Khwaja Abd Allah, known as Gazur Gah. His son Sher Ali Khan succeeded him. {cite:wikipedia-dost-mohammad-khan-en}
+Ia meninggal di Herat pada 9 Juni 1863, hanya beberapa hari setelah penaklukan kota tersebut, dan dimakamkan di sana di makam Khwaja Abdullah, yang dikenal sebagai Ghazour Ghah. Ia digantikan oleh putranya, Sher Ali Khan. {cite:wikipedia-dost-mohammad-khan-en}
 
-## Faith record
-No article text names a school for him. The English article's infobox gives his religion as Sunni Islam and the Arabic article's infobox gives Ahl al-Sunna wa'l-Jama'a; both are structured values of a single attestation family, and the Urdu article names no religion. Under the museum's two-source rule the record therefore stays unknown, with the structured attestations preserved in the data file. {cite:wikipedia-dost-mohammad-khan-en} {cite:wikipedia-dost-mohammad-khan-ar} {cite:wikipedia-dost-mohammad-khan-ur}
+## Register Keyakinan
+Tidak ada teks yang disebutkan sebagai aliran pemikirannya. Kotak info artikel bahasa Inggris mencantumkan agamanya sebagai "Sunni Islam" dan kotak artikel Arab sebagai "Ahl al-Sunnah wa al-Jama'ah"; keduanya memiliki nilai struktural dari keluarga kesaksian yang sama, dan artikel Urdu tidak menyebutnya sebagai agama. Oleh karena itu, catatan tetap "tidak diketahui" menurut aturan sumber museum, dengan kedua sertifikat struktural disimpan dalam file data. {cite:wikipedia-dost-mohammad-khan-en} {cite:wikipedia-dost-mohammad-khan-ar} {cite:wikipedia-dost-mohammad-khan-ur}
 
-## Sources
-- The defined source entities cited above, recorded in `data/source/`.
-- Revisions of this article must be dated, and must name the source that changed each fact.
+## Referensi
+- Entitas sumber yang disebutkan di atas, terdaftar di `data/source/`.
+- Revisi artikel ini harus diberi tanggal dan menyebutkan sumber yang mengubah setiap insiden.

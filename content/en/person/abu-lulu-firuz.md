@@ -2,14 +2,15 @@
 id: person/abu-lulu-firuz
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/abu-lulu-firuz.md}
 ---
 ## Overview
-Abu Lulu Firuz, a slave of [[person/al-mughira-ibn-shuba|al-Mughira ibn Shu'ba]], who was a Christian. He stabbed [[person/umar-ibn-al-khattab|Umar ibn al-Khattab]] in the market of Medina, and Umar died of the wound. {cite:tabari-tarikh-abu-al-fadl j.4 p.190} {cite:tabari-tarikh-abu-al-fadl j.4 p.192}
+Abu Lulu Fairuz, Abd [[person/al-mughira-ibn-shuba|Al-Mughira ibn al-Shu'bah]], who was a Christian. Appeal [[person/umar-ibn-al-khattab|Omar ibn al-Khattab]] In the city market, Omar died from his wounds. {cite:tabari-tarikh-abu-al-fadl j.4 p.190} {cite:tabari-tarikh-abu-al-fadl j.4 p.192}
 
-## al-Suyuti's account
-According to al-Suyuti he made millstones, and he was a smith, a carver and a carpenter. Al-Mughira asked Umar to let him enter Medina and imposed a tax on him; he complained to Umar, who did not change it. So he threatened that he would make a mill driven by the wind. {cite:tarikh-khulafa-minhaj-1434}
+## The Novel of Al-Suyuti
+According to Al-Suyuti, he was a stonemaker, a miller, and a carpenter. Al-Mughira asked Umar to allow him to enter the city and imposed a tax on him; he complained to Umar, who did not change it. He threatened to build a windmill powered by the wind. {cite:tarikh-khulafa-minhaj-1434}
 
-He then stabbed him with a double-edged dagger in the darkness before dawn prayer. He wounded thirteen men with him, six of whom died, and then he killed himself. {cite:tarikh-khulafa-minhaj-1434}
+Then he stabbed him with a double-edged dagger in the dark before the dawn prayer. He was wounded along with him, six of them died, then committed suicide. {cite:tarikh-khulafa-minhaj-1434}
 
-The data do not record the date of the event, which needs an additional source.
+The data does not record the event date, requiring an additional source.

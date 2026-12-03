@@ -2,15 +2,16 @@
 id: person/masud-ibn-mutib
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/masud-ibn-mutib.md}
 ---
 
 ## Overview
-Mas'ud ibn Mu'attib al-Thaqafi, of the clan of the Ahlaf within [[group/thaqif|Thaqif]]. {cite:kamil-ibn-al-athir p.513}
+Mas'ud bin Mutaib Al-Thaqafi, dari klan Al-Ahlaf di dalam [[group/thaqif|Al, Saqif]]. {cite:kamil-ibn-al-athir p.513}
 
-## An embassy to Medina
-He came to Medina as an envoy of the Ahlaf, asking for the alliance of the Ansar against the Banu Malik in the war of the two clans of Thaqif. {cite:kamil-ibn-al-athir p.513}
+## Kedutaan Besar untuk kota
+Ia datang ke Madinah sebagai salah satu aliansi, menuntut aliansi Ansar melawan Banu Malik dalam perang antar suku Thaqif. {cite:kamil-ibn-al-athir p.513}
 
-Uhayha ibn al-Jullah turned him back with advice to the effect that his brother, whom he had left behind, should be reconciled with, even if it meant slitting their noses and ears. He gave him a boy who built fortifications. {cite:kamil-ibn-al-athir p.513}
+Ahya ibn al-Juwla kembali menasihatinya untuk berdamai dengan saudaranya yang meninggalkannya, meskipun itu berarti memotong hidung dan telinga mereka. Dia memberinya seorang anak laki-laki yang membangun benteng. {cite:kamil-ibn-al-athir p.513}
 
-He built a fortification for them at al-Ta'if, the first fortification that they built there. No significant war took place between them after that. {cite:kamil-ibn-al-athir p.513}
+Ia membangun benteng untuk mereka di Taif, yang merupakan benteng pertama yang ia bangun di sana. Tidak ada perang besar yang terjadi di antara mereka setelah itu. {cite:kamil-ibn-al-athir p.513}

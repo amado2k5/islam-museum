@@ -2,26 +2,29 @@
 id: person/abd-allah-ibn-umm-maktum
 lang: en
 source_lang: ar
-translators:
-- "Devin (SWE-2 Medium)"
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/abd-allah-ibn-umm-maktum.md}
 ---
 
 ## Summary
-Abdallah ibn Umm Maktum — though the commoner form of his name is Amr — ibn Qays ibn Za'ida ibn al-Asamm, al-Qurashi al-Amiri, a blind Companion among the earliest Muslims, nephew of Khadija; the Prophet used to leave him in charge of Medina during most of his expeditions, leading the people in prayer, and he is the one meant in sura Abasa {cite:ibn-hajar-isaba p.1133}.
+Abdullah ibn Umm Maktum — more commonly named Amr — ibn Qays ibn Zaidah ibn al-Asam, al-Qurashi al-Amiri, a blind companion among the early converts to Islam, cousin of Khadijah. The Prophet used to appoint him as deputy governor of Medina during most of his campaigns, leading the people in prayer, and he is mentioned in Surah Abas. {cite:ibn-hajar-isaba p.1133}.
 
-## His name and nasab
-Ibn Hajar enters him under those named Amr: Amr ibn Umm Maktum al-Qurashi — also said to be named Abdallah, with Amr the more frequent — son of Qays ibn Za'ida ibn al-Asamm; some say Amr ibn Za'ida omitting Qays, and some say Qays in place of Za'ida {cite:ibn-hajar-isaba p.1132}. Ibn Sa'd says the Medinans call him Abdallah and the Iraqis call him Amr, and they agree on his nasab as ibn Qays ibn Za'ida ibn al-Asamm — a unanimity Ibn Hajar questions {cite:ibn-hajar-isaba p.1133}. Al-Tha'labi in his Tafsir gives his name as Abdallah ibn Shurayh ibn Malik ibn Rabi'a ibn Qays ibn Za'ida, al-Asamm's own name being Jundub ibn Hadam ibn Rawaha ibn Humayr ibn Ma'is ibn Amir ibn Lu'ayy al-Qurashi al-Amiri; his mother Umm Maktum was Atika bint Abdallah ibn Ankasha ibn A'idh ibn Makhzum, and he was the nephew of Khadija, mother of the believers {cite:ibn-hajar-isaba p.1133}.
+## His name and lineage
+Ibn Hajar mentioned his biography regarding those named Amr, saying: Amr ibn Umm Maktum al-Qurashi, and it is said his name is Abdullah, and Amr is more common, and he is the son of Qays ibn Zaidah ibn al-Asaam. Some said Amr ibn Zaidah did not mention Qays, and some said Qays instead of Zaidah {cite:ibn-hajar-isaba p.1132}. Ibn Sa'd said: The people of Medina say his name is Abdullah, and the people of Iraq say his name is Amr. They agreed on his lineage that he is the son of Qays ibn Za'idah ibn al-Asam. In this agreement, there is a view from Ibn Hajar {cite:ibn-hajar-isaba p.1133}. Al-Thalabi said in his Tafsir: His name is Abdullah ibn Shurayh ibn Malik ibn Rabi'ah ibn Qays ibn Zaidah, and the name of Al-Asam is Jundub ibn Haddam ibn Rawaha ibn Humair ibn Mu'ays ibn Amir ibn Lu'ayy al-Qurashi al-Amiri, and his mother's name is Umm Maktum Atikah bint Abdullah ibn Ankasha ibn A'idh ibn Makhzum, who is the cousin of Khadijah, Umm al-Mu'minin. {cite:ibn-hajar-isaba p.1133}.
 
-## His Islam and his deputising over Medina
-He embraced Islam early at Mecca and was among the first emigrants, arriving in Medina before the Prophet's own hijra — or, on al-Waqidi's view, shortly after Badr; the first is sounder, for Abu Ishaq transmits from al-Bara': the first emigrant to reach us was Mus'ab ibn Umayr, then Ibn Umm Maktum came {cite:ibn-hajar-isaba p.1133}. The Prophet would appoint him over Medina in most of his expeditions to lead the people in prayer, and thirteen occasions of this deputising are enumerated for him {cite:ibn-hajar-isaba p.1133}. He is the one meant in sura Abasa; "other than those with disabilities" was revealed about him when "not equal are those who sit back" came down — al-Bukhari transmits it — and in the Sunan there is his own report "a blind man, O Messenger of God" in the hadith affirming prayer in congregation {cite:ibn-hajar-isaba p.1133}.
+## His Islam and his succession over Medina
+He embraced Islam long ago in Mecca and was among the early emigrants. He arrived in Medina before the Prophet migrated, and it is said even after him after the Battle of Badr Bisir, as said by Al-Waqidi. The first is more accurate; Abu Ishaq narrated from Al-Bara': The first to come to us as a migrant was Mus'ab ibn Umair, then Ibn Umm Maktum arrived {cite:ibn-hajar-isaba p.1133}. The Prophet used to appoint him as deputy over Medina during most of his campaigns, leading the people in prayer, and the places of succession were repeated thirteen times {cite:ibn-hajar-isaba p.1133}. It is mentioned in Surah Abas and Tawalla, and it was revealed with 'not those who are at harm' when it was revealed 'those who sit are not equal.' Narrated by al-Bukhari, and in the Sunan, through his saying: 'A blind man,' in the hadith emphasizing prayer in congregation. {cite:ibn-hajar-isaba p.1133}.
 
-## His death
-Al-Zubayr ibn Bakkar says he went out to al-Qadisiyya, took part in the fighting and was martyred there, carrying the banner at the time; it is also said he returned to Medina after al-Qadisiyya and died there — so al-Baghawi — and al-Waqidi says he witnessed it, returned to Medina and died there, nothing being heard of him after Umar ibn al-Khattab {cite:ibn-hajar-isaba p.1133}.
+## His Death
+Al-Zubayr ibn Bakkar said: He went to Al-Qadisiyyah, witnessed the battle, and was martyred there, and he was accompanied by the banner at that time. It is also said that he returned to Medina after Al-Qadisiyyah and died there. Al-Baghawi mentioned him. Al-Waqidi said: Rather, he witnessed it and returned to Medina and died there, and no mention of him was heard after Umar ibn Al-Khattab {cite:ibn-hajar-isaba p.1133}.
 
-## For younger visitors
-Ibn Umm Maktum was a blind Companion among the first Muslims; he embraced Islam at Mecca, emigrated to Medina before the Prophet, and the Prophet would leave him as deputy over Medina on most of his expeditions, leading the prayers — it is about him that God spoke in sura Abasa.
+## For young visitors
+Ibn Umm Maktum was a blind companion and one of the earliest Muslims. He embraced Islam in Mecca and migrated to Medina before the Prophet. The Prophet would leave him as his deputy over Medina during most of his campaigns, leading people in prayer. Regarding him, the mention of God was revealed in Surah Abas.
 
-## Notes for researchers
-- Al-Isaba entry no. 6699 (al-Maktaba al-Asriyya scan, pp. 1132–1134), filed under Amr rather than Abdallah; a further mention at Abd al-Aziz, p. 833 ("the well-known form of his name is Amr; also said: Abdallah ibn Qays ibn Za'ida").
-- The dispute over his name (Amr / Abdallah / Abdallah ibn Shurayh / al-Husayn) and over the place of his death (al-Qadisiyya / Medina) is preserved in Ibn Hajar's own text.
-- The entry mentions him leading prayers in Medina without the adhan; the report of his mu'adhdhin-role appears elsewhere in the book (p. 833).
+## Notes for Researchers
+- His biography is in Al-Isabah No. 6699 (Survey of the Modern Library, pp. 1132–1134) under the name Amr not Abdullah; he is also mentioned by Abdul Aziz, p. 833 ("The famous name is Amr, and it is said Abdullah ibn Qays ibn Zaidah").
+- The dispute over his name (Amr / Abdullah / Abdullah bin Shurayh / Al-Husayn) and the dispute about the place of his death (Al-Qadisiyyah / Medina) are preserved in the text of Ibn Hajar.
+- The biography mentions his prayer with the people as an imam in Medina without mentioning the call to prayer; the news of his call to prayer appears elsewhere in the book (p. 833).
+
+## In the Encyclopedia of Islamic Content
+The card identifies Ibn Umm Maktum as a companion who was blind. His name was Amr according to most people, and some say Abdullah. He was the son of Qays ibn Zaidah al-Qurashi al-Amiri, and his mother was Atikah al-Makhzumiyya. He converted to Islam in Mecca and migrated to Medina after the Battle of Badr. He used to call the Prophet in Medina with Bilal. The Prophet appointed him as his successor over Medina in most of his campaigns. He has a narration. He attended the battle of Qadisiyyah with a black banner and fought blindly. He then returned to Medina and died there shortly before the death of Umar ibn al-Khattab {cite:islamenc 108/10229}.

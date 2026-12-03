@@ -2,29 +2,30 @@
 id: person/abu-muslim-al-khurasani
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/abu-muslim-al-khurasani.md}
 ---
-## Overview
-Abu Muslim al-Khurasani, the leader of the Abbasid call in Khurasan. He entered Merv in Jumada al-Akhira 130 AH and was given the allegiance there, and he was killed in 137 AH. {cite:tabari-tarikh-abu-al-fadl j.7 p.377} {cite:tabari-tarikh-abu-al-fadl j.7 p.479}
+## Summary
+Abu Muslim al-Khurasani was the leader of the Abbasid movement in Khorasan. He entered Marw in Jumada al-Akhirah in 130 AH, pledged allegiance there, and was killed in 137 AH. {cite:tabari-tarikh-abu-al-fadl j.7 p.377} {cite:tabari-tarikh-abu-al-fadl j.7 p.479}
 
-## Taqqush's account
-In Taqqush's account, Ibrahim ibn Muhammad chose him after Sulayman ibn Kathir al-Khuza'i and Ibrahim ibn Salama apologised for taking on the leadership of the call. He made him his representative in Khurasan. {cite:tarikh-dawla-abbasiyya-taqqush p. 23-26}
+## Taqoush Novel
+At Taqoush, Imam Ibrahim ibn Muhammad chose him after Sulayman ibn Kathir al-Khuza'i and Ibrahim ibn Salamah excused themselves from leading the mission. He appointed him as his representative in Khorasan. {cite:tarikh-dawla-abbasiyya-taqqush p. 23-26}
 
-The book describes his policy as a mix of politics and military force. He kept the enmity between Nasr ibn Sayyar and his opponents, cooperated with Jadi al-Kirmani and Shayban al-Harruri, then rid himself of them and ruled Khurasan alone. He took the title "Commander of the Family of Muhammad". {cite:tarikh-dawla-abbasiyya-taqqush p. 23-26}
+The book describes his policy as a blend of politics and military power. He maintained the hostility between Nasr ibn Sayyar and his opponents, cooperated with Jadi' al-Kermani and Shayban al-Haruri, then got rid of them and ruled Khorasan alone. He took the title Emir of the family of Muhammad for himself. {cite:tarikh-dawla-abbasiyya-taqqush p. 23-26}
 
-## Reports in al-Mas'udi
-Al-Mas'udi relates that he killed Salm ibn Ahwaz, the killer of Yahya ibn Zayd, and that he took Yahya's body down from the cross and prayed over it. The people of Khurasan showed mourning for him for seven days. {cite:muruj-al-dhahab p. 200}
+## News from Al-Masoudi
+Al-Mas'udi reports that he killed Salm ibn Ahwaz, the killer of Yahya ibn Zayd, brought Yahya's body down from the cross, prayed over it, and the people of Khurasan mourned him for seven days. {cite:muruj-al-dhahab p. 200}
 
-He also relates that when he refused Yaqtin access to the treasuries, he said that he could be trusted with blood but not with money. {cite:muruj-al-dhahab p. 279-280}
+It is also reported that when Yaqtina returned from the treasuries, he said he was entrusted with blood but not with money. {cite:muruj-al-dhahab p. 279-280}
 
-## Encyclopaedia of Islam account: the revolution
-The unsigned Encyclopaedia of Islam (2nd ed.) entry describes Abu Muslim as the leader of the revolutionary 'Abbasid movement in Khurasan. He had obscure antecedents, probably a slave of Persian origin in the service of the Banu 'Ijl in Kufa, where he came into contact with the Shi'a. He was in the following of the extremist al-Mughira b. Sa'id in 119/737. Sent by the Imam Ibrahim b. Muhammad to Khurasan in 128/745-6, he took charge of the insurrection there. On 1 Shawwal 129/15 June 747 the black banners were raised, and Abu Muslim gained the Yamanites, took Marw in 130/747-8, and his generals carried the revolt westward. {cite:encyclopaedia-of-islam-2 vol. 1 p. 160}
+## Islamic Encyclopedia: The Revolution
+The (unsigned) article describes Abu Muslim as the leader of the Abbasid revolutionary movement in Khorasan. He was of unknown origin, and it is believed he was a slave of Persian origin among Banu Ajl in Kufa, where he connected with the Shi'a. In 119 AH/737 AD, he was a follower of al-Mughira ibn Sa'id al-Ghali. Imam Ibrahim ibn Muhammad sent him to Khorasan in 128 AH/745-746 AD to lead a rebellion there. On 1 Shawwal 129 AH / 15 June 747 AD, the black banners were raised, Abu Muslim won the Yemeni Empire, conquered Merv in 130 AH/747-748 AD, and his commanders advanced westward with the revolt. {cite:encyclopaedia-of-islam-2 vol. 1 p. 160}
 
-## Governor, then death
-After al-Saffah was proclaimed caliph, Abu Muslim stayed as governor in Khurasan. He suppressed the Shi'ite revolt in Bukhara in 133/750-1 and extended the conquest eastwards. His relations with the new dynasty, which owed much of its success to him, became strained. The article does not think he planned revolt, and it doubts that he preached extreme religious doctrine, though his prestige alarmed the 'Abbasids. The accession of al-Mansur in 136/753-4 marked the crisis. After using Abu Muslim against his uncle 'Abd Allah b. 'Ali, al-Mansur invited him to court; Abu Muslim, after long hesitation, went and was treacherously killed. {cite:encyclopaedia-of-islam-2 vol. 1 p. 160}
+## The governor and then his assassination
+After the assassin was declared caliph, Abu Muslim remained governor of Khorasan, suppressing the Shiite revolt in Bukhara in 133 AH / 750-751 AD and expanding the conquest eastward. His relationship with the new state, which owed him much of its success, became strained. The article states that he did not reject the revolution and doubts that he spread an extremist doctrine, but his prestige worried the Abbasids. Al-Mansur's assumation in 136 AH / 753-754 AD marked the beginning of the crisis; after seeking his help against his uncle Abdullah ibn Ali, he invited him to court, but after much hesitation, he left and was treacherously killed. {cite:encyclopaedia-of-islam-2 vol. 1 p. 160}
 
-## Memory
-His memory stayed alive in the eastern provinces, and it gave rise for many years to political and religious agitation, as in the movement of al-Muqanna'. The article's bibliography includes al-Dinawari, al-Ya'qubi, al-Tabari, van Vloten, Wellhausen, R. N. Frye and S. Moscati. {cite:encyclopaedia-of-islam-2 vol. 1 p. 160}
+## Anniversary
+His memory remained alive in the East and stirred political and religious movements for a long time, such as the Muqni' movement. Among the sources of the material are Al-Dinori, Al-Ya'qubi, Al-Tabari, Van Fluten, Velhausen, Frei, and Moscati. {cite:encyclopaedia-of-islam-2 vol. 1 p. 160}
 
 ## In al-Dinawari
-[[person/abu-hanifa-al-dinawari|Al-Dinawari]] reports, introducing it with “they say”, that Abu Muslim was a slave of Isa and Ma'qil, sons of Idris al-Ijli, who raised him in their house and inclined to the Hashimites; when Yusuf ibn Umar imprisoned them at Wasit he served them in prison, where Sulayman ibn Kathir, Lahiz ibn Qurayz and Qahtaba ibn Shabib met him and were impressed. {cite:akhbar-tiwal-amir p. 337} {cite:akhbar-tiwal-amir p. 338} He gives, in Abu Muslim's own words, the story of his mother and his birth. {cite:akhbar-tiwal-amir p. 338} He then became the courier between the imam and his followers, and Ibrahim ibn Muhammad chose him to lead the da'wa in Khurasan. {cite:akhbar-tiwal-amir p. 338} {cite:akhbar-tiwal-amir p. 342} {cite:akhbar-tiwal-amir p. 343}
+he irrigates [[person/abu-hanifa-al-dinawari|Al-Dinawari]] In the form of 'they said,' Abu Muslim was owned by Isa and the stronghold of the sons of Idris al-'Ajliyyin. He grew up in their home, and they both leaned towards Banu Hashim. When Yusuf ibn Umar imprisoned them in Wasit, he served them in prison. Sulayman ibn Kathir, Lahaz ibn Qurayz, and Qahtaba ibn Shabib met him there, and they admired him. {cite:akhbar-tiwal-amir p. 337} {cite:akhbar-tiwal-amir p. 338} He also mentions the news of his mother and his birth. {cite:akhbar-tiwal-amir p. 338} He then became a messenger between the Imam and his companions, and Ibrahim ibn Muhammad chose him to take charge of the mission in Khorasan. {cite:akhbar-tiwal-amir p. 338} {cite:akhbar-tiwal-amir p. 342} {cite:akhbar-tiwal-amir p. 343}

@@ -2,12 +2,12 @@
 id: person/al-farrar-al-jar
 lang: en
 source_lang: ar
-translators: ["Claude Code, claude-fable-5-2, translation"]
-status: { review: draft }
-provenance: { generated_by: "Claude Code", model: claude-fable-5-2, run: microsd-books-b66, source: "حلية الأولياء (دار الكتب العلمية 1988) 10/153" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-farrar-al-jar.md}
 ---
 ## Summary
-al-Farrar al-Jar is an epithet, meaning the wanderer and the neighbour who never settles; the notice does not give his name. [[person/abu-nuaym-al-asbahani-ahmad|Abu Nu'aym]] gives him a notice in the tenth volume of [[work/hilyat-al-awliya|Hilyat al-Awliya]], printed number 518, sequence 519, on page 153. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/153}
+The neighbor's escape, a title for those whose name is not mentioned. Translated as [[person/abu-nuaym-al-asbahani-ahmad|Abu Naeem]] In the tenth part of "[[work/hilyat-al-awliya|The ornament of the saints]]» (Printed biography 518) on page 153, sequence 519. The report is a title without a name, so it is not attributed to it in this record. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/153}
 
-## Never settling
-Amr ibn Uthman al-Makki relates that he met a man wandering among the villages of Egypt, and asked: why do I see you never settle in one place? He answered: how can one settle in one place who is sought? I said: are you not in His grip everywhere? He said: yes, but I fear to make a home of the lands, lest He take me unawares in the security of settling, among the deluded. A word describing the fear is unclear in the scan and is not given here. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/153}
+## No decision is approved for him
+Amr ibn Uthman al-Makki narrates that he met a man wandering among the villages of Egypt, and he said to him: Why do I see you not acquiring in one place? He said: How can someone be sought after in one place? I said: Am I not in his grip everywhere? He said: Yes, but I fear settling in the homelands, and he will seize me at the dawn of settlement with the arrogant. There is a word in the report that is unclear in the scanning and is not confirmed here. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/153}

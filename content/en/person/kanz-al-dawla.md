@@ -2,11 +2,12 @@
 id: person/kanz-al-dawla
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/kanz-al-dawla.md}
 ---
 
 ## Overview
-Al-Kanz, lord of the Upper Egypt (al-Sa'id) in Egypt. He rebelled at the beginning of 570 AH, and a large number of the people of the land, of the Sudan and of the Arabs gathered to him. {cite:kamil-ibn-al-athir p. 64-65}
+Al-Kanz, penguasa Mesir Hulu (Al-Saeed) di Mesir. Ia memberontak pada awal tahun 570 H, dan banyak penduduk negeri, Sudan, dan Arab berkumpul untuk bergabung dengannya. {cite:kamil-ibn-al-athir p. 64-65}
 
-## His rising and death
-He killed an amir of the Salahiyya in his fief, who was the brother of the amir [[person/abu-al-hayja-al-samin|Abu al-Hayja al-Samin]]. Abu al-Hayja marched against him with an army that Salah al-Din had sent him. He fought him after finishing with Tud, and killed him and the Bedouins with him, and the land was secure after him. {cite:kamil-ibn-al-athir p. 64-65} Ibn al-Athir says that he was killed in 570 AH. {cite:kamil-ibn-al-athir p. 65}
+## Kebangkitan dan Kematiannya
+Ia membunuh seorang pangeran dari Salihiyah selama masa kekuasaannya, dan ia adalah saudara dari pangeran tersebut [[person/abu-al-hayja-al-samin|Abu Al-Hayaja Al-Sambi]]. Abu al-Hayya berbaris melawannya dengan pasukan yang dikirim oleh Salah al-Din. Ia melawannya setelah Tod menghabisi Tod, membunuh Tod dan para Badui bersamanya, dan tanah itu menjadi aman setelahnya. {cite:kamil-ibn-al-athir p. 64-65} Ibn al-Athir mengatakan ia dibunuh pada tahun 570 H. {cite:kamil-ibn-al-athir p. 65}

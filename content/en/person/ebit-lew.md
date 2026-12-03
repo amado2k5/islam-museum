@@ -2,46 +2,47 @@
 id: person/ebit-lew
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ebit-lew.md}
 ---
 
-# Ebit Lew
+# Ebbet Leo
 
-## Summary
+## Ringkasan
 
-Ebit Lew (born 21 December 1984) is a Malaysian preacher and entrepreneur of Chinese descent, born Lew Yun Pau and known in full as Ebit Irawan bin Ibrahim Lew. {cite:source/wikipedia-ebit-lew-en} He embraced Islam at the age of twelve and built one of Malaysia's largest social-media followings — 6,503,185 Instagram followers on a live counter read in November 2026. {cite:source/wikipedia-ebit-lew-en} {cite:source/instastatistics-ebit-lew} He is known for his Keluarga Sunnah (Family of the Sunnah) motivational seminars and for large-scale relief missions during the COVID-19 pandemic. {cite:source/wikipedia-ebit-lew-ms}
+Ibit Liu (lahir 21 Desember 1984) adalah seorang pengkhotbah dan pengusaha asal Malaysia yang berasal dari Tionghoa, lahir dengan nama Liu Yun Bao dan nama lengkap Ibit Irawan bin Ibrahim Liu. {cite:source/wikipedia-ebit-lew-en} Ia memeluk Islam pada usia dua belas tahun dan membangun kehadiran publik yang besar di media sosial, mencapai 6.503.185 pengikut di akun Instagram-nya, menurut meteran lingkungan Qira pada November 2026. {cite:source/wikipedia-ebit-lew-en} {cite:source/instastatistics-ebit-lew} Ia menjadi terkenal karena seminar motivasi keluarga yang disebut "Keluarga Sunnah" dan upaya bantuan besar-besaran yang dipimpinnya selama pandemi COVID-19. {cite:source/wikipedia-ebit-lew-ms}
 
-## Early life and education
+## Kehidupan Awal dan Pendidikan
 
-Lew was born in Muadzam Shah, Pahang, the third of eleven children, with the Chinese birth name Lew Yun Pau (劉潤保). {cite:source/wikipedia-ebit-lew-en} {cite:source/wikipedia-ebit-lew-ms} He embraced Islam at twelve, attended schools in Pahang and Kelantan, and graduated from Universiti Putra Malaysia. {cite:source/wikipedia-ebit-lew-en} {cite:source/wikipedia-ebit-lew-ms}
+Liu lahir di Maadham Shah, Negara Bagian Bahang, anak ketiga dari sebelas bersaudara, dan nama lahirnya dalam bahasa Tionghoa adalah Liu Yunbao. {cite:source/wikipedia-ebit-lew-en} {cite:source/wikipedia-ebit-lew-ms} Ia memeluk Islam pada usia dua belas tahun, kemudian belajar di sekolah-sekolah di negara bagian Bhang dan Kelantan sebelum lulus dari Universidad Putra Malaysia. {cite:source/wikipedia-ebit-lew-en} {cite:source/wikipedia-ebit-lew-ms}
 
-## Career
+## Awal Mula dan Karier
 
-Lew founded Transform Training & Consultancy and presented motivational seminars through it, most famously the family programme Keluarga Sunnah. {cite:source/wikipedia-ebit-lew-ms} He held motivational slots on Malaysia's IKIM and Sinar radio stations, and with the rise of social media became one of the country's most-followed preachers. {cite:source/wikipedia-ebit-lew-ms}
+Liu mendirikan Transform Training & Consultancy, di mana ia menyelenggarakan seminar motivasi, yang paling terkenal adalah program 'Family of the Year' yang ditujukan untuk keluarga. {cite:source/wikipedia-ebit-lew-ms} Ia telah membawakan segmen motivasi di stasiun radio IKIM dan Sinnar Malaysia dan, seiring penyebaran media sosial, telah menjadi salah satu advokat yang paling banyak diikuti di negara ini. {cite:source/wikipedia-ebit-lew-ms}
 
-## Businesses
+## Bisnis
 
-In 2020 Lew launched the Elewsmart supermarket chain, whose first outlet opened in Bandar Baru Bangi on 18 July 2020 promising low prices on essentials. {cite:source/wikipedia-ebit-lew-ms} The chain expanded across Malaysia before all outlets were permanently closed from January 2024, the Malay article attributing the closure to unprofitability and mismanagement. {cite:source/wikipedia-ebit-lew-en} His other ventures include the Elew's Design clothing line and the Paramount Coffee House cafés. {cite:source/wikipedia-ebit-lew-ms}
+Leo meluncurkan jaringan toko Elewsmart, yang membuka cabang pertamanya di Bandar Baru Bangui pada 18 Juli 2020, menjanjikan harga rendah untuk barang-barang pokok. {cite:source/wikipedia-ebit-lew-ms} Jaringan tersebut berkembang ke seluruh Malaysia sebelum menutup semua cabangnya secara permanen mulai Januari 2024 karena lemahnya profitabilitas dan salah kelola, menurut artikel Malay. {cite:source/wikipedia-ebit-lew-en} Ia juga memiliki usaha bisnis lain termasuk lini pakaian 'Elio's Design' dan jaringan kopi 'Paramount Coffee House'. {cite:source/wikipedia-ebit-lew-ms}
 
-## Charity work
+## Kegiatan amal
 
-Lew came to national prominence during the COVID-19 pandemic, chartering a Raya Airlines aircraft in October 2020 to fly medical equipment to Sabah together with some ten tonnes of food aid. {cite:source/wikipedia-ebit-lew-en} In November 2020 he delivered about 200 kg of beef and 500 kg of fruit and vegetables to the National Zoo to help it through the pandemic closures. {cite:source/wikipedia-ebit-lew-en} He also joined relief efforts in Türkiye after the February 2023 earthquake alongside Malaysian rescue teams. {cite:source/wikipedia-ebit-lew-en}
+Nama Liu naik daun selama pandemi COVID-19 ketika ia menyewa pesawat dari Raya Airlines untuk mengangkut peralatan medis ke provinsi Sabah pada Oktober 2020, dan menemani sekitar sepuluh ton persediaan makanan bagi mereka yang membutuhkan. {cite:source/wikipedia-ebit-lew-en} Pada November 2020, sekitar 200 kilogram daging sapi dan 500 kilogram buah serta sayuran dikirim ke Kebun Binatang Nasional untuk membantu setelah lockdown pandemi. {cite:source/wikipedia-ebit-lew-en} Ia juga berpartisipasi dalam upaya bantuan di Turki setelah gempa bumi Februari 2023 bersama tim penyelamat Malaysia. {cite:source/wikipedia-ebit-lew-en}
 
-## Positions and criticism
+## Posisi dan Kritik
 
-What follows are positions and events attributed to their sources, not verdicts of the museum. In May 2021 Lew led a humanitarian mission to Gaza with the Palestinian and Egyptian Red Crescent societies and Malaysia's foreign ministry; the rapper Caprice criticised him, accusing him of profiting from aid funds, and later apologised, while the activist Nadir Al-Nuri questioned the mission's entry route, its purchases in Egypt and its three-day duration. {cite:source/wikipedia-ebit-lew-ms} Lew denied wrongdoing in a live broadcast and lodged a police report. {cite:source/wikipedia-ebit-lew-ms}
+Berikut adalah posisi dan fakta yang dikaitkan dengan sumbernya, bukan penilaian yang diambil oleh museum. Pada Mei 2021, Liu memimpin misi bantuan kemanusiaan ke Gaza bekerja sama dengan Bulan Sabit Merah Palestina, Mesir, dan Kementerian Luar Negeri Malaysia. Rapper Caprice mengkritiknya dan menuduhnya mengalihkan uang bantuan ke keuntungan pribadi, tetapi Caprice kemudian meminta maaf; aktivis Nazer Al-Nouri juga mengkritik bagaimana misi memasuki Gaza, membeli bantuan dari Mesir, dan memperpendek durasinya. {cite:source/wikipedia-ebit-lew-ms} Liu membantah melakukan kesalahan, menjelaskan tuduhan terhadapnya dalam konferensi langsung, dan melaporkan ke polisi. {cite:source/wikipedia-ebit-lew-ms}
 
-In August 2021 police investigated Lew over an allegation of sexual harassment, which he denied as "a cruel and excessive slander" (fitnah yang sangat kejam dan melampau). {cite:source/wikipedia-ebit-lew-ms} On 18 February 2022 he pleaded not guilty at the Tenom magistrate's court in Sabah to 11 charges of sending obscene words and images by WhatsApp between March and June 2021, and was released on bail of RM11,000. {cite:source/wikipedia-ebit-lew-en} {cite:source/wikipedia-ebit-lew-ms} The Star reported in February 2023 that the trial was continuing with a new witness; this record verified no final outcome and states none. {cite:source/wikipedia-ebit-lew-en}
+Pada Agustus 2021, polisi menyelidiki Liu atas tuduhan pelecehan seksual, yang ia bantah, menyebutnya sebagai "fitnah yang sangat kejam dan melampau). {cite:source/wikipedia-ebit-lew-ms} Pada 18 Februari 2022, ia mengaku tidak bersalah di pengadilan Tinom, Negara Bagian Sabah, atas 11 dakwaan terkait pengiriman kata-kata dan gambar cabul melalui WhatsApp antara Maret dan Juni 2021, dan dibebaskan dengan jaminan sebesar 11.000 ringgit. {cite:source/wikipedia-ebit-lew-en} {cite:source/wikipedia-ebit-lew-ms} Surat kabar The Star melaporkan pada Februari 2023 bahwa persidangan masih berlangsung dengan saksi baru; catatan ini belum mencapai hasil akhir persidangan dan tidak menyebutkannya. {cite:source/wikipedia-ebit-lew-en}
 
-## Books
+## Publikasi
 
-Lew's books include Tangisan Umat (2012), Perjalanan Hidayah Umat (2014, with Rahman Lew), Menelusuri Cinta (2015), Saya Cuma Posmen (2016), Isteriku Bidadari (2016) and 11 Amalan Memiliki Kekayaan (2018). {cite:source/wikipedia-ebit-lew-ms}
+Penulis Liu meliputi: "Tangisan Nasional" (Tangisan Umat, 2012), "Perjalanan Hidayah Umat, 2014, ditulis bersama Rahman Liu), "Pencarian Cinta" (Menelusuri Cinta, 2015), "Saya Hanya Seorang Pengantar Pos" (Saya Cuma Posmen, 2016), "Istriku Houriye" (Isteriku Bidadari, 2016), dan "11 Pekerjaan untuk Memiliki Kekayaan" (2018). {cite:source/wikipedia-ebit-lew-ms}
 
-## Awards, influence and audience
+## Penghargaan, Dampak, dan Penonton
 
-Lew received the National Maulidur Rasul Award for 1437H/2015, placed second in the 2019 POPULAR–Berita Harian readers' choice award for non-fiction, and received a MeleTOP Era special award in 2020. {cite:source/wikipedia-ebit-lew-ms} His largest audience is on Instagram, where the instastatistics live counter showed 6,503,185 followers for @ebitlew when read on 4 November 2026 — a dated platform figure, not a museum-verified fact. {cite:source/instastatistics-ebit-lew}
+Liu menerima Penghargaan Ulang Tahun Nabi Nasional untuk tahun 1437 H / 2015 M, menempati posisi kedua dalam Penghargaan Pilihan Pembaca POPULAR–Berita Harian pada tahun 2019 dalam kategori non-fiksi, dan menerima penghargaan khusus MeleTOP Era pada tahun 2020. {cite:source/wikipedia-ebit-lew-ms} Popularitas tertingginya tetap di Instagram, karena jumlah langsung Instatistics mencapai 6.503.185 pengikut @ebitlew per 4 November 2026, angka yang hanya untuk seorang sejarawan, bukan fakta museum. {cite:source/instastatistics-ebit-lew}
 
-## References
+## Referensi
 
 - {cite:source/wikipedia-ebit-lew-en}
 - {cite:source/wikipedia-ebit-lew-ms}

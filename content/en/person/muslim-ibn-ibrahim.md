@@ -2,10 +2,11 @@
 id: person/muslim-ibn-ibrahim
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/muslim-ibn-ibrahim.md}
 ---
-## In brief
-Muslim b. Ibrahim, the memoriser and musnad-master Abu Umar al-Azdi al-Farahidi, client of Basra; he heard a single hadith from Ibn Awn and heard from Qurra b. Khalid, Hisham al-Dastuwa'i, Aban b. Yazid, Wahb, Shu'ba, Malik, and Mughira, while Abd al-Dari, Abu Muslim al-Kajji, al-Bukhari, Abu Dawud, Abu Khalifa al-Jumahi, and hosts besides narrated from him. {cite:tazkirat-al-huffaz j.1 p.360-361}
+## Ringkasan
+Muslim ibn Ibrahim, pria dan penguasa al-Nasd, Abu Umar al-Azdi al-Farhidi, seorang agen Basra; ia mendengar satu hadis dari Ibn Awn dan mendengar dari desa Ibn Khalid, Hisham al-Dastou'i, Aban ibn Yazid, Wahb, Shu'bah, Malik, dan Mughri, sementara Abd al-Durri menceritakan dari Abu Muslim al-Kaji, al-Bukhari, Abu Dawood, Abu Khalifah al-Jumahi, dan pasukan-pasukan lainnya. {cite:tazkirat-al-huffaz j.1 p.360-361}
 
-## His memory
-Ibn Ma'in called him "reliable, trustworthy", Abu Isma'il al-Tirmidhi heard him say "I wrote from a hundred shaykhs without crossing the bridge", and he preserved the hadith of Qurra b. Khalid, Hisham al-Dastuwa'i, and Aban b. Yazid. He died in Safar of 222 AH. {cite:tazkirat-al-huffaz j.1 p.360-361}
+## Memori
+Ibn Ma'in menggambarkannya sebagai "dapat dipercaya dan dapat dipercaya," dan Abu Isma'il al-Tirmidhi mendengar dia berkata: "Saya menulis dari seratus sheikh tanpa menyeberangi jembatan." Dia menghafal hadis Al-Qur'an karya Ibn Khalid, Hisham al-Dastou'i, dan Aban ibn Yazid (AH). Dia meninggal pada Safar 222 H. {cite:tazkirat-al-huffaz j.1 p.360-361}

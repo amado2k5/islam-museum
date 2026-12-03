@@ -2,38 +2,39 @@
 id: person/islam-makhachev
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/islam-makhachev.md}
 ---
 
 # Islam Makhachev
 
-## Summary
+## Ringkasan
 
-Islam Ramazanovich Makhachev is a Russian professional mixed martial artist, born in Makhachkala, Dagestan, on 27 October 1991, an ethnic Lak who grew up in the remote village of Burshi.{cite:wikipedia-islam-makhachev-en}{cite:wikidata-islam-makhachev}
-He held the UFC lightweight championship from October 2022 with a division-record four successful defences, then won the UFC welterweight championship in November 2025, and holds the longest winning streak in UFC history, at 17.{cite:wikipedia-islam-makhachev-en}
-Before his MMA career he was the 2016 world champion in combat sambo.{cite:wikipedia-islam-makhachev-en}
+Islam Ramanovich Makhachev adalah petarung seni bela diri campuran profesional asal Rusia, lahir di Makhachkala, Dagestan, pada 27 Oktober 1991. Ia berasal dari etnis Lak dan tumbuh besar di desa terpencil Borshi.{cite:wikipedia-islam-makhachev-en}{cite:wikidata-islam-makhachev}
+Ia telah memegang gelar juara kelas ringan UFC sejak Oktober 2022 dan mempertahankannya empat kali, sebuah rekor di kelasnya, lalu memenangkan gelar kelas menengah UFC pada November 2025, memegang rekor kemenangan terpanjang dalam sejarah UFC (17).{cite:wikipedia-islam-makhachev-en}
+Sebelum karier seni bela diri campuran, ia adalah juara dunia Sambo Fighting pada tahun 2016.{cite:wikipedia-islam-makhachev-en}
 
-## Career
+## Kehidupan Awal dan Karier
 
-Makhachev was born in Makhachkala and grew up in Burshi; his father grew tomatoes and worked as a driver, and his mother was a housewife who ran a small café.{cite:wikipedia-islam-makhachev-en}
-He began taekwondo at seven under the sambo champion Seyfula Magomedov, moved through sanda and freestyle wrestling, and settled into mixed martial arts under Abdulmanap Nurmagomedov, the father and coach of Khabib Nurmagomedov.{cite:wikipedia-islam-makhachev-en}
-In combat sambo he won the Russian national title at 74 kg in 2014 and 2016, then gold at the FIAS World Combat Sambo Championship in November 2016.{cite:wikipedia-islam-makhachev-en}
-He competed in professional MMA from 2010, signed with the UFC in October 2014 and debuted in May 2015.{cite:wikipedia-islam-makhachev-en}
-On 22 October 2022 he submitted Charles Oliveira with an arm-triangle choke in the second round to win the vacant UFC lightweight championship, and defended it four times — against Alexander Volkanovski twice, Dustin Poirier and Renato Moicano — the most defences in the division's history.{cite:wikipedia-islam-makhachev-en}
-After beating Volkanovski in February 2023 he reached first place in the UFC's pound-for-pound rankings.{cite:wikipedia-islam-makhachev-en}
-On 15 November 2025 he beat Jack Della Maddalena by unanimous decision at UFC 322 to become welterweight champion and a two-division champion, and on 15 August 2026 he defended the new title against Ian Machado Garry, extending his winning streak to 17, the longest in UFC history.{cite:wikipedia-islam-makhachev-en}
-He has received Dagestani state honours, including the Order "For Merit to the Republic of Dagestan" in 2022 and the Sali Suleiman medal in 2023.{cite:wikipedia-islam-makhachev-en}
+Makhachev lahir di Makhachkala dan dibesarkan di desa Borshi; ayahnya menanam tomat dan bekerja sebagai sopir, sedangkan ibunya adalah ibu rumah tangga yang mengelola sebuah kafe kecil.{cite:wikipedia-islam-makhachev-en}
+Ia mulai bermain taekwondo pada usia tujuh tahun di bawah bimbingan juara Sambo Saifullah Mammadov, lalu beralih ke sanda dan gulat gaya bebas, dan akhirnya memilih seni bela diri campuran di bawah pelatihan Abdulmanaf Nurmagomedov, Abu Khabib Nurmagomedov, dan gurunya.{cite:wikipedia-islam-makhachev-en}
+Dalam Sambo Fighting, ia memenangkan Kejuaraan Rusia kategori 74 kg pada tahun 2014 dan 2016, kemudian meraih medali emas di Kejuaraan Dunia Sambo Internasional pada November 2016.{cite:wikipedia-islam-makhachev-en}
+Ia menjadi profesional dalam seni bela diri campuran pada tahun 2010, menandatangani kontrak dengan UFC pada Oktober 2014, dan menjalani pertarungan pertamanya pada Mei 2015.{cite:wikipedia-islam-makhachev-en}
+Pada 22 Oktober 2022, ia mengalahkan Charles Oliveira dengan triangle choke di ronde kedua, memenangkan gelar juara ringan UFC yang kosong, lalu berhasil mempertahankannya empat kali melawan Alexander Volkanovski (dua kali), Dustin Poirier, dan Renato Moicano, menandai jumlah pertahanan tertinggi dalam sejarah divisi tersebut.{cite:wikipedia-islam-makhachev-en}
+Pada Februari 2023, setelah mengalahkan Volkanovsky, ia menjadi unggulan nomor satu dalam daftar petarung terbaik UFC di seluruh kelas berat.{cite:wikipedia-islam-makhachev-en}
+Pada 15 November 2025, ia mengalahkan Jack Della Maddalena melalui keputusan bulat di UFC 322, menjadi juara kelas menengah dan juara dua divisi. Ia kemudian mempertahankan gelar barunya pada 15 Agustus 2026 melawan Ian Machado Gary, memperpanjang rekor kemenangannya menjadi 17, yang terpanjang dalam sejarah UFC.{cite:wikipedia-islam-makhachev-en}
+Makhachev dianugerahi medali Republik Dagestan, termasuk Ordo Jasa pada tahun 2022 dan Ordo Sally Suleiman pada tahun 2023.{cite:wikipedia-islam-makhachev-en}
 
-## Positions and criticism
+## Posisi dan Kritik
 
-This section sets out different positions as reported in the sources. It is not a verdict by the museum.
-Neither the English nor the Arabic article makes any statement of Makhachev's religion in its text.{cite:wikipedia-islam-makhachev-en}{cite:wikipedia-islam-makhachev-ar}
-The closest the English article comes is recording that he once withdrew from an early bout citing "a religious reason", and that he trained under Abdulmanap Nurmagomedov.{cite:wikipedia-islam-makhachev-en}
-Wikidata gives his religion as Islam, generically, naming no school.{cite:wikidata-islam-makhachev}
-Because a coach's tradition and the Dagestani milieu are context rather than attestation, his school is recorded in the museum's data as unknown.{cite:wikipedia-islam-makhachev-en}{cite:wikidata-islam-makhachev}
+Bagian ini harus dibaca sebagai penyajian posisi yang dikutip dari sumber, bukan sebagai penilaian dari museum.
+Artikel berbahasa Inggris tidak menyebut Din Makhachev sama sekali dalam teksnya, begitu juga artikel Arab tidak menyebutkannya.{cite:wikipedia-islam-makhachev-en}{cite:wikipedia-islam-makhachev-ar}
+Hal yang paling mendekati topik ini dalam artikel bahasa Inggris adalah bahwa ia pernah mundur dari pertandingan awal "karena alasan agama" tanpa menjelaskan lebih lanjut, dan ia berlatih di bawah bimbingan Abdulmanaf Nurmagomedov.{cite:wikipedia-islam-makhachev-en}
+Para Wikipedian memberikan agama ini "Islam" dalam bentuk umum tanpa menyebutkan sekte.{cite:wikidata-islam-makhachev}
+Karena tradisi pelatih dan lingkungan Dagestan adalah konteks, bukan kesaksian pribadi, doktrinnya tercatat dalam data museum sebagai "tidak diketahui."{cite:wikipedia-islam-makhachev-en}{cite:wikidata-islam-makhachev}
 
-## References
+## Referensi
 
-- Islam Makhachev — English Wikipedia{cite:wikipedia-islam-makhachev-en}
-- Islam Makhachev — Arabic Wikipedia{cite:wikipedia-islam-makhachev-ar}
-- Islam Makhachev — Wikidata Q18637676{cite:wikidata-islam-makhachev}
+- Islam Makhachev — Wikipedia bahasa Inggris{cite:wikipedia-islam-makhachev-en}
+- Islam Makhashev — Wikipedia Arab{cite:wikipedia-islam-makhachev-ar}
+- Islam Makhashev — Wikidata Q18637676{cite:wikidata-islam-makhachev}

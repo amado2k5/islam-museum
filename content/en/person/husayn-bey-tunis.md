@@ -2,11 +2,12 @@
 id: person/husayn-bey-tunis
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/husayn-bey-tunis.md}
 ---
 
 ## Overview
-Abu Muhammad Husayn ibn Mahmud ibn Muhammad al-Rashid ibn Husayn ibn Ali Turki (1778–1835 CE), Bey of Tunis. He was born there. {cite:al-aalam}
+Abu Muhammad Hussein ibn Mahmoud ibn Muhammad al-Rashid ibn Hussein ibn Ali Turki (1778–1835 M), Beki Tunis. Ia lahir di sana. {cite:al-aalam}
 
-## His rule
-Al-Zirikli reports that his father left him the management of its affairs, and his conduct was good. When his father died he assumed the rule alone in 1239 AH. He built a fleet and raised an army from the people of the realm. The robe of honour was sent to him from the Ottoman state in 1247 AH. Al-Zirikli describes him as a lover of good, with firmness, courage and forbearance. He died in office. {cite:al-aalam}
+## Kebijaksanaan
+Al-Zarkali menceritakan bahwa ayahnya meninggalkannya untuk mengelola urusan kerajaan, dan perilakunya baik. Ketika ayahnya meninggal, ia mengambil alih takhta sendirian pada tahun 1239 H. Ia membangun armada dan mengumpulkan pasukan dari rakyat kerajaan. Ia menerima lambang kehormatan dari Kekaisaran Ottoman pada tahun 1247 H. Al-Zarkali menggambarkannya sebagai pecinta kebaikan, teguh, pemberani, dan tahan lama. Ia meninggal saat menjabat. {cite:al-aalam}

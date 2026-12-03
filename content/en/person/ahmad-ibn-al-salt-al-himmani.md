@@ -2,28 +2,23 @@
 id: person/ahmad-ibn-al-salt-al-himmani
 lang: en
 source_lang: ar
-translators: ["Claude Opus 5.5 (claude-opus-5-5)"]
-status:
-  review: published
-provenance:
-  generated_by: "Claude Code (OCR-harvest worker F)"
-  model: claude-opus-5-5
-  run: ocr-harvest-2026-11-04
-  source: "tarikh-dimashq-amrawi-v5 pp. 373–378 (entry 158)"
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ahmad-ibn-al-salt-al-himmani.md}
 ---
 
 ## Summary
-Ahmad ibn Muhammad ibn al-Salt ibn al-Mughallis, Abu al-Abbas al-Himmani — also called Ahmad ibn al-Salt and Ahmad ibn Atiyya — was the nephew of Jubara ibn al-Mughallis, a Baghdadi of Kufan origin. He claimed to have heard Hisham ibn Ammar in Damascus, so [[person/ibn-asakir|Ibn Asakir]] gave him an entry in [[work/tarikh-dimashq|Tarikh Dimashq]]. {cite:tarikh-dimashq-amrawi-v5 p. 373} The editor notes that [[person/al-khatib-al-baghdadi-ahmad|al-Khatib]] entered him in Tarikh Baghdad under three names in three places. {cite:tarikh-dimashq-amrawi-v5 p. 373} {cite:tarikh-dimashq-amrawi-v5 p. 374}
+Ahmad ibn Muhammad ibn al-Salt ibn al-Mughlas, Abu al-Abbas al-Hammani, also called Ahmad ibn al-Salt, and also called Ahmad ibn Atiyyah, the nephew of Jabara ibn al-Mughlas, a Baghdadi originally from Kufa. It was mentioned that he heard in Damascus about Hisham ibn Ammar, who translated it [[person/ibn-asakir|Ibn Asakir]] in [[work/tarikh-dimashq|History of Damascus]]. {cite:tarikh-dimashq-amrawi-v5 p. 373} The investigator points out that [[person/al-khatib-al-baghdadi-ahmad|Al-Khatib]] He translated it in Tarikh Baghdad under three names in three places. {cite:tarikh-dimashq-amrawi-v5 p. 373} {cite:tarikh-dimashq-amrawi-v5 p. 374}
 
-## His claimed teachers and his transmitters
-By his own account he narrated from Thabit ibn Muhammad the ascetic, [[person/al-fadl-ibn-dukayn|Abu Nu'aym al-Fadl ibn Dukayn]], Abu Ghassan al-Nahdi, Affan ibn Muslim, Isma'il ibn Abi Uways, Ibrahim ibn al-Mundhir, [[person/abu-ubayd-al-qasim-ibn-sallam|Abu Ubayd]], [[person/ahmad-ibn-hanbal|Ahmad ibn Hanbal]], his uncle Jubara ibn Mughallis, Abu Bakr ibn Abi Shayba and others; Abu Amr ibn al-Sammak, Abu Ali ibn al-Sawwaf, Abu al-Fath al-Azdi, the judge Mukram ibn Ahmad, Ibn Miqsam, al-Ji'abi and Isa ibn Hamid al-Rukhkhaji narrated from him. {cite:tarikh-dimashq-amrawi-v5 p. 374} {cite:tarikh-dimashq-amrawi-v5 p. 375}
+## His so-called sheikhs and narrators
+He narrated — according to what he narrated — from Thabit ibn Muhammad al-Zahid, and [[person/al-fadl-ibn-dukayn|Abu Naeem al-Fadl ibn Dukayn]], and Abu Ghassan al-Nahdi, Affan ibn Muslim, Isma'il ibn Abi Uways, Ibrahim ibn al-Mundhir, and [[person/abu-ubayd-al-qasim-ibn-sallam|Abu Ubaid]]، و [[person/ahmad-ibn-hanbal|Ahmad ibn Hanbal]], and his uncle Jabara ibn Mughlas, Abu Bakr ibn Abi Shaybah, and others. Abu Amr ibn al-Sammak, Abu Ali ibn al-Sawwaf, Abu al-Fath al-Azdi, Makram ibn Ahmad al-Qadi, Ibn Muqassim, al-Ja'abi, and Isa ibn Hamid al-Rukhji narrated from him. {cite:tarikh-dimashq-amrawi-v5 p. 374} {cite:tarikh-dimashq-amrawi-v5 p. 375}
 
-## The critics' verdicts
+## Critics' Statements
 :::perspectives
-- **Sunni: a liar who forged hadith (al-Khatib, Ibn Adi, al-Daraqutni, Ibn Abi al-Fawaris, Ibn Qani', Abu Nu'aym)**: al-Khatib said he narrated from Thabit the ascetic, Abu Nu'aym and others hadiths most of which were false and of his own making, and that he related from [[person/bishr-al-hafi|Bishr ibn al-Harith]], [[person/yahya-ibn-main|Yahya ibn Ma'in]] and [[person/ali-ibn-al-madini|Ali ibn al-Madini]] reports he collected after fabricating them, in praise of [[person/abu-hanifa|Abu Hanifa]]. {cite:tarikh-dimashq-amrawi-v5 p. 375} Ibn Adi said: I saw him in 297 narrating from Thabit the ascetic, Abd al-Samad ibn al-Nu'man and other early shaykhs who had died long before he was born, and I never saw a liar with less shame; he would stay with booksellers, carry off bundles of their books and narrate what was in them from whoever's name was on the book. {cite:tarikh-dimashq-amrawi-v5 p. 376} [[person/al-daraqutni|Al-Daraqutni]] said: abandoned, he forged hadith; Muhammad ibn Abi al-Fawaris: he used to forge; Abd al-Baqi ibn Qani': not trustworthy; and [[person/abu-nuaym-al-asbahani-ahmad|Abu Nu'aym]]: he narrates well-known and objectionable reports from Ibn Abi Uways, al-Qa'nabi and shaykhs he never met — worthless. {cite:tarikh-dimashq-amrawi-v5 p. 377} {cite:tarikh-dimashq-amrawi-v5 p. 378}
+- **Sunni: A liar who fabricates hadiths (Al-Khatib, Ibn Adi, Al-Daraqutni, Ibn Abi Al-Fawaris, Ibn Qani', Abu Nu'aym)**: Al-Khatib said: He narrated hadiths from Thabit Al-Zahid, Abu Nu'aym, and others, most of which are false, and he narrates from [[person/bishr-al-hafi|Bishr ibn al-Harith]] و [[person/yahya-ibn-main|Yahya Ben Main]] و [[person/ali-ibn-al-madini|Ali bin al-Madini]] News he gathered after he made them into virtues [[person/abu-hanifa|Abu Hanifa]]. {cite:tarikh-dimashq-amrawi-v5 p. 375} Ibn 'Adi said: I saw him in the year 297 AH narrating from Thabit al-Zahid, Abd al-Samad ibn al-Nu'man, and other ancient sheikhs who died before he was born in a long time. I have never seen the least shame among the liars; he would stay with the People of the Books, carry bundles from them, and narrate what was in them about the man whose name is in the book. {cite:tarikh-dimashq-amrawi-v5 p. 376} He said [[person/al-daraqutni|Al-Daraqutni]]: He is abandoned to fabricate hadith. Muhammad ibn Abi al-Fawaris said: He used to fabricate, and Abd al-Baqi ibn Qani' said: He is not trustworthy, and he said [[person/abu-nuaym-al-asbahani-ahmad|Abu Naeem]]: It is narrated from Ibn Abi Uways, Al-Qa'anbi, and other sheikhs whom he did not meet with celebrities and manicure (nothing). {cite:tarikh-dimashq-amrawi-v5 p. 377} {cite:tarikh-dimashq-amrawi-v5 p. 378}
 :::
 
-Al-Khatib gives a story in which Ahmad ibn Abi Khaythama told his son to write from him because he had been writing alongside them in the sessions for seventy years, and comments: I would not be surprised if this story were fabricated; its chain has several unknown men, and Ibn al-Salt's condition is too plain for doubt to arise. {cite:tarikh-dimashq-amrawi-v5 p. 376} See [[concept/wad-al-hadith|the forging of hadith]].
+Al-Khatib narrates a story from Ahmad ibn Abi Khaythamah, who advised his son to write about him because he has been writing with them in gatherings for seventy years. Then he says: It is not unlikely that this story is fabricated, and in its chain of transmission, there is no one unknown. Ibn al-Salt's condition is too obvious to be doubtful. {cite:tarikh-dimashq-amrawi-v5 p. 376} See [[concept/wad-al-hadith|Hadith Situation]].
 
-## Death
-Isa ibn Hamid al-Rukhkhaji said he died in Muharram 302; al-Khatib said this was an error, the correct date being the one Ibn Qani' gives — Shawwal 308 — which Ali ibn Umar al-Harbi also found in his brother's book. {cite:tarikh-dimashq-amrawi-v5 p. 378}
+## His Death
+Isa ibn Hamid al-Rukhji said: He died in Muharram in the year 302. Al-Khatib said: This is incorrect, and the correct view is what Ibn Qani' narrated that he died in Shawwal in the year 308, and Ali ibn Umar al-Harbi found it in his brother's book. {cite:tarikh-dimashq-amrawi-v5 p. 378}

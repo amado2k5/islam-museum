@@ -2,9 +2,10 @@
 id: person/al-isfarayini-shahfur-ibn-tahir
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-isfarayini-shahfur-ibn-tahir.md}
 ---
-## Overview
-Shahfur ibn Tahir ibn Muhammad, Abu al-Muzaffar al-Isfarayini, titled Imad al-Din. A scholar from Isfara'in, of the Shafi'i school. He died in 471 AH (1078 CE). {cite:mawsuat-a3lam-ulama-adaba p.623}
+## Summary
+Shahfur ibn Tahir ibn Muhammad, Abu al-Muzaffar al-Isfarayini, known by the title Imad al-Din. A scholar from Isfarayen, of the Shafi'i school. He died in 471 AH (1078 AD). {cite:mawsuat-a3lam-ulama-adaba p.623}
 
-The date rests on one source and needs an additional source.
+History is based on a single source; it needs an additional source.

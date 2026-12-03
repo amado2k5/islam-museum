@@ -2,40 +2,41 @@
 id: person/firdaus-wong-wai-hung
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/firdaus-wong-wai-hung.md}
 ---
 
-# Firdaus Wong Wai Hung
+# Firdous Wong Wai Hong
 
-## Summary
+## Ringkasan
 
-Firdaus Wong Wai Hung is a Malaysian preacher of Chinese descent, founder and president of Multiracial Reverted Muslims (MRM), specialising in comparative religion and street dawah to non-Muslims. {cite:source/idtp-study-guide-firdaus-wong} He embraced Islam in 2005 at the age of 22 after years of religious searching, and Focus Malaysia counted more than 540,000 Facebook followers and more than 350,000 Instagram followers for him in March 2024. {cite:source/idtp-study-guide-firdaus-wong} {cite:source/focus-malaysia-firdaus-wong-2024}
+Firdous Wong Wai Hong adalah seorang pengkhotbah Malaysia keturunan Tionghoa, pendiri dan presiden organisasi "Multiracial Reverted Muslims, MRM," yang mengkhususkan diri dalam perbandingan agama dan advokasi lapangan bagi non-Muslim. {cite:source/idtp-study-guide-firdaus-wong} Ia memeluk Islam pada tahun 2005 di usia dua puluh dua tahun setelah bertahun-tahun melakukan penelitian agama, dan pada Maret 2024, Focus Malaysia memiliki lebih dari 540.000 pengikut di Facebook dan lebih dari 350.000 di Instagram. {cite:source/idtp-study-guide-firdaus-wong} {cite:source/focus-malaysia-firdaus-wong-2024}
 
-## Family and early life
+## Kehidupan Awal dan Pendidikan
 
-Wong Wai Hung was born in Jinjang, Kuala Lumpur, into a Chinese Buddhist family, moved in his youth to freethinking, and then began a long search through religions that led him to Islam. {cite:source/idtp-study-guide-firdaus-wong} Per his official biography in the International Da'wah Training Programme study guide, he embraced Islam in 2005 at the age of 22 — Malaysian reporting gives the date as 10 August 2005 — but practised fully only from 2011, after meeting Sheikh Hussain Yee. {cite:source/idtp-study-guide-firdaus-wong}
+Wong Waihong lahir di Jinggang, Kuala Lumpur, dalam keluarga Buddha Tionghoa, dan di masa mudanya ia memeluk pemikiran bebas, kemudian memulai penelitian agama panjang yang membawanya ke Islam. {cite:source/idtp-study-guide-firdaus-wong} Menurut biografi resminya di International Dawah Training Program Guide, ia memeluk Islam pada tahun 2005 di usia dua puluh dua tahun—menurut laporan Malaysia tanggal 10 Agustus 2005—namun ia baru sepenuhnya berkomitmen untuk mempraktikkannya pada tahun 2011 setelah bertemu Sheikh Hussein Yi. {cite:source/idtp-study-guide-firdaus-wong}
 
-## Beginnings and career
+## Awal Mula dan Karier
 
-Firdaus Wong has worked full-time in dawah since 2013, trained with IPSI in Penang, and finished in the top three of the 2016 International Dawah Training Programme (IDTP) organised and led by Zakir Naik in Mumbai. {cite:source/idtp-study-guide-firdaus-wong} He lectures in Malaysia and abroad on comparative religion and appears on television programmes such as those of TV Al-Hijrah. {cite:source/idtp-study-guide-firdaus-wong}
+Firdous Wong telah bekerja penuh waktu dalam advokasi sejak 2013, berlatih di IPSI di Penang, dan masuk dalam tiga besar dalam Program Pelatihan Advokasi Internasional (IDTP) yang diselenggarakan dan dipimpin oleh Zakir Naik di Mumbai pada 2016. {cite:source/idtp-study-guide-firdaus-wong} Ia bekerja di Malaysia dan luar negeri sebagai dosen agama komparatif dan sebagai tamu di program televisi di saluran seperti TV Al-Ahirah. {cite:source/idtp-study-guide-firdaus-wong}
 
 ## Projects and initiatives
 
-He founded Multiracial Reverted Muslims (MRM) in Kuala Lumpur and serves as its president; MRM is a non-profit dawah organisation that supports new Muslims and presents Islam across Malaysia's ethnic communities. {cite:source/idtp-study-guide-firdaus-wong} Malay Mail reported in January 2015 that he had founded MRM in 2010 and that some thousand of its volunteers distributed tracts across Peninsular Malaysia in December 2014, with his own estimate of 15,000 to 20,000 people reached. {cite:source/malay-mail-mrm-2015} He also owns the MyKampung Fresh Mart grocery store in Shah Alam, opened in 2020 per press reporting. {cite:source/focus-malaysia-firdaus-wong-2024}
+Firdous Wong mendirikan dan memimpin organisasi 'Multi-Ethnic Returning Muslims' (MRM) di Kuala Lumpur, sebuah organisasi advokasi nirlaba yang mendukung mualaf baru ke Islam dan bekerja untuk mempromosikannya di antara berbagai etnis. {cite:source/idtp-study-guide-firdaus-wong} Malay Mail melaporkan pada Januari 2015 bahwa organisasi ini didirikan pada tahun 2010 dan sekitar seribu relawannya turun ke jalanan Semenanjung Malaysia pada Desember 2014 untuk membagikan selebaran informasi, dengan perkiraan jumlah orang yang menerima materi tersebut berkisar antara 15.000 hingga 20.000 orang. {cite:source/malay-mail-mrm-2015} Firdous Wong memiliki toko kelontong di Shah Alam bernama MyKampung Fresh Mart, yang dibuka pada tahun 2020 menurut laporan pers. {cite:source/focus-malaysia-firdaus-wong-2024}
 
-## Positions and criticism
+## Posisi dan Kritik
 
-What follows are events and claims attributed to their sources, not verdicts of the museum. In March 2024 Firdaus Wong was the first to viralise the affair of socks bearing the word "Allah" sold at KK Super Mart stores, an affair that shook Malaysia at the time. {cite:source/focus-malaysia-firdaus-wong-2024} Focus Malaysia recorded that conspiracy theories circulated claiming the affair had been engineered to benefit his own store, and the paper presented those claims as theories in circulation, not established facts. {cite:source/focus-malaysia-firdaus-wong-2024}
+Berikut adalah fakta dan klaim yang dikaitkan dengan sumbernya, bukan penilaian yang diambil oleh museum. Pada Maret 2024, Firdous Wong adalah orang pertama yang secara luas mempublikasikan kaus kaki bernama 'Majesty' di toko-toko KK Super Mart, sebuah kasus yang mengguncang Malaysia saat itu. {cite:source/focus-malaysia-firdaus-wong-2024} Surat kabar Focus Malaysia mencatat dalam laporannya bahwa teori konspirasi beredar yang mengklaim kasus tersebut diatur untuk tokonya sendiri, dan surat kabar tersebut menyajikan pernyataan tersebut sebagai teori yang beredar, bukan fakta yang terbukti. {cite:source/focus-malaysia-firdaus-wong-2024}
 
 ## Personal life
 
-This record keeps to what his official biography publishes: his birth into a Buddhist family, his freethinker period and his conversion in 2005, without expanding on his private family. {cite:source/idtp-study-guide-firdaus-wong}
+Catatan ini terbatas pada apa yang dipublikasikan dalam biografi resminya: kelahirannya dalam keluarga Buddha, tahapnya sebagai pemikir bebas, dan konversinya ke Islam pada tahun 2005, tanpa memperluas ke keluarganya sendiri. {cite:source/idtp-study-guide-firdaus-wong}
 
-## Influence and audience
+## Dampak dan Audiens
 
-Firdaus Wong is among Malaysia's most prominent comparative-religion preachers of the convert generation, his audience mostly young Malay Muslims per Focus Malaysia's description. {cite:source/focus-malaysia-firdaus-wong-2024} His last verifiable published platform figures remain those of March 2024 — more than 540,000 Facebook and more than 350,000 Instagram followers — because no newer counter could be opened from this session, and this record claims no current count. {cite:source/focus-malaysia-firdaus-wong-2024}
+Firdous Wong dianggap sebagai salah satu advokat paling menonjol untuk agama komparatif di Malaysia sejak generasi mualaf Islam, dengan mayoritas penonton Muslim Melayu muda, menurut Focus Malaysia. {cite:source/focus-malaysia-firdaus-wong-2024} Berdasarkan angka platform yang sudah usang, jumlah terverifikasi terakhir yang dipublikasikan tetap statistik Maret 2024: lebih dari 540.000 pengikut di Facebook dan lebih dari 350.000 di Instagram. Catatan ini tidak dapat membuka penghitung yang lebih baru dari sesi ini, sehingga tidak mengklaim angka terkini. {cite:source/focus-malaysia-firdaus-wong-2024}
 
-## References
+## Referensi
 
 - {cite:source/idtp-study-guide-firdaus-wong}
 - {cite:source/focus-malaysia-firdaus-wong-2024}

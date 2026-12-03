@@ -2,30 +2,31 @@
 id: person/mazharul-haque
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/mazharul-haque.md}
 ---
 
-# Mazharul Haque
+# Manifestasi Kebenaran
 
-Maulana Mazharul Haque (22 December 1866 – 2 January 1930) was an educator, lawyer and independence activist of the Indian national movement {cite:wikipedia-mazharul-haque-en}. Throughout his career he was a proponent of Hindu–Muslim unity; Rajendra Prasad, the first president of India, dedicated his book India Divided to Haque's memory and described him as a "devout Muslim and passionate patriot" {cite:wikipedia-mazharul-haque-en}.
+Maulana Mazhar-ul-Haq (22 Desember 1866 – 2 Januari 1930) adalah seorang pendidik, pengacara, dan aktivis kemerdekaan dalam gerakan nasional India {cite:wikipedia-mazharul-haque-en}. Sepanjang kariernya, ia menjadi advokat persatuan Hindu-Islam; Rajinder Prasad, presiden pertama India, mendedikasikan bukunya 'Divided India' untuk mengenangnya dan menggambarkannya sebagai 'Muslim taat dan patriot yang antusias' {cite:wikipedia-mazharul-haque-en}.
 
-## Early life and education
+## Masa kecil dan pendidikannya
 
-He was born on 22 December 1866 in Bahpura, Patna, Bihar, into a middle-class family of small zamindars and indigo planters whose origins lay in Daudnagar in Muzaffarpur district {cite:wikipedia-mazharul-haque-en}. As was then the tradition, he was taught Urdu and Persian by a maulvi, passed his middle school examination in 1871 and his matriculation in 1886 from Patna Collegiate School {cite:wikipedia-mazharul-haque-en}. After Patna College and Canning College, Lucknow, he left for London in September 1888 and returned in June 1891 with a law degree {cite:wikipedia-mazharul-haque-en}.
+Ia lahir pada 22 Desember 1866 di Bahbura dekat Patna, Bihar, dalam keluarga kelas menengah yang terdiri dari zamindar kecil dan petani nila, yang berasal dari Daudnagar di distrik Muzaffarnagar {cite:wikipedia-mazharul-haque-en}. Seperti kebiasaan pada masa itu, ia menerima Urdu dan Persia dari Mawlawi, dan lulus ujian sekolah menengah pada tahun 1871 serta ujian sertifikat menengah pada tahun 1886 dari Sekolah Komunal Batna {cite:wikipedia-mazharul-haque-en}. Setelah belajar di Patna College dan Canning College di Lucknow, ia pergi ke London pada September 1888 dan kembali pada Juni 1891 dengan gelar hukum {cite:wikipedia-mazharul-haque-en}.
 
 ## Career
 
-Returning to India as a barrister in 1891, he joined the judicial services, began practising as a lawyer in 1896, and by 1906 had moved his practice to Patna, the same year he was elected vice-president of the Bihar Congress Committee {cite:wikipedia-mazharul-haque-en}. In 1910 and 1911 he was elected to the Imperial Legislative Council of India, and in 1911 he chaired the third Bihar State Conference, held to demand a separate Bihar state {cite:wikipedia-mazharul-haque-en}.
+Ia kembali ke India sebagai pengacara pada tahun 1891, bergabung dengan dinas peradilan, dan mulai berpraktik hukum pada tahun 1896. Pada tahun 1906, ia memindahkan praktiknya ke Patna, dan pada tahun yang sama ia terpilih sebagai Wakil Ketua Komite Kongres Bihar {cite:wikipedia-mazharul-haque-en}. Pada tahun 1910 dan 1911, ia terpilih menjadi anggota Dewan Legislatif Kekaisaran India, dan pada tahun 1911 ia memimpin Konferensi Bihar Ketiga yang menuntut negara bagian Bihar yang terpisah {cite:wikipedia-mazharul-haque-en}.
 
-He played an active role in the 1916 pact between the Indian National Congress and the Muslim League, joined Annie Besant's Home Rule Movement, and took part in the Champaran Satyagraha of 1917, when Gandhi visited his Patna home, Sikandar Manzil {cite:wikipedia-mazharul-haque-en}. Active in the Khilafat Movement in 1919, he joined the Non-Cooperation Movement in 1920; in 1921 Gandhi established the Sadaqat Ashram in Patna, from which Haque published the weekly magazine Motherland {cite:wikipedia-mazharul-haque-en}. His own statement of his politics was: "Whether we are Hindus or Muslims, we are on the same boat. If we overcome, we will sink, we will sink together" {cite:wikipedia-mazharul-haque-en}.
+Ia berperan aktif dalam perjanjian tahun 1916 antara Indian National Congress dan Muslim League, bergabung dengan gerakan otonomi yang diluncurkan oleh Anni Besant, dan berpartisipasi dalam Satyagraha Champaran pada tahun 1917, ketika Gandhi mengunjungi rumahnya di Patna yang disebut 'Sikandar Manzil' {cite:wikipedia-mazharul-haque-en}. Ia aktif dalam Gerakan Khilafa pada tahun 1919 dan bergabung dengan Gerakan Non-Kerjasama pada tahun 1920; pada tahun 1921, Gandhi mendirikan 'Friendship Ashram' di Patna, dari mana Mazhar ul Haq menerbitkan majalah mingguan 'Al-Watan Al-Amma' {cite:wikipedia-mazharul-haque-en}. Pernyataannya yang mengungkapkan kebijakannya adalah: "Baik Hindu maupun Muslim, kita berada dalam perahu yang sama; jika kita bertahan, kita bertahan bersama, dan jika kita tenggelam, kita tenggelam bersama." {cite:wikipedia-mazharul-haque-en}.
 
-He announced his retirement from active politics in 1926 but continued to correspond with Gandhi, Maulana Azad and Nehru, and died on 2 January 1930 {cite:wikipedia-mazharul-haque-en}. A residential colony in Siwan is named after him {cite:wikipedia-mazharul-haque-en}.
+Ia mengumumkan pensiun dari politik aktif pada tahun 1926 namun tetap berkorespondensi dengan Gandhi, Maulana Azad, dan Nehru, dan meninggal pada 2 Januari 1930 {cite:wikipedia-mazharul-haque-en}. Kota ini memiliki pemukiman di Siwan yang disebut {cite:wikipedia-mazharul-haque-en}.
 
-## Faith, as the sources attest it
+## Agamanya sebagaimana dibuktikan oleh sumber-sumber
 
-Both articles describe him, in Rajendra Prasad's words, as a devout Muslim {cite:wikipedia-mazharul-haque-en} {cite:wikipedia-mazharul-haque-ur}, and record his Khilafat activism and his childhood instruction by a maulvi — but no text names a school for the man himself, and Wikidata carries no religion statement for him {cite:wikidata-mazharul-haque}. The museum's data record therefore leaves his school unknown.
+Kedua artikel tersebut menggambarkannya, menurut kata-kata Rajinder Prasad, sebagai seorang Muslim yang taat {cite:wikipedia-mazharul-haque-en} {cite:wikipedia-mazharul-haque-ur}, dan mereka menyebutkan aktivitasnya dalam gerakan Khalifah serta pendidikan masa kecilnya di bawah Mawlawi — tetapi tidak ada teks yang menyebutkan doktrin pria itu sendiri, juga Wikidata tidak memuat pernyataan agamanya {cite:wikidata-mazharul-haque}. Doktrinnya tetap tidak diketahui dalam catatan data museum.
 
 ## Sources
 
-- The defined source entities cited above, recorded in `data/source/`.
-- Revisions of this article must be dated, and must name the source that changed each fact.
+- Entitas sumber yang disebutkan di atas, terdaftar di `data/source/`.
+- Revisi artikel ini harus diberi tanggal dan menyebutkan sumber yang mengubah setiap insiden.

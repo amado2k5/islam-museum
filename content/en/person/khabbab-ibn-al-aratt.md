@@ -2,23 +2,27 @@
 id: person/khabbab-ibn-al-aratt
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/khabbab-ibn-al-aratt.md}
 ---
 
-## Summary
-Khabbab ibn al-Aratt, among the first Muslims in the [[event/al-dawa-al-sirriyya|secret call]] at Mecca, as counted by *The Sealed Nectar* {cite:mubarakpuri-raheeq p.76} {cite:ibn-hisham-sira 1/245-262}.
+## Ringkasan
+Khabbab ibn Al-Art, salah satu Muslim paling awal di [[event/al-dawa-al-sirriyya|Panggilan Rahasia]] Di Mekah menghitung nektar tersegel {cite:mubarakpuri-raheeq p.76} {cite:ibn-hisham-sira 1/245-262}.
 
-## In *The Sealed Nectar*
-The book names him among those who followed the first vanguard of early Muslims, together with Abdullah ibn Mas'ud al-Hudhali and others {cite:mubarakpuri-raheeq p.76} {cite:ibn-hisham-sira 1/245-262}. The book returns to him in a later section, among the weak Muslims who were tested.
+## Dalam nektar tertutup
+Buku tersebut menyebutnya sebagai salah satu dari mereka yang mengikuti generasi pertama Muslim awal, bersama Abdullah ibn Mas'ud al-Hudhali dan lainnya {cite:mubarakpuri-raheeq p.76} {cite:ibn-hisham-sira 1/245-262}. Buku ini menyebutnya dalam bab berikutnya mengenai mereka yang menderita oleh orang yang tertindas.
 
-## What is not covered here
-This chapter of the book says nothing about him beyond his early Islam. The rest of his story is completed in its places in the book and in other sources.
+## Apa yang tidak disebutkan di sini
+Bab ini hanya menyebutkan Islam awalnya; semua laporannya dilengkapi di tempatnya masing-masing dari kitab dan sumber lainnya.
 
 ## In more detail
-The scars became a courtroom of memory: decades later, in Umar's caliphate, Umar asked him what he had endured. Khabbab uncovered his back — deep white pitted brands from Umm Anmar's hot iron and the coals of Mecca, marks the sources liken to leprosy — and Umar wept: 'I have never seen a back like this' (Ibn Sa'd, al-Tabaqat 3/165).
+Bekas luka itu menjadi kenangan yang kuat: puluhan tahun kemudian, selama kekhalifahan Umar, Umar bertanya apa yang telah ditemukannya. Dia memperlihatkan bekas luka di punggungnya — perangko putih tua yang terbuat dari besi um Anmar yang dilindungi dan bara api Mekah, yang oleh narator disamakan dengan kusta — sehingga Umar menangis: "Aku belum pernah melihat punggung seperti ini" (Ibn Sa'd, Al-Tabaqat 3/165).
 
 
-Khabbab ibn al-Aratt was one of the first Muslims. He was a poor blacksmith, and he suffered greatly for his Islam, as the biographical books relate elsewhere.
+Khabbab ibn al-Art termasuk di antara Muslim paling awal, seorang pandai besi yang miskin, dan sangat disiksa karena konversi ke Islam, seperti yang diceritakan di bagian lain biografi.
 
-## On his torture in Mecca (*The Sealed Nectar*, p. 90)
-The polytheists would seize him by the hair and drag him, twist his neck, lay him down on glowing coals, and then place a stone on him so that he could not rise {cite:mubarakpuri-raheeq p.90} {cite:ibn-hisham-sira 1/319-320}.
+## Tentang Penyiksaan di Mekah (Al-Raheeq Al-Makhtum, hlm. 90)
+Para politeis akan meraih rambut di kepalanya, menariknya, memutar lehernya, meletakkannya di atas bara api, lalu meletakkan batu di atasnya agar dia tidak bangkit {cite:mubarakpuri-raheeq p.90} {cite:ibn-hisham-sira 1/319-320}.
+
+## In the Encyclopedia of Islamic Content
+Kartu tersebut menyebutkan bahwa ia adalah Abu Abdullah, Tamimi, atau disebut Khuza'i, ditawan pada era pra-Islam dan dijual di Mekah, menjadi mantan um Anmar al-Khuza'iyyah, menurut beberapa catatan. Ia kemudian bersekutu dengan Banu Zuhra, termasuk di antara pelopor awal, menyaksikan Badr dan dampaknya, serta membuat pedang pada era pra-Islam seperti yang ditetapkan dalam dua Sahih, dan kematiannya tercatat pada tahun 37 {cite:islamenc 108/10168}.

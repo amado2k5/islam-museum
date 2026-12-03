@@ -2,22 +2,23 @@
 id: person/aktham-ibn-sayfi
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/aktham-ibn-sayfi.md}
 ---
 
 ## Summary
-Aktham ibn Sayfi al-Tamimi, known to the literary tradition as the sage of the Arabs in the Jahiliyya and one of the long-lived (mu'ammarun); he lived into Islam, set out for Medina with a hundred of his people seeking Islam, and died on the road about 630 CE without meeting the Prophet {cite:nihayat-al-arab-nuwayri-vol3-scan p.11}.
+Aktham ibn Saifi al-Tamimi, known among literary figures as the wise man of the Arabs in the pre-Islamic era and one of the long-lived people, embraced Islam and went to Medina with a hundred of his people who wanted Islam, but he died on the way around the year 630 AD and did not see the Prophet {cite:nihayat-al-arab-nuwayri-vol3-scan p.11}.
 
-## In Nihayat al-Arab
-Al-Nuwayri's marginal notice describes Aktham ibn Sayfi as the sage of the pre-Islamic Arabs and one of the mu'ammarun: he lived into the Islamic era and headed for Medina with a hundred of his people who wished to become Muslim, dying on the way without seeing the Prophet {cite:nihayat-al-arab-nuwayri-vol3-scan p.11}. The book quotes a number of his proverbial sayings, among them "If you wrong, beware vengeance, for wrong gains you nothing but its like" and "Prudence is thinking ill of people" {cite:nihayat-al-arab-nuwayri-vol3-scan p.11} {cite:nihayat-al-arab-nuwayri-vol3-scan p.15}.
+## At the end of the night
+Al-Nuwayri is known in the margin of 'Nihayat al-Arab' Aktham bin Saifi as the wise man of the Arabs in the pre-Islamic era and one of the long-lived people. He embraced Islam and went to Medina with a hundred of his people who wanted Islam, but he died on the way and did not see the Prophet. {cite:nihayat-al-arab-nuwayri-vol3-scan p.11}. The book presents a number of its well-known examples, including the saying, "If you are wronged, beware of victory, for injustice only gains you the like of your deeds," and His saying, "Firmness is the evil assumption of people." {cite:nihayat-al-arab-nuwayri-vol3-scan p.11} {cite:nihayat-al-arab-nuwayri-vol3-scan p.15}.
 
 ## For young visitors
-Aktham ibn Sayfi was a famous pre-Islamic Arab sage whose wisdom became proverbial; he set out for Medina to embrace Islam but died on the road.
+Aktham ibn Saifi was a famous Arab sage before Islam. His wisdom was well known. He emigrated to Medina but died on the way, never meeting the Prophet.
 
-## Research notes
-- The marginal notice is itself drawn from al-Zirikli's al-A'lam in the scanned edition; the death year is unclear in the OCR (apparently 630 CE) and should be checked against the page image before the date is relied on.
+## Notes for Researchers
+- His definition in the margin is quoted in the copy from Al-Zarkali's "Al-A'lam," and the year of his death in OCR is ambiguous (it appears 630 AD); the image is scrutinized before the date is adopted.
 
 ## Encyclopaedia of Islam account
-The Encyclopaedia of Islam (2nd ed.) describes Aktham as a judge of the jahiliyya from the clan of Usayyid, a branch of the tribe of Tamim. His biography consists mostly of legendary stories: numerous traditions tell of kings and chiefs who sent to ask his advice. The sayings attributed to him deal with life, friendship, conduct, virtue and women; his personality as they reflect it may be compared with that of Luqman, to whom some of the same sayings are attributed in other traditions. He is famous as one of the mu'ammarin, men said to have lived to a great age. {cite:encyclopaedia-of-islam-2 vol. 1 p. 367}
+The Encyclopedia of Islam (Second Edition) describes Aktham ibn Saifi as a judge of the pre-Islamic era from Banu Asid, a branch of Tamim. Most of his biography is legendary, and many reports say that kings and chiefs sent him for advice. The judgment attributed to him covers life, friendship, conduct, virtue, and women, and compares his personality as reflected in this judgment to that of Luqman, as some of these judgments are attributed to him in other narrations. He is famous among the Ancient Scholars. {cite:encyclopaedia-of-islam-2 vol. 1 p. 367}
 
-Muslim tradition tries to connect him with the Prophet, and stresses that Aktham approved of Islam. He is even said to have urged his people to embrace Islam, and to have died as a martyr on his way to the Prophet, but the article regards these traditions as certainly spurious. Descendants of Aktham are said to have lived in al-Kufa, among them the qadi Yahya b. Aktham. {cite:encyclopaedia-of-islam-2 vol. 1 p. 367}
+Islamic narrations attempt to connect him to the Prophet, confirming that he embraced Islam. It is even said that he encouraged his people to embrace it and that he died as a martyr on his way to the Prophet. However, the material shows these narrations are undoubtedly infiltrating. It is said that he had descendants in Kufa, among them the judge Yahya ibn Aktham. {cite:encyclopaedia-of-islam-2 vol. 1 p. 367}

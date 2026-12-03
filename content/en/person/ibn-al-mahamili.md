@@ -2,9 +2,10 @@
 id: person/ibn-al-mahamili
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibn-al-mahamili.md}
 ---
-## Overview
-Ahmad ibn Muhammad ibn Ahmad ibn al-Qasim al-Dabbi, Abu al-Hasan, known as Ibn al-Mahamili, was a Shafi'i jurist, born and died at Baghdad in 415 AH (1024 CE). {cite:al-aalam v.1 p.211}
+## Ringkasan
+Ahmad ibn Muhammad ibn Ahmad ibn al-Qasim al-Dhabi, Abu al-Hasan, dikenal sebagai Ibn al-Muhamili: seorang ahli hukum Shafi'i, lahir di Baghdad dan wafat pada tahun 415 H (1024 M). {cite:al-aalam v.1 p.211}
 
-His works include Tahrir al-Adilla, al-Majmu', Lubab al-Fiqh in some 776 pages, and al-Muqni' on Shafi'i jurisprudence. {cite:al-aalam v.1 p.211}
+Ia menulis karya-karya seperti 'Tahrir al-Adilla,' 'Al-Majmu', 'Lubab al-Fiqh' dalam sekitar tujuh ratus tujuh puluh enam halaman, dan 'Al-Muqni' dalam yurisprudensi Shafi'i. {cite:al-aalam v.1 p.211}

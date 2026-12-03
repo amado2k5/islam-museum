@@ -2,12 +2,12 @@
 id: person/abu-abd-allah-al-barani
 lang: en
 source_lang: ar
-translators: ["Claude Code, claude-fable-5-2, translation"]
-status: { review: draft }
-provenance: { generated_by: "Claude Code", model: claude-fable-5-2, run: microsd-books-b51, source: "حلية الأولياء ⁦(دار الكتب العلمية 1988)⁩ 10/137-138" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/abu-abd-allah-al-barani.md}
 ---
 ## Summary
-Abu Abd Allah al-Barani was one of the well-known worshippers. [[person/abu-nuaym-al-asbahani-ahmad|Abu Nu'aym]] gives him notice 489 in the tenth volume of [[work/hilyat-al-awliya|Hilyat al-Awliya]], on pages 137 and 138. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/137}
+Abu Abdullah al-Barani was one of the most famous worshippers. [[person/abu-nuaym-al-asbahani-ahmad|Abu Yes]] He gives him notice in volume ten of [[work/hilyat-al-awliya|Al-Awliyah Halliyat]], on pages 137 and 138. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/137}
 
-## His sayings on contentment and deeds
-Hakim ibn Jumu'a relates from Abu Abd Allah al-Barani: the highest rank on the Day of Resurrection will belong to those who are content with God in every state, and whoever is granted contentment has reached the best ranks. Whoever renounces by understanding the reality has a light burden, and whoever does not know the reward of deeds finds every state heavy. The scan of the transmitter's name is unclear; it is given here as the context reads it. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/138}
+## His Sayings on Satisfaction and Deeds
+Hakim ibn Juma'ah narrates from Abu Abdullah al-Barani: The highest rank on the Day of Resurrection belongs to those who are pleased with Allah in every situation, and those who grant satisfaction have reached the highest ranks. Whoever abandons reality by understanding reality bears a light burden, and whoever does not know the reward for deeds finds every case heavy. Erasing the sender's name is unclear; it is mentioned here as is clear in the context. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/138}

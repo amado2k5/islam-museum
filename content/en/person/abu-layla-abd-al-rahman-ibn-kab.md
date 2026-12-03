@@ -2,16 +2,17 @@
 id: person/abu-layla-abd-al-rahman-ibn-kab
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/abu-layla-abd-al-rahman-ibn-kab.md}
 ---
 ## Summary
-The third of the Weepers, brother of Banu Mazin ibn al-Najjar; Ibn Ishaq names him among those who asked the Prophet for mounts on the Tabuk expedition when he found nothing to carry them on. {cite:ibn-hisham-saqqa 4/161}
+The third of the weeping is the brother of Banu Mazin ibn al-Najjar; Ibn Ishaq mentions him among those who asked the Prophet for horses in the Tabuk campaign when he found nothing to carry. {cite:ibn-hisham-saqqa 4/161}
 
 ## In the Tabuk expedition
-Ibn Ishaq names him third of the Weepers, brother of Banu Mazin ibn al-Najjar, among the seven men who came asking the Prophet for mounts — he said he found nothing to carry them on, and they turned back with eyes overflowing with tears. {cite:ibn-hisham-saqqa 4/161}
+Ibn Ishaq mentioned him as the third of the weeping and brother of Banu Mazin ibn al-Najjar, among the seven who came to ask the Prophet for horses—but he said he found nothing to carry them, so they turned away, their eyes filled with tears. {cite:ibn-hisham-saqqa 4/161}
 
 ## Tribe
-Ibn Ishaq gives his lineage: brother of Banu Mazin ibn al-Najjar. {cite:ibn-hisham-saqqa 4/161}
+Ibn Ishaq gives his lineage: brother of Banu Muzayin ibn al-Najjar. {cite:ibn-hisham-saqqa 4/161}
 
 ## Source notes and markers of doubt
-- The editors note a disagreement on some of the Weepers' names (note p. 161).
+- The editors point to a dispute over the names of some weeping (note p. 161).

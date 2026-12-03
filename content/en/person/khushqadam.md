@@ -2,11 +2,12 @@
 id: person/khushqadam
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/khushqadam.md}
 ---
 
 ## Overview
-A Mamluk sultan of Circassian origin. He sprang on al-Mu'ayyad Ahmad ibn Jaqmaq and seized him in Ramadan 865 AH. The caliph al-Mustanjid then invested him, and he took the title al-Zahir. He remained until he died in Rabi' of 872 AH. {cite:tarikh-khulafa-minhaj-1434 p.776}
+Seorang sultan Mamluk keturunan Circassian. Ia memisahkan diri melawan al-Mu'ayyad Ahmad ibn Jamak dan menangkapnya pada Ramadan 865 H. Kemudian khalifah Al-Mustanjid memberinya gelar Al-Zahir. Ia tetap tinggal hingga wafat pada musim semi tahun 872 H. {cite:tarikh-khulafa-minhaj-1434 p.776}
 
-## The story of the caliph
-When he was first invested, the governor of Syria, Janam, came to him because of an agreement between him and the army. He ordered the caliph, the judges and the army to go up to the citadel, and then did not allow him to return to his residence, so the caliph remained in the citadel. {cite:tarikh-khulafa-minhaj-1434 p.776}
+## Kisah Khalifah
+Ketika pertama kali dinobatkan, gubernur Suriah, Gnnam, datang kepadanya karena kesepakatan antara dirinya dan tentara. Ia memerintahkan khalifah, hakim, dan pasukan untuk naik ke benteng, tetapi tidak diizinkan kembali ke kediamannya, sehingga khalifah tetap tinggal di benteng. {cite:tarikh-khulafa-minhaj-1434 p.776}

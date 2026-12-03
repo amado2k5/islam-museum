@@ -2,11 +2,12 @@
 id: person/muhammad-ibn-yaqut
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/muhammad-ibn-yaqut.md}
 ---
 
 ## Overview
-Muhammad ibn Yaqut, a military commander in Baghdad. When news reached al-Muqtadir of Mu'nis's march in 320 AH, he sent him with the stone-faced pages (al-ghilman al-hajariyya) to al-Mashhad. As they drew near, his troops slipped away and fled to Baghdad. He went back to Akbara, then they returned to Baghdad. He advised al-Muqtadir to meet the enemy. {cite:kamil-ibn-al-athir p.179-180}
+Muhammad ibn Ya'qub, seorang komandan militer di Baghdad. Ketika kabar tentang perjalanan Mu'inis pada tahun 320 H sampai ke al-Muqtadir, ia mengirimnya bersama halaman batu (anak-anak batu) ke makam. Ketika mereka mendekat, pasukannya menyusup dan melarikan diri ke Baghdad. Ia kembali ke Akbara, lalu mereka kembali ke Baghdad. Ia menyarankan al-Muqtadir untuk menghadapi musuh. {cite:kamil-ibn-al-athir p.179-180}
 
-## After Mu'nis's arrest
-Ibn al-Athir says that he took the office of chamberlain after the arrest of Mu'nis. He saw the dislike of Tarif al-Subki and the pages for him, so he went into hiding and fled to his father in Fars. Al-Qahir wrote to him, reproaching him for his haste in fleeing, and appointed him over the districts of Ahwaz. {cite:kamil-ibn-al-athir p.191}
+## Setelah penangkapan Mu'inis
+Ibn al-Athir mengatakan ia mengambil posisi sebagai pelayan setelah penangkapan Mu'aynis. Melihat kebencian Tarif al-Subki dan halaman-halaman untuknya, ia bersembunyi dan melarikan diri ke ayahnya di Persia. Al-Qahir menulis kepadanya menegur karena buru-buru melarikan diri dan mengawasi lingkungan Ahwaz. {cite:kamil-ibn-al-athir p.191}

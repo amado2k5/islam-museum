@@ -2,26 +2,29 @@
 id: person/ma-zhanao
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ma-zhanao.md}
 ---
 
-# Ma Zhan'ao
+# Ma Jan
 
-## Summary
-Ma Zhan'ao (1830–1886) was a Chinese Muslim general of Hezhou in Gansu, founder of the Ma family's military power in the northwest, and father of General Ma Anliang. Trained as an ahong (mosque teacher) and a member of the Huasi menhuan, a Sufi order, he became a leader of the Hezhou rebels in the Dungan revolt, defeated Zuo Zongtang's army at the Taizi temple in 1871, and then defected to the Qing in 1872, sending his son Ma Anliang to negotiate. He helped the Qing end the rebellion, expelling the last holdouts from the hills around Hezhou in 1877, and retired to Dahejia, where he served again as an ahong. {cite:wikipedia-ma-zhanao-en} {cite:wikipedia-ma-zhanao-zh}
+## Ringkasan
+Ma Zhanao (1830–1886) adalah seorang jenderal Muslim Tiongkok dari Chu in Gansu, pendiri kekuatan militer dinasti Ma di barat laut, dan ayah dari Jenderal Ma Enliang. Ia melatih Ahunga (seorang guru masjid) dan bergabung dengan Huaxi Minghuan, sebuah tarekat Sufi. Ia menjadi pemimpin pemberontak Chu dalam Pemberontakan Dungan, mengalahkan tentara Tsu Songtang di Kuil Pangeran pada tahun 1871, kemudian membelot ke dinasti Qing pada tahun 1872—mengirim putranya Ma Enliang untuk bernegosiasi—dan membantu Qing mengakhiri pemberontakan, mengusir yang terakhir dari mereka yang menolak menyerah dari Perbukitan Hezhou pada tahun 1877. Ia kemudian pensiun ke Dajia, di mana Ahunga kembali. {cite:wikipedia-ma-zhanao-en} {cite:wikipedia-ma-zhanao-zh}
 
-## Early life and religious training
-He was born at Hejia village in Monigou township, Linxia County; his family were hereditary Islamic religious leaders. At twenty he went to Xi'an to study at the Great Mosque of Daxuexiang, and at about twenty-four, having "received the vestment" — graduated as an ahong — he returned to Hezhou and served as ahong at the Monigou mosque and the Dahejia mosque, belonging to the Huasi menhuan, the Khufiyya branch of the Naqshbandiyya. The Hui called him "the Ahong of Monigou". {cite:wikipedia-ma-zhanao-zh}
+Tidak ada artikel atau artikel berbahasa Arab tentang hal ini; halaman ini didasarkan pada artikel berbahasa Inggris dan Cina seperti yang tertera di lokasinya.
 
-## The revolt and the defection
-When the Hezhou rising came, the rebel leaders asked Ma Zhan'ao to come out of retirement and lead them, and he became the central figure of the Hezhou revolt, styling himself commander-in-chief. In 1871 his forces won a major victory at the Taizi temple, killing the Qing commander Fu Guangzong. Yet, persuaded by Ma Qianling and attracted by the Qing policy of distinguishing "the good from the bad, without regard to Hui or Han", he decided to surrender: he handed over the rebel leader Min Dianchen and his son, sent Ma Jun and others to the Qing camp to ask for terms, and — as a pledge of sincerity — sent his own son Ma Qiwu, the future Ma Anliang, with the sons of nine other leaders to Zuo Zongtang's camp at Anding to surrender in person. In June 1872 the court formally accepted the surrender; his troops were reorganised as three cavalry banners under Dong Fuxiang, with Ma Zhan'ao as their commander — the foundation of the Ma family's power in Gansu, Ningxia and Qinghai. {cite:wikipedia-ma-zhanao-zh} {cite:wikipedia-ma-zhanao-en}
+## Asal Usul dan Pelatihan Keagamaan
+Ia lahir di desa Khajia di kota Monyigu, Provinsi Linxia, dan keluarganya mewarisi gelar sheikh Islam. Pada usia dua puluh tahun, ia pergi ke Xi'an untuk belajar di Masjid Agung di distrik Daxixiang, hingga ia 'mengenakan pakaian itu' — yang berarti lulus Ahunga — sekitar usia dua puluh empat tahun. Ia kemudian kembali ke Zhou dan bekerja di Masjid Monigu dan Masjid Dakhjia, yang merupakan bagian dari Korps Huasi, cabang Khafiya Naqshbandi. Orang Hui memanggilnya 'Ahung Monigu.' {cite:wikipedia-ma-zhanao-zh}
 
-## Later career and death
-After his defection he campaigned with Dong Fuxiang against the remaining rebel forces, and in 1877, with Ma Qianling, expelled the Muslim rebels who refused to give up from the hills surrounding Hezhou. The English article also records that the escape of Han people from Hezhou during the rebellion was assisted by him. The Qing gave him a sixth-rank military cap and the baturu title Le'erjin. He then retired from the army to Dahejia in Jishishan, where he served as ahong again, and died in 1886. He had three sons: Ma Anliang, Ma Guoliang and Ma Suiliang. {cite:wikipedia-ma-zhanao-en} {cite:wikipedia-ma-zhanao-zh}
+## Revolusi dan Perbedaan Pendapat
+Ketika Revolusi Zhou pecah, para pemimpin pemberontak meminta Ma Zhanao untuk keluar dari isolasi dan memimpin mereka, sehingga ia menjadi tokoh sentral dalam Revolusi Zhou yang dikenal sebagai panglima tertinggi. Pada tahun 1871, ia meraih kemenangan besar di Kuil Pangeran (Taitsi) dan membunuh pemimpin Qing Fu Guangtsong. Namun, diyakinkan oleh Ma Qianling dan tergoda oleh kebijakan Qing untuk "membedakan antara baik dan buruk tanpa memperhatikan Hui atau Han," ia memutuskan untuk menyerah: pemimpin pemberontak menyerahkan Min Dianchen dan putranya, mengirim Ma Jun dan lainnya ke kamp Qing untuk menuntut syarat, dan — untuk menegaskan kesungguhannya — putranya Ma Tujuh-Lima, yang kemudian menjadi Ma Enliang, bersama putra sembilan pemimpin lainnya, dikirim ke kamp Tsu Songtang di Anding untuk menyerahkan diri. Pada Juni 1872, istana secara resmi menerima penyerahan, dan pasukannya direorganisasi di bawah tiga panji kavaleri di bawah komandonya — pendirian pasukan dinasti Ma di Gansu, Ningxia, dan Qinghai. {cite:wikipedia-ma-zhanao-zh} {cite:wikipedia-ma-zhanao-en}
 
-## Faith
-His faith is recorded as sufi, documented. Two independent texts name his personal membership of the Huasi menhuan, the Khufiyya Naqshbandi Sufi order: the English article on his son Ma Anliang, citing Dillon (1999), states that the Hezhou leaders who defected in 1872 — Ma Zhan'ao named among them — "belonged to the Huasi menhuan, of the Khafiya Naqshbandi Sufi order"; and the Chinese article on Ma Zhan'ao himself states that he served as ahong at the Monigou and Dahejia mosques "belonging to the Huasi menhuan". The category filings of the two articles — the Chinese article even files him under the Jahriyya, the Huasi's rival, against its own text — are not evidence and are not counted. {cite:wikipedia-ma-anliang-en} {cite:wikipedia-ma-zhanao-zh} {cite:wikidata-ma-zhanao}
+## Karier selanjutnya dan kematian
+Setelah membelot, ia bertempur bersama Dong Fuxiang melawan sisa pasukan pemberontak dan diusir pada tahun 1877 bersama Ma Qianling, pemberontak Muslim yang menolak menyerah dari perbukitan sekitar Zhou. Artikel Inggris juga menyebutkan bahwa pelarian orang Han dari Zhou selama revolusi dibantu olehnya. Istana Qing memberinya topi militer pangkat keenam dan gelar 'Batoru' untuk Lerjin. Ia kemudian pensiun ke Dakhjia di Jixishan, di mana ia kembali bekerja di Ahunga dan meninggal pada tahun 1886. Ia memiliki tiga putra: Ma Enliang, Ma Guliang, dan Ma Suiliang. {cite:wikipedia-ma-zhanao-en} {cite:wikipedia-ma-zhanao-zh}
 
-## Sources
-- The defined source entities cited above, recorded in `data/source/`.
-- Revisions of this article must be dated, and must name the source that changed each fact.
+## Iman
+Imannya didokumentasikan sebagai 'Sufi.' Dua teks independen menyebutkan afiliasi pribadinya dengan Mehwan Hawasi, ordo mistis mistik Naqshbandi: artikel bahasa Inggris tentang putranya Ma Anliang — mengutip Dillon (1999) — menyebutkan bahwa para pemimpin Hazhou yang berbeda pada tahun 1872, di antaranya Ma Jan Ao secara eksplisit disebutkan, "termasuk dalam Hawasi Mehwan, dari tarekat Sufi Naqshbandi yang tersembunyi"; artikel Tiongkok tersebut menyebutkan bahwa Ma Jan Ao sendiri melakukan ahonga di masjid-masjid Monigu dan Dakhjia "milik Hawasi Mehwan" (屬花寺门宦). Klasifikasi kedua pasal tersebut — bahkan artikel Tionghoa mengklasifikasikannya di bawah yang secara terbuka, lawan Hawasi, bertentangan dengan isinya — bukan bukti maupun dihitung. {cite:wikipedia-ma-anliang-en} {cite:wikipedia-ma-zhanao-zh} {cite:wikidata-ma-zhanao}
+
+## Referensi
+- Sumber-sumber yang disebutkan di atas, yang tercatat dalam `data/source/`.
+- Terjemahan dan penyuntingan selanjutnya dari artikel memerlukan tinjauan berkala dengan tanggal pembaruan yang jelas.

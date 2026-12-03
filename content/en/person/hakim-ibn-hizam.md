@@ -2,33 +2,37 @@
 id: person/hakim-ibn-hizam
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/hakim-ibn-hizam.md}
 ---
 
-## Summary
-[[person/hakim-ibn-hizam|Hakim ibn Hizam]] ibn Khuwaylid al-Asadi al-Qurashi, nephew of [[person/khadija|Khadija]], wife of [[person/muhammad|the Prophet]]. He was known by the kunya Abu Khalid, and he has a hadith in the Six Books {cite:ibn-hajar-isaba p.337}.
+## Ringkasan
+[[person/hakim-ibn-hizam|Hakim bin Hizam]] Bin Khuwaylid Al-Asadi Al-Qurashi, keponakanku [[person/khadija|Khadija]] Pasangan [[person/muhammad|Sang Nabi]], dan ia dikenal sebagai Abu Khalid, dan ia memiliki hadits dalam enam kitab {cite:ibn-hajar-isaba p.337}.
 
-## His early life
-Musa ibn Uqba relates from Abu Habiba, client of al-Zubayr, that Hakim said: "I was born thirteen years before the Elephant." He also said that he was old enough to understand when Abd al-Muttalib wanted to sacrifice his son Abdullah. Al-Waqidi adds that this was five years before the Prophet's birth {cite:ibn-hajar-isaba p.337}. His father was killed in the War of Fijar, which Hakim witnessed, and al-Zubayr ibn Bakkar relates that he was born inside the Ka'ba {cite:ibn-hajar-isaba p.337}. He held the rifada, did good and kept ties of kinship, and he was learned in the genealogies and history of Quraysh {cite:ibn-hajar-isaba p.337}.
+## Masa kecilnya
+Musa ibn Uqbah menceritakan dari Abu Habibah, mantan al-Zubayr, bahwa seorang bijak berkata: "Aku lahir tiga belas tahun sebelum gajah," dan bahwa dia masuk akal ketika Abdul Muttalib ingin membunuh putranya Abdullah. Al-Waqidi menambahkan bahwa ini terjadi lima tahun sebelum kelahiran Nabi {cite:ibn-hajar-isaba p.337}. Ayahnya tewas dalam Pertempuran Al-Fajar, yang disaksikan oleh Hakim. Al-Zubayr ibn Bakkar menceritakan bahwa ia lahir di dalam Ka'bah {cite:ibn-hajar-isaba p.337}. Ia murah hati, melakukan perbuatan baik, dan menjaga ikatan keluarga. Ia termasuk di antara ulama silsilah dan kisah Quraisy {cite:ibn-hajar-isaba p.337}.
 
-## His bond with the Prophet and his Islam
-He was a friend of the Prophet before the mission, and the Prophet loved and cherished him after it. But his Islam came late, not until the year of the conquest. The Prophet said: "Whoever enters the house of Hakim ibn Hizam is safe" {cite:ibn-hajar-isaba p.337}. He had fought at [[event/battle-of-badr|Badr]] on the side of the disbelievers and escaped, so whenever he swore an oath in earnest he would say: "By Him who saved me on the day of Badr" {cite:ibn-hajar-isaba p.337}.
+## Hubungannya dengan Nabi dan Islamnya
+Ia adalah sahabat Nabi sebelum misi, mencintai dan mencintainya setelahnya, tetapi konversinya ke Islam tertunda hingga tahun penaklukan. Nabi bersabda: "Siapa pun yang masuk ke rumah Hakim ibn Hizam adalah aman." {cite:ibn-hajar-isaba p.337}. Dia telah menyaksikan [[event/battle-of-badr|Badra]] Dia bersama orang-orang kafir dan diselamatkan. Ketika dia berusaha di tangan kanan, dia akan berkata: "Dan Dia menyelamatkanku pada Hari Badr." {cite:ibn-hajar-isaba p.337}.
 
-He was among [[concept/al-muallafa-qulubuhum|those whose hearts were won over]]. He attended [[event/battle-of-hunayn|Hunayn]] and was given a hundred camels from its spoils, and then his Islam became sound {cite:ibn-hajar-isaba p.337}. In the Sahih he asked the Prophet about things he used to do in the Jahiliyya: was there reward for them? The Prophet said: "You embraced Islam with the good that had gone before from you" {cite:ibn-hajar-isaba p.337}.
+Dan itu dari [[concept/al-muallafa-qulubuhum|yang menenangkan hati mereka]], dan menyaksikan [[event/battle-of-hunayn|kami merindukan]] Ia diberi seratus unta dari rampasannya, lalu ia menerima Islam {cite:ibn-hajar-isaba p.337}. Dalam riwayat yang otentik, ia bertanya kepada Nabi tentang hal-hal yang biasa ia lakukan di era pra-Islam: Apakah ia mendapat ganjaran untuk itu? Ia berkata: "Engkau telah menerima Islam sebagai sesuatu yang telah berlalu bagi Anda dengan baik." {cite:ibn-hajar-isaba p.337}.
 
-## Dar al-Nadwa
-The Dar al-Nadwa (see [[event/plot-of-dar-al-nadwa|the plot of the Dar al-Nadwa]]) was in his hands. He sold it to Mu'awiya for a hundred thousand dirhams. When Ibn al-Zubayr blamed him, he said: "Nephew, with it I bought a house in Paradise," and he gave all the dirhams in charity {cite:ibn-hajar-isaba p.337}.
+## Dar Al-Nadwa
+Gedung Simposium (lihat [[event/plot-of-dar-al-nadwa|Konspirasi Rumah Simposium]]) dengan tangannya dan menjualnya kepada Muawiyah seharga seratus ribu dirham. Ibn al-Zubayr mempermalukannya dan berkata kepadanya: "Wahai anak keponakanku, aku membeli rumah di surga dengan itu," dan memberikan semua dirham sebagai amal {cite:ibn-hajar-isaba p.337}.
 
-## His death
-He lived to a hundred and twenty years, half of them in the Jahiliyya and half in Islam {cite:ibn-hajar-isaba p.337}. The year of his death is disputed: fifty, or "year four" (as the printed edition has it), or fifty-eight, or sixty {cite:ibn-hajar-isaba p.337}. Al-Bukhari says in al-Tarikh that he died in the year sixty, aged a hundred and twenty {cite:ibn-hajar-isaba p.337}.
-
-
-## In the siege (al-Raheeq al-Makhtum p.110)
-He used to carry wheat to his aunt [[person/khadija|Khadija]] in the Shi'b, but [[person/abu-jahl|Abu Jahl]] confronted him. [[person/abu-al-bakhtari-ibn-hisham|Abu al-Bakhtari]] intervened and allowed him to carry it {cite:mubarakpuri-raheeq p.110}.
+## Kematiannya
+Ia hidup seratus dua puluh tahun, setengahnya di era pra-Islam dan setengahnya di Islam {cite:ibn-hajar-isaba p.337}. Ada perbedaan pendapat mengenai tahun kematiannya: lima puluh, dan dikatakan 'tahun keempat' (seperti yang tercantum dalam edisi), lima puluh delapan, dan enam puluh {cite:ibn-hajar-isaba p.337}. Al-Bukhari berkata dalam 'Al-Tarikh': Ia meninggal pada tahun enam puluh pada usia seratus dua puluh {cite:ibn-hajar-isaba p.337}.
 
 
-## At Badr (al-Raheeq al-Makhtum pp.213, 215)
-He did not drink from the Muslims' cistern, and so he was not killed. After his conversion, whenever he swore an oath in earnest he would say: "No, by Him who saved me from the day of Badr." He offered Utba that he would turn the people back and bear the blood-money of his ally, but Abu Jahl refused ([[event/badr-battle-day|the day of Badr]]) {cite:mubarakpuri-raheeq p.213} {cite:mubarakpuri-raheeq p.215}.
+## Dalam Pengepungan (The Sealed Nectar, hlm. 110)
+Dia biasa membawa gandum itu ke bibinya [[person/khadija|Khadija]] di antara rakyat, sehingga ia terpapar pada [[person/abu-jahl|Abu Jahl]] Jadi dia turun tangan [[person/abu-al-bakhtari-ibn-hisham|Abu al-Bakhtari]] Dan memungkinkan dia membawanya {cite:mubarakpuri-raheeq p.110}.
 
-## The al-Jar vouchers
-Ibn Abd al-Hakam reports from Urwa ibn al-Zubayr that Hakim ibn Hizam bought vouchers for the food at [[place/al-jar|al-Jar]] for a hundred thousand dirhams and made a hundred thousand in profit; Umar told him he had sold before taking possession and that such a sale was not valid, and Hakim said he could not undo it because the goods were dispersed, but gave his capital and profit as alms. {cite:futuh-misr-amir-1999 p. 223} {cite:futuh-misr-amir-1999 p. 224} In Malik's report from Nafi', Umar annulled the sale and said: "Do not sell food you have bought until you have taken full possession of it." {cite:futuh-misr-amir-1999 p. 224}
+
+## Tentang Badr (Al-Raheeq Al-Makhtum, hlm. 213, 215)
+Dia tidak minum dari cekungan umat Islam dan tidak dibunuh. Setelah masuk Islam, ketika dia menjadi kaku di sebelah kanan, dia berkata: Tidak, oleh Dia yang menyelamatkanku dari Hari Badr. Dia menawarkan Utbah untuk kembali bersama rakyat dan membawa uang darah sekutunya, tetapi Abu Jahl tidak menerima ([[event/badr-battle-day|Hari Badr]]) {cite:mubarakpuri-raheeq p.213} {cite:mubarakpuri-raheeq p.215}.
+
+## Akta Tetangga
+Ibn Abd al-Hakam menceritakan dari Urwah ibn al-Zubayr bahwa Hakim ibn Hizam membeli dari Sukuk [[place/al-jar|Tetangga]] Seratus ribu dirham dan ia mendapat keuntungan dari itu. Umar mengatakan ia menjual sebelum menerimanya, dan bahwa penjualan itu tidak sah. Hakim mengatakan ia tidak bisa mengembalikannya karena telah dibagikan, tetapi modal dan keuntungannya adalah amal. {cite:futuh-misr-amir-1999 p. 223} {cite:futuh-misr-amir-1999 p. 224} Dalam narasi Malik dari Nafi', Umar menolak penjualan tersebut dan berkata: Jangan jual makanan yang kamu beli sebelum kamu memenuhinya. {cite:futuh-misr-amir-1999 p. 224}
+
+## In the Encyclopedia of Islamic Content
+Kartu tersebut mengaitkannya dengan Banu Asad, salah satu pemimpin Quraisy, dan menyebutkan bahwa ia adalah sahabat Nabi sebelum misi dan setelahnya, tetapi konversinya ke Islam tertunda hingga tahun penaklukan. Kartu tersebut menceritakan pertanyaannya tentang perbuatannya selama periode pra-Islam dan jawaban Nabi bahwa ia memeluk Islam demi kebaikan yang telah berlalu sebelumnya, dan mencatat kematiannya pada tahun 54 {cite:islamenc 108/10164}.

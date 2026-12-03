@@ -2,20 +2,21 @@
 id: person/hamdi-ulukaya
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/hamdi-ulukaya.md}
 ---
 
 ## Summary
 
-Hamdi Ulukaya (born 1972) is a Turkish-American billionaire businessman of Kurdish ethnicity, the founder, owner and CEO of the Chobani yogurt company, named Ernst & Young World Entrepreneur of the Year in 2013 {cite:wikipedia-hamdi-ulukaya-en} {cite:wikipedia-hamdi-ulukaya-ar}.
+Hamdi Olukaya (lahir 1972) adalah seorang pengusaha miliarder Turki-Amerika keturunan Kurdi, pendiri, pemilik, dan CEO Chobani Yogurt, serta dinobatkan sebagai Pengusaha Global Tahun Ini Ernst & Young pada tahun 2013. {cite:wikipedia-hamdi-ulukaya-en} {cite:wikipedia-hamdi-ulukaya-ar}.
 
-## Life
+## Kehidupannya
 
-Ulukaya was born in 1972 to a Kurdish dairy-farming family in Ilic, Erzincan, by the Euphrates River, one of seven children, and he is uncertain of his exact birth date, which he marks on 26 October {cite:wikipedia-hamdi-ulukaya-en} {cite:wikipedia-hamdi-ulukaya-ar}. Studying political science at Ankara University he joined the Kurdish-rights movement, and in 1994 he moved to the United States, citing the Turkish state's oppression of its Kurdish minority {cite:wikipedia-hamdi-ulukaya-en}.
+Olukaya lahir pada tahun 1972 dalam keluarga Kurdi yang memelihara ternak dan produk susu di Ilić, Erzincan, di Sungai Efrat, sebagai salah satu dari tujuh bersaudara. Tanggal lahirnya yang pasti tidak diketahui dan dirayakan pada 26 Oktober {cite:wikipedia-hamdi-ulukaya-en} {cite:wikipedia-hamdi-ulukaya-ar}. Ia belajar ilmu politik di Universitas Ankara dan bergabung dengan gerakan hak asasi manusia Kurdi. Pada tahun 1994, ia pindah ke Amerika Serikat, mengeluhkan penganiayaan negara Turki terhadap minoritas Kurdi {cite:wikipedia-hamdi-ulukaya-en}.
 
-## Work
+## Karya-karyanya
 
-After importing his family's feta cheese and opening a small plant in 2002, Ulukaya bought a closed Kraft yogurt factory in South Edmeston, New York, in 2005 and launched Chobani in 2007, reaching over a billion dollars in annual sales within five years and opening the world's largest yogurt plant in Twin Falls, Idaho, in 2012 {cite:wikipedia-hamdi-ulukaya-en} {cite:wikipedia-hamdi-ulukaya-ar}. He has given away much of his wealth, founded the Tent Partnership for Refugees to mobilise business hiring of refugees, and in 2022 was appointed a UN advocate for the Sustainable Development Goals {cite:wikipedia-hamdi-ulukaya-en}. No text read for this record names a faith for Ulukaya himself, so his faith is recorded as unknown {cite:wikipedia-hamdi-ulukaya-en} {cite:wikipedia-hamdi-ulukaya-ar} {cite:wikidata-hamdi-ulukaya}.
+Setelah mengimpor keju keluarganya dan membuka pabrik kecil pada tahun 2002, Olokaya membeli pabrik yogurt Kraft yang ditutup di South Edmiston, New York, pada tahun 2005 dan meluncurkan Chobani pada tahun 2007. Penjualan tahunannya melebihi satu miliar dolar dalam lima tahun dan membuka pabrik yogurt terbesar di dunia di Twin Falls, Idaho, pada tahun 2012 {cite:wikipedia-hamdi-ulukaya-en} {cite:wikipedia-hamdi-ulukaya-ar}. Ia menyumbangkan sebagian besar kekayaannya dan mendirikan 'Tenet' Refugee Partnership untuk menggerakkan perusahaan agar mempekerjakan mereka, dan ditunjuk oleh Perserikatan Bangsa-Bangsa pada tahun 2022 sebagai advokat Tujuan Pembangunan Berkelanjutan {cite:wikipedia-hamdi-ulukaya-en}. Tidak ada teks yang dibaca dari catatan ini yang menyebutkan Olukaya sendiri, sehingga catatan agamanya tidak diketahui {cite:wikipedia-hamdi-ulukaya-en} {cite:wikipedia-hamdi-ulukaya-ar} {cite:wikidata-hamdi-ulukaya}.
 
 ## Sources
 

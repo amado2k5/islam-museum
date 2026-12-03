@@ -2,9 +2,10 @@
 id: person/al-talafari-abu-al-makarim-muhammad-ibn-yusuf
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-talafari-abu-al-makarim-muhammad-ibn-yusuf.md}
 ---
-## Overview
-Shihab al-Din Abu al-Makarim Muhammad ibn Yusuf ibn Mas'ud al-Shaybani al-Talafari al-Mawsili, a scholar and historian. He was born in Mosul in 593 AH (1196 CE) and died in 675 AH (1276 CE), according to the "Encyclopaedia of Notable Scholars and Men of Letters". {cite:mawsuat-a3lam-ulama-adaba}
+## Ringkasan
+Shihab al-Din Abu al-Makarim Muhammad ibn Yusuf ibn Mas'ud al-Shaybani al-Tal'afari al-Mawsili, seorang ulama dan sejarawan. Ia lahir di Mosul pada tahun 593 H (1196 M) dan meninggal pada 675 H (1276 M). {cite:mawsuat-a3lam-ulama-adaba}.
 
-His works and teachers, and the second source for his dates, need an additional source.
+Membutuhkan sumber tambahan: tulisan, guru, tanggal lahir dan kematian dari sumber sekunder.

@@ -2,12 +2,13 @@
 id: person/hakima-al-makkiyya
 lang: en
 source_lang: ar
-translators: ["Claude Code (OCR-harvest worker E), claude-opus-5-5"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/hakima-al-makkiyya.md}
 ---
-## Summary
-Hakima was a woman of Banu Makhzum who lived beside the sanctuary in [[place/mecca|Mecca]]; [[person/ibn-al-jawzi|Ibn al-Jawzi]] places her first among the devout women of Mecca in [[work/sifat-al-safwa|Sifat al-Safwa]]. {cite:sifat-al-safwa-tartusi-2012 p.402}
+## Ringkasan
+Hakima adalah seorang wanita dari Banu Makhzam yang tinggal di sebelah Haram pada tahun [[place/mecca|Mekah]]; [[person/ibn-al-jawzi|Ibn al-Jawzi]] menempatkannya di antara wanita religius Mekah pada [[work/sifat-al-safwa|Karakteristik elit]]. {cite:sifat-al-safwa-tartusi-2012 p.402}
 
-## In Sifat al-Safwa
-He reports from Salama ibn Khalid al-Makhzumi that whenever she saw the door of the Ka'ba open she cried out like a bereaved mother until she fainted, and that she hardly left the mosque except for some unavoidable need. {cite:sifat-al-safwa-tartusi-2012 p.402}
-One day the Ka'ba was opened while she was away on an errand; when she came back a woman who used to sit with her told her of it and of the pilgrims circling and awaiting mercy, and she cried out and kept trembling until she died. {cite:sifat-al-safwa-tartusi-2012 p.402}
-The editor notes that Kahhala included her in *A'lam al-Nisa'*, taking her from Sifat al-Safwa. {cite:sifat-al-safwa-tartusi-2012 p.402}
+## Dalam deskripsi tentang Safavid
+Disebutkan dari Salamah ibn Khalid al-Makhzumi bahwa setiap kali ia melihat pintu Ka'bah terbuka, ia akan berteriak seperti ibu yang berduka hingga pingsan, dan ia jarang meninggalkan masjid kecuali karena kebutuhan yang tak terhindarkan. {cite:sifat-al-safwa-tartusi-2012 p.402}
+Suatu hari, Ka'bah dibuka saat menjalankan misi; ketika dia kembali, seorang wanita yang duduk bersamanya menceritakan tentang hal itu dan tentang para peziarah yang mengembara dan menunggu belas kasihan. Dia berteriak dan terus gemetar sampai meninggal. {cite:sifat-al-safwa-tartusi-2012 p.402}
+Editor menunjukkan bahwa Kahla memasukkannya ke dalam *dunia perempuan*, membawanya dari atribut elit. {cite:sifat-al-safwa-tartusi-2012 p.402}

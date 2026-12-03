@@ -2,10 +2,10 @@
 id: person/muhammad-al-bashir-al-khawja
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/muhammad-al-bashir-al-khawja.md}
 ---
+## Ringkasan
+Muhammad al-Bashir al-Khoja (1286–1363 H / 1869–1942 M) adalah seorang sejarawan Tunisia, yang digambarkan sebagai sarjana ensiklopedis tentang pengetahuan. {cite:mawsuat-a3lam-ulama-adaba p.564}
 
-## Overview
-Muhammad al-Bashir al-Khawja (1286–1363 AH / 1869–1942 CE), a Tunisian historian described as encyclopaedic in his knowledge. {cite:mawsuat-a3lam-ulama-adaba p.564}
-
-The museum's data have no details of his works or life. They need an additional source.
+Data museum tidak mencakup rincian tentang karya atau biografinya dan memerlukan sumber tambahan.

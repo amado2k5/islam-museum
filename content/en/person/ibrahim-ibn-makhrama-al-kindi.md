@@ -2,13 +2,14 @@
 id: person/ibrahim-ibn-makhrama-al-kindi
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibrahim-ibn-makhrama-al-kindi.md}
 ---
 
 ## Overview
-Ibrahim ibn Makhrama al-Kindi, a man mentioned in al-Mas'udi's *Muruj al-Dhahab* in an account involving Abu al-Abbas. {cite:muruj-al-dhahab p.251}
+Ibrahim ibn Makhramah al-Kindi adalah seorang pria yang disebutkan dalam buku al-Mas'udi *Muruj al-Dhahab* dalam sebuah riwayat dari Abu al-Abbas. {cite:muruj-al-dhahab p.251}
 
 ## The account
-When he wanted to ask Abu al-Abbas for something, he postponed it until his food was brought, because at that time his face was most open. When Abu al-Abbas asked him about this, he said that he was seeking success. Abu al-Abbas told him that he was worthy of leadership because of this shrewdness. {cite:muruj-al-dhahab p.251}
+Ketika ia ingin meminta sesuatu kepada Abu al-Abbas, ia menundanya sampai ia menyiapkan makanannya, karena saat itu wajahnya lebih terbuka. Ketika Abu al-Abbas menanyakannya, ia mengatakan ia sedang berusaha meraih kesuksesan. Abu al-Abbas mengatakan bahwa ia pantas memimpin karena keahliannya. {cite:muruj-al-dhahab p.251}
 
-The data do not specify his post or the year of his death. It needs an additional source.
+Data tidak menyebutkan posisi atau tahun kematian mereka. Anda membutuhkan sumber tambahan.

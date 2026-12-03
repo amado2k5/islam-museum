@@ -2,45 +2,46 @@
 id: person/arshad-nadeem
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/arshad-nadeem.md}
 ---
-## Summary
-Arshad Nadeem is a Pakistani javelin thrower, born in Mian Channu, Khanewal District, Punjab, on 2 January 1997. He is the reigning Olympic and Asian champion; his 92.97-metre throw at the Paris 2024 Olympics is an Olympic and Asian record and the sixth-longest throw in javelin history. {cite:wikipedia-arshad-nadeem-en} {cite:wikipedia-arshad-nadeem-ar}
+## Ringkasan
+Arshad Nadeem adalah atlet lempar lembing asal Pakistan, lahir di Mian Geno, distrik Khanewal, Punjab pada 2 Januari 1997. Ia adalah juara Olimpiade Paris 2024 dan juara Asia saat ini. Lemparan 92,97 meter di Olimpiade Paris memegang rekor Olimpiade dan Asia, serta merupakan lempar lembing terpanjang keenam dalam sejarah lempar lembing tersebut. {cite:wikipedia-arshad-nadeem-en} {cite:wikipedia-arshad-nadeem-ar}
 
-He is the first Pakistani track and field athlete to earn direct Olympic qualification under modern entry standards, the first Pakistani to reach a World Championships final, and Pakistan's first Olympic medallist in athletics and first individual Olympic gold medallist. {cite:wikipedia-arshad-nadeem-en}
+Ia adalah atlet Pakistan pertama di bidang atletik yang langsung lolos ke Olimpiade sesuai kriteria kualifikasi modern, orang Pakistan pertama yang mencapai final suatu cabang di Kejuaraan Atletik Dunia, dan orang Pakistan pertama yang memenangkan medali Olimpiade di bidang atletik serta medali emas Olimpiade di cabang olahraga individu. {cite:wikipedia-arshad-nadeem-en}
 
-Raised in a poor family, he trained as a boy in courtyards and streets and has become a symbol of Pakistan's neglected non-cricket sports. {cite:wikipedia-arshad-nadeem-en}
+Ia tumbuh dalam keluarga miskin, berlatih sejak dini di bidang rumah dan jalanan, dan menjadi simbol olahraga selain kriket, yang terpinggirkan di Pakistan. {cite:wikipedia-arshad-nadeem-en}
 
 ## Career
-Nadeem, the third-oldest of eight siblings, was a versatile school athlete who tried cricket, badminton, football and athletics; cricket was his passion until the coach Rasheed Ahmad Saqi spotted him at a school competition and began training him, and his father Muhammad Ashraf persuaded him to take up the javelin, which he first picked up in 2015. {cite:wikipedia-arshad-nadeem-en}
+Nadim lahir di Mian Geno, anak ketiga dari delapan bersaudara. Di sekolahnya, ia adalah atlet serba bisa yang mencoba kriket, bulu tangkis, sepak bola, dan atletik. Hasrat pertamanya adalah kriket hingga ia menarik perhatian pelatih Rashid Ahmed Saqi saat kompetisi sekolah, sehingga ia mulai melatih. Ayahnya, Mohamed Ashraf, meyakinkannya untuk mengejar lempar lembing, sehingga ia mencoba lempar lembing untuk pertama kalinya pada tahun 2015. {cite:wikipedia-arshad-nadeem-en}
 
-He began competing in 2015, received a World Athletics scholarship in 2016 to train at the IAAF High Performance Training Centre in Mauritius, and won bronze at the 2016 South Asian Games with a national record of 78.33 m. He added bronze at the 2017 Islamic Solidarity Games in Baku and bronze at the 2018 Asian Games in Jakarta with 80.75 m, Pakistan's first Asian Games athletics medal in 24 years. {cite:wikipedia-arshad-nadeem-en}
+Ia mulai berkompetisi pada tahun 2015, dan pada tahun 2016 menerima beasiswa dari International Association of Athletics Federations untuk berlatih di High Performance Center di Mauritius. Pada tahun yang sama, ia meraih medali perunggu di South Asian Games dengan rekor nasional 78,33 meter, lalu medali perunggu di Islamic Solidarity Games 2017 di Baku, dan medali perunggu di Asian Games 2018 di Jakarta dengan skor 80,75 meter, menandai medali pertama Pakistan di atletik Asia dalam 24 tahun. {cite:wikipedia-arshad-nadeem-en}
 
-At the 2019 World Championships in Doha he set a national record of 81.52 m, then won gold at the 2019 South Asian Games with 86.29 m to book direct qualification for the Tokyo Olympics. {cite:wikipedia-arshad-nadeem-en}
+Pada Kejuaraan Dunia 2019 di Doha, ia mencetak rekor nasional baru 81,52 meter, lalu memenangkan medali emas di South Asian Games 2019 dengan lemparan 86,29 meter, mengamankan tiket kualifikasi langsung ke Olimpiade Tokyo. Ia menjadi orang Pakistan pertama di cabang atletik yang lolos langsung sesuai standar modern. {cite:wikipedia-arshad-nadeem-en}
 
-At Tokyo 2020 he finished fifth in the final with 84.62 m, having trained beforehand in his home's courtyard and on the streets; his father said he had been given no proper training ground and no government financial assistance after qualifying. In 2022 he trained in South Africa under Terseus Liebenberg and finished fifth at the World Championships in Eugene with 86.16 m, the first Pakistani ever to reach a World Championships final. {cite:wikipedia-arshad-nadeem-en}
+Pada Olimpiade Tokyo 2020, ia finis kelima di final dengan lemparan sejauh 84,62 meter. Sebelum Olimpiade, ia berlatih di halaman belakang dan di jalanan, dan ayahnya mengatakan ia tidak menyediakan tempat latihan yang layak untuknya. Pada tahun 2022, ia berlatih di Afrika Selatan di bawah pelatih Tersius Liebenberg, finis kelima di Kejuaraan Dunia di Beijing dengan skor 86,16 meter, menjadi orang Pakistan pertama yang mencapai final di Kejuaraan Dunia. {cite:wikipedia-arshad-nadeem-en}
 
-On 7 August 2022 he won gold at the Commonwealth Games in Birmingham with a games record of 90.18 m — the first South Asian to breach 90 metres, and Pakistan's first Commonwealth athletics gold since 1962 — and five days later won gold at the Islamic Solidarity Games with 88.55 m. {cite:wikipedia-arshad-nadeem-en} {cite:wikipedia-arshad-nadeem-ar}
+Pada 7 Agustus 2022, ia meraih medali emas di Commonwealth Games di Birmingham dengan lemparan 90,18 meter, rekor dunia dan rekor nasional. Ia menjadi atlet Asia Selatan pertama yang melewati batas sembilan puluh meter dan meraih emas atletik pertama Pakistan di Commonwealth Games sejak 1962. Kemudian, lima hari kemudian, ia meraih medali emas di Islamic Solidarity Games dengan skor 88,55 meter. {cite:wikipedia-arshad-nadeem-en} {cite:wikipedia-arshad-nadeem-ar}
 
-He took silver at the 2023 World Championships in Budapest with 87.82 m, Pakistan's first ever medal at the World Athletics Championships. {cite:wikipedia-arshad-nadeem-en}
+Pada Kejuaraan Dunia 2023 di Budapest, ia meraih medali perak dengan lemparan sejauh 87,82 meter, medali pertama Pakistan dalam sejarah Kejuaraan Atletik Dunia. {cite:wikipedia-arshad-nadeem-en}
 
-At Paris 2024 he won gold with 92.97 m, a new Olympic and Asian record and the sixth-longest throw ever; he was Pakistan's first Olympic athletics medallist, its first individual gold medallist, and the winner of its first Olympic medal since 1992 and first gold since 1984, and was honoured with a parade in Lahore. {cite:wikipedia-arshad-nadeem-en}
+Pada Olimpiade Paris 2024, ia meraih emas dengan lemparan 92,97 meter, rekor baru Olimpiade dan Asia serta lemparan terpanjang keenam dalam sejarah. Ia adalah orang Pakistan pertama yang memenangkan medali Olimpiade di cabang atletik dan juara Olimpiade Pakistan pertama di cabang olahraga individu. Ia mengembalikan medali Olimpiade pertama Pakistan sejak 1992 dan emas pertamanya sejak 1984, serta disambut dengan parade perayaan di Lahore. {cite:wikipedia-arshad-nadeem-en}
 
-In 2025 he won the Asian Championships in Gumi with 86.40 m — the first Pakistani Asian gold since 1973 — and defended his Islamic Solidarity Games title in Riyadh with 83.05 m, after calf surgery in Cambridge in July 2025. In the 2026 season, as the article's current revision records, he failed to defend his Commonwealth title, finishing ninth. {cite:wikipedia-arshad-nadeem-en}
+Pada tahun 2025, ia memenangkan medali emas di Kejuaraan Asia di Gomi, Korea Selatan, dengan lemparan sejauh 86,40 meter, menjadi orang Pakistan pertama yang meraih emas Asia sejak tahun 1973. Ia mempertahankan gelarnya di Islamic Solidarity Games di Riyadh dengan lemparan sejauh 83,05 meter, setelah menjalani operasi betis yang ia jalani di Cambridge pada Juli tahun yang sama. Pada musim 2026, seperti yang dicatat artikel dalam ulasan terkini, ia gagal mempertahankan gelar Persemakmuran dan finis di posisi kesembilan. {cite:wikipedia-arshad-nadeem-en}
 
-## Works
-His leading marks and titles are the Paris 2024 Olympic gold (92.97 m, Olympic and Asian record), the 2023 World Championships silver, the 2022 Commonwealth Games gold (90.18 m), the Islamic Solidarity Games golds of 2022 and 2025, and the 2025 Asian Championships gold. {cite:wikipedia-arshad-nadeem-en}
+## Karya
+Rekor dan gelar paling menonjolnya: medali emas di Olimpiade Paris 2024 (92,97 meter, rekor Olimpiade dan Asia), perak di Kejuaraan Dunia 2023, emas di Commonwealth Games 2022 (90,18 meter), medali emas di Islamic Solidarity Games 2022 dan 2025, serta emas di Kejuaraan Asia 2025. {cite:wikipedia-arshad-nadeem-en}
 
-He received the Pride of Performance in 2022 and the Hilal-e-Imtiaz in August 2024; a postage stamp was issued bearing his image, and a road in Islamabad was renamed after him. {cite:wikipedia-arshad-nadeem-en}
+Ia menerima Medali Pride of Performance pada tahun 2022 dan Medali Hilal of Excellence pada Agustus 2024. Pemerintah mengeluarkan perangko dengan gambarnya, dan sebuah jalan di Islamabad dinamai menurut namanya. {cite:wikipedia-arshad-nadeem-en}
 
-## Positions and criticism
-This section presents positions reported by the sources; it is not the museum's verdict on any of them.
+## Posisi dan Kritik
+Bagian ini harus dibaca sebagai presentasi berbagai posisi yang dikutip dari sumber, bukan sebagai penilaian oleh museum.
 
-Nadeem has spoken openly, as the article reports, about the extreme difficulties of non-cricket sportspeople in Pakistan, who are largely ignored by sports officials, and his father stated that he received no financial assistance from the government after qualifying for Tokyo. {cite:wikipedia-arshad-nadeem-en}
+Nadeem berbicara secara terbuka, seperti yang dilaporkan artikel tersebut, tentang kesulitan berat yang dihadapi atlet di Pakistan di luar kriket, karena mereka sebagian besar diabaikan dan dimarjinalkan oleh pejabat olahraga. Ayahnya mengatakan ia tidak menerima dukungan keuangan pemerintah setelah lolos ke Olimpiade Tokyo. {cite:wikipedia-arshad-nadeem-en}
 
-Before Paris he was widely considered an underdog; he answered with an Olympic-record gold. His coach Salman Iqbal Butt describes him as "Zen-like", quiet and focused, and Nadeem describes himself as an introvert. {cite:wikipedia-arshad-nadeem-en}
+Sebelum Olimpiade Paris, banyak kritikus menganggap ia sebagai favorit tak terduga untuk menang, lalu meraih emas dengan rekor Olimpiade. Pelatihnya, Salman Iqbal Batt, seperti yang disampaikan dalam artikel, menggambarkannya sebagai tenang dan fokus serta tidak membiarkan kemunduran datang bersamanya, sementara Nadeem menggambarkan dirinya introvert. {cite:wikipedia-arshad-nadeem-en}
 
-On his faith the sources used here give only general statements: the English article says he was born into a Punjabi Muslim Rajput family — a family-background description — and calls him "a devout Muslim" in its personal-life section, while his Wikidata item carries no religion statement; none of these names a school, so the museum records none. {cite:wikipedia-arshad-nadeem-en} {cite:wikidata-arshad-nadeem}
+Mengenai agamanya, sumber yang digunakan di sini cukup dengan deskripsi umum: artikel bahasa Inggris menyatakan bahwa ia lahir dalam keluarga Rajput Muslim Punjabi, yang merupakan deskripsi latar belakang keluarga tersebut, dan dalam kehidupan pribadinya dinyatakan bahwa ia adalah "Muslim yang taat." Wikidata tidak memberikan pernyataan tentang agamanya dalam elemennya; tidak ada sumber yang menyebutnya sebagai sekte, sehingga museum tidak membuktikan sektenya. {cite:wikipedia-arshad-nadeem-en} {cite:wikidata-arshad-nadeem}
 
-## Sources
-- The defined source entities cited above, recorded in `data/source/`.
+## Referensi
+- Sumber-sumber yang disebutkan di atas, yang tercatat dalam `data/source/`.

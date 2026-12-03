@@ -2,28 +2,29 @@
 id: person/muhammadu-attahiru-i
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/muhammadu-attahiru-i.md}
 ---
 
-# Muhammadu Attahiru I
+# Mehmed al-Tahir I
 
-## Summary
+## Ringkasan
 
-Muhammadu Attahiru I (died 1903) was the twelfth Sultan of the Sokoto Caliphate, reigning from October 1902 until March 1903. He was the last independent Sultan of Sokoto before the Caliphate was taken over by the British. No source consulted records the year of his birth; the English article files him under "Year of birth missing", and the museum does not carry the unsupported year given by Wikidata.{cite:wikipedia-muhammadu-attahiru-i-en}{cite:wikidata-muhammadu-attahiru-i}
+Muhammad al-Tahir I (meninggal 1903) adalah sultan kedua belas dari Kekhalifahan Socto di Afrika Barat, memerintah dari Oktober 1902 hingga Maret 1903, dan merupakan sultan Socto terakhir yang merdeka sebelum Inggris merebut kekhalifahan. Tidak ada sumber penasihat yang menyebutkan tahun kelahirannya; artikel bahasa Inggris mengklasifikasikannya di antara mereka yang tahun kelahirannya tidak diketahui, dan museum tidak mencantumkan tahun yang tidak disebutkan dalam Wikidata.{cite:wikipedia-muhammadu-attahiru-i-en}{cite:wikidata-muhammadu-attahiru-i}
 
-## Accession
+## Pengambilalihan kekuasaannya
 
-Attahiru came to the throne on the death of his predecessor, Abdur Rahman Atiku, in October 1902, at a moment when British forces had already taken over parts of the Caliphate. In the last year of his predecessor's reign, General Frederick Lugard had used rivalries between the southern emirs and Sokoto to prevent a coherent defence. As a British-led force approached the city of Sokoto with the clear intention of taking it, Attahiru organised a quick defence and chose to fight the advancing army outside the city. The battle ended quickly in the British favour, their superior firepower causing heavy casualties among his men.{cite:wikipedia-muhammadu-attahiru-i-en}
+Al-Tahir naik takhta setelah kematian pendahulunya Abdul Rahman Atiku pada Oktober 1902, pada saat pasukan Inggris sudah menguasai sebagian kekhalifahan. Pada tahun terakhir pemerintahan pendahulunya, komandan Inggris Frederick Lugard memanfaatkan perselisihan antara pangeran selatan dan Sekto untuk mencegah pertahanan yang kohesif. Saat pasukan yang dipimpin Inggris mendekati kota Sekto dengan niat merebutnya, Al-Tahir mengorganisir pertahanan cepat dan memutuskan untuk melawan pasukan yang maju di luar kota, yang berakhir dengan cepat menguntungkan Inggris, karena kekuatan tembak mereka yang lebih unggul menyebabkan kerugian besar pada pasukannya.{cite:wikipedia-muhammadu-attahiru-i-en}
 
-## The hijra and Mbormi
+## Imigrasi dan Mburmi
 
-Attahiru and many followers then fled Sokoto on what he described as a hijra, a withdrawal to prepare for the coming of the Mahdi. The British entered the largely depopulated city and appointed Muhammadu Attahiru II as the new Caliph on 21 March 1903, while Lugard retained the title of Sultan only as a symbolic position in the new Northern Nigeria Protectorate. Attahiru travelled through the rural regions of the Caliphate gathering supporters; the British and the emirs working with them were taken aback by the numbers who joined him, and his force grew to thousands. Marching through Zamfara and Kano, he alarmed the colonial authorities, who attacked his force at the Mbormi battle ground, near present-day Gombe, on 29 July 1903. Attahiru was among those killed. The article's infobox gives August 1903 as his death date; the text's dated account, citing Falola's Historical Dictionary of Nigeria and a Daily Trust report, is the one carried in the data record. The British then displayed photographs of his beheaded body across Northern Nigeria to discourage further resistance. His son, Muhammad Bello bin Attahiru, known as Mai Wurno, led the remaining members of the movement onward and eventually settled in Sudan, where many of their descendants still live.{cite:wikipedia-muhammadu-attahiru-i-en}
+Al-Tahir Sokoto pergi bersama banyak pengikutnya dalam apa yang ia gambarkan sebagai migrasi, mempersiapkan kemunculan Mahdi. Inggris memasuki kota yang hampir kosong dan mengangkat Muhammad Al-Tahir II sebagai khalifah baru pada 21 Maret 1903, sementara Lugard mempertahankan gelar sultan hanya sebagai simbol di protektorat utara Nigeria yang baru. Al-Tahir bergerak melalui pedesaan kekhalifahan, mengumpulkan pendukung, yang terkejut dengan banyaknya Inggris dan pangeran yang bergabung dengannya, mencapai ribuan pasukannya. Ia berjalan melalui Zamfara dan Kano, di mana pasukan Inggris menyerangnya di medan perang Mburami dekat Gombe saat ini pada 29 Juli 1903, dan Al-Tahir termasuk di antara yang tewas. Artikel tersebut menyebutkan dalam kotak informasinya bahwa kematiannya terjadi pada Agustus 1903, sementara teks bertanggalnya yang didasarkan pada Falula Historical Dictionary of Nigeria dan laporan Daily Trust adalah sumber utama data tersebut. Inggris kemudian memamerkan gambar tubuhnya yang dipenggal di seluruh Nigeria utara untuk menekan perlawanan. Putranya Mohammed Balu bin Tahir, yang dikenal sebagai May Warno, memimpin para pengikut gerakan tersebut hingga mereka menetap di Sudan, tempat banyak keturunannya masih tinggal.{cite:wikipedia-muhammadu-attahiru-i-en}
 
-## What the sources do not say
+## Apa yang tidak dikatakan sumber
 
-The sources consulted describe Attahiru I through his office and his resistance: he is Sultan and Caliph, and his flight is framed as a hijra in expectation of the Mahdi. Neither the English article nor Wikidata names a school, madhhab or branch for him personally, and Wikidata carries no religion value for him at all. His faith is therefore recorded as unknown in the data record: descent in the caliphal line and the caliphal office itself are not attestations of a school.{cite:wikipedia-muhammadu-attahiru-i-en}{cite:wikidata-muhammadu-attahiru-i}
+Sumber penasihat menggambarkan Tahir I melalui posisi dan perlawanannya: ia adalah sultan dan khalifah, dan kepergiannya dibingkai seperti migrasi yang menunggu Mahdi. Baik artikel berbahasa Inggris maupun Wikidata tidak menyebutkan aliran hukum atau cabangnya secara pribadi, dan Wikidata juga tidak membawa nilai religius dalam elemennya. Oleh karena itu, keyakinannya tercatat dalam log data sebagai tidak diketahui: garis keturunan dalam garis kekhalifahan dan posisi kekhalifahan itu sendiri bukanlah bukti sebuah aliran.{cite:wikipedia-muhammadu-attahiru-i-en}{cite:wikidata-muhammadu-attahiru-i}
 
 ## Sources
 
-- The defined source entities cited above, recorded in `data/source/`.
-- Revisions of this article must be dated, and must name the source that changed each fact.
+- Entitas dari sumber yang didefinisikan di atas, terdaftar di `data/source/`.
+- Revisi artikel ini harus diberi tanggal dan menyebutkan sumber yang mengubah setiap insiden.

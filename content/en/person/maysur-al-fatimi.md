@@ -2,14 +2,15 @@
 id: person/maysur-al-fatimi
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/maysur-al-fatimi.md}
 ---
 
 ## Overview
-Maysur, a Fatimid commander of the Kutama. He marched with great armies to the relief of Kairouan against Abu Yazid in 333 AH. {cite:kamil-ibn-al-athir p.317}
+Maysore, komandan Fatimiyah dari kucing itu. Ia berbaris dengan pasukan besar untuk membantu Kairouan melawan Abu Yazid pada tahun 333 H. {cite:kamil-ibn-al-athir p.317}
 
 ## The battle
-Ibn al-Athir says that his right wing was defeated, then Abu Yazid charged at him and his companions were routed. Maysur turned his horse, which stumbled and threw him, and the Banu Kalmalan fought in his defence. He was killed and his head was carried to Abu Yazid and paraded through Kairouan. {cite:kamil-ibn-al-athir p.317}
+Ibn al-Athir mengatakan sayap kanannya dikalahkan, lalu Abu Yazid menyerangnya dan rekan-rekannya dikalahkan. Maysur memutar kudanya yang tersandung dan menembaknya, melawan Banu Kalmalan untuk membelanya. Dia tewas, membawa kepalanya ke Abu Yazid, dan berparade di Kairouan. {cite:kamil-ibn-al-athir p.317}
 
-## Ibn Khaldun's account
-Ibn Khaldun says that he had been a servant of the Qa'im whom he sent to fight Abu Yazid. Abu Kamalan was with him, and they wrote to Abu Yazid and entered into a treachery against Maysur. The Qa'im warned them and drove them away, and they joined Abu Yazid. {cite:tarikh-ibn-khaldun-ibar p.926}
+## Novel Ibn Khaldun
+Ibn Khaldun mengatakan bahwa ia adalah pelayan al-Qa'im, yang ia kirim untuk melawan Abu Yazid. Abu Kamalan bersamanya, sehingga mereka menulis surat kepada Abu Yazid dan mengkhianati Maysur. Al-Qa'im memperingatkan mereka dan mengusir mereka, sehingga mereka bergabung dengan Abu Yazid. {cite:tarikh-ibn-khaldun-ibar p.926}

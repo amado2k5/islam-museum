@@ -2,13 +2,14 @@
 id: person/ibn-abi-yahya-al-aslami
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibn-abi-yahya-al-aslami.md}
 ---
 ## Overview
-Ibrahim ibn Muhammad ibn Abi Yahya Sam'an al-Aslami, Abu Ishaq, was a scholar of hadith from the people of Medina. Al-Zirikli gives his death as 184 AH, 800 CE, and no year of birth {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 59}.
+Ibrahim ibn Muhammad ibn Abi Yahya Samanan al-Aslami, Abu Ishaq, adalah seorang ulama hadis dari masyarakat Madinah. Al-Zarkali menyebutkan kematiannya pada tahun 184 H, 800 M, tanpa mengetahui tahun kelahirannya {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 59}.
 
 ## Life
-He was among the teachers of Imam al-Shafi'i, who took from him in his youth. He compiled a Muwatta' that al-Zirikli says was many times the size of Malik's {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 59}.
+Ia adalah salah satu guru Imam al-Shafi'i, yang mengambilnya darinya saat muda. Ia menulis seorang pria yang telah meninggal, yang menurut al-Zarkali jauh lebih besar daripada ukuran benteng Malik {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 59}.
 
-## Criticism
-Al-Zirikli reports that the men of hadith criticised him and called him a Qadari, a Mu'tazili and a Jahmi. He also reports al-Rabi' as saying that when al-Shafi'i said "someone I do not suspect told us", he meant Ibrahim ibn Abi Yahya {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 59}.
+## Kritik
+Al-Zarqali menceritakan bahwa para ulama hadis mengkritiknya dan menggambarkannya sebagai seorang Qadiri, Mu'tazi, dan penyusun Jahmi. Ia juga menyebutkan bahwa Al-Rabi berkata bahwa ketika Al-Shafi'i berkata: "Seseorang yang tidak diragukan lagi telah saya ceritakan kepada kami," maksudnya adalah Ibrahim ibn Abi Yahya {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 59}.

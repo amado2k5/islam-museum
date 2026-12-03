@@ -2,27 +2,28 @@
 id: person/mohamed-khair-al-shaal
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/mohamed-khair-al-shaal.md}
 ---
 
-# Mohamed Khair al-Shaal
+# Mohamed Khair Al-Shaal
 
-## Summary
+## Ringkasan
 
-Muhammad Khayr ibn Muhyi al-Din al-Sha'al (born 1970) is a Syrian dentist, preacher and writer from Damascus. He combines a private dental practice with Friday preaching in Damascus mosques, religious teaching and television and radio presenting, and his many books — some in their tenth edition — have been distributed in very large numbers. {cite:wikipedia-mohamed-khair-al-shaal-ar} {cite:wikidata-mohamed-khair-al-shaal}
+Muhammad Khair bin Muhyiddin Al-Sha'al (lahir 1970) adalah seorang dokter gigi, pengkhotbah, dan penulis Suriah yang lahir di Damaskus. Ia menggabungkan praktik kedokteran gigi di klinik pribadinya, berkhotbah di masjid Damaskus, mengajar Syariah, serta membawakan program televisi dan radio. Ia memiliki kumpulan karya yang banyak diterbitkan, beberapa di antaranya telah mencapai edisi kesepuluh. {cite:wikipedia-mohamed-khair-al-shaal-ar} {cite:wikidata-mohamed-khair-al-shaal}
 
-## Birth and education
+## Kelahiran dan pendidikannya
 
-Al-Shaal was born in the al-Salihiyya district of Damascus in 1970. At school in Damascus he earned three secondary certificates — scientific (1986), religious (1987) and literary (1990) — then graduated in dentistry in 1992 among the top ten of his class. He joined the College of Usul al-Din at Omdurman Islamic University, graduating first in his class in 1998, took a postgraduate diploma in hadith and Sunna in 1999 and a master's in Sunna and hadith sciences in 2002, and completed his doctorate in 2009 with a thesis giving an isnad study of the asbab al-nuzul reports of Surat al-Baqara. {cite:wikipedia-mohamed-khair-al-shaal-ar}
+Muhammad Khair Al-Shaal lahir di lingkungan Al-Salihiyah, Damaskus pada tahun 1970. Ia belajar di sekolah-sekolah di Damaskus dan memperoleh tiga sertifikat menengah: ilmu pengetahuan pada tahun 1986, Syariah pada tahun 1987, dan sertifikat sastra pada tahun 1990. Ia lulus dari Fakultas Kedokteran Gigi pada tahun 1992 dan termasuk dalam sepuluh besar di kelasnya. Ia bergabung dengan Fakultas Dasar Agama di Universitas Islam Omdurman, lulus sebagai yang terbaik di kelasnya pada tahun 1998. Ia meraih diploma pascasarjana dalam Hadis dan Sunnah pada tahun 1999, gelar magister dalam ilmu Sunnah dan Hadis pada tahun 2002, dan gelar doktor pada tahun 2009 dengan tesis tentang studi berantai narasi alasan wahyu dalam Surah Al-Baqarah. {cite:wikipedia-mohamed-khair-al-shaal-ar}
 
-## Teachers and ijazas
+## Guru-gurunya dan Liburan
 
-Al-Shaal received ijazas in the Six Books and in Malik's Muwatta from Iqbal Ahmad al-A'zami al-Ansari and Rafiq Ahmad al-Pakistani, and ijazas in the narrations and books of his hadith teacher Nur al-Din Itr; he read part of the Qur'an under Adnan Ghurra and studied the sciences of preaching and education under his teacher Ahmed Kuftaro. {cite:wikipedia-mohamed-khair-al-shaal-ar}
+Al-Sha'al memperoleh ijazah untuk enam kitab dan Muwatta Imam Malik di bawah Sheikh Iqbal Ahmad Al-Azami Al-Ansari dan Sheikh Rafiq Ahmad Al-Pakistani, serta lisensi untuk narasi dan buku oleh gurunya dalam ilmu hadis, Nur al-Din Attar. Ia juga membacakan beberapa Al-Qur'an di bawah Sheikh Adnan Ghara dan mempelajari ilmu khotbah serta pendidikan di bawah gurunya Ahmad Kaftaru. {cite:wikipedia-mohamed-khair-al-shaal-ar}
 
-## Posts and work
+## Fungsi dan Karyanya
 
-Al-Shaal taught at the College of Islamic Preaching (Damascus branch) and at Omdurman Islamic University's College of Usul al-Din (Damascus branch) from 2000 to 2011, and then lectured at the Levant Higher Institute for Sharia, Arabic and Islamic studies in its colleges of Sharia and law, Islamic economics and usul al-din. He preaches on Fridays in a number of Damascus mosques, prepares and presents recorded and live television and radio programmes, and practises dentistry at his own clinic. {cite:wikipedia-mohamed-khair-al-shaal-ar}
+Al-Shaal bekerja sebagai dosen di College of Islamic Da'wah, cabang Damaskus, dan Fakultas Fundamentalitas Agama di Universitas Omdurman, cabang Damaskus, dari tahun 2000 hingga 2011. Kemudian ia mengajar di Institut Tinggi Al-Sham untuk Ilmu Syariah dan Arab, Studi Islam dan Penelitian di fakultas Syariah, Hukum, Ekonomi Islam, dan Dasar-dasar Agama. Ia berkhotbah di beberapa masjid di Damaskus, menyiapkan dan membawakan program televisi dan radio yang direkam dan langsung, serta mempraktikkan kedokteran gigi di klinik pribadinya. {cite:wikipedia-mohamed-khair-al-shaal-ar}
 
-## Books
+## Karya-karyanya
 
-His books include Lamahat fi A'lam al-Muhaddithin wa Manahijihim fi'l-Kutub al-Sitta, al-Tawjihat al-Nabawiyya li'l-Ta'amul ma'a'l-Qur'an al-Karim, Kayfa Tusbih Waliyyan, al-Usra wa'l-Tarbiya, Qadaya al-Shabab, al-Dawra al-Ta'hiliyya li'l-Hayat al-Zawjiyya and the four-volume Kitab al-Khutab al-Minbariyya al-Masmu'a, together with series on social chastity, the life of hearts, and thought and spirit; more than a million copies of some of his books have been distributed. {cite:wikipedia-mohamed-khair-al-shaal-ar}
+Di antara karya-karyanya adalah: "Sekilas Tentang Tokoh Ulama Hadis dan Metodologi Mereka dalam Enam Kitab," "Panduan Nabi untuk Menghadapi Al-Qur'an," "Bagaimana Menjadi Wali," "Keluarga dan Asuhan," "Isu Pemuda," "Kursus Rehabilitasi untuk Kehidupan Pernikahan," buku "Khotbah Audio Mimbar" dalam empat jilid, dan seri tentang kesucian sosial, kehidupan hati, serta pemikiran dan roh. Lebih dari satu juta eksemplar beberapa bukunya telah didistribusikan. {cite:wikipedia-mohamed-khair-al-shaal-ar}

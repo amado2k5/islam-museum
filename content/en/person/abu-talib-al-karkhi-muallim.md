@@ -2,10 +2,11 @@
 id: person/abu-talib-al-karkhi-muallim
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/abu-talib-al-karkhi-muallim.md}
 ---
 ## Overview
-Abu Talib al-Karkhi, companion of Ibn al-Khal, named al-Mubarak b. al-Mubarak — shaykh of Baghdad's Shafi'is in his time, master of the attributed hand, and tutor of al-Nasir li-Din Allah's children; he taught at the Nizamiyya after Abu'l-Khayr al-Qazwini, a company read fiqh under him, he transmitted from Ibn al-Husayn — a lord of learning, works, devotion and scruple. {cite:shadharat-dhahab p. 764}
+Abu Talib al-Karkahi, companion of the cousin, known as Mubarak ibn Mubarak — the Shaykh of the Shafi'is in Baghdad in his time, the master of the attributed hands, and the teacher of the sons of al-Nasir li-Din. He studied in the system after Abu al-Khayr al-Qazwini, a group under whose supervision he studied jurisprudence, transmitted from Ibn al-Husayn — the Lord of knowledge, deeds, worship, and audacity. {cite:shadharat-dhahab p. 764}
 
-## His stages
-His father was a singer, so the son first busied himself with the lute until they testified he was in Ma'bad's tier; then he scorned that and mastered calligraphy until some said he out-wrote Ibn al-Bawwab; then he took to fiqh and reached the limit of learning. He died in 585. {cite:shadharat-dhahab p. 764}
+## His Stages
+His father was a singer, so the son was initially occupied with playing the oud until it was witnessed that he was of the rank of worshippers; then he despised that and mastered calligraphy, to the extent that some say he wrote more than Ibn al-Bawwab; then he turned to jurisprudence and reached the limits of knowledge. He died in the year 585. {cite:shadharat-dhahab p. 764}

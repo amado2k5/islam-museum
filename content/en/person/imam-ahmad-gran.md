@@ -2,15 +2,16 @@
 id: person/imam-ahmad-gran
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/imam-ahmad-gran.md}
 ---
 
 ## Overview
-The imam Ahmad Gran, known as al-Jarad (the locust), a fighter for the lands of Abyssinia. Ibn al-Imad mentions him in *Shadharat al-Dhahab*. {cite:shadharat-dhahab p.617}
+Imam Ahmad Gharran, yang dikenal sebagai belalang, adalah pejuang untuk tanah Abyssinia. Ia disebutkan oleh Ibn al-Imad dalam *Shadhara al-Dhahab*. {cite:shadharat-dhahab p.617}
 
-## In Ibn al-Imad
-In 934 AH he took the city of Harar in the lands of Abyssinia, and the power of its ruler was too weak to resist him. His affair grew greater until he conquered many lands of Abyssinia, and he persisted in holy war and raiding. {cite:shadharat-dhahab p.617}
+## Dalam Ibn al-Imad
+Pada tahun 934 H, ia merebut kota Harar di Abyssinia, dan kekuatan penguasanya terlalu lemah untuk melawannya. Hubungannya berkembang hingga ia menaklukkan banyak wilayah di Abyssinia dan terus berperang serta melakukan serangan suci. {cite:shadharat-dhahab p.617}
 
-Ibn al-Imad relays that it was said his conquests resembled only those of the Companions, and that much was told of his courage and of his conduct of affairs according to the laws of the Sharia. These are the words of Ibn al-Imad and of those he relays from. {cite:shadharat-dhahab p.617}
+Ibn al-Imad menceritakan bahwa konon penaklukannya mirip dengan para Sahabat, dan banyak disebutkan tentang keberanian serta perilakunya dalam urusan sesuai hukum Syariah. Ini adalah kata-kata Ibn al-Imad dan yang ia ceritakan. {cite:shadharat-dhahab p.617}
 
-The Abyssinian accounts and modern studies are not yet recorded. It needs an additional source.
+Narasi Abyssinia dan studi modern belum tercatat. Sumber tambahan diperlukan.

@@ -2,32 +2,33 @@
 id: person/al-nasir-muhammad-ibn-qalawun
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-nasir-muhammad-ibn-qalawun.md}
 ---
-## Overview
-Al-Malik al-Nasir Muhammad ibn Qalawun, a Mamluk sultan who held the sultanate three times. The amirs gave him the allegiance after his brother al-Ashraf, when he was nine years old, in 693 AH. {cite:tarikh-khulafa-minhaj-1434 p. 730-731}
+## Ringkasan
+Raja Al-Nasir Muhammad ibn Qalawun adalah seorang sultan Mamluk yang memerintah tiga kali. Mereka bersumpah setia kepadanya setelah saudaranya Al-Ashraf, yang berusia sembilan tahun pada tahun 693 H. {cite:tarikh-khulafa-minhaj-1434 p. 730-731}
 
-## Between deposition and return
-He was deposed in 694 AH, and Kitbugha al-Mansuri took the sultanate, then Lajin in 696 AH. When Lajin was killed in 698 AH, al-Nasir was brought back from his exile at al-Karak. The caliph invested him, and sent al-Adil to Hama as deputy. {cite:tarikh-khulafa-minhaj-1434 p. 730-731}
+## Antara isolasi dan kembali
+Ia digulingkan pada tahun 694 H, dan Kesultanan Kutabgha al-Mansuri memerintah, lalu Lagin pada tahun 696 H. Ketika Lagin dibunuh pada tahun 698 H, al-Nasir dibawa kembali dari pengasingannya di Karak, dan khalifah memenjarakannya serta mengirim al-Adil sebagai wakil ke Hama. {cite:tarikh-khulafa-minhaj-1434 p. 730-731}
 
-## Karak and his third return
-Al-Suyuti says that in 708 AH he set out for the pilgrimage, but the bridge broke under him at al-Karak, and he escaped, while four others died. He stayed at al-Karak and wrote to depose himself from the kingdom, so Baybars al-Jashnakir was given the allegiance. Then he returned in Rajab 709 AH and entered Egypt on the day of the Feast of Breaking the Fast. {cite:tarikh-khulafa-minhaj-1434 p. 734}
+## Karak dan kembalinya yang ketiga
+Al-Suyuti menyebutkan bahwa ia pergi pada tahun 708 H dengan niat untuk melakukan Haji, tetapi jembatan di dekat Karak rusak, dan ia selamat serta meninggal empat kali. Ia tinggal di Karak dan menulis surat untuk mundur dari kerajaan, sehingga Baybars al-Jashankir diikrarkan kesetiaan. Ia kemudian kembali pada Rajab 709 H dan masuk ke Mesir pada hari Idul Fitri. {cite:tarikh-khulafa-minhaj-1434 p. 734}
 
-## According to al-Maqrizi
-Al-Maqrizi says that in 702 AH the sultan in Egypt was al-Malik al-Nasir Muhammad ibn Qalawun, the affairs of state being managed by the amir Rukn al-Din Baybars al-Jashnakir, with Salar as deputy of the sultanate. {cite:khitat-maqrizi-1998 p.240}
+## Di Al-Maqrizi
+Al-Maqrizi menyebutkan bahwa pada tahun 702 H, sultan berada di tanah Mesir di bawah Raja al-Nasir Muhammad ibn Qalawun, administrator negara sementara Pangeran Rukn al-Din Baybars al-Jashankir, dan Sallar sebagai wakil kesultanan. {cite:khitat-maqrizi-1998 p.240}
 
-He also says that al-Nasir built a bridge across the Nile to break the force of the current from the bank. {cite:khitat-maqrizi-1998 p.241}
+Perlu disebutkan bahwa ia membangun jembatan di atas Laut Nil untuk memutus kekuatan arus dari daratan. {cite:khitat-maqrizi-1998 p.241}
 
-He says that al-Nasir built the new mosque known as al-Jami' al-Jadid al-Nasiri outside Misr. {cite:khitat-maqrizi-1998 p.831}
+Disebutkan bahwa ia mendirikan Masjid Nasseris baru di Zahir Misr. {cite:khitat-maqrizi-1998 p.831}
 
-## Notes for researchers
-- The years fall in the eighth century AH; al-Maqrizi's mention of 702 AH confirms the century.
-- The summary is based on al-Suyuti's "History of the Caliphs"; al-Maqrizi is added in the section above.
+## Catatan untuk Peneliti
+- Tahun-tahun jatuh pada abad kedelapan H; hal ini dikonfirmasi oleh Al-Maqrizi dengan menyebut masa jabatannya pada 702 H.
+- Ringkasan data didasarkan pada "Sejarah Khalifah" karya Al-Suyuti, dan Al-Maqrizi ditambahkan ke atas yang telah disebutkan di atas.
 
 ## In Ibn Hajar's al-Durar al-Kamina
-[[person/ibn-hajar-al-asqalani|Ibn Hajar]] gives an entry for Muhammad ibn Qalawun, al-Malik al-Nasir: born in Safar, or mid-Muharram, 684, he reigned three times — first after his brother al-Ashraf was killed in mid-Muharram 693, second after Lajin was killed in 698, and third from the feast of Eid al-Fitr 709 after his withdrawal to al-Karak. {cite:durar-kamina-jil-1993 4/144} {cite:durar-kamina-jil-1993 4/145} Ibn Hajar describes him as an obeyed and feared king who honoured scholars, and says he made the pilgrimage three times. {cite:durar-kamina-jil-1993 4/146} {cite:durar-kamina-jil-1993 4/147} He died in the Citadel on 19 Dhu al-Hijja 741. {cite:durar-kamina-jil-1993 4/148}
+dia menerjemahkan [[person/ibn-hajar-al-asqalani|Ibn Hajar]] Muhammad ibn Qalawun, Raja al-Nasir. Disebutkan bahwa ia lahir di Safar, atau dikatakan pada pertengahan Muharram, pada tahun 684, dan ia memerintah tiga kali: pertama setelah kematian saudaranya al-Ashraf di tengah Muharram pada tahun 693, kedua setelah pembunuhan Lajin pada tahun 698, dan yang ketiga pada hari Idul Fitri tahun 709 setelah ia pensiun dari Karak. {cite:durar-kamina-jil-1993 4/144} {cite:durar-kamina-jil-1993 4/145} Ia menggambarkan Stiles sebagai raja yang dihormati dan agung, dihormati para ulama, dan telah melaksanakan Haji sebanyak tiga kali. {cite:durar-kamina-jil-1993 4/146} {cite:durar-kamina-jil-1993 4/147} Ia meninggal di benteng pada tanggal kesembilan belas Dhu al-Hijjah tahun 741. {cite:durar-kamina-jil-1993 4/148}
 
-## His three reigns and his building in Yeomans
-Al-Nasir Muhammad came to the throne at eight after his brother al-Ashraf Khalil; after a year Kitbugha deposed him, Lajin deposed Kitbugha, and when Lajin was murdered al-Nasir was restored at fourteen, a puppet in his second reign (1299-1309) while the amirs Salar and Baybars al-Jashankir held power, until he abdicated and withdrew to Karak and Baybars became sultan. {cite:yeomans-islamic-cairo-2006 p.144} {cite:yeomans-islamic-cairo-2006 p.145} He returned at twenty-five by popular acclamation and began his third reign (1310-1340) by purging the court: Baybars was strangled and Salar starved to death in prison. {cite:yeomans-islamic-cairo-2006 p.145} He defeated the Mongols at Marj al-Suffar in 1303, made a final peace with the Ilkhanids in 1323 and married the Mongol princess Tulbiya, opening trade with Iran and China that marked Islamic art. {cite:yeomans-islamic-cairo-2006 p.138} {cite:yeomans-islamic-cairo-2006 p.140}
+## Tiga Perjanjiannya dan Arsitekturnya di Yomanz
+Al-Nasir Muhammad naik takhta pada usia delapan tahun setelah saudaranya Al-Ashraf Khalil. Ia menggulingkannya setelah setahun, lalu menggulingkan Kutabgha di Lagin. Ketika Lajin dibunuh, Al-Nasir diangkat kembali pada usia empat belas tahun. Selama masa pemerintahannya yang kedua (1299-1309 M), ia tetap berhak atas nama dan otoritas Salar dan Baybars al-Jashankir, hingga ia turun tahta dan mundur ke Karak, di mana Baybars mengambil alih kekuasaan. {cite:yeomans-islamic-cairo-2006 p.144} {cite:yeomans-islamic-cairo-2006 p.145} Ia kembali pada tanggal dua puluh lima dengan dukungan rakyat dan memulai masa pemerintahan ketiganya (1310-1340 M) dengan membersihkan istana dari mereka yang memerintahnya. Baybars dicekik dan Salar meninggal kelaparan di penjara. {cite:yeomans-islamic-cairo-2006 p.145} Ia mengalahkan Mongol di Marj al-Safar pada tahun 1303 M, membuat perdamaian akhir dengan Ilkhanid pada tahun 1323 M, dan menikahi putri Mongol Talbia, yang membuka perdagangan dengan Iran dan Tiongkok, yang memengaruhi seni. {cite:yeomans-islamic-cairo-2006 p.138} {cite:yeomans-islamic-cairo-2006 p.140}
 
-Yeomans counts him one of the great patrons of art and architecture: he completed [[building/madrasa-of-al-nasir-muhammad|his madrasa and mausoleum]] on al-Mu'izz street, built [[building/al-nasir-muhammad-mosque|his mosque]] on the Citadel (1318-1335) and its palace complex including the [[building/ablaq-palace-cairo|Ablaq Palace]] (1313-1315), and set up the mashrabiyya screen in his father Qalawun's mausoleum, where he chose to be buried. {cite:yeomans-islamic-cairo-2006 p.137} {cite:yeomans-islamic-cairo-2006 p.140} {cite:yeomans-islamic-cairo-2006 p.143} Under him the city spread between the Citadel and Bab Zuwayla, and his sons-in-law al-Maridani and Aqsunqur built two new congregational mosques. {cite:yeomans-islamic-cairo-2006 p.151} He died in 1340 aged fifty-eight and was followed in quick succession by eight sons, two grandsons and two great-grandsons. {cite:yeomans-islamic-cairo-2006 p.154}
+Youmanz menganggapnya sebagai salah satu pelindung utama seni dan arsitektur: selesai [[building/madrasa-of-al-nasir-muhammad|Sekolah dan waktunya]] di Jalan Al-Muizz, dan dibangun [[building/al-nasir-muhammad-mosque|Masyarakat]] di kastil (1318-1335 M) dan kompleks istananya di sana dan dari [[building/ablaq-palace-cairo|Istana Al-Ablak]] (1313-1315 M), dan mendirikan kerudung mashrabiyya di kubah ayahnya Qalawun, tempat ia lebih memilih untuk dimakamkan. {cite:yeomans-islamic-cairo-2006 p.137} {cite:yeomans-islamic-cairo-2006 p.140} {cite:yeomans-islamic-cairo-2006 p.143} Selama masa pemerintahannya, pembangunan perkotaan meluas antara benteng dan Bab Zuweila, dengan saudara iparnya Al-Mardani dan Aqsanqar membangun masjid baru. {cite:yeomans-islamic-cairo-2006 p.151} Ia meninggal pada tahun 1340 M pada usia lima puluh delapan tahun, diikuti oleh delapan putranya, dua cucu, dan satu cicit. {cite:yeomans-islamic-cairo-2006 p.154}

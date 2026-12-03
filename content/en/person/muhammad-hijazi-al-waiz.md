@@ -2,10 +2,11 @@
 id: person/muhammad-hijazi-al-waiz
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/muhammad-hijazi-al-waiz.md}
 ---
 ## Overview
-Muhammad ibn Muhammad ibn Abdallah al-Akrawi al-Qalqashandi, known as Muhammad Hijazi al-Wa'iz, was a jurist learned in exegesis and hadith. He was born at Akra, one of the stations of the Egyptian pilgrim caravan on its way to the Hijaz, lived at Qalqashanda and died in Cairo. The entry in al-A'lam gives his years as 957 AH, 1550 CE, to 1035 AH, which it renders as 1625 CE {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 62}.
+Muhammad ibn Muhammad ibn Abdullah al-Akrawi al-Qalqashandi, yang dikenal sebagai Muhammad Hijazi al-Wa'iz, adalah seorang ahli hukum dan ahli tafsir serta hadits. Ia lahir di Acre, salah satu tempat persinggahan karavan peziarah Mesir dalam perjalanan ke Hijaz, tinggal di Qalashanda, dan meninggal di Kairo. Kenangan di Alam menunjukkan bahwa tahun-tahunnya berkisar dari 957 H, 1550 M, hingga 1035 H, yang berarti 1625 M {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 62}.
 
-## His books
-Al-Zirikli names among his books Fath al-mawla al-nasir, a commentary on al-Suyuti's al-Jami al-saghir in twelve volumes; Sawa al-sirat, on the signs of the Hour; al-Qawl al-mashruh fi al-nafs wa-l-ruh; and al-Burhan fi awqat al-sultan {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 62}.
+## Buku
+Di antara bukunya, Al-Zarkali menyebutkan Fath al-Mawla al-Nasir, yang merupakan komentar atas Al-Jami' al-Saghir oleh al-Suyuti dalam dua belas jilid; "Sawa al-Sira" tentang Tanda-tanda Jam; "Pernyataan Penjelasan tentang Jiwa dan Roh"; dan "Al-Burhan fi Waqt al-Sultan" {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 62}.

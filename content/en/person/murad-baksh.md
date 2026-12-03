@@ -2,21 +2,22 @@
 id: person/murad-baksh
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/murad-baksh.md}
 ---
 
 ## Summary
 
-Mirza Muhammad Murad Bakhsh (9 October 1624 – 14 December 1661) was a Mughal prince, the youngest surviving son of Emperor Shah Jahan and Mumtaz Mahal {cite:wikipedia-murad-baksh-en} {cite:wikipedia-murad-baksh-ar}. A career provincial governor who proclaimed himself emperor in the war of succession of 1657, he lent his elder brother Aurangzeb the alliance — and the cavalry charge — that won Samugarh, and was repaid with arrest, three years of imprisonment in Gwalior Fort and execution {cite:wikipedia-murad-baksh-en}.
+Mirza Muhammad Murad Bakhsh (9 Oktober 1624 – 14 Desember 1661) adalah seorang pangeran Mongol, putra bungsu Kaisar Shah Jahan dan Permaisuri Mumtaz Mahal al-Qatir. {cite:wikipedia-murad-baksh-en} {cite:wikipedia-murad-baksh-ar}. Ia menjabat sebagai gubernur atas provinsi-provinsi berturut-turut, menyatakan dirinya sebagai kaisar dalam Perang Suksesi pada tahun 1657, dan meminjamkan aliansi—serta serangan kavaleri—kepada saudaranya Aurangzeb yang menentukan Pertempuran Smughur, yang mengakibatkan penahanan, tiga tahun di penjara Benteng Gwalior, lalu dieksekusi {cite:wikipedia-murad-baksh-en}.
 
-## Family and governorships
+## Keluarga dan Wali-Nya
 
-Murad was born at Rohtasgarh Fort in Bihar on 9 October 1624 — Wikidata gives 8 October, and the record preserves the one-day rivalry {cite:wikipedia-murad-baksh-en} {cite:wikidata-murad-baksh}. His siblings included the princesses Jahanara Begum and Roshanara Begum, the heir apparent Dara Shikoh and the future emperor Aurangzeb {cite:wikipedia-murad-baksh-en}. In 1638, at fourteen, he married the Safavid princess Sakina Banu Begum {cite:wikipedia-murad-baksh-en}. His governorships ran the width of the empire — Multan from 1642, Balkh in 1646 until Aurangzeb replaced him, Kashmir, the Deccan, Kabul, then Gujarat from 1654 and Malwa {cite:wikipedia-murad-baksh-en} {cite:wikipedia-murad-baksh-ur}.
+Murad lahir di benteng Rohtasgarh di Bihar pada 9 Oktober 1624. Wikidata mencatat 8 Oktober, dan catatan tersebut mengonfirmasi kedua catatan tersebut {cite:wikipedia-murad-baksh-en} {cite:wikidata-murad-baksh}. Di antara saudara-saudaranya adalah Putri Jahnra Begum, Putri Roshnara Begum, Putra Mahkota Dara Shekoh, dan calon kaisar Aurangzeb. {cite:wikipedia-murad-baksh-en}. Pada tahun 1638, di usia empat belas tahun, ia menikahi putri Safavid Sakina Banu Begum {cite:wikipedia-murad-baksh-en}. Provinsi-provinsinya berpusat pada tawaran kekaisaran: Multan dari tahun 1642, Balkh pada tahun 1646 hingga Aurangzeb menggantikannya, Kashmir, Deccan, dan Kabul, kemudian Gujarat sejak tahun 1654, dan Malwa {cite:wikipedia-murad-baksh-en} {cite:wikipedia-murad-baksh-ur}.
 
-## The war of succession
+## Perang Khalifah
 
-When Shah Jahan fell ill in 1657, Murad proclaimed himself emperor at Ahmedabad on 30 November of that year {cite:wikipedia-murad-baksh-en}. Joining Aurangzeb against Dara Shikoh, it was Murad's ferocious charge with his sowars that turned the Battle of Samugarh in their favour {cite:wikipedia-murad-baksh-en}. The alliance lasted weeks. On 7 July 1658, entertained in his brother's tent, he was made drunk, secretly arrested, and sent to prison — transferred to Gwalior Fort in January 1659 {cite:wikipedia-murad-baksh-en}.
+Ketika Shah Jahan jatuh sakit pada tahun 1657, Murad menyatakan dirinya sebagai kaisar di Ahmedabad pada 30 November tahun itu. {cite:wikipedia-murad-baksh-en}. Ia bergabung dengan Aurangzeb melawan Dara Shikuh, dan serangannya yang ganas bersama para penunggang kuda mengubah keseimbangan mereka dalam Pertempuran Smugur {cite:wikipedia-murad-baksh-en}. Aliansi ini tidak bertahan selama beberapa minggu; pada 7 Juli 1658, saat menjadi tamu di tenda saudaranya, ia mabuk, diam-diam ditangkap, dipenjara, dan dipindahkan ke Benteng Gwalior pada Januari 1659 {cite:wikipedia-murad-baksh-en}.
 
-## Death
+## Kematiannya
 
-At Gwalior he was tried and sentenced to death for the murder of Ali Naqi, a former diwan clerk, and on 14 December 1661, after three years in prison, he was executed {cite:wikipedia-murad-baksh-en} {cite:wikipedia-murad-baksh-ar}. With him, the last of Aurangzeb's brothers was dead, and Aurangzeb stood undisputed emperor {cite:wikipedia-murad-baksh-en}.
+Di Gwalior, ia dijatuhi hukuman mati karena membunuh Ali Naqi, mantan juru tulis Diwan, dan pada 14 Desember 1661, setelah tiga tahun di penjara, ia dieksekusi {cite:wikipedia-murad-baksh-en} {cite:wikipedia-murad-baksh-ar}. Dengan kematiannya, saudara terakhir Aurangzeb meninggal, menjadikan Aurangzeb kaisar yang tak terbantahkan {cite:wikipedia-murad-baksh-en}.

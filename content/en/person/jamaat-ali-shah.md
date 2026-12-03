@@ -2,43 +2,44 @@
 id: person/jamaat-ali-shah
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/jamaat-ali-shah.md}
 ---
 
-# Jamaat Ali Shah
+# Grup Ali Shah
 
-## Summary
+## Ringkasan
 
-Pir Syed Jamaat Ali Shah (1834 – 1951) was a Pakistani author, Islamic scholar and Sufi saint of the Naqshbandi order.{cite:wikipedia-jamaat-ali-shah-en} He presided over the All India Sunni Conference, led the movement for the Shaheed Ganj Mosque in Lahore, and was a leader of the Pakistan Movement.{cite:wikipedia-jamaat-ali-shah-en}
+Bir Syed Jamaat Ali Shah (1834–1951) adalah seorang penulis, ulama Islam, dan wali Sufi asal tarekat Naqshbandi. Ia memimpin Kongres Sunni India Seluruh India dan memimpin gerakan Masjid Syuhada Ganj di Lahore. Ia juga merupakan salah satu pemimpin Gerakan Pakistan.{cite:wikipedia-jamaat-ali-shah-ar}
 
-## Family and education
+## Keluarganya dan Pendidikannya
 
-He was born in 1834 in a Sayyid family at Alipur, Sialkot; his father was Sayyid Karim Shah, and his ancestors had come to India with the Mughal emperor Humayun and settled at Alipur in Akbar's time.{cite:wikipedia-jamaat-ali-shah-en} The Urdu article gives his birth at Alipur Sayyidan in Sialkot district in the same year, and records that he memorised the Qur'an by the age of seven and studied the religious sciences under teachers including Ghulam Qadir Bhairavi, Faiz-ul-Hasan Saharanpuri and Ahmad Ali Saharanpuri.{cite:wikipedia-jamaat-ali-shah-ur} He completed his religious studies in jurisprudence and especially in the sciences of hadith.{cite:wikipedia-jamaat-ali-shah-en}
+Ia lahir pada tahun 1834 dalam keluarga bangsawan di Alipur, Sialkot. Ayahnya adalah Sayyid Karim Shah; leluhurnya bermigrasi ke India bersama Kaisar Humayun dan menetap di Alipur selama periode yang lebih lama.{cite:wikipedia-jamaat-ali-shah-ar} Artikel dalam bahasa Urdu menyebutkan kelahirannya di Alipur Siddan, distrik Sialkot, pada tahun yang sama, dan bahwa ia menghafal Al-Qur'an pada usia tujuh tahun serta menerima ilmu keagamaan dari guru-guru seperti Ghulam Qadir Bahiroi, Faiz al-Hasan al-Saharanpuri, dan Ahmad Ali al-Saharpuri.{cite:wikipedia-jamaat-ali-shah-ur} Ia menyelesaikan studi agamanya dalam bidang hukum, terutama dalam ilmu hadis.{cite:wikipedia-jamaat-ali-shah-ar}
 
-## Sufi path
+## Jalan Sufi
 
-The Urdu article states that he entered the Naqshbandi silsila at the hand of Faqir Muhammad Churahi and was granted the khirqa of khilafa at once, and that he also took spiritual benefit from Syed Muhammad Channan Shah Nuri of Allo Mahar Sharif.{cite:wikipedia-jamaat-ali-shah-ur} The English article records that he was authorised to accept murids into many Sufi orders but worked in the Naqshbandi order of Sufism, and estimates that he had over one million murids worldwide.{cite:wikipedia-jamaat-ali-shah-en}
+Artikel Urdu menyatakan bahwa ia memasuki dinasti Naqshbandi di tangan Faqir Muhammad Jorahi dan segera menerima mahkota kekhalifahan, serta menerima berkah dari Sayyid Muhammad Janan Shah Nuri dari Alu Mahar Sharif.{cite:wikipedia-jamaat-ali-shah-ur} Artikel bahasa Inggris menyebutkan bahwa ia diberi wewenang menerima murid dalam banyak tarekat Sufi tetapi bekerja dalam tarekat Naqshbandi, dan pengikutnya di seluruh dunia berjumlah lebih dari satu juta.{cite:wikipedia-jamaat-ali-shah-en}
 
-## Public and religious work
+## Karya Keagamaan dan Publiknya
 
-He laid the foundation stones of and funded hundreds of mosques throughout the subcontinent, was a central figure in the Khilafat Movement, worked against the Arya Samaj's Shuddhi movement, and opposed the rise of Ahmadiyya and Wahhabism.{cite:wikipedia-jamaat-ali-shah-en} In March 1901 he established the Anjuman Khuddamus Sufia, Hind, and published the monthly Anwarus Sufia from Lahore.{cite:wikipedia-jamaat-ali-shah-en} On pilgrimage he refused to pray behind the official imams appointed in Mecca and Medina, answering the order to visit the king: "I am a faqeer, he is a king."{cite:wikipedia-jamaat-ali-shah-en}
+Ia meletakkan batu fondasi ratusan masjid di anak benua dan membiayai pembangunannya, menjadi tokoh sentral dalam gerakan Khilafa, bekerja melawan gerakan pemurnian (Shodhi) Arya Samaj, dan menentang kebangkitan Ahmadiyya dan Wahhabisme.{cite:wikipedia-jamaat-ali-shah-ar} Pada Maret 1901, ia mendirikan 'Anjuman Khaddam al-Sufiyya' di India dan menerbitkan majalah bulanan 'Anwar al-Sufiyya' dari Lahore.{cite:wikipedia-jamaat-ali-shah-ar} Selama Haji, ia menolak shalat di belakang imam resmi yang ditunjuk di Mekah dan Madinah, dan ia menanggapi kunjungan raja dengan berkata: "Aku miskin, dan dia adalah raja."{cite:wikipedia-jamaat-ali-shah-ar}
 
-## Shaheed Ganj and the Sunni Conference
+## Shaheed Geng dan Konferensi Sunni
 
-He was a leader of the Shaheed Ganj Mosque movement in Lahore, presided over the first session of the conference organised to protest, and "Shaheedganj Day" was held on 20 September 1935 under his leadership.{cite:wikipedia-jamaat-ali-shah-en} When three hundred Sunni scholars founded the All India Sunni Conference at Moradabad on 16–19 March 1925, Shah was elected its president, with Naeem-ud-Deen Muradabadi as general secretary, and his keynote address spoke against Wahhabism and for Islamic unity.{cite:wikipedia-jamaat-ali-shah-en} At the conference's Badaun session in October 1935 he was declared Ameer-e-Millat, leader of the Muslim community.{cite:wikipedia-jamaat-ali-shah-en}
+Ia menjadi pemimpin gerakan Masjid Shahid Ganj, memimpin sesi pertama konferensi yang mengorganisir protes, dan 'Hari Shaheed Ganj' diadakan pada 20 September 1935 di bawah kepemimpinannya.{cite:wikipedia-jamaat-ali-shah-ar} Ketika tiga ratus ulama Sunni mendirikan Kongres Sunni Seluruh India di Moradabad pada 16–19 Maret 1925, ia terpilih sebagai presiden dan Naemuddin Moradabadi sebagai sekretaris jenderalnya. Dalam pidato utamanya, ia berbicara menentang Wahhabisme dan menyerukan persatuan Islam.{cite:wikipedia-jamaat-ali-shah-ar} Pada sesi konferensi di Bedayoun pada Oktober 1935, ia dinyatakan sebagai Emir Milla, yang berarti pemimpin Muslim.{cite:wikipedia-jamaat-ali-shah-ar}
 
-## The Pakistan Movement
+## Gerakan Pakistan
 
-He supported the Aligarh Movement and contributed funds to it, toured the country for the Muslim League after the Lahore Resolution, and declared that he would not lead the funeral prayers of followers who did not support the Pakistan Movement; his campaigning in 1945–46 brought success to Muslim League candidates, and in 1947 he visited the North-West Frontier Province during its referendum.{cite:wikipedia-jamaat-ali-shah-en} He wrote many letters to Muhammad Ali Jinnah offering advice and support, and gave him prayer beads and a prayer mat to encourage him in Islamic practice; Jinnah in turn said his firm belief that Pakistan would come into being rested on Ameer-e-Millat's assurance.{cite:wikipedia-jamaat-ali-shah-en}
+Ia mendukung gerakan Alikra dan berkontribusi pada pendanaannya. Setelah keputusan Lahore, ia berkeliling negeri untuk mendukung Liga Muslim dan mengumumkan bahwa ia tidak akan memimpin doa pemakaman bagi mereka yang tidak mendukung Gerakan Pakistan; kampanyenya pada tahun 1945 dan 1946 menghasilkan kemenangan bagi kandidat Liga, dan ia mengunjungi Wilayah Perbatasan Barat Laut selama referendum tahun 1947.{cite:wikipedia-jamaat-ali-shah-ar} Ia menulis banyak surat kepada Muhammad Ali Jinnah, menawarkan nasihat dan dukungan, memberinya rosario doa dan sehelai salat salat kepadanya. Jinnah mengatakan keyakinannya dalam mendirikan Pakistan didasarkan pada jaminan Amir al-Milla kepadanya.{cite:wikipedia-jamaat-ali-shah-en}
 
-## Books
+## Karya-karyanya
 
-His works include the Malfuzat-i Amirul Millat, his recorded teachings; Amir-i Millat aur All India Sunni Conference, his speeches of 1925–1946; and Zarurat-i Murshid, on the need for a spiritual guide.{cite:wikipedia-jamaat-ali-shah-en}
+Di antara bukunya adalah: "Malfuzat Amir al-Milla," yang merupakan ajarannya yang tercatat; "Amir al-Milla wa the All India Sunni Conference," khotbahnya di konferensi Sunni antara tahun 1925 dan 1946, dan "The Necessity of a Spiritual Guide" dalam Need for a Spiritual Guide.{cite:wikipedia-jamaat-ali-shah-ar}
 
-## Death and legacy
+## Kematian dan dampaknya
 
-He died in 1951 at Alipur, Narowal, where his tomb is situated — on 30 August 1951 by the Urdu article (26 Dhu al-Qa'da 1370 AH), which Wikidata confirms.{cite:wikipedia-jamaat-ali-shah-en}{cite:wikipedia-jamaat-ali-shah-ur}{cite:wikidata-jamaat-ali-shah} His grandson Pir Syed Munawar Hussain Shah Jamaati manages his dargah as sajjada nashin of Alipur Sayyidan, and his death anniversary is observed in Pakistan and the United Kingdom.{cite:wikipedia-jamaat-ali-shah-en}
+Ia meninggal pada tahun 1951 di Alipur, Narwal, tempat makamnya berada — pada 30 Agustus 1951, di artikel Urdu (26 Dhu al-Qi'dah 1370 H), yang didukung oleh Wikidata.{cite:wikipedia-jamaat-ali-shah-ar}{cite:wikipedia-jamaat-ali-shah-ur}{cite:wikidata-jamaat-ali-shah} Cucunya, Pir Syed Munawwar Hussain Shah, mengelola dua jemaat di makamnya sebagai Sajjad Nashin Ali Pur Siddan, dan kematiannya diperingati di Pakistan dan Inggris.{cite:wikipedia-jamaat-ali-shah-en}
 
-## References
+## Referensi
 
-{{cite:wikipedia-jamaat-ali-shah-en}} {{cite:wikipedia-jamaat-ali-shah-ar}} {{cite:wikipedia-jamaat-ali-shah-ur}} {{cite:wikidata-jamaat-ali-shah}}
+{{cite:wikipedia-jamaat-ali-shah-ar}} {{cite:wikipedia-jamaat-ali-shah-en}} {{cite:wikipedia-jamaat-ali-shah-ur}} {{cite:wikidata-jamaat-ali-shah}}

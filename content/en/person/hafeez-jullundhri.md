@@ -2,25 +2,26 @@
 id: person/hafeez-jullundhri
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/hafeez-jullundhri.md}
 ---
-# Hafeez Jullundhri
+# Hafeez Jalandhari
 
-## Summary
-Abul Asar Hafeez Jalandhari (14 January 1900 – 21 December 1982) was a Pakistani poet, writer and lyricist who wrote the lyrics of Pakistan's national anthem (the Qaumi Tarana) and of the anthem of Azad Kashmir, and authored the four-volume epic Shahnama-e-Islam. Born in Jalandhar in the Punjab, he migrated to Lahore in 1947 and held cultural and publicity posts in the new Pakistani state. {cite:wikipedia-hafeez-jullundhri-en} {cite:wikipedia-hafeez-jullundhri-ar}
+## Ringkasan
+Abu al-Athar Hafeez Jalandhari (14 Januari 1900 – 21 Desember 1982) adalah seorang penyair Pakistan yang menulis lirik lagu kebangsaan Pakistan (Qaumi Tarana) dan lagu kebangsaan Azad Kashmir. Ia adalah penulis "Shahnameh al-Islam," sebuah epik puitis dalam empat jilid yang menceritakan sejarah Islam. Ia lahir di Jalandhar, Punjab, dan bermigrasi ke Lahore pada tahun 1947, di mana ia memegang posisi budaya dan media di negara Pakistan yang sedang berkembang. {cite:wikipedia-hafeez-jullundhri-en} {cite:wikipedia-hafeez-jullundhri-ar}
 
-## Early life and education
-He was born Muhammad Abdul Hafeez in Jalandhar; his father Shams-ud-Din was a hafiz and his mother was Jahan Bibi. He received a formal education up to the seventh grade, after which he continued to study at home and at the mosque in his neighbourhood. He took an early interest in poetry and was encouraged by the poet Maulana Ghulam Qadir Grami, learning Urdu and the principles and techniques of poetry before he was ten years old. The English article notes that he was born into a Punjabi Muslim family and that he was considered a devout Muslim; both are descriptions of his upbringing and standing, not a recorded school affiliation. {cite:wikipedia-hafeez-jullundhri-en} {cite:wikipedia-hafeez-jullundhri-ur}
+## Kehidupan Awal dan Pendidikan
+Muhammad Abdul Hafeez lahir di Jalandhar; ayahnya Shamsuddin adalah seorang penghafal Al-Qur'an, dan ibunya adalah Jahanbi. Ia menerima pendidikan dasar formal hingga kelas tujuh, lalu melanjutkan pendidikannya di rumah dan di masjid lingkungannya. Ia mulai tertarik pada puisi sejak dini, dan dirawat oleh penyair Maulana Ghulam Qadir Gharami. Ia mempelajari bahasa Urdu dan dasar-dasar puisi saat masih di bawah usia sepuluh tahun. Artikel berbahasa Inggris menyebutkan bahwa ia lahir dalam keluarga Muslim Punjabi dan dianggap sebagai Muslim yang taat; ini adalah deskripsi tentang latar belakang dan statusnya, bukan afiliasi terdaftar dengan sekolah. {cite:wikipedia-hafeez-jullundhri-en} {cite:wikipedia-hafeez-jullundhri-ur}
 
-## Career
-From 1922 to 1929 he edited journals and magazines in several cities before settling in Lahore, where he won wide literary acclaim. After the partition of India in 1947 he migrated to Lahore. He was a member of the seven-member National Anthem Committee set up in August 1947; he wrote the lyrics of the Azad Kashmir anthem in 1948, and his text for Pakistan's national anthem was chosen from 723 entries in 1949 and officially adopted in 1954. In the new state he served as director of publicity (1948–1953), adviser to the Minister for Information and Broadcasting (1953–1955), writer-adviser to President Ayub Khan (1956–1958), chairman of the president's advisory council (1958–1965), head of the army's publicity section with the rank of major general, and briefly director general of public relations of the Pakistan Army; he was also made honorary chief of the Aiwan-e-Iqbal office in Lahore. {cite:wikipedia-hafeez-jullundhri-en} {cite:wikipedia-hafeez-jullundhri-ur}
+## Karier Puisi dan Resmi
+Dari tahun 1922 hingga 1929, ia mengedit buku dan majalah di beberapa kota hingga tiba di Lahore, di mana ia mendapat dukungan luas dari dunia sastra. Setelah pemisahan India pada tahun 1947, ia pindah ke Lahore. Pada Agustus 1947, Komite Lagu Kebangsaan didirikan dengan tujuh anggota, di mana ia adalah salah satu anggotanya. Ia menulis lirik lagu kebangsaan Azad Kashmir pada tahun 1948, kemudian teks lagu kebangsaan Pakistan memenangkan dari 723 puisi yang diterima pada tahun 1949, dan lagu ini diadopsi sebagai lagu kebangsaan pada tahun 1954. Di negara bagian baru tersebut, ia memegang posisi termasuk Direktur Propaganda (1948–1953), Penasihat Menteri Informasi dan Radio (1953–1955), Penasihat Presiden Ayub Khan (1956–1958), Ketua Dewan Penasihat Presiden (1958–1965), Kepala Departemen Media di Angkatan Darat Pakistan dengan pangkat Brigadir Jenderal, dan sempat menjadi Direktur Departemen Hubungan Masyarakat Angkatan Darat, serta diangkat sebagai kepala kehormatan Perpustakaan Iwan-e-Iqbal di Lahore. {cite:wikipedia-hafeez-jullundhri-en} {cite:wikipedia-hafeez-jullundhri-ur}
 
-## Works
-His first collection of poems, Naghma Zar, appeared in 1925, followed by Soz-o-Saaz (1932) and Talkhaba-e-Shireen (1933). His best-known work, the Shahnama-e-Islam, appeared in four volumes between 1928 and 1947; modelled on Ferdowsi's Shahnama, it is a versified history of Islam and biography of the Prophet Muhammad from his birth to the Battle of Badr. {cite:wikipedia-hafeez-jullundhri-en} {cite:wikipedia-hafeez-jullundhri-ur}
+## Karya
+Kumpulan puisi pertamanya, "Melodi Zar," terbit pada tahun 1925, diikuti oleh "Souzaz" (1932) dan "Talkhaba Shirin" (1933). Karya terkenalnya, "Shahnameh al-Islam," terbit dalam empat jilid (1928–1947) dengan gaya Shahnameh karya Ferdowsi, sebuah narasi puitis tentang sejarah Islam dan biografi Nabi Muhammad hingga Pertempuran Badr. {cite:wikipedia-hafeez-jullundhri-en} {cite:wikipedia-hafeez-jullundhri-ur}
 
-## Death and honours
-He died in Lahore on 21 December 1982. He was first buried in Model Town, Lahore, and was later moved to a tomb built for him by the Government of Pakistan near the Minar-e-Pakistan in Lahore. He received the Pride of Performance award in literature from the president of Pakistan in 1958, and the Hilal-i-Imtiaz. {cite:wikipedia-hafeez-jullundhri-en} {cite:wikipedia-hafeez-jullundhri-ur}
+## Kematian dan Penghargaan
+Ia meninggal di Lahore pada 21 Desember 1982. Ia pertama kali dimakamkan di kota model kota tersebut, kemudian dipindahkan ke mausoleum khusus dekat Menara Pakistan di Lahore. Ia menerima medali 'Pride of Performance' dalam bidang sastra dari Presiden Pakistan pada tahun 1958, dan medali 'Hilal-e-Imtiaz'. {cite:wikipedia-hafeez-jullundhri-en} {cite:wikipedia-hafeez-jullundhri-ur}
 
-## Sources
-- The defined source entities cited above, recorded in `data/source/`.
-- Revisions of this article must be dated, and must name the source that changed each fact.
+## Referensi
+- Entitas dari sumber yang didefinisikan di atas, terdaftar di `data/source/`.
+- Ulasan artikel ini harus diberi tanggal dan disebutkan sumber yang mengubah setiap insiden.

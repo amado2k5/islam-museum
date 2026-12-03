@@ -2,34 +2,29 @@
 id: person/abd-allah-ibn-abi-dawud-al-sijistani
 lang: en
 source_lang: ar
-translators: ["Claude Opus 5.5 (claude-opus-5-5)"]
-status:
-  review: published
-provenance:
-  generated_by: "Claude Code (OCR-harvest worker F)"
-  model: claude-opus-5-5
-  run: ocr-harvest-2026-11-04
-  source: "mizan-itidal-azimabadi-v2 pp. 42–43 (PDF); fihrist-ibn-al-nadim pp. 324–325; tarikh-khulafa-minhaj-1434 p. 595"
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/abd-allah-ibn-abi-dawud-al-sijistani.md}
 ---
 
 ## Summary
-Abu Bakr Abd Allah ibn Sulayman ibn al-Ash'ath al-Sijistani, son of the imam [[person/abu-dawud-al-sijistani|Abu Dawud]], author of the Sunan, is introduced by [[person/al-dhahabi|al-Dhahabi]] in [[work/mizan-al-itidal|Mizan al-I'tidal]] as "the trustworthy hafiz, author of works". {cite:mizan-itidal-azimabadi-v2 p. 42} He says he was one of the great hafizes and leading figures, that he was born in 230 AH, and that his father took him travelling, so that he met the great masters and heard Isa ibn Hammad, the companion of al-Layth ibn Sa'd, and men of his generation. {cite:mizan-itidal-azimabadi-v2 p. 43} [[person/ibn-al-nadim|Ibn al-Nadim]] counts him among the eminent hadith scholars and jurists, trustworthy, and gives his death as 316 AH. {cite:fihrist-ibn-al-nadim p. 324-325}
+Abu Bakr Abdullah ibn Sulayman ibn al-Ash'ath al-Sijistani, son of the Imam [[person/abu-dawud-al-sijistani|Abu Dawood]] The author of the Sunan, translates it [[person/al-dhahabi|Golden]] in [[work/mizan-al-itidal|balance of balance]] He said: Al-Hafiz is trustworthy, author of writings. {cite:mizan-itidal-azimabadi-v2 p. 42} He says he was among the great memorizers and prominent imams, and that he was born in the year 230 AH. His father took him and met the elders and heard from Isa ibn Hammad, the companion of al-Layth ibn Sa'd, and his class. {cite:mizan-itidal-azimabadi-v2 p. 43} and prepares it [[person/ibn-al-nadim|Ibn al-Nadim]] One of the prominent hadith scholars and jurists, trustworthy, and his death is mentioned as 316 AH. {cite:fihrist-ibn-al-nadim p. 324-325}
 
-## His memory
-Al-Dhahabi quotes [[person/al-khatib-al-baghdadi-ahmad|al-Khatib]]: the hafiz Abu Hashim al-Khallal said that Abu Bakr had a better memory than his father Abu Dawud. {cite:mizan-itidal-azimabadi-v2 p. 43} He relates from Abu Bakr ibn Shadhan that Ibn Abi Dawud went to Sijistan, where people asked him to narrate; he said he had no book with him, and dictated to them thirty thousand hadiths from memory; and he relates from Abu Ali al-Naysaburi a report of his narrating tens of thousands of hadiths from memory in Isfahan. {cite:mizan-itidal-azimabadi-v2 p. 43}
+## Save it
+Al-Dhahabi quotes [[person/al-khatib-al-baghdadi-ahmad|Al-Khatib]] The memorizer Abu Hashim al-Khallal said: Abu Bakr was more memorizing than his father Abu Dawood. {cite:mizan-itidal-azimabadi-v2 p. 43} It is narrated from Abu Bakr ibn Shadhan that Ibn Abi Dawud went to Sijistan and asked its people to tell them. He said: I do not have a book. He dictated to them thirty thousand hadiths from his memorization. He also narrates from Abu Ali al-Nisaburi the report of his hadith in Isfahan from his memorization of tens of thousands of hadiths. {cite:mizan-itidal-azimabadi-v2 p. 43}
 
-## His works
-Ibn al-Nadim attributes to him a Tafsir, which he composed when [[person/al-tabari|al-Tabari]] composed his, al-Masabih fi al-Hadith, al-Masahif, Nazm al-Qur'an, Fada'il al-Qur'an, Shari'at al-Tafsir, al-Nasikh wa-l-Mansukh and al-Ba'th wa-l-Nushur. {cite:fihrist-ibn-al-nadim p. 324-325}
+## His Works
+Ibn al-Nadim attributes the book "Tafsir," his work on what he did [[person/al-tabari|al-Tabari]] His book, as well as 'Al-Masabih fi al-Hadith', 'Al-Musha'ah', 'Nazm al-Qur'an', 'Fada'il al-Qur'an', 'Shari'at al-Tafsir', 'Al-Nasikh wa al-Mansukh', and 'Al-Ba'ath wa al-Nashur'. {cite:fihrist-ibn-al-nadim p. 324-325}
 
-## What was said of him
-Al-Dhahabi includes him in the Mizan in order to set out what was said against him and then answer it; the entry gives two positions among Sunni critics:
+## What was said about him
+Al-Dhahabi presents his biography in Al-Mizan to mention what he discussed and then refutes it. There are two opinions among Sunni critics:
 
 :::perspectives
-- **Sunni: a trustworthy, accepted hafiz (al-Dhahabi, al-Daraqutni, Ibn Adi)**: al-Daraqutni said: trustworthy, except that he often errs when speaking on hadith; Ibn Adi said: known for his pursuit of learning, most of what he wrote he wrote alongside his father, and he is accepted by the hadith scholars; al-Dhahabi calls him the trustworthy hafiz. {cite:mizan-itidal-azimabadi-v2 p. 42}
-- **Sunni: his father's word and those who followed it (Abu Dawud, Ibn Sa'id, Ibrahim al-Isbahani)**: Ibn Adi relates with his chain from Ali ibn al-Husayn ibn al-Junayd that he heard Abu Dawud say: my son Abd Allah is a liar, and that Ibn Sa'id said: what his father said about him is enough for us; he also relates that Ibrahim al-Isbahani called him a liar. {cite:mizan-itidal-azimabadi-v2 p. 42}
+- **Sunni: A trustworthy and accepted memorizer (Al-Dhahabi, Al-Daraqutni, Ibn Adi)**: Al-Daraqutni said: Trustworthy, but he often errs in speaking about hadith; Ibn 'Adi said: He is known for his scholarly knowledge, and most of what he wrote with his father is accepted, and he is accepted by the hadith scholars; Al-Dhahabi described him as a trustworthy memorizer. {cite:mizan-itidal-azimabadi-v2 p. 42}
+- **Sunni: The words of his father and those who followed him (Abu Dawood, Ibn Sa'id, Ibrahim Al-Asfahani)**: Ibn 'Adi narrated with his chain from Ali ibn Al-Husayn ibn Al-Junayd that he heard Abu Dawood say: My son Abdullah is a liar, and that Ibn Sa'id said: Enough of what his father said about him; and he narrated from Ibrahim Al-Isfahani that he lied to him. {cite:mizan-itidal-azimabadi-v2 p. 42}
 :::
 
-Al-Dhahabi relates that he was nearly executed in Isfahan over a report he narrated from al-Zuhri from Urwa concerning Ali — a report al-Dhahabi notes he did not give with a full chain, so that it is broken — and that Muhammad ibn Abd Allah ibn Hafs al-Hamadhani rescued him from Abu Layla, the governor of Isfahan. {cite:mizan-itidal-azimabadi-v2 p. 42} Ibn Adi relates that early on he was linked to some hostility towards Ali (nasb), so [[person/ali-ibn-al-furat|Ibn al-Furat]] banished him from Baghdad; then [[person/ali-ibn-isa|Ali ibn Isa]] brought him back, and he narrated and made known the merits of Ali; he is quoted as saying: I forgive everyone except whoever accuses me of hating Ali. {cite:mizan-itidal-azimabadi-v2 p. 42}
+Al-Dhahabi narrates that he was nearly killed in Isfahan because of a report he narrated from Al-Zuhri from Urwah regarding Ali. Al-Dhahabi saw the report as incomplete and did not have a chain of transmission, so Muhammad ibn Abdullah ibn Hafs al-Hamadhani saved him from the Emir of Isfahan, Abu Layla. {cite:mizan-itidal-azimabadi-v2 p. 42} Ibn 'Adi narrates that at the beginning of his affair he was attributed to something accusative, but he denied it [[person/ali-ibn-al-furat|Ibn al-Furat]] from Baghdad, then returned [[person/ali-ibn-isa|Ali bin Isa]] He spoke and revealed the virtues of Ali, and it is narrated from him that all people are in a state of dissolution except those who have accused me of hatred against Ali. {cite:mizan-itidal-azimabadi-v2 p. 42}
 
-## His quarrels with Ibn Sa'id and Ibn Jarir
-Al-Dhahabi says he was strong-willed, and that there was enmity between him and [[person/yahya-ibn-muhammad-ibn-saaid|Ibn Sa'id]] and Ibn Jarir. {cite:mizan-itidal-azimabadi-v2 p. 42} He and [[person/al-suyuti|al-Suyuti]] relate that the vizier Ali ibn Isa brought him and Ibn Sa'id together to reconcile them, in the presence of the judge Abu Umar; the vizier called him "a false shaykh", and he answered: the false shaykh is the one who lies about the Messenger of God; then he said he would never take anything from the vizier's hand, and when [[person/al-muqtadir-billah|al-Muqtadir]] heard of it he began weighing his stipend with his own hand and sending it on a platter by a servant. {cite:mizan-itidal-azimabadi-v2 p. 42-43} {cite:tarikh-khulafa-minhaj-1434 p. 595} Al-Dhahabi adds that Ibn Abi Dawud and his followers, who were very many, rose against Ibn Jarir and accused him of the innovation concerning the "utterance" (lafz) of the Qur'an, and that Ibn Jarir wrote a sound creed disowning what was said of him and was pained by it. {cite:mizan-itidal-azimabadi-v2 p. 43}
+## His rivalry with Ibn Sa'id and Ibn Jarir
+Al-Dhahabi says: He was strong-willed, and between him and [[person/yahya-ibn-muhammad-ibn-saaid|Ibn Sa'id]] Ibn Jarir explained what happened. {cite:mizan-itidal-azimabadi-v2 p. 42} And he and [[person/al-suyuti|Al-Suyuti]] that the vizier Ali ibn Isa brought him together with Ibn Sa'id to reconcile them in the presence of Judge Abu Umar. The vizier said to him: You are a false sheikh. He replied: The false sheikh who lies to the Messenger of God. Then he said he would never take anything from the vizier's hand, and he heard [[person/al-muqtadir-billah|Al-Muqtadir]] He began weighing his sustenance with his own hand and sending it on a plate by a servant. {cite:mizan-itidal-azimabadi-v2 p. 42-43} {cite:tarikh-khulafa-minhaj-1434 p. 595} Al-Dhahabi mentions that Ibn Abi Dawood and his companions, who were of great character, opposed Ibn Jarir and attributed him to the innovation of wording, and that Ibn Jarir wrote a good belief in which he denied what was said about him and was pained by it. {cite:mizan-itidal-azimabadi-v2 p. 43}

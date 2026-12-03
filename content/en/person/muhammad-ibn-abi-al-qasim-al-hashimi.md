@@ -2,12 +2,12 @@
 id: person/muhammad-ibn-abi-al-qasim-al-hashimi
 lang: en
 source_lang: ar
-translators: ["Claude Code, claude-fable-5-2, translation"]
-status: { review: draft }
-provenance: { generated_by: "Claude Code", model: claude-fable-5-2, run: microsd-books-b48, source: "حلية الأولياء ⁦(دار الكتب العلمية 1988)⁩ 10/135-136" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/muhammad-ibn-abi-al-qasim-al-hashimi.md}
 ---
-## Summary
-Muhammad ibn Abi al-Qasim al-Hashimi, their client, one of those intimate with God's remembrance and known for answered prayer; he came near a hundred years. [[person/abu-nuaym-al-asbahani-ahmad|Abu Nu'aym]] gives him notice 484 in the tenth volume of [[work/hilyat-al-awliya|Hilyat al-Awliya]], on page 135 and the start of page 136. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/135-136}
+## Ringkasan
+Muhammad ibn Abi al-Qasim al-Hashimi, para wali mereka, dan salah satu yang dekat dengan ingatan Tuhan, dikenal karena responsifnya terhadap doa; ia telah mendekati seratus tahun. [[person/abu-nuaym-al-asbahani-ahmad|Abu Ya]] Memberinya pemberitahuan nomor 484 di volume sepuluh [[work/hilyat-al-awliya|Al-Awliyah Halliyat]], pada halaman 135 dan di awal halaman 136. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/135-136}
 
-## His admonition to a tyrant
-Muhammad ibn Abi al-Qasim, who had come near a hundred years, related that he admonished a tyrant, who had him seized and his hands and feet cut off, and he was carried to his place of worship. His brothers came to blame him; he said: do not console me, but congratulate me on what God has brought me. Then he said: my God, I have come to the station of desires and I look at wonders. My God, You show affection with Your favours to the one who harms You; how much more is Your affection toward one who is harmed for You. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/135-136}
+## Peringatannya kepada tiran
+Muhammad ibn Abi al-Qasim, yang berusia hampir seratus tahun, menceritakan bahwa ia menegur seorang tiran dan memerintahkan tangan serta kakinya dipotong, sehingga ia dibawa untuk menyembahnya. Saudara-saudaranya datang untuk menegurnya; ia berkata: Janganlah menghibur aku, tetapi tunjukkan padaku apa yang telah Allah berikan kepadaku. Ia berkata: Ya Allahku, aku telah sampai ke tempat keinginan dan melihat keajaiban. Ya Allahku, kasih-Mu kepada mereka yang menyakiti Engkau telah terungkap; betapa lebih lagi kasih-Mu kepada mereka yang disakiti demi Engkau. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/135-136}

@@ -2,41 +2,42 @@
 id: person/amanullah-khan
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/amanullah-khan.md}
 ---
-## Summary
-Ghazi Amanullah Khan Barakzai (1 June 1892 – 26 April 1960) was Emir of Afghanistan from 1919 to 1926 and then King of Afghanistan from 1926 until his abdication in 1929. After the Third Anglo-Afghan War of 1919, Afghanistan relinquished its protected status and proclaimed independence, pursuing a foreign policy free of British influence. {cite:wikipedia-amanullah-khan-en}
+## Ringkasan
+Ghazi Amanullah Khan Barakzai (1 Juni 1892 – 26 April 1960) adalah Emir Afghanistan dari tahun 1919 hingga 1926, lalu menjadi Raja dari tahun 1926 hingga pengunduran dirinya pada tahun 1929. Setelah Perang Anglo-Afghanistan Ketiga pada tahun 1919, Afghanistan melepaskan status protektoratnya, menyatakan kemerdekaan, dan mengadopsi kebijakan luar negeri yang bebas dari pengaruh Inggris. {cite:wikipedia-amanullah-khan-en} {cite:wikipedia-amanullah-khan-ar}
 
-His rule was marked by dramatic political and social change, including an attempt to modernise Afghanistan along Western lines, which he did not fully achieve because of the uprising of Habibullah Kalakani and his followers. {cite:wikipedia-amanullah-khan-en}
+Pemerintahannya ditandai dengan perubahan politik dan sosial yang dramatis, termasuk upaya untuk memodernisasi Afghanistan di sepanjang Garis Barat, yang tidak selesai karena pemberontakan Habibullah Kalakani dan para pengikutnya. {cite:wikipedia-amanullah-khan-en}
 
-## Early years
-Amanullah was born on 1 June 1892 at Paghman, near Kabul, the favoured third son of Emir Habibullah Khan by his second wife, and was installed as governor of Kabul, in control of the army and the treasury. {cite:wikipedia-amanullah-khan-en} {cite:wikipedia-amanullah-khan-ar}
+## Masa Awal
+Amanullah lahir pada 1 Juni 1892 di Bagman dekat Kabul, putra ketiga yang disukai dari Pangeran Habibullah Khan dari istri keduanya, dan diangkat sebagai gubernur Kabul, mengendalikan tentara dan kas negara. {cite:wikipedia-amanullah-khan-en} {cite:wikipedia-amanullah-khan-ar}
 
-When his father was assassinated in February 1919, Amanullah seized control of the treasury at Kabul and staged a coup against his uncle Nasrullah, who had been proclaimed Emir at Jalalabad, and on 28 February 1919 proclaimed himself Emir. {cite:wikipedia-amanullah-khan-en}
+Ketika ayahnya dibunuh pada Februari 1919, ia mengambil alih kas Kabul dan menggulingkan pamannya Nasrullah, yang dinyatakan sebagai gubernur Jalalabad, serta menyatakan dirinya sebagai pangeran pada 28 Februari 1919. {cite:wikipedia-amanullah-khan-en}
 
-He then led a surprise attack on the British in India on 3 May 1919, opening the Third Anglo-Afghan War; an armistice towards the end of 1919 freed Afghanistan of British diplomatic influence. {cite:wikipedia-amanullah-khan-en}
+Kemudian, pada 3 Mei 1919, ia melancarkan serangan mendadak terhadap Inggris di India, membuka Perang Anglo-Afghan Ketiga; perang itu berakhir dengan gencatan senjata pada akhir 1919 yang membebaskan Afghanistan dari pengaruh diplomatik Inggris. {cite:wikipedia-amanullah-khan-en}
 
-## Reforms
-With the guidance of his father-in-law and foreign minister Mahmud Tarzi, Amanullah framed a modernist constitution incorporating equal rights and individual freedoms; the country's first constitution was ratified by 872 tribal elders and officials at a Loya Jirga in Jalalabad on 11 April 1922, and under it all citizens were entitled to equal rights and freedoms under Sharia law and government legislation. {cite:wikipedia-amanullah-khan-en}
+## Reformasinya
+Amanullah, di bawah bimbingan menantunya sekaligus menteri luar negeri Mahmoud Tarzi, merancang konstitusi modern yang didasarkan pada kesetaraan hak dan kebebasan individu; ia meratifikasi konstitusi pertama negara itu oleh 872 sheikh suku dan pejabat dalam Loya Jirga di Jalalabad pada 11 April 1922, sehingga memberikan hak dan kebebasan yang sama kepada semua warga negara berdasarkan hukum Syariah dan pemerintahan. {cite:wikipedia-amanullah-khan-en}
 
-He created cosmopolitan schools for boys and girls across the provinces, made primary education obligatory, and overturned traditions such as strict dress codes for women; his wife, Queen Soraya Tarzi, played a significant part in his policy towards women. {cite:wikipedia-amanullah-khan-en}
+Ia mendirikan sekolah modern untuk anak laki-laki dan perempuan di Amerika Serikat, mewajibkan pendidikan dasar, dan membalikkan tradisi lama seperti aturan berpakaian ketat bagi perempuan; istrinya, Ratu Thuraya Tarzi, memainkan peran besar dalam kebijakannya terhadap perempuan. {cite:wikipedia-amanullah-khan-en}
 
-The rapid modernisation created a backlash: after his European tour, his new policies — among them the abolition of the veil and the replacement of traditional Afghan dress with Western clothes — provoked Islamic conservatives and opponents led by Habibullah Kalakani to rise against his rule. {cite:wikipedia-amanullah-khan-en}
+Pembaruan cepat ini memicu reaksi: setelah tur Eropanya, kebijakan barunya—termasuk menghapus hijab dan mengganti pakaian tradisional Afghanistan dengan pakaian Barat—mendorong kaum konservatif dan tokoh oposisi yang dipimpin oleh Habibullah Kalakani untuk memberontak melawan pemerintahannya. {cite:wikipedia-amanullah-khan-en}
 
-## Visit to Europe
-In late 1927 Amanullah and Queen Soraya travelled to Europe, visiting Egypt, Italy (where they met King Victor Emmanuel III, Mussolini and Pope Pius XI), France, Belgium, Germany, Britain, Poland and finally Turkey, where on 20 May 1928 he met President Mustafa Kemal Atatürk in the first state visit by a foreign head of state to Turkey. {cite:wikipedia-amanullah-khan-en}
+## Tur Eropanya
+Pada akhir tahun 1927, Amanullah dan Ratu Thuraya melakukan perjalanan ke Eropa, mengunjungi Mesir dan Italia, di mana mereka bertemu dengan Raja Victor Emmanuel III, Mussolini, Paus Pius XI, kemudian Prancis, Belgia, Jerman, Inggris, Polandia, dan akhirnya Turki, di mana ia bertemu Presiden Mustafa Kemal Atatürk pada 20 Mei 1928, dalam kunjungan kenegaraan pertama seorang presiden asing ke Turki. {cite:wikipedia-amanullah-khan-en}
 
-## Civil war, abdication and exile
-Kalakani's forces took Kabul on 7 January 1929, and on 14 January 1929 Amanullah abdicated and went into temporary exile in British India, passing the monarchy to his half-brother Inayatullah, who surrendered the Arg four days later. {cite:wikipedia-amanullah-khan-en}
+## Perang Saudara dan Pengasingan
+Pasukan Kalkani menduduki Kabul pada 7 Januari 1929, dan Amanullah turun tahta pada 14 Januari 1929, serta sementara diasingkan ke India Britania, menyerahkan raja kepada saudara tirinya Inayatullah, yang menyerahkan Arg empat hari kemudian. {cite:wikipedia-amanullah-khan-en}
 
-From British India Amanullah went to Europe, where, after thirty years in exile, he died in Zurich, Switzerland, on 26 April 1960; his body was brought to Afghanistan and buried at Jalalabad near his father's tomb. Wikidata and the Arabic article's lead give 25 April 1960; this museum follows the English article's dating and records the variant in the data note. {cite:wikipedia-amanullah-khan-en} {cite:wikipedia-amanullah-khan-ar} {cite:wikidata-amanullah-khan}
+Dari India Britania, ia pindah ke Eropa, di mana ia meninggal tiga puluh tahun kemudian dalam pengasingan di Zurich, Swiss, pada 26 April 1960; jenazahnya dipindahkan ke Afghanistan dan dimakamkan di Jalalabad dekat makam ayahnya. Wikidata dan pengantar artikel berbahasa Arab bertanggal 25 April 1960; museum ini mengikuti tanggal artikel berbahasa Inggris dan mencatat alternatifnya dalam catatan kaki data. {cite:wikipedia-amanullah-khan-en} {cite:wikipedia-amanullah-khan-ar} {cite:wikidata-amanullah-khan}
 
-## Personal life
-Amanullah married Soraya Tarzi, daughter of Mahmud Tarzi, on 30 August 1913; she was his only wife, and they had ten children. This museum records the family only so far as understanding his reign requires. {cite:wikipedia-soraya-tarzi-en} {cite:wikipedia-amanullah-khan-en}
+## Kehidupan Keluarganya
+Amanullah Tarzi menikahi Thuraya Tarzi, putri Mahmoud Tarzi, pada 30 Agustus 1913; dia adalah satu-satunya istrinya, dan mereka memiliki sepuluh anak. Museum ini hanya mencatat hal-hal yang diperlukan untuk memahami zamannya. {cite:wikipedia-soraya-tarzi-en} {cite:wikipedia-amanullah-khan-en}
 
-## Faith record
-No article text names a school for him. The school appears only in structured data: Wikidata's religion values give Islam and Sunni Islam, and the Arabic article files him in a Sunni category — a filing, which never attests. His descent, his kingship and his constitution are family, office and state policy. Under the museum's two-source rule the record therefore stays unknown, with the structured attestations preserved in the data file. {cite:wikipedia-amanullah-khan-en} {cite:wikipedia-amanullah-khan-ar} {cite:wikidata-amanullah-khan}
+## Register Keyakinan
+Tidak ada teks yang disebut aliran pemikiran. Doktrin ini hanya muncul dalam data struktural: Wikidata menyediakan agama "Islam" dan "Islam Sunni," dan artikel Arab mengklasifikasikannya sebagai klasifikasi Muslim Sunni, tetapi klasifikasi tersebut tidak pernah dibuktikan. Adapun garis keturunan, kerajaan, dan konstitusinya, itu adalah keluarga, posisi, dan politik negara. Oleh karena itu, catatan tetap "tidak diketahui" menurut basis data eksportir museum, dengan sertifikat struktural disimpan dalam file data. {cite:wikipedia-amanullah-khan-en} {cite:wikipedia-amanullah-khan-ar} {cite:wikidata-amanullah-khan}
 
-## Sources
-- The defined source entities cited above, recorded in `data/source/`.
-- Revisions of this article must be dated, and must name the source that changed each fact.
+## Referensi
+- Entitas sumber yang disebutkan di atas, terdaftar di `data/source/`.
+- Revisi artikel ini harus diberi tanggal dan menyebutkan sumber yang mengubah setiap insiden.

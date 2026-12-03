@@ -2,10 +2,11 @@
 id: person/mutarrif-ibn-mazin-al-sanani
 lang: en
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/mutarrif-ibn-mazin-al-sanani.md}
 ---
-## Summary
-Abu Ayyub Mutarrif ibn Mazin al-Kinani — said to be al-Qaysi by clientage — the San'ani, qadi of San'a', transmitted from Ma'mar and Ibn Jurayj; al-Shafi'i and the people of Iraq transmitted from him. {cite:wafayat-ayan}
+## Ringkasan
+Abu Ayyub Mutarrif ibn Mazin al-Kinani — yang dikatakan sebagai al-Qaysi secara garis keturunan — al-San'ani, hakim Sana'a, yang diwariskan dari Muammar dan Ibn Jurayj; al-Shafi'i dan rakyat Irak dipindahkan darinya. {cite:wafayat-ayan}
 
-## The dispute over him
-Opinion differed on him: Yahya ibn Ma'in transmitted from him the verdict "liar"; al-Nasa'i said "not reliable"; Abu Hatim Muhammad ibn Hibban al-Busti said: the qadi of Yemen, who transmits from Ma'mar and Ibn Jurayj and from whom al-Shafi'i and the Iraqis transmitted — he used to relate what he had not heard; and Hajib ibn Sulayman said: he was qadi of San'a' and was a righteous man. {cite:wafayat-ayan}
+## Perselisihan tentang hal itu
+Pendapat lainnya: Yahya ibn Ma'in dikutip sebagai "pembohong"; An-Nisa berkata "tidak dapat dipercaya"; Abu Hatim Muhammad ibn Hibban al-Busti berkata: Hakim Yaman yang diturunkan dari Ma'mar dan Ibn Jurayj, dari siapa al-Shafi'i dan orang Irak menyampaikan — menceritakan apa yang belum didengarnya; Hajib ibn Sulayman berkata: Dia adalah hakim Sana'a dan orang benar. {cite:wafayat-ayan}

@@ -2,24 +2,25 @@
 id: person/kamil-pasha
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/kamil-pasha.md}
 ---
 
-# Mehmed Kâmil Pasha
+# Mohamed Kamel Pasha
 
 ## Summary
-Mehmed Kâmil Pasha (1833 – 14 November 1913), known as Kıbrıslı, "the Cypriot", and nicknamed "English Kâmil" for his Anglophilia, was an Ottoman statesman who served four times as Grand Vizier: 1885–1891 and briefly in 1895 under Abdul Hamid II, 1908–1909 in the first constitutional cabinet struggle with the Committee of Union and Progress, and 1912–1913 until Unionist officers forced his resignation at gunpoint. {cite:wikipedia-kamil-pasha-en}
+Mehmet Kamel Pasha (1833 – 14 November 1913), dikenal sebagai Siprus ('si Siprus'), dijuluki 'Kamel si Inggris' karena kecenderungannya terhadap Inggris, adalah seorang negarawan Ottoman yang memegang posisi tertinggi sebanyak empat kali: 1885–1891, singkat pada tahun 1895 selama masa pemerintahan Abdul Hamid II, 1908–1909 dalam konflik pemerintahan konstitusional pertama dengan Union and Progress Association, dan 1912–1913 hingga pejabat federal memaksanya mengundurkan diri dengan todongan senjata. {cite:wikipedia-kamil-pasha-en}
 
-His birth year is debated in the sources: both articles give 1833, but the Ankara doctoral thesis the English article cites for his early life is titled with the years 1832–1913, and Wikidata carries both years. His birthplace is Nicosia in the English article and the village of Gaziler in the Nicosia district in the Turkish article. {cite:wikipedia-kamil-pasha-en} {cite:wikipedia-kamil-pasha-tr} {cite:wikidata-kamil-pasha}
+Tahun kelahirannya diperdebatkan dalam sumber: kedua artikel tersebut mencantumkan 1833, tetapi disertasi doktoral di Ankara, yang artikel berbahasa Inggris berdasarkan latar belakangnya, berjudul 1832–1913, dan para Wikipedian membawa kedua tahun tersebut bersama-sama. Tempat kelahirannya adalah Nicosia dalam artikel bahasa Inggris, dan desa Gaziler di distrik Nicosia disebutkan dalam artikel Turki. {cite:wikipedia-kamil-pasha-en} {cite:wikipedia-kamil-pasha-tr} {cite:wikidata-kamil-pasha}
 
-## Early life and career
-He was born in Cyprus in 1833, a son of the artillery captain Salih Agha of Pyrogi, and educated on the island in Arabic, Persian, French and Greek before being taken to Egypt in 1845, where he studied at a madrasa turned military academy and entered the household of the Khedive Abbas I. His 1851 visit to London for the Great Exhibition began a lifelong admiration of Britain. From 1860 he served the Ottoman government for nineteen years in administrative posts across the empire — Eastern Rumelia, Herzegovina, Kosovo and his native Cyprus among them — before entering the cabinet. {cite:wikipedia-kamil-pasha-en}
+## Kehidupan dan Karier Awal
+Ia lahir di Siprus pada tahun 1833, putra kapten artileri Saleh Agha dari Perugi, dan belajar di Arabia, Persia, Prancis, dan Yunani sebelum dipindahkan ke Mesir pada tahun 1845, di mana ia belajar di sekolah agama yang kemudian diubah menjadi akademi militer dan masuk dinas Khedive Abbas I. Kunjungannya ke London dimulai pada tahun 1851 untuk menghadiri pameran besar yang mengagumi Inggris yang bertahan seumur hidup. Sejak tahun 1860, ia melayani pemerintahan Ottoman selama sembilan belas tahun dalam posisi administratif di seluruh negara bagian—termasuk Rumeli Timur, Herzegovina, Quswa, dan kampung halamannya di Siprus—sebelum bergabung dengan kementerian. {cite:wikipedia-kamil-pasha-en}
 
-## Four grand vizierates
-His first and longest ministry (25 September 1885 – 4 September 1891) was marked by rivalry with Mehmed Said Pasha and by attention to new schools; the Agricultural Bank was founded in this period. Recalled at the height of the Armenian crisis, his second ministry lasted only from 2 October to 7 November 1895, when his push to return responsible government to the Sublime Porte failed; he spent a decade as governor of Aydın. His third ministry (5 August 1908 – 14 February 1909) opened parliament under the restored constitution but broke with the CUP, which censured him in a vote of no confidence. {cite:wikipedia-kamil-pasha-en} {cite:wikipedia-kamil-pasha-tr}
+## Empat publikasinya
+Kabinet pertamanya dan terpanjang (25 September 1885 – 4 September 1891) dibedakan oleh persaingan dengan Muhammad Said Pasha dan fokusnya pada sekolah baru; Bank Pertanian didirikan pada periode ini. Ia dipanggil pada puncak krisis Armenia, tetapi kabinet keduanya hanya berlangsung dari 2 Oktober hingga 7 November 1895, ketika upayanya mengembalikan pemerintahan yang bertanggung jawab ke Sublime Porte gagal; ia mengakhiri masa jabatannya sebagai gubernur Aydın. Kabinet ketiganya (5 Agustus 1908 – 14 Februari 1909) membuka parlemen di bawah konstitusi yang dipulihkan tetapi tidak setuju dengan Majelis Persatuan dan Kemajuan, yang menghalanginya melalui mosi tidak percaya. {cite:wikipedia-kamil-pasha-en} {cite:wikipedia-kamil-pasha-tr}
 
-His fourth ministry began on 29 October 1912, in the First Balkan War, in hope that his British connections would win tolerable peace terms. When his government moved to accept severe terms, Unionist officers raided the Sublime Porte on 23 January 1913, shot the Minister of War, and forced Kâmil Pasha to resign at gunpoint. He died at Nicosia on 14 November 1913. {cite:wikipedia-kamil-pasha-en}
+Kementerian keempatnya dimulai pada 29 Oktober 1912, selama Perang Balkan Pertama, dengan harapan koneksi Inggrisnya akan membawa kemungkinan syarat damai. Ketika pemerintahannya menerima syarat keras, pejabat federal menyerbu Sublime Porte pada 23 Januari 1913, membunuh Menteri Perang, dan memaksa Kamel Pasha mengundurkan diri dengan ancaman senjata. Ia meninggal di Nicosia pada 14 November 1913. {cite:wikipedia-kamil-pasha-en}
 
 ## Sources
-- The defined source entities cited above, recorded in `data/source/`.
-- Revisions of this article must be dated, and must name the source that changed each fact.
+- Entitas sumber daya yang didefinisikan di atas, terdaftar di `data/source/`.
+- Revisi artikel ini harus diberi tanggal dan menyebutkan sumber yang mengubah setiap insiden.

@@ -2,17 +2,19 @@
 id: person/faisal-ii
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/faisal-ii.md}
 ---
 # Faisal II
 
-Faisal II (2 May 1935 – 14 July 1958) was the last king of Iraq. The only son of King Ghazi and Queen Aliya, he was born in Baghdad and acceded to the throne at the age of three, after his father was killed in a car crash in April 1939. {cite:wikipedia-faisal-ii-en} {cite:wikidata-faisal-ii}
+Faisal II (2 Mei 1935 – 14 Juli 1958) adalah raja terakhir Irak dari dinasti Hashemite. Ia lahir di Baghdad dan merupakan satu-satunya putra Raja Ghazi dan Ratu Alia, serta naik takhta pada usia tiga tahun setelah ayahnya meninggal dalam kecelakaan mobil pada tahun 1939. {cite:wikipedia-faisal-ii-ar} {cite:wikidata-faisal-ii}
 
-## Reign
-A regency under his uncle Prince Abd al-Ilah governed in his name while he was educated in Britain, at Harrow School alongside his cousin Hussein, the future king of Jordan. The regency ended with his majority and coronation on 2 May 1953. His reign unfolded against rising pan-Arab nationalism, economic inequality and growing communist organisation; the English article describes a reign marked by tolerance and co-existence with other faiths and branches of Islam, and by public works such as irrigation projects. In practice he relied on the counsel of the regent and of the veteran prime minister Nuri al-Said. {cite:wikipedia-faisal-ii-en} {cite:wikipedia-faisal-ii-ar}
+## Ratu
+Regency diperintah atas namanya di bawah kepemimpinan pamannya, Pangeran Abdul Ilah, saat ia menempuh pendidikan di Inggris di Harrow School bersama sepupunya Hussein, yang kemudian menjadi Raja Yordania. Regency berakhir dengan naik tahta dan penobatannya pada 2 Mei 1953. Pemerintahannya berlangsung di tengah meningkatnya nasionalisme Arab, ketimpangan ekonomi, dan penyebaran organisasi komunis, dengan mengandalkan nasihat wali veteran dan Perdana Menteri Nouri al-Said. Artikel berbahasa Inggris menggambarkan masa pemerintahannya sebagai masa pemerintahan toleransi, hidup berdampingan dengan agama dan sekte Islam lain, serta proyek perkotaan seperti proyek irigasi. {cite:wikipedia-faisal-ii-en} {cite:wikipedia-faisal-ii-ar}
 
-## Death and the end of the monarchy
-On 14 July 1958 an army coup led by Abdul-Karim Qasim and Abdul Salam Arif overthrew the monarchy. Faisal was killed at the Rihab Palace in Baghdad with members of his family, and the Iraqi Republic was proclaimed; his article names Muhammad Najib ar-Ruba'i, chairman of the Sovereignty Council, as the successor office-holder of the abolished monarchy. He was buried in the Iraqi Royal Cemetery in Baghdad. {cite:wikipedia-faisal-ii-en} {cite:wikipedia-faisal-ii-ar}
+## Kematiannya dan Akhir Monarki
+Pada 14 Juli 1958, kudeta militer yang dipimpin oleh Abdul Karim Qasim dan Abdul Salam Arif menggulingkan monarki. Faisal dibunuh di Istana Al-Rehab di Baghdad bersama anggota keluarganya, dan Republik Irak dideklarasikan; artikelnya menyebut Muhammad Najib al-Rubaie, Ketua Dewan Kedaulatan, sebagai penerus monarki ketika monarki dihapuskan. Ia dimakamkan di pemakaman kerajaan di Baghdad. {cite:wikipedia-faisal-ii-en} {cite:wikipedia-faisal-ii-ar}
 
 ## Religion
-His faith is recorded as unknown. The English article's infobox names his religion as Sunni Islam, citing a 2005 news article; Wikidata gives only Islam in general, and the Arabic article files him under "Iraqi Sunni Muslims" without naming a school in its text. One infobox and category filings do not meet the museum's two-source bar for naming a school. {cite:wikipedia-faisal-ii-en} {cite:wikidata-faisal-ii}
+Catat agamanya sebagai tidak diketahui. Infobox artikel berbahasa Inggris menamai agamanya Sunni Islam berdasarkan artikel berita tahun 2005, dan hanya menyediakan Wikidata tentang Islam secara umum. Artikel Arab mengklasifikasikannya sebagai "Muslim Sunni Irak" tanpa menyebutkan teksnya. Satu infobox dan kategori file tidak memenuhi ambang sumber independen yang diwajibkan museum untuk menyebutkan sebuah sekte.
+{cite:wikipedia-faisal-ii-en} {cite:wikidata-faisal-ii}

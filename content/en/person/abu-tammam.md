@@ -2,22 +2,30 @@
 id: person/abu-tammam
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
-provenance: { generated_by: "Claude Code subagent (prose-gaps verifier)", model: claude-sonnet-5-5, run: prose-gaps-vast-36, source: "al-Zirikli, al-A'lam, vol. 2 p. 165; Ibn al-Imad, Shadharat al-Dhahab, vol. 3 pp. 143-144" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/abu-tammam.md}
 ---
 ## Overview
-Abu Tammam al-Ta'i, a great poet. Al-Suyuti mentions his famous ode on al-Mu'tasim's conquest of Amorium in 223 AH. {cite:tarikh-khulafa-minhaj-1434 p.523}
+Abu Tammam al-Ta'i Habib ibn Aws, a great poet. Al-Suyuti mentions his famous poem in Fath al-Mu'tasim of Amorite in the year 223 AH. {cite:tarikh-khulafa-minhaj-1434 p.523}
 
-## The Amorium ode
-Al-Suyuti relates that when [[person/al-mutasim-abi-ishaq|al-Mu'tasim]] prepared, the astrologers judged to the caliph that the omen was unlucky and that he would be defeated, but the victory came beyond all expectation. One of the lines of Abu Tammam's ode on that conquest begins: "The sword is truer in its reports than books." {cite:tarikh-khulafa-minhaj-1434 p.523}
+## Amorite poem
+Al-Suyuti narrates that [[person/al-mutasim-abi-ishaq|Al-Mu'tasim]] When he prepared for the invasion, the astrologers ruled that the fortune teller was bad luck and would be broken, so his victory was something that was not feared. Abu Tammam wrote in this conquest his famous poem, which begins with "The sword is the truest news of books," and in its first verse, "It is the limit between seriousness and play." {cite:tarikh-khulafa-minhaj-1434 p.523}
 
-## His works
-Al-Mas'udi attributes to him the [[work/hamasa-abu-tammam|Hamasa]]. He says some people called it "the book of al-Khubayya". He also says that Abu Bakr al-Suli wrote a book on his reports and poetry. {cite:muruj-al-dhahab p.463} The museum's data link the Hamasa to him on the authority of {cite:wafayat-ayan}.
+## His Works
+Al-Mas'udi mentions that Abu Tammam authored a book he called "Al-Hamasah" ([[work/hamasa-abu-tammam|The enthusiasm of Abi Tammam]]), and that among the people there are those who call it 'the Book of Al-Khabiyyah,' and that he selected people's poetry in it and appeared after his death; and that Abu Bakr al-Sulli authored a book in which he collected the stories and poetry of Abu Tammam. {cite:muruj-al-dhahab p.463} The museum's data links 'enthusiasm' to it based on {cite:wafayat-ayan}.
 
-## In al-Zirikli and Ibn al-Imad
+## With Al-Zarkali and Ibn Al-Imad
 
-Al-Zirikli dates his life 188-231 AH (804-846 CE) and calls him the poet and man of letters, one of the princes of eloquence. He was born in Jasim, a village of the Hawran in Syria, travelled to Egypt, and was summoned to Baghdad by al-Mu'tasim, who rewarded him and placed him above the poets of his time, so that he stayed in Iraq. He then took the post-office (barid) of Mosul and died there before two years had passed. {cite:al-aalam vol. 2 p. 165}
+Al-Zarkali chronicles his life between 188 and 231 AH (804–846 AD), describing him as a poet and literary figure, one of the princes of eloquence. He was born in Jasim, a village in Hauran in Syria, and traveled to Egypt. Al-Mu'tasim brought him to Baghdad, granted him a license, and introduced him to the poets of his time, so he settled in Iraq. He then became the postman of Mosul, and he did not complete two years before he died there. {cite:al-aalam vol. 2 p. 165}
 
-He describes him as dark and tall, eloquent and sweet in speech, with a slight stammer, and as one who knew fourteen thousand rajaz poems of the Arabs by heart besides odes and fragments. He says his poetry has strength and richness of diction, and that opinion differs on his rank against al-Mutanabbi and al-Buhturi. Among the works he lists are Fuhul al-Shu'ara (in manuscript), the printed Diwan al-Hamasa, Mukhtar Ash'ar al-Qaba'il (smaller than the Hamasa), al-Wahshiyyat (the lesser Hamasa) and his Diwan; a book of the Naqa'id of Jarir and al-Akhtal is ascribed to him, but he thinks it may be al-Asma'i's, as al-Maymani holds. {cite:al-aalam vol. 2 p. 165}
+He describes him as tall, dark-skinned, eloquent, and sweet-spoken, with a slight mumbling tongue, and that he memorized fourteen thousand Arabic rhymes excluding poems and fragments, and that his poetry was strong and elegant, and that people differed in preferring him over Al-Mutanabbi and Al-Buhturi. Among his works are "Fuhul al-Shu'ara" in manuscript, "Diwan al-Hamasa" printed, "Mukhtar Ash'ar al-Qaba'il," which is smaller than Diwan al-Hamasa, "Al-Wahshiyat," the diwan of minor Hamasa, and "Diwan of His Poetry," and attributes to him the book "Opposites of Jarir and Al-Akhtal," and says it may belong to al-Asma'i, as al-Maymani sees it. {cite:al-aalam vol. 2 p. 165}
 
-Ibn al-Imad lists him among those who died in 231 AH as Abu Tammam al-Ta'i, Habib ibn Aws al-Hawrani, "foremost poet of the age", who died at the end of the year in middle age; the place, Mosul, is added by the editor from al-Dhahabi's al-'Ibar. {cite:shadharat-dhahab vol. 3 p. 143} He records that al-Sharif al-Radi, asked to compare Abu Tammam, al-Buhturi and al-Mutanabbi, said that Abu Tammam is a preacher at the pulpit, al-Buhturi a describer of the fawn, and al-Mutanabbi a commander of an army. {cite:shadharat-dhahab vol. 3 pp. 143-144}
+Ibn al-Imad mentions him in the year 231 AH as Abu Tammam al-Ta'i Habib ibn Aws al-Hurani, 'the foremost poets of the era,' and says he died at the end of the year in Mosul as an old man (al-Mosul was mentioned as an addition from al-Muhaqqiq taken from al-Dhahabi's 'Al-Ibar'). {cite:shadharat-dhahab vol. 3 p. 143} It is narrated that Sharif al-Radi was asked about Abu Tammam, Al-Buhturi, and Al-Mutanabbi, and he said: "As for Abu Tammam, he is a pulpit preacher, as for Al-Buhturi as a jurist and a Jawdhar, and as for Al-Mutanabbi, he is a military commander." {cite:shadharat-dhahab vol. 3 pp. 143-144}
+
+## With Al-Zarkali and Ibn Al-Imad
+
+Al-Zarkali chronicles his life between 188 and 231 AH (804–846 AD), describing him as a poet and literary figure, one of the princes of eloquence. He was born in Jasim, a village in Hauran in Syria, and traveled to Egypt. Al-Mu'tasim brought him to Baghdad, granted him a license, and introduced him to the poets of his time, so he settled in Iraq. He then became the postman of Mosul, and he did not complete two years before he died there. {cite:al-aalam vol. 2 p. 165}
+
+He describes him as tall, dark-skinned, eloquent, and sweet-spoken, with a slight mumbling tongue, and that he memorized fourteen thousand Arabic rhymes excluding poems and fragments, and that his poetry was strong and elegant, and that people differed in preferring him over Al-Mutanabbi and Al-Buhturi. Among his works are "Fuhul al-Shu'ara" in manuscript, "Diwan al-Hamasa" printed, "Mukhtar Ash'ar al-Qaba'il," which is smaller than Diwan al-Hamasa, "Al-Wahshiyat," the diwan of minor Hamasa, and "Diwan of His Poetry," and attributes to him the book "Opposites of Jarir and Al-Akhtal," and says it may belong to al-Asma'i, as al-Maymani sees it. {cite:al-aalam vol. 2 p. 165}
+
+Ibn al-Imad mentions him in the year 231 AH as Abu Tammam al-Ta'i Habib ibn Aws al-Hurani, 'the foremost poets of the era,' and says he died at the end of the year in Mosul as an old man (al-Mosul was mentioned as an addition from al-Muhaqqiq taken from al-Dhahabi's 'Al-Ibar'). {cite:shadharat-dhahab vol. 3 p. 143} It is narrated that Sharif al-Radi was asked about Abu Tammam, Al-Buhturi, and Al-Mutanabbi, and he said: "As for Abu Tammam, he is a pulpit preacher, as for Al-Buhturi as a jurist and a Jawdhar, and as for Al-Mutanabbi, he is a military commander." {cite:shadharat-dhahab vol. 3 pp. 143-144}

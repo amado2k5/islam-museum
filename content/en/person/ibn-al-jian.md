@@ -2,13 +2,14 @@
 id: person/ibn-al-jian
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibn-al-jian.md}
 ---
 ## Overview
-Shihab al-Din Ahmad ibn Yahya ibn Shakir ibn Abd al-Ghani Ibn al-Ji'an is recorded by Ibn al-Imad among those who died in 889 AH; he says he died in Sha'ban at the age of forty {cite:shadharat-dhahab vol. 9 p. 522}.
+Ibn al-Imad Shihab al-Din Ahmad ibn Yahya ibn Shakir ibn Abd al-Ghani ibn al-Jay'an termasuk di antara mereka yang meninggal pada tahun 889 H. Ia mengatakan bahwa ia meninggal di Sha'ban pada usia sekitar empat puluh tahun {cite:shadharat-dhahab vol. 9 p. 522}.
 
-## What Ibn al-Imad records
-Ibn al-Imad gives nothing beyond the name, the date of death and the age, so the notice names no occupation, teachers or place of death {cite:shadharat-dhahab vol. 9 p. 522}. A birth around 849 AH is a derived calculation from the age given.
+## Apa yang dicatat Ibn Al-Imad
+Ibn al-Imad tidak menyebutkan apa pun kecuali nama, tanggal kematian, dan usia, sehingga pemberitahuan tersebut tidak menyebutkan profesi, guru, atau tempat kematian {cite:shadharat-dhahab vol. 9 p. 522}. Kelahiran sekitar tahun 849 AH dihitung berdasarkan usia yang disebutkan.
 
-## The editor's note
-The editor of the printed edition points in a footnote to his entry in al-Sakhawi's al-Daw' al-Lami (volume 11, page 3), to al-Dhayl al-tamm, and to Bada'i al-zuhur {cite:shadharat-dhahab vol. 9 p. 522}.
+## Catatan Editor
+Editor edisi cetak mencatat di pinggir bagian entrinya dalam buku Al-Sakhawi, Al-Da'i Al-Lam'i (Volume 11, halaman 3), Al-Dhayl Al-Tam, dan Badai Al-Zahra {cite:shadharat-dhahab vol. 9 p. 522}.

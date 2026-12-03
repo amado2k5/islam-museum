@@ -2,12 +2,13 @@
 id: person/al-musayyab-ibn-zuhayr
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-musayyab-ibn-zuhayr.md}
 ---
 ## Overview
-Al-Musayyab ibn Zuhayr al-Dabbi, one of the commanders of the Abbasid al-Mansur. {cite:muruj-al-dhahab p.286-287}
+Al-Musayyib bin Zuhair Al-Dubai, salah satu pemimpin Abbasiyah dari Al-Mansur. {cite:muruj-al-dhahab p.286-287}
 
-## His stand with al-Mansur
-Al-Mas'udi says that he was sent out with the provisions on the day Muhammad ibn Abd Allah rose. {cite:muruj-al-dhahab p.286-287}
+## Sebuah perjuangan dengan Al-Mansour
+Al-Mas'udi mengatakan ia mengirim bekal pada hari pemberontakan Muhammad ibn Abdullah. {cite:muruj-al-dhahab p.286-287}
 
-He relates that al-Mansur said: "I have not seen anyone more sincerely advising than al-Hajjaj to the Marwanids." Al-Musayyab stood up and said that al-Hajjaj had not preceded them in any matter from which they had lagged behind, and that al-Mansur had ordered them to kill the children of their prophet and they had obeyed him; he asked whether they had advised him or not. Al-Mansur said to him: "Sit down, may you never sit." {cite:muruj-al-dhahab p.286-287}
+Ceritakan bahwa Al-Mansur berkata: "Aku belum pernah melihat siapa pun dengan tulus menasihati batu-batu dari Al-Hajjaj kepada Marwani." Al-Musayyib berdiri dan berkata bahwa Al-Hajjaj tidak mendahului mereka dalam hal yang mereka tunda, dan Al-Mansur telah memerintahkan mereka untuk membunuh anak-anak Nabi mereka dan mereka mematuhinya; ia bertanya apakah mereka menasihati mereka atau tidak. Al-Mansur berkata kepadanya: "Duduklah, dan duduklah selamanya." {cite:muruj-al-dhahab p.286-287}

@@ -2,16 +2,17 @@
 id: person/hasrat-jaipuri
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/hasrat-jaipuri.md}
 ---
-## Summary
-Hasrat Jaipuri (15 April 1922 – 17 September 1999) was an Indian poet and Hindi-film lyricist. Born Iqbal Husain in Jaipur, he wrote in Hindi and Urdu, and with Shailendra formed the lyricist pair of Raj Kapoor's films, composing for the music directors Shankar–Jaikishan. He won the Filmfare Award for Best Lyricist twice, in 1966 and 1972. {cite:wikipedia-hasrat-jaipuri-en} {cite:wikipedia-hasrat-jaipuri-ur} {cite:wikidata-hasrat-jaipuri}
+## Ringkasan
+Jaipuri (15 April 1922 – 17 September 1999) adalah seorang penyair dan penulis lagu India dalam perfilman India. Ia lahir di Jaipur dengan nama Iqbal Hussain, menulis dalam bahasa Hindi dan Urdu, membentuk duo penulis lagu dengan penyair Shailendra dalam film-film Raj Kapoor, dan memenangkan Penghargaan Filmfare untuk Penulis Lagu Terbaik dua kali, yaitu pada tahun 1966 dan 1972. {cite:wikipedia-hasrat-jaipuri-en} {cite:wikipedia-hasrat-jaipuri-ur} {cite:wikidata-hasrat-jaipuri}
 
-## Early life
-He was born in Jaipur, where he studied English to middle level and then received his education in Urdu and Persian from his maternal grandfather, the poet Fida Husain "Fida". He began writing verse at about twenty. In later interviews he recalled writing a love poem for a neighbour named Radha — the poem Raj Kapoor later used in Sangam (1964) — and saying of it that love knows no religion, and that a Muslim boy need not fall in love only with a Muslim girl. {cite:wikipedia-hasrat-jaipuri-en}
+## Masa kecilnya
+Ia lahir di Jaipur, belajar bahasa Inggris hingga tingkat menengah, kemudian menerima pendidikan dalam bahasa Urdu dan Persia dari kakek dari pihak ibu, penyair Fida Hussain 'Fida'. Ia mulai menulis puisi pada usia sekitar dua puluh tahun, dan dalam wawancara-wawancara berikutnya, ia menceritakan bahwa ia menulis puisi cinta untuk tetangganya Radha — puisi yang digunakan Raj Kapoor dalam film 'Sangam' (1964) — tentang yang ia katakan bahwa cinta tidak mengenal agama, dan bahwa anak laki-laki Muslim tidak harus hanya mencintai seorang gadis Muslim. {cite:wikipedia-hasrat-jaipuri-en}
 
 ## Career
-In 1940 he came to Bombay and worked as a bus conductor at eleven rupees a month while taking part in mushairas, where Prithviraj Kapoor noticed him and recommended him to his son Raj Kapoor. His first recorded song was "Jiya Beqaraar Hai" for Barsaat (1949). Alongside Shailendra he wrote the lyrics for all Raj Kapoor films until 1971; after a long gap Kapoor called him back for Ram Teri Ganga Maili (1985) and three songs of Henna (1991). He also wrote the screenplay of Hulchul (1951), published collections of his poetry including Abshaar-e-Ghazal, and received the Josh Malihabadi Award and an honorary doctorate from the World University Round Table. His last film as a lyricist was Hatya: The Murder (2004). {cite:wikipedia-hasrat-jaipuri-en}
+Ia datang ke Bombay pada tahun 1940 dan bekerja sebagai kolektor di bus dengan gaji bulanan sebelas rupee, serta ikut serta dalam malam puisi hingga Prithviraj Kapoor memperhatikannya dan direkomendasikan oleh putranya Raj Kapoor. Lagu rekaman pertamanya adalah 'Jaya Bikar Hai' dalam film 'Parsaat' (1949). Ia ikut menulis lagu untuk semua film Raj Kapoor hingga tahun 1971, kemudian Kapoor menghidupkannya kembali setelah absen lama dalam 'Ram Teri Ganga Maeli' (1985) dan tiga lagu dalam 'Heena' (1991). Ia juga menulis skenario untuk film 'Hulchul' (1951), menerbitkan kumpulan puisi termasuk 'Abshar Al-Ghazal', dan menerima Penghargaan Josh Malihabadi serta gelar doktor kehormatan. Karya terakhirnya adalah sebagai penulis lagu dalam film 'Hatia: The Killing' (2004). {cite:wikipedia-hasrat-jaipuri-en}
 
-## Personal life and death
-On his wife's advice he invested his earnings in rental property, which left him financially secure and free to work as a lyricist. He died in Mumbai on 17 September 1999 and was survived by two sons and a daughter. {cite:wikipedia-hasrat-jaipuri-en} {cite:wikidata-hasrat-jaipuri}
+## Kehidupan pribadi dan kematian
+Ia menginvestasikan keuntungannya, atas saran istrinya, ke properti sewa, menstabilkan kondisi keuangannya, dan mendedikasikan dirinya pada penulisan lagu. Ia meninggal di Mumbai pada 17 September 1999, dan meninggalkan dua putra serta seorang putri. {cite:wikipedia-hasrat-jaipuri-en} {cite:wikidata-hasrat-jaipuri}

@@ -2,21 +2,15 @@
 id: person/muhammad-quli-qutb-shah
 lang: en
 source_lang: ar
-translators: ["Claude Code (OCR-harvest worker I), claude-opus-5-5"]
-status:
-  review: published
-provenance:
-  generated_by: "Claude Code (OCR-harvest worker I)"
-  model: claude-opus-5-5
-  run: ocr-harvest-2026-11-04
-  source: "source/zebrowski-deccani-painting-1983 scan pp. 155, 174"
-  translator_of: content/ar/person/muhammad-quli-qutb-shah.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/muhammad-quli-qutb-shah.md}
 ---
-## Summary
-Deccani tradition, as Mark Zebrowski reports, holds that Muhammad Quli Qutb Shah (r. 1580–1612) was as passionate a patron as his contemporary [[person/ibrahim-adil-shah-ii|Ibrahim Adil Shah II]]. Few paintings of his reign survive, but they are extraordinarily fine, most of them in a lavish copy of his own Urdu poetry, the [[object/kulliyat-muhammad-quli-salar-jang|Kulliyat]] in the Salar Jang Museum, Hyderabad. The author holds that the quality of his poetry makes him India's first great Urdu poet and one of the finest in the early Deccani idiom. {cite:zebrowski-deccani-painting-1983 p. 155}
+## Ringkasan
+Narasi Deccani, seperti yang dilaporkan oleh Mark Zabrowski, menyatakan bahwa Muhammad Quli Qutb Shah (memerintah 1580–1612 M) sangat bersemangat untuk mendukung seni seperti para sezamannya [[person/ibrahim-adil-shah-ii|Ibrahim Adel Shah II]]. Hanya beberapa gambar dari zamannya yang tersisa, tetapi sangat indah dan halus, sebagian besar dalam versi mewah puisi Urdu-nya, [[object/kulliyat-muhammad-quli-salar-jang|"Perguruan Tinggi"]] Di Museum Salar Jung di Hyderabad. Penulis percaya bahwa kualitas puisinya menjadikannya penyair Urdu besar pertama di India dan salah satu yang terbaik dalam penulisan Urdu Deccan awal. {cite:zebrowski-deccani-painting-1983 p. 155}
 
 ## Hyderabad
-A connoisseur of architecture, he founded [[place/hyderabad-deccan|Hyderabad]] in 1591 and moved his capital there, ten kilometres from crowded Golconda fort; the city had a gridiron plan with great squares and monuments such as the Charminar, a huge triumphal arch, and the Char Kaman, four colossal gateways round a central plaza; later came mosques, caravanserais, irrigated gardens, orderly rows of shops, a medical college and a hospital that still stands. {cite:zebrowski-deccani-painting-1983 p. 155}
+Ia adalah ahli arsitektur, sehingga ia mendirikan kota [[place/hyderabad-deccan|Hyderabad]] Pada tahun 1591 M, ia memindahkan ibu kotanya ke sana sekitar sepuluh kilometer dari Benteng Golconda yang padat. Benteng ini dibangun dengan tata letak grid dengan alun-alun besar dan monumen termasuk Charminar, Gerbang Besar, dan Charkman, dengan empat gerbang besar mengelilingi alun-alun pusat; kemudian ia membangun masjid, khana, taman irigasi, deretan toko teratur, sekolah kedokteran, dan rumah sakit yang masih berdiri hingga kini. {cite:zebrowski-deccani-painting-1983 p. 155}
 
-## In literature and painting
-The long Deccani Urdu poem [[work/qutb-mushtari|Qutb Mushtari]] by [[person/wajhi|Wajhi]], composed in 1609–10, makes the sultan himself its hero. {cite:zebrowski-deccani-painting-1983 p. 155} Posthumous portraits include a Deccani one in white muslin edged with gold and a Mughal one by [[person/hashim-painter|Hashim]] inscribed in Jahangir's hand "a good likeness of Sultan Muhammad Qutb al-Mulk"; the author notes how hard it is to tell portraits of Muhammad Quli from those of his successor Muhammad. {cite:zebrowski-deccani-painting-1983 p. 174}
+## Dalam sastra dan fotografi
+Sebuah epik ditulis untuknya pada tahun 1609–1610 M [[work/qutb-mushtari|"Jupiter Hub"]] Ke [[person/wajhi|Wajahku]], pahlawannya adalah Sultan itu sendiri. {cite:zebrowski-deccani-painting-1983 p. 155} Di antara foto-foto anumerta karyanya adalah lukisan Deccan akhir dengan gaun putih yang dihiasi emas, dan potret Mongol [[person/hashim-painter|Hashim]] Dalam aksara Jahangir, lukisan ini berjudul "Potret Indah Sultan Muhammad Qutb al-Mulk"; penulis mencatat kesulitan membedakan antara gambar Muhammad Quli dan gambar penerusnya Muhammad. {cite:zebrowski-deccani-painting-1983 p. 174}

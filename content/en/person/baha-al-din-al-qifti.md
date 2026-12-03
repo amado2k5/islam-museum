@@ -2,10 +2,11 @@
 id: person/baha-al-din-al-qifti
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/baha-al-din-al-qifti.md}
 ---
-## Summary
-Baha' al-Din al-Qifti the qadi; he studied fiqh under al-Majd al-Qushayri and usul under al-Shams al-Isfahani at Qus, and met 'Izz al-Din Ibn 'Abd al-Salam and al-Zaki al-Mundhiri at Cairo. {cite:shadharat-dhahab p. 768-769}
+## Ringkasan
+Baha' al-Din al-Qadi al-Qadir; ia mempelajari hukum di bawah bimbingan al-Majd al-Qushayri dan al-'Usl di bawah al-Shams al-Isfahani di al-Qas, serta bertemu dengan Izz al-Din ibn Abd al-Salam dan al-Zaki al-Mandari di Kairo. {cite:shadharat-dhahab p. 768-769}
 
-## His judgeship
-He held the judgeship of Isna and the teaching of its Mu'izziyya — Isna being, per the source, packed with Rafida — and stood for the Sunna until the Rafida resolved to kill him; God shielded him. Taqi al-Din Ibn Daqiq al-'Id was among those who profited by him; he wrote many books, his time divided between recitation, teaching and composition. {cite:shadharat-dhahab p. 768-769}
+## Kebijaksanaan
+Ia mempraktikkan kebijaksanaan al-Isna dan ajaran Mu'izziyah — menurut sumbernya, al-Isna penuh dengan al-Rafidah — dan berdiri teguh pada Sunnah hingga al-Rafidah memutuskan untuk membunuhnya; Allah melindunginya. Taqi al-Din ibn Duqqaq al-'Id termasuk di antara mereka yang mendapat manfaat darinya; ia menulis banyak buku, dan waktunya terbagi antara pembacaan, pengajaran, dan penulisan. {cite:shadharat-dhahab p. 768-769}

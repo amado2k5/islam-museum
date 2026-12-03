@@ -2,7 +2,8 @@
 id: person/al-tiflisi-jamal-al-din-abu-al-fadl-habash
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-tiflisi-jamal-al-din-abu-al-fadl-habash.md}
 ---
-## Overview
-Jamal al-Din Abu al-Fadl Habash ibn Ibrahim al-Tiflisi, a physician, astrologer, philologist and man of letters from Tiflis. He lived in the days of the Seljuks and served them in medicine and astronomy. Most of his works are in Persian. He died in 629 AH (1231 CE). {cite:mawsuat-a3lam-ulama-adaba p.527}
+## Ringkasan
+Jamal al-Din Abu al-Fadl Habish ibn Ibrahim al-Tiflisi, seorang dokter, astrolog, ahli bahasa, dan tokoh sastra dari Tbilisi. Ia hidup pada era Seljuk dan melayani mereka dalam bidang kedokteran dan astronomi. Sebagian besar karyanya dalam bahasa Persia. Ia meninggal pada tahun 629 H (1231 M). {cite:mawsuat-a3lam-ulama-adaba p.527}

@@ -2,26 +2,27 @@
 id: person/mohammed-shahabuddin
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/mohammed-shahabuddin.md}
 ---
 ## Summary
-Mohammed Shahabuddin (born 10 December 1949), also known by his nickname Chuppu, is a Bangladeshi politician, former jurist and journalist who served as president of Bangladesh from 24 April 2023 until he stepped down on 24 July 2026 citing ill health. He is the only president to have administered the oath of office to three successive governments. {cite:wikipedia-mohammed-shahabuddin-en} {cite:wikipedia-mohammed-shahabuddin-fr}
+Muhammad Shahabuddin (lahir 10 Desember 1949), dikenal dengan julukannya 'Chobo,' adalah seorang politikus, mantan hakim, dan jurnalis Bangladesh. Ia menjabat sebagai Presiden Bangladesh dari 24 April 2023 hingga mengundurkan diri pada 24 Juli 2026 karena alasan kesehatan. Ia adalah satu-satunya presiden yang selama masa jabatannya tiga pemerintahan berturut-turut mengucapkan sumpah jabatan. {cite:wikipedia-mohammed-shahabuddin-en} {cite:wikipedia-mohammed-shahabuddin-fr}
 
-## Early life and education
-Shahabuddin was born in the Jubilee Tank area of Shivrampur, Pabna District, in what was then East Bengal, Dominion of Pakistan, to Sharfuddin Ansari and Khairunnessa. He passed his school and college examinations at Pabna, took a master's degree in psychology from the University of Rajshahi in 1974 and an LL.B. from Shahid Aminuddin Law College in 1975. {cite:wikipedia-mohammed-shahabuddin-en}
+## Kehidupan Awal dan Pendidikan
+Shahabuddin lahir di daerah Jubilee Tank, Shiframbore, distrik Babna, yang saat itu merupakan Bengal Timur dalam wilayah Dominion Pakistan, dari ayahnya Sharafuddin Ansari dan ibunya Khair al-Nisa. Ia menyelesaikan pendidikan dasar dan universitas di Babna, meraih gelar master psikologi dari Rajshahi University pada tahun 1974 dan gelar hukum dari Shaheed Aminuddin College of Law pada tahun 1975. {cite:wikipedia-mohammed-shahabuddin-en}
 
-## Career before the presidency
-A student leader of the Awami League's student and youth wings in Pabna in the late 1960s, he fought in the Liberation War and was imprisoned for three years after the assassination of Sheikh Mujibur Rahman in 1975. He worked as a journalist for the Daily Banglar Bani from 1980 to 1982, then joined the judicial cadre of the Bangladesh Civil Service, rising to district and sessions judge; he served as general secretary of the Bangladesh Judicial Service Association in 1995 and 1996. From 2011 to 2016 he was a commissioner of the Anti-Corruption Commission, and from 2017 to 2023 an independent director of Islami Bank Bangladesh Limited. {cite:wikipedia-mohammed-shahabuddin-en}
+## Perjalanan menuju kepresidenan
+Shihabuddin adalah pemimpin mahasiswa di sayap mahasiswa dan pemuda Awami League di Babna pada akhir 1960-an, bertempur dalam perang kemerdekaan, dan dipenjara selama tiga tahun setelah pembunuhan Sheikh Mujibur Rahman pada 1975. Ia bekerja sebagai jurnalis untuk surat kabar harian Banglar Bani dari 1980 hingga 1982, kemudian bergabung dengan peradilan di layanan sipil Bangladesh hingga menjadi hakim distrik dan sidang, dan terpilih sebagai Sekretaris Jenderal Bangladesh Judicial Service Association pada 1995 dan 1996. Ia menjabat sebagai komisaris di Komisi Anti-Korupsi dari 2011 hingga 2016 dan sebagai direktur independen di Bangladesh Islamic Bank dari 2017 hingga 2023. {cite:wikipedia-mohammed-shahabuddin-en}
 
-## Presidency
-Nominated by the Awami League, Shahabuddin was the only candidate in the 2023 presidential election and was sworn in on 24 April 2023. After the Non-cooperation movement forced Prime Minister Sheikh Hasina's resignation on 5 August 2024, he dissolved parliament, ordered the release of Khaleda Zia from house arrest, and on 8 August swore in Muhammad Yunus as chief adviser of an interim government; a public dispute followed over whether he had ever received Hasina's resignation letter, which he first described as undocumented and later called a settled matter. He administered the oath to Tarique Rahman's cabinet on 17 February 2026 after the thirteenth general election. {cite:wikipedia-mohammed-shahabuddin-en}
+## Kepresidenan
+Ia dinominasikan oleh Awami League dan menjadi satu-satunya kandidat dalam pemilihan presiden 2023, mengucapkan sumpah pada 24 April 2023. Setelah Gerakan Non-Kerjasama memaksa Perdana Menteri Sheikha Hasina mengundurkan diri pada 5 Agustus 2024, parlemen dibubarkan dan memerintahkan pembebasan Khaleda Dia dari tahanan rumah. Selama masa jabatannya, pemerintahan sementara Mohamed Younes dilantik pada 8 Agustus; kemudian terjadi perdebatan publik mengenai apakah ia bahkan menerima surat pengunduran diri Hasina, awalnya menyebutnya sebagai surat pengunduran diri yang tidak berdokumen olehnya dan kemudian mengatakan masalah tersebut telah diselesaikan. Pada 17 Februari 2026, pemerintahan Tarik Rahman mengucapkan sumpah di hadapannya setelah pemilihan umum ketiga belas. {cite:wikipedia-mohammed-shahabuddin-en}
 
-## Resignation
-In July 2026, intelligence-agency reports, which Shahabuddin rejected as false, alleged backchannel contacts with the exiled former prime minister during a medical trip to London. On 24 July 2026, under mounting political pressure, he stepped down, citing incapacitation from autonomic neuropathy, heart disease and diabetes; the Speaker, Hafiz Uddin Ahmad, assumed the duties of acting president, and Mirza Fakhrul Islam Alamgir was subsequently elected to the office. These events are reported as the article recounts them, with the contested allegations attributed. {cite:wikipedia-mohammed-shahabuddin-en} {cite:wikipedia-mohammed-shahabuddin-fr}
+## Pengunduran diri
+Pada Juli 2026, laporan intelijen — yang dibantah dan digambarkan palsu oleh Shihabuddin — mengklaim ia memiliki kontak latar belakang dengan perdana menteri yang digulingkan di pengasingan selama perjalanan medis ke London. Pada 24 Juli 2026, di bawah tekanan politik yang meningkat, ia mengundurkan diri dengan alasan disabilitas akibat gangguan neurologis otonom, penyakit jantung, dan diabetes; Ketua DPR Hafizuddin Ahmed mengambil alih tugas presiden sementara, dan Mirza Fakhrul Islam Alamkir kemudian terpilih ke posisi tersebut. Peristiwa-peristiwa ini diceritakan seperti yang diceritakan dalam artikel, yang mengaitkan tuduhan yang diperdebatkan kepada pemiliknya. {cite:wikipedia-mohammed-shahabuddin-en} {cite:wikipedia-mohammed-shahabuddin-fr}
 
 ## Personal life
-Shahabuddin has been married since 1972 to Rebecca Sultana, a former joint secretary of the government of Bangladesh; they have one son, Arshad Adnan. A park in Pabna was named in his honour in 2020. {cite:wikipedia-mohammed-shahabuddin-en}
+Shihabuddin telah menikah sejak tahun 1972 dengan Rebecca Sultana, mantan sekretaris bersama di pemerintahan Bangladesh, dan mereka memiliki seorang putra, Arshad Adnan. Sebuah taman di pintu kami dinamai menurut namanya pada tahun 2020. {cite:wikipedia-mohammed-shahabuddin-en}
 
 ## Sources
-- The defined source entities cited above, recorded in `data/source/`.
-- Revisions of this article must be dated, and must name the source that changed each fact.
+- Entitas dari sumber yang disebutkan di atas, dan tercantum dalam `data/source/`.
+- Ulasan artikel ini harus diberi tanggal dan disebutkan sumber yang mengubah setiap insiden.

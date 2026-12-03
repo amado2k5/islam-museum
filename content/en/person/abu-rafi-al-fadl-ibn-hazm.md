@@ -2,10 +2,11 @@
 id: person/abu-rafi-al-fadl-ibn-hazm
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/abu-rafi-al-fadl-ibn-hazm.md}
 ---
 ## Overview
-Abu Rafi' al-Fadl b. Abi 'Umar Ahmad b. Hazm — son of Abu 'Umar, father of the Zahiri jurist Ibn Hazm; an eminent, self-possessed, virtuous man in the service of al-Mu'tamid b. 'Abbad, lord of Seville. {cite:wafayat-ayan}
+Abu Rafi' al-Fadl ibn Abi Umar Ahmad ibn Hazim — son of Abu Umar, father of the jurist al-Zahiri Ibn Hazm; a prominent and distinguished man who served al-Mu'tamid ibn 'Abbad, the master of Seville. {cite:wafayat-ayan}
 
-## The uncle's answer
-Al-Mu'tamid grew angry with his uncle Abu Talib 'Abd al-Jabbar and resolved to kill him, summoned his viziers and asked: "who knows of the caliphs or party-kings one who killed his uncle when the uncle rose against him?" Abu Rafi' came forward: "we know none, may God aid you, but one who pardoned his uncle after the uncle rose — Ibrahim b. al-Mahdi, al-Ma'mun's uncle." Al-Mu'tamid accepted his word, thanked him, brought his uncle, spread him and did him good. Abu Rafi' was killed at the battle of al-Zallaqa beside his master al-Mu'tamid. {cite:wafayat-ayan}
+## Uncle's answer
+Al-Mu'tamid was angry with his uncle Abu Talib Abd al-Jabbar and decided to kill him. He summoned his minister and asked: "Who knows of the caliphs or kings of the Confederates who killed their uncle when the uncle rebelled against him?" Abu Rafi' stepped forward saying: "We know no one, God willing, except the one who forgave his uncle after the uncle — Ibrahim ibn al-Mahdi, al-Ma'mun's uncle, stood up." The aggressor accepted his words, thanked him, brought his uncle, spread the word, and did good for him. Abu Rafi' was killed in the Battle of Zalqa alongside his master al-Mu'tamid. {cite:wafayat-ayan}

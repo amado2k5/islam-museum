@@ -2,9 +2,10 @@
 id: person/ali-pasha-tepelena
 lang: en
 source_lang: ar
-translators: [devin]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ali-pasha-tepelena.md}
 ---
-## Summary
-Ali Pasha of Tepelena, the master of Yanya (Ioannina), son of the Tepelena notable Veli Bey {cite:sicill-i-osmani vol. 1, 'Ali Paşa Tepedelen'}.
+## Ringkasan
+Ali Pasha Al-Tabadlani, dikenal sebagai Sahib Yanya, putra Wali Bek dari kalangan bangsawan Tabadlan (Tabadlan) {cite:sicill-i-osmani vol. 1, 'Ali Paşa Tepedelen'}.
 
-On Kurt Pasha's recommendation he was made mutasarrıf of Yanya with mirmiran rank at his father's death, then governor of Yanya, Yenişehir, Manastır and Selanik, amassing over two hundred estates and defeating the French; rewarded with the vizierate in Jumada I 1225/June 1810 and made Rumeli governor and serasker in Dhu'l-Hijja 1226. He died in 1237/1821–22 and was buried at Silivrikapı with his children, aged past eighty {cite:sicill-i-osmani vol. 1, 'Ali Paşa Tepedelen'}.
+Atas rekomendasi Kurt Pasha, ia diangkat menjadi gubernur Yanja dengan pangkat Pangeran Para Pangeran setelah kematian ayahnya, kemudian menjadi gubernur Yanja, Inişeher, Monastir, dan Salnik. Ia memperoleh lebih dari dua ratus tanah dan mengalahkan Prancis; ia diberikan jabatan wazir di Jumada al-Awwal 1225 H / Juni 1810 M, kemudian menjadi gubernur Rumeli dan Sarskara pada Dhu al-Hijjah 1226 H. Ia meninggal pada 1237 H / 1821–1822 M dan dimakamkan di Siluri Kapi bersama anak-anaknya, setelah berusia delapan puluh tahun {cite:sicill-i-osmani vol. 1, 'Ali Paşa Tepedelen'}.

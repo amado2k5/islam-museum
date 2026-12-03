@@ -2,10 +2,11 @@
 id: person/muhammad-mahdi-al-naraqi
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/muhammad-mahdi-al-naraqi.md}
 ---
 ## Overview
-Mahdi ibn Abi Dharr al-Naraqi al-Kashani was, in al-Zirikli's words, an Imami jurist, that is, of the Twelver Shi'i school, which is distinct from Sunni Islam; the entry gives his death as 1209 AH, 1794 CE {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 311}. It gives no year of birth.
+Mahdi ibn Abi Dharr al-Naraqi al-Kashani, menurut al-Zarkali, adalah seorang ahli hukum Iradi, yaitu dari aliran Syiah Dua Belas yang berbeda dari Islam Sunni; Al-Madkhal menyebutkan kematiannya pada tahun 1209 H, 1794 M {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 311}. Tidak menyebutkan tahun lahir.
 
-## His books
-His books include "Anis al-Mujtahidin" on legal theory, in manuscript; "Jami' al-Afkar" on proving the necessary Being, in manuscript; "Jami' al-Sa'adat fi Mujibat al-Naja" on ethics, in manuscript, which his son Ahmad (died 1245 AH) translated into Persian under the title "Mi'raj al-Sa'ada"; and "al-Tajrid," printed, on legal theory {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 311}.
+## Buku
+Buku-bukunya meliputi "The Companion of the Mujtahidin" tentang teori hukum, manuskrip; "Jami' al-Afar" tentang menegaskan keberadaan yang diperlukan, dalam sebuah manuskrip; "Jami' al-Sa'da fi Mujiba al-Naja' tentang etika, dalam sebuah manuskrip, yang diterjemahkan oleh putranya Ahmad (meninggal 1245 H) ke dalam bahasa Persia dengan judul 'Mi'raj al-Sa'dah'; dan 'Abstraction,' yang dicetak, tentang teori hukum {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 311}.

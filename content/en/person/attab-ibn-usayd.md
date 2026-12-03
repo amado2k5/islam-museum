@@ -2,19 +2,23 @@
 id: person/attab-ibn-usayd
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/attab-ibn-usayd.md}
 ---
 
-## Summary
-Attab ibn Usayd ibn Abi al-Is ibn Umayya ibn Abd Shams, a young Umayyad Qurashi Companion; the Prophet made him his deputy over Mecca when he left it for [[event/battle-of-hunayn|Hunayn]] in Shawwal, year 8 AH, then confirmed him its governor on his return from [[place/al-jirana|al-Ji'rana]] {cite:mubarakpuri-raheeq pp. 414, 422}.
+## Ringkasan
+Atab ibn Asid ibn Abi al-'Ays ibn Umayyah ibn Abd Shams, seorang sahabat muda Quraiyah Umayyah; Nabi mengangkatnya sebagai wakil gubernur Mekah ketika ia meninggalkannya [[event/battle-of-hunayn|nostalgia]] pada Shawwal tahun 8 H, kemudian ia menunjuknya sebagai agen setelah kembali dari [[place/al-jirana|Al-Ja'rana]] {cite:mubarakpuri-raheeq ص414، ص422}.
 
-## His appointment over Mecca
-The Prophet left Mecca for Hunayn on the sixth of Shawwal, year 8 AH, appointing Attab ibn Usayd over Mecca though he was a youth of tender age {cite:mubarakpuri-raheeq p. 414}. The Prophet said of him: "what are a people doing appointing a youth like this?" — they said: Messenger of God, he recites — so he confirmed him. He led Mecca's people in prayer and led their hajj in the Prophet's lifetime {cite:mubarakpuri-raheeq p. 422}.
+## Suksesinya atas Mekah
+Nabi meninggalkan Mekah menuju Hunayn pada tanggal enam Syawal tahun 8 H, dan menunjuk Atab ibn Asid sebagai gubernur Mekah, yang masih muda {cite:mubarakpuri-raheeq ص414}. Nabi berkata tentang hal itu: "Mengapa orang menggunakan fenomena seperti ini?" Dikatakan demikian: Wahai Rasulullah, beliau biasa membaca dan mengakuinya. Beliau biasa memimpin umat Mekah dalam shalat dan melaksanakan Haji bersama mereka selama masa hidup Nabi {cite:mubarakpuri-raheeq ص422}.
 
-When the Prophet finished dividing the spoils and performed [[event/umrah-of-jirana|his umra from al-Ji'rana]], he departed for Medina having appointed Attab ibn Usayd over Mecca {cite:mubarakpuri-raheeq p. 422}.
+Dan ketika nabi selesai membagi rampasan dan melakukan [[event/umrah-of-jirana|Ia menjalani hidupnya dari Al-Ja'ranah]] Ia kembali ke Madinah dan mengangkat Attab ibn Asid sebagai gubernur Mekah {cite:mubarakpuri-raheeq ص422}.
 
-## For young visitors
-The Prophet chose a young man to be responsible for the great city of Mecca because he knew and had memorised the Qur'an — proving knowledge and trustworthiness matter more than age.
+## Untuk pengunjung muda
+Nabi memilih seorang pemuda untuk bertanggung jawab atas kota besar Mekah karena ia menghafal dan menguasai Al-Qur'an, membuktikan bahwa pengetahuan dan kepercayaan lebih penting daripada usia tua.
 
-## Encyclopaedia of Islam: the companion al-Umawi
-'Attab ibn Usayd ibn Abi'l-'Is ibn Umayya, al-Umawi, was converted on the day Mecca was taken. Shortly afterwards, at the battle of Hunayn in 8 AH (629), Muhammad appointed him governor of Mecca, and he continued in that post under Abu Bakr. He agreed to marry Juwayriya bint Abi Jahl so as to prevent 'Ali ibn Abi Talib from taking a second wife in addition to Fatima. The date of his death is given variously as between 12 and 23 AH (634-644); the entry keeps the whole range. {cite:encyclopaedia-of-islam-2 vol. 1 p. 800}
+## Ensiklopedia Islam: Sahabat Umayyah
+Atab ibn Asid ibn Abi al-'Ays ibn Umayyah al-Umayyah memeluk Islam pada hari penaklukan Mekah. Kemudian Nabi mengangkatnya sebagai gubernur Mekah dalam Pertempuran Hunayn pada tahun 8 H (629 M), dan ia tetap menjabat selama kekhalifahan Abu Bakr. Ia setuju menikahi Juwayriyah bint Abi Jahl agar Ali ibn Abi Talib tidak menikah dengan istri kedua bersama Fatimah. Tanggal kematiannya bervariasi antara tahun 12 H dan 23 H (634-644 M), dan seluruh periode tetap sama. {cite:encyclopaedia-of-islam-2 vol. 1 p. 800}
+
+## In the Encyclopedia of Islamic Content
+Kartu tersebut mengaitkannya dengan Umayyah Quraiyah, dan menyebutkan bahwa ia memeluk Islam pada hari penaklukan serta bersikap keras terhadap mereka yang curiga dan lembut terhadap para umat. {cite:islamenc 108/10253}.

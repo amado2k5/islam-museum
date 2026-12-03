@@ -2,20 +2,21 @@
 id: person/aflatun
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/aflatun.md}
 ---
-## Overview
-Plato, a Greek sage. Al-Mas'udi relates that on the stone threshold of the gate of the Sabian assembly at Harran, there was written in Syriac: "Whoever knows himself becomes divine." Also written there is that the human being is a heavenly plant, like an inverted tree whose root is in the heavens. {cite:muruj-al-dhahab p.542-547}
+## Summary
+Plato was a Greek sage. Al-Mas'udi reports that on the nail of the Sabian Complex door is a sea inscription in Syriac saying, "Whoever knows himself becomes a god," and that man is a heavenly plant resembling a reversed tree whose root reaches the sky. {cite:muruj-al-dhahab p.542-547}
 
 ## Thought
-Al-Mas'udi attributes to some people the claim that the soul is a substance that is not a body, living, knowing and governing bodies, and that its death is its passing from one body to another. {cite:muruj-al-dhahab p.542-547}
+Al-Mas'udi attributes this to a group who claimed that the soul is an essence, not a body, but a living, knowledgeable and managing body, and that its death is its transfer from one body to another. {cite:muruj-al-dhahab p.542-547}
 
-## His life in Ibn al-Nadim
-Ibn al-Nadim, citing the book of Plutarch, says his name was Plato, son of Arsatn, and that his father was called Isthun and was one of the Greek notables. In his early years he inclined to poetry, then attended the session of Socrates and left it, and then moved to the saying of Pythagoras. Aristotle took from him. {cite:fihrist-ibn-al-nadim p.343-344}
+## His biography with Ibn al-Nadim
+Ibn al-Nadim quotes from the book of Plutarchus that his name was Plato son of Aristotle, and that his father was called Iston and he was one of the nobles of the Greeks. At first, he inclined toward poetry, then attended Socrates' council and left it, and then moved on to the words of Pythagoras. From him, Aristotle took it. {cite:fihrist-ibn-al-nadim p.343-344}
 
-The source differs on his age: it is said he was eighty-one years old, and in Ishaq's report, eighty. {cite:fihrist-ibn-al-nadim p.343-344}
+The source differs in its lifespan, with eighty-one years, while in Ishaq's narration eighty. {cite:fihrist-ibn-al-nadim p.343-344}
 
 ## Encyclopaedia of Islam account
-The Encyclopaedia of Islam (2nd ed.) treats Aflatun, Arabic for Plato, as the standard philosopher of late Greek thought alongside Aristotle, in three parts: works and doctrine, lives, and sayings. Arab authors knew Plato through the Greek sections of the Roman empire. Most Arab thinkers subordinated him to Aristotle, but they recognised a common purpose between the two, and read Plato through the Neoplatonists, Plotinus, Porphyry and Proclus. Galen's summary of the Timaeus reached the Arabs through Hunayn b. Ishaq, and the systematic arrangement of the dialogues was used and partly reproduced by al-Farabi. Al-Kindi's psychology and al-Razi's Platonising ethics drew on Plato's tradition, and al-Suhrawardi's interpretation of the Platonic Ideas was reworked in a later anonymous treatise. {cite:encyclopaedia-of-islam-2 vol. 1 p. 256}
+The Islamic Encyclopedia (Second Edition) treats Plato, "Plato" in Arabic, as the normative philosopher in late Greek philosophy alongside Aristotle, in three parts: Works and Doctrine, Biographies, and Sayings. The Arabs knew Plato from the Greek sections of the Roman Empire. Most Arab thinkers subjected him to Aristotle, but they recognized the similarity in purpose and fundamental agreement between them, and studied him through the modern Platonists Plotinus, Porphyrius, and Proclus. Galen Timaeus's summary reached the Arabs through Hunayn ibn Ishaq, and Al-Farabi used the systematic arrangement of the dialogues and reproduced parts of it. Al-Kindi and Al-Razi benefited from Platonic heritage, and Suhrawardi's interpretation of Plato's example was reformulated in an anonymous letter from the fourteenth century. {cite:encyclopaedia-of-islam-2 vol. 1 p. 256}
 
-The Arabic bibliographers list all the dialogues of the Greek corpus, but no Arabic translation of a dialogue has been traced; Plato was also made the author of alchemical and magical works, such as the Rawabi Aflatun and the Liber Platonis de XIII clavibus. The Arabic lives of Plato add little to the Greek tradition (Diogenes Laertius, Olympiodorus, the anonymous Prolegomena). Their chief sources were Theo of Smyrna, Mubashshir b. Fatik's Mukhtar al-hikam, and Ibn al-Qifti, who also records Plato's supposed stay in Egypt. The principal collection of his sayings is Hunayn's Nawadir al-falasifa, with Ibn Hindu's al-Kalim al-ruhaniyya. {cite:encyclopaedia-of-islam-2 vol. 1 p. 257}
+Arab bibliographers mentioned all the dialogues of the Greek corpus, but no Arabic translation of a single dialogue was found. Plato was also attributed with works on chemistry and magic, such as Plato's Al-Rawabi and the book "Libre Platonis DXE Clavipos." Plato's Arabic biographies add nothing substantial to Greek heritage, such as Diogenes of Laerteus, Olympiodorus, and the Unknown Introduction. Their main sources were Thawn al-Samrani, "Mukhtar al-Hikam" by Mubashir ibn Fatik, and Ibn al-Qifti, who also recorded Plato's alleged residence in Egypt. The most important collection of his sayings is "Anecdotes of Philosophers and Sages" by Hunayn ibn Ishaq, along with "The Spiritual Word" by Ibn Hind. {cite:encyclopaedia-of-islam-2 vol. 1 p. 257}

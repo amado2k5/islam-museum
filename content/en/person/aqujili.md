@@ -2,9 +2,10 @@
 id: person/aqujili
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/aqujili.md}
 ---
-## Overview
-Muhammad ibn Ali al-Jaza'iri, known as Aqujili, was a learned man engaged in hadith; he died in 1080 AH (1669 CE). {cite:al-aalam v.6 p.294}
+## Ringkasan
+Muhammad ibn Ali al-Jaza'iri, yang dikenal sebagai Aqoujili: seorang ulama hadis terkemuka, wafat pada tahun 1080 H (1669 M). {cite:al-aalam v.6 p.294}
 
-He wrote 'Uqd al-Juman al-Lami', a poem setting out the names of the transmitters through whom the hadiths of al-Bukhari's Sahih come and the number belonging to each. {cite:al-aalam v.6 p.294}
+Ia menulis "Aqd al-Juman al-Lami'," sebuah puisi di mana ia menyusun nama-nama para narator hadits dalam al-Jami' al-Sahih al-Bukhari dan jumlah hadis masing-masing. {cite:al-aalam v.6 p.294}

@@ -2,20 +2,21 @@
 id: person/murad-ebrahim
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/murad-ebrahim.md}
 ---
 ## Summary
-Murad Ebrahim (born 1949), born Ahod Balawag Ebrahim, is a Moro politician and former guerrilla commander. He joined the Moro underground in 1968, took "Murad" as his nom de guerre, and rose through the Moro National Liberation Front and then the Moro Islamic Liberation Front (MILF), which he has chaired since 2003. After the Bangsamoro Organic Law of 2018 he served as the first interim chief minister of the Bangsamoro Autonomous Region in Muslim Mindanao, from 2019 to 2025. {cite:wikipedia-murad-ebrahim-en} {cite:wikidata-murad-ebrahim}
+Murad Ibrahim (lahir 1949), lahir dengan nama Ahoud Balawag Ibrahim, adalah seorang politikus Moro dan mantan pemimpin bersenjata. Ia bergabung dengan gerakan rahasia Mauri pada tahun 1968 dan mengadopsi nama militer, berkembang melalui Front Pembebasan Nasional Moro dan kemudian Front Pembebasan Moro Islam, yang telah ia pimpin sejak 2003. Setelah Undang-Undang Organik Bangsamoro pada tahun 2018, ia menjabat sebagai Perdana Menteri interim pertama Wilayah Otonom Bangsamoro Mindanao dari tahun 2019 hingga 2025. {cite:wikipedia-murad-ebrahim-ar} {cite:wikidata-murad-ebrahim}
 
-## Early life and education
-Ahod Balawag Ebrahim was born on 15 May 1949 in the historical province of Cotabato, the youngest of four children of an Islamic preacher; he lost his mother at one and his father at thirteen. He studied at Cotabato Public High School, began at Mindanao State University in Marawi, and transferred to Notre Dame University in Cotabato City to study civil engineering, leaving in his final year, 1970, to commit himself to the Moro movement. The birth date is debated in the sources: the Malay article gives 15 May 1948 and Wikidata 2 May 1948; this record follows the English article's dated press profile and preserves both variants in the data record. {cite:wikipedia-murad-ebrahim-en} {cite:wikipedia-murad-ebrahim-ms} {cite:wikidata-murad-ebrahim}
+## Kehidupan Awal dan Pendidikan
+Ahoud Balawag Ibrahim lahir pada 15 Mei 1949 di provinsi Cotabato yang bersejarah, anak bungsu dari empat bersaudara seorang pendeta Islam; ia kehilangan ibunya saat pertama tahun dan ayahnya saat berusia tiga belas tahun. Ia belajar di Sekolah Menengah Negeri Cotabato, memulai di Universitas Negeri Mindanao di Marawi, kemudian pindah ke Universitas Notre Dame di Cotabato untuk belajar teknik sipil, meninggalkan tahun terakhirnya pada 1970 untuk mendedikasikan dirinya pada gerakan Maurya. Tanggal lahir bervariasi dalam sumber: artikel Melayu menyebutkan 15 Mei 1948, dan Wikidata menyebutkan 2 Mei 1948; catatan ini diikuti oleh artikel berbahasa Inggris berdasarkan investigasi jurnalistik sejarawan, dengan kedua bacaan tersebut disimpan dalam register data. {cite:wikipedia-murad-ebrahim-en} {cite:wikipedia-murad-ebrahim-ms} {cite:wikidata-murad-ebrahim}
 
-## Guerrilla commander
-Recruited into the MNLF in 1968, Ebrahim was part of the "Top 300" trainees sent to Malaysia and commanded the movement's Kutawato Revolutionary Committee in Central Mindanao. When Hashim Salamat broke away to form the MILF, Ebrahim went with him, serving as vice chair for military affairs and chief of staff of the Bangsamoro Islamic Armed Forces, and as the group's chief negotiator with the Philippine government. On Salamat's death in 2003 he became MILF chairman. {cite:wikipedia-murad-ebrahim-en} {cite:wikipedia-murad-ebrahim-ar}
+## Komandan Bersenjata
+Ibrahim direkrut ke Front Pembebasan Nasional Moro pada tahun 1968 dan menjadi bagian dari kelas trainee 'tiga ratus pertama' di Malaysia, serta memimpin Komite Revolusioner Cotawatu Front di Mindanao Tengah. Ketika Salamat Hashim pergi untuk mendirikan Front Pembebasan Moro Islam, Ibrahim menggantikannya, menjabat sebagai Wakil Presiden Urusan Militer, Kepala Staf Angkatan Bersenjata Bangsamoro, dan negosiator utama Front dengan pemerintah Filipina. Setelah kematian Hashim pada tahun 2003, ia menjadi kepala Front Islam. {cite:wikipedia-murad-ebrahim-en} {cite:wikipedia-murad-ebrahim-ar}
 
-## Interim chief minister
-Ebrahim campaigned for the ratification of the Bangsamoro Organic Law and was sworn in by President Rodrigo Duterte on 22 February 2019 as interim chief minister of the new Bangsamoro Autonomous Region, leading its 80-member transition authority and pursuing a policy of "moral governance". He retained the post when President Bongbong Marcos appointed a new transition authority in 2022, and left office on 3 March 2025 ahead of the region's first parliamentary elections, declining a seat as a regular member. No source read for this record names a religious school for Murad Ebrahim, and this record records none. {cite:wikipedia-murad-ebrahim-en} {cite:wikidata-murad-ebrahim}
+## Perdana Menteri Sementara
+Ibrahim mendorong pengesahan Undang-Undang Organik Bangsamoro, mengucapkan sumpah di hadapan Presiden Rodrigo Duterte pada 22 Februari 2019 sebagai Perdana Menteri sementara Wilayah Otonomi Bangsamoro Baru, pemimpin otoritas transisi yang beranggotakan delapan puluh orang, dan menerapkan kebijakan 'tata kelola moral.' Ia mempertahankan posisi tersebut ketika Presiden Bongbong Marcos mengangkat otoritas transisi baru pada 2022, dan meninggalkan jabatannya pada 3 Maret 2025 sebagai persiapan pemilihan parlemen pertama di wilayah tersebut, menolak kursi parlemen biasa. Tidak ada sumber dalam catatan ini yang menyebut Mourad Ibrahim sebagai sekte agama, juga tidak mencatat sekte-sektenya. {cite:wikipedia-murad-ebrahim-en} {cite:wikidata-murad-ebrahim}
 
 ## Sources
-- The defined source entities cited above, recorded in `data/source/`.
-- Revisions of this article must be dated, and must name the source that changed each fact.
+- Entitas sumber yang disebutkan di atas, terdaftar di `data/source/`.
+- Ulasan artikel ini harus diberi tanggal dan disebutkan sumber yang mengubah setiap insiden.

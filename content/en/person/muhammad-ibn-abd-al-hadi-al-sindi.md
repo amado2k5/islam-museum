@@ -2,10 +2,11 @@
 id: person/muhammad-ibn-abd-al-hadi-al-sindi
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/muhammad-ibn-abd-al-hadi-al-sindi.md}
 ---
 ## Overview
-Muhammad ibn Abd al-Hadi al-Tattawi, Abu al-Hasan, Nur al-Din al-Sindi, was a Hanafi jurist learned in hadith, Qur'anic exegesis and Arabic. His family came from al-Sind and he was born there; he settled in Medina and stayed until he died. Al-Zirikli gives his death as 1138 AH, 1726 CE, and no year of birth {cite:alam-zirikli-dar-al-ilm-2002 vol. 6 p. 253}.
+Muhammad ibn Abd al-Hadi al-Tatawi, Abu al-Hasan, Nur al-Din al-Sindi, adalah seorang ahli hukum Hanafi yang mempelajari hadis, tafsiran Al-Qur'an, dan bahasa Arab. Keluarganya berasal dari Sindh, tempat ia lahir; ia menetap di Madinah dan tinggal hingga wafat. Al-Zarkali menyebutkan kematiannya pada tahun 1138 H, 1726 M, dan tahun kelahirannya {cite:alam-zirikli-dar-al-ilm-2002 vol. 6 p. 253}.
 
-## His works
-Al-Zirikli lists his glosses: on the Sunan of Ibn Majah, printed; on the Sunan of Abu Dawud, in manuscript; on the Sahih of al-Bukhari, printed; on the Musnad of Imam Ahmad; on the Sahih of Muslim, in manuscript; on the Sunan of al-Nasa'i, printed; and on al-Baydawi; he adds that there are others {cite:alam-zirikli-dar-al-ilm-2002 vol. 6 p. 253}.
+## Karya-karyanya
+Al-Zarkali mencantumkan komentarnya: tentang Sunnah Ibn Majah, dicetak; tentang Sunnah Abu Dawood, dalam naskah; tentang Sahih al-Bukhari, dicetak; tentang Musnad Imam Ahmad; dari Sahih al-Muslimin, dalam naskah; tentang Sunan al-Nasa'i, dicetak; dan tentang al-Baydawi; serta menambahkan bahwa ada lainnya {cite:alam-zirikli-dar-al-ilm-2002 vol. 6 p. 253}.
