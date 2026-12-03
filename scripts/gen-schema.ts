@@ -487,6 +487,9 @@ const classProps: Record<string, { properties: any; required?: string[] }> = {
       // ordered isnad (commit 4d20f6f17): person refs only; the validator checks each one resolves
       chain: { type: "array", description: "ordered isnad as stated in the source: first narrator nearest the work; person/muhammad is the terminal when the report reaches him (marfu'), otherwise the last element is the Companion the report stops at",
         items: { type: "string", pattern: "^person/[a-z0-9][a-z0-9-]*$" }, minItems: 1 },
+      // Sahih Muslim numbering (founder-delegated decision, 2 Dec 2026): `ref` is the hadithnumber of fawazahmed0/hadith-api; the standard
+      // Abd al-Baqi number is the integer part of the API's arabicnumber (checked against HadeethEnc's citations, docs/delegation/gh-harvest-progress.md)
+      abd_al_baqi_number: intStr, arabicnumber: str, book_ref: str,
       context: L },
     required: ["work", "ref"],
   },
