@@ -2,30 +2,30 @@
 id: person/modibo-keita
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/modibo-keita.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/modibo-keita.md}
 ---
 
-# Modibo Keïta
+# Modibo Keita
 
-Modibo Keïta (4 juin 1915 – 16 mai 1977) était un homme politique malien originaire de Bamako qui a mené le Mali vers l'indépendance et en a été le premier président de 1960 à 1968. {cite:wikipedia-modibo-keita-en} {cite:wikidata-modibo-keita}
+Modibo Keita (4 juin 1915 – 16 mai 1977) était un homme politique malien originaire de Bamako qui a mené le Mali vers l'indépendance et en a été le premier président de 1960 à 1968. {cite:wikipedia-modibo-keita-en} {cite:wikidata-modibo-keita}
 
-## Jeunesse et enseignement
+## Jeunesse et éducation
 
-Keïta est né et a grandi à Bamako, alors capitale du Soudan français, et a commencé une carrière d'enseignant en 1936 sous la domination coloniale française. {cite:wikipedia-modibo-keita-en} L'article anglais rapporte que sa famille était composée de musulmans maliens qui revendiquaient une descendance directe de la dynastie Keita, les fondateurs de l'Empire médiéval du Mali — une affirmation concernant sa famille, que les archives distinguent de toute attestation concernant l'homme lui-même. {cite:wikipedia-modibo-keita-en} L'article arabe dit la même chose de sa famille. {cite:wikipedia-modibo-keita-ar}
+Keita est né et a grandi à Bamako, la capitale du Soudan français à l'époque, et a commencé sa carrière d'enseignant en 1936 sous le gouvernement colonial français. {cite:wikipedia-modibo-keita-en} L'article en anglais indique que sa famille est composée de musulmans maliens qui revendiquent une lignée directe avec Keita, le fondateur de l'Empire médiéval du Mali — les affirmations concernant la tenue des registres de sa famille diffèrent du témoignage concernant l'homme lui-même. {cite:wikipedia-modibo-keita-en} L'article arabe dit la même chose de sa famille. {cite:wikipedia-modibo-keita-ar}
 
-## Entrée en politique
+## Entrée dans le monde politique
 
-En 1945, Keïta cofonda l'Union soudanaise avec Mamadou Konaté, qui l'année suivante rejoignit le Rassemblement démocratique africain pour former l'US-RDA. {cite:wikipedia-modibo-keita-en} Sa notoriété politique grandit au cours des années 1950, et en 1959 il devint Premier ministre de la Fédération du Mali, la fédération éphémère du Mali et du Sénégal. {cite:wikipedia-modibo-keita-en}
+En 1945, Keita participa à la fondation de l'Union soudanaise avec Mamadou Konate, et l'année suivante, l'union rejoignit le Rassemblement démocratique africain pour devenir l'Union soudanaise-Rassemblement démocratique africain. {cite:wikipedia-modibo-keita-en} Sa présence politique s'est développée dans les années 1950 jusqu'à ce qu'il devienne Premier ministre de l'Union du Mali en 1959, une brève union entre le Mali et le Sénégal. {cite:wikipedia-modibo-keita-en}
 
-## Président du Mali
+## Directeur financier
 
-Lorsque la fédération s'effondra en 1960 et que le Mali devint un État indépendant, Keïta devint le premier président du nouveau pays. {cite:wikipedia-modibo-keita-en} Il établit l'US-RDA comme seul parti officiel et mit en œuvre des politiques socialistes fondées sur une nationalisation étendue, un socialisme africain dont l'article décrit la synthèse comme s'appuyant sur des idées de gauche, des traditions nationales et l'islamisme. {cite:wikipedia-modibo-keita-en} En affaires étrangères, il soutint le Mouvement des non-alignés, joua un rôle important dans la rédaction de la charte de l'Organisation de l'unité africaine et négocia les accords de Bamako de 1963 qui mit fin à la guerre du sable entre le Maroc et l'Algérie, que l'article arabe relate également. {cite:wikipedia-modibo-keita-en} {cite:wikipedia-modibo-keita-ar}
+Lorsque l'unité s'effondra en 1960 et que le Mali devint un État indépendant, Keita devint le premier président du nouveau pays. {cite:wikipedia-modibo-keita-en} Il fit de son parti le seul parti officiel et mit en œuvre des politiques socialistes fondées sur une nationalisation large, un socialisme africain que l'article décrit comme combinant idées de gauche et traditions politiques nationales ainsi que l'islam — un programme politique, non une affiliation personnelle. {cite:wikipedia-modibo-keita-en} En politique étrangère, il a soutenu le Mouvement des non-alignés et a joué un rôle clé dans la rédaction de la Charte de l'Organisation de l'unité africaine, négociant l'accord de Bamako de 1963 qui mit fin à la guerre du sable entre le Maroc et l'Algérie, comme également relaté dans des articles arabes. {cite:wikipedia-modibo-keita-en} {cite:wikipedia-modibo-keita-ar}
 
 ## Renversement et mort
 
-Le mécontentement face au déclin économique et à la répression grandit à la fin des années 1960, et le 19 novembre 1968, Moussa Traoré le renversa lors d'un coup d'État. {cite:wikipedia-modibo-keita-en} Traoré l'envoya en prison, où il mourut, toujours prisonnier, le 16 mai 1977 ; la boîte d'information de l'article indique le lieu sous le nom de Bamako. {cite:wikipedia-modibo-keita-en} {cite:wikidata-modibo-keita}
+À la fin des années 1960, le mécontentement face au déclin économique et à la répression augmenta, et il fut renversé par Moussa Traoré lors d'un coup d'État le 19 novembre 1968. {cite:wikipedia-modibo-keita-en} Traoré l'a envoyé en prison, où il est décédé le 16 mai 1977, et l'infobox de l'article en anglais mentionne le lieu de décès à Bamako. {cite:wikipedia-modibo-keita-en} {cite:wikidata-modibo-keita}
 
-## Sources
+## Références
 
-- Les entités sources définies citées ci-dessus, enregistrées dans `data/source/`.
+- Les entités sources mentionnées ci-dessus sont listées dans `data/source/`.

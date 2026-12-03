@@ -2,28 +2,28 @@
 id: person/mehmed-sevket-eygi
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/mehmed-sevket-eygi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/mehmed-sevket-eygi.md}
 ---
 
-# Mehmed Shevket Eygi
+# Mohamed Shawkat Aigi
 
-## Formation
+## Composition
 
-Mehmed Şevket Eygi est né le 7 février 1933 à Ereğli, dans la province de Zonguldak sur la mer Noire, enfant unique de sa famille. Il a été scolarisé au lycée Galatasaray à Istanbul, où il a appris le français, et a obtenu une place à la Faculté de sciences politiques de l'Université d'Ankara en 1952, dont il est sorti diplômé en 1956. Il a travaillé comme traducteur au Centre culturel français d'Ankara et pendant deux ans à la Direction des affaires religieuses, et a été secrétaire privé du chercheur Ömer Nasuhi Bilmen. {cite:source/wikipedia-mehmed-sevket-eygi-en} {cite:source/wikipedia-mehmed-sevket-eygi-tr}
+Mehmet Şukat Ayğı est né le 7 février 1933 à Erğli, dans la province de Zonguldak sur la mer Noire, et il était le seul fils de sa famille. Il étudia au lycée Galatasaray à Istanbul où il apprit le français, obtint une place à la faculté de sciences politiques de l'Université d'Ankara en 1952, et obtint son diplôme en 1956. Il travailla comme traducteur au Centre culturel français d'Ankara et, pendant deux ans, comme chef des affaires religieuses, servant comme secrétaire personnel auprès du chercheur Omar Nusuhi Belman. {cite:source/wikipedia-mehmed-sevket-eygi-en} {cite:source/wikipedia-mehmed-sevket-eygi-tr}
 
-## L'islam et aujourd'hui
+## « Islam » et « Bogun »
 
-En 1957, lui et dix amis fondèrent le magazine İslam, sa première entreprise d'édition. À partir de 1966, il publia le quotidien Bugün, qui devint l'un des journaux islamistes les plus connus de son époque ; l'enseignant du Coran Süleyman Hilmi Tunahan en fut l'un des soutiens. Le 16 février 1969, Bugün publia son article « Cihada Hazır Olun » (« Soyez prêts pour le djihad ») ; ce soir-là, une foule attaqua une marche de gauche à Istanbul lors des événements connus sous le nom de Dimanche sanglant, au cours de laquelle deux personnes furent tuées et environ deux cents blessés. Eygi nia toute responsabilité dans la violence et remporta plus tard une plainte pour diffamation contre le journaliste Soner Yalçın, dont le livre Bay Pipo lui attribuait l'organisation de la journée. {cite:source/wikipedia-mehmed-sevket-eygi-en} {cite:source/zeytinburnu-mehmed-sevket-eygi}
+En 1957, avec dix amis, il fonda le magazine « Islam », son premier projet d'édition. À partir de 1966, il lança le quotidien « Bogun », qui devint l'un des journaux islamiques les plus célèbres de son époque, soutenu par le professeur du Coran Suleiman Helmi Tunahan. Le 16 février 1969, « Bogun » publia son article « Préparez-vous au djihad » ; cette nuit-là, une foule attaqua une marche de gauche à Istanbul lors de l'événement connu sous le nom de « Dimanche sanglant », tuant deux personnes et blessant environ deux cents. Aygi nia toute responsabilité dans la violence et remporta plus tard un procès pour diffamation contre le journaliste Soner Yalçin, accusé dans son livre « Bei Bebo » d'avoir orchestré les événements de la journée. {cite:source/wikipedia-mehmed-sevket-eygi-en} {cite:source/zeytinburnu-mehmed-sevket-eygi}
 
-## Exil, retour et journal national
+## Exil, retour et « Melli Gasata »
 
-Poursuivi, il est parti pour le hajj en 1969 et est resté à l'étranger environ six ans — en Arabie Saoudite, en Jordanie, à Beyrouth et en Allemagne — jusqu'à l'expiration des poursuites contre lui ; il est retourné en Turquie en 1974. Il a ensuite publié ou écrit pour Yeni İstiklal, Büyük Gazete, Son Havadis et Son Çağrı, et de 1991 jusqu'à sa mort, il a rédigé sa chronique dans Millî Gazete, le journal associé au mouvement Millî Görüş. Les tribunaux l'ont envoyé à plusieurs reprises en prison pour ses articles, notamment en 2002 et 2006, sur des condamnations pour incitation et démagogie. {cite:source/wikipedia-mehmed-sevket-eygi-en} {cite:source/wikipedia-mehmed-sevket-eygi-tr}
+Sous la pression des poursuites, il fit un pèlerinage en 1969 et vécut à l'étranger pendant environ six ans — en Arabie Saoudite, Jordanie, Beyrouth et Allemagne — jusqu'à ce que l'affaire contre lui soit classée, et il retourna en Turquie en 1974. Il publia ensuite ou écrivit dans Yeni Istiklal, Büyüküztütüt, Sun Huades et Sun Chagari, et de 1991 jusqu'à sa mort, il rédigea sa chronique dans Melli Gazate, un journal affilié au mouvement Melli Görüş (Vision nationale). Il fut emprisonné à plusieurs reprises par le tribunal pour ses articles, notamment en 2002 et 2006, pour incitation et « démagogie ». {cite:source/wikipedia-mehmed-sevket-eygi-en} {cite:source/wikipedia-mehmed-sevket-eygi-tr}
 
-## Postes et parcours
+## Position et parcours
 
-Eygi écrivit en tant que défenseur déclaré de l'Ahl al-Sunnah wa'l-Jama'a : un volume commémoratif municipal rédigé par des personnes qui l'ont connu rapporte qu'il rejetait la réforme religieuse et l'islam « léger » et « modéré » et considérait l'Ahl al-Sunnah comme secte sauvée, et l'un de ses propres livres s'intitule Ehl-i Sünnet'i Savunuyorum — « Je défends l'Ahl al-Sunnah ». Le même corpus d'écrits a porté, sur des décennies, des théories du complot antisémites, notamment sur les thèmes du Dönmeh (sabbatéen) et sur la négation de l'Holocauste ; les rapports du ministère allemand de l'Intérieur de 2010 et 2011 et le chercheur Rıfat Bali documentent ces positions, tout comme les travaux sur l'antisémitisme turc. {cite:source/zeytinburnu-mehmed-sevket-eygi} {cite:source/wikipedia-mehmed-sevket-eygi-en}
+Aygi a écrit en tant que défenseur de la déclaration wal-Jama'ah d'Ahl al-Sunnah : Il a consigné un livre commémoratif publié par le gouvernement municipal de Zeytinburnu, écrit par ceux qui le connaissaient, dans lequel il rejetait la réforme religieuse, l'islam « doux » et l'islam « modéré », et affirmait le sunnite comme secte sauvée. L'un de ses livres s'intitulait « Je défends Ahl al-Sunnah ». Pendant des décennies, ses écrits contenaient des théories du complot antisémites, notamment sur les Donma (septihistes) et le négationniste de l'Holocauste ; des rapports du ministère allemand de l'Intérieur en 2010 et 2011 ainsi que du chercheur Rifaat Bali ont documenté cette position, ainsi que des études universitaires sur l'antisémitisme en Turquie. {cite:source/zeytinburnu-mehmed-sevket-eygi} {cite:source/wikipedia-mehmed-sevket-eygi-en}
 
-## Décès
+## Sa mort
 
-Il ne s'est jamais marié et n'a pas eu d'enfants. Il est décédé dans un hôpital d'Istanbul le 12 juillet 2019, d'une maladie cardiaque ; les prières funéraires ont eu lieu à la mosquée Fatih le 13 juillet, en présence notamment du président Recep Tayyip Erdoğan, et il a été enterré au cimetière de Merkezefendi. Il a légué sa bibliothèque de plus de 45 000 livres à la Bibliothèque nationale du complexe présidentiel d'Ankara. {cite:source/wikipedia-mehmed-sevket-eygi-en} {cite:source/wikipedia-mehmed-sevket-eygi-tr}
+Ayği ne s'est ni marié ni eu d'enfants. Il est décédé dans un hôpital d'Istanbul le 12 juillet 2019, des suites d'une maladie cardiaque ; les prières ont eu lieu à la mosquée Fatih le 13 juillet en présence du président Recep Tayyip Erdoğan et d'autres, et il a été enterré au cimetière central d'Efendi. Il a légué sa bibliothèque, qui contient plus de 45 000 livres, à la bibliothèque Umma du complexe présidentiel d'Ankara. {cite:source/wikipedia-mehmed-sevket-eygi-en} {cite:source/wikipedia-mehmed-sevket-eygi-tr}

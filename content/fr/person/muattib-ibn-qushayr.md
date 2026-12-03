@@ -2,15 +2,15 @@
 id: person/muattib-ibn-qushayr
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/muattib-ibn-qushayr.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/muattib-ibn-qushayr.md}
 ---
 ## Résumé
-L'un des douze hommes qui construisirent la mosquée de Dirar selon Ibn Ishaq ; sa lignée : de Banu Dubay'a ibn Zayd. {cite:ibn-hisham-saqqa 4/174}
+Selon Ibn Ishaq, l'un des douze personnes qui ont construit la mosquée Dhahr. Sa lignée provient de Banu Dhubay'ah ibn Zayd. {cite:ibn-hisham-saqqa 4/174}
 
-## Dans la mosquée de Dirar
-Ibn Ishaq le mentionne dans la liste de ceux qui ont construit la mosquée que le Prophète ordonna de démolir à son retour de Tabuk. {cite:ibn-hisham-saqqa 4/174}
+## À la mosquée Dirar
+Ibn Ishaq le considérait comme l'un de ceux qui construisirent la mosquée que le Prophète ordonna de détruire après son retour de Tabuk. {cite:ibn-hisham-saqqa 4/174}
 
-## Notes de source et marqueurs de doute
-- Ibn Ishaq ne mentionne rien ici de cet homme au-delà de son nom et de sa descendance parmi les douze.
-- La description du groupe dans le livre comme « hypocrites » n'est pas ici attachée à cet homme en particulier ; la descente du vers les couvre tous ensemble (p. 174).
+## Explication des sources et imitations
+- À ce stade, Ibn Ishaq ne mentionne rien à propos de cette personne parmi les douze, à part sa lignée et son nom.
+- Dans ce livre, ce groupe est appelé « hypocrites », mais ce trait ne peut être spécifiquement associé à cette personne ; Des versets coraniques sur ce groupe sont mentionnés en détail. (p. 174)

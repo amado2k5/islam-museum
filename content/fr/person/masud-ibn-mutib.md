@@ -2,16 +2,16 @@
 id: person/masud-ibn-mutib
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/masud-ibn-mutib.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/masud-ibn-mutib.md}
 ---
 
 ## Vue d'ensemble
-Mas'ud ibn Mu'attib al-Thaqafi, du clan des Ahlaf au sein de [[group/thaqif|Thaqif]]. {cite:kamil-ibn-al-athir p.513}
+Mas'ud bin Mutaib Al-Thaqafi, du clan Al-Ahlaf à [[group/thaqif|Al, Saqif]]. {cite:kamil-ibn-al-athir p.513}
 
-## Une ambassade à Médine
-Il vint à Médine comme envoyé des Ahlaf, demandant l'alliance des Ansar contre les Banu Malik dans la guerre des deux clans de Thaqif. {cite:kamil-ibn-al-athir p.513}
+## Ambassade de la ville
+Il vint à Médine comme l'une des alliances, exigeant une alliance entre les Ansar et les Banu Malik lors de la guerre entre les tribus Thaqif. {cite:kamil-ibn-al-athir p.513}
 
-Uhayha ibn al-Jullah le repoussa en lui donnant des conseils selon lesquels son frère, qu'il avait laissé derrière lui, devait être réconcilié, même si cela signifiait leur trancher le nez et les oreilles. Il lui donna un garçon qui construisit des fortifications. {cite:kamil-ibn-al-athir p.513}
+Ahya ibn al-Juwla lui conseilla de nouveau de faire la paix avec son frère qui l'avait abandonné, même si cela signifiait leur couper le nez et les oreilles. Il lui donna un garçon qui bâtit une forteresse. {cite:kamil-ibn-al-athir p.513}
 
-Il construisit une fortification pour eux à al-Ta'if, la première fortification qu'ils y construisirent. Aucune guerre significative n'eut lieu entre eux par la suite. {cite:kamil-ibn-al-athir p.513}
+Il fit construire une forteresse pour eux à Taif, qui fut la première forteresse qu'il y construisit. Aucune guerre majeure n'éclata entre eux après cela. {cite:kamil-ibn-al-athir p.513}
