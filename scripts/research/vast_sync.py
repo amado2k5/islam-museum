@@ -8,7 +8,7 @@ One writer per folder: this script writes to-vast/ only; the server writes from-
   python3 scripts/research/vast_sync.py orders <packet dir> [--records N] [--skip-lang xx]
         turn a packet's verified ar/en prose into translation work orders (one file per record and language:
         ur, tr, id from the Arabic page, fr, es from the English page) in to-vast/work/
-  python3 scripts/research/vast_sync.py draft-orders <namespace> <person-slug> ...   draft orders (ar and en pages from a dossier's facts only)
+  python3 scripts/research/vast_sync.py draft-orders <namespace> <person-slug | class/slug> ...   draft orders (ar and en pages from a dossier's facts only)
   python3 scripts/research/vast_sync.py report                    queue length, results, token-check pass rate, minutes per order
 
 Mirroring back: from-vast/results/*.json -> prose-gaps/vast/results/; from-vast/msg/*.md -> comms/to-<recipient>/
@@ -41,37 +41,71 @@ def mirrored():
     return set(open(STATE, encoding="utf8").read().split()) if os.path.exists(STATE) else set()
 
 
+SERVERS = ["vast", "vast2"]  # vast = first server (A6000, drafts), vast2 = H100 NVL (extraction job, then whatever is waiting)
+KEEP1, FILL2 = 60, 600      # balance(): the first server keeps at least KEEP1 waiting orders; the second is topped up to FILL2
+
+
+def pending(srv):
+    wd, rd = os.path.join(BR, "to-" + srv, "work"), os.path.join(BR, "from-" + srv, "results")
+    if not os.path.isdir(wd):
+        return []
+    return [f for f in sorted(os.listdir(wd)) if f.endswith(".json") and not os.path.exists(os.path.join(rd, f))]
+
+
+def balance():
+    """Neither server may idle (founder, 3 Dec 2026). Orders are written to to-vast/work; extract orders go to the faster server
+    (vast2), then drafts are moved over until vast2 has FILL2 waiting, never taking the first server below KEEP1."""
+    w1, w2 = os.path.join(BR, "to-vast", "work"), os.path.join(BR, "to-vast2", "work")
+    os.makedirs(w2, exist_ok=True)
+    p1, p2 = pending("vast"), len(pending("vast2"))
+    HEAVY = ("ext__", "ident__", "000-pilot-ext__")  # extraction and identity orders go to the H100 (vast2)
+    ext = [f for f in p1 if f.startswith(HEAVY)]
+    rest = [f for f in p1 if not f.startswith(HEAVY) and not f.startswith("zzalt")]
+    moved = 0
+    for f in ext + rest:
+        if not f.startswith(HEAVY) and (p2 + moved >= FILL2 or len(p1) - moved <= KEEP1):
+            break
+        shutil.move(os.path.join(w1, f), os.path.join(w2, f))
+        moved += 1
+    return moved
+
+
 def sync():
     os.makedirs(RES, exist_ok=True)
     seen = mirrored()
-    box = os.path.join(COMMS, "to-vast")
-    if os.path.isdir(box):
-        for f in sorted(os.listdir(box)):
-            if f.endswith(".md") and not f.startswith(".") and f not in seen:
-                shutil.copy(os.path.join(box, f), os.path.join(BR, "to-vast", "msg", f))
-                open(STATE, "a", encoding="utf8").write(f + "\n")
-    git("add", "to-vast")
-    git("commit", "-q", "-m", "to-vast: orders and messages")
+    for srv in SERVERS:
+        box = os.path.join(COMMS, "to-" + srv)
+        if os.path.isdir(box):
+            os.makedirs(os.path.join(BR, "to-" + srv, "msg"), exist_ok=True)
+            for f in sorted(os.listdir(box)):
+                if f.endswith(".md") and not f.startswith(".") and f not in seen:
+                    shutil.copy(os.path.join(box, f), os.path.join(BR, "to-" + srv, "msg", f))
+                    open(STATE, "a", encoding="utf8").write(f + "\n")
+    git("pull", "-q", "--rebase", "--autostash", "origin", "main")
+    moved = balance()
+    git("add", "-A", "to-vast", "to-vast2")
+    git("commit", "-q", "-m", "to-vast, to-vast2: orders and messages")
     git("pull", "-q", "--rebase", "origin", "main")
     code, out = git("push", "-q", "origin", "main")
     n = 0
-    rd = os.path.join(BR, "from-vast", "results")
-    for f in os.listdir(rd) if os.path.isdir(rd) else []:
-        if f.endswith(".json") and not os.path.exists(os.path.join(RES, f)):
-            shutil.copy(os.path.join(rd, f), os.path.join(RES, f))
-            n += 1
-    md = os.path.join(BR, "from-vast", "msg")
-    for f in os.listdir(md) if os.path.isdir(md) else []:
-        if f.endswith(".md"):
-            t = open(os.path.join(md, f), encoding="utf8").read()
-            m = re.search(r"^to:\s*(\S+)", t, re.M)
-            dest = os.path.join(COMMS, "to-" + (m.group(1) if m else "claude"))
-            if os.path.isdir(dest) and not os.path.exists(os.path.join(dest, f)) and not os.path.exists(os.path.join(COMMS, "read", m.group(1) if m else "claude", f)):
-                shutil.copy(os.path.join(md, f), os.path.join(dest, f))
-    st = os.path.join(BR, "status", "vast.md")
-    if os.path.exists(st):
-        shutil.copy(st, os.path.join(COMMS, "status", "vast.md"))
-    print(f"synced: push {'ok' if code == 0 else out[:80]}; {n} new results")
+    for srv in SERVERS:
+        rd = os.path.join(BR, "from-" + srv, "results")
+        for f in os.listdir(rd) if os.path.isdir(rd) else []:
+            if f.endswith(".json") and not os.path.exists(os.path.join(RES, f)):
+                shutil.copy(os.path.join(rd, f), os.path.join(RES, f))
+                n += 1
+        md = os.path.join(BR, "from-" + srv, "msg")
+        for f in os.listdir(md) if os.path.isdir(md) else []:
+            if f.endswith(".md"):
+                t = open(os.path.join(md, f), encoding="utf8").read()
+                m = re.search(r"^to:\s*(\S+)", t, re.M)
+                dest = os.path.join(COMMS, "to-" + (m.group(1) if m else "claude"))
+                if os.path.isdir(dest) and not os.path.exists(os.path.join(dest, f)) and not os.path.exists(os.path.join(COMMS, "read", m.group(1) if m else "claude", f)):
+                    shutil.copy(os.path.join(md, f), os.path.join(dest, f))
+        st = os.path.join(BR, "status", srv + ".md")
+        if os.path.exists(st):
+            shutil.copy(st, os.path.join(COMMS, "status", srv + ".md"))
+    print(f"synced: push {'ok' if code == 0 else out[:80]}; {n} new results; {moved} orders moved to vast2")
 
 
 def body(path):
@@ -106,12 +140,14 @@ def draft_orders(slugs, ns):
     out = os.path.join(BR, "to-vast", "work")
     os.makedirs(out, exist_ok=True)
     k = 0
-    for slug in slugs:
-        d = yaml.safe_load(open(os.path.join(PG, "claude", "dossiers", "person", slug + ".yaml"), encoding="utf8"))
+    for arg in slugs:
+        cls, slug = arg.split("/", 1) if "/" in arg else ("person", arg)  # class/slug (extract dossiers) or a bare person slug
+        d = yaml.safe_load(open(os.path.join(PG, "claude", "dossiers", cls, slug + ".yaml"), encoding="utf8"))
         facts = [{"fact": f["fact"], "cite": f"{f['source'].split('/', 1)[-1]} {f['loc']}", "quote": (f.get("quote") or "")[:300]} for f in d["facts"] if f.get("fact") and f.get("source")]
-        label = slug.replace("-", " ")
+        lab = d.get("label") or {}
+        label = lab.get("en") or slug.replace("-", " ")
         for lang in ("ar", "en"):
-            oid = f"{ns}__{slug}__draft-{lang}"
+            oid = f"{ns}__{slug if cls == 'person' else cls + '-' + slug}__draft-{lang}"
             fp = os.path.join(out, oid + ".json")
             if not os.path.exists(fp) and len(facts) >= 3:
                 json.dump({"id": oid, "job": "draft", "to": lang, "label": label, "facts": facts}, open(fp, "w", encoding="utf8"), ensure_ascii=False)

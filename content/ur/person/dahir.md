@@ -2,16 +2,17 @@
 id: person/dahir
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/dahir.md}
 ---
 
-## خلاصہ
-داہر سندھ کے بادشاہ تھے، جن کا مقابلہ دریائے مہران کی جنگ میں محمد بن القاسم سے ہوا۔ {cite:salabi-umayyad-state-2020 p.104}
+## جائزہ
+ظہیر، سندھ کے بادشاہ، جنہوں نے مہران دریا کی جنگ میں محمد ابن القاسم سے ملاقات کی۔ {cite:salabi-umayyad-state-2020 p.104}
 
-## حملے کا سبب
-بلاذری بیان کرتے ہیں کہ داہر نے دیبل کے قزاقوں کے ہاتھوں قید ہونے والی خواتین کو چھڑانے سے انکار کیا اور کہا کہ وہ ایسے ڈاکو ہیں جن پر قابو نہیں پایا جا سکتا۔ اس پر [[person/al-hajjaj-ibn-yusuf|حجاج]] نے [[person/muhammad-ibn-al-qasim|محمد بن القاسم]] کو لشکرکشی پر بھیجا۔ {cite:futuh-buldan-maarif-1407}
+## مہم کی وجہ
+البلدری ذکر کرتا ہے کہ اس نے قزاقوں کی طرف سے لے جانے والی خواتین کو آزاد کرنے سے انکار کر دیا تھا، یہ کہتے ہوئے کہ وہ اس کی پہنچ سے باہر چور ہیں۔ وغیرہ [[person/al-hajjaj-ibn-yusuf|زائرین]] بھیجیں [[person/muhammad-ibn-al-qasim|محمد بن القاسم]] ان کے خلاف مہم میں۔ {cite:futuh-buldan-maarif-1407}
 
 ## جنگ
-وہ ہاتھی پر سوار تھے، اور ان کے گرد ہاتھی اور کاکرہ کے جنگجو تھے، اور دونوں فریقوں میں سخت لڑائی ہوئی۔ پھر وہ اتر کر لڑے یہاں تک کہ شام کے وقت قتل ہو گئے، اور ان کے ساتھی شکست کھا گئے۔ {cite:salabi-umayyad-state-2020 p.104}
+وہ ہاتھی پر سوار تھا، اس کے ارد گرد جنگی ہاتھی اور کاکارا تھے، اور وہ شدید لڑائی لڑ رہے تھے۔ پھر وہ گھوڑے سے اتر کر لڑتا رہا یہاں تک کہ شام کو مارا گیا، اپنے ساتھیوں کو شکست دی۔ {cite:salabi-umayyad-state-2020 p.104}
 
-مدائنی ذکر کرتے ہیں کہ بنی کلاب کے ایک شخص نے ان سے مقابلہ کیا اور انہیں قتل کیا۔ {cite:futuh-buldan-maarif-1407}
+مدعیان ذکر کرتے ہیں کہ بانو کلاب کے ایک شخص نے اسے قتل کیا۔ {cite:futuh-buldan-maarif-1407}

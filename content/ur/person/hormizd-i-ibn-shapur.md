@@ -2,12 +2,14 @@
 id: person/hormizd-i-ibn-shapur
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/hormizd-i-ibn-shapur.md}
 ---
-## خلاصہ
-ہرمز بن سابور ساسانی فارسی بادشاہوں میں سے ایک بادشاہ تھے۔ طبری نے انہیں «ذکر ملک ہرمز بن سابور» کے عنوان کے تحت ذکر کیا ہے۔ {cite:tabari-tarikh-abu-al-fadl j.2 p.51}
 
-طبری اس مقام پر ان کے دورِ حکومت کے سالوں اور واقعات کے بارے میں جو کچھ کہا گیا، روایت کرتے ہیں۔ ان کے طرزِ حکمرانی کی تفصیلات کے لیے اضافی ماخذ درکار ہے۔
+## جائزہ
+ہرمزد ابن شاپور، ساسانی فارسیوں کے بادشاہ۔ الطبری نے انہیں "ہرمزد ابن شاپور کی حکومت" کے عنوان سے ذکر کیا ہے۔ {cite:tabari-tarikh-abu-al-fadl j.2 p.51}
+
+اس مرحلے پر، الطبری اپنی حکمرانی اور امور کے سالوں کے بارے میں کہی گئی باتیں پیش کرتے ہیں۔ ان کی حکومت کی تفصیلات کے لیے اضافی ذرائع درکار ہیں۔
 
 ## دینوری کے ہاں
-[[person/abu-hanifa-al-dinawari|دینوری]] کہتے ہیں کہ ہرمز بن شاپور نے مانی کو پکڑا، اس کی کھال کھنچوا کر اس میں بھوسا بھروایا اور جندیسابور کے دروازے پر لٹکا دیا، جو آج تک بابِ مانی کہلاتا ہے؛ اس کے پیروؤں کا پیچھا کر کے انہیں قتل کیا، اور تیس سال حکومت کی۔ {cite:akhbar-tiwal-amir p. 47} محقق حاشیے میں بتاتے ہیں کہ مانی بہرام کے دور میں قتل ہوا۔ {cite:akhbar-tiwal-amir p. 47}
+[[person/abu-hanifa-al-dinawari|الدناواری]] وہ کہتا ہے کہ شاپور کے بیٹے ہرمزد نے مانی کو گرفتار کیا، اس کی کھال اتاری، اس پر بھوسہ بھرا، اور گونڈائساپور گیٹ پر پھانسی دی، جو آج بھی مانی گیٹ کہلاتا ہے، اس کے پیروکاروں کا پیچھا کیا اور قتل کیا، اور تیس سال تک حکومت کی۔ {cite:akhbar-tiwal-amir p. 47} مدیر نے حاشیے میں نوٹ کیا ہے کہ مانے کو بہرام کے دور میں پھانسی دی گئی تھی۔ {cite:akhbar-tiwal-amir p. 47}

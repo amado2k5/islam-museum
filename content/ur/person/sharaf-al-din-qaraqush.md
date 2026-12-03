@@ -2,12 +2,13 @@
 id: person/sharaf-al-din-qaraqush
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/sharaf-al-din-qaraqush.md}
 ---
-## خلاصہ
-قراقوش، تقی الدین عمر کے غلام اور [[person/salah-al-din-yusuf-ibn-ayyub|صلاح الدین]] کے بھتیجے تھے۔ ابن اثیر روایت کرتے ہیں کہ وہ ترکوں کے ایک گروہ کے ساتھ مصر سے نفوسہ کے پہاڑوں کی طرف گئے۔ {cite:kamil-ibn-al-athir p.47}
+## جائزہ
+قراقوش، تقی الدین عمر کے مملوک اور بھتیجے [[person/salah-al-din-yusuf-ibn-ayyub|صلاح الدین]]. ابن الاثیر ذکر کرتے ہیں کہ وہ ترکوں کے ایک گروہ کے ساتھ مصر سے فوسا کے پہاڑوں کی طرف روانہ ہوئے {cite:kamil-ibn-al-athir p.47}.
 
-## طرابلس اور افریقیہ
-انہوں نے [[person/masud-ibn-zammam|مسعود بن زمام البلاط]] کے ساتھ اتفاق کیا، جو عبدالمومن کے خلاف بغاوت کر چکے تھے، اور دونوں نے سنہ 568ھ میں طرابلس الغرب فتح کیا ⁦([[event/qaraqush-takes-tripoli-568|طرابلس کی فتح]])⁩۔ انہوں نے اپنے اہل و عیال کو وہاں کے محل میں ٹھہرایا، اور افریقیہ کے بیشتر علاقوں پر قبضہ کیا، سوائے مہدیہ، سفاقس، قفصہ، تونس اور ان کے آس پاس کے علاقوں کے۔ {cite:kamil-ibn-al-athir p.47}
+## طرابلس اور افریقہ
+متفق ہوں [[person/masud-ibn-zammam|مسعود بن زمیم البلات]]، جنہوں نے عبد المؤمن کے خلاف بغاوت کی اور 568 ہجری میں مغربی طرابلس پر قبضہ کر لیا ⁦([[event/qaraqush-takes-tripoli-568|طرابلس کی فتح]])⁩. انہوں نے اپنے خاندان کے محل میں سکونت اختیار کی اور افریقیہ کے بیشتر حصے پر حکومت کی سوائے مہدیہ، صفاقس، قفصہ، تونس اور ان کے آس پاس کے {cite:kamil-ibn-al-athir p.47}.
 
-انہوں نے عربوں کی مدد سے ان علاقوں پر حکومت کی اور قابس میں بڑی دولت جمع کی۔ ان کے حاکم ابو یعقوب یوسف بن عبدالمومن کے دور سے دوری کی وجہ سے انہوں نے پورے افریقیہ پر قبضے کا ارادہ کیا۔ {cite:kamil-ibn-al-athir p.47}
+انہوں نے عربوں کی مدد سے ان زمینوں پر حکومت کی اور جابس میں بڑی دولت جمع کی۔ وہ پورے افریقیہ پر قبضہ کرنے کی خواہش رکھتے تھے کیونکہ اس کے حکمران ابو یعقوب یوسف بن عبدالمعین اس سے بہت دور تھے {cite:kamil-ibn-al-athir p.47}.

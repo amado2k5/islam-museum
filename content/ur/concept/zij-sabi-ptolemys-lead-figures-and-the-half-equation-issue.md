@@ -2,10 +2,11 @@
 id: concept/zij-sabi-ptolemys-lead-figures-and-the-half-equation-issue
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/zij-sabi-ptolemys-lead-figures-and-the-half-equation-issue.md}
 ---
 ## خلاصہ
-البتانی کہتے ہیں کہ بطلیموس نے سبقتِ قمر کو دونوں تعدیلوں میں سے بڑے پر حساب کیا، جب چاند کا تعدیل پانچ اجزاء اور سورج کا دو اجزاء اور تیئیس دقائق ہو؛ تب فرق تقریباً سات اجزاء اور ساڑھے پانچ دقائق بنتا ہے، اور سبقت تقریباً ایک گھنٹہ دیتا ہے۔ وہ کہتے ہیں کہ یہ اس وقت درست نہیں جب چاند کا تعدیل تین اجزاء ہو۔ {cite:zij-sabi-nallino-byblion p.144}۔
+الباطنی کہتے ہیں کہ بطلمیوس نے چاند کی پیش قدمی کو ان کے درمیان بڑے مساوات کی بنیاد پر بنایا، جب چاند پانچ حصوں پر مشتمل ہو اور سورج دو حصے اور تئیس منٹ؛ پھر فرق تقریبا سات حصے اور پانچ اور آدھا منٹ تک پہنچ جاتا ہے، جس سے تقریبا ایک گھنٹہ کی پیش رفت بنتی ہے۔ وہ نشاندہی کرتے ہیں کہ جب چاند کا مساوات تین حصوں پر مشتمل ہو تو یہ فرق لاگو نہیں ہوتا۔ {cite:zij-sabi-nallino-byblion p.144}.
 
-## زیادہ دقیق حساب
-البتانی کے نزدیک بہتر اور زیادہ محکم طریقہ یہ ہے کہ فرق کا نصف اور اس کے چھٹے کا نصف لیا جائے، اور تصحیح شدہ خاصے میں فرق سورج کا ہو تو جمع اور چاند کا ہو تو تفریق کیا جائے، تاکہ چاند کا خاصہ حقیقی اور اوسط اجتماع کے درمیانی وقت کے لیے درست ہو۔ {cite:zij-sabi-nallino-byblion p.145}۔
+## سب سے درست حساب کتاب
+الباطانی کا ماننا ہے کہ بہترین اور زیادہ درست طریقہ آدھا فرق اور چھٹا حصہ لیتا ہے، یا اسے درست شدہ غیر معمولی چیز سے جمع یا منفی کرتا ہے، کیونکہ فرق سورج یا چاند سے تعلق رکھتا ہے، اس لیے چاند کی انومالی حقیقی اور مرکزی جوڑنے کے درمیان درمیانی نقطہ کے لیے موزوں ہے۔ {cite:zij-sabi-nallino-byblion p.145}.

@@ -2,10 +2,11 @@
 id: screen/al-jannah-al-an-2005
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/screen/al-jannah-al-an-2005.md}
 ---
-## خلاصہ
-«جنت اب» ایک فلم ہے جو 2005ء میں فلسطین، فرانس، جرمنی اور ہالینڈ میں بنی، جسے [[person/hany-abu-assad|ہانی ابو اسعد]] نے ڈائریکٹ کیا۔ اس کے نمایاں اداکاروں میں [[person/kais-nashef|قیس ناشف]]، [[person/ali-suliman|علی سلیمان]]، [[person/lubna-azabal|لبنیٰ ازابال]]، [[person/hiam-abbass|ہیام عباس]] اور [[person/amer-hlehel|عامر حلیحل]] شامل ہیں۔ ہانی ابو اسعد کی فلم جو نابلس کے دو فلسطینی دوستوں کے بارے میں ہے جو اسرائیل کے اندر ایک کارروائی کے لیے چنے جاتے ہیں؛ فلسطین کی طرف سے آسکر کے لیے نامزد اور اخلاقی بحث کا سبب۔ {cite:wikidata} {cite:imdb}
+## جائزہ
+"پیراڈائز ناؤ" ایک فلم ہے جو معاصر اسلامی زندگی کے بارے میں ہے، جو 2005 میں ریلیز ہوئی، فلسطین، فرانس، جرمنی اور نیدرلینڈز میں تیار کی گئی، اور ہدایت کاری میں [[person/hany-abu-assad|ہانی ابو اسد]]. اس میں سب سے نمایاں فنکاروں میں سے ایک [[person/kais-nashef|قیس نشیف]], [[person/ali-suliman|علی سلیمان]], [[person/lubna-azabal|لبنا ازبال]], [[person/hiam-abbass|ہیام عباس]] و [[person/amer-hlehel|عامر ہلیل]]. ہانی ابو الاسد کی فلم نابلس میں دو فلسطینی دوستوں کے بارے میں ہے جنہیں اسرائیل کے اندر ایک آپریشن کے لیے منتخب کیا گیا تھا؛ فلسطین کے لیے آسکر نامزد اور وسیع اخلاقی بحث کا مرکز۔ {cite:wikidata} {cite:imdb}
 
 ## سیاق اور استقبال
-اس کے ریکارڈ شدہ انعامات اور اعزازات میں شامل ہیں: Golden Calf for Best Feature Film، European Film Award for Best Screenwriter۔ {cite:wikidata}
+ان کے ایوارڈز اور اعزازات میں شامل ہیں: بہترین فیچر فلم کے لیے گولڈن وہیل، اور بہترین اسکرین رائٹر کے لیے یورپی فلم ایوارڈ۔ {cite:wikidata}

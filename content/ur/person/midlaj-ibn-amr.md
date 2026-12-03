@@ -2,17 +2,19 @@
 id: person/midlaj-ibn-amr
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/midlaj-ibn-amr.md}
 ---
-## خلاصہ
-مذلاج بن عمرو سلمی بنو عبد شمس کے حلیف تھے۔ بلاذری بیان کرتا ہے کہ انہیں صحابیت کا شرف حاصل تھا۔ {cite:futuh-buldan-maarif-1407 p.246}
 
-## ہیت
-بلاذری بعض اہلِ علم سے نقل کرتا ہے کہ وہ کوفہ سے روانہ ہو کر [[event/conquest-of-hit|ہیت]] اور اس کے بعد کے قلعوں کی طرف گئے، اور ان کی فتح کا انتظام کیا، اور فرات پر واقع حدیثہ کی بنیاد رکھی۔ {cite:futuh-buldan-maarif-1407 p.246}
+## جائزہ
+مدلج ابن عمرو السلامی، جو بنی عبدالشمس کے اتحادی ہیں، کہتے ہیں کہ البلدھوری نبی کے ساتھ تھے۔ {cite:futuh-buldan-maarif-1407 p.246}
 
-ان کے بیٹے ہیت میں آباد ہوئے، اور ان کی نسل میں ایک شخص باقی رہا جس کی کنیت ابو ہارون تھی۔ کہا جاتا ہے کہ وہ پہلے سعد بن عمرو بن حرام کے ماتحت تھا۔ {cite:futuh-buldan-maarif-1407 p.246}
+## پھونک مارو
+البلدوری کچھ علماء سے روایت کرتے ہیں کہ وہ کوفہ سے روانہ ہوئے [[event/conquest-of-hit|پھونک مارو]] اور جو قلعے اس نے چھوڑے، انہیں فتح کرنے کی ذمہ داری لی اور دریائے فرات پر جدید قلعہ تعمیر کیا۔ {cite:futuh-buldan-maarif-1407 p.246}
 
-## «الأعلام — خير الدين الزركلي» میں
-مدلاج بن عمرو سلمی، بنو عبد شمس کے حلیف۔ وہ اپنے بھائیوں مالک اور ثقف کے ساتھ بدر اور باقی جدوجہد میں شریک ہوئے اور 50 ہجری میں فوت ہوئے۔
+اس کا بیٹا ہٹ میں آباد ہوا، اور ان میں ابو ہارون نامی ایک شخص بھی رہا۔ کہا جاتا ہے کہ وہ سعد بن عمرو ابن حرام کے خاندان سے تھا۔ {cite:futuh-buldan-maarif-1407 p.246}
+
+## دنیا میں — الزرکلی
+مدلج ابن عمرو السلمی، جو بنی عبد الشمس کے اتحادی تھے۔ انہوں نے بدر کو اپنے بھائیوں مالک، ثقف اور ہر بعد کی جنگ میں نبی کے ساتھ دیکھا، اور سن 50 ہجری میں وفات پائی۔
 
 {cite:isti-ab-ibn-abd-al-barr p.703}

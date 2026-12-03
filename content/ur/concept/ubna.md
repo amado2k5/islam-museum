@@ -1,15 +1,15 @@
 ---
 id: concept/ubna
 lang: ur
-source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-ur-2026-11-19, source: content/en/concept/ubna.md}
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/ubna.md}
 ---
 ## خلاصہ
-فقہاء کے مطابق، ابنا اندرونی مقعد کی ایک حالت ہے جو انسان کو لوط کے لوگوں کے ممنوعہ عمل کی خواہش کرنے پر مجبور کرتی ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1466}
+فقہات کے مطابق اوپنا ایک اندرونی راستبازی کی حالت ہے جو انسان کو لوط کے لوگوں کے ممنوعہ عمل کی خواہش کرنے پر مجبور کرتی ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1466}
 
-## عمومی فیصلہ
-متاثرہ شخص سے کہا جاتا ہے کہ وہ خواہش کے خلاف جدوجہد کرے اور اس کے اسباب سے پرہیز کرے۔ اگر وہ ممنوعہ عمل کرتا ہے تو اس پر لواط کے اصول لاگو ہوتے ہیں؛ اگر کوئی دوسرا اس پر الزام لگائے تو بدنامی کے اصول الزام لگانے والے پر لاگو ہوتے ہیں، جو کہ ایک مقررہ سزا ہے یا اختیاری طور پر۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1467}
+## مجموعی فیصلہ
+زخمی شخص پر لازم ہے کہ وہ خواہش کے خلاف لڑے اور اس کی وجوہات سے گریز کرے۔ اگر ممنوعہ عمل کیا جائے تو لواط کے اصول لاگو ہوتے ہیں؛ اگر کوئی اور اس پر الزام لگائے تو بدنامی کے قواعد ملزم پر لاگو ہوتے ہیں، چاہے وہ مقررہ سزا کے طور پر ہو یا صوابدیدی سزا کے طور پر۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1467}
 
-## گفتگو کے مقامات
-فقہاء ابنہ کو جماعت کی نماز میں امام کی پیروی کے تناظر میں دیکھتے ہیں ⁦(جہاں یہ مندرجہ ذیل کو باطل کر سکتا ہے)⁩، فروخت میں عیب کے اختیار، بدنامی، اور مقررہ سزاؤں کے باب میں لواطت کے قواعد کے تناظر میں۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1467}
+## بحث کے شعبے
+فقیہ اوبنا کو جماعت کی نماز میں امام کی پیروی کے تناظر میں دیکھتے ہیں ⁦(جہاں درج ذیل کو کالعدم قرار دیا جا سکتا ہے)⁩، فروخت اور بہتان میں عیب کے انتخاب کے حوالے سے، اور مقررہ سزاؤں کو الگ کرنے میں لواط کے قواعد میں شامل ہیں۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1467}

@@ -2,13 +2,14 @@
 id: event/tughril-entry-baghdad-447
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/tughril-entry-baghdad-447.md}
 ---
-## خلاصہ
-صلابی بیان کرتے ہیں کہ 447 ہجری میں [[person/tughril-beg|طغرل بیگ]] نے [[place/baghdad|بغداد]] میں بویہیوں کا اثر ختم کر دیا۔ جب وہ خلافت کے دارالحکومت میں داخل ہوئے تو خلیفہ [[person/al-qaim-billah|القائم بامر اللہ]] نے ان کا بڑے اعزاز کے ساتھ استقبال کیا۔ {cite:dawlat-uthmaniyya-salabi p.28-29}
+## جائزہ
+منفی میں لکھا ہے کہ [[person/tughril-beg|تغرل بے]] بوئیدوں کے اثر و رسوخ کا خاتمہ [[place/baghdad|بغداد]] 447 ہجری میں، جب وہ خلافت کے ہیڈکوارٹر میں داخل ہوئے، تو خلیفہ [[person/al-qaim-billah|القائم باؤم اللہ]] میں نے انہیں بڑی عزت کے ساتھ قبول کیا۔ {cite:dawlat-uthmaniyya-salabi p.28-29}
 
-## القاب
-خلیفہ نے انہیں خلعت پہنایا، اپنے پاس بٹھایا، اور «السلطان رکن الدین» کا لقب دیا۔ انہوں نے حکم دیا کہ ان کا نام سکے پر کندہ کیا جائے اور بغداد کی مساجد اور دوسری جگہوں کے خطبوں میں ان کا ذکر کیا جائے۔ اس کے بعد بغداد کے معاملات میں سلجوقی بویہیوں کی جگہ لے بیٹھے۔ {cite:dawlat-uthmaniyya-salabi p.28-29}
+## ان کے القابات
+خلیفہ نے خود کو تیار کیا، ان کے ساتھ بیٹھ گئے، اور انہیں سلطان رکن الدین کا خطاب دیا؛ انہوں نے حکم دیا کہ ان کا نام سکوں پر بنایا جائے اور بغداد کی مساجد اور دیگر جگہوں پر خطبات میں ذکر کیا جائے۔ تب سے، سلجوقیوں نے بغداد میں اقتدار میں بوئیدوں کی جگہ لے لی ہے۔ {cite:dawlat-uthmaniyya-salabi p.28-29}
 
-## رشتے داری
-خلیفہ نے 448 ہجری میں جغری بیگ، جو طغرل بیگ کے بھائی تھے، کی بیٹی سے نکاح کیا، اور طغرل بیگ نے 454 ہجری کے شعبان میں خلیفہ کی بیٹی سے نکاح کیا۔ وہ 455 ہجری کے رمضان میں ستر برس کی عمر میں فوت ہوئے۔ {cite:dawlat-uthmaniyya-salabi p.28-29}
+## مخلوط شادی
+خلیفہ نے 448 ہجری میں جغری بیگ کی بیٹی سے شادی کی، جو تغرل باغ کے بھائی تھے، اور تغرل باغ نے شعبان 454 ہجری میں خلیفہ کی بیٹی سے شادی کی۔ وہ رمضان 455 ہجری میں ستر سال کی عمر میں وفات پا گئے۔ {cite:dawlat-uthmaniyya-salabi p.28-29}

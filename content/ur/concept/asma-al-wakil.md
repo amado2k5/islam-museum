@@ -2,8 +2,8 @@
 id: concept/asma-al-wakil
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/concept/asma-al-wakil.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/asma-al-wakil.md}
 ---
 
 ## خلاصہ
@@ -14,3 +14,8 @@ provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align l
 
 ## سنت میں
 انہوں نے ابو حریرہ کی حدیث میں روایت کی: "اللہ کے انوے نام ہیں، سو کے سوا ایک کے؛ اور جو انہیں یاد کرے گا وہ جنت میں جائے گا۔" {cite:sahih-muslim}.
+
+## اسلامی مواد کے انسائیکلوپیڈیا میں
+کارڈ میں نام "الوکیل" کو اپنی مخلوق کی روزی کے ضامن کے طور پر بیان کیا گیا ہے، جو ان کے امور کا خیال رکھتا ہے، اپنے سرپرست مقرر کرتا ہے، ان کے لیے بائیں بازو کو آسان بناتا ہے، انہیں مشکلات سے بچاتا ہے، اور ان کے معاملات کو کافی کرتا ہے۔ اس میں الخطابی، ابو القاسم التیمی، اور السعدی سے بھی اقتباس ملتا ہے، اور کہا جاتا ہے کہ علماء کے ایک گروہ نے انہیں خوبصورت نام سونپے ہیں، جن میں الخطبی، الحلمی، البیحقی، الاصفہانی، ابن العربی، القرطوبی، ابن الوزير، ابن حجر، السعدی، العثیمین، الحمود، الشربسی، اور نور الحسن خان شامل ہیں {cite:islamenc 104/1609}.
+
+قرآن میں اس نام کے مقامات میں ذکر کیا گیا ہے: [[passage/quran-4-81|4:81]]، [[passage/quran-11-12|11:12]] {cite:islamenc 104/1609}.

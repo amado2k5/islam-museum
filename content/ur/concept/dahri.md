@@ -2,8 +2,8 @@
 id: concept/dahri
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/dahri.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/dahri.md}
 ---
 ## خلاصہ
 اصطلاحات میں، وقت پر مبنی کافر ایک گروہ ہیں جو صدیوں میں واپس جا چکے ہیں اور واقعات کو اس سے منسوب کرتے ہیں، منتخب خالق کے وجود سے انکار کرتے ہیں، اور آخرت، قیامت اور سزا سے انکار کرتے ہیں۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8239}
@@ -19,3 +19,6 @@ provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align l
 ## حکمت
 اگر داہری اصل میں کافر ہے اور کبھی اسلام قبول نہیں کیا، اگر وہ جنگ کی سرزمین میں رہتا ہے تو وہ جنگجو ہے؛ اگر وہ اسلام کی سرزمین میں عارضی تحفظ کے ساتھ رہتا ہے تو وہ محفوظ ہے؛ اور اگر وہ ذمہ کے معاہدے کے تحت ابدی حفاظت میں رہتا ہے تو وہ ذمی ہے، اور ہر ایک پر حکم اس کی جگہ طے ہوتا ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8240}
 جہاں تک مسلمان تھا اور پھر 'زمانہ زمان' کہہ کر اور واقعات کو منتخب خالق کے نام سے منسوب کرنے سے انکار کر کے کفر کا اعلان کیا، وہ مرتد ہے اور اس کا حکم ارتداد کے باب میں ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8240}
+
+## اسلامی مواد کے انسائیکلوپیڈیا میں
+ابدی کارڈ انہیں ایک ایسے گروہ کے طور پر بیان کرتا ہے جو دنیا کی دائمی حیثیت اور اس کی غیر فنا ہونے پر یقین رکھتا ہے، اور ذکر کرتا ہے کہ وہ اسلام سے پہلے ظاہر ہوئے، وہ وقت کو وجود کی بنیادی وجہ سمجھتے ہیں، کہ وہ غیر تخلیق شدہ اور لامتناہی ہے، اور مادہ کا کوئی اختتام نہیں۔ یہ کہتا ہے کہ کچھ علماء انہیں عربوں کا منحرف قرار دیتے ہیں، اور انہیں تین گروہوں میں تقسیم کرتے ہیں: وہ جو کہتے ہیں کہ دنیا خود وجود میں آئی، وہ جو یقین رکھتے ہیں کہ وہ مر جائیں گے اور ہمیشہ زندہ رہیں گے، اور وہ جو تسلیم کرتے ہیں کہ خدا نے انہیں پیدا کیا ہے لیکن قیامت اور فنا سے انکار کرتے ہیں۔ زبان میں کہا گیا ہے کہ وقت دنیاوی زندگی کا طویل اور دورانیہ ہے {cite:islamenc 109/10476}.

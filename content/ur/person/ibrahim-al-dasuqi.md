@@ -2,12 +2,14 @@
 id: person/ibrahim-al-dasuqi
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/ibrahim-al-dasuqi.md}
 ---
-## خلاصہ
-ابراہیم الدسوقی الہاشمی الشافعی القرشی، برہامیہ خرقہ کے شیخ، اور اپنے حلقے میں "المحاضرات القدسیہ" کے مصنف۔ ان کا انتقال سنہ 676ھ میں ہوا۔ {cite:shadharat-dhahab p.359}
 
-## ان کے بارے میں روایات
-ابن العماد "شذرات الذہب" میں بیان کرتے ہیں کہ دلوں کے خیالات پر کلام کی سربراہی ان پر ختم ہو گئی۔ وہ ان کی طرف منسوب شیوخ کی کرامات بھی ذکر کرتے ہیں، جن میں سے یہ ہے کہ وہ تمام زبانیں بولتے تھے، جانوروں اور پرندوں کی زبان جانتے تھے، اور گہوارے میں روزہ رکھتے تھے۔ {cite:shadharat-dhahab p.359}
+## نظرة عامة
+إبراهيم الدسقي الهاشيمي الشافعي القرشي، شيخ الطريقة البرهامية، وفي دائرة شعبه مؤلف *المحضرة القدسيا*. توفي عام 676 ه. {cite:shadharat-dhahab p.359}
 
-یہ خبریں "ذُکر عنہ" ⁦(ان کے بارے میں ذکر کیا گیا)⁩ کے انداز میں نقل ہوئی ہیں، اس لیے ان کی تصدیق کے لیے اضافی ماخذ کی ضرورت ہے۔
+## ما ورد عنه
+يقول ابن العماد في *شظهرة الذهب* إن قيادة الكلام على أفكار الناس جاءت إليه. ويذكر العجائب التي رويت عنه كشيخ: أنه كان يتحدث كل اللغات، ويعرف لغات الوحوش والطيور، وأنه يصوم وهو لا يزال في المهد. {cite:shadharat-dhahab p.359}
+
+تقدم هذه التقارير بعبارة "ذكر عنه"، والتحقق منها يحتاج إلى مصدر إضافي.

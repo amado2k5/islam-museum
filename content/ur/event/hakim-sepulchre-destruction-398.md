@@ -2,15 +2,16 @@
 id: event/hakim-sepulchre-destruction-398
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/hakim-sepulchre-destruction-398.md}
 ---
-## خلاصہ
-سیوطی کے مطابق سنہ 398ھ میں [[person/al-hakim-bi-amr-allah|الحاکم]] نے بیت المقدس کا کلیسائے قیامہ اور مصر کے تمام کلیسا منہدم کر دیے {cite:tarikh-khulafa-minhaj-1434 p.637-638}۔
+## جائزہ
+سال 398 ہجری [[person/al-hakim-bi-amr-allah|الحکیم]] السویتی کے مطابق، انہوں نے یروشلم میں چرچ آف دی ہولی سیپولکر اور مصر کے تمام گرجا گھروں کو بھی مسمار کر دیا۔ {cite:tarikh-khulafa-minhaj-1434 p.637-638}
 
-## اہلِ کتاب پر پابندیاں
-اس نے عیسائیوں کو حکم دیا کہ وہ گردن میں صلیب لٹکائیں، جس کا قد ایک ذراع اور وزن مصری پانچ رطل ہو۔ یہودیوں کو حکم دیا کہ اتنے ہی وزن کی لکڑی کی تختیاں اٹھائیں اور سیاہ عمامے پہنیں۔ ان میں سے ایک گروہ مسلمان ہو گیا {cite:tarikh-khulafa-minhaj-1434 p.637-638}۔
+## کتاب کے لوگوں کے خلاف اقدامات
+عیسائیوں کو حکم دیا گیا کہ وہ اپنی گردن میں صلیبیں لٹکائیں، ہر صلیب ایک بازو لمبی اور پانچ مصری پاؤنڈ وزنی تھی۔ یہودیوں کو حکم دیا گیا کہ وہ اسی وزن کے لکڑی کے ٹکڑے اٹھائیں اور سیاہ پگڑیاں پہنیں۔ ان میں سے ایک گروہ مسلمان بن گیا۔ {cite:tarikh-khulafa-minhaj-1434 p.637-638}
 
 ## اس کے بعد
-اس کے بعد حاکم نے کلیساؤں کی واپسی اور خرید و فروخت کی اجازت دی، اور جو شخص جبراً مسلمان ہوا تھا اسے اپنے دین کی طرف لوٹنے کی اجازت دی {cite:tarikh-khulafa-minhaj-1434 p.637-638}۔
+پھر حکم نے گرجا گھروں کی تعمیر نو کی اجازت دی اور جو لوگ مجبور کیے گئے تھے انہیں اپنے مذہب کی طرف واپس جانے کی اجازت دی گئی۔ {cite:tarikh-khulafa-minhaj-1434 p.637-638}
 
-اس روایت کا مدار ایک ہی مآخذ پر ہے، اس کے لیے اضافی ماخذ درکار ہے۔
+جو بات یہاں بیان نہیں کی گئی: بیانیہ ایک ہی ماخذ پر منحصر ہے۔ ایک اضافی ماخذ کی ضرورت ہے۔

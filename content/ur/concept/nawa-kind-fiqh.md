@@ -2,14 +2,15 @@
 id: concept/nawa-kind-fiqh
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/nawa-kind-fiqh.md}
 ---
 ## خلاصہ
-نوع لغت میں قسم یا صنف کو کہتے ہیں، اور جرجانی کے نزدیک یہ ایسے بہت سے مختلف افراد پر بولا جانے والا لفظ ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16665}
+لغوی معنی میں 'نو' ایک قسم یا طبقہ ہے؛ جرجانیوں نے اسے اپنے ارکان کی طرف سے کئی مختلف چیزوں کے لیے ایک اصطلاح کے طور پر بیان کیا۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16665}
 
-## زکوٰۃ پر اثر
-اگر مویشی ایک ہی نوع کے ہوں تو زکوٰۃ اسی نوع سے دی جائے گی؛ جمہور بکری کے بدلے بھیڑ اور اس کے برعکس قیمت کا لحاظ رکھتے ہوئے جائز کہتے ہیں، جبکہ حنفیہ اس سے منع کرتے ہیں۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16666}
-اگر انواع مختلف ہوں تو حنابلہ اور شافعیہ کے اظہر قول کے مطابق مالک جو چاہے قیمت کے حساب سے تقسیم کر کے دے سکتا ہے، جبکہ حنفیہ انواع کو باہم ملا دیتے ہیں۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16666} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16667}
+## زکوٰۃ پر اس کا اثر
+اگر مویشی ایک ہی قسم کے ہوں تو زکات اسی قسم سے لیا جاتا ہے؛ زیادہ تر فقہاء بھیڑ کو بکریوں کے بدلے اور اس کے برعکس قیمت کے حساب سے دینے کی اجازت دیتے ہیں، جبکہ حنفی اس کی ممانعت کرتے ہیں۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16666}
+اگر اقسام مختلف ہوں تو حنبلی اور زیادہ پائیدار شافعی نظریہ مالک کو اپنی پسند کی قیمت دینے کی اجازت دیتے ہیں، جبکہ حنفی اقسام کو یکجا کرتے ہیں۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16666} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16667}
 
-## پھل، کھیتی اور نقدی
-پھلوں اور کھیتی کی انواع کو نصاب پورا کرنے کے لیے ملایا جاتا ہے، اور سونے کو چاندی کے ساتھ ملانے میں اختلاف ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16667}
+## فصلیں اور پیسہ
+پھلوں اور فصلوں کی اقسام کو حد مکمل کرنے کے لیے منسلک کیا جاتا ہے؛ سونا اور چاندی متنازعہ ہیں۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16667}

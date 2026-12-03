@@ -2,16 +2,17 @@
 id: object/al-uzza
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/object/al-uzza.md}
 ---
 ## خلاصہ
-عزیٰ وہ بت ہے جسے عربوں نے [[place/wadi-nakhla|وادیٔ نخلہ]] میں منات اور لات کے بعد اختیار کیا، اور یہ [[object/manat|منات]] اور [[object/al-lat|لات]] کے ساتھ الرحیق المختوم کی عرض میں ان کے سب سے بڑے بتوں میں سے ہے۔ {cite:mubarakpuri-raheeq p.35} {cite:mukhtasar-sirat-al-rasul p.12}۔
+الاقصیٰ وہ مجسمہ ہے جس کے عادی عرب ہیں [[place/wadi-nakhla|وادی نخلہ]] منات کے بعد، خدا کی قسم۔ کے ساتھ [[object/manat|منات]] و [[object/al-lat|لیٹ]]، ناول 'دی سیلڈ نیکٹر' میں ان کے عظیم ترین آئیڈلز میں سے ایک تھا {cite:mubarakpuri-raheeq p.35} {cite:mukhtasar-sirat-al-rasul p.12}.
 
-## بتوں کی ترتیب میں
-ان کے قدیم ترین بتوں میں سے منات تھا، پھر انہوں نے طائف میں لات بنایا، پھر وادیٔ نخلہ میں عزیٰ بنایا؛ یہ تین ان کے سب سے بڑے بت تھے، پھر حجاز کے ہر خطے میں شرک اور بتوں کی کثرت ہو گئی۔ {cite:mubarakpuri-raheeq p.35} ان کی عبادت کی رسومات [[concept/ibadat-al-asnam-jahiliyya|جاہلیت میں بت پرستی]] میں ہیں۔
+## مجسموں کے ترتیب میں
+ان کے قدیم ترین بتوں میں منات شامل تھا۔ پھر انہوں نے طائف کے اللات پر قبضہ کیا، پھر وادی نخلہ میں العزا پر قبضہ کیا۔ یہ تینوں ان کے سب سے بڑے بت تھے۔ پھر شرک مذہب بڑھا، اور بت حجاز کے ہر حصے میں پھیل گئے {cite:mubarakpuri-raheeq p.35}. اس کی عبادتی رسومات درج ذیل ہیں: [[concept/ibadat-al-asnam-jahiliyya|قبل از اسلام دور میں بت پرستی]].
 
-## جو یہاں نہیں بیان ہوا
-قریش کی عزیٰ کی تعظیم اور فتح کے بعد خالد بن ولید کو اسے گرانے کے لیے بھیجنا، اندراج میں ہے۔
+## یہاں کیا بات نہیں کی گئی
+قریش کی العزہ کی تعظیم اور فتح کے بعد خالد بن ولید کو اس کے داخلی راستوں پر اسے گرانے کے لیے بھیجنا۔
 
-## چھوٹے زائرین کے لیے
-عزیٰ مکہ اور طائف کے درمیان ایک وادی کا بت تھا، جس کی قریش تعظیم کرتے تھے، یہاں تک کہ مکہ کی فتح کے بعد وہ گرا دیا گیا۔
+## نوجوان زائرین کے لیے
+العزہ مکہ اور طائف کے درمیان وادی میں ایک مجسمہ ہے۔ قریش نے اس کی عبادت کی یہاں تک کہ مکہ کی فتح کے بعد اسے منہدم کر دیا گیا۔

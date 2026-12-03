@@ -2,17 +2,18 @@
 id: polity/ghurid-dynasty
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/polity/ghurid-dynasty.md}
 ---
-## خلاصہ
-غوری سلطنت، غور کے بادشاہ بنو حسین کی حکومت، جو ابن خلدون کے مطابق بنو سبکتکین کے بعد ریاست کی مالک ہوئی۔ اسے [[person/ala-al-din-husayn-ghuri|علاء الدین الحسین]] نے قائم کیا۔ {cite:tarikh-ibn-khaldun-ibar}
+## جائزہ
+غورید ریاست، بنو حسین ریاست، غور بادشاہ، جو سبٹاکین بانو کے بعد اقتدار میں تھے ابن خلدون کے مطابق۔ قائم کردہ [[person/ala-al-din-husayn-ghuri|علاءالدین حسین]]. {cite:tarikh-ibn-khaldun-ibar}
 
-## عروج
-سبکتکین کے زمانے میں یہ غور کے علاقے کے بادشاہ تھے، اور ان کی حکومت بیروز کوہ کے دور میں مضبوط ہوئی۔ {cite:tarikh-ibn-khaldun-ibar}
+## ترقی
+وہ سوبکتاکن کے زمانے میں گور کی سرزمین میں بادشاہ تھے، اور ان کی حکمرانی فیروزکوہ سے مضبوطی سے ترقی پذیر ہوئی۔ {cite:tarikh-ibn-khaldun-ibar}
 
-بہرام شاہ غزنوی نے محمد بن حسین کو قتل کیا، اور ان کے بھائی شوری کو غزنی کے دروازے پر سولی دی۔ ان کے دوسرے بھائی علاء الدین الحسین نے لشکر کشی کی اور 547 ہجری میں غزنی پر قبضہ کر کے اسے جلا دیا۔ {cite:tarikh-ibn-khaldun-ibar}
+بہرام شاہ غزنوی نے محمد ابن حسین اور ان کے بھائی شوریٰ عبد کو غزنہ کے دروازے پر قتل کر دیا۔ ان کے بھائی علاء الدین حسین نے 547 ہجری میں غزنہ پر قبضہ کر کے جلا دیا۔ {cite:tarikh-ibn-khaldun-ibar}
 
 ## غیاث الدین اور شہاب الدین
-ریاست ان کے بھتیجوں غیاث الدین اور شہاب الدین کے ہاتھ میں مستحکم ہوئی۔ ان دونوں نے خراسان اور ہندوستان کے علاقوں کو زیر کیا، یہاں تک کہ شہاب الدین نے دہلی قطب الدین ایبک کو جاگیر میں دے دیا۔ {cite:tarikh-ibn-khaldun-ibar}
+ریاست اس کے بھتیجوں، غیاث الدین اور شہاب الدین کے ساتھ آباد ہوئی۔ انہوں نے خراسان اور ہندوستان کی زمینوں کو زیر کیا، یہاں تک کہ شہاب الدین نے دہلی کو قطب الدین ایبک کا مرکز قرار دیا۔ {cite:tarikh-ibn-khaldun-ibar}
 
-مزید ماخذ درکار ہے: ریاست کے قیام اور اختتام کی تاریخیں ڈیٹا میں درج نہیں ہیں۔
+ایک دوسرا ماخذ درکار ہے: قیام اور اختتام کی تاریخیں ڈیٹا میں درج نہیں ہوتیں۔

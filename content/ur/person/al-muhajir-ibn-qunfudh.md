@@ -2,7 +2,8 @@
 id: person/al-muhajir-ibn-qunfudh
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/al-muhajir-ibn-qunfudh.md}
 ---
 ## خلاصہ
-المہاجر بن قنفذ بن عمیر القرشی التیمی، صحابی؛ کہا جاتا ہے کہ ان کا نام عمرو تھا۔ نبی سے روایت کی، ابو ساسان حصین بن المنذر نے ان سے۔ بصرہ میں سکونت اور وفات۔ تواریخ کتاب میں نہیں۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13368}
+مہاجر ابن قنفض بن عمیر القرشی التمی، جو نبی کے صحابہ تھے، کہا جاتا ہے کہ ان کا نام عمرو تھا، اور انہیں مہاجر اس لیے کہا گیا کیونکہ وہ رسول اللہ کے پاس آئے اور کہا کہ یہ ایک حقیقی مہاجر ہے۔ یہ بھی کہا جاتا ہے کہ انہوں نے مکہ کی فتح کے دن اسلام قبول کیا، بصرہ میں آباد ہوئے اور وہیں وفات پائی۔ انہوں نے نبی سے روایت کی، اور ابو حسن حسین بن المنذر نے ان سے روایت کی۔ ابو داؤد، نسائی، اور ابن مجاح نے ان سے روایت کی۔ (?-?) . {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13368}

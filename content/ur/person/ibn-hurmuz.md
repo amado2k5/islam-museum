@@ -2,8 +2,8 @@
 id: person/ibn-hurmuz
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/ibn-hurmuz.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/ibn-hurmuz.md}
 ---
 ## جائزہ
 عبدالرحمن ابن هرمز، ابو داؤد، جو بنی ہاشم کے ایجنٹوں میں سے ایک تھے، جنہیں الارج کہا جاتا تھا، مدینہ سے تعلق رکھنے والے ایک حفظ کنندہ اور قرآن پڑھنے والے تھے {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 340}. الزرقالی اپنے والد کے نام پر تنازعے کی طرف اشارہ کرتے ہیں {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 340}.

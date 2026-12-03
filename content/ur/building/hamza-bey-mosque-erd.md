@@ -2,8 +2,8 @@
 id: building/hamza-bey-mosque-erd
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/building/hamza-bey-mosque-erd.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/building/hamza-bey-mosque-erd.md}
 ---
 ## جائزہ
 حمزہ بے کا نام اس صحن یا قلعے سے ماخوذ ہے جو انہوں نے عثمانی دور میں تعمیر کیا تھا؛ یہ سلیمان اعظم کے دور حکومت میں تعمیر ہوا اور 1860 کی دہائی میں بودا کے گورنر اسماعیل پاشا نے اسے بحال کیا۔ {cite:yilmaz-ottoman-architecture-hungary-2024 p. 189}

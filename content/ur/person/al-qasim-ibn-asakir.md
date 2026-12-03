@@ -2,10 +2,11 @@
 id: person/al-qasim-ibn-asakir
 lang: ur
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/al-qasim-ibn-asakir.md}
 ---
-## جائزہ
-قاسم بن علی بن حسن بن ہبۃ اللہ، ابو محمد، ابن عساکر، دمشق کے محدث تھے۔ وہ مصر گئے اور وہاں کے لوگوں نے ان سے علم لیا۔ وہ تاریخ کبیر کے مصنف کے بیٹے ہیں۔ زرکلی ان کے سال 527 سے 600 ہجری، یعنی 1133 سے 1203 عیسوی بتاتے ہیں {cite:alam-zirikli-dar-al-ilm-2002 vol. 5 p. 178}۔
+## نظرة عامة
+القاسم بن علي بن الحسن بن حبة الله، أبو محمد، ابن عسقر، كان عالم حديث من دمشق. زار مصر وأخذه أهلها. كان ابن مؤلف التاريخ العظيم. يذكر الزركلي سنواته من 527 إلى 600 ه، 1133 إلى 1203 م {cite:alam-zirikli-dar-al-ilm-2002 vol. 5 p. 178}.
 
-## تصانیف
-زرکلی ان کی کتابوں میں فضل المدینہ؛ الجامع المستقصی فی فضائل الاقصی، مخطوط؛ الجہاد؛ املا کرائی ہوئی مجالس؛ اور خلیل کی زیارت کی فضیلت، ان کی قبر کے مقام اور ان کے معزز بیٹوں کی قبروں پر کتاب، مخطوط، کا ذکر کرتے ہیں۔ وہ کہتے ہیں کہ انہوں نے اس آخری کتاب کا ایک محتاط لکھا ہوا نسخہ حاصل کیا جو سن 725 میں لکھا گیا تھا {cite:alam-zirikli-dar-al-ilm-2002 vol. 5 p. 178}۔
+## أعماله
+يذكر الزركلي من بين كتبه فضل المدينة؛ جامع المستقسى في فدائل الأقصى، بمخطوطة؛ الجهاد؛ الجلسات التي أملي عليها؛ والعمل على فضيلة زيارة الخليل، مكان قبره وقبور أبنائه، في مخطوطة. يقول الزرقلي إنه حصل على نسخة مكتوبة بعناية من ذلك العمل الأخير، كتبت في عام 725 {cite:alam-zirikli-dar-al-ilm-2002 vol. 5 p. 178}.

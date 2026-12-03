@@ -2,14 +2,15 @@
 id: event/yawm-al-jufar
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/yawm-al-jufar.md}
 ---
-## خلاصہ
-یوم الجفار، جسے اس میں مارے جانے والوں کی کثرت کی وجہ سے الصیلم بھی کہا جاتا ہے۔ ابن الاثیر اسے اسلام سے پہلے کے عربوں کے ایام میں شمار کرتے ہیں۔ {cite:kamil-ibn-al-athir p. 466}
+## جائزہ
+یوم جعفر، جسے السیلام بھی کہا جاتا ہے کیونکہ اس میں بہت سے جانی نقصان ہوئے، ابن الاثیر نے عربوں کے اسلام سے پہلے کے دنوں سے روایت کیا ہے۔ {cite:kamil-ibn-al-athir p. 466}
 
-## واقعہ
-یوم النسار کے ایک سال بعد، جن عربوں نے وہ دن دیکھا تھا وہ اپنے سرداروں کے ساتھ جمع ہوئے اور الجفار میں آمنے سامنے آئے۔ [[group/banu-tamim|تمیم]] ثابت قدم رہے، اور [[group/banu-amir-ibn-sasaa|بنو عامر]] میں قتل بہت بڑھ گیا، خاص کر بنو عمرو بن تمیم میں۔ {cite:kamil-ibn-al-athir p. 466}
+## کیا ہوا
+فاتحین کے دن کی سالگرہ پر، جو عرب اس منظر کے گواہ تھے، اپنے رہنماؤں کے ساتھ جمع ہوئے اور الجفار میں جمع ہوئے۔ [[group/banu-tamim|تمیم]] ٹھیک کر دیا گیا، اور قتل میں اضافہ ہوا [[group/banu-amir-ibn-sasaa|بنی عامر]]، خاص طور پر بنی عمرو ابن تمیم کے درمیان۔ {cite:kamil-ibn-al-athir p. 466}
 
-ابن الاثیر بیان کرتے ہیں کہ مالک بن کعب، جو جواب قنب العیر کے نام سے مشہور تھے، اپنی دونوں سوکنوں کو چھوڑ کر بھاگ گئے۔ وہ تمیم کے گروہ کے بارے میں بشر بن ابی خازم کا ایک شعر بھی نقل کرتے ہیں۔ {cite:kamil-ibn-al-athir p. 466}
+ابن الاثیر کہتے ہیں کہ ملک بن کعب، جنہیں 'قنب العر' کا جواب کہا جاتا ہے، اپنی بیویوں سے فرار ہو گئے۔ وہ بشر ابن ابی خاظم کی ایک نظم نقل کرتے ہیں جو تمیم کے گروہ سے ہے۔ {cite:kamil-ibn-al-athir p. 466}
 
-مقتولوں کی تعداد یہاں درج نہیں۔ تاریخ تقریبی ہے۔
+جو یہاں شامل نہیں ہے: مرنے والوں کی تعداد۔ تاریخ تقریبا ہے۔

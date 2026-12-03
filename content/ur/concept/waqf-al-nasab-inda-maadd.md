@@ -2,8 +2,8 @@
 id: concept/waqf-al-nasab-inda-maadd
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/waqf-al-nasab-inda-maadd.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/waqf-al-nasab-inda-maadd.md}
 ---
 ## جائزہ
 المسعودی کا ذکر ہے کہ نبی نے لوٹ مار میں معاد ابن عدنان سے تجاوز کرنے کی اجازت نہیں دی، اس لیے لوگ اس مقام پر رک گئے۔ اس کی وضاحت نسلوں کے فاصلے اور طویل عرصے میں آراء کی تنوع سے ہوتی ہے۔ {cite:muruj-al-dhahab p.565-566}

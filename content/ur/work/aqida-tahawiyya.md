@@ -2,10 +2,11 @@
 id: work/aqida-tahawiyya
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/work/aqida-tahawiyya.md}
 ---
-## موجز
-«العقیدۃ الطحاویۃ» اہلِ سنت و الجماعت کے عقیدے پر ایک مختصر رسالہ ہے، جسے ابو جعفر [[person/al-tahawi|طحاوی]] نے لکھا۔ اس میں انہوں نے واضح کیا کہ یہ ملت کے فقہاء ابو حنیفہ، ابو یوسف اور محمد بن الحسن کا عقیدہ ہے۔ {cite:aqida-tahawiyya}
+## نظرة عامة
+"عقيدة الطهوية"، رسالة قصيرة عن عقيدة أهل السنة والجماعة، كتبها أبو جعفر [[person/al-tahawi|الطحاوي]]. وذكر فيه أنه عقيدة فقهاء الجماعة، أبو حنيفة، أبو يوسف ومحمد بن الحسن. {cite:aqida-tahawiyya}
 
-## ساخت
-مستند ایڈیشن میں تقریباً 134 مرقّم بند ہیں، جو صفحہ 7 سے 32 تک ہیں۔ یہ ایک مقدمے سے شروع ہوتا ہے جو تین فقہاء کا نام لیتا ہے۔ پھر توحید، قرآن، اللہ کے دیدار، تقدیر، ایمان، آخرت، صحابہ اور خلافت کے بارے میں بند آتے ہیں۔ آخر میں کچھ نامزد فرقوں کا بیان ہے، جن میں مشبہہ، معتزلہ، جہمیہ، جبریہ اور قدریہ شامل ہیں۔ {cite:aqida-tahawiyya}
+## هيكله
+في الطبعة المقبولة يحتوي على حوالي 134 مقالة مرقمة في الصفحات 7 إلى 32. يبدأ بمقدمة تذكر الفقهاء الثلاثة. ثم تأتي مقالات عن الوحدة الإلهية، القرآن، رؤية الله، القدر، الإيمان، الحياة الآخرة، الصحابة والخلافة. وينتهي ببيان عن الطوائف المسماة، من بينها المتجسدون، المعتزلة، الجهمية، الجبرية والقادرية. {cite:aqida-tahawiyya}

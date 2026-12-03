@@ -2,12 +2,15 @@
 id: concept/al-hisab
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/concept/al-hisab.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/al-hisab.md}
 ---
 
 ## خلاصہ
 قیامت کے دن حساب کا حکم قرآن اور سنت سے طے ہوتا ہے: ہر قوم کو اس کے رہنما کے ساتھ بلایا جاتا ہے، ہر ایک اپنا ریکارڈ لیتا ہے—جو اسے دائیں ہاتھ میں پاتا ہے اسے آسان حساب سے پرکھا جاتا ہے اور خوشی سے واپس آتا ہے؛ اور جو پیچھے سے وصول کرتا ہے وہ تباہی کا اعلان کرتا ہے۔
 
-## نصوص میں
+## متون میں
 حدیث میں، خدا مومن کے قریب آتا ہے تاکہ اپنے گناہوں کا اعتراف کرے، پھر کہتا ہے: "میں نے دنیا میں تمہارے لیے یہ سب چھپایا ہے، اور آج میں تمہیں معاف کرتا ہوں"—اور وہ ان لوگوں کو سزا دیتا ہے جو اس کی تفصیل سے جانچتے ہیں۔
+
+## اسلامی مواد کے انسائیکلوپیڈیا میں
+اکاؤنٹ کارڈ فیصلے کو اس وقت کے طور پر بیان کرتا ہے جب کوئی شخص خدا کے سامنے کھڑا ہوتا ہے تاکہ اس کے اعمال کے بارے میں سوال کیا جائے، اور الہی انصاف محسن کے اجر میں مجسم ہوتا ہے جو اس کی مہربانی اور ظالم کے ہاتھوں کی کمائی کے بدلے میں ملتا ہے۔ یہ ہمیں یہ بھی یاد دلاتا ہے کہ ترازو قائم کریں اور ہر شخص کو اس کے کام کے ذرم کے وزن کے طور پر دیکھیں۔ {cite:islamenc 115/35863}

@@ -2,32 +2,33 @@
 id: concept/shilam
 lang: ur
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/shilam.md}
 ---
 
 ## ماہیت
-ایک گھاس جو گندم کے بیچ اگتی ہے {cite:canon-ibn-sina-print-v1 p.672}۔
+گندم کے درمیان اگنے والی جڑی بوٹی {cite:canon-ibn-sina-print-v1 p.672}
 
 ## مزاج
-اسے گرم کرنے میں پہلے درجے کی ابتدا میں اور خشک کرنے میں دوسرے درجے کی انتہا میں رکھا جا سکتا ہے {cite:canon-ibn-sina-print-v1 p.672}۔
+اسے پہلے ہیٹ سائیکل کے آغاز اور دوسرے خشک کرنے کے چکر کے آخر میں رکھا جا سکتا ہے۔ {cite:canon-ibn-sina-print-v1 p.672}
 
-## افعال اور خواص
-لطیف، جلا دینے والی اور تحلیل کرنے والی {cite:canon-ibn-sina-print-v1 p.672}۔
+## افعال اور خصوصیات
+فرقہ اور پگھلنا {cite:canon-ibn-sina-print-v1 p.672}
 
 ## زینت
-گندھک کے ساتھ بہق پر لگائی جائے تو نفع دیتی ہے {cite:canon-ibn-sina-print-v1 p.672}۔
+وائٹلیگو کو سلفر اور فوائد کے ساتھ رگڑیں {cite:canon-ibn-sina-print-v1 p.672}
 
 ## ورم اور پھنسیاں
-السی کے بیج کے ساتھ ورموں اور خنازیر کو تحلیل کرتی ہے، اور کبوتر کی بیٹ اور السی کے بیج کے ساتھ انہیں پھاڑ دیتی ہے {cite:canon-ibn-sina-print-v1 p.672}۔
+السی کے بیج، سوجن اور سکروفولا کے ساتھ، اور کبوتر کے گوبر اور السی کے بیج کے ساتھ، یہ پھٹ جاتے ہیں {cite:canon-ibn-sina-print-v1 p.672}
 
-## زخم اور قرحے
-گندم کے ساتھ اگنے والی کو قرحوں پر لگایا اور چھڑکا جاتا ہے تو نفع دیتی ہے، دانوں پر لگائی جاتی ہے، اور کبھی مولی کے چھلکے کے ساتھ زخموں پر لیپ کی جاتی ہے تو نفع دیتی ہے {cite:canon-ibn-sina-print-v1 p.672}۔
+## زخم اور زخم
+اگر یہ گندم کے ساتھ اگتا ہے تو اسے السر پر لگایا جاتا ہے اور اس پر چھڑک دیا جاتا ہے، پھر کھجور کے پتوں پر لگایا جاتا ہے، اور کبھی کبھار مولی کی جلد والے زخموں پر کمپریس کی صورت میں لگایا جاتا ہے۔ فوائد {cite:canon-ibn-sina-print-v1 p.672}
 
 ## جوڑ
-قراطن کے پانی میں پکا کر عرق النسا پر لیپ کیا جاتا ہے {cite:canon-ibn-sina-print-v1 p.672}۔
+کیراٹن کے پانی میں پکائیں اور سائٹیکا پر کمپریس کی طرح لگائیں {cite:canon-ibn-sina-print-v1 p.672}
 
 ## سر کے اعضاء
-نشہ اور سرسام کی کیفیت پیدا کرتی ہے {cite:canon-ibn-sina-print-v1 p.672}۔
+یہ آپ کو حیران کر دیتا ہے اور چکر آ جاتا ہے۔ {cite:canon-ibn-sina-print-v1 p.672}
 
 ## رحم، حیض، جنین اور باہ ⁦(کتاب کی منقول فہرست، بانی کے فیصلے کے لیے موقوف)⁩
-کتاب درج کرتی ہے کہ اس کی دھونی حمل میں مدد دیتی ہے، خاص طور پر جو کے ستو کے ساتھ {cite:canon-ibn-sina-print-v1 p.672}۔
+کتاب میں ذکر ہے کہ جب اسے جراثیم کش کے طور پر استعمال کیا جائے تو یہ حمل میں مدد دیتا ہے، خاص طور پر جو کے کھانے میں۔ {cite:canon-ibn-sina-print-v1 p.672}

@@ -2,8 +2,8 @@
 id: concept/rukuh-fiqh
 lang: ur
 source_lang: ar
-translators: []
-status: draft
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/rukuh-fiqh.md}
 ---
 ## خلاصہ
-رکوع نماز کا رکن ہے؛ اس میں اطمینان جمہور کے نزدیک فرض ہے اور حنفی اسے واجب کہتے ہیں۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8972} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8973} مخلوق کے سامنے تعظیم کے طور پر رکوع کرنا جائز نہیں۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8981}
+روکو جھکنے کی زبان ہے، اور دعا میں، سر کو خاص انداز میں جھکا کر کمر کو جھکا کر تاکہ گھٹنوں کو سکون ملے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8972} یہ ایک ستون ہے جو اتفاق رائے سے آیت 'سجدہ کرو' اور اس حدیث پر مبنی ہے جو اپنی نماز میں غلطی کرتا ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8972} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8973} اکثریت نے کہا کہ اس میں سکون واجب ہے، جبکہ حنفیوں نے اسے فرض قرار دیا۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8973} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8974} تقسیم شدہ شکل یہ ہے کہ ہتھیلیاں گھٹنوں تک نیچے جھکیں، اور سب سے مکمل شکل کمر اور گردن کو سیدھا کرنا ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8974} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8975} عبادت گزار جماعت کے سامنے سجدہ کرنے کی تکبر کے دوران ہاتھ اٹھاتا ہے اور سجدہ کے دوران تکبیر پڑھتا ہے۔ حنفیوں کا کہنا ہے کہ وہ صرف احرام کے دوران ہاتھ اٹھاتے ہیں۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8976} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8977} تسبیح سجدہ کے لیے تجویز کی گئی ہے، لیکن اس کے حکم اور تعداد میں فرق ہے، اور سجدی کے دوران تلاوت ناپسندیدہ ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8978} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8979} امام کے لیے یہ ناپسندیدہ ہے کہ اگر پیروکاروں کے لیے مشکل ہو تو وہ اندرونی حرکت کے انتظار میں سجدہ کرنا طویل کرے، اور یہ بھی ناپسندیدہ ہے کہ وہ اللہ کے علاوہ کسی اور کے سامنے سجدہ کرے، چاہے نیت دوسروں کی تعریف کرنا ہی کیوں نہ ہو، جو کہ کفر ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8980} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8981}

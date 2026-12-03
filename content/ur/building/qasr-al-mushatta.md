@@ -2,15 +2,16 @@
 id: building/qasr-al-mushatta
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/building/qasr-al-mushatta.md}
 ---
-## خلاصہ
-ایک صحرائی محل جس کی تعمیر مکمل نہ ہو سکی، اسے خلیفہ الولید بن یزید بن عبدالملک ⁦(125–126ھ)⁩ سے منسوب کیا جاتا ہے۔ اس کا بیشتر حصہ گر چکا ہے۔ {cite:umayyad-birth-to-fall-2006 p. 160}
+## جائزہ
+ایک نامکمل صحرائی محل، جسے خلیفہ الولید ابن یزید ابن عبد الملک ⁦(125–126 ہجری)⁩ سے منسوب کیا جاتا ہے۔ اس کا زیادہ تر حصہ منہدم ہو چکا ہے۔ {cite:umayyad-birth-to-fall-2006 p. 160}
 
-## اس کی نقاشی
-اس کے جنوبی رخ کی سب سے اہم منقش نقاشی چونے کے پتھر سے برلن منتقل کی گئی۔ عثمانی سلطان عبدالحمید نے اسے جرمن شہنشاہ ولہلم دوم کو تحفے میں دیا، اور سنہ 1903ء سے یہ برلن کے عجائب گھر میں رکھی گئی۔ {cite:umayyad-birth-to-fall-2006 p. 160}
+## سجایا گیا
+اس کے جنوبی چہرے پر سب سے اہم نقوش، جو چونا پتھر سے کندہ کیے گئے تھے، برلن منتقل کر دیے گئے۔ یہ تحریریں عثمانی سلطان عبد الحمید نے جرمن شہنشاہ ولہلم دوم کو دیے تھے، اور یہ 1903 سے برلن میوزیم میں محفوظ ہیں۔ {cite:umayyad-birth-to-fall-2006 p. 160}
 
-## نقشہ
-کتاب میں اس کی عمارت ایک مستطیل کے طور پر بیان ہوئی ہے جس کے گرد نیم دائرہ نما برج ہیں۔ اس کا دروازہ ایک صحن تک جاتا ہے، پھر ایک بڑا صحن جس کے بعد شاہی حصہ اور تین طاقوں والا تخت خانہ ہے۔ {cite:umayyad-birth-to-fall-2006 p. 161}
+## اس کا منصوبہ
+کتاب میں ایک مستطیل عمارت بیان کی گئی ہے جو نیم دائرہ نما میناروں سے گھری ہوئی ہے۔ اس کا داخلہ ایک صحن کی طرف جاتا ہے، پھر ایک بڑے صحن میں، اس کے بعد شاہی ونگ اور تین کمروں والا تخت ہال آتا ہے۔ {cite:umayyad-birth-to-fall-2006 p. 161}
 
-محققین کی رائے ہے کہ ایک کمرہ محل کی مسجد تھا۔ {cite:umayyad-birth-to-fall-2006 p. 161}
+محققین کا ماننا ہے کہ ان میں سے ایک کمرہ محل کی مسجد تھا۔ {cite:umayyad-birth-to-fall-2006 p. 161}

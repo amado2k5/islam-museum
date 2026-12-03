@@ -2,11 +2,12 @@
 id: work/hassan-elegy-for-the-prophet
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/work/hassan-elegy-for-the-prophet.md}
 ---
-## موجز
-[[person/hassan-ibn-thabit|حسان بن ثابت]] کا نبی پر مرثیہ، جسے ابن ہشام ابو زید انصاری سے روایت کرتے ہیں۔ {cite:ibn-hisham-saqqa 4/317} اس کا آغاز مدینہ کو رسول کے نشان اور مسکن کے طور پر یاد کرنے سے ہوتا ہے، پھر ان کے حجروں اور اس قبر کا ذکر آتا ہے جس پر مٹی ڈال دی گئی۔ شاعر کہتے ہیں کہ رونا اس غم کا حق ادا نہیں کر سکتا اور زمین بھی ان پر روئی؛ آخر میں کہتے ہیں کہ جس دن محمد وفات پائے، اس مصیبت کے برابر کوئی چیز نہیں۔ {cite:ibn-hisham-saqqa 4/318}
+## جائزہ
+ایک مرثیہ جو انہوں نے لکھی [[person/hassan-ibn-thabit|حسن بن ثابت]] نبی سے، جن سے ابن ہشام نے ابو زید الانصاری سے نقل کی تھی۔ {cite:ibn-hisham-saqqa 4/317} یہ مدینہ کو رسولوں کے یادگار اور رہائش گاہ کے طور پر بیان کرتا ہے، اس کے کمرے اور قبر کا ذکر کرتا ہے جو زمین سے ڈھکا ہوا ہے، اور کہتا ہے کہ رونا اس کے لیے کافی نہیں اور زمین اس کے لیے روتی ہے۔ وہ اختتام پر کہتے ہیں کہ محمد کی وفات کے دن کے المیے بے مثال ہیں۔ {cite:ibn-hisham-saqqa 4/318}
 
-## علامات الرواية
-- قصیدے کا مفہوم یہاں پیش کیا گیا ہے، اور اس کے الفاظ ایڈیشن کے مطابق ہیں؛ ایڈیشن کے محققین اس کے مشکل الفاظ کی وضاحت کرتے ہیں۔ {cite:ibn-hisham-saqqa 4/317}
-- ابن ہشام نے ایک شعر میں «تُطفی» اور «تُفنی» کے نسخوں کا اختلاف بیان کیا ہے۔ (4/318) {cite:ibn-hisham-saqqa 4/318}
+## جمع کرانے پر نوٹس
+- یہاں، نظم کو معنی دیا جاتا ہے؛ اور نظم کی تشکیل ایڈیشن کی طرح ہے، جہاں اس کے مدیران اس کے الفاظ ⁦(نشانات، نشانات، نشانات)⁩ کی وضاحت کرتے ہیں۔ {cite:ibn-hisham-saqqa 4/317}
+- ابن ہشام اس فرق کی نشاندہی کرتے ہیں کہ ایک سطر میں منسوخی ایک سطر میں "تم ختم ہو جاؤ" اور دوسری میں "فنا ہو جاؤ" کہتے ہیں۔ {cite:ibn-hisham-saqqa 4/318}

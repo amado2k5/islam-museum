@@ -2,18 +2,19 @@
 id: person/al-mustansir-hafsi
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/al-mustansir-hafsi.md}
 ---
-## خلاصہ
-ابوعبداللہ محمد بن [[person/abu-zakariya-al-hafsi|ابو زکریا]] المستنصر باللہ، [[polity/hafsid-dynasty|حفصی سلطنت]] کے دوسرے خلیفہ تھے۔ {cite:tarikh-ibn-khaldun-ibar}
+## جائزہ
+ابو عبداللہ محمد ابن [[person/abu-zakariya-al-hafsi|ابو زکریا]]، المستنصر بللہ، خلیفاء میں سے دوسرے [[polity/hafsid-dynasty|حفصید ریاست]]. {cite:tarikh-ibn-khaldun-ibar}
 
-## بیعت اور حکومت
-وہ 647ہجری میں اپنے والد کی وفات کے بعد بیعت ہوئے۔ انہوں نے اپنی علامت کے طور پر اللہ کی حمد و شکر کا کلمہ منتخب کیا، اور اپنا لقب الامام المستنصر باللہ امیر المؤمنین رکھا۔ {cite:tarikh-ibn-khaldun-ibar}
+## وفاداری اور حکمرانی
+انہوں نے اپنے والد کی وفات کے بعد 647 ہجری میں وفاداری حاصل کی۔ انہوں نے اپنی علامت کے طور پر 'الحمد و شکر اللہ کا' کا فقرہ منتخب کیا اور خود کو امام المستنصر بللہ، یعنی مومنین کے رہنما کا خطاب دیا۔ {cite:tarikh-ibn-khaldun-ibar}
 
-ابن خلدون بیان کرتے ہیں کہ ان کی سلطنت میں مکہ حفصی دعوت میں شامل ہو گیا، اور اس کے شریف نے منبروں پر ان کے لیے خطبہ پڑھا۔ {cite:tarikh-ibn-khaldun-ibar}
+ابن خلدون کہتے ہیں کہ مکہ نے اپنے ہی ریاست میں حفصیدی دعوت قبول کی، اور اس کے معزز شخص نے انہیں منبر سے خطبہ دیا۔ {cite:tarikh-ibn-khaldun-ibar}
 
-## آثار اور واقعات
-انہوں نے تونس میں مشہور عمارتیں بنوائیں، جن میں باغ ابی فہر بھی ہے جسے ابن خلدون نے بیان کیا ہے۔ انہوں نے اپنے دو چچاؤں، اللحیانی اور ابوابراہیم، کو قتل کیا اور ان کے سر ان کے پاس لائے گئے۔ {cite:tarikh-ibn-khaldun-ibar}
+## ان کے کام اور رپورٹس
+انہوں نے تیونس میں مشہور یادگاریں تعمیر کیں، جن میں ابو فہر کا باغ بھی شامل ہے، جس کا ذکر ابن خلدون نے کیا۔ انہوں نے اپنے چچا اللہانی اور ابو ابراہیم کو قتل کیا اور ان کے سر اپنے پاس لے گئے۔ {cite:tarikh-ibn-khaldun-ibar}
 
 ## وفات
-وہ مشہور تاریخوں کے مطابق 675ہجری میں فوت ہوئے، اور عیسوی تاریخ میں تبدیلی اخذ شدہ ہے۔ {cite:tarikh-ibn-khaldun-ibar}
+وہ 675 ہجری میں وفات پا گیا، جیسا کہ سب سے مشہور تاریخوں کے مطابق ہے؛ گریگورین تبدیلی اسی سے ماخوذ ہے۔ {cite:tarikh-ibn-khaldun-ibar}

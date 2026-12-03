@@ -2,15 +2,16 @@
 id: place/jabal-al-rumma
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/place/jabal-al-rumma.md}
 ---
-## موجز
-جبل الرماۃ ⁦(جبل عینین)⁩ وادیِ قناۃ کے جنوبی کنارے پر ایک چھوٹا پہاڑ ہے، جو [[place/uhud|احد]] میں مسلمانوں کی قیام گاہ کے جنوب مشرق میں ہے، اور لشکر کے مرکز سے تقریباً ایک سو پچاس میٹر کے فاصلے پر ہے۔ {cite:mubarakpuri-raheeq p.255}
+## جائزہ
+جبل الرومہ ⁦(جبل العین)⁩ ایک چھوٹا سا پہاڑ ہے جو وادی القانون کے جنوبی کنارے پر واقع ہے، اسلامی کیمپ کے جنوب مشرق میں [[place/uhud|اتوار]]، آرمی ہیڈکوارٹر سے تقریبا ڈیڑھ سو میٹر کے فاصلے پر۔ {cite:mubarakpuri-raheeq p.255}
 
-## معرکے میں اس کا کردار
-نبی نے عبداللہ بن جبیر کو پچاس تیر اندازوں کا سالار مقرر کیا جو پہاڑ پر تعینات تھے، تاکہ وہ مسلمانوں کے بائیں پہلو کو مشرکین کے گھڑ سواروں سے محفوظ رکھیں۔ {cite:mubarakpuri-raheeq p.255} اس مقام کا تعلق دو واقعات سے ہے: [[event/uhud-deployment|احد میں لشکر کی ترتیب]] اور [[event/uhud-archers-mistake|تیر اندازوں کی غلطی]]۔
+## جنگ میں ان کا کردار
+نبی نے عبداللہ ابن جبیر کو پہاڑ پر پچاس تیر اندازوں کا کمانڈر مقرر کیا تاکہ مسلمانوں کے بائیں بازو کو مشرک نائٹس سے بچایا جا سکے۔ {cite:mubarakpuri-raheeq p.255} یہ سائٹ دو تقریبات سے منسلک ہے: [[event/uhud-deployment|ایہود میں فوجی تعیناتی]] و [[event/uhud-archers-mistake|شوٹرز کی غلطی]].
 
 ## نام
-نبی کے زمانے میں یہ پہاڑ جبل عینین کے نام سے جانا جاتا تھا، اور بعد میں اسے جبل الرماۃ کہا جانے لگا۔ {cite:mubarakpuri-raheeq p.255}
+نبی کے زمانے میں اس پہاڑ کو ماؤنٹ عین کہا جاتا تھا، اور بعد میں اسے ماؤنٹ الریمہ کہا جانے لگا۔ {cite:mubarakpuri-raheeq p.255}
 
-مزید ماخذ درکار ہے: مقام کے محددات تقریبی ہیں اور ان کا درست تعین نہیں کیا گیا۔
+اضافی ماخذ کی ضرورت ہے: سائٹ کے کوآرڈینیٹس تخمینی ہیں اور درست طور پر مقرر نہیں کیے گئے۔

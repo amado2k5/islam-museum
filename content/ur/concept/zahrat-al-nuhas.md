@@ -2,16 +2,17 @@
 id: concept/zahrat-al-nuhas
 lang: ur
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/zahrat-al-nuhas.md}
 ---
 
 ## ماہیت اور انتخاب
-ماہیت: زہرۃ النحاس، یعنی وہ جھاگ جو تانبہ پگھلنے پر اوپر آتا ہے، مدیر کے حاشیے کے مطابق۔ {cite:canon-ibn-sina-print-v1 p.465}
+فطرت: تانبے کا پھول، وہ گندگی جو پگھلنے پر تانبے پر اٹھتی ہے، مدیر کے نوٹ کے مطابق۔ {cite:canon-ibn-sina-print-v1 p.465}
 
-## افعال
-افعال: قابض، گلانے والا اور جلن دار۔ {cite:canon-ibn-sina-print-v1 p.465}
+## افعال اور خصوصیات
+افعال: قبض، کھانا، اور تکلیف اٹھانا۔ {cite:canon-ibn-sina-print-v1 p.465}
 
 ## اعضاء کے مطابق فوائد
-زخم اور السر: زائد گوشت کھا جاتا ہے۔ {cite:canon-ibn-sina-print-v1 p.465}
-سر کے اعضاء: کان کے زخم سکھانے والی دواؤں میں داخل ہوتا ہے؛ اس کی سفید قسم پیس کر کان میں پھونکی جائے تو پرانا بہرا پن دور کرتی ہے، اور شہد کے ساتھ حلق اور زبان کے کوے کی سوجن پر ملی جاتی ہے۔ {cite:canon-ibn-sina-print-v1 p.465}
-اخراج کے اعضاء: ایک ناپی ہوئی مقدار گاڑھی رطوبت اور پیلا پانی خارج کرتی ہے، اور بواسیر اور مقعد کے زخموں کی سکھانے والی دواؤں میں استعمال ہوتی ہے، جیسا کہا جاتا ہے۔ {cite:canon-ibn-sina-print-v1 p.466}
+کٹ اور السر: مغرور کے ہاتھوں گوشت کھاتا ہے۔ {cite:canon-ibn-sina-print-v1 p.465}
+سر کے اعضاء: کان کے زخم خشک کرنے کے علاج میں استعمال ہوتے ہیں؛ سفید قسم، کان میں زمین اور سوجن، دائمی بہرے پن کو دور کرتے ہیں، اور گلے اور لیکٹک سوجن کے علاج کے لیے شہد سے رگڑے جاتے ہیں۔ {cite:canon-ibn-sina-print-v1 p.465}
+فضلہ: ایک حساب شدہ خوراک جو گاڑھی رطوبت کو صاف کرتی ہے اور پیلے پانی کو صاف کرتی ہے؛ پائلز اور مقعد کے زخموں کے خشک کرنے کے علاج میں استعمال ہوتی ہے، جیسا کہ رپورٹ کیا گیا ہے۔ {cite:canon-ibn-sina-print-v1 p.466}

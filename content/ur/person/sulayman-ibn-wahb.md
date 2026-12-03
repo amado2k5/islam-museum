@@ -2,8 +2,8 @@
 id: person/sulayman-ibn-wahb
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/sulayman-ibn-wahb.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/sulayman-ibn-wahb.md}
 ---
 ## جائزہ
 سلیمان ابن وهب، عباسی دور کے سیکرٹری اور وزیر، جن کا ذکر المسعودی نے مروج الذهب میں کیا {cite:muruj-al-dhahab p.560}.

@@ -2,12 +2,14 @@
 id: person/musa-ibn-rahhu
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/musa-ibn-rahhu.md}
 ---
-## خلاصہ
-موسیٰ بن رحو بن عبد اللہ بن عبد الحق المرینی، بنو مرین کے ایک قائد، جو اندلس کے غزوات میں بنو رحو کی سربراہی کرنے والے پہلے شخص تھے، اور وہ [[group/marinid-ghazis-andalus|اندلس کے مرینی غازیوں]] میں سے تھے۔ {cite:tarikh-ibn-khaldun-ibar}
 
-## اندلس میں
-جب سلطان ابو یوسف کے خلاف خاندان کے امیروں نے بغاوت کی تو وہ غماره کے پہاڑوں میں جا پہنچے۔ پھر 670ھ میں وہ اندلس عبور کر گئے، تو ابن الاحمر نے انہیں وہاں کے تمام مجاہد غازیوں کا سربراہ بنا دیا، کیونکہ وہ ان کے سب سے بڑے تھے اور ان سے مشورہ لیا جاتا تھا۔ {cite:tarikh-ibn-khaldun-ibar}
+## جائزہ
+موسیٰ ابن رحو ابن عبداللہ ابن عبد الحق المرینی، جو ایک مارینی کمانڈر تھے، سب سے پہلے تھے جنہوں نے بنو راہو کی قیادت کی اور الاندلس کے حملہ آوروں پر حملہ کیا۔ وہ ہیں [[group/marinid-ghazis-andalus|الاندلس میں مرینید حملہ آوروں میں سے ایک]]. {cite:tarikh-ibn-khaldun-ibar}
 
-ان کے بعد یہ سربراہی ان کے بھائی عبد الحق کو ملی، اور پھر ان کے بیٹے حمو کو۔ {cite:tarikh-ibn-khaldun-ibar}
+## الاندلس میں
+جب خاندان کے شہزادوں نے سلطان ابو یوسف کے خلاف بغاوت کی تو وہ غمارہ کے پہاڑوں کی طرف واپس چلا گیا۔ پھر وہ 670 ہجری میں اندلس چلا گیا، اور ابن الاحمر نے اسے وہاں کے تمام مقدس فراریوں سے بالاتر مقرر کیا، کیونکہ وہ ان کے رہنما اور ان کے ساتھ پناہ لینے والوں کا تھا۔ {cite:tarikh-ibn-khaldun-ibar}
+
+اس قیادت کی قیادت ان کے بھائی عبدالحق کو منتقل ہوئی، پھر ان کے بیٹے حامو کو۔ {cite:tarikh-ibn-khaldun-ibar}

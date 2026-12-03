@@ -2,13 +2,14 @@
 id: person/al-mundhir-al-marur
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/al-mundhir-al-marur.md}
 ---
-## خلاصہ
-منذر، جو المعرور کے لقب سے مشہور ہیں، [[group/banu-lakhm|بنی لخم]] کے آخری بادشاہ جو [[place/al-hira|حیرہ]] پر حکومت کرتے تھے۔ کسریٰ نے [[person/iyas-ibn-qabisa|ایاس بن قبیصہ]] کے بعد حیرہ پر ایک فارسی حاکم مقرر کیا، اور سنہ 632ء میں بادشاہت دوبارہ آلِ لخم کے پاس آئی تو ان میں سے منذرِ معرور والی بنے۔ ان کی ولایت آٹھ ماہ سے زیادہ نہ رہی، یہاں تک کہ خالد بن ولید مسلمانوں کے لشکر کے ساتھ ان کے پاس پہنچے {cite:mubarakpuri-raheeq p.27} {cite:muhadarat-tarikh-al-umam-al-islamiyya 1/29-32}۔
+## جائزہ
+المنذر، جسے عرفی طور پر المعروف المعروور، آخری بادشاہ کہا جاتا ہے [[group/banu-lakhm|بنی لہم]] اوپر [[place/al-hira|الجھن]]. بعد ازاں خسرو نے الحیرہ کا فارسی گورنر مقرر کیا [[person/iyas-ibn-qabisa|ایاس بن القبیسہ]] 632 عیسوی میں، بادشاہت بنی الخم واپس آئی، اور المنذر المعرور کو ان میں شامل کیا گیا۔ ان کی حکومت آٹھ ماہ سے زیادہ نہیں تھی، اس سے پہلے خالد بن الولید نے مسلم فوجیں ان کے خلاف لے آئیں۔ {cite:mubarakpuri-raheeq p.27} {cite:muhadarat-tarikh-al-umam-al-islamiyya 1/29-32}
 
-## یہاں درج نہ ہونے والی بات
-حیرہ کی فتح اور خالد کی اہلِ حیرہ سے صلح [[event/conquest-of-al-hira|حیرہ کی فتح]] میں درج ہے۔
+## جو یہاں دکھایا نہیں گیا تھا
+فتح الحیرہ اور خالد کا اپنے عوام کے ساتھ معاہدہ [[event/conquest-of-al-hira|الجھن کھولیں]].
 
-## چھوٹے قارئین کے لیے
-منذرِ معرور حیرہ کے آخری عرب بادشاہ تھے؛ وہ صرف آٹھ ماہ حکومت کر سکے، پھر مسلمانوں کا لشکر آ گیا۔
+## نوجوان زائرین کے لیے
+المنذر المعرور الحیرہ کے آخری عرب بادشاہ تھے۔ انہوں نے اسلامی فوج کے آنے سے صرف آٹھ ماہ قبل حکومت کی۔

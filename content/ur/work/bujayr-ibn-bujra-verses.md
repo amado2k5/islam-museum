@@ -2,10 +2,11 @@
 id: work/bujayr-ibn-bujra-verses
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/work/bujayr-ibn-bujra-verses.md}
 ---
 ## موجز
-کچھ اشعار جو ابن اسحاق نے طیئ قبیلے کے ایک شخص بجیر بن بجرہ سے منسوب کیے ہیں۔ ان میں اس واقعے کی طرف اشارہ ہے کہ نبی نے خالد سے کہا تھا کہ انہیں اکیدر ملے گا جو گائیں شکار کرتا ہے، اور اس رات گایوں نے وہ کچھ کیا جس سے بالآخر اسے نکالا گیا۔ عجائب گھر ان اشعار کا متن نقل نہیں کرتا۔ {cite:ibn-hisham-saqqa 4/170}
+أبيات نسبها ابن إسحاق إلى رجل من طيئ يقال له بجير بن بجرة يذكر فيها قول النبي لخالد إنه سيجد أكيدر يصيد البقر وما صنعت البقر تلك الليلة حتى استخرجته. لا ينقل المتحف نص الأبيات. {cite:ibn-hisham-saqqa 4/170}
 
-## ملاحظہ
-صفحہ 170 کی تصویر سے قراءت میں ترمیم کی گئی۔ {cite:ibn-hisham-saqqa 4/170}
+## ملاحظة
+عُدّلت القراءة من الصورة ⁦(ص170)⁩. {cite:ibn-hisham-saqqa 4/170}

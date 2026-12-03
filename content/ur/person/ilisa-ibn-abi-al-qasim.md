@@ -2,16 +2,17 @@
 id: person/ilisa-ibn-abi-al-qasim
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/ilisa-ibn-abi-al-qasim.md}
 ---
 
-## خلاصہ
-ابو منصور الیسع بن ابی القاسم سمکو بن مصلان بن ابی یزول، سجلماسہ میں بنی واسول کے امیر تھے۔ ابن خلدون کے مطابق وہ اباضی صفری تھے۔ {cite:tarikh-ibn-khaldun-ibar p.1619-1620}
+## جائزہ
+ابو منصور الیاس ابن ابی القاسم سمکو ابن مسلم ابن ابی یزول، جو سجلماسہ میں بنی واسط کے شہزادے تھے۔ ابن خلدون کے مطابق، وہ سفاری صفیوں کے قتل کرنے والوں میں شامل تھے۔ {cite:tarikh-ibn-khaldun-ibar p.1619-1620}
 
-## ولایت
-جب قوم نے ان کے بھائی الیاس کے خلاف بغاوت کی اور انہیں 194 ہجری میں معزول کر دیا، تو الیسع کو ان کی جگہ امیر بنایا گیا۔ {cite:tarikh-ibn-khaldun-ibar p.1619-1620}
+## القاعدہ
+انہوں نے انہیں اپنے بھائی الیاس کی جگہ مقرر کیا جب انہوں نے ان کے خلاف بغاوت کی اور 194 ہجری میں انہیں معزول کر دیا۔ {cite:tarikh-ibn-khaldun-ibar p.1619-1620}
 
-## سجلماسہ
-انہوں نے اپنی ولایت کے چونتیس سال میں سجلماسہ کی فصیل بنوائی۔ ان کے زمانے میں ان کی حکومت مضبوط ہوئی۔ وہی تھے جنہوں نے اس کی تعمیر مکمل کی، اس میں پانی کے ذخائر اور محلات بنوائے، اور دوسری صدی ہجری کے آخر میں اس کی طرف منتقل ہوئے۔ {cite:tarikh-ibn-khaldun-ibar p.1619-1620}
+## سیگیلماسا
+انہوں نے اپنی حکومت کے چونتیسویں سال میں سیگیلماسا کی دیوار تعمیر کی۔ ان کے دور میں ان کی حکمرانی مضبوط ہوئی۔ انہوں نے اس کی تعمیر مکمل کی، ذخائر اور محل شامل کیے، اور دوسری ہجری کے آخر میں لوگ وہاں منتقل ہو گئے۔ {cite:tarikh-ibn-khaldun-ibar p.1619-1620}
 
-سالِ وفات درج نہیں۔ اضافی ماخذ درکار ہے۔
+وفات کا سال درج نہیں ہے۔ مزید ماخذ درکار ہے۔

@@ -2,8 +2,8 @@
 id: event/conquest-of-tawwaj
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/conquest-of-tawwaj.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/conquest-of-tawwaj.md}
 ---
 ## جائزہ
 البلدری روایت کرتے ہیں کہ جب عمر مقرر ہوا [[person/uthman-ibn-abi-al-as|عثمان ابن ابی العاص]] اپنے بھائی کو بحرین اور عمان کے ذریعے بھیجا [[person/al-hakam-ibn-abi-al-as|الحکم بن ابی العاص]] انہوں نے عبد القیس، الازد، تمیم، اور بنو نجیہ کی فوج کے ساتھ سمندر پار کر کے فارس کا رخ کیا۔ انہوں نے جزیرہ ابر کوان پر قبضہ کیا، پھر روانہ ہوئے [[place/tawwaj|تاج پہنانا]] اردشیر خورہ کی سرزمین میں۔ {cite:futuh-buldan-maarif-1407}

@@ -2,8 +2,8 @@
 id: concept/asma-al-basit
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/concept/asma-al-basit.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/asma-al-basit.md}
 ---
 
 ## خلاصہ
@@ -11,3 +11,8 @@ provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align l
 
 ## سنت میں
 انہوں نے ابو حریرہ کی حدیث میں روایت کی: "اللہ کے انوے نام ہیں، سو کے سوا ایک کے؛ اور جو انہیں یاد کرے گا وہ جنت میں جائے گا۔" {cite:sahih-muslim}.
+
+## اسلامی مواد کے انسائیکلوپیڈیا میں
+کارڈ میں 'القاعدہ - الباسط' کا نام اس کے طور پر بیان کیا گیا ہے جو جانیں اور خوراک لیتا ہے؛ البسط وہ ہے جو اپنی سخاوت، رحمت اور طاقت سے اپنے بندوں کے لیے روزی بڑھاتا ہے اور اپنی حکمت کے مطابق انہیں آزماتا ہے۔ وہی ہے جو ظلم کرنے والوں کے لیے توبہ کے لیے ہاتھ بڑھاتا ہے۔ الخطابی اور السعدی سے اس معنی کے بارے میں اقوال منتقل ہوتے ہیں، جن میں کہا گیا ہے کہ یہ اللہ تعالیٰ کے معروف ناموں میں شامل ہے، حالانکہ زیادہ تر لوگ جو سب سے خوبصورت ناموں کے بارے میں لکھتے ہیں، اس کا ذکر کرتے ہیں {cite:islamenc 104/1634}.
+
+قرآن میں اس نام کے مقامات میں ذکر کیا گیا ہے: [[passage/quran-2-245|2:245]]، [[passage/quran-42-12|42:12]]، [[passage/quran-42-27|42:27]]، [[passage/quran-39-67|39:67]] {cite:islamenc 104/1634}.

@@ -2,14 +2,14 @@
 id: work/les-croisades-vues-par-les-arabes
 lang: ur
 source_lang: ar
-translators: ["Devin, translation from the Arabic, run ulama-books210-art3a"]
-status: { review: published }
-provenance: { generated_by: "Devin", model: "unknown", run: "ulama-books210-art3a", source: "content/ar/work/les-croisades-vues-par-les-arabes.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/work/les-croisades-vues-par-les-arabes.md}
 ---
-## موجز
+## خلاصہ
 
-«صلیبی جنگیں عربوں کی نظر میں» امین معلوف کی فرانسیسی کتاب ہے جو 1983 میں شائع ہوئی۔ جون روتھسچائلڈ کا انگریزی ترجمہ لندن میں دار الساقی سے 1984 میں اور نیویارک میں شوکن سے 1985 میں آیا، اور ایک عربی ایڈیشن دار الفارابی، بیروت سے 1993 میں شائع ہوا۔ {cite:openlibrary-croisades-vues-par-les-arabes} {cite:encyclopedia-com-amin-maalouf}
+*عربوں کی تجسس* فرانسیسی زبان میں ایک کتاب ہے جسے امین معلوف نے تصنیف کیا اور 1983 میں شائع ہوئی۔ ترجمہ: جان روتھسچلڈ، انگریزی: *عرب آنکھوں کے ذریعے صلیبی جنگیں*، جو 1984 میں لندن میں دار الساقی اور 1985 میں نیو یارک میں شوکن نے شائع کی، اور 1993 میں بیروت میں دار الفارابی کی عربی اشاعت بھی شائع کی۔ {cite:openlibrary-croisades-vues-par-les-arabes} {cite:encyclopedia-com-amin-maalouf}
 
 ## اشاعت اور ایڈیشن
 
-انگریزی ترجمے پر ناشر کی تفصیل کے مطابق معلوف نے صلیبی جنگوں کے ہم عصر تقریباً بیس عرب مؤرخین کی تحریروں سے کام لیا، جن میں سے بہت سے عینی شاہد اور شریکِ واقعات تھے، ان کے بیانات انہی کے انداز میں دہرائے اور مشرقِ وسطیٰ کی تاریخ کی دو فیصلہ کن صدیوں کا جائزہ لیا۔ {cite:archive-org-crusades-through-arab-eyes}
+ناشر کی انگریزی ترجمے کی وضاحت میں کہا گیا ہے کہ معلوف نے اپنے کام کو صلیبی جنگوں کے بیس معاصر عرب مورخین کے کاموں پر مبنی کیا، جو عینی شاہد اور اکثر واقعات میں شریک ہوتے ہیں، اور ان کی کہانیاں اپنے انداز میں دوبارہ بیان کیں اور مشرق وسطیٰ کی دو فیصلہ کن صدیوں کی تاریخ کو بیان کیا۔ {cite:archive-org-crusades-through-arab-eyes}

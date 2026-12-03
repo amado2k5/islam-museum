@@ -2,8 +2,8 @@
 id: person/al-zabba-bint-amr
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/al-zabba-bint-amr.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/al-zabba-bint-amr.md}
 ---
 ## جائزہ
 الزبہ عمرو ابن زرب بن حسن ابن عدینہ کی بیٹی تھیں، جو اپنے والد کے بعد ملکہ حکمرانی کرتی تھیں۔ ان کے والد کی سلطنت مشرقی شام سے فرات تک بازنطینیوں کی طرف سے پھیلی ہوئی تھی، اور ان کا گھر خانقاہ اور قرقیسیہ کی تنگ میں تھا۔ {cite:muruj-al-dhahab p.409-412}

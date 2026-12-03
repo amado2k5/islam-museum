@@ -2,13 +2,14 @@
 id: concept/canon-causes-of-weak-hard-and-soft-pulse
 lang: ur
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/canon-causes-of-weak-hard-and-soft-pulse.md}
 ---
 ## خلاصہ
-ابن سینا ان چیزوں کو گنواتے ہیں جو نبض کو کمزور، سخت یا نرم بناتی ہیں {cite:canon-ibn-sina-print-v1 p.175}۔
+ابن سینا ان چیزوں کی فہرست دیتے ہیں جو نبض کو کمزور، سخت یا نرم بناتی ہیں {cite:canon-ibn-sina-print-v1 p.175}.
 
-## ضعف
-نبض کے ضعف کے مغیر اسباب میں غم، بے خوابی، استفراغ، تحول، بری خلط، حد سے بڑھی ریاضت، اخلاط کی حرکت اور ان کا دل کے پاس والے تیز حس اعضا سے ملنا، اور ہر وہ چیز جو تحلیل کرے، شامل ہیں {cite:canon-ibn-sina-print-v1 p.175}۔
+## کمزوری
+کمزور نبض کی بدلتی ہوئی وجوہات میں اداسی، بے خوابی، انخلا، جگہ بدلنا، خراب مزاح، زیادہ ورزش، جسم اور ان کے اعضاء کی حرکت جو دل کے قریب محسوس ہوتے ہیں، اور ہر وہ چیز شامل ہے جو تحلیل ہو جاتی ہے {cite:canon-ibn-sina-print-v1 p.175}.
 
 ## سختی اور نرمی
-نبض کی سختی کے اسباب رگ کے جوہر کی خشکی، اس کا شدید کھنچاؤ، یا جما دینے والی شدید سردی ہیں۔ بڑھئیوں میں سخت محنت اور اعضا کے طبیعت کے دھکیلنے کی سمت کھنچنے کی وجہ سے نبض سخت ہو جاتی ہے۔ نرمی کے اسباب طبعی تر کرنے والے ہیں جیسے غذا، یا مرضی جیسے استسقا، یا جو نہ طبعی ہوں نہ مرضی جیسے نہانا {cite:canon-ibn-sina-print-v1 p.175}۔
+سختی کی وجوہات میں برتن کے مواد کی خشکی، اس کا شدید کھچاؤ، یا شدید سردی شامل ہیں؛ بڑھئی اپنی محنت اور اپنے اعضا کے قدرتی دھکے کی سمت کی طرف پھیلنے کی وجہ سے سخت دھڑکن محسوس کر سکتے ہیں۔ نرمی کی وجوہات قدرتی نمی کی وجوہات ہیں، جیسے کھانا، بیماری کی وجوہات جیسے گرنا، یا قدرتی اور غیر تسلی بخش وجوہات جیسے نہانا {cite:canon-ibn-sina-print-v1 p.175}.

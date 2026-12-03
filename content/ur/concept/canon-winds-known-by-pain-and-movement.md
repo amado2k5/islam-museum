@@ -2,13 +2,14 @@
 id: concept/canon-winds-known-by-pain-and-movement
 lang: ur
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/canon-winds-known-by-pain-and-movement.md}
 ---
 ## خلاصہ
-نویں فصل میں ابن سینا بدن میں ریاح کی پہچان کے چار طریقے بتاتے ہیں: درد، حرکات، آوازیں اور لمس۔ یہ اندراج درد کے بارے میں ہے {cite:canon-ibn-sina-print-v1 p.166}۔
+باب نو میں، ابن سینا جسم میں ہوا کو جاننے کے چار طریقے بیان کرتے ہیں: درد، حرکات، آوازیں، اور لمس۔ یہ البم درد کا احاطہ کرتا ہے {cite:canon-ibn-sina-print-v1 p.166}.
 
-## کھینچنے والے درد
-ریاح کی پہچان حساس اعضا میں ہونے والے دردوں سے ہوتی ہے جو ان کے پیدا کیے ہوئے اتصال کے ٹوٹنے کے تابع ہیں۔ کھینچنے والے درد ریاح پر دلالت کرتے ہیں، خصوصاً جب ہلکے پن کے ساتھ ہوں، اور اگر درد ایک جگہ سے دوسری جگہ منتقل ہو تو دلیل مکمل ہو جاتی ہے {cite:canon-ibn-sina-print-v1 p.166}۔
+## شدید درد
+ہوائیں اس درد سے متعین ہوتی ہیں جو وہ حساس اعضاء میں مسلسل علیحدگی کے بعد پیدا کرتی ہیں۔ شدید درد سے مراد ہوا ہے، خاص طور پر جب وہ ہلکی ہو، اور اگر درد ایک جگہ سے دوسری جگہ منتقل ہو جائے تو علامت مکمل ہو جاتی ہے {cite:canon-ibn-sina-print-v1 p.166}.
 
-## ہڈی اور غدودی گوشت
-جہاں اتصال ایسے اعضا میں ٹوٹے جو محسوس نہیں کرتے، جیسے ہڈی اور غدودی گوشت، وہاں درد سے پتا نہیں چلتا؛ ہڈیوں کی ریاح ہڈیوں کو توڑ اور کچل بھی سکتی ہیں اور درد صرف پاس کے حساس حصوں کے احساس کے سبب ہوتا ہے {cite:canon-ibn-sina-print-v1 p.166}۔
+## ہڈی اور گوشت کے غدود
+جب تسلسل ان اعضاء میں الگ ہو جائے جنہیں آپ محسوس نہیں کر سکتے، جیسے ہڈی اور غدود کا گوشت، تو درد نظر نہیں آتا؛ ہڈیوں کی ہوائیں بغیر کسی درد کے ہڈیوں کو توڑ سکتی ہیں اور کچل سکتی ہیں، سوائے اس کے جو پڑوسی حساس حصے بتاتے ہیں {cite:canon-ibn-sina-print-v1 p.166}.

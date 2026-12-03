@@ -1,12 +1,12 @@
 ---
 id: concept/economy-as-moderation
 lang: ur
-source_lang: en
-translators: ['Google Gemini (gemini.google.com, Task mode, model shown as Hydrogen, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Gemini in the browser, managed by Claude Code)', model: gemini (Hydrogen), run: gemini-ur-2026-11-19, source: content/en/concept/economy-as-moderation.md}
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/economy-as-moderation.md}
 ---
 ## جائزہ
-کتاب کا آغاز معاشیات کی اس کے لسانی مادے سے تعریف کے ساتھ ہوتا ہے۔ عربی میں قصد کا معنی میانہ روی اور توازن ہے، اور چلنے کے حوالے سے قرآنی تعبیر کا تعلق بھی اسی مفہوم سے ہے؛ یہ معنی فقہاء اور علماء کے ہاں رائج تھا، جیسا کہ العز بن عبدالسلام کے قول میں کوتاہی اور اسراف کی دو انتہاؤں کے درمیان میانہ روی کے ذکر سے ظاہر ہوتا ہے {cite:usul-iqtisad-islami-0660 p. 14}۔
+کتاب کا آغاز معاشیات کو اس کی لسانی جڑوں سے بیان کرنا ہے۔ عربی میں 'قصد' کا مطلب اعتدال اور توازن ہے، اور قرآن میں چلنے کا اظہار اسی معنی سے تعلق رکھتا ہے؛ یہ معنی فقہاء اور علماء میں عام تھا، جیسا کہ العز ابن عبد السلام کی وضاحت میں غفلت اور فضول خرچی کے متضاد پہلوؤں کے درمیان اعتدال کے بارے میں {cite:usul-iqtisad-islami-0660 p. 14}.
 
-## اصطلاح سے وسائل تک
-مصنف مشاہدہ کرتے ہیں کہ جدید اصطلاحات نے معاشیات کے مفہوم کو محدود وسائل کی تقسیم کے مطالعے تک محدود کر دیا ہے، جبکہ اسلامی معاشیات خرچ کرنے اور گزر بسر میں میانہ روی کے مفہوم سے، اور انسانوں کے دین، جان، عقل، نسل اور مال کے تحفظ سے جڑی ہوئی ہے {cite:usul-iqtisad-islami-0660 p. 15} {cite:usul-iqtisad-islami-0660 p. 16}۔
+## اصطلاحات سے وسائل تک
+مصنف نوٹ کرتا ہے کہ جدید اصطلاحات نے معاشیات کے معنی کو محدود کر کے محدود وسائل کی تقسیم کے مطالعے تک محدود کر دیا ہے، جبکہ اسلامی معیشت اب بھی خرچ اور زندگی میں اعتدال پسندی کے احساس اور لوگوں کو ان کے مذہب، زندگی، عقل، نسب اور املاک میں محفوظ رکھنے سے جڑی ہے {cite:usul-iqtisad-islami-0660 p. 15} {cite:usul-iqtisad-islami-0660 p. 16}.

@@ -2,17 +2,21 @@
 id: concept/tajassus-wa-tahassus
 lang: ur
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/tajassus-wa-tahassus.md}
 ---
-## خلاصہ
-شیخ تحسس، یعنی حواس سے کسی معاملے کی تحقیق، اور تجسس، یعنی لوگوں کے معاملات میں داخل ہونا، کے درمیان فرق بیان کرتے ہیں، اور کہتے ہیں کہ تجسس حرام ہے۔ {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep03 00:49:00} وہ عمر کا واقعہ بیان کرتے ہیں کہ انہوں نے ایک عجیب آواز سنی، دیوار پھاندی اور کچھ لوگوں کو شراب پیتے پایا، اور ان کا جواب، مگر یہ روایت ریکارڈنگ میں جزوی طور پر مشوش ہے (needs_source)۔ {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep03 00:47:00} {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep03 00:47:30}
+## موجز
+يفرّق الشيخ عمر عبد الكافي بين التحسس والتجسس، فيقول إن التحسس هو التثبت من الأمر بالحواس، وإن التجسس هو الدخول بين الناس في شؤونهم، وإنه حرام. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep03 00:49:00} ويروي قصة عمر مع القوم الذين وجدهم يشربون الخمر، وهي رواية مشوشة في التسجيل (needs_source). {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep03 00:47:00} {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep03 00:47:30}
 
-## تحسس اور تجسس
-شیخ کہتے ہیں کہ تحسس کسی معاملے کی تحقیق حواس سے کرنا ہے، اور اس کی مثال دروازوں کی جانچ ہے۔ {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep03 00:49:00}
-وہ کہتے ہیں کہ تجسس لوگوں کے درمیان اور ان کے معاملات میں داخل ہونا ہے، اور یہ حرام ہے۔ {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep03 00:49:00}
+## التحسس والتجسس
+يقول الشيخ إن التحسس هو أن يتثبت الإنسان من الأمر بحواسه، ومثّل لذلك بتفقد الأبواب. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep03 00:49:00}
+ويقول إن التجسس هو الدخول بين الناس في شؤونهم، وإنه حرام. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep03 00:49:00}
 
-## عمر اور شراب پینے والے لوگ
-شیخ بیان کرتے ہیں کہ عمر نے ایک عجیب آواز سنی، دیوار پر چڑھے اور تین آدمیوں کو شراب پیتے پایا۔ {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep03 00:47:00} ان لوگوں نے کہا کہ آپ نے اللہ کی تین نافرمانیاں کی ہیں، جن میں تجسس بھی شامل ہے، اور شیخ گھروں میں دروازوں سے داخل ہونے کے بارے میں ایک آیت کا حوالہ دیتے ہیں جس کا نام وہ نہیں لیتے ⁦(needs_source: روایت ریکارڈنگ میں جزوی طور پر مشوش ہے)⁩۔ {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep03 00:47:30}
+## قصة عمر مع القوم الذين يشربون الخمر
+يروي الشيخ أن عمر سمع صوتا غريبا، فتسوّر جدارا فوجد ثلاثة يشربون الخمر. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep03 00:47:00} فقال له القوم إنه عصى الله في ثلاث، ومنها التجسس، ويقتبس الشيخ آية لا يسميها عن دخول البيوت من أبوابها ⁦(needs_source: الرواية مشوشة في التسجيل)⁩. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep03 00:47:30}
 
-## عمر عبد الکافی کے سلسلے «نفحاتِ رمضانیہ» ⁦(زبان کی آفات)⁩ سے
-مسلمان کی پردہ پوشی پر ایک قسط میں شیخ کہتے ہیں کہ اللہ نے تجسس سے منع کیا ہے، اور اسے میاں بیوی پر لاگو کرتے ہیں: جو بیوی شوہر کے رویے پر شک کرے وہ اس کی خبروں کا پیچھا نہ کرے اور اپنے گمان کی تصدیق کے لیے اس کا فون نہ کھنگالے، اور شوہر بھی ایسا نہ کرے؛ ان کے نزدیک تجسس کرنے والے پر ہی نقصان لوٹتا ہے۔ {cite:assabile-omar-abdelkafy nafahat-ramadaneya-1436-h/ep05 00:04:00} {cite:assabile-omar-abdelkafy nafahat-ramadaneya-1436-h/ep05 00:04:30}
+## من سلسلة «نفحات رمضانية» ⁦(آفات اللسان)⁩ لعمر عبد الكافي
+في حلقة عن ستر المسلم يذكر الشيخ أن الله نهى عن التجسس، ويطبّق ذلك على الزوجين: فالمرأة التي تشك في سلوك زوجها لا ينبغي لها أن تتتبع أخباره وتفتش هاتفه لتصل إلى ما في ذهنها، والعكس، ويرى أن التجسس يعود على صاحبه بما يضره. {cite:assabile-omar-abdelkafy nafahat-ramadaneya-1436-h/ep05 00:04:00} {cite:assabile-omar-abdelkafy nafahat-ramadaneya-1436-h/ep05 00:04:30}
+
+## اسلامی مواد کے انسائیکلوپیڈیا میں
+تذكر البطاقة أن التجسس على المسلمين لصالح غيرهم من أخطر ما يضر بأمن الأمة وأنه من الكبائر العظيمة التي تدل غالبًا على نفاق صاحبها في قول الموسوعة. {cite:islamenc 114/22529}

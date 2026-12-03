@@ -2,11 +2,11 @@
 id: person/yasar-mawla-al-nabi
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/yasar-mawla-al-nabi.md}
 ---
+## جائزہ
+عبد کو نبی نے مہرب اور بنی ذہلبہ کے خلاف مہم میں غنیمت سمجھا، اس لیے انہوں نے انہیں اپنے تازہ اونٹوں کے ساتھ رکھا جو شہر کے مضافات میں چرنے والے کمیونٹی میں چرنے والے تھے {cite:ibn-hisham-saqqa 4/290}. کچھ مرد اس سے تنگ آ چکے ہیں [[group/bajila|باگیلا]] وہ آئے اور انہیں اونٹ کا دودھ اور پیشاب پینے دیا جب تک کہ وہ صحت یاب نہ ہو گئے۔ پھر انہوں نے اس پر حملہ کیا، قتل کیا، اس کی آنکھوں میں کانٹے لگائے، اور اونٹ کو باہر نکال دیا۔ [[person/kurz-ibn-jabir-al-fihri|کرز بن جابر]] انہیں پیچھا کیا گیا، واپس لایا گیا، اور سزا دی گئی۔ دیکھیں [[event/sariyya-of-kurz-ibn-jabir-against-the-killers-of-yasar|رپورٹ اور مماثلتیں]] {cite:ibn-hisham-saqqa 4/290}.
 
-## خلاصہ
-یسار نامی ایک غلام، جو غزوۂ محارب اور بنی ثعلبہ کے موقع پر پکڑے گئے تھے، نبی کے اونٹنیوں کے ریوڑ کی نگہبانی پر مقرر تھے، جو مدینہ کے ایک علاقے جَمّاء میں چرتا تھا۔ {cite:ibn-hisham-saqqa 4/290} [[group/bajila|بجیلہ]] کے کچھ بیمار لوگ آئے تو انھیں اجازت دی گئی کہ وہ اونٹنیوں کا دودھ اور ان کا پیشاب استعمال کریں، یہاں تک کہ وہ صحت یاب ہو گئے۔ پھر انھوں نے یسار پر حملہ کیا، انھیں ذبح کر دیا، ان کی آنکھوں میں کانٹے گاڑ دیے اور اونٹنیاں ہانک کر لے گئے۔ [[person/kurz-ibn-jabir-al-fihri|کرز بن جابر]] نے ان کا پیچھا کیا، وہ پکڑے گئے اور انھیں سزا دی گئی؛ اس واقعے اور اس جیسی روایات کے لیے دیکھیے [[event/sariyya-of-kurz-ibn-jabir-against-the-killers-of-yasar|واقعہ اور متعلقہ روایات]]۔ {cite:ibn-hisham-saqqa 4/290}
-
-## روایت کی علامات
-- یسار کے بارے میں یہی واقعہ معلوم ہے؛ صحیحین میں عرینیین کے واقعے میں «نبی کے چرواہے» کا ذکر ملتا ہے مگر اس کا نام نہیں لیا گیا (needs_source)۔
+## ناول سائنز
+- یاسر کے بارے میں صرف یہ رپورٹ معلوم ہے۔ دونوں ذرائع میں، انہیں اورانیون رپورٹ میں بغیر نام کے "نبی کے چرواہا" کے طور پر ذکر کیا گیا ہے۔ (needs_source).

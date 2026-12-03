@@ -2,8 +2,8 @@
 id: concept/nuqra
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/nuqra.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/nuqra.md}
 ---
 ## خلاصہ
 زبان میں، پگھلا ہوا سونا اور چاندی کا ٹکڑا مرکب دھاتوں سے زیادہ عام ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15973}

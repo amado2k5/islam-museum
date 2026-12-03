@@ -2,14 +2,15 @@
 id: event/shaytan-household-protections
 lang: ur
 source_lang: ar
-translators: ["Devin (SWE-2 High), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/shaytan-household-protections.md}
 ---
 
 ## کہانی
-موطأ جابر بن عبداللہ سے روایت کرتے ہیں کہ رسول اللہ نے کہا: دروازہ بند کرو، مشک باندھو، برتن الٹ دو یا ڈھانپ دو، اور چراغ بجھا دو؛ کیونکہ شیطان بند چیز نہیں کھولتا، بندھی ہوئی نہیں کھولتا اور برتن نہیں کھولتا، البتہ چوہا لوگوں کے گھر میں آگ لگا سکتا ہے {cite:muwatta-maruf-1997} [[passage/muwatta-31-2686|موطأ 31:2686]]۔
+الموطہ جابر ابن عبداللہ سے روایت کرتے ہیں کہ رسول اللہ نے فرمایا: دروازہ بند کرو، پانی کا جگ باندھو، برتن اٹھاؤ یا ڈھانپ دو، اور چراغ بند کرو؛ کیونکہ شیطان بند برتن نہیں کھولتا، نہ باندھتا ہے، نہ برتن کھولتا ہے، چاہے چوہا لوگوں کے گھروں کو آگ لگا دے {cite:muwatta-maruf-1997} [[passage/muwatta-31-2686|موآتا 31:2686]].
 
-## مطلب
-اس حدیث میں ہے کہ شیطان کے لوگوں کے گھروں میں راستے ہیں، اور احتیاطی سنتیں انہیں بند کرتی ہیں: دروازہ بند کرنا، مشک رکھنا، برتن ڈھانپنا اور چراغ بجھانا {cite:muwatta-maruf-1997}۔
+## معنی
+اس حدیث میں شیطان لوگوں کے گھروں میں داخل ہوتا ہے، اور احتیاطی سنت اسے بند کر دیتی ہے: دروازہ بند کرنا، پانی کا برتن رکھنا، برتن کو ڈھانپنا، اور چراغ بجھانا {cite:muwatta-maruf-1997}.
 
 ## نوٹس
-سنن میں شیطانوں سے حفاظت کی روایات میں سے؛ یہ براؤزر اسے شیطانوں کے سیکشن میں دکھاتا ہے {cite:muwatta-maruf-1997}۔
+اس سال شیطانوں سے تحفظ فراہم کرنے والے متن میں، یہ براؤزر اسے شیطانوں کے سیکشن میں دکھاتا ہے {cite:muwatta-maruf-1997}.

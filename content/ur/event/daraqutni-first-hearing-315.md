@@ -2,8 +2,8 @@
 id: event/daraqutni-first-hearing-315
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/event/daraqutni-first-hearing-315.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/daraqutni-first-hearing-315.md}
 ---
 ## خلاصہ
 بغداد میں، الدرقونی نے ابو القاسم الباغاوی، ابن ابی داؤد، ابن سعید، الحسین ابن المحمدی اور کئی دیگر سے سنا — جو سب بغداد کے عظیم شیوخ کی نسل سے تھے جو تقریبا 316–318 میں وفات پا گئے، اس لیے انہوں نے ان کے بارے میں تقریبا دس سال کی عمر سے پہلے ہی سنا {cite:tarikh-islam-dhahabi p.101} {cite:muntazam-ibn-al-jawzi j.7 p.183}.

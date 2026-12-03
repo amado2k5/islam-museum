@@ -2,10 +2,11 @@
 id: event/al-ashari-moves-baghdad
 lang: ur
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/al-ashari-moves-baghdad.md}
 ---
-## خلاصہ
-ابو الحسن اشعری آخری عمر میں بغداد منتقل ہوئے جہاں وہ مقیم ہوئے اور تدریس کرتے رہے {cite:encyclopaedia-of-islam-2 vol. 1 p. 743}۔ متعدد ائمہ نے ان سے علم حاصل کیا، جن میں ابو الحسن باہلی، ابو الحسن کرمانی، ابو زید مروزی، ابو عبد اللہ بن مجاہد بصری، ظاہر بن احمد سرخسی اور ابو سہل صعلوکی شامل ہیں؛ انھی اور ان جیسوں کے ذریعے کلام میں ان کا طریقہ پھیلا اور ان کے پیروکار اشعریہ کہلائے {cite:siyar-alam-nubala 15/86} {cite:encyclopaedia-of-islam-2 vol. 1 p. 743}۔
+## جائزہ
+اپنے آخری سالوں میں، ابو الحسن الشعری بغداد منتقل ہو گئے، جہاں انہوں نے رہائش اختیار کی اور تعلیم حاصل کی {cite:encyclopaedia-of-islam-2 vol. 1 p. 743}. ان کے زیر تعلیم اماموں کے ایک گروہ نے تعلیم حاصل کی، جن میں ابو الحسن البوہیلی، ابو الحسن الکرمانی، ابو زید المروازی، ابو عبداللہ ابن مجاہد البصری، ظہیر ابن احمد السرخسی، اور ابو سهل السلقی شامل تھے؛ ان اور اسی طرح کے شخصیات کے ذریعے ان کا مذہبی راستہ پھیلا یہاں تک کہ ان کے پیروکاروں کو اشعری کہا جانے لگا۔ {cite:siyar-alam-nubala 15/86} {cite:encyclopaedia-of-islam-2 vol. 1 p. 743}.
 
-## ان کا حلقہ اور شاگرد
-ذہبی نے ان ائمہ کے نام دیے جنہوں نے ان سے علم لیا، اور بیہقی ظاہر بن احمد سرخسی سے روایت کرتے ہیں کہ اشعری نے بغداد میں اپنے گھر اپنی وفات کے قریب انہیں گواہ بنایا {cite:siyar-alam-nubala 15/86}۔
+## اس کا حلقہ اور اس کا شاگرد
+الذاہبی نے ان اماموں کے نام ذکر کیے جنہوں نے ان سے سبق لیے، اور البیحقی نے ظہیر ابن احمد السرشقاسی کے ذریعے ذکر کیا کہ الشعری نے انہیں ان کے گھر بغداد میں گواہی دینے کے لیے بلایا تھا {cite:siyar-alam-nubala 15/86}.

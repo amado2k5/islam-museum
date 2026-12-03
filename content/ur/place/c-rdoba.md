@@ -2,8 +2,8 @@
 id: place/c-rdoba
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/place/c-rdoba.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/place/c-rdoba.md}
 ---
 ## یاقوت کی معجم البلدان میں
 یعقوب نے نام کو پہلے حرف میں 'دما'، دوسرے حرف میں 'سکن' اور 'تا' پر 'داما' کے ساتھ دیا ہے۔ یہ مانا جاتا ہے کہ یہ لفظ، جیسا کہ فرض کیا جاتا ہے، غیر ملکی اور رومی ہے، اور یہ بھی نوٹ کیا جاتا ہے کہ عربی میں بھی اسے ایک جگہ دیتی ہے: یہ لفظ 'قرطبہ' سے آیا ہو سکتا ہے، جس کا مطلب ہے شدید فرار ہونا، اور وہ 'قرتابو' کے فقرے میں اسمعی کا ذکر کرتے ہیں جس کا مطلب کسی کو پھینکنا ہے۔ {cite:mujam-al-buldan-sader-1995 4 p.324} اسے اندلس کے ایک عظیم شہر کے طور پر بیان کیا گیا ہے، جو ملک کے مرکز میں واقع ہے، اور یہ اس کے بادشاہوں کا مرکز اور دارالحکومت تھا؛ اموی بادشاہ یہاں رہتے تھے، اور وہ اسے کسانوں کی کان اور اس علاقے کی اشرافیہ کا منبع کہتے ہیں۔ یہ سمندر سے پانچ دن کے فاصلے پر واقع ہے۔ {cite:mujam-al-buldan-sader-1995 4 p.324}

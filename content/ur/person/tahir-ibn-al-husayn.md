@@ -2,13 +2,14 @@
 id: person/tahir-ibn-al-husayn
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/tahir-ibn-al-husayn.md}
 ---
-## خلاصہ
-طاہر بن حسین عباسی سپہ سالار تھے، جنہوں نے 198ھ میں بغداد پر قبضہ کیا اور 205ھ میں خراسان کی ولایت سنبھالی۔ {cite:tabari-tarikh-abu-al-fadl j.8 p.472} {cite:tabari-tarikh-abu-al-fadl j.8 p.577}
+## جائزہ
+طاہر ابن الحسین، جو عباسی کمانڈر تھے، نے 198 ہجری میں بغداد پر قبضہ کیا اور 205 ہجری میں خراسان کے گورنر بنے {cite:tabari-tarikh-abu-al-fadl j.8 p.472} {cite:tabari-tarikh-abu-al-fadl j.8 p.577}.
 
-## لقب
-مسعودی کے مطابق انہیں «ذو الیمینین» کا لقب ملا، کیونکہ ری کے دن انہوں نے عباس بن لیث پر اپنی تلوار سے دونوں ہاتھوں کے ساتھ وار کیا تھا۔ {cite:muruj-al-dhahab p.375-376}
+## ان کا خطاب
+المسعودی روایت کرتے ہیں کہ انہیں "ذو الیمانین" ⁦(دو ہاتھوں کا رب)⁩ اس لیے دیا گیا کیونکہ رے کے دن عباس ابن لیث نے دونوں ہاتھوں سے اپنی تلوار پر وار کیا {cite:muruj-al-dhahab p.375-376}.
 
 ## بغداد کا محاصرہ
-مسعودی بیان کرتے ہیں کہ وہ اس باغ میں اترے جو باب الکباش الطاہری کے نام سے معروف تھا، پھر یاسریہ سے باب الانبار کی طرف منتقل ہوئے۔ جب امین نے امان مانگی تو طاہر نے مفہوم کے طور پر کہا کہ وہ اس وقت تک قبول نہیں کریں گے جب تک امین اپنا ہاتھ ان کے ہاتھ میں نہ دے اور ان کے فیصلے پر نہ اترے۔ {cite:muruj-al-dhahab p.383-385}
+المسعودی روایت کرتے ہیں کہ انہوں نے مینڈھے کے لیے طاہری گیٹ کے باغ میں خیمہ لگایا اور پھر یاسریہ سے باب الانبار منتقل ہو گئے۔ جب الامین نے محفوظ گزرگاہ کی درخواست کی، تو طاہر نے بنیادی طور پر کہا کہ وہ قبول نہیں کرے گا جب تک کہ الامین اس کا ہاتھ نہ پکڑ کر اس کے زیر اقتدار نہ آ جائے {cite:muruj-al-dhahab p.383-385}.

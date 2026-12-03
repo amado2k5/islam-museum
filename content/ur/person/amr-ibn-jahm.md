@@ -2,16 +2,17 @@
 id: person/amr-ibn-jahm
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/amr-ibn-jahm.md}
 ---
 ## خلاصہ
-جہم بن قیس کے بیٹے، جو اپنے باپ کے ساتھ حبشہ گئے اور دونوں کشتیوں میں ان کے ساتھ آئے۔ {cite:ibn-hisham-saqqa 4/5}
+ابن جہام بن قیس؛ وہ اپنے والد کے ساتھ حبشہ گئے اور دونوں جہازوں پر ان کے ساتھ پہنچے۔ {cite:ibn-hisham-saqqa 4/5}
 
 ## حبشہ کی ہجرت کے باب میں
-ابن اسحاق نے انہیں جہم بن قیس کا بیٹا کہا، ان کے بھائی خزیمہ کے ساتھ، اور ان کے ساتھ ان کی والدہ ام حرملہ بھی تھیں۔ {cite:ibn-hisham-saqqa 4/5} ابن اسحاق نے جہم اور ان کی بیوی اور دونوں بیٹوں کو سولہ کی گنتی میں ایک «آدمی» شمار کیا، اس لیے یہاں بیٹے کو الگ آدمی کے طور پر نہیں گنا جا سکتا۔ {cite:ibn-hisham-saqqa 4/5}
+ابن اسحاق سمیہ ابن جہم بن قیس اپنے بھائی خزیمہ کے ساتھ، اور ان کی والدہ ام حرمل بھی ان کے ساتھ تھیں۔ {cite:ibn-hisham-saqqa 4/5} جاہم، اس کی بیوی، اور اس کے دو بیٹے رجسٹر میں ایک "مرد" کے طور پر درج ہیں — اس لیے بیٹا یہاں سولہ میں آزاد مرد نہیں سمجھا جاتا۔ {cite:ibn-hisham-saqqa 4/5}
 
 ## قبیلہ
-ابن اسحاق کے مطابق ان کا نسب [[group/banu-abd-dar|بنو عبد الدار]] سے ہے۔ {cite:ibn-hisham-saqqa 4/5}
+ابن اسحاق کے مطابق، وہ [[group/banu-abd-dar|بنو عبد الدار]] {cite:ibn-hisham-saqqa 4/5}
 
-## ماخذ اور روایت کی نوعیت پر نوٹس
-- ابن اسحاق نے جہم اور ان کے ساتھیوں کو سولہ کی گنتی میں ایک «آدمی» شمار کیا ⁦(ص5)⁩؛ اس لیے بیٹوں کو الگ گننے کی بات یقینی نہیں۔
+## ماخذ اور نرسنگ نوٹس
+- ابن اسحاق نے جوہام اور ان کے ساتھیوں کو کل سولہ میں ایک "آدمی" سمجھا ⁦(صفحہ 5)⁩؛ لہٰذا، بیٹوں کی علیحدہ تعداد کی ضمانت نہیں ہے۔

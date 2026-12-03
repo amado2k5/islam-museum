@@ -2,13 +2,14 @@
 id: person/al-nasr-ibn-ibrahim-al-maqdisi
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/al-nasr-ibn-ibrahim-al-maqdisi.md}
 ---
-## خلاصہ
-ابو الفتح نصر بن ابراہیم المقدسی الشافعی ایک فقیہ اور زاہد تھے جو دمشق میں رہے۔ ان کی کتاب «الحجۃ علیٰ تارک المحجۃ» ہے، جس میں اہلِ حدیث اور اہلِ سنت کے اصولوں پر دین کی بنیادیں بیان کی گئی ہیں۔ {cite:ibn-rajab-jami-ulum-hikam p. 824}
+## جائزہ
+ابو الفتح نصر ابن ابراہیم المقدسی ایک شافعی فقیہ اور زاہد تھے جو دمشق میں آباد ہوئے۔ انہوں نے کتاب "الحججہ اعلیٰ طارق المحجة" لکھی، جس میں حدیث اور سنت کی شاخوں کے اصولوں کے حوالے سے دین کے اصول شامل ہیں۔ {cite:ibn-rajab-jami-ulum-hikam p. 824}
 
-## نووی سے تعلق
-ابن رجب نے چالیسویں حدیث کی تخریج میں ذکر کیا ہے کہ [[person/al-nawawi|النووی]] نے کہا: «ہم نے اسے کتاب الحجۃ میں صحیح سند کے ساتھ روایت کیا ہے»۔ یہی شیخ «الحجۃ» کی کتاب کے مصنف مراد ہیں۔ کتاب «سیر اعلام النبلاء» کی جلد 19 صفحہ 136 کی طرف رجوع کرنے کا حوالہ دیتی ہے۔ {cite:ibn-rajab-jami-ulum-hikam p. 824}
+## ان کا جوہری ہتھیاروں سے تعلق
+ابن رجب نے اپنی روایت میں اکتالیسویں حدیث سے بیان کیا ہے کہ [[person/al-nawawi|النواوی]] انہوں نے کہا: "ہم نے یہ کتاب اثبات میں ایک صوتی ترتیب میں بیان کیا ہے۔" یہ وہ شیخ ہے جس کا ذکر کتاب ثبوت میں ہے۔ کتاب میں "سیار عالم النبله" 19/136 کا حوالہ دیا گیا ہے۔ {cite:ibn-rajab-jami-ulum-hikam p. 824}
 
 ## محققین کے لیے نوٹس
-- ڈیٹا میں ان کا سالِ پیدائش یا سالِ وفات موجود نہیں: اس کے لیے اضافی ماخذ درکار ہے۔
+- ڈیٹا میں پیدائش یا وفات کا سال ذکر نہیں ہے، جس کے لیے اضافی ماخذ کی ضرورت ہوتی ہے۔

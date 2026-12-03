@@ -2,15 +2,17 @@
 id: question/what-is-ramadan
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/question/what-is-ramadan.md}
 ---
+
 ## مختصر جواب
-رمضان ہجری سال کا نواں مہینہ ہے، جس میں مسلمان فجر سے غروبِ آفتاب تک روزہ رکھتے ہیں، اور اسی مہینے میں قرآن نازل ہوا، جیسا کہ قرآن خود بیان کرتا ہے۔
+رمضان ہجری سال کا نواں مہینہ ہے۔ مسلمان اس میں صبح سے غروب آفتاب تک روزہ رکھتے ہیں، اور یہ وہ مہینہ ہے جس میں قرآن نازل ہوا ہے، جیسا کہ قرآن میں ذکر ہے۔
 
 ## تفصیلی جواب
-رمضان ہجری سال کا نواں مہینہ ہے، اور اس میں روزے کا فریضہ ہے، جس کی تفصیل [[practice/sawm-ramadan|رمضان کے روزے]] کے اندراج میں ہے۔
-[[passage/quran-2-185|البقرہ 185]] بیان کرتی ہے کہ یہی وہ مہینہ ہے جس میں قرآن نازل ہوا، اس لیے یہ مہینہ تلاوت اور روزے دونوں سے جڑا ہے۔
-اور روزہ خود [[concept/five-pillars|اسلام کے پانچ ارکان]] میں سے فریضہ ہے {cite:sahih-al-bukhari 8}، اور اس کے معنی کی بات ہم نے [[question/why-fast-in-ramadan|مسلمان رمضان میں کیوں روزہ رکھتے ہیں؟]] کے سوال میں کی ہے۔
+رمضان ہجری سال کا نواں مہینہ ہے، جس میں روزہ رکھنا واجب ہو جاتا ہے۔ اس کی تفصیلات تعارف میں دستیاب ہیں [[practice/sawm-ramadan|رمضان کا روزہ]].
+[[passage/quran-2-185|البقارہ 185]] یہ ذکر کرنا ضروری ہے کہ یہ وہ مہینہ ہے جس میں قرآن نازل ہوا۔ اسی لیے یہ مہینہ تلاوت اور روزے سے منسلک ہے۔
+روزہ رکھنا بھی ان میں سے ایک ہے۔ [[concept/five-pillars|اسلام کے پانچ ستون]] {cite:sahih-al-bukhari 8}. ہم نے سوال میں اس کے معنی پر بات کی۔ [[question/why-fast-in-ramadan|رمضان کے دوران مسلمان روزہ کیوں رکھتے ہیں؟]]
 
-## جو یہاں نہیں بیان ہوا
-تفصیلات اور اختلافات ان کے متعلقہ اندراجات میں شامل کیے جائیں گے۔
+## یہاں کیا بات نہیں کی گئی
+تفصیلات اور تضادات متعلقہ اندراجات میں شامل کیے جاتے ہیں۔

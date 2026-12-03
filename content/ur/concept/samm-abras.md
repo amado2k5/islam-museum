@@ -2,20 +2,21 @@
 id: concept/samm-abras
 lang: ur
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/samm-abras.md}
 ---
 
 ## ماہیت
-یہ چھپکلی ⁦(وزغ)⁩ ہے اور اسے خلاق بھی کہا جاتا ہے {cite:canon-ibn-sina-print-v1 p.600}۔
+یہ ایک دیواری چھپکلی ہے، جسے خالق بھی کہا جاتا ہے {cite:canon-ibn-sina-print-v1 p.600}.
 
 ## زینت
-کوٹ کر کانٹوں اور پھانس پر رکھی جائے تو انہیں کھینچ لیتی ہے، اور مسوں اور میخ نما مسوں پر انہیں اکھاڑتی ہے؛ کہا گیا کہ خشک کی ہوئی تیل میں ملا کر گنج پر بال اگاتی ہے {cite:canon-ibn-sina-print-v1 p.600}۔
+جب اسے کچل کر کانٹوں اور ٹکڑوں پر رکھا جاتا ہے، تو وہ انہیں ہٹا دیتا ہے، اور مسے اور لکڑی کے مسے پر بھی نکالتا ہے؛ خشک قسم، تیل کے ساتھ ملا کر، کہا جاتا ہے کہ جلنے والے مسے پر بال اگاتے ہیں {cite:canon-ibn-sina-print-v1 p.600}.
 
-## افعال اور خواص
-کہا گیا کہ اس کا پیشاب اور خون بچوں کے فتق میں حیرت انگیز طور پر مفید ہیں جب انہیں اس کے جوشاندے میں بٹھایا جائے {cite:canon-ibn-sina-print-v1 p.600}۔
+## افعال اور خصوصیات
+کہا جاتا ہے کہ اس کا پیشاب اور خون بچوں کے ہرنیا میں بہت مفید ہوتے ہیں جب انہیں ابلتے پانی میں رکھا جاتا ہے {cite:canon-ibn-sina-print-v1 p.600}.
 
 ## سر کے اعضاء
-کہا گیا کہ اس کا جگر داڑھ کے درد کو تسکین دیتا ہے، اور اس کا سر کوٹ کر دانتوں کی خراب جگہوں پر رکھا جائے تو درد فوراً تسکین پاتا ہے {cite:canon-ibn-sina-print-v1 p.600}۔
+کہا جاتا ہے کہ اس کا جگر دانت کے درد کو کم کرتا ہے، اور اس کا سر جو سڑے ہوئے دانتوں پر مارا جاتا ہے اور رکھا جاتا ہے، فورا درد کو کم کر دیتا ہے {cite:canon-ibn-sina-print-v1 p.600}.
 
-## زہر اور ڈنک
-چیر کر بچھو کے ڈنک پر رکھی جاتی ہے {cite:canon-ibn-sina-print-v1 p.601}۔
+## زہریلے مادے
+اسے چیر کر بچھو کے ڈنک پر رکھا جاتا ہے {cite:canon-ibn-sina-print-v1 p.601}.

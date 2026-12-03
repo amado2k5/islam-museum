@@ -2,15 +2,16 @@
 id: event/muhammad-ibn-al-baith-revolt
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/muhammad-ibn-al-baith-revolt.md}
 ---
-## خلاصہ
-مرند ایک چھوٹا گاؤں تھا جہاں حلبس ابو البعیث نے پڑاؤ ڈالا، پھر البعیث اور ان کے بیٹے [[person/muhammad-ibn-al-buayth|محمد بن البعیث]] نے اسے قلعہ بند کیا اور وہاں محلات تعمیر کیے۔ متوکل کے دور میں محمد نے بغاوت کی تو امیر المؤمنین کے آزاد کردہ غلام [[person/buna-al-saghir|بنا الصغیر]] نے ان سے جنگ کی، یہاں تک کہ انہیں گرفتار کر لیا۔ {cite:futuh-buldan-maarif-1407}
+## جائزہ
+مارانڈ ایک چھوٹا سا گاؤں تھا جہاں ہالباس، باتھ کے والد، آباد ہوئے۔ باتھ اور اس کا بیٹا [[person/muhammad-ibn-al-buayth|محمد بن البویت]] اسے مضبوط کیا اور وہاں محلات تعمیر کیے۔ خلافت المتوکل کے دوران، محمد نے بغاوت کی، اور [[person/buna-al-saghir|اس کا چھوٹا بیٹا]]، جو مومنوں کے رہنما کا ایجنٹ تھا، اس نے اس سے لڑائی کی یہاں تک کہ اس نے اسے شکست دی۔ {cite:futuh-buldan-maarif-1407}
 
 ## نتیجہ
-بنا محمد کو سامرا لے گئے، اور [[place/marand|مرند]] کی دیوار اور وہ محل گرا دیا گیا۔ {cite:futuh-buldan-maarif-1407}
+انہوں نے بونا محمد کو سامرا لے جایا اور ایک دیوار گرا دی [[place/marand|مارانڈ]] اور وہ محل ہے۔ {cite:futuh-buldan-maarif-1407}
 
 ## نسب
-ماخذ کے مطابق البعیث بنو عتیب بن عمرو بن وہب بن افصیٰ بن دعمی بن جدیلہ بن اسد بن ربیعہ کی اولاد میں سے تھے، اور ایک دوسرا قول بھی نقل کرتا ہے کہ عتیب بن عوف بن سنان۔ {cite:futuh-buldan-maarif-1407}
+ماخذ کے مطابق البعث عتیب بن عمرو بن وہب بن افسی ابن دمی بن جدیلہ ابن اسد بن ربیعه کی نسل سے تھا، اور ایک اور نظریہ پیش کرتا ہے: عتیب ابن عوف ابن سنان۔ {cite:futuh-buldan-maarif-1407}
 
-اس کے لیے اضافی ماخذ درکار ہے: صفحے کے بیانات میں کوئی متعین تاریخ نہیں۔
+دوسرا ماخذ درکار ہے: ڈیٹا میں کوئی مخصوص تاریخ نہیں دی جاتی۔

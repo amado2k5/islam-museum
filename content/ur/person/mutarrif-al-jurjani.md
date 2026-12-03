@@ -2,14 +2,16 @@
 id: person/mutarrif-al-jurjani
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/mutarrif-al-jurjani.md}
 ---
-## خلاصہ
-مطرف الجرجانی، اسفار بن شیرویہ کے وزیر، جنہیں «الرئیس» کہہ کر پکارا جاتا تھا۔ مسعودی نے مال جمع کرنے کی ان کی تدبیر کا واقعہ نقل کیا ہے۔ {cite:muruj-al-dhahab p.722-724}
 
-## مال کی تدبیر
-انہوں نے اسفار کو مشورہ دیا کہ خراسان کے حاکم سے نرمی سے بات کرے اور اسے مال اور دعوت کے قیام کی لالچ دے۔ {cite:muruj-al-dhahab p.722-724}
+## جائزہ
+مطرف الجرجانی، اسفر بن شیرویہ کے وزیر، جنہیں "صدر" کہا جاتا تھا۔ المسعودی اپنے فنڈز جمع کرنے کے منصوبے کا ذکر کرتے ہیں۔ {cite:muruj-al-dhahab p.722-724}
 
-خراسان کے حاکم نے اس پر مال کی شرط رکھی، تو ہر مسلمان، ذمی اور اجنبی کے سر پر ایک دینار عائد کیا گیا۔ اس طرح بڑی رقم جمع ہو گئی، اور شرط کا مال ادا کرنے کے بعد اس میں سے دس لاکھ دینار سے زیادہ باقی بچ گیا۔ {cite:muruj-al-dhahab p.722-724}
+## منی پلان
+انہوں نے اسفر کو مشورہ دیا، جو خراسان کے گورنر کی خوشامد کرے اور اسے پیسے سے لبھائے اور مشن قائم کرے۔ {cite:muruj-al-dhahab p.722-724}
 
-جب مرداویج نے لشکر پر قبضہ کیا تو اس نے مطرف کو حاضر کیا اور ان سے مال نکلوایا۔ {cite:muruj-al-dhahab p.722-724}
+خراسان کے گورنر نے پیسے کو شرط بنایا اور ہر سر پر دینار عائد کیا، چاہے وہ مسلمان، ذمی یا غیر ملکی ہوں۔ بڑی رقم جمع کی گئی، اور متفقہ رقم بھیجنے کے بعد ایک ملین دینار یا اس سے زیادہ باقی رہ گئے۔ {cite:muruj-al-dhahab p.722-724}
+
+جب مردوج نے فوج کی کمان سنبھالی، تو اس نے متریف کو طلب کیا اور اس سے پیسے نکالے۔ {cite:muruj-al-dhahab p.722-724}

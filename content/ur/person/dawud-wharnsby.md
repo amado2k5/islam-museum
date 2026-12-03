@@ -2,8 +2,8 @@
 id: person/dawud-wharnsby
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/dawud-wharnsby.md}
 ---
-
-## خلاصہ
-داود وارنسبی علی کینیڈا کے صوبہ انٹاریو میں 1972ء میں پیدا ہوئے۔ وہ کینیڈین گلوکار ہیں جنہوں نے اسلام قبول کیا۔ بچوں کے نغموں اور البم «النبی والصوفی» کی وجہ سے شہرت پائی، اور وہ انگریزی زبان کے ابتدائی اسلامی نغمہ نگاروں کی نسل سے تعلق رکھتے ہیں۔ {cite:wikidata}
+## جائزہ
+داؤد وارنزبی علی ⁦(پیدائش 1972، اونٹاریو، کینیڈا)⁩ ایک کینیڈین گلوکار ہیں جنہوں نے اسلام قبول کیا؛ وہ بچوں کے گانوں جیسے "دی اسلامک سانگ فار چلڈرن" اور البم "دی پروفیٹ اینڈ دی صوفی" کے لیے مشہور ہیں۔ وہ انگریزی گانوں کی ابتدائی نسل سے تعلق رکھتے ہیں۔ {cite:wikidata}

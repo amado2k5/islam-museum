@@ -2,12 +2,14 @@
 id: person/jami-abd-al-rahman
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/jami-abd-al-rahman.md}
 ---
-## خلاصہ
-عبدالرحمن بن احمد بن محمد الجامی، ابوالبرکات نور الدین، جام کے رہنے والے فارسی شاعر اور سنی صوفی تھے، اور اسی شہر کی نسبت سے مشہور ہوئے۔ انہوں نے شاعری اور تصوف میں تصانیف لکھیں۔ {cite:mawsuat-a3lam-ulama-adaba}
 
-انسائیکلوپیڈیا کے مطابق وہ سنہ 817 ہجری ⁦(1414ء)⁩ میں پیدا ہوئے اور سنہ 898 ہجری ⁦(1492ء)⁩ میں وفات پائی۔ یہ تاریخیں دوسرے ماخذ کی محتاج ہیں۔
+## جائزہ
+عبدالرحمن ابن احمد بن محمد الجامع، ابو البرکات نور الدین، ایک فارسی شاعر اور سنی صوفی تھے جو جام سے تعلق رکھتے تھے، اور ان کا نام ان سے منسوب کیا جاتا ہے۔ انہوں نے شاعری اور صوفی ازم کے بارے میں لکھا۔ {cite:mawsuat-a3lam-ulama-adaba}
+
+انسائیکلوپیڈیا میں ان کی پیدائش 817 ہجری ⁦(1414 عیسوی)⁩ اور وفات 898 ہجری ⁦(1492 عیسوی)⁩ میں ذکر ہے۔ ان تاریخوں کے لیے ثانوی ماخذ درکار ہے۔
 
 ## Biblissima اتھارٹی فائل میں
-فرانسیسی Biblissima اتھارٹی فائل اس شخصیت کو شناخت Q16832 کے تحت نام کی صورت «ʿAbd al-Raḥmân ibn Aḥmad Nūr al-Dīn Ǧāmī (1414-1492)» کے ساتھ درج کرتی ہے، اور اس صورت میں پیدائش اور وفات کے سال وہی ہیں جو فائل میں ہیں۔ {cite:biblissima Q16832}
+فرانسیسی بائبل اتھارٹی کی فائل میں اس شخص کو شناختی نمبر Q16832 کے تحت 'عبدالرحمن بن احمد نور الدین الشامی (1414-1492)' کے طور پر درج کیا گیا ہے، اور فارم میں فائل میں درج پیدائش اور وفات کے سال بھی شامل ہیں۔ {cite:biblissima Q16832}

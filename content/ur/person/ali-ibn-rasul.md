@@ -2,18 +2,19 @@
 id: person/ali-ibn-rasul
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/ali-ibn-rasul.md}
 ---
-## خلاصہ
-علی بن رسول ترکمان، ابن خلدون کے مطابق یمن میں [[polity/rasulid-dynasty|بنی رسول کی ریاست]] کے بانی تھے۔ {cite:tarikh-ibn-khaldun-ibar}
+## جائزہ
+علی بن رسول، ترکمان کے بانی [[polity/rasulid-dynasty|رسولی ریاست]] یمن میں، ابن خلدون کے مطابق۔ {cite:tarikh-ibn-khaldun-ibar}
 
-## سیرت
-وہ ملک المسعود یوسف بن الکامل کے ایوانِ شاہی کے نگران تھے۔ جب وہ بیمار ہو کر مکہ روانہ ہوئے تو انہوں نے یمن کی نیابت ان کے سپرد کی۔ {cite:tarikh-ibn-khaldun-ibar}
+## ان کا پیشہ ورانہ کیریئر
+وہ المسعود یوسف ابن الکمیل کے دربار میں خادم تھے، اور جب وہ حج کے لیے گئے تو انہیں یمن کے لیے اپنا نائب مقرر کیا۔ {cite:tarikh-ibn-khaldun-ibar}
 
-انہوں نے موسیٰ الاشرف بن المسعود کو معزول کیا اور یمن کی بادشاہی پر خود مختار ہو گئے۔ انہوں نے مصر میں الکامل کی دعوت قبول کی اور اطاعت کی ضمانت کے طور پر اپنے دو بھائی بطور رہن بھیجے۔ {cite:tarikh-ibn-khaldun-ibar}
+اس نے موسیٰ الاشرف ابن مسعود کو معزول کیا اور یمن کی حکمرانی پر قبضہ کر لیا۔ اس نے مصر میں الکمیل کی پکار کو اپنایا اور اپنے بھائیوں کو یرغمال بنا کر اس کی اطاعت کے لیے بھیجا۔ {cite:tarikh-ibn-khaldun-ibar}
 
 ## وفات
-وہ سنہ 629ھ میں فوت ہوئے ⁦(تقریباً 1232ء؛ تاریخ کی تبدیلی اخذ شدہ ہے)⁩، اور ان کے بعد ان کا بیٹا المنصور عمر حکمران ہوا۔ {cite:tarikh-ibn-khaldun-ibar}
+وہ 629 ہجری میں وفات پا گئے ⁦(تقریبا 1232 عیسوی؛ مذہبی تبدیلی)⁩، اور ان کے بیٹے المنصور عمر نے ان کی جگہ لی۔ {cite:tarikh-ibn-khaldun-ibar}
 
 ## محققین کے لیے نوٹس
-- معلومات صرف ابن خلدون سے ہیں؛ اضافی مصدر درکار ہے۔
+- یہ معلومات صرف ابن خلدون سے لی گئی ہیں؛ اسے ایک اضافی ذریعہ کی ضرورت ہے۔

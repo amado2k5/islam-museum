@@ -2,8 +2,8 @@
 id: person/sad-ibn-abd-allah-al-qummi
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/sad-ibn-abd-allah-al-qummi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/sad-ibn-abd-allah-al-qummi.md}
 ---
 ## جائزہ
 یہ ایک امامی ہے، جس کا مطلب ہے شیعہ، فقہ، جیسا کہ الزرکلی نے ذکر کیا ہے: سعد بن عبداللہ الاشعری القمی، ابو القاسم، قم سے، جو حدیث کی تلاش میں وسیع سفر کرتے تھے؛ وہ 300 ہجری، 913 عیسوی میں وفات پا گئے اور اپنی پیدائش کا سال ذکر نہیں کرتے {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 86}.

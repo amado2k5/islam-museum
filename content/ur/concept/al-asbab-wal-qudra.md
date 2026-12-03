@@ -2,13 +2,14 @@
 id: concept/al-asbab-wal-qudra
 lang: ur
 source_lang: ar
-translators: [draft, machine-assisted, not yet reviewed]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/al-asbab-wal-qudra.md}
 ---
 ## خلاصہ
-شعراوی کے نزدیک انسان دیکھتا ہے کہ چیزیں اس کے لیے کام کرتی ہیں، جیسے زمین، بجلی، ہوائی جہاز اور ٹیلی ویژن، تو وہ سمجھتا ہے کہ وہ ان پر قابو رکھتا ہے، اور بھول جاتا ہے کہ اللہ نے ان کے قوانین اور خصوصیات بنائیں۔ {cite:tafsir-sharawi-khawatir-scan p.139} {cite:tafsir-sharawi-khawatir-scan p.140}
+الشعراوی کا ماننا ہے کہ انسان چیزوں کو دیکھتے ہیں، ان پر ردعمل دیتے ہیں اور سمجھتے ہیں کہ وہ ان پر قابو رکھتے ہیں: زمین، بجلی، ہوائی جہاز، ٹیلی ویژن۔ وہ بھول جاتے ہیں کہ خدا نے اس کے قوانین اور خصوصیات پیدا کیں۔ {cite:tafsir-sharawi-khawatir-scan p.139} {cite:tafsir-sharawi-khawatir-scan p.140}
 
-## ذاتی بے نیازی اللہ کی
-شعراوی کہتے ہیں کہ ذاتی بے نیازی صرف اللہ کی ہے، کیونکہ انسان محتاج پیدا ہوتا ہے اور محتاج رہتا ہے، اس کے اردگرد کی چیزیں اس کی مرضی کے بغیر بدلتی ہیں، اور بڑھاپے میں طاقت جاتی رہتی ہے۔ {cite:tafsir-sharawi-khawatir-scan p.139} {cite:tafsir-sharawi-khawatir-scan p.140}
+## خود کفالت خدا کی ملکیت ہے
+الشعراوی کا ماننا ہے کہ خود کفالت صرف خدا کی ملکیت ہے؛ انسان ضرورت سے شروع ہوتا ہے اور ضرورت پر ختم ہوتا ہے، اور اس کے ارد گرد کی چیزیں ان کی مرضی کے بغیر بدلتی ہیں، اور طاقت عمر کے ساتھ بڑھتی ہے۔ {cite:tafsir-sharawi-khawatir-scan p.139} {cite:tafsir-sharawi-khawatir-scan p.140}
 
 ## مصنف کی رائے
-یہ شعراوی کی تفسیر ہے اور ان کی طرف منسوب ہے۔ یہاں ان کا موقف اسباب پر پیش کیا گیا ہے؛ علم کلام اور فلسفے کی آراء جانچی نہیں گئیں اور حوالہ دینے سے پہلے انہیں دیکھنا ہوگا۔
+یہ الشعروی کی تشریح ہے اور انہیں منسوب کی جاتی ہے۔ ان کا سببیت پر موقف یہاں ذکر کیا گیا ہے؛ علت و معلول پر الہیات اور فلسفیانہ آراء کی تصدیق نہیں ہوئی اور حوالہ دینے سے پہلے تصدیق ضروری ہے۔

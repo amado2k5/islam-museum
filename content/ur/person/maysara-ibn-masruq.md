@@ -2,13 +2,15 @@
 id: person/maysara-ibn-masruq
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/maysara-ibn-masruq.md}
 ---
-## خلاصہ
-میسرہ بن مسروق عبسی، [[person/abu-ubayda-ibn-al-jarrah|ابو عبیدہ]] کے لشکروں کے امرا میں سے تھے۔ بلاذری بیان کرتے ہیں کہ بعض لوگوں کے نزدیک وہ پہلے شخص تھے جنہوں نے [[event/first-crossing-of-darb-baghras|درب بغراس]] عبور کیا۔ {cite:futuh-buldan-maarif-1407 p.224-225}
 
-## سریہ
-ابو عبیدہ نے انہیں روانہ کیا تو ان کا سامنا رومیوں کی ایک جماعت سے ہوا، جن کے ساتھ غسان، تنوخ اور ایاد کے عرب بھی تھے، جو ہرقل سے جا ملنا چاہتے تھے۔ انہوں نے ان پر حملہ کیا اور ان میں سے بڑی تعداد کو قتل کیا۔ ایک قول کے مطابق وہ زندہ تک پہنچ گئے۔ {cite:futuh-buldan-maarif-1407 p.224-225}
+## جائزہ
+میسارہ بن مسرق العبسی، بریگیڈز کے رہنماؤں میں سے ایک [[person/abu-ubayda-ibn-al-jarrah|ابو عبیدہ]]. البلدھوری کہتے ہیں کہ بعض لوگ انہیں سب سے پہلے سڑک پار کرنے والا سمجھتے تھے، یعنی: [[event/first-crossing-of-darb-baghras|الدرب باغرا]]. {cite:futuh-buldan-maarif-1407 p.224-225}
 
-## روایات کا اختلاف
-یہ قول اس بات کے خلاف ہے جو پہلا عبور کرنے والا عمیر بن سعد کو قرار دیتا ہے، جنہوں نے جبلہ کے معاملے میں یہ کام کیا، یا خود ابو عبیدہ کو۔ {cite:futuh-buldan-maarif-1407 p.224-225}
+## یونٹ
+ابو عبیدہ نے اسے بھیجا اور عرب غسانیوں، تنوخ اور ایاد کے ساتھ رومیوں کے ایک گروہ سے ملاقات کی، جو ہراکلیئس کے ساتھ شامل ہونا چاہتے تھے۔ اس نے انہیں مارا اور ایک بڑے قتل عام میں قتل کر دیا۔ کہا جاتا ہے کہ وہ زندا پہنچا۔ {cite:futuh-buldan-maarif-1407 p.224-225}
+
+## رپورٹس کے درمیان اختلاف
+یہ رائے ان لوگوں سے متصادم ہے جو عمیر ابن سعد کو جبلہ کیس میں سب سے پہلے سڑک بند کرنے والا سمجھتے ہیں، یا خود ابو عبیدہ کو۔ {cite:futuh-buldan-maarif-1407 p.224-225}

@@ -2,16 +2,17 @@
 id: person/amr-ibn-umayya
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/amr-ibn-umayya.md}
 ---
 ## خلاصہ
-یہ بنو اسد بن عبد العزی کے مہاجر تھے جو حبشہ کی سرزمین میں فوت ہوئے۔ یہ وہ عمرو بن امیہ ضمری نہیں جنہیں نبی نے نجاشی کے پاس بھیجا تھا۔ {cite:ibn-hisham-saqqa 4/7}
+بنی اسد ابن عبدالعزہ سے ہجرت کرنے والے جو حبشہ کی سرزمین میں فوت ہوئے؛ نہ کہ عمرو ابن امیہ الدماری جسے نبی نے نغوس کے پاس بھیجا تھا۔ {cite:ibn-hisham-saqqa 4/7}
 
 ## حبشہ کی ہجرت کے باب میں
-ابن اسحاق نے انہیں بنو اسد کے «حبشہ کے باقی مہاجرین» میں ذکر کیا، اور کہا کہ وہ حبشہ کی سرزمین میں فوت ہوئے۔ {cite:ibn-hisham-saqqa 4/7} دوبارہ انہیں حبشہ میں فوت ہونے والوں کی فہرست میں ذکر کیا۔ {cite:ibn-hisham-saqqa 4/10} یہ وہ [[person/amr-ibn-umayya-al-damri|عمرو بن امیہ ضمری]] نہیں جو اسی باب میں نجاشی کے پاس نبی کے قاصد تھے۔ {cite:ibn-hisham-saqqa 4/3}
+ابن اسحاق نے ان کا ذکر 'دی ریمینڈنگ ابیسینین مہاجرین' میں بنو اسد سے کیا، کہا کہ وہ حبشہ کی سرزمین میں ہلاک ہوئے۔ {cite:ibn-hisham-saqqa 4/7} ان کا ذکر دوبارہ حبشہ کی سرزمین میں "ہلاک شدہ" افراد میں شامل کیا گیا ہے۔ {cite:ibn-hisham-saqqa 4/10} وہ مختلف ہے [[person/amr-ibn-umayya-al-damri|عمرو ابن امیہ الدماری]] اسی باب میں پیغمبر کا نیگس کے لیے ایلچی ہے۔ {cite:ibn-hisham-saqqa 4/3}
 
 ## قبیلہ
-ابن اسحاق کے مطابق ان کا تعلق [[group/banu-asad|بنو اسد بن عبد العزی]] سے ہے {cite:ibn-hisham-saqqa 4/7}
+ابن اسحاق کے مطابق، وہ [[group/banu-asad|بنی اسد بن عبدالعزہ]] {cite:ibn-hisham-saqqa 4/7}
 
-## ماخذ اور روایت کے نوٹس
-- نام کی مشابہت عمرو بن امیہ ضمری سے ہے: یہ اسدی تھے جو حبشہ میں فوت ہوئے، اور وہ ضمری تھے جنہیں نبی نے نجاشی کے پاس بھیجا۔ دونوں سیرتوں کو ملایا نہ جائے۔
+## ماخذ اور نرسنگ نوٹس
+- اس کا نام عمرو ابن امیہ الدمری سے ملتا جلتا ہے: پہلا اسدی ہے، جو حبشہ میں وفات پا گیا، اور دوسرا دمری ہے، جسے نبی نے ناپاک کر دیا تھا؛ سوانح حیات مکمل طور پر شامل نہیں ہے۔

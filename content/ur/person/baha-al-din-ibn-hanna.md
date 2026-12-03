@@ -2,8 +2,8 @@
 id: person/baha-al-din-ibn-hanna
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/baha-al-din-ibn-hanna.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/baha-al-din-ibn-hanna.md}
 ---
 ## خلاصہ
 بہاء الدین ابن حنا، منفرد وزیر؛ اس دور کے عظیم شخصیات میں عزم، حکمرانی، وقار اور ریاست کے بوجھ دین و دیانتداری کے ساتھ اٹھانے والے عظیم شخصیات میں سے تھے، بادشاہ ظہیر اور ان کے بیٹے السعید کے وزیر۔ {cite:shadharat-dhahab p. 624-625}

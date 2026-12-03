@@ -2,20 +2,20 @@
 id: polity/kakuyid-dynasty
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/polity/kakuyid-dynasty.md}
 ---
-
-## خلاصہ
-آلِ کاکویہ کی ریاست، جو دیلم سے تھی اور اصفہان اور یزد کی حکمران تھی۔ ابن خلدون بیان کرتے ہیں کہ علاء الدولہ بن کاکویہ اصفہان میں تھے اور انہوں نے سلطان محمود بن سبکتکین کی اطاعت کی اور 420 ہجری میں ان کے نام کا خطبہ پڑھا گیا۔ {cite:tarikh-ibn-khaldun-ibar p.878}
+## جائزہ
+دولت الکاکوی، دیلام سے، اصفہان اور یزید کے بادشاہ۔ ابن خلدون کہتے ہیں کہ علاء الدولہ ابن کاکویہ اصفہان میں تھے، سلطان محمود ابن سبتاکین کی اطاعت کر رہے تھے، اور خطبہ ان کے نام پر 420 ہجری میں دیا گیا تھا۔ {cite:tarikh-ibn-khaldun-ibar p.878}
 
 ## بانی
-ڈیٹا میں ریاست کی نسبت [[person/ala-al-dawla-ibn-kakuya|علاء الدولہ بن کاکویہ]] کی طرف کی گئی ہے۔ {cite:tarikh-ibn-khaldun-ibar}
+اسٹیٹس سے منسوب ڈیٹا میں [[person/ala-al-dawla-ibn-kakuya|علاء دولہ بن کاکویہ]]. {cite:tarikh-ibn-khaldun-ibar}
 
 ## غزنویوں کے ساتھ
-مسعود بن محمود اصفہان کی طرف بڑھے اور وہ شہر ان سے لے لیا، پھر علاء الدولہ اس پر دوبارہ قابض ہو گئے۔ {cite:tarikh-ibn-khaldun-ibar}
+مسعود بن محمود اصفہان کی طرف بڑھے اور اسے اس سے چھین لیا، پھر علاء الدولہ واپس آ گیا۔ {cite:tarikh-ibn-khaldun-ibar}
 
-## یزد کی شاخ
-علاء الدولہ کرشاسف بن قرامرد بن کاکویہ یزد کے حاکم تھے، اور دونوں سلاطین محمد اور سنجر کے بہنوئی تھے جو ان کی بہن کے شوہر تھے۔ آلِ کاکویہ پہاڑی علاقے میں رہے، یہاں تک کہ سلجوقی ریاست غالب آ گئی۔ {cite:tarikh-ibn-khaldun-ibar}
+## یزد برانچ
+علاء الدولہ کرساف ابن قرمد ابن کاکویہ تھے، جو یزد کے سردار تھے اور سلطان محمد اور سنجار کے بہنوئی تھے ان کی بہن کے ذریعے۔ کاکوئیدی پہاڑ میں رہے یہاں تک کہ سلجوقی ریاست فتح حاصل کر گئی۔ {cite:tarikh-ibn-khaldun-ibar}
 
-## جو یہاں بیان نہیں ہوا
-ڈیٹا میں نہ آغاز کی تاریخ ہے اور نہ اختتام کی؛ اس کے لیے مزید ماخذ درکار ہے۔
+## یہاں کیا بات نہیں کی گئی
+ڈیٹا شروع یا ختم ہونے کی تاریخ فراہم نہیں کرتا؛ دوسرا ماخذ درکار ہے۔

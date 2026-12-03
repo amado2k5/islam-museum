@@ -2,13 +2,14 @@
 id: event/conquest-of-hamadhan
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/conquest-of-hamadhan.md}
 ---
-## خلاصہ
-بلاذری کے مطابق [[person/al-mughira-ibn-shuba|مغیرہ بن شعبہ]] نے سنہ 23 ہجری میں [[person/jarir-ibn-abd-allah-al-bajali|جریر بجلی]] کو [[place/hamadhan|ہمدان]] کی طرف بھیجا، وہاں کے لوگوں نے ان سے جنگ کی اور ان کی آنکھ میں تیر لگا، پھر انہوں نے نہاوند جیسی صلح پر اسے فتح کیا۔ {cite:futuh-buldan-maarif-1407 p.433}
+## جائزہ
+البلدوری بیان کرتے ہیں کہ [[person/al-mughira-ibn-shuba|المقیرہ ابن الشعبہ]] بھیجیں [[person/jarir-ibn-abd-allah-al-bajali|جیرر البغالی]] کے لیے [[place/hamadhan|حمازان]] سال 23 ہجری میں۔ اس کے لوگ اس سے لڑے، اور اسے تیر لگا۔ پھر اس نے اسے نیہاوند کی طرح حالات میں فتح کیا۔ {cite:futuh-buldan-maarif-1407 p.433}
 
 ## تاریخ
-بلاذری کہتے ہیں کہ یہ سنہ 23 ہجری کے آخر میں ہوا، اور واقدی کہتے ہیں: جریر نے ہمدان سنہ 24 ہجری میں فتح کیا، عمر کی وفات کے چھ مہینے بعد۔ {cite:futuh-buldan-maarif-1407 p.433} اور بعض نے روایت کیا کہ مغیرہ خود اس کی طرف گئے اور جریر ان کے ہراول میں تھے۔
+البلذوری کہتے ہیں کہ یہ سال 23 ہجری کے آخر میں ہوا۔ الواقدی کہتے ہیں کہ جریر نے 24 ہجری میں، عمر کی وفات کے چھ ماہ بعد، حماذان پر حملہ کیا۔ {cite:futuh-buldan-maarif-1407 p.433} کچھ کہتے ہیں کہ ہیڈکوارٹر خود اس کی طرف بڑھا، جس میں جریر سب سے آگے تھا۔
 
-## عہد توڑنا اور صلح
-جب سعد کو عثمان نے کوفہ کا والی بنایا تو انہوں نے [[person/al-ala-ibn-wahb|علاء بن وہب]] کو ماہ اور ہمدان کی ولایت دی، تو ہمدان والوں نے عہد توڑ دیا، پھر انہوں نے ان کے فیصلے پر خود کو سونپ دیا۔ انہوں نے ان سے ان کی زمین کے خراج، سر کے [[concept/jizya|جزیہ]] اور ایک لاکھ درہم پر صلح کی، اور اس کے بعد ان کے مال، عزت یا اولاد سے کوئی تعرض نہ کیا گیا۔ {cite:futuh-buldan-maarif-1407 p.433}
+## خلاف ورزی اور معاہدہ
+جب سعد عثمان کے لیے کوفہ کا گورنر بنا، تو اس نے اسے مقرر کیا [[person/al-ala-ibn-wahb|العلاء بن وهب]] ماہ اور ہمدان پر۔ ہمدان کے لوگوں نے عہد توڑ دیا، پھر اس کے حکمرانی میں آباد ہو گئے۔ اس نے ان سے ان کی زمین کی خراج کے بدلے صلح کی، [[concept/jizya|جزیہ]] ہر سر کے لیے، اور ایک لاکھ درہم، اور کسی کو اپنی جائیداد، حرمت یا بچوں میں ہراساں کرنے کی اجازت نہیں ہے۔ {cite:futuh-buldan-maarif-1407 p.433}

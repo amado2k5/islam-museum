@@ -2,14 +2,15 @@
 id: person/al-numan-qayl-dhi-ruayn
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/al-numan-qayl-dhi-ruayn.md}
 ---
-## خلاصہ
-النعمان «قیل ذی رعین، معافر اور ہمدان» کہلاتے تھے، اور حمیر کے اقیال میں سے تھے۔ محققین کے نزدیک «قیل» وہ بادشاہ ہوتا ہے جو بڑے بادشاہ سے کم درجے پر ہو۔ {cite:ibn-hisham-saqqa p. 235}
+## نظرة عامة
+النعمان، قيل ذي روعين، ومؤفير وحمدان، أحد قيلات حميار. القيل، حسب الباحثين، هو ملك تحت الملك الأعلى. {cite:ibn-hisham-saqqa p. 235}
 
-## اسلام کا خط
-انہوں نے حارث اور نعیم، جو عبد کلال کے بیٹے تھے، کے ساتھ نبی کی طرف اپنے اسلام کی خبر دینے کے لیے خط لکھا، اور نبی نے ان کی طرف جواب لکھا۔ ابن ہشام ذکر کرتے ہیں کہ یہ تبوک سے نبی کی واپسی کے وقت ہوا۔ {cite:ibn-hisham-saqqa p. 235} دیکھیے [[event/letter-of-himyar-kings|حمیر کے بادشاہوں کا خط]] اور [[group/himyar|حمیر]]۔
+## حرف الإسلام
+كتب مع الحارث ونوعيم، ابنا عبد الكلال، إلى النبي يعلن عن إسلامهما، وكتب النبي لهما. يقول ابن هشام إن ذلك كان عند عودته من تبوك. {cite:ibn-hisham-saqqa p. 235} انظر [[event/letter-of-himyar-kings|رسالة ملوك حمير]] و [[group/himyar|حمير]].
 
-## محققین کے لیے نوٹس
-- اسلام کا اندازاً زمانہ تقریباً سنہ 631ء ہے، جو تقریبی ہے اور روایت کی طرف منسوب ہے۔
-- صفحات 235 تا 237 سیرت ابن ہشام کی چوتھی جلد میں ہیں۔
+## ملاحظات للباحثين
+- التاريخ المقدر للإسلام حوالي 631 ميلادي؛ وهو تقريبي وينسب إلى التقرير.
+- الصفحات هي 235–237 من المجلد الرابع من سيرة ابن هشام.

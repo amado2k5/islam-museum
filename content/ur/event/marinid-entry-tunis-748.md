@@ -2,15 +2,16 @@
 id: event/marinid-entry-tunis-748
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/marinid-entry-tunis-748.md}
 ---
-## خلاصہ
-سلطان [[person/abu-al-hasan-al-marini|ابو الحسن المریني]] صفر 748ھ میں افریقیہ کی طرف روانہ ہوئے اور اسی سال جمادی الآخرہ میں [[place/tunis|الحضرۃ]] میں داخل ہوئے۔ {cite:tarikh-ibn-khaldun-ibar}
+## جائزہ
+سلطان [[person/abu-al-hasan-al-marini|ابو الحسن المرینی]] وہ 748 ہجری میں افریقیہ کے سفر کے لیے روانہ ہوئے اور اندر داخل ہوئے [[place/tunis|تیونس]] اسی سال کے آخری جمادا میں۔ {cite:tarikh-ibn-khaldun-ibar}
 
-## سبب اور روانگی
-وہ اس وقت روانہ ہوئے جب انہیں سلطان ابو بکر حفصی اور ان کے ولی عہد کی وفات کی خبر ملی۔ وہران میں اطراف کے لوگ ان سے ملے اور ان کی بیعت کی۔ {cite:tarikh-ibn-khaldun-ibar}
+## مقدمہ اور کورس
+انہوں نے حفصیوں کے سلطان ابو بکر اور ان کے وارث کی وفات کی خبر سن کر روانہ ہوئے۔ سرحدی لوگوں نے ان سے اوران میں ملاقات کی اور ان سے وفاداری کا اظہار کیا۔ {cite:tarikh-ibn-khaldun-ibar}
 
 ## داخلہ
-وہ شاہی جلوس کے ساتھ الحضرۃ میں داخل ہوئے۔ بجایہ اور قسنطینہ نے ان کی اطاعت قبول کی، تو انہوں نے وہاں کے حفصی شہزادوں کو ان کی جاگیروں سمیت مغرب کی طرف بھیج دیا۔ ان کے لشکر نے بھاگے ہوئے شہزادہ ابو حفص کا پیچھا کیا یہاں تک کہ انہیں الحامہ کی سرزمین پر جا لیا، ذبح کر دیا اور ان کا سر بھیج دیا۔ {cite:tarikh-ibn-khaldun-ibar}
+وہ جشن منانے کے لیے تیونس میں داخل ہوا۔ اس نے اسے باجا اور قسطنطنیہ کے تابع کر دیا، اور ان کے حفصید شہزادوں کو ان کے جاگیروں کے ساتھ مراکش بھیجا۔ اس کے سپاہیوں نے بھاگتے ہوئے شہزادہ ابو حفص کا پیچھا کیا یہاں تک کہ انہوں نے اسے حما کی سرزمین میں گرفتار کر کے قتل کر دیا اور اس کا سر قلم کر دیا۔ {cite:tarikh-ibn-khaldun-ibar}
 
-تاریخ عیسوی ہجری تاریخ سے اخذ کی گئی ہے۔
+گریگورین تاریخ ہجری کیلنڈر سے ماخوذ ہے۔

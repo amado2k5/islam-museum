@@ -2,8 +2,8 @@
 id: concept/multazam
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/multazam.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/multazam.md}
 ---
 ## تعریف
 الملتزم ایک غیر فعال اور غیر فعال اصطلاح ہے جس کا مطلب ہے 'تزمیز'، جس کا مطلب ہے اسے گلے لگانا، جو اس کونے کے درمیان واقع ہے جہاں کالا پتھر اور کعبہ کا دروازہ گھر کی دیوار کے اندر ہے، جس کی چوڑائی چار ہٹ ہے۔ اس کا نام اس لیے رکھا گیا کیونکہ لوگ اسے قبول کرتے ہیں۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14995}
@@ -16,3 +16,6 @@ provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align l
 
 ## اس کا زمانہ
 مالکیوں، حنبلیوں اور حنفیوں کے مطابق، سب سے درست نقطہ نظر میں سفارش کی جاتی ہے کہ وہ صفا جانے سے پہلے طواف کی دو اکائیوں کے بعد آئیں۔ شافعیوں نے کہا کہ نماز سے پہلے نماز پڑھنا مناسب ہے، جو حنفیوں کے مطابق دوسرا مشورہ ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14996} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14997}
+
+## اسلامی مواد کے انسائیکلوپیڈیا میں
+کارڈ میں 'ملتزم' کو اس جگہ کے طور پر بیان کیا گیا ہے جو کالا پتھر اور کعبہ کے دروازے کے درمیان واقع ہے، اور اس کی چوڑائی کا اندازہ چار ذراع لگایا گیا ہے۔ یہ اس عزم کو اس طرح بیان کرتا ہے کہ کوئی شخص اپنا سینہ اور چہرہ گھر کی دیوار سے لگا کر، اپنا دایاں گال اس پر رکھے، بازو اور ہاتھ پھیلائے، اور اپنی دنیاوی زندگی اور آخرت کے لیے دعا کرے۔ زبان میں ذکر ہے کہ 'المتضم' ایک من گھڑت ضرورت ہے اور اس کا نام اس لیے رکھا گیا ہے کیونکہ لوگ اسے قبول کرتے ہیں {cite:islamenc 105/1688}.

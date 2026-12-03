@@ -2,14 +2,16 @@
 id: person/mutammim-ibn-nuwayra
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/mutammim-ibn-nuwayra.md}
 ---
-## خلاصہ
-متمم بن نویرہ، بنو حنظلہ بن مالک بن تمیم کے شاعر، اور [[person/malik-ibn-nuwayra|مالک بن نویرہ]] کے بھائی۔ وہ اپنے بھائی کے مرثیوں کی وجہ سے مشہور ہوئے، اور ان کے قتل کے بعد [[person/umar-ibn-al-khattab|عمر بن الخطاب]] کے پاس گئے۔ {cite:futuh-buldan-maarif-1407 p.137-138}
 
-## عمر کے ہاں
-بلاذری بیان کرتے ہیں کہ عمر نے ان سے ان کے غم کے بارے میں پوچھا، تو انہوں نے کہا کہ وہ ایک سال تک اپنے بھائی پر روتے رہے۔ پھر انہوں نے اپنے بھائی کا سخاوت کے انداز میں ذکر کیا، اور وہ مرثیہ سنایا جس کا آغاز دوستی کے اس زمانے کے ذکر سے ہوتا ہے جب وہ جذیمہ کے ندیموں کی طرح تھے۔ {cite:futuh-buldan-maarif-1407 p.137-138}
+## جائزہ
+متمام بن نویرہ، بنو حنزالہ بن ملک کے شاعر تمیم سے، اور بھائی [[person/malik-ibn-nuwayra|ملک بن نویرہ]]. وہ اپنے بھائی سے شکایت کرنے کی وجہ سے مشہور ہوئے، اور انہوں نے [[person/umar-ibn-al-khattab|عمر ابن الخطاب]] ان کی موت کے بعد۔ {cite:futuh-buldan-maarif-1407 p.137-138}
 
-جب عمر نے کہا کہ اگر وہ اچھے شعر کہتے تو اپنے بھائی زید کا مرثیہ کہتے، تو متمم نے جواب دیا کہ دونوں حالتیں برابر نہیں۔ اس پر عمر نے کہا کہ کسی نے متمم سے بہتر تعزیت نہیں کی۔ {cite:futuh-buldan-maarif-1407 p.137-138}
+## عمر کے ساتھ
+البلدھوری روایت کرتے ہیں کہ عمر نے ان سے ان کے غم کے بارے میں پوچھا، تو انہوں نے جواب دیا کہ وہ ایک سال تک اپنے بھائی کے لیے رو رہے ہیں۔ پھر انہوں نے اپنے بھائی کو فیاض قرار دیا اور عمر کو ایک مرثیہ پڑھا جو اس سے شروع ہوتا ہے: "ہم کوڑھ کے ساتھیوں کی طرح تھے۔" {cite:futuh-buldan-maarif-1407 p.137-138}
 
-ان کے بھائی کا قتل [[event/killing-of-malik-ibn-nuwayra|مالک بن نویرہ کے قتل]] کا موضوع ہے۔
+جب عمر نے کہا کہ اگر وہ شاعری میں اچھا ہوتا تو اپنے بھائی زید کا سوگ منتا، تو متمیم نے جواب دیا کہ یہ دونوں حالتیں برابر نہیں ہیں۔ عمر نے کہا کہ متمیم سے بہتر کوئی اسے تسلی نہیں دے سکتا۔ {cite:futuh-buldan-maarif-1407 p.137-138}
+
+اپنے بھائی کو مارنا ایک موضوع ہے۔ [[event/killing-of-malik-ibn-nuwayra|ملک بن نویرہ کو قتل کر دیا گیا]].

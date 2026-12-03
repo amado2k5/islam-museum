@@ -2,21 +2,22 @@
 id: work/fatwa-aliftaa-jo-eye-drops-while-fasting
 lang: ur
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/work/fatwa-aliftaa-jo-eye-drops-while-fasting.md}
 ---
 
 ## خلاصہ
 
-روزے دار کے لیے آنکھ کے قطروں کے بارے میں سوال، جس میں [[group/general-iftaa-department-jordan|اردن کے جنرل افتاء ڈیپارٹمنٹ]] نے کہا کہ یہ روزہ نہیں توڑتے، چاہے روزے دار کو حلق میں ان کا ذائقہ محسوس ہو۔ {cite:aliftaa-jo fatwa 4117}
+روزہ رکھنے کے دوران آنکھوں کے قطرے استعمال کرنے کے بارے میں ایک سوال، جہاں [[group/general-iftaa-department-jordan|اردن میں جنرل سیلز ایڈمنسٹریشن]] انہوں نے جواب دیا کہ یہ روزہ کو باطل نہیں کرتا، چاہے روزہ رکھنے والا اس کا ذائقہ گلے میں محسوس کرے۔ {cite:aliftaa-jo fatwa 4117}
 
 ## سوال
 
-سائل نے روزے دار کے لیے آنکھ کے قطروں کا حکم پوچھا۔ {cite:aliftaa-jo fatwa 4117}
+سوال کرنے والے نے روزہ رکھنے والے شخص کے لیے آئی ڈراپس کے فیصلے کے بارے میں پوچھا۔ {cite:aliftaa-jo fatwa 4117}
 
 ## جواب
 
-ڈیپارٹمنٹ نے جواب دیا کہ آنکھ کے قطرے روزہ نہیں توڑتے، چاہے روزے دار کو حلق میں ان کا ذائقہ محسوس ہو۔ {cite:aliftaa-jo fatwa 4117} اس نے وجہ یہ بتائی کہ آنکھ جسم کے اندرونی حصے ⁦(جوف)⁩ تک کھلا راستہ نہیں۔ {cite:aliftaa-jo fatwa 4117}
+انتظامیہ نے جواب دیا کہ آنکھوں کے قطرے روزہ کو کالعدم نہیں کرتے، چاہے روزہ رکھنے والا ان کا ذائقہ گلے میں محسوس کرے۔ {cite:aliftaa-jo fatwa 4117} وضاحت کی گئی کہ آنکھ جسم میں داخل ہونے والا کھلا راستہ نہیں ہے ⁦(کیویٹی)⁩۔ {cite:aliftaa-jo fatwa 4117}
 
 ## اس ریکارڈ کے بارے میں
 
-اردن کے جنرل افتاء ڈیپارٹمنٹ نے یہ فتویٰ aliftaa.jo پر نمبر 4117، 27 جنوری 2026 کی تاریخ کے ساتھ شائع کیا۔ {cite:aliftaa-jo fatwa 4117} میوزیم اس متن کو جاری کرنے والے عالم یا ادارے کی طرف منسوب ایک تاریخی دستاویز کے طور پر درج کرتا ہے، اور خود کوئی فتویٰ جاری نہیں کرتا۔
+اردن میں جنرل فتویٰ ڈیپارٹمنٹ نے یہ فتویٰ aliftaa.jo نمبر 4117 میں شائع کیا، مورخہ 27 جنوری 2026۔ {cite:aliftaa-jo fatwa 4117} میوزیم اس متن کو تاریخی دستاویز کے طور پر درج کرتا ہے جو اس ادارے یا عالم سے منسوب ہے جس نے اسے جاری کیا؛ اس کے بارے میں کوئی خاص فیصلہ نہیں دیا گیا۔

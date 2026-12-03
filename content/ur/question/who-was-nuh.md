@@ -2,7 +2,9 @@
 id: question/who-was-nuh
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/question/who-was-nuh.md}
 ---
+
 ## خلاصہ
-نوح اولو العزم رسولوں میں سے پہلے تھے؛ انہوں نے اپنی قوم کو ہزار سال میں سے پچاس کم دعوت دی تو چند ہی ایمان لائے، اور اللہ کے حکم سے کشتی بنائی تو طوفان میں اہلِ ایمان بچ گئے۔ {cite:wikidata}
+نوح پہلا پختہ پیغامبر تھا؛ اس نے اپنے لوگوں کو ہزار سال تک بلایا سوائے پچاس کے، لیکن صرف چند ہی ایمان لاتے تھے۔ اس نے خدا کے حکم سے کشتی بنائی، اور مومنین سیلاب سے بچ گئے۔ {cite:tanzil-quran}

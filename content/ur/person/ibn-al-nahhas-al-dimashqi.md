@@ -2,8 +2,8 @@
 id: person/ibn-al-nahhas-al-dimashqi
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/person/ibn-al-nahhas-al-dimashqi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/ibn-al-nahhas-al-dimashqi.md}
 ---
 
 ## جائزہ
@@ -11,3 +11,6 @@ provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align l
 
 ## وفات
 مارے گئے [[place/dimyat|دمیاطہ]] جب فرانکوں نے اس پر حملہ کیا۔ وہ اس کے لوگوں کے ایک گروہ کے ساتھ گیا، ایک عظیم جنگ لڑی، اور 814 ہجری میں مارا گیا۔ وہ گریگورین کیلنڈر کی طرف لوٹتا ہے۔ {cite:shadharat-dhahab p. 113-114}
+
+## اسلامی مواد کے انسائیکلوپیڈیا میں
+کارڈ میں انہیں ابو زکریا احمد ابن ابراہیم ابن محمد الدمشقی کے طور پر شناخت کیا گیا ہے، جو اس وقت الدمیاتی تھے اور ابن النحاس کے نام سے جانے جاتے تھے، ایک شافعی فقیہ تھے جو دمشق میں پیدا ہوئے اور تیمور بادشاہ کے دور میں مصر گئے، جہاں وہ منزالہ میں آباد ہوئے اور دمیاطہ کی سرحد پر میدان جنگ اور جہاد میں ثابت قدم رہے۔ ذکر ہے کہ وہ 814 میں فرانکوں کے ساتھ ایک جنگ میں مارے گئے، اور ان کے کاموں میں "عظیم گلاب میں غنیمت"، "عاشقوں کی کشتی کی طرف تڑپ کا راستہ"، اور "دارالسلام کے لیے جذبات کا اُلگانا" شامل ہیں۔ {cite:islamenc 108/10318}

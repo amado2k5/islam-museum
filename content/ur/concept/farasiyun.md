@@ -2,32 +2,33 @@
 id: concept/farasiyun
 lang: ur
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/farasiyun.md}
 ---
 
 ## ماہیت
-کڑوے ذائقے کی بوٹی {cite:canon-ibn-sina-print-v1 p.630}۔
+کڑوا ذائقہ والی جڑی بوٹی {cite:canon-ibn-sina-print-v1 p.630}
 
 ## مزاج
-اربیاسیوس نے کہا کہ اس کی گرمی اور خشکی دو قوتوں سے ہے، اور دوسرے نے کہا کہ یہ دوسرے درجے میں گرم اور تیسرے میں خشک ہے {cite:canon-ibn-sina-print-v1 p.630}۔
+اربیسیئس نے کہا کہ حرارت اور خشک ہونا دو قوتوں سے ہوتا ہے، جبکہ دوسرے نے کہا کہ دوسری ڈگری میں گرمی اور تیسری ڈگری میں خشک ہے {cite:canon-ibn-sina-print-v1 p.630}
 
-## افعال اور خواص
-کھولنے والی ہے، جلاء دیتی، دور کرتی، تحلیل کرتی اور قطع کرتی ہے {cite:canon-ibn-sina-print-v1 p.630}۔
+## افعال اور خصوصیات
+کھولنے پر یہ صاف کرتا ہے، ہٹاتا ہے، پگھلتا ہے، اور کاٹتا ہے {cite:canon-ibn-sina-print-v1 p.630}
 
 ## سر کے اعضاء
-اس کا رس پرانے کان کے درد کے لیے ہے؛ یہ صاف کرتا، سماعت کے راستے کھولتا اور پرانے درد کو دور کرتا ہے {cite:canon-ibn-sina-print-v1 p.630}۔
+اس کا ایکسٹریکٹر دائمی کان کے درد کے لیے ڈیزائن کیا گیا ہے؛ یہ سماعت کے راستے صاف اور کھولتا ہے اور پرانے درد کو دور کرتا ہے۔ {cite:canon-ibn-sina-print-v1 p.630}
 
-## آنکھ کے اعضاء
-اس کا رس شہد کے ساتھ نظر تیز کرنے کے لیے ہے {cite:canon-ibn-sina-print-v1 p.630}۔
+## آنکھوں کے اعضاء
+اس کا رس شہد کے ساتھ ہوتا ہے جو نظر کو صاف کرتا ہے {cite:canon-ibn-sina-print-v1 p.630}
 
 ## سینے کے اعضاء
-بلغم نکلوا کر سینہ اور پھیپھڑے کو صاف کرتی ہے {cite:canon-ibn-sina-print-v1 p.630}۔
+سینے اور پھیپھڑوں کو بلغا کے ذریعے صاف کرتا ہے {cite:canon-ibn-sina-print-v1 p.630}
 
-## نظامِ ہضم اور غذا کے اعضاء
-جگر اور تلی کی رکاوٹوں کو بہت کھولتی ہے {cite:canon-ibn-sina-print-v1 p.630}۔
+## خوراک کے اعضاء
+جگر اور تلی کی رکاوٹیں نمایاں طور پر کھولتی ہیں {cite:canon-ibn-sina-print-v1 p.630}
 
 ## رحم، حیض، جنین اور باہ ⁦(کتاب کی منقول فہرست، بانی کے فیصلے کے لیے موقوف)⁩
-کتاب بتاتی ہے کہ یہ حیض اتارتی اور رحم کو صاف کرتی ہے {cite:canon-ibn-sina-print-v1 p.630}۔
+کتاب میں ذکر ہے کہ یہ حیض کے چکر کو کم کرتا ہے اور رحم کو صاف کرتا ہے {cite:canon-ibn-sina-print-v1 p.630}
 
-## زہر اور ڈنک
-نمک کے ساتھ باؤلے کتے کے کاٹنے پر ضماد ہے {cite:canon-ibn-sina-print-v1 p.630}۔
+## زہریلے مادے
+نمک کے ساتھ، اسے پاگل کتے کے لیے کاٹنے کے لیے استعمال کیا جاتا ہے۔ {cite:canon-ibn-sina-print-v1 p.630}

@@ -2,12 +2,13 @@
 id: person/ali-ibn-jafar-al-madini
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/ali-ibn-jafar-al-madini.md}
 ---
-## خلاصہ
-علی بن جعفر المدینی حفاظِ حدیث میں سے تھے۔ مسعودی بیان کرتے ہیں کہ وہ سامرا میں ذوالحجہ سنہ 234ھ کے ختم ہونے میں تین دن باقی رہتے، پیر کے روز فوت ہوئے، اور ان کی عمر بہتر سال اور کچھ مہینے تھی۔ {cite:muruj-al-dhahab p.512}
+## جائزہ
+علی بن جعفر المدینی، حدیث کے علماء میں سے ایک۔ المسعودی کہتے ہیں کہ وہ پیر کو سمراء میں وفات پا گئے، ذوالحجہ 234 ہجری کے اختتام سے تین راتیں پہلے، عمر 72 سال اور کئی ماہ کی عمر میں۔ {cite:muruj-al-dhahab p.512}
 
-## مؤلفات اور شیوخ
-ابن الندیم انہیں علی بن عبداللہ بن جعفر المدینی کے نام سے ذکر کرتے ہیں، اور ان کی کتابوں میں «المسند بعلله»، «المدلسین»، «الضعفاء»، «العلل» اور «الاسماء والکنی» شمار کرتے ہیں۔ {cite:fihrist-ibn-al-nadim p.322} «طبقات الفقہاء» بتاتی ہے کہ انہوں نے [[person/al-shafii|شافعی]] سے روایت کیا۔ {cite:tabaqat-fuqaha-abbas-1981}
+## ان کی کتابیں اور اساتذہ
+ابن الندیم انہیں علی ابن عبداللہ بن جعفر المدینی کہتے ہیں، اور ان کی کتابوں میں "المسند ب ایوبو"، "المدلسین"، "الصفہ"، "العلال"، اور "الاسماء و الکونة" کا ذکر ہے۔ {cite:fihrist-ibn-al-nadim p.322} "فقہ دانوں کی اقسام" کے مطابق انہوں نے لکھا تھا [[person/al-shafii|الشافعی]]. {cite:tabaqat-fuqaha-abbas-1981}
 
-دونوں مصادر وفات کے مہینے میں مختلف ہیں: مسعودی کے ہاں ذوالحجہ ہے اور ابن الندیم کے ہاں ذوالقعدہ۔
+ان کے وفات کے مہینے کے حوالے سے دونوں ذرائع مختلف ہیں: ذو الحجہ ⁦(المسعودی)⁩ کے مطابق، اور ذو القاعدہ ⁦(ابن الندام)⁩ کے مطابق۔

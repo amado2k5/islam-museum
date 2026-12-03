@@ -2,8 +2,8 @@
 id: concept/zij-sabi-year-transfer-day-shift-every-106-years
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/zij-sabi-year-transfer-day-shift-every-106-years.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/zij-sabi-year-transfer-day-shift-every-106-years.md}
 ---
 ## آج ہی اپنی درخواست جمع کروائیں
 ہر ایک سو چھ سال بعد، جس دن اصل سال تھا وہ ایک دن آتا ہے۔ اگر آپ حساب کتاب کم کرنا چاہتے ہیں، تو آپ سالوں کی تعداد سے شروع کرتے ہیں اور اسے چار پر تقسیم کرتے ہیں، پھر آپ سالوں کی تعداد چار حاصل کرتے ہیں اور باقی سال کو ساٹھ کے حصے کے طور پر شمار کرتے ہیں، اور کیلنڈر کے گھنٹے اسی کے مطابق بڑھتے ہیں۔ {cite:zij-sabi-nallino-byblion pp.197}

@@ -2,13 +2,14 @@
 id: object/mahakala
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/object/mahakala.md}
 ---
-## خلاصہ
-ہندوستان کا ایک بت جس کا ابنِ ندیم نے وصف لکھا ہے: اس کے چار ہاتھ ہیں، اس کا رنگ نیلا ہے، سر کے بال گھنے ہیں، دانت باہر ہیں اور پیٹ پھٹا ہوا ہے۔ {cite:fihrist-ibn-al-nadim p.488}
+## جائزہ
+ایک بھارتی مجسمہ جسے ابن الندیم نے بیان کیا ہے۔ اس کے چار بازو ہیں، رنگ کا نیلا رنگ ہے، گھنے سر کے بال، دانت دکھائے ہوئے ہیں، اور پیٹ کھلا ہوا ہے۔ {cite:fihrist-ibn-al-nadim p.488}
 
-## وصف
-اس کی پیٹھ پر ہاتھی کی کھال ہے جس سے خون ٹپکتا ہے۔ ایک ہاتھ میں ایک بڑا سانپ ہے جس کا منہ کھلا ہے، دوسرے میں لاٹھی، تیسرے میں انسان کا سر، اور چوتھا اٹھا ہوا ہے۔ اس کے کانوں میں مچھلیاں بالیوں کی طرح ہیں، اور سر پر ہڈیوں کا تاج ہے۔ {cite:fihrist-ibn-al-nadim p.488}
+## تفصیل
+اس کی پیٹھ پر ہاتھی کی کھال ہے جو خون سے ٹپک رہی ہے۔ ایک ہاتھ میں ایک بڑا سانپ ہے جس کا منہ کھلا ہے، دوسرے ہاتھ میں چھڑی، تیسرے میں انسانی سر، اور چوتھے ہاتھ میں اٹھا ہوا ہے۔ اس کے کانوں میں بالیوں کی طرح سانپ ہیں، اور سر پر ہڈیوں کا تاج ہے۔ {cite:fihrist-ibn-al-nadim p.488}
 
-## اس کے پیروکاروں کا عقیدہ
-ابنِ ندیم نقل کرتے ہیں کہ وہ گمان کرتے ہیں کہ یہ شیاطین میں سے ایک جن ہے جو اپنی عظمت کی وجہ سے عبادت کا مستحق ہے، اور یہ خوفناک ہے۔ {cite:fihrist-ibn-al-nadim p.488}
+## اس کے پیروکاروں کے عقائد
+ابن الندیم ذکر کرتے ہیں کہ وہ دعویٰ کرتے ہیں کہ وہ شیطانوں میں شیطان ہے، جو اپنی اعلیٰ رتبے کی وجہ سے عبادت کے لائق ہے، اور وہ خوف کا باعث ہے۔ {cite:fihrist-ibn-al-nadim p.488}

@@ -2,10 +2,11 @@
 id: person/ali-ibn-mahdi-al-himyari
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/ali-ibn-mahdi-al-himyari.md}
 ---
-## خلاصہ
-علی بن مہدی الحمیری زبید کے ساحل پر واقع العثر کے رہنے والے تھے۔ ابن خلدون «العبر» میں بیان کرتے ہیں کہ وہ اپنے والد کی نیکی میں پروان چڑھے، پھر دنیا سے کنارہ کش ہو کر عبادت گزاری اختیار کی، حج کیا، عراق کے علماء سے ملاقات کی اور ان کے واعظوں سے وعظ کی تعلیم پائی۔ وہ حافظ اور فصیح تھے، اس لیے لوگ ان کی طرف مائل ہوئے۔ {cite:tarikh-ibn-khaldun-ibar}
+## جائزہ
+علی ابن مہدی ہمیری، زباد کے ساحل پر ایک بااثر شخص۔ ابن خلدون "الابر" میں کہتے ہیں کہ وہ اپنے والد کی عزت میں بڑے ہوئے، الگ ہو گئے اور زاہد بن گئے، حج پر گئے، عراق کے علماء سے ملے، اور ان کے مبلغین سے وعظ حاصل کی۔ وہ حفظ شدہ اور فصیح تھے، جس نے لوگوں کو اپنی طرف کھینچ لیا۔ {cite:tarikh-ibn-khaldun-ibar}
 
-## ریاست کا قیام
-سنہ 545ھ میں زبید کی حاکمہ ام فاتک کی وفات کے بعد پہاڑی علاقوں کے لوگ ان کے پاس آئے اور ان سے عہد کیا، تو انہوں نے تہامہ اور اس کے پہاڑوں پر حکومت قائم کی، اور سنہ 554ھ میں بنی نجاح کو زبید میں مغلوب کیا۔ وہ [[polity/dawlat-bani-mahdi-yemen|یمن میں بنی مہدی کی ریاست]] کے بانی تھے۔ {cite:tarikh-ibn-khaldun-ibar}
+## اپنی ریاست کی بنیاد
+زبید کے گورنر ام فتح کی وفات کے بعد 545 ہجری میں پہاڑوں کے لوگ اس کے پاس آئے اور اس کے ساتھ اتحاد کیا۔ اس نے تہاما اور اس کے پہاڑوں پر قبضہ کیا، اور 554 ہجری میں بنی نجاح کو زیباد میں شکست دی۔ وہ بانی تھا [[polity/dawlat-bani-mahdi-yemen|یمن میں بنی مہدی کا کیس]]. {cite:tarikh-ibn-khaldun-ibar}

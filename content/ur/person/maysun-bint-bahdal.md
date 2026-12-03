@@ -2,15 +2,17 @@
 id: person/maysun-bint-bahdal
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/maysun-bint-bahdal.md}
 ---
-## خلاصہ
-میسون بنت بجدل کلبیہ بنو کلب سے تھیں۔ وہ [[person/muawiya-ibn-abi-sufyan|معاویہ بن ابی سفیان]] کی زوجہ اور ان کے بیٹے [[person/yazid-ibn-muawiya|یزید]] کی والدہ تھیں۔ {cite:bakr-umayyad-state-1134715 p.177-178}
+
+## جائزہ
+میسون بہدل کی بیٹی تھیں جو کلب بنی کلب سے تھیں۔ وہ بیوی تھیں [[person/muawiya-ibn-abi-sufyan|معاویہ ابن ابی سفیان]] اور اس کے بیٹے کی ماں [[person/yazid-ibn-muawiya|یزید]]. {cite:bakr-umayyad-state-1134715 p.177-178}
 
 ## کتاب میں
-کتاب انہیں سمجھدار، جمال، سرداری، عقل اور دین میں عظیم شان کی حامل بیان کرتی ہے۔ وہ بیان کرتی ہے کہ معاویہ ان کے پاس ایک خواجہ سرا غلام کے ساتھ داخل ہوئے تو انہوں نے پردہ کیا اور پوچھا کہ یہ شخص تمہارے ساتھ کون ہے؟ {cite:bakr-umayyad-state-1134715 p.177-178}
+کتاب میں انہیں مضبوط، خوبصورتی، قیادت، عقل اور مذہب میں اعلیٰ مقام رکھنے والی قرار دیا گیا ہے۔ اس میں کہا گیا ہے کہ معاویہ ایک خادم کے ساتھ ان کے پاس آیا، اس کا نقاب ڈھانپ لیا اور کہا: "یہ مرد تمہارے ساتھ کیا ہے؟" {cite:bakr-umayyad-state-1134715 p.177-178}
 
-ابن جریر کے حوالے سے بیان کیا گیا ہے کہ معاویہ کے ہاں ان سے ایک اور بیٹی پیدا ہوئی جو بچپن میں فوت ہو گئی۔ {cite:bakr-umayyad-state-1134715 p.178}
+ابن جریر سے روایت آتی ہے کہ اس نے معاویہ کو ایک اور بیٹی دی جو کم عمری میں فوت ہو گئی۔ {cite:bakr-umayyad-state-1134715 p.178}
 
-## منسوب کہانی
-کتاب ان کی طرف منسوب ایک کہانی پیش کرتی ہے جو نائلہ بنت عمارہ کلبیہ سے متعلق ہے۔ اسے اخباری حضرات روایت کرتے ہیں، کتاب اسے ثابت نہیں کرتی۔ {cite:bakr-umayyad-state-1134715 p.177}
+## ایک منسوب کہانی
+کتاب میں ایک کہانی پیش کی گئی ہے جو نائلا کے بارے میں ہے، جو کلبیہ کے کمانڈر کی بیٹی ہے۔ صحافی اس کی کہانی بیان کرتے ہیں، لیکن کتاب اس کی تصدیق نہیں کرتی۔ {cite:bakr-umayyad-state-1134715 p.177}

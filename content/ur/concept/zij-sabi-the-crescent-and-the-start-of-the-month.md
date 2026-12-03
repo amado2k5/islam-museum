@@ -2,10 +2,11 @@
 id: concept/zij-sabi-the-crescent-and-the-start-of-the-month
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/zij-sabi-the-crescent-and-the-start-of-the-month.md}
 ---
 ## خلاصہ
-البتانی کہتے ہیں کہ مہینوں کے آغاز اور اختتام پر ہلال کی رؤیت جاننا پہلے بیان کی گئی معرفت کی تکمیل ہے، کیونکہ عربی تاریخ اور اس کے مہینوں کے آغاز ہلال کی رؤیت پر چلتے ہیں؛ پھر بھی اس میں کئی پہلوؤں سے دشواری ہے: چاند کا سورج سے قرب و بعد، اس کا عرض، منظر، اور بروج کے مطالع کا کم یا زیادہ ہونا۔ {cite:zij-sabi-nallino-byblion p.129}۔
+الباطانی کہتے ہیں کہ یہ جاننا کہ مہینوں کے آغاز اور آخر میں ہلال کب نظر آتا ہے، اوپر بیان کردہ بات مکمل کرتا ہے، کیونکہ عربی کیلنڈر اور اس کے مہینوں کے آغاز نئے چاند کے دیکھنے کے بعد آتے ہیں۔ تاہم، یہ معاملہ کئی زاویوں سے مشکل ہے: چاند کا سورج سے قربت اور فاصلہ، عرض البلد، منظر میں فرق، اور برج کے مختصر یا طویل وقت۔ {cite:zij-sabi-nallino-byblion p.129}.
 
-## مروّج رائے
-وہ کہتے ہیں کہ ان کے زمانے کے بعض متأخرین باریک باتوں کو پانے میں کوتاہ رہے، اور انہوں نے گمان کیا کہ کسی جرم کا معدلِ النہار سے فاصلہ اور اس کا عرض ایک ہی قوس سے نکلتے ہیں، اور یہ کہ اختلافِ منظر ارتفاع سے نہیں آتا؛ وہ کہتے ہیں کہ یہ رائے قیاس کی مقتضی نہیں۔ {cite:zij-sabi-nallino-byblion p.129}۔
+## موروثی رائے
+وہ کہتے ہیں کہ ان کے دور کے کچھ لوگ، جو درست نقاط میں کم تھے، یہ فرض کرتے تھے کہ جسم کا خط استوا اور عرض البلد سے فاصلہ ایک ہی قوس سے آتا ہے، اور یہ فرق بلندی سے نہیں آتا؛ وہ سمجھتے ہیں کہ یہ نقطہ نظر سوچ کے ذریعے ضروری نہیں ہے۔ {cite:zij-sabi-nallino-byblion p.129}.

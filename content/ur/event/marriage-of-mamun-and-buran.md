@@ -2,13 +2,14 @@
 id: event/marriage-of-mamun-and-buran
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/marriage-of-mamun-and-buran.md}
 ---
-## خلاصہ
-210ھ میں [[person/abd-allah-al-mamun|مامون]] نے [[person/al-hasan-ibn-sahl|حسن بن سہل]] کی صاحبزادی [[person/buran-bint-al-hasan-ibn-sahl|بوران]] سے نکاح کیا۔ {cite:tarikh-khulafa-minhaj-1434 p. 487-488}
+## جائزہ
+سال 210 ہجری میں [[person/abd-allah-al-mamun|المأمون]] شادی شدہ [[person/buran-bint-al-hasan-ibn-sahl|بورون]]، بیٹی [[person/al-hasan-ibn-sahl|الحسن ابن صالح]]. {cite:tarikh-khulafa-minhaj-1434 p. 487-488}
 
-## جہیز اور تقریب
-ان کا جہیز چالیس جواہر جڑی ٹوپیوں اور موتیوں اور یاقوت کے دس صندوقوں پر مشتمل تھا۔ ان کے والد نے سرداروں کو خلعتیں دیں اور ستر دن تک ان پر خرچ کیا۔ انہوں نے اپنی کچھ جاگیروں کے نام پر پرچیاں لکھیں اور انہیں سرداروں اور عباسیوں پر بکھیر دیا، جس کے ہاتھ میں جو پرچی آئی اسے وہ جاگیر دے دی گئی۔ شادی کے وقت انہوں نے ایک طشت جواہر سے بھرا ہوا مامون کے سامنے نچھاور کیا۔ {cite:tarikh-khulafa-minhaj-1434 p. 487-488}
+## جہیز اور جشن
+اس کی جہیز چالیس جواہرات والے کنگن اور دس صندوق موتی اور یاقوت تک پہنچتی تھی۔ اس کے والد کمانڈروں کو عزت کا لباس دیتے تھے اور اس پر سترہ دن گزارتے تھے۔ انہوں نے اپنی جائیداد کے ناموں پر عہدے لکھے اور انہیں کمانڈروں اور عباسیوں میں تقسیم کیا؛ جو غلطی کرتا اسے وہ جائیداد دی جاتی۔ شادی میں، اس نے المأمون کے سامنے جواہرات سے بھرا ٹرے بکھیر دیا۔ {cite:tarikh-khulafa-minhaj-1434 p. 487-488}
 
-## خراج
-مامون نے حکم دیا کہ شادی کے سال فارس اور اہواز کے کوروں کا خراج حسن بن سہل کو پہنچایا جائے۔ مسعودی نے محمد بن حازم الباہلی سے اس موقع کا ایک شعر نقل کیا ہے۔ {cite:muruj-al-dhahab p. 424}
+## عزت افزائی
+المأمون نے نکاح کے سال میں فارس اور اہواز علاقوں کے علاقوں کا ٹیکس الحسن ابن سهل کو ادا کرنے کا حکم دیا۔ المسعودی نے اس موقع پر محمد ابن حازم البحیلی کی ایک آیت نقل کی۔ {cite:muruj-al-dhahab p. 424}

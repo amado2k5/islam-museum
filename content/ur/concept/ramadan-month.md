@@ -2,16 +2,17 @@
 id: concept/ramadan-month
 lang: ur
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/ramadan-month.md}
 ---
 ## تعریف
-رمضان نواں مہینہ ہے، رمض یعنی شدید گرمی سے لیا گیا، کیونکہ نام رکھنے کے وقت وہ شدید گرمی میں آتا تھا۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3}
+رمضان نواں مہینہ ہے، جس کا نام ایش کے نام پر رکھا گیا ہے، وہ مہینہ جو گرمی کو جلاتی ہے، کیونکہ یہ پہلے گرمیوں کے ماحول میں آتا تھا جب یہ مہینے نامزد کیے جاتے تھے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3}
 
-## روزے کا فرض ہونا
-اللہ نے ہجرت کے دوسرے سال شعبان میں اس آیت سے روزہ فرض کیا: جو شخص تم میں سے اس مہینے کو پائے وہ روزہ رکھے؛ نبی کریم نے نو رمضان کے روزے رکھے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3}
+## واجب روزہ
+اللہ تعالیٰ نے شعبان، ہجرت کے دوسرے سال میں، آیت میں روزہ رکھ دیا ہے: جو مہینہ گواہ رکھے وہ روزہ رکھے؛ نبی نے رمضان کی نو تاریخ کو روزہ رکھا۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3}
 
-## قرآن اور لیلۃ القدر
-رمضان میں قرآن نازل ہوا اور اسی میں لیلۃ القدر ہے جو ہزار مہینوں سے بہتر ہے، اور مشہور قول پر وہ آخری عشرے کی طاق راتوں میں تلاش کی جاتی ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3}
+## قرآن اور رات اقتدار
+رمضان میں قرآن نازل ہوا، اور اس میں طاقت کی رات ہے، جو ہزار مہینوں سے بہتر ہے، جیسا کہ روایات کے مطابق آخری دس راتوں میں طلب کی جاتی ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3}
 
-## خیر کے دروازے
-رمضان آتے ہی جنت کے دروازے کھول دیے جاتے ہیں، جہنم کے بند اور شیاطین جکڑ دیے جاتے ہیں؛ اس میں تراویح کی نماز، آخری عشرے کا اعتکاف اور حج کے برابر عمرہ ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3}
+## نیکی کے دروازے
+جب رمضان شروع ہوتا ہے تو جنت کے دروازے کھل جاتے ہیں، جہنم کے دروازے بند ہو جاتے ہیں، اور شیطان زنجیروں میں جکڑ دیے جاتے ہیں؛ اس دوران تراویح کی نمازیں، پچھلے دس دنوں کا خاتمہ، اور حج کے برابر عمرہ پڑھا جاتا ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3}

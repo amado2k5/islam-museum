@@ -2,15 +2,16 @@
 id: person/dhu-al-thudiyya
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/dhu-al-thudiyya.md}
 ---
 
-## خلاصہ
-ذو الثدیہ خوارج میں سے ایک شخص تھے، جن کا ذکر مسعودی کی «مروج الذہب» میں نہروان کے واقعے کے ذیل میں آیا ہے۔ {cite:muruj-al-dhahab p.48}
+## جائزہ
+ذو الذدیہ خوارجیوں کا ایک شخص ہے، اور اس کی کہانی ناول النہروان کے "مروج الذهب" میں ال مسعودی کے ناول 'النہرون' میں آتی ہے۔ {cite:muruj-al-dhahab p.48}
 
 ## نہروان کے بعد
-مسعودی کے مطابق نبی نے خبر دی تھی کہ وہ مارقین میں قتل کیے جائیں گے۔ نہروان کے بعد [[person/ali-ibn-abi-talib|علی]] نے مقتولین میں ان کی تلاش کی، تو بتایا گیا کہ کچھ نہیں ملا۔ علی نے اصرار کیا کہ وہ اسی دن قتل ہوئے ہیں، اور لوگوں کو ان کی تلاش کا حکم دیا۔ {cite:muruj-al-dhahab p.48}
+المسعودی کے مطابق، نبی نے کہا کہ انہیں باغیوں کے درمیان قتل کر دیا جائے گا۔ [[person/ali-ibn-abi-talib|علی]] انہوں نے نہروان کے بعد مردہ افراد میں سے اسے تلاش کیا اور رپورٹ کیا کہ انہیں کچھ نہیں ملا۔ اس نے اصرار کیا کہ وہ شخص اسی دن مارا گیا اور کمپنی کو اسے تلاش کرنے کا حکم دیا۔ {cite:muruj-al-dhahab p.48}
 
-وہ ایک ایسی زمین میں ملے جہاں تقریباً سو مقتول پڑے تھے، اور انہیں ٹانگ سے گھسیٹ کر نکالا گیا۔ {cite:muruj-al-dhahab p.48}
+انہوں نے اسے کہیں نرم زمین پر پایا جہاں اس کے اوپر تقریبا سو لاشیں تھیں، اور اس کی ٹانگ پکڑ کر باہر کھینچ لیا۔ {cite:muruj-al-dhahab p.48}
 
-ان کا اصل نام اور زندگی کی تفصیلات ماخذ میں نہیں ملتیں؛ اس کے لیے مزید ماخذ کی ضرورت ہے۔
+ان کا اصل نام اور ان کی زندگی کی تفصیلات ڈیٹا میں ذکر نہیں ہیں؛ ایک اضافی ماخذ کی ضرورت ہے۔

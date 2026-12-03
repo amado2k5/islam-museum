@@ -2,17 +2,17 @@
 id: person/jahm-ibn-qays
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/jahm-ibn-qays.md}
 ---
-
 ## خلاصہ
-صحابی بنو عبدالدار سے تھے، انہوں نے اپنی بیوی اور دو بیٹوں کے ساتھ حبشہ کی طرف ہجرت کی، اور دونوں کشتیوں میں پہنچے۔ {cite:ibn-hisham-saqqa 4/5}
+بنو عبد الدار کے ساتھی؛ وہ اپنی بیوی اور دو بیٹوں کے ساتھ حبشہ ہجرت کر گئے، دونوں جہازوں پر پہنچے۔ {cite:ibn-hisham-saqqa 4/5}
 
 ## حبشہ کی ہجرت کے باب میں
-ابن اسحاق نے انہیں بنو عبدالدار میں سے دونوں کشتیوں میں ذکر کیا۔ ان کے ساتھ ان کے دو بیٹے عمرو اور خزیمہ تھے، اور ان کی بیوی ام حرملہ بنت عبدالاسود، جو حبشہ کی سرزمین میں فوت ہو گئیں۔ {cite:ibn-hisham-saqqa 4/5} اور ابن اسحاق کے مطابق دونوں بیٹے ام حرملہ سے تھے۔ {cite:ibn-hisham-saqqa 4/5}
+ابن اسحاق بنی عبد الدار سے، دونوں جہازوں میں، اپنے بیٹوں عمرو اور خزیمہ اور ان کی بیوی ام حرمالا بنت عبد الاسود، جو حبشہ کی سرزمین میں وفات پا گئیں۔ {cite:ibn-hisham-saqqa 4/5} وہ کہتا ہے کہ دونوں لڑکے ہرمالا کی والدہ کے تھے۔ {cite:ibn-hisham-saqqa 4/5}
 
 ## قبیلہ
-ابن اسحاق کے مطابق ان کا تعلق [[group/banu-abd-dar|بنو عبدالدار]] سے ہے۔ {cite:ibn-hisham-saqqa 4/5}
+ابن اسحاق کے مطابق، وہ [[group/banu-abd-dar|بنو عبد الدار]] {cite:ibn-hisham-saqqa 4/5}
 
-## ماخذ کے نوٹس اور احتیاط
-- ابن اسحاق نے جہم، ان کے دونوں بیٹوں اور ان کی بیوی کو سولہ افراد کے مجموعے میں «ایک مرد» شمار کیا؛ اس لیے بیٹوں کو الگ مرد شمار کرنا لازم نہیں۔ ⁦(صفحہ 5)⁩
+## ماخذ اور نرسنگ نوٹس
+- ابن اسحاق نے جوہم، اس کے بیٹوں اور بیوی کو کل سولہ میں سے ایک "مرد" سمجھا؛ اس لیے بیٹوں کو الگ الگ مرد شمار نہیں کیا جانا چاہیے ⁦(صفحہ 5)⁩۔

@@ -2,12 +2,13 @@
 id: work/jami-ulum-hikam
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/work/jami-ulum-hikam.md}
 ---
-## موجز
-ابن رجب حنبلی ⁦(وفات 795ھ)⁩ کی شرح، جو جوامع الکلم کی پچاس حدیثوں پر ہے، اور جس کا نام «جامع العلوم والحکم فی شرح خمسین حدیثاً من جوامع الکلم» ہے۔ یہ [[work/arbaun-nawawi|نووی کی الاربعین]] کی شرح بھی ہے، اور اس کے مؤلف [[person/ibn-rajab|ابن رجب]] ہیں۔ {cite:ibn-rajab-jami-ulum-hikam}
+## جائزہ
+تبصرہ [[person/ibn-rajab|ابن رجب الحنبلی]] ⁦(وفات 795 ہجری)⁩ جامع الہیات سے پچاس احادیث پر، جس کا عنوان ہے "جامع علم و حکمہ: یونیورسٹی کی پچاس احادیث کی وضاحت۔" یہ ایک تفسیر ہے [[work/arbaun-nawawi|النواوی کی چالیس احادیث]]. {cite:ibn-rajab-jami-ulum-hikam}
 
-## کتاب کا ڈھانچہ
-ابن الصلاح نے «الاحادیث الکلیۃ» کی مجلس میں چھبیس حدیثیں املا کرائیں۔ نووی نے ان میں اضافہ کیا یہاں تک کہ بیالیس ہو گئیں اور انہوں نے انہیں «الاربعین» کہا۔ ابن رجب نے آٹھ حدیثیں شامل کیں تو وہ پچاس ہو گئیں۔ {cite:ibn-rajab-jami-ulum-hikam}
+## کتاب کی ساخت
+ابن صلاح نے اپنی نشست "حدیث الکلیہ" میں چھبیس حدیث لکھیں۔ النووی نے ان میں اضافہ کیا یہاں تک کہ وہ "العربع" میں بیالیس تک پہنچ گئے۔ ابن رجب نے آٹھ احادیث شامل کیے، جس سے کل تعداد پچاس ہو گئی۔ {cite:ibn-rajab-jami-ulum-hikam}
 
-ابن رجب کہتے ہیں کہ وہ راویوں کے تراجم اور کتابوں کی طرف نسبت میں نووی کے الفاظ کے پابند نہیں؛ یہ بات مؤلف کے مقدمے میں صفحات 26 تا 28 پر ہے۔ {cite:ibn-rajab-jami-ulum-hikam}
+ابن رجب کہتے ہیں کہ اپنی ذاتی تحریروں اور کتابی جائزوں میں وہ صرف نواوی کی تشکیل تک محدود نہیں ہیں۔ یہ بات مصنف کے تعارف، صفحات 26–28 میں ملتی ہے۔ {cite:ibn-rajab-jami-ulum-hikam}

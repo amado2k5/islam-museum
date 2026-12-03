@@ -2,13 +2,14 @@
 id: person/candarli-halil-pasha
 lang: ur
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/candarli-halil-pasha.md}
 ---
-## خلاصہ
-خلیل پاشا جاندارلی صغیر، قسطنطنیہ کے محاصرے کے دنوں میں محمد فاتح کا وزیر اور آل جاندارلی کا آخری صدر اعظم۔
+## جائزہ
+کندرلی خلیل پاشا جونیئر، قسطنطنیہ کے محاصرے کے دوران محمد دوم کے وزیر اور قندری خاندان کے آخری بڑے وزیر۔
 
-## محاصرے پر اس کا مؤقف
-صلابی کے مطابق وہ ان مشیروں میں سر فہرست تھا جنھوں نے سلطان کو شہر فتح کرنے سے باز رہنے اور اہل شہر سے صلح کرنے پر قائل کرنے کی کوشش کی {cite:dawlat-uthmaniyya-salabi p. 98}، اور مجلس شوریٰ میں اس نے خونریزی سے بچنے اور مسیحی یورپ کے غضب کی وارننگ دیتے ہوئے واپسی کی دعوت دی {cite:dawlat-uthmaniyya-salabi p. 105}۔
+## ناکہ بندی کے بارے میں ان کا موقف
+السلبی بیان کرتے ہیں کہ وہ ان مشیروں میں شامل تھے جنہوں نے سلطان کو شہر چھوڑ کر اس کے لوگوں کے ساتھ آباد ہونے پر قائل کرنے کی کوشش کی۔ {cite:dawlat-uthmaniyya-salabi p. 98}، جنگی کونسل سے انخلا کا مطالبہ — خونریزی نہیں، اور مسیحی یورپ کے قہر سے ہوشیار رہیں {cite:dawlat-uthmaniyya-salabi p. 105}.
 
 ## الزام
-کتاب کے مطابق اس پر بازنطینیوں سے ملی بھگت اور حوصلہ شکنی کا الزام تھا، جس کا زوغنوش پاشا نے مجلس میں سخت جواب دیا {cite:dawlat-uthmaniyya-salabi p. 105} — یہ الزام صلابی نے تواریخ سے منقول ہے، کوئی مقرر شدہ حکم نہیں۔
+کتاب میں کہا گیا ہے کہ اس پر بازنطینیوں کے ساتھ ملی بھگت اور عزم کو دبانے کا الزام لگا—اور زگانوس پاشا نے کونسل میں اس کا سخت جواب دیا {cite:dawlat-uthmaniyya-salabi p. 105}. یہ الزام ریکارڈ سے منفی طور پر دیا گیا ہے، حتمی فیصلہ نہیں۔

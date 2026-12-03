@@ -2,17 +2,12 @@
 id: person/prince-daniyal-of-bengal
 lang: ur
 source_lang: ar
-translators: ["Claude Code (OCR-harvest worker H), translation"]
-status:
- review: published
-provenance:
- generated_by: "Claude Code (OCR-harvest worker H)"
- model: claude-opus-5-5
- run: ocr-harvest-2026-11-04
- source: "source/welch-india-art-and-culture-1985, printed pp. 129-130"
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/prince-daniyal-of-bengal.md}
 ---
 ## جائزہ
-شہزادہ دانیال بنگال کے سلطان [[person/alauddin-husain-shah-bengal|علاء الدین حسین شاہ]] ⁦(حکومت 1493–1518)⁩ کے بیٹے تھے؛ سائمن ڈگبی نے، جنہوں نے ان کا کتبہ پہلی بار ترجمہ کیا، انہیں حسین شاہ کے اٹھارہ بیٹوں میں سے ایک بتایا۔ {cite:welch-india-art-and-culture-1985 p. 130}
+پرنس ڈینیئل سلطان کے بیٹے تھے۔ [[person/alauddin-husain-shah-bengal|علاؤالدین حسین شاہ]] بنگال سے ⁦(حکومت 1493-1518)⁩؛ سائمن ڈگبی، جنہوں نے ان کے کتبے کا پہلا ترجمہ کیا، نے انہیں حسین شاہ کے اٹھارہ بیٹوں میں سے ایک قرار دیا۔ {cite:welch-india-art-and-culture-1985 p. 130}
 
-## ان کی تعمیرات
-اپنے والد کے عہد میں انہوں نے گوڑ میں ایک جامع مسجد بنائی جس کی تاریخ اس کی [[object/dedicatory-inscription-of-prince-daniyal-gaur|تختیِ تعمیر]] پر 10 ذی الحجہ 905ھ ⁦(7 جولائی 1500ء)⁩ درج ہے، جو اب میٹروپولیٹن میوزیم میں ہے۔ {cite:welch-india-art-and-culture-1985 p. 129} {cite:welch-india-art-and-culture-1985 p. 130} ان کا نام مونگیر کے ایک مقبرے پر بھی ہے جس کی تاریخ 1497ء ہے۔ {cite:welch-india-art-and-culture-1985 p. 130} فہرست کے حوالوں میں ڈگبی کے مضمون کا عنوان «دانیال کا انجام» ان کی سرگزشت میں محققین کی دلچسپی کی طرف اشارہ کرتا ہے۔ {cite:welch-india-art-and-culture-1985 p. 130}
+## اس کی بنیادیں
+اپنے والد کے دور حکومت میں، انہوں نے 10 ذوالحجہ 905 ہجری ⁦(7 جولائی 1500)⁩ کو غور میں ایک اجتماعی مسجد تعمیر کی۔ [[object/dedicatory-inscription-of-prince-daniyal-gaur|گفٹ بورڈ]]، اور اب یہ میٹروپولیٹن میوزیم میں ہے۔ {cite:welch-india-art-and-culture-1985 p. 129} {cite:welch-india-art-and-culture-1985 p. 130} ان کا نام مونگر میں 1497 کی ایک قبر پر بھی درج ہے۔ {cite:welch-india-art-and-culture-1985 p. 130} ڈگبی کے مضمون کا عنوان، جو کیٹلاگ کے حوالہ جات "دی فیٹ آف ڈینیئل" میں درج ہے، ان کے کیریئر میں علمی دلچسپی کی طرف اشارہ کرتا ہے۔ {cite:welch-india-art-and-culture-1985 p. 130}

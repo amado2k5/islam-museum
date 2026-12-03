@@ -2,13 +2,14 @@
 id: event/khwarazmshah-baghdad-march
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/khwarazmshah-baghdad-march.md}
 ---
-## خلاصہ
-السیوطی بیان کرتے ہیں کہ [[person/muhammad-khwarazmshah|خوارزم شاہ]] نے اپنے ملک میں بنی عباس کے نام کا خطبہ موقوف کر دیا اور بغداد کا ارادہ کیا، یہاں تک کہ ہمدان پہنچ گئے۔ {cite:tarikh-khulafa-minhaj-1434 p.687,694}
+## جائزہ
+السیوتی بیان کرتے ہیں کہ [[person/muhammad-khwarazmshah|خوارزم شاہ]] انہوں نے اپنے علاقوں میں عباسی خطبہ روک دیا اور بغداد روانہ ہوئے، جہاں وہ ہمدان پہنچے۔ {cite:tarikh-khulafa-minhaj-1434 p.687,694}
 
 ## برف
-موسمِ معمول سے ہٹ کر بیس دن تک ان پر بہت بڑی برف پڑی۔ ان کے خاص لوگوں میں سے ایک نے کہا کہ یہ اللہ کا غضب ہے کیونکہ وہ نبوت کے گھر کی طرف گئے ہیں۔ انہیں یہ بھی خبر ملی کہ ترک قومیں ان کے خلاف جمع ہو رہی ہیں، اور یہی ان کی واپسی کا سبب بنا، اور [[person/al-nasir-billah|الناصر]] کو بغیر لڑائی کے ان کے شر سے بچا لیا گیا۔ {cite:tarikh-khulafa-minhaj-1434 p.687,694}
+موسم کے علاوہ بیس دن تک ان پر بھاری برفباری ہوئی۔ ان کے ایک قریبی ساتھی نے انہیں بتایا کہ یہ خدا کا غضب ہے کیونکہ وہ نبوت کے گھر کی خلاف ورزی کر چکے ہیں۔ انہوں نے یہ بھی سنا کہ ترک اقوام اس کے خلاف جمع ہو گئی ہیں، اور اسی وجہ سے وہ پیچھے ہٹ گیا، اور [[person/al-nasir-billah|الناصر]] وہ بغیر لڑے نقصان سے بچا لیا گیا۔ {cite:tarikh-khulafa-minhaj-1434 p.687,694}
 
-## سنہ 592ھ
-السیوطی ذکر کرتے ہیں کہ اسی سال انہوں نے پچاس ہزار کے لشکر کے ساتھ جیحون عبور کیا اور خلیفہ کو پیغام بھیجا کہ سلطنت اور دار السلطنت کی بحالی کی جائے۔ خلیفہ نے دار السلطنت منہدم کر دیا اور ان کے قاصد کو بغیر جواب کے واپس کر دیا۔ {cite:tarikh-khulafa-minhaj-1434 p.687,694}
+## سال 592 ہجری
+السویوتی کا ذکر ہے کہ اسی سال اس نے پچاس ہزار آدمیوں کے ساتھ دریائے جہون کے پار خیمہ لگایا اور خلیفہ کے پاس سلطنت اور اس کے ہیڈکوارٹر کی بحالی کی درخواست کی۔ خلیفہ نے سلطنت کا مرکز منہدم کر دیا اور اپنے پیغامبر کو بغیر کسی جواب کے واپس بھیج دیا۔ {cite:tarikh-khulafa-minhaj-1434 p.687,694}
