@@ -2,10 +2,11 @@
 id: place/tournai
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/tournai.md}
 ---
 ## Overview
-Tournai is a civilised, fine city in the land of Liban, with districts, villages and buildings, according to al-Idrisi. He mentions that it lies thirty miles from Qanat, between the west and the south, {cite:nuzhat-al-mushtaq-2002 p.870} and fifteen miles from Shant Mir. {cite:nuzhat-al-mushtaq-2002 p.871}
+Tourni adalah kota yang beradab dan indah di Lebanon, menurut Al-Idrisi, dengan lingkungan sekitar, desa, dan bangunan. Disebutkan bahwa kota ini terletak tiga puluh mil dari kanal, antara barat dan selatan. {cite:nuzhat-al-mushtaq-2002 p.870} Lima belas mil dari Chant Mer. {cite:nuzhat-al-mushtaq-2002 p.871}
 
 ## In the iDAI.gazetteer
-The German Archaeological Institute's iDAI.gazetteer holds this place as record 2075981, typed as a populated place, with the preferred name «Tournai» and the parent «Hainaut (Province)» in its hierarchy. Recorded names include Turnacum (Latin), Tournai (German) and Турне (Russian). {cite:idai-gazetteer 2075981}
+Dokumen iDAI.gazetteer dari Institut Arkeologi Jerman mempertahankan tempat ini sebagai 2075981 terdaftar, diklasifikasikan sebagai tempat berpenduduk, dengan nama pilihan 'Tournai' dan nama ibu 'Haino (distrik)' dalam urutan hierarkis. Nama terdaftar meliputi Tornacom (Latin), Tornay (Jerman), dan турне (Rusia). {cite:idai-gazetteer 2075981}

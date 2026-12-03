@@ -2,10 +2,11 @@
 id: place/shubra-khit
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/shubra-khit.md}
 ---
 ## Overview
-Shubra Khit is a town in Beheira Governorate, Egypt. It did not turn up in the first two volumes of Yaqut's Mu'jam al-buldan, so this page keeps to what the iDAI.gazetteer records. {cite:idai-gazetteer 2773018}
+Shubra Khit adalah sebuah kota di Gubernur Beheira, Mesir. Liaqat tidak muncul dalam dua volume pertama buku "Majma' al-Buldan," sehingga halaman ini mengikuti apa yang dicatat oleh iDAI.gazetteer. {cite:idai-gazetteer 2773018}
 
 ## In the iDAI.gazetteer
-The iDAI.gazetteer of the German Archaeological Institute lists this place under no. 2773018 with the preferred name «Shubrakhit», classed as a populated place; its parent in the hierarchy is gazetteer no. 2408712. It records one further name, «Shubra Khit», also a transliterated Arabic form. It links the place to GeoNames no. 349058. {cite:idai-gazetteer 2773018}
+iDAI.gazetteer dari Institut Arkeologi Jerman mencantumkan tempat ini dengan nomor 2773018 dengan nama pilihan 'Shubrakhit' dan mengklasifikasikannya sebagai tempat berpenduduk; nama induk dalam hierarki adalah nomor Register Geografis 2408712. Situs ini mencatat satu nama tambahan satu per satu, 'Shubra Khit,' yang juga merupakan bentuk terjemahan dalam bahasa Arab. Tempat ini mengaitkan tempat ini dengan nama geografis nomor 349058. {cite:idai-gazetteer 2773018}

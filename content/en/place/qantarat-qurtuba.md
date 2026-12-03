@@ -2,12 +2,13 @@
 id: place/qantarat-qurtuba
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/qantarat-qurtuba.md}
 ---
 ## Overview
-A bridge in [[place/cordoba|Cordoba]] with seventeen arches. Between one arch and the next there are about fifty spans (shibr), and its back rises above the valley about thirty cubits. {cite:nuzhat-al-mushtaq-2002 p.579}
+Jembatan masuk [[place/cordoba|Córdoba]] Dengan tujuh belas lengkungan. Di antara satu lengkungan dan lengkungan lain terdapat sekitar lima puluh bentang (shepherd), dan punggungnya menjulang sekitar tiga puluh hasta di atas lembah. {cite:nuzhat-al-mushtaq-2002 p.579}
 
-Beneath it there is a dam made of stone, according to al-Idrisi. {cite:nuzhat-al-mushtaq-2002 p.579}
+Menurut Al-Idrisi, ada bendungan batu. {cite:nuzhat-al-mushtaq-2002 p.579}
 
 ## In the Pleiades gazetteer
-Pleiades, the open gazetteer of ancient places, lists this place under the title «Roman bridge, Córdoba» (Pleiades no. 729234307), classed as bridge, with activity attested from 30 BCE to 300 CE. Its recorded names include Roman bridge, Córdoba. It describes a Roman bridge of the first century over the Guadalquivir river. {cite:pleiades 729234307}
+Buku Pleiades, catatan terbuka tentang situs-situs kuno, mencantumkan tempat ini dengan judul 'Jembatan Romawi, Córdoba' (Pleiades No. 729234307), yang diklasifikasikan sebagai jembatan, mendokumentasikan aktivitasnya dari tahun 30 SM hingga 300 M. Nama-nama yang tercatat termasuk jembatan Romawi, Córdoba. Jembatan ini menggambarkan jembatan Romawi dari abad pertama di atas Sungai Guadalquivir. {cite:pleiades 729234307}

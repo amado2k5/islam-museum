@@ -2,10 +2,11 @@
 id: place/jaen
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/jaen.md}
 ---
 ## Overview
-Jaen is a fine town rich in fertility, honey and meat, according to al-Idrisi. It has running springs below its wall and a strong citadel. He says that around it are more than three thousand villages where silkworms are raised. {cite:nuzhat-al-mushtaq-2002 p.568}
+Jain adalah kota yang indah kaya akan kesuburan, madu, dan daging, menurut Al-Idrisi. Kota ini memiliki mata air yang mengalir di bawah temboknya dan benteng yang kuat. Ia mengatakan kota ini dikelilingi oleh lebih dari tiga ribu desa tempat ulat sutra dibesarkan. {cite:nuzhat-al-mushtaq-2002 p.568}
 
 ## In Yaqut's Mu'jam al-buldan
-Yaqut describes Jaen as a town in al-Andalus with a wide district that joins the district of al-Bira. The district tends from al-Bira towards al-Jawf, east of Cordova, and Jaen is seventeen farsakh from Cordova. Its district is joined to the district of Tudmir and the district of Toledo. Among the men he names is al-Husayn ibn Muhammad ibn Ahmad al-Ghassani, known as al-Jayyani. He was not from Jaen itself; his father settled there in the troubles. He was the leading transmitter of hadith in Cordova and wrote a book on the men of the two Sahihs. {cite:mujam-al-buldan-sader-1995 2 p.195}
+Yaqut menggambarkan Jain sebagai kota di Andalusia dengan wilayah luas yang terhubung ke wilayah Al-Bira. Wilayah ini membentang dari Al-Bireh menuju Al-Jawf di timur Cordoba, dan Jain berjarak tujuh belas farsakh dari Cordoba. Wilayahnya terhubung dengan wilayah Todamir dan wilayah Toledo. Di antara pria yang disebutkan adalah Al-Husayn ibn Muhammad ibn Ahmad al-Ghasani, yang dikenal sebagai Al-Jiyani. Ia bukan berasal dari Jain sendiri; ayahnya menetap di sana selama masa gejolak. Ia adalah penyampai utama hadis di Cordoba dan menulis sebuah buku tentang para pria dari kedua Sahih. {cite:mujam-al-buldan-sader-1995 2 p.195}

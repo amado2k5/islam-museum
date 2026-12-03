@@ -2,10 +2,11 @@
 id: place/nekour
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/nekour.md}
 ---
 ## Overview
-Nekour is an ancient city on the coast of al-Rif in the Far Maghrib, between two rivers, one of which is also called Nekour and whose source is in the land of Kazanaya, according to Ibn Khaldun. It was the seat of the kingdom of the Banu Salih ibn Mansur of Ghumara. {cite:tarikh-ibn-khaldun-ibar p.1662-1663}
+Nakur adalah kota kuno yang terletak di pesisir Rif di sisi lain Maroko, di antara dua sungai, salah satunya juga disebut Nakur, dan sumbernya berasal dari tanah Kazanaya, menurut Ibn Khaldun. Kota ini merupakan pusat Kerajaan Banu Salih bin Mansur al-Ghamara. {cite:tarikh-ibn-khaldun-ibar p.1662-1663}
 
-## Its ruin
-Ibn Khaldun mentions that the Magians attacked it with their fleets in the year 244 AH and sacked it for eight days. He also says that Musa ibn Abi al-Afiya destroyed it in the year 317 AH. It remained empty and was never resettled after that. {cite:tarikh-ibn-khaldun-ibar p.1662-1663}
+## reruntuhannya
+Ibn Khaldun menyebutkan bahwa orang Majus menyerangnya dengan armada mereka pada tahun 244 H dan menjarahnya selama delapan hari. Ia juga mengatakan bahwa Musa ibn Abi al-'Afiyah menghancurkannya pada tahun 317 H. Tempat itu tetap kosong dan tidak pernah ditempati kembali setelahnya. {cite:tarikh-ibn-khaldun-ibar p.1662-1663}

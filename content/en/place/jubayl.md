@@ -2,10 +2,11 @@
 id: place/jubayl
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/jubayl.md}
 ---
 ## Overview
-A town on the sea with a wall of strong stone, and a wide district with trees. It lies five miles from the River Ibrahim, and its people drink from wells, according to al-Idrisi. {cite:nuzhat-al-mushtaq-2002 p.372}
+Sebuah kota di tepi laut dengan tembok batu kuat dan lingkungan luas penuh pepohonan. Kota ini terletak lima mil dari Sungai Ibrahim, dan menurut Al-Idrisi, penduduknya minum dari sumur. {cite:nuzhat-al-mushtaq-2002 p.372}
 
 ## In the Pleiades gazetteer
-Pleiades, the open gazetteer of ancient places, lists this place under the title «Byblos» (Pleiades no. 668216), classed as a settlement, a port and an archaeological site, with activity attested from 6000 BCE to 2100 CE. It describes a place occupied since the Neolithic period, historically a major Punic centre called Gebal. {cite:pleiades 668216}
+Buku Thuraya, denah terbuka situs kuno, mencantumkan tempat ini dengan judul 'Japlus' (Pleiades No. 668216), dan diklasifikasikan sebagai pemukiman, pelabuhan, dan situs arkeologi, dengan aktivitas terdokumentasi dari 6000 SM hingga 2100 M. Buku ini menggambarkan sebuah tempat yang dihuni sejak periode Neolitikum, secara historis merupakan pusat Punisia utama bernama Jibal. {cite:pleiades 668216}

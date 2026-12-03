@@ -2,49 +2,54 @@
 id: place/khaybar
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/khaybar.md}
 ---
-## Summary
-An oasis north of Medina, which was home to Jewish communities and the target of the Islamic campaign of 628 CE.
 
-## Location
-Its approximate coordinates are 25.7 north and 39.29 east. {cite:geonames-gazetteer}
+## Ikhtisar
+Oasis di utara Madinah menjadi rumah bagi kelompok Yahudi dan menjadi sasaran kampanye Islam pada tahun 628 M.
+
+## Lokasi
+Koordinatnya kira-kira adalah 25,7 Utara dan 39,29 Timur {cite:geonames-gazetteer}.
 
 ## In the museum
-The museum's material on this place includes events that took place there: 6, people born there: 1, and communities that lived there: 2.
+Materi museum tentang tempat ini meliputi: peristiwa yang terjadi di sana: 6, Mereka yang lahir di sana: 1, Komunitas yang menghuninya: 2.
 
-### Events that took place here
-- [[event/assassination-of-sallam-ibn-abi-al-huqayq|The killing of Abu Rafi Sallam ibn Abi al-Huqayq]] (627 CE)
-- [[event/return-of-abyssinian-emigrants|The return of the emigrants to Abyssinia with Jafar ibn Abi Talib]] (628 CE)
-- [[event/battle-of-khaybar|The battle of Khaybar]] (628 CE)
-- [[event/emigrants-carried-in-two-ships|The Negus carries the emigrants from Abyssinia to the Prophet in two ships]] (628 CE)
-- [[event/jafar-arrival-at-khaybar|The arrival of Jafar ibn Abi Talib to the Prophet at Khaybar]] (628 CE)
-- [[event/incident-of-the-poisoned-sheep|The incident of the poisoned sheep at Khaybar]] (628 CE)
+### Peristiwa yang terjadi di sana
+- [[event/assassination-of-sallam-ibn-abi-al-huqayq|Pembunuhan Abu Rafi' Salam bin Abi al-Haqiq]] ⁦(627م)⁩
+- [[event/return-of-abyssinian-emigrants|Kedatangan para emigran Abyssinia bersama Ja'far ibn Abi Talib]] ⁦(628م)⁩
+- [[event/battle-of-khaybar|Pertempuran Khaybar]] ⁦(628م)⁩
+- [[event/emigrants-carried-in-two-ships|Negus membawa para emigran dari Abyssinia kepada Nabi dengan dua kapal]] ⁦(628م)⁩
+- [[event/jafar-arrival-at-khaybar|Kedatangan Ja'far ibn Abi Talib kepada Nabi di Khaybar]] ⁦(628م)⁩
+- [[event/incident-of-the-poisoned-sheep|Insiden domba beracun di Khyber]] ⁦(628م)⁩
 
-### People born here
-- [[person/marhab-al-yahudi|Marhab the Jew]]
+### Mereka yang lahir di dalamnya
+- [[person/marhab-al-yahudi|Sambutan Yahudi]]
 
-### Communities that lived here
-- [[group/banu-nadir|The Banu al-Nadir]]
-- [[group/jews-of-khaybar|The Jews of Khaybar]]
+### Komunitas yang menghuninya
+- [[group/banu-nadir|Banu al-Nadir]]
+- [[group/jews-of-khaybar|Yahudi Khaybar]]
 
 ## What this page covers
-This page gathers what the museum links to the place: events, people and buildings. It is not a full historical description of the place. The description and history of the place, from the original sources, will be added in the next batches.
+Halaman ini lengkap untuk peristiwa, orang, dan bangunan yang terhubung museum dengan tempat tersebut; ini bukan deskripsi sejarah lengkap; deskripsi tentang tempat dan sejarahnya dari sumber asli akan ditambahkan pada bagian mendatang.
 
-## In the introduction to "The Sealed Nectar"
-Many Jewish tribes settled in Yathrib, Khaybar and Tayma after the Romans occupied Palestine in 70 CE, and built villages, towers and fortresses there. Khaybar was one of the well-known Jewish tribes when Islam came {cite:mubarakpuri-raheeq p.40} {cite:qalb-jazirat-al-arab p.151}. The Banu Sulaym lived from the Wadi al-Qura to Khaybar and east of Medina {cite:mubarakpuri-raheeq p.22}. See [[concept/judaism-in-arabia|Judaism in the Arabian Peninsula]].
+## Di bagian depan nektar tertutup
+Banyak suku Yahudi menetap di Yathrib, Khaybar, dan Tayma setelah pendudukan Romawi di Palestina pada tahun 70 M, mendirikan desa, pemukiman, dan kastil di sana. Khaybar adalah salah satu suku Yahudi terkenal ketika Islam datang {cite:mubarakpuri-raheeq p.40} {cite:qalb-jazirat-al-arab p.151}. Banu Sulaym menetap dari Wadi al-Qura ke Khaybar di sebelah timur kota {cite:mubarakpuri-raheeq p.22}. lihat [[concept/judaism-in-arabia|Yudaisme di Semenanjung Arab]].
 
 ## For Sprouts
-Khaybar is a green oasis north of Medina, with forts and palm groves where a Jewish community lived long ago. The Muslims took it in 628 CE, and its people kept farming the land until they were moved away later. Old fort ruins still stand among its fields today.
+Khaybar adalah oasis hijau di utara kota, yang dulunya memiliki kastil dan kebun kelapa sawit serta pernah dihuni oleh bangsa Yahudi. Khaybar ditaklukkan oleh Muslim pada tahun 628 M, dan penduduknya terus mengolah tanahnya hingga mereka kemudian dipindahkan. Saat ini, terdapat reruntuhan benteng kuno di antara ladang-ladangnya.
 
 ## For Explorers
-Khaybar is a water-rich oasis about 150 km north of Medina, where Jewish communities lived in forts scattered among the palm groves — the best known were Nata, al-Shiqq and al-Katiba. The Prophet conquered it in 7 AH (628 CE), soon after the Hudaybiyya truce, taking the forts one by one; the hardest fighting was at the Qamus fort, taken by Ali. The Prophet let the people stay and farm their land in return for half the harvest, until Umar ibn al-Khattab later removed the Jews of Khaybar for reasons the sources describe differently. Some families remained into the twentieth century, and the fort ruins still stand among the palms today.
+Khaybar adalah oasis yang kaya akan air dan pohon palem, sekitar 150 km di utara kota, dihuni oleh kelompok Yahudi di kastil-kastil yang tersebar di antara oasis, yang paling terkenal adalah Nata, Al-Shaq, dan Al-Katibah. Nabi menaklukkannya pada tahun 7 H (628 M) setelah Perjanjian Hudaybiyyah sebagai benteng Qala, dan daerah ini menyaksikan pertempuran sengit, terutama di Kastil Qamus yang ditaklukkan Ali. Nabi memberikan tanah kepada rakyatnya dengan syarat mereka memberikan setengah hasil panen kepada umat Muslim, hingga Umar ibn Al-Khattab kemudian mengusir orang Yahudi karena alasan yang diperdebatkan di berbagai kisah. Beberapa penduduknya tetap tinggal di sana hingga abad kedua puluh, dan kini reruntuhannya berada di antara kebun palem.
 
 ## For Scholars
-Khaybar is a cluster of oases on volcanic soil some 150 km north of Medina — the richest farmland in the Hijaz — whose seventh-century inhabitants were Jewish communities spread across villages and forts including Nata, al-Shiqq, al-Katiba, al-Watih and al-Sulalim. The Prophet took it in Safar 7 AH (628 CE) on returning from al-Hudaybiyya, capturing the forts in turn; the most famous, the Qamus, fell to Ali ibn Abi Talib, and Marhab was killed in the duel of the well-known account. The inhabitants were not expelled: the Prophet confirmed them on their land for half the produce 'of what God brings forth', and divided the spoil among the combatants with shares for his household. The Jews of Khaybar stayed until Umar ibn al-Khattab removed them during his caliphate — the sources say in fulfilment of the Prophet's wish that two religions not share the Arabian peninsula, and they differ on the date and reasons. In fiqh Khaybar became the model sharecropping contract (muzara'a), and in history the early example of an agricultural treaty.
+Khaybar, sebuah kelompok oasis vulkanik sekitar 150 km di utara kota, adalah wilayah terkaya di Hijaz untuk pertanian dan kurma. Pada abad ketujuh, wilayah ini dihuni oleh bangsa Yahudi yang tersebar di desa-desa dan benteng seperti Nata, Al-Shaq, Al-Katibah, Al-Wath, dan Al-Salam. Nabi menaklukkannya di Safar pada tahun 7 H (628 M) setelah kembali dari Hudaybiyyah. Benteng-bentengnya runtuh satu per satu, yang paling terkenal adalah Al-Qamus karya Ali ibn Abi Talib. Marhab tewas dalam pertempuran menurut riwayat terkenal. Rakyat tidak menghormati rakyat tersebut tetapi memberikan setengah buah di tanah mereka dalam bentuk "dari apa yang telah dikeluarkan Tuhan." Jumlah kurma diperkirakan mencapai 200.000 wasq menurut beberapa cerita, dan Nabi membagi rampasan di antara para pejuang dan bagian keluarganya. Orang Yahudi Khaybar tetap di sana hingga Umar ibn al-Khattab mengusir mereka selama kekhalifahannya, seperti yang disebutkan dalam cerita, sebagai pelaksanaan perintah Nabi agar tidak ada dua agama yang bersatu di Semenanjung Arab, sebuah pengusiran yang sejarah dan alasannya berbeda. Dalam bidang hukum, Khaybar menjadi model kontrak pertanian, dan dalam sejarah, perjanjian pertanian awal adalah contohnya.
 
 ## In the Pleiades gazetteer
-Pleiades, the open gazetteer of ancient places, lists this place under the title «Khaybar» (Pleiades no. 814683), classed as a fortified settlement, a settlement and a modern settlement, with activity attested from 750 BCE to 2099 CE. It describes an ancient fortified oasis settlement in the western Arabian Peninsula with archaeological evidence of occupation from prehistoric times to today, named Hibra in a sixth-century BCE inscription of Nabonidus, and noted as the site of a conquest in the early years of Islam. {cite:pleiades 814683}
+Katalog terbuka situs dunia kuno mencantumkan situs ini sebagai 'Khaybar' dan jumlahnya 814683, mengklasifikasikannya sebagai pemukiman berbenteng, pemukiman, dan pemukiman modern, dengan aktivitas terdokumentasi dari 750 SM hingga 2099 M. Katalog ini digambarkan sebagai oasis benteng kuno di Arab barat, berisi bukti arkeologis pemukiman dari zaman prasejarah hingga masa kini, disebut 'Habra' dalam prasasti Nebonidus dari abad ke-6 SM, yang menyebutkan situs penaklukan pada tahun-tahun awal Islam. {cite:pleiades 814683}
 
 ## In Yaqut's Mu'jam al-Buldan
-Yaqut defines Khaybar as the place named in the Prophet's expedition, a district eight postal stages from Medina for one travelling to Syria; the name is used for the whole province, which holds seven forts, farmland and many palms. He names the forts as Na'im, al-Qamus, al-Shiqq, al-Nata, al-Sulalim, al-Watih and al-Kutayba. He says that khaybar in the Jews' language means a fort, which is why the place is also called Khayabir. He gives the conquest as the seventh year of the Hijra, or the eighth by another report, and quotes Ahmad ibn Jabir that the Prophet besieged them for nearly a month before they made peace to spare their lives and he let them work the palms for half the dates and grain. He then reports that Umar ibn al-Khattab expelled them to Syria and divided Khaybar among the Muslims, giving the Prophet's wives a share, on the strength of the saying that two religions are not to be left together in the Arabian Peninsula. He cites Abu al-Qasim al-Zajjaji that it was named for Khaybar ibn Qaniya ibn Mahla'il ibn Aram, its first settler, and adds that it was known for fever and for its many palms and dates, with lines of poetry for each. {cite:mujam-al-buldan-sader-1995 2 p.409} {cite:mujam-al-buldan-sader-1995 2 p.410}
+Yaqut Khaybar dikenal sebagai tempat yang disebutkan dalam Serangan Nabi. Ini adalah wilayah sekitar delapan meter dari Madinah bagi mereka yang ingin menaklukkan Levant. Nama ini merujuk pada provinsi tersebut, dan mencakup tujuh benteng, pertanian, dan banyak pohon palem. Benteng-bentengnya disebut Na'im, Al-Qamus, Al-Shaq, Al-Nata'ah, Al-Salalam, Al-Watih, dan Al-Katibah. Dia mengatakan bahwa kata Khaybar dalam bahasa Yahudi adalah 'benteng,' sehingga nama Khaybar. Disebutkan bahwa Nabi, menaklukkannya pada tahun ketujuh setelah Hijrah, dan beberapa mengatakan pada tahun kedelapan. Dinawayatkan dari Ahmad ibn Jabir bahwa dia tinggal bersama mereka sekitar sebulan, kemudian mereka berdamai dengannya untuk menghemat darah mereka, dan dia mengizinkan mereka bekerja di pohon palem dengan pohon kurma dan gandum. Dia juga menyebutkan bahwa Umar ibn Al-Khattab mengusir mereka ke Levant, membagi Khaybar di antara umat Muslim, dan memberikan bagian kepada istri-istri Nabi di sana, setelah mendengar Nabi berkata bahwa tidak ada dua agama yang hidup berdampingan di Semenanjung Arab. Dilaporkan bahwa Abu al-Qasim al-Zajjaji menyebutkan bahwa tempat ini dinamai menurut Khaybar ibn Qaniyah ibn Muhalayil ibn Iram, yang pertama menetap di sana. Ia menggambarkan tempat ini memiliki demam, banyak pohon palem dan kurma, serta mengutip bukti puisi yang mendukung hal ini. {cite:mujam-al-buldan-sader-1995 2 p.409} {cite:mujam-al-buldan-sader-1995 2 p.410}
+
+## In the Encyclopedia of Islamic Content
+Kartu tersebut mengidentifikasi Khaybar sebagai tempat di utara Madinah, sekitar 168 km jauhnya, dan menggambarkannya sebagai tempat kuno dengan tanah subur, mata air, dan air yang melimpah. Kartu tersebut menyebutkan bahwa Nabi menaklukkannya pada tahun ketujuh setelah Hijrah dan menguntungkan orang Yahudi dengan setengah dari pertaniannya, dan bahwa Umar ibn Al-Khattab mengusir orang Yahudi dari sana ke Levant {cite:islamenc 103/5363}.

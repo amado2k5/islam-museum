@@ -2,23 +2,27 @@
 id: place/thaniyyat-al-wada
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/thaniyyat-al-wada.md}
 ---
 
-## Summary
-A pass overlooking the city, which those heading for Mecca pass through, according to the editors of the text. The Prophet pitched his army on it when he went out to Tabuk. {cite:ibn-hisham-saqqa 4/162}
+## Ikhtisar
+Sebuah tenda yang menghadap Madinah disediakan oleh mereka yang ingin ke Mekah, menurut para peneliti; Nabi berkemah di sana saat pergi ke Tabuk. {cite:ibn-hisham-saqqa 4/162}
 
-## Location
-No information about its location has yet been recorded in the museum.
+## Lokasi
+Belum ada informasi yang tercatat mengenai lokasi situs di museum.
 
 ## In the museum
-The museum's material on this place includes events that took place here: 1.
+Materi museum tentang tempat ini meliputi: Peristiwa yang berlangsung di sana: 1.
 
-### Events that took place here
-- [[event/tabuk-departure-and-deputies|The Prophet's departure from Medina and his appointment of deputies over it]] (630 CE)
+### Peristiwa yang terjadi di sana
+- [[event/tabuk-departure-and-deputies|Kepergian Nabi dari Madinah dan pengangkatannya sebagai wakil atas hal itu]] ⁦(630م)⁩
 
 ## What this page covers
-This page gathers what the museum links to the place: events, people and buildings. It is not a full historical description of the place. A description of the place and its history will be added from primary sources in the coming batches.
+Halaman ini lengkap untuk peristiwa, orang, dan bangunan yang terhubung museum dengan tempat tersebut; ini bukan deskripsi sejarah lengkap; deskripsi tentang tempat dan sejarahnya dari sumber asli akan ditambahkan pada bagian mendatang.
 
 ## In Yaqut's Mu'jam al-Buldan
-Yaqut explains al-Wada' (with fatha on the waw) as a noun from "bidding farewell" at departure, and describes the Thaniyya as a pass overlooking Medina that anyone heading for Mecca crosses. {cite:mujam-al-buldan-sader-1995 2 p.86} He lists the disagreement over the name: that it was where travellers leaving Medina for Mecca said their farewells; that the Prophet bade farewell there to some of those he left behind in Medina on his last outing, or on one of his dispatched expeditions; or that al-Wada' is the name of a valley in Medina. {cite:mujam-al-buldan-sader-1995 2 p.86} His own conclusion is that the name is an old one from the pre-Islamic period, given for the farewells of travellers. {cite:mujam-al-buldan-sader-1995 2 p.86}
+Yaqut mengenal thuniya perpisahan, dengan fatha di layar, karena perpisahan adalah istilah perpisahan saat berangkat, dan thuniya yang menghadap Madinah adalah tempat siapa pun yang ingin memasuki Mekah akan menginjakkan kaki. {cite:mujam-al-buldan-sader-1995 2 p.86} Perselisihan mengenai alasan nama tersebut disebutkan: konon tempat ini adalah tempat para pelancong dari Madinah ke Mekah mengucapkan selamat tinggal, dan dikatakan bahwa Nabi mengucapkan selamat tinggal kepada beberapa penerusnya di Madinah pada akhir kepergiannya, dan beberapa mengatakan itu di beberapa istananya, dan dikatakan bahwa perpisahan adalah nama sebuah lembah di Madinah. {cite:mujam-al-buldan-sader-1995 2 p.86} Kemudian ia memutuskan bahwa pandangan yang benar adalah bahwa itu adalah nama lama dari era pra-Islam yang dinamai untuk mengucapkan selamat tinggal kepada para pelancong. {cite:mujam-al-buldan-sader-1995 2 p.86}
+
+## In the Encyclopedia of Islamic Content
+Kartu Thiniyat Perpisahan mendefinisikannya sebagai pintu masuk utara ke Madinah, di awal jalan yang bersebelahan dengan Jabal Sala, dan tempat untuk mengucapkan selamat tinggal kepada para pelancong. Kartu itu menyebutkan bahwa Nabi mengadakan pacuan kuda dari sana ke Masjid Banu Zurayq, dan bahwa nyanyian "Bulan purnama terbit atas kita" terdengar di sana saat kembali dari ekspedisi Tabuk, menurut para penyelidik, dan bahwa Madinah memiliki Thaniyat Perpisahan lain di sisi selatan di jalan Quba. {cite:islamenc 103/5360}.

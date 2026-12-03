@@ -2,10 +2,11 @@
 id: place/mdina
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/mdina.md}
 ---
 ## Overview
-Mdina is a walled city in the Western Region of Malta. It is not Medina in Arabia; the two share only the Arabic spelling of the name. No entry for it was found in the volumes of the Mu'jam al-buldan read here, so this page rests on what the Pleiades gazetteer records.
+Medina adalah kota bertembok di wilayah barat Malta. Kota ini bukan kota tua di Semenanjung Arab; keduanya hanya memiliki ejaan Arab yang sama dengan nama tersebut. Tidak ada entri tentangnya yang ditemukan dalam volume Kompendium Tanah yang saya baca di sini, jadi halaman ini didasarkan pada apa yang tercatat dalam Kitab Pleiades.
 
 ## In the Pleiades gazetteer
-Pleiades, the open gazetteer of ancient places, lists this place under the title «Mdina» (Pleiades no. 399911221), classed as a city wall and a settlement, with a time span from 750 BCE to 1453 CE. It describes the place as having ancient origins in Malta, perhaps occupied as early as 4000 BCE and first fortified by the Phoenicians around 700 BCE. {cite:pleiades 399911221}
+Kitab Pleiades, catatan terbuka tentang situs kuno, mencantumkan tempat ini dengan judul 'Medina' (Pleiades No. 399911221), dan mengklasifikasikannya sebagai kota dan periode pemukiman, yang membentang dari 750 SM hingga 1453 M. Tempat ini digambarkan memiliki asal-usul kuno di Malta, kemungkinan dihuni sejak 4000 SM dan pertama kali diperkuat oleh bangsa Fenisia sekitar 700 SM. {cite:pleiades 399911221}
