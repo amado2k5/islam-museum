@@ -11,12 +11,13 @@ summary:
   id: "Abu Dulaf al-Qasim ibn Isa al-Ajli, Emir Karaj dan komandan al-Mu'tasim, memimpin kampanye melawan Daylamiyah selama kekhalifahan al-Ma'mun. Ia menjabat sebagai gubernur selama pemerintahan al-Mu'tasim, khususnya selama masa pemerintahan al-Afshin, dan menaklukkan benteng-benteng Daylamiyah di Iqlasam, Bumaj, al-Iblam, dan Andaq. Ia menghadap al-Ma'mun, yang mengujinya dengan syair-syairnya yang menggambarkan perang, penghunusan pedang, dan perpecahan barisan. Ia menjawab, \"Inilah kesenanganku bersama musuh-musuhmu dan kekuatanku bersama sekutu-sekutumu.\" Al-Ma'mun kemudian bertanya kepadanya tentang syair cintanya, \"Wahai orang yang tak pernah tidur, yang menjaga mataku tetap terjaga,\" yang dijawabnya, \"Kelupaan sesaat setelah berjaga-jaga telah menghampiriku.\" Ia wafat pada tahun 226 H. Dia adalah pemimpin kaumnya dan kepala sukunya, 'Ajl dan Rabi'ah, seorang penyair ulung, pemberani, heroik, dan penyanyi yang fasih. Dikatakan bahwa dia menikam seorang penunggang kuda, dan luka itu menembus ke penunggang kuda lain di belakangnya, membunuh mereka berdua."
 periods: [period/abbasid-early]
 born: { edtf: "767~", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Ibn Khallikan, Wafayat al-A'yan; al-Dhahabi, Siyar" }
-died: { edtf: "840", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Ibn Khallikan, Wafayat al-A'yan; al-Dhahabi, Siyar" }
+died: { edtf: "840", hijri: "0226", calendar: gregorian, precision: year, derived: true, note: "Ibn Khallikan, Wafayat al-A'yan vol. 4 p. 78: died at Baghdad in 226 AH, or 225 according to another statement; al-Zirikli, al-A'lam vol. 5 p. 179: 226 AH (840 CE), at Baghdad; Ibn al-Imad lists him under 225 AH. Date-enrichment pass; source: Ibn Khallikan, Wafayat al-A'yan; al-Dhahabi, Siyar", sources: [source/wafayat-ayan, source/al-aalam, source/shadharat-dhahab] }
 relations:
   - { type: participated_in, target: event/abu-dulaf-daylam-campaign }
   - { type: lived_in, target: place/al-karaj }
+  - { type: died_in, target: place/baghdad, note: "Ibn Khallikan, Wafayat al-A'yan vol. 4 p. 78; al-Zirikli, al-A'lam vol. 5 p. 179: died at Baghdad.", sources: [source/wafayat-ayan, source/al-aalam], confidence: high }
 wings: [people]
-sources: [source/futuh-buldan-maarif-1407, source/muruj-al-dhahab]
+sources: [source/futuh-buldan-maarif-1407, source/muruj-al-dhahab, source/wafayat-ayan, source/al-aalam, source/shadharat-dhahab]
 status: { review: draft, completeness: 1 }
 provenance:
   layer: own-research

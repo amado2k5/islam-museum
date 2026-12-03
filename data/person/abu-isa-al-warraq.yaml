@@ -10,7 +10,9 @@ summary:
   tr: "İbn el-Nadim'in, dıştan İslam'ı savunurken içten içe İslam'a inanan sapkın kişiler hakkındaki anlatımlarında son zamanlarda ünlenenlerden biri de Ebu İsa el-Varrak'tır. {cite:fihrist-ibn-al-nadim s. 473}"
   id: "Abu Isa al-Warraq adalah salah satu orang yang baru-baru ini menjadi terkenal dalam catatan Ibnu al-Nadim tentang orang-orang sesat yang secara lahiriah mengaku Islam tetapi di dalam hatinya hanya mempercayainya. {cite:fihrist-ibn-al-nadim p. 473}."
 wings: [people]
-sources: [source/fihrist-ibn-al-nadim]
+sources: [source/fihrist-ibn-al-nadim, source/al-aalam]
+names:
+  - { kind: full, lang: ar, value: "محمد بن هارون الوراق" }
 status:
   review: published
   completeness: 3
@@ -21,6 +23,7 @@ provenance:
   model: "SWE-2 Medium"
   run: prose-fill-persons-batch17
 born: { edtf: "805~", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Ibn al-Nadim, al-Fihrist; Thomas, Early Muslim Polemic" }
-died: { edtf: "861", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Ibn al-Nadim, al-Fihrist; Thomas, Early Muslim Polemic" }
+died: { edtf: "861", hijri: "0247", calendar: gregorian, precision: year, derived: true, note: "al-Zirikli, al-A'lam vol. 7 p. 128: died 247 AH = 861 CE; the CE year is the author's conversion. {cite:al-aalam vol. 7 p. 128}", sources: [source/al-aalam] }
 relations:
   - { type: lived_in, target: place/baghdad, note: "Kalam theologian listed by Ibn al-Nadim among the crypto-dualists; the milieu was Baghdad. Inferred.", sources: [source/fihrist-ibn-al-nadim], confidence: low }
+  - { type: died_in, target: place/baghdad, note: "al-Zirikli, al-A'lam vol. 7 p. 128: of the people of Baghdad, and his death was there.", sources: [source/al-aalam], confidence: medium }

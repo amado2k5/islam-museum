@@ -3,6 +3,7 @@ class: person
 label: { ar: "أبو حسون الوطاسي", en: "Bu Hasun al-Wattasi", fr: "Bu Hasun al-Wattasi", es: "Bu Hasun al-Wattasi", ur: "بو حسن الوطاسی" }
 names:
   - { kind: full, lang: ar, value: "أبو حسون الوطاسي" }
+  - { kind: full, lang: ar, value: "علي بن محمد الشيخ بن أبي زكريا يحيى الوطاسي" }
 gender: male
 roles: [ruler]
 summary:
@@ -16,12 +17,12 @@ summary:
 wings: [people]
 regions: [maghreb]
 periods: [period/gunpowder-empires]
-died: { edtf: "1554", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Ifrani, Nuzhat al-Hadi; Encyclopaedia of Islam 2nd Ed." }
+died: { edtf: "1554", hijri: "0961", calendar: gregorian, precision: year, derived: true, note: "al-Zirikli, al-A'lam vol. 5 p. 12: killed by Muhammad al-Shaykh al-Sa'di at a place called Muslama; 961 AH = 1554 CE (the author's conversion). Date-enrichment pass; source: al-Ifrani, Nuzhat al-Hadi; Encyclopaedia of Islam 2nd Ed.", sources: [source/al-aalam] }
 relations:
   - { type: ruled_over, target: place/fez, sources: [source/dawlat-uthmaniyya-salabi] }
   - { type: allied_with, target: person/salih-rais, sources: [source/dawlat-uthmaniyya-salabi] }
   - { type: opposed, target: person/muhammad-al-shaykh-al-sadi, sources: [source/dawlat-uthmaniyya-salabi] }
-sources: [source/dawlat-uthmaniyya-salabi, source/wikidata]
+sources: [source/dawlat-uthmaniyya-salabi, source/wikidata, source/al-aalam]
 external_ids: {  viaf: "142044521" }
 provenance:
   layer: own-research

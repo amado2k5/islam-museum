@@ -16,13 +16,13 @@ roles: [writer, vizier]
 wings: [people]
 periods: [period/buyid-seljuk-fatimid-era]
 regions: [andalus-europe]
-died: { edtf: "1046~", hijri: "0438~", calendar: julian, precision: year, status: tradition, derived: true, note: "بطليطلة 438هـ {cite:nafh-tib-maqqari p. 657}", sources: [source/nafh-tib-maqqari] }
+died: { edtf: "1046~", hijri: "0438~", calendar: julian, precision: year, status: tradition, derived: true, note: "بطليطلة 438هـ {cite:nafh-tib-maqqari p. 657}; al-Zirikli, al-A'lam vol. 4 p. 179: died 438 AH = 1046 CE. {cite:al-aalam vol. 4 p. 179}", sources: [source/nafh-tib-maqqari, source/al-aalam] }
 provenance:
   layer: own-research
   source: "نفح الطيب من غصن الأندلس الرطيب للمقري"
   generated_by: "Devin (SWE-2 High) from Apple Vision OCR"
   run: lib-nafh-tib-batch-50
-sources: [source/nafh-tib-maqqari]
+sources: [source/nafh-tib-maqqari, source/al-aalam]
 status: { review: draft, completeness: 2, generated_by: "Devin (SWE-2 High)" }
 occupations:
   - job: job/vizier

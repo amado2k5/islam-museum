@@ -9,13 +9,13 @@ label:
 roles: [writer]
 gender: male
 summary:
-  ar: "بطاقة أولية لأبي حامد أحمد الغرناطي الأندلسي، الرحالة الذي طاف شرق أوروبا وبلغ بلغار الفولغا وكتب رحلته وتحفة الألباب، توفي سنة ١١٧٠م؛ تذكره معاجم الأعلام ولم تُراجع ترجمته على الصفحة بعد."
-  en: "Draft card for Abu Hamid Ahmad al-Gharnati, the Andalusi traveller who journeyed through eastern Europe to Volga Bulgaria and wrote of his travels, d. 1170; the biographical entry is not yet checked on the page."
-  fr: "Fiche provisoire pour Abu Hamid Ahmad al-Gharnati, le voyageur andalou qui traversa l'Europe orientale jusqu'à la Bulgarie de la Volga et écrivit sur ses voyages, mort en 1170 ; la notice biographique n'est pas encore vérifiée sur la page."
-  es: "Ficha de borrador para Abu Hamid Ahmad al-Gharnati, el viajero andalusí que viajó por Europa del Este hasta la Bulgaria del Volga y escribió sobre sus viajes, fallecido en 1170; la entrada biográfica aún no ha sido revisada en la página."
-  ur: "ابو حامد احمد الغرناتی، اندلس کے مسافر کے لیے ڈرافٹ کارڈ جس نے مشرقی یورپ سے وولگا بلغاریہ کا سفر کیا اور اپنے سفر کے بارے میں لکھا، ڈی۔ 1170; سوانح عمری کے اندراج کو ابھی تک صفحہ پر چیک نہیں کیا گیا ہے۔"
-  tr: "Doğu Avrupa'yı gezen, Volga Bulgarlarına ulaşan ve seyahatnamesini ve Tuhfat al-Albab'ı yazan seyyah Ebu Hamid Ahmed el-Garnati el-Endülüs'ün ön profili. 1170 yılında vefat etmiştir; biyografik sözlüklerde adı geçmektedir ve biyografisi henüz bu sayfada incelenmemiştir."
-  id: "Profil pendahuluan Abu Hamid Ahmad al-Gharnati al-Andalusi, penjelajah yang melakukan perjalanan ke Eropa Timur dan mencapai Volga Bulgars serta menulis catatan perjalanannya dan Tuhfat al-Albab. Ia meninggal pada tahun 1170 M; namanya disebutkan dalam kamus biografi dan biografinya belum diulas di halaman ini."
+  ar: "بطاقة أولية لأبي حامد محمد الغرناطي الأندلسي، الرحالة الذي طاف شرق أوروبا وبلغ بلغار الفولغا وكتب رحلته وتحفة الألباب، توفي سنة ١١٧٠م؛ تذكره معاجم الأعلام ولم تُراجع ترجمته على الصفحة بعد."
+  en: "Draft card for Abu Hamid Muhammad al-Gharnati, the Andalusi traveller who journeyed through eastern Europe to Volga Bulgaria and wrote of his travels, d. 1170; the biographical entry is not yet checked on the page."
+  fr: "Fiche provisoire pour Abu Hamid Muhammad al-Gharnati, le voyageur andalou qui traversa l'Europe orientale jusqu'à la Bulgarie de la Volga et écrivit sur ses voyages, mort en 1170 ; la notice biographique n'est pas encore vérifiée sur la page."
+  es: "Ficha de borrador para Abu Hamid Muhammad al-Gharnati, el viajero andalusí que viajó por Europa del Este hasta la Bulgaria del Volga y escribió sobre sus viajes, fallecido en 1170; la entrada biográfica aún no ha sido revisada en la página."
+  ur: "ابو حامد محمد الغرناتی، اندلس کے مسافر کے لیے ڈرافٹ کارڈ جس نے مشرقی یورپ سے وولگا بلغاریہ کا سفر کیا اور اپنے سفر کے بارے میں لکھا، ڈی۔ 1170; سوانح عمری کے اندراج کو ابھی تک صفحہ پر چیک نہیں کیا گیا ہے۔"
+  tr: "Doğu Avrupa'yı gezen, Volga Bulgarlarına ulaşan ve seyahatnamesini ve Tuhfat al-Albab'ı yazan seyyah Ebu Hamid Muhammed el-Garnati el-Endülüs'ün ön profili. 1170 yılında vefat etmiştir; biyografik sözlüklerde adı geçmektedir ve biyografisi henüz bu sayfada incelenmemiştir."
+  id: "Profil pendahuluan Abu Hamid Muhammad al-Gharnati al-Andalusi, penjelajah yang melakukan perjalanan ke Eropa Timur dan mencapai Volga Bulgars serta menulis catatan perjalanannya dan Tuhfat al-Albab. Ia meninggal pada tahun 1170 M; namanya disebutkan dalam kamus biografi dan biografinya belum diulas di halaman ini."
 wings: [people]
 regions: [andalus-europe, persia-central-asia]
 periods: [period/crusades-ayyubid-mamluk]
@@ -33,7 +33,9 @@ provenance:
 status:
   review: draft
   completeness: 1
-born: { edtf: "1080", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Maqqari, Nafh al-Tib; al-Zirikli, al-A'lam Confirmed on 13 November 2026 against Wikidata Q335045 (P569, a statement with a reference), item revision 2567910679.", sources: [source/wikidata] }
-died: { edtf: "1170", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Maqqari, Nafh al-Tib; al-Zirikli, al-A'lam Confirmed on 13 November 2026 against Wikidata Q335045 (P570, a statement with a reference), item revision 2567910679.", sources: [source/wikidata] }
+born: { edtf: "1080", hijri: "0473", calendar: gregorian, precision: year, derived: true, note: "al-Zirikli, al-A'lam vol. 6 p. 199: 473 AH = 1080 CE (the author's conversion). Date-enrichment pass; source: al-Maqqari, Nafh al-Tib; al-Zirikli, al-A'lam Confirmed on 13 November 2026 against Wikidata Q335045 (P569, a statement with a reference), item revision 2567910679.", sources: [source/wikidata] }
+died: { edtf: "1170", hijri: "0565", calendar: gregorian, precision: year, derived: true, note: "al-Zirikli, al-A'lam vol. 6 p. 199: 565 AH = 1170 CE (the author's conversion). Date-enrichment pass; source: al-Maqqari, Nafh al-Tib; al-Zirikli, al-A'lam Confirmed on 13 November 2026 against Wikidata Q335045 (P570, a statement with a reference), item revision 2567910679.", sources: [source/wikidata] }
 relations:
+  - { type: born_in, target: place/granada, note: "al-Zirikli, al-A'lam vol. 6 p. 200: born in Granada.", sources: [source/al-aalam], confidence: high }
+  - { type: died_in, target: place/damascus, note: "al-Zirikli, al-A'lam vol. 6 p. 200: died in Damascus.", sources: [source/al-aalam], confidence: high }
   - { type: lived_in, target: place/granada, note: "Place association from the person's nisba/name ⁦(الغرناطي)⁩; denotes association, not proven residence.", sources: [source/al-aalam, source/encyclopaedia-of-islam-2], confidence: low }

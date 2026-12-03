@@ -19,7 +19,7 @@ summary:
 wings: [people]
 regions: [persia-central-asia]
 periods: [period/abbasid-early]
-sources: [source/al-aalam, source/wafi-bi-l-wafayat-safadi-dar-ihya-2000]
+sources: [source/al-aalam, source/wafi-bi-l-wafayat-safadi-dar-ihya-2000, source/shadharat-dhahab]
 external_ids:
   wikidata: Q137863491
 provenance:
@@ -31,6 +31,6 @@ provenance:
 status:
   review: draft
   completeness: 3
-died: { edtf: "814", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Siyar Agrees with Wikidata Q137863491 (P570, a statement without a reference), item revision 2545203063, read on 13 November 2026.", sources: [source/wikidata] }
+died: { edtf: "814", hijri: "0199", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Siyar Agrees with Wikidata Q137863491 (P570, a statement without a reference), item revision 2545203063, read on 13 November 2026. Ibn al-Imad lists his death among the events of 199 AH, aged eighty-four {cite:shadharat-dhahab vol. 2 p. 471}; al-Safadi also gives 199 AH.", sources: [source/wikidata, source/shadharat-dhahab] }
 relations:
   - { type: lived_in, target: place/balkh, note: "al-Safadi, al-Wafi, vol. 13 pp. 70-71: he was appointed judge of Balkh", sources: [source/wafi-bi-l-wafayat-safadi-dar-ihya-2000, source/al-aalam], confidence: high }

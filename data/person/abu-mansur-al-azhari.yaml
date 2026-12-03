@@ -9,8 +9,8 @@ label:
 roles: [scholar]
 gender: male
 summary:
-  ar: "بطاقة أولية لأبي منصور الأزهري، لغوي تهذيب اللغة الذي أسره القرامطة سنين؛ لم تُراجع ترجمته على الصفحة بعد."
-  en: "Draft card for Abu Mansur al-Azhari, the lexicographer of Tahdhib al-Lugha who spent years captive to the Qarmatians; his entry is not yet checked on the page."
+  ar: "أبو منصور محمد بن أحمد بن الأزهر الأزهري الهروي، لغوي شافعي المذهب صاحب «تهذيب اللغة»، أسره القرامطة مدة طويلة، وُلد سنة 282هـ وتوفي بهراة سنة 370هـ {cite:wafayat-ayan vol. 4 pp. 334-335}."
+  en: "Abu Mansur Muhammad ibn Ahmad ibn al-Azhar al-Azhari al-Harawi, a Shafi'i jurist and lexicographer, author of Tahdhib al-Lugha, who was held captive by the Qarmatians for a long time; born in 282 AH and died at Herat in 370 AH {cite:wafayat-ayan vol. 4 pp. 334-335}."
   fr: "Fiche provisoire pour Abu Mansur al-Azhari, le lexicographe du Tahdhib al-Lugha qui passa des années captif des Qarmates ; sa notice n'est pas encore vérifiée sur la page."
   es: "Ficha preliminar para Abu Mansur al-Azhari, el lexicógrafo de Tahdhib al-Lugha, que pasó años cautivo de los cármatas; su entrada aún no ha sido revisada en la página."
   ur: "ابو منصور الازہری کے لیے ڈرافٹ کارڈ، تہذیب الغضاء کے لغت نگار جس نے قرمطیوں کے قید میں برسوں گزارے۔ اس کے اندراج کو ابھی تک صفحہ پر چیک نہیں کیا گیا ہے۔"
@@ -26,10 +26,12 @@ died:
   precision: year
   status: tradition
   derived: true
-  sources: [source/encyclopaedia-of-islam-2]
-  note: "EI2 gives death at Herat in 370 AH (980)."
+  sources: [source/encyclopaedia-of-islam-2, source/wafayat-ayan, source/shadharat-dhahab]
+  note: "EI2 gives death at Herat in 370 AH (980); Ibn Khallikan: late 370, or 371 according to another report, at Herat {cite:wafayat-ayan vol. 4 p. 335}; Ibn al-Imad: Rabi' al-Akhir 370, aged eighty-eight {cite:shadharat-dhahab vol. 4 p. 379}."
 sources:
 - source/al-aalam
+- source/wafayat-ayan
+- source/shadharat-dhahab
 - source/encyclopaedia-of-islam-2
 - source/openiti-corpus
 - source/wikidata
@@ -51,8 +53,8 @@ born:
   precision: year
   status: tradition
   derived: true
-  sources: [source/encyclopaedia-of-islam-2]
-  note: "EI2 gives birth at Herat in 282 AH (895)."
+  sources: [source/encyclopaedia-of-islam-2, source/wafayat-ayan]
+  note: "EI2 gives birth at Herat in 282 AH (895); Ibn Khallikan also gives 282 AH {cite:wafayat-ayan vol. 4 p. 335}."
 relations:
   - { type: born_in, target: place/harat, note: "Wikidata Q45313 (P19); corroboration recommended.", sources: [source/wikidata], confidence: medium }
   - { type: died_in, target: place/harat, note: "Wikidata Q45313 (P20); corroboration recommended.", sources: [source/wikidata], confidence: medium }

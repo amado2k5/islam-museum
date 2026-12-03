@@ -15,6 +15,7 @@ gender: male
 wings: [people]
 roles: [scholar]
 periods: [period/buyid-seljuk-fatimid-era]
+born: { edtf: "1073~", hijri: "0466", calendar: julian, precision: year, status: tradition, derived: true, note: "ولد سنة ست وستين وأربعمائة {cite:shadharat-dhahab vol. 6 p. 48}؛ التحويل مشتق." }
 died:
   edtf: "1116~"
   hijri: "0510"
@@ -31,4 +32,5 @@ provenance:
 sources: [source/shadharat-dhahab]
 status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 High)" }
 relations:
+  - { type: died_in, target: place/marw, note: "توفي بمرو في صفر سنة عشر وخمسمائة {cite:shadharat-dhahab vol. 6 p. 48}.", sources: [source/shadharat-dhahab], confidence: high }
   - { type: lived_in, target: place/merv, note: "Place association from the person's nisba/name ⁦(المروزي)⁩; denotes association, not proven residence.", sources: [source/shadharat-dhahab], confidence: low }

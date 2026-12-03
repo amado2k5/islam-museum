@@ -3,7 +3,7 @@ class: person
 label: { ar: "أبو نضرة العبدي", en: "Abu Nadra al-Abdi", fr: "Abu Nadra al-Abdi", es: "Abu Nadra al-Abdi", ur: "ابو نادرہ العبدی" }
 names:
   - { value: "أبو نضرة المنذر بن مالك، وقيل: ابن عبد الرحمن بن قطعة العبدي", kind: full }
-died: { edtf: "0726~", hijri: "0108", calendar: julian, precision: year, status: tradition, derived: true, note: "توفي سنة 108 هـ، وقيل 109 هـ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5143}؛ التحويل الميلادي مشتق وتقريبي." }
+died: { edtf: "0726~", hijri: "0108", calendar: julian, precision: year, status: tradition, derived: true, note: "توفي سنة 108 هـ، وقيل 109 هـ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5143}؛ ويذكره ابن العماد في وفيات سنة 108هـ، وقيل 109هـ {cite:shadharat-dhahab vol. 2 p. 46}؛ التحويل الميلادي مشتق وتقريبي.", sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3, source/shadharat-dhahab] }
 summary:
   ar: "تابعي من عبد القيس، روى عن علي وأبي موسى الأشعري وأبي ذر وأبي هريرة وابن عباس وابن عمر وعمران بن حصين وسمرة بن جندب وغيرهم، وروى عنه سليمان التيمي وعبد العزيز بن صهيب ويحيى بن أبي كثير وغيرهم، ووثقه ابن معين وابن سعد، وذكره ابن حبان في الثقات. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5143} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5144}"
   en: "A Successor from the Abd al-Qays tribe. He narrated from Ali, Abu Musa al-Ash'ari, Abu Dharr, Abu Hurayra, Ibn Abbas, Ibn Umar, Imran ibn Husayn and Samura ibn Jundab among others, and from him narrated Sulayman al-Taymi, Abd al-Aziz ibn Suhayb and Yahya ibn Abi Kathir among others. Ibn Ma'in and Ibn Sa'd called him trustworthy, and Ibn Hibban counted him among the trustworthy. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5143} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5144}"
@@ -17,7 +17,7 @@ roles: [scholar]
 wings: [people]
 periods: [period/umayyad]
 regions: [levant-iraq]
-sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3]
+sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3, source/shadharat-dhahab]
 status: { review: draft, completeness: 1, generated_by: "Claude Haiku 5.5; appendix entry of volume 11 on scan pp.5143-5144. The source gives two names for his father and two death years; both recorded. The region is inferred from his tribe and transmitters and is flagged for check." }
 provenance:
   layer: own-research

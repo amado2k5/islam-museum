@@ -1,17 +1,19 @@
 ---
 id: person/abu-imran-al-fasi
 lang: ar
-source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/abu-imran-al-fasi.md}
+source_lang: ar
+translators: []
+provenance: { generated_by: "Claude Code subagent (prose-gaps verifier)", model: claude-sonnet-5-5, run: prose-gaps-vast-34, source: "ابن خلدون، العبر؛ ابن العماد، شذرات الذهب، ج5 ص153، النص المستخرج" }
 ---
 ## نظرة عامة
-أبو عمران الفاسي، شيخ المدرسة المالكية في القيروان في القرن الخامس، كما ذكره ابن خلدون في "الإبار". {cite:tarikh-ibn-khaldun-ibar p. 1645}
+أبو عمران الفاسي، شيخ المذهب المالكي في القيروان في القرن الخامس، كما ذكره ابن خلدون في «العبر» {cite:tarikh-ibn-khaldun-ibar p. 1645}.
 
-## وفد كادالا
-التقى وفد الكادالة العائدين من الحج، وطلبوا منه إرسال أحد تلاميذه لهم. وجههم إلى شخص مناسب وكتب لهم رسالة إلى حجاج بن زلو اللامتي في سجلماسة. {cite:tarikh-ibn-khaldun-ibar p. 1645}
+## وفد كدالة
+لقيه وفد كدالة عائدين من الحج، فسألوه أن يصحبهم أحد تلاميذه، فأشار عليهم بمن يصلح، وكتب لهم إلى وجاج بن زلو اللمطي في سجلماسة {cite:tarikh-ibn-khaldun-ibar p. 1645}.
 
-كلف وجاج بإيجاد شخص يمكنهم الوثوق به في الدين والفقه. {cite:tarikh-ibn-khaldun-ibar p. 1645}
+وعهد إلى وجاج أن يلتمس لهم من يثقون بدينه وفقهه {cite:tarikh-ibn-khaldun-ibar p. 1645}.
 
-## ملاحظات للباحثين
-- اسمه الكامل وتاريخ وفاته يحتاجان إلى مصدر إضافي.
+## في شذرات الذهب
+يذكره ابن العماد في وفيات سنة ثلاثين وأربعمائة باسم أبي عمران الفاسي موسى بن عيسى بن أبي حاج البربري الغفجومي، ويقول إن نسبته إلى غفجوم، وهي بطن من زناتة، قبيلة من البربر في المغرب {cite:shadharat-dhahab vol. 5 p. 153}. وهو شيخ المالكية بالقيروان وتلميذ [[person/abu-al-hasan-al-qabisi|أبي الحسن القابسي]] {cite:shadharat-dhahab vol. 5 p. 153}.
+
+دخل الأندلس وأخذ عن عبد الوارث بن سفيان وطائفة، وحجّ مرات؛ وأخذ علم الكلام ببغداد عن [[person/al-baqillani|ابن الباقلاني]]، وقرأ على الحمامي {cite:shadharat-dhahab vol. 5 p. 153}. ويصفه بأنه كان إماماً في القراءات، بصيراً بالحديث، رأساً في الفقه، تخرّج به خلق في المذهب. ومات في شهر رمضان وله اثنتان وستون سنة {cite:shadharat-dhahab vol. 5 p. 153}.

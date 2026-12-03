@@ -11,8 +11,9 @@ summary:
   id: "Abu Dhu’ayb Khuwaylid ibn Khalid al-Hudhali, sang penyair; ia ikut serta dalam pasukan Abdullah ibn Sa’d ibn Abi Sarh ke Afrika dalam kampanye Utsman, dan ia meninggal di sana. Abdullah ibn al-Zubayr mengurus urusannya hingga ia menguburkannya."
 wings: [people]
 periods: [period/rashidun]
-died: { edtf: "649", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Isfahani, Kitab al-Aghani; Ibn Hajar, al-Isaba" }
+died: { edtf: "649", calendar: gregorian, precision: year, derived: true, note: "al-Zirikli, al-A'lam vol. 2 p. 325: died about 27 AH, about 648 CE (the author's conversion), in Egypt on the way back from Ifriqiya, or in Ifriqiya according to another report. Date-enrichment pass; source: al-Isfahani, Kitab al-Aghani; Ibn Hajar, al-Isaba" }
 relations:
+  - { type: lived_in, target: place/medina, note: "al-Zirikli, al-A'lam vol. 2 p. 325: he settled in Medina.", sources: [source/al-aalam] }
   - { type: died_in, target: place/ifriqiya, note: "Rode in Abdallah ibn Sa'd's army to Ifriqiya in Uthman's raid and died there; Ibn al-Zubayr buried him.", sources: [source/futuh-buldan-maarif-1407, source/encyclopaedia-of-islam-2], confidence: medium }
   - { type: participated_in, target: event/first-raid-on-ifriqiya, role: "الشاعر المتوفى بها", sources: [source/futuh-buldan-maarif-1407] }
 provenance:
@@ -20,5 +21,5 @@ provenance:
   source: "فتوح البلدان ⁦(ط مؤسسة المعارف 1407هـ/1987م)⁩ ص 317"
   generated_by: "Devin (SWE-2 High) from Apple Vision OCR"
   run: lib-futuh-buldan-batch-21
-sources: [source/futuh-buldan-maarif-1407, source/encyclopaedia-of-islam-2]
+sources: [source/futuh-buldan-maarif-1407, source/encyclopaedia-of-islam-2, source/al-aalam]
 status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 High)" }

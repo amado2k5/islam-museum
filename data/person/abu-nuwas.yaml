@@ -24,13 +24,13 @@ provenance:
   model: "SWE-2 Medium"
   run: prose-fill-persons-batch33
 external_ids: { wikidata: "Q5670", viaf: "100164196" }
-sources: [source/muruj-al-dhahab, source/wikidata]
+sources: [source/muruj-al-dhahab, source/wikidata, source/al-aalam]
 importance: 2
 status:
   review: published
   completeness: 3
-born: { edtf: "756", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: EI2; al-Zirikli (al-A'lam) Confirmed on 13 November 2026 against Wikidata Q5670 (P569, a statement with a reference), item revision 2567604143.", sources: [source/wikidata] }
-died: { edtf: "814", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: EI2; al-Zirikli (al-A'lam) Confirmed on 13 November 2026 against Wikidata Q5670 (P570, a statement with a reference), item revision 2567604143.", sources: [source/wikidata] }
+born: { edtf: "756", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: EI2; al-Zirikli (al-A'lam) Confirmed on 13 November 2026 against Wikidata Q5670 (P569, a statement with a reference), item revision 2567604143. al-Zirikli, al-A'lam vol. 2 p. 225, gives 146 AH = 763 CE and notes that the sources disagree (130, 136, 141, 145 or 146 AH). {cite:al-aalam vol. 2 p. 225}", sources: [source/wikidata, source/al-aalam] }
+died: { edtf: "814", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: EI2; al-Zirikli (al-A'lam) Confirmed on 13 November 2026 against Wikidata Q5670 (P570, a statement with a reference), item revision 2567604143. al-Zirikli, al-A'lam vol. 2 p. 225, gives 198 AH = 814 CE and notes reports of 195 and 196 AH. {cite:al-aalam vol. 2 p. 225}", sources: [source/wikidata, source/al-aalam] }
 relations:
   - { type: born_in, target: place/al-ahwaz, note: "Wikidata Q170366 (P19); corroboration recommended.", sources: [source/wikidata], confidence: medium }
   - { type: born_in, target: place/basra, note: "Wikidata Q48195 (P19); corroboration recommended.", sources: [source/wikidata], confidence: medium }

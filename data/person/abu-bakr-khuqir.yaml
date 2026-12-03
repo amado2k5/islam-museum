@@ -17,7 +17,7 @@ summary:
   tr: "1327 Hicri yılında (1282-1349 Hicri) Hanbelilerin müftüsü olan Ebu Bekir Hıker el-Mekki el-Hanbeli, Şerif Hüseyin döneminde hapsedilmiş ve sürgüne gönderilmiş, daha sonra Mescid-i Haram'da ders vermiş ve \"Fasl el-Makal\" adlı eserin yazarıdır."
   id: "Abu Bakr Khawqir al-Makki al-Hanbali, Mufti mazhab Hanbali pada tahun 1327 H (1282–1349 H), dipenjara dan diasingkan pada masa pemerintahan Syarif Hussein, kemudian beliau mengajar di Haram, dan merupakan penulis kitab “Fasl al-Maqal”."
 wings: [people]
-regions: [egypt-nile]
+regions: [arabia]
 periods: [period/modern-era]
 sources: [source/al-aalam, source/wikidata]
 external_ids:
@@ -32,6 +32,9 @@ provenance:
 status:
   review: published
   completeness: 3
-died: { edtf: "1930", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Zirikli, al-A'lam Confirmed on 13 November 2026 against Wikidata Q68169503 (P570, a statement with a reference), item revision 2432193736.", sources: [source/wikidata] }
+born: { edtf: "1865", hijri: "1282", calendar: gregorian, precision: year, derived: true, note: "al-Zirikli, al-A'lam vol. 2 p. 70: 1282 AH = 1865 CE (the author's conversion); born at Mecca. {cite:al-aalam vol. 2 p. 70}", sources: [source/al-aalam] }
+died: { edtf: "1930", hijri: "1349", calendar: gregorian, precision: year, derived: true, note: "al-Zirikli, al-A'lam vol. 2 p. 70: 1349 AH = 1930 CE (the author's conversion); died at Mecca. Date-enrichment pass; source: al-Zirikli, al-A'lam Confirmed on 13 November 2026 against Wikidata Q68169503 (P570, a statement with a reference), item revision 2432193736.", sources: [source/wikidata, source/al-aalam] }
 relations:
-  - { type: lived_in, target: place/mecca, note: "Place association from the person's nisba/name ⁦(المكي)⁩; denotes association, not proven residence.", sources: [source/al-aalam], confidence: low }
+  - { type: born_in, target: place/mecca, note: "al-Zirikli, al-A'lam vol. 2 p. 70: a Meccan by birth, residence and death.", sources: [source/al-aalam], confidence: high }
+  - { type: lived_in, target: place/mecca, note: "al-Zirikli, al-A'lam vol. 2 p. 70: a Meccan by birth, residence and death; he kept a bookshop at Bab al-Salam and taught in the Meccan sanctuary.", sources: [source/al-aalam], confidence: high }
+  - { type: died_in, target: place/mecca, note: "al-Zirikli, al-A'lam vol. 2 p. 70: a Meccan by birth, residence and death.", sources: [source/al-aalam], confidence: high }
