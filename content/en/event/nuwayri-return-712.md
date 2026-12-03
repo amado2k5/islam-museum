@@ -2,10 +2,11 @@
 id: event/nuwayri-return-712
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/nuwayri-return-712.md}
 ---
-## Summary
-Al-Nuwayri left Tripoli in Jumada I 712 (September 1312) and entered Cairo on 20 Rajab/20 November of the same year after a brief stay at Damascus; the circumstances of his departure are obscure. According to his biographers he was then appointed nazir al-diwan of two Nile Delta provinces, al-Dakhaliyya and al-Murtahiyya {cite:encyclopaedia-of-islam-2 vol. 8 p. 158}.
+## Ringkasan
+Al-Nuwayri meninggalkan Tripoli di Jumada I pada tahun 712 (September 1312) dan memasuki Kairo pada 20 Rajab/20 November tahun yang sama setelah tinggal sebentar di Damaskus; keadaan kepergiannya tidak jelas. Menurut biografinya, ia diangkat sebagai Nadhir al-Diwan untuk dua distrik di Delta Nil, Al-Dukhliya dan Al-Martahiyya {cite:encyclopaedia-of-islam-2 vol. 8 p. 158}.
 
-## The end of his administrative service
-He seems to have administered the two provinces' revenues until about 716/1316 while residing at Cairo — making roughly eighteen years (698-716) of service across the three most important diwans: al-khass, al-insha' and al-jaysh {cite:encyclopaedia-of-islam-2 vol. 8 p. 158}.
+## Akhir masa administrasinya
+Ia tampaknya mengelola pendapatan kedua provinsi tersebut hingga sekitar tahun 716/1316 selama tinggal di Kairo—melayani selama sekitar delapan belas tahun (698-716) melalui tiga diwan terpenting: selada, al-insha', dan al-jajh {cite:encyclopaedia-of-islam-2 vol. 8 p. 158}.

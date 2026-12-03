@@ -2,10 +2,11 @@
 id: event/mizzi-ashrafiyya-718
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/mizzi-ashrafiyya-718.md}
 ---
-## Summary
-Al-Mizzi took the shaykhhood of the Dar al-Hadith al-Ashrafiyya in Damascus in 718/1318 after Ibn al-Shirishi {cite:tarikh-islam-dhahabi p. 491}, and it was Ibn Taymiyya who had worked for his appointment {cite:tarikh-islam-dhahabi p. 492}.
+## Ringkasan
+Al-Mizzi menjadi sheikh dari Wangsa Hadis Ashrafiyyah di Damaskus pada tahun 718/1318 setelah Ibn al-Shurayshi {cite:tarikh-islam-dhahabi p. 491}, dan Ibn Taymiyyah adalah orang yang mengangkatnya. {cite:tarikh-islam-dhahabi p. 492}.
 
-## The founder's condition
-The Ashrafiyya is a waqf whose founder stipulated that its shaykh be Ash'ari in creed; al-Mizzi wrote in his own hand that he was an Ash'ari, yet many adversaries doubted his sincerity and suspected him of being corrupted by Ibn Taymiyya {cite:encyclopaedia-of-islam-2 vol. 7 p. 240} {cite:tabaqat-shafiiyya-subki j.10 p. 398}. When harm touched the school Ibn Taymiyya said: 'No one has presided over it since it was built worthier of the founder's condition than he' {cite:durar-kamina-jil-1993 4/458}; al-Mizzi taught there until his death {cite:encyclopaedia-of-islam-2 vol. 7 p. 240}.
+## Status Pendiri
+Al-Ashrafiyyah menghentikan pendirian pendirinya agar sheikhnya dikenal karena agamanya; al-Mizzi menulis dengan tulisan tangannya bahwa ia adalah seorang Syiah, tetapi banyak penentang meragukan ketulusannya dan curiga bahwa ia telah dirusak oleh Ibn Taymiyyah. {cite:encyclopaedia-of-islam-2 vol. 7 p. 240} {cite:tabaqat-shafiiyya-subki j.10 p. 398}. Ketika ia tiba di sekolah, Ibn Taymiyyah berkata: 'Tidak ada yang memimpin sekolah sejak dibangun untuk lebih memahami kondisi pendiri daripada dirinya sendiri {cite:durar-kamina-jil-1993 4/458}; Al-Mizzi belajar di sana hingga wafat. {cite:encyclopaedia-of-islam-2 vol. 7 p. 240}.

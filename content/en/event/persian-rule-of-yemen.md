@@ -2,23 +2,24 @@
 id: event/persian-rule-of-yemen
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/persian-rule-of-yemen.md}
 ---
 
-## Summary
-The liberation of [[place/yemen|Yemen]] from the Abyssinians in 575 CE, under Ma'd Yakrib ibn [[person/sayf-ibn-dhi-yazan|Sayf Dhu Yazan al-Himyari]] with Persian help; then his assassination, and Yemen's transformation into a Persian province until the Islam of its last governor, [[person/badhan|Badhan]], in 638 CE. {cite:mubarakpuri-raheeq p.25} {cite:tafhim-al-quran 4/195-198}
+## Ringkasan
+Pembebasan [[place/yemen|Yaman]] Dari Abyssinia yang dipimpin oleh Ma'ad Yakrab bin [[person/sayf-ibn-dhi-yazan|Saif Dhi Yazan]] Al-Himyari pada tahun 575 M dengan bantuan Persia, kemudian pembunuhannya, dan Yaman menjadi provinsi Persia hingga provinsi terakhirnya memeluk Islam. [[person/badhan|Adhan]] Tahun 638 M {cite:mubarakpuri-raheeq p.25} {cite:tafhim-al-quran 4/195-198}.
 
-## Independence
-After the battle of the Elephant, the Yemenis sought Persian help and resisted the Abyssinians until they drove them out of the land. They gained independence in 575 CE under Ma'd Yakrib ibn Sayf Dhu Yazan al-Himyari, and took him as their king. {cite:mubarakpuri-raheeq p.25}
+## Kemerdekaan
+Setelah Pertempuran Gajah, orang Yaman mencari bantuan dari Persia dan melawan Abyssinia hingga mereka mengusir mereka dari negara itu. Mereka meraih kemerdekaan pada tahun 575 M di bawah kepemimpinan Ma'ad Yakarb bin Saif Dhi Yazan al-Himyari dan menjadikannya raja mereka {cite:mubarakpuri-raheeq p.25}.
 
-## Assassination and the end of the kingship
-Ma'd Yakrib had kept with him a band of Abyssinians who served him and walked in his retinue. They assassinated him one day, and with his death kingship passed out of the house of Dhu Yazan. {cite:mubarakpuri-raheeq p.25}
+## Pembunuhan dan Pantang Kerajaan
+Ia adalah seorang peziarah yang sedang dalam kesulitan; ia meninggalkan sekelompok orang Abyssinia yang melayaninya dan berjalan bersama kavalerinya. Suatu hari, mereka membunuhnya, dan dengan kematiannya, raja terputus dari Wangsa Dhi Yazan. {cite:mubarakpuri-raheeq p.25}.
 
-## Persian rule
-Khosrow appointed a Persian governor over [[place/sanaa|Sana'a]] and made Yemen a Persian province. Persian governors succeeded one another over Yemen until the last of them, [[person/badhan|Badhan]], embraced Islam in 638 CE, and with his Islam Persian sway over the lands of Yemen ended. {cite:mubarakpuri-raheeq p.25} Men of Yemen adhered to Zoroastrianism during the Persian occupation. {cite:mubarakpuri-raheeq p.41}
+## Provinsi Persia
+Khosrow menunjuk Persia sebagai gubernur [[place/sanaa|Sana'a]] Ia menjadikan Yaman sebagai provinsi Persia, dan para gubernur dari bangsa Persia terus saling bergantian di Yaman hingga yang terakhir adalah Badhan, yang memeluk Islam pada tahun 638 M, dan dengan Islamnya, pengaruh Persia atas Yaman berakhir {cite:mubarakpuri-raheeq p.25}. Dan ia mengutuk orang Majus dari Yaman pada masa pendudukan Persia {cite:mubarakpuri-raheeq p.41}.
 
-## Notes for researchers
-The year of Badhan's Islam, "638 CE", is written as the author gives it. The biographical books place his Islam during the Prophet's lifetime, after Khosrow's letter (around 7 AH), so the year needs checking against other sources. It is recorded as it appears.
+## Catatan untuk Peneliti
+Tahun Islam dalam Adhan (638 M) seperti yang ditulis penulis; biografi menyebutkan konversi Nabi pada masa hidup Nabi setelah Kitab Khosrow (sekitar 7 H). Sunnah perlu disesuaikan dan dicatat sesuai kelihatannya.
 
-## For young visitors
-The Yemenis drove out the Abyssinians with Persia's help. Then the king's own guards killed the king, and Persia ruled Yemen until its last governor became Muslim.
+## Untuk pengunjung muda
+Orang-orang Yaman mengusir Abyssinia dengan bantuan Persia, sehingga pengawal raja membunuh raja itu sendiri, dan Persia memerintah Yaman sampai gubernur terakhirnya memeluk Islam.

@@ -2,13 +2,14 @@
 id: event/muezzin-salat-adhan-786
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/muezzin-salat-adhan-786.md}
 ---
 ## Overview
-In Sha'ban 786 AH the muezzins introduced blessing and greeting on the Prophet after the call to prayer. Al-Suyuti says that this was the first innovation of its kind, and that the one who ordered it was the market inspector Najm al-Din al-Tunbadhi. {cite:tarikh-khulafa-minhaj-1434 p. 761}
+Pada Sha'ban tahun 786 H, muezzin memberikan berkat dan salam kepada Nabi setelah panggilan shalat. Al-Suyuti mengatakan ini adalah penemuan pertama sejenisnya, dan yang memesannya adalah inspektur pasar Najm al-Din al-Tanbaddi. {cite:tarikh-khulafa-minhaj-1434 p. 761}
 
-## What the source says
-Al-Suyuti describes the matter as an innovation, that is, something that had not existed before. The data gives no opinion of the scholars on the practice and no place where it happened, and needs an additional source.
+## Apa yang dikatakan sumber
+Ciotti menggambarkannya sebagai inovasi, sesuatu yang sebelumnya tidak ada. Data tidak memberikan pendapat kepada ilmuwan tentang praktik atau di mana terjadinya, dan data membutuhkan sumber tambahan.
 
-## Date
-Sha'ban around 786 AH, with a Gregorian equivalent (around 1384 CE) that is derived. {cite:tarikh-khulafa-minhaj-1434 p. 761}
+## Sejarah
+Sha'ban sekitar tahun 786 H, dengan versi Gregorian (sekitar 1384 M) diturunkan. {cite:tarikh-khulafa-minhaj-1434 p. 761}

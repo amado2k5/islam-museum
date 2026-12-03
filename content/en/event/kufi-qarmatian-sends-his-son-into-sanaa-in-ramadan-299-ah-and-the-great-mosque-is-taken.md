@@ -1,12 +1,13 @@
 ---
-id: "event/kufi-qarmatian-sends-his-son-into-sanaa-in-ramadan-299-ah-and-the-great-mosque-is-taken"
+id: event/kufi-qarmatian-sends-his-son-into-sanaa-in-ramadan-299-ah-and-the-great-mosque-is-taken
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/kufi-qarmatian-sends-his-son-into-sanaa-in-ramadan-299-ah-and-the-great-mosque-is-taken.md}
 ---
 
 ## Overview
-Ibn al-Fadl makes peace with the Kufi and sends the Kufi's son with him. The party enters Sanaa on Monday, nine nights into Ramadan 299 AH, and takes the Great Mosque. The author reports acts there that he condemns, given here only in general terms.
+Ibn al-Fadl berdamai dengan al-Kufi dan mengirim Ibn al-Kufi bersamanya. Kelompok itu memasuki Sana'a pada hari Senin, sembilan malam Ramadan 299 H, dan merebut Masjid Agung. Penulis melaporkan perbuatan para penghukumnya di sana, yang disebutkan di sini hanya secara umum.
 
 ## Detail
-Ibn al-Fadl pulled back from his companion, the Kufi, who could not overpower him in his fort. They wrote to each other, came to terms, and the Kufi sent his son with him. The party entered Sanaa on Monday, nine nights into Ramadan 299 AH, while al-Aqra'i and a few men of Sanaa were in the city. They offered no resistance and took the Great Mosque. The printed edition's note identifies the Kufi as al-Mansur Abu al-Qasim al-Hasan ibn Faraj ibn Hawshab ibn Zadan al-Kufi, who came to Yemen with Ali ibn al-Fadl, and cites al-Qadi al-Nu'man's Iftitah al-Da'wa. This packet has not checked that citation. The sentence about the fort is terse, so the entry gives only what the page says plainly.
+Ibn al-Fadl mundur dari temannya, Al-Kufi, yang tidak mampu mengalahkannya di bentengnya. Mereka saling menyurat, saling berhubung, dan Al-Kufi mengirim putranya bersamanya. Tim memasuki Sana'a pada hari Senin, setelah sembilan malam Ramadan 299 H, saat Al-Aqri dan beberapa orang dari Sana'a berada di Madinah. Mereka tidak melawan dan merebut Masjid Agung. Catatan dalam edisi Kufi cetak menyebutkan bahwa dia adalah Al-Mansur Abu Al-Qasim Al-Hasan ibn Faraj ibn Hawshab ibn Zadan Al-Kufi, yang datang ke Yaman bersama Ali ibn Al-Fadl, dan mengutip kitab Hakim Al-Nu'man "Fattah Al-Da'wah." Paket ini tidak memverifikasi kutipan tersebut. Kalimat tentang benteng itu singkat, sehingga entri hanya menyatakan dengan jelas apa yang tertulis di halaman tersebut.

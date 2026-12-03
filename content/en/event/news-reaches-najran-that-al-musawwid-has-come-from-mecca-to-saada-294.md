@@ -2,11 +2,12 @@
 id: event/news-reaches-najran-that-al-musawwid-has-come-from-mecca-to-saada-294
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/news-reaches-najran-that-al-musawwid-has-come-from-mecca-to-saada-294.md}
 ---
 
 ## Overview
-In Dhu al-Hijja pilgrims from Mecca brought word of Najah, whom the book calls al-Musawwid, and reported that he had reached Sa'da from Mecca. The troublemakers pinned their hopes on his coming.
+Di Dhu al-Hijjah, para peziarah membawa kabar dari Mekah tentang Najah, yang ia sebut Kitab Keadilan, dan memberitahu mereka bahwa ia telah tiba di Sa'ad dari Mekah. Para pembuat onar menaruh harapan pada kedatangannya.
 
 ## Detail
-The book says that in Dhu al-Hijja pilgrims came from Mecca with news of Najah, whom the book calls al-Musawwid, and that he had travelled from Mecca to Sa'da. The editor's footnote says that Najah was the man the Abbasid caliph al-Muktafi had appointed over Yemen, who removed the Al Ya'fur from it; that he first resolved to come in person, and that he later changed his intention. The rising of Banu al-Harith and Ya'am, described below, depends on the hope of his support. The identification of al-Musawwid with Najah rests on the editor's note and is not settled by the text.
+Buku tersebut menyatakan bahwa dalam Dhu al-Hijjah, para peziarah datang dari Mekah membawa kabar tentang Najah, yang disebut al-Masawi, dan bahwa ia melakukan perjalanan dari Mekah ke Saada. Catatan pinggir editor menyatakan bahwa jika ia berhasil, dialah orang yang ditunjuk oleh Khalifah Abbasiyah al-Muqtafi atas Yaman, yang kemudian mengeluarkan al-Ya'fur dari sana; ia awalnya memutuskan untuk datang secara pribadi, lalu kemudian mengubah niatnya. Kebangkitan Banu al-Harith dan al-Ya'am, seperti yang ditunjukkan di bawah, didasarkan pada harapan akan dukungannya. Identifikasi al-Musawidi dengan Najjah didasarkan pada pengamatan editor dan tidak diputuskan dalam teks.

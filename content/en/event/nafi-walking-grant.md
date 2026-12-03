@@ -2,12 +2,13 @@
 id: event/nafi-walking-grant
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/nafi-walking-grant.md}
 ---
-## Summary
-Reports say that [[person/ziyad-ibn-abi-sufyan|Ziyad]] ordered Abd al-Rahman ibn Tabi al-Himyari, who was in charge of his estates, to grant [[person/nafi-ibn-al-harith|Nafi ibn al-Harith al-Thaqafi]] land as far as he could walk. {cite:futuh-buldan-maarif-1407}
+## Ringkasan
+Laporan menunjukkan bahwa [[person/ziyad-ibn-abi-sufyan|Ziad]] Abdul Rahman bin Tabi Al-Himari, yang bertanggung jawab atas propertinya, memerintahkan pemberian properti tersebut [[person/nafi-ibn-al-harith|Nafi bin al-Harith al-Thakafi]] Mendarat sejauh yang bisa dia jalani. {cite:futuh-buldan-maarif-1407}
 
 ## The account
-Nafi walked until his sandal strap broke, and he sat down. Abd al-Rahman said to him: "That is enough." Nafi said: "Had I known, I would have walked on to al-Ubulla." He then asked to be allowed to throw his sandal, and he threw it until it reached the wash-tub. The place is in [[place/basra|Basra]]. {cite:futuh-buldan-maarif-1407}
+Nafi berjalan sampai ikat pinggang sandalnya putus, lalu dia duduk. Abdul Rahman berkata kepadanya: "Sudah cukup." Nafi berkata: "Jika aku tahu, aku akan pergi ke ablula." Kemudian dia meminta izin untuk melempar sandalnya, dan dia melemparkannya sampai mencapai baskom. Tempatnya adalah [[place/basra|Basra]]. {cite:futuh-buldan-maarif-1407}
 
-The data gives no date for this report; it needs an additional source.
+Data tersebut tidak memberikan tanggal untuk laporan ini; sumber tambahan diperlukan.

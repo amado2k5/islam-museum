@@ -2,11 +2,13 @@
 id: event/marriage-to-sawda
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/marriage-to-sawda.md}
 ---
-In Shawwal of the tenth year of the prophethood, about a month after the death of [[person/khadija|Khadija]], the Prophet married Sawda bint Zam'a al-Amiriyya in Mecca. She was the first woman he married after Khadija. {cite:mubarakpuri-raheeq}
+pada Shawwal tahun kesepuluh kenabian, setelah kematian [[person/khadija|Khadija]] Sekitar sebulan kemudian, Nabi menikahi Lady tersebut [[person/sawda-bint-zama|Souda bint Zam'a Al-Amriya]] di Mekah; dia adalah wanita pertama yang dinikahinya setelah kematian Khadijah. {cite:mubarakpuri-raheeq}
 
-Sawda had been among the emigrants to Abyssinia in the second migration, with her husband al-Sakran ibn Amr ibn Abd Shams. When the two returned to Mecca, her husband died. The Prophet contracted marriage with her and gave her a dower of four hundred dirhams, and she took charge of his household and his daughters after their mother's death. {cite:mubarakpuri-raheeq}
+Sawda termasuk di antara para migran ke Abyssinia pada migrasi kedua bersama suaminya, Al-Sukran ibn Amr ibn Abd Shams. Ketika mereka kembali ke Mekah, suaminya meninggal dunia; Nabi menikahinya dan memberinya empat ratus dirham, sehingga dia mengurus rumah tangga dan putri-putrinya setelah ibu mereka meninggal. {cite:mubarakpuri-raheeq}
 
-## In Shawwal of the tenth year (The Sealed Nectar p. 117)
-In this Shawwal the Prophet married [[person/sawda-bint-zama|Sawda bint Zam'a]]. She had embraced Islam long before, and had emigrated in the second migration to Abyssinia with her husband [[person/al-sakran-ibn-amr|al-Sakran ibn Amr]]. Al-Sakran died in the land of Abyssinia or after returning to Mecca. When she had completed her waiting period, the Prophet married her; she was the first woman he married after Khadija. Some years later she gave her turn to Aisha. {cite:mubarakpuri-raheeq p.117}
+
+## Dalam Shawwal tahun kesepuluh (Al-Raheeq Al-Khatum, hlm. 117)
+Nabi menikah pada Shawwal tahun ini [[person/sawda-bint-zama|Souda bint Zam'a]], yang telah lama memeluk Islam dan bermigrasi selama migrasi kedua ke Abyssinia bersama suaminya [[person/al-sakran-ibn-amr|Al-Sukran bin Amr]], sehingga Al-Sadran meninggal di Abyssinia atau setelah kembali ke Mekah. Setelah masa tunggunya selesai, Nabi menikahinya. Dia adalah wanita pertama yang dinikahinya setelah Khadijah, dan gilirannya diberikan kepada Aisha beberapa tahun kemudian. {cite:mubarakpuri-raheeq p.117}.

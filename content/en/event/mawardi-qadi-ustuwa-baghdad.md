@@ -1,12 +1,12 @@
 ---
 id: event/mawardi-qadi-ustuwa-baghdad
 lang: en
-source_lang: fr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/event/mawardi-qadi-ustuwa-baghdad.md}
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/mawardi-qadi-ustuwa-baghdad.md}
 ---
-## Summary
-After completing his studies in Basra and Baghdad, [[person/al-mawardi|al-Mawardi]] became a teacher; the breadth of his knowledge attracted the attention of the authorities, and he was appointed qadi in several cities — including Ustuwa, near [[place/nishapur|Nishapur]] — before holding this position in Baghdad itself {cite:encyclopaedia-of-islam-2 vol. 6 p. 896}.
+## Ringkasan
+Setelah menyelesaikan studinya di Basra dan Baghdad, [[person/al-mawardi|Al-Mufaradi]] Ia menjadi seorang guru; pengetahuan luasnya menarik perhatian otoritas dan ia diangkat menjadi hakim di beberapa kota — termasuk Ostawa yang berdekatan [[place/nishapur|Nishapur]] — Sebelum mengambil posisi ini di Baghdad sendiri {cite:encyclopaedia-of-islam-2 vol. 6 p. 896}.
 
-## Judge's role and service
-Ibn al-Jawzi says about him, in his biography, that he "served as qadi in many places"; he used to say: "I spread the fiqh on four thousand leaves and then summarized it into forty," referring, in the first term, to the Hawi and, in the second, to the Iqna' {cite:muntazam-ibn-al-jawzi j.8 p.199}.
+## Peran dan Pelayanan Hakim
+Ibn al-Jawzi mengatakan dalam otobiografinya bahwa ia "pernah menjadi hakim di banyak tempat"; ia biasa berkata: "Saya menerbitkan yurisprudensi dalam empat ribu halaman lalu merangkumnya menjadi empat puluh halaman," merujuk pada semester pertama pada al-Hawi, dan pada semester kedua pada persuasi {cite:muntazam-ibn-al-jawzi j.8 p.199}.

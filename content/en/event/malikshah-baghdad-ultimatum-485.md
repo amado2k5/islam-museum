@@ -2,13 +2,14 @@
 id: event/malikshah-baghdad-ultimatum-485
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/malikshah-baghdad-ultimatum-485.md}
 ---
 ## Overview
-Al-Suyuti relates that [[person/malikshah|Malikshah]] returned to Baghdad in 485 AH, and sent to the caliph [[person/al-muqtadi-billah|al-Muqtadi]] that he should leave Baghdad to him and go to whatever land he chose. {cite:tarikh-khulafa-minhaj-1434 p.653}
+Al-Suyuti menceritakan bahwa [[person/malikshah|Maliksha]] Ia kembali ke Baghdad pada tahun 485 H dan dikirim ke Khalifah [[person/al-muqtadi-billah|Pengikut]] Dan meninggalkan Baghdad kepadanya dan pergi ke tanah mana pun yang dia pilih. {cite:tarikh-khulafa-minhaj-1434 p.653}
 
-## The respite and the death
-The caliph asked for a respite, then ten days through the sultan's vizier. The sultan fell ill and died. This is counted as a mark of honour for the caliph, according to the account, and it is said that the caliph used to fast and curse Malikshah. {cite:tarikh-khulafa-minhaj-1434 p.653}
+## Istirahat dan kematian
+Khalifah meminta penangguhan, lalu sepuluh hari dari menteri sultan. Sultan jatuh sakit dan meninggal. Ini dianggap sebagai tanda kehormatan bagi khalifah, menurut narator, dan dikatakan bahwa khalifah biasa berpuasa dan mengutuk rajanya. {cite:tarikh-khulafa-minhaj-1434 p.653}
 
-## After his death
-His wife Turkan concealed his death and made the amirs swear allegiance to her son Mahmud, who was five years old. Then his brother Barkiyaruq rose against him. {cite:tarikh-khulafa-minhaj-1434 p.653}
+## Setelah kematiannya
+Istrinya Turkan menyembunyikan kematiannya dan membuat sang pangeran bersumpah setia kepada putranya Mahmud, yang berusia lima tahun. Kemudian saudaranya Berkiyaruk bangkit melawannya. {cite:tarikh-khulafa-minhaj-1434 p.653}
