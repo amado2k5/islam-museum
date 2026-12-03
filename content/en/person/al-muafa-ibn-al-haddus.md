@@ -2,10 +2,11 @@
 id: person/al-muafa-ibn-al-haddus
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-muafa-ibn-al-haddus.md}
 ---
 ## Overview
-Abu Muhammad al-Mu'afa b. Isma'il b. al-Husayn of Mosul, also known as Ibn al-Haddus, the Shafi'i; an imam-jurist, brilliant, fine, righteous, a litterateur — born at Mosul, he read fiqh there under Ibn Muhajir, then the qadi Fakhr al-Din al-Suhrawardi, then al-'Imad Ibn Yunus; he heard, transmitted, gave fatwa, wrote and debated. {cite:shadharat-dhahab p. 143}
+Abu Muhammad al-Ma'afi ibn Ismail ibn al-Husayn dari Mosul, juga dikenal sebagai Ibn al-Haws, al-Shafi'i; seorang imam, ahli hukum, cemerlang, murni, benar, dan sastra — lahir di Mosul, di mana ia belajar hukum di bawah bimbingan Ibn Muhajir, kemudian Qadi Fakhr al-Din al-Suhrawardi, kemudian al-Imad ibn Yunus; ia mendengarkan, menyampaikan, mengeluarkan fatwa, menulis, dan berdebat. {cite:shadharat-dhahab p. 143}
 
-## His works
-Among them: al-Kamil fi'l-fiqh, a long work; Anas al-munqati'in, well known; a tafsir called al-Bayan; and al-Mujiz fi'l-dhikr. He died at Mosul in Sha'ban or Ramadan 630. {cite:shadharat-dhahab p. 143}
+## Karya-karyanya
+Di antaranya: Al-Kamil fi al-Fiqh, yang merupakan karya panjang; Anas al-Munqateen, al-Ma'ruf; tafsir bernama al-Bayan; dan Sayyid al-Jaziz dalam dhikr. Ia meninggal di Mosul pada Sha'ban atau Ramadan 630. {cite:shadharat-dhahab p. 143}

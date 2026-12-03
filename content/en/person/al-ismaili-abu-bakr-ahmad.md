@@ -2,12 +2,16 @@
 id: person/al-ismaili-abu-bakr-ahmad
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-ismaili-abu-bakr-ahmad.md}
 ---
 ## Overview
-Abu Bakr Ahmad ibn Ibrahim ibn Isma'il al-Jurjani, known as al-Isma'ili. A memoriser and hadith scholar from Jurjan, he was raised in his father's care and sought knowledge from the shaykhs of Jurjan. He combined jurisprudence and hadith and the leadership of religion and of the world, and wrote the "Sahih". His son Abu Sa'id and the jurists of Jurjan took from him. {cite:tabaqat-fuqaha-abbas-1981 p.61}
+Abu Bakr Ahmad ibn Ibrahim ibn Ismail al-Jurjani, known as al-Ismaili. He was a memorizer and hadith scholar from Jurjan, raised under his father's care and sought knowledge from the sheikhs of Jurjan. He combined jurisprudence and hadith, religious leadership, and scholarly works, and wrote the "Sahih." His son Abu Sa'id and the jurists of al-Jurjan studied under him. {cite:tabaqat-fuqaha-abbas-1981 p.61}
 
-## What al-Shirazi relates
-Al-Qadi Abu al-Tayyib al-Tabari, al-Shirazi's teacher, said: "I entered Jurjan intending to see him, but he was alive and died before I met him." Al-Shirazi gives his death as "a little over seventy-three hundred", that is about 370 AH. {cite:tabaqat-fuqaha-abbas-1981 p.61}
+## What Shirazi narrates
+Judge Abu al-Tayyib al-Tabari, al-Shirazi's teacher, said: "I entered Gorgan intending to see him, but he was alive and died before I met him." Al-Shirazi gives his death as "a little over three hundred and seventy," that is, around the year 370 AH. {cite:tabaqat-fuqaha-abbas-1981 p.61}
 
-The encyclopaedia gives his birth as 277 AH (890 CE) and his death as 371 AH (981 CE). {cite:mawsuat-a3lam-ulama-adaba p.665}
+The encyclopedia mentions that he was born in 277 AH (890 AD) and died in 371 AH (981 AD). {cite:mawsuat-a3lam-ulama-adaba p.665}
+
+## In the Encyclopedia of Islamic Content
+The card mentions that he is Abu Bakr Ahmad ibn Ibrahim al-Ismaili al-Jurjani, born in 297 AH, a hadith scholar and memorizer known for his chivalry and generosity, combining jurisprudence, hadith, and leadership of religion and the world. Among his works is a dictionary of the names of his teachers. {cite:islamenc 108/10317}.

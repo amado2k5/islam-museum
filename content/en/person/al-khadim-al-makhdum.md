@@ -2,12 +2,12 @@
 id: person/al-khadim-al-makhdum
 lang: en
 source_lang: ar
-translators: ["Claude Code, claude-fable-5-2, translation"]
-status: { review: draft }
-provenance: { generated_by: "Claude Code", model: claude-fable-5-2, run: microsd-books-b66, source: "حلية الأولياء (دار الكتب العلمية 1988) 10/152-153" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-khadim-al-makhdum.md}
 ---
 ## Summary
-al-Khadim al-Makhdum is an epithet, meaning the servant who is served; the notice does not give his name. [[person/abu-nuaym-al-asbahani-ahmad|Abu Nu'aym]] gives him a notice in the tenth volume of [[work/hilyat-al-awliya|Hilyat al-Awliya]], printed number 517, sequence 518, on pages 152 and 153. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/152} {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/153}
+The servant servant, a title for those whose name is not mentioned. Translated as [[person/abu-nuaym-al-asbahani-ahmad|Abu Naeem]] In the tenth part of "[[work/hilyat-al-awliya|The ornament of the saints]]» (Printed biography 517) on pages 152 and 153, sequence 518. Al-Khabar is a title without a name, so no name is attributed to it in this record. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/152} {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/153}
 
 ## The young man who copied the notebook
-Adam ibn Abi Iyas relates that a young man who wrote from him took a notebook to copy it. He copied it, and Adam suspected him of wrongdoing; then the young man came back in tattered clothes. Adam was gentle with him and offered him dirhams, which he refused, and though Adam pressed, he would not take them. He took Adam by the hand, led him to the sea, drew a cup from his sleeve, scooped sea water, and said: drink. Adam drank, and it was sweeter than honey. He said: one who serves One of such power, what does he do with your dirhams? Then he went out of sight and was not seen again. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/152} {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/153}
+Adam ibn Abi Iyas narrates that a young man was writing about him, so he took a notebook from him to copy it, and he copied it, thinking badly of it. Then he brought it with tattered clothes on it, was gentle, and ordered dirhams for him, but he did not accept them, so he tried hard but did not. Then he took it by the hand and took it to the sea, then took a cup from his sleeve, sipped seawater, and said: Drink. He drank, and it was sweeter than honey. Then he said: Whoever is in service of this ability, what can he do with your dirhams? Then he disappeared from him and did not see him. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/152} {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/153}

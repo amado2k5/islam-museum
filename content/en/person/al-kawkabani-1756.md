@@ -2,9 +2,10 @@
 id: person/al-kawkabani-1756
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-kawkabani-1756.md}
 ---
-## Overview
-Ibrahim ibn Abd al-Qadir ibn Ahmad al-Kawkabani, whose lineage joins the Mahdi Ahmad ibn Yahya al-Hasani, was a Zaydi jurist; his origin was Kawkaban in Yemen, and he was born and died at San'a in 1223 AH (1808 CE). {cite:al-aalam v.1 p.47}
+## Summary
+Ibrahim bin Abdul Qadir bin Ahmad Al-Kawkbani, whose lineage traces back to Al-Mahdi Ahmad bin Yahya Al-Hasani: a Zaydi jurist originally from Kawkaban in Yemen, born and died in Sana'a in 1223 AH (1808 AD). {cite:al-aalam v.1 p.47}
 
-He wrote tender verse and composed juristic books and treatises, among them Kashf al-Mahjub on the validity of pilgrimage with usurped money, Inbah al-Anbah on divorce conditioned on “in sha' Allah,” and al-Tanbih on the duty of removing the Jews from the Arabian Peninsula. {cite:al-aalam v.1 p.47}
+He composed delicate poetry and authored books and jurisprudential treatises, including 'Unveiling the Veiled on the Validity of Hajj with Usurped Wealth,' 'Inbah al-Anbah fi al-Rukmat al-Talaq al-Mu'allaq bi Insha'Allah,' and 'Al-Tanbih 'ala Wajib min Ajwab min Hajj from the Arabian Peninsula.' {cite:al-aalam v.1 p.47}

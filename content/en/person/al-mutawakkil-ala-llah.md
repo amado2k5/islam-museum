@@ -2,26 +2,27 @@
 id: person/al-mutawakkil-ala-llah
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-mutawakkil-ala-llah.md}
 ---
-## Overview
-Al-Mutawakkil ala Allah Abu Abd Allah Muhammad ibn al-Mu'tadid, the sixth caliph of Cairo, who ruled between 763 and 808 AH. Al-Suyuti calls him the father of the caliphs of his age. {cite:tarikh-khulafa-minhaj-1434 p. 757-762}
+## Ringkasan
+Al-Mutawakkil 'ala Allah Abu Abdullah Muhammad ibn al-Mu'tadid, khalifah keenam Kairo, memerintah antara tahun 763 dan 808 H. Al-Suyuti menyebutnya sebagai bapak para khalifah pada zamannya. {cite:tarikh-khulafa-minhaj-1434 p. 757-762}
 
-## His caliphate
-He was given the caliphate by an appointment from his father [[person/al-mutadid-billah-cairo|al-Mu'tadid]] in Jumada 763 AH, and his days lasted forty-five years, with deposition and imprisonment in between. {cite:tarikh-khulafa-minhaj-1434 p. 757-762}
+## Khalifahnya
+Penerus kekhalifahan berdasarkan perjanjian ayahnya [[person/al-mutadid-billah-cairo|Al-Mu'tadid]] Pada Jumada 763 H, hari-harinya berlangsung selama empat puluh lima tahun, di mana ia digulingkan dan dipenjara. {cite:tarikh-khulafa-minhaj-1434 p. 757-762}
 
-Atabeg Aynbak al-Badri deposed him for fifteen days in 779 AH and set up Zakariya [[person/al-mustasim-zakariya-cairo|al-Musta'sim]], then he returned. Barquq deposed him in 785 AH and imprisoned him in the citadel of the mountain, then regretted it, brought him out and restored him. He refused when the amirs wanted to make him sultan when they turned against al-Ashraf Sha'ban. {cite:tarikh-khulafa-minhaj-1434 p. 757-762}
+Atabeg Ainbek al-Badri menggulingkannya pada tahun 779 H selama lima belas hari, dan mengangkat Zakariya [[person/al-mustasim-zakariya-cairo|Al-Musta'sim]], lalu kembali. Ia menggulingkannya pada tahun 785 H dan memenjarakannya di Benteng Gunung, lalu menyesalinya dan mengusirnya serta membawanya kembali. Ia menolak ketika para pangeran ingin memperkuatnya ketika mereka memberontak melawan Al-Ashraf Sha'ban. {cite:tarikh-khulafa-minhaj-1434 p. 757-762}
 
-## His offspring
-Al-Suyuti says that about a hundred children were born to him, living and stillborn, and that five of them became caliphs: al-Musta'in al-Abbas, al-Mu'tadid Dawud, al-Mustakfi Sulayman, al-Qa'im Hamza, and al-Mustanjid Yusuf. He says that all the Abbasids alive in his age were of his offspring. {cite:tarikh-khulafa-minhaj-1434 p. 757-762}
+## Keturunannya
+Al-Suyuti menyebutkan bahwa ia memiliki sekitar seratus anak, baik yang baru lahir maupun yang sudah melahirkan, dan lima di antaranya menjadi khalifah: Al-Musta'in al-Abbas, al-Mu'tadid Dawud, al-Mustakfi Sulayman, al-Qa'im Hamza, dan al-Mustanjid Yusuf. Ia mengatakan bahwa semua Abbasiyah yang hadir pada zamannya adalah keturunan. {cite:tarikh-khulafa-minhaj-1434 p. 757-762}
 
-## His death
-He died on the night of Tuesday, the twenty-eighth of Rajab 808 AH. {cite:tarikh-khulafa-minhaj-1434 p. 757-762}
+## Kematiannya
+Ia meninggal pada malam Selasa, tanggal dua puluh delapan Rajab, 808 H. {cite:tarikh-khulafa-minhaj-1434 p. 757-762}
 
-## Al-Mas'udi's report
-Al-Mas'udi attributes to al-Mutawakkil (the Abbasid) that he departed from the doctrines of al-Ma'mun, al-Mu'tasim and al-Wathiq, forbade disputation, ordered imitation, and made the transmission of hadith public. {cite:muruj-al-dhahab p. 672-673}
+## Al-Mas'udi Novel
+Al-Mas'udi mengaitkan kepada Al-Mutawakkil (Al-Abbasi) bahwa ia menentang kepercayaan Al-Ma'mun, Al-Mu'tasim, dan Al-Wathiq, melarang debat, memerintahkan peniruan, dan mengungkapkan transmisi hadis. {cite:muruj-al-dhahab p. 672-673}
 
-The page also has a report of his craving for a cooking-pot in which a dish of sikbaj would be cooked. {cite:muruj-al-dhahab p. 485-486}
+Halaman tersebut memuat berita tentang keinginannya untuk memasak panci asin tempat ia memasak skabaj. {cite:muruj-al-dhahab p. 485-486}
 
-## Note on the data
-The two reports of al-Mas'udi most probably concern the Abbasid al-Mutawakkil (d. 247 AH), not the caliph of Cairo. This needs an additional source.
+## Catatan tentang data
+Laporan al-Mas'udi kemungkinan besar merujuk pada al-Mutawakkil I al-Abbasiyah (wafat 247 H), bukan Khalifah Kairo. Butuh sumber tambahan.

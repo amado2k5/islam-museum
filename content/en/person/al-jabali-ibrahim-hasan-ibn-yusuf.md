@@ -2,9 +2,10 @@
 id: person/al-jabali-ibrahim-hasan-ibn-yusuf
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-jabali-ibrahim-hasan-ibn-yusuf.md}
 ---
-## Overview
-Ibrahim ibn Hasan ibn Yusuf al-Jabali, one of the scholars and writers of al-Azhar. He was born in al-Rahmaniyya in the Shibrakhit district of al-Buhayra in 1295 AH (1878 CE), and died in 1370 AH (1951 CE). {cite:mawsuat-a3lam-ulama-adaba p.79}
+## Summary
+Ibrahim bin Hassan bin Yusuf Al-Jabali was one of the scholars and writers of Al-Azhar. He was born in Al-Rahmaniyah in the Shubrakhit center in Beheira in 1295 AH (1878 AD), and died in 1370 AH (1951 AD). {cite:mawsuat-a3lam-ulama-adaba p.79}
 
-The data do not record his works, which needs an additional source.
+The data does not mention his writings, which requires an additional source.

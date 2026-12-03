@@ -2,15 +2,16 @@
 id: person/al-mufawwid
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-mufawwid.md}
 ---
 ## Overview
-Ja'far al-Mufawwid ila Allah ibn [[person/al-mutamid|al-Mu'tamid]], the heir apparent of his father. {cite:tarikh-khulafa-minhaj-1434 p. 564-565,569}
+Jaafar utusan Allah bin [[person/al-mutamid|terakreditasi]], yang tampaknya menjadi pewaris ayahnya. {cite:tarikh-khulafa-minhaj-1434 p. 564-565,569}
 
-## The heirship and its loss
-His father made him his heir apparent, gave him Egypt and the Maghrib, and titled him al-Mufawwid ila Allah. Then in 279 AH he deposed him in a public session, and gave the allegiance to Abu al-Abbas ibn al-Muwaffaq, who was titled [[person/al-mutadid|al-Mu'tadid]]. {cite:tarikh-khulafa-minhaj-1434 p. 564-565,569}
+## Keturunan dan kehilangannya
+Ayahnya menjadikannya ahli waris yang jelas, memberinya Mesir dan Barat, serta memberinya gelar Al-Mafawwi, Dewa Tuhan. Kemudian, pada tahun 279 H, ia menggulingkannya dalam sebuah sidang umum dan bersumpah setia kepada Abu al-Abbas ibn al-Muwaffaq, yang memegang gelar tersebut [[person/al-mutadid|agresor]]. {cite:tarikh-khulafa-minhaj-1434 p. 564-565,569}
 
-According to al-Mas'udi, his father installed him as successor when he camped with al-Qa'im for the war with Ya'qub al-Saffar. Then Isma'il ibn Bulbul brought him with al-Mu'tadid to Baghdad in a litter, and al-Mu'tadid deposed him when he took his father's place. {cite:muruj-al-dhahab p. 594-595}
+Menurut Al-Mas'udi, ayahnya mengangkatnya sebagai khalifah ketika dia berkemah bersama al-Qa'im untuk melawan Ya'qub al-Saffar. Kemudian Ismail ibn Bulbul membawanya bersama Al-Mu'taad ke Baghdad dengan seekor kucing, dan Al-Mu'tad menggulingkannya ketika dia menggantikan ayahnya. {cite:muruj-al-dhahab p. 594-595}
 
-## Notes for researchers
-- The two accounts are close; the data do not record his birth or death years.
+## Catatan untuk Peneliti
+- Kedua catatan tersebut dekat; data tidak mencatat tahun kelahiran atau kematiannya.

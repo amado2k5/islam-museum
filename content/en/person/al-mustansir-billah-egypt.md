@@ -2,15 +2,16 @@
 id: person/al-mustansir-billah-egypt
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-mustansir-billah-egypt.md}
 ---
 ## Overview
-Al-Mustansir billah II, Abu al-Qasim Ahmad ibn al-Zahir, the first of the Abbasid caliphs in Egypt. {cite:tarikh-khulafa-minhaj-1434 p.723-724}
+Al-Mustansir Billah II, Abu al-Qasim Ahmad ibn al-Zahir, khalifah Abbasiyah pertama di Mesir. {cite:tarikh-khulafa-minhaj-1434 p.723-724}
 
-## The allegiance in Cairo
-He had been imprisoned in Baghdad, and was freed when the Tatars took it. He fled to the Arabs of Iraq. He then came to Baybars, who gave him the allegiance on the thirteenth of Rajab 659 AH, after the caliphate had been vacant for three and a half years. {cite:tarikh-khulafa-minhaj-1434 p.723-724}
+## Loyalitas di Kairo
+Ia pernah dipenjara di Baghdad dan dibebaskan ketika Tatar merebutnya. Ia melarikan diri ke Arab Irak. Kemudian ia datang ke Baybars, yang ia berikan kesetiaan pada tanggal ketiga belas Rajab 659 H, setelah kekhalifahan kosong selama tiga setengah tahun. {cite:tarikh-khulafa-minhaj-1434 p.723-724}
 
-## Setting out for Iraq
-He decided to head to Iraq, and the sultan equipped him with a million dinars and sixty thousand dirhams. He took al-Hadhitha and Hit, then met the Tatars. {cite:tarikh-khulafa-minhaj-1434 p.723-724}
+## Keberangkatan menuju Irak
+Ia memutuskan untuk pergi ke Irak, dan Sultan menambah jumlah itu dengan satu juta dinar dan enam puluh ribu dirham. Ia merebut kota Haditha dan Bahaba, lalu bertemu dengan bangsa Tatar. {cite:tarikh-khulafa-minhaj-1434 p.723-724}
 
-He was lost in the battle on the third of Muharram 660 AH. It was said that he was killed, and it was said that he survived and fled. {cite:tarikh-khulafa-minhaj-1434 p.723-724}
+Ia tewas dalam Pertempuran Ketiga Muharram 660 H. Dikatakan ia tewas, dan yang lain mengatakan ia selamat dan melarikan diri. {cite:tarikh-khulafa-minhaj-1434 p.723-724}
