@@ -2,12 +2,13 @@
 id: person/shah-shuja-muzaffari
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/shah-shuja-muzaffari.md}
 ---
 ## Overview
-Shah Shuja ibn Muhammad ibn al-Muzaffar, the best known of the Muzaffarid rulers, lord of Shiraz and Kerman {cite:tarikh-ibn-khaldun-ibar}.
+Shah Shuja bin Muhammad bin Al-Muzaffar, penguasa paling terkenal Muzaffar dan penguasa Shiraz serta Kerman. {cite:tarikh-ibn-khaldun-ibar}.
 
-## His rule
-In the year 760 AH his brother Mahmud, together with Shah Wali, seized power from him and blinded him; then he took the throne {cite:tarikh-ibn-khaldun-ibar}. His days were the golden age of Shiraz in building, learning and poetry, and scholars, poets and craftsmen gathered there.
+## Kebijaksanaan
+Pada tahun 760 H, saudaranya Mahmud, bersama seorang raja yang juga penguasa, merebut kekuasaan dan membutakannya; kemudian ia naik takhta {cite:tarikh-ibn-khaldun-ibar}. Hari-harinya adalah masa keemasan Shiraz dalam membangun, belajar, dan puisi, di mana para cendekiawan, penyair, dan pengrajin berkumpul.
 
-He died in the year 787 AH. His son Zayn al-Abidin then made himself independent in Isfahan, and in Shiraz and Fars he was succeeded by Mansur, the nephew of Shah Wali {cite:tarikh-ibn-khaldun-ibar}.
+Ia meninggal pada tahun 787 H. Kemudian putranya Zain al-Abidin mendeklarasikan kemerdekaan di Isfahan, Shiraz, dan Persia, menggantikannya dengan Mansur, keponakan Shah Wali. {cite:tarikh-ibn-khaldun-ibar}.

@@ -2,43 +2,44 @@
 id: person/soraya-tarzi
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/soraya-tarzi.md}
 ---
-## Summary
-Soraya Tarzi (24 November 1899 – 20 April 1968) was Queen of Afghanistan as the wife of King Amanullah Khan, and as Queen she became one of the most influential women in the world at the time. She played a major part in the modernisation reforms of Amanullah Khan, particularly regarding the emancipation of women. {cite:wikipedia-soraya-tarzi-en}
+## Ringkasan
+Thuraya Tarzi (24 November 1899 – 20 April 1968) adalah Ratu Afghanistan, istri Raja Amanullah Khan, dan menjadi salah satu perempuan paling berpengaruh di dunia pada masanya. Ia memainkan peran besar dalam reformasi modernisasi Amanullah Khan, terutama yang berkaitan dengan pembebasan perempuan. {cite:wikipedia-soraya-tarzi-en} {cite:wikipedia-soraya-tarzi-ar}
 
-## Early life and family background
-Soraya Tarzi was born in Damascus, Syria, then part of the Ottoman Empire, the daughter of the Afghan political figure Sardar Mahmud Beg Tarzi and granddaughter of Sardar Ghulam Muhammad Tarzi; she belonged to the Mohammadzai Pashtun tribe, a sub-tribe of the Barakzai dynasty. The English article's body text dates her birth to 24 November 1899, while its lead and infobox give 1897; the Arabic article and Wikidata give 1899, which this museum follows, marking the date debated in the data note. {cite:wikipedia-soraya-tarzi-en} {cite:wikipedia-soraya-tarzi-ar} {cite:wikidata-soraya-tarzi}
+## Masa kecil dan keluarganya
+Thuraya Tarzi lahir di Damaskus, Suriah, dan saat itu merupakan bagian dari Kekaisaran Ottoman. Dia adalah putri dari politikus Afghanistan Sardar Mahmood Bek Tarzi dan cucu Sardar Ghulam Muhammad Tarzi, serta berasal dari suku Mohammadzai Pashtun, cabang keluarga Barakzai. Teks bahasa Inggris artikel ini mencatat kelahirannya pada 24 November 1899, sementara pengantar dan infobox menyebutkan 1897; artikel Arab dan Wikidata mencatat 1899, yang diikuti museum ini dengan sejarah sebagai catatan kaki yang diperdebatkan. {cite:wikipedia-soraya-tarzi-en} {cite:wikipedia-soraya-tarzi-ar} {cite:wikidata-soraya-tarzi}
 
-She studied in Syria, learning Western and modern values, and her mother was the Syrian feminist Asma Rasmiya, daughter of Sheikh Muhammad Saleh al-Fattal of Aleppo, muezzin of the Umayyad Mosque. {cite:wikipedia-soraya-tarzi-en}
+Dia belajar di Suriah dan mempelajari nilai-nilai Barat dan modern. Ibunya adalah seorang feminis Suriah bernama Asma Rasmi, putri Sheikh Muhammad Saleh Al-Fattal Al-Halabi, muezzin Masjid Umayyah. {cite:wikipedia-soraya-tarzi-en}
 
-## Marriage
-After the Tarzi family returned to Afghanistan and was received at court, Soraya met Prince Amanullah, a sympathiser of her father's liberal ideas, and they married on 30 August 1913 at Qawm-i-Bagh Palace in Kabul. {cite:wikipedia-soraya-tarzi-en}
+## Pernikahannya
+Setelah keluarga Tarzi kembali ke Afghanistan dan disambut di istana, Thuraya bertemu Pangeran Amanullah, yang bersimpati dengan gagasan libertarian ayahnya, dan mereka menikah pada 30 Agustus 1913 di Istana Qumbagh di Kabul. {cite:wikipedia-soraya-tarzi-en}
 
-She was the future king's only wife, which broke centuries of tradition, and both of them actively denounced polygamy; when Amanullah succeeded to the throne he dissolved the royal harem and freed its enslaved women. {cite:wikipedia-soraya-tarzi-en}
+Dia adalah satu-satunya istri calon raja, melanggar tradisi berabad-abad, dan keduanya secara terbuka mengutuk poligami; ketika Aman naik tahta, dia membubarkan harem kerajaan dan membebaskan wanita budaknya. {cite:wikipedia-soraya-tarzi-en}
 
-## Queen of Afghanistan
-When Amanullah was enthroned as King in June 1926, Soraya was enthroned alongside him, and she was the first Muslim consort who appeared in public together with her husband, something unheard of at the time; she took part in hunting parties and in some Cabinet meetings. {cite:wikipedia-soraya-tarzi-en}
+## Ratu Afghanistan
+Ketika Amanullah dinobatkan sebagai raja pada Juni 1926, Thuraya dinobatkan bersamanya dan menjadi wanita bangsawan Muslim pertama yang tampil secara terbuka bersama suaminya, sesuatu yang belum pernah terjadi pada saat itu; ia ikut serta dalam perjalanan berburu dan beberapa rapat kabinet. {cite:wikipedia-soraya-tarzi-en}
 
-The emancipation of women was part of Amanullah's reform policy, and the women of the royal family, particularly his wife and sisters, acted as the role models of this change. In 1921 she founded and contributed to the first magazine for women, Ishadul Naswan (Guidance for Women), and the first women's organisation, Anjuman-i Himayat-i-Niswan, and she opened the first primary school for girls in Kabul, the Masturat School, in 1921, as well as the first hospital for women in 1924. {cite:wikipedia-soraya-tarzi-en}
+Pembebasan perempuan merupakan bagian dari kebijakan reformasi Amanullah, dan perempuan keluarga kerajaan, terutama istri serta saudara perempuannya, berperan sebagai panutan dalam perubahan ini. Pada tahun 1921, ia mendirikan dan berkontribusi pada majalah perempuan pertama, 'Irshad Al-Niswan,' dan organisasi perempuan pertama, 'Anjmen for the Protection of Women,' membuka sekolah dasar putri pertama di Kabul, Maswarat School pada tahun 1921, dan rumah sakit perempuan pertama pada tahun 1924. {cite:wikipedia-soraya-tarzi-en}
 
-In a public speech in 1926 she argued that women should take their part in serving the nation as women did in the early years of Islam, and that this required acquiring knowledge. She sent fifteen young women, graduates of her Masturat school, to Turkey for higher education in 1928. {cite:wikipedia-soraya-tarzi-en}
+Dalam pidato publik tahun 1926, ia mengatakan bahwa perempuan harus mengambil peran mereka dalam melayani bangsa seperti perempuan pada tahun-tahun awal Islam, dan hal ini membutuhkan pencarian pengetahuan. Lima belas lulusan muda dari sekolahnya dikirim ke Turki untuk pendidikan tinggi pada tahun 1928. {cite:wikipedia-soraya-tarzi-en}
 
-She shared her view that purdah, the seclusion and veiling of women, was an un-Islamic Abbasid-era innovation, and in August 1928 she publicly removed her veil during a speech at the Loya Jirgah; conservative objection to the unveiling of women then began to mobilise public opinion against the reforms. {cite:wikipedia-soraya-tarzi-en}
+Ia menyatakan pendapatnya bahwa burqa, yang berarti isolasi dan penutupan kerudung bagi perempuan, adalah inovasi non-Islam Abbasiyah, dan pada Agustus 1928, ia secara terbuka melepas hijab saat pidato di Loya Jirga; keberatan konservatif terhadap wanita membuka kerudung mulai menggalang opini publik menentang reformasi tersebut. {cite:wikipedia-soraya-tarzi-en}
 
-## European tour and exile
-In 1927–1928 Soraya and her husband visited Europe, meeting among others Pope Pius XI and receiving honorary degrees from Oxford University in 1928. {cite:wikipedia-soraya-tarzi-en}
+## Tur Eropa dan Pengasingan
+Thuraya dan suaminya mengunjungi Eropa pada tahun 1927-1928, di mana mereka bertemu, antara lain, Paus Pius XI, dan menerima gelar kehormatan dari Universitas Oxford pada tahun 1928. {cite:wikipedia-soraya-tarzi-en}
 
-In 1929 the King abdicated to prevent a civil war and went into exile; the family fled first to India and then lived in exile in Rome, invited there by Italy. Not much is known about their life in exile; the New York Times reported that the royal couple had converted to Catholicism, but this was later found to be false. {cite:wikipedia-soraya-tarzi-en}
+Pada tahun 1929, raja turun tahta untuk menghindari perang saudara dan pengasingan; keluarga itu pertama kali melarikan diri ke India dan kemudian hidup dalam pengasingan di Roma atas undangan Italia. Sedikit yang diketahui tentang kehidupan mereka di pengasingan; The New York Times melaporkan bahwa pasangan kerajaan itu berpindah ke Katolik, namun kemudian terbukti bahwa itu salah. {cite:wikipedia-soraya-tarzi-en}
 
-## Death and legacy
-Soraya Tarzi died on 20 April 1968 in Rome. Her funeral was escorted by an Italian military team to the Rome airport, and in Afghanistan a solemn state funeral was held; she is buried in the family mausoleum at Jalalabad, next to her husband the King, who had died eight years earlier. {cite:wikipedia-soraya-tarzi-en}
+## Kematian dan dampaknya
+Thuraya Tarzi meninggal dunia pada 20 April 1968 di Roma. Tim militer Italia mendampingi pemakamannya ke bandara Roma, dan pemakaman resmi resmi diadakan untuknya di Afghanistan; ia dimakamkan di mausoleum keluarga di Jalalabad, bersama suaminya, sang raja, yang telah meninggal delapan tahun sebelumnya. {cite:wikipedia-soraya-tarzi-en}
 
-In 2019 Time chose her as its woman of the year for 1927, in a series of covers celebrating women of the year from 1920. {cite:wikipedia-soraya-tarzi-en}
+Pada tahun 2019, majalah Time menobatkannya sebagai Wanita Tahun 1927, sebagai bagian dari serangkaian sampul yang merayakan perempuan tahun sejak 1920. {cite:wikipedia-soraya-tarzi-en}
 
-## Faith record
-Every source gives her religion generically: the article's text calls her the first Muslim consort to appear in public with her husband, its infobox gives Islam, and Wikidata's religion value is Islam; no source names a school, so under the museum's two-source rule the record stays unknown, as the data note explains. {cite:wikipedia-soraya-tarzi-en} {cite:wikidata-soraya-tarzi}
+## Register Keyakinan
+Semua sumber umumnya menyebutkan agamanya: teks artikel menyebutnya sebagai wanita Muslim pertama yang tampil secara terbuka bersama suaminya, memberikan kotak informasi "Islam," dan nilai Wikidata untuk agama tersebut adalah "Islam"; tidak ada sumber yang menyebutkan sekte, sehingga catatan tetap "tidak diketahui" menurut basis data sumber museum, seperti yang ditunjukkan oleh catatan kaki data. {cite:wikipedia-soraya-tarzi-en} {cite:wikidata-soraya-tarzi}
 
-## Sources
-- The defined source entities cited above, recorded in `data/source/`.
-- Revisions of this article must be dated, and must name the source that changed each fact.
+## Referensi
+- Entitas sumber yang disebutkan di atas, terdaftar di `data/source/`.
+- Revisi artikel ini harus diberi tanggal dan menyebutkan sumber yang mengubah setiap insiden.

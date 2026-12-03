@@ -2,10 +2,11 @@
 id: person/shaylama-ibn-sahl
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/shaylama-ibn-sahl.md}
 ---
-## Summary
-Ali ibn al-Husayn ibn Sahl, known as Shaylama. He was with the leader of the Zanj until the last of his days, then joined Abu Ahmad al-Muwaffaq under a pledge of safe-conduct. It was reported to al-Muʿtadid that he was calling people to a man whose name had not been identified, and that he had corrupted a group of people. Al-Muʿtadid seized him and interrogated him, but he did not confess. When he was asked about the man to whom he was calling, he said: "Were he under my foot, I would not lift my foot from him." He was killed and crucified on the seventh day of Muharram in the year 280 AH. {cite:muntazam-ibn-al-jawzi p. 141-142}
+## Ringkasan
+Ali ibn al-Husayn ibn al-Sahl, dikenal sebagai Shaylama. Ia bersama pemimpin Zanj hingga akhir hayatnya, lalu bergabung dengan Abu Ahmad al-Mu'athir di bawah pengawasan petugas lalu lintas. Dilaporkan kepada kontraktor bahwa ia memanggil orang-orang kepada seorang pria yang namanya tidak diungkapkan dan bahwa ia telah merusak sekelompok orang. Pelaku menangkapnya dan menginterogasinya, tetapi ia tidak mengaku. Ketika ditanya tentang pria yang ia panggil, ia berkata: "Jika ia berada di bawah kakiku, aku tidak akan mengangkat kakiku darinya." Ia dibunuh dan disalibkan pada hari ketujuh Muharram tahun 280 H. {cite:muntazam-ibn-al-jawzi p. 141-142}
 
 ## The scene
-His words "Were he under my foot, I would not lift my foot from him" became a well-known saying of loyalty: a man who went out from the Zanj camp to the safe-conduct of al-Muwaffaq, then refused to point to the one who had trusted him, and gave his life as the price of keeping the secret. {cite:muntazam-ibn-al-jawzi p. 141-142}
+Kata-katanya, "Jika dia berada di bawah kakiku, aku tidak akan pernah mengangkat kakiku darinya" menjadi pepatah terkenal tentang kesetiaan: seorang pria yang meninggalkan kamp Zanj demi perjalanan aman menuju rekonsiliasi, lalu menolak menunjuk siapa yang dia percayai, mengorbankan nyawanya sebagai harga menyimpan rahasia. {cite:muntazam-ibn-al-jawzi p. 141-142}

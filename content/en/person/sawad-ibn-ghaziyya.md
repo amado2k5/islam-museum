@@ -2,13 +2,14 @@
 id: person/sawad-ibn-ghaziyya
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/sawad-ibn-ghaziyya.md}
 ---
 
-## Summary
-Sawad ibn Ghaziyya al-Ansari, a Companion of the people of [[event/battle-of-badr|Badr]], hero of the "stick" scene — among the gems of faith the book relates {cite:mubarakpuri-raheeq p. 215}.
+## Ringkasan
+Suwad bin Ghaziyyah Al-Ansari, salah satu sahabat Shaab [[event/battle-of-badr|Badr]], pahlawan adegan "tongkat" — di antara permata iman yang dinarasikan oleh buku {cite:mubarakpuri-raheeq p. 215}.
 
-## The story of the stick
-While the Prophet was straightening the ranks before the armies met, a qadah — a stick — in his hand, he saw Sawad standing ahead of the line and said: "stand level, Sawad", jabbing him in the belly with the stick. Sawad said: you have hurt me, Messenger of God, and God sent you with truth and justice — so give me retaliation {cite:mubarakpuri-raheeq p. 215}.
+## Kisah Tongkat
+Saat Nabi sedang merapikan barisan sebelum pasukan berkumpul, memegang tongkat di tangan, ia melihat Sawad berdiri di depan barisan dan berkata, "Berdirilah di posisi, wahai Sawad," lalu menusuk perutnya dengan tongkat. Al-Sawad berkata: Engkau telah menyakitiku, wahai Rasulullah, dan Allah telah mengutus engkau dengan kebenaran dan keadilan — maka jawablah aku {cite:mubarakpuri-raheeq p. 215}.
 
-The Prophet bared his belly and said: "retaliate" — and Sawad embraced him and kissed his belly. He asked: what made you do this? He said: Messenger of God, you see what has come — I wanted my last moment with you to be my skin touching your skin {cite:mubarakpuri-raheeq p. 215}.
+Nabi membuka perutnya dan berkata: "Balas dendam padanya"—Al-Sawad memeluknya dan mencium perutnya. Dia bertanya: Apa yang membuatmu melakukan ini? Dia berkata: Rasulullah, lihat apa yang terjadi — Aku ingin momen terakhirku bersama-Mu adalah agar kulitku menyentuh kulitmu {cite:mubarakpuri-raheeq p. 215}.

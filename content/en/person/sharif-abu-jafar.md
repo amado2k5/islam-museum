@@ -2,13 +2,14 @@
 id: person/sharif-abu-jafar
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/sharif-abu-jafar.md}
 ---
 ## Overview
-Leader of the Hanbalis of Baghdad in the time of al-Qa'im and al-Muqtadi. Ibn al-Jawzi reports that he stood against Abu Nasr ibn al-Qushayri the Ash'ari, until the strife of Shawwal 469 AH {cite:muntazam-ibn-al-jawzi j.8 p.305-307}.
+Pemimpin Hanbali di Baghdad selama masa pemerintahan al-Qa'im dan al-Muqtadi. Ibn al-Jawzi menceritakan bahwa ia melawan Abu Nasr ibn al-Qushayri al-Ashari hingga sengketa Shawwal tahun 469 H. {cite:muntazam-ibn-al-jawzi j.8 p.305-307}.
 
-## Reconciliation
-When the vizier Fakhr al-Dawla summoned him to reconcile the two sides, Ibn al-Jawzi transmits his words: that their opponents claimed they were unbelievers, and that they held that whoever did not share their belief was likewise. He asked: "What reconciliation is there between us?" He argued from the belief of the two caliphs, al-Qa'im and al-Qadir {cite:muntazam-ibn-al-jawzi j.8 p.305-307}.
+## Rekonsiliasi
+Ketika Menteri Fakhr al-Dawla menyerukan kepada Levies untuk rekonsiliasi antara kedua pihak, Ibn al-Jawzi mengutip kata-katanya: bahwa lawan mereka mengklaim mereka bukan orang beriman, dan mereka melihat mereka yang tidak berbagi iman sebagai demikian. Ia bertanya: "Apa itu rekonsiliasi di antara kita?" Ia berargumen berdasarkan kepercayaan dua khalifah, Qa'im dan Yang Maha Kuasa. {cite:muntazam-ibn-al-jawzi j.8 p.305-307}.
 
-## His illness
-It is said that he fell ill after that, and his legs swelled. It is also said that some of the jurists placed poison in his shoe. Ibn al-Jawzi transmits this in the form of report, and it is not confirmed in another source {cite:muntazam-ibn-al-jawzi j.8 p.305-307}.
+## Penyakitnya
+Dikatakan bahwa ia jatuh sakit setelahnya, dan kakinya membengkak. Dikatakan juga bahwa beberapa ahli hukum menaruh racun di sepatunya. Ibn al-Jawzi menyampaikan hal ini dalam bentuk laporan, tetapi tidak mengonfirmasinya dalam sumber lain {cite:muntazam-ibn-al-jawzi j.8 p.305-307}.

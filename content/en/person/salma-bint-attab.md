@@ -2,11 +2,12 @@
 id: person/salma-bint-attab
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/salma-bint-attab.md}
 ---
 ## Overview
-A woman who composed verse on the day that [[person/uyayna-ibn-hisn|Uyayna ibn Hisn]] raided the [[group/banu-al-anbar|Banu al-Anbar]]. Ibn Ishaq names her only by her name: "Salma bint Attab then said on that day", and he gives two lines of hers {cite:ibn-hisham-saqqa 4/270}. In the two lines she speaks of the evil that "Adi ibn Jundab" had met, and that enemies surrounded them on every side and their glory and fortune had left them. Ibn Hisham says that Adi ibn Jundab was of the Banu al-Anbar, and al-Anbar was the son of Amr ibn Tamim {cite:ibn-hisham-saqqa 4/270}. See [[work/salma-bint-attab-verses-on-banu-al-anbar|her verses]] and [[event/sariyya-of-uyayna-to-banu-tamim|the expedition of Uyayna]].
+Seorang wanita yang menulis puisi pada hari dia [[person/uyayna-ibn-hisn|Uyayna bin Hisn]] Serangan [[group/banu-al-anbar|Bani Al Anbar]]. Ibn Ishaq hanya menyebutnya dengan nama: "Salma bint 'Atab berkata pada hari itu," dan ia menyebutkan dua baris dari baitnya {cite:ibn-hisham-saqqa 4/270}. Dalam kedua baris tersebut, ia berbicara tentang kejahatan yang dihadapi "Adi ibn Jundub," dan bagaimana musuh mengepung mereka dari segala arah, meninggalkan kemuliaan dan kekayaan mereka. Ibn Hisham mengatakan bahwa Adi ibn Jundub berasal dari Banu al-Anbar, dan bahwa Anbar adalah putra Amr ibn Tamim {cite:ibn-hisham-saqqa 4/270}. lihat [[work/salma-bint-attab-verses-on-banu-al-anbar|Bait-baitnya]] و [[event/sariyya-of-uyayna-to-banu-tamim|Kampanye Al Uyaina]].
 
-## Notes on the report
-- Her attribution to Tamim is an inference from the lament's subject, the Banu al-Anbar, and not a statement in Ibn Ishaq.
-- The editors of this edition explain "al-mahwat" as a low place between two mountains, and "al-judud" as good fortune and luck {cite:ibn-hisham-saqqa 4/270}.
+## Tanda Baru
+- Atribusinya kepada Tamim adalah kesimpulan dari subjek elegi, Bani al-Anbar, bukan pernyataan dalam Ibn Ishaq.
+- Editor edisi ini menjelaskan "Al-Mahout" sebagai tempat rendah di antara dua gunung, dan "Al-Jadud" sebagai keberuntungan dan keberuntungan {cite:ibn-hisham-saqqa 4/270}.

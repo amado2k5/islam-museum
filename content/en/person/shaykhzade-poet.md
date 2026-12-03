@@ -2,9 +2,10 @@
 id: person/shaykhzade-poet
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/shaykhzade-poet.md}
 ---
-## Overview
-Abd al-Rahim ibn Ali ibn al-Mu'ayyad al-Amasi, known as Shaykhzade, was a Sufi scholar among the Hanafis of the Ottoman state; he died in 944 AH (1537 CE). {cite:al-aalam v.3 p.347}
+## Ringkasan
+Abdul Rahim bin Ali bin Al-Mu'ayyad Al-Amasi, dikenal sebagai Sheikh Zada: seorang peneliti Sufi dari Kekaisaran Hanafi Kekaisaran Ottoman, wafat pada tahun 944 H (1537 M). {cite:al-aalam v.3 p.347}
 
-He composed Nazm al-Fara'id wa-Jam' al-Fawa'id on forty issues between the Maturidis and the Ash'aris. {cite:al-aalam v.3 p.347}
+Ia menulis 'Nazm al-Fara'id wa Jam' al-Fawa'id' dalam empat puluh edisi antara Maturidis dan Ash'aris. {cite:al-aalam v.3 p.347}

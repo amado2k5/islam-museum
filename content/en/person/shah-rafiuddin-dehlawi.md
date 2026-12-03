@@ -2,21 +2,22 @@
 id: person/shah-rafiuddin-dehlawi
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/shah-rafiuddin-dehlawi.md}
 ---
 
-## Summary
+## Ringkasan
 
-Shah Rafiuddin Dehlawi (1163/1750 – 1233/1818) was a Delhi scholar of hadith and Qur'an commentary, a son of Shah Waliullah al-Dihlawi and younger brother of Shah Abdul Aziz. He completed the first literal, word-for-word Urdu translation of the Qur'an, and in old age succeeded his brother at the teaching seat of the Madrasa Rahimia {cite:wikipedia-shah-rafiuddin-dehlawi-ur}.
+Shah Rafiuddin Dehlawi (1163 H/1750 M – 1233 H/1818 M) adalah seorang ulama hadis dan penafsir dari Delhi, putra Shah Waliullah Dehlawi dan adik dari Shah Abdul Aziz. Pada tahun 1200 H, ia menyelesaikan terjemahan harfiah pertama Al-Qur'an dalam bahasa Urdu dan menggantikan saudaranya mengajar di Sekolah Rahimiya di usia tuanya {cite:wikipedia-shah-rafiuddin-dehlawi-ur}.
 
-## Life and works
+## Kehidupan dan Tulisannya
 
-His full name was Rafiuddin Abd al-Wahhab ibn Wali Allah ibn Abd al-Rahim al-Umari al-Dihlawi; the Urdu article takes the form of his name from Abd al-Hayy al-Lakhnawi's Nuzhat al-Khawatir {cite:wikipedia-shah-rafiuddin-dehlawi-ur}. He studied under his elder brother Abdul Aziz {cite:wikipedia-rafiuddin-dehlawi-ar}. About twenty works are counted to him, among them the Qur'an commentary Tafsir Rafi'i, the polemical Daf' al-Batil (also read Damgh al-Batil), Asrar al-Mahabba, Rah Najat, al-Takmil and Muqaddimat al-Ilm; his literal Urdu rendering of the Qur'an, finished in 1200 AH, is judged his greatest achievement, and he succeeded to the family's teaching seat when his brother grew old {cite:wikipedia-shah-rafiuddin-dehlawi-ur}.
+Nama lengkapnya adalah Abdul Wahhab bin Waliullah bin Abdul Rahim Al-Omari Al-Dihlawi, dan artikel Wikipedia Urdu mengambil foto namanya dari 'Nuzhat Al-Khawatir' oleh Abdul Hay Al-Lakhnawi {cite:wikipedia-shah-rafiuddin-dehlawi-ur}. Ia belajar di bawah bimbingan kakaknya, Abdulaziz {cite:wikipedia-rafiuddin-dehlawi-ar}. Ia memiliki sekitar dua puluh karya, termasuk "Tafsir Rafi'," "Daf' al-Batil" (juga baca: Dagham al-Batil), "Asrar al-Mahabba," "Ra'ah Najat," "Al-Takmil," dan "Muqaddimat al-'Ilm." Terjemahan harfiah Al-Qur'an dalam bahasa Urdu, yang selesai pada tahun 1200 H, dianggap sebagai karya terbesarnya. Ia mengambil posisi mengajar keluarga setelah saudaranya menua {cite:wikipedia-shah-rafiuddin-dehlawi-ur}.
 
-## Faith
+## Doktrin dan mistisismenya
 
-Two independent accounts attest Sufi discipleship for Rafiuddin himself: the Arabic article, in the al-Zirikli tradition, states that he took the Sufi path from Shaykh Muhammad Ashiq ibn Ubayd Allah al-Bahattli {cite:wikipedia-rafiuddin-dehlawi-ar}, and the Urdu article presents a scholar of dervish character whose works include the Sufi treatise Asrar al-Mahabba {cite:wikipedia-shah-rafiuddin-dehlawi-ur}. Neither names his order, and no consulted source names a legal school for him personally; the Dehlawi family's Hanafi tradition is the context he taught in, not an attestation about the man.
+Dua kesaksian independen membuktikan Sufisme Rafi al-Din sendiri: artikel Arab tentang Sunan al-Zarkali menyebutkan bahwa ia mengambil tarekat Sufi dari Sheikh Muhammad Ashiq bin Ubayd Allah al-Bahatli {cite:wikipedia-rafiuddin-dehlawi-ar}, dan artikel dalam bahasa Urdu menggambarkannya sebagai seorang cendekiawan dengan temperamen dervish, dan di antara karyanya adalah "Secrets of Love," sebuah buku tentang Sufisme {cite:wikipedia-shah-rafiuddin-dehlawi-ur}. Namun, tidak satu pun dari mereka menyebutkan metodenya, dan tidak ada sumber yang kami lihat menyebutkan sekolah yurisprudensi miliknya sendiri; aliran Hanafi keluarga Dehlawi adalah konteks tempat ia belajar, bukan kesaksian dari orang itu sendiri.
 
-## Notes for researchers
+## Catatan untuk Peneliti
 
-The two articles agree on his Hijri dates and split on their Gregorian pairings: birth 1163 is paired with 1750 in the Urdu article (on the Urdu Encyclopaedia of Islam) and with 1749 in the Arabic article, and death 1233 is paired with 1818 and 1817 respectively {cite:wikipedia-shah-rafiuddin-dehlawi-ur} {cite:wikipedia-rafiuddin-dehlawi-ar}. Two unmerged Wikidata items divide the same way — Q25550023 (1750–1818) serves the Urdu article and Q12213581 (1749, no death) the Arabic one {cite:wikidata-shah-rafiuddin-dehlawi} {cite:wikidata-rafiuddin-dehlawi-ar}. His father Shah Waliullah's record in the museum is a draft stub; the child edge recorded here rests on the articles and Q25550023 alone.
+Kedua pasal tersebut sepakat dalam tanggal Hijriyah tetapi berbeda dalam korespondensi Gregorian: kelahiran tahun 1163 H sesuai dengan tahun 1750 M dalam artikel Urdu (dari ensiklopedia Islam) dan 1749 M dalam artikel Arab, dan kematian tahun 1233 H masing-masing bertepatan dengan 1818 M dan 1817 M. {cite:wikipedia-shah-rafiuddin-dehlawi-ur} {cite:wikipedia-rafiuddin-dehlawi-ar}. Wikidata yang tidak terintegrasi didistribusikan dengan cara yang sama: item Q25550023 (1750–1818) melayani artikel Urdu, dan elemen Q12213581 (1749, belum mati) melayani artikel Arab {cite:wikidata-shah-rafiuddin-dehlawi} {cite:wikidata-rafiuddin-dehlawi-ar}. Ayahnya, Shah Waliullah, mencatat kartu wajib militer di museum; hubungan putranya yang tercatat di sini didasarkan pada artikel dan Q25550023 saja.

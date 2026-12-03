@@ -2,12 +2,13 @@
 id: person/sarjun-ibn-mansur
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/sarjun-ibn-mansur.md}
 ---
 ## Overview
-Sarjun ibn Mansur, secretary of [[person/abd-al-malik-ibn-marwan|Abd al-Malik ibn Marwan]]. He used to write the register in Syria in Greek for Mu'awiya ibn Abi Sufyan, and after him Mansur ibn Sarjun wrote it {cite:fihrist-ibn-al-nadim p.339}.
+Sargon Ben Mansour, Sekretaris [[person/abd-al-malik-ibn-marwan|Abd al-Malik ibn Marwan]]. Ia biasa menulis catatan di Suriah dalam bahasa Yunani untuk Muawiyah ibn Abi Sufyan, dan setelahnya, catatan itu ditulis oleh Mansur ibn Sarjun {cite:fihrist-ibn-al-nadim p.339}.
 
-## Transfer of the register
-al-Baladhuri reports that when Sulayman ibn Sa'd had finished transferring the Syrian register from Greek, he brought it to Abd al-Malik, who summoned Sarjun and presented the matter to him. Sarjun was distressed and left in low spirits. He met some Greek secretaries and told them to seek a living from some other trade, since God had cut it off from them {cite:futuh-buldan-maarif-1407}.
+## Transfer Rekor
+Al-Baldhouri menceritakan bahwa ketika Suleiman bin Said selesai memindahkan catatan Suriah dari bahasa Yunani, ia membawanya kepada Abd al-Malik, yang kemudian memanggil Sargon dan menyampaikan masalah tersebut kepadanya. Sargon merasa tertekan dan merasa muram. Ia bertemu beberapa sekretaris Yunani dan menyuruh mereka mencari nafkah di profesi lain, karena Tuhan telah memutuskan hubungan mereka {cite:futuh-buldan-maarif-1407}.
 
-See: [[event/arabization-of-syrian-diwan|the Arabization of the Syrian register]].
+Lihat: [[event/arabization-of-syrian-diwan|Arabisasi Registri Suriah]].

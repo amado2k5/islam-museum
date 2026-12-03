@@ -2,10 +2,11 @@
 id: person/sharaf-al-dawla
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/sharaf-al-dawla.md}
 ---
 ## Overview
-Son of Rukn al-Dawla. al-Suyuti reports that in the year 376 AH he marched against his brother Samsam al-Dawla, defeated him and blinded him, and the army inclined to him {cite:tarikh-khulafa-minhaj-1434 p.631}.
+Ibn Rukn al-Dawla. Al-Suyuti menceritakan bahwa pada tahun 376 H, ia berbaris melawan saudaranya Simsam al-Dawla, mengalahkannya, membutakannya, dan pasukan tunduk kepadanya {cite:tarikh-khulafa-minhaj-1434 p.631}.
 
 ## Baghdad
-He came to Baghdad, and al-Ta'i rode out to him to congratulate him on the lands. He was given the sultanate by investiture, and then departed. His investiture was read out while al-Ta'i listened. In the year 378 AH he ordered the observation of the seven planets in their courses, as al-Ma'mun had done. He died in the year 379 AH and left the succession to his brother Abu Nasr {cite:tarikh-khulafa-minhaj-1434 p.631}.
+Ia datang ke Baghdad dan menunggang kuda untuk mengucapkan selamat atas tanahnya. Ia memberikan peresmian kepada kesultanan lalu pergi. Ia membacakan penobatan sementara Al-mendengarkan. Pada tahun 378 H, ia memerintahkan pengamatan tujuh planet di sepanjang jalur mereka, seperti yang dilakukan al-Ma'mun. Ia meninggal pada tahun 379 H dan meninggalkan kekhalifahan kepada saudaranya Abu Nasr {cite:tarikh-khulafa-minhaj-1434 p.631}.
