@@ -2,15 +2,17 @@
 id: question/what-are-five-pillars
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/question/what-are-five-pillars.md}
 ---
+
 ## مختصر جواب
-اسلام کے پانچ ارکان جیسا کہ صحیح حدیث میں ہیں: یہ گواہی دینا کہ اللہ کے سوا کوئی معبود نہیں اور محمد اللہ کے رسول ہیں، نماز قائم کرنا، زکوٰۃ دینا، رمضان کے روزے رکھنا، اور استطاعت ہو تو بیت اللہ کا حج کرنا۔
+اسلام کے پانچ ستون، جیسا کہ مستند حدیث میں ذکر ہے: گواہی دینا کہ اللہ کے سوا کوئی معبود نہیں اور محمد اللہ کے رسول ہیں؛ نماز قائم کرنا؛ زکات دینا؛ رمضان میں روزہ رکھنا؛ اور جو کر سکتے ہیں ان کے لیے گھر کی زیارت کرنا۔
 
 ## تفصیلی جواب
-اسلام کے پانچ ارکان وہ اعمال ہیں جن پر اسلام کی بنیاد ہے، جیسا کہ صحیح حدیث میں ہے {cite:sahih-al-bukhari 8}؛ ان کی تفصیل [[concept/five-pillars|اسلام کے پانچ ارکان]] کے اندراج میں ہے۔
-یہ ہیں: گواہی، پھر [[practice/salah|نماز]]، پھر [[practice/zakat|زکوٰۃ]]، پھر [[practice/sawm-ramadan|رمضان کے روزے]]، پھر [[practice/hajj|حج]] جو استطاعت رکھنے والے پر فرض ہے۔
-پہلا رکن [[concept/shahada|گواہی]] ہے، جو اسلام میں داخل ہونے کا دروازہ ہے، اور اس کا تعلق [[concept/tawhid|توحید]] سے ہے، جو عقیدے کی بنیاد ہے۔
+اسلام کے پانچ ستون وہ اعمال ہیں جن پر اسلام قائم ہے، جیسا کہ مستند حدیث میں کہا گیا ہے {cite:sahih-al-bukhari 8}. ان کی تفصیلات اندراج میں دستیاب ہیں [[concept/five-pillars|اسلام کے پانچ ستون]].
+یہ ہے: سرٹیفیکیٹ اگر [[practice/salah|دعا]]، تو [[practice/zakat|زکات]]، تو [[practice/sawm-ramadan|رمضان کا روزہ]]، تو [[practice/hajj|حج]] ان لوگوں کے لیے جو سفر کر سکتے ہیں۔
+پہلا کالم ہے [[concept/shahada|سرٹیفیکیشن]]، وہ دروازہ جس کے ذریعے مسلمان اسلام میں داخل ہوتا ہے۔ یہ منسلک ہے [[concept/tawhid|اتحاد]]، ایمان کی جڑ۔
 
-## جو یہاں نہیں بیان ہوا
-تفصیلات اور اختلافات ان کے متعلقہ اندراجات میں شامل کیے جائیں گے۔
+## یہاں کیا بات نہیں کی گئی
+تفصیلات اور تضادات متعلقہ اندراجات میں شامل کیے جاتے ہیں۔

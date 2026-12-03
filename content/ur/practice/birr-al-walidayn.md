@@ -2,33 +2,37 @@
 id: practice/birr-al-walidayn
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/practice/birr-al-walidayn.md}
 ---
 ## خلاصہ
-شیخ عمر عبدالکافی کے نزدیک والدین کے ساتھ نیکی رحمت کی ایک صورت ہے، جو ان کی زندگی میں بھی واجب ہے اور وفات کے بعد بھی۔ {cite:assabile-omar-abdelkafy aadau-al-islam/ep03 00:14:30}
+شیخ عمر عبدالکافی کے مطابق والدین کی عزت کرنا والدین کی زندگی میں اور وفات کے بعد بھی واجب رحمت ہے۔ {cite:assabile-omar-abdelkafy aadau-al-islam/ep03 00:14:30}
 
 ## زندگی میں
-وہ کہتے ہیں کہ اولاد کو اپنے والدین پر رحم کرنا اور ان کی عزت کرنا چاہیے۔ {cite:assabile-omar-abdelkafy aadau-al-islam/ep03 00:14:30} وہ بتاتے ہیں کہ اس نیکی کا فائدہ اولاد کو ملتا ہے: جو اپنے باپ کے ساتھ نیکی کرے گا، بڑھاپے میں اس کی اپنی اولاد اس کے ساتھ نیکی کرے گی۔ {cite:assabile-omar-abdelkafy aadau-al-islam/ep03 00:16:00}
+شیخ کہتے ہیں کہ بچوں کو اپنے والدین پر رحم کرنا چاہیے اور ان پر مہربانی دکھانی چاہیے۔ {cite:assabile-omar-abdelkafy aadau-al-islam/ep03 00:14:30} ذکر ہے کہ راستبازی بیٹے سے مراد ہے: جو اپنے والد کے لیے فرض شناس ہے وہ بڑے ہو کر اپنے بچوں کے لیے فرض شناس ہوگا۔ {cite:assabile-omar-abdelkafy aadau-al-islam/ep03 00:16:00}
 
-## ماں کا حق
-وہ کہتے ہیں کہ ماں اور باپ کے حق میں بڑا فرق ہے۔ {cite:assabile-omar-abdelkafy aadau-al-islam/ep03 00:17:30} وہ بیان کرتے ہیں کہ عمر نے اس شخص سے کہا جو اپنی ماں کو کعبہ کے گرد اٹھائے ہوئے تھا کہ اس نے ماں کا حق ادا نہیں کیا، ان کی ولادت کی ایک تکلیف کا بھی نہیں۔ {cite:assabile-omar-abdelkafy aadau-al-islam/ep03 00:17:00}
+## ماں ٹھیک کہہ رہی ہے
+شیخ کہتے ہیں کہ ماں کے حق اور والد کے حق میں فرق نمایاں ہے۔ {cite:assabile-omar-abdelkafy aadau-al-islam/ep03 00:17:30} روایت ہے کہ عمر نے اپنی ماں کو کعبہ میں لے جانے والے سے کہا کہ اس نے اس کے حقوق پورے نہیں کیے، زچگی کے دوران ایک گولی بھی نہیں لگی۔ {cite:assabile-omar-abdelkafy aadau-al-islam/ep03 00:17:00}
 
 ## رشتہ دار اور پڑوسی
-وہ کہتے ہیں کہ نیکی میں والد اور والدہ دونوں کے رشتہ دار شامل ہیں، اور اولاد کو والدین کے بارے میں اللہ سے ڈرنا چاہیے۔ {cite:assabile-omar-abdelkafy aadau-al-islam/ep03 00:18:00} وہ مزید کہتے ہیں کہ پڑوسی کو تکلیف نہیں دینی چاہیے۔ {cite:assabile-omar-abdelkafy aadau-al-islam/ep03 00:18:30}
+شیخ ذکر کرتے ہیں کہ نیکی میں والد اور والدہ کے رشتہ دار بھی شامل ہیں، اور ایک مسلمان کو اپنے والدین کے بارے میں خدا سے خوفزدہ ہونا چاہیے۔ {cite:assabile-omar-abdelkafy aadau-al-islam/ep03 00:18:00} وہ مزید کہتے ہیں کہ پڑوسی کو کوئی نقصان نہیں پہنچا۔ {cite:assabile-omar-abdelkafy aadau-al-islam/ep03 00:18:30}
 
-## اولاد پر حقوق
-وہ کہتے ہیں کہ والدین کے اولاد پر حقوق ہیں اور بیوی کے شوہر پر حقوق ہیں؛ انہوں نے یہ بات والدین کے حقوق کے درس میں بیان کی۔ {cite:assabile-omar-abdelkafy aadau-al-islam/ep02 00:25:30}
+## بیٹے کے حقوق
+شیخ کہتے ہیں کہ والد اور والدہ کے بیٹے پر حقوق ہیں، اور بیوی کے شوہر پر، والدین کے حقوق کے بارے میں اپنی گفتگو میں یہ بات کرتے ہیں۔ {cite:assabile-omar-abdelkafy aadau-al-islam/ep02 00:25:30}
 
 ## وفات کے بعد
-وہ والد کی وفات کے بعد کے حقوق میں بتاتے ہیں: ان کی طرف سے حج کرنا، ان کے دوست کا اکرام کرنا، اور نیک اولاد کا ان کے لیے دعا کرنا۔ {cite:assabile-omar-abdelkafy aadau-al-islam/ep02 00:29:30} {cite:assabile-omar-abdelkafy aadau-al-islam/ep02 00:30:00} {cite:assabile-omar-abdelkafy aadau-al-islam/ep02 00:30:30}
+شیخ ذکر کرتے ہیں کہ والد کی وفات کے بعد ایک حق یہ ہے کہ بیٹا اس کی طرف سے حج کرے، اپنے دوست کی عزت کرے، اور اس کے لیے ایک نیک بچے کی دعا کرے۔ {cite:assabile-omar-abdelkafy aadau-al-islam/ep02 00:29:30} {cite:assabile-omar-abdelkafy aadau-al-islam/ep02 00:30:00} {cite:assabile-omar-abdelkafy aadau-al-islam/ep02 00:30:30}
 
-## حقوق کے سلسلے کے چوتھے درس میں نیکی
-وہ کہتے ہیں کہ آدمی کا سب سے زیادہ حق دار اس کی ماں ہے۔ {cite:assabile-omar-abdelkafy al-hoquq/ep04 00:18:30}
-وہ والدین کے ساتھ سب سے بڑی نیکی یہ شمار کرتے ہیں کہ بیٹا انہیں راضی رکھے، خواہ وہ زندہ ہوں یا وفات پا چکے ہوں۔ {cite:assabile-omar-abdelkafy al-hoquq/ep04 00:22:30}
-وہ کہتے ہیں کہ نیک بیٹے کی دعا اپنے والد کے جنت میں درجے کو بلند کرتی ہے۔ {cite:assabile-omar-abdelkafy al-hoquq/ep04 00:28:00}
+## البیر سیریز "رائٹس" کے چوتھے قسط میں
+شیخ کا ذکر ہے کہ کسی مرد کے لیے سب سے زیادہ مستحق شخص اس کی ماں ہے۔ {cite:assabile-omar-abdelkafy al-hoquq/ep04 00:18:30}
+یہ بچے کے لیے اپنے والد اور والدہ کو خوش کرنے کے لیے سب سے بڑے مہربان اعمال میں سے ایک سمجھا جاتا ہے، چاہے وہ زندہ ہوں یا مردہ۔ {cite:assabile-omar-abdelkafy al-hoquq/ep04 00:22:30}
+ذکر ہے کہ اپنے والد کے لیے ایک نیک بچے کے لیے دعا کرنا اس کی جنت میں حیثیت بلند کرتا ہے۔ {cite:assabile-omar-abdelkafy al-hoquq/ep04 00:28:00}
 
 ## عمر عبد الکافی کے پروگرام «ونفسٍ وما سواہا» سے
-شیخ والدین سے عزت کی بات کہنے کے حکم اور انہیں جھڑکنے یا «اف» کہنے کی ممانعت سے استدلال کرتے ہیں، ان کے نزدیک «اف» سے چھوٹا کوئی لفظ نہیں، والدین نے اولاد میں خیر بویا، ان پر محنت کی اور مشقتیں اٹھائیں، اور وہ ان کے لیے دعا کرتے ہیں، زندوں کے لیے صحت اور مرحومین کے لیے رحمت۔ {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep07 00:07:30} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep07 00:08:00} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep07 00:08:30}
+شیخ اس حکم کو والدین کے نیک الفاظ، ان کے دریا کی ممانعت اور ان سے 'اف' کہنے سے حوالہ دیتے ہیں۔ وہ یقین رکھتے ہیں کہ لفظ 'اف' لفظ 'اف' سے کم اہم نہیں، اور والدین نے اپنے بچوں میں نیکی پیدا کی، ان کے لیے محنت کی اور مشکلات برداشت کیں۔ وہ دعا کرتے ہیں کہ وہ صحت مند ہوں اور رحم کے ساتھ مریں۔ {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep07 00:07:30} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep07 00:08:00} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep07 00:08:30}
 
-## عمر عبد الکافی کے پروگرام المنجیات سے
-«المنجیات» میں عمر عبد الکافی ان تین میں سے ایک کا واقعہ سناتے ہیں جن پر غار میں چٹان آ گری تھی، جو دودھ کا برتن لیے کھڑا رہا یہاں تک کہ فجر کو والدین جاگے اور بیوی بچوں سے پہلے انہیں پلایا، اور جریج کا ذکر کرتے ہیں جن کی ماں نے بددعا کی تو ان پر بدکاری کا الزام لگا۔ {cite:assabile-omar-abdelkafy al-manjeyat/ep12 00:12:00} {cite:assabile-omar-abdelkafy al-manjeyat/ep12 00:12:30} {cite:assabile-omar-abdelkafy al-manjeyat/ep12 00:13:00} وہ کہتے ہیں کہ والدین کی وفات کے بعد ان سے حسن سلوک میں ان کے دوستوں سے حسن سلوک بھی ہے۔ {cite:assabile-omar-abdelkafy al-manjeyat/ep12 00:22:00}
+## پروگرام المنجیات ⁦(عمر عبدالکافی)⁩ سے
+عمر عبد الکافی "المنجیات" میں ان تینوں میں سے ایک کی کہانی بیان کرتے ہیں جو غار میں پتھر سے ٹکرائے، جو دودھ کے برتن کو اپنے والدین کے صبح اٹھنے تک پکڑے رکھا، اس لیے اس نے اپنی بیوی اور بچوں سے پہلے پانی دیا۔ وہ جریج کی کہانی بھی سناتے ہیں جب ان کی ماں نے انہیں بلایا اور بدکاری کا الزام لگایا۔ {cite:assabile-omar-abdelkafy al-manjeyat/ep12 00:12:00} {cite:assabile-omar-abdelkafy al-manjeyat/ep12 00:12:30} {cite:assabile-omar-abdelkafy al-manjeyat/ep12 00:13:00} یہ ذکر کیا گیا ہے کہ والدین کی موت کے بعد ان کی عزت کرنا ان کے دوستوں کی عزت کرنا ہے۔ {cite:assabile-omar-abdelkafy al-manjeyat/ep12 00:22:00}
+
+## اسلامی مواد کے انسائیکلوپیڈیا میں
+یہ کارڈ والدین کی عزت کو سب سے لازمی فرائض اور قربت کے سب سے بڑے اعمال میں سے ایک بناتا ہے، اور انہیں خدا کی توحید اور اس کے رسول کی اطاعت کے بعد دوسرے نمبر پر رکھتا ہے۔ یہ اس کی اصل فطرت کو ان کے ساتھ مہربانی کے طور پر بیان کرتا ہے، ان کی نافرمانی کو ترک کرنا، اور ان کی اطاعت کرنا جو انہیں حکم دیا گیا ہے، بغیر خدا کی نافرمانی کے۔ {cite:islamenc 114/22423}

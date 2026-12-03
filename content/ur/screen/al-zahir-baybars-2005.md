@@ -2,10 +2,11 @@
 id: screen/al-zahir-baybars-2005
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/screen/al-zahir-baybars-2005.md}
 ---
-## خلاصہ
-«الظاہر بیبرس» ایک تاریخی ڈرامائی سیریز ہے جو 2005ء میں شام اور امارات کی پروڈکشن میں بنی، جسے [[person/mohammad-azizia|محمد عزیزیہ]] نے ڈائریکٹ کیا۔ اس کے نمایاں اداکاروں میں [[person/abed-fahed|عابد فہد]]، [[person/suzan-najm-aldeeen|سوزان نجم الدین]]، [[person/bassel-khaiat|باسل خیاط]]، [[person/rafic-ali-ahmad|رفیق علی احمد]] اور [[person/saad-mineh|سعد مینہ]] شامل ہیں۔ شام اور امارات کی ایک بڑی سیریز جو سلطان الظاہر بیبرس کے مملوکی دور سے عین جالوت میں منگولوں کی شکست تک کے بارے میں ہے؛ مملوکی دور پر عربی پروڈکشنز میں سب سے بڑی کاوشوں میں سے۔ {cite:wikidata} {cite:imdb}
+## جائزہ
+"الظہیر بیبرس" ایک تاریخی ڈرامہ سیریز ہے جو 2005 میں ریلیز ہوئی، شام اور متحدہ عرب امارات میں تیار کی گئی، اور اس کی ہدایت کاری [[person/mohammad-azizia|محمد عزیزیہ]]. اس میں سب سے نمایاں فنکاروں میں سے ایک [[person/abed-fahed|عبد فہد]], [[person/suzan-najm-aldeeen|سوزین نجم الدین]], [[person/bassel-khaiat|باسل خیاط]], [[person/rafic-ali-ahmad|رفیق علی احمد]] و [[person/saad-mineh|سعد منیہ]]. سلطان الظہیر بیبرس کے بارے میں ایک اہم شامی-اماراتی سیریز، مملوکوں سے لے کر عین جالوت میں منگولوں کی شکست تک؛ مملوک دور کی سب سے بڑی عرب پروڈکشنز میں سے ایک۔ {cite:wikidata} {cite:imdb}
 
 ## سیاق اور استقبال
-یہ کام [[person/baybars|السلطان الظاہر رکن الدین بیبرس البندقداری]]، [[place/cairo|قاہرہ]] اور [[period/crusades-ayyubid-mamluk|صلیبی جنگیں، ایوبی اور مملوک]] کو پیش کرتا ہے۔
+یہ کام اس بات کا موضوع ہے [[person/baybars|سلطان الظہیر رکن الدین بیبرس البندوقداری]], [[place/cairo|قاہرہ]]، و [[period/crusades-ayyubid-mamluk|صلیبی جنگیں، ایوبی، اور مملوک]].
