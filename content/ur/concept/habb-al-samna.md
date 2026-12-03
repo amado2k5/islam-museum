@@ -2,18 +2,19 @@
 id: concept/habb-al-samna
 lang: ur
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/concept/habb-al-samna.md}
 ---
 
 ## ماہیت
-ایک صحرائی جھاڑی جو ایک ہاتھ کے برابر ہوتی ہے، اس کے پتے سفید مائل ہوتے ہیں مگر بہت سفید نہیں، اور پھل کالی مرچ جیسا، تیلی اور دودھیا ہوتا ہے۔ {cite:canon-ibn-sina-print-v1 p.490}
-بعض کے نزدیک یہ ایک اور پودے کا بیج ہے جس کا یونانی نام کتاب دیتی ہے، جو یہاں چھوڑ دیا گیا ہے۔ مدوّن کے حاشیے کے مطابق یہ کردمانہ ہے۔ {cite:canon-ibn-sina-print-v1 p.490}
+ایک صحرائی جھاڑی جو تقریبا ایک بازو لمبی ہے، جس کے ہلکے پتے ہیں، زیادہ سفید نہیں، اس کے پھل کالی مرچ جیسے، چکنائی اور دودھیا ہیں۔ {cite:canon-ibn-sina-print-v1 p.490}
+کچھ کہتے ہیں کہ یہ ایک اور پودے کا بیج ہے جسے کتاب یونانی میں کہتی ہے، لیکن یہ یہاں چھوڑا گیا ہے۔ مدیر کے نوٹ میں اسے الائچی کہا گیا ہے۔ {cite:canon-ibn-sina-print-v1 p.490}
 
 ## مزاج
-گرم، تھوڑی تری کے ساتھ۔ {cite:canon-ibn-sina-print-v1 p.490}
+گرم، کم نمی کے ساتھ۔ {cite:canon-ibn-sina-print-v1 p.490}
 
 ## اعضاء کے مطابق فوائد
-نکھار: یہ فربہ کرتا اور نکھارتا ہے۔ {cite:canon-ibn-sina-print-v1 p.490}
-معدے کے اعضاء: یہ معدے میں دیر سے ہضم ہوتا ہے، مگر ہضم ہونے کے بعد غذا زیادہ دیتا ہے۔ {cite:canon-ibn-sina-print-v1 p.490}
-نشان زدہ بیان، بانی کے فیصلے کے لیے رکھا گیا: اخراجی اعضاء: یہ منی بڑھاتا اور خواہش ابھارتا ہے۔ {cite:canon-ibn-sina-print-v1 p.490}
+سجاوٹ: پلمپنگ اور خوبصورتی۔ {cite:canon-ibn-sina-print-v1 p.490}
+ہاضمے کے اعضاء: معدے میں سست رفتار، لیکن ہضم ہونے پر یہ بہت زیادہ غذائیت فراہم کرتے ہیں۔ {cite:canon-ibn-sina-print-v1 p.490}
+لیبل والا انسرٹ، بانی کے فیصلے کے لیے منسوب ہے: فضل: منی بڑھاتا ہے اور خواہش کو جگاتا ہے۔ {cite:canon-ibn-sina-print-v1 p.490}
 
