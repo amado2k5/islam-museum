@@ -2,11 +2,12 @@
 id: concept/umm-al-furukh
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/umm-al-furukh.md}
 ---
-## Definition
-Umm al-furukh is a named case in inheritance with a husband, a mother, two sisters of the full or paternal side, and two or more uterine siblings. It is named for the many shares that rise in it, like a bird surrounded by its young. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3402}
-It is also called al-balja', for its clarity, and al-shurayhiyya, after the judge Shurayh, in whose time it arose; some say the name applies to any case that rises to ten. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3402}
+## Definisi
+Induk anak burung adalah kondisi yang dinamai dalam warisan dengan suami, ibu, dua saudara perempuan di sebelah penuh atau ayah, dan dua atau lebih saudara kandung. Nama anak ayam diambil dari banyak saham yang dibesarkannya, seperti burung yang dikelilingi oleh anak-anaknya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3402}
+Nama ini juga disebut 'balja' karena kejelasannya, dan 'al-sharayhiya', dinamai menurut hakim al-shil'ah yang muncul pada zamannya; beberapa mengatakan nama ini berlaku untuk setiap kasus yang mencapai sepuluh kasus. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3402}
 
-## Shares
-The husband takes a half, the two full or paternal sisters take two thirds, the mother takes a sixth, and the uterine siblings take a third; the total is ten, and the base is six by the majority view. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3403}
+## Saham
+Suami menerima setengah, saudara perempuan kandung atau saudara perempuan dari pihak ayah menerima dua pertiga, ibu menerima sadd, dan saudara tiri mengambil sepertiga; total sepuluh, dan aturannya enam menurut pendapat mayoritas. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3403}

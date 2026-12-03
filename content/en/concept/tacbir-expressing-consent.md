@@ -2,26 +2,27 @@
 id: concept/tacbir-expressing-consent
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/tacbir-expressing-consent.md}
 ---
-## Overview
-Tacbir is expression. In jurisprudence will is expressed first by speech, then by deed, writing, gesture and silence. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5378}
+## Ringkasan
+Dalam bahasa, ekspresi adalah klarifikasi, dan dalam yurisprudensi, ekspresi kehendak awalnya melalui ucapan, kemudian melalui tindakan, tulisan, gerakan, dan keheningan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5378}
 
-## Expression by speech
-The root is speech, the clearest sign, since consent is hidden in the heart; so the formula, or offer and acceptance, is a pillar of every contract, whether an exchange, a gift or a surety. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5379}
+## ekspresi melalui ucapan
+Default-nya adalah ekspresi bersifat verbal, karena maknanya lebih jelas, dan persetujuan tersembunyi di hati, sehingga keputusan didasarkan pada alasan yang jelas. Karena alasan ini, bentuk, penawaran, dan penerimaan adalah pilar dalam semua kontrak, baik pertukaran, donasi, maupun konfirmasi. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5379}
 
-## Expression by deed
-This appears in exchange, where the buyer pays the price and takes the goods without spoken offer and acceptance. The majority (Hanafis, Malikis, Hanbalis and some Shafiis) allow it, since the deed shows consent by custom; most Shafiis do not, and some restrict it to trifles. The Malikis make the handing over binding; the Hanafis allow revocation, hire, exchange, gift and present by exchange. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5379} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5380}
+## ekspresi sudah
+Bentuknya muncul dalam kasus muata, yaitu ketika pembeli membayar harga dan mengambil barang yang dijual tanpa menawarkan atau menerima. Mayoritas ahli hukum (Hanafi, Maliki, Hanbali, dan beberapa Shafi'i) memvalidasinya karena tindakan tersebut menunjukkan persetujuan berdasarkan adat, sementara sebagian besar Shafi'i tidak memperbaikinya, dan beberapa memiliki izin terbatas untuk kasus kecil. Malikis menganggap pertukaran timbal balik sebagai kewajiban, sementara menurut Hanafi, transfer, pertukaran, hadiah, dan hadiah berlaku berdasarkan transaksi. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5379} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5380}
 
-## Expression by writing
-Contracts are valid by writing, by agreement, except marriage for the majority; the Hanafis allow marriage by writing for the absent. A divorce by writing takes effect when the writing is legible, not in writing on air or water. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5380} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5381}
-The Malikis distinguish: one who writes it resolved to divorce takes effect on finishing; one who writes it hesitating or consulting does not, unless he sends it resolved. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5381}
+## Ekspresi dalam tulisan
+Para ahli hukum telah menyepakati keabsahan kontrak secara tertulis, kecuali untuk pernikahan menurut mayoritas, dan Hanafi mengizinkannya untuk yang tidak hadir. Perceraian berlaku dengan tulisan yang jelas, bukan dengan menulis di udara atau air. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5380} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5381}
+Keluarga Malik memiliki pendapat rinci: siapa pun yang menulis perceraian dengan tekad akan berlaku setelah selesai, dan siapa pun yang menulis dengan konsultasi atau keraguan, itu hanya berlaku jika ia memberikannya dengan tegas. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5381}
 
-## Expression by gesture
-By agreement the intelligible gesture of the dumb stands for speech in contracts out of necessity. For others than the dumb, most jurists do not count gesture in contracts, and the Malikis treat it as speech, citing the verse «your sign is that you speak not to people for three days but by gesture». {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5381}
+## Demonstrasi
+Para ahli hukum sepakat bahwa gestur yang dapat dimengerti dari orang bisu menggantikan kata dalam kontrak karena kebutuhan. Adapun gestur non-bisu, mayoritas tidak menganggapnya dalam kontrak, tetapi Malikis menganggapnya sebagai pengucapan, mengutip bait: "Tandamu adalah bahwa kamu tidak berbicara kepada orang selama tiga hari kecuali sebagai tanda." {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5381}
 
-## Expression by silence
-The silence of a grown sane virgin counts as consent to marriage, on the hadith of Aisha «her consent is her silence», and the hadith «a virgin is asked and her silence is her consent». Laughter and weeping are counted with the signs of the situation; the Hanafis and Shafiis do not count weeping with cries, and the Malikis say it is refusal if known. Mockery-laughter does not count. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5382}
+## Ekspresi dengan diam
+Para ahli hukum menganggap keheningan perawan dewasa dan rasional sebagai persetujuan atas pernikahan, berdasarkan hadits Aisha: "Kepuasannya adalah keheningannya," dan hadis "Perawan mematuhi perintahnya, dan izinnya adalah diamnya." Mereka mengaitkan tawa dan tangisan dengan indikasi kontekstual, dan Hanafi serta Shafi'i tidak mempertimbangkan menangis dengan teriakan. Para Malik mengatakan bahwa jika diketahui bahwa itu terlarang, dia tidak akan menikah. Dalam mengejek ejekan itu, mereka mengatakan hal itu tidak dipertimbangkan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5382}
 
-## Reference
-The entry on dream interpretation (ta'bir al-ru'ya) is under «ru'ya», and the exceptions in marriage are in the entry on marriage. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5382}
+## Rujukan
+Istilah 'visi' merujuk pada entri 'Vision,' yang merinci pengecualian dalam pernikahan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5382}

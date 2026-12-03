@@ -2,16 +2,17 @@
 id: concept/uqm
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/uqm.md}
 ---
-## Summary
-In the lexicon, uqm is a dryness that prevents conception; a woman who cannot conceive is barren, and the word is used of a man who cannot father children {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11773} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11774}.
+## Ringkasan
+Dalam kamus, kata qqm berarti dehidrasi yang mencegah kehamilan; wanita yang tidak bisa hamil dianggap mandul, dan kata ini digunakan untuk pria yang tidak bisa memiliki anak {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11773} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11774}.
 
-## Encouragement of offspring
-A man who wants to marry is recommended to choose a fertile virgin; the law encourages offspring and forbids what blocks it {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11774} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11775}.
+## Mendorong keturunan
+Seorang pria yang ingin menikah disarankan memilih perawan yang subur; Syariah mendorong kelahiran dan mencegah apa yang menghalangi mereka. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11774} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11775}.
 
-## Sterility and the marriage contract
-The majority hold that sterility does not dissolve a marriage; al-Hasan alone gives the option at the start of the marriage. The majority do not require disclosure of sterility before the contract {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11775}.
+## Infertilitas dan kontrak pernikahan
+Mayoritas percaya bahwa infertilitas tidak membatalkan pernikahan; hanya kesehatan yang baik yang memberikan pilihan di awal pernikahan. Mayoritas tidak mewajibkan pengungkapan infertilitas sebelum kontrak {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11775}.
 
-## Injury to the power to conceive
-Full blood-money is due for injuring the power to conceive or to impregnate; cutting off offspring by medicine is forbidden {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11775}.
+## Cedera pada kemampuan membawa
+Uang darah penuh harus dibayarkan jika merugikan kemampuan untuk hamil atau inseminasi; penghentian berbasis obat dilarang. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11775}.

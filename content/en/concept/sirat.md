@@ -2,18 +2,19 @@
 id: concept/sirat
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/sirat.md}
 ---
 
-## Overview
-The sirat in the creed is the bridge stretched over Jahannam which people cross after the standing; the Sharh describes it as finer than a sword's edge, slippery {cite:sharh-tahawiyya-ibn-abi-al-izz}.
+## Ringkasan
+Jalan dalam kredo adalah jembatan yang melintasi Neraka yang dilalui orang setelah berhenti; komentar Al-Tahawiyya menggambarkannya seperti tajam pedang, membantah kesalahan. {cite:sharh-tahawiyya-ibn-abi-al-izz}.
 
-## In the sources
-The Sharh's sirat chapter describes a bridge over Jahannam crossed after the standing, 'like a sword's edge, slippery' {cite:sharh-tahawiyya-ibn-abi-al-izz}.
+## Dalam doktrin
+Penjelasan Al-Tahawiyya merinci bab tentang Sirat: sebuah jembatan di atas Neraka yang dilalui orang setelah meninggalkan stasiun, dan ia menyebutkan perkataannya: 'Seperti tajam pedang, ia menolak kesalahan.' {cite:sharh-tahawiyya-ibn-abi-al-izz}.
 
-## From Sheikh Omar Abdelkafy's Tafsir lectures (episode 4)
+## Dari pelajaran Sheikh Omar Abdul Kafi: Penafsiran Al-Qur'an (Episode 4)
 
-The Sheikh cites a hadith that on the Sirat there are hooks like the thorn of the sa'dan, a thorn that grows in the Arabian Peninsula and is eaten by camels. He likens them to curved hooks like those a chandelier hangs from, and says each hook seizes the person whose sin it is assigned to {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep04 00:40:00} {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep04 00:40:30}.
+Sheikh baru-baru ini menyebutkan bahwa di Sirat terdapat duri seperti duri Saadan, yang tumbuh di Semenanjung Arab dan dimakan unta, yang disamakan dengan kait kait seperti yang digunakan untuk menggantung lampu gantung, dan masing-masing anjing ini menangkap pemilik ekor yang dipercayakan kepadanya {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep04 00:40:00} {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep04 00:40:30}.
 
-## From Omar Abdelkafy's programme al-Munjiyat
-Omar Abdelkafy mentions what some scholars say, that on the Sirat there are seven bridges at which the servant is held and questioned: the bridge of God's oneness, then of prayer, fasting, zakat, pilgrimage, enjoining good and forbidding wrong, and lastly of wrongs done to others, at which those who wronged people are held. {cite:assabile-omar-abdelkafy al-manjeyat/ep10 00:07:00} {cite:assabile-omar-abdelkafy al-manjeyat/ep10 00:09:30} {cite:assabile-omar-abdelkafy al-manjeyat/ep10 00:10:00} {cite:assabile-omar-abdelkafy al-manjeyat/ep10 00:10:30} {cite:assabile-omar-abdelkafy al-manjeyat/ep10 00:11:00} {cite:assabile-omar-abdelkafy al-manjeyat/ep10 00:12:30} {cite:assabile-omar-abdelkafy al-manjeyat/ep10 00:14:30} {cite:assabile-omar-abdelkafy al-manjeyat/ep10 00:15:00}
+## Dari program Al-Manjiyat (Omar Abdelkafi)
+Umar Abd al-Kafi menyebutkan apa yang dikatakan beberapa ulama tentang tujuh jembatan di Sungai Sirat tempat hamba dipenjara dan bertanya: jembatan monoteisme, lalu shalat, lalu puasa, kemudian zakat, kemudian Haji, kemudian memerintahkan kebaikan dan melarang kejahatan, lalu ketidakadilan. Ia mengatakan bahwa mereka yang melakukan ketidakadilan dipenjara di jembatannya. {cite:assabile-omar-abdelkafy al-manjeyat/ep10 00:07:00} {cite:assabile-omar-abdelkafy al-manjeyat/ep10 00:09:30} {cite:assabile-omar-abdelkafy al-manjeyat/ep10 00:10:00} {cite:assabile-omar-abdelkafy al-manjeyat/ep10 00:10:30} {cite:assabile-omar-abdelkafy al-manjeyat/ep10 00:11:00} {cite:assabile-omar-abdelkafy al-manjeyat/ep10 00:12:30} {cite:assabile-omar-abdelkafy al-manjeyat/ep10 00:14:30} {cite:assabile-omar-abdelkafy al-manjeyat/ep10 00:15:00}

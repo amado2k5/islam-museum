@@ -2,13 +2,14 @@
 id: concept/tasalluf-advance-payment
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/tasalluf-advance-payment.md}
 ---
-## Summary
-In the lexicon, taslif means advancing something. In dealings it names a loan, and also a sale in which the price is paid at once and the goods, fixed by description, are delivered at a known term; the majority call this salam. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5082}
+## Ringkasan
+Dalam kamus, meminjamkan berarti menawarkan sesuatu. Dalam transaksi, disebutkan pinjaman, serta penjualan di mana harga dibayar segera dan barang, yang disebutkan dalam deskripsi, diserahkan untuk jangka waktu tertentu; kebanyakan orang menyebut ini salam. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5082}
 
-## General ruling
-Salaf is lawful by the Book, the Sunna and consensus. The jurists made the salam an exception to the ban on selling what does not yet exist, for the ease of people, since farmers and traders need funds until their crops ripen. A loan is recommended and permitted to the borrower, and the Muslims agree on its lawfulness. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5083}
+## Kesimpulan Keseluruhan
+Para pendahulu dihukum oleh Al-Qur'an, Sunnah, dan konsensus. Para ahli hukum menjadikan perdamaian sebagai pengecualian terhadap larangan menjual sesuatu yang belum ada, demi kenyamanan masyarakat, karena petani dan pedagang membutuhkan uang sampai hasil panen mereka matang. Pinjaman direkomendasikan dan diizinkan untuk dipinjam, dan umat Muslim sepakat akan legitimasinya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5083}
 
-## Where it is discussed
-The details of the salam are treated under the term "salam", and the details of the loan under the term "loan". {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5083} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5084}
+## Lokasi Pencarian
+Detail perdamaian diperlakukan dengan istilah "damai," dan detail pinjaman dengan istilah "pinjaman." {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5083} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5084}

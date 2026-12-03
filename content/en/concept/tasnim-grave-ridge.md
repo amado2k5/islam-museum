@@ -2,13 +2,14 @@
 id: concept/tasnim-grave-ridge
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/tasnim-grave-ridge.md}
 ---
-## Summary
-Tasnim is raising a grave above the ground by about a span or a little more; its opposite is tasteeh, making the grave flat and level. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5113} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5114}
+## Ringkasan
+Tasneem mengangkat makam sekitar satu perpanjangan atau sedikit lebih tinggi dari tanah; sebaliknya adalah al-Tastah, yang membuat makam menjadi datar dan rata. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5113} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5114}
 
-## General ruling
-All agree that raising the earth over a grave by about a span is recommended, so that the grave is known, avoided and prayed for. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5113} The Hanafis, Malikis and Hanbalis recommend the ridge and dislike leveling; the Shafi'is recommend leveling and hold it better. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5114}
+## Kesimpulan Keseluruhan
+Semua orang sepakat bahwa mengangkat tanah di atas makam direkomendasikan untuk batas tertentu, agar makam itu diketahui, dihindari, dan didoakan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5113} Hanafi, Maliki, dan Hanbal merekomendasikan edge dan tidak suka leveling lama; Shafi'i menyarankan menaikkan level dan mempertahankannya dengan lebih baik. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5114}
 
-## Where it is discussed
-If a Muslim dies in a land outside the abode of Islam and cannot be moved, the better course is to level and conceal the grave, for fear it will be dug up. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5115}
+## Lokasi Pencarian
+Jika seorang Muslim meninggal di tanah di luar tanah air Islam dan tidak dapat dipindahkan, pilihan terbaik adalah menetap dan menyembunyikan makam karena takut digali ulang. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5115}
