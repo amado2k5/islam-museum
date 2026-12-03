@@ -2,8 +2,8 @@
 id: person/ibn-qayyim-al-jawziyya
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-23, source: content/ar/person/ibn-qayyim-al-jawziyya.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/ibn-qayyim-al-jawziyya.md}
 ---
 ## Ringkasan
 Sheikh Shams al-Din Muhammad ibn Abi Bakr ibn Qayyim al-Jawziyyah, Hanbali dari Damaskus, penulis 'I'lam al-Muwaqqi'in 'seorang Rabb al-'Alamin'. {cite:kashf-zunun-furqan p.518}
@@ -91,3 +91,6 @@ Sheikh melaporkan dari Ibn Qayyim al-Jawziyyah bahwa siapa pun yang ingin menget
 ## Dari pelajaran Sheikh Omar Abdul Kafi: Penjelasan Kitab Manfaat (Episode 8)
 
 Sheikh melaporkan bahwa para nabi mewarisi pengetahuan yang diajarkan Tuhan kepada mereka, dan Ibn Qayyim menyebut Al-Jawziyyah di antara mereka yang mewarisi cahaya para nabi. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep08 00:40:00} ⁦(needs_source: صياغة التسجيل مضطربة)⁩
+
+## Dalam Ensiklopedia Konten Islam
+Kartu Ibn Qayyim al-Jawziyyah mengidentifikasi Abu Abdullah Muhammad ibn Abi Bakr al-Zur'i al-Dimashqi sebagai ahli hukum Hanbali, usuli, ahli tafsir tata bahasa, dan salah satu murid paling terkenal Ibn Taymiyyah. Ia lahir pada tahun 691. Pujian Al-Shawkani terhadapnya, dan karya-karyanya meliputi 'I'lam al-Muwaqqi'in', 'Zad al-Ma'ad', 'Shifa' al-'ilil', dan 'Ighath al-Lahfan', serta mencatat kematiannya pada tahun 751. {cite:islamenc 108/10379}.

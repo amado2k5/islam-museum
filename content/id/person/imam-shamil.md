@@ -2,8 +2,8 @@
 id: person/imam-shamil
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/imam-shamil.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/imam-shamil.md}
 ---
 ## Ringkasan
 Imam Shamil (26 Juni 1797 – 1871) adalah Imam ketiga dari Imamat Kaukasus, pemimpin politik, militer, dan spiritual perlawanan Kaukasus Utara melawan Kekaisaran Rusia selama Perang Kaukasus, serta seorang sheikh dalam tarekat Sufi Naqshbid; ia dijuluki 'Elang Kaukasus.' {cite:wikipedia-imam-shamil-en} {cite:britannica-shamil}
@@ -40,7 +40,7 @@ Shamil menunggu bantuan dari Inggris, Prancis, atau Kekaisaran Ottoman dengan si
 ## Tahun-tahun Terbaru
 Setelah penangkapannya, Shamil dikirim ke Saint Petersburg untuk bertemu Tsar Alexander II, yang saat itu diasingkan ke Kaluga dekat Moskow. Mengeluhkan iklim di situ, ia diizinkan pada Desember 1868 untuk pindah ke Kiev, di mana ia ditugaskan di sebuah istana di Jalan Alexandrovskaya dan hidup di bawah pengawasan 'ketat namun tidak memberatkan'. Gaya hidup mewah tampak cocok baginya, seperti yang dibuktikan oleh surat-suratnya dari Kiev. {cite:wikipedia-imam-shamil-en}
 
-Pada tahun 1859, ia menulis kepada salah satu putranya: "Atas kehendak Tuhan, penguasa mutlak, aku jatuh ke tangan orang-orang kafir... Dan kaisar agung telah menempatkan aku di sini... Di sebuah rumah tinggi yang luas dengan karpet dan segala kebutuhan" — seperti yang dilaporkan artikel Inggris tentangnya. {cite:wikipedia-imam-shamil-en}
+Pada tahun 1859, ia menulis kepada salah satu putranya: "Atas kehendak Tuhan, penguasa mutlak, aku telah jatuh ke tangan orang yang tidak percaya"; "Kaisar agung telah menempatkan aku di sini"; "Di sebuah rumah tinggi yang luas dengan karpet dan segala kebutuhan"—seperti yang dilaporkan artikel Inggris tentangnya. {cite:wikipedia-imam-shamil-en}
 
 Pada tahun 1869, ia mendapat izin untuk melakukan ziarah ke Mekah: ia melakukan perjalanan dari Kyiv ke Odessa, kemudian berlayar ke Istanbul, di mana Sultan Abdulaziz menyambutnya dan tinggal sebagai tamu di Istana Topkapi. Di Mekah, ia bertemu Emir Abdelkader Al-Jazairi dan mereka berbicara selama ibadah haji. {cite:wikipedia-imam-shamil-en}
 

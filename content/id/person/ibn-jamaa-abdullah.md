@@ -2,11 +2,11 @@
 id: person/ibn-jamaa-abdullah
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/ibn-jamaa-abdullah.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/ibn-jamaa-abdullah.md}
 ---
 ## Ringkasan
-Majd al-Din ibn Jama'ah al-Kinani al-Maqdisi al-Shafi'i, muezzin aliran Tamaj dan pengkhotbahnya; ia adalah tokoh sastra, guru, dan penyair yang terkemuka. Ia lahir di Yerusalem pada tahun 779 H. Ia menghafal Al-Quran, Minhaj, dan Alfiyyah. Ia belajar hukum di bawah putranya Sheikh Abu al-Abbas Ahmad al-Maqdisi, tata bahasa dengan putranya Sheikh Yahya, dan belajar madhhab dari putranya Sheikh Yahya, serta tafsir dari Sheikh Suleiman ibn Rumaytha yang suci. Ia belajar dengan mereka dan menjadi orator wakil, sehingga memberinya posisi yang baik. {cite:shadharat-dhahab}
+Majd al-Din ibn Jama'ah al-Kinani al-Maqdisi, muezzin Shafi'i dan penceramah di sekolah Al-Tamaj; seorang penulis, guru, dan penyair terkemuka, lahir di Yerusalem pada tahun 779; ia menghafal Al-Qur'an, Minhaj, dan Alfiyya. Ia belajar hukum di bawah putranya Sheikh Abu al-Abbas Ahmad al-Maqdisi, mempelajari tata bahasa di bawah putranya Sheikh Yahya, belajar madhhab dari putranya Sheikh Yahya, dan tafsir dari Sheikh Sulayman ibn Rumaytha yang berbudi luhur. Ia belajar dengan mereka dan menjadi wakil dalam khotbah — yang memberinya status baik. {cite:shadharat-dhahab}
 
 ## Fatwa-nya
-Sheikh Sheikh al-Islam Zakariya belajar di bawah bimbingannya, dan ia mendedikasikan diri untuk mengeluarkan fatwa dan mengajar sepanjang hidupnya, serta dipecat dari peradilan Yerusalem untuk mengajar. {cite:shadharat-dhahab}
+Sheikh al-Islam Zakariya belajar di bawah bimbingannya; ia bekerja dan menghabiskan sisa hidupnya berpuasa dan mengajar, lalu beralih dari hakim Yerusalem ke dunia mengajar. {cite:shadharat-dhahab}
