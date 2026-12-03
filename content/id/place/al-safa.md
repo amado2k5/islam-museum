@@ -2,8 +2,8 @@
 id: place/al-safa
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-23, source: content/ar/place/al-safa.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/place/al-safa.md}
 ---
 
 ## Ringkasan
@@ -17,3 +17,6 @@ Buku ini tidak menggambarkan gunung maupun tempat pengelilingi dan perjuangan di
 
 ## Untuk pengunjung muda
 Al-Safa adalah sebuah gunung kecil dekat Ka'bah. Nabi naik ke atasnya dan memanggil orang-orang Mekah untuk mendengarkan pesannya.
+
+## Dalam Ensiklopedia Konten Islam
+Kartu tersebut menyebutkan bahwa Al-Safa adalah sebuah gunung kecil di sebelah timur Ka'bah di Mekah, dari mana ritual Sa'i dalam Haji atau Umrah dimulai, bahwa namanya muncul dalam Al-Qur'an, bahwa Al-Safa menyaksikan kisah Hagar dan putranya Ismail, serta bahwa Al-Safa terhubung dengan Gunung Abu Qubais hingga akhirnya terputus oleh ekspansi Saudi pada tahun 1375 H {cite:islamenc 103/5313}.

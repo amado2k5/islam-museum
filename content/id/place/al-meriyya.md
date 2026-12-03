@@ -2,13 +2,13 @@
 id: place/al-meriyya
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/place/al-meriyya.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/place/al-meriyya.md}
 ---
-## Ringkasan
-Sebuah kota Andalusia di tepi pantai. Al-Maqri menyebutkan bahwa kota ini memiliki benteng megah yang dikenal sebagai Kastil Khairan, dibangun oleh Abd al-Rahman al-Nasir, dan kota ini berkembang pesat selama masa pemerintahan al-Mansur, yang menunjuk tuannya Khayran sebagai gubernur. {cite:nafh-tib-maqqari p.199-200}
+## Ikhtisar
+Almería (Almería): Sebuah kota Andalusia di pesisir. Al-Maqri menyebutkan bahwa kota ini memiliki benteng yang dikenal sebagai Kastil Khiran, dibangun oleh Abd al-Rahman al-Nasir, dan pentingnya kota ini meningkat selama pemerintahan Al-Mansur, yang menunjuk kliennya Khiran sebagai atasnya. {cite:nafh-tib-maqqari p.199-200}
 
-## Industri dan Pengembangan Perkotaannya
-Almeria melampaui semua negara lain dalam kerajinan brokat, dan memiliki bengkel kerajinan. Al-Maqri melaporkan bahwa mereka memiliki delapan ratus alat tenun untuk pola tenun sutra, dan alat tenun pakaian berharga, brokat, askalatun, serta pakaian Jurjani dan Isfahani berjumlah seribu alat tenun, dan pemandian serta hotel sekitar seribu. Keranjangnya terdiri dari besi dan logam marmer. {cite:nafh-tib-maqqari p.199-200}
+## Huruf dan bangunannya
+Almeria melampaui semua tanah lain dalam produksi brokat sutra, dan ada gudang senjata di sana. Al-Maqri menyebutkan bahwa delapan ratus alat tenun di sana adalah strip sutra tenun, dan alat tenun untuk jubah mewah, brokat, slaqalat, dan pakaian Jurjani serta Isfahani mencapai satu juta alat tenun, dan pemandian serta penginapan mencapai sekitar seribu. Wilayahnya mencakup tambang besi dan marmer. {cite:nafh-tib-maqqari p.199-200}
 
-Abu Ja'far ibn Khatima menulis sebuah sejarah di dalamnya berjudul 'Keuntungan Al-Murayah.' {cite:nafh-tib-maqqari p.199-200}
+Abu Ja'far ibn Khatima menulis sebuah sejarah di sana yang disebut "Pembedaan Almeria." {cite:nafh-tib-maqqari p.199-200}

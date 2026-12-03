@@ -2,11 +2,11 @@
 id: place/akhisar
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/place/akhisar.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/place/akhisar.md}
 ---
-## Ringkasan
-Akhisar adalah sebuah kota di provinsi Manisa, terdaftar oleh Institut Arkeologi Jerman sebagai kota yang berpenghuni, dan memberinya nama lama "Thyatira." {cite:idai-gazetteer 2283106}
+## Ikhtisar
+Akhisar adalah sebuah kota di Provinsi Manisa, terdaftar oleh Institut Arkeologi Jerman sebagai tempat berpenduduk, dan di antara namanya disebut 'Thiatira'. {cite:idai-gazetteer 2283106}
 
 ## Dalam katalog Institut Arkeologi Jerman
-Katalog Institut Arkeologi Jerman mencatat situs ini dengan nomor 2283106 sebagai 'Akhisar' dalam bahasa Jerman, mengklasifikasikannya sebagai tempat berpenghuni, dan asal-usulnya dalam hierarki administratif adalah negara bagian Manisa. Nama-namanya meliputi 'Thyatira,' 'Axari,' 'Azarion,' dan 'Aq Hisar,' serta mengaitkannya dengan nomor 324698 di Geumiz. {cite:idai-gazetteer 2283106}
+iDAI.gazetteer, yang berafiliasi dengan Institut Arkeologi Jerman, mencantumkan tempat ini di bawah 2283106 dengan nama pilihan 'Akhisar' (dalam bahasa Jerman), dan diklasifikasikan sebagai tempat berpenduduk; unit utama dalam hierarki adalah unit administratif distrik Manisa. Di antara nama-nama yang tercatat adalah 'Theatera,' 'Aksaray,' 'Azarion,' dan 'Aq Hisar,' dan tempat ini terkait dengan nomor geomes 324698. {cite:idai-gazetteer 2283106}

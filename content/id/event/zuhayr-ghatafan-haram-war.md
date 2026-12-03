@@ -2,14 +2,14 @@
 id: event/zuhayr-ghatafan-haram-war
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/event/zuhayr-ghatafan-haram-war.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/event/zuhayr-ghatafan-haram-war.md}
 ---
-## Ringkasan
-Ini adalah perang dari zaman Arab sebelum Islam, yang diceritakan oleh Ibn al-Athir dari [[person/zuhayr-ibn-janab-al-kalbi|Zuhayr ibn Janab al-Kalbi]] dan [[group/ghatafan|Ghatafan]]. {cite:kamil-ibn-al-athir p.378}
+## Ikhtisar
+Ini adalah perang dari zaman Arab sebelum Islam, yang diceritakan oleh Ibn al-Athir dari [[person/zuhayr-ibn-janab-al-kalbi|Zuhair bin Janab al-Kalbi]] و [[group/ghatafan|Ghetvan]]. {cite:kamil-ibn-al-athir p.378}
 
 ## Alasannya
-Setelah Banu Baghayd ibn Rayth ibn Ghatafan menjadi bangga dan memilih pembantaian mereka di Sadda, sebuah suku dari Madhhij, mereka berkata, 'Mari kita ambil tempat suci seperti Mekah, di mana mangsanya tidak membunuh dan pembantunya tidak diganggu.' Jadi mereka membangun sebuah tempat suci dan penjaganya adalah Banu Murrah ibn Awf. {cite:kamil-ibn-al-athir p.378}
+Setelah Banu Boghd bin Rith bin Ghatafan menjadi kuat dan kaya dengan membunuh suku Sadah, salah satu suku Madhi, mereka berkata: "Kami akan mengambil tempat perlindungan seperti Mekah, di mana hewan buruan tidak dibunuh dan pengungsinya tidak diganggu." Mereka membangun tempat perlindungan suci, dan Banu Mara bin Awf bertanggung jawab atas hal itu. {cite:kamil-ibn-al-athir p.378}
 
-## Invasi
-Zuhayr mendengar hal ini, dan ia dipanggil pendeta karena pendapatnya, sehingga ia berkata tidak akan membiarkan Ghatafan mengambil tempat perlindungan selama ia masih hidup. Ia menyerang mereka, melawan mereka dengan ganas, dan mengalahkan mereka. Ia mengambil seorang ksatria dari mereka di tempat suci, membunuhnya, dan menutup tempat perlindungan itu. Kemudian ia pergi ke Ghatafan, mengembalikan para wanita, dan mengambil uangnya. {cite:kamil-ibn-al-athir p.378}
+## Serangan
+Ketika hal ini sampai ke Zuhair, yang disebut peramal karena suara pemerintahannya, ia berkata ia tidak akan meninggalkan Qutfan untuk mencari perlindungan selama hidupnya. Ia menyerang mereka, bertarung dengan ganas, dan mengalahkan mereka. Ia membawa salah satu ksatria mereka ke tempat perlindungan dan membunuhnya, mengakhiri perlindungan itu. Kemudian Ghatfan memberikan kebaikan, mengembalikan para wanita, dan mengambil kepemilikan. {cite:kamil-ibn-al-athir p.378}
