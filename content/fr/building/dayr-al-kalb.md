@@ -2,15 +2,11 @@
 id: building/dayr-al-kalb
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-building-5
-  source: content/en/building/dayr-al-kalb.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/building/dayr-al-kalb.md}
 ---
-## Vue d’ensemble
-Le Monastère du Chien est un monastère près de Ma’laniya, sur le versant d’une montagne où coule de l’eau. Ses cellules sont construites les unes au-dessus des autres sur la pente. {cite:umari-masalik-1924 p. 254}
+## Vue d'ensemble
+Deir al-Kalb est un monastère près de Ma'alaniya, sur le flanc de la montagne d'où coule l'eau. Ses cellules sont construites en piles lors de l'ascension du sommet. {cite:umari-masalik-1924 p. 254}
 
-## La description d’al-Umari
-On y trouve oliviers, grenadiers, myrtes, vignes, safran et beaucoup de narcisses ; ses moines possèdent des exploitations dans la plaine. Ya’qub le comptait parmi les trois merveilles du monde et disait qu’il avait la propriété de guérir la morsure d’un chien enragé. Une fête y attire des chrétiens qui viennent y séjourner et des musulmans qui viennent regarder et se divertir. {cite:umari-masalik-1924 p. 254}
+## Description d'Al-Omari
+Cet endroit abrite des olives, des grenades, des myrtes, des vignes, du safran et de nombreux narcisses, et ses moines possèdent des fermes sur les plaines. Jacob considère cela comme l'une des trois merveilles du monde et affirme que cet endroit a la capacité de guérir les morsures de chien fou. Ce festival organise une fête où les chrétiens viennent séjourner et où les musulmans viennent voir et profiter de leur temps. {cite:umari-masalik-1924 p. 254}

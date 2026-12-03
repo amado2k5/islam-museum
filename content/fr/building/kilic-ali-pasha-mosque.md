@@ -2,22 +2,19 @@
 id: building/kilic-ali-pasha-mosque
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-building-9
-  source: content/en/building/kilic-ali-pasha-mosque.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/building/kilic-ali-pasha-mosque.md}
 ---
-## Résumé
-Kılıç Ali Pasha Camii se dresse à Tophane sur la rive européenne du bas Bosphore, juste hors des murs de Galata ; Sinan la construisit pour le grand amiral Kılıç Ali Pasha en 1580–1581, alors que, selon Freely, l’architecte était dans sa quatre-vingt-onzième année {cite:freely-ottoman-architecture-2011 p.308}.
 
-## Fondateur et bâtiment
-Né Occhiali en Calabre, le fondateur fut capturé par des pirates algériens et passa quatorze ans esclave aux galères avant d’entrer comme capitaine au service de Süleyman, devenu musulman sous le nom d’Uluç Ali ; seul officier turc à se distinguer à Lépante en 1571, il fut nommé grand amiral par Selim II et renommé Kılıç Ali {cite:freely-ottoman-architecture-2011 p.308}. Après avoir repris Tunis aux Espagnols en 1573, il se retira à Istanbul ; lorsqu’il demanda à Murat III la permission de bâtir une mosquée, raconte-t-on, le sultan lui dit de la construire sur la mer, son domaine : il remblaya donc un tronçon de rivage hors des murs de Galata et y éleva sa mosquée {cite:freely-ottoman-architecture-2011 p.310}. Freely note que Sinan, qui avait toujours évité d’imiter directement Sainte-Sophie, conçut ici presque une réplique réduite — l’une de ses œuvres les moins réussies selon lui {cite:freely-ottoman-architecture-2011 p.310-311}. Ali Pasha mourut en 1587, réputé le plus riche sujet du sultan {cite:freely-ottoman-architecture-2011 p.310}.
+## Résumé
+La mosquée Kilic Ali Pacha à Tobhana, sur la côte inférieure européenne du Bosphore, en dehors des murs de Galata ; construite par Sinan pour le commandant de la flotte Kilij Ali Pacha en 1580-1581 apr. J.-C., à l'âge de quatre-vingt-onze ans, selon les archives de Freilly. {cite:freely-ottoman-architecture-2011 p.308}.
+
+## Des histoires de constructeur et d'un constructeur
+Son fondateur venait d'Italie, originaire de Calabre, nommé Ojali. Il fut capturé par des pirates algériens alors qu'il était jeune, passa quatorze ans comme esclave dans le monde de l'aviron, puis entra au service de Soliman comme commandant, embrassa l'islam et reçut le nom d'Ououj Ali. Il fut le seul officier turc exceptionnel lors de la bataille de Lepante en 1571, si bien que Selim II le nomma commandant de flotte et le nomma Kilij Ali {cite:freely-ottoman-architecture-2011 p.308}. Après avoir reconquis Tunis aux mains de l'Espagne en 1573, il se retira à Istanbul avec l'intention de construire sa mosquée ; l'histoire raconte que lorsqu'il demanda la permission à Murad III, celui-ci lui dit sarcastiquement de la construire sur la mer, car c'était son royaume. Il construisit une partie de la mer à l'extérieur des murs de Galata et y fit construire une mosquée par-dessus {cite:freely-ottoman-architecture-2011 p.310}. Freilly nota que Sinan — qui toute sa vie évita la tradition directe de Sainte-Sophie — prévoyait de construire une version semi-miniature du bâtiment, le considérant comme l'un des bâtiments les moins réussis {cite:freely-ottoman-architecture-2011 p.310-311}. Ali Pacha mourut en 1587 après J.-C. et est considéré comme le sujet le plus riche du sultan {cite:freely-ottoman-architecture-2011 p.310}.
 
 ## Pour les jeunes visiteurs
-Un marin italien capturé devint le plus grand amiral de la flotte ottomane ; quand il demanda au sultan où construire sa mosquée, celui-ci plaisanta : « sur la mer ». Il remblaya alors une partie du rivage pour le faire.
+Un capitaine italien fut capturé et devint le plus grand prince de la marine ottoman ; lorsqu'il demanda une place pour sa mosquée, le sultan répondit en plaisantant : « Son fils est au bord de la mer », alors il reconstruisit une partie de la mer et y fit construire sa mosquée.
 
 ## Notes de conservation
-- Source consultée : Freely, *A History of Ottoman Architecture* (2011), p. 308–311 (Kılıç Ali Pasha Camii).
-- Le récit de la construction sur la mer et l’estimation de fortune sont donnés comme anecdotes dans la source et relayés comme telles.
+- المصدر المقروء: Freely, A History of Ottoman Architecture (2011)، ص308-311 ⁦(قسم Kılıç Ali Pasha Camii)⁩.
+- L'histoire de « Son Fils au bord de la mer » et la richesse estimée sont poursuivies comme récits à la source et sont également racontés.

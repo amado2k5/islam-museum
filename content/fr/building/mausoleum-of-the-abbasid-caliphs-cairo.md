@@ -2,20 +2,17 @@
 id: building/mausoleum-of-the-abbasid-caliphs-cairo
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-building-11
-  source: content/en/building/mausoleum-of-the-abbasid-caliphs-cairo.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/building/mausoleum-of-the-abbasid-caliphs-cairo.md}
 ---
-## Vue d’ensemble
-Le mausolée des califes abbassides dans l’enceinte de [[building/sayyida-nafisa-mosque|Sayyida Nafisa]] est attribué à l’époque ayyoubide ; son plus ancien cénotaphe inscrit, celui d’Abu Nadla, envoyé du calife mort en 1242, pourrait dater l’édifice. Creswell le proposait comme destinataire, sans certitude ; l’échelle évoque une tombe royale et l’on a proposé al-Adil II, déposé par al-Salih en 1240. Pour Yeomans, il paraît assez certain qu’il ne fut pas bâti pour les califes abbassides. {cite:yeomans-islamic-cairo-2006 p.121} {cite:yeomans-islamic-cairo-2006 p.121}
+## Résumé
+Le dôme du calife abbasside à la réhabilitation de Mashhad [[building/sayyida-nafisa-mosque|Nona Nafisa]] Un monument associé à l'ère ayyoubide, la plus ancienne chronique qui y figure porte sur Abu Nadhla, l'envoyé du calife, décédé en 1242 apr. J.-C., et il se peut que cette date soit la de la coupole. {cite:yeomans-islamic-cairo-2006 p.121} Cresswell suggère que le dôme fut construit pour lui, ce qui reste incertain ; sa taille indique un dôme royal, et on dit qu'il fut préparé pour Al-Adil II, qui fut renversé par al-Salih Ayyub en 1240 apr. J.-C. ; selon Youmans, il est plus probable que le dôme n'ait pas été construit pour le calife abbasside. {cite:yeomans-islamic-cairo-2006 p.121}
 
-## Les défunts
-Après le sac mongol de Bagdad en 1258, [[person/baybars|Baybars]] rétablit au Caire un califat nominal en installant al-Mustansir en 1261 ; ses successeurs et lui donnaient au régime prestige religieux, sans pouvoir politique. La première inhumation califale datable est celle d’al-Wathiq en 1341 ; auparavant, les principales sont celles des fils de Baybars, Anas Bay (mort en 1266) et Umar (1269). {cite:yeomans-islamic-cairo-2006 p.121} {cite:yeomans-islamic-cairo-2006 p.122} {cite:yeomans-islamic-cairo-2006 p.122}
+## Qui est enterré à l'intérieur
+Après la chute de Bagdad aux mains des Mongols en 1258 apr. J.-C., elle se releva [[person/baybars|Baybars]] Califat nominal au Caire avec l'arrivée d'al-Mustansir en 1261 apr. J.-C., et lui et ses successeurs devinrent des symboles accordant un statut religieux à l'État mamelouk sans autorité politique. {cite:yeomans-islamic-cairo-2006 p.121} {cite:yeomans-islamic-cairo-2006 p.122} La plus ancienne inhumation d'un calife fut celle d'al-Wathiq en 1341 apr. J.-C. La sépulture la plus importante avant lui fut celle des fils de Baybars Anas Bey (mort en 1266 ap. J.-C.) et Umar (mort en 1269 ap. J.-C.). {cite:yeomans-islamic-cairo-2006 p.122}
 
-## Édifice et décor
-La composition ressemble à la tombe de [[building/shajarat-al-durr-tomb|Shajar al-Durr]] : cube sous coupole carénée, transition à gradins percée de trois fenêtres par côté ; chaque mur extérieur a trois niches carénées à rosettes et entrelacs, la centrale servant de porte sauf côté qibla, marqué par le mihrab saillant. Dedans, panneaux carénés cannelés en soleil fatimide, garnis de muqarnas dans une arabesque de stuc en dentelle encadrée de coufique ; au-dessus, fenêtres de stuc et verre coloré, coupole et transition peintes de médaillons, inscriptions et rinceaux rouges, jaunes, bleu sombre et blancs. {cite:yeomans-islamic-cairo-2006 p.122} {cite:yeomans-islamic-cairo-2006 p.123}
+## Construction et décoration
+Sa structure ressemble à un dôme [[building/shajarat-al-durr-tomb|Shajar al-Durr]]: Un cube surmonté d'un dôme avec des morceaux brisés et une zone de transition en escaliers ; de chaque côté se trouvent trois fenêtres, chaque mur extérieur comportant trois arcs avec des arcs brisés, des rosettes et des tresses, et au centre une porte sauf le mur de qibla où le mihrab dépasse. {cite:yeomans-islamic-cairo-2006 p.122} À l'intérieur, on trouve des panneaux aux arcs nervurés brisés rappelant la lumière fatimide, couverts de muqarna, encadrés de plâtre arabesque semblable à de la dentelle, et des rubans cufiques, surmontés de vitraux enduits. Le dôme et la zone de transition sont peints de coupes, d'inscriptions et de branches en rouge, jaune, bleu foncé et blanc. {cite:yeomans-islamic-cairo-2006 p.123}
 
-Le décor serait de Baybars, malgré une délicatesse étrangère à sa sévère mosquée cairote ; il honore peut-être ses fils ou serait, selon Hillenbrand, « un acte de piété pour le califat ressuscité », approbation de l’orthodoxie sunnite par le nouveau régime comme à al-Shafi’i. Yeomans y voit un édifice de transition, ayyoubide puis investi d’un sens nouveau sous les Mamelouks. {cite:yeomans-islamic-cairo-2006 p.123} {cite:yeomans-islamic-cairo-2006 p.123}
+On pense que cette décoration fut l'œuvre de Baybars, bien que son raffinement ne ressemblât pas à la fermeté de la mosquée du Caire ; peut-être pour honorer ses deux fils, ou comme suggéra Hillebrand, « un acte pieux au nom du calife vivant », ce dôme, comme le mausolée Shafi'i, fut donc le signe du soutien du nouvel État mamelouk à la secte sunnite. {cite:yeomans-islamic-cairo-2006 p.123} Yumanz la considère comme une structure transitoire construite durant l'ère ayyoubide et qui a acquis un nouveau sens durant l'ère mamelouke. {cite:yeomans-islamic-cairo-2006 p.123}

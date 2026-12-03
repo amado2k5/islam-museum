@@ -2,15 +2,12 @@
 id: building/al-haram-al-sharif
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-building-1
-  source: content/en/building/al-haram-al-sharif.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/building/al-haram-al-sharif.md}
 ---
+
 ## Résumé
-Al-Haram al-Sharif est l’esplanade du sanctuaire de la mosquée Aqsa à Jérusalem, abritant le Dôme du Rocher, ses coupoles et ses arcades ; al-Muqaddasi la décrit dans Ahsan al-Taqasim. Le nom provient d’une description de référence ouverte (Wikidata), et les détails ne sont pas encore vérifiés sur cette page {cite:wikidata}.
+Le Sancte des Saints est le site sacré de la mosquée Al-Aqsa à Jérusalem, et comprend le Dôme du Rocher, son dôme et ses arches ; Al-Qudsi le décrit dans son livre « La Meilleure Division ». Ce nom est tiré d'une description de référence ouverte (Wikidata), et ses détails n'ont pas été vérifiés sur cette page {cite:wikidata}.
 
 ## Dans les sources
-La mosquée Aqsa située dans ce sanctuaire est nommée dans le verset du Voyage nocturne ; les sources de la Sunna, de la sira et les livres d’histoire transmettent des récits sur Bayt al-Maqdis et ses environs. La page de ce lieu dans le navigateur des lieux sacrés rassemble ces mentions par corpus.
+La mosquée Al-Aqsa située dans ce site sacré est nommée dans le verset « Le Voyage de Nuit », et les sources sunnah, biographies et livres d'histoire contiennent des rapports sur Jérusalem et ses environs ; cette page du site dans l'Explorateur du Site Saint recueille ces souvenirs organisés par collection.

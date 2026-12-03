@@ -2,18 +2,15 @@
 id: building/amir-khayrbak-complex
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-building-2
-  source: content/en/building/amir-khayrbak-complex.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/building/amir-khayrbak-complex.md}
 ---
-## Vue d’ensemble
-La conquête ottomane ne mit pas immédiatement fin à l’architecture mamelouke, et l’un des plus beaux édifices de cette période est la mosquée de l’émir Khayrbak (1520-1521), rue Bab al-Wazir près de la Citadelle ; la carte de Yeomans donne 1502. {cite:yeomans-islamic-cairo-2006 p.151} {cite:yeomans-islamic-cairo-2006 p.233} Khayrbak, gouverneur d’Alep, connaissait la cour ottomane comme diplomate ; al-Ghuri lui confia l’aile gauche à [[event/marj-dabiq-922|Marj Dabiq]] et, à un moment décisif, il passa du côté de Selim, qui le nomma gouverneur d’Égypte, acte que Yeomans qualifie de trahison ; Khayrbak adopta le vêtement, la langue et la culture ottomans. {cite:yeomans-islamic-cairo-2006 p.233}
+## Résumé
+La conquête ottomane ne mit pas immédiatement fin à l'architecture mamelouke. L'un des plus beaux bâtiments de cette période fut la mosquée du prince Khayr Bey (1520-1521 ap. J.-C.) sur la rue Bab al-Wazir, près de la forteresse ; la carte de Yomanz l'indique en 1502 apr. J.-C. {cite:yeomans-islamic-cairo-2006 p.151} {cite:yeomans-islamic-cairo-2006 p.233} Khayr Bey, le représentant d'Alep, était diplomate à la cour ottomane, et Al-Ghuri l'imita au combat [[event/marj-dabiq-922|Marj Dabiq]] Al-Maysara al-Maysara, qui à des moments critiques prit parti pour Selim et l'emmena en Égypte, que Yumanz qualifia de traître ; Khair Bey adopta des vêtements, de la langue et de la culture ottomans. {cite:yeomans-islamic-cairo-2006 p.233}
 
-## L’édifice
-Il ne construisit pas dans le style ottoman : la mosquée est l’un des édifices mamelouks tardifs les plus singuliers, avec une coupole aux arabesques entrelacées qui égale les réalisations de Qaytbay, un minaret sur base carrée avec un fût octogonal à niches en carène et un cylindre de brique couvert de stuc géométrique, dont le pavillon supérieur a été retiré. {cite:yeomans-islamic-cairo-2006 p.233} Le plan irrégulier et anguleux du mausolée attire le regard depuis Bab al-Wazir, et un arc le relie au palais de l’[[building/amir-alin-aq-palace-cairo|émir Alin Aq]], que Khayrbak réaménagea et habita, association inhabituelle de tombeau et de palais. {cite:yeomans-islamic-cairo-2006 p.233}
+## Construction
+La mosquée n'a pas été construite dans le style ottoman ; c'est plutôt l'un des bâtiments mamelouks tardifs les plus remarquables : un dôme à arabesques entrelacés parallèlement à l'œuvre de Qaitbay, une tour sur une base carrée avec des barres octogonales et des niches courbes, et une autre brique cylindrique avec des inscriptions géométriques en plâtre, dont le plafond a été retiré. {cite:yeomans-islamic-cairo-2006 p.233} Le plan irrégulier du dôme aux angles aigus attire l'attention de la rue Bab El-Wazir, et ce dôme est relié par une arche à un palais [[building/amir-alin-aq-palace-cairo|Prince Allen Aq]] qui fut rénové par Khayr Bek et habité par lui, un arrangement rare reliant la tombe au palais. {cite:yeomans-islamic-cairo-2006 p.233}
 
-## La salle de prière
-La salle de prière est unique, s’écartant du plan de la qa’a : trois travées voûtées d’arêtes en pierre ablaq, avec un lanternon octogonal au-dessus du centre ; un toit de bois était peut-être prévu, mais la pénurie de bois imposa des voûtes de pierre, comme le suggèrent les arcs obstruant les fenêtres au-dessus du mihrab ; les voûtes pourraient aussi refléter une influence syrienne liée aux années de Khayrbak à Alep. {cite:yeomans-islamic-cairo-2006 p.234}
+## Maison de prière
+Cette maison de prière est unique et différente du style de la salle : trois tuiles avec un dôme croisé en pierre blanche et une lanterne octogonale au centre. On soupçonne que le toit en bois était effectivement prévu, si bien que la rareté du bois a forcé la construction d'un dôme en pierre. Cela est indiqué par l'arc bloquant la fenêtre au-dessus du mihrab ; le dôme pourrait être une relique levantienne en raison du grand temple de Khayr Bey à Alep. {cite:yeomans-islamic-cairo-2006 p.234}

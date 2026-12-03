@@ -2,24 +2,21 @@
 id: building/dar-al-nadwa
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-building-4
-  source: content/en/building/dar-al-nadwa.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/building/dar-al-nadwa.md}
 ---
+
 ## Résumé
-Dar al-Nadwa était la maison d’assemblée de [[group/quraysh|Quraysh]], fondée par [[person/qusayy-ibn-kilab|Qusayy ibn Kilab]] au nord de la mosquée de la [[building/kaaba|Kaaba]], avec une porte ouvrant sur celle-ci. C’est là que se décidaient les affaires de Quraysh {cite:mubarakpuri-raheeq p.30} {cite:ibn-hisham-sira 1/125}.
+Complexe Dar Al-Nadwa [[group/quraysh|Quraysh]] qu'il a fondé [[person/qusayy-ibn-kilab|Qusai bin Kilab]] Du côté nord d'une mosquée [[building/kaaba|Ka'bah]] Il ouvrit la porte de la mosquée, où les affaires des Quraysh étaient détaillées. {cite:mubarakpuri-raheeq p.30} {cite:ibn-hisham-sira 1/125}.
 
-## Son mérite
-Le Nectar cacheté note que cette maison distinguait Quraysh, car elle assurait l’unité de leur parole et réglait les différends pacifiquement {cite:mubarakpuri-raheeq p.30} {cite:mubarakpuri-raheeq p.31} {cite:ikhbar-al-kiram p.152} {cite:muhadarat-tarikh-al-umam-al-islamiyya 1/36}. Sa présidence fut la première marque publique de l’autorité de Qusayy. On y délibérait des affaires graves qui survenaient et on y mariait les filles {cite:mubarakpuri-raheeq p.31}.
+## Sa vertu
+Le nectar scellé mentionnait que cette maison avait un avantage sur les Quraysh car elle garantissait l'unité du mot et la meilleure solution aux problèmes {cite:mubarakpuri-raheeq p.30} {cite:mubarakpuri-raheeq p.31} {cite:ikhbar-al-kiram p.152} {cite:muhadarat-tarikh-al-umam-al-islamiyya 1/36}. Son leadership fut la première manifestation du leadership de Qusay, où ils discutèrent de la gravité des problèmes auxquels ils étaient confrontés et marièrent leurs filles {cite:mubarakpuri-raheeq p.31}.
 
-## Après Qusayy
-Qusayy légua la présidence de la maison à son fils Abd al-Dar. Après le partage des charges avec les Banu Abd Manaf, Dar al-Nadwa, la bannière et la garde de la Kaaba restèrent aux mains des Banu Abd al-Dar {cite:mubarakpuri-raheeq p.31} {cite:ibn-hisham-sira 1/129-132}. Voir [[concept/manasib-quraysh|les charges de Quraysh]].
+## Après Qusay
+Qusay confia la direction de la maison à son fils Abd al-Dar, et les séminaires, bannières et le salon de coiffure restèrent entre les mains de Banu Abd al-Dar après avoir partagé leurs fonctions avec Banu Abd Manaf {cite:mubarakpuri-raheeq p.31} {cite:ibn-hisham-sira 1/129-132}. voir [[concept/manasib-quraysh|La position des Quraysh]].
 
-## Ce qui n’est pas couvert ici
-La réunion de Quraysh à Dar al-Nadwa pour comploter contre le Prophète avant l’Hégire (Le Nectar cacheté, p. 158) sera présentée lorsque l’article atteindra ce passage.
+## Ce qui n'est pas mentionné ici
+La réunion des Quraysh à Dar al-Nadwa pour conspirer contre le Prophète avant la migration (Al-Rahiq, p. 158) fut rapportée à son arrivée.
 
 ## Pour les jeunes visiteurs
-Dar al-Nadwa était le grand conseil de La Mecque, où les anciens de Quraysh se réunissaient pour s’accorder sur leurs affaires importantes.
+Dar al-Nadwa était le Grand Conseil de La Mecque où les cheikhs Quraysh se réunissaient pour s'entendre sur leurs affaires importantes.

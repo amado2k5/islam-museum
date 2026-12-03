@@ -2,15 +2,12 @@
 id: building/masjid-al-khayf
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-building-10
-  source: content/en/building/masjid-al-khayf.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/building/masjid-al-khayf.md}
 ---
-## Vue d’ensemble
-À Masjid al-Khayf à [[place/mina|Mina]], le sultan [[person/qaytbay|al-Ashraf Qaytbay]] ordonna en 874 H/1469 un [[building/sabil-of-qaytbay-mina|sabil]] accolé à droite de l’entrée, à façade de marbre jaune et quatre fenêtres, une porte sur la route et une autre vers la mosquée. {cite:haddad-asbila-makka-madina-2004 p.42}
+## Vue d'ensemble
+À la mosquée Al-Khaif le [[place/mina|La mienne]], Sultan [[person/qaytbay|Ashraf Qitbay]] En 874 H / 1469 ap. J.-C., il demanda [[building/sabil-of-qaytbay-mina|Sabel]] La mosquée est située à droite de l'entrée, avec une façade en marbre jaune et quatre fenêtres : une porte donnant sur la rue et une autre sur la mosquée. {cite:haddad-asbila-makka-madina-2004 p.42}
 
-## L’eau dans la mosquée
-La mosquée avait une ancienne citerne intérieure ; les travaux de Qaytbay ajoutèrent une citerne extérieure alimentant la première par un canal bien construit enduit de chaux, recreusèrent un puits revêtu face au portail et blanchirent tout l’intérieur et l’extérieur, selon Najm al-Din Umar ibn Fahd cité par al-Haddad. {cite:haddad-asbila-makka-madina-2004 p.42} {cite:haddad-asbila-makka-madina-2004 p.43}
+## L'eau dans la mosquée
+La mosquée possède un ancien puits à l'intérieur ; Le travail de Qaitbay ajouta un nouveau réservoir d'eau externe pour alimenter le réservoir intérieur à travers des canaux calcaires bien tapissés, creusa le puits en couches qui traverse la porte et blanchit complètement la mosquée à la chaux à l'intérieur comme à l'extérieur, comme l'explique Najm al-Din Umar ibn Fahd dans la citation d'al-Haddad. {cite:haddad-asbila-makka-madina-2004 p.42} {cite:haddad-asbila-makka-madina-2004 p.43}

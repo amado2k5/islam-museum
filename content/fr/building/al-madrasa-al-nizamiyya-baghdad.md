@@ -2,22 +2,18 @@
 id: building/al-madrasa-al-nizamiyya-baghdad
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-building-2
-  source: content/en/building/al-madrasa-al-nizamiyya-baghdad.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/building/al-madrasa-al-nizamiyya-baghdad.md}
 ---
-## Vue d’ensemble
-La madrasa Nizamiyya de Bagdad fut la première des madrasas fondées par le vizir [[person/nizam-al-mulk|Nizam al-Mulk al-Tusi]], et la plus célèbre. Sa construction commença en 457 H. {cite:tarikh-islam-hasan-ibrahim p.25} {cite:tarikh-islam-hasan-ibrahim p.285}
+## Vue d'ensemble
+Cette école est une école ordinaire à Bagdad et fut la première école fondée par un ministre [[person/nizam-al-mulk|Nizam al-Malik al-Tusi]], et la plus célèbre. La construction commença en 457 H. {cite:tarikh-islam-hasan-ibrahim p.25} {cite:tarikh-islam-hasan-ibrahim p.285}
 
-## Les autres établissements
-Des madrasas semblables furent ensuite créées à Nishapur, Ispahan, Hérat, Bassora, Mossoul et Amid. {cite:tarikh-islam-hasan-ibrahim p.285}
+## Branches
+Des écoles religieuses similaires furent ensuite établies à Nishapur, Ispahan, Herat, Bassorah, Mossoul et Umad. {cite:tarikh-islam-hasan-ibrahim p.285}
 
-## Enseignement et rayonnement
-L’enseignement y fut d’abord confié à l’Imam des deux sanctuaires, al-Juwayni, puis à Abu Ishaq al-Shirazi. Elle devint l’un des principaux établissements sunnites, et les madrasas ultérieures de Bagdad et d’ailleurs suivirent son modèle. {cite:tarikh-islam-hasan-ibrahim p.285}
+## Enseignement et statut
+L'éducation y fut initialement confiée à l'imam al-Haramayn al-Juwayni, puis à Abu Ishaq al-Shirazi. Cette église devint l'une des principales institutions sunnites, et plus tard des écoles religieuses à Bagdad et ailleurs suivirent ses traces. {cite:tarikh-islam-hasan-ibrahim p.285}
 
-Des califes y prièrent, et Nizam al-Mulk lui-même la visita pour inspecter sa bibliothèque. {cite:tarikh-islam-hasan-ibrahim p.285}
+Les califes priaient là-bas, et Nizam al-Mulk lui-même visitait la bibliothèque. {cite:tarikh-islam-hasan-ibrahim p.285}
 
-Voir aussi [[building/al-madrasa-al-bayhaqiyya|la madrasa Bayhaqiyya]], qu’al-Subki et al-Suyuti considéraient comme antérieure à celles de Nizam al-Mulk.
+Voir aussi [[building/al-madrasa-al-bayhaqiyya|École Behaqia]], qui était considéré par Al-Subki et Al-Suyuti comme plus âgé que Nizam al-Mulk.

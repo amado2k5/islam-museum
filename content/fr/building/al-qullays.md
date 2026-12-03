@@ -2,18 +2,14 @@
 id: building/al-qullays
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-building-2
-  source: content/en/building/al-qullays.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/building/al-qullays.md}
 ---
-## Vue d’ensemble
-Al-Qullays : l’église qu’Abraha construisit au Yémen et appela la Kaaba yéménite, afin d’y détourner le pèlerinage des Arabes — prélude à la campagne de l’Éléphant.
+## Vue d'ensemble
+Al-Qalis : L'église construite par Abraha au Yémen et nommée Ka'bah yéménite pour détourner les pèlerinages arabes — cette église est le précurseur de la Campagne des éléphants.
 
-## Le récit
-Une fois maître du gouvernement du Yémen, Abraha entreprit de diffuser la religion chrétienne avec la plus grande énergie et à la plus vaste échelle, jusqu’à bâtir au Yémen une église appelée la Kaaba yéménite, dans l’intention d’y détourner le pèlerinage des Arabes et de démolir la Maison de Dieu à La Mecque {cite:mubarakpuri-raheeq}.
+## L'histoire
+Après qu'Abraha eut pris le pouvoir du gouvernement yéménite, il commença à répandre le christianisme avec un grand enthousiasme et une grande diffusion, allant jusqu'à construire une église au Yémen appelée la Ka'bah du Yémen, dans le but de convertir les pèlerinages arabes là-bas et de détruire la Maison de Dieu à La Mecque {cite:mubarakpuri-raheeq}.
 
 ## Pour les jeunes visiteurs
-Al-Qullays est une grande église qu’Abraha construisit pour rivaliser avec la Kaaba de La Mecque ; son projet échoua, comme le raconte le Coran dans la sourate al-Fil.
+Al-Quliz est une grande église construite par Abraha pour rivaliser avec la Ka'bah de La Mecque ; cependant, son plan échoua, comme mentionné dans le Coran dans la sourate Al-Fil.

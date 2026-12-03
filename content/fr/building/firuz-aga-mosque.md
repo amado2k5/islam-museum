@@ -2,21 +2,18 @@
 id: building/firuz-aga-mosque
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-building-6
-  source: content/en/building/firuz-aga-mosque.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/building/firuz-aga-mosque.md}
 ---
-## Résumé
-Firuz Ağa Camii est une minuscule mais élégante mosquée au sud du début de Divan Yolu, près de l’ancien Hippodrome, sur la route suivant le tracé de la Mésè, artère principale de Constantinople byzantine {cite:freely-ottoman-architecture-2011 p.214-215}.
 
-## L’édifice
-Son intérêt dépasse sa taille, car elle appartient au style « préclassique » ou de Bursa d’avant 1500 : construite en 1491 pour Firuz Ağa, grand trésorier, Hazinedarbaşı, de Beyazit II, elle est du type le plus simple — salle carrée sous coupole sans fenêtres sur pendentifs en nid d’abeilles, petit porche à trois travées et minaret exceptionnellement à gauche {cite:freely-ottoman-architecture-2011 p.215}. Le tombeau de Firuz Ağa, sarcophage de marbre, repose sur la terrasse près de la mosquée {cite:freely-ottoman-architecture-2011 p.215}.
+## Résumé
+La mosquée Fairuz Agha est une petite mosquée élégante située sur le côté sud du Yolo Diwan, près du site de l'ancien hippodrome, qui est la rue suivant le monument Messi — la principale rue byzantine de Constantinople {cite:freely-ottoman-architecture-2011 p.214-215}.
+
+## Sa construction
+Son importance est plus grande que sa taille car elle était l'une des mosquées avant 1500 apr. J.-C., c'est-à-dire dans le style « pré-classique » ou bourse : construite en 1491 pour Firuz Agha, grand trésorier (trésorerie de Darbashi), sous le règne de Bayezid II, et ce type est le plus simple — une pièce carrée couverte d'une fenêtre en dôme dans une niche interconnectée, précédée de trois portiques et d'une tour inhabituelle sur le côté gauche. {cite:freely-ottoman-architecture-2011 p.215}. Et la tombe de Firouz Agha est un cercueil de marbre sur le balcon à côté de la mosquée {cite:freely-ottoman-architecture-2011 p.215}.
 
 ## Pour les jeunes visiteurs
-Près de la plus ancienne rue d’Istanbul se dresse une petite mosquée construite en 1491 par le trésorier du sultan — petite, mais parmi les plus anciennes de la ville.
+À côté de la plus vieille rue d'Istanbul se trouve une petite mosquée construite par Khazin Sultan en 1491 après J.-C. — petite mais l'une des plus anciennes mosquées de toute la ville.
 
 ## Notes de conservation
-- Source lue : Freely, *A History of Ottoman Architecture* (2011), p. 214–215 (Firuz Ağa Camii).
+- المصدر المقروء : Freely, A History of Ottoman Architecture (2011)، ص214-215 (Firuz Ağa Camii).

@@ -2,18 +2,15 @@
 id: building/agra-fort
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-building-1
-  source: content/en/building/agra-fort.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/building/agra-fort.md}
 ---
-## Vue d’ensemble
-Le fort d’[[place/agra|Agra]], appelé Fort rouge, doit à [[person/jalal-al-din-akbar|Akbar]] sa grande enceinte de grès rouge haute de vingt mètres : elle dessine un arc dont le côté droit fait face à la Yamuna, avec le palais d’Akbar construit le long de son sommet. De ce palais, seul subsiste le Jahangiri Mahal, [[person/shah-jahan-mughal|Shah Jahan]] ayant démoli le reste pour ses bâtiments de marbre. {cite:brookes-gardens-of-paradise-1987 p.133} {cite:brookes-gardens-of-paradise-1987 p.155}
+## Résumé
+Château [[place/agra|Je déteste ça]], connu sous le nom de Château Rouge, a commencé [[person/jalal-al-din-akbar|Plus grand]] Son grand mur était en grès rouge, de vingt mètres de haut, en forme d'arc droit faisant face à la rivière Jemna, et il fit construire son palais au sommet. Il ne resta que le palais de Jahangiri, car [[person/shah-jahan-mughal|Shah Jahan]] Il détruisit ce qu'il avait fait pour construire son palais en marbre. {cite:brookes-gardens-of-paradise-1987 p.133} {cite:brookes-gardens-of-paradise-1987 p.155}
 
-## Les palais et jardins de Shah Jahan
-Les cours intérieures mènent à l’Anguri Bagh dans le zenana et au Khas Mahal, qui domine ce jardin quadripartite avec son bassin central surélevé en marbre ; ses quatre parties étaient plantées de fleurs vives produisant un effet de tapis. Une cascade de marbre, avec des niches pour les fleurs le jour et les lampes la nuit, comme au Cachemire, relie le bassin à un plus grand plan d’eau devant le Khas Mahal ; c’est ici que Shah Jahan célébra les noces de ses fils [[person/dara-shikoh|Dara Shikoh]] et Shah Shuja. {cite:brookes-gardens-of-paradise-1987 p.154} {cite:brookes-gardens-of-paradise-1987 p.156} Une autre cour, le Machchi Bhawan (« place des Poissons »), fut dépouillée de ses fontaines et bassins par les Jats de Bharatpur au XVIIIe siècle. {cite:brookes-gardens-of-paradise-1987 p.157}
+## Palais Shah Jahan et jardins
+La cour intérieure mène à l'Angori Bagh (vignoble) dans la section du harem, et à la boutique privée donnant sur ce jardin rectangulaire avec une piscine surélevée en marbre au centre, dont les pièces sont plantées de fleurs éclatantes qui ressemblent à des tapis. Entre l'étang et le grand étang devant la pièce privée se trouvent des pentes de marbre avec des parterres de fleurs pendant la journée et des lumières la nuit, comme dans les jardins fruitiers du Cachemire. Shah Jahan y célébra le mariage de ses fils [[person/dara-shikoh|Soupirs]] Et le brave roi. {cite:brookes-gardens-of-paradise-1987 p.154} {cite:brookes-gardens-of-paradise-1987 p.156} Quant à la cour de la « Mahi Bhuon » (Place des Poissons), ses fontaines et bassins furent démolayés par le Jatat Bharatpur au XVIIIe siècle. {cite:brookes-gardens-of-paradise-1987 p.157}
 
-## La réclusion de Shah Jahan
-Après qu’[[person/aurangzeb-mughal|Aurangzeb]] se fut proclamé empereur en 1658, Shah Jahan fut retenu huit ans dans son palais de marbre à l’intérieur du fort, regardant vers le mausolée de son épouse, jusqu’à sa mort en 1666 ; il fut alors inhumé auprès d’elle au [[building/taj-mahal|Taj Mahal]]. {cite:brookes-gardens-of-paradise-1987 p.159}
+## Penjara Shah Jahan
+Après qu'il ait annoncé [[person/aurangzeb-mughal|Aurangzeb]] Il devint empereur en 1658 apr. J.-C. Shah Jahan resta emprisonné pendant huit ans dans son palais en marbre à l'intérieur de la forteresse, face au tombeau de son mari, jusqu'à sa mort en 1666 apr. J.-C. et fut enterré à ses côtés à [[building/taj-mahal|Taj Mahal]]. {cite:brookes-gardens-of-paradise-1987 p.159}

@@ -2,15 +2,15 @@
 id: group/zughba-arabs
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/group/zughba-arabs.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/group/zughba-arabs.md}
 ---
 ## Vue d'ensemble
-Zughba est une branche des [[group/banu-hilal|Banu Hilal]] ibn Amir. Ibn Khaldun affirme que leurs terres natales se trouvaient dans les terres de Zanata, et qu'ils étaient un peuple très nombreux. {cite:tarikh-ibn-khaldun-ibar}
+Le Fluff est une branche de [[group/banu-hilal|Bani Hilal]] Ibn Amir. Ibn Khaldun disait que leur patrie se trouvait dans le pays de Zanta, et qu'ils faisaient partie des nombreuses nations. {cite:tarikh-ibn-khaldun-ibar}
 
 ## Leur histoire
-Les districts d'al-Zab, Biskra et ce qui les séparait jusqu'aux régions de Tlemcen passèrent sous leur domination. Il y eut des guerres et de longues rencontres entre eux et les Banu Ya'la, les émirs de Tlemcen. {cite:tarikh-ibn-khaldun-ibar}
+Les régions de Zab et Bikra, voire la région de Tlemcen, étaient sous leur contrôle. De longues guerres et confrontations eurent lieu entre eux et Banu Ya'al, le prince de Tlemcen. {cite:tarikh-ibn-khaldun-ibar}
 
-Ibn Khaldun affirme que la plupart des commandants arabes dans les conflits du Maghrib central sont sortis d'eux, à l'époque des Banu Abd al-Wad et des Banu Marin. {cite:tarikh-ibn-khaldun-ibar}
+Ibn Khaldun a déclaré que la plupart des dirigeants arabes du conflit du Maghreb moyen sont apparus entre eux durant les périodes Banu Abd al-Wad et Banu al-Marin. {cite:tarikh-ibn-khaldun-ibar}
 
-Une seconde source est nécessaire : les dates, et une seconde source autre que celle d'Ibn Khaldun.
+La deuxième source est nécessaire : la date, et d'autres sources en dehors d'Ibn Khaldun.

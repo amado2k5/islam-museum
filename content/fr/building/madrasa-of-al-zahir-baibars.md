@@ -2,21 +2,17 @@
 id: building/madrasa-of-al-zahir-baibars
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-building-10
-  source: content/en/building/madrasa-of-al-zahir-baibars.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/building/madrasa-of-al-zahir-baibars.md}
 ---
-## Vue d’ensemble
-La madrasa Zahiriyya de Rukn al-Din Baybars al-Bunduqdari au Caire, entre les deux palais. {cite:khitat-maqrizi-1998 p.1061}
+## Résumé
+École Zahiriya Rukniya Baybarsi Bendakdari au Caire, parmi les Kasserine. {cite:khitat-maqrizi-1998 p.1061}
 
 ## Origine
-Al-Maqrizi dit que la salle du Jujubier et la salle des Tentes devinrent l’origine de la Zahiriyya. La première fut achetée près de la madrasa Salihiyya puis vendue à al-Malik al-Zahir Baybars en jumada II 660 H. {cite:khitat-maqrizi-1998 p.1343}
+Al-Maqrizi mentionne que la Salle de Sidra et la Salle de Kheim furent l'origine de l'école Zahiriyyah Rukniyah, après que la Salle de Sidra fut achetée à côté de l'école Salihiyah puis vendue au roi Al-Zahir Baybars à Jumada al-Akhirah en 660 H. {cite:khitat-maqrizi-1998 p.1343}
 
 ## Son mihrab
-Selon al-Maqrizi, après la fin de l’État fatimide, l’emplacement d’une porte du palais fatimide devint le mihrab de la madrasa d’al-Zahir Rukn al-Din Baybars. {cite:khitat-maqrizi-1998 p.1194}
+Al-Maqrizi mentionna que l'emplacement de l'une des portes du palais fatimide devint, après la chute de l'État fatimide, le mihrab de l'école Al-Zahir Rukn al-Din Baybars. {cite:khitat-maqrizi-1998 p.1194}
 
-## Chez Yeomans
-De la madrasa de [[person/baybars|Baybars]] (1262), près du mausolée d’al-Salih rue al-Mu’izz, seule une partie de salle de l’angle sud-ouest subsiste ; c’était une grande madrasa cruciforme pour chaféites et hanafites. Au-dessus des linteaux de fenêtres, des motifs hexagonaux serrés rappellent les meilleurs bois ayyoubides ; entre eux et l’ornement de pointes de lance supérieur figurent deux lions affrontés, animaux héraldiques de Baybars présents aussi à la base du Burg al-Siba (tour des Lions) de la Citadelle. {cite:yeomans-islamic-cairo-2006 p.129} {cite:yeomans-islamic-cairo-2006 p.129}
+## Say Yomans
+Il n'y a plus d'écoles. [[person/baybars|Baybars]] (1262 ap. J.-C.) adjacente au dôme d'Al-Salih sur la rue Al-Mu'izz, à l'exception d'une partie de la salle dans le coin sud-ouest ; c'était une grande école croisée planifiée par Shafi'i et Hanafi. {cite:yeomans-islamic-cairo-2006 p.129} Au-dessus du rebord de la fenêtre se trouve une dense décoration hexagonale rappelant le plus beau bois ayyoubide, et entre eux et la décoration de la pointe de lance se trouvent deux lions opposés, le rang de Baybars, également visible autour de la base de la Tour du Lion dans la forteresse. {cite:yeomans-islamic-cairo-2006 p.129}

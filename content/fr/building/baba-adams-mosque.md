@@ -2,15 +2,12 @@
 id: building/baba-adams-mosque
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-building-3
-  source: content/en/building/baba-adams-mosque.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/building/baba-adams-mosque.md}
 ---
-## Vue d’ensemble
-La mosquée de Baba Adam, saint patron de la localité, se dresse sur l’ancien site hindou de Rampal, dans le district de Dhaka, où Raja Ballal Sena bâtit son palais, à un demi-mille au nord du Ballalbari. {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 138} Son inscription arabe de deux lignes en naskh commence par un verset coranique sur les mosquées et le hadith relatif à leur construction, puis indique que l’éminent Malik Kafur construisit cette grande mosquée au temps du sultan Jalal al-Dunya wa al-Din Abu al-Muzaffar Fath Shah, fils de Mahmud Shah, à la mi-rajab 888 (août 1483). {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 138}
+## Vue d'ensemble
+La mosquée Baba Adam, sainte patronne de cette région, est située sur l'ancien site hindou de Rampal, dans la région de Dhaka, où le roi Bilal Sena fit construire son palais, situé à un demi-mile au nord de Bilal Bari. {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 138} Il l'écrivit en écriture Naskh en deux vers en arabe, commençant par le verset « Et la mosquée appartient à Allah » et un hadith sur la construction de la mosquée, puis nota que le roi Al-Mu'azzam, roi de Kafur, fit construire cette grande mosquée sous le règne du sultan Jalal al-Dunya wa al-Din Abu al-Muzaffar Fath Shah, fils de Mahmoud Shah, à la mi-Rajab 888 H (août 1483). {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 138}
 
-## L’édifice
-C’est un bâtiment simple et modeste, plus petit que les mosquées à dix coupoles, divisé par une colonnade à trois arcs en deux nefs et trois travées, et couvert de six coupoles hémisphériques très rénovées récemment. {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 138} Il mesure 43 sur 36 pieds à l’extérieur et 34 sur 22 à l’intérieur, et remploie des piliers de pierre sculptés de facture hindoue, larges de 20 pouces, octogonaux à la base et à seize côtés au-dessus, qu’Asutosh Gupta appelait les « massues » de Ballal Sena. {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 138} Le mur de la qibla comporte trois mihrabs, dont le central est le plus orné, avec un arc polylobé sur des piliers sculptés et des rosaces dans les écoinçons. {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 140} L’auteur y voit une préfiguration des mosquées à six coupoles de Sailkuppa, à Jessore, et de Satgaon, à Hooghly. {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 140}
+## Le bâtiment
+Une structure simple et modeste, plus petite qu'une mosquée à dix dômes, divisée par une rangée de trois arcs en deux portiques et trois niches, couverte de six dômes hémisphèrenels qui ont été largement rénovés à l'époque moderne. {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 138} Ses dimensions extérieures sont de 43 × 36 pieds et les parties intérieures de 34 × 22 pieds. Il possède des colonnes de pierre sculptées par des artisanats hindous, de 20 pouces de diamètre, avec une base octogonale contenant soixante corps, que Asutosh Gupta appelle le « club Bilal Sena ». {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 138} Sur les murs de la qibla se trouvent trois mihrabs, décorés au centre d'arcs lobés sur des colonnes sculptées et de rosettes sur son kwashat. {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 140} L'auteur estime qu'il a ouvert la voie à six mosquées à dôme à Sailkupa dans le Jesore et à Satgaon dans le Hooghly. {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 140}

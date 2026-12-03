@@ -2,20 +2,17 @@
 id: building/bab-zuwayla
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-building-3
-  source: content/en/building/bab-zuwayla.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/building/bab-zuwayla.md}
 ---
-## Vue d’ensemble
-Bab Zuwayla est la porte sud du Caire fatimide, construite en 1091-1092 lors de la reconstruction des murailles par [[person/badr-al-jamali|Badr al-Jamali]] ; l’axe nord-sud de la ville, la rue al-Mu’izz, aboutit à cette porte et à [[building/bab-al-futuh|Bab al-Futuh]]. {cite:yeomans-islamic-cairo-2006 p.45} {cite:yeomans-islamic-cairo-2006 p.49} Son nom fut repris d’une porte d’al-Mansuriyya en Tunisie, nommée d’après les troupes africaines. {cite:yeomans-islamic-cairo-2006 p.44}
+## Résumé
+Bab Zuweila, la porte fatimide au sud du Caire, fut construite entre 1091 et 1092 après J.-C. [[person/badr-al-jamali|Badr Al-Jamali]] pour le mur, et se termine par [[building/bab-al-futuh|Bab al-Futuh]] L'axe nord-sud de la ville est la rue Al-Muizz. {cite:yeomans-islamic-cairo-2006 p.45} {cite:yeomans-islamic-cairo-2006 p.49} Son nom est tiré d'une des portes Mansouriya en Tunisie et porte le nom de soldats africains. {cite:yeomans-islamic-cairo-2006 p.44}
 
-## La structure
-Comme Bab al-Futuh, elle possède de grandes tours semi-circulaires en maçonnerie pleine sur les deux tiers de leur hauteur ; leurs façades lisses de pierre courbe ne sont animées que par des archères et une moulure délimitant un panneau vertical peu profond couronné d’un arc brisé. {cite:yeomans-islamic-cairo-2006 p.49} Les flancs intérieurs des tours présentent des panneaux en retrait à arcs lobés de style mauresque, que Yeomans considère comme les plus anciens de ce type au Caire. {cite:yeomans-islamic-cairo-2006 p.49} Entre les tours, une porte en plein cintre porte une galerie, au-dessus de laquelle un arc ouvert en plein cintre forme une épaisse voûte en berceau ; la galerie aurait accueilli les musiciens accompagnant les cortèges cérémoniels traversant la porte. {cite:yeomans-islamic-cairo-2006 p.49}
+## Construction
+La tour comporte deux grandes tours semi-circulaires comme la tour Bab al-Futuh, des bâtiments robustes atteignant les deux tiers de leur hauteur, avec une façade lisse en pierre seulement taillée par des gouttières et une ossature définissant une dalle verticale peu profonde menant à des arcs en pointe. {cite:yeomans-islamic-cairo-2006 p.49} Sur le côté intérieur de la tour se trouve un panneau concave à arcs lobés de style marocain, considéré par Youmanz comme le plus ancien exemple de ce type au Caire. {cite:yeomans-islamic-cairo-2006 p.49} Entre les deux tours se trouve une porte en demi-cercle avec un balcon, surmontée d'un arc en plein milieu qui s'ouvre comme un épais dôme en tonneau. On pense que ce balcon était utilisé pour les musiciens accompagnant les processions officielles au passage. {cite:yeomans-islamic-cairo-2006 p.49}
 
-Le vestibule intérieur était autrefois flanqué de deux niches semi-circulaires, dont celle de l’est fut modifiée par al-Mu’ayyad ; l’ensemble est couvert d’une coupole peu élevée sur pendentifs, à la manière byzantine. {cite:yeomans-islamic-cairo-2006 p.49}
+La façade intérieure est entourée de deux absides semi-circulaires, dont la partie orientale n'est pas soutenue, et l'ensemble de l'espace est recouvert par un dôme peu profond en forme de triangle byzantin rond. {cite:yeomans-islamic-cairo-2006 p.49}
 
-## Les minarets
-Les tours portent deux des plus beaux minarets mamelouks du Caire (1420), desservant la mosquée voisine du sultan [[person/al-muayyad-shaykh|al-Mu’ayyad Shaykh]]. {cite:yeomans-islamic-cairo-2006 p.49}
+## Tours
+Les deux tours abritent deux des plus belles tours mameloukes du Caire (1420 apr. J.-C.), qui servent la mosquée du sultan [[person/al-muayyad-shaykh|Al-Muayyad Sheikh]] Voisins. {cite:yeomans-islamic-cairo-2006 p.49}
