@@ -8,6 +8,10 @@ label:
   ur: "الحسن بن علی الجوہری"
 roles: [muhaddith]
 gender: male
+names:
+  - { kind: nisba, lang: ar, value: "الشيرازي" }
+  - { kind: nisba, lang: ar, value: "البغدادي" }
+  - { kind: laqab, lang: ar, value: "المقنعي" }
 summary:
   ar: "الحسن بن علي بن محمد، أبو محمد الجوهري، محدث قالوا إنه انتهى إليه علو الرواية في الدنيا، شيرازي الأصل بغدادي الإقامة والوفاة، أملى مجالس كثيرة، ٣٦٢؟ إلى ٤٥٤هـ."
   en: "Al-Hasan ibn Ali ibn Muhammad, Abu Muhammad al-Jawhari, a hadith scholar of whom it was said that the height of transmission in the world came to him; of Shirazi origin, he lived and died in Baghdad, dictated many sessions, 362(?) to 454 AH (972 to 1062)."
@@ -19,7 +23,7 @@ summary:
 wings: [people]
 regions: [levant-iraq]
 periods: [period/buyid-seljuk-fatimid-era]
-sources: [source/al-aalam, source/wikidata, source/alam-zirikli-dar-al-ilm-2002]
+sources: [source/al-aalam, source/wikidata, source/alam-zirikli-dar-al-ilm-2002, source/shadharat-dhahab]
 external_ids:
   wikidata: Q124497680
   viaf: "90063734"

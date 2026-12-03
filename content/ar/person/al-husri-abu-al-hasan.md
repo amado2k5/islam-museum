@@ -1,12 +1,17 @@
 ---
 id: person/al-husri-abu-al-hasan
 lang: ar
-source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/al-husri-abu-al-hasan.md}
+source_lang: ar
+translators: []
+provenance: { generated_by: "Claude Code subagent (prose-gaps verifier)", model: claude-sonnet-5-5, run: prose-gaps-vast-43, source: "Ibn Khallikan, Wafayat al-A'yan, vol. 3 pp. 331-334; Ibn al-Imad, Shadharat al-Dhahab, vol. 5 pp. 381-383" }
 ---
 ## موجز
-الشاعر وكاتب الأغاني أبو الحسن الخسري، الذي عاش في سبتة، كان ابن عم أبو إسحاق الخسري، مؤلف زهر العدب، علي بن عبد الغني الفهري؛ كان شاعرا وشاعرا موثوقا، أعمى وضعيف. بعد أنقاض قيروان، غادر، تنافس ملوك الطائفة وتنافسوه، ثم ضمته طنجة. {cite:shadharat-dhahab p. 386-387}
+أبو الحسن علي بن عبد الغني الفهري الحصري القيرواني، المقرئ الضرير الشاعر المشهور، نزيل سبتة. {cite:wafayat-ayan vol. 3 p. 331} {cite:shadharat-dhahab vol. 5 p. 381}
 
-## القراءات والقصائد
-كان ملما بطرق القراءة والقراءات، وكان يقرأ للناس في سبتة وأماكن أخرى. كما كتب مجموعة شعرية تحتوي على أغنية بعنوان "يا ليلة الضواحي، متى ستأتي؟"; توفي في عام 488 هجري. {cite:shadharat-dhahab p. 386-387}
+## قدومه إلى الأندلس
+ينقل ابن خلكان عن ابن بسام صاحب الذخيرة أنه كان بحر براعة ورأس صناعة وزعيم جماعة، طرأ على جزيرة الأندلس منتصف المائة الخامسة من الهجرة بعد خراب وطنه من القيروان، فتهادته ملوك طوائفها وتنافسوا فيه. ويضيف ابن بسام أنه كان فيما بلغه ضيق العطن مشهور اللسان يتلفت إلى الهجاء، وأنه لما خلع ملوك الطوائف اشتملت عليه مدينة طنجة وقد ضاق ذرعه وتراجع طبعه. {cite:wafayat-ayan vol. 3 p. 331} {cite:wafayat-ayan vol. 3 p. 332} وينقل ابن العماد الكلام نفسه عن ابن بسام، ويصفه بأنه كان مقرئاً محققاً وشاعراً مفلقاً، مدح ملوكاً ووزراء، وكان ضريراً. {cite:shadharat-dhahab vol. 5 p. 381} {cite:shadharat-dhahab vol. 5 p. 382}
+
+## القراءات والشعر
+يقول ابن خلكان إنه ابن خالة أبي إسحاق الحصري صاحب زهر الآداب. ويذكر عن ابن بشكوال في كتاب الصلة وعن الحميدي أنه كان عالماً بالقراءات وطرقها، وأقرأ الناس القرآن الكريم بسبتة وغيرها، وله قصيدة نظمها في قراءة نافع عدد أبياتها مائتان وتسعة، وله ديوان شعر، ومن قصائده السائرة القصيدة التي أولها «يا ليل الصب متى غده». {cite:wafayat-ayan vol. 3 p. 332} ويذكر أنه دخل الأندلس بعد ذلك وامتدح المعتمد وغيره، وتوفي سنة 488هـ بطنجة. {cite:wafayat-ayan vol. 3 p. 334}
+
+ويذكره ابن العماد في وفيات سنة 488هـ. {cite:shadharat-dhahab vol. 5 p. 381}

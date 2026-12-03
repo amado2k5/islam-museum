@@ -11,8 +11,8 @@ summary:
   id: "Abu Muhammad al-Hasan ibn Musa ibn Akht dari Abu Sahl ibn Nawbakht adalah seorang teolog dan filsuf yang bergabung dengan sekelompok ulama filsafat seperti Abu Uthman al-Dimashqi, Ishaq, Thabit, dan lainnya. Kaum Mu'tazilit mengklaimnya dan Syiah mengklaimnya, tetapi ia lebih dekat dengan kerajaan Syiah karena keluarga Nawbakht dikenal karena penampilan mereka yang menjaga Ali dan keturunannya. Ia adalah penyusun buku dan menyalin banyak hal dengan tulisan tangannya sendiri serta menulis karya-karya dan karya dalam teologi, filsafat, dan lainnya. Di antara bukunya adalah buku 'Pendapat dan Agama yang tidak ia selesaikan,' buku 'Penolakan Umat Reinkarnasi,' 'Hadis al-Milal,' penolakan terhadap buku Abu Isa tentang orang asing dari Timur, buku 'Ikhtisar al-Kawn wa al-Fad' oleh Aristantis, buku 'Ihtijij' oleh Umar ibn 'Abbad dan dukungan dari aljarannya, serta buku 'Imamamate, yang tidak selesai' {cite:fihrist-ibn-al-nadim p. 251-252}."
 wings: [people]
 external_ids: { wikidata: "Q1585571", viaf: "11146217698809140700" }
-sources: [source/fihrist-ibn-al-nadim, source/wikidata]
+sources: [source/fihrist-ibn-al-nadim, source/wikidata, source/al-aalam]
 status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 High)" }
 died: { edtf: "922~", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: EI2 ('al-Nawbakhti' / Wilferd Madelung; d. c. 310 AH) Confirmed on 13 November 2026 against Wikidata Q1585571 (P570, a statement with a reference), item revision 2554135715.", sources: [source/wikidata] }
 relations:
-  - { type: lived_in, target: place/damascus, note: "Place association from the person's nisba/name ⁦(الدمشقي)⁩; denotes association, not proven residence.", sources: [source/fihrist-ibn-al-nadim], confidence: low }
+  - { type: lived_in, target: place/baghdad, note: "al-Zirikli, al-A'lam, vol. 2 p. 224: he was of the people of Baghdad; replaces a Damascus edge made from the nisba of Abu Uthman al-Dimashqi, another man named in al-Fihrist.", sources: [source/al-aalam], confidence: medium }

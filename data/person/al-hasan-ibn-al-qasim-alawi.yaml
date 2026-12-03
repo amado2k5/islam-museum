@@ -17,7 +17,7 @@ periods: [period/abbasid-fragmentation]
 regions: [persia-central-asia]
 provenance: { layer: own-research, source: "al-Mas'udi, Muruj al-dhahab, ed. Mar'i (2005)", generated_by: "Claude (Haiku 5.5)" }
 external_ids: { wikidata: "Q5960492" }
-sources: [source/kamil-ibn-al-athir, source/muruj-mari-2005]
+sources: [source/kamil-ibn-al-athir, source/muruj-mari-2005, source/al-aalam]
 status: { review: draft, completeness: 1, generated_by: "Claude (Haiku 5.5); single source: Mar'i ed. (2005) juz' cited in summary" }
 died: { edtf: "927", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Ibn al-Athir (al-Kamil fi al-Tarikh 8/182; d. 315 AH) Agrees with Wikidata Q5960492 (P570, a statement without a reference), item revision 2414229154, read on 13 November 2026.", sources: [source/wikidata] }
 occupations:
@@ -27,4 +27,4 @@ occupations:
     note: "merge-map link from role 'missionary', Job Browser linking wave"
     sources: [source/kamil-ibn-al-athir, source/muruj-mari-2005]
 relations:
-  - { type: lived_in, target: place/daylam, note: "Place association from the person's nisba/name ⁦(الديلمي)⁩; denotes association, not proven residence.", sources: [source/kamil-ibn-al-athir, source/muruj-mari-2005], confidence: low }
+  - { type: lived_in, target: place/tabaristan, note: "al-Zirikli, al-A'lam, vol. 2 p. 210: the last man of the Alawid state in Tabaristan; replaces a Daylam edge made from the nisba of Makan ibn Kaki, a different man in the account.", sources: [source/al-aalam], confidence: medium }

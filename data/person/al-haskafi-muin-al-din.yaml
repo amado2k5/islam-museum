@@ -12,6 +12,7 @@ summary:
   tr: "Mu'in al-Din al-Haskafi Yahya bin Salama al-Shafi'i, yani Al-Khatib, Kifa kalesinden adını aldı; Kifa kalesinde büyüdü ve Bağdat'a geldi; burada fıkıh eğitimi aldı ve başarılı oldu. Mekamat yorumcusu vaiz Ebu Zekeriye el-Tabrizi'nin yanında edebiyat okudu, ardından memleketine döndü, Miafariqin'e yerleşti, hitablık görevleri üstlendi ve fetva vermek ve insanlara fayda sağlayan çalışmalarla meşgul olmakla görevlendirildi. Al-Imad, Al-Khuraida'da dönemin seçkin bir alimi olduğunu ve düzyazı ve şiirlerinde olduğunu söyledi. İbn Şahba, onun zarif süslemelerine, değerli paronomasia, etkileyici ve zarif ifadelerine ve sade, derin bir anlamı olduğunu söyledi; 551 Hicri'de öldü ve Şiiydi {cite:shadharat-dhahab p. 648-649}."
   id: "Mu'in al-Din al-Haskafi Yahya ibn Salama al-Shafi'i, dikenal sebagai Al-Khatib, dinamai dari benteng Kifa, benteng yang dipertahankan; ia tumbuh besar di benteng Kifa dan datang ke Baghdad, di mana ia belajar hukum hingga berprestasi. Ia belajar sastra di bawah pengkhotbah Abu Zakariya al-Tabrizi, seorang komentator maqamat, lalu kembali ke tanah airnya, menetap di Miafariqin, mengambil tugas pidato, dan diangkat untuk mengeluarkan fatwa serta terlibat dalam pekerjaan yang bermanfaat bagi masyarakat. Al-Imad mengatakan dalam Al-Khuraida bahwa ia adalah ulama terkemuka pada zamannya dalam prosa dan puisinya. Ibn Shahba mengatakan ia memiliki ornamen yang indah, paronomasia yang berharga, ekspresi yang fasih dan halus, serta makna yang sederhana dan mendalam; ia meninggal pada tahun 551 H dan merupakan seorang Syiah {cite:shadharat-dhahab hlm. 648-649}."
 gender: male
+born: { edtf: "1067", hijri: "0459", calendar: julian, precision: year, status: tradition, derived: true, note: "al-Zirikli, al-A'lam, vol. 8 p. 148, prints 459 to 551 AH = 1067 to 1156 CE.", sources: [source/al-aalam] }
 wings: [people]
 roles: [jurist, scholar, preacher]
 periods: [period/buyid-seljuk-fatimid-era]
@@ -29,7 +30,7 @@ provenance:
   source: "شذرات الذهب لابن العماد — الجزء الرابع، ممسوح مكتبة الحصاد (AAlexandrina-223861)، قراءة آبل فيجن"
   generated_by: "Devin (SWE-2 High) from Apple Vision OCR"
   run: lib-shadharat-batch-117
-sources: [source/shadharat-dhahab]
+sources: [source/shadharat-dhahab, source/wafayat-ayan, source/al-aalam]
 status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 High)" }
 occupations:
   - job: job/faqih

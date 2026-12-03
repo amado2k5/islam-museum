@@ -3,6 +3,8 @@ class: person
 label: { ar: "الحسن بن أبي الربيع", en: "al-Hasan ibn Abi'l-Rabi'", es: "al-Hasan ibn Abi'l-Rabi'", fr: "al-Hasan ibn Abi'l-Rabi'", ur: "الحسن بن ابی الربیع" }
 roles: [scholar]
 gender: male
+names:
+  - { kind: nisba, lang: ar, value: "الجرجاني" }
 died:
   hijri: "0263-05"
   status: tradition
@@ -23,7 +25,7 @@ provenance:
   source: "المنتظم لابن الجوزي ⁦(ط حيدرآباد 1357، ج5، سنة 263)⁩، قراءة آبل فيجن"
   generated_by: "Devin (SWE-2 Medium) from Apple Vision OCR"
   run: lib-muntazam-258-349-batch33
-sources: [source/muntazam-ibn-al-jawzi]
+sources: [source/muntazam-ibn-al-jawzi, source/shadharat-dhahab]
 status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 Medium)" }
 relations:
   - { type: died_in, target: place/al-karkh, note: "From text: died at Karkh", sources: [source/muntazam-ibn-al-jawzi] }
