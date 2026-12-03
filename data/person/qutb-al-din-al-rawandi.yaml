@@ -32,6 +32,6 @@ provenance:
 status:
   review: published
   completeness: 1
-died: { edtf: "1177", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: A'yan al-Shi'a (al-Amin) Confirmed on 13 November 2026 against Wikidata Q5952745 (P570, a statement with a reference), item revision 2555716221.", sources: [source/wikidata] }
+died: { edtf: "1177/1178", hijri: "0573", calendar: julian, precision: year, status: tradition, derived: true, note: "al-Zirikli (al-A'lam vol. 3 p. 104) gives 573 AH; his printed Gregorian equivalent \"1187\" does not match 573 AH, which runs from June 1177 to June 1178 (Julian), so the museum takes the Hijri year and converts it. Wikidata Q5952745 and A'yan al-Shi'a agree on 1177", sources: [source/al-aalam, source/wikidata] }
 relations:
   - { type: lived_in, target: place/rawand, confidence: low, note: "Association inferred from the nisba 'الراوندي'; specific birthplace or residence is not individually documented.", sources: [source/al-aalam] }

@@ -9,8 +9,8 @@ label:
 roles: [historian]
 gender: male
 summary:
-  ar: "علي بن أنجب «ابن الساعي»، مؤرخ بغدادي وخازن المستنصرية صاحب «الجامع المختصر» في خمسة وعشرين مجلداً؛ توفي سنة 674هـ ⁦(1275م)⁩."
-  en: "Taj al-Din “Ibn al-Sa'i” (1197–1275), Baghdadi historian and Mustansiriyya librarian, author of al-Jami' al-Mukhtasar."
+  ar: "علي بن أنجب «ابن الساعي»، مؤرخ بغدادي وخازن المستنصرية صاحب «الجامع المختصر» في خمسة وعشرين مجلداً؛ توفي سنة 674هـ ⁦(1275–1276م)⁩."
+  en: "Taj al-Din “Ibn al-Sa'i” (1197–1275/6; d. 674 AH), Baghdadi historian and Mustansiriyya librarian, author of al-Jami' al-Mukhtasar."
   es: "Taj al-Din “Ibn al-Sa'i” (1197-1275), historiador bagdadí y bibliotecario Mustansiriyya, autor de al-Jami' al-Mukhtasar."
   fr: "Taj al-Din « Ibn al-Sa'i » (1197-1275), historien de Baghdadi et bibliothécaire Mustansiriyya, auteur d'al-Jami' al-Mukhtasar."
   ur: "تاج الدین \"ابن الساعی\" (1197-1275)، بغدادی مورخ اور مستنصریہ لائبریرین، الجامع المختصر کے مصنف۔"
@@ -20,11 +20,11 @@ wings: [people]
 regions: [levant-iraq]
 periods: [period/crusades-ayyubid-mamluk]
 born: { edtf: "1197", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Siyar Agrees with Wikidata Q22933487 (P569, a statement without a reference), item revision 2552415503, read on 13 November 2026.", sources: [source/wikidata] }
-died: { edtf: "1276", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Siyar Agrees with Wikidata Q22933487 (P570, a statement without a reference), item revision 2552415503, read on 13 November 2026.", sources: [source/wikidata] }
+died: { edtf: "1275/1276", hijri: "0674", calendar: julian, precision: year, status: tradition, derived: true, note: "al-A'lam gives 674 AH = 1275 CE (vol. 4 p. 265); Wikidata gives 1276. The Hijri year 674 runs from 27 June 1275 to 14 June 1276 (Julian), so both CE years can be right; the museum records the Hijri year and both CE years. The earlier note \"Siyar\" is dropped.", sources: [source/al-aalam, source/wikidata] }
 relations:
   - { type: born_in, target: place/baghdad, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
   - { type: died_in, target: place/baghdad, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
-sources: [source/shadharat-dhahab, source/wikidata]
+sources: [source/shadharat-dhahab, source/wikidata, source/al-aalam]
 external_ids:
   wikidata: Q22933487
   viaf: "90045417"

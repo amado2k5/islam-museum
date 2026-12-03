@@ -8,7 +8,7 @@ status:
 provenance: { generated_by: "translator subagent (claude-vast-7, machine translation)", model: claude-haiku-5-5, run: claude-vast-7-translate, source: "content/en/person/muhammad-ibn-abd-allah-bulayhid.md" }
 ---
 ## Resumen
-Muhammad ibn Abdallah ibn Uzman ibn Sa'ud ibn Bulayhid, erudito saudí de la familia Bulayhid de Nachd. Nació en 1310 AH (1892 d. C.) y murió en 1377 AH (1957 d. C.). {cite:mawsuat-a3lam-ulama-adaba p.111}
+Muhammad ibn Abdallah ibn Uzman ibn Sa'ud ibn Bulayhid, erudito saudí de la familia Bulayhid de Nachd. Nació en 1300 AH (1883 d. C.) y murió en 1377 AH (1957 o 1958 d. C.), según al-Zirikli. {cite:al-aalam v.6 p.246-247}
 
 Se le menciona en las historias contemporáneas. Sus obras y su vida necesitan una fuente adicional.
 

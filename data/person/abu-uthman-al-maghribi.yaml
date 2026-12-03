@@ -17,7 +17,7 @@ summary:
   tr: "Said bin Selâm olan Ebu Osman el-Mağribî; Nişabur'da yerleşmiş, Allah'ı bilen bir sûfî. İbnü'l-İmâd vefatını 373 hicri yılının olayları arasında kaydetmiştir; Sülemî ise onun yüksek derece ve hâlinde bir benzerini görmediğini söylemiştir. {cite:shadharat-dhahab vol. 4 p. 394}"
   id: "Abu Utsman al-Maghribi, Sa'id bin Salam, seorang sufi arif yang menetap di Naisabur; as-Sulami menyatakan belum pernah melihat yang seperti dia dalam ketinggian derajat dan keadaan, dan Ibn al-Imad mencatat wafatnya pada tahun 373 H. {cite:shadharat-dhahab vol. 4 p. 394}"
 wings: [people]
-regions: [andalus-europe]
+regions: [persia-central-asia]
 periods: [period/abbasid-early]
 themes: [spirituality-and-sufism]
 sources: [source/al-aalam, source/shadharat-dhahab]
@@ -35,4 +35,4 @@ status:
 born: { edtf: "857", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Sulami (Tabaqat al-Sufiyya); al-Dhahabi Confirmed on 13 November 2026 against Wikidata Q2822181 (P569, a statement with a reference), item revision 2525225388.", sources: [source/wikidata] }
 died: { edtf: "983", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Sulami (Tabaqat al-Sufiyya); al-Dhahabi Confirmed on 13 November 2026 against Wikidata Q2822181 (P570, a statement with a reference), item revision 2525225388.", sources: [source/wikidata] }
 relations:
-  - { type: lived_in, target: place/maghreb, note: "Place association from the person's nisba/name ⁦(المغربي)⁩; denotes association, not proven residence.", sources: [source/al-aalam], confidence: low }
+  - { type: lived_in, target: place/nishapur, note: "Ibn al-Imad: Sa'id ibn Salam al-Maghribi, the Sufi who settled in Nishapur (Shadharat vol. 4 p. 394). The earlier Andalus region and Maghreb link rested only on the nisba al-Maghribi.", sources: [source/shadharat-dhahab], confidence: medium }

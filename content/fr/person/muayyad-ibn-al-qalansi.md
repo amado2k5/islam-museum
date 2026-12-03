@@ -2,8 +2,14 @@
 id: person/muayyad-ibn-al-qalansi
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/muayyad-ibn-al-qalansi.md}
+translators: ['Claude Haiku 5.5 (claude-haiku-5-5), machine translation, not read by a human']
+provenance: { generated_by: "translator subagent", model: claude-haiku-5-5, run: claude-vast-11-translate, source: "Ibn al-Imad, Shadharat al-dhahab (extracted text)" }
 ---
-## Vue d'ensemble
-Mu'ayyad Ibn al-Qalansi, ra'is de Damas de la maison des chroniqueurs Qalanisi ; il entendit Ibn Tabarzad et transmit en Égypte et Damas ; il mourut en Muharram 672 {cite:shadharat-dhahab p. 585}.
+## Aperçu
+Mu'ayyad Ibn al-Qalansi, ra'is (chef) de Damas, de la lignée des chroniqueurs al-Qalansi ; il a entendu Ibn Tabarzad, a transmis le hadith en Égypte et à Damas, et il est mort en Muharram 672 AH {cite:shadharat-dhahab p. 585}.
+
+## Chez Ibn al-Imad : Shadharat al-dhahab
+
+Parmi les décès de 672 AH, Ibn al-Imad cite al-Mu'ayyad ibn al-Qalansi, le ra'is (chef) de Damas, Abu al-Ma'ali As'ad ibn al-Muzaffar ibn As'ad ibn Hamza ibn Asad al-Tamimi. Il dit qu'il a entendu Ibn Tabarzad, qu'il a transmis le hadith en Égypte et à Damas, et qu'il est mort en Muharram. {cite:shadharat-dhahab vol. 7 p. 586}
+
+La note de l'éditeur renvoie à sa biographie dans al-Ibar (5/ 297) et dans al-Nujum al-zahira (7/ 241-242). {cite:shadharat-dhahab vol. 7 p. 586}

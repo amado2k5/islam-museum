@@ -16,4 +16,4 @@ His books include al-Najm min Kalam Sayyid al-Arab wa-l-Ajam (printed), al-Ghuru
 
 ## Death
 
-Al-Zirikli gives his death as 550 AH (1155 CE). {cite:al-aalam vol. 1 p. 259}
+Al-Zirikli gives his death as 550 AH (1155 CE) {cite:al-aalam vol. 1 p. 259}, and Ibn al-Imad's Shadharat lists him among the deaths of 550 AH {cite:shadharat-dhahab v.6 p.255}. A Wikidata statement, which this record carried earlier, has 3 Ramadan 549 AH; no source on the drive supports it.

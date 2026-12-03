@@ -13,7 +13,7 @@ external_ids: { wikidata: "Q1842675", viaf: "239252898" }
 relations:
   - { type: born_in, target: place/kufa, sources: [source/wikidata], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q186234)" }
   - { type: died_in, target: place/wasit, sources: [source/wikidata], confidence: medium, note: "Wikidata P20 place of death (Wikidata Q1462261)" }
-sources: [source/tabari-tarikh-abu-al-fadl, source/muruj-al-dhahab, source/bakr-umayyad-state-1134715, source/tabaqat-fuqaha-abbas-1981, source/taqrib-al-tahdhib, source/wikidata]
+sources: [source/tabari-tarikh-abu-al-fadl, source/muruj-al-dhahab, source/bakr-umayyad-state-1134715, source/tabaqat-fuqaha-abbas-1981, source/taqrib-al-tahdhib, source/wikidata, source/islamenc]
 provenance: { layer: own-research, generated_by: "Claude (Haiku 5.5) from Apple Vision OCR of Tabari, batch 3", sources: [source/tabari-tarikh-abu-al-fadl] }
 importance: 2
 status: { review: draft, completeness: 3, generated_by: "body pages read; Claude (Haiku 5.5)" }

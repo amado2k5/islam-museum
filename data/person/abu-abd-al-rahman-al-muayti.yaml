@@ -6,7 +6,7 @@ label:
   es: "al-Mu'ayti"
   fr: "al-Mu'ayti"
   ur: "المعطی"
-roles: [muhaddith]
+roles: [caliph]
 gender: male
 summary:
   ar: "عبد الله بن الوليد، أبو عبد الرحمن المعيطي، من سلالة أبي معيط، بويع بالخلافة في شرقي الأندلس ثم خلع، وتوفي في كتامة سنة 432 هـ عند الزركلي. {cite:al-aalam vol. 4 p. 102}"
@@ -17,9 +17,9 @@ summary:
   tr: "Abdullah ibn el-Velîd, Ebu Abdurrahman el-Muayti; Ebu Muayt soyundan, Şarkî Endülüs'te halife olarak biat alıp azledildi. Ez-Ziriklî vefatını Kutâme'de 432 H. olarak verir. {cite:al-aalam vol. 4 p. 102}"
   id: "Abdullah bin al-Walid, Abu Abd al-Rahman al-Mu'ayti, dari keturunan Abu Mu'ayt, dibaiat sebagai khalifah di timur Andalus lalu dilengserkan; al-Zirikli mencatat wafatnya di Kutama pada tahun 432 H. {cite:al-aalam vol. 4 p. 102}"
 wings: [people]
-regions: [levant-iraq]
+regions: [andalus-europe, maghreb]
 periods: [period/buyid-seljuk-fatimid-era]
-died: { edtf: "1041", precision: year, status: tradition, derived: true }
+died: { edtf: "1040/1041", hijri: "0432", calendar: julian, precision: year, status: tradition, derived: true, note: "al-Zirikli, al-A'lam vol. 4 p. 102: 432 AH = 1040 CE; 432 AH runs from September 1040 to August 1041", sources: [source/al-aalam] }
 sources: [source/al-aalam, source/wikidata]
 external_ids:
   wikidata: Q52153331
@@ -33,13 +33,10 @@ status:
   review: published
   completeness: 1
 occupations:
-  - job: job/muhaddith
+  - job: job/caliph
     kind: primary
     status: historical
-    note: "bootstrap from roles, 1 Nov 2026 merge map; dates, places and kind to be read in the Phase 3 sweep"
+    note: "al-Zirikli (vol. 4 p. 102): pledged allegiance as caliph in eastern al-Andalus by Mujahid of Denia, who then deposed and exiled him; the earlier muhaddith role is not supported by al-A'lam"
     sources: [source/al-aalam]
 relations:
-  - { type: born_in, target: place/misr, note: "Wikidata Q79 (P19); corroboration recommended.", sources: [source/wikidata], confidence: medium }
-  - { type: died_in, target: place/ketama, note: "Wikidata Q6395311 (P20); corroboration recommended.", sources: [source/wikidata], confidence: medium }
-  - { type: died_in, target: place/baghdad, note: "Wikidata Q1530 (P20); corroboration recommended.", sources: [source/wikidata], confidence: medium }
-  - { type: lived_in, target: place/abbasid-caliphate, note: "Wikidata Q12536 (P27); corroboration recommended.", sources: [source/wikidata], confidence: medium }
+  - { type: died_in, target: place/ketama, note: "al-Zirikli: he travelled at the end of his life to Kutama and died there (vol. 4 p. 102). The Wikidata places of birth (Egypt) and death (Baghdad) that this record carried are not in al-A'lam and are removed.", sources: [source/al-aalam], confidence: high }

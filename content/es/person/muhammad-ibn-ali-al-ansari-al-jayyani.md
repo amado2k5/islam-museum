@@ -2,11 +2,17 @@
 id: person/muhammad-ibn-ali-al-ansari-al-jayyani
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/muhammad-ibn-ali-al-ansari-al-jayyani.md}
+translators: ['Claude Haiku 5.5 (claude-haiku-5-5), machine translation, not read by a human']
+provenance: { generated_by: "translator subagent", model: claude-haiku-5-5, run: claude-vast-11-translate, source: "Ibn al-Imad, Shadharat al-dhahab (extracted text)" }
 ---
 
-## Visión general
-Abu Bakr Muhammad ibn Ali ibn Abdallah ibn Yasir al-Ansari al-Jayyani fue un erudito de hadices, comentarista y estudioso de las lecturas del Corán. Nació en Jaén, en al-Ándalus, en el año 492 de la Hégira (1098 d. C.). Posteriormente viajó a Oriente y se estableció en Damasco, donde enseñó el Corán. Falleció en el año 563 de la Hégira (1167 d. C.). {cite:mawsuat-a3lam-ulama-adaba}
+## Resumen
+Abu Bakr Muhammad ibn Ali ibn Abd Allah ibn Yasir al-Ansari al-Jayyani, estudioso del hadiz, comentarista y especialista en las lecturas del Corán. Nació en Jaén, en al-Ándalus, en 492 AH (1098 CE); luego viajó a Oriente y se estableció en Damasco, donde enseñaba el Corán. Murió en 563 AH (1167 CE). {cite:mawsuat-a3lam-ulama-adaba}
 
-Los detalles sobre sus profesores y obras requieren una fuente adicional.
+Los detalles de sus maestros y de sus obras necesitan una fuente adicional.
+
+## En Ibn al-Imad: Shadharat al-dhahab
+
+Entre los fallecidos del año 563 AH, Ibn al-Imad menciona a al-Jayyani, Abu Bakr Muhammad ibn Ali ibn Abd Allah ibn Yasir al-Ansari al-Andalusi. Dice que estudió fiqh en Damasco con Nasr Allah al-Misisi y recibió formación en adab allí. Cita a Ibn Asakir: «luego viajó conmigo (zamalani) a Bagdad»; oyó a Ibn al-Husayn, en Merv a Abu Mansur al-Kara'i, en Nishapur a Sahl al-Masjidi y a un grupo; finalmente se estableció en Alepo. Tenía buen conocimiento del hadiz. {cite:shadharat-dhahab vol. 6 p. 348-349}
+
+La nota del editor remite a su biografía en al-Ibar (4: 183), Siyar a'lam al-nubala' (20: 509-510) y al-Nujum al-zahira (5: 380), y señala que «al-Masjidi» es la lectura del texto impreso, de al-Ibar y de Siyar, mientras que el manuscrito A tiene «al-Mustajidi». {cite:shadharat-dhahab vol. 6 p. 348-349}

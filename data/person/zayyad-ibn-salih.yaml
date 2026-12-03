@@ -7,7 +7,7 @@ summary:
   id: "Ia pergi melewati Sungai Balkh pada tahun seratus tiga puluh lima, dan Abu Muslim dari Marw mendatangi beliau {cite:tabari-tarikh-abu-al-fadl j.7 hlm.466}."
 wings: [people]
 gender: male
-died: { edtf: "754", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Tarikh al-Rusul wa-al-Muluk (al-Tabari)" }
+died: { edtf: "0752/0753", hijri: "0135", calendar: julian, precision: year, status: tradition, derived: true, note: "توفي سنة 135هـ ⁦(752م)⁩ عند الزركلي {cite:al-aalam v.3 p.54-55}؛ وكانت القيمة 754 المسجلة هنا سابقاً بلا مصدر", sources: [source/al-aalam] }
 faith:
   - value: sunni
     basis: tradition
@@ -15,6 +15,6 @@ faith:
     sources: [source/encyclopaedia-of-islam-2]
 relations:
   - { type: traveled_to, target: place/balkh, sources: [source/tabari-tarikh-abu-al-fadl] }
-sources: [source/tabari-tarikh-abu-al-fadl]
+sources: [source/tabari-tarikh-abu-al-fadl, source/al-aalam]
 provenance: { layer: own-research, generated_by: "Claude (Haiku 5.5) from Apple Vision OCR of Tabari, batch 12", sources: [source/tabari-tarikh-abu-al-fadl] }
 status: { review: draft, completeness: 2, generated_by: "Claude (Haiku 5.5); body pages read" }

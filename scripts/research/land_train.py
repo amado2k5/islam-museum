@@ -22,6 +22,7 @@ import sys
 import yaml
 
 LANGS = ("ar", "en", "ur", "fr", "es", "tr", "id")
+DEBT = {"files": 0, "langs": 0}  # translation debt: prose files landed without every language (founder, 2 Dec 2026: translations are the last stage)
 
 
 ARABIC_PAREN = re.compile(r"(?<!\u2066)\(([^()\n]*[\u0600-\u06FF][^()\n]*)\)(?!\u2069)")
@@ -64,8 +65,9 @@ def check(pdir, m):
         if rel.startswith("content/") and rel.endswith(".md"):
             _, lang, cls, name = rel.split("/", 3)
             missing = [l for l in LANGS if f"content/{l}/{cls}/{name}" not in rels]
-            if missing:
-                return f"{cls}/{name[:-3]} lacks {','.join(missing)}"
+            if len(missing) == len(LANGS) - 1:
+                DEBT["files"] += 1
+            DEBT["langs"] += len(missing) if lang == "ar" else 0
         if rel.startswith("data/passage/quran-"):
             return "carries a Qur'an passage file"
     return None
@@ -165,6 +167,8 @@ def main(argv):
     with open(".cache/land-train-paths", "w", encoding="utf8") as fh:
         fh.write("\n".join(sorted(staged)) + "\n")
     print(f"applied {len(argv) - len(rejected)} packets, {len(staged)} paths (list in .cache/land-train-paths)")
+    if DEBT["langs"]:
+        print(f"translation debt of this train: {DEBT['langs']} language files missing on prose files landed in fewer than seven languages (final-stage translation)")
     return 1 if rejected else 0
 
 

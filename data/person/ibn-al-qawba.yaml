@@ -20,7 +20,7 @@ wings: [people]
 regions: [maghreb]
 periods: [period/mongol-post-mongol]
 born: { edtf: "1266", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Durar Agrees with Wikidata Q57749726 (P569, a statement without a reference), item revision 2533318827, read on 13 November 2026.", sources: [source/wikidata] }
-died: { edtf: "1337", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Durar Agrees with Wikidata Q57749726 (P570, a statement without a reference), item revision 2533318827, read on 13 November 2026.", sources: [source/wikidata] }
+died: { edtf: "1337/1338", hijri: "0738", calendar: julian, precision: year, status: tradition, derived: true, note: "al-A'lam (vol. 7 p. 35): 664-738 AH = 1266-1338 CE; Wikidata Q57749726 gives 1337. The Hijri year 738 runs from July 1337 to July 1338, so both CE years fit; the museum records the Hijri year", sources: [source/al-aalam, source/wikidata] }
 occupations:
   - job: job/faqih
     kind: primary
