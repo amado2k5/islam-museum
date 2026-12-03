@@ -2,25 +2,22 @@
 id: person/aghasi-mammadov
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-person-03
-  source: content/en/person/aghasi-mammadov.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/aghasi-mammadov.md}
 ---
-# Aghasi Mammadov
+
+# Agassi Mammadov
 
 ## Résumé
-Aghasi Aghagul oghlu Mammadov (né en 1980) est un boxeur azerbaïdjanais de la catégorie poids coqs, qui représenta deux pays aux Jeux olympiques, la Turquie puis l'Azerbaïdjan. Il naquit à Bakou le 1er juin 1980. {cite:wikipedia-aghasi-mammadov-en} {cite:wikipedia-aghasi-mammadov-ar} {cite:wikidata-aghasi-mammadov}
+Agassi Agagoglu Mammadov (né en 1980) est un boxeur azerbaïdjanais dans la catégorie des poids coq, l'un des rares à avoir représenté deux pays aux Jeux olympiques : la Turquie puis l'Azerbaïdjan. Il est né à Bakou le 1er juin 1980. {cite:wikipedia-aghasi-mammadov-en} {cite:wikipedia-aghasi-mammadov-ar} {cite:wikidata-aghasi-mammadov}
 
 ## Carrière
-Il concourut plusieurs années pour la Turquie sous le nom d'Aghasi Aghaguloghlu, remportant le titre européen à Tampere en 2000, l'or aux Jeux méditerranéens en 2001 et l'argent mondial à Belfast en 2001. Aux Jeux olympiques de Sydney en 2000, il s'inclina face au Cubain Guillermo Rigondeaux. Il revint en Azerbaïdjan avant les Championnats d'Europe de 2002. {cite:wikipedia-aghasi-mammadov-en}
+Il a représenté la Turquie pendant des années sous le nom d'Agassi Agagoglu, remportant le Championnat d'Europe à Tampere en 2000, la médaille d'or aux Jeux méditerranéens de 2001, l'argent aux Championnats du monde de Belfast en 2001, et participant aux Jeux olympiques de Sydney 2000, où il a perdu face au Cubain Guillermo Regundo. Il est ensuite retourné en Azerbaïdjan avant le Championnat d'Europe 2002. {cite:wikipedia-aghasi-mammadov-en}
 
-Aux Championnats du monde de Bangkok en 2003, il remporta le titre des poids coqs, battant Rigondeaux lui-même au deuxième tour et le Russe Gennady Kovalev en finale. Qualifié pour les Jeux d'Athènes en 2004, il vainquit Joel Brunker, Detelin Dalakliev et Maksym Tretyak avant de perdre en demi-finale contre le Thaïlandais Worapoj Petchkoom et de recevoir le bronze. {cite:wikipedia-aghasi-mammadov-en}
+Lors du Championnat du monde 2003 à Bangkok, il a remporté le titre mondial des poids coq, battant Rigondo lui-même au deuxième round puis le Russe Gennady Kovalev en finale. Il s'est qualifié pour les Jeux olympiques d'Athènes 2004, battant l'Australien Joel Pronker, le Bulgare Detlin Dalakliev et l'Ukrainien Maksym Tretyak, et s'inclinant en demi-finale face au Thaïlandais Warabuj Bechkom, décrochant le bronze. {cite:wikipedia-aghasi-mammadov-en}
 
-## Note sur la religion
-Aucune source consultée ne nomme de religion ni d'école pour Aghasi Mammadov : ni l'article anglais, ni l'ébauche arabe ; l'ébauche ourdoue est une traduction de l'article anglais et appartient donc à la même famille de sources ; Wikidata n'a aucune valeur de religion. Son origine azerbaïdjanaise relève du milieu national, qui ne compte jamais comme attestation, et aucune affirmation chiite n'existe dans les sources pour déclencher la règle de correspondance. Sa religion est donc enregistrée comme inconnue dans cette notice, faute totale d'éléments. {cite:wikipedia-aghasi-mammadov-en} {cite:wikipedia-aghasi-mammadov-ar} {cite:wikidata-aghasi-mammadov}
+## Une note sur la religion
+Aucune source examinée ne mentionne la religion ou la doctrine d'Agassi Mammadov : ni l'article anglais ni l'ébauche en arabe, l'ébauche en ourdou est une traduction de l'anglais et constitue une famille unique de sources, et Wikidata n'a aucune valeur religieuse. Son origine azerbaïdjanaise a un passé national qui ne prouve rien, et aucune source ne prétend « chiite » pour respecter la règle de désignation. Par conséquent, sa religion reste inconnue dans ce registre en raison de l'absence totale de preuves. {cite:wikipedia-aghasi-mammadov-en} {cite:wikipedia-aghasi-mammadov-ar} {cite:wikidata-aghasi-mammadov}
 
-## Sources
-- Les entités sources définies et citées ci-dessus, enregistrées dans `data/source/`.
+## Références
+- Les entités sources identifiées citées ci-dessus, enregistrées à `data/source/`.

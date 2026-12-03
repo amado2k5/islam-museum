@@ -2,16 +2,16 @@
 id: person/aida-azlin
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/aida-azlin.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/aida-azlin.md}
 ---
 # Aida Azlin
 
 ## Résumé
-Aida Azlin est une écrivaine singapourienne résidant au Maroc, connue pour les Tuesday Love Letters, la newsletter hebdomadaire qu'elle écrit pour les femmes musulmanes du monde entier depuis plus de huit ans, et en tant que fondatrice d'AA (plus tard AA Plus), une communauté en ligne sans publicité pour les sœurs. Elle anime également le podcast The Aida Azlin Show et a fait des vlogs sur YouTube. {cite:aidaazlin-website} {cite:halaltrip-aida-azlin-profile}
+Aida Azleen est une écrivaine singapourienne vivant au Maroc, célèbre pour « Tuesday Love Letters », le message hebdomadaire qu'elle écrit depuis plus de huit ans aux femmes musulmanes du monde entier, et en tant que fondatrice de « AA » (plus tard « AA Plus »), une communauté en ligne pour sœurs sans publicité. Elle anime également l'émission de débat « Aida Azleen Show » et a publié un blog vidéo sur YouTube. {cite:aidaazlin-website} {cite:halaltrip-aida-azlin-profile}
 
 ## Contexte
-Azlin est diplômée de l'École d'Art, Design et Médias de l'Université Technologique de Nanyang à Singapour. Elle s'est d'abord fait connaître pour The Shawl Label, une marque vendant des châles éthiques aux femmes, qui a depuis fermé ; son attention s'est tournée vers AA, dont la communauté HalalTrip comptait environ 160 000 lecteurs, soutenue par des cours et des produits afin que les lettres elles-mêmes restent gratuites et sans sponsors. Un profil du blog Ribaat de Ralta la décrit comme une Singapourienne résidant au Maroc dirigeant la communauté AA Plus. {cite:halaltrip-aida-azlin-profile} {cite:aidaazlin-website}
+Elle a obtenu son diplôme il y a deux ans du College of Art, Design, and Media de l'Université technologique Nanyang à Singapour. Elle était d'abord connue pour la marque « Shawl Poster », qui vendait des foulards éthiques aux femmes, mais a ensuite fermé, puis a détourné son attention vers AA, que la plateforme Halal estime à environ 160 000 lecteurs, poursuivant avec des cours et des produits pour garder les messages gratuits et sans sponsors. Un fichier sur le blog de Rabat la décrivait comme une Singapourienne vivant au Maroc et gérant la communauté AA Plus. {cite:halaltrip-aida-azlin-profile} {cite:aidaazlin-website}
 
-## Écriture
-Dans sa propre description, elle est « une écrivaine, entrepreneure et une fière croyante » engagée à servir ses lecteurs. Ses lettres abordent des questions d'actualité, de la réflexion et de la spiritualité quotidienne, et son podcast propose de longues conversations avec des écrivains et des figures communautaires ; elle fait la navette entre Singapour, le Maroc et Londres, et les témoignages de sa communauté attribuent à ces lettres le mérite d'avoir reconnecté les femmes à leur foi et à elles-mêmes. {cite:aidaazlin-website} {cite:halaltrip-aida-azlin-profile}
+## En cours d'écriture
+Elle se décrit comme une « écrivaine, entrepreneure et fière croyante » engagée à servir ses lecteurs. Ses lettres abordent des enjeux actuels, la réflexion et la spiritualité quotidienne, et son programme comprend de longs entretiens avec des écrivaines et des figures communautaires ; elle voyage entre Singapour, le Maroc et Londres, et témoigne du témoignage de sa communauté selon lequel ses lettres ont ramené de nombreuses femmes à leur foi et à elles-mêmes. {cite:aidaazlin-website} {cite:halaltrip-aida-azlin-profile}

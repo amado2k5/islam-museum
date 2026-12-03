@@ -2,26 +2,26 @@
 id: person/ahmed-ghulamali-chagla
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/ahmed-ghulamali-chagla.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/ahmed-ghulamali-chagla.md}
 ---
-# Ahmed Ghulamali Chagla
+# Ahmed Ghulam Ali Shaghal
 
 ## Résumé
-Ahmed Ghulam Ali Chagla (31 mai 1902 – 5 février 1953) était un compositeur et écrivain pakistanais qui composa la musique de l'hymne national pakistanais en 1949 : ce fut la première mélodie d'hymne officiellement jouée, et sa mélodie fut adoptée comme première musique d'hymne national du Pakistan. Né à Karachi dans une famille éminente de Khoja Ismaéliens, connue pour la sculpture sur bois, il étudia à la fois la musique occidentale et orientale en Inde et en Angleterre, voyagea beaucoup en Orient et en Occident pour étudier l'histoire et la théorie de la musique et les cultures de nombreux pays, et mourut avant que l'hymne ne soit officiellement adopté en août 1954. {cite:wikipedia-ahmed-ghulamali-chagla-en} {cite:wikipedia-ahmed-ghulamali-chagla-ar}
+Ahmad Ghulam Ali Shaghla (31 mai 1902 – 5 février 1953) était un compositeur et écrivain pakistanais qui composa la musique de l'hymne national pakistanais en 1949, devenant le premier compositeur officiel et le premier hymne national du Pakistan. Il est né à Karachi dans une famille éminente de Khoja ismaélien qui travaillait dans la sculpture sur bois, étudia la musique occidentale et orientale en Inde et en Angleterre, parcourut l'Est et l'Ouest en tant que chercheur et écrivain sur l'histoire, la théorie et les cultures musicales. Il mourut avant que l'hymne ne soit officiellement adopté en août 1954. {cite:wikipedia-ahmed-ghulamali-chagla-en} {cite:wikipedia-ahmed-ghulamali-chagla-ar}
 
-## Jeunesse et formation
-Chagla est né à Karachi dans une famille éminente de Khoja Ismaéliens, connue pour la sculpture sur bois, qui avait connu une grande prospérité. Il a fréquenté l'école Madressatul Islam du Sindh à Karachi et le National College of Arts, a obtenu une licence en musique classique orientale à l'Oriental College of Music de Poona, puis a étudié la musique classique occidentale à Londres, devenant licencié du Trinity College of Music en 1928 ; il a également étudié les systèmes musicaux grec, rajputani et européen. L'article anglais ajoute qu'il était un membre actif de la Société théosophique. L'origine ismaélienne de sa famille et son appartenance théosophique sont toutes deux mentionnées ici telles que les sources le donnent ; aucune des deux ne constitue une affiliation scolaire enregistrée à part entière. {cite:wikipedia-ahmed-ghulamali-chagla-en}
+## Jeunesse et éducation
+Il est né à Karachi en tant qu'élève dans une famille éminente de Khoja ismaélien, qui excellait dans la sculpture sur bois et a amassé une fortune considérable. Il étudia à l'école islamique sindhi de Karachi puis au National College of Fine Arts, obtenant une licence en musique classique orientale à l'Oriental Music College de Pune, puis étudia la musique classique occidentale à Londres et fut admis au Trinity College of Music en 1928. Il étudia également le grec, le rajputani et les systèmes musicaux européens. L'article anglais mentionne qu'il fut un membre actif de la Société Théosophique ; ce sont deux aspects de son éducation et de sa carrière, aucun ne constituant une affiliation enregistrée à une école. {cite:wikipedia-ahmed-ghulamali-chagla-en}
 
 ## Carrière
-Chagla travailla en Turquie, en Irak, en Afghanistan, en Iran, au Ceylan, en Birmanie et en Inde, faisant des recherches sur l'histoire et la théorie de la musique ainsi que sur la culture de chaque pays, et pratiquant à la fois la musique classique occidentale et orientale. En 1935, il avait composé au moins 43 œuvres, dont des musiques pour pièces de théâtre, des pièces pour piano et des chansons. Son œuvre la plus notable date de 1949 : en décembre 1948, le gouvernement pakistanais forma un comité chargé de choisir un hymne national, et en mars 1949 son « Pak Sar Zameen » fut classé parmi les trois meilleures compositions ; sa musique fut adoptée en août 1949 comme mélodie d'hymne, dont le poète Hafeez Jullundhri écrivit plus tard les paroles. {cite:wikipedia-ahmed-ghulamali-chagla-en} {cite:wikipedia-ahmed-ghulamali-chagla-ur}
+Il travailla intensivement en Turquie, en Irak, en Afghanistan, en Iran, au Ceylan, en Birmanie et en Inde, recherchant l'histoire, la théorie et la culture de chaque pays, et il travailla sur la musique classique occidentale et orientale. En 1935, il avait composé au moins quarante-trois œuvres, dont de la musique théâtrale, des pièces pour piano et des chansons, mais son œuvre la plus importante est arrivée tard : en décembre 1948, le gouvernement pakistanais a formé un comité pour l'approbation de l'hymne national, et en mars 1949, il a présenté l'hymne « Pak Sar Zameen », qui figurait parmi les trois premiers. Puis, en août 1949, sa musique fut adoptée comme mélodie de l'hymne, avec des paroles plus tard composées par le poète Hafiz Jalandhari. {cite:wikipedia-ahmed-ghulamali-chagla-en} {cite:wikipedia-ahmed-ghulamali-chagla-ur}
 
-## Écrits
-Parmi ses livres figurent Selection of Music for Pakistani Films (1951), et il a écrit des articles sur la musique et la culture. {cite:wikipedia-ahmed-ghulamali-chagla-en}
+## Publications
+Lasaghala écrivit parmi eux « Sélection de musique pour les films pakistanais » (1951), et rédigea des articles sur la musique et la culture. {cite:wikipedia-ahmed-ghulamali-chagla-en}
 
-## Mort et honneur
-Chagla mourut à Karachi le 5 février 1953, environ un an et demi avant l'adoption officielle de l'hymne national en août 1954. Des décennies plus tard, le 23 août 1996, le gouvernement pakistanais lui décerna à titre posthume la Pride of Performance. {cite:wikipedia-ahmed-ghulamali-chagla-en} {cite:wikipedia-ahmed-ghulamali-chagla-ar}
+## Décès et distinctions
+Il mourut alors qu'il résidait à Karachi le 5 février 1953, environ un an et demi avant l'adoption officielle de l'hymne national en août 1954. Des décennies plus tard, le 23 août 1996, le gouvernement pakistanais lui décerna à titre posthume la médaille « Fierté de la performance ». {cite:wikipedia-ahmed-ghulamali-chagla-en} {cite:wikipedia-ahmed-ghulamali-chagla-ar}
 
-## Sources
-- Les entités sources définies citées ci-dessus, enregistrées dans `data/source/`.
-- Les révisions de cet article doivent être datées et doivent indiquer la source qui a modifié chaque fait.
+## Références
+- Les entités des sources définies mentionnées ci-dessus, enregistrées dans `data/source/`.
+- Les critiques de cet article doivent être datées et indiquer la source qui a modifié chaque incident.
