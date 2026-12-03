@@ -24,7 +24,7 @@ story_roles:
 relations:
   - { type: lived_in, target: place/morocco, confidence: low, note: "Associated with المغرب per the record's own summary text; relation type pending review.", sources: [source/mawsuat-a3lam-ulama-adaba] }
 external_ids: { wikidata: "Q3827604", viaf: "100324876" }
-sources: [source/mawsuat-a3lam-ulama-adaba, source/wikidata]
+sources: [source/mawsuat-a3lam-ulama-adaba, source/wikidata, source/al-aalam]
 status:
   review: published
   completeness: 3

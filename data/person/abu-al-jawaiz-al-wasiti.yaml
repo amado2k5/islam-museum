@@ -19,6 +19,7 @@ provenance:
   run: prose-fill-persons-batch9
 sources: [source/wafayat-ayan]
 status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 High)" }
-died: { edtf: "815~", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Khatib al-Baghdadi, Tarikh Baghdad; Ibn Hajar, Tahdhib" }
+born: { edtf: "0992~", hijri: "0382", calendar: julian, precision: year, status: tradition, derived: true, note: "Abu al-Jawa'iz said he was born in 382 AH, as al-Khatib quotes him (Ibn Khallikan, Wafayat al-A'yan vol. 2 p. 113).", sources: [source/wafayat-ayan] }
+died: { edtf: "1068~", hijri: "0460", calendar: julian, precision: year, status: tradition, derived: true, note: "460 AH by Ibn Khallikan, Wafayat al-A'yan vol. 2 p. 112-113, who holds it established; al-Khatib says news of him ceased in 460. The earlier Gregorian year 815 contradicted this and is replaced.", sources: [source/wafayat-ayan] }
 relations:
   - { type: lived_in, target: place/wasit, note: "Place association from the person's nisba/name ⁦(الواسطي)⁩; denotes association, not proven residence.", sources: [source/wafayat-ayan], confidence: low }
